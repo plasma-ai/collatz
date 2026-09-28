@@ -12,18 +12,18 @@
   "source": {
     "name": "zudilin_2005_tschakaloff_irrationality.pdf",
     "size": 108847,
-    "mtime_ns": 1790154592836526744,
+    "mtime_ns": 1790582607768804559,
     "pages": 5,
     "sha256": "2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "12c00836e56225bff421aa6f544c1fc04baec02f0c9a8bc53e09b5f92bdbcdcc",
+      "stamp": "9f4fcce9aaee36104087ba01d978e5dc743c1439ae5a81f9b5487bc439b9173d",
       "sha256": "1b06958f16d03016aefe8e7c8dee4c90a1d8d7e3309f603efaf320b8205d7f28"
     },
     "tex": {
-      "stamp": "7e96a3ae494f9b4b5a4356efa5295a6cab526dc8da1880086bd3b210336675ef",
+      "stamp": "daf4415776d716e8c362b27828ce678776dd9f27e7c0c42d49467f9c07d8e1f2",
       "sha256": "9d739e4aa331cecb5aaf40ba4fbd4f798d354651ea1dff42b0e3525b84e4eb47"
     }
   },

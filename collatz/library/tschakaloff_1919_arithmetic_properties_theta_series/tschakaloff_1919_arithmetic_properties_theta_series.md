@@ -42,7 +42,7 @@ For reproduction requests and permissions, please contact us. If citing material
 
 ## Arithmetische Eigenschaften der unendlichen Reihe
 
- $\sum_{\nu=0}^{\infty} \frac{x^{\nu}}{a^{\nu}}$ 
+ $\sum_{\nu=0}^{\infty} \frac{x^{\nu}}{\nu(\nu-1)} a^{\frac{\nu}{2}}$ 
 
 Von
 
@@ -94,9 +94,7 @@ $$(1') \quad \sum_{v=0}^{\infty} q^v y^v$$
 
 für jedes von Null verschiedene rationale  $y$  einen irrationalen Wert.
 
-Satz II ergibt sich als unmittelbare Folgerung aus Satz I, wenn man berücksichtigt, daß die Reihe (2) durch die Substitution  $a = \frac{1}{q^2}$ ,  $x = qy$  in die Reihe (1') übergeht, wobei offenbar rationalen Werten von  $q$  und  $y$  auch rationale Werte von  $a$  und  $x$  entsprechen, und zwar so, daß einem rationalen Wert von  $q$ , der den Voranssetzungen des Satzes II genügt,
-
-ein rationaler Wert von  $a$  entspricht, der die Voraussetzungen des Satzes I erfüllt. Der Satz II enthält seinerseits als speziellen Fall die Ergebnisse von F. Bernstein und O. Szász über die Reihe (1). Denn die Menge der rationalen Werte  $q$ , für welche die genannten Autoren die Irrationalität von (1) bewiesen haben, ist (wegen  $\frac{3}{2} + V^5 < 3$ ) nur ein Teil der Menge der rationalen Zahlen  $q$ , für welche die Voraussetzungen des Satzes II erfüllt sind.
+Satz II ergibt sich als unmittelbare Folgerung aus Satz I, wenn man berücksichtigt, daß die Reihe (2) durch die Substitution  $a = \frac{1}{q^2}$ ,  $x = qy$  in die Reihe (1') übergeht, wobei offenbar rationalen Werten von  $q$  und  $y$  auch rationale Werte von  $a$  und  $x$  entsprechen, und zwar so, daß einem rationalen Wert von  $q$ , der den Voranssetzungen des Satzes II genügt, ein rationaler Wert von  $a$  entspricht, der die Voraussetzungen des Satzes I erfüllt. Der Satz II enthält seinerseits als speziellen Fall die Ergebnisse von F. Bernstein und O. Szász über die Reihe (1). Denn die Menge der rationalen Werte  $q$ , für welche die genannten Autoren die Irrationalität von (1) bewiesen haben, ist (wegen  $\frac{3}{2} + V^5 < 3$ ) nur ein Teil der Menge der rationalen Zahlen  $q$ , für welche die Voraussetzungen des Satzes II erfüllt sind.
 
 § 1.
 
@@ -163,13 +161,13 @@ $$(7) \quad A + B\Phi(\alpha, a) = 0 \quad \text{oder} \\ A\Phi(0, a) + B\Phi(\a
 
 Ich wende nun Formel (5') für  $x = 0$  und  $x = \alpha$  an und addiere die so entstandenen Gleichungen
 
-$$(8) \quad P \cdot \Phi(0, a) = F(0) \\ P \cdot \Phi(\alpha, a) = F(\alpha) + (c_0 \theta_n \alpha^n + c_1 \theta_{n-1} \alpha^{n-1} + \dots + c_n \theta_0) \Phi(|\alpha|, |a|)^* \\ \text{nachdem ich sie der Reihe nach mit } A \text{ und } B \text{ multipliziert habe. Auf diese Weise entsteht aus (8) mit Rücksicht auf (7) die Gleichung} \\ (9) \quad 0 = AF(0) + BF(\alpha) + B(c_0 \theta_n \alpha^n + \dots + c_n \theta_0) \Phi(|\alpha|, |a|)^* \\ \text{Bisher war das Polynom } f(x) \text{ völlig unbestimmt: Ich setze von nun an}$$
+$$(8) \quad P \cdot \Phi(0, a) = F(0) \\ P \cdot \Phi(\alpha, a) = F(\alpha) + (c_0 \theta_n \alpha^n + c_1 \theta_{n-1} \alpha^{n-1} + \dots + c_n \theta_0) \Phi(|\alpha|, |a|)^* \\ \text{nachdem ich sie der Reihe nach mit } A \text{ und } B \text{ multipliziert habe. Auf diese Weise entsteht aus (8) mit Rücksicht auf (7) die Gleichung} \\ (9) \quad 0 = AF(0) + BF(\alpha) + B(c_0 \theta_n \alpha^n + \dots + c_n \theta_0) \Phi(|\alpha|, |a|).^* \\ \text{Bisher war das Polynom } f(x) \text{ völlig unbestimmt: Ich setze von nun an}$$
 
 $$f(x) = x^2 \prod_{k=1}^{\mu} (x - a^{k-1}\alpha) \quad (\lambda + \mu = n);$$
 
  $\lambda$  und  $\mu$  sind ganze positive Zahlen, die den Ungleichungen  $\lambda - 1 > \mu > 1$  genügen. Für das folgende ist von Wichtigkeit, einige Eigenschaften der Polynome  $f_k(0), f_k(\alpha), F(0), F(\alpha)$  (als Polynome der unbestimmten Größen  $\alpha$  und  $a$  betrachtet) abzuleiten, welche Eigenschaften im nächsten Paragraphen zusammengestellt sind.
 
-### § 3.
+§ 3.
 
 1. Es ist offenbar  $c_0 = 1$  und  $c_{\mu+1} = c_{\mu+2} = \dots = c_n = 0$ .
 
@@ -179,7 +177,7 @@ $$f(x) = x^2 \prod_{k=1}^{\mu} (x - a^{k-1}\alpha) \quad (\lambda + \mu = n);$$
 
 $$c_0 x^\mu + c_1 x^{\mu-1} + \dots + c_\mu = (x - \alpha)(x - a\alpha) \dots (x - a^{\mu-1}\alpha) \text{ vergleicht.}$$
 
-3. Nach (6) ist  $f_k(0) = a^{\frac{k(k-1)}{2}} c_{\mu-k}$ , also
+3. Nach (6) ist  $f_k(0) = a^{\frac{k(k-1)}{2}} c_{n-k}$ , also
 
 a)  $f(0) = f_1(0) = \dots = f_{\lambda-1}(0) = 0$ ,
 
@@ -231,9 +229,7 @@ Ferner ist der Grad von  $f_k(\alpha)$  in bezug auf  $a$  gleich  $\frac{k(k-1)
 
 $$\frac{k(k-1)}{2} + k(n-k) < \frac{n(n-1)}{2}$$
 
-ist äquivalent mit
-
-$$\frac{(n-k)(n-k-1)}{2} > 0,$$
+ist äquivalent mit  $\frac{(n-k)(n-k-1)}{2} > 0$ ,
 
 welche offenbar für  $k \leq \lambda$  besteht.
 

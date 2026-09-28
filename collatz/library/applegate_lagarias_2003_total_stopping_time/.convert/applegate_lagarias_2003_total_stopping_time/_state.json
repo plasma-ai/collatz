@@ -12,18 +12,18 @@
   "source": {
     "name": "applegate_lagarias_2003_total_stopping_time.pdf",
     "size": 214665,
-    "mtime_ns": 1790154592510206888,
+    "mtime_ns": 1790582606963801912,
     "pages": 21,
     "sha256": "ae21894767381d64405719666f4abb617ef241a731da3723a8696fe2ff8a4407",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "3a06891ca5c44fa6014056e77a11ec43733fced074072d2ef87180d5462c2e25",
+      "stamp": "405046845465033082da514a9f1eb2401b7f9788e2caef1caaf6ad08f8410be0",
       "sha256": "57a4a51f26899d6dc55f97da270fdff082d2f137242789e60f5b869c2fcafa6a"
     },
     "tex": {
-      "stamp": "00e671654e53092c72fd5b4c3906d71cd534c81cc2197cc062ea1132fb8bca0e",
+      "stamp": "79195a70b6847c24128ecd6f362816fc0346f1a1216590ed5c5b72394049beb8",
       "sha256": "2e664b136d6797a955b82a84802da02eb6944a69fd28b3d9f7eb3a7745b6079d"
     }
   },

@@ -56,7 +56,7 @@ We have listed the improvements on the previous paper. But the present paper als
 
 After removing the factor  $n^n$ , we see that the exponential  $C^n$  becomes the main term in the dependence of the linear form  $\Lambda$  on  $n$ . It is hardly possible to remove this term. Hence the dependence of the estimates obtained on the parameters taken into account seems to be the best possible. On the other hand, the proof shows that there are new possibilities of strengthening the results.
 
-### § 2. Statement of results
+**§ 2. Statement of results**
 
 Throughout the paper we keep the following notation:  $\mathbb{K}$  is an algebraic number field of degree  $D$  over  $\mathbb{Q}$  embedded in  $\mathbb{C}$ . If  $\mathbb{K} \subseteq \mathbb{R}$ , we put  $\varkappa = 1$ , and otherwise  $\varkappa = 2$ . We are given numbers  $\alpha_1, \dots, \alpha_n \in \mathbb{K}^*$  with absolute logarithmic heights  $h(\alpha_j)$ ,  $1 \leq j \leq n$  (see the definition in § 5). Let  $\ln \alpha_1, \dots, \ln \alpha_n$  be arbitrary fixed non-zero values of the logarithms. Suppose that
 
@@ -90,9 +90,7 @@ where  $B$  may be replaced by  $B^*$  (see (1.4)).
 
 *Remark 2.1.* We include the factor  $D$  in the definition of  $A_j$ . Usually one regards  $D$  as a separate factor, which makes the expression similar to the absolute height and leads to the appearance of  $D$  in the estimate of  $\Lambda$ . But then the  $A_j$  become dependent on  $D$  as  $\frac{1}{D}|\ln \alpha_j|$ , and we see no major advantage in separating  $D$ . In all calculations we actually deal with  $A_j$  of the form (2.1).
 
-*Remark 2.2.* The fixed lower bound for  $A_j$  in (2.4) suffices for all known algebraic numbers except roots of unity, which may lead to a small  $A$ . We also note that
-
-lower bounds for  $A_j$  are necessary when we have no information on the linear independence of the logarithms. Otherwise a wrong improvement of the estimate may result, say, from splitting the component  $b_j \ln \alpha_j$  with small  $A_j$  into several summands.
+*Remark 2.2.* The fixed lower bound for  $A_j$  in (2.4) suffices for all known algebraic numbers except roots of unity, which may lead to a small  $A$ . We also note that lower bounds for  $A_j$  are necessary when we have no information on the linear independence of the logarithms. Otherwise a wrong improvement of the estimate may result, say, from splitting the component  $b_j \ln \alpha_j$  with small  $A_j$  into several summands.
 
 Theorem 2.2 does not exclude the possibility that some  $A_j$  are small. Moreover, if the field contains a root of unity  $\alpha_0$  of large degree ( $\alpha_0 \neq \alpha_j, j \geq 1$ ), then we can formally add  $\alpha_0$  to the linear form with  $b_0 = 0$ . This improves the estimate of the linear form. This phenomenon (strengthening the estimate when the field contains roots of unity) was discovered by Feldman (see [6]).
 
@@ -165,9 +163,7 @@ In what follows we encounter expressions depending on the parameters previously 
 
 ### § 4. Lattices
 
-We present necessary facts from the basic geometry of numbers (see, for example, [7] and [8]). Let  $\mathcal{V}$  be a vector space over  $\mathbb{R}$  with a norm  $\|\cdot\|$ . A *lattice* is a discrete subgroup  $M \subseteq \mathcal{V}$  (discrete means that for every  $R$  there are only finitely many vectors  $\mathbf{v} \in M$  with  $\|\mathbf{v}\| \leq R$ ). A lattice has a basis, in terms of which all
-
-vectors of the lattice are integrally expressed. The number of vectors in a basis is called the *rank* of the lattice (rank  $M$ ). Since  $M$  is discrete,  $\text{rank}_{\mathbb{Z}} M = \text{rank}_{\mathbb{R}} M$ .
+We present necessary facts from the basic geometry of numbers (see, for example, [7] and [8]). Let  $\mathcal{V}$  be a vector space over  $\mathbb{R}$  with a norm  $\|\cdot\|$ . A *lattice* is a discrete subgroup  $M \subseteq \mathcal{V}$  (discrete means that for every  $R$  there are only finitely many vectors  $\mathbf{v} \in M$  with  $\|\mathbf{v}\| \leq R$ ). A lattice has a basis, in terms of which all vectors of the lattice are integrally expressed. The number of vectors in a basis is called the *rank* of the lattice (rank  $M$ ). Since  $M$  is discrete,  $\text{rank}_{\mathbb{Z}} M = \text{rank}_{\mathbb{R}} M$ .
 
 Given a set  $\mathcal{U}$  of vectors and a set  $\mathcal{B} \subseteq \mathbb{R}$ , we denote by  $\langle \mathcal{U} \rangle_{\mathcal{B}}$  the set of (finite) linear combinations of vectors in  $\mathcal{U}$  with coefficients in  $\mathcal{B}$ . For a finitely generated additive subgroup  $M$  to be a lattice, we must have  $\text{rank } M = \dim \langle M \rangle_{\mathbb{R}}$ . If  $\langle M \rangle_{\mathbb{R}} = \mathcal{V}$ , the lattice is called *complete*. Only complete lattices are studied in [7], but every lattice  $M$  is obviously complete in  $\langle M \rangle_{\mathbb{R}}$ .
 
@@ -333,9 +329,7 @@ We now construct the so-called *extended logarithmic space*. This construction w
 
 The space obtained is called the *extended logarithmic space*  $\mathcal{E}_\varkappa = \mathcal{E}_\varkappa(\mathbb{K})$ . We can assume that  $\mathcal{E} \subseteq \mathcal{E}_\varkappa$ , where  $\mathcal{E}$  consists of vectors with all  $y_\sigma$  equal to 0. There is a natural map of  $\mathcal{E}_\varkappa$  to  $\mathcal{E}$ : the projection that annihilates all  $y_\sigma$ .
 
-Let us describe how the group  $\mathbb{K}^*$  is related to the space  $\mathcal{E}_\varkappa$ . To do this, we define the coordinates  $x_\sigma$  as before and  $y_\sigma$  by  $y_\sigma = \text{Arg } \alpha^{(\sigma)}$ . In other words,  $z_\sigma = \ln \alpha^{(\sigma)}$ ,  $\sigma = 1, \varkappa$ . In constructing the corresponding lattice in  $\mathcal{E}_\varkappa$ , we take
-
-all possible values of the logarithm. The resulting set of points of  $\mathcal{E}_{\mathcal{X}}$  is denoted by  $M_{\mathcal{X}}(\mathbb{K})$ . If  $\mathbf{x} \in M_{\mathcal{X}}(\mathbb{K})$ , then there is  $\alpha \in \mathbb{K}^*$  such that
+Let us describe how the group  $\mathbb{K}^*$  is related to the space  $\mathcal{E}_\varkappa$ . To do this, we define the coordinates  $x_\sigma$  as before and  $y_\sigma$  by  $y_\sigma = \text{Arg } \alpha^{(\sigma)}$ . In other words,  $z_\sigma = \ln \alpha^{(\sigma)}$ ,  $\sigma = 1, \varkappa$ . In constructing the corresponding lattice in  $\mathcal{E}_\varkappa$ , we take all possible values of the logarithm. The resulting set of points of  $\mathcal{E}_{\mathcal{X}}$  is denoted by  $M_{\mathcal{X}}(\mathbb{K})$ . If  $\mathbf{x} \in M_{\mathcal{X}}(\mathbb{K})$ , then there is  $\alpha \in \mathbb{K}^*$  such that
 
 $$\begin{cases} \exp(x_{\sigma}) = |\alpha|_{\sigma}, & \sigma > \mathcal{X}, \\ \exp(z_{\sigma}) = \alpha^{(\sigma)}, & \sigma \leq \mathcal{X}. \end{cases}$$
 
@@ -641,7 +635,7 @@ $$\left(\frac{\gamma_0}{\mu}\right)^{\mu-M} |\Delta(\mathbf{y}, \mathbf{m})| \le
 
 *Proof.* Replacing  $x_j, y_j$  by  $|x_j|, |y_j|$ , we can assume that  $\mathbf{x}, \mathbf{y} \geq \mathbf{0}$ . Considering the sum over  $\mathbf{n}$  such that  $\|\mathbf{n}\| = \|\mathbf{m}\|$  (with  $\mathbf{m}$  among the summands), we get
 
-$$\mathcal{D} \leq \frac{1}{M!} \sum_{\mathbf{n}, \mathbf{t}} \frac{M!}{\mathbf{n}! \mathbf{1} \mathbf{t}! \mathbf{1}^{-1}} \mathbf{x}^{\mathbf{t}} (\mathbf{y} + \mathbf{m})^{\mathbf{n}} = \frac{1}{M!} (\|\mathbf{x}\| + \|\mathbf{y}\| + \|\mathbf{m}\|)^M,$$
+$$\mathcal{D} \leq \frac{1}{M!} \sum_{\mathbf{n}, \mathbf{t}} \frac{M!}{\mathbf{n}! \mathbf{1} \mathbf{t}! \mathbf{1}^{\mathbf{t}}} \mathbf{x}^{\mathbf{t}} (\mathbf{y} + \mathbf{m})^{\mathbf{n}} = \frac{1}{M!} (\|\mathbf{x}\| + \|\mathbf{y}\| + \|\mathbf{m}\|)^M,$$
 
 which yields the first inequality (8.4).
 
@@ -789,9 +783,7 @@ The sets constructed in (10.5) are consistent with conditions (9.6). We note tha
 
 ### § 11. The scheme of arithmetic-analytic continuation
 
-In methods that go back to papers of Gel'fond, the proofs are based on constructing an auxiliary function with sufficiently many zeros, counting multiplicities. (This is done by an estimate usually called Siegel's lemma; see §§ 13–15.) Then one uses interpolation techniques and the assumption that the linear form is small to change the relation between zeros and their multiplicities (see §§ 16–18) in such a way that
-
-their number becomes inadmissible (the theorem on the zero estimate, § 19). This contradicts our assumption and proves the estimate of the linear form.
+In methods that go back to papers of Gel'fond, the proofs are based on constructing an auxiliary function with sufficiently many zeros, counting multiplicities. (This is done by an estimate usually called Siegel's lemma; see §§ 13–15.) Then one uses interpolation techniques and the assumption that the linear form is small to change the relation between zeros and their multiplicities (see §§ 16–18) in such a way that their number becomes inadmissible (the theorem on the zero estimate, § 19). This contradicts our assumption and proves the estimate of the linear form.
 
 In Baker's scheme the number of zeros increases at the expense of decreasing the multiplicity. On the other hand, increasing the number of zeros worsens the estimate of the linear form and thus requires maximal economy. An important novelty in [15] was the use of Kummer theory and the principle of dividing the argument to split the auxiliary function into pieces, which is equivalent to decreasing its degree. This enables one to apply the zero estimate and decrease the number of iterations. In [4], [1] and the present paper, the degree is decreased by a factor of two at each step. This gives the most efficient way of dividing the argument.
 
@@ -899,9 +891,7 @@ $$\ln |\Lambda| < -2^{n+1} \left( \frac{2n+1}{\varkappa} + 2 + \frac{1}{\eta} + 
 
 By (12.1), this estimate is contrary to (2.3). Hence, to prove Theorem 2.1 it suffices to get a contradiction from (12.2).
 
-We illustrate the estimation of various expressions by the example of an upper bound for  $M_0$ . We split the formula for  $M_0$  into two components: the part bounded by  $\exp(aC_0)$  with the corresponding  $a$  on account of the choice of  $C_0$ , and the
-
-remaining part  $x$ , to which we apply the inequality  $x \leq e^{x/e}$ . On account of (5.1) and the formula for  $\varepsilon_1$  we finally have
+We illustrate the estimation of various expressions by the example of an upper bound for  $M_0$ . We split the formula for  $M_0$  into two components: the part bounded by  $\exp(aC_0)$  with the corresponding  $a$  on account of the choice of  $C_0$ , and the remaining part  $x$ , to which we apply the inequality  $x \leq e^{x/e}$ . On account of (5.1) and the formula for  $\varepsilon_1$  we finally have
 
 $$M_0 + n \leq ((1 + n\varepsilon_1)\xi)(C_0\omega) \leq e^{0.7C_0} e^{C_0\omega/e} \leq e^{0.7C_0\varepsilon_1\xi\omega} W_0 e^{C_0\omega/e} \leq e^{\varepsilon_1 G}.$$
 
@@ -1001,7 +991,7 @@ We write the set of coefficients  $a_s(\bar{l}'; x, \tilde{m}')$  in (9.8) as a 
 
 We also define weight coefficients for Lemma 13.1 by
 
-$$\begin{aligned} q_\sigma(\bar{l}) &= q(\bar{l}) = e^{C_0(L_0 - l_0)}, \quad 1 \leq \sigma \leq D, \\ q_\sigma(\bar{l}) &= 1, \quad \sigma > D. \end{aligned} \quad (15.1)$$
+$$\begin{aligned} q_\sigma(\bar{l}) &= q(\bar{l}) = e^{C_0(L_0-l_0)}, \quad 1 \leq \sigma \leq D, \\ q_\sigma(\bar{l}) &= 1, \quad \sigma > D. \end{aligned} \quad (15.1)$$
 
 Then the parameter  $q$  in Lemma 13.1 is given by
 
@@ -1173,7 +1163,7 @@ where  $J_1, J_2$  are the corresponding expressions from (16.1), and  $\Delta_1
 
 The formula (16.1) for  $f_2(z)$  contains the derivatives  $f^{(\tau)}$ . On account of (9.10) they satisfy
 
-$$\begin{aligned} \frac{1}{\tau!} \Psi_s^{(\tau)}(x, \tilde{m}') &= \sum_{\|\tilde{\tau}'\|=\tau} \sum_{l_0=0}^{L_0} p(\bar{l}') \tilde{\alpha}^{\tilde{\chi}(\bar{l})x/b_n} \bar{\alpha}^{-\bar{v}_s x} \\ &\times \frac{1}{m_0!\tau_0!} 2^{-(S-s)m_0} \Delta^{(m_0+\tau_0)}(2^{S-s}z, l_0, H) \\ &\times d_0(m_0) \Delta(\tilde{\chi}(\bar{l} - \bar{w}_s), \tilde{m}) (\tilde{\chi}(\bar{l})/b_n)^{\tilde{\tau}} (\ln \tilde{\alpha})^{\tilde{\tau}} (\tilde{\tau}!)^{-\tilde{1}}. \end{aligned} \quad (17.6)$$
+$$\begin{aligned} \frac{1}{\tau!} \Psi_s^{(\tau)}(x, \tilde{m}') &= \sum_{\|\tilde{\tau}'\|=\tau} \sum_{l_0=0}^{L_0} p(\bar{l}') \tilde{\alpha}^{\tilde{\chi}(\bar{l})x/b_n} \bar{\alpha}^{-\bar{v}_s x} \\ &\times \frac{1}{m_0! \tau_0!} 2^{-(S-s)m_0} \Delta^{(m_0+\tau_0)}(2^{S-s} z, l_0, H) \\ &\times d_0(m_0) \Delta(\tilde{\chi}(\bar{l} - \bar{w}_s), \tilde{m}) (\tilde{\chi}(\bar{l})/b_n)^{\tilde{\tau}} (\ln \tilde{\alpha})^{\tilde{\tau}} (\tilde{\tau}!)^{-\tilde{1}}. \end{aligned} \quad (17.6)$$
 
 Using this and Lemma 3.1, we see that the  $\Psi_s^{(\tau)}(x, \tilde{m}')$  are linearly expressed in terms of  $\Psi_s(x, \tilde{t}')$ ,  $\|\tilde{t}'\| \leq \|\tilde{m}'\| + \tau$ . The same holds for the inverse substitution (9.4), with  $\Psi$  replaced by  $\Phi$ . Hence, by the inductive assumption (17.1), we have  $J_2 = 0$  in (17.5).
 
@@ -1191,9 +1181,7 @@ Moreover, in  $J_1$  there appears an exponential factor containing  $\zeta$ . B
 
 To estimate the interpolation part  $|Q(z)/Q(\zeta)|$  in  $J_1$  we use (16.2), and  $\deg Q = |\mathcal{X}_{s,\nu}|(T_s + 1)$  is estimated by the two-sided inequality (11.5).
 
-We note that if  $z \in \mathcal{X}_{s,\nu+1}$ , then we have  $z_0 \leq |\mathcal{X}_{s,\nu}|$  in Lemma 16.1. Combining the estimates in Lemmas 15.1, 15.2 for the components of  $J_1$ , taking (13.2), (11.5)
-
-into account and putting  $|\zeta| = R = R_{s,\nu}$ , we get
+We note that if  $z \in \mathcal{X}_{s,\nu+1}$ , then we have  $z_0 \leq |\mathcal{X}_{s,\nu}|$  in Lemma 16.1. Combining the estimates in Lemmas 15.1, 15.2 for the components of  $J_1$ , taking (13.2), (11.5) into account and putting  $|\zeta| = R = R_{s,\nu}$ , we get
 
 $$\begin{aligned} \ln(8|J_1|) &\leq \frac{1}{\varkappa}(2^{\nu+1}X_s)(2^{-s}L)n + \frac{D}{\varkappa}(2 + n\varepsilon_1)G \\ &\quad + \eta^{-1}2^{-s}LR_{s,\nu} + |\mathcal{X}_{s,\nu}|(T_s + 1) \ln\left(\frac{|\mathcal{X}_{s,\nu}|}{R_{s,\nu}}\right) \\ &\leq \frac{1}{\varkappa}|\mathcal{X}_{s,\nu}|(T_s + 1)n + \frac{D}{\varkappa}2.1G \\ &\quad - |\mathcal{X}_{s,\nu}|(T_s + 1) \ln\left(e^{(n+0.53)/\varkappa}\frac{(T_s + 1)}{2^{-s}L}\right) \\ &\leq \frac{1}{\varkappa}|\mathcal{X}_{s,\nu}|(T_s + 1)\left(n + \frac{1}{4} \cdot 2.1 - (n + 0.53)\right) < 0, \end{aligned} \quad (17.7)$$
 
@@ -1291,9 +1279,7 @@ These expressions are independent of the choice of basis in  $M$ . We also need 
 
 $$\begin{aligned} \delta(\mathbb{H}; 0, i_2, \dots, i_r) &\geq d(i_2, \dots, i_r), \quad r = \nu + 1, \\ \delta(\mathbb{H}; i_1, \dots, i_r) &\geq d(i_1, \dots, i_r), \quad r = \nu. \end{aligned}$$
 
-Suppose that  $\bar{b} = (b_1, \dots, b_n)$  is a set of numbers,  $b_n \neq 0$ , and  $\bar{\vartheta} = (\vartheta_1, \dots, \vartheta_n)$  is an  $n$ -tuple of non-zero algebraic numbers. In the ring of polynomials  $\mathbb{C}[Y_0, \dots, Y_n]$ 
-
-we consider differential operators  $\partial_j$  as defined in (3.1). Suppose that there are integers
+Suppose that  $\bar{b} = (b_1, \dots, b_n)$  is a set of numbers,  $b_n \neq 0$ , and  $\bar{\vartheta} = (\vartheta_1, \dots, \vartheta_n)$  is an  $n$ -tuple of non-zero algebraic numbers. In the ring of polynomials  $\mathbb{C}[Y_0, \dots, Y_n]$ we consider differential operators  $\partial_j$  as defined in (3.1). Suppose that there are integers
 
 $$\begin{aligned} L'_0, \dots, L'_n &\geq 0 \quad (\text{degrees}), \\ X'_0 \geq \dots \geq X'_n &\geq 0, \quad X'_0 + \dots + X'_n \leq X' \quad (\text{zeros}), \\ M'_0 \geq \dots \geq M'_n &\geq 0, \quad M'_0 + \dots + M'_n \leq M' \quad (\text{multiplicities}) \end{aligned}$$
 
@@ -1315,7 +1301,7 @@ $$\partial_0^{\mu_0} \dots \partial_{n-1}^{\mu_{n-1}} P(x, \vartheta_1^x, \dots,
 
 for  $x = 0, \dots, X'$  and for all  $\tilde{\mu}' \in \mathbb{N}_0^n$  with  $\|\tilde{\mu}'\| \leq M'$ .
 
-*Then there is a connected algebraic group  $\mathbb{H} \subseteq \mathbb{G}_a \times \mathbb{G}_m^n$  of rank  $r \leq n$  such that for all  $0 \leq i_1 < \dots < i_r \leq n$  we have*
+Then there is a connected algebraic group  $\mathbb{H} \subseteq \mathbb{G}_a \times \mathbb{G}_m^n$  of rank  $r \leq n$  such that for all  $0 \leq i_1 < \dots < i_r \leq n$  we have
 
 $$\begin{aligned} \delta(\mathbb{H}; i_1, \dots, i_r) &\leq \gamma_r L'_{i_1} \dots L'_{i_r}, \\ \gamma_r &= r! E^{-1} \left( \frac{M'_{r-1} + \sigma}{\sigma} \right)^{-1}. \end{aligned} \quad (19.3)$$
 
@@ -1553,7 +1539,7 @@ $$W'_0 \leq \frac{3}{4} n \ln(1.5eBA_n D \ln(eD)). \quad (21.4)$$
 
 *Proof.* Use (4.1), Lemma 5.3, Stirling's formula and the inequality  $\binom{n}{r} \leq n^r / r!$ :
 
-$$\begin{aligned} \prod_{i=1}^{n-r} |\mathbf{m}_i|_A &\leq 2.2 \cdot 3^{r/2} \binom{n}{r}^{1/2} \left(\frac{9}{8} D^{3/2} \ln(eD)\right)^r \frac{(r/2)!}{\pi^{r/2}} A_1 \dots A_n \\ &\leq 4\sqrt{n}(nR)^{r/2} A_1 \dots A_n, \quad R = D^3 \ln^2(eD). \end{aligned} \quad (21.5)$$
+$$\begin{aligned} \prod_{i=1}^{n-r} |\mathbf{m}_i|_A &\leq 2.2 \cdot 3^{r/2} \left(\frac{n}{r}\right)^{1/2} \left(\frac{9}{8} D^{3/2} \ln(eD)\right)^r \frac{(r/2)!}{\pi^{r/2}} A_1 \dots A_n \\ &\leq 4\sqrt{n}(nR)^{r/2} A_1 \dots A_n, \quad R = D^3 \ln^2(eD). \end{aligned} \quad (21.5)$$
 
 To estimate the coefficients  $z_i$  in the representation of the form  $\Lambda'$ , apply Lemma 4.4 with the max-norm for the last  $n - r$  coefficients. Then
 

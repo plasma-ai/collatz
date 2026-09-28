@@ -236,11 +236,11 @@ Proof. We may assume that  $n$  is odd. If  $|D| < 2^{96}$  then  $n < 1395$  ac
 
 - (a)  $D = 7$ ,  $(x, n) = (1, 3)$ ,  $(3, 4)$ ,  $(5, 5)$ ,  $(11, 7)$ ,  $(181, 15)$ ,
 - (b)  $D = 23$ ,  $(x, n) = (3, 5)$ ,  $(45, 11)$ ,
-- (c)  $D = 2^k - 1$  ( $k \geq 4$ ),  $(x, n) = (1, k)$ ,  $(2^{k-1} - 1, 2k - 2)$ .
+- (c)  $D = 2^k - 1$  ( $k \geq 4$ ),  $(x, n) = (1, k)$ ,  $(2^k - 1 - 1, 2k - 2)$ .
 
 Proof. We first treat the case  $D \not\equiv -1 \pmod{8}$ . Suppose there exist two solutions  $(y, l)$  and  $(z, m)$  say. Since  $y$  and  $z$  are odd, we have  $1 + D \equiv 2^l \pmod{8}$  and  $1 + D \equiv 2^m \pmod{8}$ . Furthermore,  $D \not\equiv -1 \pmod{8}$  and hence  $l, m < 3$ . This implies  $1 + D \equiv 2^l \not\equiv 2^m \equiv D + 1 \pmod{8}$ , which is a contradiction.
 
-Now assume  $D \equiv -1 \pmod{8}$ . Let  $e$  be the smallest positive integer such that  $M^2 + b^2 D = 2^{2+e}$  for some positive integers  $M, b$ . The following fact is well known (see Hasse [6], pp. 83–85, Aptery [1]). If there exist integers  $x, r$  such that  $x^2 + D = 2^{2+r}$  then  $b = 1$  and  $e|r$ . Moreover, for the Lucas-sequence given by  $a_m = Ma_{m-1} - 2^e a_{m-2}$ ,  $a_1 = 1$ ,  $a_0 = 0$  we have  $|a_{r|e}| = 1$ . Conversely, if there is an index  $m$  such that  $|a_m| = 1$  then  $x^2 + D = 2^{2+me}$  for some  $x \in \mathbb{N}$  and  $D = 2^{2+e} - M^2$ . We are going to search for all Lucas-sequences of the type  $a_m = Ma_{m-1} - 2^e a_{m-2}$ , with  $|a_m| = 1$  for some  $m > 1$ .
+Now assume  $D \equiv -1 \pmod{8}$ . Let  $e$  be the smallest positive integer such that  $M^2 + b^2 D = 2^{2+e}$  for some positive integers  $M, b$ . The following fact is well known (see Hasse [6], pp. 83–85, Aptery [1]). If there exist integers  $x, r$  such that  $x^2 + D = 2^{2+r}$  then  $b = 1$  and  $e|r$ . Moreover, for the Lucas-sequence given by  $a_m = M a_{m-1} - 2^e a_{m-2}$ ,  $a_1 = 1$ ,  $a_0 = 0$  we have  $|a_{r|e}| = 1$ . Conversely, if there is an index  $m$  such that  $|a_m| = 1$  then  $x^2 + D = 2^{2+me}$  for some  $x \in \mathbb{N}$  and  $D = 2^{2+e} - M^2$ . We are going to search for all Lucas-sequences of the type  $a_m = M a_{m-1} - 2^e a_{m-2}$ , with  $|a_m| = 1$  for some  $m > 1$ .
 
 Assume  $|a_m| = 1$  and  $m \cdot e$  is even. This implies  $x^2 + D = 2^{2+me}$  for some  $x \in \mathbb{N}$ . Observe that  $2^{2+e} > D = 2^{2+me} - x^2 > 2^{2+\frac{me}{2}} - 1$  and hence  $m \leq 2$ . The solutions for the equation  $x^2 + D = 2^n$  yielded by  $|a_1| = 1$  and  $|a_2| = 1$  are  $(x, n) = (1, 2+e)$  and  $(2^{e+1} - 1, 2+2e)$ .
 
@@ -254,7 +254,7 @@ $$m < 20 \frac{\log 2}{\log(D/4)} + 2 < 27.$$
 
 $$m < 20 \frac{\log 2}{\log(D/4)} + 2 < 9$$
 
-and hence  $m \leq 7$ . Since  $m$  is odd, we observe that  $a_m \equiv 1 \pmod{4}$ . So  $|a_m| = 1$  implies  $a_m = 1$ . We must check whether  $a_3 = 1$ ,  $a_5 = 1$  or  $a_7 = 1$  is possible.  $a_3 = 1$  implies  $M^2 - 2^e = 1$ . Hence  $M = 3$ ,  $e = 3$ , contradicting  $e \geq 5$ .  $a_3 = 1$  implies  $M^2 - 2^e = 1$ . Hence  $M = 3$ ,  $e = 3$ , contradicting  $e \geq 5$ .  $a_5 = 1$  implies  $M^4 - 3M^2 2^e + 2^{2e} = 1$  or equivalently,  $(M^2 - 3 \cdot 2^{e-1})^2 = 1 + 5 \cdot 2^{2e-2}$ . A number of the shape  $1 + 5 \cdot 2^{2e-2}$  can only be a square if  $2e - 2 = 4$ , i.e.  $e = 3$ , contradicting  $e \geq 5$ .  $a_7 = 1$  implies  $M^6 - 5M^4 \cdot 2^e + 6M^2 \cdot 2^{2e} - 2^{3e} = 1$ , hence  $M^6 \equiv 1 \pmod{2^e}$ . This implies  $M^2 \equiv 1 \pmod{2^e}$ . Since  $M^2 + D = 2^{2+e}$ , it also follows that  $M^2 < 4 \cdot 2^e$ . Hence  $M^2 \equiv 1 + \mu 2^e$  for some  $0 \leq \mu \leq 3$ . This can only occur if  $\mu = 1$ ,  $e = 3$  or  $\mu = 3$ ,  $e = 4$  both contradicting  $e \geq 5$ , and if  $\mu = 0$ , i.e.  $M = 1$ . If  $M = 1$ , however,  $1 - 5 \cdot 2^e + 6 \cdot 2^{2e} - 2^{3e} = 1$  must have a solution, which is impossible.
+and hence  $m \leq 7$ . Since  $m$  is odd, we observe that  $a_m \equiv 1 \pmod{4}$ . So  $|a_m| = 1$  implies  $a_m = 1$ . We must check whether  $a_3 = 1$ ,  $a_5 = 1$  or  $a_7 = 1$  is possible.  $a_3 = 1$  implies  $M^2 - 2^e = 1$ . Hence  $M = 3$ ,  $e = 3$ , contradicting  $e \geq 5$ .  $a_3 = 1$  implies  $M^2 - 2^e = 1$ . Hence  $M = 3$ ,  $e = 3$ , contradicting  $e \geq 5$ .  $a_5 = 1$  implies  $M^4 - 3M^2 2^e + 2^{2e} = 1$  or equivalently,  $(M^2 - 3M^2 2^{e-1})^2 = 1 + 5 \cdot 2^{2e-2}$ . A number of the shape  $1 + 5 \cdot 2^{2e-2}$  can only be a square if  $2e - 2 = 4$ , i.e.  $e = 3$ , contradicting  $e \geq 5$ .  $a_7 = 1$  implies  $M^6 - 5M^4 \cdot 2^e + 6M^2 \cdot 2^{2e} - 2^{3e} = 1$ , hence  $M^6 \equiv 1 \pmod{2^e}$ . This implies  $M^2 \equiv 1 \pmod{2^e}$ . Since  $M^2 + D = 2^{2+e}$ , it also follows that  $M^2 < 4 \cdot 2^e$ . Hence  $M^2 \equiv 1 + \mu 2^e$  for some  $0 \leq \mu \leq 3$ . This can only occur if  $\mu = 1$ ,  $e = 3$  or  $\mu = 3$ ,  $e = 4$  both contradicting  $e \geq 5$ , and if  $\mu = 0$ , i.e.  $M = 1$ . If  $M = 1$ , however,  $1 - 5 \cdot 2^e + 6 \cdot 2^{2e} - 2^{3e} = 1$  must have a solution, which is impossible.
 
 (II)  $D > 2^{96}$ . From Corollary 1 of Theorem 1 it follows that  $2 + me < 435 + 10 \log D / \log 2$ . Together with  $e \geq (\log D / \log 2) - 2$  this implies
 
@@ -280,7 +280,9 @@ or
 
 (b)  $m - 2l \geq 51$ .
 
-Proof. We may assume that  $k \geq 3$ . Notice that  $2^l \geq y^2 - x^2 + 8 \geq 12x + 44 > 12\sqrt{8+D} + 44$  and since  $D \geq 17$ , this implies  $l \geq 7$ . Suppose  $l = 7$ . Then it follows from  $2^l > 12\sqrt{8+D} + 44$  that  $D \leq 41$ . The only value of  $D$  such that  $D \equiv 1 \pmod{8}$ ,  $D \leq 41$  and  $D + 2^l$  is a square, is  $D = 41$ . It is easily checked by Tables II and III that  $z^2 - 41 = 2^m$  with  $7 < m < 65$  has no solutions. From now on we may assume that  $l \geq 8$ . Note that  $x, y$  and  $z$  are odd and that
+Proof. We may assume that  $k \geq 3$ . Notice that  $2^l \geq y^2 - x^2 + 8 \geq 12x + 44 > 12\sqrt{8+D} + 44$  and since  $D \geq 17$ , this implies  $l \geq 7$ . Suppose  $l = 7$ . Then it follows from  $2^l > 12\sqrt{8+D} + 44$  that  $D \leq 41$ . The only value of  $D$  such that  $D \equiv 1 \pmod{8}$ ,  $D \leq 41$  and  $D + 2^l$  is a square, is  $D = 41$ . It is easily checked by Tables II and III that  $z^2 - 41 = 2^m$  with  $7 < m < 65$  has no solutions. From now on we may assume that  $l \geq 8$ .
+
+Note that  $x, y$  and  $z$  are odd and that
 
 $$\frac{y - x}{2} \frac{y + x}{2} = 2^{l-2} - 2^{k-2} \quad \text{and} \quad \frac{z - y}{2} \frac{z + y}{2} = 2^{m-2} - 2^{l-2}.$$
 
@@ -288,9 +290,7 @@ Notice that  $2^{k-2}$  divides either  $(y - x)/2$  or  $(y + x)/2$  and that  
 
 $$uv = 2^{l-2} - 2^{k-2} \quad \text{and} \quad \alpha(\alpha \cdot 2^{l-2} + \varepsilon(u + v)) = 2^{m-l} - 1,$$
 
-where  $\varepsilon \in \{-1, 1\}$  is determined by  $z \equiv \varepsilon y \pmod{4}$ . Notice that
-
- $(u-3)(v-3) \geq 0$ , since  $v > u \geq 3$  and hence  $u+v \leq \frac{1}{2}uv+3 = \frac{1}{2}(2^{l-2}-2^{l-2})+3 \leq \frac{1}{2}(2^{l-2}+7)$ . It follows from (4) that  $a$  is odd and
+where  $\varepsilon \in \{-1, 1\}$  is determined by  $z \equiv \varepsilon y \pmod{4}$ . Notice that $(u-3)(v-3) \geq 0$ , since  $v > u \geq 3$  and hence  $u+v \leq \frac{1}{2}uv+3 = \frac{1}{2}(2^{l-2}-2^{l-2})+3 \leq \frac{1}{2}(2^{l-2}+7)$ . It follows from (4) that  $a$  is odd and
 
 $$(5) \quad e(u+v) = \frac{2^{m-l}-1}{a} - a \cdot 2^{l-2} = \frac{(2^r - a^2)2^{l-2} - 1}{a},$$
 
@@ -440,9 +440,7 @@ Proof. By Theorem 3 it suffices to prove that a type I equation has at most four
 
 $$\sqrt{1 + z^2 - 6z} = \sqrt{1 + z^2 - 2z - 4z} = (1 - z) \sqrt{1 - 4 \frac{z}{(1 - z)^2}}.$$
 
-Since both  $z/(1 - z)^2 = z + 2z^2 + \dots$  and  $\sqrt{1 - 4t} = 1 - 2t + \dots$  are power series with integer coefficients, our assertion follows. Furthermore  $\sqrt{1 + z^2 - 6z} = \sum_{r=0}^{\infty} a_r z^r$  is an analytic function in the complex plane with the
-
-real cut  $[3 - 2\sqrt{2}, 3 + 2\sqrt{2}]$  deleted. This function can be chosen to have value 1 for  $z = 0$ . For  $0 < \varrho < 3 - 2\sqrt{2}$  we have
+Since both  $z/(1 - z)^2 = z + 2z^2 + \dots$  and  $\sqrt{1 - 4t} = 1 - 2t + \dots$  are power series with integer coefficients, our assertion follows. Furthermore  $\sqrt{1 + z^2 - 6z} = \sum_{r=0}^{\infty} a_r z^r$  is an analytic function in the complex plane with the real cut  $[3 - 2\sqrt{2}, 3 + 2\sqrt{2}]$  deleted. This function can be chosen to have value 1 for  $z = 0$ . For  $0 < \varrho < 3 - 2\sqrt{2}$  we have
 
 $$a_r = \frac{1}{2\pi i} \int_{|z|=\varrho} \frac{\sqrt{1+z^2} - 6z}{z^{r+1}} dz.$$
 
@@ -532,7 +530,7 @@ and since  $n_1 \geq \frac{2}{3}\lambda - \frac{1}{3}$ , this is bounded by
 
 $$\frac{1}{4} \frac{|A|}{w^{1/2}} \left(\frac{w}{2^{2-\epsilon}A^2}\right)^{1/3} (2^{\frac{5}{2}(2-\epsilon)} |A|^{7/2}/w)^{2\lambda/3} < \frac{1}{4} (|A|/2^{2-\epsilon}w^{1/3})^{1/3} < \frac{1}{4}.$$
 
-Since  $n = 2n_1 + \lambda$ ,  $n_1 \leq \frac{1}{2}\lambda + \frac{4}{3}$  and  $\lambda \geq 9$ , we see that  $n > 3n_1$ . So Lemma 5 can be applied, which yields  $\binom{n}{n_1} < \frac{1}{2} \cdot 2^{0.92n}$ . From  $w > \max\{|A|^{7/2}, 2^7\}$  it follows that  $|A/w| < \min\{|A|^{-5/2}, |A|2^{-7}\} \leq 2^{-5}$ . Combining these estimates we find  $\binom{n}{n_1} (1 + |A|/2w)^{n_2+1} < 2^{n-1}$  and by inequality (20),
+Since  $n = 2n_1 + \lambda$ ,  $n_1 \leq \frac{1}{2}\lambda + \frac{4}{3}$  and  $\lambda \geq 9$ , we see that  $n > 3n_1$ . So Lemma 5 can be applied, which yields  $\binom{n}{n_1} < \frac{1}{2} \cdot 2^{0.92n}$ . From  $w > \max\{|A|^{7/2}, 2^7\}$  it follows that  $|A/w| < \min\{|A|^{-5/2}, |A|2^{-7}\} \leq 2^{-5}$ . Combining these estimates we find  $\binom{n}{n_1} (1 + |A/2w|)^{n_2+1} < 2^{n-1}$  and by inequality (20),
 
 $$|A| < (2^{2-\epsilon}w)^{n_1} 2^{n-1}.$$
 
@@ -645,7 +643,7 @@ Table III. Binary expansion of  $\sqrt{2}$
 - [3] L. Bieberbach, *Theorie der gewöhnlichen Differentialgleichungen*, 2. Auflage, Grundlehren Math. Wiss., Springer Verlag, Berlin 1965, 210 pp.
 - [4] J. Browkin and A. Schinzel, *On the equation  $2^n - D = y^2$* , Bull. Acad. Polon. Sci., Sér. Sci. Math. Astronom. Phys. 8 (1960), pp. 311–318.
 - [5] A. R. Forsyth, *Lehrbuch der Differentialgleichungen*, 2 Auflage, Vieweg Verlag, Braunschweig 1912, 213 pp.
-- [6] H. Hasse, *Über eine diphantische Gleichung von Ramanujan–Nagell und ihre Verallgemeinerung*, Nygoya Math.-I. 27 (1966), pp. 77–102.
+- [6] H. Hasse, *Über eine diphantische Gleichung von Ramanujan-Nagell und ihre Verallgemeinerung*, Nygoya Math.-I. 27 (1966), pp. 77–102.
 - [7] A. Schinzel, *On two theorems of Gelfond and some of their applications*, Acta Arith. 13 (1967), pp. 177–236.
 - [8] C. L. Siegel, *Die Gleichung  $ax^n - by^n = c$* , Math. Ann. 114 (1937), pp. 57–68.
 - [9] *Handbook of Mathematical Functions*, ed. by M. Abramowitz and I. A. Stégun, Dover Publ., New York 1964, pp. 556–566.

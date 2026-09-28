@@ -42,13 +42,11 @@ Let  $\alpha, \rho \in \mathbb{R}$  be such that  $\alpha$  is irrational. The *
 
 $$c_{\alpha, \rho}(n) = \lfloor \alpha(n+1) + \rho \rfloor - \lfloor \alpha n + \rho \rfloor - \lfloor \alpha \rfloor.$$
 
-When  $\rho = 0$ , we call  $\mathbf{c}_{\alpha, 0}$  the **characteristic word** of slope  $\alpha$ . Sturmian words and their combinatorical properties have been studied extensively. We refer the reader to the survey by Berstel and Séébold [Lot02, Chapter 2]. Note that  $\mathbf{c}_{\alpha, \rho}$  can be understood as a function from  $\mathbb{N}$  to  $\{0, 1\}$ . Let  $\mathcal{L}$  be the signature<sup>1</sup> of the first-order logical theory  $\text{FO}(\mathbb{N}, <, +, 0, 1)$  and denote by  $\mathcal{L}_c$  the signature obtained by adding a single unary function symbol  $c$  to  $\mathcal{L}$ . Now let  $\mathcal{N}_{\alpha, \rho}$  be the  $\mathcal{L}_c$ -structure  $(\mathbb{N}, <, +, 0, 1, n \mapsto c_{\alpha, \rho}(n))$ , where we expand Presburger arithmetic by a Sturmian word interpreted as a unary function. The main result of this paper is the decidability of the theory of the collection of such expansions. Set  $\mathbf{Irr} := (0, 1) \setminus \mathbb{Q}$ . Let  $\mathcal{K}_{\text{sturmian}} := \{\mathcal{N}_{\alpha, \rho} : \alpha \in \mathbf{Irr}, \rho \in \mathbb{R}\}$ , and let  $\mathcal{K}_{\text{char}} := \{\mathcal{N}_{\alpha, 0} : \alpha \in \mathbf{Irr}\}$ .
+When  $\rho = 0$ , we call  $\mathbf{c}_{\alpha, 0}$  the **characteristic word** of slope  $\alpha$ . Sturmian words and their combinatorical properties have been studied extensively. We refer the reader to the survey by Berstel and Séébold [Lot02, Chapter 2]. Note that  $\mathbf{c}_{\alpha, \rho}$  can be understood as a function from  $\mathbb{N}$  to  $\{0, 1\}$ . Let  $\mathcal{L}$  be the signature[^1] of the first-order logical theory  $\text{FO}(\mathbb{N}, <, +, 0, 1)$  and denote by  $\mathcal{L}_c$  the signature obtained by adding a single unary function symbol  $c$  to  $\mathcal{L}$ . Now let  $\mathcal{N}_{\alpha, \rho}$  be the  $\mathcal{L}_c$ -structure  $(\mathbb{N}, <, +, 0, 1, n \mapsto c_{\alpha, \rho}(n))$ , where we expand Presburger arithmetic by a Sturmian word interpreted as a unary function. The main result of this paper is the decidability of the theory of the collection of such expansions. Set  $\mathbf{Irr} := (0, 1) \setminus \mathbb{Q}$ . Let  $\mathcal{K}_{\text{sturmian}} := \{\mathcal{N}_{\alpha, \rho} : \alpha \in \mathbf{Irr}, \rho \in \mathbb{R}\}$ , and let  $\mathcal{K}_{\text{char}} := \{\mathcal{N}_{\alpha, 0} : \alpha \in \mathbf{Irr}\}$ .
 
-<sup>1</sup>In model theory this is usually called (or identified with) the language of the theory. However, here this conflicts with the convention of calling an arbitrary set of words a language.
+**Theorem A.** *The first-order logical theories[^2]  $\text{FO}(\mathcal{K}_{\text{sturmian}})$  and  $\text{FO}(\mathcal{K}_{\text{char}})$  are decidable.*
 
-**Theorem A.** *The first-order logical theories<sup>2</sup>  $\text{FO}(\mathcal{K}_{\text{sturmian}})$  and  $\text{FO}(\mathcal{K}_{\text{char}})$  are decidable.*
-
-So far, decidability was only known for individual  $\text{FO}(\mathcal{N}_{\alpha,\rho})$ , and only for very particular  $\alpha$ . By [HT18] the logical theory  $\text{FO}(\mathcal{N}_{\alpha,0})$  is decidable when  $\alpha$  is a quadratic irrational<sup>3</sup>. Moreover, if the continued fraction of  $\alpha$  is not computable, it can be seen rather easily that  $\text{FO}(\mathcal{N}_{\alpha,0})$  is undecidable.
+So far, decidability was only known for individual  $\text{FO}(\mathcal{N}_{\alpha,\rho})$ , and only for very particular  $\alpha$ . By [HT18] the logical theory  $\text{FO}(\mathcal{N}_{\alpha,0})$  is decidable when  $\alpha$  is a quadratic irrational[^3]. Moreover, if the continued fraction of  $\alpha$  is not computable, it can be seen rather easily that  $\text{FO}(\mathcal{N}_{\alpha,0})$  is undecidable.
 
 Theorem A is rather powerful, as it allows to automatically decide combinatorial statements about all Sturmian words. Consider the  $\mathcal{L}_c$ -sentence  $\varphi$ 
 
@@ -69,10 +67,6 @@ As observed in [Hie16], there are examples of non-quadratic irrationals  $\alpha
 Indeed, we will even prove a substantial generalization of Theorem B. For each  $\mathcal{L}_{m,a}$ -sentence  $\varphi$ , we set  $M_\varphi := \{\alpha \in \mathbf{Irr} : \mathcal{R}_\alpha \models \varphi\}$ . Let  $\mathbf{Irr}_{quad}$  be the set of all quadratic irrational real numbers in  $\mathbf{Irr}$ . Define
 
 $$\mathcal{M} := (\mathbf{Irr}, <, (M_\varphi)_\varphi, (q)_{q \in \mathbf{Irr}_{quad}})$$
-
-<sup>2</sup>Given a signature  $\mathcal{L}_0$  and a class  $\mathcal{K}$  of  $\mathcal{L}_0$ -structures, the first-order logical theory of  $\mathcal{K}$  is defined as the set of all  $\mathcal{L}_0$ -sentences that are true in all structures in  $\mathcal{K}$ . This theory is denoted by  $\text{FO}(\mathcal{K})$ .
-
-<sup>3</sup>A real number is **quadratic** if it is the root of a quadratic equation with integer coefficients.
 
 to be the expansion of the dense linear order  $(\mathbf{Irr}, <)$  by predicates for  $M_\varphi$  for each  $\mathcal{L}_{m,a}$ -sentence  $\varphi$ , and constant symbols for each quadratic irrational real number in  $\mathbf{Irr}$ .
 
@@ -121,9 +115,9 @@ $$\{s \in (\Sigma^\omega)^m : \forall t \in (\Sigma^\omega)^n (s, t) \in W\}$$
 
 is also  $\omega$ -regular.
 
-The proof of Theorem 4.1 will utilize a few other related types of automaton. A **finite automaton** has the same internal structure as a Büchi automaton i.e. is also a quintuple  $\mathcal{A} = (Q, \Sigma, \Delta, I, F)$  with the same restrictions, but it takes a finite word  $\sigma \in \Sigma^*$  as input. In the case of a finite automaton, runs are finite sequences instead of infinite sequences but otherwise follow the same rule on transitions. We say that  $\sigma$  **is accepted by**  $\mathcal{A}$  in this case if there is a run of  $\sigma$  such that  $s|_{\sigma|} \in F$ .
+The proof of Theorem 4.1 will utilize a few other related types of automaton. A **finite automaton** has the same internal structure as a Büchi automaton i.e. is also a quintuple  $\mathcal{A} = (Q, \Sigma, \Delta, I, F)$  with the same restrictions, but it takes a finite word  $\sigma \in \Sigma^*$  as input. In the case of a finite automaton, runs are finite sequences instead of infinite sequences but otherwise follow the same rule on transitions. We say that  $\sigma$  **is accepted by**  $\mathcal{A}$  in this case if there is a run of  $\sigma$  such that  $s_{|\sigma|} \in F$ .
 
-We will also refer to **general** finite and Büchi automata. These are the same as finite and Büchi automata, respectively, but where  $\Sigma$  is no longer required to be a finite alphabet. Note that  $Q$  is still finite in these cases; therefore  $\Delta$ , viewed as a directed multigraph on  $Q$ , still has finitely many vertices but may have infinitely many arrows between the same pair of vertices. General finite and Büchi automata are not often considered, as they do not have the same computability properties<sup>4</sup>, but they may sometimes be converted into “equivalent” finite and Büchi automata, as we will see in Section 4.
+We will also refer to **general** finite and Büchi automata. These are the same as finite and Büchi automata, respectively, but where  $\Sigma$  is no longer required to be a finite alphabet. Note that  $Q$  is still finite in these cases; therefore  $\Delta$ , viewed as a directed multigraph on  $Q$ , still has finitely many vertices but may have infinitely many arrows between the same pair of vertices. General finite and Büchi automata are not often considered, as they do not have the same computability properties[^4], but they may sometimes be converted into “equivalent” finite and Büchi automata, as we will see in Section 4.
 
 **2.1.  $\omega$ -regular structures.** Let  $\mathcal{U} = (U; R_1, \dots, R_m)$  be a structure, where  $U$  is a non-empty set and  $R_1, \dots, R_m$  are relations on  $U$ . We say  $\mathcal{U}$  is  $\omega$ -**regular** if its domain and its relations are  $\omega$ -regular.
 
@@ -132,8 +126,6 @@ Büchi’s theorem [Büc62] on the decidability of the monadic second-order theo
 **Fact 2.2.** Let  $\mathcal{U}$  be an  $\omega$ -regular structure. Then the theory  $\text{FO}(\mathcal{U})$  is decidable.
 
 In this paper, we will consider families of  $\omega$ -regular structures that are uniform in the following sense. Fix  $m \in \mathbb{N}$  and a map  $\text{ar} : \{1, \dots, m\} \rightarrow \mathbb{N}$ . Let  $Z$  be a set and for  $z \in Z$  let  $\mathcal{U}_z$  be a structure  $(U_z; R_{1,z}, \dots, R_{m,z})$  such that  $R_{i,z} \subseteq U_z^{\text{ar}(i)}$ . We say that  $(\mathcal{U}_z)_{z \in Z}$  is a **uniform family of  $\omega$ -regular structures** if
-
-<sup>4</sup>To see why, consider e.g. a generalized Büchi automaton recognizing words over  $\mathbb{N}$  consisting of a single initial state  $q_0$  and a single final state  $q_1$  such that there is a noncomputable set  $S \subseteq \mathbb{N}$  with  $\Delta = \{(q_0, s, q_1) : s \in S\}$ .
 
 - •  $\{(z, y) : y \in U_z\}$  is  $\omega$ -regular,
 - •  $\{(z, y_1, \dots, y_{ar(i)}) : (y_1, \dots, y_{ar(i)}) \in R_{i,z}\}$  is  $\omega$ -regular for each  $i \in \{1, \dots, m\}$ .
@@ -389,9 +381,7 @@ Similarly, we define  $O_v : A_v \rightarrow I_{\alpha(v)}$  to be the function 
 
 *Proof.* We first consider injectivity. By Fact 2.6 and Fact 2.7 a number in  $\mathbb{N}$  or in  $I_{\alpha(v)}$  only has one  $\alpha(v)$ -Ostrowski representation. So we only need to explain why such a representation will only have one encoding in  $A_v^{\text{fin}}$  (respectively  $A_v$ ). This follows from the uniqueness of binary representations up to the length of the representation, and from the fact that the requirement of having the  $\#$  symbols aligned with  $v$  determines the length of each binary-encoded coefficient.
 
-For surjectivity we only need to explain why an  $\alpha(v)$ -Ostrowski representation can always be encoded into a string in  $A_v^{\text{fin}}$  (respectively  $A_v$ ). It suffices to show that the requirement of
-
-having the  $\#$  symbols aligned with  $v$  will never result in needing to fit the binary encoding of a number into too few symbols, i.e., that it will never result in having to encode a natural number  $n$  in binary in fewer than  $1 + \lfloor \log_2 n \rfloor$  symbols. Since the function  $1 + \lfloor \log_2 n \rfloor$  is monotone increasing, we can encode any natural number below  $n$  in  $k$  symbols if we can encode  $n$  in binary in  $k$  symbols. However, by Fact 2.6 and Fact 2.7, the coefficients in an  $\alpha(v)$ -Ostrowski representation never exceed the corresponding coefficients in the continued fraction for  $\alpha(v)$ , i.e.,  $b_n \leq a_n$ .  $\square$ 
+For surjectivity we only need to explain why an  $\alpha(v)$ -Ostrowski representation can always be encoded into a string in  $A_v^{\text{fin}}$  (respectively  $A_v$ ). It suffices to show that the requirement of having the  $\#$  symbols aligned with  $v$  will never result in needing to fit the binary encoding of a number into too few symbols, i.e., that it will never result in having to encode a natural number  $n$  in binary in fewer than  $1 + \lfloor \log_2 n \rfloor$  symbols. Since the function  $1 + \lfloor \log_2 n \rfloor$  is monotone increasing, we can encode any natural number below  $n$  in  $k$  symbols if we can encode  $n$  in binary in  $k$  symbols. However, by Fact 2.6 and Fact 2.7, the coefficients in an  $\alpha(v)$ -Ostrowski representation never exceed the corresponding coefficients in the continued fraction for  $\alpha(v)$ , i.e.,  $b_n \leq a_n$ .  $\square$
 
 **Definition 3.13.** Let  $v \in R$ . We write  $\mathbf{0}_v$  for  $Z_v^{-1}(0)$ , and  $\mathbf{1}_v$  for  $Z_v^{-1}(1)$ .
 
@@ -506,7 +496,7 @@ $$\oplus^{\text{fin}} = \{(v, s_1, s_2, s_3) \in X : s_1, s_2, s_3 \in A_v^{\tex
 
 and hence  $\omega$ -regular.  $\square$ 
 
-The automaton constructed above has 82 states<sup>5</sup>. Using our software Pecan, we can formally check that this automaton recognizes the set in Theorem 4.1. Following a strategy already used in Mousavi, Schaeffer, and Shallit [MSS16, Remark 2.1] we check that our adder satisfies the standard inductive definition of addition on the natural numbers; that is, for all  $x, y \in \mathbb{N}$ 
+The automaton constructed above has 82 states[^5]. Using our software Pecan, we can formally check that this automaton recognizes the set in Theorem 4.1. Following a strategy already used in Mousavi, Schaeffer, and Shallit [MSS16, Remark 2.1] we check that our adder satisfies the standard inductive definition of addition on the natural numbers; that is, for all  $x, y \in \mathbb{N}$ 
 
 $$\begin{aligned} 0 + y &= y \\ s(x) + y &= s(x + y) \end{aligned}$$
 
@@ -539,8 +529,6 @@ Theorem ("Addition inductive case (s(x) + y = s(x + y)).", {
   ∀a. ∀x, y, z, u, v. if (bco_succ(a, u, x) ∧ bco_succ(a, v, z))
     then (bco_adder(a, x, y, z) iff bco_adder(a, u, y, v)) }).
 ```
-
-<sup>5</sup>Schmitthenner [Sch23] constructs an Büchi automaton with just 24 states accepting the same language.
 
 In the above code
 
@@ -674,7 +662,9 @@ To see this, observe that by Lemma 5.4
 
 $$O_v(s) + \alpha(v)i \equiv O_v(s) + O_v(\mathbf{i}_v) \equiv O_v(t) \pmod{1}.$$
 
-Since  $O_v(t) - i\alpha(v) \in I_{\alpha(v)}$ , we know that  $O_v(s) = O_v(t) - i\alpha(v) \leq 0$ . Therefore  $O_v(s) \preceq \mathbf{0}_v$ .  $\square$ 
+Since  $O_v(t) - i\alpha(v) \in I_{\alpha(v)}$ , we know that  $O_v(s) = O_v(t) - i\alpha(v) \leq 0$ .
+
+Therefore  $O_v(s) \preceq \mathbf{0}_v$ .  $\square$ 
 
 *Proof of Lemma 5.2.* Define  $B \subseteq A^{\text{fin}}$  to be  $\{(v, s) \in A^{\text{fin}} : s \preceq_v \mathbf{0}_v\}$ . Clearly,  $B$  is  $\omega$ -regular. We now define  $\prec^B$  and  $\oplus^B$  such that for each  $v \in R$ , the structure  $(B_v, \prec^B, \oplus^B)$  is isomorphic to  $(\mathbb{N}, <, +)$  under the map  $g_v$  defined as  $g_v(s) = \alpha(v)Z_v(s) - O_v(s)$ .
 
@@ -855,10 +845,10 @@ In the following, we assume that  $a$  is irrational and  $i, j, k, n, m, p, s$ 
 
 ```
 Let a is bco_standard.
-Let i,j,k,n,m,p,s are ostrowski(a).
+Let i, j, k, n, m, p, s are ostrowski(a).
 ```
 
-Here `bco_standard` is a data type for real numbers encoded using #-binary coding. Then `ostrowski(a)` determines the Ostrowski numeration system used for the variables  $i, j, k, n, m, p$  and  $s$ . Pecan allows the use of Unicode characters such as  $\exists$ ,  $\forall$ ,  $\neg$  and  $\wedge$ , and we will use these here for readability. Of course, Pecan also supports writing `exists`, `forall`, `!` and `and` for the same operations. We write  $c_{a,0}(i)$  as `$C[i]` in Pecan.
+Here `bco_standard` is a data type for real numbers encoded using #-binary coding. Then `ostrowski(a)` determines the Ostrowski numeration system used for the variables  $i, j, k, n, m, p$  and  $s$ . Pecan allows the use of Unicode characters such as  $\exists, \forall, \neg$  and  $\wedge$ , and we will use these here for readability. Of course, Pecan also supports writing `exists`, `forall`, `!` and `and` for the same operations. We write  $c_{a,0}(i)$  as `$C[i]` in Pecan.
 
 Let  $w^R$  denote the reversal of a word  $w$ . We say a word  $w$  is a **palindrome** if  $w = w^R$ .
 
@@ -868,9 +858,9 @@ Let  $w^R$  denote the reversal of a word  $w$ . We say a word  $w$  is a **pali
 
 ```
 Theorem ("Balanced", {
-  ∀a. ~(∃i,n. palindrome(a,i,n) ∧
-          (∃j. factor_len(a,i,n,j) ∧ $C[j-1] = 0 ∧ $C[j+n] = 0) ∧
-          (∃k. factor_len(a,i,n,k) ∧ $C[k-1] = 1 ∧ $C[k+n] = 1))
+  ∀a. ¬(∃i,n. palindrome(a,i,n) ∧
+            (∃j. factor_len(a,i,n,j) ∧ $C[j-1] = 0 ∧ $C[j+n] = 0) ∧
+            (∃k. factor_len(a,i,n,k) ∧ $C[k-1] = 1 ∧ $C[k+n] = 1))
 }).
 ```
 
@@ -885,7 +875,7 @@ The resulting automaton has 4941 states and 35776 edges, and takes 117.78 second
 
 ```
 Theorem ("Aperiodic", {
-  ∀a. ∀p. if p > 0 then ~eventually_periodic(a, p)
+  ∀a. ∀p. if p > 0 then ¬eventually_periodic(a, p)
 }).
 ```
 
@@ -903,19 +893,20 @@ We then define the **first** right special factor, which is the first occurrence
 
 ```
 first_right_special_factor(a,i,n) := special_factor(a,i,n)
+  ∧ ∀j. if (j>0 ∧ factor_len(a,j,n,i)) then i<=j
 ```
 
-We then check that each of these right special factors is equal to  $c_{a,0}[1..n + 1]^R$ , which also proves the uniqueness. The predicate `reverse_factor(a,i,j,1)` checks that  $c_{a,0}[i..j] = c_{a,0}[k + 1..l + 1]^R$ , where  $j - i = l - k$ . Then Pecan confirms:
+We then check that each of these right special factors is equal to  $c_{a,0}[1..n+1]^R$ , which also proves the uniqueness. The predicate `reverse_factor(a,i,j,1)` checks that  $c_{a,0}[i..j] = c_{a,0}[k+1..l+1]^R$ , where  $j-i=l-k$ . Then Pecan confirms:
 
 ```
-Theorem ("The unique special factor of length  $n$  is  $C[1..n+1]^{R^n}$ , {
-  ∀a. ∀i,n.
+Theorem ("The unique special factor of length n is C[1..n+1]^R", {
+∀a. ∀i,n.
   if i > 0 ∧ first_right_special_factor(a,i,n) then
     reverse_factor(a,i,i+n,n)
 }).
 ```
 
-Another characterization of Sturmian words due to Droubay and Pirillo [DP99, Theorem 5] is that a word is Sturmian if and only if it contains exactly one palindrome of length  $n$  if  $n$  is even, and exactly two palindromes of length  $n$  if  $n$  is odd. We prove the forward direction below.
+□Another characterization of Sturmian words due to Droubay and Pirillo [DP99, Theorem 5] is that a word is Sturmian if and only if it contains exactly one palindrome of length  $n$  if  $n$  is even, and exactly two palindromes of length  $n$  if  $n$  is odd. We prove the forward direction below.
 
 **Theorem 7.3** [DP99, Proposition 6]. *For every  $n \in \mathbb{N}$ ,  $c_{a,0}$  contains exactly one palindrome of length  $n$  if  $n$  is even, and exactly two palindromes of length  $n$  if  $n$  is odd.*
 
@@ -923,7 +914,7 @@ Another characterization of Sturmian words due to Droubay and Pirillo [DP99, The
 
 ```
 first_palindrome(a, i, n) := palindrome(a, i, n) ∧
-  ∀ j. if j > 0 ∧ factor_len(a,j,n,i) then i <= j
+  ∀j. if j > 0 ∧ factor_len(a,j,n,i) then i <= j
 ```
 
 The resulting automaton has 247 states and 1281 edges. The following states the theorem, and Pecan proves it in 428.85 seconds.
@@ -931,20 +922,20 @@ The resulting automaton has 247 states and 1281 edges. The following states the 
 ```
 Theorem ("", {
 ∀a. ∀n. (
-if even(n) ∧ n > 0 then
+  if even(n) ∧ n > 0 then
     ∃i. ∀k. first_palindrome(a,k,n) iff i = k ) ∧ (
-if odd(n) then
-    ∃i,j. i < j ∧ ∀k. first_palindrome(a,k,n) iff (i = k ∨ j = k)
-) }).
+    if odd(n) then
+      ∃i,j. i < j ∧ ∀k. first_palindrome(a,k,n) iff (i = k ∨ j = k)
+  ) }).
 ```
 
-**7.2. Powers.** Next, we prove the follow results about powers of Sturmian words. A finite nonempty subword  $x$  of  $a$  (finite or  $\omega$ ) word  $w$  is a  $n$ -th **power** if  $x = y^n$  for some finite word  $y$ . We call a 2nd power a **square**, and a 3rd power a **cube**.
+□**7.2. Powers.** Next, we prove the follow results about powers of Sturmian words. A finite nonempty subword  $x$  of a (finite or  $\omega$ ) word  $w$  is a  $n$ -th **power** if  $x = y^n$  for some finite word  $y$ . We call a 2nd power a **square**, and a 3rd power a **cube**.
 
 Using Pecan, we construct an automaton recognizing the following property, stating that there is a square of length  $n$  starting at  $c_{a,0}(i)$ :
 
 ```
 square(a, i, n) := n > 0 ∧ i > 0
-                                        ∧ ∀ j. i <= j ∧ j < i + n ∧ $C[j]=$C[j+n].
+                                ∧ ∀ j. i <= j ∧ j < i + n ∧ $C[j]=$C[j+n].
 ```
 
 The resulting automaton has 80 states and 400 edges. All characteristic Sturmian words contain such a square, as Pecan proves in 0.02 seconds:
@@ -960,7 +951,8 @@ Of course, it is easy to see all binary words of length at least four contain sq
 *Proof.* Using Pecan and the automaton for squares that we constructed earlier, we prove the following theorem, which takes 0.40 seconds.
 
 ```
-Theorem ("", {∀a. ∀j,n. ∃m. m> n ∧ square(a, j, m)}).
+Theorem ("", {∀a. ∀j,n. ∃m. m> n ∧ square(a, j, m)
+}).
 ```
 
 □Furthermore, we can use an automaton recognizing squares to efficiently build automata recognizing higher-powers. Indeed, we ask Pecan to construct an automaton recognizing the following property that there is a cube of length  $n$  starting at  $c_{a,0}(i)$ , as follows:
@@ -1160,6 +1152,8 @@ $$\left\{ (a, x, y) : x, y \in A_a^{\text{fin}}, x = \#x_1 \# x_2 \# \cdots, y =
 
 which we call **ost\_equiv**(**a**, **x**, **y**). The **lazy\_ostrowski**(**a**, **n**) automaton checks whether **n** is a valid lazy **a**-Ostrowski representation. These automata allow us to convert between the two systems.
 
+To define  $A(n)$ , we break it up into smaller pieces; first, we wish to recognize the set
+
 $$B(n) = \{iq_j : 1 \leq j \leq b_{j+1} \text{ and } 0 \leq j \leq N\}.$$
 
 For each  $x \in (\#(0|1)^*)^\omega$ , denote by  $|x|_{\text{fin}}$  the length of the longest prefix  $y$  of  $x$  such that  $x = yz$  where  $z \in (\#0^*)^\omega$ , or  $\infty$  if there is no such prefix. We then create the following automata:
@@ -1233,7 +1227,7 @@ Hence
 
 $$\mathcal{S}_\alpha \models \psi \text{ if and only if } \alpha \text{ is not quadratic.}$$
 
-Consider  $U = (Q, \Sigma, \sigma_1, \delta, q_1, q_2)$  be the universal 1-tape Turing machine with 8 states and 4 symbols as defined by Neary and Woods [NW06]. By the proof of [HNP21, Theorem 7.1]<sup>6</sup>, given an input  $x \in \Sigma^*$ , there is an  $\mathcal{L}_{m,\lambda}$ -sentence  $\varphi_x$  such that for every non-quadratic  $\alpha$ 
+Consider  $U = (Q, \Sigma, \sigma_1, \delta, q_1, q_2)$  be the universal 1-tape Turing machine with 8 states and 4 symbols as defined by Neary and Woods [NW06]. By the proof of [HNP21, Theorem 7.1][^6], given an input  $x \in \Sigma^*$ , there is an  $\mathcal{L}_{m,\lambda}$ -sentence  $\varphi_x$  such that for every non-quadratic  $\alpha$ 
 
 $$\mathcal{S}_\alpha \models \varphi_x \text{ if and only if } U \text{ halts on input } x.$$
 
@@ -1241,9 +1235,7 @@ Combining this, we have that given an input  $x \in \Sigma^*$
 
 $$\text{FO}(\mathcal{K}_\lambda) \models \psi \rightarrow \varphi_x \text{ if and only if } U \text{ halts on input } x.$$
 
-<sup>6</sup>In [HNP21] it is only stated that for every non-quadratic  $\alpha$  we can find such an  $\mathcal{L}_{m,\lambda}$ -sentence  $\varphi_x$ . However, it is clear from the given construction that the sentence does not depend on the particular  $\alpha$ .
-
-Thus  $\text{FO}(\mathcal{K}_\lambda)$  is undecidable. □
+Thus  $\text{FO}(\mathcal{K}_\lambda)$  is undecidable.  $\square$ 
 
 Let  $\mathcal{K}_q$  be the class of all  $\mathcal{L}_{m,a}$ -structures  $\mathcal{R}_\alpha$  with  $\alpha \in \mathbf{Irr}$  quadratic, and similarly, let  $\mathcal{K}_{\lambda,q}$  be the class of all  $\mathcal{L}_{m,\lambda}$ -structures  $\mathcal{S}_\alpha$  with  $\alpha \in \mathbf{Irr}$  quadratic. We leave it as an open question whether the theories  $\text{FO}(\mathcal{K}_q)$  and  $\text{FO}(\mathcal{K}_{\lambda,q})$  are decidable. It is unlikely that that decidability of the latter theory could be deduced from the decidability of the theory  $\text{FO}(\mathcal{K}_q)$ , because the definition of multiplication by  $\sqrt{d}$  in the proof of [Hie19, Theorem D] depends on  $d$ .
 
@@ -1318,3 +1310,15 @@ Better results are likely obtainable when dropping the order relation. For  $\al
 - [Sch23] Fabian Schmitthenner. Decidability Questions in Ostrowski Numeration Systems, 2023. Thesis (Bachelor)–University of Bonn. URL: <https://www.math.uni-bonn.de/people/phierony/Schmitthenner.pdf>.
 - [Sem83] Aleksei L. Semenov. Logical theories of one-place functions on the natural number series. *Izv. Akad. Nauk SSSR Ser. Mat.*, 47(3):623–658, 1983.
 - [Sko31] Thoralf Skolem. Über einige Satzfunktionen in der Arithmetik. *Skr. Norske Vidensk. Akad., Oslo, Math.-naturwiss. Kl.*, 7:1–28, 1931.
+
+[^1]: In model theory this is usually called (or identified with) the language of the theory. However, here this conflicts with the convention of calling an arbitrary set of words a language.
+
+[^2]: Given a signature  $\mathcal{L}_0$  and a class  $\mathcal{K}$  of  $\mathcal{L}_0$ -structures, the first-order logical theory of  $\mathcal{K}$  is defined as the set of all  $\mathcal{L}_0$ -sentences that are true in all structures in  $\mathcal{K}$ . This theory is denoted by  $\text{FO}(\mathcal{K})$ .
+
+[^3]: A real number is **quadratic** if it is the root of a quadratic equation with integer coefficients.
+
+[^4]: To see why, consider e.g. a generalized Büchi automaton recognizing words over  $\mathbb{N}$  consisting of a single initial state  $q_0$  and a single final state  $q_1$  such that there is a noncomputable set  $S \subseteq \mathbb{N}$  with  $\Delta = \{(q_0, s, q_1) : s \in S\}$ .
+
+[^5]: Schmitthenner [Sch23] constructs an Büchi automaton with just 24 states accepting the same language.
+
+[^6]: In [HNP21] it is only stated that for every non-quadratic  $\alpha$  we can find such an  $\mathcal{L}_{m,\lambda}$ -sentence  $\varphi_x$ . However, it is clear from the given construction that the sentence does not depend on the particular  $\alpha$ .

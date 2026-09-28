@@ -12,18 +12,18 @@
   "source": {
     "name": "yu_han_2021_tams_arxiv_v1.pdf",
     "size": 882489,
-    "mtime_ns": 1790154592831858301,
+    "mtime_ns": 1790582607759211272,
     "pages": 47,
     "sha256": "a26107cf7d8b83cc442f3e85efb6a21a6e38a26bc44ac359ec805cb180b8acd4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2751d11851291838cb3820fb9cd0d94dcdf7541752dfc3bc9103224b699839a5",
+      "stamp": "24873d33e5a1372987d828a892ef12f9968fa638a87371f74b2c211a9f0bfb05",
       "sha256": "096c57f6a68f5af0ea884ddff9e6e247516b1f892b2ce802c07dd50fd1e43103"
     },
     "tex": {
-      "stamp": "df61bd845e5f124e52b1739e5b544edfee67dc2032f8039b2c685427b0b94943",
+      "stamp": "576a8f2c4dda896e8b3f0bccd6a484df2d3fbf5e50303f0008b3961a74630afc",
       "sha256": "597e4b989f574ef1b52af9df9e65f2ce52ef0d8666f5963f4fd40d8ff9bf86f8"
     }
   },

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:17.677204Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:25:41.517483Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "d537cc004b520110af0f70704814c427faa989980baa4fdcdb21286bdc452215",
+  "seed_sha256": "56c2647d3f71de804855e933f9cb4bc482af3531d9a258ca61b87976905030a8",
   "seed_origin": "auto",
   "scan": true,
   "ocr": false,
@@ -12,7 +12,7 @@
   "source": {
     "name": "beukers_1981_ramanujan_nagell.pdf",
     "size": 978388,
-    "mtime_ns": 1790154592543433702,
+    "mtime_ns": 1790582607042384269,
     "pages": 12,
     "sha256": "f18c4a097b0fdc45d7657c2ae9c9cf4410c39787cb5e47ce6b7b42b930471d07",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:41.517483Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 117.882,
+      "pages": 12,
+      "chars": 46924,
+      "sha256": "9271508b45e5409b155f58293dc228d69a2664d838ff1f00c25b7f4c4c90de88",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.7444294395678596,
+      "tokens": 8356
     },
     "marker": {
       "timestamp": "2026-09-23T10:46:53.610662Z",
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:46:53.578434Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:20:50.072994Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 455.0,
+      "seconds": 421.561,
       "pages": 12,
-      "chars": 42929,
-      "sha256": "d537cc004b520110af0f70704814c427faa989980baa4fdcdb21286bdc452215",
+      "chars": 42925,
+      "sha256": "56c2647d3f71de804855e933f9cb4bc482af3531d9a258ca61b87976905030a8",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 9128
+      "tokens": 9131
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:17.675241Z",

@@ -12,18 +12,18 @@
   "source": {
     "name": "adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf",
     "size": 658301,
-    "mtime_ns": 1790154592485737666,
+    "mtime_ns": 1790582606906399777,
     "pages": 52,
     "sha256": "36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "cdc0be34e37ba6085ed36fde46cec64c82836640f6df21307898bcd0e67c814f",
+      "stamp": "d1b2906e9607cfb9f5620e35bedf82097d6ed49200d8853b68e0eb79b8ec2d4d",
       "sha256": "cff7cc25eaa076c4012d0ea82729f4292bc91db393e9675f839e31a5a1ae669e"
     },
     "tex": {
-      "stamp": "cc19ff33fb9f9d56edcfd99fb7c33fa9c3e72f1c3ddf7761dbd614223c89403c",
+      "stamp": "0f31ef23730ff44ff275d5436bb0c9829a7671d1b923ed5216197eb415dd9a72",
       "sha256": "bf6908030a9ad0b7d03124bb3470083f8df3d379b37cce46674ee06a3c86d2f2"
     }
   },

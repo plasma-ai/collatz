@@ -20,13 +20,11 @@ $$(1.1) \quad \mathcal{E} = \alpha_1^{b_1} \cdots \alpha_n^{b_n}$$
 
 with  $b_1, \dots, b_n$  being rational integers and  $\mathcal{E} \neq 1$ .
 
-Write  $K_{\mathfrak{p}}$  for the completion of  $K$  with respect to the exponential valuation  $\text{ord}_{\mathfrak{p}}$ ; and the completion of  $\text{ord}_{\mathfrak{p}}$  will be denoted again by  $\text{ord}_{\mathfrak{p}}$ . Now let  $\overline{\mathbb{Q}}_p$  be an algebraic closure of  $\mathbb{Q}_p$  and  $\mathbb{C}_p$  the completion of  $\overline{\mathbb{Q}}_p$  with respect to the valuation of  $\overline{\mathbb{Q}}_p$ ,
+Write  $K_{\mathfrak{p}}$  for the completion of  $K$  with respect to the exponential valuation  $\text{ord}_{\mathfrak{p}}$ ; and the completion of  $\text{ord}_{\mathfrak{p}}$  will be denoted again by  $\text{ord}_{\mathfrak{p}}$ . Now let  $\overline{\mathbb{Q}}_p$  be an algebraic closure of  $\mathbb{Q}_p$  and  $\mathbb{C}_p$  the completion of  $\overline{\mathbb{Q}}_p$  with respect to the valuation of  $\overline{\mathbb{Q}}_p$ , which is the unique extension of valuation  $||_p$  of  $\mathbb{Q}_p$ . Denote by  $||_p$  the valuation on  $\mathbb{C}_p$ , and by  $\text{ord}_p$  the exponential valuation on  $\mathbb{C}_p$ , with the convention that  $\text{ord}_p 0 = +\infty$ . Then  $|\gamma|_p = p^{-\text{ord}_p \gamma}$  for all  $\gamma \in \mathbb{C}_p$ . There exists a  $\mathbb{Q}$ -isomorphism  $\psi$  from  $K$  into  $\overline{\mathbb{Q}}_p$  such that  $K_p$  is value-isomorphic to  $\mathbb{Q}_p(\psi(K))$ , whence we can identify  $K_p$  with  $\mathbb{Q}_p(\psi(K))$  (see Hasse [11], pp. 298–302). This gives
 
 ---
 
 <sup>1</sup> Supported by the Research Grants Council of the Hong Kong Special Administrative Region, China (Project No. HKUST 6135/00P).
-
-which is the unique extension of valuation  $||_p$  of  $\mathbb{Q}_p$ . Denote by  $||_p$  the valuation on  $\mathbb{C}_p$ , and by  $\text{ord}_p$  the exponential valuation on  $\mathbb{C}_p$ , with the convention that  $\text{ord}_p 0 = +\infty$ . Then  $|\gamma|_p = p^{-\text{ord}_p \gamma}$  for all  $\gamma \in \mathbb{C}_p$ . There exists a  $\mathbb{Q}$ -isomorphism  $\psi$  from  $K$  into  $\overline{\mathbb{Q}}_p$  such that  $K_p$  is value-isomorphic to  $\mathbb{Q}_p(\psi(K))$ , whence we can identify  $K_p$  with  $\mathbb{Q}_p(\psi(K))$  (see Hasse [11], pp. 298–302). This gives
 
 $$\text{ord}_p \gamma = e_p \text{ord}_p \gamma \quad \text{for all } \gamma \in K_p.$$
 
@@ -339,9 +337,7 @@ $$(3.6) \quad |\det M_{i_1, \dots, i_\rho}| \leq \delta_{0, i_1, \dots, i_\rho}(
 
 (when  $H = \mathfrak{O} \times \mathbb{H}$ ).
 
-Let  $\mathbf{\Lambda} = \mathbb{Z}\mathbf{u}_1 + \cdots + \mathbb{Z}\mathbf{u}_\rho$ , and consider  $\mathbf{\Lambda}' = \mathbf{\Lambda} \mathcal{A}$ , where  $\mathcal{A}$  is the  $r \times r$  diagonal matrix with  $a_1, \dots, a_r$  being on its main diagonal. Thus  $\mathbf{\Lambda}'$  has a basis  $\mathbf{v}_1, \dots, \mathbf{v}_\rho$  with  $\mathbf{v}_i = \mathbf{u}_i \mathcal{A}$  ( $1 \leq i \leq \rho$ ). Let  $M'$  be the  $\rho \times r$  matrix whose  $i$ th row is  $\mathbf{v}_i$  and let  $M'_{i_1, \dots, i_\rho}$  ( $1 \leq i_1 < \cdots < i_\rho \leq r$ ) be the submatrix formed by the  $i_1$ th column,  $\dots$ , the
-
- $i_p$ th column of  $M'$ . Obviously,  $|\det M'_{i_1, \dots, i_p}| = a_{i_1} \cdots a_{i_p} |\det M_{i_1, \dots, i_p}|$ . Note that  $\mathbf{\Lambda}'$  is contained in the  $\rho$ -dimensional subspace  $E = \mathbb{R}v_1 + \cdots + \mathbb{R}v_\rho$  of  $\mathbb{R}^r$ . Now  $d(\mathbf{\Lambda}')$ , the volume of the fundamental parallelopiped of  $\mathbf{\Lambda}'$ , equals  $(\det(v_i \cdot v_j)_{1 \leq i, j \leq \rho})^{1/2}$ , where  $v_i \cdot v_j$  signifies the inner product of  $v_i$  and  $v_j$ . (This point of view was taken by Matveev [14] earlier). By the Cauchy-Binet Theorem (see, e.g., Gantmacher [10]), we can obtain an upper bound for  $d(\mathbf{\Lambda}')$ , using (3.5) or (3.6).
+Let  $\mathbf{\Lambda} = \mathbb{Z}\mathbf{u}_1 + \cdots + \mathbb{Z}\mathbf{u}_\rho$ , and consider  $\mathbf{\Lambda}' = \mathbf{\Lambda} \mathcal{A}$ , where  $\mathcal{A}$  is the  $r \times r$  diagonal matrix with  $a_1, \dots, a_r$  being on its main diagonal. Thus  $\mathbf{\Lambda}'$  has a basis  $\mathbf{v}_1, \dots, \mathbf{v}_\rho$  with  $\mathbf{v}_i = \mathbf{u}_i \mathcal{A}$  ( $1 \leq i \leq \rho$ ). Let  $M'$  be the  $\rho \times r$  matrix whose  $i$ th row is  $\mathbf{v}_i$  and let  $M'_{i_1, \dots, i_\rho}$  ( $1 \leq i_1 < \cdots < i_\rho \leq r$ ) be the submatrix formed by the  $i_1$ th column,  $\dots$ , the $i_p$ th column of  $M'$ . Obviously,  $|\det M'_{i_1, \dots, i_p}| = a_{i_1} \cdots a_{i_p} |\det M_{i_1, \dots, i_p}|$ . Note that  $\mathbf{\Lambda}'$  is contained in the  $\rho$ -dimensional subspace  $E = \mathbb{R}v_1 + \cdots + \mathbb{R}v_\rho$  of  $\mathbb{R}^r$ . Now  $d(\mathbf{\Lambda}')$ , the volume of the fundamental parallelopiped of  $\mathbf{\Lambda}'$ , equals  $(\det(v_i \cdot v_j)_{1 \leq i, j \leq \rho})^{1/2}$ , where  $v_i \cdot v_j$  signifies the inner product of  $v_i$  and  $v_j$ . (This point of view was taken by Matveev [14] earlier). By the Cauchy-Binet Theorem (see, e.g., Gantmacher [10]), we can obtain an upper bound for  $d(\mathbf{\Lambda}')$ , using (3.5) or (3.6).
 
 We define on  $\mathbb{R}^r$  a distance function  $F(\mathbf{x}) = |x_1| + \cdots + |x_r|$ . The restriction of  $F$  on  $E$ , denoted by  $\tilde{F}$ , is a symmetric convex distance function on  $E$ . By Meyer and Pajor [15], Lemma III.6, we have for the  $\rho$ -dimensional volume
 
@@ -439,9 +435,9 @@ $$\mathbb{Z}[1/q] = \{s/q^t : s \in \mathbb{Z}, t \in \mathbb{N}\},$$
 
 where  $\mathbb{N}$  denotes the set of non-negative rational integers. Let
 
-$$(5.2) \quad \tilde{\mathbf{M}} = \{\tilde{\mathbf{\mu}} = (\mu_0, \mu_1, \dots, \mu_r) \in (\mathbb{Z}[1/q])^{r+1} : \exp(\tilde{\mathbf{\mu}} \cdot \tilde{\mathbf{l}}') \in K\},$$
+$$(5.2) \quad \tilde{\mathbf{M}} = \{\tilde{\boldsymbol{\mu}} = (\mu_0, \mu_1, \dots, \mu_r) \in (\mathbb{Z}[1/q])^{r+1} : \exp(\tilde{\boldsymbol{\mu}} \cdot \tilde{\boldsymbol{I}}') \in K\},$$
 
-where  $\tilde{\mathbf{\mu}} \cdot \tilde{\mathbf{l}}' = \mu_0 l'_0 + \dots + \mu_r l'_r$  and  $\exp$  signifies the usual exponential function. Obviously,  $\mathbb{Z}^{r+1} \subseteq \tilde{\mathbf{M}}$ . We define the projection  $\pi : \tilde{\mathbf{M}} \rightarrow (\mathbb{Z}[1/q])^r$  by
+where  $\tilde{\boldsymbol{\mu}} \cdot \tilde{\boldsymbol{I}}' = \mu_0 l'_0 + \dots + \mu_r l'_r$  and  $\exp$  signifies the usual exponential function. Obviously,  $\mathbb{Z}^{r+1} \subseteq \tilde{\mathbf{M}}$ . We define the projection  $\pi : \tilde{\mathbf{M}} \rightarrow (\mathbb{Z}[1/q])^r$  by
 
 $$\pi(\mu_0, \mu_1, \dots, \mu_r) = (\mu_1, \dots, \mu_r)$$
 
@@ -487,7 +483,7 @@ $$(5.12) \quad h_0(\theta_i) \leq \max(1, i/2) \max_{1 \leq s \leq i} h_0(\alpha
 
 Note that (5.11) follows from Baker and Stark [4], Lemma 3 and the fact that  $K$  contains the  $q$ th roots of unity by (1.5).
 
-Let  $\tilde{\mathcal{B}}$  be the square matrix of order  $r+1$ , whose rows are  $\tilde{\mathbf{b}}_i$  ( $i = 0, 1, \dots, r$ ). On noting  $\mathbf{e}_0, \dots, \mathbf{e}_r$  are in  $\tilde{\mathbf{M}}$  and (5.8), we see that the inverse of  $\tilde{\mathcal{B}}$ , which we denote by  $\tilde{\mathcal{V}}$ , has all entries in  $\mathbb{Z}$ , and its  $(i+1)$ th row has the form
+Let  $\tilde{\mathcal{B}}$  be the square matrix of order  $r + 1$ , whose rows are  $\tilde{\mathbf{b}}_i$  ( $i = 0, 1, \dots, r$ ). On noting  $\mathbf{e}_0, \dots, \mathbf{e}_r$  are in  $\tilde{\mathbf{M}}$  and (5.8), we see that the inverse of  $\tilde{\mathcal{B}}$ , which we denote by  $\tilde{\mathcal{V}}$ , has all entries in  $\mathbb{Z}$ , and its  $(i + 1)$ th row has the form
 
 $$(5.13) \quad \tilde{\mathbf{v}}_i = (v_{i0}, \dots, v_{ii}, 0, \dots, 0) \quad (0 \leq i \leq r).$$
 
@@ -509,7 +505,7 @@ We shall need the following theorem of Blichfeldt [6], see also [8], III, Theore
 
 $$V(\mathcal{S}) > md(\mathbf{\Lambda}), \quad \text{or} \quad V(\mathcal{S}) = md(\mathbf{\Lambda})$$
 
-*and  $\mathcal{S}$  is compact. Then there exist  $m+1$  distinct points  $\mathbf{x}_1, \dots, \mathbf{x}_{m+1}$  of  $\mathcal{S}$  such that the differences  $\mathbf{x}_i - \mathbf{x}_j$  are all in  $\mathbf{\Lambda}$ .*
+*and  $\mathcal{S}$  is compact. Then there exist  $m + 1$  distinct points  $\mathbf{x}_1, \dots, \mathbf{x}_{m+1}$  of  $\mathcal{S}$  such that the differences  $\mathbf{x}_i - \mathbf{x}_j$  are all in  $\mathbf{\Lambda}$ .*
 
 By applying Theorem 5.1 to the lattice  $\mathbf{M}$  and
 
@@ -569,7 +565,7 @@ $$(6.10) \quad \text{ord}_p(\mathcal{E} - 1) < \frac{f_0}{1 + 10^{-26}} \left( c
 
 where
 
-$$(6.11) \quad f_0 = (1 + 10^{-26})(1 + \varepsilon)(2 + 1/g_2) c_0 c_1 c_3 c_4 q^2.$$
+$$(6.11) \quad f_0 = (1 + 10^{-26})(1 + \varepsilon)(2 + 1/g_2)c_0 c_1 c_3 c_4 q^2.$$
 
 Recall  $a^{(1)}$  and  $c^{(1)}$  given in (1.36) and (1.38). By Table 6.3 (in §6.3), we have  $f_0 \leq c^{(1)}$ . Furthermore, by (1.2), (1.3), (4.1), (4.2), we get  $\left( \frac{c_2 q^2 p^\kappa}{e_p \theta} \right)^n < (1 + 10^{-26}) a^{(1)n}$ . On applying (4.9) and (4.10) and observing that  $\frac{r}{r!} \leq \frac{2^{r-n} n^n}{n!}$ , Theorem I follows from (6.10).
 
@@ -646,9 +642,7 @@ $$g_{11} = 4\varrho^{-1} e^2 q c_0 c_1 c_3 c_4 a^{*r} r^r (r-1)^{r-1} (r!)^{-2} 
 
 $$g_{12} = \begin{cases} g_1/(2g_7) + 1/g_{11}, & \text{if } d \geq 2, \\ 0, & \text{if } d = 1. \end{cases}$$
 
-Now we show how to get the upper bound for  $g_9$  in Table 6.1 by an example: case (1.1) with  $r \geq 5$ . (We remark that the complication arises from (1.12) associated with (1.10); (1.12) is for achieving the second major improvement indicated in §1.1.) We can set, in the formula for  $g_{91}$  in (6.15),  $r = 5$  and  $f_p = 1$  as the worst case. By con-
-
-sidering  $d$  as a continuous variable with  $d \geq 2$  and analysing  $\partial g_{g_{g_1}}/\partial d$  and  $\partial^2 g_{g_{g_1}}/\partial d^2$ , we see that
+Now we show how to get the upper bound for  $g_9$  in Table 6.1 by an example: case (1.1) with  $r \geq 5$ . (We remark that the complication arises from (1.12) associated with (1.10); (1.12) is for achieving the second major improvement indicated in §1.1.) We can set, in the formula for  $g_{91}$  in (6.15),  $r = 5$  and  $f_p = 1$  as the worst case. By considering  $d$  as a continuous variable with  $d \geq 2$  and analysing  $\partial g_{g_{g_1}}/\partial d$  and  $\partial^2 g_{g_{g_1}}/\partial d^2$ , we see that
 
 $$g_{g_1}(5, d, \mathfrak{p}) \leq \max(g_{g_1}(5, 242571, \mathfrak{p}), g_{g_1}(5, 242572, \mathfrak{p})) < 1.0371,$$
 
@@ -720,9 +714,7 @@ We assert that the following inequalities for  $r \geq 2$
 
 $$(6.21) \quad f_j = f_j(r, d, \mathfrak{p}) \geq 0, \quad 1 \leq j \leq 21,$$
 
-hold for all cases I–VII, where  $f_j$  are defined as follows. (The inequality  $f_j \geq 0$  will be referred to as (6.21. $j$ ).) In fact, we have tried very hard to make, in each case, a
-
-nearly optimal choice of  $c_0, c_1, c_3, c_4, c_5$  such that  $f_0$  (see (6.11)) is as small as possible, subject to condition (6.21).
+hold for all cases I–VII, where  $f_j$  are defined as follows. (The inequality  $f_j \geq 0$  will be referred to as (6.21. $j$ ).) In fact, we have tried very hard to make, in each case, a nearly optimal choice of  $c_0, c_1, c_3, c_4, c_5$  such that  $f_0$  (see (6.11)) is as small as possible, subject to condition (6.21).
 
 $$\begin{aligned} f_1 = & 2c_5 q \left( 1 - \frac{1}{2g_2} \right) - c_1 \left\{ g_{12} + \left( 1 + \frac{1}{2(c_{02} - 1)} \right) g_8 \right\} \\ & - \frac{1}{c_2} \left\{ q + \frac{1}{2(c_{02} - 1)} \left( 1 + \frac{1}{2g_2 + 1} \right) \right\} \\ & - \frac{1}{c_3} \left\{ \frac{1}{e_p \theta} (g_9 \hat{\eta} + \hat{c}_{03}) + \left( 1 + \frac{1}{c_{02} - 1} \right) g_{10} \right\} \\ & - \frac{1}{c_4} \left( 1 + \frac{1}{g_5} \right) \left\{ 1 + \frac{1}{c_{02} - 1} + \left( \theta + \frac{1}{p - 1} \right) \frac{e_p}{d} \right\}, \end{aligned}$$
 
@@ -903,7 +895,7 @@ $$|\Pi| \leq e^{T'} (1 + (|z_1| + \cdots + |z_{r-1}|)/T')^{T'}.$$
 
 By the argument in Tijdeman [18], p. 200, we see that [26], Lemma 1.3 and the first assertion of [18], Lemma T1 remain valid for  $x \leq 0$ .
 
-Recall the matrices  $\tilde{\mathcal{B}}B}$ ,  $\tilde{\mathcal{B}}$  in §5, and that  $\mathbf{b}_1, \dots, \mathbf{b}_r$ , the rows of  $\mathcal{B}$ , form a basis for the lattice  $\mathbf{M}$ . For every  $(\lambda_1, \dots, \lambda_r) \in \mathbb{Z}^r$ ,  $(\mu_1, \dots, \mu_r) := (\lambda_1, \dots, \lambda_r) \tilde{\mathcal{B}}$  is in  $\mathbf{M}$ . We fix
+Recall the matrices  $\tilde{\mathcal{B}}, \mathcal{B}$  in §5, and that  $\mathbf{b}_1, \dots, \mathbf{b}_r$ , the rows of  $\mathcal{B}$ , form a basis for the lattice  $\mathbf{M}$ . For every  $(\lambda_1, \dots, \lambda_r) \in \mathbb{Z}^r$ ,  $(\mu_1, \dots, \mu_r) := (\lambda_1, \dots, \lambda_r) \tilde{\mathcal{B}}$  is in  $\mathbf{M}$ . We fix
 
 $$(7.10) \quad \mu_0 = \lambda_1 b_{10} + \cdots + \lambda_r b_{r0},$$
 
@@ -935,13 +927,13 @@ where  $(\mu_1, \dots, \mu_r) = (\lambda_1, \dots, \lambda_r) \mathcal{B}$ .
 
 *Proof.* We note that  $\alpha'_0 = \alpha_0 = \zeta_{q^u}$ . So  $\log_p \alpha'_0 = \log_p \zeta = 0$ . Now by (7.13),
 
-$$\begin{aligned} \prod_{i=1}^r (\alpha'_i^{p^\kappa} \zeta^{a'_i})^{\mu_i s/q} &= \exp\left(\frac{s}{q} \sum_{i=1}^r \mu_i \log_p(\alpha'_i^{p^\kappa} \zeta^{a'_i})\right) \\ &= \exp\left(\frac{s}{q^{v+1}} p^\kappa \sum_{i=0}^r \mu'_i \log_p \alpha'_i\right) = \exp\left(\frac{s}{q^{v+1}} p^\kappa \log_p(\alpha'_0^{\mu'_0} \cdots \alpha'_r^{\mu'_r})\right) \\ &= \exp\left(\frac{s}{q^{v+1}} p^\kappa \log_p(\theta_1^{\lambda'_1} \cdots \theta_r^{\lambda'_r})\right) = \exp\left(\frac{s}{q} \sum_{i=1}^r \lambda_i \log_p(\theta_i^{p^\kappa} \zeta^{d_i})\right) \\ &= \exp\left(\frac{s}{}_q \sum_{i=1}^r \lambda_i \log(\theta_i^{p^\kappa} \zeta^{d_i})}{q}\right) = \prod_{i=1}^r (\theta_i^{p^\kappa} \zeta^{d_i})^{\lambda_i s/q}. \end{aligned}$$
+$$\begin{aligned} \prod_{i=1}^r (\alpha'_i^{p^\kappa} \zeta^{a'_i})^{\mu_i s/q} &= \exp\left(\frac{s}{q} \sum_{i=1}^r \mu_i \log_p(\alpha'_i^{p^\kappa} \zeta^{a'_i})\right) \\ &= \exp\left(\frac{s}{q^{v+1}} p^\kappa \sum_{i=0}^r \mu'_i \log_p \alpha'_i\right) = \exp\left(\frac{s}{q^{v+1}} p^\kappa \log_p(\alpha'_0^{\mu'_0} \cdots \alpha'_r^{\mu'_r})\right) \\ &= \exp\left(\frac{s}{q^{v+1}} p^\kappa \log_p(\theta_1^{\lambda'_1} \cdots \theta_r^{\lambda'_r})\right) = \exp\left(\frac{s}{q} \sum_{i=1}^r \lambda_i \log_p(\theta_i^{p^\kappa} \zeta^{d_i})\right) \\ &= \exp\left(\frac{s}{q} \sum_{i=1}^r \lambda_i \log(\theta_i^{p^\kappa} \zeta^{d_i})\right) = \prod_{i=1}^r (\theta_i^{p^\kappa} \zeta^{d_i})^{\lambda_i s/q}. \end{aligned}$$
 
 Recall  $D_i$  ( $1 \leq i \leq r$ ) defined by (6.8) and  $q^v D_1 \cdots D_r \geq g_{61}$  (see the proof of (6.27)). Let
 
 $$(7.15) \quad \mathbf{C} = \{\mathbf{x} \in \mathbb{R}^r : 0 \leq x_i \leq D_i \ (1 \leq i \leq r)\}, \quad m = [q^v D_1 \cdots D_r].$$
 
-It may be of some interest to note that  $g_{61} \geq 326240$ , computed by running PARI GP. Thus  $m \geq 326240$ . By Lemma 5.1, we see that  $\mathbf{M} \cap (\mathbf{C} - \mathbf{x}^{(0)})$  ( $\mathbf{x}^{(0)} := \mathbf{x}_0$ ) contains  $m + 1$  distinct points
+It may be of some interest to note that  $g_{61} \geq 326240$ , computed by running PARI GP. Thus  $m \geq 326240$ . By Lemma 5.1, we see that  $\mathbf{M} \cap (\mathbf{C} - \mathbf{x}^{(0)}) (\mathbf{x}^{(0)} := \mathbf{x}_0)$  contains  $m + 1$  distinct points
 
 $$\mathbf{0}, \quad \boldsymbol{\mu}_1 = \mathbf{x}_1 - \mathbf{x}_0, \dots, \quad \boldsymbol{\mu}_m = \mathbf{x}_m - \mathbf{x}_0.$$
 
@@ -981,7 +973,7 @@ $$\partial_j^* Y_1^{\mu'_1 - \mu'_1(0)'} \cdots Y_r^{\mu'_r - \mu'_r(0)'} = \gam
 
 where
 
-$$(7.22) \quad \gamma_j = q^v \sum_{i=1}^r (b_n \partial L_i / \partial z_j - b_j \partial L_i / \partial z_n)(\mu_i - \mu_i^{(0)}) \quad (1 \leq j < n),$$
+$$(7.22) \quad \gamma_j = q^v \sum_{i=1}^r (b_n \partial L_i / \partial z_j - b_j \partial L_i / \partial z_n) (\mu_i - \mu_i^{(0)}) \quad (1 \leq j < n),$$
 
 and they are rational integers by (5.4).
 
@@ -1029,7 +1021,7 @@ Thus for each  $\hat{\lambda} = (\lambda_{-1}, \lambda_0, \lambda) \in \hat{\mat
 
 $$(7.27) \quad \begin{aligned} \prod_{i=1}^r ((\alpha'_i^{p^\kappa} \zeta^{a'_i})^{s/q^v})^{\mu'_i - \mu'_i^{(0)}} &= \prod_{i=1}^r (\alpha'_i^{p^\kappa} \zeta^{a'_i})^{(\mu_i - \mu'_i^{(0)})s} \\ &= \prod_{i=1}^r (\theta_i^{p^\kappa} \zeta^{d_i})^{(\lambda_i - \lambda_i^{(0)})s} = \zeta^{bG_1s} \theta_0^{w_1(\hat{\lambda})s} \prod_{i=1}^r \theta_i^{(\lambda_i - \lambda_i^{(0)})p^{\kappa}s} \\ &= \zeta^{bG_1s} \alpha'_0^{w(\hat{\lambda})s} \prod_{i=1}^r \alpha'_i^{(\mu_i - \mu'_i^{(0)})p^{\kappa}s} \in \zeta^{bG_1s} \mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r), \end{aligned}$$
 
-where  $w(\hat{\lambda}) = (\mu_0 - \mu_0^{(0)})p^\kappa + w_1(\hat{\lambda}) \in q^{-v}\mathbb{Z}$  with  $\mu_0, \mu_0^{(0)}$  determined by  $\lambda, \lambda^{(0)}$ , using (7.10). Thus it suffices to construct  $\varrho(\hat{\lambda}) \in \mathcal{O}_K$ ,  $\hat{\lambda} \in \hat{\mathbf{\Lambda}}^{(0)}$ , not all zero, such that
+where  $w(\hat{\lambda}) = (\mu_0 - \mu'_0^{(0)})p^\kappa + w_1(\hat{\lambda}) \in q^{-v}\mathbb{Z}$  with  $\mu_0, \mu'_0^{(0)}$  determined by  $\lambda, \lambda^{(0)}$ , using (7.10). Thus it suffices to construct  $\varrho(\hat{\lambda}) \in \mathcal{O}_K$ ,  $\hat{\lambda} \in \hat{\mathbf{\Lambda}}^{(0)}$ , not all zero, such that
 
 $$(7.28) \quad \sum_{\hat{\lambda} \in \hat{\mathbf{\Lambda}}_b^{(0)}} \varrho(\hat{\lambda}) \Pi(\mathbf{t}) \Theta(s; \mathbf{t}) \alpha'_0^{w(\hat{\lambda})s} \prod_{i=1}^r \alpha'_i^{(\mu_i - \mu'_i^{(0)})p^{\kappa}s} = 0$$
 
@@ -1039,9 +1031,7 @@ for  $b = 1, \dots, q^{\mu-u}$ ,  $|s| \leq S$ ,  $|\mathbf{t}| \leq T$ .
 
 $$M \leq \tilde{M} = q^{\mu-u}(2S + 1) \binom{[T] + r}{r}$$
 
-homogeneous linear equations in  $N = |\hat{\mathbf{\Lambda}}^{(0)}|$  unknowns  $\varrho(\hat{\lambda})$ ,  $\hat{\lambda} \in \hat{\mathbf{\Lambda}}^{(0)}$ , with coefficients in  $E = \mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r) \subseteq K$ . We now determine  $\varrho(\hat{\lambda}) \in \mathcal{O}_E$  by [5], Lemma 1. Let
-
- $d' = [E : \mathbb{Q}]$  and  $\mathcal{D}'$  be the discriminant of  $E$ . Then [27], Lemma 3.1 (Masser) together with (5.12), (6.22) and (6.15) (see the formula for  $g_{12}$ ) yields
+homogeneous linear equations in  $N = |\hat{\mathbf{\Lambda}}^{(0)}|$  unknowns  $\varrho(\hat{\lambda})$ ,  $\hat{\lambda} \in \hat{\mathbf{\Lambda}}^{(0)}$ , with coefficients in  $E = \mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r) \subseteq K$ . We now determine  $\varrho(\hat{\lambda}) \in \mathcal{O}_E$  by [5], Lemma 1. Let $d' = [E : \mathbb{Q}]$  and  $\mathcal{D}'$  be the discriminant of  $E$ . Then [27], Lemma 3.1 (Masser) together with (5.12), (6.22) and (6.15) (see the formula for  $g_{12}$ ) yields
 
 $$(7.29) \quad (2d')^{-1} \log|\mathcal{D}'| \leq (1/2) \log d' + (d' - 1)(r/2) \max_{1 \leq i \leq r} \sigma_i \leq g_{12} SD/d.$$
 
@@ -1117,7 +1107,7 @@ with
 
 $$(8.8) \quad \gamma_j^{(I)} = q^v \sum_{i=1}^r (b_i \partial L_i / \partial z_j - b_j \partial L_i / \partial z_n) (\mu_i - \mu_i^{(I)}) \quad (1 \leq j < n),$$
 
- $(\mu_1, \dots, \mu_r) = \lambda \mathcal{B}$  for each  $\hat{\lambda} = (\lambda_{-1}, \lambda_0, \lambda) \in \hat{\mathbf{\Lambda}}^{(I)}$ ,  $(\mu_1^{(I)}, \dots, \mu_r^{(I)}) = \lambda^{(I)} \mathcal{B}$  with  $\lambda^{(I)} \in \mathbf{\Lambda}^{(I)}$  in (8.2),  $\mu_i' = q^v \mu_i$ ,  $\mu_i^{(I)'} = q^v \mu_i^{(I)}$  ( $1 \leq i \leq r$ ). Write  $\mathcal{Q}^{(I)}(\mathbf{t}) = \sum_{b=1}^{q^{\mu-u}} \mathcal{Q}_b^{(I)}(\mathbf{t})$ , where  $\mathcal{Q}_b^{(I)}(\mathbf{t})$  is given by the right side of (8.6) with  $\hat{\mathbf{\Lambda}}_b^{(I)}$  replaced by  $\hat{\mathbf{\Lambda}}_b^{(I)}$ .
+ $(\mu_1, \dots, \mu_r) = \lambda \mathcal{B}$  for each  $\hat{\lambda} = (\lambda_{-1}, \lambda_0, \lambda) \in \hat{\mathbf{\Lambda}}^{(I)}$ ,  $(\mu_1^{(I)}, \dots, \mu_r^{(I)}) = \lambda^{(I)} \mathcal{B}$  with  $\lambda^{(I)} \in \mathbf{\Lambda}^{(I)}$  in (8.2),  $\mu_i' = q^v \mu_i$ ,  $\mu_i^{(I)'} = q^v \mu_i^{(I)}$  ( $1 \leq i \leq r$ ). Write  $\mathcal{Q}^{(I)}(\mathbf{t}) = \sum_{b=1}^{q^{\mu-u}} \mathcal{Q}_b^{(I)}(\mathbf{t})$ , where  $\mathcal{Q}_b^{(I)}(\mathbf{t})$  is given by the right side of (8.6) with  $\hat{\mathbf{\Lambda}}^{(I)}$  replaced by  $\hat{\mathbf{\Lambda}}_b^{(I)}$ .
 
 We now define the linear forms
 
@@ -1153,9 +1143,7 @@ $$(8.17) \quad I^* = [3(\max(g_1, e_p, f_p \log p) + v \log q) / (\log(q\eta^{r+
 
 $$(8.18) \quad T^{(I_1+1)} c_5 / (r+1) < 1 \leq T^{(I_1)} c_5 / (r+1), \quad I_0 = \min(I^*, I_1).$$
 
-This means that  $I_1$  is the farthest depth of descent one can reach by the classical small inductive steps (see the proof of Lemma 8.2–8.4 in the sequel), using [27], Lemmas 2.1 and 2.2 with  $M \geq 1$ .  $I^*$  indicates the depth of descent determined by the multi-
-
-plicity estimates in §3. Table 6.3 shows lower bounds of  $I_1, I^*$ . Observe that in (8.17), 3 replaces 5 in [27], (9.8), due to the improvement obtained in §3. We remark that (6.21.17) and (8.17) imply that for  $0 \leq I \leq I^* - 1$ 
+This means that  $I_1$  is the farthest depth of descent one can reach by the classical small inductive steps (see the proof of Lemma 8.2–8.4 in the sequel), using [27], Lemmas 2.1 and 2.2 with  $M \geq 1$ .  $I^*$  indicates the depth of descent determined by the multiplicity estimates in §3. Table 6.3 shows lower bounds of  $I_1, I^*$ . Observe that in (8.17), 3 replaces 5 in [27], (9.8), due to the improvement obtained in §3. We remark that (6.21.17) and (8.17) imply that for  $0 \leq I \leq I^* - 1$
 
 $$(8.19) \quad 1 \geq \frac{1}{(q\eta^{r+1})^I} + \left(1 + \frac{1}{g_5}\right) \frac{c_2}{c_4} \frac{\log q}{q} \\ \cdot \frac{I}{\max(g_1, e_{\mathfrak{p}}, f_{\mathfrak{p}} \log p) + v \log q} \cdot \begin{cases} 1, & \text{if } p > 2, \\ \frac{4}{9}, & \text{if } p = 2. \end{cases}$$
 
@@ -1205,7 +1193,7 @@ $$(8.27) \quad F_b^{(I)}(z; \mathbf{t}) = p^{(D_{-1}+1)(D_0+1)(\theta+1/(p-1))-\
 
 are  $p$ -adic normal functions. Obviously
 
-$$(8.28) \quad \frac{1}{m!} \left( \frac{d}{dz} \right)^m F_b^{(I)}(sp^\theta; \mathbf{t}) \\ = p^{(D_{-1}+1)(D_0+1)(\theta+1/(p-1))-\mathcal{A}_b^{(I)}-m\theta} \frac{1}{m!} \left( \frac{d}{dz} \right)^m f_b^{(I)}(s; \mathbf{t}).$$
+$$(8.28) \quad \begin{aligned} & \frac{1}{m!} \left( \frac{d}{dz} \right)^m F_b^{(I)}(sp^\theta; \mathbf{t}) \\ &= p^{(D_{-1}+1)(D_0+1)(\theta+1/(p-1))-\mathcal{A}_b^{(I)}-m\theta} \frac{1}{m!} \left( \frac{d}{dz} \right)^m f_b^{(I)}(s; \mathbf{t}). \end{aligned}$$
 
 We now apply [27], Lemma 2.1 to each function in (8.27), taking
 
@@ -1263,7 +1251,7 @@ We proceed to deduce a contradiction. In the remainder of the proof, we fix this
 
 In virtue of (8.4) and similarly to the proof of (7.27), we see that for each  $\hat{\lambda} = (\lambda_{-1}, \lambda_0, \lambda) \in \hat{\mathbf{A}}_b^{(I)}$ ,  $\boldsymbol{\mu} = \lambda \mathcal{B}$ , there exist  $w_1^{(I)}(\hat{\lambda}) \in \mathbb{Z}$  and  $w^{(I)}(\hat{\lambda}) \in q^{-v} \mathbb{Z}$ , such that  $d_1(\lambda_1 - \lambda_1^{(I)}) + \dots + d_r(\lambda_r - \lambda_r^{(I)}) = bG_1 + w_1^{(I)}(\hat{\lambda})G_0$  and
 
-$$(8.38) \quad \prod_{i=1}^r ((\alpha_i'^{p^\kappa} \zeta^{a_i'})^{1/q^v})^{(\mu_i' - \mu_i^{(I)})^s} = \prod_{i=1}^r (\theta_i^{p^\kappa} \zeta^{d_i})^{(\lambda_i - \lambda_i^{(I)})^s} \\ = \zeta^{bG_1^s} \theta_0^{w_1^{(I)}(\hat{\lambda})^s} \prod_{i=1}^r \theta_i^{(\lambda_i - \lambda_i^{(I)})^{p^\kappa s}} \\ = \zeta^{bG_1^s} \alpha_0'^{w^{(I)}(\hat{\lambda})^s} \prod_{i=1}^r \alpha_i'^{(\mu_i - \mu_i^{(I)})^{p^\kappa s}} \in \zeta^{bG_1^s} \mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r).$$
+$$(8.38) \quad \prod_{i=1}^r ((\alpha_i'^{p^\kappa} \zeta^{a_i'})^{1/q^v})^{(\mu_i' - \mu_i^{(I)})^s} = \prod_{i=1}^r (\theta_i^{p^\kappa} \zeta^{d_i})^{(\lambda_i - \lambda_i^{(I)})^s} \\ = \zeta^{bG_1^s} \theta_0^{w_1^{(I)}(\hat{\lambda})^s} \prod_{i=1}^r \theta_i^{(\lambda_i - \lambda_i^{(I)})^{p^\kappa} s} \\ = \zeta^{bG_1^s} \alpha_0'^{w^{(I)}(\hat{\lambda})^s} \prod_{i=1}^r \alpha_i'^{(\mu_i - \mu_i^{(I)})^{p^\kappa} s} \in \zeta^{bG_1^s} \mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r).$$
 
 Let  $\delta_I = 0$  if  $I = 0$ ,  $\delta_I = 1$  if  $I \geq 1$ . Then, by [26], Lemma 1.3,
 
@@ -1271,9 +1259,9 @@ $$(8.39) \quad q^{\delta_I(D_0+1)\{(D_{-1}+1)I + \text{ord}_q((D_{-1}+1)!)\}} \c
 
 By (8.38), we have  $\text{ord}_p \varphi_b^{(I)}(s; \mathbf{t}) = \text{ord}_p \varphi'$ , where
 
-$$(8.40) \quad \varphi' = \sum_{\hat{\lambda} \in \hat{\mathbf{A}}_b^{(I)}} \varrho^{(I)}(\hat{\lambda}) q^{\delta_I(D_0+1)\{(D_{-1}+1)I + \text{ord}_q((D_{-1}+1)!)\}} \\ \cdot \Theta(q^{-I}s; \mathbf{t}) \Pi^{(I)}(\mathbf{t}) \alpha_0'^{w^{(I)}(\hat{\lambda})^s} \prod_{i=1}^r \alpha_i'^{(\mu_i - \mu_i^{(I)})^{p^\kappa s}}$$
+$$(8.40) \quad \varphi' = \sum_{\hat{\lambda} \in \hat{\mathbf{A}}_b^{(I)}} \varrho^{(I)}(\hat{\lambda}) q^{\delta_I(D_0+1)\{(D_{-1}+1)I + \text{ord}_q((D_{-1}+1)!)\}} \\ \cdot \Theta(q^{-I}s; \mathbf{t}) \Pi^{(I)}(\mathbf{t}) \alpha_0'^{w^{(I)}(\hat{\lambda})^s} \prod_{i=1}^r \alpha_i'^{(\mu_i - \mu_i^{(I)})^{p^\kappa} s}$$
 
-is in  $\mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r) \subseteq K$  and non-zero. Now let  $||_v$  be an absolute value on  $K$  normalized as in [5], §2, and let  $||_{v_0}$  be the one corresponding to  $\mathfrak{p}$ , whence
+is in  $\mathbb{Q}(\theta_0, \theta_1, \dots, \theta_r) \subseteq K$  and non-zero. Now let  $||_v$  be an absolute value on  $K$  normalized as in [5], §2, and let  $||_{v_0}$  be the one corresponding to  $p$ , whence
 
 $$(8.41) \quad \text{ord}_p \varphi' = \frac{1}{e_p f_p \log p} (-\log|\varphi'|_{v_0}) = \frac{1}{e_p f_p \log p} \sum_{v \neq v_0} \log|\varphi'|_v,$$
 
@@ -1323,7 +1311,7 @@ Write  $\Re(k)$  for the right side of (8.48). Now (8.36) and (8.48) yield
 
 $$(8.49) \quad 2c_5 q \eta^k (q^k - 1/(2g_2)) - \Re(k) < 0.$$
 
-Write  $\mathfrak{L}(k)$  for the left side of (8.49). Now (6.21, j) ( $j = 3, 4, 5$ ) imply  $\mathfrak{L}'(x) > 0$  for  $0 \leq x \leq r - 1$ . Thus (8.49) implies  $\mathfrak{L}(0) < 0$ . Recalling  $f_1$  in (6.21) and  $\hat{\eta} \geq \eta$ , we get  $f_1 \leq \mathfrak{L}(0) < 0$ , contradicting (6.21, 1). This proves that (8.37) is impossible, whence (8.24) holds for  $J = k + 1$ . The proof of Lemma 8.2 is thus complete.
+Write  $\mathfrak{L}(k)$  for the left side of (8.49). Now (6.21, *j*) ( $j = 3, 4, 5$ ) imply  $\mathfrak{L}'(x) > 0$  for  $0 \leq x \leq r - 1$ . Thus (8.49) implies  $\mathfrak{L}(0) < 0$ . Recalling  $f_1$  in (6.21) and  $\hat{\eta} \geq \eta$ , we get  $f_1 \leq \mathfrak{L}(0) < 0$ , contradicting (6.21, 1). This proves that (8.37) is impossible, whence (8.24) holds for  $J = k + 1$ . The proof of Lemma 8.2 is thus complete.
 
 **Lemma 8.3.** *For every  $I$  as in Lemma 8.2 and  $b = 1, \dots, q^{u-u}$ , we have*
 
@@ -1382,11 +1370,11 @@ $$(8.59) \quad \sum' \log \left| (\theta_0^{1/q})^{w_1^{(I)}(\hat{\boldsymbol{\l
 On noting (8.59), following the same line of arguments as in the proof of Lemma 8.2, and utilizing (8.19), we see that (8.53) implies
 
 $$\begin{aligned}
-(8.60) \quad \frac{c_1 q^{r+1-r_0}}{U} \cdot \text{LHS of (8.52)} &\leq c_1 \left[ g_{12} + \left( 1 + \frac{1}{2(c_{02} - 1)} \right) g_8 \right] \\
-&\quad + \frac{1}{c_2} \left[ q + \frac{1}{2(c_{02} - 1)} \left( 1 + \frac{1}{2g_2 + 1} \right) \right] + \frac{1}{c_3} \left[ \frac{1}{e_p \theta} (g_9 \eta^{r+1} + \hat{c}_{03}) \right. \\
-&\quad \left. + \left( 1 + \frac{1}{c_{02} - 1} \right) g_{10} \right] + \frac{1}{c_4} \left( 1 + \frac{1}{g_5} \right) \left[ 1 + \frac{1}{c_{02} - 1} + \frac{q \log q}{(q - 1) g_1} \right. \\
-&\quad \left. + \left( \theta + \frac{1}{p - 1} \right) \frac{e_p}{d} + \begin{cases} 0, & \text{if } p > 2 \\ (5/3)(\log q)/\log(q\eta^{r+1}), & \text{if } p = 2 \end{cases} \right].
-\end{aligned}$$
+ (8.60) \quad \frac{c_1 q^{r+1-r_0}}{U} \cdot \text{LHS of (8.52)} &\leq c_1 \left[ g_{12} + \left( 1 + \frac{1}{2(c_{02} - 1)} \right) g_8 \right] \\
+ &\quad + \frac{1}{c_2} \left[ q + \frac{1}{2(c_{02} - 1)} \left( 1 + \frac{1}{2g_2 + 1} \right) \right] + \frac{1}{c_3} \left[ \frac{1}{e_p \theta} (g_9 \eta^{r+1} + \hat{c}_{03}) \right. \\
+ &\quad \left. + \left( 1 + \frac{1}{c_{02} - 1} \right) g_{10} \right] + \frac{1}{c_4} \left( 1 + \frac{1}{g_5} \right) \left[ 1 + \frac{1}{c_{02} - 1} + \frac{q \log q}{(q - 1) g_1} \right. \\
+ &\quad \left. + \left( \theta + \frac{1}{p - 1} \right) \frac{e_p}{d} + \begin{cases} 0, & \text{if } p > 2 \\ (5/3)(\log q)/\log(q\eta^{r+1}), & \text{if } p = 2 \end{cases} \right].
+ \end{aligned}$$
 
 Write  $\mathfrak{R}_1$  for the right side of (8.60). Now (8.52) and (8.60) yield
 
@@ -1464,9 +1452,7 @@ By (7.1), (7.2), (1.4), (1.5) and [25], Lemma 1.8, we have  $[K(\zeta^{G_1}) : K
 
 $$(8.74) \quad \phi_b^{(I+1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q([S^{(I+1)}] + 1) \text{ with } (s, q) = 1, |\mathbf{t}| \leq T^{(I+1)}.$$
 
-In order to prove Lemma 8.4, it remains to verify (8.63) for  $s$  with  $q|s$ . For each  $b$  with  $1 \leq b \leq q^{\mu-u}$  and  $\mathbf{\Lambda}_b^{(I+1)} \neq \emptyset$ , we may assume  $\varrho^{(I+1)}(\hat{\lambda}), \hat{\lambda} \in \hat{\mathbf{\Lambda}}_b^{(I+1)}$ , are not all
-
-zero, and we define  $\mathcal{A}_b^{(I+1)}$  by (8.22). We now apply [27], Lemma 2.2 to each function in (8.27) with  $I$  replaced by  $I+1$  and with  $|\mathbf{t}| \leq \eta T^{(I+1)}$ , taking
+In order to prove Lemma 8.4, it remains to verify (8.63) for  $s$  with  $q|s$ . For each  $b$  with  $1 \leq b \leq q^{\mu-u}$  and  $\mathbf{\Lambda}_b^{(I+1)} \neq \emptyset$ , we may assume  $\varrho^{(I+1)}(\hat{\lambda}), \hat{\lambda} \in \hat{\mathbf{\Lambda}}_b^{(I+1)}$ , are not all zero, and we define  $\mathcal{A}_b^{(I+1)}$  by (8.22). We now apply [27], Lemma 2.2 to each function in (8.27) with  $I$  replaced by  $I+1$  and with  $|\mathbf{t}| \leq \eta T^{(I+1)}$ , taking
 
 $$(8.75) \quad R = q([S^{(I+1)}] + 1), \quad M = [T^{(I+1)} c_5 / (r+1)].$$
 
@@ -1520,11 +1506,11 @@ $$(8.84) \quad I_1 < I^*.$$
 
 The first main inductive argument with  $I = I_1$  gives, for  $b = 1, \dots, q^{\mu-u}$ ,
 
-$$(8.85) \quad \phi_b^{(I_1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq qS^{(I_1)}, |\mathbf{t}| \leq \eta T^{(I_1)}.$$
+$$(8.85) \quad \varphi_b^{(I_1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq qS^{(I_1)}, |\mathbf{t}| \leq \eta T^{(I_1)}.$$
 
 Define  $r_1 \in \mathbb{Z}$  by
 
-$$(8.86) \quad 1 \leq \eta^{r_1} T^{(I_1)} c_5 / (r + 1) < \eta^{-1}.$$
+$$(8.86) \quad 1 \leq \eta^{r_1} T^{(I_1)} c_5 / (r+1) < \eta^{-1}.$$
 
 Thus, by (8.18),
 
@@ -1532,27 +1518,27 @@ $$(8.87) \quad 0 \leq r_1 \leq r.$$
 
 **Lemma 8.5.** *For  $b = 1, \dots, q^{\mu-u}$ , we have*
 
-$$(8.88) \quad \phi_b^{(I_1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q^{r_1+1} S^{(I_1)}, |\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}.$$
+$$(8.88) \quad \varphi_b^{(I_1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q^{r_1+1} S^{(I_1)}, |\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}.$$
 
 *Proof.* If  $r_1 = 0$ , then (8.88) follows from (8.85). Thus we may assume  $r_1 \geq 1$ , and proceed to prove that for  $b = 1, \dots, q^{\mu-u}$  and  $J = 1, \dots, r_1 + 1$  we have
 
-$$(8.89) \quad \phi_b^{(I_1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q^J S^{(I_1)}, |\mathbf{t}| \leq \eta^J T^{(I_1)}.$$
+$$(8.89) \quad \varphi_b^{(I_1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q^J S^{(I_1)}, |\mathbf{t}| \leq \eta^J T^{(I_1)}.$$
 
 Note that (8.89) holds for  $J = 1$  by (8.85). Assume (8.89) holds for  $J = k$  with  $1 \leq k \leq r_1$ . We shall prove (8.89) for  $J = k + 1$ .
 
 For each  $b$  with  $1 \leq b \leq q^{\mu-u}$  and  $\mathbf{A}_b^{(I_1)} \neq \emptyset$ , we apply [27], Lemma 2.1 to each function in (8.27) with  $I = I_1$ , taking
 
-$$(8.90) \quad R = [q^k S^{(I_1)}], \quad M = [\eta^k T^{(I_1)} c_5 / (r + 1)].$$
+$$(8.90) \quad R = [q^k S^{(I_1)}], \quad M = [\eta^k T^{(I_1)} c_5 / (r+1)].$$
 
 We have  $M \geq 1$  by (8.86). Similarly to the proof of Lemma 8.2, we see that [27], (2.3) holds for each  $F_b^{(I_1)}(z; \mathbf{t})$  with  $|\mathbf{t}| \leq \eta^{k+1} T^{(I_1)}$  whenever (8.30) holds for  $R$  and  $M$  given by (8.90). By (8.90), (8.86), (6.22) and (6.24), we have
 
-$$(8.91) \quad S^{(I_1)}(2q^k - 1/g_2) < 2R + 1 \leq S^{(I_1)}(2q^k + (r + 1)/(c_5 \eta^{r_1+1} g_2 g_4)),$$
+$$(8.91) \quad S^{(I_1)}(2q^k - 1/g_2) < 2R + 1 \leq S^{(I_1)}(2q^k + (r+1)/(c_5 \eta^{r_1+1} g_2 g_4)),$$
 
-$$(8.92) \quad \eta^k T^{(I_1)} c_5 / (r + 1) < M + 1 \leq (\eta^k + \eta^{r_1}) T^{(I_1)} c_5 / (r + 1).$$
+$$(8.92) \quad \eta^k T^{(I_1)} c_5 / (r+1) < M + 1 \leq (\eta^k + \eta^{r_1}) T^{(I_1)} c_5 / (r+1).$$
 
 Now, by (6.15), (6.1), (8.87), the definition of  $h$  in §6.1 and (1.8),
 
-$$\begin{aligned} \log(2.5q^{r_1+1} S) &\leq \log(2.5c_3 q^{r+2} (r + 1) d(h + v \log q)) \leq g_0 / (r + 1) \\ &+ (\log g_0)(h + v \log q) / g_0 \leq (1/(r + 1) + (\log g_0)/g_0)(h + v \log q). \end{aligned}$$
+$$\begin{aligned} \log(2.5q^{r_1+1} S) &\leq \log(2.5c_3 q^{r+2} (r+1) d(h + v \log q)) \leq g_0 / (r+1) \\ &+ (\log g_0)(h + v \log q) / g_0 \leq (1/(r+1) + (\log g_0)/g_0)(h + v \log q). \end{aligned}$$
 
 By (6.15), Tables 6.1 and 6.3, we have
 
@@ -1580,15 +1566,13 @@ which can be verified by Table 6.1 and the fact that  $g_0 > 40$  (see (1.8)). B
 
 $$\leq \frac{\eta^k + \eta^{r_1}}{q^r} \left( 2c_5q^k + \frac{r+1}{\eta^{r_1+1}g_2g_4} + \frac{1}{\eta^{r_1+1}qg_4e_p\theta c_3} \right).$$
 
-Now the right side of (8.95) is an increasing function of  $k$  on the interval  $[1, r]$ . Note that  $1 \leq k \leq r_1 \leq r$ . Thus, further by (6.21.12), we have
-
- $(c_1/U) \cdot \text{RHS}$  of (8.30) with  $R$  and  $M$  given by (8.90)
+Now the right side of (8.95) is an increasing function of  $k$  on the interval  $[1, r]$ . Note that  $1 \leq k \leq r_1 \leq r$ . Thus, further by (6.21.12), we have $(c_1/U) \cdot \text{RHS}$  of (8.30) with  $R$  and  $M$  given by (8.90)
 
 $$\begin{aligned} &\leq \frac{2\eta^{r_1}}{q^r} \left( 2c_5 q^{r_1} + \frac{r+1}{\eta^{r_1+1} g_2 g_4} + \frac{1}{\eta^{r_1+1} q g_4 e_p \theta c_3} \right) \\ &\leq 4c_5 \eta^r + \frac{2}{q^r \eta g_4} \left( \frac{r+1}{g_2} + \frac{1}{q c_3 e_p \check{\theta}} \right) \leq c_1 \leq (c_1/U) \cdot \text{LHS} \text{ of (8.30)}. \end{aligned}$$
 
 Thus [27], (2.3) holds for each  $F_b^{(I_1)}(z; \mathbf{t})$  with  $|\mathbf{t}| \leq \eta^{k+1} T^{(I_1)}$ . By applying [27], Lemma 2.1, and by (8.30) (with  $R$  and  $M$  given by (8.90)), (8.91), (8.92) and Lemma 8.1, we obtain for  $b = 1, \dots, q^{\mu-u}$ 
 
-$$\begin{aligned} (8.96) \quad &\text{ord}_p \varphi_b^{(I_1)}(s/q; \mathbf{t}) + (D_{-1} + 1)(D_0 + 1)(\theta + 1/(p-1)) - \mathcal{A}_b^{(I_1)} \\ &> 2c_5 \eta^k (q^k - 1/(2g_2)) U / (c_1 q^r) \quad \text{for all } s \in \mathbb{Z}, |\mathbf{t}| \leq \eta^{k+1} T^{(I_1)}. \end{aligned}$$
+$$\begin{aligned} (8.96) \quad &\text{ord}_p \varphi_b^{(I_1)}(s/q; \mathbf{t}) + (D_{-1} + 1)(D_0 + 1)(\theta + 1/(p-1)) - \mathcal{A}_b^{(I_1)} \\ &> 2c_5 \eta^k (q^k - 1/(2g_2)) U/(c_1 q^r) \quad \text{for all } s \in \mathbb{Z}, |\mathbf{t}| \leq \eta^{k+1} T^{(I_1)}. \end{aligned}$$
 
 Now we prove (8.89) for  $J = k + 1$ . Suppose it were false, i.e., there exist  $b$  (with  $1 \leq b \leq q^{\mu-u}$ ),  $s, \mathbf{t}$  such that
 
@@ -1606,9 +1590,7 @@ Recalling (8.18), (8.84) and (8.86), we define
 
 $$(9.1) \quad I_2 = \left[ \frac{3(\max(g_1, e_p, f_p \log p) + v \log q) - I_1 \log(q \eta^{r+1})}{\log q} \right] + 1, \quad I_3 = I_1 + I_2.$$
 
-**The second main inductive argument.** Under (8.84) and the hypothesis of the first main inductive argument, for every  $I \in \mathbb{Z}$  with  $I_1 \leq I \leq I_3$  there exist non-empty  $\mathbf{\Lambda}^{(I)} \subseteq \mathbb{Z}^r$ ,
-
- $\mathbf{x}^{(I)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I)} \in \mathbb{Z}$  satisfying (8.1) and  $\varrho^{(I)}(\hat{\mathbf{\lambda}}) \in \mathcal{O}_K$ ,  $\hat{\mathbf{\lambda}} \in \hat{\mathbf{\Lambda}}^{(I)}$ , not all zero, satisfying (7.25) with  $\varrho$  replaced by  $\varrho^{(I)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have
+**The second main inductive argument.** Under (8.84) and the hypothesis of the first main inductive argument, for every  $I \in \mathbb{Z}$  with  $I_1 \leq I \leq I_3$  there exist non-empty  $\mathbf{\Lambda}^{(I)} \subseteq \mathbb{Z}^r$ , $\mathbf{x}^{(I)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I)} \in \mathbb{Z}$  satisfying (8.1) and  $\varrho^{(I)}(\hat{\mathbf{\lambda}}) \in \mathcal{O}_K$ ,  $\hat{\mathbf{\lambda}} \in \hat{\mathbf{\Lambda}}^{(I)}$ , not all zero, satisfying (7.25) with  $\varrho$  replaced by  $\varrho^{(I)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have
 
 $$(9.2) \quad \varphi_b^{(I)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q[q^{r_1} S^{(I_1)}], \quad |\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}.$$
 
@@ -1642,9 +1624,7 @@ $$c_1 \geq 2c_5 \eta^{r_1} q^{r_1+1-r} + \{(r+1)/(\eta g_2) + 1/(q c_3 e_p \thet
 
 which is a consequence of (6.21.12), implies (9.5), and hence [27], (2.3). Further
 
-$$(9.8) \quad 2(1 - 1/q)R\theta > 2(1 - 1/q)R\theta \eta^{r_1+1} T^{(I_1)} c_5/(r+1)$$
-
-$$\geq 2c_5(q-1)\eta^{r_1+1} \{q^{r_1} - (r+1)/(c_5 \eta^{r_1+1} g_2 g_4)\} U/(c_1 q^r).$$
+$$(9.8) \quad \begin{aligned} 2(1 - 1/q)R\theta &> 2(1 - 1/q)R\theta \eta^{r_1+1} T^{(I_1)} c_5/(r+1) \\ &\geq 2c_5(q-1)\eta^{r_1+1} \{q^{r_1} - (r+1)/(c_5 \eta^{r_1+1} g_2 g_4)\} U/(c_1 q^r). \end{aligned}$$
 
 We also have
 
@@ -1717,15 +1697,15 @@ $$(9.20) \quad f_8 < \mathfrak{L}(0, I_3 - 1).$$
 
 Summing up, (9.14), (9.15) and (9.20) give  $f_8 < 0$ , contradicting (6.21.8). This proves that (9.11) is impossible, whence (9.3) holds and Lemma 9.1 follows.
 
-**Lemma 9.2.** *For every  $I$  as in Lemma 9.1 there exist non-empty  $\mathbf{\Lambda}^{(I+1)} \subseteq \mathbb{Z}^r$ ,  $\mathbf{x}^{(I+1)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I+1)} \in \mathbb{Z}$  satisfying (8.1) with  $I$  replaced by  $I+1$  and  $\varrho^{(I+1)}(\hat{\mathbf{\lambda}}) \in \mathcal{O}_K$ ,  $\hat{\mathbf{\lambda}} \in \hat{\mathbf{\Lambda}}^{(I+1)}$ , not all zero, satisfying (7.25) with  $\varrho$  replaced by  $\varrho^{(I+1)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have*
+**Lemma 9.2.** *For every  $I$  as in Lemma 9.1 there exist non-empty  $\mathbf{\Lambda}^{(I+1)} \subseteq \mathbb{Z}^r$ ,  $\mathbf{x}^{(I+1)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I+1)} \in \mathbb{Z}$  satisfying (8.1) with  $I$  replaced by  $I+1$  and  $\varrho^{(I+1)}(\hat{\boldsymbol{\lambda}}) \in \mathcal{O}_K$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\mathbf{\Lambda}}^{(I+1)}$ , not all zero, satisfying (7.25) with  $\varrho$  replaced by  $\varrho^{(I+1)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have*
 
 $$(9.21) \quad \varphi_b^{(I+1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q[q^{r_1} S^{(I_1)}], \quad |\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}.$$
 
-*Proof.* By Lemma 9.1, we have (9.3). By the argument and construction in the proof of Lemma 8.4, there exist non-empty  $\mathbf{\Lambda}^{(I+1)} \subseteq \mathbb{Z}^r$ ,  $\mathbf{x}^{(I+1)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I+1)} \in \mathbb{Z}$  and  $\varrho^{(I+1)}(\hat{\mathbf{\lambda}}) \in \mathcal{O}_K$ ,  $\hat{\mathbf{\lambda}} \in \hat{\mathbf{\Lambda}}^{(I+1)}$ , not all zero, having all the properties stated in the current lemma, such that for  $b = 1, \dots, q^{\mu-u}$ , we have
+*Proof.* By Lemma 9.1, we have (9.3). By the argument and construction in the proof of Lemma 8.4, there exist non-empty  $\mathbf{\Lambda}^{(I+1)} \subseteq \mathbb{Z}^r$ ,  $\mathbf{x}^{(I+1)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I+1)} \in \mathbb{Z}$  and  $\varrho^{(I+1)}(\hat{\boldsymbol{\lambda}}) \in \mathcal{O}_K$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\mathbf{\Lambda}}^{(I+1)}$ , not all zero, having all the properties stated in the current lemma, such that for  $b = 1, \dots, q^{\mu-u}$ , we have
 
 $$(9.22) \quad \varphi_b^{(I+1)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q[q^{r_1} S^{(I_1)}] \text{ with } (s, q) = 1, \quad |\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}.$$
 
-It remains to prove (9.21) for  $s$  with  $q|s$ . For each  $b$  with  $1 \leq b \leq q^{\mu-u}$  and  $\mathbf{\Lambda}_b^{(I+1)} \neq \emptyset$ , we may assume  $\varrho^{(I+1)}(\hat{\mathbf{\lambda}})$ ,  $\hat{\mathbf{\lambda}} \in \hat{\mathbf{\Lambda}}_b^{(I+1)}$ , are not all zero. We now apply [27], Lemma 2.2 to each function in (8.27) with  $I$  replaced by  $I+1$  and  $|\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}$ , and with  $R$  and  $M$  given by (9.4). By (9.22), the definition of  $h$  in §6.1 and Lemma 8.1, we see that [27], (2.6) holds for each  $F_b^{(I+1)}(z; \mathbf{t})$  with  $|\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}$  whenever
+It remains to prove (9.21) for  $s$  with  $q|s$ . For each  $b$  with  $1 \leq b \leq q^{\mu-u}$  and  $\mathbf{\Lambda}_b^{(I+1)} \neq \emptyset$ , we may assume  $\varrho^{(I+1)}(\hat{\boldsymbol{\lambda}})$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\mathbf{\Lambda}}_b^{(I+1)}$ , are not all zero. We now apply [27], Lemma 2.2 to each function in (8.27) with  $I$  replaced by  $I+1$  and  $|\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}$ , and with  $R$  and  $M$  given by (9.4). By (9.22), the definition of  $h$  in §6.1 and Lemma 8.1, we see that [27], (2.6) holds for each  $F_b^{(I+1)}(z; \mathbf{t})$  with  $|\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}$  whenever
 
 $$(9.23) \quad \begin{aligned} & U + (D_{-1} + 1)(D_0 + 1)(\theta + 1/(p - 1)) \\ & \geq 2(1 - 1/q)R\theta + 2 \max(h + v \log q, \log(2R))/\log p. \end{aligned}$$
 
@@ -1827,7 +1807,7 @@ Thus (3.1) with  $m = 0$  follows from (6.21.18).
 
 (ii)  $1 \leq m < r$ . By (10.5), (10.6), (10.10), (6.5), (6.8) we have
 
-$$(\mathcal{S}_m + 1) \binom{\mathcal{T}_m + m + 1}{m + 1} > \frac{2 \left(1 - \frac{1}{g_2}\right) \eta^{(r+1)I_1 m}}{(m+1)! 3r} \left(\frac{q}{c_1 \theta e_p f_p \log p}\right)^{m+1} SD^{m+1}$$
+$$(\mathcal{S}_m + 1) \binom{\mathcal{T}_m + m + 1}{m + 1} > \frac{2\left(1 - \frac{1}{g_2}\right) \eta^{(r+1)I_1 m}}{(m+1)! 3r} \left(\frac{q}{c_1 \theta e_p f_p \log p}\right)^{m+1} SD^{m+1}$$
 
 and for any  $1 \leq i_1 < \dots < i_m \leq r$ 
 
@@ -1841,7 +1821,7 @@ $$q^{I_3 m} \eta^{(r+1)I_1 m} > e^{3m(\max(g_1, e_p, f_p \log p) + v \log q)} \g
 
 (iii)  $m = r$ . By (10.5), (10.6), (10.10), (6.4), (6.5), (6.7), (6.8) we have
 
-$$(\mathcal{S}_r + 1) \binom{\mathcal{T}_r + r}{r} > \frac{2 \left(1 - \frac{1}{g_2}\right) \eta^{(r+1)I_1 r}}{r! 3r} \left(\frac{q}{c_1 \theta e_p f_p \log p}\right)^r SD^r,$$
+$$(\mathcal{S}_r + 1) \binom{\mathcal{T}_r + r}{r} > \frac{2\left(1 - \frac{1}{g_2}\right) \eta^{(r+1)I_1 r}}{r! 3r} \left(\frac{q}{c_1 \theta e_p f_p \log p}\right)^r SD^r,$$
 
 $$\mathcal{D}_0 \mathcal{D}_1 \dots \mathcal{D}_r \leq q^{-u} (1 + 1/g_5)(1 + e)(2 + 1/g_2) c_0 p^{f_p} \log d^*$$
 
@@ -2474,7 +2454,7 @@ $$g_{10} = \begin{cases} \exp(-1 + 10^{-26}) c_3 (r-1) / (c_2 g_2 p^\kappa), & \
 
 $$g_{11} = 4(\varrho_1/\varrho)qc_0c_1c_3c_4(a^*p^\kappa)^r(r-1)^{r-1}(r+1)^{r+1}(r!)^{-2}e^{1-r}g_0g_1$$
 
- $\cdot p^{1.6f_p}/(f_p \log p)$  (defined only when  $d \geq 2$ ),
+$$\cdot p^{1.6f_p}/(f_p \log p) \quad (\text{defined only when } d \geq 2),$$
 
 $$g_{12} = \begin{cases} g_1/(2g_7) + 1/g_{11}, & \text{if } d \geq 2, \\ 0, & \text{if } d = 1. \end{cases}$$
 
@@ -2605,7 +2585,7 @@ $$(15.29) \quad \log \left\{ e \left( 2 + \frac{S}{D_{-1} + 1} \cdot \begin{case
 
 $$(15.30) \quad x \log \left( \frac{1}{e^h} + \frac{(r-1)D}{c_1 c_2 p^\kappa} \frac{1}{x} \right) \leq g_{10} \frac{1}{c_1 c_3} \frac{SD}{d} \quad \text{for } x \geq 1.$$
 
-**16 The auxiliary functions**
+### 16 The auxiliary functions
 
 Let  $L_i(z_0, \dots, z_n)$  and  $\alpha'_i$  ( $1 \leq i \leq r$ ) be specified in §14. In §5, we replace  $l'_i$ ,  $\alpha'_i$  ( $1 \leq i \leq r$ ) (originally specified in §4) by those specified in §14, and recall  $\theta_i$  ( $1 \leq i \leq r$ ) given by (5.9). As proved in §7, there exist  $a'_1, \dots, a'_r, d_1, \dots, d_r \in \mathbb{Z}$  such that
 
@@ -2711,7 +2691,7 @@ $$(17.4) \quad \text{ord}_p \left( \prod_{i=1}^r (\alpha_i^{I^{p^k}} \zeta^{a_i'
 
 (Here we have used Lemma 7.1.) For  $b = 1, \dots, q^{\mu-u}$ , define
 
-$$(17.5) \quad A_b^{(I)} = \left\{ \lambda \in A^{(I)} : \sum_{i=1}^r d_i(\lambda_i - \lambda_i^{(I)}) \equiv b G_1 \pmod{G_0} \right\}.$$
+$$(17.5) \quad A_b^{(I)} = \left\{ \lambda \in A^{(I)} : \sum_{i=1}^r d_i(\lambda_i - \lambda_i^{(I)}) \equiv bG_1 \pmod{G_0} \right\}.$$
 
 Then  $A^{(I)}$  has a partition  $A^{(I)} = \bigcup_{b=1}^{q^{\mu-u}} A_b^{(I)}$ . Define
 
@@ -2745,9 +2725,7 @@ $$(17.13) \quad 1 \geq \frac{1}{(q\eta^{r+1})^I} + \left(1 + \frac{1}{g_5}\right
 
 $$(17.14) \quad \text{ord}_p(\mathcal{E} - 1) \geq U$$
 
-for  $\alpha_1, \dots, \alpha_n$  and  $b_1, \dots, b_n$  in the Main Theorem. Then for every  $I \in \mathbb{Z}$  with  $0 \leq I \leq I_0$  there exist non-empty  $A^{(I)} \subseteq \mathbb{Z}^r$ ,  $\mathbf{x}^{(I)} \in \mathbb{R}^r$ ,  $e^{(I)} \in \mathbb{Z}$  satisfying (17.1) and
-
- $\varrho^{(I)}(\hat{\boldsymbol{\lambda}}) \in \mathcal{C}_K$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\boldsymbol{A}}^{(I)}$ , not all zero, satisfying (16.16) with  $\varrho$  replaced by  $\varrho^{(I)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have
+for  $\alpha_1, \dots, \alpha_n$  and  $b_1, \dots, b_n$  in the Main Theorem. Then for every  $I \in \mathbb{Z}$  with  $0 \leq I \leq I_0$  there exist non-empty  $A^{(I)} \subseteq \mathbb{Z}^r$ ,  $\mathbf{x}^{(I)} \in \mathbb{R}^r$ ,  $e^{(I)} \in \mathbb{Z}$  satisfying (17.1) and $\varrho^{(I)}(\hat{\boldsymbol{\lambda}}) \in \mathcal{C}_K$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\boldsymbol{A}}^{(I)}$ , not all zero, satisfying (16.16) with  $\varrho$  replaced by  $\varrho^{(I)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have
 
 $$(17.15) \quad \varphi_b^{(I)}(s; \boldsymbol{t}) = 0 \quad \text{for all } |s| \leq qS^{(I)}, |\boldsymbol{t}| \leq \eta T^{(I)}.$$
 
@@ -2851,9 +2829,7 @@ Recalling (17.12), (17.26) and (17.28), we define
 
 $$(18.1) \quad I_2 = \left\lceil \frac{3(\max(g_1, e_p, f_p \log p) + v \log q) - I_1 \log(q\eta^{r+1})}{\log q} \right\rceil + 1, \quad I_3 = I_1 + I_2.$$
 
-**The second main inductive argument.** *Under (17.26) and the hypothesis of the first main inductive argument, for every  $I \in \mathbb{Z}$  with  $I_1 \leq I \leq I_3$  there exist non-empty  $\mathcal{A}^{(I)} \subseteq \mathbb{Z}^r$ ,*
-
- $\mathbf{x}^{(I)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I)} \in \mathbb{Z}$  satisfying (17.1) and  $\varrho^{(I)}(\hat{\boldsymbol{\lambda}}) \in \mathcal{C}_K$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\boldsymbol{A}}^{(I)}$ , not all zero, satisfying (16.16) with  $\varrho$  replaced by  $\varrho^{(I)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have
+**The second main inductive argument.** *Under (17.26) and the hypothesis of the first main inductive argument, for every  $I \in \mathbb{Z}$  with  $I_1 \leq I \leq I_3$  there exist non-empty  $\mathcal{A}^{(I)} \subseteq \mathbb{Z}^r$ ,* $\mathbf{x}^{(I)} \in \mathbb{R}^r$ ,  $\varepsilon^{(I)} \in \mathbb{Z}$  satisfying (17.1) and  $\varrho^{(I)}(\hat{\boldsymbol{\lambda}}) \in \mathcal{C}_K$ ,  $\hat{\boldsymbol{\lambda}} \in \hat{\boldsymbol{A}}^{(I)}$ , not all zero, satisfying (16.16) with  $\varrho$  replaced by  $\varrho^{(I)}$ , such that for  $b = 1, \dots, q^{\mu-u}$ , we have
 
 $$(18.2) \quad \varphi_b^{(I)}(s; \mathbf{t}) = 0 \quad \text{for all } |s| \leq q[q^{r_1} S^{(I_1)}], |\mathbf{t}| \leq \eta^{r_1+1} T^{(I_1)}.$$
 
@@ -2919,7 +2895,7 @@ Theorem 3 and Theorem 4 can be deduced from Theorem II, following the patterns o
 - [4] Baker A. and Stark H. M.: On a fundamental inequality in number theory. *Ann. Math.* **94** (1971), 190–199
 - [5] Baker A. and Wüstholz G.: Logarithmic forms and group varieties. *J. Reine Angew. Math.* **442** (1993), 19–62
 - [6] Blichfeldt H. F.: A new principle in the geometry of numbers with some applications. *Trans. Amer. Math. Soc.* **15** (1914), 227–235
-- [7] Bombieri E. and Vaaler J.: On Siegel’s lemma. *Invent. Math.* **73** (1983), 11–32; Addendum, *ibid.* **75** (1984), 377
+- [7] Bombieri E. and Vaaler J.: On Siegel’s lemma. *Invent. Math.* **73** (1983), 11–32; *Addendum*, *ibid.* **75** (1984), 377
 
 - [8] Cassels J. W. S.: An Introduction to the Geometry of Numbers, Second Printing. Grundlehren Math. Wiss. 99, Springer, 1971
 - [9] Fröhlich A. and Taylor M. J.: Algebraic Number Theory. Cambridge University Press, 1991

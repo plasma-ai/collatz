@@ -200,13 +200,13 @@ The digits 1, 2 of the saturated words in rational base 3/2 turn out to be unpre
 
 $$\text{sat}(k) = \max\{n \in \mathbb{N}, |\langle n \rangle| = k\}.$$
 
-**Proposition 11.** *For all  $k \geq 1$ ,  $\langle \text{sat}(k) \rangle$  is the unique admissible word of length  $k$  with digits in  $\{1, 2\}$ .*
+**Proposition 11.** For all  $k \geq 1$ ,  $\langle \text{sat}(k) \rangle$  is the unique admissible word of length  $k$  with digits in  $\{1, 2\}$ .
 
 **Proof.** By the odometer as described in Proposition 3, if  $\langle n \rangle$  is of length  $k$  and contains a 0 digit, then  $\langle n + 1 \rangle$  is of the same length  $k$ . This shows that the inequality  $|\langle n + 1 \rangle| > |\langle n \rangle|$  happens exactly when  $\langle n \rangle$  contains no 0 digit except possibly as an irrelevant prefix. □
 
 For instance, a look at  $\langle n \rangle$  for  $1 \leq n \leq 27$  in Table 1 yields  $\text{sat}(k)$  and the corresponding word for  $k \leq 7$  in Table 2. Observe in Table 2 that  $\langle \text{sat}(k - 1) \rangle$  is a prefix of  $\langle \text{sat}(k) \rangle$ . Indeed, this is true for all  $k \geq 1$ .
 
-**Proposition 12.** *For all  $k \geq 2$ , we have  $\langle \text{sat}(k) \rangle = \langle \text{sat}(k - 1) \rangle a_0$  where  $a_0 \in \{1, 2\}$  and  $a_0 \equiv \text{sat}(k - 1) \pmod{2}$ .*
+**Proposition 12.** For all  $k \geq 2$ , we have  $\langle \text{sat}(k) \rangle = \langle \text{sat}(k - 1) \rangle a_0$  where  $a_0 \in \{1, 2\}$  and  $a_0 \equiv \text{sat}(k - 1) \pmod{2}$ .
 
 **Proof.** Since  $\mathcal{L}$  is prefix-closed, it follows from Proposition 11 that the length  $k - 1$  prefix of  $\langle \text{sat}(k) \rangle$  equals  $\langle \text{sat}(k - 1) \rangle$ . Thus  $\langle \text{sat}(k) \rangle = \langle \text{sat}(k - 1) \rangle a_0$  where  $a_0 \in \{1, 2\}$ , and  $a_0 \equiv \text{sat}(k - 1) \pmod{2}$  by Proposition 2. □
 
@@ -272,10 +272,10 @@ an infinite word over  $\{1, 2\}$ . Informally, recall that an infinite word  $w
 
 **Table 3.** The word  $\langle \text{sat}(200) \rangle = \langle U^{200}(0) \rangle$ .
 
-| 21221112212112212121122112121111122112111112122222112212122112121     |
-|-----------------------------------------------------------------------|
-| 121122221221222221211111221221121211222111221111222121211122221121212 |
-| 122122121222121211111111121212222211111221111212122221211111211212    |
+| 21221112212112212121122121121112121112212111112122222112212122112121   |
+|------------------------------------------------------------------------|
+| 1211222212212222212111111221212112111222111221112221212111222212111212 |
+| 1221221212221212111111111212122222111112211111212122221212111112112    |
 
 Our second question is about fully understanding the Collatz map  $T$  in rational base  $3/2$ .
 

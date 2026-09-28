@@ -12,18 +12,18 @@
   "source": {
     "name": "tao_2016_erdos_discrepancy.pdf",
     "size": 436359,
-    "mtime_ns": 1790154592785244078,
+    "mtime_ns": 1790582607663845789,
     "pages": 27,
     "sha256": "9c13d7a396da3354bf30bc719464230cf91ddf16ef0666612c9530b07e1d68a2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "dcb933fd0130f77e4e0af4551d78ef22418cbaa3d1d55530fb4c901d4c4fdeba",
+      "stamp": "2073514eeba0ca6a6e6e0f7c55fc19c07b869261f4eb4bc3a9098f7b5a945f31",
       "sha256": "fe3246c5c6bb534ed01a8dc5ff2da5b1477853f17c9f1d9f7f7ad6fd23478b1b"
     },
     "tex": {
-      "stamp": "a8b48d4e8ca95e93f6020b4f1b89b817b2652c213c32a6b03a6a2f35be949583",
+      "stamp": "29d5317edd49c6fbe35c5503fcecbc265d863cd779c8e570a68c14ce6917f2ee",
       "sha256": "bf859d91128648e8e26c4abc296c9444ef8190018cf14b9ebf05799d064c7386"
     }
   },

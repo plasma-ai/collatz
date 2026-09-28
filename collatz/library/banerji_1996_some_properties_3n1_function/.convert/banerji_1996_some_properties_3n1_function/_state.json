@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:40:12.844568Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:14:13.277962Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker",
   "seed_sha256": "1894255ce58776f3521d7da2b583dbe6a9e5a95e3c0768d1dd51b9369a8ab99e",
@@ -12,7 +12,7 @@
   "source": {
     "name": "banerji_1996_some_properties_3n1_function.pdf",
     "size": 366116,
-    "mtime_ns": 1790154592521607120,
+    "mtime_ns": 1790582606988709723,
     "pages": 15,
     "sha256": "8b02287a4036d9504917e36816d07165ef360d913404c89db9151b251bb55b70",
     "invalidated": false
@@ -45,15 +45,15 @@
       "tokens": 5031
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:40:10.995691Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:13.277962Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 29.139,
+      "seconds": 58.978,
       "pages": 15,
       "chars": 18123,
-      "sha256": "26fd81dff6aeef7e88921c76a12641a70b7e152684bbc32c9d1b2dbc0d56dd34",
+      "sha256": "ef321cfa1a3977306abf10d4ff000ad85382c1bda042480efecaf1ea32fd481b",
       "notes": null,
-      "similarity": 0.6487402074952361,
+      "similarity": 0.6404827440186323,
       "tokens": 4427
     },
     "markitdown": {

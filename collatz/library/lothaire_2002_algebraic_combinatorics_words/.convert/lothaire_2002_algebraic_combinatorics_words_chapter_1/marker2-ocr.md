@@ -58,11 +58,9 @@ We briefly introduce the basic terminology on words. A more detailed presentatio
 
 The set  $A^*$  is a monoid. Indeed, the concatenation of words is associative, and the empty word is a neutral element for concatenation. The set  $A^+$  is usually called the *free semigroup* over  $A$ , while  $A^*$  is usually called the *free monoid*.
 
-A word  $w$  is called a *factor* (resp. a *prefix*, resp. a *suffix*) of a word  $u$  if there exist words  $x, y$  such that  $u = xwy$  (resp.  $u = wy$ , resp.  $u = xw$ ). The factor (resp. the prefix, resp. the suffix) is *proper* if  $xy \neq \varepsilon$  (resp.  $y \neq \varepsilon$ , resp.  $x \neq \varepsilon$ ). The set of words over a finite alphabet  $A$  can be conveniently seen as a
+A word  $w$  is called a *factor* (resp. a *prefix*, resp. a *suffix*) of a word  $u$  if there exist words  $x, y$  such that  $u = xwy$  (resp.  $u = wy$ , resp.  $u = xw$ ). The factor (resp. the prefix, resp. the suffix) is *proper* if  $xy \neq \varepsilon$  (resp.  $y \neq \varepsilon$ , resp.  $x \neq \varepsilon$ ). The set of words over a finite alphabet  $A$  can be conveniently seen as a tree. Figure 1.1 represents  $\{a, b\}$  as a binary tree. The vertices are the elements of  $A^*$ . The root is the empty word  $\varepsilon$ . The sons of a node  $x$  are the words  $xa$  for  $a \in A$ . Every word  $x$  can also be viewed as the path from leading from the root to the node  $x$ . A word  $x$  is a prefix of a word  $y$  of it is an ancestor in the tree. We denote by  $\text{alph } w$  the set of letters having at least one occurrence in the word  $w$ .
 
 **Figure 1.1.** The tree of the free monoid.
-
-tree. Figure 1.1 represents  $\{a, b\}$  as a binary tree. The vertices are the elements of  $A^*$ . The root is the empty word  $\varepsilon$ . The sons of a node  $x$  are the words  $xa$  for  $a \in A$ . Every word  $x$  can also be viewed as the path from leading from the root to the node  $x$ . A word  $x$  is a prefix of a word  $y$  of it is an ancestor in the tree. We denote by  $\text{alph } w$  the set of letters having at least one occurrence in the word  $w$ .
 
 The set of factors of a word  $x$  is denoted  $F(x)$ . We denote by  $F(X)$  the set of factors of words in  $X \subset A^*$ . The *reversal* of a word  $w = a_1 a_2 \cdots a_n$ , where  $a_1, \dots, a_n$  are letters, is the word  $\tilde{w} = a_n a_{n-1} \cdots a_1$ . Similarly, for  $X \subset A^*$ , we denote  $\tilde{X} = \{\tilde{x} \mid x \in X\}$ . A *palindrome word* is a word  $w$  such that  $w = \tilde{w}$ . If  $|w|$  is even, then  $w$  is a palindrome if and only if  $w = x\tilde{x}$  for some word  $x$ . Otherwise  $w$  is a palindrome if and only if  $w = xa\tilde{x}$  for some word  $x$  and some letter  $a$ .
 
@@ -78,11 +76,9 @@ The *prefix order* is the partial order defined by  $x \leq y$  if  $x$  is a pr
 
 Two other orders, the *radix order* and the are refinements of the prefix order which are defined for words over an ordered alphabet  $A$ . Both are total orders.
 
-The *radix order* is defined by  $x \leq y$  if  $|x| < |y|$  or  $|x| = |y|$  and  $x = uax'$  and  $y = uby'$  with  $a, b$  letters and  $a \leq b$ . If integers are represented in base  $k$  without
+The *radix order* is defined by  $x \leq y$  if  $|x| < |y|$  or  $|x| = |y|$  and  $x = uax'$  and  $y = uby'$  with  $a, b$  letters and  $a \leq b$ . If integers are represented in base  $k$  without leading zeroes, then the radix order on their representations corresponds to the natural ordering of the integers. If we allow leading zeroes, the same holds provided the words have the same length (which always can be achieved by padding).
 
 **Figure 1.2.** The tree of integers in binary notation.
-
-leading zeroes, then the radix order on their representations corresponds to the natural ordering of the integers. If we allow leading zeroes, the same holds provided the words have the same length (which always can be achieved by padding).
 
 For  $k = 2$ , the tree of words without leading zeroes is given in Figure 1.2. The radix order corresponds to the order in which the vertices are met in a breadth-first traversal. The index of a word in the radix order is equal to the number represented by the word in base 2.
 
@@ -90,9 +86,7 @@ The *lexicographic order*, also called *alphabetic order*, is defined as follows
 
 A *Lyndon word* is a primitive word which is minimal for the lexicographic order in its conjugacy class. Thus, each nonempty word is a conjugate of a power of some Lyndon word.
 
-The following result is known as Fine and Wilf's Theorem (see Proposi-
-
-tion 1.3.5 in Lothaire 1983 and Theorem 8.1.4). As usual,  $\gcd(n, m)$  denotes the greatest common divisor of  $n$  and  $m$ .
+The following result is known as Fine and Wilf's Theorem (see Proposition 1.3.5 in Lothaire 1983 and Theorem 8.1.4). As usual,  $\gcd(n, m)$  denotes the greatest common divisor of  $n$  and  $m$ .
 
 **PROPOSITION 1.2.1** (Fine and Wilf). *Let  $x, y$  be words, let  $n = |x|$ ,  $m = |y|$ ,  $d = \gcd(n, m)$ . If two powers  $x^p$  and  $y^q$  of  $x$  and  $y$  have a common prefix of length at least  $n + m - d$ , then  $x$  and  $y$  are powers of the same word.*
 
@@ -294,43 +288,41 @@ $$t = 0 \ 1 \ 10 \ 1001 \ 100110110 \ 1001101100110001 \cdots$$
 
 EXAMPLE 1.2.10. Let  $A = \{a, b\}$ . Let  $\varphi$  be the morphism defined by
 
-$$\varphi : \begin{array}{cc} a & \mapsto ab \\ b & \mapsto a \end{array}$$
+$$\varphi : \begin{array}{cc} a \mapsto ab \\ b \mapsto a \end{array}$$
 
 The *Fibonacci* word is the infinite word  $f = \varphi^\omega(a)$ . The first letters of  $f$  are
 
- $f = abaababaabaabaabaabaabaabaabaabaab \cdots$ 
+$$f = abaababaabaabaabaabaabaabaabaab \cdots$$
 
 One has also  $f = \lim_{n \rightarrow \infty} f_n$  where the sequence of words  $f_n = \varphi^n(a)$  can also be defined by
 
-$$f_0 = a, \quad f_1 = ab, \quad f_{n+2} = f_{n+1}f_n$$
+$$f_0 = a, f_1 = ab, f_{n+2} = f_{n+1}f_n$$
 
 The sequence of lengths of the words  $f_n$  is the traditional sequence of Fibonacci numbers (see Example 1.4.2).
 
-**1.2.3. Two-sided infinite words**
+### 1.2.3. Two-sided infinite words
 
-We denote by  $A^{\mathbb{Z}}$  the set of two-sided infinite words on  $A$ , which is the set of sequences of symbols of  $A$  indexed by integers. For  $x \in A^{\mathbb{Z}}$ , the *shift* function is the function  $\sigma : A^{\mathbb{Z}} \rightarrow A^{\mathbb{Z}}$  defined by  $\sigma(x) = y$  with  $y_n = x_{n-1}$  for  $n \in \mathbb{Z}$ . Observe that, contrary to the one-sided case, the shift is a one-to-one transformation on  $A^{\mathbb{Z}}$ . The *period* of  $x \in A^{\mathbb{Z}}$  is the greatest common divisor of the integers  $n$  such that  $\sigma^n(x) = x$ . It is an integer or  $\infty$ . The terminology used for words or one-sided infinite words carries over. In particular,  $F(x)$  denotes the set of (finite) factors of a word  $x \in A^{\mathbb{Z}}$ , and if  $X \subset A^{\mathbb{Z}}$ , we denote by  $F(X)$  the set of factors of words in  $X$ .
+We denote by  $A^\mathbb{Z}$  the set of two-sided infinite words on  $A$ , which is the set of sequences of symbols of  $A$  indexed by integers. For  $x \in A^\mathbb{Z}$ , the *shift* function is the function  $\sigma : A^\mathbb{Z} \rightarrow A^\mathbb{Z}$  defined by  $\sigma(x) = y$  with  $y_n = x_{n-1}$  for  $n \in \mathbb{Z}$ . Observe that, contrary to the one-sided case, the shift is a one-to-one transformation on  $A^\mathbb{Z}$ . The *period* of  $x \in A^\mathbb{Z}$  is the greatest common divisor of the integers  $n$  such that  $\sigma^n(x) = x$ . It is an integer or  $\infty$ . The terminology used for words or one-sided infinite words carries over. In particular,  $F(x)$  denotes the set of (finite) factors of a word  $x \in A^\mathbb{Z}$ , and if  $X \subset A^\mathbb{Z}$ , we denote by  $F(X)$  the set of factors of words in  $X$ .
 
-The set  $A^{\mathbb{Z}}$  is also equipped with a distance defined in a way quite analogous to the distance of  $A^{\omega}$ . We define  $d(x, y) = 2^{-n}$  where
+The set  $A^\mathbb{Z}$  is also equipped with a distance defined in a way quite analogous to the distance of  $A^\omega$ . We define  $d(x, y) = 2^{-n}$  where
 
 $$n = \min\{k \geq 0 \mid x_k \neq y_k \text{ or } x_{-k} \neq y_{-k}\}$$
 
 with the convention that  $d(x, y) = 0$  when  $x = y$ .
 
-This distance defines a topology on the set  $A^{\mathbb{Z}}$  as in the one-sided case. There exists a two-sided version of König's lemma.
+This distance defines a topology on the set  $A^\mathbb{Z}$  as in the one-sided case. There exists a two-sided version of König's lemma.
 
-**PROPOSITION 1.2.11.** *For any infinite factorial set  $X$  of words over a finite alphabet, there exists a two-sided infinite word having all its factors in  $X$ .*
+PROPOSITION 1.2.11. *For any infinite factorial set  $X$  of words over a finite alphabet, there exists a two-sided infinite word having all its factors in  $X$ .*
 
-*Proof.* It is similar to the one-sided case.
+*Proof.* It is similar to the one-sided case. ■
 
-Again, the space  $A^{\mathbb{Z}}$  is compact when  $A$  is finite.
+Again, the space  $A^\mathbb{Z}$  is compact when  $A$  is finite.
 
-For a set  $X \subset A^+$ , we denote by  $X^\zeta$  the closure under the shift of the set of all  $w = (a_n)_{n \in \mathbb{Z}} \in A^\mathbb{Z}$  such that
+For a set  $X \subset A^+$ , we denote by  $X^\varsigma$  the closure under the shift of the set of all  $w = (a_n)_{n \in \mathbb{Z}} \in A^\mathbb{Z}$  such that
 
-$$\cdots a_{-1}a_0 = \cdots x_{-1}x_0, \quad a_1a_2 \cdots = x_1x_2 \cdots$$
+$$\cdots a_{-1} a_0 = \cdots x_{-1} x_0, \quad a_1 a_2 \cdots = x_1 x_2 \cdots$$
 
-with  $x_n \in X$  for all  $n \in \mathbb{Z}$ . Observe that  $A^\zeta$  coincides with  $A^\mathbb{Z}$ . For a single word  $x = a_1 a_2 \dots a_n \in A^+$ , the set  $x^\zeta$  is composed of the sequences of the form
-
- $\cdots a_n (a_1 a_2 \cdots a_n) a_1 a_2 \cdots$ . Each word in  $x^{\mathcal{S}}$  has a period which divides  $n$ . The period is  $n$  if and only if the word  $x$  is primitive.
+with  $x_n \in X$  for all  $n \in \mathbb{Z}$ . Observe that  $A^\varsigma$  coincides with  $A^\mathbb{Z}$ . For a single word  $x = a_1 a_2 \dots a_n \in A^+$ , the set  $x^\varsigma$  is composed of the sequences of the form $\cdots a_n (a_1 a_2 \cdots a_n) a_1 a_2 \cdots$ . Each word in  $x^{\mathcal{S}}$  has a period which divides  $n$ . The period is  $n$  if and only if the word  $x$  is primitive.
 
 A literal morphism  $f : A^* \rightarrow B^*$  defines a function, also called a literal morphism, from  $A^{\mathbb{Z}}$  to  $B^{\mathbb{Z}}$ . It maps the word  $x \in A^{\mathbb{Z}}$  to the word  $y = f(x) \in B^{\mathbb{Z}}$  defined by  $y_i = f(x_i)$ .
 
@@ -526,11 +518,9 @@ A *subsequential transducer*  $(\mathcal{A}, \omega)$  over  $A^* \times B^*$  i
 
 A function computed by a subsequential transducer is a *left subsequential function*. *Right* subsequential functions are obtained by reversal. The following example shows that the successor of an integer in base 2 is a right subsequential function.
 
-**EXAMPLE 1.3.10.** Let  $A = \{0, 1\}$ . For every word  $x$  in  $A^*$ , let  $f(x)$  be the binary expansion of the successor of the integer represented by  $x$  in base 2, (most significant bit first). The pair  $(\mathcal{A}, \omega)$ , with  $\mathcal{A}$  given in Figure 1.7, and
+**EXAMPLE 1.3.10.** Let  $A = \{0, 1\}$ . For every word  $x$  in  $A^*$ , let  $f(x)$  be the binary expansion of the successor of the integer represented by  $x$  in base 2, (most significant bit first). The pair  $(\mathcal{A}, \omega)$ , with  $\mathcal{A}$  given in Figure 1.7, and $\omega(i) = 1$ ,  $\omega(t) = \varepsilon$  computes the function  $\tilde{f}$ . Since  $\mathcal{A}$  is sequential,  $f$  is right subsequential.
 
 **Figure 1.7.** A transducer adding 1 in binary.
-
- $\omega(i) = 1$ ,  $\omega(t) = \varepsilon$  computes the function  $\tilde{f}$ . Since  $\mathcal{A}$  is sequential,  $f$  is right subsequential.
 
 Any sequential transducer  $\mathcal{A}$  over  $A^* \times B^*$  defines actually a function from  $A^\infty$  to  $B^\infty$ . Indeed, for each  $x$  in  $A^\infty$ , there is at most one  $y$  in  $B^\infty$  such that there is an infinite path starting in the initial state and labeled  $(x, y)$ . A function  $f : A^\infty \rightarrow B^\infty$  is *left sequential* if it can be computed by a sequential transducer.
 
@@ -757,9 +747,7 @@ The subshift of Example 1.5.4 is not irreducible since  $b$  appears at most onc
 
 *Proof.* To prove that the condition is sufficient, let  $\mathcal{A}$  be a strongly connected automaton recognizing  $S$ . Let  $u, v$  be words in  $F(S)$ , and consider two paths  $p \xrightarrow{u} q$  and  $r \xrightarrow{v} s$  in  $\mathcal{A}$ . Since  $\mathcal{A}$  is strongly connected, there is a path from  $q$  to  $r$  labeled by some word  $w$ . Thus,  $uwv$  is the label of some path in  $\mathcal{A}$  and  $uwv \in F(S)$ .
 
-Conversely, we consider a trim deterministic automaton recognizing the set  $F(S)$ . Let  $\mathcal{A}'$  be an automaton that is a strongly connected component of  $\mathcal{A}$ 
-
-without edges leaving this component. We prove that  $\mathcal{A}'$  recognizes  $S$ . It suffices to prove that any word in  $F(S)$  is the label of some path in  $\mathcal{A}'$ . Let  $w \in F(S)$ . Let  $u$  be the label of a path from the initial state  $i$  of  $\mathcal{A}$  to some state  $p$  of  $\mathcal{A}'$ . Since  $S$  is irreducible, there is a word  $v$  such that  $uvw \in F(S)$ . Since  $\mathcal{A}$  is deterministic, there is a path starting from  $p$  labeled with  $vw$ . This path is in  $\mathcal{A}'$ . Thus,  $w$  is the label of a path in  $\mathcal{A}'$ . ■
+Conversely, we consider a trim deterministic automaton recognizing the set  $F(S)$ . Let  $\mathcal{A}'$  be an automaton that is a strongly connected component of  $\mathcal{A}$ without edges leaving this component. We prove that  $\mathcal{A}'$  recognizes  $S$ . It suffices to prove that any word in  $F(S)$  is the label of some path in  $\mathcal{A}'$ . Let  $w \in F(S)$ . Let  $u$  be the label of a path from the initial state  $i$  of  $\mathcal{A}$  to some state  $p$  of  $\mathcal{A}'$ . Since  $S$  is irreducible, there is a word  $v$  such that  $uvw \in F(S)$ . Since  $\mathcal{A}$  is deterministic, there is a path starting from  $p$  labeled with  $vw$ . This path is in  $\mathcal{A}'$ . Thus,  $w$  is the label of a path in  $\mathcal{A}'$ . ■
 
 The notions introduced above can also be formulated in the context of one-sided infinite words. A one-sided symbolic system, or one-sided subshift, is a set  $S \subset A^{\mathbb{N}}$  which is both closed and invariant. Equivalently, it is the set of right infinite sequences that appear in a subshift. We shall usually work with two-sided subshifts because two-sided shifts take into account both the past and the future. An exception will be made in Section 1.5.2 concerning the notion of recurrence.
 
@@ -872,7 +860,7 @@ Conversely, if  $Y$  is finite, any two-sided infinite word has a factor in  $X$
 
 PROPOSITION 1.6.4. *Any unavoidable set  $X$  contains a finite unavoidable set.*
 
-*Proof.* Let  $d$  be the maximal length of the words in the finite set  $Y = A^* - A^*XA^*$ . Let  $Z$  be the set of words in  $X$  of length at most  $d+1$ . Every word of length  $d+1$  has a factor in  $X$  which actually is in  $Z$ . Thus  $Z$  is unavoidable. ■
+*Proof.* Let  $d$  be the maximal length of the words in the finite set  $Y = A^* - A^*XA^*$ . Let  $Z$  be the set of words in  $X$  of length at most  $d + 1$ . Every word of length  $d + 1$  has a factor in  $X$  which actually is in  $Z$ . Thus  $Z$  is unavoidable. ■
 
 A set containing an unavoidable set is again unavoidable. It is therefore natural to consider minimal unavoidable sets.
 
@@ -884,9 +872,9 @@ EXAMPLE 1.6.5. Let first  $A = \{a, b\}$ . For each  $n \geq 2$ , the set
 
 $$X = \{aa, aba, abba, \dots, ab^{n-2}a, b^{n-1}\}$$
 
-is a minimal unavoidable set with  $n$  elements. Indeed, any infinite word avoiding  $b^{n-1}$  has a block of the form  $ab^i a$  with  $i < n-1$ . This shows that  $X$  is unavoidable. For each  $0 \leq i < n$ , the infinite word  $(ab^i)^c$  has only one factor in  $X$ , namely  $ab^i a$  for  $i < n-1$  and  $b^{n-1}$  for  $i = n-1$ . This shows that  $X$  is mininimal.
+is a minimal unavoidable set with  $n$  elements. Indeed, any infinite word avoiding  $b^{n-1}$  has a block of the form  $ab^i a$  with  $i < n - 1$ . This shows that  $X$  is unavoidable. For each  $0 \leq i < n$ , the infinite word  $(ab^i)^c$  has only one factor in  $X$ , namely  $ab^i a$  for  $i < n - 1$  and  $b^{n-1}$  for  $i = n - 1$ . This shows that  $X$  is minimal.
 
-Let now  $A$  be an alphabet with  $k \geq 3$  letters. We use two symbols  $a, b \in A$  to build as above a minimal unavoidable set  $X$  having size  $n-k+2$ . The set  $X \cup A - \{a, b\}$  is a minimal unavoidable set of size  $n$ .
+Let now  $A$  be an alphabet with  $k \geq 3$  letters. We use two symbols  $a, b \in A$  to build as above a minimal unavoidable set  $X$  having size  $n - k + 2$ . The set  $X \cup A - \{a, b\}$  is a minimal unavoidable set of size  $n$ .
 
 It is worth observing that if  $X$  is a finite unavoidable set over  $A$ , then  $A$  has to be finite. Indeed, for each letter  $a \in A$ , some  $a^n$  is in  $X$  and thus  $\text{Card}(X) \geq \text{Card}(A)$ .
 
@@ -1054,7 +1042,7 @@ $$f(x) = i_1 a_1 i_2 a_2 \cdots i_n a_n.$$
 
 The iterates of  $f$  on the letter 1 are
 
-$$\begin{array}{ccccccccccccc} & 1 & & & & & & & & & & & & & & \\ & 1 & 1 & & & & & & & & & & & & & \\ & 2 & 1 & & & & & & & & & & & & & \\ & 1 & 2 & 1 & 1 & & & & & & & & & & & \\ & 1 & 1 & 1 & 2 & 2 & 1 & & & & & & & & & \\ & 3 & 1 & 2 & 2 & 1 & 1 & & & & & & & & & \end{array}$$
+$$\begin{array}{ccccccc} & 1 & & & & & \\ & 1 & 1 & & & & \\ & 2 & 1 & & & & \\ & 1 & 2 & 1 & 1 & & \\ & 1 & 1 & 1 & 2 & 2 & 1 \\ & 3 & 1 & 2 & 2 & 1 & 1 \end{array}$$
 
 1. Show that  $f(x) \in X$ .
 
@@ -1117,9 +1105,7 @@ There are numerous references concerning automata and formal languages, see e.g.
 
 A good reference on symbolic dynamics is the book of Lind and Marcus 1995. Our presentation here follows closely the survey by Béal and Perrin 1997. Theorems 1.5.9, 1.5.12 are classical results due to Morse and Hedlund (Morse and Hedlund 1938).
 
-Unavoidable sets seem to appear for the first time in Schützenberger 1964. In this paper, he proves an asymptotic estimate of the minimal cardinality  $c(k, n)$ 
-
-of an unavoidable set of words of fixed length  $n$  on a  $k$ -letter alphabet (see Lothaire 1983 p. 99). No exact formula is known for  $c(k, n)$ .
+Unavoidable sets seem to appear for the first time in Schützenberger 1964. In this paper, he proves an asymptotic estimate of the minimal cardinality  $c(k, n)$ of an unavoidable set of words of fixed length  $n$  on a  $k$ -letter alphabet (see Lothaire 1983 p. 99). No exact formula is known for  $c(k, n)$ .
 
 Further papers on unavoidable sets appeared later (see Choffrut and Culik 1984, Crochemore, Lerest, and Wender 1983)
 

@@ -206,7 +206,7 @@ $$|\overline{R}_{l,\lambda}^{(p,t,u)}(z)|_v \leq c_9^{l+\lambda} |q|_v^{\lambda 
 
 where  $\lambda l + \frac{1}{2d} l^2 - f(l, \lambda) > 0$ , if we choose  $\lambda = \lfloor \eta l \rfloor - c_{10}$  (as in Lemma 4) with
 
-$$\eta > \frac{1}{2d(d - n)} (n(1 + nDU) - N - 1). \quad (22)$$
+$$\eta > \frac{1}{2d(d-n)} (n(1 + nDU) - N - 1). \quad (22)$$
 
 ### 3. Proof of Theorem 1
 
@@ -314,9 +314,9 @@ $$Y(\eta) = 1 + dDU + d^2 D^2 U^2 + 2d(1 + dDU)\eta + d^2 \eta^2.$$
 
 We now fix  $\eta = \eta_0 > 0$  to give a maximal value for  $\Gamma(\eta) := X(\eta)/Y(\eta)$ . These values appear to be
 
-$$\eta = \eta_0 := \frac{1}{2d(d-n)} \left\{ n(1 + nDU) - N - d + \sqrt{\tilde{M}} \right\}, \quad (40)$$
+$$\eta = \eta_0 := \frac{1}{2d(d-n)} \left\{ n(1 + nDU) - N - d + \sqrt{\tilde{M}} \right\},$$
 
-$$\Gamma = \Gamma(\eta_0) := \frac{1}{d} \frac{2(d-n)^2}{((1 + 2dDU)(d-n) + n^2 DU - N) + \sqrt{\tilde{M}}} = \frac{1}{M},$$
+$$\Gamma = \Gamma(\eta_0) := \frac{1}{d} \frac{2(d-n)^2}{((1 + 2dDU)(d-n) + n^2 DU - N) + \sqrt{\tilde{M}}} = \frac{1}{M}, \quad (40)$$
 
 where  $M$  and  $\tilde{M}$  are defined in (6) and (7). We note, that this value  $\eta_0$  satisfies the bound (22), since by (7) we now have  $-d + \sqrt{\tilde{M}} > -1$ . Furthermore, by denoting  $Y = Y(\eta_0)$  we obtain
 

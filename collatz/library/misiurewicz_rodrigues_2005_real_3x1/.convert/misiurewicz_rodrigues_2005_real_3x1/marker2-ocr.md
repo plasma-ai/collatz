@@ -134,7 +134,7 @@ Then
 
 $$\left| \frac{3^m}{2^n}(x+1) - y \right| < \varepsilon - \frac{1}{2^{n-m}},$$
 
-as we wanted. □
+as we wanted.  $\square$ 
 
 **Corollary 3.2.** *The dynamical system  $((0, \infty), S)$  is minimal.*
 
@@ -190,9 +190,7 @@ $$\min(x, y - \varepsilon) \leq T_{A_i}(x) \leq \max(4y - x, 11x + 4)$$
 
 for all  $i \leq n(A)$ .
 
-*Proof.* Assume first that  $y > \frac{1}{2}$ . If we apply  $T_1^{-1}$  to  $y_0 = y$ , we get a point  $y_1$  such that  $y_1 < y$ . Then we follow a simple rule. If  $y_k < y$ , then we apply  $T_0^{-1}$ ; if  $y_k > y$ , then we apply  $T_1^{-1}$  to get  $y_{k+1}$ . Repeating this  $n$  times, we build  $T_{A^{(n)}}^{-1}$  for some sequence  $A^{(n)}$  with  $n(A^{(n)}) = n$ . We set  $m(A^{(n)}) = m_n$ . Note that our points  $y_0, y_1, \dots, y_n$  are all in  $[T_1^{-1}(y), T_0^{-1}(y)]$ . These points are the same as
-
-points  $T_{A_k^{(n)}}(y_n)$  for  $k = n, n-1, \dots, 0$  (in particular,  $T_{A^{(n)}}(y_n) = y$ ). Hence, by Lemma 3.3,
+*Proof.* Assume first that  $y > \frac{1}{2}$ . If we apply  $T_1^{-1}$  to  $y_0 = y$ , we get a point  $y_1$  such that  $y_1 < y$ . Then we follow a simple rule. If  $y_k < y$ , then we apply  $T_0^{-1}$ ; if  $y_k > y$ , then we apply  $T_1^{-1}$  to get  $y_{k+1}$ . Repeating this  $n$  times, we build  $T_{A^{(n)}}^{-1}$  for some sequence  $A^{(n)}$  with  $n(A^{(n)}) = n$ . We set  $m(A^{(n)}) = m_n$ . Note that our points  $y_0, y_1, \dots, y_n$  are all in  $[T_1^{-1}(y), T_0^{-1}(y)]$ . These points are the same as points  $T_{A_k^{(n)}}(y_n)$  for  $k = n, n-1, \dots, 0$  (in particular,  $T_{A^{(n)}}(y_n) = y$ ). Hence, by Lemma 3.3,
 
 $$\frac{2^n}{3^{m_n}} \geq (m_n - 1) \frac{y_n}{3(T_0^{-1}(y))^2}.$$
 

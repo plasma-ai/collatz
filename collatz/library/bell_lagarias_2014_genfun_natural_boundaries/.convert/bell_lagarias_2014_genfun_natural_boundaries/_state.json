@@ -12,18 +12,18 @@
   "source": {
     "name": "bell_lagarias_2014_genfun_natural_boundaries.pdf",
     "size": 179593,
-    "mtime_ns": 1790154592533621813,
+    "mtime_ns": 1790582607018614305,
     "pages": 15,
     "sha256": "f65785666dc864a73594377a52bd52ecc4bc107450e4e2496b9386e2411a815a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "79dcc83563480589661a12a84b24e9fc606a164350edf86da74d83c0d3a024d4",
+      "stamp": "2e03e2b87c8b7be023ebb6825807af420ea4d12c8973aca76b7bdab921bb16dc",
       "sha256": "d1823115dde1ee531ddf47d4211ca4f933787a3446db5984107b28664522f1d2"
     },
     "tex": {
-      "stamp": "dcb2e9b69dc912271adb79c2ac8c2a1fe6de77f02ebbc20e66cc8690a5a21c69",
+      "stamp": "4e9f31e42a5119e7922d33f115223d15bf83d288746d303d82c1e8fa5343cf51",
       "sha256": "d6ab263b9898e1c3b1ca1e032e594a4a0ebe4864757ca8457241d423c23f0eb2"
     }
   },

@@ -145,9 +145,7 @@ PROPOSITION 5.  $\forall x \in \mathbf{Z}$  we have:  $\exists n \in \mathbf{P} 
 
 $$(*) \quad x = \frac{\sum_{k=0}^{m-1} 3^{m-k-1} 2^{v_k}}{2^n - 3^m}.$$
 
-*Proof.* It may be observed firstly that  $f(x)$  is an integer only if  $x$  is even and  $g(x)$  is an integer only when  $x$  is odd: thus if an alternance of  $f$  and  $g$  gives an integer (in our case the integer  $x$  into itself) then this is precisely that alternance envisaged by the function  $u$ . Now if  $x$  belongs to a cycle it is
-
-necessarily of the form (\*) (for Proposition 4) and, viceversa, if  $x$  is a integer of the form (\*) it presents, with respect to the iterated application of  $u$ , exactly that alternance of  $f$  and  $g$  that is implicitly defined by the formula (\*).
+*Proof.* It may be observed firstly that  $f(x)$  is an integer only if  $x$  is even and  $g(x)$  is an integer only when  $x$  is odd: thus if an alternance of  $f$  and  $g$  gives an integer (in our case the integer  $x$  into itself) then this is precisely that alternance envisaged by the function  $u$ . Now if  $x$  belongs to a cycle it is necessarily of the form (\*) (for Proposition 4) and, viceversa, if  $x$  is a integer of the form (\*) it presents, with respect to the iterated application of  $u$ , exactly that alternance of  $f$  and  $g$  that is implicitly defined by the formula (\*).
 
 It may be observed that the Proposition 5 constitutes an effective refinement of Proposition 2, since it enables the search for integers belonging to a cycle of length  $n$  (or a submultiple of  $n$ ) to be brought back to the search for integers in the set of the  $2^n$  rationals of the form (\*), corresponding to the  $2^n$  functions  $u_j$  defined in analogy to the functions  $l_j$ . It is moreover possible to find a simple limitation on the absolute value of the integers belonging to cycles of fixed length. The following in fact is valid:
 

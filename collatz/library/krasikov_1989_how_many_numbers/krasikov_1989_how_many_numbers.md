@@ -57,21 +57,15 @@ Since only numbers  $\alpha \equiv 2 \pmod{3}$  have two inverses under  $T$ , w
 
 Let  $S_n$  be a complete system of residue classes modulo  $3^n$ . We split  $S_n$  as follows:
 
-$$S_n = \begin{bmatrix} 2 & & \\ U & R^i & \\ i=0 & & R^{-i} \end{bmatrix}, \text{ where } \alpha \in R_n^{-i} \langle = \rangle \alpha \equiv i \pmod{3}.$$
+$$S_n = \bigcup_{i=0}^2 R_n^i, \text{ where } \alpha \in R_n^i \iff \alpha \equiv i \pmod{3}.$$
 
 Furthermore, put
 
-$$R_n^2 = Q_n^2 \cup Q_n^5 \cup Q_n^8, \text{ where } \alpha \in Q_n^{-i} \langle = \rangle \alpha \equiv i \pmod{9}.$$
+$$R_n^2 = Q_n^2 \cup Q_n^5 \cup Q_n^8, \text{ where } \alpha \in Q_n^i \iff \alpha \equiv i \pmod{9}.$$
 
 Obviously,  $U: R_n^0 \rightarrow R_n^0$  and  $U: R_n^1 \rightarrow R_n^2$ . The action of  $U$  on  $R_n^2$  can be split into the four following operators:
 
-$$U_1: R_n^2 \rightarrow R_n^2, U_1(\alpha) = 4\alpha$$
-
-$$U_2: Q_n^5 \rightarrow R_{n-1}^0, U_2(\alpha) = \frac{2\alpha - 1}{3}$$
-
-$$U_3: Q_n^2 \rightarrow R_{n-1}^2, U_3(\alpha) = \frac{4\alpha - 2}{3}$$
-
-$$U_4: Q_n^8 \rightarrow R_{n-1}^2, U_4(\alpha) = \frac{2\alpha - 1}{3}$$
+$$\begin{aligned} U_1: R_n^2 &\rightarrow R_n^2, U_1(\alpha) = 4\alpha \\ U_2: Q_n^5 &\rightarrow R_{n-1}^0, U_2(\alpha) = \frac{2\alpha - 1}{3} \\ U_3: Q_n^2 &\rightarrow R_{n-1}^2, U_3(\alpha) = \frac{4\alpha - 2}{3} \\ U_4: Q_n^8 &\rightarrow R_{n-1}^2, U_4(\alpha) = \frac{2\alpha - 1}{3} \end{aligned}$$
 
 The following lemma is an easy exercise in elementary number theory:
 
@@ -121,7 +115,7 @@ where  $\alpha = \log_2 3 \approx 1.585$  and
 
 $$\phi_{n-1}^m(y) = \min (\phi_n^m(y), \phi_n^{m+3^{n-1}}(y), \phi_n^{m+2 \cdot 3^{n-1}}(y)). \quad (2.5)$$
 
-PROOF. (2.5) follows immediately from the definition of  $\phi_n^m(y)$ . Let us demonstrate (2.4). If  $v \equiv m \pmod{3^n}$ ,  $m \in Q_n^5$  then, by (2.1), if  $v < x$ ,
+PROOF. (2.5) follows immediately from the definition of  $\phi_n^m(y)$ . Let us demonstrate (2.4). If  $v = m \pmod{3^n}$ ,  $m \in Q_n^5$  then, by (2.1), if  $v < x$ ,
 
 $$|G(v, x)| \geq |G(4v, x)| + |G(\frac{2v-1}{3}, x)|.$$
 
@@ -137,7 +131,7 @@ $$|G(v, x)| = |G(4v, x)| + |G(\frac{2v-1}{3}, x)|$$
 
 By  $\frac{2v-1}{3} < \frac{2v}{3}$  and by lemma 3 we get, if  $y \geq 0$  and  $x = 2^y v$ , then
 
-$$\begin{aligned} \psi_n^n(y) &= \inf_n f_n^m(v, x) = \inf (f_n^{4m}(4v, x) + f_{n-1}^{\frac{2v-1}{3}}(\frac{2v-1}{3}, x)) \geq \\ &\geq \inf_n f_n^{4m}(4v, x) + \inf_{n-1} f_{n-1}^{\frac{2v-1}{3}}(\frac{2v-1}{3}, x) \geq \psi_n^{4m}(y-2) + \psi_{n-1}^{\frac{2v-1}{3}}(y+\alpha-1). \end{aligned}$$
+$$\begin{aligned} \psi_n^n(y) &= \inf_n f_n^m(v, x) = \inf_n (f_n^{4m}(4v, x) + f_{n-1}^{\frac{2v-1}{3}}(\frac{2v-1}{3}, x)) \geq \\ &\geq \inf_n f_n^{4m}(4v, x) + \inf_{n-1} f_{n-1}^{\frac{2v-1}{3}}(\frac{2v-1}{3}, x) \geq \psi_n^{4m}(y-2) + \psi_{n-1}^{\frac{2v-1}{3}}(y+\alpha-1). \end{aligned}$$
 
 The case  $m \in Q_n^2$  may be considered similarly to the case  $m \in Q_n^8$ . We omit the details
 
@@ -145,15 +139,9 @@ THEOREM 1.  $\theta(x) > c_2 x^{\frac{3}{7}}$ .
 
 PROOF. For  $n = 2$  the system (2.4) becomes for  $y \geq 0$ ,
 
-$$\psi_2^2(y) \geq \psi_2^8(y-2) + \psi_1^2(y+\alpha-2),$$
+$$\begin{aligned} \psi_2^2(y) &\geq \psi_2^8(y-2) + \psi_1^2(y+\alpha-2), \\ \psi_2^8(y) &\geq \psi_2^5(y-2) + \psi_1^2(y+\alpha-1), \\ \psi_2^5(y) &\geq \psi_2^2(y-2), \end{aligned}$$
 
-$$\psi_2^8(y) \geq \psi_2^5(y-2) + \psi_1^2(y+\alpha-1),$$
-
-$$\psi_2^5(y) \geq \psi_2^2(y-2),$$
-
-where  $\psi_1^2(y) = \min(\psi_2^2(y), \psi_2^8(y), \psi_2^5(y))$ . Observe that  $\psi_2^8(y) > \psi_1^2(y)$  for  $y \geq 2$  by
-
-$$\psi_2^8(y) \geq \psi_2^5(y-2) + \psi_1^2(y+\alpha-1) > \psi_1^2(y),$$
+where  $\psi_1^2(y) = \min(\psi_2^2(y), \psi_2^8(y), \psi_2^5(y))$ . Observe that  $\psi_2^8(y) > \psi_1^2(y)$  for  $y \geq 2$  by  $\psi_2^8(y) \geq \psi_2^5(y-2) + \psi_1^2(y+\alpha-1) > \psi_1^2(y)$ ,
 
 since  $\psi_1^2(y+\alpha-1) \geq \psi_1^2(y)$  and  $\psi_2^5(y-2) > 0$  if  $y \geq 2$ . Hence,
 
@@ -161,19 +149,11 @@ $$\psi_1^2(y) = \min(\psi_2^2(y), \psi_2^5(y)) \geq \min(\psi_2^2(y), \psi_2^2(y
 
 This yields if  $y \geq 6$ ,
 
-$$\psi_2^2(y) \geq \psi_2^5(y-4) + \psi_1^2(y+\alpha-1) + \psi_1^2(y+\alpha-2)$$
+$$\begin{aligned} \psi_2^2(y) &\geq \psi_2^5(y-4) + \psi_1^2(y+\alpha-1) + \psi_1^2(y+\alpha-2) \\ &\geq \psi_2^2(y-6) + \psi_1^2(y+\alpha-1) + \psi_1^2(y+\alpha-2) \\ &\geq \psi_2^2(y-6) + \psi_2^2(y+\alpha-5) + \psi_2^2(y+\alpha-4). \end{aligned}$$
 
-$$\geq \psi_2^2(y-6) + \psi_1^2(y+\alpha-1) + \psi_1^2(y+\alpha-2)$$
+The initial conditions  $\psi_2^2(0) = 1$  imply  $\psi_2^2(y) \geq 1$  for  $y \geq 6$ , whence one proves by induction on  $n$ , that for  $n \leq y \leq n+1$ , one has  $\psi_2^2(y) \geq c_1 \lambda^y$ , where  $\lambda = 1.3534$  is the largest root of  $1 = \lambda^{-6} + \lambda^{\alpha-5} + \lambda^{\alpha-4}$ .
 
-$$\geq \psi_2^2(y-6) + \psi_2^2(y+\alpha-5) + \psi_2^2(y+\alpha-4).$$
-
-The initial conditions  $\psi_2^2(0) = 1$  imply  $\psi_2^2(y) \geq 1$  for  $y \geq 6$ , whence one proves by induction on  $n$ , that for  $n \leq y \leq n+1$ , one has  $\psi_2^2(y) \geq c_1 \lambda^y$ , where  $\lambda = 1.3534$  is the
-
-largest root of  $1 = \lambda^{-6} + \lambda^{\alpha-5} + \lambda^{\alpha-4}$ .
-
-Finally, we obtain  $\theta(x) \geq c_2 x^{\frac{3}{7}} > c_2 x^{\frac{3}{7}}$ , where  $\log_2 \lambda \approx 0.436$ .
-
-REMARK. Although system (2.4) seems to be very complicated and we were unable to
+Finally, we obtain  $\theta(x) \geq c_2 x^{\frac{3}{7}} > c_2 x^{\frac{3}{7}}$ , where  $\log_2 \lambda = 0.436$ .
 
 solve it for  $n \geq 3$ , averaging it over all residue classes modulo  $3^{n-1}$  looks much more attractive. Namely, define
 

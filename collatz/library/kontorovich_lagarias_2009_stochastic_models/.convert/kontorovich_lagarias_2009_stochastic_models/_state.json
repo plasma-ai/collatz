@@ -12,18 +12,18 @@
   "source": {
     "name": "kontorovich_lagarias_2009_stochastic_models.pdf",
     "size": 823579,
-    "mtime_ns": 1790154592673752152,
+    "mtime_ns": 1790582607374862634,
     "pages": 66,
     "sha256": "9648fd7c2164f824f183cba8eab385edb9bf32179a757b1b1f7963a3eb5af70c",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d3062c35c9524b68ff9a4b5e18a29401ab12cc356ebdb3848d02eb061764b593",
+      "stamp": "041af60ece31c9579bd9216d85266295c1f7b794b18873053f7613e47623c249",
       "sha256": "66f89b91be9a44f845784066efe5eb12eac8531db791f2d0e9e94390c36840c5"
     },
     "tex": {
-      "stamp": "ec439b44cb7963672a8586a1887bb722bf5a2775133cc7aa7a4d059d8a658d03",
+      "stamp": "bdad7d3338f53ba0326ffd153c557043811552a902c96049881fc9a1c9789416",
       "sha256": "cb8ef72258ffa287a9f931b83d71a786346c23135f754be82d3282148f32fdd6"
     }
   },

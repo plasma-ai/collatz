@@ -92,19 +92,19 @@ This is dedicated to Joe Petrik, who consistently puts appropriate comic strips 
 
 # List of Figures
 
-| 1.1 | DFAO computing the Thue-Morse sequence $\mathbf{t}$ .               | 6  |
-|-----|---------------------------------------------------------------------|----|
-| 1.2 | DFAO computing the infinite Fibonacci word $\mathbf{f}$ .           | 7  |
-| 2.1 | Automaton recognizing a canonical Ostrowski representation.         | 11 |
-| 2.2 | Automaton recognizing an Ostrowski addition relation.               | 13 |
-| 2.3 | Minimized Ostrowski adder.                                          | 16 |
-| 4.1 | DFAO for the infinite rich word $\mathbf{r}$ .                      | 29 |
-| 4.2 | Significance of $i, j, m, n$ in the predicate RichFactor.           | 33 |
-| 4.3 | Pairs $(n, p)$ satisfying the predicate HighestPowersR.             | 34 |
-| 4.4 | DFAO computing the infinite word $\mathbf{w}$ avoiding antisquares. | 37 |
-| 4.5 | Periods associated with cubes and higher powers in $\mathbf{w}$ .   | 40 |
-| 4.6 | Pairs $(n, p)$ accepted by the predicate HighestPowersW.            | 41 |
-| 4.7 | DFAO computing the infinite Lucas word.                             | 43 |
+| 1.1 | DFAO computing the Thue-Morse sequence <b>t</b> .                 | 6  |
+|-----|-------------------------------------------------------------------|----|
+| 1.2 | DFAO computing the infinite Fibonacci word <b>f</b> .             | 7  |
+| 2.1 | Automaton recognizing a canonical Ostrowski representation.       | 11 |
+| 2.2 | Automaton recognizing an Ostrowski addition relation.             | 13 |
+| 2.3 | Minimized Ostrowski adder.                                        | 16 |
+| 4.1 | DFAO for the infinite rich word <b>r</b> .                        | 29 |
+| 4.2 | Significance of $i, j, m, n$ in the predicate <b>RichFactor</b> . | 33 |
+| 4.3 | Pairs $(n, p)$ satisfying the predicate <b>HighestPowersR</b> .   | 34 |
+| 4.4 | DFAO computing the infinite word <b>w</b> avoiding antisquares.   | 37 |
+| 4.5 | Periods associated with cubes and higher powers in <b>w</b> .     | 40 |
+| 4.6 | Pairs $(n, p)$ accepted by the predicate <b>HighestPowersW</b> .  | 41 |
+| 4.7 | DFAO computing the infinite Lucas word.                           | 43 |
 
 # List of Tables
 
@@ -122,9 +122,7 @@ The goal of this thesis is to develop and explain a procedure for mechanically d
 
 The primary contributions of this thesis are Theorems 2.1 and 2.2, where we provide the main result about recognizing Ostrowski addition. This interesting result has led to the application of these decision procedures to several problems in combinatorics on words. For example, it enables us to decide certain combinatorial questions about a broad class of sequences that was not possible computationally before this development. The second contribution of this thesis is Section 3.2, where we provide an algorithm to implement the decision procedure for the case of quadratic irrational numbers, as part of the software package `Walnut`.
 
-The third contribution is Chapter 4, where we discuss four different applications of the developed procedures. First, we resolve a conjecture by Rampersad et al. [46] about the repetition threshold for balanced words, for alphabets of size  $\leq 8$ . Second, we make the first progress on the problem of determining the repetition threshold for infinite palindrome-rich words. Third, we show the existence of an infinite binary word that avoids large antisquares. Fourth, we determine certain properties of Lucas words, which is not a new result, but we show that our procedure can retrieve several such results in a few milliseconds, purely with
-
-machine computation.
+The third contribution is Chapter 4, where we discuss four different applications of the developed procedures. First, we resolve a conjecture by Rampersad et al. [46] about the repetition threshold for balanced words, for alphabets of size  $\leq 8$ . Second, we make the first progress on the problem of determining the repetition threshold for infinite palindrome-rich words. Third, we show the existence of an infinite binary word that avoids large antisquares. Fourth, we determine certain properties of Lucas words, which is not a new result, but we show that our procedure can retrieve several such results in a few milliseconds, purely with machine computation.
 
 The implementation, along with the command files required for all proofs and examples in Chapters 3 and 4 are available on [GitHub](#). Some of the text in Chapters 2 and 5 and Sections 4.1 and 4.2 is taken verbatim from previous papers that have contributions by the author [4, 5], and a paper that will be submitted to the journal *Theoretical Computer Science*.
 
@@ -224,11 +222,9 @@ When talking about the automatic sequence corresponding to the DFAO  $M$ , the s
 
 **Theorem 1.2.** ([1, Theorem 4.3.3]) Let  $f : \Sigma^* \rightarrow \Delta$  be a finite state function. Then so is the function  $f^R$  defined by  $f^R(w) = f(w^R)$ .
 
-Cobham also described another characterization of  $k$ -automatic sequences, as images of fixed points of  $k$ -uniform homomorphisms, i.e., morphisms  $h$  that map every symbol to a word of  $k$  letters. In [16], Christol showed that for a sequence  $(a_n)_{n \geq 0}$  over the alphabet  $\Sigma$ , it is  $k$ -automatic if and only if the formal power series  $\sum_{n \geq 0} g(a_n)X^n$  is algebraic over  $GF(k)[X]$  for an injective function  $g : \Sigma \rightarrow GF(k)$ . Following this result, Christol et al. gave another characterization of these sequences for  $k = p^n$ , a prime power.
-
 **Example 1.1.** The Thue-Morse sequence  $\mathbf{t} = t_0 t_1 t_2 \cdots = 01101001 \cdots$ , named after Axel Thue [55], is given by the DFAO in Figure 1.1, where  $t_n$  is the output associated with the state reached on completely reading  $n$  in base 2.
 
-Figure 1.1: DFAO computing the Thue-Morse sequence  $\mathbf{t}$ .
+Figure 1.1: DFAO computing the Thue-Morse sequence  $t$ .
 
 ### 1.1.4 Decision Procedures
 
@@ -252,7 +248,7 @@ The notion of  $k$ -automatic sequence extends naturally to other numeration sys
 
 **Example 1.2.** The infinite Fibonacci word is given by  $\mathbf{f} = h^\omega(0) = 01001010 \dots$ , where the morphism  $h$  is defined as follows:
 
-$$\begin{aligned} h: & 0 \mapsto 01 \\ & 1 \mapsto 0. \end{aligned}$$
+$$\begin{aligned} h: \quad & 0 \mapsto 01 \\ & 1 \mapsto 0. \end{aligned}$$
 
 Here,  $h^\omega(0)$  refers to the fixed point of the morphism  $h$  at 0, and is given by  $\lim_{n \rightarrow \infty} h^n(0)$ . The word  $\mathbf{f}$  is Fibonacci-automatic, meaning that there exists a DFAO that reads in an integer  $n$  in the Fibonacci representation and produces  $\mathbf{f}[n]$  as the output associated with the last state reached.
 
@@ -305,9 +301,7 @@ Hieronymi and Terry [31] recently showed that addition for an Ostrowski- $\alpha
 
 ## 2.3 Constructing the Framework
 
-For a generalized Ostrowski- $\alpha$  numeration system with  $\alpha = [0; d_1, d_2, \dots]$ , let  $\mathcal{L}$  denote the language of canonical representations. To define the framework, we require two automata: first, an automaton that accepts all canonical representations of non-negative integers and
-
-rejects representations that do not obey the canonical rules, and second, an automaton that recognizes the addition relation in this numeration system.
+For a generalized Ostrowski- $\alpha$  numeration system with  $\alpha = [0; d_1, d_2, \dots]$ , let  $\mathcal{L}$  denote the language of canonical representations. To define the framework, we require two automata: first, an automaton that accepts all canonical representations of non-negative integers and rejects representations that do not obey the canonical rules, and second, an automaton that recognizes the addition relation in this numeration system.
 
 ### 2.3.1 Recognizing the Canonical Representation
 
@@ -345,9 +339,7 @@ Figure 2.2: Automaton recognizing an Ostrowski addition relation.
 
 **Theorem 2.2.** *If the automaton in Figure 2.2 is to process an input of length  $i$ :  $w_{i-1} \cdots w_0$ , starting in an arbitrary state  $(r, s)$  for  $r, s \in \{-1, 0, 1\}$ , then the transitions from state  $(r, s)$  that may lead to an accepting state are of the form  $w_{i-1} = r + sd_i - t$  for  $t \in \{-1, 0, 1\}$ , and the destination state is  $(s, t)$ .*
 
-*Proof.* After reading in the first symbol  $w_{i-1}$ , the sum of the remaining input is bounded
-
-as follows:
+*Proof.* After reading in the first symbol  $w_{i-1}$ , the sum of the remaining input is bounded as follows:
 
 $$-2q_{i-1} + 2 \leq \sum_{0 \leq j < i-1} q_j w_j \leq q_{i-1} - 1.$$
 
@@ -395,9 +387,7 @@ The initial state is  $(0, 0)$ . From Theorem 2.2, it follows that there are onl
 
 Observe that the bound in Equation (2.2) can be improved for specific values of  $r, s$  and  $t$ . First, we have that  $w_{i-1} \leq d_i$ . Therefore, all transitions labeled  $d_i + 1$  and  $d_i + 2$  can be removed. Next, consider the initial state  $(0, 0)$ . From this state we cannot have a transition with  $w_{i-1} < 0$ , because the maximum value that  $z_{i-2} \cdots z_0$  can take is  $q_{i-1} - 1$  and the sum required to close the gap will be  $q_{i-1}$ , implying that it will never lead to an accepting state. Hence, the transition  $-1$  from  $(0, 0)$  to  $(0, 1)$  can also be removed.
 
-After removing these transitions, the non-final state  $(1, 1)$  does not have a transition to any other state, so it can be removed along with all its transitions. Since  $w_{i-1} = 0$  implies
-
-that  $z_{i-1} = d_i$  and  $z_{i-2} = 0$ , we now consider state  $(0, 1)$ . The only outgoing transition from this state is to state  $(1, 0)$  labeled  $d_i$ . In any canonical representation  $u = u_{i-1}u_{i-2} \cdots u_0$ , we have  $u_0 < d_1$ ; therefore, if we take the transition  $d_i$  from  $(0, 1)$ , there must exist another transition from  $(1, 0)$  with  $w_{i-2} \leq 0$ . The only such transition is 0, which takes us back to  $(0, 1)$ . Therefore, there is no path from state  $(0, 1)$  that leads to an accepting state, implying that the state can be removed. The minimized adder is given in Figure 2.3.
+After removing these transitions, the non-final state  $(1, 1)$  does not have a transition to any other state, so it can be removed along with all its transitions. Since  $w_{i-1} = 0$  implies that  $z_{i-1} = d_i$  and  $z_{i-2} = 0$ , we now consider state  $(0, 1)$ . The only outgoing transition from this state is to state  $(1, 0)$  labeled  $d_i$ . In any canonical representation  $u = u_{i-1}u_{i-2} \cdots u_0$ , we have  $u_0 < d_1$ ; therefore, if we take the transition  $d_i$  from  $(0, 1)$ , there must exist another transition from  $(1, 0)$  with  $w_{i-2} \leq 0$ . The only such transition is 0, which takes us back to  $(0, 1)$ . Therefore, there is no path from state  $(0, 1)$  that leads to an accepting state, implying that the state can be removed. The minimized adder is given in Figure 2.3.
 
 Figure 2.3: Minimized Ostrowski adder.
 
@@ -415,9 +405,7 @@ An adder in **Walnut** is an automaton that takes in 3 inputs  $x, y, z$  in par
 
 To understand the preliminaries about **Walnut** and how it works, see [36]. We recall that a custom numeration system can be introduced in **Walnut** by giving it the automata recognizing a canonical representation in that system, and the addition relation. In theory, the comparison automaton is also required, that is, recognizing  $(x, y) : x < y$ ; however, if representations are canonical then a simple lexicographical comparison suffices.
 
-In this chapter, we write a module that generates the representation and addition automata for any Ostrowski- $\alpha$  numeration system for quadratic irrational  $\alpha$ , using 3 input
-
-parameters: a name for the numeration system, the *preperiod*, and the *period* of the continued fraction of  $\alpha$ . The Walnut version equipped with this implementation supports a new command `ost`. To create a numeration system based on some quadratic irrational  $\alpha$ , one can simply use the `ost` command with the desired parameters. An example is given below.
+In this chapter, we write a module that generates the representation and addition automata for any Ostrowski- $\alpha$  numeration system for quadratic irrational  $\alpha$ , using 3 input parameters: a name for the numeration system, the *preperiod*, and the *period* of the continued fraction of  $\alpha$ . The Walnut version equipped with this implementation supports a new command `ost`. To create a numeration system based on some quadratic irrational  $\alpha$ , one can simply use the `ost` command with the desired parameters. An example is given below.
 
 **Example 3.1.** To generate the Fibonacci numeration system, we have  $\alpha = 1/\phi^2 = [0; 2, \bar{1}]$ . So the preperiod is [0 2] and the period is [1]. Hence, we use the following command, which generates the required representation and addition automata.
 
@@ -447,9 +435,7 @@ Table 3.1: Global variables for the adder generation algorithm.
 
 To generate the 3-input adder for a given set of parameters: the preperiod and the period, we start simultaneously in all states in the 4-input automaton (see Figure 2.3) and traverse through the states that are reachable in a breadth-first fashion. This creates an NFA  $M = (Q, \Sigma, \delta, q_0 \in Q, F \subseteq Q)$ , which we later determinize and minimize to produce the final adder.
 
-Let  $\alpha$  be a quadratic irrational number, and let the continued fraction of  $\alpha$  have preperiod  $[d_1, \dots, d_m]$  and period  $[d_{m+1}, \dots, d_{m+n}]$ . A node (state) in the NFA is defined as a
-
-triplet  $(b, i_s, i_c)$ , where  $b = (r_b, s_b)$  represents one of the seven states in Figure 2.3, and  $1 \leq i_s, i_c \leq m + n$  represent respectively the starting index and current index of the corresponding value in the continued fraction of  $\alpha$ . We denote the transition function of the minimized 4-input adder by  $\eta$ , so that  $\eta((r, s), r + sd_i - t) = (s, t)$ . For ease of notation, we denote by  $\eta((r, s), *)$  the set of all states  $(s, t)$  such that there exists a transition  $(r, s) \rightarrow (s, t)$ .
+Let  $\alpha$  be a quadratic irrational number, and let the continued fraction of  $\alpha$  have preperiod  $[d_1, \dots, d_m]$  and period  $[d_{m+1}, \dots, d_{m+n}]$ . A node (state) in the NFA is defined as a triplet  $(b, i_s, i_c)$ , where  $b = (r_b, s_b)$  represents one of the seven states in Figure 2.3, and  $1 \leq i_s, i_c \leq m + n$  represent respectively the starting index and current index of the corresponding value in the continued fraction of  $\alpha$ . We denote the transition function of the minimized 4-input adder by  $\eta$ , so that  $\eta((r, s), r + sd_i - t) = (s, t)$ . For ease of notation, we denote by  $\eta((r, s), *)$  the set of all states  $(s, t)$  such that there exists a transition  $(r, s) \rightarrow (s, t)$ .
 
 We present the algorithm as a set of three procedures. Informally, the algorithm constructs an NFA that accepts the desired continued fraction and intersects it with the automaton in Figure 2.3. The main procedure is Procedure 1 – GENERATESTATES, which calls two subroutines ADDTRANSITION and MARKFINALSTATES. The NFA is then minimized using Hopcroft’s algorithm [32].
 
@@ -666,14 +652,14 @@ Next, we show the commands to verify the critical exponent for each  $\mathbf{x}
 
 ```
 eval CritExp "?lsd_ns6 Ei,p (i >= 1) & (p >= 1) &
-                                         (Aj (3*j < p) => X6[i + j] = X6[i + j + p])";
+                                        (Aj (3*j < p) => X6[i + j] = X6[i + j + p])";
 ```
 
 1. 2. There do not exist integers  $i, p \geq 1$  such that for all  $j$  with  $(k-3)j \leq p$ , we have  $\mathbf{x}[i+j] = \mathbf{x}[i+j+p]$ . In other words, there does not exist a subword that has exponent greater than  $(k-2)/(k-3)$ . For  $\mathbf{x}_6$  we write the predicate:
 
 ```
 eval CritExp "?lsd_ns6 ~Ei,p (i >= 1) & (p >= 1) &
-                                         (Aj (3*j <= p) => X6[i + j] = X6[i + j + p])";
+                                        (Aj (3*j <= p) => X6[i + j] = X6[i + j + p])";
 ```
 
 Both these predicates produce the `true` automaton for all  $5 \leq k \leq 8$ , proving the result. For reference, in Table 4.2 we provide the number of states in the DFAO, the approximate amount of memory consumed, and the time taken by the computation for each  $\mathbf{x}_k$ . We also provide below some specific factors of the words  $\mathbf{x}_k$  for  $6 \leq k \leq 8$  that realize the critical exponent  $(k-2)/(k-3)$  as their exponent.
@@ -733,13 +719,14 @@ We guess the DFAO for the word  $\mathbf{r}$  using a combination of membership 
 
 Let  $f$  and  $g$  be the morphisms associated with the automaton in Figure 4.1. Then  $g(f^\omega(0))$  denotes the infinite word produced. The morphisms  $f$  and  $g$  are given by
 
-| $f:$ | $0 \rightarrow 012$ | $g:$ | $0 \rightarrow 0$        |
-|------|---------------------|------|--------------------------|
-|      | $1 \rightarrow 304$ |      | $1 \rightarrow 0$        |
-|      | $2 \rightarrow 0$   |      | $2 \rightarrow \epsilon$ |
-|      | $3 \rightarrow 354$ |      | $3 \rightarrow 1$        |
-|      | $4 \rightarrow 3$   |      | $4 \rightarrow \epsilon$ |
-|      | $5 \rightarrow 032$ |      | $5 \rightarrow 1$        |
+$$\begin{array}{ll}
+ f: & 0 \rightarrow 012 & g: & 0 \rightarrow 0 \\
+ & 1 \rightarrow 304 & & 1 \rightarrow 0 \\
+ & 2 \rightarrow 0 & & 2 \rightarrow \epsilon \\
+ & 3 \rightarrow 354 & & 3 \rightarrow 1 \\
+ & 4 \rightarrow 3 & & 4 \rightarrow \epsilon \\
+ & 5 \rightarrow 032, & & 5 \rightarrow 1.
+ \end{array}$$
 
 **Lemma 4.4.** *For all  $n \geq 2$ , we have  $g(f^n(0)) = g(f^{n-1}(0))g(f^{n-2}(3))g(f^{n-1}(0))$ .*
 
@@ -813,44 +800,40 @@ $$\tau(\varphi^\omega(0)) = g(f^\omega(0)).$$
 
 ## 4.2.2 Proof of Palindromic Richness
 
-We claim that the infinite word  $\mathbf{r} = g(f^\omega(0)) = 001001100100110 \dots$  is rich<sup>1</sup>. The proof is carried out using **Walnut** by constructing a set of predicates based on a characterization
-
-<sup>1</sup>We learned from Edita Pelantová that the word  $\mathbf{r}$  is a complementary symmetric Rote word [48], and hence by [8, 42] it follows that  $\mathbf{r}$  is rich. Yet, our approach is important because it lets us compute the critical exponent of the word.
-
-of rich words given by Glen et al. in [29], that is also used by Schaeffer and Shallit in [52]. We say that a word  $w$  has a *unioccurrent* suffix  $s$  if  $s$  is not a factor of any proper prefix of  $w$ . The following theorem provides the characterization.
+We claim that the infinite word  $\mathbf{r} = g(f^\omega(0)) = 001001100100110 \dots$  is rich[^1]. The proof is carried out using **Walnut** by constructing a set of predicates based on a characterization of rich words given by Glen et al. in [29], that is also used by Schaeffer and Shallit in [52]. We say that a word  $w$  has a *unioccurrent* suffix  $s$  if  $s$  is not a factor of any proper prefix of  $w$ . The following theorem provides the characterization.
 
 **Theorem 4.7.** (Glen et al. [29]) *A word  $w$  is rich if and only if every prefix of  $w$  has a unioccurrent palindromic suffix.*
 
 All of the computations we describe were carried out in a few seconds on a Linux machine with an AMD Fx-8370e processor. In the following predicates,  $\mathbf{R}$  denotes the automaton in Figure 4.1. First, we introduce the fundamental predicates that form the building blocks for verification of the richness property.
 
-1. 1. The predicate  $\text{FactorEq}$  takes 3 parameters  $i, j, n$  and evaluates to true if the length- $n$  factors of  $\mathbf{r}$  starting at indices  $i$  and  $j$  are equal.
+1. 1. The predicate `FactorEq` takes 3 parameters  $i, j, n$  and evaluates to true if the length- $n$  factors of  $\mathbf{r}$  starting at indices  $i$  and  $j$  are equal.
 
 ```
 def FactorEq "?msd_pell Ak (k < n) => (R[i + k] = R[j + k])";
 ```
 
-1. 2. The predicate  $\text{Occurs}$  takes 4 parameters  $i, j, m, n$  and evaluates to true if the length- $m$  factor of  $\mathbf{r}$  starting at index  $i$  occurs in the length- $n$  factor starting at index  $j$ , i.e.,  $\mathbf{R}[i..i + m - 1]$  is a factor of  $\mathbf{R}[j..j + n - 1]$ .
+1. 2. The predicate `Occurs` takes 4 parameters  $i, j, m, n$  and evaluates to true if the length- $m$  factor of  $\mathbf{r}$  starting at index  $i$  occurs in the length- $n$  factor starting at index  $j$ , i.e.,  $\mathbf{R}[i..i + m - 1]$  is a factor of  $\mathbf{R}[j..j + n - 1]$ .
 
 ```
 def Occurs "?msd_pell (m <= n) &
-                                         (Ek (k + m <= n) & $FactorEq(i, j + k, m))";
+                                                (Ek (k + m <= n) & $FactorEq(i, j + k, m))";
 ```
 
-1. 3. The predicate  $\text{Palindrome}$  takes 2 parameters  $i, n$  and evaluates to true if the length- $n$  factor of  $\mathbf{r}$  starting at index  $i$  is a palindrome.
+1. 3. The predicate `Palindrome` takes 2 parameters  $i, n$  and evaluates to true if the length- $n$  factor of  $\mathbf{r}$  starting at index  $i$  is a palindrome.
 
 ```
 def Palindrome "?msd_pell Aj,k ((k < n) & (j + k + 1 = n)) =>
-                                         (R[i + k] = R[i + j])";
+                                                (R[i + k] = R[i + j])";
 ```
 
-By Theorem 4.7, for any finite word to be rich, it is sufficient to check if all its prefixes have a unioccurrent palindromic suffix. We use this property to construct the predicate  $\text{RichFactor}$  which takes two parameters  $i, n$ , and evaluates to true if the length- $n$  factor of  $\mathbf{r}$  starting at index  $i$  is rich. Figure 4.2 shows the significance of the variables in this predicate.
+By Theorem 4.7, for any finite word to be rich, it is sufficient to check if all its prefixes have a unioccurrent palindromic suffix. We use this property to construct the predicate `RichFactor` which takes two parameters  $i, n$ , and evaluates to true if the length- $n$  factor of  $\mathbf{r}$  starting at index  $i$  is rich. Figure 4.2 shows the significance of the variables in this predicate.
 
 ```
 def RichFactor "?msd_pell
-    Am ((m >= 1) & (m <= n)) =>
-                                         (Ej (i <= j) & (j < i + m) &
-                                         $Palindrome(j, i + m - j) &
-                                         ~$Occurs(j, i, i + m - j, m - 1))";
+        Am ((m >= 1) & (m <= n)) =>
+                                                (Ej (i <= j) & (j < i + m) &
+                                                $Palindrome(j, i + m - j) &
+                                                ~$Occurs(j, i, i + m - j, m - 1))";
 ```
 
 Figure 4.2: Significance of  $i, j, m, n$  in the predicate `RichFactor`.
@@ -867,22 +850,22 @@ First, we observe that the critical exponent of `r` is  $< 3$ . This can be chec
 
 ```
 eval CheckCritExp "?msd_pell ~(E i, p (p >= 1) &
-Aj (j < 2*p) => R[i + j] = R[i + j + p])";
+                                                    Aj (j < 2*p) => R[i + j] = R[i + j + p])";
 ```
 
 Next, we compute the periods  $p$  such that a repetition with exponent  $\geq 5/2$  and period  $p$  occurs in `r`. The language accepted by the produced automaton is  $0^*1100^*$ , which is the Pell-base representation of numbers of the form  $P_t + P_{t-1}$ , for  $t \geq 3$ .
 
 ```
 eval HighPowPeriods "?msd_pell (p >= 1) &
-(Ei Aj (2*j <= 3*p) => R[i + j] = R[i + j + p])";
+                                                    (Ei Aj (2*j <= 3*p) => R[i + j] = R[i + j + p])";
 ```
 
 Next, we compute pairs of integers  $(n, p)$  such that `r` has a factor of length  $n + p$  with period  $p$ , and this factor cannot be extended to a longer factor beginning at the same position, of length  $n + p + 1$  with the same period  $p$ .
 
 ```
 def MaximalReps "?msd_pell Ei
-(Aj (j < n) => R[i + j] = R[i + j + p]) &
-(R[i + n] != R[i + n + p])";
+                                                    (Aj (j < n) => R[i + j] = R[i + j + p]) &
+                                                    (R[i + n] != R[i + n + p])";
 ```
 
 Finally, we compute the pairs  $(n, p)$  where  $p$  matches the regular expression  $0^*1100^*$  in the Pell-base representation, and  $n + p$  is the maximum possible length of any factor with period  $p$ .
@@ -930,9 +913,7 @@ In [5], we conjectured using computational evidence that the word  $\mathbf{r}$ 
 
 ### 4.3 Infinite Binary Words Avoiding Antisquares
 
-In this section, we explore another application of our work to pattern avoidance. We construct an infinite binary word with critical exponent  $= 2 + \phi$ , which avoids all antisquares
-
-other than 01 and 10. Here  $\phi$  is the golden ratio. We also claim that this is the minimum possible critical exponent that can be achieved by any infinite binary word with this property.
+In this section, we explore another application of our work to pattern avoidance. We construct an infinite binary word with critical exponent  $= 2 + \phi$ , which avoids all antisquares other than 01 and 10. Here  $\phi$  is the golden ratio. We also claim that this is the minimum possible critical exponent that can be achieved by any infinite binary word with this property.
 
 An *antisquare* is defined as a finite word  $w = xx'$  where  $x'$  is the binary complement of  $x$ . For example, 00101101 is an antisquare since 1101 is the binary complement of 0010. Naturally, studying antisquare avoidance is meaningful only for the binary alphabet.
 
@@ -971,9 +952,7 @@ $$g(f^n(1))g(f^n(2)) = g(f^n(5))g(f^n(6)), \quad (4.12)$$
 
 $$g(f^n(6))g(f^n(3)) = g(f^n(9))g(f^n(a)). \quad (4.13)$$
 
-*Proof.* We prove this by a simultaneous induction on  $n$ . For  $n = 0$  and  $n = 1$ , we have the
-
-following base cases.
+*Proof.* We prove this by a simultaneous induction on  $n$ . For  $n = 0$  and  $n = 1$ , we have the following base cases.
 
 $$\begin{aligned} g(1)g(2) &= g(5)g(6) = 00, \\ g(f(1))g(f(2)) &= g(f(5))g(f(6)) = 010, \\ g(6)g(3) &= g(9)g(a) = 01, \\ g(f(6))g(f(3)) &= g(f(9))g(f(a)) = 000. \end{aligned}$$
 
@@ -991,9 +970,7 @@ $$\begin{aligned} g(f^{n+1}(6))g(f^{n+1}(3)) &= g(f^n(856)) \\ &= g(f^n(8))g(f^n
 
 $$\begin{aligned} \tau(\varphi^n(0)) &= g(f^{2n+1}(0))g(f^{2n+1}(5)), \\ \tau(\varphi^n(1)) &= g(f^{2n-2}(0))g(f^{2n+1}(5)). \end{aligned} \tag{4.14}$$
 
-The proof is again by a simultaneous induction on  $n$ . The base case for  $n = 1$  can be checked by hand. Assume that the hypothesis is true for all  $k \leq n$ . For the inductive step,
-
-we have the first statement of the claim,
+The proof is again by a simultaneous induction on  $n$ . The base case for  $n = 1$  can be checked by hand. Assume that the hypothesis is true for all  $k \leq n$ . For the inductive step, we have the first statement of the claim,
 
 $$\begin{aligned}
 \tau(\varphi^{n+1}(0)) &= \tau(\varphi^n(001)) \\
@@ -1105,9 +1082,7 @@ Analogous to the definition of Fibonacci numbers, the Lucas numbers are given by
 2. 2. *For all  $n > 1$ , if  $ab$  are the last two symbols of  $u_n$ , then  $ab = 10$  if  $n$  is even, and  $ab = 01$  if  $n$  is odd.*
 3. 3. *For all  $n$ ,  $|u_n| = L_n$ .*
 
-The authors also state the hypothesis that the infinite Lucas word is aperiodic. We prove statements 1 and 2 in Theorem 4.11 along with this hypothesis purely mechanically
-
-using our decision procedure. To enable working in **Walnut**, we begin by constructing an automaton that produces the Lucas word. Since the recurrence relation associated with Lucas numbers is the same as Fibonacci numbers, the infinite Lucas word is Fibonacci-automatic, that is, the corresponding DFAO reads in as input an integer  $N$  in the Fibonacci numeration system and outputs the symbol  $\mathbf{u}[N]$ . Figure 4.7 shows the DFAO producing  $\mathbf{u} = h(g^\omega(0))$ , where morphisms  $g$  and  $h$  are defined as follows:
+The authors also state the hypothesis that the infinite Lucas word is aperiodic. We prove statements 1 and 2 in Theorem 4.11 along with this hypothesis purely mechanically using our decision procedure. To enable working in **Walnut**, we begin by constructing an automaton that produces the Lucas word. Since the recurrence relation associated with Lucas numbers is the same as Fibonacci numbers, the infinite Lucas word is Fibonacci-automatic, that is, the corresponding DFAO reads in as input an integer  $N$  in the Fibonacci numeration system and outputs the symbol  $\mathbf{u}[N]$ . Figure 4.7 shows the DFAO producing  $\mathbf{u} = h(g^\omega(0))$ , where morphisms  $g$  and  $h$  are defined as follows:
 
 | $g:$ | $0 \mapsto 01$  | $h:$ | $0 \mapsto 1$   |
 |------|-----------------|------|-----------------|
@@ -1123,13 +1098,11 @@ using our decision procedure. To enable working in **Walnut**, we begin by const
 
 Figure 4.7: DFAO computing the infinite Lucas word.
 
-In the following **Walnut** commands, **LUCAS** denotes the automaton in Figure 4.7. The hypothesis about the infinite Lucas word being aperiodic can be proved with a simple
-
-predicate that negates the existence of any pair of integers  $n \geq 0, p \geq 1$  such that  $\mathbf{u}[i] = \mathbf{u}[i+p]$  for all  $i \geq n$ . In other words, the predicate asserts that  $\mathbf{u}$  is not ultimately periodic, and hence, aperiodic. It produces the `true` automaton, showing that  $\mathbf{u}$  is indeed aperiodic.
+In the following **Walnut** commands, **LUCAS** denotes the automaton in Figure 4.7. The hypothesis about the infinite Lucas word being aperiodic can be proved with a simple predicate that negates the existence of any pair of integers  $n \geq 0, p \geq 1$  such that  $\mathbf{u}[i] = \mathbf{u}[i+p]$  for all  $i \geq n$ . In other words, the predicate asserts that  $\mathbf{u}$  is not ultimately periodic, and hence, aperiodic. It produces the `true` automaton, showing that  $\mathbf{u}$  is indeed aperiodic.
 
 ```
 eval LucasAperiodic "?msd_fib
-                                                ~En,p (p>=1) & (Ai (i>=n) => (LUCAS[i] = LUCAS[i+p]))";
+        ~En,p (p>=1) & (Ai (i>=n) => (LUCAS[i] = LUCAS[i+p]))";
 ```
 
 Next, we show that 1111 and 00 are not subwords of  $\mathbf{u}$ . Both the following commands produce a `true` automaton, proving the statement.
@@ -1137,8 +1110,8 @@ Next, we show that 1111 and 00 are not subwords of  $\mathbf{u}$ . Both the foll
 ```
 eval AbsetZero2 "?msd_fib ~Ei LUCAS[i]=@0 & LUCAS[i+1]=@0";
 eval AbsentOne4 "?msd_fib ~Ei
-                                                LUCAS[i]=@1 & LUCAS[i+1]=@1 &
-                                                LUCAS[i+2]=@1 & LUCAS[i+3]=@1";
+        LUCAS[i]=@1 & LUCAS[i+1]=@1 &
+        LUCAS[i+2]=@1 & LUCAS[i+3]=@1";
 ```
 
 To prove statement 2 of Theorem 4.11, we use the fact that  $|u_n| = L_n$ . Notice that Lucas numbers  $L_n$  are related to Fibonacci numbers  $F_n$ , and the following relation between them is known.
@@ -1156,8 +1129,8 @@ Next, we use the command below to assert the required statement, which produces 
 
 ```
 eval Alternate01 "?msd_fib An
-                                                ($LnEven(n) => (LUCAS[n-2]=@1 & LUCAS[n-1]=@0)) &
-                                                ($LnOdd(n) => (LUCAS[n-2]=@0 & LUCAS[n-1]=@1))";
+        ($LnEven(n) => (LUCAS[n-2]=@1 & LUCAS[n-1]=@0)) &
+        ($LnOdd(n) => (LUCAS[n-2]=@0 & LUCAS[n-1]=@1))";
 ```
 
 # Chapter 5
@@ -1246,9 +1219,7 @@ Thus, we have shown that the special points of the language  $\text{quo}_F(L)$  
 
 Our implementation in Chapter 3 can only generate automata recognizing the addition relation for Ostrowski numeration systems based on quadratic irrational numbers. Recall that this implementation generates an automaton that takes three inputs  $x, y, z$  in the corresponding Ostrowski numeration system, and accepts if and only if  $x + y = z$ . The crucial problem with a more general implementation is that the continued fraction expansion of an arbitrary irrational number  $\alpha$  may have unbounded partial quotients, and hence, may not be ultimately periodic.
 
-To work around this problem, a 4-input implementation is required such that all the four inputs: the partial quotients of the continued fraction,  $x$ ,  $y$ , and  $z$  are encoded in a
-
-common numeration system that the underlying framework understands. For example, if all the four inputs are encoded in binary and are read in parallel, then we can simulate the adder given in Figure 2.3 in its entirety without the restriction of  $\alpha$  being a quadratic irrational.
+To work around this problem, a 4-input implementation is required such that all the four inputs: the partial quotients of the continued fraction,  $x$ ,  $y$ , and  $z$  are encoded in a common numeration system that the underlying framework understands. For example, if all the four inputs are encoded in binary and are read in parallel, then we can simulate the adder given in Figure 2.3 in its entirety without the restriction of  $\alpha$  being a quadratic irrational.
 
 Note that the adder automaton in Figure 2.3 decides a transition only based on how the difference  $z_{i-1} - (x_{i-1} + y_{i-1})$  compares to  $d_i$ , the corresponding term in the continued fraction. To compare the two quantities, the only requirement is that both are expressed in the same numeration system, hence, in principle, we can encode the four inputs in binary and replace the transitions in the automaton in Figure 2.3 with automata that recognize the corresponding set of four inputs in binary.
 
@@ -1280,13 +1251,11 @@ $$\begin{aligned} RRT(3) &\geq \frac{9}{4}, \\ RRT(4) &\geq \frac{11}{5}, \text{
 
 In general, for an alphabet of size  $k \geq 3$ , it seems that  $RRT(k) \geq (2k+3)/(k+1)$ , which agrees with Theorem 4.3. We leave it as an open problem to prove this and determine the exact value.
 
-In [15], Chen et al. gave a survey of fast space-efficient algorithms for computing all maximal runs in a string. They also proposed some new and faster algorithms for this task. A possible direction for future work is to implement these algorithms in the backtracking
-
-search. Faster computation of maximal runs will help us to efficiently reject those paths in the backtracking search that violate the critical exponent threshold. Thus, we may be able to compute tighter lower bounds on the repetition threshold for larger alphabets.
+In [15], Chen et al. gave a survey of fast space-efficient algorithms for computing all maximal runs in a string. They also proposed some new and faster algorithms for this task. A possible direction for future work is to implement these algorithms in the backtracking search. Faster computation of maximal runs will help us to efficiently reject those paths in the backtracking search that violate the critical exponent threshold. Thus, we may be able to compute tighter lower bounds on the repetition threshold for larger alphabets.
 
 Based on a suggestion by Edita Pelantová, we note another interesting direction to explore in this regard. The word we constructed in Figure 4.1 is a complementary symmetric Rote word [48]. We say that an infinite word  $u = u_0 u_1 u_2 \cdots$  over the alphabet  $\{0, 1\}$  is a complementary symmetric Rote word if and only if there exists a Sturmian word  $v = v_0 v_1 v_2 \cdots$ , such that  $v_i = u_i + u_{i+1} \bmod 2$  for all  $i$ . The Sturmian word associated with our word  $\mathbf{r}$  is the one fixed by the Sturmian substitution:
 
-$$\begin{aligned}\xi: \quad 0 &\mapsto 011 \\ 1 &\mapsto 01.\end{aligned}$$
+$$\begin{aligned}\xi: & 0 \mapsto 011 \\ 1 & \mapsto 01.\end{aligned}$$
 
 It is known that complementary symmetric Rote words are rich in palindromes [8]. Therefore, a possible direction to explore the construction of infinite rich words using Sturmian words over larger alphabets. These words could serve as good candidates for achieving the repetition threshold. There has been a very recent development in this regard by Dvořáková et al. [25], where the authors determine the critical exponent and the recurrence function of complementary symmetric Rote sequences based on the study of return words to *bispecial* factors of Sturmian sequences. A factor  $w$  of a word  $\mathbf{u}$  is called right-special if there exist two distinct characters  $a, b$  such that  $wa, wb$  are factors of  $\mathbf{u}$ . Left-special is defined symmetrically. Bispecial words are those that are both left and right special.
 
@@ -1347,7 +1316,7 @@ Another natural extension to the problem is to ask the same question on several 
 
 - [48] G. Rote. Sequences with subword complexity *2n*. *J. Number Theory*, 46:196–213, 1994.
 - [49] M. Rubinchik and A. M. Shur. EERTREE: an efficient data structure for processing palindromes in strings. In *International Workshop on Combinatorial Algorithms*, pages 321–333. Springer, 2015.
-- [50] L. Schaeffer. Deciding properties of automatic sequences. Master’s thesis, University of Waterloo, 2013.
+- [50] L. Schaeffer. Deciding properties of automatic sequences. Master's thesis, University of Waterloo, 2013.
 - [51] L. Schaeffer and J. Shallit. The critical exponent is computable for automatic sequences. *Internat. J. Found. Comp. Sci.*, 23(08):1611–1626, 2012.
 - [52] L. Schaeffer and J. Shallit. Closed, palindromic, rich, privileged, trapezoidal, and balanced words in automatic sequences. *Electronic J. Combinatorics*, 23, 2016.
 - [53] J. Shallit. Decidability and enumeration for automatic sequences: A survey. In Andrei A. Bulatov and Arseny M. Shur, editors, *Computer Science – Theory and Applications*, pages 49–63, Berlin, Heidelberg, 2013. Springer Berlin Heidelberg.
@@ -1357,3 +1326,5 @@ Another natural extension to the problem is to ask the same question on several 
 - [57] J. Vesti. Rich square-free words. *Theoret. Comput. Sci.*, 687:48–61, 2017.
 - [58] L. Vuillon. Balanced words. *Bull. Belg. Math. Soc.*, 10(5):787–805, 12 2003.
 - [59] E. Zeckendorf. Représentation des nombres naturels par une somme de nombres de Fibonacci ou de nombres de Lucas. *Bull. Soc. Roy. Liège*, 41:179–182, 1972.
+
+[^1]: We learned from Edita Pelantová that the word  $\mathbf{r}$  is a complementary symmetric Rote word [48], and hence by [8, 42] it follows that  $\mathbf{r}$  is rich. Yet, our approach is important because it lets us compute the critical exponent of the word.

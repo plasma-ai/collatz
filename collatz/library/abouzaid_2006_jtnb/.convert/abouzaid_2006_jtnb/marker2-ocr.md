@@ -18,6 +18,10 @@ Tome 18, n° 2 (2006), p. 299-313.
 
 L'accès aux articles de la revue « Journal de Théorie des Nombres de Bordeaux » (<http://jtnb.cedram.org/>), implique l'accord avec les conditions générales d'utilisation (<http://jtnb.cedram.org/legal/>). Toute reproduction en tout ou partie cet article sous quelque forme que ce soit pour tout usage autre que l'utilisation à fin strictement personnelle du copiste est constitutive d'une infraction pénale. Toute copie ou impression de ce fichier doit contenir la présente mention de copyright.
 
+*Article mis en ligne dans le cadre du  
+Centre de diffusion des revues académiques de mathématiques*  
+<http://www.cedram.org/>
+
 ## Les nombres de Lucas et Lehmer sans diviseur primitif
 
 par MOURAD ABOUZAID
@@ -34,9 +38,7 @@ $$\forall n \in \mathbb{N}^*, u_n = u_n(\alpha, \beta) = \frac{\alpha^n - \beta^
 
 Lucas en donne de nombreuses propriétés arithmétiques, ainsi que d'importantes applications telles que l'approximation rapides d'entiers quadratiques ou des tests de primalité pour les nombres de Mersenne.
 
-En 1913, Carmichael se penche sur les travaux de Lucas en s'intéressant en particulier aux diviseurs primitifs des nombres de Lucas ([2]). Etant donnée une paire de Lucas  $(\alpha, \beta)$  et un entier  $n$ , un diviseur premier de  $u_n$  sera dit *primitif* s'il ne divise pas le produit  $(\alpha - \beta)^2 u_1 \dots u_{n-1}$ . En notant
-
- $P$  l'application qui à un entier associe sont plus grand diviseur premier, Carmichael montre également que pour  $n > 12$ , on a
+En 1913, Carmichael se penche sur les travaux de Lucas en s'intéressant en particulier aux diviseurs primitifs des nombres de Lucas ([2]). Etant donnée une paire de Lucas  $(\alpha, \beta)$  et un entier  $n$ , un diviseur premier de  $u_n$  sera dit *primitif* s'il ne divise pas le produit  $(\alpha - \beta)^2 u_1 \dots u_{n-1}$ . En notant $P$  l'application qui à un entier associe sont plus grand diviseur premier, Carmichael montre également que pour  $n > 12$ , on a
 
 $$P(u_n) \geq n - 1.$$
 
@@ -58,9 +60,7 @@ Remarque : toute paire de Lucas  $(\alpha, \beta)$  est également une paire de 
 
 $$u_n = \begin{cases} \tilde{u}_n & \text{si } n \text{ est impair,} \\ (\alpha + \beta)\tilde{u}_n & \text{si } n \text{ est pair.} \end{cases}$$
 
-Ainsi, si  $(\alpha, \beta)$  est une paire de Lucas et  $n \in \mathbb{N} \setminus \{2\}$ , tout nombre premier  $r$  est un diviseur primitif de  $u_n$  si et seulement si c'est un diviseur primitif
-
-de  $\tilde{u}_n$  et une paire de Lucas  $(\alpha, \beta)$  est  $n$ -défectueuse si et seulement si c'est une paire de Lehmer  $n$ -défectueuse.
+Ainsi, si  $(\alpha, \beta)$  est une paire de Lucas et  $n \in \mathbb{N} \setminus \{2\}$ , tout nombre premier  $r$  est un diviseur primitif de  $u_n$  si et seulement si c'est un diviseur primitif de  $\tilde{u}_n$  et une paire de Lucas  $(\alpha, \beta)$  est  $n$ -défectueuse si et seulement si c'est une paire de Lehmer  $n$ -défectueuse.
 
 Au vu de la forme des termes  $u_n(\alpha, \beta)$  et  $\tilde{u}_n(\alpha, \beta)$ , il est naturel de considérer les polynômes cyclotomiques
 

@@ -12,18 +12,18 @@
   "source": {
     "name": "calegari_dimitrov_tang_2025_holonomy_bounds.pdf",
     "size": 751610,
-    "mtime_ns": 1790154592566433250,
+    "mtime_ns": 1790582607141597218,
     "pages": 20,
     "sha256": "5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "4dd7c4dbe694aa204b29cc1e1ea8468921d17e07006e8cb2bf61392feedd68a1",
+      "stamp": "9fce87b9e8ab8781c1ee43ceee35577e436a42b4821206d867674fc909ec0b7e",
       "sha256": "b7467282e2198b5e2c880845fb00b7e35a16083187ca0c4b9dcd60bb88bd3f63"
     },
     "tex": {
-      "stamp": "6ff12d352c04b01d74c05886cade67a046840605d6f00ba32c21aea654303171",
+      "stamp": "dda3d224aca90223a32694954f5eb797d8f7f4d1e0f7e80f2374667f93724850",
       "sha256": "37fd5ae609fac14d7e71cfb7702eff10c480f633d0acbfe44c669cc7fdb8ddf4"
     }
   },

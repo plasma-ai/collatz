@@ -12,18 +12,18 @@
   "source": {
     "name": "champagnat_villemonais_2016_arxiv_v1.pdf",
     "size": 501101,
-    "mtime_ns": 1790154592574283170,
+    "mtime_ns": 1790582607178869600,
     "pages": 46,
     "sha256": "220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "bf919b2f7483b5cf226adea432fdbf44ec0b8fab5332c94ca2239b2a00ddb982",
+      "stamp": "306e6c701f9601133c72f82cdda250202337c626def7b6df03d24517ed5bb51c",
       "sha256": "2fe947af1d62e10955f84b97da2f373318e7e793bf1a6b70e87b362219a42be0"
     },
     "tex": {
-      "stamp": "fcc413cae3868d83a924c543d32f7694775179794c98baf6dcea036fa18947e4",
+      "stamp": "e12c85b3c0a7a74d82e5e9cc6884a9c911132e401584cb8bb3ded7c6d964ee78",
       "sha256": "0e4e4f53e3052953fd02111285f1478e51ccd4d554980f7dce0429daeb1ecfc3"
     }
   },

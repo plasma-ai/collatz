@@ -12,18 +12,18 @@
   "source": {
     "name": "corvaja_zannier_2005_height_sunit_points.pdf",
     "size": 191501,
-    "mtime_ns": 1790154592582236465,
+    "mtime_ns": 1790582607193653577,
     "pages": 18,
     "sha256": "bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "8f49ea9ca59e3aff142f1feef07aaf4d18668456f8204858c368edcd1bf17ffe",
+      "stamp": "680305c70de8b10743a9e27ea88f8d6d54422bb3bd45c280fee2aca1d4b1e017",
       "sha256": "7b070fed051dda20ab6c3206186db14c7f7b7a5e3ae05ee3bc817f1b869b8f50"
     },
     "tex": {
-      "stamp": "97fe8f9f5afddd6112c0a808bce58fd0e5227b938de1eb0b1471a124e8f6be7e",
+      "stamp": "832a830b62b2e3e39d8ba7691c37d29e63c37675f33d9086185e2a290ec4e2d4",
       "sha256": "4248c52215cfee85f784088588471685e32d0ef67fa0c7ef710f80625340c360"
     }
   },

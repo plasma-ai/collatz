@@ -12,18 +12,18 @@
   "source": {
     "name": "elsenhans_2025_billion_digit_verification.pdf",
     "size": 106498,
-    "mtime_ns": 1790154592612968181,
+    "mtime_ns": 1790582607257027119,
     "pages": 4,
     "sha256": "3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "da5d70afc844ec805800d9d22f6d8cc0979b026ee7f3f82d58f9f0b07a4c7c3a",
+      "stamp": "0b1a9373dd84a1ab8bd247766bd9b5d22cd1e723c6620f8e170ee1d94ccf8f5a",
       "sha256": "b7538531a1cc2e94becbd574c6f04f78d4da4cba44f1770ea5b1ab81fe614f76"
     },
     "tex": {
-      "stamp": "7ddbb6b4942ae4f2e21a5d230afb1648ad95ce2fb31530324b50d64029489044",
+      "stamp": "c53ac045a7b63eca865d2838c887d7d2d4afefced0ff4b18875750a075537b2d",
       "sha256": "3924164b7bda68390aec2274a8f7b54c3ff5b7f976bce6fbeac8633a82e7bac7"
     }
   },

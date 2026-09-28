@@ -12,18 +12,18 @@
   "source": {
     "name": "jenkinson_2019_ergodic_optimization.pdf",
     "size": 412896,
-    "mtime_ns": 1790154592657597060,
+    "mtime_ns": 1790582607338350053,
     "pages": 26,
     "sha256": "afcf144a2c407f10e682e1d6bf1fa1022b1d69281d2b8a9858f31bf1ac6cc4d3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "4c26262ff704f58b900050277d6f799e0ab87f7e4a05b2833a80919b0541dab6",
+      "stamp": "d7f563e64331d13c0fef54fb3ee44e241e278ecde37c9f7bb8c00ad3824844eb",
       "sha256": "3cf7e89613ad07701758e26d46daa6234b2f0f920137b5ea7810f65f98dd1d45"
     },
     "tex": {
-      "stamp": "00d7d48ec1935cc819a04a7c8c04540dfd036c888fd60c0cb150effd773b7e17",
+      "stamp": "c713137c9b5f2d5614c8d414c543722e4dcd72b31b2fbe93def15b8dba890f18",
       "sha256": "fcf1d4758c5000c1586f33431da0739b56bd0973d15692a04fef6b5d0d06067a"
     }
   },

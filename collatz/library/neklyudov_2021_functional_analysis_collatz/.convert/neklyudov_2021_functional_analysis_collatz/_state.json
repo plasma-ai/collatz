@@ -12,18 +12,18 @@
   "source": {
     "name": "neklyudov_2021_functional_analysis_collatz.pdf",
     "size": 224601,
-    "mtime_ns": 1790154592748028241,
+    "mtime_ns": 1790582607572646023,
     "pages": 15,
     "sha256": "c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "bb7d4232a88280c5a33b7f90b10a02c9c230b49348b69c5f06cfd3b80deb7a49",
+      "stamp": "ed36d1e41b780ef1da7859664a3fa07862546f5bc0aa2edf4ecdea0f36645d79",
       "sha256": "53fac02d00c8f050fbd8f670ffea1401e8ea993d7d5fbc902112320f04b2501d"
     },
     "tex": {
-      "stamp": "264f2a848e14c2b7ca3952037b6b7fabdf467992b31f83833078bc8ff9daa9d2",
+      "stamp": "b05e79469267c99b811d6e187562f0c4d2731a35b3ca75a397454cb067a45bde",
       "sha256": "bed8491e21111b0b762215bbe3051471f058b335eed2ec228abff4a8ffa32989"
     }
   },

@@ -12,18 +12,18 @@
   "source": {
     "name": "ceccherini_grigorchuk_delaharpe_1999_amenability.pdf",
     "size": 504375,
-    "mtime_ns": 1790154592570096479,
+    "mtime_ns": 1790582607156712157,
     "pages": 52,
     "sha256": "9e4ddbf71219b16e3e17ae92972fcc2aaf9b3919fad58f4de1bce6c995e91804",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "b801cc529369a7304f65af34ac1296938080557f00b104750f7ef2d73f02fc1e",
+      "stamp": "123418c91ddf702e3c58d7a18548cfe6f243a5ec4050771f4f64d9ffdff07382",
       "sha256": "47bdec8dfec8c6fcdcd3339d463fbcea930a44c061d5bb2bb04afe3dc9d480b7"
     },
     "tex": {
-      "stamp": "bb9026760b45180cfb2c8dff0c11158d90c3053b6b7593eba4b668a842f6ce01",
+      "stamp": "0c5aa7882ff18e55c50b278b7fdb9a4fba8933179bd8e3dcbf1d1903dc56a20a",
       "sha256": "b9ab0247cf7cedec2cfbf85f36b8014b08085c8366f5912a9d73578fdc333160"
     }
   },

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:09:58.695143Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:25:21.288156Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "f7e2f5b8b61c80cd87f8759b445c3bdac6cddebbd7bf07675ecb0515ce06d900",
+  "seed_sha256": "1ea2b15b31f50347bb895123236699b11467a41d488e29c00e6cf3176e06dfe8",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "evertse_2014_linear_forms_logarithms.pdf",
     "size": 280769,
-    "mtime_ns": 1790154592626158131,
+    "mtime_ns": 1790582607273941747,
     "pages": 20,
     "sha256": "c5c0fd7c0bb6f72cab4425449d8b4579695ffb900bca877882f254a1923983d7",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:21.288156Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 57.893,
+      "pages": 20,
+      "chars": 33602,
+      "sha256": "a15247aaf5f1789f5ac478398169a90d74ff72d9d271140592b2a5770ad51132",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8532575291948371,
+      "tokens": 6682
     },
     "marker": {
       "timestamp": "2026-09-23T11:09:58.695143Z",
@@ -53,7 +53,7 @@
       "chars": 32272,
       "sha256": "1b889c67a540c4b72033df0163e39cb7c7ee73ea9ada8b38b4ceaec104035b48",
       "notes": null,
-      "similarity": 0.7400075557234606,
+      "similarity": 0.7401586701926709,
       "tokens": 6788
     },
     "marker-ocr": {
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:07:58.575694Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:22:05.523791Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 66.191,
+      "seconds": 96.72,
       "pages": 20,
-      "chars": 33744,
-      "sha256": "f7e2f5b8b61c80cd87f8759b445c3bdac6cddebbd7bf07675ecb0515ce06d900",
+      "chars": 33741,
+      "sha256": "1ea2b15b31f50347bb895123236699b11467a41d488e29c00e6cf3176e06dfe8",
       "notes": null,
       "similarity": 1.0,
       "tokens": 6744

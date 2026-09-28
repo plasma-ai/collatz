@@ -35,9 +35,7 @@ $$\begin{aligned}
 
 where each  $a_{i,j} \in \Sigma, 0 \leq i < \mu$ . Now, given an initial word  $A_0$ , the tag system tags the word associated with the leftmost letter of  $A_0$  at the end of  $A_0$ , and deletes its first  $v$  symbols. This process is iterated until the tag system halts, i.e. produces a word  $A_i$ , after  $i$  iterations, having a length smaller than  $v$ . If this does not happen the tag system can become periodic or show divergent behaviour.
 
-To give an example, consider the case where  $v = 3, 0 \rightarrow 00, 1 \rightarrow 1101$ , with
-
- $A_0 = 10111011101000000$ . We then get:
+To give an example, consider the case where  $v = 3, 0 \rightarrow 00, 1 \rightarrow 1101$ , with $A_0 = 10111011101000000$ . We then get:
 
 **1011101101000000**  
 **11011101000001101**  
@@ -55,9 +53,7 @@ As simple as the definition of a tag system might be, they are very hard to stud
 
 Despite the fact that tag systems have not been that well-studied as e.g. Turing machines, there are some significant results concerning their limits of solvability and unsolvability, i.e., results that help to determine largest recursively solvable and smallest universal (Turing complete) classes of tag systems.
 
-In his posthumously published paper [35], Post mentions that the halting and reachability problem for the class of tag systems with  $v = 1$  or  $\mu = 1$  are trivially solvable. He furthermore notes that he completely solved these two decision problems for the case with  $\mu = v = 2$ , and considered this proof as the major result from his Procter fellowship in Princeton (1920–1921). The proofs however were never published. Wang [39] provided the proof for the case with
-
- $v = 1$ . We were able to find such a proof for the class  $\mu = v = 2$ , involving the application of a combinatorial kind of method applied to a rather large number of different subcases [28], [29]. Cocke and Minsky proved that any Turing machine can be simulated by a tag system for which  $v = 2$  (See [2], [24], [25]), improving the result by Minsky [23]. Maslov generalized this result and proved that for any  $v > 1$  there exists at least one tag system with an unsolvable decision problem and, independent of Wang, furthermore proved that any tag system for which  $v = 1$  is recursively solvable [20].
+In his posthumously published paper [35], Post mentions that the halting and reachability problem for the class of tag systems with  $v = 1$  or  $\mu = 1$  are trivially solvable. He furthermore notes that he completely solved these two decision problems for the case with  $\mu = v = 2$ , and considered this proof as the major result from his Procter fellowship in Princeton (1920–1921). The proofs however were never published. Wang [39] provided the proof for the case with $v = 1$ . We were able to find such a proof for the class  $\mu = v = 2$ , involving the application of a combinatorial kind of method applied to a rather large number of different subcases [28], [29]. Cocke and Minsky proved that any Turing machine can be simulated by a tag system for which  $v = 2$  (See [2], [24], [25]), improving the result by Minsky [23]. Maslov generalized this result and proved that for any  $v > 1$  there exists at least one tag system with an unsolvable decision problem and, independent of Wang, furthermore proved that any tag system for which  $v = 1$  is recursively solvable [20].
 
 Both  $\mu$  and  $v$  can thus be regarded as *decidability criteria* [18] for tag systems, since their recursive solvability depends on the size of these parameters. Another such criterion for tag systems is the length of the words. Let  $l_{min}$  denote the length of the smallest word of a tag system and  $l_{max}$  the length of the lengthiest word. Wang proved that any tag system for which  $l_{min} \geq v$  or  $l_{max} \leq v$ , has a solvable halting and reachability problem [39]. It should be added here that Maslov proved that the tag systems with an unsolvable decision problem that can be constructed using his method, for each  $v > 1$  all satisfy the following condition:  $l_{min} = v - 1$ ,  $l_{max} = v + 1$  [20]. Taking into account Wang's result, he describes this condition as a kind of minimal condition for unsolvability in tag systems. This result was independently proven by Wang for a tag system with  $v = 2$  [39].
 
@@ -67,13 +63,11 @@ As is clear from the previous, except by Post, the number of symbols  $\mu$  of 
 
 The length of the words is not taken into account, since the decidability criterion with respect to  $l_{min}$  and  $l_{max}$  is defined relative to  $v$ .
 
-Besides the existing results on the limits of solvability and unsolvability in tag systems, there are also several basic results that (directly or indirectly) use tag systems to construct smallest universal systems. For example, all the smallest known universal (Turing complete) Turing machines are (efficient) simulators of either tag systems [1], [14], [23], [37], [38] or bi-tag systems, a variant of tag systems [32], [33]. An up-to-date overview of the present situation of the boundaries of solvability and unsolvability in Turing machines can be found
-
-in [32] (See Sec. 3 for more details).<sup>1</sup> Tag systems have also been used in the context of cellular automata. Matthew Cook’s proof [5] of the fact that the cellular automaton rule 110 is weakly universal is indirectly based on the simulation of tag systems, through simulation of cyclic tag systems. (Weak universality here means that the cellular automaton starts from an infinite, ultimately periodic configuration. See for example [19].) On the basis of this result, he was able to construct very small weakly universal Turing machines. Another class of examples of small universal systems simulating tag systems are circular Post machines [13].
+Besides the existing results on the limits of solvability and unsolvability in tag systems, there are also several basic results that (directly or indirectly) use tag systems to construct smallest universal systems. For example, all the smallest known universal (Turing complete) Turing machines are (efficient) simulators of either tag systems [1], [14], [23], [37], [38] or bi-tag systems, a variant of tag systems [32], [33]. An up-to-date overview of the present situation of the boundaries of solvability and unsolvability in Turing machines can be found in [32] (See Sec. 3 for more details).[^1] Tag systems have also been used in the context of cellular automata. Matthew Cook’s proof [5] of the fact that the cellular automaton rule 110 is weakly universal is indirectly based on the simulation of tag systems, through simulation of cyclic tag systems. (Weak universality here means that the cellular automaton starts from an infinite, ultimately periodic configuration. See for example [19].) On the basis of this result, he was able to construct very small weakly universal Turing machines. Another class of examples of small universal systems simulating tag systems are circular Post machines [13].
 
 Given on the one hand, this significance of tag systems in the general research context of constructing small universal systems, and, on the other hand, their formal simplicity, it is considered interesting to study the boundaries of solvability and unsolvability in tag systems. However, because the number of symbols  $\mu$  has hardly been taken into account since Post studied these systems, there are not much results in this context that consider *both*  $\mu$  and  $v$ . As a consequence the smallest universal tag systems known are still quite large, leaving a huge gap between the known solvable classes of tag systems and the universal classes (See Sec. 3 for a more detailed discussion).
 
-In the present paper (Sec. 2.1) we will show that the  $3n + 1$ -problem can be reduced to a surprisingly small tag system from the class  $TS(3,2)$ . This result shows that a proof of the recursive solvability of  $TS(3,2)$  depends on the famous  $3n + 1$ -problem.<sup>2</sup> We will furthermore give an alternative proof of the recursive unsolvability of tag systems, by providing a method for reducing any Collatz-like function to a tag system (Sec. 2.2). In section 3 we will discuss the main result of this paper in the context of the boundaries of solvability and unsolvability in tag systems, as compared to similar results for Turing machines.
+In the present paper (Sec. 2.1) we will show that the  $3n + 1$ -problem can be reduced to a surprisingly small tag system from the class  $TS(3,2)$ . This result shows that a proof of the recursive solvability of  $TS(3,2)$  depends on the famous  $3n + 1$ -problem.[^2] We will furthermore give an alternative proof of the recursive unsolvability of tag systems, by providing a method for reducing any Collatz-like function to a tag system (Sec. 2.2). In section 3 we will discuss the main result of this paper in the context of the boundaries of solvability and unsolvability in tag systems, as compared to similar results for Turing machines.
 
 ## 2 A simple, efficient encoding of Collatz-like functions in tag systems
 
@@ -81,13 +75,9 @@ Let  $C : \mathbb{N} \rightarrow \mathbb{N}$  be defined by:
 
 $$C(n) = \begin{cases} \frac{n}{2} & \text{if } n \text{ is even} \\ 3n + 1 & \text{if } n \text{ is odd} \end{cases}$$
 
-<sup>1</sup> The fact that the known small universal Turing machines simulating tag systems are efficient simulators of Turing machines, is due to Thurlough Neary and Damien Woods [31].
-
-<sup>2</sup> It should be noted that Brian Hayes already mentioned the possible connection between the  $3n + 1$ -problem and tag systems [10].
-
 The  $3n + 1$ -problem is the problem to determine for any  $n \in \mathbb{N}$ , whether  $C(n)$  will end in a loop  $C(4) = 2, C(2) = 1, C(1) = 4$ , after a finite number of iterates.
 
-The well-known  $3n + 1$ -problem is one of those problems from number theory for which the statement of the problem is as simple as the problem is intractable. A survey on the  $3n + 1$  problem can be found in [15], [16], where [16] is a more recent and seriously extended version of [15]. An annotated bibliography can be found via Arxiv [17]. Although the general consensus is that  $C(n)$  will always end in the same loop after a finite number of iterates for arbitrary  $n$ , no proof has yet been found. A nice illustration of the difficulties involved with the  $3n + 1$ -problem is given by the following quote by Kakutani:<sup>3</sup>
+The well-known  $3n + 1$ -problem is one of those problems from number theory for which the statement of the problem is as simple as the problem is intractable. A survey on the  $3n + 1$  problem can be found in [15], [16], where [16] is a more recent and seriously extended version of [15]. An annotated bibliography can be found via Arxiv [17]. Although the general consensus is that  $C(n)$  will always end in the same loop after a finite number of iterates for arbitrary  $n$ , no proof has yet been found. A nice illustration of the difficulties involved with the  $3n + 1$ -problem is given by the following quote by Kakutani:[^3]
 
 For about a month everybody at Yale worked on it, with no result. A similar phenomenon happened when I mentioned it at the University of Chicago. A joke was made that this problem was part of a conspiracy to slow down mathematical research in the U.S.
 
@@ -95,17 +85,13 @@ In [22] Pascal Michel considers generalized functions of  $C$ , called Collatz-l
 
 $$\begin{aligned} C'(2m) &= m, \\ C'(2m + 1) &= 3m + 2. \end{aligned}$$
 
-Given integers  $d \geq 2; a_0, a_1, \dots, a_{d-1}; r_0, r_1, \dots, r_{d-1}; x \in \mathbb{N}$  a Collatz-like function is defined as follows:<sup>4</sup>
+Given integers  $d \geq 2; a_0, a_1, \dots, a_{d-1}; r_0, r_1, \dots, r_{d-1}; x \in \mathbb{N}$  a Collatz-like function is defined as follows:[^4]
 
 $$G(n) = \begin{cases} m_0 & \text{If } n \equiv 0 \pmod{d} \\ m_1 & \text{If } n \equiv 1 \pmod{d} \\ \vdots & \\ m_{d-1} & \text{If } n \equiv (d - 1) \pmod{d} \end{cases}$$
 
 where  $m_i$  is either undefined or denotes an operation of the following form:
 
 $$\frac{a_i(n - i)}{d} + r_i$$
-
-<sup>3</sup> Quoted in [16] from a private conversation dated 1981, Kakutani describing what happened after he circulated the problem around 1960
-
-<sup>4</sup> It should be noted that Michel further extends these functions to functions of pairs of integers.
 
 Similar generalizations were already considered by Conway [3] in 1972. He proved that these generalizations lead to Collatz-like problems which are generally unsolvable. I.e. he proved that there exists no method to decide whether a Collatz-like function  $G$ , when applied to a number  $n$ , will produce 1 after a finite number of iterates by proving that any register machine can be simulated by such a function. About 15 years later, Conway developed a simple universal programming language called Fractran [4], for doing arithmetic, its syntax being based on the methods he used in 1972. He furthermore constructed a universal fraction game, called the Polygame, on the basis of which one can rather easily construct a universal Collatz-like function. In [12], Kaščák gives an explicit construction of a universal *one-state linear operator algorithm*, involving a generalization of the Collatz-problem similar to Michel's, with a small modulus, equal to 396.
 
@@ -149,7 +135,7 @@ If  $G(n)$  is defined, with  $n = dm + i$ ,  $0 \leq i < d$ , the production ru
 
 $$\begin{aligned}\beta_i &\rightarrow (\alpha)^j\alpha_0(\alpha)^{r_i} \\ b_i &\rightarrow (\alpha)^{a_i}\end{aligned}$$
 
-where  $j$  is the additive complement of  $(i+1)$  relative to  $d$  [i.e.  $: - (i+1) \bmod d$  evaluated to its least positive remainder ], with  $i = n \bmod d$ .
+where  $j$  is the additive complement of  $(i+1)$  relative to  $d$  [i.e.  $:-(i+1) \bmod d$  evaluated to its least positive remainder ], with  $i = n \bmod d$ .
 
 If  $G(n)$  is undefined,  $n = dm + i$ ,  $0 \leq i < d$ , the production rules for  $\beta_i$  and  $b_i$  are:
 
@@ -197,11 +183,9 @@ leading the tag system to a halt.
 
 As is clear, the encoding of Collatz-like functions into tag systems is very straightforward, the input  $n$  for  $G$  being directly encoded as a string of length  $n + 1$ . As was the case for the reduction of the  $3n + 1$ -problem, the simulation of Collatz-like functions is efficient, where one iteration of  $G(n)$  maximally takes  $2(\lfloor n/d \rfloor + 1)$  iterations in  $T_G$ .
 
-Given the fact that Collatz-like functions are recursively unsolvable, as was
+Given the fact that Collatz-like functions are recursively unsolvable, as was proven by Conway, the reduction of the present section serves as an alternative proof of the recursive unsolvability of tag systems. The unsolvable decision problem to determine for any Collatz-like function  $G$  and any integer  $n$ , whether it will ever produce the number 1 after a finite number of steps, reduces to the reachability problem to determine for any tag system  $T_G$  and any integer  $n$  whether it will ever produce the string  $\alpha_0\alpha$  when started with initial condition  $\alpha_0\alpha^n$ .
 
-proven by Conway, the reduction of the present section serves as an alternative proof of the recursive unsolvability of tag systems. The unsolvable decision problem to determine for any Collatz-like function  $G$  and any integer  $n$ , whether it will ever produce the number 1 after a finite number of steps, reduces to the reachability problem to determine for any tag system  $T_G$  and any integer  $n$  whether it will ever produce the string  $\alpha_0\alpha$  when started with initial condition  $\alpha_0\alpha^n$ .
-
-In comparing the encoding of the present section with that from Sec. 2.1, it is clear that the encoding of the present section leads to the simulation of the  $3n+1$ -problem in a larger tag system, with  $\mu = 6$ . This is due to the use of the symbol  $\alpha_0$ . One might thus wonder whether there is a condition under which a tag system  $T_G$ , encoding a function  $G(n)$  using  $\alpha_0$ , can be reduced to a smaller tag system  $T'_G$ , without  $\alpha_0$ .<sup>5</sup> The following theorem gives such a condition as well as the production rules of  $T'_G$ , which are based on the encoding of the  $3n+1$ -problem from Sec. 2.1 in  $T_G$ .
+In comparing the encoding of the present section with that from Sec. 2.1, it is clear that the encoding of the present section leads to the simulation of the  $3n+1$ -problem in a larger tag system, with  $\mu = 6$ . This is due to the use of the symbol  $\alpha_0$ . One might thus wonder whether there is a condition under which a tag system  $T_G$ , encoding a function  $G(n)$  using  $\alpha_0$ , can be reduced to a smaller tag system  $T'_G$ , without  $\alpha_0$ .[^5] The following theorem gives such a condition as well as the production rules of  $T'_G$ , which are based on the encoding of the  $3n+1$ -problem from Sec. 2.1 in  $T_G$ .
 
 **Theorem 2.3** *Given a Collatz-like function  $G(n)$  with modulus  $d$ , where for each  $n$ ,  $G(n)$  either undefined or equal to  $\frac{a_i(n-i)}{d} + r_i$ ,  $i = 0, 1, \dots, d-1$ . Then  $G(n)$  can always be reduced to a tag system  $T'_G$  with  $v = d, \mu \leq 2 + d, \Sigma = \{h, \alpha, b_0, b_1, \dots, b_{d-1}\}$  iff. for every  $G(n)$  defined,  $\bar{i} < a_i$ , if  $i > 0$ ,  $r_i = a_i - \bar{i}$ , if  $i = 0$ ,  $r_i = 0$ , where  $\bar{i}$  is the additive complement of  $i$ . For each  $G(n)$  defined, the production rules of  $T'_G$  are:  $\alpha \rightarrow b_0 b_{d-1} \dots b_2 b_1$ ;  $b_i \rightarrow \alpha^{a_i}$ . For  $G(n)$  undefined, the production rules are  $b_i \rightarrow h$ ;  $h \rightarrow \epsilon$* 
 
@@ -209,35 +193,27 @@ The details of the proof are left to the reader.
 
 ### 3 Discussion: Collatz-like functions and limits of unsolvability.
 
-It is a well-known fact that presently there exists a gap between classes of Turing machines that are known to be recursively solvable and classes which are not, because they have been proven universal (Turing complete). As was mentioned in Sec. 1.2, we are confronted with the same problem in the context of tag systems. However, the gap between the solvable classes and those that contain a universal tag system, is relatively large as compared to that for Turing machines. The smallest universal tag systems known are those that can be constructed through the Cocke-Minsky scheme. This scheme was provided to prove the recursive unsolvability of the class of tag systems with  $v = 2$ , improving the result from [23], but did not take into account the number of symbols  $\mu$ . As a result, the universal tag systems that can be constructed through this scheme are still quite large: for any Turing machine with 2 symbols and  $m$  states, one needs a tag system with  $v = 2$  and  $\mu = 32m$ . As
-
-<sup>5</sup> I am indebted to Pascal Michel for pointing out this problem to me.
+It is a well-known fact that presently there exists a gap between classes of Turing machines that are known to be recursively solvable and classes which are not, because they have been proven universal (Turing complete). As was mentioned in Sec. 1.2, we are confronted with the same problem in the context of tag systems. However, the gap between the solvable classes and those that contain a universal tag system, is relatively large as compared to that for Turing machines. The smallest universal tag systems known are those that can be constructed through the Cocke-Minsky scheme. This scheme was provided to prove the recursive unsolvability of the class of tag systems with  $v = 2$ , improving the result from [23], but did not take into account the number of symbols  $\mu$ . As a result, the universal tag systems that can be constructed through this scheme are still quite large: for any Turing machine with 2 symbols and  $m$  states, one needs a tag system with  $v = 2$  and  $\mu = 32m$ . As a consequence, the tag system that can be constructed using this scheme in order to simulate the smallest 2-symbol universal Turing machine (which has 18 states) is in the class TS(576, 2).
 
 Figure 1. Limits of solvability and unsolvability in Turing machines. A full line denotes the solvability line, the dotted line the current  $3n + 1$ -line, and the dashed line is the current unsolvability line.
-
-a consequence, the tag system that can be constructed using this scheme in order to simulate the smallest 2-symbol universal Turing machine (which has 18 states) is in the class TS(576, 2).
 
 Reducing the  $3n + 1$  problem to a class in between the known recursively solvable and unsolvable classes, provides us with new information about such classes. It shows that a proof of the solvability of these classes depends on the  $3n + 1$ -problem. This implies that proving these classes recursively solvable will be very hard. Such reductions were done for Turing machines by Baiocchi (mentioned in [18]), Margenstern [18] and Michel [21]. Michel also reduced several other Collatz-like problems to different Turing machines [22]. Margenstern calls the line formed in the state-symbol diagram by those machines to which the  $3n + 1$ -problem can be reduced, the present  $3n + 1$ -line, and conjectured that all points on the  $3n + 1$ -line contain a machine with an undecidable halting problem or an undecidable reachability problem or an undecidable modified reachability problem (a conjecture that assumes of course nothing about the status of the  $3n + 1$ -problem).
 
 In Fig. 1 a summary is given of the known boundaries of solvability and unsolvability in Turing machines, including the  $3n + 1$ -line. Fig. 2 gives an overview of the present situation of the boundaries of solvability and unsolvability in tag systems.
 
-From Fig. 2 it is clear that the gap between the solvable class TS(2, 2) and the universal class TS(576, 2) is significantly larger as compared to that for Turing machines. The reduction of the Collatz problem to a small tag system in the class TS(3,2) – which has only one symbol more than the class TS(2, 2) – however shows that already on this low level one is confronted with problems related to an intricate problem of number theory. It will thus be very difficult to prove this class recursively solvable. As is furthermore clear from Figs. 1
+From Fig. 2 it is clear that the gap between the solvable class TS(2, 2) and the universal class TS(576, 2) is significantly larger as compared to that for Turing machines. The reduction of the Collatz problem to a small tag system in the class TS(3,2) – which has only one symbol more than the class TS(2, 2) – however shows that already on this low level one is confronted with problems related to an intricate problem of number theory. It will thus be very difficult to prove this class recursively solvable. As is furthermore clear from Figs. 1 and 2, the present  $3n + 1$ -line in tag systems is lower than that for Turing machines. Indeed, whereas the class of tag systems  $TS(3, 2)$  contains  $T_C$ , the class of Turing machines  $TM(3, 2)$  is known to have a recursively solvable halting problem. This, together with the relatively small distance between the  $3n + 1$ - and universality line in Turing machines, suggests that the present unsolvability line in tag systems might be seriously decreased. The intractability of the very simple tag system in the class  $TS(2, 3)$  as encountered by several researchers – including Post – only adds strength to this idea.
 
 Figure 2. Limits of solvability and unsolvability in Turing machines. A full line denotes the solvability line, the dotted line the current  $3n + 1$ -line, and the dashed line is the current unsolvability line.  $T1$  is the tag system that was given as an example by Post.
 
-and 2, the present  $3n + 1$ -line in tag systems is lower than that for Turing machines. Indeed, whereas the class of tag systems  $TS(3, 2)$  contains  $T_C$ , the class of Turing machines  $TM(3, 2)$  is known to have a recursively solvable halting problem. This, together with the relatively small distance between the  $3n + 1$ - and universality line in Turing machines, suggests that the present unsolvability line in tag systems might be seriously decreased. The intractability of the very simple tag system in the class  $TS(2, 3)$  as encountered by several researchers – including Post – only adds strength to this idea.
-
-Of course, one should be very careful in drawing conclusions on the basis of a direct comparison between symbol-state complexity for Turing machines and symbol-shift complexity for tag systems. The small distance between the present universality- and  $3n + 1$ -line in Turing machines together with the fact that the  $3n + 1$ -line in tag systems is lower than that for Turing machines, does not necessarily imply that the distance between the universality- and  $3n + 1$ -line in tag systems should be of a scale similar to that for Turing machines.<sup>6</sup> Notwithstanding this problem, in the light of the present reduction, it seems quite improbable that the distance between the present  $3n + 1$ - and unsolvability line in tag systems could not be seriously decreased. In fact, following Margenstern, we would like to propose the following conjecture:
+Of course, one should be very careful in drawing conclusions on the basis of a direct comparison between symbol-state complexity for Turing machines and symbol-shift complexity for tag systems. The small distance between the present universality- and  $3n + 1$ -line in Turing machines together with the fact that the  $3n + 1$ -line in tag systems is lower than that for Turing machines, does not necessarily imply that the distance between the universality- and  $3n + 1$ -line in tag systems should be of a scale similar to that for Turing machines.[^6] Notwithstanding this problem, in the light of the present reduction, it seems quite improbable that the distance between the present  $3n + 1$ - and unsolvability line in tag systems could not be seriously decreased. In fact, following Margenstern, we would like to propose the following conjecture:
 
 **Conjecture 1** *There exists at least one tag system with an unsolvable halting problem or an unsolvable reachability problem in every set of tag systems for which  $\mu > 2, v = 2$* 
-
-<sup>6</sup> We are indebted to an anonymous referee for pointing out this problem to us.
 
 As is the case for Margenstern's conjecture, this conjecture of course does not assume anything about the status of the  $3n + 1$ -problem itself.
 
 To conclude, the reduction of the  $3n + 1$ -problem to a tag system in the class TS(3, 2) shows that proving the recursive solvability for tag systems in this class, i.e., to improve the result from [28] by increasing  $\mu$ , will be very difficult. The reduction furthermore indicates that the present unsolvability line in tag systems might be considerably decreased.
 
-It is suggested here that, given, on the one hand, the intensive use of tag systems in the research context of searching for small universal systems, and, on the other hand, their formal simplicity, they are interesting systems to be studied for themselves. There are several interesting open problems connected to tag systems, one of them being the search for smaller universal tag systems. Indeed, if the conjecture made here turns out to be true, one might perhaps find one of the simplest universal systems known. But, especially in connecting tag systems to number theory,<sup>7</sup> as was done in this paper, research on these systems seems promising.
+It is suggested here that, given, on the one hand, the intensive use of tag systems in the research context of searching for small universal systems, and, on the other hand, their formal simplicity, they are interesting systems to be studied for themselves. There are several interesting open problems connected to tag systems, one of them being the search for smaller universal tag systems. Indeed, if the conjecture made here turns out to be true, one might perhaps find one of the simplest universal systems known. But, especially in connecting tag systems to number theory,[^7] as was done in this paper, research on these systems seems promising.
 
 ## References
 
@@ -249,8 +225,6 @@ It is suggested here that, given, on the one hand, the intensive use of tag syst
 - [6] Martin Davis, *The undecidable. Basic papers on undecidable propositions, unsolvable problems and computable functions*, Raven Press, New York, 1965, Corrected republication (2004), Dover publications, New York.
 - [7] ———, *Why Gödel didn't have Church's thesis*, Information and Control **54** (1982), 3–24.
 - [8] ———, *Emil L. Post. His life and work.*, Solvability, Provability, Definability: The collected works of Emil L. Post [36], 1994, pp. xi–xviii.
-
-<sup>7</sup> A relation already pointed out by Post [35].
 
 - [9] Jeremy Fox (ed.), *Mathematical theory of automata*, Microwave Research Institute Symposia Series, vol. XII, Brooklyn, NY, Polytechnic Press, 1963.
 - [10] Brian Hayes, *Theory and practice: Tag-you're it*, Computer Language (1986), 21–28.
@@ -303,3 +277,17 @@ It is suggested here that, given, on the one hand, the intensive use of tag syst
 [39] Hao Wang, *Tag systems and Lag systems*, Mathematische Annalen **152** (1963), 65–74.
 
 [40] Shigeru Watanabe, *Periodicity of Post's normal process of tag*, [9], 1963, pp. 83–99.
+
+[^1]: The fact that the known small universal Turing machines simulating tag systems are efficient simulators of Turing machines, is due to Thurlough Neary and Damien Woods [31].
+
+[^2]: It should be noted that Brian Hayes already mentioned the possible connection between the  $3n + 1$ -problem and tag systems [10].
+
+[^3]: Quoted in [16] from a private conversation dated 1981, Kakutani describing what happened after he circulated the problem around 1960
+
+[^4]: It should be noted that Michel further extends these functions to functions of pairs of integers.
+
+[^5]: I am indebted to Pascal Michel for pointing out this problem to me.
+
+[^6]: We are indebted to an anonymous referee for pointing out this problem to us.
+
+[^7]: A relation already pointed out by Post [35].

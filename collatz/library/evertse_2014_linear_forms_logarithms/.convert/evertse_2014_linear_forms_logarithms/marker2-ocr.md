@@ -20,9 +20,7 @@ We recall Baker's transcendence result from the previous chapter.
 
 *Then  $\gamma + \beta_1 \log \alpha_1 + \dots + \beta_m \log \alpha_m \neq 0$ .*
 
-One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an
-
-extremely powerful tool, not only in transcendence theory, but also in applications which do not have anything to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved by Baker himself and others. We will give some applications to certain Diophantine equations.
+One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an extremely powerful tool, not only in transcendence theory, but also in applications which do not have anything to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved by Baker himself and others. We will give some applications to certain Diophantine equations.
 
 We recall a lower bound for linear forms in logarithms by Baker from 1975. Recall that the height  $H(\alpha)$  of  $\alpha \in \overline{\mathbb{Q}}$  is the maximum of the absolute values of the coefficients of the primitive minimal polynomial  $F_\alpha$  of  $\alpha$ .
 
@@ -50,7 +48,7 @@ $$|\alpha_1^{b_1} \dots \alpha_m^{b_m} - 1| \geq (eB)^{-C'},$$
 
 where  $B := \max(|b_1|, \dots, |b_m|)$  and where  $C'$  is an effectively computable number depending only on  $m$  and on the degrees and heights of  $\alpha_1, \dots, \alpha_m$ .
 
-*Proof.* For the logarithm of a complex number  $z$  we choose  $\log z = \log |z| + i \arg z$  with  $-\pi < \arg z \leq \pi$ . With this choice of  $\log$  we have
+*Proof.* For the logarithm of a complex number  $z$  we choose  $\log z = \log |z| + i \arg z$  with  $-\pi < \arg z \leq \pi$ . With this choice of log we have
 
 $$\log(1 + z) = \sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n} \cdot z^n \quad \text{for } z \in \mathbb{C} \text{ with } |z| < 1.$$
 
@@ -218,9 +216,7 @@ The next lemma states that given  $\alpha \in O_K \setminus \{0\}$ , we can find
 
 $$c^{-1} |N_{K/\mathbb{Q}}(\alpha)|^{1/d} \leq |\varepsilon\alpha| \leq c |N_{K/\mathbb{Q}}(\alpha)|^{1/d}.$$
 
-*Proof.* In general, if  $L$  is a lattice in  $\mathbb{R}^r$ , then for every point  $\mathbf{x} \in \mathbb{R}^r$  there is a point  $\mathbf{u} \in L$  such that  $\|\mathbf{u} - \mathbf{x}\|_2 \leq c(L)$  for some number  $c(L)$  depending only on  $L$ . This  $c(L)$  can be computed in terms of a basis of  $L$ . By applying this with  $L = \overrightarrow{\log}(O_K^*)$ , we see that there is an effectively computable number  $c_1 > 0$ ,
-
-depending on the lattice  $\overrightarrow{\log}(O_K^*)$ , such that for every  $\mathbf{x} \in \mathbb{R}^r$  there is  $\varepsilon \in O_K^*$  with  $\|\mathbf{x} - \overrightarrow{\log}(\varepsilon)\|_2 \leq c_1$ . This implies
+*Proof.* In general, if  $L$  is a lattice in  $\mathbb{R}^r$ , then for every point  $\mathbf{x} \in \mathbb{R}^r$  there is a point  $\mathbf{u} \in L$  such that  $\|\mathbf{u} - \mathbf{x}\|_2 \leq c(L)$  for some number  $c(L)$  depending only on  $L$ . This  $c(L)$  can be computed in terms of a basis of  $L$ . By applying this with  $L = \overrightarrow{\log}(O_K^*)$ , we see that there is an effectively computable number  $c_1 > 0$ , depending on the lattice  $\overrightarrow{\log}(O_K^*)$ , such that for every  $\mathbf{x} \in \mathbb{R}^r$  there is  $\varepsilon \in O_K^*$  with  $\|\mathbf{x} - \overrightarrow{\log}(\varepsilon)\|_2 \leq c_1$ . This implies
 
 $$|x_i - \log |\sigma_i(\varepsilon)|| \leq c_1 \quad \text{for } i = 1, \dots, r,$$
 
@@ -314,9 +310,7 @@ and this leads to an effectively computable upper bound for  $B$ .  $\square$
 
 **Remark.** There are practical algorithms to solve equations of the type (5.3) which work well as long as the degree of the field  $K$  is not too large, and  $K$  has a system of fundamental units whose heights are not too large. These algorithms are based on lower bounds for linear forms in logarithms and the Lenstra-Lenstra-Lovász lattice basis reduction algorithm (LLL-algorithm). For instance, in 2000 Wildanger determined all solutions of the equation  $x+y=1$  in  $x, y \in \mathcal{O}_K^*$ , with  $K = \mathbb{Q}(\cos(2\pi/19))$ . The number field  $K$  has degree 9 and all its embeddings are real. Thus, the unit group  $\mathcal{O}_K^*$  has rank 8.
 
-In general, a *form of degree  $d$  in  $n$  variables* is a homogeneous polynomial  $F(X_1, \dots, X_n)$  of degree  $d$ , i.e., a polynomial consisting of terms  $cX_1^{i_1}\cdots X_n^{i_n}$  with
-
- $i_1 + \dots + i_n = d$ . Note that  $F(tX_1, \dots, tX_n) = t^d F(X_1, \dots, X_n)$ . A binary form of degree  $d$  is a homogeneous polynomial of degree  $d$  in two variables, i.e.,
+In general, a *form of degree  $d$  in  $n$  variables* is a homogeneous polynomial  $F(X_1, \dots, X_n)$  of degree  $d$ , i.e., a polynomial consisting of terms  $cX_1^{i_1}\cdots X_n^{i_n}$  with $i_1 + \dots + i_n = d$ . Note that  $F(tX_1, \dots, tX_n) = t^d F(X_1, \dots, X_n)$ . A binary form of degree  $d$  is a homogeneous polynomial of degree  $d$  in two variables, i.e.,
 
 $$F(X, Y) = a_0 X^d + a_1 X^{d-1} Y + \dots + a_d Y^d.$$
 
@@ -346,9 +340,7 @@ $$a(x + (b/2a)y)^2 + (|D|/4a)y^2 = m.$$
 
 In case that  $D > 0$  the equation may have infinitely many solutions, e.g., the Pell equation  $x^2 - dy^2 = 1$  where  $d > 1$  is a positive integer, not equal to a square. In fact it can be shown that if  $D = b^2 - 4ac > 0$  and  $D$  is not a square, then  $ax^2 + bxy = cy^2 = m$  has either no, or infinitely many solutions.
 
-Another special case is, where  $F$  may have arbitrary degree  $d$  but the coefficient  $a_0$  of  $X^d$  is 0. Then  $F$  is divisible by  $Y$ , so if  $(x, y)$  is a solution of (5.5), then  $y$ 
-
-divides  $m$ . For each divisor  $y$  of  $m$  there are at most finitely many integers  $x$  with  $F(x, y) = m$ , which, if they exist, can be determined effectively.
+Another special case is, where  $F$  may have arbitrary degree  $d$  but the coefficient  $a_0$  of  $X^d$  is 0. Then  $F$  is divisible by  $Y$ , so if  $(x, y)$  is a solution of (5.5), then  $y$ divides  $m$ . For each divisor  $y$  of  $m$  there are at most finitely many integers  $x$  with  $F(x, y) = m$ , which, if they exist, can be determined effectively.
 
 We prove the following.
 
@@ -486,9 +478,7 @@ The last inequality is called the *strong triangle inequality* or *ultrametric i
 
 $$(5.10) \quad |a_1 + \dots + a_r|_p = |a_1|_p.$$
 
-The strong triangle inequality implies that the  $p$ -adic absolute value  $|\cdot|_p$  defines a metric  $d_p$  on  $\mathbb{Q}$ , given by  $d_p(x - y) := |x - y|_p$ . Two numbers  $x, y \in \mathbb{Q}$  are  $p$ -adically
-
-close, if  $d_p(x - y)$  is small, which means that  $x - y = a/b$  where  $a, b$  are coprime integers and  $a$  is divisible by a high power of  $p$ . From topology it is known how to complete a metrical space, by adding to this space the limits of all its Cauchy sequences. The metrical completion of  $\mathbb{Q}$  with metric  $d_p$  is denoted  $\mathbb{Q}_p$ . As it turns out, addition and multiplication on  $\mathbb{Q}$  can be extended to  $\mathbb{Q}_p$ , and this makes  $\mathbb{Q}_p$  into a field, the *field of  $p$ -adic numbers*. In Diophantine approximation,  $|\cdot|_p$  and  $\mathbb{Q}_p$  have the same ‘status’ as the ordinary absolute value and  $\mathbb{R}$ , and many results in Diophantine approximation and transcendence theory have analogues in the  $p$ -adic setting. We will not go into this.
+The strong triangle inequality implies that the  $p$ -adic absolute value  $|\cdot|_p$  defines a metric  $d_p$  on  $\mathbb{Q}$ , given by  $d_p(x - y) := |x - y|_p$ . Two numbers  $x, y \in \mathbb{Q}$  are  $p$ -adically close, if  $d_p(x - y)$  is small, which means that  $x - y = a/b$  where  $a, b$  are coprime integers and  $a$  is divisible by a high power of  $p$ . From topology it is known how to complete a metrical space, by adding to this space the limits of all its Cauchy sequences. The metrical completion of  $\mathbb{Q}$  with metric  $d_p$  is denoted  $\mathbb{Q}_p$ . As it turns out, addition and multiplication on  $\mathbb{Q}$  can be extended to  $\mathbb{Q}_p$ , and this makes  $\mathbb{Q}_p$  into a field, the *field of  $p$ -adic numbers*. In Diophantine approximation,  $|\cdot|_p$  and  $\mathbb{Q}_p$  have the same ‘status’ as the ordinary absolute value and  $\mathbb{R}$ , and many results in Diophantine approximation and transcendence theory have analogues in the  $p$ -adic setting. We will not go into this.
 
 To gave a flavour, we give an analogue of Corollary 5.3 in the case that  $\alpha_1, \dots, \alpha_m$  are rational numbers. There is a more general version for algebraic  $\alpha_1, \dots, \alpha_m$  but it requires knowledge of algebraic number theory to state this.
 

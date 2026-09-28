@@ -38,7 +38,7 @@ The embeddability of a given mapping in a flow may be interpreted as follows: Le
 
 In this note we concentrate only on flows defined on an open subset of  $\mathbb{R}^N$ , closed and open intervals and the circle. We focus on a problem of the existence and uniqueness of embeddings with suitable regularity of one and more functions. In the case of the uniqueness of embedding we give the formulas expressing it and if there is no uniqueness we present the general constructions of these embeddings.
 
-## 1. HISTORICAL REMARKS
+1. HISTORICAL REMARKS
 
 A common source of the embedding problem and the theory of functional equations is the Schröder functional equation
 
@@ -50,23 +50,23 @@ We refer below briefly the ideas of G. Szekeres in the real case (see [39]).
 
 Let  $I$  be the interval  $[0, a)$  and  $f$  fulfil the hypothesis:
 
-(H)  $f: I \rightarrow I$  is an increasing homeomorphism of class  $C^2$ ,  $f' \neq 0$ ,  $f(0) = 0$  and  $f(x) < x$ ,  $x \in (0, a)$ .
+(H)  $f : I \rightarrow I$  is an increasing homeomorphism of class  $C^2$ ,  $f' \neq 0$ ,  $f(0) = 0$  and  $f(x) < x$ ,  $x \in (0, a)$ .
 
 We have the following results on the existence and uniqueness of embedding.
 
 **Theorem 1.** 1° If  $0 < s := f'(0) < 1$ , then  $f$  has the unique  $C^1$  embedding  $\{f^t : t \in \mathbb{R}\}$ . Then
 
-$$f^t(x) = s^t x + o(x), \quad x \rightarrow 0, \quad t \in \mathbb{R}. \quad (2)$$
+$$f^t(x) = s^t x + o(x), \quad x \rightarrow 0, \quad t \in \mathbb{R}. \tag{2}$$
 
 2° If  $f'(0) = 0$  and  $f(x) = ax^\mu + o(x)$ ,  $x \rightarrow 0$ , for an  $a \neq 0$  and  $a \mu > 1$  then  $f$  has the unique  $C^1$  embedding such that
 
-$$f^t(x) = \alpha(t)x^\mu + o(x^\mu), \quad x \rightarrow 0, \quad t \in \mathbb{R}, \quad (3)$$
+$$f^t(x) = \alpha(t)x^\mu + o(x^\mu), \quad x \rightarrow 0, \quad t \in \mathbb{R}, \tag{3}$$
 
-for an  $\alpha(t) > 0$ . Then  $\alpha(t) = a^{\frac{\mu-1}{\mu-1}}$  for  $t \in \mathbb{R}$ .
+for an  $\alpha(t) > 0$ . Then  $\alpha(t) = a^{\frac{\mu t-1}{\mu-1}}$  for  $t \in \mathbb{R}$ .
 
 3° If  $f'(0) = 1$  and  $f(x) = x + ax^\mu + o(x^\mu)$ ,  $x \rightarrow 0$  for an  $a \neq 0$  and  $a \mu$  then  $f$  has the unique  $C^1$  embedding such that
 
-$$f^t(x) = x + \beta(t)x^\mu + o(x^\mu), \quad x \rightarrow 0, \quad t \in \mathbb{R}, \quad (4)$$
+$$f^t(x) = x + \beta(t)x^\mu + o(x^\mu), \quad x \rightarrow 0, \quad t \in \mathbb{R}, \tag{4}$$
 
 The iterations groups satisfying respectively conditions (2), (3) and (4) are called the *regular iteration groups of  $f$* . In each above case we know the formulas expressing the  $C^1$  embeddings of a given function  $f$ .
 
@@ -142,7 +142,7 @@ $$Q(t) := \begin{bmatrix} \cos t & -\sin t \\ \sin t & \cos t \end{bmatrix}.$$
 
 $$S^t = P \begin{bmatrix} \lambda_1^t & 0 \\ 0 & \lambda_2^t \end{bmatrix} P^{-1},$$
 
-where  $P\mathbf{a} = \lambda_1\mathbf{a}$  and  $P\mathbf{b} = \lambda_2\mathbf{b}$ .
+where  $P\mathbf{a} = \lambda_1 \mathbf{a}$  and  $P\mathbf{b} = \lambda_2 \mathbf{b}$ .
 
 (ii) *If  $S$  has an eigenvalue  $\lambda \in \mathbb{C} \setminus \mathbb{R}$  then  $S$  has countable many linear real embeddings. These embeddings are given by*
 
@@ -154,7 +154,7 @@ where  $\mathbf{a} = \text{Re } \mathbf{w}$ ,  $\mathbf{b} = \text{Im } \mathbf{
 
 $$S^t = \lambda^t P \begin{bmatrix} 1 & \frac{t}{\lambda} \\ 0 & 1 \end{bmatrix} P^{-1},$$
 
-where  $S\mathbf{a} = \lambda\mathbf{a}$  and  $S\mathbf{b} = \lambda\mathbf{a} + \mathbf{b}$ .
+where  $S\mathbf{a} = \lambda \mathbf{a}$  and  $S\mathbf{b} = \lambda \mathbf{a} + \mathbf{b}$ .
 
 (iv) *If  $S = \lambda \text{id}$  then  $S$  has infinitely many linear real embeddings. They are given by the formula*
 
@@ -312,7 +312,7 @@ where  $K$  and  $\beta$  are positive constants. If  $r > 2\beta + 1$  then  $F
 
 Every  $x \in (0, 1) \setminus \mathbb{Q}$  can be written in the form of the continuous fraction
 
-$$x = \frac{1}{a_1(x)+} \frac{1}{a_2(x)+} \frac{1}{a_3(x)+} \dots$$
+$$x = \frac{1}{a_1(x) +} \frac{1}{a_2(x) +} \frac{1}{a_3(x) +} \dots$$
 
 Denote by  $A$  the set of all  $x \in (0, 1) \setminus \mathbb{Q}$  such that
 
@@ -384,9 +384,9 @@ Let  $I = (a, b)$  and  $f, g$  satisfy the following assumption:
 
 $$f \circ g = g \circ f$$
 
-and  $f$  and  $g$  are iteratively incommensurable that is for every  $n, m \in \mathbb{N}$   $f^n(x) \neq g^m(x), n + m > 0, x \in I$ .
+and  $f$  and  $g$  are iteratively incommensurable that is for every  $n, m \in \mathbb{N}$   $f^n(x) \neq g^m(x)$ ,  $n + m > 0, x \in I$ .
 
-If we extend the domain of the functions  $f$  and  $g$  to  $[a, b)$ , then at the point  $a$  they have fixed point. If additionally we assume that  $f, g$  are of class  $C^2, 0 < f'(a) < 1$  and  $0 < g'(a)$ , then we get the positive answer to our problem. It is a simple consequence of Szekeres' results presented in the second section. The problem arise when the functions have only the global regularity on the open interval  $I$  without any asymptotic property at the end of the interval. It turns out that then even real holomorphic commuting functions have no joint  $C^1$  embedding. In this case they possess only continuous embeddings.
+If we extend the domain of the functions  $f$  and  $g$  to  $[a, b)$ , then at the point  $a$  they have fixed point. If additionally we assume that  $f, g$  are of class  $C^2$ ,  $0 < f'(a) < 1$  and  $0 < g'(a)$ , then we get the positive answer to our problem. It is a simple consequence of Szekeres' results presented in the second section. The problem arise when the functions have only the global regularity on the open interval  $I$  without any asymptotic property at the end of the interval. It turns out that then even real holomorphic commuting functions have no joint  $C^1$  embedding. In this case they possess only continuous embeddings.
 
 A fundamental role in the problem of embedding plays the following set
 
@@ -396,7 +396,7 @@ $$L = \{f^{-n} \circ g^m(x), n, m \in \mathbb{Z}\}^d.$$
 
 This set lets us to characterize a joint embedding of  $f$  and  $g$ .
 
-**Theorem 20** ( [20]). *Let  $f$  and  $g$  satisfy (C).  $f$  and  $g$  have a joint  $C^0$ -embedding if and only if  $L$  is an interval. If  $L$  is an interval then there exists a unique  $C^0$ -embedding  $\{f^t : t \in \mathbb{R}\}$  of  $f$  such that  $f^s = g$  for an  $s \notin \mathbb{Q}$ . This embedding is strictly decreasing.*
+**Theorem 20** ([20]). *Let  $f$  and  $g$  satisfy (C).  $f$  and  $g$  have a joint  $C^0$ -embedding if and only if  $L$  is an interval. If  $L$  is an interval then there exists a unique  $C^0$ -embedding  $\{f^t : t \in \mathbb{R}\}$  of  $f$  such that  $f^s = g$  for an  $s \notin \mathbb{Q}$ . This embedding is strictly decreasing.*
 
 In particular (see [20]) we have
 
@@ -416,9 +416,9 @@ $$F^u \circ F^v(x) := \bigcup_{y \in F^v(x)} F^u(y), \quad x \in I$$
 
 is said to be a *set-valued flow*. We have the following results.
 
-**Theorem 21** ( [47]). *Let  $f$  and  $g$  satisfy (C). Then there exists a set-valued flow  $\{F^t : I \rightarrow cc[I], t \in \mathbb{R}\}$  such that  $f(x) \in F^1(x)$  and  $g(x) \in F^s(x)$  for  $x \in I$  and an  $s \notin \mathbb{Q}$ . Moreover, for every  $t \in \mathbb{R}, x \mapsto F^t(x)$  is increasing and for every  $x \in I, t \mapsto F^t(x)$  is strictly decreasing. The values  $F^t(x)$  are either singletons or closed intervals.*
+**Theorem 21** ([47]). *Let  $f$  and  $g$  satisfy (C). Then there exists a set-valued flow  $\{F^t : I \rightarrow cc[I], t \in \mathbb{R}\}$  such that  $f(x) \in F^1(x)$  and  $g(x) \in F^s(x)$  for  $x \in I$  and an  $s \notin \mathbb{Q}$ . Moreover, for every  $t \in \mathbb{R}$ ,  $x \mapsto F^t(x)$  is increasing and for every  $x \in I$ ,  $t \mapsto F^t(x)$  is strictly decreasing. The values  $F^t(x)$  are either singletons or closed intervals.*
 
-**Theorem 22** ( [47]). *Let  $f$  and  $g$  satisfy (C) and  $\text{Int } L = \emptyset$ . If  $f$  possesses an embedding  $\{f^t : t \in \mathbb{R}\}$  such that  $f^s = g$  for an  $s \in \mathbb{R}$ , then there exists an additive function  $\gamma : \mathbb{R} \rightarrow \mathbb{R}$  such that  $\text{Im } \gamma$  is countable and*
+**Theorem 22** ([47]). *Let  $f$  and  $g$  satisfy (C) and  $\text{Int } L = \emptyset$ . If  $f$  possesses an embedding  $\{f^t : t \in \mathbb{R}\}$  such that  $f^s = g$  for an  $s \in \mathbb{R}$ , then there exists an additive function  $\gamma : \mathbb{R} \rightarrow \mathbb{R}$  such that  $\text{Im } \gamma$  is countable and*
 
 $$f^t(x) \in F^{\gamma(t)}(x), \quad t \in \mathbb{R}, \quad x \in I.$$
 

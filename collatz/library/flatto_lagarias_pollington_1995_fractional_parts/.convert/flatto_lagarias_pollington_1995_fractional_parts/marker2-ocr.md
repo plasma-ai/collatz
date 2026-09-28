@@ -19,9 +19,7 @@ One approach to such questions is to study the distribution of  $\{\xi\theta^n\}
 
 $$(1.2) \quad \limsup_{n \rightarrow \infty} \left\{ \xi \left( \frac{3}{2} \right)^n \right\} - \liminf_{n \rightarrow \infty} \left\{ \xi \left( \frac{3}{2} \right)^n \right\} \geq \frac{1}{3}$$
 
-holds for *all* real  $\xi > 0$ . This fact depends on the specific nature of  $3/2$ ,
-
-because if  $\theta = \lambda^2$  where  $\lambda$  is a totally real Pisot number, e.g.  $\theta = (3 + \sqrt{5})/2$ , then for any  $\varepsilon > 0$  one can find a positive real  $\xi$  with
+holds for *all* real  $\xi > 0$ . This fact depends on the specific nature of  $3/2$ , because if  $\theta = \lambda^2$  where  $\lambda$  is a totally real Pisot number, e.g.  $\theta = (3 + \sqrt{5})/2$ , then for any  $\varepsilon > 0$  one can find a positive real  $\xi$  with
 
 $$(1.3) \quad \limsup_{n \rightarrow \infty} \{\xi \theta^n\} - \liminf_{n \rightarrow \infty} \{\xi \theta^n\} < \varepsilon.$$
 
@@ -81,7 +79,7 @@ $$(1.7) \quad (C2) \quad \{(p-q)s\} \leq q - pt.$$
 
 $$(1.8) \quad \#\{\xi : 0 \leq \xi \leq x \text{ and } \xi \in Z_{p/q}(s, s+t)\} = O(x^\gamma)$$
 
-*where  $\gamma = \min(\log_q(p/q), \log_q([pt + \{(p-q)s\}]))$  as  $x \rightarrow \infty$ .*
+*where  $\gamma = \min(\log_q(p/q), \log_q(\lceil pt + \{(p-q)s\} \rceil))$  as  $x \rightarrow \infty$ .*
 
 This theorem is proved by establishing the “decoupling condition” for  $Z_{p/q}(s, s+t)$  whenever conditions (C1) and (C2) hold. In particular, for any fixed rational  $p/q > 1$  the “decoupling condition” holds for *all* sufficiently short intervals, namely for all intervals  $[s, s+t)$  with  $0 \leq t \leq 1/p$ . The complicated conditions (C1) and (C2) are somewhat difficult to appreciate, but seem to be the natural limits of validity of the “decoupling condition”. Of importance for our later results is that the general version of property (ii) of the “decoupling condition” involves a linear mod one transformation
 
@@ -173,9 +171,7 @@ $$(2.2) \quad i_j \equiv -pj - a \pmod{q}.$$
 
 For a general map  $G : X \rightarrow X$  one prescribes a symbolic dynamics by an auxiliary map  $S : X \rightarrow \Sigma$  onto a *symbol space*  $\Sigma$ . Letting  $G^{(k)}(x)$  denote
 
-(2) Boyd shows that, for all integers  $m \geq 3$ , each interval  $[m, m+1)$  contains uncountably many  $\theta$  for which there exists a  $\xi$  such that  $\|\xi \theta^n\| \leq (2e\theta(\theta+1)(1+\log \xi))^{-1}$  for  $n = 0, 1, 2, \dots$ 
-
-the  $k$ th iterate of  $G(x)$ , one associates to  $x$  the *itinerary*
+(2) Boyd shows that, for all integers  $m \geq 3$ , each interval  $[m, m+1)$  contains uncountably many  $\theta$  for which there exists a  $\xi$  such that  $\|\xi \theta^n\| \leq (2e\theta(\theta+1)(1+\log \xi))^{-1}$  for  $n = 0, 1, 2, \dots$ the  $k$ th iterate of  $G(x)$ , one associates to  $x$  the *itinerary*
 
 $$I(x) := (x, G(x), G^{(2)}(x), \dots)$$
 
@@ -450,9 +446,7 @@ Summation of the right inequality in (2.32) over  $k$  yields
 
 $$(2.33) \quad \frac{n_k}{\beta^k} \leq n_0 + \left( \frac{a+q-1}{q} \right) \left( \frac{1}{\beta} + \frac{1}{\beta^2} + \dots \right) = n_0 + \frac{a+q-1}{q(\beta-1)}.$$
 
-Now (2.32) shows that the sequence  $\{n_k/\beta^k : k = 0, 1, \dots\}$  is monotonically increasing, and (2.33) shows that it is contained in the interval  $[n_0, n_0 +$ 
-
- $\frac{a+q-1}{q(\beta-1)}$ , so has a limit
+Now (2.32) shows that the sequence  $\{n_k/\beta^k : k = 0, 1, \dots\}$  is monotonically increasing, and (2.33) shows that it is contained in the interval  $[n_0, n_0 +$ $\frac{a+q-1}{q(\beta-1)}$ , so has a limit
 
 $$(2.34) \quad \xi \in \left[ n_0 + \frac{a}{q(\beta-1)}, n_0 + \frac{a+q-1}{q(\beta-1)} \right].$$
 
@@ -548,9 +542,7 @@ $$L_n := f^{-(n+1)}(L_{-1}), \quad R_n := f^{-(n+1)}(R_{-1}) \quad \text{for } n
 
 LEMMA 3.2. The sets  $\{I_k : 0 \leq k \leq N-1\}$ ,  $\{L_k : k \geq 0\}$  and  $\{R_k : k \geq 0\}$  are all mutually disjoint intervals. The  $R_k$ 's are nonempty. The  $L_k$ 's are all nonempty unless  $L_{-1} = \emptyset$ , in which case all  $L_k$ 's are empty.
 
-Proof. Since  $I_{N-1} = L_{-1} \cup R_{-1}$ , a disjoint union,  $I_{N+n} = L_n \cup R_n$  for all  $n \geq 0$  is also a disjoint union. The property that each  $L_n$  and  $R_n$ 
-
-is an interval is proved by induction on  $n$ . It is true for  $n = 0$  because the intervals  $L_{-1}$  and  $R_{-1}$  do not cross over the discontinuity point of  $f^{-1}$ . Since  $\alpha \in I_{N-1}$ , Lemma 3.1 gives  $\alpha \notin I_{N+n} = L_n \cup R_n$ . Thus the induction step is completed by observing that no  $L_n$  or  $R_n$  contains the discontinuity point  $\alpha$ . The assertions that all  $R_k$  are nonempty and that all  $L_k$  are nonempty if and only if  $L_{-1}$  is nonempty, follow from  $f^{-1}$  having domain  $[0, 1)$ . ■
+Proof. Since  $I_{N-1} = L_{-1} \cup R_{-1}$ , a disjoint union,  $I_{N+n} = L_n \cup R_n$  for all  $n \geq 0$  is also a disjoint union. The property that each  $L_n$  and  $R_n$ is an interval is proved by induction on  $n$ . It is true for  $n = 0$  because the intervals  $L_{-1}$  and  $R_{-1}$  do not cross over the discontinuity point of  $f^{-1}$ . Since  $\alpha \in I_{N-1}$ , Lemma 3.1 gives  $\alpha \notin I_{N+n} = L_n \cup R_n$ . Thus the induction step is completed by observing that no  $L_n$  or  $R_n$  contains the discontinuity point  $\alpha$ . The assertions that all  $R_k$  are nonempty and that all  $L_k$  are nonempty if and only if  $L_{-1}$  is nonempty, follow from  $f^{-1}$  having domain  $[0, 1)$ . ■
 
 We now come to the main Lemma 3.3, which describes the precise way the intervals  $I_k$ ,  $L_k$ , and  $R_k$ 's interlace. Roughly speaking  $L_k, L_{k+N}, L_{k+2N}, \dots$  line up contiguously to the left of  $I_k$  while  $R_k, R_{k+N}, R_{k+2N}, \dots$  line up contiguously to its right. Here  $R_0, R_N, \dots$  are contiguous to 0 and are viewed as sitting to the right of  $I_0$  under the  $(\text{mod } 1)$  interpretation. The content of Lemma 3.3 is pictured in Figure 3.2.
 
@@ -623,7 +615,7 @@ $$\begin{aligned} f^{(n+2)}(0) &= f(f^{(n+1)}(0)) = \alpha + \beta f^{(n+1)}(0) 
 
 and (ii) holds with  $A[C_0 \dots C_n j] = \beta A[C_0 \dots C_n] - j$ . This completes the induction step. ■
 
-**LEMMA 3.5.** *For all choices of  $n+1$  symbols  $C_0 C_1 \dots C_n$  from  $\{0, 1, \dots, \dots, [\beta]\}$  the Lebesgue measure*
+**LEMMA 3.5.** *For all choices of  $n+1$  symbols  $C_0 C_1 \dots C_n$  from  $\{0, 1, \dots, \beta\}$  the Lebesgue measure*
 
 $$\lambda(J[C_0 C_1 \dots C_n]) \leq \frac{1}{1 + \beta + \dots + \beta^n}.$$
 

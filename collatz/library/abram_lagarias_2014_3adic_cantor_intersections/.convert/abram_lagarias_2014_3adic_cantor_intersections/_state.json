@@ -12,18 +12,18 @@
   "source": {
     "name": "abram_lagarias_2014_3adic_cantor_intersections.pdf",
     "size": 372071,
-    "mtime_ns": 1790154592479458797,
+    "mtime_ns": 1790582606882256225,
     "pages": 31,
     "sha256": "9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "5bfe791724e58531796901c2147d22efff0877755e447b5501600b02c0fbae99",
+      "stamp": "7b9df92d91d0d508932bf5bffb78d7c382c75e4377e8d67b2c7bab43254d2df3",
       "sha256": "92285e2e4e6d63292049fbc7288f8ef6ebc0eff45c9ff0223d330b4c0ca07d7a"
     },
     "tex": {
-      "stamp": "93f062dd2c2b5613bba9dee9629af5fd41dc5bdf8848bac52e5a691a30c8d32a",
+      "stamp": "168e532c32247a4d554bd4b00edd61c2be9bd58955f624aa69247ddf6552f452",
       "sha256": "8f6d15b07cc520040ef9072384b9ad263301c0f4428f2b8dc89240b6c412f260"
     }
   },

@@ -12,18 +12,18 @@
   "source": {
     "name": "yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf",
     "size": 997800,
-    "mtime_ns": 1790154592819904692,
+    "mtime_ns": 1790582607734581798,
     "pages": 49,
     "sha256": "93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c5d5bcf3cc49dc98d00923b9bd12843fbdc32de69baa05e3d93ec7ac01cdfdbb",
+      "stamp": "b3a87c34b0e31d7c5520e36328e5f18d81a2510d1f03aad98a60168cf61a43ab",
       "sha256": "7c84d968178d377072aac2e112a6af151ec764cbc8ae7a8b326c16593d98e527"
     },
     "tex": {
-      "stamp": "9ac9c3bf90d063c28076e4c4a18361044513167e8f38f702741eb1077309d3e1",
+      "stamp": "58c19c2fe453cdb09d8453341b1fda16d66437f8e850ac7f0ec5df19208e31c9",
       "sha256": "2eb9b4929d935a9ef4689ceba81a5e50fba8f31ab001218574fca8c442c1695c"
     }
   },

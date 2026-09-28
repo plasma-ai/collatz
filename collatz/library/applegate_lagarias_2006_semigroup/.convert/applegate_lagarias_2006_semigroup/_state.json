@@ -12,18 +12,18 @@
   "source": {
     "name": "applegate_lagarias_2006_semigroup.pdf",
     "size": 183248,
-    "mtime_ns": 1790154592511908356,
+    "mtime_ns": 1790582606966784449,
     "pages": 16,
     "sha256": "284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d7edd9410f5a7ef4b11f45ad7905bc612d24f3575239353e798bed8e36375195",
+      "stamp": "f06ee72fbe0e6f5dd509aeba8afbe5cb9b92c20aa7f054f87221661e3fc50c07",
       "sha256": "78fd833180a3bbca05923cf7f4909f303f7b3cf52ca629bd20cf4f0dbd883653"
     },
     "tex": {
-      "stamp": "85d8c74c9b21f96a39000ce30e213efa52426441d1212712dfde9126452ba689",
+      "stamp": "88c4251dabf1aef0e2799c6bfe517071d271fef117e1db58b37c7f4b9a2f3309",
       "sha256": "44c0dd1ea8f5fcbc45b87c101ec897fd5f866b4e71fd6e589f0fcfac1eb764fb"
     }
   },

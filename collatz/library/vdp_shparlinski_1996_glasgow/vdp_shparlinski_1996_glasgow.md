@@ -96,9 +96,7 @@ $$R_{-1}(X) = \sum_{i=0}^d \frac{n!}{i!} \sum_{j=0}^n t_{i,j} X^{n+i-j} \sum_{h=
 
 It is evident that at least one of the polynomials above is not identical to zero.  $\square$ 
 
-*Proof of the theorem: Part 1.* As in the proof of Lemma 1 we obtain a representation (2) of the  $A_h$  as a power sum with the  $P_i(h)$  constants and the  $\alpha_i$  roots of unity,  $i = 1, \dots, m$ . Thus the only poles of the generating function  $f(X)$  are the reciprocals  $1/\alpha_i$ ,  $i = 1, \dots, m$ , and they are roots of unity. On the other hand, it follows from Lemma 2 that all poles of  $f(X)$  are zeros of the first non-zero polynomial among  $R_d, R_{d-1}, \dots, R_0$ . Each is of degree at most  $n$ . Therefore, the degree of the field extension  $\mathbb{Q}(\alpha_1, \dots, \alpha_m)$ , is at most  $n$ . Also, it is well known that if  $\alpha$  is a root of unity of degree  $N$  and  $T$  is the minimal positive integer  $t$  such that  $\alpha^t = 1$  —we shall refer to  $T$  as the period of  $\alpha$ —then  $\phi(T) = N$ , where  $\phi(T)$  is the Euler function. Thus if  $T_1, \dots, T_m$  are the periods of  $\alpha_1, \dots, \alpha_m$ , respectively, then  $\tau \leq \text{LCM}(T_1, \dots, T_m)$ . The maximal possible value of this
-
-least common multiple is estimated in [2, Theorem 1] as  $\exp((6n \log n)^{1/2})$  and the bound for  $\tau$  follows.
+*Proof of the theorem: Part 1.* As in the proof of Lemma 1 we obtain a representation (2) of the  $A_h$  as a power sum with the  $P_i(h)$  constants and the  $\alpha_i$  roots of unity,  $i = 1, \dots, m$ . Thus the only poles of the generating function  $f(X)$  are the reciprocals  $1/\alpha_i$ ,  $i = 1, \dots, m$ , and they are roots of unity. On the other hand, it follows from Lemma 2 that all poles of  $f(X)$  are zeros of the first non-zero polynomial among  $R_d, R_{d-1}, \dots, R_0$ . Each is of degree at most  $n$ . Therefore, the degree of the field extension  $\mathbb{Q}(\alpha_1, \dots, \alpha_m)$ , is at most  $n$ . Also, it is well known that if  $\alpha$  is a root of unity of degree  $N$  and  $T$  is the minimal positive integer  $t$  such that  $\alpha^t = 1$  —we shall refer to  $T$  as the period of  $\alpha$ —then  $\phi(T) = N$ , where  $\phi(T)$  is the Euler function. Thus if  $T_1, \dots, T_m$  are the periods of  $\alpha_1, \dots, \alpha_m$ , respectively, then  $\tau \leq \text{LCM}(T_1, \dots, T_m)$ . The maximal possible value of this least common multiple is estimated in [2, Theorem 1] as  $\exp((6n \log n)^{1/2})$  and the bound for  $\tau$  follows.
 
 Moreover,  $(A_h)$  is pure periodic. Assume that this is not so, and that  $k$  is minimal so that  $A_k \neq A_{k-\tau}$ . Then  $A_{k+r} = A_{k+r-\tau}$  for all integer  $r \geq 1$ . In particular, from (1) we obtain
 
@@ -266,9 +264,7 @@ $$H \leq \exp(c_2 dn \log LD^{n+1} \log D),$$
 
 where  $c_2 > 0$  is some absolute constant.
 
-Clearly,  $W_h = 0$  for  $h = 0, \dots, N-1$ . On the other hand, since  $H_N(A) \rightarrow \infty$  the sequence has nonzero values. But any integer zero of the polynomial  $R_m(h)$  is plainly at most  $H$  (because it divides the constant coefficient of  $R_m$ ). Hence, of  $m$  consecutive
-
-values  $W_h$ ,  $h = H + 1, \dots, H + m$ , at least one must be nonzero. Thus  $H + m \geq N$ . The upper bounds for  $H$  and  $m$  now yield the result.  $\square$ 
+Clearly,  $W_h = 0$  for  $h = 0, \dots, N-1$ . On the other hand, since  $H_N(A) \rightarrow \infty$  the sequence has nonzero values. But any integer zero of the polynomial  $R_m(h)$  is plainly at most  $H$  (because it divides the constant coefficient of  $R_m$ ). Hence, of  $m$  consecutive values  $W_h$ ,  $h = H + 1, \dots, H + m$ , at least one must be nonzero. Thus  $H + m \geq N$ . The upper bounds for  $H$  and  $m$  now yield the result.  $\square$
 
 **4. Several remarks.** As mentioned above, the theorem leads to an effective test to check whether the sequence  $(A_h)$  is periodic. It is enough to compute  $H_N(A)$  for some  $N$  for which the estimates of the first and the second parts of the theorem contradict one another.
 

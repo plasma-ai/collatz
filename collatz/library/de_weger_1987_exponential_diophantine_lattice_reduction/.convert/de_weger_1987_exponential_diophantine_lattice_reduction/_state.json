@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:10:02.331045Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:25:19.195754Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "c6e0b4c40e2ea7dbdfcd1dfcbd4ced842a7837f20c80dea0871e105ac2b47cb6",
+  "seed_sha256": "038a783ca4dc2d669d89b732e800da8173aad505bd6b62f866e1a0dc76b9fb83",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "de_weger_1987_exponential_diophantine_lattice_reduction.pdf",
     "size": 1811806,
-    "mtime_ns": 1790154592589498173,
+    "mtime_ns": 1790582607214249043,
     "pages": 43,
     "sha256": "f9cf0b9cd537d260484235232be715c7ed45984e375f72e20e0b5b1d2c5c3c2b",
     "invalidated": false
@@ -35,16 +35,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:19.195754Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 89.724,
+      "pages": 43,
+      "chars": 71275,
+      "sha256": "73379fabe35bc88636b96eeddc623d99cae4751b0f24d4025246c6189682fedb",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.5891787635773018,
+      "tokens": 15423
     },
     "marker": {
       "timestamp": "2026-09-23T11:10:02.331045Z",
@@ -55,7 +55,7 @@
       "chars": 74695,
       "sha256": "bc240c736746b46b833af4ac6fece72e343edcd4ac3837308ef810ef424084ae",
       "notes": null,
-      "similarity": 0.4710882386955013,
+      "similarity": 0.4666914774841831,
       "tokens": 13472
     },
     "marker-ocr": {
@@ -71,16 +71,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:52:45.925030Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:21:17.524930Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 470.224,
+      "seconds": 471.596,
       "pages": 43,
-      "chars": 74566,
-      "sha256": "c6e0b4c40e2ea7dbdfcd1dfcbd4ced842a7837f20c80dea0871e105ac2b47cb6",
+      "chars": 79779,
+      "sha256": "038a783ca4dc2d669d89b732e800da8173aad505bd6b62f866e1a0dc76b9fb83",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 15354
+      "tokens": 15723
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:19.652565Z",
@@ -91,7 +91,7 @@
       "chars": 73591,
       "sha256": "af57677a5987bc780e716c0194334e22f3e040429960c55b282d79418f91827b",
       "notes": null,
-      "similarity": 0.3630071599045346,
+      "similarity": 0.36081717681035913,
       "tokens": 14808
     },
     "opendataloader": {
@@ -103,7 +103,7 @@
       "chars": 48932,
       "sha256": "4cf68dac429e1ee6c50d4f49cb7ca459dec45838522f236ebf51a37fb5a63840",
       "notes": null,
-      "similarity": 0.3949261878178886,
+      "similarity": 0.3913830668671556,
       "tokens": 12279
     },
     "pymupdf": {

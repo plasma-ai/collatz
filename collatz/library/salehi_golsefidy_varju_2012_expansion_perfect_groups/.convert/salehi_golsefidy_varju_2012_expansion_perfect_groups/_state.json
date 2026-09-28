@@ -12,18 +12,18 @@
   "source": {
     "name": "salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf",
     "size": 654686,
-    "mtime_ns": 1790154592768180606,
+    "mtime_ns": 1790582607625808980,
     "pages": 62,
     "sha256": "3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "487a20e69c4202c22255c2f964f95b1ce38d60bfcd647dc0fca198ca178c38f1",
+      "stamp": "a9787d41e8f8f88d34db4e72b71abc60246ea09094e133c9fb3c986de318b41b",
       "sha256": "c6146c0741dda478dbbcc43c8573393905dc0067d98b2845a6ba0f714a0494f7"
     },
     "tex": {
-      "stamp": "3de528ef635a230cbea74d89f83437a2189c6251b2e274d2d5fa4e7ef1319b5d",
+      "stamp": "1d680b64855b4745e2312eb8e2b026e56b367af26b29287f1ba0aab78ec94818",
       "sha256": "ae97bf661281737cc6bf956e40d2acb4dcf8965b422206c047e90c1b9f5cd705"
     }
   },

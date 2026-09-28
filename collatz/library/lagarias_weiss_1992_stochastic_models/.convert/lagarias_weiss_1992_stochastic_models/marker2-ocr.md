@@ -4,13 +4,13 @@ BY J. C. LAGARIAS AND A. WEISS
 
 *AT & T Bell Laboratories*
 
-The  $3x + 1$  problem concerns the behavior under iteration of the function  $T: \mathbb{Z}^+ \rightarrow \mathbb{Z}^+$  defined by  $T(n) = n/2$  if  $n$  is even and  $T(n) = (3n + 1)/2$  if  $n$  is odd. The  $3x + 1$  conjecture asserts that for each  $n \geq 1$  some  $k$  exists with  $T^{(k)}(n) = 1$ ; let  $\sigma_\infty(n)$  equal the minimal such  $k$  if one exists and  $+\infty$  otherwise. The behavior of  $\sigma_\infty(n)$  is irregular and seems to defy simple description. This paper describes two kinds of stochastic models that mimic some of its features. The first is a random walk that imitates the behavior of  $T$  ( $\text{mod } 2^j$ ); the second is a family of branching random walks that imitate the behavior of  $T^{-1}$  ( $\text{mod } 3^j$ ). For these models we prove analogues of the conjecture that lim  $\sup_{n \rightarrow \infty} (\sigma_\infty(n)/\log(n)) = \gamma$  for a finite constant  $\gamma$ . Both models produce the same constant  $\gamma_0 \doteq 41.677647$ . Predictions of the stochastic models agree with empirical data for the  $3x + 1$  problem up to  $10^{11}$ . The paper also studies how many  $n$  have  $\sigma_\infty(n) = k$  as  $k \rightarrow \infty$  and estimates how fast  $t(n) = \max(T^{(k)}(n); k \geq 0)$  grows as  $n \rightarrow \infty$ .
+The  $3x + 1$  problem concerns the behavior under iteration of the function  $T: \mathbb{Z}^+ \rightarrow \mathbb{Z}^+$  defined by  $T(n) = n/2$  if  $n$  is even and  $T(n) = (3n + 1)/2$  if  $n$  is odd. The  $3x + 1$  conjecture asserts that for each  $n \geq 1$  some  $k$  exists with  $T^{(k)}(n) = 1$ ; let  $\sigma_\infty(n)$  equal the minimal such  $k$  if one exists and  $+\infty$  otherwise. The behavior of  $\sigma_\infty(n)$  is irregular and seems to defy simple description. This paper describes two kinds of stochastic models that mimic some of its features. The first is a random walk that imitates the behavior of  $T$  ( $\text{mod } 2^j$ ); the second is a family of branching random walks that imitate the behavior of  $T^{-1}$  ( $\text{mod } 3^j$ ). For these models we prove analogues of the conjecture that lim  $\sup_{n \rightarrow \infty} (\sigma_\infty(n)/\log(n)) = \gamma$  for a finite constant  $\gamma$ . Both models produce the same constant  $\gamma_0 \doteq 41.677647$ . Predictions of the stochastic models agree with empirical data for the  $3x + 1$  problem up to  $10^{11}$ . The paper also studies how many  $n$  have  $\sigma_\infty(n) = k$  as  $k \rightarrow \infty$  and estimates how fast  $t(n) = \max(T^{(k)}(n): k \geq 0)$  grows as  $n \rightarrow \infty$ .
 
 **1. Introduction.** The  $3x + 1$  problem concerns the behavior of iterates of the  $3x + 1$  function
 
 $$(1.1) \quad T(n) := \begin{cases} \frac{n}{2}, & \text{if } n \equiv 0 \pmod{2}, \\ \frac{3n + 1}{2}, & \text{if } n \equiv 1 \pmod{2}, \end{cases}$$
 
-defined on the positive integers  $\mathbb{Z}^+$ . The  $3x + 1$  conjecture asserts that for each  $n \in \mathbb{Z}^+$  there exists some iterate  $k$  such that  $T^{(k)}(n) = 1$ . This conjecture derives its appeal from the contrast between the simple form of the  $3x + 1$  function and the apparently complicated behavior of the *trajectories*  $\{T^{(k)}(n); k = 0, 1, 2, \dots\}$  for different integers  $n$ . At present the  $3x + 1$  conjecture appears to be an intractably difficult problem; Lagarias (1985) surveys known results. It has been numerically verified for all  $n \leq 2 \cdot 10^{12}$  and for many larger numbers.
+defined on the positive integers  $\mathbb{Z}^+$ . The  $3x + 1$  conjecture asserts that for each  $n \in \mathbb{Z}^+$  there exists some iterate  $k$  such that  $T^{(k)}(n) = 1$ . This conjecture derives its appeal from the contrast between the simple form of the  $3x + 1$  function and the apparently complicated behavior of the *trajectories*  $\{T^{(k)}(n): k = 0, 1, 2, \dots\}$  for different integers  $n$ . At present the  $3x + 1$  conjecture appears to be an intractably difficult problem; Lagarias (1985) surveys known results. It has been numerically verified for all  $n \leq 2 \cdot 10^{12}$  and for many larger numbers.
 
 The *total stopping time*  $\sigma_\infty(n)$  of  $n \in \mathbb{Z}^+$  is the least  $k \geq 0$  such that  $T^{(k)}(n) = 1$  if such  $k$  exists and  $\sigma_\infty(n) = \infty$  otherwise. Define also the *maximum excursion*  $t(n) = \max_{k \geq 0} (T^{(k)}(n))$ , where  $t(n) = \infty$  if  $T^{(k)}(n)$  is unbounded. This paper is motivated by the questions:
 
@@ -313,9 +313,7 @@ Now  $\rho_{\text{RW}} = 1 + \eta$  for that value of  $\eta > 0$  for which
 
 $$(2.22) \quad \text{Prob}[S_m \geq \eta \log n \text{ for some } m \geq 0] = \exp(-(1 + o(1)) \log n),$$
 
-as  $n \rightarrow \infty$ . These trajectories of a random walk having negative drift that
-
-maximize the probability of reaching a given positive height  $H$  are approximately straight lines with a constant slope  $a$ , and Chernoff's theorem gives
+as  $n \rightarrow \infty$ . These trajectories of a random walk having negative drift that maximize the probability of reaching a given positive height  $H$  are approximately straight lines with a constant slope  $a$ , and Chernoff's theorem gives
 
 $$\text{Prob}[S_m > am] = \exp(-\bar{g}(a)(1 + o(1))m)$$
 
@@ -455,9 +453,7 @@ Hence if a residue class  $m \pmod{3^{k+1}}$  with  $m \not\equiv 0 \pmod{3}$  i
 
 $$2^k T^{(k)}(n) = 3^{\nu_1 + \dots + \nu_k} n + \sum_{i=1}^{k-1} \nu_i 3^{\nu_1 + \dots + \nu_i} 2^i,$$
 
-and reduced  $(m \pmod{3^k})$  this equality shows that  $n \pmod{3^{k+1-(\nu_1 + \dots + \nu_k)}}$  determines  $T^{(k)}(n) \pmod{3^{k+1}}$ . Then the condition  $n \not\equiv 0 \pmod{3}$  implies that there are exactly  $2 \cdot 3^{k-(\nu_1 + \dots + \nu_k)}$  choices of such leaves. Now the number of
-
- $\nu \in \{0, 1\}^k$  with  $\nu_1 + \cdots + \nu_k = j$  is  $\binom{k}{j}$ , so the total number of leaves is
+and reduced  $(m \pmod{3^k})$  this equality shows that  $n \pmod{3^{k+1-(\nu_1 + \dots + \nu_k)}}$  determines  $T^{(k)}(n) \pmod{3^{k+1}}$ . Then the condition  $n \not\equiv 0 \pmod{3}$  implies that there are exactly  $2 \cdot 3^{k-(\nu_1 + \dots + \nu_k)}$  choices of such leaves. Now the number of $\nu \in \{0, 1\}^k$  with  $\nu_1 + \cdots + \nu_k = j$  is  $\binom{k}{j}$ , so the total number of leaves is
 
 $$\sum_{j=0}^k \binom{k}{j} 2 \cdot 3^{k-j} = 2(1+3)^k,$$
 
@@ -487,7 +483,7 @@ Let  $\omega$  denote a realization of the branching random walk  $\mathcal{B}[3
 
 $$\mathbf{M}_k(\omega) := (N_k^{(1)}(\omega), \dots, N_k^{(p)}(\omega)).$$
 
-We denote the *total number of individuals* (of all types) *in the kth generation* by  $N_k(\omega) := \sum_p N_k^{(p)}(\omega)$ . The collection of progeny of the  $k$ th generation is denoted  $\{\omega_{k,i} : 1 \leq i \leq N_k(\omega)\}$ , ordered as explained below.  $L(\omega_{k,i})$  is the *location* of  $\omega_{k,i}$  on  $\mathbb{R}$ . Let  $\omega_{k,i}[l]$  denote the ancestor of  $\omega_{k,i}$  in the  $l$ th generation (for  $0 \leq l \leq k$ ), so that  $\omega_{k,i}[0] = \omega_{0,1}$ . Assign to  $\omega_{k,i}$  the *parity*  $b(\omega_{k,j}) = 0$  or 1 according as the quantity  $L(\omega_{k,i}) - L(\omega_{k,i}[k-1])$  is  $\log 2$  or  $\log \frac{2}{3}$ . Now assign to  $\omega_{k,i}$  the *parity vector*
+We denote the *total number of individuals* (of all types) *in the  $k$ th generation* by  $N_k(\omega) := \sum_p N_k^{(p)}(\omega)$ . The collection of progeny of the  $k$ th generation is denoted  $\{\omega_{k,i} : 1 \leq i \leq N_k(\omega)\}$ , ordered as explained below.  $L(\omega_{k,i})$  is the *location* of  $\omega_{k,i}$  on  $\mathbb{R}$ . Let  $\omega_{k,i}[l]$  denote the ancestor of  $\omega_{k,i}$  in the  $l$ th generation (for  $0 \leq l \leq k$ ), so that  $\omega_{k,i}[0] = \omega_{0,1}$ . Assign to  $\omega_{k,i}$  the *parity*  $b(\omega_{k,j}) = 0$  or 1 according as the quantity  $L(\omega_{k,i}) - L(\omega_{k,i}[k-1])$  is  $\log 2$  or  $\log \frac{2}{3}$ . Now assign to  $\omega_{k,i}$  the *parity vector*
 
 $$\mathbf{v}(\omega_{k,i}) = (b(\omega_{k,i}[1]), \dots, b(\omega_{k,i}[k])).$$
 
@@ -501,13 +497,11 @@ The *size*
 
 $$S(\omega_{k,i}) = \exp(L(\omega_{k,i}))$$
 
-is analogous to a node label in the  $3x + 1$  tree  $\mathcal{T}$ . The density ratio  $r(\omega_{k,i})$ 
-
-and location  $L(\omega_{k,i})$  are related by
+is analogous to a node label in the  $3x + 1$  tree  $\mathcal{T}$ . The density ratio  $r(\omega_{k,i})$ and location  $L(\omega_{k,i})$  are related by
 
 $$(3.10) \quad L(\omega_{k,i}) = k(\log 2 - r(\omega_{k,i})\log 3).$$
 
-The evolution of the process  $\mathcal{B}[3^j]$  starting from a single individual of type 4 ( $\text{mod } 3^j$ ) provides an analogue of the tree  $\mathcal{T}^*$ . We study the behavior as  $k \rightarrow \infty$  of analogues of  $3x + 1$  quantities. The *first birth* among member of the  $k$ th generation,
+The evolution of the process  $\mathcal{B}[3^j]$  starting from a single individual of type  $4 \pmod{3^j}$  provides an analogue of the tree  $\mathcal{T}^*$ . We study the behavior as  $k \rightarrow \infty$  of analogues of  $3x + 1$  quantities. The *first birth* among member of the  $k$ th generation,
 
 $$L_k^*(\omega) := \min\{L(\omega_{k,i}) : 1 \leq i \leq N_k(\omega)\},$$
 
@@ -523,7 +517,7 @@ The analogue of the  $3x + 1$  growth constant  $\delta$  for  $\mathcal{B}[3^j]
 
 $$\delta_{\text{BP}}^{(j)}(\omega) = \limsup_{k \rightarrow \infty} \frac{\log N_k(\omega)}{k}.$$
 
-The transition matrices for  $\mathcal{B}[1]$ ,  $\mathcal{B}[3]$  and  $\mathcal{B}[9]$  are given in Table 2. The rows give the individual's type and the columns represent the type of offspring. Separate transition matrices  $\mathbf{E}_j^{(b)}$  are given for the two possible birth times of offspring, corresponding to parity  $b = 0$  or 1. Using classical results in branching processes it is easy to show that for the process  $\mathcal{B}[3^j]$  the counts of individuals  $\mathbf{M}_k(\omega)$  grow geometrically like  $(\frac{4}{3})^k$ , as follows.
+The transition matrices for  $\mathcal{B}[1]$ ,  $\mathcal{B}[3]$  and  $\mathcal{B}[9]$  are given in Table 2. The rows give the individual's type and the columns represent the type of offspring. Separate transition matrices  $\mathbf{E}_j^{(b)}$  are given for the two possible birth times of offspring, corresponding to parity  $b = 0$  or  $1$ . Using classical results in branching processes it is easy to show that for the process  $\mathcal{B}[3^j]$  the counts of individuals  $\mathbf{M}_k(\omega)$  grow geometrically like  $(\frac{4}{3})^k$ , as follows.
 
 **THEOREM 3.2.** *For all  $j \geq 0$ , the branching process  $\mathcal{B}[3^j]$  starting from a single individual of type  $m \pmod{3^j}$  has counts of individuals  $\mathbf{M}_k(\omega)$  satisfying*
 
@@ -535,7 +529,7 @@ $$\text{Prob}\{a < W_m < b\} = \int_a^b w_m(x) dx,$$
 
 where  $w_m(x)$  is strictly positive on  $(0, \infty)$ .
 
-**PROOF.** Let  $\mathbf{E}_j^{(b)}$  represent the transition matrices for the branching probabilities of offspring having parity  $b = 0$  or 1 for the process  $\mathcal{B}[3^j]$ . The *mean*
+**PROOF.** Let  $\mathbf{E}_j^{(b)}$  represent the transition matrices for the branching probabilities of offspring having parity  $b = 0$  or  $1$  for the process  $\mathcal{B}[3^j]$ . The *mean* matrix of the underlying multitype Galton-Watson process is
 
 TABLE 2  
 Branching probabilities for branching processes  $\mathcal{A}[3^j]$ ,  $j = 0, 1, 2$ 
@@ -566,8 +560,6 @@ Branching probabilities for branching processes  $\mathcal{A}[3^j]$ ,  $j = 0, 1
 |                 |                  |   |                     | 1/3 |
 |                 |                  |   |                     | 1/3 |
 
-matrix of the underlying multitype Galton-Watson process is
-
 $$\mathbf{E}_j = \mathbf{E}_j^{(0)} + \mathbf{E}_j^{(1)};$$
 
 that is,  $\mathbf{E}_j[k, l]$  is the expected number of offspring of type  $k$  from an individual of type  $l$ .
@@ -576,9 +568,7 @@ CLAIM. For each  $j$ ,  $\mathbf{E}_j$  has maximal eigenvalue  $\frac{4}{3}$ , 
 
 PROOF OF CLAIM. The matrix  $\mathbf{E}_j^{(0)}$  is a permutation matrix sending  $m \rightarrow 2m \pmod{3^j}$ , hence has a left eigenvector  $\mathbf{e}$  with eigenvalue 1. The matrix  $\mathbf{E}_j^{(1)}$  has all column sums equal to  $\frac{1}{3}$  because the equation  $m \equiv (2n - 1)/3 \pmod{3^k}$  has exactly one solution  $n \pmod{3^{j+1}}$  for each  $m \pmod{3^j}$  with  $m \neq 0 \pmod{3}$ . Hence it has  $\mathbf{e}$  as left eigenvector with eigenvalue  $\frac{1}{3}$  and  $\mathbf{E}_j$  thus has the left eigenvector  $\mathbf{e}$  with eigenvalue  $\frac{4}{3}$ .
 
-It now suffices to show that  $\mathbf{E}_j$  is *strictly positive* (also called *primitive*), that is, some power of  $\mathbf{E}_j$  has all entries positive. For if so, then Perron-Frobenius theory guarantees that  $\mathbf{E}_j$  has a simple real eigenvalue of
-
-maximum modulus, that this eigenvalue has a positive real eigenvector and that it is the only eigenvalue having a positive real eigenvector. Thus  $\frac{4}{3}$  must be the simple maximal eigenvalue.
+It now suffices to show that  $\mathbf{E}_j$  is *strictly positive* (also called *primitive*), that is, some power of  $\mathbf{E}_j$  has all entries positive. For if so, then Perron-Frobenius theory guarantees that  $\mathbf{E}_j$  has a simple real eigenvalue of maximum modulus, that this eigenvalue has a positive real eigenvector and that it is the only eigenvalue having a positive real eigenvector. Thus  $\frac{4}{3}$  must be the simple maximal eigenvalue.
 
 To show that  $\mathbf{E}_j$  is strictly positive, one first uses the fact that the permutation in  $\mathbf{E}_j^{(0)}$  is cyclic because 2 is a primitive root ( $\text{mod } 3^j$ ) for all  $j$ . Second,  $\mathbf{E}_j^{(1)}$  has the fixed point  $-1 \pmod{3^j}$ . Consequently  $(\mathbf{E}_j^{(0)} + \mathbf{E}_j^{(1)})^L$  has all positive entries for  $L = 4 \cdot 3^{j-1}$ .  $\square$ 
 
@@ -638,11 +628,9 @@ To compute  $\beta_j$ , we follow Biggins [(1976), equation (2.5)] and associate
 
 $$\begin{aligned} \Phi_{mn}^{(j)} &= E_m \left[ \int_{-\infty}^{\infty} e^{-\theta t} dZ_n^1(t) \right] \\ &= \exp(-(\log 2)\theta) \mathbf{E}_j^{(0)} + \exp(-(\log 2 - \log 3)\theta) (\mathbf{E}_j^{(0)} + \mathbf{E}_j^{(1)}). \end{aligned}$$
 
-The proof of Theorem 3.2 showed that  $\mathbf{E}_j^{(0)}$  and  $\mathbf{E}_j^{(1)}$  both have eigenvector  $\mathbf{e} = (1, 1, \dots, 1)$  with eigenvalues  $1, \frac{1}{3}$ , respectively. It is then easy to show (as in the claim in Theorem 3.2) that for all  $\theta \geq 0$ ,  $\Phi(\theta)$  is a strictly positive
+The proof of Theorem 3.2 showed that  $\mathbf{E}_j^{(0)}$  and  $\mathbf{E}_j^{(1)}$  both have eigenvector  $\mathbf{e} = (1, 1, \dots, 1)$  with eigenvalues  $1, \frac{1}{3}$ , respectively. It is then easy to show (as in the claim in Theorem 3.2) that for all  $\theta \geq 0$ ,  $\Phi(\theta)$  is a strictly positive matrix having a simple maximal eigenvalue
 
-matrix having a simple maximal eigenvalue
-
-$$\phi(\theta) = \exp(-(\log 2)\theta) + \frac{1}{3} \exp(-(\log 2 - \log 3)\theta) = 2^{-\theta}(1 + \frac{1}{3}3^\theta)$$
+$$\phi(\theta) = \exp(-(\log 2)\theta) + \frac{1}{3} \exp(-(\log 2 - \log 3)\theta) = 2^{-\theta} \left(1 + \frac{1}{3} 3^\theta\right)$$
 
 with associated eigenvector  $\mathbf{e}$ . The constant  $\beta_j$  is solely a function of  $\phi(\theta)$ , and since  $\phi(\theta)$  is independent of  $j$ ,  $\beta_j$  does not depend on  $j$ , so is a constant  $\beta_{\text{BP}}$ . Biggins defines
 
@@ -762,7 +750,7 @@ There are analogues of Theorems 4.1 and 4.2 for an arbitrary pair of dual branch
 
 **5. Empirical results for the 3x + 1 function.** We compare predictions of the stochastic models of Sections 2 and 3 to the actual behavior of the 3x + 1 function iterates using tables of the successive maximum values of  $t(n)$  and  $\sigma_\infty(n)$  for  $n \leq 10^{11}$  computed by Leavens (1989).
 
-Table 3 gives the largest value of  $(\log t(n))/\log n$  attained on each interval  $10^k \leq n \leq 10^{k+1}$  for  $1 \leq k \leq 10$ . The data seem in excellent agreement with the random walks model’s prediction that  $\rho_{\text{RW}} = 2$ . Table 3 also gives data on
+Table 3 gives the largest value of  $(\log t(n))/\log n$  attained on each interval  $10^k \leq n \leq 10^{k+1}$  for  $1 \leq k \leq 10$ . The data seem in excellent agreement with the random walks model’s prediction that  $\rho_{\text{RW}} = 2$ . Table 3 also gives data on $(\sigma_\infty(n))/\log n$  and  $(\sigma_{\max}(n))/\log n$ , where
 
 TABLE 3  
  Largest value of  $\frac{\log t(n)}{\log n}$  for  $10^k \leq n \leq 10^{k+1}$ ,  $1 \leq k \leq 10$ 
@@ -781,11 +769,9 @@ TABLE 3
 | 10                 | 77,566,362,559 | 1.897                      | 6.86                              | 19.02       |
 | Random walks model |                | 2.000                      | 7.645                             | 21.55       |
 
- $(\sigma_\infty(n))/\log n$  and  $(\sigma_{\max}(n))/\log n$ , where
-
 $$\sigma_{\max}(n) := \min\{k : T^{(k)}(n) \geq T^{(l)}(n) \text{ for all } l \geq 0\}.$$
 
-Recall that the random walks model predicts that  $\sigma_\infty(n) \sim 21.55 \log n$  and  $\sigma_{\max}(n) \sim 7.645 \log n$  (asymptotically) for those  $n$  having  $t(n) = n^{2+o(1)}$  as  $n \rightarrow \infty$ . Furthermore the trajectories of such  $n$  plotted logarithmically should (asymptotically) approach two line segments of prescribed slopes. Figure 2 gives scaled logarithmic plots  $(k/\log n, (\log T^{(k)}(n))/\log n)$  of the trajectories
+Recall that the random walks model predicts that  $\sigma_\infty(n) \sim 21.55 \log n$  and  $\sigma_{\max}(n) \sim 7.645 \log n$  (asymptotically) for those  $n$  having  $t(n) = n^{2+o(1)}$  as  $n \rightarrow \infty$ . Furthermore the trajectories of such  $n$  plotted logarithmically should (asymptotically) approach two line segments of prescribed slopes. Figure 2 gives scaled logarithmic plots  $(k/\log n, (\log T^{(k)}(n))/\log n)$  of the trajectories for those  $n$  in Table 3; those trajectories for  $1 \leq k \leq 5$  are dotted and for  $6 \leq k \leq 10$  are continuous. The limiting trajectory predicted by the random walks model is indicated by dashed lines; it seems to be in good agreement with the data.
 
 FIG. 2. Scaled trajectories of  $n_k$  maximizing  $(\log t(n))/\log n$  in  $10^k \leq n \leq 10^{k+1}$  (dotted for  $1 \leq k \leq 5$ ; solid for  $6 \leq k \leq 10$ ).
 
@@ -805,8 +791,6 @@ Maximal value of  $\gamma(n)$  in intervals  $10^k < n \leq 10^{k+1}$ ,  $1 \leq
 | 9                  | 4,890,328,815  | 706                  | 31.64       | 0.6020 |
 | 10                 | 13,371,194,527 | 755                  | 32.38       | 0.6026 |
 | Random walks model |                |                      | 41.68       | 0.6091 |
-
-for those  $n$  in Table 3; those trajectories for  $1 \leq k \leq 5$  are dotted and for  $6 \leq k \leq 10$  are continuous. The limiting trajectory predicted by the random walks model is indicated by dashed lines; it seems to be in good agreement with the data.
 
 Table 4 gives the largest value of  $\gamma(n) = (\sigma_{\infty}(n))/\log n$  attained on each interval  $10^k < n \leq 10^{k+1}$  for  $1 \leq k \leq 10$ . Excluding the small value  $n_0 = 27$  there is a steady increase of the values of  $\gamma(n)$  followed by a possible leveling off around a value of 32, which is somewhat less than Conjecture 1 predicts. Is this evidence in serious conflict with Conjecture 1? Large deviation theory predicts that "extremal" trajectories will exhibit a graph that appears roughly linear, with a slope  $-0.024$ . Figure 3 gives scaled logarithmic plots of the trajectories for those  $n$  in Table 4; those trajectories for  $1 \leq k \leq 5$  are dotted and those for  $6 \leq k \leq 10$  are solid. The limiting trajectory predicted by the random walks model is indicated by a dashed line.
 
@@ -929,7 +913,7 @@ It appears that  $\mathcal{I}_1[9]$  gives a qualitatively accurate model of the
 
 One can construct more complicated Markov chains that simulate the behavior of the greedy algorithm  $\mathcal{I}_d^*$ . It appears likely that the “correct” model is the Markov chain ( $\text{mod } 3^{d+1}$ ) arising from the algorithm that chooses the branch with the largest density ratio of a depth  $d$  tree generated by the process  $\mathcal{B}[3^{d+1}, d]$  (defined at the end of Section 3). These models are so complicated that it may be easier to study  $\mathcal{I}_d^*$  directly.
 
-Table 8 presents empirical data on the densities of greedy algorithms  $\mathcal{I}_d^*$  for  $d = 5, 10, 15, 20, 25$  used to construct values  $m_{6000}$  whose 6000th iterate is 4. The values of  $\gamma(m_{6000})$  in this table may be compared with the values for
+Table 8 presents empirical data on the densities of greedy algorithms  $\mathcal{I}_d^*$  for  $d = 5, 10, 15, 20, 25$  used to construct values  $m_{6000}$  whose 6000th iterate is 4. The values of  $\gamma(m_{6000})$  in this table may be compared with the values for $\mathcal{L}_d[1]$  made in Table 5. Note that the depth  $d'$  needed in  $\mathcal{L}_d[1]$  to attain the same density as observed for  $d = 25$  in  $\mathcal{L}_d^*$  is about 45.
 
 TABLE 8  
 “Greedy” algorithm  $\mathcal{I}_d^*$  applied to  $m_0 = 4$ 
@@ -941,8 +925,6 @@ TABLE 8
 | 15               | 849.93           | 7.06               |
 | 20               | 808.20           | 7.43               |
 | 25               | 745.56           | 8.05               |
-
- $\mathcal{L}_d[1]$  made in Table 5. Note that the depth  $d'$  needed in  $\mathcal{L}_d[1]$  to attain the same density as observed for  $d = 25$  in  $\mathcal{L}_d^*$  is about 45.
 
 Vyssotsky (1987) used a “greedy” algorithm to find a number  $n_0 \doteq 9.823 \times 10^{160}$ , which has  $\sigma_\infty(n_0) = 6000$ , so that  $(\sigma_\infty(n_0))/\log n_0 \doteq 16.186$ . For the random walk model, Theorem 2.1 asserts that the probability a “random”  $n$  in  $e^{370} \leq n \leq e^{371}$  has such a large value of  $\alpha$  is  $\leq e^{-300}$ . Thus backwards search is apparently much more efficient than “random” search for finding extreme values of  $(\sigma_\infty(n))/\log n$ .
 

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:13:10.225775Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:25:32.747427Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "ae40909e2631d76c00d1f57cf996a35fc3a9df1681370d169d8c20eba4d929b5",
+  "seed_sha256": "7b0c48794cceac8029ea42326b23c03feae6211f44ab0cbd7c8904d2ca81d5fe",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "kohl_2007_wildness_residue_class_wise_affine.pdf",
     "size": 154048,
-    "mtime_ns": 1790154592669110251,
+    "mtime_ns": 1790582607354191834,
     "pages": 7,
     "sha256": "c5c2972c56de70897e7725a96fb42280b5bb8cc3990a0881bd45518ad6ed63f6",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:32.747427Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 18.485,
+      "pages": 7,
+      "chars": 14213,
+      "sha256": "df5866cbf624b0038a820308671a6a1a43422f1ea77dddf5da7f664f9f5195f0",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8719617224880383,
+      "tokens": 2560
     },
     "marker": {
       "timestamp": "2026-09-23T11:13:10.225775Z",
@@ -53,7 +53,7 @@
       "chars": 14823,
       "sha256": "47f8c0c40ac650145848041be438bb7310e6e8258f7814506df7e8f436018889",
       "notes": null,
-      "similarity": 0.8387096774193549,
+      "similarity": 0.8394428152492669,
       "tokens": 2709
     },
     "marker-ocr": {
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:10:01.999116Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:24:44.932723Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 127.218,
+      "seconds": 132.648,
       "pages": 7,
-      "chars": 15341,
-      "sha256": "ae40909e2631d76c00d1f57cf996a35fc3a9df1681370d169d8c20eba4d929b5",
+      "chars": 15338,
+      "sha256": "7b0c48794cceac8029ea42326b23c03feae6211f44ab0cbd7c8904d2ca81d5fe",
       "notes": null,
       "similarity": 1.0,
       "tokens": 2732

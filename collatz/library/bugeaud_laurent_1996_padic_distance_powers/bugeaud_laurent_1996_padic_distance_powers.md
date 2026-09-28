@@ -431,7 +431,7 @@ Reportons maintenant cette formule dans le déterminant d'interpolation  $\Delta
 
 $$(8) \quad \Delta'_{I,J} = \sum_{(\nu_1, \dots, \nu_n) \in \mathbb{N}^n} \left( \prod_{j=1}^n \frac{z_j^{\nu_j}}{\nu_j!} \right) \det \left( \binom{\nu_j}{k_i} (\ell_i \omega)^{\nu_j - k_i} \right)_{\substack{i \in I \\ 1 \leq j \leq n}}$$
 
-$$= \sum_{\substack{0 \leq \nu_1 < \dots < \nu_n \\ \sum \nu_j \geq \sum k_i}} \frac{\det (z_i^{\nu_j}) \times \det \left( \binom{\nu_j}{k_i} \ell_i^{\nu_j - k_i} \right)}{\nu_1! \times \dots \times \nu_n!} \omega \left( \sum \nu_j - \sum k_i \right),$$
+$$= \sum_{\substack{0 \leq \nu_1 < \dots < \nu_n \\ \sum \nu_j \geq \sum k_i}} \frac{\det (z_i^{\nu_j}) \times \det \left( \binom{\nu_j}{k_i} \ell_i^{\nu_j - k_i} \right)}{\nu_1! \times \dots \times \nu_n!} \omega (\sum \nu_j - \sum k_i),$$
 
 cette dernière égalité provenant du fait que les déterminants dans le membre de droite de la première ligne changent de signe, lorsque l'on permute deux indices de sommation  $\nu_{j_1}$  et  $\nu_{j_2}$ . Remarquons maintenant que le quotient
 
@@ -765,15 +765,15 @@ Posons alors  $g' = g/\text{pgcd}(m, g)$ . La congruence ci-dessus montre que  $
 
 $$|r'| \leq \frac{R_2 - 1}{g'}, \quad |s'| \leq \frac{S_2 - 1}{g'}.$$
 
-$$\begin{aligned}\log \left| \alpha_1^{r'} - \mu \alpha_2^{-s'} \right|_p &\geq - \frac{[\mathbf{Q}(\alpha_1, \alpha_2, \mu) : \mathbf{Q}]}{[\mathbf{Q}_p(\alpha_1, \alpha_2, \mu) : \mathbf{Q}_p]} \left( \log 2 + \frac{R_2 - 1}{g'} h(\alpha_1) + \frac{S_2 - 1}{g'} h(\alpha_2) \right) \\ &\geq - \frac{[\mathbf{Q}(\alpha_1, \alpha_2, \mu) : \mathbf{Q}]}{ef} \left( \log 2 + \frac{R_2 - 1}{g'} h(\alpha_1) + \frac{S_2 - 1}{g'} h(\alpha_2) \right).\end{aligned}$$
+$$\begin{aligned} \log \left| \alpha_1^{r'} - \mu \alpha_2^{-s'} \right|_p &\geq - \frac{[\mathbf{Q}(\alpha_1, \alpha_2, \mu) : \mathbf{Q}]}{[\mathbf{Q}_p(\alpha_1, \alpha_2, \mu) : \mathbf{Q}_p]} \left( \log 2 + \frac{R_2 - 1}{g'} h(\alpha_1) + \frac{S_2 - 1}{g'} h(\alpha_2) \right) \\ &\geq - \frac{[\mathbf{Q}(\alpha_1, \alpha_2, \mu) : \mathbf{Q}]}{ef} \left( \log 2 + \frac{R_2 - 1}{g'} h(\alpha_1) + \frac{S_2 - 1}{g'} h(\alpha_2) \right). \end{aligned}$$
 
 D'autre part,  $\zeta^m$  est une racine de l'unité d'ordre exactement  $g'$ . On majore alors
 
-$$\begin{aligned}\frac{[\mathbf{Q}(\alpha_1, \alpha_2, \mu) : \mathbf{Q}]}{ef} &\leq \frac{[\mathbf{Q}(\alpha_1, \alpha_2) : \mathbf{Q}] \times [\mathbf{Q}(\zeta^m) : \mathbf{Q}] \times [\mathbf{Q}(\xi) : \mathbf{Q}]}{ef} \\ &\leq \frac{Dg'p^{t-1}(p-1)}{e} \leq Dg'.\end{aligned}$$
+$$\begin{aligned} \frac{[\mathbf{Q}(\alpha_1, \alpha_2, \mu) : \mathbf{Q}]}{ef} &\leq \frac{[\mathbf{Q}(\alpha_1, \alpha_2) : \mathbf{Q}] \times [\mathbf{Q}(\zeta^m) : \mathbf{Q}] \times [\mathbf{Q}(\xi) : \mathbf{Q}]}{ef} \\ &\leq \frac{Dg'p^{t-1}(p-1)}{e} \leq Dg'. \end{aligned}$$
 
 La majoration annoncée se déduit alors immédiatement des estimations
 
-$$\begin{aligned}D'(R_2 - 1)h(\alpha_1) &\leq \sqrt{k}gLa_1a_2 \leq \sqrt{k}\lambda gBa_1a_2 \\ D'(S_2 - 1)h(\alpha_2) &\leq \sqrt{k}gLa_1a_2 \leq \sqrt{k}\lambda gBa_1a_2.\end{aligned}$$
+$$\begin{aligned} D'(R_2 - 1)h(\alpha_1) &\leq \sqrt{k}gLa_1a_2 \leq \sqrt{k}\lambda gBa_1a_2 \\ D'(S_2 - 1)h(\alpha_2) &\leq \sqrt{k}gLa_1a_2 \leq \sqrt{k}\lambda gBa_1a_2. \end{aligned}$$
 
 ### 5.3. Preuve du Théorème 3.
 
@@ -789,7 +789,7 @@ Puisque  $B \geq 10$ , on a  $L \geq 28$ , et  $K \geq 85$ . Le Lemme 13 nous fo
 
 $$-\frac{1}{2} \log k - \log 2 + \frac{3}{2} + \epsilon(85) \leq 0.4.$$
 
-Majorant alors  $\lambda \leq 2.8$ , et minorant  $B \geq \max\{10D', 10\}$ ,  $a_1 \geq 1, a_2 \geq 1$ , on constate que le membre de droite de (2)'' est
+Majorant alors  $\lambda \leq 2.8$ , et minorant  $B \geq \max\{10D', 10\}$ ,  $a_1 \geq 1, a_2 \geq 1$ , on constate que le membre de droite de  $(2)''$  est
 
 $$\leq 0.6 + \frac{4 \times (2.8)^{3/2}}{3 \times \sqrt{10}} + \frac{4 \times 2.8}{3 \times 10} + \frac{3 \log \left( 3 \times (2.8)^2 \times 100 + 2.8 \times 10 \right)}{10 \times 10} \leq 3.2;$$
 

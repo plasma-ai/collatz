@@ -230,9 +230,7 @@ et
 
 $$\int_a^{a+1} \frac{((x - (a - 1))(x - a)(x - (a + 1)))^{2n}}{x^{3n+1}} dx,$$
 
-nous constaterons aux théorèmes I-2.8 et I-2.11 que si  $a$  est petit ( $a \leq 5$ ) la méthode arithmétique fournit les meilleurs résultats et que
-
-si  $a \geq 6$  c'est la méthode analytique qui donne la plus petite mesure d'indépendance linéaire.
+nous constaterons aux théorèmes I-2.8 et I-2.11 que si  $a$  est petit ( $a \leq 5$ ) la méthode arithmétique fournit les meilleurs résultats et que si  $a \geq 6$  c'est la méthode analytique qui donne la plus petite mesure d'indépendance linéaire.
 
 On remarque que dans le tableau de comparaison des mesures d'indépendance linéaire que nous donnons à la fin du chapitre I on obtient par la méthode arithmétique une mesure d'indépendance linéaire de 1,  $\log 2$ ,  $\log 3$  inférieure ou égale à 10, 14  $\dots$ . Cependant, comme l'a montré G. Rhin, une étude plus poussée de la méthode analytique faisant intervenir des facteurs supplémentaires permet d'obtenir une meilleure mesure. Dans les chapitres suivants nous n'étudierons que la méthode analytique.
 
@@ -274,9 +272,7 @@ On dit qu'un tel polynôme est un polynôme critique. On sait alors que si un po
 
 $$\max_{0 \leq x \leq 1} |Q(x)|^{1/n} \leq 0, 42353115 \dots$$
 
-et si  $P$  est un polynôme critique pour  $[0, 1]$  alors il existe une constante positive  $\gamma_p$  telle que  $P^k$  divise  $Q$  avec  $k \geq \gamma_p n$ . On sait que ([FRS])
-
-pour  $p = x$  et  $p = x - 1$  on a  $\gamma_p = 0,264151$ . En utilisant la proposition III-3.3, nous démontrons que l'on peut prendre pour ces polynômes  $\gamma_p = 0, 28948$ .
+et si  $P$  est un polynôme critique pour  $[0, 1]$  alors il existe une constante positive  $\gamma_p$  telle que  $P^k$  divise  $Q$  avec  $k \geq \gamma_p n$ . On sait que ([FRS]) pour  $p = x$  et  $p = x - 1$  on a  $\gamma_p = 0,264151$ . En utilisant la proposition III-3.3, nous démontrons que l'on peut prendre pour ces polynômes  $\gamma_p = 0, 28948$ .
 
 De même nous montrons que pour les polynômes critiques  $p = x$  et  $p = 4x - 1$  de l'intervalle  $[0, 1/4]$  on peut prendre  $\gamma_p = 0, 591725$  et  $0,094995$  respectivement (au lieu de  $0,57896$  et  $0,07563$  respectivement obtenus par l'inégalité de Müntz-Legendre classique).
 
@@ -309,9 +305,7 @@ et nous généraliserons jusqu'à
 
 $$1, \log\left(1 - \frac{1}{a}\right), \log\left(1 + \frac{1}{a}\right), \log\left(1 + \frac{2}{a}\right).$$
 
-D'autre part, nous comparerons dans ce chapitre deux méthodes qu'on appelle méthode analytique et méthode arithmétique. On explique ces deux méthodes par un exemple de mesure de  $\log 2$ . Quand on observe l'histoire de la mesure d'irrationalité de  $\log 2$ , la méthode de Baker de minoration de formes linéaires de logarithmes [BA1] fournit  $\mu(\log 2) \leq 10^{22}$  ; en 1978, Apéry (cf [PO]) obtient  $\mu(\log 2) \leq 4,622 \dots$  par une méthode d'accélération de la convergence de la série définissant  $\log 2$  ; en 1980 K. Alladi et M. L. Robinson [AR] donnent la même valeur avec une méthode analytique. Les approximations de  $\log 2$  obtenues sont liées aux approximants de Padé de la fonction  $\log(1 - \frac{1}{z})$ . Cette méthode avait déjà permis à Baker [BA2] de donner en 1964  $\mu(\log 2) \leq 12,5$ . On peut citer encore Danilov [DA] qui donne un résultat équivalent à celui d'Apéry. En 1982, Chudnovsky [CHU] annonce  $\mu(\log 2) \leq 4,269 \dots$  et  $\mu(\log 2) \leq 4,134 \dots$ . En 1985, G. Rhin [RH1] démontre simplement les deux résultats de Chudnovsky et il donne la valeur  $\mu(\log 2) \leq 4,079 \dots$ . En 1993, F. Amoroso [AM] obtient  $\mu(\log 2) \leq 3,991 \dots$  en utilisant la méthode analytique avec le diamètre transfini. Et en 1990, M. Hata [HA]
-
-donne  $\mu(\log 2) \leq 3,8914 \dots$  avec la méthode arithmétique. Ce résultat avait déjà été donné de façon moins précise par E. A. Rukhadze[RU] en 1987. C'est la meilleure mesure de  $\log 2$  actuellement connue. Pour expliquer les deux méthodes, analytique et arithmétique, on considère l'intégrale suivante:
+D'autre part, nous comparerons dans ce chapitre deux méthodes qu'on appelle méthode analytique et méthode arithmétique. On explique ces deux méthodes par un exemple de mesure de  $\log 2$ . Quand on observe l'histoire de la mesure d'irrationalité de  $\log 2$ , la méthode de Baker de minoration de formes linéaires de logarithmes [BA1] fournit  $\mu(\log 2) \leq 10^{22}$  ; en 1978, Apéry (cf [PO]) obtient  $\mu(\log 2) \leq 4,622 \dots$  par une méthode d'accélération de la convergence de la série définissant  $\log 2$  ; en 1980 K. Alladi et M. L. Robinson [AR] donnent la même valeur avec une méthode analytique. Les approximations de  $\log 2$  obtenues sont liées aux approximants de Padé de la fonction  $\log(1 - \frac{1}{z})$ . Cette méthode avait déjà permis à Baker [BA2] de donner en 1964  $\mu(\log 2) \leq 12,5$ . On peut citer encore Danilov [DA] qui donne un résultat équivalent à celui d'Apéry. En 1982, Chudnovsky [CHU] annonce  $\mu(\log 2) \leq 4,269 \dots$  et  $\mu(\log 2) \leq 4,134 \dots$ . En 1985, G. Rhin [RH1] démontre simplement les deux résultats de Chudnovsky et il donne la valeur  $\mu(\log 2) \leq 4,079 \dots$ . En 1993, F. Amoroso [AM] obtient  $\mu(\log 2) \leq 3,991 \dots$  en utilisant la méthode analytique avec le diamètre transfini. Et en 1990, M. Hata [HA] donne  $\mu(\log 2) \leq 3,8914 \dots$  avec la méthode arithmétique. Ce résultat avait déjà été donné de façon moins précise par E. A. Rukhadze[RU] en 1987. C'est la meilleure mesure de  $\log 2$  actuellement connue. Pour expliquer les deux méthodes, analytique et arithmétique, on considère l'intégrale suivante:
 
 $$I_n = \int_0^1 \left( \frac{x(1-x)}{1+x} \right)^n \frac{dx}{1+x} = a_n - b_n \log 2$$
 
@@ -431,7 +425,7 @@ et on a  $\mu_{1,m} \rightarrow 2$  quand  $m \rightarrow \infty$ .
 
 Bien sûr, une meilleure mesure d'irrationnalité de  $\log 2$  a déjà été proposée, mais cette méthode nous permet de calculer une mesure d'irrationnalité de  $\log\left(1 + \frac{1}{m}\right)$  pour tout  $m$  entier positif.
 
-D'autre part, dans le cas de plusieurs logarithmes G. Rhin et P. Toffin ont donné les approximants de Padé de  $1$ ,  $\log(1 + \alpha_1), \dots$ ,  $\log(1 + \alpha_r)$ . On a le résultat [RT] d'approximation suivant:
+D'autre part, dans le cas de plusieurs logarithmes G. Rhin et P. Toffin ont donné les approximants de Padé de  $1$ ,  $\log(1 + \alpha_1)$ ,  $\dots$ ,  $\log(1 + \alpha_r)$ . On a le résultat [RT] d'approximation suivant:
 
 ### Théorème I-2.7
 
@@ -689,7 +683,7 @@ d'où
 
 $$e^{M(H)} \leq e\left(\frac{mH}{|\Lambda|}\right)^{\frac{1}{(\sigma+\tau-2\delta)}}.$$
 
-En prenant  $n = M(H)$  dans (\*), on obtient
+En prenant  $n = M(H)$  dans  $(*)$ , on obtient
 
 $$|\Lambda| \geq \frac{1}{2}e^{-(\sigma+\delta)M(H)} \geq \frac{1}{2}e^{-(\sigma+\delta)}\left(\frac{|\Lambda|}{mH}\right)^{\frac{\sigma+\delta}{\sigma+\tau-2\delta}}$$
 
@@ -705,7 +699,7 @@ La conclusion du lemme 3.1 reste vraie si on remplace la condition “pour tout 
 
 ### Lemme I-3.2
 
-Soit  $m \geq 1$  entier et soient  $k_0, k_1, \dots, k_m$   $m+1$  entiers positifs tels que  $\sum_{i=1}^m k_i > k_0$ . Soient  $l_1, l_2, \dots, l_m$  des entiers positifs tels que  $l_i \leq k_i$  et
+Soit  $m \geq 1$  entier et soient  $k_0, k_1, \dots, k_m$   $m+1$  entiers positifs tels que  $\sum_{i=1}^m k_i > k_0$ . Soient  $l_1, l_2, \dots, l_m$  des entiers positifs tels que  $l_i \leq k_i n$  et
 
 $$\sum_{i=1}^m l_i \neq k_0 n,$$
 
@@ -859,15 +853,9 @@ $$\lim_{n \rightarrow \infty} \frac{1}{n} \log \prod_{p < \sqrt{Mn}} p = 0,$$
 
 on a donc
 
-$$\lim_{n \rightarrow \infty} \frac{1}{n} \log D_n^* = \sum_i \sum_{l=0}^{\infty} \lim_{n \rightarrow \infty} S_i^{(l)}(n)$$
+$$\begin{aligned} \lim_{n \rightarrow \infty} \frac{1}{n} \log D_n^* &= \sum_i \sum_{l=0}^{\infty} \lim_{n \rightarrow \infty} S_i^{(l)}(n) \\ &= \sum_i \sum_{l=0}^{\infty} \left( B_i^{(l)} - B_{i+1}^{(l)} \right) \\ &= \sum_i \left( \frac{\Gamma' \left( \frac{p_{i+1}}{q_{i+1}} \right)}{\Gamma \left( \frac{p_{i+1}}{q_{i+1}} \right)} - \frac{\Gamma' \left( \frac{p_i}{q_i} \right)}{\Gamma \left( \frac{p_i}{q_i} \right)} \right) \\ &= \sum_i \left( \frac{\Gamma'(t_{i+1})}{\Gamma(t_{i+1})} - \frac{\Gamma'(t_i)}{\Gamma(t_i)} \right). \end{aligned} \quad \square$$
 
-$$= \sum_i \sum_{l=0}^{\infty} \left( B_i^{(l)} - B_{i+1}^{(l)} \right)$$
-
-$$= \sum_i \left( \frac{\Gamma' \left( \frac{p_{i+1}}{q_{i+1}} \right)}{\Gamma \left( \frac{p_{i+1}}{q_{i+1}} \right)} - \frac{\Gamma' \left( \frac{p_i}{q_i} \right)}{\Gamma \left( \frac{p_i}{q_i} \right)} \right)$$
-
-$$= \sum_i \left( \frac{\Gamma'(t_{i+1})}{\Gamma(t_{i+1})} - \frac{\Gamma'(t_i)}{\Gamma(t_i)} \right).$$
-
-□On peut réaliser ces calculs par ordinateur. Par exemple, dans le cas particulier où  $m = 3$ ,  $k_1 = k_2 = k_3 = 2$ ,  $k_0 = 3$ , on a le lemme suivant (M.Hata[HA2]).
+On peut réaliser ces calculs par ordinateur. Par exemple, dans le cas particulier où  $m = 3$ ,  $k_1 = k_2 = k_3 = 2$ ,  $k_0 = 3$ , on a le lemme suivant (M.Hata[HA2]).
 
 ### Lemme I-3.3
 
@@ -916,7 +904,7 @@ $$I_n = \int_{a_I}^{a_J} (Qf(x))^n \frac{dx}{x} \in \frac{1}{D_n} \left( \mathbb
 
 où  $D_n$  est défini comme dans le lemme 3.2.
 
-### Démonstration :
+**Démonstration :**
 
 Pour  $I \neq J$  ( $1 \leq I, J \leq k$ )
 
@@ -924,9 +912,7 @@ $$\begin{aligned} I_n &= \int_{a_I}^{a_J} \prod_{i=1}^k (x - a_i)^{\alpha_i n} Q
 
 où
 
-$$\begin{aligned} B_l &= (-1)^{\sum l_i} Q^n \prod_{i=1}^k a_i^{\alpha_i n - l_i} \\ &= (-1)^{\sum l_i} \prod_{j=1}^m p_j^{C_j n} \prod_{i=1}^k \prod_{j=1}^m p_j^{\beta_{ij}(\alpha_i n - l_i)} \end{aligned}$$
-
-$$= (-1) \sum_{l_i}^k \prod_{j=1}^m p_j \left( C_j n + \sum_{i=1}^k \beta_{ij} (\alpha_i n - l_i) \right)$$
+$$\begin{aligned} B_l &= (-1)^{\sum l_i} Q^n \prod_{i=1}^k a_i^{\alpha_i n - l_i} \\ &= (-1)^{\sum l_i} \prod_{j=1}^m p_j^{C_j n} \prod_{i=1}^k \prod_{j=1}^m p_j^{\beta_{ij}(\alpha_i n - l_i)} \\ &= (-1)^{\sum l_i} \prod_{j=1}^m p_j \left( C_j n + \sum_{i=1}^k \beta_{ij} (\alpha_i n - l_i) \right) \end{aligned}$$
 
 $$\text{et } S = \sum_{i=1}^k l_i - \alpha_0 n$$
 
@@ -1146,7 +1132,7 @@ Dans le cas  $a = 3$ , on trouve  $\mu_2 \leq 10,14 \dots$  Cela montre que
 
 $$\left| p + q_1 \log \frac{2}{3} + q_2 \log \frac{4}{3} \right| \geq H^{-10,14-\epsilon}$$
 
-pour tous entiers  $p$ ,  $q_1$ ,  $q_2$  avec  $H = \max\{|q_1|, |q_2|\} \geq H_0(\varepsilon)$ . On peut donc en déduire une mesure de 1,  $\log 2$ ,  $\log 3$  inférieure ou égale à 10,  $14 \cdots$  par la méthode arithmétique. Mais on sait déjà que cette mesure inférieure ou égale à 7,  $616 \cdots$  par la méthode analytique dans [RH2] (on la présentera dans le Chapitre III). On constate que la méthode arithmétique convient bien pour la mesure d'un seul logarithme (par exemple  $\mu(\log 2) \leq 3,891 \cdots$  [HA1]) mais pas aussi bien que la méthode analytique pour une mesure d'indépendance linéaire de plusieurs logarithmes. Par conséquent on n'utilisera que la méthode analytique dans les chapitres suivants.
+pour tous entiers  $p$ ,  $q_1$ ,  $q_2$  avec  $H = \max\{|q_1|, |q_2|\} \geq H_0(\varepsilon)$ . On peut donc en déduire une mesure de 1,  $\log 2$ ,  $\log 3$  inférieure ou égale à 10,  $14 \dots$  par la méthode arithmétique. Mais on sait déjà que cette mesure inférieure ou égale à 7,  $616 \dots$  par la méthode analytique dans [RH2] (on la présentera dans le Chapitre III). On constate que la méthode arithmétique convient bien pour la mesure d'un seul logarithme (par exemple  $\mu(\log 2) \leq 3,891 \dots$  [HA1]) mais pas aussi bien que la méthode analytique pour une mesure d'indépendance linéaire de plusieurs logarithmes. Par conséquent on n'utilisera que la méthode analytique dans les chapitres suivants.
 
 On trouve aussi dans le tableau, sur la première ligne, la mesure  $\mu_1 \rightarrow 2$  quand  $a \rightarrow \infty$  et  $\mu_2 \rightarrow \infty$  sur la seconde. En effet, on peut le démontrer par la méthode suivante :
 
@@ -1264,17 +1250,17 @@ $$\log |\mathcal{F}_2(\xi_1)| \sim \log |\mathcal{F}_2(-a)|.$$
 
 D'autre part
 
-$$\begin{aligned} \mathcal{F}_2(\xi_2) &= \max_{a-1 \leq x \leq a+1} \left| \frac{(x - (a-1))^2(x - a)^2(x - (a+1))^2}{x^3} \right| Q \\ &\leq \frac{\max_{a-1 \leq x \leq a+1} |(x - (a-1))^2(x - a)^2(x - (a+1))^2|}{(a-1)^3} Q. \end{aligned}$$
+$$\begin{aligned} \mathcal{F}_2(\xi_2) &= \max_{a-1 \leq x \leq a+1} \left| \frac{(x - (a-1))^2(x-a)^2(x-(a+1))^2}{x^3} \right| Q \\ &\leq \frac{\max_{a-1 \leq x \leq a+1} |(x - (a-1))^2(x-a)^2(x-(a+1))^2|}{(a-1)^3} Q. \end{aligned}$$
 
 et
 
-$$\begin{aligned} \mathcal{F}_2(\xi_2) &\geq \max_{a-1 \leq x \leq a+1} \left| \frac{(x - (a-1))^2(x - a)^2(x - (a+1))^2}{(a+1)^3} \right| Q \\ &\geq \frac{\max_{a-1 \leq x \leq a+1} |(x - (a-1))^2(x - a)^2(x - (a+1))^2|}{(a+1)^3} Q. \end{aligned}$$
+$$\begin{aligned} \mathcal{F}_2(\xi_2) &\geq \max_{a-1 \leq x \leq a+1} \left| \frac{(x - (a-1))^2(x-a)^2(x-(a+1))^2}{(a+1)^3} \right| Q \\ &\geq \frac{\max_{a-1 \leq x \leq a+1} |(x - (a-1))^2(x-a)^2(x-(a+1))^2|}{(a+1)^3} Q. \end{aligned}$$
 
 En posant
 
-$$G_2(x) = (x - (a-1))^2(x - a)^2(x - (a+1))^2$$
+$$G_2(x) = (x - (a-1))^2(x-a)^2(x-(a+1))^2$$
 
-$$G'_2 = (x - (a-1))(x - a)(x - (a+1))(6x^2 - 12ax + 6a^2 - 2)$$
+$$G'_2 = (x - (a-1))(x-a)(x-(a+1))(6x^2 - 12ax + 6a^2 - 2)$$
 
 on trouve  $x_{1,2} = a \pm \frac{\sqrt{3}}{3}$  comme les zéros de  $G'_2$  différents des points  $a-1$ ,  $a$ ,  $a+1$ , donc
 
@@ -1290,9 +1276,9 @@ $$\lim_{a \rightarrow \infty} \log |\mathcal{F}_2(\xi_2)| = \log \frac{1}{54}.$$
 
 En conséquence
 
-$$\begin{aligned} \lim_{a \rightarrow \infty} \mu_2 &= - \frac{K_2 + \lim_{a \rightarrow \infty} \log |\mathcal{F}_2(\xi_1)|}{K_2 + \lim_{a \rightarrow \infty} \log |\mathcal{F}_2(\xi_2)|} \\ &= \frac{2,354 + \lim_{a \rightarrow \infty} \log \frac{(a^2 - 1)(4a^2 - 1)^2}{2}}{-2,354 + \log 54} \\ &= \infty. \end{aligned}$$
+$$\begin{aligned} \lim_{a \rightarrow \infty} \mu_2 &= -\frac{K_2 + \lim_{a \rightarrow \infty} \log |\mathcal{F}_2(\xi_1)|}{K_2 + \lim_{a \rightarrow \infty} \log |\mathcal{F}_2(\xi_2)|} \\ &= \frac{2,354 + \lim_{a \rightarrow \infty} \log \frac{(a^2 - 1)(4a^2 - 1)^2}{2}}{-2,354 + \log 54} \\ &= \infty. \end{aligned}$$
 
-## 6-Généralisation au cas de 1, $\log(1 - \frac{1}{a})$ , $\log(1 + \frac{1}{a})$ , $\log(1 + \frac{2}{a})$
+## 6-Généralisation au cas de 1, $\log(1 - \frac{1}{a})$ , $\log(1 + \frac{1}{a})$ , - \log(1 + \frac{2}{a})
 
 Le théorème 2.7 (G. Rhin[RT]) nous permet de calculer des mesures d'indépendance linéaire de
 
@@ -1535,9 +1521,7 @@ $$A_t = \sum_{k_1+\dots+k_s=t} \prod_{i=1}^s a_{k_i} \Delta_i^{n_i-k_i}.$$
 
 On a
 
-$$\begin{aligned} A_t \Delta^t &= \sum_{k_1+\dots+k_s=t} \prod_{i=1}^s a_{k_i} \prod_{j=1}^r p_j^{\alpha_{ij}(n_i-k_i)} \prod_{j=1}^r p_j^{\beta_j t} \\ &= \sum_{k_1+\dots+k_s=t} \left( \prod_{i=1}^s a_{k_i} \right) \prod_{j=1}^r p_j^{\sum_{i=1}^s \alpha_{ij}(n_i-k_i)+t\beta_j} \end{aligned}$$
-
-$$= \prod_{i=1}^s p_j^{\sum_{i=1}^s \alpha_{ij} n_i} \sum_{k_1 + \dots + k_s = t} \left( \prod_{i=1}^s a_{k_i} \right) \prod_{j=1}^r p_j^{(\beta_j - \alpha_{ij})t}.$$
+$$\begin{aligned} A_t \Delta^t &= \sum_{k_1+\dots+k_s=t} \prod_{i=1}^s a_{k_i} \prod_{j=1}^r p_j^{\alpha_{ij}(n_i-k_i)} \prod_{j=1}^r p_j^{\beta_j t} \\ &= \sum_{k_1+\dots+k_s=t} \left( \prod_{i=1}^s a_{k_i} \right) \prod_{j=1}^r p_j^{\sum_{i=1}^s \alpha_{ij}(n_i-k_i)+t\beta_j} \\ &= \prod_{i=1}^s p_j^{\sum_{i=1}^s \alpha_{ij} n_i} \sum_{k_1 + \dots + k_s = t} \left( \prod_{i=1}^s a_{k_i} \right) \prod_{j=1}^r p_j^{(\beta_j - \alpha_{ij})t}. \end{aligned}$$
 
 Mais
 
@@ -1725,7 +1709,7 @@ $$r_n = D_n V_n \in \mathbb{Z},$$
 
 on a
 
-$$-\tau = \max_{1 \leq i \leq 3} \left( \lim_{n \rightarrow \infty} \frac{1}{n} \log |\varepsilon_n^{(i)}| \right) = K + \log |\mathcal{F}_3(\xi)| = -1203,3567$$
+$$-\tau = \max_{1 \leq i \leq 3} \left( \lim_{n \rightarrow \infty} \frac{1}{n} \log |\varepsilon_n^{(i)}| \right) = K + \log |\mathcal{F}_3(\xi)| = -1203, 3567$$
 
 où
 
@@ -1735,7 +1719,7 @@ et  $\xi_i$  sont les zéros de  $\mathcal{F}_3'$ ,  $\xi_1 \in ]15, 16[$ ,  $\x
 
 D'après le théorème des résidus, on a
 
-$$\sigma = \lim_{n \rightarrow \infty} \frac{1}{n} \log |r_n| = K + \log |\mathcal{F}_3(\xi_0)| = 18483,1185 \dots$$
+$$\sigma = \lim_{n \rightarrow \infty} \frac{1}{n} \log |r_n| = K + \log |\mathcal{F}_3(\xi_0)| = 18483, 1185 \dots$$
 
 où  $\xi_0$  est le zéro de  $\mathcal{F}_3'$  tel que  $\xi_0 \notin [15, 20]$ .
 
@@ -1827,9 +1811,7 @@ Donc, pour arriver au but, soit on augmente la valeur absolue du dénominateur, 
 
 $$f = \lim_{n \rightarrow \infty} \frac{1}{n} \log(D_n Q_n) + \log \left( \max_{a_1 \leq x \leq a_k} |F(x)| \right)$$
 
-On a besoin de trouver  $\max(-f)$  et de vérifier si la mesure d'indépendance linéaire existe avec  $F(x)$  ou d'améliorer la mesure d'indépendance linéaire si elle existe. Pour avoir un programme associé
-
-à l'algorithme du simplexe, on ne considère que le problème analytique, c'est-à-dire, que l'on fixe  $D_n^* = 1$  dans le calcul, où  $D_n^*$  est défini dans chapitre I. Dans ce cas, les meilleurs exposants de  $F(x)$  que l'on trouve ne sont peut-être pas les meilleurs pour calculer la mesure  $\mu$  à cause du numérateur de  $\mu$  et de  $D_n$ , mais cela nous permet de vérifier si  $\mu$  existe (i.e.  $\mu > 0$ ) avec  $F(x)$  et alors de trouver la meilleure mesure d'indépendance linéaire que l'on peut obtenir en n'utilisant que les facteurs  $(x - a_1), \dots, (x - a_k)$ . Grâce à cela, on a trouvé les fonctions  $\mathcal{F}_3(x)$  et  $\mathcal{F}_4(x)$  pour calculer les mesures d'indépendance linéaire de 1, log 2, log 3, log 5 et de 1, log 2, log 3, log 5, log 7. Pour obtenir la meilleure mesure, on peut utiliser la méthode arithmétique pour améliorer  $D_n$  et diminuer le numérateur en fixant le dénominateur.
+On a besoin de trouver  $\max(-f)$  et de vérifier si la mesure d'indépendance linéaire existe avec  $F(x)$  ou d'améliorer la mesure d'indépendance linéaire si elle existe. Pour avoir un programme associé à l'algorithme du simplexe, on ne considère que le problème analytique, c'est-à-dire, que l'on fixe  $D_n^* = 1$  dans le calcul, où  $D_n^*$  est défini dans chapitre I. Dans ce cas, les meilleurs exposants de  $F(x)$  que l'on trouve ne sont peut-être pas les meilleurs pour calculer la mesure  $\mu$  à cause du numérateur de  $\mu$  et de  $D_n$ , mais cela nous permet de vérifier si  $\mu$  existe (i.e.  $\mu > 0$ ) avec  $F(x)$  et alors de trouver la meilleure mesure d'indépendance linéaire que l'on peut obtenir en n'utilisant que les facteurs  $(x - a_1), \dots, (x - a_k)$ . Grâce à cela, on a trouvé les fonctions  $\mathcal{F}_3(x)$  et  $\mathcal{F}_4(x)$  pour calculer les mesures d'indépendance linéaire de 1, log 2, log 3, log 5 et de 1, log 2, log 3, log 5, log 7. Pour obtenir la meilleure mesure, on peut utiliser la méthode arithmétique pour améliorer  $D_n$  et diminuer le numérateur en fixant le dénominateur.
 
 On utilise la programmation linéaire semi-infinie comme suit pour chercher les meilleurs exposants dans les fonctions  $\mathcal{F}_3(x)$  et  $\mathcal{F}_4(x)$  tels que la valeur de  $-f$  soit la plus grande possible.
 
@@ -1985,9 +1967,7 @@ On utilise aussi cette méthode pour diminuer le numérateur en fixant le dénom
 
 Dans [AN] on peut trouver la théorie générale de la programmation linéaire semi-infinie. Tout le calcul est effectué en PASCAL sur micro-ordinateur.
 
-Donc, en théorie, on trouve une méthode pour chercher la fonction qui permet de calculer une mesure d'indépendance linéaire des logarithmes de nombres premiers. On cherche d'abord la meilleure combinaison des polynômes tel que les polynômes soient dans l'idéal  $(\Delta, x)$  où  $\Delta$  est engendré par les nombres premiers utilisés. Ensuite on cherche les meilleurs exposants des polynômes par la programmation linéaire semi-infinie tels que la valeur absolue de  $F(x)$  engendrée par ces polynômes soit la plus petite possible dans un intervalle considéré. Si on obtient une fonction
-
- $F(x)$  qui vérifie les conditions du théorème, c'est-à-dire,
+Donc, en théorie, on trouve une méthode pour chercher la fonction qui permet de calculer une mesure d'indépendance linéaire des logarithmes de nombres premiers. On cherche d'abord la meilleure combinaison des polynômes tel que les polynômes soient dans l'idéal  $(\Delta, x)$  où  $\Delta$  est engendré par les nombres premiers utilisés. Ensuite on cherche les meilleurs exposants des polynômes par la programmation linéaire semi-infinie tels que la valeur absolue de  $F(x)$  engendrée par ces polynômes soit la plus petite possible dans un intervalle considéré. Si on obtient une fonction $F(x)$  qui vérifie les conditions du théorème, c'est-à-dire,
 
 $$- \left( \lim_{n \rightarrow \infty} \frac{1}{n} \log(D_n Q_n) + \log \left( \max_{a_1 \leq x \leq a_k} |F(x)| \right) \right) > 0$$
 
@@ -2090,9 +2070,7 @@ avec
 | $Q_5 = 17x^2 - 102x + 144$ | $b_5 = 0,038934$   |
 | $Q_6 = 19x^2 - 108x + 144$ | $b_6 = 0,054368$ . |
 
-Dans son article, il ne donne pas de méthode théorique pour calculer les polynômes. Ici, on va compléter la méthode, et montrer que tous les
-
-facteurs donnés sont des “bons facteurs” de  $H_n(x)$ . Pour cela nous introduirons une nouvelle généralisation du diamètre transfini d'un intervalle. Nous montrerons, en généralisant les polynômes de Müntz-Legendre et en introduisant des méthodes de résolution de systèmes d'inégalités, que les polynômes  $Q_j$  ci-dessus appartiennent à une famille de polynômes que l'on peut effectivement déterminer. Nous montrerons l'application des polynômes de Müntz-Legendre généralisés au diamètre transfini sur  $[0, 1]$ . Nous améliorerons les résultats de Flammang, Rhin, Smyth [FRS] et Borwein, Erdelyi [BE] sur les polynômes critiques. Nous donnerons aussi un prolongement de la table de Habsieger-Salvy [HS] sur l'intervalle de  $[0, 1/4]$ .
+Dans son article, il ne donne pas de méthode théorique pour calculer les polynômes. Ici, on va compléter la méthode, et montrer que tous les facteurs donnés sont des “bons facteurs” de  $H_n(x)$ . Pour cela nous introduirons us une nouvelle généralisation du diamètre transfini d'un intervalle. Nous montrerons, en généralisant les polynômes de Müntz-Legendre et en introduisant des méthodes de résolution de systèmes d'inégalités, que les polynômes  $Q_j$  ci-dessus appartiennent à une famille de polynômes que l'on peut effectivement déterminer. Nous montrerons l'application des polynômes de Müntz-Legendre généralisés au diamètre transfini sur  $[0, 1]$ . Nous améliorerons les résultats de Flammang, Rhin, Smyth [FRS] et Borwein, Erdelyi [BE] sur les polynômes critiques. Nous donnerons aussi un prolongement de la table de Habsieger-Salvy [HS] sur l'intervalle de  $[0, 1/4]$ .
 
 ## 2-Rappels
 
@@ -2112,9 +2090,7 @@ $$t_{\mathbb{Z}}(X) = \inf_{\substack{Q \in \mathbb{Z}[s] \\ \deg Q \geq 1}} |Q|
 
 Pour toute partie  $X$ , on a  $t(X) \leq t_{\mathbb{Z}}(X)$  avec égalité si  $X$  est une partie symétrique par rapport à l'axe réel telle que  $t(X) \geq 1$ . D'autre part, on sait que, pour un tel  $X$ , si  $t(X) < 1$  alors  $t_{\mathbb{Z}}(X) < 1$  ([LA]).
 
-Dans le cas particulier d'un intervalle  $I$  réel, la valeur de  $t(I)$  est bien connue: elle est égale au quart de sa longeur  $\delta(I)$ . Et donc  $t_{\mathbb{Z}}(I) = \frac{\delta(I)}{4}$ 
-
-pour  $\delta(I) \geq 4$  ; pour  $\delta(I) < 4$ , on ne possède que des encadrements pour  $t_{\mathbb{Z}}(I)$ .
+Dans le cas particulier d'un intervalle  $I$  réel, la valeur de  $t(I)$  est bien connue: elle est égale au quart de sa longeur  $\delta(I)$ . Et donc  $t_{\mathbb{Z}}(I) = \frac{\delta(I)}{4}$ pour  $\delta(I) \geq 4$  ; pour  $\delta(I) < 4$ , on ne possède que des encadrements pour  $t_{\mathbb{Z}}(I)$ .
 
 Pour le *f-diamètre transfini entier*, on définit comme suit :
 
@@ -2127,17 +2103,13 @@ Il montre aussi que le f-diamètre transfini entier est important pour étudier 
 
 $$f_c(x) = \begin{cases} 1 & x \in [0, \beta] \\ \exp(-c) & x \in [\beta, \alpha] \end{cases}$$
 
-Alors il donne les mesures d'irrationalité de  $\log(l/m)$  suivantes
+Alors il donne les mesures d'irrationalité de  $\log(l/m)$  suivantes et donc il améliore les résultats de G. Rhin de  $\mu(\log 2) \leq 4,0765$  [RH2] et  $\mu(\log(5/3)) \leq 7,224$  [RH3] et de Alladi et Robinson [AR] mais pas de $\mu(\log 3) \leq 8,616$  [RH2], et  $\mu(\log 2) \leq 3,891$  de Rukhadze [RU] et Hata [HA1].
 
 | $\xi$      | $\log 2$   | $\log 3$   | $\log 5/3$ |
 |------------|------------|------------|------------|
 | $\mu(\xi)$ | 3,991      | 16,960     | 6,851      |
 | $\log 2/3$ | $\log 3/4$ | $\log 4/5$ | $\log 7/5$ |
 | 3,402      | 3,154      | 3,017      | 5,456      |
-
-et donc il améliore les résultats de G. Rhin de  $\mu(\log 2) \leq 4,0765$  [RH2] et  $\mu(\log(5/3)) \leq 7,224$  [RH3] et de Alladi et Robinson [AR] mais pas de
-
- $\mu(\log 3) \leq 8,616$  [RH2], et  $\mu(\log 2) \leq 3,891$  de Rukhadze [RU] et Hata [HA1].
 
 Dans notre travail, nous introduisons une définition du diamètre transfini qui concerne l'idéal des polynômes qui appartiennent à  $(x, \Delta)^n \mathbb{Z}[x]$  :
 
@@ -2223,13 +2195,11 @@ D'après le procédé d'orthogonalisation de Gram-Schmidt on a
 
 Soit  $(V, (\cdot, \cdot))$  un espace vectoriel réel muni d'un produit scalaire  $(\cdot, \cdot)$  et soit  $W$  un sous-espace de dimention finie  $n$  de  $V$ . Soit  $\{w_1, w_2, \dots, w_n\}$  une base de  $W$ . Alors il existe une base  $\{L_1, L_2, \dots, L_n\}$  de  $W$  telle que
 
-(1) le sous espace vectoriel engendré par  $\{L_1, L_2, \dots, L_n\}$  est égal au sous espace vectoriel engendré par  $\{w_1, w_2, \dots, w_n\}$  pour  $1 \leq i \leq n$ .
+(1) le sous espace vectoriel engendré par  $\{L_1, L_2, \dots, L_i\}$  est égal au sous espace vectoriel engendré par  $\{w_1, w_2, \dots, w_i\}$  pour  $1 \leq i \leq n$ .
 
 (2) les vecteurs  $L_1, L_2, \dots, L_n$  sont orthogonaux deux à deux.
 
-Dans la suite, soit  $F$  un polynôme fixé non nul de  $\mathbb{R}[x]$  et soient  $\lambda_0, \lambda_1, \dots, \lambda_n$  des réels positifs ou nuls tous distincts. On considère  $L_0, L_1, \dots, L_n$  la suite des polynômes orthogonaux relative au produit
-
-scalaire  $(, )_\varphi$  construite par le processus d'orthogonalisation de Gram-Schmidt à partir des polynômes
+Dans la suite, soit  $F$  un polynôme fixé non nul de  $\mathbb{R}[x]$  et soient  $\lambda_0, \lambda_1, \dots, \lambda_n$  des réels positifs ou nuls tous distincts. On considère  $L_0, L_1, \dots, L_n$  la suite des polynômes orthogonaux relative au produit scalaire  $(, )_\varphi$  construite par le processus d'orthogonalisation de Gram-Schmidt à partir des polynômes
 
 $$p_0 = Fx^{\lambda_0}, \quad p_1 = Fx^{\lambda_1}, \quad \dots, \quad p_n = Fx^{\lambda_n}$$
 
@@ -2381,10 +2351,10 @@ et donc
 $$S_i = S_i \left( -\frac{n+i+2}{2} \right)$$
 
 $$\begin{aligned}
- &= (-1)^{n-i} \frac{1}{(-2i-2) \cdots (-n-i-1)} \frac{-1 \cdots (i-n)}{2i+1} \\
- &= (-1)^{n-i} \frac{(n-i)!}{(n+i+1) \cdots (2i+2)(2i+1)} \\
- &= (-1)^{n-i} \frac{(n-i)!(2i+1)!}{(2i+1)(n+i+1)!}.
- \end{aligned}$$
+&= (-1)^{n-i} \frac{1}{(-2i-2) \cdots (-n-i-1)} \frac{-1 \cdots (i-n)}{2i+1} \\
+&= (-1)^{n-i} \frac{(n-i)!}{(n+i+1) \cdots (2i+2)(2i+1)} \\
+&= (-1)^{n-i} \frac{(n-i)!(2i+1)!}{(2i+1)(n+i+1)!}.
+\end{aligned}$$
 
 Donc
 
@@ -2393,10 +2363,10 @@ $$(L_i, L_i) = \binom{n+2q+i+1}{n-i+2q} \frac{(n-i)!(2i+1)!}{(2i+1)(n+i+1)!}$$
 et
 
 $$\begin{aligned}
- |a_k| &\leq \frac{\binom{n+2q+k+1}{n-k+2q} \|Q\|_{1,[0,1]}}{\sqrt{\binom{n+2q+k+1}{n-k+2q} \frac{(n-k)!(2k+1)!}{(2k+1)(n+k+1)!}}} \\
- &\leq \|Q\|_{1,[0,1]} \sqrt{\binom{n+2q+k+1}{n-k+2q} \frac{(2k+1)(n+k+1)!}{(n-k)!(2k+1)!}} \\
- &\leq \|Q\|_{1,[0,1]} \sqrt{(2k+1) \binom{n+2q+k+1}{n-k+2q} \binom{n+k+1}{n-k}}. \quad \square
- \end{aligned}$$
+|a_k| &\leq \frac{\binom{n+2q+k+1}{n-k+2q} \|Q\|_{1,[0,1]}}{\sqrt{\binom{n+2q+k+1}{n-k+2q} \frac{(n-k)!(2k+1)!}{(2k+1)(n+k+1)!}}} \\
+&\leq \|Q\|_{1,[0,1]} \sqrt{\binom{n+2q+k+1}{n-k+2q} \frac{(2k+1)(n+k+1)!}{(n-k)!(2k+1)!}} \\
+&\leq \|Q\|_{1,[0,1]} \sqrt{(2k+1) \binom{n+2q+k+1}{n-k+2q} \binom{n+k+1}{n-k}}. \quad \square
+\end{aligned}$$
 
 Si on pose
 
@@ -2556,7 +2526,7 @@ $$|a_k| \leq 4^k \|p_n\|_{1, [0, \frac{1}{4}]} \sqrt{(2k+1) \binom{n+k+q+1}{n-k+
 
 ### Lemme III-3.7
 
-On pose  $p_n, a_i$  comme ci-dessus. Soient  $\alpha \in \mathbb{R}^+, \beta \in \mathbb{R}^+$ . Si  $\beta = \frac{q}{n}$  est donné, on a  $k \geq \gamma n$ , où  $\gamma$  est la plus petite racine positive de
+On pose  $p_n, a_i$  comme ci-dessus. Soient  $\alpha \in \mathbb{R}^+$ ,  $\beta \in \mathbb{R}^+$ . Si  $\beta = \frac{q}{n}$  est donné, on a  $k \geq \gamma n$ , où  $\gamma$  est la plus petite racine positive de
 
 $$4^\gamma \|p_n\|_{1, [0, \frac{1}{4}]}^{\frac{1}{n}} f(\gamma, \beta) = 1$$
 
@@ -2638,15 +2608,15 @@ $$Q = \mu_n N_n + \mu_{n-1} N_{n-1} + \dots + \mu_k N_k.$$
 
 Alors
 
-$$\mu_k^2(N_k, N_k)_2 \leq (Q, Q)_2 \leq \frac{1}{4} \|Q\|_{1,[0, \frac{1}{4}]}^2$$
+$$\mu_k^2(N_k, N_k)_2 \leq (Q, Q)_2 \leq \frac{1}{4} \|Q\|_{1,[0,\frac{1}{4}]}^2$$
 
 $$|a_k| = |\mu_k| \binom{n+k+2q+1}{n-k+2q}$$
 
-$$\frac{|a_k|}{\binom{n+k+2q+1}{n-k+2q}} \leq \left( \frac{1}{4} \|Q\|_{1,[0, \frac{1}{4}]}^2 \frac{4^{2q+1}(2k+1) \binom{n+k+1}{n-k}}{\binom{n+k+2q+1}{n-k+2q}} \right)^{\frac{1}{2}}$$
+$$\frac{|a_k|}{\binom{n+k+2q+1}{n-k+2q}} \leq \left( \frac{1}{4} \|Q\|_{1,[0,\frac{1}{4}]}^2 \frac{4^{2q+1}(2k+1) \binom{n+k+1}{n-k}}{\binom{n+k+2q+1}{n-k+2q}} \right)^{\frac{1}{2}}$$
 
 et
 
-$$4^{n-k} |a_k| \leq 4^{n-k+q} \|Q\|_{1,[0, \frac{1}{4}]} \sqrt{(2k+1) \binom{n+k+2q+1}{n-k+2q} \binom{n+k+1}{n-k}}.$$
+$$4^{n-k} |a_k| \leq 4^{n-k+q} \|Q\|_{1,[0,\frac{1}{4}]} \sqrt{(2k+1) \binom{n+k+2q+1}{n-k+2q} \binom{n+k+1}{n-k}}.$$
 
 Si on pose
 
@@ -2689,7 +2659,7 @@ $$p_n(x) = x^k(1 - 4x)^q S_{n-k-q}(x) \quad \text{où} \quad S_{n-k-q} \in \math
 
 $$k \geq 0.591725n, \text{ et } q \geq 0.094995n.$$
 
-$$\text{Nous utilisons } 0, 17937864 \cong 0, 42353115^2 \text{ car [AM2]}$$
+Nous utilisons  $0, 17937864 \cong 0, 42353115^2$  car [AM2]
 
 $$t_{\mathbb{Z}} \left( \left[ 0, \frac{1}{4} \right] \right) = t_{\mathbb{Z}}([0, 1])^2.$$
 
@@ -2711,9 +2681,7 @@ $$c_n = \min_{i+j=n} \|p_i p_j\|_{1,[a,b]} \quad 1 \leq i, j \leq n-1$$
 
 On peut aussi utiliser l'algorithme LLL pour calculer une borne initiale. On explique d'abord comment on utilise cet algorithme.
 
-L'algorithme LLL a été introduit par A. K. Lenstra, H. W. Lenstra et L. Lovász en 1982 [LLL]. Soit  $H$  un réseau de base  $(e_i)_{1 \leq i \leq m}$ . Alors l'algorithme LLL fournit une nouvelle base  $(f_i)_{1 \leq i \leq m}$  de  $H$  LLL-réduite c'est-à-dire telle que la norme (au sens de la norme euclidienne
-
-habituelle) des vecteurs  $f_i$  soit petite et en particulier telle que le vecteur  $f_1$  ne soit pas trop loin d'être le plus petit vecteur non nul de  $H$ .
+L'algorithme LLL a été introduit par A. K. Lenstra, H. W. Lenstra et L. Lovász en 1982 [LLL]. Soit  $H$  un réseau de base  $(e_i)_{1 \leq i \leq m}$ . Alors l'algorithme LLL fournit une nouvelle base  $(f_i)_{1 \leq i \leq m}$  de  $H$  LLL-réduite c'est-à-dire telle que la norme (au sens de la norme euclidienne habituelle) des vecteurs  $f_i$  soit petite et en particulier telle que le vecteur  $f_1$  ne soit pas trop loin d'être le plus petit vecteur non nul de  $H$ .
 
 Par exemple, sur l'intervalle  $[0, 1/4]$ , supposons que le meilleur polynôme  $p_n$  de degré  $n$  admette le facteur
 
@@ -2737,7 +2705,7 @@ $$F, (1 - 5x)F, \cdots, (1 - 5x)^{n-\deg F}F$$
 
 où  $F$  est de la forme  $x^{k_1}(1 - 4x)^{k_2}(1 - 5x)^{k_3}$ . On peut alors, si
 
-$$p_n = a_0 F + a_1(1 - 5x)F + \dots + a_{n-\deg F}(1 - 5x)^{n^{-\deg F} F$$
+$$p_n = a_0 F + a_1(1 - 5x)F + \dots + a_{n-\deg F}(1 - 5x)^{n-\deg F} F$$
 
 par Gram-Schmidt, majorer  $|a_0|$  et en déduire que  $p_n$  a un zéro d'ordre supérieur à  $k_3$  en 1/5. On répète ensuite l'opération pour  $x$ ,  $1 - 4x$ ,  $1 - 5x$  etc... jusqu'à ce que l'on ne trouve plus de nouveau facteur du premier degré. Nous ne considèrerons pas ici le cas des facteurs de degré au moins 2 pour lesquels il faudrait faire intervenir des considérations de résultant.
 
@@ -2779,9 +2747,7 @@ où  $t$  est un point n'appartenant pas à l'intervalle  $[a, b]$  que nous ét
 
 On pose  $(S^{(1)}) = (S)$  constitué des formes linéaires  $L_j^{(1)} = L_j$  pour  $1 \leq j \leq m$  et du second membre  $b_j^{(1)} = c_n$ , et on note  $L_{m+1}^{(1)} = L$ . On note  $M^{(1)}$  la matrice constituée de la matrice identité d'ordre  $m$  à laquelle on ajoute une  $m+1$  ième ligne identiquement nulle et  $A^{(1)}$  la matrice à  $m+1$  lignes et  $k+1$  colonnes dont les lignes sont  $L_1^{(1)}, L_2^{(1)}, \dots, L_m^{(1)}, L_{m+1}^{(1)}$ .
 
-Supposons qu'à l'étape  $s \geq 1$  on ait  $L_{m+1}^{(s)} \neq 0$ . Décrivons comment on obtient le système à l'étape  $s+1$ . On suppose que chaque ligne  $j \leq m$  de la matrice  $M^{(s)}$  représente les coefficients de  $L_j^{(s)}$  comme combinaison linéaire des formes linéaires  $L_1^{(1)}, L_2^{(1)}, \dots, L_m^{(1)}$ . On choisit alors un
-
-terme de  $L_{m+1}^{(s)}$  de plus grande valeur absolue ( $> 0$  puisque  $L_{m+1}^{(s)} \neq 0$ ) d'indice  $i$ . On choisit un terme de la colonne  $i$  de  $A^{(s)}$  et de ligne  $j \leq m$  dont le quotient par  $b_j^{(s)}$  est maximum.
+Supposons qu'à l'étape  $s \geq 1$  on ait  $L_{m+1}^{(s)} \neq 0$ . Décrivons comment on obtient le système à l'étape  $s+1$ . On suppose que chaque ligne  $j \leq m$  de la matrice  $M^{(s)}$  représente les coefficients de  $L_j^{(s)}$  comme combinaison linéaire des formes linéaires  $L_1^{(1)}, L_2^{(1)}, \dots, L_m^{(1)}$ . On choisit alors un terme de  $L_{m+1}^{(s)}$  de plus grande valeur absolue ( $> 0$  puisque  $L_{m+1}^{(s)} \neq 0$ ) d'indice  $i$ . On choisit un terme de la colonne  $i$  de  $A^{(s)}$  et de ligne  $j \leq m$  dont le quotient par  $b_j^{(s)}$  est maximum.
 
 On effectue alors le pivot de Gauss dans la matrice  $A^{(s)}$  autour de ce terme  $A_{j,i}^{(s)}$ . On obtient  $A^{(s+1)}$ . On effectue les opérations identiques dans la matrice  $M^{(s)}$  de façon à ce que chaque ligne d'indice  $j \leq m$  de la nouvelle matrice  $M^{(s+1)}$  représente les coefficients de  $L_j^{(s+1)}$  comme combinaison linéaire des formes linéaires  $L_1^{(1)}, L_2^{(1)}, \dots, L_m^{(1)}$ . La ligne d'indice  $m+1$  représente les coefficients de la forme linéaire soustraite à  $L_{m+1}^{(1)}$  comme combinaison linéaire des formes  $L_1^{(1)}, L_2^{(1)}, \dots, L_m^{(1)}$ . Si
 
@@ -2801,9 +2767,7 @@ Si  $L$  est à coefficients entiers et si sa majoration est inférieure à 1 al
 
 ### 4.3.2-Changement de base et résolution du système d'inéquations linéaires
 
-On considère sur la base  $\{x^k F\}$  la matrice  $M_0$  associée au système. On calcule la matrice de Gram des colonnes de  $M_0$ , et on applique
-
-l'algorithme LLL à cette matrice pour avoir une base “meilleure” que la base  $\{x^k F\}$ . On obtient une matrice de changement de base  $P$ , et un nouveau système linéaire avec  $M = M_0 \times P$ .
+On considère sur la base  $\{x^k F\}$  la matrice  $M_0$  associée au système. On calcule la matrice de Gram des colonnes de  $M_0$ , et on applique l'algorithme LLL à cette matrice pour avoir une base “meilleure” que la base  $\{x^k F\}$ . On obtient une matrice de changement de base  $P$ , et un nouveau système linéaire avec  $M = M_0 \times P$ .
 
 Par le système du pivot de Gauss avec ordre des colonnes fixé, on obtient un système triangulaire et des bornes pour les coefficients inconnus. Pour les seconds membres, c'est-à-dire pour la majoration des formes linéaires, on procédera comme en 4.3.1. On résout alors le système d'inéquations linéaires et on a donc plusieurs polynômes (il y a peut-être quelques polynômes  $q$  tels que  $\|q\|_{1,[a,b]} \geq \|p_n\|_{1,[a,b]}$  à cause du choix des points de contrôle et des pertes dans la procédure du pivot). On choisit le meilleur polynôme pour  $Q$ , c'est-à-dire qu'on choisit un de ceux dont la norme  $\|*\|_{1,[a,b]}$  est la plus petite. On obtient ainsi un polynôme  $p_n$  qui convient. Tous les calculs sont effectués avec le logiciel Pari.
 
@@ -2815,9 +2779,9 @@ $$\begin{aligned} & P^{2d}(x) \\ &= \left\{ p^{2d}(x) \mid p^{2d}(x) = 12^d a_0 
 
 On utilise la méthode présentée dans le paragraphe précédent pour chercher les “meilleurs” polynômes  $p_0^{2d} \in P^{2d}$  avec le degré  $2d$  inférieur ou égal à 40 (à cause de difficultés de calcul sur ordinateur, on s'arrête au degré 40). Le processus est le suivant :
 
-1. Avec une majoration du  $(f, \Delta)$ -diamètre transfini entier dans l'intervalle  $[2, 4]$  où  $\Delta = 12$ , on trouve une “bonne” borne de  $\|p\|_{1, [2, 4]}$  et on la considère comme une valeur initiale.
-2. On en déduit un polynôme  $p(x)$  avec les facteurs nécessaires en utilisant la valeur initiale. Ici on utilise les trois facteurs de base  $x - 2$ ,  $x - 3$ ,  $x - 4$ .
-3. On obtient alors un système d'inéquations linéaires en prenant des valeurs particulières de la variable et on résout le système.
+1. a. Avec une majoration du  $(f, \Delta)$ -diamètre transfini entier dans l'intervalle  $[2, 4]$  où  $\Delta = 12$ , on trouve une “bonne” borne de  $\|p\|_{1, [2, 4]}$  et on la considère comme une valeur initiale.
+2. b. On en déduit un polynôme  $p(x)$  avec les facteurs nécessaires en utilisant la valeur initiale. Ici on utilise les trois facteurs de base  $x - 2$ ,  $x - 3$ ,  $x - 4$ .
+3. c. On obtient alors un système d'inéquations linéaires en prenant des valeurs particulières de la variable et on résout le système.
 
 On présente ici les étapes en détail comme suit.
 

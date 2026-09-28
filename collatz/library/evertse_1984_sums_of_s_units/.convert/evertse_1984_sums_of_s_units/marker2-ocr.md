@@ -98,11 +98,11 @@ We shall derive Theorem 1 from
 
 **THEOREM 2:** *Let  $n$  be a non-negative integer and  $S$  a finite set of primes on  $K$ , enclosing  $S_\infty$ . Then for every  $\epsilon > 0$  a constant  $C$  exists, depending only on  $\epsilon, S, K, n$  such that for each non-empty subset  $T$  of  $S$  and every vector  $\mathbf{x} = (x_0, x_1, \dots, x_n) \in O_K^{n+1}$  with*
 
-$$x_{i_0} + x_{i_1} + \dots + x_{i_s} \neq 0 \tag{13}$$
+$$x_{i_0} + x_{i_1} + \dots + x_{i_s} \neq 0 \quad (13)$$
 
 for each non-empty subset  $\{i_0, \dots, i_s\}$  of  $(0, 1, \dots, n)$ :
 
-$$\begin{aligned} & \left( \prod_{k=0}^n \prod_{v \in S} \|x_k\|_v \right) \prod_{v \in T} \|x_0 + x_1 + \dots + x_n\|_v \\ & \geq C \left( \prod_{v \in T} \max(\|x_0\|_v, \dots, \|x_n\|_v) \right) \|\mathbf{x}\|^{-\epsilon}. \end{aligned} \tag{14}$$
+$$\begin{aligned} & \left( \prod_{k=0}^n \prod_{v \in S} \|x_k\|_v \right) \prod_{v \in T} \|x_0 + x_1 + \dots + x_n\|_v \\ & \geq C \left( \prod_{v \in T} \max(\|x_0\|_v, \dots, \|x_n\|_v) \right) \|\mathbf{x}\|^{-\epsilon}. \end{aligned} \quad (14)$$
 
 A straightforward application of theorem 2 yields
 
@@ -112,7 +112,7 @@ $$\begin{aligned} & \left( \prod_{k=0}^n \prod_{v \in S} \|x_k\|_v \right) \prod
 
 We shall apply theorem 1 to linear recurrence sequences  $\{u_k\}_{k=0}^\infty$ . We assume that no integer  $k_0$  exists such that  $u_{k_0} = 0$  for  $k \geq k_0$ . Let  $n$  be the smallest integer for which constants  $v_1, v_2, \dots, v_n$  exists such that
 
-$$u_{k+n} = v_1 u_{k+n-1} + v_2 u_{k+n-2} + \dots + v_n u_k \quad \text{for } k = 0, 1, 2, \dots \tag{15}$$
+$$u_{k+n} = v_1 u_{k+n-1} + v_2 u_{k+n-2} + \dots + v_n u_k \quad \text{for } k = 0, 1, 2, \dots \quad (15)$$
 
 Then  $v_n \neq 0$ . It is well-known that polynomials  $f_i$  and pairwise distinct numbers  $\alpha_i$  exist, depending only on  $v_1, v_2, \dots, v_n, u_0, u_1, \dots, u_{n-1}$ , such that
 
@@ -150,7 +150,7 @@ We remark that van der Poorten [13] has claimed that Corollary 4 is also valid i
 
 ## §2. Proof of Theorem 2
 
-As in §1, let  $K$  be an algebraic number field of degree  $D$  and let  $O_K$  be its ring of integers. We mention a theorem, due to Schlickewei [16], which will be used in the proof of theorem 2. As in §1,  $p_0$  denotes the infinite prime on  $\mathbb{Q}$ . Let  $p_1, p_2, \dots, p_t$  be distinct prime numbers (or finite primes on  $\mathbb{Q}$ ). For each  $i \in \{0, 1, \dots, t\}$  the valuation  $|\cdot|_{p_i}$  can be extended to the algebraic closure  $\overline{\mathbb{Q}}_{p_i}$  of  $\mathbb{Q}_{p_i}$  in a unique way and this extension is also denoted by  $|\cdot|_{p_i}$ . Furthermore there are  $D$  isomorphic embeddings  $\sigma_1^{(i)}, \sigma_2^{(i)}, \dots, \sigma_D^{(i)}$  of  $K$  in  $\overline{\mathbb{Q}}_{p_i}$ . Put  $K^{(i, J)} = \sigma_j^{(i)}(K)$ ,  $\alpha^{(i, J)} = \sigma_j^{(i)}(\alpha)$  for  $\alpha \in K$  and  $\mathbf{x}^{(i, J)} = (x_0^{(i, J)}, \dots, x_n^{(i, J)})$  for  $\mathbf{x} = (x_0, \dots, x_n) \in K^{n+1}$ .
+As in §1, let  $K$  be an algebraic number field of degree  $D$  and let  $O_K$  be its ring of integers. We mention a theorem, due to Schlickewei [16], which will be used in the proof of theorem 2. As in §1,  $p_0$  denotes the infinite prime on  $\mathbb{Q}$ . Let  $p_1, p_2, \dots, p_t$  be distinct prime numbers (or finite primes on  $\mathbb{Q}$ ). For each  $i \in \{0, 1, \dots, t\}$  the valuation  $|\cdot|_{p_i}$  can be extended to the algebraic closure  $\overline{\mathbb{Q}}_{p_i}$  of  $\mathbb{Q}_{p_i}$  in a unique way and this extension is also denoted by  $|\cdot|_{p_i}$ . Furthermore there are  $D$  isomorphic embeddings  $\sigma_1^{(i)}, \sigma_2^{(i)}, \dots, \sigma_D^{(i)}$  of  $K$  in  $\overline{\mathbb{Q}}_{p_i}$ . Put  $K^{(i, J)} = \sigma_j^{(i)}(K)$ ,  $\alpha^{(i, J)} = \sigma_j^{(i)}(\alpha)$  for  $\alpha \in K$  and  $x^{(i, J)} = (x_0^{(i, J)}, \dots, x_n^{(i, J)})$  for  $x = (x_0, \dots, x_n) \in K^{n+1}$ .
 
 **THEOREM 4:** *Let  $n$  be a non-negative integer. For every  $j$  with  $1 \leq j \leq D$  and every  $i$  with  $0 \leq i \leq t$ , let  $L_0^{(i, j)}, \dots, L_n^{(i, j)}$  be  $n+1$  linearly independent linear forms in  $n+1$  variables with coefficients in  $\mathbb{Q}_p$ , which are algebraic over  $\mathbb{Q}$ . Then for all  $\epsilon > 0$  there are finitely many proper subspaces  $T_1, T_2, \dots, T_n$  of  $K^{n+1}$ , depending only on  $n, p_0, \dots, p_t, \epsilon, K$  and the forms  $L_k^{(i, j)}$ , containing all solutions  $\mathbf{x} \in O_K^{n+1}$ ,  $\mathbf{x} \neq 0$  of the inequality*
 
@@ -190,9 +190,7 @@ Hence by Theorem 4, the  $\mathbf{x} \in O_K^{n+1}$  satisfying (18), (19), (20)
 
 $$x_0 + x_1 + \dots + x_m = \beta_{j_0} x_{j_0} + \beta_{j_1} x_{j_1} + \dots + \beta_{j_u} x_{j_u} \quad (0 \leq u < m). \quad (22)$$
 
-We may assume that no subsums of the right-hand side are equal to zero by cancelling some of the terms  $\beta_{j_l} x_{j_l}$  if possible. We now show that all points  $\mathbf{x} \in O_K^{n+1}$  satisfying (18), (19), (20), (22) also satisfy (14) with a constant  $C$  depending only on  $\epsilon, m, K, S$ , the permutations in (19) and the tuple  $(\beta_{j_0}, \dots, \beta_{j_u})$ . Since we have only finitely many permutations of  $(0, 1, \dots, m)$  and a finite set of tuples  $(\beta_{j_0}, \dots, \beta_{j_u})$  which depends only on  $m, K, S, \epsilon$  and the permutations in (19), this suffices. Let  $\mathcal{V}_1 = \{j_0, j_1, \dots, j_u\}$ ,  $\mathcal{V}_2 = \{0, 1, \dots, m\} - \mathcal{V}_1$ , let  $T_1$  be the subset of  $T$  such that  $i_{0_v} \in \mathcal{V}_1$  and  $T_2$  the subset of  $T$  such that  $i_{0_v} \in \mathcal{V}_2$ . The constants  $c_3, c_4, \dots$  will depend only on  $\epsilon, K, S, m$ , the permutations in (19) and the tuple  $(\beta_{j_0}, \dots, \beta_{j_u})$ . Let  $\delta$  be a number in  $K$  such that  $\delta \beta_{j_0}, \dots, \delta \beta_{j_u}$  are algebraic integers and put  $z_l = \delta \beta_{j_l} x_{j_l}$  for  $l = 0, 1, \dots, u$ ,  $z = (z_0, z_1, \dots,$ 
-
- $z_u$ ). By (22) and the induction hypothesis we have
+We may assume that no subsums of the right-hand side are equal to zero by cancelling some of the terms  $\beta_{j_l} x_{j_l}$  if possible. We now show that all points  $\mathbf{x} \in O_K^{n+1}$  satisfying (18), (19), (20), (22) also satisfy (14) with a constant  $C$  depending only on  $\epsilon, m, K, S$ , the permutations in (19) and the tuple  $(\beta_{j_0}, \dots, \beta_{j_u})$ . Since we have only finitely many permutations of  $(0, 1, \dots, m)$  and a finite set of tuples  $(\beta_{j_0}, \dots, \beta_{j_u})$  which depends only on  $m, K, S, \epsilon$  and the permutations in (19), this suffices. Let  $\mathcal{V}_1 = \{j_0, j_1, \dots, j_u\}$ ,  $\mathcal{V}_2 = \{0, 1, \dots, m\} - \mathcal{V}_1$ , let  $T_1$  be the subset of  $T$  such that  $i_{0_v} \in \mathcal{V}_1$  and  $T_2$  the subset of  $T$  such that  $i_{0_v} \in \mathcal{V}_2$ . The constants  $c_3, c_4, \dots$  will depend only on  $\epsilon, K, S, m$ , the permutations in (19) and the tuple  $(\beta_{j_0}, \dots, \beta_{j_u})$ . Let  $\delta$  be a number in  $K$  such that  $\delta \beta_{j_0}, \dots, \delta \beta_{j_u}$  are algebraic integers and put  $z_l = \delta \beta_{j_l} x_{j_l}$  for  $l = 0, 1, \dots, u$ ,  $z = (z_0, z_1, \dots,$ $z_u$ ). By (22) and the induction hypothesis we have
 
 $$\begin{aligned}
  & \left( \prod_{k=0}^m \prod_{v \in S} \|x_k\|_v \right) \prod_{v \in T} \|x_0 + x_1 + \dots + x_m\|_v \\
@@ -297,15 +295,13 @@ $$\beta > 0, 0 \leq \gamma < \frac{1}{m+n+2}. \tag{31}$$
 
 Then there are only finitely many pairs of rational integers  $(r, s)$  such that
 
-$$0 < |r - s| \leq \beta |r|^\gamma \tag{32}$$
+$$0 < |r-s| \leq \beta |r|^\gamma \tag{32}$$
 
 and
 
 $$\frac{f(r)}{g(s)} \text{ is an } S\text{-unit.} \tag{33}$$
 
-PROOF: For each pair of polynomials  $f(X), g(X) \in K[X]$ , let  $\mathcal{H}(f, g)$  be the set of rational integers  $h$  with  $h \neq 0$  which are the difference of a zero of  $f$  and a zero of  $g$ . It suffices to show that if  $f, g$  are both non-constant polynomials, then at most finitely many pairs  $(r, s) \in \mathbb{Z}^2$  exist which satisfy (32), (33) and  $r - s \notin \mathcal{H}(f, g)$ . For assume we have shown this. Let  $f, g$  be polynomials in  $K[X]$  such that no rational integer  $h$  with
-
- $h \neq 0$  exists for which one of the polynomials  $f(X+h)$ ,  $g(X)$  divides the other. Let  $\mathcal{H}(f, g)$  be non-empty. Take  $h \in \mathcal{H}(f, g)$  and consider the pairs  $(r, s) \in \mathbb{Z}^2$  with  $r - s = h$  for which  $f(r)/g(s)$  is an  $S$ -unit. The polynomials  $f(X)$ ,  $g(X-h)$  have a nonconstant greatest common divisor  $k(X)$  in  $K[X]$ . Put  $f_0(X) = f(X)/k(X)$ ,  $g_0(X) = g(X)/k(X+h)$ . Then neither  $f_0(X)$ , nor  $g_0(X)$  is constant and for the pairs  $(r, s)$  under consideration we have that  $f_0(r)/g_0(s) = f(r)/g(s)$  is an  $S$ -unit and  $r - s \notin \mathcal{H}(f_0, g_0)$ . By our assumption and by the fact that  $\mathcal{H}(f, g)$  is finite, this proves Lemma 2 in general.
+PROOF: For each pair of polynomials  $f(X)$ ,  $g(X) \in K[X]$ , let  $\mathcal{H}(f, g)$  be the set of rational integers  $h$  with  $h \neq 0$  which are the difference of a zero of  $f$  and a zero of  $g$ . It suffices to show that if  $f, g$  are both non-constant polynomials, then at most finitely many pairs  $(r, s) \in \mathbb{Z}^2$  exist which satisfy (32), (33) and  $r - s \notin \mathcal{H}(f, g)$ . For assume we have shown this. Let  $f, g$  be polynomials in  $K[X]$  such that no rational integer  $h$  with $h \neq 0$  exists for which one of the polynomials  $f(X+h)$ ,  $g(X)$  divides the other. Let  $\mathcal{H}(f, g)$  be non-empty. Take  $h \in \mathcal{H}(f, g)$  and consider the pairs  $(r, s) \in \mathbb{Z}^2$  with  $r - s = h$  for which  $f(r)/g(s)$  is an  $S$ -unit. The polynomials  $f(X)$ ,  $g(X-h)$  have a nonconstant greatest common divisor  $k(X)$  in  $K[X]$ . Put  $f_0(X) = f(X)/k(X)$ ,  $g_0(X) = g(X)/k(X+h)$ . Then neither  $f_0(X)$ , nor  $g_0(X)$  is constant and for the pairs  $(r, s)$  under consideration we have that  $f_0(r)/g_0(s) = f(r)/g(s)$  is an  $S$ -unit and  $r - s \notin \mathcal{H}(f_0, g_0)$ . By our assumption and by the fact that  $\mathcal{H}(f, g)$  is finite, this proves Lemma 2 in general.
 
 Let  $\mathcal{V}$  be the set of pairs  $(r, s) \in \mathbb{Z}^2$  satisfying (32), (33) and  $r - s \notin \mathcal{H}(f, g)$ , where  $f, g$  are non-constant polynomials in  $K[X]$ . It is our aim to show that  $\mathcal{V}$  is finite. We assume that  $f(X), g(X) \in O_K[X]$ , that all the zeros of  $f$  and  $g$  are  $S$ -units in  $K$  and that  $S \supset S_\infty$ , which are no restrictions. Put  $D = [K : \mathbb{Q}]$ . Suppose  $K \subset \mathbb{C}$  and let  $\sigma_1, \sigma_2, \dots, \sigma_D$  be the embeddings of  $K$  in  $\mathbb{C}$ . The constants  $c_{22}, c_{23}$  will be positive and depend only on  $K, f, g$ .
 
@@ -460,7 +456,7 @@ $$e^{c_{40}r^{v-1}} \leq (c_{41} \cdot r^{c_{42}})^{r^{v-2}} \leq e^{c_{43}r^{v-
 
 This implies that  $r$  is bounded and hence that also in this case  $\mathcal{W}_1$  is finite.  $\square$ 
 
-## References
+### References
 
 - [1] S. CHOWLA: Proof of a conjecture of Julia Robinson. *Norske Vid. Selsk. Forh. (Trondheim)* 34 (1961) 107–109.
 - [2] E. DUBOIS and G. RHIN, Sur la majoration de formes linéaires à coefficients algébriques réels et  $p$ -adiques. Démonstration d'une conjecture de K. Mahler. *C.R. Acad. Sc. Paris* 282, Série A-1211 (1976).

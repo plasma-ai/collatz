@@ -92,9 +92,7 @@ Letting  $p(z) = \sum_R p_R(z)$ ,  $q(z) = \sum_R q_R(z)$ , we have
 
 $$\begin{aligned} (*) \quad & \left( \sum_R p_R(\Omega y) s^{\rho R} \right) \left( \sum_R q_R(y) s^R \right) \\ & = c \left( \sum_R p_R(y) s^R \right) \left( \sum_R q_R(\Omega y) s^{\rho R} \right) + d \left( \sum_R q_R(y) s^R \right) \left( \sum_R q_R(\Omega y) s^{\rho R} \right). \end{aligned}$$
 
-Take the least  $R_i$  and  $R_j$  such that  $p_{R_i}(y) \neq 0$  and  $q_{R_j}(y) \neq 0$ , respectively. We observe that  $R_i = R_j$ . For if  $R_i > R_j$ , then the term with least degree in  $s$  on the left hand side above is  $p_{R_i}(\Omega y) q_{R_j}(y) s^{\rho R_i + R_j}$  and that of the right hand side above is
-
- $dq_{R_j}(y)q_{R_j}(\Omega y)s^{R_j+\rho R_j}$ , a contradiction. In the case  $R_i < R_j$ , we can also deduce a contradiction. Hence  $R_i = R_j$  and comparing the coefficients of the terms of lowest degree in  $s$  of both sides, we have
+Take the least  $R_i$  and  $R_j$  such that  $p_{R_i}(y) \neq 0$  and  $q_{R_j}(y) \neq 0$ , respectively. We observe that  $R_i = R_j$ . For if  $R_i > R_j$ , then the term with least degree in  $s$  on the left hand side above is  $p_{R_i}(\Omega y) q_{R_j}(y) s^{\rho R_i + R_j}$  and that of the right hand side above is $dq_{R_j}(y)q_{R_j}(\Omega y)s^{R_j+\rho R_j}$ , a contradiction. In the case  $R_i < R_j$ , we can also deduce a contradiction. Hence  $R_i = R_j$  and comparing the coefficients of the terms of lowest degree in  $s$  of both sides, we have
 
 $$p_{R_i}(\Omega y)q_{R_i}(y) = cp_{R_i}(y)q_{R_i}(\Omega y) + dq_{R_i}(y)q_{R_i}(\Omega y).$$
 
@@ -146,13 +144,13 @@ Since  $a - d = c a$  and  $c \neq 0$ , we have  $p_{R_j}(y) = a q_{R_j}(y)$ . H
 
 **THEOREM 3.** Suppose that  $f_{ij} \in M$  ( $i = 1, \dots, k, j = 1, \dots, n(i)$ ) satisfy the functional equation
 
-$$\begin{pmatrix} f_{i1}^\tau \\ \vdots \\ \vdots \\ f_{in(i)}^\tau \end{pmatrix} = \begin{pmatrix} a_i & & & & 0 \\ a_{2,1}^{(i)} & a_i & & & \\ \vdots & & \ddots & & \\ a_{n(i),1}^{(i)} & \cdots & a_{n(i),n(i)-1}^{(i)} & a_i \end{pmatrix} \begin{pmatrix} f_{i1} \\ \vdots \\ \vdots \\ f_{in(i)} \end{pmatrix} + \begin{pmatrix} b_{i1} \\ \vdots \\ \vdots \\ b_{in(i)} \end{pmatrix},$$
+$$\begin{pmatrix} f_{i1}^\tau \\ \vdots \\ \vdots \\ f_{in(i)}^\tau \end{pmatrix} = \begin{pmatrix} a_i & & & & 0 \\ a_{21}^{(i)} & a_i & & & \\ \vdots & & \ddots & & \\ a_{n(i)1}^{(i)} & \cdots & a_{n(i)n(i)-1}^{(i)} & a_i \end{pmatrix} \begin{pmatrix} f_{i1} \\ \vdots \\ \vdots \\ f_{in(i)} \end{pmatrix} + \begin{pmatrix} b_{i1} \\ \vdots \\ \vdots \\ b_{in(i)} \end{pmatrix},$$
 
 where  $a_i, a_{si}^{(i)} \in C$ ,  $a_i \neq 0$ ,  $a_{ss-1}^{(i)} \neq 0$  and  $b_{ij} \in L$ . If  $f_{ij}$  ( $i = 1, \dots, k, j = 1, \dots, n(i)$ ) are algebraically dependent over  $L$ , then there exist a nonempty subset  $\{i_1, \dots, i_r\}$  of  $\{1, \dots, k\}$  and nonzero elements  $c_1, \dots, c_r$  of  $C$  such that
 
-$$a_{i_1} = \cdots = a_{i_r}, \quad g = c_1 f_{i_1,1} + \cdots + c_r f_{i_r,1} \in L.$$
+$$a_{i_1} = \cdots = a_{i_r}, \quad g = c_1 f_{i_1 1} + \cdots + c_r f_{i_r 1} \in L.$$
 
-Here  $g$  satisfies  $g^\tau = a_{i_1} g + c_1 b_{i_1,1} + \cdots + c_r b_{i_r,1}$ .
+Here  $g$  satisfies  $g^\tau = a_{i_1} g + c_1 b_{i_1 1} + \cdots + c_r b_{i_r 1}$ .
 
 **PROOF.** We prove the theorem by induction on  $\sum_{i=1}^k n(i)$ . We assume that  $\sum_{i=1}^k n(i) \geq 1$  and that  $f_{ij}$  ( $i = 1, \dots, k, j = 1, \dots, n(i)$ ) are algebraically dependent over  $L$ .
 
@@ -264,9 +262,7 @@ where  $d_1, \dots, d_m$  are not all zero. We can put
 
 $$g = p/q, \quad p \in \bar{C}[z_1, \dots, z_n], \quad q \in C[z_1, \dots, z_n].$$
 
-Let  $f \in C[[z_1, \dots, z_n]]$  be a common denominator of  $f_1, \dots, f_m$ . There exist elements  $\beta_1, \dots, \beta_s$  of  $\bar{C}$  which are linearly independent over  $C$  such that  $d_1, \dots, d_m$  and the
-
-coefficients of  $p$  are linear combinations of  $\beta_1, \dots, \beta_s$  over  $C$ . Comparing the coefficients of  $\beta_i$  in the equality
+Let  $f \in C[[z_1, \dots, z_n]]$  be a common denominator of  $f_1, \dots, f_m$ . There exist elements  $\beta_1, \dots, \beta_s$  of  $\bar{C}$  which are linearly independent over  $C$  such that  $d_1, \dots, d_m$  and the coefficients of  $p$  are linear combinations of  $\beta_1, \dots, \beta_s$  over  $C$ . Comparing the coefficients of  $\beta_i$  in the equality
 
 $$fqf_1d_1 + \dots + fqf_md_m = fp,$$
 
@@ -364,9 +360,9 @@ We note that  $T_\mu(\tau; A^0; b^{(0)}(z)) = \tau_\mu$ . Put
 
 $$V(\tau) = \{Q(t) \in K[t] \mid Q(T(\tau; A^k; y)) = 0 \text{ for any } k \geq 0\}.$$
 
-**PROPOSITION 1.**  *$V(\tau)$  is a prime ideal of  $K[t]$ .*
+PROPOSITION 1.  $V(\tau)$  is a prime ideal of  $K[t]$ .
 
-**PROOF.**  $Q(T(\tau; A^k; y))$  is a linear recurrence with characteristic roots in a torsion free group. Here a linear recurrence is a sequence of the form
+PROOF.  $Q(T(\tau; A^k; y))$  is a linear recurrence with characteristic roots in a torsion free group. Here a linear recurrence is a sequence of the form
 
 $$\sum_{i=1}^q g_i(k) \theta_i^k, \quad k \geq 0,$$
 
@@ -514,7 +510,7 @@ $$\log \|E(\Omega^k \alpha; T(\tau; A^k; b^{(k)}(\alpha)))\| \leq c_5 p \rho^k.$
 
 $$E(\Omega^k \alpha; T(\tau; A^k; b^{(k)}(\alpha))) = P_0(\Omega^k \alpha; T(\tau; A^k; b^{(k)}(\alpha))).$$
 
-Letting  $A^k = (a_{ij}^{(k)})$ , we have  $\|a_{ij}^{(k)}\| \leq c_6^k$ . By the property (II), we obtain  $\|b_i(\Omega^k \alpha)\| \leq c_7^k$  and so
+Letting  $A^k = (a_{ij}^{(k)})$ , we have  $\|a_{ij}^{(k)}\| \leq c_6$ . By the property (II), we obtain  $\|b_i(\Omega^k \alpha)\| \leq c_7^{\rho^k}$  and so
 
 $$\|b_i^{(k)}(\alpha)\| \leq k \prod_{j=0}^{k-1} m(c_6^j c_7^{\rho^j})^m \leq c_8^{\rho^k}.$$
 
@@ -580,7 +576,7 @@ $$0 = f(g_1, \dots, g_n)B(g_1, \dots, g_n) = A(g_1, \dots, g_n).$$
 
 Hence  $P$  must divide  $A$ , a contradiction.
 
-PROOF OF THEOREMS 1 AND 2. Let  $\{f_1(z), \dots, f_s(z)\}$  ( $r \leq s$ ) be a maximal set whose elements are linearly independent over  $K$  modulo  $K(z_1, \dots, z_n)$ . Then  $f_{s+1}(z), \dots, f_m(z)$  are linear combinations over  $K$  modulo  $K(z_1, \dots, z_n)$ . Therefore  $f_1(z), \dots, f_s(z)$  satisfy a functional equation of the form (1) and we may assume  $s=m$  without loss of generality. By Theorem 4,  $f_1(z), \dots, f_m(z)$  are algebraically independent over  $K(z_1, \dots, z_n)$ . Since
+**PROOF OF THEOREMS 1 AND 2.** Let  $\{f_1(z), \dots, f_s(z)\}$  ( $r \leq s$ ) be a maximal set whose elements are linearly independent over  $K$  modulo  $K(z_1, \dots, z_n)$ . Then  $f_{s+1}(z), \dots, f_m(z)$  are linear combinations over  $K$  modulo  $K(z_1, \dots, z_n)$ . Therefore  $f_1(z), \dots, f_s(z)$  satisfy a functional equation of the form (1) and we may assume  $s=m$  without loss of generality. By Theorem 4,  $f_1(z), \dots, f_m(z)$  are algebraically independent over  $K(z_1, \dots, z_n)$ . Since
 
 $$b(z) = f(z) - Af(\Omega z) \in (K[[z_1, \dots, z_n]])^m,$$
 
@@ -606,9 +602,7 @@ Then  $f(x, z), \partial f / \partial x(x, z), \dots, \partial^l f / \partial x^
 
 $$\begin{aligned} f(x, z) &= xf(x, z^d) + z \\ \frac{\partial f}{\partial x}(x, z) &= x \frac{\partial f}{\partial x}(x, z^d) + f(x, z^d) \\ &\vdots \\ \frac{\partial^l f}{\partial x^l}(x, z) &= x \frac{\partial^l f}{\partial x^l}(x, z^d) + l \frac{\partial^{l-1} f}{\partial x^{l-1}}(x, z^d). \end{aligned}$$
 
-Let  $a_1, \dots, a_n$  be distinct nonzero algebraic numbers. By Theorem 3,  $\partial^l f / \partial x^l(a_i, z)$  ( $i = 1, \dots, n, l \geq 0$ ) are algebraically independent over  $C(z)$ , since  $a_1, \dots, a_n$  are distinct and  $f(a_i, z) \notin C(z)$ .  $\Omega = (d)$  and a nonzero algebraic number  $\alpha$  with absolute value less
-
-than 1 satisfy the properties (I)–(IV). Therefore  $\partial^l f / \partial x^l(a_i, \alpha)$  ( $i=1, \dots, n, l \geq 0$ ) are algebraically independent by Theorem 1. Hence we have the following theorem.
+Let  $a_1, \dots, a_n$  be distinct nonzero algebraic numbers. By Theorem 3,  $\partial^l f / \partial x^l(a_i, z)$  ( $i = 1, \dots, n, l \geq 0$ ) are algebraically independent over  $C(z)$ , since  $a_1, \dots, a_n$  are distinct and  $f(a_i, z) \notin C(z)$ .  $\Omega = (d)$  and a nonzero algebraic number  $\alpha$  with absolute value less than 1 satisfy the properties (I)–(IV). Therefore  $\partial^l f / \partial x^l(a_i, \alpha)$  ( $i=1, \dots, n, l \geq 0$ ) are algebraically independent by Theorem 1. Hence we have the following theorem.
 
 **THEOREM 7.** *Let  $d$  be an integer greater than 1,  $\alpha$  a nonzero algebraic number with absolute value less than 1, and  $g(x) = \sum_{k=0}^{\infty} \alpha^k x^k$ . Then  $g(x)$  is an entire function and  $g^{(l)}(a)$  ( $a \in \bar{Q}^\times, l \geq 0$ ) are algebraically independent.*
 

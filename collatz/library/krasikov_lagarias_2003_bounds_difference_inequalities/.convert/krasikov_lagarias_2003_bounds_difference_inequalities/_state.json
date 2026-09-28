@@ -12,18 +12,18 @@
   "source": {
     "name": "krasikov_lagarias_2003_bounds_difference_inequalities.pdf",
     "size": 219192,
-    "mtime_ns": 1790154592684037294,
+    "mtime_ns": 1790582607393654411,
     "pages": 21,
     "sha256": "e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "31a5092aa5274836f0132fedc3376e26def5528c7883aa91356474f76759d514",
+      "stamp": "eef2d1483855d03024a48fec1463b29559020f612e25d2820259b13cd12128f7",
       "sha256": "8fa2613ab823ee609d6cce9db0fda359374543aa4d1c67eed5e0e016d3228ba0"
     },
     "tex": {
-      "stamp": "b48f5e6cfd296873e380e153441754869fc254f85d8b596ae51ffd436e778802",
+      "stamp": "0b043924ab6ccde8fddba38ff77ab216f4bab3a9c6e899c38e044c5f716b1999",
       "sha256": "9e07146597d11b49b8801c387c80a02008d7dca7ba0876bfdd4756748c446d67"
     }
   },

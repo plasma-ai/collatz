@@ -46,9 +46,7 @@ then we have the following result proved independently by Terras [14] and Everet
 
 **Theorem 2.1 (Terras).** *Two positive integers  $n$  and  $m$  have same parity vector of length  $j$  if and only if  $n \equiv m \pmod{2^j}$ .*
 
-An immediate consequence is that every positive integer  $n \leq 2^j$  is uniquely identified by its parity vector  $V_j(n)$ . Hereafter, let  $I(j, q)$  denote the set of positive
-
-integers  $n$  for which there are exactly  $q$  occurrences of 1 in  $V_j(n)$ . Then, from  $I(j, q)$ , we extract the finite subset
+An immediate consequence is that every positive integer  $n \leq 2^j$  is uniquely identified by its parity vector  $V_j(n)$ . Hereafter, let  $I(j, q)$  denote the set of positive integers  $n$  for which there are exactly  $q$  occurrences of 1 in  $V_j(n)$ . Then, from  $I(j, q)$ , we extract the finite subset
 
 $$I_0(j, q) = I(j, q) \cap \{1, 2, 3, \dots, 2^j\}. \quad (3)$$
 
@@ -403,7 +401,7 @@ defined for  $\log \frac{2}{3} < a < \log 2$ , with the moment generating functi
 
 $$M_{RW}(\theta) = \frac{1}{2} \left( 2^\theta + \left( \frac{2}{3} \right)^\theta \right).$$
 
-We give a more simple expression of the rate function in the next lemma<sup>2</sup>.
+We give a more simple expression of the rate function in the next lemma[^2].
 
 **Lemma 4.2.** *Let  $0 < r < 1$ . Then*
 
@@ -420,8 +418,6 @@ Writing the condition
 $$\frac{d}{d\theta} (a\theta - \log M_{RW}(\theta)) \Big|_{\theta=\theta^*} = 0$$
 
 ---
-
-<sup>2</sup> Lemma 4.2 relates the rate function to the binary entropy function. It can be derived directly by using another form of Chernoff's bound for the simple case of a Bernoulli distribution and based on the notion of relative entropy (see, e.g., [2] for this formulation).
 
 leads to the relation
 
@@ -451,15 +447,13 @@ The identities  $\gamma_{BP} = \gamma_{RW} = \gamma_H$  suggest that LBH is in f
 
 ## 5. A random model of uniform distribution
 
-The assumptions made in §2.1 give no indication on the value of the constant  $C$  in LBH. To this end, let us consider a random model<sup>3</sup> where the elements  $n \in I_0(j, q)$  are represented by a set of independent random variables  $\{X_{j,q,i} : i = 1, 2, \dots, \binom{j}{q}\}$  having a continuous uniform distribution on the interval  $[0, 2^j]$ .
+The assumptions made in §2.1 give no indication on the value of the constant  $C$  in LBH. To this end, let us consider a random model[^3] where the elements  $n \in I_0(j, q)$  are represented by a set of independent random variables  $\{X_{j,q,i} : i = 1, 2, \dots, \binom{j}{q}\}$  having a continuous uniform distribution on the interval  $[0, 2^j]$ .
 
 Let  $P(j, q)$  denote the probability that
 
 $$X_{j,q,i} < j^{-C} \cdot 2^{(1-H(r))j} \quad (30)$$
 
 ---
-
-<sup>3</sup> This random model is much more simple than the random walk model [9]. We point out that, in our model, the number of elements in  $I_0(j, q)$  is set to  $\binom{j}{q}$ , whereas, in the random walk model, the number of sequences of length  $j$ , starting from  $\log n$  with  $n \leq 2^j$ , and having  $q$  terms considered as “odd” is a Gaussian random variable with mean  $\binom{j}{q}$ . Yet we expect that those models lead to similar predictions regarding LBH.
 
 where  $i, j, q, r$  are taken such that  $0 \leq q \leq j$  ( $j \neq 0$ ),  $1 \leq i \leq \binom{j}{q}$  and  $r = q/j$ . The value of  $P(j, q)$  obviously does not depend on  $i$ :
 
@@ -485,7 +479,7 @@ One may verify (e.g., by developing the Stirling series to the next order) that 
 
 We infer that  $S(C) < \infty$  if and only if  $C > 3/2$ , by considering the conditional convergence of the Riemann Zeta function on the real line. Thus, almost surely, inequality (30) occurs at most finitely many times when  $C > 3/2$ , as a consequence of the Borel-Cantelli lemma.
 
-This simple model suggests that LBH is likely to be true for any  $C > 3/2$  and all  $j$  sufficiently large. Nevertheless, there is no randomness in the sets  $I_0(j, q)$ , and the previous estimation of the plausible values of  $C$  may be flawed for various reasons<sup>4</sup>:
+This simple model suggests that LBH is likely to be true for any  $C > 3/2$  and all  $j$  sufficiently large. Nevertheless, there is no randomness in the sets  $I_0(j, q)$ , and the previous estimation of the plausible values of  $C$  may be flawed for various reasons[^4]:
 
 - (i) The elements of  $I_0(j, q)$  have a lower bound given by Lemma 2.4 when  $r \leq 1/2$ , and all constant  $C \geq 0$  is admissible in that case.
 - (ii) The values  $\min I_0(j, q)$  and  $\min I_0(j+1, q)$  are often equal, and thus, correlated. For example,
@@ -495,8 +489,6 @@ $$\min I_0(50, 30) = \min I_0(51, 30) = 103.$$
 - (iii) The values  $\min I_0(j, q)$  and  $\min I_0(j, q+1)$  are interdependent when leading to coalescent sequences after a few iterations.
 
 Therefore, it remains plausible that LBH holds for a constant  $C$  lower than  $3/2$ . Yet, the exact value of  $C$  does not matter in most cases, as the first order of the lower bound (9) is the exponential term.
-
-<sup>4</sup> See also [7, p. 153] for a similar discussion on the random walk model.
 
 ## 6. A particular case
 
@@ -587,3 +579,9 @@ The three above  $n_{j,k}$  integers have 22, 854 and 1637 decimal digits, in th
 **E-mail:** olivier.rozier@gmail.com
 
 **Received:** 29 September 2015; **revised:** 28 September 2016
+
+[^2]: Lemma 4.2 relates the rate function to the binary entropy function. It can be derived directly by using another form of Chernoff's bound for the simple case of a Bernoulli distribution and based on the notion of relative entropy (see, e.g., [2] for this formulation).
+
+[^3]: This random model is much more simple than the random walk model [9]. We point out that, in our model, the number of elements in  $I_0(j, q)$  is set to  $\binom{j}{q}$ , whereas, in the random walk model, the number of sequences of length  $j$ , starting from  $\log n$  with  $n \leq 2^j$ , and having  $q$  terms considered as “odd” is a Gaussian random variable with mean  $\binom{j}{q}$ . Yet we expect that those models lead to similar predictions regarding LBH.
+
+[^4]: See also [7, p. 153] for a similar discussion on the random walk model.

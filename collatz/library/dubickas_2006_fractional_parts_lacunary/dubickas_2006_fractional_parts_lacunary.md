@@ -40,9 +40,7 @@ For a rational number  $a > 1$ , the fractional parts  $\{\xi a^n\}$ ,  $n \geq 
 
 **COROLLARY 3.** *If  $a > 1$  is a real number and  $r = 1/(a - 1)$ , then there is a positive number  $\xi$  such that  $\|\xi a^n\| \geq \max((1 - r)/2, (3r + 6)^{-2})$  for every  $n = 0, 1, 2, \dots$ .*
 
-Some special cases of this corollary with sharper bounds (in particular, for  $a = 3/2$ ) have been treated in [21] and [12]. In [11] the best possible version of such inequality was obtained for rational integers  $a$ , See also [8] for another
-
-best possible result for integer  $a > 1$ , where the answer is given in terms of combinatorics on words [18].
+Some special cases of this corollary with sharper bounds (in particular, for  $a = 3/2$ ) have been treated in [21] and [12]. In [11] the best possible version of such inequality was obtained for rational integers  $a$ , See also [8] for another best possible result for integer  $a > 1$ , where the answer is given in terms of combinatorics on words [18].
 
 The first inequality of Theorem 1, namely,  $\{\xi t_n + \nu\} \leq r$  follows from the next theorem.
 
@@ -86,9 +84,7 @@ All results stated in this section will be proved in Section 5.
 
 ### 3. Proof of Theorem 4
 
-Let  $k_0 > \nu$  be an integer. Set  $T_n := t_n \sum_{j=n+1}^{\infty} t_j^{-1}$  for  $n = 0, 1, 2, \dots$  and  $I_0 = [(k_0 - \nu)/t_0, (k_0 - \nu + T_0)/t_0]$ . It is clear that  $\{\zeta t_0 + \nu\} \leq T_0$  for each  $\zeta \in I_0$ . Suppose we have  $n$  closed intervals  $I_{n-1} \subseteq I_{n-2} \subseteq \dots \subseteq I_0$ , where  $I_j = [(k_j - \nu)/t_j, (k_j - \nu + T_j)/t_j]$ ,  $k_j \in \mathbb{Z}$ , such that for each  $\zeta \in I_{n-1}$  the inequality  $\{\zeta t_j + \nu\} \leq T_j$  holds for every  $j = 0, 1, \dots, n - 1$ . We claim that
-
-there is an interval  $I_n = [(k_n - \nu)/t_n, (k_n - \nu + T_n)/t_n] \subseteq I_{n-1}$  with  $k_n \in \mathbb{Z}$ , such that  $\{\zeta t_n + \nu\} \leq T_n$  for each  $\zeta \in I_n$ .
+Let  $k_0 > \nu$  be an integer. Set  $T_n := t_n \sum_{j=n+1}^{\infty} t_j^{-1}$  for  $n = 0, 1, 2, \dots$  and  $I_0 = [(k_0 - \nu)/t_0, (k_0 - \nu + T_0)/t_0]$ . It is clear that  $\{\zeta t_0 + \nu\} \leq T_0$  for each  $\zeta \in I_0$ . Suppose we have  $n$  closed intervals  $I_{n-1} \subseteq I_{n-2} \subseteq \dots \subseteq I_0$ , where  $I_j = [(k_j - \nu)/t_j, (k_j - \nu + T_j)/t_j]$ ,  $k_j \in \mathbb{Z}$ , such that for each  $\zeta \in I_{n-1}$  the inequality  $\{\zeta t_j + \nu\} \leq T_j$  holds for every  $j = 0, 1, \dots, n - 1$ . We claim that there is an interval  $I_n = [(k_n - \nu)/t_n, (k_n - \nu + T_n)/t_n] \subseteq I_{n-1}$  with  $k_n \in \mathbb{Z}$ , such that  $\{\zeta t_n + \nu\} \leq T_n$  for each  $\zeta \in I_n$ .
 
 Note that  $\{\zeta t_n + \nu\} \leq T_n$  if and only if there is an integer  $k_n$  such that  $k_n \leq \zeta t_n + \nu \leq k_n + T_n$ , that is,  $\zeta \in [(k_n - \nu)/t_n, (k_n - \nu + T_n)/t_n] = I_n$ . Clearly,  $I_n \subseteq I_{n-1}$  if and only if  $(k_n - \nu)/t_n \geq (k_{n-1} - \nu)/t_{n-1}$  and  $(k_n - \nu + T_n)/t_n \leq (k_{n-1} - \nu + T_{n-1})/t_{n-1}$ . Setting  $s_n := (k_{n-1} - \nu)t_n/t_{n-1} + \nu$ , we see that these inequalities hold if
 
@@ -114,9 +110,7 @@ We will construct the sequence of closed nested intervals  $I_0, I_1, I_2, \dots
 
 We begin with  $m = 0$ . Note that  $\delta/r < 1/2r < 0.52 < 1 - w$  for  $r \geq 0.97$ . Hence we can take any subinterval of length  $\delta/rt_0 < \delta/rt_{-1}$  of the interval  $[(k_{-1} - \nu)/t_{-1}, (k_{-1} - \nu + 1 - w)/t_{-1}]$  of length  $(1 - w)/t_{-1}$ , where  $k_{-1} > \nu$  is an arbitrary integer.
 
-For the induction step  $m \rightarrow m + 1$ , let us suppose that there exist intervals  $I_m \subset I_{m-1} \subset \dots \subset I_0$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for every  $\zeta \in I_m$  and  $n = -1, 0, 1, \dots, gm - 1$ . It remains to show that there is an interval  $I_{m+1} \subset I_m$  of length  $\delta/rt_{g(m+1)}$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for each  $\zeta \in I_{m+1}$  and  $n = gm, gm + 1, \dots, g(m + 1) - 1$ . Write  $I_m = [v, v']$ . For each
-
- $n \in \{gm, gm + 1, \dots, g(m + 1) - 1\}$ , let  $S_n$  be the set of points of the form  $(k - \nu - w)/t_n$ , where  $k \in \mathbf{Z}$ , in the interval  $[\nu - w/t_n, \nu']$ . There are at most  $1 + w + t_n|I_m|$  such points; at most  $1 + t_n|I_m|$  of them belong to the interval  $I_m$ .
+For the induction step  $m \rightarrow m + 1$ , let us suppose that there exist intervals  $I_m \subset I_{m-1} \subset \dots \subset I_0$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for every  $\zeta \in I_m$  and  $n = -1, 0, 1, \dots, gm - 1$ . It remains to show that there is an interval  $I_{m+1} \subset I_m$  of length  $\delta/rt_{g(m+1)}$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for each  $\zeta \in I_{m+1}$  and  $n = gm, gm + 1, \dots, g(m + 1) - 1$ . Write  $I_m = [v, v']$ . For each $n \in \{gm, gm + 1, \dots, g(m + 1) - 1\}$ , let  $S_n$  be the set of points of the form  $(k - \nu - w)/t_n$ , where  $k \in \mathbf{Z}$ , in the interval  $[\nu - w/t_n, \nu']$ . There are at most  $1 + w + t_n|I_m|$  such points; at most  $1 + t_n|I_m|$  of them belong to the interval  $I_m$ .
 
 Let  $J_n$  be the union of all intervals  $(s, s + w/t_n)$ , where  $s \in S_n$ . For each point  $\zeta$  of  $I_m$  which is outside the union of intervals  $\cup_{n=gm}^{g(m+1)-1} J_n$  we clearly have  $\{\zeta t_n + \nu\} \leq 1 - w$ . So it remains to show that  $I_m - \cup_{n=gm}^{g(m+1)-1} J_n$  contains a closed interval of length  $\delta/rt_{g(m+1)}$ . The sum of lengths of all intervals in  $\cup_{n=gm}^{g(m+1)-1} J_n$  does not exceed
 
@@ -132,9 +126,7 @@ $$\begin{aligned} & \sum_{n=gm}^{g(m+1)-1} (1 + t_n|I_m|) = g + |I_m| \sum_{n=gm
 
 Hence the set  $I_m - \cup_{n=gm}^{g(m+1)-1} J_n$  is an interval from which at most  $g + rt_{g(m+1)}|I_m|$  open intervals are removed. Thus it consists of at most  $1 + g + rt_{g(m+1)}|I_m| = 1 + g + \delta t_{g(m+1)}/t_{gm}$  closed intervals.
 
-We claim that at least one of them is of length  $\geq \delta/rt_{g(m+1)}$ . Clearly, this is the case if  $((1 - gw - \delta)\delta/rt_{gm})/(1 + g + \delta t_{g(m+1)}/t_{gm}) \geq \delta/rt_{g(m+1)}$ , that is,
-
- $t_{g(m+1)}(1 - gw - 2\delta) \geq t_{gm}(1 + g)$ . Using  $t_{g(m+1)}/t_{gm} \geq (1 + r^{-1})^g$  we see that the required inequality holds if
+We claim that at least one of them is of length  $\geq \delta/rt_{g(m+1)}$ . Clearly, this is the case if  $((1 - gw - \delta)\delta/rt_{gm})/(1 + g + \delta t_{g(m+1)}/t_{gm}) \geq \delta/rt_{g(m+1)}$ , that is, $t_{g(m+1)}(1 - gw - 2\delta) \geq t_{gm}(1 + g)$ . Using  $t_{g(m+1)}/t_{gm} \geq (1 + r^{-1})^g$  we see that the required inequality holds if
 
 $$gw + 2\delta + (g + 1)(1 + r^{-1})^{-g} < 1.$$
 
@@ -152,9 +144,7 @@ By an easy computation we see that this inequality holds for every  $r \geq 0.97
 
 By considering the integer base  $b \geq 5$ , we will combine a part of Theorem 5 and a part of Corollary 6 into the following statement:
 
-**THEOREM 9.** *Let  $b \geq 5$  be an integer which is not a square, and let  $u \leq b - [b/(\sqrt{b} - 1)] - 1$  be a fixed non-negative integer. Then the number  $\sqrt{b}$  can be written as a quotient of two positive numbers whose expansions in base  $b$* 
-
-have digits in  $\{u, u + 1, \dots, u + [b/(\sqrt{b} - 1)]\}$  only. Furthermore, there is a positive number  $\xi$  such that  $\{\xi b^{n/2}\} \leq [b/(\sqrt{b} - 1)]/(b - 1)$  for each integer  $n \geq 0$ .
+**THEOREM 9.** *Let  $b \geq 5$  be an integer which is not a square, and let  $u \leq b - [b/(\sqrt{b} - 1)] - 1$  be a fixed non-negative integer. Then the number  $\sqrt{b}$  can be written as a quotient of two positive numbers whose expansions in base  $b$* have digits in  $\{u, u + 1, \dots, u + [b/(\sqrt{b} - 1)]\}$  only. Furthermore, there is a positive number  $\xi$  such that  $\{\xi b^{n/2}\} \leq [b/(\sqrt{b} - 1)]/(b - 1)$  for each integer  $n \geq 0$ .
 
 The last inequality improves the upper bound  $\{\xi b^{n/2}\} \leq (1 + \sqrt{b})/(b - 1)$  which comes from Corollary 2 in case  $[b/(\sqrt{b} - 1)] < 1 + \sqrt{b}$ . (This inequality can be false;  $b = 10$  is the smallest integer which for which this inequality holds.) The proofs of both statements of Theorem 9 are exactly the same as those of Theorem 5 and Corollary 6. By Theorem 1, observing that there is a positive number  $\xi$  such that  $\{\xi b^{n/2} - u/(b - 1)\} \leq 1/(\sqrt{b} - 1)$  for each integer  $n \geq 0$ , one can derive easily that the  $b$ -adic expansions of  $\xi$  and  $\xi\sqrt{b}$  cannot have digits other than  $u, u + 1, \dots, u + [b/(\sqrt{b} - 1)]$ . The details are left to the reader.
 
@@ -162,7 +152,7 @@ The last inequality improves the upper bound  $\{\xi b^{n/2}\} \leq (1 + \sqrt{b
 
 We thus arrive to the following two alternatives. Either the numbers  $\xi$  and  $\xi\sqrt{10}$  have only digits 3, 4, 5, 6 in their decimal expansions or those digits are 2, 3, 4, 5, 6, 7 and at least one of the numbers  $\xi, \xi\sqrt{10}$  is equal to
 
-$$g + 0 \cdot g_1 \dots g_m 272727 \dots = g + \frac{g_1}{10} + \dots + \frac{g_m}{10^m} + \frac{3}{11 \cdot 10^m} = (h + 3/11)10^{-m},$$
+$$g + 0.g_1 \dots g_m 272727 \dots = g + \frac{g_1}{10} + \dots + \frac{g_m}{10^m} + \frac{3}{11 \cdot 10^m} = (h + 3/11)10^{-m},$$
 
 where  $h$  and  $m$  are non-negative integers. In the first case, there is a positive integer  $\xi$  such that  $0.3333 \dots = 1/3 \leq \{\xi 10^{n/2}\} \leq 2/3 = 0.6666 \dots$ , so that  $\|\xi 10^{n/2}\| \geq 1/3$  for each integer  $n \geq 0$ .
 
@@ -226,7 +216,7 @@ ACKNOWLEDGEMENTS. I thank the referee of this paper for careful reading and usef
 4. 4. Akhunzhanov, R. K., Moshchevitin, N. G., *Density modulo 1 of sublacunary sequences*, Math. Notes 77 (2005), 741–750.
 5. 5. Akiyama, S., *Mahler’s Z-number and 3/2 number system*, preprint.
 6. 6. Akiyama, S., Frougny, C., Sakarovitch, J., *On number representation in a rational base* (submitted).
-7. 7. Bugeaud, Y., *Linear mod one transformations and the distribution of fractional parts*  $\{\xi(p/q)^n\}$ , Acta Arith. 114 (2004), 301–311.
+7. 7. Bugeaud, Y., *Linear mod one transformations and the distribution of fractional parts  $\{\xi(p/q)^n\}$* , Acta Arith. 114 (2004), 301–311.
 8. 8. Bugeaud, Y., Dubickas, A., *Fractional parts of powers and Sturmian words*, C.R. Acad. Sci. Paris Ser. I 341 (2005), 69–74.
 9. 9. de Mathan, B., *Numbers contravening a condition in density modulo 1*, Acta Math. Acad. Sci. Hung. 36 (1980), 237–241.
 

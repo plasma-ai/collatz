@@ -1,4 +1,4 @@
-# POWERS OF RATIONALS MODULO 1 AND RATIONAL BASE NUMBER SYSTEMS\*
+## POWERS OF RATIONALS MODULO 1 AND RATIONAL BASE NUMBER SYSTEMS\*
 
 BY
 
@@ -30,7 +30,7 @@ JACQUES SAKAROVITCH
 
 *e-mail: sakarovitch@enst.fr*
 
-## ABSTRACT
+### ABSTRACT
 
 A new method for representing positive integers and real numbers in a rational base is considered. It amounts to computing the digits from right to left, least significant first. Every integer has a unique expansion. The set of expansions of the integers is not a regular language but nevertheless addition can be performed by a letter-to-letter finite right transducer. Every real number has at least one such expansion and a countable infinite number of them have more than one. We explain how these expansions can be approximated and characterize the expansions of reals that have two expansions.
 
@@ -50,11 +50,9 @@ In this paper, we introduce and study a new method for representing positive int
 
 The idea of nonstandard representation systems of numbers is far from being original and there have been extensive studies of these, from a theoretical standpoint as well as for improving computation algorithms. It is worth (briefly) recalling first the main features of these systems in order to clearly put in perspective and in contrast the results we have obtained on rational base systems.
 
-Many nonstandard numeration systems have been considered in the literature: [13, Vol. 2, Chap. 4] or [14, Chap. 7], for instance, give extensive references. Representation in integer base with signed digits was popularized in computer arithmetic by Avizienis [2] and can even be found earlier in a work of Cauchy [4]. When the base is a noninteger real number  $\beta > 1$ , any nonnegative real number is given an expansion on the canonical alphabet  $\{0, 1, \dots, \lfloor \beta \rfloor\}$  by the greedy algorithm of Rényi [21]; a number may have several  $\beta$ -representations on the canonical alphabet, but the greedy one is the greatest in the lexicographical order. The set of greedy  $\beta$ -expansions of numbers of  $[0, 1[$  is shift-invariant, and
+Many nonstandard numeration systems have been considered in the literature: [13, Vol. 2, Chap. 4] or [14, Chap. 7], for instance, give extensive references. Representation in integer base with signed digits was popularized in computer arithmetic by Avizienis [2] and can even be found earlier in a work of Cauchy [4]. When the base is a noninteger real number  $\beta > 1$ , any nonnegative real number is given an expansion on the canonical alphabet  $\{0, 1, \dots, \lfloor \beta \rfloor\}$  by the greedy algorithm of Rényi [21]; a number may have several  $\beta$ -representations on the canonical alphabet, but the greedy one is the greatest in the lexicographical order. The set of greedy  $\beta$ -expansions of numbers of  $[0, 1[$  is shift-invariant, and its closure forms a symbolic dynamical system called the  $\beta$ -**shift**. The properties of the  $\beta$ -shift are well-understood, using the so-called “ $\beta$ -expansion of 1”, see [18, 14].
 
-its closure forms a symbolic dynamical system called the  $\beta$ -**shift**. The properties of the  $\beta$ -shift are well-understood, using the so-called “ $\beta$ -expansion of 1”, see [18, 14].
-
-When  $\beta$  is a Pisot number<sup>1</sup>, the  $\beta$  number system shares many properties with the integer base case: the set of greedy representations is recognizable by a finite automaton; the conversion between two alphabets of digits (in particular addition) is realized by a finite transducer [10].
+When  $\beta$  is a Pisot number[^1], the  $\beta$  number system shares many properties with the integer base case: the set of greedy representations is recognizable by a finite automaton; the conversion between two alphabets of digits (in particular addition) is realized by a finite transducer [10].
 
 In this work, we first define the  $\frac{p}{q}$ -**expansion** of an integer  $N$ : it is a way of writing  $N$  in the  $\frac{p}{q}$  by an algorithm which produces least significant digits first. We prove
 
@@ -66,17 +64,13 @@ By construction, the set  $L_{\frac{p}{q}}$  is prefix-closed and any element ca
 
 **THEOREM 2:** *Every real in  $[0, \omega_{\frac{p}{q}}]$  has exactly one  $\frac{p}{q}$ -expansion, but for an infinite countable subset of reals which have more than one such expansion.*
 
-If  $p \geq 2q - 1$  then no real has more than two  $\frac{p}{q}$ -expansions. It is noteworthy as well that no  $\frac{p}{q}$ -expansion is eventually periodic and thus in particular — and in contrast with the expansion of reals in an integer base — no  $\frac{p}{q}$ -expansion ends with  $0^\omega$  or, which is the same, is finite. This is a very remarkable feature
+If  $p \geq 2q - 1$  then no real has more than two  $\frac{p}{q}$ -expansions. It is noteworthy as well that no  $\frac{p}{q}$ -expansion is eventually periodic and thus in particular — and in contrast with the expansion of reals in an integer base — no  $\frac{p}{q}$ -expansion ends with  $0^\omega$  or, which is the same, is finite. This is a very remarkable feature of the  $\frac{p}{q}$  number system for reals and we explain how the  $\frac{p}{q}$ -expansion of a real number can be computed (in fact, approximated).
 
 ---
 
-<sup>1</sup> An algebraic integer  $> 1$  whose Galois conjugates are all less than 1 in modulus.
-
-of the  $\frac{p}{q}$  number system for reals and we explain how the  $\frac{p}{q}$ -expansion of a real number can be computed (in fact, approximated).
-
 We shall give here two examples of the relations of the  $\frac{p}{q}$ -expansions of reals with other problems in combinatorics and number theory. The first one is the so-called “Josephus problem” in which a certain constant  $K(p)$  is defined (cf. [17, 11, 24]) which is a special case of our constant  $\omega_{\frac{p}{q}}$  (with  $q = p - 1$ ) and this definition yields a new method for computing  $K(p)$ .
 
-The connection with the second problem, namely, the distribution of the powers of a rational number modulo 1 with which we opened this introduction, is even more striking. In order to describe this connection, let us first set the framework of this deeply intriguing problem.<sup>2</sup>
+The connection with the second problem, namely, the distribution of the powers of a rational number modulo 1 with which we opened this introduction, is even more striking. In order to describe this connection, let us first set the framework of this deeply intriguing problem.[^2]
 
 Koksma proved that for almost every real number  $\theta > 1$  the sequence  $\{\theta^n\}$  is uniformly distributed in  $[0, 1]$ , but very few results are known for specific values of  $\theta$ . One of these is that if  $\theta$  is a Pisot number, then the above sequence converges to 0 if we identify  $[0, 1[$  with  $\mathbb{R}/\mathbb{Z}$ .
 
@@ -94,17 +88,15 @@ $$\mathbf{Z}_{\frac{p}{q}}(I) = \left\{ z \in \mathbb{R} : \left\{ z \left( \fra
 
 Mahler’s problem is to ask whether  $\mathbf{Z}_{\frac{3}{2}}([0, \frac{1}{2}])$  is empty or not.
 
-<sup>2</sup> This presentation is based on the introduction of [3]. The fractional part of a number  $x$  is denoted by  $\{x\}$ .
+Mahler’s work has been developed in two directions: the search for subsets  $I$  as large as possible such that  $\mathbf{Z}_{\frac{p}{q}}(I)$  is empty and conversely the search for subsets  $I$  as small as possible such that  $\mathbf{Z}_{\frac{p}{q}}(I)$  is nonempty.
 
-Mahler’s work has been developed in two directions: the search for subsets  $I$  as large as possible such that  $\mathbf{Z}_{\underline{q}}(I)$  is empty and conversely the search for subsets  $I$  as small as possible such that  $\mathbf{Z}_{\underline{q}}(I)$  is nonempty.
-
-Along the first line, remarkable progress has been made by Flatto et al. ([8]) who proved that the set of reals  $s$  such that  $\mathbf{Z}_{\underline{q}}([s, s + \frac{1}{p}])$  is empty, is **dense** in  $[0, 1 - \frac{1}{p}]$ . Recently Bugeaud [3] proved that its complement is of Lebesgue measure 0. Along the other line, Pollington [20] showed that  $\mathbf{Z}_{\frac{3}{2}}([\frac{4}{65}, \frac{61}{65}])$  is nonempty.
+Along the first line, remarkable progress has been made by Flatto et al. ([8]) who proved that the set of reals  $s$  such that  $\mathbf{Z}_{\frac{p}{q}}([s, s + \frac{1}{p}])$  is empty, is **dense** in  $[0, 1 - \frac{1}{p}]$ . Recently Bugeaud [3] proved that its complement is of Lebesgue measure 0. Along the other line, Pollington [20] showed that  $\mathbf{Z}_{\frac{3}{2}}([\frac{4}{65}, \frac{61}{65}])$  is nonempty.
 
 Our contribution to the problem can be seen as an improvement of this last result.
 
-**THEOREM 3:** *If  $p \geq 2q - 1$ , there exists a subset  $Y_{\underline{q}}$  of  $[0, 1[$ , of Lebesgue measure  $\frac{q}{p}$ , such that  $\mathbf{Z}_{\underline{q}}(Y_{\underline{q}})$  is countably infinite.*
+**THEOREM 3:** *If  $p \geq 2q - 1$ , there exists a subset  $Y_{\frac{p}{q}}$  of  $[0, 1[$ , of Lebesgue measure  $\frac{q}{p}$ , such that  $\mathbf{Z}_{\frac{p}{q}}(Y_{\frac{p}{q}})$  is countably infinite.*
 
-The elements of  $\mathbf{Z}_{\underline{q}}(Y_{\underline{q}})$  are indeed the reals which have two  $\frac{p}{q}$ -expansions (cf. Theorem 49) and this is the reason why the consideration of the  $\frac{p}{q}$  number system allowed to make some progress in Mahler’s problem. Coming back to the historical  $3/2$  case, we have
+The elements of  $\mathbf{Z}_{\frac{p}{q}}(Y_{\frac{p}{q}})$  are indeed the reals which have two  $\frac{p}{q}$ -expansions (cf. Theorem 49) and this is the reason why the consideration of the  $\frac{p}{q}$  number system allowed to make some progress in Mahler’s problem. Coming back to the historical  $3/2$  case, we have
 
 **COROLLARY 4:** *The set of positive numbers  $z$  such that*
 
@@ -112,9 +104,7 @@ $$\left\{ z \left( \frac{3}{2} \right)^n \right\} \in [0, 1/3[ \cup [2/3, 1[ \qu
 
 *is countably infinite.*
 
-It is noteworthy that the expansion ‘computed’ by Mahler for his  $Z$ -numbers happens to be exactly one of our  $\frac{3}{2}$ -expansions — if it exists. Another way to state Corollary 4 is the following. Let us denote by  $\|x\|$  the distance between  $x$  and the closest integer. Corollary 4 assures that there are (infinitely many) positive numbers  $x$  such that  $\|x(3/2)^n\| < 1/3$  for  $n = 0, 1, \dots$ . This is to be compared with a recent result of Dubickas [6] who showed that  $\|x(3/2)^n\| < 0.238117\dots (n = 0, 1, \dots)$  implies that  $x = 0$  — hence extending his result [5] on the distribution of  $\{x\alpha^n\}$  which works basically for any algebraic number  $\alpha$ . Though there is a distance between  $1/3$  and  $0.238117\dots$ , we expect that our  $Y_{\underline{q}}$  is minimal in the sense that for any proper subset  $X$  of  $Y_{\underline{q}}$  which is a finite union of half open intervals,  $\mathbf{Z}_{\underline{q}}(X)$  is empty, an even stronger statement than Mahler’s conjecture (cf. (17) at the very end of this paper). Further study on
-
-the connection between Mahler's problem and  $\frac{2}{q}$  number system is carried out in [1].
+It is noteworthy that the expansion ‘computed’ by Mahler for his  $Z$ -numbers happens to be exactly one of our  $\frac{3}{2}$ -expansions — if it exists. Another way to state Corollary 4 is the following. Let us denote by  $\|x\|$  the distance between  $x$  and the closest integer. Corollary 4 assures that there are (infinitely many) positive numbers  $x$  such that  $\|x(3/2)^n\| < 1/3$  for  $n = 0, 1, \dots$ . This is to be compared with a recent result of Dubickas [6] who showed that  $\|x(3/2)^n\| < 0.238117\dots (n = 0, 1, \dots)$  implies that  $x = 0$  — hence extending his result [5] on the distribution of  $\{x\alpha^n\}$  which works basically for any algebraic number  $\alpha$ . Though there is a distance between  $1/3$  and  $0.238117\dots$ , we expect that our  $Y_{\frac{p}{q}}$  is minimal in the sense that for any proper subset  $X$  of  $Y_{\frac{p}{q}}$  which is a finite union of half open intervals,  $\mathbf{Z}_{\frac{p}{q}}(X)$  is empty, an even stronger statement than Mahler’s conjecture (cf. (17) at the very end of this paper). Further study on the connection between Mahler's problem and  $\frac{2}{q}$  number system is carried out in [1].
 
 \*
 
@@ -126,17 +116,13 @@ We have introduced and studied here a fascinating object which can be seen from 
 
 The **length** of a word  $w$  is equal to the length of the **sequence**  $w$  and is denoted by  $|w|$ . The set of words on  $A$  of length  $n$  (resp., of length smaller than or equal to  $n$ ) is denoted by  $A^n$  (resp.,  $A^{\leq n}$ ); the concatenation of  $w$  repeated  $n$  times is denoted by  $w^n$ . A word  $u$  is a **factor** of a word  $w$  if there exist words  $x$  and  $y$  such that  $w = xuy$ . If  $x$  (resp.,  $y$ ) is the empty word, then  $u$  is a **prefix** (resp., a **suffix**) of  $w$ . A subset of  $A^*$  is **prefix-closed** (resp., **suffix-closed**) if it contains all prefixes (resp., all suffixes) of any of its elements.
 
-Let us suppose that  $A$  is ordered by a **total** order written  $\leq$ , which is rather natural as our alphabets are subsets of  $\mathbb{N}$  or  $\mathbb{Z}$ . The set  $A^*$  is totally ordered by the **radix order**  $\preceq$  defined as follows<sup>3</sup>:  $v \prec w$  if  $|v| < |w|$ , or  $|v| = |w|$  and there exist letters  $a < b$  such that  $v = uav'$  and  $w = ubw'$ . The set  $A^*$  is also totally ordered by the **lexicographic order**  $\sqsubseteq$  defined as follows:  $v \sqsubseteq w$  if  $v$  is a prefix of  $w$ , or there exist letters  $a < b$  such that  $v = uav'$  and  $w = ubw'$ . The radix order is a well order whereas the lexicographic order is not (if  $A$  has more than one letter). Both orders coincide for pair of words of equal length.
+Let us suppose that  $A$  is ordered by a **total** order written  $\leq$ , which is rather natural as our alphabets are subsets of  $\mathbb{N}$  or  $\mathbb{Z}$ . The set  $A^*$  is totally ordered by the **radix order**  $\preceq$  defined as follows[^3]:  $v \prec w$  if  $|v| < |w|$ , or  $|v| = |w|$  and there exist letters  $a < b$  such that  $v = uav'$  and  $w = ubw'$ . The set  $A^*$  is also totally ordered by the **lexicographic order**  $\sqsubseteq$  defined as follows:  $v \sqsubseteq w$  if  $v$  is a prefix of  $w$ , or there exist letters  $a < b$  such that  $v = uav'$  and  $w = ubw'$ . The radix order is a well order whereas the lexicographic order is not (if  $A$  has more than one letter). Both orders coincide for pair of words of equal length.
 
-An **infinite word** over  $A$  is an infinite sequence of elements of  $A$ . In this work, infinite words can be indexed by positive, or negative, integers, depending on the context; in both cases, we denote by  $A^{\mathbb{N}}$  the set of infinite words on  $A$ 
+An **infinite word** over  $A$  is an infinite sequence of elements of  $A$ . In this work, infinite words can be indexed by positive, or negative, integers, depending on the context; in both cases, we denote by  $A^{\mathbb{N}}$  the set of infinite words on  $A$ and whenever it is possible we denote infinite words by bold letters. The prefix of length  $n$  of **a** is denoted **a**<sub>[n]</sub>, but its  $n$ -th letter is more lightly written  $a_n$ .
 
 ---
 
-<sup>3</sup> It is easier to describe the nonreflexive part of the order.
-
-and whenever it is possible we denote infinite words by bold letters. The prefix of length  $n$  of **a** is denoted **a**<sub>[n]</sub>, but its  $n$ -th letter is more lightly written  $a_n$ .
-
-The **lexicographic order** is defined on  $A^{\mathbb{N}}$  as follows: **a**  $\sqsubset$  **b** if there exist letters  $a < b$  such that **a** =  $u a a'$  and **b** =  $u b b'$ . An infinite word is said to be **eventually periodic** if it is of the form  $u v^\omega = u v v v v v \dots$  where  $u$  and  $v$  belong to  $A^*$ .
+The **lexicographic order** is defined on  $A^{\mathbb{N}}$  as follows: **a**  $\sqsubset$  **b** if there exist letters  $a < b$  such that **a** =  $u a a'$  and **b** =  $u b b'$ . An infinite word is said to be **eventually periodic** if it is of the form  $u v^{\omega} = u v v v v v \dots$  where  $u$  and  $v$  belong to  $A^*$ .
 
 The set  $A^{\mathbb{N}}$  is equipped with the distance  $\delta$  defined by: if **a** =  $(a_n)_{n \in \mathbb{N}}$  and **b** =  $(b_n)_{n \in \mathbb{N}}$ , then  $\delta(a, b) = 2^{-r}$  if **a**  $\neq$  **b** and  $r = \min\{n : a_n \neq b_n\}$ , and  $\delta(a, b) = 0$  if **a** = **b**. The topology on the set  $A^{\mathbb{N}}$  is then the product topology (of the discrete topology on  $A$ ), and it makes  $A^{\mathbb{N}}$  a compact metric space.
 
@@ -158,9 +144,7 @@ For more definitions and results on automata theory the reader is referred to [7
 
 Second, we shall consider automata where the outgoing arrows are labeled, with pairs of the form  $(\varepsilon, h)$ ; this means that if a path in  $\mathcal{A}$  from  $i$  in  $I$  to  $t$  in  $T$  is labeled with  $(f, g)$  and if the outgoing arrow from  $t$  is labeled with  $(\varepsilon, h)$ , then  $f$  is associated with  $g$  by the relation realized by  $\mathcal{A}$ .
 
-Finally, the label of a path has been implicitly understood as the concatenation **from left to right** of the label of transitions that constitute the path. But one could consider automata which read (and write) words **from right to left**; we call them **right automata**, or **right transducers**. An example of a transducer with these two further characteristics is the one shown at Figure 2 that
-
-realizes the addition in the binary system or, more precisely, the conversion of representations written in the digit alphabet  $\{0, 1, 2\}$  into representations written in the classical binary alphabet  $\{0, 1\}$ .
+Finally, the label of a path has been implicitly understood as the concatenation **from left to right** of the label of transitions that constitute the path. But one could consider automata which read (and write) words **from right to left**; we call them **right automata**, or **right transducers**. An example of a transducer with these two further characteristics is the one shown at Figure 2 that realizes the addition in the binary system or, more precisely, the conversion of representations written in the digit alphabet  $\{0, 1, 2\}$  into representations written in the classical binary alphabet  $\{0, 1\}$ .
 
 Figure 2. The converter from  $\{0, 1, 2\}^*$  in the binary system.
 
@@ -182,9 +166,7 @@ $$\pi: D^{\mathbb{Z}} \longrightarrow \mathbb{R}, \quad \mathbf{d} = (d_i)_{k \g
 
 ### 3. Representation of the integers
 
-3.1. THE MODIFIED DIVISION ALGORITHM AND THE  $\frac{p}{q}$  NUMBER SYSTEM. Let  $p > q \geq 1$  be two co-prime integers. Let  $N$  be any positive integer; let us write
-
- $N_0 = N$  and, for  $i \geq 0$ , write
+3.1. THE MODIFIED DIVISION ALGORITHM AND THE  $\frac{p}{q}$  NUMBER SYSTEM. Let  $p > q \geq 1$  be two co-prime integers. Let  $N$  be any positive integer; let us write $N_0 = N$  and, for  $i \geq 0$ , write
 
 $$(1) \quad qN_i = pN_{i+1} + a_i$$
 
@@ -192,7 +174,7 @@ where  $a_i$  is the remainder of the division of  $qN_i$  by  $p$ , and thus be
 
 $$(2) \quad N = \sum_{i=0}^k \frac{a_i}{q} \left( \frac{p}{q} \right)^i.$$
 
-We will say that the word  $a_k \cdots a_0$ , computed from  $N$  from right to left, that is to say least significant digit first, is a  $\frac{p}{q}$ -representation of  $N$ . Since we will show that this representation is unique in Theorem 1, it will be called **the  $\frac{p}{q}$ -expansion** of  $N$  and written  $\langle N \rangle_{\frac{p}{q}}$ . By convention, the  $\frac{p}{q}$ -expansion of 0 is the empty word  $\varepsilon$ .
+We will say that the word  $a_k \cdots a_0$ , computed from  $N$  from right to left, that is to say least significant digit first, is a  $\frac{p}{q}$ -**representation** of  $N$ . Since we will show that this representation is unique in Theorem 1, it will be called **the  $\frac{p}{q}$ -expansion** of  $N$  and written  $\langle N \rangle_{\frac{p}{q}}$ . By convention, the  $\frac{p}{q}$ -expansion of 0 is the empty word  $\varepsilon$ .
 
 *Example 1:* Let  $p = 3$  and  $q = 2$ , then  $A = \{0, 1, 2\}$  — this will be our main running example. Table 1 gives the  $\frac{3}{2}$ -expansions of the eleven first non negative integers.
 
@@ -235,9 +217,7 @@ It is not true that  $\pi$  is injective on the whole  $A^*$  since for any  $u$
 
 THEOREM 1: *Every nonnegative integer  $N$  has a  $\frac{p}{q}$ -expansion which is an integer representation. It is the unique finite  $\frac{p}{q}$ -representation of  $N$ .*
 
-*Proof.* Let  $a_{k-1} \cdots a_0$  be the  $\frac{p}{q}$ -expansion given to  $N$  by the MD algorithm, and suppose that there exists another **finite** representation of  $N$  in the system  $U$ ,
-
-of the form  $e_{\ell-1}e_{\ell-2}\cdots e_0e_{-1}\cdots e_{-m}$  with  $e_{-m} \neq 0$ . Then
+*Proof.* Let  $a_{k-1} \cdots a_0$  be the  $\frac{p}{q}$ -expansion given to  $N$  by the MD algorithm, and suppose that there exists another **finite** representation of  $N$  in the system  $U$ , of the form  $e_{\ell-1}e_{\ell-2}\cdots e_0e_{-1}\cdots e_{-m}$  with  $e_{-m} \neq 0$ . Then
 
 $$q\left(\frac{p}{q}\right)^m N = \sum_{i=-m}^{\ell} e_i \left(\frac{p}{q}\right)^{m+i} = \sum_{i=0}^k a_i \left(\frac{p}{q}\right)^{m+i}$$
 
@@ -255,7 +235,7 @@ Let  $n$  and  $k$  be natural integers and let us denote by  $RC_k(n)$  the set
 
 $$RC_k(n) = \{w \in A^{\leq k} : \langle n \rangle_{\frac{p}{q}} w \in L_{\frac{p}{q}}\}.$$
 
-LEMMA 6: *Let  $n$  and  $m$  be two nonnegative integers. A word  $w$  of length  $k$  belongs to both  $RC_k(n)$  and  $RC_k(m)$  if and only if  $n$  and  $m$  are congruent modulo  $q^k$  and in this case  $RC_k(n) = RC_k(m)$ . That is:*
+LEMMA 6: Let  $n$  and  $m$  be two nonnegative integers. A word  $w$  of length  $k$  belongs to both  $RC_k(n)$  and  $RC_k(m)$  if and only if  $n$  and  $m$  are congruent modulo  $q^k$  and in this case  $RC_k(n) = RC_k(m)$ . That is:
 
 $$\left\{ \langle n \rangle_{\frac{p}{q}} w \in L_{\frac{p}{q}} \text{ and } \langle m \rangle_{\frac{p}{q}} w \in L_{\frac{p}{q}} \right\} \Rightarrow n \equiv m \pmod{q^k} \Rightarrow RC_k(n) = RC_k(m).$$
 
@@ -287,7 +267,7 @@ Lemma 8 will be used in the sequel to show that the closure of  $L_{\mathbb{Z}}$
 
 **PROPOSITION 10:** *For every integer  $k$  and every word  $w$  in  $A^k$ , there exists a unique integer  $n$ ,  $0 \leq n < p^k$  such that  $w$  is the suffix of length  $k$  of the  $\mathbb{Z}_q$ -expansion of all integers  $m$  congruent to  $n$  modulo  $p^k$ .*
 
-*Proof.* Given any integer  $n = n_0$ , the repetition  $k$  times of the division<sup>4</sup> (1) yields
+*Proof.* Given any integer  $n = n_0$ , the repetition  $k$  times of the division[^4] (1) yields
 
 $$(4) \quad q^k n_0 = p^k n_k + q^k \pi(a_{k-1} a_{k-2} \cdots a_0).$$
 
@@ -307,13 +287,9 @@ The main feature of the “Pascaline”, the famous adding machine invented by y
 
 Think of the Pascal machine as a series — virtually extending infinitely to the left — of wheels with a dial in front of each wheel and every dial is marked with  $p$  digits. The original Pascaline used 10 digits, from 0 to 9, since young Pascal was counting in base 10, but any  $p$  will be as good. Let us take  $p = 3$  as in our running example for the remaining of this description; the digits are 0, 1 and 2. There is an arm, attached to the wheel and moving in front of the corresponding dial.
 
-And let us consider the machine as Pascal designed it, but somewhat turned into a clock. In the beginning, every arm is vertical and points to 0. Imagine that at every second the rightmost wheel moves by one unit: the arm passes in front of 1, 2, 0 again, 1, 2, etc. When that arm comes to 0 again, the arm of the second wheel goes to 1, and so on. After  $n$  seconds, one reads on the machine a
+And let us consider the machine as Pascal designed it, but somewhat turned into a clock. In the beginning, every arm is vertical and points to 0. Imagine that at every second the rightmost wheel moves by one unit: the arm passes in front of 1, 2, 0 again, 1, 2, etc. When that arm comes to 0 again, the arm of the second wheel goes to 1, and so on. After  $n$  seconds, one reads on the machine a certain word written on the alphabet  $A = \{0, 1, 2\}$  which is exactly the writing of  $n$  in base 3 — if we forget all the 0's on the left — and conversely every word  $w$  of  $A^*$  appears exactly once, at time  $\pi(w)$ , where  $\pi(w)$  is the number whose writing in base 3 is  $w$ .
 
 ---
-
-<sup>4</sup> If  $n$  is large enough, this amounts to the first  $k$  steps of the MD algorithm. Otherwise,  $n_i = 0$  and  $a_i = 0$  for  $i$  greater than a certain  $j$  and this is not, strictly speaking, the MD algorithm.
-
-certain word written on the alphabet  $A = \{0, 1, 2\}$  which is exactly the writing of  $n$  in base 3 — if we forget all the 0's on the left — and conversely every word  $w$  of  $A^*$  appears exactly once, at time  $\pi(w)$ , where  $\pi(w)$  is the number whose writing in base 3 is  $w$ .
 
 Imagine now that the machine is so to speak “boosted” and that every quantum of rotation of the wheels is 2 units instead of 1: the rightmost wheel goes every second from 0 to 2, from 2 to 1, from 1 to 0, etc. and every time the arm of one wheel passes in front of 0 of its dial — whether it stops there or not — it sends an impulse to the next wheel to the left that makes it moving by 2 units.
 
@@ -409,7 +385,7 @@ And finally:
 
 In particular, it follows:
 
-**COROLLARY 19:**  $\forall n \in \mathbb{N} \quad \mathbf{d} = \mathbf{md}(n) \iff \tau_d(n) = \left\lceil \frac{p}{q}n \right\rceil$ .
+**COROLLARY 19:**  $\forall n \in \mathbb{N} \ \mathbf{d} = \mathbf{md}(n) \iff \tau_d(n) = \left\lceil \frac{p}{q}n \right\rceil$ .
 
 Figure 5. The tree  $T_{\frac{3}{2}}$ , the tree  $I_{\frac{3}{2}}$  in grey and double edge.
 
@@ -442,7 +418,7 @@ The infinite word  $\mathbf{t}_{\mathbb{Q}}$  is the maximal element with respec
 
 Example 2: For  $\frac{p}{q} = \frac{3}{2}$ ,
 
-$$\mathbf{t}_{\frac{3}{2}} = 2 \ 1 \ 2 \ 2 \ 1 \ 1 \ 1 \ 2 \ 2 \ 1 \ 2 \ 1 \ 1 \ 2 \ 2 \ 1 \ 2 \ 1 \ 1 \ 2 \ 2 \ 1 \ \dots$$
+$$\mathbf{t}_{\frac{3}{2}} = 2 \ 1 \ 2 \ 2 \ 1 \ 1 \ 1 \ 2 \ 2 \ 1 \ 2 \ 1 \ 1 \ 2 \ 2 \ 1 \ 2 \ 1 \ 1 \ 2 \ 1 \ 2 \ 1 \ \dots$$
 
 $$\text{and} \quad \mathbf{g}_{\frac{3}{2}} = 1 \ 0 \ 1 \ 0 \ 0 \ 0 \ 1 \ 0 \ 1 \ 0 \ 0 \ 1 \ 1 \ 0 \ 1 \ 0 \ 0 \ 1 \ 1 \ 0 \ \dots$$
 
@@ -502,9 +478,7 @@ $$(11) \quad \omega_{\frac{p}{q}} = \pi(\cdot, \mathbf{t}_{\frac{p}{q}}) \quad \
 
 and Lemma 28 implies:  $\gamma_{\frac{p}{q}} = \pi(\cdot, 0 \mathbf{t}_{\frac{p}{q}}) = \frac{q}{p} \omega_{\frac{p}{q}}$ . The next property is a kind of a converse of Lemma 28 but a bit more technical.
 
-LEMMA 29: *Suppose  $q \geq 2$  and let  $k$  and  $r$  be two integers,  $k > \frac{q-1}{p-q}$  and  $r = \left\lceil \frac{q-2}{p-q} \right\rceil$ . Let  $n$  be any non negative integer and  $u$  and  $v$  two words of the*
-
-same length  $\ell$  such that  $\pi(u) = n$  and  $\pi(v) = n + k$ . Then
+LEMMA 29: *Suppose  $q \geq 2$  and let  $k$  and  $r$  be two integers,  $k > \frac{q-1}{p-q}$  and  $r = \left\lceil \frac{q-2}{p-q} \right\rceil$ . Let  $n$  be any non negative integer and  $u$  and  $v$  two words of the* same length  $\ell$  such that  $\pi(u) = n$  and  $\pi(v) = n + k$ . Then
 
 $$\pi(\cdot v w(n + k)) - \pi(\cdot u w(n)) \geq \left(\frac{q}{p}\right)^{\ell+r} \omega_{\frac{p}{q}}.$$
 
@@ -569,11 +543,9 @@ Remark 32: Still in the case where  $p \geq 2q - 1$ , then for every  $k \geq 1$
 
 The definition of the sequence  $G_k$  and the computation of  $\gamma_{\frac{p}{q}}$  have been developed not only because they are important for the description of  $T_{\frac{p}{q}}$  but also as they relate to a classical problem in combinatorics.
 
-Inspired by the so-called “Josephus problem”, Odlyzko and Wilf consider, for a real  $\alpha > 1$ , the iterates of the function  $f(x) = \lceil \alpha x \rceil$ :  $f_0 = 1$  and  $f_{n+1} = \lceil \alpha f_n \rceil$  for  $n \geq 0$ . They show (in [17]) that in the cases where  $\alpha \geq 2$ , or  $\alpha = 2 - 1/q$  for
+Inspired by the so-called “Josephus problem”, Odlyzko and Wilf consider, for a real  $\alpha > 1$ , the iterates of the function  $f(x) = \lceil \alpha x \rceil$ :  $f_0 = 1$  and  $f_{n+1} = \lceil \alpha f_n \rceil$  for  $n \geq 0$ . They show (in [17]) that in the cases where  $\alpha \geq 2$ , or  $\alpha = 2 - 1/q$  for some integer  $q \geq 2$ , then there exists a constant  $H(\alpha)$  such that  $f_n = \lfloor H(\alpha)\alpha^n \rfloor$  for all  $n \geq 0$ .
 
 Figure 6. Another view on  $T_{\frac{3}{2}}$  (with four more levels)
-
-some integer  $q \geq 2$ , then there exists a constant  $H(\alpha)$  such that  $f_n = \lfloor H(\alpha)\alpha^n \rfloor$  for all  $n \geq 0$ .
 
 Thus, we obtain the same result as in [17] for any rational  $\alpha = \frac{p}{q}$ , with  $p \geq 2q - 1$ , and we find  $H(\frac{p}{q}) = \frac{p}{q} \gamma_{\frac{p}{q}} = \omega_{\frac{p}{q}}$ . Our method does not yield an “independent” way of computing this constant, as was called for in [17], but the  $\frac{p}{q}$ -expansion of  $\omega_{\frac{p}{q}}$  gives at least an easy algorithm.
 
@@ -661,9 +633,9 @@ $$\{0, \dots, q - 1\} \cap \{p - q, \dots, p - 1\} = \{q - 1\}$$
 
 reduced to one letter, since  $p - q = q - 1$ . Contradiction, since no  $\frac{p}{q}$ -expansion is eventually periodic. ■
 
-**Remark 39:** In contrast with the classical representations of reals, the finite prefixes of a  $\frac{p}{q}$ -expansion of a real number, completed by zeroes, are not  $\frac{p}{q}$ -expansions of real numbers (though they can be given a value by the function  $\pi$  of course), that is to say, if a non empty word  $w$  is in  $L_{\frac{p}{q}}$ , then the word  $w 0^\omega$  does not belong to  $W_{\frac{p}{q}}$ .
+*Remark 39:* In contrast with the classical representations of reals, the finite prefixes of a  $\frac{p}{q}$ -expansion of a real number, completed by zeroes, are not  $\frac{p}{q}$ -expansions of real numbers (though they can be given a value by the function  $\pi$  of course), that is to say, if a non empty word  $w$  is in  $L_{\frac{p}{q}}$ , then the word  $w 0^\omega$  does not belong to  $W_{\frac{p}{q}}$ .
 
-5.2. THE COMPANION  $\frac{p}{q}$ -REPRESENTATION AND THE CO-CONVERTER. A feature of the  $\frac{p}{q}$ -expansion of the integers is that it is computed ‘least significant digit first’, that is, from right to left. This is quite a reasonable process for integers, and becomes problematic when it comes to the reals and to the computation from right to left of a representation which is infinite to the right.<sup>5</sup> This difficulty is somewhat overcome with the definition of another  $\frac{p}{q}$ -representation for the reals; it can be computed with any prescribed precision (provided we can compute in  $\mathbb{Q}$  with the same precision) and somehow from left to right. The price we have to pay for this is that we use a larger alphabet of digits, containing **negative digits**, exactly in the same way as the Avizienis representation of reals which uses negative digits and allows to perform addition from left to right (cf. [2]).
+5.2. THE COMPANION  $\frac{p}{q}$ -REPRESENTATION AND THE CO-CONVERTER. A feature of the  $\frac{p}{q}$ -expansion of the integers is that it is computed ‘least significant digit first’, that is, from right to left. This is quite a reasonable process for integers, and becomes problematic when it comes to the reals and to the computation from right to left of a representation which is infinite to the right.[^5] This difficulty is somewhat overcome with the definition of another  $\frac{p}{q}$ -representation for the reals; it can be computed with any prescribed precision (provided we can compute in  $\mathbb{Q}$  with the same precision) and somehow from left to right. The price we have to pay for this is that we use a larger alphabet of digits, containing **negative digits**, exactly in the same way as the Avizienis representation of reals which uses negative digits and allows to perform addition from left to right (cf. [2]).
 
 Let  $\psi: \mathbb{R}_+ \rightarrow \mathbb{Z}$  be the function defined by:
 
@@ -685,7 +657,7 @@ $$\varphi(x) = \mathbf{c} = c_1 c_2 \cdots c_n \cdots \quad \text{with} \quad c_
 
 is called the **companion  $\frac{p}{q}$ -representation** of  $x$ .
 
-<sup>5</sup> As W. Allen said: “The infinite is pretty far, especially towards the end.”
+---
 
 Figure 7. The function  $\psi$ If  $q = 1$ ,  $c_n$  is precisely the  $n$ -th digit after the radix point in the expansion of  $x$  in base  $p$ . An obvious computation yields, with the notation of Definition 41,
 
@@ -727,9 +699,7 @@ If  $p \geq 2q - 1$ , the interesting case which we have already considered,  $\
 
 Figure 8. The transducer that converts the companion representation into a  $\frac{p}{q}$ -expansion.
 
-The computation of the companion representation is the first step of the “algorithm” for the computation of  $\frac{p}{q}$ -expansions of the real numbers. Let  $x$  be
-
-in  $[0, \omega_q]$ , and let  $\mathbf{c}$  be its companion representation. Let  $n$  be a fixed (large) positive integer and  $v = c_1 \cdots c_n$  be the prefix of length  $n$  of  $\mathbf{c}$ . When  $v$  is read from right to left by the converter  $\mathcal{C}_C$ , which is the transposed of  $\mathcal{A}_q$ , and taking a state  $s$  as initial state, the output is a word  $f^{(s)}$  of length  $n$  on the alphabet  $A$  and which depends upon  $s$ . The maximal common prefix of all these words  $f^{(s)}$  is the beginning of all the  $\frac{p}{q}$ -expansions of  $x$ .
+The computation of the companion representation is the first step of the “algorithm” for the computation of  $\frac{p}{q}$ -expansions of the real numbers. Let  $x$  be in  $[0, \omega_q]$ , and let  $\mathbf{c}$  be its companion representation. Let  $n$  be a fixed (large) positive integer and  $v = c_1 \cdots c_n$  be the prefix of length  $n$  of  $\mathbf{c}$ . When  $v$  is read from right to left by the converter  $\mathcal{C}_C$ , which is the transposed of  $\mathcal{A}_q$ , and taking a state  $s$  as initial state, the output is a word  $f^{(s)}$  of length  $n$  on the alphabet  $A$  and which depends upon  $s$ . The maximal common prefix of all these words  $f^{(s)}$  is the beginning of all the  $\frac{p}{q}$ -expansions of  $x$ .
 
 To get longer prefixes one has to make the computation again with an  $n'$  larger than  $n$ , but it is not possible to know in advance how large this  $n'$  has to be in order to get a better approximation.
 
@@ -789,9 +759,7 @@ It is indeed a direct consequence of the following:
 
 **THEOREM 49:** *Let  $p \geq 2q - 1$ . A positive real  $z$  belongs to  $\mathbf{Z}_{\mathbb{R}}(Y_{\mathbb{R}})$  if and only if  $q$   $z$  has two  $\frac{p}{q}$ -expansions.*
 
-*Proof.* From Proposition 45 follows that a real  $x$  has two  $\frac{p}{q}$ -expansions if and only if, there exists  $N > 0$  such that for any  $n > N$ ,  $c_n = \psi(x(\frac{p}{q})^{n-1})$  belongs
-
-to  $C_2$ , and by Lemma 46, if, and only if,
+*Proof.* From Proposition 45 follows that a real  $x$  has two  $\frac{p}{q}$ -expansions if and only if, there exists  $N > 0$  such that for any  $n > N$ ,  $c_n = \psi(x(\frac{p}{q})^{n-1})$  belongs to  $C_2$ , and by Lemma 46, if, and only if,
 
 $$\left\{ \left( \frac{p}{q} \right)^{n-1} \frac{x}{q} \right\} \in \bigcup_{0 \leq c \leq q-1} \left[ \frac{1}{p} k_c, \frac{1}{p} (k_c + 1) \right] = Y_{\frac{p}{q}}$$
 
@@ -850,3 +818,13 @@ Furthermore, under the assumption that  $z$  is a Z-number, Mahler computes an '
 - [24] R. Stephan, *On a sequence related to the Josephus problem*, <http://arxiv.org/abs/math.C0/0305348> (2003).
 - [25] T. Vijayaraghavan, *On the fractional parts of the powers of a number, I*, Journal of the London Mathematical Society **15** (1940), 159–160.
 - [26] E. Weisstein, *Power fractional parts, from MathWorld*, <http://mathworld.wolfram.com/PowerFractionalParts.html>
+
+[^1]: An algebraic integer  $> 1$  whose Galois conjugates are all less than 1 in modulus.
+
+[^2]: This presentation is based on the introduction of [3]. The fractional part of a number  $x$  is denoted by  $\{x\}$ .
+
+[^3]: It is easier to describe the nonreflexive part of the order.
+
+[^4]: If  $n$  is large enough, this amounts to the first  $k$  steps of the MD algorithm. Otherwise,  $n_i = 0$  and  $a_i = 0$  for  $i$  greater than a certain  $j$  and this is not, strictly speaking, the MD algorithm.
+
+[^5]: As W. Allen said: “The infinite is pretty far, especially towards the end.”

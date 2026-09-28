@@ -12,18 +12,18 @@
   "source": {
     "name": "beresnevich_leong_2017_inhomogeneous_shifted.pdf",
     "size": 192982,
-    "mtime_ns": 1790154592536215203,
+    "mtime_ns": 1790582607027186621,
     "pages": 15,
     "sha256": "471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "35cf8162f3a0e7caccc682ba70436266739dc850b81264ad1be4c47563cf6c07",
+      "stamp": "13b7e92d07f19f8ea1e2bb61ab7d9845c022bed7b752dddb05bff16c872423ca",
       "sha256": "b6f1105c6484ebc2693231d0c406e4d9ca539572e77cad147de68b635dccdbbb"
     },
     "tex": {
-      "stamp": "ee796c7702ec55528aaa9ad11d03ea2aa51e476ba89d268aba7162c91c1a65af",
+      "stamp": "ef2ed568ccf34a591f675fbc620b135aa2b82a96ae9a0c74a89255fd184786fd",
       "sha256": "749bf7de1e02c248b4da7380d4941152eb255e0cfcee270422e76fa80254d1c8"
     }
   },

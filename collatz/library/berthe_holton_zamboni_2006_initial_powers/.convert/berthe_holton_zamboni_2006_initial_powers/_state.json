@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:43.442497Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:23:32.987309Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "bca2d51099f36018f8aca602d79b56826b870f6b0dea052cdb15999b3a86040f",
+  "seed_sha256": "75927a1d70e2548d7f230cceb7e0da4f258e301c2e7743b1cb924fe701231c14",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "berthe_holton_zamboni_2006_initial_powers.pdf",
     "size": 318900,
-    "mtime_ns": 1790154592542138737,
+    "mtime_ns": 1790582607040468162,
     "pages": 27,
     "sha256": "1884429470f3349cda18aee0fa485eac4f0c15ae221209ad322f8e964f8b2993",
     "invalidated": false
@@ -29,20 +29,20 @@
       "chars": 61701,
       "sha256": "538ea4324872e5eec4d8260011b6c55d93bd6ae36176159673e0a2c9ca8bd5a2",
       "notes": null,
-      "similarity": 0.5281949560782091,
+      "similarity": 0.5283179258314739,
       "tokens": 13999
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:23:32.987309Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 100.417,
+      "pages": 27,
+      "chars": 71856,
+      "sha256": "1a6aeb4eb78e572d454c29fc5d3c3222dfd91b0538627b25b33817c815164b5b",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8283579369418625,
+      "tokens": 13595
     },
     "marker": {
       "timestamp": "2026-09-23T10:47:44.020027Z",
@@ -53,7 +53,7 @@
       "chars": 72095,
       "sha256": "3c9f926fb8c451b0902133dcf2496aa92eb713fd2a4681d504226163fed20f10",
       "notes": null,
-      "similarity": 0.8088863367189463,
+      "similarity": 0.8087855297157622,
       "tokens": 13649
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:40:32.099089Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:57.011876Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 77.886,
+      "seconds": 109.313,
       "pages": 27,
-      "chars": 73615,
-      "sha256": "bca2d51099f36018f8aca602d79b56826b870f6b0dea052cdb15999b3a86040f",
+      "chars": 73599,
+      "sha256": "75927a1d70e2548d7f230cceb7e0da4f258e301c2e7743b1cb924fe701231c14",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 13939
+      "tokens": 13941
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:21.253831Z",
@@ -89,7 +89,7 @@
       "chars": 76855,
       "sha256": "c1244660becde00c305d7db5cac0fa26ca589bb489a2c46c03cf9de95721d2ab",
       "notes": null,
-      "similarity": 0.348145285935085,
+      "similarity": 0.3482334758144365,
       "tokens": 17504
     },
     "opendataloader": {
@@ -101,7 +101,7 @@
       "chars": 52165,
       "sha256": "ffa0221c0ddd0a1c1e2c5e3c139b861003bcdcd91694e1fc1cc055642b559e22",
       "notes": null,
-      "similarity": 0.5297467674343637,
+      "similarity": 0.5298710601719198,
       "tokens": 13724
     },
     "pymupdf": {
@@ -113,7 +113,7 @@
       "chars": 76401,
       "sha256": "c6d0ce3b37f54e3758be2638275650dc19b9caae3154955a5617489fc37ca6ed",
       "notes": null,
-      "similarity": 0.40311737759533584,
+      "similarity": 0.4032243671733246,
       "tokens": 19535
     }
   },

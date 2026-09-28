@@ -28,11 +28,11 @@ Using probability methods, Wirsing [6] proved that there exists a sequence  $Q$ 
 
 #### REFERENCES
 
-1. 1. J.-M. Deshouillers, Sur la Constante de Šnirel'man, *Séminaire Delange-Pisot-Poitou* 1975/76, pp. G16-01–G16-06, Paris, 1976.
+1. 1. J.-M. Deshouillers, Sur la Constante de Šnirel'man, Séminaire Delange-Pisot-Poitou 1975/76, pp. G16-01–G16-06, Paris, 1976.
 2. 2. L.-K. Hua, Introduction to Number Theory, Springer-Verlag, Berlin, 1982.
-3. 3. G. J. Rieger, Über eine Verallgemeinerung des Waringschen Problems, *Math. Zeit.*, 58 (1953) 281–283.
-4. 4. L. G. Shnirel'man, Ob Additivikh Svoistvakh Chisel (On Additive Properties of Numbers), *Izv. Donskovo Politekh Inst.*, 14 (1930), 3–27.
-5. 5. R. C. Vaughan, On the Estimation of Schnirelman's Constant, *J. Reine Angew. Math.*, 290 (1977), 93–108.
+3. 3. G. J. Rieger, Über eine Verallgemeinerung des Waringschen Problems, Math. Zeit., 58 (1953) 281–283.
+4. 4. L. G. Shnirel'man, Ob Additivikh Svoistvakh Chisel (On Additive Properties of Numbers), Izv. Donskovo Politekh Inst., 14 (1930), 3–27.
+5. 5. R. C. Vaughan, On the Estimation of Schnirelman's Constant, J. Reine Angew. Math., 290 (1977), 93–108.
 6. 6. E. Wirsing, Thin Subbases, preprint.
 
 ---
@@ -41,7 +41,7 @@ Using probability methods, Wirsing [6] proved that there exists a sequence  $Q$ 
 
 I. KOREC and Š. ZNÁM
 
-*MFF University of Komensky, Bratislava, Czechoslovakia*
+MFF University of Komensky, Bratislava, Czechoslovakia
 
 Let  $N^+$  be the set of all positive integers. For an  $x$  from  $N^+$  put
 

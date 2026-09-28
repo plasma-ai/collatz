@@ -30,7 +30,7 @@ $$\sigma(x) = \begin{cases} \frac{x}{2} & \text{if } x \text{ is even} \\ \frac{
 
 *Key words and phrases.* 3x+1 problem, conjugacy, Collatz problem.
 
-Lagarias [4] proved that  $T$  is conjugate to  $\sigma$  with conjugacy *the parity vector map*<sup>1</sup>  $\Phi^{-1} : \mathbb{Z}_2 \rightarrow \mathbb{Z}_2$  defined by  $\Phi^{-1}(x) = \sum_{k=0}^{\infty} (T^k(x) \bmod 2) \cdot 2^k$  where
+Lagarias [4] proved that  $T$  is conjugate to  $\sigma$  with conjugacy *the parity vector map*[^1]  $\Phi^{-1} : \mathbb{Z}_2 \rightarrow \mathbb{Z}_2$  defined by  $\Phi^{-1}(x) = \sum_{k=0}^{\infty} (T^k(x) \bmod 2) \cdot 2^k$  where
 
 $$a \bmod 2 = \begin{cases} 0 & \text{if } a \text{ is even} \\ 1 & \text{if } a \text{ is odd} \end{cases}.$$
 
@@ -56,15 +56,11 @@ The purpose of this paper is to describe some relationships between the map  $\O
 
 Let  $x \in \mathbb{Z}_2$ . It can be expressed uniquely as a 0,1-valued infinite sequence  $x_0 x_1 x_2 x_3 \dots$  where  $x_k = (\sigma^k(x) \bmod 2)$  so that  $x = \sum_{k=0}^{\infty} x_k \cdot 2^k$ . We refer to this sequence as the *binary representation* of  $x$ .
 
-Let  $\mathbb{Q}_{odd}$  be the set of rational numbers which have an odd denominator in reduced fraction form<sup>2</sup>. The elements of  $\mathbb{Q}_{odd}$  are ordered by the usual relation  $<$  on  $\mathbb{Q} \subseteq \mathbb{R}$ . It is well known that  $\mathbb{Q}_{odd}$  is isomorphic to the subring of  $\mathbb{Z}_2$  consisting of those 2-adic integers whose binary representation is eventually periodic, i.e. those which are eventually cyclic for  $\sigma$ . Since  $T$  and  $\sigma$  are conjugate and conjugacies map eventually cyclic points to eventually cyclic points, the parity vector of  $x$  is rational if and only if  $x$  is eventually cyclic for  $T$ . Furthermore, as eventually cyclic elements  $x$  satisfy  $T^k(x) = T^j(x)$  for some  $k, j$  with  $k \neq j$ , they are the root of a linear polynomial with rational coefficients and so must be rational. Thus  $\Phi(\mathbb{Q}_{odd}) \subseteq \mathbb{Q}_{odd}$ .
+Let  $\mathbb{Q}_{odd}$  be the set of rational numbers which have an odd denominator in reduced fraction form[^2]. The elements of  $\mathbb{Q}_{odd}$  are ordered by the usual relation  $<$  on  $\mathbb{Q} \subseteq \mathbb{R}$ . It is well known that  $\mathbb{Q}_{odd}$  is isomorphic to the subring of  $\mathbb{Z}_2$  consisting of those 2-adic integers whose binary representation is eventually periodic, i.e. those which are eventually cyclic for  $\sigma$ . Since  $T$  and  $\sigma$  are conjugate and conjugacies map eventually cyclic points to eventually cyclic points, the parity vector of  $x$  is rational if and only if  $x$  is eventually cyclic for  $T$ . Furthermore, as eventually cyclic elements  $x$  satisfy  $T^k(x) = T^j(x)$  for some  $k, j$  with  $k \neq j$ , they are the root of a linear polynomial with rational coefficients and so must be rational. Thus  $\Phi(\mathbb{Q}_{odd}) \subseteq \mathbb{Q}_{odd}$ .
 
 The binary representations of  $\Phi^{-1}(x)$ ,  $\sigma(x)$ , and  $V(x)$ , can be easily described as follows:  $\Phi^{-1}(x) = y_0 y_1 y_2 y_3 \dots$  where  $y_k = (T^k(x) \bmod 2)$  for all  $k \in \mathbb{N}$ ,  $\sigma(x) = x_1 x_2 x_3 \dots$ , and  $V(x) = x_0^* x_1^* x_2^* x_3^* \dots$  where  $0^* = 1$  and  $1^* = 0$ . Thus the binary representation of  $\Phi^{-1}(x)$  is obtained from the  $T$ -orbit of  $x$  by replacing each term with its value  $\bmod 2$ , the shift map removes the leading binary digit of  $x$ , and  $V$  maps  $x$  to the 2-adic integer whose binary representation is the one's complement of the binary representation of  $x$ .
 
 Consequently the autoconjugacy  $\Omega$  can be thought of in this way:  $\Omega$  maps a 2-adic integer  $x$  to the unique 2-adic integer  $\Omega(x)$  whose parity vector is the one's complement of the parity vector of  $x$ . In other words, all corresponding terms in the  $T$ -orbits of  $x$  and  $\Omega(x)$  have opposite parity.
-
-<sup>1</sup>The map  $\Phi^{-1}$  is called  $Q_\infty$  in [4]
-
-<sup>2</sup> $\mathbb{Q}_{odd}$  is called  $\mathbb{Q}[(2)]$  in [5].
 
 **Example 1.** The  $T$ -orbit of  $-11/3$  is
 
@@ -207,11 +203,9 @@ and
 
 $$\begin{aligned} & \Omega(\{-17, -25, -37, -55, -82, -41, -61, -91, -136, -68, -34\}) \\ &= \{ \frac{5296}{1967}, \frac{2648}{1967}, \frac{1324}{1967}, \frac{662}{1967}, \frac{331}{1967}, \frac{1480}{1967}, \frac{740}{1967}, \frac{370}{1967}, \frac{185}{1967}, \frac{1261}{1967}, \frac{2875}{1967} \}. \end{aligned}$$
 
-The key idea behind the proofs of most of these results is that the sizes of the elements in the  $T$ -orbit of a rational number are restricted by the limiting ratio of odd elements to all elements in the finite initial subsequences of the orbit. More precisely, let  $x \in \mathbb{Q}_{odd}$  and  $n \in \mathbb{N}^+$ . Define  $\kappa_n(x) = \sum_{i=0}^{n-1} (T^i(x) \text{ Mod } 2)$ , i.e.  $\kappa_n(x)$  is the number of ones in the first  $n$  digits of the parity vector of  $x$ .<sup>3</sup> Since the parity vector of  $\Omega(x)$  is the one's complement of the parity vector of  $x$ , we have the following obvious but useful relationship
+The key idea behind the proofs of most of these results is that the sizes of the elements in the  $T$ -orbit of a rational number are restricted by the limiting ratio of odd elements to all elements in the finite initial subsequences of the orbit. More precisely, let  $x \in \mathbb{Q}_{odd}$  and  $n \in \mathbb{N}^+$ . Define  $\kappa_n(x) = \sum_{i=0}^{n-1} (T^i(x) \text{ Mod } 2)$ , i.e.  $\kappa_n(x)$  is the number of ones in the first  $n$  digits of the parity vector of  $x$ .[^3] Since the parity vector of  $\Omega(x)$  is the one's complement of the parity vector of  $x$ , we have the following obvious but useful relationship
 
 $$(2.1) \quad \kappa_n(x) + \kappa_n(\Omega(x)) = n.$$
-
-<sup>3</sup> $\kappa_n(x)$  is called  $N^*(n)$  in [4].
 
 Dividing this by  $n$  gives us
 
@@ -581,3 +575,9 @@ URL: <http://www.scranton.edu/~monks>
 DEPARTMENT OF MATHEMATICS, UNIVERSITY OF SCRANTON, SCRANTON, PA USA 18510
 
 E-mail address: yazinskij2@scranton.edu
+
+[^1]: The map  $\Phi^{-1}$  is called  $Q_\infty$  in [4]
+
+[^2]: $\mathbb{Q}_{odd}$  is called  $\mathbb{Q}[(2)]$  in [5].
+
+[^3]: $\kappa_n(x)$  is called  $N^*(n)$  in [4].

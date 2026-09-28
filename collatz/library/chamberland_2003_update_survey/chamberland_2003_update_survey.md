@@ -55,9 +55,7 @@ $$F(x) = \frac{3x+1}{2^{m(3x+1)}}$$
 
 where  $m(x)$  equals the number of factors of 2 contained in  $3x+1$ . While working with  $F$  allows one to work only on the odd positive integers, the variability of  $m$  seems to prohibit any substantial analysis.
 
-This survey reflects the author's view of how work on this problem can be structured. I owe a huge debt to Jeff Lagarias and Günther Wirsching for the important work they have done in bringing this problem forward. The paper of Lagarias[45](1985) thoroughly catalogued earlier results, made copious
-
-connections, and developed many new lines of attack; it has justly become the classical reference for this problem. Wirsching's book [87](1998) begins with a strong survey, followed by several chapters of his own noteworthy analysis. Lagarias has also maintained an annotated bibliography [48](1998) of work on this problem, another valuable resource. This current survey would have been much more difficult to write in the absence of these significant contributions.
+This survey reflects the author's view of how work on this problem can be structured. I owe a huge debt to Jeff Lagarias and Günther Wirsching for the important work they have done in bringing this problem forward. The paper of Lagarias[45](1985) thoroughly catalogued earlier results, made copious connections, and developed many new lines of attack; it has justly become the classical reference for this problem. Wirsching's book [87](1998) begins with a strong survey, followed by several chapters of his own noteworthy analysis. Lagarias has also maintained an annotated bibliography [48](1998) of work on this problem, another valuable resource. This current survey would have been much more difficult to write in the absence of these significant contributions.
 
 This survey is not meant to be exhaustive, but rather is complementary to the work of Lagarias and Wirsching. Where I believed there was significant new work in a given area, I included earlier contributions for the sake of completeness. Some areas which have not seen recent development, such as the interesting work connected to functional equations, cellular automata, and the origin of the problem, have not been mentioned; the reader may consult Wirsching's book [87](1998).
 
@@ -71,9 +69,7 @@ The structure of the positive integers forces any orbit of  $T$  to iterate to o
 
 The  $3x + 1$  Problem claims that option 1 occurs in all cases. Oliveira e Silva[61, 62](1999,2000) proved that this holds for all numbers  $n < 100 \times 2^{50} \approx 1.12 \times 10^{17}$ . This was accomplished with two 133MHz and two 266MHz DEC Alpha computers and using 14.4 CPU years. This computation ended in April 2000. Roosendaal[65](2003) claims to have improved this to  $n = 195 \times 2^{50} \approx 2.19 \times 10^{17}$ . His calculations continue, with the aid of many others in this distributed-computer project.
 
-The record for proving the non-existence of non-trivial cycles is that any such cycle must have length no less than 272,500,658. This was derived with
-
-the help of numerical results like those in the last paragraph coupled with the theory of continued fractions – see a section 5 for more on cycles.
+The record for proving the non-existence of non-trivial cycles is that any such cycle must have length no less than 272,500,658. This was derived with the help of numerical results like those in the last paragraph coupled with the theory of continued fractions – see a section 5 for more on cycles.
 
 There is a natural algorithm for checking that all numbers up to some  $N$  iterate to one. First, check that every positive integer up to  $N - 1$  iterates to one, then consider the iterates of  $N$ . Once the iterates go below  $N$ , you are done. For this reason, one considers the so-called *stopping time* of  $n$ , that is, the number of steps needed to iterate below  $n$  :
 
@@ -93,15 +89,13 @@ $$\sigma(27) = 59, \quad \sigma_\infty(27) = 111, \quad h(27) = 9232.$$
 
 The orbit of 27 is depicted in Figure 1.
 
-Roosendaal[65](2003) has computed various “records” for these functions<sup>1</sup>. Various results about consecutive numbers with the same height are catalogued by Wirsching[87, pp.21–22](1998).
+Roosendaal[65](2003) has computed various “records” for these functions[^1]. Various results about consecutive numbers with the same height are catalogued by Wirsching[87, pp.21–22](1998).
 
 ## 2.1 Stopping Time
 
 The natural algorithm mentioned earlier can be rephrased: the  $3x + 1$  problem is true if and only if every positive integer has a finite stopping time. Terras[77,
 
 ---
-
-<sup>1</sup>Roosendaal has different names for these functions, and he applies them to the map  $C(x)$ .
 
 Figure 1: Orbit starting at 27.
 
@@ -125,9 +119,7 @@ Not surprisingly, results of a probabilistic nature abound concerning these  $3x
 
 $$\sum_{i=1}^{\infty} [1 + 2i + i \log_2 3] \frac{c_i}{2^{[i \log_2 3]}} \approx 9.477955$$
 
-where  $c_i$  is the number of sequences containing  $3/2$  and  $1/2$  with exactly  $i/3/2$ 's such that the product of the whole sequence is less than 1, but the product
-
-of any initial sequence is greater than 1. Note that this formula bypasses the pesky “+1”, perhaps justified asymptotically. This seems to be borne out in Wagon’s numerical testing of stopping times for odd numbers up to  $n = 10^9$ , which matches well with the approximation given above.
+where  $c_i$  is the number of sequences containing  $3/2$  and  $1/2$  with exactly  $i/3/2$ 's such that the product of the whole sequence is less than 1, but the product of any initial sequence is greater than 1. Note that this formula bypasses the pesky “+1”, perhaps justified asymptotically. This seems to be borne out in Wagon’s numerical testing of stopping times for odd numbers up to  $n = 10^9$ , which matches well with the approximation given above.
 
 ## 2.2 Total Stopping Time
 
@@ -191,9 +183,7 @@ For pictorial representations of stopping times for an extension of  $T$ , see D
 
 The topic of stopping times is intricately linked with the *Collatz tree* or *Collatz graph*, the directed graph whose vertices are predecessors of one via the map  $T$ . It is depicted in Figure 2.3.
 
-The structure of the Collatz graph has attracted some attention. Andaloro[4](2002) studied results about the connectedness of subsets of the Collatz graph. Urvoy[79](2000)
-
-proved that the Collatz graph is non-regular, in the sense that it does not have a decidable monadic second order theory; this is related to the work of Conway mentioned in Section 4.
+The structure of the Collatz graph has attracted some attention. Andaloro[4](2002) studied results about the connectedness of subsets of the Collatz graph. Urvoy[79](2000) proved that the Collatz graph is non-regular, in the sense that it does not have a decidable monadic second order theory; this is related to the work of Conway mentioned in Section 4.
 
 Instead of analyzing how fast iterates approach one, one may consider the set of numbers which approach a given number  $a$ , that is, the *predecessor set of  $a$* :
 
@@ -241,9 +231,7 @@ Wirsching proves the implication
 
 $$\liminf_{n \rightarrow \infty} \frac{s_n(a)}{\beta^n} > 0 \implies Z_a(x) \geq C \left(\frac{x}{a}\right)^{\log_2 \beta} \text{ for some constant } C > 0 \text{ and large } x.$$
 
-Since  $e_l(k, a)$  depends on  $a$  only through its residue class to modulo  $3^l$ , Wirsching considers the functions  $e_l(k, \cdot)$  whose domain is  $\mathbf{Z}_3$ , the group of 3-adic integers. Since  $e_l(k, a) = 0$  whenever  $l \geq 1$  and  $3|a$ , the set  $\{e_l(k, \cdot) : l \geq 1, k \geq 0\}$  is a family of functions on the compact topological group  $\mathbf{Z}_3^*$  of invertible 3-adic integers. This application of 3-adic integers to the  $3x + 1$  Problem was first seen in Wirsching[86](1994), and similar analysis was also done by Applegate
-
-and Lagarias[8](1995). The functions  $e_l(k, \cdot)$  are integrable with respect to  $\mathbf{Z}_3^*$ 's unique normalized Haar measure, yielding the 3-adic average
+Since  $e_l(k, a)$  depends on  $a$  only through its residue class to modulo  $3^l$ , Wirsching considers the functions  $e_l(k, \cdot)$  whose domain is  $\mathbf{Z}_3$ , the group of 3-adic integers. Since  $e_l(k, a) = 0$  whenever  $l \geq 1$  and  $3|a$ , the set  $\{e_l(k, \cdot) : l \geq 1, k \geq 0\}$  is a family of functions on the compact topological group  $\mathbf{Z}_3^*$  of invertible 3-adic integers. This application of 3-adic integers to the  $3x + 1$  Problem was first seen in Wirsching[86](1994), and similar analysis was also done by Applegate and Lagarias[8](1995). The functions  $e_l(k, \cdot)$  are integrable with respect to  $\mathbf{Z}_3^*$ 's unique normalized Haar measure, yielding the 3-adic average
 
 $$\bar{e}_l(k) := \int_{\mathbf{Z}_3^*} e_l(k, a) da = \frac{1}{2 \cdot 3^{l-1}} \begin{pmatrix} k+l \\ l \end{pmatrix}.$$
 
@@ -273,9 +261,7 @@ for some  $q_m$  such that  $1 \leq q_m \leq 2^{k_1+k_2+\dots+k_m}$ . Moreover,
 
 $$F^{(k_1)} F^{(k_2)} \dots F^{(k_m)}(\sigma^{(k_1, k_2, \dots, k_m, \epsilon)}) = \{6 \cdot (3^m p + r) + \delta\}$$
 
-for some  $r$  and  $\delta$  satisfying  $1 \leq r \leq 3^m$ ,  $\delta = \pm 1$ . Results in this spirit may be found in Andrei *et al.*[5](2000) and Kuttler[44](1994). Sinai uses this result
-
-to obtain some distributional information regarding trajectories of  $F$ . Let  $1 \leq m \leq M$ ,  $x_0 \in \square$  and
+for some  $r$  and  $\delta$  satisfying  $1 \leq r \leq 3^m$ ,  $\delta = \pm 1$ . Results in this spirit may be found in Andrei *et al.*[5](2000) and Kuttler[44](1994). Sinai uses this result to obtain some distributional information regarding trajectories of  $F$ . Let  $1 \leq m \leq M$ ,  $x_0 \in \square$  and
 
 $$\omega\left(\frac{m}{M}\right) = \frac{\log(F^{(m)}(x_0)) - \log(x_0) + m(2\log 2 - \log 3)}{\sqrt{M}}.$$
 
@@ -293,17 +279,13 @@ in which every power of 3 appears up to  $3^k$ . For a fixed  $k$ , each  $n$  h
 
 ## 4 Reduction to Residue Classes and Other Sets
 
-Once one is convinced that the  $3x+1$  problem is true, a natural approach is to find subsets  $S \subset \mathbf{Z}^+$  such that proving the conjecture on  $S$  implies it is true on  $\mathbf{Z}^+$ . It is obvious this holds if  $S = \{x : x \equiv 3 \pmod{4}\}$  since numbers in the other residue classes decrease after one or two iterations. Puddu[63](1986) and Cadogan[19](1984) showed that this works if  $S = \{x : x \equiv 1 \pmod{4}\}$ . The work of Böhm and Sontacchi[14](1978) implies that  $m$  odd  $T$ -iterates of  $x$ 
+Once one is convinced that the  $3x+1$  problem is true, a natural approach is to find subsets  $S \subset \mathbf{Z}^+$  such that proving the conjecture on  $S$  implies it is true on  $\mathbf{Z}^+$ . It is obvious this holds if  $S = \{x : x \equiv 3 \pmod{4}\}$  since numbers in the other residue classes decrease after one or two iterations. Puddu[63](1986) and Cadogan[19](1984) showed that this works if  $S = \{x : x \equiv 1 \pmod{4}\}$ . The work of Böhm and Sontacchi[14](1978) implies that  $m$  odd  $T$ -iterates of  $x$ equals  $(3/2)^m(x+1) - 1$ , hence odds must eventually become even. Coupling this with the dynamics of integers in  $\mathbf{Z}_4$  (see Figure 3b) implies both  $S = \{x : x \equiv 1 \pmod{4}\}$  and  $S = \{x : x \equiv 2 \pmod{4}\}$  are sufficient. Similarly, Figure 3a indicates  $S = \{x : x \equiv 1 \pmod{3}\}$  or  $S = \{x : x \equiv 2 \pmod{3}\}$  suffice. Andaloro[3](2000) has improved these to  $S = \{x : x \equiv 1 \pmod{16}\}$ . All of these sets have an easily computed positive density, the lowest being Andaloro's set  $S$  at 1/16. Korec and Znam[40](1987) significantly improve this by showing the sufficiency of the set  $S = \{x : x \equiv a \pmod{p^n}\}$  where  $p$  is an odd prime,  $a$  is a primitive root mod  $p^2$ ,  $p \nmid a$ , and  $n \in \mathbf{Z}^+$ . This set has density  $p^{-n}$  which can be made arbitrarily small. In a similar vein, Yang[88](1998) proved the sufficiency of the set
 
 Figure 3: Dynamics of Integers (a) mod 3 and (b) mod 4.
 
-equals  $(3/2)^m(x+1) - 1$ , hence odds must eventually become even. Coupling this with the dynamics of integers in  $\mathbf{Z}_4$  (see Figure 3b) implies both  $S = \{x : x \equiv 1 \pmod{4}\}$  and  $S = \{x : x \equiv 2 \pmod{4}\}$  are sufficient. Similarly, Figure 3a indicates  $S = \{x : x \equiv 1 \pmod{3}\}$  or  $S = \{x : x \equiv 2 \pmod{3}\}$  suffice. Andaloro[3](2000) has improved these to  $S = \{x : x \equiv 1 \pmod{16}\}$ . All of these sets have an easily computed positive density, the lowest being Andaloro's set  $S$  at 1/16. Korec and Znam[40](1987) significantly improve this by showing the sufficiency of the set  $S = \{x : x \equiv a \pmod{p^n}\}$  where  $p$  is an odd prime,  $a$  is a primitive root mod  $p^2$ ,  $p \nmid a$ , and  $n \in \mathbf{Z}^+$ . This set has density  $p^{-n}$  which can be made arbitrarily small. In a similar vein, Yang[88](1998) proved the sufficiency of the set
-
 $$\left\{ n : n \equiv 3 + \frac{10}{3}(4^k - 1) \pmod{2^{2k+2}} \right\}$$
 
-for any fixed  $k \in \mathbf{Z}^+$ . Korec and Znam also claim to have a sufficient set with density zero, but details were not provided. To this end, a recent result of Monks[57](2002) is noteworthy. The last section showed how difficult it is to find a usable closed form expression for  $T^{(k)}(x)$ . If the “+1” was omitted from the iterations, this would yield  $T^{(k)}(x) = 3^m x/2^k$ , where  $m$  is the number of odd terms in the first  $k$  iterations of  $x$ . Monks[57](2002) has proven that there are infinitely many “linear versions” of the  $3x + 1$  problem. An example given
-
-is the map
+for any fixed  $k \in \mathbf{Z}^+$ . Korec and Znam also claim to have a sufficient set with density zero, but details were not provided. To this end, a recent result of Monks[57](2002) is noteworthy. The last section showed how difficult it is to find a usable closed form expression for  $T^{(k)}(x)$ . If the “+1” was omitted from the iterations, this would yield  $T^{(k)}(x) = 3^m x/2^k$ , where  $m$  is the number of odd terms in the first  $k$  iterations of  $x$ . Monks[57](2002) has proven that there are infinitely many “linear versions” of the  $3x + 1$  problem. An example given is the map
 
 $$R(n) = \begin{cases} \frac{1}{11}n & \text{if } 11|n \\ \frac{136}{15}n & \text{if } 15|n \text{ and } NOTA \\ \frac{5}{17}n & \text{if } 17|n \text{ and } NOTA \\ \frac{4}{5}n & \text{if } 5|n \text{ and } NOTA \\ \frac{26}{21}n & \text{if } 21|n \text{ and } NOTA \\ \frac{7}{13}n & \text{if } 13|n \text{ and } NOTA \\ \frac{1}{7}n & \text{if } 7|n \text{ and } NOTA \\ \frac{33}{4}n & \text{if } 4|n \text{ and } NOTA \\ \frac{5}{2}n & \text{if } 2|n \text{ and } NOTA \\ 7n & \text{otherwise} \end{cases}$$
 
@@ -323,9 +305,7 @@ $$\sum_{x \in \Omega_{even}} x = \sum_{x \in \Omega_{odd}} x + |\Omega_{odd}|.$$
 
 This was noted by Chamberland[21](1999) and Monks[57](2002).
 
-Using modular arithmetic, Figure 3 indicates the dynamics of integers under  $T$  both in  $\mathbf{Z}_3$  and  $\mathbf{Z}_4$ . Since no cycles may have all of its elements of the form
-
- $0 \bmod 3$ ,  $0 \bmod 4$ , or  $3 \bmod 4$ , the figures imply that no integer cycles (except  $\{0\}$ ) have elements of the form  $0 \bmod 3$ . Also, the number of terms in a cycle congruent to  $1 \bmod 4$  equals the number congruent to  $2 \bmod 4$ . This analysis was presented by Chamberland[21](1999).
+Using modular arithmetic, Figure 3 indicates the dynamics of integers under  $T$  both in  $\mathbf{Z}_3$  and  $\mathbf{Z}_4$ . Since no cycles may have all of its elements of the form $0 \bmod 3$ ,  $0 \bmod 4$ , or  $3 \bmod 4$ , the figures imply that no integer cycles (except  $\{0\}$ ) have elements of the form  $0 \bmod 3$ . Also, the number of terms in a cycle congruent to  $1 \bmod 4$  equals the number congruent to  $2 \bmod 4$ . This analysis was presented by Chamberland[21](1999).
 
 An early cycles result concerns a special class of  $T$ -cycles called circuits. A *circuit* is a cycle which may be written as  $k$  odd elements followed by  $l$  even elements. Davison[27](1976) showed that there is a one-to-one correspondence between circuits and solutions  $(k, l, h)$  in positive integers such that
 
@@ -351,15 +331,13 @@ Eliahou uses this in conjunction with the Diophantine approximation of  $\log_2 
 
 $$|\Omega| = 301994a + 17087915b + 85137581c$$
 
-where  $a, b, c$  are nonnegative integers,  $b \geq 1$  and  $ac = 0$ . Similar results were found by Chisala[22](1994) and Halbeisen and Hungerbühler[35](1997). This
-
-approach was pushed the farthest by Tempkin and Arteaga[75](1997). They tighten the relations in (2) and use a better lower bound on  $m$  to obtain
+where  $a, b, c$  are nonnegative integers,  $b \geq 1$  and  $ac = 0$ . Similar results were found by Chisala[22](1994) and Halbeisen and Hungerbühler[35](1997). This approach was pushed the farthest by Tempkin and Arteaga[75](1997). They tighten the relations in (2) and use a better lower bound on  $m$  to obtain
 
 $$|\Omega| = 187363077a + 272500658b + 357638239c$$
 
 where  $a, b, c$  are nonnegative integers,  $b \geq 1$  and  $ac = 0$ .
 
-It is not apparent how the even-odd dissection of a cycle used in these results may be extended to a finer dissection of the terms in a cycle, say,  $mod 4$ . Related to this, Brox[17](2000) has proven that there are finitely many cycles such that
+It is not apparent how the even-odd dissection of a cycle used in these results may be extended to a finer dissection of the terms in a cycle, say, mod 4. Related to this, Brox[17](2000) has proven that there are finitely many cycles such that
 
 $$\sigma_1 < 2\log(\sigma_1 + \sigma_3)$$
 
@@ -439,15 +417,15 @@ and prove that the  $3x+1$  problem is equivalent to having the number one in th
 
 ## 6.4 The Gaussian Integers and $\mathbf{Z}_2[i]$
 
-Joseph[38](1998) extends  $T$  further to  $\mathbf{Z}_2[i]$ , defining  $\tilde{T}$  as
+Joseph[38](1998) extends  $T$  further to  $Z_2[i]$ , defining  $\tilde{T}$  as
 
 $$\tilde{T}(\alpha) = \begin{cases} \alpha/2, & \text{if } \alpha \in [0] \\ (3\alpha+1)/2, & \text{if } \alpha \in [1] \\ (3\alpha+i)/2, & \text{if } \alpha \in [i] \\ (3\alpha+1+i)/2, & \text{if } \alpha \in [1+i] \end{cases}$$
 
 where  $[x]$  denotes the equivalence class of  $x$  in  $\mathbf{Z}_2[i]/2\mathbf{Z}_2[i]$ . Joseph shows that  $\tilde{T}$  is not conjugate to  $T \times T$  via a  $\mathbf{Z}_2$ -module isomorphism, but is topologically conjugate to  $T \times T$ . Arguing akin to results of the last subsection, Joseph shows that  $\tilde{T}$  is chaotic (in the sense of Devaney). Kucinski[43](2000) studies cycles of Joseph’s extension  $\tilde{T}$  restricted to the Gaussian integers  $\mathbf{Z}[i]$ .
 
-## 6.5 The Real Line $\mathbb{R}$
+## 6.5 The Real Line $\mathbf{R}$
 
-A further extension of  $T$  to the real line  $\mathbb{R}$  is interesting in that it allows tools from the study of iterating continuous maps. In an unpublished paper,
+A further extension of  $T$  to the real line  $\mathbf{R}$  is interesting in that it allows tools from the study of iterating continuous maps. In an unpublished paper,
 
 Tempkin[76](1993) studies what is geometrically the simplest such extension: the straight-line extension to the Collatz function  $C$ :
 
@@ -467,11 +445,9 @@ Chamberland shows that any cycle on  $\mathbb{Z}^+$  must be locally attractive.
 
 $$A_1 := \{1, 2\}, \quad A_2 := \{1.192531907 \dots, 2.138656335 \dots\}.$$
 
-Chamberland conjectures that these are the only two attractive cycles of  $f$  on  $\mathbb{R}^+$ . This is equivalent to the  $3x + 1$  problem. It is also shown that a monitonically increasing divergent orbit exists. Chamberland compactifies the map via the homeomorphism  $\sigma(x) = 1/x$  on  $[\mu_1, \infty)$  ( $\mu_1$  is the first positive
+Chamberland conjectures that these are the only two attractive cycles of  $f$  on  $\mathbb{R}^+$ . This is equivalent to the  $3x + 1$  problem. It is also shown that a monitonically increasing divergent orbit exists. Chamberland compactifies the map via the homeomorphism  $\sigma(x) = 1/x$  on  $[\mu_1, \infty)$  ( $\mu_1$  is the first positive fixed point of the map  $f$ ), yielding a dynamically equivalent map  $h$  defined on  $[0, \mu_1]$  as
 
 Figure 4: Julia set of Chamberland's map extended to the complex plane
-
-fixed point of the map  $f$ ), yielding a dynamically equivalent map  $h$  defined on  $[0, \mu_1]$  as
 
 $$h(x) = \begin{cases} \frac{4x}{4+x-(2+x)\cos(\pi x)}, & x \in (0, \mu_1] \\ 0, & x = 0 \end{cases}.$$
 
@@ -499,13 +475,9 @@ There have been many investigations of maps which have similar dynamics to  $T$ 
 
 Belaga and Mignotte[10](1998) considered the “ $3x + d$ ” problem, and conjecture that for any odd  $d \geq -1$  and not divisible by three, all integer orbits enter a finite set (hence every orbit is eventually periodic). Note that the “ $3x - 1$ ” problem is equivalent to the  $3x + 1$  problem on the negative integers, considered in the previous section.
 
-Another obvious generalization is the class of “ $qx + 1$ ” problems. Steiner[72, 73](1981) extended his cycle results and showed that for  $q = 5$ , there is only one non-trivial circuit ( $13 \rightarrow 208 \rightarrow 13$ ), while  $q = 7$  has no non-trivial circuits. Franco and Pomerance[32](1995) showed that if  $q$  is a Wieferich number<sup>2</sup>, then some  $x \in \mathbf{Z}^+$  never iterates to one. Crandall[26](1978) conjectured that this is
+Another obvious generalization is the class of “ $qx + 1$ ” problems. Steiner[72, 73](1981) extended his cycle results and showed that for  $q = 5$ , there is only one non-trivial circuit ( $13 \rightarrow 208 \rightarrow 13$ ), while  $q = 7$  has no non-trivial circuits. Franco and Pomerance[32](1995) showed that if  $q$  is a Wieferich number[^2], then some  $x \in \mathbf{Z}^+$  never iterates to one. Crandall[26](1978) conjectured that this is true for any odd  $q \geq 5$ . Wirsching[87](1998) offers a heuristic argument using  $p$ -adic averages that for  $q \geq 5$ , the  $qx + 1$  problem admits either a divergent trajectory or infinitely-many different periodic orbits.
 
 ---
-
-<sup>2</sup>An odd integer  $q$  is called a *Wieferich number* if  $2^{l(q)} \equiv 1 \pmod{q^2}$ , where  $l(q)$  is the order
-
-true for any odd  $q \geq 5$ . Wirsching[87](1998) offers a heuristic argument using  $p$ -adic averages that for  $q \geq 5$ , the  $qx + 1$  problem admits either a divergent trajectory or infinitely-many different periodic orbits.
 
 Mignosi[55](1995) looked at a related generalization, namely
 
@@ -515,15 +487,13 @@ for any  $\beta > 1$  and  $r \in \mathbb{R}$ . The case  $\beta = 3/2$  is equi
 
 $$T_{\alpha, r}(n) = \begin{cases} \lceil \alpha n + r \rceil & n \equiv 1 \pmod{2} \\ \frac{x}{2} & n \equiv 0 \pmod{2} \end{cases}$$
 
-for  $1 < \alpha < 2$ . He shows for his map that the Mignosi's conjecture is false if the interval  $((r-1)/(\alpha-1), r/(\alpha-1))$  contains an odd integer and  $\alpha$  is a Salem number or a PV number<sup>3</sup>.
+for  $1 < \alpha < 2$ . He shows for his map that the Mignosi's conjecture is false if the interval  $((r-1)/(\alpha-1), r/(\alpha-1))$  contains an odd integer and  $\alpha$  is a Salem number or a PV number[^3].
 
 Matthews and Watts[52, 53](1984,1985) deal with multiple-branched maps of the form
 
 $$T(x) := \frac{m_i x - r_i}{d}, \text{ if } x \equiv i \pmod{d}$$
 
 where  $d \geq 2$  is an integer,  $m_0, m_1, \dots, m_{d-1}$  are non-zero integers, and  $r_0, r_1, r_{d-1} \in \mathbb{Z}$  such that  $r_i \equiv i m_i \pmod{d}$ . They mirror their earlier results (seen in the last section) by extending this map to the ring of  $d$ -adic integers and show it is measure-preserving with respect to the Haar measure. Information about divergent trajectories may be found in Leigh[49](1986) and Buttsworth and Matthews[18](1990). Ergodic properties of these maps has been studied by Venturini[80, 82, 83](1982,1992,1997). An encapsulating result of [83](1997) of 2 in the multiplicative group  $(\mathbb{Z}/q\mathbb{Z})$ . Wiefereich numbers have density one in the odd numbers.
-
-<sup>3</sup>A *Salem number* is a real algebraic number greater than 1 all of whose conjugates  $z$  satisfy  $|z| \leq 1$ , with at least one conjugate satisfying  $|z| = 1$ . A *Pisot-Vijayaraghavan (PV) number* is a real algebraic number greater than 1 all of whose conjugates  $z$  satisfy  $|z| < 1$ .
 
 essentially claims that the condition  $|m_0 m_1 \cdots m_{d-1}| < 1$  gives “converging” behavior, while divergent orbits may occur if  $|m_0 m_1 \cdots m_{d-1}| > 1$ . A special class of these maps – known as *Hasse functions*, which are “closer” to the  $3x+1$  map  $T$  – have been studied by Allouche[1](1979), Heppner[37](1978), Garcia and Tal[33](1999) and Möller[56](1978), with similar results. A recent survey of these generalized mappings – with many examples – has been written by Matthews[54](2002).
 
@@ -545,7 +515,7 @@ $$\begin{pmatrix} 4(w+1)(p+r) + 1 \\ p+r \end{pmatrix} \begin{pmatrix} pw \\ s \
 
 $$\begin{pmatrix} 2w+1 \\ w \\ p+r \\ p \end{pmatrix} \begin{pmatrix} 2s+2t+r+b((4w+3)(p+r)+1) \\ 3a+(4w+4)(3t+2r+s) \\ 3a+(4w+4)(3t+2r+s) \\ 2s+2t+r+b((4w+3)(p+r)+1) \end{pmatrix} \times \begin{pmatrix} p+r \\ p \end{pmatrix} \equiv 1 \pmod{2}.$$
 
-Gluck and Taylor[34](2002) have studied another “global statistic” besides the total stopping time function  $\sigma_\infty(n)$ . If  $\sigma_\infty(a_1) = p$  under the map  $C$ , the authors define a function<sup>4</sup>  $A$  as
+Gluck and Taylor[34](2002) have studied another “global statistic” besides the total stopping time function  $\sigma_\infty(n)$ . If  $\sigma_\infty(a_1) = p$  under the map  $C$ , the authors define a function[^4]  $A$  as
 
 $$A(a_1) = \frac{a_1 a_2 + a_2 a_3 + \cdots + a_p a_1}{a_1^2 + a_2^2 + \cdots + a_p^2}.$$
 
@@ -568,8 +538,6 @@ Gluck and Taylor also produce a normalized histogram of  $A$  for values between
 ## References
 
 [1] J.-P. Allouche. *Sur la conjecture de “Syracuse-Kakutani-Collatz”*. Séminaire de Théorie des Nombres, 1978–1979, Exp. No. 9, 15 pp., CNRS, Talence, 1979.
-
-<sup>4</sup>Gluck and Taylor used the symbol  $C$  for their new function; to avoid confusion with the Collatz function  $C$ , I am using the symbol  $A$ .
 
 - [2] J.M. Amigo. *Accelerated Collatz Dynamics*. Centre de Recerca Matemàtica preprint, no. 474, July 2001.
 - [3] P. Andaloro. *On total stopping times under  $3x + 1$  iteration*. Fibonacci Quarterly, [38](#), (2000), 73–78.
@@ -733,3 +701,11 @@ Gluck and Taylor also produce a normalized histogram of  $A$  for values between
 [88] Z.H. Yang. *An Equivalent Set for the  $3x + 1$  Conjecture*. Journal of South China Normal University, Natural Science Edition, no.2, (1998), 66–68.
 
 [89] R. Zarnowski. *Generalized Inverses and the Total Stopping Times of Collatz Sequences*. Linear and Multilinear Algebra, 49(2), (2001), 115–130.
+
+[^1]: Roosendaal has different names for these functions, and he applies them to the map  $C(x)$ .
+
+[^2]: An odd integer  $q$  is called a *Wieferich number* if  $2^{l(q)} \equiv 1 \pmod{q^2}$ , where  $l(q)$  is the order
+
+[^3]: A *Salem number* is a real algebraic number greater than 1 all of whose conjugates  $z$  satisfy  $|z| \leq 1$ , with at least one conjugate satisfying  $|z| = 1$ . A *Pisot-Vijayaraghavan (PV) number* is a real algebraic number greater than 1 all of whose conjugates  $z$  satisfy  $|z| < 1$ .
+
+[^4]: Gluck and Taylor used the symbol  $C$  for their new function; to avoid confusion with the Collatz function  $C$ , I am using the symbol  $A$ .

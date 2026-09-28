@@ -59,8 +59,7 @@ I am very grateful to my (number theory) teacher, Professor R. Tijdeman (Leiden)
 - → Prof. L. Wang (Beijing), for carefully checking most of the computations of Chapter 6, and thus finding some errors,
 - → Dr. B.H. Gilding (Enschede), for polishing some of the english,
 - → the Faculty of Applied Mathematics of the University of Twente (Enschede), for providing a good working environment and computing and text-editing facilities,
-- → the Dutch Open University (Heerlen), for (unintentionally) providing text-editing facilities,
-- and finally to Alda, for being there and loving me.
+- → the Dutch Open University (Heerlen), for (unintentionally) providing text-editing facilities, and finally to Alda, for being there and loving me.
 
 SOLI DEO GLORIA.
 
@@ -167,9 +166,7 @@ $$y^2 = x^3 - 4 \cdot x + 1$$
 
 (an elliptic curve equation, having only 22 solutions, of which the largest are  $(x, y) = (1274, \pm 45473)$ , see Chapter 8). The three examples mentioned here are only some examples; we will study much wider classes of equations. We also study (in Chapter 5) a *diophantine inequality* (a formula expressing that one expression is larger than another, where solutions are again restricted to integers). In the following discussion the statements about diophantine equations also hold for this inequality.
 
-What the equations treated in this book have in common is that they can all be solved by the same method. This method consists essentially of three
-
-parts: a transformation step, an application of the Gelfond-Baker theory, and a diophantine approximation step. We explain these steps briefly.
+What the equations treated in this book have in common is that they can all be solved by the same method. This method consists essentially of three parts: a transformation step, an application of the Gelfond-Baker theory, and a diophantine approximation step. We explain these steps briefly.
 
 To start with, one transforms the equation into a purely exponential equation or inequality, i.e. a diophantine equation or inequality where the unknowns are all in the exponents, such as in the second example given above. Each type of diophantine equation needs a particular kind of transformation, so that it is difficult to be more specific at this point. In some instances, such as in the second example above, this transformation is easy, if not trivial. In other instances, as in the first example above, it uses some arguments from algebraic number theory, or, as in the third example above, a lot of them.
 
@@ -187,9 +184,7 @@ An exponential equation or inequality such as (1.1) or (1.2) with  $t = 2$  give
 
 $$\Lambda = \log \beta_0 + \sum_{i=1}^m n_i \cdot \log \beta_i ,$$
 
-where the  $\beta_i$  are algebraic constants, and the  $n_i$  are integral unknowns. Here, the logarithms are real or complex in some instances, or  $p$ -adic in
-
-other cases. This relation between equation and linear form in logarithms is such that for a large solution of the equation the linear form is extremely close to zero (in the real or complex sense, or in the  $p$ -adic sense). The Gelfond-Baker theory provides effectively computable lower bounds for the absolute values (respectively  $p$ -adic values) of such linear forms in logarithms of algebraic numbers. In many cases these bounds have been explicitly computed. Comparing the so-found upper and lower bounds it is possible to obtain explicit upper bounds for the solutions of the exponential diophantine equation or inequality, leading to upper bounds for the solutions of the original equation. This second step, unlike the first (transformation) step, is of a rather general nature.
+where the  $\beta_i$  are algebraic constants, and the  $n_i$  are integral unknowns. Here, the logarithms are real or complex in some instances, or  $p$ -adic in other cases. This relation between equation and linear form in logarithms is such that for a large solution of the equation the linear form is extremely close to zero (in the real or complex sense, or in the  $p$ -adic sense). The Gelfond-Baker theory provides effectively computable lower bounds for the absolute values (respectively  $p$ -adic values) of such linear forms in logarithms of algebraic numbers. In many cases these bounds have been explicitly computed. Comparing the so-found upper and lower bounds it is possible to obtain explicit upper bounds for the solutions of the exponential diophantine equation or inequality, leading to upper bounds for the solutions of the original equation. This second step, unlike the first (transformation) step, is of a rather general nature.
 
 We remark that many authors have given effectively computable upper bounds for the solutions of a wide variety of diophantine equations, by applying the method sketched above. For a survey, see Shorey and Tijdeman [1986]. Often these authors were satisfied with the knowledge of the existence of such bounds, and they did not actually compute them. If they computed bounds, they did not always determine all the solutions. In this book, solving an equation will always mean: explicitly finding all the solutions.
 
@@ -203,9 +198,7 @@ Notwithstanding the fact that the application of the Gelfond-Baker theory in the
 
 Such methods are searched for in the third step of our method of solving diophantine equations. It is mainly in this third part that new developments can be reported. The arguments we use in the first and second parts are mainly classical, and we apply them to types of equations that have been studied before, and also to new types of equations.
 
-The methods that are needed in the third step are provided by that part of the theory of *diophantine approximation* that is concerned with studying how close to zero a linear form can be for given values of the variables. Recently important progress has been made in this field, the breakthrough being the invention in 1981 by L. Lovász of the so-called  $L^3$ -laticce basis reduction algorithm. We will show how this  $L^3$ -algorithm leads to practically efficient *diophantine approximation algorithms*, which can be employed for many diophantine equations to show that in a certain interval  $[X_1, X_0]$  no solutions exist. Usually  $X_1$  is of the order of magnitude of  $\log X_0$ . When for  $X_0$  the theoretical upper bound for the solutions is substituted, a new, and usually much better upper bound  $X_1$  is found. For many equations the initial upper bound  $X_0$  is well within reach of practical application of these algorithms, within only a few minutes of computer time. This thus leads
-
-in practice to methods for finding all the solutions of many types of diophantine equations, for which alternative methods have not yet been found or employed with success.
+The methods that are needed in the third step are provided by that part of the theory of *diophantine approximation* that is concerned with studying how close to zero a linear form can be for given values of the variables. Recently important progress has been made in this field, the breakthrough being the invention in 1981 by L. Lovász of the so-called  $L^3$ -laticce basis reduction algorithm. We will show how this  $L^3$ -algorithm leads to practically efficient *diophantine approximation algorithms*, which can be employed for many diophantine equations to show that in a certain interval  $[X_1, X_0]$  no solutions exist. Usually  $X_1$  is of the order of magnitude of  $\log X_0$ . When for  $X_0$  the theoretical upper bound for the solutions is substituted, a new, and usually much better upper bound  $X_1$  is found. For many equations the initial upper bound  $X_0$  is well within reach of practical application of these algorithms, within only a few minutes of computer time. This thus leads in practice to methods for finding all the solutions of many types of diophantine equations, for which alternative methods have not yet been found or employed with success.
 
 The method outlined above, and used in this book to solve many examples of various diophantine equations, is of an "algorithmic" nature. In a sense it lies between "ad hoc" methods and "theoretical" methods. This we shall explain below. Let a set of diophantine equations with an unspecified parameter in it be given. As an example of such a set, consider the generalized Ramanujan-Nagell equation  $x^2 + D = 2^n$ , where  $D$  is a parameter, and  $x, n$  are the unknowns.
 
@@ -213,9 +206,7 @@ An *ad hoc method* is a method for solving the equation for specific values of t
 
 A *theoretical method* is capable of proving results that hold for some large set of values of the parameters. The Gelfond-Baker theory is of a theoretical nature, since it yields upper bounds for the solutions of many equations in terms of their parameters. Other examples are application of the theory of quadratic reciprocity, that shows that  $x^2 + D = 2^n$  has no solutions at all if  $D$  is odd, at least 5, and not congruent to  $7 \pmod{8}$ , and application of the theory of hypergeometric functions, which Beukers [1981] used to show that the solutions  $(x, n)$  of  $x^2 + D = 2^n$  satisfy  $n < 435 + 10 \cdot 2 \log|D|$ , and if  $|D| < 2^{96}$  then moreover  $n < 18 + 2 \cdot 2 \log|D|$ . Theoretical methods are often too general to be able to produce all the solutions of a given equation.
 
-An *algorithmic method* is a method that is guaranteed to work for any set of values of the parameters, but has to be applied separately to each particular set of parameter values, in order to produce all the solutions. The methods used in this book are mainly of such an algorithmic nature. For the equation  $x^2 + D = 2^n$  (and actually for a more general equation) we will give an algorithmic method in Chapter 4. In fact, since Beukers' above-mentioned result provides a small upper bound for the solutions, it can be made algorithmic by providing a simple method of enumerating all the solutions
-
-below the upper bound. However, the algorithmic part of this method is trivial, and therefore we still prefer to classify Beukers' method as theoretical. In order to make the Gelfond-Baker theory algorithmic, enumeration of all possibilities is impractical. Therefore more ingenious ways of determining all the solutions below a large upper bound have to be found. We remark that Beukers' method for the more general equation  $x^2 + D = p^n$  also has an ad hoc aspect, since it works for some special values of  $p$  only. Our method of Chapter 4 does not have this disadvantage.
+An *algorithmic method* is a method that is guaranteed to work for any set of values of the parameters, but has to be applied separately to each particular set of parameter values, in order to produce all the solutions. The methods used in this book are mainly of such an algorithmic nature. For the equation  $x^2 + D = 2^n$  (and actually for a more general equation) we will give an algorithmic method in Chapter 4. In fact, since Beukers' above-mentioned result provides a small upper bound for the solutions, it can be made algorithmic by providing a simple method of enumerating all the solutions below the upper bound. However, the algorithmic part of this method is trivial, and therefore we still prefer to classify Beukers' method as theoretical. In order to make the Gelfond-Baker theory algorithmic, enumeration of all possibilities is impractical. Therefore more ingenious ways of determining all the solutions below a large upper bound have to be found. We remark that Beukers' method for the more general equation  $x^2 + D = p^n$  also has an ad hoc aspect, since it works for some special values of  $p$  only. Our method of Chapter 4 does not have this disadvantage.
 
 An ideal towards which one might strive in solving diophantine equations is to devise a computer algorithm, a kind of 'diophantine machine', which only has to be fed with the parameters of the equation, and after a short time gives as output a list of all the solutions. One should have a guarantee (in the strictest mathematical sense of proof) that no solutions are missing.
 
@@ -223,9 +214,7 @@ At first sight the method outlined above, and described in this monograph, seems
 
 The main difficulties in devising such a 'diophantine machine' are in the first part of the method outlined above, especially if some algebraic number theory is used. Developments taking place in the theory of algorithmic algebraic number theory on computing fundamental units and on finding factorizations of prime numbers in algebraic extensions, are of importance here. We believe that when suitable algorithms of this kind are available, it will be possible in principle to make such a 'diophantine machine' (but technical difficulties in the third step should not be underestimated). The generality of such an algorithm is restricted by the generality of the first step, the transformation to the linear form in logarithms. In this book we use computer algorithms only if the magnitude of the computational tasks makes this necessary, and keep to "manual" work otherwise. In this way we also try to keep the presentation of the methods lucid.
 
-The reader should be aware of the fact that the computer programs and their
-
-results are part of the proofs of many of our theorems on specific diophantine equations. It is however impossible to publish all details of these programs and computations. The interested reader may obtain the details from the author by request, and is invited to check the computations himself.
+The reader should be aware of the fact that the computer programs and their results are part of the proofs of many of our theorems on specific diophantine equations. It is however impossible to publish all details of these programs and computations. The interested reader may obtain the details from the author by request, and is invited to check the computations himself.
 
 The book by Shorey and Tijdeman [1986] gives a good survey of the diophantine equations for which computable upper bounds for the solutions can be found using the Gelfond-Baker method (see also Shorey, van der Poorten, Tijdeman and Schinzel [1977], and Stroeker and Tijdeman [1982]). Some of these equations can be completely solved by the methods described in this book, among which there are purely exponential equations, equations involving binary recurrence sequences, and Thue equations and Thue-Mahler equations. Especially the latter two are of importance in various other parts of number theory. For example, they are the key to solving Mordell equations and various equations arising in algebraic number theory and arithmetic algebraic geometry. The Gelfond-Baker method was used to actually solve a diophantine equation for the first time in the work of Baker and Davenport [1969] in solving the system of diophantine equations
 
@@ -233,9 +222,7 @@ $$3 \cdot x^2 - 2 = y^2, \quad 8 \cdot x^2 - 7 = z^2.$$
 
 Other equations occurring in the literature for which upper bounds for the solutions can be computed, cannot be treated as easily by our algorithmic methods, because the application of the theory of linear forms in logarithms is more complicated for these equations, and moreover the upper bounds are essentially too large. An example of this kind is the Catalan equation  $a^x - b^y = 1$  in integers  $a, b, x, y$ , all  $\geq 2$ . Catalan conjectured in 1844 that this equation has only the solution  $(a, b, x, y) = (3, 2, 2, 3)$ . Tijdeman [1976] proved that the solutions of the Catalan equation are bounded by a computable number. This number can be taken to be  $\exp(\exp(\exp(\exp(730))))$ , according to Langevin [1976]. However, we fail to see how the methods that we describe in the forthcoming chapters can be applied for completely solving the Catalan equation, and we believe that Grosswald's remarks on this topic are too optimistic (Grosswald [1984], p. 259, in particular the footnote).
 
-Another diophantine equation, that for centuries has attracted the attention of many mathematicians, is the Fermat equation  $x^n + y^n = z^n$  in integers  $x, y, z, n$ , with  $n \geq 3$  and  $x \cdot y \cdot z \neq 0$ . It is conjectured to have no solutions. Faltings [1983] proved that for fixed  $n$  the number of solutions
-
-is finite. His proof is ineffective. The Gelfond-Baker theory seems not to be strong enough to deal with the Fermat equation in its full generality, not even if  $n$  is fixed. For a survey of partial results on the Fermat equation that have been obtained using this theory, see Tijdeman [1985] and Chapter 11 of Shorey and Tijdeman [1986].
+Another diophantine equation, that for centuries has attracted the attention of many mathematicians, is the Fermat equation  $x^n + y^n = z^n$  in integers  $x, y, z, n$ , with  $n \geq 3$  and  $x \cdot y \cdot z \neq 0$ . It is conjectured to have no solutions. Faltings [1983] proved that for fixed  $n$  the number of solutions is finite. His proof is ineffective. The Gelfond-Baker theory seems not to be strong enough to deal with the Fermat equation in its full generality, not even if  $n$  is fixed. For a survey of partial results on the Fermat equation that have been obtained using this theory, see Tijdeman [1985] and Chapter 11 of Shorey and Tijdeman [1986].
 
 We remark that for many diophantine equations recently important progress has been made in determining upper bounds for the *number* of solutions. See e.g. Evertse [1983], Evertse, Györy, Stewart and Tijdeman [1988] and Schmidt [1988] for a survey. These results are often remarkably sharp, but ineffective, so that they cannot be used for actually finding the solutions.
 
@@ -245,9 +232,7 @@ Sections 1.2 to 1.5 give a short introduction for the non-specialist to respecti
 
 Chapters 4 to 8 are each devoted to a certain type of diophantine equation. Let  $p_1, \dots, p_s$  be a fixed set of distinct primes. Let  $S$  be the set of positive integers composed of primes  $p_1, \dots, p_s$  only.
 
-Chapter 4 deals with elements of binary recurrence sequences ("generalized Fibonacci sequences") that are in  $S$ , and gives applications to mixed quadratic-exponential equations, such as the generalized Ramanujan-Nagell equation  $x^2 + k \in S$  ( $k$  fixed). The diophantine approximation part of this chapter is interesting for two reasons: the  $p$ -adic approximation is very simple, and in the case of the recurrence having negative discriminant, a nice interplay of  $p$ -adic and real/complex approximation arguments occurs. The
-
-research for Chapter 4 was done partly in cooperation with A. Pethö from Debrecen. The results have been published in Pethö and de Weger [1986] and de Weger [1986<sup>b</sup>].
+Chapter 4 deals with elements of binary recurrence sequences ("generalized Fibonacci sequences") that are in  $S$ , and gives applications to mixed quadratic-exponential equations, such as the generalized Ramanujan-Nagell equation  $x^2 + k \in S$  ( $k$  fixed). The diophantine approximation part of this chapter is interesting for two reasons: the  $p$ -adic approximation is very simple, and in the case of the recurrence having negative discriminant, a nice interplay of  $p$ -adic and real/complex approximation arguments occurs. The research for Chapter 4 was done partly in cooperation with A. Pethö from Debrecen. The results have been published in Pethö and de Weger [1986] and de Weger [1986<sup>b</sup>].
 
 Chapter 5 deals with the diophantine inequality  $0 < x - y < y^\delta$ , where  $x, y \in S$ , and  $\delta \in (0,1)$  is fixed. Chapter 6 deals with  $x + y = z$ , where  $x, y, z \in S$ , which can be considered as the p-adic analogue of the inequality of Chapter 5. These two equations are the simplest examples of diophantine equations that can be treated by our method. Since they are already purely exponential equations of the form (1.1) or (1.2) with  $t = 2$ , the first step is trivial: the linear forms in logarithms are directly related to the equations. Therefore they serve as good examples to get a clear understanding of the diophantine approximation part of our method. The results of these chapters have been published in de Weger [1987].
 
@@ -255,7 +240,7 @@ Chapter 7 studies the equation  $x + y = z^2$ , where  $x, y \in S$ , and  $z \i
 
 In Chapter 8 a procedure is given to solve Thue equations, that works in principle for Thue equations of any degree. It is applied to find all integral points on the elliptic curve  $y^2 = x^3 - 4 \cdot x + 1$ . We also mention briefly how Thue-Mahler equations can be dealt with. This chapter has been written jointly with N. Tzanakis from Iraklion. The results have been published in Tzanakis and de Weger [1989<sup>a</sup>], and in de Weger [1989<sup>a</sup>].
 
-### 1.2. The Gelfond-Baker method.
+## 1.2. The Gelfond-Baker method.
 
 In Section 1.1 we have explained that before applying the Gelfond-Baker method to some diophantine equation, the equation should be transformed into a purely exponential diophantine equation or inequality with not too many terms (cf. (1.1), (1.2)). In this section we sketch the arguments from the Gelfond-Baker theory that lead to upper bounds for the variables of this exponential equation/inequality.
 
@@ -339,11 +324,9 @@ All convergents from the continued fraction expansion of  $\theta$  are such sol
 
 One way of generalizing this is to study simultaneous approximations to a set of real numbers  $\theta_1, \dots, \theta_n$ , i.e. rational approximations to  $\theta_i$  all having the same denominator. It is well known that the system of inequalities
 
-$$| \theta_i - \frac{p_i}{q} | < q^{-(1+1/n)} \quad \text{for } i = 1, \dots, n$$
+$$| \theta_i - \frac{p_i}{q} | < q^{-(1+1/n)} \text{ for } i = 1, \dots, n$$
 
-has infinitely many solutions  $(p_1, \dots, p_n, q)$  if at least one of the  $\theta_i$  is irrational. But it is much harder to find solutions of such inequalities than in the case  $n = 1$ . Some multi-dimensional continued fraction algorithms
-
-have been devised (cf. Brentjes [1981] for a survey), but they seem not to have the desired simplicity and generality. We shall see later how we can apply the so-called  $L^3$ -algorithm to this problem.
+has infinitely many solutions  $(p_1, \dots, p_n, q)$  if at least one of the  $\theta_i$  is irrational. But it is much harder to find solutions of such inequalities than in the case  $n = 1$ . Some multi-dimensional continued fraction algorithms have been devised (cf. Brentjes [1981] for a survey), but they seem not to have the desired simplicity and generality. We shall see later how we can apply the so-called  $L^3$ -algorithm to this problem.
 
 Another way of generalizing the simplest case of diophantine approximation is to study linear forms, such as
 
@@ -385,9 +368,7 @@ To conclude this section, we remark that there is a p-adic analogue of this theo
 
 In this section we give some idea of practically solving the diophantine approximation problems that we encounter in solving diophantine equations. In this section we give no rigorous treatment. We neglect worst cases, and concentrate on how things are expected to work (according to the heuristics of Section 1.3), and appear to work in practice. In the subsequent chapters many examples are given, showing that our methods are indeed useful in practice. Applying the method in practice may be the best way of acquiring the necessary *Fingerspitzengefühl* for the method.
 
-We shall deal with the following computational diophantine approximation
-
-problem. Let  $\theta_{ij}, \beta_i \in \mathbb{R}$  be given, and let  $p_1, \dots, p_n, q_1, \dots, q_m$  be integral unknowns with  $Q = \max|q_j|$ . Let  $L_i$  be as above. Let a positive constant  $Q_0$ , assumed to be a rather large number,  $10^{50}$  say, be given. Find a lower bound for the value of
+We shall deal with the following computational diophantine approximation problem. Let  $\theta_{ij}, \beta_i \in \mathbb{R}$  be given, and let  $p_1, \dots, p_n, q_1, \dots, q_m$  be integral unknowns with  $Q = \max|q_j|$ . Let  $L_i$  be as above. Let a positive constant  $Q_0$ , assumed to be a rather large number,  $10^{50}$  say, be given. Find a lower bound for the value of
 
 $$\max_i |L_i - p_i|,$$
 
@@ -405,27 +386,25 @@ $$\ell(\Gamma) = \min_{0 \neq \underline{x} \in \Gamma} |\underline{x}|,$$
 
 (see Lenstra, Lenstra and Lovász [1982], Prop. (1.11), and our Lemma 3.4),
 
- $\rightarrow$  for any given point  $y \in \mathbb{R}^n$ , the distance from  $y$  to the nearest lattice point:
+→ for any given point  $y \in \mathbb{R}^n$ , the distance from  $y$  to the nearest lattice point:
 
-$$\ell(\Gamma, y) = \min_{x \in \Gamma} |x - y| ,$$
+$$\ell(\Gamma, y) = \min_{x \in \Gamma} |x - y|,$$
 
 (see Babai [1986], and our Lemmas 3.5 and 3.6).
 
 The  $L^3$ -algorithm enjoys the property that these lower bounds are usually near to the actual minimal solutions. In a generic situation, where the lattice is not too distorted, the vectors  $\underline{c}_i$  of the reduced basis all have about the same length, which is of the order of magnitude of
 
-$$\det(\Gamma)^{1/n} .$$
+$$\det(\Gamma)^{1/n}.$$
 
 The value of  $\ell(\Gamma)$  as well as the lower bounds computed for it, are about as large as that. If  $y$  is not too close to a lattice point, the same holds for  $\ell(\Gamma, y)$ . Moreover, the running time of the algorithm is good, both in the theoretical sense (it is polynomial-time in the length of the input-parameters), and in practice (cf. Lenstra [1984], p. 7).
 
-To solve the problem of finding a lower bounds for  $\max_i |L_i - p_i|$  as formulated above, we take the lattice  $\Gamma$  as follows. Let  $C$  be an integer, at least as large as  $Q_0^{1+m/n}$ . The lattice  $\Gamma$ , of dimension  $n+m$ , is defined by specifying a basis, namely the column vectors  $b_1, \dots, b_{n+m}$  of the matrix
+To solve the problem of finding a lower bounds for  $\max_i |L_i - p_i|$  as formulated above, we take the lattice  $\Gamma$  as follows. Let  $C$  be an integer, at least as large as  $Q_0^{1+m/n}$ . The lattice  $\Gamma$ , of dimension  $n + m$ , is defined by specifying a basis, namely the column vectors  $b_1, \dots, b_{n+m}$  of the matrix
 
-$$\mathcal{B} = \begin{bmatrix} 1 & & & & & & \\ & 1 & & & & & \\ & & 1 & & & & \\ [C \cdot \theta_{11}] & \dots & [C \cdot \theta_{1m}] & -C & & & \\ \vdots & & \vdots & & & & \\ [C \cdot \theta_{n1}] & \dots & [C \cdot \theta_{nm}] & & & & -C \end{bmatrix} .$$
+$$\mathbf{z} = \begin{bmatrix} 1 & & & & & & & & \emptyset \\ & \emptyset & & & & & & & \\ & & 1 & & & & & & \\ [C \cdot \theta_{11}] & \dots & [C \cdot \theta_{1m}] & -C & & & & & \\ \vdots & & \vdots & & & & & & \emptyset & \dots & -C \\ [C \cdot \theta_{n1}] & \dots & [C \cdot \theta_{nm}] & & & & & & & -C \end{bmatrix}.$$
 
 (The symbol  $\emptyset$  means that all not explicitly given entries in that area are zero). Applying the  $L^3$ -algorithm to this lattice we find a reduced basis, of which the basis vectors will have lengths of about  $C^{n/(m+n)}$ , which is roughly the size of  $Q_0$ . Generally speaking, the larger  $C$  is, the larger the lengths of the basis vectors of a reduced basis will be (and the larger the lower bounds for  $\ell(\Gamma)$  and  $\ell(\Gamma, y)$  will be).
 
-Let us first treat the homogeneous case, i.e.  $\beta_i = 0$  for all  $i$ . Consider
-
-the lattice point  $\mathbf{x} = \Phi \cdot (q_1, \dots, q_m, p_1, \dots, p_n)^T$ . It is equal to
+Let us first treat the homogeneous case, i.e.  $\beta_i = 0$  for all  $i$ . Consider the lattice point  $\mathbf{x} = \Phi(q_1, \dots, q_m, p_1, \dots, p_n)^T$ . It is equal to
 
 $$\mathbf{x} = (q_1, \dots, q_m, \tilde{L}_1 - C \cdot p_1, \dots, \tilde{L}_n - C \cdot p_n)^T,$$
 
@@ -447,7 +426,7 @@ Next, we study the inhomogeneous case, where not all  $\beta_i$  are zero. We ta
 
 $$\mathbf{y} = (0, \dots, 0, -[C \cdot \beta_1], \dots, -[C \cdot \beta_n])^T.$$
 
-From the reduced basis found by the  $L^3$ -algorithm we have a lower bound for  $\ell(\Gamma, \mathbf{y})$ . Assume that it is large enough, and of size  $Q_0$ . We take the same lattice point  $\mathbf{x} = \Phi \cdot (q_1, \dots, q_m, p_1, \dots, p_n)^T$  as in the homogeneous case. Then
+From the reduced basis found by the  $L^3$ -algorithm we have a lower bound for  $\ell(\Gamma, \mathbf{y})$ . Assume that it is large enough, and of size  $Q_0$ . We take the same lattice point  $\mathbf{x} = \Phi(q_1, \dots, q_m, p_1, \dots, p_n)^T$  as in the homogeneous case. Then
 
 $$\mathbf{x} - \mathbf{y} = (q_1, \dots, q_m, \tilde{L}_1 - C \cdot p_1, \dots, \tilde{L}_n - C \cdot p_n)^T,$$
 
@@ -475,25 +454,23 @@ Now suppose that for some  $Q_1 > Q_2$  (it will be handy to have  $Q_2 | Q_1$ )
 
 $$|q_j| \leq Q_1 \text{ for } j \leq m_1, \quad |q_j| \leq Q_2 \text{ for } j \geq m_1 + 1.$$
 
-Next, let  $C$  be of the size of  $Q_1^{m_1+1} \cdots Q_2^{m_1-m_1}$ , and take the matrix
+Next, let  $C$  be of the size of  $Q_1^{m_1+1} \cdot Q_2^{m-m_1}$ , and take the matrix
 
-| $[C \cdot \theta_1] \dots [C \cdot \theta_{m_1}]$ | $[C \cdot \theta_{m_1+1}] \dots [C \cdot \theta_m]$ | $-C$ |
-|---------------------------------------------------|-----------------------------------------------------|------|
-|---------------------------------------------------|-----------------------------------------------------|------|
+$$\left[ \begin{array}{ccccccc} 1 & & & & & & \\ & \ddots & & & & & \\ & & 1 & & & & \\ & & & \ddots & & & \\ & & & & Q_1/Q_2 & & \\ & & & & & \ddots & \\ & & & & & & Q_1/Q_2 \\ & [C \cdot \theta_1] & \dots & [C \cdot \theta_{m_1}] & [C \cdot \theta_{m_1+1}] & \dots & [C \cdot \theta_m] & -C \end{array} \right].$$
 
-Its determinant is of the size of  $Q_1^{m+1}$ . For a lattice point  $(q_1, \dots, q_m, \bar{L}-C \cdot p)^T$  we therefore expect that  $\max(|q_1|, \dots, |q_{m_1}|)$ ,  $(Q_1/Q_2) \cdot \max(|q_{m_1+1}|, \dots, |q_m|)$  and  $|\bar{L}-C \cdot p|$  are all of the size of  $Q_1$ . It follows that  $|L-p|$  is of the size of  $Q_1^{-m_1} \cdot Q_2^{-(m-m_1)}$ , in accordance with the heuristics. This variant is useful when a combination of real and p-adic techniques is used, such as for the Thue-Mahler equation (see Section 8.6).
+Its determinant is of the size of  $Q_1^{m+1}$ . For a lattice point  $(q_1, \dots, q_m, \bar{L} - C \cdot p)^T$  we therefore expect that  $\max(|q_1|, \dots, |q_{m_1}|)$ ,  $(Q_1/Q_2) \cdot \max(|q_{m_1+1}|, \dots, |q_m|)$  and  $|\bar{L} - C \cdot p|$  are all of the size of  $Q_1$ . It follows that  $|L-p|$  is of the size of  $Q_1^{-m_1-m-m_1} \cdot Q_2^{-m}$ , in accordance with the heuristics. This variant is useful when a combination of real and p-adic techniques is used, such as for the Thue-Mahler equation (see Section 8.6).
 
-We conclude this section by giving the analogous method of p-adic diophantine approximation. We assume that the  $\vartheta_{ij}, \beta_i$  are in  $\mathbb{Q}_p$ , and, moreover, that they are p-adic integers. Let  $\mathbb{N}_0 = \mathbb{N} \cup (0)$ . For any p-adic integer  $\gamma$  and any  $\mu \in \mathbb{N}_0$  we denote by  $\gamma^{(\mu)}$  the unique rational integer such that
+We conclude this section by giving the analogous method of p-adic diophantine approximation. We assume that the  $\theta_{ij}, \beta_i$  are in  $Q_p$ , and, moreover, that they are p-adic integers. Let  $N_0 = \mathbb{N} \cup \{0\}$ . For any p-adic integer  $\gamma$  and any  $\mu \in N_0$  we denote by  $\gamma^{(\mu)}$  the unique rational integer such that
 
-$$\gamma \equiv \gamma^{(\mu)} \pmod{p^\mu}, \quad 0 \leq \gamma^{(\mu)} < p^\mu.$$
+$$\gamma = \gamma^{(\mu)} \pmod{p^\mu}, \quad 0 \leq \gamma^{(\mu)} < p^\mu.$$
 
 Let  $\mu \in \mathbb{N}$  be such that  $p^\mu$  is roughly the same size as  $Q_0^{1+m/n}$ , and assume that  $\mu$  is large enough (it is the analogue of the constant  $C$  in the real case above). Take for  $\Gamma$  the lattice of which a basis is given by the column vectors of the matrix
 
-$$S = \left[ \begin{array}{cccccccccccc} 1 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & &$$
+$$\mathcal{B} = \left[ \begin{array}{ccccccc} 1 & & & & & & \\ & \ddots & & & & & \\ & & 1 & & & & \\ & & & \ddots & & & \\ \theta_{11}^{(\mu)} & \dots & \theta_{1m}^{(\mu)} & p^\mu & & & \\ \vdots & & \vdots & & & \ddots & \\ \theta_{n1}^{(\mu)} & \dots & \theta_{nm}^{(\mu)} & & & & p^\mu \end{array} \right].$$
 
 Consider the lattice point
 
- $\mathbf{x} \cdot (q_1, \dots, q_m, z_1, \dots, z_n)^T = (q_1, \dots, q_m, P_1, \dots, P_n)^T$ .
+$$\mathcal{B} \cdot (q_1, \dots, q_m, z_1, \dots, z_n)^T = (q_1, \dots, q_m, p_1, \dots, p_n)^T.$$
 
 Then it is obvious that
 
@@ -513,7 +490,7 @@ and consider the set
 
 $$\Gamma^* = \{ (q_1, \dots, q_m, p_1, \dots, p_n)^T \in \mathbb{Z}^{m+n} \mid \beta_i + \sum_{j=1}^m q_j \cdot \theta_{ij} = p_i \pmod{p^\mu} \text{ for } i = 1, \dots, n \}.$$
 
-Then  $x \in \Gamma^*$  if and only if  $x + y \in \Gamma$ , so  $\Gamma^*$  is a translated lattice. A lower bound for  $\ell(\Gamma, y)$  now yields the desired result.
+Then  $\underline{x} \in \Gamma^*$  if and only if  $\underline{x} + y \in \Gamma$ , so  $\Gamma^*$  is a translated lattice. A lower bound for  $\ell(\Gamma, y)$  now yields the desired result.
 
 Again variations are possible, as in the real case, e.g. by replacing on the  $(n+i)$  th row the  $\mu$  by different  $\mu_i$ . It is even possible in this way to treat more than one prime  $p$  at the same time, by replacing on the  $(n+i)$  th row the  $p^\mu$  by different  $p_i^{\mu_i}$ .
 
@@ -527,7 +504,7 @@ $$\theta_j^* = \theta_j \pmod{p_i^{\mu_i}} \text{ for } i = 1, \dots, n, \quad 0
 
 for all  $j$ . The  $\theta_j^*$  can be computed by the Chinese Remainder Theorem. Now  $\Gamma'$  is the lattice generated by the column vectors of
 
-$$\left[ \begin{array}{ccccc} 1 & & & & \\ & \ddots & & & \emptyset \\ & & \ddots & & \\ & & & 1 & \\ & \emptyset & & & \\ \theta_1^* & \dots & \theta_m^* & \prod_{i=1}^n p_i^{\mu_i} & \end{array} \right],$$
+$$\begin{bmatrix} 1 & & & & \\ & \ddots & & & \\ & & \ddots & & \\ & & & \ddots & \\ & & & & 1 \\ & & & & \\ \theta_1^* & \dots & \theta_m^* & \prod_{i=1}^n p_i^{\mu_i} & \end{bmatrix},$$
 
 and we proceed with this lattice as described above.
 
@@ -559,9 +536,7 @@ $$N < \log(c/c')/\delta + (m/\delta) \cdot \log N_0 .$$
 
 So the upper bound  $N_0$  for  $N$  is reduced to an upper bound  $N_1$  of the size of  $\log N_0$  , which is a considerable improvement indeed. We now may apply the procedure with  $N_1$  instead of  $N_0$  , and repeat until no further improvement is obtained. In practice it appears almost always to be the case that in that situation the reduced upper bound is near to the actual largest solution, anyway so small that simple methods of finding all the solutions below that bound suffice.
 
-In the p-adic case an analogous reduction of upper bounds can be reached,
-
-following a similar argument. We have for the linear form  $\Lambda$  (cf. (1.4)),
+In the p-adic case an analogous reduction of upper bounds can be reached, following a similar argument. We have for the linear form  $\Lambda$  (cf. (1.4)),
 
 $$\text{ord}_p(\Lambda) \geq c_1 + c_2 \cdot m_j ,$$
 
@@ -593,9 +568,7 @@ $$\left\{ \varsigma \cdot \epsilon_1^{a_1} \cdots \epsilon_r^{a_r} \mid \varsigm
 
 There are only finitely many roots of unity in  $K$ . Any set of independent units that generate the torsion-free part of the unit group is called a system of *fundamental units*.
 
-The number  $\alpha$  is called an *algebraic integer* if  $a_0 = 1$ . Let the *norm* of an
-
-element  $\alpha \in K$  be defined by
+The number  $\alpha$  is called an *algebraic integer* if  $a_0 = 1$ . Let the *norm* of an element  $\alpha \in K$  be defined by
 
 $$N_{K/\mathbb{Q}}(\alpha) = \prod_{\sigma} \sigma(\alpha) = \left( \prod_{i=1}^d \alpha_i \right)^{D/d}.$$
 
@@ -827,9 +800,7 @@ Then compute  $\log x_3$  by the Taylor series, which converges very fast, and c
 
 $$\log x = \log x_3 + k_3 \cdot \log 1.00000001 + k_2 \cdot \log 1.0001 + k_1 \cdot \log 1.1.$$
 
-When computing all this, one should take care of having the rounding off errors at each addition/multiplication under control. This can e.g. be done by using 'interval arithmetic', i.e. doing all computations twice with a few more digits than actually needed, rounding off in different directions at
-
-each step. Then a sufficiently small interval is found in which the exact number lies (with mathematical certainty).
+When computing all this, one should take care of having the rounding off errors at each addition/multiplication under control. This can e.g. be done by using 'interval arithmetic', i.e. doing all computations twice with a few more digits than actually needed, rounding off in different directions at each step. Then a sufficiently small interval is found in which the exact number lies (with mathematical certainty).
 
 Computation of  $\arctan x$  is done by the Taylor series
 
@@ -921,7 +892,7 @@ $$X \leq X_0 . \quad (3.4)$$
 
 Our aim is to find a constant  $X_1$ , of the size of  $\log X_0$ , such that in the real case (3.2) can be replaced by  $X \leq X_1$ , and in the p-adic case the bound  $x_j \leq X_0$  (a consequence of (3.4)) can be improved to  $x_j \leq X_1$ .
 
-In the forthcoming sections we will treat all cases, according to the classification given above. We insert Sections 3.4, 3.5 on the L<sup>3</sup>-algorithm, which will be our main computational tool, Section 3.6 on finding short vectors in lattices, and Section 3.13 on certain sublattices that are useful for our applications.
+In the forthcoming sections we will treat all cases, according to the classification given above. We insert Sections 3.4, 3.5 on the  $L^3$ -algorithm, which will be our main computational tool, Section 3.6 on finding short vectors in lattices, and Section 3.13 on certain sublattices that are useful for our applications.
 
 ### 3.2. Homogeneous one-dimensional approximation in the real case: continued fractions.
 
@@ -1023,9 +994,7 @@ this leads to (3.11). □
 
 If (3.10) is not true for the first convergent with denominator  $> X_0$ , then one should try some further convergents. If  $q$  is not essentially larger than  $X_0$ , then (3.11) yields a reduced upper bound for  $X$  of size  $\log X_0$ , as desired. If no  $q$  of the size of  $X_0$  can be found that also satisfies (3.10) (a situation which is very unlikely to occur, as experiments show), then not all is lost, since then only very few exceptional possible solutions have to be checked. See Baker and Davenport [1969] for details.
 
-Summarizing, we see that in this case the essential idea is that an extremely large solution of (3.1) and (3.2) leads to a large range of convergents  $p/q$  of  $\vartheta$  for which the values of  $\|q \cdot \psi\|$  are all extremely small. In practice it appears to be the case that  $q \cdot \psi$  is always far enough from the nearest
-
-integer (the values of  $\|q \cdot \psi\|$  seem to be distributed randomly over the interval  $[0, 0.5]$ ). This method has been used in practice by Baker and Davenport [1969] as we already mentioned, by Ellison, Ellison, Pesek, Stahl and Stahl [1972], by Steiner [1986], and by Gaál [1988]. We shall use it in Chapter 4. Note that the method that we develop in Section 3.8 for the multi-dimensional inhomogeneous case, can be used in the one-dimensional case as well, as has been demonstrated in de Weger [1989<sup>b</sup>].
+Summarizing, we see that in this case the essential idea is that an extremely large solution of (3.1) and (3.2) leads to a large range of convergents  $p/q$  of  $\vartheta$  for which the values of  $\|q \cdot \psi\|$  are all extremely small. In practice it appears to be the case that  $q \cdot \psi$  is always far enough from the nearest integer (the values of  $\|q \cdot \psi\|$  seem to be distributed randomly over the interval  $[0, 0.5]$ ). This method has been used in practice by Baker and Davenport [1969] as we already mentioned, by Ellison, Ellison, Pesek, Stahl and Stahl [1972], by Steiner [1986], and by Gaál [1988]. We shall use it in Chapter 4. Note that the method that we develop in Section 3.8 for the multi-dimensional inhomogeneous case, can be used in the one-dimensional case as well, as has been demonstrated in de Weger [1989<sup>b</sup>].
 
 ### 3.4. The $L^3$ -lattice basis reduction algorithm, theory.
 
@@ -1087,9 +1056,7 @@ $$\ell(\Gamma, \mathbf{y})^2 \geq (r_{i_1} - s_{i_1})^2 \cdot |\underline{b}_{i_
 
 Obviously,  $i_1 \geq i_0$ . If  $i_1 = i_0$  the result follows at once. If  $i_1 > i_0$  then  $s_{i_1} \in \mathbb{Z}$ ,  $s_{i_1} \neq r_{i_1}$ , hence  $|r_{i_1} - s_{i_1}| \geq 1$ , and the result follows.  $\square$ 
 
-The above lemma is rather weak in the extraordinary situation that  $s_{i_0}$  is
-
-extremely close to an integer. If one of the other  $s_i$  is not close to an integer, we can apply the following variant.
+The above lemma is rather weak in the extraordinary situation that  $s_{i_0}$  is extremely close to an integer. If one of the other  $s_i$  is not close to an integer, we can apply the following variant.
 
 LEMMA 3.6. Let  $\underline{c}_1, \dots, \underline{c}_n$  be a reduced basis of the lattice  $\Gamma$ , and let  $y = \sum_{i=1}^n s_i \cdot \underline{c}_i$  for  $s_1, \dots, s_n \in \mathbb{R}$ , with not all  $s_i$  in  $\mathbb{Z}$ . Suppose that there is an index  $i_0$  and constants  $\delta_1, 0 < \delta_2 \leq \frac{1}{2}$  such that
 
@@ -1121,9 +1088,7 @@ and, using (3.12),
 
 $$\begin{aligned} |\underline{x}-\underline{z}|^2 &= \sum_{i=1}^n (r_i^* - t_i^*)^2 \cdot |\underline{b}_i^*|^2 \geq (r_{i_1}^* - t_{i_1}^*)^2 \cdot |\underline{b}_{i_1}^*|^2 \\ &\geq (r_{i_1}^* - t_{i_1}^*)^2 \cdot 2^{-(n-1)} \cdot |\underline{c}_1|^2. \end{aligned}$$
 
-Obviously,  $i_1 \geq i_0$ . If  $i_1 = i_0$  the result follows. If  $i_1 > i_0$  then
-
- $t_{i_1} \in \mathbb{Z}$ ,  $t_{i_1} \neq r_{i_1}$ , hence  $|r_{i_1} - t_{i_1}| \geq 1 > \delta_2$ , and the result follows.  $\square$ 
+Obviously,  $i_1 \geq i_0$ . If  $i_1 = i_0$  the result follows. If  $i_1 > i_0$  then $t_{i_1} \in \mathbb{Z}$ ,  $t_{i_1} \neq r_{i_1}$ , hence  $|r_{i_1} - t_{i_1}| \geq 1 > \delta_2$ , and the result follows.  $\square$
 
 **Remark.** Babai [1986] showed that the  $L^3$ -algorithm can be used to find a lattice point  $x$  with  $|x-y| \leq c \cdot \ell(\Gamma, y)$  for a constant  $c$  depending on the dimension of the lattice only. This result can also be used instead of Lemma 3.5 or 3.6.
 
@@ -1143,33 +1108,20 @@ $$d_i = d_{i-1} \cdot B_i. \tag{3.14}$$
 
 We can now rewrite the algorithm in terms of  $\underline{c}_i, d_i, \lambda_{i,j}$  in stead of  $b_i^*, B_i, \mu_{i,j}$ , thus eliminating all non-integral rationals. We give this variant of the  $L^3$ -algorithm in Fig. 1. All the lines in this variant are evident from applying (3.13) and (3.14) to the corresponding lines in the original algorithm, except the lines (A), (B) and (C), which will be explained below.
 
-We added a few lines to the algorithm, in order to compute the matrix of the transformation from the initial to the reduced basis. Let  $\mathcal{B}$  be the matrix with column vectors  $b_1, \dots, b_n$ , the initial basis of the lattice  $\Gamma$ , which is the input for the algorithm. We say:  $\mathcal{B}$  is the matrix associated to the basis  $b_1, \dots, b_n$ . Let  $\mathcal{C}$  be the matrix associated to the reduced
+We added a few lines to the algorithm, in order to compute the matrix of the transformation from the initial to the reduced basis. Let  $\mathcal{B}$  be the matrix with column vectors  $b_1, \dots, b_n$ , the initial basis of the lattice  $\Gamma$ , which is the input for the algorithm. We say:  $\mathcal{B}$  is the matrix associated to the basis  $b_1, \dots, b_n$ . Let  $\mathcal{C}$  be the matrix associated to the reduced basis  $\underline{c}_1, \dots, \underline{c}_n$ , which the algorithm delivers as output. Then we define this transformation matrix  $V$  by
 
-```
-d0 := 1 ;
-ci := bi ;
-(A)  $\left. \begin{aligned} \lambda_{i,j} &:= (b_i, c_j) ; \\ c_i &:= (d_j \cdot c_i - \lambda_{i,j} \cdot c_j) / d_{j-1} \\ d_i &:= (c_i, c_i) / d_{i-1} \end{aligned} \right\} \text{for } j=1, \dots, i-1 ; \text{for } i=1, \dots, n ;$ 
-k := 2 ;
-(1) perform (*) for  $\ell = k-1$  ;
-if  $4 \cdot d_{k-2} \cdot d_k < 3 \cdot d_{k-1}^2 - 4 \cdot \lambda_{k,k-1}^2$  go to (2) ;
-perform (*) for  $\ell = k-2, \dots, 1$  ;
-if  $k = n$  terminate ;
-k := k+1 ; go to (1) ;
-(2)  $\left[ \begin{array}{c} b_{k-1} \\ b_k \end{array} \right] := \left[ \begin{array}{c} b_k \\ b_{k-1} \end{array} \right]$  ;
- $\left[ \begin{array}{c} u_{k-1} \\ u_k \end{array} \right] := \left[ \begin{array}{c} u_k \\ u_{k-1} \end{array} \right]$  ;  $\left[ \begin{array}{c} v_{k-1}^T \\ v_k^T \end{array} \right] := \left[ \begin{array}{c} v_k^T \\ v_k^T \\ v_{k-1}^T \end{array} \right]$  ;
- $\left[ \begin{array}{c} \lambda_{k-1,j} \\ \lambda_{k,j} \end{array} \right] := \left[ \begin{array}{c} \lambda_{k,j} \\ \lambda_{k-1,j} \end{array} \right]$  for  $j = 1, \dots, k-2$  ;
-(B)  $\left[ \begin{array}{c} \lambda_{i,k-1} \\ \lambda_{i,k} \end{array} \right] := (\lambda_{i,k-1} \cdot \left[ \begin{array}{c} \lambda_{k,k-1} \\ d_k \end{array} \right] + \lambda_{i,k} \cdot \left[ \begin{array}{c} d_{k-2} \\ -\lambda_{k,k-1} \end{array} \right]) / d_{k-1}$ 
-for  $i = k+1, \dots, n$  ;
-(C)  $d_{k-1} := (d_{k-2} \cdot d_k + \lambda_{k,k-1}^2) / d_{k-1}$  ;
-if  $k > 2$  then  $k := k-1$  ;
-go to (1) ;
-(*) if  $2 \cdot |\lambda_{k,\ell}| > d_\ell$  then
- $\left\{ \begin{array}{l} r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell ; \\ b_k := b_k - r \cdot b_\ell ; u_k := u_k - r \cdot u_\ell ; v_\ell^T := v_\ell^T + r \cdot v_k^T ; \\ \lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j} \text{ for } j = 1, \dots, \ell-1 ; \\ \lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell . \end{array} \right.$
-```
+| $d_0 := 1$ ;<br>$c_i := b_i$ ;<br>$\lambda_{i,j} := (b_i, c_j)$ ;<br>$c_i := (d_j \cdot c_i - \lambda_{i,j} \cdot c_j) / d_{j-1}$ } for $j=1, \dots, i-1$ ;<br>$d_i := (c_i, c_i) / d_{i-1}$ } for $i=1, \dots, n$ ;<br>$k := 2$ ;<br>(1) perform (*) for $\ell = k-1$ ;<br>$if 4 \cdot d_{k-2} \cdot d_k < 3 \cdot d_{k-1}^2 - 4 \cdot \lambda_{k,k-1}^2$ go to (2) ;<br>perform (*) for $\ell = k-2, \dots, 1$ ;<br>if $k = n$ terminate ;<br>$k := k+1$ ; go to (1) ;<br>(2) $\begin{bmatrix} b_{k-1} \\ b_k \end{bmatrix} := \begin{bmatrix} b_k \\ b_{k-1} \end{bmatrix}$ ;<br>$\begin{bmatrix} u_{k-1} \\ u_k \end{bmatrix} := \begin{bmatrix} u_k \\ u_{k-1} \end{bmatrix}$ ; $\begin{bmatrix} y'_{k-1} \\ y'_k \end{bmatrix} := \begin{bmatrix} y'_k \\ y'_{k-1} \end{bmatrix}$ ;<br>$\begin{bmatrix} \lambda_{k-1,j} \\ \lambda_{k,j} \end{bmatrix} := \begin{bmatrix} \lambda_{k,j} \\ \lambda_{k-1,j} \end{bmatrix}$ for $j = 1, \dots, k-2$ ;<br>(B) $\begin{bmatrix} \lambda_{i,k-1} \\ \lambda_{i,k} \end{bmatrix} := (\lambda_{i,k-1} \cdot \begin{bmatrix} \lambda_{k,k-1} \\ d_k \end{bmatrix} + \lambda_{i,k} \cdot \begin{bmatrix} d_{k-2} \\ -\lambda_{k,k-1} \end{bmatrix}) / d_{k-1}$<br>for $i = k+1, \dots, n$ ;<br>(C) $d_{k-1} := (d_{k-2} \cdot d_k + \lambda_{k,k-1}^2) / d_{k-1}$ ;<br>if $k > 2$ then $k := k-1$ ;<br>go to (1) ;<br>(*) if $2 \cdot  \lambda_{k,\ell}  > d_\ell$ then <table border="0" style="margin-left: 20px;"> <tr> <td><math>r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell</math> ;</td> </tr> <tr> <td><math>b_k := b_k - r \cdot b_\ell</math> ; <math>u_k := u_k - r \cdot u_\ell</math> ; <math>y'_\ell := y'_\ell + r \cdot y'_k</math> ;</td> </tr> <tr> <td><math>\lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j}</math> for <math>j = 1, \dots, \ell-1</math> ;</td> </tr> <tr> <td><math>\lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell</math> .</td> </tr> </table> | $r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell$ ; | $b_k := b_k - r \cdot b_\ell$ ; $u_k := u_k - r \cdot u_\ell$ ; $y'_\ell := y'_\ell + r \cdot y'_k$ ; | $\lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j}$ for $j = 1, \dots, \ell-1$ ; | $\lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell$ . | $\left. \begin{array}{l} \\ \\ \end{array} \right\}$ for $j=1, \dots, i-1$ ; for $i=1, \dots, n$ ;<br>$k := 2$ ;<br>(1) perform (*) for $\ell = k-1$ ;<br>$if 4 \cdot d_{k-2} \cdot d_k < 3 \cdot d_{k-1}^2 - 4 \cdot \lambda_{k,k-1}^2$ go to (2) ;<br>perform (*) for $\ell = k-2, \dots, 1$ ;<br>if $k = n$ terminate ;<br>$k := k+1$ go to (1) ;<br>(2) $\begin{bmatrix} b_{k-1} \\ b_k \end{bmatrix} := \begin{bmatrix} b_k \\ b_{k-1} \end{bmatrix}$ ;<br>$\begin{bmatrix} u_{k-1} \\ u_k \end{bmatrix} := \begin{bmatrix} u_k \\ u_{k-1} \end{bmatrix}$ ; $\begin{bmatrix} y'_{k-1} \\ y'_k \end{bmatrix} := \begin{bmatrix} y'_k \\ y'_{k-1} \end{bmatrix}$ ;<br>$\begin{bmatrix} \lambda_{k-1,j} \\ \lambda_{k,j} \end{bmatrix} := \begin{bmatrix} \lambda_{k,j} \\ \lambda_{k-1,j} \end{bmatrix}$ for $j = 1, \dots, k-2$ ;<br>(B) $\begin{bmatrix} \lambda_{i,k-1} \\ \lambda_{i,k} \end{bmatrix} := (\lambda_{i,k-1} \cdot \begin{bmatrix} \lambda_{k,k-1} \\ d_k \end{bmatrix} + \lambda_{i,k} \cdot \begin{bmatrix} d_{k-2} \\ -\lambda_{k,k-1} \end{bmatrix}) / d_{k-1}$<br>for $i = k+1, \dots, n$ ;<br>(C) $d_{k-1} := (d_{k-2} \cdot d_k + \lambda_{k,k-1}^2) / d_{k-1}$ ;<br>if $k > 2$ then $k := k-1$ ;<br>go to (1) ;<br>(*) if $2 \cdot  \lambda_{k,\ell}  > d_\ell$ then <table border="0" style="margin-left: 20px;"> <tr> <td><math>r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell</math> ;</td> </tr> <tr> <td><math>b_k := b_k - r \cdot b_\ell</math> ; <math>u_k := u_k - r \cdot u_\ell</math> ; <math>y'_\ell := y'_\ell + r \cdot y'_k</math> ;</td> </tr> <tr> <td><math>\lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j}</math> for <math>j = 1, \dots, \ell-1</math> ;</td> </tr> <tr> <td><math>\lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell</math> .</td> </tr> </table> | $r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell$ ; | $b_k := b_k - r \cdot b_\ell$ ; $u_k := u_k - r \cdot u_\ell$ ; $y'_\ell := y'_\ell + r \cdot y'_k$ ; | $\lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j}$ for $j = 1, \dots, \ell-1$ ; | $\lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell$ . |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| $r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell$ ;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $b_k := b_k - r \cdot b_\ell$ ; $u_k := u_k - r \cdot u_\ell$ ; $y'_\ell := y'_\ell + r \cdot y'_k$ ;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $\lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j}$ for $j = 1, \dots, \ell-1$ ;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $\lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell$ .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $r := \text{integer nearest to } \lambda_{k,\ell} / d_\ell$ ;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $b_k := b_k - r \cdot b_\ell$ ; $u_k := u_k - r \cdot u_\ell$ ; $y'_\ell := y'_\ell + r \cdot y'_k$ ;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $\lambda_{k,j} := \lambda_{k,j} - r \cdot \lambda_{\ell,j}$ for $j = 1, \dots, \ell-1$ ;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
+| $\lambda_{k,\ell} := \lambda_{k,\ell} - r \cdot d_\ell$ .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                               |                                                                                                       |                                                                                          |                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                               |                                                                                                       |                                                                                          |                                                           |
 
 Figure 1. Variant of the L<sup>3</sup>-algorithm.
-
-basis  $\underline{c}_1, \dots, \underline{c}_n$ , which the algorithm delivers as output. Then we define this transformation matrix  $V$  by
 
 $$\mathcal{C} = \mathcal{B} \cdot V .$$
 
@@ -1229,7 +1181,7 @@ $$\begin{aligned} d_{k-1} \cdot \lambda'_{i,k-1} &= \lambda_{k,k-1} \cdot \lambd
 
 Finally, from (3.19) we see
 
-$$\frac{\lambda'_{i,k}}{d_k} = \frac{\lambda_{i,k-1}}{d_{k-1}} - \frac{\lambda_{k,k-1}}{d_{k-1}} \cdot \frac{\lambda_{i,k}}{d_k},$$
+$$\frac{\lambda'_{i,k}}{d_k} = \frac{\lambda_{i,k-1}}{d_{}^{d_{k-1}}} - \frac{\lambda_{k,k-1}}{d_{k-1}} \cdot \frac{\lambda_{i,k}}{d_k},$$
 
 and (B) follows.
 
@@ -1241,7 +1193,7 @@ where the  $\theta_i$  are large integers, that may have several hundreds of dec
 
 Let  $k$  be a natural number (the number of steps), and let  $\ell$  be a natural number such that the  $\theta_i$  have about  $k \cdot \ell$  (decimal) digits. For  $i = 1, \dots, n$  and  $j = 1, \dots, k$  put
 
-$$\theta_i^{(j)} = [\theta_i/10^{\ell \cdot (k-j)}],$$
+$$\theta_i^{(j)} = [\theta_i / 10^{\ell \cdot (k-j)}],$$
 
 and define  $\Psi_i^{(j)}$  by
 
@@ -1257,7 +1209,7 @@ Then it follows at once that
 
 $$\mathbf{a}_{j+1} = \mathcal{C} \cdot \mathbf{a}_j + \mathcal{D}_j .$$
 
-Notice that  $\mathbf{a}_k = \mathbf{a}$ , since  $\theta_i^{(k)} = \theta_i$ . Put  $u_0 = j$ ,  $\mathcal{B}_1 = \mathbf{a}_1$ . For some  $j \geq 1$  let  $\mathcal{B}_j$  and  $u_{j-1}$  be known matrices. Then we apply the  $L^3$ -algorithm to  $\mathcal{B} = \mathcal{B}_j$ ,  $u = u_{j-1}$ , and  $u^{-1}$ . We thus find matrices  $\mathcal{C}_j$ ,  $u_j$ , and  $u_j^{-1}$  such that
+Notice that  $\mathbf{a}_k = \mathbf{a}_j$ , since  $\theta_i^{(k)} = \theta_i$ . Put  $u_0 = j$ ,  $\mathcal{B}_1 = \mathbf{a}_1$ . For some  $j \geq 1$  let  $\mathcal{B}_j$  and  $u_{j-1}$  be known matrices. Then we apply the  $L^3$ -algorithm to  $\mathcal{B} = \mathcal{B}_j$ ,  $u = u_{j-1}$ , and  $u^{-1}$ . We thus find matrices  $\mathcal{C}_j$ ,  $u_j$ , and  $u_j^{-1}$  such that
 
 $$\mathcal{C}_j = \mathcal{B}_j \cdot u_{j-1}^{-1} \cdot u_j .$$
 
@@ -1338,17 +1290,17 @@ go to (2) ;
  $T_i := T_{i+1} - q_{i+1,i+1} \cdot (x_{i+1} + U_{i+1})^2$  ;
 go to (1) ;
 (5) if  $x_i = 0$  for  $1 \leq i \leq n$  , terminate ;
-compute and print  $\mathbf{x} = \mathbf{U} \cdot (x_{\pi^{-1}(1)}, \dots, x_{\pi^{-1}(n)})^T$  ;
+compute and print  $\mathbf{x} = \mathbf{U} \cdot (x_{\pi^{-1}(1)}^{-1}, \dots, x_{\pi^{-1}(n)}^{-1})^T$  ;
 go to (2).
 ```
 
 Figure 2. The Fincke and Pohst Algorithm.
 
-$$z = \sum_{i=1}^n r_i \cdot b_i .$$
+$$\underline{z} = \sum_{i=1}^n r_i \cdot \underline{b}_i .$$
 
-Then  $|y-z| < C'$  for some constant  $C'$  ( $C' = \frac{n}{2} \cdot |b_i|$  will do). Since  $z \in \Gamma$  it suffices to search for all lattice points  $u$  with  $|u| \leq C + C'$ , and compute for each such  $u$  also  $x = z + u$ , since  $|x-y| < C$  implies
+Then  $|\underline{y}-\underline{z}| < C'$  for some constant  $C'$  ( $C' = \frac{n}{2} \cdot |\underline{b}_i|$  will do). Since  $\underline{z} \in \Gamma$  it suffices to search for all lattice points  $\underline{u}$  with  $|\underline{u}| \leq C + C'$ , and compute for each such  $\underline{u}$  also  $\underline{x} = \underline{z} + \underline{u}$ , since  $|\underline{x}-\underline{y}| < C$  implies
 
-$$|u| \leq |x-y| + |y-z| \leq C + C' .$$
+$$|\underline{u}| \leq |\underline{x}-\underline{y}| + |\underline{y}-\underline{z}| \leq C + C' .$$
 
 ### 3.7. Homogeneous multi-dimensional approximation in the real case: real approximation lattices.
 
@@ -1360,11 +1312,11 @@ We assume that  $n \geq 2$ . The case  $n = 2$  has already been discussed in Se
 
 Let  $C$  be a large enough integer, that is of the order of magnitude of  $X_0^n$ . Let  $\gamma \in \mathbb{N}$  be a constant (we will explain its use later). We define the approximation lattice  $\Gamma$  by the matrix
 
-$$\mathfrak{B} = \begin{bmatrix} \gamma & & & & \emptyset \\ & \ddots & & & \\ \emptyset & & \ddots & & \gamma \\ [\gamma \cdot C \cdot \theta_1] & \dots & [\gamma \cdot C \cdot \theta_{n-1}] & [\gamma \cdot C \cdot \theta_n] & \end{bmatrix} ,$$
+$$\mathcal{X} = \begin{bmatrix} \gamma & & & & \\ & \ddots & & & \\ & & \ddots & & \\ & & & \gamma & \\ [\gamma \cdot C \cdot \theta_1] & \dots & [\gamma \cdot C \cdot \theta_{n-1}] & [\gamma \cdot C \cdot \theta_n] & \end{bmatrix},$$
 
-of which the column vectors  $b_1, \dots, b_n$  are a basis of the lattice. Then  $\Gamma$  is a sublattice of  $Z^n$  of determinant  $\gamma^{n-1} \cdot [\gamma \cdot C \cdot \theta_n]$ , which is of size  $C$ . A lattice point  $x$  has the form
+of which the column vectors  $\underline{b}_1, \dots, \underline{b}_n$  are a basis of the lattice. Then  $\Gamma$  is a sublattice of  $\mathbb{Z}^n$  of determinant  $\gamma^{n-1} \cdot [\gamma \cdot C \cdot \theta_n]$ , which is of size  $C$ . A lattice point  $\underline{x}$  has the form
 
-$$x = \sum_{i=1}^n x_i \cdot b_i = (\gamma \cdot x_1, \dots, \gamma \cdot x_{n-1}, \tilde{\Lambda})^T ,$$
+$$\underline{x} = \sum_{i=1}^n x_i \cdot \underline{b}_i = (\gamma \cdot x_1, \dots, \gamma \cdot x_{n-1}, \tilde{\Lambda})^T,$$
 
 where the  $x_i$  are integers, and
 
@@ -1474,13 +1426,11 @@ $$X_0^{n-1}/C \cdot X_0^{n-1} = C^{-1} \approx X_0^{-n} \approx q^{-(1+1/(n-1))}
 
 as desired.
 
-The above method has been applied in practice to solve Thue and Thue-Mahler equations by Agrawal, Coates, Hunt and van der Poorten [1980] (using multi-dimensional continued fractions instead of the  $L^3$ -algorithm), Pethö and Schulenberg [1987], and Blass, Glass, Meronk and Steiner [1987<sup>a</sup>], [1987<sup>b</sup>]. So it has proved to be useful. However, we prefer another method, for several reasons. Firstly, it is close to the homogeneous case as described in the previous section, whereas the generalized Davenport method has no obvious counterpart for the homogeneous case. Secondly, it actually produces solutions for which the linear form  $\Lambda$  is almost as near to zero as possible under the condition  $X \leq X_0$ . Specifically, if a linear relation between the  $\vartheta_i$  exists, but had not been noticed before (a situation that may occur in practice, cf. Agrawal, Coates, Hunt and van der Poorten [1980]), the method detects these relations, by finding explicitly an extremely short lattice vector (resp. a lattice vector extremely near to a given point) giving the coefficients of the relation. Thirdly, an analogous method for the  $p$ -adic case can be given (see Section 3.11). Finally, variations as indicated in Section 1.4 are possible. Concerning computation time we think that the two
-
-methods are about equally fast.
+The above method has been applied in practice to solve Thue and Thue-Mahler equations by Agrawal, Coates, Hunt and van der Poorten [1980] (using multi-dimensional continued fractions instead of the  $L^3$ -algorithm), Pethö and Schulenberg [1987], and Blass, Glass, Meronk and Steiner [1987<sup>a</sup>], [1987<sup>b</sup>]. So it has proved to be useful. However, we prefer another method, for several reasons. Firstly, it is close to the homogeneous case as described in the previous section, whereas the generalized Davenport method has no obvious counterpart for the homogeneous case. Secondly, it actually produces solutions for which the linear form  $\Lambda$  is almost as near to zero as possible under the condition  $X \leq X_0$ . Specifically, if a linear relation between the  $\vartheta_i$  exists, but had not been noticed before (a situation that may occur in practice, cf. Agrawal, Coates, Hunt and van der Poorten [1980]), the method detects these relations, by finding explicitly an extremely short lattice vector (resp. a lattice vector extremely near to a given point) giving the coefficients of the relation. Thirdly, an analogous method for the  $p$ -adic case can be given (see Section 3.11). Finally, variations as indicated in Section 1.4 are possible. Concerning computation time we think that the two methods are about equally fast.
 
 The method works as follows. We take the approximation lattice  $\Gamma$  exactly as in the homogeneous case (cf. the previous section), with constants  $\gamma$ ,  $C$  chosen properly, i.e.  $C$  is of the size  $X_0^n$ . Compute with the  $L^3$ -algorithm a reduced basis  $\underline{c}_1, \dots, \underline{c}_n$  of  $\Gamma$ . Let  $\mathcal{C}$  be the matrix associated to this basis, and compute also the transformation matrix  $\mathcal{U}$  with  $\mathcal{C} = \mathcal{B} \cdot \mathcal{U}$ , and its inverse  $\mathcal{U}^{-1}$ . Note that  $\mathcal{B}^{-1}$ , and hence also  $\mathcal{C}^{-1}$ , are easy to compute, namely by
 
-$$\mathcal{B}^{-1} = \begin{bmatrix} 1/\gamma & & & & \emptyset \\ & \ddots & & & \\ & \emptyset & & 1/\gamma & \\ -\frac{[\gamma \cdot C \cdot \theta_1]}{\gamma \cdot [\gamma \cdot C \cdot \theta_n]} & \cdots & -\frac{[\gamma \cdot C \cdot \theta_{n-1}]}{\gamma \cdot [\gamma \cdot C \cdot \theta_n]} & & 1 \\ & & & \ddots & \end{bmatrix}$$
+$$\mathcal{B}^{-1} = \begin{bmatrix} 1/\gamma & & & & & & \emptyset \\ & \ddots & & & & & \\ & & \emptyset & & 1/\gamma & & \\ & & & \ddots & & & \\ -\frac{[\gamma \cdot C \cdot \theta_1]}{\gamma \cdot [\gamma \cdot C \cdot \theta_n]} & \dots & -\frac{[\gamma \cdot C \cdot \theta_{n-1}]}{\gamma \cdot [\gamma \cdot C \cdot \theta_n]} & & 1 \\ & & & \ddots & & & \\ & & & & \ddots & & \end{bmatrix}$$
 
 and our version of the  $L^3$ -algorithm (Fig. 1). Let  $\mathbf{y} \in \mathbb{Z}^n$  be defined by
 
@@ -1504,9 +1454,7 @@ Then (3.1) has no solutions with
 
 $$\frac{1}{\delta} \cdot \log(\gamma \cdot C \cdot c/X_1) \leq X \leq X_1. \quad (3.27)$$
 
-Remark. We apply this lemma for  $X_1 = X_0$ . If condition (3.26) then fails, we must take a larger constant  $C$ . If it holds for a constant  $C$  of the
-
-size  $X_0^n$ , then (3.27) yields a reduced lower bound for  $X$  of size  $\log X_0$ .
+Remark. We apply this lemma for  $X_1 = X_0$ . If condition (3.26) then fails, we must take a larger constant  $C$ . If it holds for a constant  $C$  of the size  $X_0^n$ , then (3.27) yields a reduced lower bound for  $X$  of size  $\log X_0$ .
 
 Proof. Let  $x_1, \dots, x_n$  be a solution of (3.1) with  $0 < X \leq X_1$ . Consider the lattice point
 
@@ -1562,9 +1510,7 @@ Then (3.28) has no solutions with
 
 $$(r - c_1')/c_2 < x \leq X_1. \quad (3.30)$$
 
-Remark. We apply the lemma with  $X_1 = X_0$ . The assumption behind the lemma is that in the p-adic expansion of  $\vartheta'$  no long sequences of zeroes appear. In fact, it seems that in our applications the numbers  $u_i$  are distributed randomly over  $(0, 1, \dots, p-1)$ . Then the minimal  $r$  satisfying (3.29)
-
-will not be much larger than  $\log X_0/\log p$ , and then (3.30) yields a reduced upper bound of size  $\log X_0$ , as desired.
+Remark. We apply the lemma with  $X_1 = X_0$ . The assumption behind the lemma is that in the p-adic expansion of  $\vartheta'$  no long sequences of zeroes appear. In fact, it seems that in our applications the numbers  $u_i$  are distributed randomly over  $(0, 1, \dots, p-1)$ . Then the minimal  $r$  satisfying (3.29) will not be much larger than  $\log X_0/\log p$ , and then (3.30) yields a reduced upper bound of size  $\log X_0$ , as desired.
 
 Proof. Let  $x \leq X_1$  satisfy (3.28). Suppose that  $\text{ord}_p(\vartheta' - x) \geq r + 1$ . Then
 
@@ -1653,15 +1599,15 @@ $$\mathfrak{B}_\mu = \begin{pmatrix} 1 & & & & \emptyset \\ & \ddots & & & \\ \e
 
 Then we have the following result.
 
-LEMMA 3.13. The lattice  $\Gamma_\mu$ , associated to the above defined matrix  $\mathfrak{B}_\mu$ , is equal to the set
+LEMMA 3.13. The lattice  $\Gamma_\mu$ , associated to the above defined matrix  $\mathcal{B}_\mu$ , is equal to the set
 
 $$\Gamma_\mu = \{ (x_1, \dots, x_n)^T \in \mathbb{Z}^n \mid \text{ord}_p(\Lambda') \geq \mu \} .$$
 
-Proof. For any  $x = (x_1, \dots, x_n)^T \in \Gamma_\mu$  there exists a  $z = (z_1, \dots, z_n)^T \in \mathbb{Z}^n$  such that  $x = \mathfrak{B}_\mu \cdot z$  . Then  $x_i = z_i$  for  $i = 1, \dots, n-1$ , and
+Proof. For any  $x = (x_1, \dots, x_n)^T \in \Gamma_\mu$  there exists a  $z = (z_1, \dots, z_n)^T \in \mathbb{Z}^n$  such that  $x = \mathcal{B}_\mu \cdot z$  . Then  $x_i = z_i$  for  $i = 1, \dots, n-1$ , and
 
 $$x_n = \sum_{i=1}^{n-1} z_i \cdot \vartheta'_i(\mu) + z_n \cdot p^\mu \equiv \sum_{i=1}^{n-1} x_i \cdot \vartheta'_i \pmod{p^\mu} .$$
 
-Hence  $\text{ord}_p(\Lambda') \geq \mu$  . Conversely, for any  $x = (x_1, \dots, x_n)^T$  such that  $\text{ord}_p(\Lambda') \geq \mu$  there obviously exists a  $z \in \mathbb{Z}^n$  such that  $x = \mathfrak{B}_\mu \cdot z$  .  $\square$ 
+Hence  $\text{ord}_p(\Lambda') \geq \mu$  . Conversely, for any  $x = (x_1, \dots, x_n)^T$  such that  $\text{ord}_p(\Lambda') \geq \mu$  there obviously exists a  $z \in \mathbb{Z}^n$  such that  $x = \mathcal{B}_\mu \cdot z$  .  $\square$ 
 
 Using the L<sup>3</sup>-algorithm we can compute a lower bound for  $\ell(\Gamma_\mu)$  . Then we can apply the following lemma, which is a direct generalization of Lemma 3.12.
 
@@ -1741,9 +1687,7 @@ In Section 2.3 we have seen that for a  $\xi \in \mathbb{Q}_p$  if  $\text{ord}_
 
 $$\xi = \alpha_0 \cdot \prod_{i=1}^n \alpha_i^{x_i} ,$$
 
-for which  $\text{ord}_p(\xi-1)$  is large. This implies that  $\text{ord}_p(\log_p(\xi))$  is large too, on which we based the definition of our approximation lattices. However, the converse is not necessarily true:  $\text{ord}_p(\log_p(\xi))$  being large does not imply that  $\text{ord}_p(\xi-1)$  is large. This is due to the fact that the p-adic
-
-logarithm is a multi-branched function. To be more precise, for any root of unity  $\zeta \in \mathbb{Q}_p$  we have  $\log_p(\zeta) = 0$  (cf. Section 2.3). In  $\mathbb{Q}_p$  there exist only the  $(p-1)$  th roots of unity if  $p$  is odd, and only  $\pm 1$  as roots of unity if  $p = 2$ . Let  $\zeta$  be a primitive  $(p-1)$  th root of unity if  $p$  is odd, and  $\zeta = -1$  if  $p = 2$ . It follows that  $\text{ord}_p(\log_p(\zeta))$  being large implies that for some  $k \in \{0, 1, \dots, p-2\}$  (or  $k \in \{0, 1\}$  if  $p = 2$ )
+for which  $\text{ord}_p(\xi-1)$  is large. This implies that  $\text{ord}_p(\log_p(\xi))$  is large too, on which we based the definition of our approximation lattices. However, the converse is not necessarily true:  $\text{ord}_p(\log_p(\xi))$  being large does not imply that  $\text{ord}_p(\xi-1)$  is large. This is due to the fact that the p-adic logarithm is a multi-branched function. To be more precise, for any root of unity  $\zeta \in \mathbb{Q}_p$  we have  $\log_p(\zeta) = 0$  (cf. Section 2.3). In  $\mathbb{Q}_p$  there exist only the  $(p-1)$  th roots of unity if  $p$  is odd, and only  $\pm 1$  as roots of unity if  $p = 2$ . Let  $\zeta$  be a primitive  $(p-1)$  th root of unity if  $p$  is odd, and  $\zeta = -1$  if  $p = 2$ . It follows that  $\text{ord}_p(\log_p(\zeta))$  being large implies that for some  $k \in \{0, 1, \dots, p-2\}$  (or  $k \in \{0, 1\}$  if  $p = 2$ )
 
 $$\text{ord}_p(\log_p(\zeta)) = \text{ord}_p(\zeta - \zeta^k).$$
 
@@ -1812,7 +1756,7 @@ $$k(\underline{x}) \equiv y_n^* \cdot k(\underline{b}'_n) \pmod{(p-1)/2} ,$$
 $$k(\underline{x}) \equiv y_n^{\#} \cdot k(\underline{b}'_n) \pmod{(p-1)} .$$
 
 So  $\underline{x} \in \Gamma_\mu^*$  if and only if  $\gamma_n^* \mid y_n^*$ , and  $\underline{x} \in \Gamma_\mu^{\#}$  if and only if  $\gamma_n^{\#} \mid y_n^{\#}$ .  
- This proves the result.  $\square$ 
+ This proves the result. □
 
 ## CHAPTER 4. S-INTEGRAL ELEMENTS OF BINARY RECURRENCE SEQUENCES.
 
@@ -1832,9 +1776,7 @@ in nonnegative integers  $n, m_1, \dots, m_s$ . We will study both the cases of 
 
 Mignotte [1984<sup>a</sup>], [1984<sup>b</sup>] indicated how in some instances (4.1) with  $s = 1$  can be solved by congruence techniques. It is however not clear that his method will work for any equation (4.1) with  $s = 1$ . Moreover, his method seems not to be generalizable for  $s > 1$ . Pethö [1985] has given a reduction algorithm, based on the Gelfond-Baker method, to treat (4.1) in the case  $\Delta > 0$ ,  $w = s = 1$ .
 
-Our reduction algorithms are based on a simple case of  $p$ -adic diophantine approximation, namely the zero-dimensional case, cf. Section 3.9. In the
-
-hyperbolic case this suffices to be able to find all solutions of (4.1). This is based on a trivial observation on the exponential growth of  $|G_n|$  in this case. In the elliptic case the situation is essentially more complicated. Then information on the growth of  $|G_n|$  can be obtained from the complex Gelfond-Baker theory. Therefore in this case we have to combine the  $p$ -adic arguments with the one-dimensional homogeneous or inhomogeneous real diophantine approximation method, cf. Sections 3.2 and 3.3.
+Our reduction algorithms are based on a simple case of  $p$ -adic diophantine approximation, namely the zero-dimensional case, cf. Section 3.9. In the hyperbolic case this suffices to be able to find all solutions of (4.1). This is based on a trivial observation on the exponential growth of  $|G_n|$  in this case. In the elliptic case the situation is essentially more complicated. Then information on the growth of  $|G_n|$  can be obtained from the complex Gelfond-Baker theory. Therefore in this case we have to combine the  $p$ -adic arguments with the one-dimensional homogeneous or inhomogeneous real diophantine approximation method, cf. Sections 3.2 and 3.3.
 
 We shall give explicit upper bounds for the solutions of (4.1) which are small enough to admit the practical application of the reduction algorithms, if the parameters of the equation are not too large. Pethö [1985] pointed out that essentially better upper bounds hold for all but possibly one solutions. His reasoning is essentially the same as our reduction technique.
 
@@ -1926,15 +1868,7 @@ $$|G_n| \leq v \quad (4.7)$$
 
 in the variable  $n \in \mathbb{N}_0$ . We apply a result of Waldschmidt (see Section 2.3) from the complex theory of linear forms in logarithms, which gives an upper bound for  $n$  that is particularly good in  $v$ . See also Kiss [1979]. Let
 
-$$E = -\lambda \cdot \mu \cdot \Delta,$$
-
-$$U_2 = \frac{1}{2} \cdot \max(\pi, \log B), \quad U_3 = \frac{1}{2} \cdot \max(\pi, \log E),$$
-
-$$U_2^+ = \min(U_2, U_3), \quad U_3^+ = \max(U_2, U_3),$$
-
-$$C_1 = 3.362 \times 10^{21} \cdot U_2 \cdot U_3 \cdot \log(2 \cdot e \cdot U_2^+), \quad C_2 = \log(4 \cdot e \cdot U_3^+),$$
-
-$$C_3 = \max \left( \log(\pi/2 \cdot |\mu|) + C_1 \cdot C_2 + C_1 \cdot \log(4 \cdot C_1 / \log B), \right. \\ \left. \frac{1}{2} \cdot \log |\lambda \cdot \sqrt{\Delta}| \right) \cdot 4 / \log B.$$
+$$\begin{aligned} E &= -\lambda \cdot \mu \cdot \Delta, \\ U_2 &= \frac{1}{2} \cdot \max(\pi, \log B), \quad U_3 = \frac{1}{2} \cdot \max(\pi, \log E), \\ U_2^+ &= \min(U_2, U_3), \quad U_3^+ = \max(U_2, U_3), \\ C_1 &= 3.362 \times 10^{21} \cdot U_2 \cdot U_3 \cdot \log(2 \cdot e \cdot U_2^+), \quad C_2 = \log(4 \cdot e \cdot U_3^+), \\ C_3 &= \max(\log(\pi/2 \cdot |\mu|) + C_1 \cdot C_2 + C_1 \cdot \log(4 \cdot C_1 / \log B), \\ &\quad \frac{1}{2} \cdot \log |\lambda \cdot \sqrt{\Delta}|) \cdot 4 / \log B. \end{aligned}$$
 
 THEOREM 4.4. Let  $\Delta < 0$ ,  $v \in \mathbb{R}$ ,  $v \geq 1$ . If  $n \geq 0$  satisfies (4.7) then
 
@@ -1948,9 +1882,7 @@ COROLLARY 4.5. Let  $\Delta < 0$ . Any solution  $n, m_1, \dots, m_s$  of (4.1) 
 
 $$n < C_3 + \frac{4}{\log B} \cdot \left( \log |w| + \sum_{i=1}^s m_i \cdot \log p_i \right).$$
 
-Proof (of theorem 4.4). Note that  $|\alpha| = |\beta| = \sqrt{B} \geq \sqrt{2}$ . First we treat the case  $G_n = 0$ . Kiss [1979] gives an upper bound for such  $n$ , but since in our situation  $(G_0, G_1) = (G_1, B) = (A, B) = 1$ , we can do much better. Namely, put  $R_n = (\alpha^n - \beta^n) / (\alpha - \beta)$  for all  $n \in \mathbb{Z}$ . It is easy to show that  $R_n \in \mathbb{Z}$ 
-
-and  $R_{-n} = -B^{-n} \cdot R_n$  for all  $n \in \mathbb{Z}$ . Now  $G_{n_0} = \lambda \cdot \alpha^{n_0} + \mu \cdot \beta^{n_0} = 0$  implies
+Proof (of theorem 4.4). Note that  $|\alpha| = |\beta| = \sqrt{B} \geq \sqrt{2}$ . First we treat the case  $G_n = 0$ . Kiss [1979] gives an upper bound for such  $n$ , but since in our situation  $(G_0, G_1) = (G_1, B) = (A, B) = 1$ , we can do much better. Namely, put  $R_n = (\alpha^n - \beta^n) / (\alpha - \beta)$  for all  $n \in \mathbb{Z}$ . It is easy to show that  $R_n \in \mathbb{Z}$ and  $R_{-n} = -B^{-n} \cdot R_n$  for all  $n \in \mathbb{Z}$ . Now  $G_{n_0} = \lambda \cdot \alpha^{n_0} + \mu \cdot \beta^{n_0} = 0$  implies
 
 $$\begin{aligned} G_n &= \lambda \cdot \alpha^{n_0} \cdot \alpha^{n-n_0} + \mu \cdot \beta^{n_0} \cdot \beta^{n-n_0} = \lambda \cdot \alpha^{n_0} \cdot \sqrt{\Delta} \cdot R_{n-n_0} \\ &= -\lambda \cdot \beta^{-n_0} \cdot \sqrt{\Delta} \cdot B^n \cdot R_{n_0-n} . \end{aligned}$$
 
@@ -2060,38 +1992,36 @@ Next we study the inhomogeneous case  $\psi \neq 0$ . Again, let  $N$  be an upp
 Input:  $\varphi, \psi, B, v_0, N$ .
 Output: new, reduced upper bound  $N^*$  for all but a finite number of
 explicitly given  $n$ .
-(i) (initialization)  $N_0 := [N]$ ; compute the continued fraction
+(i) (initialization)  $N_0 := [N]$  ; compute the continued fraction
 
 $$|\varphi| = [0, a_1, a_2, \dots, a_{\ell_0}, \dots]$$
 
 and the convergents  $p_i/q_i$  for  $i = 1, \dots, \ell_0$ , with  $\ell_0$  so
 large that  $q_{\ell_0} > 4 \cdot N_0$  and  $\|q_{\ell_0} \cdot \psi\| > 2 \cdot N_0/q_{\ell_0}$ . (If such  $\ell_0$ 
 cannot be found within reasonable time, take  $\ell_0$  so large that
- $q_{\ell_0} > 4 \cdot N_0$ );  $i := 0$ ;
+ $q_{\ell_0} > 4 \cdot N_0$ ) ;  $i := 0$  ;
 (ii) (compute new bound)
 if  $\|q_{\ell_i} \cdot \psi\| > 2 \cdot N_i/q_{\ell_i}$ 
-then  $N_{i+1} := [2 \cdot \log(q_{\ell_i}^2 \cdot v_0/N_i)/\log B]$ ;
-else compute  $K \in \mathbb{Z}$  with  $|K - q_{\ell_i} \cdot \psi| \leq \frac{1}{2}$ ; compute
- $n_0 \in \mathbb{Z}$ ,  $0 \leq n_0 < q_{\ell_i}$ , with  $K = n_0 \cdot p_{\ell_i} \equiv 0 \pmod{q_{\ell_i}}$ ;
+then  $N_{i+1} := [2 \cdot \log(q_{\ell_i}^2 \cdot v_0/N_i)/\log B]$  ;
+else compute  $K \in \mathbb{Z}$  with  $|K - q_{\ell_i} \cdot \psi| \leq \frac{1}{2}$  ; compute
+ $n_0 \in \mathbb{Z}$ ,  $0 \leq n_0 < q_{\ell_i}$ , with  $K = n_0 \cdot p_{\ell_i} \equiv 0 \pmod{q_{\ell_i}}$  ;
 if  $n = n_0$  is a solution of (4.11), then print an
 appropriate message;
- $N_{i+1} := [2 \cdot \log(4 \cdot q_{\ell_i} \cdot v_0)/\log B]$ ;
+ $N_{i+1} := [2 \cdot \log(4 \cdot q_{\ell_i} \cdot v_0)/\log B]$  ;
 (iii) (terminate loop)
 if  $N_{i+1} < N_i$ 
-then  $i := i + 1$ ; compute the minimal  $\ell_i < \ell_{i-1}$  such that
+then  $i := i + 1$  ; compute the minimal  $\ell_i < \ell_{i-1}$  such that
  $q_{\ell_i} > 4 \cdot N_i$  and  $\|q_{\ell_i} \cdot \psi\| > 2 \cdot N_i/q_{\ell_i}$  (if such  $\ell_i$  does
-not exist, choose the minimal  $\ell_i$  with  $q_{\ell_i} > 4 \cdot N_i$ );
-goto (ii);
-else  $N^* := N_i$ ; stop.
+not exist, choose the minimal  $\ell_i$  with  $q_{\ell_i} > 4 \cdot N_i$ ) ;
+goto (ii) ;
+else  $N^* := N_i$  ; stop .
 ```
 
 Figure 5. ALGORITHM I. (reduces upper bound for (4.11) in the case  $\psi \neq 0$ ).
 
 LEMMA 4.7. Algorithm I terminates. Inequality (4.11) with  $\psi \neq 0$  has for  $N^* < n < N$  only the finitely many solutions found by the algorithm.
 
-Proof. It is clear that the algorithm terminates. Suppose that  $n \leq N_i$  for
-
-some  $i \geq 0$ . Then if  $\|q_{\ell_i} \cdot \psi\| > 2 \cdot N_i / q_{\ell_i}$ , we have
+Proof. It is clear that the algorithm terminates. Suppose that  $n \leq N_i$  for some  $i \geq 0$ . Then if  $\|q_{\ell_i} \cdot \psi\| > 2 \cdot N_i / q_{\ell_i}$ , we have
 
 $$\begin{aligned} \|q_{\ell_i} \cdot \psi\| &= \|q_{\ell_i} \cdot (\psi + n \cdot \varphi + k) - n \cdot \varphi \cdot q_{\ell_i}\| \\ &\leq q_{\ell_i} \cdot |\psi + n \cdot \varphi + k| + n / q_{\ell_i} \leq q_{\ell_i} \cdot v_0 \cdot B^{-n/2} + N_i / q_{\ell_i}. \end{aligned}$$
 
@@ -2118,10 +2048,10 @@ Let  $d$  be the squarefree part of  $\Delta$ . For  $i = 1, \dots, s$  put
 $$\varphi_i = 2 \text{ if } p_i \mid d, \varphi_i = 1 \text{ otherwise,}$$
 
 $$\begin{aligned}
- \rho_i &= 2 \quad \text{if } p_i = 2, d \equiv 5 \pmod{8} \quad \text{or if } p_i > 2, \left(\frac{d}{p_i}\right) = -1, \\
- &\quad \rho_i = 1 \quad \text{otherwise,} \\
- C_{4,i} &= 10^6 \cdot \left(\frac{2}{\rho_i \cdot \log p_i}\right)^7 \cdot \varphi_i^{-3} \cdot L^4 \cdot p_i^{4 \cdot \rho_i + 4} \cdot \left(1 + \frac{\varphi_i \cdot L \cdot p_i^{\rho_i} + 2/L}{\log n_0}\right)^3.
- \end{aligned}$$
+\rho_i &= 2 \quad \text{if } p_i = 2, d \equiv 5 \pmod{8} \quad \text{or if } p_i > 2, \left(\frac{d}{p_i}\right) = -1, \\
+\rho_i &= 1 \quad \text{otherwise,} \\
+C_{4,i} &= 10^6 \cdot \left(\frac{2}{\rho_i \cdot \log p_i}\right)^7 \cdot \varphi_i^{-3} \cdot L^4 \cdot p_i^{4 \cdot \rho_i + 4} \cdot \left(1 + \frac{\varphi_i \cdot L \cdot p_i^{\rho_i} + 2/L}{\log n_0}\right)^3.
+\end{aligned}$$
 
 LEMMA 4.8. The solutions of (4.1) with  $n \geq n_0$  satisfy
 
@@ -2193,7 +2123,7 @@ We introduce some notation, and then give an almost trivial lemma that is at the
 
 $$e_i = \text{-ord}_{P_i}(\lambda) , \quad f_i = \text{ord}_{P_i}(\log_{P_i}(\frac{\alpha}{\beta})) , \quad g_i = f_i - e_i ,$$
 
-$$\vartheta_i = -\log_{P_i}(\frac{-\lambda}{\mu}) / \log_{P_i}(\frac{\alpha}{\beta}) .$$
+$$\theta_i = -\log_{P_i}(\frac{-\lambda}{\mu}) / \log_{P_i}(\frac{\alpha}{\beta}) .$$
 
 By Lemma 4.1 the  $p_i$ -adic logarithms of  $\alpha/\beta$  and  $-\lambda/\mu$  exist. Note that  $\log_{p_i}(\alpha/\beta) \neq 0$ , since the sequence  $(G_n)$  is not degenerate. Note that for conjugated  $\xi, \xi'$  also  $\log_p \xi$  and  $\log_p \xi'$  are conjugates, hence  $\log_p(\xi/\xi') \in \sqrt[p]{\Delta \cdot 0}_p$ . Hence both numerator and denominator of  $\vartheta_i$  are in  $\sqrt[p]{\Delta \cdot 0}_{p_i}$ , so  $\vartheta_i \in 0_{p_i}$ . Hence, if  $\vartheta_i \neq 0$ , we can write
 
@@ -2299,7 +2229,7 @@ $$G_0 \cdot B \cdot (\eta \cdot \alpha^{r-1} + \beta^{r-1}) = G_1 \cdot (\eta \c
 
 Since  $(B, G_1) = 1$ , we have  $\alpha \cdot \beta \mid \eta \cdot \alpha^r \pm \beta^r$ . By  $(A, B) = 1$  we have  $(\alpha, \beta) = (1)$ , and from  $\alpha \mid \beta^r$  it then follows that  $\vartheta = r = 0$ . So  $G_0 = \lambda \cdot (1+\eta) \in \mathbb{Z}$ . The result now follows easily, since for  $\eta$  the only possibilities are  $\pm 1$  for all  $d$ , and moreover  $\pm \sqrt{(-1)}$  if  $d = -1$ , and  $\pm \rho, \pm \bar{\rho}$  if  $d = -3$ .  $\square$ 
 
-In the cases of Lemma 4.11 we can treat (4.1) as follows. Lemma 4.10 shows that the smallest index  $n = g(m \cdot p^\ell) > 0$  such that  $m \cdot p^\ell \mid G_n$  grows exponentially with  $\ell$ . Also,  $G_n$  grows exponentially with  $n$ , as follows from Lemma 4.2 and Theorem 4.4. Hence  $G_{g(m \cdot p^\ell)}$  grows doubly exponentially with  $\ell$ . It follows that  $a = w \cdot p_1^{m_1} \cdot \dots \cdot p_s^{m_s}$  cannot keep up with  $G_{g(a)}$  as the  $m_1$  tend to infinity. It follows that if  $p_1^{m_1} \cdot \dots \cdot p_s^{m_s}$  is large enough, there exists a prime  $q$  such that  $q \mid G_{g(a)}$  but  $q \nmid a$ . Now the sequences  $(R_n), (S_n)$  have special divisibility properties, such as
+In the cases of Lemma 4.11 we can treat (4.1) as follows. Lemma 4.10 shows that the smallest index  $n = g(m \cdot p^\ell) > 0$  such that  $m \cdot p^\ell \mid G_n$  grows exponentially with  $\ell$ . Also,  $G_n$  grows exponentially with  $n$ , as follows from Lemma 4.2 and Theorem 4.4. Hence  $G_{g(m \cdot p^\ell)}$  grows doubly exponentially with  $\ell$ . It follows that  $a = w \cdot p_1^{m_1} \cdots p_s^{m_s}$  cannot keep up with  $G_{g(a)}$  as the  $m_1$  tend to infinity. It follows that if  $p_1^{m_1} \cdots p_s^{m_s}$  is large enough, there exists a prime  $q$  such that  $q \mid G_{g(a)}$  but  $q \nmid a$ . Now the sequences  $(R_n), (S_n)$  have special divisibility properties, such as
 
 $$R_n \mid R_m \text{ if and only if } n \mid m,$$
 
@@ -2331,9 +2261,7 @@ Example. Let  $A = 5$ ,  $B = 13$ ,  $G_0 = G_1 = 1$ . Then  $\Delta = -27$ ,  $
 | $H_n$ | 1 | 4 | 7  | -17 | -176 | -659 | -1007 | 3532  | 30751 |
 | $R_n$ | 0 | 1 | 5  | 12  | -5   | -181 | -840  | -1847 | 1685  |
 
-Now,  $G_n \equiv 0 \pmod{16}$  if and only if  $n \equiv 8 \pmod{12}$  (Lemma 4.10 yields: if  $\text{ord}_2(G_n) \geq 2$  (which happens exactly when  $n \equiv 2 \pmod{3}$ ), then  $\text{ord}_2(G_n) = 2 + \text{ord}_2(n)$ ),  $H_n \equiv 0 \pmod{16}$  if and only if  $n \equiv 4 \pmod{12}$ , and  $R_n \equiv 0 \pmod{16}$  if and only if  $n \equiv 0 \pmod{12}$ . Note that
-
- $G_4 \cdot H_4 \cdot R_4 = R_{12}/3 = -2^4 \cdot 5 \cdot 7 \cdot 11 \cdot 23$  . Considering the sequences modulo 5, 7, 11 and 23 we find that  $2^4 \cdot 7 \cdot 11 \cdot 23 \mid G_n \cdot H_n$  for all  $n \equiv 0 \pmod{4}$  , and in fact  $11 \mid G_n$  whenever  $16 \mid G_n$  . Thus  $G_n = \pm 2^m$  implies  $m \leq 3$  . It follows from Section 4.3 how to solve  $|G_n| \leq 8$  .
+Now,  $G_n \equiv 0 \pmod{16}$  if and only if  $n \equiv 8 \pmod{12}$  (Lemma 4.10 yields: if  $\text{ord}_2(G_n) \geq 2$  (which happens exactly when  $n \equiv 2 \pmod{3}$ ), then  $\text{ord}_2(G_n) = 2 + \text{ord}_2(n)$ ),  $H_n \equiv 0 \pmod{16}$  if and only if  $n \equiv 4 \pmod{12}$ , and  $R_n \equiv 0 \pmod{16}$  if and only if  $n \equiv 0 \pmod{12}$ . Note that $G_4 \cdot H_4 \cdot R_4 = R_{12}/3 = -2^4 \cdot 5 \cdot 7 \cdot 11 \cdot 23$  . Considering the sequences modulo 5, 7, 11 and 23 we find that  $2^4 \cdot 7 \cdot 11 \cdot 23 \mid G_n \cdot H_n$  for all  $n \equiv 0 \pmod{4}$  , and in fact  $11 \mid G_n$  whenever  $16 \mid G_n$  . Thus  $G_n = \pm 2^m$  implies  $m \leq 3$  . It follows from Section 4.3 how to solve  $|G_n| \leq 8$  .
 
 We note that a process as described above can always be applied when dealing with a situation as in Lemma 4.11. This is guaranteed by Lemma 4.10.
 
@@ -2343,7 +2271,7 @@ From now on we thus assume that  $\text{ord}_{p_i}(\vartheta_i) \geq 0$  for all
 
 First we give the reduction algorithm (Algorithm P, see the next page) for the case  $\Delta > 0$  . It is based on Lemma 4.10 and Corollary 4.3 only. Let  $N$  be an upper bound for  $n$  for the solutions  $n, m_1, \dots, m_s$  of (4.1). For example,  $N = C_5 \cdot C_6$  as in Theorem 4.9.
 
-THEOREM 4.12. *With all the above assumptions, Algorithm P terminates. Equation (4.1) with  $\Delta > 0$  has no solutions with  $N^* \leq n < N$  ,  $m_i > M_i$  for  $i = 1, \dots, s$  .*
+THEOREM 4.12. With all the above assumptions, Algorithm P terminates. Equation (4.1) with  $\Delta > 0$  has no solutions with  $N^* \leq n < N$  ,  $m_i > M_i$  for  $i = 1, \dots, s$  .
 
 Proof. Since the  $p_i$ -adic expansion of  $\vartheta_i$  is assumed to be infinite, there exist  $r_i$  with the required properties. It is clear that  $s_{i,1} \leq r_i < s_{i,0}$  , and that  $N_j \leq N_{j-1}$  . So  $s_{i,j} \leq s_{i,j-1}$  holds for all  $j \geq 1$  . Since  $s_{i,j} \geq 0$  , there is a  $j$  such that  $N_j \leq n_0$  or  $s_{i,j} = s_{i,j-1}$  for all  $i = 1, \dots, s$  . In the latter case,  $K_j$  remains false ; in both cases the algorithm terminates. We prove by induction on  $j$  that  $m_i \leq g_i + s_{i,j}$  for  $i = 1, \dots, s$  , and  $n < N_j$  hold for all  $j$  . For  $j = 0$  , it is clear that  $n < N_0$  . Suppose  $n < N_{j-1}$  for some  $j \geq 1$  . Suppose there exists an  $i$  such that  $m_i > g_i + s_{i,j}$  . From Lemma 4.10 we have
 
@@ -2361,19 +2289,19 @@ Output: new, reduced upper bounds  $M_i$  for  $m_i$  for  $i = 1, \dots, s$ , a
 
 $$n_0 > \log|\mu/\lambda|/\log|\alpha/\beta| ; \quad \gamma := |\lambda| - |\mu| \cdot |\alpha/\beta|^{-n_0} ;$$
 
-$$g_i := \text{ord}_{p_i}(\lambda) + \text{ord}_{p_i}(\log_{p_i}(\alpha/\beta)) \left\{ \begin{array}{l} 3/2 \text{ if } p_i = 2 \\ 1 \text{ if } p_i = 3 \\ 1/2 \text{ if } p_i \geq 5 \end{array} \right\} \text{ for } i = 1, \dots, s ;$$
+$$g_i := \text{ord}_{p_i}(\lambda) + \text{ord}_{p_i}(\log_{p_i}(\alpha/\beta)) \left\{ \begin{array}{l} 3/2 \text{ if } p_i = 2 \\ 1 \text{ if } p_i = 3 \\ 1/2 \text{ if } p_i \geq 5 \end{array} \right\} \text{ for } i = 1, \dotss ;$$
 
 $$h_i := \text{ord}_{p_i}(\lambda) + \begin{cases} 3/2 & \text{if } p_i = 2 \\ 1 & \text{if } p_i = 3 \\ 1/2 & \text{if } p_i \geq 5 \end{cases}$$
 
 $$g := \gamma / |w| \cdot \prod_{i=1}^s p_i ; \quad N_0 := N ;$$
 
-(ii) (computation of the  $\vartheta_i$ 's) Compute for  $i = 1, \dots, s$  the first  $r_i$   $p_i$ -adic digits  $u_{i,\ell}$  of
+(ii) (computation of the  $\vartheta_i$ 's) Compute for  $i = 1, \dotss$  the first  $r_i$   $p_i$ -adic digits  $u_{i,\ell}$  of
 
 $$\vartheta_i = -\log_{p_i}\left(\frac{-\lambda}{\mu}\right)/\log_{p_i}\left(\frac{\alpha}{\beta}\right) = \sum_{\ell=0}^{\infty} u_{i,\ell} \cdot p_i^\ell ,$$
 
 where  $r_i$  is so large that  $p_i^{r_i} \geq N_0$  and  $u_{i,r_i} \neq 0$ ;
 
-(iii) (further initialization, start outer loop)  $s_{i,0} := r_i + 1$  for  $i = 1, \dots, s$ ;  $j := 1$ ;
+(iii) (further initialization, start outer loop)  $s_{i,0} := r_i + 1$  for  $i = 1, \dotss$ ;  $j := 1$ ;
 
 (iv) (start inner loop)  $i := 1$ ;  $K_j := \underline{false}$ ;
 
@@ -2397,7 +2325,7 @@ then  $j := j + 1$ ; goto (iv);
 
 else  $N^* := \max(N_j, n_0)$ ;
 
- $M_i := \max(h_i, g_i + s_{i,j})$  for  $i = 1, \dots, s$ ; stop.
+ $M_i := \max(h_i, g_i + s_{i,j})$  for  $i = 1, \dotss$ ; stop.
 
 Figure 6. ALGORITHM P. (reduces given upper bounds for (4.1) if  $\Delta > 0$ ).
 
@@ -2411,17 +2339,17 @@ Remark 1. In general, one expects that  $p_i^{s_{i,j}}$  will not be much larger
 
 Remark 2. Pethö [1985] gives for  $s = 1$  a different reduction algorithm. For a prime  $p_i$  he computes the function  $g(u)$ , defined for  $u \in \mathbb{N}$  as the smallest index  $n \geq 0$  such that  $G_n \neq 0$  and  $p_i^u \mid G_n$ . Note that if the  $p_i$ -adic limit  $\lim_{u \rightarrow \infty} g(u)$  exists, then by Lemma 4.10 it is equal to  $\theta_i$ .
 
-Remark 3. If  $B = \pm 1$  (hence  $\Delta > 0$ ), we can extend the sequence  $(G_n)_{n=0}^{\infty}$  to negative indices by the recursion formula
+Remark 3. If  $B = \pm 1$  (hence  $\Delta > 0$ ), we can extend the sequence  $\{G_n\}_{n=0}^{\infty}$  to negative indices by the recursion formula
 
 $$G_{n-1} = A \cdot B \cdot G_n - B \cdot G_{n+1} \quad \text{for } n = 0, -1, -2, \dots$$
 
-(cf. (4.3)). Then (4.5) is true for  $n < 0$  also. We can solve equation (4.1) with  $n \in \mathbb{Z}$  not necessarily nonnegative, by applying Algorithm P twice: once for  $(G_n)_{n=0}^{\infty}$ , and once for the sequence  $(G'_n)_{n=0}^{\infty}$ , defined by  $G'_n = G_{-n}$ . Note that  $G'_n = B^n \cdot (\mu \cdot \alpha^n + \lambda \cdot \beta^n)$ , and
+(cf. (4.3)). Then (4.5) is true for  $n < 0$  also. We can solve equation (4.1) with  $n \in \mathbb{Z}$  not necessarily nonnegative, by applying Algorithm P twice: once for  $\{G_n\}_{n=0}^{\infty}$ , and once for the sequence  $\{G'_n\}_{n=0}^{\infty}$ , defined by  $G'_n = G_{-n}$ . Note that  $G'_n = B^n \cdot (\mu \cdot \alpha^n + \lambda \cdot \beta^n)$ , and
 
 $$\theta'_i = - \frac{\log_{p_i}(-\mu/\lambda)}{\log_{p_i}(\alpha/\beta)} = + \frac{\log_{p_i}(-\lambda/\mu)}{\log_{p_i}(\alpha/\beta)} = -\theta_i \quad \text{for } i = 1, \dots, s.$$
 
 Now, instead of applying Algorithm P twice, we can modify it, so that it works for all  $n \in \mathbb{Z}$ , as follows. Lemmas 4.8 and 4.10 remain correct if we replace  $n$  by  $|n|$ . In Theorem 4.9 the lower bound for  $n_0$  must be replaced by
 
-$$n_0 > \max \left( 2, |\log|\mu/\lambda||/\log|\alpha/\beta|, |\log|\lambda/\mu||/\log|\alpha/\beta| \right),$$
+$$n_0 > \max \left( 2, |\log|\mu/\lambda|| / \log|\alpha/\beta|, |\log|\lambda/\mu|| / \log|\alpha/\beta| \right),$$
 
 and  $\gamma$  has to be replaced by
 
@@ -2539,9 +2467,7 @@ Now we choose  $\ell_0 = 61$ , since
 
 $$q_{61} = 142\ 51183\ 31142\ 44361\ 19375\ 51238\ 81743 > 4 \cdot N_0,$$
 
-and  $\|q_{61} \cdot \psi\| = 0.24487\dots > 2 \cdot N_0 / q_{61} = 0.104\dots$ . We have  $M_{1,1} = 67$ ,  $M_{2,1} = 37$ , and we find  $N_1 = 637$ . Next we choose  $\ell_1 = 9$ , since  $q_9 = 10102 > 4 \times 637$  and  $\|q_9 \cdot \psi\| = 0.38745\dots > 2 \times 637 / 10102$ . We have  $M_{1,2} = 7$ ,  $M_{2,2} = 4$ , and we find  $N_2 = 74$ . Next we choose  $\ell_2 = 6$ , since  $q_6 = 1291 > 4 \times 74$ , and  $\|q_6 \cdot \psi\| = 0.49398 > 2 \times 74 / 1291$ . We have  $M_{1,3} = 6$ ,
-
- $M_{2,3} = 3$ , and we find  $N_3 = 60$ . In the next step we find no improvement. Hence  $n \leq 60$ ,  $m_1 \leq 6$ ,  $m_2 \leq 3$ . It is a matter of straightforward computation to check that there are only the following 6 solutions of  $G_n = \pm 3^{m_1} \cdot 7^{m_2}$ :  $G_1 = 3$ ,  $G_2 = -1$ ,  $G_3 = -7$ ,  $G_5 = 3^2$ ,  $G_7 = 1$ ,  $G_{17} = 3^2 \cdot 7^2$ .
+and  $\|q_{61} \cdot \psi\| = 0.24487\dots > 2 \cdot N_0 / q_{61} = 0.104\dots$ . We have  $M_{1,1} = 67$ ,  $M_{2,1} = 37$ , and we find  $N_1 = 637$ . Next we choose  $\ell_1 = 9$ , since  $q_9 = 10102 > 4 \times 637$  and  $\|q_9 \cdot \psi\| = 0.38745\dots > 2 \times 637 / 10102$ . We have  $M_{1,2} = 7$ ,  $M_{2,2} = 4$ , and we find  $N_2 = 74$ . Next we choose  $\ell_2 = 6$ , since  $q_6 = 1291 > 4 \times 74$ , and  $\|q_6 \cdot \psi\| = 0.49398 > 2 \times 74 / 1291$ . We have  $M_{1,3} = 6$ , $M_{2,3} = 3$ , and we find  $N_3 = 60$ . In the next step we find no improvement. Hence  $n \leq 60$ ,  $m_1 \leq 6$ ,  $m_2 \leq 3$ . It is a matter of straightforward computation to check that there are only the following 6 solutions of  $G_n = \pm 3^{m_1} \cdot 7^{m_2}$ :  $G_1 = 3$ ,  $G_2 = -1$ ,  $G_3 = -7$ ,  $G_5 = 3^2$ ,  $G_7 = 1$ ,  $G_{17} = 3^2 \cdot 7^2$ .
 
 #### 4.9. The generalized Ramanujan-Nagell equation.
 
@@ -2579,9 +2505,7 @@ for  $n \in \mathbb{Z}$ , where  $\gamma'_t = v_{r,0} - w_{r,0} \cdot \sqrt{D}$ 
 
 $$\begin{aligned} v_{r,n} &= \sqrt{|k_2|} \cdot \left[ (\gamma_r / \sqrt{|k_2|})^{2n+1} + (\gamma'_r / \sqrt{|k_2|})^{2n+1} \right] / 2, \\ w_{r,n} &= \sqrt{|k_2|} \cdot \left[ (\gamma_r / \sqrt{|k_2|})^{2n+1} - (\gamma'_r / \sqrt{|k_2|})^{2n+1} \right] / 2 \cdot \sqrt{D}. \end{aligned}$$
 
-In both cases, (4.16) and (4.17) can be solved by elementary means (see Section 4.6, of related interest are Størmer [1897], Mahler [1935], Lehmer [1964], Rumsey and Posner [1964] and Mignotte [1985]). If  $k_2 \nmid 2 \cdot D$ , then we apply the reduction algorithm to one of the equations  $v_{r,n} = \prod_{i=r+1}^s p_i^{m_i}$ ,
-
- $w_{r,n} = \prod_{i=r+1}^s p_i^{m_i}$ . Note that  $n$  is allowed to be negative, since  $B = \pm 1$ , so we can use the modified algorithm of Remark 3, Section 4.7.
+In both cases, (4.16) and (4.17) can be solved by elementary means (see Section 4.6, of related interest are Størmer [1897], Mahler [1935], Lehmer [1964], Rumsey and Posner [1964] and Mignotte [1985]). If  $k_2 \nmid 2 \cdot D$ , then we apply the reduction algorithm to one of the equations  $v_{r,n} = \prod_{i=r+1}^s p_i^{m_i}$ , $w_{r,n} = \prod_{i^s p_i^{m_i}$ . Note that  $n$  is allowed to be negative, since  $B = \pm 1$ , so we can use the modified algorithm of Remark 3, Section 4.7.
 
 Thus we have a procedure for solving (4.2) completely. It is well known how the unit  $\epsilon$  and the minimal solutions  $v_{r,0}, w_{r,0}$  for  $r = 1, \dots, T$  can be computed by the continued fraction algorithm for  $\sqrt{D}$ . We conclude this section with an example. It extends the result of Nagell [1948] (also proved by many others) on the original Ramanujan-Nagell equation  $x^2 + 7 = 2^z$ .
 
@@ -2660,7 +2584,7 @@ $$\Phi(X,Y) = a \cdot X^2 + b \cdot X \cdot Y + c \cdot Y^2$$
 
 be a quadratic form with integral coefficients, such that  $D = b^2 - 4 \cdot a \cdot c$  is negative. Let  $q, v, w$  be nonzero integers, and  $p_1, \dots, p_s$  distinct prime numbers. Consider the equation
 
-$$\Phi(X,w \cdot \prod_{i=1}^s p_i^{m_i}) = v \cdot q^n \tag{4.21}$$
+$$\Phi(X, w \cdot \prod_{i=1}^s p_i^{m_i}) = v \cdot q^n \tag{4.21}$$
 
 in integers  $X$ , and  $n, m_1, \dots, m_s \in \mathbb{N}_0$ .
 
@@ -2743,9 +2667,7 @@ Thus, for any solution of (5.1) a bound for  $x, y$  follows. Størmer [1897] sh
 
 $$|p^x - q^y| < p^{\delta \cdot x}$$
 
-for all primes  $p, q$  with  $p < q < 20$ , and with  $\delta = \frac{1}{2}$ . We shall extend
-
-these results for many more values of  $p, q$  and with  $\delta = 0.9$ . Further, we determine all the solutions of (5.1) for the multi-dimensional case  $s = 6$ ,  $(p_1, \dots, p_6) = (2, 3, 5, 7, 11, 13)$  with  $\delta = \frac{1}{2}$ .
+for all primes  $p, q$  with  $p < q < 20$ , and with  $\delta = \frac{1}{2}$ . We shall extend these results for many more values of  $p, q$  and with  $\delta = 0.9$ . Further, we determine all the solutions of (5.1) for the multi-dimensional case  $s = 6$ ,  $(p_1, \dots, p_6) = (2, 3, 5, 7, 11, 13)$  with  $\delta = \frac{1}{2}$ .
 
 In Section 5.2 we derive upper bounds for the solutions of (5.1). In Sections 5.3 and 5.4 we give a method for reducing such upper bounds in the one- and multi-dimensional cases respectively, and work them out explicitly for some examples. Section 5.5 contains tables with numerical data.
 
@@ -2859,9 +2781,7 @@ $$|x_1| \leq 67, \quad |x_2| \leq 42, \quad |x_3| \leq 29, \quad (5.16)$$
 
 $$|x_4| \leq 24, \quad |x_5| \leq 19, \quad |x_6| \leq 18.$$
 
-All vectors in the corresponding lattice  $\Gamma_3$  satisfying (5.15) and  $|\lambda| < 10^6$  have been computed with the Fincke and Pohst algorithm, cf. Section 3.6. We omit details. We found that there exist only two such vectors, but they do not correspond to solutions of (5.1). Hence all solutions of (5.1) satisfy (5.16). Next, we choose  $C = 10^8$ ,  $\gamma = 10^4$ . If
-
- $|\lambda| > 5 \times 10^5$  then Lemma 5.4 yields
+All vectors in the corresponding lattice  $\Gamma_3$  satisfying (5.15) and  $|\lambda| < 10^6$  have been computed with the Fincke and Pohst algorithm, cf. Section 3.6. We omit details. We found that there exist only two such vectors, but they do not correspond to solutions of (5.1). Hence all solutions of (5.1) satisfy (5.16). Next, we choose  $C = 10^8$ ,  $\gamma = 10^4$ . If $|\lambda| > 5 \times 10^5$  then Lemma 5.4 yields
 
 $$\begin{aligned} |x_1| &\leq 42 , \quad |x_2| \leq 27 , \quad |x_3| \leq 18 , \\ |x_4| &\leq 15 , \quad |x_5| \leq 12 , \quad |x_6| \leq 11 . \end{aligned} \tag{5.17}$$
 
@@ -3252,9 +3172,7 @@ For  $p = 2, 3$  we have  $\Gamma_\mu^* = \Gamma_\mu$ , and for  $p = 5$  a basi
 
 $$\underline{b}_1^* = \underline{b}_1 - \gamma \cdot \underline{b}_0, \quad \underline{b}_0^* = 2 \cdot \underline{b}_0 ,$$
 
-where  $\gamma = 0$  if  $\vartheta^{(\mu)}$  is odd,  $\gamma = 1$  if  $\vartheta^{(\mu)}$  is even. Using the algorithm given in Section 3.10, Fig. 3, we can compute a basis  $\underline{c}_1, \underline{c}_2$  of  $\Gamma_\mu^*$  that is reduced in the sense that  $|\underline{c}_1| = \ell(\Gamma_\mu^*)$ . We did so, with  $\mu$  as
-
-in the following table.
+where  $\gamma = 0$  if  $\vartheta^{(\mu)}$  is odd,  $\gamma = 1$  if  $\vartheta^{(\mu)}$  is even. Using the algorithm given in Section 3.10, Fig. 3, we can compute a basis  $\underline{c}_1, \underline{c}_2$  of  $\Gamma_\mu^*$  that is reduced in the sense that  $|\underline{c}_1| = \ell(\Gamma_\mu^*)$ . We did so, with  $\mu$  as in the following table.
 
 | $p$ | $p_0$ | $p_1$ | $\mu_0$ | $\mu$ | $\gamma$ | $ \underline{c}_1  >$ | $u \leq$ | $w$                  | $ y_0  \leq$ | $ y_1  \leq$ |
 |-----|-------|-------|---------|-------|----------|-----------------------|----------|----------------------|--------------|--------------|
@@ -3287,11 +3205,11 @@ $$|y_i| \cdot \log p_i \leq \log \max(x, y) \leq \log(W^{10/9} + W).$$
 
 We repeat the procedure with  $\mu$  as in the following table.
 
-| $p$ | $\mu$ | $\gamma$ | $ \underline{c}_1  >$ | $\sqrt{2 \cdot X_0} <$ | $u \leq$ | $W$                 | $ y_0  \leq$ | $ y_1  \leq$ |
-|-----|-------|----------|-----------------------|------------------------|----------|---------------------|--------------|--------------|
-| 2   | 16    | -        | 167.7                 | 161.3                  | 17       | $10^6 \cdot 2^{17}$ | 31           | 21           |
-| 3   | 13    | -        | 535.8                 | 257.4                  | 13       | $10^6 \cdot 3^{13}$ | 49           | 21           |
-| 5   | 7     | 1        | 276.1                 | 267.3                  | 7        | $10^6 \cdot 5^7$    | 49           | 31           |
+| p | $\mu$ | $\gamma$ | $ \underline{c}_1  >$ | $\sqrt{2 \cdot X_0} <$ | $u \leq$ | $W$                 | $ y_0  \leq$ | $ y_1  \leq$ |
+|---|-------|----------|-----------------------|------------------------|----------|---------------------|--------------|--------------|
+| 2 | 16    | -        | 167.7                 | 161.3                  | 17       | $10^6 \cdot 2^{17}$ | 31           | 21           |
+| 3 | 13    | -        | 535.8                 | 257.4                  | 13       | $10^6 \cdot 3^{13}$ | 49           | 21           |
+| 5 | 7     | 1        | 276.1                 | 267.3                  | 7        | $10^6 \cdot 5^7$    | 49           | 31           |
 
 The numbers are now so small that the computations can be performed by hand. For example, for  $p = 5$ , the lattice  $\Gamma_7^*$  is generated by
 
@@ -3375,9 +3293,7 @@ Hence  $m(x \cdot y \cdot z) \leq 67$  . Next, we repeated the procedure with  $
 
 Hence  $m(x \cdot y \cdot z) \leq 56$  .
 
-To find the solutions of (6.2) with  $\text{ord}_p(x \cdot y \cdot z)$  below the bounds given in the above table, we followed the following procedure. Suppose that we are at a certain moment interested in finding the solutions with  $\text{ord}_p(x \cdot y \cdot z) \leq f(p)$  where  $f(p)$  is given for  $p = 2, \dots, 13$  . Choose  $p$  , and  $\mu < f(p) - \mu_0$  ,
-
-and consider the lattice  $\Gamma_\mu^*$  for these values of  $p, \mu$ . If a solution  $x, y, z$  of (6.2) exists with  $\text{ord}_p(z) \geq \mu + \mu_0$ , then the vector  $(x_1, \dots, x_4, x_0)^T$  with  $x_i = \text{ord}_{p_i}(x/y)$  for  $i = 0, \dots, 4$ , is in the lattice. Its length is bounded by  $\sqrt{(f(p_0)^2 + \dots + f(p_4)^2)}$ . All vectors in  $\Gamma_\mu^*$  with length below this bound can be computed by the algorithm of Fincke and Pohst, as given in Section 3.6. Then all solutions of (6.2) corresponding to lattice points can be selected. Then we replace  $f(p)$  by  $\mu + \mu_0 - 1$ , and we repeat the procedure for newly chosen  $p, \mu$ .
+To find the solutions of (6.2) with  $\text{ord}_p(x \cdot y \cdot z)$  below the bounds given in the above table, we followed the following procedure. Suppose that we are at a certain moment interested in finding the solutions with  $\text{ord}_p(x \cdot y \cdot z) \leq f(p)$  where  $f(p)$  is given for  $p = 2, \dots, 13$  . Choose  $p$  , and  $\mu < f(p) - \mu_0$  , and consider the lattice  $\Gamma_\mu^*$  for these values of  $p, \mu$ . If a solution  $x, y, z$  of (6.2) exists with  $\text{ord}_p(z) \geq \mu + \mu_0$ , then the vector  $(x_1, \dots, x_4, x_0)^T$  with  $x_i = \text{ord}_{p_i}(x/y)$  for  $i = 0, \dots, 4$ , is in the lattice. Its length is bounded by  $\sqrt{(f(p_0)^2 + \dots + f(p_4)^2)}$ . All vectors in  $\Gamma_\mu^*$  with length below this bound can be computed by the algorithm of Fincke and Pohst, as given in Section 3.6. Then all solutions of (6.2) corresponding to lattice points can be selected. Then we replace  $f(p)$  by  $\mu + \mu_0 - 1$ , and we repeat the procedure for newly chosen  $p, \mu$ .
 
 We performed this procedure, starting with the bounds for  $\text{ord}_p(x \cdot y \cdot z)$  given in the above table for  $f(p)$ , and with  $p, m$  as in Table IV (where  $\#$  stands for the number of solutions of (5.2) found at that stage). At the end we have  $f(2) = 4$ ,  $f(p) = 1$  for  $p = 3, \dots, 13$ . The remaining solutions can be found by hand.  $\square$ 
 
@@ -3589,54 +3505,80 @@ Table I. (cont.)
 
 Table II. (Theorem 6.3.)
 
-Table II. (Theorem 6.3.)
+| x     | y       | z       | Table II. (Theorem 6.3.) |                   |   |   |   |    |    |     | Table II. (Theorem 6.3.) |   |   |   |    |    |     |                   |   |   |
+|-------|---------|---------|--------------------------|-------------------|---|---|---|----|----|-----|--------------------------|---|---|---|----|----|-----|-------------------|---|---|
+|       |         |         | p=2                      | $\text{ord}_p(x)$ | 3 | 5 | 7 | 11 | 13 | p=2 | $\text{ord}_p(y)$        | 3 | 5 | 7 | 11 | 13 | p=2 | $\text{ord}_p(z)$ | 3 | 5 |
+| 2401  | 4160    | 6561    | 0                        | 0                 | 0 | 4 | 0 | 0  | 6  | 0   | 1                        | 0 | 0 | 1 | 0  | 8  | 0   | 0                 | 0 | 0 |
+| 875   | 6561    | 7436    | 0                        | 0                 | 3 | 1 | 0 | 0  | 0  | 8   | 0                        | 0 | 0 | 0 | 2  | 0  | 0   | 0                 | 1 | 2 |
+| 1183  | 6561    | 7744    | 0                        | 0                 | 0 | 1 | 0 | 2  | 0  | 8   | 0                        | 0 | 0 | 0 | 6  | 0  | 0   | 0                 | 2 | 0 |
+| 1125  | 8192    | 9317    | 0                        | 2                 | 3 | 0 | 0 | 0  | 13 | 0   | 0                        | 0 | 0 | 0 | 0  | 0  | 0   | 1                 | 3 | 0 |
+| 1183  | 8192    | 9375    | 0                        | 0                 | 0 | 1 | 0 | 2  | 13 | 0   | 0                        | 0 | 0 | 0 | 0  | 1  | 5   | 0                 | 0 | 0 |
+| 16    | 14625   | 14641   | 4                        | 0                 | 0 | 0 | 0 | 0  | 0  | 2   | 3                        | 0 | 0 | 1 | 0  | 0  | 0   | 0                 | 4 | 0 |
+| 81    | 14560   | 14641   | 0                        | 4                 | 0 | 0 | 0 | 0  | 5  | 0   | 1                        | 1 | 0 | 1 | 0  | 0  | 0   | 0                 | 4 | 0 |
+| 1936  | 13689   | 15625   | 4                        | 0                 | 0 | 0 | 2 | 0  | 0  | 4   | 0                        | 0 | 0 | 2 | 0  | 0  | 6   | 0                 | 0 | 0 |
+| 3718  | 11907   | 15625   | 1                        | 0                 | 0 | 0 | 1 | 2  | 0  | 5   | 0                        | 2 | 0 | 0 | 0  | 0  | 6   | 0                 | 0 | 0 |
+| 5824  | 9801    | 15625   | 6                        | 0                 | 0 | 1 | 0 | 1  | 0  | 4   | 0                        | 0 | 2 | 0 | 0  | 0  | 6   | 0                 | 0 | 0 |
+| 49    | 16335   | 16384   | 0                        | 0                 | 0 | 2 | 0 | 0  | 0  | 3   | 1                        | 0 | 2 | 0 | 14 | 0  | 0   | 0                 | 0 | 0 |
+| 2695  | 13689   | 16384   | 0                        | 0                 | 1 | 2 | 1 | 0  | 0  | 4   | 0                        | 0 | 0 | 2 | 14 | 0  | 0   | 0                 | 0 | 0 |
+| 8019  | 8788    | 16807   | 0                        | 6                 | 0 | 0 | 1 | 0  | 2  | 0   | 0                        | 0 | 0 | 3 | 0  | 0  | 0   | 5                 | 0 | 0 |
+| 3584  | 14641   | 18225   | 9                        | 0                 | 0 | 1 | 0 | 0  | 0  | 0   | 0                        | 0 | 4 | 0 | 0  | 6  | 2   | 0                 | 0 | 0 |
+| 1625  | 16807   | 18432   | 0                        | 0                 | 3 | 0 | 0 | 1  | 0  | 0   | 0                        | 5 | 0 | 0 | 11 | 2  | 0   | 0                 | 0 | 0 |
+| 3993  | 16807   | 20800   | 0                        | 1                 | 0 | 0 | 3 | 0  | 0  | 0   | 0                        | 5 | 0 | 0 | 6  | 0  | 2   | 0                 | 0 | 1 |
+| 49    | 28512   | 28561   | 0                        | 0                 | 0 | 2 | 0 | 0  | 5  | 4   | 0                        | 0 | 1 | 0 | 0  | 0  | 0   | 0                 | 0 | 4 |
+| 12936 | 15625   | 28561   | 3                        | 1                 | 0 | 2 | 1 | 0  | 0  | 0   | 6                        | 0 | 0 | 0 | 0  | 0  | 0   | 0                 | 0 | 4 |
+| 22000 | 6561    | 28561   | 4                        | 0                 | 3 | 0 | 1 | 0  | 0  | 8   | 0                        | 0 | 0 | 0 | 0  | 0  | 0   | 0                 | 0 | 4 |
+| 15625 | 17303   | 32928   | 0                        | 0                 | 6 | 0 | 0 | 0  | 0  | 0   | 0                        | 0 | 3 | 1 | 5  | 1  | 0   | 3                 | 0 | 0 |
+| 507   | 32768   | 33275   | 0                        | 1                 | 0 | 0 | 0 | 2  | 15 | 0   | 0                        | 0 | 0 | 0 | 0  | 0  | 2   | 0                 | 3 | 0 |
+| 10985 | 41503   | 52488   | 0                        | 0                 | 1 | 0 | 0 | 3  | 0  | 0   | 0                        | 3 | 2 | 0 | 3  | 8  | 0   | 0                 | 0 | 0 |
+| 10000 | 49049   | 59049   | 4                        | 0                 | 4 | 0 | 0 | 0  | 0  | 0   | 0                        | 3 | 1 | 1 | 0  | 10 | 0   | 0                 | 0 | 0 |
+| 14641 | 46875   | 61516   | 0                        | 0                 | 0 | 0 | 4 | 0  | 0  | 1   | 6                        | 0 | 0 | 0 | 2  | 0  | 0   | 1                 | 0 | 3 |
+| 7168  | 78125   | 85293   | 10                       | 0                 | 0 | 1 | 0 | 0  | 0  | 0   | 7                        | 0 | 0 | 0 | 0  | 8  | 0   | 0                 | 0 | 1 |
+| 20449 | 97200   | 117649  | 0                        | 0                 | 0 | 0 | 2 | 2  | 4  | 5   | 2                        | 0 | 0 | 0 | 0  | 0  | 0   | 6                 | 0 | 0 |
+| 13    | 151250  | 151263  | 0                        | 0                 | 0 | 0 | 0 | 1  | 1  | 0   | 4                        | 0 | 2 | 0 | 0  | 2  | 0   | 5                 | 0 | 0 |
+| 12005 | 161051  | 173056  | 0                        | 0                 | 1 | 4 | 0 | 0  | 0  | 0   | 0                        | 0 | 5 | 0 | 10 | 0  | 0   | 0                 | 0 | 2 |
+| 121   | 255879  | 256000  | 0                        | 0                 | 0 | 0 | 2 | 0  | 0  | 9   | 0                        | 0 | 0 | 1 | 11 | 0  | 3   | 0                 | 0 | 0 |
+| 2197  | 583443  | 585640  | 0                        | 0                 | 0 | 0 | 0 | 3  | 0  | 5   | 0                        | 4 | 0 | 0 | 3  | 0  | 1   | 0                 | 4 | 0 |
+| 91    | 1771470 | 1771561 | 0                        | 0                 | 0 | 1 | 0 | 1  | 1  | 11  | 1                        | 0 | 0 | 0 | 0  | 0  | 0   | 6                 | 0 | 0 |
 
-| $x$   | $y$     | $z$     | $p=2$ | $\text{ord}_p(x)$ | $p=2$ | $\text{ord}_p(y)$ | $p=2$ | $\text{ord}_p(z)$ |    |    |    |    |   |   |    |    |    |   |   |   |
-|-------|---------|---------|-------|-------------------|-------|-------------------|-------|-------------------|----|----|----|----|---|---|----|----|----|---|---|---|
-|       |         |         | 3     | 5                 | 7     | 11                | 13    | 3                 | 5  | 7  | 11 | 13 | 3 | 5 | 7  | 11 | 13 |   |   |   |
-| 2401  | 4160    | 6561    | 0     | 0                 | 0     | 4                 | 0     | 0                 | 6  | 0  | 1  | 0  | 0 | 1 | 0  | 8  | 0  | 0 | 0 | 0 |
-| 875   | 6561    | 7436    | 0     | 0                 | 3     | 1                 | 0     | 0                 | 0  | 8  | 0  | 0  | 0 | 0 | 2  | 0  | 0  | 0 | 1 | 2 |
-| 1183  | 6561    | 7744    | 0     | 0                 | 0     | 1                 | 0     | 2                 | 0  | 8  | 0  | 0  | 0 | 0 | 6  | 0  | 0  | 0 | 2 | 0 |
-| 1125  | 8192    | 9317    | 0     | 2                 | 3     | 0                 | 0     | 0                 | 13 | 0  | 0  | 0  | 0 | 0 | 0  | 0  | 0  | 1 | 3 | 0 |
-| 1183  | 8192    | 9375    | 0     | 0                 | 0     | 1                 | 0     | 2                 | 13 | 0  | 0  | 0  | 0 | 0 | 0  | 1  | 5  | 0 | 0 | 0 |
-| 16    | 14625   | 14641   | 4     | 0                 | 0     | 0                 | 0     | 0                 | 0  | 2  | 3  | 0  | 0 | 1 | 0  | 0  | 0  | 0 | 4 | 0 |
-| 81    | 14560   | 14641   | 0     | 4                 | 0     | 0                 | 0     | 0                 | 5  | 0  | 1  | 1  | 0 | 1 | 0  | 0  | 0  | 0 | 4 | 0 |
-| 1936  | 13689   | 15625   | 4     | 0                 | 0     | 0                 | 2     | 0                 | 0  | 4  | 0  | 0  | 0 | 2 | 0  | 0  | 6  | 0 | 0 | 0 |
-| 3718  | 11907   | 15625   | 1     | 0                 | 0     | 0                 | 1     | 2                 | 0  | 5  | 0  | 2  | 0 | 0 | 0  | 0  | 6  | 0 | 0 | 0 |
-| 5824  | 9801    | 15625   | 6     | 0                 | 0     | 1                 | 0     | 1                 | 0  | 4  | 0  | 0  | 2 | 0 | 0  | 0  | 6  | 0 | 0 | 0 |
-| 49    | 16335   | 16384   | 0     | 0                 | 0     | 2                 | 0     | 0                 | 0  | 3  | 1  | 0  | 2 | 0 | 14 | 0  | 0  | 0 | 0 | 0 |
-| 2695  | 13689   | 16384   | 0     | 0                 | 1     | 2                 | 1     | 0                 | 0  | 4  | 0  | 0  | 0 | 2 | 14 | 0  | 0  | 0 | 0 | 0 |
-| 8019  | 8788    | 16807   | 0     | 6                 | 0     | 0                 | 1     | 0                 | 2  | 0  | 0  | 0  | 0 | 3 | 0  | 0  | 0  | 5 | 0 | 0 |
-| 3584  | 14641   | 18225   | 9     | 0                 | 0     | 1                 | 0     | 0                 | 0  | 0  | 0  | 0  | 4 | 0 | 0  | 6  | 2  | 0 | 0 | 0 |
-| 1625  | 16807   | 18432   | 0     | 0                 | 3     | 0                 | 0     | 1                 | 0  | 0  | 0  | 5  | 0 | 0 | 11 | 2  | 0  | 0 | 0 | 0 |
-| 3993  | 16807   | 20800   | 0     | 1                 | 0     | 0                 | 3     | 0                 | 0  | 0  | 0  | 5  | 0 | 0 | 6  | 0  | 2  | 0 | 0 | 1 |
-| 49    | 28512   | 28561   | 0     | 0                 | 0     | 2                 | 0     | 0                 | 5  | 4  | 0  | 0  | 1 | 0 | 0  | 0  | 0  | 0 | 0 | 4 |
-| 12936 | 15625   | 28561   | 3     | 1                 | 0     | 2                 | 1     | 0                 | 0  | 0  | 6  | 0  | 0 | 0 | 0  | 0  | 0  | 0 | 0 | 4 |
-| 22000 | 6561    | 28561   | 4     | 0                 | 3     | 0                 | 1     | 0                 | 0  | 8  | 0  | 0  | 0 | 0 | 0  | 0  | 0  | 0 | 0 | 4 |
-| 15625 | 17303   | 32928   | 0     | 0                 | 6     | 0                 | 0     | 0                 | 0  | 0  | 0  | 0  | 3 | 1 | 5  | 1  | 0  | 3 | 0 | 0 |
-| 507   | 32768   | 33275   | 0     | 1                 | 0     | 0                 | 0     | 2                 | 15 | 0  | 0  | 0  | 0 | 0 | 0  | 0  | 2  | 0 | 3 | 0 |
-| 10985 | 41503   | 52488   | 0     | 0                 | 1     | 0                 | 0     | 3                 | 0  | 0  | 0  | 3  | 2 | 0 | 3  | 8  | 0  | 0 | 0 | 0 |
-| 10000 | 49049   | 59049   | 4     | 0                 | 4     | 0                 | 0     | 0                 | 0  | 0  | 0  | 3  | 1 | 1 | 0  | 10 | 0  | 0 | 0 | 0 |
-| 14641 | 46875   | 61516   | 0     | 0                 | 0     | 0                 | 4     | 0                 | 0  | 1  | 6  | 0  | 0 | 0 | 2  | 0  | 0  | 1 | 0 | 3 |
-| 7168  | 78125   | 85293   | 10    | 0                 | 0     | 1                 | 0     | 0                 | 0  | 0  | 7  | 0  | 0 | 0 | 0  | 8  | 0  | 0 | 0 | 1 |
-| 20449 | 97200   | 117649  | 0     | 0                 | 0     | 0                 | 2     | 2                 | 4  | 5  | 2  | 0  | 0 | 0 | 0  | 0  | 0  | 6 | 0 | 0 |
-| 13    | 151250  | 151263  | 0     | 0                 | 0     | 0                 | 0     | 1                 | 1  | 0  | 4  | 0  | 2 | 0 | 0  | 2  | 0  | 5 | 0 | 0 |
-| 12005 | 161051  | 173056  | 0     | 0                 | 1     | 4                 | 0     | 0                 | 0  | 0  | 0  | 0  | 5 | 0 | 10 | 0  | 0  | 0 | 0 | 2 |
-| 121   | 255879  | 256000  | 0     | 0                 | 0     | 0                 | 2     | 0                 | 0  | 9  | 0  | 0  | 0 | 1 | 11 | 0  | 3  | 0 | 0 | 0 |
-| 2197  | 583443  | 585640  | 0     | 0                 | 0     | 0                 | 0     | 3                 | 0  | 5  | 0  | 4  | 0 | 0 | 3  | 0  | 1  | 0 | 4 | 0 |
-| 91    | 1771470 | 1771561 | 0     | 0                 | 0     | 1                 | 0     | 1                 | 1  | 11 | 1  | 0  | 0 | 0 | 0  | 0  | 0  | 6 | 0 | 0 |
+Table III.Table III.
 
-Table III.
-
-|         | - $\log 5 / \log 3 =$                                                                                                                           |                                                                                                                                                  |                                                                                                                                     |                                                                                                                                |                                                                                                                         |                                                                                                                          |                      |  |  |  |  |  |  |  |  |  |  |  |  |
-|---------|-------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|----------------------|--|--|--|--|--|--|--|--|--|--|--|--|
-| 0.10101 | 11101 00001 11110 11000 10101 00000 01001 11101 00010 10000 10011 10110 10000 01011 11100 00001 11010 00000 00001                               | 00010 11100 11100 10111 01001 01101 11000 01010 01110 01010 11110 00000 00101 00110 00100 00011 01111 01110 01010 11101                          | 10010 01000 00001 10100 00111 00001 11111 01111 00011 10110 00000 00101 01101 01100 00010 01110 11100 11101 11011 01101             | 10111 00100 11111 00100 00100 10001 10010 01011 10010 01101 00000 01100 01111 10111 01101 00110 11110 00000 01100 11010        | 00001 00111 11011 11001 01000 10000 00110 11011 11001 01000 01110 11001 00010 00010 11000 01000 00110 01100 11101 11110 | 00000 11101 10101 11100 10010 11101 01011 10001 01100 01100 00110 01100 01100 00011 10001 11000 01101 10100              | 00110 00011 0111.... |  |  |  |  |  |  |  |  |  |  |  |  |
-|         | - $\log 7 / \log 3 =$                                                                                                                           |                                                                                                                                                  |                                                                                                                                     |                                                                                                                                |                                                                                                                         |                                                                                                                          |                      |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0.01001 | 01011 01111 11100 11010 01111 11111 10010 01000 11100 00011 00100 01011 11110 00101 11010 11110 10001 00000 01110 01110 00001 01110 00001 11101 | 01011 00101 10010 00111 10111 01001 10001 11000 11011 00010 00011 01100 11110 11010 11110 00001 10110 01010 00001 01000 11011                    | 11000 01011 00011 01110 10000 01101 11000 11001 00010 00011 01100 11110 11010 11110 00001 10110 01010 00001 01000 11011             | 10010 01000 00011 01011 10010 11001 10000 01101 10111 01001 01000 00101 00011 11001 10000 00011 00101 0010 00000 10011         | 11100 01110 11110 10101 00101 01110 11100 10000 01011 00100 01100 11100 00100 01110 10001 00001 10000 00111 10111 00011 | 10111 01100 10110 00111 00101 10011 01100 11111 00101 01011 11101 11011 01011 10110 01100 10001 11011 01100 01001 11111  | 10001 11110 1010.... |  |  |  |  |  |  |  |  |  |  |  |  |
-|         | - $\log 11 / \log 3 =$                                                                                                                          |                                                                                                                                                  |                                                                                                                                     |                                                                                                                                |                                                                                                                         |                                                                                                                          |                      |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0.10011 | 01110 00001 01001 00110 01010 01110 00100 00101 10000 01000 11001 10010 01111 10110 00011 00101 01110 00011 11101                               | 10100 01101 01101 10111 10110 01100 10110 11110 00000 11000 111111 10010 10011 10110 01001 01111 00101 00011 11100                               | 01100 10100 01000 10101 00010 01011 10111 10000 00001 01000 11010 01010 11110 11100 00001 10110 01001 11111 11110 10010             | 11101 11100 10010 00100 11000 00000 01110 10100 00101 10010 10010 10010 01111 10100 01001 10111 01000 10101 01110 01000        | 11001 11001 10011 11110 10000 11001 10110 10101 00010 11100 11101 11011 10110 00111 11010 11000 01000 10111 11110 10010 | 10101 11100 11011 00111 11000 00111 11100 01101 11100 01101 00001 00100 01001 11000 01101 10101 00110 10101 00001 00001  | 10101 11001 1111.... |  |  |  |  |  |  |  |  |  |  |  |  |
-|         | - $\log 13 / \log 3 =$                                                                                                                          |                                                                                                                                                  |                                                                                                                                     |                                                                                                                                |                                                                                                                         |                                                                                                                          |                      |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0.11011 | 10110 10100 10001 01100 01111 10001 00110 01110 00001 01110 01011 11101 10110 11100 00111 11111 11001 11011 11110                               | 00011 11110 01000 10010 11011 11101 01000 11000 111111 01011 00001 10101 00110 00000 00001 01101 10010 00101 00100 00101 01111 10010 00100 10101 | 01011 11100 10011 11011 00000 01110 10100 00011 10000 11101 00010 00000 10011 01011 11011 10000 11010 10000 11010 10000 11010 00100 | 10010 00001 01000 10101 10110 01001 01000 111111 01101 00111 11100 10001 01110 11000 01010 10011 11001 01111 01111 01111 00001 | 10011 00000 00101 10101 10111 11100 01011 01011 11000 10001 11110 01000 10110 00011 11011 11011 11010 11110 10100 01110 | 01000 00111 00000 00000 00011 10111 11111 10100 01111 10010 01100 10101 00111 10110 11010 01111 10000 11101 10111 100001 | 00000 01100 1001.... |  |  |  |  |  |  |  |  |  |  |  |  |
+|         | - $\log 5 / \log 3$                                                                                                | = |
+|---------|--------------------------------------------------------------------------------------------------------------------|---|
+|         | 2                                                                                                                  | 2 |
+| 0.10101 | 11101 00001 11110 11000 10101 00000 01001 11101 00010 10000 10011 10110 10000 01011 11100 00001 11010 00000 00001  |   |
+| 00010   | 11100 11100 10111 01001 01101 11000 01010 01110 01010 11110 00000 00101 00110 00100 00011 01111 01110 01010 11101  |   |
+| 10010   | 01001 00001 10100 00111 00001 11111 01111 00011 10110 00000 00101 01101 01100 00010 01110 11100 11101 11011 01011  |   |
+| 10111   | 00100 11111 00100 00100 10001 10010 01011 10010 01101 00000 01100 01111 10111 01101 00110 11110 00000 01100 11010  |   |
+| 00001   | 00111 11011 11001 01000 10000 00110 11011 11001 01000 01110 11001 00010 00010 11000 01000 00110 01100 11101 11110  |   |
+| 00000   | 11101 10101 11100 10010 11101 01011 10001 01100 01100 00110 01001 01100 01100 01000 01001 10001 11000 01101 10100  |   |
+| 00110   | 00011 0111....                                                                                                     |   |
+|         | - $\log 7 / \log 3$                                                                                                | = |
+|         | 2                                                                                                                  | 2 |
+| 0.01001 | 01011 01111 11100 11010 01111 11111 100010 01000 11100 00011 00100 01011 11110 00101 11010 11110 10001 00000 01110 |   |
+| 01011   | 00101 10010 00111 10111 01001 10001 11000 11011 10111 01011 01101 01101 00100 11001 11000 10111 01100 00001 01110  |   |
+| 11000   | 01011 00011 01110 10000 01101 11000 11001 00010 00011 01100 11110 11010 11110 00001 10110 01010 00001 01000 11011  |   |
+| 10010   | 01000 00011 01011 10010 11001 10000 01101 10111 01001 01000 00101 00011 11001 10000 00011 00101 00100 00000 10011  |   |
+| 11100   | 01110 11110 10101 00101 01110 11100 10000 01011 00100 01100 11100 00100 01110 10001 00001 10000 00111 10111 00011  |   |
+| 10111   | 01100 10110 00111 00101 10011 01100 11111 00101 01011 11101 11011 01011 10110 01100 10001 11011 01100 01001 11111  |   |
+| 10001   | 11110 1010....                                                                                                     |   |
+|         | - $\log 11 / \log 3$                                                                                               | = |
+|         | 2                                                                                                                  | 2 |
+| 0.10011 | 01110 00001 01001 00110 01010 01110 00100 00101 10000 01000 11001 10010 01111 10110 00011 00101 01110 00011 11101  |   |
+| 10100   | 01101 01101 10111 10110 01100 10110 11110 00000 11000 111111 10010 10011 10110 01001 01111 00101 00011 11100       |   |
+| 01100   | 10100 01000 10101 00010 01011 10111 10000 00001 01000 11010 01010 11100 00001 10110 01001 11111 11110 10010        |   |
+| 11101   | 11100 10010 00100 11000 00000 01110 10100 00101 10010 10010 10010 01111 10100 01001 10111 01000 10101 01110 01000  |   |
+| 11001   | 11001 10011 11110 10000 11001 10110 10101 00010 11100 11101 11011 10110 00111 11010 11000 01000 10111 11110 10010  |   |
+| 10101   | 11100 11011 00111 11000 00111 11100 01101 11100 01101 00001 00100 01001 11000 01101 10101 00110 10101 00001 00001  |   |
+| 10101   | 11001 1111....                                                                                                     |   |
+|         | - $\log 13 / \log 3$                                                                                               | = |
+|         | 2                                                                                                                  | 2 |
+| 0.11011 | 10110 10100 10001 01100 01111 10001 00110 01110 00001 01110 01011 11101 10110 11100 00111 11111 11001 11011 11110  |   |
+| 00011   | 11110 01000 10010 11011 11101 01000 11000 111111 01011 00001 10101 00110 00000 00001 01101 10010 00101 00100 10101 |   |
+| 01011   | 11100 10011 11011 00000 01110 10100 00011 10000 11101 00010 00000 10011 01011 11011 10000 11010 10010 11010 00100  |   |
+| 10010   | 00001 01000 10101 10110 01001 01000 111111 01101 00111 11100 10001 01110 11000 01010 10011 11001 01111 01111 00001 |   |
+| 10011   | 00000 00101 10101 10111 11100 01011 01011 11000 10001 11110 01000 10110 00011 11011 11011 11010 11110 10100 01110  |   |
+| 01000   | 00111 00000 00000 00011 10111 11111 10100 01111 10010 01100 10101 00111 10110 11010 01111 10000 11101 10111 100001 |   |
+| 00000   | 01100 1001....                                                                                                     |   |
 
 Table III. (cont.)
 
@@ -3885,9 +3827,7 @@ We distinguish, as usual, three cases for the factorization of the prime  $p_i$ 
 
 $$\text{ord}_{P_i}(y) = 2 \cdot \text{ord}_{P_i}(x) \leq 2 \cdot \text{ord}_{P_i}(x - x') = 2 \cdot \text{ord}_{P_i}(2 \cdot u \cdot \sqrt{D}) .$$
 
-It follows, using (7.6), that
-
-if  $p_i \neq 2$  then  $\text{ord}_{p_i}(y) = 2 \cdot a_i = 0$ ,  
+It follows, using (7.6), that if  $p_i \neq 2$  then  $\text{ord}_{p_i}(y) = 2 \cdot a_i = 0$ ,  
  if  $p_i = 2$  then  $\text{ord}_2(y) = 2 \cdot a_i = 0, 2$ , and if  $a_i = 1$  then  
  $\text{ord}_2(u) = 0$ .
 
@@ -3901,11 +3841,7 @@ By (7.6) we obtain
 
 $$\text{ord}_{p_i}(y) = a_i = 0, 1, \text{ and if } a_i = 1 \text{ then } \text{ord}_{p_i}(u) = 0.$$
 
- $\rightarrow p_i$  splits in  $K$ . Then  $p_i \nmid D$ , and if  $p_i = 2$  then  $D \equiv 1 \pmod{8}$ .
-
-We have  $(p_i) = p_i \cdot p_i'$ ,  $p_i \neq p_i'$ . Further,  $\text{ord}_{p_i}(p_i) = 1$ ,  $\text{ord}_{p_i}(p_i') = 0$ .
-
-Hence  $\text{ord}_{p_i}(\chi) = a_i$ ,  $\text{ord}_{p_i}(\chi') = b_i$ . If  $a_i = b_i$  then from
+ $\rightarrow p_i$  splits in  $K$ . Then  $p_i \nmid D$ , and if  $p_i = 2$  then  $D \equiv 1 \pmod{8}$ . We have  $(p_i) = p_i \cdot p_i'$ ,  $p_i \neq p_i'$ . Further,  $\text{ord}_{p_i}(p_i) = 1$ ,  $\text{ord}_{p_i}(p_i') = 0$ . Hence  $\text{ord}_{p_i}(\chi) = a_i$ ,  $\text{ord}_{p_i}(\chi') = b_i$ . If  $a_i = b_i$  then from
 
 $$\text{ord}_{p_i}(y) = 2 \cdot \text{ord}_{p_i}(\chi) \leq 2 \cdot \text{ord}_{p_i}((\chi - \chi')/2) = 2 \cdot \text{ord}_{p_i}(u)$$
 
@@ -3923,9 +3859,7 @@ It follows that
 
 $$\begin{aligned} \text{ord}_{p_i}(y) &= \max(a_i, b_i), \quad \min(a_i, b_i) = 0 \quad \text{if } p_i \neq 2, \\ \text{ord}_{p_i}(y) &= \max(a_i, b_i) + 1, \quad \min(a_i, b_i) = 1 \quad \text{if } p_i = 2. \end{aligned}$$
 
-Put  $b_0 = \min(a_i, b_i)$  if  $p_i = 2$  occurs, and  $b_0 = 0$  otherwise. (Note that
-
- $\min(a_i, b_i) = 1$  may occur only if  $p_i \neq p'_i$ , hence only if  $p_i = 2$  splits). Let us assume that the splitting primes of  $p_1, \dots, p_s$  are  $p_1, \dots, p_t$  for some  $0 \leq t \leq s$ . Put
+Put  $b_0 = \min(a_i, b_i)$  if  $p_i = 2$  occurs, and  $b_0 = 0$  otherwise. (Note that $\min(a_i, b_i) = 1$  may occur only if  $p_i \neq p'_i$ , hence only if  $p_i = 2$  splits). Let us assume that the splitting primes of  $p_1, \dots, p_s$  are  $p_1, \dots, p_t$  for some  $0 \leq t \leq s$ . Put
 
 $$\begin{aligned} I &= \{ i \mid 1 \leq i \leq t, a_i > b_i \}, \\ I' &= \{ i \mid 1 \leq i \leq t, a_i < b_i \}. \end{aligned}$$
 
@@ -4145,9 +4079,7 @@ Then (7.16) follows from (7.14).
 
 From (7.16) we derive immediately an explicit upper bound  $C_{12}$  for  $B$ , hence for all the variables involved. Since the constants  $C_1, \dots, C_4$  will be very large, also  $C_{12}$  will be very large. To find all solutions we proceed by reducing this upper bound, by applying the computational p-adic diophantine approximation technique described in Section 3.11, to the p-adic linear forms in logarithms  $\Lambda_i^*, K_i^*, K'_i^*$ . Crucial in that line of argument is that the constants  $C_5, \dots, C_9$  are very small compared to  $C_1, \dots, C_4$ . This method leads to reduced bounds for the p-adic orders of the linear forms. Then we can replace (7.14) and (7.15) by much sharper inequalities, and repeat the above argument, to find a much sharper inequality for (7.16). In general we expect that it is in this way possible to reduce in one step the upper bound  $C_{12}$  for  $B$  to a reduced bound of size  $\log C_{12}$ .
 
-Before going into detail we explain briefly that it is possible to treat (7.10) partly by the theory of real (instead of p-adic) linear forms in logarithms, and subsequently by a real computational diophantine approximation technique (cf. Section 3.7), and why we prefer not to do so. First, note that  $K_i$  and  $K'_i$  have generically more terms than  $\Lambda_i$ , and are therefore more complicated to handle. Since  $K_i, K'_i$  occur only in case (a), this is the most difficult case. Equation (7.10) consist of three terms, each of which is purely exponential, i.e. the bases are fixed and the exponents are variable. If one of these three terms is essentially smaller than the
-
-other two (more specifically, smaller than the other terms raised to the power  $\delta$ , for a fixed  $\delta \in (0,1)$ ), then we can apply the real method. There are two ways of doing this. Write (7.10) as
+Before going into detail we explain briefly that it is possible to treat (7.10) partly by the theory of real (instead of p-adic) linear forms in logarithms, and subsequently by a real computational diophantine approximation technique (cf. Section 3.7), and why we prefer not to do so. First, note that  $K_i$  and  $K'_i$  have generically more terms than  $\Lambda_i$ , and are therefore more complicated to handle. Since  $K_i, K'_i$  occur only in case (a), this is the most difficult case. Equation (7.10) consist of three terms, each of which is purely exponential, i.e. the bases are fixed and the exponents are variable. If one of these three terms is essentially smaller than the other two (more specifically, smaller than the other terms raised to the power  $\delta$ , for a fixed  $\delta \in (0,1)$ ), then we can apply the real method. There are two ways of doing this. Write (7.10) as
 
 $$x - x' = 2 \cdot u \cdot \sqrt{D} .$$
 
@@ -4280,7 +4212,7 @@ We prefer to work with the logarithmic version, since that is the one we use in 
 
 We now proceed to compute the constants  $C_1$  to  $C_{12}$ . To find  $C_1$  and  $C_2$  we apply Lemma 2.6 to  $\Lambda_i^*$ , for all  $i \in I_U$ . Then we find for each such  $i$  constants  $C_{1,i}, C_{2,i}$  such that, under the conditions
 
-$$u_i + \lambda_i \geq \gamma_i, \quad B^* \geq \max \left( 2, \frac{4}{3} \cdot t_i \cdot (p_i^{f_p/2} - 1) \right),$$
+$$u_i + \lambda_i \geq \gamma_i, \quad B^* \geq \max \left( 2, \frac{4}{3} \cdot t_i \cdot (p_i^{f_p} - 1) \right),$$
 
 (where  $t_i$  denotes the number of terms in  $\Lambda_i^*$ ), we obtain
 
@@ -4288,7 +4220,7 @@ $$\text{ord}_{p_i}(\Lambda_i^*) < C_{1,i} + C_{2,i} \cdot \log B^*.$$
 
 By Lemma 7.6(i) and the relation  $\text{ord}_p = e_p \cdot \text{ord}_p$ , and assuming that
 
-$$U \geq \max_{i \in I_U} (\gamma_i - \lambda_i), \quad B^* \geq \max_{i \in I_U} \left( 2, \frac{4}{3} \cdot t_i \cdot (p_i^{f_p/2} - 1) \right), \quad (7.20)$$
+$$U \geq \max_{i \in I_U} (\gamma_i - \lambda_i), \quad B^* \geq \max_{i \in I_U} \left( 2, \frac{4}{3} \cdot t_i \cdot (p_i^{f_p} - 1) \right), \quad (7.20)$$
 
 we see that it suffices to take
 
@@ -4404,9 +4336,7 @@ When reduced upper bounds for  $B, B^*$  are found in this way, we may try the a
 
 In this section we shall work out the procedure outlined above for our standard example  $\{p_1, \dots, p_s\} = \{2, 3, 5, 7\}$ , thus proving Theorem 7.2. In Tables II and III we give the necessary data on the fields  $K = \mathbb{Q}(\sqrt{D})$  for the 15 values of  $D$ , and on the factorization of  $2, 3, 5, 7$  in  $K$ .
 
-Explanation of Tables II and III. For  $p_i = 2, 3, 5, 7$  we give in Table II a generator of the ideal  $p_i$  with  $\text{ord}_{p_i}(p_i) > 0$  if  $p_i$  is a principal ideal, and we give " $p_i$ " if it is not principal. In all the latter cases,  $h_i = 2$ , so  $p_i^2 = (\pi_i)$  is principal. An asterisk (\*) denotes a splitting
-
-prime. Note that for each  $D$  at most one of the primes 2, 3, 5, 7 splits, so  $t \leq 1$ . In the final column of Table II we give for the splitting prime  $p_i$  a generator  $\pi_i$  of the ideal  $p_i^{h_i}$ . In Table III, when  $p_i$  and  $p_j$  are not principal, but  $p_i \cdot p_j$  is, we give a generator of it. The autor is grateful to R.J. Kooman (Leiden) for checking these tables.
+Explanation of Tables II and III. For  $p_i = 2, 3, 5, 7$  we give in Table II a generator of the ideal  $p_i$  with  $\text{ord}_{p_i}(p_i) > 0$  if  $p_i$  is a principal ideal, and we give " $p_i$ " if it is not principal. In all the latter cases,  $h_i = 2$ , so  $p_i^2 = (\pi_i)$  is principal. An asterisk (\*) denotes a splitting prime. Note that for each  $D$  at most one of the primes 2, 3, 5, 7 splits, so  $t \leq 1$ . In the final column of Table II we give for the splitting prime  $p_i$  a generator  $\pi_i$  of the ideal  $p_i^{h_i}$ . In Table III, when  $p_i$  and  $p_j$  are not principal, but  $p_i \cdot p_j$  is, we give a generator of it. The autor is grateful to R.J. Kooman (Leiden) for checking these tables.
 
 From Tables II and III it is easy to find all possibilities for  $I, I'$  and  $\alpha$ . We may assume  $I' = \emptyset$ . In Table IV we give all possible  $I, I_U, \alpha$  (we give primes  $p_i$  instead of indices  $i$ ). An asterisk (\*) appears when  $(\alpha) \neq (\alpha')$ . The set  $I_U$  is found by checking  $G_\alpha \pmod{p_i}$  for all  $p_i$ .
 
@@ -4462,9 +4392,7 @@ and  $G_\alpha(-n) = G_\alpha(n)$ . We have for  $G_\alpha(n)$  :
 | mod 5         | 1 | 2  | 2  | 1   | 2  | 2   | 1    | 2  | 2 | 1  | 2   | 2   | 1  | 2                         | 2  | 1   |
 | mod 49        | 1 | 2  | 7  | -23 | -1 | 19  | -21  | -5 | 1 | 9  | -14 | -16 | -1 | 12                        | 0  | -12 |
 
-We see that  $2^2, 3, 5 \nmid G_\alpha(n)$  for all  $n \in \mathbb{Z}$ , and  $2 \mid G_\alpha(n)$  if and only if  $n$  odd. So  $p = 7$  is the only interesting case. We have  $7 \mid G_\alpha(n)$  if
-
-and only if  $n \equiv 2 \pmod{4}$ ,  $7^2 \mid G_\alpha(n)$  if and only if  $n \equiv 14 \pmod{28}$ , (and in general
+We see that  $2^2, 3, 5 \nmid G_\alpha(n)$  for all  $n \in \mathbb{Z}$ , and  $2 \mid G_\alpha(n)$  if and only if  $n$  odd. So  $p = 7$  is the only interesting case. We have  $7 \mid G_\alpha(n)$  if and only if  $n \equiv 2 \pmod{4}$ ,  $7^2 \mid G_\alpha(n)$  if and only if  $n \equiv 14 \pmod{28}$ , (and in general
 
 $$7^k \mid G_\alpha(n) \Leftrightarrow n \equiv 2 \cdot 7^{k-1} \pmod{4 \cdot 7^{k-1}}$$
 
@@ -4476,7 +4404,7 @@ In all our instances, the set  $I$  contains only one element, since there is on
 
 $$\frac{\alpha}{2\sqrt{D}} \cdot \epsilon^n \cdot \pi^m - \frac{\alpha'}{2\sqrt{D}} \cdot \epsilon'^n \cdot \pi'^m = \pm \prod_{j \in I_U} p_j^u j.$$
 
-We computed the constants  $C_1$  to  $C_{12}$ ,  $C_{12}^*$ , according to Section 7.6, for each of the 54 cases. We omit the details of these computations, and simply give the data in Table VI. In this table we give for each  $D$  the  $p_i \in I_U$  together with the  $\nu_i$  and  $\lambda_i$  (it turns out that the  $\lambda_i$  do not depend on the  $\alpha$ , only on the  $p_i$ ). The values " $n_\epsilon, n_\pi, n_2, n_3, n_5, n_7$ " are the integers such that
+We computed the constants  $C_1$  to  $C_{12}$ ,  $C_{12}^*$ , according to Section 7.6, for each of the 54 cases. We omit the details of these computations, and simply give the data in Table VI. In this table we give for each  $D$  the  $p_i \in I_U$  together with the  $\nu_i$  and  $\lambda_i$  (it turns out that the  $\lambda_i$  do not depend on the  $\alpha$ , only on the  $p_i$ ). The values " $n_\epsilon$ ,  $n_\pi$ ,  $n_2$ ,  $n_3$ ,  $n_5$ ,  $n_7$ " are the integers such that
 
 $$\alpha^2 = \pm \epsilon^{n_\epsilon} \cdot \pi^{n_\pi} \cdot 2^{n_2} \cdot \dots \cdot 7^{n_7}.$$
 
@@ -4747,58 +4675,58 @@ Table I. (cont.)
 
 169
 
-| Nr  | X   | Y    | Z  | D   | Nr  | X    | Y     | Z  | D   |   |
-|-----|-----|------|----|-----|-----|------|-------|----|-----|---|
-| 101 | 63  | -14  | 7  | 7   | 151 | 72   | 49    | 11 | 2   |   |
-| 102 | 56  | -7   | 7  | 14  | 152 | 294  | -150  | 12 | 6   |   |
-| 103 | 54  | -5   | 7  | 6   | 153 | 150  | -6    | 12 | 6   | 6 |
-| 104 | 50  | -1   | 7  | 2   | 154 | 147  | -3    | 12 | 3   |   |
-| 105 | 48  | 1    | 7  | 3   | 155 | 729  | -560  | 13 | 1   |   |
-| 106 | 45  | 4    | 7  | 5   | 156 | 512  | -343  | 13 | 2   |   |
-| 107 | 42  | 7    | 7  | 42  | 157 | 294  | -125  | 13 | 6   |   |
-| 108 | 40  | 9    | 7  | 10  | 158 | 250  | -81   | 13 | 10  |   |
-| 109 | 35  | 14   | 7  | 35  | 159 | 225  | -56   | 13 | 1   |   |
-| 110 | 28  | 21   | 7  | 7   | 160 | 196  | -27   | 13 | 1   |   |
-| 111 | 25  | 24   | 7  | 1   | 161 | 189  | -20   | 13 | 21  |   |
-| 112 | 750 | -686 | 8  | 30  | 162 | 175  | -6    | 13 | 7   |   |
-| 113 | 189 | -125 | 8  | 21  | 163 | 168  | 1     | 13 | 42  |   |
-| 114 | 162 | -98  | 8  | 2   | 164 | 162  | 7     | 13 | 2   |   |
-| 115 | 70  | -6   | 8  | 70  | 165 | 160  | 9     | 13 | 10  |   |
-| 116 | 63  | 1    | 8  | 7   | 166 | 144  | 25    | 13 | 1   |   |
-| 117 | 54  | 10   | 8  | 6   | 167 | 120  | 49    | 13 | 30  |   |
-| 118 | 50  | 14   | 8  | 2   | 168 | 105  | 64    | 13 | 105 |   |
-| 119 | 49  | 15   | 8  | 1   | 169 | 250  | -54   | 14 | 10  |   |
-| 120 | 375 | -294 | 9  | 15  | 170 | 210  | -14   | 14 | 210 |   |
-| 121 | 256 | -175 | 9  | 1   | 171 | 189  | 7     | 14 | 21  |   |
-| 122 | 105 | -24  | 9  | 105 | 172 | 175  | 21    | 14 | 7   |   |
-| 123 | 96  | -15  | 9  | 6   | 173 | 126  | 70    | 14 | 14  |   |
-| 124 | 84  | -3   | 9  | 21  | 174 | 960  | -735  | 15 | 15  |   |
-| 125 | 80  | 1    | 9  | 5   | 175 | 245  | -20   | 15 | 5   |   |
-| 126 | 75  | 6    | 9  | 3   | 176 | 240  | -15   | 15 | 15  |   |
-| 127 | 60  | 21   | 9  | 15  | 177 | 224  | 1     | 15 | 14  |   |
-| 128 | 56  | 25   | 9  | 14  | 178 | 210  | 15    | 15 | 210 |   |
-| 129 | 49  | 32   | 9  | 1   | 179 | 120  | 105   | 15 | 30  |   |
-| 130 | 343 | -243 | 10 | 7   | 180 | 270  | -14   | 16 | 30  |   |
-| 131 | 135 | -35  | 10 | 15  | 181 | 250  | 6     | 16 | 10  |   |
-| 132 | 105 | -5   | 10 | 105 | 182 | 175  | 81    | 16 | 7   |   |
-| 133 | 98  | 2    | 10 | 2   | 183 | 6561 | -6272 | 17 | 1   |   |
-| 134 | 90  | 10   | 10 | 10  | 184 | 1024 | -735  | 17 | 1   |   |
-| 135 | 70  | 30   | 10 | 70  | 185 | 625  | -336  | 17 | 1   |   |
-| 136 | 625 | -504 | 11 | 1   | 186 | 343  | -54   | 17 | 7   |   |
-| 137 | 441 | -320 | 11 | 1   | 187 | 324  | -35   | 17 | 1   |   |
-| 138 | 256 | -135 | 11 | 1   | 188 | 294  | -5    | 17 | 6   |   |
-| 139 | 196 | -75  | 11 | 1   | 189 | 288  | 1     | 17 | 2   |   |
-| 140 | 175 | -54  | 11 | 7   | 190 | 280  | 9     | 17 | 70  |   |
-| 141 | 135 | -14  | 11 | 15  | 191 | 240  | 49    | 17 | 15  |   |
-| 142 | 128 | -7   | 11 | 2   | 192 | 225  | 64    | 17 | 1   |   |
-| 143 | 126 | -5   | 11 | 14  | 193 | 189  | 100   | 17 | 21  |   |
-| 144 | 125 | -4   | 11 | 5   | 194 | 294  | 30    | 18 | 6   |   |
-| 145 | 120 | 1    | 11 | 30  | 195 | 1225 | -864  | 19 | 1   |   |
-| 146 | 112 | 9    | 11 | 7   | 196 | 486  | -125  | 19 | 6   |   |
-| 147 | 105 | 16   | 11 | 105 | 197 | 441  | -80   | 19 | 1   |   |
-| 148 | 100 | 21   | 11 | 1   | 198 | 375  | -14   | 19 | 15  |   |
-| 149 | 96  | 25   | 11 | 6   | 199 | 360  | 1     | 19 | 10  |   |
-| 150 | 81  | 40   | 11 | 1   | 200 | 343  | 18    | 19 | 7   |   |
+| Nr  | X   | Y    | Z  | D   | Nr  | X    | Y     | Z  | D   |
+|-----|-----|------|----|-----|-----|------|-------|----|-----|
+| 101 | 63  | -14  | 7  | 7   | 151 | 72   | 49    | 11 | 2   |
+| 102 | 56  | -7   | 7  | 14  | 152 | 294  | -150  | 12 | 6   |
+| 103 | 54  | -5   | 7  | 6   | 153 | 150  | -6    | 12 | 6   |
+| 104 | 50  | -1   | 7  | 2   | 154 | 147  | -3    | 12 | 3   |
+| 105 | 48  | 1    | 7  | 3   | 155 | 729  | -560  | 13 | 1   |
+| 106 | 45  | 4    | 7  | 5   | 156 | 512  | -343  | 13 | 2   |
+| 107 | 42  | 7    | 7  | 42  | 157 | 294  | -125  | 13 | 6   |
+| 108 | 40  | 9    | 7  | 10  | 158 | 250  | -81   | 13 | 10  |
+| 109 | 35  | 14   | 7  | 35  | 159 | 225  | -56   | 13 | 1   |
+| 110 | 28  | 21   | 7  | 7   | 160 | 196  | -27   | 13 | 1   |
+| 111 | 25  | 24   | 7  | 1   | 161 | 189  | -20   | 13 | 21  |
+| 112 | 750 | -686 | 8  | 30  | 162 | 175  | -6    | 13 | 7   |
+| 113 | 189 | -125 | 8  | 21  | 163 | 168  | 1     | 13 | 42  |
+| 114 | 162 | -98  | 8  | 2   | 164 | 162  | 7     | 13 | 2   |
+| 115 | 70  | -6   | 8  | 70  | 165 | 160  | 9     | 13 | 10  |
+| 116 | 63  | 1    | 8  | 7   | 166 | 144  | 25    | 13 | 1   |
+| 117 | 54  | 10   | 8  | 6   | 167 | 120  | 49    | 13 | 30  |
+| 118 | 50  | 14   | 8  | 2   | 168 | 105  | 64    | 13 | 105 |
+| 119 | 49  | 15   | 8  | 1   | 169 | 250  | -54   | 14 | 10  |
+| 120 | 375 | -294 | 9  | 15  | 170 | 210  | -14   | 14 | 210 |
+| 121 | 256 | -175 | 9  | 1   | 171 | 189  | 7     | 14 | 21  |
+| 122 | 105 | -24  | 9  | 105 | 172 | 175  | 21    | 14 | 7   |
+| 123 | 96  | -15  | 9  | 6   | 173 | 126  | 70    | 14 | 14  |
+| 124 | 84  | -3   | 9  | 21  | 174 | 960  | -735  | 15 | 15  |
+| 125 | 80  | 1    | 9  | 5   | 175 | 245  | -20   | 15 | 5   |
+| 126 | 75  | 6    | 9  | 3   | 176 | 240  | -15   | 15 | 15  |
+| 127 | 60  | 21   | 9  | 15  | 177 | 224  | 1     | 15 | 14  |
+| 128 | 56  | 25   | 9  | 14  | 178 | 210  | 15    | 15 | 210 |
+| 129 | 49  | 32   | 9  | 1   | 179 | 120  | 105   | 15 | 30  |
+| 130 | 343 | -243 | 10 | 7   | 180 | 270  | -14   | 16 | 30  |
+| 131 | 135 | -35  | 10 | 15  | 181 | 250  | 6     | 16 | 10  |
+| 132 | 105 | -5   | 10 | 105 | 182 | 175  | 81    | 16 | 7   |
+| 133 | 98  | 2    | 10 | 2   | 183 | 6561 | -6272 | 17 | 1   |
+| 134 | 90  | 10   | 10 | 10  | 184 | 1024 | -735  | 17 | 1   |
+| 135 | 70  | 30   | 10 | 70  | 185 | 625  | -336  | 17 | 1   |
+| 136 | 625 | -504 | 11 | 1   | 186 | 343  | -54   | 17 | 7   |
+| 137 | 441 | -320 | 11 | 1   | 187 | 324  | -35   | 17 | 1   |
+| 138 | 256 | -135 | 11 | 1   | 188 | 294  | -5    | 17 | 6   |
+| 139 | 196 | -75  | 11 | 1   | 189 | 288  | 1     | 17 | 2   |
+| 140 | 175 | -54  | 11 | 7   | 190 | 280  | 9     | 17 | 70  |
+| 141 | 135 | -14  | 11 | 15  | 191 | 240  | 49    | 17 | 15  |
+| 142 | 128 | -7   | 11 | 2   | 192 | 225  | 64    | 17 | 1   |
+| 143 | 126 | -5   | 11 | 14  | 193 | 189  | 100   | 17 | 21  |
+| 144 | 125 | -4   | 11 | 5   | 194 | 294  | 30    | 18 | 6   |
+| 145 | 120 | 1    | 11 | 30  | 195 | 1225 | -864  | 19 | 1   |
+| 146 | 112 | 9    | 11 | 7   | 196 | 486  | -125  | 19 | 6   |
+| 147 | 105 | 16   | 11 | 105 | 197 | 441  | -80   | 19 | 1   |
+| 148 | 100 | 21   | 11 | 1   | 198 | 375  | -14   | 19 | 15  |
+| 149 | 96  | 25   | 11 | 6   | 199 | 360  | 1     | 19 | 10  |
+| 150 | 81  | 40   | 11 | 1   | 200 | 343  | 18    | 19 | 7   |
 
 Table I. (cont.)
 
@@ -4916,23 +4844,23 @@ Table I. (cont.)
 
 Table II.
 
-| D   | h | $\epsilon$                 | N $\epsilon$ | $p_1$         | $p_2$                      | $p_3$                        | $p_4$                      | $\pi_i$                      |              |
-|-----|---|----------------------------|--------------|---------------|----------------------------|------------------------------|----------------------------|------------------------------|--------------|
-| 2   | 1 | $1+\sqrt{2}$               | -1           | $\sqrt{2}$    | 3                          | 5                            | $1+2\sqrt{2}^*$            | $1+2\sqrt{2}$                |              |
-| 3   | 1 | $2+\sqrt{3}$               | 1            | $1+\sqrt{3}$  | $\sqrt{3}$                 | 5                            | 7                          | -                            |              |
-| 5   | 1 | $\frac{1}{2}(1+\sqrt{5})$  | -1           | 2             | 3                          | $\sqrt{5}$                   | 7                          | -                            |              |
-| 6   | 1 | $5+2\sqrt{6}$              | 1            | $2+\sqrt{6}$  | $3+\sqrt{6}$               |                              | $1+\sqrt{6}^*$             | 7                            | $1+\sqrt{6}$ |
-| 7   | 1 | $8+3\sqrt{7}$              | 1            | $3+\sqrt{7}$  | $2+\sqrt{7}^*$             | 5                            | $\sqrt{7}$                 | $2+\sqrt{7}$                 |              |
-| 10  | 2 | $3+\sqrt{10}$              | -1           | $p_1$         | $p_2^*$                    | $p_3$                        | 7                          | $1+\sqrt{10}$                |              |
-| 14  | 1 | $15+4\sqrt{14}$            | 1            | $4+\sqrt{14}$ | 3                          | $3+\sqrt{14}^*$              | $7+2\sqrt{14}$             | $3+\sqrt{14}$                |              |
-| 15  | 2 | $4+\sqrt{15}$              | 1            | $p_1$         | $p_2$                      | $p_3$                        | $p_4^*$                    | $8+\sqrt{15}$                |              |
-| 21  | 1 | $\frac{1}{2}(5+\sqrt{21})$ | 1            | 2             | $\frac{1}{2}(3+\sqrt{21})$ | $\frac{1}{2}(1+\sqrt{21})^*$ | $\frac{1}{2}(7+\sqrt{21})$ | $\frac{1}{2}(1+\sqrt{21})$   |              |
-| 30  | 2 | $11+2\sqrt{30}$            | 1            | $p_1$         | $p_2$                      | $5+\sqrt{30}$                | $p_4^*$                    | $13+2\sqrt{30}$              |              |
-| 35  | 2 | $6+\sqrt{35}$              | 1            | $p_1$         | 3                          | $p_3$                        | $p_4$                      | -                            |              |
-| 42  | 2 | $13+2\sqrt{42}$            | 1            | $p_1$         | $p_2^*$                    | 5                            | $7+\sqrt{42}$              | -                            |              |
-| 70  | 2 | $251+30\sqrt{70}$          | 1            | $p_1^*$       | $p_2$                      | $25+3\sqrt{70}$              | $p_4$                      | $17+2\sqrt{70}$              |              |
-| 105 | 2 | $41+4\sqrt{105}$           | 1            | $p_1^*$       | $p_2$                      | $10+\sqrt{105}$              | $p_4$                      | $\frac{1}{2}(11+\sqrt{105})$ |              |
-| 210 | 4 | $29+2\sqrt{210}$           | 1            | $p_1$         | $p_2$                      | $p_3$                        | $p_4$                      | -                            |              |
+| D   | h | $\epsilon$                 | N $\epsilon$ | $p_1$         | $p_2$                      | $p_3$                        | $p_4$                      | $\pi_i$                      |
+|-----|---|----------------------------|--------------|---------------|----------------------------|------------------------------|----------------------------|------------------------------|
+| 2   | 1 | $1+\sqrt{2}$               | -1           | $\sqrt{2}$    | 3                          | 5                            | $1+2\sqrt{2}^*$            | $1+2\sqrt{2}$                |
+| 3   | 1 | $2+\sqrt{3}$               | 1            | $1+\sqrt{3}$  | $\sqrt{3}$                 | 5                            | 7                          | -                            |
+| 5   | 1 | $\frac{1}{2}(1+\sqrt{5})$  | -1           | 2             | 3                          | $\sqrt{5}$                   | 7                          | -                            |
+| 6   | 1 | $5+2\sqrt{6}$              | 1            | $2+\sqrt{6}$  | $3+\sqrt{6}$               | $1+\sqrt{6}^*$               | 7                          | $1+\sqrt{6}$                 |
+| 7   | 1 | $8+3\sqrt{7}$              | 1            | $3+\sqrt{7}$  | $2+\sqrt{7}^*$             | 5                            | $\sqrt{7}$                 | $2+\sqrt{7}$                 |
+| 10  | 2 | $3+\sqrt{10}$              | -1           | $p_1$         | $p_2^*$                    | $p_3$                        | 7                          | $1+\sqrt{10}$                |
+| 14  | 1 | $15+4\sqrt{14}$            | 1            | $4+\sqrt{14}$ | 3                          | $3+\sqrt{14}^*$              | $7+2\sqrt{14}$             | $3+\sqrt{14}$                |
+| 15  | 2 | $4+\sqrt{15}$              | 1            | $p_1$         | $p_2$                      | $p_3$                        | $p_4^*$                    | $8+\sqrt{15}$                |
+| 21  | 1 | $\frac{1}{2}(5+\sqrt{21})$ | 1            | 2             | $\frac{1}{2}(3+\sqrt{21})$ | $\frac{1}{2}(1+\sqrt{21})^*$ | $\frac{1}{2}(7+\sqrt{21})$ | $\frac{1}{2}(1+\sqrt{21})$   |
+| 30  | 2 | $11+2\sqrt{30}$            | 1            | $p_1$         | $p_2$                      | $5+\sqrt{30}$                | $p_4^*$                    | $13+2\sqrt{30}$              |
+| 35  | 2 | $6+\sqrt{35}$              | 1            | $p_1$         | 3                          | $p_3$                        | $p_4$                      | -                            |
+| 42  | 2 | $13+2\sqrt{42}$            | 1            | $p_1$         | $p_2^*$                    | 5                            | $7+\sqrt{42}$              | -                            |
+| 70  | 2 | $251+30\sqrt{70}$          | 1            | $p_1^*$       | $p_2$                      | $25+3\sqrt{70}$              | $p_4$                      | $17+2\sqrt{70}$              |
+| 105 | 2 | $41+4\sqrt{105}$           | 1            | $p_1^*$       | $p_2$                      | $10+\sqrt{105}$              | $p_4$                      | $\frac{1}{2}(11+\sqrt{105})$ |
+| 210 | 4 | $29+2\sqrt{210}$           | 1            | $p_1$         | $p_2$                      | $p_3$                        | $p_4$                      | -                            |
 
 Table III.
 
@@ -4990,45 +4918,45 @@ Table IV.
 
 Table V.
 
-| D  | A  | B  | a | b | p = 2          |          |                |                |                |                |                | p = 3          |          |                |                |                |                |                | p = 5          |          |                |                |                |                |                | p = 7          |          |                |                |                |                |                |                |   |   |   |   |   |   |   |   |   |   |   |
-|----|----|----|---|---|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|---|---|---|---|---|---|---|---|---|---|---|
-|    |    |    |   |   | n <sub>0</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> |   |   |   |   |   |   |   |   |   |   |   |
-| 2  | 2  | -1 | 1 | 0 | 0              | 2        | 0              | 8              | 3              | 1              | 0              | 0              | 1        | 0              | 12             | 2              | 2              | 1              | 1              | 1        | 0              | 15             | 0              | 0              | 2              | 0              | 1        | 0              | 42             | 1              | 0              | 1              | 2              |   |   |   |   |   |   |   |   |   |   |   |
-| 2  | 2  | -1 | 0 | 1 | 0              | 0        | 0              | 0              | 8              | 4              | 0              | 0              | 1        | 1              | 6              | 12             | 0              | 2              | 0              | 0        | 1              | 0              | 15             | 0              | 1              | 2              | 0        | 1              | 21             | 42             | 0              | 0              | 0              | 2 |   |   |   |   |   |   |   |   |   |   |
-| 3  | 4  | 1  | 1 | 0 | 0              | 3        | 0              | 8              | 4              | 0              | 0              | 1              | 1        | 0              | 9              | 0              | 2              | 1              | 0              | 1        | 0              | 15             | 0              | 1              | 2              | 0              | 1        | 0              | 28             | 3              | 0              | 0              | 2              |   |   |   |   |   |   |   |   |   |   |   |
-| 3  | 4  | 1  | 0 | 1 | 0              | 1        | 1              | 0              | 1              | 0              | 0              | 0              | 0        | 4              | 9              | 0              | 2              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 14             | 28             | 0              | 0              | 0              | 2 |   |   |   |   |   |   |   |   |   |   |
-| 3  | 4  | 1  | 1 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1        | 4              | 9              | 0              | 2              | 0              | 0              | 0        | 1              | 7              | 15             | 0              | 0              | 2              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 2 |   |   |   |   |   |   |   |   |   |
-| 5  | 1  | -1 | 2 | 0 | 0              | 4        | 0              | 24             | 5              | 2              | 0              | 1              | 2        | 0              | 36             | 4              | 3              | 0              | 0              | 1        | 0              | 25             | 0              | 0              | 2              | 0              | 1        | 0              | 56             | 0              | 1              | 0              | 2              |   |   |   |   |   |   |   |   |   |   |   |
-| 5  | 1  | -1 | 0 | 2 | 0              | 2        | 2              | 18             | 36             | 1              | 3              | 0              | 0        | 2              | 18             | 36             | 1              | 3              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 28             | 56             | 0              | 0              | 0              | 2 |   |   |   |   |   |   |   |   |   |   |
-| 6  | 10 | 1  | 1 | 0 | 0              | 3        | 0              | 8              | 4              | 0              | 1              | 2              | 0        | 0              | 3              | 1              | 2              | 0              | 0              | 1        | 0              | 10             | 2              | 0              | 2              | 0              | 2        | 0              | 28             | 3              | 0              | 1              | 3              |   |   |   |   |   |   |   |   |   |   |   |
-| 6  | 10 | 1  | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 2        | 4              | 9              | 0              | 3              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 14             | 28             | 0              | 0              | 0              | 3 |   |   |   |   |   |   |   |   |   |   |
-| 6  | 10 | 1  | 2 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 2        | 4              | 9              | 0              | 3              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 3 |   |   |   |   |   |   |   |   |
-| 7  | 16 | 1  | 1 | 0 | 0              | 4        | 0              | 4              | 5              | 1              | 0              | 0              | 1        | 0              | 3              | 0              | 2              | 1              | 0              | 0        | 0              | 3              | 0              | 2              | 1              | 0              | 0        | 0              | 7              | 0              | 1              | 0              | 1              |   |   |   |   |   |   |   |   |   |   |   |
-| 7  | 16 | 1  | 0 | 1 | 0              | 3        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 3              | 7              | 0              | 0              | 0              | 1 |   |   |   |   |   |   |   |   |   |   |
-| 7  | 16 | 1  | 3 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 2              | 4        | 9              | 0              | 3              | 1              | 0              | 1              | 7        | 15             | 0              | 2              | 2              | 0              | 0              | 0        | 0              | 3              | 7              | 0              | 0              | 0              | 1 |   |   |   |   |   |   |   |   |   |   |
-| 7  | 16 | 1  | 7 | 3 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 1 |   |   |   |   |   |   |   |
-| 10 | 6  | -1 | 1 | 0 | 0              | 1        | 0              | 4              | 2              | 1              | 0              | 0              | 1        | 0              | 6              | 1              | 2              | 0              | 0              | 0        | 0              | 5              | 0              | 0              | 1              | 0              | 0        | 8              | 3              | 1              | 0              | 1              |                |   |   |   |   |   |   |   |   |   |   |   |
-| 10 | 6  | -1 | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 1              | 3              | 6        | 0              | 2              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 4              | 8              | 0              | 0              | 0              | 1              |   |   |   |   |   |   |   |   |   |   |   |
-| 14 | 30 | 1  | 1 | 0 | 0              | 3        | 0              | 4              | 4              | 1              | 1              | 0              | 1        | 0              | 6              | 3              | 2              | 1              | 0              | 1        | 0              | 10             | 3              | 1              | 2              | 0              | 0        | 0              | 7              | 2              | 0              | 0              | 1              |   |   |   |   |   |   |   |   |   |   |   |
-| 14 | 30 | 1  | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 1              | 3              | 6        | 0              | 2              | 1              | 0              | 1              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 3              | 7              | 0              | 0              | 0              | 1 |   |   |   |   |   |   |   |   |   |   |
-| 14 | 30 | 1  | 4 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1 |   |   |   |   |   |   |   |   |   |   |
-| 14 | 30 | 1  | 7 | 2 | -1             | 1        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |   |   |   |   |   |   |   |
-| 15 | 8  | 1  | 1 | 0 | 0              | 3        | 0              | 4              | 4              | 0              | 0              | 0              | 2        | 0              | 9              | 0              | 3              | 0              | 1              | 0        | 0              | 5              | 0              | 0              | 1              | 0              | 0        | 21             | 0              | 2              | 0              | 2              |                |   |   |   |   |   |   |   |   |   |   |   |
-| 15 | 8  | 1  | 0 | 1 | 0              | 2        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 10             | 21             | 0              | 0              | 0              | 2 |   |   |   |   |   |   |   |   |   |   |
-| 15 | 8  | 1  | 3 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 2              | 4        | 9              | 0              | 3              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 2 |   |   |   |   |   |   |   |   |   |
-| 15 | 8  | 1  | 5 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 1 |   |   |   |   |   |   |   |
-| 21 | 5  | 1  | 2 | 0 | 0              | 3        | 0              | 6              | 4              | 1              | 1              | 0              | 1        | 0              | 9              | 3              | 2              | 0              | 0              | 1        | 0              | 10             | 0              | 0              | 2              | 0              | 0        | 0              | 7              | 0              | 0              | 0              | 1              |   |   |   |   |   |   |   |   |   |   |   |
-| 21 | 5  | 1  | 0 | 2 | 0              | 1        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |   |   |   |   |   |   |   |
-| 21 | 5  | 1  | 3 | 1 | -1             | 2        | 0              | 0              | 0              | 0              | 1              | 4              | 9        | 1              | 2              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1 |   |   |   |   |   |   |   |   |   |   |
-| 21 | 5  | 1  | 7 | 1 | -1             | 1        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 1 |   |   |   |   |   |   |   |
-| 30 | 22 | 1  | 1 | 0 | 0              | 1        | 0              | 2              | 2              | 0              | 0              | 0              | 0        | 0              | 3              | 1              | 1              | 0              | 1              | 0        | 0              | 5              | 1              | 0              | 1              | 0              | 0        | 0              | 3              | 1              | 1              | 0              | 1              |   |   |   |   |   |   |   |   |   |   |   |
-| 30 | 22 | 1  | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 0 | 1 |   |   |   |   |   |   |
-| 30 | 22 | 1  | 5 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 1              | 4        | 9              | 0              | 2              | 0              | 1              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 10             | 21             | 0              | 1              | 0              | 2 |   |   |   |   |   |   |   |   |   |   |
-| 30 | 22 | 1  | 6 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 0 | 0 | 0 | 1 |   |   |   |   |
-| 35 | 12 | 1  | 1 | 0 | 0              | 2        | 0              | 4              | 3              | 1              | 0              | 0              | 1        | 0              | 6              | 2              | 2              | 0              | 0              | 0        | 0              | 0              | 5              | 0              | 0              | 1              | 0        | 0              | 0              | 7              | 0              | 0              | 0              | 0 | 1 |   |   |   |   |   |   |   |   |   |
-| 35 | 12 | 1  | 0 | 1 | 0              | 1        | 0              | 0              | 0              | 0              | 0              | 1              | 3        | 6              | 1              | 2              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 0 | 1 |   |   |   |   |   |   |
-| 35 | 12 | 1  | 5 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 0 | 0 | 0 | 1 |   |   |   |   |
-| 35 | 12 | 1  | 7 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| D  | A  | B  | a | b | p = 2          |          |                |                |                |                |                | p = 3          |          |                |                |                |                |                | p = 5          |          |                |                |                |                |                | p = 7          |          |                |                |                |                |                |                |   |   |   |   |
+|----|----|----|---|---|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|----------|----------------|----------------|----------------|----------------|----------------|----------------|---|---|---|---|
+|    |    |    |   |   | n <sub>0</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> | $\ell_1$ | n <sub>1</sub> | a <sub>1</sub> | h <sub>2</sub> | h <sub>3</sub> | h <sub>5</sub> | h <sub>7</sub> |   |   |   |   |
+| 2  | 2  | -1 | 1 | 0 | 0              | 2        | 0              | 8              | 3              | 1              | 0              | 0              | 1        | 0              | 12             | 2              | 2              | 1              | 1              | 1        | 0              | 15             | 0              | 0              | 2              | 0              | 1        | 0              | 42             | 1              | 0              | 1              | 2              |   |   |   |   |
+| 2  | 2  | -1 | 0 | 1 | 0              | 0        | 0              | 0              | 8              | 4              | 0              | 0              | 1        | 1              | 6              | 12             | 0              | 2              | 0              | 0        | 1              | 0              | 15             | 0              | 1              | 2              | 0        | 1              | 21             | 42             | 0              | 0              | 0              | 2 |   |   |   |
+| 3  | 4  | 1  | 1 | 0 | 0              | 3        | 0              | 8              | 4              | 0              | 0              | 1              | 1        | 0              | 9              | 0              | 2              | 1              | 0              | 1        | 0              | 15             | 0              | 1              | 2              | 0              | 1        | 0              | 28             | 3              | 0              | 0              | 2              |   |   |   |   |
+| 3  | 4  | 1  | 0 | 1 | 0              | 1        | 1              | 0              | 1              | 0              | 0              | 0              | 0        | 4              | 9              | 0              | 2              | 0              | 0              | 0        | 0              | 0              | 7              | 15             | 0              | 0              | 2        | 0              | 14             | 28             | 0              | 0              | 0              | 2 |   |   |   |
+| 3  | 4  | 1  | 3 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1        | 0              | 3              | 0              | 2              | 1              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 2 |   |   |
+| 5  | 1  | -1 | 2 | 0 | 0              | 4        | 0              | 24             | 5              | 2              | 0              | 1              | 2        | 0              | 36             | 4              | 3              | 0              | 0              | 1        | 0              | 25             | 0              | 0              | 2              | 0              | 0        | 56             | 0              | 1              | 0              | 2              |                |   |   |   |   |
+| 5  | 1  | -1 | 0 | 2 | 0              | 2        | 0              | 18             | 36             | 1              | 3              | 0              | 0        | 2              | 18             | 36             | 1              | 3              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 2              |                |   |   |   |   |
+| 6  | 10 | 1  | 1 | 0 | 0              | 3        | 0              | 8              | 4              | 0              | 1              | 2              | 0        | 0              | 3              | 1              | 2              | 0              | 0              | 1        | 0              | 10             | 2              | 0              | 2              | 0              | 2        | 0              | 28             | 3              | 0              | 1              | 3              |   |   |   |   |
+| 6  | 10 | 1  | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 2        | 4              | 9              | 0              | 3              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 3              |                |   |   |   |   |
+| 6  | 10 | 1  | 2 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 2        | 4              | 9              | 0              | 3              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 3 |   |   |
+| 7  | 16 | 1  | 1 | 0 | 0              | 4        | 0              | 4              | 5              | 1              | 0              | 0              | 1        | 0              | 3              | 0              | 2              | 1              | 0              | 0        | 0              | 3              | 0              | 2              | 1              | 0              | 0        | 0              | 7              | 0              | 1              | 0              | 1              |   |   |   |   |
+| 7  | 16 | 1  | 0 | 1 | 0              | 3        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |
+| 7  | 16 | 1  | 3 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 2              | 4        | 9              | 0              | 3              | 1              | 0              | 1              | 7        | 15             | 0              | 2              | 2              | 0              | 0              | 0        | 3              | 7              | 0              | 0              | 0              | 1              |   |   |   |   |
+| 7  | 16 | 1  | 7 | 3 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |
+| 10 | 6  | -1 | 1 | 0 | 0              | 1        | 0              | 4              | 2              | 1              | 0              | 0              | 1        | 0              | 6              | 1              | 2              | 0              | 0              | 0        | 0              | 5              | 0              | 0              | 1              | 0              | 0        | 8              | 3              | 1              | 0              | 1              |                |   |   |   |   |
+| 10 | 6  | -1 | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 1              | 3              | 6        | 0              | 2              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 4              | 8              | 0              | 0              | 0              | 1              |   |   |   |   |
+| 14 | 30 | 1  | 1 | 0 | 0              | 3        | 0              | 4              | 4              | 1              | 1              | 0              | 1        | 0              | 6              | 3              | 2              | 1              | 0              | 1        | 0              | 10             | 3              | 1              | 2              | 0              | 0        | 0              | 7              | 2              | 0              | 0              | 1              |   |   |   |   |
+| 14 | 30 | 1  | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 1              | 3              | 6        | 0              | 2              | 1              | 0              | 1              | 0              | 5        | 10             | 0              | 1              | 2              | 0              | 0              | 3        | 7              | 0              | 0              | 0              | 1              |                |   |   |   |   |
+| 14 | 30 | 1  | 4 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 1              |   |   |   |   |
+| 14 | 30 | 1  | 7 | 2 | -1             | 1        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1 |   |   |   |
+| 15 | 8  | 1  | 1 | 0 | 0              | 3        | 0              | 4              | 4              | 0              | 0              | 0              | 2        | 0              | 9              | 0              | 3              | 0              | 1              | 0        | 0              | 5              | 0              | 0              | 1              | 0              | 0        | 21             | 0              | 2              | 0              | 2              |                |   |   |   |   |
+| 15 | 8  | 1  | 0 | 1 | 0              | 2        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 2              | 5              | 0              | 0              | 1              | 0              | 0        | 10             | 21             | 0              | 0              | 0              | 2              |   |   |   |   |
+| 15 | 8  | 1  | 3 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 2              | 4        | 9              | 0              | 3              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1 |   |   |   |
+| 15 | 8  | 1  | 5 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 2              | 4        | 9              | 0              | 3              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1 |   |   |   |
+| 21 | 5  | 1  | 2 | 0 | 0              | 3        | 0              | 6              | 4              | 1              | 1              | 0              | 1        | 0              | 9              | 3              | 2              | 0              | 0              | 1        | 0              | 10             | 0              | 0              | 2              | 0              | 0        | 0              | 7              | 0              | 0              | 0              | 1              |   |   |   |   |
+| 21 | 5  | 1  | 0 | 2 | 0              | 1        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 1 |   |   |   |
+| 21 | 5  | 1  | 3 | 1 | -1             | 2        | 0              | 0              | 0              | 0              | 1              | 4              | 9        | 1              | 2              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 1              |   |   |   |   |
+| 21 | 5  | 1  | 7 | 1 | -1             | 1        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |
+| 30 | 22 | 1  | 1 | 0 | 0              | 1        | 0              | 2              | 2              | 0              | 0              | 0              | 0        | 3              | 1              | 1              | 0              | 1              | 0              | 0        | 5              | 1              | 0              | 1              | 0              | 0              | 3        | 1              | 1              | 0              | 1              |                |                |   |   |   |   |
+| 30 | 22 | 1  | 0 | 1 | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 4              | 9              | 0              | 2              | 0              | 1              | 0        | 0              | 2              | 5              | 0              | 0              | 1              | 0        | 0              | 10             | 21             | 0              | 1              | 0              | 2 |   |   |   |
+| 30 | 22 | 1  | 5 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 1 |   |
+| 30 | 22 | 1  | 6 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 0 | 1 |
+| 35 | 12 | 1  | 1 | 0 | 0              | 2        | 0              | 4              | 3              | 1              | 0              | 0              | 1        | 0              | 6              | 2              | 2              | 0              | 0              | 0        | 0              | 5              | 0              | 0              | 1              | 0              | 0        | 0              | 7              | 0              | 0              | 0              | 0              | 1 |   |   |   |
+| 35 | 12 | 1  | 0 | 1 | 0              | 1        | 0              | 0              | 0              | 0              | 0              | 1              | 3        | 6              | 1              | 2              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |
+| 35 | 12 | 1  | 5 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 1 |   |   |
+| 35 | 12 | 1  | 7 | 1 | -1             | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0        | 0              | 0              | 0              | 0              | 0              | 0              | 0 | 0 | 1 |   |
 
 Table V.
 
@@ -5094,44 +5022,44 @@ Table VI.
 
 Table VI. (cont.)
 
-| D               | $\alpha$         | $n_\epsilon$     | $n_\pi$          | $n_2$ | $n_3$ | $n_5$ | $n_7$ | $I_U$ | $I_U^*$ | N | $\kappa$ | $C_{12}^*$ |                        |                        |                        |                        |                        |
-|-----------------|------------------|------------------|------------------|-------|-------|-------|-------|-------|---------|---|----------|------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| 15              | 1                | 0                | 0                | 0     | 0     | 0     | 0     | 2     | 3       | 5 | 2        | 0          | $2.144 \times 10^{28}$ |                        |                        |                        |                        |
-|                 |                  | $\sqrt{15}$      | 0                | 0     | 0     | 1     | 1     | 0     | 2       |   | 2        | 0          | $9.427 \times 10^{19}$ |                        |                        |                        |                        |
-|                 |                  | $3+\sqrt{15}$    | 1                | 0     | 1     | 1     | 0     | 0     | 5       |   | 2        | 5          | 1                      | $1.694 \times 10^{24}$ |                        |                        |                        |
-|                 |                  | $5+\sqrt{15}$    | 1                | 0     | 1     | 0     | 1     | 0     | 3       |   | 2        | 3          | 1                      | $1.035 \times 10^{24}$ |                        |                        |                        |
-|                 |                  | $1+\sqrt{15}$    | 0                | 1     | 1     | 0     | 0     | 0     | 3       | 5 | 2        | 3          | 5                      | 1                      | $2.144 \times 10^{28}$ |                        |                        |
-|                 | 15+ $\sqrt{15}$  | 0                | 1                | 1     | 1     | 1     | 1     | 0     |         |   | 2        | 1          | 1                      | $9.427 \times 10^{19}$ |                        |                        |                        |
-|                 |                  | $6-\sqrt{15}$    | -1               | 1     | 0     | 1     | 0     | 0     | 2       | 5 | 2        | 5          | 2                      | 1                      | $1.694 \times 10^{24}$ |                        |                        |
-|                 |                  | $-5+2\sqrt{15}$  | -1               | 1     | 0     | 0     | 1     | 0     | 2       | 3 | 2        | 3          | 2                      | 1                      | $1.035 \times 10^{24}$ |                        |                        |
-|                 | 21               | 2                | 0                | 0     | 2     | 0     | 0     | 0     | 2       | 3 | 7        | 2          | 3                      | 7                      | 1                      | 0                      | $1.898 \times 10^{26}$ |
-|                 |                  |                  | $2\sqrt{21}$     | 0     | 0     | 2     | 1     | 0     | 1       | 2 |          | 2          |                        | 0                      | 0                      | $2.640 \times 10^{18}$ |                        |
-| $3+\sqrt{21}$   |                  |                  | 1                | 0     | 2     | 1     | 0     | 0     | 2       | 7 | 2        | 7          | 1                      | 0                      | $3.220 \times 10^{22}$ |                        |                        |
-| 7+ $\sqrt{21}$  |                  | 1                | 0                | 2     | 0     | 0     | 1     | 2     | 3       |   | 2        | 3          | 1                      | 0                      | $1.435 \times 10^{22}$ |                        |                        |
-|                 |                  | 1                | 0                | 0     | 0     | 0     | 0     | 0     | 2       | 3 | 5        | 2          | 3                      | 5                      | 3                      | 0                      | $4.141 \times 10^{28}$ |
-| 30              | $\sqrt{30}$      | 0                | 0                | 1     | 1     | 1     | 0     |       |         |   | 2        |            | 2                      | 0                      | $2.022 \times 10^{20}$ |                        |                        |
-|                 |                  | $5+\sqrt{30}$    | 1                | 0     | 0     | 0     | 1     | 0     | 3       |   | 2        | 3          | 3                      | 0                      | $2.217 \times 10^{24}$ |                        |                        |
-|                 |                  | $6+\sqrt{30}$    | 1                | 0     | 1     | 1     | 0     | 0     | 5       |   | 2        | 5          | 2                      | 0                      | $3.276 \times 10^{24}$ |                        |                        |
-|                 |                  | $3+\sqrt{30}$    | 0                | 1     | 0     | 1     | 0     | 0     | 5       |   | 2        | 5          | 3                      | 1                      | $3.276 \times 10^{24}$ |                        |                        |
-|                 |                  | $10+\sqrt{30}$   | 0                | 1     | 1     | 0     | 1     | 0     | 3       |   | 2        | 3          | 2                      | 1                      | $2.217 \times 10^{24}$ |                        |                        |
-|                 | $-4+\sqrt{30}$   | -1               | 1                | 1     | 0     | 0     | 0     | 3     | 5       |   | 2        | 3          | 5                      | 2                      | 1                      | $4.141 \times 10^{28}$ |                        |
-|                 |                  | $15-2\sqrt{30}$  | -1               | 1     | 0     | 1     | 1     | 0     | 2       |   | 2        |            | 3                      | 1                      | $2.022 \times 10^{20}$ |                        |                        |
-|                 |                  | 1                | 0                | 0     | 0     | 0     | 0     | 0     | 2       | 5 | 7        | 2          | 5                      | 7                      | 3                      | 0                      | $3.229 \times 10^{30}$ |
-|                 | 70               | $\sqrt{70}$      | 0                | 0     | 1     | 0     | 1     | 1     |         |   |          | 2          |                        | 2                      | 0                      | $2.115 \times 10^{21}$ |                        |
-|                 |                  |                  | $25+3\sqrt{70}$  | 1     | 0     | 0     | 0     | 1     | 0       | 7 |          | 2          | 7                      | 3                      | 0                      | $8.482 \times 10^{25}$ |                        |
-| $42+5\sqrt{70}$ |                  |                  | 1                | 0     | 1     | 0     | 0     | 1     | 5       |   | 2        | 5          | 2                      | 0                      | $7.003 \times 10^{25}$ |                        |                        |
-| $7+\sqrt{70}$   |                  |                  | 0                | 1     | 0     | 0     | 0     | 1     | 5       |   | 2        | 5          | 3                      | 1                      | $7.003 \times 10^{25}$ |                        |                        |
-| $10+\sqrt{70}$  |                  |                  | 0                | 1     | 1     | 0     | 1     | 0     | 7       |   | 2        | 7          | 2                      | 1                      | $8.482 \times 10^{25}$ |                        |                        |
-| $-8+\sqrt{70}$  |                  | -1               | 1                | 1     | 0     | 0     | 0     | 5     | 7       |   | 2        | 5          | 7                      | 2                      | 1                      | $3.229 \times 10^{30}$ |                        |
-|                 |                  | $35-4\sqrt{70}$  | -1               | 1     | 0     | 0     | 1     | 1     | 2       |   | 2        |            | 3                      | 1                      | $2.115 \times 10^{21}$ |                        |                        |
-|                 |                  | 2                | 0                | 0     | 2     | 0     | 0     | 0     | 3       | 5 | 7        | 3          | 5                      | 7                      | 1                      | 0                      | $4.533 \times 10^{29}$ |
-| 105             |                  | $2\sqrt{105}$    | 0                | 0     | 2     | 1     | 1     | 1     |         |   |          |            | 0                      | 0                      | $4.295 \times 10^{16}$ |                        |                        |
-|                 |                  |                  | $20+2\sqrt{105}$ | 1     | 0     | 2     | 0     | 1     | 0       | 3 | 7        | 3          | 7                      | 1                      | 0                      | $1.690 \times 10^{25}$ |                        |
-|                 | $42+4\sqrt{105}$ |                  | 1                | 0     | 2     | 1     | 0     | 1     | 5       |   | 5        |            | 1                      | 0                      | $8.655 \times 10^{20}$ |                        |                        |
-|                 | $7+\sqrt{105}$   |                  | 0                | 1     | 2     | 0     | 0     | 1     | 3       | 5 | 3        | 5          | 1                      | 1                      | $1.396 \times 10^{25}$ |                        |                        |
-|                 | $15+\sqrt{105}$  |                  | 0                | 1     | 2     | 1     | 1     | 0     | 7       |   | 7        |            | 1                      | 1                      | $1.049 \times 10^{21}$ |                        |                        |
-|                 | $-9+\sqrt{105}$  | -1               | 1                | 2     | 1     | 0     | 0     | 5     | 7       |   | 5        | 7          | 1                      | 1                      | $2.485 \times 10^{25}$ |                        |                        |
-|                 |                  | $35-3\sqrt{105}$ | -1               | 1     | 2     | 0     | 1     | 1     | 3       |   | 3        |            | 1                      | 1                      | $5.880 \times 10^{20}$ |                        |                        |
+| D                | $\alpha$          | $n_\epsilon$      | $n_\pi$           | $n_2$ | $n_3$ | $n_5$ | $n_7$ | $I_U$ | $I_U^*$ | N | $\kappa$ | $C_{12}^*$ |   |                        |                        |                        |                        |
+|------------------|-------------------|-------------------|-------------------|-------|-------|-------|-------|-------|---------|---|----------|------------|---|------------------------|------------------------|------------------------|------------------------|
+| 15               | 1                 | 0                 | 0                 | 0     | 0     | 0     | 0     | 2     | 3       | 5 | 2        | 3          | 5 | 2                      | 0                      | $2.144 \times 10^{28}$ |                        |
+|                  |                   | $\sqrt{15}$       | 0                 | 0     | 0     | 1     | 1     | 0     | 2       |   | 2        |            | 2 | 0                      | 9.427 $\times 10^{19}$ |                        |                        |
+|                  |                   | 3+ $\sqrt{15}$    | 1                 | 0     | 1     | 1     | 0     | 0     | 5       |   | 2        | 5          | 1 | 0                      | 1.694 $\times 10^{24}$ |                        |                        |
+|                  |                   | 5+ $\sqrt{15}$    | 1                 | 0     | 1     | 0     | 1     | 0     | 3       |   | 2        | 3          | 1 | 0                      | 1.035 $\times 10^{24}$ |                        |                        |
+|                  |                   | 1+ $\sqrt{15}$    | 0                 | 1     | 1     | 0     | 0     | 0     | 3       | 5 | 2        | 3          | 5 | 1                      | 1                      | $2.144 \times 10^{28}$ |                        |
+|                  | 15+ $\sqrt{15}$   | 0                 | 1                 | 1     | 1     | 1     | 1     | 0     |         | 2 |          | 1          | 1 | 9.427 $\times 10^{19}$ |                        |                        |                        |
+|                  |                   | 6- $\sqrt{15}$    | -1                | 1     | 0     | 1     | 0     | 0     | 2       | 5 | 2        | 5          | 2 | 1                      | 1.694 $\times 10^{24}$ |                        |                        |
+|                  |                   | -5+2 $\sqrt{15}$  | -1                | 1     | 0     | 0     | 1     | 0     | 2       | 3 | 2        | 3          | 2 | 1                      | 1.035 $\times 10^{24}$ |                        |                        |
+|                  | 21                | 2                 | 0                 | 0     | 2     | 0     | 0     | 0     | 2       | 3 | 7        | 2          | 3 | 7                      | 1                      | 0                      | $1.898 \times 10^{26}$ |
+|                  |                   |                   | 2 $\sqrt{21}$     | 0     | 0     | 2     | 1     | 0     | 1       | 2 |          | 2          |   | 0                      | 0                      | 2.640 $\times 10^{18}$ |                        |
+| 3+ $\sqrt{21}$   |                   |                   | 1                 | 0     | 2     | 1     | 0     | 0     | 2       | 7 | 2        | 7          | 1 | 0                      | 3.220 $\times 10^{22}$ |                        |                        |
+| 7+ $\sqrt{21}$   |                   | 1                 | 0                 | 2     | 0     | 0     | 1     | 2     | 3       | 2 | 3        | 1          | 0 | 1.435 $\times 10^{22}$ |                        |                        |                        |
+|                  |                   | 1                 | 0                 | 0     | 0     | 0     | 0     | 0     | 2       | 3 | 5        | 2          | 3 | 5                      | 3                      | 0                      | $4.141 \times 10^{28}$ |
+| 30               | $\sqrt{30}$       | 0                 | 0                 | 1     | 1     | 1     | 0     |       |         | 2 |          | 2          | 0 | 2.022 $\times 10^{20}$ |                        |                        |                        |
+|                  |                   | 5+ $\sqrt{30}$    | 1                 | 0     | 0     | 0     | 1     | 0     | 3       |   | 2        | 3          | 3 | 0                      | 2.217 $\times 10^{24}$ |                        |                        |
+|                  |                   | 6+ $\sqrt{30}$    | 1                 | 0     | 1     | 1     | 0     | 0     | 5       |   | 2        | 5          | 2 | 0                      | 3.276 $\times 10^{24}$ |                        |                        |
+|                  |                   | 3+ $\sqrt{30}$    | 0                 | 1     | 0     | 1     | 0     | 0     | 5       |   | 2        | 5          | 3 | 1                      | 3.276 $\times 10^{24}$ |                        |                        |
+|                  |                   | 10+ $\sqrt{30}$   | 0                 | 1     | 1     | 0     | 1     | 0     | 3       |   | 2        | 3          | 2 | 1                      | 2.217 $\times 10^{24}$ |                        |                        |
+|                  | -4+ $\sqrt{30}$   | -1                | 1                 | 1     | 0     | 0     | 0     | 3     | 5       | 2 | 3        | 5          | 2 | 1                      | $4.141 \times 10^{28}$ |                        |                        |
+|                  |                   | 15-2 $\sqrt{30}$  | -1                | 1     | 0     | 1     | 1     | 0     | 2       |   | 2        |            | 3 | 1                      | 2.022 $\times 10^{20}$ |                        |                        |
+|                  |                   | 1                 | 0                 | 0     | 0     | 0     | 0     | 0     | 2       | 5 | 7        | 2          | 5 | 7                      | 3                      | 0                      | $3.229 \times 10^{30}$ |
+|                  | 70                | $\sqrt{70}$       | 0                 | 0     | 1     | 0     | 1     | 1     |         |   | 2        |            | 2 | 0                      | 2.115 $\times 10^{21}$ |                        |                        |
+|                  |                   |                   | 25+3 $\sqrt{70}$  | 1     | 0     | 0     | 0     | 1     | 0       | 7 |          | 2          | 7 | 3                      | 0                      | 8.482 $\times 10^{25}$ |                        |
+| 42+5 $\sqrt{70}$ |                   |                   | 1                 | 0     | 1     | 0     | 0     | 1     | 5       |   | 2        | 5          | 2 | 0                      | 7.003 $\times 10^{25}$ |                        |                        |
+| 7+ $\sqrt{70}$   |                   |                   | 0                 | 1     | 0     | 0     | 0     | 1     | 5       |   | 2        | 5          | 3 | 1                      | 7.003 $\times 10^{25}$ |                        |                        |
+| 10+ $\sqrt{70}$  |                   |                   | 0                 | 1     | 1     | 0     | 1     | 0     | 7       |   | 2        | 7          | 2 | 1                      | 8.482 $\times 10^{25}$ |                        |                        |
+| -8+ $\sqrt{70}$  |                   | -1                | 1                 | 1     | 0     | 0     | 0     | 5     | 7       | 2 | 5        | 7          | 2 | 1                      | $3.229 \times 10^{30}$ |                        |                        |
+|                  |                   | 35-4 $\sqrt{70}$  | -1                | 1     | 0     | 0     | 1     | 1     | 2       |   | 2        |            | 3 | 1                      | 2.115 $\times 10^{21}$ |                        |                        |
+|                  |                   | 2                 | 0                 | 0     | 2     | 0     | 0     | 0     | 3       | 5 | 7        | 3          | 5 | 7                      | 1                      | 0                      | $4.533 \times 10^{29}$ |
+| 105              |                   | 2 $\sqrt{105}$    | 0                 | 0     | 2     | 1     | 1     | 1     |         |   |          |            | 0 | 0                      | 4.295 $\times 10^{16}$ |                        |                        |
+|                  |                   |                   | 20+2 $\sqrt{105}$ | 1     | 0     | 2     | 0     | 1     | 0       | 3 | 7        | 3          | 7 | 1                      | 0                      | 1.690 $\times 10^{25}$ |                        |
+|                  | 42+4 $\sqrt{105}$ |                   | 1                 | 0     | 2     | 1     | 0     | 1     | 5       |   | 5        |            | 1 | 0                      | 8.655 $\times 10^{20}$ |                        |                        |
+|                  | 7+ $\sqrt{105}$   |                   | 0                 | 1     | 2     | 0     | 0     | 1     | 3       | 5 | 3        | 5          | 1 | 1                      | 1.396 $\times 10^{25}$ |                        |                        |
+|                  | 15+ $\sqrt{105}$  |                   | 0                 | 1     | 2     | 1     | 1     | 0     | 7       |   | 7        |            | 1 | 1                      | 1.049 $\times 10^{21}$ |                        |                        |
+|                  | -9+ $\sqrt{105}$  | -1                | 1                 | 2     | 1     | 0     | 0     | 5     | 7       | 5 | 7        | 1          | 1 | 2.485 $\times 10^{25}$ |                        |                        |                        |
+|                  |                   | 35-3 $\sqrt{105}$ | -1                | 1     | 2     | 0     | 1     | 1     | 3       |   | 3        |            | 1 | 1                      | 5.880 $\times 10^{20}$ |                        |                        |
 
 ## CHAPTER 8. THE THUE EQUATION.
 
@@ -5169,13 +5097,11 @@ Consider the field  $K = \mathbb{Q}(\xi)$ , where  $g(\xi) = 0$ . We will define
 
 → the 'very large' solutions, with  $|Y| > Y_3$ . They will be proved not to exist by the theory of linear forms in logarithms.
 
-The value of  $Y_3$  follows from the Gelfond-Baker theory of linear forms in logarithms. The value of  $Y_2$  follows from the restrictions that we use as we
-
-try to prove that no 'large' solutions exist. The value of  $Y_1$  follows from Lemma 8.1 below. This lemma shows that if  $|Y|$  is large enough then  $X/Y$  is 'extremely close' to one of the real roots  $\xi^{(i)}$ . In a typical example  $Y_3$  may be as large as  $10^{10^{50}}$ ,  $Y_2$  as  $10^{10}$ , and  $Y_1$  as small as 10.
+The value of  $Y_3$  follows from the Gelfond-Baker theory of linear forms in logarithms. The value of  $Y_2$  follows from the restrictions that we use as we try to prove that no 'large' solutions exist. The value of  $Y_1$  follows from Lemma 8.1 below. This lemma shows that if  $|Y|$  is large enough then  $X/Y$  is 'extremely close' to one of the real roots  $\xi^{(i)}$ . In a typical example  $Y_3$  may be as large as  $10^{10^{50}}$ ,  $Y_2$  as  $10^{10}$ , and  $Y_1$  as small as 10.
 
 LEMMA 8.1. Let  $X, Y \in \mathbb{Z}$  satisfy (8.1). Put  $\beta = X - \xi \cdot Y$ ,
 
-$$Y_0 = \left\{ \left[ \left[ \frac{2^{n-1} \cdot |m|}{\min |g'(\xi^{(s+i)})| \cdot \min |Im \xi^{(s+i)}|} \right]^{1/n} \right] \text{ if } t \geq 1, \right. \\ \left. \text{ if } t = 0 \right\},$$
+$$Y_0 = \begin{cases} \left[ \left[ \frac{2^{n-1} \cdot |m|}{\min |g'(\xi^{(s+i)})| \cdot \min |Im \xi^{(s+i)}|} \right]^{1/n} \right] & \text{if } t \geq 1 \\ 1 & \text{if } t = 0 \end{cases},$$
 
 $$C_1 = \frac{2^{n-1} \cdot |m|}{\min |g'(\xi^{(i)})|}, \quad C_2 = \frac{1}{2} \cdot \min_{1 \leq i < j \leq n} |\xi^{(i)} - \xi^{(j)}|,$$
 
@@ -5263,7 +5189,7 @@ $$|e^{i\Lambda}-1| < \frac{C_1 \cdot C_3}{C_2} \cdot |Y|^{-n} < \frac{1}{2} .$$
 
 Since  $|e^{i\Lambda}-1| = 2 \cdot |\sin \Lambda/2|$ , it follows that  $|\sin \Lambda/2| < \frac{1}{4}$ , and therefore by Lemma 2.3
 
-$$|\Lambda| \leq 2 \cdot \frac{1/4}{\sin 1/4} \cdot |\sin \Lambda/2| = \frac{1/4}{\sin 1/4} \cdot |e^{i\Lambda}-1| \leq 1.02 \cdot |e^{i\Lambda}-1| ,$$
+$$|\Lambda| \leq 2 \cdot \frac{1/4}{\sin 1/4} \cdot |\sin \Lambda/2\Lambda/2| = \frac{1/4}{\sin 1/4} \cdot |e^{i\Lambda}-1| \leq 1.02 \cdot |e^{i\Lambda}-1| ,$$
 
 which proves the lemma in the complex case.  $\square$ 
 
@@ -5435,39 +5361,37 @@ $$d \cdot \mu_j = \sum_{i=1}^p d_{ij} \cdot \mu_i \quad \text{for } j = p+1, \do
 
 (These numbers  $d, d_{ij}$  can be found as coordinates of extremely short vectors in reduced bases). On the other hand, (8.9) is equivalent to
 
-$$|\Lambda'| < K_1' \cdot \exp(-K_2 \cdot A) , \quad A < K_3 , \quad (8.10)$$
+$$|\Lambda'| < K'_1 \cdot \exp(-K_2 \cdot A) , \quad A < K_3 , \quad (8.10)$$
 
-where  $\Lambda' = d \cdot \Lambda$  and  $K_1' = d \cdot K_1$ . Now, with  $\delta' = d \cdot \delta$  and
+where  $\Lambda' = d \cdot \Lambda$  and  $K'_1 = d \cdot K_1$ . Now, with  $\delta' = d \cdot \delta$  and
 
-$$a_i' = d \cdot a_i + \sum_{j=p+1}^q d_{ij} \cdot a_j$$
+$$a'_i = d \cdot a_i + \sum_{j=p+1}^q d_{ij} \cdot a_j$$
 
 we obtain
 
-$$\Lambda' = \delta' + \sum_{i=1}^p a_i' \cdot \mu_i .$$
+$$\Lambda' = \delta' + \sum_{i=1}^p a'_i \cdot \mu_i .$$
 
 Put  $D = \max (|d|, |d_{ij}| : 1 \leq i \leq p < j \leq q)$ . Then
 
-$$|a_i'| \leq (q-p+1) \cdot D \cdot A \quad \text{for } i = 1, \dots, p .$$
+$$|a'_i| \leq (q-p+1) \cdot D \cdot A \quad \text{for } i = 1, \dots, p .$$
 
-Therefore, put  $A' = \max |a_i'|$ , then  $A' \leq (q-p+1) \cdot D \cdot A$ , and (8.10) implies  $1 \leq i \leq p$ 
+Therefore, put  $A' = \max |a'_i|$ , then  $A' \leq (q-p+1) \cdot D \cdot A$ , and (8.10) implies  $1 \leq i \leq p$ 
 
-$$|\Lambda'| < K_1' \cdot \exp(-K_2' \cdot A') , \quad A' < K_3' , \quad (8.11)$$
+$$|\Lambda'| < K'_1 \cdot \exp(-K'_2 \cdot A') , \quad A' < K'_3 , \quad (8.11)$$
 
 where
 
-$$\Lambda' = \delta' + a_1' \cdot \mu_1' + \dots + a_p' \cdot \mu_p' , \quad K_1' = d \cdot K_1 ,$$
+$$\Lambda' = \delta' + a'_1 \cdot \mu'_1 + \dots + a'_p \cdot \mu'_p , \quad K'_1 = d \cdot K_1 ,$$
 
-$$K_2' = K_2 / (q-1+p) \cdot D , \quad K_3' = (q-p+1) \cdot K_3 .$$
+$$K'_2 = K_2 / (q-1+p) \cdot D , \quad K'_3 = (q-p+1) \cdot K_3 .$$
 
-Now, to solve (8.11) we apply the reduction process described in (i) or (ii), depending on whether  $\delta' = 0$  or  $\delta' \neq 0$ , and maybe more than once, if necessary, until we find a very small upper bound for  $A'$ . After having found all solutions  $(a_1', \dots, a_p')$  of (8.11), we have a lower bound  $L > 0$  for  $|\Lambda'|$ . It is reasonable to expect that  $L$  is not 'extremely small', because the integers  $a_1', \dots, a_p'$  being 'small' in absolute value cannot make  $|\Lambda'|$  'extremely small'. Now combine  $|\Lambda'| \geq L$  with the first inequality of (8.10) to get
+Now, to solve (8.11) we apply the reduction process described in (i) or (ii), depending on whether  $\delta' = 0$  or  $\delta' \neq 0$ , and maybe more than once, if necessary, until we find a very small upper bound for  $A'$ . After having found all solutions  $(a'_1, \dots, a'_p)$  of (8.11), we have a lower bound  $L > 0$  for  $|\Lambda'|$ . It is reasonable to expect that  $L$  is not 'extremely small', because the integers  $a'_1, \dots, a'_p$  being 'small' in absolute value cannot make  $|\Lambda'|$  'extremely small'. Now combine  $|\Lambda'| \geq L$  with the first inequality of (8.10) to get
 
-$$A < \frac{1}{K_2'} \cdot \log\left(\frac{K_1'}{L}\right) .$$
+$$A < \frac{1}{K'_2} \cdot \log\left(\frac{K_1}{L}\right) .$$
 
 Since  $L$  is not 'very small', as argued heuristically, the above upper bound for  $A$  is 'small'.
 
-Returning now to the general case, we point out that if the reduced upper bound for  $A$  (found after some reduction steps as described above) is not small enough to admit enumeration of the remaining possibilities in a
-
-reasonable time, then it might be necessary, or at least advisable, to use the technique of Fincke and Pohst, cf. Section 3.6. However, when solving a Thue equation, and not only an inequality for a linear form in logarithms, it may be better to avoid this method, and to use continued fractions of the roots  $\xi^{(i)}$ . In practice we can search for the solutions  $(X,Y)$  of (8.1) satisfying  $Y_1 < |Y| \leq C$  as follows, referring to Lemma 8.1. Here e.g.  $C = Y_2$ , and we can imagine  $C$  here as being a 'large' constant compared to  $Y_1$ , but not 'very large' (cf. the introduction of  $Y_1, Y_2$  in Section 8.2).
+Returning now to the general case, we point out that if the reduced upper bound for  $A$  (found after some reduction steps as described above) is not small enough to admit enumeration of the remaining possibilities in a reasonable time, then it might be necessary, or at least advisable, to use the technique of Fincke and Pohst, cf. Section 3.6. However, when solving a Thue equation, and not only an inequality for a linear form in logarithms, it may be better to avoid this method, and to use continued fractions of the roots  $\xi^{(i)}$ . In practice we can search for the solutions  $(X,Y)$  of (8.1) satisfying  $Y_1 < |Y| \leq C$  as follows, referring to Lemma 8.1. Here e.g.  $C = Y_2$ , and we can imagine  $C$  here as being a 'large' constant compared to  $Y_1$ , but not 'very large' (cf. the introduction of  $Y_1, Y_2$  in Section 8.2).
 
 Let  $\bar{\xi}$  be a rational approximation of  $\xi^{(i_0)}$ , such that
 
@@ -5531,7 +5455,7 @@ Let  $L$  be the totally real field  $\mathbb{Q}(\psi)$ , where
 
 $$\psi^3 - 4 \cdot \psi + 1 = 0.$$
 
-Let the conjugates of  $\psi$  be  $\psi^{(1)} = 0.254 \dots$ ,  $\psi^{(2)} = -2.114 \dots$ ,  $\psi^{(3)} = 1.860 \dots$ . From a table of Delone and Faddeev ([1964], p. 141) we see that the class number of  $L$  is 1, its ring of integers is  $\mathbb{Z}[\psi]$ , its discriminant is 229, and a pair of independent units is  $\psi, 2 - \psi$ . From Table I of Buchmann [1986] we see that  $-7 + 2 \cdot \psi^2$ ,  $2 \cdot \psi + \psi^2$  is a pair of fundamental units in  $\mathbb{Z}[\psi]$ . By  $-7 + 2 \cdot \psi^2 = -\psi^{-1} \cdot (2-\psi)$ ,  $2 \cdot \psi + \psi^2 = (2-\psi)^{-1}$  we see that  $\psi, 2 - \psi$  is also a pair of fundamental units in  $\mathbb{Z}[\psi]$ .
+Let the conjugates of  $\psi$  be  $\psi^{(1)} = 0.254 \dots$ ,  $\psi^{(2)} = -2.114 \dots$ ,  $\psi^{(3)} = 1.860 \dots$ . From a table of Delone and Faddeev ([1964], p. 141) we see that the class number of  $L$  is 1, its ring of integers is  $\mathbb{Z}[\psi]$ , its discriminant is 229, and a pair of independent units is  $\psi, 2 - \psi$ . From Table I of Buchmann [1986] we see that  $-7 + 2 \cdot \psi^2$ ,  $2 \cdot \psi + \psi^2$  is a pair of fundamental units in  $\mathbb{Z}[\psi]$ . By  $-7 + 2 \cdot \psi^2 = -\psi^{-1} \cdot (2 - \psi)$ ,  $2 \cdot \psi + \psi^2 = (2 - \psi)^{-1}$  we see that  $\psi, 2 - \psi$  is also a pair of fundamental units in  $\mathbb{Z}[\psi]$ .
 
 The equation (8.14) of the elliptic curve can be written as
 
@@ -5637,9 +5561,7 @@ Now, substituting into (8.21), we obtain the Thue equation
 
 $$n^4 - 12 \cdot n^2 \cdot m^2 - 8 \cdot n \cdot m^3 + 4 \cdot m^4 = 1 . \quad (8.23)$$
 
-In Theorem 8.8(ii) below we prove that this equation has only the solutions  $\pm(m, n) = (0, 1)$ ,  $(1, -1)$ ,  $(3, 1)$ ,  $(-1, 3)$ . They lead respectively to  $(u, v, w) = (1, 0, 0)$ ,  $(3, -2, -2)$ ,  $(19, 30, 6)$ ,  $(11, -10, -6)$ , which lead for (8.14)
-
-to the solutions  $(x, \pm y) = (2, 1), (10, 31), (1274, 45473), (114, 1217)$ . Thus this result completes the proof of Theorem 8.7, provided the Thue equations (8.22), (8.23) have as their only solutions the pairs  $(m, n)$  mentioned above. We now proceed to prove this.
+In Theorem 8.8(ii) below we prove that this equation has only the solutions  $\pm(m, n) = (0, 1)$ ,  $(1, -1)$ ,  $(3, 1)$ ,  $(-1, 3)$ . They lead respectively to  $(u, v, w) = (1, 0, 0)$ ,  $(3, -2, -2)$ ,  $(19, 30, 6)$ ,  $(11, -10, -6)$ , which lead for (8.14) to the solutions  $(x, \pm y) = (2, 1), (10, 31), (1274, 45473), (114, 1217)$ . Thus this result completes the proof of Theorem 8.7, provided the Thue equations (8.22), (8.23) have as their only solutions the pairs  $(m, n)$  mentioned above. We now proceed to prove this.
 
 THEOREM 8.8. (i). The Thue equation
 
@@ -5669,9 +5591,7 @@ Now we work in the order  $R$  of  $K$  with  $\mathbb{Z}$ -basis  $\{1, \varthe
 
 $$\varphi = \frac{2}{\vartheta} = 4 + 6 \cdot \vartheta - \frac{1}{2} \cdot \vartheta^3 \in R.$$
 
-On the other hand, (8.24) and (8.25) are respectively equivalent to
-
- $\text{Norm}_{K/\mathbb{Q}}(X-Y \cdot \theta) = 1$  and  $\text{Norm}_{K/\mathbb{Q}}(X-Y \cdot \varphi) = 1$ , which means that if  $(X, Y)$  is a solution of (8.24) or (8.25), then  $X - Y \cdot \theta$  or  $X - Y \cdot \varphi$ , respectively, is a unit of the order  $R$ . A system of fundamental units of  $R$  is given by
+On the other hand, (8.24) and (8.25) are respectively equivalent to $\text{Norm}_{K/\mathbb{Q}}(X-Y \cdot \theta) = 1$  and  $\text{Norm}_{K/\mathbb{Q}}(X-Y \cdot \varphi) = 1$ , which means that if  $(X, Y)$  is a solution of (8.24) or (8.25), then  $X - Y \cdot \theta$  or  $X - Y \cdot \varphi$ , respectively, is a unit of the order  $R$ . A system of fundamental units of  $R$  is given by
 
 $$\epsilon_1 = 1 + \theta, \quad \epsilon_2 = 3 + \theta, \quad \epsilon_3 = \frac{1}{2} \cdot \theta^2.$$
 
@@ -5703,9 +5623,7 @@ Therefore, for each  $\xi \in \{\theta, \varphi\}$  we have four possibilities f
 
 $$C_7 = 5.71 \times 10^{38}, \quad C_8 = 6.17,$$
 
-and therefore, by Lemma 8.5, if  $|Y| > 3$ , then for  $\Lambda = \max_{1 \leq i \leq 3} |a_i|$  we have
-
-the upper bound  $C_9 = 3.26 \times 10^{40}$ . As is easily checked, the only solutions of either (8.24) or (8.25) with  $|Y| \leq 3$  are those listed in the statement of the theorem. Therefore we may assume that  $|Y| > 3$ , so that
+and therefore, by Lemma 8.5, if  $|Y| > 3$ , then for  $\Lambda = \max_{1 \leq i \leq 3} |a_i|$  we have the upper bound  $C_9 = 3.26 \times 10^{40}$ . As is easily checked, the only solutions of either (8.24) or (8.25) with  $|Y| \leq 3$  are those listed in the statement of the theorem. Therefore we may assume that  $|Y| > 3$ , so that
 
 $$A < 3.26 \times 10^{40}.$$
 
@@ -5855,9 +5773,9 @@ Agrawal, M.K., Coates, J.H., Hunt, D.C. and van der Poorten, A.J. [1980], Ellipt
 
 Alex, L.J. [1976], Diophantine equations related to finite groups, *Comm. Algebra* 4, 77-100. (6.1;6.5)
 
-Alex, L.J. [1985<sup>a</sup>], On the diophantine equation  $1 + 2^a = 3^{bc} + 2^{def}$ , *Math. Comp.* 44, 267-278. (1.1;5.4)
+Alex, L.J. [1985<sup>a</sup>], On the diophantine equation  $1 + 2^a = 3^{b_1c} + 2^{d_1e_1f}$ , *Math. Comp.* 44, 267-278. (1.1;5.4)
 
-Alex, L.J. [1985<sup>b</sup>], On the diophantine equation  $1 + 2^a = 3^{bc} + 2^{def}$ , *Arch. Math.* 45, 538-545. (1.1;5.4)
+Alex, L.J. [1985<sup>b</sup>], On the diophantine equation  $1 + 2^a = 3^{b_1c} + 2^{d_1e_1f}$ , *Arch. Math.* 45, 538-545. (1.1;5.4)
 
 Babai, L. [1986], On Lovász lattice reduction and the nearest lattice point problem, *Combinatorica* 6, 1-13. (1.4;3.4)
 
@@ -5907,7 +5825,7 @@ Buchmann, J. [1986], A generalization of Voronoi's unit algorithm I & II, *J. Nu
 
 Cassels, J.W.S. [1957], *An Introduction to Diophantine Approximation*, Cambridge University Press, Cambridge. (1.3)
 
-Cherubini, J.M. and Wallliser, R.V. [1987], On the computation of all imaginary quadratic fields of class number one, *Math. Comp.* 49, 295–300. (3.2)
+Cherubini, J.M. and Walliser, R.V. [1987], On the computation of all imaginary quadratic fields of class number one, *Math. Comp.* 49, 295–300. (3.2)
 
 Coates, J. [1969], An effective p-adic analogue of a theorem of Thue, *Acta Arith.* 15, 279–305. (2.4;6.1)
 

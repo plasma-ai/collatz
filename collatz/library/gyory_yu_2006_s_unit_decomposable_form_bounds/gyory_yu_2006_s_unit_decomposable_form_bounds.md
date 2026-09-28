@@ -235,7 +235,7 @@ where  $F(X_1, X_2)$  denotes a binary form of degree  $n$  with splitting field
 
 The next corollary is a significant improvement of Corollary 1 of [17].
 
-**COROLLARY 3.** *All solutions  $(x_1, x_2) \in O_S^2$  of (14) satisfy (11) and (12) for  $t > 0$  and (13) for  $t = 0$  (when  $O_S = O_K$ ), with  $c'_i$  for  $k = 1$  replaced by  $5d^2 n^5 c'_i$  for  $i = 1, 4, 2$ , respectively.*
+**COROLLARY 3.** *All solutions  $(x_1, x_2) \in O_S^2$  of (14) satisfy (11) and (12) for  $t > 0$  and (13) for  $t = 0$  (when  $O_S = O_K$ ), with  $c'_i$  for  $k = 1$  replaced by  $5d^2n^5c'_i$  for  $i = 1, 4, 2$ , respectively.*
 
 As is known (see e.g. [16]), equation (10) is in fact equivalent to the equation of Mahler type
 
@@ -287,7 +287,7 @@ It depends only on  $\alpha$ , and not on the choice of the number field  $K$  c
 
 As in Section 2,  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$  will denote the prime ideals of  $K$  corresponding to the finite places of  $S$ . For  $\alpha \in K \setminus \{0\}$ , the fractional ideal  $(\alpha)$  can be written uniquely as a product of two fractional ideals  $\mathfrak{a}_1, \mathfrak{a}_2$ , where  $\mathfrak{a}_1$  is composed of  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$  and  $\mathfrak{a}_2$  is composed solely of prime ideals different from  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$ . Then the  $S$ -norm of  $\alpha$  is defined as  $N_S(\alpha) = N(\mathfrak{a}_2)$ .
 
-**PROPOSITION 1.** *For  $n \geq 1$ , let  $\alpha_1, \dots, \alpha_n$  be multiplicatively independent non-zero elements of  $K$ . If  $K$  is of degree  $d \geq 2$ , then*
+**PROPOSITION 1.** For  $n \geq 1$ , let  $\alpha_1, \dots, \alpha_n$  be multiplicatively independent non-zero elements of  $K$ . If  $K$  is of degree  $d \geq 2$ , then
 
 $$58(n!e^n/n^n)d^{n+1}(\log d)h(\alpha_1) \cdots h(\alpha_n) \geq \omega_K,$$
 
@@ -313,11 +313,11 @@ and
 
 $$c_{20} = \begin{cases} ((s-1)!)^2/(2^{s-2}\log 2) & \text{if } d = 1, \\ (((s-1)!)^2/2^{s-1})(\log(3d))^3 & \text{if } d \geq 2. \end{cases}$$
 
-**LEMMA 2.** *Let  $s \geq 2$ . There exists in  $K$  a fundamental (resp. independent) system  $\{\varepsilon_1, \dots, \varepsilon_{s-1}\}$  of  $S$ -units with the following properties:*
+**LEMMA 2.** Let  $s \geq 2$ . There exists in  $K$  a fundamental (resp. independent) system  $\{\varepsilon_1, \dots, \varepsilon_{s-1}\}$  of  $S$ -units with the following properties:
 
 - (i)  $\prod_{i=1}^{s-1} h(\varepsilon_i) \leq c_{18}R_S$  (resp.  $c'_{18}R_S$ );
 - (ii)  $\max_{1 \leq i \leq s-1} h(\varepsilon_i) \leq c_{19}R_S$  (resp.  $c'_{19}R_S$ ) if  $s \geq 3$ ;
-- (iii) *the absolute values of the entries of the inverse matrix of  $(\log|\varepsilon_i|_{v_j})_{i,j=1,\dots,s-1}$  of the fundamental system  $\{\varepsilon_1, \dots, \varepsilon_{s-1}\}$  do not exceed  $c_{20}$ .*
+- (iii) the absolute values of the entries of the inverse matrix of  $(\log|\varepsilon_i|_{v_j})_{i,j=1,\dots,s-1}$  of the fundamental system  $\{\varepsilon_1, \dots, \varepsilon_{s-1}\}$  do not exceed  $c_{20}$ .
 
 We note that (i) and (iii) were proved in [5] and [6], respectively, in the “fundamental” case, and (i) was obtained in [4] in the “independent” case. The inequality (ii) is an improvement, at least in terms of  $s$ , of the corresponding statements of [5], [6] and [4].
 
@@ -403,7 +403,7 @@ $$\left(\frac{B}{\sqrt{2}A_n}\right)^2 \geq e \max \left\{ 1, \max_{0 \leq i \le
 
 For  $s \geq 3$ , let
 
-$$c_{22} = e\sqrt{s-2} (((s-1)!)^2/2^{s-2})\pi^{s-2} \cdot \begin{cases} 8.5 & \text{if } d = 1, \\ 29d \log d & \text{if } d \geq 2. \end{cases}$$
+$$c_{22} = e\sqrt{s-2} \left( ((s-1)!)^2 / 2^{s-2} \right) \pi^{s-2} \cdot \begin{cases} 8.5 & \text{if } d = 1, \\ 29d \log d & \text{if } d \geq 2. \end{cases}$$
 
 When we apply Proposition 4, we shall get better bounds by using the following technical lemma.
 
@@ -545,7 +545,7 @@ where
 
 $$M = \delta^{-1} c_{25}(s, d) N(\mathfrak{p})^{s+1} h(\varepsilon_1) \cdots h(\varepsilon_{s-1})$$
 
-and  $c_{23}, c_{24}, c_{25}$  denote the expressions occurring in Proposition 6, with  $n$  replaced by  $s$ . Using (29), (34), our choice of  $\delta$ , and Lemma 2(i), we infer that
+and  $c_{23}$ ,  $c_{24}$ ,  $c_{25}$  denote the expressions occurring in Proposition 6, with  $n$  replaced by  $s$ . Using (29), (34), our choice of  $\delta$ , and Lemma 2(i), we infer that
 
 $$\frac{d}{s} h(x) < (1 + 10^{-11}) c_{18}(s, d) c_{23}(s, d) d^s \frac{N(\mathfrak{p})}{\log N(\mathfrak{p})} R_S H \log Y_1,$$
 
@@ -831,13 +831,13 @@ We treat first the case  $r \geq 1$ . Using the notation of Theorem 2, we infer 
 
 $$(61) \quad \mathcal{R} \leq c_{34}|D|^{1/2}(\log^* |D|)^{d-1}$$
 
-with  $c_{34} = \max\{c_3d, 4.88\}$ , and
+with  $c_{34} = \max\{c_3 d, 4.88\}$ , and
 
 $$(62) \quad \mathcal{T} \leq (c_{35}|D|^{1/2}(\log^*|D|)^{d-1})^t \prod_{i=1}^t \log N(\mathfrak{p}_i),$$
 
 where  $c_{35} = (2/\log 2)c_{34}$ . Further it follows from (59) and (61) that
 
-$$(63) \quad hR^2(\log^* R)\mathcal{R}\left(1 + \frac{\log^* \mathcal{R}}{\log^* P}\right) \leq 4d^2c_{34}(\log c_{34})|D|^{3/2}(\log^*|D|)^{3d-1};$$
+$$(63) \quad hR^2(\log^* R)\mathcal{R}\left(1 + \frac{\log^* \mathcal{R}}{\log^* P}\right) \leq 4d^2 c_{34}(\log c_{34})|D|^{3/2}(\log^*|D|)^{3d-1};$$
 
 here we have used the facts that  $1.5 + (d-1)/e \leq 1.5d$  and  $\log c_{34} + 0.5 + (d-1)/e \leq 1.32d \log c_{34}$ .
 
@@ -855,11 +855,11 @@ $$(65) \quad \prod_{i=1}^t \log N(\mathfrak{p}_i) \leq Q_0^{19.16d(\log_3 Q_0^*)
 
 Indeed, let
 
-$$\begin{aligned} \eta &= t \log \left( \frac{d \log Q_0}{t} \right) \left( \frac{d(\log Q_0) \log_3 Q_0^*}{\log_2 Q_0^*} \right)^{-1} \\ &= \left( \frac{d \log Q_0}{t} \right)^{-1} \log \left( \frac{d \log Q_0}{t} \right) \frac{\log_2 Q_0^*}{\log_3 Q_0^*}. \end{aligned}$$
+$$\begin{aligned} \eta &= t \log\left(\frac{d \log Q_0}{t}\right) \left(\frac{d(\log Q_0) \log_3 Q_0^*}{\log_2 Q_0^*}\right)^{-1} \\ &= \left(\frac{d \log Q_0}{t}\right)^{-1} \log\left(\frac{d \log Q_0}{t}\right) \frac{\log_2 Q_0^*}{\log_3 Q_0^*}. \end{aligned}$$
 
 If  $\log_2 Q_0^* < 1.5e$ , then
 
-$$\eta \leq \frac{1}{e} \max \left( \frac{\log_2 16}{\log_3 16}, \frac{1.5e}{\log(1.5e)} \right) < 19.16.$$
+$$\eta \leq \frac{1}{e} \max\left(\frac{\log_2 16}{\log_3 16}, \frac{1.5e}{\log(1.5e)}\right) < 19.16.$$
 
 In the opposite case we have
 
@@ -867,7 +867,7 @@ $$\frac{d \log Q_0}{t} \geq \frac{\log Q_0}{t_0} \geq \frac{\log_2 Q_0^*}{1.5} \
 
 Hence
 
-$$\left( \frac{d \log Q_0}{t} \right)^{-1} \log \left( \frac{d \log Q_0}{t} \right) \leq \left( \frac{\log_2 Q_0^*}{1.5} \right)^{-1} \log \left( \frac{\log_2 Q_0^*}{1.5} \right) \leq 1.5 \frac{\log_3 Q_0^*}{\log_2 Q_0^*}$$
+$$\left(\frac{d \log Q_0}{t}\right)^{-1} \log\left(\frac{d \log Q_0}{t}\right) \leq \left(\frac{\log_2 Q_0^*}{1.5}\right)^{-1} \log\left(\frac{\log_2 Q_0^*}{1.5}\right) \leq 1.5 \frac{\log_3 Q_0^*}{\log_2 Q_0^*}$$
 
 Now using the facts that  $r \geq 1$ ,  $t \geq 1$ , whence  $r + t + 1 \leq (r + 1)(t + 0.5)$  and  $(t + 0.5)^{3.5} \leq 2^{2.32t}$ , we see that
 
@@ -1055,9 +1055,7 @@ $$2ndA_3 + B_1 \leq 2.45d^2n^5(2ndA + B),$$
 
 hence  $x_1, x_2$  satisfy (11), (12) for  $t > 0$  and (13) for  $t = 0$ , with  $c'_i$  for  $k = 1$  replaced by  $5d^2n^5 c'_i$  for  $i = 1, 4, 2$ . ■
 
-*Proof of Corollary 4.* Below,  $c_{37}, \dots, c_{43}$  will denote effectively computable positive constants which depend at most on  $F$ ,  $K$  and  $N_0$ . Let
-
- $\mathbf{x} = (x_1, \dots, x_m) \in O_K^m$  with  $N((x_1, \dots, x_m)) \leq N_0$ . Suppose that  $F(\mathbf{x}) \neq 0$  and that  $l(\mathbf{x}) \neq 0$  for  $l \in \mathcal{L}'_F$  if  $k > 1$ . Denote by  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$  the distinct prime ideal divisors of  $F(\mathbf{x})$ , and by  $S$  the set consisting of  $S_\infty$  and of the finite places corresponding to  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$ . Keeping the above notation, by Lemma 3 there is an  $\varepsilon \in O_S^*$  such that
+*Proof of Corollary 4.* Below,  $c_{37}, \dots, c_{43}$  will denote effectively computable positive constants which depend at most on  $F$ ,  $K$  and  $N_0$ . Let $\mathbf{x} = (x_1, \dots, x_m) \in O_K^m$  with  $N((x_1, \dots, x_m)) \leq N_0$ . Suppose that  $F(\mathbf{x}) \neq 0$  and that  $l(\mathbf{x}) \neq 0$  for  $l \in \mathcal{L}'_F$  if  $k > 1$ . Denote by  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$  the distinct prime ideal divisors of  $F(\mathbf{x})$ , and by  $S$  the set consisting of  $S_\infty$  and of the finite places corresponding to  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$ . Keeping the above notation, by Lemma 3 there is an  $\varepsilon \in O_S^*$  such that
 
 $$(81) \quad h(F(\varepsilon x_1, \dots, \varepsilon x_m)) \leq c_{37} \log Q.$$
 
@@ -1087,9 +1085,7 @@ $$(86) \quad \log N \leq dh(F(\varrho \varepsilon x_1, \dots, \varrho \varepsilo
 
 where  $N = |N_{K/\mathbb{Q}}(F_0)|$ . If now  $N \geq N_2$  with a sufficiently large and effectively computable  $N_2$ , then (85) and (86) imply the required lower estimates for  $P$ . ■
 
-**Acknowledgements.** The first author acknowledges with gratitude the hospitality of the Hong Kong University of Science and Technology and of
-
-the Forschungsinstitut für Mathematik, ETH-Zürich where some part of this work was done. The second author would also like to thank the hospitality of FIM, ETH-Zürich, where the two authors could have useful discussions on their work, as well as the hospitality of Professor G. Wüstholz. Finally, we are grateful to Professor Y. Bugeaud for his useful comments.
+**Acknowledgements.** The first author acknowledges with gratitude the hospitality of the Hong Kong University of Science and Technology and of the Forschungsinstitut für Mathematik, ETH-Zürich where some part of this work was done. The second author would also like to thank the hospitality of FIM, ETH-Zürich, where the two authors could have useful discussions on their work, as well as the hospitality of Professor G. Wüstholz. Finally, we are grateful to Professor Y. Bugeaud for his useful comments.
 
 ### References
 

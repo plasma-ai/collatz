@@ -12,18 +12,18 @@
   "source": {
     "name": "morris_2011_mather_sets_jsr.pdf",
     "size": 432947,
-    "mtime_ns": 1790154592732886613,
+    "mtime_ns": 1790582607545689686,
     "pages": 31,
     "sha256": "a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "4ccdd71b7f889217211010bbc60e253ae319ed26cd5d9f26209132b173e52f0d",
+      "stamp": "bb86fdd2a418f598134e7262ce2e63334623900ed193fc989b5f9655a23f3090",
       "sha256": "440986b4334207f599ba1aa136f40e7cdf6311203cf33c61fc624e3df18c1bca"
     },
     "tex": {
-      "stamp": "cfa884f1976c6fe021c461dcceaa5e3fea461a45d24390b2206ec3a38ffc36d2",
+      "stamp": "d7dec044e2ee7859e1b91557f77552b595d8a168cd8c63679e15086fe1f6d2df",
       "sha256": "efe285504fed29dd1fc9280eca3164c2dc603b55ec98d115ee9320495f84e5bd"
     }
   },

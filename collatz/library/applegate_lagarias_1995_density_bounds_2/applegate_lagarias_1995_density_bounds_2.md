@@ -25,7 +25,7 @@ for some constant  $\gamma > 0$ . In part I we showed one can take  $\gamma = .6
 In this paper we derive bounds (1.3) using systems of difference inequalities found by Krasikov [3]. For each  $k \geq 2$  there is a system  $\mathcal{S}_k$  of such inequalities; Krasikov [3] used  $\mathcal{S}_2$  to obtain  $\gamma = .43$  in (1.3), and Wirsching [6] used  $\mathcal{S}_3$  to obtain  $\gamma = .48$ . We extract information from the inequalities  $\mathcal{S}_k$ , by constructing families of auxiliary linear programs whose entries depend (non-linearly) on a parameter  $\lambda := 2^\gamma$ . These linear programs have the property that a nonzero feasible solution yields a proof of (1.3) for its associated value of  $\gamma$ . In this fashion, using a well-chosen linear program derived from  $\mathcal{S}_3$ , we obtain by a computer-assisted proof the following result.
 
 Received by the editor May 3, 1993 and, in revised form, December 17, 1993.  
- 1991 *Mathematics Subject Classification.* Primary 11B37, 26A18; Secondary 39B12, 58F08.
+ 1991 *Mathematics Subject Classification*. Primary 11B37, 26A18; Secondary 39B12, 58F08.
 
 **Theorem 1.1.** *For each  $a \not\equiv 0 \pmod{3}$ , there is a positive constant  $c_a$  such that*
 
@@ -51,7 +51,7 @@ Note that  $\pi_a^*(x) \leq \pi_a(x)$ . For each residue class  $m \pmod{3^k}$  
 
 $$(2.2) \quad \phi_k^m(y) := \inf\{\pi_a^*(2^y a) : a \equiv m \pmod{3^k} \text{ and } a \text{ is not in a cycle}\}.$$
 
-This is well defined because there always exists some  $a \equiv m \pmod{3^k}$  not in a cycle, namely  $a = 2^l$  for suitable<sup>1</sup>  $l \geq 3$ , because 2 is a primitive root  $(\text{mod } 3^k)$  for all  $k \geq 1$ . The definition immediately implies that
+This is well defined because there always exists some  $a \equiv m \pmod{3^k}$  not in a cycle, namely  $a = 2^l$  for suitable[^1]  $l \geq 3$ , because 2 is a primitive root  $(\text{mod } 3^k)$  for all  $k \geq 1$ . The definition immediately implies that
 
 $$(2.3) \quad \phi_{k-1}^m(y) = \min\{\phi_k^m(y), \phi_k^{m+3^{k-1}}(y), \phi_k^{m+2 \cdot 3^{k-1}}(y)\},$$
 
@@ -61,13 +61,11 @@ $$(2.4a) \quad \phi_k^m(y) \text{ is a nondecreasing function of } y,$$
 
 $$(2.4b) \quad \phi_m^k(y) \geq 1 \quad \text{for } y \geq 0.$$
 
-<sup>1</sup>The infimum in (2.2) is actually attained by some  $a = 2^l$ . The infimum is attained because  $\phi_k^m(y)$  is integer-valued, so let  $a_0$  be the minimal choice of  $a \equiv m \pmod{3^k}$  attaining it, and let  $j$  be maximal with  $T^{(j)}(n) = a_0$ , for any  $n$  counted in  $\pi_{a_0}^*(2^y a_0)$ . It suffices to choose  $2^l \equiv a_0 \pmod{3^{j+k}}$ .
-
 It is easy to see that
 
 $$(2.5) \quad \phi_k^m(y) = \phi_k^{2m}(y - 1), \quad \text{if } m \equiv 1 \pmod{3},$$
 
-and this relation can be used to express information purely in terms of  $\phi_k^m(y)$  with  $m \equiv 2 \pmod{3}$ . Krasikov's inequalities<sup>2</sup> are as follows.
+and this relation can be used to express information purely in terms of  $\phi_k^m(y)$  with  $m \equiv 2 \pmod{3}$ . Krasikov's inequalities[^2] are as follows.
 
 **Proposition 2.1.** Set  $\alpha = \log_2 3 \doteq 1.585$ . Then, for all  $k \geq 2$ ,
 
@@ -98,8 +96,6 @@ Next, note that the right sides of the inequalities (2.6a)–(2.6c) involve only
 We consider the following general method to obtain a set of inequalities starting from the  $3^{k-1}$  inequalities  $\mathcal{S}_k$ . Perform some finite sequence of splittings of terms for each of these inequalities, and after this,  $\mu$ -truncate each inequality to obtain a system of  $3^{k-1}$  inequalities of the form
 
 $$(2.8) \quad \phi_k^m(y) \geq \sum_{i \in I_m} \phi_{k_i}^{m_i}(y - \alpha_i), \quad \text{all } m \in [3^k].$$
-
-<sup>2</sup>Krasikov actually proves the slightly stronger bound  $\phi_k^m(y) \geq \phi_k^{4m}(y - 2) + [y + \alpha]$ , if  $m \equiv 5 \pmod{9}$ , but we will not make use of this.
 
 Here, each  $I_m$  is a different finite indexing set, and in this system of inequalities all arguments are strictly retarded, i.e., all  $\alpha_i > 0$ . As an example of this method applied to a single inequality, start with
 
@@ -139,9 +135,7 @@ for all  $n \in [3^j]$ ,  $1 \leq j \leq k$ .
 
 $$(M-1)\tilde{\mu} \leq \max\{\alpha_i : i \text{ in some } I_m\} < M\tilde{\mu}.$$
 
-Since  $\phi_j^n(y) \geq 1$ , if we choose  $a > 0$  small enough, then (2.10) will hold for all  $y \in [0, M\tilde{\mu}]$ . For the induction step, suppose  $l \geq M$  and that (2.10) holds
-
-on  $[0, l\tilde{\mu}]$ . If  $y \in (l\tilde{\mu}, (l+1)\tilde{\mu}]$ , then all  $y - \alpha_i \in [0, l\tilde{\mu}]$ , and the induction hypothesis and (2.9a) give
+Since  $\phi_j^n(y) \geq 1$ , if we choose  $a > 0$  small enough, then (2.10) will hold for all  $y \in [0, M\tilde{\mu}]$ . For the induction step, suppose  $l \geq M$  and that (2.10) holds on  $[0, l\tilde{\mu}]$ . If  $y \in (l\tilde{\mu}, (l+1)\tilde{\mu}]$ , then all  $y - \alpha_i \in [0, l\tilde{\mu}]$ , and the induction hypothesis and (2.9a) give
 
 $$\begin{aligned}\phi_k^m(y) &\geq \sum_{i \in I_m} \phi_{k_i}^{m_i}(y - \alpha_i) \\ &\geq \sum_{i \in I_m} ac_{k_i}^{m_i} \lambda^{y - \alpha_i} = a\lambda^y \left( \sum_{i \in I_m} c_{k_i}^{m_i} \lambda^{-\alpha_i} \right) \\ &\geq ac_k^m \lambda^y, \quad \text{all } m \in [3^k].\end{aligned}$$
 
@@ -165,11 +159,7 @@ However, for the limiting system  $\mathcal{L}_0$  we can only conclude via Theo
 
 $$\phi_j^n(y) \geq a(\varepsilon) c_j^n (\lambda^*(\mathcal{L}_0))^{(1-\varepsilon)y}, \quad \text{all } y > 0.$$
 
-To solve the system (N) for a given  $\mathcal{L}_0$ , we treat it for each fixed value of  $\lambda$  as a linear programming program  $(L_\lambda)$  and see if the optimal solution<sup>3</sup> has  $c_1^2 > 0$ . Now we numerically locate an approximation  $\hat{\lambda}^*(\mathcal{L}_0)$  to the maximal value
-
-<sup>3</sup>Since all the constraints in  $(L_\lambda)$  are homogeneous except the last constraint  $c_1^2 \leq 1$ , and since taking all  $c_i^j = 0$  is always a feasible solution, the optimal solution has either  $c_1^2 = 0$  or  $c_1^2 = 1$ .
-
- $\lambda^*(\mathcal{L}_0)$  by a bisection search, starting from the a priori bounds  $1 \leq \lambda^* \leq 2$ , such that
+To solve the system (N) for a given  $\mathcal{L}_0$ , we treat it for each fixed value of  $\lambda$  as a linear programming program  $(L_\lambda)$  and see if the optimal solution[^3] has  $c_1^2 > 0$ . Now we numerically locate an approximation  $\hat{\lambda}^*(\mathcal{L}_0)$  to the maximal value $\lambda^*(\mathcal{L}_0)$  by a bisection search, starting from the a priori bounds  $1 \leq \lambda^* \leq 2$ , such that
 
 $$(2.11) \quad \hat{\lambda}^*(\mathcal{L}_0) \leq \lambda^*(\mathcal{L}_0) \leq \hat{\lambda}^*(\mathcal{L}_0) + 10^{-6}.$$
 
@@ -251,7 +241,7 @@ TABLE 3.3. Krasikov lower bounds: Advanced Splitting
 | 8   | 1.716310      | 0.779311     |
 | 9   | 1.738468      | 0.797817     |
 
-In Table 3.4 we give optimal solutions to the linear program  $(L_\lambda)$  for  $k = 2$  and 3 for  $\lambda = \hat{\lambda}^*(\mathcal{L}_0)$ .
+In Table 3.4 we give optimal solutions to the linear program ( $L_\lambda$ ) for  $k = 2$  and 3 for  $\lambda = \hat{\lambda}^*(\mathcal{L}_0)$ .
 
 TABLE 3.4. Optimal L. P. solution: Advanced Splitting ( $k = 2, 3$ )
 
@@ -288,9 +278,7 @@ TABLE 3.6. Optimal L. P. solution: 8 (mod 9) Splitting ( $k = 2, 3$ )
 | $c_2^8 = 1.000000$ | $c_3^{20} = 2.482365$ | $c_3^{23} = 1.000000$ | $c_3^{26} = 1.000000$ |
 | depth $k = 2$      | depth $k = 3$         |                       |                       |
 
-We experimented with *Partially Optimized Greedy Splitting*: for each given inequality, compute which single terms will increase  $\lambda^*$  when split individually, then split all of these simultaneously for all inequalities, and iterate until either  $\lambda^*$  does not increase or else no more single terms improve  $\lambda^*$  when split. In fact this procedure continued to improve  $\lambda^*$  in smaller and smaller increments with no sign of terminating, so we halted the process when  $\lambda^*$  increased by less than .0001 in one step. This method improves on 8 (mod 9) Splitting for all  $k \geq 4$  that we tried. However, the regularity in an optimal solution of  $(L_\lambda)$  that all  $c_j^n = 1$  when  $n \equiv 8 \pmod{9}$  does not hold. For  $k = 9$  it gave the exponent  $\gamma = .810454$  when we halted it. The resulting linear program<sup>4</sup> gives a proof of Theorem 1.1.
-
-<sup>4</sup>Implementations of Partially Optimized Greedy Splitting are sensitive to roundoff error in implementing the decision rule for which terms to split, so that our particular computation may not be easily reproducible. The splitting rule used in 8 (mod 9) Splitting avoids this issue, allowing the exponent .804 to be more easily checked.
+We experimented with *Partially Optimized Greedy Splitting*: for each given inequality, compute which single terms will increase  $\lambda^*$  when split individually, then split all of these simultaneously for all inequalities, and iterate until either  $\lambda^*$  does not increase or else no more single terms improve  $\lambda^*$  when split. In fact this procedure continued to improve  $\lambda^*$  in smaller and smaller increments with no sign of terminating, so we halted the process when  $\lambda^*$  increased by less than .0001 in one step. This method improves on 8 (mod 9) Splitting for all  $k \geq 4$  that we tried. However, the regularity in an optimal solution of  $(L_\lambda)$  that all  $c_j^n = 1$  when  $n \equiv 8 \pmod{9}$  does not hold. For  $k = 9$  it gave the exponent  $\gamma = .810454$  when we halted it. The resulting linear program[^4] gives a proof of Theorem 1.1.
 
 TABLE 3.7. Optimal L. P. solution:  $8 \pmod{9}$  Splitting ( $k = 4$ )
 
@@ -355,7 +343,7 @@ We note that  $\lambda^*(L_k^{\text{NT}})$  are *strictly increasing in  $k$* . 
 
 $$c_k^m = c_k^{m+3^{k-1}} = c_k^{m+2 \cdot 3^{k-1}} := c_{k-1}^m$$
 
-optimal<sup>5</sup> for  $(L_k^{NT})$ , hence
+optimal[^5] for  $(L_k^{NT})$ , hence
 
 $$(4.2) \quad \lambda^*(L_k^{NT}) > \lambda^*(L_{k-1}^{NT}).$$
 
@@ -381,8 +369,6 @@ One can experiment with splitting rules that yield optimal solutions to  $(L_\la
 
 These experiments show that the bounds implied by systems of difference inequalities for nondecreasing functions have a surprising complexity. It seems a fruitful area for further study.
 
-<sup>5</sup>This holds because some inequality in  $\mathcal{F}_k$  is strict for these values. Otherwise, all  $c_{k-1}^m = c_{k-1}^{m+3k-2} = c_{k-1}^{m+2 \cdot 3^{k-2}}$ , and by downward induction on  $k$ , all  $c_k^m$  are equal, which contradicts optimality for  $k = 2$ .
-
 BIBLIOGRAPHY
 
 1. 1. D. Applegate and J. C. Lagarias, *Density bounds for the  $3x + 1$  problem*, I. *Tree-search method*, Math. Comp. **64** (1995), 411–426.
@@ -397,3 +383,13 @@ AT&T BELL LABORATORIES, MURRAY HILL, NEW JERSEY 07974
 *E-mail address*, D. Applegate: [david@research.att.com](mailto:david@research.att.com)
 
 *E-mail address*, J. C. Lagarias: [jcl@research.att.com](mailto:jcl@research.att.com)
+
+[^1]: The infimum in (2.2) is actually attained by some  $a = 2^l$ . The infimum is attained because  $\phi_k^m(y)$  is integer-valued, so let  $a_0$  be the minimal choice of  $a \equiv m \pmod{3^k}$  attaining it, and let  $j$  be maximal with  $T^{(j)}(n) = a_0$ , for any  $n$  counted in  $\pi_{a_0}^*(2^y a_0)$ . It suffices to choose  $2^l \equiv a_0 \pmod{3^{j+k}}$ .
+
+[^2]: Krasikov actually proves the slightly stronger bound  $\phi_k^m(y) \geq \phi_k^{4m}(y - 2) + [y + \alpha]$ , if  $m \equiv 5 \pmod{9}$ , but we will not make use of this.
+
+[^3]: Since all the constraints in  $(L_\lambda)$  are homogeneous except the last constraint  $c_1^2 \leq 1$ , and since taking all  $c_i^j = 0$  is always a feasible solution, the optimal solution has either  $c_1^2 = 0$  or  $c_1^2 = 1$ .
+
+[^4]: Implementations of Partially Optimized Greedy Splitting are sensitive to roundoff error in implementing the decision rule for which terms to split, so that our particular computation may not be easily reproducible. The splitting rule used in 8 (mod 9) Splitting avoids this issue, allowing the exponent .804 to be more easily checked.
+
+[^5]: This holds because some inequality in  $\mathcal{F}_k$  is strict for these values. Otherwise, all  $c_{k-1}^m = c_{k-1}^{m+3k-2} = c_{k-1}^{m+2 \cdot 3^{k-2}}$ , and by downward induction on  $k$ , all  $c_k^m$  are equal, which contradicts optimality for  $k = 2$ .

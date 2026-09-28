@@ -12,18 +12,18 @@
   "source": {
     "name": "konstadinidis_2006_real_3x1.pdf",
     "size": 156058,
-    "mtime_ns": 1790154592672560853,
+    "mtime_ns": 1790582607360059657,
     "pages": 11,
     "sha256": "9b46f0e1661b89014094e1652040ecd19a63fcd098e092ac6975d50816974ee1",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "e08b9043f96939785523b2718948816d5c7be57ae79c5a1f31a08eb65ff8e586",
+      "stamp": "e679560da46b5a573020e12f5e43654beb962586bdadac88c3e2adfbe14118c3",
       "sha256": "775300b6189d487f87082f0c26dcced8cb372adfb7aa891fdfb22e27bc2cba15"
     },
     "tex": {
-      "stamp": "ed1b2a5696d607a9242034b47661d213653c83c010dc79a56eaa4b6aba0e2bd4",
+      "stamp": "16025d5ae45583fe9ba03d37e94a276cede99f6006bfa7e3f9082561b9eb83ef",
       "sha256": "ad2babb53ed0841b9a990b693268f96d5e31762b5b14ab2e8fef37d803c1f689"
     }
   },

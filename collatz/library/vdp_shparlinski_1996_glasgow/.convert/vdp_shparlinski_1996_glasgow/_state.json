@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:19:57.001633Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:30:59.042201Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "f87fe73a5acfcdeb771aa18a8b449bc4d7d1ab1d45cd9fd86050fbade83301cd",
+  "seed_sha256": "c3189df444783fe8eee39297711f8bc63e8df0bb7d27f2ec909006a7b2a3b3c3",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "vdp_shparlinski_1996_glasgow.pdf",
     "size": 441325,
-    "mtime_ns": 1790154592806074196,
+    "mtime_ns": 1790582607704731300,
     "pages": 9,
     "sha256": "0080c3365e01f03158c8792f27186fbfefe74d1863bf4379f76f7d7cd5d01e0e",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:30:59.042201Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 24.583,
+      "pages": 9,
+      "chars": 18588,
+      "sha256": "a9a45b0e15423bfb803a29fe1ffdee1c993fc9700046212eadba9446a0f78890",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8650872464179317,
+      "tokens": 3542
     },
     "marker": {
       "timestamp": "2026-09-23T11:19:57.001633Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:17:26.286489Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:30:33.443375Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 41.095,
+      "seconds": 48.184,
       "pages": 9,
       "chars": 18849,
-      "sha256": "f87fe73a5acfcdeb771aa18a8b449bc4d7d1ab1d45cd9fd86050fbade83301cd",
+      "sha256": "c3189df444783fe8eee39297711f8bc63e8df0bb7d27f2ec909006a7b2a3b3c3",
       "notes": null,
       "similarity": 1.0,
       "tokens": 3635

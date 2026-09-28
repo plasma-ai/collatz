@@ -348,7 +348,7 @@ They both formulated the four exponentials conjecture explicitly.
 
 We shall come back on this subject in part 3 of these lectures (Chapters 13 and 14).
 
-**1**Exercises **1**. Let  $z$  be a complex number. Write  $\Re z$  for the real part of  $z$ .
+**1Exercises 1.** Let  $z$  be a complex number. Write  $\Re z$  for the real part of  $z$ .
 
 a) For any  $\delta > 0$ , the condition  $|\Re z| \leq \delta$  implies
 
@@ -390,7 +390,7 @@ which all lie in the interval  $[0, mB \log A]$ .
 
 **3.** Write a shorter proof of lemma 1.3: show that the statements (i), (ii) and (iii) are also equivalent to: (iv) The natural map  $\mathcal{M} \otimes_k K \rightarrow \mathcal{E}$ , which extends the injection from  $\mathcal{M}$  to  $\mathcal{E}$ , is still injective.
 
-**Hint.** Let  $(\mu_i)_{i \in I}$  be a basis of the  $k$ -vector space  $\mathcal{M}$ , and let  $(\gamma_j)_{j \in J}$  be a basis of the  $k$ -vector space  $K$ . Then  $\mu_i \otimes \gamma_j$ ,  $(i \in I, j \in J)$  is a basis of  $\mathcal{M} \otimes_k K$  over  $k$ :
+**Hint.** Let  $(\mu_i)_{i \in I}$  be a basis of the  $k$ -vector space  $\mathcal{M}$ , and let  $(\gamma_j)_{j \in J}$  be a basis of the  $k$ -vector space  $K$ . Then  $\mu_i \otimes \gamma_j$ , ( $i \in I, j \in J$ ) is a basis of  $\mathcal{M} \otimes_k K$  over  $k$ :
 
 $$\begin{aligned} \mathcal{M} \otimes_k K &= \left\{ \sum_{i \in I} \mu_i \otimes \beta_i; \quad \beta_i \in K \text{ with } \text{supp}(\beta_i)_{i \in I} \text{ finite} \right\} \\ &= \left\{ \sum_{j \in J} \lambda_j \otimes \gamma_j; \quad \lambda_j \in \mathcal{M} \text{ with } \text{supp}(\lambda_j)_{j \in J} \text{ finite} \right\} \\ &= \left\{ \sum_{i \in I} \sum_{j \in J} c_{ij} \mu_i \otimes \gamma_j; \quad c_{ij} \in K \text{ with } \text{supp}(c_{ij})_{i \in I, j \in J} \text{ finite} \right\}, \end{aligned}$$
 
@@ -641,7 +641,7 @@ $$f_\lambda(z) = z^{\lambda_0} \alpha_1^{\lambda_1 z}, \quad \zeta_\mu = s_1^{(\
 
 We bound  $\log |f_\lambda|_R$  by  $L_0 \log R + L_1 R |\ell_1|$ ; hence
 
-$$\begin{aligned} \log |\Delta| &\leq -L(L - 1) + \log(L!) + LL_0 \log R + LL_1 R |\ell_1| \\ &\leq -L^2 + c_1 L (L_0 \log S + L_1 S), \end{aligned}$$
+$$\begin{aligned} \log |\Delta| &\leq -L(L-1) + \log(L!) + LL_0 \log R + LL_1 R |\ell_1| \\ &\leq -L^2 + c_1 L (L_0 \log S + L_1 S), \end{aligned}$$
 
 where  $c_1$  (like  $c_2$  below) is a positive constant which can be easily computed in terms of  $\ell_1$  and  $\beta$ .
 
@@ -779,9 +779,7 @@ b) Let  $p$  be a prime number. We denote by  $\mathbb{C}_p$  the completion of 
 
 $$\begin{array}{ccc} k & \longrightarrow & \mathbb{C}_p \\ \alpha & \longmapsto & \alpha_i^{(p)} \end{array}$$
 
-( $1 \leq i \leq d$ ). To each embedding  $\sigma : k \longrightarrow \mathbb{C}_p$  we associate an absolute value  $| |_\sigma$ , which is defined by  $|\gamma|_\sigma = |\sigma(\gamma)|_p$ . This gives all the places of  $k$  above  $p$ . Given a place  $v$  of  $k$  which extends the  $p$ -adic absolute
-
-value, there are usually several embeddings  $\sigma$  of  $k$  into  $\mathbb{C}_p$  to which this place is associated; their number  $d_v$  is the *local degree at  $v$* ; this is the degree of the extension  $k_v/\mathbb{Q}_p$ . Hence
+( $1 \leq i \leq d$ ). To each embedding  $\sigma : k \longrightarrow \mathbb{C}_p$  we associate an absolute value  $| |_\sigma$ , which is defined by  $|\gamma|_\sigma = |\sigma(\gamma)|_p$ . This gives all the places of  $k$  above  $p$ . Given a place  $v$  of  $k$  which extends the  $p$ -adic absolute value, there are usually several embeddings  $\sigma$  of  $k$  into  $\mathbb{C}_p$  to which this place is associated; their number  $d_v$  is the *local degree at  $v$* ; this is the degree of the extension  $k_v/\mathbb{Q}_p$ . Hence
 
 $$d = \sum_{v|p} d_v.$$
 
@@ -1142,7 +1140,7 @@ where
 
 $$Q_{\underline{\Delta}, \mu}(\underline{X}, \underline{Y}, \underline{Z}) = \prod_{j=1}^n (s_j^{(\mu)} + s_{n+1}^{(\mu)} Z_j)^{\lambda_j} \prod_{i=1}^{n+1} \left( X_i^{\max\{s_i^{(\mu)}, 0\}} Y_i^{\max\{-s_i^{(\mu)}, 0\}} \right)^{\lambda_{n+1}}$$
 
-For each  $i, \underline{\lambda}, \mu$ , the polynomial  $Q_{\underline{\lambda}, \mu}$  is of degree  $\leq \lambda_{n+1} \max\{s_i^{(\mu)}, 0\}$  in  $X_i$  and of degree  $\leq \lambda_{n+1} \max\{-s_i^{(\mu)}, 0\}$  in  $Y_i$ ; moreover each  $Q_{\underline{\lambda}, \mu}$  is of total degree at most  $L_0$  with respect to the variables  $Z_1, \dots, Z_n$ ; the coefficients are rational integers; the sum of their absolute values is bounded by
+For each  $i, \underline{\lambda}, \mu$ , the polynomial  $Q_{\underline{\Delta}, \mu}$  is of degree  $\leq \lambda_{n+1} \max\{s_i^{(\mu)}, 0\}$  in  $X_i$  and of degree  $\leq \lambda_{n+1} \max\{-s_i^{(\mu)}, 0\}$  in  $Y_i$ ; moreover each  $Q_{\underline{\Delta}, \mu}$  is of total degree at most  $L_0$  with respect to the variables  $Z_1, \dots, Z_n$ ; the coefficients are rational integers; the sum of their absolute values is bounded by
 
 $$L(Q_{\underline{\Delta}, \mu}) \leq \prod_{j=1}^n (|s_j^{(\mu)}| + |s_{n+1}^{(\mu)}|)^{\lambda_j} \leq (2S)^{L_0}.$$
 
@@ -1293,11 +1291,9 @@ Finally for  $d \geq 8$  we check (3.21) with  $B = 1500$  by choosing  $L = 2[2
 
 **1.** Open problems **1.** (Lehmer's problem — see §7). Does there exist an absolute constant  $c > 0$  such that, for any non-zero algebraic number which is not a root of unity,  $dh(\alpha) \geq c$ ?
 
-**2.** In the case  $f(X) = qX - p$  with  $p$  and  $q$  rational integers, Liouville's inequality gives an estimate for the approximation of algebraic numbers by rational numbers; in this special case this estimate is nolated is not the best
+**2.** In the case  $f(X) = qX - p$  with  $p$  and  $q$  rational integers, Liouville's inequality gives an estimate for the approximation of algebraic numbers by rational numbers; in this special case this estimate is not the best known (theorem of Thue, Siegel, Roth, Schmidt). Is-it possible to improve the estimate in the general case of lemma 3.14 ? Even an ineffective result would be useful.
 
-known (theorem of Thue, Siegel, Roth, Schmidt). Is-it possible to improve the estimate in the general case of lemma 3.14 ? Even an ineffective result would be useful.
-
-**1**Exercises **1**. Let  $\alpha_1, \dots, \alpha_s$  be algebraic numbers; define  $k = \mathbb{Q}(\alpha_1, \dots, \alpha_s)$  and  $d = [k : \mathbb{Q}]$ . Show that there exist rational integers  $a_2, \dots, a_s$  with  $0 \leq a_i \leq d(d-1)/2$  such that the number  $\alpha = \alpha_1 + a_2\alpha_2 + \dots + a_s\alpha_s$  satisfies  $k = \mathbb{Q}(\alpha)$ .
+**1** Exercises **1**. Let  $\alpha_1, \dots, \alpha_s$  be algebraic numbers; define  $k = \mathbb{Q}(\alpha_1, \dots, \alpha_s)$  and  $d = [k : \mathbb{Q}]$ . Show that there exist rational integers  $a_2, \dots, a_s$  with  $0 \leq a_i \leq d(d-1)/2$  such that the number  $\alpha = \alpha_1 + a_2\alpha_2 + \dots + a_s\alpha_s$  satisfies  $k = \mathbb{Q}(\alpha)$ .
 
 **2.** For  $f \in \mathbb{C}[X_1, \dots, X_t]$ , we denote by  $|f|_1$  the upper bound of  $f(z)$  on the unit polydisk:
 
@@ -1373,8 +1369,8 @@ a) Check that for a non-zero algebraic number  $\alpha$  of degree  $d \leq 4$  
 |-------|----------------------------------------|---------------|
 | 1     | $\log 2 = 0.6931\dots$                 | $X - 2$       |
 | 2     | $\log((1 + \sqrt{5})/2) = 0.4812\dots$ | $X^2 - X - 1$ |
-| 3     | 0.2811\dots                            | $X^3 - X - 1$ |
-| 4     | 0.3223\dots                            | $X^4 - X - 1$ |
+| 3     | $0.2811\dots$                          | $X^3 - X - 1$ |
+| 4     | $0.3223\dots$                          | $X^4 - X - 1$ |
 
 b) Show that the proof of Kronecker's result (see §7) is effective: if  $d$  is a positive integer, there exists a positive number  $c(d)$  such that, for any non-zero algebraic numbers  $\alpha$  which is not a root of unity and is of degree  $\leq d$ , the inequality  $h(\alpha) \geq c(d)$  is valid.
 
@@ -1628,8 +1624,6 @@ $$(\alpha + n) \cdots (\alpha + 1)/n! = L.$$
 
 We have
 
-$$\begin{aligned} \|\kappa_1\| + \cdots + \|\kappa_L\| &\geq \sum_{a=0}^A a \binom{n+a-1}{n-1} = n \sum_{a=1}^A \binom{n+a-1}{n} \\ &= n \sum_{a=0}^{A-1} \binom{n+a}{n} = n \binom{n+A}{n+1}, \end{aligned}$$
-
 hence
 
 $$\Theta_n(L) \geq n \binom{n+A}{n+1}.$$
@@ -1656,9 +1650,9 @@ $$1 - \frac{n+1}{B} \geq \frac{1}{2} \quad \text{and consequently} \quad 1 - \fr
 
 since  $n/4e(n+1) \geq 1/6e$  for  $n \geq 2$  (lemma 4.3 is true for  $n = 1$ ), the desired result follows.  $\square$ 
 
-**1 Conclusion** We now combine the three preceding lemmas as follows:
+**1Conclusion** We now combine the three preceding lemmas as follows:
 
-**Proposition 4.4.** — *Let  $\ell_1, \dots, \ell_n, \beta_1, \dots, \beta_n$  be complex numbers. For  $1 \leq i \leq n$  define  $\alpha_i = \exp(\ell_i)$ . There exists a constant  $c = c(\ell_1, \dots, \ell_n, \beta_1, \dots, \beta_n) > 0$ , which can be easily computed, and satisfies the following property: let  $L_0, L_1$  and  $S$  be rational integers  $\geq 2$ , define  $L = \binom{L_0+n}{n}(L_1+1)$ , and let  $s^{(1)}, \dots, s^{(L)}$  be any elements in  $\mathbb{Z}^{n+1}(S)$ . Consider the  $L \times L$  determinant*
+**Proposition 4.4.** — Let  $\ell_1, \dots, \ell_n, \beta_1, \dots, \beta_n$  be complex numbers. For  $1 \leq i \leq n$  define  $\alpha_i = \exp(\ell_i)$ . There exists a constant  $c = c(\ell_1, \dots, \ell_n, \beta_1, \dots, \beta_n) > 0$ , which can be easily computed, and satisfies the following property: let  $L_0, L_1$  and  $S$  be rational integers  $\geq 2$ , define  $L = \binom{L_0+n}{n} (L_1+1)$ , and let  $s^{(1)}, \dots, s^{(L)}$  be any elements in  $\mathbb{Z}^{n+1}(S)$ . Consider the  $L \times L$  determinant
 
 $$\Delta = \det \left( (s_1^{(\mu)} + s_{n+1}^{(\mu)} \beta_1)^{\lambda_1} \cdots (s_n^{(\mu)} + s_{n+1}^{(\mu)} \beta_n)^{\lambda_n} \left( \alpha_1^{s_1^{(\mu)} + s_{n+1}^{(\mu)} \beta_1} \cdots \alpha_n^{s_n^{(\mu)} + s_{n+1}^{(\mu)} \beta_n} \right)^{\lambda_{n+1}} \right)_{\lambda, \mu}$$
 
@@ -1860,7 +1854,7 @@ $$Q = c_{\underline{s}}T_{\underline{s}}Q_{i(\underline{s})}.$$
 
 Consider the map
 
-$$\underline{s} \longmapsto \left( i(\underline{s}), \sigma(\alpha_1^{s_1} \cdots \alpha_{n+1}^{s_{n+1}}) \right)$$
+$$\underline{s} \mapsto \left( i(\underline{s}), \sigma(\alpha_1^{s_1} \cdots \alpha_{n+1}^{s_{n+1}}) \right)$$
 
 from  $\mathbb{Z}^{n+1}(S')$  into  $\{1, \dots, k\} \times K^* / K_{\text{tors}}^*$ . Using our assumption on  $L_1$  together with Dirichlet box principle, we see that there exist two different  $\underline{s}$  in  $\mathbb{Z}^{n+1}(S')$ , say  $\underline{s}'$  and  $\underline{s}''$ , for which the two following properties hold:
 
@@ -2178,7 +2172,7 @@ $$2^n S^{n+1} \geq (n+1)^{n+2} L_0^n L_1, \quad S \geq n(n+1) \quad \text{and} \
 
 such that the rank of the matrix
 
-$$\left( (s_1 + s_{n+1}\beta_1)^{\lambda_1} \cdots (s_n + s_{n+1}\beta_n)^{\lambda_n} (\alpha_1^{s_1} \cdots \alpha_{n+1}^{s_{n+1}})^{\lambda_{n+1}} \right)_{\underline{\lambda}, \underline{s}},$$
+$$\left((s_1 + s_{n+1}\beta_1)^{\lambda_1} \cdots (s_n + s_{n+1}\beta_n)^{\lambda_n} (\alpha_1^{s_1} \cdots \alpha_{n+1}^{s_{n+1}})^{\lambda_{n+1}}\right)_{\underline{\lambda}, \underline{s}},$$
 
 is strictly less than  $(L_0^{n+1})(L_1 + 1)$ . Then the numbers  $1, \beta_1, \dots, \beta_n$  are linearly dependent over  $\mathbb{Q}$ .
 
@@ -2205,7 +2199,7 @@ For  $1 \leq i \leq n+1$ , define  $\alpha_i = e^{\ell_i}$ .
 
 The sentence “there exists a constant  $c_1 > 0$  such that ...” means that one can compute explicitly (and easily: exercise 1) a number  $c_1 > 0$  in terms of  $n, \ell_1, \dots, \ell_{n+1}$  and  $\beta_1, \dots, \beta_n$  which satisfies the desired property.
 
-**Step 1. Choice of the parameters.**We denote by  $c$  a sufficiextly large real number depending only on  $n, \ell_1, \dots, \ell_{n+1}$  as well as on  $\beta_1, \dots, \beta_n$ .
+**Step 1. Choice of the parameters.**We denote by  $c$  a sufficiently large real number depending only on  $n, \ell_1, \dots, \ell_{n+1}$  as well as on  $\beta_1, \dots, \beta_n$ .
 
 Next we choose three rational integers  $L_0, L_1$  and  $S$  which are required to satisfy
 
@@ -2488,11 +2482,11 @@ $$\pi_i : \begin{array}{ccc} K^m & \longrightarrow & K^{m-r+1} \\ (x_1, \dots, x
 
 is injective on  $\mathcal{V}$ . Fix  $i$  with  $m-r < i \leq m$ . Now  $\pi_i(\mathcal{V})$  is a hyperplane in  $K^{m-r+1}$  and  $\pi_i$  maps  $\mathbb{Z}^m(S_1)$  onto  $\mathbb{Z}^{m-r+1}(S_1)$ ; further, since  $\mathcal{V} \cap \ker \pi_i = 0$ , for each  $x \in \mathbb{Z}^m(S_1)$ , the classes modulo  $\mathcal{V}$  of the  $(2S_1-1)^{r-1}$  elements  $x+y$ ,  $(y \in \mathbb{Z}^m(S_1) \cap \ker \pi_i)$  are pairwise distinct; therefore (see lemma 10.3)
 
-$$\text{Card}\left(\left(\mathbb{Z}^m(S_1) + \mathcal{V}\right)/\mathcal{V}\right) \geq (2S_1-1)^{r-1} \text{Card}\left(\left(\mathbb{Z}^{m-r+1}(S_1) + \pi_i(\mathcal{V})\right)/\pi_i(\mathcal{V})\right).$$
+$$\text{Card}\left((\mathbb{Z}^m(S_1) + \mathcal{V})/\mathcal{V}\right) \geq (2S_1-1)^{r-1} \text{Card}\left((\mathbb{Z}^{m-r+1}(S_1) + \pi_i(\mathcal{V}))/\pi_i(\mathcal{V})\right).$$
 
-From the assumption  $\text{Card}\left(\left(\mathbb{Z}^m(S_1) + \mathcal{V}\right)/\mathcal{V}\right) < (2S_1-1)^{r+1}$  we deduce
+From the assumption  $\text{Card}\left((\mathbb{Z}^m(S_1) + \mathcal{V})/\mathcal{V}\right) < (2S_1-1)^{r+1}$  we deduce
 
-$$\text{Card}\left(\left(\mathbb{Z}^{m-r+1}(S_1) + \pi_i(\mathcal{V})\right)/\pi_i(\mathcal{V})\right) < (2S_1-1)^2;$$
+$$\text{Card}\left((\mathbb{Z}^{m-r+1}(S_1) + \pi_i(\mathcal{V}))/\pi_i(\mathcal{V})\right) < (2S_1-1)^2;$$
 
 from a) it follows that  $\pi_i(\mathcal{V})$  is the kernel of a linear form  $K^{m-r+1} \longrightarrow K$  with integer coefficients of absolute value  $< 2S_1-1$ ; we compose this form with  $\pi_i$  and get a linear form on  $K^m$  whose kernel contains  $\mathcal{V}$  and whose coefficients satisfy the required property.  $\square$ 
 
@@ -2592,7 +2586,7 @@ $$\zeta_{\mu} = (s_1^{(\mu)} + s_{n+1}^{(\mu)} \beta_1, \dots, s_n^{(\mu)} + s_{
 
 with  $r = 2S$  and  $R = Er$  (we use our assumption  $|\beta_j| \leq 1$ ). From our hypothesis  $E|\ell_i| \leq D \log A$  we deduce
 
-$$\begin{aligned} \log |f_{\underline{\Delta}}|_R &\leq L_0 \log R + L_1 R \sum_{i=1}^n |\ell_i| \\ &\leq L_0 \log(2ES) + 2nDL_1 S \log A. \end{aligned}$$
+$$\begin{aligned} \log |f_{\underline{\Delta}}|_R &\leq L_0 \log R + L_1 R \sum_{i=1}^n |\ell_i| \\ &\leq L_0 \log(2ES) + 2nDL_1S \log A. \end{aligned}$$
 
 Therefore lemmas 4.1 and 4.2 give
 
@@ -2600,7 +2594,7 @@ $$\frac{1}{L} \log |\Delta_n| \leq -U_2$$
 
 with
 
-$$U_2 = \frac{1}{L} \Theta_n(L) \log E - \log L - L_0 \log(2ES) - 2nDL_1 S \log A.$$
+$$U_2 = \frac{1}{L} \Theta_n(L) \log E - \log L - L_0 \log(2ES) - 2nDL_1S \log A.$$
 
 *Step three: Upper bound for  $|\Delta_r - \Delta_n|$* 
 
@@ -2608,7 +2602,7 @@ We write  $\Delta_r$  as a polynomial in  $\alpha_1, \dots, \alpha_{n+1}$  and  
 
 $$\Delta_r = \sum_t q_t \alpha_1^{t_1} \cdots \alpha_{n+1}^{t_{n+1}},$$
 
-where  $t = (t_1, \dots, t_{n+1})$  with  $|t_i| \leq LL_1 S$ . Thanks to our hypothesis  $|\beta_i| \leq 1$  we have
+where  $t = (t_1, \dots, t_{n+1})$  with  $|t_i| \leq LL_1S$ . Thanks to our hypothesis  $|\beta_i| \leq 1$  we have
 
 $$\sum_t |q_t| \leq L!(2S)^{LL_0}.$$
 
@@ -2618,27 +2612,27 @@ $$\Delta_r - \Delta_n = \sum_t q_t e^{\ell_1 t_1 + \cdots + \ell_n t_n} (x^{t_{n
 
 Since  $|\ell_i| \leq (D/E) \log A$ , we have
 
-$$\log |\Delta_r - \Delta_n| \leq L \log L + LL_0 \log(2S) + \frac{nD}{E} LL_1 S \log A + \log \max_{|t| \leq LL_1 S} |x^t - y^t|.$$
+$$\log |\Delta_r - \Delta_n| \leq L \log L + LL_0 \log(2S) + \frac{nD}{E} LL_1S \log A + \log \max_{|t| \leq LL_1S} |x^t - y^t|.$$
 
-For any integer  $t$  in the range  $-LL_1 S \leq t \leq LL_1 S$ , we have (compare with exercise 1 of Chapter 1; notice also that there is no loss of generality to assume  $|\Lambda|LL_1 S \leq 1$ )
+For any integer  $t$  in the range  $-LL_1S \leq t \leq LL_1S$ , we have (compare with exercise 1 of Chapter 1; notice also that there is no loss of generality to assume  $|\Lambda|LL_1S \leq 1$ )
 
-$$\begin{aligned} |x^t - y^t| &\leq |\alpha_{n+1}^t| |1 - e^{t\Lambda}| \leq e^{|t\ell_{n+1}|} |t\Lambda| e^{|t\Lambda|} \\ &\leq eLL_1 S |\Lambda| e^{LL_1 S |\ell_{n+1}|}. \end{aligned}$$
+$$\begin{aligned} |x^t - y^t| &\leq |\alpha_{n+1}^t| |1 - e^{t\Lambda}| \leq e^{|t\ell_{n+1}|} |t\Lambda| e^{|t\Lambda|} \\ &\leq eLL_1S |\Lambda| e^{LL_1S|\ell_{n+1}|}. \end{aligned}$$
 
 Therefore
 
-$$\log |x^t - y^t| \leq \frac{D}{E} LL_1 S \log A + \log(LL_1 S) + 1 - U.$$
+$$\log |x^t - y^t| \leq \frac{D}{E} LL_1S \log A + \log(LL_1S) + 1 - U.$$
 
 We shall bound
 
-$$1 + \log(2LL_1 S) + \frac{D}{E} (n+1) LL_1 S \log A$$
+$$1 + \log(2LL_1S) + \frac{D}{E} (n+1)LL_1S \log A$$
 
-by  $(n+1)DLL_1 S \log A$ . This is allowed by the inequalities  $A \geq e$ ,  $E \geq e$ ,  $D \geq 1$ ,  $n \geq 1$ ,  $S \geq 2$ ,  $L_1 \geq 2$  and  $L \geq 9$ , and the fact that the number  $x = 2eLL_1 S$  is greater than  $72e$ , hence satisfies  $\log x \leq (1/e^2)(e-1)x$ . We deduce
+by  $(n+1)DLL_1S \log A$ . This is allowed by the inequalities  $A \geq e$ ,  $E \geq e$ ,  $D \geq 1$ ,  $n \geq 1$ ,  $S \geq 2$ ,  $L_1 \geq 2$  and  $L \geq 9$ , and the fact that the number  $x = 2eLL_1S$  is greater than  $72e$ , hence satisfies  $\log x \leq (1/e^2)(e-1)x$ . We deduce
 
 $$|\Delta_r - \Delta_n| \leq e^{-LU_3}$$
 
 with
 
-$$U_3 = \frac{U}{L} - L_0 \log(2S) - (n+1)DLL_1 S \log A - \log L + \frac{\log 2}{L}.$$
+$$U_3 = \frac{U}{L} - L_0 \log(2S) - (n+1)DLL_1S \log A - \log L + \frac{\log 2}{L}.$$
 
 *Step four: Conclusion*
 
@@ -2762,7 +2756,7 @@ $$\log(2L) < L_0 \log(3/2), \quad \log(3S) \leq \log(6n) + 2n^2 \log T < (25n^3 
 
 (this is where the assumption  $H \geq D$  is used); therefore
 
-$$\begin{aligned} D \log(2L) + DL_0 \log(2H^{n+1}S) + L_0 &< (n+2)DL_0 \log H + DL_0 \log(3S) \\ &< 25n^3 DL_0 \log H < \frac{1}{12e} T^{2n^2+n+1} \end{aligned}$$
+$$\begin{aligned} D \log(2L) + DL_0 \log(2H^{n+1}S) + L_0 < (n+2)DL_0 \log H + DL_0 \log(3S) \\ < 25n^3 DL_0 \log H < \frac{1}{12e} T^{2n^2+n+1} \end{aligned}$$
 
 because  $T > 10^3 n^3 D \log H$ ; this proves (7.12). We also have
 
@@ -2798,7 +2792,7 @@ $$t_1 \ell_1 + \dots + t_m \ell_m = 0$$
 
 and
 
-$$|t_k| \leq (4e(m-1)D^3)^{m-1} \log H_1 \dots \log H_m / \log H_k$$
+$$|t_k| \leq (4e(m-1)D^3)^{m-1} \log H_1 \cdots \log H_m / \log H_k$$
 
 for  $1 \leq k \leq m$ .
 
@@ -2856,7 +2850,7 @@ $$\log B \geq \log(D \log A);$$
 
 then in the conclusion the factor  $(D \log H)^{2m^3}$  can be replaced by
 
-$$(D^m (\log B)^{2m-1} \log A)^{m^2}.$$
+$$(D^m(\log B)^{2m-1} \log A)^{m^2}.$$
 
 ## 1References
 
@@ -3068,9 +3062,7 @@ $$U = \{(x_1, \dots, x_{d_0}, y_1, \dots, y_{d_1}) \in K^{d_0} \times K^{d_1}; y
 
 and that we have  $V' \subset (\bar{V}' \cap G) \cup U$ . Since  $V'$  is irreducible and not contained in  $U$ , this implies  $V' \subset \bar{V}' \cap G$ , hence  $V' = \bar{V}' \cap G$ . Moreover, let  $V_1, V_2$  be algebraic subsets of  $G$  whose union is  $V' \cap G$ . From the equality  $V' = \bar{V}' \cap G$ , we deduce  $V' = \bar{V}_1 \cup \bar{V}_2$ . Since  $V'$  is irreducible this implies  $V' = \bar{V}_i$  for  $i = 1$  or  $2$ , and therefore  $V' \cap G = V_i$  for the same value of  $i$ . This shows that  $V' \cap G$  is irreducible and proves our assertion.
 
-Let  $V'$  be an algebraic subset of  $K^d$  and let  $V'_1, \dots, V'_s$  be the distinct irreducible components of  $V'$  which meet  $G$ . Define  $V = V' \cap G$  and  $V_i = V'_i \cap G$  for  $i = 1, \dots, s$ . Since any algebraic subset  $V$  of  $G$  arises
-
-in this way, we only have to show that  $V_1, \dots, V_s$  are the distinct irreducible components of  $V$ , that their union is  $V$ , and that  $\bar{V}_1, \dots, \bar{V}_s$  are the distinct irreducible components of  $\bar{V}$ . We first observe that  $V$  is the union of  $V_1, \dots, V_s$  since  $V'$  is the union of its irreducible components. By the fact proven at the beginning,  $V_1, \dots, V_s$  are irreducible and we have  $V'_i = \bar{V}_i$  for  $i = 1, \dots, s$ . Since  $V'_i \not\subset V'_j$  for  $i \neq j$ , this implies  $V_i \not\subset V_j$  for  $i \neq j$ . Therefore  $V_1, \dots, V_s$  are the distinct irreducible components of  $V$ . Finally, since  $V$  is the union of  $V_1, \dots, V_s$ , the set  $\bar{V}$  is the union of  $\bar{V}_1, \dots, \bar{V}_s$ . Since  $\bar{V}_1, \dots, \bar{V}_s$  are distinct irreducible components of  $V'$ , they are all the distinct irreducible components of  $\bar{V}$ .  $\square$ 
+Let  $V'$  be an algebraic subset of  $K^d$  and let  $V'_1, \dots, V'_s$  be the distinct irreducible components of  $V'$  which meet  $G$ . Define  $V = V' \cap G$  and  $V_i = V'_i \cap G$  for  $i = 1, \dots, s$ . Since any algebraic subset  $V$  of  $G$  arises in this way, we only have to show that  $V_1, \dots, V_s$  are the distinct irreducible components of  $V$ , that their union is  $V$ , and that  $\bar{V}_1, \dots, \bar{V}_s$  are the distinct irreducible components of  $\bar{V}$ . We first observe that  $V$  is the union of  $V_1, \dots, V_s$  since  $V'$  is the union of its irreducible components. By the fact proven at the beginning,  $V_1, \dots, V_s$  are irreducible and we have  $V'_i = \bar{V}_i$  for  $i = 1, \dots, s$ . Since  $V'_i \not\subset V'_j$  for  $i \neq j$ , this implies  $V_i \not\subset V_j$  for  $i \neq j$ . Therefore  $V_1, \dots, V_s$  are the distinct irreducible components of  $V$ . Finally, since  $V$  is the union of  $V_1, \dots, V_s$ , the set  $\bar{V}$  is the union of  $\bar{V}_1, \dots, \bar{V}_s$ . Since  $\bar{V}_1, \dots, \bar{V}_s$  are distinct irreducible components of  $V'$ , they are all the distinct irreducible components of  $\bar{V}$ .  $\square$
 
 **Remark.** The proof of this lemma rests on the fact that  $G$  is the complement of an algebraic subset  $U$  of  $K^d$ . A similar result holds in general for the algebraic subsets of any *quasi-affine algebraic subvariety* of  $K^d$  (see Chapter 1, §1 of [H]).
 
@@ -3116,7 +3108,7 @@ $$\mathcal{H}(E; D_0, D_1) = \text{Card}(E/H)\mathcal{H}(H; D_0, D_1).$$
 
 $$E = \{g \in G; g + V \subset X\}.$$
 
-*Then  $E$  is an algebraic subset of  $G$ . Moreover, if  $X$  is defined by polynomials of bidegree  $\leq (D_0, D_1)$ , then  $E$  is also defined by polynomials of bidegree  $\leq (D_0, D_1)$ .*
+*Then  $E$  is an algebraic subset of  $G$ . Moreover, if  $X$  is defineined by polynomials of bidegree  $\leq (D_0, D_1)$ , then  $E$  is also defined by polynomials of bidegree  $\leq (D_0, D_1)$ .*
 
 *Proof.* Let  $\{P_\alpha\}_{\alpha \in I}$  be a family of polynomials whose set of common zeroes in  $G$  is  $X$ . We have
 
@@ -3242,9 +3234,9 @@ $$\text{Card}(E/H) \geq \text{Card}((\Sigma + H)/H).$$
 
 **Hint.** For all fields  $K$  and all subgroups  $\Phi$  of  $\mathbb{Z}^{d_1}$ , define  $G(K) = K^{d_0} \times (K^*)^{d_1}$  and
 
-$$T_\Phi(K) = \{(y_1, \dots, y_{d_1}) \in (K^*)^{d_1} ; y_1^{\varphi_1} \cdots y_{d_1}^{\varphi_{d_1}} = 1 \text{ for all } \varphi = (\varphi_1, \dots, \varphi_{d_1}) \in \Phi\}.$$
+$$T_{\Phi}(K) = \{(y_1, \dots, y_{d_1}) \in (K^*)^{d_1} ; y_1^{\varphi_1} \cdots y_{d_1}^{\varphi_{d_1}} = 1 \text{ for all } \varphi = (\varphi_1, \dots, \varphi_{d_1}) \in \Phi\}.$$
 
-Now, fix a field  $K$  of characteristic zero and denote by  $\bar{K}$  its algebraic closure. Assume that there exists a non-zero polynomial  $P \in K[\underline{X}, \underline{Y}]$  of bidegree  $\leq (D_0, D_1)$  which vanishes at each point of  $\Sigma[d]$  where  $\Sigma$  is a finite subset of  $G(K)$  containing 0. Since  $P$  belongs to  $\bar{K}[\underline{X}, \underline{Y}]$  and since  $\Sigma$  is contained in  $G(\bar{K})$ , we know that there exist a vector subspace  $V$  of  $\bar{K}^{d_0}$  of dimension  $\delta_0 \geq 0$  and a subgroup  $\Phi$  of  $\mathbb{Z}^{d_1}$  of rank  $d_1 - \delta_1$  with  $\delta = \delta_0 + \delta_1 < d$  such that the subgroup  $H = V \times T_\Phi(\bar{K})$  of  $G(\bar{K})$  satisfies
+Now, fix a field  $K$  of characteristic zero and denote by  $\bar{K}$  its algebraic closure. Assume that there exists a non-zero polynomial  $P \in K[\underline{X}, \underline{Y}]$  of bidegree  $\leq (D_0, D_1)$  which vanishes at each point of  $\Sigma[d]$  where  $\Sigma$  is a finite subset of  $G(K)$  containing 0. Since  $P$  belongs to  $\bar{K}[\underline{X}, \underline{Y}]$  and since  $\Sigma$  is contained in  $G(\bar{K})$ , we know that there exist a vector subspace  $V$  of  $\bar{K}^{d_0}$  of dimension  $\delta_0 \geq 0$  and a subgroup  $\Phi$  of  $\mathbb{Z}^{d_1}$  of rank  $d_1 - \delta_1$  with  $\delta = \delta_0 + \delta_1 < d$  such that the subgroup  $H = V \times T_{\Phi}(\bar{K})$  of  $G(\bar{K})$  satisfies
 
 $$\frac{\delta!}{\delta_0!\delta_1!} \text{Card}((\Sigma + H)/H) \leq \frac{d!}{d_0!d_1!} D_0^{d_0-\delta_0} D_1^{d_1-\delta_1}.$$
 
@@ -3252,7 +3244,7 @@ Show that
 
 $$\text{Card}((\Sigma + H)/H) = \text{Card}((\Sigma + H')/H')$$
 
-where  $H'$  is the subgroup  $(V \cap K^{d_0}) \times T_\Phi(K)$  of  $G(K)$ .
+where  $H'$  is the subgroup  $(V \cap K^{d_0}) \times T_{\Phi}(K)$  of  $G(K)$ .
 
 **2.** Let  $H$  be an algebraic subgroup of  $G$ . Show that exactly one of the irreducible components of  $H$  is an algebraic subgroup  $H'$  of  $G$  and that the others are translates of  $H'$ . Deduce from this that  $H$  is equidimensional.
 
@@ -3521,7 +3513,7 @@ The transcendence argument is given in section 2, where a more precise result th
 
 **1** Construction of a non-zero determinant Let  $K$  be a field of zero characteristic,  $\alpha_1, \dots, \alpha_{n+1}$  be non-zero elements of  $K$ ,  $\beta_1, \dots, \beta_n$  be elements of  $K$ , and  $L_0, L_1, S_1, \dots, S_{n+1}$  be positive integers. Like in Chapter 3 (§6), we denote by  $\mathbb{Z}^{n+1}(\underline{S})$  the set of  $\underline{s} = (s_1, \dots, s_{n+1}) \in \mathbb{Z}^{n+1}$  which satisfy  $|s_i| < S_i$ , ( $1 \leq i \leq n+1$ ).
 
-Let  $\mathcal{V}$  be a vector subspace of  $K^{n+1}$  which contains the point  $(\beta_1, \dots, \beta_n, -1)$ . We denote by  $d+1$  the dimension of  $\mathcal{V}$ , by  $\sigma_{\mathcal{V}}$  the canonical map from  $K^{n+1}$  onto  $K^{n+1}/\mathcal{V}$ , by  $(e_1, \dots, e_{n+1})$  the canonical basis of  $K^{n+1}$ , and we assume that  $\sigma_{\mathcal{V}}(e_1), \dots, \sigma_{\mathcal{V}}(e_{n-d})$  is a basis of  $K^{n+1}/\mathcal{V}$ . This means that if  $z = (z_1, \dots, z_{n+1}) \in \mathcal{V}$  satisfies  $z_{n-d+1} = \dots = z_{n+1} = 0$ , then  $z = 0$ .
+Let  $\mathcal{V}$  be a vector subspace of  $K^{n+1}$  which contains the point  $(\beta_1, \dots, \beta_n, -1)$ . We denote by  $d+1$  the dimension of  $\mathcal{V}$ , by  $\sigma_{\mathcal{V}}$  the canonical map from  $K^{n+1}$  onto  $K^{n+1}/\mathcal{V}$ , by  $(e_1, \dots, e_{n+1})$  the canonical basis of  $K^{n+1}$ , and we assume that  $\sigma_{\mathcal{V}}(e_1), \dots, \sigma_{\mathcal{V}}(e_{n-1})$  is a basis of  $K^{n+1}/\mathcal{V}$ . This means that if  $z = (z_1, \dots, z_{n+1}) \in \mathcal{V}$  satisfies  $z_{n-d+1} = \dots = z_{n+1} = 0$ , then  $z = 0$ .
 
 We consider the following matrix
 
@@ -3533,11 +3525,11 @@ We show that the zero estimate of Chapter 8 gives the following result:
 
 **Proposition 10.2.** – Assume that each  $S_i$  is a multiple of  $2(n+1)$ , and define  $S'_i = S_i/2(n+1)$ . Assume also that the parameters  $L_0, L_1$  and  $S'_1, \dots, S'_{n+1}$  satisfy
 
-$$2^n S'_1 \cdots S'_{n+1} \geq (n+1)L_0^n L_1 \quad \text{and} \quad S'_i \geq n+1, \quad L_0 \geq 4S'_i, \quad (1 \leq i \leq n+1).$$
+$$2^n S'_1 \cdots S'_{n+1} \geq (n+1) L_0^n L_1 \quad \text{and} \quad S'_i \geq n+1, \quad L_0 \geq 4S'_i, \quad (1 \leq i \leq n+1).$$
 
-Assume further that for all  $s \in \mathbb{Z}$  with  $0 < s < 4S'_{n+1} - 3$ , we have  $(s\beta_1, \dots, s\beta_n, -s) \notin \mathbb{Z}^{n+1}(4S'_n - 3)$ . Finally, assume that
+Assume further that for all  $s \in \mathbb{Z}$  with  $0 < s < 4S'_{n+1} - 3$ , we have  $(s\beta_1, \dots, s\beta_n, -s) \notin \mathbb{Z}^{n+1}(4\underline{S'} - 3)$ . Finally, assume that
 
-$$\text{Card}\left((\mathbb{Z}^{n+1}(\underline{S}') + \mathcal{V})/\mathcal{V}\right) \leq \frac{n+1}{d+1}L_0^{n-d},$$
+$$\text{Card}\left((\mathbb{Z}^{n+1}(\underline{S'}) + \mathcal{V})/\mathcal{V}\right) \leq \frac{n+1}{d+1} L_0^{n-d},$$
 
 and that there is no subspace of smaller dimension satisfying this inequality. Then the matrix  $\mathcal{M}_{+\nabla}$  is of rank  $L^{(d)}$ .
 
@@ -3545,7 +3537,7 @@ The proof of this Proposition requires some preparation.
 
 **Lemma 10.3.** – Let  $\mathcal{C}$  be a finite set and  $f : \mathcal{C} \rightarrow \mathcal{C}'$  be a mapping. Then
 
-$$\text{Card}\mathcal{C} = \sum_{u \in f(\mathcal{C})} \text{Card}f^{-1}(u).$$
+$$\text{Card}\mathcal{C} = \sum_{u \in f(\mathcal{C})} \text{Card} f^{-1}(u).$$
 
 *Proof.* The map  $f$  induces on  $\mathcal{C}$  an equivalence relation with  $\text{Card} f(\mathcal{C})$  classes, namely
 
@@ -3555,7 +3547,7 @@ $$\{f^{-1}(u); u \in f(\mathcal{C})\}.$$
 
 From lemma 10.3 one deduces
 
-$$\text{Card}f(\mathcal{C}) \min_{u \in f(\mathcal{C})} \text{Card}f^{-1}(u) \leq \text{Card}\mathcal{C} \leq \text{Card}f(\mathcal{C}) \max_{u \in f(\mathcal{C})} \text{Card}f^{-1}(u).$$
+$$\text{Card} f(\mathcal{C}) \min_{u \in f(\mathcal{C})} \text{Card} f^{-1}(u) \leq \text{Card} \mathcal{C} \leq \text{Card} f(\mathcal{C}) \max_{u \in f(\mathcal{C})} \text{Card} f^{-1}(u).$$
 
 The lower bound was already used in the proof of lemma 7.5. We consider here the upper bound. When  $\psi : G_1 \rightarrow G_2$  is a homomorphism of  $\mathbb{Z}$ -modules and  $\mathcal{C}$  a finite subset of  $G_1$ , if we define  $\underline{\mathcal{C}} = \{\lambda - \lambda'; \lambda \in \mathcal{C}, \lambda' \in \mathcal{C}\}$ , then
 
@@ -3563,9 +3555,9 @@ $$\text{Card} \psi(\mathcal{C}) \cdot \text{Card}(\underline{\mathcal{C}} \cap \
 
 Indeed, one applies lemma 10.3 to the restriction  $f : \mathcal{C} \rightarrow \psi(\mathcal{C})$  of  $\psi$  to  $\mathcal{C}$ ; if  $\lambda^{(1)}, \dots, \lambda^{(t)}$  are distinct elements in the same class  $f^{-1}(u)$ , then  $0, \lambda^{(2)} - \lambda^{(1)}, \dots, \lambda^{(t)} - \lambda^{(1)}$  are distinct elements in  $\underline{\mathcal{C}} \cap \ker \psi$ .
 
-For instance take  $G_1 = \mathbb{Z}^{n+1}$ ,  $\mathcal{C} = \mathbb{Z}^{n+1}(\underline{S}')$ , and  $\psi$  is the restriction to  $\mathbb{Z}^{n+1}$  of the canonical map  $\mathbb{C}^{n+1} \rightarrow \mathbb{C}^{n+1}/\mathcal{V}$ ; since  $\underline{\mathcal{C}}$  is contained in  $\mathbb{Z}^{n+1}(2\underline{S}' - 1)$ , we deduce
+For instance take  $G_1 = \mathbb{Z}^{n+1}$ ,  $\mathcal{C} = \mathbb{Z}^{n+1}(\underline{S'})$ , and  $\psi$  is the restriction to  $\mathbb{Z}^{n+1}$  of the canonical map  $\mathbb{C}^{n+1} \rightarrow \mathbb{C}^{n+1}/\mathcal{V}$ ; since  $\underline{\mathcal{C}}$  is contained in  $\mathbb{Z}^{n+1}(2\underline{S'} - 1)$ , we deduce
 
-$$\text{Card}\left((\mathbb{Z}^{n+1}(\underline{S}') + \mathcal{V})/\mathcal{V}\right) \text{Card}(\mathcal{V} \cap \mathbb{Z}^{n+1}(2\underline{S}' - 1)) \geq (2S'_1 - 1) \cdots (2S'_{n+1} - 1).$$
+$$\text{Card}\left((\mathbb{Z}^{n+1}(\underline{S'}) + \mathcal{V})/\mathcal{V}\right) \text{Card}(\mathcal{V} \cap \mathbb{Z}^{n+1}(2\underline{S'} - 1)) \geq (2S'_1 - 1) \cdots (2S'_{n+1} - 1).$$
 
 Here is another simple consequence of lemma 10.3.
 
@@ -3585,11 +3577,11 @@ $$\frac{(\text{Card} G(\underline{S}))}{2 \max_{1 \leq i \leq n+1} S_i}.$$
 
 $$\psi : \begin{array}{ccc} \mathbb{Z}^{n+1} & \longrightarrow & K^*/K_{\text{tors}}^* \\ (s_1, \dots, s_{n+1}) & \longmapsto & \alpha_1^{s_1} \cdots \alpha_{n+1}^{s_{n+1}} \end{array}$$
 
-has a kernel which is a subgroup of  $\mathbb{Z}^{n+1}$  of rank 1; this kernel is of the form  $\mathbb{Z}_{\underline{a}}$  with  $\underline{a} = (a_1, \dots, a_{n+1}) \in \mathbb{Z}^{n+1}$ ; we apply lemma 10.3 with  $\mathcal{C} = G(\underline{S})$ ,  $\mathcal{C}' = K^*/K_{\text{tors}}^*$ , and  $f$  is the restriction of  $\psi$  to  $\mathcal{C}$ . Let  $u = f(\underline{s}^0) \in f(\mathcal{C})$  be such that  $\text{Card } f^{-1}(u)$  is maximal :
+has a kernel which is a subgroup of  $\mathbb{Z}^{n+1}$  of rank 1; this kernel is of the form  $\mathbb{Z}\underline{a}$  with  $\underline{a} = (a_1, \dots, a_{n+1}) \in \mathbb{Z}^{n+1}$ ; we apply lemma 10.3 with  $\mathcal{C} = G(\underline{S})$ ,  $\mathcal{C}' = K^*/K_{\text{tors}}^*$ , and  $f$  is the restriction of  $\psi$  to  $\mathcal{C}$ . Let  $u = f(\underline{s}^0) \in f(\mathcal{C})$  be such that  $\text{Card } f^{-1}(u)$  is maximal :
 
 $$\text{Card } \mathcal{C} \leq \text{Card } f(\mathcal{C}) \text{Card } f^{-1}(u).$$
 
-For each  $\underline{s} \in f^{-1}(u)$ , there exists  $\lambda_{\underline{s}} \in \mathbb{Z}$  with  $\underline{s} - \underline{s}^0 = \lambda_{\underline{s}} \underline{a}$ . Let  $i \in \{1, \dots, n+1\}$  be such that  $a_i \neq 0$ ; then all the  $\lambda_{\underline{s}} = (s_i - s_i^0)/a_i$  belong to an interval of length  $\leq (2S_i - 2)/|a_i| \leq 2S_i - 2$ , and therefore  $\text{Card } f^{-1}(u) \leq 2S_i - 1 < 2S_i$ .  $\square$ 
+For each  $\underline{s} \in f^{-1}(u)$ , there exists  $\lambda_{\underline{s}} \in \mathbb{Z}$  with  $\underline{s} - \underline{s}^0 = \lambda_{\underline{s}}\underline{a}$ . Let  $i \in \{1, \dots, n+1\}$  be such that  $a_i \neq 0$ ; then all the  $\lambda_{\underline{s}} = (s_i - s_i^0)/a_i$  belong to an interval of length  $\leq (2S_i - 2)/|a_i| \leq 2S_i - 2$ , and therefore  $\text{Card } f^{-1}(u) \leq 2S_i - 1 < 2S_i$ .  $\square$ 
 
 *Proof of Proposition 10.2.* Assume that the rank of  $\mathcal{M}_{+\nabla}$  is less than  $L^{(d)}$ : there exists a non-zero polynomial in  $K[X_{n-d+1}, \dots, X_n, Y]$ , of total degree  $\leq L_0$  in  $X_{n-d+1}, \dots, X_n$  and of degree  $\leq L_1$  in  $Y$  which vanishes on the set  $\Sigma[d+1]$ , where
 
@@ -3601,7 +3593,7 @@ $$(\delta + 1)\text{Card}\left((\Sigma + (\mathcal{W}_1 \times K^*))/(\mathcal{W
 
 or
 
-$$\text{Card}\left((\Sigma + (\mathcal{W}_1 \times T_\Phi))/(\mathcal{W}_1 \times T_\Phi)\right) \leq (d+1)L_0^{d-\delta} L_1 \quad \text{and} \quad \Phi \neq 0.$$
+$$\text{Card}\left((\Sigma + (\mathcal{W}_1 \times T_\Phi))/(\mathcal{W}_1 \times T_\Phi)\right) \leq (d+1)L_0^{d-\delta}L_1 \quad \text{and} \quad \Phi \neq 0.$$
 
 We are going to prove firstly  $\mathcal{W}_1 \neq 0$ , secondly  $\Phi = 0$ .
 
@@ -3986,11 +3978,11 @@ $$f_{\underline{\lambda}}(z) = z_0^{\lambda_0} \dots z_n^{\lambda_n} \exp\{\lamb
 
 then
 
-$$\left(\frac{\partial}{\partial z_0}\right)^t f_{\underline{\lambda}}(z) = \sum_{\tau=0}^{\min\{t, \lambda_0\}} \frac{t!}{\tau!(t-\tau)!} \frac{\lambda_0!}{(\lambda_0-\tau)!} \lambda_{n+1}^{t-\tau} z_0^{\lambda_0-\tau} z_1^{\lambda_1} \cdots z_n^{\lambda_n} \exp\{\lambda_{n+1}(z_0 + \ell_1 z_1 + \cdots + \ell_n z_n)\}.$$
+$$\left(\frac{\partial}{\partial z_0}\right)^t f_{\underline{\lambda}}(z) = \sum_{\tau=0}^{\min\{t, \lambda_0\}} \frac{t!}{\tau!(t-\tau)!} \frac{\lambda_0!}{(\lambda_0 - \tau)!} \lambda_{n+1}^{t-\tau} z_0^{\lambda_0 - \tau} z_1^{\lambda_1} \cdots z_n^{\lambda_n} \exp\{\lambda_{n+1}(z_0 + \ell_1 z_1 + \cdots + \ell_n z_n)\}.$$
 
 Hence, for  $\underline{s} \in \mathbb{Z}^{n+1}$ ,  $t \in \mathbb{N}$  and  $\underline{\lambda} \in \mathbb{N}^{n+2}$ , we have
 
-$$\left(\frac{\partial}{\partial z_0}\right)^t f_{\underline{\lambda}}(\xi_{\underline{s}}) = \sum_{\tau=0}^{\min\{t, \lambda_0\}} \frac{t!}{\tau!(t-\tau)!} \frac{\lambda_0!}{(\lambda_0-\tau)!} \lambda_{n+1}^{t-\tau} (s_{n+1} \beta_0)^{\lambda_0-\tau} \prod_{i=1}^n (s_i + s_{n+1} \beta_i)^{\lambda_i} \prod_{i=1}^{n+1} \alpha_i^{\lambda_{n+1} s_i}.$$
+$$\left(\frac{\partial}{\partial z_0}\right)^t f_{\underline{\lambda}}(\xi_{\underline{s}}) = \sum_{\tau=0}^{\min\{t, \lambda_0\}} \frac{t!}{\tau!(t-\tau)!} \frac{\lambda_0!}{(\lambda_0 - \tau)!} \lambda_{n+1}^{t-\tau} (s_{n+1} \beta_0)^{\lambda_0 - \tau} \prod_{i=1}^n (s_i + s_{n+1} \beta_i)^{\lambda_i} \prod_{i=1}^{n+1} \alpha_i^{\lambda_{n+1} s_i}.$$
 
 These numbers are algebraic, by our assumptions (we have written  $\alpha_i$  for  $\exp(\ell_i)$ , as usual). The sketch of proof is now clear: we write a matrix whose entries are these algebraic numbers, we select any determinant of maximal size, we estimate from above the absolute value of this interpolation determinant, and thanks to Liouville's inequality, we deduce that this determinant vanishes. This provides a non-trivial upper bound for the rank of the matrix; a zero estimate implies the desired linear dependence condition on  $1, \beta_1, \dots, \beta_n$ .
 
@@ -4284,9 +4276,7 @@ $$\frac{1}{L} \log |\Delta| = \frac{1}{L} \log |\Psi(1)| \leq -\frac{18}{17} L^{
 
 From the relation
 
-$$\left( \frac{\partial}{\partial z_0} \right)^t f_{\underline{\lambda}}(z\xi_{\underline{s}}) = \sum_{\tau=0}^{\min\{t, \lambda_0\}} \frac{t!}{\tau!(t-\tau)!} \frac{\lambda_0!}{(\lambda_0-\tau)!} \lambda_{n+1}^{t-\tau} (s_{n+1}\beta_0)^{\lambda_0-\tau}$$
-
-$$z^{\lambda_0+\dots+\lambda_n-\tau} \prod_{i=1}^n (s_i + s_{n+1}\beta_i)^{\lambda_i} \prod_{i=1}^{n+1} e^{\lambda_{n+1}\ell_i s_i z}$$
+$$\left( \frac{\partial}{\partial z_0} \right)^t f_{\underline{\lambda}}(z\xi_{\underline{s}^{(\mu)}}) = \sum_{\tau=0}^{\min\{t, \lambda_0\}} \frac{t!}{\tau!(t-\tau)!} \frac{\lambda_0!}{(\lambda_0-\tau)!} \lambda_{n+1}^{t-\tau} (s_{n+1}\beta_0)^{\lambda_0-\tau} z^{\lambda_0+\dots+\lambda_n-\tau} \prod_{i=1}^n (s_i + s_{n+1}\beta_i)^{\lambda_i} \prod_{i=1}^{n+1} e^{\lambda_{n+1}\ell_i s_i z}$$
 
 we deduce, for  $|z| \leq e^{18}$  and all  $\underline{\lambda}$ ,  $\mu$ ,
 
@@ -4494,9 +4484,7 @@ $$U = 2^{6m+32} m^{3m+6} D^{m+2} (1 + \log D) (\log B + \log D) \log A_1 \cdots 
 
 The results in [P-W1] and [W5] include another parameter  $E$  (compare with Proposition 7.7 and Theorem 10.5) which makes the result slightly more complicated, but which is important in many applications. In the case  $m = 2$ , better constants have already been derived from Schneider's method in [Mi-W1,2,3]. By the way, A.W. Glass told me that Tahei Okada went through all details in [Mi-W2]; he pointed out a few minor corrections which should be made in the arguments, but do not invalidate the final result. This result is now superseded by [Mi-W3], and more seriously by [La].
 
-There is an extensive literature on the so-called  $p$ -adic case; we refer to van der Poorten's survey [vdP], as well as Yu Kunrui's papers [Yu]; these works deal with Baker's method. Schneider's method in the  $p$ -adic
-
-case has been worked out by Dong Pingping [Dpp1,2,3,4], who derives also estimates for simultaneous linear relations. As suggested in §1 above, in the complex case also it is possible to derive stronger estimates for several independent linear combinations of logarithms (see [P-W2] for Baker's method).
+There is an extensive literature on the so-called  $p$ -adic case; we refer to van der Poorten's survey [vdP], as well as Yu Kunrui's papers [Yu]; these works deal with Baker's method. Schneider's method in the  $p$ -adic case has been worked out by Dong Pingping [Dpp1,2,3,4], who derives also estimates for simultaneous linear relations. As suggested in §1 above, in the complex case also it is possible to derive stronger estimates for several independent linear combinations of logarithms (see [P-W2] for Baker's method).
 
 Another quite different direction which leads very sharp estimates from below for linear combinations of logarithms is related with Padé approximation and with Siegel's  $G$ -functions. We quote only one such example due to G. Rhin, involving numerical computations by E. Dubois and Ph. Toffin [Rh]: for rational integers  $b_0, b_1, b_2$  with  $B = \max\{|b_1|, |b_2|\} \geq 2$ ,
 
@@ -4638,9 +4626,7 @@ $$\begin{pmatrix} \lambda_{11} \\ \lambda_{21} \end{pmatrix}, \quad \begin{pmatr
 
 belong to a vector subspace of  $\mathbb{C}^2$  of dimension 1; the six exponentials theorem says that this can happen only when the quotients  $\lambda_{1j}/\lambda_{2j}$  are rational numbers, which means that the subspace containing the three vectors is spanned by a rational vector  $(b_1, b_2) \in \mathbb{Q}^2$ .
 
-Michel Emsalem has noticed that this result can be extended to higher dimension thanks to the so-called *theorem of the linear subgroup*; we do not state this theorem in full generality (see [R1-4], [W1-2], [R-W]), but only the simplest consequences. Let  $\mathcal{V}$  be a hyperplane of  $\mathbb{C}^d$ ; the intersection  $\mathcal{V} \cap \mathcal{L}^d$  is a vector space
-
-over  $\mathbb{Q}$ ; if  $\mathcal{V}$  contains a non-zero rational point  $(b_1, \dots, b_d) \in \mathbb{Q}^d$ , then this  $\mathbb{Q}$ -vector space  $\mathcal{V} \cap \mathcal{L}^d$  contains all the points  $(b_1\lambda, \dots, b_d\lambda)$ , for  $\lambda \in \mathcal{L}$ ; therefore it is of infinite dimension. The result of M. Emsalem [E] is that the converse is true: if  $\mathcal{V}$  is a hyperplane of  $\mathbb{C}^d$  for which  $\mathcal{V} \cap \mathbb{Q}^d = 0$ , then  $\mathcal{V} \cap \mathcal{L}^d$  is a  $\mathbb{Q}$ -vector space of finite dimension, and this dimension is  $\leq d(d-1)$ . For  $d=2$  this is just the six exponentials theorem.
+Michel Emsalem has noticed that this result can be extended to higher dimension thanks to the so-called *theorem of the linear subgroup*; we do not state this theorem in full generality (see [R1-4], [W1-2], [R-W]), but only the simplest consequences. Let  $\mathcal{V}$  be a hyperplane of  $\mathbb{C}^d$ ; the intersection  $\mathcal{V} \cap \mathcal{L}^d$  is a vector space over  $\mathbb{Q}$ ; if  $\mathcal{V}$  contains a non-zero rational point  $(b_1, \dots, b_d) \in \mathbb{Q}^d$ , then this  $\mathbb{Q}$ -vector space  $\mathcal{V} \cap \mathcal{L}^d$  contains all the points  $(b_1\lambda, \dots, b_d\lambda)$ , for  $\lambda \in \mathcal{L}$ ; therefore it is of infinite dimension. The result of M. Emsalem [E] is that the converse is true: if  $\mathcal{V}$  is a hyperplane of  $\mathbb{C}^d$  for which  $\mathcal{V} \cap \mathbb{Q}^d = 0$ , then  $\mathcal{V} \cap \mathcal{L}^d$  is a  $\mathbb{Q}$ -vector space of finite dimension, and this dimension is  $\leq d(d-1)$ . For  $d=2$  this is just the six exponentials theorem.
 
 A connection with Baker's theorem arises in two different ways, corresponding to the point of view of either Gel'fond-Baker or Schneider. Let us start with Schneider's approach: instead of working with points whose coordinates are logarithms of algebraic numbers, we take points whose coordinates are either algebraic numbers, or logarithms of algebraic numbers. When  $d_0$  and  $d_1$  are two non-negative integers with  $d = d_0 + d_1 > 0$ , we denote by  $\Lambda_{d_0, d_1}$  the product  $\overline{Q}^{d_0} \times \mathcal{L}^{d_1}$ . Emsalem's result (which corresponds to  $d_0 = 0$ ,  $d = d_1$ ) can be extended as follows: let  $\mathcal{V}$  be a vector subspace of the product  $\mathbb{C}^d = \mathbb{C}^{d_0} \times \mathbb{C}^{d_1}$ , satisfying
 
@@ -4809,9 +4795,7 @@ One can formulate an explicit version of Schanuel’s conjecture; it has been po
 
 $$|s_1 x_1 + \dots + s_m x_m| > S^{-\kappa}.$$
 
-Let  $d$  be a positive integer. Then there exists a constant  $C > 0$ , depending on  $x_1, \dots, x_m$  and  $d$  (and also on  $\kappa$ ) such that, for all  $P_1, \dots, P_{m+1}$  polynomials in  $\mathbb{Z}[X_1, \dots, X_m, Y_1, \dots, Y_m]$  of degree  $\leq d$  generating an
-
-ideal of rank  $m+1$ , if  $H_j \geq e$  is an upper bound for the absolute values of the coefficients of  $P_j$ , ( $1 \leq j \leq m$ ), then
+Let  $d$  be a positive integer. Then there exists a constant  $C > 0$ , depending on  $x_1, \dots, x_m$  and  $d$  (and also on  $\kappa$ ) such that, for all  $P_1, \dots, P_{m+1}$  polynomials in  $\mathbb{Z}[X_1, \dots, X_m, Y_1, \dots, Y_m]$  of degree  $\leq d$  generating an ideal of rank  $m+1$ , if  $H_j \geq e$  is an upper bound for the absolute values of the coefficients of  $P_j$ , ( $1 \leq j \leq m$ ), then
 
 $$\sum_{j=1}^{m+1} |P_j(x_1, \dots, x_m, e^{x_1}, \dots, e^{x_m})| \cdot H_j^C \geq 1/C.$$
 
@@ -5019,7 +5003,7 @@ where  $(b_1, \dots, b_{N'})$  denotes a sequence of  $N'$  integers between 0 a
 
 $$-\max(\beta) + \min(\beta) \leq \sigma \leq \max(\beta) - \min(\beta).$$
 
-The substitution  $b_\nu \mapsto R-1 - b_\nu$  shows that
+The substitution  $b_\nu \mapsto R-1-b_\nu$  shows that
 
 $$\begin{aligned} \max(\beta) + \min(\beta) &= (R-1) \sum_{\nu=1}^{N'} \left( \left[ \frac{\nu-1}{K} \right] + 1 \right) \\ &= \frac{1}{8}(R-1)K(L^2-1), \end{aligned}$$
 
@@ -5127,7 +5111,7 @@ Now proposition 4.1 from [3] tells us that the assumptions of the lemma cannot b
 
 From now on, we begin the proof of Theorem 3. So we have five parameters  $K, L, R_1, R_2, S_1, S_2$  satisfying (1) and integers  $b_1 \geq 1, b_2 \geq 1$  which are almost linearly independent in the sense that the numbers  $rb_2 + sb_1$ ,  $(0 \leq r \leq R-1, 0 \leq s \leq S-1)$  are pairwise distinct. By lemma 4, the matrix  $A$  associated to this set of data, is of maximal rank  $N := KL$ . Let  $\Delta$  be a non-zero minor of order  $N \times N$  from the matrix  $A$ . For a suitable ordering on the set of columns contained in  $\Delta$ , we can write
 
-$$\Delta = \det \left( \binom{r_j b_2 + s_j b_1}{k_i} \alpha_1^{\ell_i r_j} \alpha_2^{\ell_i s_j} \right)_{1 \leq i, j \leq N}.$$
+$$\Delta = \det \left( \binom{rjb_2 + sjb_1}{k_i} \alpha_1^{\ell_i r_j} \alpha_2^{\ell_i s_j} \right)_{1 \leq i, j \leq N}.$$
 
 The aim of this section is to prove the following lower bound for  $|\Delta|$ .
 
@@ -5271,7 +5255,7 @@ $$|\Delta| \leq \alpha_1^{M_1} \alpha_2^{M_2} 2^N \rho^{-(N^2-N)/2} \max_I \max_
 
 Then lemma 6 is an immediate consequence of the following upper bound
 
-**Lemma 7.** For each subset  $I \subseteq \{1, \dots, N\}$  and each complex number  $x$ , we have
+**Lemma 7.** *For each subset  $I \subseteq \{1, \dots, N\}$  and each complex number  $x$ , we have*
 
 $$|\Phi_I(x)| \leq N! \left( \frac{|x|b}{2} \right)^{(K-1)N/2} \alpha_1^{|x|G_1} \alpha_2^{|x|G_2}.$$
 
@@ -5293,7 +5277,7 @@ $$|z_j| \leq \frac{(R-1) + \beta(S-1)}{2}, \quad (1 \leq j \leq N),$$
 
 so that
 
-$$\begin{aligned} \prod_{i=1}^N \frac{|b_2 x z_{\sigma(i)}|^{k_i}}{k_i!} &\leq \left( \frac{b_2 |x| ((R-1) + \beta(S-1))}{2} \right)^{(K-1)N/2} \left( \prod_{k=1}^{K-1} k! \right)^{-L} \\ &= \left( \frac{|x|b}{2} \right)^{(K-1)N/2}. \end{aligned}$$
+$$\begin{aligned} \prod_{i=1}^N \frac{|b_2 x z_{\sigma(i)}|^{k_i}}{k_i!} &\leq \left( \frac{b_2 |x|((R-1) + \beta(S-1))}{2} \right)^{(K-1)N/2} \left( \prod_{k=1}^{K-1} k! \right)^{-L} \\ &= \left( \frac{|x|b}{2} \right)^{(K-1)N/2}. \end{aligned}$$
 
 **Remark.** The determinant  $\Delta$  is nothing else that the interpolation determinant of the  $N$  functions in two variables  $x, y$ 
 
@@ -5407,7 +5391,13 @@ $$(x - 0.04)y < [xy] \leq xy,$$
 
 which are true for any real numbers  $x \geq 0$  and  $y \geq 25$ , we easily check that for  $B \geq 25$ , we have
 
-$$\begin{aligned} R &\leq 11.633 D^2 B \log a_2 \\ S &\leq 11.633 D^2 B \log a_1 \\ \gamma &\leq 2.578 \\ g &\leq 0.218 \end{aligned}$$
+$$R \leq 11.633 D^2 B \log a_2$$
+
+$$S \leq 11.633 D^2 B \log a_1$$
+
+$$\gamma \leq 2.578$$
+
+$$g \leq 0.218$$
 
 (note that the third term from the definition of  $g$  in Theorem 3, is bounded by  $10^{-4}$ ). The lemma 8 gives us the upper bounds
 
@@ -5448,9 +5438,9 @@ $$\log |\Lambda| \geq -87D^4B^2 \log a_1 \log a_2.$$
 ## References
 
 - [1] J. Dieudonné. – Calcul infinitésimal ; Collection méthodes Paris, (1968).
-- [2] M. Mignotte and M. Waldschmidt. – Linear forms in two logarithms and Schneider's method; Math. Annalen, **231** (1978), 231-237.
-- [3] M. Mignotte and M. Waldschmidt. – Linear forms in two logarithms and Schneider's method II; Acta Arithmetica, **53** (1989), 250-287.
-- [4] M. Mignotte and M. Waldschmidt. – Linear forms in two logarithms and Schneider's method III; Ann. Fac. Sc. Toulouse, **97** (1989), 43-75.
+- [2] M. Mignotte and M. Waldschmidt. – Linear forms in two logarithms and Schneider’s method; Math. Annalen, **231** (1978), 231-237.
+- [3] M. Mignotte and M. Waldschmidt. – Linear forms in two logarithms and Schneider’s method II; Acta Arithmetica, **53** (1989), 250-287.
+- [4] M. Mignotte and M. Waldschmidt. – Linear forms in two logarithms and Schneider’s method III; Ann. Fac. Sc. Toulouse, **97** (1989), 43-75.
 
 **Notations**
 

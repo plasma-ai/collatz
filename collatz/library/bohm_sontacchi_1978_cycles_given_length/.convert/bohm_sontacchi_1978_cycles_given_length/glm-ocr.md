@@ -17,7 +17,7 @@ http://www.bdim.eu/
 
 Teoria dei numeri. — On the existence of cycles of given length in integer sequences like $x_{n+1} = x_n/2$ if $x_n$ even, and $x_{n+1} = 3x_n + 1$ otherwise (*). Nota di CORRADO BÖHM e GIOVANNA SONTACCHI, presentata (**) dal Corrisp. B. DE FINETTI.
 
-RIASSUNTO. — Fino ad ora non è stato possibile provare la validità della seguente nota congettura: dato un qualsiasi intero positivo $x_0$, la sequenza relativa ad esso definita nel titolo contiene il valore 1. Un primo passo in direzione della dimostrazione della validità della congettura potrebbe consistere nello stabilire che non esiste nessun ciclo eccetto 1, 4, 2, 1, ... Nella prima parte gli autori forniscono una procedura effettiva per decidere se esistono cicli di lunghezza data relativamente alle sequenze di razionali così definite: $x_{n+1} = ax_n + b$ se $p(x_n)$ è vera, $x_{n+1} = cx_n + d$ altrimenti, dove $x_0, a, b, c, d$ sono razionali e $p$ è un predicato ricorsivo. In particolare, riguardo alla congettura, propongono una nuova formulazione, più generale, e derivano, nella seconda parte, una limitazione sul valore assoluto dei termini appartenenti ad un ciclo di lunghezza data.
+RIASSUNTO. — Fino ad ora non è stato possibile provare la validità della seguente nota congettura: dato un qualsiasi intero positivo $x_0$, la sequenza relativa ad esso definita nel titolo contiene il valore 1. Un primo passo in direzione della dimostrazione della validità della congettura potrebbe consistere nello stabilire che non esiste nessun ciclo eccetto 1, 4, 2, 1, ... . Nella prima parte gli autori forniscono una procedura effettiva per decidere se esistono cicli di lunghezza data relativamente alle sequenze di razionali così definite: $x_{n+1} = ax_n + b$ se $p(x_n)$ è vera, $x_{n+1} = cx_n + d$ altrimenti, dove $x_0, a, b, c, d$ sono razionali e $p$ è un predicato ricorsivo. In particolare, riguardo alla congettura, propongono una nuova formulazione, più generale, e derivano, nella seconda parte, una limitazione sul valore assoluto dei termini appartenenti ad un ciclo di lunghezza data.
 
 INTRODUCTION
 
@@ -80,9 +80,9 @@ $$x_{n+1} = x_n/2$$ if $x_n$ even and $x_{n+1} = 3x_n - 1$ otherwise comes into 
 
 We limited us therefore to study the sequences of rational numbers (1) (the set of which is denoted by $Q$) defined by
 
-(o) $x_{n+1} = ax_n + b$ if $p(x_n)$ is true and $x_{n+1} = cx_n + d$ otherwise where $p$ is any recursive predicate, and $x_0, a, b, c, d \in Q$.
+(0) $$x_{n+1} = ax_n + b$$ if $p(x_n)$ is true and $x_{n+1} = cx_n + d$ otherwise where $p$ is any recursive predicate, and $x_0, a, b, c, d \in Q$.
 
-(1) The extension from $Q$ to $R$ could also be taken into account by applying to the intuitionistic theory of real numbers without losing the constructive character (as remarked by W. Gross).
+(I) The extension from $Q$ to $R$ could also be taken into account by applying to the intuitionistic theory of real numbers without losing the constructive character (as remarked by W. Gross).
 
 In order to acquire a better insight of the conjecture I or I', we present here a constructive result about the existence of cycles of given length in the original sequence deduced almost exclusively from the study of (o). It is to be hoped that further results could be achieved by a more profound usage of number theory.
 
@@ -152,9 +152,7 @@ PROPOSITION 5. $\forall x \in Z$ we have: $\exists n \in P | u^n(x) = x$ if and 
 
 $$x = \frac{\sum_{k=0}^{m-1} 3^{m-k-1} 2^{v_k}}{2^n - 3^m}.$$
 
-Proof. It may be observed firstly that $f(x)$ is an integer only if $x$ is even and $g(x)$ is an integer only when $x$ is odd; thus if an alternance of $f$ and $g$ gives an integer (in our case the integer $x$ into itself) then this is precisely that alternance envisaged by the function $u$. Now if $x$ belongs to a cycle it is
-
-necessarily of the form (*) (for Proposition 4) and, viceversa, if $x$ is a integer of the form (*) it presents, with respect to the iterated application of $u$, exactly that alternance of $f$ and $g$ that is implicitly defined by the formula (*).
+Proof. It may be observed firstly that $f(x)$ is an integer only if $x$ is even and $g(x)$ is an integer only when $x$ is odd; thus if an alternance of $f$ and $g$ gives an integer (in our case the integer $x$ into itself) then this is precisely that alternance envisaged by the function $u$. Now if $x$ belongs to a cycle it is necessarily of the form (*) (for Proposition 4) and, viceversa, if $x$ is a integer of the form (*) it presents, with respect to the iterated application of $u$, exactly that alternance of $f$ and $g$ that is implicitly defined by the formula (*).
 
 It may be observed that the Proposition 5 constitutes an effective refinement of Proposition 2, since it enables the search for integers belonging to a cycle of length $n$ (or a submultiple of $n$) to be brought back to the search for integers in the set of the $2^n$ rationals of the form (*), corresponding to the $2^n$ functions $u_j$ defined in analogy to the functions $l_j$. It is moreover possible to find a simple limitation on the absolute value of the integers belonging to cycles of fixed length. The following in fact is valid:
 

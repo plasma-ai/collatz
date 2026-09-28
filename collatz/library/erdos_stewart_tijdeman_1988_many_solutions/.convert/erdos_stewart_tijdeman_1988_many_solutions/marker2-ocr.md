@@ -14,7 +14,7 @@ R. TIJDEMAN
 
 © Foundation Compositio Mathematica, 1988, tous droits réservés.
 
-L'accès aux archives de la revue « Compositio Mathematica » (<http://http://www.compositio.nl/>) implique l'accord avec les conditions générales d'utilisation (<http://www.numdam.org/conditions>). Toute utilisation commerciale ou impression systématique est constitutive d'une infraction pénale. Toute copie ou impression de ce fichier doit contenir la présente mention de copyright.
+L'accès aux archives de la revue « Compositio Mathematica » ([http://www.compositio.nl/](http://http://www.compositio.nl/)) implique l'accord avec les conditions générales d'utilisation (<http://www.numdam.org/conditions>). Toute utilisation commerciale ou impression systématique est constitutive d'une infraction pénale. Toute copie ou impression de ce fichier doit contenir la présente mention de copyright.
 
 NUMDAM
 
@@ -61,9 +61,7 @@ $$P(a + b) > C_3 \log k \log \log k \tag{2}$$
 
 where  $C_3$  is an effectively computable positive constant. Other lower bounds for  $\max_{a \in A, b \in B} P(a + b)$  have been given by Balog and Sárközy [2], Sárközy and Stewart [36, 37], Györy, Stewart and Tijdeman [23, 24] and Stewart and Tijdeman [44]. For surveys of these results we refer to Stewart [43] and Stewart and Tijdeman [44].
 
-In this paragraph we want to show that (1) and (2) are not far from best possible, when  $l$  is small. It follows from Theorem 1 that when  $l = 2$  the
-
-right hand sides of (1) and (2) cannot be replaced by  $((1/8) + \varepsilon)(\log k)^2$  loglog  $k$  and  $((1/4) + \varepsilon)(\log k \log \log k)^2$ , respectively, for any  $\varepsilon > 0$ . Theorem 1 deals with values of  $l$  which are  $o(\log k)$ . It follows from this theorem that the right hand sides of (1) and (2) cannot be replaced by  $(\log k)^l$  when  $l > 2$  loglog  $k$ . In Theorem 2 we consider values of  $l$  of the form  $\delta \log k$  with  $0 < \delta < 1$ . It follows from this theorem that, even for such  $l$ , the right hand side of (2) cannot be replaced by  $k^{1-\varepsilon}$  for every  $\varepsilon > 0$  and  $k \geq k_0(\delta, \varepsilon)$ . We conjecture, however, that for  $l > \log k$  and for every  $\varepsilon > 0$  (2) can indeed be replaced by
+In this paragraph we want to show that (1) and (2) are not far from best possible, when  $l$  is small. It follows from Theorem 1 that when  $l = 2$  the right hand sides of (1) and (2) cannot be replaced by  $((1/8) + \varepsilon)(\log k)^2$  loglog  $k$  and  $((1/4) + \varepsilon)(\log k \log \log k)^2$ , respectively, for any  $\varepsilon > 0$ . Theorem 1 deals with values of  $l$  which are  $o(\log k)$ . It follows from this theorem that the right hand sides of (1) and (2) cannot be replaced by  $(\log k)^l$  when  $l > 2$  loglog  $k$ . In Theorem 2 we consider values of  $l$  of the form  $\delta \log k$  with  $0 < \delta < 1$ . It follows from this theorem that, even for such  $l$ , the right hand side of (2) cannot be replaced by  $k^{1-\varepsilon}$  for every  $\varepsilon > 0$  and  $k \geq k_0(\delta, \varepsilon)$ . We conjecture, however, that for  $l > \log k$  and for every  $\varepsilon > 0$  (2) can indeed be replaced by
 
 $$P(a + b) > k^{1-\varepsilon}$$
 
@@ -79,7 +77,7 @@ Theorem 1 follows from Lemma 3 which is derived from Lemmas 1 and 2. Lemma 1 is 
 
 **LEMMA 1.** *Let  $N$  be a positive integer and let  $W$  be a non-empty subset of  $\{1, \dots, N\}$ . Let  $l$  be an integer with  $1 \leq l \leq |W|$ . Then there is a set of non-negative integers  $B$  with  $0 \in B$  and  $|B| = l$  and a set  $A$  such that*
 
-$$A + B \subseteq W \quad \text{and} \quad |A| \geq \binom{|W|}{l} \binom{N-1}{l-1}.$$
+$$A + B \subseteq W \text{ and } |A| \geq \binom{|W|}{l} \binom{N-1}{l-1}.$$
 
 *Proof.* There are  $({}^{|W|})$   $l$ -element subsets of  $W$ . To each such subset  $\{w_1, \dots, w_l\}$  with  $w_1 < \dots < w_l$ , associate the  $(l-1)$ -element subset  $\{w_2 - w_1, \dots, w_l - w_1\}$  of  $\{1, \dots, N-1\}$ . Thus there is some  $(l-1)$ -element subset  $\{b_1, \dots, b_{l-1}\}$  associated to at least  $k \geq ({}^{|W|})/({}^{N-1})$   $l$ -element subsets of  $W$ . Let  $a_1, \dots, a_k$  denote the least elements of these  $k$  different  $l$ -element subsets associated to  $\{b_1, \dots, b_{l-1}\}$ . Thus  $a_1, \dots, a_k$  are distinct members of  $W$ . The lemma follows with  $A = \{a_1, \dots, a_k\}, B = \{0, b_1, \dots, b_{l-1}\}$ .  $\square$ 
 
@@ -311,9 +309,7 @@ $$x + y = z$$
 
 has at least  $\exp((4 - \varepsilon)(s/\log s)^{1/2})$  solutions in coprime positive integers composed of primes from  $S$ .
 
-*Proof.* Let  $0 < \varepsilon < 1$  and let  $s$  be so large that the following arguments hold true. Apply Lemma 3 with  $c = 1$ , the positive number  $\delta$  to be chosen
-
-later,  $f(x) = (\log x)/2$ ,  $N = \lfloor \exp((2 - \delta)(s \log s)^{1/2}) \rfloor$  and  $l = 2$ . Then there exists an integer  $m_1$  with
+*Proof.* Let  $0 < \varepsilon < 1$  and let  $s$  be so large that the following arguments hold true. Apply Lemma 3 with  $c = 1$ , the positive number  $\delta$  to be chosen later,  $f(x) = (\log x)/2$ ,  $N = \lfloor \exp((2 - \delta)(s \log s)^{1/2}) \rfloor$  and  $l = 2$ . Then there exists an integer  $m_1$  with
 
 $$m_1 \geq \exp \left\{ (1 - \delta) \frac{4(1 - \delta)(s \log s)^{1/2}}{(1 + \delta) \log s} \right\}$$
 
@@ -335,9 +331,7 @@ and there exist integers  $a_1, \dots, a_{m_2}$  in  $\{1, \dots, N\}$  and  $b$
 
 $$P \left( \prod_{i=1}^{m_2} a_i(a_i + b) \right) \leq \left( 1 - \frac{\delta}{2} \right)^2 s \log s \leq p_s.$$
 
-Taking  $x_i = a_i + b$ ,  $y_i = a_i$  for  $i = 1, \dots, m_2$  we obtain a positive integer  $k = b$  with  $k < \exp((s \log s)^{1/2})$  and  $m_2$  solutions  $x_i, y_i$  of the equation  $x - y = k$  with  $P(x_i, y_i) \leq p_s$ . Let  $d_i = \gcd(x_i, y_i)$  for  $i = 1, \dots, m$ . Then  $d_i|k$  and  $x_i/d_i, y_i/d_i$  is a solution of  $x - y = k/d_i$ . The number of possible values of  $k/d_i$  is at most the number of positive divisors of  $k$ . Since
-
- $k \leq N$ , the number of divisors of  $k$  does not exceed  $\exp((1 + (\delta/2))(\log 2)(\log N)/\log \log N)$  (see Theorem 317 of Hardy and Wright [25]). Thus there exist positive integers  $d$  and  $k_2 = k/d$  such that the equation  $x - y = k_2$  has at least
+Taking  $x_i = a_i + b$ ,  $y_i = a_i$  for  $i = 1, \dots, m_2$  we obtain a positive integer  $k = b$  with  $k < \exp((s \log s)^{1/2})$  and  $m_2$  solutions  $x_i, y_i$  of the equation  $x - y = k$  with  $P(x_i, y_i) \leq p_s$ . Let  $d_i = \gcd(x_i, y_i)$  for  $i = 1, \dots, m$ . Then  $d_i|k$  and  $x_i/d_i, y_i/d_i$  is a solution of  $x - y = k/d_i$ . The number of possible values of  $k/d_i$  is at most the number of positive divisors of  $k$ . Since $k \leq N$ , the number of divisors of  $k$  does not exceed  $\exp((1 + (\delta/2))(\log 2)(\log N)/\log \log N)$  (see Theorem 317 of Hardy and Wright [25]). Thus there exist positive integers  $d$  and  $k_2 = k/d$  such that the equation  $x - y = k_2$  has at least
 
 $$m_2 \exp \left( -(1 + \delta)(1 - \delta) \left( \frac{s}{\log s} \right)^{1/2} 2 \log 2 \right)$$
 
@@ -383,7 +377,7 @@ We now proceed with Theorem 5.
 
 **THEOREM 5.** *Let  $\varepsilon$  be a positive number. Let  $2 = p_1, p_2, \dots$  be the sequence of prime numbers and let  $l$  be an integer with  $l \geq 2$ . There exists a number  $s_0(\varepsilon, l)$  which is effectively computable in terms of  $\varepsilon$  and  $l$  such that if  $s$  is an integer with  $s \geq s_0(\varepsilon, l)$ , then there exists a monic polynomial  $F(X)$  of degree  $l$  with distinct roots and with rational integer coefficients for which the equation*
 
-$$F(x) = p_1^{\bar{z}_1} \dots p_s^{\bar{z}_s} \quad (15)$$
+$$F(x) = p_1^{\bar{x}_1} \dots p_s^{\bar{x}_s} \quad (15)$$
 
 has at least
 
@@ -399,7 +393,7 @@ and positive integers  $a_1, \dots, a_m$  and non-negative integers  $b_1, \dots
 
 $$P\left(\prod_{i=1}^m \prod_{j=1}^l (a_i + b_j)\right) \leq \left(1 - \frac{\delta}{l}\right)^l s \log s.$$
 
-By the prime number theorem, the right hand side of (17) does not exceed  $p_1$ , hence all the numbers  $a_i + b_j$  are composed of  $p_1, \dots, p_s$ . Put  $F(X) = (X + b_1) \dots (X + b_l)$ . Then we have  $m$  solutions of the Diophantine equation (15) in non-negative integers  $x, z_1, \dots, z_s$ . Choose  $\delta$  so small that  $(1 - \delta)^3 l^2 > l^2 - \varepsilon$ . Then the number of solutions of equation (15) is at least (16).  $\square$ 
+By the prime number theorem, the right hand side of (17) does not exceed  $p_i$ , hence all the numbers  $a_i + b_j$  are composed of  $p_1, \dots, p_s$ . Put  $F(X) = (X + b_1) \dots (X + b_l)$ . Then we have  $m$  solutions of the Diophantine equation (15) in non-negative integers  $x, z_1, \dots, z_s$ . Choose  $\delta$  so small that  $(1 - \delta)^3 l^2 > l^2 - \varepsilon$ . Then the number of solutions of equation (15) is at least (16).  $\square$ 
 
 **REMARK.** The polynomial  $F$  mentioned in Theorem 5 has the special property that all its zeros are rational integers. The problem of finding a comparable lower bound for the number of solutions of (15) remains open if, for instance,  $F$  is irreducible over the rationals.
 

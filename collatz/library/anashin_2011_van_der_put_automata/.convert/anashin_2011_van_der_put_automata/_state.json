@@ -12,18 +12,18 @@
   "source": {
     "name": "anashin_2011_van_der_put_automata.pdf",
     "size": 192921,
-    "mtime_ns": 1790154592501898049,
+    "mtime_ns": 1790582606948656056,
     "pages": 11,
     "sha256": "5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "4acc8114ccb7e1559b29ae28f3ebf901dc10a09dbdf4a04a662a9462e7d3e3df",
+      "stamp": "b0754227a910127679a8d2dbabb65859953570bf62344fe8f8af12c859832025",
       "sha256": "632e7ff88555c8505d6b86828b5056c7fee481ba94d755c5ff6216a841eb63a0"
     },
     "tex": {
-      "stamp": "a56bae629e02926ee52741c9186e58fe83b25ba902cf5bdaa3d08d0bd4de8b86",
+      "stamp": "9ad9127ef328c40e92f1516acf47712b64370be55ebc165c064249238b84b712",
       "sha256": "011f5da928a3292c0d672b533bddb0ec0db5ef4b2833b07a793e4cd28936b540"
     }
   },

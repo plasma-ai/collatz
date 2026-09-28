@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:31.243911Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:19:36.508960Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "4012f922653c379652e98d5070c1985c8392d59f1573f3edc3744547487c010e",
+  "seed_sha256": "2acb0f01e2142287cdaebd75e028443b267ed63d4702358c073285e6641772f6",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "bohm_sontacchi_1978_cycles_given_length.pdf",
     "size": 373523,
-    "mtime_ns": 1790154592550972912,
+    "mtime_ns": 1790582607062438061,
     "pages": 6,
     "sha256": "aa5591bc3bb504a2edfc42dbb19ade98beb63ba6ec3a00f356699e8d161de8d0",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": 2099
     },
     "glm-ocr": {
-      "timestamp": "2026-09-23T10:53:08.261463Z",
-      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=cca834688b9e89a983640a56f6415b935ea07a00ed3e164cd33ba891e3d8ed4f",
+      "timestamp": "2026-09-28T08:19:36.508960Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
       "status": "ok",
-      "seconds": 17.242,
+      "seconds": 16.574,
       "pages": 6,
-      "chars": 9688,
-      "sha256": "c8dfaafe3153c554edde4138fe9d9a44c469b13c2dd88bb5ff7d59c38b3dca1b",
+      "chars": 9691,
+      "sha256": "f8b5373f3cf3d09a0c84783c7fa8558948cf53441c94ec0aa1fb162da5edb519",
       "notes": null,
-      "similarity": 0.8860321384425216,
-      "tokens": 2002
+      "similarity": 0.8843302026693031,
+      "tokens": 2003
     },
     "marker": {
       "timestamp": "2026-09-23T10:42:28.483370Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:39:35.474563Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:13:02.401095Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 24.939,
+      "seconds": 22.602,
       "pages": 6,
       "chars": 10024,
-      "sha256": "4012f922653c379652e98d5070c1985c8392d59f1573f3edc3744547487c010e",
+      "sha256": "2acb0f01e2142287cdaebd75e028443b267ed63d4702358c073285e6641772f6",
       "notes": null,
       "similarity": 1.0,
       "tokens": 2009

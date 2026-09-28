@@ -12,18 +12,18 @@
   "source": {
     "name": "yamada_2025_argument_algebraic_power.pdf",
     "size": 321452,
-    "mtime_ns": 1790154592816146337,
+    "mtime_ns": 1790582607723016278,
     "pages": 10,
     "sha256": "3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a45f59a3b05740b9ba7a24d6aa7fbe15499718164be2e43e08f85cf34ccf4e6f",
+      "stamp": "d204e7d513cc5b38f69622ab25f36dd74cd70e4b2564e6e3cff7be43d3412928",
       "sha256": "0814afec206e70f2756e481c1b8efc7cb43e9cc6b20ac6814e9e592ff861b89e"
     },
     "tex": {
-      "stamp": "7e6bb2af0c731a1059a89520f9bc415a6e6beb7cd1f7f213856dddda72e14aad",
+      "stamp": "8c01644d0d5796608c3d582baf19d77c1b74eaff01fdad3138947b721c76b8bd",
       "sha256": "7bae8c6e8026df21b18efcadb61f32151b86c18541f5233292135a041c020438"
     }
   },

@@ -22,17 +22,13 @@ $$a = a_{e-1} q^{e-1} + \dots + a_1 q + a_0, \quad 0 \leq a_i < q,$$
 
 then
 
-$$\begin{aligned} \tau_{a_{e-1}} \circ \dots \circ \tau_{a_0} s(n) &= \tau_{a_{e-1}} \circ \dots \circ \tau_{a_1} s(qn + a_0) \\ &= \tau_{a_{e-1}} \circ \dots \circ \tau_{a_2} s(q(qn + a_1) + a_0) \end{aligned}$$
-
-$$= s(q^e n + a)$$
+$$\begin{aligned} \tau_{a_{e-1}} \circ \dots \circ \tau_{a_0} s(n) &= \tau_{a_{e-1}} \circ \dots \circ \tau_{a_1} s(qn + a_0) \\ &= \tau_{a_{e-1}} \circ \dots \circ \tau_{a_2} s(q(qn + a_1) + a_0) \\ &= s(q^e n + a) \end{aligned}$$
 
 **Theorem 5.1.1.** Let  $s = \{s(n)\}_{n \geq 0} \in S(R)$ . Then the following are equivalent.
 
-(i)  $s$  is  $q$ -regular.
-
-(ii) There exists a finitely generated submodule  $H$  of  $S(R)$  such that  $s \in H$  and  $\tau_a H \subset H$  for each  $a, 0 \leq a < q$ .
-
-(iii) There exist an integer  $r$ ,  $r$  sequences  $s_1(= s), \dots, s_r \in S(R)$  and matrices  $B_0, \dots, B_{q-1} \in M_r(R)$  such that if
+- (i)  $s$  is  $q$ -regular.
+- (ii) There exists a finitely generated submodule  $H$  of  $S(R)$  such that  $s \in H$  and  $\tau_a H \subset H$  for each  $a, 0 \leq a < q$ .
+- (iii) There exist an integer  $r$ ,  $r$  sequences  $s_1(= s), \dots, s_r \in S(R)$  and matrices  $B_0, \dots, B_{q-1} \in M_r(R)$  such that if
 
 $$V(n) = \begin{pmatrix} s_1(n) \\ \vdots \\ s_r(n) \end{pmatrix},$$
 
@@ -40,7 +36,7 @@ one has
 
 $$V(qn + a) = B_a V(n), \quad n \geq 0, \quad 0 \leq a < q.$$
 
-(iv) There exist an integer  $r$ , matrices  $B_0, \dots, B_{q-1} \in M_r(R)$  and two vectors  $\lambda, \kappa \in R^r$  with  $\kappa = B_0 \kappa$  such that if
+- (iv) There exist an integer  $r$ , matrices  $B_0, \dots, B_{q-1} \in M_r(R)$  and two vectors  $\lambda, \kappa \in R^r$  with  $\kappa = B_0 \kappa$  such that if
 
 $$n = a_{e-1} q^{e-1} + \dots + a_1 q + a_0, \quad 0 \leq a_i < q,$$
 

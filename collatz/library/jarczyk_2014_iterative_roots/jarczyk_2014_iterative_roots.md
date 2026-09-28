@@ -24,7 +24,7 @@ for each  $x \in [a, b]$ . It seems that it was Ch. Babbage who first, yet at th
 
 © EDP Sciences, SMAI 2014
 
-<sup>1</sup> Faculty of Mathematics, Computer Science and Econometrics, University of Zielona Góra, Szafrana 4a, PL-65-516 Zielona Góra, Poland, e-mail: : w.jarczyk@wmie.uz.zgora.pl
+<sup>1</sup> Faculty of Mathematics, Computer Science and Econometrics, University of Zielona Góra, Szafrana 4a, PL-65-516 Zielona Góra, Poland, e-mail: : w.jarczyk@mie.uz.zgora.pl
 
 other results, published after 1990, the reader is referred to the article [69] by Jingzhong Zhang, Lu Yang and Weinian Zhang, to the survey papers [3] and [2], and the recent survey article [66] by M.C. Zdun and P. Solarz.
 
@@ -196,9 +196,7 @@ At the very beginning remark the simple but important observation below, followi
 
 The paper [5] by A. Blokh, E. Coven, M. Misiurewicz and Zb. Nitecki is classical in the theory of iterative roots of piecewise monotonic functions. Here, however, we deal mainly with papers studying piecewise monotonic functions with respect to their nonmonotonicity heights.
 
-If  $H(F) = 0$  then  $F$  is strictly monotonic. In 1961, in the paper [17], Marek Kuczma gave a complete description of iterative roots in such a case (see also [18], [58] and [19]). Roughly speaking he found that:
-
-if  $F$  is strictly increasing, then
+If  $H(F) = 0$  then  $F$  is strictly monotonic. In 1961, in the paper [17], Marek Kuczma gave a complete description of iterative roots in such a case (see also [18], [58] and [19]). Roughly speaking he found that: if  $F$  is strictly increasing, then
 
 - – it has continuous strictly increasing roots of an arbitrary order,
 - – it has no decreasing roots of any odd order,

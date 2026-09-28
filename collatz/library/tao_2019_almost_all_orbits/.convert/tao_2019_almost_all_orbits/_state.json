@@ -12,18 +12,18 @@
   "source": {
     "name": "tao_2019_almost_all_orbits.pdf",
     "size": 1774306,
-    "mtime_ns": 1790154592789742978,
+    "mtime_ns": 1790582607680526372,
     "pages": 58,
     "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "8f446272842bb47ff6f8fab9645ec8a33a4f1a9981fad4a32e47c6da1a49d8fd",
+      "stamp": "4afc376a531ae34e8b184b6dd40b215a0a69f1044d4ee6361e90096ad452f4be",
       "sha256": "b1cc79e6641c1e8df8e53d279a7c2eea619ca5894cd5f95562a24812a572ce78"
     },
     "tex": {
-      "stamp": "6e01a0883c0a2f2fbee0b9bdd3ce32aa0c2201815ad67bade592bac7ef7c645d",
+      "stamp": "51242bddae175b46d58e9af3a40eca104649d81bb2a6d4beb63c0c15c2f6d1e4",
       "sha256": "865f51499fb2ef0063e7ef4846f7e2dccbcf120fe0367a62978455d929971acb"
     }
   },

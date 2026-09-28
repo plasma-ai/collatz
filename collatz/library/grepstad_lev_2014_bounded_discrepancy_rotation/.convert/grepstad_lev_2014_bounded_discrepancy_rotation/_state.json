@@ -12,18 +12,18 @@
   "source": {
     "name": "grepstad_lev_2014_bounded_discrepancy_rotation.pdf",
     "size": 499575,
-    "mtime_ns": 1790154592647578920,
+    "mtime_ns": 1790582607311071837,
     "pages": 39,
     "sha256": "1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "fff552aaa0793c9c7725f4535c8ba3e1f3e233b61b9aa254bf45d10f4bdddf55",
+      "stamp": "1c8432187d93641511fa174a37b414ba8acedb7eb2bc252b2fe67f9b42aaf5fd",
       "sha256": "035b1a27729b9890bf597683d3c3e888f3c61920c337d1624ca87344796d38cc"
     },
     "tex": {
-      "stamp": "138144a66164ed8b708c1bd363ca51d449b1817923b9751eaa4623c3b4e61a23",
+      "stamp": "2e6b29f6185299089cb16a37a0e6d2e908ddb782193890eda467b5bcd2aa5bdd",
       "sha256": "2519f13a7e2eabcd5912b2e9315a0b08a19a853ead65c567f9d7f766389ac144"
     }
   },

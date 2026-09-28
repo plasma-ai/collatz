@@ -12,18 +12,18 @@
   "source": {
     "name": "zudilin_2004_arxiv_rhin_arxiv_v2.pdf",
     "size": 167684,
-    "mtime_ns": 1790154592835893116,
+    "mtime_ns": 1790582607766761034,
     "pages": 16,
     "sha256": "48f58b01e77eebd9b6cc6f2b0b86e9d5c9b7d588861020316fb6975bd1b8ba0d",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "5f244677099e0ded3b9fb0d511a28fecac3f13d8df1d1ed078c5c4a6c387d8d6",
+      "stamp": "d8a545f9a1c3b14ebf9ef17f2edf962baff538ff04b7a0941f2c4f2a2f4fdcf9",
       "sha256": "521ee24ba28e456961592230cc9fe97dc0145ea2eb10ac53551bcaeb6ce1435d"
     },
     "tex": {
-      "stamp": "1ba80c59433fa9257e9e700085518cf4130b7eca6238536056b01f838ad2be22",
+      "stamp": "ce907ad9e5ac800cf438ba9f85f1c1e7b1cb9bc4ec4e5549f7c893035b0a91af",
       "sha256": "be17620c9a3e26ff79192acb22178e5390784c7300d8e2430d599e41b3ebc28c"
     }
   },

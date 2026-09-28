@@ -12,18 +12,18 @@
   "source": {
     "name": "eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf",
     "size": 170744,
-    "mtime_ns": 1790154592611212254,
+    "mtime_ns": 1790582607253782287,
     "pages": 9,
     "sha256": "578449b0619900cbb2f2cac97191811da848024f104f938ae258fff9ebc40a84",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c785ea153cfa77bf91dffac7db516de43231e4c930fba97d8d16c3fc52fd2368",
+      "stamp": "0b2b0fec23180bbaa6824f8f0563e0485841c4f67fd51e810277f672cbcdd67a",
       "sha256": "26520bec519f262fea95632b98e2016af05afc72c3b11aa2de6bb64d81080ed7"
     },
     "tex": {
-      "stamp": "48593c62f96063ff628a121d119b3ed5eec069dfd42f9d535915746a6a84542d",
+      "stamp": "60ba8c95ae279ac30978feb9ac704b31e2b60b675cbc1f4f4e69c07041aba1c6",
       "sha256": "5366b01e26738e3a9072dfaf4f8d939e1b2dad672450e59092f15780187d00d1"
     }
   },

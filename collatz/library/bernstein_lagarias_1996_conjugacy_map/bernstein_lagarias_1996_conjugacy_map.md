@@ -28,7 +28,7 @@ The map  $\Phi$  is determined by (1.3) up to multiplication on the right by an 
 
 ---
 
-1991 *Mathematics Subject Classification.* Primary 11B75.
+1991 Mathematics Subject Classification. Primary 11B75.
 
 isomorphic to  $\mathbf{Z}/2\mathbf{Z}$ , with nontrivial element  $V(x) = -1 - x$ . (See [6, Theorem 6.9] and the introduction to [3].) We obtain a unique function  $\Phi$  by adding to (1.3) the side condition  $\Phi(0) = 0$ . We call  $\Phi$  the  $3x + 1$  **conjugacy map**. This function has been constructed several times, apparently first in [8], where  $\Phi^{-1}$  is denoted  $Q_\infty$ , and also in [1], [2].
 
@@ -171,9 +171,7 @@ where  $F_0$  is the number of odd fixed points of  $\Phi$ . Comparison with Tab
 
 **Fixed Point Conjecture.** *The  $3x + 1$  conjugacy map  $\Phi$  has exactly two odd fixed points.*
 
-We searched for odd rational fixed points, and immediately found two:  $x = -1$  and  $x = 1/3$ . The conjecture thus asserts that these are the only odd fixed points
-
-of  $\Phi$ . We do not know of any approach to determine the existence or non-existence of non-rational odd fixed points.
+We searched for odd rational fixed points, and immediately found two:  $x = -1$  and  $x = 1/3$ . The conjecture thus asserts that these are the only odd fixed points of  $\Phi$ . We do not know of any approach to determine the existence or non-existence of non-rational odd fixed points.
 
 More generally we propose the following conjecture.
 

@@ -12,18 +12,18 @@
   "source": {
     "name": "rochev_2010_q_hypergeometric_measures.pdf",
     "size": 131037,
-    "mtime_ns": 1790154592758671635,
+    "mtime_ns": 1790582607596109442,
     "pages": 8,
     "sha256": "1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "0a9feda00a19574b6be05d2637053424e75906f80a6e13a840c64be099d9a18c",
+      "stamp": "db32f55217e65d4adae0e0dab82fccac95309a8855ddfffc333b0f7368c67f7e",
       "sha256": "d9e19b4001fa0a7f7f4efc933b189b8804fcdf0753e37cca8bb999a08a54f444"
     },
     "tex": {
-      "stamp": "1ef2ff4ae581b3ee77dc60b96abf7c1f43f5360cbdb2b91dbbc482b447ac40fa",
+      "stamp": "546a3336c90c0eb8861d3e9f2b7f2d46330f1906913223a3887737bf3a7d8fc7",
       "sha256": "6457f7adc9e1651e735199694155652da6969ef8b03ce856486688648b268b4d"
     }
   },

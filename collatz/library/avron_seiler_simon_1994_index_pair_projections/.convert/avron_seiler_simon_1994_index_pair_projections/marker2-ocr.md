@@ -170,7 +170,7 @@ Equations (2.8) and (2.9) imply (2.7). ■
 
 **PROPOSITION 3.1.**  $(P, Q)$  is a Fredholm pair if and only if
 
-- (1)  $1$  and  $-1$  are isolated points of  $\text{spec}(P - Q)$ ;
+- (1) 1 and  $-1$  are isolated points of  $\text{spec}(P - Q)$ ;
 - (2)  $\text{Ker}(P - Q \mp 1)$  are both finite dimensional.
 
 Moreover,
@@ -179,11 +179,11 @@ $$\text{index}(P, Q) = \dim \text{Ker}(P - Q - 1) - \dim \text{Ker}(P - Q + 1). 
 
 *Proof.* Let  $A = P - Q$  and  $C = QP$ , the latter viewed as a map from  $\text{Ran } P$  to  $\text{Ran } Q$ . Then
 
-$$\text{Ker}(C \upharpoonright \text{Ran } P) = \{\varphi \in \text{Ran } P \mid Q\varphi = 0\} = \text{Ker}(A - 1) \quad (3.2a)$$
+$$\text{Ker}(C \upharpoonright \text{Ran } P) = \{ \varphi \in \text{Ran } P \mid Q\varphi = 0 \} = \text{Ker}(A - 1) \quad (3.2a)$$
 
 and similarly
 
-$$\text{Ran}(C \upharpoonright \text{Ran } P)^\perp = \{\varphi \in \text{Ran } Q \mid P\varphi = 0\} = \text{Ker}(A + 1) \quad (3.2b)$$
+$$\text{Ran}(C \upharpoonright \text{Ran } P)^\perp = \{ \varphi \in \text{Ran } Q \mid P\varphi = 0 \} = \text{Ker}(A + 1) \quad (3.2b)$$
 
 so (3.1) holds once we prove the equivalence.
 
@@ -205,7 +205,7 @@ we see that  $0 \notin \sigma_{\text{ess}}(C^*C)$ . By (Theorem A.4) this implie
 
 $$P - Q = F + D$$
 
- $F = P_{+} - P_{-}, D = P_0(P - Q)P_0$  as required. ■
+$$F = P_{+} - P_{-}, D = P_0(P - Q) P_0 \text{ as required. ■}$$
 
 **THEOREM 3.3.** *Let  $(P, Q)$  be a Fredholm pair. Then there exists a unitary operator  $V$  with*
 

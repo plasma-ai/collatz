@@ -45,9 +45,9 @@ $$2^{\lceil \sqrt{n} \rceil} \leq p_{\mathbf{u}}(n) \leq n^2 2^{\lceil \sqrt{n} 
 
 for all  $n \geq 1$ , and consequently  $\log p_{\mathbf{u}}(n) \sim \sqrt{n}$ .
 
-*Proof.* First, let us check that  $Q \subseteq F(\mathbf{u})$ , which implies the lower bound on  $p_{\mathbf{u}}(n)$ . Let  $x = x_1x_2\dots x_k$  be any word in  $A_2^k$ . Let  $\tilde{x} = x_kx_{k-1}\dots x_2x_1$  be the mirror image (also called retrograde) of  $x$ . Then  $\tilde{x}$  occurs at some position  $j$  in  $\mathbf{c}$ , since  $\mathbf{c}$  has maximal complexity, i.e.,  $c_j = x_k$ ,  $c_{j+1} = x_{k-1}$ , ...,  $c_{j+k-1} = x_1$ . Then
+*Proof.* First, let us check that  $Q \subseteq F(\mathbf{u})$ , which implies the lower bound on  $p_{\mathbf{u}}(n)$ . Let  $x = x_1x_2\dots x_k$  be any word in  $A_2^k$ . Let  $\tilde{x} = x_kx_{k-1}\dots x_2x_1$  be the mirror image (also called retrograde) of  $x$ . Then  $\tilde{x}$  occurs at some position  $j$  in  $\mathbf{c}$ , since  $\mathbf{c}$  has maximal complexity, i.e.,  $c_j = x_k$ ,  $c_{j+1} = x_{k-1}$ , ...,  $c_{j+k-1} = x_1$ . Then $x_1x_200x_30000x_4000000\dots x_k0^{2k-2}$  is a prefix of  $q_{j+k}$ : every element of  $Q$  is a prefix of some  $q_i$ , therefore a factor of  $\mathbf{u}$ .
 
- $x_1x_200x_30000x_4000000\dots x_k0^{2k-2}$  is a prefix of  $q_{j+k}$ : every element of  $Q$  is a prefix of some  $q_i$ , therefore a factor of  $\mathbf{u}$ .
+We now have to establish the upper bound. First observe that when  $1 \leq n \leq 10$ ,
 
 $$p_{\mathbf{u}}(n) \leq 2^n \leq n^2 2^{\lceil \sqrt{n} \rceil}$$
 

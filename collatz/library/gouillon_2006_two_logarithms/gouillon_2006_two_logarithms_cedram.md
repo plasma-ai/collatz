@@ -282,9 +282,7 @@ $$\begin{aligned} \log |\Delta| &\geq -(D-1) \left[ \log(N!) + \frac{KN}{3} \log
 
 $$\begin{aligned} P(X, Y) &= \sum_{\sigma} \text{sgn}(\sigma) \prod_{i=1}^N \Delta (b_2 r_{\sigma(i)} + b_1 s_{\sigma(i)}; k_{1,i}) \nu(T')^{k_{0,i}} \\ &\quad \times \frac{\delta_{T'}(l_i; t_{\sigma(i)}, k_{0,i})}{k_{0,i}!} X^{l_i r_{\sigma(i)}} Y^{l_i s_{\sigma(i)}}, \end{aligned}$$
 
-where  $\sigma$  runs over all permutations  $\sigma \in \mathfrak{S}_N$  and where  $\text{sgn}(\sigma)$  means the signature of the permutation  $\sigma$ . By expanding the determinant  $\Delta$ , we get
-
- $\Delta = P(\alpha_1, \alpha_2)$ . By multilinearity of determinant we can write for any  $\eta \in \mathbb{C}$  :
+where  $\sigma$  runs over all permutations  $\sigma \in \mathfrak{S}_N$  and where  $\text{sgn}(\sigma)$  means the signature of the permutation  $\sigma$ . By expanding the determinant  $\Delta$ , we get $\Delta = P(\alpha_1, \alpha_2)$ . By multilinearity of determinant we can write for any  $\eta \in \mathbb{C}$  :
 
 $$P(z_1, z_2) = \det \left( \frac{(b_2 r_j + b_1 s_j - \eta)^{k_{1,i}}}{k_{1,i}!} \frac{\nu(T')^{k_{0,i}}}{k_{0,i}!} \delta_{T'}(l_i; t_j, k_{0,i}) z_1^{l_i r_j} z_2^{l_i s_j} \right).$$
 
@@ -404,7 +402,7 @@ $$|\Delta_I(z)| \leq L(P) \left| \alpha_1^z \sum \lambda_i \xi_{1,\sigma(i)} \ri
 
 Hence the same arguments as in Lemma 8 of [4] implie that
 
-$$\left| \alpha_1^{\sum \lambda_i \xi_{1,\sigma(i)}} \right| \leq \exp(|z|(G_1|\log \alpha_1| + G_2|\log \alpha_2|)). \quad (4.6)$$
+$$\left| \alpha_1^z \sum \lambda_i \xi_{1,\sigma(i)} \right| \leq \exp(|z|(G_1|\log \alpha_1| + G_2|\log \alpha_2|)). \quad (4.6)$$
 
 Combining (4.5), (4.6) and (4.2) we conclude immediately.  $\square$ 
 
@@ -616,7 +614,7 @@ $$\theta \geq \frac{1}{8} \left( 1 - \frac{1}{5.1 Dh \lambda^{-1}} + \sqrt{1 - \
 
 Therefore we deduce that (5.19) holds if
 
-$$(2') \quad \frac{1}{3c_1} + \frac{\gamma \log E^*}{hc_1} \leq \frac{1}{8} \left( 1 - \frac{1}{5.1Dh\lambda^{-1}} + \sqrt{1 - \frac{2}{5.1Dh\lambda^{-1}}} \right) - \frac{g}{\sqrt{c_0(D \log E^*)\lambda^{-1}}} - \frac{g}{c_0 \min\{a_1, a_2\} D \log E^* \lambda^{-2}} - \frac{3\gamma^{1/3}g^{2/3}}{2^{2/3}c_0^{1/3}} \left( \frac{1}{\tilde{\Gamma}^{1/3}} + 3^{1/3} \right).$$
+$$(2') \quad \frac{1}{3c_1} + \frac{\gamma \log E^*}{hc_1} \leq \frac{1}{8} \left( 1 - \frac{1}{5.1Dh\lambda^{-1}} + \sqrt{1 - \frac{2}{5.1Dh\lambda^{-1}}} \right) - \frac{g}{\sqrt{c_0(D \log E^*)\lambda^{-1}}} - \frac{g}{c_0 \min\{a_1, a_2\} D \log E^* \lambda^{-2}} - \frac{3\gamma^{1/3} g^{2/3}}{2^{2/3} c_0^{1/3}} \left( \frac{1}{\tilde{\Gamma}^{1/3}} + 3^{1/3} \right).$$
 
 In conclusion we have shown that (2') implies (2). Hence to apply Theorem 2.1 in the proof of corollaries we shall verify (2') instead of (2).
 
@@ -644,7 +642,7 @@ $$h = \max \left\{ \log b + 3.1, \frac{1000}{D}, 498 + \frac{284}{D} + 142 \log 
 
 Then (5.8) and (5.9) hold. Next we check (5.7) and (5.10) which follow respectively from
 
-$$\begin{aligned} |E| \log \alpha_i - \log |\alpha_i| + 2Dh(\alpha_i) &\leq E|\log \alpha_i| + 2Dh(\alpha_i) \\ &\leq (E+2)D \log A_i, \quad (i = 1, 2) \end{aligned}$$
+$$\begin{aligned} E|\log \alpha_i| - \log |\alpha_i| + 2Dh(\alpha_i) &\leq E|\log \alpha_i| + 2Dh(\alpha_i) \\ &\leq (E+2)D \log A_i, \quad (i = 1, 2) \end{aligned}$$
 
 and
 
@@ -733,16 +731,16 @@ In the case of corollary 2.4 the variations of the main constant are too small t
 ### References
 
 - [1] ALAN BAKER, *Transcendental number theory*. Cambridge University Press, London, 1975.
-- [2] NICOLAS GOUILLON, *Un lemme de zéros*. C. R. Math. Acad. Sci. Paris, **335 (2)** (2002), 167–170.
+- [2] NICOLAS GOUILLON, *Un lemme de zéros*. C. R. Math. Acad. Sci. Paris, **335** (**2**) (2002), 167–170.
 - [3] NICOLAS GOUILLON, *Minorations explicites de formes linéaires en deux logarithmes*. Thesis (2003) : [http://tel.ccsd.cnrs.fr/documents/archives0/00/00/39/64/index\\_fr.html](http://tel.ccsd.cnrs.fr/documents/archives0/00/00/39/64/index_fr.html)
-- [4] MICHEL LAURENT, *Linear forms in two logarithms and interpolation determinants*. Acta Arith. **66 (2)** (1994), 181–199.
-- [5] MICHEL LAURENT, MAURICE MIGNOTTE, YURI NESTERENKO, *Formes linéaires en deux logarithmes et déterminants d'interpolation*. J. Number Theory **55 (2)** (1995), 285–321.
-- [6] D. W. MASSER, *On polynomials and exponential polynomials in several complex variables*. Invent. Math. **63 (1)** (1981), 81–95.
-- [7] E. M. MATVEEV, *An explicit lower bound for a homogeneous rational linear form in logarithms of algebraic numbers. II*. Izv. Ross. Akad. Nauk Ser. Mat. **64 (6)** (2000), 125–180.
-- [8] MAURICE MIGNOTTE, MICHEL WALDSCHMIDT, *Linear forms in two logarithms and Schneider's method. II*. Acta Arith. **53 (3)** (1989), 251–287.
-- [9] MICHEL WALDSCHMIDT, *Minorations de combinaisons linéaires de logarithmes de nombres algébriques*. Canad. J. Math. **45 (1)** (1993), 176–224.
+- [4] MICHEL LAURENT, *Linear forms in two logarithms and interpolation determinants*. Acta Arith. **66** (**2**) (1994), 181–199.
+- [5] MICHEL LAURENT, MAURICE MIGNOTTE, YURI NESTERENKO, *Formes linéaires en deux logarithmes et déterminants d'interpolation*. J. Number Theory **55** (**2**) (1995), 285–321.
+- [6] D. W. MASSER, *On polynomials and exponential polynomials in several complex variables*. Invent. Math. **63** (**1**) (1981), 81–95.
+- [7] E. M. MATVEEV, *An explicit lower bound for a homogeneous rational linear form in logarithms of algebraic numbers. II*. Izv. Ross. Akad. Nauk Ser. Mat. **64** (**6**) (2000), 125–180.
+- [8] MAURICE MIGNOTTE, MICHEL WALDSCHMIDT, *Linear forms in two logarithms and Schneider's method. II*. Acta Arith. **53** (**3**) (1989), 251–287.
+- [9] MICHEL WALDSCHMIDT, *Minorations de combinaisons linéaires de logarithmes de nombres algébriques*. Canad. J. Math. **45** (**1**) (1993), 176–224.
 - [10] MICHEL WALDSCHMIDT, *Diophantine Approximation on Linear Algebraic Groups*. Springer-Verlag, 1999.
-- [11] KUN RUI YU, *Linear forms in p-adic logarithms*. Acta Arith. **53 (2)** (1989), 107–186.
+- [11] KUN RUI YU, *Linear forms in p-adic logarithms*. Acta Arith. **53** (**2**) (1989), 107–186.
 
 Nicolas GOUILLON
 

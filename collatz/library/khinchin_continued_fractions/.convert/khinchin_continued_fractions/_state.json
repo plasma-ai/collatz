@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:16:54.205647Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:27:07.963225Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "d3733f1a101a08f1b88290eb928925ee360614e707340056352f8bade4f76c90",
+  "seed_sha256": "46960d3101509af6b390940aae003a059cfbbfd06c530f4b97dd92ae7759d745",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "khinchin_continued_fractions.pdf",
     "size": 2931622,
-    "mtime_ns": 1790154592665808357,
+    "mtime_ns": 1790582607349994365,
     "pages": 112,
     "sha256": "9fc6553d8987c0e63f4d5902b238e68c71d6a1a16282c03a316655b572591a33",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:27:07.963225Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 107.971,
+      "pages": 112,
+      "chars": 142744,
+      "sha256": "a58b2409223cc0f7bf38dd39d5ff3fecefe563d74546e192503250b71195798c",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8547843790486767,
+      "tokens": 27021
     },
     "marker": {
       "timestamp": "2026-09-23T11:16:54.205647Z",
@@ -53,7 +53,7 @@
       "chars": 147121,
       "sha256": "601e33ce540baf410f329392485dc276ffedf7980a58ce4ceab5f1c69a465391",
       "notes": null,
-      "similarity": 0.7040530393216241,
+      "similarity": 0.6872341985628391,
       "tokens": 27036
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:10:58.793135Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:25:18.672375Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 180.476,
+      "seconds": 180.986,
       "pages": 105,
-      "chars": 149365,
-      "sha256": "d3733f1a101a08f1b88290eb928925ee360614e707340056352f8bade4f76c90",
+      "chars": 149057,
+      "sha256": "46960d3101509af6b390940aae003a059cfbbfd06c530f4b97dd92ae7759d745",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 27457
+      "tokens": 27392
     },
     "markitdown": {
       "timestamp": null,

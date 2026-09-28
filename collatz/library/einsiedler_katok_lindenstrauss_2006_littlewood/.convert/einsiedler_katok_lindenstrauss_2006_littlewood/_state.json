@@ -12,18 +12,18 @@
   "source": {
     "name": "einsiedler_katok_lindenstrauss_2006_littlewood.pdf",
     "size": 441125,
-    "mtime_ns": 1790154592610389417,
+    "mtime_ns": 1790582607250724207,
     "pages": 48,
     "sha256": "8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "7c11508c50c3ccf9e65f82e7ad12178866be451ca1db882c25e22107251f1609",
+      "stamp": "1574062acaec935c2522ba84e62fe210a30bebbc4d8c24e6c4400d124e464361",
       "sha256": "fb0b9ab89e2280763298854ca7d41e612163ceb14a28c42057c26ef2ab04224c"
     },
     "tex": {
-      "stamp": "0873b15f1689199a2f04083ae0b9910158ca90c0e8a37b386daf78e5e43694ef",
+      "stamp": "da0a728599514cfc17ed294baa3234951011282acbe52b0450ee12e0d0581bd3",
       "sha256": "8d2df0281f8644145d47dbfa415d71a3fc9802a6559d4166181e15bd74ec2ce3"
     }
   },

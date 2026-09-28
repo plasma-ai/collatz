@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:08:35.889308Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:24:42.025312Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "f70dd0dcbcea2430dc0fe835c7ca1230c738f73d9ac5ef47c61559882e1e0c23",
@@ -12,7 +12,7 @@
   "source": {
     "name": "official.pdf",
     "size": 211308,
-    "mtime_ns": 1790154592641567636,
+    "mtime_ns": 1790582607294389961,
     "pages": 6,
     "sha256": "dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:24:42.025312Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 23.193,
+      "pages": 6,
+      "chars": 10509,
+      "sha256": "7282059ab3b99d85144dd9bea4413c23003b4103eed31aa7abd4fa45089ddfed",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8733191790516631,
+      "tokens": 2135
     },
     "marker": {
       "timestamp": "2026-09-23T11:08:35.889308Z",
@@ -69,10 +69,10 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:07:48.505550Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:21:47.100429Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 49.853,
+      "seconds": 28.684,
       "pages": 6,
       "chars": 10602,
       "sha256": "f70dd0dcbcea2430dc0fe835c7ca1230c738f73d9ac5ef47c61559882e1e0c23",

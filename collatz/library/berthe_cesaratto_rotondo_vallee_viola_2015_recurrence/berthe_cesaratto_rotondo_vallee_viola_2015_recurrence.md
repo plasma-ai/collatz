@@ -239,7 +239,7 @@ We now recall some basic facts on the underlying dynamical system, together with
 
 *The underlying dynamical system.* We consider the dynamical system  $(\mathcal{I}, V)$  associated with the unit interval  $\mathcal{I}$  and the Gauss map  $V$ , defined by
 
-$$V(x) = \frac{1}{x} - \left\lfloor \frac{1}{x} \right\rfloor = \begin{cases} \frac{1}{x} \\ x \end{cases} \quad \text{for } x \neq 0, \quad V(0) = 0.$$
+$$V(x) = \frac{1}{x} - \left\lfloor \frac{1}{x} \right\rfloor = \left\{ \frac{1}{x} \right\} \quad \text{for } x \neq 0, \quad V(0) = 0.$$
 
 The map  $V$  builds the continued fraction expansion of  $\alpha$ , via the function  $m(\alpha) := \lfloor 1/\alpha \rfloor$ , as
 

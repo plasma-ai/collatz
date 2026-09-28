@@ -10,7 +10,7 @@ K. R. MATTHEWS (BRISBANE)
 
 $$(1) \quad T(x) = \frac{m_i x - r_i}{d} \quad \text{if } x \equiv i \pmod{d}.$$
 
-A central property of the mapping  $T$  is that the inverse image of a congruence class  $\text{mod } m$  is a union of congruence classes  $\text{mod } md$ . (See [5, Lemma 2.1, page 31].) It is this property that enables  $T$  to be extended uniquely to a continuous mapping of the set of  $d$ -adic integers into itself (see [4, pages 172–174]) and to a continuous mapping of  $\widehat{\mathbb{Z}}$  into itself. This ring can be obtained as the projective limit of the projective system of natural homomorphisms  $\phi_{n,m} : \mathbb{Z}_n \rightarrow \mathbb{Z}_m$ , where  $m \mid n$  and  $\mathbb{Z}_m = \mathbb{Z}/m\mathbb{Z}$ .
+A central property of the mapping  $T$  is that the inverse image of a congruence class  $\text{mod } m$  is a union of congruence classes  $\text{mod } md$ . (See [5, Lemma 2.1, page 31].) It is this property that enables  $T$  to be extended uniquely to a continuous mapping of the set of  $d$ -adic integers into itself (see [4, pages 172–174]) and to a continuous mapping of  $\widehat{\mathbb{Z}}$  into itself. This ring can be obtained as the projective limit of the projective system of natural homomorphisms  $\phi_{n,m} : \mathbb{Z}_n \rightarrow \mathbb{Z}_m$ , where  $m|n$  and  $\mathbb{Z}_m = \mathbb{Z}/m\mathbb{Z}$ .
 
  $\widehat{\mathbb{Z}}$  has a topology for which the congruence classes  $(\text{mod } m)$  form a base for the open sets (see [8, Chapter 3.5]). Denoting the congruence class  $\{x \in \widehat{\mathbb{Z}} : x \equiv j \pmod{m}\}$  by  $B(j, m)$ , there is a unique Haar probability measure  $\sigma$  on  $\widehat{\mathbb{Z}}$  with the property that  $\sigma(B(j, m)) = 1/m$ .
 
@@ -138,9 +138,7 @@ If  $m \mid n$ , each ergodic set  $S_i^{(n)} \bmod n$  is contained in exactly 
 
 **Proof.** This divides naturally into several cases. We write  $m = MM'$ ,  $n = NN'$ , where  $M, N \in \mathcal{N}_1$  and  $M', N' \in \mathcal{N}_2$  with  $M \mid N$ ,  $M' \mid N'$ .
 
-(i)  $m = M'$ ,  $n = N'$ . This is straightforward and uses Lemmas 2.7 and 3.5 of [2]. For by an examination of the orbit nature of equivalence classes of  $Q(M')$  and  $Q(N')$ , it is easy to prove that if an ergodic set  $S' \bmod M'$  splits into a union  $S_1 \cup \dots \cup S_t$  of ergodic sets  $\bmod N'$ , then
-
-each  $S_i$  is intersected by every congruence class in  $S'$  in the same number of congruence classes mod  $N'$ .
+(i)  $m = M'$ ,  $n = N'$ . This is straightforward and uses Lemmas 2.7 and 3.5 of [2]. For by an examination of the orbit nature of equivalence classes of  $Q(M')$  and  $Q(N')$ , it is easy to prove that if an ergodic set  $S' \bmod M'$  splits into a union  $S_1 \cup \dots \cup S_t$  of ergodic sets  $\bmod N'$ , then each  $S_i$  is intersected by every congruence class in  $S'$  in the same number of congruence classes  $\text{mod } N'$ .
 
 - (ii)  $m = M, n = N$ . This was Remark 2.1 in [2].
 - (iii) The remaining cases use Lemma 3.1 to reduce the problem to cases (i) and (ii).
@@ -149,7 +147,7 @@ Remark 3.3. From Corollary 3.1 and Theorem 3.1, it follows that the ergodic sets
 
 EXAMPLE 3.1. The mapping  $T(x) = x/2$  if  $x$  is even,  $T(x) = (5x - 3)/2$  if  $x$  is odd (Example 1.2 of [2]). Here  $\Delta = 3$  and there are finitely many ergodic sets:
 
-- (i)  $S_1^{(m)} = \widehat{\mathbb{Z}}$  if  $\gcd(m, 15) = 1$ ;
+- (i)  $S_1^{(m)} = \widehat{\mathbb{Z}}$  if  $\text{gcd}(m, 15) = 1$ ;
 - (ii)  $S_1^{(m)} = 3\widehat{\mathbb{Z}}$  and  $S_2^{(m)} = \widehat{\mathbb{Z}} \setminus 3\widehat{\mathbb{Z}}$  if  $3 \mid m$  and  $5 \nmid m$ ;
 - (iii)  $S_1^{(m)} = \widehat{\mathbb{Z}} \setminus 5\widehat{\mathbb{Z}}$  if  $3 \nmid m$  and  $5 \mid m$ ;
 - (iv)  $S_1^{(m)} = 3\widehat{\mathbb{Z}} \setminus 5\widehat{\mathbb{Z}}$  and  $S_2^{(m)} = (\widehat{\mathbb{Z}} \setminus 3\widehat{\mathbb{Z}}) \setminus 5\widehat{\mathbb{Z}}$  if  $15 \mid m$ .
@@ -161,18 +159,18 @@ There are two projective systems of ergodic sets. We have, for example,
 
 EXAMPLE 3.2. The mapping  $T(x) = 7x/2$  if  $x$  is even,  $T(x) = (7x + 3)/2$  if  $x$  is odd. Here  $\Delta = 3$  and there are infinitely many ergodic sets:
 
-- (i)  $S_1^{(m)} = \widehat{\mathbb{Z}}$  if  $\gcd(m, 21) = 1$ ;
+- (i)  $S_1^{(m)} = \widehat{\mathbb{Z}}$  if  $\text{gcd}(m, 21) = 1$ ;
 - (ii)  $S_1^{(m)} = 3\widehat{\mathbb{Z}}$  and  $S_2^{(m)} = \widehat{\mathbb{Z}} \setminus 3\widehat{\mathbb{Z}}$  if  $3 \mid m$  and  $7 \nmid m$ ;
-- (iii)  $S_1^{(m)} = T^t(\widehat{\mathbb{Z}})$  if  $m = 7^t n$  and  $\gcd(21, n) = 1$ ;
+- (iii)  $S_1^{(m)} = T^t(\widehat{\mathbb{Z}})$  if  $m = 7^t n$  and  $\text{gcd}(21, n) = 1$ ;
 - (iv)  $S_1^{(m)} = S_1^{(7^t)} \cap 3\widehat{\mathbb{Z}}$  and  $S_2^{(m)} = S_1^{(7^t)} \cap (\widehat{\mathbb{Z}} \setminus 3\widehat{\mathbb{Z}})$  if  $m = 7^t n, 3 \mid n, 7 \nmid n$ .
 
 Here  $M_m(S_1^{(m)})$  is primitive, whereas  $M_m(S_2^{(m)})$  is periodic of order 2. Again there are two projective systems of ergodic sets.
 
-**4. Construction of ergodic measures on  $\widehat{\mathbb{Z}}$ .** Let  $\mathcal{B}(m)$  denote the  $\sigma$ -algebra generated by all congruence classes  $B(j, l)$ , where  $l \mid m$ . If  $\mathcal{D}$  is a projective system of ergodic sets and  $S \in \mathcal{D}$  is an ergodic set mod  $m$ , then (4) defines a measure  $\mu_S$  on  $\mathcal{B}(m)$ :
+**4. Construction of ergodic measures on  $\widehat{\mathbb{Z}}$ .** Let  $\mathcal{B}(m)$  denote the  $\sigma$ -algebra generated by all congruence classes  $B(j, l)$ , where  $l \mid m$ . If  $\mathcal{D}$  is a projective system of ergodic sets and  $S \in \mathcal{D}$  is an ergodic set  $\text{mod } m$ , then (4) defines a measure  $\mu_S$  on  $\mathcal{B}(m)$ :
 
 $$(8) \quad \mu_S(A) = \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sigma(T^{-K}(A) \cap S)}{\sigma(S)}.$$
 
-Remark 4.1. We will have occasion to use the fact that in (8),  $S$  can be replaced by any subset consisting of one or more congruence classes mod  $m$  contained in  $S$ .
+Remark 4.1. We will have occasion to use the fact that in (8),  $S$  can be replaced by any subset consisting of one or more congruence classes  $\text{mod } m$  contained in  $S$ .
 
 The next result shows that each of the  $r(\Delta)$  families of probability measures  $\mu_S$  defined by (8) is consistent:
 
@@ -206,7 +204,7 @@ $$\mu_S(B(j, md)) = \frac{1}{d} \mu_{\Phi_{md, m}(S)}(B(j, m))$$
 
 if  $S \in \mathcal{D}_i$  is an ergodic set mod  $md$ . By [2, Lemma 2.7] we have  $\Phi_{md, m}(S) = S$ . Hence
 
-$$\begin{aligned} (10) \quad \mu_S(B(j, md)) &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\text{card}_{md^{K+1}} \{T^{-K}(B(j, md)) \cap S\}}{\text{card}_{md^{K+1}}(S)} \\ &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sum_{k=1}^t p_{Kjjk}(md, m)}{\text{card}_{md^{K+1}}(S)}. \end{aligned}$$
+$$\begin{aligned} (10) \quad \mu_S(B(j, md)) &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\text{card}_{md^{K+1}} \{T^{-K}(B(j, md)) \cap S\}}{\text{card}_{md^{K+1}}(S)} \\ &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sum_{k=1}^t p_{Kjj_k}(md, m)}{\text{card}_{md^{K+1}}(S)}. \end{aligned}$$
 
 Here  $S = \bigcup_{i=1}^t B(j_i, m)$  and  $p_{Kjl}(n, m) = \text{card}_{nd^k}(T^{-K}(B(j, n)) \cap B(l, m))$ , where  $m \mid n$ .
 
@@ -216,7 +214,7 @@ $$(11) \quad p_{Kjl}(mm', m) = p_{Kjl}(m, m)$$
 
 if  $\text{gcd}(m', m_i) = 1$  for  $i = 0, \dots, d-1$ . Hence (10) becomes
 
-$$\begin{aligned} \mu_S(B(j, md)) &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sum_{k=1}^t p_{Kjjk}(m, m)}{\text{card}_{md^{K+1}}(S)} \\ &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sum_{k=1}^t p_{Kjjk}(m, m)}{d \text{card}_{md^K}(S)} \\ &= \frac{1}{d} \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\text{card}_{md^K}(T^{-K}(B(j, m)) \cap S)}{\text{card}_{md^K}(S)} \\ &= \frac{1}{d} \mu_S(B(j, m)). \end{aligned}$$
+$$\begin{aligned} \mu_S(B(j, md)) &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sum_{k=1}^t p_{Kjj_k}(m, m)}{\text{card}_{md^{K+1}}(S)} \\ &= \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\sum_{k=1}^t p_{Kjj_k}(m, m)}{d \text{card}_{md^K}(S)} \\ &= \frac{1}{d} \lim_{N \rightarrow \infty} \frac{1}{N} \sum_{K \leq N} \frac{\text{card}_{md^K}(T^{-K}(B(j, m)) \cap S)}{\text{card}_{md^K}(S)} \\ &= \frac{1}{d} \mu_S(B(j, m)). \end{aligned}$$
 
 Finally,  $\mu_i(T^{-1}(A)) = \mu_i(A)$  holds if  $A \in \mathcal{B}(m)$  and hence by [1, Theorem 1.1, page 4], it also holds if  $A \in \mathcal{B}(\widehat{\mathbb{Z}})$ .
 
@@ -280,7 +278,7 @@ REFERENCES
 [1] P. Billingsley, *Ergodic Theory and Information*, Wiley, New York 1965.  
  [2] R. N. Buttsworth and K. R. Matthews, *On some Markov matrices arising from the generalized Collatz mapping*, Acta Arith. 55 (1990), 43–57.  
  [3] K. L. Chung, *Markov Chains*, Springer, Berlin 1960.  
- [4] K. R. Matthews and A. M. Watts, *A generalization of Hasse’s generalization of the Syracuse algorithm*, Acta Arith. 43 (1984), 167–175.  
+ [4] K. R. Matthews and A. M. Watts, *A generalization of Hasse's generalization of the Syracuse algorithm*, Acta Arith. 43 (1984), 167–175.  
  [5] ———, *A Markov approach to the generalized Syracuse algorithm*, ibid. 45 (1985), 29–42.  
  [6] K. R. Parthasarathy, *Probability Measures on Metric Spaces*, Academic Press, New York 1967.  
  [7] M. Pearl, *Matrix Theory and Finite Mathematics*, McGraw-Hill, New York 1973.

@@ -20,9 +20,7 @@ where  $p, q$  are given distinct primes, does not seem to be amenable by their 
 
 $$1 + p^x q^y = p^z + q^w$$
 
-can be treated by Baker's method for estimating linear forms in the logarithms of algebraic numbers. The essential tool in §1 is Lemma 1, due to Ellison [3] and specially made for the primes  $p = 2, q = 3$ . De Weger [10] has proved a corresponding result for all primes  $p, q$  with  $2 \leq p < q \leq 200$  and the method works for any pair of prime
-
-numbers. Thus the methods in §§1 and 2 extend to any pair of prime numbers  $p, q$  in place of 2, 3. The referee kindly pointed out to the authors that the methods used in §1 are quite similar to the following result, which is Theorem 2.3 in Paul Vojta's thesis [8]. In particular, Vojta gives an effective procedure for obtaining our Theorems 1–3, although he does not actually carry out this procedure.
+can be treated by Baker's method for estimating linear forms in the logarithms of algebraic numbers. The essential tool in §1 is Lemma 1, due to Ellison [3] and specially made for the primes  $p = 2, q = 3$ . De Weger [10] has proved a corresponding result for all primes  $p, q$  with  $2 \leq p < q \leq 200$  and the method works for any pair of prime numbers. Thus the methods in §§1 and 2 extend to any pair of prime numbers  $p, q$  in place of 2, 3. The referee kindly pointed out to the authors that the methods used in §1 are quite similar to the following result, which is Theorem 2.3 in Paul Vojta's thesis [8]. In particular, Vojta gives an effective procedure for obtaining our Theorems 1–3, although he does not actually carry out this procedure.
 
 **THEOREM (Vojta [8]).** *Let  $S$  be a finite set of places of  $\mathbb{Z}$  containing at most 3 elements. Fix integers  $a, b, c, d$ . Then there are only finitely many solutions to the equation  $ax + by + cz + d = 0$  in  $S$ -units  $x, y, z$ ; and these solutions can be effectively bounded in terms of  $a, b, c, d$ , and  $S$ .*
 
@@ -164,7 +162,7 @@ $$(1.8) \quad x < 1.5 \log \log z + 3.$$
 
 If  $z - x > 27$ , then it follows from (1.1) and (1.8) and Lemma 1 that
 
-$$\begin{aligned} \exp((z - 1.5 \log \log z - 3)(\log 2 - 0.1)) \\ < |2^{z-x} - 3^y| \leq 3^w/2 < 3^{\log z + 0.4}/2. \end{aligned}$$
+$$\begin{aligned} \exp((z - 1.5 \log \log z - 3)(\log 2 - 0.1)) \\ < |2^{z-x} - 3^y| \leq 3^w/2 < 3^{\log z+0.4}/2. \end{aligned}$$
 
 $$z < 1.9 \log x + 1.5 \log \log z + 3.4$$
 
@@ -397,9 +395,7 @@ For each possible common pairing we shall check the possible splittings in repre
 
 *Case (b2).* We may assume  $m = 2^a + 3^b c$  with  $a, b \in \mathbb{Z}$ ,  $c \in \{13/4, 5, 7, 11, 13, 17, 19, 25, 35, 43, 73, 97, 145, 259\}$ . Obviously  $3^b c$  should be split. If  $a \leq 0$ , then  $b$  is large and a splitting of  $3^b c$  as  $2^\alpha 3^\beta + 2^\gamma$  is impossible by Lemma 4, for  $m > M_4$  say. Thus  $3^b c = 2^\alpha 3^\beta + 3^\delta$ . Put  $B = \min(b, \beta, \delta)$ . If  $b = \beta = B$ , then we have  $c = 2^\alpha + 3^{\delta-B}$  which has at most two solutions, since the values  $2^x + 3^y$  of the solutions of Lemma 5 are distinct. If  $b = \delta = B$ , then  $c = 2^\alpha 3^{\beta-B} + 1$ , which gives at most one solution. If  $\beta = \delta = B$ , then  $3^{b-B} c = 2^\alpha + 1$ . Suppose  $3^b c = 2^{\alpha_1} 3^{B_1} + 3^{B_1} = 2^{\alpha_2} 3^{B_2} + 3^{B_2}$  with  $B_1 < B_2$ . Then  $2^{\alpha_1} + 1 = 2^{\alpha_2} 3^{B_2-B_1} + 3^{B_2-B_1}$ . By Theorem 3, there are at most two possible splittings for any  $c$ , since the 3-free parts of  $2^2 + 1, 2^4 + 1, 2^5 + 1, 2^7 + 1, 2^9 + 1$  are distinct. Then there are at most two distinct representations of  $m$ .
 
-*Case (b3).* We may assume  $m = 2^a c + 3^b$  with  $a, b \in \mathbb{Z}$ ,  $c \in \{7/3, 5, 7, 73/9, 11, 13, 17, 19, 25, 35, 41, 73, 97, 145, 259\}$ . By a similar
-
-reasoning as in Case (b2) but applying Theorem 2 instead of Theorem 3, we reach the conclusion that there are at most three distinct representations of  $m$ .  $\square$ 
+*Case (b3).* We may assume  $m = 2^a c + 3^b$  with  $a, b \in \mathbb{Z}$ ,  $c \in \{7/3, 5, 7, 73/9, 11, 13, 17, 19, 25, 35, 41, 73, 97, 145, 259\}$ . By a similar reasoning as in Case (b2) but applying Theorem 2 instead of Theorem 3, we reach the conclusion that there are at most three distinct representations of  $m$ .  $\square$
 
 **3. The number of representations of the form  $\sum_{i=1}^n p_1^{k_1} \cdots p_t^{k_t}$ .** Let  $T = \{p_1, \dots, p_t\}$  be a finite set of prime numbers. Let  $S$  be the set of integers of the form  $p_1^{k_1} \cdots p_t^{k_t}$  with  $k_1, \dots, k_t \in \mathbb{Z}$ .
 
@@ -453,9 +449,7 @@ $$(3.3) \quad \bigcup_{l=1}^r I_l = \bigcup_{l=1}^r J_l = I,$$
 
 $$\sum_{i \in I_l} w_i s_i - \sum_{j \in J_l} w'_j s'_j = 0 \quad \text{for } l = 1, \dots, r,$$
 
-but the left hand side of (3.3) has no vanishing subsums. If  $r = n$  then  $g_l + h_l = 2$  for all  $l = 1, \dots, r$ , where  $g_l, h_l$  denote the cardinal numbers of  $I_l$  and  $J_l$ , respectively. Therefore the two representations are not distinct, have vanishing subsums or  $\alpha$  is zero. This is a contradiction
-
-with the hypothesis. Thus we have  $1 \leq r \leq n-1$ . Now apply Lemma 6 to each equation in (3.3). Hence there are only finitely many projective points in  $\mathbf{P}^{g_l+h_l-1}(S(W)S)$ :
+but the left hand side of (3.3) has no vanishing subsums. If  $r = n$  then  $g_l + h_l = 2$  for all  $l = 1, \dots, r$ , where  $g_l, h_l$  denote the cardinal numbers of  $I_l$  and  $J_l$ , respectively. Therefore the two representations are not distinct, have vanishing subsums or  $\alpha$  is zero. This is a contradiction with the hypothesis. Thus we have  $1 \leq r \leq n-1$ . Now apply Lemma 6 to each equation in (3.3). Hence there are only finitely many projective points in  $\mathbf{P}^{g_l+h_l-1}(S(W)S)$ :
 
 $$\left( w_{i_{l_1}} s_{i_{l_1}} : \dots : w_{i_{l_{g_l}}} s_{i_{l_{g_l}}} : w'_{j_{l_1}} s'_{j_{l_1}} : \dots : w'_{j_{l_{h_l}}} s'_{j_{h_l}} \right)$$
 

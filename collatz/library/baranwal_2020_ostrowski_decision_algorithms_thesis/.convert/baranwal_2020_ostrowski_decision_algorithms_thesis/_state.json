@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:44.617232Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:26:10.413454Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "c06137cb242035c428f132b87ca88673e440342617d731d24f9ec7dda24ce4a9",
+  "seed_sha256": "3699f6cdb4896e01c7a2973810538ce0d9920ef073bf7d8f8abec0b6be596296",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "baranwal_2020_ostrowski_decision_algorithms_thesis.pdf",
     "size": 1369987,
-    "mtime_ns": 1790154592524674846,
+    "mtime_ns": 1790582606995633643,
     "pages": 65,
     "sha256": "89501166a92f5b9f7de86d582dbb85cf34231e4df93404f36613cd18120c8b83",
     "invalidated": false
@@ -29,20 +29,20 @@
       "chars": 83396,
       "sha256": "76b0fd261c25fd6d88ca9819bfb8c58133379e21c665f7aaa3b15814c2425ec3",
       "notes": null,
-      "similarity": 0.6772007727574176,
+      "similarity": 0.6734328012953967,
       "tokens": 16394
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:26:10.413454Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 166.347,
+      "pages": 65,
+      "chars": 89343,
+      "sha256": "977111db6437a2b0877ce4ed92a1cff244969428b42d9a5d131bdb8161dd66bf",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.846569575605871,
+      "tokens": 17191
     },
     "marker": {
       "timestamp": "2026-09-23T10:49:30.731726Z",
@@ -53,7 +53,7 @@
       "chars": 95286,
       "sha256": "9c3344cabfd3c213fd7fedeeb5a14963980551621500f4b8c9541c35f9a9e964",
       "notes": null,
-      "similarity": 0.7572519083969466,
+      "similarity": 0.7536183478067245,
       "tokens": 17284
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:44:05.625200Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:19:47.337256Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 286.205,
+      "seconds": 397.103,
       "pages": 65,
-      "chars": 93267,
-      "sha256": "c06137cb242035c428f132b87ca88673e440342617d731d24f9ec7dda24ce4a9",
+      "chars": 92662,
+      "sha256": "3699f6cdb4896e01c7a2973810538ce0d9920ef073bf7d8f8abec0b6be596296",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 17952
+      "tokens": 17879
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:33.035978Z",
@@ -89,7 +89,7 @@
       "chars": 105208,
       "sha256": "01b1eebcbf33646ba61655cdc6bcc77295b6862715619133b08bea03dca877d9",
       "notes": null,
-      "similarity": 0.4940420130215798,
+      "similarity": 0.4914145040516976,
       "tokens": 20620
     },
     "opendataloader": {
@@ -101,7 +101,7 @@
       "chars": 79340,
       "sha256": "3bcac8d2050a89bb240f93d5d0d4788a1879142b63e947373bc4334fc5e83ed3",
       "notes": null,
-      "similarity": 0.68724577923887,
+      "similarity": 0.6841914126882142,
       "tokens": 17574
     },
     "pymupdf": {
@@ -113,7 +113,7 @@
       "chars": 91480,
       "sha256": "050de542df9bdc7c9712c774a40c8b60cb7d775662b303e85ab855cd2594cd0d",
       "notes": null,
-      "similarity": 0.6067573321311394,
+      "similarity": 0.6040170725583731,
       "tokens": 21687
     }
   },

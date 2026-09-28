@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:42.629658Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:22:03.873879Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "3268ea626af657a954d493c324ee5c09af646b3325feeda86d091586c22029ea",
+  "seed_sha256": "331f48d08e8b0e68690e3fccb7eb597296422c14f65814efeb0f0411ba073587",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "adamczewski_faverjon_2023_nishioka_journal.pdf",
     "size": 656805,
-    "mtime_ns": 1790154592490807903,
+    "mtime_ns": 1790582606916406777,
     "pages": 19,
     "sha256": "28d5f1b1bebb8ca67ff354b8ab7b568cbd3fcfa98acb55d50468b69e58f21251",
     "invalidated": false
@@ -29,20 +29,20 @@
       "chars": 44682,
       "sha256": "d44e593bca59b11376b1abf4a99104842c2b2447dda2d0a2973d1656ea99ee1e",
       "notes": null,
-      "similarity": 0.5723084074138632,
+      "similarity": 0.5724907063197026,
       "tokens": 8416
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:22:03.873879Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 61.652,
+      "pages": 19,
+      "chars": 51166,
+      "sha256": "e773a01a2758711e082e0adb80f5a49dda1646fbd2c68e4cfa4338d09f5805cd",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8016146266175946,
+      "tokens": 8310
     },
     "marker": {
       "timestamp": "2026-09-23T10:45:57.049043Z",
@@ -53,7 +53,7 @@
       "chars": 55862,
       "sha256": "e8381c39b7aef310d1b5cbc384d3dd545c055076921a3428f0ae92a8956bd836",
       "notes": null,
-      "similarity": 0.8110732242963647,
+      "similarity": 0.809336722902704,
       "tokens": 8364
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:40:22.638905Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:30.043879Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 56.292,
+      "seconds": 87.502,
       "pages": 19,
-      "chars": 53258,
-      "sha256": "3268ea626af657a954d493c324ee5c09af646b3325feeda86d091586c22029ea",
+      "chars": 53200,
+      "sha256": "331f48d08e8b0e68690e3fccb7eb597296422c14f65814efeb0f0411ba073587",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 8687
+      "tokens": 8693
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:28.060817Z",
@@ -89,7 +89,7 @@
       "chars": 54993,
       "sha256": "b989827e9ed0ff122c3424a994f08eb16f0e88e44c3bc9d4279ec285f5cf12ec",
       "notes": null,
-      "similarity": 0.0817973406694177,
+      "similarity": 0.08168691267476506,
       "tokens": 6266
     },
     "opendataloader": {
@@ -101,7 +101,7 @@
       "chars": 35448,
       "sha256": "78710226d060e7e5f3195d595c14a8ab14c60a6b4b7b1e200694d894421fe721",
       "notes": null,
-      "similarity": 0.6235604606525912,
+      "similarity": 0.6232535827786773,
       "tokens": 7912
     },
     "pymupdf": {
@@ -113,7 +113,7 @@
       "chars": 46992,
       "sha256": "c739b36b63e8c134980bc60eec419660526b772b48cadf635ace987a7f706e12",
       "notes": null,
-      "similarity": 0.48594261505873293,
+      "similarity": 0.48582567261876114,
       "tokens": 12043
     }
   },

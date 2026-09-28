@@ -12,18 +12,18 @@
   "source": {
     "name": "bajpai_bennett_2024_effective_sunit_equations.pdf",
     "size": 374531,
-    "mtime_ns": 1790154592519597733,
+    "mtime_ns": 1790582606986663197,
     "pages": 30,
     "sha256": "be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2f076e0fba57df682296cb0043f6d23b0d105d4320d37e5a5a642c2a04bd2b0c",
+      "stamp": "9dcfbefd42c80f27939d62aebb18880fc48b4dcb544c2a1aac5061da79e5b27d",
       "sha256": "be6cea82f9b5fc09fc3b647fb593d3cedf8cb0e3bcf4de1976f9ee5a4378728d"
     },
     "tex": {
-      "stamp": "fd8c20b643d5ea3bf7f26bdf179bfb8ddc2108f88abc6402e8a2d73bb1de3394",
+      "stamp": "52b67ad96de44be83678e7fef0579da6b4c10763e75e0b16630a11d5a5552fd7",
       "sha256": "b553479c29e8b3f63ccdcb1af9541a072c651a5155e8d9ef3bf4db7e30f1e8b3"
     }
   },

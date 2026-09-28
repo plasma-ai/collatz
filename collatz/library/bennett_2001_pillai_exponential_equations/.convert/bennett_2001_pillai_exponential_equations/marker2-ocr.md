@@ -50,11 +50,11 @@ This theorem sharpens work of Le ([Le, Theorem 2]; see also Shorey [Sh]) who obt
 
 As evidence for this, we provide a number of results, the first two of which indicate that Conjecture 1.2 is true if  $c$  is either “sufficiently large” or “sufficiently small”, with respect to  $a$  and  $b$ . The first of these is an explicit version of the aforementioned theorem of Pillai, valid additionally for pairs  $(a, b)$  which fail to be relatively prime (we note that Pillai's treatment of this latter situation in [Pi2] is inadequate).
 
-**Theorem 1.3** If  $a, b$  and  $c$  are positive integers with  $a, b \geq 2$  and
+**Theorem 1.3** *If  $a, b$  and  $c$  are positive integers with  $a, b \geq 2$  and*
 
 $$c \geq b^{2a^2 \log a} \quad (\text{or, if } a \text{ is prime, } c \geq b^a),$$
 
-then equation (1.1) has at most one solution in positive integers  $x$  and  $y$ .
+*then equation (1.1) has at most one solution in positive integers  $x$  and  $y$ .*
 
 We take this opportunity to observe that the exponents above are artifices of our proof and may be somewhat reduced, via more precise application of lower bounds for linear forms in logarithms of algebraic numbers.
 
@@ -62,7 +62,7 @@ If, instead, we suppose that  $c$  is suitably small, relative to  $a$  and  $b$
 
 $$\delta(a, b) = \frac{\log a_0}{\log a} \quad \text{and} \quad \delta^*(a, b) = \max\{\delta(a, b), 1 - \delta(a, b)\}.$$
 
-**Theorem 1.4** If  $a, b$  and  $c$  are positive integers with  $a, b \geq 2$ , then equation (1.1) has at most one solution in positive integers  $x$  and  $y$  with
+**Theorem 1.4** *If  $a, b$  and  $c$  are positive integers with  $a, b \geq 2$ , then equation (1.1) has at most one solution in positive integers  $x$  and  $y$  with*
 
 $$b^y \geq 6000 \quad c^{1/\delta^*(a,b)}.$$
 
@@ -70,11 +70,11 @@ Terai [Te, Theorem 3] obtained a result of this shape, under the additional assu
 
 In case  $c = 1$ , Conjecture 1.2 is a well known theorem of Leveque [Lev] (proved, independently, by Cassels [Ca]). Terai (Theorem 4 of [Te]) considered the case  $c = 2$  under the restrictive (and, as it transpires, unnecessary) condition that  $(x, y) = (1, 2)$  is a solution to (1.1). In fact, one may derive an efficient procedure for testing the validity of this conjecture for any fixed  $c$ , thereby generalizing Leveque's theorem; for small values, we have:
 
-**Theorem 1.5** If  $a, b$  and  $c$  are integers with  $a, b \geq 2$  and  $1 \leq c \leq 100$ , then equation (1.1) has at most one solution in positive integers  $x$  and  $y$ , except for triples  $(a, b, c)$  satisfying
+**Theorem 1.5** *If  $a, b$  and  $c$  are integers with  $a, b \geq 2$  and  $1 \leq c \leq 100$ , then equation (1.1) has at most one solution in positive integers  $x$  and  $y$ , except for triples  $(a, b, c)$  satisfying*
 
 $$(a, b, c) \in \{(3, 2, 1), (2, 3, 5), (2, 3, 13), (4, 3, 13), (16, 3, 13), \\ (2, 5, 3), (13, 3, 10), (91, 2, 89), (6, 2, 4), (15, 6, 9)\}.$$
 
-In each of these cases, (1.1) has precisely two positive solutions.
+*In each of these cases, (1.1) has precisely two positive solutions.*
 
 Finally, if we restrict our attention to prime values of  $a$  (where we assume that  $c$  is positive), we may verify Conjecture 1.2 for a number of fixed values of  $a$ . The first result of this nature was obtained by Scott [Sc] in the case  $a = 2$  (we will discuss this in more detail in Section 2). We prove:
 
@@ -96,9 +96,7 @@ Before we proceed with the proofs of our Theorems, we will mention a related res
 
 **Proposition 2.1** *If  $b > 1$  and  $c$  are positive integers and  $a$  is a positive rational prime, then equation (1.1) has at most one solution in positive integers  $x$  and  $y$  unless either  $(a, b, c) = (3, 2, 1)$ ,  $(2, 3, 5)$ ,  $(2, 3, 13)$  or  $(2, 5, 3)$ , or  $a > 2$ ,  $\gcd(a, b) = 1$  and the smallest  $t \in \mathbb{N}$  such that  $b^t \equiv 1 \pmod{a}$  satisfies  $t \equiv 1 \pmod{2}$ . In these situations, the given equation has at most two such solutions. If equation (1.1), with the above hypotheses, has distinct positive solutions  $(x_1, y_1)$  and  $(x_2, y_2)$ , then  $y_2 - y_1 \equiv 1 \pmod{2}$ , unless  $(a, b, c) = (3, 2, 1)$ ,  $(2, 3, 5)$ ,  $(2, 3, 13)$ ,  $(2, 5, 3)$  or  $(13, 3, 10)$ .*
 
-This result establishes Conjecture 1.2 in the case  $a = 2$  and includes the pairs  $(a, b) = (3, 2)$  and  $(2, 3)$  as special cases (Conjecture 1.2 for these pairs was an old question of Pillai [Pi2], resolved via the theory of linear forms in logarithms of algebraic numbers by Stroeker and Tijdeman [StTi]; see also Chein [Ch] and Herschfeld [He]). From Proposition 2.1, we can, in the proof of Theorem 1.1, restrict attention
-
-to those  $a$  that possess at least two distinct prime factors (so that  $a \geq 6$ ). For Theorems 1.3, 1.4 and 1.5, we will also suppose that  $a \geq 6$ , an assumption we will not justify until Section 7 (the proof of Theorem 1.6 will not rely upon any prior results). In all cases, we will henceforth assume, without loss of generality, that  $a$  and  $b$  are not perfect powers and that  $c$  is positive.
+This result establishes Conjecture 1.2 in the case  $a = 2$  and includes the pairs  $(a, b) = (3, 2)$  and  $(2, 3)$  as special cases (Conjecture 1.2 for these pairs was an old question of Pillai [Pi2], resolved via the theory of linear forms in logarithms of algebraic numbers by Stroeker and Tijdeman [StTi]; see also Chein [Ch] and Herschfeld [He]). From Proposition 2.1, we can, in the proof of Theorem 1.1, restrict attention to those  $a$  that possess at least two distinct prime factors (so that  $a \geq 6$ ). For Theorems 1.3, 1.4 and 1.5, we will also suppose that  $a \geq 6$ , an assumption we will not justify until Section 7 (the proof of Theorem 1.6 will not rely upon any prior results). In all cases, we will henceforth assume, without loss of generality, that  $a$  and  $b$  are not perfect powers and that  $c$  is positive.
 
 ### 3 Proof of Theorem 1.1
 
@@ -298,15 +296,15 @@ and (3.6) that  $y_3 < 5309 \log a$  and so we necessarily have  $\frac{x_3}{y_3
 
 The only  $a$  and  $b$  under consideration for which we find a partial quotient  $a_k$  with  $k \leq 19$  and  $a_k \geq 100000$  are given in the following table
 
-|        | $a$  | $b$                 | $a_k$              |
-|--------|------|---------------------|--------------------|
-| (3.10) | 1029 | 257                 | $a_4 = 146318$     |
-|        | 1837 | 204                 | $a_{16} = 1859087$ |
-|        | 2105 | 526                 | $a_{14} = 149863$  |
-|        | 2179 | 33                  | $a_8 = 169118$     |
-|        | 2194 | 731                 | $a_4 = 251316$     |
-|        | 3741 | 5                   | $a_{14} = 197241$  |
-| 4348   | 621  | $a_{15} = 132488$ . |                    |
+|        | $a$  | $b$ | $a_k$               |
+|--------|------|-----|---------------------|
+| (3.10) | 1029 | 257 | $a_4 = 146318$      |
+|        | 1837 | 204 | $a_{16} = 1859087$  |
+|        | 2105 | 526 | $a_{14} = 149863$   |
+|        | 2179 | 33  | $a_8 = 169118$      |
+|        | 2194 | 731 | $a_4 = 251316$      |
+|        | 3741 | 5   | $a_{14} = 197241$   |
+|        | 4348 | 621 | $a_{15} = 132488$ . |
 
 On the other hand, (3.9) implies, since  $b \geq 2$  (and  $a \geq 15$  if  $b = 2$ ), that  $a_{r+1} > 100000$  provided  $y_3 \geq 38$ . It follows that  $y_3 \leq 37$  in all cases (since a much stronger result is a consequence of (3.9) for those  $(a, b)$  listed in (3.10)). Since
 
@@ -328,7 +326,7 @@ $$b^{n(a, b)} = 1 + la^{m(a, b)}$$
 
 with  $l$  an integer,  $\gcd(l, a) = 1$ ,  $m(a, b) \geq 2$  and  $n(a, b)$  minimal. That such  $m(a, b)$  and  $n(a, b)$  exist follows from e.g. Ribenboim [Ri, (C6.5)]. We have
 
-**Lemma 4.1** *Suppose that  $a$  and  $b$  are relatively prime integers with  $a, b \geq 2$ . If  $N, M \geq 2$  are positive integers with  $M \geq m(a, b)$  and  $b^N \equiv 1 \pmod{a^M}$ , then  $N$  is divisible by  $n(a, b)a^{M-m(a, b)}$ .*
+**Lemma 4.1** Suppose that  $a$  and  $b$  are relatively prime integers with  $a, b \geq 2$ . If  $N, M \geq 2$  are positive integers with  $M \geq m(a, b)$  and  $b^N \equiv 1 \pmod{a^M}$ , then  $N$  is divisible by  $n(a, b)a^{M-m(a, b)}$ .
 
 In essence, this follows from the well known fact that, if  $x$  and  $y$  are non-zero, relatively prime integers and  $n > 1$ , then
 
@@ -684,9 +682,7 @@ We thus have
 
 $$(6.4) \quad a_{r+1} > \frac{b^{y_2} \log a}{c y_2} - 2 = \frac{b^{q_r} \log a}{c q_r} - 2.$$
 
-For each pair  $(a, b)$  under consideration, we compute the initial terms in the continued fraction expansions to  $\frac{\log b}{\log a}$  via Maple V and check to see if there exists a convergent  $p_r/q_r$  with  $p_r < 2410 \log b$ ,  $p_r \geq 2$ ,  $q_r \geq 3$  and related partial quotient  $a_{r+1}$  satisfying (6.4). This is a relatively substantial calculation, as there are roughly seven million pairs  $(a, b)$  to treat. We find that the numerators  $p_r$  satisfy  $p_{16} > 2410 \log b$ , with precisely three exceptions corresponding to  $(a, b) = (98, 17)$ ,  $(108, 53)$  and  $(165, 91)$ . In the first of these, we have  $p_{18} > 2410 \log b$ , while in the second and third, we have  $p_{17} > 2410 \log b$ . The largest partial quotient we encounter, associated with a convergent for which  $p_r < 2410 \log b$ , is  $a_8 = 15741332$ , corresponding
-
-to  $(a, b) = (1968, 1937)$  (this contradicts (6.4), however). In fact, the only  $(a, b)$  not excluded by Proposition 2.1 for which we find convergents and partial quotients satisfying all the desired properties have either  $(p_r, q_r) = (2, 3)$  or are as given in the following table:
+For each pair  $(a, b)$  under consideration, we compute the initial terms in the continued fraction expansions to  $\frac{\log b}{\log a}$  via Maple V and check to see if there exists a convergent  $p_r/q_r$  with  $p_r < 2410 \log b$ ,  $p_r \geq 2$ ,  $q_r \geq 3$  and related partial quotient  $a_{r+1}$  satisfying (6.4). This is a relatively substantial calculation, as there are roughly seven million pairs  $(a, b)$  to treat. We find that the numerators  $p_r$  satisfy  $p_{16} > 2410 \log b$ , with precisely three exceptions corresponding to  $(a, b) = (98, 17)$ ,  $(108, 53)$  and  $(165, 91)$ . In the first of these, we have  $p_{18} > 2410 \log b$ , while in the second and third, we have  $p_{17} > 2410 \log b$ . The largest partial quotient we encounter, associated with a convergent for which  $p_r < 2410 \log b$ , is  $a_8 = 15741332$ , corresponding to  $(a, b) = (1968, 1937)$  (this contradicts (6.4), however). In fact, the only  $(a, b)$  not excluded by Proposition 2.1 for which we find convergents and partial quotients satisfying all the desired properties have either  $(p_r, q_r) = (2, 3)$  or are as given in the following table:
 
 |       | $a$ | $b$ | $r$ | $a_r$ | $p_r$ | $q_r$ | $c$            |
 |-------|-----|-----|-----|-------|-------|-------|----------------|
@@ -813,9 +809,7 @@ Here,  $j$  and  $t$  are integers with  $\gcd(j, a) = 1$ ,  $t$  odd and
 
 $$1 \leq j \leq a^{\frac{x_1-y_1}{y_1}}, \quad 1 \leq t < \frac{2410 \log a}{a^{x_1-1}}.$$
 
-For each of these quadruples, we obtain congruence conditions upon  $x_2$  such that  $a^{x_2} = b^{y_2} + c$ , by considering the equation modulo  $m$  for  $m \in \{3, 4, 5, 7, 11, 13\}$ . In conjunction with the fact that  $x_2 \equiv x_1 \pmod{s}$  where  $s$  is the smallest positive integer
-
-such that  $a^s \equiv 1 \pmod{b}$ , these conditions lead to contradictions in all cases except  $(a, b, c, y_2) = (79, 243321, 249718, 6242)$ . For this quadruple  $(a, b, c, y_2)$ , we have  $b^{y_2} + c \not\equiv 0 \pmod{a^6}$ , and hence conclude as desired.
+For each of these quadruples, we obtain congruence conditions upon  $x_2$  such that  $a^{x_2} = b^{y_2} + c$ , by considering the equation modulo  $m$  for  $m \in \{3, 4, 5, 7, 11, 13\}$ . In conjunction with the fact that  $x_2 \equiv x_1 \pmod{s}$  where  $s$  is the smallest positive integer such that  $a^s \equiv 1 \pmod{b}$ , these conditions lead to contradictions in all cases except  $(a, b, c, y_2) = (79, 243321, 249718, 6242)$ . For this quadruple  $(a, b, c, y_2)$ , we have  $b^{y_2} + c \not\equiv 0 \pmod{a^6}$ , and hence conclude as desired.
 
 Now, let us turn our attention to those  $b \equiv 1 \pmod{a}$  of the form  $b = 1 + la^{m(a,b)}$ , for  $l \in \mathbb{N}$  with  $\gcd(l, a) = 1$ . As mentioned previously, we may write  $x_1 = m(a, b) + k$  and  $y_2 - y_1 = ta^k$ , where  $k$  and  $t$  are positive integers and  $m(a, b) < \frac{\log b}{\log a}$ . Again, if  $x_2 \geq 2410 \log b$ , we have (7.1) and, from (7.2),
 

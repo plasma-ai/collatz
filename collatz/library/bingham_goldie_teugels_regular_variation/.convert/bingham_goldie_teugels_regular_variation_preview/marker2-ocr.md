@@ -356,7 +356,7 @@ Rita*
 | 7.6.2  | <i>Non-inte!Jer order</i>                     | 317        |
 | 7.6.3  | <i>Remarks</i>                                | 318        |
 | 7.6.4  | <i>Inte!Jer order</i>                         | 319        |
-| 7.6.5  | <i>Inte!Jel' and non-inte!Jer order</i>       | 320        |
+| 7.6.5  | <i>Inte!JeI' and non-inte!Jer order</i>       | 320        |
 | 7.6.6  | <i>Examples</i>                               | 321        |
 | 7.7    | The minimum modulus                           | 321        |
 | 7.8    | Exercises and complements                     | 324        |
@@ -378,56 +378,56 @@ Rita*
 | 8.2.1  | <i>Compound Poisson limits</i>                | 338        |
 | 8.2.2  | <i>Trian!Jular arrays</i>                     | 339        |
 
-| 8.2.3  | <i>Levy-HinCin formula</i>                                    | 339 |
-|--------|---------------------------------------------------------------|-----|
-| 8.2.4  | <i>Convergence</i>                                            | 339 |
-| 8.2.5  | <i>Non-negativity</i>                                         | 340 |
-| 8.2.6  | <i>Levy processes</i>                                         | 340 |
-| 8.2.7  | <i>Asymptotic properties</i>                                  | 341 |
-| 8.2.8  | <i>Rates of tail decay</i>                                    | 342 |
-| 8.2.9  | <i>Spectral positivity and negativity</i>                     | 342 |
-| 8.2.10 | <i>Laws on the positive integers</i>                          | 342 |
-| 8.3    | <i>Stability and domains of attraction</i>                    | 343 |
-| 8.3.1  | <i>Stable laws</i>                                            | 343 |
-| 8.3.2  | <i>Domains of attraction</i>                                  | 344 |
-| 8.3.3  | <i>Stable characteristic functions</i>                        | 347 |
-| 8.3.4  | <i>Spectral positivity</i>                                    | 348 |
-| 8.3.5  | <i>Positive stable laws</i>                                   | 349 |
-| 8.3.6  | <i>Partial attraction</i>                                     | 349 |
-| 8.3.7  | <i>Index <math>\alpha = 0</math></i>                          | 349 |
-| 8.3.8  | <i>The case <math>\alpha = 0</math>; lines and half-lines</i> | 350 |
-| 8.4    | <i>Further Central Limit Theory</i>                           | 350 |
-| 8.4.1  | <i>Local limit theorems</i>                                   | 350 |
-| 8.4.2  | <i>Rates of convergence</i>                                   | 353 |
-| 8.4.3  | <i>Other summation methods</i>                                | 353 |
-| 8.4.4  | <i>Large deviations</i>                                       | 354 |
-| 8.5    | <i>Self-similarity</i>                                        | 354 |
-| 8.5.1  | <i>The group Aff</i>                                          | 354 |
-| 8.5.2  | <i>Self-similar processes</i>                                 | 354 |
-| 8.5.3  | <i>Limit processes</i>                                        | 356 |
-| 8.5.4  | <i>Sequential convergence</i>                                 | 357 |
-| 8.5.5  | <i>Generalities</i>                                           | 358 |
-| 8.6    | <i>Renewal Theory</i>                                         | 359 |
-| 8.6.1  | <i>The Renewal Theorem</i>                                    | 359 |
-| 8.6.2  | <i>Infinite mean lifetime</i>                                 | 360 |
-| 8.6.3  | <i>The Dynkin-Lamperti condition</i>                          | 364 |
-| 8.6.4  | <i>Key renewal theorems</i>                                   | 367 |
-| 8.6.5  | <i>Convergence rates</i>                                      | 367 |
-| 8.6.6  | <i>Generalisations</i>                                        | 368 |
-| 8.6.7  | <i>Transient renewal theory</i>                               | 368 |
-| 8.6.8  | <i>The renewal process</i>                                    | 368 |
-| 8.7    | <i>Regenerative phenomena</i>                                 | 369 |
-| 8.7.1  | <i>Discrete-time renewal theory</i>                           | 369 |
-| 8.7.2  | <i>Multiplication</i>                                         | 371 |
-| 8.7.3  | <i>Continuous time</i>                                        | 372 |
-| 8.8    | <i>Relative stability</i>                                     | 372 |
-| 8.8.1  | <i>Definition</i>                                             | 372 |
-| 8.8.2  | <i>Laws on <math>[0, \infty)</math></i>                       | 372 |
-| 8.8.3  | <i>Laws on <math>\mathbb{R}</math></i>                        | 374 |
-| 8.8.4  | <i>Stochastic compactness</i>                                 | 375 |
-| 8.9    | <i>Fluctuation theory</i>                                     | 375 |
-| 8.9.1  | <i>Random walk</i>                                            | 375 |
-| 8.9.2  | <i>Spitzer's condition: ladder epoch</i>                      | 379 |
+| 8.2.3  | <i>Levy-HinCin formula</i>                                    | 339        |
+|--------|---------------------------------------------------------------|------------|
+| 8.2.4  | <i>Convergence</i>                                            | 339        |
+| 8.2.5  | <i>Non-negativity</i>                                         | 340        |
+| 8.2.6  | <i>Levy processes</i>                                         | 340        |
+| 8.2.7  | <i>Asymptotic properties</i>                                  | 341        |
+| 8.2.8  | <i>Rates of tail decay</i>                                    | 342        |
+| 8.2.9  | <i>Spectral positivity and negativity</i>                     | 342        |
+| 8.2.10 | <i>Laws on the positive integers</i>                          | 342        |
+| 8.3    | <b>Stability and domains of attraction</b>                    | <b>343</b> |
+| 8.3.1  | <i>Stable laws</i>                                            | 343        |
+| 8.3.2  | <i>Domains of attraction</i>                                  | 344        |
+| 8.3.3  | <i>Stable characteristic functions</i>                        | 347        |
+| 8.3.4  | <i>Spectral positivity</i>                                    | 348        |
+| 8.3.5  | <i>Positive stable laws</i>                                   | 349        |
+| 8.3.6  | <i>Partial attraction</i>                                     | 349        |
+| 8.3.7  | <i>Index <math>\alpha = 0</math></i>                          | 349        |
+| 8.3.8  | <i>The case <math>\alpha = 0</math>; lines and half-lines</i> | 350        |
+| 8.4    | <b>Further Central Limit Theory</b>                           | <b>350</b> |
+| 8.4.1  | <i>Local limit theorems</i>                                   | 350        |
+| 8.4.2  | <i>Rates of convergence</i>                                   | 353        |
+| 8.4.3  | <i>Other summation methods</i>                                | 353        |
+| 8.4.4  | <i>Large deviations</i>                                       | 354        |
+| 8.5    | <b>Self-similarity</b>                                        | <b>354</b> |
+| 8.5.1  | <i>The group Aff</i>                                          | 354        |
+| 8.5.2  | <i>Self-similar processes</i>                                 | 354        |
+| 8.5.3  | <i>Limit processes</i>                                        | 356        |
+| 8.5.4  | <i>Sequential convergence</i>                                 | 357        |
+| 8.5.5  | <i>Generalities</i>                                           | 358        |
+| 8.6    | <b>Renewal Theory</b>                                         | <b>359</b> |
+| 8.6.1  | <i>The Renewal Theorem</i>                                    | 359        |
+| 8.6.2  | <i>Infinite mean lifetime</i>                                 | 360        |
+| 8.6.3  | <i>The Dynkin-Lamperti condition</i>                          | 364        |
+| 8.6.4  | <i>Key renewal theorems</i>                                   | 367        |
+| 8.6.5  | <i>Convergence rates</i>                                      | 367        |
+| 8.6.6  | <i>Generalisations</i>                                        | 368        |
+| 8.6.7  | <i>Transient renewal theory</i>                               | 368        |
+| 8.6.8  | <i>The renewal process</i>                                    | 368        |
+| 8.7    | <b>Regenerative phenomena</b>                                 | <b>369</b> |
+| 8.7.1  | <i>Discrete-time renewal theory</i>                           | 369        |
+| 8.7.2  | <i>Multiplication</i>                                         | 371        |
+| 8.7.3  | <i>Continuous time</i>                                        | 372        |
+| 8.8    | <b>Relative stability</b>                                     | <b>372</b> |
+| 8.8.1  | <i>Definition</i>                                             | 372        |
+| 8.8.2  | <i>Laws on <math>[0, \infty)</math></i>                       | 372        |
+| 8.8.3  | <i>Laws on <math>\mathbb{R}</math></i>                        | 374        |
+| 8.8.4  | <i>Stochastic compactness</i>                                 | 375        |
+| 8.9    | <b>Fluctuation theory</b>                                     | <b>375</b> |
+| 8.9.1  | <i>Random walk</i>                                            | 375        |
+| 8.9.2  | <i>Spitzer's condition: ladder epoch</i>                      | 379        |
 
 | 8.9.3   | <i>Leji-continuous random walk</i>                | 383 |
 |---------|---------------------------------------------------|-----|
@@ -522,9 +522,7 @@ together with its numerous ramifications. We will refer to this study for conven
 
 $$\frac{f(\lambda x) - f(x)}{g(x)} \rightarrow h(\lambda) \in \mathbb{R} \quad (x \rightarrow \infty) \quad \forall \lambda > 0.$$
 
-The study of relations of this kind we refer to as 'de Haan Theory', a topic treated in Chapter 3. An extensive treatment of those Abelian, Tauberian and Mercerian Theorems relevant to regular variation follows in Chapters 4 and 5,
-
-completing the first part of the book, on theory. In the remaining three chapters we deal with applications, to analytic number theory (Chapter 6), complex analysis (Chapter 7) and probability (Chapter 8). Some scattered topics are dealt with in Appendices.
+The study of relations of this kind we refer to as 'de Haan Theory', a topic treated in Chapter 3. An extensive treatment of those Abelian, Tauberian and Mercerian Theorems relevant to regular variation follows in Chapters 4 and 5, completing the first part of the book, on theory. In the remaining three chapters we deal with applications, to analytic number theory (Chapter 6), complex analysis (Chapter 7) and probability (Chapter 8). Some scattered topics are dealt with in Appendices.
 
 The formal prerequisites for the book amount to a good background in analysis at, say, the first-year graduate level, including in particular a knowledge of measure theory. A few results from functional, Fourier, complex or convex analysis and general topology are needed, references to standard texts being provided. However, as usual, the real prerequisites (apart from the persistence needed to absorb a certain amount of unfamiliar notation and terminology) are intangibles concerned with maturity, motivation and the like. The book is intended for those with a taste for classical analysis (particularly questions involving limits), or a pre-existing interest in one of the major fields of applications covered (or, like us, both).
 
@@ -596,9 +594,7 @@ This section takes its name from the following result due to Steinhaus (1920) fo
 
 First suppose  $A$  is measurable, with Lebesgue measure  $|A| > 0$ . If  $|A| = \infty$  then we replace  $A$  by a subset of positive measure, and so shall assume that  $0 < |A| < \infty$ . Enclose  $A$  in an open set  $G$  with  $|A| > \frac{3}{4}|G|$ . Now  $G$  is the union of a sequence of disjoint open intervals, and there must exist one of these,  $I$ , such that  $|A \cap I| > \frac{3}{4}|I|$ . Set  $\delta := \frac{1}{2}|I|$ . If  $x \in (-\delta, \delta)$  then  $(x+I) \cup I$  is an interval of length less than  $\frac{3}{2}|I|$  that contains both  $A \cap I$  and  $x+(A \cap I)$ . These sets must intersect, because  $|x+(A \cap I)| = |A \cap I| > \frac{3}{4}|I|$ . Thus there exist  $a, a' \in A \cap I$  such that  $a = x+a'$ , and so  $x$  belongs to the difference set, as required.
 
-When  $A$  is a non-meagre Baire set it can be represented as the symmetric difference of an open set and a meagre set (Oxtoby (1980), Theorem 4.6), and because  $A$  is non-
-
-meagre, the open set is non-empty, so contains an open interval  $I$ . Thus  $A \supset I \setminus P$  where  $P$  is meagre. For any  $x$ ,
+When  $A$  is a non-meagre Baire set it can be represented as the symmetric difference of an open set and a meagre set (Oxtoby (1980), Theorem 4.6), and because  $A$  is nonmeagre, the open set is non-empty, so contains an open interval  $I$ . Thus  $A \supset I \setminus P$  where  $P$  is meagre. For any  $x$ ,
 
 $$(x + A) \cap A \supset (x + I) \cap I \setminus ((x + P) \cup P).$$
 
@@ -676,7 +672,7 @@ $$x = \sum_{r=1}^n r_i b_i \quad (n = 0, 1, \dots, r_i \in \mathbb{Q} \setminus 
 
 For any  $b_0 \in B$ , we can define a function  $k$  on  $B$  by  $k(b_0) := b_0$ ,  $k(b) := 0$  ( $b \in B, b \neq b_0$ ). If we extend  $k$  from  $B$  to  $\mathbb{R}$  by
 
-$$k(x) := \sum_{r=1}^n r_i k(b_i) \quad \text{if } x = \sum_1^n r_i b_i,$$
+$$k(x) := \sum_{r=1}^n r_i k(b_i) \quad \text{if } x = \sum_{r=1}^n r_i b_i,$$
 
  $k$  is additive but not of the form  $k(x) = cx$  for any  $c$ .
 
@@ -702,7 +698,7 @@ If  $k(x) = \log g(e^x)$ , then  $k$  is additive iff  $g$  is multiplicative, s
 
 $$\ell(\lambda x)/\ell(x) \rightarrow 1 \quad (x \rightarrow \infty) \quad \forall \lambda > 0; \quad (1.2.1)$$
 
-then  $\ell$  is said to be **slowly varying** (in Karamata's sense).
+then  $\ell$  is said to be *slowly varying* (in Karamata's sense).
 
 These functions were introduced and studied by Karamata (1930) in a pioneering paper, with continuity in place of measurability.
 
@@ -714,7 +710,7 @@ The basic Uniform Convergence Theorem – the most important theorem in the subj
 
 $$\ell(\lambda x)/\ell(x) \rightarrow 1 \quad (x \rightarrow \infty), \text{ uniformly on each compact } \lambda\text{-set in } (0, \infty). \quad (1.2.2)$$
 
-It is actually local uniformity that is being proved – uniformity in each compact subset of the set of  $\lambda$ .
+It is actually *local uniformity* that is being proved – uniformity in each compact subset of the set of  $\lambda$ .
 
 ### 2. Direct proofs
 
@@ -798,9 +794,7 @@ It is traditional, and (for reasons which will appear below) convenient, to reta
 
 There are several other interesting proofs of Theorem 1.2.1, which are indirect (by contradiction) but handle the measurable and Baire cases together and so, incidentally, provide further proofs of Theorem 1.2.1B.
 
-*Third proof* (Matuszewska (1965)). Assume (1.2.3) but suppose that local uniformity fails, so that there exist  $\varepsilon > 0$ ,  $x_n \rightarrow \infty$  and a bounded sequence  $u_n$  with
-
- $|h(x_n + u_n) - h(x_n)| > 2\varepsilon$  for  $n = 1, 2, \dots$ . Passing to a subsequence, we may take  $u_n$  convergent – to  $u_0$ , say. Since  $|h(x_n + u_0) - h(x_n)| \leq \varepsilon$  for all large  $n$ , it follows that  $|h(x_n + u_n) - h(x_n + u_0)| > \varepsilon$  for all large  $n$ . Now define
+*Third proof* (Matuszewska (1965)). Assume (1.2.3) but suppose that local uniformity fails, so that there exist  $\varepsilon > 0$ ,  $x_n \rightarrow \infty$  and a bounded sequence  $u_n$  with $|h(x_n + u_n) - h(x_n)| > 2\varepsilon$  for  $n = 1, 2, \dots$ . Passing to a subsequence, we may take  $u_n$  convergent – to  $u_0$ , say. Since  $|h(x_n + u_0) - h(x_n)| \leq \varepsilon$  for all large  $n$ , it follows that  $|h(x_n + u_n) - h(x_n + u_0)| > \varepsilon$  for all large  $n$ . Now define
 
 $$A_n := \{v: \forall k \geq n, |h(x_k + u_0 + v) - h(x_k + u_0)| < \frac{1}{2}\varepsilon, |h(x_k + u_k + v) - h(x_k + u_k)| < \frac{1}{2}\varepsilon\}.$$
 
@@ -966,8 +960,6 @@ whence  $|h(x)| \leq 1 + |h(X)|$  on  $[X, X+1]$ , and by induction  $|h(x)| \le
 
 We shall call a function *locally bounded* in some set  $A$  if it is bounded in each compact subset of  $A$ . Thus the above lemma concludes that there exists  $X > 0$  such that  $\ell$  is locally bounded in  $[X, \infty)$ . Since  $\ell$  is measurable, it is also *locally integrable* in  $[X, \infty)$ ,  $\ell \in L^1_{\text{loc}}[X, \infty)$ .
 
-*Proof of Theorem 1.3.1* (Korevaar et al. (1949)). By Lemma 1.3.2,  $h$  is integrable on finite intervals far enough to the right, being bounded and measurable thereon. For large enough  $X$ , we may thus write
-
 $$\begin{aligned} h(x) &= \int_x^{x+1} \{h(x) - h(t)\} dt + \int_x^x \{h(t+1) - h(t)\} dt \\ &+ \int_x^{x+1} h(t) dt \quad (x \geq X). \end{aligned} \tag{1.3.3}$$
 
 The last term on the right is a constant,  $c$  say. If  $e(x) := h(x+1) - h(x)$ ,  $e(x) \rightarrow 0$  as  $x \rightarrow \infty$  by (1.2.3). The first term on the right is  $\int_0^1 \{h(x) - h(x+u)\} du$ , which tends to zero as  $x \rightarrow \infty$  by the UCT. Thus (1.3.2) follows with  $d(x) = c + \int_0^1 \{h(x) - h(x+u)\} du$ .  $\square$ 
@@ -980,7 +972,7 @@ Given a representation (1.3.2), we can add any integrable,  $o(1)$  function to 
 
 $$h_1^{(n)}(x) \rightarrow 0 \quad (x \rightarrow \infty).$$
 
-(So  $\ell_1$  is slowly varying with representation  $\ell_1(x) = \exp\{\int_a^x \varepsilon_1(t) dt/t\}$  in which  $c_1 = h_1(\log a)$  and  $\varepsilon_1(t) = h_1'(\log t)$ .)
+(So  $\ell_1$  is slowly varying with representation  $\ell_1(x) = \exp(c_1 + \int_a^x \varepsilon_1(t) dt/t)$  in which  $c_1 = h_1(\log a)$  and  $\varepsilon_1(t) = h_1'(\log t)$ .)
 
 *Proof.* Let  $p(\cdot)$  be a  $C^\infty$  probability density on  $\mathbb{R}$ , with support  $[0, 1]$ . For example, set  $q(x) := \exp(-x^{-1} - (1-x)^{-1})$  for  $0 < x < 1$ ,  $q(x) = 0$  for  $x \leq 0$  and  $x \geq 1$ , and let  $p(x) := q(x)/\int_0^1 q(t) dt$  for all  $x$ .
 
@@ -1010,7 +1002,7 @@ where  $p(\cdot)$  is as in the previous proof. This makes  $\ell_1 \in C^\infty
 
 $$\ell(x)/\ell(x_n) \rightarrow 1 \quad (n \rightarrow \infty) \text{ uniformly in } x \in [x_n, x_{n+1}],$$
 
-it follows that  $\ell_1(x) \sim \ell(x)$  ( $x \rightarrow \infty$ ). □
+it follows that  $\ell_1(x) \sim \ell(x)$  ( $x \rightarrow \infty$ ).  $\square$ 
 
 From some points of view (for instance, the measuring of scales of growth) slowly varying functions are of interest only to within asymptotic equivalence. We then lose nothing by restricting attention to the case of constant  $c$ -function in (1.3.1), i.e. to slowly varying functions of the form
 
@@ -1214,9 +1206,7 @@ The method of proof above is based on that of Karamata (1933). However, Karamata
 
 ## 5. Discussion
 
-For the function  $h_1$  constructed in the proof of Theorem 1.2.2, plainly  $f_1(x) := \exp(h_1(\log x))$  satisfies the conditions of Theorem 1.4.4. Thus Theorem 1.4.4
-
-provides a non-trivial context in which the Characterisation Theorem holds but the Uniform Convergence and Representation Theorems do *not*. On the other hand, the Hamel pathology of § 1.1 provides multiplicative functions  $f(x)$  not of the form  $x^\rho$ ; for these,  $f(\lambda x)/f(x) \equiv f(\lambda)$ , so the UCT holds trivially, but the Characterisation Theorem does *not*.
+For the function  $h_1$  constructed in the proof of Theorem 1.2.2, plainly  $f_1(x) := \exp(h_1(\log x))$  satisfies the conditions of Theorem 1.4.4. Thus Theorem 1.4.4 provides a non-trivial context in which the Characterisation Theorem holds but the Uniform Convergence and Representation Theorems do *not*. On the other hand, the Hamel pathology of § 1.1 provides multiplicative functions  $f(x)$  not of the form  $x^\rho$ ; for these,  $f(\lambda x)/f(x) \equiv f(\lambda)$ , so the UCT holds trivially, but the Characterisation Theorem does *not*.
 
 To recapitulate: of the basic Uniform Convergence, Representation and Characterisation Theorems:
 
@@ -1257,7 +1247,7 @@ In the UCT for slowly varying functions, we obtain uniformity in  $\lambda \in [
 
 **Theorem 1.5.2** (Uniform Convergence Theorem for  $R$ ). *If  $f$  varies regularly with index  $\rho$ , then (in the case  $\rho > 0$ , assuming  $f$  bounded on each interval  $(0, X]$ ),*
 
-$$\begin{aligned} f(\lambda x)/f(x) &\rightarrow \lambda^\rho \quad (x \rightarrow \infty) \text{ uniformly in } \lambda \\ &\text{on each } [a, b] \quad (0 < a \leq b < \infty) \quad \text{if } \rho = 0, \\ &\text{on each } (0, b] \quad (0 < b < \infty) \quad \text{if } \rho > 0, \\ &\text{on each } [a, \infty) \quad (0 < a < \infty) \quad \text{if } \rho < 0. \end{aligned}$$
+$$\begin{aligned} f(\lambda x)/f(x) &\rightarrow \lambda^\rho \quad (x \rightarrow \infty) \text{ uniformly in } \lambda \\ \text{on each } [a, b] \quad (0 < a \leq b < \infty) \quad \text{if } \rho &= 0, \\ \text{on each } (0, b] \quad (0 < b < \infty) \quad \text{if } \rho &> 0, \\ \text{on each } [a, \infty) \quad (0 < a < \infty) \quad \text{if } \rho &< 0. \end{aligned}$$
 
 *Proof.* The case  $\rho = 0$  is Theorem 1.2.1. We prove only the case  $\rho > 0$ , the case  $\rho < 0$  being handled similarly. In view of Theorem 1.2.1 we may confine attention to  $\lambda \in (0, 1]$ .
 

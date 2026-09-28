@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:19:28.029325Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:30:50.339488Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "9673d31c0f819f550008f412552d1172d2a8f5f461b3cfb5ca3df7d449fadf6c",
+  "seed_sha256": "4414a7ce68526f41ee63b11a984fb17940a09e859ea21a88ef7abb17f64afc03",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "vaananen_2009_arithmetic_properties_qseries.pdf",
     "size": 1117661,
-    "mtime_ns": 1790154592799425450,
+    "mtime_ns": 1790582607693616911,
     "pages": 13,
     "sha256": "fc5045b5207441a7d2091b20e99688961be096cd506d3f5b5929a663cc4804f2",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:30:50.339488Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 47.032,
+      "pages": 13,
+      "chars": 24958,
+      "sha256": "d7633c1115bfab1adc5db00b161cfbf2a0a2573b1ae772fd98eba1eecadb2bc1",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8751441450885837,
+      "tokens": 4765
     },
     "marker": {
       "timestamp": "2026-09-23T11:19:28.029325Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:17:00.516672Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:30:00.707728Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 38.324,
+      "seconds": 49.934,
       "pages": 13,
       "chars": 25313,
-      "sha256": "9673d31c0f819f550008f412552d1172d2a8f5f461b3cfb5ca3df7d449fadf6c",
+      "sha256": "4414a7ce68526f41ee63b11a984fb17940a09e859ea21a88ef7abb17f64afc03",
       "notes": null,
       "similarity": 1.0,
       "tokens": 4920

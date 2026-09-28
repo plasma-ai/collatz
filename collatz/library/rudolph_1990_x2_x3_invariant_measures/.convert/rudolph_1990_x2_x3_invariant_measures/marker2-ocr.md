@@ -250,9 +250,9 @@ $$0.9 < \frac{p^{n_i}}{q^{m_i}} < 1.1 \quad \text{and} \quad \lim_{i \rightarrow
 
 For  $f \in \bigvee_{i=0}^n T^{-i}(P)$ ,  $\varphi^{-1}(f) \subset [0, 1)$  is an interval of length  $q^{-1}p^{-n-1}$ , and for any atom  $g \in \bigvee_{i=0}^m S^{-i}(P)$ ,  $\varphi^{-1}(g) \subset [0, 1)$  is an interval of length  $p^{-1}q^{-m-1}$ .
 
-Thus any atom of  $\bigvee_{j=0}^n T^{-j}(P)$  is contained in the union of at most three atoms of  $\bigvee_{j=0}^m S^{-j}(P)$ . Thus
+Thus any atom of  $\bigvee_{j=0}^{n_i} T^{-j}(P)$  is contained in the union of at most three atoms of  $\bigvee_{j=0}^{m_i} S^{-j}(P)$ . Thus
 
-$$h_{\hat{\mu}} \left( \bigvee_{j=0}^n T^{-j}(P) \middle| \bigvee_{j=0}^m S^{-j}(P) \vee A \right) \leq \log(3)$$
+$$h_{\hat{\mu}} \left( \bigvee_{j=0}^{n_i} T^{-j}(P) \middle| \bigvee_{j=0}^m S^{-j}(P) \vee A \right) \leq \log(3)$$
 
 and
 

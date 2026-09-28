@@ -40,11 +40,9 @@ Figure 1 illustrates a part of what is known as a Collatz tree of this function.
 
 ## MODIFICATIONS OF THE FUNCTION
 
-Two facts appear from an examination of the Collatz tree if we fix attention on the number of times the  $h$  function is applied to an odd
+Two facts appear from an examination of the Collatz tree if we fix attention on the number of times the  $h$  function is applied to an odd number to obtain another odd number. The number 7 reduces to an odd number in two applications; so do 11 and 3. The reason is not far to seek. If  $n$  can be expressed as  $4k + 3$  then  $3n + 1$  is  $12k + 10$ , which on division by 2 reduces to  $6k + 5$ , another odd number.
 
 **Figure 1.** The so-called Collatz tree, showing the mapping on integers into integers induced by the  $3n + 1$  function.
-
-number to obtain another odd number. The number 7 reduces to an odd number in two applications; so do 11 and 3. The reason is not far to seek. If  $n$  can be expressed as  $4k + 3$  then  $3n + 1$  is  $12k + 10$ , which on division by 2 reduces to  $6k + 5$ , another odd number.
 
 The other kind of odd number that can be expressed in the form  $4k + 1$  shows more complex behavior. If  $k$  is even, then clearly  $3n + 1$  is  $12k + 4$ , which on two applications of  $h$  reduces to  $3k + 1$ , an odd number. This is illustrated by the behavior of 9 and 17 in the Collatz graph. These reduce to an odd number in three steps. If  $k$  on the other hand is odd, then  $3k + 1$  is even and more division by 2 is possible. Comparing 13 and 53, in addition to illustrating this point, brings out another fact—that they converge, after divisions by 2, to the same odd number as 3 reduces to. This also follows simply, since  $3(4k + 1) + 1 = 4(3k + 1)$ , and so if  $k$  reduces to an odd number in  $s$  steps, then  $4k + 1$  reduces to the same odd number in  $s + 2$  steps.
 
@@ -100,9 +98,7 @@ $$f(2^n) = 3.2^n + 1 = (2 + 1)2^n + 1 = 2^{n+1} + 2^n + 1$$
 
 In binary form,  $f$  changes
 
-100 ...  $n$  times ... 00
-
-which is an exact analog of the  $2^n - 1$  case, to wit, “A 1 appears to the left of the 1 and the extreme right 0 is replaced by 1.” The 0 and the 1 to the extreme right behave symmetrically for odd and even numbers; a 1 appears to the extreme left in both cases.
+100 ...  $n$  times ... 00 which is an exact analog of the  $2^n - 1$  case, to wit, “A 1 appears to the left of the 1 and the extreme right 0 is replaced by 1.” The 0 and the 1 to the extreme right behave symmetrically for odd and even numbers; a 1 appears to the extreme left in both cases.
 
 The effect of the 1 to the extreme left can be formally described best by showing the result of applying  $f$  to integers of the form
 

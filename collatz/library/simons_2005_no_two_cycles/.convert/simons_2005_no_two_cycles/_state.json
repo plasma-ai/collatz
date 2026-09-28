@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:18:22.110171Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:29:30.176984Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "652eae90551adc1dee34f25a8e59d88026c4807227adc1f0d2a5fa1201083475",
+  "seed_sha256": "770ab60d84630c1fa0eb240b7db7c144afaba17bbc3bfe4c3bc95fe6e074cb5e",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "simons_2005_no_two_cycles.pdf",
     "size": 149405,
-    "mtime_ns": 1790154592775159229,
+    "mtime_ns": 1790582607637662461,
     "pages": 8,
     "sha256": "4da6a7b07f98bd0295121a1a8f71cca22aea887e01253c6c011508ded00a3345",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:29:30.176984Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 29.541,
+      "pages": 8,
+      "chars": 15605,
+      "sha256": "3d1b695fef7863cc058b5a7f7ba020d51d7f56b4ee39b33f5b740e4ad1ed266a",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8552691779777337,
+      "tokens": 3110
     },
     "marker": {
       "timestamp": "2026-09-23T11:18:22.110171Z",
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:15:32.994005Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:28:59.840805Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 33.313,
+      "seconds": 32.686,
       "pages": 8,
       "chars": 15872,
-      "sha256": "652eae90551adc1dee34f25a8e59d88026c4807227adc1f0d2a5fa1201083475",
+      "sha256": "770ab60d84630c1fa0eb240b7db7c144afaba17bbc3bfe4c3bc95fe6e074cb5e",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 3200
+      "tokens": 3094
     },
     "markitdown": {
       "timestamp": null,

@@ -34,9 +34,7 @@ $$T(n) = \begin{cases} \frac{1}{2}n & \text{if } n \equiv 0 \pmod 2, \\ \frac{1}
 
 The  $3x+1$  Conjecture asserts that, for each  $n \geq 1$ , some iterate  $T^{(k)}(n)$  equals 1; it has now been verified for all  $n < 5.6 \times 10^{13}$  [Leavens and Vermeulen 1992]. For each  $n$  we call the minimal  $k$  such that  $T^{(k)}(n) = 1$  the *total stopping time* of  $n$  and denote it  $\sigma_\infty(n)$ , letting  $\sigma_\infty(n) = \infty$  if it is otherwise undefined.
 
-The  $3x+1$  function is a deterministic process that apparently exhibits pseudorandom behavior. It has been extensively studied; see the surveys [Lagarias 1985; Müller 1991]. One approach to quantify its apparent pseudorandomness is to consider
-
-probabilistic models for its behavior on a “random” input, and then to compare model predictions with empirical data. Any systematic discrepancies or similarities uncovered may prove helpful in eventually establishing rigorous results.
+The  $3x+1$  function is a deterministic process that apparently exhibits pseudorandom behavior. It has been extensively studied; see the surveys [Lagarias 1985; Müller 1991]. One approach to quantify its apparent pseudorandomness is to consider probabilistic models for its behavior on a “random” input, and then to compare model predictions with empirical data. Any systematic discrepancies or similarities uncovered may prove helpful in eventually establishing rigorous results.
 
 We now review several probabilistic models for the  $3x+1$  iteration. Consider taking input values  $n$  drawn from the uniform distribution  $U_{2^k}$  on  $[1, 2^k]$ , and examine the induced probability distribution on  $T^{(j)}(n)$ , for  $1 \leq j \leq [\alpha k]$ , for a fixed positive  $\alpha$ . One can rigorously prove that, when  $0 < \alpha \leq 1$ , the successive iterates
 
@@ -62,9 +60,7 @@ $$\limsup_{n \rightarrow \infty} \frac{\sigma_\infty(n, \omega_n)}{\log n} = \ga
 
 with probability one, where  $\gamma_{\text{RW}} \doteq 41.677647$  is the solution of a certain transcendental equation. This model has the deficiency that it assumes independence of trajectories for different starting values  $n_0$  and  $n_1$ . This is not true of  $3x+1$  trajectories: they must coalesce, since (empirically) all trajectories reach 1.
 
-The second type of stochastic model of [Lagarias and Weiss 1992] is a branching process model that mimics backwards iteration of the  $3x+1$  function, and that explicitly includes dependencies among trajectories. Backwards iteration of the  $3x+1$  map is multiple-valued; given an initial value  $a$ , it produces a tree  $\mathcal{T}(a)$  of preimages of  $a$ . The branching process models construct “random” trees whose structures imitate the structure of a  $3x+1$  tree grown from a “random” starting point  $a$ . Lagarias and Weiss presented an infinite family  $\mathcal{B}[3^j]$ , for  $j = 0, 1, 2, \dots$ , of increasingly refined branching
-
-process models, and proved that for these models an analogue of the asymptotically largest value of  $\sigma_\infty(n)/\log n$  as  $n \rightarrow \infty$  is almost surely a constant  $\gamma_{\text{BP}}$ , which coincides with the  $\gamma_{\text{RW}}$  of the preceding paragraph. Finally they observed that the existing empirical data for extremal trajectories of the  $3x+1$  function, computed up to  $5.6 \times 10^{13}$  in [Leavens and Vermeulen 1992], is consistent with the predictions made by these two types of models.
+The second type of stochastic model of [Lagarias and Weiss 1992] is a branching process model that mimics backwards iteration of the  $3x+1$  function, and that explicitly includes dependencies among trajectories. Backwards iteration of the  $3x+1$  map is multiple-valued; given an initial value  $a$ , it produces a tree  $\mathcal{T}(a)$  of preimages of  $a$ . The branching process models construct “random” trees whose structures imitate the structure of a  $3x+1$  tree grown from a “random” starting point  $a$ . Lagarias and Weiss presented an infinite family  $\mathcal{B}[3^j]$ , for  $j = 0, 1, 2, \dots$ , of increasingly refined branching process models, and proved that for these models an analogue of the asymptotically largest value of  $\sigma_\infty(n)/\log n$  as  $n \rightarrow \infty$  is almost surely a constant  $\gamma_{\text{BP}}$ , which coincides with the  $\gamma_{\text{RW}}$  of the preceding paragraph. Finally they observed that the existing empirical data for extremal trajectories of the  $3x+1$  function, computed up to  $5.6 \times 10^{13}$  in [Leavens and Vermeulen 1992], is consistent with the predictions made by these two types of models.
 
 This paper studies extremal properties of ensembles of  $3x+1$  trees of depth  $k$ . A  $3x+1$  tree  $\mathcal{T}_k(a)$  is a rooted, labeled tree of depth  $k$ , representing the inverse iterates  $T^{-j}(a)$  for  $0 \leq j \leq k$ . The inverse map  $T^{-1}(n)$  is multivalued:
 
@@ -78,11 +74,9 @@ We say that two pruned  $3x+1$  trees  $\mathcal{T}_k^*(a)$  and  $\mathcal{T}_k
 
 We study the extreme (maximum and minimum) leaf counts  $N^+(k)$  and  $N^-(k)$  for the ensemble of all such trees of depth  $k$ . In Section 2 we present empirical data for all  $k \leq 30$ , which appeared in [Applegate and Lagarias 1995a]. These data suggest two conjectures concerning the asymptotic behavior of the extreme leaf counts as  $k \rightarrow \infty$ , which we call Conjecture C and the (stronger) Conjecture C#.
 
-We next ask: How well do repeated trials of the branching process models of [Lagarias and Weiss 1992] reproduce these empirical  $3x+1$  data? We note that only the models  $\mathcal{B}[3^j]$  for  $j \geq 2$  can be
+We next ask: How well do repeated trials of the branching process models of [Lagarias and Weiss 1992] reproduce these empirical  $3x+1$  data? We note that only the models  $\mathcal{B}[3^j]$  for  $j \geq 2$  can be reasonable models. The models  $\mathcal{B}[1]$  and  $\mathcal{B}[3]$  were already shown in [Lagarias and Weiss 1992, § 6] to fail to assign the correct distribution of residue classes mod 3 to the node labels. Besides this, and more importantly,  $\mathcal{B}[1]$  and  $\mathcal{B}[3]$  do not possess the following “strict branching” property of pruned  $3x+1$  trees: every pruned  $3x+1$  tree branches after at most four steps from any node.  $\mathcal{B}[1]$  and  $\mathcal{B}[3]$  can produce trees having arbitrarily long chains of nodes with no branching.
 
 **FIGURE 1.**  $3x+1$  trees  $\mathcal{T}_k(a)$  and “pruned”  $3x+1$  tree  $\mathcal{T}_k^*(a)$ . Nodes  $n \equiv 5 \pmod{9}$  are circled to indicate that they have a preimage  $T^{-1}(n) \equiv 0 \pmod{3}$ , and nodes  $n \equiv 0 \pmod{3}$  are indicated with a square.
-
-reasonable models. The models  $\mathcal{B}[1]$  and  $\mathcal{B}[3]$  were already shown in [Lagarias and Weiss 1992, § 6] to fail to assign the correct distribution of residue classes mod 3 to the node labels. Besides this, and more importantly,  $\mathcal{B}[1]$  and  $\mathcal{B}[3]$  do not possess the following “strict branching” property of pruned  $3x+1$  trees: every pruned  $3x+1$  tree branches after at most four steps from any node.  $\mathcal{B}[1]$  and  $\mathcal{B}[3]$  can produce trees having arbitrarily long chains of nodes with no branching.
 
 As far as one can tell, all the branching process models  $\mathcal{B}[3^j]$  for  $j \geq 2$  provide reasonable imitations of the  $3x+1$  trees. Therefore in Section 3 we study the simplest of these models, which is  $\mathcal{B}[9]$ . We present data for  $k \leq 30$  on the expected value of extreme leaf counts for a “repeated branching process” model that takes  $R(k)$  independent trials using the branching process  $\mathcal{B}[9]$ . (Recall that  $R(k)$  is the number of distinct tree structures of depth  $k$ .) These expected values for  $k \leq 30$  appear consistent with Conjecture C, but exhibit larger variability than that empirically observed for the  $3x+1$  data up to  $k \leq 30$ .
 
@@ -169,27 +163,25 @@ which must necessarily satisfy  $0 < D^-(k) \leq 1 \leq D^+(k)$  by (2.1). Table
 | 29  | 161686324 | 2052     | 7336     | 4199.75                      | 0.489    | 1.747    |
 | 30  | 308780220 | 2747     | 9788     | 5599.67                      | 0.491    | 1.748    |
 
-**TABLE 1.** Normalized extreme values for  $3x+1$  trees of depth  $k$ .**Conjecture C#.** *There are positive constants  $C^+$  and  $C^-$  such that*
+**TABLE 1.** Normalized extreme values for  $3x+1$  trees of depth  $k$ .**Conjecture C<sup>#</sup>.** *There are positive constants  $C^+$  and  $C^-$  such that*
 
 $$C^- \leq D^-(k) < 1 < D^+(k) < C^+$$
 
 *for all sufficiently large  $k$ .*
 
-It even seems conceivable that  $D^-(k)$  and  $D^+(k)$  have limiting values as  $k \rightarrow \infty$ . In Section 6 we give further evidence that seems to support Conjecture C# and the existence of limiting densities as  $k \rightarrow \infty$ .
+It even seems conceivable that  $D^-(k)$  and  $D^+(k)$  have limiting values as  $k \rightarrow \infty$ . In Section 6 we give further evidence that seems to support Conjecture C<sup>#</sup> and the existence of limiting densities as  $k \rightarrow \infty$ .
 
-### 3. BRANCHING PROCESS MODELS FOR $3x+1$ TREES
+### 3. BRANCHING PROCESS MODELS FOR 3x+1 TREES
 
-We consider the question: To what extent do the branching process models  $\mathcal{B}[3^j]$  for  $j \geq 2$  presented in [Lagarias and Weiss 1992] accurately imitate the behavior of  $3x+1$  trees? These models are multi-type Galton–Watson processes [Athreiya and Ney 1972; Harris 1963]. Recall that such a process describes the evolution of a population of individuals of several types over generations, where each individual lives one generation. Each individual independently gives rise to progeny in the next generation of several types according to a specified probability distribution. The branching process tree describes the descendants of a single individual at generation 0, and level  $l$  of the tree includes all individuals in generation  $l$ . Edges connect individuals to their progeny in the next generation. Such a process is completely described by the probability distribution of individuals of each type.
+We consider the question: To what extent do the branching process models  $\mathcal{B}[3^j]$  for  $j \geq 2$  presented in [Lagarias and Weiss 1992] accurately imitate the behavior of  $3x + 1$  trees? These models are multi-type Galton–Watson processes [Athreiya and Ney 1972; Harris 1963]. Recall that such a process describes the evolution of a population of individuals of several types over generations, where each individual lives one generation. Each individual independently gives rise to progeny in the next generation of several types according to a specified probability distribution. The branching process tree describes the descendants of a single individual at generation 0, and level  $l$  of the tree includes all individuals in generation  $l$ . Edges connect individuals to their progeny in the next generation. Such a process is completely described by the probability distribution of individuals of each type.
 
-The multitype Galton–Watson branching process  $\mathcal{B}[9]$  has individuals of six types, one for each congruence classes mod 9 that is nonzero mod 3. They evolve as pictured in Figure 3. Individuals labeled 1, 4, 5 and 7 evolve deterministically, having one child of specified type, while individuals of type 2 or 8 always have two children, one of specified type, while the other’s type can be one of three, with equal probability. Figure 3 also has edge labels reflecting whether  $T^{-1}(n)$  is  $2n$  or  $\frac{1}{3}(2n-1)$ , that is, whether  $T^{-1}(n)$  is even or odd. The edge labels are completely determined by the types of the individuals at the two ends of the edge, hence are determined by the Galton–Watson process.
+The multitype Galton–Watson branching process  $\mathcal{B}[9]$  has individuals of six types, one for each congruence classes mod 9 that is nonzero mod 3. They evolve as pictured in Figure 3. Individuals labeled 1, 4, 5 and 7 evolve deterministically, having one child of specified type, while individuals of type 2 or 8 always have two children, one of specified type, while the other’s type can be one of three, with equal probability. Figure 3 also has edge labels reflecting whether  $T^{-1}(n)$  is  $2n$  or  $\frac{1}{3}(2n - 1)$ , that is, whether  $T^{-1}(n)$  is even or odd. The edge labels are completely determined by the types of the individuals at the two ends of the edge, hence are determined by the Galton–Watson process.
 
-The model  $\mathcal{B}[9]$  permits an unambiguous assignment of node labels to all nodes of a branching process tree, provided that a root node label is given. If  $n$  is a node label at level  $l$  and  $n'$  is a node it is connected to at level  $l+1$ , we assign  $n' = 2n$  or  $\frac{2}{3}n$  according to whether the edge connecting  $n$  to  $n'$  is labeled even or odd. The Galton–Watson process with the node labels added and interpreted as locations of the individuals on the line  $\mathbb{R}$  becomes a *branching random walk*; this is the term used for these models in [Lagarias and Weiss 1992]. The node labels are needed in that reference in order that the branching process can be viewed as imitating the growth of  $3x+1$  iterates, but they play no role in this paper.
+The model  $\mathcal{B}[9]$  permits an unambiguous assignment of node labels to all nodes of a branching process tree, provided that a root node label is given. If  $n$  is a node label at level  $l$  and  $n'$  is a node it is connected to at level  $l + 1$ , we assign  $n' = 2n$  or  $\frac{2}{3}n$  according to whether the edge connecting  $n$  to  $n'$  is labeled even or odd. The Galton–Watson process with the node labels added and interpreted as locations of the individuals on the line  $\mathbb{R}$  becomes a *branching random walk*; this is the term used for these models in [Lagarias and Weiss 1992]. The node labels are needed in that reference in order that the branching process can be viewed as imitating the growth of  $3x + 1$  iterates, but they play no role in this paper.
 
-Now let  $X_k$  be a random variable equal to the number of leaves at depth  $k$  of a sample tree drawn from the branching process  $\mathcal{B}[9]$ , starting from a
+Now let  $X_k$  be a random variable equal to the number of leaves at depth  $k$  of a sample tree drawn from the branching process  $\mathcal{B}[9]$ , starting from a single individual of type drawn uniformly from the set  $\{1, 2, 4, 5, 7, 8\}$ . We are going to consider extreme value statistics for the quantity  $(\frac{4}{3})^{-k} X_k$  for a specified number of repeated independent draws of such trees at depth  $k$ .
 
-**FIGURE 3.** Transitions of the branching process  $\mathcal{B}[9]$ . The parent (bottom) always yields a child by the map  $n \mapsto 2n$  (edge label 0), and it yields a child by the multivalued map  $n \mapsto \frac{1}{3}(2n-1)$  (edge label 1) if  $n = 2$  or  $8 \bmod 9$ .
-
-single individual of type drawn uniformly from the set  $\{1, 2, 4, 5, 7, 8\}$ . We are going to consider extreme value statistics for the quantity  $(\frac{4}{3})^{-k} X_k$  for a specified number of repeated independent draws of such trees at depth  $k$ .
+**FIGURE 3.** Transitions of the branching process  $\mathcal{B}[9]$ . The parent (bottom) always yields a child by the map  $n \mapsto 2n$  (edge label 0), and it yields a child by the multivalued map  $n \mapsto \frac{1}{3}(2n - 1)$  (edge label 1) if  $n = 2$  or  $8 \bmod 9$ .
 
 How many independent draws should one allow in such a “repeated branching process” model? A naïve model is to take  $2 \cdot 3^k$  draws, which corresponds to allowing all residue classes  $a \bmod 3^{k+1}$  with  $a \not\equiv 0 \bmod 3$ . An alternative is to take instead the smaller number  $R(k)$  of possible distinct  $3x+1$  tree structures  $\mathcal{T}^*(a)$  of depth  $k$ . The quantities  $R(k)$  still grow exponentially in  $k$ , and based on the data for  $k \leq 30$ , Applegate and Lagarias [1993] estimated (empirically) that
 
@@ -203,7 +195,7 @@ using the values of  $R(k)$  from Table 1, drawing the root node uniformly from 
 
 In this table, both  $\tilde{D}^+(k) = (\frac{4}{3})^{-k} E[\tilde{N}^+(k)]$  and  $\tilde{D}^-(k) = (\frac{4}{3})^{-k} E[\tilde{N}^-(k)]$  exhibit some initial fluctuations, and then  $\tilde{D}^-(k)$  appears to steadily decrease with  $k$ , while  $\tilde{D}^+(k)$  appears to steadily increase with  $k$ . This contrasts with the analogous quantities in Table 1, which appear to be roughly constant. If we computed these expected values  $E[\tilde{N}^-(k)]$  and  $E[\tilde{N}^+(k)]$  using  $2 \cdot 3^k$  draws instead of  $R(k)$  draws, the disagreement with Table 1 would be even greater.
 
-In Section 5 we prove theoretical results concerning the analogues of Conjectures C and C# for the branching process model  $\mathcal{B}[9]$ . We prove that the analogue of Conjecture C holds for these statistics, using a result on tail probabilities for leaf count
+In Section 5 we prove theoretical results concerning the analogues of Conjectures C and C# for the branching process model  $\mathcal{B}[9]$ . We prove that the analogue of Conjecture C holds for these statistics, using a result on tail probabilities for leaf count distributions for a general class of branching processes, proved in Section 4. We prove that the analogue of Conjecture C# doesn't hold, and that  $\tilde{D}^-(k) \rightarrow 0$  and  $\tilde{D}^+(k) \rightarrow \infty$  as  $k \rightarrow \infty$ .
 
 | $k$ | $E[\tilde{N}^-(k)]$ | $E[\tilde{N}^+(k)]$ | $(\frac{4}{3})^k$ | $\tilde{D}^-(k)$ | $\tilde{D}^+(k)$ |
 |-----|---------------------|---------------------|-------------------|------------------|------------------|
@@ -240,13 +232,9 @@ In Section 5 we prove theoretical results concerning the analogues of Conjecture
 
 **TABLE 2.** Expected values of the branching process. The quantities  $E[\tilde{N}^\pm(k)]$  are defined in the opposite column, and calculated as explained in the sidebar on the next page. The last two columns are defined by  $\tilde{D}^\pm(k) = (\frac{4}{3})^{-k} E[\tilde{N}^\pm(k)]$ .
 
-distributions for a general class of branching processes, proved in Section 4. We prove that the analogue of Conjecture C# doesn't hold, and that  $\tilde{D}^-(k) \rightarrow 0$  and  $\tilde{D}^+(k) \rightarrow \infty$  as  $k \rightarrow \infty$ .
-
 #### 4. TAIL PROBABILITIES FOR LEAF COUNT DISTRIBUTIONS
 
-We consider multitype Galton–Watson processes  $\mathcal{G}$  having  $n$  types of individuals. In such a process an
-
-individual of type  $i$  lives for exactly one time period  $t$  and gives rise to a set of progeny of various types at time  $t + 1$ . We assume that  $\mathcal{G}$  has a finite mean matrix  $\mathbf{M} = [\mathbf{M}_{i,j}]_{1 \leq i,j \leq n}$ , where  $\mathbf{M}_{i,j}$  gives the expected number of progeny of type  $j$  produced by an individual of type  $i$ . We assume that  $\mathcal{G}$  is *positively regular*, which means that some power  $\mathbf{M}^k$  has all entries strictly positive. Under the positive regularity assumption the mean matrix  $\mathbf{M}$  has a maximal real eigenvalue  $\rho$  of multiplicity one, which we call the *growth rate* of  $\mathcal{G}$ . Let  $N_i(k)$  denote the total number of individuals at time  $k$  of a process starting from a single individual of type  $i$  at time 0. We say that  $\mathcal{G}$  has *finite second moments* if  $E[N_i(1)^2] < \infty$  for  $1 \leq i \leq n$ .
+We consider multitype Galton–Watson processes  $\mathcal{G}$  having  $n$  types of individuals. In such a process an individual of type  $i$  lives for exactly one time period  $t$  and gives rise to a set of progeny of various types at time  $t + 1$ . We assume that  $\mathcal{G}$  has a finite mean matrix  $\mathbf{M} = [\mathbf{M}_{i,j}]_{1 \leq i,j \leq n}$ , where  $\mathbf{M}_{i,j}$  gives the expected number of progeny of type  $j$  produced by an individual of type  $i$ . We assume that  $\mathcal{G}$  is *positively regular*, which means that some power  $\mathbf{M}^k$  has all entries strictly positive. Under the positive regularity assumption the mean matrix  $\mathbf{M}$  has a maximal real eigenvalue  $\rho$  of multiplicity one, which we call the *growth rate* of  $\mathcal{G}$ . Let  $N_i(k)$  denote the total number of individuals at time  $k$  of a process starting from a single individual of type  $i$  at time 0. We say that  $\mathcal{G}$  has *finite second moments* if  $E[N_i(1)^2] < \infty$  for  $1 \leq i \leq n$ .
 
 We prove below a result showing that the upper and lower tails of the logarithm of the leaf count distributions  $N_i(k)$  of multitype Galton–Watson processes have double-exponential decay in  $k$  as  $k \rightarrow \infty$ , provided that the processes satisfy some mild extra conditions, which we now introduce. A multitype Galton–Watson process is *boundedly*
 
@@ -302,19 +290,19 @@ Also let  $N^{(i,j)}(k, k+1)$  denote the number of individuals of type  $j$  at
 
 Suppose that  $N(k) > r^k$ . We claim that there is a constant  $k_0$  depending on  $r$  and a constant  $\delta > 0$  such that, for all  $k \geq k_0$ , there is some intermediate time  $l$  with  $0 \leq l \leq k-1$  and a pair  $(i, j)$  of types with  $\mathbf{M}_{i,j} \neq 0$ , such that
 
-$$N^{(i)}(l) \geq (1+\delta)^k \quad (4.1)$$
+$$N^{(i)}(l) \geq (1 + \delta)^k \quad (4.1)$$
 
 and
 
-$$N^{(i,j)}(l, l+1) \geq (1+\delta)\mathbf{M}_{i,j}N^{(i)}(l). \quad (4.2)$$
+$$N^{(i,j)}(l, l+1) \geq (1 + \delta)\mathbf{M}_{i,j}N^{(i)}(l). \quad (4.2)$$
 
 We argue by contradiction, and suppose there were no such time  $l$ . Set  $\mathbf{e} = (1, 1, \dots, 1)$  and observe that all the type vectors satisfy coordinatewise the inequality
 
-$$\mathbf{v}(l+1) \leq (1+\delta)\mathbf{v}(l)\mathbf{M} + (1+\delta)^k\mathbf{L}\mathbf{e},$$
+$$\mathbf{v}(l+1) \leq (1 + \delta)\mathbf{v}(l)\mathbf{M} + (1 + \delta)^k\mathbf{L}\mathbf{e},$$
 
 because the first term on the right bounds the contribution to  $\mathbf{v}(l+1)$  of individuals of type  $j$  at time  $l+1$  that are progeny of those types  $i$  at time  $l$  for which (4.2) doesn't hold, while the second term on the right bounds the contribution from types  $i$  for which (4.1) doesn't hold. Iterating this inequality for  $0 \leq l \leq k-1$  starting with  $\mathbf{v}(0) \leq \mathbf{e}$ , we have
 
-$$\begin{aligned} \mathbf{v}(k) &\leq L(1+\delta)^k\mathbf{e} \\ &\times (\mathbf{I} + (1+\delta)\mathbf{M} + (1+\delta)^2\mathbf{M}^2 + \dots + (1+\delta)^k\mathbf{M}^k) \end{aligned}$$
+$$\begin{aligned} \mathbf{v}(k) &\leq L(1 + \delta)^k\mathbf{e} \\ &\times (\mathbf{I} + (1 + \delta)\mathbf{M} + (1 + \delta)^2\mathbf{M}^2 + \dots + (1 + \delta)^k\mathbf{M}^k) \end{aligned}$$
 
 (where  $\mathbf{I}$  is the identity). By Perron–Frobenius theory the matrix  $\mathbf{M}$  has spectral radius  $\rho$ , and by the positive regularity hypothesis its set of eigenvalues on the circle  $|z| = \rho$  consists of a single simple eigenvalue at  $z = \rho$ . Therefore there is a constant  $c_0$  with
 
@@ -322,17 +310,15 @@ $$\mathbf{e}\mathbf{M}^k \leq c_0\rho^k\mathbf{e}.$$
 
 Thus the preceding inequality for  $\mathbf{v}(k)$  yields
 
-$$\mathbf{v}(k) \leq c_0(k+1)L(1+\delta)^{2k}\rho^k\mathbf{e},$$
+$$\mathbf{v}(k) \leq c_0(k+1)L(1 + \delta)^{2k}\rho^k\mathbf{e},$$
 
 hence
 
-$$N(k) = \mathbf{v}(k)\mathbf{e}^T \leq c_0n(k+1)L(1+\delta)^{2k}\rho^k.$$
+$$N(k) = \mathbf{v}(k)\mathbf{e}^T \leq c_0n(k+1)L(1 + \delta)^{2k}\rho^k.$$
 
-If we therefore choose  $\delta$  so that  $1 < 1+\delta < \sqrt{r/\rho}$ , this bound contradicts  $N(k) > r^k$  provided that  $k \geq k_0$ , proving the claim.
+If we therefore choose  $\delta$  so that  $1 < 1 + \delta < \sqrt{r/\rho}$ , this bound contradicts  $N(k) > r^k$  provided that  $k \geq k_0$ , proving the claim.
 
-To bound  $\text{Prob}\{N(k) > r^k\}$  it thus suffices to bound the probability of the event (4.1) and (4.2) occurring over all triples  $(i, j, l)$ . Now the random variable  $N^{(i,j)}(l, l+1)$  is a sum of  $N^{(i)}(l)$  independent draws from an integer-valued probability distribution  $\{p_m\}$ , where  $p_m$  is the probability that an individual of type  $i$  on  $\mathcal{G}$  has exactly  $m$  progeny of type  $j$ . By definition the distribution  $\{p_m\}$  has expected value  $E[p] = \mathbf{M}_{i,j}$ , and we also know
-
-that  $p_m = 0$  for all  $m \geq L$ . Now we can apply Chernoff's theorem (as quoted in [Lagarias and Weiss 1992, p. 234]) with  $N^{(i)}(l)$  draws to obtain the bound
+To bound  $\text{Prob}\{N(k) > r^k\}$  it thus suffices to bound the probability of the event (4.1) and (4.2) occurring over all triples  $(i, j, l)$ . Now the random variable  $N^{(i,j)}(l, l+1)$  is a sum of  $N^{(i)}(l)$  independent draws from an integer-valued probability distribution  $\{p_m\}$ , where  $p_m$  is the probability that an individual of type  $i$  on  $\mathcal{G}$  has exactly  $m$  progeny of type  $j$ . By definition the distribution  $\{p_m\}$  has expected value  $E[p] = \mathbf{M}_{i,j}$ , and we also know that  $p_m = 0$  for all  $m \geq L$ . Now we can apply Chernoff's theorem (as quoted in [Lagarias and Weiss 1992, p. 234]) with  $N^{(i)}(l)$  draws to obtain the bound
 
 $$\begin{aligned} \text{Prob}\{N^{(i,j)}(l, l+1) \geq (1+\delta)E[p]N^{(i)}(l)\} \\ \leq \exp(-\alpha N^{(i)}(l)), \end{aligned} \quad (4.3)$$
 
@@ -354,7 +340,7 @@ valid for  $k \geq k_0$ . Decreasing  $\alpha$  and  $\delta$  towards 0 as nece
 
 (ii) Suppose that  $r < \rho$  is given. The assumption that the process is strictly branching guarantees that  $N_i(t) \geq 2^t$  for all  $t \geq 1$  and  $1 \leq i \leq n$ . Now view a tree of depth  $k$  as consisting of a rooted tree of depth  $t$  that has  $N(t)$  subtrees, each of depth  $l := k - t$ , growing from each of its leaves. All of these subtrees grow independently, and each of them can have at most  $r^k$  leaves, because the whole tree has  $r^k$  leaves by hypothesis. Using the fact that  $N_i(t) \geq 2^t$  for all  $t \geq 1$ , we obtain the bound
 
-$$\begin{aligned} \text{Prob}\{N_i(k) < r^k\} \\ \leq (\text{Prob}\{\text{depth-}l \text{ subtree has } < r^k \text{ leaves}\})^{N_i(t)} \\ \leq (\max_{1 \leq j \leq n} \{\text{Prob}\{N_j(l) < r^k\}\})^{2^t}. \end{aligned} \quad (4.4)$$
+$$\begin{aligned} \text{Prob}\{N_i(k) < r^k\} \\ \leq (\text{Prob}\{\text{depth-}l \text{ subtree has} < r^k \text{ leaves}\})^{N_i(t)} \\ \leq (\max_{1 \leq j \leq n} \{\text{Prob}\{N_j(l) < r^k\}\})^{2^t}. \end{aligned} \quad (4.4)$$
 
 We choose  $t = \alpha k$  for a small  $\alpha$  and wish to bound the probability that a tree of depth  $l = (1 - \alpha)k$  has no more than  $r^k$  leaves. Since  $\mathbf{M}$  is positively regular and second moments exist, the
 
@@ -390,9 +376,7 @@ with  $\alpha > 0$  and  $\delta > 0$ .  $\square$
 
 **5. APPLICATION TO 3x+1 BRANCHING PROCESS MODELS**
 
-We consider now a “repeated branching process” model in which the model  $\mathcal{B}[9]$  is grown to depth  $k$ , making  $S(k)$  independent trials. The statistics that we are interested in are the minimum and
-
-maximum of the number of leaves over these  $S(k)$  trials. We are interested in the case that  $S(k)$  grows exponentially in  $k$ , so we consider  $S(k) = \lfloor \tau^k \rfloor$ , where  $\tau > 1$  is a fixed constant. The relevant random variables are
+We consider now a “repeated branching process” model in which the model  $\mathcal{B}[9]$  is grown to depth  $k$ , making  $S(k)$  independent trials. The statistics that we are interested in are the minimum and maximum of the number of leaves over these  $S(k)$  trials. We are interested in the case that  $S(k)$  grows exponentially in  $k$ , so we consider  $S(k) = \lfloor \tau^k \rfloor$ , where  $\tau > 1$  is a fixed constant. The relevant random variables are
 
 $$\begin{aligned}\tilde{N}_\tau^-(k) &= \min\{X_k : \text{take } \lfloor \tau^k \rfloor \text{ i.i.d. draws from } \mathcal{B}[9]\}, \\ \tilde{N}_\tau^+(k) &= \max\{X_k : \text{take } \lfloor \tau^k \rfloor \text{ i.i.d. draws from } \mathcal{B}[9]\}.\end{aligned}$$
 
@@ -436,7 +420,9 @@ We now show that the analogue of Conjecture C<sup>#</sup> is false for the “re
 
 **Theorem 5.2.** *For any fixed  $\tau > 1$ , the branching process  $\mathcal{B}[9]$  has*
 
-$$\begin{aligned}\lim_{k \rightarrow \infty} (\frac{4}{3})^{-k} \tilde{N}_\tau^-(k) &= 0, \\ \lim_{k \rightarrow \infty} (\frac{4}{3})^{-k} \tilde{N}_\tau^+(k) &= +\infty.\end{aligned}$$
+$$\lim_{k \rightarrow \infty} (\frac{4}{3})^{-k} \tilde{N}_\tau^-(k) = 0,$$
+
+$$\lim_{k \rightarrow \infty} (\frac{4}{3})^{-k} \tilde{N}_\tau^+(k) = +\infty.$$
 
 *Proof.* Let  $W_k^m$ , for  $m \bmod 9$ , enumerate the number of leaves of type  $m$  of a random tree of depth  $k$  drawn from  $\mathcal{B}[9]$ , with root node drawn uniformly from  $\{1, 2, 4, 5, 7, 8\}$ . Set
 
@@ -488,13 +474,12 @@ $$\frac{1}{2 \cdot 3^k} \sum_{\substack{a \bmod 3^{k+1} \\ a \not\equiv 0 \bmod 
 
 which is proved in [Lagarias and Weiss 1992, Theorem 3.1].
 
-We first establish recursions for the quantities  $E_k^*[l \bmod 3^j]$ . The recursions are based on the bot-
-
-tom branching of the  $3x+1$  tree, which depends on  $l \bmod 9$ , and is as follows:
+We first establish recursions for the quantities  $E_k^*[l \bmod 3^j]$ . The recursions are based on the bottom branching of the  $3x+1$  tree, which depends on  $l \bmod 9$ , and is as follows:
 
 This gives the recursion
 
 $$N_k^*(a) = N_{k-1}^*(2a) + \psi(a \bmod 9)N_{k-1}^*\left(\frac{1}{3}(2a-1)\right),$$
+
 in which
 
 $$\psi(l \bmod 9) := \begin{cases} 0 & \text{if } l \equiv 1, 4, 5, 7 \bmod 9 \\ 1 & \text{if } l \equiv 2, 8 \bmod 9 \end{cases}$$
@@ -536,6 +521,7 @@ The quantities  $W[\frac{1}{3}(2l-1) \bmod 3^{j-1}]$  are known, and this linear
 Next, define the quantities  $\Delta_k[l \bmod 3^j]$  by
 
 $$E_k^*[l \bmod 3^j] = (W[l \bmod 3^j] + \Delta_k[l \bmod 3^j])\left(\frac{4}{3}\right)^k,$$
+
 and set
 
 $$\bar{\Delta}_k[3^j] := \max_{l \neq 0 \bmod 3} |\Delta_k[l \bmod 3^j]|.$$
@@ -554,7 +540,7 @@ $$c_j = \max\left(6c_{j-1}, \max_{1 \leq k \leq j} \bar{\Delta}_k[3^j]\left(\fra
 
 Assume (6.7) is true for  $j-1$  and all  $k$ . For  $j$  and  $1 \leq k < j$ , (6.7) holds by the definition of  $c_j$ . For  $j \geq k$ , the recursions (6.3) give
 
-$$\begin{aligned} \Delta_k[l \bmod 3^j] &= \frac{3}{4}(\Delta_{k-1}[2l \bmod 3^j] \\ &\quad + \psi(l \bmod 9)\Delta_{k-1}\left[\frac{1}{3}(2l-1) \bmod 3^{j-1}\right]). \end{aligned}$$
+$$\begin{aligned} \Delta_k[l \bmod 3^j] &= \frac{3}{4}(\Delta_{k-1}[2l \bmod 3^j] \\ &\quad + \psi(l \bmod 9)\Delta_{k-1}[\frac{1}{3}(2l-1) \bmod 3^{j-1}]). \end{aligned}$$
 
 In particular the recursions yield the inequality
 
@@ -628,49 +614,49 @@ The data in Table 3 suggest that the quantities  $W[l \bmod 3^j]$  may explain a
 | 10  | $1221002221_3$      | 0.493   | $0202020202_3$      | 1.714   | $222222222_3$           | 0.045      |
 | 11  | $21221002221_3$     | 0.491   | $20202020202_3$     | 1.721   | $2222222222_3$          | 0.033      |
 
-TABLE 3. Extreme densities  $W[l \bmod 3^j]$ .**Extremal Limit Conjecture.**  $D^+(k)$  and  $D^-(k)$  satisfy  $\limsup_{k \rightarrow \infty} D^+(k) = W_\infty^+$  and  $\liminf_{k \rightarrow \infty} D^-(k) = W_\infty^-$ .
+TABLE 3. Extreme densities  $W[l \pmod{3^j}]$ .**Extremal Limit Conjecture.**  $D^+(k)$  and  $D^-(k)$  satisfy  $\limsup_{k \rightarrow \infty} D^+(k) = W_\infty^+$  and  $\liminf_{k \rightarrow \infty} D^-(k) = W_\infty^-$ .
 
-We observe that the recursion for  $W[l \bmod 3^j]$  has a regular structure. These quantities interpolate to a function defined almost everywhere on the invertible 3-adic integers
+We observe that the recursion for  $W[l \pmod{3^j}]$  has a regular structure. These quantities interpolate to a function defined almost everywhere on the invertible 3-adic integers
 
-$$\mathbb{Z}_3^\times = \{\alpha \in \mathbb{Z}_3 : \alpha \equiv 1 \text{ or } 2 \bmod 3\},$$
+$$\mathbb{Z}_3^\times = \{\alpha \in \mathbb{Z}_3 : \alpha \equiv 1 \text{ or } 2 \pmod{3}\},$$
 
 as we now show. We view  $\mathbb{Z}_3^\times$  as a measure space with the 3-adic measure  $\mu$  with  $\mu(\mathbb{Z}_3) = 1$ , so that  $\mu(\mathbb{Z}_3^\times) = \frac{2}{3}$ .
 
 **Theorem 6.3.** For  $\mu$ -almost all  $\alpha = \sum_{j=0}^{\infty} a_j 3^j \in \mathbb{Z}_3^\times$ , the limit
 
-$$W_\infty(\alpha) := \lim_{j \rightarrow \infty} W[\alpha \bmod 3^j] \quad (6.11)$$
+$$W_\infty(\alpha) := \lim_{j \rightarrow \infty} W[\alpha \pmod{3^j}] \quad (6.11)$$
 
 exists.
 
 *Proof.* Let  $\mu^\times = \frac{3}{2}\mu$ , so that  $\mu^\times(\mathbb{Z}_3^\times) = 1$  is a probability measure. Define for  $j \geq 1$  the functions  $W_j : \mathbb{Z}_3^\times \rightarrow \mathbb{R}$  by
 
-$$W_j(\alpha) := W[\alpha \bmod 3^j],$$
+$$W_j(\alpha) := W[\alpha \pmod{3^j}],$$
 
 and view  $\{W_j : j \geq 1\}$  as random variables on  $\mathbb{Z}_3^\times$  with respect to  $\mu^\times$ . We claim that  $\{W_j : j \geq 1\}$  is a martingale with respect to the  $\sigma$ -fields  $\{\mathcal{F}_j : j \geq 1\}$  with  $\mathcal{F}_j = \{\text{residue classes mod } 3^j\}$ . The
 
-martingale property is that, for each residue class  $\alpha \bmod 3^j$ ,
+martingale property is that, for each residue class  $\alpha \pmod{3^j}$ ,
 
-$$E[W_{j+1}(\beta) \mid \beta \equiv \alpha \bmod 3^j] = W_j(\alpha),$$
+$$E[W_{j+1}(\beta) \mid \beta \equiv \alpha \pmod{3^j}] = W_j(\alpha),$$
 
 which is equivalent to
 
-$$\frac{1}{3} \sum_{k=0}^2 W[\alpha + k \cdot 3^j \bmod 3^{j+1}] = W[\alpha \bmod 3^j]. \quad (6.12)$$
+$$\frac{1}{3} \sum_{k=0}^2 W[\alpha + k \cdot 3^j \pmod{3^{j+1}}] = W[\alpha \pmod{3^j}]. \quad (6.12)$$
 
 To establish (6.12), we define
 
-$$X[l \bmod 3^j] := W[l \bmod 3^j] - W[l \bmod 3^{j-1}].$$
+$$X[l \pmod{3^j}] := W[l \pmod{3^j}] - W[l \pmod{3^{j-1}}].$$
 
-The recursion (6.6) for  $l \bmod 3^j$ , subtracted from that for  $l \bmod 3^{j+1}$ , gives
+The recursion (6.6) for  $l \pmod{3^j}$ , subtracted from that for  $l \pmod{3^{j+1}}$ , gives
 
-$$\begin{aligned} X[l \bmod 3^{j+1}] &= \frac{3}{4}(X[2l \bmod 3^{j+1}] \\ &\quad + \psi(l \bmod 9)X[\frac{1}{3}(2l-1) \bmod 3^j]). \end{aligned} \quad (6.13)$$
+$$\begin{aligned} X[l \pmod{3^{j+1}}] &= \frac{3}{4} (X[2l \pmod{3^{j+1}}] \\ &\quad + \psi(l \pmod{9}) X[\frac{1}{3}(2l-1) \pmod{3^j}]). \end{aligned} \quad (6.13)$$
 
 We now prove by induction on  $j \geq 1$  that
 
-$$A[l \bmod 3^{j+1}] := \sum_{k=0}^2 X[l + k \cdot 3^j \bmod 3^{j+1}] = 0 \quad (6.14)$$
+$$A[l \pmod{3^{j+1}}] := \sum_{k=0}^2 X[l + k \cdot 3^j \pmod{3^{j+1}}] = 0 \quad (6.14)$$
 
-for all  $l \bmod 3^{j+1}$ . The base case  $j = 1$  is verified by direct computation, using (6.8). For the induction step, (6.13) summed over  $l$ ,  $l + 3^j$ , and  $l + 2 \cdot 3^j$  gives
+for all  $l \pmod{3^{j+1}}$ . The base case  $j = 1$  is verified by direct computation, using (6.8). For the induction step, (6.13) summed over  $l$ ,  $l + 3^j$ , and  $l + 2 \cdot 3^j$  gives
 
-$$\begin{aligned} A[l \bmod 3^{j+1}] &= \frac{3}{4}(A[2l \bmod 3^{j+1}] \\ &\quad + \psi(l \bmod 9)A[\frac{1}{3}(2l-1) \bmod 3^j]). \end{aligned}$$
+$$\begin{aligned} A[l \pmod{3^{j+1}}] &= \frac{3}{4} (A[2l \pmod{3^{j+1}}] \\ &\quad + \psi(l \pmod{9}) A[\frac{1}{3}(2l-1) \pmod{3^j}]). \end{aligned}$$
 
 The last term  $A[\frac{1}{3}(2l - 1) \bmod 3^j]$  vanishes by the induction hypothesis, so the equation becomes the invertible linear system
 
@@ -732,7 +718,7 @@ We are indebted to R. Pemantle for suggesting the method used to prove Theorem 4
 
 [Borovkov and Pfeifer 1993] K. Borovkov and D. Pfeifer, "Estimates for the Syracuse problem via a probabilistic model", preprint, 1993.
 
-[Crandall 1978] R. E. Crandall, "On the ' $3x + 1$ ' problem", *Math. Comp.* **32** (1978), 1281–1292.
+[Crandall 1978] R. E. Crandall, "On the ‘ $3x + 1$ ’ problem", *Math. Comp.* **32** (1978), 1281–1292.
 
 [Harris 1963] T. E. Harris, *The Theory of Branching Processes*, Springer, Berlin, 1963. Reprinted by Dover, New York, 1988.
 

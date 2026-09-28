@@ -51,9 +51,7 @@ One may freely use and print this document for one's own purpose or even distrib
 
 We have taken the opportunity of this electronic edition to make corrections of misprints and slight mistakes we have become aware of since the book was published for the first time. In the present release, alterations of the original text are mild and need no special mention: they concern typographic style (which may result in a different pagination with respect to the original paper version of the book), the way some equations are displayed, and obvious mistakes. Some sentences may even have been rephrased for better clarity without altering the original meaning. There are, however, no changes in the numbering of equations, theorems, remarks, etc..
 
-From time to time in the near future, we plan to offer new releases in which more substantial alterations of the original text will be provided. Indeed, we consider some material as somewhat outdated (and sometimes even wrong). These more important modifications will initially be listed explicitly and provided separately from the original
-
-text. In a more remote future, we may consider providing a true “second edition” in which these changes will be incorporated in the main text itself, sometimes removing the obsolete or wrong corresponding portions.
+From time to time in the near future, we plan to offer new releases in which more substantial alterations of the original text will be provided. Indeed, we consider some material as somewhat outdated (and sometimes even wrong). These more important modifications will initially be listed explicitly and provided separately from the original text. In a more remote future, we may consider providing a true “second edition” in which these changes will be incorporated in the main text itself, sometimes removing the obsolete or wrong corresponding portions.
 
 | François Baccelli   | francois.baccelli@ens.fr     |
 |---------------------|------------------------------|
@@ -146,7 +144,7 @@ October 2001
 | 4.2.1 Axiomatics . . . . .                                             | 154        |
 | 4.2.2 Some Examples . . . . .                                          | 155        |
 | 4.2.3 Subdioids . . . . .                                              | 156        |
-| 4.2.4 Homomorphisms, Isomorphisms and Congruences . . . . .            | 157        |
+| 4.2.4 Homomorphisms, Isomorphisms and Congruences . . . .              | 157        |
 
 | 4.3   | Lattice Properties of Dioids . . . . .                                | 158 |
 |-------|-----------------------------------------------------------------------|-----|
@@ -183,19 +181,19 @@ October 2001
 
 **III Deterministic System Theory 213**
 
-| <b>5</b> | <b>Two-Dimensional Domain Description of Event Graphs 215</b>                               |     |
-|----------|---------------------------------------------------------------------------------------------|-----|
-| 5.1      | Introduction . . . . .                                                                      | 215 |
-| 5.2      | A Comparison Between Counter and Dater Descriptions . . . . .                               | 217 |
-| 5.3      | Daters and their Embedding in Nonmonotonic Functions . . . . .                              | 221 |
-| 5.3.1    | A Dioid of Nondecreasing Mappings . . . . .                                                 | 221 |
-| 5.3.2    | $\gamma$ -Transforms of Daters and Representation by Power Series in $\gamma$ . . .         | 224 |
-| 5.4      | Moving to the Two-Dimensional Description . . . . .                                         | 230 |
-| 5.4.1    | The $\overline{\mathbb{Z}}_{\max}$ Algebra through Another Shift Operator . . . . .         | 230 |
-| 5.4.2    | The $\mathcal{M}_{\text{lin}}^{\text{dX}}[\gamma, \delta]$ Algebra . . . . .                | 232 |
-| 5.4.3    | Algebra of Information about Events . . . . .                                               | 238 |
-| 5.4.4    | $\mathcal{M}_{\text{lin}}^{\text{dX}}[\gamma, \delta]$ Equations for Event Graphs . . . . . | 238 |
-| 5.5      | Counters . . . . .                                                                          | 244 |
+| 5     | Two-Dimensional Domain Description of Event Graphs                                          | 215 |
+|-------|---------------------------------------------------------------------------------------------|-----|
+| 5.1   | Introduction . . . . .                                                                      | 215 |
+| 5.2   | A Comparison Between Counter and Dater Descriptions . . . . .                               | 217 |
+| 5.3   | Daters and their Embedding in Nonmonotonic Functions . . . . .                              | 221 |
+| 5.3.1 | A Dioid of Nondecreasing Mappings . . . . .                                                 | 221 |
+| 5.3.2 | $\gamma$ -Transforms of Daters and Representation by Power Series in $\gamma$ . . .         | 224 |
+| 5.4   | Moving to the Two-Dimensional Description . . . . .                                         | 230 |
+| 5.4.1 | The $\overline{\mathbb{Z}}_{\max}$ Algebra through Another Shift Operator . . . . .         | 230 |
+| 5.4.2 | The $\mathcal{M}_{\text{lin}}^{\text{dX}}[\gamma, \delta]$ Algebra . . . . .                | 232 |
+| 5.4.3 | Algebra of Information about Events . . . . .                                               | 238 |
+| 5.4.4 | $\mathcal{M}_{\text{lin}}^{\text{dX}}[\gamma, \delta]$ Equations for Event Graphs . . . . . | 238 |
+| 5.5   | Counters . . . . .                                                                          | 244 |
 
 | 5.5.1    | A First Derivation of Counters                                                 | 244        |
 |----------|--------------------------------------------------------------------------------|------------|
@@ -240,52 +238,52 @@ October 2001
 | 6.6.3    | Loop Shaping                                                                   | 301        |
 | 6.7      | Notes                                                                          | 301        |
 
-| <b>IV Stochastic Systems</b>                                                       | <b>303</b> |
-|------------------------------------------------------------------------------------|------------|
-| <b>7 Ergodic Theory of Event Graphs</b>                                            | <b>305</b> |
-| 7.1 Introduction . . . . .                                                         | 305        |
-| 7.2 A Simple Example in $\mathbb{R}_{\max}$ . . . . .                              | 306        |
-| 7.2.1 The Event Graph . . . . .                                                    | 306        |
-| 7.2.2 Statistical Assumptions . . . . .                                            | 307        |
-| 7.2.3 Statement of the Eigenvalue Problem . . . . .                                | 309        |
-| 7.2.4 Relation with the Event Graph . . . . .                                      | 313        |
-| 7.2.5 Uniqueness and Coupling . . . . .                                            | 315        |
-| 7.2.6 First-Order and Second-Order Theorems . . . . .                              | 317        |
-| 7.3 First-Order Theorems . . . . .                                                 | 319        |
-| 7.3.1 Notation and Statistical Assumptions . . . . .                               | 319        |
-| 7.3.2 Examples in $\mathbb{R}_{\max}$ . . . . .                                    | 320        |
-| 7.3.3 Maximal Lyapunov Exponent in $\mathbb{R}_{\max}$ . . . . .                   | 321        |
-| 7.3.4 The Strongly Connected Case . . . . .                                        | 323        |
-| 7.3.5 General Graph . . . . .                                                      | 324        |
-| 7.3.6 First-Order Theorems in Other Dioids . . . . .                               | 328        |
-| 7.4 Second-Order Theorems; Nonautonomous Case . . . . .                            | 329        |
-| 7.4.1 Notation and Assumptions . . . . .                                           | 329        |
-| 7.4.2 Ratio Equation in a General Dioid . . . . .                                  | 330        |
-| 7.4.3 Stationary Solution of the Ratio Equation . . . . .                          | 331        |
-| 7.4.4 Specialization to $\mathbb{R}_{\max}$ . . . . .                              | 333        |
-| 7.4.5 Multiplicative Ergodic Theorems in $\mathbb{R}_{\max}$ . . . . .             | 347        |
-| 7.5 Second-Order Theorems; Autonomous Case . . . . .                               | 348        |
-| 7.5.1 Ratio Equation . . . . .                                                     | 348        |
-| 7.5.2 Backward Process . . . . .                                                   | 350        |
-| 7.5.3 From Stationary Ratios to Random Eigenpairs . . . . .                        | 352        |
-| 7.5.4 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; Positive Case . . . . .     | 353        |
-| 7.5.5 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; Strongly Connected Case . . | 362        |
-| 7.5.6 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; General Case . . . . .      | 364        |
-| 7.5.7 Multiplicative Ergodic Theorems in $\mathbb{R}_{\max}$ . . . . .             | 365        |
-| 7.6 Stationary Marking of Stochastic Event Graphs . . . . .                        | 366        |
-| 7.7 Appendix on Ergodic Theorems . . . . .                                         | 369        |
-| 7.8 Notes . . . . .                                                                | 370        |
-| <b>8 Computational Issues in Stochastic Event Graphs</b>                           | <b>373</b> |
-| 8.1 Introduction . . . . .                                                         | 373        |
-| 8.2 Monotonicity Properties . . . . .                                              | 374        |
-| 8.2.1 Notation for Stochastic Ordering . . . . .                                   | 374        |
-| 8.2.2 Monotonicity Table for Stochastic Event Graphs . . . . .                     | 374        |
-| 8.2.3 Properties of Daters . . . . .                                               | 375        |
-| 8.2.4 Properties of Counters . . . . .                                             | 379        |
-| 8.2.5 Properties of Cycle Times . . . . .                                          | 383        |
-| 8.2.6 Comparison of Ratios . . . . .                                               | 386        |
-| 8.3 Event Graphs and Branching Processes . . . . .                                 | 388        |
-| 8.3.1 Statistical Assumptions . . . . .                                            | 389        |
+| <b>IV Stochastic Systems</b>                                                             | <b>303</b> |
+|------------------------------------------------------------------------------------------|------------|
+| <b>7 Ergodic Theory of Event Graphs</b>                                                  | <b>305</b> |
+| 7.1 Introduction . . . . .                                                               | 305        |
+| 7.2 A Simple Example in $\mathbb{R}_{\max}$ . . . . .                                    | 306        |
+| 7.2.1 The Event Graph . . . . .                                                          | 306        |
+| 7.2.2 Statistical Assumptions . . . . .                                                  | 307        |
+| 7.2.3 Statement of the Eigenvalue Problem . . . . .                                      | 309        |
+| 7.2.4 Relation with the Event Graph . . . . .                                            | 313        |
+| 7.2.5 Uniqueness and Coupling . . . . .                                                  | 315        |
+| 7.2.6 First-Order and Second-Order Theorems . . . . .                                    | 317        |
+| 7.3 First-Order Theorems . . . . .                                                       | 319        |
+| 7.3.1 Notation and Statistical Assumptions . . . . .                                     | 319        |
+| 7.3.2 Examples in $\mathbb{R}_{\max}$ . . . . .                                          | 320        |
+| 7.3.3 Maximal Lyapunov Exponent in $\mathbb{R}_{\max}$ . . . . .                         | 321        |
+| 7.3.4 The Strongly Connected Case . . . . .                                              | 323        |
+| 7.3.5 General Graph . . . . .                                                            | 324        |
+| 7.3.6 First-Order Theorems in Other Dioids . . . . .                                     | 328        |
+| 7.4 Second-Order Theorems; Nonautonomous Case . . . . .                                  | 329        |
+| 7.4.1 Notation and Assumptions . . . . .                                                 | 329        |
+| 7.4.2 Ratio Equation in a General Dioid . . . . .                                        | 330        |
+| 7.4.3 Stationary Solution of the Ratio Equation . . . . .                                | 331        |
+| 7.4.4 Specialization to $\mathbb{R}_{\max}$ . . . . .                                    | 333        |
+| 7.4.5 Multiplicative Ergodic Theorems in $\mathbb{R}_{\max}$ . . . . .                   | 347        |
+| 7.5 Second-Order Theorems; Autonomous Case . . . . .                                     | 348        |
+| 7.5.1 Ratio Equation . . . . .                                                           | 348        |
+| 7.5.2 Backward Process . . . . .                                                         | 350        |
+| 7.5.3 From Stationary Ratios to Random Eigenpairs . . . . .                              | 352        |
+| 7.5.4 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; Positive Case . . . . .           | 353        |
+| 7.5.5 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; Strongly Connected Case . . . . . | 362        |
+| 7.5.6 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; General Case . . . . .            | 364        |
+| 7.5.7 Multiplicative Ergodic Theorems in $\mathbb{R}_{\max}$ . . . . .                   | 365        |
+| 7.6 Stationary Marking of Stochastic Event Graphs . . . . .                              | 366        |
+| 7.7 Appendix on Ergodic Theorems . . . . .                                               | 369        |
+| 7.8 Notes . . . . .                                                                      | 370        |
+| <b>8 Computational Issues in Stochastic Event Graphs</b>                                 | <b>373</b> |
+| 8.1 Introduction . . . . .                                                               | 373        |
+| 8.2 Monotonicity Properties . . . . .                                                    | 374        |
+| 8.2.1 Notation for Stochastic Ordering . . . . .                                         | 374        |
+| 8.2.2 Monotonicity Table for Stochastic Event Graphs . . . . .                           | 374        |
+| 8.2.3 Properties of Daters . . . . .                                                     | 375        |
+| 8.2.4 Properties of Counters . . . . .                                                   | 379        |
+| 8.2.5 Properties of Cycle Times . . . . .                                                | 383        |
+| 8.2.6 Comparison of Ratios . . . . .                                                     | 386        |
+| 8.3 Event Graphs and Branching Processes . . . . .                                       | 388        |
+| 8.3.1 Statistical Assumptions . . . . .                                                  | 389        |
 
 | 8.3.2 | Statistical Properties            | 389 |
 |-------|-----------------------------------|-----|
@@ -343,9 +341,7 @@ The mathematical theory developed in this book finds its initial motivation in t
 
 Consider a railway station. A departing train must wait for certain incoming trains so as to allow passengers to change, which reflects the synchronization feature. Consider a network of such stations where the traveling times between stations are known. The variables of interest are the arrival and departure times, assuming that trains leave as soon as possible. The departure time of a train is related to the maximum of the arrival times of the trains conditioning this departure. Hence the max operation is the basic operator through which variables interact. The arrival time at a station is the sum of the departure time from the previous station and the traveling time. There is no concurrency since it has tacitly been assumed that each train has been assigned a fixed route.
 
-The thesis developed here is that there exists an algebra in which DEDS that do not involve concurrency can naturally be modeled as linear systems. A linear model is a set of equations in which variables can be added together and in which variables can also be multiplied by coefficients which are a part of the data of the model. The train example showed that the max is the essential operation that captures the synchronization phenomenon by operating on arrival times to compute departure times. Therefore the basic idea is to treat the max as the ‘addition’ of the algebra (hence this max will be written  $\oplus$  to suggest ‘addition’). The same example indicates that we also need conventional addition to transform variables from one end of an arc of the network to
-
-the other end (the addition of the traveling time, the data, to the departure time). This is why  $+$  will be treated as multiplication in this algebra (and it will be denoted  $\otimes$ ). The operations  $\oplus$  and  $\otimes$  will play their own roles and in other examples they are not necessarily confined to operate as max and  $+$ , respectively.
+The thesis developed here is that there exists an algebra in which DEDS that do not involve concurrency can naturally be modeled as linear systems. A linear model is a set of equations in which variables can be added together and in which variables can also be multiplied by coefficients which are a part of the data of the model. The train example showed that the max is the essential operation that captures the synchronization phenomenon by operating on arrival times to compute departure times. Therefore the basic idea is to treat the max as the ‘addition’ of the algebra (hence this max will be written  $\oplus$  to suggest ‘addition’). The same example indicates that we also need conventional addition to transform variables from one end of an arc of the network to the other end (the addition of the traveling time, the data, to the departure time). This is why  $+$  will be treated as multiplication in this algebra (and it will be denoted  $\otimes$ ). The operations  $\oplus$  and  $\otimes$  will play their own roles and in other examples they are not necessarily confined to operate as max and  $+$ , respectively.
 
 The basic mathematical feature of  $\oplus$  is that it is idempotent:  $x \oplus x = x$ . In practice, it may be the max or the min of numbers, depending on the nature of the variables which are handled (either the times at which events occur, or the numbers of events during given intervals). But the main feature is again idempotency of addition. The role of  $\otimes$  is generally played by conventional addition, but the important thing is that it behaves well with respect to addition (e.g. that it distributes with respect to  $\oplus$ ). The algebraic structure outlined is known under the name of ‘dioid’, among other names. It has connections with standard linear algebra with which it shares many combinatorial properties (associativity and commutativity of addition, etc.), but also with lattice-ordered semigroup theory for, speaking of an idempotent addition is equivalent to speaking of the ‘least upper bound’ in lattices.
 
@@ -353,27 +349,21 @@ Conventional system theory studies networks of integrators or ‘adders’ conne
 
 The mathematical contributions of the book can be viewed as the first steps toward the development of a theory of *linear* systems on dioids. Both deterministic and stochastic systems are considered. Classical concepts of system theory such as ‘state space’ recursive equations, input-output (transfer) functions, feedback loops, etc. are introduced. Overall, this theory offers a unifying framework for systems in which the basic ‘engine’ of dynamics is synchronization, when these systems are considered from the point of view of performance evaluation. In other words, dioid algebra appears to be the right tool to handle synchronization in a *linear* manner, whereas this phenomenon seems to be very nonlinear, or even nonsmooth, ‘through the glasses’ of conventional algebraic tools. Moreover, this theory may be a good starting point to encompass other basic features of discrete event systems such as concurrency, but at the price of considering systems which are *nonlinear* even in this new framework. Some perspectives are opened in this respect in the last chapter.
 
-Although the initial motivation was essentially found in the study of discrete event systems, it turns out that this theory may be appropriate for other purposes too. This happens frequently with mathematical theories which often go beyond their initial scope, as long as other objects can be found with the same basic features. In this particular case the common feature may be expressed by saying that the input-output relation has the form of an inf- (or a sup-) convolution. In the same way, the scope of conventional system theory is the study of input-output relations which are convolutions. In Chapter 1 it is suggested that this theory is also relevant for some systems which either are continuous or do not involve synchronization. Systems which mix
-
-fluids in certain proportions and which involve flow constraints fall in the former category. Recursive ‘optimization processes’, of which dynamic programming is the most immediate example, fall in the latter category. All these systems involve max (or min) and + as the basic operations. Another situation where dioid algebra naturally shows up is the asymptotic behavior of exponential functions. In mathematical terms, the conventional operations + and × over positive numbers, say, are transformed into max and +, respectively, by the mapping:  $x \mapsto \lim_{s \rightarrow +\infty} \exp(sx)$ . This is relevant, for example, in the theory of large deviations, and, coming back to conventional system theory, when outlining Bode diagrams by their asymptotes.
+Although the initial motivation was essentially found in the study of discrete event systems, it turns out that this theory may be appropriate for other purposes too. This happens frequently with mathematical theories which often go beyond their initial scope, as long as other objects can be found with the same basic features. In this particular case the common feature may be expressed by saying that the input-output relation has the form of an inf- (or a sup-) convolution. In the same way, the scope of conventional system theory is the study of input-output relations which are convolutions. In Chapter 1 it is suggested that this theory is also relevant for some systems which either are continuous or do not involve synchronization. Systems which mix fluids in certain proportions and which involve flow constraints fall in the former category. Recursive ‘optimization processes’, of which dynamic programming is the most immediate example, fall in the latter category. All these systems involve max (or min) and + as the basic operations. Another situation where dioid algebra naturally shows up is the asymptotic behavior of exponential functions. In mathematical terms, the conventional operations + and × over positive numbers, say, are transformed into max and +, respectively, by the mapping:  $x \mapsto \lim_{s \rightarrow +\infty} \exp(sx)$ . This is relevant, for example, in the theory of large deviations, and, coming back to conventional system theory, when outlining Bode diagrams by their asymptotes.
 
 There are numerous concurrent approaches for constructing a mathematical framework for discrete event systems. An important dichotomy arises depending on whether the framework is intended to assess the logical behavior of the system or its temporal behavior. Among the first class, we would quote theoretical computer science languages like CSP or CCS and recent system-theoretic extensions of automata theory [114]. The algebraic approach that is proposed here is clearly of the latter type, which makes it comparable with such formalisms as timed (or stochastic) Petri nets [1], generalized semi-Markov processes [63] and in a sense queuing network theory. Another approach, that emphasizes computational aspects, is known as Perturbation Analysis [70].
 
 A natural question of interest concerns the scope of the methodology that we develop here. Most DEDS involve concurrency at an early stage of their design. However, it is often necessary to handle this concurrency by choosing certain priority rules (by specifying routing and/or scheduling, etc.), in order to completely specify their behavior. The theory developed in this book may then be used to evaluate the consequences of these choices in terms of performance. If the delimitation of the class of queuing systems that admit a max-plus representation is not an easy task within the framework of queuing theory, the problem becomes almost transparent within the setting of Petri networks developed in Chapter 2: stochastic event graphs coincide with the class of discrete event systems that have a representation as a max-plus linear system in a random medium (i.e. the matrices of the linear system are random); any topological violation of the event graph structure, be it a competition like in multiserver queues, or a superimposition like in certain Jackson networks, results in a min-type nonlinearity (see Chapter 9). Although it is beyond the scope of the book to review the list of queuing systems that are stochastic event graphs, several examples of such systems are provided ranging from manufacturing models (e.g. assembly/disassembly queues, also called fork-join queues, jobshop and flowshop models, production lines, etc.) to communication and computer science models (communication blocking, wave front arrays, etc.)
 
-Another important issue is that of the design gains offered by this approach. The most important structural results are probably those pertaining to the existence of periodic and stationary regimes. Within the deterministic setting, we would quote the interpretation of the pair (cycle time, periodic regime) in terms of eigenpairs together with the polynomial algorithms that can be used to compute them. Moreover, because
-
-bottlenecks of the systems are explicitly revealed (through the notion of critical circuits), this approach provides an efficient way not only to evaluate the performance but also to assess certain design choices made at earlier stages. In the stochastic case, this approach first yields new characterizations of throughput or cycle times as Lyapunov exponents associated with the matrices of the underlying linear system, whereas the steady-state regime receives a natural characterization in terms of ‘stochastic eigenvalues’ in max-plus algebra, very much in the flavor of Oseledeç’s multiplicative ergodic theorems. Thanks to this, queuing theory and timed Petri nets find some sort of (linear) garden where several known results concerning small dimensional systems can be derived from a few classical theorems (or more precisely from the max-plus counterpart of classical theorems).
+Another important issue is that of the design gains offered by this approach. The most important structural results are probably those pertaining to the existence of periodic and stationary regimes. Within the deterministic setting, we would quote the interpretation of the pair (cycle time, periodic regime) in terms of eigenpairs together with the polynomial algorithms that can be used to compute them. Moreover, because bottlenecks of the systems are explicitly revealed (through the notion of critical circuits), this approach provides an efficient way not only to evaluate the performance but also to assess certain design choices made at earlier stages. In the stochastic case, this approach first yields new characterizations of throughput or cycle times as Lyapunov exponents associated with the matrices of the underlying linear system, whereas the steady-state regime receives a natural characterization in terms of ‘stochastic eigenvalues’ in max-plus algebra, very much in the flavor of Oseledeç’s multiplicative ergodic theorems. Thanks to this, queuing theory and timed Petri nets find some sort of (linear) garden where several known results concerning small dimensional systems can be derived from a few classical theorems (or more precisely from the max-plus counterpart of classical theorems).
 
 The theory of DEDS came into existence only at the beginning of the 1980s, though it is fair to say that max-plus algebra is older, see [49], [130], [67]. The field of DEDS is in full development and this book presents in a coherent fashion the results obtained so far by this algebraic approach. The book can be used as a textbook, but it also presents the current state of the theory. Short historical notes and other remarks are given in the note sections at the end of most chapters. The book should be of interest to (applied) mathematicians, operations researchers, electrical engineers, computer scientists, probabilists, statisticians, management scientists and in general to those with a professional interest in parallel and distributed processing, manufacturing, etc. An undergraduate degree in mathematics should be sufficient to follow the flow of thought (though some parts go beyond this level). Introductory courses in algebra, probability theory and linear system theory form an ideal background. For algebra, [61] for instance provides suitable background material; for probability theory this role is for instance played by [20], and for linear system theory it is [72] or the more recent [122].
 
 The heart of the book consists of four main parts, each of which consists of two chapters. Part I (Chapters 1 and 2) provides a natural motivation for DEDS, it is devoted to a general introduction and relationships with graph theory and Petri nets. Part II (Chapters 3 and 4) is devoted to the underlying algebras. Once the reader has gone through this part, he will also appreciate the more abstract approach presented in Parts III and IV. Part III (Chapters 5 and 6) deals with deterministic system theory, where the systems are mostly DEDS, but continuous max-plus linear systems also are discussed in Chapter 6. Part IV (Chapters 7 and 8) deals with stochastic DEDS. Many interplays of comparable results between the deterministic and the stochastic framework are shown. There is a fifth part, consisting of one chapter (Chapter 9), which deals with related areas and some open problems. The notation introduced in Parts I and II is used throughout the other parts.
 
-The idea of writing this book took form during the summer of 1989, during which the third author (GJO) spent a mini-sabbatical at the second author’s (GC’s) institute. The other two authors (FB and JPQ) joined in the fall of 1989. During the process of writing, correcting, cutting, pasting, etc., the authors met frequently, mostly in Fontainebleau, the latter being situated close to the center of gravity of the authors’ own home towns. We acknowledge the working conditions and support of our home
+The idea of writing this book took form during the summer of 1989, during which the third author (GJO) spent a mini-sabbatical at the second author’s (GC’s) institute. The other two authors (FB and JPQ) joined in the fall of 1989. During the process of writing, correcting, cutting, pasting, etc., the authors met frequently, mostly in Fontainebleau, the latter being situated close to the center of gravity of the authors’ own home towns. We acknowledge the working conditions and support of our home institutions that made this project possible. The Systems and Control Theory Network in the Netherlands is acknowledged for providing some financial support for the necessary travels. Mr. J. Schonewille of Delft University of Technology is acknowledged for preparing many of the figures using Adobe Illustrator. Mr. G. Ouanounou of INRIA-Rocquencourt deserves also many thanks for his help in producing the final manuscript using the high-resolution equipment of this Institute. The contents of the book have been improved by remarks of P. Bougerol of the University of Paris VI, and of A. Jean-Marie and Z. Liu of INRIA-Sophia Antipolis who were all involved in the proofreading of some parts of the manuscript. The authors are grateful to them. The second (GC) and fourth (JPQ) authors wish to acknowledge the permanent interaction with the other past or present members of the so-called Max Plus working group at INRIA-Rocquencourt. Among them, M. Viot and S. Gaubert deserve special mention. Moreover, S. Gaubert helped us to check some examples included in this book, thanks to his handy computer software MAX manipulating the  $\mathcal{M}_{\text{tin}}^{\text{ax}}[\gamma, \delta]$  algebra. Finally, the publisher, in the person of Ms. Helen Ramsey, is also to be thanked, specifically because of her tolerant view with respect to deadlines.
 
-institutions that made this project possible. The Systems and Control Theory Network in the Netherlands is acknowledged for providing some financial support for the necessary travels. Mr. J. Schonewille of Delft University of Technology is acknowledged for preparing many of the figures using Adobe Illustrator. Mr. G. Ouanounou of INRIA-Rocquencourt deserves also many thanks for his help in producing the final manuscript using the high-resolution equipment of this Institute. The contents of the book have been improved by remarks of P. Bougerol of the University of Paris VI, and of A. Jean-Marie and Z. Liu of INRIA-Sophia Antipolis who were all involved in the proofreading of some parts of the manuscript. The authors are grateful to them. The second (GC) and fourth (JPQ) authors wish to acknowledge the permanent interaction with the other past or present members of the so-called Max Plus working group at INRIA-Rocquencourt. Among them, M. Viot and S. Gaubert deserve special mention. Moreover, S. Gaubert helped us to check some examples included in this book, thanks to his handy computer software MAX manipulating the  $\mathcal{M}_{\text{tin}}^{\text{ax}}[\gamma, \delta]$  algebra. Finally, the publisher, in the person of Ms. Helen Ramsey, is also to be thanked, specifically because of her tolerant view with respect to deadlines.
-
-We would like to stress that the material covered in this book has been and is still in fast evolution. Owing to our different backgrounds, it became clear to us that many different cultures within mathematics exist with regard to style, notation, etc. We did our best to come up with one, uniform style throughout the book. Chances are, however, that, when the reader notices a higher density of Theorems, Definitions, etc., GC and/or JPQ were the primary authors of the corresponding parts<sup>1</sup>. As a last remark, the third author can always be consulted on the problem of coping with three French co-authors.
+We would like to stress that the material covered in this book has been and is still in fast evolution. Owing to our different backgrounds, it became clear to us that many different cultures within mathematics exist with regard to style, notation, etc. We did our best to come up with one, uniform style throughout the book. Chances are, however, that, when the reader notices a higher density of Theorems, Definitions, etc., GC and/or JPQ were the primary authors of the corresponding parts[^1]. As a last remark, the third author can always be consulted on the problem of coping with three French co-authors.
 
 François Baccelli, Sophia Antipolis  
 Guy Cohen, Fontainebleau  
@@ -383,8 +373,6 @@ Jean-Pierre Quadrat, Rocquencourt
 June 1992
 
 ---
-
-<sup>1</sup>GC: I do not agree. FB is more prone to that than any of us!
 
 ## **Part I**
 
@@ -416,9 +404,7 @@ The only operations used in (1.3) are multiplication ( $A_{ij} \times x_j(t)$ ) 
 
 $$\begin{aligned} x_i(k+1) &= \max(A_{i1} + x_1(k), A_{i2} + x_2(k), \dots, A_{in} + x_n(k)) \\ &= \max_j (A_{ij} + x_j(k)) , \quad i = 1, \dots, n . \end{aligned} \quad (1.4)$$
 
-If the initial condition (1.2) also holds for (1.4), then the time evolution of (1.4) is completely determined again. Of course the time evolutions of (1.3) and (1.4) will be different in general. Equation (1.4), as it stands, is a nonlinear difference equation. As
-
-an example take  $n = 2$ , such that  $A$  is a  $2 \times 2$  matrix. Suppose
+If the initial condition (1.2) also holds for (1.4), then the time evolution of (1.4) is completely determined again. Of course the time evolutions of (1.3) and (1.4) will be different in general. Equation (1.4), as it stands, is a nonlinear difference equation. As an example take  $n = 2$ , such that  $A$  is a  $2 \times 2$  matrix. Suppose
 
 $$A = \begin{pmatrix} 3 & 7 \\ 2 & 4 \end{pmatrix} \quad (1.5)$$
 
@@ -444,14 +430,17 @@ The nodes in the network can perform certain activities; each node has its own k
 The fact that we write  $A_{ij}$  rather than  $A_{ji}$  for a quantity connected to the arc from node  $j$  to node  $i$  has to do with matrix equations which will be written in the classical
 
 Figure 1.1: Network corresponding to Equation (1.5)
+ way with column vectors, as will be seen later on. For the example given above, the network has two nodes and four arcs, as given in Figure 1.1. The interpretation of the number 3 in this figure is that if node 1 has started an activity, the next activity cannot start within the next 3 time units. Similarly, the time between two subsequent activities of node 2 is at least 4 time units. Node 1 sends its results to node 2 and once an activity starts in node 1, it takes 2 time units before the result of this activity reaches node 2. Similarly it takes 7 time units after the initiation of an activity of node 2 for the result of that activity to reach node 1. Suppose that an activity refers to some production. The production time of node 1 could for instance be 1 time unit; after that, node 1 needs 2 time units for recovery (lubrication say) and the traveling time of the result (the final product) from node 1 to node 2 is 1 time unit. Thus the number  $A_{11} = 3$  is made up of a production time 1 and a recovery time 2 and the number  $A_{21} = 2$  is made up of the same production time 1 and a traveling time 1. Similarly, if the production time at node 2 is 4, then this node does not need any time for recovery (because  $A_{22} = 4$ ), and the traveling time from node 2 to node 1 is 3 (because  $A_{12} = 7 = 4 + 3$ ).
+ 
 
-way with column vectors, as will be seen later on. For the example given above, the network has two nodes and four arcs, as given in Figure 1.1. The interpretation of the number 3 in this figure is that if node 1 has started an activity, the next activity cannot start within the next 3 time units. Similarly, the time between two subsequent activities of node 2 is at least 4 time units. Node 1 sends its results to node 2 and once an activity starts in node 1, it takes 2 time units before the result of this activity reaches node 2. Similarly it takes 7 time units after the initiation of an activity of node 2 for the result of that activity to reach node 1. Suppose that an activity refers to some production. The production time of node 1 could for instance be 1 time unit; after that, node 1 needs 2 time units for recovery (lubrication say) and the traveling time of the result (the final product) from node 1 to node 2 is 1 time unit. Thus the number  $A_{11} = 3$  is made up of a production time 1 and a recovery time 2 and the number  $A_{21} = 2$  is made up of the same production time 1 and a traveling time 1. Similarly, if the production time at node 2 is 4, then this node does not need any time for recovery (because  $A_{22} = 4$ ), and the traveling time from node 2 to node 1 is 3 (because  $A_{12} = 7 = 4 + 3$ ).
+ If we now look at the sequence (1.7) again, the interpretation of the vectors  $x(k)$  is different from the initial one. The argument  $k$  is no longer a time instant but a counter which states how many times the various nodes have been active. At time 14, node 1 has been active twice (more precisely, node 1 has started two activities, respectively at times 7 and 11). At the same time 14, node 2 has been active three times (it started activities at times 4, 9 and 13). The counting of the activities is such that it coincides with the argument of the  $x$  vector. The initial condition is henceforth considered to be the zeroth activity.
+ 
 
-If we now look at the sequence (1.7) again, the interpretation of the vectors  $x(k)$  is different from the initial one. The argument  $k$  is no longer a time instant but a counter which states how many times the various nodes have been active. At time 14, node 1 has been active twice (more precisely, node 1 has started two activities, respectively at times 7 and 11). At the same time 14, node 2 has been active three times (it started activities at times 4, 9 and 13). The counting of the activities is such that it coincides with the argument of the  $x$  vector. The initial condition is henceforth considered to be the zeroth activity.
+ In Figure 1.1 there was an arc from any node to any other node. In many networks referring to more practical situations, this will not be the case. If there is no arc from node  $j$  to node  $i$ , then node  $i$  does not need any result from node  $j$ . Therefore node  $j$  does not have a direct influence on the behavior of node  $i$ . In such a situation it is useful to consider the entry  $A_{ij}$  to be equal to  $-\infty$ . In (1.4) the term  $-\infty + x_j(k)$  does not influence  $x_i(k+1)$  as long as  $x_j(k)$  is finite. The number  $-\infty$  will occur frequently in what follows and will be indicated by  $\varepsilon$ .
+ 
 
-In Figure 1.1 there was an arc from any node to any other node. In many networks referring to more practical situations, this will not be the case. If there is no arc from node  $j$  to node  $i$ , then node  $i$  does not need any result from node  $j$ . Therefore node  $j$  does not have a direct influence on the behavior of node  $i$ . In such a situation it is useful to consider the entry  $A_{ij}$  to be equal to  $-\infty$ . In (1.4) the term  $-\infty + x_j(k)$  does not influence  $x_i(k+1)$  as long as  $x_j(k)$  is finite. The number  $-\infty$  will occur frequently in what follows and will be indicated by  $\varepsilon$ .
-
-For reasons which will become clear later on, Equation (1.4) will be written as
+ For reasons which will become clear later on, Equation (1.4) will be written as
+ 
 
 $$x_i(k+1) = \bigoplus_j A_{ij} \otimes x_j(k) , \quad i = 1, \dots, n ,$$
 
@@ -503,13 +492,9 @@ Take for example
 
 $$\left. \begin{aligned} x(k+1) &= \begin{pmatrix} 3 & 7 \\ 2 & 4 \end{pmatrix} x(k) \oplus \begin{pmatrix} \varepsilon \\ 1 \end{pmatrix} u(k) , \\ y(k) &= ( 3 \quad \varepsilon ) x(k) . \end{aligned} \right\} \quad (1.13)$$
 
-The corresponding network is shown in Figure 1.2. Because  $B_{11} = \varepsilon$  ( $= -\infty$ ), the
+The corresponding network is shown in Figure 1.2. Because  $B_{11} = \varepsilon$  ( $= -\infty$ ), the input  $u(k)$  only goes to node 2. If one were to replace  $B$  by  $( 2 \quad 1 )'$  for instance, where the prime denotes transposition, then each input would ‘spread’ itself over the two nodes. In this example from epoch  $u(k)$  on, it takes 2 time units for the input to reach node 1 and 1 time unit to reach node 2. In many practical situations an input will enter the network through one node. That is why, as in this example, only one  $B$ -entry per column is different from  $\varepsilon$ . Similar remarks can be made with respect to the output. Suppose that we have (1.6) as an initial condition and that
 
 Figure 1.2: Network with input and output
-
-input  $u(k)$  only goes to node 2. If one were to replace  $B$  by  $( 2 \quad 1 )'$  for instance,
-
-where the prime denotes transposition, then each input would ‘spread’ itself over the two nodes. In this example from epoch  $u(k)$  on, it takes 2 time units for the input to reach node 1 and 1 time unit to reach node 2. In many practical situations an input will enter the network through one node. That is why, as in this example, only one  $B$ -entry per column is different from  $\varepsilon$ . Similar remarks can be made with respect to the output. Suppose that we have (1.6) as an initial condition and that
 
 $$u(0) = 1 , \quad u(1) = 7 , \quad u(2) = 13 , \quad u(3) = 19 , \dots ,$$
 
@@ -555,9 +540,7 @@ When we use the shorthand symbol  $\oplus$  for the minimum operation, then (1.1
 
 $$\bigoplus_k A_{ik} \otimes A_{kj} .$$
 
-Note that  $\oplus$  has been used for both the maximum and the minimum operation. It should be clear from the context which is meant. The symbol  $\oplus$  will be used similarly. The reason for not distinguishing between these two operations is that  $(\mathbb{R} \cup \{-\infty\}, \max, +)$  and  $(\mathbb{R} \cup \{+\infty\}, \min, +)$  are isomorphic algebraic structures. Chapters 3 and 4 will deal with such structures. It is only when the operations max and min appear in the same formula that this convention would lead to ambiguity. This situation will occur in Chapter 9 and different symbols for the two operations will be
-
-used there. Expression (1.17) is the  $ij$ -th entry of  $A^2$ :
+Note that  $\oplus$  has been used for both the maximum and the minimum operation. It should be clear from the context which is meant. The symbol  $\oplus$  will be used similarly. The reason for not distinguishing between these two operations is that  $(\mathbb{R} \cup \{-\infty\}, \max, +)$  and  $(\mathbb{R} \cup \{+\infty\}, \min, +)$  are isomorphic algebraic structures. Chapters 3 and 4 will deal with such structures. It is only when the operations max and min appear in the same formula that this convention would lead to ambiguity. This situation will occur in Chapter 9 and different symbols for the two operations will be used there. Expression (1.17) is the  $ij$ -th entry of  $A^2$ :
 
 $$(A^2)_{ij} = \bigoplus_k A_{ik} \otimes A_{kj} .$$
 
@@ -599,15 +582,11 @@ The difference between this formula and (1.19) is that one uses the principle of
 
 ### 1.2.1.2 Scheduling
 
-Consider a project which consists of various tasks. Some of these tasks cannot be started before some others have been finished. The dependence of these tasks can be given in a directed graph in which each node coincides with a task (or, equivalently, with an activity). As an example, consider the graph of Figure 1.3. There are six
+Consider a project which consists of various tasks. Some of these tasks cannot be started before some others have been finished. The dependence of these tasks can be given in a directed graph in which each node coincides with a task (or, equivalently, with an activity). As an example, consider the graph of Figure 1.3. There are six nodes, numbered 1, ... , 6. Node 1 represents the initial activity and node 6 represents the final activity. It is assumed that the activities, except the final one, take a certain time to be performed. In addition, there may be traveling times. The fact that the final activity has a zero cost is not a restriction. If it were to have a nonzero cost, a fictitious node 7 could be added to node 6. Node 7 would represent the final activity. The arcs between the nodes in Figure 1.3 denote the precedence constraints. For instance, node 4 cannot start before nodes 2 and 5 have finished their activities. The number  $A_{ij}$  associated with the arc from node  $j$  to node  $i$  denotes the minimum time that should elapse between the beginning of an activity at node  $j$  and the beginning of an activity at node  $i$ .
 
 Figure 1.3: Ordering of activities in a project
 
-nodes, numbered 1, ... , 6. Node 1 represents the initial activity and node 6 represents the final activity. It is assumed that the activities, except the final one, take a certain time to be performed. In addition, there may be traveling times. The fact that the final activity has a zero cost is not a restriction. If it were to have a nonzero cost, a fictitious node 7 could be added to node 6. Node 7 would represent the final activity. The arcs between the nodes in Figure 1.3 denote the precedence constraints. For instance, node 4 cannot start before nodes 2 and 5 have finished their activities. The number  $A_{ij}$  associated with the arc from node  $j$  to node  $i$  denotes the minimum time that should elapse between the beginning of an activity at node  $j$  and the beginning of an activity at node  $i$ .
-
-By means of the principle of dynamic programming it is not difficult to calculate the *critical path* in the graph. Critical here refers to ‘slowest’. The total duration of
-
-the overall project cannot be smaller than the summation of all numbers  $A_{ij}$  along the critical path.
+By means of the principle of dynamic programming it is not difficult to calculate the *critical path* in the graph. Critical here refers to ‘slowest’. The total duration of the overall project cannot be smaller than the summation of all numbers  $A_{ij}$  along the critical path.
 
 Another way of finding the time at which the activity at node  $i$  can start at the earliest, which will be denoted  $x_i$ , is the following. Suppose activity 1 can start at epoch  $u$  at the earliest. This quantity  $u$  is an input variable which must be given from the outside. Hence  $x_1 = u$ . For the other  $x_i$ 's we can write
 
@@ -677,7 +656,7 @@ The stochastic process of interest in this section,  $\nu(k)$ ,  $k \geq 0$ , is
 
 $$\mathbb{P}[\nu(k+1) = i_{k+1} \mid \nu(0) = i_0, \dots, \nu(k) = i_k] = \mathbb{P}[\nu(k+1) = i_{k+1} \mid \nu(k) = i_k],$$
 
-where  $\mathbb{P}[\mathcal{A} \mid \mathcal{B}]$  denotes the conditional probability of the event  $\mathcal{A}$  given the event  $\mathcal{B}$  and  $\mathcal{A}$  and  $\mathcal{B}$  are in  $\mathbb{F}$ . Let  $M_{ij}$  denote the transition probability<sup>1</sup> from state  $j$  to  $i$ . The initial distribution of the Markov chain will be denoted  $p$ .
+where  $\mathbb{P}[\mathcal{A} \mid \mathcal{B}]$  denotes the conditional probability of the event  $\mathcal{A}$  given the event  $\mathcal{B}$  and  $\mathcal{A}$  and  $\mathcal{B}$  are in  $\mathbb{F}$ . Let  $M_{ij}$  denote the transition probability[^1a] from state  $j$  to  $i$ . The initial distribution of the Markov chain will be denoted  $p$ .
 
 The process  $\nu = (\nu(0), \dots, \nu(K))$  is assumed to be observed with some noise. This means that there exists a sequence of  $\{1, 2, \dots, n\}$ -valued random variables  $z(k)$ ,  $k = 0, \dots, K$ , called the *observation*, and such that  $N_{i_k j_k} \stackrel{\text{def}}{=} \mathbb{P}[z(k) = i_k \mid \nu(k) = j_k]$  does not depend on  $k$  and such that the joint law of  $(\nu, z)$ , where  $z = (z(0), \dots, z(K))$ , is given by the relation
 
@@ -694,8 +673,6 @@ $$x_{j_K}(K) = \max_{j_0, \dots, j_{K-1}} \mathbb{P}[\nu = j, z = i]. \quad (1.2
 This quantity is also a function of  $i$ , but this dependence will not be made explicit. The argument that achieves the maximum in the right-hand side of (1.25) is the most likely text up to the  $(K-1)$ -st symbol for the observation  $i$ ; similarly, the argument  $j_K$  which maximizes  $x_{j_K}(K)$  is the most likely  $K$ -th symbol given that the first  $K$  observations are  $i$ . From (1.24), we obtain
 
 $$\begin{aligned} x_{j_K}(K) &= \max_{j_0, \dots, j_{K-1}} \left( \prod_{k=1}^K (N_{i_k j_k} M_{j_k j_{k-1}}) N_{i_0 j_0} p_{j_0} \right) \\ &= \max_{j_{K-1}} \left( (N_{i_K j_K} M_{j_K j_{K-1}}) x_{j_{K-1}}(K-1) \right), \end{aligned}$$
-
-<sup>1</sup>Classically, in Markov chains,  $M_{ij}$  would rather be denoted  $M_{ji}$ .
 
 with initial condition  $x_{j_0}(0) = N_{i_0 j_0} p_{j_0}$ . The reader will recognize the above algorithm as a simple version of (forward) dynamic programming. If  $N_{i_k j_k} M_{j_k j_{k-1}}$  is denoted  $A_{j_k j_{k-1}}$ , then the general formula is
 
@@ -733,31 +710,25 @@ Table 1.1: Processing times
 
 The last point mentioned is not for reasons of simplicity. If any machine were to start working on the part which arrived first instead of waiting for the appropriate part, the modeling would be different. Manufacturing systems in which machines start working on the first arriving part (if it has finished its current activity) will be dealt with in Chapter 9. We can draw a graph in which each node corresponds to a combination of a machine and a part. Since  $M_1$  works on 2 parts,  $M_2$  on 3 and  $M_3$  on 2, this graph has seven nodes. The arcs between the nodes express the precedence constraints between operations due to the sequencing of operations on the machines. To each node  $i$  in Figure 1.5 corresponds a number  $x_i$  which denotes the earliest epoch at which the node can start its activity. In order to be able to calculate these quantities, the epochs at which the machines and parts (together called the resources) are available must be given. This is done by means of a six-dimensional input vector  $u$  (six since there are six resources: three machines and three parts). There is an output vector also; the components of the six-dimensional vector  $y$  denote the epochs at which the parts are ready and the machines have finished their jobs (for one cycle). The model becomes
 
-$$x = Ax \oplus Bu \quad ; \quad (1.27)$$
+$$x = Ax \oplus Bu ; \tag{1.27}$$
 
-$$y = Cx \quad , \quad (1.28)$$
+$$y = Cx , \tag{1.28}$$
 
 in which the matrices are
 
-$$A = \begin{pmatrix} e & e & e & e & e & e & e \\ 1 & e & e & e & e & e & e \\ e & e & e & e & e & e & e \\ 1 & e & 3 & e & e & e & e \\ e & 5 & e & 2 & e & e & e \\ e & e & 3 & e & e & e & e \\ e & e & e & 2 & e & 4 & e \end{pmatrix} ; \quad B = \begin{pmatrix} e & e & e & e & e & e & e \\ e & e & e & e & e & e & e \\ e & e & e & e & e & e & e \\ e & e & e & e & e & e & e \\ e & e & e & e & e & e & e \\ e & e & e & e & e & e & e \end{pmatrix} ;$$
+$$A = \begin{pmatrix} \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ 1 & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ 1 & \epsilon & 3 & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & 5 & \epsilon & 2 & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & 3 & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & 2 & \epsilon & 4 & \epsilon \end{pmatrix} ; \quad B = \begin{pmatrix} e & \epsilon & \epsilon & \epsilon & e & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & e \\ \epsilon & e & \epsilon & e & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & e & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \end{pmatrix} ;$$
 
 $$C = \begin{pmatrix} \epsilon & 5 & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & 3 & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & 4 \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \\ \epsilon & \epsilon & \epsilon & \epsilon & \epsilon & \epsilon \end{pmatrix}.$$
 
-Equation (1.27) is an implicit equation in  $x$  which can be solved as we did in the
+Equation (1.27) is an implicit equation in  $x$  which can be solved as we did in the subsection on Planning;
 
 Figure 1.5: The ordering of activities in the flexible manufacturing system
 
-subsection on Planning;
-
 $$x = A^* B u .$$
 
-Now we add feedback arcs to Figure 1.5 as illustrated in Figure 1.6. In this graph
+Now we add feedback arcs to Figure 1.5 as illustrated in Figure 1.6. In this graph the feedback arcs are indicated by dotted lines. The meaning of these feedback arcs is the following. After a machine has finished a sequence of products, it starts with the next sequence. If the pallet on which product  $P_i$  was mounted is at the end, the finished product is removed and the empty pallet immediately goes back to the starting point to pick up a new part  $P_i$ . If it is assumed that the feedback arcs have zero cost, then  $u(k) = y(k - 1)$ , where  $u(k)$  is the  $k$ -th input cycle and  $y(k)$  the  $k$ -th output. Thus we can write
 
 Figure 1.6: Production system with feedback arcs
-
-the feedback arcs are indicated by dotted lines. The meaning of these feedback arcs is the following. After a machine has finished a sequence of products, it starts with the next sequence. If the pallet on which product  $P_i$  was mounted is at the end, the finished product is removed and the empty pallet immediately goes back to the starting point to pick up a new part  $P_i$ . If it is assumed that the feedback arcs have zero cost, then  $u(k) = y(k - 1)$ , where  $u(k)$  is the  $k$ -th input cycle and  $y(k)$  the  $k$ -th output. Thus we
-
-can write
 
 $$y(k) = Cx(k) = CA^*Bu(k) \\ = CA^*By(k-1) . \quad (1.29)$$
 
@@ -769,11 +740,9 @@ This matrix  $M$  determines the speed with which the manufacturing system can w
 
 ### 1.2.4 Queuing System with Finite Capacity
 
-Let us consider four servers,  $S_i$ ,  $i = 1, \dots, 4$ , in series (see Figure 1.7). Each cus-
+Let us consider four servers,  $S_i$ ,  $i = 1, \dots, 4$ , in series (see Figure 1.7). Each customer is to be served by  $S_1$ ,  $S_2$ ,  $S_3$  and  $S_4$ , and specifically in this order. It takes  $\tau_i(k)$  time units for  $S_i$  to serve customer  $k$  ( $k = 1, 2, \dots$ ). Customer  $k$  arrives at epoch  $u(k)$  into the buffer associated with  $S_1$ . If this buffer is empty and  $S_1$  is idle, then this customer is served directly by  $S_1$ . Between the servers there are no buffers. The consequence is that if  $S_i$ ,  $i = 1, 2, 3$ , has finished serving customer  $k$ , but  $S_{i+1}$  is still busy serving customer  $k-1$ , then  $S_i$  cannot start serving the new customer  $k+1$ . He must wait. To complete the description of the queuing system, it is assumed that the traveling times between the servers are zero. Let  $x_i(k)$  denote the beginning of the service of customer  $k$  by server  $S_i$ . Before  $S_i$  can start serving customer  $k+1$ , the following three conditions must be fulfilled:
 
 Figure 1.7: Queuing system with four servers
-
-tomer is to be served by  $S_1$ ,  $S_2$ ,  $S_3$  and  $S_4$ , and specifically in this order. It takes  $\tau_i(k)$  time units for  $S_i$  to serve customer  $k$  ( $k = 1, 2, \dots$ ). Customer  $k$  arrives at epoch  $u(k)$  into the buffer associated with  $S_1$ . If this buffer is empty and  $S_1$  is idle, then this customer is served directly by  $S_1$ . Between the servers there are no buffers. The consequence is that if  $S_i$ ,  $i = 1, 2, 3$ , has finished serving customer  $k$ , but  $S_{i+1}$  is still busy serving customer  $k-1$ , then  $S_i$  cannot start serving the new customer  $k+1$ . He must wait. To complete the description of the queuing system, it is assumed that the traveling times between the servers are zero. Let  $x_i(k)$  denote the beginning of the service of customer  $k$  by server  $S_i$ . Before  $S_i$  can start serving customer  $k+1$ , the following three conditions must be fulfilled:
 
 - •  $S_i$  must have finished serving customer  $k$ ;
 - •  $S_{i+1}$  must be idle (for  $i = 4$  this condition is an empty one);
@@ -782,8 +751,8 @@ tomer is to be served by  $S_1$ ,  $S_2$ ,  $S_3$  and  $S_4$ , and specifically
 It is not difficult to see that the vector  $x$ , consisting of the four  $x$ -components, satisfies
 
 $$\begin{aligned}
- x(k+1) &= \begin{pmatrix} \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \tau_1(k+1) & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \tau_2(k+1) & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \tau_3(k+1) & \varepsilon \end{pmatrix} x(k+1) \\
- &\oplus \begin{pmatrix} \tau_1(k) & e & \varepsilon & \varepsilon \\ \varepsilon & \tau_2(k) & e & \varepsilon \\ \varepsilon & \varepsilon & \tau_3(k) & e \\ \varepsilon & \varepsilon & \varepsilon & \tau_4(k) \end{pmatrix} x(k) \oplus \begin{pmatrix} e \\ \varepsilon \\ \varepsilon \\ \varepsilon \end{pmatrix} u(k+1) .
+ x(k+1) = & \begin{pmatrix} \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \tau_1(k+1) & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \tau_2(k+1) & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \tau_3(k+1) & \varepsilon \end{pmatrix} x(k+1) \\
+ \oplus & \begin{pmatrix} \tau_1(k) & e & \varepsilon & \varepsilon \\ \varepsilon & \tau_2(k) & e & \varepsilon \\ \varepsilon & \varepsilon & \tau_3(k) & e \\ \varepsilon & \varepsilon & \varepsilon & \tau_4(k) \end{pmatrix} x(k) \oplus \begin{pmatrix} e \\ \varepsilon \\ \varepsilon \\ \varepsilon \end{pmatrix} u(k+1) .
  \end{aligned} \tag{1.30}$$
 
 We will not discuss issues related to initial conditions here. For those questions, the reader is referred to Chapters 2 and 7. Equation (1.30), which we write formally as
@@ -814,11 +783,9 @@ We will consider a network in which the execution times of the nodes (the indivi
 
 Figure 1.8: The network which multiplies two matrices
 
-Consider the network shown in Figure 1.8. In this network four nodes are connected. Each of these nodes has an input/output behavior as given in Figure 1.9. The purpose of this network is to multiply two matrices  $A$  and  $B$ ;  $A$  has size  $2 \times n$  and  $B$  has size  $n \times 2$ . The number  $n$  is large ( $\gg 2$ ), but otherwise arbitrary. The entries of the rows of  $A$  are fed into the network as indicated in Figure 1.8; they enter the two nodes on the left. Similarly, the entries of  $B$  enter the two top nodes. Each node will start its activity as soon as each of the input channels contains a data item, provided it has
+Consider the network shown in Figure 1.8. In this network four nodes are connected. Each of these nodes has an input/output behavior as given in Figure 1.9. The purpose of this network is to multiply two matrices  $A$  and  $B$ ;  $A$  has size  $2 \times n$  and  $B$  has size  $n \times 2$ . The number  $n$  is large ( $\gg 2$ ), but otherwise arbitrary. The entries of the rows of  $A$  are fed into the network as indicated in Figure 1.8; they enter the two nodes on the left. Similarly, the entries of  $B$  enter the two top nodes. Each node will start its activity as soon as each of the input channels contains a data item, provided it has finished its previous activity and sent the output of that previous activity downstream. Note that in the initial situation—see Figure 1.8—not all channels contain data. Only node 1 can start its activity immediately. Also note that initially all loops contain the number zero.
 
 Figure 1.9: Input and output of individual node, before and after one activity
-
-finished its previous activity and sent the output of that previous activity downstream. Note that in the initial situation—see Figure 1.8—not all channels contain data. Only node 1 can start its activity immediately. Also note that initially all loops contain the number zero.
 
 The activities will stop when all entries of  $A$  and  $B$  have been processed. Then each of the four nodes contains an entry of the product  $AB$ . Thus for instance, node 2 contains  $(AB)_{12}$ . It is assumed that each node has a local memory at each of its input channels which functions as a buffer and in which at most one data item can be stored if necessary. Such a necessity arises when the upstream node has finished an activity and wants to send the result downstream while the downstream node is still busy with an activity. If the buffer is empty, the output of the upstream node can temporarily be stored in this buffer and the upstream node can start a new activity (provided the input channels contain data). If the upstream node cannot send out its data because one or more of the downstream buffers are full, then it cannot start a new activity (it is ‘blocked’).
 
@@ -830,9 +797,7 @@ If  $x_i(k)$  is the epoch at which node  $i$  becomes active for the  $k$ -th t
 
 $$\left. \begin{aligned} x_1(k+1) &= \alpha_1(k)x_1(k) \oplus x_2(k-1) \oplus x_3(k-1) , \\ x_2(k+1) &= \alpha_1(k)x_2(k) \oplus \alpha_1(k+1)x_1(k+1) \oplus x_4(k-1) , \\ x_3(k+1) &= \alpha_2(k)x_3(k) \oplus \alpha_1(k+1)x_1(k+1) \oplus x_4(k-1) , \\ x_4(k+1) &= \alpha_2(k)x_4(k) \oplus \alpha_1(k+1)x_2(k+1) \\ &\quad \oplus \alpha_2(k+1)x_3(k+1) . \end{aligned} \right\} \quad (1.31)$$
 
-In these equations, the coefficients  $\alpha_i(k)$  are either  $\tau_1$  (if the entry is either a zero or a
-
-one) or  $\tau_2$  (otherwise);  $\alpha_i(k+1)$  have the same meaning with respect to the next entry. Systems of this type will be considered in Chapter 7.
+In these equations, the coefficients  $\alpha_i(k)$  are either  $\tau_1$  (if the entry is either a zero or a one) or  $\tau_2$  (otherwise);  $\alpha_i(k+1)$  have the same meaning with respect to the next entry. Systems of this type will be considered in Chapter 7.
 
 There is a correlation among the coefficients of (1.31) during different time steps. By replacing  $x_2(k)$  and  $x_3(k)$  by  $x_2(k+1)$  and  $x_3(k+1)$ , respectively,  $x_4(k)$  by  $x_4(k+2)$  and  $\alpha_2(k)$  by  $\alpha_2(k+1)$ , we obtain
 
@@ -840,7 +805,7 @@ $$\left. \begin{aligned} x_1(k+1) &= \alpha_1(k)x_1(k) \oplus x_2(k) \oplus x_3(
 
 The correlation between some of the  $\alpha_i$ -coefficients still exists. The standard procedure to avoid problems connected to this correlation is to augment the state vector  $x$ . Two new state variables are introduced:  $x_5(k+1) = \alpha_1(k)$  and  $x_6(k+1) = \alpha_2(k)$ . Equation (1.32) can now be written as
 
-$$\left. \begin{aligned} x_1(k+1) &= \alpha_1(k)x_1(k) \oplus x_2(k) \oplus x_3(k) , \\ x_2(k+1) &= x_5(k)x_2(k) \oplus \alpha_1(k)x_1(k) \oplus x_4(k) , \\ x_3(k+1) &= \alpha_2(k)x_3(k) \oplus \alpha_1(k)x_1(k) \oplus x_4(k) , \\ x_4(k+1) &= x_6(k)x_4(k) \oplus x_5(k)x_2(k) \oplus \alpha_2(k)x_3(k) , \\ x_5(k+1) &= \alpha_1(k) , \\ x_6(k+1) &= \alpha_2(k) . \end{aligned} \right\} \quad (1.33)$$
+$$\left. \begin{aligned} x_1(k+1) &= \alpha_1(k)x_1(k) \oplus x_2(k) \oplus x_3(k) , \\ x_{x_2(k+1) = x_5(k)x_2(k) \oplus \alpha_1(k)x_1(k) \oplus x_4(k) ,} \\ x_3(k+1) &= \alpha_2(k)x_3(k) \oplus \alpha_1(k)x_1(k) \oplus x_4(k) , \\ x_4(k+1) &= x_6(k)x_4(k) \oplus x_5(k)x_2(k) \oplus \alpha_2(k)x_3(k) , \\ x_5(k+1) &= \alpha_1(k) , \\ x_6(k+1) &= \alpha_2(k) . \end{aligned} \right\} \quad (1.33)$$
 
 The correlation in time of the coefficients  $\alpha_i$  has disappeared at the expense of a larger state vector. Also note that Equation (1.33) has terms  $x_j(k) \otimes x_l(k)$ , which cause the equation to become nonlinear (actually, bilinear). For our purposes of calculating the performance of the array processor, this does not constitute basic difficulties, as will be seen in Chapter 8. Equation (1.32) is non-Markovian and linear, whereas (1.33) is Markovian and nonlinear.
 
@@ -848,11 +813,9 @@ The correlation in time of the coefficients  $\alpha_i$  has disappeared at the 
 
 In a metropolitan area there are three railway stations,  $S_1$ ,  $S_2$ , and  $S_3$ , which are connected by a railway system as indicated in Figure 1.10. The railway system consists of two inner circles, along which the trains run in opposite direction, and of three outer circles. The trains on these outer circles deliver and pick up passengers at local stations. These local stations have not been indicated in Figure 1.10 since they do not play any role in the problem to be formulated.
 
-There are nine railway tracks. Track  $S_i S_j$  denotes the direct railway connection from station  $S_i$  to station  $S_j$ ; track  $S_i S_i$  denotes the outer circle connected to station  $S_i$ . Initially, a train runs along each of these nine tracks. At each station the trains must wait for the trains arriving from the other directions (except for the trains coming from the direction the current train is heading for) in order to allow for transfers. Another assumption to be satisfied is that trains on the same circle cannot bypass one another. If  $x_i(k)$  denotes the  $k$ -th departure time of the train in direction  $i$  (see Figure 1.10) then these departure times are described by  $x(k+1) = A_1 \otimes x(k)$ , where  $A_1$  is the  $9 \times 9$ 
+There are nine railway tracks. Track  $S_i S_j$  denotes the direct railway connection from station  $S_i$  to station  $S_j$ ; track  $S_i S_i$  denotes the outer circle connected to station  $S_i$ . Initially, a train runs along each of these nine tracks. At each station the trains must wait for the trains arriving from the other directions (except for the trains coming from the direction the current train is heading for) in order to allow for transfers. Another assumption to be satisfied is that trains on the same circle cannot bypass one another. If  $x_i(k)$  denotes the  $k$ -th departure time of the train in direction  $i$  (see Figure 1.10) then these departure times are described by  $x(k+1) = A_1 \otimes x(k)$ , where  $A_1$  is the  $9 \times 9$ matrix
 
 Figure 1.10: The railway system, routing no. 1
-
-matrix
 
 $$A_1 = \begin{pmatrix} e & \varepsilon & s_{31} & \varepsilon & \varepsilon & \varepsilon & s_{11} & \varepsilon & \varepsilon \\ s_{12} & e & \varepsilon & \varepsilon & \varepsilon & \varepsilon & s_{22} & \varepsilon & \varepsilon \\ \varepsilon & s_{23} & e & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & s_{33} \\ \varepsilon & \varepsilon & \varepsilon & e & s_{21} & \varepsilon & s_{11} & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & e & s_{32} & \varepsilon & s_{22} & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & s_{13} & \varepsilon & e & \varepsilon & \varepsilon & s_{33} \\ \varepsilon & \varepsilon & s_{31} & \varepsilon & s_{21} & \varepsilon & s_{11} & \varepsilon & \varepsilon \\ s_{12} & \varepsilon & \varepsilon & \varepsilon & \varepsilon & s_{32} & \varepsilon & s_{22} & \varepsilon \\ \varepsilon & s_{23} & \varepsilon & s_{13} & \varepsilon & \varepsilon & \varepsilon & \varepsilon & s_{33} \end{pmatrix}.$$
 
@@ -876,9 +839,7 @@ Depending on the application, it may be more realistic to introduce stochastic  
 
 The last part of the discussion of this example will be devoted to the deterministic model of routing no. 1 again. However, to avoid some mathematical subtleties which are not essential at this stage, we assume that there is at least a difference of  $\tau$  time units between two subsequent departures of trains in the directions 1 to 6 ( $\tau > e$ ). Consequently, the equations are now  $x(k+1) = \hat{A}_1 \otimes x(k)$ , where  $\hat{A}_1$  equals the previous  $A_1$  except for the first six diagonal entries that are replaced by  $\tau$  (instead of  $e$  earlier), and the last three diagonal entries  $s_{ii}$  that are replaced by  $s_{ii} \oplus \tau$  respectively.
 
-We then introduce a quantity  $\chi_i(t)$  which is related to  $x_i(k)$ . The argument  $t$  of  $\chi_i(t)$  refers to the actual clock time and  $\chi_i(t)$  itself refers to the number of train departures
-
-in the direction  $i$  which have occurred up to (and including) time  $t$ . The quantity  $\chi_i$  can henceforth only assume the values 0, 1, 2, .... At an arbitrary time  $t$ , the number of trains which left in the direction 1 can exceed at most by one:
+We then introduce a quantity  $\chi_i(t)$  which is related to  $x_i(k)$ . The argument  $t$  of  $\chi_i(t)$  refers to the actual clock time and  $\chi_i(t)$  itself refers to the number of train departures in the direction  $i$  which have occurred up to (and including) time  $t$ . The quantity  $\chi_i$  can henceforth only assume the values 0, 1, 2, .... At an arbitrary time  $t$ , the number of trains which left in the direction 1 can exceed at most by one:
 
 - • the same number of trains  $\tau$  units of time earlier;
 - • the number of trains that left in the direction  $3 s_{31}$  time units earlier (recall that initially a train was already traveling on each track);
@@ -904,17 +865,13 @@ for some finite  $l$ . The latter equation (in the min-plus algebra) and  $x(k+1
 
 The reader should contemplate that the stochastic problem (in which some of the  $s_{ij}$  are random) is more difficult to handle in the counter description, since the delays in (1.34) become stochastic (see §8.2.4).
 
-### 1.2.7 Continuous System Subject to Flow Bounds and Mixing
+## 1.2.7 Continuous System Subject to Flow Bounds and Mixing
 
-So far, the examples have been related to the realm of discrete event systems, and dynamic equations have been obtained under the form of recursive equations involving max (or min) and  $+$ -operations. We close this section by showing that a continuous-time system may naturally lead to essentially the same type of equations whenever
+So far, the examples have been related to the realm of discrete event systems, and dynamic equations have been obtained under the form of recursive equations involving max (or min) and  $+$ -operations. We close this section by showing that a continuous-time system may naturally lead to essentially the same type of equations whenever some flow limitation and mixing phenomena are involved. Had we adopted the point of view of conventional system theory, the model of such a system in terms of differential equations would have exhibited very complex nonlinearities. With the following approach, we will see that this system is 'linear' in a precise mathematical sense (see Chapter 6). An analogous discrete event model will be discussed in Example 2.48.
 
-some flow limitation and mixing phenomena are involved. Had we adopted the point of view of conventional system theory, the model of such a system in terms of differential equations would have exhibited very complex nonlinearities. With the following approach, we will see that this system is 'linear' in a precise mathematical sense (see Chapter 6). An analogous discrete event model will be discussed in Example 2.48.
-
-In Figure 1.13, a fluid is poured through a long pipe into a first reservoir (empty
+In Figure 1.13, a fluid is poured through a long pipe into a first reservoir (empty at time  $t = 0$ ). The input  $u(t)$  denotes the *cumulated* flow at the inlet of the pipe up to time  $t$  (hence  $u(t)$  is a nondecreasing time function and  $u(t) = 0$  for  $t \leq 0$ ). It is assumed that it takes a delay of 2 units of time (say, 2 seconds) for the fluid to travel through the pipe. From the first reservoir, the fluid drops into a second reservoir through an aperture which limits the instantaneous flow to a maximum value of, say, 0.5 liter per second. The volume of fluid at time  $t$  in this second reservoir is denoted  $y(t)$ , and it is assumed that  $y(0) = 3$  liters.
 
 Figure 1.13: A continuous system
-
-at time  $t = 0$ ). The input  $u(t)$  denotes the *cumulated* flow at the inlet of the pipe up to time  $t$  (hence  $u(t)$  is a nondecreasing time function and  $u(t) = 0$  for  $t \leq 0$ ). It is assumed that it takes a delay of 2 units of time (say, 2 seconds) for the fluid to travel through the pipe. From the first reservoir, the fluid drops into a second reservoir through an aperture which limits the instantaneous flow to a maximum value of, say, 0.5 liter per second. The volume of fluid at time  $t$  in this second reservoir is denoted  $y(t)$ , and it is assumed that  $y(0) = 3$  liters.
 
 Let us establish dynamic equations for such a system relating the output  $y$  to the input  $u$ . Because of the flow limitation into the second reservoir, we have:
 
@@ -1098,9 +1055,7 @@ In the last part of this chapter, starting from the point of view of resources i
 
 ### 2.2 Directed Graphs
 
-A *directed graph*  $\mathcal{G}$  is defined as a pair  $(\mathcal{V}, \mathcal{E})$ , where  $\mathcal{V}$  is a set of elements called *nodes* and where  $\mathcal{E}$  is a set the elements of which are ordered (not necessarily different) pairs of nodes, called *arcs*. The possibility of several arcs between two nodes exists (one then speaks about a multigraph); in this chapter, however, we almost exclusively deal with directed graphs in which there is at most one (i.e. zero or one) arc between any two nodes. One distinguishes graphs and directed graphs. The difference between the two is that in a graph the elements of  $\mathcal{E}$  are not ordered while they are in a directed graph. Instead of nodes and arcs, one also speaks about vertices and edges, respectively. The origin of the symbols  $\mathcal{V}$  and  $\mathcal{E}$  in the definition of a (directed) graph is due to the first
-
-letters of the latter two names. Instead of directed graph one often uses the shorter word ‘digraph’, or even ‘graph’ if it is clear from the context that digraph is meant. In this chapter we will almost exclusively deal with digraphs (hence also called graphs).
+A *directed graph*  $\mathcal{G}$  is defined as a pair  $(\mathcal{V}, \mathcal{E})$ , where  $\mathcal{V}$  is a set of elements called *nodes* and where  $\mathcal{E}$  is a set the elements of which are ordered (not necessarily different) pairs of nodes, called *arcs*. The possibility of several arcs between two nodes exists (one then speaks about a multigraph); in this chapter, however, we almost exclusively deal with directed graphs in which there is at most one (i.e. zero or one) arc between any two nodes. One distinguishes graphs and directed graphs. The difference between the two is that in a graph the elements of  $\mathcal{E}$  are not ordered while they are in a directed graph. Instead of nodes and arcs, one also speaks about vertices and edges, respectively. The origin of the symbols  $\mathcal{V}$  and  $\mathcal{E}$  in the definition of a (directed) graph is due to the first letters of the latter two names. Instead of directed graph one often uses the shorter word ‘digraph’, or even ‘graph’ if it is clear from the context that digraph is meant. In this chapter we will almost exclusively deal with digraphs (hence also called graphs).
 
 Denote the number of nodes by  $n$ , and number the individual nodes  $1, 2, \dots, n$ . If  $(i, j) \in \mathcal{E}$ , then  $i$  is called the initial node or the origin of the arc  $(i, j)$ , and  $j$  the final node or the destination of the arc  $(i, j)$ . Graphically, the nodes are represented by points, and the arc  $(i, j)$  is represented by an ‘arrow’ from  $i$  to  $j$ .
 
@@ -1116,9 +1071,7 @@ We now give a list of concepts of graph theory which will be used later on.
 
 **Subgraph.** Given a graph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$ , a graph  $\mathcal{G}' = (\mathcal{V}', \mathcal{E}')$  is said to be a subgraph of  $\mathcal{G}$  if  $\mathcal{V}' \subset \mathcal{V}$  and if  $\mathcal{E}'$  consists of the set of arcs of  $\mathcal{G}$  which have their origins and destinations in  $\mathcal{V}'$ .
 
-**Chain, connected graph.** A graph is called connected if for all pairs of nodes  $i$  and  $j$  there exists a chain joining  $i$  and  $j$ . A chain is a sequence of nodes  $(i_1, i_2, \dots, i_p)$  such that between each pair of successive nodes either the
-
-arc  $(i_j, i_{j+1})$  or the arc  $(i_{j+1}, i_j)$  exists. If one disregards the directions of the arcs in the definition of a path, one obtains a chain.
+**Chain, connected graph.** A graph is called connected if for all pairs of nodes  $i$  and  $j$  there exists a chain joining  $i$  and  $j$ . A chain is a sequence of nodes  $(i_1, i_2, \dots, i_p)$  such that between each pair of successive nodes either the arc  $(i_j, i_{j+1})$  or the arc  $(i_{j+1}, i_j)$  exists. If one disregards the directions of the arcs in the definition of a path, one obtains a chain.
 
 **Strongly connected graph.** A graph is called strongly connected if for any two different nodes  $i$  and  $j$  there exists a path from  $i$  to  $j$ . Equivalently,  $i \in \sigma^*(j)$  for all  $i, j \in \mathcal{V}$ , with  $i \neq j$ . Note that, according to this definition, an isolated node, with or without a loop, is a strongly connected graph.
 
@@ -1138,7 +1091,7 @@ Then  $\mathcal{V}$  is split up into equivalence classes  $\mathcal{V}_1, \dots
 
 - • The subset of nodes of the m.s.c.s. containing node  $i$  (and possibly reduced to  $i$ ) is denoted  $[i]$ .
 - • The subset of nodes  $\bigcup_{j \in \pi^*(i)} [j]$  is denoted  $[\leq i]$ .
-- • The symbol  $[ < i ]$  represents the subset of nodes  $[\leq i] \setminus [i]$ .
+- • The symbol  $[< i]$  represents the subset of nodes  $[\leq i] \setminus [i]$ .
 
 The graph of Figure 2.1 has two m.s.c.s.’s, namely the subgraphs consisting of the nodes 1, 3, 6, 4 and 2, 5, 7, respectively. If one ‘lumps’ the nodes of each m.s.c.s. into a single node, one obtains the so-called *reduced graph*.
 
@@ -1156,9 +1109,7 @@ Denote the existence of a path from one subgraph  $\mathcal{G}_i$  to another on
 
 ## 2.3 Graphs and Matrices
 
-In this section we consider matrices with entries belonging to an abstract alphabet  $\mathcal{C}$  in which some algebraic operations will be defined in §2.3.1. Some relationships between these matrices and ‘weighted graphs’ will be introduced. Consider a graph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$  and associate an element  $A_{ij} \in \mathcal{C}$  with each arc  $(j, i) \in \mathcal{E}$ : then  $\mathcal{G}$  is called a *weighted graph*. The quantity  $A_{ij}$  is called the *weight* of arc  $(j, i)$ . Note that the second subscript of  $A_{ij}$  refers to the initial (and not the final) node. The reason is that, in the algebraic context, we will work with column vectors (and not with row vectors)
-
-later on. In addition, we will also consider compositions of matrices and the resulting consequences for the corresponding graphs.
+In this section we consider matrices with entries belonging to an abstract alphabet  $\mathcal{C}$  in which some algebraic operations will be defined in §2.3.1. Some relationships between these matrices and ‘weighted graphs’ will be introduced. Consider a graph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$  and associate an element  $A_{ij} \in \mathcal{C}$  with each arc  $(j, i) \in \mathcal{E}$ : then  $\mathcal{G}$  is called a *weighted graph*. The quantity  $A_{ij}$  is called the *weight* of arc  $(j, i)$ . Note that the second subscript of  $A_{ij}$  refers to the initial (and not the final) node. The reason is that, in the algebraic context, we will work with column vectors (and not with row vectors) later on. In addition, we will also consider compositions of matrices and the resulting consequences for the corresponding graphs.
 
 The alphabet  $\mathcal{C}$  contains a special symbol  $\varepsilon$  the properties of which will be given in §2.3.1.
 
@@ -1174,15 +1125,11 @@ Figure 2.3: The transition graph of  $A$
 
 **Definition 2.8 (Precedence graph)** *The precedence graph of a square  $n \times n$  matrix  $A$  with entries in  $\mathcal{C}$  is a weighted digraph with  $n$  nodes and an arc  $(j, i)$  if  $A_{ij} \neq \varepsilon$ , in which case the weight of this arc receives the numerical value of  $A_{ij}$ . The precedence graph is denoted  $\mathcal{G}(A)$ .*
 
-It is not difficult to see that any weighted digraph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$  is the precedence graph of an appropriately defined square matrix. The weight  $A_{ij}$  of the arc from node  $j$  to
+It is not difficult to see that any weighted digraph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$  is the precedence graph of an appropriately defined square matrix. The weight  $A_{ij}$  of the arc from node  $j$  to node  $i$  defines the  $ij$ -th entry of a matrix  $A$ . If an arc does not exist, the corresponding entry of  $A$  is set to  $\varepsilon$ . The matrix  $A$  thus defined has  $\mathcal{G}$  as its precedence graph.
 
-node  $i$  defines the  $ij$ -th entry of a matrix  $A$ . If an arc does not exist, the corresponding entry of  $A$  is set to  $\varepsilon$ . The matrix  $A$  thus defined has  $\mathcal{G}$  as its precedence graph.
-
-The transition graph of a square  $n \times n$  matrix, which has  $2n$  nodes, can be transformed into a precedence graph of  $n$  nodes. Towards that end, one combines the nodes  $i$  and  $n + i$  of the transition graph into one single node for the precedence graph,  $i = 1, \dots, n$ . As an example, Figure 2.4 gives the precedence graph of the matrix  $A$ 
+The transition graph of a square  $n \times n$  matrix, which has  $2n$  nodes, can be transformed into a precedence graph of  $n$  nodes. Towards that end, one combines the nodes  $i$  and  $n + i$  of the transition graph into one single node for the precedence graph,  $i = 1, \dots, n$ . As an example, Figure 2.4 gives the precedence graph of the matrix  $A$ defined in (2.1). One directly recognizes the relation of this graph with the transition graph in Figure 2.3. The latter graph has been ‘folded’ so as to obtain the precedence graph.
 
 Figure 2.4: The precedence graph of  $A$ 
-
-defined in (2.1). One directly recognizes the relation of this graph with the transition graph in Figure 2.3. The latter graph has been ‘folded’ so as to obtain the precedence graph.
 
 It may be convenient to consider that entries  $A_{ij}$  equal to  $\varepsilon$  define *dummy* arcs (which are not drawn) in the associated precedence or transition graph. Later, a path including a dummy arc will be called a dummy path. Dummy paths are not included in the set  $R$  of paths (which were taken into account in Definition 2.1; therefore these dummy paths are not involved in the definition of m.s.c.s.’s). The interest of the notion of dummy arcs is that these arcs may be considered as being of the same length as arcs associated with entries  $A_{ij} \neq \varepsilon$  (generally this length is 1); hence arcs of the same length can be associated with all entries of a matrix.
 
@@ -1242,11 +1189,9 @@ The *series composition*  $\otimes$  of matrices  $A$  and  $B$  is defined only
 
 $$(A \otimes B)_{ij} = \bigoplus_{k=1}^n A_{ik} \otimes B_{kj} . \quad (2.2)$$
 
-A transition graph can be associated with the matrix  $C = A \otimes B$  of size  $m \times p$ . With the help of Figure 2.5, we explain how this graph is obtained. First, the transition
+A transition graph can be associated with the matrix  $C = A \otimes B$  of size  $m \times p$ . With the help of Figure 2.5, we explain how this graph is obtained. First, the transition graphs of matrices  $B$  and  $A$  are concatenated. The graph so obtained is not a transition graph since it has  $n$  intermediate nodes in addition of its  $p$  input nodes and its  $m$  output nodes. These intermediate nodes are removed, and an arc from node  $j$  to node  $i$  exists in the transition graph of  $C$  if and only if there exists at least one (nondummy) path from node  $j$  to node  $i$  in the concatenated graph shown in Figure 2.5. This arc receives the weight indicated by Equation (2.2). In order to interpret this formula, let us first define the weight of a path  $\rho = (i_1, \dots, i_p)$  in a weighted graph as the product  $A_{i_p, i_{p-1}} \otimes \dots \otimes A_{i_2, i_1}$  of weights of arcs composing this path (observe the order). This weight is denoted  $|\rho|_w$ , where the subscript  $w$  refers to the word ‘weight’. Note that a dummy path always has a weight  $\varepsilon$  thanks to the absorbing property of  $\varepsilon$  in products. Then, each term of the sum in (2.2) can be interpreted as the weight of some parallel path of length 2 from node  $j$  to node  $i$ , characterized by the intermediate node  $k$  it passes through (see Figure 2.5). The previous rule pertaining to the weights of parallel compositions of arcs is thus extended to parallel paths. Since  $\varepsilon$  is the zero element for addition, dummy paths do not contribute to (nonzero) weights in parallel compositions.
 
 Figure 2.5: The series composition of two transition matrices
-
-graphs of matrices  $B$  and  $A$  are concatenated. The graph so obtained is not a transition graph since it has  $n$  intermediate nodes in addition of its  $p$  input nodes and its  $m$  output nodes. These intermediate nodes are removed, and an arc from node  $j$  to node  $i$  exists in the transition graph of  $C$  if and only if there exists at least one (nondummy) path from node  $j$  to node  $i$  in the concatenated graph shown in Figure 2.5. This arc receives the weight indicated by Equation (2.2). In order to interpret this formula, let us first define the weight of a path  $\rho = (i_1, \dots, i_p)$  in a weighted graph as the product  $A_{i_p, i_{p-1}} \otimes \dots \otimes A_{i_2, i_1}$  of weights of arcs composing this path (observe the order). This weight is denoted  $|\rho|_w$ , where the subscript  $w$  refers to the word ‘weight’. Note that a dummy path always has a weight  $\varepsilon$  thanks to the absorbing property of  $\varepsilon$  in products. Then, each term of the sum in (2.2) can be interpreted as the weight of some parallel path of length 2 from node  $j$  to node  $i$ , characterized by the intermediate node  $k$  it passes through (see Figure 2.5). The previous rule pertaining to the weights of parallel compositions of arcs is thus extended to parallel paths. Since  $\varepsilon$  is the zero element for addition, dummy paths do not contribute to (nonzero) weights in parallel compositions.
 
 For the series composition of matrices, we have  $(A \otimes B) \otimes C = A \otimes (B \otimes C)$ . This associativity property of matrix multiplication is a direct consequence of the axioms given above, namely the associativity of  $\otimes$  and the right and left distributivity of  $\otimes$  over  $\oplus$ . It is easily seen that these right and left distributivities also hold for matrices of appropriate sizes.
 
@@ -1256,13 +1201,9 @@ $$(A^p)_{ji} = \bigoplus_{\{\rho \mid |\rho|=p; i_0=i; i_p=j\}} A_{i_p, i_{p-1}}
 
 Because we removed the intermediate nodes in the graph of Figure 2.5 in order to obtain the transition graph of  $C = A \otimes B$ , and similarly when one considers the transition graph of a matrix  $C$  equal to  $A^p$ , the information that weights of the graph of  $C$  have been obtained as weights of paths of length larger than 1 (namely 2 and  $p$ , respectively) has been lost. In order to keep track of this information, one may introduce the notion of *length of a transition graph*. This length is an integer number associated with the transition graph and hence also with all its individual arcs, including dummy arcs, and finally with the matrix associated with this graph. These considerations explain why the lengths of arcs may be taken greater than 1 and why dummy arcs may also have a nonzero length.
 
-We now consider the transition graph corresponding to matrices  $A^0$  where  $A$  is an  $n \times n$  matrix. In the same way as  $A^p$ , for  $p \geq 1$ , describes the weights of paths of length  $p$ ,  $A^0$  should describe the weights of paths of length 0, that is, empty circuits (i) corresponding to ‘no transition at all’. Pictorially, the corresponding transition graph of such matrices has the special form depicted in Figure 2.6a in which input
+We now consider the transition graph corresponding to matrices  $A^0$  where  $A$  is an  $n \times n$  matrix. In the same way as  $A^p$ , for  $p \geq 1$ , describes the weights of paths of length  $p$ ,  $A^0$  should describe the weights of paths of length 0, that is, empty circuits (i) corresponding to ‘no transition at all’. Pictorially, the corresponding transition graph of such matrices has the special form depicted in Figure 2.6a in which input and output nodes are not distinguishable. This transition graph must not be confused either with that of the ‘zero matrix’ (with all entries equal to  $\varepsilon$ ) or with that of the ‘identity matrix’ (with diagonal entries equal to  $e$  and all off-diagonal entries equal to  $\varepsilon$ ). The transition graph of the zero matrix is depicted in Figure 2.6b: all its arcs are dummy with length 1. The transition graph of the identity matrix is depicted in Figure 2.6c: weights are indicated in the figure and the length is 1 for all dummy and nondummy arcs. The length associated with all entries of  $A^0$  is 0, that is, the series composition of the transition graph of  $A^0$  with any other bipartite graph do not modify the lengths of paths. In the same way, we would like the weights not to be modified in that operation: this requires that the entries of  $A^0$  be the same as those of the identity matrix  $e$ . But again the respective lengths and transition graphs of  $A^0$  and  $e$  are different (see Figure 2.6a–c). Also, dummy loops  $(i, i)$  of the transition graph of the zero matrix should not be confused with empty circuits  $(i)$  (see Figure 2.6a–b) even if it is difficult to distinguish them with the help of precedence, rather than transition, graphs.
 
 Figure 2.6: The transition graphs of  $A^0$ ,  $\varepsilon$  and  $e$ 
-
-and output nodes are not distinguishable. This transition graph must not be confused either with that of the ‘zero matrix’ (with all entries equal to  $\varepsilon$ ) or with that of the ‘identity matrix’ (with diagonal entries equal to  $e$  and all off-diagonal entries equal to  $\varepsilon$ ). The transition graph of the zero matrix is depicted in Figure 2.6b: all its arcs are dummy with length 1. The transition graph of the identity matrix is depicted in Figure 2.6c: weights are indicated in the figure and the length is 1 for all dummy and nondummy arcs. The length associated with all entries of  $A^0$  is 0, that is, the series
-
-composition of the transition graph of  $A^0$  with any other bipartite graph do not modify the lengths of paths. In the same way, we would like the weights not to be modified in that operation: this requires that the entries of  $A^0$  be the same as those of the identity matrix  $e$ . But again the respective lengths and transition graphs of  $A^0$  and  $e$  are different (see Figure 2.6a–c). Also, dummy loops  $(i, i)$  of the transition graph of the zero matrix should not be confused with empty circuits  $(i)$  (see Figure 2.6a–b) even if it is difficult to distinguish them with the help of precedence, rather than transition, graphs.
 
 In Chapter 1 we already met several examples of  $\oplus$  and  $\otimes$  operations which satisfy the axioms just stated. A particular example is that  $\mathcal{C}$  equals  $\mathbb{R}$ ,  $e = 0$ ,  $\varepsilon = -\infty$ ,  $\oplus$  equals maximization and  $\otimes$  equals addition. Note that the max-operation is idempotent, i.e.  $a \oplus a = a$ , but this property is not (yet) assumed as an axiom.
 
@@ -1320,9 +1261,7 @@ Let  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$  be a weighted digraph with  $n$
 
 **Definition 2.18 (Cycle mean)** *The mean weight of a path is defined as the sum of the weights of the individual arcs of this path, divided by the length of this path. If the path is denoted  $\rho$ , then the mean weight equals  $|\rho|_w / |\rho|_1$ . If such a path is a circuit one talks about the mean weight of the circuit, or simply the cycle mean.*
 
-We are interested in the maximum of these cycle means, where the maximum is taken over all circuits in the graph (empty circuits are not considered here). Consider an  $n \times n$  matrix  $A$  with corresponding precedence graph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$ . The maximum weight of all circuits of length  $j$  which pass through node  $i$  of  $\mathcal{G}$  can be written as  $(A^j)_{ii}$ . The maximum of these maximum weights over all nodes is  $\bigoplus_{i=1}^n (A^j)_{ii}$  which can be written trace( $A^j$ ). The average weight is obtained by dividing this number by  $j$  in the conventional sense, but this can be written (trace( $A^j$ ))<sup>1/j</sup> in the max-plus algebra notation. Finally, we have to take the maximum with respect to the length  $j$ . It is not necessary to consider lengths larger than the number  $n$  of nodes since it is enough to
-
-limit ourselves to elementary circuits. It follows that a formula for the maximum cycle mean  $\lambda$  in the max-plus algebra notation is
+We are interested in the maximum of these cycle means, where the maximum is taken over all circuits in the graph (empty circuits are not considered here). Consider an  $n \times n$  matrix  $A$  with corresponding precedence graph  $\mathcal{G} = (\mathcal{V}, \mathcal{E})$ . The maximum weight of all circuits of length  $j$  which pass through node  $i$  of  $\mathcal{G}$  can be written as  $(A^j)_{ii}$ . The maximum of these maximum weights over all nodes is  $\bigoplus_{i=1}^n (A^j)_{ii}$  which can be written trace( $A^j$ ). The average weight is obtained by dividing this number by  $j$  in the conventional sense, but this can be written (trace( $A^j$ ))<sup>1/j</sup> in the max-plus algebra notation. Finally, we have to take the maximum with respect to the length  $j$ . It is not necessary to consider lengths larger than the number  $n$  of nodes since it is enough to limit ourselves to elementary circuits. It follows that a formula for the maximum cycle mean  $\lambda$  in the max-plus algebra notation is
 
 $$\lambda = \bigoplus_{j=1}^n (\text{trace}(A^j))^{1/j} .$$
 
@@ -1442,7 +1381,7 @@ This graph will, in general, contain multiple arcs, since  $\rho$  may traverse 
 
 Let  $\rho$  be the path connecting the nodes  $i_0, i_1, \dots, i_q$ , in this order. There is a smallest integer  $v \geq 0$  such that either  $i_u = i_v$  for some  $u < v$ , or  $i_v \in \text{dom}(\varsigma)$ . If such a  $v$  did not exist, then  $\rho$  must have  $|\rho|_1 + 1$  distinct nodes (because there are no  $u$  and  $v$  with  $i_v = i_u$ ). But then there are at least  $|\varsigma|_1 + |\rho|_1 + 1 = n + 1$  distinct nodes (because  $\varsigma$  and  $\rho$  do not have any node in common), which is a contradiction. Furthermore, it is easily seen that this smallest integer  $v$  cannot have both properties. Hence either  $i_u = i_v$  for some  $u < v$  or  $i_v \in \text{dom}(\varsigma)$ . An example of the first property is given in Figure 2.8 and an example of the second property is given in Figure 2.9. The dashed arcs refer to the set  $\mathcal{E}_\varsigma$  and the solid arcs refer to the set  $\mathcal{E}_\rho$ . In Figure 2.8,  $v$  equals 3, and in Figure 2.9,  $v$  equals 1 (i.e.  $i_1 = 2$ ).
 
-Consider the situation with the first property such as pictured in Figure 2.8. We have  $i_u = i_v$  for some  $u$  and  $v$ . The circuit passing through  $i_u$  is removed from  $\rho$  and adjoined as a new circuit to  $\varsigma$ . The new path from  $i_0$  to  $i_q$  is denoted  $\rho'$  and the new, longer, partial permutation is denoted  $\varsigma'$ . The mapping  $\eta_{ji}$  is defined as  $\eta_{ji}(\varsigma, \rho) =$ 
+Consider the situation with the first property such as pictured in Figure 2.8. We have  $i_u = i_v$  for some  $u$  and  $v$ . The circuit passing through  $i_u$  is removed from  $\rho$  and adjoined as a new circuit to  $\varsigma$ . The new path from  $i_0$  to  $i_q$  is denoted  $\rho'$  and the new, longer, partial permutation is denoted  $\varsigma'$ . The mapping  $\eta_{ji}$  is defined as  $\eta_{ji}(\varsigma, \rho) =$ $(\varsigma', \rho')$ . Application of the mapping  $\eta_{31}$  to Figure 2.8 is given in Figure 2.10. Since the number of circuits of  $\varsigma'$  and of  $\varsigma$  differ by one, we have  $\text{sgn}^*(\varsigma') = -\text{sgn}^*(\varsigma)$  and therefore  $\eta_{ji}$  maps  $T_{ji}^+$  into  $T_{ji}^-$  and vice versa.
 
 Figure 2.8: Example of a graph with the first property
 
@@ -1451,8 +1390,6 @@ Figure 2.9: Example of a graph with the second property
 Figure 2.10:  $\eta_{31}$  applied to Figure 2.8
 
 Figure 2.11:  $\eta_{31}$  applied to Figure 2.9
-
- $(\varsigma', \rho')$ . Application of the mapping  $\eta_{31}$  to Figure 2.8 is given in Figure 2.10. Since the number of circuits of  $\varsigma'$  and of  $\varsigma$  differ by one, we have  $\text{sgn}^*(\varsigma') = -\text{sgn}^*(\varsigma)$  and therefore  $\eta_{ji}$  maps  $T_{ji}^+$  into  $T_{ji}^-$  and vice versa.
 
 Consider next the situation with the second property such as pictured in Figure 2.9. The mapping  $\eta_{ji}(\varsigma, \rho) = (\varsigma', \rho')$  is obtained by removing the circuit containing  $i_v$  from  $\varsigma$  and adjoining it to  $\rho$ . Application of  $\eta_{31}$  to Figure 2.9 is given in Figure 2.11. Also in this situation, the numbers of circuits of  $\varsigma'$  and of  $\varsigma$  differ by one, and again we have  $\text{sgn}^*(\varsigma') = -\text{sgn}^*(\varsigma)$  which results in the fact that  $\eta_{ji}$  maps  $T_{ji}^+$  into  $T_{ji}^-$  and vice versa. In both situations  $|\varsigma|_w \otimes |\rho|_w = |\varsigma'|_w \otimes |\rho'|_w$ , since nothing has changed in the graph of  $(\varsigma, \rho)$ . It is in the derivation of this equality that the associativity and commutativity of multiplication, and the existence of an identity element, have been used. What remains to be shown is that the mapping  $\eta_{ji}$  is surjective. For this reason consider the iteration  $\eta_{ji} \circ \eta_{ji}$ . It easily follows that this mapping is the identity on  $T_{ji}^+ \cup T_{ji}^-$ , which is only possible if  $\eta_{ji}$  is surjective. ■
 
@@ -1522,9 +1459,7 @@ It is easily seen that  $A$  satisfies both  $x^3 = 2x$  and  $3 = 1x^2$ . These
 
 ### 2.4.1 Definition
 
-Petri nets are directed bipartite graphs. They are named after C.A. Petri, see [96]. The set of nodes  $\mathcal{V}$  is partitioned into two disjoint subsets  $\mathcal{P}$  and  $\mathcal{Q}$ . The elements of  $\mathcal{P}$  are called places and those of  $\mathcal{Q}$  are called transitions. Places will be denoted
-
- $p_i, i = 1, \dots, |\mathcal{P}|$ , and transitions,  $q_j, j = 1, \dots, |\mathcal{Q}|$ . The directed arcs go from a place to a transition or vice versa. Since a Petri net is bipartite, there are no arcs from place to place or from transition to transition. In the graphical representation of Petri nets, places are drawn as circles and transitions as bars (the orientation of these bars can be anything). An example of a Petri net is given in Figure 2.12.
+Petri nets are directed bipartite graphs. They are named after C.A. Petri, see [96]. The set of nodes  $\mathcal{V}$  is partitioned into two disjoint subsets  $\mathcal{P}$  and  $\mathcal{Q}$ . The elements of  $\mathcal{P}$  are called places and those of  $\mathcal{Q}$  are called transitions. Places will be denoted $p_i, i = 1, \dots, |\mathcal{P}|$ , and transitions,  $q_j, j = 1, \dots, |\mathcal{Q}|$ . The directed arcs go from a place to a transition or vice versa. Since a Petri net is bipartite, there are no arcs from place to place or from transition to transition. In the graphical representation of Petri nets, places are drawn as circles and transitions as bars (the orientation of these bars can be anything). An example of a Petri net is given in Figure 2.12.
 
 Figure 2.12: A Petri net with sources and sinks
 
@@ -1555,29 +1490,21 @@ $$\tilde{\mu}_i = \begin{cases} \mu_i - 1 & \text{if } p_i \in \pi(q_j) \ , \\ \
 
 In case both  $p_i \in \pi(q_j)$  and  $p_i \in \sigma(q_j)$  for the same place  $p_i$ , then  $\tilde{\mu}_i = \mu_i$ .
 
-In Figure 2.13, once  $M_1$  has completed its work on  $P_2$  and  $M_2$  its work on  $P_1$ , then Figure 2.14 is obtained. The next transitions that are now enabled are described by the
+In Figure 2.13, once  $M_1$  has completed its work on  $P_2$  and  $M_2$  its work on  $P_1$ , then Figure 2.14 is obtained. The next transitions that are now enabled are described by the combinations  $(M_1, P_3)$ ,  $(M_2, P_2)$  and  $(M_3, P_1)$ . Note that in general the total amount of tokens in the net is not left invariant by the firing of a transition, although this does not happen in Figure 2.13. If we have a ‘join’-type transition (Figure 2.15), which is called an *and-convergence*, or a ‘fork’-type transition (Figure 2.16), called an *and-divergence*, then clearly the number of tokens changes after a firing has taken place. In the same vein, an *or-convergence* refers to two or more arcs entering one place, and an *or-divergence* refers to two or more arcs originating from one place.
 
 Figure 2.14: The tokens after the firing of  $q_1$  and  $q_3$ 
-
-combinations  $(M_1, P_3)$ ,  $(M_2, P_2)$  and  $(M_3, P_1)$ . Note that in general the total amount of tokens in the net is not left invariant by the firing of a transition, although this does not happen in Figure 2.13. If we have a ‘join’-type transition (Figure 2.15), which is called an *and-convergence*, or a ‘fork’-type transition (Figure 2.16), called an *and-divergence*, then clearly the number of tokens changes after a firing has taken place. In
 
 Figure 2.15: And-convergence before and after firing
 
 Figure 2.16: And-divergence before and after firing
 
-the same vein, an *or-convergence* refers to two or more arcs entering one place, and an *or-divergence* refers to two or more arcs originating from one place.
+A transition without predecessor(s) is called a source transition or simply a source; it is enabled by the outside world. Similarly, a transition which does not have successor(s), is called a sink (or sink transition). Sink transitions deliver tokens to the outside world. In Figure 2.12 there are two transitions which are sources and there is one transition which is a sink. If there are no sources in the network, as in Figure 2.17, then we talk about an *autonomous* network. It is assumed that only transitions can be sources or sinks. This is no loss of generality, since one can always add a transition upstream or downstream of a place if necessary. A source transition is an input of the network, a sink transition is an output of the network.
 
-A transition without predecessor(s) is called a source transition or simply a source; it is enabled by the outside world. Similarly, a transition which does not have successor(s), is called a sink (or sink transition). Sink transitions deliver tokens to the outside world. In Figure 2.12 there are two transitions which are sources and there is one transition which is a sink. If there are no sources in the network, as in Figure 2.17, then we talk about an *autonomous* network. It is assumed that only transitions can be sources or sinks. This is no loss of generality, since one can always add a transition upstream
-
-or downstream of a place if necessary. A source transition is an input of the network, a sink transition is an output of the network.
-
-The structure of a place  $p_i$  having two or more output transitions, as shown in Figure 2.18, is referred to as a *conflict*, since the transitions are competing for the
+The structure of a place  $p_i$  having two or more output transitions, as shown in Figure 2.18, is referred to as a *conflict*, since the transitions are competing for the token in the place. The transitions concerned will be said to be *rivals*. There are no general rules as to which transition should fire first. One says that a Petri net with such an or-divergence exhibits nondeterminism. Depending on the application, one can also talk about a choice (between the transitions) or a decision.
 
 Figure 2.17: An autonomous Petri net
 
 Figure 2.18: Part of a Petri net with a conflict
-
-token in the place. The transitions concerned will be said to be *rivals*. There are no general rules as to which transition should fire first. One says that a Petri net with such an or-divergence exhibits nondeterminism. Depending on the application, one can also talk about a choice (between the transitions) or a decision.
 
 The firing of an enabled transition will change the distribution of tokens. A sequence of firings will result in a sequence of markings. A marking  $\bar{\mu}$  is said to be *reachable* from a marking  $\mu$  if there exists a sequence of enabled firings that transforms  $\mu$  into  $\bar{\mu}$ .
 
@@ -1613,7 +1540,7 @@ Hence a necessary condition for  $\bar{\mu}$  to be reachable from  $\mu$  is th
 
 $$G' x = \bar{\mu} - \mu . \quad (2.9)$$
 
-The existence of such a vector  $x$  is not a sufficient condition; for a counterexample see for instance [108]. The vector  $x$  does not reflect the order in which the firings take place. In the next subsection a necessary and sufficient condition for reachability will be given for a subclass of Petri nets. An integer solution  $x$  to (2.9), with its components not necessarily nonnegative, exists if and only if  $\overline{\mu}' y = \mu' y$ , for any  $y$  that satisfies  $Gy = 0$ . The necessity of this statement easily follows if one takes the inner products of the left- and right-hand sides of (2.9) with respect to  $y$ . The sufficiency is easily shown if one assumes that  $x$  does not exist, i.e.  $\text{rank}[G] < \text{rank}[G, \overline{\mu} - \mu]$ —the notation  $[G, \overline{\mu} - \mu]$  refers to the matrix consisting of  $G$  and the extra column  $\overline{\mu} - \mu$ . Then a vector  $y$  exists with  $y'G' = 0$  and  $y'(\overline{\mu} - \mu) \neq 0$ , which is a contradiction.
+The existence of such a vector  $x$  is not a sufficient condition; for a counterexample see for instance [108]. The vector  $x$  does not reflect the order in which the firings take place. In the next subsection a necessary and sufficient condition for reachability will be given for a subclass of Petri nets. An integer solution  $x$  to (2.9), with its components not necessarily nonnegative, exists if and only if  $\overline{\mu'}y = \mu'y$ , for any  $y$  that satisfies  $Gy = 0$ . The necessity of this statement easily follows if one takes the inner products of the left- and right-hand sides of (2.9) with respect to  $y$ . The sufficiency is easily shown if one assumes that  $x$  does not exist, i.e.  $\text{rank}[G] < \text{rank}[G, \overline{\mu} - \mu]$ —the notation  $[G, \overline{\mu} - \mu]$  refers to the matrix consisting of  $G$  and the extra column  $\overline{\mu} - \mu$ . Then a vector  $y$  exists with  $y'G' = 0$  and  $y'(\overline{\mu} - \mu) \neq 0$ , which is a contradiction.
 
 ## 2.4.2 Subclasses and Properties of Petri Nets
 
@@ -1625,13 +1552,9 @@ In this subsection we introduce some subclasses of Petri nets and analyze their 
 
 Event graphs have neither or-divergences nor or-convergences. In event graphs each place together with its incoming and outgoing arcs can be interpreted as an arc itself, connecting the upstream and downstream transition, directly.
 
-In the literature, event graphs are sometimes also referred to as *marked graphs* or as *decision free Petri nets*. Figure 2.20 shows both a state machine which is not an
+In the literature, event graphs are sometimes also referred to as *marked graphs* or as *decision free Petri nets*. Figure 2.20 shows both a state machine which is not an event graph and an event graph which is not a state machine. An event graph does not allow and cannot model conflicts; a token in a place can be consumed by only one predetermined transition. In an event graph several places can precede a given transition. It is said that event graphs can model synchronization. State machines do not admit synchronization; however, they do allow competition. The number of tokens in an autonomous state machine never changes (Petri nets in which the number of tokens remains constant are called strictly conservative; a discussion follows later).
 
 Figure 2.20: A state machine and an event graph
-
-event graph and an event graph which is not a state machine. An event graph does not allow and cannot model conflicts; a token in a place can be consumed by only one predetermined transition. In an event graph several places can precede a given transition. It is said that event graphs can model synchronization. State machines do
-
-not admit synchronization; however, they do allow competition. The number of tokens in an autonomous state machine never changes (Petri nets in which the number of tokens remains constant are called strictly conservative; a discussion follows later).
 
 It can be shown [108] that state machines are equivalent to the finite state machines or automata in theoretical computer science. Each automaton can be rephrased as a state machine Petri net. This shows that Petri nets have more modeling power than automata.
 
@@ -1673,9 +1596,7 @@ An event graph is not necessarily strictly conservative. Consider an and-converg
 
 **Theorem 2.39** *For a connected event graph, with initial marking  $\mu$ , a firing sequence can lead back to  $\mu$  if and only if it fires every transition an equal number of times.*
 
-**Proof** In a connected event graph all transitions are either and-divergences, and-convergences or they are simple, i.e. they have one upstream place as well as one downstream place. These categories may overlap one another. If an and-divergence is enabled and it fires, then the number of tokens in all downstream places is increased by one. In order to dispose of these extra tokens, the downstream transitions in each of these places must fire also (in fact, they must fire as many times as the originally enabled transition fired in order to keep the number of tokens of the places in between constant). If an and-convergence wants to fire, then the upstream transitions of its upstream places must fire first in order that the number of tokens of the places in between do not change. Lastly, if a transition is simple and it can fire, both the unique downstream transition and upstream transition must fire the same number of times in order that the number of tokens in the places in between do not change. The reasoning above only fails for loops. Since loops are connected to the event graph also and since a firing
-
-of a transition in a loop does not change the number of tokens in the place in the loop, these loops can be disregarded in the above reasoning. ■
+**Proof** In a connected event graph all transitions are either and-divergences, and-convergences or they are simple, i.e. they have one upstream place as well as one downstream place. These categories may overlap one another. If an and-divergence is enabled and it fires, then the number of tokens in all downstream places is increased by one. In order to dispose of these extra tokens, the downstream transitions in each of these places must fire also (in fact, they must fire as many times as the originally enabled transition fired in order to keep the number of tokens of the places in between constant). If an and-convergence wants to fire, then the upstream transitions of its upstream places must fire first in order that the number of tokens of the places in between do not change. Lastly, if a transition is simple and it can fire, both the unique downstream transition and upstream transition must fire the same number of times in order that the number of tokens in the places in between do not change. The reasoning above only fails for loops. Since loops are connected to the event graph also and since a firing of a transition in a loop does not change the number of tokens in the place in the loop, these loops can be disregarded in the above reasoning. ■
 
 This theorem states that the equation  $G'x = 0$  has only one positive independent solution  $x = (k, \dots, k)'$ . An immediate consequence is that every connected event graph is synchronous.
 
@@ -1717,27 +1638,23 @@ In the rest of this chapter, unless otherwise specified,  $\oplus$  will be maxi
 
 ### 2.5.1 Simple Examples
 
-The global aim of the present section is to derive evolution equations for the variables  $x_i(k)$ ,  $i = 1, \dots, |\mathcal{Q}|$ ,  $k \geq 0$ , not counting the sources and sinks, and where  $x_i(k)$  is defined as the epoch at which transition  $q_i$  starts firing for the  $k$ -th time. Both constant
+The global aim of the present section is to derive evolution equations for the variables  $x_i(k)$ ,  $i = 1, \dots, |\mathcal{Q}|$ ,  $k \geq 0$ , not counting the sources and sinks, and where  $x_i(k)$  is defined as the epoch at which transition  $q_i$  starts firing for the  $k$ -th time. Both constant and variable timings will be considered. For general Petri nets, such equations are difficult to derive. This problem will only be addressed in Chapter 9. For the moment, we shall confine ourselves to event graphs. We start with some simple examples with constant timing before addressing the general case. The issue of the initial condition will not be addressed in these simple examples either (see §2.5.2.1). The general rule (to which we will return in the next subsection) is that transitions start firing as soon as they are enabled.
 
 Figure 2.21: Recycling of a transition
-
-and variable timings will be considered. For general Petri nets, such equations are difficult to derive. This problem will only be addressed in Chapter 9. For the moment, we shall confine ourselves to event graphs. We start with some simple examples with constant timing before addressing the general case. The issue of the initial condition will not be addressed in these simple examples either (see §2.5.2.1). The general rule (to which we will return in the next subsection) is that transitions start firing as soon as they are enabled.
 
 **Example 2.45 (An autonomous timed event graph)** The first example deals with the manufacturing system of §1.2.3, as depicted in Figure 1.5. The related Petri net, given in Figure 2.13, is the starting point for discussing the way the evolution equations are derived. The timing under consideration is limited to constant holding times on places, which are indicated in the figure. The firing times are all assumed to be 0. We have the following evolution equations:
 
 $$\begin{aligned}
- x_1(k + 1) &= 5x_2(k) \oplus 3x_7(k) , \\
- x_2(k + 1) &= 1x_1(k + 1) \oplus 3x_5(k) , \\
- x_3(k + 1) &= 3x_5(k) \oplus 4x_6(k) , \\
- x_4(k + 1) &= 1x_1(k + 1) \oplus 3x_3(k + 1) , \\
- x_5(k + 1) &= 5x_2(k + 1) \oplus 2x_4(k + 1) , \\
- x_6(k + 1) &= 3x_3(k + 1) \oplus 3x_7(k) , \\
- x_7(k + 1) &= 2x_4(k + 1) \oplus 4x_6(k + 1) .
+ x_1(k+1) &= 5x_2(k) \oplus 3x_7(k) , \\
+ x_2(k+1) &= 1x_1(k+1) \oplus 3x_5(k) , \\
+ x_3(k+1) &= 3x_5(k) \oplus 4x_6(k) , \\
+ x_4(k+1) &= 1x_1(k+1) \oplus 3x_3(k+1) , \\
+ x_5(k+1) &= 5x_2(k+1) \oplus 2x_4(k+1) , \\
+ x_6(k+1) &= 3x_3(k+1) \oplus 3x_7(k) , \\
+ x_7(k+1) &= 2x_4(k+1) \oplus 4x_6(k+1) .
  \end{aligned}$$
 
-In order to get this set of equations, one must first observe that owing to our assumption that holding times are constant, overtaking of tokens in places is not possible: the  $k$ -th token to enter a place will be the  $k$ -th token to leave that place (at least if the initial marking in that place is 0). If one uses this observation, the equation for  $x_6$  (for instance) is obtained as follows:  $q_6$  is enabled for the  $(k + 1)$ -st time at the latest of the two epochs when the  $(k + 1)$ -st token to enter the place between  $q_3$  and  $q_6$  completes its holding time there, and when the  $k$ -th token to enter the place between  $q_7$  and  $q_6$  completes its holding time. The difference between the arguments  $k$  and  $k + 1$  comes from the fact that the place between  $q_7$  and  $q_6$  has one token in the initial marking. If one now uses the definition of holding times, it is easily seen that the first of these two
-
-epochs is  $x_3(k + 1) + 3$ , while the second one is  $x_7(k) + 3$ , which concludes the proof. There are clearly some further problems to be addressed regarding the initial condition, but let us forget them for the moment. In matrix form this equation can be written as
+In order to get this set of equations, one must first observe that owing to our assumption that holding times are constant, overtaking of tokens in places is not possible: the  $k$ -th token to enter a place will be the  $k$ -th token to leave that place (at least if the initial marking in that place is 0). If one uses this observation, the equation for  $x_6$  (for instance) is obtained as follows:  $q_6$  is enabled for the  $(k+1)$ -st time at the latest of the two epochs when the  $(k+1)$ -st token to enter the place between  $q_3$  and  $q_6$  completes its holding time there, and when the  $k$ -th token to enter the place between  $q_7$  and  $q_6$  completes its holding time. The difference between the arguments  $k$  and  $k+1$  comes from the fact that the place between  $q_7$  and  $q_6$  has one token in the initial marking. If one now uses the definition of holding times, it is easily seen that the first of these two epochs is  $x_3(k + 1) + 3$ , while the second one is  $x_7(k) + 3$ , which concludes the proof. There are clearly some further problems to be addressed regarding the initial condition, but let us forget them for the moment. In matrix form this equation can be written as
 
 $$x(k + 1) = A_0 x(k + 1) \oplus A_1 x(k) , \quad (2.10)$$
 
@@ -1765,11 +1682,9 @@ $$y(k + 1) = My(k) = MCx(k) ,$$
 
 where  $A$  is defined above, and where  $CA$  equals  $MC$ . ■
 
-Conversely, it is easy to derive a Petri net from (2.11); such a net has 7 transitions (the dimension of the state vector) and 22 places (the number of entries in  $A$  which are not equal to  $\varepsilon$ ). Each of these places has a token in the initial marking. The holding time associated with the place connecting transition  $j$  to transition  $i$  is given by the
+Conversely, it is easy to derive a Petri net from (2.11); such a net has 7 transitions (the dimension of the state vector) and 22 places (the number of entries in  $A$  which are not equal to  $\varepsilon$ ). Each of these places has a token in the initial marking. The holding time associated with the place connecting transition  $j$  to transition  $i$  is given by the appropriate  $A_{ij}$  entry. Thus at least two different Petri nets exist which both yield the same set of evolution equations. In this sense these Petri nets are equivalent.
 
 Figure 2.22: Petri net of Example 2.47
-
-appropriate  $A_{ij}$  entry. Thus at least two different Petri nets exist which both yield the same set of evolution equations. In this sense these Petri nets are equivalent.
 
 **Example 2.47 (A nonautonomous timed event graph)** The starting point for the next example is Figure 2.22, which coincides with Figure 2.12 with an initial marking added. The timing is again limited to places. The evolution equations are given by
 
@@ -1789,31 +1704,29 @@ $$\begin{aligned} x(k+1) &= \begin{pmatrix} \varepsilon & 4 & \varepsilon \\ \va
 
 This equation can be put into standard form by augmenting the state space: if one defines
 
-$$\tilde{x}(k) = (x_1(k), x_1(k-1), x_2(k), x_2(k-1), x_3(k), x_3(k-1), u_1(k), u_2(k))' ,$$
+$$\widetilde{x}(k) = (x_1(k), x_1(k-1), x_2(k), x_2(k-1), x_3(k), x_3(k-1), u_1(k), u_2(k))' \ ,$$
 
 the system can be written as
 
-$$\begin{aligned} \tilde{x}(k+1) &= \tilde{A}\tilde{x}(k) \oplus \tilde{B}u(k+1) , \\ y(k) &= \tilde{C}\tilde{x}(k) , \end{aligned} \quad (2.12)$$
+$$\begin{aligned} \tilde{x}(k+1) &= \tilde{A}\tilde{x}(k) \oplus \tilde{B}u(k+1) , \\ y(k) &= \tilde{C}\tilde{x}(k) , \end{aligned} \tag{2.12}$$
 
 where
 
-$$\tilde{A} = \begin{pmatrix} \varepsilon & \varepsilon & 4 & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ e & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & 7 & \varepsilon & \varepsilon & \varepsilon & \varepsilon & 5 \\ \varepsilon & \varepsilon & e & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & 11 & \varepsilon & \varepsilon & 2 & \varepsilon & 9 \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & e & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \end{pmatrix}, \quad B = \begin{pmatrix} 1 & \varepsilon & \\ \varepsilon & \varepsilon & \\ 4 & \varepsilon & \\ \varepsilon & \varepsilon & \\ 8 & \varepsilon & \\ \varepsilon & \varepsilon & \\ e & \varepsilon & \\ \varepsilon & e & \end{pmatrix},$$
+$$\tilde{A} = \begin{pmatrix} \varepsilon & \varepsilon & 4 & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ e & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & 5 \\ \varepsilon & \varepsilon & 7 & \varepsilon & \varepsilon & \varepsilon & \varepsilon & 5 \\ \varepsilon & \varepsilon & e & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & 11 & \varepsilon & \varepsilon & 2 & \varepsilon & 9 \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & e & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon \end{pmatrix}, \quad B = \begin{pmatrix} 1 & \varepsilon & \varepsilon \\ \varepsilon$$
 
 and
 
 $$\tilde{C} = ( \varepsilon \quad \varepsilon \quad \varepsilon \quad e \quad 2 \quad \varepsilon \quad \varepsilon \quad \varepsilon ) .$$
 
-Further simplifications are possible in this equation. Since  $x_1$  is not observable (see [72]) and since it does not influence the dynamics of  $x_2$  or  $x_3$  either, it can be discarded from the state, as can  $u_1$ . Thus a five-dimensional state vector suffices. Equation (2.12) is still not in the standard form since the argument of  $u$  is  $k+1$  instead of  $k$ . If one insists on the ‘precise’ standard form, it can be shown that (2.12) and
+Further simplifications are possible in this equation. Since  $x_1$  is not observable (see [72]) and since it does not influence the dynamics of  $x_2$  or  $x_3$  either, it can be discarded from the state, as can  $u_1$ . Thus a five-dimensional state vector suffices. Equation (2.12) is still not in the standard form since the argument of  $u$  is  $k + 1$  instead of  $k$ . If one insists on the ‘precise’ standard form, it can be shown that (2.12) and
 
-$$\begin{aligned} \tilde{x}(k+1) &= \tilde{A}\tilde{x}(k) \oplus \tilde{A}\tilde{B}u(k) , \\ y(k) &= \tilde{C}\tilde{x}(k) \oplus \tilde{C}\tilde{B}u(k) , \end{aligned} \quad (2.13)$$
+$$\begin{aligned} \hat{x}(k+1) &= \tilde{A}\hat{x}(k) \oplus \tilde{A}\tilde{B}u(k) , \\ y(k) &= \tilde{C}\hat{x}(k) \oplus \tilde{C}\tilde{B}u(k) , \end{aligned} \tag{2.13}$$
 
 are identical in the sense that their  $\gamma$ -transforms (see Chapter 1) are identical. This is left as an exercise to the reader. The latter equation does have the standard form, though there is a direct throughput term (the input  $u(k)$  has a direct influence on the output  $y(k)$ ). ■
 
-**Example 2.48 (Discrete analogue of the system of §1.2.7)** The purpose of this example is to play again with the ‘counter’ description already alluded to in Chapter 1, and to show that discrete event systems may obey similar equations as some continuous systems, up to the problem of ‘quantization’. Figure 2.23 (left-hand side) represents a simple event graph: the three transitions are labelled  $u$ ,  $x$  and  $y$ , holding times of places are indicated by numbers (firing times are all zero) and an initial marking is shown. With each transition, e.g.  $x$ , is associated a function of time  $t$  having the same name, e.g.  $t \mapsto x(t)$ , with the following meaning:  $x(t)$  represents the number of firings
+**Example 2.48 (Discrete analogue of the system of §1.2.7)** The purpose of this example is to play again with the ‘counter’ description already alluded to in Chapter 1, and to show that discrete event systems may obey similar equations as some continuous systems, up to the problem of ‘quantization’. Figure 2.23 (left-hand side) represents a simple event graph: the three transitions are labelled  $u$ ,  $x$  and  $y$ , holding times of places are indicated by numbers (firing times are all zero) and an initial marking is shown. With each transition, e.g.  $x$ , is associated a function of time  $t$  having the same name, e.g.  $t \mapsto x(t)$ , with the following meaning:  $x(t)$  represents the number of firings of transition  $x$  up to time  $t$ , and it is assumed that  $x(t) = e$  for  $t < 0$ . The following equations are obtained *in the min-plus algebra*:
 
 Figure 2.23: An event graph and its continuous analogue
-
-of transition  $x$  up to time  $t$ , and it is assumed that  $x(t) = e$  for  $t < 0$ . The following equations are obtained *in the min-plus algebra*:
 
 $$x(t) = 1x(t - 2) \oplus u(t - 2) ; \quad y(t) = 3x(t) ,$$
 
@@ -1833,9 +1746,7 @@ Recalling the mixing operation explained in the last paragraph of §1.2.7, we se
 
 ### 2.5.2 The Basic Autonomous Equation
 
-The event graphs of this section are assumed to be autonomous. The nonautonomous case will be considered in §2.5.5. We now turn to the derivation of a set of evolution
-
-equations for event graphs with variable timing, under the general assumptions that
+The event graphs of this section are assumed to be autonomous. The nonautonomous case will be considered in §2.5.5. We now turn to the derivation of a set of evolution equations for event graphs with variable timing, under the general assumptions that
 
 - • the transitions start firing as soon as they are enabled;
 - • the tokens of a place start enabling the transitions downstream as soon as they have completed their holding times.
@@ -1982,17 +1893,13 @@ The constraints (2.21) and (2.20) are translated into the bounds  $w_{lj}(k) \le
 
 ### 2.5.2.6 Simplifications
 
-**Firing Times** The evolution equations (2.19) are unchanged if one sets all the firing times equal to  $e$  and if  $\alpha_i(k)$  receives the value  $\alpha_i(k) \otimes \beta_{\pi^p(i)}(k - \mu_i)$ . Thus, one can
-
-always modify the holding times in order to get an ‘equivalent’ event graph with firing times of duration  $e$ , where equivalence means that the epochs when transitions fire are the same in both systems.
+**Firing Times** The evolution equations (2.19) are unchanged if one sets all the firing times equal to  $e$  and if  $\alpha_i(k)$  receives the value  $\alpha_i(k) \otimes \beta_{\pi^p(i)}(k - \mu_i)$ . Thus, one can always modify the holding times in order to get an ‘equivalent’ event graph with firing times of duration  $e$ , where equivalence means that the epochs when transitions fire are the same in both systems.
 
 It may be assumed without loss of generality that the firing times are equal to  $e = 0$ .
 
-Observe that under this assumption the state variable  $x_j(k)$  is also the epoch when transition  $q_j$  completes its  $k$ -th firing. Graphically, this is exemplified in Figure 2.25. If a firing time were assigned to a transition within an event graph, then this time can always be assigned to (i.e. added to) the holding times of all the upstream places. Consider Figure 2.25a, in which the transition has a firing time of 5 time units. The
+Observe that under this assumption the state variable  $x_j(k)$  is also the epoch when transition  $q_j$  completes its  $k$ -th firing. Graphically, this is exemplified in Figure 2.25. If a firing time were assigned to a transition within an event graph, then this time can always be assigned to (i.e. added to) the holding times of all the upstream places. Consider Figure 2.25a, in which the transition has a firing time of 5 time units. The holding times of the places are 3, 4 and 6 as indicated in this figure. Figure 2.25b shows assignment of the firing time to the places. The firing of the transition in Figure 2.25b, which is instantaneous, corresponds to the completion of the firing of the transition in Figure 2.25a. Another, similar, solution is provided in Figure 2.25c, where the holding time has been assigned to all the downstream places. The firing of the transition in this figure corresponds to the initiation of the firing of the transition in Figure 2.25a.
 
 Figure 2.25: Firing times set to  $e$ 
-
-holding times of the places are 3, 4 and 6 as indicated in this figure. Figure 2.25b shows assignment of the firing time to the places. The firing of the transition in Figure 2.25b, which is instantaneous, corresponds to the completion of the firing of the transition in Figure 2.25a. Another, similar, solution is provided in Figure 2.25c, where the holding time has been assigned to all the downstream places. The firing of the transition in this figure corresponds to the initiation of the firing of the transition in Figure 2.25a.
 
 A different solution is provided in Figure 2.25d. In this figure, both the beginning and completion of the firing are now explicitly represented. In Figure 2.25e, the holding time at the transitions is also 0, but in contrast to the previous solutions the transitions cannot fire twice (or more times) within 5 time units. The transitions cannot be engaged in (partly) parallel activities.
 
@@ -2032,7 +1939,7 @@ $$\begin{aligned} x(k) &= A(k, k)x(k) \oplus A(k, k-1)x(k-1) \oplus \dots \oplus
 
 **Proof** By successively using (2.22) and (2.23), one gets
 
-$$\begin{aligned} \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} w_i(k) &= \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} \alpha_i(k) \otimes y_i(k - \mu_i) \\ &= \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} \alpha_i(k) \otimes z_{\pi^p(i)}(k - \mu_i) , \end{aligned}$$
+$$\begin{aligned} \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} w_i(k) &= \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} \alpha_i(k) \otimes y_i(k - \mu_i) \\ &= \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}}\alpha_i(k) \otimes z_{\pi^p(i)}(k - \mu_i) , \end{aligned}$$
 
 for all  $k = 1, 2, \dots$ , so that one can rewrite (2.19) as
 
@@ -2130,9 +2037,7 @@ and
 
 $$\overline{v}(1) = \begin{pmatrix} w_{11}(1) \oplus w_{14}(1) \\ w_{21}(1) \\ w_{31}(1) \\ w_{21}(1)\alpha_{42}(1) \oplus w_{31}(1)\alpha_{43}(1) \oplus w_{44}(1) \end{pmatrix}, \quad \overline{v}(2) = \begin{pmatrix} \varepsilon \\ \varepsilon \\ w_{31}(2) \\ w_{31}(2)\alpha_{43}(2) \end{pmatrix}.$$
 
-**Remark 2.71 (Equivalent event graph with positive initial marking)** With the evolution equation (2.29), one can associate a *derived* event graph with the same set of transitions as the initial event graph, and where the initial marking is such that  $\mu_i > 0$ 
-
-for all places  $p_i$ . This event graph is equivalent to the initial one in the sense that corresponding transitions fire at the same times. The derived event graph associated with the event graph of Example 2.60 is given in Figure 2.26, left-hand side. This derived event graph can be defined from the original one by the following transformation rules:
+**Remark 2.71 (Equivalent event graph with positive initial marking)** With the evolution equation (2.29), one can associate a *derived* event graph with the same set of transitions as the initial event graph, and where the initial marking is such that  $\mu_i > 0$ for all places  $p_i$ . This event graph is equivalent to the initial one in the sense that corresponding transitions fire at the same times. The derived event graph associated with the event graph of Example 2.60 is given in Figure 2.26, left-hand side. This derived event graph can be defined from the original one by the following transformation rules:
 
 1. 1. take the same set of transitions as in the original event graph;
 2. 2. for each path of  $S(j', j, l)$ ,  $l \geq 1$ , in the original event graph, create a place connecting  $j'$  to  $j$  with  $l$  tokens and with the weight of the path as holding time.
@@ -2201,9 +2106,7 @@ In the special case mentioned at the end of the preceding remark, we have  $\til
 
 **Remark 2.77 (Equivalent net with at most one token in the initial marking)** One can associate a timed event graph with the evolution equations (2.31). The interesting property of this event graph is that its initial marking is such that  $M = 1$  (more precisely, each  $\mu_i$  in this event graph is 1).
 
-In view of Corollary 2.74, one can hence state that for any timed event graph, one can construct another ‘equivalent’ event graph with initial marking equal to 1 everywhere. The equivalence means here that one can find a bijective mapping from the set of transitions of the initial event graph to a subset of the transitions of the second
-
-one, such that two corresponding transitions fire at the same time. In particular, any observation of these transitions will be identical.
+In view of Corollary 2.74, one can hence state that for any timed event graph, one can construct another ‘equivalent’ event graph with initial marking equal to 1 everywhere. The equivalence means here that one can find a bijective mapping from the set of transitions of the initial event graph to a subset of the transitions of the second one, such that two corresponding transitions fire at the same time. In particular, any observation of these transitions will be identical.
 
 For instance, in the case of a compatible initial condition, this event graph can be obtained from the original one by first transforming it into an event graph with positive initial marking (as it was done in Remark 2.71), and by then applying the following transformation rules:
 
@@ -2232,7 +2135,7 @@ In what follows, all input sequences will be assumed to be weakly compatible. As
 - • the entrance times of the tokens of the initial marking are nonpositive;
 - • the firings which consume tokens of the initial marking complete at nonnegative epochs (the assumption that the input sequences are weakly compatible may contribute ensuring that this holds).
 
-The definition of compatibility is the same as in the autonomous case. For instance, if the lag times of a nonautonomous event graph are compatible, one can continue the input sequence  $\{u_j(k)\}$  (with  $j \in \mathcal{I}$ ) to a nondecreasing sequence  $\{u_j(k)\}_{k \in \mathbb{Z}}$ , with  $u_j(0) \leq 0$ , such that for all  $p_i \in \sigma(q_j)$  with  $\mu_i \geq 1$ ,
+The definition of compatibility is the same as in the ather autonomous case. For instance, if the lag times of a nonautonomous event graph are compatible, one can continue the input sequence  $\{u_j(k)\}$  (with  $j \in \mathcal{I}$ ) to a nondecreasing sequence  $\{u_j(k)\}_{k \in \mathbb{Z}}$ , with  $u_j(0) \leq 0$ , such that for all  $p_i \in \sigma(q_j)$  with  $\mu_i \geq 1$ ,
 
 $$w_i(k) = \alpha_i(k) \otimes u_j(k - \mu_i) , \quad \forall k : 1 \leq k \leq \mu_i . \quad (2.34)$$
 
@@ -2324,9 +2227,7 @@ $$N_i^+(k) = \sum_{h=k+1-\mu_i}^{\infty} 1_{\{x_l(k) \geq x_j(h)\}}, \quad k = 1
 
 **Definition 2.85 (Stochastic event graph)** A timed event graph is a stochastic event graph if the holding times, the firing times and the lag times are all random variables defined on a common probability space.
 
-Different levels of generality can be considered. The most general situation that will be considered in Chapters 7 and 8 is the case when the sequences  $\{\alpha_i(k)\}_{k \in \mathbb{Z}}$ ,  $i = 1, \dots, |\mathcal{P}|$ , and  $\{\beta_j(k)\}_{k \in \mathbb{Z}}$ ,  $j = 1, \dots, |\mathcal{Q}|$ , are jointly stationary and ergodic
-
-sequences of nonnegative and integrable random variables defined on a common probability space  $(\Omega, \mathbb{F}, \mathbb{P})$ . Similarly, the lag times  $w_i(k - \mu_l)$ ,  $1 \leq k \leq \mu_i$ , are assumed to be finite and integrable random variables defined on  $(\Omega, \mathbb{F}, \mathbb{P})$ .
+Different levels of generality can be considered. The most general situation that will be considered in Chapters 7 and 8 is the case when the sequences  $\{\alpha_i(k)\}_{k \in \mathbb{Z}}$ ,  $i = 1, \dots, |\mathcal{P}|$ , and  $\{\beta_j(k)\}_{k \in \mathbb{Z}}$ ,  $j = 1, \dots, |\mathcal{Q}|$ , are jointly stationary and ergodic sequences of nonnegative and integrable random variables defined on a common probability space  $(\Omega, \mathbb{F}, \mathbb{P})$ . Similarly, the lag times  $w_i(k - \mu_l)$ ,  $1 \leq k \leq \mu_i$ , are assumed to be finite and integrable random variables defined on  $(\Omega, \mathbb{F}, \mathbb{P})$ .
 
 More specific situations will also be considered, like for instance the case when the sequences  $\{\alpha_l(k)\}_{k \in \mathbb{N}}$ ,  $l = 1, \dots, |\mathcal{P}|$ , and  $\{\beta_i(k)\}_{k \in \mathbb{N}}$ ,  $i = 1, \dots, |\mathcal{Q}|$ , are mutually independent sequences of independent and identically distributed (i.i.d.) random variables. For instance, all these variables could be exponentially distributed, with a parameter that depends on  $l$  or  $i$ , namely
 
@@ -2346,13 +2247,9 @@ In this section some issues related to the modeling of Petri nets will be descri
 
 Multigraphs are graphs in which more than one arc between two nodes is allowed. The fact that in this chapter no such multigraphs have been considered is twofold.
 
-The first reason is that the modeling power of Petri nets with multiple arcs and Petri nets with single arcs is the same [108]. This ‘modeling power’ is defined in terms of ‘reachability’, as discussed in §2.4.1. Petri nets with multiple arcs can straightforwardly be represented by Petri nets with single arcs, as shown in Figure 2.29. Note,
+The first reason is that the modeling power of Petri nets with multiple arcs and Petri nets with single arcs is the same [108]. This ‘modeling power’ is defined in terms of ‘reachability’, as discussed in §2.4.1. Petri nets with multiple arcs can straightforwardly be represented by Petri nets with single arcs, as shown in Figure 2.29. Note, however, that in the second of these figures a conflict situation has arisen. In order that this single arc representation of the originally multiple arc from place to transition behaves in the same way as this multiple arc, it is necessary that the two rival transitions receive tokens alternately.
 
 Figure 2.29: The change of multiple arcs into single arcs
-
-however, that in the second of these figures a conflict situation has arisen. In order that
-
-this single arc representation of the originally multiple arc from place to transition behaves in the same way as this multiple arc, it is necessary that the two rival transitions receive tokens alternately.
 
 The second reason is that it is not at all clear how to obtain equations for timed Petri nets in which there are multiple arcs. Observe that such nets are not event graphs, as is directly seen from Figure 2.29. It seems that some transitions fire in the long run twice as often as some other transitions; the  $2k$ -th enabling of such a ‘fast’ transition is caused by the  $k$ -th firing (approximately) of such a ‘slow’ transition.
 
@@ -2376,15 +2273,11 @@ The exercise of modeling is more an art than an activity which obeys rigid and p
 
 To be more specific, a clear identification of what corresponds to ‘resources’ in an abstract Petri net model may not be crucial if available resources are given once and for all and if the problem only consists in evaluating the performance of a specified system, but it may become a fundamental issue when resource quantities enter the decision variables, e.g. in optimal resource sizing at the design stage. It has already been noticed that, in an event graph, although the number of tokens in each circuit is invariant during the evolution of the system, this is not generally the case of the *total number of tokens* in the system, even if the graph is strongly connected and autonomous. In this case, it is unclear how tokens and physical resources are related to each other.
 
-Figure 2.31 shows the simplest example of this type for which there are only two distinct situations for the distribution of tokens, the total number of tokens being either one or two. Indeed, if we redraw this event graph as in Figure 2.32, it becomes pos-
+Figure 2.31 shows the simplest example of this type for which there are only two distinct situations for the distribution of tokens, the total number of tokens being either one or two. Indeed, if we redraw this event graph as in Figure 2.32, it becomes possible to interpret the two tokens as two resources circulating in the system sometimes alone (case (a)) and sometimes jointly (case (b)). The problem with the former model of Figure 2.31 is that, when they stay together (case (b)), the two resources are represented by a single token. Obviously, these two models are equivalent if one is only interested in the number of transition firings within a certain time (assuming that some holding times have been defined properly in corresponding places), but the difference becomes relevant if one is willing to play with individual resource quantities in order to ‘optimize’ the design.
 
 Figure 2.31: Merging two resources
 
 Figure 2.32: An alternative model
-
-sible to interpret the two tokens as two resources circulating in the system sometimes alone (case (a)) and sometimes jointly (case (b)). The problem with the former model of Figure 2.31 is that, when they stay together (case (b)), the two resources are represented by a single token. Obviously, these two models are equivalent if one is only
-
-interested in the number of transition firings within a certain time (assuming that some holding times have been defined properly in corresponding places), but the difference becomes relevant if one is willing to play with individual resource quantities in order to ‘optimize’ the design.
 
 As long as modeling is an art, what is described hereafter should be considered as a set of practical guidelines—rather than as a rigorous theory—which should help in trying to construct models which capture as much physical meaning as possible. The dynamic systems we have in mind are supposed to involve the combined evolution of several interacting resources designed to achieve some specific overall task or service. Our approach is in three stages:
 
@@ -2403,9 +2296,7 @@ The evolution of each resource in the system is modeled by a sequence of ‘stag
 
 Consequently, for a given type of resource, if we draw a graph such that nodes (drawn as places in a Petri net) represent stages, and arcs indicate precedence of the upstream stages over the downstream stages, then this graph is a path (i.e. it has neither circuits nor branches) and it reflects the total order of stages.
 
-Obviously, in a workshop, this assumes that a ‘deterministic scheduling’ of operations has been defined a priori. For example, a machine is supposed to work on a specified sequence of parts in a specified order, each operation being represented by a particular stage. If the stage ‘idle’ is possible between two such operations (i.e. the
-
-machine may deliver the part it holds without receiving its next part—hence it stays alone for a while), then additional stages should be introduced in between. Notice that
+Obviously, in a workshop, this assumes that a ‘deterministic scheduling’ of operations has been defined a priori. For example, a machine is supposed to work on a specified sequence of parts in a specified order, each operation being represented by a particular stage. If the stage ‘idle’ is possible between two such operations (i.e. the machine may deliver the part it holds without receiving its next part—hence it stays alone for a while), then additional stages should be introduced in between. Notice that
 
 - • the stage ‘idle’ is *not* represented by a *unique* node, but that a node of this type is introduced if necessary between any two successive operations;
 - • a machine may be idle, while still holding the part it was working on, because there is no storage available downstream, and the next operation of this machine cannot be undertaken before the downstream machine can absorb the present part. In this case, it is not necessary to introduce an additional stage, that is, the stage ‘working’ and the stage ‘waiting for downstream delivery’ need not be distinguished.
@@ -2414,9 +2305,7 @@ For a part, it is also assumed that the sequence of machines visited is specifie
 
 Finally, the evolution of a resource is simply a path (in other words, this evolution is represented by a serial automaton). For convenience, each arc will be ‘cut’ by a bar resembling a transition, which will serve later on for synchronization purposes. Each stage receives a sequence of holding times representing *minimal* times spent in this stage by the successive resources. For example, waiting in a storage should involve a minimal time equal to 0. At any time, the present stage of a given resource is represented by a token marking the corresponding place. Transitions represent changes of stages and they are instantaneous.
 
-Resources may enter the system and leave it after a while (nonreusable resources) or they may revisit the same stages indefinitely because they are ‘recycled’ (reusable resources). For example, raw materials come in a workshop and leave after a transformation, whereas machines may indefinitely resume their work on the same repetitive sequences of parts. Sometimes, nonreusable resources are tightly associated with reusable resources so that it is only important to model these reusable resources: for example, parts may be fixed on pallets that are recycled after the parts leave the workshop. For reusable resources, we introduce an additional stage called the ‘recycling stage’, and we put an arc from the last stage (of an elementary sequence) to this recycling stage and another arc from the recycling stage to the first stage. Hence we obtain a circuit. Physically, the recycling stage might represent a certain ‘reconditioning’ operation (possibly involving other resources too), and therefore it might receive a nonzero holding time (transportation time, set-up time, etc.). However, it will be preferable to suppose that the recycling stage of any resource corresponds to an abstract operation which involves only this resource, and which is immediate (holding time 0). The positioning of this recycling stage with respect to the true reconditioning operation (before or after it) is left to the appraisal of the user in each specific situation. Indeed, each stage along the circuit of the reusable resource where this resource stands alone may be a candidate to play the role of the recycling stage, a remark which should be kept in
-
-mind when we speak of canonical initialization later on (this is related to the issue of the point at which one starts a periodic behavior).
+Resources may enter the system and leave it after a while (nonreusable resources) or they may revisit the same stages indefinitely because they are ‘recycled’ (reusable resources). For example, raw materials come in a workshop and leave after a transformation, whereas machines may indefinitely resume their work on the same repetitive sequences of parts. Sometimes, nonreusable resources are tightly associated with reusable resources so that it is only important to model these reusable resources: for example, parts may be fixed on pallets that are recycled after the parts leave the workshop. For reusable resources, we introduce an additional stage called the ‘recycling stage’, and we put an arc from the last stage (of an elementary sequence) to this recycling stage and another arc from the recycling stage to the first stage. Hence we obtain a circuit. Physically, the recycling stage might represent a certain ‘reconditioning’ operation (possibly involving other resources too), and therefore it might receive a nonzero holding time (transportation time, set-up time, etc.). However, it will be preferable to suppose that the recycling stage of any resource corresponds to an abstract operation which involves only this resource, and which is immediate (holding time 0). The positioning of this recycling stage with respect to the true reconditioning operation (before or after it) is left to the appraisal of the user in each specific situation. Indeed, each stage along the circuit of the reusable resource where this resource stands alone may be a candidate to play the role of the recycling stage, a remark which should be kept in mind when we speak of canonical initialization later on (this is related to the issue of the point at which one starts a periodic behavior).
 
 ### 2.6.3.3 Synchronization Mechanism
 
@@ -2434,21 +2323,17 @@ which imply equality: this is exactly what we want and everything is consistent.
 
 On the contrary, the reader should think of what happens if one of the holding times put on ‘grey places’ is strictly positive and there are still no tokens in the initial marking of these places. ■
 
-To avoid this discussion, two alternative solutions can be adopted. The first one consists in merging the simultaneous transitions as shown by Figure 2.34, which re-
+To avoid this discussion, two alternative solutions can be adopted. The first one consists in merging the simultaneous transitions as shown by Figure 2.34, which removes the synchronization circuits and the ‘grey places’. We then come up with a representation similar to that of Figure 2.32. A further step towards simplification would be to merge the places and arcs in between so as to arrive at a representation similar to that of Figure 2.31, but then the resource interpretation would be obscured.
 
 Figure 2.33: Synchronization mechanism
 
 Figure 2.34: Alternative representation of synchronization
 
-moves the synchronization circuits and the ‘grey places’. We then come up with a representation similar to that of Figure 2.32. A further step towards simplification would be to merge the places and arcs in between so as to arrive at a representation similar to that of Figure 2.31, but then the resource interpretation would be obscured.
-
 The second solution involves the introduction of fake transitions  $x'_1$  and  $x'_2$  upstream the real transitions to be synchronized. This mechanism is explained by Figure 2.35 with the equations proving that the firing times of  $x_1$  and  $x_2$  (denoted after the name of the transitions) are equal.
 
 Figure 2.35: Another synchronization mechanism
 
-Notice that the holding times of two synchronized stages, which were equal by construction, can now be different—e.g. one of the two may be taken to be 0—since only the greater holding time is important. All the above considerations extend to the
-
-case of  $n$ , rather than 2, resources simultaneously. It is realized that, with this approach, every transition has as many output arcs as it has input arcs. A problem arises with resources which are physically merged into a single product (assembly) or split up into two or more products (disassembly). That is, the end nodes of a resource path do not correspond to inlet or outlet nodes of the system. There is a choice of considering that a cluster of two resources that enter the system separately is still made of two resources traveling together (which amounts to doubling all arcs and places after the assembly operation) or to accept that the number of output arcs at some transition (representing the beginning of an assembly operation) be less than the number of input arcs (which means that a new type of resource starts its life at that point of the system). Dual considerations apply to the problem of disassembly.
+Notice that the holding times of two synchronized stages, which were equal by construction, can now be different—e.g. one of the two may be taken to be 0—since only the greater holding time is important. All the above considerations extend to the case of  $n$ , rather than 2, resources simultaneously. It is realized that, with this approach, every transition has as many output arcs as it has input arcs. A problem arises with resources which are physically merged into a single product (assembly) or split up into two or more products (disassembly). That is, the end nodes of a resource path do not correspond to inlet or outlet nodes of the system. There is a choice of considering that a cluster of two resources that enter the system separately is still made of two resources traveling together (which amounts to doubling all arcs and places after the assembly operation) or to accept that the number of output arcs at some transition (representing the beginning of an assembly operation) be less than the number of input arcs (which means that a new type of resource starts its life at that point of the system). Dual considerations apply to the problem of disassembly.
 
 ### 2.6.3.4 Initialization
 
@@ -2466,7 +2351,7 @@ For example, if we return to the graph of Figure 2.32, with the interpretation o
 
 We consider two types of parts, say  $\bullet$  and  $\heartsuit$ , which can wait in separate buffers of large capacities before being heated individually by a furnace. The furnace deals with parts  $\bullet$  and  $\heartsuit$  alternately. The parts can then wait in a stove having the room for three parts, each one of either type, the purpose being to maintain the temperature of the parts until they are assembled in pairs  $(\bullet, \heartsuit)$  by a machine. Finally, parts leave the workshop. A part must stay in the furnace if it cannot enter the stove. In the same way, parts can leave the stove in pairs  $(\bullet, \heartsuit)$  only when the assembly machine can handle them.
 
-Figure 2.37 represents the stage sequences of parts  $\bullet$  and  $\heartsuit$  as vertical paths on
+Figure 2.37 represents the stage sequences of parts  $\bullet$  and  $\heartsuit$  as vertical paths on the left-hand and right-hand sides, respectively. In the middle, from top to bottom, the three circuits represent the stage sequences of the furnace, of the stove and of the machine. Each stage is labeled by a letter and Table 2.1 gives the interpretation of these stages together with their holding times.
 
 Table 2.1: An example: stage interpretation
 
@@ -2490,8 +2375,6 @@ Table 2.1: An example: stage interpretation
 | P           | One position in stove holds part of type ♡     | 0            |
 | Q           | Machine assembles a pair (♠, ♡)                | $\alpha_2$   |
 | R           | Machine waits for a pair (♠, ♡)                | 0            |
-
-the left-hand and right-hand sides, respectively. In the middle, from top to bottom, the three circuits represent the stage sequences of the furnace, of the stove and of the machine. Each stage is labeled by a letter and Table 2.1 gives the interpretation of these stages together with their holding times.
 
 The transitions which are synchronized are connected by a dotted line. The initial marking assumes that the furnace starts with a part ♠ and that two positions out of the three in the stove accept a part ♠ first.
 
@@ -2674,7 +2557,7 @@ $$((a' < a) \text{ and } (b < b')) \text{ or } ((a < a') \text{ and } (b' < b)) 
 - • if  $a \neq a'$ ,  $b \neq b'$ , and (3.2) does not hold, no solutions exist in  $\mathbb{R}_{\max}$ ;
 - • if  $a = a'$  and  $b \neq b'$ , the solution is nonunique and all solutions are given by  $x \geq (b \oplus b')/a$ ;
 
-- • if  $a \neq a'$  and  $b = b'$ , the solution is nonunique and all solutions are given by  $x \leq b \oplus a'$ ;
+- • if  $a \neq a'$  and  $b = b'$ , the solution is nonunique and all solutions are given by  $x \leq b^{\emptyset}(a \oplus a')$ ;
 - • if  $a = a'$  and  $b = b'$ , all  $x \in \mathbb{R}$  are solutions.
 
 The proof is straightforward from the geometric interpretation of affine equations as depicted in Figure 3.3.
@@ -2796,7 +2679,7 @@ $$x = \begin{pmatrix} -1 & 2 \\ -3 & -1 \end{pmatrix} x \oplus \begin{pmatrix} e
 
 Then,
 
-$$b = \begin{pmatrix} e \\ 2 \end{pmatrix} , \quad Ab = \begin{pmatrix} 4 \\ 1 \end{pmatrix} , \quad A^2b = \begin{pmatrix} 3 \\ 1 \end{pmatrix} , \quad A^3b = \begin{pmatrix} 3 \\ e \end{pmatrix} , \quad A^4b = \begin{pmatrix} 2 \\ e \end{pmatrix} \dots .$$
+$$b = \begin{pmatrix} e \\ 2 \end{pmatrix}, \quad Ab = \begin{pmatrix} 4 \\ 1 \end{pmatrix}, \quad A^2b = \begin{pmatrix} 3 \\ 1 \end{pmatrix}, \quad A^3b = \begin{pmatrix} 3 \\ e \end{pmatrix}, \quad A^4b = \begin{pmatrix} 2 \\ e \end{pmatrix} \dots$$
 
 Thus,
 
@@ -2860,13 +2743,13 @@ The main result is as follows.
 
 **Theorem 3.23** *If  $A$  is irreducible, or equivalently if  $\mathcal{G}(A)$  is strongly connected, there exists one and only one eigenvalue (but possibly several eigenvectors). This eigenvalue is equal to the maximum cycle mean of the graph (see § 2.3.2):*
 
-$$\lambda = \max_{\xi} \frac{|\xi|_w}{|\xi|_1} ,$$
+$$\lambda = \max_{\zeta} \frac{|\zeta|_w}{|\zeta|_1} ,$$
 
-where  $\xi$  ranges over the set of circuits of  $\mathcal{G}(A)$ .
+where  $\zeta$  ranges over the set of circuits of  $\mathcal{G}(A)$ .
 
 #### Proof
 
-**Existence of  $x$  and  $\lambda$ .** Consider matrix  $B = A \neq \lambda \stackrel{\text{def}}{=} (e \neq \lambda)A$ , where  $\lambda = \max_{\xi} |\xi|_w / |\xi|_1$ . The maximum circuit weight of  $\mathcal{G}(B)$  is  $e$ . Hence  $B^*$  and  $B^+ = BB^*$  exist. Matrix  $B^+$  has some columns with diagonal entries equal to  $e$ . To prove this claim, pick a node  $k$  of a circuit  $\xi$  such that  $\xi \in \arg \max_{\xi} |\xi|_w / |\xi|_1$ . The maximum weight of paths from  $k$  to  $k$  is  $e$ . Therefore we have  $e = B_{kk}^+$ . Let  $B_k$  denote the  $k$ -th column of  $B$ . Then, since, generally speaking,  $B^+ = BB^*$  and  $B^* = e \oplus B^+$  ( $e$  the identity matrix), for that  $k$ ,
+**Existence of  $x$  and  $\lambda$ .** Consider matrix  $B = A \neq \lambda \stackrel{\text{def}}{=} (e \neq \lambda)A$ , where  $\lambda = \max_{\zeta} |\zeta|_w / |\zeta|_1$ . The maximum circuit weight of  $\mathcal{G}(B)$  is  $e$ . Hence  $B^*$  and  $B^+ = BB^*$  exist. Matrix  $B^+$  has some columns with diagonal entries equal to  $e$ . To prove this claim, pick a node  $k$  of a circuit  $\xi$  such that  $\xi \in \arg \max_{\zeta} |\zeta|_w / |\zeta|_1$ . The maximum weight of paths from  $k$  to  $k$  is  $e$ . Therefore we have  $e = B_{kk}^+$ . Let  $B_k$  denote the  $k$ -th column of  $B$ . Then, since, generally speaking,  $B^+ = BB^*$  and  $B^* = e \oplus B^+$  ( $e$  the identity matrix), for that  $k$ ,
 
 $$B_k^+ = B_k^* \Rightarrow BB_k^* = B_k^+ = B_k^* \Rightarrow AB_k^* = \lambda B_k^* .$$
 
@@ -2954,9 +2837,7 @@ $$B(\lambda) \stackrel{\text{def}}{=} \bigoplus_{i=0}^M \lambda^{-i} A(i) ,$$
 
 where  $\lambda$  is any real number.
 
-**Remark 3.27** For a given value of  $\lambda$ , a circuit of  $B(\lambda)$  can be defined by a sequence of nodes (in which the last node equals the first). Indeed, once this sequence of nodes
-
-is given, the arc between a pair of successive nodes  $(a, b)$  is selected by the argument  $i_\lambda(a, b)$  of the  $\max_i$  which is implicit in the expression of  $(B(\lambda))_{ba}$ . If this  $i_\lambda(a, b)$  is not unique, it does not matter which one is selected since any choice leads to the same weight. Therefore, the set of circuits of  $\mathcal{G}(B(\lambda))$  is a subset of the set of circuits of the original graph (a circuit of the original graph can be specified by a given sequence of nodes *and* by a mapping  $(a, b) \mapsto i(a, b)$  in order to specify one of the possible parallel arcs between nodes  $a$  and  $b$ ). The set of circuits of  $\mathcal{G}(B(\lambda))$  is thus changing with  $\lambda$ . However, for any given value of  $\lambda$ , if we are only interested in the maximum circuit weight of  $\mathcal{G}(B(\lambda))$  (or in the maximum cycle mean, assuming that the length of a circuit is defined as the number of arcs in  $\mathcal{G}(B(\lambda))$ ), the maximum can be taken over the whole set of circuits of the original graph (this set is independent of  $\lambda$ ). Indeed, the additional circuits thus considered do not contribute to the maximum since they correspond to choices of  $i(a, b)$  which are not optimal. ■
+**Remark 3.27** For a given value of  $\lambda$ , a circuit of  $B(\lambda)$  can be defined by a sequence of nodes (in which the last node equals the first). Indeed, once this sequence of nodes is given, the arc between a pair of successive nodes  $(a, b)$  is selected by the argument  $i_\lambda(a, b)$  of the  $\max_i$  which is implicit in the expression of  $(B(\lambda))_{ba}$ . If this  $i_\lambda(a, b)$  is not unique, it does not matter which one is selected since any choice leads to the same weight. Therefore, the set of circuits of  $\mathcal{G}(B(\lambda))$  is a subset of the set of circuits of the original graph (a circuit of the original graph can be specified by a given sequence of nodes *and* by a mapping  $(a, b) \mapsto i(a, b)$  in order to specify one of the possible parallel arcs between nodes  $a$  and  $b$ ). The set of circuits of  $\mathcal{G}(B(\lambda))$  is thus changing with  $\lambda$ . However, for any given value of  $\lambda$ , if we are only interested in the maximum circuit weight of  $\mathcal{G}(B(\lambda))$  (or in the maximum cycle mean, assuming that the length of a circuit is defined as the number of arcs in  $\mathcal{G}(B(\lambda))$ ), the maximum can be taken over the whole set of circuits of the original graph (this set is independent of  $\lambda$ ). Indeed, the additional circuits thus considered do not contribute to the maximum since they correspond to choices of  $i(a, b)$  which are not optimal. ■
 
 **Theorem 3.28** *We assume that*
 
@@ -3029,13 +2910,11 @@ The set of polynomial functions is denoted  $\mathcal{P}(\mathbb{R}_{\max})$ .
 
 **Support:** the support  $\text{supp}(p)$  is the set of indices of the nonzero elements of  $p$ , that is,  $\text{supp}(p) = \{i \mid k \leq i \leq n, p(i) \neq \varepsilon\}$ .
 
-**Monomial:** a formal polynomial reduced to a sequence of one element is called a monomial<sup>1</sup>.
+**Monomial:** a formal polynomial reduced to a sequence of one element is called a monomial[^1b].
 
 **Head monomial:** the monomial of highest degree one can extract from a polynomial  $p$ , that is  $p(n)\gamma^n$ , is called the head monomial.
 
 **Tail monomial:** the monomial of lowest degree out of  $p$ , that is,  $p(k)\gamma^k$ , is called the tail monomial.
-
-<sup>1</sup>We do not to make the distinction between formal monomials and monomial functions because, unlike polynomials-see Remark 3.34 below-a formal monomial is in one-to-one correspondence with its associated function.
 
 **Full Support:** we say that a formal polynomial has a full support if
 
@@ -3045,7 +2924,7 @@ The following two theorems are obvious.
 
 **Theorem 3.31** *The set of formal polynomials  $\mathbb{R}_{\max}[\gamma]$  is an idempotent algebra.*
 
-**Remark 3.32** Because we can identify scalars with monomials of degree 0, this idempotent algebra can be viewed as the idempotent semiring obtained by considering the two internal operations only, since the external multiplication by a scalar is amenable to the internal multiplication by a monomial. ■
+**Remark 3.32** Because we can identify scalars with monomials of degree 0, this idempotent algebra can be viewed as the idempotenent semiring obtained by considering the two internal operations only, since the external multiplication by a scalar is amenable to the internal multiplication by a monomial. ■
 
 **Theorem 3.33** *The set of polynomial functions  $\mathcal{P}(\mathbb{R}_{\max})$  endowed with the two internal operations:*
 
@@ -3122,7 +3001,7 @@ Then  $p_1^\sharp = p_2^\sharp$  (denoted simply  $p^\sharp$ ) and  $p^\sharp$  
 
 1. Using (3.10) with the particular values  $\mu = 1$ , hence  $l = i$ , we first prove that  $p_1^\sharp \geq p$  for the pointwise conventional order (which is also the natural order associated with the addition in  $\mathbb{R}_{\max}[\gamma]$ ). Combining (3.9) (written for  $p_1^\sharp$ ) with (3.10), we obtain
 
-$$\begin{aligned} \widehat{p_1^\sharp(c)} &= \max_l \left( lc + \max_{\substack{0 \leq \mu \leq 1, i, j \in \mathbb{N}}} (\mu p(i) + (1 - \mu)p(j)) \right) \\ &\quad \text{subject to } l = \mu i + (1 - \mu)j \\ &= \max_{\substack{0 \leq \mu \leq 1 \\ i \neq j}} \left( \mu \max_i (ic + p(i)) + (1 - \mu) \max_j (jc + p(j)) \right) \\ &= \max_{\substack{0 \leq \mu \leq 1 \\ i \neq j}} (\mu \widehat{p}(c) + (1 - \mu) \widehat{p}(c)) \\ &= \widehat{p}(c) . \end{aligned}$$
+$$\begin{aligned} \widehat{p_1^\sharp}(c) &= \max_l \left( lc + \max_{\substack{0 \leq \mu \leq 1, i, j \in \mathbb{N}}} (\mu p(i) + (1 - \mu)p(j)) \right) \\ &\quad \text{subject to } l = \mu i + (1 - \mu)j \\ &= \max_{\substack{0 \leq \mu \leq 1 \\ i \neq j}} \left( \mu \max_i (ic + p(i)) + (1 - \mu) \max_j (jc + p(j)) \right) \\ &= \max_{\substack{0 \leq \mu \leq 1 \\ i \neq j}} (\mu \widehat{p}(c) + (1 - \mu) \widehat{p}(c)) \\ &= \widehat{p}(c) . \end{aligned}$$
 
 This shows that  $p_1^\sharp$  belongs to the same equivalence class as  $p$  and that it is greater than any such  $p$ , hence it is the maximum element in this equivalence class.
 
@@ -3173,13 +3052,13 @@ Figure 3.7: Corner of a polynomial function
 **Theorem 3.43 (Fundamental theorem of algebra)**
 
 1. 1. Any formal polynomial of the form  $p = p(n) \bigotimes_{i=1}^n (\gamma \oplus c_i)$  (where some  $c_i$  may be equal to  $\varepsilon$ ) satisfies  $p = p^\sharp$ .
-2. 2. Conversely, if a formal polynomial  $p = p(k)\gamma^k \oplus p(k+1)\gamma^{k+1} \oplus \dots \oplus p(n)\gamma^n$  is such that  $p = p^\sharp$ , then it has full support, the numbers  $c_i \in \mathbb{R}_{\max}$  defined by
+2. 2. Conversely, if a formal polynomial  $p = p(k)\gamma^k \oplus p(k+1)\gamma^{k+1} \oplus \cdots \oplus p(n)\gamma^n$  is such that  $p = p^\sharp$ , then it has full support, the numbers  $c_i \in \mathbb{R}_{\max}$  defined by
 
 $$c_i \stackrel{\text{def}}{=} \begin{cases} p(n-i) \neq p(n-i+1) & \text{for } 1 \leq i \leq n-k ; \\ \varepsilon & \text{for } n-k < i \leq n , \end{cases} \quad (3.13)$$
 
 are such that
 
-$$c_1 \geq c_2 \geq \dots \geq c_n , \quad (3.14)$$
+$$c_1 \geq c_2 \geq \cdots \geq c_n , \quad (3.14)$$
 
 and  $p$  can be factored as  $p = p(n) (\bigotimes_{i=1}^n (\gamma \oplus c_i))$ .
 
@@ -3303,9 +3182,7 @@ Some polynomial equations have roots, some do not. For example,  $c^n = a$  has 
 
 #### 3.3.3.1 Canonical Form of an Equation
 
-Before studying equations, it is useful to write them in their simplest form. An equation  $\widehat{p}(c) = \widehat{q}(c)$  can generally be simplified even if it is in the form  $\widehat{p}^b(c) = \widehat{q}^b(c)$ . Indeed,
-
-if two monomials  $p^b(k)\gamma^k$  and  $q^b(k)\gamma^k$  of the same degree appear simultaneously, and if  $p^b(k) < q^b(k)$ , we can further simplify the equation by canceling the monomial  $p^b(k)\gamma^k$ .
+Before studying equations, it is useful to write them in their simplest form. An equation  $\widehat{p}(c) = \widehat{q}(c)$  can generally be simplified even if it is in the form  $\widehat{p}^b(c) = \widehat{q}^b(c)$ . Indeed, if two monomials  $p^b(k)\gamma^k$  and  $q^b(k)\gamma^k$  of the same degree appear simultaneously, and if  $p^b(k) < q^b(k)$ , we can further simplify the equation by canceling the monomial  $p^b(k)\gamma^k$ .
 
 **Example 3.57** The equation  $c^2 \oplus 3c \oplus 2 = 3c^2 \oplus 2c \oplus e$  can be reduced to  $3c \oplus 2 = 3c^2$  (see Figure 3.13). ■
 
@@ -3561,7 +3438,7 @@ In this subsection we study solutions of systems of linear equations with entrie
 
 $$Ax \nabla b , \tag{3.21}$$
 
-and it satisfies
+*and it satisfies*
 
 $$x \nabla A^\natural b |A| . \tag{3.22}$$
 
@@ -3575,7 +3452,7 @@ $$HX \oplus a_{1n}x_n \nabla b_1 , \quad (3.23)$$
 
 $$FX \oplus Gx_n \nabla B . \quad (3.24)$$
 
-Since  $|F| = (\ominus e)^{n+1} \text{cof}_{1n}(A)$  is invertible, we can apply the induction hypothesis to (3.24). This implies that
+Since  $|F| = (\Theta e)^{n+1} \text{cof}_{1n}(A)$  is invertible, we can apply the induction hypothesis to (3.24). This implies that
 
 $$X \nabla |F|^{-1} F^\natural(B \ominus Gx_n) .$$
 
@@ -3645,11 +3522,9 @@ We have built the linear closure  $\mathbb{S}$  of  $\mathbb{R}_{\max}$ . Theref
 
 We can generalize the notions of formal polynomials and of polynomial functions to the set  $\mathbb{S}$ . We restrict our study to polynomial functions in  $\mathcal{P}(\mathbb{S}^\vee) \stackrel{\text{def}}{=} \mathcal{F}(\mathbb{S}^\vee[\gamma])$ , where  $\mathbb{S}^\vee[\gamma]$  denotes the class of formal polynomials with coefficients in  $\mathbb{S}^\vee$  and  $\mathcal{F}$  is the straightforward extension of the evaluation homomorphism introduced in Lemma 3.35. We will see that such functions assume values in  $\mathbb{S}^\vee$  when their argument ranges in  $\mathbb{S}^\vee$ , except perhaps at a finite number of points. For the more general class of polynomial functions with coefficients in  $\mathbb{S}$ , denoted  $\mathcal{P}(\mathbb{S})$ , it may happen that the function takes a balanced value on a continuous set of points of  $\mathbb{S}^\vee$  (in which case we say that we have a balanced facet). Because we are mainly interested in the analogy with conventional polynomials, we do not deal with this latter situation.
 
-To get a better understanding of polynomial functions on  $\mathbb{S}$  we study some particular cases. Let us start by plotting the graphs of polynomial functions of degree one, two and three (see Figure 3.15). We must study the graphs over each of the three components  $\mathbb{S}^\oplus$ ,  $\mathbb{S}^\ominus$  and  $\mathbb{S}^\bullet$ . The value of the function itself, however, is an element of  $\mathbb{S}$  which also belongs to one of these components. Therefore the plot is quite complicated. In order to simplify the study, only the plot over  $\mathbb{S}^\vee$  is considered. Moreover we will use the exponential system of coordinates that we have discussed in the previous section. Figure 3.15 shows the points of discontinuity of the three component functions. These discontinuities always appear at abscissæ which are symmetric with respect to corner abscissæ. At these discontinuities the polynomial functions take balanced values (in the graph, we see sign changes). They correspond to what we call ‘roots’ of polyno-
+To get a better understanding of polynomial functions on  $\mathbb{S}$  we study some particular cases. Let us start by plotting the graphs of polynomial functions of degree one, two and three (see Figure 3.15). We must study the graphs over each of the three components  $\mathbb{S}^\oplus$ ,  $\mathbb{S}^\ominus$  and  $\mathbb{S}^\bullet$ . The value of the function itself, however, is an element of  $\mathbb{S}$  which also belongs to one of these components. Therefore the plot is quite complicated. In order to simplify the study, only the plot over  $\mathbb{S}^\vee$  is considered. Moreover we will use the exponential system of coordinates that we have discussed in the previous section. Figure 3.15 shows the points of discontinuity of the three component functions. These discontinuities always appear at abscissæ which are symmetric with respect to corner abscissæ. At these discontinuities the polynomial functions take balanced values (in the graph, we see sign changes). They correspond to what we call ‘roots’ of polynomial functions. If a polynomial is of degree  $n$ , it has in general  $n$  corners and  $n$  points in  $\mathbb{S}^\vee$  where the polynomial function takes balanced values.
 
 Figure 3.15: Polynomial functions of degree one, two and three
-
-mial functions. If a polynomial is of degree  $n$ , it has in general  $n$  corners and  $n$  points in  $\mathbb{S}^\vee$  where the polynomial function takes balanced values.
 
 Let us study the polynomial functions of degree two in more detail. We consider
 
@@ -3666,9 +3541,7 @@ This discussion suggests that if the corners of  $|\widehat{p}|$  (now a polynom
 
 ### 3.6.2 Factorization of Polynomial Functions
 
-We can consider formal polynomials  $\mathbb{S}[\gamma]$  and polynomial functions  $\mathcal{P}(\mathbb{S})$  with coefficients in  $\mathbb{S}$  as we have done for polynomials with coefficients in  $\mathbb{R}_{\max}$ . They define
-
-algebras. The following mapping from  $\mathcal{P}(\mathbb{S})$  into  $\mathcal{P}(\mathbb{R}_{\max})$ 
+We can consider formal polynomials  $\mathbb{S}[\gamma]$  and polynomial functions  $\mathcal{P}(\mathbb{S})$  with coefficients in  $\mathbb{S}$  as we have done for polynomials with coefficients in  $\mathbb{R}_{\max}$ . They define algebras. The following mapping from  $\mathcal{P}(\mathbb{S})$  into  $\mathcal{P}(\mathbb{R}_{\max})$
 
 $$p = p(k)\gamma^k \oplus \cdots \oplus p(n)\gamma^n \mapsto |p| = |p(k)|\gamma^k \oplus \cdots \oplus |p(n)|\gamma^n$$
 
@@ -3737,7 +3610,7 @@ The first case can appear only if  $n$  is even and
 
 $$\widehat{p}(c) = c^n \oplus c^{n-2} \oplus \cdots \oplus e ,$$
 
-which contradicts therms that the  $c_i$  are nonincreasing. The other cases correspond to a factorization studied in the first part of the proof. ■
+which contradicts the fact the  $c_i$  are nonincreasing. The other cases correspond to a factorization studied in the first part of the proof. ■
 
 **Corollary 3.90** *A sufficient condition for  $\widehat{p} \in \mathcal{P}(\mathbb{S}^\vee)$  to be closed is that  $|\widehat{p}|$  has distinct corners.*
 
@@ -3746,7 +3619,7 @@ which contradicts therms that the  $c_i$  are nonincreasing. The other cases cor
 - •  $c^2 \oplus e$  is always positive and therefore cannot be factored;
 - •  $c^2 \oplus c \oplus e$  is closed and can be factored into  $(c \oplus e)^2$ ;
 - •  $(\gamma \ominus e)(\gamma \oplus e)^2 = (\gamma \oplus e)(\gamma \ominus e)^2 = \gamma^3 \oplus e^\bullet \gamma^2 \oplus e^\bullet \gamma \oplus e$  is a maximum representative of a closed polynomial;
-- •  $\gamma^3 \oplus e^\bullet \gamma^2 \oplus e \gamma \oplus e$  is not a maximum representative of a closed polynomial. ■
+- •  $\gamma^3 \oplus e^\bullet \gamma^2 \oplus e\gamma \oplus e$  is not a maximum representative of a closed polynomial. ■
 
 In the following theorem the form of the inverse function of  $\mathcal{F}$ , which is a set-valued mapping, is made precise.
 
@@ -3972,9 +3845,7 @@ In this subsection we use the previous theorem to describe the general behavior 
 
 **Theorem 3.112** *Any matrix is asymptotically cyclic. The asymptotic cyclicity  $d$  of matrix  $A$  is equal to the cyclicity  $\rho$  of  $\mathcal{G}^c(A)$ . Moreover if  $\mathcal{G}(A)$  and  $\mathcal{G}(A^\rho)$  are connected, the matrix is  $\rho$ -cyclic.*
 
-**Proof** This result has already been proved in the case  $\rho = 1$ . For any matrix  $A$ , if we consider  $B = A^\rho$ , then the asymptotic cyclicity  $\rho'$  of  $B$  is equal to 1. Indeed, the nodes of the critical graph of  $B$  are a subset of  $\mathcal{G}^c(A)$ , and around each such node there exists a loop. The necessary and sufficient conditions of convergence of the powers of a matrix can be applied to  $B$  (see Theorems 3.108 and 3.109). They show the convergence (possibly in a finite number of stages) of  $B^k = A^{k \times \rho}$  to the spectral
-
-projector  $Q$  associated with  $B$ . Because any  $m$  can be written  $h + k \times \rho$ ,  $A^m = A^{h+k \times \rho} = A^h B^k$  converges to  $A^h Q$  when  $k$  goes to infinity. This is equivalent to saying that matrix  $A$  is  $d$ -asymptotically-cyclic (or  $d$ -cyclic in the case of finite convergence), with  $d \leq \rho$ .
+**Proof** This result has already been proved in the case  $\rho = 1$ . For any matrix  $A$ , if we consider  $B = A^\rho$ , then the asymptotic cyclicity  $\rho'$  of  $B$  is equal to 1. Indeed, the nodes of the critical graph of  $B$  are a subset of  $\mathcal{G}^c(A)$ , and around each such node there exists a loop. The necessary and sufficient conditions of convergence of the powers of a matrix can be applied to  $B$  (see Theorems 3.108 and 3.109). They show the convergence (possibly in a finite number of stages) of  $B^k = A^{k \times \rho}$  to the spectral projector  $Q$  associated with  $B$ . Because any  $m$  can be written  $h + k \times \rho$ ,  $A^m = A^{h+k \times \rho} = A^h B^k$  converges to  $A^h Q$  when  $k$  goes to infinity. This is equivalent to saying that matrix  $A$  is  $d$ -asymptotically-cyclic (or  $d$ -cyclic in the case of finite convergence), with  $d \leq \rho$ .
 
 Let us prove that the asymptotic cyclicity  $d$  of matrix  $A$  is greater than or equal to  $\rho$  (hence it is equal to  $\rho$ ). The proof when the matrix is not only asymptotically cyclic but cyclic is similar. Consider a node of the m.s.c.s.  $l = [i]_{\mathcal{G}^c(A)}$  of  $\mathcal{G}^c(A)$  and let  $\rho_l$  denote its cyclicity. By definition of  $d$ , we have
 
@@ -3992,7 +3863,7 @@ $$A^{2n} = \begin{pmatrix} -2n & \varepsilon & \varepsilon \\ \varepsilon & e & 
 
 ### 3.8 Notes
 
-The max-plus algebra is a special case of a more general structure which is called a dioid structure. This is the topic of the next chapter. Nevertheless the max-plus algebra, and the algebras of vector objects built up on it, are important examples of dioids for this book because they are perfectly tailored to describe synchronization mechanisms. They were also used to compute paths of maximum length in a graph in operations research. This is why they are sometimes called ‘path algebra’ [67].
+The max-plus algebra is a special case of a more general structure which is called a dioid structure. This is the topic of the next chapter. Nevertheless the max-plus algebra, and the algebras of vector objects built up on it, are important examples of dioids for this book because they are perfectly tailored to describe synchronization mechanisms. They were also used to compute paths of maximum length in a graph in operations research. This is why they are sometimes called 'path algebra' [67].
 
 Linear systems of equations in the max-plus algebra were systematically studied in [49]. Some other very interesting references on this topic are [67], [130]. In these references the Gauss elimination algorithm can be found. It was not discussed here. Linear dependence has been studied in [49], [65], [93], [126] and [62]. Several points of view exist but none of them is completely satisfactory. Moreover the geometry of linear manifolds in the max-plus algebra is not well understood (on this aspect, see [126]).
 
@@ -4016,9 +3887,7 @@ All these algebraic structures share some common features that will be studied i
 
 We use the word ‘dioid’ as the generic name for the algebraic structure studied in this chapter. The linguistic roots of this name and its introduction in the literature are discussed in the notes section.
 
-Dioids are structures that lie somewhere between conventional linear algebra and semilattices endowed with an internal operation generally called multiplication. With the former, it shares combinatorial properties such as associativity and commutativity of addition, associativity of multiplication, distributivity of multiplication with respect to addition, and of course the existence of zero and identity elements. With the latter, it shares the features of an ordered structure (adding is then simply taking the upper bound) endowed with another ‘compatible’ operation. Therefore one may expect that the results of linear algebra which depend only on combinatorial properties will generalize to dioids. A typical case is the Cayley-Hamilton theorem. On the other hand, since neither addition nor multiplication are invertible in general dioids (in this respect the max-plus algebra is special since the structure associated with  $+$  is a group), one appeals to the classical theory of residuation in lattice structures to provide alternative
-
-notions of inversion of the basic operations and of other order-preserving mappings. This yields a way to ‘solve’ some equations in a certain sense related to the order structure even if there is no solution in a more classical sense.
+Dioids are structures that lie somewhere between conventional linear algebra and semilattices endowed with an internal operation generally called multiplication. With the former, it shares combinatorial properties such as associativity and commutativity of addition, associativity of multiplication, distributivity of multiplication with respect to addition, and of course the existence of zero and identity elements. With the latter, it shares the features of an ordered structure (adding is then simply taking the upper bound) endowed with another ‘compatible’ operation. Therefore one may expect that the results of linear algebra which depend only on combinatorial properties will generalize to dioids. A typical case is the Cayley-Hamilton theorem. On the other hand, since neither addition nor multiplication are invertible in general dioids (in this respect the max-plus algebra is special since the structure associated with  $+$  is a group), one appeals to the classical theory of residuation in lattice structures to provide alternative notions of inversion of the basic operations and of other order-preserving mappings. This yields a way to ‘solve’ some equations in a certain sense related to the order structure even if there is no solution in a more classical sense.
 
 A section of this chapter is devoted to rational calculus, in the sense in which this expression is used in automata and formal languages theory. The motivation in terms of system theory and especially in terms of realization theory should be clear and this will be illustrated by Chapter 5. However, the problem of *minimal* realization is yet unsolved in the present framework (see also Chapters 6 and 9).
 
@@ -4078,9 +3947,9 @@ Multiplication is not necessarily cancellative either (of course, because of Axi
 
 $$ab = \varepsilon \Rightarrow a = \varepsilon \text{ or } b = \varepsilon .$$
 
-If  $a \neq \varepsilon$ ,  $b \neq \varepsilon$ , and  $ab = \varepsilon$ , then  $a$  and  $b$  are called *zero divisors*. Hence, an entire dioid is a dioid which does not contain zero divisors. Not every dioid is entire (see Example 4.81 below). If multiplication is cancellative, the dioid is entire. As a matter of fact,  $ab = \varepsilon \Rightarrow ab = a\varepsilon \Rightarrow b = \varepsilon$  if  $a \neq \varepsilon$  by cancellation of  $a$ .
+If  $a \neq \varepsilon, b \neq \varepsilon$ , and  $ab = \varepsilon$ , then  $a$  and  $b$  are called *zero divisors*. Hence, an entire dioid is a dioid which does not contain zero divisors. Not every dioid is entire (see Example 4.81 below). If multiplication is cancellative, the dioid is entire. As a matter of fact,  $ab = \varepsilon \Rightarrow ab = a\varepsilon \Rightarrow b = \varepsilon$  if  $a \neq \varepsilon$  by cancellation of  $a$ .
 
-## 4.2.2 Some Examples
+**4.2.2 Some Examples**
 
 For the following examples of dioids, we let the reader check the axioms and define what  $\varepsilon$  and  $e$  should be. All of them are commutative dioids.
 
@@ -4151,7 +4020,7 @@ and the same for  $\otimes$ .
 
 **Lemma 4.24** The quotient of  $\mathcal{D}$  by a congruence (that is, the set of equivalence classes) is a dioid for the addition and multiplication induced by those of  $\mathcal{D}$ .
 
-**Proof** The main difficulty here is to show how  $\oplus$  and  $\otimes$  can be prepresented properly defined in the quotient. Let  $[a]$  denote the equivalence class of  $a$  ( $b \in [a] \Leftrightarrow b \equiv a \Leftrightarrow [b] = [a]$ ). Then define  $[a] \oplus [b]$  by  $[a \oplus b]$ . This definition is correct because if  $a' \in [a]$  and  $b' \in [b]$ , then  $[a' \oplus b'] = [a \oplus b]$  from the compatibility of  $\equiv$  with  $\oplus$ , that is,  $[a \oplus b]$  only depends on  $[a]$  and  $[b]$ , not on particular representatives of these classes. The same considerations apply to  $\otimes$  too. ■
+**Proof** The main difficulty here is to show how  $\oplus$  and  $\otimes$  can be properly defined in the quotient. Let  $[a]$  denote the equivalence class of  $a$  ( $b \in [a] \Leftrightarrow b \equiv a \Leftrightarrow [b] = [a]$ ). Then define  $[a] \oplus [b]$  by  $[a \oplus b]$ . This definition is correct because if  $a' \in [a]$  and  $b' \in [b]$ , then  $[a' \oplus b'] = [a \oplus b]$  from the compatibility of  $\equiv$  with  $\oplus$ , that is,  $[a \oplus b]$  only depends on  $[a]$  and  $[b]$ , not on particular representatives of these classes. The same considerations apply to  $\otimes$  too. ■
 
 **Example 4.25** One special instance of a congruence is the following. Let  $\Pi$  be a homomorphism from a dioid  $\mathcal{D}$  to another dioid  $\mathcal{C}$ . We can define an equivalence relation in  $\mathcal{D}$  as follows:
 
@@ -4171,7 +4040,7 @@ Hereafter, we list a few basic notions from lattice theory, the main purpose bei
 
 **Total (partial) order:** the order is *total* if for each pair of elements  $(a, b)$ , the order relation holds true either for  $(a, b)$  or for  $(b, a)$ , or otherwise stated, if  $a$  and  $b$  are always ‘comparable’; otherwise, the order is *partial*.
 
-**Ordered set:** a set endowed with an order relation; it is sometimes useful to represent an ordered set by an undirected graph the nodes of which are the elements of the set; two nodes are connected by an arc if the corresponding elements are comparable, the greater one being higher in the diagram; the minimal number of arcs is represented, the other possible comparisons being derived by transitivity. Figure 4.1 below gives an example of such a graph called a ‘Hasse diagram’.
+**Ordered set:** a set endowed with an order relation; it is sometimes useful to represent an ordered set by an undirected graph the nodes of which are the elements of the set; two nodes are connected by an arc if the corresponding elements are comparable, the greater one being higher in the diagram; the minimal number of arcs is represented, the other possible comparisons being derived by transitivity. Figure 4.1 below gives an example of such a graph called a ‘*Hasse diagram*’.
 
 **Chain:** a totally ordered set; its Hasse diagram is ‘linear’.
 
@@ -4340,9 +4209,7 @@ Equivalences (4.7) may leave the impression that  $\oplus$  and  $\wedge$  play 
 
 $$(a \wedge b)c \leq (ac) \wedge (bc) \quad (4.8)$$
 
-(similarly for left multiplication) what we may call ‘subdistributivity’ of  $\otimes$  with respect to  $\wedge$ . The same lemma shows that distributivity holds true for chains. But this is not true
-
-in general for partially-ordered dioids. A counterexample is provided by Example 4.17 ( $\oplus$  is  $\cup$ ,  $\otimes$  is  $+$  and  $\wedge$  is  $\cap$ ). In Example 4.31 we showed that  $+$  is not distributive with respect to  $\cap$ . There are, however, situations in which distributivity of  $\otimes$  with respect to  $\wedge$  occurs for certain elements. Here is such a case.
+(similarly for left multiplication) what we may call ‘subdistributivity’ of  $\otimes$  with respect to  $\wedge$ . The same lemma shows that distributivity holds true for chains. But this is not true in general for partially-ordered dioids. A counterexample is provided by Example 4.17 ( $\oplus$  is  $\cup$ ,  $\otimes$  is  $+$  and  $\wedge$  is  $\cap$ ). In Example 4.31 we showed that  $+$  is not distributive with respect to  $\cap$ . There are, however, situations in which distributivity of  $\otimes$  with respect to  $\wedge$  occurs for certain elements. Here is such a case.
 
 **Lemma 4.36** *If  $a$  admits a left inverse  $b$  and a right inverse  $c$ , then*
 
@@ -4514,11 +4381,9 @@ $$\begin{aligned} \Pi \tilde{\oplus} \Phi : x &\mapsto \Pi(x) \wedge \Phi(x) ; \
 
 $$\forall x, y \in \overline{\mathbb{R}}^2 , \quad x \hat{\oplus} y = \begin{cases} x & \text{if } (x_1 > y_1) \text{ or } (x_1 = y_1 \text{ and } x_2 \geq y_2) ; \\ y & \text{if } (x_1 < y_1) \text{ or } (x_1 = y_1 \text{ and } x_2 \leq y_2) . \end{cases}$$
 
-The order in  $\mathcal{D}$  is the usual partial order in  $\overline{\mathbb{R}}^2$  whereas  $\mathcal{C}$  is totally ordered by the lexicographic order. Let  $\Pi : \mathcal{D} \rightarrow \mathcal{C}$  be simply the canonical bijection  $x \mapsto x$ . This is an isotone mapping since  $x \leq y$  in  $\mathcal{D}$  implies  $x \leq y$  in  $\mathcal{C}$ . However, this mapping is neither l.s.c. nor u.s.c. Figure 4.4 depicts the shape of a closed lower set generated by the point  $x = (2, 3)$  in  $\mathcal{C}$  (shaded area). It is a half-plane including the border
+The order in  $\mathcal{D}$  is the usual partial order in  $\overline{\mathbb{R}}^2$  whereas  $\mathcal{C}$  is totally ordered by the lexicographic order. Let  $\Pi : \mathcal{D} \rightarrow \mathcal{C}$  be simply the canonical bijection  $x \mapsto x$ . This is an isotone mapping since  $x \leq y$  in  $\mathcal{D}$  implies  $x \leq y$  in  $\mathcal{C}$ . However, this mapping is neither l.s.c. nor u.s.c. Figure 4.4 depicts the shape of a closed lower set generated by the point  $x = (2, 3)$  in  $\mathcal{C}$  (shaded area). It is a half-plane including the border for  $x_2 \leq 3$  but not for  $x_2 > 3$ . Since  $\Pi^{-1}$  is also the canonical bijection in  $\overline{\mathbb{R}}^2$ , the pre-image of this closed lower set is itself and it is not a closed lower set in  $\mathcal{D}$ : closed lower sets in  $\mathcal{D}$  consist of *closed* south-west orthants. Hence  $\Pi$  is not l.s.c.
 
 Figure 4.4: A closed lower set for the lexicographic order
-
-for  $x_2 \leq 3$  but not for  $x_2 > 3$ . Since  $\Pi^{-1}$  is also the canonical bijection in  $\overline{\mathbb{R}}^2$ , the pre-image of this closed lower set is itself and it is not a closed lower set in  $\mathcal{D}$ : closed lower sets in  $\mathcal{D}$  consist of *closed* south-west orthants. Hence  $\Pi$  is not l.s.c.
 
 This example is also interesting because it shows that an isotone bijection  $\Pi$  may have an inverse mapping  $\Pi^{-1}$  which is not isotone. As a matter of fact,  $x \leq y$  in  $\mathcal{C}$  does not imply the same inequality in  $\mathcal{D}$  in general. However, we leave to the reader to prove that an isotone bijection from a *totally ordered* dioid  $\mathcal{D}$  onto another dioid  $\mathcal{C}$  has an isotone inverse and, moreover, if both dioids are complete, the mapping and its inverse are continuous. ■
 
@@ -4530,9 +4395,7 @@ $$\Pi(\widehat{x}) = \Pi \left( \bigoplus_{y \in [x]} y \right) = \bigoplus_{y \
 
 **4.4.2 Elements of Residuation Theory**
 
-Residuation has to do with ‘inverting’ isotone mappings and with solving equations. Let  $\Pi$  be an isotone mapping from a dioid  $\mathcal{D}$  into another dioid  $\mathcal{C}$ . To guarantee the
-
-existence of upper and lower bounds, we assume throughout this subsection that  $\mathcal{D}$  and  $\mathcal{C}$  are complete. If  $\Pi$  is not surjective, the equation in  $x$ :  $\Pi(x) = b$  will have no solution for some values of  $b$ , and if  $\Pi$  is not injective, the same equation may have nonunique solutions. One way to always give a unique answer to this problem of equation solving is to consider the subset of so-called ‘subsolutions’, that is, values of  $x$  satisfying  $\Pi(x) \leq b$ , if this subset is nonempty, and then to take the upper bound of the subset, if it exists: it remains to be checked whether the upper bound itself is a subsolution, namely, that it is the maximum element of the subset of subsolutions, which has to do with l.s.-continuity of  $\Pi$ . In this case, this maximum element will be denoted  $\Pi^\sharp(b)$  and we have
+Residuation has to do with ‘inverting’ isotone mappings and with solving equations. Let  $\Pi$  be an isotone mapping from a dioid  $\mathcal{D}$  into another dioid  $\mathcal{C}$ . To guarantee the existence of upper and lower bounds, we assume throughout this subsection that  $\mathcal{D}$  and  $\mathcal{C}$  are complete. If  $\Pi$  is not surjective, the equation in  $x$ :  $\Pi(x) = b$  will have no solution for some values of  $b$ , and if  $\Pi$  is not injective, the same equation may have nonunique solutions. One way to always give a unique answer to this problem of equation solving is to consider the subset of so-called ‘subsolutions’, that is, values of  $x$  satisfying  $\Pi(x) \leq b$ , if this subset is nonempty, and then to take the upper bound of the subset, if it exists: it remains to be checked whether the upper bound itself is a subsolution, namely, that it is the maximum element of the subset of subsolutions, which has to do with l.s.-continuity of  $\Pi$ . In this case, this maximum element will be denoted  $\Pi^\sharp(b)$  and we have
 
 $$\Pi^\sharp(b) = \bigoplus_{\{x \mid \Pi(x) \leq b\}} x \quad \text{and} \quad \Pi(\Pi^\sharp(b)) \leq b . \quad (4.17)$$
 
@@ -4554,9 +4417,7 @@ $$\Pi^\sharp_\circ \Pi \geq I_{\mathcal{D}} \quad (\text{identity of } \mathcal{
 
 **Proof** First of all, it should be clear that the two statements in ‘2.’ above are equivalent. In the rest of the proof, we always refer to the former of these two statements.
 
-**1  $\Rightarrow$  3:** As a matter of fact,  $\forall b \in \mathcal{C}$ , there exists a greatest subsolution that we denote  $\Pi^\sharp(b)$ . It is obvious that the mapping  $\Pi^\sharp$  thus defined is isotone. Inequality (4.19) is immediate from the definition of a subsolution. Now,  $\forall x \in \mathcal{D}$ , let
-
- $b = \Pi(x)$ . Since  $x$  is a subsolution corresponding to that  $b$ , from the definition of  $\Pi^\sharp(b)$ ,  $x \leq \Pi^\sharp(b) = \Pi^\sharp_\circ \Pi(x)$ , from which (4.20) follows.
+**1  $\Rightarrow$  3:** As a matter of fact,  $\forall b \in \mathcal{C}$ , there exists a greatest subsolution that we denote  $\Pi^\sharp(b)$ . It is obvious that the mapping  $\Pi^\sharp$  thus defined is isotone. Inequality (4.19) is immediate from the definition of a subsolution. Now,  $\forall x \in \mathcal{D}$ , let $b = \Pi(x)$ . Since  $x$  is a subsolution corresponding to that  $b$ , from the definition of  $\Pi^\sharp(b)$ ,  $x \leq \Pi^\sharp(b) = \Pi^\sharp_\circ \Pi(x)$ , from which (4.20) follows.
 
 We now prove that  $\Pi^\sharp$  is u.s.c. Since  $\Pi^\sharp$  is isotone, using (4.13), for a subset  $B \subseteq \mathcal{C}$ , one has that
 
@@ -4847,7 +4708,7 @@ Table 4.1: Formulæ involving division
 | $\frac{x}{a} b \leq \frac{xb}{a}$                          | $b \frac{x}{a} \leq \frac{bx}{a}$                          | (f.12) |
 | $\frac{x}{a} \oplus b \leq \frac{x \oplus ab}{a}$          | $\frac{x}{a} \oplus b \leq \frac{x \oplus ba}{a}$          | (f.13) |
 
-For Table 4.1, we only prove the left-hand side versions of the formulæ. Formulæ (f.1) and (f.2) are consequences of the fact that  $L_a^\sharp$  is u.s.c. and isotone. Dually, Formulæ (f.14) and (f.15) result from  $T_a^\flat$  being l.s.c. and isotone. Inequalities (4.19)–(4.20) imply (f.5)–(f.6). However, if multiplication is cancellative, then  $L_a$  is injective and (see (4.27))  $a \setminus (ax) = x$  and  $x \mapsto a \setminus x$  is surjective. If  $a$  is invertible, then
+For Table 4.1, we only prove the left-hand side versions of the formulæ. Formulæ (f.1) and (f.2) are consequences of the fact that  $L_a^\sharp$  is u.s.c. and isotone. Dually, Formulæ (f.14) and (f.15) result from  $T_a^\flat$  being l.s.c. and isotone. Inequalities (4.19)–(4.20) imply (f.5)–(f.6). However, if multiplication is cancellative, then  $L_a$  is injective and (see (4.27))  $a \setminus (ax) = x$  and  $x \mapsto a \setminus x$  is surjective. If  $a$  is invertible, then $a \not \succ x = a^{-1}x$ . Dually, (4.23)–(4.24) yields
 
 Table 4.2: Formulæ involving subtraction
 
@@ -4860,8 +4721,6 @@ Table 4.2: Formulæ involving subtraction
 | $x \ominus (a \wedge b) = (x \ominus a) \oplus (x \ominus b)$                | (f.19) |
 | $ax \ominus ab \leq a(x \ominus b)$                                          | (f.20) |
 | $x = (x \wedge y) \oplus (x \ominus y)$                                      | (f.21) |
-
- $a \not \succ x = a^{-1}x$ . Dually, (4.23)–(4.24) yields
 
 $$(x \ominus a) \oplus a \leq x \quad \text{and} \quad (x \oplus a) \ominus a \leq x .$$
 
@@ -4907,11 +4766,11 @@ Likewise, (f.19) can be written  $T_{a \wedge b}^\flat(x) = T_a^\flat(x) \oplus 
 
 $$\forall a, b \in \overline{\mathbb{R}} , \quad a \ominus b = \begin{cases} a & \text{if } b < a ; \\ \varepsilon & \text{otherwise.} \end{cases}$$
 
-As for  $a \neq b$  (or  $b \not\approx a$ , which is the same since the multiplication is commutative), it is equal to  $a - b$  (conventional subtraction) whenever there is no ambiguity in this expression, that is, in all cases except when  $a = b = \varepsilon = -\infty$  and when  $a = b =$ 
-
- $T = +\infty$ . Returning to the definition of  $\not{\ell}$ , it should be clear that  $\not{\varepsilon} \notin T = T$ , which yields the rule  $\infty - \infty = +\infty$  in conventional notation.
+As for  $a \neq b$  (or  $b \not\approx a$ , which is the same since the multiplication is commutative), it is equal to  $a - b$  (conventional subtraction) whenever there is no ambiguity in this expression, that is, in all cases except when  $a = b = \varepsilon = -\infty$  and when  $a = b =$ $T = +\infty$ . Returning to the definition of  $\not{\ell}$ , it should be clear that  $\not{\varepsilon} \notin T = T$ , which yields the rule  $\infty - \infty = +\infty$  in conventional notation.
 
 Note that the conventional notation should be avoided because it may be misleading. As a matter of fact, we also have that  $T \otimes \not{\varepsilon} = \not{\varepsilon}$  (according to Axiom 4.7), which yields the rule  $\infty - \infty = -\infty$ : this seems to contradict the previous rule, at least when using conventional notation. ■
+
+**Example 4.66** In order to illustrate the operations  $\oplus$  and  $\not{\ell}$  in the case of the *commutative* dioid of Example 4.17, consider first Figure 4.5 in which  $A$  and  $B$  are two disks (respectively, transparent and grey). The subset  $C = B \oplus A$  is the smallest subset such that  $C \cup A \supseteq B$ : it is depicted in the figure which also illustrates Formula (f.16) in this particular case. Consider now Figure 4.6 in which  $A$  is a disk centered at the origin, whereas  $B$  is a square. Then,  $C = B \not{\ell} A$  is the largest subset such that  $C + A \subseteq B$ : it is the dark small square in the middle of the figure. The right-hand side of this figure illustrates Formula (f.5) (written here for *right* division and multiplication). ■
 
 Figure 4.5: The operation  $\oplus$  in  $(2^{\mathbb{R}^2}, \cup, +)$ 
 
@@ -4921,9 +4780,7 @@ We conclude this subsection by considering the problem of ‘solving’ equation
 
 $$ax \oplus b = c \tag{4.53}$$
 
-in the sense of the greatest subsolution. This amounts to computing  $\Pi^\sharp(c)$  with  $\Pi = \widehat{A}_b \circ L_a$ . Notice that, as discussed at the beginning of this subsection, we have to restrain the image of  $T_b$  to  $b \oplus \mathcal{D}$  for the mapping  $\widehat{A}_b$  to be residuated. More directly, it is
-
-obvious that the subset of subsolutions of (4.53) is nonempty if and only if  $c \geq b$ . Then  $\Pi^\sharp(c) = L_a^\sharp$  because of (4.29) and since  $\widehat{A}_b^\sharp = I_{b \oplus \mathcal{D}}$  as already discussed. We summarize this discussion in the following lemma.
+in the sense of the greatest subsolution. This amounts to computing  $\Pi^\sharp(c)$  with  $\Pi = \widehat{A}_b \circ L_a$ . Notice that, as discussed at the beginning of this subsection, we have to restrain the image of  $T_b$  to  $b \oplus \mathcal{D}$  for the mapping  $\widehat{A}_b$  to be residuated. More directly, it is obvious that the subset of subsolutions of (4.53) is nonempty if and only if  $c \geq b$ . Then  $\Pi^\sharp(c) = L_a^\sharp$  because of (4.29) and since  $\widehat{A}_b^\sharp = I_{b \oplus \mathcal{D}}$  as already discussed. We summarize this discussion in the following lemma.
 
 **Lemma 4.67** *There exists a greatest subsolution  $\widehat{x}$  to (4.53) if and only if  $b \leq c$ . Then  $\widehat{x} = a \setminus c$ .*
 
@@ -4945,7 +4802,9 @@ $$\Pi(x) \geq x , \tag{4.56}$$
 
 where  $\Pi$  is an isotone mapping from  $\mathcal{D}$  into  $\mathcal{D}$ . Observe that the notion of ‘inequality’ is somewhat redundant in complete dioids: indeed, Inequalities (4.55) and (4.56) can be written as equations, namely  $\Pi(x) \oplus x = x$  and  $\Pi(x) \wedge x = x$ , respectively.
 
-Let us again consider the operations defined by (4.15) or (4.16). We will use  $\oplus$  instead of  $\widehat{\oplus}$  and  $\wedge$  instead of  $\widetilde{\oplus}$ . Accordingly,  $\Pi \geq \Phi$  will mean  $\Pi = \Pi \oplus \Phi$ , or else  $\Phi = \Pi \wedge \Phi$  (which would not be the case if  $\wedge$  were considered as the ‘sum’);  $\Pi^k$  will denote  $\underbrace{\Pi_\circ \dots \circ \Pi}_{k \text{ times}}$  and  $\Pi^0 = I_{\mathcal{D}}$ . We introduce the following additional notation:
+Let us again consider the operations defined by (4.15) or (4.16). We will use  $\oplus$  instead of  $\widehat{\oplus}$  and  $\wedge$  instead of  $\widetilde{\oplus}$ . Accordingly,  $\Pi \geq \Phi$  will mean  $\Pi = \Pi \oplus \Phi$ , or else  $\Phi = \Pi \wedge \Phi$  (which would not be the case if  $\wedge$  were considered as the ‘sum’);  $\Pi^k$  will denote  $\prod_{i=0}^k \Pi$  and  $\Pi^0 = I_{\mathcal{D}}$ . We introduce the following additional notation:
+
+ $k$  times
 
 $$\Pi^* = \bigoplus_{k=0}^{+\infty} \Pi^k ; \quad \Pi_* = \bigwedge_{k=0}^{+\infty} \Pi^k . \tag{4.57}$$
 
@@ -5209,9 +5068,7 @@ Concrete applications of these results will be given in Chapter 6 and 5.
 
 $$x = \Pi^*(x) \Leftrightarrow x \leq \Pi^\sharp(x) \Leftrightarrow x = (\Pi^\sharp)_*(x) = (\Pi^*)^\sharp(x);$$
 
-that this subset contains  $\varepsilon$  and  $\top$ ; that it is closed for addition (but it is no longer a left multiplicative ideal, unless  $\Pi$  satisfies  $\Pi(x)y \geq \Pi(xy)$ ,  $\forall x, y$ , which is equivalent to
-
- $\Pi^\sharp(x)y \leq \Pi^\sharp(xy)$ ; that it is the image of the whole  $\mathcal{D}$  by  $\Pi^*$  and also by  $(\Pi^*)^\sharp$ . The best approximation of some  $b$  from above in  $\mathcal{D}_\Pi^\flat$  is given by  $\Pi^*(b)$ . It is the maximum representative of the equivalence class  $[b]$  of  $b$  for the equivalence relation  $\equiv^{\Pi^*}$  and the only element in  $[b] \cap \mathcal{D}_\Pi^\flat$ . Dual statements hold true for the best approximation from below given by  $(\Pi^*)^\sharp(b)$ . ■
+that this subset contains  $\varepsilon$  and  $\top$ ; that it is closed for addition (but it is no longer a left multiplicative ideal, unless  $\Pi$  satisfies  $\Pi(x)y \geq \Pi(xy)$ ,  $\forall x, y$ , which is equivalent to $\Pi^\sharp(x)y \leq \Pi^\sharp(xy)$ ; that it is the image of the whole  $\mathcal{D}$  by  $\Pi^*$  and also by  $(\Pi^*)^\sharp$ . The best approximation of some  $b$  from above in  $\mathcal{D}_\Pi^\flat$  is given by  $\Pi^*(b)$ . It is the maximum representative of the equivalence class  $[b]$  of  $b$  for the equivalence relation  $\equiv^{\Pi^*}$  and the only element in  $[b] \cap \mathcal{D}_\Pi^\flat$ . Dual statements hold true for the best approximation from below given by  $(\Pi^*)^\sharp(b)$ . ■
 
 ## 4.6 Matrix Dioids
 
@@ -5307,9 +5164,7 @@ since  $A \setminus \cdot$  is isotone. But the last term is also equal to  $x \
 
 Starting from a ‘scalar’ dioid  $\mathcal{D}$ , we can consider the set of formal polynomials and power series in one or several variables with coefficients in  $\mathcal{D}$ . If several variables are involved (e.g.  $z_1$  and  $z_2$ ), we only consider the situation of *commutative* variables (e.g.  $z_1z_2$  and  $z_2z_1$  are considered to be the same object). Exponents  $k_i$  of  $z_i$  can be taken in  $\mathbb{N}$  or in  $\mathbb{Z}$ : in the latter case, one usually speaks of ‘Laurent series’.
 
-**Definition 4.86 (Formal power series)** A formal power series in  $p$  (commutative) variables with coefficients in  $\mathcal{D}$  is a mapping  $f$  from  $\mathbb{N}^p$  or  $\mathbb{Z}^p$  into  $\mathcal{D}$ :  $\forall k = (k_1, \dots, k_p)$ 
-
- $\in \mathbb{N}^p$  or  $\mathbb{Z}^p$ ,  $f(k)$  represents the coefficient of  $z_1^{k_1} \dots z_p^{k_p}$ . Another equivalent representation is
+**Definition 4.86 (Formal power series)** A formal power series in  $p$  (commutative) variables with coefficients in  $\mathcal{D}$  is a mapping  $f$  from  $\mathbb{N}^p$  or  $\mathbb{Z}^p$  into  $\mathcal{D}$ :  $\forall k = (k_1, \dots, k_p)$ $\in \mathbb{N}^p$  or  $\mathbb{Z}^p$ ,  $f(k)$  represents the coefficient of  $z_1^{k_1} \dots z_p^{k_p}$ . Another equivalent representation is
 
 $$f = \bigoplus_{k \in \mathbb{N}^p \text{ or } \mathbb{Z}^p} f(k_1, \dots, k_p) z_1^{k_1} \dots z_p^{k_p} . \quad (4.84)$$
 
@@ -5425,9 +5280,7 @@ $$\begin{aligned} \bigoplus_k g(k) z^k &= \frac{\bigoplus_n \frac{h(n) z^n}{f(m)
 
 **4.7.3 Polynomial Matrices**
 
-Since  $\mathcal{D}[z_1, \dots, z_p]$  is a dioid, we may consider square  $n \times n$  matrices with entries in this dioid: this is the dioid  $(\mathcal{D}[z_1, \dots, z_p])^{n \times n}$ . Here, we just want to return to the
-
-interpretation of such matrices in terms of precedence graphs, and discuss the issue of ‘path or circuit of maximum weight’ through an example.
+Since  $\mathcal{D}[z_1, \dots, z_p]$  is a dioid, we may consider square  $n \times n$  matrices with entries in this dioid: this is the dioid  $(\mathcal{D}[z_1, \dots, z_p])^{n \times n}$ . Here, we just want to return to the interpretation of such matrices in terms of precedence graphs, and discuss the issue of ‘path or circuit of maximum weight’ through an example.
 
 **Example 4.97** Suppose  $\mathcal{D}$  is the dioid of Example 4.12 and let  $p = 1$  and  $n = 2$ . Consider the matrix
 
@@ -5439,13 +5292,9 @@ Figure 4.7: A graph representation of a polynomial matrix
 
 $$A^2 = \begin{pmatrix} 3 \oplus 3z \oplus z^2 & e \oplus 2z \oplus 2z^2 \\ 3 \oplus 5z \oplus 2z^2 & 3 \oplus 3z \oplus 4z^2 \end{pmatrix}.$$
 
-The term  $(A^2)_{22} = 3 \oplus 3z \oplus 4z^2$  gives the upper bound of weights of circuits of length 2 passing through node 2. But *no* circuit of length 2 corresponds to this weight in Figure 4.7. This is due to the fact that  $\mathcal{D}[z_1, \dots, z_p]$  is only partially ordered. To figure out what happens, one may adopt the alternative representation shown in Figure 4.8, which amounts to viewing  $A$  as being equal to the sum  $B \oplus C$  of two matrices with *monomial*
+The term  $(A^2)_{22} = 3 \oplus 3z \oplus 4z^2$  gives the upper bound of weights of circuits of length 2 passing through node 2. But *no* circuit of length 2 corresponds to this weight in Figure 4.7. This is due to the fact that  $\mathcal{D}[z_1, \dots, z_p]$  is only partially ordered. To figure out what happens, one may adopt the alternative representation shown in Figure 4.8, which amounts to viewing  $A$  as being equal to the sum  $B \oplus C$  of two matrices with *monomial* entries (according to the rule of parallel composition of graphs explained in §2.3.1—the pair  $(B, C)$  is of course not uniquely defined). The advantage is that monomials of the same degree can always be compared. It is then seen that the monomial 3 of  $(A^2)_{22}$  is obtained by going from node 2 to node 1 using the arc weighted 3 and coming back using the arc weighted  $e$ ; the monomial  $3z$  of  $(A^2)_{22}$  is obtained by going from node 2 to node 1 using the arc weighted 3 and coming back using the arc weighted  $z$ ; finally, the monomial  $4z^2$  is obtained by using the loop weighted  $2z$  twice.
 
 Figure 4.8: Another graph representation of the same matrix
-
-entries (according to the rule of parallel composition of graphs explained in §2.3.1—the pair  $(B, C)$  is of course not uniquely defined). The advantage is that monomials of the same degree can always be compared. It is then seen that the monomial 3 of  $(A^2)_{22}$  is obtained by going from node 2 to node 1 using the arc weighted 3 and coming back using the arc weighted  $e$ ; the monomial  $3z$  of  $(A^2)_{22}$  is obtained by going from node 2
-
-to node 1 using the arc weighted 3 and coming back using the arc weighted  $z$ ; finally, the monomial  $4z^2$  is obtained by using the loop weighted  $2z$  twice.
 
 Therefore, each entry of  $A^2$  can always be interpreted as the weight of a path or a circuit made up of arcs belonging to either  $\mathcal{G}(B)$  or  $\mathcal{G}(C)$ . ■
 
@@ -5501,9 +5350,7 @@ Another path to solve the system is to first get  $x_{21}$  and  $x_{22}$  from 
 
 $$(a_{21} a_{11}^* a_{12} \oplus a_{22})^* = a_{22}^* \oplus a_{22}^* a_{21} (a_{12} a_{22}^* a_{21} \oplus a_{11})^* a_{12} a_{22}^*. \quad (4.105)$$
 
-**Proof of Lemma 4.100** The sums and products of matrices in  $\mathcal{T}^{n \times n}$  belong to  $(\mathcal{T}^*)^{n \times n}$ . To prove that  $(\mathcal{T}^{n \times n})^*$  is included in  $(\mathcal{T}^*)^{n \times n}$ , it remains to be proved that one stays
-
-in  $(T^*)^{n \times n}$  when performing star operations over elements of  $T^{n \times n}$ . This is done by induction over the dimension  $n$ . The statement holds true for  $n = 1$ . Assuming it holds true up to some  $n - 1$ , let us prove it is also true for  $n$ . It suffices to consider a partitioning of an element of  $T^{n \times n}$  into blocks as in (4.99) such that  $a_{11}$  is  $(n - 1) \times (n - 1)$ -dimensional. By inspection of (4.100), and by using the induction assumption, the proof is easily completed. ■
+**Proof of Lemma 4.100** The sums and products of matrices in  $\mathcal{T}^{n \times n}$  belong to  $(\mathcal{T}^*)^{n \times n}$ . To prove that  $(\mathcal{T}^{n \times n})^*$  is included in  $(\mathcal{T}^*)^{n \times n}$ , it remains to be proved that one stays in  $(T^*)^{n \times n}$  when performing star operations over elements of  $T^{n \times n}$ . This is done by induction over the dimension  $n$ . The statement holds true for  $n = 1$ . Assuming it holds true up to some  $n - 1$ , let us prove it is also true for  $n$ . It suffices to consider a partitioning of an element of  $T^{n \times n}$  into blocks as in (4.99) such that  $a_{11}$  is  $(n - 1) \times (n - 1)$ -dimensional. By inspection of (4.100), and by using the induction assumption, the proof is easily completed. ■
 
 ### 4.8.2 Rational Representations
 
@@ -5547,9 +5394,7 @@ with entries  $x_i \in \mathcal{T}^*$ . Every  $x_i$  has a  $(\mathcal{B}, \mat
 
 $$\begin{aligned} X &= \begin{pmatrix} c_{x_1} A_{x_1}^* b_{x_1} & c_{x_2} A_{x_2}^* b_{x_2} \\ c_{x_3} A_{x_3}^* b_{x_3} & c_{x_4} A_{x_4}^* b_{x_4} \end{pmatrix} \\ &= \begin{pmatrix} c_{x_1} & c_{x_2} & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & c_{x_3} & c_{x_4} \end{pmatrix} \begin{pmatrix} A_{x_1} & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & A_{x_2} & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & A_{x_3} & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & A_{x_4} \end{pmatrix}^* \begin{pmatrix} b_{x_1} & \varepsilon \\ \varepsilon & b_{x_2} \\ b_{x_3} & \varepsilon \\ \varepsilon & b_{x_4} \end{pmatrix}. \end{aligned}$$
 
-The inner dimension is  $\sum_{i=1}^4 n_i$ , but it can be artificially augmented to the next multiple of 2 (and more generally of  $n$ ) by adding enough rows and columns with entries equal to  $\varepsilon$  in the matrices. Then, since the outer dimension is 2 and the inner dimension
-
-is now a multiple of 2, by appropriately partitioning these matrices in  $2 \times 2$  blocks, one may consider this representation as a  $(\mathcal{B}^{2 \times 2}, \mathcal{C}^{2 \times 2})$ -representation. Application of Theorem 4.102 in the dioid  $\mathcal{D}^{2 \times 2}$  proves that  $X$  belongs to  $(\mathcal{T}^{2 \times 2})^*$ . ■
+The inner dimension is  $\sum_{i=1}^4 n_i$ , but it can be artificially augmented to the next multiple of 2 (and more generally of  $n$ ) by adding enough rows and columns with entries equal to  $\varepsilon$  in the matrices. Then, since the outer dimension is 2 and the inner dimension is now a multiple of 2, by appropriately partitioning these matrices in  $2 \times 2$  blocks, one may consider this representation as a  $(\mathcal{B}^{2 \times 2}, \mathcal{C}^{2 \times 2})$ -representation. Application of Theorem 4.102 in the dioid  $\mathcal{D}^{2 \times 2}$  proves that  $X$  belongs to  $(\mathcal{T}^{2 \times 2})^*$ . ■
 
 ### 4.8.3 Yet Other Rational Representations
 
@@ -5603,35 +5448,35 @@ What we are going to discuss here is the possibility, in the context of commutat
 
 **Lemma 4.107** *Let  $\mathcal{D}$  be a complete commutative dioid, then*
 
-$$\forall a, b \in \mathcal{D} , \quad (a \oplus b)^* = a^* b^* . \quad (4.109)$$
+$$\forall a, b \in \mathcal{D} , \quad (a \oplus b)^* = a^*b^* . \quad (4.109)$$
 
-**Proof** One way to prove this is by direct calculations, starting from the very definition of the left-hand side above, and reducing it to the right-hand side using commutativity. Alternatively, one may start from (4.107) (for scalars) and remark that  $(a \oplus b)^* = (b^* a)^* b^* = (b^* a^*)^* b^* = a^* (b^*)^2 = a^* b^*$  when commutativity holds true.
+**Proof** One way to prove this is by direct calculations, starting from the very definition of the left-hand side above, and reducing it to the right-hand side using commutativity. Alternatively, one may start from (4.107) (for scalars) and remark that  $(a \oplus b)^* = (b^*a)^*b^* = (b^*a^*)b^* = a^*(b^*)^2 = a^*b^*$  when commutativity holds true.
 
-A third, maybe more involved, but interesting, argument is based on considering an equation like (4.54) with  $\Pi(x) = ax \oplus xb \oplus c$ . With or without commutativity, the least solution  $\Pi^*(\varepsilon)$  is easily proved to be equal to  $a^* c b^*$ . But, with commutativity, the same equation can be written  $x = (a \oplus b)x \oplus c$ , the least solution of which is  $(a \oplus b)^* c$ . Setting  $c = e$ , we obtain the identity (4.109). ■
+A third, maybe more involved, but interesting, argument is based on considering an equation like (4.54) with  $\Pi(x) = ax \oplus xb \oplus c$ . With or without commutativity, the least solution  $\Pi^*(\varepsilon)$  is easily proved to be equal to  $a^*cb^*$ . But, with commutativity, the same equation can be written  $x = (a \oplus b)x \oplus c$ , the least solution of which is  $(a \oplus b)^*c$ . Setting  $c = e$ , we obtain the identity (4.109). ■
 
 With this formula at hand, (4.100) can be given a new useful form, at least when  $a_{22}$  is a scalar (i.e. a  $1 \times 1$  block).
 
 **Lemma 4.108** *In a commutative dioid, for a matrix a partitioned into four blocks as in (4.99), where  $a_{22}$  is  $1 \times 1$ , and  $a_{12}$  and  $a_{21}$  are respectively column and row vectors, then  $a^*$  is equal to*
 
-$$\begin{pmatrix} a_{11}^*(e \oplus a_{22}^* a_{12} a_{21}(a_{11} \oplus a_{12} a_{21})^*) & a_{22}^*(a_{11} \oplus a_{12} a_{21})^* a_{12} \\ a_{22}^* a_{21}(a_{11} \oplus a_{12} a_{21})^* & a_{22}^*(e \oplus a_{21}(a_{11} \oplus a_{12} a_{21})^* a_{12}) \end{pmatrix}. \quad (4.110)$$
+$$\begin{pmatrix} a_{11}^*(e \oplus a_{22}^*a_{12}a_{21}(a_{11} \oplus a_{12}a_{21})^*) & a_{22}^*(a_{11} \oplus a_{12}a_{21})^*a_{12} \\ a_{22}^*a_{21}(a_{11} \oplus a_{12}a_{21})^* & a_{22}^*(e \oplus a_{21}(a_{11} \oplus a_{12}a_{21})^*a_{12}) \end{pmatrix}. \quad (4.110)$$
 
-**Proof** Since  $a_{22}$  and  $a_{21} a_{11}^* a_{12}$  are scalars, using (4.109), one obtains
+**Proof** Since  $a_{22}$  and  $a_{21}a_{11}^*a_{12}$  are scalars, using (4.109), one obtains
 
-$$(a_{21} a_{11}^* a_{12} \oplus a_{22})^* = (a_{21} a_{11}^* a_{12})^* a_{22}^* .$$
+$$(a_{21}a_{11}^*a_{12} \oplus a_{22})^* = (a_{21}a_{11}^*a_{12})^*a_{22}^* .$$
 
 Moreover, from (4.105) with  $a_{22} = \varepsilon$ , we find that
 
-$$(a_{21} a_{11}^* a_{12})^* = e \oplus a_{21}(a_{11} \oplus a_{12} a_{21})^* a_{12} .$$
+$$(a_{21}a_{11}^*a_{12})^* = e \oplus a_{21}(a_{11} \oplus a_{12}a_{21})^*a_{12} .$$
 
 Therefore
 
-$$(a_{21} a_{11}^* a_{12} \oplus a_{22})^* = a_{22}^* \oplus a_{22}^* a_{21}(a_{11} \oplus a_{12} a_{21})^* a_{12} .$$
+$$(a_{21}a_{11}^*a_{12} \oplus a_{22})^* = a_{22}^* \oplus a_{22}^*a_{21}(a_{11} \oplus a_{12}a_{21})^*a_{12} .$$
 
 These are the lower right-hand blocks of (4.100) and (4.110), respectively.
 
-Consider now the upper right-hand block of (4.100) which is equal (see (4.100)) to the lower right-hand block premultiplied by  $a_{11}^* a_{12}$ . Using (4.108),
+Consider now the upper right-hand block of (4.100) which is equal (see (4.100)) to the lower right-hand block premultiplied by  $a_{11}^*a_{12}$ . Using (4.108),
 
-$$\begin{aligned} a_{11}^* a_{12}(a_{21} a_{11}^* a_{12} \oplus u)^* &= a_{22}^* a_{11}^* a_{12} (e \oplus a_{21}(a_{11} \oplus a_{12} a_{21})^* a_{12}) \\ &= a_{22}^* a_{11}^* a_{12} (e \oplus a_{21} a_{11}^* (a_{12} a_{21} a_{11}^*)^* a_{12}) \\ &= a_{22}^* a_{11}^* (e \oplus (a_{12} a_{21} a_{11}^*)^+) a_{12} \\ &= a_{22}^* a_{11}^* (a_{12} a_{21} a_{11}^*)^* a_{12} \\ &= a_{22}^* (a_{11}^* \oplus a_{12} a_{21})^* a_{12} . \end{aligned}$$
+$$\begin{aligned} a_{11}^*a_{12}(a_{21}a_{11}^*a_{12} \oplus u)^* &= a_{22}^*a_{11}^*a_{12} (e \oplus a_{21}(a_{11} \oplus a_{12}a_{21})^*a_{12}) \\ &= a_{22}^*a_{11}^*a_{12} (e \oplus a_{21}a_{11}^*(a_{12}a_{21}a_{11}^*)^*a_{12}) \\ &= a_{22}^*a_{11}^* (e \oplus (a_{12}a_{21}a_{11}^*)^+) a_{12} \\ &= a_{22}^*a_{11}^*(a_{12}a_{21}a_{11}^*)^*a_{12} \\ &= a_{22}^*(a_{11}^* \oplus a_{12}a_{21})^*a_{12} . \end{aligned}$$
 
 Similar calculations yield the left-hand blocks of (4.110). ■
 
@@ -5710,7 +5555,7 @@ The mapping  $k \mapsto d(k)$  is called the *dater* associated with the type of
 In conventional system theory, a ‘time-domain’ description is rather used. For event graphs, this description involves variables  $c(t)$  such that:
 
 - •  $t$  has the usual meaning of time (either in a continuous or in a discrete domain);
-- •  $c(t)$  is the number<sup>1</sup> of the last event of the considered type which happens before or at time  $t$ .
+- •  $c(t)$  is the number[^1c] of the last event of the considered type which happens before or at time  $t$ .
 
 In fact, there is a discrepancy between the definitions of daters and counters. To each  $k$ , at least from a certain  $k_0$  (the initial value of the numbering process) to a certain  $k_1$  which can be infinite, corresponds a unique  $d(k)$  which is well defined. On the contrary, for any  $t$ , it may be that no event takes place at  $t$ , a single event happens at  $t$ , or several events occur simultaneously at  $t$ . Consequently, the definition of  $c(t)$  adopted above is just one among several possible definitions. A purpose of this chapter is to discuss two ‘canonical’ definitions and their relationship with daters. In any case, the mapping  $t \mapsto c(t)$ , defined over the whole time domain, will be called a *counter*. The appropriate dioid algebra of counters turns out to be  $\mathbb{Z}_{\min}$  (see e.g. Example 2.48). In order to enhance the symmetry between counter and dater descriptions, from now on in this chapter, time will be discrete. Then, the  $\delta$ -transform of  $c(\cdot)$  is classically defined as the formal power series  $\bigoplus_{t \in \mathbb{Z}} c(t)\delta^t$  with coefficients in  $\mathbb{Z}_{\min}$ .
 
@@ -5722,15 +5567,11 @@ Section 5.6 addresses the issue of obtaining equations for ‘dual’ systems. W
 
 Section 5.7 discusses the equivalence of three notions related to transfer functions, namely rationality, periodicity and realizability. Finally, §5.8 studies the response of rational systems to some periodic inputs which are shown to be eigenfunctions of rational transfer functions (in the same way as sine functions are eigenfunctions in conventional system theory). The notions of phase shift, amplification gain and Black plots can then be demonstrated for timed event graphs.
 
-<sup>1</sup>In French, ‘numéro’ rather than ‘nombre’, the former being a numerical label assigned to each event.
-
 ## 5.2 A Comparison Between Counter and Dater Descriptions
 
-We consider the simple example of Figure 5.1 and we compare the equations obtained
+We consider the simple example of Figure 5.1 and we compare the equations obtained for daters and counters.
 
 Figure 5.1: An event graph
-
-for daters and counters.
 
 Bars in places indicate the holding times of these places (in time units). Each transition receives a name (indicated in the figure) and this name is also that of the descriptive variable attached to this transition, be it a dater or a counter. The name of the argument, either  $k$  or  $t$ , will indicate whether we are dealing with a dater or with a counter description. It should also be remembered that the symbol ' $\oplus$ ' has a different meaning in each context: it stands for the max operation when used in conjunction with daters, and for the min operation in conjunction with counters.
 
@@ -5796,11 +5637,16 @@ These discrepancies and dissymmetries are not very satisfactory and we could fur
 
 Some substitutions yield the following equivalent descriptions:
 
+**Before firing**
+
 $$\begin{aligned}
- &\text{Before firing} \\
  \begin{pmatrix} x_1(k) \\ x_2(k) \end{pmatrix} &= \begin{pmatrix} 1 & e \\ 1 & e \end{pmatrix} \begin{pmatrix} x_1(k-1) \\ x_2(k-1) \end{pmatrix} \oplus \begin{pmatrix} \varepsilon \\ e \end{pmatrix} u(k) , \\
- y(k) &= \begin{pmatrix} \varepsilon & e \end{pmatrix} \begin{pmatrix} x_1(k) \\ x_2(k) \end{pmatrix} , \\
- &\text{After firing} \\
+ y(k) &= \begin{pmatrix} \varepsilon & e \end{pmatrix} \begin{pmatrix} x_1(k) \\ x_2(k) \end{pmatrix} ,
+ \end{aligned}$$
+
+**After firing**
+
+$$\begin{aligned}
  \begin{pmatrix} \xi_1(k) \\ \xi_2(k) \end{pmatrix} &= \begin{pmatrix} 1 & \varepsilon \\ e & \varepsilon \end{pmatrix} \begin{pmatrix} \xi_1(k-1) \\ \xi_2(k-1) \end{pmatrix} \oplus \begin{pmatrix} e \\ e \end{pmatrix} u(k) , \\
  y(k) &= \begin{pmatrix} \varepsilon & e \end{pmatrix} \begin{pmatrix} \xi_1(k) \\ \xi_2(k) \end{pmatrix} .
  \end{aligned}$$
@@ -5837,9 +5683,7 @@ which are just the synthesis of (5.3) and (5.4). However, this requires an algeb
 
 Recall that with each type of event is associated a numbering mechanism which assigns a number to each event of this type in the order of these events taking place, starting from an initial finite (but possibly negative) value  $k_0 \in \mathbb{Z}$ . We also consider a special type of event which corresponds to ticks of an absolute clock. These ticks are also numbered in increasing order, starting from an initial value  $t_0 \in \mathbb{Z}$  (the origin of time). At each event of a given type, the current clock value is instantaneously read and the pair (event number, clock value) is saved. The dater associated with a type of event is just the mapping from  $\mathbb{Z}$  into  $\mathbb{Z}$  the graph of which is the set of all such pairs.
 
-Obviously, daters are nondecreasing functions, but they may not be strictly increasing since several events of the same type may occur simultaneously. We use  $d$  as a generic notation for a dater. Strictly speaking, the function  $d$  is defined over an interval of  $\mathbb{Z}$  possibly extending to infinity to the right (if events of the same type occur infinitely often), and, wherever it is defined,  $d$  assumes finite, but a priori unbounded values in  $\mathbb{Z}$ . Indeed, in order to extend the definition of  $d$  to the whole domain  $\mathbb{Z}$ , it is
-
-convenient to assume that the range set is  $\overline{\mathbb{Z}} \stackrel{\text{def}}{=} \mathbb{Z} \cup \{-\infty\} \cup \{+\infty\}$ . The convention is that
+Obviously, daters are nondecreasing functions, but they may not be strictly increasing since several events of the same type may occur simultaneously. We use  $d$  as a generic notation for a dater. Strictly speaking, the function  $d$  is defined over an interval of  $\mathbb{Z}$  possibly extending to infinity to the right (if events of the same type occur infinitely often), and, wherever it is defined,  $d$  assumes finite, but a priori unbounded values in  $\mathbb{Z}$ . Indeed, in order to extend the definition of  $d$  to the whole domain  $\mathbb{Z}$ , it is convenient to assume that the range set is  $\overline{\mathbb{Z}} \stackrel{\text{def}}{=} \mathbb{Z} \cup \{-\infty\} \cup \{+\infty\}$ . The convention is that
 
 $$d(k) = \begin{cases} -\infty & \text{if } k < k_0 \text{ (the initial value of the numbering);} \\ +\infty & \text{if the } k\text{-th event of the considered type never took place;} \\ \text{any finite value} & \text{otherwise.} \end{cases}$$
 
@@ -5907,7 +5751,7 @@ $$\hat{\varepsilon}(k) = \begin{cases} -\infty & \text{if } k < +\infty ; \\ +\i
 
 A convenient way to manipulate daters is to encode them using their  $\gamma$ -transforms. This yields formal power series with coefficients in  $\overline{\mathbb{Z}}_{\max}$ . As for exponents, owing to the last observation in Remark 5.4, we may restrict them to belong to  $\mathbb{Z}$ . For a dater  $d$ ,  $D$  will denote its  $\gamma$ -transform and we have
 
-$$D = \bigoplus_{k \in \mathbb{Z}} d(k) \gamma^k .$$
+$$D = \bigoplus_{k \in \mathbb{Z}} d(k)\gamma^k .$$
 
 As is usual, if some monomial  $\gamma^k$  is missing in the explicit expression of some  $D$ , this just means that the corresponding coefficient is ‘zero’, that is, it is equal to  $\varepsilon$ .
 
@@ -5967,15 +5811,11 @@ The mapping  $\mathcal{I}^\sharp$  which associates with  $F \in \overline{\math
 
 **Remark 5.10** Because of (5.13) and of Lemma 4.77, statement 2, it should be clear that  $\mathcal{D}[[\gamma]]$  is a multiplicative ideal and that
 
-$$\forall F, G \in \overline{\mathbb{Z}}_{\max}[[\gamma]] \ , \quad \overline{F \otimes G} = \widehat{F \otimes \widehat{G}} = F \otimes \widehat{G} = F \otimes G \ . \quad \blacksquare$$
+$$\forall F, G \in \overline{\mathbb{Z}}_{\max}[[\gamma]] \ , \quad \overline{F \otimes G} = \widehat{F \otimes G} = F \otimes \widehat{G} = F \otimes G \ . \quad \blacksquare$$
 
-Figure 5.4 explains how to geometrically construct the graph of the mapping  $k \mapsto$ 
+Figure 5.4 explains how to geometrically construct the graph of the mapping  $k \mapsto$ $\widehat{f}(k)$  associated with the power series  $\widehat{F}$  for a given  $F$  (represented by the graph of  $k \mapsto f(k)$ ): to each point of this discrete graph is attached a ‘horizontal half line’ extending to the right (corresponding to the multiplication by  $\gamma^*$ ) and then, the graph of  $\hat{f}$  is obtained as the ‘upper hull’ of this set of half lines. Of course, when we speak of ‘lines’, only the trace of those lines over  $\mathbb{Z}^2$  is significant.
 
 Figure 5.4: Featuring the construction of  $\gamma^* F$ 
-
- $\widehat{f}(k)$  associated with the power series  $\widehat{F}$  for a given  $F$  (represented by the graph of  $k \mapsto f(k)$ ): to each point of this discrete graph is attached a ‘horizontal half line’ extending to the right (corresponding to the multiplication by  $\gamma^*$ ) and then, the graph
-
-of  $\hat{f}$  is obtained as the ‘upper hull’ of this set of half lines. Of course, when we speak of ‘lines’, only the trace of those lines over  $\mathbb{Z}^2$  is significant.
 
 The practical consequence of the preceding results is that an element of  $\mathcal{D}[[\gamma]]$  can be viewed as a particular representative (indeed the maximum one) of an equivalence class of elements of  $\overline{\mathbb{Z}}_{\max}[[\gamma]]$  for the equivalence relation
 
@@ -6017,11 +5857,9 @@ $$\tilde{F} = F \ominus \gamma^+ F \quad (5.18)$$
 2. 2.  $\text{val}(\tilde{F}) = \text{val}(F)$ ;
 3. 3.  $\lim_{k \rightarrow -\infty} f(k) = \varepsilon$ .
 
-Before giving a proof, let us consider Figure 5.5 which illustrates how  $\tilde{F}$  is obtained in practice using a geometric construction of  $\gamma^* F \ominus \gamma^+ F$ : the black graph represents
+Before giving a proof, let us consider Figure 5.5 which illustrates how  $\tilde{F}$  is obtained in practice using a geometric construction of  $\gamma^* F \ominus \gamma^+ F$ : the black graph represents $\gamma^* F$  (a nondecreasing mapping from  $\mathbb{Z}$  to  $\overline{\mathbb{Z}}$ ); the grey graph represents  $\gamma^+ F$  and is obtained from the previous one by a unit shift along the  $x$ -axis; finally, only the coefficients corresponding to points where the black graph differs from the grey graph are nonzero coefficients of  $\tilde{F}$ .
 
 Figure 5.5: Featuring the construction of  $\gamma^* F \ominus \gamma^+ F$ 
-
- $\gamma^* F$  (a nondecreasing mapping from  $\mathbb{Z}$  to  $\overline{\mathbb{Z}}$ ); the grey graph represents  $\gamma^+ F$  and is obtained from the previous one by a unit shift along the  $x$ -axis; finally, only the coefficients corresponding to points where the black graph differs from the grey graph are nonzero coefficients of  $\tilde{F}$ .
 
 **Proof of Theorem 5.12** First, we have that
 
@@ -6037,7 +5875,14 @@ The former expression shows that  $\tilde{F}$  depends only on the equivalence c
 
 **3 ⇒ 1** Statement 1 is equivalent to the fact that  $A = B$  with  $A \stackrel{\text{def}}{=} \gamma^* \tilde{F}$  and  $B \stackrel{\text{def}}{=} \gamma^* F$ , which is also equivalent to the fact that  $B \ominus A = \varepsilon$  because  $\tilde{F} \leq F$  and thus  $A \leq B$ . From (5.17), we have that  $A = \gamma A \oplus \tilde{F}$  and  $B = \gamma B \oplus F$ . With the help of Formula (f.16) of Table 4.2, we have that  $B = \gamma B \oplus (F \ominus \gamma B) = \gamma B \oplus \tilde{F}$ . Moreover,
 
-$$\begin{aligned} B \ominus A &= (\gamma B \oplus \tilde{F}) \ominus (\gamma A \oplus \tilde{F}) \\ &= (\gamma B \ominus (\gamma A \oplus \tilde{F})) \oplus (\tilde{F} \ominus (\gamma A \oplus \tilde{F})) \quad \text{using (f.14),} \\ &= \gamma B \ominus (\gamma A \oplus \tilde{F}) \quad \text{since } \tilde{F} \ominus (\gamma A \oplus \tilde{F}) = \varepsilon, \\ &= (\gamma B \ominus \gamma A) \ominus \tilde{F} \quad \text{using (f.18),} \\ &\leq \gamma(B \ominus A) \ominus \tilde{F} \quad \text{using (f.20),} \\ &\leq \gamma(B \ominus A) \quad \text{(obvious).} \end{aligned}$$
+$$\begin{aligned}
+ B \ominus A &= (\gamma B \oplus \tilde{F}) \ominus (\gamma A \oplus \tilde{F}) \\
+ &= (\gamma B \ominus (\gamma A \oplus \tilde{F})) \oplus (\tilde{F} \ominus (\gamma A \oplus \tilde{F})) \quad \text{using (f.14),} \\
+ &= \gamma B \ominus (\gamma A \oplus \tilde{F}) \quad \text{since } \tilde{F} \ominus (\gamma A \oplus \tilde{F}) = \varepsilon, \\
+ &= (\gamma B \ominus \gamma A) \ominus \tilde{F} \quad \text{using (f.18),} \\
+ &\leq \gamma(B \ominus A) \ominus \tilde{F} \quad \text{using (f.20),} \\
+ &\leq \gamma(B \ominus A) \quad \text{(obvious).}
+ \end{aligned}$$
 
 It follows that  $X \stackrel{\text{def}}{=} B \ominus A$  satisfies  $X \leq \gamma X$  which means that  $x(\cdot) = b(\cdot) \ominus a(\cdot)$  is *nonincreasing*. In addition, for all  $k$ ,
 
@@ -6069,9 +5914,7 @@ $$S \otimes S' \stackrel{\text{def}}{=} S + S' = \{t + t' \mid t \in J_S, t' \in
 
 then the product of the series associated with  $S$  and  $S'$  is the series associated with  $S \otimes S'$ . The identity element consists of the subset  $\{0\}$ , and is represented by the series  $\delta^0$  also denoted  $e$ .
 
-The mapping (5.20) is an isomorphism between the two complete dioids  $(2^{\mathbb{Z}}, \cup, +)$  and  $\mathbb{B}[[\delta]]$ . The subset  $\mathcal{L}$  of  $2^{\mathbb{Z}}$  is mapped to some subset of  $\mathbb{B}[[\delta]]$  which we are going to characterize. Note first that  $\delta$  is the series representing the subset  $\{1\}$ , and ‘multiplying
-
-by  $\delta'$  amounts to shifting a subset to the right by one (later on,  $\delta$  will be called a ‘backward shift operator in timing’ or ‘in the time domain’ for reasons akin to those put forward in Remark 5.6). Then, a half line  $L \in \mathcal{L}$  is a subset characterized by the fact that it is included in its own image obtained by translation to the right: in terms of associated series, and keeping the same letter to denote the half line and its coding series, this means that  $L \leq \delta L$  or
+The mapping (5.20) is an isomorphism between the two complete dioids  $(2^{\mathbb{Z}}, \cup, +)$  and  $\mathbb{B}[[\delta]]$ . The subset  $\mathcal{L}$  of  $2^{\mathbb{Z}}$  is mapped to some subset of  $\mathbb{B}[[\delta]]$  which we are going to characterize. Note first that  $\delta$  is the series representing the subset  $\{1\}$ , and ‘multiplying by  $\delta'$  amounts to shifting a subset to the right by one (later on,  $\delta$  will be called a ‘backward shift operator in timing’ or ‘in the time domain’ for reasons akin to those put forward in Remark 5.6). Then, a half line  $L \in \mathcal{L}$  is a subset characterized by the fact that it is included in its own image obtained by translation to the right: in terms of associated series, and keeping the same letter to denote the half line and its coding series, this means that  $L \leq \delta L$  or
 
 $$L \geq \delta^{-1}L . \quad (5.21)$$
 
@@ -6109,11 +5952,9 @@ From an algebraic point of view,  $\mathbb{B}[[\gamma, \delta]]$  is also isomor
 
 **Lemma 5.15** *The dioids  $(\delta^{-1})^* \mathbb{B}[[\gamma, \delta]]$  and  $\overline{\mathbb{Z}}_{\text{max}}[[\gamma]]$  are isomorphic.*
 
-Geometrically, if one starts from a collection of points in  $\mathbb{Z}^2$  (coded by an element of  $\mathbb{B}[[\gamma, \delta]]$  as indicated by (5.24)), the quotient by (5.22) corresponds to ‘hanging a vertical half line’ (extending downwards) at each point as shown in Figure 5.6. This operation is the counterpart of the isomorphism described in §5.4.1 which associates a half line extending to the left with each number of  $\overline{\mathbb{Z}}_{\text{max}}$  (but now  $\overline{\mathbb{Z}}_{\text{max}}$  is disposed vertically along the  $y$ -axis). All the subsets of  $\mathbb{Z}^2$  yielding the same collection of points under this transformation are equivalent. We obtain the geometric representation of an element of  $((\delta^{-1})^* \mathbb{B}[[\delta]])[[\gamma]]$  (in fact, a maximum representative of an equivalence
+Geometrically, if one starts from a collection of points in  $\mathbb{Z}^2$  (coded by an element of  $\mathbb{B}[[\gamma, \delta]]$  as indicated by (5.24)), the quotient by (5.22) corresponds to ‘hanging a vertical half line’ (extending downwards) at each point as shown in Figure 5.6. This operation is the counterpart of the isomorphism described in §5.4.1 which associates a half line extending to the left with each number of  $\overline{\mathbb{Z}}_{\text{max}}$  (but now  $\overline{\mathbb{Z}}_{\text{max}}$  is disposed vertically along the  $y$ -axis). All the subsets of  $\mathbb{Z}^2$  yielding the same collection of points under this transformation are equivalent. We obtain the geometric representation of an element of  $((\delta^{-1})^* \mathbb{B}[[\delta]])[[\gamma]]$  (in fact, a maximum representative of an equivalence class). Since  $((\delta^{-1})^*\mathbb{B}[[\delta]])[[\gamma]]$  is isomorphic to  $\overline{\mathbb{Z}}_{\max}[[\gamma]]$ , this geometric figure is in turn in one-to-one correspondence with the  $\gamma$ -transform of some function  $k \mapsto f(k)$  of which it is the ‘hypograph’ (see Definition 3.37). This function is determined by
 
 Figure 5.6: Hypograph
-
-class). Since  $((\delta^{-1})^*\mathbb{B}[[\delta]])[[\gamma]]$  is isomorphic to  $\overline{\mathbb{Z}}_{\max}[[\gamma]]$ , this geometric figure is in turn in one-to-one correspondence with the  $\gamma$ -transform of some function  $k \mapsto f(k)$  of which it is the ‘hypograph’ (see Definition 3.37). This function is determined by
 
 $$f : k \mapsto f(k) = \sup_{(k,t) \in J_F} t . \quad (5.25)$$
 
@@ -6147,7 +5988,7 @@ Geometrically, starting from a collection of points in  $\mathbb{Z}^2$  (in one-
 
 **Notation 5.17** We introduce the following notation:  $\forall(k, t), (\ell, \tau) \in \mathbb{Z}^2$ ,
 
-$$\begin{aligned} \{(\ell, \tau) \leq (k, t) \text{ or } (k, t) \geq (\ell, \tau)\} &\Leftrightarrow \{\ell \geq k \text{ and } \tau \leq t\}, \\ \{(\ell, \tau) < (k, t) \text{ or } (k, t) > (\ell, \tau)\} &\Leftrightarrow \{(\ell, \tau) \leq (k, t) \text{ and } (\ell, \tau) \neq (k, t)\}. \end{aligned}$$
+$$\begin{aligned} \{(\ell, \tau) &\leq (k, t) \text{ or } (k, t) \geq (\ell, \tau)\} \Leftrightarrow \{\ell \geq k \text{ and } \tau \leq t\}, \\ \{(\ell, \tau) < (k, t) \text{ or } (k, t) > (\ell, \tau)\} &\Leftrightarrow \{(\ell, \tau) \leq (k, t) \text{ and } (\ell, \tau) \neq (k, t)\}. \end{aligned}$$
 
 ■Geometrically, the point  $(\ell, \tau)$  lies in a south, east or south-east direction with respect to  $(k, t)$ . The elements of  $\mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$  could have been obtained by raising the geometric problem of finding the smallest set of points in  $\mathbb{Z}^2$  containing a given set of points and closed by translations to the right and downwards (that is, a set containing its own images by these translations). The corresponding algebraic formulation in  $\mathbb{B}[[\gamma, \delta]]$  is the following: for a given  $A \in \mathbb{B}[[\gamma, \delta]]$ , find the ‘best approximation from above’ by a  $B$  satisfying
 
@@ -6191,11 +6032,9 @@ $$\forall t \in \mathbb{Z} , \quad \exists k \in \mathbb{Z} : \quad \forall (\el
 
 $$\forall k \in \mathbb{Z} , \quad \exists t \in \mathbb{Z} : \quad \forall (\ell, \tau) \geq (k, t) , \quad f(\ell, \tau) = \varepsilon . \quad (5.33)$$
 
-Figure 5.8 illustrates the geometric construction of the minimum representative: the set
+Figure 5.8 illustrates the geometric construction of the minimum representative: the set of points of  $\gamma^*F$  (in white) is shifted downwards (shift by  $\delta^{-1}$  which yields the light grey set) and to the right (shift by  $\gamma$  which yields the dark grey set), and only the points of the white set which are not ‘covered’ by points of at least one of the grey sets are kept for the minimum representative.
 
 Figure 5.8: Featuring the construction of  $(\gamma \oplus \delta^{-1})^*F \oplus (\gamma \oplus \delta^{-1})^+F$ 
-
-of points of  $\gamma^*F$  (in white) is shifted downwards (shift by  $\delta^{-1}$  which yields the light grey set) and to the right (shift by  $\gamma$  which yields the dark grey set), and only the points of the white set which are not ‘covered’ by points of at least one of the grey sets are kept for the minimum representative.
 
 **Proof of Theorem 5.20** The fact that  $\tilde{F}$  only depends on the equivalence class of  $F$  and that it is a minorant of this equivalence class is proved in the same way as in Theorem 5.12,  $\gamma \oplus \delta^{-1}$  now replacing  $\gamma$ .
 
@@ -6231,9 +6070,7 @@ To complete our interpretation of the manipulations in  $\mathcal{M}_{\text{in}}
 
 #### 5.4.4.1 Transfer Function
 
-Let us refer back to Figure 5.1. With each transition is associated a power series in  $\mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$  (with the same name as the transition itself) which encodes the information available about the corresponding dater trajectory. For the sake of simplicity, in the
-
-same way as we have assumed that there is a global clock delivering the ticks numbered  $t$  for all the transitions, we assume that there is a *common initial value* of the numbering mechanisms at all transitions (assigning numbers  $k$  at successive transition firings). Then, each arc between two transitions, indeed the place on this arc, transmits information from upstream to downstream, but this information is ‘shifted’ by the number of ‘bars’ in terms of timing and by the number of ‘dots’ in terms of numbering. Algebraically, this shift is obtained by multiplication of the corresponding series by the appropriate monomial. For example, since the place between  $u$  and  $x_1$  has one bar, and since e.g.  $u$  denotes the information available about the transition with the same name, the arc  $u \rightarrow x_1$  carries the information  $\delta u$ . Hence  $x_1 \geq \delta u$ , that is, the information available at  $x_1$  is *at least*  $\delta u$ . In the same way,  $x_1 \geq \gamma^2 \delta x_1$  and  $x_1 \geq \gamma \delta x_2$ . The transition  $x_1$  gathers the information brought by all incoming arcs. Finally,
+Let us refer back to Figure 5.1. With each transition is associated a power series in  $\mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$  (with the same name as the transition itself) which encodes the information available about the corresponding dater trajectory. For the sake of simplicity, in the same way as we have assumed that there is a global clock delivering the ticks numbered  $t$  for all the transitions, we assume that there is a *common initial value* of the numbering mechanisms at all transitions (assigning numbers  $k$  at successive transition firings). Then, each arc between two transitions, indeed the place on this arc, transmits information from upstream to downstream, but this information is ‘shifted’ by the number of ‘bars’ in terms of timing and by the number of ‘dots’ in terms of numbering. Algebraically, this shift is obtained by multiplication of the corresponding series by the appropriate monomial. For example, since the place between  $u$  and  $x_1$  has one bar, and since e.g.  $u$  denotes the information available about the transition with the same name, the arc  $u \rightarrow x_1$  carries the information  $\delta u$ . Hence  $x_1 \geq \delta u$ , that is, the information available at  $x_1$  is *at least*  $\delta u$ . In the same way,  $x_1 \geq \gamma^2 \delta x_1$  and  $x_1 \geq \gamma \delta x_2$ . The transition  $x_1$  gathers the information brought by all incoming arcs. Finally,
 
 $$x_1 \geq \gamma^2 \delta x_1 \oplus \gamma \delta x_2 \oplus \delta u .$$
 
@@ -6257,9 +6094,7 @@ The initial global clock value is  $t = 0$  by convention, and the numbering mec
 
 This convention does not mean that tokens cannot be brought from the outside world before time 0: it suffices to include these tokens in the initial marking of the place connecting the input transition with other internal transitions.
 
-**Remark 5.23 (Interpretation of  $\varepsilon$  inputs)** Because  $\varepsilon$  is the bottom element, an  $\varepsilon$  input is the least constraining input possible: it is less constraining than any input  $\gamma^n \delta^{-t}$  for
-
-arbitrarily large  $n$  and  $t$ . Therefore, one may view  $\varepsilon$  inputs as those which correspond to bringing an infinity of tokens at time  $-\infty$ . ■
+**Remark 5.23 (Interpretation of  $\varepsilon$  inputs)** Because  $\varepsilon$  is the bottom element, an  $\varepsilon$  input is the least constraining input possible: it is less constraining than any input  $\gamma^n \delta^{-t}$  for arbitrarily large  $n$  and  $t$ . Therefore, one may view  $\varepsilon$  inputs as those which correspond to bringing an infinity of tokens at time  $-\infty$ . ■
 
 So far, only the inequalities (5.35) have been obtained. Without further information, the behavior of the system is not completely specified and nothing more can be said. In particular, lag times of tokens of the initial marking (see Definition 2.49) have not been stipulated. For the time being, we give a mathematical answer to this lack of information by selecting a ‘canonical’ solution to the system of inequalities. Later on, a more concrete interpretation of this uniquely defined solution in terms of arrival times of tokens of the initial marking in places will be given.
 
@@ -6273,11 +6108,9 @@ $$y = \delta^2(\gamma\delta)^* u . \quad (5.37)$$
 
 Under the assumption that the earliest possible behavior is the one which will occur, we reach the conclusion that the input-output relation of the event graph of Figure 5.1 is given by (5.37): in general  $CA^* B$  will be called the *transfer function* of the system (for single-input-single-output (SISO) systems).
 
-Note that  $CA^* B$  encodes the output dater caused by the input dater  $e$ . One possible representation of  $e$  is  $\delta^0(\gamma^0 \oplus \gamma^1 \oplus \gamma^2 \oplus \dots)$ . *Due to the convention adopted earlier* regarding the initial time and the initial numbering value of events, the input  $e$  may be interpreted as the action of firing the transition  $u$  an infinite number of times at time 0 (or putting an infinite amount of tokens at time 0 at the inlet of this transition)<sup>2</sup>. This is the analogue of an *impulse* in conventional system theory, and therefore the transfer function may be viewed as the coding of the *impulse response*.
+Note that  $CA^* B$  encodes the output dater caused by the input dater  $e$ . One possible representation of  $e$  is  $\delta^0(\gamma^0 \oplus \gamma^1 \oplus \gamma^2 \oplus \dots)$ . *Due to the convention adopted earlier* regarding the initial time and the initial numbering value of events, the input  $e$  may be interpreted as the action of firing the transition  $u$  an infinite number of times at time 0 (or putting an infinite amount of tokens at time 0 at the inlet of this transition)[^2]. This is the analogue of an *impulse* in conventional system theory, and therefore the transfer function may be viewed as the coding of the *impulse response*.
 
 We now return to the issue of selecting the ‘earliest possible solution’ of (5.35). This solution corresponds to the least constraining conditions. It does not only mean that transitions are fired immediately after being enabled, but also that ‘the best initial condition’ must be selected: this concerns the time at which tokens of the initial marking are available; these tokens must not determine the firing epochs of transitions they contribute to enable, whatever the input  $u$  is, and whatever the holding times are. For the relations (5.36) to be valid for all  $u$ , irrespective of the initial marking and holding times, we thus assume the following condition.
-
-<sup>2</sup>With the convention of §2.5.2.3 regarding the numbering of events, the same sequence of events would be coded by  $\delta^0(\gamma^1 \oplus \gamma^2 \oplus \dots) = \gamma$ .
 
 Tokens of the initial marking are available at time  $-\infty$ .
 
@@ -6285,11 +6118,9 @@ This convention corresponds to always choosing lag times equal to  $-\infty$ . T
 
 **5.4.4.2 Introduction of More General Lag Times**
 
-Consider a place  $p$  of an event graph with, say, two tokens in the initial marking and a holding time equal to two time units (see Figure 5.9a). Suppose that for the two tokens
+Consider a place  $p$  of an event graph with, say, two tokens in the initial marking and a holding time equal to two time units (see Figure 5.9a). Suppose that for the two tokens of the initial marking, we wish to have the lag times  $w(0)$  and  $w(1)$ , respectively. Then the event graph is modified locally in such a way as to introduce an additional place and two additional transitions, one of which is an input transition (labeled  $w$ ) as shown in Figure 5.9b. The new additional place keeps the original initial marking and holding time. The original place  $p$  is now free of any initial marking and holding time. The lag times are forced by the additional input
 
 Figure 5.9: The introduction of lag times
-
-of the initial marking, we wish to have the lag times  $w(0)$  and  $w(1)$ , respectively. Then the event graph is modified locally in such a way as to introduce an additional place and two additional transitions, one of which is an input transition (labeled  $w$ ) as shown in Figure 5.9b. The new additional place keeps the original initial marking and holding time. The original place  $p$  is now free of any initial marking and holding time. The lag times are forced by the additional input
 
 $$w = \gamma^0 \delta^{w(0)} \oplus \gamma^1 \delta^{w(1)} \left( \oplus \gamma^2 \delta^{w(1)} \oplus \dots \right), \quad (5.38)$$
 
@@ -6299,9 +6130,7 @@ Consider again Figure 5.9a, and assume now that this figure represents an isolat
 
 $$y = \delta^2(\gamma^2 \oplus \gamma^3 \oplus \dots) . \quad (5.39)$$
 
-In terms of information, we thus learn that the *third* token (numbered 2) and the next ones get out at time 2. Nothing is said about the first two tokens (those of the initial
-
-marking). Alternatively, by completing the missing information in a canonical way (behavior ‘at the earliest possible time’), it can be said that these two initial tokens went out at  $-\infty$ . This contradicts the fact that they are part of the initial marking, if this initial marking is meant to represent the exact position of tokens at time 0. This paradox occurs because the lag times, equal to  $-\infty$  after our convention, are not weakly compatible in this case (transition  $y$  is enabled twice *before* the initial time). We now discuss two different ways of resolving this contradiction. The first one is described below. The second one is the topic of the next paragraph.
+In terms of information, we thus learn that the *third* token (numbered 2) and the next ones get out at time 2. Nothing is said about the first two tokens (those of the initial marking). Alternatively, by completing the missing information in a canonical way (behavior ‘at the earliest possible time’), it can be said that these two initial tokens went out at  $-\infty$ . This contradicts the fact that they are part of the initial marking, if this initial marking is meant to represent the exact position of tokens at time 0. This paradox occurs because the lag times, equal to  $-\infty$  after our convention, are not weakly compatible in this case (transition  $y$  is enabled twice *before* the initial time). We now discuss two different ways of resolving this contradiction. The first one is described below. The second one is the topic of the next paragraph.
 
 Along the lines of Chapter 2, we consider the modification shown in Figure 5.9b, and we only accept weakly compatible lag times (they serve to determine the additional input  $w$  as in (5.38)). In this specific case, these lag times must be nonnegative and less than or equal to 2, the holding time of  $p$ . Then, the input-output relation is given by
 
@@ -6311,13 +6140,11 @@ Notice that this is now an *affine*, rather than a *linear*, function of  $u$ . 
 
 The input-output relation (5.40) can be considered to be linear, rather than affine, if we restrict ourselves to inputs  $u$  not less than  $\gamma^{-2}\delta^{-2}w$  ( $w$  being given by (5.38)), which amounts to considering that the two tokens of the initial marking have also been produced by the input: this discussion will not be pursued further here but it obviously related to the notion of a *compatible initial condition* (see Definition 2.61).
 
-### 5.4.4.3 System-Theoretic View of Event Graphs
+#### 5.4.4.3 System-Theoretic View of Event Graphs
 
 From a different point of view, we may consider event graphs as playing the role of block-diagrams in conventional system theory. Recall that, for block-diagrams, the ‘initial conditions’ are not directly related to the operators shown in the blocks of the diagram, but they are either set to zero canonically (in which case the input-output relation is indeed linear), or they are forced by additional (Dirac-like) inputs which make the ‘states’ (i.e. the initial values of the integrators in continuous time models) jump to nonzero values at the initial time.
 
-In an analogous way, we may view places of event graphs as serving the only purpose of representing elementary shift operators in the event domain (number of ‘dots’) and in the time domain (number of ‘bars’) in a pictorial way. In this more abstract (or more system-theoretic) point of view, there is no notion of ‘circulation of tokens’ involved, and therefore no applicability of any ‘initial position of tokens’. The conventional rules of Petri nets which make tokens ‘move’ inside the net (and possibly get outside) are not viewed as describing any dynamic evolution, but they are rather considered as transformation rules affecting the internal representation but not the input-output relation (at least when tokens do not get outside the system; they add
-
-a shift in counting between input and output when some tokens get outside the system during these ‘moves’). As discussed in Remark 5.3, there is a counterpart to transformations which move tokens, namely transformations which move bars, and both classes of transformations correspond to linear changes of basis in the internal representation. That is, the vectors  $x$ —see (5.35)—of two such equivalent representations can be obtained from each other by multiplication by an invertible matrix with entries in  $\mathcal{M}_{\text{in}}^{\text{ad}}[\gamma, \delta]$  (a shift of the output  $y$  may also be necessary when tokens or bars cross the output transitions during their moves).
+In an analogous way, we may view places of event graphs as serving the only purpose of representing elementary shift operators in the event domain (number of ‘dots’) and in the time domain (number of ‘bars’) in a pictorial way. In this more abstract (or more system-theoretic) point of view, there is no notion of ‘circulation of tokens’ involved, and therefore no applicability of any ‘initial position of tokens’. The conventional rules of Petri nets which make tokens ‘move’ inside the net (and possibly get outside) are not viewed as describing any dynamic evolution, but they are rather considered as transformation rules affecting the internal representation but not the input-output relation (at least when tokens do not get outside the system; they add a shift in counting between input and output when some tokens get outside the system during these ‘moves’). As discussed in Remark 5.3, there is a counterpart to transformations which move tokens, namely transformations which move bars, and both classes of transformations correspond to linear changes of basis in the internal representation. That is, the vectors  $x$ —see (5.35)—of two such equivalent representations can be obtained from each other by multiplication by an invertible matrix with entries in  $\mathcal{M}_{\text{in}}^{\text{ad}}[\gamma, \delta]$  (a shift of the output  $y$  may also be necessary when tokens or bars cross the output transitions during their moves).
 
 To illustrate this point with an example which is even simpler than that of Figure 5.9, consider an output transition  $y$  connected to an input transition  $u$  by a place with one token and a zero holding time. This is the representation of the elementary shift operator  $\gamma$ . There is no way to represent this elementary input-output relation  $y = \gamma u$  for any  $u$  by an event graph which at the same time preserves the elementary view of this object: for the token of the initial marking to be ‘here’ at time zero, we need an extra input  $w = e$  (as in Figure 5.9b), but this modified graph represents the input-output relation  $y = \gamma u \oplus e$  which coincides with  $y = \gamma u$  only for  $u \geq \gamma^{-1}$ .
 
@@ -6331,11 +6158,9 @@ Figure 5.10: An equivalent simpler event graph
 
 (i.e. input-output) point of view: this illustrates the dramatic simplifications provided by algebraic manipulations. As in conventional system theory, the internal structure is not uniquely determined by the transfer function, and several more or less complex realizations of the same transfer function can be given.
 
-Of course, this equivalence of internal realizations assumes our convention that tokens of the initial marking are available since  $-\infty$ . To handle different lag times, one must first appeal to the transformation described above, then compute the transfer function, and finally find a reduced representation of this transfer function taking lag times (that is, additional inputs) into account. As an example, the left-hand side of Figure 5.11 displays the event graph of Figure 5.1 for which additional inputs allow the choice of lag times for all tokens of the initial marking. For this new event graph,
+Of course, this equivalence of internal realizations assumes our convention that tokens of the initial marking are available since  $-\infty$ . To handle different lag times, one must first appeal to the transformation described above, then compute the transfer function, and finally find a reduced representation of this transfer function taking lag times (that is, additional inputs) into account. As an example, the left-hand side of Figure 5.11 displays the event graph of Figure 5.1 for which additional inputs allow the choice of lag times for all tokens of the initial marking. For this new event graph, the input-output relation turns out to be  $y = (\gamma\delta)^*(\delta^2u \oplus w_1 \oplus w_2 \oplus w_3)$ : another simpler event graph which has the same transfer function.
 
 Figure 5.11: Event graph with lag times and its reduced representation
-
-the input-output relation turns out to be  $y = (\gamma\delta)^*(\delta^2u \oplus w_1 \oplus w_2 \oplus w_3)$ : another simpler event graph which has the same transfer function.
 
 **Remark 5.25 (Multiple-Input Multiple-Output—MIMO—systems)** All the notions presented in this section extend without difficulty to the case when the input  $u$  and the output  $y$  are (column) vectors of respective dimension  $m$  and  $p$ . In particular,  $CA^*B$  (see (5.36)) is then a  $p \times m$  matrix (called the transfer matrix), the entries of which are polynomial elements of  $\mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$ . ■
 
@@ -6345,9 +6170,7 @@ the input-output relation turns out to be  $y = (\gamma\delta)^*(\delta^2u \oplu
 
 As already mentioned in §5.1, discrete event systems, and in particular event graphs, can be described in the event domain by daters, or in the time domain by counters. We also mentioned that for a counter  $t \mapsto c(t)$  associated with some type of event, the precise meaning given to  $c(t)$  deserves some attention: roughly speaking, it represents the value reached by the corresponding numbering mechanism of events at time  $t$ ; however, several events may take place simultaneously at time  $t$ . On the contrary, there is no ambiguity in speaking of the epoch  $d(k)$  of the event numbered  $k$ . From a mathematical point of view, this issue about counters will receive a natural solution in this section. Yet, from an intuitive point of view, the interpretation given to  $c(t)$  might not appear as the most natural one. This interpretation will be given only after the relationship with the corresponding dater has been established.
 
-At this stage, we can discuss the two possibilities of describing event graphs, by daters or by counters, from an abstract point of view. Consider two different ways of moving from the upper left-hand corner to the lower right-hand corner of the commutative diagram of Figure 5.7, namely via the eastern then southern directions on the one hand, and via the southern then eastern directions on the other hand. The former
-
-path has been described in some detail: the first move is developed in §5.4.2.1, and the second move in §5.4.2.2.
+At this stage, we can discuss the two possibilities of describing event graphs, by daters or by counters, from an abstract point of view. Consider two different ways of moving from the upper left-hand corner to the lower right-hand corner of the commutative diagram of Figure 5.7, namely via the eastern then southern directions on the one hand, and via the southern then eastern directions on the other hand. The former path has been described in some detail: the first move is developed in §5.4.2.1, and the second move in §5.4.2.2.
 
 We can interpret the latter path in the same way. The first move goes from  $\mathbb{B}[[\gamma, \delta]]$  to  $\gamma^*\mathbb{B}[[\gamma, \delta]]$  which is isomorphic to  $(\gamma^*\mathbb{B}[[\gamma]])[[\delta]]$ . For reasons dual to those given in §5.4.1,  $\gamma^*\mathbb{B}[[\gamma]]$  is isomorphic to  $\overline{\mathbb{Z}}_{\min}$  by the correspondence from  $\overline{\mathbb{Z}}_{\min}$  to  $\gamma^*\mathbb{B}[[\gamma]]$ :
 
@@ -6365,7 +6188,7 @@ $$g : t \mapsto g(t) = \inf_{(k, t) \in J_F} k , \quad c : t \mapsto \inf_{s \ge
 
 are successively associated with a power series  $F \in \mathbb{B}[[\gamma, \delta]]$ , or with the corresponding collection of points in  $\mathbb{Z}^2$  (see (5.24)). In terms of ‘information’, a pixel  $(k, t) \in J_F$ , tells that, *at time  $t$ , the counter reaches at most the value  $k$*  (since, from (5.42),  $c(s) \leq k$  for all  $s \leq t$ ). Conversely, to a counter  $c : \mathbb{Z} \rightarrow \overline{\mathbb{Z}}_{\min}$  corresponds a power series in  $\mathcal{M}_{\min}^{\text{ax}}[[\gamma, \delta]]$ , namely
 
-$$\left( \bigoplus_{\{t \mid -\infty < c(t) < +\infty\}} \gamma^{c(t)} \delta^t \right) \oplus \left( \bigoplus_{\{t \mid c(t) = -\infty\}} (\gamma^{-1})^* \delta^t \right) , \quad (5.43)$$
+$$\left( \bigoplus_{\{t | -\infty < c(t) < +\infty\}} \gamma^{c(t)} \delta^t \right) \oplus \left( \bigoplus_{\{t | c(t) = -\infty\}} (\gamma^{-1})^* \delta^t \right) , \quad (5.43)$$
 
 a formula which follows from (5.41). This formula is the counterpart of (5.28).
 
@@ -6401,9 +6224,7 @@ Moreover, since  $c = d^\flat$ , then  $d = c^\sharp$ , hence
 
 $$d(k) = \sup_{c(t) \leq k} t . \quad (5.47)$$
 
-Relation (5.45) always holds true, even if condition (5.44) is not fulfilled. But then, we cannot say that  $c$  is the dual residual of  $d$  since the other statements of Theorem 4.52
-
-do not hold true, in particular (5.46) and (5.47) may be wrong. For example, consider the mapping defined by (5.6) and  $d(k) = 0$  for all finite  $k$ . Then the corresponding  $c$  is such that  $c(t) = +\infty$  for  $t > 0$  and  $c(t) = -\infty$  otherwise. Therefore,  $d(c(0)) = d(-\infty) = -\infty < 0$ , in contradiction with (5.46). Also,  $\sup_{c(t) \leq -\infty} t = 0 > d(-\infty) = -\infty$ , in contradiction with (5.47).
+Relation (5.45) always holds true, even if condition (5.44) is not fulfilled. But then, we cannot say that  $c$  is the dual residual of  $d$  since the other statements of Theorem 4.52 do not hold true, in particular (5.46) and (5.47) may be wrong. For example, consider the mapping defined by (5.6) and  $d(k) = 0$  for all finite  $k$ . Then the corresponding  $c$  is such that  $c(t) = +\infty$  for  $t > 0$  and  $c(t) = -\infty$  otherwise. Therefore,  $d(c(0)) = d(-\infty) = -\infty < 0$ , in contradiction with (5.46). Also,  $\sup_{c(t) \leq -\infty} t = 0 > d(-\infty) = -\infty$ , in contradiction with (5.47).
 
 However, this discussion is of purely mathematical interest since, given our conventions, any realistic dater, even after some *finite* shift in numbering due to the initial marking, will be such that  $d(k) = -\infty$ ,  $\forall k < k_0$  for some finite  $k_0$ . That is, condition (5.44) will always be satisfied in practice. ■
 
@@ -6464,13 +6285,11 @@ Using Lemma 5.30, once Equations (5.2) have been established using one notion of
 
 So far we have been interested in computing outputs produced by given inputs. In the dater description, outputs are sequences of the *earliest* dates at which events (numbered sequentially) can occur. Sometimes, it may also be useful to derive inputs from outputs, which, roughly speaking, corresponds to ‘inverse’ the system. More precisely, and still in the dater setting, we may be given a sequence of dates at which one would like to see events occur *at the latest*, and we are asked to provide the *latest* input dates that would meet this objective. It is the topic of this section to discuss this problem.
 
-From a mathematical point of view, as long as the transfer function (matrix, in the MIMO case) has to be inverted, it is no surprise that residuation plays an essential role. This inversion translates into the fact that recurrent equations in the event domain for daters, respectively in the time domain for counters, now proceed backwards in event numbering, respectively in time. Moreover, the ‘algebra’  $(\wedge, \searrow)$  is substituted for  $(\oplus, \otimes)$  in these backward equations. These equations offer a strong analogy with the adjoint-state (or co-state) equations of optimal control theory.
+From a mathematical point of view, as long as the transfer function (matrix, in the MIMO case) has to be inverted, it is no surprise that residuation plays an essential role. This inversion translates into the fact that recurrent equations in the event domain for daters, respectively in the time domain for counters, now proceed backwards in event numbering, respectively in time. Moreover, the ‘algebra’ ( $\wedge$ ,  $\downarrow$ ) is substituted for  $(\oplus, \otimes)$  in these backward equations. These equations offer a strong analogy with the adjoint-state (or co-state) equations of optimal control theory.
 
 ### 5.6.1 $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ Backward Equations
 
-Consider a system in  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  described by Equation (5.35) or (5.36) (recall that (5.36) yields the least solution  $y$  of (5.35) with either inequalities or equalities). Let  $y$ 
-
-be given. The greatest  $u$  such that
+Consider a system in  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  described by Equation (5.35) or (5.36) (recall that (5.36) yields the least solution  $y$  of (5.35) with either inequalities or equalities). Let  $y$ be given. The greatest  $u$  such that
 
 $$z = Hu \stackrel{\text{def}}{=} CA^*Bu \leq y \quad (5.53)$$
 
@@ -6540,9 +6359,7 @@ The reader is invited to establish these equations by a direct reasoning with an
 
 A few words are in order regarding ‘initial conditions’ of the recursion (5.63). This problem arises when the backward recursion starts at some finite event number, say  $k_f$  (‘f’ for ‘final’), because desired objectives  $\{y(k)\}$  are only given up to this number  $k_f$ . In accordance with the idea of finding the ‘latest input dates’, that is the greatest subsolution of  $CA^*Bu \leq y$  as supposed by residuation theory, the missing information must be set to the maximum possible value. This amounts to saying that  $y(k)$  must be set to  $\top = +\infty$  beyond  $k_f$ , and more importantly  $\xi(k) = \top$  for  $k > k_f$ . As for the tokens of the initial marking, they are still supposed to be available at time  $-\infty$  (see page 241) since this is the assumption under which the ‘direct’ system obeys the input-output relation at the left-hand side of Inequality (5.53).
 
-At the end of this section, let us consider the following situation. Suppose that some output trajectory  $y(\cdot)$  has been produced by processing some input  $v(\cdot)$  through a system obeying Equations (5.61). This output trajectory is taken as the desired latest output trajectory. Of course, it is feasible since it is an actual output of the system. Then, if we compute the latest possible input, say  $u$ , that meets the given objective by using Equations (5.62), this  $u$  will also produce the output  $y$ , and it will be greater than or equal to  $v$ . Therefore, the pairs  $(v, y)$  and  $(u, y)$  are both solutions of (5.61), but two different internal state trajectories, say  $\mathfrak{x}$  and  $x$ , respectively, would be obtained with  $\mathfrak{x} \leq x$ . Moreover, the trajectory  $x$  is also different from  $\xi$  which is computed by (5.62) using  $y$  as the input. The differences  $\xi_i(k) - x_i(k)$ ,  $i = 1, \dots, n; k \in \mathbb{Z}$ , are nonnegative since (5.62) corresponds to the backward operation at ‘the latest time’
-
-whereas (5.61) describes the forward operation ‘at the earliest time’ for the same input-output pair  $(u, y)$ . For the  $k$ -th firing of the  $i$ -th transition, the difference  $\xi_i(k) - x_i(k)$  indicates the time margin which is available, that is, the maximum delay by which this firing may be postponed, with respect to its earliest possible occurrence, without affecting the output transition firing. This kind of information is of course very useful in practical situations.
+At the end of this section, let us consider the following situation. Suppose that some output trajectory  $y(\cdot)$  has been produced by processing some input  $v(\cdot)$  through a system obeying Equations (5.61). This output trajectory is taken as the desired latest output trajectory. Of course, it is feasible since it is an actual output of the system. Then, if we compute the latest possible input, say  $u$ , that meets the given objective by using Equations (5.62), this  $u$  will also produce the output  $y$ , and it will be greater than or equal to  $v$ . Therefore, the pairs  $(v, y)$  and  $(u, y)$  are both solutions of (5.61), but two different internal state trajectories, say  $\mathfrak{x}$  and  $x$ , respectively, would be obtained with  $\mathfrak{x} \leq x$ . Moreover, the trajectory  $x$  is also different from  $\xi$  which is computed by (5.62) using  $y$  as the input. The differences  $\xi_i(k) - x_i(k)$ ,  $i = 1, \dots, n; k \in \mathbb{Z}$ , are nonnegative since (5.62) corresponds to the backward operation at ‘the latest time’ whereas (5.61) describes the forward operation ‘at the earliest time’ for the same input-output pair  $(u, y)$ . For the  $k$ -th firing of the  $i$ -th transition, the difference  $\xi_i(k) - x_i(k)$  indicates the time margin which is available, that is, the maximum delay by which this firing may be postponed, with respect to its earliest possible occurrence, without affecting the output transition firing. This kind of information is of course very useful in practical situations.
 
 Let us finally summarize the equations satisfied by the pair  $(x, \xi)$ . The following is derived from (5.61)–(5.62) in which  $u$  and  $y$  are replaced by their expressions, namely  $u = B \setminus \xi$  and  $y = Cx$ , respectively. Then we obtain the system
 
@@ -6560,9 +6377,7 @@ At this point, we know that event graphs can be described by general equations o
 - • power series in  $\delta$  with coefficients in  $\overline{\mathbb{Z}}_{\min}$ ;
 - • power series in  $(\gamma, \delta)$  with coefficients in  $\{\varepsilon, e\}$ .
 
-As for  $A, B, C$ , they are matrices with polynomial entries of the same nature as the power series  $u, x, y$ , but with only *nonnegative* exponents since tokens of the initial marking and holding times introduce nonnegative ‘backward’ shifts (see Remark 5.6) in event numbering, respectively in time. The input-output relation  $u \mapsto y$  is given by  $y = CA^*Bu$ , hence the entries of this so-called transfer matrix belong to the rational closure (see Definition 4.99) of the corresponding class of polynomials with non-negative exponents. One purpose of this section is to study the converse implication, namely that a system with a ‘rational’ transfer matrix does have a finite-dimensional ‘realization’ of the form (5.55) with polynomial matrices. In fact, this is an immediate consequence of Theorem 4.102. Moreover, playing with the various possibilities of
-
-realizations provided by Theorem 4.105, we will recover essentially the three possible descriptions of systems alluded to above by starting from a single framework, namely the one offered by the  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  algebra.
+As for  $A, B, C$ , they are matrices with polynomial entries of the same nature as the power series  $u, x, y$ , but with only *nonnegative* exponents since tokens of the initial marking and holding times introduce nonnegative ‘backward’ shifts (see Remark 5.6) in event numbering, respectively in time. The input-output relation  $u \mapsto y$  is given by  $y = CA^*Bu$ , hence the entries of this so-called transfer matrix belong to the rational closure (see Definition 4.99) of the corresponding class of polynomials with non-negative exponents. One purpose of this section is to study the converse implication, namely that a system with a ‘rational’ transfer matrix does have a finite-dimensional ‘realization’ of the form (5.55) with polynomial matrices. In fact, this is an immediate consequence of Theorem 4.102. Moreover, playing with the various possibilities of realizations provided by Theorem 4.105, we will recover essentially the three possible descriptions of systems alluded to above by starting from a single framework, namely the one offered by the  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  algebra.
 
 **Remark 5.34** In an event graph, if there are direct arcs from input to output transitions, one obtains an output equation of the form  $y = Cx \oplus Du$  and a transfer matrix of the form  $CA^*B \oplus D$ . However, by redefining the ‘state’ vector as  $\tilde{x} = (x' \ u')'$ , it is possible to come back to the form  $\tilde{C}\tilde{A}^*\tilde{B}$  with  $\tilde{C} = (C \ D)$ ,  $\tilde{B}' = (B' \ e)$  and  $\tilde{A} = \text{diag}(A, \varepsilon)$ , but at the price of increasing the ‘state’ dimensionality. Indeed, in what follows the issue of the ‘minimal’ realization will not be addressed since only partial results have been obtained so far. ■
 
@@ -6582,9 +6397,7 @@ We start with the following definitions.
 
 **Definition 5.35 (Causality)** An element  $h$  of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  is causal either if  $h = \varepsilon$  or if  $\text{val}(h) \geq 0$  and  $h \geq \gamma^{\text{val}(h)}$ .
 
-This definition is somewhat technical, due to the fact that  $h$ , as an element of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ , has various formal representations, and among them e.g. the maximal one which involves the multiplication by  $(\delta^{-1})^*$  (hence it may have monomials with negative exponents in  $\delta$ ). However, the definition, while using the language of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ , clearly
-
-says that the graph of the associated dater lies in the right-half plane and above the  $x$ -axis. It can then be formally checked that the set of causal elements of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  is a subdioid of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ . For example, if  $p$  and  $q$  are causal, then  $\text{val}(p \oplus q) = \min(\text{val}(p), \text{val}(q)) \geq 0$ , and  $\gamma^{\text{val}(p \oplus q)} = \gamma^{\min(\text{val}(p), \text{val}(q))} = \gamma^{\text{val}(p)} \oplus \gamma^{\text{val}(q)} \leq p \oplus q$ , proving that  $p \oplus q$  is also causal. A similar proof can be given for  $p \otimes q$ .
+This definition is somewhat technical, due to the fact that  $h$ , as an element of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ , has various formal representations, and among them e.g. the maximal one which involves the multiplication by  $(\delta^{-1})^*$  (hence it may have monomials with negative exponents in  $\delta$ ). However, the definition, while using the language of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ , clearly says that the graph of the associated dater lies in the right-half plane and above the  $x$ -axis. It can then be formally checked that the set of causal elements of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  is a subdioid of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ . For example, if  $p$  and  $q$  are causal, then  $\text{val}(p \oplus q) = \min(\text{val}(p), \text{val}(q)) \geq 0$ , and  $\gamma^{\text{val}(p \oplus q)} = \gamma^{\min(\text{val}(p), \text{val}(q))} = \gamma^{\text{val}(p)} \oplus \gamma^{\text{val}(q)} \leq p \oplus q$ , proving that  $p \oplus q$  is also causal. A similar proof can be given for  $p \otimes q$ .
 
 **Definition 5.36 (Rationality)** An element of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$  is rational if it belongs to the rational closure of the subset  $\mathcal{T} \stackrel{\text{def}}{=} \{\varepsilon, e, \gamma, \delta\}$ . A vector or matrix is rational if its entries are all rational.
 
@@ -6622,11 +6435,9 @@ $$\begin{aligned} h &= \bigoplus_{i \in I} \gamma^{\alpha_i} \delta^{\beta_i} \l
 
 where  $I$  and the  $J_i$  are finite sets,  $\alpha_i, \beta_i, r_j, s_j$  are nonnegative integers, and (5.67) follows from (4.109). The proof is then completed by showing that (5.67) is amenable to the form (5.66) where  $m$  is essentially the monomial  $\gamma^{r_j} \delta^{s_j}$  with maximal ‘slope’  $s_j/r_j$ . Indeed, the term  $(\gamma^{r_j} \delta^{s_j})^*$  tends to asymptotically dominate all other similar terms in sums and products. When the monomial with maximal slope is nonunique, the precise rules for obtaining the monomial  $m$  used in (5.66) will be given in the proof of Theorem 6.32 in the next chapter. The precise derivation of this last part of the proof, which is rather technical, will be skipped here. The reader is referred to [44] for a more detailed outline and to [62] for a full treatment. ■
 
-In the above proof, instead of attempting to prove the implication (ii)  $\Rightarrow$  (iii), we might have proved the implication (i)  $\Rightarrow$  (iii) using Theorem 4.109 and Formula (4.110). This would have provided some insight into how the monomial  $m_{ij}$  appearing in the representation (5.66) of each  $H_{ij}$  (in the form of  $m_{ij}^*$ ) is related to the weights of circuits of  $\mathcal{G}(A)$ , where  $A = \gamma A_1 \oplus \delta A_2$  appears in (5.65). The graph  $\mathcal{G}(A)$  is drawn as explained in §4.7.3 (see Figure 4.8). Then, for an input-output pair  $(u_j, y_i)$ , we consider all (oriented) paths connecting these transitions and all circuits which have at least one node in common with those paths. These are the circuits of interest to determine the maximal ratio  $s_{ij}/r_{ij}$ . If there is no such circuit, this means that the polynomial  $q$  of (5.66) is  $\varepsilon$  and thus  $m_{ij}$  is irrelevant. As a consequence, if matrix  $A$  is strongly connected (which in particular precludes any direct path from the input to the output,
+In the above proof, instead of attempting to prove the implication (ii)  $\Rightarrow$  (iii), we might have proved the implication (i)  $\Rightarrow$  (iii) using Theorem 4.109 and Formula (4.110). This would have provided some insight into how the monomial  $m_{ij}$  appearing in the representation (5.66) of each  $H_{ij}$  (in the form of  $m_{ij}^*$ ) is related to the weights of circuits of  $\mathcal{G}(A)$ , where  $A = \gamma A_1 \oplus \delta A_2$  appears in (5.65). The graph  $\mathcal{G}(A)$  is drawn as explained in §4.7.3 (see Figure 4.8). Then, for an input-output pair  $(u_j, y_i)$ , we consider all (oriented) paths connecting these transitions and all circuits which have at least one node in common with those paths. These are the circuits of interest to determine the maximal ratio  $s_{ij}/r_{ij}$ . If there is no such circuit, this means that the polynomial  $q$  of (5.66) is  $\varepsilon$  and thus  $m_{ij}$  is irrelevant. As a consequence, if matrix  $A$  is strongly connected (which in particular precludes any direct path from the input to the output, given that we have not included a term  $Du$  — see Remark 5.34), then the ratios  $s_{ij}/r_{ij}$  take a unique value for all the  $m_{ij}$ .
 
-given that we have not included a term  $Du$  — see Remark 5.34), then the ratios  $s_{ij}/r_{ij}$  take a unique value for all the  $m_{ij}$ .
-
-We could also have proved that (iii)  $\Rightarrow$  (i) directly by providing an an explicit realization of a periodic element. This essentially follows the scheme illustrated by Figure 6.4 in the next chapter.
+We could also have proved that (iii)  $\Rightarrow$  (i) directly by providing an explicit realization of a periodic element. This essentially follows the scheme illustrated by Figure 6.4 in the next chapter.
 
 ### 5.7.4 On the Coding of Rational Elements
 
@@ -6635,15 +6446,13 @@ In this subsection, it is helpful to use the pictorial representation of (causal
 Let the monomial  $m$  involved in (5.66) be equal to  $\gamma^r \delta^s$ .
 
 - • If  $s = 0$ , then  $a = p \oplus qm^* = p \oplus q$  since  $m^* = (\gamma^r)^* = e$ , that is, the impulse response  $a$  is a polynomial : this is the behavior of an event graph having either no circuits or only circuits with zero holding time. Such a system is able to work at infinite speed. This ‘finite’ impulse response thus corresponds to the situation when an infinite number of tokens get out at time  $t = \deg(a)$ ; the first tokens get out earlier as described by  $p \oplus q$ . From the point of view of the minimum coding of  $a$ , there no way but to retain the minimum representative of  $p \oplus q$ .
-- • If  $s \neq 0$  but  $r = 0$  (and  $q \neq \varepsilon$ ), and since  $m^* = (\delta^s)^*$  corresponds to an infinite slope, the impulse response is ‘frozen’ after a transient during which some tokens get out (those numbered from 0 to  $\text{val}(q) - 1$ ): this is indeed the kind of behavior one would like to call a ‘finite response’. It happens when there is a circuit without tokens but with a positive holding time: the system is ‘deadlocked’. The nontrivial part of  $a$  is provided by  $p \leftarrow \gamma^{\text{val}(q)} \delta^*$  (the part of the plot of  $a$  which lies at the left hand of the vertical asymptote) which should again be coded by its minimum representative.
+- • If  $s \neq 0$  but  $r = 0$  (and  $q \neq \varepsilon$ ), and since  $m^* = (\delta^s)^*$  corresponds to an infinite slope, the impulse response is ‘frozen’ after a transient during which some tokens get out (those numbered from 0 to  $\text{val}(q) - 1$ ): this is indeed the kind of behavior one would like to call a ‘finite response’. It happens when there is a circuit without tokens but with a positive holding time: the system is ‘deadlocked’. The nontrivial part of  $a$  is provided by  $p \leftrightarrow \gamma^{\text{val}(q)} \delta^*$  (the part of the plot of  $a$  which lies at the left hand of the vertical asymptote) which should again be coded by its minimum representative.
 
 These two particular cases will no longer be considered in detail. Hence, from now on, we assume that  $r > 0$  and  $s > 0$  unless stated otherwise.
 
 With (5.66), we have adopted a characterization of rational (or periodic) elements which is mathematically simple. The forthcoming lemma shows that this characterization is equivalent to another one which puts further constraints on the polynomials  $p$  and  $q$ . The latter definition will be used in Chapter 6 (see Theorem 6.32). It has the advantage of making the interpretation of the new  $p$  as the transient part and of the new  $q$  as the periodic pattern (see Figure 6.2) possible. Indeed,  $p$  can then be represented by points contained in a box of width  $v - 1$  and height  $\tau - 1$  with its lower left-hand corner located at the origin. The periodic pattern  $q$  can be encapsulated in a box of width  $r - 1$  and height  $s - 1$  with its lower left-hand corner located at the point  $(v, \tau)$ . This box is translated indefinitely by the vector  $(r, s)$ . These conditions are now expressed mathematically in the following lemma.
 
-**Lemma 5.40** *An element  $a \in \mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$  is rational if and only if it is a polynomial, or an element of the form  $p \oplus \gamma^v \delta^*$  ( $p$  is a polynomial), or if there exist positive integers*
-
- $r$  and  $s$ , nonnegative integers  $v$  and  $\tau$ , and polynomials
+**Lemma 5.40** *An element  $a \in \mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$  is rational if and only if it is a polynomial, or an element of the form  $p \oplus \gamma^v \delta^*$  ( $p$  is a polynomial), or if there exist positive integers* $r$  and  $s$ , nonnegative integers  $v$  and  $\tau$ , and polynomials
 
 $$p = \bigoplus_{(k,t) \in J_p} \gamma^k \delta^t \quad \text{with} \quad k \leq v-1, \quad t \leq \tau-1, \quad \forall(k,t) \in J_p ,$$
 
@@ -6665,9 +6474,7 @@ where  $\gamma^{\hat{k}} \delta^{\hat{t}}$  is one of the polynomials involved i
 
 At this point, we have proved that all monomials of  $a = p \oplus qm^*$  are among the monomials of  $\tilde{p} \oplus \tilde{q}m^*$ , hence  $a \leq \tilde{p} \oplus \tilde{q}m^*$ . But the converse statement is also true since the monomials in  $\tilde{p}$  and  $\tilde{q}$  have been obtained from  $a$ . Hence  $\tilde{p} \oplus \tilde{q}m^*$  is another expression for  $a$ .
 
-To complete the proof, we must delete monomials which are useless from this expression (because they are dominated by other polynomials in the same expression in the sense of the order relation of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ ). Firstly, concerning  $\tilde{p}$ , if monomials of
-
- $\tilde{p}$ , thus also of  $a$ , have a degree greater than or equal to  $\tau$ , they can also be obtained by other monomials of  $\tilde{q}m^*$  (proceed as previously) and thus they can be dropped from  $\tilde{p}$ . Let  $\tilde{m} = \gamma^\nu \delta^{\tilde{\tau}}$  be the monomial of  $\tilde{q}$  with valuation  $\nu$  (recall that  $\nu = \text{val}(\tilde{q})$ ). Observe that  $\tilde{\tau} \geq \tau$ . This monomial dominates the monomials  $\gamma^k \delta^t$  of  $\tilde{p}$  with  $t < \tau$  but  $k \geq \nu$  which can thus also be dropped from  $\tilde{p}$ . Finally, the new  $\tilde{p}$  stays in the lower left-hand part of the plane delimited by the horizontal line  $y = \tau - 1$  and the vertical line  $x = \nu - 1$ . Secondly, concerning  $\tilde{q}$ , consider the monomials of  $\tilde{q}$  with valuation greater than  $\nu + s - 1$ : their degree being necessarily less than  $\tau + s$ , they are dominated by the monomial  $\gamma^{\nu+r} \delta^{\tilde{\tau}+s}$  contained in  $\tilde{q}m$ . This observation is of course preserved by the successive translations  $(r, s)$ . Therefore, a new  $\tilde{q}$  can be used which stays in the box given in the statement of the lemma. ■
+To complete the proof, we must delete monomials which are useless from this expression (because they are dominated by other polynomials in the same expression in the sense of the order relation of  $\mathcal{M}_{\text{in}}^{\text{ax}}[\gamma, \delta]$ ). Firstly, concerning  $\tilde{p}$ , if monomials of $\tilde{p}$ , thus also of  $a$ , have a degree greater than or equal to  $\tau$ , they can also be obtained by other monomials of  $\tilde{q}m^*$  (proceed as previously) and thus they can be dropped from  $\tilde{p}$ . Let  $\tilde{m} = \gamma^\nu \delta^{\tilde{\tau}}$  be the monomial of  $\tilde{q}$  with valuation  $\nu$  (recall that  $\nu = \text{val}(\tilde{q})$ ). Observe that  $\tilde{\tau} \geq \tau$ . This monomial dominates the monomials  $\gamma^k \delta^t$  of  $\tilde{p}$  with  $t < \tau$  but  $k \geq \nu$  which can thus also be dropped from  $\tilde{p}$ . Finally, the new  $\tilde{p}$  stays in the lower left-hand part of the plane delimited by the horizontal line  $y = \tau - 1$  and the vertical line  $x = \nu - 1$ . Secondly, concerning  $\tilde{q}$ , consider the monomials of  $\tilde{q}$  with valuation greater than  $\nu + s - 1$ : their degree being necessarily less than  $\tau + s$ , they are dominated by the monomial  $\gamma^{\nu+r} \delta^{\tilde{\tau}+s}$  contained in  $\tilde{q}m$ . This observation is of course preserved by the successive translations  $(r, s)$ . Therefore, a new  $\tilde{q}$  can be used which stays in the box given in the statement of the lemma. ■
 
 We refer the reader to [62] in which an algorithm is provided to obtain the ‘best’ possible representation of the type described by the lemma. The following example shows that by redefining not only  $p$  and  $q$  but also  $m$ , more compact representations may be obtained (the reader is invited to make the drawing corresponding to each example, which is the best way to quickly grasp the situation).
 
@@ -6679,9 +6486,9 @@ Consider now the following example.
 
 In this example, what happens is that  $p$  can partly be explained by ‘noncausal shifts’  $qm^{-l}$  of  $q$ . Algebraically, there exists some  $n$  (here  $n = 4$ ) such that adding  $b = \bigoplus_{l=1}^n qm^{-l}$  to  $a$  does not change  $a$ . Hence
 
-$$a = a \oplus b = p \oplus qm^* \oplus b = (p \leftrightarrow b) \oplus b \oplus qm^* = \tilde{p} \oplus \tilde{q}m^* ,$$
+$$a = a \oplus b = p \oplus qm^* \oplus b = (p \ominus b) \oplus b \oplus qm^* = \tilde{p} \oplus \tilde{q}m^* ,$$
 
-where  $\tilde{p} = p \leftrightarrow b$  and  $\tilde{q} = qm^{-n}$ . Now  $\tilde{p}$  does not any longer appear as the transient part, but rather as a transient perturbation of the periodic regime. Now the contributions of  $\tilde{p}$  and  $\tilde{q}$  to the transient part are interweaved.
+where  $\tilde{p} = p \ominus b$  and  $\tilde{q} = qm^{-n}$ . Now  $\tilde{p}$  does not any longer appear as the transient part, but rather as a transient perturbation of the periodic regime. Now the contributions of  $\tilde{p}$  and  $\tilde{q}$  to the transient part are interweaved.
 
 ### 5.7.5 Realizations by $\gamma$ - and $\delta$ -Transforms
 
@@ -6689,9 +6496,7 @@ In the proof of Theorem 5.39, Theorem 4.105 has been used with the choice  $\mat
 
 #### 5.7.5.1 Dater Realization
 
-If we consider the possibility  $\mathcal{B} = \mathcal{C} = \mathbb{B}$ ,  $\mathcal{U} = \mathbb{B} \cup \{\delta\}$  and  $\mathcal{V} = \{\gamma\}$ , then  $\mathcal{U}^* = \{\varepsilon, e, \delta, \delta^2, \dots, \delta^*\}$  since all sums of such elements are reducible to one of them by the rule  $\delta^t \oplus \delta^\tau = \delta^{\max(t, \tau)}$ . Hence  $\mathcal{U}^*$ , being obviously a complete dioid in
-
-this case, is isomorphic to (and will be identified with)  $\overline{\mathbb{N}}_{\max}$  (with  $\delta^*$  identified with  $\top = +\infty$ ). Consequently, in an observer representation  $(C, A, B)$  of a rational matrix  $H$  as provided by Theorem 4.105,  $B$  has its entries in  $\overline{\mathbb{N}}_{\max}$  and  $\tilde{A} = \gamma A$  where  $A$  is also a matrix with entries in  $\overline{\mathbb{N}}_{\max}$ ;  $C$  is a Boolean matrix. This realization may be interpreted as the one directly derived, by the  $\gamma$ -transform, from the dater equations
+If we consider the possibility  $\mathcal{B} = \mathcal{C} = \mathbb{B}$ ,  $\mathcal{U} = \mathbb{B} \cup \{\delta\}$  and  $\mathcal{V} = \{\gamma\}$ , then  $\mathcal{U}^* = \{\varepsilon, e, \delta, \delta^2, \dots, \delta^*\}$  since all sums of such elements are reducible to one of them by the rule  $\delta^t \oplus \delta^\tau = \delta^{\max(t, \tau)}$ . Hence  $\mathcal{U}^*$ , being obviously a complete dioid in this case, is isomorphic to (and will be identified with)  $\overline{\mathbb{N}}_{\max}$  (with  $\delta^*$  identified with  $\top = +\infty$ ). Consequently, in an observer representation  $(C, A, B)$  of a rational matrix  $H$  as provided by Theorem 4.105,  $B$  has its entries in  $\overline{\mathbb{N}}_{\max}$  and  $\tilde{A} = \gamma A$  where  $A$  is also a matrix with entries in  $\overline{\mathbb{N}}_{\max}$ ;  $C$  is a Boolean matrix. This realization may be interpreted as the one directly derived, by the  $\gamma$ -transform, from the dater equations
 
 $$x(k) = Ax(k-1) \oplus Bu(k) , \quad y(k) = Cx(k) ,$$
 
@@ -6733,9 +6538,7 @@ or as
 
 $$\bigoplus_{(k,t) \in \mathbb{Z}^2} F(k, t) \gamma^k \delta^t \text{ with } F(k, t) = \begin{cases} e & \text{if } (k, t) \in J_F ; \\ \varepsilon & \text{otherwise.} \end{cases} \quad (5.70)$$
 
-Guided by the analogy with conventional system theory alluded to above, we are going to use such a formal expression as a numerical function. This means that numerical integer values will be substituted for the formal variables  $\gamma$  and  $\delta$ , and the quantity thus obtained will be evaluated numerically. Therefore, the symbols  $\oplus$  and  $\otimes$  (the latter being implicit in the above expressions) must be given a meaning in order to operate on numbers. We choose the max-plus interpretation, that is,  $\oplus$  will be interpreted as max (or sup) and  $\otimes$  as  $+$ . Consistently, a coefficient  $e$  is interpreted as 0 and  $\varepsilon$  as  $-\infty$ . For
-
-the time being, let us consider  $F$  as an element of  $\mathbb{B}[[\gamma, \delta]]$  and define the associated numerical function, denoted  $\mathcal{F}(F)$ , as the mapping from  $\mathbb{Z}^2$  into  $\overline{\mathbb{Z}}$ :
+Guided by the analogy with conventional system theory alluded to above, we are going to use such a formal expression as a numerical function. This means that numerical integer values will be substituted for the formal variables  $\gamma$  and  $\delta$ , and the quantity thus obtained will be evaluated numerically. Therefore, the symbols  $\oplus$  and  $\otimes$  (the latter being implicit in the above expressions) must be given a meaning in order to operate on numbers. We choose the max-plus interpretation, that is,  $\oplus$  will be interpreted as max (or sup) and  $\otimes$  as  $+$ . Consistently, a coefficient  $e$  is interpreted as 0 and  $\varepsilon$  as  $-\infty$ . For the time being, let us consider  $F$  as an element of  $\mathbb{B}[[\gamma, \delta]]$  and define the associated numerical function, denoted  $\mathcal{F}(F)$ , as the mapping from  $\mathbb{Z}^2$  into  $\overline{\mathbb{Z}}$ :
 
 $$\begin{aligned} (g, d) \mapsto \bigoplus_{(k,t) \in \mathbb{Z}^2} F(k, t) g^k d^t &= \sup_{(k,t) \in \mathbb{Z}^2} (F(k, t) + gk + dt) \\ &= \sup_{(k,t) \in J_F} (gk + dt) . \end{aligned} \tag{5.71}$$
 
@@ -6869,9 +6672,7 @@ $$HL_c = \gamma^{\kappa_c} \delta^{\theta_c} L_c . \quad (5.77)$$
 
 $$[\mathcal{F}(R)](g, d) = \sup_{n \in \mathbb{N}} n (g\bar{k} + d\bar{t}) = \begin{cases} 0 & \text{if } (g, d) \text{ satisfies (5.75);} \\ +\infty & \text{otherwise.} \end{cases}$$
 
-On the other hand, for a polynomial, say  $P$ , the minimum representative involves a finite number of points, and  $\mathcal{F}(P)$  is the convex hull of a finite number of linear functions. Therefore, by the homomorphism property of  $\mathcal{F}$ ,  $\mathcal{F}(H) = \mathcal{F}(P) \oplus \mathcal{F}(Q) \otimes \mathcal{F}(R)$ , and since  $Q \neq \varepsilon$ ,  $[\mathcal{F}(H)](g, d)$  is finite if and only
-
-if  $(g, d)$  satisfies (5.75), and then  $\mathcal{F}(H) = \mathcal{F}(P) \oplus \mathcal{F}(Q)$ . For any such pair  $(g, d) \in (-\mathbb{N}) \times \mathbb{N}$ , we thus have
+On the other hand, for a polynomial, say  $P$ , the minimum representative involves a finite number of points, and  $\mathcal{F}(P)$  is the convex hull of a finite number of linear functions. Therefore, by the homomorphism property of  $\mathcal{F}$ ,  $\mathcal{F}(H) = \mathcal{F}(P) \oplus \mathcal{F}(Q) \otimes \mathcal{F}(R)$ , and since  $Q \neq \varepsilon$ ,  $[\mathcal{F}(H)](g, d)$  is finite if and only if  $(g, d)$  satisfies (5.75), and then  $\mathcal{F}(H) = \mathcal{F}(P) \oplus \mathcal{F}(Q)$ . For any such pair  $(g, d) \in (-\mathbb{N}) \times \mathbb{N}$ , we thus have
 
 $$[\mathcal{F}(H)](g, d) = \sup_{(l,s) \in J_P \cup J_Q} (gl + ds) ,$$
 
@@ -6897,21 +6698,17 @@ $$\forall (l, s) \in \mathbb{Z}^2 , \quad Y(l, s) = L_c(l - \kappa_c, s - \theta
 
 which is equivalent to (5.77). ■
 
-It is intuitively appealing that the ‘shifts’  $\kappa_c$  and  $\theta_c$  are nonincreasing with  $c$ . Indeed, recall that when  $c$  decreases, the average time between two successive events at the input decreases, hence the input is faster: the delays introduced by the system, in terms of counters or in terms of daters, are likely to increase. Moreover, there is a ‘threshold’
-
-effect (or a ‘low-pass’ effect) in that, above a certain speed which is defined by the asymptotic slope of the impulse response, the system, driven by an input which is too fast, ‘blows up’, and the delays become infinite. This corresponds to an unstable situation (using the same calculations as in the above proof, it can be proved in this case that  $Y = T$ ). This is also similar to conventional system theory in which the sine functions are eigenfunctions only in the stable case. The difference is here that the stability property is not an intrinsic feature of the system (at least in the SISO case considered here), but it depends on the mutual speeds of the input and of the system itself.
+It is intuitively appealing that the ‘shifts’  $\kappa_c$  and  $\theta_c$  are nonincreasing with  $c$ . Indeed, recall that when  $c$  decreases, the average time between two successive events at the input decreases, hence the input is faster: the delays introduced by the system, in terms of counters or in terms of daters, are likely to increase. Moreover, there is a ‘threshold’ effect (or a ‘low-pass’ effect) in that, above a certain speed which is defined by the asymptotic slope of the impulse response, the system, driven by an input which is too fast, ‘blows up’, and the delays become infinite. This corresponds to an unstable situation (using the same calculations as in the above proof, it can be proved in this casection that  $Y = T$ ). This is also similar to conventional system theory in which the sine functions are eigenfunctions only in the stable case. The difference is here that the stability property is not an intrinsic feature of the system (at least in the SISO case considered here), but it depends on the mutual speeds of the input and of the system itself.
 
 Let us conclude this section by an example.
 
-**Example 5.53** Consider  $H = \gamma\delta^2 \oplus (\gamma^2\delta)^*$ , the impulse response of which is represented at the left-hand side of Figure 5.14. This system cannot process events faster
+**Example 5.53** Consider  $H = \gamma\delta^2 \oplus (\gamma^2\delta)^*$ , the impulse response of which is represented at the left-hand side of Figure 5.14. This system cannot process events faster than 2 events per time unit. Let us study the functions  $\kappa_c$  and  $\theta_c$  with respect to  $c$ : the subset of points with coordinates  $(\kappa_c, \theta_c)$  in the  $\mathbb{N}^2$ -plane, when  $c$  varies, may be considered as the Black plot by analogy with conventional system theory in which the Black plot is the curve generated by the points  $(\arg H(j\omega), \log|H(j\omega)|)$  when  $\omega$  varies. In this case, it is easy to see that
 
 Figure 5.14: The impulse response of  $H = \gamma\delta^2 \oplus (\gamma^2\delta)^*$  and the response to  $L_{2/3}$ 
 
-than 2 events per time unit. Let us study the functions  $\kappa_c$  and  $\theta_c$  with respect to  $c$ : the subset of points with coordinates  $(\kappa_c, \theta_c)$  in the  $\mathbb{N}^2$ -plane, when  $c$  varies, may be considered as the Black plot by analogy with conventional system theory in which the Black plot is the curve generated by the points  $(\arg H(j\omega), \log|H(j\omega)|)$  when  $\omega$  varies. In this case, it is easy to see that
-
 $$(\kappa_c, \theta_c) = \begin{cases} (0, 0) & \text{if } 2 \leq c < +\infty ; \\ (1, 2) & \text{if } 1/2 \leq c \leq 2 . \end{cases}$$
 
-The points belonging to the Black plot are circled in the figure. At the right-hand side of this figure, the ‘trajectory’ of  $L_c$  is represented by a solid black line for  $c = 2/3$  (see also Figure 5.13) and the response of the system to this input is indicated by a gray line. The shifts along the two axes is indicated by a curved arrow. In the dater point of view, one may say that the ‘phase shift’ is  $\kappa_c$  whereas the ‘amplification gain’ is  $\theta_c$ . In the counter point of view (which is closer to conventional system theory since the time domain is usually represented as the  $x$ -axis), the role of  $\kappa_c$  and  $\theta_c$  as phase shift and amplification gain are reversed. ■
+The points belonging to the Black plot are circled in the figure. At the right-hand side of this figure, the ‘trajectory’ of  $L_c$  is represented by a solid black line for  $c = 2/3$  (see also Figure 5.13) and the response of the system to this input is indicated by a gray line. The shifts along the two axes are indicated by a curved arrow. In the dater point of view, one may say that the ‘phase shift’ is  $\kappa_c$  whereas the ‘amplification gain’ is  $\theta_c$ . In the counter point of view (which is closer to conventional system theory since the time domain is usually represented as the  $x$ -axis), the role of  $\kappa_c$  and  $\theta_c$  as phase shift and amplification gain are reversed. ■
 
 ## 5.9 Notes
 
@@ -6971,13 +6768,11 @@ $$\bigoplus_{n \geq 1} u_n(t) = \begin{cases} 0 & \text{if } t \leq 0 ; \\ 1 & \
 
 This yields  $[S(\bigoplus_n u_n)](0) = 1$ , which is different from  $[\bigoplus_n S(u_n)](0) = 0$ . ■
 
-The set of linear systems is endowed with two internal and one external operations, namely
-
-**parallel composition:**  $S = S_1 \oplus S_2$  is defined as follows:
+The set of linear systems is endowed with two internal and one external operations, namely **parallel composition:**  $S = S_1 \oplus S_2$  is defined as follows:
 
 $$[S(u)](k) = [S_1(u)](k) \oplus [S_2(u)](k) \quad ; \quad (6.2)$$
 
-**series composition:**  $S = S_1 \otimes S_2$ ,<sup>1</sup> or more briefly,  $S_1 S_2$  is defined as follows:
+**series composition:**  $S = S_1 \otimes S_2$ ,[^1d] or more briefly,  $S_1 S_2$  is defined as follows:
 
 $$[S(u)](k) = [S_1(S_2(u))](k) \quad ; \quad (6.3)$$
 
@@ -7002,8 +6797,6 @@ The set of systems endowed with the first three operations defines an idempotent
 We have discussed how we can combine systems using compositions and feedbacks. Here, we describe some elementary though fundamental systems with which more complex systems can be built up.
 
 We first introduce the following notation.
-
-<sup>1</sup>We make the usual abuse of notation which consists in using the same symbol for external multiplication by a scalar and for internal multiplication of systems. This will be justified later on.
 
 **Notation 6.4** For  $f : \mathbb{R} \rightarrow \overline{\mathbb{R}}_{\max}, f_a^b f(s)$  denotes the supremum of  $f(s)$  when  $s$  ranges in the interval  $[a, b]$  (or e.g.  $(a, b]$  if  $a = -\infty$ ). We may also use the notation  $f_{\mathbb{R}} f(s)$  if  $a = -\infty$  and  $b = +\infty$ . ■
 
@@ -7210,9 +7003,9 @@ Once more, there is no loss of generality in considering the dioid of convex fun
 
 $$g : \mathbb{R} \rightarrow \overline{\mathbb{R}_{\max}} , \quad c \mapsto \oint_{\mathbb{R}} f(s) \otimes c^s . \quad (6.13)$$
 
-Then  $g$  is called the numerical transfer function<sup>2</sup> associated with  $f$ . The transform  $\mathcal{F}$  which maps  $f$  to  $g$  is called the evaluation homomorphism (as will be justified by the forthcoming Theorem 6.17).
+Then  $g$  is called the numerical transfer function[^2a] associated with  $f$ . The transform  $\mathcal{F}$  which maps  $f$  to  $g$  is called the evaluation homomorphism (as will be justified by the forthcoming Theorem 6.17).
 
-Five different complete and commutative idempotent algebras and dioids have been considered, and consequently five different meanings of  $\oplus$  and  $\otimes$  have been used. As usual, the context should indicate which one is meant according to the nature of elements on which these binary operations operate. Table 6.1 recalls the meaning of these operations. The application of the evaluation homomorphism to the impulse
+Five different complete and commutative idempotent algebras and dioids have been considered, and consequently five different meanings of  $\oplus$  and  $\otimes$  have been used. As usual, the context should indicate which one is meant according to the nature of elements on which these binary operations operate. Table 6.1 recalls the meaning of these operations. The application of the evaluation homomorphism to the impulse responses of the elementary systems is given in Table 6.2.
 
 Table 6.1: Five dioids
 
@@ -7228,8 +7021,6 @@ Table 6.1: Five dioids
 | $\varepsilon$ |                                | $\varepsilon(k) = -\infty \ , \ \forall k$                                                               | $\varepsilon(c) = -\infty \ , \ \forall c$                                          |
 | $e$           |                                | $\hat{\varepsilon}(k) = \begin{cases} 0 & \text{if } k \geq 0 \\ -\infty & \text{otherwise} \end{cases}$ | $e(c) = 0 \ , \ \forall c$                                                          |
 
-responses of the elementary systems is given in Table 6.2.
-
 **Theorem 6.17** *The evaluation homomorphism  $\mathcal{F}$  is a l.s.c. (in the sense of Definition 4.43) epimorphism (surjective homomorphism) from  $\mathcal{S}$  onto  $\mathcal{C}_{\text{cx}}$ .*
 
 **Proof** The homomorphism and l.s.c. properties are true by construction. Indeed,  $\mathcal{F}(f \oplus f') = \mathcal{F}(f) \oplus \mathcal{F}(f')$ , and its extension to infinite sums is true by commutativity of the sup operation. Finally  $\mathcal{F}(f \otimes f') = \mathcal{F}(f) \otimes \mathcal{F}(f')$  is true by definition of the  $\otimes$  operation in  $\mathcal{S}$ . Surjectivity arises from the fact that  $\mathcal{F}(\mathcal{S})$  is the set of the upper hulls of families of affine functions which coincides with the set of closed convex functions. ■
@@ -7239,8 +7030,6 @@ responses of the elementary systems is given in Table 6.2.
 1. 1. Clearly  $\mathcal{F}$  is not injective, for example
 
 $$c \oplus c^2 = [\mathcal{F}(\gamma \oplus \gamma^2)](c) = \left[ \mathcal{F}\left(\oint_1^2 \gamma^s\right) \right](c) \ .$$
-
-<sup>2</sup>In this chapter we will call it simply a transfer function because the notion of formal transfer is not used.
 
 Table 6.2: Impulse responses and transfer functions of the elementary systems
 
@@ -7268,11 +7057,9 @@ where  $[\mathcal{F}_e(f)](c) \stackrel{\text{def}}{=} \sup_k (kc - f(k))$  deno
 
 ### 6.4.2 Closed Concave Impulse Responses and Inputs
 
-It is well known that the Fenchel transform only characterizes closed convex functions; or otherwise stated, all functions having the same convex hull have the same Fenchel
+It is well known that the Fenchel transform only characterizes closed convex functions; or otherwise stated, all functions having the same convex hull have the same Fenchel transform. Rephrasing this result in terms of the evaluation homomorphism, we obtain that only the closed concave impulse responses are completely characterized by their transfer functions. For this subclass, the evaluation homomorphism is a tool as powerful as the Laplace transform in conventional system theory.
 
-transform. Rephrasing this result in terms of the evaluation homomorphism, we obtain that only the closed concave impulse responses are completely characterized by their transfer functions. For this subclass, the evaluation homomorphism is a tool as powerful as the Laplace transform in conventional system theory.
-
-**Theorem 6.19** *For  $g \in \mathcal{C}_{\text{cx}}$ , the subset  $\mathcal{F}^{-1}(g)$  admits a maximum element  $\mathcal{F}^\sharp(g)$  defined by*
+**Theorem 6.19** *For  $g \in C_{cx}$ , the subset  $\mathcal{F}^{-1}(g)$  admits a maximum element  $\mathcal{F}^\sharp(g)$  defined by*
 
 $$[\mathcal{F}^\sharp(g)](k) \stackrel{\text{def}}{=} \bigwedge_c g(x) \neq c^k = \inf_c [g(c) - ck] \quad (6.15)$$
 
@@ -7280,27 +7067,27 @@ $$[\mathcal{F}^\sharp(g)](k) \stackrel{\text{def}}{=} \bigwedge_c g(x) \neq c^k 
 
 **Proof** From the preceding considerations, we see that all the assumptions required in Theorem 4.50 are fulfilled. Then (6.15) is a straightforward extension of (3.11) to the continuous domain case. ■
 
-**Definition 6.20** *The subset  $\mathcal{S}_{\text{cv}}$  of  $\mathcal{S}$  consists of closed concave functions, that is, the functions which are concave, upper-semicontinuous (u.s.c. in the conventional sense) and either nowhere equal to  $\top$  or always equal to  $\top$ .*
+**Definition 6.20** *The subset  $\mathcal{S}_{cv}$  of  $\mathcal{S}$  consists of closed concave functions, that is, the functions which are concave, upper-semicontinuous (u.s.c. in the conventional sense) and either nowhere equal to  $\top$  or always equal to  $\top$ .*
 
-**Remark 6.21** The set  $\mathcal{S}_{\text{cv}}$  is closed for multiplication (sup-convolutions of concave u.s.c. functions yield concave u.s.c. functions), but not for addition (the upper hull of concave functions is not in general a concave function). It is closed for pointwise infimum. Therefore, this subset is not a subdioid of  $\mathcal{S}$ . ■
+**Remark 6.21** The set  $\mathcal{S}_{cv}$  is closed for multiplication (sup-convolutions of concave u.s.c. functions yield concave u.s.c. functions), but not for addition (the upper hull of concave functions is not in general a concave function). It is closed for pointwise infimum. Therefore, this subset is not a subdioid of  $\mathcal{S}$ . ■
 
 The next theorem tells us that the computation of the sup-convolution of two concave functions is equivalent to a pointwise addition and three Fenchel transforms. Knowing that there exists a fast Fenchel transform which is the analogue of the fast Fourier transform [31], this formula gives an efficient algorithm to compute sup-convolutions.
 
 **Theorem 6.22** *We have the formula*
 
-$$\forall f, g \in \mathcal{S}_{\text{cv}} , \quad h = f \otimes g = \mathcal{F}^\sharp(\mathcal{F}(f) \otimes \mathcal{F}(g)) ,$$
+$$\forall f, g \in \mathcal{S}_{cv} , \quad h = f \otimes g = \mathcal{F}^\sharp (\mathcal{F}(f) \otimes \mathcal{F}(g)) ,$$
 
 *which, in conventional notation, means*
 
-$$h(k) = \sup_{x+y=k} [f(x) + g(y)] = \mathcal{F}^\sharp(\mathcal{F}(f) + \mathcal{F}(g)) .$$
+$$h(k) = \sup_{x+y=k} [f(x) + g(y)] = \mathcal{F}^\sharp (\mathcal{F}(f) + \mathcal{F}(g)) .$$
 
-**Proof** Equation (6.15) shows that  $\mathcal{S}_{\text{cv}}$  equals  $\mathcal{F}^\sharp(\mathcal{C}_{\text{cx}})$ , since lower hulls of families of affine functions are closed concave functions. Therefore,
+**Proof** Equation (6.15) shows that  $\mathcal{S}_{cv}$  equals  $\mathcal{F}^\sharp (C_{cx})$ , since lower hulls of families of affine functions are closed concave functions. Therefore,
 
-$$\forall f \in \mathcal{S}_{\text{cv}} , \quad \mathcal{F}^\sharp \circ \mathcal{F}(f) = f .$$
+$$\forall f \in \mathcal{S}_{cv} , \quad \mathcal{F}^\sharp \circ \mathcal{F}(f) = f .$$
 
-Then, using the closedness of  $\mathcal{S}_{\text{cv}}$  and the homomorphism property of  $\mathcal{F}$ , we have
+Then, using the closedness of  $\mathcal{S}_{cv}$  and the homomorphism property of  $\mathcal{F}$ , we have
 
-$$f \otimes g = \mathcal{F}^\sharp \circ \mathcal{F}(f \otimes g) = \mathcal{F}^\sharp(\mathcal{F}(f) \otimes \mathcal{F}(g)) .$$
+$$f \otimes g = \mathcal{F}^\sharp \circ \mathcal{F}(f \otimes g) = \mathcal{F}^\sharp (\mathcal{F}(f) \otimes \mathcal{F}(g)) .$$
 
 ### 6.4.3 Closed Convex Inputs
 
@@ -7379,9 +7166,7 @@ Let us define five subsets of  $\mathcal{S}$  which may be considered as extensi
 
 **polynomial or dioid closure**  $K[\alpha]$  of  $K \cup \alpha$ : its elements are obtained by combining the elements of  $K \cup \alpha$  using a finite number of  $\oplus$  and  $\otimes$  operations;
 
-**rational closure**  $K(\alpha)$  of  $K \cup \alpha$ : its elements are obtained by combining the elements of  $K \cup \alpha$  using a finite number of  $\oplus$ ,  $\otimes$  and  $^*$  operations;
-
-**algebraic closure  $K\{\alpha\}$  of  $K \cup \alpha$ :** its elements are obtained by combining the elements of  $K \cup \alpha$  using a finite number of  $\oplus$  and  $\otimes$  operations and by solving polynomial equations with coefficients in  $K \cup \alpha$ ;
+**rational closure**  $K(\alpha)$  of  $K \cup \alpha$ : its elements are obtained by combining the elements of  $K \cup \alpha$  using a finite number of  $\oplus$ ,  $\otimes$  and  $^*$  operations; **algebraic closure  $K\{\alpha\}$  of  $K \cup \alpha$ :** its elements are obtained by combining the elements of  $K \cup \alpha$  using a finite number of  $\oplus$  and  $\otimes$  operations and by solving polynomial equations with coefficients in  $K \cup \alpha$ ;
 
 **series closure  $K[[\alpha]]$  of  $K \cup \alpha$ :** its elements are obtained by combining the elements of  $K \cup \alpha$  using a countable number of  $\oplus$  and  $\otimes$  operations: this is the completion of the polynomial closure;
 
@@ -7405,9 +7190,7 @@ The same difficulties arise in other polynomial (or dioid) closures such as  $\m
 
 ## 6.5.2 Examples of Polynomial Systems
 
-Table 6.3 gives the main examples of polynomial closures of  $\overline{\mathbb{R}_{\max}}$  or of  $\mathbb{B}$  used in this book. They are obtained from the set of scalars (identified with impulse responses  $\delta^d$ 
-
-as explained earlier) augmented with the impulse responses of some of the elementary systems encountered previously. We set  $\phi = \{\phi_{c_1}, \dots, \phi_{c_\ell}\}$ , where  $\phi_{c_i}$  is defined in Table 6.2. In the following, the  $c_i$  are assumed to be positive and therefore  $\phi_{c_i}$  is nondecreasing.
+Table 6.3 gives the main examples of polynomial closures of  $\overline{\mathbb{R}_{\max}}$  or  $\mathbb{B}$  used in this book. They are obtained from the set of scalars (identified with impulse responses  $\delta^d$ as explained earlier) augmented with the impulse responses of some of the elementary systems encountered previously. We set  $\phi = \{\phi_{c_1}, \dots, \phi_{c_\ell}\}$ , where  $\phi_{c_i}$  is defined in Table 6.2. In the following, the  $c_i$  are assumed to be positive and therefore  $\phi_{c_i}$  is nondecreasing.
 
 Table 6.3: Polynomial extensions.
 
@@ -7415,29 +7198,27 @@ Table 6.3: Polynomial extensions.
 
 ### 6.5.3 Characterization of Rational Systems
 
-A characterization of elements of  $K(\alpha)$  is given under the assumption that  $K$  is rationally closed (see Definition 4.99); this is the representation problem. In the present
-
-context, we defined a rational element as an element  $h$  obtained by a finite number of  $\oplus$ ,  $\otimes$  and  $*$  operations applied to elements of  $K \cup \alpha$ . The following result shows that only one  $*$  operation is needed with respect to the elements in  $\alpha$ . Consequently, it is easy to obtain a linear system which admits  $h$  as its impulse response.
+A characterization of elements of  $K(\alpha)$  is given under the assumption that  $K$  is rationally closed (see Definition 4.99); this is the representation problem. In the present context, we defined a rational element as an element  $h$  obtained by a finite number of  $\oplus$ ,  $\otimes$  and  $*$  operations applied to elements of  $K \cup \alpha$ . The following result shows that only one  $*$  operation is needed with respect to the elements in  $\alpha$ . Consequently, it is easy to obtain a linear system which admits  $h$  as its impulse response.
 
 **Theorem 6.29 (Representation of rational impulse responses)** *We assume that  $K$  is rationally closed (for example,  $K$  is a complete dioid). Then, for all  $h \in K(\alpha)$ , there exist  $n \in \mathbb{N}$ ,  $B, C \in K^n$  and  $A_i \in K^{n \times n}$ ,  $i = 1, \dots, \ell$ , such that*
 
-$$h = C'\left(\bigoplus_{i=1}^{\ell}\alpha_i A_i\right)^* B. \quad (6.18)$$
+$$h = C' \left( \bigoplus_{i=1}^{\ell} \alpha_i A_i \right)^* B . \quad (6.18)$$
 
 **Proof** Let us refer to Theorem 4.105 and set  $\mathcal{B} = K$ ,  $\mathcal{C} = K$ ,  $\mathcal{U} = K$  and  $\mathcal{V} = \alpha$ . Since  $K$  is supposed to be rationally closed, then  $\mathcal{U}^* = K$ ,  $\mathcal{U}^* \otimes \mathcal{B} = K$  and  $\mathcal{U}^* \otimes \mathcal{V}$  consists of linear combinations of elements of  $\alpha$  with coefficients in  $K$ . These observations lead to (6.18). ■
 
 **Example 6.30** Let us consider the element  $h$  of  $\overline{\mathbb{R}}_{\max}(\gamma)$  defined by  $h = ((1\gamma^3)^* \oplus (\gamma^2)^*)^*$ . Observe that  $\overline{\mathbb{R}}_{\max}$  is a complete dioid. Using (4.109) and the fact that  $(a^*)^* = a^*$ , we have  $h = ((1\gamma^3)^*)^*((\gamma^2)^*)^* = (1\gamma^3)^*(\gamma^2)^* = (1\gamma^3 \oplus \gamma^2)^*$  for which we obtain the realization
 
-$$x_2 = \gamma x_1, \quad x_3 = \gamma x_2, \quad x_1 = 1\gamma x_3 \oplus \gamma x_2 \oplus u, \quad y = x_1. \quad \blacksquare$$
+$$x_2 = \gamma x_1 , \quad x_3 = \gamma x_2 , \quad x_1 = 1\gamma x_3 \oplus \gamma x_2 \oplus u , \quad y = x_1 .$$
 
 In the case of nondecreasing impulse responses, the form of the rational functions may be explicited by specializing Theorem 6.29.
 
 **Corollary 6.31** *Every  $h \in \hat{\overline{\mathbb{R}}}_{\max}(\phi)$  can be written*
 
-$$h = \bigoplus_{i=1}^{\ell} h_i \phi_{c_i}, \quad h_i \in \overline{\mathbb{R}}_{\max}, \quad i = 1, \dots, \ell.$$
+$$h = \bigoplus_{i=1}^{\ell} h_i \phi_{c_i} , \quad h_i \in \overline{\mathbb{R}}_{\max} , \quad i = 1, \dots, \ell .$$
 
 **Proof** Using Theorem 6.29 with  $K = \hat{\overline{\mathbb{R}}}_{\max}$  (this is a complete, hence rationally closed, dioid) and  $\alpha = \phi$ , we can write
 
-$$h = c'\left(\bigoplus_{i=1}^{\ell} a_i \phi_{c_i}\right)^* b,$$
+$$h = c' \left( \bigoplus_{i=1}^{\ell} a_i \phi_{c_i} \right)^* b ,$$
 
 where the entries of  $b$ ,  $c$  and  $a_i$  belong to  $\hat{\overline{\mathbb{R}}}_{\max}$ . By expanding the  $*$  expression and by using the simplification rules given in (6.7), we obtain the form claimed in the statement of the corollary, but with coefficients  $\hat{h}_i$  of the  $\phi_{c_i}$  belonging to  $\hat{\overline{\mathbb{R}}}_{\max}$ . As such, they can be written  $\hat{h}_i = \hat{e}h_i$  for some  $h_i \in \overline{\mathbb{R}}_{\max}$ . On the other hand, recall that we assumed  $c_i > 0$  for all  $i$ , which implies that the  $\phi_{c_i}$  are nondecreasing. Hence  $\hat{e}\phi_{c_i} = \phi_{c_i}$ . This observation allows us to adopt the  $h_i$  as the coefficients of the  $\phi_{c_i}$ . ■
 
@@ -7509,9 +7290,7 @@ $$x_1 = \phi_{c_1} u, \dots, x_{\ell} = \phi_{c_{\ell}} u, \quad y = Cx,$$
 
 with  $C = (h_1 \dots h_{\ell})$ , is minimal if and only if the points  $(c_i, h_i) \in \mathbb{R}^+ \times \overline{\mathbb{R}}$  are the corners of the graph of a decreasing and concave piecewise linear function.
 
-**Proof** Let  $c_{i_{\min}} = \min_i c_i$  and  $c_{i_{\max}} = \max_i c_i$ . Over  $\mathbb{R}^+$ ,  $h$  is the upper hull of  $\ell$  affine functions  $x \mapsto c_i x + h_i$ , whereas  $h(x) = -\infty$  for  $x < 0$ . Since we are interested in determining whether the  $\ell$  affine functions are all needed to represent  $h$ , it does not matter if we replace  $h$  by a new function  $H$  such that  $H(x) = h(x)$  for  $x \geq 0$  and  $H(x) = +\infty$  for  $x > 0$ . This  $H$  is convex and is fully characterized by its Fenchel transform (see Remark 3.36). This latter function also is convex and piecewise linear, and it admits some of the points  $(c_i, -h_i)$  as the corners of its graph. Moreover, owing to our assumption that  $H(x) = +\infty$  for  $x < 0$ , this function is constant at the value  $-h_{i_{\min}}$  on the left of  $c_{i_{\min}}$  and is equal to  $+\infty$  beyond  $c_{i_{\max}}$ . Because of the horizontal branch of the graph at the left-hand side, the first slope is zero and the next slopes are all positive since the slope of a convex function is nondecreasing in general, and moreover it strictly increases when a corner is traversed. Any pair  $(c_i, -h_i)$  which is not a corner
-
-of the graph of the Fenchel transform can be discarded without changing this function. The corresponding affine function of  $x$  can also be discarded without changing  $h$ . The statement of the theorem expresses these conditions, which are obviously necessary and sufficient, up to the change of  $-h_i$  into  $h_i$ . ■
+**Proof** Let  $c_{i_{\min}} = \min_i c_i$  and  $c_{i_{\max}} = \max_i c_i$ . Over  $\mathbb{R}^+$ ,  $h$  is the upper hull of  $\ell$  affine functions  $x \mapsto c_i x + h_i$ , whereas  $h(x) = -\infty$  for  $x < 0$ . Since we are interested in determining whether the  $\ell$  affine functions are all needed to represent  $h$ , it does not matter if we replace  $h$  by a new function  $H$  such that  $H(x) = h(x)$  for  $x \geq 0$  and  $H(x) = +\infty$  for  $x > 0$ . This  $H$  is convex and is fully characterized by its Fenchel transform (see Remark 3.36). This latter function also is convex and piecewise linear, and it admits some of the points  $(c_i, -h_i)$  as the corners of its graph. Moreover, owing to our assumption that  $H(x) = +\infty$  for  $x < 0$ , this function is constant at the value  $-h_{i_{\min}}$  on the left of  $c_{i_{\min}}$  and is equal to  $+\infty$  beyond  $c_{i_{\max}}$ . Because of the horizontal branch of the graph at the left-hand side, the first slope is zero and the next slopes are all positive since the slope of a convex function is nondecreasing in general, and moreover it strictly increases when a corner is traversed. Any pair  $(c_i, -h_i)$  which is not a corner of the graph of the Fenchel transform can be discarded without changing this function. The corresponding affine function of  $x$  can also be discarded without changing  $h$ . The statement of the theorem expresses these conditions, which are obviously necessary and sufficient, up to the change of  $-h_i$  into  $h_i$ . ■
 
 **Definition 6.37 (Minimal realization in  $\hat{\mathbb{R}}_{\max}(\hat{\gamma})$ )** Given  $h \in \hat{\mathbb{R}}_{\max}(\hat{\gamma})$ , the minimal realization problem consists in finding a triple  $(A, B, C) \in \overline{\mathbb{R}_{\max}^{n \times n}} \times \overline{\mathbb{R}_{\max}^n} \times \overline{\mathbb{R}_{\max}^n}$  with minimal  $n$  such that  $h = C(\hat{\gamma}A)^*B$ . Equivalently, if  $y = hu$ , then there exists  $x \in (\hat{\mathbb{R}}_{\max}(\hat{\gamma}))^n$  such that  $(u, x, y)$  satisfy:
 
@@ -7571,15 +7350,13 @@ $$\forall k, \quad \mu' \leq \mu \Rightarrow v(k - \mu') \geq v(k - \mu) \Righta
 
 The results follow immediately. ■
 
-**Remark 6.41** We refer the reader to Example 4.65 for the manipulation of  $\emptyset$  in  $\overline{\mathbb{R}_{\max}}$  and to §4.6.2 for the matrix formulæ involving  $\emptyset$ . It may be useful to recall the point of view adopted in [49]. With the choice of primitives used therein, the residuation operator can be evaluated as follows in the case of vectors over  $\mathbb{R}_{\max}$ . Let us first introduce the following notation: an overlined (square or nonsquare) matrix or vector will denote the transposed matrix or vector in which, moreover, the (conventional) sign of all entries has been changed to the opposite. For example, if  $a = \begin{pmatrix} 2 & 3 \end{pmatrix}$ , then  $\overline{a} = \begin{pmatrix} -2 & -3 \end{pmatrix}'$ ; if  $h \in \mathcal{S}$ , then  $\overline{h}(t) = -h(-t)$ .<sup>3</sup> Then we have  $u \neq v = \overline{v \otimes \overline{u}}$  and  $v \not\approx u = \overline{\overline{u} \otimes v}$ , where  $\otimes$  still denotes the matrix product in  $\mathbb{R}_{\max}$ . These formulæ hold also true in  $\overline{\mathbb{R}_{\max}}$ : we have
+**Remark 6.41** We refer the reader to Example 4.65 for the manipulation of  $\emptyset$  in  $\overline{\mathbb{R}_{\max}}$  and to §4.6.2 for the matrix formulæ involving  $\emptyset$ . It may be useful to recall the point of view adopted in [49]. With the choice of primitives used therein, the residuation operator can be evaluated as follows in the case of vectors over  $\mathbb{R}_{\max}$ . Let us first introduce the following notation: an overlined (square or nonsquare) matrix or vector will denote the transposed matrix or vector in which, moreover, the (conventional) sign of all entries has been changed to the opposite. For example, if  $a = \begin{pmatrix} 2 & 3 \end{pmatrix}$ , then  $\overline{a} = \begin{pmatrix} -2 & -3 \end{pmatrix}'$ ; if  $h \in \mathcal{S}$ , then  $\overline{h}(t) = -h(-t)$ .[^3] Then we have  $u \neq v = \overline{v \otimes \overline{u}}$  and  $v \not\approx u = \overline{\overline{u} \otimes v}$ , where  $\otimes$  still denotes the matrix product in  $\mathbb{R}_{\max}$ . These formulæ hold also true in  $\overline{\mathbb{R}_{\max}}$ : we have
 
-$$\overline{\top} = \varepsilon \emptyset \varepsilon = \overline{\varepsilon \otimes \overline{\varepsilon}} = \overline{\varepsilon \otimes \overline{\top}} , \quad \overline{\top} = \overline{\top} \emptyset \overline{\top} = \overline{\overline{\top} \otimes \overline{\top}} = \overline{\overline{\top} \otimes \varepsilon} .$$
+$$\top = \varepsilon \emptyset \varepsilon = \overline{\varepsilon \otimes \overline{\varepsilon}} = \overline{\varepsilon \otimes \top} , \quad \top = \top \emptyset \top = \overline{\top \otimes \top} = \overline{\top \otimes \varepsilon} .$$
 
 It is also useful to recall the De Morgan formulæ for the sup and the inf (see (4.9)–(4.11)) and in particular the following formula:
 
-$$\overline{a \otimes b} = \overline{b} \odot \overline{a} ,$$
-
-<sup>3</sup>Indeed, if we view the convolution as an extension of the matrix product with infinite-dimensional elements (for special matrices in which entry  $(i, j)$  depends only on the difference  $t = i - j$ ), then  $\overline{h}(t) = -h(-t)$  is the composition of transposition and of change of sign.
+$$\overline{a \otimes b} = \overline{b \odot \overline{a}} ,$$
 
 where  $\odot$  denotes the matrix product based on min and  $+$  (the absorbing element for scalar multiplication being now  $\mathbb{T} = +\infty$ : we have  $\varepsilon \otimes \mathbb{T} = \varepsilon$  but  $\varepsilon \odot \mathbb{T} = \mathbb{T}$ ). For example,
 
@@ -7675,13 +7452,11 @@ Conversely, if (B) does not hold, that is, there exists a pair  $(i, j)$  such t
 
 **Definition 6.48 (Internal stability)** *When the equivalent conditions (A) and (B) hold true for all inputs of the type described in Theorem 6.47, we say that the realization is internally stable.*
 
-**Remark 6.49** Owing to Remark 6.42 (point 4), in the situation of Definition 6.47, and if all daters  $x_i$  remain finite, one can obtain an upper bound for the sojourn times of tokens in any internal path of the event graph (using appropriate shifts  $\mu$ ). The
-
-condition that the  $x_i$  remain finite is satisfied if the inputs remain finite (no indefinite ‘starving’ of tokens at the input transitions) and if the system has no deadlocks. A deadlock would be revealed by infinite asymptotic slopes for the daters associated with transitions belonging to the deadlocked circuits.
+**Remark 6.49** Owing to Remark 6.42 (point 4), in the situation of Definition 6.47, and if all daters  $x_i$  remain finite, one can obtain an upper bound for the sojourn times of tokens in any internal path of the event graph (using appropriate shifts  $\mu$ ). The condition that the  $x_i$  remain finite is satisfied if the inputs remain finite (no indefinite ‘starving’ of tokens at the input transitions) and if the system has no deadlocks. A deadlock would be revealed by infinite asymptotic slopes for the daters associated with transitions belonging to the deadlocked circuits.
 
 However, even for internally stable event graphs with finite inputs and no deadlocks, it might happen that tokens incur unbounded sojourn times: this typically occurs in places which are located immediately downstream of  $u$ -transitions (sources), when one uses inputs which are too fast with respect to the potential throughput of the event graph (that is, when the asymptotic slopes of these inputs are *less* than the common value of the asymptotic slopes of the  $x_i$ ). ■
 
-**Corollary 6.50** *Given a rational impulse response  $h$  and a realization described by a triple of matrices<sup>4</sup>  $(A, B, C)$ , this realization is internally stable if and only*
+**Corollary 6.50** *Given a rational impulse response  $h$  and a realization described by a triple of matrices[^4]  $(A, B, C)$ , this realization is internally stable if and only*
 
 $$\forall i, j , (H \not H)_{ij} \neq \varepsilon ,$$
 
@@ -7694,8 +7469,6 @@ where  $H \stackrel{\text{def}}{=} \hat{e}(\gamma A)^* B$ .
 **Proof** Indeed if the internal subgraph is strongly connected, for any pair of internal nodes  $(i, j)$ , there exists a path  $\rho$  from  $j$  to  $i$  containing  $\mu_\rho$  tokens ( $\mu_\rho$  may be equal to 0). Then we have  $x_i(k) \geq \alpha_\rho \otimes x_j(k - \mu_\rho)$ , where  $\alpha_\rho$  is the sum of the holding times of the places in the path  $\rho$  (i.e.  $\alpha_\rho = |\rho|_w$ ;  $\alpha_\rho > \varepsilon$ , indeed  $\alpha_\rho \geq e$ ). Therefore  $(T_{xx})_{ij}(k, \mu_\rho) \geq t_\rho$  for all  $k$ . This holds for any input and Definition 6.48 is satisfied. ■
 
 When a given (open-loop) event graph is not internally stable, we consider the problem of obtaining this property by ‘closing the loop’ between inputs and outputs. By this we mean that  $u$  will be obtained from  $y$  by  $u = Fy \oplus v$ , where  $F$  is a ‘feedback’ matrix of appropriate dimensions with entries in  $\overline{\mathbb{R}_{\max}}(\gamma)$ , and  $v$  is the new input (of the same dimension as  $u$ ). The situation is depicted in Figure 6.5 from which it appears that (at least some components of)  $u$ , respectively  $y$ , do no longer correspond to sources, respectively sinks. The feedback should in general be dynamic in the sense that  $F$  should indeed contain terms  $a(n)\gamma^n$  with  $n \geq 1$  and  $a(n) \geq e$ , in order to avoid deadlocks in the closed-loop system. A term of this type in  $F_{ij}$  means that there exists a path from  $y_j$  to  $u_i$  (in grey in the figure) with a total number of  $n$  tokens in the initial marking and a total holding time of  $a(n)$  time units.
-
-<sup>4</sup>See Definition 6.37, except that minimality is not required here.
 
 Figure 6.5: An unstable timed event graph with a stabilizing feedback
 
@@ -7731,7 +7504,7 @@ An interesting question is to determine the *minimum* number of tokens (which ma
 
 This chapter is based on the two articles [111] and [112]. The idea of extending the application of the max-plus algebra to continuous systems was proposed by R. Nikoukhah during a Max-Plus' working group meeting. It is quite natural once one realizes that time-invariant max-plus linear systems indeed perform sup-convolutions of the inputs with their impulse responses. Continuous Petri nets have also been studied in [14] and [99].
 
-Formal and numerical transfer functions are isomorphic in conventional algebra, and therefore they are not always clearly distinguished in the literature on system theory. The situation is quite different in the max-plus context. The terminology 'transfer function' was reserved for the Fenchel transform of the impulse response in this chapter.
+Formal and numerical transfer functions are isomorphic in conventional algebra, and therefore they are not always clearly distinguished in the literature on system theory. The situation is quite different in the max-plus context. The terminology ‘transfer function’ was reserved for the Fenchel transform of the impulse response in this chapter.
 
 In the literature on optimization, the idea of considering dynamic systems based on vector sums of convex objects appeared from time to time but with no connection to the modeling of synchronization mechanisms.
 
@@ -7777,11 +7550,9 @@ For each section of the chapter, we will try to indicate which level is consider
 
 ### 7.2.1 The Event Graph
 
-We first consider a simple example of an event graph with a single input: the event graph has two transitions  $q_1$  and  $q_2$ , two places  $p_1$  and  $p_2$ , and the following topology:  $p_2$  is a recycling of  $q_2$ ,  $\pi(p_1) = q_1$ ,  $\sigma(p_1) = q_2$ , and  $q_1$  is an input transition with input sequence  $\{u(k)\}_{k \geq 1}$ . The initial marking has one token in  $p_i$ , with lag time  $w_i$ ,  $i = 1, 2$ , so that the set  $\mathcal{Q}'$  of transitions followed by at least one place with nonzero initial marking is  $\{q_2\}$  (see Figure 7.1). The holding times in  $p_1$  are all zero, whereas
+We first consider a simple example of an event graph with a single input: the event graph has two transitions  $q_1$  and  $q_2$ , two places  $p_1$  and  $p_2$ , and the following topology:  $p_2$  is a recycling of  $q_2$ ,  $\pi(p_1) = q_1$ ,  $\sigma(p_1) = q_2$ , and  $q_1$  is an input transition with input sequence  $\{u(k)\}_{k \geq 1}$ . The initial marking has one token in  $p_i$ , with lag time  $w_i$ ,  $i = 1, 2$ , so that the set  $\mathcal{Q}'$  of transitions followed by at least one place with nonzero initial marking is  $\{q_2\}$  (see Figure 7.1). The holding times in  $p_1$  are all zero, whereas those in  $p_2$  are given by the sequence  $\{\alpha(k)\}$ . Observe that  $M = 1$  and that both  $|\mathcal{Q}'|$  and  $|\mathcal{I}|$  are equal to 1. Accordingly, the matrices  $\overline{A}(k, k - 1)$  and  $\overline{B}(k, k - 1)$  in (2.38) are one-dimensional:
 
 Figure 7.1: A simple example
-
-those in  $p_2$  are given by the sequence  $\{\alpha(k)\}$ . Observe that  $M = 1$  and that both  $|\mathcal{Q}'|$  and  $|\mathcal{I}|$  are equal to 1. Accordingly, the matrices  $\overline{A}(k, k - 1)$  and  $\overline{B}(k, k - 1)$  in (2.38) are one-dimensional:
 
 $$\overline{A}(k, k - 1) = (\alpha(k)) \quad , \quad \overline{B}(k, k - 1) = (e) \quad .$$
 
@@ -7789,13 +7560,11 @@ Let  $A(k) = \alpha(k + 1)$ . Equation (2.38) reads
 
 $$x(k + 1) = A(k)x(k) \oplus u(k) \oplus v(k + 1) \quad , \quad k \geq 0 \quad , \quad (7.1)$$
 
-where  $v(1) = w_1 \oplus w_2$  and  $v(k) = \varepsilon$  for  $k \neq 1$ . In this equation the continuation for  $(u(0), x(0))$  is  $(u(0), x(0)) = (\varepsilon, \varepsilon)$ . The input is weakly compatible if  $u(1) \geq e$ . The initial lag times are weakly compatible if
+where  $v(1) = w_1 \oplus w_2$  and  $v(k) = \varepsilon$  for  $k \neq 1$ . In this equation the continuation for or  $(u(0), x(0))$  is  $(u(0), x(0)) = (\varepsilon, \varepsilon)$ . The input is weakly compatible if  $u(1) \geq e$ . The initial lag times are weakly compatible if
 
 $$w_2 \leq \alpha(1) \quad , \quad w_1 \leq e \quad \text{and} \quad w_1 \oplus w_2 \geq e \quad . \quad (7.2)$$
 
-Since each transition is followed by at most one place with a nonzero initial marking, any weakly compatible initial condition is compatible, so that we can rewrite the
-
-preceding equation as
+Since each transition is followed by at most one place with a nonzero initial marking, any weakly compatible initial condition is compatible, so that we can rewrite the preceding equation as
 
 $$x(k+1) = A(k)x(k) \oplus u(k) , \quad k \geq 0 , \quad (7.3)$$
 
@@ -7919,7 +7688,7 @@ $$N^+(1) = \sum_{h=1}^{\infty} 1_{\{x(1) \geq u(h)\}} = \sum_{h=1}^{\infty} 1_{\
 
 where  $\sum_1^0 = 0$  by convention. Similarly, when using the convention  $\sum_2^1 = 0$ , we obtain
 
-$$\begin{aligned} N^+(2) &= \sum_{h=2}^{\infty} 1_{\{x(2) \geq u(h)\}} = \sum_{h=2}^{\infty} 1_{\{X_2 \circ \theta^2 \geq \sum_{l=2}^{h-1} U_{\circ} \theta^l\}} \\ &= \sum_{h=2}^{\infty} 1_{\{\Delta \circ \theta \geq \sum_{l=1}^{h-1} U_{\circ} \theta^l\} \circ \theta} = N^+(1) \circ \theta , \end{aligned}$$
+$$\begin{aligned} N^+(2) &= \sum_{h=2}^{\infty} 1_{\{x(2) \geq u(h)\}} = \sum_{h=2}^{\infty} 1_{\{X_2 \circ \theta^2 \geq \sum_{l=2}^{h-1} U_l \circ \theta^l\}} \\ &= \sum_{h=2}^{\infty} 1_{\{\Delta \circ \theta \geq \sum_{l=1}^{h-1} U_l \circ \theta^l\}} \theta = N^+(1) \circ \theta , \end{aligned}$$
 
 and more generally  $N^+(k+1) = N^+(1) \circ \theta^k$ .
 
@@ -7963,13 +7732,13 @@ Since  $U$  is a.s. finite ( $U$  is assumed to have a finite mean), it follows 
 
 **Lemma 7.10 (Backward star)** *The following relation holds:*
 
-$$\Delta(k) = \bigoplus_{l=0}^k \bigotimes_{h=1}^l F_{\circ} \theta^{-h} , \quad (7.13)$$
+$$\Delta(k) = \bigoplus_{l=0}^k \bigotimes_{h=1}^l F_{\circ} \theta^{-h}, \quad (7.13)$$
 
 *where the  $\otimes$ -product over an empty set (when  $l = 0$ ) is  $e$  by convention.*
 
 **Proof** The proof is by induction on  $k$ . The relation holds true for  $k = 0$  since both sides are equal to  $e$ . Assume the relation holds up to some  $k \geq 0$ . Then using (7.12), we obtain
 
-$$\begin{aligned} \Delta(k+1) &= F_{\circ} \theta^{-1} \otimes \left( \bigoplus_{l=0}^k \bigotimes_{h=1}^l F_{\circ} \theta^{-h} \right)_{\circ} \theta^{-1} \oplus e \\ &= \left( \bigoplus_{l=1}^{k+1} \bigotimes_{h=1}^l F_{\circ} \theta^{-h} \right) \oplus e = \bigoplus_{l=0}^{k+1} \bigotimes_{h=1}^l F_{\circ} \theta^{-h} , \end{aligned}$$
+$$\begin{aligned} \Delta(k+1) &= F_{\circ} \theta^{-1} \otimes \left( \bigoplus_{l=0}^k \bigotimes_{h=1}^l F_{\circ} \theta^{-h} \right)_{\circ} \theta^{-1} \oplus e \\ &= \left( \bigoplus_{l=1}^{k+1} \bigotimes_{h=1}^l F_{\circ} \theta^{-h} \right) \oplus e = \bigoplus_{l=0}^{k+1} \bigotimes_{h=1}^l F_{\circ} \theta^{-h}, \end{aligned}$$
 
 where we used the distributivity of  $\otimes$  with respect to  $\oplus$  and the associativity and commutativity of  $\oplus$  to pass from the first expression to the second in the last equation. ■
 
@@ -8281,7 +8050,7 @@ $$|x(k, e)|_{\oplus} = |A_{\circ} \theta^{k-1} \dots A e|_{\oplus} = |A_{\circ} 
 
 we obtain from Lemma 7.26 that for all  $k \geq 1$ , and all  $0 \leq p \leq k$ ,
 
-$$|A_{\circ} \theta^{k- \dots A_{\circ} \theta^p A_{\circ} \theta^{p-1} \dots A|_{\oplus} \circ \theta^m \leq |A_{\circ} \theta^{k-1} \dots A_{\circ} \theta^p|_{\oplus} \circ \theta^m |A_{\circ} \theta^{p-1} \dots A|_{\oplus} \circ \theta^m,$$
+$$|A_{\circ} \theta^{k-1} \dots A_{\circ} \theta^p A_{\circ} \theta^{p-1} \dots A|_{\oplus} \circ \theta^m \leq |A_{\circ} \theta^{k-1} \dots A_{\circ} \theta^p|_{\oplus} \circ \theta^m |A_{\circ} \theta^{p-1} \dots A|_{\oplus} \circ \theta^m,$$
 
 that is,  $\xi_{m,m+k} \leq \xi_{m,m+p} + \xi_{m+p,m+k}$ , so that  $\xi_{m,m+k}$  is a nonnegative and integrable subadditive process. From Kingman's Theorem on subadditive ergodic processes (see Theorem 7.106), we obtain
 
@@ -8371,11 +8140,9 @@ Consider the decomposition of  $\mathcal{G}(A)$  into its m.s.c.s.'s (§2.2). Fo
 
 **Remark 7.34** In the particular case when the equation of interest is that of a nonautonomous event graph of the form (7.32), each recycled transition associated with an input transition will be seen as a source subgraph. ■
 
-When there is no ambiguity, the notation  $\pi$ ,  $\pi^*$  and  $\pi^+$  will be used to represent the usual sets of predecessor nodes in the *reduced graph*. Without loss of generality,
+When there is no ambiguity, the notation  $\pi$ ,  $\pi^*$  and  $\pi^+$  will be used to represent the usual sets of predecessor nodes in the *reduced graph*. Without loss of generality, the numbering of the nodes is assumed to be compatible with the graph in the sense that  $(m, n) \in \overline{\mathcal{E}}$  implies  $m < n$ . In particular, the source subgraphs are numbered  $\{1, \dots, N_0\}$ . For all  $1 \leq n \leq N_A$ , we will make use of the restrictions  $A_{(n)(m)}$ ,  $x_{(n)}$ ,  $A_{(\leq n)(\leq m)}$ ,  $x_{(\leq n)}$ , etc. defined in Notation 2.5.
 
-the numbering of the nodes is assumed to be compatible with the graph in the sense that  $(m, n) \in \overline{\mathcal{E}}$  implies  $m < n$ . In particular, the source subgraphs are numbered  $\{1, \dots, N_0\}$ . For all  $1 \leq n \leq N_A$ , we will make use of the restrictions  $A_{(n)(m)}$ ,  $x_{(n)}$ ,  $A_{(\leq n)(\leq m)}$ ,  $x_{(\leq n)}$ , etc. defined in Notation 2.5.
-
-The maximal Lyapunov exponent associated with the matrix  $A_{(n)}(k) \stackrel{\text{def}}{=} A_{(n)(n)}(k)$  (respectively  $A_{(\leq n)} \stackrel{\text{def}}{=} A_{(\leq n)(\leq n)}$  or  $A_{(< n)} \stackrel{\text{def}}{=} A_{(< n)(< n)}$ ) will be denoted  $\mathfrak{a}_{(n)}$  (respectively  $a_{(\leq n)}$  or  $a_{(< n)}$ ).
+The maximal Lyapunov exponent associcured with the matrix  $A_{(n)}(k) \stackrel{\text{def}}{=} A_{(n)(n)}(k)$  (respectively  $A_{(\leq n)} \stackrel{\text{def}}{=} A_{(\leq n)(\leq n)}$  or  $A_{(< n)} \stackrel{\text{def}}{=} A_{(< n)(< n)}$ ) will be denoted  $\mathfrak{a}_{(n)}$  (respectively  $a_{(\leq n)}$  or  $a_{(< n)}$ ).
 
 Observe that in general,  $x_{(n)}(k)$  does not coincide with the solution of the evolution equation
 
@@ -8433,11 +8200,11 @@ $$a_{(\leq n)} = \bigoplus_{m \in \pi^*(n)} a_{(m)} . \quad (7.49)$$
 
 **Proof** We first prove that
 
-$$\lim_{k \rightarrow \infty} |s(n, k)|_{\oplus}^{1/k} = a_{(<n)} \quad \text{a.s.}, \quad (7.50)$$
+$$\lim_{k \rightarrow \infty} |s(n, k)|_{\oplus}^{1/k} = a_{(<n)} \quad \text{a.s.} , \quad (7.50)$$
 
 for all  $N_0 < n \leq N$ . From (7.48), we obtain that
 
-$$|s(n, k+1)|_{\oplus} \leq |A(k)|_{\oplus} \left( \bigoplus_{m \in \pi^+(n)} |x_{(m)}(k)|_{\oplus} \right),$$
+$$|s(n, k+1)|_{\oplus} \leq |A(k)|_{\oplus} \left( \bigoplus_{m \in \pi^+(n)} |x_{(m)}(k)|_{\oplus} \right) ,$$
 
 so that
 
@@ -8453,7 +8220,7 @@ $$\liminf_{k \rightarrow \infty} |s(n, k)|_{\oplus}^{1/k} \leq a_{(<m)} \quad \t
 
 By using the same type of arguments as in Lemma 7.35, from (7.48) we obtain that
 
-$$|s(n, k+1)|_{\oplus} \geq |x_{(<n)}(k-n)|_{\oplus} \quad \text{a.s.},$$
+$$|s(n, k+1)|_{\oplus} \geq |x_{(<n)}(k-n)|_{\oplus} \quad \text{a.s.} ,$$
 
 which in turn implies
 
@@ -8489,11 +8256,9 @@ Therefore,  $a_{(\leq n)} \geq a_{(<n)}$ , and  $a_{(\leq n)} > a_{(<n)}$  impli
 
 **Example 7.37 (Acyclic fork-join networks of queues)** Consider the stochastic event graph of Figure 7.2. This example features an acyclic fork-join queuing network which is characterized by an acyclic graph  $\widehat{G} = (\widehat{V}, \widehat{\mathcal{E}})$ , with nodes  $\{0, 1, \dots, n\}$ . In this graph,  $\widehat{\pi}(j)$  will denote the set of predecessors of node  $j$  and  $\widehat{\sigma}(j)$  the set of its successors. This graph has a single source node denoted 0.
 
-With this graph, we associate a FIFO stochastic event graph, for which we use the conventional notation. The set of transitions is  $\{q_0, q_1, \dots, q_n\}$ ; each transition  $q_j$  is recycled, with associated place  $p_{jj}$ ,  $0 \leq j \leq n$ ; in addition, a place  $p_{ji}$  is associated with each pair of nodes  $0 \leq i, j \leq n$  such that  $i \in \widehat{\pi}(j)$ . Transition  $q_0$ ,
+With this graph, we associate a FIFO stochastic event graph, for which we use the conventional notation. The set of transitions is  $\{q_0, q_1, \dots, q_n\}$ ; each transition  $q_j$  is recycled, with associated place  $p_{jj}$ ,  $0 \leq j \leq n$ ; in addition, a place  $p_{ji}$  is associated with each pair of nodes  $0 \leq i, j \leq n$  such that  $i \in \widehat{\pi}(j)$ . Transition  $q_0$ , which generates the input to the queuing network, is a recycled transition such that  $\sigma(q_0) = \{p_{00}, p_{i0}\}_{i \in \hat{\sigma}(0)}$ , and  $\pi(q_0) = \{p_0\}$ . Transition  $q_j$ , which represents queue  $j$  of the queuing network, admits the set  $\{p_{jj}, p_{ji}\}_{i \in \hat{\pi}(j)}$  as a predecessor set and the set  $\{p_{jj}, p_{ij}\}_{i \in \hat{\sigma}(j)}$  as a successor set.
 
 Figure 7.2: An acyclic fork-join network of queues
-
-which generates the input to the queuing network, is a recycled transition such that  $\sigma(q_0) = \{p_{00}, p_{i0}\}_{i \in \hat{\sigma}(0)}$ , and  $\pi(q_0) = \{p_0\}$ . Transition  $q_j$ , which represents queue  $j$  of the queuing network, admits the set  $\{p_{jj}, p_{ji}\}_{i \in \hat{\pi}(j)}$  as a predecessor set and the set  $\{p_{jj}, p_{ij}\}_{i \in \hat{\sigma}(j)}$  as a successor set.
 
 If  $\hat{\sigma}(j)$  has two or more elements, one says that there is a ‘fork’ from queue  $j$  to the queues of  $\hat{\sigma}(j)$ . As a result of this fork, when a departure takes place from queue  $j$ , this creates simultaneous arrivals into successor queues. Similarly, when  $\hat{\pi}(j)$  has two or more elements, one says that there is a ‘join’. Clearly, the effect of a join in queue  $j$  is to synchronize the outputs of the queues of  $\hat{\pi}(j)$ .
 
@@ -8655,7 +8420,7 @@ The following expansion of the backward process generalizes the star operation o
 
 $$\Delta(k) = \bigoplus_{l=0}^k \left( \bigotimes_{h=1}^l A(-h+1) \right) C(-l-1) \left( \bigotimes_{h=1}^l U_-(h-l-1) \right) \quad (7.62)$$
 
-holds, where the  $\otimes$ -product over an empty set (when  $l=0$ ) is equal to  $e$  by convention, and  $C(k) = B(k+1)U_+(k)U_-(k)$ . This formula holds true for  $k=\infty$  when taking  $\Delta(\infty) = \Delta$ .
+*holds, where the  $\otimes$ -product over an empty set (when  $l=0$ ) is equal to  $e$  by convention, and  $C(k) = B(k+1)U_+(k)U_-(k)$ . This formula holds true for  $k=\infty$  when taking  $\Delta(\infty) = \Delta$ .*
 
 As in our previous example, the nondecreasingness of the sequence  $\{\Delta(k)\}$  becomes transparent from this formula.
 
@@ -8702,13 +8467,13 @@ We conclude this section with an algebraic interpretation of the assumptions on 
 
 are equivalent to the existence of a unique finite  $\mathbb{R}^m$  eigenvector  $y$ , with  $y_1 = e$ , and a unique eigenvalue  $\beta \in \mathbb{R}$  such that  $Vy = \beta y \circ \theta$  and  $V = (\beta y \circ \theta) \neq y$ .
 
-**Proof** We first show that under the first two conditions, there exists a unique pair of finite vectors  $(y, z)$  such that  $y_1 = e$  and  $V = z \neq y$ . We have  $V = v(1) \neq v(0) = z \neq y$ , where  $y_i \stackrel{\text{def}}{=} v_i(0) \neq v_1(0)$  and  $z_i \stackrel{\text{def}}{=} v_i(1) \neq v_1(0)$ . We have  $y_1 = e$ ; let us show that  $y$  and  $z$  are uniquely defined from  $V$ : from the very definition of  $\neq$ , we have
+**Proof** We first show that under the first two conditions, there exists a unique pair of finite vectors  $(y, z)$  such that  $y_1 = e$  and  $V = z \neq y$ . We have  $V = v(1) \neq v(0) = z \neq y$ , where  $y_i \stackrel{\text{def}}{=} v_i(0) \neq v_1(0)$  and  $z_i \stackrel{\text{def}}{=} v_i(1) \neq v_1(0)$ . We have  $y_1 = e$ ; let us show that  $y$  and  $z$  are uniquely defined from  $V$ : from the very definition of  $\beta$ , we have
 
 $$V_{ij} = z_i \neq y_j .$$
 
 By taking  $j = 1$  in the last relation, we see that  $z$  is uniquely defined from  $V$ , since  $z_i = V_{i1}$ ; therefore  $y_j = z_i \neq V_{ij}$  does not depend on  $i$  and is uniquely determined from  $V$ .
 
-Let  $\beta$  be the random variable  $\beta = z_1$ . We have  $z = \beta w$ , where  $w_i = z_i / \beta = v_i(1) / v_1(1)$ . We now conclude the proof of the eigenpair property by showing that  $w = y \circ \theta$ . We have  $V \circ \theta = v(2) / v(1) = v / w$ , where  $v_i \stackrel{\text{def}}{=} v_i(2) / v_1(1)$ . Since  $w_1 = e$ , the above uniqueness property shows that  $w = y \circ \theta$  indeed.
+Let  $\beta$  be the random variable  $\beta = z_1$ . We have  $z = \beta w$ , where  $w_i = z_i / \beta = v_i(1) / v_1(1)$ . We now conclude the proof of the eigenpair property by showing that  $w = y \circ \theta$ . We have  $V \circ \theta = v(2) / v(v(1) = v / w)$ , where  $v_i \stackrel{\text{def}}{=} v_i(2) / v_1(1)$ . Since  $w_1 = e$ , the above uniqueness property shows that  $w = y \circ \theta$  indeed.
 
 Conversely, if we assume that  $V = (\beta y \circ \theta) / y$ , for some finite  $(\beta, y)$ , we obtain  $V(0) = v(1) / v(0)$  with  $v(0) = y$  and  $v(1) = \beta y \circ \theta$ . More generally, we have  $V(k) = v(k+1) / v(k)$ , for all  $k \geq 1$ , when taking  $v(k) = \beta^k \dots \beta y \circ \theta^k$ . ■
 
@@ -8992,11 +8757,9 @@ where  $\delta_-(k)$  is the matrix with entries  $(\delta_-(k))_{ij} = e \neq \
 
 **Example 7.65 (Blocking after service)** Consider a network of  $n$  machines in series. The first machine has an infinite input buffer and is fed by an external arrival stream of items. There are no intermediate buffers between machine  $j$  and machine  $j+1$ ,  $1 \leq j \leq n-1$ , and an item having completed its service in machine  $j$  is blocked there as long as machine  $j+1$  is not empty.
 
-It is easily checked that this mechanism is adequately described by the timed event graph of Figure 7.3. The input transition  $q_0$  is associated with the input function  $u(k)$ ,
+It is easily checked that this mechanism is adequately described by the timed event graph of Figure 7.3. The input transition  $q_0$  is associated with the input function  $u(k)$ , with inter-input times  $U(k)$ ; transitions  $q_{j1}$  and  $q_{j2}$  are associated with the behavior of machine  $j$ , with  $j = 1, \dots, n$ . Place  $p_{j0}$ , which precedes  $q_{j1}$ , represents the device for transporting items from machine  $j - 1$  to machine  $j$ . The holding times associated with these places (namely the transportation times) will be assumed to be identically equal to  $e$ . Transition  $q_{j1}$  represents the admittance to machine  $j$ , and  $q_{j2}$  the exit out of machine  $j$ . The holding times in  $p_{j1}$  will be denoted  $\alpha_j(k)$  and represent the processing time of the  $k$ -th item to enter machine  $j$ . Finally, the feedback arc which contains  $p_{j+1,3}$  forbids one to send an item from machine  $j$  to machine  $j + 1$  if the latter still has an item (this is the blocking mechanism). Similarly, the feedback arc which contains  $p_{j2}$  prevents an item from entering machine  $j$  if this one contains another item. The two places  $p_{j2}$  and  $p_{j3}$  are assumed to have zero holding times.
 
 Figure 7.3: Blocking after service
-
-with inter-input times  $U(k)$ ; transitions  $q_{j1}$  and  $q_{j2}$  are associated with the behavior of machine  $j$ , with  $j = 1, \dots, n$ . Place  $p_{j0}$ , which precedes  $q_{j1}$ , represents the device for transporting items from machine  $j - 1$  to machine  $j$ . The holding times associated with these places (namely the transportation times) will be assumed to be identically equal to  $e$ . Transition  $q_{j1}$  represents the admittance to machine  $j$ , and  $q_{j2}$  the exit out of machine  $j$ . The holding times in  $p_{j1}$  will be denoted  $\alpha_j(k)$  and represent the processing time of the  $k$ -th item to enter machine  $j$ . Finally, the feedback arc which contains  $p_{j+1,3}$  forbids one to send an item from machine  $j$  to machine  $j + 1$  if the latter still has an item (this is the blocking mechanism). Similarly, the feedback arc which contains  $p_{j2}$  prevents an item from entering machine  $j$  if this one contains another item. The two places  $p_{j2}$  and  $p_{j3}$  are assumed to have zero holding times.
 
 All these variables are defined on the probability space  $(\Omega, \mathbb{F}, \mathbb{P}, \theta)$ , as well as the compatible initial lag times  $v_j \in \mathbb{R}$ , where  $v_j$  is both the initial lag time of the token in  $p_{j2}$ , and the one of the token in  $p_{j3}$ .
 
@@ -9008,9 +8771,7 @@ where the  $n \times n$  matrix  $\tilde{A}(k)$  is given by the relation
 
 $$\tilde{A}_{ji}(k) = \begin{cases} \bigotimes_{l=i}^j \alpha_l(k + 1) & \text{for } i = 1, \dots, j ; \\ e & \text{for } i = j + 1 ; \\ \varepsilon & \text{for } i = j + 2, \dots, n , \end{cases}$$
 
-whereas the  $n \times 1$  matrix  $\tilde{B}(k)$  is defined by  $\tilde{B}_{j1}(k) = \bigotimes_{l=1}^j \alpha_l(k + 1)$ , and  $\tilde{u}(k) = u(k + 1)$ . The precedence graph is strongly connected, and ratios of the form  $\tilde{x}_j(k + 1)/\tilde{u}(k)$  with  $j = 1, \dots, n$ , admit a unique stationary regime if  $u = \mathbb{E}[U] > a$ , where  $a$  is the cycle time associated with matrices  $A(k)$ . The ratio  $\tilde{x}_j(k + 1)/\tilde{u}(k)$  here represents the
-
-delay between the arrival of an item in the network and the time at which it starts being processed by machine  $j$ . If this rate condition is fulfilled, the unique stationary regime is reached with coupling regardless of the initial lag times. ■
+whereas the  $n \times 1$  matrix  $\tilde{B}(k)$  is defined by  $\tilde{B}_{j1}(k) = \bigotimes_{l=1}^j \alpha_l(k + 1)$ , and  $\tilde{u}(k) = u(k + 1)$ . The precedence graph is strongly connected, and ratios of the form  $\tilde{x}_j(k + 1)/\tilde{u}(k)$  with  $j = 1, \dots, n$ , admit a unique stationary regime if  $u = \mathbb{E}[U] > a$ , where  $a$  is the cycle time associated with matrices  $A(k)$ . The ratio  $\tilde{x}_j(k + 1)/\tilde{u}(k)$  here represents the delay between the arrival of an item in the network and the time at which it starts being processed by machine  $j$ . If this rate condition is fulfilled, the unique stationary regime is reached with coupling regardless of the initial lag times. ■
 
 **7.4.4.5 More on Coupling; General Case**
 
@@ -9056,7 +8817,7 @@ where the notation should be clear in view of our conventions. From the assumpti
 
 For all  $i \in \mathcal{V}_n$  and in the stationary regime,  $\mathbb{E}[X_i(k + 1) \neq X_i(k)] = u$ . This follows from the rate property of Theorem 7.36, which implies that
 
-$$\lim_{k \rightarrow \infty} (X_i(k))^{1/k} = u \quad \text{a.s.,} \quad (7.88)$$
+$$\lim_{k \rightarrow \infty} (X_i(k))^{1/k} = u \quad \text{a.s.,} \tag{7.88}$$
 
 for all  $i \in \mathcal{V}_n$ , and from the following simple argument: the variables  $X_i(k + 1) \neq X_i(k)$  are nonnegative (the diagonal elements of  $D$  are all assumed to be greater than  $e$ ), and couple with a  $\theta$ -stationary sequence  $\{\Delta_{ii} \circ \theta^k\}$ ; therefore, either the random variable  $\Delta_{ii}$  is integrable, or  $\mathbb{E}[\Delta_{ii}] = \infty$ . Since
 
@@ -9072,7 +8833,7 @@ The uniqueness property follows from Corollary 7.63. ■
 
 **Remark 7.68** The only general statement which can be made concerning integrability is as follows: ratios of the form  $x_i(k + 1) \neq x_i(k)$  are always integrable, whereas ratios of the form  $x_j(k + 1) \neq x_j(k)$ , where  $i$  and  $j$  belong to different m.s.c.s.'s, say  $i \in \mathcal{V}_m$  and  $j \in \mathcal{V}_n$  with  $m \neq n$ , may be finite and nonintegrable. ■
 
-### 7.4.5 Multiplicative Ergodic Theorems in $\mathbb{R}_{\max}$
+**7.4.5 Multiplicative Ergodic Theorems in  $\mathbb{R}_{\max}$** 
 
 We are now in a position to answer the eigenpair problem associated with Equation (7.54) and stated in (7.68). The notations concerning the m.s.c.s.'s of  $A$  and  $D$  are those of Theorem 7.67.
 
@@ -9086,11 +8847,11 @@ for a uniquely defined finite eigenpair  $(\lambda, u)$ , with  $u_1 = e$ . Ther
 
 Let  $\Delta$  be the  $n \times m$  random matrix of Lemma 7.44 (the finiteness of  $\Delta$  is obtained from Theorem 7.56). Let  $y$  be the  $\mathbb{R}^n$  vector defined by
 
-$$y \circ \theta \stackrel{\text{def}}{=} (\Delta u) \not / \lambda \quad , \quad (7.89)$$
+$$y \circ \theta \stackrel{\text{def}}{=} (\Delta u) \not / \lambda \quad , \tag{7.89}$$
 
 so that  $\Delta u = \lambda y \circ \theta$ . When multiplying (7.61) by  $u$ , we obtain
 
-$$\lambda y \circ \theta = A \Delta \circ \theta^{-1} U_- \circ \theta^{-1} u \oplus B (U_+ U_-) \circ \theta^{-1} u \quad . \quad (7.90)$$
+$$\lambda y \circ \theta = A \Delta \circ \theta^{-1} U_- \circ \theta^{-1} u \oplus B (U_+ U_-) \circ \theta^{-1} u \quad . \tag{7.90}$$
 
 In view of the definition of  $U_+$ , we have
 
@@ -9140,7 +8901,7 @@ with initial condition  $x_0$ , where  $x(k)$  and  $A(k)$  have their entries i
 
 ### 7.5.1 Ratio Equation
 
-As in the preceding sections, the basic process of interest is the ratio process<sup>1</sup>
+As in the preceding sections, the basic process of interest is the ratio process[^1e]
 
 $$\delta(k; x_0) = \frac{x(k+1; x_0)}{x(k; x_0)} . \quad (7.93)$$
 
@@ -9149,8 +8910,6 @@ The aim of this subsection is to determine the condition under which this proces
 $$\delta(k) = \delta_{\circ} \theta^k , \quad k \geq 0 , \quad (7.94)$$
 
 and to quantify the nature of the convergence of  $\delta(k; x_0)$  to this regime.
-
-<sup>1</sup>We will use the same symbol  $\delta(\cdot)$  to represent this ratio process and the one defined in Equation (7.56) in the nonautonomous case; the context should help determining which one is meant; in this section, the optional argument of  $\delta(k)$  will be  $x_0$ .
 
 **Lemma 7.71** *The state variables  $\delta(k; x_0)$  satisfy the inequalities*
 
@@ -9170,7 +8929,7 @@ where we successively used (f.9) and (f.12) in the second and the third relation
 
 $$A_{ij}(k) \neq \varepsilon, \quad \forall i, j = 1, \dots, n, \quad k \geq 0.$$
 
-In  $\mathbb{R}_{\max}$ , if  $A$  and  $B$  are finite  $n \times n$  matrices, the  $n \times n$  matrix  $X = A \neq B$  is given by the relation
+In  $\mathbb{R}_{\max}$ , if  $A$  and  $B$  are finite  $n \times n$  matrices, the  $n \times n$  matrix  $X = A/B$  is given by the relation
 
 $$X_{ij} = \bigwedge_{k=1}^n A_{ik} \neq B_{jk}, \quad \forall i, j = 1, \dots, n \quad (7.97)$$
 
@@ -9230,7 +8989,7 @@ The subsolution  $\Delta$  satisfies the following extremal property.
 
 **Proof** Let  $\Xi$  be an arbitrary solution of (7.99) such that  $\Xi \geq A = \Delta(0)$ . If  $\Xi \geq \Delta(k)$ , we obtain
 
-$$\Xi_{\circ} \theta = \frac{A_{\circ} \theta \Xi}{A} \geq \frac{A_{\circ} \theta \Delta(k)}{A} \geq \Delta(k + 1)_{\circ} \theta .$$
+$$\Xi_{\circ} \theta = \frac{A_{\circ} \theta \Xi}{A} \geq \frac{A_{\circ} \theta \Delta(k)}{A} \geq \Delta(k+1)_{\circ} \theta .$$
 
 Thus,  $\Xi \geq \Delta$ . ■
 
@@ -9296,7 +9055,7 @@ we directly obtain (7.105). ■
 
 ### 7.5.4 Finiteness and Coupling in $\mathbb{R}_{\max}$ ; Positive Case
 
-In this subsection,  $\mathcal{D} = \mathbb{R}_{\max}}$ . By using (7.97), it is easily checked that the right-division operator of matrices with finite entries in  $\mathbb{R}_{\max}$  is l.s.c., so that the subsolution  $\Delta$  of Theorem 7.74 is a solution. The statistical assumptions are those of the previous section. In addition, we assume that  $A$  is *positive* in the sense that  $A_{ij}(k) \geq e$  for all  $i, j = 1 \dots , n$ . More general conditions will be considered in the next subsection.
+In this subsection,  $\mathcal{D} = \mathbb{R}_{\max}$ . By using (7.97), it is easily checked that the right-division operator of matrices with finite entries in  $\mathbb{R}_{\max}$  is l.s.c., so that the subsolution  $\Delta$  of Theorem 7.74 is a solution. The statistical assumptions are those of the previous section. In addition, we assume that  $A$  is *positive* in the sense that  $A_{ij}(k) \geq e$  for all  $i, j = 1 \dots , n$ . More general conditions will be considered in the next subsection.
 
 #### 7.5.4.1 Finiteness of the Minimal Stationary Solution
 
@@ -9318,7 +9077,7 @@ Then
 
 $$\delta(k+1; x_0) = \frac{A(k+1)\delta(k; x_0)}{A(k)} \geq \frac{A(k+1)A(k)}{A(k)} \geq A(k+1) ,$$
 
-where we successively used the isotony of the mapping  $x \mapsto (ax) \neq b$  and (f.6). This completes the proof of the lower bound.
+where we successively used the isotony of the mapping  $x \mapsto (ax)/b$  and (f.6). This completes the proof of the lower bound.
 
 As for the upper bound, let  $\delta_-(k; x_0)$  be the matrix
 
@@ -9348,15 +9107,15 @@ $$A \leq \Delta(k), \quad (7.110)$$
 
 and
 
-$$|\Delta(k)|_{\oplus} \leq |A|_{\oplus} |A_{\circ} \theta^{-1}|_{\oplus}. \quad (7.111)$$
+$$|\Delta(k)|_{\oplus} \leq |A|_{\oplus} |A_{\circ}\theta^{-1}|_{\oplus}. \quad (7.111)$$
 
 **Proof** The fact that  $\Delta(k) \geq A$  is clear since  $\Delta(k)$  is nondecreasing and  $\Delta(0) = A$ . In order to prove the upper bound in (7.111), we first establish the property that for all  $x_0$ ,
 
-$$\Delta(k) \leq \delta(k; x_0) \theta^{-k}, \quad k \geq 0. \quad (7.112)$$
+$$\Delta(k) \leq \delta(k; x_0)_{\circ}\theta^{-k}, \quad k \geq 0. \quad (7.112)$$
 
 The proof is by induction; the property holds for  $k = 0$ , in view of (7.108) considered for  $k = 0$ . By assuming it holds for some  $k \geq 0$ , we then obtain
 
-$$\begin{aligned}\Delta(k+1) \circ \theta &= \frac{A \circ \theta \Delta(k)}{A} \leq \frac{A \circ \theta \delta(k; x_0) \circ \theta^{-k}}{A} \\ &= \frac{A \circ \theta^{k+1} \delta(k; x_0)}{A \circ \theta^k} \circ \theta^{-k} = \delta(k+1; x_0) \circ \theta^{-k},\end{aligned}$$
+$$\begin{aligned}\Delta(k+1)_{\circ}\theta &= \frac{A_{\circ}\theta\Delta(k)}{A} \leq \frac{A_{\circ}\theta\delta(k; x_0)_{\circ}\theta^{-k}}{A} \\ &= \frac{A_{\circ}\theta^{k+1}\delta(k; x_0)}{A_{\circ}\theta^k} _{\circ}\theta^{-k} = \delta(k+1; x_0)_{\circ}\theta^{-k},\end{aligned}$$
 
 which concludes the proof of (7.112). From (7.112) and (7.109), we immediately obtain that
 
@@ -9484,7 +9243,7 @@ As in the nonautonomous case, there is no reason for the initial condition, the 
 
 **Example 7.92 (Manufacturing blocking)** Consider a closed cyclic network of  $n$  machines. There are no intermediate buffers between machines. The migration of items is controlled by manufacturing blocking, as defined in Example 7.65: when an item is finished in machine  $j$ ,  $0 \leq j \leq n-1$ , it enters machine  $s(j) = (j+1) \bmod n$  if  $s(j)$  is empty. Otherwise it is blocked in  $j$  until  $s(j)$  is empty. In this example, all machine indices are understood to be modulo  $n$ .
 
-A network of this type, with  $n = 3$ , is described by the timed event graph of Figure 7.4. The interpretation of the various types of places and transitions is the same as in Example 7.65. The only nonzero holding times are those in  $p_{j1}$ ,  $j = 0, \dots, n$ , which will be denoted  $\alpha_j(k)$ , representing the service time of the  $k$ -th item in machine  $j$ . Let  $\mu_j$  denote the initial number of items in  $p_{j1}$ . It is assumed that  $\mu_j = 0$  or  $1$ , that
+A network of this type, with  $n = 3$ , is described by the timed event graph of Figure 7.4. The interpretation of the various types of places and transitions is the same as in Example 7.65. The only nonzero holding times are those in  $p_{j1}$ ,  $j = 0, \dots, n$ , which will be denoted  $\alpha_j(k)$ , representing the service time of the  $k$ -th item in machine  $j$ . Let  $\mu_j$  denote the initial number of items in  $p_{j1}$ . It is assumed that  $\mu_j = 0$  or 1, that
 
 $$0 < \sum_{j=0}^{n-1} \mu_j < n ,$$
 
@@ -9544,7 +9303,7 @@ The second step of the proof consists in showing that  $\mathcal{B}_{\circ}\thet
 
 $$\mathcal{B} \subset \left\{ A \frac{e}{A_{h^*}} \leq \frac{A_{\circ}\theta_{h^*}}{A_{\circ}\theta} \right\} . \quad (7.123)$$
 
-The property  $A_{\circ}\theta A = A_{\circ}\theta_{h^*} A_{h^*}$  implies that  $A_{\circ}\theta A(A_{h^*} \setminus e) = A_{\circ}\theta_{h^*}$ , which in turn implies that  $A(A_{h^*} \setminus e) \leq (A_{\circ}\theta \setminus A_{\circ}\theta_{h^*})$ , where we used the very definition of left division in order to obtain the last implication. This immediately implies (7.123).
+The property  $A_{\circ}\theta A = A_{\circ}\theta_{h^*} A_{h^*}$  implies that  $A_{\circ}\theta A (A_{h^*} \setminus e) = A_{\circ}\theta_{h^*}$ , which in turn implies that  $A (A_{h^*} \setminus e) \leq (A_{\circ}\theta \setminus A_{\circ}\theta_{h^*})$ , where we used the very definition of left division in order to obtain the last implication. This immediately implies (7.123).
 
 We are now in a position to conclude the proof by showing that
 
@@ -9657,11 +9416,9 @@ Consider first the case when the reduced graph has a single source, namely  $N_0
 
 Consider now the case when the reduced graph has several sources, namely  $N_0 > 1$ . If the sources have different cycle times, it is clear that some of the ratios of the processes  $x_j(k)$ ,  $j \in \mathcal{V}_n$ ,  $n = 1, \dots, N_0$ , can neither be made stationary nor couple with a stationary sequence. Even if all these m.s.c.s.'s have the Lyapunov exponents, nothing general can be said about the stationarity of the variables  $\delta_{ij}(k)$  for  $j \in \mathcal{V}_n$ ,  $i \in \mathcal{V}_m$ ,  $m, n = 1, \dots, N_0$ ,  $m \neq n$ , as exemplified in the following simple situation.
 
-**Example 7.98** Consider a timed event graph with three recycled transitions  $q_1, q_2$  and  $t$  and five places  $p_1, p_2, p'_1, p'_2$  and  $r$ . Place  $p_i$  (respectively  $r$ ) is the place associated with the recycling of  $q_i$ ,  $i = 1, 2$  (respectively  $t$ ) and  $p'_i$  is the place connecting  $q_i$  to  $t$  (see Figure 7.5). Within the terminology of Example 7.37, this system is a *join* queue with one server (transition  $t$ ) and with two sources (transitions  $q_1$  and  $q_2$ ). This example can be seen as the simplest assembly problem in manufacturing: engines are produced by  $q_1$  and car bodies by  $q_2$ , whereas  $t$  is the assembly machine. With our terminology, we have two source m.s.c.s.'s  $\mathcal{G}_i$ , with  $\mathcal{V}_i = \{q_i\}$  and  $\mathcal{E}_i = (q_i, q_i)$ ,  $i = 1, 2$ , and one nonsource subgraph  $\mathcal{G}_3$ , with  $\mathcal{V}_3 = \{t\}$  and  $\mathcal{E}_3 = (t, t)$ . Assume the holding times in  $r$ ,  $p'_1$  and  $p'_2$  are zero and that the holding times in  $p_1$  and  $p_2$  are mutually independent i.i.d. sequences  $\{\alpha_1(k)\}$  and  $\{\alpha_2(k)\}$  with common mean  $\lambda$ . If the variables  $\alpha_1(k)$  and  $\alpha_2(k)$  are deterministic, the ratios  $x_1(k+1) \neq x_2(k)$  (with obvious notation) are stationary
+**Example 7.98** Consider a timed event graph with three recycled transitions  $q_1, q_2$  and  $t$  and five places  $p_1, p_2, p'_1, p'_2$  and  $r$ . Place  $p_i$  (respectively  $r$ ) is the place associated with the recycling of  $q_i$ ,  $i = 1, 2$  (respectively  $t$ ) and  $p'_i$  is the place connecting  $q_i$  to  $t$  (see Figure 7.5). Within the terminology of Example 7.37, this system is a *join* queue with one server (transition  $t$ ) and with two sources (transitions  $q_1$  and  $q_2$ ). This example can be seen as the simplest assembly problem in manufacturing: engines are produced by  $q_1$  and car bodies by  $q_2$ , whereas  $t$  is the assembly machine. With our terminology, we have two source m.s.c.s.'s  $\mathcal{G}_i$ , with  $\mathcal{V}_i = \{q_i\}$  and  $\mathcal{E}_i = (q_i, q_i)$ ,  $i = 1, 2$ , and one nonsource subgraph  $\mathcal{G}_3$ , with  $\mathcal{V}_3 = \{t\}$  and  $\mathcal{E}_3 = (t, t)$ . Assume the holding times in  $r$ ,  $p'_1$  and  $p'_2$  are zero and that the holding times in  $p_1$  and  $p_2$  are mutually independent i.i.d. sequences  $\{\alpha_1(k)\}$  and  $\{\alpha_2(k)\}$  with common mean  $\lambda$ . If the variables  $\alpha_1(k)$  and  $\alpha_2(k)$  are deterministic, the ratios  $x_1(k+1) \neq x_2(k)$  (with obvious notation) are stationary and finite whatever the initial condition. However, if the two sequences are made of exponentially distributed random variables with parameter  $\lambda$ , these ratios form a null recurrent Markov chain on  $\mathbb{R}$  which admits no invariant measure with finite mass, so that they cannot be made stationary.
 
 Figure 7.5: Counterexample
-
-and finite whatever the initial condition. However, if the two sequences are made of exponentially distributed random variables with parameter  $\lambda$ , these ratios form a null recurrent Markov chain on  $\mathbb{R}$  which admits no invariant measure with finite mass, so that they cannot be made stationary.
 
 This example can also be formulated as a nonautonomous system with a two-dimensional input vector  $(u_1(k), u_2(k))$  whenever we remove the recycling place  $p_i$  associated with transitions  $q_i$ , and replace it by an input function  $u_i(k)$ ,  $i = 1, 2$ . In this formulation we see that in the exponential case (i.e.  $u_1(k)$  and  $u_2(k)$  are the epochs of two *independent* Poisson processes with the same intensity), the matrices  $U_+(k)$  and  $U_-(k)$  do not satisfy the assumptions of §7.4.4.1 (although the diagonal terms of these matrices are stationary and integrable, the nondiagonal terms do not couple with finite stationary processes). We see that in this case, our second-order theorems do not apply. ■
 
@@ -9677,9 +9434,7 @@ where  $\alpha$  is the maximal Lyapunov exponent of  $A$ . In addition, the fol
 
 $$\frac{x(k+1; x_0)}{x(k; x_0)} = \left(\lambda \frac{X \circ \theta}{X}\right) \circ \theta^k \quad .$$
 
-**Proof** We know from Theorem 7.90 that under the above assumptions, Equation (7.105) has a unique finite solution  $\Delta$  for which (7.105) is satisfied with equality, and such that (7.104) has a solution. When specializing the formulæ of Theorem 7.79 to vectors and matrices with entries in  $\mathbb{R}_{\max}$  as considered here, it is easily checked that whenever the
-
-subsolution  $\Delta$  of (7.103) is finite and is a solution, then the super-eigenvalue inequality of (7.105) becomes an eigenvalue equality, so that there exists a pair  $(\lambda, X)$  satisfying the eigenpair property (7.68).
+**Proof** We know from Theorem 7.90 that under the above assumptions, Equation (7.105) has a unique finite solution  $\Delta$  for which (7.105) is satisfied with equality, and such that (7.104) has a solution. When specializing the formulæ of Theorem 7.79 to vectors and matrices with entries in  $\mathbb{R}_{\max}$  as considered here, it is easily checked that whenever the subsolution  $\Delta$  of (7.103) is finite and is a solution, then the super-eigenvalue inequality of (7.105) becomes an eigenvalue equality, so that there exists a pair  $(\lambda, X)$  satisfying the eigenpair property (7.68).
 
 First it is easily checked that if  $(X, \lambda)$  is a finite eigenpair, then  $(AX)^{1/k} = (\lambda X \circ \theta)^{1/k} X$  is a solution of the ratio equation (7.113). Under the foregoing assumptions, this equation has a unique solution  $\Delta$ . Since the equation  $\Delta = (Ax)^{1/k} x$  has a unique solution  $x$  such that  $x_1 = e$  (Lemma 7.85), the eigenvector  $X$  is uniquely defined if we decide that  $X_1 = e$ . The same property holds for  $\lambda$  since  $\lambda(X \circ \theta)^{1/k} X = \Delta$ . Property (7.131) follows from the relation
 
@@ -9831,9 +9586,7 @@ In fact, Oseledeç's Theorem gives the existence of other eigenvalues as well. O
 
 ## 7.8 Notes
 
-The preliminary example of §7.2 was first analyzed by R.M. Loynes in 1962 [87]. The probabilistic formalism introduced in §7.2 is that developed for queues by P. Brémaud and one of the coauthors in [6]. The existence of Lyapunov exponents for products of random matrices of  $\mathbb{R}_{\max}$  was first proved by J.E. Cohen, in the case of matrices with non  $\varepsilon$  entries, in *Subadditivity, generalized product of random matrices and operations research*, SIAM Review, volume 30, number 1, pages 69–86, 1988. The extension of this result to reducible matrices, and the sections on the relationship between stochastic event graphs and  $\mathbb{R}_{\max}$ -multiplicative ergodic theory (§7.3–7.6) are mainly based on [11], [13]. As to the writing of this book, this approach provides a more or less systematic way for analyzing nonautonomous systems. The situation is somewhat less satisfactory in the autonomous case: in particular, only the case when the eigenspace associated with the maximal exponent has dimension 1 was considered. This practically covers cases with ‘sufficiently random’ entries of  $A$ , as shown by the results of §7.5; however, we know from the analysis of Chapter 3 that an eigenspace of dimension 1 is rarely sufficient to handle the case of deterministic systems. Autonomous deterministic systems can fortunately be addressed via the spectral methods of Chapter 3. However, some systems are neither deterministic nor random
-
-enough to satisfy the conditions of §7.4. Filling up this ‘theoretical gap’ between purely deterministic and sufficiently random systems is clearly tantamount to understanding the structure of the eigenspace associated with the maximal exponent when this eigenspace is of dimension greater than 1.
+The preliminary example of §7.2 was first analyzed by R.M. Loynes in 1962 [87]. The probabilistic formalism introduced in §7.2 is that developed for queues by P. Brémaud and one of the coauthors in [6]. The existence of Lyapunov exponents for products of random matrices of  $\mathbb{R}_{\max}$  was first proved by J.E. Cohen, in the case of matrices with non  $\varepsilon$  entries, in *Subadditivity, generalized product of random matrices and operations research*, SIAM Review, volume 30, number 1, pages 69–86, 1988. The extension of this result to reducible matrices, and the sections on the relationship between stochastic event graphs and  $\mathbb{R}_{\max}$ -multiplicative ergodic theory (§7.3–7.6) are mainly based on [11], [13]. As to the writing of this book, this approach provides a more or less systematic way for analyzing nonautonomous systems. The situation is somewhat less satisfactory in the autonomous case: in particular, only the case when the eigenspace associated with the maximal exponent has dimension 1 was considered. This practically covers cases with ‘sufficiently random’ entries of  $A$ , as shown by the results of §7.5; however, we know from the analysis of Chapter 3 that an eigenspace of dimension 1 is rarely sufficient to handle the case of deterministic systems. Autonomous deterministic systems can fortunately be addressed via the spectral methods of Chapter 3. However, some systems are neither deterministic nor random enough to satisfy the conditions of §7.4. Filling up this ‘theoretical gap’ between purely deterministic and sufficiently random systems is clearly tantamount to understanding the structure of the eigenspace associated with the maximal exponent when this eigenspace is of dimension greater than 1.
 
 ## Chapter 8
 
@@ -9911,9 +9664,7 @@ Table 8.1: Monotonicity of the state variables
 
 #### 8.2.3.1 Stochastic Monotonicity
 
-**Monotonicity with respect to the Timing Sequence** In this paragraph, we assume that the entrance times are all equal to  $e$  (see Remark 2.75). Let  $\eta^\dagger$  be another timing sequence associated with the same event graph (i.e. the topology and the initial
-
-marking of the event graph are unchanged and each timing variable is replaced by the corresponding dagger variable) and let  $x^\dagger$  be the resulting daters. We first compare the sequences  $x^\dagger$  and  $x$ , whenever the timing sequences can be compared for some integral ordering.
+**Monotonicity with respect to the Timing Sequence** In this paragraph, we assume that the entrance times are all equal to  $e$  (see Remark 2.75). Let  $\eta^\dagger$  be another timing sequence associated with the same event graph (i.e. the topology and the initial marking of the event graph are unchanged and each timing variable is replaced by the corresponding dagger variable) and let  $x^\dagger$  be the resulting daters. We first compare the sequences  $x^\dagger$  and  $x$ , whenever the timing sequences can be compared for some integral ordering.
 
 **Theorem 8.2** *If  $\eta \leq_{\text{st}} \eta^\dagger$ , then  $x \leq_{\text{st}} x^\dagger$ .*
 
@@ -9979,7 +9730,7 @@ The event graph  $\Gamma^\dagger$  is such that the initial marking, the initial
 
 **Proof** The proof is based on Equation (2.19) and is again by induction on  $(j, k)$ . Assume that the property  $x_i(l) \leq x_i^\dagger(l)$  holds up to  $(j, k)$  excluding this point. The point  $(1, 1)$  is not necessarily the first one to compute in the total order associated with  $\Gamma^\dagger$ , but we are sure that all the places present in  $\Gamma$  preceding  $q_1$  are present in  $\Gamma^\dagger$  too, and with the same number of initial tokens and the same lag times, so that the property necessarily holds for  $(1, 1)$ . Then, denoting  $\pi^\dagger$  the predecessor function in  $\Gamma^\dagger$ , we obtain the following relation for all  $q_j \in \mathcal{Q}$ :
 
-$$\begin{aligned} x_j^\dagger(k) &= \bigoplus_{\{i \in \pi^\dagger \cdot q(j) | k > \mu_i^\dagger\}} \beta_{\pi^\dagger \cdot p(i)}^\dagger(k - \mu_i^\dagger) \alpha_i^\dagger(k) x_{\pi^\dagger \cdot p(i)}^\dagger(k - \mu_i^\dagger) \\ &\quad \oplus \bigoplus_{\{i \in \pi^\dagger \cdot q(j) | k \leq \mu_i^\dagger\}} w_i^\dagger(k) \\ &\geq \bigoplus_{\{i \in \pi^q(j) | k > \mu_i^\dagger\}} \beta_{\pi^p(i)}^\dagger(k - \mu_i^\dagger) \alpha_i^\dagger(k) x_{\pi^p(i)}^\dagger(k - \mu_i^\dagger) \\ &\quad \oplus \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i^\dagger\}} w_i^\dagger(k) \\ &= \bigoplus_{\{i \in \pi^q(j) | k > \mu_i\}} \beta_{\pi^p(i)}(k - \mu_i) \alpha_i(k) x_{\pi^p(i)}^\dagger(k - \mu_i) \\ &\quad \oplus \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} w_i(k) \\ &\geq \bigoplus_{\{i \in \pi^q(j) | k > \mu_i\}} \beta_{\pi^p(i)}(k - \mu_i) \alpha_i(k) x_{\pi^p(i)}(k - \mu_i) \\ &\quad \oplus \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} w_i(k) \\ &= x_j(k) , \end{aligned}$$
+$$\begin{aligned} x_j^\dagger(k) &= \bigoplus_{\{i \in \pi^{\dagger \cdot q}(j) | k > \mu_i^\dagger\}} \beta_{\pi^{\dagger \cdot p}(i)}^\dagger(k - \mu_i^\dagger) \alpha_i^\dagger(k) x_{\pi^{\dagger \cdot p}(i)}^\dagger(k - \mu_i^\dagger) \\ &\quad \oplus \bigoplus_{\{i \in \pi^{\dagger \cdot q}(j) | k \leq \mu_i^\dagger\}} w_i^\dagger(k) \\ &\geq \bigoplus_{\{i \in \pi^q(j) | k > \mu_i^\dagger\}} \beta_{\pi^p(i)}^\dagger(k - \mu_i^\dagger) \alpha_i^\dagger(k) x_{\pi^p(i)}^\dagger(k - \mu_i^\dagger) \\ &\quad \oplus \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i^\dagger\}} w_i^\dagger(k) \\ &= \bigoplus_{\{i \in \pi^q(j) | k > \mu_i\}} \beta_{\pi^p(i)}(k - \mu_i) \alpha_i(k) x_{\pi^p(i)}^\dagger(k - \mu_i) \\ &\quad \oplus \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} w_i(k) \\ &\geq \bigoplus_{\{i \in \pi^q(j) | k > \mu_i\}} \beta_{\pi^p(i)}(k - \mu_i) \alpha_i(k) x_{\pi^p(i)}(k - \mu_i) \\ &\quad \oplus \bigoplus_{\{i \in \pi^q(j) | k \leq \mu_i\}} w_i(k) \\ &= x_j(k) , \end{aligned}$$
 
 where we successively used the assumptions (8.3), the assumption that the initial condition and the firing and holding times of the nodes of  $\Gamma \cap \Gamma^\dagger$  are the same, and finally the induction assumption. ■
 
@@ -10013,9 +9764,7 @@ $$y_j(t) = \int_0^t 1_{\{\beta_j(x_j(u)) \leq t-u\}} x_j(du) \quad , \quad (8.7)
 
 where, for all  $j = 1, \dots, n$ ,  $y_j(0) = 0$  and  $x_j(t) = 0$ ,  $\forall t < 0$ .
 
-**Proof** By time  $t$ , transition  $j$  initiated exactly as many firings as the minimum over  $i \in p(j)$  of the number of tokens which entered place  $(j, i)$  by time  $t$  (including the initial tokens). Since a place is preceded by exactly one transition, the number of tokens which entered place  $(j, i)$  by  $t$  equals  $\mu(j, i)$  plus the number of firings which
-
-transition  $i$  completed by time  $t$ . The Stieljes integral in (8.7) is a compact way of writing the sum
+**Proof** By time  $t$ , transition  $j$  initiated exactly as many firings as the minimum over  $i \in p(j)$  of the number of tokens which entered place  $(j, i)$  by time  $t$  (including the initial tokens). Since a place is preceded by exactly one transition, the number of tokens which entered place  $(j, i)$  by  $t$  equals  $\mu(j, i)$  plus the number of firings which transition  $i$  completed by time  $t$ . The Stieljes integral in (8.7) is a compact way of writing the sum
 
 $$\sum_{k=0}^{\infty} 1_{\{x_j(k) + \beta_j(k) \leq t\}} .$$
 
@@ -10104,15 +9853,11 @@ For a proof, see [10].
 
 **Proof** Let  $F(G^j, \lambda^j)$  be the distribution function associated with transition  $q_j$  of  $\Gamma$ . Let  $n^j \stackrel{\text{def}}{=} |G^j|$ .
 
-For all  $j$ , consider the stochastic event graph  $\Gamma^j$  defined from the PERT graph  $G^j$  as follows: with each node  $i$  of  $G^j$ , we associate a transition  $q_i^j$  in  $\Gamma^j$ ; similarly, to
+For all  $j$ , consider the stochastic event graph  $\Gamma^j$  defined from the PERT graph  $G^j$  as follows: with each node  $i$  of  $G^j$ , we associate a transition  $q_i^j$  in  $\Gamma^j$ ; similarly, to each arc in  $\mathcal{G}^j$  corresponds an arc in  $\Gamma^j$  and a place on this arc. The initial marking and the holding times of each of these places are zero. The firing times of transition  $q_i^j$  are i.i.d. random variables with exponential distribution function of parameter  $\lambda_i^j$ .
 
-each arc in  $\mathcal{G}^j$  corresponds an arc in  $\Gamma^j$  and a place on this arc. The initial marking and the holding times of each of these places are zero. The firing times of transition  $q_i^j$  are i.i.d. random variables with exponential distribution function of parameter  $\lambda_i^j$ .
-
-We now construct a stochastic event graph  $\Gamma^\dagger$  which is defined from  $\Gamma$  and  $\Gamma^j$ ,  $j = 1, \dots, n$ , as follows: for all  $j$ ,  $1 \leq j \leq n$ , we ‘replace’ transition  $q_j$  in  $\Gamma$  by the event graph  $\Gamma^j$ ; all the places of  $\Gamma$  are kept in  $\Gamma^\dagger$  together with their initial marking; we take  $\pi^\dagger(q_1^j)$  equal to the set  $\pi(q_j)$  and  $\sigma^\dagger(q_{n^j}^j)$  equal to  $\sigma(q_j)$ , for all  $j = 1, \dots, n$ ; finally, we add a new feedback arc from transition  $q_{n^j}^j$  to transition  $q_1^j$ , for all  $j$ ; the place on this arc is assigned one token in its initial marking and zero holding and lag times. This transformation is depicted in Figure 8.1. If the number of firings
+We now construct a stochastic event graph  $\Gamma^\dagger$  which is defined from  $\Gamma$  and  $\Gamma^j$ ,  $j = 1, \dots, n$ , as follows: for all  $j$ ,  $1 \leq j \leq n$ , we ‘replace’ transition  $q_j$  in  $\Gamma$  by the event graph  $\Gamma^j$ ; all the places of  $\Gamma$  are kept in  $\Gamma^\dagger$  together with their initial marking; we take  $\pi^\dagger(q_1^j)$  equal to the set  $\pi(q_j)$  and  $\sigma^\dagger(q_{n^j}^j)$  equal to  $\sigma(q_j)$ , for all  $j = 1, \dots, n$ ; finally, we add a new feedback arc from transition  $q_{n^j}^j$  to transition  $q_1^j$ , for all  $j$ ; the place on this arc is assigned one token in its initial marking and zero holding and lag times. This transformation is depicted in Figure 8.1. If the number of firings of transition  $q_1^j$  initiated (respectively completed) by time  $t$  in  $\Gamma^\dagger$  is denoted  $x_{j,1}^\dagger(t)$  (respectively  $y_{j,1}^\dagger(t)$ ), then an immediate coupling argument shows that
 
 Figure 8.1: Transformation of an event graph with PERT-exponential firing times
-
-of transition  $q_1^j$  initiated (respectively completed) by time  $t$  in  $\Gamma^\dagger$  is denoted  $x_{j,1}^\dagger(t)$  (respectively  $y_{j,1}^\dagger(t)$ ), then an immediate coupling argument shows that
 
 $$x_j(t) =_{\text{st}} x_{j,1}^\dagger(t) , \quad y_j(t) =_{\text{st}} y_{j,1}^\dagger(t) , \quad \forall t \geq 0 , \quad \forall 1 \leq j \leq n ,$$
 
@@ -10124,9 +9869,7 @@ Let  $\mu^\dagger$  denote the initial marking of  $\Gamma^\dagger$ . Applying T
 
 ## 8.2.5 Properties of Cycle Times
 
-Throughout this subsection we suppose that the sequences of holding and firing times satisfy the joint stationary and ergodic assumptions of §7.3 and are integrable. We also
-
-assume that the event graph under consideration is strongly connected and its cycle time (see §7.3.4) is denoted  $\alpha$ , so that the following a.s. limits hold:
+Throughout this subsection we suppose that the sequences of holding and firing times satisfy the joint stationary and ergodic assumptions of §7.3 and are integrable. We also assume that the event graph under consideration is strongly connected and its cycle time (see §7.3.4) is denoted  $\alpha$ , so that the following a.s. limits hold:
 
 $$\lim_{k \rightarrow \infty} |(x(k))^{1/k}|_{\oplus} = \lim_{k \rightarrow \infty} \mathbb{E} [|x(k)|_{\oplus}]^{1/k} = \alpha \quad \text{a.s.,} \quad (8.12)$$
 
@@ -10232,7 +9975,7 @@ so that the entries of the second function can be rewritten as
 
 $$\begin{aligned} (B(k+1)U_+(k)U_-(k))_{ij} &= \bigoplus_l B_{il}(k+1)U_-(k)_{1j} \# U_-(k)_{1l} \\ &= U_-(k)_{1j} \left( \bigoplus_l B_{il}(k+1) \# U_-(k)_{1l} \right) . \end{aligned}$$
 
-Since the mapping  $(B(k+1), U_-(k)) \mapsto B_{il}(k+1) \# U_-(k)_{1l}$  is convex (it is linear in the conventional sense), each of these entries is the sum of two convex functions in the variables  $U_-(k)$ ,  $B(k+1)$ , which concludes the proof. ■
+Since the mapping  $(B(k+1), U_-(k)) \mapsto B_{il}(k+1) \# U_-(k)_{1l}$  is convex (it is linear in the conventional sense), each of these entries is the sum of two convex functions in the variables  $U_-(k), B(k+1)$ , which concludes the proof. ■
 
 As a direct consequence of Theorem 8.61, we obtain the following result.
 
@@ -10262,7 +10005,7 @@ The input process  $u^\dagger(k)$  is determined by the relations
 
 $$U_-^\dagger(k) = \frac{u^\dagger(k)}{u^\dagger(k+1)}$$
 
-and by the initial condition  $u^\dagger(0)$ . This second event graph is ‘simpler’ than the previous one in that the influerence of the predecessors of  $\mathcal{Q}_{(n)}$  is captured by the first moments of the variables  $U_-(k)$  and  $B(k)$  only.
+and by the initial condition  $u^\dagger(0)$ . This second event graph is ‘simpler’ than the previous one in that the influence of the predecessors of  $\mathcal{Q}_{(n)}$  is captured by the first moments of the variables  $U_-(k)$  and  $B(k)$  only.
 
 Another example of application of Corollary 8.30 consists in choosing
 
@@ -10280,9 +10023,7 @@ Similarly, under the preceding independence assumptions, it is easily seen that 
 
 ### 8.3 Event Graphs and Branching Processes
 
-This section focuses on the derivation of bounds and estimates for cycle times of strongly connected stochastic event graphs with i.i.d. firing times. We use association properties satisfied by partial sums of the firing times in order to prove that the
-
-daters can be compared for  $\leq_{\text{st}}$  with the last birth in a multitype branching process, the structure of which is determined from the characteristics of the event graph. Classical large deviation estimates are then used to compute the growth rate of this last birth epoch, following the method developed in [19]. This allows one to derive a computable upper bound for the cycle time, which is exemplified on tandem queuing networks with communication blocking.
+This section focuses on the derivation of bounds and estimates for cycle times of strongly connected stochastic event graphs with i.i.d. firing times. We use association properties satisfied by partial sums of the firing times in order to prove that the daters can be compared for  $\leq_{\text{st}}$  with the last birth in a multitype branching process, the structure of which is determined from the characteristics of the event graph. Classical large deviation estimates are then used to compute the growth rate of this last birth epoch, following the method developed in [19]. This allows one to derive a computable upper bound for the cycle time, which is exemplified on tandem queuing networks with communication blocking.
 
 ### 8.3.1 Statistical Assumptions
 
@@ -10331,7 +10072,7 @@ Let
 
 $$A_{ij}(0) \leq_{\text{st}} b , \quad \forall i, j = 1, \dots, n .$$
 
-- •  $b(z)$  be the Laplace transform<sup>1</sup>  $\mathbb{E}[\exp(zb)]$ , which is assumed to be finite in a neighborhood of  $z = 0$ .
+- •  $b(z)$  be the Laplace transform[^1f]  $\mathbb{E}[\exp(zb)]$ , which is assumed to be finite in a neighborhood of  $z = 0$ .
 - •  $M(x)$  be the Cramer-Legendre transform of the distribution function of the random variable  $b$ , namely
 
 $$M(x) = \inf_{z \in \mathbb{R}} (\log(b(z)) - zx) .$$
@@ -10341,8 +10082,6 @@ The present section is devoted to the proof of the following result.
 **Theorem 8.33** *Let  $\gamma = \inf\{x \mid x > \mathbb{E}[b], M(x) + \log(N) < 0\}$ . Under the foregoing assumptions, the cycle time of the event graph admits the upper bound  $\alpha \leq \gamma$ .*
 
 We start with two preliminary lemmas.
-
-<sup>1</sup>This is not the usual Laplace transform which would read  $\mathbb{E}[\exp(-zb)]$ .
 
 **Lemma 8.34** For all  $\epsilon > 0$ , and for all  $j = 1, \dots, n$ ,
 
@@ -10410,11 +10149,9 @@ In fact, we proved the following and more general result.
 
 **Corollary 8.36** *If  $\log(C_j(k)) = Ck + o(k)$ , then  $\alpha \leq \inf\{c \mid M(c) + C < 0\}$ .*
 
-**Example 8.37 (Blocking queues in tandem)** Consider the example of Figure 8.2, which represents a line of processors with blocking before service, also called communication blocking in the exponential case. Let  $n$  denote the number of processors, each of which is represented by a transition. In Figure 8.2,  $n$  equals 4. The first processor (on the left of the figure) has an infinite buffer of items to serve. Between two successive processors, the buffer is of capacity one (which is captured by the fact that there are two tokens in any of the upper circuits originating from a processor). The processors are single servers with a FIFO discipline (which is captured by the lower
+**Example 8.37 (Blocking queues in tandem)** Consider the example of Figure 8.2, which represents a line of processors with blocking before service, also called communication blocking in the exponential case. Let  $n$  denote the number of processors, each of which is represented by a transition. In Figure 8.2,  $n$  equals 4. The first processor (on the left of the figure) has an infinite buffer of items to serve. Between two successive processors, the buffer is of capacity one (which is captured by the fact that there are two tokens in any of the upper circuits originating from a processor). The processors are single servers with a FIFO discipline (which is captured by the lower circuit associated with each transition). It is assumed that all transitions have exponentially distributed firing times with parameter 1. In this example, we have  $N = 3$ ,  $b(z) = (1 - z)^{-1}$ . The Cramer-Legendre transform of  $b(z)$  is given by
 
 Figure 8.2: Communication blocking: 4 nodes, 1 buffer
-
-circuit associated with each transition). It is assumed that all transitions have exponentially distributed firing times with parameter 1. In this example, we have  $N = 3$ ,  $b(z) = (1 - z)^{-1}$ . The Cramer-Legendre transform of  $b(z)$  is given by
 
 $$M(x) = \inf_{z \in [0,1)} (-zx - \log(1 - z)) .$$
 
@@ -10442,13 +10179,11 @@ $$\alpha \leq \inf\{x \mid 3(x - 1 - \log(x)) > \log(3)\} \simeq 2.11 ,$$
 
 which corresponds to a throughput greater than 0.48.
 
-**Proof of Formula (8.22)** Let  $K$  denote the adjacency matrix of the precedence graph of  $A(0)$ , namely the  $n \times n$  matrix such that  $K_{i,j} = 1$  if  $i \in \pi(j)$ , and 0 otherwise. For
-
- $n = 4$ , we obtain for instance
+**Proof of Formula (8.22)** Let  $K$  denote the adjacency matrix of the precedence graph of  $A(0)$ , namely the  $n \times n$  matrix such that  $K_{i,j} = 1$  if  $i \in \pi(j)$ , and 0 otherwise. For $n = 4$ , we obtain for instance
 
 $$K = \begin{pmatrix} 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 \\ 0 & 1 & 1 & 1 \\ 0 & 0 & 1 & 1 \end{pmatrix}.$$
 
-It is easily checked by induction that  $K_{i,j}^k$  counts the number of paths of length  $k$  from  $i$  to  $j$ . Let  $P$  be the substochastic matrix defined by  $P = K/3$ , and let  $\lambda_n$  denote the Perron-Frobenius eigenvalue associated with  $P$ . From the irreducibility of  $P$ , we obtain
+It is easily checked by induction that  $K_{i,j}^k$  counts the number of paths of length  $k$  from  $i$  to  $j$ . Let  $P$  be the substochastic matrix defined by  $P = K/3$ , and let  $\lambda_n$  denote the Perron-Frobenius eigenval associated with  $P$ . From the irreducibility of  $P$ , we obtain
 
 $$C_j(k) = \sum_{i=1}^n K_{i,j}^k = O(3\lambda_n)^k.$$
 
@@ -10458,7 +10193,7 @@ $$\mathbb{P}[Z_k = 1] = O(\lambda_n)^k.$$
 
 We can now evaluate  $\mathbb{P}[Z_k = j]$  using the recurrence relations
 
-$$\begin{aligned} \mathbb{P}[Z_{k+1} = j] &= \mathbb{P}[Z_k = j - 1]/3 + \mathbb{P}[Z_k = j]/3 + \mathbb{P}[Z_k = j + 1]/3, \\ &\quad 1 < j < n, \\ \mathbb{P}[Z_{k+1} = 1] &= \mathbb{P}[Z_k = 1]/3 + \mathbb{P}[Z_k = 2]/3, \\ \mathbb{P}[Z_{k+1} = n] &= \mathbb{P}[Z_k = n - 1]/3 + \mathbb{P}[Z_k = n]/3. \end{aligned} \tag{8.23}$$
+$$\begin{aligned} \mathbb{P}[Z_{k+1} = j] &= \mathbb{P}[Z_k = j - 1]/3 + \mathbb{P}[Z_k = j]/3 + \mathbb{P}[Z_k = j + 1]/3, \\ \mathbb{P}[Z_{k+1} = 1] &= \mathbb{P}[Z_k = 1]/3 + \mathbb{P}[Z_k = 2]/3, \\ \mathbb{P}[Z_{k+1} = n] &= \mathbb{P}[Z_k = n - 1]/3 + \mathbb{P}[Z_k = n]/3. \end{aligned} \quad (8.23)$$
 
 Let
 
@@ -10466,7 +10201,7 @@ $$P(x, y) = \sum_{k=0}^{\infty} \sum_{j=1}^n x^k y^j \mathbb{P}[Z_k = j].$$
 
 From (8.23), we obtain
 
-$$P(x, y) = \frac{G(y) - F(x)(1 + y^{n+1})}{3 - x(y + 1 + y^{-1})}, \tag{8.24}$$
+$$P(x, y) = \frac{G(y) - F(x)(1 + y^{n+1})}{3 - x(y + 1 + y^{-1})}, \quad (8.24)$$
 
 where  $F(x)$  is the function
 
@@ -10598,7 +10333,7 @@ $$\left\langle \mathbb{E} \left[ \int_0^\infty \exp(zt) T_j^{(k)}(dt) \right], 1
 
 where  $u(z) = (\min_i v_i(z))^{-1}$  ( $v(z)$  is strictly positive due to the Perron-Frobenius theorem). Now, since  $\widehat{x}_j(k) = \sup\{t \mid \exists i = 1, \dots, n, T_{ji}^{(k)}(t) = 0\}$ , we have
 
-$$\begin{aligned} \left\langle \mathbb{E} \left[ \int_0^\infty \exp(zt) T_j^{(k)}(dt) \right], 1 \right\rangle &= \sum_{i=1}^n \mathbb{E} \left[ \int_0^\infty \exp(zt) T_{ji}^{(k)}(dt) \right] \\ &\geq \mathbb{E} [\exp(z \widehat{x}_j(k))] . \end{aligned} \quad (8.30)$$
+$$\begin{aligned} \left\langle \mathbb{E} \left[ \int_0^\infty \exp(zt) T_j^{(k)}(dt) \right], 1 \right\rangle &= \sum_{i=1}^n \mathbb{E} \left[ \int_0^\infty \exp(zt) T_{ji}^{(k)}(dt) \right] \\ &\geq \mathbb{E} [\exp(z\widehat{x}_j(k))] . \end{aligned} \quad (8.30)$$
 
 In addition, for  $z \geq 0$ ,
 
@@ -10628,11 +10363,9 @@ where we successively used Fatou's lemma, the monotonicity and continuity of  $f
 
 Observe that in the particular case when all non  $-\infty$  entries of  $A(1)$  have the same distribution characterized by the function  $b(z)$ , the eigenvalue of interest is precisely  $\phi(z) = b(z)C$ , where  $C$  is the Perron-Frobenius eigenvalue of the adjacency matrix associated with the matrix  $A$ , namely the maximal eigenvalue of matrix  $\Phi(0)$ .
 
-**Example 8.41 (Blocking queues with transportation times)** The example is that of the line of processors described previously, but with a deterministic transportation time between processors. The associated event graph is obtained from that of Figure 8.2 by replacing each buffer by two buffers connected by a transportation transition with deterministic firing times  $\delta$  as shown in Figure 8.3. The statistical assumptions
+**Example 8.41 (Blocking queues with transportation times)** The example is that of the line of processors described previously, but with a deterministic transportation time between processors. The associated event graph is obtained from that of Figure 8.2 by replacing each buffer by two buffers connected by a transportation transition with deterministic firing times  $\delta$  as shown in Figure 8.3. The statistical assumptions concerning the firing times of transitions associated with processors are those of the previous example. In this example, we have
 
 Figure 8.3: Blocking with transportation times
-
-concerning the firing times of transitions associated with processors are those of the previous example. In this example, we have
 
 $$\Phi(z) = \begin{pmatrix} \frac{1}{1-z} & \frac{1}{1-z} & 0 & 0 \\ \frac{\exp(\delta z)}{1-z} & \frac{1}{1-z} & \frac{1}{1-z} & 0 \\ 0 & \frac{\exp(\delta z)}{1-z} & \frac{1}{1-z} & \frac{1}{1-z} \\ 0 & 0 & \frac{\exp(\delta z)}{1-z} & \frac{1}{1-z} \end{pmatrix}.$$
 
@@ -10647,7 +10380,12 @@ $$\phi(z) = \frac{1}{1-z} \left( 1 + 2 \exp \left( \frac{\delta z}{2} \right) \c
 | $\gamma$ | 3.1 | 3.3 | 3.7 | 4.2 |
 | $a^+$    | 1   | 1.5 | 2   | 2.5 |
 
-■**Remark 8.42** Better upper bounds can be derived when considering the constant  $\gamma_l$ ,  $l \geq 0$ , associated with the  $n$ -type, age-dependent branching process of probability law
+| $\delta$ | 0   | 1   | 2   | 3   |
+|----------|-----|-----|-----|-----|
+| $\gamma$ | 3.3 | 3.6 | 4.0 | 4.4 |
+| $a^+$    | 1   | 1.5 | 2   | 2.5 |
+
+**Remark 8.42** Better upper bounds can be derived when considering the constant  $\gamma_l$ ,  $l \geq 0$ , associated with the  $n$ -type, age-dependent branching process of probability law
 
 $$Z_{ji}^{11}(t) =_{\text{st}} 1_{\{-\infty < (A(0)A(1)\dots A(l))_{ji} \leq t\}}.$$
 
@@ -10673,7 +10411,7 @@ $$z(k+1) = \frac{x(k+1)}{x_1(k+1)} = \frac{A(k)x(k)}{(A(k)x(k))_1} = \frac{A(k)z
 
 and from the independence assumptions (see Theorem 8.68). ■
 
-There is no general theory available for computing the invariant measure of this Markov chain. The following sections will therefore focus on simple examples. These examples are obtained either from specific problems described in Chapter 1 or from simplifying mathematical assumptions<sup>2</sup> on the structure of matrices  $A(k)$ . The quantities of interest are
+There is no general theory available for computing the invariant measure of this Markov chain. The following sections will therefore focus on simple examples. These examples are obtained either from specific problems described in Chapter 1 or from simplifying mathematical assumptions[^2b] on the structure of matrices  $A(k)$ . The quantities of interest are
 
 $$\lim_{k \rightarrow \infty} \mathbb{E}[x_i(k+1) \neq x_i(k)],$$
 
@@ -10685,7 +10423,7 @@ for an arbitrary  $i$ , which coincides with the Lyapunov exponent of m.s.c.s.  
 
 $$\begin{pmatrix} 3 & 7 \\ 2 & 4 \end{pmatrix}, \quad \begin{pmatrix} 3 & 5 \\ 2 & 4 \end{pmatrix},$$
 
-each with probability 1/2. This example was also mentioned in §1.3. Starting from an arbitrary  $x_0$ -vector, say  $x_0 = \begin{pmatrix} 0 & 2 \end{pmatrix}'$ , we will set up the reachability tree of
+each with probability 1/2. This example was also mentioned in §1.3. Starting from an arbitrary  $x_0$ -vector, say  $x_0 = \begin{pmatrix} 0 & 2 \end{pmatrix}'$ , we will set up the reachability tree of all possible normalized states. This is indicated in Table 8.2 which gives the list of state transitions of  $z(k)$  (the normalization here means that the first component of the normalized state is always 0), together with the corresponding value of  $(A(k)z(k))_1$  (the normalization factor).
 
 Table 8.2: Transitions of the Markov chain
 
@@ -10695,8 +10433,6 @@ Table 8.2: Transitions of the Markov chain
 | $n_2 = \begin{pmatrix} 0 & -3 \end{pmatrix}'$ | $n_4$        | $n_3$        |
 | $n_3 = \begin{pmatrix} 0 & -1 \end{pmatrix}'$ | $n_2$        | $n_3$        |
 | $n_4 = \begin{pmatrix} 0 & -2 \end{pmatrix}'$ | $n_2$        | $n_3$        |
-
-all possible normalized states. This is indicated in Table 8.2 which gives the list of state transitions of  $z(k)$  (the normalization here means that the first component of the normalized state is always 0), together with the corresponding value of  $(A(k)z(k))_1$  (the normalization factor).
 
 In order to obtain a concise notation, the different normalized state vectors are denoted  $n_i, i = 1, \dots$ . The table is obtained in the following way. The initial state is  $n_1 \stackrel{\text{def}}{=} \begin{pmatrix} 0 & 2 \end{pmatrix}'$ . From there, two states can be reached in one step, depending on the value of  $A(0)$ :  $\begin{pmatrix} 0 & -3 \end{pmatrix}'$  and  $\begin{pmatrix} 0 & -1 \end{pmatrix}'$ . Both normalized states are added to the list and denoted  $n_2$  and  $n_3$ , respectively. The normalization factors are 9 and 7, respectively. When taking  $n_2$  as initial state, two states can be reached:  $\begin{pmatrix} 0 & -2 \end{pmatrix}'$  and  $\begin{pmatrix} 0 & -1 \end{pmatrix}'$ . Only the first of these normalized states is new; it is added to the list and called  $n_4$ , and so on. For the current example, it turns out that there exist four different states (see Table 8.2).
 
@@ -10712,15 +10448,13 @@ Whatever integer value we assume for  $z_2(k)$ ,  $z_2(k+1)$  can only assume on
 
 $$\begin{pmatrix} 0 & 1/2 & 1/2 \\ 1/2 & 1/2 & 1/2 \\ 1/2 & 0 & 0 \end{pmatrix} .$$
 
-<sup>2</sup>These examples are defined through (8.32) as stochastic  $\mathbb{R}_{\max}$ -linear systems; they do not necessarily have an interpretation in terms of FIFO stochastic event graphs, as defined in Chapter 2.
-
 The stationary distribution of this chain is easily calculated to be
 
 $$\mu(n_2) = 1/3 , \quad \mu(n_3) = 1/2 , \quad \mu(n_4) = 1/6 .$$
 
 The average cycle time is then
 
-$$\mu(n_2)(4\mu(A_1) + 3\mu(A_2)) + \mu(n_3)(6\mu(A_1) + 4\mu(A_2)) \\ + \mu(n_4)(5\mu(A_1) + 3\mu(A_2)) = 13/3 .$$
+$$\begin{aligned} \mu(n_2)(4\mu(A_1) + 3\mu(A_2)) + \mu(n_3)(6\mu(A_1) + 4\mu(A_2)) \\ + \mu(n_4)(5\mu(A_1) + 3\mu(A_2)) = 13/3 . \end{aligned}$$
 
 ■The crucial feature in this method is that the number of different normalized state vectors is finite. We now give a few theorems which provide simple sufficient conditions for the finiteness of the state space within this context.
 
@@ -10734,7 +10468,7 @@ $$\min_{1 \leq i \leq n} (\underline{A}_{ji} - \overline{A}_{1i}) \leq z_j(k) \l
 
 **Proof** We have  $z_j(0) = x_j(0) - x_1(0)$ , which is finite. From the definition of  $z$  it follows that
 
-$$z_j(1) = (A_{j1}(0) \oplus A_{j2}(0)z_2(0) \oplus \dots \oplus A_{jn}(0)z_n(0)) \\ \not = (A_{11}(0) \oplus A_{12}(0)z_2(0) \oplus \dots \oplus A_{1n}(0)z_n(0)) .$$
+$$\begin{aligned} z_j(1) &= (A_{j1}(0) \oplus A_{j2}(0)z_2(0) \oplus \dots \oplus A_{jn}(0)z_n(0)) \\ &\neq (A_{11}(0) \oplus A_{12}(0)z_2(0) \oplus \dots \oplus A_{1n}(0)z_n(0)) . \end{aligned}$$
 
 Let  $q \in \{1, \dots, n\}$  be such that
 
@@ -10746,11 +10480,11 @@ $$A_{1r}(0)z_r(0) = A_{11}(0) \oplus A_{12}(0)z_2(0) \oplus \dots \oplus A_{1n}(
 
 Then,
 
-$$z_j(1) = A_{jq}(0)z_q(0) - A_{1r}(0)z_r(0) \geq A_{jr}(0)z_r(0) - A_{1r}(0)z_r(0) \\ = A_{jr}(0) - A_{1r}(0) \geq \underline{A}_{jr} - \overline{A}_{1r} ,$$
+$$\begin{aligned} z_j(1) &= A_{jq}(0)z_q(0) - A_{1r}(0)z_r(0) \geq A_{jr}(0)z_r(0) - A_{1r}(0)z_r(0) \\ &= A_{jr}(0) - A_{1r}(0) \geq \underline{A}_{jr} - \overline{A}_{1r} , \end{aligned}$$
 
 whereas on the other hand,
 
-$$z_j(1) = A_{jq}(0)z_q(0) - A_{1r}(0)z_r(0) \leq \frac{A_{jq}(0)z_q(0) - A_{1q}(0)z_q(0)}{\underline{A}_{jq} - \underline{A}_{1q}} .$$
+$$\begin{aligned} z_j(1) &= A_{jq}(0)z_q(0) - A_{1r}(0)z_r(0) \leq \underline{A}_{jq}(0)z_q(0) - A_{1q}(0)z_q(0) \\ &= A_{jq}(0) - A_{1q}(0) \leq \overline{A}_{jq} - \underline{A}_{1q} . \end{aligned}$$
 
 The property extends immediately to  $z(k)$ ,  $k \geq 1$ . ■
 
@@ -10786,9 +10520,7 @@ We now give an example in which the number of elements in the state space does d
 
 $$A_{11} = 0 \text{ or } 1 \quad , \quad A_{12} = 0 \text{ or } \alpha \quad , \quad A_{21} = 1 \quad , \quad A_{22} = 0 \text{ or } \alpha \quad .$$
 
-Let  $\alpha > 1$  and let all possible outcomes have positive probabilities. For this two-dimensional system, the Markov chain reduces to  $z(k) = x_2(k) - x_1(k) \in \mathbb{R}$ . Using Theorem 8.46, one obtains that  $-\alpha \leq z(k) \leq \alpha$ . From Corollaries 8.48 and 8.50, we
-
-know that if  $\alpha$  is rational, then the Markov chain has a finite state space (at least for a proper choice of  $z(0)$ ).
+Let  $\alpha > 1$  and let all possible outcomes have positive probabilities. For this two-dimensional system, the Markov chain reduces to  $z(k) = x_2(k) - x_1(k) \in \mathbb{R}$ . Using Theorem 8.46, one obtains that  $-\alpha \leq z(k) \leq \alpha$ . From Corollaries 8.48 and 8.50, we know that if  $\alpha$  is rational, then the Markov chain has a finite state space (at least for a proper choice of  $z(0)$ ).
 
 Depending on the value of  $\alpha$ , the recurrent state space of  $z(k)$  can be determined. For all  $\alpha > 1$ ,  $z(k)$  can assume the following six states with positive probability:
 
@@ -10844,7 +10576,7 @@ Table 8.3: Markov chains of the first three routing schemes
 
 can be reached with positive probability, and from this state the state
 
-$$\left( e \ l + 1 \ e \ l + 1 \ e \ l + 2 \right)'$$
+$$(e \ l + 1 \ e \ l + 1 \ e \ l + 2)'$$
 
 is possible, etc. ■
 
@@ -10854,11 +10586,11 @@ In Tables 8.3 and 8.4 the normalized states corresponding to the stationary situ
 
 $$\begin{pmatrix} -0.2 & 0 & 1 \\ 0.2 & -1 & 0 \\ 0 & 1 & -1 \end{pmatrix},$$
 
-from which the stationary distribution can be calculated: it is  $\left( 5/7 \ 1/7 \ 1/7 \right)'$ . The cycle time then becomes
+from which the stationary distribution can be calculated: it is  $(5/7 \ 1/7 \ 1/7)'$ . The cycle time then becomes
 
 $$(0.8 \times 1 + 0.2 \times 1) \times 5/7 + (0.8 \times 1 + 0.2 \times 1)/7 + (0.8 \times 2 + 0.2 \times 2)/7 = 8/7 .$$
 
-The results for varying  $p$  are given in Figure 8.4 for all four routing schemes. Note
+The results for varying  $p$  are given in Figure 8.4 for all four routing schemes. Note that the cycle times of routings one and three completely coincide. If one could choose among the routings, then routing 4 would be preferred since it has the least cycle time for any  $p$ -value. ■
 
 Table 8.4: Markov chain of the fourth routing scheme
 
@@ -10897,8 +10629,6 @@ Table 8.4: Markov chain of the fourth routing scheme
 | $n_{31} = (2 \ 1 \ 1 \ 1 \ 0 \ 1 \ 2 \ 2 \ 2)'$  | $n_{11}$ | 2 | $n_{12}$ | 2 |  |  |              |              |
 
 Figure 8.4: Cycle times of the four routings
-
-that the cycle times of routings one and three completely coincide. If one could choose among the routings, then routing 4 would be preferred since it has the least cycle time for any  $p$ -value. ■
 
 **Example 8.54 (Example of Parallel Computation Revisited)** The starting point for this subsection is Equation (1.33). This is a nonlinear equation which describes the evolution of the speed of a simple matrix multiplication on a wavefront array processor. Suppose that  $\alpha_i, i = 1, 2$ , are either 1 (ordinary multiplication) or 0 (multiplication by a 0 or a 1). Let  $z(k)$  be defined as in Theorem 8.44. Using the same type of arguments as in the proof of this theorem, one shows that  $z(k)$  is a Markov chain, provided that the random variables  $\alpha_i(k)$  are independent.
 
@@ -11112,9 +10842,7 @@ For this and related results on Markov chain theory, see [121].
 
 A good survey on the methods for deriving stochastic monotonicity results for classical queuing systems can be found in the book by D. Stoyan [123]. The interest of these techniques to analyze synchronization constraints was first stressed by A.M. Makowski, Z. Liu and one of the coauthors, in [12] for queuing systems, and in [10] for stochastic event graphs. The uniformization method for proving the concavity of throughput generalizes an idea of L.E. Meester and J.G. Shanthikumar (see [89] and [10]).
 
-The use of large deviation techniques for deriving growth rates for age-dependent branching processes was initiated by J.F. Kingman and D. Biggins [76] and [19]. The relation between
-
-event graphs and branching processes which is presented in §8.3, is that considered in [8]. This approach has interesting connections with the work of B. Derrida on directed polymers in a random medium (see [56], [48]), from which the idea of Remark 8.42 originates.
+The use of large deviation techniques for deriving growth rates for age-dependent branching processes was initiated by J.F. Kingman and D. Biggins [76] and [19]. The relation between event graphs and branching processes which is presented in §8.3, is that considered in [8]. This approach has interesting connections with the work of B. Derrida on directed polymers in a random medium (see [56], [48]), from which the idea of Remark 8.42 originates.
 
 Most of the results mentioned in §8.4 come from [97], [101], [104] and [117]. In the latter reference, one can also find further results on the asymptotic normality of daters. The analysis of the finiteness of the state space in §8.4.2 is mainly drawn from [54]. The type of functional equation which is established in §8.4.3 is also considered in certain nonautonomous cases (see [9]).
 
@@ -11136,7 +10864,9 @@ In this chapter various items will be discussed which either did not find a natu
 
 If  $a$  and  $b$  are reals (or  $-\infty$ ) then the following identities are easily verified:
 
-$$\begin{aligned} a \oplus b &= \max(a, b) = \lim_{s \rightarrow \infty} s^{-1} (\ln(\exp(as) + \exp(bs))) , \\ a \otimes b &= a + b = s^{-1} \ln(\exp(as) \exp(bs)) . \end{aligned}$$
+$$a \oplus b = \max(a, b) = \lim_{s \rightarrow \infty} s^{-1} (\ln(\exp(as) + \exp(bs))) ,$$
+
+$$a \otimes b = a + b = s^{-1} \ln(\exp(as) \exp(bs)) .$$
 
 Rather than working in the max-plus algebra setting with variables  $a, b, \dots$ , one can now envisage working with the variables  $\exp(as), \exp(bs), \dots$ , where  $s$  is a positive real, in conventional algebra. After having obtained results in conventional algebra, we must translate these results back into corresponding results in the max-plus algebra by using careful limit arguments when  $s \rightarrow \infty$ . This procedure will be elucidated in this subsection and in §9.2.3. Instead of working with  $\exp(as), \exp(bs), \dots$ , we will work with  $z^a, z^b, \dots, z$  real, and study the behavior for  $z \rightarrow \infty$ .
 
@@ -11166,7 +10896,7 @@ $$\zeta_k \approx (-1)^k \overline{\zeta_k} z^{\max_{i_1 < i_2 < \dots < i_k} \t
 
 where  $\text{dom}$  (for *dominant*) is a concept similar to per (for *permanent*); for the latter see [91]. For an arbitrary square matrix  $B$ ,  $\text{dom}(B)$  is defined as
 
-$$\text{dom}(B) = \begin{cases} \text{greatest exponent in } \det(z^B) & \text{if } \det(z^B) \neq 0 \\ \varepsilon & \text{otherwise.} \end{cases} \quad (9.5)$$
+$$\text{dom}(B) = \begin{cases} \text{greatest exponent in } \det(z^B) & \text{if } \det(z^B) \neq 0 , \\ \varepsilon & \text{otherwise.} \end{cases} \quad (9.5)$$
 
 The coefficient  $\overline{\zeta_k}$  in (9.4) equals the number of even permutations minus the number of odd permutations contributing to the highest-degree term in the exponents of  $z$ :
 
@@ -11206,11 +10936,9 @@ which was also considered in §2.3.3. First the coefficients  $c_k^*$  will be c
 
 $$\begin{aligned} c_1^* &= \bigoplus_{i_1} \text{dom} A(i_1) = \bigoplus_{i_1} \text{dom}(A_{i_1 i_1}) = 1 \oplus 1 \oplus 3 = 3 , \\ c_2^* &= \bigoplus_{i_1 < i_2} \text{dom} A(i_1, i_2) = \text{dom} A(1, 2) \oplus \text{dom} A(1, 3) \oplus \text{dom} A(2, 3) \\ &= 6 \oplus 4 \oplus 4 = 6 , \\ c_3^* &= \text{dom} A(1, 2, 3) = 12 . \end{aligned}$$
 
-The quantity  $\overline{\zeta}_1$  equals the number of even permutations minus the number of odd permutations needed to obtain  $c_1^*$ . The permutations of the diagonal elements are even and hence  $\overline{\zeta}_1 = +1$ . The permutation which realized  $c_2^* = 6$ , where the number 6 was obtained by  $A_{12}A_{21}$ , is odd and therefore  $\overline{\zeta}_2 = -1$ . Similarly, the permutation
+The quantity  $\overline{\zeta}_1$  equals the number of even permutations minus the number of odd permutations needed to obtain  $c_1^*$ . The permutations of the diagonal elements are even and hence  $\overline{\zeta}_1 = +1$ . The permutation which realized  $c_2^* = 6$ , where the number 6 was obtained by  $A_{12}A_{21}$ , is odd and therefore  $\overline{\zeta}_2 = -1$ . Similarly, the permutation which realized  $c_3^* = 12$ , where the number 12 was obtained by  $A_{13}A_{21}A_{32}$ , is even and therefore  $\bar{\zeta}_3 = +1$ . Thus one obtains  $\zeta_k^* = -1, k = 1, 2, 3$ , and (9.7) becomes
 
-which realized  $c_3^* = 12$ , where the number 12 was obtained by  $A_{13}A_{21}A_{32}$ , is even and therefore  $\bar{\zeta}_3 = +1$ . Thus one obtains  $\zeta_k^* = -1, k = 1, 2, 3$ , and (9.7) becomes
-
-$$A^3 = 3A^2 \oplus 6A \oplus 12e \quad .$$
+$$A^3 = 3A^2 \oplus 6A \oplus 12e .$$
 
 Note that this equation was also given in §2.3.3, with the actual  $A$  substituted. However, in that section the characteristic equation was first simplified before  $A$  was substituted into this characteristic equation. ■
 
@@ -11220,7 +10948,7 @@ From the above example it is clear that for any square matrix  $A$ ,  $\bar{\zet
 
 In conventional discrete time system theory a rational transfer function can be expressed as the ratio of two polynomials  $p(z) = \sum_{i=0}^m p_i z^i$  and  $q(z) = \sum_{j=0}^n q_j z^j$  ( $z$  is the delay operator). Let  $U(z)$  and  $Y(z)$  denote the  $z$ -transforms of the input and of the output trajectories  $u(\cdot)$  and  $y(\cdot)$  respectively. We have
 
-$$Y(z) = \frac{p(z)}{q(z)} U(z) \Leftrightarrow q(z)Y(z) = p(z)U(z) \Leftrightarrow \sum_{j=0}^m q_j y(z) = \sum_{i=0}^m p_i u(z) \quad .$$
+$$Y(z) = \frac{p(z)}{q(z)} U(z) \Leftrightarrow q(z)Y(z) = p(z)U(z) \Leftrightarrow \sum_{j=0}^m q_j y(z) = \sum_{i=0}^m p_i u(z) .$$
 
 In Statistics the last equation is known as an ‘ARMA’ model: the ‘autoregressive’ (AR) part of the model corresponds to the left-hand side of the equation, whereas the ‘moving average’ (MA) part is the right-hand side.
 
@@ -11230,7 +10958,7 @@ However, since there is no possibility of having ‘negative’ coefficients of 
 
 **Lemma 9.4** *If  $Y$  is the output of a rational transfer function when  $U$  is the input, then there exist four polynomials  $p_1, p_2, q_1, q_2 \in \mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$ , with  $\deg(p_1) < \deg(q_2)$  and  $\deg(p_2) < \deg(q_1)$ , such that, for all  $U \in \mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$ ,  $Y$  satisfies*
 
-$$q_1 Y \oplus p_1 U = q_2 Y \oplus p_2 U \quad . \quad (9.8)$$
+$$q_1 Y \oplus p_1 U = q_2 Y \oplus p_2 U . \quad (9.8)$$
 
 **Proof** Note that  $Y$  can be written as  $CX$  with  $X = AX \oplus BU$  (conditions on  $(C, A, B)$  have been recalled earlier). In Theorem 2.22 it was shown that, in a commutative dioid such as  $\mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$ , there exist two polynomials  $p^+(z)$  and  $p^-(z)$  of an abstract variable  $z$  with coefficients belonging to the dioid (here  $\mathcal{M}_{\text{in}}^{\text{ax}}[[\gamma, \delta]]$ ), such that
 
@@ -11260,19 +10988,17 @@ For this subsection the reader is assumed to be familiar with conventional reali
 
 $$H(\gamma) = \gamma CB \oplus \gamma^2 CAB \oplus \gamma^3 CA^2 B \oplus \cdots$$
 
-is given? For the sake of simplicity we will confine ourselves to SISO systems, i.e. matrices  $B$  and  $C$  are vectors ( $m = p = 1$ ). One may be tempted to study the related
-
-semi-infinite Hankel matrix  $G$  defined by
+is given? For the sake of simplicity we will confine ourselves to SISO systems, i.e. matrices  $B$  and  $C$  are vectors ( $m = p = 1$ ). One may be tempted to study the related semi-infinite Hankel matrix  $G$  defined by
 
 $$G = \begin{pmatrix} g_1 & g_2 & g_3 & \cdots \\ g_2 & g_3 & g_4 & \cdots \\ g_3 & g_4 & g_5 & \cdots \\ \vdots & \vdots & \vdots & \vdots \\ \vdots & \vdots & \vdots & \vdots \end{pmatrix},$$
 
 where  $g_i = CA^{i-1}B$ ; these quantities are sometimes called *Markov parameters*. Only partial results, some of which will be shown now, have been obtained along this line. The matrix  $G_{(\leq i)(\leq j)}$  is, as in Chapter 2, defined as the submatrix of  $G$ , consisting of the intersection of the first  $i$  columns and the first  $j$  rows of  $G$ . As an example, consider the Markov parameters
 
-$$g_1 = 1, g_2 = 3, g_3 = 0, g_4 = 1, g_5 = -2, g_6 = -1, g_7 = -4, \dots \quad (9.10)$$
+$$g_1 = 1, \quad g_2 = 3, \quad g_3 = 0, \quad g_4 = 1, \quad g_5 = -2, \quad g_6 = -1, \quad g_7 = -4, \dots \quad (9.10)$$
 
 It is easily verified that for this series,
 
-$$\text{dom } G_{(\leq 1)(\leq 1)} = 1, \text{ dom } G_{(\leq 2)(\leq 2)} = 6, \text{ dom } G_{(\leq 3)(\leq 3)} = 0, \\ \text{and } \text{dom } G_{(\leq i)(\leq i)} = \varepsilon \text{ for } i \geq 4,$$
+$$\text{dom } G_{(\leq 1)(\leq 1)} = 1, \quad \text{dom } G_{(\leq 2)(\leq 2)} = 6, \quad \text{dom } G_{(\leq 3)(\leq 3)} = 0, \\ \text{and} \quad \text{dom } G_{(\leq i)(\leq i)} = \varepsilon \text{ for } i \geq 4,$$
 
 where  $\text{dom}$  was defined in (9.5). This, with the conventional theory in mind, might lead to the conclusion that the minimal realization would have order 3. This is false since the Markov parameters above were derived from the system with
 
@@ -11372,17 +11098,15 @@ Formally, we can write
 
 $$x(k+1) = \begin{pmatrix} A_{11}/u_{21}^2 & A_{12}/u_{12}^2 \\ A_{21}/u_{21}^2 & A_{22}/u_{22}^2 \end{pmatrix} x(k) .$$
 
-This equation does not take into account the fact that the piece of equipment might not be available at the appropriate node at the right time. For this reason, an extra state variable  $x_3$  will be introduced;  $x_3(k)$  denotes the epoch of release of the equipment
+This equation does not take into account the fact that the piece of equipment might not be available at the appropriate node at the right time. For this reason, an extra state variable  $x_3$  will be introduced;  $x_3(k)$  denotes the epoch of release of the equipment during the  $(k - 1)$ -st cycle. The correct evolution equations then become
 
-during the  $(k - 1)$ -st cycle. The correct evolution equations then become
-
-$$\begin{pmatrix} x_1(k+1) \\ x_2(k+1) \end{pmatrix} = \begin{pmatrix} A_{11} \not{u}_{11}^2 & A_{12} \not{u}_{12} \\ A_{21} \not{u}_{21}^2 & A_{22} \not{u}_{22}^2 \end{pmatrix} \begin{pmatrix} x_1(k) \\ x_2(k) \end{pmatrix} \oplus \begin{pmatrix} \ln(u_{11}(k)) \oplus \ln(u_{21}(k)) \\ \ln(u_{12}(k)) \oplus \ln(u_{22}(k)) \end{pmatrix} x_3(k) , \quad (9.14)$$
+$$\begin{pmatrix} x_1(k+1) \\ x_2(k+1) \end{pmatrix} = \begin{pmatrix} A_{11} \ell u_{11}^2 & A_{12} \ell u_{12} \\ A_{21} \ell u_{21}^2 & A_{22} \ell u_{22}^2 \end{pmatrix} \begin{pmatrix} x_1(k) \\ x_2(k) \end{pmatrix} \oplus \begin{pmatrix} \ln(u_{11}(k)) \oplus \ln(u_{21}(k)) \\ \ln(u_{12}(k)) \oplus \ln(u_{22}(k)) \end{pmatrix} x_3(k) , \quad (9.14)$$
 
 $$x_3(k) = \bigoplus_{i=1}^2 \bigoplus_{j=1}^2 \overline{A}_{ji} \ln(u_{ji}(k-1)) x_i(k) , \quad (9.15)$$
 
 where we made the convention that  $\ln(1) = e$  and  $\ln(0) = \varepsilon$ . If (9.15) were substituted into (9.14), then an equation of the form (9.13) would result.
 
-If we start at state  $\begin{pmatrix} 0 & 0 & 0 \end{pmatrix}'$  for  $k = 0$ , then the five possible next states are respectively<sup>1</sup>
+If we start at state  $(0 \ 0 \ 0)'$  for  $k = 0$ , then the five possible next states are respectively[^1g]
 
 $$\begin{pmatrix} 3 \\ 4 \\ 3 \end{pmatrix}, \begin{pmatrix} 1 \\ 4 \\ 1 \end{pmatrix}, \begin{pmatrix} 3 \\ 4 \\ 3 \end{pmatrix}, \begin{pmatrix} 3 \\ 2 \\ 2 \end{pmatrix}, \begin{pmatrix} 3 \\ 4 \\ 3 \end{pmatrix}.$$
 
@@ -11390,9 +11114,7 @@ From these states, new states can be reached again. Thus a tree of states can be
 
 $$V = \begin{pmatrix} \varepsilon & 3 & 4 & \varepsilon & \varepsilon \\ 3 & 3 & 4 & 4 & 3 \\ 1 & \varepsilon & \varepsilon & 2 & \varepsilon \\ 2 & \varepsilon & \varepsilon & 3 & \varepsilon \\ \varepsilon & 2 & 3 & \varepsilon & \varepsilon \end{pmatrix}.$$
 
-Suppose that in Table 9.1 an initial state  $n_i$  would have been mapped to another state  $n_j$  twice, with normalization factors  $a$  and  $b$  respectively, with  $a < b$  (which does not occur in this example though). Matrix  $V$  should then have contained the smaller of the two factors  $a$  and  $b$ . Since the controls should be chosen in such a way that the network
-
-<sup>1</sup>The first one is the result of applying  $u_{ij} = 0$  for all  $i, j$ ; for the second one, we used  $u_{11} = 1$  and the other  $u_{ij} = 0$ ; for the third, fourth and fifth ones,  $u_{12} = 1, u_{12} = 1$  and  $u_{22} = 1$ , respectively, where the nonmentioned  $u$ -entries remain zero.
+Suppose that in Table 9.1 an initial state  $n_i$  would have been mapped to another state  $n_j$  twice, with normalization factors  $a$  and  $b$  respectively, with  $a < b$  (which does not occur in this example though). Matrix  $V$  should then have contained the smaller of the two factors  $a$  and  $b$ . Since the controls should be chosen in such a way that the network operates as fast as possible, this matrix  $V$  will be considered in the min-plus algebra; hence  $\varepsilon = +\infty$ . The eigenvalue of this matrix is found by applying Karp's algorithm; it turns out to be equal to 2.5. There are two critical circuits, namely
 
 Table 9.1: Possible transitions
 
@@ -11403,8 +11125,6 @@ Table 9.1: Possible transitions
 | $n_3 = \begin{pmatrix} 0 & 3 & 0 \\ 0 & 3 & 0 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}'$ | $n_2$ | 4                                                   | $n_2$ | 4 | $n_5$ | 3 | $n_2$ | 4 | $n_1$ | 4 |
 | $n_4 = \begin{pmatrix} 1 & 0 & 0 \\ 1 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 2 & 0 \\ 0 & 2 & 0 \end{pmatrix}'$ | $n_2$ | 4                                                   | $n_3$ | 2 | $n_2$ | 4 | $n_4$ | 3 | $n_2$ | 4 |
 | $n_5 = \begin{pmatrix} 0 & 2 & 0 \\ 0 & 2 & 0 \\ 0 & 2 & 0 \\ 0 & 2 & 0 \\ 0 & 2 & 0 \end{pmatrix}'$ | $n_2$ | 3                                                   | $n_2$ | 3 | $n_2$ | 3 | $n_2$ | 3 | $n_2$ | 3 |
-
-operates as fast as possible, this matrix  $V$  will be considered in the min-plus algebra; hence  $\varepsilon = +\infty$ . The eigenvalue of this matrix is found by applying Karp's algorithm; it turns out to be equal to 2.5. There are two critical circuits, namely
 
 $$n_1 \rightarrow n_3 \rightarrow n_1 , \quad n_2 \rightarrow n_5 \rightarrow n_2 .$$
 
@@ -11496,7 +11216,7 @@ Before addressing this issue, let us recall, once more, that the role of the Fou
 
 ### 9.4.3 Fenchel and Cramer Transforms
 
-Let  $f$  be a mapping from  $\mathbb{R} \rightarrow \overline{\mathbb{R}}$ , supposed to be convex, l.s.c. and proper (i.e. never equal to  $-\infty$ ) and let  $\widehat{f} : \overline{\mathbb{R}} \rightarrow \overline{\mathbb{R}}$  be its Fenchel transform (see Remark 3.36). Then it can be shown that  $\widehat{f}$  is convex, l.s.c. and proper.
+Let  $f$  be a mapping from  $\mathbb{R} \rightarrow \overline{\mathbb{R}}$ , supposed to be convex, l.s.c. and proper (i.e. never equal to  $-\infty$ ) and let  $\widehat{f} : \overline{\mathbb{R}} \rightarrow \mathbb{R}$  be its Fenchel transform (see Remark 3.36). Then it can be shown that  $\widehat{f}$  is convex, l.s.c. and proper.
 
 **Example 9.10** The function defined by  $[\mathcal{F}_e(Q_{m,\sigma})](p) = (1/2)p^2\sigma^2 + pm$  is the analogue of the characteristic function of a Gaussian law. ■
 
@@ -11616,11 +11336,11 @@ $$v(t, x) = \frac{(y - x)^2}{2(T - t)} , \quad t \leq T .$$
 
 It can be considered as the min-plus Green kernel of the dynamic programming equation and as the analogue of the Green kernel of the Kolmogorov equation for the Brownian equation, namely
 
-$$\frac{1}{\sqrt{2\pi(T-t)}} \exp \left( -\frac{(y - x)^2}{2(T-t)} \right) .$$
+$$\frac{1}{\sqrt{2\pi(T-t)}} \exp\left(-\frac{(y-x)^2}{2(T-t)}\right) .$$
 
 Therefore, by min-plus linearity, we can derive the solution of
 
-$$\min \left( \frac{\partial v}{\partial t} - \frac{1}{2} \left( \frac{\partial v}{\partial x} \right)^2, c - v \right) = 0 , \quad v(T, \cdot) = \Phi ,$$
+$$\min\left(\frac{\partial v}{\partial t} - \frac{1}{2} \left( \frac{\partial v}{\partial x} \right)^2, c - v\right) = 0 , \quad v(T, \cdot) = \Phi ,$$
 
 which is the solution of the control problem
 
@@ -11694,7 +11414,7 @@ where  $\widehat{c}_h$  denotes the Fenchel transform of the mapping  $u \mapsto
 
 The variational problem (9.17) was encountered by researchers in large deviation when they studied differential equations perturbed by a small Brownian noise. For example, we have the following estimate:
 
-$$\begin{aligned} & \lim_{\substack{\Delta \rightarrow 0 \\ v \rightarrow 0}} v \log (\mathbb{P}_v [x(T) \in (z - \Delta, z + \Delta) \mid x(0) = y]) \\ &= \min_{x \in H^1(0, T), x(0) = y, x(T) = z} \int_t^T \frac{1}{2} \left( \frac{\dot{x} - b}{\sigma} \right)^2 dt, \end{aligned}$$
+$$\begin{aligned} \lim_{\substack{\Delta \rightarrow 0 \\ v \rightarrow 0}} v \log (\mathbb{P}_v [x(T) \in (z - \Delta, z + \Delta) \mid x(0) = y]) \\ = \min_{x \in H^1(0, T), x(0) = y, x(T) = z} \int_t^T \frac{1}{2} \left( \frac{\dot{x} - b}{\sigma} \right)^2 dt, \end{aligned}$$
 
 where  $\mathbb{P}_v$  denotes the probability law of a diffusion process with drift term  $b$  and diffusion term  $v\sigma$ .
 
@@ -11760,7 +11480,7 @@ Figure 9.1: A FIFO Petri net
 Let
 
 - •  $x_q(n), q \in \mathcal{Q}, n \geq 1$ , denote the time when transition  $q$  starts firing for the  $n$ -th time, with the convention that for all  $q \in \mathcal{Q}, x_q(n) = \infty$  if transition  $q$  never fires for the  $n$ -th time and  $x_q(0) = -\infty$ ;
-- •  $y_q(n), q \in \mathcal{Q}, n \geq 1$ , denote the time when transition  $q$  completes its  $n$ -th firing, with the same convention as above;
+- •  $y_q(n), q \in \mathcal{Q}, n \geq 1$ , denote the time when transition  $q$  completes its  $n$ -th firing, wits the same convention as above;
 - •  $v_p(n), p \in \mathcal{P}, n \geq 1$ , denote the time when place  $p$  receives its  $n$ -th token, with the convention that for all  $p \in \mathcal{P}, v_p(n) = \infty$  if the place never receives its  $n$ -th token and  $v_p(0) = -\infty$ ;
 - •  $w_p(n), p \in \mathcal{P}, n \geq 1$ , denote the time when place  $p$  releases its  $n$ -th token, with the usual convention if the  $n$ -th token is never released and  $w_p(0) = -\infty$ .
 
@@ -11882,9 +11602,7 @@ Relations (9.21) and (9.22) exhibit nothing but a superficial symmetry. Indeed, 
 
 ### 9.5.2.7 Switching
 
-Within this setting, each place that has several transitions downstream receives a switching sequence  $\{\rho_p(n)\}$  with values in  $\sigma(p)^{\mathbb{N}}$ . In the same way as the  $n$ -th token to enter place  $p$  receives a holding time  $\alpha_p(n)$ , it also receives a route to which it must be switched. This information is given by  $\rho_p(n)$ , which specifies which transition it must be routed to. In other words, only those tokens such that  $\rho_p(n) = q$  should be taken
-
-into account by  $q \in \sigma(p)$ . By doing so, one completely specifies the behavior of the system. For instance, in the FIFO case, one obtains the inequality
+Within this setting, each place that has several transitions downstream receives a switching sequence  $\{\rho_p(n)\}$  with values in  $\sigma(p)^{\mathbb{N}}$ . In the same way as the  $n$ -th token to enter place  $p$  receives a holding time  $\alpha_p(n)$ , it also receives a route to which it must be switched. This information is given by  $\rho_p(n)$ , which specifies which transition it must be routed to. In other words, only those tokens such that  $\rho_p(n) = q$  should be taken into account by  $q \in \sigma(p)$ . By doing so, one completely specifies the behavior of the system. For instance, in the FIFO case, one obtains the inequality
 
 $$x_q(n) \geq w_p(\eta_{p,q}(n)) , \quad \forall p \in \pi(q) ,$$
 
@@ -11926,7 +11644,7 @@ where we used the switching function  $\eta_{p,q}$  defined in (9.23), and the F
 
 Similarly, using (9.18) in (9.21) yields
 
-$$v_p(n + M_p) = \bigwedge_{\{i \in \mathbb{N}^{|\pi(p)|} \mid \sum_{q \in \pi(p)} i_q = n\}} \bigoplus_{q \in \pi(p)} x_q(i_q)\beta_q(i_q) , \quad n \geq 1 . \quad (9.26)$$
+$$v_p(n + M_p) = \bigwedge_{\{i \in \mathbb{N}^{|\pi(p)|} \mid \sum_{q \in \pi(p)} i_q=n\}} \bigoplus_{q \in \pi(p)} x_q(i_q)\beta_q(i_q) , \quad n \geq 1 . \quad (9.26)$$
 
 Equation (9.24) follows immediately from (9.25) and (9.26). ■
 
@@ -11936,7 +11654,7 @@ $$x_q(n) = \bigoplus_{p \in \pi(q)} (\mathcal{R}(v_p(m)\alpha_p(m))_{m \geq 1})_
 
 and
 
-$$v_p(n + M_p) = \bigwedge_{\{i \in \mathbb{N}^{|\pi(p)|} \mid \sum_{q \in \pi(p)} i_q = n\}} \bigoplus_{q \in \pi(p)} (\mathcal{R}(x_q(m)\beta_q(m))_{m \geq 1})_{(i_q)} , \quad n \geq 1 ,$$
+$$v_p(n + M_p) = \bigwedge_{\{i \in \mathbb{N}^{|\pi(p)|} \mid \sum_{q \in \pi(p)} i_q=n\}} \bigoplus_{q \in \pi(p)} (\mathcal{R}(x_q(m)\beta_q(m))_{m \geq 1})_{(i_q)} , \quad n \geq 1 ,$$
 
 respectively. ■
 
@@ -12005,9 +11723,7 @@ $$v(k) = A_3 \otimes x(k) \oplus B_3 \otimes y(k) \oplus C_3 \otimes v(k) \oplus
 
 $$w(k) = A_4 \odot x(k) \wedge B_4 \odot y(k) \wedge C_4 \odot v(k) \wedge D_4 \odot w(k) . \quad (9.30)$$
 
-The notation  $\odot$  here refers to the multiplication of two matrices (or a matrix and a vector) in which the  $\wedge$ -operation is used instead of  $\otimes$  (see §6.6.1 and §9.2.4). The expressions  $a \otimes b$  and  $a \odot b$  are identical if at least either  $a$  or  $b$  is a scalar. The
-
-operation  $\oplus$  has the neutral element  $\varepsilon$  whereas  $\wedge$  has the neutral element  $\top$ . The following convention, in accordance with (5.7) and (5.8), is made:
+The notation  $\odot$  here refers to the multiplication of two matrices (or a matrix and a vector) in which the  $\wedge$ -operation is used instead of  $\otimes$  (see §6.6.1 and §9.2.4). The expressions  $a \otimes b$  and  $a \odot b$  are identical if at least either  $a$  or  $b$  is a scalar. The operation  $\oplus$  has the neutral element  $\varepsilon$  whereas  $\wedge$  has the neutral element  $\top$ . The following convention, in accordance with (5.7) and (5.8), is made:
 
 $$\top \otimes \varepsilon = \varepsilon , \quad \top \odot \varepsilon = \top .$$
 
@@ -12043,11 +11759,9 @@ $$\begin{aligned} (x(k+1) \ y(k+1) \ v(k) \ w(k))' &= \mathcal{M} \left( (x(k) \
 
 ### 9.6.1 General Timed Petri Nets and Descriptor Systems
 
-Consider the network depicted in Figure 9.2. Each of the three nodes performs activi-
+Consider the network depicted in Figure 9.2. Each of the three nodes performs activities. The loops around these nodes, with time durations  $_1$ ,  $\tau_2$  and  $\tau_3$ , refer to processing or recycling times of one activity at the respective nodes. All other time durations are assumed to be zero. Node  $q_1$  delivers products to nodes  $q_2$  and  $q_3$  simultaneously. Node  $q_3$  starts processing on the first incoming product. To start an activity, each node must have delivered its product(s) of the previous activity to its destination node(s). If the destination node is  $q_2$ , its buffer, indicated by a rectangle in the figure, can store one incoming item (while  $q_2$  works at the present activity). Hence, if this buffer is full, node  $q_1$  cannot yet deliver a product and must wait until this buffer becomes empty. Similarly, there is a buffer just before node  $q_3$  which can contain two incoming items maximally. If each buffer contains one token initially, one may be tempted to model the succession of firing times as follows:
 
 Figure 9.2: A network
-
-ties. The loops around these nodes, with time durations  $\tau_1$ ,  $\tau_2$  and  $\tau_3$ , refer to processing or recycling times of one activity at the respective nodes. All other time durations are assumed to be zero. Node  $q_1$  delivers products to nodes  $q_2$  and  $q_3$  simultaneously. Node  $q_3$  starts processing on the first incoming product. To start an activity, each node must have delivered its product(s) of the previous activity to its destination node(s). If the destination node is  $q_2$ , its buffer, indicated by a rectangle in the figure, can store one incoming item (while  $q_2$  works at the present activity). Hence, if this buffer is full, node  $q_1$  cannot yet deliver a product and must wait until this buffer becomes empty. Similarly, there is a buffer just before node  $q_3$  which can contain two incoming items maximally. If each buffer contains one token initially, one may be tempted to model the succession of firing times as follows:
 
 $$\left. \begin{aligned} x_1(k+1) &= \max(x_1(k) + \tau_1, x_2(k), x_3(k)) , \\ x_2(k+1) &= \max(x_1(k) + \tau_1, x_2(k) + \tau_2, x_3(k)) , \\ x_3(k+1) &= \max(\min(x_1(k) + \tau_1, x_2(k) + \tau_2), x_3(k) + \tau_3) , \end{aligned} \right\} \quad (9.32)$$
 
@@ -12055,9 +11769,7 @@ where the quantities  $x_i(k)$ ,  $k = 1, 2, \dots$ , are the successive firing 
 
 $$\left. \begin{aligned} x_1(k+1) &= \max(x_1(k) + \tau_1, x_2(k), x_4(k)) , \\ x_2(k+1) &= \max(x_1(k) + \tau_1, x_2(k) + \tau_2, x_4(k)) , \\ x_3(k+1) &= \max(\min(x_1(k) + \tau_1, x_2(k) + \tau_2), x_4(k) + \tau_3) , \\ x_4(k+1) &= \max(\max(x_1(k) + \tau_1, x_2(k) + \tau_2), x_3(k+1) + \tau_3) \\ &= \max(x_1(k) + \tau_1, x_2(k) + \tau_2, x_4(k) + 2\tau_3, \\ &\quad \min(x_1(k) + \tau_1 + \tau_3, x_2(k) + \tau_2 + \tau_3)) . \end{aligned} \right\} \quad (9.33)$$
 
-Model (9.33) assumes that the buffer just before  $q_3$  must be emptied before a new cycle ( $k \rightarrow k+1$ ) can be started. Note that  $x_3$  does not appear on the right-hand side
-
-anymore and therefore the equation for  $x_3(k+1)$  can be disregarded. It is obvious that this model can be rewritten in the form (9.27)–(9.30) also. Though model (9.33) does not throw away half-finished products, node  $q_3$  still might not always take the product which arrives first. Node  $q_3$  and its image node  $q_4$  process the batch of the two arriving  $k$ -th products (from  $q_1$  and  $q_2$ ) according to first arrival. If the  $(k+1)$ -st product of  $q_1$ , say, arrive before the  $k$ -th product of  $q_2$ , it has to wait until this last  $k$ -th product has arrived.
+Model (9.33) assumes that the buffer just before  $q_3$  must be emptied before a new cycle ( $k \rightarrow k+1$ ) can be started. Note that  $x_3$  does not appear on the right-hand side anymore and therefore the equation for  $x_3(k+1)$  can be disregarded. It is obvious that this model can be rewritten in the form (9.27)–(9.30) also. Though model (9.33) does not throw away half-finished products, node  $q_3$  still might not always take the product which arrives first. Node  $q_3$  and its image node  $q_4$  process the batch of the two arriving  $k$ -th products (from  $q_1$  and  $q_2$ ) according to first arrival. If the  $(k+1)$ -st product of  $q_1$ , say, arrive before the  $k$ -th product of  $q_2$ , it has to wait until this last  $k$ -th product has arrived.
 
 Yet another remark with respect to (9.33) must be made. According to (9.33), nodes  $q_1$  and  $q_2$  can start another cycle only after  $q_4$  has started its current activity. However, the performance of the network can be increased if  $x_4(k)$  in either the first or the second equation of (9.33) is replaced by  $x_3(k)$ , depending on whether  $x_1(k) + \tau_1 < x_2(k) + \tau_2$  or not. Such a conditional dependence can neither be expressed in terms of the operations min, max and +, nor can it be shown graphically by means of a Petri net as introduced in this book. This dependence can be expressed in Petri nets in which so-called inhibitor arcs are allowed. The reader is referred to [1] about such arcs.
 
@@ -12141,9 +11853,7 @@ $$\vdots$$
 
 $$\begin{pmatrix} x'(12) & y'(12) \\ x'(13) & y'(13) \\ x'(14) & y'(14) \\ x'(15) & y'(15) \\ x'(16) & y'(16) \\ x'(17) & y'(17) \end{pmatrix} = \begin{pmatrix} 38 & 37 & 37 & 37 & 37 & 37 \\ 40 & 40 & 40 & 40 & 40 & 40 \\ 43 & 43 & 42 & 43 & 43 & 43 \\ 46 & 46 & 45 & 45 & 46 & 45 \\ 49 & 48 & 48 & 48 & 49 & 49 \\ 52 & 51 & 51 & 51 & 51 & 51 \end{pmatrix} \dots$$
 
-This evolution is continued until  $x(k)$  becomes linearly dependent on one of the previous states  $\begin{pmatrix} x'(l) & y'(l) \end{pmatrix}'$ ,  $l = 1, \dots, k-1$ . For this example, this occurs for  $k = 17$ :  $\begin{pmatrix} x'(17) & y'(17) \end{pmatrix}' = 14 \otimes \begin{pmatrix} x'(12) & y'(12) \end{pmatrix}'$ . It is now claimed that  $\lambda = 14/(17-12) = 14/5$  and that  $\left(\sum_{j=12}^{16} \begin{pmatrix} x'(j) & y'(j) \end{pmatrix}'\right)/5$  is the eigenvector. Note that in this expression for the eigenvector, the conventional operations addition
-
-and division occur. These are nonlinear operations within the min-max algebra! For the example, the eigenvector thus becomes
+This evolution is continued until  $x(k)$  becomes linearly dependent on one of the previous states  $\begin{pmatrix} x'(l) & y'(l) \end{pmatrix}'$ ,  $l = 1, \dots, k-1$ . For this example, this occurs for  $k = 17$ :  $\begin{pmatrix} x'(17) & y'(17) \end{pmatrix}' = 14 \otimes \begin{pmatrix} x'(12) & y'(12) \end{pmatrix}'$ . It is now claimed that  $\lambda = 14/(17-12) = 14/5$  and that  $\left(\sum_{j=12}^{16} \begin{pmatrix} x'(j) & y'(j) \end{pmatrix}'\right)/5$  is the eigenvector. Note that in this expression for the eigenvector, the conventional operations addition and division occur. These are nonlinear operations within the min-max algebra! For the example, the eigenvector thus becomes
 
 $$\frac{1}{5} \begin{pmatrix} 216 & 214 & 212 & 213 & 215 & 213 \end{pmatrix}' .$$
 
@@ -12177,9 +11887,7 @@ This equation is most easily solved graphically. The result is  $\lambda = 3$  a
 
 This method is only suitable when  $n, m, p$  and  $q$  are small. Essential is that an explicit equation in  $z^\lambda$  must be obtained.
 
-**Procedure 3** This procedure, which always works for systems which satisfy the conditions of Theorem 9.25, will be described by means of an algorithm. For an efficient
-
-way of explanation, (9.39) is rewritten as  $\lambda \otimes a = \overline{\mathcal{M}}(a)$ , where  $a \in \mathbb{R}^{n+m}$ . The vector function  $\overline{\mathcal{M}}$  has components  $\overline{\mathcal{M}}_i$ ,  $i = 1, \dots, n+m$ . If the eigenvector is  $a$ , then  $\overline{\mathcal{M}}_i(a) - a_i$  must be equal to  $\lambda$  for all  $i$ . We will say that the accuracy  $\eta$ , where  $\eta$  is a given arbitrary positive number, is achieved if we find an  $a$  such that  $\max_i (\overline{\mathcal{M}}_i(a) - a_i) - \min_i (\overline{\mathcal{M}}_i(a) - a_i) < \eta$ . We then use the following algorithm.
+**Procedure 3** This procedure, which always works for systems which satisfy the conditions of Theorem 9.25, will be described by means of an algorithm. For an efficient way of explanation, (9.39) is rewritten as  $\lambda \otimes a = \overline{\mathcal{M}}(a)$ , where  $a \in \mathbb{R}^{n+m}$ . The vector function  $\overline{\mathcal{M}}$  has components  $\overline{\mathcal{M}}_i$ ,  $i = 1, \dots, n+m$ . If the eigenvector is  $a$ , then  $\overline{\mathcal{M}}_i(a) - a_i$  must be equal to  $\lambda$  for all  $i$ . We will say that the accuracy  $\eta$ , where  $\eta$  is a given arbitrary positive number, is achieved if we find an  $a$  such that  $\max_i (\overline{\mathcal{M}}_i(a) - a_i) - \min_i (\overline{\mathcal{M}}_i(a) - a_i) < \eta$ . We then use the following algorithm.
 
 1. 1. Choose an arbitrary  $a \in \mathbb{R}^{n+m}$  with all components finite.
 2. 2. Calculate  $c_i = \overline{\mathcal{M}}_i(a) - a_i$ ,  $i = 1, \dots, n+m$ . Define  $\underline{c} = \min_i c_i$ ,  $\bar{c} = \max_i c_i$ .
@@ -12202,9 +11910,7 @@ By means of the following example, it will be shown how the algorithm works:
 
 $$\begin{aligned} a_1(k+1) &= \max(a_1(k) + 1, a_2(k) + 2, a_3(k)) \\ a_2(k+1) &= \max(a_1(k) + 2, a_2(k), a_3(k) + 1) \\ a_3(k+1) &= \min(a_1(k) + 2, a_2(k) + 4, a_3(k) + 3). \end{aligned}$$
 
-We take  $\eta = 0.2$  and start with  $a(0) = (1 \ 2 \ 3)'$ . Application of the algorithm
-
-yields the following results:
+We take  $\eta = 0.2$  and start with  $a(0) = (1 \ 2 \ 3)'$ . Application of the algorithm yields the following results:
 
 $$\begin{aligned}
  a(0) &= \begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}, \quad c(0) = \begin{pmatrix} 3 \\ 2 \\ 0 \end{pmatrix}, \quad a(1) = \begin{pmatrix} 1 \\ 2 \\ 2.9 \end{pmatrix}, \quad c(1) = \begin{pmatrix} 3 \\ 1.9 \\ 0.1 \end{pmatrix}, \dots, \\
@@ -12221,28 +11927,26 @@ We are given the system described by (9.27)–(9.30). In contrast to the previou
 $$\left. \begin{aligned}
  x_1(k+1) &= \max(x_1(k) + \tau_1(k), x_2(k), x_3(k)) \\
  x_2(k+1) &= \max(x_1(k) + \tau_1(k), x_2(k) + \tau_2(k), x_3(k)) \\
- x_3(k+1) &= \max(\min(x_1(k) + \tau_1(k), x_2(k) + \tau_2(k)), x_3(k) + 1) \\
+ x_3(k+1) &= \max(\min(x_1(k) + \tau_1(k), x_2(k) + \tau_2(k)), x_3(k) + 1),
  \end{aligned} \right\} \quad (9.44)$$
 
-which resembles (9.32). The stochastic quantities  $\tau_i(k)$  are supposed to be independent of each other (i.e. for all  $i$  and all  $k$ ). Assume that  $\tau_i(k) = 0$  or  $\tau_i(k) = 2$ , both with probability 0.5. Starting from an ‘arbitrary’  $x_0$ -vector, say  $x_0 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}'$ , we will set up the reachability tree of all possible states of (9.44). From  $x_0$ , four new states can be reached in one step in principle, since there are four possibilities for the combination  $(\tau_1(0), \tau_2(0))$ . Actually, one of these states,  $\begin{pmatrix} 2 & 2 & 2 \end{pmatrix}'$ , is a translation of  $x_0$  and hence is not considered to be a new state. For this example, it turns out that the reachability tree consists of ten states which will be denoted  $n_1, \dots, n_{10}$ . Here  $n_1 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}'$ . If for instance  $\tau_1(0) = \tau_2(0) = 0$ , then we get to state  $n_2 = \begin{pmatrix} 0 & 0 & 1 \end{pmatrix}'$ . The ten states, together with their immediate successors, are given in Table 9.3. It is not difficult to show that, from any initial condition, the state  $x_k$  will converge in a finite number of steps to the Markov chain consisting of the given 10 nodes. Since the probabilities with which the different  $(\tau_1(k), \tau_2(k))$  occur are known, the transition probabilities of a Markov chain in which the ten states  $n_i$ 
+which resembles (9.32). The stochastic quantities  $\tau_i(k)$  are supposed to be independent of each other (i.e. for all  $i$  and all  $k$ ). Assume that  $\tau_i(k) = 0$  or  $\tau_i(k) = 2$ , both with probability 0.5. Starting from an ‘arbitrary’  $x_0$ -vector, say  $x_0 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}'$ , we will set up the reachability tree of all possible states of (9.44). From  $x_0$ , four new states can be reached in one step in principle, since there are four possibilities for the combination  $(\tau_1(0), \tau_2(0))$ . Actually, one of these states,  $\begin{pmatrix} 2 & 2 & 2 \end{pmatrix}'$ , is a translation of  $x_0$  and hence is not considered to be a new state. For this example, it turns out that the reachability tree consists of ten states which will be denoted  $n_1, \dots, n_{10}$ . Here  $n_1 = \begin{pmatrix} 0 & 0 & 0 \end{pmatrix}'$ . If for instance  $\tau_1(0) = \tau_2(0) = 0$ , then we get to state  $n_2 = \begin{pmatrix} 0 & 0 & 1 \end{pmatrix}'$ . The ten states, together with their immediate successors, are given in Table 9.3. It is not difficult to show that, from any initial condition, the state  $x_k$  will converge in a finite number of steps to the Markov chain consisting of the given 10 nodes. Since the probabilities with which the different  $(\tau_1(k), \tau_2(k))$  occur are known, the transition probabilities of a Markov chain in which the ten states  $n_i$ are the nodes can be calculated. Subsequently, the stationary behavior of this Markov chain can be calculated. Once this stationary distribution is known, it is not difficult to calculate
 
 Table 9.3: Reachable states
 
-| Initial state           |       |     | $\tau_1 = 0$ | $\tau_1 = 0$ | $\tau_1 = 2$ | $\tau_1 = 2$ |       |     |
-|-------------------------|-------|-----|--------------|--------------|--------------|--------------|-------|-----|
-|                         |       |     | $\tau_2 = 0$ | $\tau_2 = 2$ | $\tau_2 = 0$ | $\tau_2 = 2$ |       |     |
-| $n_1 = (0 \ 0 \ 0)'$    | $n_2$ | $e$ | $n_3$        | $e$          | $n_4$        | $1$          | $n_1$ | $2$ |
-| $n_2 = (0 \ 0 \ 1)'$    | $n_2$ | $1$ | $n_5$        | $1$          | $n_1$        | $2$          | $n_1$ | $2$ |
-| $n_3 = (0 \ 2 \ 1)'$    | $n_1$ | $2$ | $n_6$        | $2$          | $n_1$        | $2$          | $n_6$ | $2$ |
-| $n_4 = (1 \ 1 \ 0)'$    | $n_1$ | $1$ | $n_6$        | $1$          | $n_7$        | $1$          | $n_1$ | $3$ |
-| $n_5 = (0 \ 1 \ 1)'$    | $n_2$ | $1$ | $n_3$        | $1$          | $n_1$        | $2$          | $n_8$ | $2$ |
-| $n_6 = (0 \ 2 \ 0)'$    | $n_4$ | $1$ | $n_9$        | $1$          | $n_1$        | $2$          | $n_6$ | $2$ |
-| $n_7 = (2 \ 2 \ 0)'$    | $n_1$ | $2$ | $n_6$        | $2$          | $n_7$        | $2$          | $n_1$ | $4$ |
-| $n_8 = (0 \ 1 \ 0)'$    | $n_1$ | $1$ | $n_6$        | $1$          | $n_4$        | $1$          | $n_8$ | $2$ |
-| $n_9 = (1 \ 3 \ 0)'$    | $n_7$ | $1$ | $n_{10}$     | $1$          | $n_1$        | $3$          | $n_6$ | $3$ |
-| $n_{10} = (2 \ 4 \ 0)'$ | $n_7$ | $2$ | $n_{10}$     | $2$          | $n_1$        | $4$          | $n_6$ | $4$ |
-
-are the nodes can be calculated. Subsequently, the stationary behavior of this Markov chain can be calculated. Once this stationary distribution is known, it is not difficult to calculate
+| Initial state           |       | $\tau_1 = 0$ | $\tau_1 = 0$ | $\tau_1 = 2$ | $\tau_1 = 2$ |     |       |     |
+|-------------------------|-------|--------------|--------------|--------------|--------------|-----|-------|-----|
+|                         |       | $\tau_2 = 0$ | $\tau_2 = 2$ | $\tau_2 = 0$ | $\tau_2 = 2$ |     |       |     |
+| $n_1 = (0 \ 0 \ 0)'$    | $n_2$ | $e$          | $n_3$        | $e$          | $n_4$        | $1$ | $n_1$ | $2$ |
+| $n_2 = (0 \ 0 \ 1)'$    | $n_2$ | $1$          | $n_5$        | $1$          | $n_1$        | $2$ | $n_1$ | $2$ |
+| $n_3 = (0 \ 2 \ 1)'$    | $n_1$ | $2$          | $n_6$        | $2$          | $n_1$        | $2$ | $n_6$ | $2$ |
+| $n_4 = (1 \ 1 \ 0)'$    | $n_1$ | $1$          | $n_6$        | $1$          | $n_7$        | $1$ | $n_1$ | $3$ |
+| $n_5 = (0 \ 1 \ 1)'$    | $n_2$ | $1$          | $n_3$        | $1$          | $n_1$        | $2$ | $n_8$ | $2$ |
+| $n_6 = (0 \ 2 \ 0)'$    | $n_4$ | $1$          | $n_9$        | $1$          | $n_1$        | $2$ | $n_6$ | $2$ |
+| $n_7 = (2 \ 2 \ 0)'$    | $n_1$ | $2$          | $n_6$        | $2$          | $n_7$        | $2$ | $n_1$ | $4$ |
+| $n_8 = (0 \ 1 \ 0)'$    | $n_1$ | $1$          | $n_6$        | $1$          | $n_4$        | $1$ | $n_8$ | $2$ |
+| $n_9 = (1 \ 3 \ 0)'$    | $n_7$ | $1$          | $n_{10}$     | $1$          | $n_1$        | $3$ | $n_6$ | $3$ |
+| $n_{10} = (2 \ 4 \ 0)'$ | $n_7$ | $2$          | $n_{10}$     | $2$          | $n_1$        | $4$ | $n_6$ | $4$ |
 
 $$\lim_{k \rightarrow \infty} \mathbb{E}(x_i(k+1) - x_i(k)) , \quad (9.45)$$
 
@@ -12272,17 +11976,15 @@ It is tacitly assumed that the denominator of (9.47) is strictly greater than ze
 
 An upper bound for  $\tau$  is given by  $2\beta_{\max} \sum_i x_i$ , where  $\beta_{\max}$  is an upper bound for the holding and firing times. If a transition starts firing, then any other transition, if it is enabled at all, will be enabled within  $2\beta_{\max}$  units of time, the factor 2 coming from the firing time of the first transition and from the holding time between the two transitions. Hence such a transition can initiate firing within  $2\beta_{\max}$  time units of the initiation of firing of the first transition. The total number of firings in a circuit is  $\sum x_i$ . Thus the upper bound has been obtained.
 
-For event graphs the analysis related to the lower bound on  $\tau$  can be made more explicit. Take those indices of the  $y$ -vector which correspond to the indices of the transitions of an arbitrary elementary circuit of the event graph equal to 1 and the other indices equal to 0. It can be shown that the  $y$ -vector thus constructed satisfies  $Gy = 0, y \geq 0, y \neq 0$ . If this  $y$  is used in (9.47) one obtains
+For event graphs the analysis related to the lower bound on  $\tau$  can be made more explicit. Take those indices of the  $y$ -vector which correspond to the indices of the transitions of an arbitrary elementary circuit of the event graph equal to 1 and the other indices equal to 0. It can be shown that the  $y$ -vector thus constructed satisfies  $Gy = 0$ ,  $y \geq 0$ ,  $y \neq 0$ . If this  $y$  is used in (9.47) one obtains
 
 $$\tau \geq \max_k \left[ \left( \sum_{i \in \xi_k} \beta_i \right) / \mu_0(\xi_k) \right] , \quad (9.48)$$
 
 where  $\zeta_k, k = 1, \dots, n$ , are the elementary circuits (the number of such circuits is finite), and where  $\mu_0(\zeta_k)$  denotes the (initial) number of tokens in circuit  $\zeta_k$ . According to Theorem 2.37, this number of tokens in a circuit of an event graph does not change after a firing. Equation (9.48) will be elucidated by means of the following example.
 
-Consider Figure 9.3 in which an event graph is shown with five transitions and
+Consider Figure 9.3 in which an event graph is shown with five transitions and seven places. The incidence matrix  $G$  of this event graph is
 
 Figure 9.3: Event graph with four elementary circuits
-
-seven places. The incidence matrix  $G$  of this event graph is
 
 $$G = \begin{pmatrix} -1 & -1 & 1 & 1 & \varepsilon & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & -1 & \varepsilon & 1 & \varepsilon & \varepsilon \\ \varepsilon & \varepsilon & \varepsilon & -1 & \varepsilon & 1 & \varepsilon \\ \varepsilon & 1 & \varepsilon & \varepsilon & -1 & -1 & 1 \\ 1 & \varepsilon & \varepsilon & \varepsilon & \varepsilon & \varepsilon & -1 \end{pmatrix}.$$
 
@@ -12294,9 +11996,7 @@ If we were to deal exclusively with event graphs, it can be shown by continuing 
 
 Section 9.2 is based on [100, 103, 105, 50] (except for §9.2.2 with was unpublished yet). Section 9.3 on control of discrete event systems is believed to be original. One can imagine various ways to ‘control’ discrete event systems. One such a way has been given in §9.3. Another possibility is discussed in [68]. A relation between controlled event graphs and automata-based models is given in [78].
 
-Section 9.4 is based on [113]. The Cramer transform is an important tool for people interested in large deviations and researchers in this field know the morphism between conventional
-
-algebra and min-plus algebra. But in general they are more interested in the probability side than in the optimization one. Moreover, they are not much concerned with the algebraic point of view [3], [60], [125]. Bellman and Karush [17] were aware of the interest of the Fenchel transform (which they call max transform). Maslov has also clearly understood the analogy between probability and dynamic programming and has developed a theory of idempotent integration [88]. The analogue of some jump processes can be found in [55].
+Section 9.4 is based on [113]. The Cramer transform is an important tool for people interested in large deviations and researchers in this field know the morphism between conventional algebra and min-plus algebra. But in general they are more interested in the probability side than in the optimization one. Moreover, they are not much concerned with the algebraic point of view [3], [60], [125]. Bellman and Karush [17] were aware of the interest of the Fenchel transform (which they call max transform). Maslov has also clearly understood the analogy between probability and dynamic programming and has developed a theory of idempotent integration [88]. The analogue of some jump processes can be found in [55].
 
 The law of large numbers, the central limit theorem, the Brownian decision process, the diffusion decision process and the min-plus invariance principle do not seem to have been written down explicitly before. Some work on the min-plus analogue of stochastic integrals, and more generally on the analogy between probability and dynamic programming, has been done by Bellalouna under the supervision of M. Viot [16]. Some comments by P.L. Lions and R. Azencott on this morphism have been included in this section.
 
@@ -12383,24 +12083,41 @@ Section 9.7 is based on [96]. As explained, the results of this section can be n
 - [71] J.L. Joly. Une famille de topologies sur l'ensemble des fonctions convexes pour lesquelles la polarité est bicontinue. *Journal de Mathématiques Pures et Appliquées*, 52:421–441, 1973.
 - [72] Thomas Kailath. *Linear systems*. Prentice-Hall, Englewood Cliffs, N.J., 1980.
 
-- [73] Richard M. Karp. A characterization of the minimum cycle mean in a digraph. *Discrete Mathematics*, 23:309–311, 1978.
-- [74] J.L. Kemeny and J.L. Snell. *Finite Markov chains*. Springer-Verlag, Berlin, 1960, reprint 1976.
-- [75] J.F.C. Kingman. Subadditive ergodic theory. *The annals of Probability*, 1:883–909, 1973.
-- [76] J.F.C. Kingman. Subadditive processes. In P.-L. Hennequin, editor, *École d'été de probabilité de Saint-Flour*, volume 539 of *Lecture Notes in Mathematics*, pages 165–223. Springer-Verlag, Berlin, 1976.
-- [77] Leonard Kleinrock. *Queueing Systems*. John Wiley & Sons, New York, 1976.
-- [78] Bruce H. Krogh, Jan Magott, and Lawrence E. Holloway. On the complexity of forbidden state problems for controlled marked graphs. In *Proceedings of the 30-th Conference on Decision and Control*, pages 85–91. IEEE, 1991.
-- [79] S.Y. Kung. *VLSI Array Processors*. Prentice-Hall, Englewood Cliffs, N.J., 1988.
-- [80] J. Kuntzmann. *Théorie des Réseaux et Graphes*. Dunod, Paris, France, 1972.
-- [81] Huibert Kwakernaak and Raphael Sivan. *Linear Optimal Control Systems*. Wiley-Interscience, New York, 1972.
-- [82] Stephane Lafortune and Hyuck Yoo. Some results on Petri net languages. *IEEE Transactions on Automatic Control*, AC-35:482–485, 1990.
-- [83] S. Lavenberg. Maximum departure rate of certain open queueing networks having finite capacity constraints. *RAIRO série blue*, 12(4), 1978. Dunod, Paris.
-- [84] Charles E. Leiserson and James B. Saxe. Optimizing synchronous systems. *Journal of VLSI and Computer Systems*, 1:41–67, 1983.
-- [85] Rudolf Lidl and Gunther Pilz. *Abstract Applied Algebra*. Springer-Verlag, Berlin, 1984.
-- [86] P.L. Lions. *Generalized Solutions of Hamilton-Jacobi Equation*. Pitman, 1982.
-- [87] R. M. Loynes. The stability of queues with nonindependent inter-arrival and service times. *Proceedings of Cambridge Philosophical Society*, 58:497–520, 1962.
-- [88] V. Maslov. *Méthodes opératorielles*. Éditions MIR, Moscow, 1987. French translation.
-- [89] L.E. Meester and J.G. Shanthikumar. Concavity of the throughput of tandem queueing systems with finite storage space. *Advances in Applied Probability*, 22:764–767, 1990.
-- [90] S.G. Mikhlin. *Integral Equations*. Pergamon Press, Oxford, 1957.
+[73] Richard M. Karp. A characterization of the minimum cycle mean in a digraph. *Discrete Mathematics*, 23:309–311, 1978.
+
+[74] J.L. Kemeny and J.L. Snell. *Finite Markov chains*. Springer-Verlag, Berlin, 1960, reprint 1976.
+
+[75] J.F.C. Kingman. Subadditive ergodic theory. *The annals of Probability*, 1:883–909, 1973.
+
+[76] J.F.C. Kingman. Subadditive processes. In P.-L. Hennequin, editor, *École d'été de probabilité de Saint-Flour*, volume 539 of *Lecture Notes in Mathematics*, pages 165–223. Springer-Verlag, Berlin, 1976.
+
+[77] Leonard Kleinrock. *Queueing Systems*. John Wiley & Sons, New York, 1976.
+
+[78] Bruce H. Krogh, Jan Magott, and Lawrence E. Holloway. On the complexity of forbidden state problems for controlled marked graphs. In *Proceedings of the 30-th Conference on Decision and Control*, pages 85–91. IEEE, 1991.
+
+[79] S.Y. Kung. *VLSI Array Processors*. Prentice-Hall, Englewood Cliffs, N.J., 1988.
+
+[80] J. Kuntzmann. *Théorie des Réseaux et Graphes*. Dunod, Paris, France, 1972.
+
+[81] Huibert Kwakernaak and Raphael Sivan. *Linear Optimal Control Systems*. Wiley-Interscience, New York, 1972.
+
+[82] Stephane Lafortune and Hyuck Yoo. Some results on Petri net languages. *IEEE Transactions on Automatic Control*, AC-35:482–485, 1990.
+
+[83] S. Lavenberg. Maximum departure rate of certain open queueing networks having finite capacity constraints. *RAIRO série blue*, 12(4), 1978. Dunod, Paris.
+
+[84] Charles E. Leiserson and James B. Saxe. Optimizing synchronous systems. *Journal of VLSI and Computer Systems*, 1:41–67, 1983.
+
+[85] Rudolf Lidl and Gunther Pilz. *Abstract Applied Algebra*. Springer-Verlag, Berlin, 1984.
+
+[86] P.L. Lions. *Generalized Solutions of Hamilton-Jacobi Equation*. Pitman, 1982.
+
+[87] R. M. Loynes. The stability of queues with nonindependent inter-arrival and service times. *Proceedings of Cambridge Philosophical Society*, 58:497–520, 1962.
+
+[88] V. Maslov. *Méthodes opératorielles*. Éditions MIR, Moscow, 1987. French translation.
+
+[89] L.E. Meester and J.G. Shanthikumar. Concavity of the throughput of tandem queueing systems with finite storage space. *Advances in Applied Probability*, 22:764–767, 1990.
+
+[90] S.G. Mikhlin. *Integral Equations*. Pergamon Press, Oxford, 1957.
 
 - [91] Henryk Minc. *Nonnegative Matrices*. John Wiley and Sons, New York, 1988.
 - [92] Debasis Mitra and Isi Mitrani. Analysis for a novel discipline for cell coordination in production lines, 1. Technical report, AT&T Bell Laboratories, Murray Hill, New Jersey 07974, USA, June 1988.
@@ -12417,35 +12134,21 @@ Section 9.7 is based on [96]. As explained, the results of this section can be n
 - [103] G.J. Olsder and R.E. de Vries. On an analogy of minimal realizations in conventional and discrete event dynamic systems. In P.Varaiya and A.B. Kurzhanski, editors, *Discrete Event Systems: Models and Applications*, volume 103 of *Lecture Notes in Control and Information Sciences*, pages 149–161. Springer-Verlag, Berlin, 1988.
 - [104] G.J. Olsder, J.A.C. Resing, R.E. de Vries, M.S. Keane, and G. Hooghiemstra. Discrete event systems with stochastic processing times. *IEEE Transactions on Automatic Control*, AC-35:299–302, 1990.
 
-[105] G.J. Olsder and C. Roos. Cramer and Cayley-Hamilton in the max-algebra. *Linear Algebra and its Applications*, 101:87–108, 1988.
-
-[106] V.I. Oseledeç. A multiplicative ergodic theorem. Lyapounov characteristic numbers for dynamical systems. *Transactions of Moscow Mathematical Society*, 19:197–231, 1968.
-
-[107] E.P. Patsidou and J.C. Kantor. Application of minimax algebra to the study of multipurpose batch plants. *Computers and Chemical Engineering*, 15-1:35–46, 1991.
-
-[108] James L. Peterson. *Petri Net Theory and the Modeling of Systems*. Prentice-Hall, Englewood Cliffs, N.J., 1981.
-
-[109] Max Plus. L'algèbre (max, +) et sa symétrisation ou l'algèbre des équilibres. *Comptes Rendus à l'Académie des Sciences*, 311:443–448, 1990.
-
-[110] Max Plus. Linear systems in (max, +) algebra. In *Proceedings of the 29-th Conference on Decision and Control*. IEEE, 1990.
-
-[111] Max Plus. A linear system theory for systems subject to synchronization and saturation constraints. In *Proceedings of the 1-st European Control Conference*, pages 1022–1033, Grenoble, France, 1991. Hermès, Paris.
-
-[112] Max Plus. Second order theory of min-linear systems and its application to discrete event systems. In *Proceedings of the 30-th Conference on Decision and Control*. IEEE, 1991.
-
-[113] J.P. Quadrat. Théorèmes asymptotiques en programmation dynamique. *Comptes Rendus à l'Académie des Sciences*, 311:745–748, 1990.
-
-[114] P.J. Ramadge and W.M. Wonham. Supervisory control of a class of discrete event processes. *SIAM Journal of Control and Optimization*, 25(1):206–230, Jan 1987.
-
-[115] C.V. Ramamoorthy and Gary S. Ho. Performance evaluation of asynchronous concurrent systems using Petri nets. *IEEE Transactions on Software Engineering*, 6:440–449, 1980.
-
-[116] Kurt J. Reinschke. *Multivariable Control, a Graph-Theoretic Approach*. Akademie-Verlag, Berlin, 1988.
-
-[117] J.A.C. Resing, R.E. de Vries, M.S. Keane, G. Hooghiemstra, and G.J. Olsder. Asymptotic behaviour of random discrete event systems. *Stochastic Processes and Their Applications*, 36:195–216, 1990.
-
-[118] C. Reutenauer and H. Straubing. Inversion of matrices over commutative semiring. *Journal of Algebra*, 88:350–360, 1984.
-
-[119] R.T. Rockafellar. *Convex Analysis*. Princeton University Press, Princeton, N.J., 1970.
+- [105] G.J. Olsder and C. Roos. Cramer and Cayley-Hamilton in the max-algebra. *Linear Algebra and its Applications*, 101:87–108, 1988.
+- [106] V.I. Oseledeç. A multiplicative ergodic theorem. Lyapounov characteristic numbers for dynamical systems. *Transactions of Moscow Mathematical Society*, 19:197–231, 1968.
+- [107] E.P. Patsidou and J.C. Kantor. Application of minimax algebra to the study of multipurpose batch plants. *Computers and Chemical Engineering*, 15-1:35–46, 1991.
+- [108] James L. Peterson. *Petri Net Theory and the Modeling of Systems*. Prentice-Hall, Englewood Cliffs, N.J., 1981.
+- [109] Max Plus. L'algèbre (max, +) et sa symétrisation ou l'algèbre des équilibres. *Comptes Rendus à l'Académie des Sciences*, 311:443–448, 1990.
+- [110] Max Plus. Linear systems in (max, +) algebra. In *Proceedings of the 29-th Conference on Decision and Control*. IEEE, 1990.
+- [111] Max Plus. A linear system theory for systems subject to synchronization and saturation constraints. In *Proceedings of the 1-st European Control Conference*, pages 1022–1033, Grenoble, France, 1991. Hermès, Paris.
+- [112] Max Plus. Second order theory of min-linear systems and its application to discrete event systems. In *Proceedings of the 30-th Conference on Decision and Control*. IEEE, 1991.
+- [113] J.P. Quadrat. Théorèmes asymptotiques en programmation dynamique. *Comptes Rendus à l'Académie des Sciences*, 311:745–748, 1990.
+- [114] P.J. Ramadge and W.M. Wonham. Supervisory control of a class of discrete event processes. *SIAM Journal of Control and Optimization*, 25(1):206–230, Jan 1987.
+- [115] C.V. Ramamoorthy and Gary S. Ho. Performance evaluation of asynchronous concurrent systems using Petri nets. *IEEE Transactions on Software Engineering*, 6:440–449, 1980.
+- [116] Kurt J. Reinschke. *Multivariable Control, a Graph-Theoretic Approach*. Akademie-Verlag, Berlin, 1988.
+- [117] J.A.C. Resing, R.E. de Vries, M.S. Keane, G. Hooghiemstra, and G.J. Olsder. Asymptotic behaviour of random discrete event systems. *Stochastic Processes and Their Applications*, 36:195–216, 1990.
+- [118] C. Reutenauer and H. Straubing. Inversion of matrices over commutative semiring. *Journal of Algebra*, 88:350–360, 1984.
+- [119] R.T. Rockafellar. *Convex Analysis*. Princeton University Press, Princeton, N.J., 1970.
 
 ---
 
@@ -12688,95 +12391,52 @@ Section 9.7 is based on [96]. As explained, the results of this section can be n
 
 ---
 
-- Boolean variable, 45
-- Borel-Cantelli lemma, 398
-- Borovkov's theorem, 360, 369
-- bottom element, 159
-- branching process, 395
-- Brownian measure, 435
-- Brownian motion, 429
-- Brownian process, 434
-- buffer, 18, 21
-- buffer size, 19
-- calculus
-  - rational, 203
-- cancellative, 102, 155
-- canonical basis, 276
-- canonical form
-  - maximum, 121
-  - minimum, 121
-- capacity, 89
-  - of network, 44
-- causality, 254
-- Cayley-Hamilton theorem, 48, 52, 135, 419
-- central limit theorem, 433
-- chain, 36, 158
-- characteristic equation, 48, 51
-- characteristic polynomial, 48
-- Chernoff's theorem, 392
-- choice, 57
-- circle, 54
-- circuit, 10, 36
-  - critical, 143
-  - elementary, 36
-  - empty, 37
-  - grey, 93
-- circuit of maximum weight, 195
-- circuit representation, 49
-- clock
-  - absolute, 221
-  - global, 20
-- closed convex function, 280
-- closure
-  - algebraic, 287
-  - dioid, 203, 286
-  - linear, 133
-  - polynomial, 286
-- rational, 203, 286
-- series, 287
-- topological, 287
-- transitive, 36
-- communication time, 4, 62
-- commutative variables, 197
-- commutativity
-  - of addition, 41, 154
-  - of multiplication, 49
-- competition, 60, 444
-- composition
-  - of graphs, 41
-  - of matrices, 41
-- composition operator, 307
-- concave mapping, 120
-- concavity
-  - with respect to initial marking, 380, 386
-- concavived polynomial, 121
-- concurrency, xi
-- conflict, 57
-- congruence, 154, 157
-- continuity, 168
-- continuous fluid system, 25
-- control, 427
-- controllability
-  - structural, 300
-- controller representation, 207, 260
-- convex mapping, 120
-- convex set, 119
-- convexity
-  - stochastic, 413
-- convolution, 198
-- coordinate transformation, 220
-- corner, 122
-  - multiplicity, 122
-  - nonzero, 122
-  - pole, 124
-  - root, 124
-  - zero, 122, 124
-- correlation, 295
-- correlation principle, 297
-- cost function, 429
-- counter, 5, 216, 244, 375
-  - dynamic equation, 248
-- counter description, 25, 67, 217
+| Boolean variable, 45                      | rational, 203, 286                        |
+|-------------------------------------------|-------------------------------------------|
+| Borel-Cantelli lemma, 398                 | series, 287                               |
+| Borovkov's theorem, 360, 369              | topological, 287                          |
+| bottom element, 159                       | transitive, 36                            |
+| branching process, 395                    | communication time, 4, 62                 |
+| Brownian measure, 435                     | commutative variables, 197                |
+| Brownian motion, 429                      | commutativity                             |
+| Brownian process, 434                     | of addition, 41, 154                      |
+| buffer, 18, 21                            | of multiplication, 49                     |
+| buffer size, 19                           | competition, 60, 444                      |
+| calculus                                  | composition                               |
+| rational, 203                             | of graphs, 41                             |
+| cancellative, 102, 155                    | of matrices, 41                           |
+| canonical basis, 276                      | composition operator, 307                 |
+| canonical form                            | concave mapping, 120                      |
+| maximum, 121                              | concavity                                 |
+| minimum, 121                              | with respect to initial marking, 380, 386 |
+| capacity, 89                              | concavived polynomial, 121                |
+| of network, 44                            | concurrency, xi                           |
+| causality, 254                            | conflict, 57                              |
+| Cayley-Hamilton theorem, 48, 52, 135, 419 | congruence, 154, 157                      |
+| central limit theorem, 433                | continuity, 168                           |
+| chain, 36, 158                            | continuous fluid system, 25               |
+| characteristic equation, 48, 51           | control, 427                              |
+| characteristic polynomial, 48             | controllability                           |
+| Chernoff's theorem, 392                   | structural, 300                           |
+| choice, 57                                | controller representation, 207, 260       |
+| circle, 54                                | convex mapping, 120                       |
+| circuit, 10, 36                           | convex set, 119                           |
+| critical, 143                             | convexity                                 |
+| elementary, 36                            | stochastic, 413                           |
+| empty, 37                                 | convolution, 198                          |
+| grey, 93                                  | coordinate transformation, 220            |
+| circuit of maximum weight, 195            | corner, 122                               |
+| circuit representation, 49                | multiplicity, 122                         |
+| clock                                     | nonzero, 122                              |
+| absolute, 221                             | pole, 124                                 |
+| global, 20                                | root, 124                                 |
+| closed convex function, 280               | zero, 122, 124                            |
+| closure                                   | correlation, 295                          |
+| algebraic, 287                            | correlation principle, 297                |
+| dioid, 203, 286                           | cost function, 429                        |
+| linear, 133                               | counter, 5, 216, 244, 375                 |
+| polynomial, 286                           | dynamic equation, 248                     |
+|                                           | counter description, 25, 67, 217          |
 
 ---
 
@@ -13052,49 +12712,50 @@ Section 9.7 is based on [96]. As explained, the results of this section can be n
 
 | join queue, 364                                           | majorant, 159                                   |
 |-----------------------------------------------------------|-------------------------------------------------|
-| kanban, 98                                                | manufacturing system, 15                        |
-| Karp's theorem, 47                                        | mapping                                         |
-| Kingman's theorem, 322, 329, 369                          | closure, 177                                    |
-| Kolmogorov equation, 435                                  | continuous, 167                                 |
-| l.s.c., <i>see</i> lower-semicontinuity                   | dual closure, 177                               |
-| lag time, 69, 241, 341                                    | greatest dual closure, 185                      |
-| initial, 314                                              | isotone, 160, 167                               |
-| language                                                  | least closure, 185                              |
-| computer science, xiii                                    | residuated, 172                                 |
-| Laplace transform, 269, 280                               | marked graph, 59                                |
-| lattice, 160                                              | marking, 54                                     |
-| complete, 160                                             | concavity, 380                                  |
-| distributive, 160                                         | destination, 58                                 |
-| inf-semilattice, 160                                      | initial, 54, 374                                |
-| sup-semilattice, 160                                      | reachable, 57                                   |
-| lattice theory, 158                                       | Markov chain, 14, 400                           |
-| lattice-ordered group, 166                                | Markov parameter, 424                           |
-| Laurent series, 197                                       | matrix, 38                                      |
-| Lavenberg's theorem, 341                                  | adjacency, 40                                   |
-| law of large numbers, 433                                 | correlation, 295                                |
-| left division, 179                                        | diagonizable, 28                                |
-| left multiplication, 178                                  | identity, 10, 12, 30                            |
-| length, 36                                                | incidence, 40, 58                               |
-| of transition graph, 43                                   | inverse, 13                                     |
-| linear dependency, 425                                    | invertibility, 212                              |
-| linear function, 105                                      | positive, 353                                   |
-| linear system theory, 271                                 | sojourn-time, 294                               |
-| Little's formula, 388                                     | transfer, 30                                    |
-| local integrator, 275                                     | matrix dioid, 194                               |
-| log-concave function, 382                                 | max transform, 459                              |
-| loop, 36, 58                                              | max-plus algebra, 19, 28, 32, 102               |
-| loop shaping, 301                                         | symmetrization, 129                             |
-| low-pass effect, 268                                      | maximal element, 159                            |
-| lower bound, 159, 164                                     | maximal strongly connected, 37                  |
-| lower set, 167                                            | maximization, 3, 7                              |
-| closed, 167                                               | maximum element, 159                            |
-| lower-semicontinuity, 162, 168, 272                       | maximum representative, 140, 171, 194, 225, 234 |
-| Lyapunov exponent                                         | mean weight, 46                                 |
-| maximal, 321, 370                                         | memory, 21                                      |
-| Lyapunov exponents, 317                                   | MIMO system, 254                                |
-| m.s.c.s., <i>see</i> subgraph, maximal strongly connected | min operation, 103                              |
+|                                                           | manufacturing system, 15                        |
+| kanban, 98                                                | mapping                                         |
+| Karp's theorem, 47                                        | closure, 177                                    |
+| Kingman's theorem, 322, 329, 369                          | continuous, 167                                 |
+| Kolmogorov equation, 435                                  | dual closure, 177                               |
+|                                                           | greatest dual closure, 185                      |
+| l.s.c., <i>see</i> lower-semicontinuity                   | isotone, 160, 167                               |
+| lag time, 69, 241, 341                                    | least closure, 185                              |
+| initial, 314                                              | residuated, 172                                 |
+| language                                                  | marked graph, 59                                |
+| computer science, xiii                                    | marking, 54                                     |
+| Laplace transform, 269, 280                               | concavity, 380                                  |
+| lattice, 160                                              | destination, 58                                 |
+| complete, 160                                             | initial, 54, 374                                |
+| distributive, 160                                         | reachable, 57                                   |
+| inf-semilattice, 160                                      | Markov chain, 14, 400                           |
+| sup-semilattice, 160                                      | Markov parameter, 424                           |
+| lattice theory, 158                                       | matrix, 38                                      |
+| lattice-ordered group, 166                                | adjacency, 40                                   |
+| Laurent series, 197                                       | correlation, 295                                |
+| Lavenberg's theorem, 341                                  | diagonizable, 28                                |
+| law of large numbers, 433                                 | identity, 10, 12, 30                            |
+| left division, 179                                        | incidence, 40, 58                               |
+| left multiplication, 178                                  | inverse, 13                                     |
+| length, 36                                                | invertibility, 212                              |
+| of transition graph, 43                                   | positive, 353                                   |
+| linear dependency, 425                                    | sojourn-time, 294                               |
+| linear function, 105                                      | transfer, 30                                    |
+| linear system theory, 271                                 | transition, 18                                  |
+| Little's formula, 388                                     | matrix dioid, 194                               |
+| local integrator, 275                                     | max transform, 459                              |
+| log-concave function, 382                                 | max-plus algebra, 19, 28, 32, 102               |
+| loop, 36, 58                                              | symmetrization, 129                             |
+| loop shaping, 301                                         | maximal element, 159                            |
+| low-pass effect, 268                                      | maximal strongly connected, 37                  |
+| lower bound, 159, 164                                     | maximization, 3, 7                              |
+| lower set, 167                                            | maximum element, 159                            |
+| closed, 167                                               | maximum representative, 140, 171, 194, 225, 234 |
+| lower-semicontinuity, 162, 168, 272                       | mean weight, 46                                 |
+| Lyapunov exponent                                         | memory, 21                                      |
+| maximal, 321, 370                                         | MIMO system, 254                                |
+| Lyapunov exponents, 317                                   | min operation, 103                              |
 |                                                           | minimal polynomial equation, 53                 |
-|                                                           | minimal realization, 292, 424, 425              |
+| m.s.c.s., <i>see</i> subgraph, maximal strongly connected | minimal realization, 292, 424, 425              |
 
 - minimal representation, 292
 - minimax algebra, 211
@@ -13230,8 +12891,6 @@ Section 9.7 is based on [96]. As explained, the results of this section can be n
 | positively homogeneous, 262                      | reachability graph, 57        |
 | post-condition, 54                               | reachability tree, 57         |
 | power series, 224                                |                               |
-
----
 
 - reachable condition, 95
 - realizability, 255
@@ -13420,3 +13079,29 @@ Section 9.7 is based on [96]. As explained, the results of this section can be n
 - zero matrix, 107, 194
 - transition graph, 43
 - zero system, 274
+
+[^1]: GC: I do not agree. FB is more prone to that than any of us!
+
+[^1a]: Classically, in Markov chains,  $M_{ij}$  would rather be denoted  $M_{ji}$ .
+
+[^1b]: We do not to make the distinction between formal monomials and monomial functions because, unlike polynomials-see Remark 3.34 below-a formal monomial is in one-to-one correspondence with its associated function.
+
+[^1c]: In French, ‘numéro’ rather than ‘nombre’, the former being a numerical label assigned to each event.
+
+[^2]: With the convention of §2.5.2.3 regarding the numbering of events, the same sequence of events would be coded by  $\delta^0(\gamma^1 \oplus \gamma^2 \oplus \dots) = \gamma$ .
+
+[^1d]: We make the usual abuse of notation which consists in using the same symbol for external multiplication by a scalar and for internal multiplication of systems. This will be justified later on.
+
+[^2a]: In this chapter we will call it simply a transfer function because the notion of formal transfer is not used.
+
+[^3]: Indeed, if we view the convolution as an extension of the matrix product with infinite-dimensional elements (for special matrices in which entry  $(i, j)$  depends only on the difference  $t = i - j$ ), then  $\overline{h}(t) = -h(-t)$  is the composition of transposition and of change of sign.
+
+[^4]: See Definition 6.37, except that minimality is not required here.
+
+[^1e]: We will use the same symbol  $\delta(\cdot)$  to represent this ratio process and the one defined in Equation (7.56) in the nonautonomous case; the context should help determining which one is meant; in this section, the optional argument of  $\delta(k)$  will be  $x_0$ .
+
+[^1f]: This is not the usual Laplace transform which would read  $\mathbb{E}[\exp(-zb)]$ .
+
+[^2b]: These examples are defined through (8.32) as stochastic  $\mathbb{R}_{\max}$ -linear systems; they do not necessarily have an interpretation in terms of FIFO stochastic event graphs, as defined in Chapter 2.
+
+[^1g]: The first one is the result of applying  $u_{ij} = 0$  for all  $i, j$ ; for the second one, we used  $u_{11} = 1$  and the other  $u_{ij} = 0$ ; for the third, fourth and fifth ones,  $u_{12} = 1, u_{12} = 1$  and  $u_{22} = 1$ , respectively, where the nonmentioned  $u$ -entries remain zero.

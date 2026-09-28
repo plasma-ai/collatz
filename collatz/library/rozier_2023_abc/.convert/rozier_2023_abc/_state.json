@@ -12,18 +12,18 @@
   "source": {
     "name": "rozier_2023_abc.pdf",
     "size": 637508,
-    "mtime_ns": 1790154592764287542,
+    "mtime_ns": 1790582607613568743,
     "pages": 17,
     "sha256": "2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "26592bd766a4bc717f4c63bc87b5e07ad133dbc36c32cec49bd1e9ebbc88476e",
+      "stamp": "2f092dcc06a775d09bcd8d85c0829a0f27bd952717f7c4c5cfee9d1a6a755486",
       "sha256": "385c8217830fe6942f18b38bc73a8da1cd92d731233f2144322828f75db7d22c"
     },
     "tex": {
-      "stamp": "a6ae0538425b593ddd22d96b4a1eec8812e1197717786f10cf026297044a1df2",
+      "stamp": "e5b5f5af4d533aff222596e030271314bb6fcebcd79a8a2d3d382b7603444f62",
       "sha256": "fac6f5382b1158c7877bd9583869603e8ede399590dc35abef711ee31b223aa6"
     }
   },

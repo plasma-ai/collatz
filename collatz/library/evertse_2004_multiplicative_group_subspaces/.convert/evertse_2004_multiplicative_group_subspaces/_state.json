@@ -12,18 +12,18 @@
   "source": {
     "name": "evertse_2004_multiplicative_group_subspaces.pdf",
     "size": 172344,
-    "mtime_ns": 1790154592624264412,
+    "mtime_ns": 1790582607272130183,
     "pages": 12,
     "sha256": "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "961eae1870e7a6aa9dc539b51e55ef8bc73a8dced5bf9929ca133822dfd2fb9c",
+      "stamp": "7abade17f5f10a1ac60e85ba14bb062056d4550a3baba2dd7d58a6e639a61f68",
       "sha256": "5d421a732e2a23a6c62874048aec725a35f72e3e1fbefc6284c92c4ee77ce061"
     },
     "tex": {
-      "stamp": "9b8c25b2fd67dbfe14094c7fca649acb2b26e65034fa07f910bf409f5ad9d1c7",
+      "stamp": "b24c6a1982678ff0007f559dd656b3e5648961dca0589bdf982d499018b7cb70",
       "sha256": "b05cdae9bfc299cbfb467adfd0d19cfffd66f41f23c825cc181cb9c0c4f65506"
     }
   },

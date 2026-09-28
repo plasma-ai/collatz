@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:22:30.581967Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:30:47.288834Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "be558b918fff874e0a71d43c7786efef0138a6e24c5388e53499790ca527864a",
+  "seed_sha256": "e1109e451af804060c68d01aca9f45174c93918d0224c67070fdd89c00211333",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "rochev_2011_q_series_linear_independence_russian.pdf",
     "size": 764776,
-    "mtime_ns": 1790154592760606896,
+    "mtime_ns": 1790582607601855097,
     "pages": 44,
     "sha256": "1be95ed52345051c7953a81f5edae9fbf922c122fa2d084c5c9c0096ee115a2e",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:30:47.288834Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 96.84,
+      "pages": 44,
+      "chars": 91974,
+      "sha256": "6fd76643d3de76f082618bffc90e0fa452739d9e3d9228a00c9e38eec878a744",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.673750191102278,
+      "tokens": 12826
     },
     "marker": {
       "timestamp": "2026-09-23T11:22:30.581967Z",
@@ -53,7 +53,7 @@
       "chars": 102719,
       "sha256": "31040536147be93d9a47c3c1615a2b264fdcc04bc5c02abc44d27dff4f476a5a",
       "notes": null,
-      "similarity": 0.7133459694503289,
+      "similarity": 0.7123318218984613,
       "tokens": 12945
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:14:40.817940Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:29:08.970502Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 89.553,
+      "seconds": 86.425,
       "pages": 44,
-      "chars": 91450,
-      "sha256": "be558b918fff874e0a71d43c7786efef0138a6e24c5388e53499790ca527864a",
+      "chars": 91426,
+      "sha256": "e1109e451af804060c68d01aca9f45174c93918d0224c67070fdd89c00211333",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 14016
+      "tokens": 14015
     },
     "markitdown": {
       "timestamp": null,

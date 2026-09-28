@@ -22,9 +22,7 @@ A discrete dynamical system on a set  $X$  is obtained by iterating a map  $f : 
 
 Let  $\mathbb{Z}_2$  be the ring of 2-adic integers. Each  $x \in \mathbb{Z}_2$  can be represented as  $x_0x_1\dots$  where every  $x_i \in \{0, 1\}$  and interpreted algebraically as the formal power series  $\sum_{i=0}^{\infty} x_i 2^i$ . Arithmetic for 2-adic integers is defined by addition and multiplication of their formal power series. Define  $\mathbb{Q}_{odd}$  to be the set of rational numbers with odd denominators. It is known that  $\mathbb{Q}_{odd}$  is a subring of  $\mathbb{Z}_2$  (cf. [1]).
 
-The  $3x + 1$  map  $T : \mathbb{Z}_2 \rightarrow \mathbb{Z}_2$  is defined by  $T(x) = \frac{x}{2}$  if  $x$  is even and  $T(x) = \frac{3x+1}{2}$  if  $x$  is odd. The famous  $3x + 1$  conjecture claims that the  $T$ -orbit of every positive integer
-
-contains 1. Also known as the Collatz conjecture, this problem has remained unsolved since the 1930's. Erdős proclaimed mathematics “is not yet ready for such problems” and offered a monetary award for its solution [4, 7].
+The  $3x + 1$  map  $T : \mathbb{Z}_2 \rightarrow \mathbb{Z}_2$  is defined by  $T(x) = \frac{x}{2}$  if  $x$  is even and  $T(x) = \frac{3x+1}{2}$  if  $x$  is odd. The famous  $3x + 1$  conjecture claims that the  $T$ -orbit of every positive integer contains 1. Also known as the Collatz conjecture, this problem has remained unsolved since the 1930's. Erdős proclaimed mathematics “is not yet ready for such problems” and offered a monetary award for its solution [4, 7].
 
 The shift map  $S : \mathbb{Z}_2 \rightarrow \mathbb{Z}_2$  is defined by  $S(x) = \frac{x}{2}$  if  $x$  is even and  $S(x) = \frac{x-1}{2}$  if  $x$  is odd (i.e.  $S(x_0x_1x_2\cdots) = x_1x_2\cdots$  for all  $x_0x_1x_2\cdots \in \mathbb{Z}_2$ ). Lagarias [4] constructed a conjugacy from  $T$  to  $S$  (called  $\Phi^{-1}$  in [2]) defined by  $\Phi^{-1}(x) = \sum_{k=0}^{\infty} (T^k(x) \bmod 2) \cdot 2^k$ . (In this paper we will use  $a \bmod b$  to represent the remainder when  $a$  is divided by  $b$ .) This raises possibilities for progress on the  $3x + 1$  problem by studying conjugacies and properties of  $S$ .
 
@@ -182,9 +180,7 @@ Therefore  $\Psi_f$  and  $T$  are conjugate if and only if  $f_\infty$  is onto
 
 Having classified the endomorphisms that induce maps conjugate to  $T$ , we now prove the results pertaining to  $M_k$ , our generalization of  $D$ . Let  $k \in \mathbb{Z}^+$ .
 
-**Proof of Theorem 2.** Let  $x = x_0x_1 \cdots \in \mathbb{Z}_2$ , and let  $y_0y_1 \cdots y_{k-2} \in \mathcal{B}_{k-1}$ . For  $i \geq 0$ , define  $y_{i+k-1} = \left( x_i - \sum_{j=i}^{i+k-2} y_j \right) \bmod 2$ . Notice that this is the unique solution modulo 2
-
-to the equation  $x_i = \left( \sum_{j=i}^{i+k-1} y_j \right) \bmod 2$ . Therefore  $M_k(y_i y_{i+1} \cdots y_{i+k-1}) = x_i$  for all  $i \geq 0$ .
+**Proof of Theorem 2.** Let  $x = x_0x_1 \cdots \in \mathbb{Z}_2$ , and let  $y_0y_1 \cdots y_{k-2} \in \mathcal{B}_{k-1}$ . For  $i \geq 0$ , define  $y_{i+k-1} = \left( x_i - \sum_{j=i}^{i+k-2} y_j \right) \bmod 2$ . Notice that this is the unique solution modulo 2 to the equation  $x_i = \left( \sum_{j=i}^{i+k-1} y_j \right) \bmod 2$ . Therefore  $M_k(y_i y_{i+1} \cdots y_{i+k-1}) = x_i$  for all  $i \geq 0$ .
 
 Letting  $y = y_0 y_1 \cdots$ , we have  $(M_k)_\infty(y) = x$ , and so  $(M_k)_\infty$  is onto. This completes the proof. ■
 
@@ -240,9 +236,7 @@ $$\begin{aligned} x_{i+2nk/g} &= (\hat{z}_{i+nk/g} + x_{i+nk/g}) \bmod 2 \\ &= (
 
 for all  $i$ . So  $m \mid \frac{2nk}{g}$  and thus  $m \mid 2 \text{lcm}(n, k)$ .
 
-If  $g = 1$ , then for any  $i \geq 0$  the subscripts of the terms in the sum  $\left( \sum_{j=0}^{n-1} z_{i+jk} \right) \bmod 2$  include all residue classes modulo  $n$ . Thus  $\left( \sum_{j=0}^{n-1} z_{i+jk} \right) \bmod 2 = \left( \sum_{j=0}^{n-1} z_j \right) \bmod 2$  since  $z$  is
-
- $S$ -cyclic with period  $n$ . Using this, we have
+If  $g = 1$ , then for any  $i \geq 0$  the subscripts of the terms in the sum  $\left( \sum_{j=0}^{n-1} z_{i+jk} \right) \bmod 2$  include all residue classes modulo  $n$ . Thus  $\left( \sum_{j=0}^{n-1} z_{i+jk} \right) \bmod 2 = \left( \sum_{j=0}^{n-1} z_j \right) \bmod 2$  since  $z$  is $S$ -cyclic with period  $n$ . Using this, we have
 
 $$\begin{aligned}
 \hat{z}_i &= \left( \sum_{j=0}^{n-1} z_{i+jk} \right) \bmod 2 \\
@@ -281,7 +275,9 @@ This theorem also gives us a useful inequality about the periods  $m$  and  $n$ 
 
 **Corollary 22.** *If a  $T$ -cycle with minimum period  $m$  folds into a  $\Psi_{M_k}$ -cycle with minimum period  $n$ , then  $n \leq m \leq nk$ .*
 
-**Proof.** By Lemma 19,  $n \mid m$  and so  $n \leq m$ . By Theorem 5, if  $\gcd(n, k) = 1$ , then  $m \mid nk$  so  $m \leq nk$ . If  $\gcd(n, k) \geq 2$ ,  $m \mid 2 \text{lcm}(n, k)$  so  $m \leq \frac{2nk}{\gcd(n, k)} \leq nk$ . This completes the proof. ■
+**Proof.** By Lemma 19,  $n \mid m$  and so  $n \leq m$ . By Theorem 5, if  $\gcd(n, k) = 1$ , then  $m \mid nk$  so  $m \leq nk$ . If  $\gcd(n, k) \geq 2$ ,  $m \mid 2 \text{lcm}(n, k)$  so  $m \leq \frac{2nk}{\gcd(n, k)} \leq nk$ . This completes the proof.
+
+■
 
 Before we prove Theorem 7, we must show that  $\Psi_{M_k}$ -cycles contain only  $T$ -cycles. The following lemma is the first step toward that result.
 
@@ -289,11 +285,11 @@ Before we prove Theorem 7, we must show that  $\Psi_{M_k}$ -cycles contain only 
 
 $$\Psi_{M_k}(A) = \{T(a_1), T(a_2), \dots, T(a_{2^{k-1}})\}.$$
 
-**Proof.** By the definition of  $\Psi_{M_k}$ ,  $T(a_i) \in \Psi_{M_k}(A)$  for all  $1 \leq i \leq 2^{k-1}$ . Assume  $x, y \in A$  with  $T(x) = T(y)$ , and let  $\Phi^{-1}(x) = x_0 x_1 \cdots$  and  $\Phi^{-1}(y) = y_0 y_1 \cdots$ . Then  $\Phi^{-1}(T(x)) = \Phi^{-1}(T(y))$ , and since  $\Phi^{-1}$  is a conjugacy from  $T$  to  $S$ ,  $S(\Phi^{-1}(x)) = S(\Phi^{-1}(y))$ . Thus  $x_1 x_2 \cdots = y_1 y_2 \cdots$ , and in particular
+**Proof.** By the definition of  $\Psi_{M_k}$ ,  $T(a_i) \in \Psi_{M_k}(A)$  for all  $1 \leq i \leq 2^{k-1}$ . Assume  $x, y \in A$  with  $T(x) = T(y)$ , and let  $\Phi^{-1}(x) = x_0x_1\cdots$  and  $\Phi^{-1}(y) = y_0y_1\cdots$ . Then  $\Phi^{-1}(T(x)) = \Phi^{-1}(T(y))$ , and since  $\Phi^{-1}$  is a conjugacy from  $T$  to  $S$ ,  $S(\Phi^{-1}(x)) = S(\Phi^{-1}(y))$ . Thus  $x_1x_2\cdots = y_1y_2\cdots$ , and in particular
 
 $$(x_1 + x_2 + \cdots + x_{k-1}) \bmod 2 = (y_1 + y_2 + \cdots + y_{k-1}) \bmod 2. \quad (3)$$
 
-Since  $x$  and  $y$  are in the same equivalence class,  $H_{M_k}(x) = H_{M_k}(y)$ . By definition of  $H_{M_k}$ ,  $\Phi((M_k)_\infty)(\Phi^{-1}(x)) = \Phi((M_k)_\infty)(\Phi^{-1}(y))$ . So  $(M_k)_\infty(x_0 x_1 \cdots) = (M_k)_\infty(y_0 y_1 \cdots)$  since  $\Phi$  is bijective. By the definition of  $(M_k)_\infty$ , we have
+Since  $x$  and  $y$  are in the same equivalence class,  $H_{M_k}(x) = H_{M_k}(y)$ . By definition of  $H_{M_k}$ ,  $\Phi((M_k)_\infty(\Phi^{-1}(x))) = \Phi((M_k)_\infty(\Phi^{-1}(y)))$ . So  $(M_k)_\infty(x_0x_1\cdots) = (M_k)_\infty(y_0y_1\cdots)$  since  $\Phi$  is bijective. By the definition of  $(M_k)_\infty$ , we have
 
 $$(x_i + x_{i+1} + \cdots + x_{i+k-1}) \bmod 2 = (y_i + y_i + \cdots + y_{i+k-1}) \bmod 2$$
 
@@ -313,9 +309,7 @@ We apply this to cycles to prove the desired result.
 
 With this understanding of the elements of  $\Psi_{M_k}$ -cyclic classes, we can prove Theorem 7.
 
-**Proof of Theorem 7.** Assume a  $T$ -cycle with minimum period  $m$  folds into a fixed point of  $\Psi_{M_k}$ . Applying Theorem 5 with  $n = 1$ , we have  $m \mid k$ . Therefore any  $T$ -cycle that folds into a fixed point must have (not necessarily minimum) period  $k$ . By Corollary 4, the
-
-two fixed points of  $\Psi_{M_k}$  have a total of  $2^k$  elements. There are  $2^k$  2-adic integers that are  $S$ -cyclic with period  $k$  (one for each binary string of length  $k$ ). However,  $\Phi$  is a bijection between the set of  $T$ -cyclic 2-adic integers with period  $k$  and  $S$ -cyclic 2-adic integers with period  $k$ , so there are  $2^k$   $T$ -cyclic 2-adic integers with period  $k$  as well. Thus every  $T$ -cycle with period  $k$  must fold into a fixed point (or else there would not be a total of  $2^k$  elements by Lemma 24). ■
+**Proof of Theorem 7.** Assume a  $T$ -cycle with minimum period  $m$  folds into a fixed point of  $\Psi_{M_k}$ . Applying Theorem 5 with  $n = 1$ , we have  $m \mid k$ . Therefore any  $T$ -cycle that folds into a fixed point must have (not necessarily minimum) period  $k$ . By Corollary 4, the two fixed points of  $\Psi_{M_k}$  have a total of  $2^k$  elements. There are  $2^k$  2-adic integers that are  $S$ -cyclic with period  $k$  (one for each binary string of length  $k$ ). However,  $\Phi$  is a bijection between the set of  $T$ -cyclic 2-adic integers with period  $k$  and  $S$ -cyclic 2-adic integers with period  $k$ , so there are  $2^k$   $T$ -cyclic 2-adic integers with period  $k$  as well. Thus every  $T$ -cycle with period  $k$  must fold into a fixed point (or else there would not be a total of  $2^k$  elements by Lemma 24). ■
 
 We end with the proof of Theorem 9.
 
@@ -339,9 +333,7 @@ $$x_i - x_{i+2k} = \sum_{j=i}^{i+2k-1} x_j - \sum_{j=i+1}^{i+2k} x_j = 0.$$
 
 Hence  $x$  is  $T$ -cyclic with minimum period dividing  $2k$ . By Theorem 5,  $2k$  divides the period of  $x$  since  $\mathcal{O}_T(x)$  folds into a  $\Psi_{M_k}$ -cycle with minimum period  $2k$ . Thus  $x$  has minimum period  $2k$ , and hence every cycle contained in  $\mathcal{O}_{\Psi_{M_k}}(G_{M_k}^{-1}(z))$  has period  $2k$ . Since there are exactly  $2^k k$  total elements in all of the equivalence classes in  $\mathcal{O}_{\Psi_{M_k}}(G_{M_k}^{-1}(z))$  by Corollary 4, it contains exactly  $2^{k-1}$   $T$ -cycles. Thus the upper bound is attained.
 
-We now show that the lower bound is attained for prime  $k$ . When  $k = 2$ , the lower bound is attained, as the fixed point  $\{1, 2\}$  of  $\Psi_{M_2}$  contains only one  $T$ -cycle. Let  $k$  be an
-
-odd prime. Since  $k$  is odd,
+We now show that the lower bound is attained for prime  $k$ . When  $k = 2$ , the lower bound is attained, as the fixed point  $\{1, 2\}$  of  $\Psi_{M_2}$  contains only one  $T$ -cycle. Let  $k$  be an odd prime. Since  $k$  is odd,
 
 $$\begin{aligned}
 H_{M_k}(-1) &= \Phi((M_k)_\infty(\Phi^{-1}(-1))) \\

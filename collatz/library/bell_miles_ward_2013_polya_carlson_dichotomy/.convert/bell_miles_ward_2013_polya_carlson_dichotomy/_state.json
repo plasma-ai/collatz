@@ -12,18 +12,18 @@
   "source": {
     "name": "bell_miles_ward_2013_polya_carlson_dichotomy.pdf",
     "size": 240523,
-    "mtime_ns": 1790154592534619361,
+    "mtime_ns": 1790582607022267017,
     "pages": 19,
     "sha256": "310c3d165ed771aba3a9a26522f0325e34009ff3d4dbc295fdfea13cebc193a4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "989b911193a5180cdb6f7199b59309fc6dca601be8c9fb1ca66bb3456b932f05",
+      "stamp": "5fb4b268e4cebb7d5156ffa18e5484dda26f1e95aeeeee2c1e2347a31d3c14ad",
       "sha256": "0ed195a984dee1a763008420d2b33ad2c5b046cbe002f23aac7031f0fbc018e9"
     },
     "tex": {
-      "stamp": "06d5a1f755b1cd60b44e4059b1dc4a6c3fc71ff193b3e7c84b4174f374ee57c5",
+      "stamp": "8429642840127a1aaf13ea765b58f9dc0065f15fb0c241b05104b5b0eb44c5be",
       "sha256": "c9afba9201f63c6281393a32e7f98215f12cb54b5c58d6da78712bfedfba135a"
     }
   },

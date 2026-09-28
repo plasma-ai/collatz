@@ -12,18 +12,18 @@
   "source": {
     "name": "bleak_salazar_diaz_2013_free_products_thompson_v.pdf",
     "size": 316888,
-    "mtime_ns": 1790154592550026240,
+    "mtime_ns": 1790582607060345368,
     "pages": 23,
     "sha256": "949433a168580a299d46783f6a543f6f1e86879f8c337c0e2643860b71ba2116",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "3386b1da39a49118a539f8028c4b18385ecaa73fd9a292fc3dbd90c9ee66616a",
+      "stamp": "67191e9cad3f4dd9a0c2884637b6ad96403ceb53ae2eee38047e0e4c797488a5",
       "sha256": "c2d1923469819bde435e82ac7a578656e87c233f6967ba3abf772309843c4972"
     },
     "tex": {
-      "stamp": "caf8c6b33118f66cf74d34b83c366d25f22190b70760978bb40e8e6a7575c6b9",
+      "stamp": "f62f239f7b8ea34be2bd9484a804e928e78c0ae7776bb54ccdd657d3a0950d86",
       "sha256": "63f0c3f510ef8f4369a33ac29428e63fe8a39fd5cb55e71c6dc9951b8f104e75"
     }
   },

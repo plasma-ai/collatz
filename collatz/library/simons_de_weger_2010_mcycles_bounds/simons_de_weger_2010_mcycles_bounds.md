@@ -68,7 +68,7 @@ For a nontrivial  $m$ -cycle, put  $x_{\min} = \min\{x_0, x_1, \dots, x_{m-1}\}$
 
 $$x_{\min} > X_0 = 5 \cdot 2^{60} > 5.7646 \cdot 10^{18}.$$
 
-Eric Roosendaal’s independent computations [Ro] have reached  $x_{\min} > 890 \times 2^{50} > 1.0020 \cdot 10^{18}$ . The computations are going on<sup>1</sup>. The rate of improvement over the period June 2004 to January 2009 has been on average approximately  $3.5 \cdot 10^{15}$  per day (see [OS]).
+Eric Roosendaal’s independent computations [Ro] have reached  $x_{\min} > 890 \times 2^{50} > 1.0020 \cdot 10^{18}$ . The computations are going on[^1]. The rate of improvement over the period June 2004 to January 2009 has been on average approximately  $3.5 \cdot 10^{15}$  per day (see [OS]).
 
 Let  $\delta = \frac{\log 3}{\log 2} = 1.5849 \dots$ . Throughout this paper this number  $\delta$  plays a central role. Let its continued fraction expansion be given by  $\delta = [a_0, a_1, a_2, \dots] = [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, \dots]$ , with convergents  $\frac{p_n}{q_n} = [a_0, a_1, a_2, \dots, a_n]$  for  $n = 0, 1, \dots$ .
 
@@ -101,11 +101,11 @@ Steiner [St] proved in 1977 the nonexistence of nontrivial 1-cycles. He assumes 
 
 ---
 
-<sup>1</sup>It seems that Oliveira da Silva has stopped since January 2009.
-
 Numerical calculation of partial quotients then shows that the only 1-cycle that satisfies these conditions is the trivial one.
 
-Crucial in Steiner's proof for the nonexistence of 1-cycles is (implicitly) the inequality  $0 < (k + \ell) \log 2 - k \log 3 < \frac{1}{x_{\min}}$ . The right hand side is exponentially small in  $k$ , since the existence of  $k$  successive odd numbers starting with  $x_0$  implies that  $x_0 = a2^k - 1 \geq 2^k - 1$ . Hence  $\frac{k + \ell}{k}$  must be a convergent of  $\delta$  for  $k \geq 5$ . This inequality has a "natural" generalization for 2-cycles in the form of  $0 < (K + L) \log 2 - K \log 3 < \frac{1}{x_0} + \frac{1}{x_1}$ , however the convergent argument fails because  $k_0$  or  $k_1$  can be small even if  $K$  is large. As has been remarked by Lagarias [La], the result of Steiner's proof seems rather weak, considering the strength of the underlying number theory.
+Crucial in Steiner's proof for the nonexistence of 1-cycles is (implicitly) the inequality  $0 < (k + \ell) \log 2 - k \log 3 < \frac{1}{x_{\min}}$ . The right hand side is exponentially small in  $k$ , since the existence of  $k$ 
+
+successive odd numbers starting with  $x_0$  implies that  $x_0 = a2^k - 1 \geq 2^k - 1$ . Hence  $\frac{k + \ell}{k}$  must be a convergent of  $\delta$  for  $k \geq 5$ . This inequality has a "natural" generalization for 2-cycles in the form of  $0 < (K + L) \log 2 - K \log 3 < \frac{1}{x_0} + \frac{1}{x_1}$ , however the convergent argument fails because  $k_0$  or  $k_1$  can be small even if  $K$  is large. As has been remarked by Lagarias [La], the result of Steiner's proof seems rather weak, considering the strength of the underlying number theory.
 
 Simons [Si] proved in 2004 the nonexistence of nontrivial 2-cycles. By exploiting the average values of  $k_0$  and  $k_1$  he derived for the expression  $\frac{1}{x_0} + \frac{1}{x_1}$  an effective upper bound of the form  $ce^{-d(K+L)}$ , where  $c$  and  $d$  are positive constants. He generalizes Steiner's approach and derives
 
@@ -188,9 +188,7 @@ We expect that, with current technology and efforts,  $m = 76$  and  $m = 77$  c
 
 We first describe an  $m$ -cycle in more detail.
 
-The existence of  $k_i$  successive odd numbers starting with  $x_i \equiv -1 \pmod{2^{k_i}}$ , i.e.  $x_i = 2^{k_i} a_i - 1$  for some integer  $a_i \geq 1$ . Going up from a local minimum  $x_i$  to the next local maximum  $y_i$  is now expressed in the formula  $y_i = 3^{k_i} a_i - 1$ . Then going down to the next local
-
-minimum  $x_{i+1}$  is done by  $y_i = 2^{\ell_i} x_{i+1}$  (with  $x_m = x_0$ ). Putting this together we arrive at the 'chain equation'
+The existence of  $k_i$  successive odd numbers starting with  $x_i \equiv -1 \pmod{2^{k_i}}$ , i.e.  $x_i = 2^{k_i} a_i - 1$  for some integer  $a_i \geq 1$ . Going up from a local minimum  $x_i$  to the next local maximum  $y_i$  is now expressed in the formula  $y_i = 3^{k_i} a_i - 1$ . Then going down to the next local minimum  $x_{i+1}$  is done by  $y_i = 2^{\ell_i} x_{i+1}$  (with  $x_m = x_0$ ). Putting this together we arrive at the 'chain equation'
 
 $$3^{k_i} a_i - 1 = 2^{k_{i+1}+\ell_i} a_{i+1} - 2^{\ell_i}$$
 
@@ -216,9 +214,7 @@ Then  $\det(M) = (-1)^{m-1} \Delta$ . Applying linear algebra, in fact using an 
 
  $\alpha_{i,j} = \sum_{h=i+1}^{j^*} k_h, \beta_{i,j} = \sum_{h=i+1}^{j^*} \ell_{h-1}$ , where we take  $j^* = j$  if  $i \leq j$ , and  $j^* = j + m$  if  $i > j$ , where the indices of  $k_h, \ell_h$  are taken modulo  $m$ . Then we have  $m_{i,j} = 2^{\alpha_{i,j} + \beta_{i,j}} 3^{K-k_i-\alpha_{i,j}}$ , as is easily verified. In particular  $m_{i,j} > 0$ , and then the matrix equation and  $a_i > 0$  imply that  $\Delta > 0$ .
 
-It follows that  $m$ -cycles are in one-to-one correspondence with solutions  $k_i, \ell_i, a_i$  of the matrix equation, with  $k_i, \ell_i, a_i$  all positive integers. For a given combination of  $k_i$  and  $\ell_i$  at most one such solution exists (there is exactly one solution with  $a_i$  rational<sup>2</sup>, but in most cases the  $a_i$  are not integral). It follows that when we know upper bounds for  $K$  and  $L$ , there are only finitely many rational solutions left that can in principle be enumerated.
-
-<sup>2</sup>Rational solutions with common denominator  $q$  correspond to solutions of the  $3n + q$ -problem.
+It follows that  $m$ -cycles are in one-to-one correspondence with solutions  $k_i, \ell_i, a_i$  of the matrix equation, with  $k_i, \ell_i, a_i$  all positive integers. For a given combination of  $k_i$  and  $\ell_i$  at most one such solution exists (there is exactly one solution with  $a_i$  rational[^2], but in most cases the  $a_i$  are not integral). It follows that when we know upper bounds for  $K$  and  $L$ , there are only finitely many rational solutions left that can in principle be enumerated.
 
 ### 3 Conditions on $K$ and $m$ from a linear form in logarithms
 
@@ -280,14 +276,14 @@ Note that the inequality of Lemma 6 holds cyclically. As a result we can estimat
 
 Put
 
-$$c_m = 2^{\frac{m}{\delta}} \frac{\delta^{-1}}{\delta^{m-1}} b^{\frac{\delta}{\delta-1} - \frac{m}{\delta^{m-1}}}.$$
+$$c_m = 2^{\frac{m}{\delta} \frac{\delta-1}{\delta^{m-1}}} b^{\frac{\delta}{\delta-1} - \frac{m}{\delta^{m-1}}}.$$
 
 With the present value of  $X_0$  we find that  $c_m$  decreases from  $c_2 = 0.76479\dots$  to  $b^{\delta/(\delta-1)} = 0.30576\dots$ . When we also let  $X_0$  tend to infinity, we get  $c_m \rightarrow 2^{-1/(\delta-1)} = 0.30576\dots$ . Anyway,  $c_m < 0.30577$  for  $m \geq 30$ .
 
 As a consequence of Lemmas 4 and 6 we can now estimate  $\Lambda$  in terms of its coefficients, i.e.  $K$ .
 
 **Lemma 7**
-$$0 < \Lambda < m c_m 2^{-\frac{\delta^{m-1}}{\delta^{m-1}} K}.$$
+$$0 < \Lambda < m c_m 2^{-\frac{\delta-1}{\delta^{m-1}} K}.$$
 
 **Proof.** Lemma 6 implies  $x_i < b^{\delta+\delta^2+\dots+\delta^i} x_0^{\delta^i}$  for  $i = 1, 2, \dots, m - 1$ . Hence
 
@@ -303,7 +299,7 @@ $$x_0^{-\frac{\delta^{m-1}}{\delta-1}} < (1 + X_0^{-1})^m b^{\frac{\delta}{\delt
 
 Now we choose  $x_0 = x_{\min}$ , which we can do because of the cyclicity. Corollary 5 to Lemma 4 then shows that
 
-$$0 < \Lambda < \frac{m}{x_{\min}} < m c_m 2^{-\frac{\delta^{m-1}}{\delta^{m-1}} K}.$$
+$$0 < \Lambda < \frac{m}{x_{\min}} < m c_m 2^{-\frac{\delta-1}{\delta^{m-1}} K}.$$
 
 □Though strictly speaking the inequality of Lemma 7 depends on the value of  $X_0$ , this dependence is negligible.
 
@@ -468,9 +464,7 @@ With the part of the continued fraction that we have at our disposal, we can der
 
 $$mc_m 2^{-\frac{\delta-1}{\delta m-1}x} = \frac{\log 2}{(A(m) + 2)x}.$$
 
-Note that  $j_2(m) = J_2(m)/(m\delta^m)$  is a bounded function, that tends to  $\log \delta / ((\delta - 1) \log 2) = 1.1358 \dots$  when  $m \rightarrow \infty$ . Also put  $k_2(m) = K_2(m)/(m\delta^m)$ . As we don't know how  $A(m)$  will
-
-grow when  $m$  increases, we don't know the exact behaviour of  $k_2(m)$ , but most probably it will also tend to  $\log \delta / ((\delta - 1) \log 2) = 1.1358 \dots$  when  $m \rightarrow \infty$ . Indeed:
+Note that  $j_2(m) = J_2(m)/(m\delta^m)$  is a bounded function, that tends to  $\log \delta / ((\delta - 1) \log 2) = 1.1358 \dots$  when  $m \rightarrow \infty$ . Also put  $k_2(m) = K_2(m)/(m\delta^m)$ . As we don't know how  $A(m)$  will grow when  $m$  increases, we don't know the exact behaviour of  $k_2(m)$ , but most probably it will also tend to  $\log \delta / ((\delta - 1) \log 2) = 1.1358 \dots$  when  $m \rightarrow \infty$ . Indeed:
 
 | $m$     | $j_2(m) < J_2(m) <$ | $k_2(m) < K_2(m) <$        |        |                            |
 |---------|---------------------|----------------------------|--------|----------------------------|
@@ -509,13 +503,11 @@ For  $64 \leq m \leq 515 619$  a possible  $m$ -cycle satisfies  $K < K_2(m)$ .
 
 **Proof.** Note that  $J_2(m) < K_2(m)$  for all  $m$ , so we may assume  $K > J_2(m)$ . Then by the definition of  $J_2$ , Lemma 7 implies  $\Lambda < \frac{\log 2}{2K}$ , and so Lemma 9(a) shows that  $\frac{K+L}{K} = \frac{p_n}{q_n}$  for some odd  $n$ . From Lemma 14 we have  $K < K_1(m) < q_{n(m)-1}$ , implying  $n \leq n(m) - 2$ . Hence  $a_{n+1} \leq A(m)$ . The definition of  $K_2$ , Lemmas 9(b) and 7 then imply  $K < K_2(m)$ .  $\square$ 
 
-A computation<sup>3</sup> shows that there are only 68 values of  $m$  between 64 and 515 619 for which there is a convergent  $\frac{p_n}{q_n}$  with odd index and  $J_2(m) < q_n < K_2(m)$ . In all other cases  $q_n > J_2(m)$  implies  $q_n > K_2(m)$ . As  $J_2$  and  $K_2$  are relatively close, we do not elaborate.
+A computation[^3] shows that there are only 68 values of  $m$  between 64 and 515 619 for which there is a convergent  $\frac{p_n}{q_n}$  with odd index and  $J_2(m) < q_n < K_2(m)$ . In all other cases  $q_n > J_2(m)$  implies  $q_n > K_2(m)$ . As  $J_2$  and  $K_2$  are relatively close, we do not elaborate.
 
 As a consequence of Lemma 16 we can now prove a further part of Theorem 3(d), giving improved upper bounds for  $K$ ,  $L$  and  $x_{\min}$  in the case of  $91 \leq m \leq 515 619$ . For  $m \leq 90$  we will achieve even better results in the next section.
 
 **Proof of Theorem 3(d) for  $91 \leq m \leq 515 619$ .** The upper bound for  $K$  follows from Lemma 16, and the observation that  $k_2(m) < 1.4784$  (note that  $k_2(m)$  is a decreasing function, except when  $A(m)$  jumps to the next champion). The lower bound for  $K$  follows by Corollary 11. The bounds for  $L$  follow by combining this with Lemma 8.
-
-<sup>3</sup>In fact, this part of our computations was by far the most time consuming, taking 92 minutes.
 
 For  $x_{\min}$  we now can find a rather sharp upper bound, as follows. Let  $n$  be the index such that  $q_{n-1} < K \leq q_n$ . By  $K < K_2(m) \leq K_2(515\,619) < 2.2916 \cdot 10^{103\,139} < 7.5013 \cdot 10^{103\,139} < q_{199\,998}$  we have  $n \leq 199\,998$ . From the continued fraction we find that for this range  $(a_n + 1)(a_{n+1} + 2) \leq 24\,298\,288$ . Now Corollary 5 and Lemma 9(c) and (b) show that  $x_{\min} < \frac{m}{\Lambda} < \frac{m}{(\log 2)|p_n - q_n\delta|} < \frac{m(a_{n+1} + 2)q_n}{\log 2} < \frac{m(a_{n+1} + 2)(a_n + 1)q_{n-1}}{\log 2} < \frac{m(a_{n+1} + 2)(a_n + 1)K}{\log 2} < \frac{24\,298\,288}{\log 2} mK$ , where we used  $q_n = a_n q_{n-1} + q_{n-2} < (a_n + 1)q_{n-1}$ . The bound for  $x_{\min}$  now follows at once.  $\square$ 
 
@@ -638,3 +630,9 @@ Note that if certain values for  $K$  and  $L$  can not be excluded by the appro
 - [St] R.P. STEINER, "A Theorem on the Syracuse Problem", *Proc. 7th Manitoba Conference on Numerical Mathematics 1977*, Winnipeg 1978, pp. 553–559.
 - [dW] B.M.M. DE WEGER, *Algorithms for Diophantine Equations*, CWI Tract 65, Centre for Mathematics and Computer Science, Amsterdam, 1989.
 - [Wi] G.J. WIRSCHING, *The Dynamical System Generated by the  $3n+1$  Function*, Lecture Notes in Mathematics 1681, Springer Verlag, 1998.
+
+[^1]: It seems that Oliveira da Silva has stopped since January 2009.
+
+[^2]: Rational solutions with common denominator  $q$  correspond to solutions of the  $3n + q$ -problem.
+
+[^3]: In fact, this part of our computations was by far the most time consuming, taking 92 minutes.

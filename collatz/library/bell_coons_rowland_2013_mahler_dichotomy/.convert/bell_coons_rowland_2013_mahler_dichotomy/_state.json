@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:24.160694Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:21:37.046884Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "28582d0a4cf164f59da3c2172b0205d04e28dce44eb602c96e9ee5cf19b939f4",
+  "seed_sha256": "4f2ff34fbfeb7efcdeba1459a7f32081946c7ab23f69b4d57fbbf27316cf2c77",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "bell_coons_rowland_2013_mahler_dichotomy.pdf",
     "size": 162623,
-    "mtime_ns": 1790154592531762636,
+    "mtime_ns": 1790582607013348031,
     "pages": 11,
     "sha256": "30f18ea08b996f607243206d29497ba98d4d9522eed392a098f122af10ca56cb",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": 4266
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:21:37.046884Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 36.622,
+      "pages": 11,
+      "chars": 21274,
+      "sha256": "cb3a922022c072a309455d83677dede148d3343b101ba7dea21277f6ee0a3dda",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8626751592356688,
+      "tokens": 3970
     },
     "marker": {
       "timestamp": "2026-09-23T10:44:02.084314Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:39:37.217799Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:25.583792Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 43.638,
+      "seconds": 78.143,
       "pages": 11,
       "chars": 21503,
-      "sha256": "28582d0a4cf164f59da3c2172b0205d04e28dce44eb602c96e9ee5cf19b939f4",
+      "sha256": "4f2ff34fbfeb7efcdeba1459a7f32081946c7ab23f69b4d57fbbf27316cf2c77",
       "notes": null,
       "similarity": 1.0,
       "tokens": 4022

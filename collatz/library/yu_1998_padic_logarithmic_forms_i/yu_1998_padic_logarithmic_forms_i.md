@@ -53,7 +53,7 @@ $$(1.6) \quad h_0(\alpha) = \delta^{-1} \left( \log a_0 + \sum_{i=1}^{\delta} \l
 
 where the minimal polynomial for  $\alpha$  is
 
-$$a_0 x^\delta + \alpha_1 x^{\delta-1} + \cdots + a_\delta = a_0(x - \alpha^{(1)}) \cdots (x - \alpha^{(\delta)}), \quad a_0 > 0.$$
+$$a_0 x^{\delta} + \alpha_1 x^{\delta-1} + \cdots + a_{\delta} = a_0(x - \alpha^{(1)}) \cdots (x - \alpha^{(\delta)}), \quad a_0 > 0.$$
 
 Denote by
 
@@ -163,7 +163,7 @@ $$(2.1) \quad \left| \int_{\gamma, \Gamma} f(z) dz \right|_p \leq \sup_{|z - \ga
 
 Note that the most important property of the Schnirelman integral is the analogue of Cauchy's integral formula, that is, if  $f(z)$  is analytic on  $|z - \gamma|_p \leq |\Gamma|_p$  and  $x \in \mathbb{C}_p$  satisfies  $|x - \gamma|_p < |\Gamma|_p$ , then
 
-$$(2.2) \quad f^{(k)}(x) = k! \int_{\gamma, \Gamma} \frac{f(z)(z - \gamma)}{(z - x)^{k+1}} dz, \quad k = 0, 1, 2, \dots$$
+$$(2.2) \quad f^{(k)}(x) = k! \int_{\gamma, \Gamma} \frac{f(z)(z - \gamma)}{(z - x)^{k+1}} dz, \quad k = 0, 1, 2, \dots.$$
 
 For  $x \in \mathbb{R}_{>0}$ , write  $\log_p x$  for the usual logarithm of  $x$  with base  $p$ . In the following Lemmas 2.1 and 2.2,  $m$  and  $r$  denote rational integers.
 
@@ -173,7 +173,7 @@ $$(2.3) \quad \min_{|r| \leq R, 0 \leq m \leq M} \left\{ \text{ord}_p \left( \fr
 
 Then
 
-$$\text{ord}_p F \left( \frac{l}{q} p^\theta \right) \geq (M + 1)(2R + 1)\theta \quad \text{for all } l \in \mathbb{Z}.$$
+$$\text{ord}_p F\left(\frac{l}{q} p^\theta\right) \geq (M + 1)(2R + 1)\theta \quad \text{for all } l \in \mathbb{Z}.$$
 
 *Proof.* Obviously we may assume  $l/q \neq r$  for all  $r$  with  $|r| \leq R$ . We distinguish two cases:
 
@@ -525,7 +525,7 @@ for some  $l \in \mathcal{L}_{K,p}$  with  $m_i \in \{0, 1, \dots, q-1\}$  ( $0 
 
 $$q^{v+1} l = \sum_{i=0}^k l_i m'_{ik}$$
 
-for some integers  $m'_{ik}$  with  $m'_{kk} = m_{kk}$ . Now write  $m'_{k-1,k} = r_{k-1} - s_{k-1} q^{v+1-v_{k-1}}$ , where  $r_{k-1}, s_{k-1}$  are integers with  $|r_{k-1}| \leq \frac{1}{2} q^{v+1-v_{k-1}}$ . So
+for some integers  $m'_{ik}$  with  $m'_{ik} = m_{kk}$ . Now write  $m'_{k-1,k} = r_{k-1} - s_{k-1} q^{v+1-v_{k-1}}$ , where  $r_{k-1}, s_{k-1}$  are integers with  $|r_{k-1}| \leq \frac{1}{2} q^{v+1-v_{k-1}}$ . So
 
 $$q^{v+1}(l + s_{k-1} l_{k-1}^{(v+1)}) = \sum_{i=0}^{k-2} l_i m''_{ik} + l_{k-1} r_{k-1} + l_k m'_{kk}.$$
 
@@ -1208,7 +1208,7 @@ $$(10.19) \quad h_0(\varrho) \leq \frac{SD}{d} \left\{ g_{12} + \frac{1}{c_0 - 1
 
 *such that for all  $b \in \mathcal{B}$  we have*
 
-$$(10.20) \quad Q_b(s, (\alpha'_1^{p^*} \zeta^{a'_1})^s, \dots, (\alpha'_r^{p^*} \zeta^{a'_r})^s; t) = 0$$
+$$(10.20) \quad Q_b(s, (\alpha'_1^{p^\kappa} \zeta^{a'_1})^s, \dots, (\alpha'_r^{p^\kappa} \zeta^{a'_r})^s; t) = 0$$
 
 *for  $s \in \mathbb{Z}$  with  $|s| \leq S$  and  $t \in \mathbb{N}^r$  with  $|t| \leq T$ .*
 
@@ -1267,15 +1267,15 @@ $$\begin{aligned} (10.25) \quad \log|\Theta(s; t)| &= \log|(v(D_{-1} + 1))^{t_0}
 
 On combining (10.24) with (10.25), and by (9.25) and  $g_0 > 27$ , we obtain
 
-$$\begin{aligned} (10.26) \quad \log|\Pi(t) \Theta(s; t)| &\leq \left\{ \left( \frac{107}{103} \frac{1}{e_p \theta} + g_{10} \right) \frac{1}{c_1 c_3} + \left( 1 + \frac{1}{g_6} \right) \frac{1}{c_1 c_4} \right\} \frac{SD}{d} \\ &\text{for } \lambda \in A, |s| \leq S, |t| \leq T. \end{aligned}$$
+$$\begin{aligned} (10.26) \quad \log|\Pi(t) \Theta(s; t)| &\leq \left\{ \left( \frac{107}{103} \frac{1}{e_p \theta} + g_{10} \right) \frac{1}{c_1 c_3} + \left( 1 + \frac{1}{g_6} \right) \frac{1}{c_1 c_4} \right\} \frac{SD}{d} \\ &\quad \text{for } \lambda \in A, |s| \leq S, |t| \leq T. \end{aligned}$$
 
 Now let  $|\cdot|_v$  be an absolute value on  $E$  normalized as in [5], §2. On noting that  $\Pi(t) \Theta(s; t) \in \mathbb{Z}$ , we have for  $v|\infty$ ,
 
-$$\begin{aligned} \log \left| \Pi(t) \Theta(s; t) \alpha_0^{sw(\lambda)} \prod_{i=1}^r \alpha_i'^{p^\kappa s \lambda_i} \right|_v &\leq \log|\Pi(t) \Theta(s; t)| + \sum_{i=1}^r D_i \log \max(1, |\alpha_i'^{p^\kappa s}|_v) \\ &\text{for } \lambda \in A, |s| \leq S, |t| \leq T; \end{aligned}$$
+$$\begin{aligned} \log \left| \Pi(t) \Theta(s; t) \alpha_0^{sw(\lambda)} \prod_{i=1}^r \alpha_i'^{p^\kappa s \lambda_i} \right|_v &\leq \log|\Pi(t) \Theta(s; t)| + \sum_{i=1}^r D_i \log \max(1, |\alpha_i'^{p^\kappa s}|_v) \\ &\quad \text{for } \lambda \in A, |s| \leq S, |t| \leq T; \end{aligned}$$
 
 and for  $v \not\propto \infty$ ,
 
-$$\begin{aligned} \log \left| \Pi(t) \Theta(s; t) \alpha_0^{sw(\lambda)} \prod_{i=1}^r \alpha_i'^{p^\kappa s \lambda_i} \right|_v &\leq \sum_{i=1}^r D_i \log \max(1, |\alpha_i'^{p^\kappa s}|_v) \\ &\text{for } \lambda \in A, |s| \leq S, |t| \leq T. \end{aligned}$$
+$$\begin{aligned} \log \left| \Pi(t) \Theta(s; t) \alpha_0^{sw(\lambda)} \prod_{i=1}^r \alpha_i'^{p^\kappa s \lambda_i} \right|_v &\leq \sum_{i=1}^r D_i \log \max(1, |\alpha_i'^{p^\kappa s}|_v) \\ &\quad \text{for } \lambda \in A, |s| \leq S, |t| \leq T. \end{aligned}$$
 
 Thus, by (10.26), (8.6) and (9.24),
 
@@ -1288,7 +1288,7 @@ $$\begin{aligned}
 Note that, by (9.19),  $[S]([S] + 1) \leq S(2S + 1) \cdot \frac{1}{2}(1 + 1/(2g_2 + 1))$ . Hence
 
 $$\begin{aligned}
- (10.28) \quad & \frac{1}{N-M} \sum_{\substack{b \in \mathcal{B} \\ |s| \leq S, |t| \leq T}} \frac{1}{d'} \sum_v \log \max_{\lambda \in A_b} \left| \Pi(t) \Theta(s; t) \alpha_0^{sw(\lambda)} \prod_{i=1}^r \alpha_i'^{p^{\kappa_s} \lambda_i} \right|_v \\
+ (10.28) \quad & \frac{1}{N - M} \sum_{\substack{b \in \mathcal{B} \\ |s| \leq S, |t| \leq T}} \frac{1}{d'} \sum_v \log \max_{\lambda \in A_b} \left| \Pi(t) \Theta(s; t) \alpha_0^{sw(\lambda)} \prod_{i=1}^r \alpha_i'^{p^{\kappa_s} \lambda_i} \right|_v \\
  & \leq \frac{1}{c_0 - 1} \left\{ \frac{1}{2} \left( 1 + \frac{1}{2g_2 + 1} \right) \frac{1}{c_1 c_2} + \left( \frac{107}{103} \frac{1}{e_p \theta} + g_{10} \right) \frac{1}{c_1 c_3} \right. \\
  & \quad \left. + \left( 1 + \frac{1}{g_6} \right) \frac{1}{c_1 c_4} \right\} \frac{SD}{d}.
  \end{aligned}$$
@@ -1362,8 +1362,6 @@ there exist  $\varepsilon^{(I)} \in \mathbb{N}$ ,  $D_i^{(I)} \in \mathbb{N}$  (
 $$\gcd(a'_1, \dots, a'_r, G_1) | \varepsilon^{(I)},$$
 
 $$D_i^{(I)} = D_i \quad (i = -1, 0), \quad D_i^{(I)} \leq q^{-I} D_i \quad (1 \leq i \leq r),$$
-
-and  $\varrho^{(I)}(\lambda) = \varrho^{(I)}(\lambda_{-1}, \dots, \lambda_r) \in \mathcal{O}_K$  ( $\lambda \in A^{(I)}$ ), not all zero, with
 
 $$(11.14) \quad h_0(\varrho^{(I)}) \leq \frac{SD}{d} \left\{ g_{12} + \frac{1}{c_0 - 1} \left[ \frac{1}{2} g_9 + \frac{1}{2} \left( 1 + \frac{1}{2g_2 + 1} \right) \frac{1}{c_1 c_2} \right. \right. \\ \left. \left. + \left( \frac{107}{103} \frac{1}{e_p \theta} + g_{10} \right) \frac{1}{c_1 c_3} + \left( 1 + \frac{1}{g_6} \right) \frac{1}{c_1 c_4} \right] \right\},$$
 
@@ -1542,9 +1540,9 @@ $$\text{ord}_p \varphi_b^{(I)}(s; t) = \text{ord}_p \varphi',$$
 
 where
 
-$$\begin{aligned} \varphi' = & \sum_{\lambda \in A_b^{(I)}} \varrho^{(I)}(\lambda) (q^{\delta_I(D_0+1)\{(D_{-1}+1)I + \text{ord}_q((D_{-1}+1)!)\}} \\ & \cdot \Theta(q^{-I}s; t) \Pi(t)) \alpha_0^{sw^{(I)}(\lambda)} \prod_{i=1}^r \alpha_i'^{p^{\kappa}s\lambda_i} \end{aligned}$$
+$$\begin{aligned} \varphi' = & \sum_{\lambda \in A_b^{(I)}} \varrho^{(I)}(\lambda) (q^{\delta_I(D_0+1)\{(D_{-1}+1)I + \text{ord}_q((D_{-1}+1)!)\}} \\ & \cdot \Theta(q^{-I}s; t) \Pi(t)) \alpha_0^{sw^{(I)}(\lambda)} \prod_{i=1}^r \alpha_i'^{p^{\kappa_s} s \lambda_i} \end{aligned}$$
 
-is in  $K$  and non-zero. Now let  $|\cdot|_v$  be an absolute value on  $K$  normalized as in [5], § 2, and let  $|\cdot|_{v_0}$  be the one corresponding to  $\mathfrak{p}$ , whence
+is in  $K$  and non-zero. Now let  $|\cdot|_v$  be an absolute value on  $K$  normalized as in [5], §2, and let  $|\cdot|_{v_0}$  be the one corresponding to  $\mathfrak{p}$ , whence
 
 $$(11.35) \quad \text{ord}_p \varphi' = \frac{1}{e_{\mathfrak{p}} f_{\mathfrak{p}} \log p} (-\log|\varphi'|_{v_0}) = \frac{1}{e_{\mathfrak{p}} f_{\mathfrak{p}} \log p} \sum_{v \neq v_0} \log|\varphi'|_v,$$
 
@@ -1642,7 +1640,7 @@ $$(11.49) \quad \sum_{j=1}^{q^{r_1}} \text{ord}_p^{(j)} \varphi'' = \frac{1}{q^{
 
 where  $\sum'$  signifies the summation over all  $v' \neq v_1', \dots, v_{q^{r_1}}'$ . Note that, by  $h_0(\varrho_b^{(I)}) \leq h_0(\varrho^{(I)})$ , we have
 
-$$(11.50) \quad \sum' \log \max_{\lambda \in \mathcal{A}_b^{(I)}} |\varrho^{(I)}(\lambda)|_{v'} \leq [K': \mathbb{Q}] h_0(\varrho^{(I)}) - \sum_{j=1}^{q^{r_1}} \log \max_{\lambda \in \mathcal{A}_b^{(I)}} |\varrho^{(I)}(\lambda)|_{v_j} \\ = [K': \mathbb{Q}] h_0(\varrho^{(I)}) + q^{r+1} e_p f_p \log p \cdot \mathcal{A}_b^{(I)}.$$
+$$(11.50) \quad \sum' \log \max_{\lambda \in \mathcal{A}_b^{(I)}} |\varrho^{(I)}(\lambda)|_{v'} \leq [K': \mathbb{Q}] h_0(\varrho^{(I)}) - \sum_{j=1}^{q^{r_1}} \log \max_{\lambda \in \mathcal{A}_b^{(I)}} |\varrho^{(I)}(\lambda)|_{v_j'} \\ = [K': \mathbb{Q}] h_0(\varrho^{(I)}) + q^{r+1} e_p f_p \log p \cdot \mathcal{A}_b^{(I)}.$$
 
 By (9.26),
 
@@ -1766,7 +1764,8 @@ $$\begin{aligned} \frac{c_1}{U} \times \text{the sum of the (extreme) right side
 Thus (11.62) follows from (9.6), whence (2.6) holds for each  $F_b^{(I+1)}(z; t)$  with  $|t| \leq \eta T^{(I+1)}$ . By applying Lemma 2.2 to  $F_b^{(I+1)}(z; t)$ , and utilizing (11.24), Lemma 11.1 with  $I$  replaced by  $I+1$ , (11.62) and (11.66), we obtain
 
 $$(11.67) \quad \text{ord}_p \varphi_b^{(I+1)}(s; t) + (D_{-1}+1)(D_0+1) \left(\theta + \frac{1}{p-1}\right) - \Delta_b^{(I+1)} > \frac{2c_5}{c_1} \cdot \frac{q-1}{q^r} U$$
-for  $|s| \leq q([S^{(I+1)}] + 1)$  with  $q|s, |t| \leq \eta T^{(I+1)}$ .
+
+$$\text{for } |s| \leq q([S^{(I+1)}] + 1) \text{ with } q|s, |t| \leq \eta T^{(I+1)}.$$
 
 We now assume  $\varphi_b^{(I+1)}(s; t) \neq 0$  for some  $s, t$  in the range stated in (11.67) and proceed to deduce a contradiction. In the sequel we fix this set of  $s, t$ .
 
@@ -1830,7 +1829,7 @@ Since  $b \in \mathcal{B}^{(I+1)}$  is arbitrarily chosen, this together with (1
 
 By applying Lemma 11.2 to  $I = 0$  and taking  $J = 1$ , and by applying Lemma 11.4 to  $I = 0$ , we see that the main inductive argument is true for  $I = 0, 1$ . Now the main inductive argument follows by the induction on  $I$ , utilizing Lemma 11.4.
 
-**12. Simple reduction**
+### 12. Simple reduction
 
 We first deal with the case when  $[\log D_r / \log q] + 1 \leq I^*$ . Let
 
@@ -1912,15 +1911,17 @@ $$|s| \leq q^{1-u} S^{(I)}, \quad |t| \leq \eta T^{(I)}.$$
 
 Now we take
 
+$$(13.4) \quad \mathcal{P}(Y_0, \dots, Y_r) = \sum_{\lambda \in \mathcal{A}_b^{(I)}} \varrho^{(I)}(\lambda) (\mathcal{A}(q^{-I} p^{-\kappa} Y_0; D_{-1} + 1))^{\lambda_0 + 1} Y_1^{\lambda_1} \dots Y_r^{\lambda_r},$$
+
+$$(13.5) \quad N = p^\kappa q^u, \quad \mathcal{S} = q^{1-u} S^{(I)}, \quad \mathcal{T} = \eta T^{(I)}, \quad \theta_i = \alpha'_i \quad (1 \leq i \leq r).$$
+
 Recall that  $\partial_0^* = \partial_0 = \partial / \partial Y_0$  and  $\partial_1^*, \dots, \partial_{r-1}^*$  are the differential operators specified in § 8, and that
 
 $$\partial_j^* Y_1^{\lambda_1} \dots Y_r^{\lambda_r} = \gamma_j Y_1^{\lambda_1} \dots Y_r^{\lambda_r} \quad (1 \leq j < r),$$
 
 with  $\gamma_j$  given in (10.16). By [24], Lemma 2.6, we obtain from (13.3) –(13.5) that
 
-$$(13.6) \quad \partial_0^{*t_0} \partial_1^{*t_1} \dots \partial_{r-1}^{*t_{r-1}} \mathcal{P}(Ns, \theta_1^{Ns}, \dots, \theta_r^{Ns}) = 0$$
-
-$$\text{for } 0 \leq s \leq \mathcal{S}, \quad t_0 + \dots + t_{r-1} \leq \mathcal{T}.$$
+$$(13.6) \quad \begin{aligned} \partial_0^{*t_0} \partial_1^{*t_1} \dots \partial_{r-1}^{*t_{r-1}} \mathcal{P}(Ns, \theta_1^{Ns}, \dots, \theta_r^{Ns}) &= 0 \\ \text{for } 0 \leq s \leq \mathcal{S}, \quad t_0 + \dots + t_{r-1} &\leq \mathcal{T}. \end{aligned}$$
 
 As remarked in § 8, Proposition 6.1 holds with  $\partial_1^*, \dots, \partial_{r-1}^*$  in place of  $\partial_1, \dots, \partial_{r-1}$ .
 
@@ -1946,7 +1947,7 @@ $$h \geq \max(2f_p \log p, g_0) \geq \max(f_p \log p, g_1), \quad \theta < p/(p-
 
 $$e_p \theta > 0.49, \quad c_2 q p^\kappa / (e_p \theta) > 4, \quad q \eta^{r+1} > 1, \quad \eta^{r+1} < e^{-c_5} \leq e^{-0.47},$$
 
-$$I = I^* \geq [5g_1/\log(q \eta^{r+1})] + 1 \geq 106, \quad \eta^{(r+1)I} < 10^{-21}.$$
+$$I = I^* \geq [5g_1/\log(q\eta^{r+1})] + 1 \geq 106, \quad \eta^{(r+1)I} < 10^{-21}.$$
 
 By (13.5), (13.8) and (9.20) we have for  $\varrho \in \mathbb{Z}$  with  $1 \leq \varrho \leq r$ 
 
@@ -2032,11 +2033,11 @@ the numbers  $\theta'_i = e^{l''_i}$  ( $1 \leq i \leq \varrho$ ) are in  $K$ , 
 
 $$[K(\alpha_0^{1/q}, \theta'_1^{1/q}, \dots, \theta'_\varrho^{1/q}) : K] = q^{\varrho+1}.$$
 
-To see this, we note that, by (13.20) and §8, (ii),
+To see this, we note that, by (13.20) and § 8, (ii),
 
 $$(13.22) \quad l''_i = \mathcal{L}_i(l'_1, \dots, l'_r) \quad (1 \leq i \leq \varrho).$$
 
-Now the above statement follows from §8, (ii) and the fact that  $\{\mathcal{L}_1, \dots, \mathcal{L}_\varrho\}$  is a primitive set of linear forms with coefficients in  $\mathbb{Z}$ .
+Now the above statement follows from § 8, (ii) and the fact that  $\{\mathcal{L}_1, \dots, \mathcal{L}_\varrho\}$  is a primitive set of linear forms with coefficients in  $\mathbb{Z}$ .
 
 (iii) We have  $h'(\theta'_i) \leq \mathcal{R}_i$  ( $1 \leq i \leq \varrho$ ), since by (13.19) and (13.22), we have
 
@@ -2054,7 +2055,7 @@ We shall prove shortly that (6.4) implies
 
 $$(13.23) \quad \mathcal{R}_1 \cdots \mathcal{R}_\varrho \leq \psi(\varrho) h'(\alpha_1) \cdots h'(\alpha_n),$$
 
-where  $\psi(\varrho)$  is given by (8.9) with  $r$  replaced by  $\varrho$ ; thus the basic hypothesis in §8 holds with  $\varrho$  in place of  $r$ . By the minimal choice of  $r$ , we have a contradiction and this establishes Proposition 9.1.
+where  $\psi(\varrho)$  is given by (8.9) with  $r$  replaced by  $\varrho$ ; thus the basic hypothesis in § 8 holds with  $\varrho$  in place of  $r$ . By the minimal choice of  $r$ , we have a contradiction and this establishes Proposition 9.1.
 
 Now, by (6.4), (13.5), (13.7), (13.8), (9.13), (9.14), (9.17), (9.18), (9.19), (9.26), (8.8), (8.9) and  $e^r \geq r^r/r!$ , in order to prove (13.23), it suffices to show
 
@@ -2232,7 +2233,7 @@ $$(15.15) \quad \text{ord}_{\mathfrak{p}} \Xi < C^*(n, d, \mathfrak{p}) h'(\alph
 
 where
 
-$$\bar{h} = \max \{ \log(\delta^{-1} d^{n-1} h'(\alpha_1) \cdots h'(\alpha_{n-1}) (f_{\mathfrak{p}} \log p) B_n \tilde{h}), \\ \log B^\circ, 6n \log(5n) + 1.2 \log d, 2f_{\mathfrak{p}} \log p \}.$$
+$$\bar{h} = \max \{ \log(\delta^{-1} d^{n-1} h'(\alpha_1) \cdots h'(\alpha_{n-1}) (f_{\mathfrak{p}} \log p) B_n \tilde{h}), \\ \log B^\circ, 6n \log(5n) + 1.2 \log d, 2 f_{\mathfrak{p}} \log p \}.$$
 
 Now by direct calculation we see that
 
@@ -2263,8 +2264,8 @@ where  $\tilde{c}$  ( $\geq c^*$ ) is given by (14.9) (in dealing with the first
 - [18] *M. Waldschmidt*, A lower bound for linear forms in logarithms, *Acta Arith.* **37** (1980), 257–283.
 - [19] *H. Weyl*, On geometry of numbers, *Proc. London Math. Soc.* **47** (1942), 268–289.
 - [20] *G. Wüstholz*, Multiplicity estimates on group varieties, *Ann. Math.* **129** (1989), 471–500.
-- [21] *G. Wüstholz*, A new approach to Baker's theorem on linear forms in logarithms I, II, Diophantine Problems and Transcendence Theory, *Lect. Notes Math.* **1290** (1987), 189–211.
-- [22] *G. Wüstholz*, A new approach to Baker's theorem on linear forms in logarithms III, New advances in transcendence theory, Cambridge 1988.
+- [21] *G. Wüstholz*, A new approach to Baker’s theorem on linear forms in logarithms I, II, Diophantine Problems and Transcendence Theory, *Lect. Notes Math.* **1290** (1987), 189–211.
+- [22] *G. Wüstholz*, A new approach to Baker’s theorem on linear forms in logarithms III, New advances in transcendence theory, Cambridge 1988.
 - [23] *T. Yokonuma*, Tensor spaces and exterior algebra, *Amer. Math. Soc., Providence*, R. I., 1992.
 - [24] *Kunrui Yu*, Linear forms in  $p$ -adic logarithms, *Acta Arith.* **53** (1989), 107–186.
 - [25] *Kunrui Yu*, Linear forms in  $p$ -adic logarithms II, *Comp. Math.* **74** (1990), 15–113.

@@ -30,10 +30,6 @@ Soutenue le 2 Septembre 1993, devant le jury composé de :
 | Philippe FLAJOLET    |                    |
 | Gérald TENENBAUM     | Rapporteur         |
 
-**RÉCURRENCES MAHLÉRIENNES,  
-SUITES AUTOMATIQUES,  
-ÉTUDES ASYMPTOTIQUES.**
-
 PHILIPPE DUMAS
 
 PROJET ALGORITHMES
@@ -64,9 +60,7 @@ Ce dernier point, évident en lui même, est important car il ouvre la porte à 
 
 L'étude des séries mahlériennes pose essentiellement deux problèmes : d'une part la résolution des équations mahlériennes, d'autre part l'asymptotique des coefficients des séries mahlériennes complexes. La résolution des équations de Mahler linéaires repose sur deux types de résultat ; d'abord le comportement des fractions rationnelles vis-à-vis de l'opérateur fondamental, qui structure les polynômes en arborescence et met en valeur le rôle particulier des polynômes cyclotomiques en caractéristique nulle ; ensuite l'arithmétique des opérateurs sous-jacents à ces équations, qui est assez similaire à l'arithmétique élémentaire des entiers. L'utilisation conjointe de ces deux outils permet de donner des méthodes effectives de calcul, par exemple pour obtenir les solutions rationnelles d'une telle équation. En ce sens ce travail s'inscrit dans le développement actuel du calcul formel qui tend à automatiser les calculs mathématiques classiques. Elle fournit aussi des résultats qualitatifs ; dans le cas complexe les séries mahlériennes définissent des fonctions méromorphes dans le disque unité.
 
-L'analyse asymptotique des suites mahlériennes a déjà donné lieu à de nombreux travaux en
-
-combinatoire ou en analyse d'algorithmes. Nous privilégions une approche globale en introduisant une classification qui donne un grand rôle aux séries  $B$ -régulières et aux produits infinis mahlériens. Les méthodes employées sont de deux types, élémentaires, ce qui permet de dégrossir les problèmes, ou sophistiquées comme en théorie analytique des nombres et ceci fournit des développements asymptotiques complets. Nous traitons en particulier un exemple dans son intégralité, généralisant ainsi un travail de De Bruijn sur les partitions  $B$ -aires, où l'on voit fonctionner la méthode du cercle dans un cadre inhabituel. Deux points émergent particulièrement : un comportement dominant des suites  $B$ -régulières lié aux valeurs propres d'une représentation linéaire et des fluctuations périodiques en échelle logarithmique cachées mais maintenant classiques pour les suites mahlériennes disons non triviales.
+L'analyse asymptotique des suites mahlériennes a déjà donné lieu à de nombreux travaux en combinatoire ou en analyse d'algorithmes. Nous privilégions une approche globale en introduisant une classification qui donne un grand rôle aux séries  $B$ -régulières et aux produits infinis mahlériens. Les méthodes employées sont de deux types, élémentaires, ce qui permet de dégrossir les problèmes, ou sophistiquées comme en théorie analytique des nombres et ceci fournit des développements asymptotiques complets. Nous traitons en particulier un exemple dans son intégralité, généralisant ainsi un travail de De Bruijn sur les partitions  $B$ -aires, où l'on voit fonctionner la méthode du cercle dans un cadre inhabituel. Deux points émergent particulièrement : un comportement dominant des suites  $B$ -régulières lié aux valeurs propres d'une représentation linéaire et des fluctuations périodiques en échelle logarithmique cachées mais maintenant classiques pour les suites mahlériennes disons non triviales.
 
 Le texte est structuré en trois parties et huit chapitres. La première partie (chapitres 1 à 3) porte sur l'algèbre des séries mahlériennes. La deuxième (chapitres 4 à 6) est consacrée aux séries  $B$ -régulières et la troisième (chapitres 7 et 8) concerne l'asymptotique des suites mahlériennes.
 
@@ -100,9 +94,7 @@ L'ambiance du projet ALGORITHMES de l'INRIA a été un puissant stimulant et la 
 
 Jeanne-Marie m'a supporté avec constance pendant que je courais les mathématiques et n'a rien négligé pour je réussisse cette entreprise. C'est bien d'elle que l'on peut dire « cette thèse n'existerait pas si ... »
 
-Enfin Philippe Flajolet a eu un apport essentiel dans ce travail, autant par les idées qu'il m'a inspirées que par ses encouragements amicaux associés à la rigueur dont il est coutumier. Il m'a toujours poussé vers le haut et obligé à réfléchir sur l'intérêt et la place des notions rencontrées. Il imprègne son équipe, le projet ALGORITHMES, de cet esprit. Empruntant à Jean-Henry Fabre, il pourrait dire : « Les choses se passèrent ainsi. Nous étions cinq ou six : moi le plus vieux, leur maître, mais encore plus leur compagnon et leur ami ; eux jeunes gens à cœur chaleureux, à riante imagination, débordant de cette sève printanière qui nous rend si expansifs et si désireux
-
-de connaître. Devisant de choses et d'autres, par un sentier bordé d'arbres bien enracinés, on allait collecter des résidus sur les lignes de pôles imaginaires, à l'espacement régulier source de comportements récurrents ; on allait franchissant des cols à l'abrupt relief voir si le terme dominant, juché tout là haut, l'emporterait bien sur ceux de la vallée. »
+Enfin Philippe Flajolet a eu un apport essentiel dans ce travail, autant par les idées qu'il m'a inspirées que par ses encouragements amicaux associés à la rigueur dont il est coutumier. Il m'a toujours poussé vers le haut et obligé à réfléchir sur l'intérêt et la place des notions rencontrées. Il imprègne son équipe, le projet ALGORITHMES, de cet esprit. Empruntant à Jean-Henry Fabre, il pourrait dire : « Les choses se passèrent ainsi. Nous étions cinq ou six : moi le plus vieux, leur maître, mais encore plus leur compagnon et leur ami ; eux jeunes gens à cœur chaleureux, à riante imagination, débordant de cette sève printanière qui nous rend si expansifs et si désireux de connaître. Devisant de choses et d'autres, par un sentier bordé d'arbres bien enracinés, on allait collecter des résidus sur les lignes de pôles imaginaires, à l'espacement régulier source de comportements récurrents ; on allait franchissant des cols à l'abrupt relief voir si le terme dominant, juché tout là haut, l'emporterait bien sur ceux de la vallée. »
 
 Et maintenant, en route vers ces hauteurs !
 
@@ -144,48 +136,51 @@ Et maintenant, en route vers ces hauteurs !
 
 ## TABLE DES MATIÈRES
 
-| 4.4        | Récurrences . . . . .                                                 | 83         |
-|------------|-----------------------------------------------------------------------|------------|
-| 4.5        | Propriétés de clôture . . . . .                                       | 88         |
-| 4.6        | Coefficients des séries $B$ -régulières . . . . .                     | 92         |
-| 4.7        | $B$ -machines et séries $B$ -automatiques . . . . .                   | 98         |
-| 4.8        | Lemme de Fatou . . . . .                                              | 101        |
-| <b>5</b>   | <b>Récurrences mahlériennes</b>                                       | <b>105</b> |
-| 5.1        | Equation minimale . . . . .                                           | 105        |
-| 5.2        | Opérateurs $B$ -rationnels . . . . .                                  | 111        |
-|            | 5.2.1 Algèbre des séries en $z$ et $M$ . . . . .                      | 111        |
-|            | 5.2.2 Opérateurs $B$ -rationnels . . . . .                            | 115        |
-|            | 5.2.3 Ecriture fractionnaire des opérateurs $B$ -rationnels . . . . . | 119        |
-| 5.3        | Extension aux anneaux . . . . .                                       | 123        |
-| <b>6</b>   | <b>Critères de <math>B</math>-régularité</b>                          | <b>125</b> |
-| 6.1        | Critère facile . . . . .                                              | 127        |
-| 6.2        | Critère général . . . . .                                             | 130        |
-| 6.3        | Caractéristique non nulle . . . . .                                   | 132        |
-|            | 6.3.1 Premier critère pour les corps finis . . . . .                  | 134        |
-|            | 6.3.2 Deuxième critère pour les corps finis . . . . .                 | 134        |
-|            | 6.3.3 Critère pour les quotients $\mathbb{Z}/(p^a)$ . . . . .         | 136        |
-|            | 6.3.4 Critère pour un anneau de caractéristique $m \neq 0$ . . . . .  | 137        |
-|            | 6.3.5 Application aux partitions $B$ -aires . . . . .                 | 138        |
-| 6.4        | Corps algébriquement clos . . . . .                                   | 140        |
-| 6.5        | Différents types de récurrence . . . . .                              | 142        |
-| <b>III</b> | <b>Aspect asymptotique</b>                                            | <b>147</b> |
-| <b>7</b>   | <b>Asymptotique des suites mahlériennes</b>                           | <b>151</b> |
-| 7.1        | Classification . . . . .                                              | 151        |
-| 7.2        | Séries $B$ -régulières . . . . .                                      | 154        |
-|            | 7.2.1 Abscisse de convergence absolue . . . . .                       | 155        |
-|            | 7.2.2 Demi-réseaux . . . . .                                          | 166        |
-| 7.3        | Cas interne . . . . .                                                 | 168        |
-| 7.4        | Cas modulaire . . . . .                                               | 170        |
-| 7.5        | Cas externe . . . . .                                                 | 172        |
-| <b>8</b>   | <b>Variations cyclotomiques</b>                                       | <b>175</b> |
-| 8.1        | Synopsis de la preuve . . . . .                                       | 177        |
-| 8.2        | Etude locale . . . . .                                                | 179        |
-|            | 8.2.1 Transformation de Mellin . . . . .                              | 180        |
-|            | 8.2.2 Singularités de $\Lambda_\omega^*$ . . . . .                    | 182        |
-|            | 8.2.3 Développement en série de $\Lambda_\omega(t)$ . . . . .         | 187        |
-|            | 8.2.4 Développement en série de $F_\omega(t)$ . . . . .               | 191        |
-| 8.3        | Méthode de col . . . . .                                              | 196        |
-| 8.4        | Collecte . . . . .                                                    | 201        |
+| 4.4        | Récurrences                                                 | 83         |
+|------------|-------------------------------------------------------------|------------|
+| 4.5        | Propriétés de clôture                                       | 88         |
+| 4.6        | Coefficients des séries $B$ -régulières                     | 92         |
+| 4.7        | $B$ -machines et séries $B$ -automatiques                   | 98         |
+| 4.8        | Lemme de Fatou                                              | 101        |
+| <b>5</b>   | <b>Récurrences mahlériennes</b>                             | <b>105</b> |
+| 5.1        | Equation minimale                                           | 105        |
+| 5.2        | Opérateurs $B$ -rationnels                                  | 111        |
+|            | 5.2.1 Algèbre des séries en $z$ et $M$                      | 111        |
+|            | 5.2.2 Opérateurs $B$ -rationnels                            | 115        |
+|            | 5.2.3 Ecriture fractionnaire des opérateurs $B$ -rationnels | 119        |
+| 5.3        | Extension aux anneaux                                       | 123        |
+| <b>6</b>   | <b>Critères de <math>B</math>-régularité</b>                | <b>125</b> |
+| 6.1        | Critère facile                                              | 127        |
+| 6.2        | Critère général                                             | 130        |
+| 6.3        | Caractéristique non nulle                                   | 132        |
+|            | 6.3.1 Premier critère pour les corps finis                  | 134        |
+|            | 6.3.2 Deuxième critère pour les corps finis                 | 134        |
+|            | 6.3.3 Critère pour les quotients $\mathbb{Z}/(p^a)$         | 136        |
+|            | 6.3.4 Critère pour un anneau de caractéristique $m \neq 0$  | 137        |
+|            | 6.3.5 Application aux partitions $B$ -aires                 | 138        |
+| 6.4        | Corps algébriquement clos                                   | 140        |
+| 6.5        | Différents types de récurrence                              | 142        |
+| <b>III</b> | <b>Aspect asymptotique</b>                                  | <b>147</b> |
+| <b>7</b>   | <b>Asymptotique des suites mahlériennes</b>                 | <b>151</b> |
+| 7.1        | Classification                                              | 151        |
+| 7.2        | Séries $B$ -régulières                                      | 154        |
+|            | 7.2.1 Abscisse de convergence absolue                       | 155        |
+|            | 7.2.2 Demi-réseaux                                          | 166        |
+| 7.3        | Cas interne                                                 | 168        |
+| 7.4        | Cas modulaire                                               | 170        |
+| 7.5        | Cas externe                                                 | 172        |
+| <b>8</b>   | <b>Variations cyclotomiques</b>                             | <b>175</b> |
+| 8.1        | Synopsis de la preuve                                       | 177        |
+| 8.2        | Etude locale                                                | 179        |
+|            | 8.2.1 Transformation de Mellin                              | 180        |
+|            | 8.2.2 Singularités de $\Lambda_\omega^*$                    | 182        |
+|            | 8.2.3 Développement en série de $\Lambda_\omega(t)$         | 187        |
+|            | 8.2.4 Développement en série de $F_\omega(t)$               | 191        |
+| 8.3        | Méthode de col                                              | 196        |
+| 8.4        | Collecte                                                    | 201        |
+
+**Première partie**  
+**Aspect algébrique**
 
 Les récurrences avec retard ou équations aux différences finies, comme la récurrence qui définit la suite de Fibonacci
 
@@ -531,7 +526,7 @@ $$S_r g(z^B) = \frac{1}{Bz^r} \sum_{0 \leq j < B} \omega^{-rj} \frac{1}{(\omega^
 
 Le numérateur et le dénominateur de cette fraction sont premiers entre eux car les racines du dénominateur annulent tous les termes de la somme qui figure au numérateur sauf un. Il en résulte que le dénominateur de la fraction  $S_r g(z)$  est exactement  $(z - \alpha^B)^k$ . Ainsi  $S_r g(z)$  s'écrit
 
-$$\frac{a_1}{z - \alpha^B} + \cdots + \frac{a_k}{(z - \alpha^B)^k}$$
+$$\frac{a_1}{z - \alpha^B} + \dots + \frac{a_k}{(z - \alpha^B)^k}$$
 
 et, pour une fraction  $g$  ayant plusieurs pôles qui ont la même puissance  $B$ -ième, il faut additionner les différentes contributions, d'où la majoration indiquée sur l'ordre du pôle.  $\square$ 
 
@@ -672,9 +667,7 @@ Soient  $F$  et  $G$  deux éléments non nuls de  $\mathbb{K}(z)[M]$ , l'idéal
 
 $$D = \sum_{k=0}^N c_k(z) M^k$$
 
-avec des  $c_k(z)$  qui sont des polynômes premiers entre eux dans leur ensemble. Ainsi  $D$  est déterminé à multiplication près d'un élément non nul de  $\mathbb{K}$ . Si le corps de référence est  $\mathbb{Q}$ , on peut même
-
-se ramener à des polynômes à coefficients entiers premiers entre eux dans leur ensemble, ce qui détermine un pgcd à  $\pm 1$  près. L'algorithme d'Euclide permet de calculer un pgcd de deux éléments et de trouver une relation de Bézout, d'ailleurs minimale au sens des degrés. Cependant une relation de Bézout ne donne pas comme d'habitude une décomposition en somme directe du noyau d'un opérateur faute de commutativité.
+avec des  $c_k(z)$  qui sont des polynômes premiers entre eux dans leur ensemble. Ainsi  $D$  est déterminé à multiplication près d'un élément non nul de  $\mathbb{K}$ . Si le corps de référence est  $\mathbb{Q}$ , on peut même se ramener à des polynômes à coefficients entiers premiers entre eux dans leur ensemble, ce qui détermine un pgcd à  $\pm 1$  près. L'algorithme d'Euclide permet de calculer un pgcd de deux éléments et de trouver une relation de Bézout, d'ailleurs minimale au sens des degrés. Cependant une relation de Bézout ne donne pas comme d'habitude une décomposition en somme directe du noyau d'un opérateur faute de commutativité.
 
 **Corollaire 4.** *Deux opérateurs de  $\mathbb{K}(z)[M]$  ont un pgcd, qui se calcule par l'algorithme d'Euclide.*
 
@@ -688,7 +681,7 @@ $$F = 1 - \sum_{0 \leq r < B} z^r M, \quad G = \sum_{0 < r < B} z^r M$$
 
 ne divise l'autre et un éventuel ppcm est de degré au moins 2. L'égalité
 
-$$\left[ \sum_{0 < r < B} z^{rB} M \right] \left[ 1 - \sum_{0 \leq r < B} z^r M \right] = \left[ z^{B-1} \frac{z^{B(B-1)} - 1}{z^{B-1} - 1} \frac{z - 1}{z^{B-1}} - \sum_{0 \leq r < B} z^{rB} M \right] \left[ \sum_{0 < r < B} z^r M \right],$$
+$$\left[ \sum_{0 < r < B} z^{rB} M \right] \left[ 1 - \sum_{0 \leq r < B} z^r M \right] = \left[ z^{B-1} \frac{z^{B(B-1)} - 1}{z^{B-1} - 1} \frac{z - 1}{z^B - 1} - \sum_{0 \leq r < B} z^{rB} M \right] \left[ \sum_{0 < r < B} z^r M \right],$$
 
 montre qu'un ppcm est ce produit commun,
 
@@ -1296,7 +1289,7 @@ $$\sum_{k=0}^N c_k(z) \underline{f}(\phi_k(z)) = \underline{b}(z) \quad \text{mo
 
 Cette nouvelle équation possède une unique solution parce que le système infini correspondant est triangulaire inférieur avec des 1 sur la diagonale. L'application qui à une série  $g$  associe
 
-$$\frac{E(z) - \sum_{k=1}^N z^{\lambda_k} C_k(z) \Phi_k(z)^{D-\delta_0+1} g(z^{\omega_k} \Phi_k(z))}{C_0(z)}$$
+$$\frac{E(z) - \sum_{k=1}^N z^{\lambda_k} C_k(z) \Phi_k(z)^{D-\delta_0+1} g(z^{\omega_k} \Phi_k(z))}{C_0(z)(z)}$$
 
 est une contraction affine de  $\mathbb{K}[[z]]$  et possède donc un unique point fixe, qui est  $F$ , en utilisant le fait que  $\mathbb{K}[[z]]$  muni de sa métrique usuelle est complet.
 
@@ -1362,32 +1355,23 @@ Sa résolution est immédiate et donne une formule analogue à la formule d'Eule
 
 $$P_B(u, z) = 1 + \sum_{k \geq 0} \frac{u z^{B^k}}{(1 - uz) \cdots (1 - u z^{B^k})}.$$
 
-Combinatoirement elle exprime la classification des partitions  $B$ -aires suivant le plus grand sommant.
+Combinatoirement elle exprime la classification des partitions *B*-aires suivant le plus grand sommant.
 
-EXEMPLE 17 : Un mot à bord sur un alphabet  $\mathcal{A}$  est un mot de la forme  $bwb$  où  $w \in \mathcal{A}^*$  et  $b \in \mathcal{A}^+$ . M. Régnier a montré dans [61] que la série génératrice  $b(z)$  qui énumère les mots à bord sur un alphabet de taille  $q$  vérifie l'équation
+EXEMPLE 17 : Un mot à bord sur un alphabet  $\mathcal{A}$  est un mot de la forme *bwb* où  $w \in \mathcal{A}^*$  et  $b \in \mathcal{A}^+$ . M. Régnier a montré dans [61] que la série génératrice  $b(z)$  qui énumère les mots à bord sur un alphabet de taille  $q$  vérifie l'équation
 
 $$(1 - qz)(1 - qz^2)b(z) + (1 - qz^2)b(z^2) = qz^2.$$
 
 Le système associé a l'allure suivante,
 
-$$\begin{pmatrix} 2 & 0 & 0 & 0 & 0 & 0 \\ -q & 1 & 0 & 0 & 0 & 0 \\ -2q & 1 - q & 1 & 0 & 0 & 0 \\ q^2 & -q & -q & 1 & 0 & 0 \\ 0 & q^2 - q & 1 - q & -q & 1 & 0 \\ 0 & 0 & q^2 & -q & -q & 1 \end{pmatrix} \begin{pmatrix} b_0 \\ b_1 \\ b_2 \\ b_3 \\ b_4 \\ b_5 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ q \\ 0 \\ 0 \\ 0 \end{pmatrix}$$
+$$\begin{pmatrix} 2 & 0 & 0 & 0 & 0 & 0 \\ -q & 1 & 0 & 0 & 0 & 0 \\ -2q & 1-q & 1 & 0 & 0 & 0 \\ q^2 & -q & -q & 1 & 0 & 0 \\ 0 & q^2-q & 1-q & -q & 1 & 0 \\ 0 & 0 & q^2 & -q & -q & 1 \end{pmatrix} \begin{pmatrix} b_0 \\ b_1 \\ b_2 \\ b_3 \\ b_4 \\ b_5 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ q \\ 0 \\ 0 \\ 0 \end{pmatrix}$$
 
 et se résout immédiatement pour fournir
 
-$$b(z) = qz^2 + q^2z^3 + q(q - 1 + q^2)z^4 + q^2(q - 1 + q^2)z^5 + q^2(q^2 - 1 + q^3)z^6 + q^3(q^2 - 1 + q^3)z^7 + \dots$$
+$$b(z) = qz^2 + q^2z^3 + q(q-1+q^2)z^4 + q^2(q-1+q^2)z^5 + q^2(q^2-1+q^3)z^6 + q^3(q^2-1+q^3)z^7 + \dots$$
 
 EXEMPLE 18 : Soient  $u$  et  $v$  deux mots sur  $\mathcal{A}$ , un alphabet de  $q$  lettres. L. Guibas et A. Odlyzko [41] ont défini la corrélation de  $u$  sur  $v$  (l'opération n'est pas commutative). C'est un mot  $\gamma(u, v)$  sur l'alphabet  $\{0, 1\}$  de même longueur que  $u$  et qui est obtenue de la façon suivante : on écrit le mot  $u$  et en dessous le mot  $v$ ; si  $u$  et  $v$  coincident dans la partie où ils se chevauchent, la première lettre de  $\gamma(u, v)$  est 1 et sinon 0. Ensuite on décale  $v$  d'un cran vers la droite et on compare à nouveau les deux mots dans leur partie commune ; ceci fournit la deuxième lettre de  $\gamma(u, v)$ . On réitère la procédure jusqu'à la dernière lettre de  $u$ . Avec par exemple,  $\mathcal{A} = \{a, b\}$ ,  $u = aababba$  et  $v = babbaa$ , nous obtenons  $\gamma(u, v) = 0010010$ , comme on le voit ci-dessous :
 
-| $u =$ | a | a | b | a | b | b | a |  |  |  |  |  | 0 |
-|-------|---|---|---|---|---|---|---|--|--|--|--|--|---|
-| $v =$ | b | a | b | b | a | a |   |  |  |  |  |  | 0 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 0 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 1 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 0 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 0 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 1 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 0 |
-|       | b | a | b | b | a | a |   |  |  |  |  |  | 0 |
+$$\begin{array}{ll} u & = a & a & b & a & b & b & a \\ v & = b & a & b & b & a & a & \\ & & b & a & b & b & a & a \\ & & & b & a & b & b & a \\ & & & & b & a & b & b & a \\ & & & & & b & a & b & b & a \\ & & & & & & b & a & b & b & a \\ & & & & & & & b & a & b & b & a \\ & & & & & & & & b & a & b & b & a \end{array} \quad 0$$
 
 Nos deux auteurs étudient plus particulièrement l'autocorrélation (cas où  $u = v$ ) et caractérisent l'ensemble  $\Gamma$  des  $\gamma(u, u)$  pour  $u \in \mathcal{A}^*$ . Ils montrent en particulier que la série génératrice,  $f_\gamma$ , du nombre de mots de longueur  $n$  dont l'autocorrélation s'écrit  $10 \dots 0\gamma$ , où  $\gamma$  est un mot donné de longueur  $c$  pris dans  $\Gamma$ , vérifie l'équation de Mahler
 
@@ -1455,9 +1439,9 @@ et  $k(1000010010) = q^2(q-1)^2$  par exemple. Remarquons que les coefficients d
 
 $$f_\varepsilon(z) = 1 + qz + \underbrace{[q(q-1)z^2]}_{f_{10}(z)} + (q^2 - q)qz^3 + q(-q^2 - q + q^3 + 1)z^4 + \dots$$
 
-$$f_1(z) = qz[1 + z + (q-1)z^2 + \dots] f_{10}(z) = \underbrace{[q(q-1)z^2]}_{f_{10010}(z)} [1 + z^2 + \underbrace{[qz^3]}_{f_{10010}(z)} + (q^2 - 1)z^4 + \dots]$$
+$$f_1(z) = qz[1 + z + (q-1)z^2 + \dots] f_{10}(z) = \underbrace{[q(q-1)z^2]}_{f_{10110}(z)} [1 + z^2 + \underbrace{[qz^3]}_{f_{10110}(z)} + (q^2 - 1)z^4 + \dots]$$
 
-$$f_{10010}(z) = \underbrace{[q^2(q-1)z^5]}_{f_{10010}(z)} [1 + z^3 + z^5 + \underbrace{[(q-1)z^6]}_{f_{10010}(z)} + q^2z^7 + q^3z^8 + \dots]$$
+$$f_{10010}(z) = \underbrace{[q^2(q-1)z^5]}_{f_{10110}(z)} [1 + z^3 + z^5 + \underbrace{[(q-1)z^6]}_{f_{10110}(z)} + q^2z^7 + q^3z^8 + \dots]$$
 
 FIGURE 3.3Il y a  $q^2(q-1)^2$  mots d'autocorrélation  $\gamma = 10000010010$  sur un alphabet de  $q$  lettres. Le calcul se fait récursivement et demande autant d'étapes qu'il y a d'occurrences de 1 dans  $\gamma$ , hormis le 1 de tête.
 
@@ -1637,7 +1621,7 @@ pour tous les entiers  $\nu$  sauf un nombre fini.
 
 $$\sum_{k \in X_\mu} \gamma_k \lambda_k^{-\nu} \neq 0$$
 
-pour tous les entiers  $\nu > \nu_0 \geq \max(\frac{\mu}{\Omega}, \frac{\mu-\delta_0}{\Omega-1})$ , l'ensemble des séries de Laurent solutions de
+pour tous les entiers  $\nu > \nu_0 \geq \max\left(\frac{\mu}{\Omega}, \frac{\mu-\delta_0}{\Omega-1}\right)$ , l'ensemble des séries de Laurent solutions de
 
 $$\sum_{k=0}^N c_k(z) f(\phi_k(z)) = b(z)$$
 
@@ -1665,7 +1649,7 @@ $$1 + (-1)^\nu = 0,$$
 
 c'est-à-dire si  $\nu$  est impair. Cela se produit bien pour une infinité d'entiers, mais en regardant le coefficient de  $z^\nu$  avec  $\nu$  impair, nous trouvons  $g_0 = 0$ . Ainsi toutes les solutions sont des séries formelles et donc la série nulle.
 
-La condition obtenue peut être raffinée en considérant le coefficient de  $z^{\mu+1}$ ; nous trouvons, si  $\nu > \max(\frac{\mu+1}{\Omega}, \frac{\mu+1-\delta_0}{\Omega-1})$ , l'équation
+La condition obtenue peut être raffinée en considérant le coefficient de  $z^{\mu+1}$ ; nous trouvons, si  $\nu > \max\left(\frac{\mu+1}{\Omega}, \frac{\mu+1-\delta_0}{\Omega-1}\right)$ , l'équation
 
 $$\left[ \sum_{k \in X_\mu} \left( \gamma'_k - \nu \gamma_k \frac{\lambda'_k}{\lambda_k} \right) \lambda_k^{-\nu} + \sum_{k \in X_{\mu+1}} \gamma_k \lambda_k^{-\nu} \right] g_0 = 0.$$
 
@@ -1681,7 +1665,7 @@ $$z f(z) - (1+z) f(z^2) + (1-z^4) f(z^4) = 0$$
 
 Entrée : une équation de Mahler  $c_0(z)f(z) + c_1(z)f(z^B) + \dots + c_N(z)f(z^{B^N}) = b(z)$  dans la quelle  $c_0, \dots, c_N$  et  $b$  sont des polynômes;
 
-Sortie : les solutions rationnelles de l'équation ou échec;
+Sortie : les solutions rationnelles de l'équation ou échec ;
 
 1. 1. appeler  $s_0$  l'ordre de 0 comme racine de  $c_N$  et  $r_0$  la partie entière de  $s_0/[B^{N-1}(B-1)]$ ;
 2. 2. déterminer les racines  $\zeta$  de  $c_N$ , qui sont à une distance au moins égale à  $N$  d'un  $B$ -cycle et poser  $\alpha = \zeta^{B^N}$ ;
@@ -1689,7 +1673,7 @@ Sortie : les solutions rationnelles de l'équation ou échec;
 4. 4. transformer l'équation en posant  $f(z) = \frac{p(z)}{z^{r_0} \prod_{\alpha} (z - \alpha)^{r_\alpha}}$ ;
 5. 5. si  $C_0(z)p(z) + C_1(z)p(z^B) + \dots + C_N(z)p(z^{B^N}) = E(z)$  est l'équation transformée (dans laquelle  $C_0, \dots, C_N$  et  $E$  sont des polynômes), poser  $n_k = \deg C_k$  pour  $k = 0, \dots, N$  et  $n = \deg E$ , puis appeler  $\mu$  le maximum des  $n_k$  et de  $n$  et enfin  $r$  la partie entière de  $[\mu - n_N]/[B^{N-1}(B-1)]$ ;
 6. 6. poser  $p(z) = \sum_{\ell=0}^r p_\ell z^\ell$  et reporter dans l'équation transformée, ce qui fournit un système linéaire en les  $p_\ell$ ;
-7. 7. si ce système admet pour solution  $(p_0, \dots, p_r)$ , renvoyer  $f(z) = \frac{p(z)}{z^{r_0} \prod_{\alpha} (z - \alpha)^{r_\alpha}}$ , sinon renvoyer échec;
+7. 7. si ce système admet pour solution  $(p_0, \dots, p_r)$ , renvoyer  $f(z) = \frac{p(z)}{z^{r_0} \prod_{\alpha} (z - \alpha)^{r_\alpha}}$ , sinon renvoyer échec ;
 
 fin.
 
@@ -1729,13 +1713,13 @@ Récapitulons ce que nous avons obtenu en un algorithme (cf. figure 3.4). Il fau
 
 **Proposition 17.** *L'algorithme solution\_rationnelle fournit les éventuelles solutions rationnelles d'une équation de Mahler linéaire sur un corps algébriquement clos de caractéristique nulle ou première avec  $B$ .*
 
-EXEMPLE 20 : Soit  $\mathcal{A}$  un alphabet de  $m$  lettres. Un palindrome est un mot sur  $\mathcal{A}$  de longueur au moins 2 et égal à son miroir (comme ESOPERESTEETSEREPOSE ou AMANAPLANACANALPANAMA) et un palindrome sans préfixe est un palindrome qui n'admet pas de palindrome comme préfixe strict. En prenant  $\mathcal{A} = \{a, b, c\}$  et à permutation près des trois lettres, les palindromes sans préfixe sont  $aa$ ,  $aba$ ,  $abba$ ,  $abbba$ ,  $abcba$ , ....
+EXEMPLE 20 : Soit  $\mathcal{A}$  un alphabet de  $m$  lettres. Un palindrome est un mot sur  $\mathcal{A}$  de longueur au moins 2 et égal à son miroir (comme ESOPERESTEETSEREPOSE ou AMANAPLANACANALPANAMA) et un palindrome sans préfixe est un palindrome qui n'admet pas de palindrome comme préfixe strict. En prenant  $\mathcal{A} = \{a, b, c\}$  et à permutation près des trois lettres, les palindromes sans préfixe sont *aa*, *aba*, *abba*, *abbba*, *abcba*, ....
 
 Notons  $\pi_{m,n}$  le nombre de palindromes sans préfixe sur un alphabet de  $m$  lettres et de longueur  $n$  et
 
 $$P_m(z) = \sum_{n \geq 2} \pi_{m,n} z^n$$
 
-la série génératrice associée. Il est évident que  $P_1(z) = z^2$  et il est bien connu que  $\pi_{2,n} = 2$  pour  $n \geq 2$ , car les palindromes sans préfixe sont de la forme  $ab \dots ba$  si l'alphabet a deux lettres; ainsi
+la série génératrice associée. Il est évident que  $P_1(z) = z^2$  et il est bien connu que  $\pi_{2,n} = 2$  pour  $n \geq 2$ , car les palindromes sans préfixe sont de la forme *ab · · · ba* si l'alphabet a deux lettres; ainsi
 
 $$P_2(z) = \frac{2z^2}{1-z}.$$
 
@@ -2110,15 +2094,13 @@ Les deux chapitres suivants, 5 et 6, sont consacrés à la généralisation du t
 
 Les séries  $B$ -régulières à coefficients dans un corps vérifient une équation de Mahler. Ce résultat n'est pas surprenant car la méthode employée pour les séries automatiques s'adapte directement aux séries régulières. Cependant elle est ici effective et fournit souvent l'équation mahlérienne minimale vérifiée par la série. L'introduction d'une classe d'opérateurs rationnels qui sert d'intermédiaire entre les séries rationnelles et les séries régulières permet de donner une seconde démonstration, dans l'esprit des séries rationnelles. L'arithmétique du chapitre 2 montre que ces opérateurs ont une écriture fractionnaire et le dénominateur d'une telle fraction fournit immédiatement une équation de Mahler pour la série régulière associée.
 
-Le dernier chapitre de cette partie, le chapitre 6, donne des conditions suffisantes pour qu'une série mahlérienne soit  $B$ -régulière. On rencontre d'abord un cas facile dans lequel la condition essentielle est immédiatement vérifiée. Son importance pratique, en particulier dans l'étude des récurrences *diviser pour régner*, fait que nous l'étendons en une version vectorielle de façon à pouvoir traiter les définitions par cas. L'étude de produits infinis mahlériens fait passer de ce cas simple à un critère général, qui s'adapte à différentes situations. D'abord le théorème de Christol, Kamae, Mendès France et Rauzy se transforme en un énoncé où la caractéristique du corps divise la base de numération mais ne lui est plus nécessairement égale. Ensuite un critère pour les anneaux d'entiers réduits suivant un certain module permet d'atteindre le résultat dont la constatation empirique fut à l'origine de toute cette partie : la suite du nombre de partitions binaires réduite modulo une
-
-puissance de 2 est 2-automatique. Enfin un critère valable dans un corps algébriquement clos permet d'étudier des récurrences *diviser pour régner* ou des suites liées aux problèmes de numération, qui ne ressortissent pas au cas facile, que nous avons d'abord signalé.
+Le dernier chapitre de cette partie, le chapitre 6, donne des conditions suffisantes pour qu'une série mahlérienne soit  $B$ -régulière. On rencontre d'abord un cas facile dans lequel la condition essentielle est immédiatement vérifiée. Son importance pratique, en particulier dans l'étude des récurrences *diviser pour régner*, fait que nous l'étendons en une version vectorielle de façon à pouvoir traiter les définitions par cas. L'étude de produits infinis mahlériens fait passer de ce cas simple à un critère général, qui s'adapte à différentes situations. D'abord le théorème de Christol, Kamae, Mendès France et Rauzy se transforme en un énoncé où la caractéristique du corps divise la base de numération mais ne lui est plus nécessairement égale. Ensuite un critère pour les anneaux d'entiers réduits suivant un certain module permet d'atteindre le résultat dont la constatation empirique fut à l'origine de toute cette partie : la suite du nombre de partitions binaires réduite modulo une puissance de 2 est 2-automatique. Enfin un critère valable dans un corps algébriquement clos permet d'étudier des récurrences *diviser pour régner* ou des suites liées aux problèmes de numération, qui ne ressortissent pas au cas facile, que nous avons d'abord signalé.
 
 # Chapitre 4
 
 ## Séries $B$ -régulières
 
-Les séries  $B$ -régulières sont la traduction des séries rationnelles via la numération en base  $B$  et ceci est le point de départ de ce chapitre. Les notions classiques sur les séries rationnelles sont ensuite adaptées à cette nouvelle situation. Les représentations linéaires sont ici liées aux opérateurs de section, qui sont les opérateurs fondamentaux. La notion de rang, à travers l'utilisation des matrices de Hankel, permet d'obtenir des représentations minimales et de vérifier de façon automatique l'égalité de deux séries régulières. Les propriétés de clôture, les récurrences ou les propriétés des coefficients, avec la notion de condensée analogue à la densité des langages formels, font cerner la nature des séries  $B$ -régulières. Les nombreux exemples et les méthodes de calcul, souvent effectives, éclairent leur champ d'application. Il est clair que l'on peut continuer la traduction mais cela ne présente pas de difficulté et le lecteur n'aura aucun mal à poursuivre de lui-même.
+Les séries  $B$ -régulières sont la traduction des séries rationnelles via la numération en base  $B$  et ceci est le point de départ de ce chapitre. Les notions classiques sur les séries rationnelles sont ensuite adaptées à cette nouvelle situation. Les représentations linéaires sont ici liées aux opérateurs de section, qui sont les opérateurs fondamentaux. La notion de rang, à travers l'utilisation des matrices de Hankel, permet d'obtenir des représentationsms minimales et de vérifier de façon automatique l'égalité de deux séries régulières. Les propriétés de clôture, les récurrences ou les propriétés des coefficients, avec la notion de condensée analogue à la densité des langages formels, font cerner la nature des séries  $B$ -régulières. Les nombreux exemples et les méthodes de calcul, souvent effectives, éclairent leur champ d'application. Il est clair que l'on peut continuer la traduction mais cela ne présente pas de difficulté et le lecteur n'aura aucun mal à poursuivre de lui-même.
 
 ### 4.1 Définition
 
@@ -2256,11 +2238,11 @@ $$S_r \delta_0 = 0 \quad (r \neq 0), \quad S'_0 \delta_0 = \delta_0 S'_0 = 0,$$
 
 ce qui donne
 
-$$S'_0 = \delta_0 + S'_0^\ell$$
+$$S_0^\ell = \delta_0 + S'_0^\ell$$
 
 et donc, pour  $r \neq 0$ ,
 
-$$S_r S'_0 = S_r S'_0^\ell.$$
+$$S_r S_0^\ell = S_r S'_0^\ell.$$
 
 Ainsi le fait d'employer  $S_0$  au lieu de  $S'_0$  amène-t-il tout au plus à grossir un peu le module stable utilisé en  $y$  incluant les constantes. Bien que le théorème paraisse évident nous allons en donner une démonstration pour bien mettre en valeur le passage des séries rationnelles aux séries régulières. Celle-ci est calquée sur la démonstration que l'on donne pour les séries rationnelles [13, p. 18].
 
@@ -2472,7 +2454,9 @@ $$D_k > (q-1)n.$$
 
 $$J_q(n) = qn + 1 - D_k.$$
 
-FIGURE 4.1La suite de Josephus d'indice 3 n'est pas  $B$ -régulière pour tout entier  $B$ . En effet ses points de saut,  $s_k \sim 1,622 (3/2)^k$ , ne forment pas un ensemble invariant dans l'homothétie de rapport  $1/B$ .
+FIGURE 4.1
+
+La suite de Josephus d'indice 3 n'est pas  $B$ -régulière pour tout entier  $B$ . En effet ses points de saut,  $s_k \sim 1,622 (3/2)^k$ , ne forment pas un ensemble invariant dans l'homothétie de rapport  $1/B$ .
 
 Evidemment pour étudier la  $B$ -régularité de  $J_q$ , il suffit d'étudier celle de la suite constante par intervalles  $D(n)$ , qui est définie par
 
@@ -2494,9 +2478,7 @@ Une série  $S$  est rationnelle si elle appartient à un module de type fini st
 
 $$H_{u,v} = (S, uv) \quad (u, v \in \mathcal{X}^*)$$
 
-est de rang fini, c'est-à-dire que la famille des vecteurs colonnes de  $H$  est contenue dans un sous-module de type fini de  $\mathbb{A}^{\mathcal{X}^*}$  [63, p. 25]. Comme les séries rationnelles qui nous intéressent sont
-
-essentiellement à support dans  $\varepsilon + \mathcal{X}_+ \mathcal{X}^*$  les lignes dont les indices  $u$  ne sont pas dans ce langage sont nulles et ceci conduit à les négliger.
+est de rang fini, c'est-à-dire que la famille des vecteurs colonnes de  $H$  est contenue dans un sous-module de type fini de  $\mathbb{A}^{\mathcal{X}^*}$  [63, p. 25]. Comme les séries rationnelles qui nous intéressent sont essentiellement à support dans  $\varepsilon + \mathcal{X}_+ \mathcal{X}^*$  les lignes dont les indices  $u$  ne sont pas dans ce langage sont nulles et ceci conduit à les négliger.
 
 **Définition 28.** La  $B$ -matrice de Hankel d'une série formelle  $f(z)$  est la matrice infinie  $H$  de type  $\mathbb{N} \times \mathcal{X}^*$  définie par
 
@@ -2530,7 +2512,7 @@ $$T_{B,k} : g(z) = \sum_{n \geq 1} g_n z^n \mapsto \sum_{n \geq 1} g_{n+B^{\lamb
 
 **Proposition 24.** Soit  $A_r$  ( $0 \leq r < B$ ),  $\lambda, \gamma$  une représentation linéaire standard de  $f(z)$ ,  $S = \lambda(I + \Xi_+ \Xi^*)\gamma$  la série rationnelle associée à  $f(z)$  et  $R = \lambda \Xi^* \gamma$ . Alors le rang de  $f(z)$  est le rang de  $S$  ou encore le rang de  $R$ .
 
-DÉMONSTRATION. Les trois séries  $f(z)$ ,  $S$  et  $R$  ont bien même rang, parce qu'on obtient la matrice de Hankel de  $S$  en adjoignant à celle de  $f(z)$  les lignes nulles indexées par les mots  $x_0w$ . Quant à celle de  $R$ , on fabrique la ligne d'indice  $x_0w$  en recopiant celle d'indice  $w$ .  $\square$ 
+DÉMONSTRATION. Les trois séries  $f(z)$ ,  $S$  et  $R$  ont bien même rang, parce qu'on obtient la matrice de Hankel de  $S$  en adjoignant à celle de  $f(z)$  les lignes nulles indexées par les mots  $x_0 w$ . Quant à celle de  $R$ , on fabrique la ligne d'indice  $x_0 w$  en recopiant celle d'indice  $w$ .  $\square$ 
 
 **Proposition 25.** Le rang d'une série formelle régulière  $f(z)$  est la dimension minimale d'une représentation linéaire standard de la série ou encore le rang de sa matrice de Hankel. Une représentation linéaire standard de dimension le rang de la série est dite réduite.
 
@@ -2722,12 +2704,10 @@ $$S_c f(z) = \sum_{s \in \mathcal{S}} \alpha_{c,s} S_s f(z) \quad (c \in \mathca
 
 Si l'anneau de référence est un corps, on peut de plus affirmer que le nombre d'éléments de  $\mathcal{S}$  est le rang de  $f(z)$ , que les  $S_s f(z)$  ( $s \in \mathcal{S}$ ) forment une base de l'espace stable par section engendré par  $f(z)$  et que l'idéal annulateur  $\mathcal{I}_f$  est engendré par les  $S_c - \sum_{s \in \mathcal{S}} \alpha_{c,s} S_s$  ( $c \in \mathcal{C}$ ).
 
-DÉMONSTRATION. Commençons par supposer que l'anneau de référence est un corps  $\mathbb{K}$ . Si  $\text{rg } f = 0$ , il n'y a rien à faire ; nous prenons pour  $\mathcal{S}$  la partie vide et  $\mathcal{C}$  est réduit au mot vide. Sinon nous construisons pas à pas la partie  $\mathcal{S}$  de façon à avoir sans cesse une partie suffixielle. Nous posons d'abord  $\mathcal{S} = \{\varepsilon\}$  et  $\mathcal{C} = \emptyset$  puis nous regardons successivement les sections  $S_r f(z)$  dans l'ordre  $r = 0, 1, \dots$  c'est-à-dire les colonnes de la
+DÉMONSTRATION. Commençons par supposer que l'anneau de référence est un corps  $\mathbb{K}$ . Si  $\text{rg } f = 0$ , il n'y a rien à faire ; nous prenons pour  $\mathcal{S}$  la partie vide et  $\mathcal{C}$  est réduit au mot vide. Sinon nous construisons pas à pas la partie  $\mathcal{S}$  de façon à avoir sans cesse une partie suffixielle. Nous posons d'abord  $\mathcal{S} = \{\varepsilon\}$  et  $\mathcal{C} = \emptyset$  puis nous regardons successivement les sections  $S_r f(z)$  dans l'ordre  $r = 0, 1, \dots$  c'est-à-dire les colonnes de la matrice de Hankel dans leur ordre naturel. Chaque section  $S_r f(z)$  ou bien est indépendante des précédentes et nous mettons le mot  $x_r$  dans  $\mathcal{S}$ , ou bien est dépendante des précédentes et nous mettons  $x_r$  dans  $\mathcal{C}$ , nous l'exprimons en fonction des  $S_s f(z)$ , où  $s$  est déjà dans  $\mathcal{S}$ . Nous considérons ensuite dans l'ordre les mots  $u$  qui sont dans  $\mathcal{S}$  et pour chacun nous regardons les  $S_r S_u f(z)$  avec  $r$  successivement égal à 0, 1, .... Nous appliquons ce procédé autant que faire se peut. Comme l'espace vectoriel engendré par les sections est de dimension  $N = \text{rg } f$ , ce calcul termine en considérant au plus  $1 + B + \dots + B^{N-1}$  sections et la partie obtenue  $\mathcal{S}$  est suffixielle. La partie  $\mathcal{C}$  obtenue est clairement le code suffixe associé. Les relations obtenues sont de la forme indiquée et vérifient même une contrainte supplémentaire qui s'exprime par  $\alpha_{c,s} = 0$  si  $c \prec s$ .
 
 FIGURE 4.3  
 Les étiquettes des feuilles forment un code suffixe complet.
-
-matrice de Hankel dans leur ordre naturel. Chaque section  $S_r f(z)$  ou bien est indépendante des précédentes et nous mettons le mot  $x_r$  dans  $\mathcal{S}$ , ou bien est dépendante des précédentes et nous mettons  $x_r$  dans  $\mathcal{C}$ , nous l'exprimons en fonction des  $S_s f(z)$ , où  $s$  est déjà dans  $\mathcal{S}$ . Nous considérons ensuite dans l'ordre les mots  $u$  qui sont dans  $\mathcal{S}$  et pour chacun nous regardons les  $S_r S_u f(z)$  avec  $r$  successivement égal à 0, 1, .... Nous appliquons ce procédé autant que faire se peut. Comme l'espace vectoriel engendré par les sections est de dimension  $N = \text{rg } f$ , ce calcul termine en considérant au plus  $1 + B + \dots + B^{N-1}$  sections et la partie obtenue  $\mathcal{S}$  est suffixielle. La partie  $\mathcal{C}$  obtenue est clairement le code suffixe associé. Les relations obtenues sont de la forme indiquée et vérifient même une contrainte supplémentaire qui s'exprime par  $\alpha_{c,s} = 0$  si  $c \prec s$ .
 
 Pour le cas général, nous reprenons la démonstration de [62, p. 30]. Si  $A_r$  ( $0 \leq r < B$ ),  $\lambda$ ,  $\gamma$  est une représentation linéaire de  $f(z)$  de dimension  $N$ , nous notons  $A_{w_1 \dots w_l}$  le produit  $A_{w_1} \dots A_{w_l}$  et nous considérons le sous-anneau  $\mathbb{B}$  de  $\mathbb{A}$  engendré par les coefficients des matrices  $\lambda$ ,  $\gamma$  et  $A_0, A_1, \dots$ . Cet anneau est de type fini et donc nœthérien. Il en résulte que  $\mathbb{B}^N$  est un  $\mathbb{B}$ -module nœthérien. Si  $\mathcal{S}$  est une partie de  $\mathcal{X}^*$ , nous notons  $\mathcal{M}(\mathcal{S})$  le sous-module de  $\mathbb{B}^N$  engendré par les  $\lambda A_w$  pour  $w$  dans  $\mathcal{S}$ . La famille des sous-modules  $\mathcal{M}(\mathcal{S})$  obtenue en faisant varier  $\mathcal{S}$  dans l'ensemble des parties suffixielles finies de  $\mathcal{X}^*$  admet un élément maximal. Appelons  $\mathcal{S}$  une partie suffixielle finie qui fournit ce sous-module et  $\mathcal{C}$  le code suffixe complet associé. Pour chaque  $c$  pris dans  $\mathcal{C}$ , nous avons  $\mathcal{M}(\mathcal{S}) = \mathcal{M}(\mathcal{S} \cup \{c\})$  d'où une relation
 
@@ -2935,9 +2915,7 @@ Evidemment  $s_7(1000n + r) = -s_7(n) + s_7(r)$  et  $(s_7(n))$  est donc une su
 
 $$A_r = \begin{pmatrix} -1 & 0 \\ s_7(r) & 1 \end{pmatrix}, \quad r = 0, \dots, 999,$$
 
-en prenant comme base  $(s_7(n))$  et la suite constante de valeur 1. Il est clair que les traces de tous les produits de  $A_r$  ne peuvent prendre comme valeurs que 0 et 2, car ces produits ont pour valeurs propres 1 et  $\pm 1$ . D'autre part une grossière majoration montre que  $s_7(n)$  est plus petit que trois fois la somme des chiffres de  $n$  et donc que  $3 \log_{10} n$ . D'ailleurs  $s_7(n)$  est semblable à  $\log n$  comme on le voit en considérant
-
-les entiers dont l'écriture vérifie  $\epsilon_k = 1$  si  $k$  est congru à 1, 2 ou 3 modulo 6 et vaut 0 sinon. Il est clair que cette argumentation s'applique à toutes les *preuves par neuf* que l'on peut inventer.
+en prenant comme base  $(s_7(n))$  et la suite constante de valeur 1. Il est clair que les traces de tous les produits de  $A_r$  ne peuvent prendre comme valeurs que 0 et 2, car ces produits ont pour valeurs propres 1 et  $\pm 1$ . D'autre part une grossière majoration montre que  $s_7(n)$  est plus petit que trois fois la somme des chiffres de  $n$  et donc que  $3 \log_{10} n$ . D'ailleurs  $s_7(n)$  est semblable à  $\log n$  comme on le voit en considérant les entiers dont l'écriture vérifie  $\epsilon_k = 1$  si  $k$  est congru à 1, 2 ou 3 modulo 6 et vaut 0 sinon. Il est clair que cette argumentation s'applique à toutes les *preuves par neuf* que l'on peut inventer.
 
 Une série régulière  $f(z)$  est directement liée à une série rationnelle  $S$  et il est naturel de s'intéresser à l'image commutative  $F(t)$  de  $S$ . Comme tous les mots de longueur  $\ell$  donnent le même monôme, on l'obtient en sommant la série suivant les intervalles  $[B^{\ell-1}, B^\ell[$ .
 
@@ -3101,7 +3079,7 @@ La traduction en termes de représentation linéaire est immédiate. La dimensio
 
 **EXEMPLE 59 :** La suite du pliage de papier est définie comme suit [26]. On plie une bande de papier une infinité de fois et toujours dans le même sens. Ensuite on déplie la bande et l'on observe les plis. Ils peuvent être entrants ou sortants et en codant convenablement ces plis par 0 ou 1, on obtient une suite qui commence par 1101100. On peut considérer que 0 et 1 sont les deux éléments de  $\mathbb{F}_2$ . Cette suite est 2-régulière car elle satisfait la récurrence
 
-$$\begin{cases} u_{4k} = 1, \\ u_{4k+2} = 0, \\ u_{2k+1} = u_k. \end{cases}$$
+$$\begin{cases} u_{4k} &= 1, \\ u_{4k+2} &= 0, \\ u_{2k+1} &= u_k. \end{cases}$$
 
 Cette récurrence donne tout de suite le 2-automate du pliage de papier, représenté sur la figure 4.7. En ordonnant les quatre états par  $i < a < b < c$ , la représentation linéaire est donnée par
 
@@ -3159,9 +3137,7 @@ Le lemme de Fatou, classique en théorie des séries rationnelles, se transpose 
 
 **Théorème 16.** *Si  $\mathbb{A}$  est un anneau principal, dont le corps des fractions est  $\mathbb{K}$ , et  $f(z)$  une série  $(\mathbb{K}, B)$ -régulière de rang  $N$  à coefficients dans  $\mathbb{A}$ , alors  $f(z)$  est  $(\mathbb{A}, B)$ -régulière de rang  $N$ .*
 
-DÉMONSTRATION. Nous transposons la démonstration de [63, p. 30]. Si  $N$  est le rang de  $f(z)$ , on peut trouver  $N$  colonnes linéairement indépendantes de la matrice de Hankel de  $f(z)$ , qui correspondent disons à  $S_{u_1}f(z), S_{u_2}f(z), \dots, S_{u_N}f(z)$ . Comme ces colonnes sont indépendantes, on peut choisir certaines lignes,
-
-d'indices  $i_1, i_2, \dots, i_N$ , qui vont donner une matrice  $K$  inversible de taille  $N$ . Pour un mot  $w$ , il existe une relation de dépendance
+DÉMONSTRATION. Nous transposons la démonstration de [63, p. 30]. Si  $N$  est le rang de  $f(z)$ , on peut trouver  $N$  colonnes linéairement indépendantes de la matrice de Hankel de  $f(z)$ , qui correspondent disons à  $S_{u_1}f(z), S_{u_2}f(z), \dots, S_{u_N}f(z)$ . Comme ces colonnes sont indépendantes, on peut choisir certaines lignes, d'indices  $i_1, i_2, \dots, i_N$ , qui vont donner une matrice  $K$  inversible de taille  $N$ . Pour un mot  $w$ , il existe une relation de dépendance
 
 $$S_w f(z) = \sum_{j=1}^N \alpha_j(w) S_{u_j} f(z)$$
 
@@ -3231,9 +3207,7 @@ DÉMONSTRATION. Nous reprenons la démonstration d'Allouche [3]. Soit  $g_1(z), 
 
 $$g_j(z) = \sum_{0 \leq r < B} z^r S_r g_j(z^B)$$
 
-nous montre que les  $g_j(z)$  appartiennent à l'espace vectoriel sur  $\mathbb{K}(z)$  engendré par les  $g_j(z^B)$ . Par récurrence, il en résulte que les  $g_j(z^{B^k})$ ,  $j = 1 \dots N$ ,  $k = 0 \dots N$ , sont tous dans l'espace vectoriel sur  $\mathbb{K}(z)$  engendré
-
-par les  $g_j(z^{B^N})$ . Cet espace est de dimension  $N$  sur  $\mathbb{K}$ , car l'opérateur de Mahler est injectif, et donc de dimension au plus  $N$  sur  $\mathbb{K}(z)$ . Les  $N+1$  séries  $f(z), f(z^B), \dots, f(z^{B^N})$ , qui sont des combinaisons linéaires à coefficients dans  $\mathbb{K}$  des  $g_j(z^{B^k})$ , sont dans cet espace et vérifient donc une relation de dépendance linéaire à coefficients dans  $\mathbb{K}(z)$ , c'est-à-dire une équation de Mahler non triviale homogène d'ordre au plus  $N$ .  $\square$ 
+nous montre que les  $g_j(z)$  appartiennent à l'espace vectoriel sur  $\mathbb{K}(z)$  engendré par les  $g_j(z^B)$ . Par récurrence, il en résulte que les  $g_j(z^{B^k})$ ,  $j = 1 \dots N$ ,  $k = 0 \dots N$ , sont tous dans l'espace vectoriel sur  $\mathbb{K}(z)$  engendré par les  $g_j(z^{B^N})$ . Cet espace est de dimension  $N$  sur  $\mathbb{K}$ , car l'opérateur de Mahler est injectif, et donc de dimension au plus  $N$  sur  $\mathbb{K}(z)$ . Les  $N+1$  séries  $f(z), f(z^B), \dots, f(z^{B^N})$ , qui sont des combinaisons linéaires à coefficients dans  $\mathbb{K}$  des  $g_j(z^{B^k})$ , sont dans cet espace et vérifient donc une relation de dépendance linéaire à coefficients dans  $\mathbb{K}(z)$ , c'est-à-dire une équation de Mahler non triviale homogène d'ordre au plus  $N$ .  $\square$
 
 La connaissance d'une représentation linéaire de la série  $B$ -régulière  $f(z)$  détermine une équation de Mahler vérifiée par la série en calquant la démonstration que nous venons de rappeler. Précisément nous notons comme d'habitude la représentation  $A_0, \dots, A_{B-1}, \lambda, \gamma$ , ce qui signifie implicitement que le vecteur colonne  $\gamma$  donne les coordonnées de  $f(z)$  dans une base  $g_1(z), \dots, g_N(z)$  de l'espace stable par section engendré par  $f(z)$  et  $\lambda_j = g_j(0)$  pour  $j = 1 \dots N$ . L'égalité
 
@@ -3682,7 +3656,7 @@ Regardons quelques opérateurs  $(\mathbb{Z}, B)$ -rationnels, images de séries
 
 EXEMPLE 72 : Si
 
-$$S = \sum_{w \in \varepsilon + \mathcal{X}_+ \mathcal{X}^*} \bar{w} w,$$
+$$S = \sum_{w \in \varepsilon + \mathcal{X}_+ \mathcal{X}^*} \bar{w}w,$$
 
 son image par  $\bar{\sigma}$  est
 
@@ -3800,7 +3774,7 @@ est  $B$ -régulière en notant  $r_B(n)$  la valeur du miroir de l'écriture de
 
 ### 5.2.3 Ecriture fractionnaire des opérateurs B-rationnels
 
-**Théorème 20.** Soient  $\mathbb{K}$  un corps commutatif et  $F$  un opérateur B-rationnel à coefficients dans  $\mathbb{K}$ ; il existe un couple  $(P, Q)$  d'éléments de  $\mathbb{K}[z, M]$  tel que
+**Théorème 20.** *Soient  $\mathbb{K}$  un corps commutatif et  $F$  un opérateur B-rationnel à coefficients dans  $\mathbb{K}$ ; il existe un couple  $(P, Q)$  d'éléments de  $\mathbb{K}[z, M]$  tel que*
 
 $$QF = P$$
 
@@ -4564,7 +4538,7 @@ avec  $C$  inversible,  $\gamma \geq 0$  et  $g(0) = 1$ ;
 
 Alors  $f(z)$  est  $(\mathbb{Z}/(m), B)$ -régulière.
 
-EXEMPLE 91 : Soient  $\mathbb{A}$  un anneau commutatif northérien de caractéristique  $m > 0$  et  $f \in \mathbb{A}[[z]]$  une série formelle qui vérifie
+EXEMPLE 91 : Soient  $\mathbb{A}$  un anneau commutatif nocthérien de caractéristique  $m > 0$  et  $f \in \mathbb{A}[[z]]$  une série formelle qui vérifie
 
 $$z^\gamma(1+z)f(z) + c_1(z)f(z^B) + \cdots + c_N(z)f(z^{B^N}) = b(z),$$
 
@@ -4594,7 +4568,7 @@ Il nous reste à démontrer notre assertion sur la période de  $1 - z - z^2$  m
 
 ### 6.3.5 Application aux partitions $B$ -aires
 
-Une partition  $B$ -aire est une partition d'entier dont tous les sommants sont des puissances de  $B$ . Par exemple les partitions ternaires de 16 sont  $1^{16}, 1^{13}3, 1^{10}3^2, 1^7 3^3, 1^4 3^4, 13^5, 1^7 9, 1^4 39, 13^2 9$  (l'écriture  $s^k$  signifie que le sommant  $s$  apparaît  $k$  fois dans la partition;  $13^2 9$  désigne la partition  $1 + 3 + 3 + 9$ ). Si  $p_{B,n}$  est le nombre de partitions  $B$ -aires de l'entier  $n$ , nous avons donc  $p_{3,16} = 9$ . Plus généralement la série génératrice  $p_B(z)$  de la suite  $(p_{B,n})_{n \in \mathbb{N}}$  est
+Une partition  $B$ -aire est une partition d'entier dont tous les sommants sont des puissances de  $B$ . Par exemple les partitions ternaires de 16 sont  $1^{16}$ ,  $1^{13}3$ ,  $1^{10}3^2$ ,  $1^7 3^3$ ,  $1^4 3^4$ ,  $13^5$ ,  $1^7 9$ ,  $1^4 39$ ,  $13^2 9$  (l'écriture  $s^k$  signifie que le sommant  $s$  apparaît  $k$  fois dans la partition;  $13^2 9$  désigne la partition  $1 + 3 + 3 + 9$ ). Si  $p_{B,n}$  est le nombre de partitions  $B$ -aires de l'entier  $n$ , nous avons donc  $p_{3,16} = 9$ . Plus généralement la série génératrice  $p_B(z)$  de la suite  $(p_{B,n})_{n \in \mathbb{N}}$  est
 
 $$p_B(z) = \sum_{n=0}^{+\infty} p_{B,n} z^n = \prod_{k=0}^{+\infty} \frac{1}{1 - z^{B^k}}$$
 
@@ -4604,19 +4578,41 @@ $$(1 - z)p_B(z) = p_B(z^B).$$
 
 **Proposition 53.** *La série des partitions  $B$ -aires,  $p_B(z)$ , est  $B$ -régulière modulo  $m$  si et seulement si chaque diviseur premier de  $m$  divise  $B$ .*
 
-DÉMONSTRATION. Comme  $g(z) = 1 - z$  a pour période 1 quel que soit l'anneau utilisé, la deuxième condition du critère ne fournit rien. Mais la première donne la  $B$ -régularité. Inversement si la série est  $B$ -régulière modulo  $m$ , elle est  $B$ -régulière modulo un diviseur premier  $p$  de  $m$ . D'après la proposition 50, il est nécessaire que chacun de ces  $p$  divise  $B$ . □
+DÉMONSTRATION. Comme  $g(z) = 1 - z$  a pour période 1 quel que soit l'anneau utilisé, la deuxième condition du critère ne fournit rien. Mais la première donne la  $B$ -régularité. Inversement si la série est  $B$ -régulière modulo  $m$ , elle est  $B$ -régulière modulo un diviseur premier  $p$  de  $m$ . D'après la proposition 50, il est nécessaire que chacun de ces  $p$  divise  $B$ .  $\square$ 
 
-**EXEMPLE 93** : La série génératrice des partitions 6-aires est 6-régulière modulo tous les entiers de la forme  $2^k3^\ell$ .
+EXEMPLE 93 : La série génératrice des partitions 6-aires est 6-régulière modulo tous les entiers de la forme  $2^k 3^\ell$ .
 
 EXEMPLE 94 : La suite du nombre de partitions binaires réduite modulo une puissance de 2 est 2-régulière. Voici la suite  $(p_{2,n})$  réduite modulo 8 (chaque ligne comporte 64 termes). La pauvreté du nombre de blocs de taille donnée, typique des suites automatiques [20], saute aux yeux.
 
+```
 11
+22446622664422446642266622446622664422662244664422446622664422444
+664422666224466442224466226644226622446622664422446644226622446622
+664422666224466442224466226644226622446622664422446644226622446644
+22446622664422446644222662244662266442266622446644222446622664422444
+664422666224466442224466226644226622446622664422446644226622446644
+224466226644224466442226622446622664422666224466442224466422666422666
+224466226644224466442226622446622664422666224466422446644224466422666422
+664422666224466442224466226644226622446622664422446644224666422666422
+664422666224466442224466422666422666224466422664422446644224666422666422
+664422666224466442224466422666422666224666422664422446644224666422666422
+224466222664422446644222664222664422666422446644222666422446644224466422666422
+224466222664422446644222664222664422666422446644222664422446644224466422666422
+664422666224466442224466222664422666422664422446644222666422446644224466422666422
+224466222664422446644222664222664422666422446644222664422446644224466422666422
+664422666224466442224466422666422666422446644222664422446644224466422666422
+664422666224466442224466422666422666422446644222666422446644224466422666422
+664422666224466442224466422666422666422446644222666422446644224466422666422
+...
+```
 
 La suite  $(p_{2,n})$  réduite modulo 8 peut être définie grâce au 2-automate
 
-$$A_0 = \begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \mathbf{1} & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & \mathbf{1} & 0 & 0 & 0 & \mathbf{1} & 0 \\ 0 & 0 & 0 & \mathbf{1} & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & \mathbf{1} & 0 & 0 \\ 0 & 0 & \mathbf{1} & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 0 & \mathbf{1} & 0 \end{pmatrix}, \quad A_1 = \begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \mathbf{1} & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & \mathbf{1} & \mathbf{1} & 0 & 0 & 0 & 0 \\ 0 & \mathbf{1} & 0 & 0 & 0 & \mathbf{1} & \mathbf{1} & 0 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 a$$
+$$A_0 = \begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \mathbf{1} & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & \mathbf{1} & 0 & 0 & 0 & \mathbf{1} & 0 \\ 0 & 0 & 0 & \mathbf{1} & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & \mathbf{1} & 0 & 0 \\ 0 & 0 & \mathbf{1} & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 0 & 0 & \mathbf{1} \end{pmatrix}, \quad A_1 = \begin{pmatrix} 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \mathbf{1} & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & \mathbf{1} & \mathbf{1} & 0 & 0 & 0 & 0 \\ 0 & \mathbf{1} & 0 & 0 & 0 & \mathbf{1} & \mathbf{1} & 0 \\ 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & \mathbf{1} & 0 & 0 & 0 \end{pmatrix},$$
 
-En particulier une légère étude de cet automate montre que la valeur de  $p_{2,2n}$  modulo 8 ne dépend que de la parité de la valuation dyadique,  $v_2(n)$ , et de la somme des bits de  $n$  ,  $s_2(n)$ , comme indiqué ci-après.
+$$\lambda = ( 1 \ 1 \ 0 \ 4 \ 2 \ 0 \ 6 ), \quad \gamma = \begin{pmatrix} 1 \\ 0 \\ 0 \\ 0 \\ 0 \\ 0 \end{pmatrix}.$$
+
+En particulier une légère étude de cet automate montre que la valeur de  $p_{2,2n}$  modulo 8 ne dépend que de la parité de la valuation dyadique,  $v_2(n)$ , et de la somme des bits de  $n$ ,  $s_2(n)$ , comme indiqué ci-après.
 
 | $s_2(n)$ | $v_2(n)$ | pair | impair |
 |----------|----------|------|--------|
@@ -4824,9 +4820,9 @@ Notre approche est fondée sur un théorème de factorisation qui amène à étu
 
 La complexité des suites mahlériennes exclut la possibilité de ramener systématiquement leur comportement à un petit nombre de formes asymptotiques classiques, comme pour les fonctions rationnelles, algébriques ou holonomes. Cependant nous décrivons un certain nombre de cadres typiques dans lesquels l'analyse asymptotique est réalisable et ces cas sont les plus importants dans les applications rencontrées jusqu'ici.
 
-## Chapitre 7
+# Chapitre 7
 
-# Asymptotique des suites mahlériennes
+## Asymptotique des suites mahlériennes
 
 Le but de ce chapitre est de présenter quelques idées générales utiles dans l'étude du comportement asymptotique des suites mahlériennes à valeurs complexes. En pratique nous aurons souvent affaire à des suites à valeurs rationnelles voire entières. Toute série mahlérienne est le quotient d'une série  $B$ -régulière et d'un produit infini et ce théorème de structure conduit à une classification un peu simpliste, mais qui permet d'attaquer le problème. En premier lieu sont donc les séries  $B$ -régulières, dont l'asymptotique a déjà donné lieu a de nombreux exemples dans la littérature. Leur traitement repose soit sur des méthodes élémentaires soit sur des techniques de la théorie analytique des nombres comme la formule de Perron. Les deux approches sont complémentaires et si notre préférence va clairement à la seconde qui fait espérer un traitement unifié, il n'en reste pas moins que les techniques élémentaires permettent de dégrossir le problème et de préparer l'application de techniques plus sophistiquées. Nous nous appesantissons sur deux points ; d'une part l'ordre de croissance des suites  $B$ -régulières et l'abscisse de convergence de la série de Dirichlet associée, d'autre part le prolongement méromorphe de cette série et la répartition de ses pôles. Ces quantités dépendent essentiellement des valeurs propres des matrices d'une représentation linéaire.
 
@@ -4928,9 +4924,7 @@ Remarquons d'abord qu'une suite régulière  $(u_n)$  vérifie  $u_n = O(n^\alph
 
 $$u(s) = \sum_{n=1}^{+\infty} \frac{u_n}{n^s}.$$
 
-Une technique utilisée systématiquement par Flajolet *et alii* [33, 34], dans l'étude de certaines sommes liées aux développements binaires et qui sont en fait des suites 2-régulières, consiste à
-
-invoquer la formule de Perron [8, 68] dans la version
+Une technique utilisée systématiquement par Flajolet *et alii* [33, 34], dans l'étude de certaines sommes liées aux développements binaires et qui sont en fait des suites 2-régulières, consiste à invoquer la formule de Perron [8, 68] dans la version
 
 $$\sum_{1 \leq k < n} \left(1 - \frac{k}{n}\right) v_k = \frac{1}{2i\pi} \int_{c-i\infty}^{c+i\infty} v(s) n^s \frac{ds}{s(s+1)}.$$
 
@@ -5068,9 +5062,7 @@ $$J_0 = \begin{pmatrix} 1 & 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 & 0 \\ 0 & 0 & 2 & 1 
 
 Pour chacune d'elles la valeur propre qui fournit le rayon spectral est 2 et il y a exactement un bloc de Jordan associé, qui est de taille 2. Ainsi la suite  $(T_n)$  a pour rayon spectral  $\rho = 2$  et pour ordre de multiplicité  $\tau = 2$ .
 
-Il faut faire ici une petite remarque technique. Dans la partie 2, nous avons considéré des suites  $B$ -régulières ( $u_n$ ) dont le premier terme  $u_0$  n'avait aucune raison d'être nul. Ici nous considérons la
-
-série de Dirichlet associée et donc la suite  $(v_n)$  définie par  $v_0 = 0$  et  $v_n = u_n$  si  $n \geq 1$ . Ce changement modifie *a priori* le rang, les valeurs propres, les multiplicités de celles-ci, mais certainement pas le comportement asymptotique. Or nous sommes en train de relier celui-ci et celles-là. Une discussion similaire à celle de la page 72, où nous comparions les opérateurs  $S_0$  et  $S'_0$ , montre que la suite  $(v_n)$  admet une représentation  $A'_0, A'_1, \dots, \lambda', \gamma'$ , avec
+Il faut faire ici une petite remarque technique. Dans la partie 2, nous avons considéré des suites  $B$ -régulières ( $u_n$ ) dont le premier terme  $u_0$  n'avait aucune raison d'être nul. Ici nous considérons la série de Dirichlet associée et donc la suite  $(v_n)$  définie par  $v_0 = 0$  et  $v_n = u_n$  si  $n \geq 1$ . Ce changement modifie *a priori* le rang, les valeurs propres, les multiplicités de celles-ci, mais certainement pas le comportement asymptotique. Or nous sommes en train de relier celui-ci et celles-là. Une discussion similaire à celle de la page 72, où nous comparions les opérateurs  $S_0$  et  $S'_0$ , montre que la suite  $(v_n)$  admet une représentation  $A'_0, A'_1, \dots, \lambda', \gamma'$ , avec
 
 $$A'_0 = \begin{pmatrix} A_0 & 0 \\ & 1 \end{pmatrix}, \quad A'_r = \begin{pmatrix} A_r & 0 \\ & 0 \end{pmatrix},$$
 
@@ -5100,9 +5092,7 @@ pour tout mot  $v$  qui n'est pas dans  $x_0^*$ .
 
 - - La suite  $(u_n)$  rentre dans le cas ordinaire si elle n'appartient pas au cas marginal.
 
-EXEMPLE 100 : Considérons le cas des suites nulles à partir d'un certain rang. En terme de série génératrice ordinaire, il s'agit des polynômes. Il est facile de constater qu'un polynôme  $f(z)$  de degré  $d$  est une série  $B$ -régulière de rang au moins  $\lambda(d) + 1$  [13, p. 114]. De plus les opérateurs de section d'indice non nul induisent sur le sous-espace stable par section engendré par  $f(z)$  des opérateurs nilpotents car  $S_r^{\lambda(d)+1} g(z) = 0$  pour
-
- $r \neq 0$  et  $g(z)$  polynôme de degré au plus  $d$ . Pour l'opérateur de section  $S_0$ , nous remarquons de la même façon que  $(S_0 - 1)S_0^{\lambda(d)}g(z) = 0$  si  $g(z)$  est un polynôme de degré au plus  $d$  car  $S_0^{\lambda(d)}g(z)$  est une constante. Ainsi la valeur propre 1 est simple et zéro est valeur propre de multiplicité  $\text{rg}(f) - 1$ .
+EXEMPLE 100 : Considérons le cas des suites nulles à partir d'un certain rang. En terme de série génératrice ordinaire, il s'agit des polynômes. Il est facile de constater qu'un polynôme  $f(z)$  de degré  $d$  est une série  $B$ -régulière de rang au moins  $\lambda(d) + 1$  [13, p. 114]. De plus les opérateurs de section d'indice non nul induisent sur le sous-espace stable par section engendré par  $f(z)$  des opérateurs nilpotents car  $S_r^{\lambda(d)+1} g(z) = 0$  pour $r \neq 0$  et  $g(z)$  polynôme de degré au plus  $d$ . Pour l'opérateur de section  $S_0$ , nous remarquons de la même façon que  $(S_0 - 1)S_0^{\lambda(d)}g(z) = 0$  si  $g(z)$  est un polynôme de degré au plus  $d$  car  $S_0^{\lambda(d)}g(z)$  est une constante. Ainsi la valeur propre 1 est simple et zéro est valeur propre de multiplicité  $\text{rg}(f) - 1$ .
 
 Le rayon spectral est donc 1 et la multiplicité  $\tau$  vaut 1, puisque la valeur propre 1 est simple. Si nous utilisons une représentation linéaire réduite  $A_0, A_1, \dots, \lambda, \gamma$ , la série  $f(z)$  correspond au vecteur colonne  $\gamma$  et la série 1 correspond à une constante près au vecteur colonne  $\kappa = A_0^{\lambda(d)}\gamma$ . Ce  $\kappa$  est donc un vecteur propre de  $A_0$  relatif à la valeur propre 1. Cependant toute application d'un opérateur de section  $S_r$  avec  $r$  non nul annule la série 1, ce qui fait que  $A_v\kappa = 0$  et *a fortiori*  $\lambda A_v\kappa = 0$  pour tout mot  $v$  qui n'est pas dans  $x_0^*$ . Ainsi les suites nulles à partir d'un certain rang entrent dans le cas hypermarginal.
 
@@ -5132,7 +5122,9 @@ $$|u_n| \geq C \rho^{\lambda(n)}.$$
 
 La démonstration est un peu technique et nous allons commencer par un exemple.
 
-FIGURE 7.2La suite définie par la représentation linéaire réduite
+FIGURE 7.2
+
+La suite définie par la représentation linéaire réduite
 
 $$A_0 = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 2 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}, \quad A_1 = \begin{pmatrix} 1 & 0 & 1 & 0 \\ 2 & 1 & 0 & 0 \\ -1 & 0 & 0 & 0 \\ -1 & 0 & 0 & 0 \end{pmatrix},$$
 
@@ -5282,7 +5274,7 @@ et il ne peut y avoir convergence que si ce dernier terme a pour limite 0, ce qu
 
 La minoration par 0, vient du fait que 1 est toujours valeur propre de la matrice  $A_0$ , avec les notations usuelles, ce qui garantit l'inégalité  $\rho(u) \geq 1$ .  $\square$ 
 
-EXEMPLE 105 : Si  $(u_n)$  est B-régulière, il en est de même de la suite  $(\alpha^{\lambda(n)} u_n)$ . On peut ainsi décaler l'abscisse de convergence de la série de Dirichlet associée de  $\log_B |\alpha|$ .
+EXEMPLE 105 : Si  $(u_n)$  est B-régulière, il en est de même de la suite  $(\alpha^{\lambda(n)}u_n)$ . On peut ainsi décaler l'abscisse de convergence de la série de Dirichlet associée de  $\log_B |\alpha|$ .
 
 La fonction  $\zeta$  de Riemann correspond à la suite de rang 2 définie par la représentation
 
@@ -5466,13 +5458,11 @@ Le cas modulaire porte sur des produits infinis
 
 $$\prod_{k \geq 0} \frac{1}{\phi(z^{B^k})},$$
 
-dans lequel le polynôme  $\phi(z)$  n'a comme racine que des nombres de module 1. Cependant nous avons vu au chapitre 6 qu'un tel produit est  $B$ -régulier, si les racines de  $\phi(z)$  sont toutes des
+dans lequel le polynôme  $\phi(z)$  n'a comme racine que des nombres de module 1. Cependant nous avons vu au chapitre 6 qu'un tel produit est  $B$ -régulier, si les racines de  $\phi(z)$  sont toutes des racines de l'unité dont l'ordre, au sens de la théorie des groupes, n'est pas premier avec  $B$ . Nous éliminons donc de telles racines et il reste deux types de racines; d'une part les racines de l'unité dont l'ordre est premier avec  $B$ , d'autre part les nombres de module 1, qui ne sont pas des racines de l'unité. Autrement dit le cas complémentaire se scinde en deux sous-cas, disons *commensurable* et *incommensurable* par référence aux arguments des racines de  $\phi(z)$ .
 
 FIGURE 7.3  
  Le comportement de la suite des coefficients du produit  
  $\prod_{k \geq 0} \frac{1}{1 - 6/5 z^{2^k} + z^{2.2^k}}$  laisse perplexe le petit asymptoticien.
-
-racines de l'unité dont l'ordre, au sens de la théorie des groupes, n'est pas premier avec  $B$ . Nous éliminons donc de telles racines et il reste deux types de racines; d'une part les racines de l'unité dont l'ordre est premier avec  $B$ , d'autre part les nombres de module 1, qui ne sont pas des racines de l'unité. Autrement dit le cas complémentaire se scinde en deux sous-cas, disons *commensurable* et *incommensurable* par référence aux arguments des racines de  $\phi(z)$ .
 
 Un exemple typique du cas commensurable est la fonction génératrice du nombre de partitions  $B$ -aires d'un entier
 
@@ -5785,9 +5775,7 @@ $$\Lambda_\alpha^*(s) = \frac{\Gamma(s)}{1 - 2^{-2s}} \left[ \sum_{n \geq 1} \fr
 
 EXEMPLE 114 : Avec  $a = 1$ ,  $B = 2$ ,  $\omega = -1$  et  $\alpha = 1$ , le calcul donne
 
-$$\Lambda_{-1}^*(s) = \Gamma(s) \left[ \sum_{n \geq 1} \frac{(-1)^n}{n^{s+1}} + \sum_{k \geq 1} 2^{-ks} \sum_{n \geq 1} \frac{1}{n^{s+1}} \right]$$
-
-$$\Lambda_{-1}^*(s) = \Gamma(s) \left[ 2^{-s} - 1 + \frac{2^{-s}}{1 - 2^{-s}} \right] \zeta(s + 1).$$
+$$\begin{aligned} \Lambda_{-1}^*(s) &= \Gamma(s) \left[ \sum_{n \geq 1} \frac{(-1)^n}{n^{s+1}} + \sum_{k \geq 1} 2^{-ks} \sum_{n \geq 1} \frac{1}{n^{s+1}} \right] \\ \Lambda_{-1}^*(s) &= \Gamma(s) \left[ 2^{-s} - 1 + \frac{2^{-s}}{1 - 2^{-s}} \right] \zeta(s + 1). \end{aligned}$$
 
 EXEMPLE 115 : Dans le cas  $B = 4$  et  $\ell = 0$ , nous obtenons, pour  $\alpha = 1$ ,
 
@@ -6093,7 +6081,7 @@ En effet la fonction  $\Lambda_\omega^*(s)$  est essentiellement une combinaison
 
 $$\frac{2}{(2\pi)^s} \Gamma(s)\zeta(s, h) = \frac{1}{\cos \pi s/2} \sum_{n \geq 1} \frac{\cos 2n\pi h}{n^{1-s}} + \frac{1}{\sin \pi s/2} \sum_{n \geq 1} \frac{\sin 2n\pi h}{n^{1-s}}$$
 
-en supposant  $\Re(s) < 0$  et  $s \notin \mathbf{Z}$  [69, pp. 36–37]. Il en résulte qu'avec  $s = -N-1/2 + iy$  et en utilisant
+en supposant  $\Re(s) < 0$  et  $s \notin \mathbf{Z}$  [69, pp. 36-37]. Il en résulte qu'avec  $s = -N-1/2 + iy$  et en utilisant
 
 $$\Gamma(s)\zeta(s+1, h) = \frac{1}{s} \Gamma(s+1)\zeta(s+1, h)$$
 
@@ -6272,13 +6260,13 @@ Les nombres  $\kappa$  et  $\lambda_\alpha$  sont définis par
 
 $$\kappa = -\frac{1}{2} + \frac{\ln a}{\ln B},$$
 
-$$\lambda_\alpha = \sum_{d|a, d \neq 1} \frac{\mu(d)}{d \varphi(d)} \sum_{0 \leq r < \varphi(d)} B^{-r} L_{\alpha^{B^{r_a/d}}}(1).$$
+$$\lambda_\alpha = \sum_{d|a, d \neq 1} \frac{\mu(d)}{d\varphi(d)} \sum_{0 \leq r < \varphi(d)} B^{-r} L_{\alpha^{B^{r_a/d}}}(1).$$
 
 Le terme constant  $A_\omega$  s'écrit
 
 $$A_\omega = T_\alpha(\ell) + \Sigma_\omega.$$
 
-Le terme  $T_\alpha(\ell)$  est un binôme du second degré en  $\ell$ , dont les coefficients ne dépendent que de  $\alpha$  et dont le coefficient dominant est  $\ln B / 2$ . Enfin
+Le terme  $T_\alpha(\ell)$  est un binôme du second degré en  $\ell$ , dont les coefficients ne dépendent que de  $\alpha$  et dont le coefficient dominant est  $\ln B/2$ . Enfin
 
 $$\Sigma_\omega = \sum_{d|a} \mu(a/d) \sigma_{\omega^d}(1).$$
 
@@ -6302,11 +6290,11 @@ $$\tilde{P}_\omega(t) = P_\omega(v),$$
 
 où  $P_\omega(v)$  est une fonction qui admet la période 1 et qui est analytique dans la bande
 
-$$|\Im \mathfrak{m}(v)| < \frac{\pi}{2 \varphi(a) \ln B}.$$
+$$|\Im \mathfrak{m}(v)| < \frac{\pi}{2\varphi(a) \ln B}.$$
 
 De plus elle est uniformément bornée dans les bandes
 
-$$\mathcal{B}_\epsilon : |\Im \mathfrak{m}(v)| < (1 - \epsilon) \frac{\pi}{2 \varphi(a) \ln B}$$
+$$\mathcal{B}_\epsilon : |\Im \mathfrak{m}(v)| < (1 - \epsilon) \frac{\pi}{2\varphi(a) \ln B}$$
 
 avec une borne qui est indépendante de  $\ell$ .
 
@@ -6338,7 +6326,7 @@ le terme logarithmique est
 
 $$D_\omega(t) = \frac{\ln^2 t}{2 \ln B} + \ln t \left( \ell + \kappa - \frac{\lambda_\alpha}{\ln B} \right).$$
 
-Enfin il y a un terme constant  $A_\omega$ . Il comporte en particulier une combinaison des  $a_{\omega^d}$  et il faut encore distinguer le cas  $d = a$ , qui fournit
+Enfin il y a un terme constant  $A_\omega$ . Il comporte en particulier une combinaison des  $a_{\omega d}$  et il faut encore distinguer le cas  $d = a$ , qui fournit
 
 $$\frac{\ln B}{12} + \ell(\ell - 1) \frac{\ln B}{2} - \frac{\gamma^2 - \frac{\pi^2}{6} + 2\gamma_1}{2 \ln B} + \sigma_{\omega^a}(1).$$
 
@@ -6678,7 +6666,7 @@ L'approximation utilise les sommes
 
 $$S_{N,\omega} = \sum_{j=1}^N \omega^j \psi\left(\frac{j}{N}\right)$$
 
-où  $\omega$  est une racine  $N$ -ième de l'unité et  $\psi$  est la dérivée logarithmique de la fonction  $\Gamma$ . Il est bien connu [71, p. 240] que
+où  $\omega$  est une racine  $N$ -ième de l'unité et  $\psi$  est la d dérivée logarithmique de la fonction  $\Gamma$ . Il est bien connu [71, p. 240] que
 
 $$S_{N,1} = -N(\ln N + \gamma)$$
 
@@ -6859,7 +6847,7 @@ C'est cette dernière formule que nous avons utilisée pour donner un équivalen
 
 # Au plaisir des yeux
 
-Nous avons rencontré de nombreuses suites mahlériennes, dont certaines ont été illustrées dans le cours du texte. Nous rassemblons dans ce chapitre quelques exemples, classiques ou inédits suivant les cas. Leur intérêt est d'abord de nous étonner par leur aspect inhabituel et ensuite de faire naître des questions naturelles.
+Nous avons rencontré de nombreuses suites mahlériennes, dont certaines onon été illustrées dans le cours du texte. Nous rassemblons dans ce chapitre quelques exemples, classiques ou inédits suivant les cas. Leur intérêt est d'abord de nous étonner par leur aspect inhabituel et ensuite de faire naître des questions naturelles.
 
 Pour ne pas alourdir l'expression nous n'avons pas toujours explicitement décrit les suites dont nous traçons les graphes. Cependant les titres de ceux-ci font facilement voir de quoi il s'agit car nous avons respecté la terminologie suivante. Le suffixe **normal** indique que l'on a normalisé la suite, généralement en la divisant par son comportement dominant. Le préfixe **sum** signifie que l'on a sommé une fois et *a contrario* le préfixe **diff** correspond à la suite des différences.
 
@@ -7045,7 +7033,7 @@ L'asymptotique est certainement la partie la plus prometteuse. D'abord il reste 
 - [57] NARKIEWICZ, W. *Elementary and analytic theory of algebraic numbers*. PWN—Polish Scientific Publishers, Warsaw, 1974. Monografie Matematyczne, Tom 57.
 - [58] NIELSEN, N. *Die Gammafunktion von Niels Nielsen*. Chelsea Publishing Company, New York, 1965. Reprinting of Handbuch der Theorie der Gammafunktion (1906) and Theorie der Integrallogaritmus und verwandter Transzendenten (1906).
 - [59] ODLYZKO, A. M., AND WILF, H. S. Functional iteration and the Josephus problem. *Glasgow Math. J.* **33**, 2 (1991), 235–240.
-- [60] PARENT, D. P. *Exercices de théorie des nombres*. Gauthier-Villars, Paris, 1978. Avec la collaboration de Daniel Barsky, Françoise Bertrandias, Gilles Christol, Annette Decomps, Hubert Delange, Jean-Marc Deshouillers, Khyra Gérardin, Jean Lagrange, Jean-Louis Nicolas, Martine Pathiaux, Gérard Rauzy and Michel Waldschmidt, Avec une préface de Ch. Pisot et un avant-propos de Jean-Louis Nicolas.
+- [60] PARENT, D. P. *Exercices de théorie des nombres*. Gauthier-Villars, Paris, 1978. Avec la collaboration de Daniel Barsky, Françoise Bertrandias, Gilles Christol, Annette Decomps, Hubert Delange, Jean-Marc Deshouillers, Khyra Gérardin, Jean Lagrange, Jean-Louis Nicolas, Martine Pathiaux, Gérard Rauzy and Michel Waldschmidt, Avec une preface de Ch. Pisot et un avant-propos de Jean-Louis Nicolas.
 - [61] RÉGNIER, M. Enumeration of bordered words. The language of the laughing cow. *RAIRO Inform. Théor. Appl.* **26**, 4 (1992), 303–317.
 - [62] REUTENAUER, C. Séries rationnelles et algèbres syntactiques. Master's thesis, Université Pierre et Marie Curie (Paris VI), 1980.
 - [63] SALOMAA, A., AND SOITTOLA, M. *Automata-theoretic aspects of formal power series*. Springer-Verlag, New York, 1978. Texts and Monographs in Computer Science.

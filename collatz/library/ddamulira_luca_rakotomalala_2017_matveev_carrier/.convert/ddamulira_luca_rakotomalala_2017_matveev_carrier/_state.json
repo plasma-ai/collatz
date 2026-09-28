@@ -12,18 +12,18 @@
   "source": {
     "name": "ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf",
     "size": 145455,
-    "mtime_ns": 1790154592584450811,
+    "mtime_ns": 1790582607203204071,
     "pages": 9,
     "sha256": "9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2a94c3e4e3051230ce7b1ca1d569e900f6f522587452de0a0f5ab199f6f13eae",
+      "stamp": "8be21139721d8b4044c64ae65f74ff99dafe341e748f5edbf6af5b9ca79e9ded",
       "sha256": "720da7c99629a9c822a86225a591cb35fa6516bbe1077f7cdd6315ecbd8aae0e"
     },
     "tex": {
-      "stamp": "a281fa00255637bce2ff4f58f47a3396bd0640ea69388076806168b2bfdc3b96",
+      "stamp": "331348bfb697f155665380a44007d5b2b964ae9c9ae9522192b33e1e14585b0b",
       "sha256": "0fa5f9252ace325ec8447a46be0b60a7103856310537f8a4495e9188a0355e9e"
     }
   },

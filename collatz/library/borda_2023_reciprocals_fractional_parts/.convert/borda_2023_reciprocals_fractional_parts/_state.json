@@ -12,18 +12,18 @@
   "source": {
     "name": "borda_2023_reciprocals_fractional_parts.pdf",
     "size": 193288,
-    "mtime_ns": 1790154592552906173,
+    "mtime_ns": 1790582607065570642,
     "pages": 13,
     "sha256": "b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "77f2b7b74e99b9279416c958f50a043ba3a483d68078b151cd9aa3138e3f58c3",
+      "stamp": "da28cacbee4cc223d42cc302292421c110337c78e215b17a25fdbd440edea883",
       "sha256": "363b9418f6050cbc0862f96df5698c71780bc839d1f205fe319c8b2175a34fbe"
     },
     "tex": {
-      "stamp": "29d3bb90029abb3f8cf5ee688b3e86304a5cb224d093e3a9235551e4d20d52f3",
+      "stamp": "f0d2e3778f00c5e5c1e2324b411cdc6ba18217e5f0d285e87524912c67813154",
       "sha256": "76f4648025fad05615164c6760c2ae7b3c0f721c93749b1fb1fdbd3c19d13a07"
     }
   },

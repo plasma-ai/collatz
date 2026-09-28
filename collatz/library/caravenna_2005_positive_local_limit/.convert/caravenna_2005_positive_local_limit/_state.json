@@ -12,18 +12,18 @@
   "source": {
     "name": "caravenna_2005_positive_local_limit.pdf",
     "size": 285803,
-    "mtime_ns": 1790154592567372713,
+    "mtime_ns": 1790582607147166204,
     "pages": 20,
     "sha256": "9ce23a5eb1b9328a2d96309acd1c4c34e3d3806e93950450d9593a112d7e7b6d",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "9b2c0fd2af422e91ebae304548783c88936d93309d076fce533d0e046913aa03",
+      "stamp": "57680f83aa5c1747a6547062dc8341d1972d158ac7c1798c07faef620417b255",
       "sha256": "c88a08ee7a3168b459dc2b2aa09fa1aa5dcdc198698fa8d8f41a1e681a435f9d"
     },
     "tex": {
-      "stamp": "455a434fbeb7c7bb307aa1846602d72bc8a5733fec7c0dfb24ca51e7b5aab564",
+      "stamp": "a5026c3e6594496d741c009b793b005db425e75ba864c87942055edcdc19b85e",
       "sha256": "b1287e451c1a5f7c515672a0b74c296c5673a0bd8f5dd287eca9ee01c6cdc762"
     }
   },

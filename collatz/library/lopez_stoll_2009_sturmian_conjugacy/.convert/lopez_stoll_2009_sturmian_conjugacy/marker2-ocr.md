@@ -66,9 +66,7 @@ $$\begin{aligned} &\text{for } x, y \in \mathbb{A}^{\mathbb{N}_0}, \quad d(x, y)
 
 and the convention that  $d(x, y) := 0$  if and only if  $x = y$ . With this metric (essentially the same as the metric of  $\mathbb{Z}_2$ )  $\mathbb{A}^{\mathbb{N}_0}$  is a compact and complete topological space (Lothaire [8], Chapter 1).
 
-Note that  $\mathbb{A}^{\mathbb{N}_0}$  and  $\mathbb{Z}_2$  are homeomorphic spaces: both are homeomorphic to the Cantor space. A sequence of words in  $\mathbb{A}^{\mathbb{N}_0}$  converges to a limit  $x \in \mathbb{A}^{\mathbb{N}_0}$  if and only if the corresponding sequence of 2-adic integers converges to  $y \in \mathbb{Z}_2$ , and such that  $y$  is the 2-adic integer corresponding to the word  $x$ . This fact simplifies the redaction and the notation: If our interest is the digits structure of an  $x \in \mathbb{Z}_2$ , we use the language
-
-of words. We even use the same symbols for words and 2-adic integers when there is no confusion in the context.
+Note that  $\mathbb{A}^{\mathbb{N}_0}$  and  $\mathbb{Z}_2$  are homeomorphic spaces: both are homeomorphic to the Cantor space. A sequence of words in  $\mathbb{A}^{\mathbb{N}_0}$  converges to a limit  $x \in \mathbb{A}^{\mathbb{N}_0}$  if and only if the corresponding sequence of 2-adic integers converges to  $y \in \mathbb{Z}_2$ , and such that  $y$  is the 2-adic integer corresponding to the word  $x$ . This fact simplifies the redaction and the notation: If our interest is the digits structure of an  $x \in \mathbb{Z}_2$ , we use the language of words. We even use the same symbols for words and 2-adic integers when there is no confusion in the context.
 
 Let  $\mathbb{Q}_{\text{odd}}^1$  denote the ring of rational numbers, having an odd denominator in reduced fraction form. We know that  $\mathbb{Q}_{\text{odd}}$  is isomorphic to the subring  $\mathbb{Q}_2 \subset \mathbb{Z}_2$  of eventually periodic 2-adic integers (i.e., their word of digits is eventually periodic). This isomorphism enables us to do arithmetic within  $\mathbb{Q}_{\text{odd}}$  instead of struggling with the cumbersome elements of  $\mathbb{Q}_2$ . We take care that no fractions with even denominator arise. The elements  $a/b \in \mathbb{Q}_{\text{odd}}$  (and also  $a/b \in \mathbb{Q}$ ) have a 2-adic norm given by
 
@@ -76,7 +74,7 @@ $$\left| \frac{a}{b} \right|_2 := 2^{-\text{val}_2(\frac{a}{b})} \text{ where } 
 
 If the parity vector (6) of some  $x \in \mathbb{Z}_2$  is an eventually periodic infinite word  $v$ , then  $x = \Phi(v)$  is also eventually periodic. This follows from (2) by computing the corresponding geometric series. Thus  $\Phi(\mathbb{Q}_{\text{odd}}) \subset \mathbb{Q}_{\text{odd}}$ . The periodicity conjecture, concerning the famous  $3x + 1$  problem, states that  $\Phi(\mathbb{Q}_{\text{odd}}) = \mathbb{Q}_{\text{odd}}$  (Bernstein, Lagarias [2]). If this conjecture is true,  $\Phi$  maps each aperiodic parity vector  $v$  onto an aperiodic 2-adic integer:  $\Phi(v) \notin \mathbb{Q}_{\text{odd}}$ .
 
-The “nicest” aperiodic infinite words are the Sturmian words: infinite words over the alphabet  $\{0, 1\}$  which have exactly  $(n+1)$  different *factors*<sup>2</sup> of length  $n$  for each  $n \geq 0$ . Indeed, Sturmian words are aperiodic infinite words of minimal complexity (see [8]). They can even be described explicitly in arithmetic form, known as lower and upper mechanical words (see [8]):
+The “nicest” aperiodic infinite words are the Sturmian words: infinite words over the alphabet  $\{0, 1\}$  which have exactly  $(n+1)$  different *factors*[^2] of length  $n$  for each  $n \geq 0$ . Indeed, Sturmian words are aperiodic infinite words of minimal complexity (see [8]). They can even be described explicitly in arithmetic form, known as lower and upper mechanical words (see [8]):
 
 $$\lfloor (j+1)\alpha + \rho \rfloor - \lfloor j\alpha + \rho \rfloor \quad \text{or} \quad \lceil (j+1)\alpha + \rho \rceil - \lceil j\alpha + \rho \rceil \quad \text{for } j = 0, 1, 2, \dots$$
 
@@ -95,8 +93,6 @@ Let  $\alpha = [0; a_1, a_2, \dots]$  be the simple continued fraction expansion
 $$\alpha = \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + \dots}}}$$
 
 <sup>1</sup>Monks, Yazinski [9]. Halbeisen, Hungerbühler [5] use  $\mathbb{Q}[(2)]$ .
-
-<sup>2</sup>A finite word  $w = w_0 w_1 \dots w_{n-1}$  is a factor of an infinite word  $v$  if  $w = v_i v_{i+1} \dots v_{i+n-1}$  for some integer  $i$ .
 
 and convergents  $(p_k/q_k)_{k \geq 0}$  defined by
 
@@ -134,9 +130,7 @@ $$\begin{aligned} B_0 &= 3, \\ B_1 &= -1, & A_1 &= 2^{q_1} = 2^{a_1}, \\ B_{k+1}
 
 $$\begin{aligned} -\frac{1}{\Phi(1c_{(1/\gamma)})} &= -\frac{1}{\sum_i \frac{2^{\lfloor i\gamma \rfloor}}{3^{1+i}}} \\ &= 3 + \frac{2^{F_1}}{2^{F_2}} \\ &\quad -1 + \frac{2^{F_3}}{3^{F_0+1} + \frac{2^{F_4}}{3^{F_1-1} + \frac{2^{F_5}}{3^{F_2+1} + \frac{2^{F_6}}{3^{F_3-1} + \frac{2^{F_7}}{3^{F_4+1} + \dots}}}} \end{aligned}$$
 
-This expansion is a new member of the family of remarkable sequences related to the golden ratio, but now in the 2-adic world. For instance, there is the famous expansion of the Rabbit Constant  $\sum_{i=1}^\infty \frac{1}{2^{\lfloor i\gamma \rfloor}} = [0; 2^{F_0}, 2^{F_1}, 2^{F_2}, 2^{F_3}, \dots] = 0.70980344\dots$  (Davison [4]). Our expansion converges in  $\mathbb{Z}_2$  but diverges in  $\mathbb{R}$ . However, the divergence is acceptable: it diverges by oscillation between two distinct irrational limit points  $\zeta$  and  $(\zeta - 1/6)$ ; the odd convergents approach  $\zeta = 10.37012714\dots$  and the even approach  $(\zeta - 1/6)$ . Defining a new map  $\Phi^*$  which is dual to  $\Phi$ , we get the following expansion, convergent in  $\mathbb{R}$ , which proves the irra-
-
-tionality of  $\zeta$  (relation (23)).
+This expansion is a new member of the family of remarkable sequences related to the golden ratio, but now in the 2-adic world. For instance, there is the famous expansion of the Rabbit Constant  $\sum_{i=1}^\infty \frac{1}{2^{\lfloor i\gamma \rfloor}} = [0; 2^{F_0}, 2^{F_1}, 2^{F_2}, 2^{F_3}, \dots] = 0.70980344\dots$  (Davison [4]). Our expansion converges in  $\mathbb{Z}_2$  but diverges in  $\mathbb{R}$ . However, the divergence is acceptable: it diverges by oscillation between two distinct irrational limit points  $\zeta$  and  $(\zeta - 1/6)$ ; the odd convergents approach  $\zeta = 10.37012714\dots$  and the even approach  $(\zeta - 1/6)$ . Defining a new map  $\Phi^*$  which is dual to  $\Phi$ , we get the following expansion, convergent in  $\mathbb{R}$ , which proves the irrationality of  $\zeta$  (relation (23)).
 
 $$\begin{aligned}\Phi_{\mathbb{R}}^*(1c_{(1/\gamma)}) &= \zeta \\ &= \frac{-3^{F_0}}{2^{F_0+1} + \frac{-3^{F_1}}{2^{F_1-1} + \frac{3^{F_2}}{2^{F_2+1} + \frac{3^{F_3}}{2^{F_3-1} + \frac{3^{F_4}}{2^{F_4+1} + \frac{3^{F_5}}{2^{F_5-1} + \frac{3^{F_6}}{2^{F_6+1} + \dots}}}}}{2^{F_5-1} + \frac{3^{F_6}}{2^{F_5-1} + \frac{3^{F_6}}{2^{F_6+1} + \dots}}}}\end{aligned}$$
 
@@ -158,9 +152,9 @@ $$(B_k)_{k=0}^\infty = (3, -1, 3, 1, 5066549580791889, 3, \dots),$$
 
 0000000000000000000000000000100000000000000000000000000
 
-0000000000000000000000010000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000
 
-0000000000000000000000010000000000000000000000000000000000
+0000000000000000000000010000000000000000000000000001000
 
 00000000000000,
 
@@ -172,31 +166,41 @@ $$(B_k)_{k=0}^\infty = (3, -1, 3, 1, 5066549580791889, 3, \dots),$$
 
 001110100010001000010111111111010011001010001100110
 
-11011100100000,
+110111001100000,
 
  $D(5) = 215.$ 
 
-Example 5.
+**Example 5.**
+$$\begin{aligned}
+\alpha &= \frac{\pi}{6} = [0; 1, 1, 10, 10, 1, 1, 1, \dots] = 0.5235 \cdots , \\
+(p_k/q_k)_{k=0}^{\infty} &= (0, 1, 1/2, 11/21, 111/212, 122/233, 233/445, 355/678, \dots); \\
+(A_k)_{k=1}^{\infty} &= (2, 2, 1048576, 1645504557321206042154969182557350504982 \\
+&\quad\quad\quad\quad 735865633579863348609024, \dots), \\
+(B_k)_{k=0}^{\infty} &= (3, -1, 3, 989527, 7713282525627257030267828369842165309 \\
+&\quad\quad\quad\quad 767865841972358429555, 59049, \dots), \\
+1c_{\alpha} &= 110101010101010101010101010101010101010101010101010101 \\
+&\quad\quad\quad\quad 0101010101010101010101010101010101010101010101010101 \\
+&\quad\quad\quad\quad 01010110101, \\
+\Phi(1c_{\alpha}) &= 1101010101010101010101011001100110101100100010001100 \\
+&\quad\quad\quad\quad 01011000011011111110100111001100110010011101111100 \\
+&\quad\quad\quad\quad 11100100000, \\
+D(5) &= 111.
+\end{aligned}$$
 
-| $\alpha =$                 | $\frac{\pi}{6} = [0; 1, 1, 10, 10, 1, 1, 1, \dots] = 0.5235 \cdots$ ,                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| $(p_k/q_k)_{k=0}^\infty =$ | $(0, 1, 1/2, 11/21, 111/212, 122/233, 233/445, 355/678, \dots);$                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| $(A_k)_{k=1}^\infty =$     | $(2, 2, 1048576, 16455045557212060241549691852557350504982$<br><p style="text-align: center;"><b>7358656335759863348609024, ...),</b></p> <p><math>(B_k)_{k=0}^\infty =</math> <math>(3, -1, 3, 989527, 7713282525627272570302678283698842165309</math><br/> <p style="text-align: center;"><b>767865841972358429555, 59049, ...),</b></p> <p><math>1c_\alpha =</math> <math>11010101010101010101010101010101010101010101010101010101010101</math><br/> <math>0101010101010101101010101010101010101010101010101010101010101</math><br/> <math>01010110101,</math></p> <p><math>\Phi(1c_\alpha) =</math> <math>110101010101010101010110011001101011001000100100011100</math><br/> <math>0101100001101111111010011100110011001101001011101111100</math><br/> <math>11100100000,</math></p> <p><math>D(5) =</math> <math>111.</math></p></p> |
-
-Example 6.
-
-| $\alpha =$                   | $\frac{1}{\ln(3)} = [0; 1, 10, 7, 9, 2, 2, \dots] = 0.9102 \cdots$ , |
-|------------------------------|----------------------------------------------------------------------|
-| $(p_k/q_k)_{k=0}^{\infty} =$ | $(0, 1, 10/11, 71/78, 649/713, 1369/1504, 3387/3721, \dots);$        |
-| $(A_k)_{k=1}^{\infty} =$     | $(2, 1024, 151115727451828646838272, \dots),$                        |
-| $(B_k)_{k=0}^{\infty} =$     | $(3, -1, 174075, 439142384316463758422990358577, \dots),$            |
-| $1c_{\alpha} =$              | 111111111110111111111101111111111110111111111111011111111111111      |
-|                              | 111110111111111111101111111111110111111111111011111111111            |
-|                              | 01111111111101111111111011111111111110,                              |
-| $\Phi(1c_{\alpha}) =$        | 11111111111001100110001001111110100110001100110011100111001          |
-|                              | 001001010110010001001010100011110000011100111111100                  |
-|                              | 1011000011010010011010010100101011,                                  |
-| $D(5) =$                     | 134.                                                                 |
+**Example 6.**
+$$\begin{aligned}
+\alpha &= \frac{1}{\ln(3)} = [0; 1, 10, 7, 9, 2, 2, \dots] = 0.9102 \cdots , \\
+(p_k/q_k)_{k=0}^{\infty} &= (0, 1, 10/11, 71/78, 649/713, 1369/1504, 3387/3721, \dots); \\
+(A_k)_{k=1}^{\infty} &= (2, 1024, 151115727451828646838272, \dots), \\
+(B_k)_{k=0}^{\infty} &= (3, -1, 174075, 43914238431643758422900358577, \dots), \\
+1c_{\alpha} &= 11111111111011111111111111111111111111111111111111111111111 \\
+&\quad\quad\quad\quad 111110111111111111111111111111111111111111111111111111111 \\
+&\quad\quad\quad\quad 0111111111110111111111111111111111111110, \\
+\Phi(1c_{\alpha}) &= 11111111111001100110001001111110011001100110011100 \\
+&\quad\quad\quad\quad 001000101011100100001001010011110000011100111111100 \\
+&\quad\quad\quad\quad 1011100001101001001101001001100111011, \\
+D(5) &= 134.
+\end{aligned}$$
 
 **Example 7.**
 $$\begin{aligned}
@@ -230,48 +234,42 @@ $$\begin{aligned}
  D(5) &= 99.
  \end{aligned}$$
 
-Example 9.
+**Example 9.**
 
-$$\alpha = \ln(2) = [0; 1, 2, 3, 1, 6, 3, 1, 1, 2, \dots] = 0.6931 \cdots,$$
-
-$$(p_k/q_k)_{k=0}^\infty = (0, 1, 2/3, 7/10, 9/13, 61/88, 192/277, 253/365, 445/642, 1143/1649, \dots);$$
-
-$$(A_k)_{k=1}^\infty = (2, 4, 512, 1024, 302231545903657293676544, \dots),$$
-
-$$(B_k)_{k=0}^\infty = (3, -1, 15, 217, 27, 3669900926341609724758875, \dots),$$
-
-| $1c_{\alpha} =$ | 11 010 1101101110110110110101101101101101101101110110110110110110 |
-|-----------------|-------------------------------------------------------------------|
-|                 | 11 010 1101101011011010101101011011011010110110110110110110110    |
-|                 | 101101101010110110101101101011011011010110110110110110110         |
-|                 | 101101101011011011010110110101101101011011011010110110            |
-|                 | 111011011010110110110101101101011                                 |
-
-| <span><span> </span><span> </span></span> <span>?</span> <b><span>Fletch</span></b> <span><span> </span>•<span> </span></span>                                                                                                          | <span><span> </span><span> </span></span> <span>?</span> <b><span>Fletch</span></b> <span><span> </span>•<span> </span></span> | <span><span> </span><span> </span></span> <span>?</span> <b><span>Fletch</span></b> <span><span> </span>•<span> </span></span> | <span><span> </span><span> </span></span> <span>?</span> <b><span>Fletch</span></b> <span><span> </span>•<span> </span></span> | <span><span> </span><span> </span></span> <span>?</span> <b><span>Fletch</span></b> <span><span> </span>•<span> </span></span> | <span><span> </span><span> </span></span> <span>?</span> <b><span>Fletch</span></b> <span><span> </span>•<span> </span></span> |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| <div><div><div><div><div><div><span></span></div></div></div><div><div><div><span></span></div><div><span></span></div></div></div><div><div><div><span></span></div><div><span></span></div></div></div></div></div></div> <div></div> |                                                                                                                                |                                                                                                                                |                                                                                                                                |                                                                                                                                |                                                                                                                                |
-
- $D(5) = 178.$ 
+$$\begin{aligned}
+\alpha &= \ln(2) = [0; 1, 2, 3, 1, 6, 3, 1, 1, 2, \dots] = 0.6931 \cdots , \\
+(p_k/q_k)_{k=0}^{\infty} &= (0, 1, 2/3, 7/10, 9/13, 61/88, 192/277, 253/365, \\
+&\quad 445/642, 1143/1649, \dots); \\
+(A_k)_{k=1}^{\infty} &= (2, 4, 512, 1024, 302231454903657293676544, \dots), \\
+(B_k)_{k=0}^{\infty} &= (3, -1, 15, 217, 27, 3669900926341609724758875, \dots), \\
+1c_\alpha &= 1110110110110110110110110110110110110110110110110110110110\\
+&\quad 110110110110110110110110110110110110110110110110110\\
+&\quad 10110110110110110110110110110110110110110110110110110\\
+&\quad 1110110110110110110110110110110110110110110110110110110\\
+\Phi(1c_\alpha) &= 11100101010110100001010000011110000011001100011\\
+&\quad 10010001101001000100101001110101100110100111001100000\\
+&\quad 10000010010011111111001101001000111000000100011001\\
+&\quad 1101110101001110100000110110, \\
+D(5) &= 178.
+\end{aligned}$$
 
 Here are some additional values of the function  $D(n)$ :
 
-| <span> </span> | <span> </span> $\frac{\ln(3)}{2}$ <span> </span> | <span> </span> $\frac{\pi}{6}$ <span> </span> | <span> </span> $\frac{1}{\ln(3)}$ <span> </span> | <span> </span> $\frac{\pi}{1+\sqrt{5}}$ <span> </span> | <span> </span> $\frac{\ln(2)}{\ln(3)}$ <span> </span> |           |
-|----------------|--------------------------------------------------|-----------------------------------------------|--------------------------------------------------|--------------------------------------------------------|-------------------------------------------------------|-----------|
-| <span> </span> | 0.0406...                                        | 0.5235...                                     | 0.9102...                                        | 0.6180...                                              | 0.6309...                                             | 0.6931... |
-| 1              | 2                                                | 3                                             | 12                                               | 3                                                      | 4                                                     |           |
-| 2              | 28                                               | 25                                            | 14                                               | 13                                                     | 6                                                     |           |
-| 3              | 30                                               | 48                                            | 32                                               | 17                                                     | 19                                                    |           |
-| 4              | 65                                               | 66                                            | 86                                               | 45                                                     | 42                                                    |           |
-| 5              | 215                                              | 111                                           | 134                                              | 106                                                    | 99                                                    |           |
-| 6              | 252                                              | 335                                           | 263                                              | 211                                                    | 404                                                   |           |
-| 7              | 715                                              | 629                                           | 896                                              | 909                                                    | 614                                                   |           |
-| 8              | 1105                                             | 1615                                          | 1832                                             | 1644                                                   | 1579                                                  |           |
+| $n$ | $\frac{\ln(3)}{27}$ | $\frac{\pi}{6}$ | $\frac{1}{\ln(3)}$ | $\frac{2}{1+\sqrt{5}}$ | $\frac{\ln(2)}{\ln(3)}$ | $\ln(2)$  |
+|-----|---------------------|-----------------|--------------------|------------------------|-------------------------|-----------|
+|     | 0.0406...           | 0.5235...       | 0.9102...          | 0.6180...              | 0.6309...               | 0.6931... |
+| 1   | 2                   | 3               | 12                 | 3                      | 3                       | 4         |
+| 2   | 28                  | 25              | 14                 | 13                     | 17                      | 6         |
+| 3   | 30                  | 48              | 32                 | 17                     | 43                      | 19        |
+| 4   | 65                  | 66              | 86                 | 55                     | 47                      | 42        |
+| 5   | 215                 | 111             | 134                | 106                    | 99                      | 178       |
+| 6   | 252                 | 335             | 263                | 211                    | 304                     | 448       |
+| 7   | 715                 | 629             | 896                | 909                    | 614                     | 553       |
+| 8   | 1105                | 1615            | 1832               | 1644                   | 1579                    | 1806      |
 
-### 3. Proofs of Theorem 1 and Corollary 2
+**3. Proofs of Theorem 1 and Corollary 2**
 
-In this section, if not otherwise stated,  $p/q$  denotes any rational number in reduced fraction form with  $0 < p/q \leq 1$  (the denominator can be even),  $\alpha$  denotes any irrational number with  $0 < \alpha < 1$ , and  $p_k/q_k$  are its convergents. We denote by  $\mathbb{A}^*$  the set of finite words over  $\mathbb{A}$ , by  $\varepsilon$  the empty word, by  $\ell(w)$  the length of the word  $w$ , and by  $h(w)$  its height, i.e., the number of 1's in  $w$ . A word (finite or infinite) is
-
-called *balanced* if the height of any two factors of the same length differ by at most 1. Sturmian words are aperiodic, balanced, infinite words (see [8]).
+In this section, if not otherwise stated,  $p/q$  denotes any rational number in reduced fraction form with  $0 < p/q \leq 1$  (the denominator can be even),  $\alpha$  denotes any irrational number with  $0 < \alpha < 1$ , and  $p_k/q_k$  are its convergents. We denote by  $\mathbb{A}^*$  the set of finite words over  $\mathbb{A}$ , by  $\varepsilon$  the empty word, by  $\ell(w)$  the length of the word  $w$ , and by  $h(w)$  its height, i.e., the number of 1's in  $w$ . A word (finite or infinite) is called *balanced* if the height of any two factors of the same length differ by at most 1. Sturmian words are aperiodic, balanced, infinite words (see [8]).
 
 **Definition 10.** Let  $M_2$  denote the set of the 2-adic integers having a rational or irrational upper mechanical word as digits structure:
 
@@ -315,15 +313,15 @@ $$\varphi(uv) = 3^{h(v)} \varphi(u) + 2^{\ell(u)} \varphi(v). \quad (8)$$
 
 **Lemma 14.** For all  $m_{p/q} \in M_2$ ,
 
-$$\Phi(m_{p/q}) = \frac{\varphi(\overline{m}_{p/q})}{2^q - 3^p}. \quad (8)$$
+$$\Phi(m_{p/q}) = \frac{\varphi(\overline{m}_{p/q})}{2^q - 3^p}. \quad \text{.}^3$$
 
 *Proof.* Apply Lemma 12 and (7). □
 
 Clearly  $\Phi(m_{p/q}) \in \mathbb{Q}_{\text{odd}}$ .
 
-It is a main fact in the theory of words that the Christoffel words  $\overline{m}_{p/q_k}$  ( $p_k/q_k$ ) are the convergents of  $\alpha$ ) converge to the word  $1c_\alpha$ :
+It is a main fact in the theory of words that the Christoffel words  $\overline{m}_{p_k/q_k}$  ( $p_k/q_k$  are the convergents of  $\alpha$ ) converge to the word  $1c_\alpha$ :
 
-**Lemma 15.** Let  $v_k := \overline{m}_{p_k/q_k}$  for  $k \geq 2$  and  $v_0 := 0$ ,  $v_1 := 1(0)^{a_1-1}$ . <sup>4</sup>
+**Lemma 15.** Let  $v_k := \overline{m}_{p_k/q_k}$  for  $k \geq 2$  and  $v_0 := 0$ ,  $v_1 := 1(0)^{a_1-1}$ . [^4]
 
 Then  $m_\alpha = 1c_\alpha = \lim_{k \rightarrow \infty} v_k$ . In addition, for  $k \geq 1$ ,
 
@@ -338,8 +336,6 @@ The following function  $g$  has its origin in a devil's staircase (see Section 
 ---
 
 <sup>3</sup>It is easy to prove that  $\varphi(\overline{m}_{p/q})$  is the same quantity as  $M_{\ell,n}$  in [5], Corollary 1 (with  $\ell = q, n = p$ ).
-
-<sup>4</sup> $(0)^{a_1-1}$  means  $(a_1 - 1)$  times 0.
 
 **Definition 16.** (The function “right-gap”). Let  $g := \mathbb{Q} \cap [0, 1] \rightarrow \mathbb{Q}_{odd}$  be defined by
 
@@ -389,7 +385,7 @@ Then
 
 $$\begin{aligned} P_{k+1} &= 3\varphi(v_{k+1}) - 2^{q_{k+1}-1} \\ &= 3 \cdot 3^{p_{k-1}} c_k \varphi(v_k) + 2^{q_k a_{k+1}} (3\varphi(v_{k-1}) - 2^{q_{k-1}-1}). \end{aligned}$$
 
-(d) Let  $k$  be even. The word  $z_k$  in  $v_k = 1z_k 0$  is *central* and, by (Proposition 2.2.15, Lothaire [8]), the words  $s_k := z_k 10$  and  $s'_k = z_k 01$  are *standard words*. The standard sequence is defined by  $s_{-1} := 1$ ,  $s_0 := 0$  and  $s_n = s_{n-1}^{t_n} s_{n-2}$  for  $n \geq 1$  (Lothaire [8]), where  $\alpha = [0; 1+t_1, t_2, \dots]$  is the continued fraction expansion.<sup>5</sup> For  $k$  even, there are the bijections
+(d) Let  $k$  be even. The word  $z_k$  in  $v_k = 1z_k 0$  is *central* and, by (Proposition 2.2.15, Lothaire [8]), the words  $s_k := z_k 10$  and  $s'_k = z_k 01$  are *standard words*. The standard sequence is defined by  $s_{-1} := 1$ ,  $s_0 := 0$  and  $s_n = s_{n-1}^{t_n} s_{n-2}$  for  $n \geq 1$  (Lothaire [8]), where  $\alpha = [0; 1+t_1, t_2, \dots]$  is the continued fraction expansion.[^5] For  $k$  even, there are the bijections
 
 $$\begin{aligned} v_k = 1z_k 0 &\longleftrightarrow s_k = z_k 10, \\ v_{k+1} = 1z_{k+1} 0 &\longleftrightarrow s_{k+1} = z_{k+1} 01. \end{aligned}$$
 
@@ -412,8 +408,6 @@ $$\begin{aligned} P_{k+1} &= 3^{p_{k-1}-1} c_k (3\varphi(v_k) + 2^{q_k-1}) + 2^{
 Using the obvious identity  $3^{p_{k-1}-1} c_k 2^{q_k-1} = 3^{p_{k-1}-1} c_k 2^{q_k} - 3^{p_{k-1}-1} c_k 2^{q_k-1}$ , we get  $P_{k+1} = 3^{p_{k-1}-1} c_k (3\varphi(v_k) - 2^{q_k-1}) + 2^{q_{k+1}-q_{k-1}} \varphi(v_{k-1}) = 3^{(-1)^{k+1}} 3^{p_{k-1}} c_k P_k + 2^{q_{k+1}-q_{k-1}} P_{k-1}$ .  $\square$ 
 
 ---
-
-<sup>5</sup>We use  $t_n$  instead of  $d_n$ 
 
 For  $k \geq 1$ , let
 
@@ -475,7 +469,7 @@ $$\text{if } \frac{p'}{q'} > \frac{p}{q}, \text{ then } f\left(\frac{p'}{q'}\rig
 
 *Proof.* Fix  $\frac{p}{q}$ . We choose a Farey sequence of any order  $N \geq q$  and suppose that  $\frac{p}{q}$  and  $\frac{p'}{q'}$  are a Farey pair:  $\frac{p'}{q'}$  is the right neighbor of  $\frac{p}{q}$ . Hence,  $pq' - p'q = -1$ . By (2) and Lemma 11, we have
 
-$$\begin{aligned} f\left(\frac{p}{q}\right) &= -\sum_{i=0}^{\infty} \frac{1}{3^{1+i}} 2^{\lfloor i \frac{q}{p} \rfloor} = -\sum_{j=1}^{\infty} \frac{1}{3^{1+jp}} 2^{jq} - \sum_{i \neq jp} \frac{1}{3^{1+i}} 2^{\lfloor i \frac{q}{p} \rfloor}. \\ f\left(\frac{p'}{q'}\right) &= -\sum_{j=1}^{\infty} \frac{1}{3^{1+jp}} 2^{\lfloor jp \cdot \frac{q'}{p'} \rfloor} - \sum_{i \neq jp} \frac{1}{3^{1+i}} 2^{\lfloor i \frac{q'}{p'} \rfloor}. \end{aligned}$$
+$$\begin{aligned} f\left(\frac{p}{q}\right) &= -\sum_{i=0}^{\infty} \frac{1}{3^{1+i}} 2^{\lfloor \frac{i}{p} \rfloor} = -\sum_{j=1}^{\infty} \frac{1}{3^{1+jp}} 2^{jq} - \sum_{i \neq jp} \frac{1}{3^{1+i}} 2^{\lfloor \frac{i}{p} \rfloor}. \\ f\left(\frac{p'}{q'}\right) &= -\sum_{j=1}^{\infty} \frac{1}{3^{1+jp}} 2^{\lfloor jp \cdot \frac{q'}{p'} \rfloor} - \sum_{i \neq jp} \frac{1}{3^{1+i}} 2^{\lfloor \frac{i}{p'} \rfloor}. \end{aligned}$$
 
 As  $\lfloor i\frac{q}{p} \rfloor \geq \lfloor i\frac{q'}{p'} \rfloor$ ,
 
@@ -543,7 +537,7 @@ Recall that  $-P_{2k}/Q_{2k} = F(p_{2k}/q_{2k}) + g(p_{2k}/q_{2k})$  and  $-P_{2
 
 The previous lemmas prove that the function  $F := \left(\frac{\ln(2)}{\ln(3)}, 1\right) \rightarrow \mathbb{R}$ 
 
-- • has range  $F\left(\left(\frac{\ln(2)}{\ln(3)}, 1\right)\right) \subset (-\infty, -1]$ ; <sup>6</sup>
+- • has range  $F\left(\left(\frac{\ln(2)}{\ln(3)}, 1\right)\right) \subset (-\infty, -1]$ ; [^6]
 - • is strictly monotone increasing
 - • maps rationals to rationals;
 - • maps irrationals to irrationals;
@@ -554,13 +548,9 @@ The function is similar to other devil's staircases. Perhaps the first one of th
 
 What happens when  $0 < \alpha < \frac{\ln(2)}{\ln(3)}$ ?
 
-First of all, Lemma 12, interpreted in  $\mathbb{R}$ , is no longer true. But all is not lost. Let  $(p_j/q_j)$  be the convergents of  $\alpha$ . Then  $\frac{p_j}{q_j} < \frac{\ln(2)}{\ln(3)}$  for all sufficiently large  $j$ , so that the relation (14) simply can be inverted, substituting  $>$  by  $<$ . So Lemma 25 is still valid because  $3^{p_{j+1}} < 2^{q_{j+1}}$  implies that  $g(\frac{p_j}{q_j})$  and  $g(\frac{p_{j+1}}{q_{j+1}})$  are both negative. If
+First of all, Lemma 12, interpreted in  $\mathbb{R}$ , is no longer true. But all is not lost. Let  $(p_j/q_j)$  be the convergents of  $\alpha$ . Then  $\frac{p_j}{q_j} < \frac{\ln(2)}{\ln(3)}$  for all sufficiently large  $j$ , so that the relation (14) simply can be inverted, substituting  $>$  by  $<$ . So Lemma 25 is still valid because  $3^{p_{j+1}} < 2^{q_{j+1}}$  implies that  $g(\frac{p_j}{q_j})$  and  $g(\frac{p_{j+1}}{q_{j+1}})$  are both negative. If $j \rightarrow \infty$ , then  $g(\frac{p_j}{q_j}) \rightarrow (-1/6)$ , so Lemma 24 is no longer valid. The real-valued sequence (9) no longer converges to  $\Phi_{\mathbb{R}}(m_{\alpha})$ : the terms with odd index still converge to  $\Phi_{\mathbb{R}}(m_{\alpha})$ , those with even index converge to  $\Phi_{\mathbb{R}}(m_{\alpha}) - \frac{1}{6}$ . The limit (in  $\mathbb{R}$ ) of Lemma 17 does not exist. In fact, the real-valued sequence  $(-P_k/Q_k)$  has exactly two limit points.
 
 ---
-
-<sup>6</sup>The range is an uncountable, nowhere dense null set.
-
- $j \rightarrow \infty$ , then  $g(\frac{p_j}{q_j}) \rightarrow (-1/6)$ , so Lemma 24 is no longer valid. The real-valued sequence (9) no longer converges to  $\Phi_{\mathbb{R}}(m_{\alpha})$ : the terms with odd index still converge to  $\Phi_{\mathbb{R}}(m_{\alpha})$ , those with even index converge to  $\Phi_{\mathbb{R}}(m_{\alpha}) - \frac{1}{6}$ . The limit (in  $\mathbb{R}$ ) of Lemma 17 does not exist. In fact, the real-valued sequence  $(-P_k/Q_k)$  has exactly two limit points.
 
 It is possible to extend  $F$  artificially to the left side of  $\frac{\ln(2)}{\ln(3)}$ . Since the limit in Definition 26 no longer exists, we define  $F(\alpha)$  as the upper limit of  $(-P_k/Q_k)$ . The real-valued expansions of Theorem 1 and Corollary 2 remain still useful provided we use approximations that stop at an odd index. Note that  $F(x) > 0$  is at the left and  $F(x) < 0$  is at the right side of  $\frac{\ln(2)}{\ln(3)}$ . Furthermore,  $F$  diverges at  $x = \frac{\ln(2)}{\ln(3)}$ , the odd approximations in Theorem 1 approach  $-\infty$  and the even  $+\infty$ , while in Corollary 2 both approximations approach 0.
 
@@ -642,7 +632,7 @@ $$\begin{aligned} F^*(x) &:= \Phi_{\mathbb{R}}^*(m_x) = \lim_{k \rightarrow \inf
 
 The function  $F^* := \left[0, \frac{\ln(2)}{\ln(3)}\right) \rightarrow \mathbb{R}$  (a devil's staircase)
 
-- • has range  $F^*\left(\left[0, \frac{\ln(2)}{\ln(3)}\right)\right) \subset [0, +\infty)$ ;<sup>8</sup>
+- • has range  $F^*\left(\left[0, \frac{\ln(2)}{\ln(3)}\right)\right) \subset [0, +\infty)$ ;[^8]
 - • is strictly monotone increasing;
 - • maps rationals to rationals;
 - • maps irrationals to irrationals;
@@ -650,8 +640,6 @@ The function  $F^* := \left[0, \frac{\ln(2)}{\ln(3)}\right) \rightarrow \mathbb{
 - • is continuous at every irrational.
 
 The proof of monotony and continuity is similar to the one of Lemma 27. So we omit the details.
-
-<sup>8</sup>The range is an uncountable, nowhere dense null set.
 
 ## References
 
@@ -664,3 +652,13 @@ The proof of monotony and continuity is similar to the one of Lemma 27. So we om
 - [7] J. C. Lagarias,  *$3x + 1$  problem and related problems*, <http://www.math.lsa.umich.edu/~lagarias>.
 - [8] M. Lothaire, *Algebraic Combinatorics on Words*, volume **90** of *Encyclopedia of Mathematics and its Applications*, Cambridge University Press, Cambridge, (2002). Also available at [http://en.wikipedia.org/wiki/Sturmian\\_word](http://en.wikipedia.org/wiki/Sturmian_word).
 - [9] K. G. Monks and J. Yazinski, *The autoconjugacy of the  $3x + 1$  function*, Discrete Mathematics **275** (2004), 219–236. Also available at <http://www.scranton.edu/~monks>.
+
+[^2]: A finite word  $w = w_0 w_1 \dots w_{n-1}$  is a factor of an infinite word  $v$  if  $w = v_i v_{i+1} \dots v_{i+n-1}$  for some integer  $i$ .
+
+[^4]: $(0)^{a_1-1}$  means  $(a_1 - 1)$  times 0.
+
+[^5]: We use  $t_n$  instead of  $d_n$ 
+
+[^6]: The range is an uncountable, nowhere dense null set.
+
+[^8]: The range is an uncountable, nowhere dense null set.

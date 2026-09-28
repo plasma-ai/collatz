@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:25:52.246096Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:39:38.688923Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "03266ed1d23840021f7b4ca808b3866a25153c2ced765a8c95755d874e7ee6fc",
+  "seed_sha256": "349ffee269663ab7cd0d27e747a6974968f244eeb517c31c0876714b246efe09",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "wu_2000_linear_independence_thesis.pdf",
     "size": 2634997,
-    "mtime_ns": 1790154592814665245,
+    "mtime_ns": 1790582607718047966,
     "pages": 139,
     "sha256": "b4d6d392f9a71a33053c29aed57d884b41639ee9779d12279eb3268479f8f2c4",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:39:38.688923Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 334.74,
+      "pages": 139,
+      "chars": 126139,
+      "sha256": "9a8100fd6db890e8bac30ccbc571ecc360244d4c75c70636cb8a375a47932fa5",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8187272290943998,
+      "tokens": 22541
     },
     "marker": {
       "timestamp": "2026-09-23T11:25:52.246096Z",
@@ -53,7 +53,7 @@
       "chars": 123174,
       "sha256": "f9e062346d21a5003599737eeddb4fa23fb2f21ee479343a7462648f43f0ac45",
       "notes": null,
-      "similarity": 0.701199921316635,
+      "similarity": 0.7000568405404224,
       "tokens": 21872
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:20:06.711064Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:34:00.454124Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 185.294,
+      "seconds": 231.073,
       "pages": 136,
-      "chars": 130268,
-      "sha256": "03266ed1d23840021f7b4ca808b3866a25153c2ced765a8c95755d874e7ee6fc",
+      "chars": 130294,
+      "sha256": "349ffee269663ab7cd0d27e747a6974968f244eeb517c31c0876714b246efe09",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 23522
+      "tokens": 23511
     },
     "markitdown": {
       "timestamp": null,

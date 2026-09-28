@@ -28,7 +28,7 @@ $$t_0(n) = n, \quad t_m(n) = t(t_{m-1}(n)) \quad (3)$$
 
 for  $m \geq 1$ . Already as a student about 1930, L. Collatz [3] has stated the
 
-$$t_m(n)(n) = 1. \quad (4)$$
+$$t_{m(n)}(n) = 1. \quad (4)$$
 
 This conjecture, usually called the  $3n + 1$  Conjecture, has now been verified up to  $n = 5.6 \times 10^{13}$ , cf. G. Leavens and M. Vermeulen [8], but a general proof of it is still open. However, there exists a series of papers dealing with the Collatz problem and its generalizations, where the problem is attacked by combinatorical, number theoretical, and also by stochastical methods in connection with Diophantine equations and ergodic theory, cf. e.g. R. Terras [11], R. E. Crandall [4] and K. R. Matthews [9]. In the following we use analytical methods by considering generating functions and functional equations. The basic ideas and equivalent versions of the main results with  $\tau$  instead of  $t$  are already contained in the preprint G. Meinardus [10].
 
@@ -332,7 +332,7 @@ $$\hat{h}(z) = \sum_{\nu \in M} z^\nu = \sum_{n=1}^{\infty} \hat{h}_n z^n$$
 
 with
 
-$$\hat{h}_n = \begin{cases} 1 & \text{for } n \in M \\ 0 & \text{else} \end{cases} \quad ,$$
+$$\hat{h}_n = \begin{cases} 1 & \text{for } n \in M \\ 0 & \text{else} \end{cases} \quad .$$
 
 Obviously, these coefficients have the property (35), so that  $\hat{h}(z)$  is a solution of (29) holomorphic for  $|z| < 1$ . But in view of  $1 \notin M$ ,  $\hat{h}(z)$  has not the form (39) ■
 

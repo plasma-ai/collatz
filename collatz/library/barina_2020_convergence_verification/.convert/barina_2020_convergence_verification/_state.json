@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:40:08.209767Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:14:10.495338Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker",
   "seed_sha256": "adc6d3839036fe8cff4325a6443bb7c6f77edfa1ed5641e05961e21ddd88022d",
@@ -12,7 +12,7 @@
   "source": {
     "name": "barina_2020_convergence_verification.pdf",
     "size": 205829,
-    "mtime_ns": 1790154592526179938,
+    "mtime_ns": 1790582606997937880,
     "pages": 8,
     "sha256": "6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc",
     "invalidated": false
@@ -45,16 +45,16 @@
       "tokens": 3158
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:40:07.084720Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:10.495338Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 30.804,
+      "seconds": 64.533,
       "pages": 8,
-      "chars": 16572,
-      "sha256": "6e290814dadcc1c19534d36148e5b3745855a1495735125064560350461cd29d",
+      "chars": 16421,
+      "sha256": "131c8a9932ee33edfdff70855c3e89b31b03c04ed48e8fe192edb956cbb8d0ef",
       "notes": null,
-      "similarity": 0.8629856850715747,
-      "tokens": 3128
+      "similarity": 0.8477508650519031,
+      "tokens": 3124
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:40:07.445963Z",

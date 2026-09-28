@@ -16,7 +16,7 @@ This paper has been digitized, optimized for electronic delivery and stamped wit
 
 ## A DENSITY ESTIMATE FOR THE $3x + 1$ PROBLEM
 
-IVAN KOREC<sup>1</sup>
+IVAN KOREC[^1]
 
 (Communicated by Štefan Porubský)
 
@@ -41,8 +41,6 @@ has asymptotic density 1.
 AMS Subject Classification (1991): Primary 11B83. Secondary 11B37.
 
 Key words: Syracuse problem.
-
-<sup>1</sup> This work was supported by Grant 363 of Slovak Academy of Sciences.
 
 Notice that  $n$  in (2) is not bounded (as we shall see from the proof. it could be bounded by  $\log_2 y$ , but it could not be bounded independently of  $y$ ). As a referee informed me, a similar result is contained also as a special case in [1]. with however a larger bound  $\frac{3}{2} - \log_3 2 = 0.86907\dots$  for  $c$ . A similar result (more general, but without explicitly given constants) is obtained also in [4]. A strengthening of [3] is contained in [2], where the inequality  $T^i(y) < y$  is requested for  $k$  consecutive values of  $i$ . A further related result was obtained in R. Terras [6], [7]: let  $D(k)$  denote the asymptotic density of the set  $\{y \in \mathbb{N} \mid (\exists n \leq k)(T^n(y) < y)\}$ ; then  $\lim_{k \rightarrow \infty} D(k) = 1$ .
 
@@ -159,3 +157,5 @@ Revised January 27, 1993
 *SK-814 73 Bratislava*
 
 *Slovakia*
+
+[^1]: This work was supported by Grant 363 of Slovak Academy of Sciences.

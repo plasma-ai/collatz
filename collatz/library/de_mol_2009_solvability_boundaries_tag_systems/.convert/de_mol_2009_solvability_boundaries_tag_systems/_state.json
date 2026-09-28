@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:51:39.115957Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:15:38.380729Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker",
   "seed_sha256": "82de7b75158ee19a0facf665497e0178bb24724ee24cb9a417d6780df816a5a1",
@@ -12,7 +12,7 @@
   "source": {
     "name": "de_mol_2009_solvability_boundaries_tag_systems.pdf",
     "size": 189687,
-    "mtime_ns": 1790154592587570537,
+    "mtime_ns": 1790582607211207671,
     "pages": 11,
     "sha256": "6a3d102c342734687bc3d4b9f502d4078d41e583dd1d673bfe05144c66b01abc",
     "invalidated": false
@@ -45,16 +45,16 @@
       "tokens": 6179
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:51:36.844864Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:15:38.380729Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 120.064,
+      "seconds": 153.882,
       "pages": 11,
-      "chars": 31077,
-      "sha256": "9f6198269f69af15bf3b27cdc8ed8ce0a64750cfa89cc077f42c42db7ef1fd15",
+      "chars": 31001,
+      "sha256": "7b6eb72e47619f12ce38dc658fef8139b477f634be68085d092ffe4c1cd7b4da",
       "notes": null,
-      "similarity": 0.9234335038363172,
-      "tokens": 6293
+      "similarity": 0.8951026603818807,
+      "tokens": 6288
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:51:37.607373Z",

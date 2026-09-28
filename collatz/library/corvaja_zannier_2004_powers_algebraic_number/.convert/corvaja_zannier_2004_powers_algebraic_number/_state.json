@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:37.694735Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:21:51.041607Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "c6f1b4690c58c181c34b1c45478537ccc386aacafabbc91d31bd620cb3fd5885",
+  "seed_sha256": "9b6ae5039fff86c1f717f06a67d52c848bbd9820ef6d004131b91e59623663f7",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "corvaja_zannier_2004_powers_algebraic_number.pdf",
     "size": 788437,
-    "mtime_ns": 1790154592580566205,
+    "mtime_ns": 1790582607187275789,
     "pages": 17,
     "sha256": "a2e7f2e49da5fe09670e17dd853f4ef01add7927f36ac2b2eee52bf24ac3577d",
     "invalidated": false
@@ -29,20 +29,20 @@
       "chars": 27514,
       "sha256": "f1917bcfbfb3d78f086b2bff1231d5ae9b3eeaed0a956c95fb3ee59870de8bcc",
       "notes": null,
-      "similarity": 0.6491635687732342,
+      "similarity": 0.6493184634448576,
       "tokens": 5578
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:21:51.041607Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 58.813,
+      "pages": 17,
+      "chars": 36066,
+      "sha256": "aad5c69a571ead955e839223d333809b32372c833eafa16c172c49bfbd90aa09",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8753785920070917,
+      "tokens": 6944
     },
     "marker": {
       "timestamp": "2026-09-23T10:46:03.195972Z",
@@ -53,7 +53,7 @@
       "chars": 31198,
       "sha256": "5fe41b627c160939a0e0d570bb723df0ad7daa4e4cf8a0620c255afc6385d2c8",
       "notes": null,
-      "similarity": 0.7338107338107338,
+      "similarity": 0.7339647339647339,
       "tokens": 6089
     },
     "marker-ocr": {
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:41:13.592468Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:22.631063Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 48.912,
+      "seconds": 78.827,
       "pages": 17,
-      "chars": 36524,
-      "sha256": "c6f1b4690c58c181c34b1c45478537ccc386aacafabbc91d31bd620cb3fd5885",
+      "chars": 36507,
+      "sha256": "9b6ae5039fff86c1f717f06a67d52c848bbd9820ef6d004131b91e59623663f7",
       "notes": null,
       "similarity": 1.0,
       "tokens": 6994
@@ -89,7 +89,7 @@
       "chars": 27270,
       "sha256": "10c5a6a36e39969891c610cb695bf18eb6286328d53514be414b87e2f58d7a0d",
       "notes": null,
-      "similarity": 0.585995170748534,
+      "similarity": 0.5872369782683684,
       "tokens": 7556
     },
     "opendataloader": {
@@ -101,7 +101,7 @@
       "chars": 27633,
       "sha256": "6640246b4c549bad49a8568b9c58d4ac77d25cbac108c625cd341bcd100ce316",
       "notes": null,
-      "similarity": 0.6471761817065684,
+      "similarity": 0.6485573971761817,
       "tokens": 6104
     },
     "pymupdf": {
@@ -113,7 +113,7 @@
       "chars": 28145,
       "sha256": "13082aaa53f0016e8ac38d365866ddfe40180194e800343d1807290398af42f9",
       "notes": null,
-      "similarity": 0.6365238715610392,
+      "similarity": 0.6371369453597977,
       "tokens": 6114
     }
   },

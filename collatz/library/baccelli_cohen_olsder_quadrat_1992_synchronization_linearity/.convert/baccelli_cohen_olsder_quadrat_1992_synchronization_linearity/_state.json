@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T12:08:01.468618Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T09:03:58.207906Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "352bacfb7c49ffc1eba5e43c064b3f13449ad9942e59e2c90d5c62134a5fd0fd",
+  "seed_sha256": "7a925ac6ad7cdc21a8efa8066f6f2e064d0ee419eab483e5d73d43321acef7cd",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf",
     "size": 4344993,
-    "mtime_ns": 1790154592517437305,
+    "mtime_ns": 1790582606979224563,
     "pages": 501,
     "sha256": "3926a8b13841fb96f7e4354a7e9e3b621a02daa0ce6e1031a8b1d3c8840f6856",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T09:03:58.207906Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 1603.543,
+      "pages": 501,
+      "chars": 1042065,
+      "sha256": "5587f8ddb8d96a8120369219b6c663bcc7a70628e4a73328da141c05bf128a75",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.7972940240993333,
+      "tokens": 212782
     },
     "marker": {
       "timestamp": "2026-09-23T12:08:01.468618Z",
@@ -53,7 +53,7 @@
       "chars": 1087754,
       "sha256": "45d620fb4aaefb7b990500763dd6ddfe5dc72122d775033fddcbc540408b04fb",
       "notes": null,
-      "similarity": 0.805256159719564,
+      "similarity": 0.8018954386601002,
       "tokens": 192454
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:29:22.500854Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:36:56.082555Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 1271.927,
+      "seconds": 1413.076,
       "pages": 488,
-      "chars": 1038474,
-      "sha256": "352bacfb7c49ffc1eba5e43c064b3f13449ad9942e59e2c90d5c62134a5fd0fd",
+      "chars": 1039453,
+      "sha256": "7a925ac6ad7cdc21a8efa8066f6f2e064d0ee419eab483e5d73d43321acef7cd",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 197311
+      "tokens": 197198
     },
     "markitdown": {
       "timestamp": null,

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:13:55.601273Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:27:19.685850Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "487fa0020b0ce8e2d89923e8ec1000d3cd61d518462b19fc88131ddbd6bfe0e8",
@@ -12,7 +12,7 @@
   "source": {
     "name": "nishioka_1996_lnm1631_preview.pdf",
     "size": 84220,
-    "mtime_ns": 1790154592750149420,
+    "mtime_ns": 1790582607576379153,
     "pages": 2,
     "sha256": "391f5f85a141f86fc4cbcafc575a3bff0c30a19e964acd4be3b85705a02b4b0e",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:27:19.685850Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 6.283,
+      "pages": 2,
+      "chars": 2206,
+      "sha256": "55cceda7cecf0cc4999ec181231218c8a37e8343a3f28e29e1a2d9d9a8a12696",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8548707753479126,
+      "tokens": 512
     },
     "marker": {
       "timestamp": "2026-09-23T11:13:55.601273Z",
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:11:41.518054Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:27:12.786718Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 12.38,
+      "seconds": 12.575,
       "pages": 2,
-      "chars": 2241,
-      "sha256": "487fa0020b0ce8e2d89923e8ec1000d3cd61d518462b19fc88131ddbd6bfe0e8",
+      "chars": 2244,
+      "sha256": "241d99d14418d148843bcf694a03b6b53ea9081b2c63492630ae2d02e3a27a47",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 518
+      "tokens": 523
     },
     "markitdown": {
       "timestamp": null,

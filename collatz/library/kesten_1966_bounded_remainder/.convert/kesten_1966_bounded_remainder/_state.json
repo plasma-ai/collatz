@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:09:27.146706Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:25:34.196078Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "c30d7253126d07d1a3fc19da7c40818fe5b911f127b5d57dd598e0f8384db609",
+  "seed_sha256": "4f14529b126e88e13e8525ff295f07334c80e708d2e2636fca426bfce9a38d13",
   "seed_origin": "auto",
   "scan": true,
   "ocr": false,
@@ -12,7 +12,7 @@
   "source": {
     "name": "kesten_1966_bounded_remainder.pdf",
     "size": 3476268,
-    "mtime_ns": 1790154592661573333,
+    "mtime_ns": 1790582607344871259,
     "pages": 11,
     "sha256": "a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:34.196078Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 40.688,
+      "pages": 11,
+      "chars": 35004,
+      "sha256": "db21e40cd50c67570d5881ed606db53bf194d80a6672f23dd742c5231e346548",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.7559781042927111,
+      "tokens": 6617
     },
     "marker": {
       "timestamp": "2026-09-23T11:09:27.146706Z",
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:09:27.122876Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:23:07.415625Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 85.158,
+      "seconds": 54.555,
       "pages": 11,
-      "chars": 35421,
-      "sha256": "c30d7253126d07d1a3fc19da7c40818fe5b911f127b5d57dd598e0f8384db609",
+      "chars": 35416,
+      "sha256": "4f14529b126e88e13e8525ff295f07334c80e708d2e2636fca426bfce9a38d13",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 7267
+      "tokens": 7266
     },
     "markitdown": {
       "timestamp": null,

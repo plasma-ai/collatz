@@ -12,18 +12,18 @@
   "source": {
     "name": "ying_zheng_2022_bounded_remainder.pdf",
     "size": 234405,
-    "mtime_ns": 1790154592818091598,
+    "mtime_ns": 1790582607726827326,
     "pages": 15,
     "sha256": "d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d5064f9266227cee9adb7693f7218858350cb0f5cba8eb99d389398ec2266336",
+      "stamp": "2b931fb00a2502349cb128fb138e13de2f4b42d9937da5d66947f611667db0cf",
       "sha256": "f71e296fad576be13a122930c247d55304a1a23afb60c7f572808f28b96664ef"
     },
     "tex": {
-      "stamp": "125bd6488e8827d692d010dc966f915d16cdfc0f18bc34b8a478e4cbf813489d",
+      "stamp": "4b6a8c1d32fc6fc04b094c24f181e9d8229487427e5336456000475405831d26",
       "sha256": "bafa58747936356ff676accec710bda3cc0a4b160ac266da43087d77c4a90562"
     }
   },

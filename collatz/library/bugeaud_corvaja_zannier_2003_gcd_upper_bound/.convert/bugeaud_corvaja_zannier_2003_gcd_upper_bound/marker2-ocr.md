@@ -106,9 +106,7 @@ $$\zeta_1 \frac{b^n - 1}{a^n - 1} + \dots + \zeta_k \frac{b^{kn} - 1}{a^n - 1} +
 
 valid for all integers  $n$  in an infinite set  $\mathcal{A} \subset \mathbf{Z}$ .
 
-Now, we note that the functions  $n \mapsto a^n$ ,  $n \mapsto b^n$ , for  $n \in \mathcal{A}$ , are algebraically independent over  $\mathbf{C}$ : in fact, take a nontrivial equation  $\sum_{i,j=0}^D \gamma_{i,j} a^{in} b^j = 0$ , valid for all  $n \in \mathcal{A}$ . Since  $a, b$  are multiplicatively
-
-independent, the terms  $a^i b^j$  are pairwise distinct, whence there exists a unique largest term  $a^i b^j$  with nonzero coefficient. Letting  $n \rightarrow \infty$  through the set  $\mathcal{A}$ , we obtain a contradiction.
+Now, we note that the functions  $n \mapsto a^n$ ,  $n \mapsto b^n$ , for  $n \in \mathcal{A}$ , are algebraically independent over  $\mathbf{C}$ : in fact, take a nontrivial equation  $\sum_{i,j=0}^D \gamma_{i,j} a^{in} b^j = 0$ , valid for all  $n \in \mathcal{A}$ . Since  $a, b$  are multiplicatively independent, the terms  $a^i b^j$  are pairwise distinct, whence there exists a unique largest term  $a^i b^j$  with nonzero coefficient. Letting  $n \rightarrow \infty$  through the set  $\mathcal{A}$ , we obtain a contradiction.
 
 $$\zeta_1 \frac{Y-1}{X-1} + \dots + \zeta_k \frac{Y^k-1}{X-1} + \sum_{i,j} \alpha_{i,j} \frac{Y^i}{X^j} = 0.$$
 

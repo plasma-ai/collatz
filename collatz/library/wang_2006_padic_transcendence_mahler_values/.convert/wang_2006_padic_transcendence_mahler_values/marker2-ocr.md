@@ -21,7 +21,7 @@ Beijing 100080, P. R. China*
 
 In [1], [2] and [3] Mahler investigated the transcendence for the values of functions satisfying some functional equations. His method then became a powerful tool in the theory of transcendental numbers since the 70s of the last century, and many interesting results were obtained. Among all the important relevant results, Nishioka considered the transcendence for the values of functions satisfying some nonlinear functional equation in [4], and Nishioka and Töpfer investigated the transcendence measures for the values of functions satisfying some functional equation in [5]. In this paper, we further consider the *p*-adic analogues of the results of [4] and [5]. Our main results will be the following Theorems 1 and 2.
 
-To state the main results, we need the following notations. Throughout this paper, we let *p* denote a fixed prime number and  $\mathbb{Q}_p$  the completion of the rational field  $\mathbb{Q}$  with respect to the *p*-adic valuation  $|\cdot|_p$  on  $\mathbb{Q}$ . We denote by  $\mathbb{C}_p$  the completion of the algebraic closure of  $\mathbb{Q}_p$ ,  $K \subseteq \mathbb{C}_p$  an algebraic number field and  $\mathbb{Z}_K$  the ring of algebraic integers in  $K$ . As usual, for a polynomial  $P$  and an algebraic number  $\alpha$ , we use  $\deg P$ ,  $H(P)$  and  $L(P)$  to denote the degree, the height and the length of  $P$ , respectively, and use  $\deg(\alpha)$ ,  $H(\alpha)$ ,  $d(\alpha)$  and  $|\alpha|$  to denote the degree, the height, the denominator and the house of  $\alpha$ , which stands for the maximum of the absolute values of all the conjugates of  $\alpha$ , respectively. We define the modified length  $\Lambda(P)$  of a polynomial  $P$  with algebraic coefficients to be the sum of the houses of the coefficients.
+To state the main results, we need the following notations. Throughout this paper, we let *p* denote a fixed prime number and  $\mathbb{Q}_p$  the completion of the rational field  $\mathbb{Q}$  with respect to the *p*-adic valuation  $| |_p$  on  $\mathbb{Q}$ . We denote by  $\mathbb{C}_p$  the completion of the algebraic closure of  $\mathbb{Q}_p$ ,  $K \subseteq \mathbb{C}_p$  an algebraic number field and  $\mathbb{Z}_K$  the ring of algebraic integers in  $K$ . As usual, for a polynomial  $P$  and an algebraic number  $\alpha$ , we use  $\deg P$ ,  $H(P)$  and  $L(P)$  to denote the degree, the height and the length of  $P$ , respectively, and use  $\deg(\alpha)$ ,  $H(\alpha)$ ,  $d(\alpha)$  and  $|\alpha|$  to denote the degree, the height, the denominator and the house of  $\alpha$ , which stands for the maximum of the absolute values of all the conjugates of  $\alpha$ , respectively. We define the modified length  $\Lambda(P)$  of a polynomial  $P$  with algebraic coefficients to be the sum of the houses of the coefficients.
 
 Suppose  $Q_i \in K[z, u]$  ( $0 \leq i \leq n_0$ ) are polynomials which are relatively prime and  $Q_0 \neq 0$ . Then it is known that there exist polynomials  $g_i \in K[z, u]$  and  $g \in K[z]$ ,  $g \neq 0$  such that
 
@@ -73,7 +73,7 @@ By (1.2), we have
 
 $$Q_0(\alpha^{\rho^r}, f(\alpha^{\rho^r}))(f(\alpha^{\rho^{r+1}}))^{n_0} + \cdots + Q_{n_0}(\alpha^{\rho^r}, f(\alpha^{\rho^r})) = 0 \text{ for all } r \geq 0. \quad (2.2)$$
 
-From  $g(\alpha^{\rho^r}) \neq 0$ , we know that at least one of the  $Q_j$  ( $\alpha^{\rho^r}$ ,  $f(\alpha^{\rho^r})$ ) ( $j = 0, 1, \dots, n_0$ ) is not zero. Set for  $r \geq 0$ ,  $j_r = \min\{j \mid Q_j(\alpha^{\rho^r}, f(\alpha^{\rho^r})) \neq 0\}$  and define  $Y_r$  ( $r \geq 0$ ) inductively as follows:
+From  $g(\alpha^{\rho^r}) \neq 0$ , we know that at least one of the  $Q_j$  ( $j = 0, 1, \dots, n_0$ ) is not zero. Set for  $r \geq 0$ ,  $j_r = \min\{j \mid Q_j(\alpha^{\rho^r}, f(\alpha^{\rho^r})) \neq 0\}$  and define  $Y_r$  ( $r \geq 0$ ) inductively as follows:
 
 $$Y_0 = 1, \quad Y_r = Q_{j_{r-1}}(\alpha^{\rho^{r-1}}, f(\alpha^{\rho^{r-1}})) Y_{r-1}^{m_0} \quad (r \geq 1).$$
 
@@ -239,7 +239,7 @@ where
 
 $$\beta_{h+\nu} = \sum_{n=0}^N \sum_{m=0}^{\min\{M, h+\nu\}} p_{nm} f_{n,h+\nu-m}. \quad (3.6)$$
 
-From (3.6) we get  $|\beta_{h+\nu}|_p \leq g_2(N, h + \nu)$  and  $d_{N,\nu} \beta_{\nu} \in \mathbb{Z}_K$  because of  $|p_{nm}|_p \leq 1$  and  $|f_{n,h+\nu-m}|_p \leq g_2(N, h + \nu)$  by (3.2). By the fact that  $|d_{N,\nu} \beta_{\nu}|_p \geq \overline{|d_{N,\nu} \beta_{\nu}|}^{[K:\mathbb{Q}]}$ , we obtain
+From (3.6) we get  $|\beta_{h+\nu}|_p \leq g_2(N, h + \nu)$  and  $d_{N,\nu} \beta_{\nu} \in \mathbb{Z}_K$  because of  $|p_{nm}|_p \leq 1$  and  $|f_{n,h+\nu-m}|_p \leq g_2(N, h + \nu)$  by (3.2). By the fact that  $|d_{N,\nu} \beta_{\nu}|_p \geq \overline{|d_{N,\nu} \beta_{\nu}|}^{-[K:\mathbb{Q}]}$ , we obtain
 
 $$|\beta_{\nu}|_p^{-1} \leq |d_{N,\nu}|_p \overline{|d_{N,\nu} \beta_{\nu}|}^{[K:\mathbb{Q}]} \leq \overline{|d_{N,\nu} \beta_{\nu}|}^{[K:\mathbb{Q}]}. \quad (3.7)$$
 
@@ -329,9 +329,7 @@ provided that  $N = [C_1 d_1]$  with  $C_1 = 2\gamma_5/\gamma_4$  and  $k$  is l
 
 $$\log H_1 > \gamma_4 M\rho^{(1-\sigma)k} - \gamma_5 d_1 \left( \frac{M}{N} + 1 \right) \rho^{(1-\sigma)k} \geq \gamma_7 d_1 \rho^{(1-\sigma)k},$$
 
-provided that  $N = [C_1 d_1]$  and  $M = [C_2 d_1]$  with  $C_1 = C_2 = 3\gamma_5/\gamma_4$ , which also contradicts the condition (4) in this proposition. When  $\sigma = 1$ , we obtain  $Nl^k \log H_1 > \gamma_2 MN\rho^k - \gamma_3 d_1(M +$ 
-
- $Nk)\rho^k$ . By the choices of  $M$  and  $N$  in condition (2) of this proposition, providing that  $C_1 = C_2 = 3\gamma_3/\gamma_2$  and  $k$  is large enough, we have
+provided that  $N = [C_1 d_1]$  and  $M = [C_2 d_1]$  with  $C_1 = C_2 = 3\gamma_5/\gamma_4$ , which also contradicts the condition (4) in this proposition. When  $\sigma = 1$ , we obtain  $Nl^k \log H_1 > \gamma_2 MN\rho^k - \gamma_3 d_1(M +$ $Nk)\rho^k$ . By the choices of  $M$  and  $N$  in condition (2) of this proposition, providing that  $C_1 = C_2 = 3\gamma_3/\gamma_2$  and  $k$  is large enough, we have
 
 $$\log H_1 > \gamma_2 M - \gamma_3 d_1 \left( \frac{M}{N} + k \right) \geq \gamma_3 d_1 \rho^{\epsilon k},$$
 

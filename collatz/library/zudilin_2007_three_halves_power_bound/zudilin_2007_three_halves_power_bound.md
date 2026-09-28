@@ -171,11 +171,7 @@ $$\begin{aligned} &Q_{n+1}(z^{-1})P_n(z^{-1}) - Q_n(z^{-1})P_{n+1}(z^{-1}) \\ &=
 
 and from (8), (11) we conclude that the only negative power of  $z$  originates with the last summand:
 
-$$\begin{aligned}
- & -Q_{n+1}(z^{-1})R_n(z) \\
- &= (-1)^n \binom{a+2n+1}{a+n} z^{-n-1} (1+O(z)) \cdot \binom{a+b+n}{b-n} z^n (1+O(z)) \\
- &= (-1)^n \binom{a+2n+1}{a+n} \binom{a+b+n}{b-n} \frac{1}{z} + O(1) \quad \text{as } z \rightarrow 0. \quad \square
- \end{aligned}$$
+$$\begin{aligned} & -Q_{n+1}(z^{-1})R_n(z) \\ &= (-1)^n \binom{a+2n+1}{a+n} z^{-n-1} (1+O(z)) \cdot \binom{a+b+n}{b-n} z^n (1+O(z)) \\ &= (-1)^n \binom{a+2n+1}{a+n} \binom{a+b+n}{b-n} \frac{1}{z} + O(1) \quad \text{as } z \rightarrow 0. \quad \square \end{aligned}$$
 
 #### 4. Arithmetic constituents
 
@@ -189,23 +185,13 @@ $$\lambda(x) = 1 - \{x\} - \{-x\} = 1 + \lfloor x \rfloor + \lfloor -x \rfloor =
 
 For primes  $p > \sqrt{a+b+n}$ , let
 
-$$\begin{aligned}
- (13) \quad e_p &= \min_{\mu \in \mathbb{Z}} \left( -\left\{ -\frac{a+n}{p} \right\} + \left\{ -\frac{a+n+\mu}{p} \right\} + \left\{ \frac{\mu}{p} \right\} \right. \\
- &\quad \left. - \left\{ \frac{a+b+n}{p} \right\} + \left\{ \frac{a+b+\mu}{p} \right\} + \left\{ \frac{n-\mu}{p} \right\} \right) \\
- &= \min_{\mu \in \mathbb{Z}} \left( \left\lfloor -\frac{a+n}{p} \right\rfloor - \left\lfloor -\frac{a+n+\mu}{p} \right\rfloor - \left\lfloor \frac{\mu}{p} \right\rfloor \right. \\
- &\quad \left. + \left\lfloor \frac{a+b+n}{p} \right\rfloor - \left\lfloor \frac{a+b+\mu}{p} \right\rfloor - \left\lfloor \frac{n-\mu}{p} \right\rfloor \right) \\
- &\leq \min_{0 \leq \mu \leq n} \text{ord}_p \frac{a+n}{a+n+\mu} \binom{a+n+\mu}{\mu} \binom{a+b+n}{n-\mu} \\
- &= \min_{0 \leq \mu \leq n} \text{ord}_p \binom{a+n-1+\mu}{\mu} \binom{a+b+n}{n-\mu}
- \end{aligned}$$
+$$\begin{aligned} (13) \quad e_p &= \min_{\mu \in \mathbb{Z}} \left( -\left\{ -\frac{a+n}{p} \right\} + \left\{ -\frac{a+n+\mu}{p} \right\} + \left\{ \frac{\mu}{p} \right\} \right. \\ &\quad \left. - \left\{ \frac{a+b+n}{p} \right\} + \left\{ \frac{a+b+\mu}{p} \right\} + \left\{ \frac{n-\mu}{p} \right\} \right) \\ &= \min_{\mu \in \mathbb{Z}} \left( \left\lfloor -\frac{a+n}{p} \right\rfloor - \left\lfloor -\frac{a+n+\mu}{p} \right\rfloor - \left\lfloor \frac{\mu}{p} \right\rfloor \right. \\ &\quad \left. + \left\lfloor \frac{a+b+n}{p} \right\rfloor - \left\lfloor \frac{a+b+\mu}{p} \right\rfloor - \left\lfloor \frac{n-\mu}{p} \right\rfloor \right) \\ &\leq \min_{0 \leq \mu \leq n} \text{ord}_p \frac{a+n}{a+n+\mu} \binom{a+n+\mu}{\mu} \binom{a+b+n}{n-\mu} \\ &= \min_{0 \leq \mu \leq n} \text{ord}_p \binom{a+n-1+\mu}{\mu} \binom{a+b+n}{n-\mu} \end{aligned}$$
 
 and
 
-$$\begin{aligned}
- (14) \quad e'_p &= \min_{\mu \in \mathbb{Z}} \left( -\left\{ \frac{a+n+\mu}{p} \right\} + \left\{ \frac{a+n}{p} \right\} + \left\{ \frac{\mu}{p} \right\} \right. \\
- &\quad \left. - \left\{ \frac{a+b+n}{p} \right\} + \left\{ \frac{a+b+\mu}{p} \right\} + \left\{ \frac{n-\mu}{p} \right\} \right)
- \end{aligned}$$
+$$\begin{aligned} (14) \quad e'_p &= \min_{\mu \in \mathbb{Z}} \left( -\left\{ \frac{a+n+\mu}{p} \right\} + \left\{ \frac{a+n}{p} \right\} + \left\{ \frac{\mu}{p} \right\} \right. \\ &\quad \left. - \left\{ \frac{a+b+n}{p} \right\} + \left\{ \frac{a+b+\mu}{p} \right\} + \left\{ \frac{n-\mu}{p} \right\} \right) \end{aligned}$$
 
-$$\begin{aligned} &= \min_{\mu \in \mathbb{Z}} \left( \left\lfloor \frac{a+n+\mu}{p} \right\rfloor - \left\lfloor \frac{a+n}{p} \right\rfloor - \left\lfloor \frac{\mu}{p} \right\rfloor \right. \\ &\quad \left. + \left\lfloor \frac{a+b+n}{p} \right\rfloor - \left\lfloor \frac{a+b+\mu}{p} \right\rfloor - \left\lfloor \frac{n-\mu}{p} \right\rfloor \right) \\ &\leq \min_{0 \leq \mu \leq n} \text{ord}_p \left( \begin{array}{c} a+n+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n \\ n-\mu \end{array} \right). \end{aligned}$$
+$$\begin{aligned} &= \min_{\mu \in \mathbb{Z}} \left( \left\lfloor \frac{a+n+\mu}{p} \right\rfloor - \left\lfloor \frac{a+n}{p} \right\rfloor - \left\lfloor \frac{\mu}{p} \right\rfloor \right. \\ &\quad \left. + \left\lfloor \frac{a+b+n}{p} \right\rfloor - \left\lfloor \frac{a+b+\mu}{p} \right\rfloor - \left\lfloor \frac{n-\mu}{p} \right\rfloor \right) \\ &\leq \min_{0 \leq \mu \leq n} \text{ord}_p \begin{pmatrix} a+n+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n \\ n-\mu \end{pmatrix}. \end{aligned}$$
 
 Set
 
@@ -217,7 +203,7 @@ From (8), (10) and (13), (15) we deduce
 
 **Lemma 3.** *The following inclusions are valid:*
 
-$$\Phi^{-1} \cdot \left( \begin{array}{c} a+n-1+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n \\ n-\mu \end{array} \right) \in \mathbb{Z} \quad \text{for } \mu = 0, 1, \dots, n,$$
+$$\Phi^{-1} \cdot \begin{pmatrix} a+n-1+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n \\ n-\mu \end{pmatrix} \in \mathbb{Z} \quad \text{for } \mu = 0, 1, \dots, n,$$
 
 hence
 
@@ -229,7 +215,7 @@ Supplementary arithmetic information for the case  $n$  replaced by  $n+1$  is g
 
 (16)
 
-$$(n+1)\Phi'^{-1} \cdot \left( \begin{array}{c} a+n+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n+1 \\ n+1-\mu \end{array} \right) \in \mathbb{Z} \quad \text{for } \mu = 0, 1, \dots, n+1,$$
+$$(n+1)\Phi'^{-1} \cdot \begin{pmatrix} a+n+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n+1 \\ n+1-\mu \end{pmatrix} \in \mathbb{Z} \quad \text{for } \mu = 0, 1, \dots, n+1,$$
 
 hence
 
@@ -237,13 +223,13 @@ $$(n+1)\Phi'^{-1} Q_{n+1}(x) \in \mathbb{Z}[x] \quad \text{and} \quad (n+1)\Phi'
 
 *Proof.* Write
 
-$$\left( \begin{array}{c} a+n+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n+1 \\ n+1-\mu \end{array} \right) = \left( \begin{array}{c} a+n+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n \\ n-\mu \end{array} \right) \cdot \frac{a+b+n+1}{n+1-\mu}.$$
+$$\begin{pmatrix} a+n+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n+1 \\ n+1-\mu \end{pmatrix} = \begin{pmatrix} a+n+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n \\ n-\mu \end{pmatrix} \cdot \frac{a+b+n+1}{n+1-\mu}.$$
 
 Therefore, if  $p \nmid n+1-\mu$  then
 
 (17)
 
-$$\text{ord}_p \left( \begin{array}{c} a+n+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n+1 \\ n+1-\mu \end{array} \right) \geq \text{ord}_p \left( \begin{array}{c} a+n+\mu \\ \mu \end{array} \right) \left( \begin{array}{c} a+b+n \\ n-\mu \end{array} \right) \geq e'_p;$$
+$$\text{ord}_p \begin{pmatrix} a+n+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n+1 \\ n+1-\mu \end{pmatrix} \geq \text{ord}_p \begin{pmatrix} a+n+\mu \\ \mu \end{pmatrix} \begin{pmatrix} a+b+n \\ n-\mu \end{pmatrix} \geq e'_p;$$
 
 otherwise  $\mu \equiv n + 1 \pmod{p}$ , hence  $\mu/p - (n + 1)/p \in \mathbb{Z}$  yielding
 

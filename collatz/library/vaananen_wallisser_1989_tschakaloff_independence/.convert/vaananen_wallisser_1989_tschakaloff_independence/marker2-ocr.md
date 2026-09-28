@@ -59,9 +59,9 @@ $$(2) \quad \gamma = \delta(p) + (\log |s|_p)/(\log h) < \Gamma = \Gamma(1, \sig
 
 $$(3) \quad L = h_0 f(0) + \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} f^{(\tau)}(\alpha_j)$$
 
-sei eine Linearform in den Werten  $f(0), f^{(\tau)}(\alpha_j)$  mit ganzen rationalen Koeffizienten  $h_0, h_{\tau,j}$ , die nicht alle Null sind. Dann gilt: Für jedes  $\epsilon > 0$  gibt es eine effektiv berechenbare positive Konstante  $\Lambda = \Lambda(q, p, \alpha_1, \dots, \alpha_1, 1, \sigma, \epsilon)$ , so daß mit
+sei eine Linearform in den Werten  $f(0)$ ,  $f^{(\tau)}(\alpha_j)$  mit ganzen rationalen Koeffizienten  $h_0$ ,  $h_{\tau,j}$ , die nicht alle Null sind. Dann gilt: Für jedes  $\epsilon > 0$  gibt es eine effektiv berechenbare positive Konstante  $\Lambda = \Lambda(q, p, \alpha_1, \dots, \alpha_1, 1, \sigma, \epsilon)$ , so daß mit
 
-$$\theta = \theta(1, \sigma, \gamma) = \frac{21(\sigma + 1) - 1 + \sqrt{1 + 41^2(\sigma + 1)^2}}{2 - \gamma(21(\sigma + 1) + 1 + \sqrt{1 + 41^2(\sigma + 1)^2})}$$
+$$\theta = \theta(1, \sigma, \gamma) = \frac{21(\sigma + 1) - 1 + \sqrt{1 + 41^2(\sigma + 1)^2}}{2 - \gamma(21(\sigma+1) + 1 + \sqrt{1 + 41^2(\sigma+1)^2})}$$
 
 und
 
@@ -99,9 +99,7 @@ $$(7) \quad \Delta(x) = P^*(x) - P^*(0)f(x)/f(0) = - \sum_{n=0}^m \gamma_n \sum_
 
 Betrachtet man die Linearform (3), so folgt aus (7)
 
-$$(8) \quad h_0 P^*(0) + \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} P^*(\tau)(\alpha_j) =$$
-
-$$= \sum_{\tau=0}^{\sigma} \sum_{j=1}^1 h_{\tau,j} \Delta^{(\tau)}(\alpha_j) + P^*(0)L/f(0).$$
+$$(8) \quad h_0 P^*(0) + \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} P^*(\tau)(\alpha_j) = \sum_{\tau=0}^{\sigma} \sum_{j=1}^1 h_{\tau,j} \Delta^{(\tau)}(\alpha_j) + P^*(0)L/f(0).$$
 
 Um zu einer guten unteren Abschätzung von L zu kommen hat man ein Polynom  $P(x)$  zu finden, für das die Linearform
 
@@ -167,7 +165,7 @@ $$v_\rho(P^*(\sigma-i)(\alpha_j)) = ((v(j) + i - v)f + g_j - g_1)t + C_{j,i} \te
 
 Beweis. Für alle  $\mu \leq v + t + 1$  haben wir, wegen (11), (12) und (13),
 
-$$(15) \quad P_\mu(x) = q \left( \frac{t+2}{2} \right) - \left( \frac{v+t+2-\mu}{2} \right)_\rho - e(v, t) x^{v+t+1-\mu} \prod_{j=1}^{\frac{1}{2}} Q_{j,\mu}(x)$$
+$$(15) \quad P_\mu(x) = q \left( \frac{t+2}{2} \right) - \left( \frac{v+t+2-u}{2} \right)_\rho - e(v, t) x^{v+t+1-u} \prod_{j=1}^{\frac{1}{2}} Q_{j,\mu}(x)$$
 
 mit
 
@@ -187,7 +185,7 @@ $$Q_{k,\nu(j)+i}^{\nu(j)+i}(x) = (q^{\nu(j)+i}_x - \alpha_k)^{\sigma+1} \cdots$$
 
 $$(q^{\nu(j)+i-\nu(k)+1}_x - \alpha_k)^{\sigma+1} (q^{\nu(j)+i-\nu(k)}_x - \alpha_k)^{\sigma} \cdots$$
 
-$$(q^{\nu(j)+i-\nu(k)-\sigma+1}_x - \alpha_k), k = 0, 1, \dots, j-1;$$
+$$(q^{\nu(j)+i-\nu(k)}-\sigma^{+1}_x - \alpha_k), \quad k = 0, 1, \dots, j-1;$$
 
 $$Q_{j,\nu(j)+i}^{\nu(j)+i}(x) = (q^{\nu(j)+i}_x - \alpha_j)^{\sigma+1} \cdots (q^{i+1}_x - \alpha_j)^{\sigma+1}$$
 
@@ -197,11 +195,11 @@ $$Q_{k,\nu(j)+i}^{\nu(j)+i}(x) = (q^{\nu(j)+i}_x - \alpha_k)^{\sigma+1} \cdots (
 
 $$(q^{\nu(j)+i-\nu(k)+1}_x - \alpha_k)^{\sigma+1} (q^{\nu(j)+i-\nu(k)}_x - \alpha_k)^{\sigma} \cdots$$
 
-$$(q^{\nu(j)+i-\nu(k)-\sigma+1}_x - \alpha_k), k = j+1, \dots, 1.$$
+$$(q^{\nu(j)+i-\nu(k)}-\sigma^{+1}_x - \alpha_k), \quad k = j+1, \dots, 1.$$
 
 Faßt man die  $\rho$ -Potenzen in diesen Ausdrücken zusammen, so findet man, wegen (14),
 
-$$\begin{aligned} \nu_{\rho}(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j)) &= \{\binom{t+2}{2} - \binom{\nu+t+2-\nu(j)-i}{2}\}f - e(\nu, t) \\ &+ (\nu + t + 1 - \nu(j) - i)g_j + \nu_{\rho}\{(\sigma-i)! x \\ &\frac{1}{\prod_{k=j+1}^{n-1} (\alpha_j - \alpha_k)^{\sigma+1}}\} + \sum_{k=1}^{j-1} ((\sigma+1)\nu(k)g_k + \binom{\sigma+1}{2}g_k) + \\ &(\nu(j)(\sigma+1) + \sigma + \cdots + (\sigma-i+1))g_j - \\ &\sigma-i-1 \\ &\sum_{n=1}^{nf} (\sigma-i-n)(nf - g_j) + \sum_{k=j+1}^{nf} \{(\nu(j) + i)(\sigma+1)g_k - \\ &\nu(k)-1-\nu(j)-i \\ &\sum_{n=1}^{nf} (\sigma+1)(nf - g_j) - \\ &\sum_{n=1}^{\sigma} n((\nu(k) - \nu(j) - i + \sigma - n)f - g_j)\} \\ &= (\nu(j) + i - \nu)ft - e(\nu, t) + (t+1)g_j + \end{aligned}$$
+$$\begin{aligned} \nu_{\rho}(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j)) &= \{\binom{t+2}{2} - \binom{\nu+t+2-\nu(j)-i}{2}\}f - e(\nu, t) \\ &+ (\nu + t + 1 - \nu(j) - i)g_j + \nu_{\rho}\{(\sigma-i)! x \\ &\quad \frac{1}{\prod_{k=j+1}^{n-1} (\alpha_j - \alpha_k)^{\sigma+1}}\} + \sum_{k=1}^{j-1} ((\sigma+1)\nu(k)g_k + \binom{\sigma+1}{2}g_k) + \\ &(\nu(j)(\sigma+1) + \sigma + \cdots + (\sigma-i+1))g_j - \\ &\sigma-i-1 \\ &\quad \sum_{n=1}^{nf} (\sigma-i-n)(nf - g_j) + \sum_{k=j+1}^{nf} \{(\nu(j) + i)(\sigma+1)g_k - \\ &\nu(k)-1-\nu(j)-i \\ &\quad \sum_{n=1}^{nf} (\sigma+1)(nf - g_j) - \\ &\quad \sum_{n=1}^{\sigma} n((\nu(k) - \nu(j) - i + \sigma - n)f - g_j)\} \\ &= (\nu(j) + i - \nu)ft - e(\nu, t) + (t+1)g_j + \end{aligned}$$
 
 $$(\sigma + 1) \left\{ \sum_{k=1}^j v(k) g_k + \sum_{k=j+1}^1 v(j) g_k \right\} + C_{j,i}^*$$
 
@@ -245,7 +243,9 @@ $$v_\rho(c_n) > v_\rho(c_0) = \binom{t+2}{2}f - e(v,t) + \sum_{j=1}^1 \{(\sigma+
 
 Im Folgenden bedeuten  $c_1, c_2, \dots$  positive Konstanten, die nicht von  $v$  und  $t$  abhängen.
 
-HILFSATZ 3. Es gibt natürliche Zahlen  $c_1, c_2$  so daß mit
+HILFSATZ 3. Es gibt natürliche Zahlen  $c_1, c_2$  so daß
+
+mit
 
 $$\Omega = s^{f(v,t)} |_{r_0} |^{c_1} r_0^{21(\sigma+1)v+t+c_2},$$
 
@@ -315,7 +315,9 @@ $$\Delta(\mathbf{x}) = - \sum_{n=0}^m \gamma_n \sum_{j=n+1}^\infty k_j \mathbf{x
 
 Hier ist  $\gamma_n = 0$  für  $n = 0, 1, \dots, v + t$ . Daher wird
 
-$$\begin{aligned} \Delta(\tau)(\mathbf{x}) &= - \sum_{n=v+t+1}^m \gamma_n \sum_{j=n+1}^\infty j(j-1) \cdots (j-\tau+1) k_j \mathbf{x}^{j-\tau} \\ &= - \sum_{n=v+t+1}^m \gamma_n k_n \mathbf{x}^{n-\tau} \sum_{j=n+1}^\infty j(j-1) \cdots (j-\tau+1) k_j \mathbf{x}^{j-n} / k_n, \\ \tau &= 0, 1, \dots, \sigma. \end{aligned}$$
+$$\begin{aligned} \Delta(\tau)(\mathbf{x}) &= - \sum_{n=v+t+1}^m \gamma_n \sum_{j=n+1}^\infty j(j-1) \cdots (j-\tau+1) k_j \mathbf{x}^{j-\tau} \\ &= - \sum_{n=v+t+1}^m \gamma_n k_n \mathbf{x}^{n-\tau} \sum_{j=n+1}^\infty j(j-1) \cdots (j-\tau+1) k_j \mathbf{x}^{j-n} / k_n, \end{aligned}$$
+
+$$\tau = 0, 1, \dots, \sigma.$$
 
 Ferner ergibt sich
 
@@ -403,7 +405,9 @@ $$\Gamma(\beta) = (1 + 2\beta)/\Gamma_1(\beta).$$
 
 Ist  $p$  prim, dann wird
 
-$$(21) \quad 1 \leq |Y| |Y|_P \leq |Y| \max \left\{ |\Omega \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} \Delta^{(\tau)}(\alpha_j)|_P, \right. \\ \left. |\Omega P^*(0)L|_P \right\}.$$
+$$(21) \quad 1 \leq |Y| |Y|_P \leq |Y| \max \left\{ \Omega \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} \Delta^{(\tau)}(\alpha_j) \right\}_P,$$
+
+$$|\Omega P^*(0)L|_P.$$
 
 Aus Hilfsatz 3 schließen wir auf
 
@@ -432,7 +436,7 @@ $$(23) \quad HC_{24}^{\nu} R_p^{\nu^2} < 1/2$$
 
 gilt. Um dies zu erreichen, setzen wir
 
-$$(24) \quad \nu = \left[ ((1+\epsilon)(\log H)/\log R_p^{-1})^{1/2} \right] + k,$$
+$$(24) \quad \nu = [((1+\epsilon)(\log H)/\log R_p^{-1})^{1/2}] + k,$$
 
 und wählen die natürliche Zahl  $k \in \{1, 3, \dots, 2N + 1\}$  so, daß  $t \notin S$  gilt. Man rechnet leicht nach, daß aus (24) die Ungleichung (23) folgt, falls  $H \geq c_{25}$  ist.  $c_{25}$  wird hier gleich so groß gewählt, daß wir  $t > \max\{C, 1(\sigma+1)\}$  und  $\nu \geq c_{10}$  haben.
 
@@ -453,11 +457,10 @@ $$\begin{aligned}
 $$\begin{aligned}
  &= |L|_{p^H}^{\delta}(p) c_{28}^{\gamma} \Gamma_1(1-\Gamma) \gamma^2 / 2 \\
  &\leq |L|_{p^H}^{\delta}(p) c_{29}^{\sqrt{\log H}} \Gamma_1(1-\Gamma) (\log h) / (-21 \log R_p) \\
- &= |L|_{p^H}^{\delta}(p) c_{29}^{\sqrt{\log H}} \times \\
- &\quad \times \Gamma_1(1-\Gamma) (\log h) / ((\Gamma-\delta)(p)) \log h - \log |s|_p \\
- &\quad \times H \\
+ &= |L|_{p^H}^{\delta}(p) c_{29}^{\sqrt{\log H}} \times (1+\epsilon)(1-\Gamma)(\log h) / ((\Gamma-\delta)(p)) \log h - \log |s|_p \\
+ &\times H \\
  &= |L|_{p^H}^{\delta}(p) c_{29}^{\sqrt{\log H}} \Gamma_1(1+\epsilon) (1-\Gamma) / (\Gamma-\gamma) \\
- &\leq |L|_{p^H}^{\delta}(p) + (1+2\epsilon) (1-\Gamma) / (\Gamma-\gamma)
+ &\leq |L|_{p^H}^{\delta}(p) + (1+2\epsilon)(1-\Gamma) / (\Gamma-\gamma)
  \end{aligned}$$
 
 für alle  $H \geq c_{30}$ . Dabei ist  $(1-\Gamma)/(\Gamma-\gamma) = \theta$ , und der Satz ist bewiesen.

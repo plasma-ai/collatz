@@ -6,7 +6,7 @@ Yuri Bilu, Guillaume Hanrot, Paul M. Voutier
 
 Yuri Bilu, Guillaume Hanrot, Paul M. Voutier. Existence of Primitive Divisors of Lucas and Lehmer Numbers. [Research Report] RR-3792, INRIA. 1999, pp.41. <[inria-00072867](#)>
 
-**HAL Id: inria-00072867**
+**HAL Id: [inria-00072867](#)**
 
 **<https://inria.hal.science/inria-00072867v1>**
 
@@ -85,7 +85,7 @@ Beno Eckmann [32], p. xxiii
 | <b>7 Numerical solution of Thue equations: an overview</b>                           | <b>22</b> |
 | <b>8 The final attack</b>                                                            | <b>27</b> |
 | <b>Appendix (by M. Mignotte)</b>                                                     |           |
-| <b>A variant of a theorem of Laurent-Mignotte-Nesterenko</b>                         | <b>33</b> |
+| <b>A variant of a theorem of Laurent-Mignotte-Nesterenko</b>                         |           |
 
 ## 1 Introduction
 
@@ -129,13 +129,11 @@ It will be convenient to use the following terminology. A Lucas (respectively Le
 
 **Remark 1.2** If  $n \neq 2$  and  $(\alpha, \beta)$  is a Lucas pair, then, as follows from Remark 1.1,  $(\alpha, \beta)$  is an *n-defective Lucas* pair if and only if it is an *n-defective Lehmer* pair.
 
-In these terms, the previously mentioned results can be formulated as follows<sup>1</sup>.
+In these terms, the previously mentioned results can be formulated as follows[^1].
 
 **Theorem A (Carmichael, Ward)** *For  $n > 12$  there are no n-defective real Lucas and Lehmer pairs.*
 
-The situation is much more complicated for non-real Lucas and Lehmer pairs. “Nothing appears to be known about the intrinsic divisors of Lucas and Lehmer numbers when  $\alpha$  and  $\beta$  are complex,”— wrote Ward [42], p. 230, in 1955. Only in 1974 did Schinzel [34] prove the non-existence of *n-defective Lucas* and *Lehmer pairs* for *n* exceeding an effectively computable absolute constant  $n_0$ . (Previously, Postnikova and Schinzel [31] did
-
-<sup>1</sup>In the introduction we number with letters (Theorem A, etc.) results that are only quoted but not proved in the present paper.
+The situation is much more complicated for non-real Lucas and Lehmer pairs. “Nothing appears to be known about the intrinsic divisors of Lucas and Lehmer numbers when  $\alpha$  and  $\beta$  are complex,”— wrote Ward [42], p. 230, in 1955. Only in 1974 did Schinzel [34] prove the non-existence of *n-defective Lucas* and *Lehmer pairs* for *n* exceeding an effectively computable absolute constant  $n_0$ . (Previously, Postnikova and Schinzel [31] did it with  $n_0$  depending on  $\alpha$  and  $\beta$ .) While Carmichael and Ward used skillful but, in principle, elementary arguments, Schinzel's proof relied upon deep tools of transcendence theory (Gelfond-Baker inequality).
 
 Table 1:
 
@@ -149,8 +147,6 @@ Table 1:
 | 13  | (1, -7)                                                               |
 | 18  | (1, -7)                                                               |
 | 30  | (1, -7)                                                               |
-
-it with  $n_0$  depending on  $\alpha$  and  $\beta$ .) While Carmichael and Ward used skillful but, in principle, elementary arguments, Schinzel's proof relied upon deep tools of transcendence theory (Gelfond-Baker inequality).
 
 Stewart [35] made Schinzel's result explicit by showing that  $n_0 = e^{452} 4^{67}$  would do. This was improved to  $n_0 = 2 \cdot 10^{10}$  in [39] and to  $n_0 = 30030$  in [40]:
 
@@ -329,15 +325,15 @@ Our argument relies upon the results of Stewart [36], though Stewart himself cre
 
 **Proposition 2.1** *Let  $(\alpha, \beta)$  be a Lehmer pair and  $\{\tilde{u}_n\}$  the corresponding sequence of Lehmer numbers. Then:*
 
-- i. For all positive integers  $n$  we have  $(\alpha\beta, \tilde{u}_n) = 1$ .
-- ii. If  $d|n$  then  $\tilde{u}_d|\tilde{u}_n$  and  $(\tilde{u}_n/\tilde{u}_d, \tilde{u}_d)$  divides  $n/d$ .
-- iii. For all positive integers  $m$  and  $n$  we have  $(\tilde{u}_m, \tilde{u}_n) = \tilde{u}_{(m,n)}$ .
-- iv. If a prime  $p$  does not divide  $\alpha\beta(\alpha^2 - \beta^2)^2$  then  $p$  divides  $\tilde{u}_{p-1}\tilde{u}_{p+1}$ .
-- v. If a prime  $p$  divides  $\tilde{u}_m$  then  $p$  divides  $\tilde{u}_{mp}/\tilde{u}_m$ .
-- vi. If in the previous item  $p > 2$  then  $p$  exactly  $2$  divides  $\tilde{u}_{mp}/\tilde{u}_m$ .
-- vii. If  $4|\tilde{u}_m$  then  $2$  exactly divides  $\tilde{u}_{2m}/\tilde{u}_m$ .
-- viii. If a prime  $p > 2$  divides  $(\alpha - \beta)^2$  then  $p$  divides  $\tilde{u}_p$ ; if  $p > 3$  then  $p$  exactly divides  $\tilde{u}_p$ .
-- ix. If a prime  $p$  divides  $(\alpha + \beta)^2$  then  $p$  divides  $\tilde{u}_{2p}$ ; if  $p > 3$  then  $p$  exactly divides  $\tilde{u}_{2p}$ .
+1. i. For all positive integers  $n$  we have  $(\alpha\beta, \tilde{u}_n) = 1$ .
+2. ii. If  $d|n$  then  $\tilde{u}_d|\tilde{u}_n$  and  $(\tilde{u}_n/\tilde{u}_d, \tilde{u}_d)$  divides  $n/d$ .
+3. iii. For all positive integers  $m$  and  $n$  we have  $(\tilde{u}_m, \tilde{u}_n) = \tilde{u}_{(m,n)}$ .
+4. iv. If a prime  $p$  does not divide  $\alpha\beta(\alpha^2 - \beta^2)^2$  then  $p$  divides  $\tilde{u}_{p-1}\tilde{u}_{p+1}$ .
+5. v. If a prime  $p$  divides  $\tilde{u}_m$  then  $p$  divides  $\tilde{u}_{mp}/\tilde{u}_m$ .
+6. vi. If in the previous item  $p > 2$  then  $p$  exactly  $2$  divides  $\tilde{u}_{mp}/\tilde{u}_m$ .
+7. vii. If  $4|\tilde{u}_m$  then  $2$  exactly divides  $\tilde{u}_{2m}/\tilde{u}_m$ .
+8. viii. If a prime  $p > 2$  divides  $(\alpha - \beta)^2$  then  $p$  divides  $\tilde{u}_p$ ; if  $p > 3$  then  $p$  exactly divides  $\tilde{u}_p$ .
+9. ix. If a prime  $p$  divides  $(\alpha + \beta)^2$  then  $p$  divides  $\tilde{u}_{2p}$ ; if  $p > 3$  then  $p$  exactly divides  $\tilde{u}_{2p}$ .
 
 **Proof** This is a summary of Lemmas 1–5 from [36]. Only assertion  $\tilde{u}_d|\tilde{u}_n$  from item (ii) is not formally stated by Stewart but it is quite classical and easy to prove. (Indeed, if  $n \equiv d \pmod{2}$  then  $\tilde{u}_n/\tilde{u}_d = (\alpha^n - \beta^n)/(\alpha^d - \beta^d) \in \mathbb{Z}$ . This reduces the assertion to the case when  $d$  is odd and  $n = 2d$ , when  $\tilde{u}_n/\tilde{u}_d = (\alpha^d + \beta^d)/(\alpha + \beta) \in \mathbb{Z}$ .) Notice that Stewart’s  $u_n$  corresponds to our  $\tilde{u}_n$ , while his  $\tilde{u}_n$  has a different meaning. ■
 
@@ -379,7 +375,7 @@ The following two polynomials will play crucial role in the sequel. The first on
 
 $$\Phi_n(X, Y) = \prod_{\substack{1 \leq k < n \\ (k, n) = 1}} (Y - e^{2\pi ik/n} X) \in \mathbb{Z}(X, Y).$$
 
-The second one is  $F_n(X, Y)$ , the homogeneous real cyclotomic polynomial of order  $n > 2$ :
+The second one is  $F_n(X, Y)$ , the homogeneous *real* cyclotomic polynomial of order  $n > 2$ :
 
 $$F(X, Y) = \prod_{\substack{1 \leq k < n/2 \\ (k, n) = 1}} (Y - 2 \cos(2\pi k/n) \cdot X) \in \mathbb{Z}(X, Y).$$
 
@@ -391,7 +387,7 @@ $$x = \alpha\beta \quad \text{and} \quad y = \alpha^2 + \beta^2 \quad (16)$$
 
 are rational integers, which implies that  $\Phi_n(\alpha, \beta) = F_n(x, y) \in \mathbb{Z}$  for  $n > 2$ .
 
-Stewart [36], Lemma 6, showed that the prime divisors of the rational integer  $\Phi_n(\alpha, \beta)$  satisfy very restrictive conditions. The following trivial observation is crucial for his argument<sup>3</sup>:
+Stewart [36], Lemma 6, showed that the prime divisors of the rational integer  $\Phi_n(\alpha, \beta)$  satisfy very restrictive conditions. The following trivial observation is crucial for his argument[^3]:
 
 $$(n > 2, d < n, d|n) \implies \Phi_n|(\tilde{u}_n/\tilde{u}_d). \quad (17)$$
 
@@ -428,8 +424,6 @@ To complete the proof of the “only if” assertion, it remains to establish th
 $$p \text{ exactly divides } \Phi_n. \quad (22)$$
 
 We consider two cases, which correspond to (19) and (20), respectively.
-
-<sup>3</sup>When the Lehmer pair  $(\alpha, \beta)$  is fixed, we write sometimes  $\Phi_n$  instead of  $\Phi_n(\alpha, \beta)$ .
 
 In this case  $m_p|(n/p)$ . Hence  $p|\tilde{u}_{n/p}$ .
 
@@ -571,13 +565,13 @@ $$\Phi_8 = (p - q\eta\sqrt{2})(p + q\bar{\eta}\sqrt{2}) \in \{\pm 1, \pm 2\},$$
 
 where  $\eta = 1 + \sqrt{2}$  and  $\bar{\eta} = 1 - \sqrt{2}$ . Since  $\eta$  is the fundamental unit of  $\mathbb{Q}(\sqrt{2})$ , we have one of the two options
 
-$$p - q\eta\sqrt{2} = \epsilon_0 \eta^{\epsilon k}, \quad p + q\bar{\eta}\sqrt{2} = \epsilon_0 \bar{\eta}^{\epsilon k}, \quad (36)$$
+$$p - q\eta\sqrt{2} = \epsilon_0 \eta^{\epsilon k}, \quad p + q\bar{\eta}\sqrt{2} = \epsilon_0 \bar{\eta}^{\epsilon k}, \tag{36}$$
 
-$$p - q\eta\sqrt{2} = \epsilon_0 \sqrt{2} \eta^{\epsilon k}, \quad p + q\bar{\eta}\sqrt{2} = -\epsilon_0 \sqrt{2} \bar{\eta}^{\epsilon k}, \quad (37)$$
+$$p - q\eta\sqrt{2} = \epsilon_0 \sqrt{2} \eta^{\epsilon k}, \quad p + q\bar{\eta}\sqrt{2} = -\epsilon_0 \sqrt{2} \bar{\eta}^{\epsilon k}, \tag{37}$$
 
 where  $\epsilon_0, \epsilon \in \{1, -1\}$  and  $k$  is a non-negative integer. Replacing  $(\alpha, \beta)$  by an equivalent Lehmer pair, we may assume that
 
-$$\epsilon_0 = -\epsilon^{k+1} \text{ in (36) and } \epsilon_0 = -\epsilon^k \text{ in (37)}. \quad (38)$$
+$$\epsilon_0 = -\epsilon^{k+1} \text{ in (36) and } \epsilon_0 = -\epsilon^k \text{ in (37)}. \tag{38}$$
 
 Resolving the linear equations and using (38), we obtain  $p = \rho_{k-\epsilon}$ ,  $q = \pi_k$  in case (36) and  $p = 2\pi_{k-\epsilon}$ ,  $q = \rho_k$  in case (37), where the sequences  $\{\pi_k\}$  and  $\{\rho_k\}$  are defined in Table 4. (Mention that  $\{\pi_k\}$  is known as *Pell sequence*, and  $\{2\rho_k\}$  is the *companion Pell sequence*, see [33], pp. 43–44.)
 
@@ -595,7 +589,7 @@ $$\Phi_8 = (p - q\eta)(p - q\bar{\eta}) \in \{\pm 1, \pm 2, \pm 3, \pm 6\},$$
 
 where  $\eta = 2 + \sqrt{3}$  and  $\bar{\eta} = 2 - \sqrt{3}$ . Since  $\eta$  is the fundamental unit of  $\mathbb{Q}(\sqrt{3})$ , and since  $2 = -\theta\bar{\theta} = -\theta^2\eta$ , where  $\theta = 1 + \sqrt{3}$  and  $\bar{\theta} = 1 - \sqrt{3}$ , we have one of the following four options:
 
-$$p - q\eta = \epsilon_0 \eta^{\epsilon k}, \quad p - q\bar{\eta} = \epsilon_0 \bar{\eta}^{\epsilon k}, \quad (39)$$
+$$p - q\eta = \epsilon_0 \eta^{\epsilon k}, \quad p - q\bar{\eta} = \epsilon_0 \bar{\eta}^{\epsilon k}, \tag{39}$$
 
 $$p - q\eta = \epsilon_0 \sqrt{3} \eta^{\epsilon_k}, \quad p - q\bar{\eta} = -\epsilon_0 \sqrt{3} \bar{\eta}^{\epsilon_k}, \quad (40)$$
 
@@ -661,7 +655,7 @@ Therefore  $n'$  is totally non-defective by Corollary 4.3 and Proposition 4.4. 
 
 In this section we show that for an  $n$ -defective Lehmer pair  $(\alpha, \beta)$ , the quotient  $\beta/\alpha$  is extremely close to a primitive  $n$ -th root of unity. The basic argument goes back to Schinzel [34] and Stewart [35], but the idea of using (47) and (49) seems to be new.
 
-**Theorem 5.1** *Let  $n \geq 31$  be an integer and  $(\alpha, \beta)$  an  $n$ -defective Lehmer pair<sup>4</sup>. Put  $\gamma = \beta/\alpha$ . Then there exists a (single) primitive  $n$ -th root of unity  $\xi$  such that*
+**Theorem 5.1** *Let  $n \geq 31$  be an integer and  $(\alpha, \beta)$  an  $n$ -defective Lehmer pair[^4]. Put  $\gamma = \beta/\alpha$ . Then there exists a (single) primitive  $n$ -th root of unity  $\xi$  such that*
 
 $$0 < \phi := |\arg(\gamma\xi^{-1})| < \min \left( \pi/n, c_1(n)|\alpha|^{-\varphi(n)} \right), \tag{46}$$
 
@@ -678,8 +672,6 @@ $$\begin{aligned} |\arg \gamma^d| &> d\pi/n && \text{if } d|n \text{ but } m \nm
 For any  $z \in \mathbb{C}$  with  $|z| = 1$  one has
 
 $$(2/\pi)|\arg z| \leq |z - 1| \leq |\arg z|. \tag{48}$$
-
-<sup>4</sup>which is non-real by Theorem A
 
 $$\begin{aligned} 2d/n &\leq |\gamma^d - 1| \leq 2 \quad \text{if } d|n \text{ but } m \nmid d, \\ (2/\pi)d\phi &\leq |\gamma^d - 1| \leq d\phi \quad \text{if } m|d|n. \end{aligned} \quad (49)$$
 
@@ -869,7 +861,7 @@ In particular, every odd square-free  $n > 2145$  is totally non-defective. ■
 
 In this section we deviate from our main subject to review methods for numerical solution of Thue equations of high degree. We shall use these methods for solving the equation (25).
 
-The history of numerical solution of Diophantine equations dates back to 1969, when Baker and Davenport [2] completely solved a system of two Pell equations. They used the well-known fact that every “large” solution gives rise to a “very small” value of the linear form  $\Lambda(b_1, b_2) = \log \alpha_0 + b_1 \log \alpha_1 1 + b_2 \log \alpha_2$  (where  $\alpha_0$ ,  $\alpha_1$  and  $\alpha_2$  are explicitly given algebraic numbers) at an integral point  $(b_1, b_2)$ . Using Baker’s theory of logarithmic forms, they obtained a huge (around  $10^{400}$ ) upper bound for  $\max(|b_1|, |b_2|)$ . After this, expanding  $\log \alpha_2 / \log \alpha_1$  into a continued fraction, they showed that  $|\Lambda(b_1, b_2)|$  cannot be too small when  $b_1$  and  $b_2$  run the integers below the huge bound. Therefore the system cannot have “large” solutions, while “small” solutions can be easily enumerated.
+The history of numerical solution of Diophantine equations dates back to 1969, when Baker and Davenport [2] completely solved a system of two Pell equations. They used the well-known fact that every “large” solution gives rise to a “very small” value of the linear form  $\Lambda(b_1, b_2) = \log \alpha_0 + b_1 \log \alpha_1 + b_2 \log \alpha_2$  (where  $\alpha_0$ ,  $\alpha_1$  and  $\alpha_2$  are explicitly given algebraic numbers) at an integral point  $(b_1, b_2)$ . Using Baker’s theory of logarithmic forms, they obtained a huge (around  $10^{400}$ ) upper bound for  $\max(|b_1|, |b_2|)$ . After this, expanding  $\log \alpha_2 / \log \alpha_1$  into a continued fraction, they showed that  $|\Lambda(b_1, b_2)|$  cannot be too small when  $b_1$  and  $b_2$  run the integers below the huge bound. Therefore the system cannot have “large” solutions, while “small” solutions can be easily enumerated.
 
 This idea was developed in various directions by Pethő, Steiner, Tzanakis, de Weger, and many other authors. The subject became especially popular when Lenstra, Lenstra and Lovasz [23] suggested a polynomially quick algorithm for finding an “almost shortest” vector in a lattice (referred to as LLL-algorithm in the sequel). The LLL-algorithm made it possible to extend the idea of Baker and Davenport to logarithmic forms in three or more variables, when continued fractions can not be used anymore. See [37, 27] for a detailed description of the methods, history of the subject and extensive bibliography up to 1989.
 
@@ -1097,7 +1089,7 @@ $$\{3, 5, 4, 7, 11, 13, 17, \dots\} \quad (90)$$
 
 be the set of all odd primes together with 4, ordered as indicated; that is, 5 precedes 4 and otherwise the ordering is natural. Let  $d$  be the smallest (with respect to this ordering) divisor of  $\varphi(n)/2$  from the set (90). Then we have two cases: **Case A:**  $d \leq 11$  and **Case B:**  $d \geq 13$ .
 
-### 8.1 Case A
+## 8.1 Case A
 
 We have three options.
 
@@ -1155,11 +1147,9 @@ The subgroup  $\Gamma$  of  $\mathcal{G}$  of index  $m$  corresponds in (95) to
 
 ### 8.2.1 Unit group and set M
 
-In the Case B, the field  $\mathbb{K}$  is of large degree (at least 13) and of large discriminant<sup>5</sup>. This makes the computation of the class group and unit group by the Buchmann-Cohen-Diaz y Diaz-Olivier method very troublesome, and the certification almost hopeless.
+In the Case B, the field  $\mathbb{K}$  is of large degree (at least 13) and of large discriminant[^5]. This makes the computation of the class group and unit group by the Buchmann-Cohen-Diaz y Diaz-Olivier method very troublesome, and the certification almost hopeless.
 
 However, even if the computation of a system of fundamental units seems intractable, we can compute very easily a system of units of full rank, obtained by taking the norm of the circular units of  $\mathbb{L}^{(P)}$ .
-
-<sup>5</sup>more precisely, of large degree and of large root-discriminant  $D_{\mathbb{K}}^{1/[\mathbb{K}:\mathbb{Q}]}$ 
 
 **Lemma 8.3** For every  $a \in \mathcal{G}$  the algebraic number  $\xi_a = |\sin(\pi a/P)/\sin(\pi/P)|$  is well-defined, and  $(\xi_a)_{a \in \mathcal{G} \setminus \{1\}}$  is a full rank system of independent units of the field  $\mathbb{L}^{(P)}$ . Further, let  $a_0 = 1, a_1, \dots, a_m \in \mathcal{G}$  be a system of representatives modulo  $\Gamma$ , and  $\eta_i = N_{\mathbb{L}^{(P)}/\mathbb{K}}(\xi_{a_i})$ . Then  $(\eta_1, \dots, \eta_{m-1})$  is a full rank system of independent units of the field  $\mathbb{K}$ .
 
@@ -1183,13 +1173,11 @@ We also need to compute the set  $M$ . With our choice of the field  $\mathbb{K}
 
 The computationally limiting step of the algorithms of [6, 8, 18], once the algebraic number theory data is known, is inverting the matrix  $[\log |\sigma_i(\eta_j)|]$ , which is implicitly required to derive identity (81) from (80).
 
-Because of the very high precision needed in this step<sup>6</sup> (we need to know  $\delta_i$  and  $\lambda_i$  to a very high precision for the reduction step, up to several thousand digits in the worst case), and the extremely large dimension of the matrix in certain cases (up to 359), it is unrealistic to use straightforward Gauss elimination; we have to exploit the particular form of the matrix (coming from the fact that the field is abelian) to derive a computationally sound formula for the inverse matrix.
+Because of the very high precision needed in this step[^6] (we need to know  $\delta_i$  and  $\lambda_i$  to a very high precision for the reduction step, up to several thousand digits in the worst case), and the extremely large dimension of the matrix in certain cases (up to 359), it is unrealistic to use straightforward Gauss elimination; we have to exploit the particular form of the matrix (coming from the fact that the field is abelian) to derive a computationally sound formula for the inverse matrix.
 
 **Lemma 8.4** Let  $G$  be a finite abelian group,  $\hat{G}$  its dual group, and  $f$  a  $\mathbb{C}$  valued function on  $G$ . Put  $M = [f(\sigma\tau^{-1}) - f(\sigma)]_{\sigma, \tau \neq 1}$ . Then  $\det M = \prod_{\chi \in \hat{G} \setminus \{1\}} \sum_{\sigma} \chi(\sigma) f(\sigma)$  and  $M^{-1} = [a_{\sigma\tau}]$  where
 
 $$a_{\sigma\tau} = \sum_{\chi \neq 1} \frac{\chi(\tau^{-1})(\chi(\sigma) - 1)}{|G| \sum_{\alpha} f(\alpha) \chi(\alpha)} \quad (98)$$
-
-<sup>6</sup>For the control of the precision in Case A, see [6], Lemma 2.4.2.
 
 **Proof** We follow the proof presented in [41], Lemma 5.26, for the first part of the lemma. Let  $H$  be the vector space of  $\mathbb{C}$ -valued functions  $h$  on  $G$  such that  $\sum_{\sigma} h(\sigma) = 0$ . The group  $G$  acts on  $H$  by translation, that is,  $(\sigma h)(X) = h(\sigma X)$ . Define  $T$  as the linear transformation  $T = \sum_{\sigma} f(\sigma)\sigma$ .
 
@@ -1241,7 +1229,7 @@ Note that the algorithm readily distributes; even for a single value of  $n$ , d
 
 We acknowledge the support of GDR MEDICIS and Technische Universität Graz, who kindly allowed us to use their computer resources to complete the computations described in this section.
 
-A variant of a theorem of Laurent-Mignotte-Nesterenko<sup>7</sup>
+A variant of a theorem of Laurent-Mignotte-Nesterenko[^7]
 
 A.1 Introduction.
 
@@ -1259,7 +1247,7 @@ The main result of [21] is:
 
 $$g = \frac{1}{4} - \frac{N}{12RS}, \quad b = \frac{((R-1)b_2 + (S-1)b_1)}{2} \left( \prod_{k=1}^{K-1} k! \right)^{-2/(K^2-K)}.$$
 
-Let  $a_1, a_2$  be positive real numbers such that<sup>8</sup>
+Let  $a_1, a_2$  be positive real numbers such that[^8]
 
 $$a_i \geq \rho |\log \alpha_i| - \log |\alpha_i| + 2Dh(\alpha_i),$$
 
@@ -1288,10 +1276,6 @@ $$a \geq 0.5\rho |\log \alpha| + Dh(\alpha). \tag{A.6}$$
 Put
 
 $$\lambda = \log \rho, \quad a_1 = \rho\pi, \quad a_2 = 2a, \quad b' = b_1/a_2 + b_2/a_1.$$
-
-<sup>7</sup>The original manuscript of Mignotte was edited by Yu. Bilu in order to make it compatible with the notation, style and purposes of the present paper. Bilu accepts full responsibility for all remaining inaccuracies.
-
-<sup>8</sup>Recall that  $h(\alpha)$  stands for the absolute logarithmic height of the algebraic number  $\alpha$  (see Subsection 1.1).
 
 $$\frac{\lambda k}{2} - \frac{\sqrt{k}}{3} - \frac{1}{6a_1} + \frac{1}{24a_1(1 + 2a_1\sqrt{k})} \geq 0. \quad (\text{A.7})$$
 
@@ -1413,7 +1397,7 @@ $$\begin{aligned} \log \Lambda &\geq -(S_2 - 1)Dh(\alpha) - \log(S_2 - 1) - D\lo
 
 It is easy to see that
 
-$$1.4(S_2 - 1)a_2 \leq kL^2 a_1 a_2 \lambda. \quad (\text{A.24})$$
+$$1.4(S_2 - 1)a_2 \leq kL^2a_1a_2\lambda. \quad (\text{A.24})$$
 
 Indeed,  $S_2 - 1 \leq \sqrt{(K-1)La_1/a_2} \leq \sqrt{k}La_1$ . This reduces (A.24) to the inequality  $1.4 \leq \sqrt{k}\lambda L$ , which is an immediate consequence of (A.14) and (A.17). This proves (A.24), which shows that (A.23) is sharper than the desired (A.10). This completes the proof in the first case.
 
@@ -1421,7 +1405,7 @@ Indeed,  $S_2 - 1 \leq \sqrt{(K-1)La_1/a_2} \leq \sqrt{k}La_1$ . This reduces (A
 
 In this case
 
-$$\begin{aligned} \text{Card } \{\alpha_1^r \alpha_2^s : 0 \leq r < R_1, \quad 0 \leq s < S_1\} &= 2S_1 \geq L, \\ \text{Card } \{rb_2 + sb_1 : 0 \leq r < R_2, \quad 0 \leq s < S_2\} &= R_2 S_2 > (K-1)L. \end{aligned}$$
+$$\begin{aligned} \text{Card } \{\alpha_1^r \alpha_2^s : 0 \leq r < R_1, \quad 0 \leq s < S_1\} &= 2S_1 \geq L, \\ \text{Card } \{rb_2 + sb_1 : 0 \leq r < R_2, \quad 0 \leq s < S_2\} &= R_2S_2 > (K-1)L. \end{aligned}$$
 
 Thus, conditions (A.1) and (A.2) of Theorem A.1.1 are satisfied. Concerning condition (A.3) it remains to prove, by (A.21), that  $\Theta \geq 0$ . Using (A.16), we obtain
 
@@ -1605,7 +1589,7 @@ as wanted. This completes the proof of Theorem A.1.3. ■
 
 [36] *C. Stewart*, On divisors of Fermat, Fibonacci, Lucas and Lehmer numbers, Proc. London Math. Soc. (3) **35** (1977), 425–447.
 
-[37] *N. Tzanakis*, *B.M.M. de Weger*, On the Practical Solution of the Thue Equation, J. Number Th. **31** (1989), 99–132.
+[37] *N. Tzanakis, B.M.M. de Weger*, On the Practical Solution of the Thue Equation, J. Number Th. **31** (1989), 99–132.
 
 [38] *P.M. Voutier*, Primitive divisors of Lucas and Lehmer sequences, Math. Comp. **64** (1995), 869–888.
 
@@ -1643,3 +1627,17 @@ INRIA, Domaine de Voluceau, Rocquencourt, BP 105, 78153 LE CHESNAY Cedex (France
 <http://www.inria.fr>
 
 ISSN 0249-6399
+
+[^1]: In the introduction we number with letters (Theorem A, etc.) results that are only quoted but not proved in the present paper.
+
+[^3]: When the Lehmer pair  $(\alpha, \beta)$  is fixed, we write sometimes  $\Phi_n$  instead of  $\Phi_n(\alpha, \beta)$ .
+
+[^4]: which is non-real by Theorem A
+
+[^5]: more precisely, of large degree and of large *root-discriminant*  $D_{\mathbb{K}}^{1/[\mathbb{K}:\mathbb{Q}]}$ 
+
+[^6]: For the control of the precision in Case A, see [6], Lemma 2.4.2.
+
+[^7]: The original manuscript of Mignotte was edited by Yu. Bilu in order to make it compatible with the notation, style and purposes of the present paper. Bilu accepts full responsibility for all remaining inaccuracies.
+
+[^8]: Recall that  $h(\alpha)$  stands for the absolute logarithmic height of the algebraic number  $\alpha$  (see Subsection 1.1).

@@ -34,7 +34,7 @@ The Collatz conjecture asserts that every orbit reaches 1. Tao proved a far-reac
 
 *Key words and phrases.* Collatz problem, Syracuse map, natural density, first passage, Diophantine approximation, formal proof, Lean.
 
-As a precursor to the present extension, we formalized Tao’s published almost-bounded-orbits theorem in Lean 4, including formal counterparts of the main reductions and estimates in Propositions 1.9, 1.11, 1.14, and 1.17, Lemma 7.7, Proposition 7.8, and the Section 3 telescope, rather than only its terminal statement [15]. The present development reuses that checked foundation and formalizes the additional natural-counting transport, the Rhin phase input, and the logarithmic-time bookkeeping. The exact precursor endpoint and module map are identified in [section 8](#).
+As a precursor to the present extension, we formalized Tao’s published almost-bounded-orbits theorem in Lean 4, including formal counterparts of the main reductions and estimates in Propositions 1.9, 1.11, 1.14, and 1.17, Lemma 7.7, Proposition 7.8, and the Section 3 telescope, rather than only its terminal statement [15]. The present development reuses that checked foundation and formalizes the additional natural-counting transport, the Rhin phase input, and the logarithmic-time bookkeeping. The exact precursor endpoint and module map are identified in section 8.
 
 Tao explains that the multiplicative uncertainty  $\exp(O(\sqrt{n}))$  in his trajectory approximation is the main reason for using logarithmic rather than natural density. He also explicitly anticipated a natural-density refinement: Remark 1.4 calls it plausible, while Remark 1.16 identifies fine-scale mixing of the entire random affine map as a likely missing input. Remark 7.5 separately suggests Baker-type control of his black set from Diophantine information on  $\log 3/\log 2$  [15, Remarks 1.4, 1.16, and 7.5]. The Rhin estimate below is used at a different point: it compares natural-counting and logarithmic passage laws through phase discrepancy.
 
@@ -143,7 +143,7 @@ $$\alpha = \frac{1001}{1000}.$$
 
 For  $y \geq 1$ , let
 
-$$B_y = \{N \in \mathbb{N} : N \text{ odd, } [y] \leq N \leq [y^\alpha]\}.$$
+$$B_y = \{N \in \mathbb{N} : N \text{ odd, } \lceil y \rceil \leq N \leq \lfloor y^\alpha \rfloor\}.$$
 
 Whenever  $B_y \neq \emptyset$ , we use two laws on this same finite block. The natural-counting law is
 
@@ -297,9 +297,9 @@ Let  $I_{b,j}^\sigma(E)$  denote the scheduled reference profile restricted to t
 
 **Lemma 3.4** (Interior and full reference profiles). *Assume (14),  $d > 0$ , and  $d < 1/(2\kappa)$ . For all sufficiently large  $B$ , uniformly in  $b, j, E, \sigma$ ,*
 
-$$|I_{b,j}^\sigma(E) - \mathcal{Z}_B(E)| \leq 5R_d(B), \quad (24)$$
+$$\left| I_{b,j}^\sigma(E) - \mathcal{Z}_B(E) \right| \leq 5R_d(B), \quad (24)$$
 
-$$|F_{b,j}^\sigma(E) - \mathcal{Z}_B(E)| \leq 6R_d(B). \quad (25)$$
+$$\left| F_{b,j}^\sigma(E) - \mathcal{Z}_B(E) \right| \leq 6R_d(B). \quad (25)$$
 
 *Proof.* We separate the analytic estimate from the passage bookkeeping. Fix a tube constant  $C \geq 1/2$ , later  $C = 40$ , and write
 
@@ -425,9 +425,7 @@ $$\frac{1}{2\kappa} = \frac{5}{143} = 0.0349650349 \dots < \frac{1}{20},$$
 
 so (39) reduces to  $0 < d < 5/143$ . This is why the exact margin in (5) matters: 0.034965 is below the open cap, not an alternate notation for it.
 
-We summarize the analytic proof of [theorem 3.1](#). On each source block, the Syracuse valuation word is grouped first by its fiber data and then by phase. Lemma 3.3 controls the phase orbit; the affine and Gaussian estimates produce (26); the common-center calculation and terminal reconstruction give (29). Exact source mixing, top-endpoint control, finite
-
-totalization, and the real-floor triangle then give (37). The scheduled band argument above gives (12); the never-hit event is a subset of this scheduled event. Keeping the power error separate prevents the no-hit exponent from degrading the caller-selected  $d$ .
+We summarize the analytic proof of [theorem 3.1](#). On each source block, the Syracuse valuation word is grouped first by its fiber data and then by phase. Lemma 3.3 controls the phase orbit; the affine and Gaussian estimates produce (26); the common-center calculation and terminal reconstruction give (29). Exact source mixing, top-endpoint control, finite totalization, and the real-floor triangle then give (37). The scheduled band argument above gives (12); the never-hit event is a subset of this scheduled event. Keeping the power error separate prevents the no-hit exponent from degrading the caller-selected  $d$ .
 
 For orientation, the load-bearing chain is
 
@@ -623,7 +621,7 @@ $$\frac{\log N - \log b}{\log 2} < m. \quad (63)$$
 
 *Proof.* By lemma 7.1,  $N \leq 2^m \text{Col}^m(N) < 2^m b$ . Positivity of the left side forces  $b > 0$ . Taking logarithms and dividing by  $\log 2 > 0$  gives (63).  $\square$ 
 
-Apply theorem 1.1 to  $f(N) = \sqrt{N}$ . On its density-one good set, the theorem supplies a raw witness below  $\sqrt{N}$  with the upper clock. Since  $\log \sqrt{N} = \frac{1}{2} \log N$ , proposition 7.2 supplies the strict lower inequality for every raw witness below  $\sqrt{N}$ , and hence for the one supplied by the theorem. This proves [corollary 1.3](#).
+Apply theorem 1.1 to  $f(N) = \sqrt{N}$ . On its density-one good set, the theorem supplies a raw witness below  $\sqrt{N}$  with the upper clock. Since  $\log \sqrt{N} = \frac{1}{2} \log N$ , proposition 7.2 supplies the strict lower inequality for every raw witness below  $\sqrt{N}$ , and hence for the one supplied by the theorem. This proves corollary 1.3.
 
 The argument is specific to the raw clock. Equality in (62) along a chain of halvings shows why a logarithmic lower budget is unavoidable for sufficiently strong descent. In contrast, a single Syracuse step may divide by  $2^v$  with unbounded  $v$ , so no analogous pointwise lower constant follows for Syracuse time.
 
@@ -825,7 +823,7 @@ The independent phase-discrepancy/Koksma term contributes the first line of (84)
 
 **C.2. Two normalized physical profiles.** The same original endpoint  $M$  and the same positive physical valuation window are used for both laws. Write  $z = z_{b,j}$ ,  $A = \log(z/M)/\log 2$ ,  $\theta = \log_2 3$ , and
 
-$$\mathcal{I}_{b,j} = \{\nu \in \mathbb{N}_{>0} : \nu + m_0(B) \in [\lceil \log(z/B) / \log(4/3) - 3W \rceil, \\ \lfloor \log(ze^{\beta_b}/B) / \log(4/3) + 3W \rfloor]\}.$$
+$$\mathcal{I}_{b,j} = \{\nu \in \mathbb{N}_{>0} : \nu + m_0(B) \in [\lceil \log(z/B) / \log(4/3) - 3W \rceil, \\ \lceil \log(ze^{\beta_b}/B) / \log(4/3) + 3W \rceil]\}.$$
 
 For any real  $A'$ , let
 
@@ -863,7 +861,7 @@ The finite affine-to-Gaussian calculation proves
 
 $$|R_H - \beta_b / \log(4/3)| \leq E_H^{\text{raw}}, \quad |R_F - (e^{\beta_b} - 1) / \log(4/3)| \leq E_F^{\text{raw}}. \quad (81)$$
 
-In ND/Discrepancy/, equations (77)–(80) unfold `ndA5ReciprocalTwoProfileA6Error` and `ndA5FlatTwoProfileA6Error` in A5TwoProfilePhysicalA6.lean; their common bound is proved in A5ReferenceInteriorRate.lean. With the exact normalizers from (66),
+In ND/Discrepancy/, equations (77)–(80) unfold `ndA5ReciprocalTwoProfileA6Error` and `ndA5FlatTwoProfileA6Error` in `A5TwoProfilePhysicalA6.lean`; their common bound is proved in `A5ReferenceInteriorRate.lean`. With the exact normalizers from (66),
 
 $$\hat{R}_H = R_H / \sum_{N \in \mathcal{B}_{b,j}} N^{-1}, \quad \hat{R}_F = \frac{zR_F}{\#\mathcal{B}_{b,j}},$$
 
@@ -877,11 +875,11 @@ The final two inequalities are exactly `ndA5ReferenceInteriorA6Errors_le_scalarM
 
 The physical tube has cardinality between  $W$  and  $7W$ . Finite Abel summation, the end-point discrepancy (17), the signed local limit, and the native Gaussian quadrature estimate produce the common scalar majorant
 
-$$\begin{aligned} \mathcal{E}_{B,C} = & \frac{39927552}{25} \left( 6 + \frac{2}{\pi c} \right) C^2 (\log n_0(B)) W^{-1/\kappa} \\ & + \left( \frac{101856}{25} C + 288 + 54750000 (C + C^3) \right) \frac{(\log n_0(B))^{3/2}}{\sqrt{n_0(B)}} + \frac{12}{B \log(4/3)}. \end{aligned} \quad (84)$$
+$$\begin{aligned} \mathcal{E}_{B,C} = & \frac{39927552}{25} \left( 6 + \frac{2}{\pi c} \right) C^2 (\log n_0(B)) W^{-1/\kappa} \\ & + \left( \frac{101856}{25} C + 288 + 54750000(C + C^3) \right) \frac{(\log n_0(B))^{3/2}}{\sqrt{n_0(B)}} + \frac{12}{B \log(4/3)}. \end{aligned} \quad (84)$$
 
 The first summand is the phase term. Since  $n_0(B) \asymp \log B$ ,
 
-$$\begin{aligned} (\log n_0(B)) W^{-1/\kappa} &= C^{-1/\kappa} n_0(B)^{-1/(2\kappa)} (\log n_0(B))^{1-1/(2\kappa)} \\ &= O \left( (\log B)^{-1/(2\kappa)} (\log \log B)^{1-1/(2\kappa)} \right). \end{aligned}$$
+$$\begin{aligned} (\log n_0(B)) W^{-1/\kappa} &= C^{-1/\kappa} n_0(B)^{-1/(2\kappa)} (\log n_0(B))^{1-1/(2\kappa)} \\ &= O\left((\log B)^{-1/(2\kappa)} (\log \log B)^{1-1/(2\kappa)}\right). \end{aligned}$$
 
 Therefore, for every  $d < 1/(2\kappa)$ , it is  $o((\log B)^{-d})$ . The physical-rate term has size
 
@@ -920,7 +918,7 @@ Consequently, for either branch, either band law, and every output event,
 
 $$|P_{b,j}^\sigma(E) - \mathcal{Z}_B(E)| \leq 7R_d(B). \quad (85)$$
 
-The quantifier order is important: one eventual threshold works uniformly in the branch, every band  $0 \leq j < J_b$ , endpoint event, and the flat/harmonic choice. For traceability, terminal coverage is supplied by the two declarations in ND/Discrepancy/A5BandCoverageRate.lean; exact-to-nominal replacement has raw bound  $11B^{-9/10}$ ; and eventually\_abs\_ndA5ReferenceTerminalNominalSums\_sub\_physicalProfiles\_le\_rate supplies the final quarter. Their respective absorptions are 1/4, 1/2, 1/4, exactly as in the table.
+The quantifier order is important: one eventual threshold works uniformly in the branch, every band  $0 \leq j < J_b$ , endpoint event, and the flat/harmonic choice. For traceability, terminal coverage is supplied by the two declarations in `ND/Discrepancy/A5BandCoverageRate.lean`; exact-to-nominal replacement has raw bound  $11B^{-9/10}$ ; and `eventually_abs_ndA5ReferenceTerminalNominalSums_sub_physicalProfiles_le_rate` supplies the final quarter. Their respective absorptions are 1/4, 1/2, 1/4, exactly as in the table.
 
 #### APPENDIX D. WHOLE-SOURCE, TOTALIZATION, AND REAL-FLOOR LEDGERS
 
@@ -1067,17 +1065,11 @@ The commit pin identifies the complete source tree.
 
 The project uses Lean v4.30.0-rc2 [10] and Mathlib commit `5450b53e5ddc75d46418fabb605edbf36bd0beb6` [11]. At the exact frozen commit, a fresh clone built the complete paper import and leanchecker -verbose replayed it with exit status zero. The complete release source and replay files are available from [the ProofAtlas checked-source page](#). From the root of the distributed source tree, a minimal reproduction sequence is
 
-```
 lake exe cache get
-```
 
-```
 lake build Erdos1135.ND.LogTime.Paper
-```
 
-```
 lake env leanchecker --verbose Erdos1135.ND.LogTime.Paper
-```
 
 The distributed source includes its committed `lake-manifest.json`; do not run `lake update`, which would re-resolve and may overwrite the pinned dependency graph.
 

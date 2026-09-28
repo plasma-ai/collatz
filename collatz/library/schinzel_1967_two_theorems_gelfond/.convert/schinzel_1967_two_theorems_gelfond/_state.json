@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:15:49.909130Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:32:17.095598Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "682373decb5b0a09e691339f72de8e6c58a52738243232b656c12aca4281a136",
+  "seed_sha256": "a10c31ec4e0bd2bb007937b0108e60984d2766840ca4ab78c1467ee959491544",
   "seed_origin": "auto",
   "scan": true,
   "ocr": false,
@@ -12,7 +12,7 @@
   "source": {
     "name": "schinzel_1967_two_theorems_gelfond.pdf",
     "size": 3268911,
-    "mtime_ns": 1790154592770851996,
+    "mtime_ns": 1790582607631394175,
     "pages": 31,
     "sha256": "6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:32:17.095598Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 116.879,
+      "pages": 31,
+      "chars": 98058,
+      "sha256": "d3c4b7caf3bc54025322a6f8d216655d971c5d4c72652e3103b9ffbbb45363c2",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.7155134591065114,
+      "tokens": 19145
     },
     "marker": {
       "timestamp": "2026-09-23T11:15:49.909130Z",
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:15:49.839611Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:30:19.173108Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 101.13,
+      "seconds": 127.099,
       "pages": 31,
-      "chars": 99410,
-      "sha256": "682373decb5b0a09e691339f72de8e6c58a52738243232b656c12aca4281a136",
+      "chars": 99438,
+      "sha256": "a10c31ec4e0bd2bb007937b0108e60984d2766840ca4ab78c1467ee959491544",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 20332
+      "tokens": 20361
     },
     "markitdown": {
       "timestamp": null,

@@ -51,7 +51,7 @@ In what follows I first discuss what is known about the  $3x + 1$  problem itsel
 
 **2. The  $3x + 1$  problem.** The known results on the  $3x + 1$  problem are most elegantly expressed in terms of iterations of the function
 
-$$(2.1) \quad T(n) = \begin{cases} \frac{3n + 1}{2}, & \text{if } n \equiv 1 \pmod{2}, \\ \frac{n}{2}, & \text{if } n \equiv 0 \pmod{2}. \end{cases}$$
+$$(2.1) \quad T(n) = \begin{cases} \frac{3n+1}{2}, & \text{if } n \equiv 1 \pmod{2}, \\ \frac{n}{2}, & \text{if } n \equiv 0 \pmod{2}. \end{cases}$$
 
 One way to think of the  $3x + 1$  problem involves a directed graph whose vertices are the positive integers and that has directed edges from  $n$  to  $T(n)$ . I call this graph the *Collatz graph* of  $T(n)$  in honor of L. Collatz [25]. A portion of the Collatz graph of  $T(n)$  is pictured in Fig. 1. A directed graph is said to be *weakly connected* if it is connected when viewed as an undirected graph, i.e., for any two vertices there is a path of edges joining them, ignoring the directions on the edges. The  $3x + 1$  Conjecture can be formulated in terms of the Collatz graph as follows.
 
@@ -63,11 +63,9 @@ We call the sequence of iterates  $(n, T(n), T^{(2)}(n), T^{(3)}(n), \dots)$  th
 - (ii) *Non-trivial cyclic trajectory.* The sequence  $T^{(k)}(n)$  eventually becomes periodic and  $T^{(k)}(n) \neq 1$  for any  $k \geq 1$ .
 - (iii) *Divergent trajectory.*  $\lim_{k \rightarrow \infty} T^{(k)}(n) = \infty$ .
 
-The  $3x + 1$  Conjecture asserts that all trajectories of positive  $n$  are convergent. It is certainly true for  $n > 1$  that  $T^{(k)}(n) = 1$  cannot occur without some  $T^{(k)}(n) < n$  occurring. Call the least
+The  $3x + 1$  Conjecture asserts that all trajectories of positive  $n$  are convergent. It is certainly true for  $n > 1$  that  $T^{(k)}(n) = 1$  cannot occur without some  $T^{(k)}(n) < n$  occurring. Call the least positive  $k$  for which  $T^{(k)}(n) < n$  the *stopping time*  $\sigma(n)$  of  $n$ , and set  $\sigma(n) = \infty$  if no  $k$  occurs with  $T^{(k)}(n) < n$ . Also call the least positive  $k$  for which  $T^{(k)}(n) = 1$  the *total stopping time*  $\sigma_\infty(n)$  of  $n$ , and set  $\sigma_\infty(n) = \infty$  if no such  $k$  occurs. We may restate the  $3x + 1$  Conjecture in terms of the stopping time as follows.
 
 FIG. 1. A portion of the Collatz graph of iterates of the function  $T(n)$ .
-
-positive  $k$  for which  $T^{(k)}(n) < n$  the *stopping time*  $\sigma(n)$  of  $n$ , and set  $\sigma(n) = \infty$  if no  $k$  occurs with  $T^{(k)}(n) < n$ . Also call the least positive  $k$  for which  $T^{(k)}(n) = 1$  the *total stopping time*  $\sigma_\infty(n)$  of  $n$ , and set  $\sigma_\infty(n) = \infty$  if no such  $k$  occurs. We may restate the  $3x + 1$  Conjecture in terms of the stopping time as follows.
 
  $3x + 1$  CONJECTURE (Second form). *Every integer  $n \geq 2$  has a finite stopping time.*
 
@@ -239,7 +237,7 @@ $$(2.15) \quad (v_0 + \dots + v_{i-1}) \log 3 > i \log 2 \quad \text{for } 1 \le
 
 and when (2.15) holds say that  $\mathbf{v}$  is *inflating*. If  $\mathbf{v}$  is inflating,  $\lambda_k(\mathbf{v}) > 1$  so that  $T^{(k)}(n) \geq n$  for all  $n$  in  $S(\mathbf{v})$  by (2.4), so that no elements of  $S(\mathbf{v})$  have stopping time  $k$  or less. In the remaining case  $\mathbf{v}$  has an initial segment  $\mathbf{w} = (v_0, v_1, \dots, v_i)$  with  $i < k-1$  which is admissible. Now  $S(\mathbf{v}) \subseteq S(\mathbf{w})$  and all sufficiently large elements of  $S(\mathbf{w})$  have stopping time  $i+1 < k$  by the argument just given. ■
 
-Theorem C asserts that the set of integers  $I_k$  with a given coefficient stopping time  $k$  is a set of arithmetic progressions (mod  $2^k$ ), which has the immediate consequence that  $I_k$  has the asymptotic density
+Theorem C asserts that the set of integers  $I_k$  with a given coefficient stopping time  $k$  is a set of arithmetic progressions ( $\text{mod } 2^k$ ), which has the immediate consequence that  $I_k$  has the asymptotic density
 
 $$d(I_k) = \lim_{x \rightarrow \infty} \frac{1}{x} \# \{ n : n \leq x \text{ and } n \in I_k \}$$
 
@@ -325,7 +323,7 @@ $$1 - F(k) \geq 2^{-(\eta+\varepsilon)k}$$
 
 **COEFFICIENT STOPPING TIME CONJECTURE.** For all  $n \geq 2$ , the stopping time  $\sigma(n)$  equals the coefficient stopping time  $\omega(n)$ .
 
-The Coefficient Stopping Time Conjecture has the aesthetic appeal that if it is true, then the set of positive integers with stopping time  $k$  is exactly a collection of congruence classes (mod  $k$ ), as described by part (i) of Theorem C. Furthermore, the truth of the Coefficient Stopping Time Conjecture implies that there are no nontrivial cycles. To see this, suppose that there were a nontrivial cycle of period  $k$  and let  $n_0$  be its smallest element, and note that  $\sigma(n_0) = \infty$ . Then  $T^{(i)}(n_0) > n_0$  for  $1 \leq i \leq k - 1$  and
+The Coefficient Stopping Time Conjecture has the aesthetic appeal that if it is true, then the set of positive integers with stopping time  $k$  is exactly a collection of congruence classes (mod  $k$ ), as described by part (i) of Theorem C. Furthermore, the truth of the Coefficient Stopping Time Conjecture implies that there are no nontrivial cycles. To see this, suppose that there were a nontrivial cycle of period  $k$  and let  $n_0$  be its smallest element, and note that  $\sigma(n_0) = \infty$ . Then  $T^{(i)}(n_0) > n_0$  for  $1 \leq i \leq k-1$  and
 
 $$(2.20) \quad T^{(k)}(n_0) = \lambda_k(n_0) n_0 + \rho_k(n_0) = n_0.$$
 
@@ -333,7 +331,7 @@ Now  $\rho_k(n_0) \neq 0$  since  $n_0$  isn't a power of 2, so that (2.20) impl
 
 The following result shows that the Coefficient Stopping Time Conjecture is "nearly true." I will use it later to bound the number of elements not having a finite stopping time.
 
-**THEOREM E.** There is an effectively computable constant  $k_0$  such that if  $v$  is admissible of length  $k \geq k_0$ , then all elements of  $S(v)$  have stopping time  $k$  except possibly the smallest element  $n_0(v)$  of  $S$ .
+**THEOREM E.** There is an effectively computable constant  $k_0$  such that if  $\mathbf{v}$  is admissible of length  $k \geq k_0$ , then all elements of  $S(\mathbf{v})$  have stopping time  $k$  except possibly the smallest element  $n_0(\mathbf{v})$  of  $S$ .
 
 *Proof* (sketch). The results of A. Baker and N. I. Feldman on linear forms in logarithms of algebraic numbers ([10], Theorem 3.1) imply that there is an effectively computable absolute constant  $c_0 > 0$  such that for all  $k, l \geq 1$ ,
 
@@ -347,13 +345,13 @@ and (2.12) then yields
 
 $$\varepsilon_k \geq k^{-c_1}.$$
 
-Since  $v$  is admissible,  $v_0 + \dots + v_{k-1} \leq \theta k$ , where  $\theta = (\log_2 3)^{-1}$  by (2.11). Therefore
+Since  $\mathbf{v}$  is admissible,  $v_0 + \dots + v_{k-1} \leq \theta k$ , where  $\theta = (\log_2 3)^{-1}$  by (2.11). Therefore
 
-$$\begin{aligned} \rho_k(v) &= \sum_{i=0}^{k-1} v_i \frac{3^{v_{i+1} + \dots + v_{k-1}}}{2^{k-i}} \leq \left( \sum_{i=0}^{\lfloor k\theta \rfloor} \frac{3^i}{2^{i+1}} \right) + k(1 - \theta) \left( \frac{3}{2} \right)^{\theta k} \\ &\leq k 2^{(1-\theta)k}. \end{aligned}$$
+$$\begin{aligned} \rho_k(\mathbf{v}) &= \sum_{i=0}^{k-1} v_i \frac{3^{v_{i+1} + \dots + v_{k-1}}}{2^{k-i}} \leq \left( \sum_{i=0}^{\lfloor k\theta \rfloor} \frac{3^i}{2^{i+1}} \right) + k(1 - \theta) \left( \frac{3}{2} \right)^{\theta k} \\ &\leq k 2^{(1-\theta)k}. \end{aligned}$$
 
-But all elements of  $S(v)$  except  $n_0(v)$  exceed  $2^k$  and
+But all elements of  $S(\mathbf{v})$  except  $n_0(\mathbf{v})$  exceed  $2^k$  and
 
-$$2^k > k^{c_1+1} 2^{(1-\theta)k} > \varepsilon_k^{-1} \rho_k(v)$$
+$$2^k > k^{c_1+1} 2^{(1-\theta)k} > \varepsilon_k^{-1} \rho_k(\mathbf{v})$$
 
 for all sufficiently large  $k$ , so the theorem follows by (2.14). ■
 
@@ -515,9 +513,9 @@ The most remarkable thing about Theorem J is the weakness of its conclusion comp
 
 $$(2.30) \quad \lim_{k \rightarrow \infty} |T^{(k)}(n_0)| = \infty.$$
 
-If a divergent trajectory  $\{T^{(k)}(n_0) : 0 \leq k < \infty\}$  exists, it cannot be equidistributed (mod 2). Indeed if one defines
+If a divergent trajectory  $\{T^{(k)}(n_0): 0 \leq k < \infty\}$  exists, it cannot be equidistributed (mod 2). Indeed if one defines
 
-$$N^*(k) = |\{j : j \leq k \text{ and } T^{(j)}(n_0) \equiv 1 \pmod{2}\}|,$$
+$$N^*(k) = |\{j: j \leq k \text{ and } T^{(j)}(n_0) \equiv 1 \pmod{2}\}|,$$
 
 $$(2.31) \quad \liminf_{k \rightarrow \infty} \frac{N^*(k)}{k} \geq (\log_2 3)^{-1} \approx .63097.$$
 
@@ -563,9 +561,9 @@ $$\lim_{N \rightarrow \infty} \frac{1}{N} \sum_{j=1}^N \mu_2(H^{-j}(B_k(\alpha))
 
 for all  $\alpha, \beta \in \mathbf{Z}_2$  and all integers  $k, l \geq 0$ . This condition in turn is equivalent to the assertion that for almost all  $\alpha \in \mathbf{Z}_2$  the sequence of iterates
 
-$$\{ H^i(\alpha) : i = 0, 1, 2, \dots \}$$
+$$\{H^i(\alpha) : i = 0, 1, 2, \dots\}$$
 
-is uniformly distributed (mod  $2^k$ ) for all  $k \geq 1$ . A function  $H: \mathbf{Z}_2 \rightarrow \mathbf{Z}_2$  is strongly mixing if
+is uniformly distributed (mod  $2^k$ ) for all  $k \geq 1$ . A function  $H: \mathbf{Z}_2 \rightarrow \mathbf{Z}_2$  is *strongly mixing* if
 
 $$\lim_{N \rightarrow \infty} \mu_2(H^{-N}(B_k(\alpha)) \cap B_l(\beta)) = 2^{-(k+l)}$$
 
@@ -575,11 +573,11 @@ The following result is a special case of a result of K. P. Matthews and A. M. W
 
 **THEOREM K.** *The map  $T$  is a measure-preserving transformation of  $\mathbf{Z}_2$  which is strongly mixing. Consequently it is ergodic, and hence for almost all  $\alpha \in \mathbf{Z}_2$  the sequence*
 
-$$\{ T^{(i)}(\alpha) : i = 0, 1, 2, \dots \}$$
+$$\{T^{(i)}(\alpha) : i = 0, 1, 2, \dots\}$$
 
 *is uniformly distributed (mod  $2^k$ ) for all  $k \geq 1$ .*
 
-Theorem K implies nothing about the behavior of  $T$  on the set of integers  $\mathbf{Z}$  because it is a measure 0 subset of  $\mathbf{Z}_2$ . In fact, the trajectory  $\{ T^{(i)}(n) : i = 0, 1, 2, \dots \}$  of any integer  $n$  can never have the property of the conclusion of Theorem K, for if the trajectory is eventually periodic with period  $k$ , it cannot be uniformly distributed (mod  $2^{k+1}$ ), while if it is a divergent trajectory, it cannot even be equidistributed (mod 2) by (2.31). Consequently, this connection of the  $3x + 1$  problem to ergodic theory does not seem to yield any deep insight into the  $3x + 1$  problem itself.
+Theorem K implies nothing about the behavior of  $T$  on the set of integers  $\mathbf{Z}$  because it is a measure 0 subset of  $\mathbf{Z}_2$ . In fact, the trajectory  $\{T^{(i)}(n) : i = 0, 1, 2, \dots\}$  of any integer  $n$  can *never* have the property of the conclusion of Theorem K, for if the trajectory is eventually periodic with period  $k$ , it cannot be uniformly distributed (mod  $2^{k+1}$ ), while if it is a divergent trajectory, it cannot even be equidistributed (mod 2) by (2.31). Consequently, this connection of the  $3x + 1$  problem to ergodic theory does not seem to yield any deep insight into the  $3x + 1$  problem itself.
 
 There is, however, another connection of the  $3x + 1$  problem to ergodic theory on  $\mathbf{Z}_2$  that may conceivably yield more information on the  $3x + 1$  problem. For each  $\alpha \in \mathbf{Z}_2$  define the 0-1 variables  $x_i$  by
 
@@ -589,7 +587,7 @@ Now define the function  $Q_\infty: \mathbf{Z}_2 \rightarrow \mathbf{Z}_2$  by  
 
 $$(2.33) \quad \beta = x_0 + x_1 2 + x_2 2^2 + \dots$$
 
-The value  $Q_\infty(\alpha)$  thus encodes the behavior of all the iterates of  $\alpha$  under  $T$ . The following result has been observed by several people, including R. Terras and C. Pomerance, but has not been explicitly stated before.
+The value  $Q_\infty(\alpha)$  thus encodes the behavior of *all* the iterates of  $\alpha$  under  $T$ . The following result has been observed by several people, including R. Terras and C. Pomerance, but has not been explicitly stated before.
 
 **THEOREM L.** *The map  $Q_\infty: \mathbf{Z}_2 \rightarrow \mathbf{Z}_2$  is a continuous, one-one, onto, and measure-preserving map on the 2-adic integers  $\mathbf{Z}_2$ .*
 
@@ -607,7 +605,7 @@ $$\bar{Q}_n(\beta_n) \equiv \alpha \pmod{2^n},$$
 
 since  $\bar{Q}_n$  is a permutation. Then  $|Q_\infty(\beta_n) - \alpha|_2 \leq 2^{-n}$ . Now  $\{\beta_n\}$  forms a Cauchy sequence in the 2-adic metric and  $\mathbf{Z}_2$  is compact, hence the limiting value  $\beta$  of  $\{\beta_n\}$  satisfies  $Q_\infty(\beta) = \alpha$ . Now  $Q_\infty^{-1}$  is defined, and  $Q_\infty(\alpha) \equiv \bar{Q}_n^{-1}(\alpha) \pmod{2^n}$  implies that  $Q_\infty^{-1}$  is continuous. ■
 
-**3x + 1 Conjecture (Third form).** *Let  $\mathbf{N}^+$  denote the positive integers. Then  $Q_\infty(\mathbf{N}^+) \subseteq \frac{1}{3}\mathbf{Z}$ . In fact  $Q_\infty(\mathbf{N}^+) \subseteq \frac{1}{3}\mathbf{Z} - \mathbf{Z}$ .*
+**3x + 1 CONJECTURE (Third form).** *Let  $\mathbf{N}^+$  denote the positive integers. Then  $Q_\infty(\mathbf{N}^+) \subseteq \frac{1}{3}\mathbf{Z}$ . In fact  $Q_\infty(\mathbf{N}^+) \subseteq \frac{1}{3}\mathbf{Z} - \mathbf{Z}$ .*
 
 For example  $Q_\infty(1) = \sum_{i=0}^\infty 2^{2n} = -1/3$ ,  $Q_\infty(2) = -2/3$ , and  $Q_\infty(3) = -20/3$ .
 
@@ -631,7 +629,7 @@ $$\overline{Q}_m^{(l)}(\alpha \pmod{2^m}) \equiv \alpha_l \pmod{2^m}$$
 
 for  $0 \leq l < k$ . In particular  $(\alpha_0 \pmod{2^m}, \alpha_1 \pmod{2^m}, \dots, \alpha_{k-1} \pmod{2^m}))$  makes up a single cycle of the permutation  $\overline{Q}_m$ , hence  $k$  is a power of 2 by Theorem B. ■
 
-**3. Generalizations of the  $3x + 1$  problem.** The  $3x + 1$  problem can be generalized by considering other functions  $U: \mathbf{N} \rightarrow \mathbf{N}$  defined on the natural numbers  $\mathbf{N}$  that are similar to the function  $T$ . The functions  $I$  consider to be similar to the function  $T$  are the *periodically linear functions*, which are those functions  $U$  for which there is a finite modulus  $d$  such that the function  $U$  when restricted to any congruence class  $k \pmod{d}$  is linear. Some reasons to study generalizations of the  $3x + 1$  problem are that they may uncover new phenomena, they can indicate the limits of validity of known results, and they can lead to simpler, more revealing proofs. Here  $I$  discuss three directions of generalizations of the  $3x + 1$  problem. These deal with algorithmic decidability questions, with the existence of stopping times for almost all integers, and with the fractional parts of  $(3/2)^k$ .
+**3. Generalizations of the  $3x + 1$  problem.** The  $3x + 1$  problem can be generalized by considering other functions  $U: \mathbf{N} \rightarrow \mathbf{N}$  defined on the natural numbers  $\mathbf{N}$  that are similar to the function  $T$ . The functions  $I$  consider to be similar to the function  $T$  are the *periodically linear functions*, which are those functions  $U$  for which there is a finite modulus  $d$  such that the function  $U$  when restricted to any congruence class  $k \pmod{d}$  is linear. Some reasons to study generalizations of the  $3x + 1$  problem are that they may uncover new phenomena, they can indicate the limits of validity of known results, and they can lead to simpler, more revealing proofs. Here I discuss three directions of generalizations of the  $3x + 1$  problem. These deal with algorithmic decidability questions, with the existence of stopping times for almost all integers, and with the fractional parts of  $(3/2)^k$ .
 
 **3.1. Algorithmic decidability questions.** J. H. Conway [26] proved the remarkable result that a simple generalization of the  $3x + 1$  problem is algorithmically undecidable. He considers the class  $\mathbf{F}$  of periodically piecewise linear functions  $g: \mathbf{N} \rightarrow \mathbf{N}$  having the structure
 
@@ -662,9 +660,9 @@ E. Heppner [41] proved the following quantitative version of this result, thereb
 
 **THEOREM Q (Heppner).** Let  $U = U(m, d, R)$  be a function in the class  $\mathbf{G}$ .
 
-(i) If  $m < d^{d/(d-1)}$ , then there exist real numbers  $\delta_1, \delta_2 > 0$  such that for  $N = \lceil \log x / \log d \rceil$  we have  $\#\{n: n \leq x \text{ and } U^{(N)}(n) > nx^{-\delta_1}\} = O(x^{1-\delta_2})$  as  $x \rightarrow \infty$ .
+(i) If  $m < d^{d/(d-1)}$ , then there exist real numbers  $\delta_1, \delta_2 > 0$  such that for  $N = [\log x/\log d]$  we have  $\#\{n: n \leq x \text{ and } U^{(N)}(n) > nx^{-\delta_1}\} = O(x^{1-\delta_2})$  as  $x \rightarrow \infty$ .
 
-(ii) If  $m > d^{d/(d-1)}$ , then there exist real numbers  $\delta_3, \delta_4 > 0$  such that for  $N = \lceil \log x / \log d \rceil$  we have  $\#\{n: n \leq x \text{ and } U^{(N)}(n) < nx^{\delta_3}\} = O(x^{1-\delta_4})$  as  $x \rightarrow \infty$ .
+(ii) If  $m > d^{d/(d-1)}$ , then there exist real numbers  $\delta_3, \delta_4 > 0$  such that for  $N = [\log x/\log d]$  we have  $\#\{n: n \leq x \text{ and } U^{(N)}(n) < nx^{\delta_3}\} = O(x^{1-\delta_4})$  as  $x \rightarrow \infty$ .
 
 J.-P. Allouche [1] has further sharpened Theorem Q and Matthews and Watts [53], [54] have extended it to a larger class of functions.
 
@@ -701,9 +699,7 @@ in contrast to the at most countable number of solutions  $\xi$  of (3.4).
 
 **4. Conclusion.** *Is the  $3x + 1$  problem intractably hard?* The difficulty of settling the  $3x + 1$  problem seems connected to the fact that it is a deterministic process that simulates “random” behavior. We face this dilemma: On the one hand, to the extent that the problem has structure, we can analyze it—yet it is precisely this structure that seems to prevent us from proving that it behaves “randomly”. On the other hand, to the extent that the problem is structureless and “random”, we have nothing to analyze and consequently cannot rigorously prove anything. Of course there remains the possibility that someone will find some hidden regularity in the  $3x + 1$  problem that allows some of the conjectures about it to be settled. The existing general methods in number theory and ergodic theory do not seem to touch the  $3x + 1$  problem; in this sense it seems intractable at present. Indeed all the conjectures made in this paper seem currently to be out of reach if they are true; I think there is more chance of disproving those that are false.
 
-*If the  $3x + 1$  problem is intractable, why should one bother to study it?* One answer is provided by the following aphorism: “No problem is so intractable that something interesting cannot be said about it.” Study of the  $3x + 1$  problem has uncovered a number of interesting phenomena; I believe further study of it may be rewarded by the discovery of other new phenomena. It also serves as a benchmark to measure the progress of general mathematical theories. For example,
-
-future developments in solving exponential Diophantine equations may lead to the resolution of the Finite Cycles Conjecture.
+*If the  $3x + 1$  problem is intractable, why should one bother to study it?* One answer is provided by the following aphorism: “No problem is so intractable that something interesting cannot be said about it.” Study of the  $3x + 1$  problem has uncovered a number of interesting phenomena; I believe further study of it may be rewarded by the discovery of other new phenomena. It also serves as a benchmark to measure the progress of general mathematical theories. For example, future developments in solving exponential Diophantine equations may lead to the resolution of the Finite Cycles Conjecture.
 
 *If all the conjectures made in this paper are intractable, where would one begin to do research on this deceptively simple problem? As a guide to doing research, I ask questions. Here are a few that occur to me: For the  $3x + 1$  problem, what restrictions are there on the growth in size of members of a divergent trajectory assuming that one exists? What interesting properties does the function  $Q_\infty$  have? Is there some direct characterization of  $Q_\infty$  other than the recursive definition (2.33)?*
 
@@ -764,6 +760,8 @@ An asterisk (\*) denotes a research paper on the  $3x + 1$  problem and its gene
 \*26. J. H. Conway, Unpredictable Iterations, Proc. 1972 Number Theory Conference, University of Colorado, Boulder, Colorado (1972) 49–52.
 
 27. H. S. M. Coxeter, Cyclic Sequences and Frieze Patterns (The Fourth Felix Behrend Memorial Lecture), 1970. In this lecture Coxeter offered a \$50 prize for a proof of the  $3x + 1$  Conjecture and \$100 for a counterexample, according to C. W. Trigg [67].
+
+\*28. R. E. Crandall, On the " $3x + 1$ " problem, Math. Comp., 32 (1978) 1281–1292.
 
 \*29. J. L. Davidson, Some Comments on an Iteration Problem, Proc. 6th Manitoba Conf. on Numerical Mathematics (1976) 155–159.
 

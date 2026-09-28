@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:45.360785Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:23:34.853251Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "063daa6ad4edc79fa64a55e6296065427833df888abbc27fc4981af74fbc477b",
+  "seed_sha256": "86264277b029b731b9f1387b2147b069b47504dc239fd1f5bf7fd4ce12564388",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "bingham_goldie_teugels_regular_variation_preview.pdf",
     "size": 2475744,
-    "mtime_ns": 1790154592548078021,
+    "mtime_ns": 1790582607049153020,
     "pages": 52,
     "sha256": "8e196b80c85ff3ecb62ffb3c85092e8f54acd6dd4837a7acb2dc44c2be9c9d6e",
     "invalidated": false
@@ -29,20 +29,20 @@
       "chars": 71380,
       "sha256": "d506294d1defd6e4ad251bacb7fc845fbeaca2de1024739e92eb6afc7c95417c",
       "notes": null,
-      "similarity": 0.5456914082358922,
+      "similarity": 0.5445176066418551,
       "tokens": 13523
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:23:34.853251Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 78.107,
+      "pages": 52,
+      "chars": 81502,
+      "sha256": "474a63cd86c44bac8c79f8fa12b1b00eb4295cac3277f66625f76c47947ab1e9",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.7703511210491327,
+      "tokens": 15741
     },
     "marker": {
       "timestamp": "2026-09-23T10:47:06.822401Z",
@@ -53,7 +53,7 @@
       "chars": 79522,
       "sha256": "aa570cdac27ff9f77a423d851c7d0d5ba2df91f04b94bc91130d02f811d9a2c4",
       "notes": null,
-      "similarity": 0.720849084036057,
+      "similarity": 0.717217290059671,
       "tokens": 14917
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:41:02.617218Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:15:18.612883Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 95.427,
+      "seconds": 124.996,
       "pages": 47,
-      "chars": 87163,
-      "sha256": "063daa6ad4edc79fa64a55e6296065427833df888abbc27fc4981af74fbc477b",
+      "chars": 87059,
+      "sha256": "86264277b029b731b9f1387b2147b069b47504dc239fd1f5bf7fd4ce12564388",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 16037
+      "tokens": 16002
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:39.276548Z",
@@ -89,7 +89,7 @@
       "chars": 67159,
       "sha256": "118f3a03b583d235954a3b9f617e7e2f6f4b08f9918d6cf5f49121ed431887eb",
       "notes": null,
-      "similarity": 0.5640544345377757,
+      "similarity": 0.5625430629502036,
       "tokens": 14034
     },
     "opendataloader": {
@@ -101,7 +101,7 @@
       "chars": 68223,
       "sha256": "bb0d13de90c890e36c373c16f09c93fa35185e43d0c6ba0ae32cafa43aa69139",
       "notes": null,
-      "similarity": 0.5638480626073679,
+      "similarity": 0.5611006719959234,
       "tokens": 13687
     },
     "pymupdf": {
@@ -113,7 +113,7 @@
       "chars": 72466,
       "sha256": "8049f3d05ee57cd7c8d2e6941cf87d2810bb7aa8aefc13a9b7a282cb59d876e0",
       "notes": null,
-      "similarity": 0.5429697272954715,
+      "similarity": 0.5408722331799255,
       "tokens": 14192
     }
   },

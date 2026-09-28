@@ -55,7 +55,7 @@ It was known for a long time (cf. [6], [10]) that (1.2) is a sufficient conditio
 
 Throughout this paper we shall make heavy use of continued fraction expansions in the following notations:
 
-The regular continued fraction of an irrational  $(!)^{(*)}$   $\xi \in (0, 1)$  is denoted by
+The regular continued fraction of an irrational(!)(\*)  $\xi \in (0, 1)$  is denoted by
 
 $$[a_1(\xi), a_2(\xi), \dots] = \frac{1}{a_1(\xi) + \frac{1}{a_2(\xi) \dots}}$$
 
@@ -296,7 +296,7 @@ or
 
 $$(ii) \quad m \text{ is odd, } q_m = k_2 \text{ and } q_{m-1} + \left[ \frac{N - q_{m-1}}{q_m} \right] q_m = k_1.$$
 
-$$0 \leq q_{m-1} = k_2 \text{-- integral multiple of } k_1 < q_m = k_1$$
+$$0 \leq q_{m-1} = k_2 - \text{integral multiple of } k_1 < q_m = k_1$$
 
 $$q_{m-1} = k_2 - \left\lceil \frac{k_2}{k_1} \right\rceil k_1$$
 

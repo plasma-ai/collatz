@@ -123,9 +123,7 @@ In the case when  $\lambda = 1$  and the numbers  $\alpha_j$  satisfy the strong
 
 *Remark 1.1.* Our method of proof of Theorem 1.1 often makes it possible to weaken condition (1.13) a little, for example, if  $P(y)$  has roots that are roots of unity different from 1 (see § 3.3). Furthermore, if  $P(y) = R(y^t)$  for  $R(y) \in \mathbb{K}[y]$  and some  $t \in \mathbb{Z}_{>1}$ , we can apply Theorem 1.1 to the polynomial  $R(y)$ , the number  $q^t$ , and the points  $\alpha_j q^r$ ,  $1 \leq j \leq m$ ,  $0 \leq r < t$ , instead of to  $P(y)$ ,  $q$ , and  $\alpha_j$ , taking into account the fact that the equation  $\lambda(q^t) = \lambda(q)$  holds for the quantity  $\lambda = \lambda(q)$  defined in (1.1).
 
-*Remark 1.2.* Condition (1.13) can also be weakened in the case when the ratio of two of the numbers  $\alpha_j q^k$ ,  $1 \leq j \leq m$ ,  $k \in \mathbb{Z}$ , is a root of unity. For example, one can show (see Remark 3.1 below) that if  $\lambda < 270/163$ , then for any  $\alpha \in \mathbb{K}^*$ ,  $\alpha \notin \pm q^{\mathbb{Z}^{>0}}$ ,
-
-the numbers 1,  $E_q(\alpha)$ , and  $E_q(-\alpha)$  (where  $E_q(z)$  is the  $q$ -exponential function (1.5)) are linearly independent over  $\mathbb{K}$  (in this case the condition of Theorem 1.1 has the form  $\lambda < 45/28$ ).
+*Remark 1.2.* Condition (1.13) can also be weakened in the case when the ratio of two of the numbers  $\alpha_j q^k$ ,  $1 \leq j \leq m$ ,  $k \in \mathbb{Z}$ , is a root of unity. For example, one can show (see Remark 3.1 below) that if  $\lambda < 270/163$ , then for any  $\alpha \in \mathbb{K}^*$ ,  $\alpha \notin \pm q^{\mathbb{Z}^{>0}}$ , the numbers 1,  $E_q(\alpha)$ , and  $E_q(-\alpha)$  (where  $E_q(z)$  is the  $q$ -exponential function (1.5)) are linearly independent over  $\mathbb{K}$  (in this case the condition of Theorem 1.1 has the form  $\lambda < 45/28$ ).
 
 By applying Theorem 1.1 to  $E_q(z)$  we obtain the following assertion, which refines the main result of [6] (note that a similar refinement can also be given, for example, for the function  $F_q(z; -1)$  in the notation of [6]; see Remark 1.1).
 
@@ -203,15 +201,15 @@ The statement of the following theorem uses the representation (1.4). In additio
 
 We write
 
-$$h = \deg Q(x), \tag{1.15}$$
+$$h = \deg Q(x), \quad (1.15)$$
 
-$$g_1 = \max \left\{ \max_{1 \leq \nu \leq d} \frac{\deg p_{d-\nu}(x)}{\nu} ; \frac{h}{d} \right\}, \tag{1.16}$$
+$$g_1 = \max \left\{ \max_{1 \leq \nu \leq d} \frac{\deg p_{d-\nu}(x)}{\nu} ; \frac{h}{d} \right\}, \quad (1.16)$$
 
-$$g_2 = \max_{1 \leq \nu \leq d} \frac{\deg p_\nu(x)}{\nu}, \tag{1.17}$$
+$$g_2 = \max_{1 \leq \nu \leq d} \frac{\deg p_\nu(x)}{\nu}, \quad (1.17)$$
 
-$$\varepsilon_0 = \begin{cases} 0 & \text{if } p_0(x) = 0, \\ 1 & \text{if } p_0(x) \neq 0, \end{cases} \tag{1.18}$$
+$$\varepsilon_0 = \begin{cases} 0 & \text{if } p_0(x) = 0, \\ 1 & \text{if } p_0(x) \neq 0, \end{cases} \quad (1.18)$$
 
-$$\mathfrak{D} = d + \max\{h; \deg p_0(x)\} + \sum_{\nu=1}^d \deg p_\nu(x) \tag{1.19}$$
+$$\mathfrak{D} = d + \max\{h; \deg p_0(x)\} + \sum_{\nu=1}^d \deg p_\nu(x) \quad (1.19)$$
 
 (the degree of the zero polynomial is assumed to be equal to zero).
 
@@ -256,9 +254,7 @@ $$\left| \eta_0 + \sum_{j=1}^m \left( \sum_{\sigma=0}^{s_0-1} \eta_{j,0,\sigma} 
 
 holds, where  $H = \max\{H(\bar{\eta}); H_0\}$  and  $C_0 = 75m/(8 \log |q|)$ .
 
-Corollary 1.4 refines the corollary in [2] for the function  $H_q(z)$ , where the corresponding qualitative result was proved for the field  $\mathbb{K} = \mathbb{Q}$  of rational numbers under the condition  $|\alpha_j \alpha_k^{-1}| \notin |q|^{\mathbb{Z}}$ ,  $j \neq k$ . Note that in Corollary in [2], the values
-
-of the antiderivatives  $H_q^{(-k)}(\alpha_j)$  are used instead of the values  $H_q(\alpha_j q^k)$ . However, using the functional equation
+Corollary 1.4 refines the corollary in [2] for the function  $H_q(z)$ , where the corresponding qualitative result was proved for the field  $\mathbb{K} = \mathbb{Q}$  of rational numbers under the condition  $|\alpha_j \alpha_k^{-1}| \notin |q|^{\mathbb{Z}}$ ,  $j \neq k$ . Note that in Corollary in [2], the values of the antiderivatives  $H_q^{(-k)}(\alpha_j)$  are used instead of the values  $H_q(\alpha_j q^k)$ . However, using the functional equation
 
 $$qH'_q(qz) = H_q(z)$$
 
@@ -463,7 +459,7 @@ $$\left| \prod_{k=\nu}^{l-1} \prod_{j=1}^m \mathcal{A}_{d_0-1+\nu-d-k,j}^{s_j+h+
 
 for  $n \geq (s+mh)(l-\nu) + m \sum_{k=\nu}^{l-1} \lfloor kg_1 \rfloor$  when  $p_{d-\nu}(x) \neq 0$  (in this case  $s' = s$ ). Since  $\deg p_{d-\nu}(x) \leq \lfloor \nu g_1 \rfloor$ , we obtain from Lemma 2.2 that
 
-$$\prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{A}_{d_0-1-d-k,j}^{s_j+h+\lfloor (k+\nu)g_1 \rfloor} (p_{d-\nu}(n+1)v_n) \\ = \sum_{\nu_{k,j}} \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \left( \frac{s_j + h + \lfloor (k+\nu)g_1 \rfloor}{\nu_{k,j}} \right) (\alpha_j q^{d_0-1-d-k})^{\nu_{k,j}} \cdot \mathcal{D}_1^N (p_{d-\nu}(n+1)) \\ \times \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{A}_{d_0-1-d-k,j}^{\lfloor (k+\nu)g_1 \rfloor - \lfloor kg_1 \rfloor - \nu_{k,j}} (v_{l-\nu, n-N}), \quad (3.7)$$
+$$\prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{A}_{d_0-1-d-k,j}^{s_j+h+\lfloor (k+\nu)g_1 \rfloor} (p_{d-\nu}(n+1)v_n) \\ = \sum_{\nu_{k,j}} \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \left( \frac{s_j + h + \lfloor (k+\nu)g_1 \rfloor}{\nu_{k,j}} \right) (\alpha_j q^{d_0-1-d-k})^{\nu_{k,j}} \cdot \mathcal{D}_1^N (p_{d-\nu}(n+1)) \\ \times \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{A}_{d_0-1-d-k,j}^{\lfloor (k+\nu)g_1 \rfloor - \lfloor kg_1 \rfloor - \nu_{k,j}} (v_{l-\nu,n-N}), \quad (3.7)$$
 
 where the summation is carried out over all sets of numbers  $\nu_{k,j} \in \mathbb{Z}_{\geq 0}$ ,  $0 \leq k \leq l-\nu-1$ ,  $1 \leq j \leq m$ , satisfying the inequality  $N := \sum_{k,j} \nu_{k,j} \leq \lfloor \nu g_1 \rfloor$ .
 
@@ -475,7 +471,7 @@ holds for  $n \geq n_0 + 1$ .
 
 By taking into account the hypotheses of the lemma and the relations (2.4), (3.8), we have
 
-$$\left| \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{A}_{d_0-1-d-k,j}^{\lfloor (k+\nu)g_1 \rfloor - \lfloor kg_1 \rfloor - \nu_{k,j}} (v_{l-\nu, n-N}) \right|_w \\ \leq \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{D}_{-|\alpha_j q^{d_0-1-d-k}|_w}^{\lfloor (k+\nu)g_1 \rfloor - \lfloor kg_1 \rfloor - \nu_{k,j}} ((n+1)^{(l-\nu)g_1} \\ \times |q|_w^{-(l-\nu)(n-N)+s(l-\nu)^2/2+mg_1(l-\nu)^3/6+an+b})$$
+$$\left| \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{A}_{d_0-1-d-k,j}^{\lfloor (k+\nu)g_1 \rfloor - \lfloor kg_1 \rfloor - \nu_{k,j}} (v_{l-\nu,n-N}) \right|_w \\ \leq \prod_{k=0}^{l-\nu-1} \prod_{j=1}^m \mathcal{D}_{-|\alpha_j q^{d_0-1-d-k}|_w}^{\lfloor (k+\nu)g_1 \rfloor - \lfloor kg_1 \rfloor - \nu_{k,j}} ((n+1)^{(l-\nu)g_1} \\ \times |q|_w^{-(l-\nu)(n-N)+s(l-\nu)^2/2+mg_1(l-\nu)^3/6+an+b})$$
 
 $$\begin{aligned}
 &= |q|_w^{-(l-\nu)(n-N)+s(l-\nu)^2/2+mg_1(l-\nu)^3/6+an+b} \\
@@ -487,8 +483,8 @@ $$\begin{aligned}
 Since
 
 $$\begin{aligned}
-\sum_{k=0}^{l-\nu-1} (l-\nu-k)([(k+\nu)g_1]-[kg_1]) &= \sum_{k=\nu}^{l-1} (l-k)[kg_1] - \sum_{k=0}^{l-\nu-1} (l-\nu-k)[kg_1] \\
-&= \nu \sum_{k=0}^{l-\nu-1} [kg_1] + \sum_{k=l-\nu}^{l-1} (l-k)[kg_1] - \sum_{k=0}^{\nu-1} (l-k)[kg_1] \leq \nu g_1 \sum_{k=0}^{l-1} k \leq \frac{\nu g_1 l^2}{2}, \\
+\sum_{k=0}^{l-\nu-1} (l-\nu-k) ([(k+\nu)g_1]-[kg_1]) &= \sum_{k=\nu}^{l-1} (l-k) [kg_1] - \sum_{k=0}^{l-\nu-1} (l-\nu-k) [kg_1] \\
+&= \nu \sum_{k=0}^{l-\nu-1} [kg_1] + \sum_{k=l-\nu}^{l-1} (l-k) [kg_1] - \sum_{k=0}^{\nu-1} (l-k) [kg_1] \leq \nu g_1 \sum_{k=0}^{l-1} k \leq \frac{\nu g_1 l^2}{2}, \\
 \sum_{k=0}^{l-\nu-1} ([(k+\nu)g_1]-[kg_1]) &= \left( \sum_{k=l-\nu}^{l-1} - \sum_{k=0}^{\nu-1} \right) [kg_1] \leq \nu l g_1,
 \end{aligned}$$
 
@@ -657,7 +653,7 @@ In the case  $p_0 = 0$  it is sufficient to consider the product over  $j$  betw
 
 We observe that if for a sequence  $\xi_n(z) \in \mathbb{F}((z))$ , where  $\mathbb{F}$  is some field, the inequality  $\text{ord}_z \xi_n \geq an + b$  holds for  $n \geq n_0$  with some  $a, b \in \mathbb{R}$  (independent of  $n$ ), then for any  $c \in \mathbb{F}$  and  $\nu \in \mathbb{Z}$ ,  $\nu \leq a$ , we have for  $n \geq n_0 + 1$  that
 
-$$\text{ord}_z \mathcal{D}_{cz\nu}(\xi_n) \geq \min\{an + b; a(n-1) + b + \nu\} = a(n-1) + b + \nu. \quad (3.13)$$
+$$\text{ord}_z \mathcal{D}_{cz^\nu}(\xi_n) \geq \min\{an + b; a(n-1) + b + \nu\} = a(n-1) + b + \nu. \quad (3.13)$$
 
 $$u_{l,n} = \sum_{j=1}^m \sum_{l \leq k < d_0} \sum_{\sigma=0}^{s_{j,k}-1} \sigma! \binom{n}{\sigma} (\alpha_j z^k)^{n-\sigma} x_{j,k,\sigma}.$$
 
@@ -693,7 +689,7 @@ $$\begin{aligned} \text{ord}_z & \prod_{k=0}^{l-1} \prod_{j=0}^m \mathcal{A}_{k,
 
 Thus, for  $n \geq (s + \varepsilon_0)l + (m + \varepsilon_0) \sum_{k=0}^{l-1} [kg_2] + 1 - \varepsilon_0$  (where  $l$  is fixed) the required inequality is proved. If  $\varepsilon_0 = 0$  and  $n = sl + m \sum_{k=0}^{l-1} [kg_2]$ , then in view of (3.13) and the induction hypothesis we obtain
 
-$$\begin{aligned} \text{ord}_z v_{l,n} & = \text{ord}_z \prod_{j=1}^m \mathcal{A}_{l-1,j}^{s_j + \lfloor (l-1)g_2 \rfloor} (v_{l-1,n}) \\ & \geq (l-1)n - s'' \left( \frac{l}{2} \right) - m \sum_{k=0}^{l-2} (l-1-k) [kg_2] - c \\ & \geq ln - s'' \left( \frac{l+1}{2} \right) - m \sum_{k=0}^{l-1} (l-k) [kg_2] - c. \end{aligned}$$
+$$\begin{aligned} \text{ord}_z v_{l,n} & = \text{ord}_z \prod_{j=1}^m \mathcal{A}_{l-1,j}^{s_j + \lfloor (l-1)g_2 \rfloor} (v_{l-1,n}) \\ & \geq (l-1)n - s'' \left( \frac{l}{2} \right) - m \sum_{k=0}^{l-2} (l - 1 - k) [kg_2] - c \\ & \geq ln - s'' \left( \frac{l + 1}{2} \right) - m \sum_{k=0}^{l-1} (l - k) [kg_2] - c. \end{aligned}$$
 
 The lemma is proved.
 
@@ -921,7 +917,7 @@ for any permutation  $\sigma \in \mathfrak{S}_n$ , we obtain what is required fr
 
 **Proposition 3.5.** *If  $\delta_l = 0$ ,  $m = 2$ ,  $s_1 = s_2 = 2$ , then in the condition of Proposition 3.3 we can set*
 
-$$\begin{aligned} e_l(n) = & \sum_{i=0}^{n-1} \left( \left\lfloor \frac{i}{4l} \right\rfloor + \max \left\{ \left\lfloor \frac{i-l}{4l} \right\rfloor; 0 \right\} \right) \\ & + \begin{cases} 0 & \text{if } n \leq 4l, \\ 4l-n & \text{if } 4l \leq n \leq 5l, \\ 4kl-n & \text{if } (4k+1)l \leq n \leq (4k+2)l, \\ -2l & \text{if } (4k+2)l \leq n \leq (4k+3)l, \\ n-(4k+5)l & \text{if } (4k+3)l \leq n \leq (4k+4)l, \\ -l & \text{if } (4k+4)l \leq n \leq (4k+5)l, \end{cases} \end{aligned} \quad (3.30)$$
+$$\begin{aligned} e_l(n) &= \sum_{i=0}^{n-1} \left( \left\lfloor \frac{i}{4l} \right\rfloor + \max \left\{ \left\lfloor \frac{i-l}{4l} \right\rfloor; 0 \right\} \right) \\ &+ \begin{cases} 0 & \text{if } n \leq 4l, \\ 4l-n & \text{if } 4l \leq n \leq 5l, \\ 4kl-n & \text{if } (4k+1)l \leq n \leq (4k+2)l, \\ -2l & \text{if } (4k+2)l \leq n \leq (4k+3)l, \\ n-(4k+5)l & \text{if } (4k+3)l \leq n \leq (4k+4)l, \\ -l & \text{if } (4k+4)l \leq n \leq (4k+5)l, \end{cases} \end{aligned} \quad (3.30)$$
 
 *Proof.* We can assume that  $n > 5l$ . For  $0 \leq i < n$  we set
 
@@ -1007,7 +1003,7 @@ Similarly, for the  $e_l(n)$  defined in (3.30) we have
 
 $$\begin{aligned}
  \sum_{l \geq 1} e_l(n) \varphi(l) &= \left( \frac{1}{96} + Z(4, 5) + \frac{8}{\pi^2} \left( \frac{1}{64} - \frac{1}{125} \right) - \frac{3}{\pi^2} \left( \frac{1}{16} - \frac{1}{25} \right) \right) n^3 \\
- &\quad + O(n^2 \log^2 n) + \sum_{1 \leq k \leq n/4} \left( C(k)n^3 + O\left(\frac{n^2 \log n}{k}\right) \right) \\
+ &\quad + O(n^2 \log^2 n) + \sum_{1 \leq k \leq n/4} \left( C(k) n^3 + O\left(\frac{n^2 \log n}{k}\right) \right) \\
  &= \left( \frac{1}{96} - \frac{2013}{2000\pi^2} + Z(4, 1) + \sum_{k=1}^{\infty} C(k) \right) n^3 + O(n^2 \log^2 n),
  \end{aligned}$$
 
@@ -1131,7 +1127,7 @@ is rational. The lemma is proved.
 
 **Lemma 4.2.** *Suppose that the polynomials  $P(x, y)$ ,  $Q(x)$  and the numbers  $\alpha_j$  and  $s_{j,k}$  satisfy the hypotheses of Theorem 1.2 and  $\bar{\omega} \in \mathbb{C}_w^{1+\sum_{j=1}^m \sum_{k=0}^{d_0-1} s_{j,k}} \setminus \{\bar{0}\}$ . Then the function*
 
-$$F(z) = F_{\bar{\omega}}(z) = \sum_{n=0}^{\infty} v_n (q, \bar{\omega}) z^n$$
+$$F(z) = F_{\bar{\omega}}(z) = \sum_{n=0}^{\infty} v_n(q, \bar{\omega}) z^n$$
 
 *Proof.* Suppose that for some  $\bar{\omega} \neq \bar{0}$  the function  $F(z)$  belongs to  $\mathbb{C}_w(z)$ . Then the equation  $|v_n(q, \bar{\omega})|_w = O(C^n)$  holds for some constant  $C > 1$ , whence we obtain from (3.2) that
 
@@ -1423,7 +1419,7 @@ $$\begin{aligned} u_n &= u_n(\bar{y}) = \sum_{j=1}^m \sum_{\nu=1}^2 \sum_{\sigma
 
 where  $\bar{y} = (y_0, y_{j,\nu,\sigma})$ . The results in § 3 are valid for  $V_n$  (with  $P(x, y) = y$ ,  $Q(x) = 1$  and the corresponding values of the parameters).
 
-In order to use the results obtained in § 4, it suffices to verify that  $\alpha_{j,\nu}\alpha_{k,\mu}^{-1} \notin q^{\mathbb{Z}}$  for  $(j, \nu) \neq (k, \mu)$ . But if  $\alpha_{j,\nu} = \alpha_{k,\mu}$ , then  $a_j = a_k$ , so that  $j = k$ , whence also  $\nu = \mu$  (since  $\alpha_{j,1} \neq \pm 1$ ). If, however,  $\alpha_{j,\nu} = \alpha_{k,\mu}q^n$  for  $n \neq 0$ , then the polynomials
+In order to use the results obtained in §4, it suffices to verify that  $\alpha_{j,\nu}\alpha_{k,\mu}^{-1} \notin q^{\mathbb{Z}}$  for  $(j, \nu) \neq (k, \mu)$ . But if  $\alpha_{j,\nu} = \alpha_{k,\mu}$ , then  $a_j = a_k$ , so that  $j = k$ , whence also  $\nu = \mu$  (since  $\alpha_{j,1} \neq \pm 1$ ). If, however,  $\alpha_{j,\nu} = \alpha_{k,\mu}q^n$  for  $n \neq 0$ , then the polynomials
 
 $$x^2 - a_k x + 1, \quad q^{2n}x^2 - a_j q^n x + 1$$
 
@@ -1457,7 +1453,7 @@ $$|W_n(\bar{\omega})|_w \leq |\bar{\omega}_1|_w^n |q|_w^{-(\alpha+\gamma+o(1))n^
 
 *uniformly in  $\bar{\omega}$  as  $n \rightarrow \infty$ , where  $\alpha$  is defined in (1.23). Furthermore, for any  $\bar{\omega} \in \mathbb{C}_w^{1+s} \setminus \{\bar{0}\}$  and  $n_0 \in \mathbb{Z}_{>0}$ , there exists  $n \in \mathbb{Z}_{>0}$  in the interval  $n_0 \leq n \leq n_0 + 2s$  such that  $W_n(\bar{\omega}) \neq 0$ .*
 
-Using Lemma 5.1, we obtain the assertion of Theorem 1.3 from Proposition 6.2 (see the concluding part of § 6.1).
+Using Lemma 5.1, we obtain the assertion of Theorem 1.3 from Proposition 6.2 (see the concluding part of §6.1).
 
 *Remark 6.1.* Small changes in the proof make it possible to improve the estimates for the linear independence measure in our main theorems and their corollaries. The author is currently preparing the corresponding results for publication (see [17]).
 
@@ -1487,9 +1483,9 @@ The author is grateful to W. Zudilin for his interest in the paper and valuable 
 - [18] J.-P. Bézivin, "Indépendance linéaire des valeurs des solutions transcendantes de certaines équations fonctionnelles. II", *Acta Arith.* **55**:3 (1990), 233–240.
 
 **I. P. Rochev**  
- Moscow State University  
-*E-mail: justrip@rambler.ru*
+Moscow State University  
+*E-mail:* [justrip@rambler.ru](mailto:justrip@rambler.ru)
 
 Received 26/NOV/08  
- 22/OCT/09  
- Translated by E. I. KHUKHRO
+22/OCT/09  
+Translated by E. I. KHUKHRO

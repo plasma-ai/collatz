@@ -4,7 +4,8 @@ by
 
 MICHEL LAURENT (Marseille)
 
-*Dédié à Wolfgang Schmidt, à l'occasion de son soixante quinzième anniversaire. Avec beaucoup d'admiration pour l'œuvre accomplie*
+*Dédié à Wolfgang Schmidt, à l'occasion de son soixante quinzième  
+anniversaire. Avec beaucoup d'admiration pour l'œuvre accomplie*
 
 **1. Introduction and results.** We improve our previous results [4, 5] on linear forms in two logarithms of complex algebraic numbers by introducing a new ingredient in the theory. Since the underlying idea has a wider scope than its present application, let us start with some comments on the techniques employed in effective diophantine approximation for bounding from below the absolute value of some non-vanishing quantity, say  $\Lambda$ . When using the method of auxiliary functions, one needs to require that  $|\Lambda|$ , which has to be viewed as an error term, should be much smaller than the absolute value of all non-zero values of the auxiliary function which occur in the proof. More flexibility is permitted when we use the method of interpolation determinants. Larger values of  $|\Lambda|$  may then be admissible. We introduce an additional positive parameter  $\mu$  which takes into account the relative magnitude of  $|\Lambda|$  compared with the various interpolation determinants occurring in the proof. Our previous work [4], as well as the subsequent papers [5, 6], correspond to the case  $\mu = 1$ . However, values  $\mu < 1$  are possible. The goal of the paper is to employ this idea in the context of [4], which leads to a significant reduction of the numerical constants obtained. The same plan could as well be applied to closely related topics, such as linear forms in one logarithm [7, 8], or more generally the theory of linear forms in any number of logarithms [9], and could also be adapted to the  $p$ -adic theory [2, 1].
 
@@ -92,9 +93,7 @@ For fixed values of the parameters  $\mu$  and  $\varrho$ , the leading coeffici
 
 $$\frac{16\mu}{9\lambda^3\sigma} = \frac{16}{9(\log \varrho)^3} \cdot \frac{16\mu}{(1 + 2\mu - \mu^2)^4}$$
 
-when  $h$  tends to infinity. The first factor  $(16/9)(\log \varrho)^{-3}$  already occurred in Théorème 2 of [5], while the second is equal to 1 for  $\mu = 1$ . When  $h$  is large, the optimal values for  $\mu$  are thus close to 0.63 ... where the factor  $16\mu/(1 + 2\mu - \mu^2)^4$ , viewed as a function of  $\mu$ , has a local minimum with
-
-value 0.83 ... . Tables 2 and 3 in Section 4 illustrate the convergence of  $\mu$  to 0.63 ... as  $h$  grows.
+when  $h$  tends to infinity. The first factor  $(16/9)(\log \varrho)^{-3}$  already occurred in Théorème 2 of [5], while the second is equal to 1 for  $\mu = 1$ . When  $h$  is large, the optimal values for  $\mu$  are thus close to 0.63 ... where the factor  $16\mu/(1 + 2\mu - \mu^2)^4$ , viewed as a function of  $\mu$ , has a local minimum with value 0.83 ... . Tables 2 and 3 in Section 4 illustrate the convergence of  $\mu$  to 0.63 ... as  $h$  grows.
 
 In order to make the comparison with the results in [5, 6] more apparent, we give analogues of Corollaires 1 and 2 of [5]. Set
 
@@ -189,9 +188,7 @@ Let  $\underline{\xi} = (\xi_1, \dots, \xi_\ell)$  be a point in  $\mathcal{S}$ 
 
 $$1 \geq \xi_1 \geq \dots \geq \xi_\ell \geq 0,$$
 
-since otherwise, permuting coordinates  $\xi_i < \xi_j$  with  $i < j$  would produce a point  $\underline{\xi}'$  for which  $P(\underline{\xi}')$  is smaller. We remark now that for any index  $k$  with  $2 \leq k \leq \ell$  and any real number  $y$  in the interval  $-\xi_k \leq y \leq \xi_1$ , the point  $(\xi_1 - y, \dots, \xi_k + y, \dots)$  obtained from  $\underline{\xi}$  by modifying only the first and  $k$ th coordinates lies in  $\mathcal{S}$ . Since  $P$  attains its minimal value on  $\mathcal{S}$  at  $\underline{\xi}$ ,
-
-the partial derivative
+since otherwise, permuting coordinates  $\xi_i < \xi_j$  with  $i < j$  would produce a point  $\underline{\xi}'$  for which  $P(\underline{\xi}')$  is smaller. We remark now that for any index  $k$  with  $2 \leq k \leq \ell$  and any real number  $y$  in the interval  $-\xi_k \leq y \leq \xi_1$ , the point  $(\xi_1 - y, \dots, \xi_k + y, \dots)$  obtained from  $\underline{\xi}$  by modifying only the first and  $k$ th coordinates lies in  $\mathcal{S}$ . Since  $P$  attains its minimal value on  $\mathcal{S}$  at  $\underline{\xi}$ , the partial derivative
 
 $$-\xi_1 + \xi_k + (k-1)\mu = -\frac{\partial P}{\partial x_1}(\underline{\xi}) + \frac{\partial P}{\partial x_k}(\underline{\xi}) = \frac{\partial}{\partial y} P(\xi_1 - y, \dots, \xi_k + y, \dots) \Big|_{y=0}$$
 
@@ -299,17 +296,15 @@ $$\prod_{i=1}^N n_i! = \prod_{k=2}^{\ell} (m_k!)^{\nu_k} \geq \prod_{k=2}^{\ell}
 
 Plugging the above estimates into the upper bound furnished by Lemma 4, we find
 
-$$\begin{aligned} \sum_{\underline{n}}' |\Delta_{\underline{n}}| &\leq \Omega \varrho^{-(\frac{N}{2})} \\ &+ \Omega \sum_{\ell=2}^N \left\{ \sum_{\substack{\nu_1+\dots+\nu_\ell=N \\ \nu_1 \geq 1, \dots, \nu_\ell \geq 1}} \left( \frac{(\sum_{k=1}^N (\frac{\nu_k}{2}) (LS|A|/2b_2) \sum_{k=2}^{\ell} (k-1)^{\nu_k}}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}} \right. \right. \\ &\quad \left. \left. \times \sum_{0 \leq m'_2 \leq \dots \leq m'_\ell} \frac{(LS|A|/2b_2) \sum_{k=2}^{\ell} m'_k \nu_k}{\prod_{k=2}^{\ell} (m'_k!)^{\nu_k}} \right) \right\}. \end{aligned}$$
+$$\begin{aligned} \sum_{\underline{n}}' |\Delta_{\underline{n}}| &\leq \Omega \varrho^{-\binom{N}{2}} \\ &\quad + \Omega \sum_{\ell=2}^N \left\{ \sum_{\substack{\nu_1+\dots+\nu_\ell=N \\ \nu_1 \geq 1, \dots, \nu_\ell \geq 1}} \left( \frac{(\sum_{k=1}^N \binom{\nu_k}{2} (LS|A|/2b_2) \sum_{k=2}^{\ell} (k-1)^{\nu_k})}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}} \right. \right. \\ &\quad \left. \left. \times \sum_{0 \leq m'_2 \leq \dots \leq m'_\ell} \frac{(LS|A|/2b_2) \sum_{k=2}^{\ell} m'_k \nu_k}{\prod_{k=2}^{\ell} (m'_k!)^{\nu_k}} \right) \right\}. \end{aligned}$$
 
 We roughly bound the last sum as follows:
 
-$$\begin{aligned} \sum_{0 \leq m'_2 \leq \dots \leq m'_\ell} \frac{(LS|A|/2b_2) \sum_{k=2}^{\ell} m'_k \nu_k}{\prod_{k=2}^{\ell} (m'_k)^{\nu_k}} &\leq e^{(LS|A|/2b_2) \sum_{k=2}^{\ell} \nu_k} \\ &\leq e^{(LS|A|/2b_2) \sum_{k=1}^{\ell} (k-1)^{\nu_k}}. \end{aligned}$$
+$$\begin{aligned} \sum_{0 \leq m'_2 \leq \dots \leq m'_\ell} \frac{(LS|A|/2b_2) \sum_{k=2}^{\ell} m'_k \nu_k}{\prod_{k=2}^{\ell} (m'_k)^{\nu_k}} &\leq e^{(LS|A|/2b_2) \sum_{k=2}^{\ell} \nu_k} \\ &\leq e^{(LS|A|/2b_2) \sum_{k=1}^{\ell} (k-1) \nu_k}. \end{aligned}$$
 
 We finally obtain the estimate (3)
 
-$$\begin{aligned} \sum_{\underline{n}}' |\Delta_{\underline{n}}| &\leq \Omega \sum_{\ell=1}^N \sum_{\nu_1+\dots+\nu_\ell=N} \frac{(\sum_{k=1}^N (\frac{\nu_k}{2}) |A''| \sum_{k=1}^{\ell} (k-1)^{\nu_k}}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}} \\ &\leq \varrho^{-(\sigma N^2 - N)/2} \Omega \sum_{\ell=1}^N \sum_{\nu_1+\dots+\nu_\ell=N} \frac{(\sum_{k=1}^N (\frac{\nu_k}{2}) (LS|A|/2b_2) \sum_{k=2}^{\ell} (k-1)^{\nu_k}}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}} \end{aligned}$$
-
----
+$$\begin{aligned} \sum_{\underline{n}}' |\Delta_{\underline{n}}| &\leq \Omega \sum_{\ell=1}^N \sum_{\nu_1+\dots+\nu_\ell=N} \frac{(\sum_{k=1}^N \binom{\nu_k}{2} (A''|\sum_{k=1}^{\ell} (k-1)^{\nu_k})}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}}}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}} \\ &\leq \varrho^{-(\sigma N^2 - N)/2} \Omega \sum_{\ell=1}^N \sum_{\nu_1+\dots+\nu_\ell=N} \frac{(\sum_{k=1}^N \binom{\nu_k}{2} (A''|\sum_{k=1}^{\ell} (k-1)^{\nu_k})}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}}}{\prod_{k=2}^{\ell} (k-1)!^{\nu_k}} \end{aligned}$$
 
 (3) When  $\ell = 1$ , the sums and products taken over  $k$  in the empty interval  $2 \leq k \leq \ell$  have to be replaced by 0 and 1 respectively.
 
@@ -337,7 +332,7 @@ The terms in  $M_1$  and  $M_2$  cancel. Replace now  $G_1$  and  $G_2$  by thei
 
 **3.1. The parameters.** We define  $L$  to be the unique integer belonging to the interval
 
-$$(8) \quad \sqrt{\frac{\omega}{\theta}} H = H + \sqrt{H^2 + \frac{1}{4}} - \frac{1}{2} < L \leq H + \sqrt{H^2 + \frac{1}{4}} + \frac{1}{2} = \sqrt{\omega} \theta H.$$
+$$(8) \quad \sqrt{\frac{\omega}{\theta}} H = H + \sqrt{H^2 + \frac{1}{4}} - \frac{1}{2} < L \leq H + \sqrt{H^2 + \frac{1}{4}} + \frac{1}{2} = \sqrt{\omega \theta} H.$$
 
 Set now
 
@@ -361,11 +356,11 @@ For later use, we now estimate various expressions involving these parameters in
 
 Using the formulas
 
-$$\sqrt{\frac{\omega}{\theta}} = 1 + \sqrt{1 + \frac{1}{4H^2}} - \frac{1}{2H} \quad \text{and} \quad \sqrt{\omega} \theta = 1 + \sqrt{1 + \frac{1}{4H^2}} + \frac{1}{2H},$$
+$$\sqrt{\frac{\omega}{\theta}} = 1 + \sqrt{1 + \frac{1}{4H^2}} - \frac{1}{2H} \quad \text{and} \quad \sqrt{\omega \theta} = 1 + \sqrt{1 + \frac{1}{4H^2}} + \frac{1}{2H},$$
 
 we first deduce from the lower bound  $H \geq 2$  the inequalities
 
-$$(9) \quad \frac{3 + \sqrt{17}}{4} \leq \sqrt{\frac{\omega}{\theta}} < \sqrt{\omega} \theta \leq \frac{5 + \sqrt{17}}{4}.$$
+$$(9) \quad \frac{3 + \sqrt{17}}{4} \leq \sqrt{\frac{\omega}{\theta}} < \sqrt{\omega \theta} \leq \frac{5 + \sqrt{17}}{4}.$$
 
 We now estimate quantities of the form  $L^\alpha/(L - H)$  for exponents  $\alpha$  which are half integers.
 
@@ -401,9 +396,7 @@ for any  $\alpha \geq 5/2$ , while the reverse inequalities, obtained by exchang
 
 When  $\alpha = 2$ , the function  $x \mapsto x^2/(x-H)$  attains its minimal value in (8) at  $x = 2H$ , and reaches its maximal value at the extremities  $H + \sqrt{H^2 + 1/4} \pm 1/2$  of the interval. The estimate (11) is thus verified. ■
 
-We now proceed to show that  $L \geq 4$  and  $K \geq 8$ , hence  $N \geq 32$ . The lower bound  $L \geq 4$  immediately follows from (8), since  $H \geq 2$ . As for  $K$ ,
-
-using the definitions of  $k$ ,  $V$  and  $W$ , we can write
+We now proceed to show that  $L \geq 4$  and  $K \geq 8$ , hence  $N \geq 32$ . The lower bound  $L \geq 4$  immediately follows from (8), since  $H \geq 2$ . As for  $K$ , using the definitions of  $k$ ,  $V$  and  $W$ , we can write
 
 $$\begin{aligned} \sqrt{kLa_1a_2} &= \frac{L^{3/2}\sqrt{a_1a_2}}{6U} \\ &+ \frac{1}{2}\sqrt{\left(\frac{L^{3/2}}{3U}\right)^2 a_1a_2 + \frac{4}{3}\frac{L}{U}(a_1+a_2) + \frac{8}{3}\frac{L^{3/2}}{U}\sqrt{a_1a_2}}. \end{aligned}$$
 
@@ -573,11 +566,11 @@ $$(20) \quad C' = \frac{1}{\lambda^3} \left( \frac{\omega^{3/2}\theta^{1/2}}{6} 
 
 Multiplying (18) by  $L$ , we can write
 
-$$\sqrt{k} L^2 = \frac{1}{6} \frac{L^3}{U} + \frac{1}{2} \sqrt{\left(\frac{L^3}{3U}\right)^2 + \frac{8}{3\sqrt{a_1 a_2}}} \frac{L^{9/2}}{U} + \frac{4}{3} \left(\frac{1}{a_1} + \frac{1}{a_2}\right) \frac{L^4}{U}.$$
+$$\sqrt{k} L^2 = \frac{1}{6} \frac{L^3}{U} + \frac{1}{2} \sqrt{\left(\frac{L^3}{3U}\right)^2 + \frac{8}{3\sqrt{a_1 a_2}} \frac{L^{9/2}}{U} + \frac{4}{3} \left(\frac{1}{a_1} + \frac{1}{a_2}\right) \frac{L^4}{U}}.$$
 
 Now, putting  $U = \lambda(L - H)$  and applying (10) with  $\alpha = 3, 4, 9/2$ , we deduce from (20) the estimates
 
-$$\begin{aligned} (21) \quad \frac{\omega^{3/2} \theta^{-1/2} H^2}{3\lambda} &\leq \frac{L^3}{3\lambda(L - H)} < \sqrt{k} L^2 \\ &\leq \frac{\omega^{3/2} \theta^{1/2} H^2}{6\lambda} \\ &\quad + \frac{1}{2} \sqrt{\frac{\omega^3 \theta H^4}{9\lambda^2} + \frac{8}{3\sqrt{a_1 a_2}}} \frac{\omega^{9/4} \theta^{5/4} H^{7/2}}{\lambda} + \frac{4}{3} \left(\frac{1}{a_1} + \frac{1}{a_2}\right) \frac{\omega^2 \theta H^3}{\lambda} \\ &= \lambda^2 C' H^2 = C'(h + \lambda/\sigma)^2. \end{aligned}$$
+$$\begin{aligned} (21) \quad \frac{\omega^{3/2} \theta^{-1/2} H^2}{3\lambda} &\leq \frac{L^3}{3\lambda(L - H)} < \sqrt{k} L^2 \\ &\leq \frac{\omega^{3/2} \theta^{1/2} H^2}{6\lambda} \\ &\quad + \frac{1}{2} \sqrt{\frac{\omega^3 \theta H^4}{9\lambda^2} + \frac{8}{3\sqrt{a_1 a_2}} \frac{\omega^{9/4} \theta^{5/4} H^{7/2}}{\lambda} + \frac{4}{3} \left(\frac{1}{a_1} + \frac{1}{a_2}\right) \frac{\omega^2 \theta H^3}{\lambda}} \\ &= \lambda^2 C' H^2 = C'(h + \lambda/\sigma)^2. \end{aligned}$$
 
 Using (4), (5) and the upper bound for  $L$  in (8), it follows that
 
@@ -585,7 +578,7 @@ $$\sqrt{k} L^2 a_1 a_2 \geq \frac{\omega^{3/2} \theta^{-1/2} H^2 \max\{1, \lambd
 
 since  $H \geq 2$ . We shall use the above lower bound in the form
 
-$$(22) \quad L \leq \frac{3\theta}{2\omega} \sqrt{k} L^2 a_1 a_2 \leq \frac{3}{2} \left(\frac{4}{3 + \sqrt{17}}\right)^2 \sqrt{k} L^2 a_1 a_2,$$
+$$(22) \quad L \leq \frac{3\theta}{2\omega} \sqrt{k} L^2 a_1 a_2 \leq \frac{3}{2} \left( \frac{4}{3 + \sqrt{17}} \right)^2 \sqrt{k} L^2 a_1 a_2,$$
 
 the last inequality following from (9). Using again (21), (4) and (5), we bound from below
 
@@ -595,7 +588,7 @@ since  $\omega \geq 4$ ,  $H \geq 2$  and  $\sqrt{\omega/\theta} \geq (3 + \sqrt
 
 We shall need an upper bound for the ratio  $C'/C$ . For that purpose, write
 
-$$\begin{aligned} \frac{C'}{C} &= \sqrt{\frac{\sigma \omega \theta}{\lambda^3 \mu C}} \\ &= \frac{\sigma}{\mu} \sqrt{\omega \theta} \left( \frac{\omega}{6} + \frac{1}{2} \sqrt{\frac{\omega^2}{9} + \frac{8\lambda\omega^{5/4}\theta^{1/4}}{3\sqrt{a_1 a_2} H^{1/2}}} + \frac{4}{3} \left(\frac{1}{a_1} + \frac{1}{a_2}\right) \frac{\lambda\omega}{H} \right)^{-1}. \end{aligned}$$
+$$\begin{aligned} \frac{C'}{C} &= \sqrt{\frac{\sigma \omega \theta}{\lambda^3 \mu C}} \\ &= \frac{\sigma}{\mu} \sqrt{\omega \theta} \left( \frac{\omega}{6} + \frac{1}{2} \sqrt{\frac{\omega^2}{9} + \frac{8\lambda\omega^{5/4}\theta^{1/4}}{3\sqrt{a_1 a_2} H^{1/2}} + \frac{4}{3} \left(\frac{1}{a_1} + \frac{1}{a_2}\right) \frac{\lambda\omega}{H}} \right)^{-1}. \end{aligned}$$
 
 Ignoring the second and third terms under the radical, we obtain the bound
 
@@ -667,9 +660,7 @@ We now show that  $C''$  is a decreasing function of  $h, a_1, a_2$ , for any va
 
 $$T := \frac{\log(C'(h + \lambda/\sigma)^2 a_1 a_2)}{(h + \lambda/\sigma)^2 a_1 a_2}$$
 
-is itself decreasing, since the other two terms  $C$  and  $\sqrt{\omega\theta}(h + \lambda/\sigma)^{-1}(a_1 a_2)^{-1}$  are clearly decreasing, as is the factor  $(1 + \lambda/(h\sigma))^2$ . For that purpose, we
-
-use (21) to write
+is itself decreasing, since the other two terms  $C$  and  $\sqrt{\omega\theta}(h + \lambda/\sigma)^{-1}(a_1 a_2)^{-1}$  are clearly decreasing, as is the factor  $(1 + \lambda/(h\sigma))^2$ . For that purpose, we use (21) to write
 
 $$C'(h + \lambda/\sigma)^2 a_1 a_2 = \frac{\omega^{3/2} \theta^{1/2} H^2 a_1 a_2}{6\lambda} + \frac{1}{2} \sqrt{\frac{\omega^3 \theta H^4 a_1^2 a_2^2}{9\lambda^2} + \frac{8\omega^{9/4} \theta^{5/4} H^{7/2} a_1^{3/2} a_2^{3/2}}{3\lambda}} + \frac{4}{3} a_1 a_2 (a_1 + a_2) \frac{\omega^2 \theta H^3}{\lambda}.$$
 

@@ -12,18 +12,18 @@
   "source": {
     "name": "rozier_terracol_2026_paradoxical_behavior.pdf",
     "size": 411893,
-    "mtime_ns": 1790154592765324839,
+    "mtime_ns": 1790582607617678461,
     "pages": 26,
     "sha256": "cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "b5c27050d8d1514f5a1b0f41812ee4989e6d97c25bd5b5466891d5c99c503b7b",
+      "stamp": "8ca76c35d8038515ee864a77037dd06e602e7c43ddd4c99f94f28c15ce57b8e6",
       "sha256": "b531b1e3e20c546ac3affc494ced3dbe505cd0de63dd9099f448ac9dd8d1e138"
     },
     "tex": {
-      "stamp": "6e6475117b01662ebf8f2c0e38e784d69b6ad9dd31c45a077ad57afc529720d2",
+      "stamp": "951ec7a7a52839d748c28a64fcf3d122a416e008c77bc6ae671f68dc7d5c2665",
       "sha256": "8d724418d2bd4b13f2f63d496a92a292af251485491270134f6d37944cf4e4fe"
     }
   },

@@ -12,18 +12,18 @@
   "source": {
     "name": "mori_2025_collatz_operators_arxiv_v2.pdf",
     "size": 255773,
-    "mtime_ns": 1790154592731862107,
+    "mtime_ns": 1790582607540580414,
     "pages": 27,
     "sha256": "e852509294f8698923aa31aa827cbdc0353b861fc24441b73558946b2874c92b",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2531c64b8ba2fde01f638d5556c66ae7f29df556fd12cc002d1ef9033ddd203f",
+      "stamp": "a1e4fd150b0906cace3e427b963a5d8f0bfdde994cde48084fcf2d5e7df85014",
       "sha256": "eb5cf8754fd91bef4764eb520ee59ea8c259c2577a76910a07223c87ae20b775"
     },
     "tex": {
-      "stamp": "a970fb9921e0278c28175d62606963ce053c66fa1efca47af13f0fc0277a4ae4",
+      "stamp": "7c482eaa0f48bbf7d878c62199185abfd6197f3424c7e2d5c07883f8328010cc",
       "sha256": "6636d2b46efcc6b11578b069838ab71450849db1617584f77e7da3d5206d6fc8"
     }
   },

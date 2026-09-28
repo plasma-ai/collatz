@@ -8,7 +8,7 @@ $$a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \dots}}$$
 
 ---
 
-## **CONTINUED FRACTIONS**
+# **CONTINUED FRACTIONS**
 
 ---
 
@@ -79,9 +79,7 @@ usually with the assumption that all the elements  $a_i$  ( $i \geq 1$ ), are po
 
 I feel that an elementary monograph on the theory of continued fractions is necessary because this theory, which formerly was a part of the mathematical program at the intermediate level, has now been dropped from that program, and hence is no longer included in the new textbooks on elementary algebra. On the other hand, the curricula at the more advanced levels (even in the mathematics divisions of universities) also omit this theory.
 
-Since the basic purpose of this monograph is to fill the gap in our textbook literature, it necessarily had to be elementary and, to as great a degree as possible, accessible. Its *style* is in large measure determined by this fact. Its *content*, however, goes somewhat beyond the limits of that minimum absolutely necessary for any application. This remark applies chiefly to the entire last chapter, which contains the fundamentals of the measure (or probability) theory of continued fractions—an important new field developed almost entirely by Soviet mathematicians; it also applies to quite a number of items in the second chapter, where I attempted, to the extent possible in such an ele-
-
-mentary framework, to emphasize the basic role of the apparatus of continued fractions in the study of the arithmetic nature of irrational numbers. I felt that if the fundamentals of the theory of continued fractions were going to be published in the form of a separate monograph, it would be a shame to leave unmentioned those highlights of the theory which are the subject of the greatest amount of contemporary study.
+Since the basic purpose of this monograph is to fill the gap in our textbook literature, it necessarily had to be elementary and, to as great a degree as possible, accessible. Its *style* is in large measure determined by this fact. Its *content*, however, goes somewhat beyond the limits of that minimum absolutely necessary for any application. This remark applies chiefly to the entire last chapter, which contains the fundamentals of the measure (or probability) theory of continued fractions—an important new field developed almost entirely by Soviet mathematicians; it also applies to quite a number of items in the second chapter, where I attempted, to the extent possible in such an elementary framework, to emphasize the basic role of the apparatus of continued fractions in the study of the arithmetic nature of irrational numbers. I felt that if the fundamentals of the theory of continued fractions were going to be published in the form of a separate monograph, it would be a shame to leave unmentioned those highlights of the theory which are the subject of the greatest amount of contemporary study.
 
 As regards the arrangement of the material, it need only be mentioned that the "formal" part of the study is contained in a special preliminary chapter. In this chapter, the elements of the continued fractions are assumed to be arbitrary positive numbers (not necessarily integers) and often—even more generally—simply independent variables. A drawback to such a separate presentation is the fact that the formal properties of the apparatus being studied are submitted to the reader before the subject matter itself and, therefore, are divorced from it. This is no doubt undesirable from a pedagogical standpoint.
 
@@ -101,7 +99,7 @@ February 12, 1935
 - 1      1. Introduction
 - 3      2. Convergents
 - 8      3. Infinite continued fractions
-- 12      4. Continued fractions with natural elements
+- 12     4. Continued fractions with natural elements
 
 ## **16 *Chapter II. The Representation of Numbers by Continued Fractions***
 
@@ -382,7 +380,7 @@ The following propositions for convergent infinite continued fractions follow di
 
 Furthermore, on the basis of this theorem, the corollary to Theorem 2 of the preceding section implies the following result, which plays a basic role in the arithmetic applications of the theory of continued fractions.
 
-**THEOREM 9.** *The value  $\alpha$  of the convergent infinite continued fraction (13) for arbitrary  $k \geq 0$  satisfies the inequality<sup>1</sup>*
+**THEOREM 9.** *The value  $\alpha$  of the convergent infinite continued fraction (13) for arbitrary  $k \geq 0$  satisfies the inequality[^1]*
 
 $$\left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{q_k q_{k+1}}.$$
 
@@ -393,8 +391,6 @@ $$\alpha = [a_0; a_1, a_2, \dots, a_n],$$
 for all  $k < n$ , except that, for the single case of  $k = n - 1$ , the inequality must be replaced by equality, since  $\alpha = p_n/q_n$ . If  $\alpha$  is the value of a convergent infinite continued fraction (13), we shall also refer to the elements of that continued fraction as the *elements of the number  $\alpha$* . Similarly, we shall refer to the convergents, segments, and remainders of the continued fraction (13) as the convergents, segments, and remainders, respectively, of the number  $\alpha$ . On the basis of Theorem 7, all the remainders of a convergent infinite continued fraction (13) have definite real values.
 
 The question naturally arises as to whether there are tests for the convergence of continued fractions, just as for infinite series. In the case with which we are concerned, that is, when  $a_i > 0$ , for all  $i \geq 1$ , there exists an extremely simple and convenient test for convergence.
-
-<sup>1</sup> We note that, under our assumptions,  $q_k > 0$ , for all  $k \geq 0$  (since  $q_0 = 1$  and  $q_1 = a_1$ , we can show by induction from the second part of eq. [7] that  $q_k > 0$ , for all  $k > 1$ ).
 
 THEOREM 10. For the continued fraction (13) to converge, it is necessary and sufficient that the series
 
@@ -494,7 +490,7 @@ $$q_1, q_2, \dots, q_k, \dots$$
 
 is always increasing. We have a much stronger proposition concerning the rate of increase of the numbers  $q_k$ .
 
-THEOREM 12. For arbitrary<sup>2</sup>  $k \geq 2$ ,
+THEOREM 12. For arbitrary[^2]  $k \geq 2$ ,
 
 $$q_k \geq 2^{\frac{k-1}{2}}.$$
 
@@ -520,8 +516,6 @@ has the same sign for all  $i \geq 0$ , depending only on whether  $k$  is even 
 
 $$\frac{p_{k-2}}{q_{k-2}}, \frac{p_{k-2} + p_{k-1}}{q_{k-2} + q_{k-1}}, \frac{p_{k-2} + 2p_{k-1}}{q_{k-2} + 2q_{k-1}}, \dots, \frac{p_{k-2} + a_k p_{k-1}}{q_{k-2} + a_k q_{k-1}} = \frac{p_k}{q_k} \quad (20)$$
 
-<sup>2</sup> Here, and in all that follows, in the case of a *finite* continued fraction only those values of  $k$  for which  $q_k$  is meaningful are to be considered.
-
 form, for even  $k$ , an increasing and, for odd  $k$ , a decreasing sequence (see Theor. 4). The first and last terms of this sequence are either both even- or both odd-order convergents. The intervening terms (if there are any, that is, if  $a_k > 1$ ), we shall call *intermediate fractions*. In arithmetic applications, these intermediate fractions play an important role (though not as important a role as the convergents). To make their mutual disposition and the law of their progressive formation clearer, it is convenient to introduce the concept of the so-called *mediant* of two fractions.
 
 The mediant of two fractions  $a/b$  and  $c/d$ , with positive denominators, is the fraction
@@ -536,11 +530,9 @@ $$\frac{a+c}{b+d} - \frac{a}{b} = \frac{bc - ad}{b(b+d)} \geq 0, \quad \frac{a+c
 
 which proves the lemma.
 
-We see immediately that each of the intermediate fractions in the progression of (20) is the mediant of the preceding fraction and the fraction  $p_{k-1}/q_{k-1}$ . By going through progression (20) and successively forming the mediants, we proceed from the convergents  $p_{k-1}/q_{k-2}$  in the direction of the convergents  $p_{k-1}/q_{k-1}$ . The concluding step in this sequence will occur when the mediant constructed coincides with  $p_k/q_k$ . This last fraction lies between  $p_{k-1}/q_{k-1}$  and  $p_{k-2}/q_{k-2}$ , as we know from Theorem 4. We also know that the value  $a$  of the given continued fraction lies between  $p_{k-1}/q_{k-1}$  and  $p_k/q_k$ , and that the fractions  $p_{k-2}/q_{k-2}$  and  $p_k/q_k$ , which are either both of even order or both of odd order, lie on the same side of the number  $a$ . It follows from this that the entire progression in (20) lies on one side of the number  $a$  and that the fraction  $p_{k-1}/q_{k-1}$  lies on the other side. In particular, the fractions  $(p_{k-1} + p_{k-2})/(q_{k-1} + q_{k-2})$  and  $p_{k-1}/q_{k-1}$  are always on opposite sides of  $a$ . In other words, the value of a continued fraction always lies between an arbitrary convergent and the mediant of that convergent and the preceding one. (We suggest that the reader make a drawing to illustrate the relative positions of all these numbers.)
+We see immediately that each of the intermediate fractions in the progression of (20) is the mediant of the preceding fraction and the fraction  $p_{k-1}/q_{k-1}$ . By going through progression (20) and successively forming the mediants, we proceed from the convergents  $p_{k-1}/q_{k-2}$  in the direction of the convergents  $p_{k-1}/q_{k-1}$ . The concluding step in this sequence will occur when the mediant constructed coincides with  $p_k/q_k$ . This last fraction lies between  $p_{k-1}/q_{k-1}$  and  $p_{k-2}/q_{k-2}$ , as we know from Theorem 4. We also know that the value  $a$  of the given continued fraction lies between  $p_{k-1}/q_{k-1}$  and  $p_k/q_k$ , and that the fractions  $p_{k-2}/q_{k-2}$  and  $p_k/q_k$ , which are either both of even order or both of odd order, lie on the same side of the number  $a$ . It follows from this that the entire progression in (20) lies on one side of the number  $a$  and that the fraction  $p_{k-1}/q_{k-1}$  lies on the other side. In particular, the fractions  $(p_{k-1} + p_{k-2})/(q_{k-1} + q_{k-2})$  and  $p_{k-1}/q_{k-1}$  are always on opposite sides of  $a$ . In other words, *the value of a continued fraction always lies between an arbitrary convergent and the mediant of that convergent and the preceding one*. (We suggest that the reader make a drawing to illustrate the relative positions of all these numbers.)
 
-This remark indicates a method whereby, if we know the convergents  $p_{k-2}/q_{k-2}$  and  $p_{k-1}/q_{k-1}$ , we can construct the subsequent con-
-
-vergent  $p_k/q_k$  without knowing the element  $a_k$  (but using our knowledge of the value  $a$  of the continued fraction). Specifically, we first take the mediant of the two given fractions, then the mediant of this mediant and  $p_{k-1}/q_{k-1}$ , and so on, each time taking the mediant of the mediant just obtained and the fraction  $p_{k-1}/q_{k-1}$ . We already know that these consecutive mediants will initially approximate  $a$ . The last mediant of this progression that lies on the same side of  $a$  as does the initial fractions  $p_{k-2}/q_{k-2}$  is  $p_k/q_k$ . For, as we already know,  $p_k/q_k$  lies somewhere among the mediants in the progression, and on the same side of  $a$  as  $p_{k-2}/q_{k-2}$ . Therefore, it only remains for us to show that the subsequent mediant will lie on the opposite side of  $a$ . But the last mediant is  $(p_k + p_{k-1})/(q_k + q_{k-1})$  and, on the basis of the remark made above, it does indeed lie on the opposite side of the number  $a$ .
+This remark indicates a method whereby, if we know the convergents  $p_{k-2}/q_{k-2}$  and  $p_{k-1}/q_{k-1}$ , we can construct the subsequent convergent  $p_k/q_k$  without knowing the element  $a_k$  (but using our knowledge of the value  $a$  of the continued fraction). Specifically, we first take the mediant of the two given fractions, then the mediant of this mediant and  $p_{k-1}/q_{k-1}$ , and so on, each time taking the mediant of the mediant just obtained and the fraction  $p_{k-1}/q_{k-1}$ . We already know that these consecutive mediants will initially approximate  $a$ . The last mediant of this progression that lies on the same side of  $a$  as does the initial fractions  $p_{k-2}/q_{k-2}$  is  $p_k/q_k$ . For, as we already know,  $p_k/q_k$  lies somewhere among the mediants in the progression, and on the same side of  $a$  as  $p_{k-2}/q_{k-2}$ . Therefore, it only remains for us to show that the subsequent mediant will lie on the opposite side of  $a$ . But the last mediant is  $(p_k + p_{k-1})/(q_k + q_{k-1})$  and, on the basis of the remark made above, it does indeed lie on the opposite side of the number  $a$ .
 
 There is another even more important consequence of the relative positions of a number  $a$ , and its convergents and intermediate fractions. The intermediate fraction  $(p_k + p_{k+1})/(q_k + q_{k+1})$ , since it is between  $p_k/q_k$  and  $a$ , lies closer to  $p_k/q_k$  than does  $a$ ; that is,
 
@@ -568,7 +560,7 @@ This inequality, which gives a lower bound for the difference  $|\alpha - (p_k/q
 
 ### 5. Continued fractions as an apparatus for representing real numbers
 
-THEOREM 14. *To every real number  $a$ , there corresponds a unique continued fraction with value equal to  $a$ . This fraction is finite if  $a$  is rational and infinite if  $a$  is irrational.*<sup>1</sup>
+THEOREM 14. *To every real number  $a$ , there corresponds a unique continued fraction with value equal to  $a$ . This fraction is finite if  $a$  is rational and infinite if  $a$  is irrational.*[^1a]
 
 PROOF. We denote by  $a_0$  the largest integer not exceeding  $a$ . If  $a$  is not an integer, the relation
 
@@ -591,8 +583,6 @@ $$\alpha = [a_0; r_1].$$
 Suppose that, in general,
 
 $$\alpha = [a_0; a_1, a_2, \dots, a_{n-1}, r_n]. \quad (24)$$
-
-<sup>1</sup> We remind the reader that we are considering continued fractions with integral elements, that  $a_i > 0$  for  $i \geq 1$ , and that the last element of every finite continued fraction must be different from unity.
 
 Then, from equations (5) and (23), we have
 
@@ -656,17 +646,13 @@ so that,  $r_{n+1} = r'_{n+1}$ . Since  $a_{n+1} = [r_{n+1}]$  and  $a'_{n+1} = 
 
 We note that the above argument would be impossible if we admitted finite continued fractions with the last element equal to unity; if, for example,  $a_{n+1} = 1$  were such a last element, we would have  $r_n = a_n + 1$  and  $a_n \neq [r_n]$ .
 
-We have just shown that real numbers are uniquely represented by
-
-continued fractions. The basic significance of such a representation consists, of course, in the fact that, knowing the continued fraction that represents a real number, we can determine the value of that number with an arbitrary prestated degree of accuracy. Therefore, the apparatus of continued fractions can, at least in principle, claim a role in the representation of real numbers similar to that, for example, of decimal or of systematic fractions (that is, fractions constructed according to some system of calculation).
+We have just shown that real numbers are uniquely represented by continued fractions. The basic significance of such a representation consists, of course, in the fact that, knowing the continued fraction that represents a real number, we can determine the value of that number with an arbitrary prestated degree of accuracy. Therefore, the apparatus of continued fractions can, at least in principle, claim a role in the representation of real numbers similar to that, for example, of decimal or of systematic fractions (that is, fractions constructed according to some system of calculation).
 
 What are the basic advantages and shortcomings of continued fractions as a means of representing the real numbers in comparison with the much more widely used systematic representation? To answer this question, we need first to have a clear picture of the demands that may and should be made of such a representation. Clearly, the first and basic *theoretical* demand should be that the apparatus reflect as much as possible the properties of the number that it represents, so that these properties may be brought out as completely and as simply as possible each time that the representation of the number by this apparatus is given.
 
 With respect to this first demand, continued fractions have an undeniable and considerable advantage over systematic (and, in particular, decimal) fractions. We shall gradually see this during the course of the present chapter. To a degree, in fact, this is clear even from a priori considerations. Since a systematic fraction is connected with a certain system of calculation, it therefore unavoidably reflects, not so much the absolute properties of the number that it represents, as its relationship to that particular system of calculation. Continued fractions, on the other hand, are not connected with any system of calculation; they reproduce in a pure form the properties of the number that they represent. Thus, we have already seen that the rationality or irrationality of the number represented finds complete expression in the finiteness or infiniteness of the continued fraction corresponding to it. As we know, for systematic fractions the corresponding test is considerably more complicated: the finiteness or infiniteness of the representing fraction depends not just on the number represented but also, in a very real way, on its relationship to the chosen system of calculation.
 
-However, besides the basic theoretical demands that we have mentioned, certain demands of a *practical* nature should naturally be made for any apparatus that is used to represent numbers. (Some of these practical considerations may also have certain theoretical value.) Thus, it is of great importance that the apparatus make it possible and rea-
-
-sonably easy to find values that approximate the represented number with any arbitrary degree of accuracy. The apparatus of continued fractions satisfies this demand to a very high degree (and, in any case, better than does the apparatus of systematic fractions). In fact, we shall soon see that the approximating values given by continued fractions have, in a certain extremely simple and important sense, the property of being the *best approximations*.
+However, besides the basic theoretical demands that we have mentioned, certain demands of a *practical* nature should naturally be made for any apparatus that is used to represent numbers. (Some of these practical considerations may also have certain theoretical value.) Thus, it is of great importance that the apparatus make it possible and reasonably easy to find values that approximate the represented number with any arbitrary degree of accuracy. The apparatus of continued fractions satisfies this demand to a very high degree (and, in any case, better than does the apparatus of systematic fractions). In fact, we shall soon see that the approximating values given by continued fractions have, in a certain extremely simple and important sense, the property of being the *best approximations*.
 
 There is, however, another and yet more significant practical demand that the apparatus of continued fractions does not satisfy at all. Knowing the representations of several numbers, we would like to be able, with relative ease, to find the representations of the simpler functions of these numbers (especially, their sum and product). In brief, for an apparatus to be suitable from a practical standpoint, it must admit sufficiently simple rules for arithmetical operations; otherwise, it cannot serve as a tool for calculation. We know how convenient systematic fractions are in this respect. On the other hand, for continued fractions there are no practically applicable rules for arithmetical operations; even the problem of finding the continued fraction for a sum from the continued fraction representing the addends is exceedingly complicated, and unworkable in computational practice.
 
@@ -680,13 +666,11 @@ $$\frac{1}{q_n(q_n + q_{n+1})} < \left| a - \frac{p_n}{q_n} \right| \leq \frac{1
 
 The problem of approximating irrational numbers by rational fractions consists, in its simplest form, of determining which of the fractions that differ from the given irrational number by not more than a specified amount has the lowest (positive) denominator. The problem (stated in this manner) can be meaningful even in the case in which the number  $\alpha$  is rational. For example, if  $\alpha$  is a fraction with an extremely large numerator and denominator, we may want to approximate this number by a fraction whose numerator and denominator are smaller. From a purely practical point of view, there is no real difference between these two cases (rational and irrational  $\alpha$ ), since, in practice, every number is given with only a certain degree of accuracy.
 
-It is immediately clear that the apparatus of systematic fractions is completely unsuitable for solving this problem, since the denominators of the approximating fraction that it provides are determined exclusively by the chosen system of calculation (in the case of decimal fractions, they are powers of ten); hence, the denominators are completely independent of the arithmetic nature of the number represented. On the other hand, in the case of a continued fraction, the denominators of the convergents are completely determined by the number represented. We, therefore, have every reason to expect that these convergents (since they are connected in a close and natural way with the number represented, and are completely determined by it) will play a significant role in the solution of the problem of the best approximation of a number by a rational fraction.<sup>2</sup>
+It is immediately clear that the apparatus of systematic fractions is completely unsuitable for solving this problem, since the denominators of the approximating fraction that it provides are determined exclusively by the chosen system of calculation (in the case of decimal fractions, they are powers of ten); hence, the denominators are completely independent of the arithmetic nature of the number represented. On the other hand, in the case of a continued fraction, the denominators of the convergents are completely determined by the number represented. We, therefore, have every reason to expect that these convergents (since they are connected in a close and natural way with the number represented, and are completely determined by it) will play a significant role in the solution of the problem of the best approximation of a number by a rational fraction.[^2a]
 
 Let us agree to call a rational fraction  $a/b$  (for  $b > 0$ ) a *best approximation* of a real number  $a$  if every other rational fraction with the same or smaller denominator differs from  $a$  by a greater amount, in other words, if the inequalities  $0 < d \leq b$ , and  $a/b \neq c/d$  imply that
 
 $$\left| \alpha - \frac{c}{d} \right| > \left| \alpha - \frac{a}{b} \right|.$$
-
-<sup>2</sup> Two interesting algorithms for representing irrational numbers were advanced by M. V. Ostrogradskii shortly before his death. His brief notes on the matter were discussed on bits of paper in the manuscript depository of the Academy of Sciences of the Ukrainian SSR. These notes were deciphered in an article by E. Ya. Remez, "О знакопеременных гудадках, которые могут быть свудазаны с двумя алгоритмами М. В. Остроградского для приближения ирратиональных чисел" ("Alternating series that may be connected with two algorithms of M. V. Ostrogradskii for approximating irrational numbers"), *Uspekhi matematicheskikh nauk*, 6, No. 5 (45), 33–42 (1951). As Remez discovered, Ostrogradskii's algorithms give better approximations than continued fractions in certain cases. Unfortunately, no detailed study of these algorithms, even for computational purposes, has as yet been made. (B. G.)
 
 THEOREM 15. *Every best approximation of a number  $a$  is a convergent or an intermediate fraction of the continued fraction representing that number.*
 
@@ -718,11 +702,11 @@ $$\begin{aligned} \left| \frac{a}{b} - \frac{p_k r + p_{k-1}}{q_k r + q_{k-1}} \
 
 But, on the other hand, it is obvious that
 
-$$\left| \frac{a}{b} - \frac{p_k r + p_{k-1}}{q_k r + q_{k-1}} \right| = \frac{m}{b (q_k r + q_{k-1})},$$
+$$\left| \frac{a}{b} - \frac{p_k r + p_{k-1}}{q_k r + q_{k-1}} \right| = \frac{m}{b(q_k r + q_{k-1})},$$
 
 where  $m$  is a positive integer and hence is at least equal to unity. Consequently,
 
-$$\frac{1}{b (q_k r + q_{k-1})} < \frac{1}{\{q_k (r+1) + q_{k-1}\} \{q_k r + q_{k-1}\}},$$
+$$\frac{1}{b(q_k r + q_{k-1})} < \frac{1}{\{q_k (r+1) + q_{k-1}\} \{q_k r + q_{k-1}\}},$$
 
 and hence,
 
@@ -768,7 +752,7 @@ It follows from these remarks and from Theorem 15 that all best approximations o
 
 PROOF. Suppose that a fraction  $a/b$  is a best approximation of the second kind of the number
 
-$$\alpha = [a_0; a_1, a_2, \dots],$$
+$$a = [a_0; a_1, a_2, \dots],$$
 
 whose convergents will be denoted by  $p_k/q_k$ . If  $a/b < a_0$ , we would obtain
 
@@ -902,9 +886,7 @@ Those properties of the apparatus of continued fractions that we have establishe
 
 ## 7. The order of approximation
 
-In the preceding section, we were concerned with evaluating the smallness of the difference  $|\alpha - (p_k/q_k)|$  in comparison with other differences of the same type. Here, we shall make an absolute evaluation of this difference. Obviously, the only way of evaluating the smallness of  $|\alpha - (p_k/q_k)|$  consists in comparing it with some decreasing func-
-
-tion of  $q_k$ . To this end, Theorem 9 of Chapter I leads us directly to the inequality<sup>3</sup>
+In the preceding section, we were concerned with evaluating the smallness of the difference  $|\alpha - (p_k/q_k)|$  in comparison with other differences of the same type. Here, we shall make an absolute evaluation of this difference. Obviously, the only way of evaluating the smallness of  $|\alpha - (p_k/q_k)|$  consists in comparing it with some decreasing function of  $q_k$ . To this end, Theorem 9 of Chapter I leads us directly to the inequality[^3]
 
 $$\left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{q_k^2}. \quad (30)$$
 
@@ -936,15 +918,13 @@ we have
 
 $$\left| \alpha - \frac{p_1}{q_1} \right| > \frac{1 - \epsilon}{q_1^2}.$$
 
-<sup>3</sup> If  $\alpha = p_k/q_k$  (when Theor. 9 is inapplicable because there is no  $q_{k+1}$ ), inequality (30) becomes trivial.
-
 However, if we relax the requirement that the strengthened inequality be satisfied for arbitrary  $a$  at all values of  $k$  (without exception), we can then obtain a number of interesting and important propositions, as we proceed to demonstrate.
 
-THEOREM 18. *If a number  $a$  has a convergent of order  $k > 0$ , at least one of the following two inequalities must hold:*
+**THEOREM 18.** *If a number  $a$  has a convergent of order  $k > 0$ , at least one of the following two inequalities must hold:*
 
 $$\left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{2q_k^2}, \quad \left| \alpha - \frac{p_{k-1}}{q_{k-1}} \right| < \frac{1}{2q_{k-1}^2}.$$
 
-PROOF. Since  $a$  lies between  $p_{k-1}/q_{k-1}$  and  $p_k/q_k$ , we have
+**PROOF.** Since  $a$  lies between  $p_{k-1}/q_{k-1}$  and  $p_k/q_k$ , we have
 
 $$\left| \alpha - \frac{p_k}{q_k} \right| + \left| \alpha - \frac{p_{k-1}}{q_{k-1}} \right| = \left| \frac{p_k}{q_k} - \frac{p_{k-1}}{q_{k-1}} \right| = \frac{1}{q_k q_{k+1}} < \frac{1}{2q_k^2} + \frac{1}{2q_{k-1}^2}.$$
 
@@ -952,13 +932,13 @@ $$\left| \alpha - \frac{p_k}{q_k} \right| + \left| \alpha - \frac{p_{k-1}}{q_{k-
 
 This proposition is interesting because it has a converse (in a certain sense).
 
-THEOREM 19. *Every irreducible rational fraction  $a/b$  that satisfies the inequality*
+**THEOREM 19.** *Every irreducible rational fraction  $a/b$  that satisfies the inequality*
 
 $$\left| \alpha - \frac{a}{b} \right| < \frac{1}{2b^2}$$
 
-is  $a$  convergent of the number  $a$ .
+*is a convergent of the number  $a$ .*
 
-PROOF. On the basis of Theorem 16, it is sufficient to show that the fraction  $a/b$  is a best approximation of the second kind of the number  $a$ . Suppose that
+**PROOF.** On the basis of Theorem 16, it is sufficient to show that the fraction  $a/b$  is a best approximation of the second kind of the number  $a$ . Suppose that
 
 $$|dx - c| \leq |b\alpha - a| < \frac{1}{2b} \quad \left( d > 0, \quad \frac{c}{d} \neq \frac{a}{b} \right);$$
 
@@ -982,7 +962,7 @@ so that  $d > b$ . Thus, the fraction  $a/b$  is a best approximation of the sec
 
 A further strengthening of Theorem 18 is the following, considerably more profound theorem.
 
-THEOREM 20.<sup>4</sup> *If a number  $a$  has a convergent of order  $k > 1$ , at least one of the following three inequalities must hold:*
+THEOREM 20.[^4] *If a number  $a$  has a convergent of order  $k > 1$ , at least one of the following three inequalities must hold:*
 
 $$\left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{\sqrt{5}q_k^2}, \quad \left| \alpha - \frac{p_{k-1}}{q_{k-1}} \right| < \frac{1}{\sqrt{5}q_{k-1}^2},$$
 
@@ -1011,8 +991,6 @@ $$\frac{1}{\varphi_{n+1}} + \frac{1}{r_{n+1}} = \varphi_n + r_n = \psi_n,$$
 and, from the conditions of the lemma,
 
 $$\varphi_k + r_k \leq \sqrt{5}, \quad \frac{1}{\varphi_k} + \frac{1}{r_k} \leq \sqrt{5},$$
-
-<sup>4</sup> Some simplification of the proof given here appears in the article by I. I. Zhogin, "Variant dokazatel'stva odnoi teoremy iz teorii tsepnykh drobei" ("A variation of the proof of a theorem in the theory of continued fractions"), *Uspekhi matematicheskikh nauk*, 12, No. 3, 321-322 (1957).
 
 so that
 
@@ -1102,9 +1080,7 @@ $$\left| \alpha - \frac{p}{q} \right| < \frac{c}{q^2} \quad (33)$$
 
 have an infinite set of solutions in integers  $p$  and  $q$ ,  $q > 0$ , for arbitrary real  $\alpha$ ? The final result of the preceding section leads us to the following theorem.
 
-THEOREM 21. *Inequality (33) has an infinite set of solutions in integers  $p$  and  $q$  ( $q > 0$ ) for arbitrary real  $\alpha$  if  $c \geq (1/\sqrt{5})$ . However, if*
-
- $c < (1/\sqrt{5})$ , inequality (33) will, for suitably chosen  $\alpha$ , have only a finite number of such solutions.
+THEOREM 21. *Inequality (33) has an infinite set of solutions in integers  $p$  and  $q$  ( $q > 0$ ) for arbitrary real  $\alpha$  if  $c \geq (1/\sqrt{5})$ . However, if* $c < (1/\sqrt{5})$ , inequality (33) will, for suitably chosen  $\alpha$ , have only a finite number of such solutions.
 
 The first assertion is an immediate consequence of Theorem 20. (In the case in which  $\alpha$  is a rational number  $a/b$  and, therefore, has only a finite number of convergents, the first assertion of Theorem 21 can be proved in a trivial manner by setting  $q = nb$  and  $p = na$ , for  $n = 1, 2, 3, \dots$ ). Suppose, then, that  $c < (1/\sqrt{5})$ . As in section 7, let us set
 
@@ -1112,7 +1088,7 @@ $$\alpha = \frac{1 + \sqrt{5}}{2} = [1; 1, 1, \dots].$$
 
 If two integers  $p$  and  $q$  ( $q > 0$ ) satisfy inequality (33), Theorem 19 tells us that  $p/q$  is a convergent of the number  $\alpha$ . But we saw at the end of section 7 that only a finite number of these convergents satisfy inequality (33) under our hypothesis that  $c < (1/\sqrt{5})$ . This proves our assertion.
 
-Thus, in general (that is, if we consider all possible real numbers  $\alpha$ ), the order of approximation characterized by the quantity  $1/(\sqrt{5}q^2)$  cannot be improved. (The term "order of approximation" refers to that magnitude of error within which a suitable estimate can always be found.)<sup>5</sup> This does not mean that there are no individual irrational numbers for which approximations of much higher order are possible. On the contrary, the possibilities in this direction are boundless—a fact that is most easily shown by the apparatus of continued fractions.
+Thus, in general (that is, if we consider all possible real numbers  $\alpha$ ), the order of approximation characterized by the quantity  $1/(\sqrt{5}q^2)$  cannot be improved. (The term "order of approximation" refers to that magnitude of error within which a suitable estimate can always be found.)[^5] This does not mean that there are no individual irrational numbers for which approximations of much higher order are possible. On the contrary, the possibilities in this direction are boundless—a fact that is most easily shown by the apparatus of continued fractions.
 
 **THEOREM 22.** *For any positive function  $\varphi(q)$  with natural argument  $q$ , there is an irrational number  $\alpha$  such that the inequality*
 
@@ -1127,8 +1103,6 @@ $$a_{k+1} > \frac{1}{q_k^2 \varphi(q_k)} \quad (k \geq 0).$$
 This, of course, can be done in an infinite number of ways. Here,  $a_0$  can be chosen arbitrarily. Then, for any  $k \geq 0$ ,
 
 $$\left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{q_k q_{k+1}} = \frac{1}{q_k (a_{k+1} q_k + q_{k-1})} \leq \frac{1}{a_{k+1} q_k^3} < \varphi(q_k),$$
-
-<sup>5</sup> Translation editor's note.
 
 We now note that, in the most general case, the inequalities
 
@@ -1204,9 +1178,7 @@ With this approach, it is natural to pass from the homogeneous equation (35) to 
 
 $$\alpha x - y = \beta \quad (37)$$
 
-(where  $\beta$  is a given real number) and to investigate the existence and nature of its approximate solutions in integers  $x$  and  $y$  (in other words, to investigate the principles involved in attempting to make the difference  $\alpha x - y - \beta$  as small as possible by a suitable choice of integers  $x$  and  $y$ ). This problem was first posed by the great Russian mathematician P. L. Chebyshev, who obtained the first basic results con-
-
-nected with it, and has been the subject of continued intensive study, especially by the Soviet arithmetic school.
+(where  $\beta$  is a given real number) and to investigate the existence and nature of its approximate solutions in integers  $x$  and  $y$  (in other words, to investigate the principles involved in attempting to make the difference  $\alpha x - y - \beta$  as small as possible by a suitable choice of integers  $x$  and  $y$ ). This problem was first posed by the great Russian mathematician P. L. Chebyshev, who obtained the first basic results connected with it, and has been the subject of continued intensive study, especially by the Soviet arithmetic school.
 
 The first basic feature distinguishing the non-homogeneous case from the homogeneous one is that it is possible to make the quantity  $|ax - y - \beta|$  arbitrarily small for arbitrary  $\beta$  by a suitable choice of  $x$  and  $y$  only if the number  $a$  is irrational (whereas, in the homogeneous case, the quantity  $|ax - y|$  can be made arbitrarily small for any  $a$ ). In fact, if  $a = a/b$ , where  $b > 0$  and  $a$  are integers, then, by setting  $\beta = 1/2b$ , we obtain, for arbitrary integers  $x$  and  $y$ ,
 
@@ -1216,7 +1188,7 @@ since  $|2(ax - by) - 1|$ , being an odd integer, is at least equal to unity.
 
 Thus, in all that follows, we shall assume  $a$  to be irrational. With this understanding, we shall now show that not only is it also possible to make the quantity  $|ax - y - \beta|$  arbitrarily small, but the analogy with the homogeneous case can be extended considerably further.
 
-**THEOREM 24** (Chebyshev). *For an arbitrary irrational number  $a$  and an arbitrary real number  $\beta$ , the inequality  $|ax - y - \beta| < 3/x$  has an infinite set of solutions in integers  $x$  and  $y$  (where  $x > 0$ ).*<sup>6</sup>
+**THEOREM 24** (Chebyshev). *For an arbitrary irrational number  $a$  and an arbitrary real number  $\beta$ , the inequality  $|ax - y - \beta| < 3/x$  has an infinite set of solutions in integers  $x$  and  $y$  (where  $x > 0$ ).*[^6]
 
 **PRELIMINARY REMARK.** Obviously, this result is completely analogous to the corresponding problem for homogeneous equations, expressed in Theorem 21. The difference consists only in the fact that here, instead of  $1/\sqrt{5}$ , we have 3. The order of the approximation is the same as before. We note also that the number 3 is not the best possible and that the exact value of the greatest lower bound of the set of numbers that would verify Theorem 24 is considerably less than 3.
 
@@ -1227,8 +1199,6 @@ $$\alpha = \frac{p}{q} + \frac{\delta}{q^2} \quad (0 < |\delta| < 1); \quad (38)
 also, for any real  $\beta$ , we can find a number  $t$  such that
 
 $$|q\beta - t| \leq \frac{1}{2},$$
-
-<sup>6</sup> A simple proof of a somewhat stronger theorem is found in Khinchin's article, "Printsip Dirikhle v teorii diofantovykh priblizhenii" ("Dirichlet's principle in the theory of Diophantine approximations"), *Uspekhi matematicheskikh nauk*, 3, No. 3, 17–18 (1948). Further refinements are contained in Khinchin's article, "O zadache Chebysheva" ("On a problem of Chebyshev"), *Izvestiya akad. nauk SSSR. ser. matem.*, 10, 281–294 (1946). (B. G.)
 
 so that
 
@@ -1264,9 +1234,7 @@ $$|\alpha x - y - \beta| < \frac{9}{4x} + \frac{3}{4x} = \frac{3}{x}.$$
 
 Finally, since  $q$  can be chosen arbitrary large and since  $x \geq q/2$ , it follows that  $x$  can be arbitrarily large. This proves the theorem.
 
-But the problem of an approximate solution to equation (37) in whole numbers can be put in a different, and somewhat more natural, form. Since the crux of the problem is to make the quantity  $|\alpha x - y - \beta|$  as small as possible with as large integral values of  $x$  and  $y$  as possible, it is most natural to state the problem in the following manner. We know (from Theor. 24) that, for any positive number  $n$  (no
-
-matter how large), any irrational number  $a$ , and any real  $\beta$ , we can find integers  $x > 0$  and  $y$  satisfying the inequality
+But the problem of an approximate solution to equation (37) in whole numbers can be put in a different, and somewhat more natural, form. Since the crux of the problem is to make the quantity  $|\alpha x - y - \beta|$  as small as possible with as large integral values of  $x$  and  $y$  as possible, it is most natural to state the problem in the following manner. We know (from Theor. 24) that, for any positive number  $n$  (no matter how large), any irrational number  $a$ , and any real  $\beta$ , we can find integers  $x > 0$  and  $y$  satisfying the inequality
 
 $$|\alpha x - y - \beta| < \frac{1}{n}. \quad (40)$$
 
@@ -1342,9 +1310,7 @@ $$\begin{aligned} 0 < x \leq q_k \leq m &= \frac{M+3}{2} n, \\ |\alpha x - y - \
 
 which proves the first part of the theorem.
 
-To prove the second part, let us suppose that the set of elements  $a_k$  of the number  $\alpha$  is unbounded above. Theorem 23 then indicates that,
-
-in this case, for any positive number  $\epsilon$  there are integers  $q > 0$  and  $p$  satisfying the inequality
+To prove the second part, let us suppose that the set of elements  $a_k$  of the number  $\alpha$  is unbounded above. Theorem 23 then indicates that, in this case, for any positive number  $\epsilon$  there are integers  $q > 0$  and  $p$  satisfying the inequality
 
 $$\left| \alpha - \frac{p}{q} \right| < \frac{\epsilon^2}{q^2},$$
 
@@ -1382,9 +1348,7 @@ $$\left| x - \frac{p}{q} \right| > \frac{C}{q^n}.$$
 
 $$f(x) = (x - x) f_1(x), \quad (45)$$
 
-where  $f_1(x)$  is a polynomial of degree  $n - 1$ . Here,  $f_1(a) \neq 0$ . To show this, suppose that  $f_1(a) = 0$ . Then, the polynomial  $f_1(x)$  could be divided (without a remainder) by  $x - a$  and, hence, the polynomial  $f(x)$  could be divided by  $(x - a)^2$ . But, then, the derivative  $f'(x)$  could be divided by  $x - a$ ; that is, we would have  $f'(a) = 0$ , which is impossible since  $f'(x)$  is a polynomial of degree  $n - 1$  with integral co-
-
-efficients and  $a$  is an algebraic number of degree  $n$ . Hence,  $f_1(a) \neq 0$ , and, consequently, we can find a positive number  $\delta$  such that
+where  $f_1(x)$  is a polynomial of degree  $n - 1$ . Here,  $f_1(a) \neq 0$ . To show this, suppose that  $f_1(a) = 0$ . Then, the polynomial  $f_1(x)$  could be divided (without a remainder) by  $x - a$  and, hence, the polynomial  $f(x)$  could be divided by  $(x - a)^2$ . But, then, the derivative  $f'(x)$  could be divided by  $x - a$ ; that is, we would have  $f'(a) = 0$ , which is impossible since  $f'(x)$  is a polynomial of degree  $n - 1$  with integral coefficients and  $a$  is an algebraic number of degree  $n$ . Hence,  $f_1(a) \neq 0$ , and, consequently, we can find a positive number  $\delta$  such that
 
 $$f_1(x) \neq 0 \quad (\alpha - \delta \leq x \leq \alpha + \delta).$$
 
@@ -1410,9 +1374,7 @@ $$\left| \alpha - \frac{p}{q} \right| > \frac{C}{q^n},$$
 
 which completes the proof of Theorem 27.
 
-Liouville's theorem shows that algebraic numbers do not admit rational-fraction approximations of greater than a certain order of accuracy (this depending basically on the degree of the algebraic number in question). The main historical importance of this theorem consisted
-
-in the fact that it made possible the proof of the existence of transcendental numbers, and enabled one to give specific examples of such numbers. As we have seen, to do this, it is sufficient to exhibit an irrational number for which rational fractions give extremely close approximations, and theorem 22 shows that the possibilities for this are unlimited.
+Liouville's theorem shows that algebraic numbers do not admit rational-fraction approximations of greater than a certain order of accuracy (this depending basically on the degree of the algebraic number in question). The main historical importance of this theorem consisted in the fact that it made possible the proof of the existence of transcendental numbers, and enabled one to give specific examples of such numbers. As we have seen, to do this, it is sufficient to exhibit an irrational number for which rational fractions give extremely close approximations, and theorem 22 shows that the possibilities for this are unlimited.
 
 Specifically, Theorem 27 shows that if for arbitrary  $C > 0$  and arbitrary natural  $n$  there exist integers  $p$  and  $q(q > 0)$ , such that
 
@@ -1448,7 +1410,7 @@ In analogy with the procedure for decimal fractions, we shall indicate such a pe
 
 $$\alpha = [a_0; a_1, a_2, \dots, a_{k_0-1}, \overline{a_{k_0}, a_{k_0+1}, \dots, a_{k_0+h-1}}]. \quad (47)$$
 
-THEOREM 28. Every *periodic continued fraction* represents a quadratic irrational number and every quadratic irrational number is represented by a *periodic continued fraction*.
+THEOREM 28. *Every periodic continued fraction represents a quadratic irrational number and every quadratic irrational number is represented by a periodic continued fraction.*
 
 PROOF. The first assertion can be proved in a few words. Obviously, the remainders of the periodic continued fraction (47) satisfy the relationship
 
@@ -1526,11 +1488,9 @@ No proofs analogous to this are known for continued fractions representing algeb
 
 In the course of the preceding chapter, we saw that real numbers can be quite different in their arithmetic properties. Besides the basic divisions of the real numbers into rational and irrational or algebraic and transcendental numbers, there are several considerably finer subdivisions of these numbers based on a whole series of criteria characterizing their arithmetic nature (most importantly, criteria involving the approximation by rational fractions that these numbers admit). In all these cases, we have, up to now, been content with simple proofs that numbers having certain arithmetic properties actually do exist. Thus, we know that numbers exist admitting approximation by rational fractions of the form  $p/q$  with order of accuracy not exceeding  $1/q^2$  (for example, all quadratic irrational numbers); but we also know that there exist numbers admitting approximation of much higher order (Theor. 22, Chap. II). The following question naturally arises: which of these two opposite properties should we consider the more “general,” that is, which of these two types of real numbers do we “encounter more often”?
 
-If we wish to give a precise formulation of the question just posed, we must remember that each time we refer to some property or other of the real numbers (for example, irrationality, transcendentality, possession of a bounded sequence of elements, etc.), the set of real numbers is partitioned with respect to that property into two sets: (1) the set of numbers possessing that property, and (2) the set of numbers not possessing it. The question is then clearly reduced to a comparative study of these two sets, with the purpose of determining which of them contains more numbers. However, sets of real numbers can be compared with each other from various points of view, and in terms of various characteristics. We can pose the question of their cardinality, of their measure, or of a number of other gauges. As regards both methods and results, the study of the *measure* of sets of numbers defined by
+If we wish to give a precise formulation of the question just posed, we must remember that each time we refer to some property or other of the real numbers (for example, irrationality, transcendentality, possession of a bounded sequence of elements, etc.), the set of real numbers is partitioned with respect to that property into two sets: (1) the set of numbers possessing that property, and (2) the set of numbers not possessing it. The question is then clearly reduced to a comparative study of these two sets, with the purpose of determining which of them contains more numbers. However, sets of real numbers can be compared with each other from various points of view, and in terms of various characteristics. We can pose the question of their cardinality, of their measure, or of a number of other gauges. As regards both methods and results, the study of the *measure* of sets of numbers defined by a given property of their elements has proven the most interesting. This study, which we shall call the *measure arithmetic of the continuum*, has undergone considerable development in recent years, and has led to a large number of simple and interesting principles. As with every study of the arithmetic nature of irrational numbers, the apparatus of continued fractions is the most natural and the best investigating instrument. However, to make this apparatus an instrument for measure arithmetic (that is, to apply it to the study of the *measure* of sets whose members are defined by some arithmetic property), we must first subject the apparatus itself to a detailed analysis from all aspects. We must, in other words, learn to determine the measure of numbers whose expansions in continued fractions possess some previously stated property. Questions of this kind can be quite varied: we may inquire about the measure of the set of numbers for which  $a_4 = 2$ , or for which  $q_{10}$  is less than 1,000, or which have a bounded sequence of elements, or which have no even elements, and so on. The methods used in solving problems such as these constitute the *measure theory of continued fractions*. It is to the fundamentals and the elementary applications of this theory that the present chapter is devoted.
 
-a given property of their elements has proven the most interesting. This study, which we shall call the *measure arithmetic of the continuum*, has undergone considerable development in recent years, and has led to a large number of simple and interesting principles. As with every study of the arithmetic nature of irrational numbers, the apparatus of continued fractions is the most natural and the best investigating instrument. However, to make this apparatus an instrument for measure arithmetic (that is, to apply it to the study of the *measure* of sets whose members are defined by some arithmetic property), we must first subject the apparatus itself to a detailed analysis from all aspects. We must, in other words, learn to determine the measure of numbers whose expansions in continued fractions possess some previously stated property. Questions of this kind can be quite varied: we may inquire about the measure of the set of numbers for which  $a_4 = 2$ , or for which  $q_{10}$  is less than 1,000, or which have a bounded sequence of elements, or which have no even elements, and so on. The methods used in solving problems such as these constitute the *measure theory of continued fractions*. It is to the fundamentals and the elementary applications of this theory that the present chapter is devoted.
-
-Since the addition of an integer to a given real number does not change the fundamental properties of that real number, we shall henceforth confine ourselves to an examination of the real numbers between zero and one; that is, we shall always assume that  $a_0 = 0$ . Such a restriction to a finite interval is necessary in measure theory if we do not wish the measure of a set, in the general case, to be infinite. We are assuming that the reader is familiar with the basic propositions of measure theory.<sup>1</sup>
+Since the addition of an integer to a given real number does not change the fundamental properties of that real number, we shall henceforth confine ourselves to an examination of the real numbers between zero and one; that is, we shall always assume that  $a_0 = 0$ . Such a restriction to a finite interval is necessary in measure theory if we do not wish the measure of a set, in the general case, to be infinite. We are assuming that the reader is familiar with the basic propositions of measure theory.[^1b]
 
 ## 12. *The elements as functions of the number represented*
 
@@ -1541,8 +1501,6 @@ $$a = [a_0; a_1, a_2, \dots];$$
 each element  $a_n$  is therefore uniquely defined by the number  $a$ ; that is, it is a single-valued function of  $a$ :
 
 $$a_n = a_n(a).$$
-
-<sup>1</sup> The material contained in any text on functions of a real variable will be more than sufficient for understanding this chapter.
 
 To develop the measure theory of continued fractions, we must first study the properties of this function and obtain a general picture of its behavior. The present section is devoted to this problem.
 
@@ -1746,7 +1704,7 @@ This provides a first approximation to the solution to the problem being conside
 
 We now have the necessary tools for solving problems involving the measure of sets containing an infinite number of elements. As a first example of such a problem, we shall prove the following simple theorem.
 
-THEOREM 29. *The set of all numbers in the interval  $(0, 1)$  with bounded elements is of measure zero.*
+**THEOREM 29.** *The set of all numbers in the interval  $(0, 1)$  with bounded elements is of measure zero.*
 
 all of whose elements are less than  $M$ . Let  $J_n$  be any interval of rank  $n$  whose points satisfy the conditions
 
@@ -1868,7 +1826,7 @@ If we denote by  $F_n$  the set of numbers of the interval  $(0, 1)$  for which 
 
 $$\mathfrak{M}F_{n+1} < \frac{4}{\varphi(n+1)},$$
 
-since  $\mathfrak{M}J_n = 1$ . Thus, the measures of the sets  $F_1, F_2, \dots, F_n, \dots$  form a convergent series. Denoting by  $F$  the set of those numbers in the interval  $(0, 1)$  that belong to an infinite number of sets  $F_n$ , we then have<sup>2</sup>
+since  $\mathfrak{M}J_n = 1$ . Thus, the measures of the sets  $F_1, F_2, \dots, F_n, \dots$  form a convergent series. Denoting by  $F$  the set of those numbers in the interval  $(0, 1)$  that belong to an infinite number of sets  $F_n$ , we then have[^2b]
 
 $$\mathfrak{M}F = 0.$$
 
@@ -1884,13 +1842,11 @@ $$q_n = q_n(\alpha) < e^{Bn}.$$
 
 $$a < \sqrt[n]{q_n} < A.$$
 
-<sup>2</sup> This is a well-known theorem in measure theory. However, here is the proof: Obviously, the set  $F$  is, for arbitrary  $m$ , contained in the set  $\mathfrak{M}_{n=m}^{\infty}F_n$ ; the measure of the latter set does not exceed  $\mathfrak{M}_{n=m}^{\infty}F_n$  and, consequently, for sufficiently large  $m$ , it may be made arbitrarily small.
-
 In fact, there is a considerably stronger proposition: there exists an absolute constant  $\gamma$  such that almost everywhere
 
 $$\bigvee_n^n q_n \rightarrow \gamma \quad (n \rightarrow \infty);$$
 
-however, the proof of this theorem is considerably more complicated and requires certain more powerful tools, which we shall discuss in sections 15 and 16. Unfortunately, the framework of the present book does not allow inclusion of this proof.<sup>3</sup> On the other hand, for our immediate purpose, which is to establish Theorem 32, the property of the numbers  $q_n$  referred to in Theorem 31 is quite sufficient.
+however, the proof of this theorem is considerably more complicated and requires certain more powerful tools, which we shall discuss in sections 15 and 16. Unfortunately, the framework of the present book does not allow inclusion of this proof.[^3a] On the other hand, for our immediate purpose, which is to establish Theorem 32, the property of the numbers  $q_n$  referred to in Theorem 31 is quite sufficient.
 
 PROOF. We denote by  $E_n(g)$  ( $n > 0, g \geq 1$ ) the set of numbers in the interval  $(0, 1)$  for which
 
@@ -1915,8 +1871,6 @@ $$\mathcal{M}E_n(g) < \sum_{a_1 a_2 \dots a_n \geq g} \frac{1}{a_n^2 a_{n-1}^2 \
 where the summation is taken over all combinations of natural numbers  $a_1, a_2, \dots, a_n$  that satisfy the inequality  $a_1 a_2 \dots a_n \geq g$ . To evaluate this sum, we note that
 
 $$\begin{aligned} \prod_{i=1}^n \frac{1}{a_i^2} &= \prod_{i=1}^n \left(1 + \frac{1}{a_i}\right) \frac{1}{a_i (a_i + 1)} \leq 2^n \prod_{i=1}^n \frac{1}{a_i (a_i + 1)} \\ &= 2^n \prod_{i=1}^n \int_{a_i}^{a_i+1} \frac{dx_i}{x_i^2} = 2^n \int_{a_1}^{a_1+1} \int_{a_2}^{a_2+1} \dots \int_{a_n}^{a_n+1} \frac{dx_1 dx_2 \dots dx_n}{x_1^2 x_2^2 \dots x_n^2}, \end{aligned}$$
-
-<sup>3</sup> Proof of the above statement was obtained by Khinchin in 1935. See "Zur metrischen Kettenbruchtheorie," *Compositio Mathematica*, 3, No. 2, 275-285 (1936). Soon afterward, the French mathematician P. Lévy found an explicit expression for the constant  $\gamma$ , namely,  $\ln \gamma = \pi^2/(12 \ln 2)$  (see P. Lévy, *Théorie de l'addition des variables aléatoires*, Paris, 1937, p. 320). (B. G.)
 
 and, consequently,
 
@@ -2078,13 +2032,11 @@ In the next section, we shall learn a method that makes it possible to solve muc
 
 ## 15. Gauss's problem and Kuz'min's theorem
 
-The problem that we are about to discuss was, historically, the first problem in the measure theory of continued fractions. This problem, posed by Gauss, was not solved until 1928.<sup>4</sup>
+The problem that we are about to discuss was, historically, the first problem in the measure theory of continued fractions. This problem, posed by Gauss, was not solved until 1928.[^4a]
 
 Setting, as usual
 
 $$\begin{aligned} \alpha &= [0; a_1, a_2, \dots, a_n, \dots], \\ r_n &= r_n(\alpha) = [a_n; a_{n+1}, a_{n+2}, \dots], \end{aligned}$$
-
-<sup>4</sup> See R. O. Kuz'min, "Ob odnoi zadache Gaussa" (a problem of Gauss), *Doklady akad. nauk, ser. A*, 375-380 (1928). Another solution was published in the article by P. Lévy, "Sur les lois de probabilité dont dépendent les quotients complets et incomplets d'une fraction continue," *Bull. Soc. Math.*, 57, 178-194 (1929). (B. G.)
 
 we denote by  $z_n = z_n(a)$  the value of the continued fraction
 
@@ -2110,7 +2062,7 @@ In his letter, he indicated that it would be very desirable to obtain an estimat
 
 $$m_n(x) = \frac{\ln(1+x)}{\ln 2} \quad (70)$$
 
-for large values of  $n$ , but that he had been unable to do so. Apparently, Gauss' proof was never published, nor were other proofs of his assertion known before 1928, when Kuz'min published his proof and gave a good estimate for the difference (70). The present section is devoted to an exposition of these results and of certain generalizations of them that we shall need later.<sup>5</sup>
+for large values of  $n$ , but that he had been unable to do so. Apparently, Gauss' proof was never published, nor were other proofs of his assertion known before 1928, when Kuz'min published his proof and gave a good estimate for the difference (70). The present section is devoted to an exposition of these results and of certain generalizations of them that we shall need later.[^5a]
 
 It was already known to Gauss that the sequence of functions
 
@@ -2120,11 +2072,7 @@ satisfies the functional equation
 
 $$m_{n+1}(x) = \sum_{k=1}^{\infty} \left\{ m_n\left(\frac{1}{k}\right) - m_n\left(\frac{1}{k+x}\right) \right\} \quad (0 \leq x \leq 1, n \geq 0), \quad (71)$$
 
-<sup>5</sup> Like Gauss, Kuz'min formulated the results in probability-theory terms, which, of course, does not affect their content from the standpoint of measure.
-
 To show this, note that, on the basis of the obvious relationship
-
-$$z_n = \frac{1}{a_{n+1} + z_{n+1}},$$
 
 the inequality
 
@@ -2156,9 +2104,7 @@ $$m'_{n+1}(x) = \sum_{k=1}^{\infty} \frac{1}{(k+x)^2} m'_n\left(\frac{1}{k+x}\ri
 
 The validity of (72) can easily be shown in a rigorous manner. Since obviously  $z_0(a) = a$ , we have  $m_0(x) = x$ , and hence  $m'_0(x) = 1$ . If the function  $m'_n(x)$  is, in general, bounded and continuous for some  $n$ , the series on the right side of (72) converges uniformly in the interval  $(0, 1)$ . The sum of this series is therefore bounded, continuous, and equal to  $m'_{n+1}(x)$  (due to the well-known theorem on termwise differentiation of series). Thus, (72) is proved inductively.
 
-Equation (72) is much more convenient for making investigations
-
-than is equation (71). Kuz'min's basic result, which we shall now prove, has to do with this relationship.
+Equation (72) is much more convenient for making investigations than is equation (71). Kuz'min's basic result, which we shall now prove, has to do with this relationship.
 
 THEOREM 33. Suppose that  $f_1(x), f_2(x), \dots, f_n(x), \dots$  is a sequence of real functions defined on the interval  $(0, 1)$  that, on that interval, satisfy the relationship
 
@@ -2384,7 +2330,7 @@ $$\frac{g_2}{1+x} < f_{2n}(x) < \frac{G_2}{1+x}$$
 
 and
 
-$$\begin{aligned} g_1 &< g_2 < G_2 < G_1, \\ G_2 - g_2 &< \delta (G_1 - g_1) + 2^{-n+2} (\mu_1 + G_1), \end{aligned}$$
+$$\begin{aligned} g_1 &< g_2 < G_2 < G_1, \\ G_2 - g_2 &< \delta(G_1 - g_1) + 2^{-n+2}(\mu_1 + G_1), \end{aligned}$$
 
 where  $\mu_1$  is a positive number such that
 
@@ -2396,7 +2342,7 @@ $$\frac{g_r}{1+x} < f_{rn}(x) < \frac{G_r}{1+x} \quad (0 \leq x \leq 1; r = 0, 1
 
 and, for  $r > 0$ ,
 
-$$\begin{aligned} g_{r-1} &< g_r < G_r < G_{r-1}, \\ G_r - g_r &< \delta (G_{r-1} - g_{r-1}) + 2^{-n+2} (\mu_{r-1} + G_{r-1}), \end{aligned} \quad (78)$$
+$$\begin{aligned} g_{r-1} &< g_r < G_r < G_{r-1}, \\ G_r - g_r &< \delta(G_{r-1} - g_{r-1}) + 2^{-n+2}(\mu_{r-1} + G_{r-1}), \end{aligned} \quad (78)$$
 
 where  $\mu_{r-1}$  is a positive number such that
 
@@ -2412,7 +2358,7 @@ $$\mu_r < 5M \quad (r = 1, 2, \dots).$$
 
 Therefore, successive application of inequality (78) gives us (for  $r = 1, 2, \dots, n$ )
 
-$$\begin{aligned} G_n - g_n &< (G - g) \delta^n + 2^{-n+2} \{(\mu + 2M) \delta^{n-1} \\ &\quad + 7M \delta^{n-2} + 7M \delta^{n-3} + \dots + 7M \delta + 7M\}. \end{aligned}$$
+$$\begin{aligned} G_n - g_n &< (G - g)\delta^n + 2^{-n+2}\{(\mu + 2M)\delta^{n-1} \\ &\quad + 7M\delta^{n-2} + 7M\delta^{n-3} + \dots + 7M\delta + 7M\}. \end{aligned}$$
 
 Since  $\delta < 1$  is an absolute constant, it obviously follows that
 
@@ -2466,7 +2412,7 @@ from which, by integrating, we obtain
 
 $$\left| m_n(x) - \frac{\ln(1+x)}{\ln 2} \right| < Ae^{-\lambda} \gamma \bar{n} \quad (0 \leq x \leq 1),$$
 
-where  $\lambda$  and  $\gamma$  are absolute positive constants. This not only proves Gauss's assertion, but also gives a good approximation of the remainder term.<sup>6</sup>
+where  $\lambda$  and  $\gamma$  are absolute positive constants. This not only proves Gauss's assertion, but also gives a good approximation of the remainder term.[^6a]
 
 Let us now use this result to obtain an approximation of the measure of the set of points for which  $a_n = k$  for sufficiently large values of  $n$ . Since, obviously, the condition  $a_n = k$  is equivalent to the inequalities
 
@@ -2483,8 +2429,6 @@ $$\left| \mathcal{M}E\left(\frac{n}{k}\right) - \frac{\ln\left\{1 + \frac{1}{k(k
 We now have a precise limiting relationship for the quantity  $\mathcal{M}E\left(\frac{n}{k}\right)$ ,
 
 $$\left| m_n(x) - \frac{\ln(1+x)}{\ln 2} \right| < Ae^{-\lambda} n \quad (0 \leq x \leq 1).$$
-
-<sup>6</sup> The method that Lévy used makes it possible to obtain a better approximation. He showed that
 
 for which we had only rather crude inequalities in section 13. Specifically,
 
@@ -2570,15 +2514,15 @@ $$\begin{aligned} &\mathfrak{M}E\left(\frac{1}{r_1}, \frac{2}{r_2}, \dots, \frac
 
 Finally, we can sum this relationship from  $1$  to  $\infty$  for certain of the numbers  $r_1, r_2, \dots, r_k$  (arbitrarily chosen). As a result of this summation, the terms with like subscripts disappear on both sides of the equation, so that instead of a succession of subscripts  $1, 2, \dots, k$ , we obtain a succession of completely arbitrary subscripts  $n_1, n_2, \dots, n_t$ . In all other ways, the equation remains unchanged. Thus, we obtain the following theorem.
 
-THEOREM 34. *Two absolute positive constants  $.1$  and  $\lambda$  exist such that,*
+THEOREM 34. *Two absolute positive constants  $.1$  and  $\lambda$  exist such that,* for  $n_1 < n_2 < \dots < n_t < n_{t+1}$  and for arbitrary positive integers  $r_1, r_2, \dots, r_t, r$ ,
 
-for  $n_1 < n_2 < \dots < n_t < n_{t+1}$  and for arbitrary positive integers  $r_1, r_2, \dots, r_t, r$ ,
+$$\left| \frac{\mathfrak{M}E\left(\begin{matrix} n_1 & n_2 & \dots & n_t & n_{t+1} \\ r_1 & r_2 & \dots & r_t & r \\ & & & & & \\ \mathfrak{M}E\left(\begin{matrix} n_1 & n_2 & \dots & n_t \\ r_1 & r_2 & \dots & r_t \\ & & & & & \end{matrix} \right)}{r(r+1)} - \frac{\ln\left\{1 + \frac{1}{r(r+2)}\right\}}{\ln 2} \right|$$
 
-$$\left| \frac{\mathfrak{M}E\left(\begin{matrix} n_1 & n_2 & \dots & n_t & n_{t+1} \\ r_1 & r_2 & \dots & r_t & r \\ & & & & & \\ \mathfrak{M}E\left(\begin{matrix} n_1 & n_2 & \dots & n_t \\ r_1 & r_2 & \dots & r_t \\ & & & & & \\ & & & & & \end{matrix} \right)}{\mathfrak{M}E\left(\begin{matrix} n_1 & n_2 & \dots & n_t \\ r_1 & r_2 & \dots & r_t \\ & & & & & \end{matrix} \right)} - \frac{\ln\left\{1 + \frac{1}{r(r+2)}\}}{\ln 2} \right| < \frac{A}{r(r+1)} e^{-\lambda \sqrt{n_{t+1} - n_t - 1}}.$$
+$$< \frac{A}{r(r+1)} e^{-\lambda \sqrt{n_{t+1} - n_t - 1}}.$$
 
 This result shows not only that the measure of the set of numbers in the interval  $(0, 1)$  for which  $a_n = r$  approaches a definite limit as  $n \rightarrow \infty$ , but also that the relative measure of the set of numbers satisfying this condition, given arbitrary fixed values of an arbitrary set of preceding elements, approaches the same limit.
 
-## 16. Average values<sup>7</sup>
+## 16. Average values[^7]
 
 The results of the preceding section enable us to prove the following general proposition.
 
@@ -2588,15 +2532,13 @@ $$f(r) < Cr^{\frac{1}{2} - \delta} \quad (r = 1, 2, \dots).$$
 
 Then, for all numbers in the interval  $(0, 1)$ , with the exception of a set of measure zero,
 
-$$\lim_{n \rightarrow \infty} \frac{1}{n} \sum_{k=1}^n f(a_k) = \sum_{r=1}^{\infty} f(r) \frac{\ln\left\{1 + \frac{1}{r(r+2)}\}}{\ln 2}. \quad (84)$$
+$$\lim_{n \rightarrow \infty} \frac{1}{n} \sum_{k=1}^n f(a_k) = \sum_{r=1}^{\infty} f(r) \frac{\ln\left\{1 + \frac{1}{r(r+2)}\right\}}{\ln 2}. \quad (84)$$
 
 PRELIMINARY REMARK. The convergence of the series on the right side of (84) follows, of course, from the condition imposed on the function  $f(r)$ .
 
 PROOF. Let us define
 
 $$\int_0^1 f(a_k) dx = u_k, \quad \int_0^1 \{f(a_k) - u_k\}^2 dx = b_k,$$
-
-<sup>7</sup> The results of this section are to be found in Khinchin's article "Metrische Kettenbruchprobleme," *Compositio Mathematica*, 1, 361–382 (1935). (B. G.)
 
 $$\int_0^1 \{f(a_i) - u_i\} \{f(a_k) - u_k\} dx = g_{ik},$$
 
@@ -2672,7 +2614,7 @@ $$\sum_{n=1}^{\infty} \mathbb{M} e_n$$
 
 converges and, consequently, as we know, almost every number in the interval  $(0, 1)$  belongs to only a finite number of sets  $e_n$ , for  $n = 1, 2, 3, \dots$ . This means that, for almost all numbers in the interval  $(0, 1)$  and for sufficiently large  $n$ ,
 
-$$\frac{s_n}{n^2} < \epsilon;$$
+$$\frac{s_n^2}{n^2} < \epsilon;$$
 
 and since  $\epsilon$  is arbitrarily small, it follows that almost everywhere
 
@@ -2716,7 +2658,7 @@ $$\frac{1}{N} \sum_{k=1}^N f(a_k) - \frac{1}{N} \sum_{k=1}^N u_k \rightarrow 0 \
 
 But from formula (81) of the preceding section
 
-$$\left| u_k - \sum_{r=1}^{\infty} f(r) \frac{\ln \left\{ 1 + \frac{1}{r(r+2)} \right\}}{\ln 2} \right| = \sum_{r=1}^{\infty} f(r) \left| \mathcal{W}E \left( \frac{k}{r} \right) \right. \\ \left. - \frac{\ln \left( 1 + \frac{1}{r(r+2)} \right)}{\ln 2} \right| < A e^{-\lambda} \gamma^{k-1} \sum_{r=1}^{\infty} \frac{f(r)}{r(r+1)} < A_1 e^{-\lambda} \gamma^k,$$
+$$\left| u_k - \sum_{r=1}^{\infty} f(r) \frac{\ln \left\{ 1 + \frac{1}{r(r+2)} \right\}}{\ln 2} \right| = \sum_{r=1}^{\infty} f(r) \left| \mathcal{W}E \left( \frac{k}{r} \right) \right. \\ \left. - \frac{\ln \left( 1 + \frac{1}{r(r+2)} \right)}{\ln 2} \right| < A e^{-\lambda \vee \bar{k}-1} \sum_{r=1}^{\infty} \frac{f(r)}{r(r+1)} < A_1 e^{-\lambda \vee \bar{k}},$$
 
 where  $A_1$  is a new positive constant. Therefore,
 
@@ -2730,7 +2672,7 @@ Relation (92) then gives us
 
 $$\frac{1}{N} \sum_{k=1}^N f(a_k) \rightarrow \sum_{r=1}^{\infty} f(r) \frac{\ln \left\{ 1 + \frac{1}{r(r+2)} \right\}}{\ln 2}$$
 
-almost everywhere in the interval  $(0, 1)$ . This completes the proof of Theorem 35.
+almost everywhere in the ir interval  $(0, 1)$ . This completes the proof of Theorem 35.
 
 This theorem enables us to establish quite a number of properties of continued fractions that are satisfied for almost all irrational numbers. For example, let us set
 
@@ -2770,7 +2712,7 @@ $$\bigvee_{r=1}^n \overline{a_1 a_2 \dots a_n} \rightarrow \prod_{r=1}^{\infty} 
 
 Thus, the geometric mean of the first  $n$  elements approaches the absolute constant
 
-$$\prod_{r=1}^{\infty} \left\{1 + \frac{1}{r(r+2)}\right\}^{\frac{\ln r}{\ln 2}} = 2, 6, \dots,$$
+$$\prod_{r=1}^{\infty} \left\{1 + \frac{1}{r(r+2)}\right\}^{\frac{\ln r}{\ln 2}} = 2, 6 \dots,$$
 
 almost everywhere as  $n \rightarrow \infty$ .
 
@@ -2804,3 +2746,33 @@ The late Alexander J. Khinchin was born in Russia in 1894. One of the founders o
 
 *PHOENIX SCIENCE SERIES*  
 *published by The University of Chicago Press*
+
+[^1]: We note that, under our assumptions,  $q_k > 0$ , for all  $k \geq 0$  (since  $q_0 = 1$  and  $q_1 = a_1$ , we can show by induction from the second part of eq. [7] that  $q_k > 0$ , for all  $k > 1$ ).
+
+[^2]: Here, and in all that follows, in the case of a *finite* continued fraction only those values of  $k$  for which  $q_k$  is meaningful are to be considered.
+
+[^1a]: We remind the reader that we are considering continued fractions with integral elements, that  $a_i > 0$  for  $i \geq 1$ , and that the last element of every finite continued fraction must be different from unity.
+
+[^2a]: Two interesting algorithms for representing irrational numbers were advanced by M. V. Ostrogradskii shortly before his death. His brief notes on the matter were discussed on bits of paper in the manuscript depository of the Academy of Sciences of the Ukrainian SSR. These notes were deciphered in an article by E. Ya. Remez, "О знакопеременных гудадках, которые могут быть свудазаны с двумя алгоритмами М. В. Остроградского для приближения ирратиональных чисел" ("Alternating series that may be connected with two algorithms of M. V. Ostrogradskii for approximating irrational numbers"), *Uspekhi matematicheskikh nauk*, 6, No. 5 (45), 33–42 (1951). As Remez discovered, Ostrogradskii's algorithms give better approximations than continued fractions in certain cases. Unfortunately, no detailed study of these algorithms, even for computational purposes, has as yet been made. (B. G.)
+
+[^3]: If  $\alpha = p_k/q_k$  (when Theor. 9 is inapplicable because there is no  $q_{k+1}$ ), inequality (30) becomes trivial.
+
+[^4]: Some simplification of the proof given here appears in the article by I. I. Zhogin, "Variant dokazatel'stva odnoi teoremy iz teorii tsepnykh drobei" ("A variation of the proof of a theorem in the theory of continued fractions"), *Uspekhi matematicheskikh nauk*, 12, No. 3, 321-322 (1957).
+
+[^5]: Translation editor's note.
+
+[^6]: A simple proof of a somewhat stronger theorem is found in Khinchin's article, "Printsip Dirikhle v teorii diofantovykh priblizhenii" ("Dirichlet's principle in the theory of Diophantine approximations"), *Uspekhi matematicheskikh nauk*, 3, No. 3, 17–18 (1948). Further refinements are contained in Khinchin's article, "O zadache Chebysheva" ("On a problem of Chebyshev"), *Izvestiya akad. nauk SSSR. ser. matem.*, 10, 281–294 (1946). (B. G.)
+
+[^1b]: The material contained in any text on functions of a real variable will be more than sufficient for understanding this chapter.
+
+[^2b]: This is a well-known theorem in measure theory. However, here is the proof: Obviously, the set  $F$  is, for arbitrary  $m$ , contained in the set  $\mathfrak{M}_{n=m}^{\infty}F_n$ ; the measure of the latter set does not exceed  $\mathfrak{M}_{n=m}^{\infty}F_n$  and, consequently, for sufficiently large  $m$ , it may be made arbitrarily small.
+
+[^3a]: Proof of the above statement was obtained by Khinchin in 1935. See "Zur metrischen Kettenbruchtheorie," *Compositio Mathematica*, 3, No. 2, 275-285 (1936). Soon afterward, the French mathematician P. Lévy found an explicit expression for the constant  $\gamma$ , namely,  $\ln \gamma = \pi^2/(12 \ln 2)$  (see P. Lévy, *Théorie de l'addition des variables aléatoires*, Paris, 1937, p. 320). (B. G.)
+
+[^4a]: See R. O. Kuz'min, "Ob odnoi zadache Gaussa" (a problem of Gauss), *Doklady akad. nauk, ser. A*, 375-380 (1928). Another solution was published in the article by P. Lévy, "Sur les lois de probabilité dont dépendent les quotients complets et incomplets d'une fraction continue," *Bull. Soc. Math.*, 57, 178-194 (1929). (B. G.)
+
+[^5a]: Like Gauss, Kuz'min formulated the results in probability-theory terms, which, of course, does not affect their content from the standpoint of measure.
+
+[^6a]: The method that Lévy used makes it possible to obtain a better approximation. He showed that
+
+[^7]: The results of this section are to be found in Khinchin's article "Metrische Kettenbruchprobleme," *Compositio Mathematica*, 1, 361–382 (1935). (B. G.)

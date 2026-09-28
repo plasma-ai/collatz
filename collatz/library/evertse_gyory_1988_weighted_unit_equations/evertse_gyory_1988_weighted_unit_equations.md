@@ -58,11 +58,11 @@ Applications of our results are given in the recent papers [13] and [5].
 
 Let  $K$  be a finitely generated extension field of  $\mathbb{Q}$ ,  $n \geq 1$  an integer,  $\alpha_1, \dots, \alpha_n$  elements of  $K^*$ , and  $\Gamma$  a finitely generated multiplicative subgroup of  $K^*$ . A solution  $(x_1, \dots, x_n)$  of the weighted unit equation
 
-$$\alpha_1 x_1 + \dots + \alpha_n x_n = 1 \quad \text{in } x_1, \dots, x_n \in \Gamma \quad (1)$$
+$$\alpha_1 x_1 + \dots + \alpha_n x_n = 1 \quad \text{in } x_1, \dots, x_n \in \Gamma \tag{1}$$
 
 is called non-degenerate if
 
-$$\sum_{j \in J} \alpha_j x_j \neq 0 \quad \text{for each non-empty subset } J \text{ of } \{1, \dots, n\} \quad (2)$$
+$$\sum_{j \in J} \alpha_j x_j \neq 0 \quad \text{for each non-empty subset } J \text{ of } \{1, \dots, n\} \tag{2}$$
 
 and *degenerate* otherwise. It is clear that if  $\Gamma$  is infinite and if (1) has a degenerate solution then (1) has infinitely many degenerate solutions. For non-degenerate solutions we have the following result.
 
@@ -72,7 +72,7 @@ This is a refinement of a result of Evertse [2] and van der Poorten and Schlicke
 
 For  $n = 1$ , Theorem 1 is trivial. For  $n = 2$ , the solutions of (1) are all non-degenerate. In the case  $n = 2$  an explicit expression for  $C_1$  has been evaluated by Evertse and Győry [6]. As we mentioned above, for  $n > 2$  we are not able to make explicit the bound  $C_1$  occurring in Theorem 1.
 
-Let  $k \geq 1$  be an integer. As a generalization of equation (1), consider the *system of weighted unit equations*
+Let  $k \geq 1$  be an integer. As a generalization of equation (1), consider the system of weighted unit equations
 
 $$\left. \begin{aligned} \alpha_{1|1}x_1 + \cdots + \alpha_{1|n}x_n &= \alpha_{10} \\ &\vdots \\ &\vdots \\ \alpha_{k|1}x_1 + \cdots + \alpha_{k|n}x_n &= \alpha_{k0} \end{aligned} \right\} \text{ in } x_1, \dots, x_n \in \Gamma \quad (3)$$
 
@@ -134,9 +134,7 @@ Let  $K$  be a function field of transcendence degree 1 with algebraically close
 
 $$\mathbb{k} = \{0\} \cup \{\alpha \in K : v(\alpha) = 0 \text{ for each } v \text{ in } M_K\} \quad (8)$$
 
-holds. Let  $S$  be a finite subset of  $M_K$ . An element  $\alpha$  of  $K$  is called an  $S$ -unit if  $v(\alpha) = 0$  for all  $v$  in  $M_K \setminus S$ . The  $S$ -units form a multiplicative group which
-
-is denoted by  $U_S$ . The group  $U_S$  contains  $\mathbb{k}^*$  as a subgroup and  $U_S/\mathbb{k}^*$  is finitely generated. We shall prove the following analogue of Theorem 4 for the function field case. As usual,  $e$  denotes the number 2.71828 . . . .
+holds. Let  $S$  be a finite subset of  $M_K$ . An element  $\alpha$  of  $K$  is called an  $S$ -unit if  $v(\alpha) = 0$  for all  $v$  in  $M_K \setminus S$ . The  $S$ -units form a multiplicative group which is denoted by  $U_S$ . The group  $U_S$  contains  $\mathbb{k}^*$  as a subgroup and  $U_S/\mathbb{k}^*$  is finitely generated. We shall prove the following analogue of Theorem 4 for the function field case. As usual,  $e$  denotes the number 2.71828 . . . .
 
 **THEOREM 6.** *Let  $K, \mathbb{k}, S$  be as above. Let  $g$  be the genus of  $K/\mathbb{k}$ ,  $s$  the cardinality of  $S$ , and  $n \geq 2$  an integer. Then for every  $\alpha_1, \dots, \alpha_n \in K^*$ , the set of solutions of*
 
@@ -161,15 +159,13 @@ Theorem 6 will be proved in §5. The proof will involve the following results: a
 
 **REMARK.** The higher dimensional gap principle for weighted  $S$ -unit equations over function fields has an analogue for number fields (cf. §5, Lemma 6) which gives an upper bound for the number of subspaces containing the solutions of (1) with small height if  $\Gamma$  is the group  $U_S$  of  $S$ -units in some algebraic number field  $K$ . By combining this gap principle with a mean to deal with the large solutions, such as a quantitative version of Schlickewei's p-adic subspace theorem over number fields, it would be possible to obtain an explicit upper bound, independent of the coefficients, for the number of subspaces containing all solutions (or for the number of non-degenerate solutions) of (1) with  $\Gamma = U_S$ . Just before this paper went to press, at the Conference on Diophantine Approximations in Oberwolfach (14–18 March, 1988), Schlickewei announced that he succeeded in making his subspace theorem quantitative. He used this together with a gap principle that he obtained independently of us, to show that (1) has at most  $(C(n, d)s)^6$  non-degenerate solutions, where  $\Gamma = U_S$  as above,  $s$  is the cardinality of  $S$ ,  $d = [K : \mathbb{Q}]$  and  $C(n, d)$  is some explicit function of  $n$  and  $d$ .
 
-**§3. Proof of Theorem 4**
+### §3. Proof of Theorem 4
 
 We shall use the same notation as in Section 1. Theorem 4 will be proved by an extension to the case  $n > 2$  of the method used in [8] for the case  $n = 2$ . The basic idea of our proof is as follows. Any  $n + 1$  solutions  $\mathbf{x}_i = (x_{i1}, \dots, x_{in})$ ,  $i = 0, \dots, n$ , of (1) satisfy the equation
 
 $$\Delta(\mathbf{X}_0, \dots, \mathbf{X}_{n-1}, \mathbf{X}_n) = \begin{vmatrix} X_{01} & \dots & X_{0n} & 1 \\ \vdots & & \vdots & \vdots \\ \vdots & & \vdots & \vdots \\ X_{n-1,1} & \dots & X_{n-1,n} & 1 \\ X_{n-1} & \dots & X_{nn} & 1 \end{vmatrix} = 0.$$
 
-We shall show that if the set of solutions of (1) is not contained in the union of fewer than  $2^{(n+1)!}$  proper subspaces of  $K^n$ , then there are a subsum  $\Sigma = \Sigma_0 + \Sigma_1 X_{n-1} + \dots + \Sigma_n X_{nn}$  of the polynomial  $\Delta$ , solutions  $\mathbf{x}_0, \dots, \mathbf{x}_{n-1}$  of (1) with  $\tilde{\Sigma}_k = \Sigma_k(\mathbf{x}_0, \dots, \mathbf{x}_{n-1}) \neq 0$  ( $k = 0, \dots, n$ ), and  $n$  linearly independent solutions  $\mathbf{y}_0, \dots, \mathbf{y}_{n-1}$  of (1) such that  $l_\Sigma(\mathbf{y}_i) = 0$ ,  $l_\Sigma(\mathbf{y}_i) \neq 0$  for each proper non-empty subsum  $\Sigma'$  of  $\Sigma$  for  $i = 0, \dots, n-1$ ,
-
-where  $l_\Sigma = \tilde{\Sigma}_0 + \tilde{\Sigma}_1 X_{n_1} + \cdots + \tilde{\Sigma}_n X_{n_n}$  and  $l_\Sigma$  is defined similarly. But  $l_\Sigma(\mathbf{y}_i)$  is the sum of at most  $(n+1)!$  elements from  $\Gamma$ , hence, applying Lemma 1 below with  $i = 0, \dots, n-1$  one can prove that the  $y_{i_1}/y_{0_1}$  ( $i = 0, \dots, n-1$ ;  $j = 1, \dots, n$ ) belong to a finite subset of  $K^*$  depending only on  $n$  and  $\Gamma$ . Since  $(y_{i_1}/y_{0_1}, \dots, y_{i_n}/y_{0_n})$  for  $i = 0, \dots, n-1$  are linearly independent and, by (1),
+We shall show that if the set of solutions of (1) is not contained in the union of fewer than  $2^{(n+1)!}$  proper subspaces of  $K^n$ , then there are a subsum  $\Sigma = \Sigma_0 + \Sigma_1 X_{n-1} + \dots + \Sigma_n X_{nn}$  of the polynomial  $\Delta$ , solutions  $\mathbf{x}_0, \dots, \mathbf{x}_{n-1}$  of (1) with  $\tilde{\Sigma}_k = \Sigma_k(\mathbf{x}_0, \dots, \mathbf{x}_{n-1}) \neq 0$  ( $k = 0, \dots, n$ ), and  $n$  linearly independent solutions  $\mathbf{y}_0, \dots, \mathbf{y}_{n-1}$  of (1) such that  $l_\Sigma(\mathbf{y}_i) = 0$ ,  $l_\Sigma(\mathbf{y}_i) \neq 0$  for each proper non-empty subsum  $\Sigma'$  of  $\Sigma$  for  $i = 0, \dots, n-1$ , where  $l_\Sigma = \tilde{\Sigma}_0 + \tilde{\Sigma}_1 X_{n_1} + \cdots + \tilde{\Sigma}_n X_{n_n}$  and  $l_\Sigma$  is defined similarly. But  $l_\Sigma(\mathbf{y}_i)$  is the sum of at most  $(n+1)!$  elements from  $\Gamma$ , hence, applying Lemma 1 below with  $i = 0, \dots, n-1$  one can prove that the  $y_{i_1}/y_{0_1}$  ( $i = 0, \dots, n-1$ ;  $j = 1, \dots, n$ ) belong to a finite subset of  $K^*$  depending only on  $n$  and  $\Gamma$ . Since  $(y_{i_1}/y_{0_1}, \dots, y_{i_n}/y_{0_n})$  for  $i = 0, \dots, n-1$  are linearly independent and, by (1),
 
 $$\sum_{i=1}^n (\alpha_i y_{0_i})(y_{i_1}/y_{0_1}) = 1 \quad \text{for } i = 0, \dots, n-1,$$
 
@@ -187,9 +183,7 @@ $$x_1 + \cdots + x_n = 1 \quad \text{in } x_1, \dots, x_n \in \Gamma$$
 
 **REMARK 2.** Using the above version of Lemma 1, Laurent [9] generalized Lemma 1 to the case that  $K$  is any subfield of  $\mathbb{C}$  and  $\Gamma$  is any subgroup of finite rank of  $\mathbb{C}^*$ .
 
-To state Lemma 2 we need some further notation. Next let  $n \geq 2$  be an integer. For every  $\alpha = (\alpha_1, \dots, \alpha_n) \in (K^*)^n$ , denote by  $l_\alpha$  the linear
-
-polynomial  $\alpha_1 X_1 + \dots + \alpha_n X_n - 1$  and by  $H_{\alpha}$  the  $(n - 1)$ -dimensional linear subvariety (i.e., a hyperplane not necessarily containing  $\mathbf{0}$ ) of  $K^n$  which consists of  $\mathbf{y} \in K^n$  with  $l_{\alpha}(\mathbf{y}) = 0$ . For every subset  $\mathcal{S}$  of  $H_{\alpha}$  we define  $M(\mathcal{S}, H_{\alpha})$  as the smallest number of hyperspaces (i.e.  $(n - 1)$ -dimensional linear subspaces) of  $K^n$ , the union of which contains  $\mathcal{S}$ . If  $k \geq 1$  is an integer and
+To state Lemma 2 we need some further notation. Next let  $n \geq 2$  be an integer. For every  $\alpha = (\alpha_1, \dots, \alpha_n) \in (K^*)^n$ , denote by  $l_\alpha$  the linear polynomial  $\alpha_1 X_1 + \dots + \alpha_n X_n - 1$  and by  $H_{\alpha}$  the  $(n - 1)$ -dimensional linear subvariety (i.e., a hyperplane not necessarily containing  $\mathbf{0}$ ) of  $K^n$  which consists of  $\mathbf{y} \in K^n$  with  $l_{\alpha}(\mathbf{y}) = 0$ . For every subset  $\mathcal{S}$  of  $H_{\alpha}$  we define  $M(\mathcal{S}, H_{\alpha})$  as the smallest number of hyperspaces (i.e.  $(n - 1)$ -dimensional linear subspaces) of  $K^n$ , the union of which contains  $\mathcal{S}$ . If  $k \geq 1$  is an integer and
 
 $$P(X_1, \dots, X_k) = \sum_{(i_1, \dots, i_k) \in I} a_{i_1, \dots, i_k} X_1^{i_1} \dots X_k^{i_k} \in K[X_1, \dots, X_k]$$
 
@@ -209,23 +203,21 @@ are non-zero for  $X_{01} = x_{01}, \dots, X_{k-1,n} = x_{k-1,n}$ .
 
 For convenience, we shall assume throughout this section that  $X_{00} = X_{10} = \dots = X_{n0} = 1$  and  $x_{00} = \dots = x_{n0} = 1$ . By the induction hypothesis there are  $\mathbf{x}_0 = (x_{01}, \dots, x_{0n}), \dots, \mathbf{x}_{p-2} = (x_{p-2,1}, \dots, x_{p-2,n}) \in \mathcal{S}$  such that all subsums of all  $(p - 1) \times (p - 1)$  subdeterminants of  $A_{p-1,n}$  are non-zero at  $x_{01}, \dots, x_{p-2,n}$ . Let  $B$  be a subsum of some  $p \times p$  subdeterminant of  $A_{pn}$ ,
 
-$$\begin{vmatrix} X_{0,i_1} & \dots & X_{0,i_p} \\ \vdots & & \\ \vdots & & \\ X_{p-1,i_1} & \dots & X_{p-1,i_p} \end{vmatrix},$$
+$$\left| \begin{array}{ccccc} X_{0,i_1} & \dots & X_{0,i_p} & & \\ \vdots & & & & \\ \vdots & & & & \\ X_{p-1,i_1} & \dots & X_{p-1,i_p} & & \end{array} \right|,$$
 
 say. Then  $B$  can be written as  $B_{i_1} X_{p-1, i_1} + \cdots + B_{i_p} X_{p-1, i_p}$ , where each  $B_{i_j}$  is either identically 0 or, up to sign, a subsum of some  $(p-1) \times (p-1)$  subdeterminant of  $A_{p-1, n}$ . To the subsum  $B$  we associate the linear polynomial
 
 $$l_B(\mathbf{X}) = \tilde{B}_{i_1} X_{i_1} + \cdots + \tilde{B}_{i_p} X_{i_p},$$
 
-where  $\tilde{B}_{i_j}$  is obtained from  $B_{i_j}$  by replacing  $X_{00}, \dots, X_{p-2, n}$  by  $x_{00}, \dots, x_{p-2, n}$ , respectively. At least one of the polynomials  $B_{i_j}$  is not identically 0, whence is, up to sign, a subsum of some  $(p-1) \times (p-1)$  subdeterminant of  $A_{p-1, n}$ . Therefore, none of the polynomials  $l_B$  is identically 0. Moreover, each polynomial  $l_B$  is linearly independent of  $l_{\alpha}$ , since each  $l_B$  has at most  $p \leq n$  non-zero terms, whereas  $l_{\alpha}$  has  $n+1$  non-zero terms. There are at most  $\binom{n+1}{p} p \times p$  subdeterminants of  $A_{p, n}$ , and each subdeterminant has less than  $2^{p!}$  subsums. This implies that there are at most  $\binom{n+1}{p} 2^{p!}$  polynomials  $l_B$ . But  $\binom{n+1}{p} 2^{p!} < 2^{(n+1)!}$ , hence, by the assumption  $M(\mathcal{S}, H_{\alpha}) \geq 2^{(n+1)!}$ , there must be an  $\mathbf{x}_{p-1}$  in  $\mathcal{S}$  with  $l_B(\mathbf{x}_{p-1}) \neq 0$  for each subsum  $B$  of each  $p \times p$  subdeterminant of  $A_{p, n}$ . This implies at once that  $B(\mathbf{x}_0, \dots, \mathbf{x}_{p-1}) \neq 0$  for each subsum  $B$  of each  $p \times p$  subdeterminant of  $A_{p, n}$ .  $\square$ 
+where  $\tilde{B}_{i_j}$  is obtained from  $B_{i_j}$  by replacing  $X_{00}, \dots, X_{p-2, n}$  by  $x_{00}, \dots, x_{p-2, n}$ , respectively. At least one of the polynomials  $B_{i_j}$  is not identically 0, whence is, up to sign, a subsum of some  $(p-1) \times (p-1)$  subdeterminant of  $A_{p-1, n}$ . Therefore, none of the polynomials  $l_B$  is identically 0. Moreover, each polynomial  $l_B$  is linearly independent of  $l_\alpha$ , since each  $l_B$  has at most  $p \leq n$  non-zero terms, whereas  $l_\alpha$  has  $n+1$  non-zero terms. There are at most  $\binom{n+1}{p} p \times p$  subdeterminants of  $A_{p, n}$ , and each subdeterminant has less than  $2^{p!}$  subsums. This implies that there are at most  $\binom{n+1}{p} 2^{p!}$  polynomials  $l_B$ . But  $\binom{n+1}{p} 2^{p!} < 2^{(n+1)!}$ , hence, by the assumption  $M(\mathcal{S}, H_\alpha) \geq 2^{(n+1)!}$ , there must be an  $\mathbf{x}_{p-1}$  in  $\mathcal{S}$  with  $l_B(\mathbf{x}_{p-1}) \neq 0$  for each subsum  $B$  of each  $p \times p$  subdeterminant of  $A_{p, n}$ . This implies at once that  $B(\mathbf{x}_0, \dots, \mathbf{x}_{p-1}) \neq 0$  for each subsum  $B$  of each  $p \times p$  subdeterminant of  $A_{p, n}$ .  $\square$ 
 
-*Proof of Theorem 4.* We have to prove that  $M(\Gamma^n \cap H_{\alpha}, H_{\alpha}) < 2^{(n+1)!}$  for all but finitely many  $\Gamma$ -equivalence classes of  $\alpha \in (K^*)^n$ . Suppose that  $M(\Gamma^n \cap H_{\alpha}, H_{\alpha}) \geq 2^{(n+1)!}$  for some  $\alpha \in (K^*)^n$ . We shall show that the set of  $\alpha$  having this property is contained in the union of at most finitely many  $\Gamma$ -equivalence classes.
+*Proof of Theorem 4.* We have to prove that  $M(\Gamma^n \cap H_\alpha, H_\alpha) < 2^{(n+1)!}$  for all but finitely many  $\Gamma$ -equivalence classes of  $\alpha \in (K^*)^n$ . Suppose that  $M(\Gamma^n \cap H_\alpha, H_\alpha) \geq 2^{(n+1)!}$  for some  $\alpha \in (K^*)^n$ . We shall show that the set of  $\alpha$  having this property is contained in the union of at most finitely many  $\Gamma$ -equivalence classes.
 
 Each subsum  $\Sigma$  of the determinant
 
 $$\Delta = \begin{vmatrix} X_{00} & \dots & X_{0n} \\ & \ddots & \\ & & \ddots \\ X_{n0} & \dots & X_{nn} \end{vmatrix}$$
 
-can be written as  $\Sigma_0 X_{n0} + \Sigma_1 X_{n1} + \cdots + \Sigma_n X_{nn}$  where  $\Sigma_i$  is either identically 0 or, up to sign, a subsum of some  $n \times n$  subdeterminant of  $A_{n, n}$  for  $i = 0, \dots, n$ .  $\Sigma$  is called *full* if none of the polynomials  $\Sigma_0, \dots, \Sigma_n$  is identically 0. By Lemma 2 there are  $\mathbf{x}_0 = (x_{01}, \dots, x_{0n}), \dots, \mathbf{x}_{n-1} = (x_{n-1, 1}, \dots, x_{n-1, n})$  in  $\Gamma^n \cap H_{\alpha}$  such that each subsum of each  $n \times n$  subdeterminant of  $A_{n, n}$  is different from zero in  $x_{01}, \dots, x_{n-1, n}$ . To each subsum  $\Sigma$  of  $\Delta$  we associate the linear polynomial  $l_{\Sigma} = \tilde{\Sigma}_0 X_0 + \tilde{\Sigma}_1 X_1 + \cdots + \tilde{\Sigma}_n X_n$  where  $\tilde{\Sigma}_i$  is obtained from  $\Sigma_i$  by substituting  $x_{00}, \dots, x_{n-1, n}$  for  $X_{00}, \dots, X_{n-1, n}$ , respectively. By our choice of  $\mathbf{x}_0, \dots, \mathbf{x}_{n-1}$ , none of the polynomials  $l_{\Sigma}$  is identically 0. Further, for every  $\mathbf{y}$  in  $\Gamma^n \cap H_{\alpha}$  there is a subsum  $\Sigma$ 
-
-such that
+can be written as  $\Sigma_0 X_{n0} + \Sigma_1 X_{n1} + \cdots + \Sigma_n X_{nn}$  where  $\Sigma_i$  is either identically 0 or, up to sign, a subsum of some  $n \times n$  subdeterminant of  $A_{n, n}$  for  $i = 0, \dots, n$ .  $\Sigma$  is called *full* if none of the polynomials  $\Sigma_0, \dots, \Sigma_n$  is identically 0. By Lemma 2 there are  $\mathbf{x}_0 = (x_{01}, \dots, x_{0n}), \dots, \mathbf{x}_{n-1} = (x_{n-1, 1}, \dots, x_{n-1, n})$  in  $\Gamma^n \cap H_\alpha$  such that each subsum of each  $n \times n$  subdeterminant of  $A_{n, n}$  is different from zero in  $x_{01}, \dots, x_{n-1, n}$ . To each subsum  $\Sigma$  of  $\Delta$  we associate the linear polynomial  $l_\Sigma = \tilde{\Sigma}_0 X_0 + \tilde{\Sigma}_1 X_1 + \cdots + \tilde{\Sigma}_n X_n$  where  $\tilde{\Sigma}_i$  is obtained from  $\Sigma_i$  by substituting  $x_{00}, \dots, x_{n-1, n}$  for  $X_{00}, \dots, X_{n-1, n}$ , respectively. By our choice of  $\mathbf{x}_0, \dots, \mathbf{x}_{n-1}$ , none of the polynomials  $l_\Sigma$  is identically 0. Further, for every  $\mathbf{y}$  in  $\Gamma^n \cap H_\alpha$  there is a subsum  $\Sigma$ such that
 
 $$l_{\Sigma}(\mathbf{y}) = 0, l_{\Sigma'}(\mathbf{y}) \neq 0 \text{ for each subsum } \Sigma' \text{ of } \Sigma \text{ with } \Sigma' \neq \Sigma. \quad (10)$$
 
@@ -247,9 +239,7 @@ where each  $P_k$  is a monomial, multiplied by 1 or  $-1$ , and each index set 
 
 $$\left\{ \begin{array}{l} \sum_{i=0}^n \sum_{k \in J_i} z_{ik} = 0, \\ \sum_{i=0}^n \sum_{k \in L_i} z_{ik} \neq 0 \text{ for each tuple of subsets} \\ L_0, \dots, L_n \text{ of } J_0, \dots, J_n \text{ respectively, for which} \\ \text{at least one } L_i \text{ is non-empty and at least one} \\ L_i \text{ is different from } J_i \end{array} \right\} \quad \left. \begin{array}{l} \text{in } z_{ik} \in \Gamma \\ \text{for } i = 0, \dots, n \\ \text{and } k \in J_i \end{array} \right\} \quad (11)$$
 
-The number of terms in equation (11) is at most  $(n+1)!$ . Hence, by Lemma 1, each quotient  $z_{ik}/z_{jl}$  must belong to a finite set  $\mathcal{J}_1 \subset K^*$  which
-
-depends only on  $n$  and  $\Gamma$ . Let  $\mathbf{y} = (y_1, \dots, y_n)$  be a  $\Sigma$ -associated element of  $\Gamma^n \cap H_{\alpha}$ , and let  $y_0 = 1$ . Then  $z_{ik} = P_k(\mathbf{x}_0, \dots, \mathbf{x}_{n-1})y_i$  ( $i = 0, \dots, n, k \in J_i$ ) is a solution of (11). Hence for each  $i, k, j, l$ ,
+The number of terms in equation (11) is at most  $(n+1)!$ . Hence, by Lemma 1, each quotient  $z_{ik}/z_{jl}$  must belong to a finite set  $\mathcal{J}_1 \subset K^*$  which depends only on  $n$  and  $\Gamma$ . Let  $\mathbf{y} = (y_1, \dots, y_n)$  be a  $\Sigma$ -associated element of  $\Gamma^n \cap H_{\alpha}$ , and let  $y_0 = 1$ . Then  $z_{ik} = P_k(\mathbf{x}_0, \dots, \mathbf{x}_{n-1})y_i$  ( $i = 0, \dots, n, k \in J_i$ ) is a solution of (11). Hence for each  $i, k, j, l$ ,
 
 $$\frac{P_k(\mathbf{x}_0, \dots, \mathbf{x}_{n-1})y_i}{P_l(\mathbf{x}_0, \dots, \mathbf{x}_{n-1})y_j} \in \mathcal{J}_1.$$
 
@@ -299,9 +289,7 @@ This implies that each solution  $(x_1, \dots, x_p) \in V$  of (1) satisfies
 
 $$\delta_{i_1} x_{i_1} + \dots + \delta_{i_s} x_{i_s} = 1 \quad (13)$$
 
-for some positive integer  $s$  with  $s < p$ , where  $\delta_{i_1}, \dots, \delta_{i_s}$  are non-zero elements of  $K$ . For every non-degenerate solution  $(x_1, \dots, x_p)$  of (1) which
-
-satisfies (13) there is a non-empty subset  $J$  of  $\{1, \dots, s\}$  such that
+for some positive integer  $s$  with  $s < p$ , where  $\delta_{i_1}, \dots, \delta_{i_s}$  are non-zero elements of  $K$ . For every non-degenerate solution  $(x_1, \dots, x_p)$  of (1) which satisfies (13) there is a non-empty subset  $J$  of  $\{1, \dots, s\}$  such that
 
 $$\sum_{j \in J} \delta_{i_j} x_{i_j} = 1, \quad \sum_{j \in L} \delta_{i_j} x_{i_j} \neq 0 \text{ for each non-empty subset } L \text{ of } J. \quad (14)$$
 
@@ -317,9 +305,7 @@ It follows from Theorem 4 that there exists a finite set  $\mathscr{J}$  of elem
 
 $$y_1 + \dots + y_n = 1 \text{ in } y_1, \dots, y_n \in \Gamma_{\mathscr{J}}. \quad (15)$$
 
-It follows now from Lemma 1 and the equivalence of Theorem 1 and Theorem 3 that the set of solutions of (15) is contained in the union of at
-
-most  $C_4(n, \Gamma)$   $(n - 1)$ -dimensional linear subspaces of  $K^n$ . This implies, however, that the set of solutions of (1) is also contained in the union of at most  $C_4(n, \Gamma)$   $(n - 1)$ -dimensional subspaces of  $K^n$ . This completes the proof of Theorem 3.  $\square$ 
+It follows now from Lemma 1 and the equivalence of Theorem 1 and Theorem 3 that the set of solutions of (15) is contained in the union of at most  $C_4(n, \Gamma)$   $(n - 1)$ -dimensional linear subspaces of  $K^n$ . This implies, however, that the set of solutions of (1) is also contained in the union of at most  $C_4(n, \Gamma)$   $(n - 1)$ -dimensional subspaces of  $K^n$ . This completes the proof of Theorem 3.  $\square$
 
 *Proof of Theorem 2.* We shall proceed by induction on  $n$ . For  $n = 1$ , Theorem 2 is true with  $C_2(1, \Gamma) = 1$ . Let  $p \geq 2$  be an integer, and suppose that the assertion has been already proved for all positive integers  $n < p$ . As we shall see, this implies Theorem 2 for  $n = p$ .
 
@@ -389,13 +375,11 @@ $$\{\log(g + 2)\} \times \{e(n + 1)\}^{(n+1)s+2}$$
 
 In the proof of Theorem 6' several lemmas will be needed. The first is a combinatorial lemma.
 
-**LEMMA 3.** *Let  $B$  be a real number with  $0 < B < 1$ , let  $q \geq 1$  be an integer, and put  $R(B) = (1 - B)^{-1} B^{B/(B-1)}$ . Then there exists a set  $\mathcal{W}$  of cardinality at most  $\max(1, (2B)^{-1})R(B)^{q-1}$ , consisting of tuples  $(\Gamma_1, \dots, \Gamma_q)$  with  $\Gamma_j \geq 0$  for  $j = 1, \dots, q$  and  $\Sigma_{j=1}^q \Gamma_j = B$ , with the following property: for every set*
-
-of reals  $G_1, \dots, G_q, M$  with  $G_j \geq 0$  for  $j = 1, \dots, q$  and  $\Sigma_{j=1}^q G_j \geq M$  there exists a tuple  $(\Gamma_1, \dots, \Gamma_q) \in \mathcal{W}$  such that
+**LEMMA 3.** *Let  $B$  be a real number with  $0 < B < 1$ , let  $q \geq 1$  be an integer, and put  $R(B) = (1 - B)^{-1} B^{B/(B-1)}$ . Then there exists a set  $\mathcal{W}$  of cardinality at most  $\max(1, (2B)^{-1})R(B)^{q-1}$ , consisting of tuples  $(\Gamma_1, \dots, \Gamma_q)$  with  $\Gamma_j \geq 0$  for  $j = 1, \dots, q$  and  $\Sigma_{j=1}^q \Gamma_j = B$ , with the following property: for every set* of reals  $G_1, \dots, G_q, M$  with  $G_j \geq 0$  for  $j = 1, \dots, q$  and  $\Sigma_{j=1}^q G_j \geq M$  there exists a tuple  $(\Gamma_1, \dots, \Gamma_q) \in \mathcal{W}$  such that
 
 $$G_j \geq \Gamma_j M \quad \text{for } j = 1, \dots, q.$$
 
-*Proof.* Put  $F_j = e^{-G_j}$ ,  $\Lambda = e^{-M}$ . Then  $0 < F_j \leq 1$  for  $j = 1, \dots, q$  and  $\Pi_{j=1}^q F_j \leq \Lambda$ . Further,  $G_j \geq \Gamma_j M$  for  $j = 1, \dots, q$  if and only if  $F_j \leq \Lambda^{\Gamma_j}$  for  $j = 1, \dots, q$ . Now Lemma 3 follows at once from Lemma 4 of [3].  $\square$ 
+*Proof.* Put  $F_j = e^{-G_j}, \Lambda = e^{-M}$ . Then  $0 < F_j \leq 1$  for  $j = 1, \dots, q$  and  $\Pi_{j=1}^q F_j \leq \Lambda$ . Further,  $G_j \geq \Gamma_j M$  for  $j = 1, \dots, q$  if and only if  $F_j \leq \Lambda^{\Gamma_j}$  for  $j = 1, \dots, q$ . Now Lemma 3 follows at once from Lemma 4 of [3].  $\square$ 
 
 For each  $\mathbf{v} = (v_0, \dots, v_n) \in (K^*)^{n+1}$  and each finite, non-empty subset  $S$  of  $M_K$ , put
 
@@ -439,9 +423,7 @@ Further, since  $\langle \mathbf{x} \rangle \in \mathcal{S}(\mathbf{v})$  we hav
 
 $$\sum_{i=0}^n \{v(x_i) - v(\mathbf{x})\} = \sum_{i=0}^n \{v(v_i) - v(\mathbf{v})\} \text{ for all } v \text{ in } M_K \setminus S.$$
 
-Together with (21) and the definition of  $A_s(\mathbf{v})$  this implies (20). For  $v \in S$ , let  $i_v \in \{0, \dots, n\}$  be a fixed element such that  $v(x_{i_v}) = v(\mathbf{x})$ . Then (20) can
-
-be rewritten as
+Together with (21) and the definition of  $A_s(\mathbf{v})$  this implies (20). For  $v \in S$ , let  $i_v \in \{0, \dots, n\}$  be a fixed element such that  $v(x_{i_v}) = v(\mathbf{x})$ . Then (20) can be rewritten as
 
 $$\sum_{v \in S} \sum_{i \neq i_v} \{v(x_i) - v(\mathbf{x})\} = (n + 1)H(\langle\langle \mathbf{x} \rangle\rangle - A_S(\mathbf{v})) \quad (22)$$
 
@@ -451,7 +433,7 @@ We now apply Lemma 3 to (22). We infer that there is a set  $\mathcal{H}_0$  of 
 
 $$v(x_i) - v(\mathbf{x}) \geq \Gamma_{i_v}((n + 1)H(\langle\langle \mathbf{x} \rangle\rangle - A_S(\mathbf{v}))) \text{ for all } v \in S, i \neq i_v. \quad (23)$$
 
-It is easy to check that  $R(B) \leq e/(1 - B)$  for all  $B$  with  $0 < B < 1$ . Taking into consideration that there are at most  $(n + 1)^k$  possibilities for the tuple  $(i_v)_{v \in S}$ , we infer that each  $\langle \mathbf{x} \rangle = (x_0 : \dots : x_n) \in \mathcal{S}(\mathbf{v})$  satisfies at least one of at most  $(n + 1)^k(e/(1 - B))^{n-1}$  systems of inequalities of type (23). Hence it suffices to prove that the set of projective points  $\langle \mathbf{x} \rangle = (x_0 : \dots : x_n)$  in  $\mathcal{S}(\mathbf{v})$  satisfying both (19) and (23) for fixed tuples  $(i_v)_{v \in S}$ ,  $(\Gamma_{i_v})_{v \in S, i \neq i_v}$  is contained in a single  $(n - 2)$ -dimensional projective subspace of  $\mathcal{H}$ .
+It is easy to check that  $R(B) \leq e/(1 - B)$  for all  $B$  with  $0 < B < 1$ . Taking into consideration that there are at most  $(n + 1)^n$  possibilities for the tuple  $(i_v)_{v \in S}$ , we infer that each  $\langle \mathbf{x} \rangle = (x_0 : \dots : x_n) \in \mathcal{S}(\mathbf{v})$  satisfies at least one of at most  $(n + 1)^n(e/(1 - B))^{n-1}$  systems of inequalities of type (23). Hence it suffices to prove that the set of projective points  $\langle \mathbf{x} \rangle = (x_0 : \dots : x_n)$  in  $\mathcal{S}(\mathbf{v})$  satisfying both (19) and (23) for fixed tuples  $(i_v)_{v \in S}$ ,  $(\Gamma_{i_v})_{v \in S, i \neq i_v}$  is contained in a single  $(n - 2)$ -dimensional projective subspace of  $\mathcal{H}$ .
 
 Suppose that the projective points in  $\mathcal{S}(\mathbf{v})$  satisfying both (19) and (23) for some fixed tuples  $(i_v)_{v \in S}$ ,  $(\Gamma_{i_v})_{v \in S, i \neq i_v}$  are not contained in a single  $(n - 2)$ -dimensional projective subspace of  $\mathcal{H}$ . Then there are  $\langle \mathbf{x}_1 \rangle, \dots, \langle \mathbf{x}_n \rangle$  in  $\mathcal{S}(\mathbf{v})$  satisfying (19) and (23) such that the vectors  $\mathbf{x}_1, \dots, \mathbf{x}_n$  are linearly independent over  $K$ . Suppose that  $\mathbf{x}_i = (x_{i0}, \dots, x_{im})$  for  $i = 1, \dots, n$ , and that  $H(\langle\langle \mathbf{x}_1 \rangle\rangle) \leq H(\langle\langle \mathbf{x}_2 \rangle\rangle) \leq \dots \leq H(\langle\langle \mathbf{x}_n \rangle\rangle)$ . For each  $v$  in  $M_K$ , let
 
@@ -583,9 +565,7 @@ $$x_1 + \cdots + x_n = 1 \quad \text{in } x_1, \dots, x_n \in \Gamma \tag{A}$$
 
 is contained in the union of at most finetely many  $(n - 1)$ -dimensional linear subspaces of  $K^n$ . We shall prove this assertion by induction on the transcendence degree  $q$ .
 
-If  $q = 0$ , then our assertion follows from Lemma 1 in the algebraic number field case (cf. [2], [11]) and from the equivalence of Theorem 1 and Theorem 3. Suppose that our assertion holds for all  $q < p$ , where  $p \geq 1$ . Assume that  $K$  has transcendence degree  $p$ . There is a subfield  $K'$  in  $K$  for which  $K/K'$  has transcendence degree 1. Denote by  $\|\cdot\|$  the algebraic closure
-
-of  $K'$ , and by  $L$  the composite of the fields  $K$  and  $\mathbb{k}$  (in a fixed algebraic closure of  $K$ ). Then  $L$  is a function field with constant field  $\mathbb{k}$ . By the induction hypothesis, the solutions  $(x_1, \dots, x_n)$  of (A) with  $x_1, \dots, x_n \in \Gamma \cap \mathbb{k}^*$  are contained in only finitely many  $(n-1)$ -dimensional linear subspaces of  $K''$ . Further, by Theorem 6, noting that  $\Gamma$  can be contained in the group of  $S$ -units for some finite set of valuations  $S$  on  $L$ , the solutions  $(x_1, \dots, x_n)$  of (A) for which at least one of  $x_1, \dots, x_n$  does not belong to  $\Gamma \cap \mathbb{k}^*$  are contained in finitely many  $(n-1)$ -dimensional linear subspaces of  $L''$ . But this implies that the solutions in question belong to finitely many  $(n-1)$ -dimensional linear subspaces of  $K''$ . Thus our assertion is proved for  $q = p$ .  $\square$ 
+If  $q = 0$ , then our assertion follows from Lemma 1 in the algebraic number field case (cf. [2], [11]) and from the equivalence of Theorem 1 and Theorem 3. Suppose that our assertion holds for all  $q < p$ , where  $p \geq 1$ . Assume that  $K$  has transcendence degree  $p$ . There is a subfield  $K'$  in  $K$  for which  $K/K'$  has transcendence degree 1. Denote by  $\|\cdot\|$  the algebraic closure of  $K'$ , and by  $L$  the composite of the fields  $K$  and  $\mathbb{k}$  (in a fixed algebraic closure of  $K$ ). Then  $L$  is a function field with constant field  $\mathbb{k}$ . By the induction hypothesis, the solutions  $(x_1, \dots, x_n)$  of (A) with  $x_1, \dots, x_n \in \Gamma \cap \mathbb{k}^*$  are contained in only finitely many  $(n-1)$ -dimensional linear subspaces of  $K''$ . Further, by Theorem 6, noting that  $\Gamma$  can be contained in the group of  $S$ -units for some finite set of valuations  $S$  on  $L$ , the solutions  $(x_1, \dots, x_n)$  of (A) for which at least one of  $x_1, \dots, x_n$  does not belong to  $\Gamma \cap \mathbb{k}^*$  are contained in finitely many  $(n-1)$ -dimensional linear subspaces of  $L''$ . But this implies that the solutions in question belong to finitely many  $(n-1)$ -dimensional linear subspaces of  $K''$ . Thus our assertion is proved for  $q = p$ .  $\square$
 
 ### Acknowledgements
 

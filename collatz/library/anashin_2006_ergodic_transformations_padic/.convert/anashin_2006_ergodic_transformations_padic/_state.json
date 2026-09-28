@@ -12,18 +12,18 @@
   "source": {
     "name": "anashin_2006_ergodic_transformations_padic.pdf",
     "size": 309941,
-    "mtime_ns": 1790154592500536167,
+    "mtime_ns": 1790582606944578005,
     "pages": 22,
     "sha256": "df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "1af71fd9d7f85d2d9f2a5aed741e2880a6513a610bad02b4fba09126ec40e6ae",
+      "stamp": "615a11468584ff5a9fa3cf38e41bd70ad20deb4d7ce6839ac2f682797dfc8ee3",
       "sha256": "4daf6150ea0d1edd9f617b613c041601814cc9234a66cfc49a08808d72af7534"
     },
     "tex": {
-      "stamp": "2963ed86ab791813f372e54679f8a11ebd1850695f93565d5b235345bb243181",
+      "stamp": "c59de4d7e86d2f031ff7161cde93f9cbd5acf8d44e6533de006324d913cde2cf",
       "sha256": "5c71805000f4ed5c41f086815155dd2f409f4926e2924ffb8c5bc3b057297213"
     }
   },

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:16:21.583023Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:29:53.248140Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "8b81445885cdb5d341e5468c593ff5e3e5e03eeecf390338f03f0d724a5488ba",
+  "seed_sha256": "d5633f86105e2bd547bb57d68aebc1fe119ef627ab04ec46182ef219d03bd1f8",
   "seed_origin": "auto",
   "scan": true,
   "ocr": false,
@@ -12,7 +12,7 @@
   "source": {
     "name": "stewart_1975_greatest_prime_factor.pdf",
     "size": 266683,
-    "mtime_ns": 1790154592780043590,
+    "mtime_ns": 1790582607651543093,
     "pages": 4,
     "sha256": "5414804cc4594aa0dec7426c90a1f04cd432fe663b4239ee685c36ad7ef86814",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:29:53.248140Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 22.167,
+      "pages": 4,
+      "chars": 9433,
+      "sha256": "3517597f6575d41b8485a71048ad945442830d614e8ba0c9ce512fab11094eac",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8052136133236785,
+      "tokens": 1952
     },
     "marker": {
       "timestamp": "2026-09-23T11:16:21.583023Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:16:21.574442Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:29:30.024167Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 41.962,
+      "seconds": 51.966,
       "pages": 4,
       "chars": 9695,
-      "sha256": "8b81445885cdb5d341e5468c593ff5e3e5e03eeecf390338f03f0d724a5488ba",
+      "sha256": "d5633f86105e2bd547bb57d68aebc1fe119ef627ab04ec46182ef219d03bd1f8",
       "notes": null,
       "similarity": 1.0,
       "tokens": 2121

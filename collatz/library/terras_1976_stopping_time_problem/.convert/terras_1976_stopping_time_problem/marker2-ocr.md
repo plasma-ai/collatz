@@ -58,9 +58,7 @@ $$(0) \quad F(k) = \lim_{n \rightarrow \infty} (1/m) \mu\{n \leq m \mid \chi(n) 
 
 where  $\mu$  denotes the counting function. The distribution  $F$  will be derived theoretically and it shall be demonstrated that  $\lim F(k) = 0$ .
 
-Perhaps the most useful technique to evolve from the machinery developed is an extremely simple technique for computing actual values
-
-of  $F(k)$  for large  $k$ . This technique concerns the computation of *modified binomial coefficients* and is of general probabilistic interest. Although these coefficients were computed in the case  $p = 1/2$ , the method extends to arbitrary  $p$  which need not be fixed from trial to trial.
+Perhaps the most useful technique to evolve from the machinery developed is an extremely simple technique for computing actual values of  $F(k)$  for large  $k$ . This technique concerns the computation of *modified binomial coefficients* and is of general probabilistic interest. Although these coefficients were computed in the case  $p = 1/2$ , the method extends to arbitrary  $p$  which need not be fixed from trial to trial.
 
 The various tables in this paper were computed on the Burroughs B6700 computer at the University of California, San Diego.
 
@@ -401,9 +399,7 @@ Table C. Jump values of the function  $m$
 | 1530 | 0.999022     | 233.45          | 238672 |
 | 2593 | 0.999065     | 393.27          | 420845 |
 
-Now we shall demonstrate how to use table C in discussing some topics of interest. When the values of  $\chi(n)$  were tabulated for  $3 \leq n \leq 250000$  it was observed that the maximum value of  $\chi(n)$  was 135, a value which was assumed only once. One had  $\chi(35655) = 135$ . In view of the fact that  $F(135) = 5.3312 \times 10^{-5}$  one might actually have expected
-
-to discover 13 numbers with  $\tau(n) \geq 135$ . By a separate check it was determined that  $\tau(n) = \chi(n)$  holds for  $3 \leq n \leq 868$ . By the jump value table one then concludes that  $\tau(n) = \chi(n)$  holds for  $3 \leq n \leq 250000$ . This new information and the jump value table allows us to conclude that  $\tau(n) = \chi(n)$  when  $\tau(n) \leq 2592$ . Since points with  $\tau(n) > 2592$  are extremely rare, it is rather likely that our conjecture concerning  $\tau$  and  $\chi$  is actually true.
+Now we shall demonstrate how to use table C in discussing some topics of interest. When the values of  $\chi(n)$  were tabulated for  $3 \leq n \leq 250000$  it was observed that the maximum value of  $\chi(n)$  was 135, a value which was assumed only once. One had  $\chi(35655) = 135$ . In view of the fact that  $F(135) = 5.3312 \times 10^{-5}$  one might actually have expected to discover 13 numbers with  $\tau(n) \geq 135$ . By a separate check it was determined that  $\tau(n) = \chi(n)$  holds for  $3 \leq n \leq 868$ . By the jump value table one then concludes that  $\tau(n) = \chi(n)$  holds for  $3 \leq n \leq 250000$ . This new information and the jump value table allows us to conclude that  $\tau(n) = \chi(n)$  when  $\tau(n) \leq 2592$ . Since points with  $\tau(n) > 2592$  are extremely rare, it is rather likely that our conjecture concerning  $\tau$  and  $\chi$  is actually true.
 
 Among the hypothetical numbers  $n$  for which  $\chi(n)$  may be infinite there may exist some larger than 2 which have the pleasant property that  $T^k n = n$  for some positive  $k$ . Such numbers will be said to generate *loops*. For a loop point the smallest  $k$  such that  $T^k n = n$  will be called the *period* of the loop. One notes that a consequence of (1) is that  $\tau(n) \leq k$  holds for any loop point with period  $k$ . At the same time we may assume without loss of generality that  $n \leq T^k n$  holds for all indices and thus  $\chi(n) = \infty$ . Thus if  $\tau(n) = \chi(n)$  holds for all  $n$  with  $\tau(n)$  finite then there can not exist any loops. The jump value table thus excludes loops up to period 2592.
 

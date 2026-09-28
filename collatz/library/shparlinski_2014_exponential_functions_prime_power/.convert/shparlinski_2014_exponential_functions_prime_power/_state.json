@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:17:40.505162Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:29:11.320591Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "d0da89b5cce1df432b679da1ca695d56e1f0f504f9418fbef16daedb27ada6fc",
+  "seed_sha256": "248ec2fde6d4f9aa0a03e9b7ecbba5dd4c278a06ace21f681ad05a31437ecc9b",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "shparlinski_2014_exponential_functions_prime_power.pdf",
     "size": 284592,
-    "mtime_ns": 1790154592774562642,
+    "mtime_ns": 1790582607636563031,
     "pages": 8,
     "sha256": "bda90ddd331a386afe8e7950bdea3e6698e589e873b770edea40b71255cea179",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:29:11.320591Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 17.208,
+      "pages": 8,
+      "chars": 12633,
+      "sha256": "345f7dd11fe86853bccf8d0c493b0234a33fc65680c169aa6b127b59a22ffe37",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.845398773006135,
+      "tokens": 2448
     },
     "marker": {
       "timestamp": "2026-09-23T11:17:40.505162Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:15:13.341896Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:28:52.910856Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 26.884,
+      "seconds": 27.406,
       "pages": 8,
       "chars": 12707,
-      "sha256": "d0da89b5cce1df432b679da1ca695d56e1f0f504f9418fbef16daedb27ada6fc",
+      "sha256": "248ec2fde6d4f9aa0a03e9b7ecbba5dd4c278a06ace21f681ad05a31437ecc9b",
       "notes": null,
       "similarity": 1.0,
       "tokens": 2525

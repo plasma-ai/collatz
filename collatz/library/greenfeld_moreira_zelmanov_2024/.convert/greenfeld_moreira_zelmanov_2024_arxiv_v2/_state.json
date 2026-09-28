@@ -12,18 +12,18 @@
   "source": {
     "name": "greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf",
     "size": 570803,
-    "mtime_ns": 1790154592645583783,
+    "mtime_ns": 1790582607305193513,
     "pages": 26,
     "sha256": "89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "53cd5c256b4757505c83abf373b5e6f8147d4d9359279bc45405395c4571f531",
+      "stamp": "5dc7e6fd6d30e7391e855e84817406d54dff8a51e9c1631e3d28cd1430680aae",
       "sha256": "39997988fa88bc28b049756b3450adaefc1660d32923e642b121b049f595714f"
     },
     "tex": {
-      "stamp": "4e8f6799a7a0c7fde598a6b20e97761bc4d48cadb1fde443ff11b712abef0ded",
+      "stamp": "b2d03a00523931a386c94d57f5d06c4bd18443922c3b819c4c940e8d24e5e111",
       "sha256": "0ae316e70fdd457f95cdb4e37c19695f9236be07fdb095e1310c680869209adf"
     }
   },

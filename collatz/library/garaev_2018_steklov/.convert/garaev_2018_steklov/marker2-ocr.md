@@ -40,11 +40,11 @@ $$\left| \sum_{a=1}^{p-1} \left| \sum_{x \in \mathcal{I}} e^{2\pi i ax/p} \right
 
 (см., например, решение вопроса 11 в учебнике Виноградова [12, гл. III]). Поэтому получаем
 
-$$|x_0 \mathcal{G} \cap \mathcal{I}| - \frac{|\mathcal{G}||\mathcal{I}|}{p} \ll \Delta \log p. \quad (2)$$
+$$|x_0 \mathcal{G} \cap \mathcal{I}| - \frac{|\mathcal{G}| |\mathcal{I}|}{p} \ll \Delta \log p. \quad (2)$$
 
 В литературе имеется много сильных оценок экспоненциальных сумм вида (1) по подгруппам группы  $\mathbb{F}_p^*$ . Каждая из таких оценок вместе с оценкой (2) влечет за собой соответствующее свойство распределения данной подгруппы. Однако для некоторых пределов изменения параметров, используя другой подход, можно получить более точную оценку, чем оценки, полученные прямым применением неравенства (1) в (2). Ряд таких результатов можно найти в книге Конягина и Шпарлинского [6], а также в сравнительно недавних работах [2, 4, 10] и приведенной в них библиографии. В настоящей работе мы продолжаем исследование этой темы.
 
-Ниже запись вида  $A \lesssim B$  будет означать, что  $|A| < |B|p^{o(1)}$ , или, что то же самое, что для любого  $\varepsilon > 0$  существует такая константа  $c = c(\varepsilon)$ , что  $|A| < c|B|p^\varepsilon$ .
+Ниже запись вида  $A \lesssim B$  будет означать, что  $|A| < |B| p^{o(1)}$ , или, что то же самое, что для любого  $\varepsilon > 0$  существует такая константа  $c = c(\varepsilon)$ , что  $|A| < c|B| p^\varepsilon$ .
 
 ## 2. ФОРМУЛИРОВКА РЕЗУЛЬТАТОВ
 
@@ -52,11 +52,11 @@ $$|x_0 \mathcal{G} \cap \mathcal{I}| - \frac{|\mathcal{G}||\mathcal{I}|}{p} \ll 
 
 **Теорема 1.** *Для любого  $x_0 \in \mathbb{F}_p^*$  и любой фиксированной константы  $\varepsilon > 0$  имеет место соотношение*
 
-$$|x_0 \mathcal{G} \cap \mathcal{I}| = (1 + O(p^{-\varepsilon/2})) \frac{|\mathcal{G}||\mathcal{I}|}{p} + O(R),$$
+$$|x_0 \mathcal{G} \cap \mathcal{I}| = (1 + O(p^{-\varepsilon/2})) \frac{|\mathcal{G}| |\mathcal{I}|}{p} + O(R),$$
 
 где
 
-$$R = \left( |\mathcal{I}|^{1/2} + |\mathcal{G}|^{1/2} + \frac{|\mathcal{I}|^{1/2}|\mathcal{G}|^{3/8}}{p^{1/8}} \right) p^\varepsilon.$$
+$$R = \left( |\mathcal{I}|^{1/2} + |\mathcal{G}|^{1/2} + \frac{|\mathcal{I}|^{1/2} |\mathcal{G}|^{3/8}}{p^{1/8}} \right) p^\varepsilon.$$
 
 Пусть  $d \in \mathbb{N}$ , и пусть  $\lambda$  — целое число, взаимно простое с  $p$ . Через  $T_p(d, \lambda, \mathcal{I})$  обозначим число решений сравнения
 
@@ -106,7 +106,7 @@ $$\left| \sum_{x \in \mathcal{G}} e_p(ax) \right| \lesssim |\mathcal{G}|^{7/9} p
 
 **Лемма 2.** Если  $s \in \mathbb{N}$  и  $1 \leq h \leq p^{1/4}$ , то для числа решений  $K_3(p, h, s)$  сравнения
 
-$$x_1 x_2 x_3 \equiv x_4 x_5 x_6 \not\equiv 0 \pmod{p}, \quad s+1 \leq x_i \leq s+h,$$
+$$x_1 x_2 x_3 \equiv x_4 x_5 x_6 \neq 0 \pmod{p}, \quad s+1 \leq x_i \leq s+h,$$
 
 имеет место оценка
 

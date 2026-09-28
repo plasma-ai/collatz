@@ -12,18 +12,18 @@
   "source": {
     "name": "palojarvi_seppala_2022_padic_linear_form.pdf",
     "size": 344457,
-    "mtime_ns": 1790154592752801727,
+    "mtime_ns": 1790582607583364949,
     "pages": 30,
     "sha256": "af85e0636d4e569a75808276d9b068c0e252a3d3796203cc68d5309cdd0a50e2",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "25bf5d1f2fec6244b8e41bfd1888241b71d9453972ed21774b77716936835eec",
+      "stamp": "13b68036dd74fa542f9b81dac5c4398032db5c9a96b2259cb059e60bc6c49b45",
       "sha256": "83b0c100e9d98badb36a4c45e6acd01d88941ff2e7784c38ea605b4244442a24"
     },
     "tex": {
-      "stamp": "4754269ca609d61fb42727ea313f0772d80056e9f652e0c068b2baba6a50ec5e",
+      "stamp": "3399a0e90f43c08dd41f6e7233a1fb238379c5dc73c320651e35bfb845a92770",
       "sha256": "c87060f2408db6c7e7cbb79cddd4821cab3b19ab619792988bcdc2c1fbe1c531"
     }
   },

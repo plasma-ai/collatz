@@ -12,18 +12,18 @@
   "source": {
     "name": "bourgain_varju_2010_expansion_sld.pdf",
     "size": 210796,
-    "mtime_ns": 1790154592555755897,
+    "mtime_ns": 1790582607078596805,
     "pages": 19,
     "sha256": "4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "2a8a92601a46f91835bb1dcf52c161302f35454ad647e276a96785d4068b9b7b",
+      "stamp": "18f26e47c3da2316fa5e90bc3251e4e1f836579e848c20362b827f28da634279",
       "sha256": "f7b51a6cd625c85c2c7a92e35bfa1f0060d44caec2241a5025b97290ac197695"
     },
     "tex": {
-      "stamp": "579cfc153b061d0387e58be360e09cf9c25de81a406baa26ac21126b420d6cf7",
+      "stamp": "5d8bf1c5e0cc50b4df60cbc15acf511cb81fccca6e71eaab34feceb6a49216f5",
       "sha256": "22541add8877cb72d393161d2ab750f362a461b32a1eb8c57ae42dd379e1ec45"
     }
   },

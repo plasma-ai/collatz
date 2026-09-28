@@ -19,7 +19,7 @@ Throughout this paper we use the following notations: We denote by  $\mathbb{R}$
 
 distinct prime factors of  $n$  and by  $\Omega(n)$  the number of prime factors of  $n$  counted with multiplicity. The greatest prime factor of the integers  $n$  will be denoted by  $P(n)$  and  $\varphi(n)$  is Euler's function. If  $\alpha$  is a real number, we write  $e(\alpha) = e^{2i\pi\alpha}$  and  $\|\alpha\| = d(\alpha, \mathbb{Z})$  the distance of  $\alpha$  to the closest integer.
 
-$$g \geq 2. \tag{1.1}$$
+$$g \geq 2. \quad (1.1)$$
 
 $$n = \sum_{j=0}^{\mu} a_j g^j, \quad 0 \leq a_j \leq g-1,$$
 
@@ -31,7 +31,7 @@ The arithmetic structure of the sets  $\mathcal{U}_{m,r}(N)$  has been studied b
 
 RU 1. *If  $m \in \mathbb{N}$  is fixed with*
 
-$$(m, g-1) = 1, \tag{1.2}$$
+$$(m, g-1) = 1, \quad (1.2)$$
 
 *then for all  $r \in \mathbb{Z}$  and all “small”  $q \in \mathbb{N}$ . the set  $\mathcal{U}_{(m,r)}(N)$  is well-distributed in the residue classes modulo  $q$ .*
 
@@ -95,9 +95,7 @@ $$\begin{aligned} & \left| |\{n: n \in \mathcal{W}_{\mathcal{D}}(N), n \equiv h(
 
 (Note that the condition (2.5) is necessary since  $(d_2, \dots, d_t)$  divides every element of  $\mathcal{W}_{\mathcal{D}}(N)$ .)
 
-By Theorem 1, the set  $\mathcal{W}_{\mathcal{D}}(N)$  is well-distributed in the modulo  $m$  residue classes if  $m < \exp(c(g, t)(\log N)^{1/2})$ . It follows that for such an  $m$ ,  $\mathcal{W}_{\mathcal{D}}(N)$  meets every residue class modulo  $m$ . One may ask the question that how
-
-large can  $m$  be with this property? We will prove the following theorem in this direction:
+By Theorem 1, the set  $\mathcal{W}_{\mathcal{D}}(N)$  is well-distributed in the modulo  $m$  residue classes if  $m < \exp(c(g, t)(\log N)^{1/2})$ . It follows that for such an  $m$ ,  $\mathcal{W}_{\mathcal{D}}(N)$  meets every residue class modulo  $m$ . One may ask the question that how large can  $m$  be with this property? We will prove the following theorem in this direction:
 
 **THEOREM 2.** *If  $g, t$  satisfy (2.1), then there is an effectively computable number  $N_0 = N_0(g, t)$  such that if  $\mathcal{D} \subset \{0, 1, \dots, g-1\}$ ,  $|\mathcal{D}| = t$ ,  $N > N_0$ , then there is a prime  $p$  with the following properties: writing*
 
@@ -147,9 +145,7 @@ $$p^z \mid n.$$
 
 Thus, e.g., if  $\log t / \log g > \frac{3}{4}$  then there are integers with large prime square part in  $\mathcal{W}_{\mathcal{D}}(N)$ . On the other hand, we have not been able to settle the following question:
 
-*Problem 2.* Is it true that if  $g \in \mathbb{N}$ ,  $g \geq 3$  then there is a constant  $c = c(g)$  with the following property: there are infinitely many integers  $n$  such that
-
-every digit of them in the number system to base  $g$  is 0 or 1, and there is a prime with  $p > n^c$ ,  $p^2 | n$ ?
+*Problem 2.* Is it true that if  $g \in \mathbb{N}$ ,  $g \geq 3$  then there is a constant  $c = c(g)$  with the following property: there are infinitely many integers  $n$  such that every digit of them in the number system to base  $g$  is 0 or 1, and there is a prime with  $p > n^c$ ,  $p^2 | n$ ?
 
 **LEMMA 1.** *If  $g$ ,  $t$  and  $\mathcal{D}$  are defined as in Theorem 1 and  $\alpha \in \mathbb{R}$ , then there is an integer  $j$  such that  $2 \leq j \leq t$  and*
 
@@ -235,7 +231,7 @@ $$|1 + e(\beta)| \leq 2(1 - 4 \|\beta\|^2)^{1/2} \leq 2(1 - 2 \|\beta\|^2).$$
 
 $$\begin{aligned} |\mathcal{U}(\alpha)| &\leq \frac{1}{t} (2(1 - 2 \|d_j \alpha\|^2) + (t - 2)) = 1 - \frac{4}{t} \|d_j \alpha\|^2 \\ &\leq 1 - \frac{4}{g-1} \left( \frac{1}{2(g-1)^2} \|\alpha\|^2 \right)^2 = 1 - \frac{1}{(g-1)^5} \|\alpha\|^2 \end{aligned}$$
 
-$$\rho \geq 2 \frac{\log m}{\log g} + 8 \quad (3.13)$$
+$$\rho \geq 2 \frac{\log m}{\log g} + 8 \tag{3.13}$$
 
 $$\sum_{u=0}^{\rho-1} \left\| \beta + g^u \frac{j}{m} \right\|^2 \geq \frac{(g-1)^2}{128g^4} \frac{\rho}{\log m}.$$
 
@@ -249,11 +245,11 @@ $$G(\alpha) = \sum_{n \in \mathcal{W}_{\mathcal{D}}(N)} e(n\alpha)$$
 
 so that
 
-$$G(0) = |\mathcal{W}_{\mathcal{D}}(N)| \quad (4.1)$$
+$$G(0) = |\mathcal{W}_{\mathcal{D}}(N)| \tag{4.1}$$
 
 and for all  $h \in \mathbb{Z}$ ,  $m \in \mathbb{N}$  we have
 
-$$|\{n: n \in \mathcal{W}_{\mathcal{D}}(N), n \equiv h(\bmod m)\}| = \frac{1}{m} \sum_{j=0}^{m-1} e\left(-\frac{hj}{m}\right) G\left(\frac{j}{m}\right). \quad (4.2)$$
+$$|\{n: n \in \mathcal{W}_{\mathcal{D}}(N), n \equiv h(\text{mod } m)\}| = \frac{1}{m} \sum_{j=0}^{m-1} e\left(-\frac{hj}{m}\right) G\left(\frac{j}{m}\right). \tag{4.2}$$
 
 $$\begin{aligned} & \left| |\{n: n \in \mathcal{W}_{\mathcal{D}}(N), n \equiv h(\text{mod } m)\}| - \frac{1}{m} |\mathcal{W}_{\mathcal{D}}(N)| \right| \\ &= \left| |\{n: n \in \mathcal{W}_{\mathcal{D}}(N), n \equiv h(\text{mod } m)\}| - \frac{1}{m} G(0) \right| \\ &\leq \frac{1}{m} \sum_{j=1}^{m-1} \left| G\left(\frac{j}{m}\right) \right| \end{aligned} \quad (4.3)$$
 
@@ -349,17 +345,17 @@ Write
 
 $$\delta = \frac{\log t}{2 \log g} - \frac{1}{k}$$
 
-$$\delta > 0 \tag{5.1}$$
+$$\delta > 0 \quad (5.1)$$
 
 $$x = \left\lceil \frac{\log N}{k \log g} \right\rceil$$
 
-$$g^x \leq N^{1/k} < g^{x+1}. \tag{5.2}$$
+$$g^x \leq N^{1/k} < g^{x+1}. \quad (5.2)$$
 
-$$y = N^{(\log t)/(2k \log g)}. \tag{5.3}$$
+$$y = N^{(\log t)/(2k \log g)}. \quad (5.3)$$
 
 We start out the indirect assumption that there is no  $p$  with  $y < p \leq y^2$  such that  $\mathcal{W}_{\emptyset}(N)$  meets every residue class modulo  $p$ :
 
-$$v(\mathcal{W}_{\emptyset}(N), p) < p \quad \text{for all} \quad y < p \leq y^2. \tag{5.4}$$
+$$v(\mathcal{W}_{\emptyset}(N), p) < p \quad \text{for all} \quad y < p \leq y^2. \quad (5.4)$$
 
 For  $j = 1, 2, \dots, k$ , write
 
@@ -367,11 +363,11 @@ $$\mathcal{A}_j = \{(g^x)^{j-1} \ n : n \in \mathcal{W}_{\emptyset}(g^x - 1)\}$$
 
 so that, in view of (5.2),
 
-$$\sum_{j=1}^k \mathcal{A}_j \subset \mathcal{W}_{\emptyset}(N), \tag{5.5}$$
+$$\sum_{j=1}^k \mathcal{A}_j \subset \mathcal{W}_{\emptyset}(N), \quad (5.5)$$
 
 and clearly,
 
-$$v(\mathcal{A}_j, p) = v(\mathcal{W}_{\emptyset}(g^x - 1), p) \tag{5.6}$$
+$$v(\mathcal{A}_j, p) = v(\mathcal{W}_{\emptyset}(g^x - 1), p) \quad (5.6)$$
 
 for  $j \in \{1, 2, \dots, k\}$  and all  $p > g$ .
 
@@ -505,9 +501,7 @@ Define the integer  $k$  by
 
 $$g^{2k} \leq N < g^{2k+2} \quad (8.2)$$
 
-so that  $k = [\log N/2 \log g]$ . Then clearly  $u, v \in \mathcal{W}_{\mathcal{Q}}(g^k - 1)$  implies that  $u + g^k v \in \mathcal{W}_{\mathcal{Q}}(N)$ . Assume that  $p$  is a prime greater than  $g$ , and  $\mathcal{W}_{\mathcal{Q}}(g^k - 1)$  meets more than  $p^z/2$  residue classes modulo  $p^z$ . Then by  $p > g$ , the set
-
- $\{-g^k v : v \in \mathcal{W}_{\mathcal{Q}}(g^k - 1)\}$  meets the same number of residue classes module  $p^z$ . Thus by the pigeon hole principle, there are  $u, v \in \mathcal{W}_{\mathcal{Q}}(g^k - 1)$  with
+so that  $k = [\log N/2 \log g]$ . Then clearly  $u, v \in \mathcal{W}_{\mathcal{Q}}(g^k - 1)$  implies that  $u + g^k v \in \mathcal{W}_{\mathcal{Q}}(N)$ . Assume that  $p$  is a prime greater than  $g$ , and  $\mathcal{W}_{\mathcal{Q}}(g^k - 1)$  meets more than  $p^z/2$  residue classes modulo  $p^z$ . Then by  $p > g$ , the set $\{-g^k v : v \in \mathcal{W}_{\mathcal{Q}}(g^k - 1)\}$  meets the same number of residue classes module  $p^z$ . Thus by the pigeon hole principle, there are  $u, v \in \mathcal{W}_{\mathcal{Q}}(g^k - 1)$  with
 
 $$u \equiv -g^k v \pmod{p^z}$$
 

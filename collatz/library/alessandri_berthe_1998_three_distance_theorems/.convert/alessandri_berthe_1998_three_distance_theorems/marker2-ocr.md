@@ -10,9 +10,7 @@ The aim of this paper is to investigate the connection between some generalizati
 
 For a given  $\alpha$  in  $]0, 1[$ , let us place the points  $\{0\}, \{\alpha\}, \{2\alpha\}, \dots, \{n\alpha\}$  on the *unit circle* (we mean here the circle of *perimeter 1*), where  $\{x\}$  denotes as usual, the fractional part of  $x$  (i.e., if  $\lfloor x \rfloor$  denotes the largest integer not exceeding  $x$ ,  $\{x\} = x - \lfloor x \rfloor$ ). These points partition the unit circle into  $n + 1$  intervals having at most three lengths, one being the sum of the other two. This property is known as the *three distance theorem* and can be seen as a geometric interpretation of good approximation properties of the Farey partial convergents in the continued fraction expansion of  $\alpha$ .
 
-The connection between this classical theorem in diophantine approximation and combinatorics on words is particularly apparent in the following result, known as the *three gap theorem*, which is equivalent to the three distance theorem and can be seen as its “dual”: assume we are given  $\alpha$  and  $\beta$  in the interval  $]0, 1[$ , the gaps between the successive  $n$  for which  $\{\alpha n\} < \beta$  take at most three values, one being the sum of the other two. It is indeed natural to introduce the binary sequence with values 0 and 1, defined as the coding of the orbit of a point of the unit circle under the rotation by angle  $\alpha$  with respect to the intervals  $[0, \beta[$ ,  $[\beta, 1[$  (in particular, if  $\beta$  equals  $1 - \alpha$  or  $\alpha$ , this sequence is a Sturmian sequence): the lengths of strings consisting of 0’s and 1’s are thus directly connected with the three gaps. In fact, the three distance and the three gap theorems have deep relations with the
-
-measure-theoretic and topological properties of the dynamical systems associated with codings of rotations.
+The connection between this classical theorem in diophantine approximation and combinatorics on words is particularly apparent in the following result, known as the *three gap theorem*, which is equivalent to the three distance theorem and can be seen as its “dual”: assume we are given  $\alpha$  and  $\beta$  in the interval  $]0, 1[$ , the gaps between the successive  $n$  for which  $\{\alpha n\} < \beta$  take at most three values, one being the sum of the other two. It is indeed natural to introduce the binary sequence with values 0 and 1, defined as the coding of the orbit of a point of the unit circle under the rotation by angle  $\alpha$  with respect to the intervals  $[0, \beta[$ ,  $[\beta, 1[$  (in particular, if  $\beta$  equals  $1 - \alpha$  or  $\alpha$ , this sequence is a Sturmian sequence): the lengths of strings consisting of 0’s and 1’s are thus directly connected with the three gaps. In fact, the three distance and the three gap theorems have deep relations with the measure-theoretic and topological properties of the dynamical systems associated with codings of rotations.
 
 The aim of this paper is to review the different generalizations of the three distance and three gap theorems and to emphasize the relationships with combinatorics on words. This paper is organized as follows. We recall in Section 2 basic definitions and properties concerning codings of rotations. We emphasize the connections between frequencies of factors of given length for such sequences and the lengths of the intervals obtained by partitioning the unit circle by a set of points in arithmetical progression. We prove in particular that the three distance theorem is equivalent to the fact that the frequencies of factors of given length of a Sturmian sequence take at most three values. Furthermore, this last statement is easily proved by using the notion of graph of words, which gives us a very simple combinatorial proof of the three distance theorem. Section 3 is devoted to the study of the three distance theorem. We introduce the three gap theorem in Section 4. We will deduce from these two theorems in Section 5 the expression of the recurrence function of a Sturmian sequence, due to Hedlund and Morse [40]. Section 6 deals with generalizations of the three distance and the three gap theorems. We give in Section 7 a direct proof of a particular case of the two-dimensional version of the three distance theorem (i.e., that there are at most 5 lengths when the unit circle is partitioned by the points  $\{i\alpha\}$  and  $\{i\alpha + \beta\}$ , for  $0 \leq i \leq n$ ). In Section 8, we give a proof of the  $3d$  distance theorem, proved by Chung and Graham [18, 37] (i.e., that there are at most  $3d$  lengths when the unit circle is partitioned by the points  $\{k_i\alpha + \gamma_i\}$ , for  $0 \leq i \leq d$  and  $0 \leq k_i \leq n_i$ ).
 
@@ -20,9 +18,7 @@ In each case, we study the connection with frequencies of codings of rotations. 
 
 Let us first review some of the many related results and applications of the three distance theorem. We will focus on the theorem itself and its different proofs in Section 3.
 
-As one of the first applications the theorem of Hartman [33] (which answers an earlier question of Steinhaus concerning the circular dis-
-
-persion spectrum) has been proved in [53].
+As one of the first applications the theorem of Hartman [33] (which answers an earlier question of Steinhaus concerning the circular dispersion spectrum) has been proved in [53].
 
 **Theorem 1** *Let  $0 < \alpha < 1$  be an irrational number and let  $n$  be a positive integer. Let  $H_n$  (respectively  $h_n$ ) denote the maximal (respectively the minimal) length of the  $n + 1$  intervals obtained by partitioning the unit circle by the points of the set  $\{i\alpha, 0 \leq i \leq n-1\}$ . If the partial quotients of the regular continued fraction expansion of  $\alpha$  are unbounded, then*
 
@@ -44,9 +40,7 @@ In particular, the function  $L(h)$  is equivalent to  $3/h^2$  when  $h$  tends
 
 In [7], Bessi and Nicolas apply the three distance theorem to 2-highly composite numbers, i.e., if  $\mathcal{N}_2$  denotes the set of integers having only 2 and 3 as prime factors, an integer  $n$  in  $\mathcal{N}_2$  is said to be a 2-highly composite number if for any  $m$  in  $\mathcal{N}_2$  such that  $m < n$ , then the number of divisors of  $m$  is strictly less than  $n$ . They prove, in particular, that there exists a constant  $c$  such that the number of 2-highly composite numbers smaller than  $X$  is larger than  $c(\log X)^{4/3}$ .
 
-In [8] Boshernitzan extends the three distance theorem to the case of interval exchange maps in his proof of Keane's conjecture, which states the unique ergodicity of Lebesgue almost all minimal interval exchange maps. Let us recall briefly the definition of an interval exchange map. Assume we are given  $\lambda = (\lambda_1, \dots, \lambda_r)$  in the positive cone in  $\mathbb{R}^r$ , i.e.,  $\lambda_i > 0$ , for  $1 \leq i \leq r$ ; it defines a segment  $I = [0, \sum_1^r \lambda_k]$  of  $\mathbb{R}$  composed of  $r$  intervals  $I_i = [\sum_0^i \lambda_k, \sum_1^{i+1} \lambda_k]$ , for  $0 \leq i \leq r-1$  and by taking  $\lambda_0 = 0$ . Let  $\sigma$  denote a permutation of  $\{1, 2, \dots, r\}$ . The interval exchange map  $T$  associated with  $\lambda$  and  $\sigma$  is defined as
-
-the map from  $I$  to  $I$  which exchanges the intervals  $I_i$  according to the permutation  $\sigma$ :
+In [8] Boshernitzan extends the three distance theorem to the case of interval exchange maps in his proof of Keane's conjecture, which states the unique ergodicity of Lebesgue almost all minimal interval exchange maps. Let us recall briefly the definition of an interval exchange map. Assume we are given  $\lambda = (\lambda_1, \dots, \lambda_r)$  in the positive cone in  $\mathbb{R}^r$ , i.e.,  $\lambda_i > 0$ , for  $1 \leq i \leq r$ ; it defines a segment  $I = [0, \sum_1^r \lambda_k]$  of  $\mathbb{R}$  composed of  $r$  intervals  $I_i = [\sum_0^i \lambda_k, \sum_1^{i+1} \lambda_k]$ , for  $0 \leq i \leq r-1$  and by taking  $\lambda_0 = 0$ . Let  $\sigma$  denote a permutation of  $\{1, 2, \dots, r\}$ . The interval exchange map  $T$  associated with  $\lambda$  and  $\sigma$  is defined as the map from  $I$  to  $I$  which exchanges the intervals  $I_i$  according to the permutation  $\sigma$ :
 
 $$T(x) = x + \left( \sum_{j < \sigma(i)} \lambda_{\sigma^{-1}(j)} - \sum_{j < i} \lambda_i \right), \text{ for } x \in I_i.$$
 
@@ -64,9 +58,7 @@ J. Shallit introduces in [47] a *measure of automaticity* of a sequence. This me
 
 **Theorem 4** *Let  $0 < \alpha < 1$  be an irrational number with bounded partial quotients. Let  $u_n = \lfloor (n+1)\alpha \rfloor - \lfloor n\alpha \rfloor$ , for  $n \geq 1$ . The automaticity of the sequence  $(u_n)_{n \geq 1}$  has the same order of magnitude as  $n^{1/5}$ .*
 
-Let us also note the following two applications of the three distance theorem in theoretical computer science. The first one deals with multiplicative hashing, as Fibonacci hashing, and is quoted in [34]. The
-
-second one is due to Lefèvre and gives a fast algorithm for computing a lower bound on the distance between a straight line and the points of a regular grid. This algorithm is used to find worst cases when trying to round the elementary functions correctly in floating-point arithmetic (see [36]).
+Let us also note the following two applications of the three distance theorem in theoretical computer science. The first one deals with multiplicative hashing, as Fibonacci hashing, and is quoted in [34]. The second one is due to Lefèvre and gives a fast algorithm for computing a lower bound on the distance between a straight line and the points of a regular grid. This algorithm is used to find worst cases when trying to round the elementary functions correctly in floating-point arithmetic (see [36]).
 
 Langevin studies in [35] the three distance theorem in connection with a mathematical model of the ventricular parasystole. He proves in particular the following generalization of the three distance theorem to lattices.
 
@@ -82,7 +74,7 @@ The aim of this section is to introduce some definitions concerning sequences de
 
 $$u_n = k \Leftrightarrow \{x + n\alpha\} \in [\beta_k, \beta_{k+1}[, \text{ for } 0 \leq k \leq p-1.$$
 
-*A coding of the rotation  $R$  means the coding of the orbit of a point  $x$  of the unit circle under the rotation  $R$  with respect to a finite partition of the unit circle consisting of left-closed and right-open intervals.*
+*A coding of the rotation  $R$*  means the coding of the orbit of a point  $x$  of the unit circle under the rotation  $R$  with respect to a finite partition of the unit circle consisting of left-closed and right-open intervals.
 
 For instance, consider the case  $F = \{0, 1 - \alpha\}$ , i.e.,  $\mathcal{P} = \{[0, 1 - \alpha[, [1 - \alpha, 1[\}$ , where  $\alpha$  is an irrational number in  $]0, 1[$ . We could also choose to code the orbit of the rotation with respect to the following partition:  $\mathcal{P}' = \{[0, 1 - \alpha], [1 - \alpha, 1]\}$ . As  $\alpha$  is irrational, the two sequences obtained by coding with respect to  $\mathcal{P}$  or to  $\mathcal{P}'$  are ultimately equal. Such sequences are called *Sturmian sequences* (such a coding is called a *Sturmian coding*). Sturmian sequences have received considerable attention in the literature. We refer the reader to the impressive bibliography of [9]. A recent account on the subject can also be found in [6]. The most famous Sturmian sequence is the Fibonacci sequence ( $\alpha = \tau - 1$ ,  $x = \alpha$ ), where  $\tau = (\sqrt{5} + 1)/2$  denotes the *golden ratio*; this sequence is the fixed point of the following substitution
 
@@ -122,9 +114,7 @@ In particular, if the partition is equal to  $\{[0, 1 - \alpha], [1 - \alpha, 1]
 
 $$0, \{(1 - \alpha)\}, \dots, \{(n(1 - \alpha))\}.$$
 
-Therefore there are exactly  $n + 1$  factors of length  $n$  and the complexity of a Sturmian sequence satisfies  $p(n) = n + 1$ , for every  $n$ . Furthermore,
-
-the lengths of these intervals are equal to the frequencies of factors of length  $n$ .
+Therefore there are exactly  $n + 1$  factors of length  $n$  and the complexity of a Sturmian sequence satisfies  $p(n) = n + 1$ , for every  $n$ . Furthermore, the lengths of these intervals are equal to the frequencies of factors of length  $n$ .
 
 In fact, this complexity function characterizes Sturmian sequences. Indeed, any sequence of complexity  $p(n) = n + 1$ , for every  $n$ , is a Sturmian sequence, i.e., there exists  $\alpha$  irrational in  $]0, 1[$  and  $x$  such that this sequence is the coding of the orbit of  $x$  under the rotation by angle  $\alpha$  with respect either to the partition  $\{[0, 1 - \alpha, [1 - \alpha, 1[\}$  or  $\{[0, 1 - \alpha, ]1 - \alpha, 1]\}$  (see [40]) (the coding of the orbit of  $\alpha$  is called the *characteristic sequence* of  $\alpha$ ). Note that a sequence whose complexity satisfies  $p(n) \leq n$ , for some  $n$ , is ultimately periodic (see [19] and [39]). Sturmian sequences thus have the minimal complexity among sequences not ultimately periodic. Sturmian sequences are also characterized by the following properties.
 
@@ -147,9 +137,7 @@ $$p(n+1) - p(n) = \sum_{U \in V(\Gamma_n)} (U^+ - 1) = \sum_{U \in V(\Gamma_n)} 
 
 where  $V(\Gamma_n)$  is the vertex set of  $\Gamma_n$ .
 
-In this section we restrict ourselves to sequences with values in a finite alphabet, for which the frequencies exist. Note that the function which associates to an edge labelled by  $xWy$  the frequency of the
-
-factor  $xWy$  is a *flow*. Indeed, it satisfies Kirchhoff's current law: the total current flowing into each vertex is equal to the total current leaving the vertex. This common value is equal to the frequency of the word corresponding to this vertex. Let us see how to deduce, from the topology of a graph of words, information on the number of frequencies for factors of given length. We will use the following obvious result.
+In this section we restrict ourselves to sequences with values in a finite alphabet, for which the frequencies exist. Note that the function which associates to an edge labelled by  $xWy$  the frequency of the factor  $xWy$  is a *flow*. Indeed, it satisfies Kirchhoff's current law: the total current flowing into each vertex is equal to the total current leaving the vertex. This common value is equal to the frequency of the word corresponding to this vertex. Let us see how to deduce, from the topology of a graph of words, information on the number of frequencies for factors of given length. We will use the following obvious result.
 
 **Lemma 2** *Let  $U$  and  $V$  be two vertices joined by an edge such that  $U^+ = 1$  and  $V^- = 1$ . Then the two factors  $U$  and  $V$  have the same frequency.*
 
@@ -241,9 +229,7 @@ The formulation of the three gap theorem quoted below is due to Slater. Followin
 
 **Three gap theorem** *Let  $\alpha$  be an irrational number in  $]0, 1[$  and let  $\beta \in ]0, 1/2[$ . The gaps between the successive integers  $j$  such that  $\{\alpha j\} < \beta$  take at most three values, one being the sum of the other two.*
 
-*More precisely, let  $(\frac{p_k}{q_k})_{k \in \mathbb{N}}$  and  $(c_k)_{k \in \mathbb{N}}$  be the sequences of the convergents and partial quotients associated to  $\alpha$  in its continued fraction expansion. Let  $\eta_k = (-1)^k(q_k\alpha - p_k)$ . There exists a unique*
-
-expression for  $\beta$  of the form
+*More precisely, let  $(\frac{p_k}{q_k})_{k \in \mathbb{N}}$  and  $(c_k)_{k \in \mathbb{N}}$  be the sequences of the convergents and partial quotients associated to  $\alpha$  in its continued fraction expansion. Let  $\eta_k = (-1)^k(q_k\alpha - p_k)$ . There exists a unique* expression for  $\beta$  of the form
 
 $$\beta = m\eta_k + \eta_{k+1} + \psi,$$
 
@@ -268,9 +254,7 @@ $$\mathcal{P} = \{[\beta_0, \beta_1[, [\beta_1, \beta_2[, \dots, [\beta_{p-1}, \
 
 We have seen in Section 2.1 that the sets  $I(w_1, \dots, w_n) = \bigcap_{j=0}^{n-1} R^{-j}(I_{w_{j+1}})$ , where  $I_k = [\beta_k, \beta_{k+1}[$ , for  $0 \leq j \leq p - 1$ , are connected except for  $w_1 \dots w_n$  of the form  $a_K^n$ , where  $K$  denotes the index of the interval of  $\mathcal{P}$  (if such an interval exists) of length greater than  $\sup(\alpha, 1 - \alpha)$ .
 
-Let us suppose that there exists an interval of  $\mathcal{P}$  of length  $L$  greater than  $1 - \alpha$  and index  $K$ , say. We deduce from the three gap theorem
-
-that the set of integers  $n$  such that  $a_K^n$  is a factor of the sequence  $u$  is bounded. More precisely, let us define  $n^{(1)}$  as the largest integer  $n$  such that  $a_K^n$  is a factor of the sequence  $u$ . We will call the integer  $n^{(1)}$  the *index of connectedness* of the sequence  $u$ . (If every interval of  $\mathcal{P}$  has length smaller than or equal to  $\sup(\alpha, 1 - \alpha)$  then the connectedness index of  $u$  is equal to 1.) The three gap theorem enables us to give an exact expression for the connectedness index. Indeed  $n^{(1)} + 1$  is the largest gap between the consecutive values of  $k$  for which  $0 < \{k\alpha\} < 1 - L$ . We thus have the following.
+Let us suppose that there exists an interval of  $\mathcal{P}$  of length  $L$  greater than  $1 - \alpha$  and index  $K$ , say. We deduce from the three gap theorem that the set of integers  $n$  such that  $a_K^n$  is a factor of the sequence  $u$  is bounded. More precisely, let us define  $n^{(1)}$  as the largest integer  $n$  such that  $a_K^n$  is a factor of the sequence  $u$ . We will call the integer  $n^{(1)}$  the *index of connectedness* of the sequence  $u$ . (If every interval of  $\mathcal{P}$  has length smaller than or equal to  $\sup(\alpha, 1 - \alpha)$  then the connectedness index of  $u$  is equal to 1.) The three gap theorem enables us to give an exact expression for the connectedness index. Indeed  $n^{(1)} + 1$  is the largest gap between the consecutive values of  $k$  for which  $0 < \{k\alpha\} < 1 - L$ . We thus have the following.
 
 **Theorem 9** *Let  $u = (u_n)_{n \in \mathbb{N}}$  be a coding of the rotation by irrational angle  $\alpha$ . Suppose that there exists an interval of  $\mathcal{P}$  of length  $L > \sup(\alpha, 1 - \alpha)$ . Let  $(\frac{p_k}{q_k})_{k \in \mathbb{N}}$  and  $(c_k)_{k \in \mathbb{N}}$  be the sequences of convergents and partial quotients associated to  $\alpha$  in its continued fraction expansion. Let  $\eta_k = (-1)^k(q_k\alpha - p_k)$ . Write*
 
@@ -292,7 +276,7 @@ The complexity of a coding on  $p$  letters of an irrational rotation ultimately
 
 **Theorem 10** Let  $u = (u_n)_{n \in \mathbb{N}}$  be a coding of the irrational rotation  $R$  of irrational angle  $\alpha$  with respect to the partition
 
-$$\mathcal{P} = \{[\beta_0, \beta_1[, [\beta_1, \beta_2[, \dots, [\beta_{p-1}, \beta_p[\}\}\}\}.$$
+$$\mathcal{P} = \{[\beta_0, \beta_1[, [\beta_1, \beta_2[, \dots, [\beta_{p-1}, \beta_p[\}\}.$$
 
 Let  $(k_n)_{n \in \mathbb{N}}$  be the sequence defined by
 
@@ -385,9 +369,7 @@ $$\varphi(n) = n - 1 + T_{k+6}, \text{ where } \sum_0^{k+1} T_i < n \leq \sum_0^
 
 Let us consider now some two-dimensional versions of the three distance and three gap theorems. Such generalisations were introduced by Fraenkel and Holzman in [26] in order to give an upper bound for the number of gaps in the intersection of two Beatty sequences. They first reduce this problem to a two-dimensional version of the three distance theorem, conjectured by Simpson and Holzman and proved by Geelen and Simpson (see [29]). Then they deduce from this theorem a bound for the number of gaps in the intersection of two Beatty sequences, when at least one of the moduli is rational.
 
-Let us first give the two-dimensional version of the three gap theorem introduced by Fraenkel and Holzman. We will use the same notation as in [26]: for any pair of real numbers  $(x, y)$ ,  $\{(x, y)\}$  means
-
-the equivalence class of  $(x, y) \bmod \mathbb{Z}^2$ , i.e.,  $\{(x, y)\}$  belongs to the torus  $\mathbb{T}^2$ .
+Let us first give the two-dimensional version of the three gap theorem introduced by Fraenkel and Holzman. We will use the same notation as in [26]: for any pair of real numbers  $(x, y)$ ,  $\{(x, y)\}$  means the equivalence class of  $(x, y) \bmod \mathbb{Z}^2$ , i.e.,  $\{(x, y)\}$  belongs to the torus  $\mathbb{T}^2$ .
 
 **Theorem 13** *Let  $\alpha_1, \alpha_2, \beta_1, \beta_2, \mu_1$  and  $\mu_2$  be real numbers in  $[0, 1[$ . The gaps between the successive values of the integers  $n$  such that the following points of the torus  $\mathbb{T}^2$* 
 
@@ -476,9 +458,7 @@ We have proved that at most four basic paths can be their own image by  $\sigma$
 
 ## 7.2 Application to binary codings
 
-A more natural coding of the rotation  $R$  would have been with respect to the partition  $[0, \beta[, [\beta, 1[$ . The points  $\{0\}, \{\beta\}, \{\alpha\}, \{\beta + \alpha\}, \dots, \{n\alpha\}, \{\beta + n\alpha\}$  are the endpoints of the sets  $I(w_1, \dots, w_n)$ , following the notation of Section 2. But these sets might not be connected. Thus the frequencies of factors of length  $n$  are the sums of the
-
-lengths of the connected components of the sets  $I(w_1, \dots, w_n)$ . Despite this disadvantage, this coding allows us to deduce the following result from Lemma 3.
+A more natural coding of the rotation  $R$  would have been with respect to the partition  $[0, \beta[, [\beta, 1[$ . The points  $\{0\}, \{\beta\}, \{\alpha\}, \{\beta + \alpha\}, \dots, \{n\alpha\}, \{\beta + n\alpha\}$  are the endpoints of the sets  $I(w_1, \dots, w_n)$ , following the notation of Section 2. But these sets might not be connected. Thus the frequencies of factors of length  $n$  are the sums of the lengths of the connected components of the sets  $I(w_1, \dots, w_n)$ . Despite this disadvantage, this coding allows us to deduce the following result from Lemma 3.
 
 **Theorem 19** *Let  $u$  be a coding of an irrational rotation with respect to the partition into two intervals  $\{[0, \beta[, [\beta, 1[\}$ , where  $0 < \beta < 1$ . Let  $n^{(1)}$  denote the connectedness index of  $u$ . The frequencies of factors of given length  $n \geq n^{(1)}$  of  $u$  take at most 5 values. Furthermore, the set of factors of  $u$  is stable by mirror image, i.e., if the word  $a_1 \cdots a_n$  is a factor of the sequence  $u$ , then  $a_n \cdots a_1$  is also a factor and furthermore, both words have the same frequency.*
 
@@ -492,9 +472,7 @@ Following the idea of the above proof, let us give a combinatorial proof of the 
 
 **The 3d distance theorem** *Assume we are given  $0 < \alpha < 1$  irrational,  $\gamma_1, \dots, \gamma_d$  real numbers and  $n_1, \dots, n_d$  positive integers. The points  $\{n\alpha + \gamma_i\}$ , for  $0 \leq n < n_i$  and  $1 \leq i \leq d$ , partition the unit circle into at most  $n_1 + \dots + n_d$  intervals, having at most 3d different lengths.*
 
-**Proof** Let us consider a coding of the rotation by angle  $\alpha$  under the left-closed and right-open partition of the unit circle bounded by all the points of the form  $\{n\alpha + \gamma_i\}$ , for  $0 \leq n < n_i$  and  $1 \leq i \leq d$ ; let  $\beta_0, \dots, \beta_{p-1}$  denote these consecutive points. The letter associated with the interval  $I_k = [\beta_k, \beta_{k+1}]$  has a unique right extension, except when  $I_k$  contains points of the form  $\{\beta_i - \alpha\}$ . Suppose there are  $q \geq 2$  points of this form; the associated letter has  $q+1$  right extensions. Since there are at most  $d$  points of this type, we obtain  $p(2) - p(1) \leq d$ . We deduce from Theorem 6 that there are at most 3d different frequencies
-
-for the letters of the coding, i.e., there are at most  $3d$  different lengths for the intervals  $I_k$ .
+**Proof** Let us consider a coding of the rotation by angle  $\alpha$  under the left-closed and right-open partition of the unit circle bounded by all the points of the form  $\{n\alpha + \gamma_i\}$ , for  $0 \leq n < n_i$  and  $1 \leq i \leq d$ ; let  $\beta_0, \dots, \beta_{p-1}$  denote these consecutive points. The letter associated with the interval  $I_k = [\beta_k, \beta_{k+1}]$  has a unique right extension, except when  $I_k$  contains points of the form  $\{\beta_i - \alpha\}$ . Suppose there are  $q \geq 2$  points of this form; the associated letter has  $q+1$  right extensions. Since there are at most  $d$  points of this type, we obtain  $p(2) - p(1) \leq d$ . We deduce from Theorem 6 that there are at most 3d different frequencies for the letters of the coding, i.e., there are at most  $3d$  different lengths for the intervals  $I_k$ .
 
 **Remark** The start and finish intervals as introduced by Liang in his proof in [37] correspond exactly to the beginning of the branches in the graph of words. Indeed, Liang shows that any interval is associated either with a start point  $\{\gamma_i\}$  (i.e., with one extension of a factor having more than one right extension) or with a finish point  $\{(n_i - 1)\alpha + \gamma_i\}$  (i.e., with a factor having more than one left extension). Counting the finish and start points defined in [37] (there are  $3d$  such points) is equivalent to counting the number of branches in the graph of words.
 
@@ -530,23 +508,39 @@ As in the remark of the previous section, we can consider a coding of the rotati
 - [21] M. DELÉGLISE *Recouvrement optimal du cercle par les multiples d’un intervalle*, Acta Arith. **59** (1991), 21–35.
 - [22] G. DIDIER *Caractérisation des  $N$ -écritures et applications à l’étude des suites de complexité ultimement  $n+c^{ste}$* , Theoret. Comput. Sci, to appear.
 
-- [23] G. DIDIER *Combinatoire des codages de rotations*, Acta Arith., to appear.
-- [24] S. FERENCZI *Les transformations de Chacon : combinatoire, structure géométrique, lien avec les systèmes de complexité  $2n+1$* , Bull. Soc. math. France **123** (1995), 271–292.
-- [25] K. FLOREK *Une remarque sur la répartition des nombres  $n\xi$  (mod 1)*, Colloq. Math. Wroclaw **2** (1951), 323–324.
-- [26] A. S. FRAENKEL, R. HOLZMAN *Gap problems for integer part and fractional part sequences*, J. Number Theory **50** (1995), 66–86.
-- [27] A. S. FRAENKEL, M. MUSHKIN, U. TASSA *Determination of  $[n\theta]$  by its sequence of differences*, Canad. Math. Bull. **21** (1978), 441–446.
-- [28] E. FRIED, V. T. SÓS *A generalisation of the three-distance theorem for groups*, Algebra Universalis **29** (1992), 136–149.
-- [29] A. S. GEELEN, R. J. SIMPSON *A two dimensional Steinhaus theorem*, Australas. J. Combin. **8** (1993), 169–197.
-- [30] W. H. GOTSCHALK, G. HEDLUND *Topological dynamics*, American Math Soc. Colloq., Public. 36 (1955).
-- [31] J. H. HALTON *The distribution of the sequence  $\{n\xi\}$  ( $n = 0, 1, 2, \dots$ )*, Proc. Cambridge Philos. Soc. **61** (1965), 665–670.
-- [32] G. H. HARDY et E. M. WRIGHT *An introduction to the theory of numbers*, Oxford Science Publications (1979).
-- [33] S. HARTMAN *Über die Abstände von Punkten  $n\xi$  auf der Kreisperipherie*, Ann. Soc. Polon. Math. **25** (1952), 110–114.
-- [34] D. E. KNUTH *The art of computer programming*, Vol. 3, Ex. 6.4.10, Addison Wesley, New York, 1973.
-- [35] M. LANGEVIN *Stimulateur cardiaque et suites de Farey*, Period. Math. Hung. **23** (1991), 75–86.
-- [36] V. LEFÈVRE *An algorithm that computes a lower bound on the distance between a segment and  $\mathbb{Z}^2$* , Rapport de recherche LIP **18**, 1997.
-- [37] F. M. LIANG *A short proof of the 3d distance theorem*, Discrete Math. **28** (1979), 325–326.
-- [38] C. MARZEC, J. KAPPRAFF *Properties of maximal spacing on a circle related to phyllotaxis and to the golden mean*, J. Theor. Biol. **103** (1983), 201–226.
-- [39] M. MORSE, G. A. HEDLUND *Symbolic dynamics*, Amer. J. Math. **60** (1938), 815–866.
+[23] G. DIDIER *Combinatoire des codages de rotations*, Acta Arith., to appear.
+
+[24] S. FERENCZI *Les transformations de Chacon : combinatoire, structure géométrique, lien avec les systèmes de complexité  $2n+1$* , Bull. Soc. math. France **123** (1995), 271–292.
+
+[25] K. FLOREK *Une remarque sur la répartition des nombres  $n\xi$  (mod 1)*, Colloq. Math. Wroclaw **2** (1951), 323–324.
+
+[26] A. S. FRAENKEL, R. HOLZMAN *Gap problems for integer part and fractional part sequences*, J. Number Theory **50** (1995), 66–86.
+
+[27] A. S. FRAENKEL, M. MUSHKIN, U. TASSA *Determination of  $[n\theta]$  by its sequence of differences*, Canad. Math. Bull. **21** (1978), 441–446.
+
+[28] E. FRIED, V. T. SÓS *A generalisation of the three-distance theorem for groups*, Algebra Universalis **29** (1992), 136–149.
+
+[29] A. S. GEELEN, R. J. SIMPSON *A two dimensional Steinhaus theorem*, Australas. J. Combin. **8** (1993), 169–197.
+
+[30] W. H. GOTSCHALK, G. HEDLUND *Topological dynamics*, American Math Soc. Colloq., Public. 36 (1955).
+
+[31] J. H. HALTON *The distribution of the sequence  $\{n\xi\}$  ( $n = 0, 1, 2, \dots$ )*, Proc. Cambridge Philos. Soc. **61** (1965), 665–670.
+
+[32] G. H. HARDY et E. M. WRIGHT *An introduction to the theory of numbers*, Oxford Science Publications (1979).
+
+[33] S. HARTMAN *Über die Abstände von Punkten  $n\xi$  auf der Kreisperipherie*, Ann. Soc. Polon. Math. **25** (1952), 110–114.
+
+[34] D. E. KNUTH *The art of computer programming*, Vol. 3, Ex. 6.4.10, Addison Wesley, New York, 1973.
+
+[35] M. LANGEVIN *Stimulateur cardiaque et suites de Farey*, Period. Math. Hung. **23** (1991), 75–86.
+
+[36] V. LEFÈVRE *An algorithm that computes a lower bound on the distance between a segment and  $\mathbb{Z}^2$* , Rapport de recherche LIP **18**, 1997.
+
+[37] F. M. LIANG *A short proof of the 3d distance theorem*, Discrete Math. **28** (1979), 325–326.
+
+[38] C. MARZEC, J. KAPPRAFF *Properties of maximal spacing on a circle related to phyllotaxis and to the golden mean*, J. Theor. Biol. **103** (1983), 201–226.
+
+[39] M. MORSE, G. A. HEDLUND *Symbolic dynamics*, Amer. J. Math. **60** (1938), 815–866.
 
 - [40] M. MORSE, G. A. HEDLUND *Symbolic dynamics II: Sturmian trajectories*, Amer. J. Math. **62** (1940), 1–42.
 - [41] G. RAUZY *Suites à termes dans un alphabet fini*, Sém. de Théorie des Nombres de Bordeaux (1983), 25-01–25-16.

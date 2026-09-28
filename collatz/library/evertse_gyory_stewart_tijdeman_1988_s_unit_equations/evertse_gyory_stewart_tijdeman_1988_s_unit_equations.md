@@ -42,15 +42,13 @@ For reproduction requests and permissions, please contact us. If citing material
 
 ## On $S$ -unit equations in two unknowns
 
-J.-H. Evertse<sup>1\*</sup>, K. Györy<sup>2\*\*</sup>, C.L. Stewart<sup>3\*\*\*</sup>, and R. Tijdeman<sup>4</sup>
+J.-H. Evertse<sup>1\*</sup>, K. Györy<sup>2\*\*</sup>, C.L. Stewart<sup>3\*\*\*</sup>, and R. Tijdeman[^4]
 
 <sup>1</sup> Department of Pure Mathematics, Centre for Mathematics and Computer Science, Kruislaan 413, NL-1098 SJ Amsterdam, The Netherlands
 
 <sup>2</sup> Mathematical Institute, Kossuth Lajos University, H-4010 Debrecen, Hungary
 
 <sup>3</sup> Department of Pure Mathematics, University of Waterloo, Waterloo, Ontario, Canada N2L 3G1
-
-<sup>4</sup> Mathematical Institute, University of Leiden, NL-2333 CA Leiden, The Netherlands
 
 ### § 0. Introduction
 
@@ -136,7 +134,7 @@ For more background material and applications of results on  $S$ -unit equations
 
 ### § 1. Proof of Theorem 1
 
-Let  $n$  be an integer with  $n \geq 1$ . Points in the vector space  $K^{n+1}$  are denoted by  $X = (X_0, X_1, \dots, X_n)$ . If we identify pairwise linearly dependent non-zero points in  $K^{n+1}$ , we obtain the  $n$ -dimensional projective space  $\mathbb{P}^n(K)$ . Points in  $\mathbb{P}^n(K)$ , so-called projective points, are denoted by  $X = (X_0 : X_1 : \dots : X_n)$ , where the homogeneous coordinates are in  $K$  and are determined up to a multiplicative constant in  $K$ . We denote the subset of  $\mathbb{P}^n(K)$  of projective points with all the homogeneous coordinates in  $U_S$  by  $\mathbb{P}^n(U_S)$ . We shall apply the Main Theorem on  $S$ -Unit Equations which was first stated by van der Poorten and Schlickewei [14]. Evertse formulated his version of this theorem in terms of  $(c, d, S)$ -admissible points. Since  $\mathbb{P}^n(U_S)$  consists precisely of all  $(1, 0, S)$ -admissible points, we may use the following statement.
+Let  $n$  be an integer with  $n \geq 1$ . Points in the vector space  $K^{n+1}$  are denoted by  $X = (X_0, X_1, \dots, X_n)$ . If we identify pairwise linearly dependent non-zero points in  $K^{n+1}$ , we obtain the  $n$ -dimensional projective space  $\mathbb{P}^n(K)$ . Points in  $\mathbb{P}^n(K)$ , so-called projective points, are denoted by  $X = (X_0: X_1: \dots: X_n)$ , where the homogeneous coordinates are in  $K$  and are determined up to a multiplicative constant in  $K$ . We denote the subset of  $\mathbb{P}^n(K)$  of projective points with all the homogeneous coordinates in  $U_S$  by  $\mathbb{P}^n(U_S)$ . We shall apply the Main Theorem on  $S$ -Unit Equations which was first stated by van der Poorten and Schlickewei [14]. Evertse formulated his version of this theorem in terms of  $(c, d, S)$ -admissible points. Since  $\mathbb{P}^n(U_S)$  consists precisely of all  $(1, 0, S)$ -admissible points, we may use the following statement.
 
 **Lemma 1.** (Evertse, [4, Theorem 1]). *There are only finitely many projective points  $X = (X_0 : X_1 : \dots : X_n) \in \mathbb{P}^n(U_S)$  such that*
 
@@ -235,9 +233,7 @@ if  $\alpha$  is a non-zero algebraic number of degree  $n$ . (19) is obvious, w
 
 ### § 3. Lemmas for the proofs of Theorems 2 and 3
 
-We shall use the same notation as in the previous sections. In particular,  $s$  is the cardinality of  $S$  and the rational primes corresponding to the finite places in  $S$  do not exceed  $P(\geq 2)$ . Let  $t$  denote the number of finite places in  $S$ , and define  $r$  such that  $r+1$  is equal to the number of infinite places on  $K$ . Thus  $s = r+t+1$ . It is well known that the group  $U_S$  of  $S$ -units has rank  $r+t=s-1$ . In the remainder of the paper,  $c_1, c_2, \dots$ , will denote effectively computable numbers  $> 1$ , which depend only on  $d$  and the absolute value of the discriminant  $D_K$  of  $K$ . We shall use frequently the fact that the class number  $h_K$  of  $K$  and the regulator  $R_K$  of  $K$  can be estimated from above by effectively computable numbers depending only on  $d$  and  $|D_K|$ . This follows from an upper bound
-
-for  $h_K R_K$  derived by Siegel [16] and a lower bound for  $R_K$  due to Zimmert [17].
+We shall use the same notation as in the previous sections. In particular,  $s$  is the cardinality of  $S$  and the rational primes corresponding to the finite places in  $S$  do not exceed  $P(\geq 2)$ . Let  $t$  denote the number of finite places in  $S$ , and define  $r$  such that  $r+1$  is equal to the number of infinite places on  $K$ . Thus  $s = r+t+1$ . It is well known that the group  $U_S$  of  $S$ -units has rank  $r+t=s-1$ . In the remainder of the paper,  $c_1, c_2, \dots$ , will denote effectively computable numbers  $> 1$ , which depend only on  $d$  and the absolute value of the discriminant  $D_K$  of  $K$ . We shall use frequently the fact that the class number  $h_K$  of  $K$  and the regulator  $R_K$  of  $K$  can be estimated from above by effectively computable numbers depending only on  $d$  and  $|D_K|$ . This follows from an upper bound for  $h_K R_K$  derived by Siegel [16] and a lower bound for  $R_K$  due to Zimmert [17].
 
 In the next three lemmas some estimates for  $S$ -units are given. We recall that  $d_v$  and the valuations  $||_v$  were introduced in (12) and (13).
 
@@ -377,15 +373,13 @@ $$|\beta'_1 x_i|_{w(i)} \leq P^{c_{22}s} m^{-1/(c_{23}s^2)}. \quad (28)$$
 
 This estimate will play a key role in our proof. To prove (28) we distinguish two cases: (a)  $N_S(\beta'_1) \leq m^{-d/4}$  and (b)  $N_S(\beta'_1) > m^{-d/4}$ .
 
-We note that the case (a) can essentially be found in Györy [7]. The new aspect of Theorem 2 and its proof is that we can now prove (28), hence the
+We note that the case (a) can essentially be found in Györy [7]. The new aspect of Theorem 2 and its proof is that we can now prove (28), hence the theorem, in case (b). Further, we shall obtain a slight improvement of Györy [7] in case (a) by treating infinite and finite places uniformly.
 
-theorem, in case (b). Further, we shall obtain a slight improvement of Györy [7] in case (a) by treating infinite and finite places uniformly.
-
-Suppose first that  $N_S(\beta'_1) \leq m^{-d/4}$ . Then, by the fact that  $x_i$  is an  $S$ -unit for  $i = 1, \dots, s+1$ , and by (16), (15), we have  $\prod_{v \in S} |\beta'_1 x_i|_v \leq m^{-1/4}$  for  $i = 1, \dots, s+1$ .
+Suppose first that  $N_S(\beta'_1) \leq m^{-d/4}$ . Then, by the fact that  $x_i$  is an  $S$ -unit for  $i=1, \dots, s+1$ , and by (16), (15), we have  $\prod_{v \in S} |\beta'_1 x_i|_v \leq m^{-1/4}$  for  $i=1, \dots, s+1$ .
 
 But this implies at once that for each  $i$  in  $\{1, \dots, s+1\}$  there is a  $w(i) \in S$  with  $|\beta'_1 x_i|_{w(i)} \leq m^{-1/(4s)}$ .
 
-Now suppose that  $N_S(\beta'_1) > m^{-d/4}$ . Then also  $N_S(\beta'_2) > m^{-d/4}$ , by Lemma 5 (ii). Let  $i \geq 1$  and take  $v \in M_K \setminus S$ . By  $\beta'_1 x_j + \beta'_2 y_j = 1$  for  $j = 0, 1, \dots, s+1$ , we have
+Now suppose that  $N_S(\beta'_1) > m^{-d/4}$ . Then also  $N_S(\beta'_2) > m^{-d/4}$ , by Lemma 5 (ii). Let  $i \geq 1$  and take  $v \in M_K \setminus S$ . By  $\beta'_1 x_j + \beta'_2 y_j = 1$  for  $j=0, 1, \dots, s+1$ , we have
 
 $$|\beta'_1(x_i - x_0)|_v = |\beta'_2(y_0 - y_i)|_v,$$
 
@@ -413,11 +407,11 @@ In view of  $\beta_1 x_0 + \beta_2 y_0 = \beta_3$  we have  $|\beta_3|_v \leq \m
 
 $$\prod_{v \notin S} \max(|\beta_1|_v, |\beta_2|_v) = \prod_{v \notin S} \max(|\beta_1|_v, |\beta_2|_v, |\beta_3|_v) \geq c_9^{-1}. \quad (31)$$
 
-By Lemma 5 (iv), (v) and the fact that  $P \geq 2$  and  $N_S(\beta_i) \geq 1$  for  $i = 1, 2, 3$  we have
+By Lemma 5 (iv), (v) and the fact that  $P \geq 2$  and  $N_S(\beta_i) \geq 1$  for  $i=1, 2, 3$  we have
 
-$$|\beta_i|_v \geq P^{-c_{24}} \max(1, |\beta_i|_v) \quad \text{for } i = 1, 2, 3 \quad \text{and} \quad v \in S.$$
+$$|\beta_i|_v \geq P^{-c_{24}} \max(1, |\beta_i|_v) \quad \text{for } i=1, 2, 3 \quad \text{and} \quad v \in S.$$
 
-Therefore, by (15) and Lemma 5 (ii), we have, for  $i = 1, 2, 3$ ,
+Therefore, by (15) and Lemma 5 (ii), we have, for  $i=1, 2, 3$ ,
 
 $$N_S(\beta_3) \geq N_S(\beta_i) \geq P^{-c_{24}ds} \left\{ \prod_{v \in S} \max(1, |\beta_i|_v) \right\}^d = P^{-c_{24}ds} \{h(\beta_i)\}^d.$$
 
@@ -578,3 +572,5 @@ where  $\varepsilon$  is an  $S$ -unit,  $\beta_j \in \{1, -1, c + q_k + n - 3\}
 15. 15. Shorey, T.N., Tijdeman, R.: Exponential diophantine equations. Cambridge University Press 1986
 16. 16. Siegel, C.L.: Abschätzung von Einheiten. Nachr. Akad. Wiss. Gött., II, *Math.-Phys. Kl* 71–86, 1969
 17. 17. Zimmert, R.: Ideale kleiner Norm in Idealklassen und eine Regulatorabschätzung. *Invent. Math.* **62**, 367–380 (1981)
+
+[^4]: Mathematical Institute, University of Leiden, NL-2333 CA Leiden, The Netherlands

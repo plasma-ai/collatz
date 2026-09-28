@@ -12,18 +12,18 @@
   "source": {
     "name": "hieronymi_terry_2014_ostrowski_addition_automata.pdf",
     "size": 156617,
-    "mtime_ns": 1790154592653831205,
+    "mtime_ns": 1790582607331095295,
     "pages": 17,
     "sha256": "443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "d2a014b72dc0053dc7bf290b5a418d480bc024fb1dd2d93a74abe43b1bd18c6a",
+      "stamp": "a873becb3b65e31b608d541a31797ce1df10c7759ec45378b70dd3f538e87a37",
       "sha256": "db24e40b6fc7e1eae34dad0e58ca167e648272a7ebfa32e8f99e30a0e9c9cdf2"
     },
     "tex": {
-      "stamp": "3dde31ee49089e2899af3bc9b3406912c8d333543f4b8034be2f067564968db9",
+      "stamp": "72db7780097166a42effa4a7400fa6c31ea254eb0013e8822b07cb89afc5f7a7",
       "sha256": "3146e26e939fa524f95484b12673b2488798430eda94caf76ce53b33d1baf71a"
     }
   },

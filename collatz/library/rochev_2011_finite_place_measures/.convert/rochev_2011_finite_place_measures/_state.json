@@ -12,18 +12,18 @@
   "source": {
     "name": "rochev_2011_finite_place_measures.pdf",
     "size": 154040,
-    "mtime_ns": 1790154592759389264,
+    "mtime_ns": 1790582607598493097,
     "pages": 11,
     "sha256": "32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "6d4924067de640e2620659b54e9c672983f1b2eaf6e51454dca4e6c80c858308",
+      "stamp": "58786d9a0af14c3ef0a3eabc2590f6a572804a05a9f6c501a19eb5ae4d36ed6a",
       "sha256": "fd47d27f66ac3c50e8a8ee12927a4f3a760ab26f1a480d7e69e46b570d6832b6"
     },
     "tex": {
-      "stamp": "d8d76cd6ea6f32b57787ad9bf6df72b85dd48adbb4372135d48469c193014d8b",
+      "stamp": "63c0c1e10d19223d3fe74ca64bdfbb54967b67a4458ba207f061335c3c9a81bf",
       "sha256": "d9fbe5cdb1f472c6f98803f44f47e19fbf546ec3bb1160aa610f2431c0201bf7"
     }
   },

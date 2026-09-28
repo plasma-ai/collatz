@@ -118,9 +118,7 @@ If  $\alpha_1, \dots, \alpha_n$  satisfy condition (1.11), then  $C^*(n, d, \mat
 
 It is straightforward to deduce, from Theorems 1 and 2, precise versions in terms of  $K_0 = \mathbb{Q}(\alpha_1, \dots, \alpha_n)$  and  $\text{ord}_{\mathfrak{p}_0}$ , and without assuming  $\text{ord}_{\mathfrak{p}_0} \alpha_j = 0$  ( $1 \leq j \leq n$ ), where  $\mathfrak{p}_0$  is a prime ideal of the ring of integers in  $K_0$ , also versions for  $\alpha_1, \dots, \alpha_n$  being rational (see Yu [9], III, §4).
 
-For  $n \geq 2$ , Theorems 1 and 2 indicate that we can replace the term  $n^{n-1}$  that occurs in the expressions for  $C(n, d, \mathfrak{p})$  and  $C^*(n, d, \mathfrak{p})$  in [10], Theorems 1 and 2, by  $c_{\mathfrak{p}}^{n-1}$  where  $c_{\mathfrak{p}} = 2e\vartheta e_{\mathfrak{p}} f_{\mathfrak{p}} \log p$  with  $\vartheta$  defined by (1.6). Plainly this gives an improvement on our results in [10] when  $n > c_{\mathfrak{p}}$  and this is significant in applications. Indeed, the present paper and [10]
-
-have led to an improvement on Stewart and Yu [7] to the effect that  $2/3$  in the Theorem of [7] can be replaced by  $1/3$ . (See our subsequent joint paper, *On the abc conjecture II.*) The refinement was stimulated by a lecture given by Matveev in Oberwolfach in 1996 (see [5]) in which he indicated that he could eliminate a term  $n!$  from certain linear form estimates in the complex case. The crucial new idea in the present paper came out from discussions with M. Waldschmidt during his short visit to my university at the end of May 1996. This is to apply the pigeon-hole principle to the set of integral points  $(\lambda_1, \dots, \lambda_r)$ , where  $\lambda = (\lambda_{-1}, \lambda_0, \lambda_1, \dots, \lambda_r) \in \Lambda^\bullet$  with  $\Lambda^\bullet$  defined by §10, (10.14), thereby constructing improved auxiliary rational functions (see §10). This idea is then incorporated into the whole structure of [10]. Thus, though stimulated by Matveev's lecture, our work in the  $p$ -adic case involves a different approach and it is in substance quite independent.
+For  $n \geq 2$ , Theorems 1 and 2 indicate that we can replace the term  $n^{n-1}$  that occurs in the expressions for  $C(n, d, \mathfrak{p})$  and  $C^*(n, d, \mathfrak{p})$  in [10], Theorems 1 and 2, by  $c_{\mathfrak{p}}^{n-1}$  where  $c_{\mathfrak{p}} = 2e\vartheta e_{\mathfrak{p}} f_{\mathfrak{p}} \log p$  with  $\vartheta$  defined by (1.6). Plainly this gives an improvement on our results in [10] when  $n > c_{\mathfrak{p}}$  and this is significant in applications. Indeed, the present paper and [10] have led to an improvement on Stewart and Yu [7] to the effect that  $2/3$  in the Theorem of [7] can be replaced by  $1/3$ . (See our subsequent joint paper, *On the abc conjecture II*.) The refinement was stimulated by a lecture given by Matveev in Oberwolfach in 1996 (see [5]) in which he indicated that he could eliminate a term  $n!$  from certain linear form estimates in the complex case. The crucial new idea in the present paper came out from discussions with M. Waldschmidt during his short visit to my university at the end of May 1996. This is to apply the pigeon-hole principle to the set of integral points  $(\lambda_1, \dots, \lambda_r)$ , where  $\lambda = (\lambda_{-1}, \lambda_0, \lambda_1, \dots, \lambda_r) \in \Lambda^\bullet$  with  $\Lambda^\bullet$  defined by §10, (10.14), thereby constructing improved auxiliary rational functions (see §10). This idea is then incorporated into the whole structure of [10]. Thus, though stimulated by Matveev's lecture, our work in the  $p$ -adic case involves a different approach and it is in substance quite independent.
 
 Throughout the remaining part of this paper, [10] will be quoted frequently; for convenience, we shall refer to formulae, theorems and so on in [10] by adjoining a  $\bullet$ , e.g., (8.9) $^\bullet$ , Theorem 7.1 $^\bullet$ , §6 $^\bullet$ .
 
@@ -361,9 +359,7 @@ which is a consequence of (13.24)\* (it is still true; see §13\*).
 
 Now we deduce Theorem 7.1 for  $\nu > 0$ . On replacing (8.8)\*, (8.9)\* by (8.6), (8.7), and on observing  $(n+1)^{n+1}/(n-1)! \geq e^{n-r}(r+1)^{r+1}/(r-1)!$ , and by (8.9) and (2.8), we have
 
-$$\frac{e_p U^*}{(q^{-n}/\max(p^{-f_p e_p \vartheta}, q^{-n})) \times \text{the right side of (7.1)}}$$
-
-$$\leq \frac{c^*}{c} \left( \frac{q}{2e} \right)^r \left( \frac{r}{f_p \log p} \cdot \frac{1}{e_p \vartheta} \right)^{r-1} \leq \frac{c^*}{c} \left( \frac{q}{2e} \right)^r \left( \frac{e_p \vartheta + 0.6}{e_p \vartheta} \right)^{r-1} \leq 1.$$
+$$\frac{e_p U^*}{(q^{-n}/\max(p^{-f_p e_p \vartheta}, q^{-n})) \times \text{the right side of (7.1)}} \leq \frac{c^*}{c} \left( \frac{q}{2e} \right)^r \left( \frac{r}{f_p \log p} \cdot \frac{1}{e_p \vartheta} \right)^{r-1} \leq \frac{c^*}{c} \left( \frac{q}{2e} \right)^r \left( \frac{e_p \vartheta + 0.6}{e_p \vartheta} \right)^{r-1} \leq 1.$$
 
 The verification in the case  $\nu = 0$ , i.e., when  $\alpha_1, \dots, \alpha_n$  satisfy (1.11), is similar. This completes the proof of Lemma 8.2.
 
@@ -377,9 +373,7 @@ Finally, note that we shall use (8.13)<sup>♣</sup>–(8.16)<sup>♣</sup> in �
 
 $$(9.1) \quad \begin{aligned} g_0 &= 6r \log(5r) + 1.2 \log d, \\ g_1 &= \log(e^4(r+1)d), \quad g_2 = 2c_3q(r+1)d, \\ g_3 &= 2c_0c_4(\varsigma_2c_2qp^\kappa)^r(p^{f_p} - 1)p^{0.6f_p}(f_p \log p)^{r-1} \frac{(r+1)^{r+1}}{r!} (q-1) \frac{g_1}{\vartheta}, \\ g_4 &= 2c_0c_4(\varsigma_2q)^r(c_2p^\kappa)^{r-1}p^{0.6f_p}(f_p \log p)^{r-1} \frac{(r+1)^r}{r!r} f_p \left( e_p + \frac{1}{\vartheta} \right) g_1, \\ 1 + \epsilon_1 &= (1 + r/g_3)^r, \quad 1 + \epsilon_2 = (1 - 1/g_4)^{-r}, \\ g_5 &= g_4(p^{f_p} - 1)(q-1)/(qf_p), \\ g_6 &= 2c_0c_3(\varsigma_2c_2qp^\kappa)^r(p^{f_p} - 1)p^{0.6f_p}(f_p \log p)^{r-1} \frac{(r+1)^{r+1}}{r!} (q-1)e_p, \\ g_7 &= g_5c_1c_2rp^\kappa, \quad g_8 = g_7f_p \log p, \\ g_9 &= \frac{d}{g_2g_8} \left( \log \left( \frac{g_2}{d} \right) + (r+1) \log g_8 \right), \\ g_{10} &= \frac{2}{g_0} \exp(-1 + e^{-g_0-0.9}) \frac{1}{c_2qp^\kappa} \cdot \frac{r-1}{r+1}, \\ g_{11} &= \frac{\varsigma_1}{c_2c_5q} \cdot \frac{1}{p^\kappa f_p \log p} \cdot \left( q \left( 1 - \frac{c_5}{r+1} \right)^{r+1} \right)^{-\log g_5/\log q}, \\ g_{12} &= \frac{1}{g_2} \left( \frac{d-1}{g_7} + \frac{d \log d}{2g_8} \right), \\ f_6 &= (1 + 10^{-100})(1 + \epsilon_1)(1 + \epsilon_2)(2 + 1/g_2)\varsigma_1c_0c_1c_3c_4q^2. \end{aligned}$$
 
-In (9.1),  $c_0, \dots, c_5$  are given in Table (9.2) below. The upper bounds for  $f_6$  can be obtained from the above formulae by direct calculation. Blocks I, II, III, IV are for cases (I), (II), (III), (IV) of (2.1), respectively. The lower
-
-bounds  $r \geq 3$  in I, II, III and  $r \geq 4$  in IV are determined by (8.12), (2.8) and the fact that  $f_p \geq 2$  when  $p = 2$  (see [9], II, Appendix).
+In (9.1),  $c_0, \dots, c_5$  are given in Table (9.2) below. The upper bounds for  $f_6$  can be obtained from the above formulae by direct calculation. Blocks I, II, III, IV are for cases (I), (II), (III), (IV) of (2.1), respectively. The lower bounds  $r \geq 3$  in I, II, III and  $r \geq 4$  in IV are determined by (8.12), (2.8) and the fact that  $f_p \geq 2$  when  $p = 2$  (see [9], II, Appendix).
 
 | Case  | $r$                | $c_0$ | $c_1$  | $c_2c_2$ | $c_3$  | $c_4$ | $c_5$ | $f_6 \leq$ |
 |-------|--------------------|-------|--------|----------|--------|-------|-------|------------|
@@ -440,7 +434,7 @@ which is a positive integer by Hasse ([4], p. 220) and (1.3), (1.4). Set
 
 $$(9.12) \quad S = \frac{c_3 q(r+1) d(h + \nu \log q)}{f_{\mathfrak{p}} \log p},$$
 
-where  $\nu$  is defined at the end of the paragraph above (5.23)\* in [10],
+where  $\nu$  is defined at the end of the paragraph above (5.23)<sup>♣</sup> in [10],
 
 $$(9.13) \quad D = (1 + 10^{-100})(1 + \epsilon_1)(1 + \epsilon_2) \left( 2 + \frac{1}{g_2} \right) c_0 c_1 c_4 \frac{\mathfrak{N}}{\vartheta} (s_2 c_2 q p^\kappa)^r$$
 
@@ -517,15 +511,15 @@ $$(9.34) \quad \left\{ \frac{107}{103} \cdot \frac{1}{e_{\mathfrak{p}}\vartheta_
 
 since its left side is positive for  $r = 16$ , decreasing in  $r$  and tends to 0 as  $r \rightarrow \infty$ ; also it is readily verified, using (9.1), (9.3) and (9.33), that for  $r \geq 16$ ,
 
-$$(9.35) \quad 2c_5q \geq \left\{ q + \frac{1}{2(c_0 - 1)} \right\} \frac{2}{c_2} + \frac{107}{103} \cdot \frac{1 + 10^{-100}}{e_p \vartheta_0 + 1} \left( 1 + \frac{1}{c_0 - 1} \right) \frac{1}{c_3} \\ + \left\{ 1 + \frac{1}{c_0 - 1} + \left( \mathfrak{n} + \frac{1}{p-1} \right) \frac{1}{f_p} \right\} \frac{1}{c_4(\mathfrak{n}/\vartheta)}.$$
+$$(9.35) \quad 2c_5q \geq \left\{ q + \frac{1}{2(c_0 - 1)} \right\} \frac{2}{c_2} + \frac{107}{103} \cdot \frac{1 + 10^{-100}}{e_p \vartheta_0 + 1} \left( 1 + \frac{1}{c_0 - 1} \right) \frac{1}{c_3} \\ + \left\{ 1 + \frac{1}{c_0 - 1} + \left( \mathfrak{n} + \frac{1}{p - 1} \right) \frac{1}{f_p} \right\} \frac{1}{c_4(\mathfrak{n}/\vartheta)}.$$
 
 Now (9.5) for cases (II), (III), (IV) with  $r \geq 16$  follows from (9.34) and (9.35). Finally (9.6), (9.7) and (9.9) for  $r = 16$  can be verified by direct computation, using (9.1)–(9.3) and (9.33), whence they hold for  $r \geq 16$  by monotonicity in  $r$ . Our computation is carried out on a SUN SPARCstation 10 with PARI GP 1.39.
 
-In order to prove Lemma 11.2 of §11 in the sequel, we show the following inequality. Let  $I \in \mathbb{Z}$  satisfy  $0 \leq I < I^*$  with  $I^*$  given by (9.8) and  $\delta_I = 0$  or 1 according to  $I = 0$  or  $I > 0$ . Then for  $k = 0, \dots, r-1$  when  $I = 0$  and for  $k = 1, \dots, r-1$  when  $I > 0$  we have
+In order to prove Lemma 11.2 of §11 in the sequel, we show the following inequality. Let  $I \in \mathbb{Z}$  satisfy  $0 \leq I < I^*$  with  $I^*$  given by (9.8) and  $\delta_I = 0$  or 1 according to  $I = 0$  or  $I > 0$ . Then for  $k = 0, \dots, r - 1$  when  $I = 0$  and for  $k = 1, \dots, r - 1$  when  $I > 0$  we have
 
-$$(9.36) \quad 2c_5q^{k+1}\eta^k \left( 1 - \frac{1}{2g_2} \right) \\ \geq c_1 \left\{ g_{12} + \left( 1 + \frac{1}{2(c_0 - 1)} \right) g_9 \right\} \\ + \left\{ \frac{q^{k+1}}{(q\eta^{r+1})^I} + \frac{1}{2(c_0 - 1)} \left( 1 + \frac{1}{2g_2 + 1} \right) \right\} \frac{2}{c_2} \\ + \left\{ \frac{107}{103} \cdot \frac{1 + 10^{-100}}{e_p \vartheta_0 + 1} \left( \eta^{k+1} + \frac{1}{c_0 - 1} \right) + \left( 1 + \frac{1}{c_0 - 1} \right) g_{10} \right\} \frac{1}{c_3} \\ + \left( 1 + \frac{1}{g_6} \right) \left\{ 1 + \frac{1}{c_0 - 1} + \frac{[k + \delta_I(I + 1/(q - 1))] \log q}{\max(f_p \log p, g_1)} \right\} \\ + \left( \mathfrak{n} + \frac{1}{p-1} \right) \frac{1}{f_p} \left\{ \frac{1}{c_4(\mathfrak{n}/\vartheta)} \right\}.$$
+$$(9.36) \quad 2c_5q^{k+1}\eta^k \left( 1 - \frac{1}{2g_2} \right) \\ \geq c_1 \left\{ g_{12} + \left( 1 + \frac{1}{2(c_0 - 1)} \right) g_9 \right\} \\ + \left\{ \frac{q^{k+1}}{(q\eta^{r+1})^I} + \frac{1}{2(c_0 - 1)} \left( 1 + \frac{1}{2g_2 + 1} \right) \right\} \frac{2}{c_2} \\ + \left\{ \frac{107}{103} \cdot \frac{1 + 10^{-100}}{e_p \vartheta_0 + 1} \left( \eta^{k+1} + \frac{1}{c_0 - 1} \right) + \left( 1 + \frac{1}{c_0 - 1} \right) g_{10} \right\} \frac{1}{c_3} \\ + \left( 1 + \frac{1}{g_6} \right) \left\{ 1 + \frac{1}{c_0 - 1} + \frac{[k + \delta_I(I + 1/(q - 1))] \log q}{\max(f_p \log p, g_1)} \right\} \\ + \left( \mathfrak{n} + \frac{1}{p - 1} \right) \frac{1}{f_p} \left\{ \frac{1}{c_4(\mathfrak{n}/\vartheta)} \right\}.$$
 
-Proof of (9.36). By (9.7), we see that the right side of (9.36) is bounded above by  $\mathfrak{R}(k)$  which is obtained from the right side of (9.36) by replacing  $q^{k+1}/(q\eta^{r+1})^I$  with  $q^{k+1}$ , replacing  $k + \delta_I(I + 1/(q - 1))$  with  $\tau(p)k$ , and replacing  $\max(f_p \log p, g_1)$  with  $g_1$ . Write  $\mathfrak{L}(k)$  for the left side of (9.36). Now (9.4) implies  $(\mathfrak{L}(x) - \mathfrak{R}(x))' > 0$  for  $0 \leq x \leq r-1$  and (9.5) implies  $\mathfrak{L}(0) - \mathfrak{R}(0) \geq 0$ . Hence  $\mathfrak{L}(k) \geq \mathfrak{R}(k)$  for  $k = 0, \dots, r-1$ , which yields (9.36).
+Proof of (9.36). By (9.7), we see that the right side of (9.36) is bounded above by  $\mathfrak{R}(k)$  which is obtained from the right side of (9.36) by replacing  $q^{k+1}/(q\eta^{r+1})^I$  with  $q^{k+1}$ , replacing  $k + \delta_I(I + 1/(q - 1))$  with  $\tau(p)k$ , and replacing  $\max(f_p \log p, g_1)$  with  $g_1$ . Write  $\mathfrak{L}(k)$  for the left side of (9.36). Now (9.4) implies  $(\mathfrak{L}(x) - \mathfrak{R}(x))' > 0$  for  $0 \leq x \leq r - 1$  and (9.5) implies  $\mathfrak{L}(0) - \mathfrak{R}(0) \geq 0$ . Hence  $\mathfrak{L}(k) \geq \mathfrak{R}(k)$  for  $k = 0, \dots, r - 1$ , which yields (9.36).
 
 **10. The auxiliary rational functions.** Let
 
@@ -751,9 +745,7 @@ $$(11.11) \quad \varphi^{(I)}(z; t) = \varphi^{(I)}(z, zq^{-\nu} \log(\alpha_1^{
 
 $$(11.12) \quad f^{(I)}(z; t) = f^{(I)}(z, zq^{-\nu} \log(\alpha_1^{p^\kappa} \zeta^{a_1}), \dots, zq^{-\nu} \log(\alpha_{n-1}^{p^\kappa} \zeta^{a_{n-1}}); t).$$
 
-For  $b \in \mathcal{B}^{(I)}$ , let  $\varphi_b^{(I)}(z_0, \dots, z_n; t)$  and  $f_b^{(I)}(z_0, \dots, z_{n-1}; t)$  be given by the
-
-right side of (11.9) and (11.10) with  $Q^{(I)}$  replaced by  $Q_b^{(I)}$ ; let  $\varphi_b^{(I)}(z; t)$  and  $f_b^{(I)}(z; t)$  be given by the right side of (11.11) and (11.12), with  $\varphi^{(I)}$  and  $f^{(I)}$  replaced by  $\varphi_b^{(I)}$  and  $f_b^{(I)}$ , respectively. Note that by (10.7), we have
+For  $b \in \mathcal{B}^{(I)}$ , let  $\varphi_b^{(I)}(z_0, \dots, z_n; t)$  and  $f_b^{(I)}(z_0, \dots, z_{n-1}; t)$  be given by the right side of (11.9) and (11.10) with  $Q^{(I)}$  replaced by  $Q_b^{(I)}$ ; let  $\varphi_b^{(I)}(z; t)$  and  $f_b^{(I)}(z; t)$  be given by the right side of (11.11) and (11.12), with  $\varphi^{(I)}$  and  $f^{(I)}$  replaced by  $\varphi_b^{(I)}$  and  $f_b^{(I)}$ , respectively. Note that by (10.7), we have
 
 $$(11.13) \quad \varphi^{(I)}(z; t) = Q^{(I)}(z, (\alpha'_1^{p^\kappa} \zeta^{a'_1})^z, \dots, (\alpha'_r^{p^\kappa} \zeta^{a'_r})^z; t) \quad \text{for any } z \in \mathbb{Z}_p,$$
 
@@ -938,17 +930,15 @@ LEMMA 11.3. *For every  $I$  as in Lemma 11.2 we have*
 
 $$\begin{aligned} (11.43) \quad &\varphi_b^{(I)}(s/q; t) = 0 \\ &\quad \text{for all } b \in \mathcal{B}^{(I)}, |s| \leq q([S^{(I+1)}] + 1), |t| \leq T^{(I+1)}. \end{aligned}$$
 
-Proof. Note that  $T^{(I+1)} = \eta^{r+1} T^{(I)}$  and by (9.9) we have (11.44) := (11.44)<sup>♣</sup>, whence (11.43) for  $s$  with  $q|s$  follows from Lemma 11.2 with  $J = 1$ . Now we consider  $s$  with  $(s, q) = 1$ . For any fixed  $b \in \mathcal{B}^{(I)}$ , we may assume that  $\rho^{(I)}(\lambda)$ ,  $\lambda \in \Lambda_b^{(I)}$ , are not all zero. Now, by (11.32) with  $k = r$  we have,
-
-for  $s \in \mathbb{Z}$ ,  $|t| \leq T^{(I+1)}$ ,
+Proof. Note that  $T^{(I+1)} = \eta^{r+1}T^{(I)}$  and by (9.9) we have (11.44) := (11.44)<sup>♣</sup>, whence (11.43) for  $s$  with  $q|s$  follows from Lemma 11.2 with  $J = 1$ . Now we consider  $s$  with  $(s, q) = 1$ . For any fixed  $b \in \mathcal{B}^{(I)}$ , we may assume that  $\rho^{(I)}(\lambda)$ ,  $\lambda \in \Lambda_b^{(I)}$ , are not all zero. Now, by (11.32) with  $k = r$  we have, for  $s \in \mathbb{Z}$ ,  $|t| \leq T^{(I+1)}$ ,
 
 $$(11.45) \quad \text{ord}_p \varphi_b^{(I)} \left( \frac{s}{q}; t \right) + (D_{-1} + 1)(D_0 + 1) \left( \mathfrak{N} + \frac{1}{p-1} \right) - \Delta_b^{(I)} \\ > \frac{U}{c_1} \cdot 2c_5 \eta^r \left( 1 - \frac{1}{2g_2} \right).$$
 
-Let  $K' = K(\alpha_0^{1/q}, \alpha_1^{1/q}, \dots, \alpha_r^{1/q})$ . By consecutively applying Fröhlich and Taylor [3], III.2, (2.28)(c)  $r + 1$  times, we see that
+Let  $K' = K(\alpha_0^{1/q}, \alpha_1^{1/q}, \dots, \alpha_r^{1/q})$ . By consecutively applying Fröhlich and Taylor [3], III.2, (2.28)(c)  $r+1$  times, we see that
 
 $$\mathfrak{pO}_{K'} = \mathfrak{P}_1 \mathfrak{P}_2 \cdots \mathfrak{P}_{q^{r_1}}$$
 
-for some  $r_1$  with  $0 \leq r_1 \leq r + 1$ , where  $\mathfrak{P}_j$  are distinct prime ideals of  $\mathcal{O}_{K'}$  with ramification index and residue class degree (over  $\mathbb{Q}$ )
+for some  $r_1$  with  $0 \leq r_1 \leq r+1$ , where  $\mathfrak{P}_j$  are distinct prime ideals of  $\mathcal{O}_{K'}$  with ramification index and residue class degree (over  $\mathbb{Q}$ )
 
 $$e_{\mathfrak{P}_j} = e_{\mathfrak{p}}, \quad f_{\mathfrak{P}_j} = q^{r+1-r_1} f_{\mathfrak{p}}, \quad j = 1, \dots, q^{r_1}.$$
 
@@ -998,11 +988,11 @@ Also (11.54) := (11.54)<sup>♣</sup> is valid. Observe that by (8.3) we have  $
 
 $$(11.55) \quad \sum_{j=1}^{q^{r_1}} \text{ord}_p^{(j)} \varphi_b^{(I)} \left( \frac{s}{q}; t \right) + q^{r_1} (D_{-1}+1)(D_0+1) \left( \mathfrak{N} + \frac{1}{p-1} \right) - q^{r_1} \Delta_b^{(I)} \\ \leq \frac{U}{q^{r+1-r_1} c_1} \left\{ c_1 \left[ g_{12} + \left( 1 + \frac{1}{2(c_0-1)} \right) g_9 \right] \right. \\ \left. + \left[ \frac{q}{(q\eta^{r+1})^I} + \frac{1}{2(c_0-1)} \left( 1 + \frac{1}{2g_2+1} \right) \right] \frac{2}{c_2} \right\}$$
 
-$$\begin{aligned} & + \left[ \frac{107}{103} \cdot \frac{1}{e_{\mathfrak{p}} \mathfrak{N}} \left( \eta^{r+1} + \frac{1}{c_0 - 1} \right) + \left( 1 + \frac{1}{c_0 - 1} \right) g_{10} \right] \frac{1}{c_3} + \left( 1 + \frac{1}{g_6} \right) \\ & \times \left[ 1 + \frac{1}{c_0 - 1} + \frac{(I + q/(q-1)) \log q}{\max(f_{\mathfrak{p}} \log p, g_1)} + \left( \mathfrak{N} + \frac{1}{p-1} \right) \frac{1}{f_{\mathfrak{p}}} \right] \frac{1}{c_4(\mathfrak{N}/\vartheta)}. \end{aligned}$$
+$$\begin{aligned} &+ \left[ \frac{107}{103} \cdot \frac{1}{e_{\mathfrak{p}} \mathfrak{N}} \left( \eta^{r+1} + \frac{1}{c_0 - 1} \right) + \left( 1 + \frac{1}{c_0 - 1} \right) g_{10} \right] \frac{1}{c_3} + \left( 1 + \frac{1}{g_6} \right) \\ &\times \left[ 1 + \frac{1}{c_0 - 1} + \frac{(I + q/(q-1)) \log q}{\max(f_{\mathfrak{p}} \log p, g_1)} + \left( \mathfrak{N} + \frac{1}{p-1} \right) \frac{1}{f_{\mathfrak{p}}} \right] \frac{1}{c_4(\mathfrak{N}/\vartheta)}. \end{aligned}$$
 
 Now we prove
 
-$$\begin{aligned} (11.56) \quad & \frac{q^{r+1-r_1} c_1}{U} \times \text{the right side of (11.55)} \\ & \leq (q\eta)^r \times \text{the right side of (9.5)}. \end{aligned}$$
+$$\begin{aligned} (11.56) \quad \frac{q^{r+1-r_1} c_1}{U} \times \text{the right side of (11.55)} \\ \leq (q\eta)^r \times \text{the right side of (9.5)}. \end{aligned}$$
 
 If  $p > 2$ , then by (11.20) and (9.7)(i), the left side of (11.56) as a function of  $I$  attains its maximum at  $I = 0$ , whence (11.56) follows from the inequality (which is a consequence of (9.1)–(9.3))
 
@@ -1060,9 +1050,7 @@ whence
 
 $$\sum_{i=1}^r a'_i \lambda_i \equiv \varepsilon^{(I+1)} \pmod{G_1},$$
 
-where  $\varepsilon^{(I+1)} \in \mathbb{N}$  is a solution to the congruence  $qx \equiv -\sum_{i=1}^r a'_i \lambda_i^* \pmod{G_1}$ , which is soluble uniquely  $\pmod{G_1}$  by (10.1). Thus  $\Lambda^{(I+1)}$  satisfies (11.2)(ii)
-
-with  $I$  replaced by  $I+1$  and (11.58) is valid. Finally if  $\lambda$  and  $\lambda'$  in  $\Lambda^{(I+1)}$  correspond to  $\iota$  and  $\iota'$  in  $\Lambda^{(I)}(\lambda_1^*, \dots, \lambda_r^*)$ , then
+where  $\varepsilon^{(I+1)} \in \mathbb{N}$  is a solution to the congruence  $qx \equiv -\sum_{i=1}^r a'_i \lambda_i^* \pmod{G_1}$ , which is soluble uniquely  $\pmod{G_1}$  by (10.1). Thus  $\Lambda^{(I+1)}$  satisfies (11.2)(ii) with  $I$  replaced by  $I+1$  and (11.58) is valid. Finally if  $\lambda$  and  $\lambda'$  in  $\Lambda^{(I+1)}$  correspond to  $\iota$  and  $\iota'$  in  $\Lambda^{(I)}(\lambda_1^*, \dots, \lambda_r^*)$ , then
 
 $$\iota_i - \iota'_i = q(\lambda_i - \lambda'_i) \quad (1 \leq i \leq r).$$
 
@@ -1090,9 +1078,7 @@ On multiplying both sides of (11.64) by  $\prod_{i=1}^r (\alpha'_i^{p^\kappa} \z
 
 $$(11.65) \quad \varphi^{(I+1)}(s; t) = 0, \\ |s| \leq q([S^{(I+1)}] + 1) \text{ with } (s, q) = 1, |t| \leq T^{(I+1)}.$$
 
-Note that  $\zeta^{G_1 s b}$ ,  $b = 0, 1, \dots, q^{\mu-u} - 1$ , are linearly independent over  $K$ . (See the proof of [9], III, Lemma 2.1. Here we have used  $(s, q) = 1$ .) By this
-
-fact and (11.33)(i) with  $I$  replaced by  $I + 1$ , (11.65) implies
+Note that  $\zeta^{G_1 s b}$ ,  $b = 0, 1, \dots, q^{\mu-u} - 1$ , are linearly independent over  $K$ . (See the proof of [9], III, Lemma 2.1. Here we have used  $(s, q) = 1$ .) By this fact and (11.33)(i) with  $I$  replaced by  $I + 1$ , (11.65) implies
 
 $$(11.66) \quad \varphi_b^{(I+1)}(s; t) = 0$$
 
@@ -1108,11 +1094,11 @@ $$(11.67) \quad R = q([S^{(I+1)}] + 1), \quad M = \left[ \frac{c_5}{r+1} T^{(I+1
 
 Similarly to the deduction of (11.27), by utilizing (11.25), (11.22), Lemma 11.1 (with  $I$  replaced by  $I + 1$ ) and (11.66), we see that condition (2.6)<sup>♣</sup> with  $\vartheta = \mathfrak{N}$  holds for each  $F_b^{(I+1)}(z; t)$  with  $|t| \leq \eta T^{(I+1)}$  whenever
 
-$$(11.68) \quad U + (D_{-1} + 1)(D_0 + 1) \left( \mathfrak{N} + \frac{1}{p-1} \right) \geq 2 \left( 1 - \frac{1}{q} \right) R(M+1)\mathfrak{N} + (2M+2) \frac{\max(h + \nu \log q, \log(2R))}{\log p}.$$
+$$(11.68) \quad \begin{aligned} & U + (D_{-1} + 1)(D_0 + 1) \left( \mathfrak{N} + \frac{1}{p-1} \right) \\ & \geq 2 \left( 1 - \frac{1}{q} \right) R(M+1)\mathfrak{N} + (2M+2) \frac{\max(h + \nu \log q, \log(2R))}{\log p}. \end{aligned}$$
 
 We now verify (11.68). Note that (11.69):=(11.63)<sup>♣</sup> and (11.70):=(11.64)<sup>♣</sup> hold, whence  $\eta^{(r+1)I} \log(2R) \leq h + \nu \log q$  (by (9.12), (9.10), (9.1), (9.2)) and
 
-$$(11.71) \quad (2M+2) \frac{\max(h + \nu \log q, \log(2R))}{\log p} \leq (\eta^{r+1} + g_{11}) \frac{1}{(r+1)q^{r+1}} \cdot \frac{1}{e_p \mathfrak{N}} \cdot \frac{2c_5}{c_1 c_3} U.$$
+$$(11.71) \quad \begin{aligned} & (2M+2) \frac{\max(h + \nu \log q, \log(2R))}{\log p} \\ & \leq (\eta^{r+1} + g_{11}) \frac{1}{(r+1)q^{r+1}} \cdot \frac{1}{e_p \mathfrak{N}} \cdot \frac{2c_5}{c_1 c_3} U. \end{aligned}$$
 
 By (11.69), (11.70), (9.14) and (9.32) we have
 
@@ -1124,9 +1110,9 @@ $$\frac{2(q-1)}{q^{r-1}} + \frac{1}{(r+1)q^{r+1}e_p \mathfrak{N} c_3} \leq 2.$$
 
 Hence
 
-$$\frac{c_1}{U} \times \text{the sum of the (extreme) right sides of (11.71) and (11.72)} \leq \text{the right side of (9.6).}$$
+$$\begin{aligned} \frac{c_1}{U} \times \text{the sum of the (extreme) right sides of (11.71) and (11.72)} \\ \leq \text{the right side of (9.6).} \end{aligned}$$
 
-Thus (11.68) follows from (9.6), whence (2.6)<sup>♣</sup> with  $\vartheta = \mathfrak{N}$  holds for for each  $F_b^{(I+1)}(z; t)$  with  $|t| \leq \eta T^{(I+1)}$ . By applying Lemma 2.2<sup>♣</sup> with  $\theta = \mathfrak{N}$  to  $F_b^{(I+1)}(z; t)$ , and utilizing (11.24), Lemma 11.1 with  $I$  replaced by  $I+1$ , (11.68) and (11.72), we obtain
+Thus (11.68) follows from (9.6), whence (2.6)<sup>♣</sup> with  $\vartheta = \mathfrak{N}$  holds for each  $F_b^{(I+1)}(z; t)$  with  $|t| \leq \eta T^{(I+1)}$ . By applying Lemma 2.2<sup>♣</sup> with  $\theta = \mathfrak{N}$  to  $F_b^{(I+1)}(z; t)$ , and utilizing (11.24), Lemma 11.1 with  $I$  replaced by  $I+1$ , (11.68) and (11.72), we obtain
 
 $$(11.73) \quad \text{ord}_p \varphi_b^{(I+1)}(s; t) + (D_{-1} + 1)(D_0 + 1) \left( \mathfrak{N} + \frac{1}{p-1} \right) - \Delta_b^{(I+1)} > \frac{2c_5}{c_1} \cdot \frac{q-1}{q^r} U$$
 
@@ -1154,9 +1140,7 @@ by the product formula on  $K$ . Note that (11.36)<sup>♣</sup> and (11.37)<sup
 
 $$(11.78) \quad \begin{aligned} &\log |\Theta(q^{-(I+1)}s; t) \Pi^{(I+1)}(t)| \\ &\leq \left( \frac{107}{103} \cdot \frac{1}{e_p \mathfrak{N}} \eta^{r+2} + g_{10} \right) \cdot \frac{1}{c_1 c_3} \cdot \frac{SD}{d} + \left( 1 + \frac{1}{g_6} \right) \cdot \frac{1}{c_1 c_4 (\mathfrak{N}/\vartheta)} \cdot \frac{SD}{d}. \end{aligned}$$
 
-Further, (11.40) with  $I$  replaced by  $I+1$  holds for every  $\lambda \in \Lambda_b^{(I+1)}$ . Also,
-
-by (11.44) (= (11.44)\*), for  $1 \leq i \leq r$ ,
+Further, (11.40) with  $I$  replaced by  $I+1$  holds for every  $\lambda \in \Lambda_b^{(I+1)}$ . Also, by (11.44) (= (11.44)\*), for  $1 \leq i \leq r$ ,
 
 $$(11.79) \quad \sum_{v \neq v_0} \log \max(1, |\alpha'_i^s|_v) \leq q^2 \eta^{-(r+1)I} S d \sigma_i.$$
 
@@ -1180,9 +1164,7 @@ since by (11.20), (9.7)(ii) and (9.8), the value of the left side of (11.81) inc
 
 $$\begin{aligned} & \left( q + \frac{1}{2(c_0 - 1)} \right) \frac{2}{c_2} + \frac{107}{103} \cdot \frac{1}{e_{\mathfrak{p}} \vartheta_0 + 1} \left( \eta(2 - \eta^{r+1}) + \frac{1}{c_0 - 1} \right) \frac{1}{c_3} \\ & \geq \left( 1 + \frac{1}{g_6} \right) \frac{1}{c_4(\mathfrak{N}/\vartheta)} \left\{ \frac{\log q}{(q - 1)g_1} + \left( 1 - \frac{1}{q} \right) \frac{5 \log q}{\log(q\eta^{r+1})} \right\}, \end{aligned}$$
 
-which can be verified by direct computation, using (9.1)–(9.3) and (9.33). By (11.81) and (9.5), (11.80) contradicts (11.73). The fact that (11.80) con-
-
-tradicts (11.73) for all  $I$  as in the hypothesis of the lemma proves
+which can be verified by direct computation, using (9.1)–(9.3) and (9.33). By (11.81) and (9.5), (11.80) contradicts (11.73). The fact that (11.80) contradicts (11.73) for all  $I$  as in the hypothesis of the lemma proves
 
 $$\varphi_b^{(I+1)}(s; t) = 0 \quad \text{for } |s| \leq q([S^{(I+1)}] + 1) \text{ with } q|s, |t| \leq \eta T^{(I+1)}.$$
 
@@ -1204,9 +1186,7 @@ $$(12.3) \quad \sum_{\substack{0 \leq \lambda_i \leq D_i^{(I)}, \\ |\lambda_i - 
 
 for  $|s| \leq q S^{(I)}$ ,  $|t| \leq \eta T^{(I)}$ .
 
-Note that  $2D_1^{(I)} + \dots + 2D_{r-1}^{(I)} \leq \frac{1}{2}\eta T^{(I)}$  by (11.15),  $D_i^{(I)} \leq q^{-I} D_i$  ( $1 \leq i < r$ ), (9.14), (9.17), (9.2), (9.3), (2.5), (2.6), (2.1), (9.33) and
-
- $q\eta^{r+1} > 1$ . Thus (12.3) holds for  $|s| \leq qS^{(I)}$  and  $t$  with
+Note that  $2D_1^{(I)} + \dots + 2D_{r-1}^{(I)} \leq \frac{1}{2}\eta T^{(I)}$  by (11.15),  $D_i^{(I)} \leq q^{-I} D_i$  ( $1 \leq i < r$ ), (9.14), (9.17), (9.2), (9.3), (2.5), (2.6), (2.1), (9.33) and $q\eta^{r+1} > 1$ . Thus (12.3) holds for  $|s| \leq qS^{(I)}$  and  $t$  with
 
 $$0 \leq t_0 \leq \frac{1}{2}\eta T^{(I)}, \quad 0 \leq t_i \leq 2D_i^{(I)} \quad (1 \leq i < r).$$
 
@@ -1236,9 +1216,7 @@ $$\begin{aligned} \rho^{(I)}(\lambda_{-1}, \dots, \lambda_r) &= 0, \quad 0 \leq 
 
 $$(13.1) \quad I^* < [\log D_r / \log q] + 1,$$
 
-where  $I^*$  is given by (9.8). Take  $I = I^*$  in the main inductive argument (see §11). There exists  $b \in \mathcal{B}^{(I)}$  such that  $\rho^{(I)}(\lambda)$ ,  $\lambda \in \Lambda_b^{(I)}$ , are not all
-
-zero. For every  $s$  with  $q^u|_s$  we have, by (11.33)(i), (1.4), and on multiplying (11.18) by  $\prod_{i=1}^r \alpha'_i^{p^\kappa q^u s D_i^{(I)}}$ ,
+where  $I^*$  is given by (9.8). Take  $I = I^*$  in the main inductive argument (see §11). There exists  $b \in \mathcal{B}^{(I)}$  such that  $\rho^{(I)}(\lambda)$ ,  $\lambda \in \Lambda_b^{(I)}$ , are not all zero. For every  $s$  with  $q^u|_s$  we have, by (11.33)(i), (1.4), and on multiplying (11.18) by  $\prod_{i=1}^r \alpha'_i^{p^\kappa q^u s D_i^{(I)}}$ ,
 
 $$(13.2) \quad \sum_{\lambda \in \Lambda_b^{(I)}} \rho^{(I)}(\lambda) \Pi^{(I)}(t) \Theta(q^{-I} q^u s; t) \prod_{i=1}^r \alpha'_i^{p^\kappa q^u s (\lambda_i - \lambda_i^{(I)} + D_i^{(I)})} = 0$$
 
@@ -1248,7 +1226,7 @@ Recall that  $\Pi^{(I)}(t)$  is given by (11.6). Now we take
 
 $$(13.3) \quad \mathcal{P}(Y_0, \dots, Y_r) \\ = \sum_{\lambda \in \Lambda_b^{(I)}} \rho^{(I)}(\lambda) (\Delta(q^{-I} p^{-\kappa} Y_0; D_{-1} + 1))^{\lambda_0+1} \prod_{i=1}^r Y_i^{\lambda_i - \lambda_i^{(I)} + D_i^{(I)}},$$
 
-$$(13.4) \quad N = p^\kappa q^u, \quad \mathcal{S} = q^{1-u} S^{(I)}, \quad \mathcal{T} = \eta T^{(I)}, \quad \theta_i = \alpha'_i \quad (1 \leq i \leq r).$$
+$$(13.4) \quad N = p^\kappa q^u, \quad \mathcal{S} = q^{1-u} S^{(I)}, \quad \mathcal{T} = \eta T^{(I)}, \quad \theta_i = \alpha'_i \ (1 \leq i \leq r).$$
 
 Recall that  $\partial_0^* = \partial_0 = \partial/\partial Y_0$  and  $\partial_1^*, \dots, \partial_{r-1}^*$  are the differential operators specified in §8. $\bullet$ , and note that
 
@@ -1264,9 +1242,9 @@ We note, as remarked in §8. $\bullet$ , that Proposition 6.1. $\bullet$  holds 
 
 $$(13.6) \quad \mathcal{D}_0 = (D_{-1} + 1)(D_0 + 1), \quad \mathcal{D}_i = 2q^{-I} \tilde{D}_i \quad (1 \leq i \leq r),$$
 
-$$\mathcal{S}_0 = \left[ \frac{1}{4} \mathcal{S} \right], \quad \mathcal{S}_i = \left[ \frac{1}{r} \cdot \frac{3}{4} \mathcal{S} \right] \quad (1 \leq i \leq r),$$
+$$(13.7) \quad \mathcal{S}_0 = \left[ \frac{1}{4} \mathcal{S} \right], \quad \mathcal{S}_i = \left[ \frac{1}{r} \cdot \frac{3}{4} \mathcal{S} \right] \quad (1 \leq i \leq r),$$
 
-$$(13.7) \quad \mathcal{T}_i = \left[ \frac{1}{r+1} \mathcal{T} \right] \quad (0 \leq i \leq r).$$
+$$\mathcal{T}_i = \left[ \frac{1}{r+1} \mathcal{T} \right] \quad (0 \leq i \leq r).$$
 
 Then  $\mathcal{S}_0 \geq \mathcal{S}_1 = \dots = \mathcal{S}_r$  since  $r \geq 3$ ,  $\mathcal{T}_0 = \dots = \mathcal{T}_r$  and  $\mathcal{S}_0 + \dots + \mathcal{S}_r \leq \mathcal{S}$ ,  $\mathcal{T}_0 + \dots + \mathcal{T}_r \leq \mathcal{T}$ .
 
@@ -1334,11 +1312,11 @@ $$(13.15) \quad (r+1)! \mathcal{D}_0 \mathcal{D}_1 \cdots \mathcal{D}_r \leq \fr
 
 In virtue of (13.14), (13.15), (9.13), (9.14), (2.5), (2.6), (2.3), in order to prove (6.1)<sup>♣</sup> with  $m = r$ , it suffices to show
 
-$$(13.16) \quad \begin{aligned} & \left( \frac{1}{r} \cdot \frac{3}{4} (q - 1) \frac{e_p}{d} - \frac{10^{-18}}{g_2} \right) (q \eta^{r+1})^{Ir} \eta^{r-(r+1)I} \\ & \geq (1 + 10^{-100}) \left( 1 + \frac{1}{g_6} \right) (1 + \epsilon_1)(1 + \epsilon_2) \left( 2 + \frac{1}{g_2} \right) \\ & \quad \times c_0 (r+1)! (r+1)^r (2e_{\zeta_1} \zeta_2)^r \cdot \frac{p^{f_p} - 1}{q^u}. \end{aligned}$$
+$$(13.16) \quad \begin{aligned} & \left( \frac{1}{r} \cdot \frac{3}{4} (q - 1) \frac{e_p}{d} - \frac{10^{-18}}{g_2} \right) (q\eta^{r+1})^{Ir} \eta^{r-(r+1)I} \\ & \geq (1 + 10^{-100}) \left( 1 + \frac{1}{g_6} \right) (1 + \epsilon_1)(1 + \epsilon_2) \left( 2 + \frac{1}{g_2} \right) \\ & \quad \times c_0 (r+1)! (r+1)^r (2e_{\zeta_1} \zeta_2)^r \cdot \frac{p^{f_p} - 1}{q^u}. \end{aligned}$$
 
 Now, by  $I = I^*$ , (9.8) and (9.1),
 
-$$(q \eta^{r+1})^I > \exp(5 \max(f_p \log p, g_1)) \geq p^{f_p} (e^4 (r+1) d)^4.$$
+$$(q\eta^{r+1})^I > \exp(5 \max(f_p \log p, g_1)) \geq p^{f_p} (e^4 (r+1) d)^4.$$
 
 This implies (13.16) at once. Hence (6.1)<sup>♣</sup> with  $m = r$  is valid.
 

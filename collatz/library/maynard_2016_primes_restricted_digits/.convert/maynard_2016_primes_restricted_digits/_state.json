@@ -12,18 +12,18 @@
   "source": {
     "name": "maynard_2016_primes_restricted_digits.pdf",
     "size": 693499,
-    "mtime_ns": 1790154592719536371,
+    "mtime_ns": 1790582607507646377,
     "pages": 70,
     "sha256": "d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "795dd64e85042d154e86f5318462b92eee23ebf5217e473f779e2e56086b435f",
+      "stamp": "ae5f1ace76631d7015d9f1b834cea0c1ce844d126b727c633c53894dd1c44b82",
       "sha256": "5a23c1304dcc7fc096d569fdfd6ec0776ce9da23864c9ba9ea6453dad1310292"
     },
     "tex": {
-      "stamp": "1c1d430104ac5d86bbaffd2542faa97190c33249d1165d3d3bb2341b5a5c2a09",
+      "stamp": "343e93ac60feccdc6036b4355789ddf6a70faefe56f3b0cdc381180f54da0cfe",
       "sha256": "d029a1b2cb08258eeb0d9ebef9d08cbb66a99cbdd02adc270056f5d9dc546e96"
     }
   },

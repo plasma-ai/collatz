@@ -116,9 +116,7 @@ where, for all  $k=0, 1, \dots, l$ ,
 
 $$\begin{bmatrix} l \\ k \end{bmatrix}_c = (1-c, c)_l / ((1-c, c)_k (1-c, c)_{l-k}).$$
 
-We begin by proving a lemma which gives a common denominator for the coefficients of the polynomials  $A_{l,\lambda}$  and  $B_{l,\lambda,t}$  and an upper estimate for
-
-the absolute values at  $z=1$  of these polynomials. By  $c_1, c_2, \dots$  we shall denote effectively computable positive constants independent of  $l$  and  $\lambda$ .
+We begin by proving a lemma which gives a common denominator for the coefficients of the polynomials  $A_{l,\lambda}$  and  $B_{l,\lambda,t}$  and an upper estimate for the absolute values at  $z=1$  of these polynomials. By  $c_1, c_2, \dots$  we shall denote effectively computable positive constants independent of  $l$  and  $\lambda$ .
 
 **LEMMA 2.** *Let  $h = h(q) = \max\{|s|, r\}$ , and let us put  $\gamma_i = a_i/b_i$ ,  $(a_i, b_i) = 1, i = 1, \dots, D$ . Further, let  $\Omega_{l,\lambda}$  denote a natural number*
 
@@ -212,7 +210,7 @@ $$K = \sigma_{0,l} q^{-\binom{\lambda}{2}} \begin{vmatrix} E_{Dl + \lambda(1) - 
 
 where, by Lemma 1,
 
-$$\begin{aligned} E_{Dl + \lambda(j) - 1, t} &= \sum_{i=0}^{Dl} \sigma_{i,l} \gamma_t^{i + \lambda(j) - 1} q^{\binom{i + \lambda(j) - 1}{2} - \binom{i - \lambda(j)}{2}} \\ &= \sum_{i=0}^{Dl} \sigma_{i,l} (\gamma_t/q)^{i + \lambda(j) - 1} \\ &= (\gamma_t/q)^{\lambda(j) - 1} \sum_{i=0}^{Dl} \sigma_{i,l} (\gamma_t/q)^i \\ &= (\gamma_t/q)^{\lambda(j) - 1} \prod_{u=1}^D (\gamma_u - \gamma_t/q, q^{-1})_l, \quad j, t = 1, \dots, D. \end{aligned}$$
+$$\begin{aligned} E_{Dl + \lambda(j) - 1, t} &= \sum_{i=0}^{Dl} \sigma_{i,l} \gamma_i^{i + \lambda(j) - 1} q^{\binom{i + \lambda(j) - 1}{2} - \binom{i - \lambda(j)}{2}} \\ &= \sum_{i=0}^{Dl} \sigma_{i,l} (\gamma_i/q)^{i + \lambda(j) - 1} \\ &= (\gamma_i/q)^{\lambda(j) - 1} \sum_{i=0}^{Dl} \sigma_{i,l} (\gamma_i/q)^i \\ &= (\gamma_i/q)^{\lambda(j) - 1} \prod_{u=1}^D (\gamma_u - \gamma_i/q, q^{-1})_l, \quad j, t = 1, \dots, D. \end{aligned}$$
 
 Therefore
 

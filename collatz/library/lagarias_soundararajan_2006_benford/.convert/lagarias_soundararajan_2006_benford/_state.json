@@ -12,18 +12,18 @@
   "source": {
     "name": "lagarias_soundararajan_2006_benford.pdf",
     "size": 198492,
-    "mtime_ns": 1790154592694450186,
+    "mtime_ns": 1790582607428117175,
     "pages": 16,
     "sha256": "e8f9669ef2ec220221c780ef9f80babbee387e9f6797ddc14108c0aba5a998e7",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c3cc68f6c73c08194d681ebecc34f43f7d19e2176389fb3798c305658f19beff",
+      "stamp": "77864f3d791980bb14a7037cf07e2710ad1cbb1630217279cf9333262721bc00",
       "sha256": "0bc6884ae669199fa4ee21708f248c02887f6dfe69d2c53ff6ae586f85c155f8"
     },
     "tex": {
-      "stamp": "bcf5eb9af5290afe827c2bb9dddac62f13e0a38af6353161c1d1506b4a408564",
+      "stamp": "e544419c29c6bc87fbeb29f1a4b1a9845cc5f7ffde7b89718a1a6f4f1b162e60",
       "sha256": "9ac6e1e96aa9be8cd7db8cbe984d60aede303bae859285455646ef710a9552df"
     }
   },

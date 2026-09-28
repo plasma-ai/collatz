@@ -12,18 +12,18 @@
   "source": {
     "name": "hercher_2023_no_mcycles_91.pdf",
     "size": 236361,
-    "mtime_ns": 1790154592651938611,
+    "mtime_ns": 1790582607325066720,
     "pages": 22,
     "sha256": "fe86c84a776dc7b9362e94c55c0f99914507b0909aa5f0a91fe07cf33da628f4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "184a7d5205886a89e6715c58470a94fec236b4b34a6bffef50368d829ca3bc28",
+      "stamp": "bbf74a466cae8852c2b2b3deaee30c924a3ac077911cb620f5ebfb45b5ff7829",
       "sha256": "a3833c3ab817ba2db47373d944fc8601232d5ded42d1e790abb3d40af97c26b0"
     },
     "tex": {
-      "stamp": "0529bc14836310806120b12a5e0620e707f22b835ca764f9e78853a6dfdb2d14",
+      "stamp": "53a34bf7925ed643ec010c82e97066108655456cbf0722102c161e53b07329c6",
       "sha256": "10cd26a8e40347638655f928a81efd0bc0b12fdf6a6dcc8d94aa3d6eb61888e4"
     }
   },

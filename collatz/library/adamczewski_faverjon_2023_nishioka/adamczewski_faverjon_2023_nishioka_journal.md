@@ -80,9 +80,7 @@ Again, Theorem 2 has an analog in the theory of  $E$ -functions: the lifting the
 
 The proof of Nishioka's theorem deeply relies on tools from commutative algebra, related to elimination theory, which were introduced and developed by Nesterenko in the framework of transcendental number theory at the end of the 1970s (see, for instance, [18]). Recently, Fernandes [11] observed that Nishioka's theorem can also be derived from a general algebraic independence criterion due to Philippon [22]. However, Philippon's criterion is also based on the same tools, so that, in the end, both proofs rely on the same argument. The proof of Nishioka's theorem has the advantage that it can be quantified (see, for instance, [19]), leading to algebraic independence measures. Its main deficiency is that it can hardly be generalised to Mahler systems in several variables.
 
-In this note, we use the approach recently introduced by the authors [3] to provide new and more elementary proofs of both Nishioka's theorem and the lifting theorem. This approach takes its roots in the original one initiated by Mahler [16] and developed much later by Kubota [13], Loxton and van der Poorten [15], and Nishioka [20, 21]. The main improvement comes from the
-
-introduction of the so-called *relation matrices* whose existence is ensured by Hilbert Nullstellensatz. In contrast with [1, 23], we first prove the lifting theorem and then deduce Nishioka's theorem by using a classical argument, as in Shidlovskii's proof of the Siegel–Shidlovskii theorem (see [10] or [25]). Beyond its elementary aspect, this new approach has the great advantage of being generalisable within the framework of Mahler's method in several variables, as has been done in [3]. We hope that reading first this article will facilitate the understanding of the proof of the main results in [3].
+In this note, we use the approach recently introduced by the authors [3] to provide new and more elementary proofs of both Nishioka's theorem and the lifting theorem. This approach takes its roots in the original one initiated by Mahler [16] and developed much later by Kubota [13], Loxton and van der Poorten [15], and Nishioka [20, 21]. The main improvement comes from the introduction of the so-called *relation matrices* whose existence is ensured by Hilbert Nullstellensatz. In contrast with [1, 23], we first prove the lifting theorem and then deduce Nishioka's theorem by using a classical argument, as in Shidlovskii's proof of the Siegel–Shidlovskii theorem (see [10] or [25]). Beyond its elementary aspect, this new approach has the great advantage of being generalisable within the framework of Mahler's method in several variables, as has been done in [3]. We hope that reading first this article will facilitate the understanding of the proof of the main results in [3].
 
 ## 2. Lifting the linear relations
 
@@ -152,27 +150,27 @@ Let us consider  $P(\mathbf{Y}, z) := \sum_{j=1}^h p_j(z) \mathbf{Y}^{\mathbf{v}
 
 $$p_j(z) := \sum_{\lambda \in \mathbb{Z}} p_{j,\lambda} z^\lambda,$$
 
-where the numbers  $p_{j,\lambda}$  belong to  $\bar{\mathbb{Q}}$  and  $p_{j,\lambda} = 0$  if  $\lambda > \delta_2$  or  $\lambda < 0$ . By (3),  $P$  belongs to  $\mathcal{S}(\delta_1, \delta_2)$  if and only if
+where the numbers  $p_{j,\lambda}$  belong to  $\bar{\mathbb{Q}}$  and  $p_{j,\lambda} = 0$  if  $\lambda > \delta_2$  or  $\lambda < 0$ . By (3),  $P$  belongs to  $\mathcal{I}(\delta_1, \delta_2)$  if and only if
 
 $$\sum_{j=1}^h \sum_{\kappa=0}^{\delta'_1} b_{i,j,\kappa} p_{j,\gamma-\kappa} = 0, \quad \forall (\gamma, i), 0 \leq \gamma \leq \delta_2 + \delta'_1, 1 \leq i \leq d. \quad (4)$$
 
-The number of linearly independent equations in (4) is equal to the dimension of  $\mathcal{S}^\perp(\delta_1, \delta_2)$ . As  $\delta_2$  tends to infinity, it is equivalent to the number of linearly independent equations in (4) such that  $\delta'_1 \leq \gamma \leq \delta_2$ . When  $\gamma, \delta'_1 \leq \gamma \leq \delta_2$ , is fixed, the number of linearly independent equations in (4) does not depend on  $\gamma$ . Hence there exists a positive integer  $c(\delta_1)$  which does not depend on  $\delta_2$  such that
+The number of linearly independent equations in (4) is equal to the dimension of  $\mathcal{I}^\perp(\delta_1, \delta_2)$ . As  $\delta_2$  tends to infinity, it is equivalent to the number of linearly independent equations in (4) such that  $\delta'_1 \leq \gamma \leq \delta_2$ . When  $\gamma, \delta'_1 \leq \gamma \leq \delta_2$ , is fixed, the number of linearly independent equations in (4) does not depend on  $\gamma$ . Hence there exists a positive integer  $c(\delta_1)$  which does not depend on  $\delta_2$  such that
 
-$$\dim_{\bar{\mathbb{Q}}} \mathcal{S}^\perp(\delta_1, \delta_2) \sim c(\delta_1)\delta_2, \quad \text{as } \delta_2 \text{ tends to infinity.}$$
+$$\dim_{\bar{\mathbb{Q}}} \mathcal{I}^\perp(\delta_1, \delta_2) \sim c(\delta_1)\delta_2, \quad \text{as } \delta_2 \text{ tends to infinity.}$$
 
 Note that a more detailed argument can also be found in [4, Section A.1].  $\square$ 
 
 **Lemma 5.** *For every pair of non-negative integers  $(\delta_1, \delta_2)$ , one has*
 
-$$\dim_{\bar{\mathbb{Q}}} \mathcal{S}^\perp(2\delta_1, \delta_2) \leq 2^{m^2} \dim_{\bar{\mathbb{Q}}} \mathcal{S}^\perp(\delta_1, \delta_2).$$
+$$\dim_{\bar{\mathbb{Q}}} \mathcal{I}^\perp(2\delta_1, \delta_2) \leq 2^{m^2} \dim_{\bar{\mathbb{Q}}} \mathcal{I}^\perp(\delta_1, \delta_2).$$
 
 **Proof.** Every  $P \in \bar{\mathbb{Q}}[Y, z]_{2\delta_1, \delta_2}$  can be decomposed as
 
 $$P(Y, z) = \sum_{\ell=1}^{2^{m^2}} e_\ell(Y)^{\delta_1} P_\ell(Y, z), \quad (5)$$
 
-where we let  $e_1(Y), \dots, e_{2^{m^2}}(Y)$  denote the  $2^{m^2}$  distinct monomials of degree at most 1 in each  $y_{i,j}$ , and where the polynomials  $P_\ell(Y, z)$  all belong to  $\bar{\mathbb{Q}}[Y, z]_{\delta_1, \delta_2}$ . If each polynomial  $P_\ell$  belongs to  $\mathcal{S}(\delta_1, \delta_2)$  then  $P \in \mathcal{S}(2\delta_1, \delta_2)$ . Hence, the decomposition (5) defines a linear map
+where we let  $e_1(Y), \dots, e_{2^{m^2}}(Y)$  denote the  $2^{m^2}$  distinct monomials of degree at most 1 in each  $y_{i,j}$ , and where the polynomials  $P_\ell(Y, z)$  all belong to  $\bar{\mathbb{Q}}[Y, z]_{\delta_1, \delta_2}$ . If each polynomial  $P_\ell$  belongs to  $\mathcal{I}(\delta_1, \delta_2)$  then  $P \in \mathcal{I}(2\delta_1, \delta_2)$ . Hence, the decomposition (5) defines a linear map
 
-$$\left( \bar{\mathbb{Q}}[Y, z]_{\delta_1, \delta_2} / \mathcal{S}(\delta_1, \delta_2) \right)^{2^{m^2}} \longrightarrow \bar{\mathbb{Q}}[Y, z]_{2\delta_1, \delta_2} / \mathcal{S}(2\delta_1, \delta_2)$$
+$$\left( \bar{\mathbb{Q}}[Y, z]_{\delta_1, \delta_2} / \mathcal{I}(\delta_1, \delta_2) \right)^{2^{m^2}} \longrightarrow \bar{\mathbb{Q}}[Y, z]_{2\delta_1, \delta_2} / \mathcal{I}(2\delta_1, \delta_2)$$
 
 that is surjective. The result follows.  $\square$ 
 
@@ -182,13 +180,13 @@ In this section, we show how Hilbert's Nullstellensatz allows us to ensure the e
 
 We first prove the following lemma.
 
-**Lemma 6.** *The set  $\mathcal{S}$  is a radical ideal of  $\bar{\mathbb{Q}}(z)[Y]$ .*
+**Lemma 6.** *The set  $\mathcal{I}$  is a radical ideal of  $\bar{\mathbb{Q}}(z)[Y]$ .*
 
-**Proof.** Checking that  $\mathcal{S}$  is an ideal of  $\bar{\mathbb{Q}}(z)[Y]$  is not difficult. If  $P_1, P_2 \in \mathcal{S}$ , then  $P_1 + P_2$  vanishes at  $(A_k(\alpha), \alpha^{q^k})$  for all  $k \gg 1$  and hence  $P_1 + P_2 \in \mathcal{S}$ . Now let  $P_1 \in \mathcal{S}$  and  $P_2 \in \bar{\mathbb{Q}}(z)[Y]$ . On the one hand,  $P_1(A_k(\alpha), \alpha^{q^k}) = 0$  for all  $k \gg 1$  and  $P_2(Y, z)$  is well-defined at  $(A_k(\alpha), \alpha^{q^k})$  for  $k \gg 1$ . We deduce that
+**Proof.** Checking that  $\mathcal{I}$  is an ideal of  $\bar{\mathbb{Q}}(z)[Y]$  is not difficult. If  $P_1, P_2 \in \mathcal{I}$ , then  $P_1 + P_2$  vanishes at  $(A_k(\alpha), \alpha^{q^k})$  for all  $k \gg 1$  and hence  $P_1 + P_2 \in \mathcal{I}$ . Now let  $P_1 \in \mathcal{I}$  and  $P_2 \in \bar{\mathbb{Q}}(z)[Y]$ . On the one hand,  $P_1(A_k(\alpha), \alpha^{q^k}) = 0$  for all  $k \gg 1$  and  $P_2(Y, z)$  is well-defined at  $(A_k(\alpha), \alpha^{q^k})$  for  $k \gg 1$ . We deduce that
 
 $$P_1(A_k(\alpha), \alpha^{q^k}) P_2(A_k(\alpha), \alpha^{q^k}) = 0 \quad \forall k \gg 1.$$
 
-Hence  $P_1 P_2 \in \mathcal{S}$ . Let  $P \in \bar{\mathbb{Q}}(z)[Y]$  be such that  $P^r \in \mathcal{S}$  for some  $r$ . If  $k$  is a non-negative integer such that  $P(A_k(\alpha), \alpha^{q^k})^r = 0$ , then  $P(A_k(\alpha), \alpha^{q^k}) = 0$ . Hence  $P \in \mathcal{S}$  and  $\mathcal{S}$  is a radical ideal.  $\square$ 
+Hence  $P_1 P_2 \in \mathcal{I}$ . Let  $P \in \bar{\mathbb{Q}}(z)[Y]$  be such that  $P^r \in \mathcal{I}$  for some  $r$ . If  $k$  is a non-negative integer such that  $P(A_k(\alpha), \alpha^{q^k})^r = 0$ , then  $P(A_k(\alpha), \alpha^{q^k}) = 0$ . Hence  $P \in \mathcal{I}$  and  $\mathcal{I}$  is a radical ideal.  $\square$ 
 
 Throughout this article, we let  $\mathbb{A} \subset \bigcup_{d \geq 1} \bar{\mathbb{Q}}((z^{1/d}))$  denote the algebraic closure of  $\bar{\mathbb{Q}}(z)$  in the field of Puiseux series. By the Newton–Puiseux Theorem,  $\mathbb{A}$  is algebraically closed.
 
@@ -252,7 +250,7 @@ $$F(I_m, \alpha) = \sum_{i=1}^m \tau_i f_i(\alpha) = L(\mathbf{f}(\alpha)) = 0. 
 
 **Remark 11.** We have  $F(\mathbf{Y}, z) \in \bar{\mathbb{Q}}[\mathbf{Y}, \mathbf{f}(z)] \subset \bar{\mathbb{Q}}\{z\}[\mathbf{Y}]$ . Also,  $F(\mathbf{Y}, z)$  can be seen as an element of  $\bar{\mathbb{Q}}[\mathbf{Y}][z]$ , as we will sometimes do in what follows.
 
-### 2.3.1. Iterated relations
+2.3.1. *Iterated relations*
 
 For every  $k \geq 0$ , Equality (2) implies the following equality in  $\mathbb{A}[\mathbf{Y}]$ :
 
@@ -262,7 +260,7 @@ The point  $\alpha$  being regular with respect to (1), we deduce from (6) that
 
 $$F(A_k(\alpha), \alpha^{q^k}) = 0, \quad \forall k \geq 0. \quad (8)$$
 
-### 2.3.2. The matrices $\Theta_k(z)$
+2.3.2. *The matrices  $\Theta_k(z)$* 
 
 From now on, we fix a relation matrix  $\boldsymbol{\phi}(z)$  and a non-negative integer  $k_0$  such that the properties of Lemma 10 hold for all  $k \geq k_0$ . Set
 
@@ -324,37 +322,37 @@ For  $k \geq k_0$ , replacing  $k$  by  $k - k_0$  in the previous equality, we 
 
 $$P(A_{k_0}(\alpha) \phi(\alpha^{q^{k_0}})^{-1} \phi(z) A_{k-k_0}(z), z^{q^{k-k_0}}) = 0.$$
 
-Let  $p$  be as in the lemma and let us consider the three  $\overline{\mathbb{Q}}$ -linear maps:
+Let  $p$  be as in the lemma and let us consider the three  $\bar{\mathbb{Q}}$ -linear maps:
 
 $$\begin{aligned}
  & \left\{ (\mathcal{I}^\perp(\delta_1, \delta_2))^{\delta_1+1} \right. \\
  & \quad \left. (P_0(\mathbf{Y}, z), \dots, P_{\delta_1}(\mathbf{Y}, z)) \right. \\
  & \quad \left. \downarrow \right. \\
- & \left\{ \overline{\mathbb{Q}}[\mathbf{Y}]_{2\delta_1}[z] \right. \\
+ & \left\{ \bar{\mathbb{Q}}[\mathbf{Y}]_{2\delta_1} \llbracket z \rrbracket \right. \\
  & \quad \left. E(\mathbf{Y}, z) := \sum_{j=0}^{\delta_1} P_j(\mathbf{Y}, z) F(\mathbf{Y}, z)^j \right. \\
  & \quad \left. \downarrow \right. \\
- & \quad \left\{ \overline{\mathbb{Q}}[\mathbf{Y}, z]_{2\delta_1, p-1} \right. \\
+ & \left\{ \bar{\mathbb{Q}}[\mathbf{Y}, z]_{2\delta_1, p-1} \right. \\
  & \quad \left. E_p(\mathbf{Y}, z) \right. \\
  & \quad \left. \downarrow \right. \\
- & \quad \left\{ \overline{\mathbb{Q}}[\mathbf{Y}, z]_{2\delta_1, p-1} / \mathcal{J}(2\delta_1, p-1) \right. \\
+ & \left\{ \bar{\mathbb{Q}}[\mathbf{Y}, z]_{2\delta_1, p-1} / \mathcal{J}(2\delta_1, p-1) \right. \\
  & \quad \left. E_p(\mathbf{Y}, z) \bmod \mathcal{J}(2\delta_1, p-1) \right.
  \end{aligned}$$
 
-Note that these maps are well-defined. By Lemma 4, the dimension of the  $\overline{\mathbb{Q}}$ -vector space  $\mathcal{I}^\perp(\delta_1, \delta_2)$  is at least equal to  $\frac{c_1(\delta_1)}{2} \delta_2$ , assuming that  $\delta_2$  is large enough. It follows that
+Note that these maps are well-defined. By Lemma 4, the dimension of the  $\bar{\mathbb{Q}}$ -vector space  $\mathcal{I}^\perp(\delta_1, \delta_2)$  is at least equal to  $\frac{c_1(\delta_1)}{2} \delta_2$ , assuming that  $\delta_2$  is large enough. It follows that
 
-$$\dim_{\overline{\mathbb{Q}}} \left( (\mathcal{I}^\perp(\delta_1, \delta_2))^{\delta_1+1} \right) \geq \frac{c_1(\delta_1)}{2} (\delta_1 + 1) \delta_2. \quad (13)$$
+$$\dim_{\bar{\mathbb{Q}}} \left( (\mathcal{I}^\perp(\delta_1, \delta_2))^{\delta_1+1} \right) \geq \frac{c_1(\delta_1)}{2} (\delta_1 + 1) \delta_2. \quad (13)$$
 
 For every pair of non-negative integers  $(u, v)$ , set
 
-$$\overline{\mathcal{J}}(u, v) := \overline{\mathbb{Q}}[\mathbf{Y}, z]_{u, v} / \mathcal{J}(u, v).$$
+$$\bar{\mathcal{J}}(u, v) := \bar{\mathbb{Q}}[\mathbf{Y}, z]_{u, v} / \mathcal{J}(u, v).$$
 
 Since  $\mathcal{J}(\delta_1, \delta_2)$  and  $\mathcal{I}(\delta_1, \delta_2)$  have same dimension, Lemma 5 implies that
 
-$$\dim_{\overline{\mathbb{Q}}} \overline{\mathcal{J}}(2\delta_1, p-1) \leq 2^{m^2} \dim_{\overline{\mathbb{Q}}} \overline{\mathcal{J}}(\delta_1, p-1).$$
+$$\dim_{\bar{\mathbb{Q}}} \bar{\mathcal{J}}(2\delta_1, p-1) \leq 2^{m^2} \dim_{\bar{\mathbb{Q}}} \bar{\mathcal{J}}(\delta_1, p-1).$$
 
 Now, if  $\delta_2$  is sufficiently large, Lemma 4 ensures that
 
-$$\dim_{\overline{\mathbb{Q}}} \overline{\mathcal{J}}(\delta_1, p-1) \leq 2c_1(\delta_1)p.$$
+$$\dim_{\bar{\mathbb{Q}}} \bar{\mathcal{J}}(\delta_1, p-1) \leq 2c_1(\delta_1)p.$$
 
 On the other hand, the choice of  $p$  ensures that
 
@@ -362,17 +360,17 @@ $$2^{m^2} (2c_1(\delta_1)p) < \frac{c_1(\delta_1)}{2} (\delta_1 + 1) \delta_2$$
 
 and (13) implies that
 
-$$\dim_{\overline{\mathbb{Q}}} \left( (\mathcal{I}^\perp(\delta_1, \delta_2))^{\delta_1+1} \right) > \dim_{\overline{\mathbb{Q}}} \left( \overline{\mathbb{Q}}[\mathbf{Y}, z]_{2\delta_1, p-1} / \mathcal{J}(2\delta_1, p-1) \right).$$
+$$\dim_{\bar{\mathbb{Q}}} \left( (\mathcal{I}^\perp(\delta_1, \delta_2))^{\delta_1+1} \right) > \dim_{\bar{\mathbb{Q}}} \left( \bar{\mathbb{Q}}[\mathbf{Y}, z]_{2\delta_1, p-1} / \mathcal{J}(2\delta_1, p-1) \right).$$
 
-Hence the  $\overline{\mathbb{Q}}$ -linear map defined by
+Hence the  $\bar{\mathbb{Q}}$ -linear map defined by
 
 $$(P_0(\mathbf{Y}, z), \dots, P_{\delta_1}(\mathbf{Y}, z)) \longmapsto E_p(\mathbf{Y}, z) \bmod \mathcal{J}(2\delta_1, p-1)$$
 
 has a non-trivial kernel. We deduce the existence of polynomials  $P_0, \dots, P_{\delta_1}$  in  $\mathcal{I}^\perp(\delta_1, \delta_2)$ , not all zero, such that  $E_p \in \mathcal{J}(2\delta_1, p-1)$ . By (12), we obtain that  $E_p(\mathbf{\Theta}_k(z), z^{q^{k-k_0}}) = 0$  for all  $k \geq k_0$ . This ends the proof.  $\square$ 
 
-Let  $E \in \overline{\mathbb{Q}}[\mathbf{Y}][z]$  be a formal power series satisfying the properties of Lemma 14 and let  $v_0$  be the smallest index such that the polynomial  $P_{v_0}$  is non-zero. Then the formal power series
+Let  $E \in \bar{\mathbb{Q}}[\mathbf{Y}] \llbracket z \rrbracket$  be a formal power series satisfying the properties of Lemma 14 and let  $v_0$  be the smallest index such that the polynomial  $P_{v_0}$  is non-zero. Then the formal power series
 
-$$\mathcal{E}(\mathbf{Y}, z) := \sum_{j \geq v_0} P_j(\mathbf{Y}, z) F(\mathbf{Y}, z)^{j-v_0} \in \overline{\mathbb{Q}}[\mathbf{Y}][z]$$
+$$\mathcal{E}(\mathbf{Y}, z) := \sum_{j \geq v_0} P_j(\mathbf{Y}, z) F(\mathbf{Y}, z)^{j-v_0} \in \bar{\mathbb{Q}}[\mathbf{Y}] \llbracket z \rrbracket$$
 
 is the auxiliary function that we were looking for. Note that we have
 

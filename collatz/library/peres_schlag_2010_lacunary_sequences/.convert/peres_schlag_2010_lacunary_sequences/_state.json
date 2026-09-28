@@ -12,18 +12,18 @@
   "source": {
     "name": "peres_schlag_2010_lacunary_sequences.pdf",
     "size": 159080,
-    "mtime_ns": 1790154592753374355,
+    "mtime_ns": 1790582607585485726,
     "pages": 9,
     "sha256": "f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a1a77ab44b616ec04d5662d260609ab550dd814847e4aef4feba539dd75bab44",
+      "stamp": "fb14a9357155c8c9e4592bdce287ecc9500d2ef1a558bb961d2a183131159cee",
       "sha256": "6a0395b6b69d7e16db7c120b36fe3f73f9fb01865651ecdd2354080d5fc8ba98"
     },
     "tex": {
-      "stamp": "816e73ce2d77014a0d28d84032e7e73857eff1d64f26d95af6de6c5c6c2465bb",
+      "stamp": "99870c86868689f7a8b84c0e332e7008536fa453603a04c5345485323c3e5b8e",
       "sha256": "1fef25c2b666279eee67f32ccc3aa6db32d4e9363c85825f3ac2f0d570c05097"
     }
   },

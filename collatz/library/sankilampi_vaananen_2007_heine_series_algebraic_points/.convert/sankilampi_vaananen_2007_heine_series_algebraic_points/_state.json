@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:18:23.368582Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:29:24.391859Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "e449f84c19305fcffc9a0015a883012de8c757465991c9a0f3ff6dfcc91d398a",
+  "seed_sha256": "f62a24bd392b776f265f2d940d557d6b7caef2c0d37f5a959aa4c51dde78e7e5",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "sankilampi_vaananen_2007_heine_series_algebraic_points.pdf",
     "size": 185685,
-    "mtime_ns": 1790154592768904860,
+    "mtime_ns": 1790582607628500513,
     "pages": 13,
     "sha256": "42d303d8aeaea372aa5e05a51f99e463ee90a561d9a85bb7d700b0168ee25ffa",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:29:24.391859Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 44.985,
+      "pages": 13,
+      "chars": 23289,
+      "sha256": "24b422b0b36a8f4680e5e9571253b51c04370fa34934e8abb514a018f777e679",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.7870982986767486,
+      "tokens": 4187
     },
     "marker": {
       "timestamp": "2026-09-23T11:18:23.368582Z",
@@ -53,7 +53,7 @@
       "chars": 23726,
       "sha256": "99050a6eb72b373ccb383a1fc763cd080b779e520bc8bb19f55140afd381cf40",
       "notes": null,
-      "similarity": 0.7796255378532387,
+      "similarity": 0.780039548679772,
       "tokens": 4211
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:14:36.411384Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:28:37.509736Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 35.085,
+      "seconds": 42.124,
       "pages": 13,
       "chars": 24145,
-      "sha256": "e449f84c19305fcffc9a0015a883012de8c757465991c9a0f3ff6dfcc91d398a",
+      "sha256": "f62a24bd392b776f265f2d940d557d6b7caef2c0d37f5a959aa4c51dde78e7e5",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 4539
+      "tokens": 4537
     },
     "markitdown": {
       "timestamp": null,

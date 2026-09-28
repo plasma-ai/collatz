@@ -12,18 +12,18 @@
   "source": {
     "name": "lagarias_2003_annotated_bibliography_1.pdf",
     "size": 590093,
-    "mtime_ns": 1790154592689894369,
+    "mtime_ns": 1790582607407517417,
     "pages": 74,
     "sha256": "99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "e98cda26b46e32212e355dcdec81378fb7e3d3e972d629802601711efdb38dda",
+      "stamp": "6af10faebbe47602a97b39780fbadf940e46239c6940af8f3cc5a781f913f03f",
       "sha256": "a1764eb29b4af8d537a8cfc8ce25fa6d66b812f7dd5e9d3e5daf7ec3bfa0ef2a"
     },
     "tex": {
-      "stamp": "60cb8ddd04bbadbc001b81b2df220f365fd5ee4b75e1a35e87d1e34364bb8533",
+      "stamp": "ead79190ae7c024fe31b69ea118f325efdaa9292ba60f1adab13b328a2806d81",
       "sha256": "07dbaf7c7648075a55666bdb60ef3f7cc708b4e7adecebc1382a42907090b5bc"
     }
   },

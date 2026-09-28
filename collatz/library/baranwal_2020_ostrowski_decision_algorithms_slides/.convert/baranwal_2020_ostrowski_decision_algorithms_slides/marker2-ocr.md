@@ -147,13 +147,13 @@ $$\alpha = 2 - \sqrt{3} = [0; 3, \overline{1, 2}]$$
 
 $$(q_i)_{i \geq 0} = 1, 3, 4, 11, 15, 41, \dots$$
 
-$$\cdot [1010]_\alpha = 7$$
+- $[1010]_\alpha = 7$
 
-$$\cdot [100]_\alpha = 3$$
+- $[100]_\alpha = 3$
 
-$$\cdot [1000]_\alpha = 11$$
+- $[1000]_\alpha = 11$
 
-$$\cdot [110]_\alpha = 7$$
+- $[110]_\alpha = 7$
 
 # PRELIMINARIES
 
@@ -275,6 +275,8 @@ $$z = z_{b-1} \cdots z_0,$$
 
 $$w_i = z_i - (x_i + y_i) \text{ for } 0 \leq i < b.$$
 
+Figure 2: Base- $k$  adder automaton.
+
 - • Transition  $r \rightarrow s$   
   is of the form  $-rk + s$ .
 - • Example:  
@@ -390,7 +392,7 @@ $$w_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.$$
 
 Since  $w_{i-1} = z_{i-1} - (x_{i-1} + y_{i-1})$ , we have that  $w_{i-1} \leq d_i$ .
 
-- • For  $s = 1$ , we have
+- For  $s = 1$ , we have
 
 $$w_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.$$
 
@@ -428,7 +430,7 @@ $$r + sd_i - 1 \leq w_{i-1} \leq r + sd_i + 1.$$
 
 For the lower bound:
 
-$$\begin{aligned} w_{i-1}q_{i-1} &\geq rq_{i-1} + sq_i - q_{i-1} + 1 \\ &\geq rq_{i-1} +1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1 \\ &\geq (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1 \\ \implies w_{i-1} &\geq r + sd_i - 1. \end{aligned}$$
+$$\begin{aligned} w_{i-1}q_{i-1} &\geq rq_{i-1} + sq_i - q_{i-1} + 1 \\ &\geq rq_{i-1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1 \\ &\geq (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1 \\ \implies w_{i-1} &\geq r + sd_i - 1. \end{aligned}$$
 
 Therefore, we have the following bounds on  $w_{i-1}$ .
 
@@ -438,9 +440,7 @@ Hence, all **transitions** are of the form  $r + sd_i - t$  for  $t \in \{-1, 0,
 
 Consider transition  $r + sd_i - t$  from state  $(r, s)$ . Separate out the immediate next transition, we have that
 
-$$\sum_{0 \leq j < i-1} q_j w_j + w_{i-1} q_{i-1} = r q_{i-1} + s q_i$$
-
-$$\begin{aligned} \sum_{0 \leq j < i-1} q_j w_j &= r q_{i-1} + s q_i - (r + sd_i - t) q_{i-1} \\ &= s(d_i q_{i-1} + q_{i-2}) - (sd_i - t) q_{i-1} \\ &= s q_{i-2} + t q_{i-1}. \end{aligned}$$
+$$\begin{aligned} \sum_{0 \leq j < i-1} q_j w_j + w_{i-1} q_{i-1} &= r q_{i-1} + s q_i \\ \sum_{0 \leq j < i-1} q_j w_j &= r q_{i-1} + s q_i - (r + sd_i - t) q_{i-1} \\ &= s(d_i q_{i-1} + q_{i-2}) - (sd_i - t) q_{i-1} \\ &= s q_{i-2} + t q_{i-1}. \end{aligned}$$
 
 Consider transition  $r + sd_i - t$  from state  $(r, s)$ . Separate out the immediate next transition, we have that
 
@@ -541,7 +541,7 @@ where  $[d_0, d_1, d_2, \dots]$  is the continued fraction expansion of  $\alpha
 
 Rampersad et al. (2018).
 
-- • Constructed infinite balanced words  $\mathbf{x}_k$  over  $\Sigma_k$  for  $3 \leq k \leq 10$  using  $\mathbf{c}_\alpha$  and a characterization by Hubert.
+- • Constructed infinite balanced words  $\mathbf{x}_k$  over  $\Sigma_k$  for  $3 \leq k \leq 10$  using  $\mathbf{c}_\alpha$  and a characaracterization by Hubert.
 - • Computed  $E(\mathbf{x}_3)$  and  $E(\mathbf{x}_4)$ .
 - • Proved that  $\mathbf{x}_3, \mathbf{x}_4$  achieve the **minimum possible repetition**.
 
@@ -587,7 +587,7 @@ The words  $x_k$  are Ostrowski-automatic. To determine the critical exponent:
 - • Construct a DFAO producing  $x_k$ .
 - • Assert with first-order predicates that the maximum possible exponent of a factor in  $x_k$  is  $(k - 2)/(k - 3)$ .
 
-## Observation
+### Observation
 
 The DFAO are small in size if we do everything in LSD-first notation.
 
@@ -666,7 +666,7 @@ Factors achieving the critical exponent.
 
 ## Examples
 
-- • The word **000101010** is rich – contains 8 distinct nonempty palindromes: 0, 00, 000, 1, 010, 101, 11, 0110.
+- • The word **00010110** is rich – contains 8 distinct nonempty palindromes: 0, 00, 000, 1, 010, 101, 11, 0110.
 - • The word **00101100** is not rich – only 7 distinct palindromes.
 
 ## Problem
@@ -774,7 +774,7 @@ The word **r** might be **Pell-automatic**.
 
 ---
 
-- • We construct the DFAO producing the word  $r$  using the `L*` algorithm by Dana Angluin (1987).
+- • We construct the DFAO producing the word  $r$  using the `L*algorithm` by Dana Angluin (1987).
 - • An induction based proof verifies that this DFAO produces the same word as  $\tau(\phi^\omega(0))$ .
 
 # CONSTRUCTING THE DFAO
@@ -786,7 +786,7 @@ Figure 4: Automaton for the infinite word  $r$ .
 
 # FUNDAMENTAL PREDICATES
 
-Length- $n$  factors of  $\mathbf{R}$  starting at indices  $i$  and  $j$  are equal.
+Length- $n$  factors of  $\mathbf{R}$  startining at indices  $i$  and  $j$  are equal.
 
 **FactorEq**( $i, j, n$ )
 
@@ -900,9 +900,11 @@ Compute the critical exponent as the limit of a monotonic expression for exponen
 
 ## Computing the critical exponent
 
+First, compute periods  $p$  such that the word  $r$  has factors with period  $p$  and exponent  $> 5/2$ .
+
 ### HighPowerPeriods( $p$ )
 
-$$(p \geq 1) \wedge (\exists i \forall j (2j \leq 3p) \implies R[i + j] = R[i + j + p]).$$
+$$(p \geq 1) \wedge (\exists i \forall j (2j \leq 3p) \implies R[i+j] = R[i+j+p]).$$
 
 Figure 6: Automaton for the predicate HighPowerPeriods.
 
@@ -932,7 +934,7 @@ Compute pairs  $(n, p)$  where  $p$  satisfies **HighPowerPeriods** and  $n + p$
 
 $$(\forall m \text{ MaximalReps}(m, p) \implies m \leq n).$$
 
-Figure 7: Automaton for the predicate **HighestPowers**.
+Figure 7: Automaton for the predicate HighestPowers.
 
 Figure 7: Automaton for the predicate **HighestPowers**.
 
@@ -953,7 +955,7 @@ Substituting  $m = 2k - 1$  in case 1, and  $m = 2k$  in case 2, we notice that 
 
 Substituting  $m = 2k - 1$  in case 1, and  $m = 2k$  in case 2, we notice that the expressions for the exponent coincide:
 
-$$\begin{aligned} e &= \frac{P_{m+2} + P_{m+1} + P_m - 1}{P_{m+1} + P_m} \\ &= 2 + \frac{P_{m+1} - 1}{P_{m+1} + P_m}. \end{aligned}$$
+$$\begin{aligned}e &= \frac{P_{m+2} + P_{m+1} + P_m - 1}{P_{m+1} + P_m} \\ &= 2 + \frac{P_{m+1} - 1}{P_{m+1} + P_m}.\end{aligned}$$
 
 Substituting  $m = 2k - 1$  in case 1, and  $m = 2k$  in case 2, we notice that the expressions for the exponent coincide:
 
@@ -1012,15 +1014,21 @@ Fibonacci automaton producing the word.
 
 Figure 8: DFAO computing the infinite word  $w$  avoiding antisquares.
 
+# ABSENCE OF ANTISQUARES
+
 The word **w** does not contain antisquares other than 01 and 10.
 
 **AntisqLengths( $p$ )**
 
-The word **w** does not contain antisquares other than 01 and 10.
+# ABSENCE OF ANTISQUARES
+
+The word  $w$  does not contain antisquares other than 01 and 10.
 
 **AntisqLengths( $p$ )**
 
 - • AntisqLengths accepts only 1 as the input
+
+# ABSENCE OF ANTISQUARES
 
 The word  $w$  does not contain antisquares other than 01 and 10.
 

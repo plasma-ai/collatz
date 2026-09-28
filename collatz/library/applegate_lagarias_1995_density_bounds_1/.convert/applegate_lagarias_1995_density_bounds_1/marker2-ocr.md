@@ -94,7 +94,7 @@ Thus, following [7], we study the smaller tree  $\mathcal{T}^*(a)$  resulting by
 
 $$(2.2) \quad (T^*)^{-1}(n) = \begin{cases} \{2n\} & \text{if } n \equiv 1, 4, 5, \text{ or } 7 \pmod{9}, \\ \{2n, \frac{2n-1}{3}\} & \text{if } n \equiv 2 \text{ or } 8 \pmod{9}. \end{cases}$$
 
-Let  $\mathcal{T}_k^*(a)$  denote the depth- $k$  subtree of  $\mathcal{T}(a)$ ; see Figure 2.1 (next page) and  $\mathcal{T}_5^*(4)$  and  $\mathcal{T}_5^*(4)$ .
+Let  $\mathcal{T}_k^*(a)$  denote the depth- $k$  subtree of  $\mathcal{T}(a)$ ; see Figure 2.1 (next page) and  $\mathcal{T}_5^*(4)$ .
 
 We next assign *weights* to nodes and edges of the tree which keep track of  $3x + 1$  iterates (mod 2). An edge connecting  $2n$  and  $n$  is assigned weight 0, while one connecting  $\frac{2n-1}{3}$  and  $n$  is assigned weight 1. Each node of a tree (except the root) is then assigned weight equal to the sum of the weights of the edges connecting it to the root node. Thus a leaf  $l$  of  $\mathcal{T}_k^*(a)$  is assigned
 
@@ -313,7 +313,7 @@ TABLE 2.3. Normalized extreme values
 
 The data support Conjecture C, and even suggest the following stronger conjecture.
 
-**Conjecture C'.** *There are positive constants  $C^+$  and  $C^-$  such that*
+**Conjecture C'.** There are positive constants  $C^+$  and  $C^-$  such that
 
 $$C^- \left( \frac{4}{3} \right)^k \leq N^-(k) < N^+(k) \leq C^+ \left( \frac{4}{3} \right)^k$$
 
@@ -339,7 +339,7 @@ for  $0 \leq i \leq k$ , and
 
 $$mw_k(a) = \begin{cases} mw_{k-1}(2a) & \text{if } a \equiv 1, 4, 5, \text{ or } 7 \pmod{9}, \\ \max \{ mw_{k-1}(2a), mw_{k-1} \left( \frac{2a-1}{3} \right) + 1 \} & \text{if } a \equiv 2 \text{ or } 8 \pmod{9}, \end{cases}$$
 
-all clones of depth  $k$  can be identified. In addition,  $w_k^*(\cdot)$  and  $mw_k(\cdot)$  are computed in  $O(kR(k))$  operations from a hash table containing  $w_{k-1}^*(\cdot)$  and
+all clones of depth  $k$  can be identified. In addition,  $w_k^*(\cdot)$  and  $mw_k(\cdot)$  are computed in  $O(kR(k))$  operations from a hash table containing  $w_{k-1}^*(\cdot)$  and $mw_k(\cdot)$  for all clones of depth  $k - 1$ . In the actual computation, memory was exhausted by the hash table at  $k = 21$ , so  $w_l^*(\cdot)$  and  $mw_l(\cdot)$  for clones of depth  $l \geq 21$  were recomputed as needed.
 
 TABLE 2.4.  $R_l^k$ -values
 
@@ -369,8 +369,6 @@ TABLE 2.4.  $R_l^k$ -values
 | 22  | 1778360              | 1.923498                                        | 0 0 0 0 0 0 0 0 968 19569 115251 310107 442990<br>406347 270156 137515 54417 16579 3782 611 65 3     |
 | 23  | 3379372              | 1.922483                                        | 0 0 0 0 0 0 0 0 90 8687 86967 358136 717450 838789<br>673955 407052 191781 70974 20356 4391 673 68 3 |
 
- $mw_k(\cdot)$  for all clones of depth  $k - 1$ . In the actual computation, memory was exhausted by the hash table at  $k = 21$ , so  $w_l^*(\cdot)$  and  $mw_l(\cdot)$  for clones of depth  $l \geq 21$  were recomputed as needed.
-
 The quantity  $R(k)$  grows at a somewhat slower exponential growth rate than  $2 \cdot 3^k$ , which makes the computation feasible up to  $k = 30$ . By analogy with a branching process model in Lagarias and Weiss [7] one expects that there is a constant  $\theta$  such that  $R(k) = \theta^{k(1+o(1))}$  as  $k \rightarrow \infty$ , and empirically we estimate  $1.87 < \theta < 1.92$ . Here, the lower bound 1.87 comes from  $R(k)^{1/(k+1)}$ , which is monotonically increasing for  $8 \leq k \leq 28$ . Observe also that  $R_l^k = 0$  for small values of  $l$ , which occurs because branching of the tree is unavoidable. By analogy with branching process models, one expects that there exists a positive constant  $\phi$  such that  $R_l^k = 0$  for  $l < (\phi + o(1))k$  and  $R_l^k > 0$  for  $(\phi + o(1))k \leq l \leq k$ , as  $k \rightarrow \infty$ .
 
 3. LARGE DEVIATION ESTIMATES: LOWER BOUNDS AND UPPER BOUNDSWe use minorant vectors to get lower bounds for  $\gamma$  in (1.3), as follows. For any constant  $\alpha \in (0, 1]$ , set
@@ -389,7 +387,7 @@ where
 
 $$(3.2) \quad \gamma = \frac{1}{\log 2 - \alpha \log 3} \liminf_{j \rightarrow \infty} \frac{1}{j} (\log N_j^*(a; \alpha)).$$
 
-We next use the minorant vector  $\mathbf{w}^-(k)$  to obtain an asymptotic lower bound for  $N_j^*(a; \alpha)$ . Form a *minorizing tree*  $\mathcal{T}_k^-$  consisting of  $N^-(k)$  leaves of depth one, with exactly  $w_i^-(k)$  of these leaves having edges assigned the weight  $i$ , for  $0 \leq i \leq k$ . Now, for all  $j \geq 1$ , recursively construct the *concatenated minorizing tree*<sup>1</sup>  $\mathcal{T}_k^-(j)$  by setting  $\mathcal{T}_k^-(1) = \mathcal{T}_k^-$  with root node labelled 1 and then forming  $\mathcal{T}_k^-(j)$  from  $\mathcal{T}_k^-(j-1)$  by attaching copies of the tree  $\mathcal{T}_k^-$  to each leaf of  $\mathcal{T}_k^-(j-1)$ . Each leaf of  $\mathcal{T}_k^-(j)$  is assigned a weight consisting of the sum of edge weights from it to the root node. Let
+We next use the minorant vector  $\mathbf{w}^-(k)$  to obtain an asymptotic lower bound for  $N_j^*(a; \alpha)$ . Form a *minorizing tree*  $\mathcal{T}_k^-$  consisting of  $N^-(k)$  leaves of depth one, with exactly  $w_i^-(k)$  of these leaves having edges assigned the weight  $i$ , for  $0 \leq i \leq k$ . Now, for all  $j \geq 1$ , recursively construct the *concatenated minorizing tree*[^1]  $\mathcal{T}_k^-(j)$  by setting  $\mathcal{T}_k^-(1) = \mathcal{T}_k^-$  with root node labelled 1 and then forming  $\mathcal{T}_k^-(j)$  from  $\mathcal{T}_k^-(j-1)$  by attaching copies of the tree  $\mathcal{T}_k^-$  to each leaf of  $\mathcal{T}_k^-(j-1)$ . Each leaf of  $\mathcal{T}_k^-(j)$  is assigned a weight consisting of the sum of edge weights from it to the root node. Let
 
 $$(3.3) \quad \mathbf{w}^-(k)^{(*j)} := (x_0^k(j), \dots, x_{jk}^k(j))$$
 
@@ -398,8 +396,6 @@ be a vector counting the number of leaves of  $\mathcal{T}_k^-(j)$  of weight  $
 $$(3.4) \quad \mathbf{w}^-(k)^{(*j)} \text{ minorizes } \mathbf{w}^-(jk).$$
 
 To prove the claim, it suffices to show that  $\mathbf{w}^-(k)^{(*j)}$  minorizes each  $\mathbf{w}_{jk}^*(a)$ . We proceed by induction on  $j$ , it being obviously true for  $j = 1$ . Take any tree  $\mathcal{T}_{jk}(a)$  and view it as a tree  $\mathcal{T}_{(j-1)k}(a)$  with various trees  $\mathcal{T}_k(b)$  attached to its leaves. By the induction hypothesis (3.4), the tree  $\mathcal{T}_k^-(j-1)$  can have its leaves paired with those of  $\mathcal{T}_{(j-1)k}(a)$  in such a way that each leaf of  $\mathcal{T}_k^-(j-1)$  has a weight no larger than the corresponding leaf of  $\mathcal{T}_{(j-1)k}(a)$ , and  $\mathcal{T}_{(j-1)k}(a)$  may have some unpaired leaves left over. Then replace  $\mathcal{T}_{(j-1)k}(a)$  with  $\mathcal{T}_k^-(j-1)$ , and throw away all trees  $\mathcal{T}_k(b)$  attached to the unpaired nodes; the weight vector of the resulting new tree minorizes that of the old tree  $\mathcal{T}_{jk}(a)$ . Next, in the resulting tree, replace each tree  $\mathcal{T}_k(b)$  with the tree  $\mathcal{T}_k^-$ , and the weight vector of the resulting tree minorizes the one before. This final tree is  $\mathcal{T}_k^-(j)$ , hence we have shown that  $\mathbf{w}^-(k)^{(*j)}$  minorizes  $\mathbf{w}_{jk}^*(a)$ , and the induction step follows.
-
-<sup>1</sup>The tree  $\mathcal{T}_k^-(j)$  has depth  $j$ , but we will show that its leaf counts minorize those of any  $3x + 1$  tree of depth  $jk$ , see (3.4).
 
 Now (3.4) yields the lower bound
 
@@ -541,7 +537,7 @@ The cardinality of  $R_\delta(x)$  decreases as  $\delta \rightarrow 0$  and
 
 $$(3.15) \quad \lim_{\delta \rightarrow 0} \frac{\log \#(R_\delta(x))}{\log x} = H\left(\frac{\log 2}{\log 3}\right) \doteq .94995,$$
 
-where  $H(t) = -t \log_2 t - (1-t) \log_2(1-t)$  is the binary entropy function (cf. [6, Theorem D]). Almost all  $\{n : |n| \leq x\}$  satisfy (3.13). We can get an improvement if almost all such  $T^{(k)}(n)$  with  $k = \left\lceil \frac{\log x}{\log 2} \right\rceil$  do not lie in a “bad element” set  $R_\delta(x^\beta)$ , for some fixed  $\delta > 0$ . How many such  $n$  can hit a particular “bad” element  $y$ ? They must lie in the tree of preimages of  $y$ , at height  $j = \frac{\log x}{\log 2}$ , so we need an upper bound for the number of leaves  $l$  in such a tree, at this height, having  $y \approx x^\beta$  and  $l \leq x$ . Such leaves correspond to paths having  $\alpha \geq \frac{1}{2}$  as explained in [7, §2], and we can apply<sup>2</sup> the upper bounds (3.11)–(3.13) to bound the number of such leaves by  $\exp(\chi_k \frac{\log x}{\log 2})$ . Now the number of such “bad elements” as  $\beta \rightarrow \beta_c$  and  $\delta \rightarrow 0$  satisfies
+where  $H(t) = -t \log_2 t - (1-t) \log_2(1-t)$  is the binary entropy function (cf. [6, Theorem D]). Almost all  $\{n : |n| \leq x\}$  satisfy (3.13). We can get an improvement if almost all such  $T^{(k)}(n)$  with  $k = \left\lceil \frac{\log x}{\log 2} \right\rceil$  do not lie in a “bad element” set  $R_\delta(x^\beta)$ , for some fixed  $\delta > 0$ . How many such  $n$  can hit a particular “bad” element  $y$ ? They must lie in the tree of preimages of  $y$ , at height  $j = \frac{\log x}{\log 2}$ , so we need an upper bound for the number of leaves  $l$  in such a tree, at this height, having  $y \approx x^\beta$  and  $l \leq x$ . Such leaves correspond to paths having  $\alpha \geq \frac{1}{2}$  as explained in [7, §2], and we can apply[^2] the upper bounds (3.11)–(3.13) to bound the number of such leaves by  $\exp(\chi_k \frac{\log x}{\log 2})$ . Now the number of such “bad elements” as  $\beta \rightarrow \beta_c$  and  $\delta \rightarrow 0$  satisfies
 
 $$\log \#(R_\delta(x^\beta)) = \left( .94995 \frac{\log 3}{\log 4} + o(1) \right) \log x;$$
 
@@ -561,8 +557,6 @@ The assumption that  $3x + 1$  trees behave like the branching process models of
 
 We are indebted to T. H. Foregger for a critical reading and to a referee for helpful comments.
 
-<sup>2</sup>To get a rigorous bound, one must also count a few extra leaves having  $\alpha < \frac{1}{2}$ , which creep in because  $T^{-1}$  has  $\frac{2x-1}{3}$  instead of  $\frac{2x}{3}$ . However a rigorous variant of (2.5) can be used to show that these leaves make an asymptotically negligible contribution.
-
 BIBLIOGRAPHY
 
 1. 1. D. Applegate and J. C. Lagarias, *Density bounds for the  $3x + 1$  problem. II*, *Krasikov inequalities*, *Math. Comp.* **64** (1995), 427–438.
@@ -578,6 +572,10 @@ BIBLIOGRAPHY
 
 AT&T BELL LABORATORIES, MURRAY HILL, NEW JERSEY 07974
 
-E-mail address, D. Applegate: [david@research.att.com](mailto:david@research.att.com)
+*E-mail address*, D. Applegate: [david@research.att.com](mailto:david@research.att.com)
 
-E-mail address, J. C. Lagarias: [jcl@research.att.com](mailto:jcl@research.att.com)
+*E-mail address*, J. C. Lagarias: [jcl@research.att.com](mailto:jcl@research.att.com)
+
+[^1]: The tree  $\mathcal{T}_k^-(j)$  has depth  $j$ , but we will show that its leaf counts minorize those of any  $3x+1$  tree of depth  $jk$ , see (3.4).
+
+[^2]: To get a rigorous bound, one must also count a few extra leaves having  $\alpha < \frac{1}{2}$ , which creep in because  $T^{-1}$  has  $\frac{2x-1}{3}$  instead of  $\frac{2x}{3}$ . However a rigorous variant of (2.5) can be used to show that these leaves make an asymptotically negligible contribution.

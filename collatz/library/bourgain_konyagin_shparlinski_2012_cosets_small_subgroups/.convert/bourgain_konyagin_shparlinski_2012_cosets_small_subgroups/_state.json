@@ -12,18 +12,18 @@
   "source": {
     "name": "bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf",
     "size": 340204,
-    "mtime_ns": 1790154592554250347,
+    "mtime_ns": 1790582607072323143,
     "pages": 35,
     "sha256": "1d69c93456687f09ed8c479c9e852dbade8fc811e60e2541ecc76fa7e1c3d1c5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "ba89f1fa6fe6000cb909051c1d2946f7264fc3ae71ce47dbb2b2a3ca5137b162",
+      "stamp": "c23c515b033f8f4ae41708cafe6d7ae43c6a2d6ed464120947660992e7456c05",
       "sha256": "40d45af3e87a8829df31df0f1ac448559457ab2bccf8220c33dce43b21eed448"
     },
     "tex": {
-      "stamp": "0b5a051f88fd35e3f4a9a479387172c4446a7e7a516ade6104ac3a16c4dd5b2e",
+      "stamp": "ad229e80b9258c11814f82f5be2d61ba9d6cf0d2f3945a84fa7ddce6013e3069",
       "sha256": "c788192c6fb23765d058dbc3538bbefd4c0857e005f0fbc9a0bde49a2afb5fe8"
     }
   },

@@ -29,27 +29,25 @@ Most of transcendental number theory concerns the study of the algebraic relatio
 
 This project has received funding from the European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation programme under the Grant Agreement No 648132, and from the ANR project De Rerum Natura (ANR-19-CE40-0018).
 
-points of (possibly multivariate) convergent power series with coefficients in  $\overline{\mathbb{Q}}$ . Given some convergent power series  $f_1(\mathbf{z}), \dots, f_m(\mathbf{z}) \in \overline{\mathbb{Q}}\{\mathbf{z}\}$ , where  $\mathbf{z} = (z_1, \dots, z_n)$ , and a point  $\alpha \in \overline{\mathbb{Q}}^n$  where these functions are well-defined, one of the main challenges is then to understand to what extent the algebraic relations between  $f_1(\mathbf{z}), \dots, f_m(\mathbf{z})$  over the field of rational functions  $\overline{\mathbb{Q}}(\mathbf{z})$  govern the algebraic relations over  $\overline{\mathbb{Q}}$  between the complex numbers  $f_1(\alpha), \dots, f_m(\alpha)$ . In particular, a reoccurring theme consists in establishing the equality
+points of (possibly multivariate) convergent power series with coefficients in  $\overline{\mathbb{Q}}$ . Given some convergent power series  $f_1(z), \dots, f_m(z) \in \overline{\mathbb{Q}}\{z\}$ , where  $z = (z_1, \dots, z_n)$ , and a point  $\alpha \in \overline{\mathbb{Q}}^n$  where these functions are well-defined, one of the main challenges is then to understand to what extent the algebraic relations between  $f_1(z), \dots, f_m(z)$  over the field of rational functions  $\overline{\mathbb{Q}}(z)$  govern the algebraic relations over  $\overline{\mathbb{Q}}$  between the complex numbers  $f_1(\alpha), \dots, f_m(\alpha)$ . In particular, a reoccurring theme consists in establishing the equality
 
-$$(1.1) \quad \text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\alpha), \dots, f_m(\alpha)) = \text{tr.deg}_{\overline{\mathbb{Q}}(\mathbf{z})}(f_1(\mathbf{z}), \dots, f_m(\mathbf{z})).$$
+$$(1.1) \quad \text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\alpha), \dots, f_m(\alpha)) = \text{tr.deg}_{\overline{\mathbb{Q}}(z)}(f_1(z), \dots, f_m(z)).$$
 
-Equality (1.1) has been notoriously established in the context of Siegel  $E$ -functions, leading to the famous Siegel-Shidlovskii theorem [58, Chapter 4], and in that of Mahler  $M$ -functions by Ku. Nishioka [49]. More recently (cf. [19, 17, 53, 8, 48]), particular attention has been paid to refining these results, by proving that any homogeneous algebraic relation between the values  $f_1(\alpha), \dots, f_m(\alpha)$  can be obtained as the specialization at  $\alpha$  of a homogeneous algebraic relation between the functions  $f_1(\mathbf{z}), \dots, f_m(\mathbf{z})$ . These refinements are referred to as *lifting's theorems*.
+Equality (1.1) has been notoriously established in the context of Siegel  $E$ -functions, leading to the famous Siegel-Shidlovskii theorem [58, Chapter 4], and in that of Mahler  $M$ -functions by Ku. Nishioka [49]. More recently (cf. [19, 17, 53, 8, 48]), particular attention has been paid to refining these results, by proving that any homogeneous algebraic relation between the values  $f_1(\alpha), \dots, f_m(\alpha)$  can be obtained as the specialization at  $\alpha$  of a homogeneous algebraic relation between the functions  $f_1(z), \dots, f_m(z)$ . These refinements are referred to as *lifting's theorems*.
 
 Let  $n$  be a positive integer,  $T = (t_{i,j})_{1 \leq i,j \leq n}$  be an  $n \times n$  matrix with nonnegative integer coefficients, with which we associate the transformation
 
-$$T\mathbf{z} := (z_1^{t_{1,1}} z_2^{t_{1,2}} \dots z_n^{t_{1,n}}, \dots, z_1^{t_{n,1}} z_2^{t_{n,2}} \dots z_n^{t_{n,n}}),$$
+$$Tz := (z_1^{t_{1,1}} z_2^{t_{1,2}} \dots z_n^{t_{1,n}}, \dots, z_1^{t_{n,1}} z_2^{t_{n,2}} \dots z_n^{t_{n,n}}),$$
 
-and  $f_1(\mathbf{z}), \dots, f_m(\mathbf{z}) \in \overline{\mathbb{Q}}\{\mathbf{z}\}$  be convergent power series satisfying a linear system of functional equations of the form
+and  $f_1(z), \dots, f_m(z) \in \overline{\mathbb{Q}}\{z\}$  be convergent power series satisfying a linear system of functional equations of the form
 
-$$(1.2) \quad \begin{pmatrix} f_1(T\mathbf{z}) \\ \vdots \\ f_m(T\mathbf{z}) \end{pmatrix} = A(\mathbf{z}) \begin{pmatrix} f_1(\mathbf{z}) \\ \vdots \\ f_m(\mathbf{z}) \end{pmatrix},$$
+$$(1.2) \quad \begin{pmatrix} f_1(Tz) \\ \vdots \\ f_m(Tz) \end{pmatrix} = A(z) \begin{pmatrix} f_1(z) \\ \vdots \\ f_m(z) \end{pmatrix},$$
 
-where  $A(\mathbf{z}) \in \text{GL}_m(\overline{\mathbb{Q}}(\mathbf{z}))$ . Then *Mahler's method* aims at studying the algebraic relations over  $\overline{\mathbb{Q}}$  between  $f_1(\alpha), \dots, f_m(\alpha)$  for suitable algebraic points  $\alpha$ . In particular, proving that Equality (1.1) holds true under some reasonable assumptions on  $A(\mathbf{z})$ ,  $T$ , and  $\alpha$  is a problem that has its origin in Mahler's pioneering work [39, 40, 41] in the late 1920s.
+where  $A(z) \in \text{GL}_m(\overline{\mathbb{Q}}(z))$ . Then *Mahler's method* aims at studying the algebraic relations over  $\overline{\mathbb{Q}}$  between  $f_1(\alpha), \dots, f_m(\alpha)$  for suitable algebraic points  $\alpha$ . In particular, proving that Equality (1.1) holds true under some reasonable assumptions on  $A(z)$ ,  $T$ , and  $\alpha$  is a problem that has its origin in Mahler's pioneering work [39, 40, 41] in the late 1920s.
 
-In this paper, we develop a general theory of linear Mahler systems in several variables from the perspective of transcendental number theory, which also includes the possibility of dealing with several systems associated with sufficiently independent matrix transformations. It is condensed in three main results, Theorems 3.3, 3.6, and 3.8, which go far beyond the existing literature. In particular, Theorem 3.3 is a lifting theorem from which we deduce a multivariate extension of Nishoka's theorem (cf. Corollary 3.5): Equality (1.1) holds true for all  $A(\mathbf{z})$  under minimal assumptions on  $T$  and  $\alpha$ . These results also surpass those of two unpublished preprints [10, 11] the authors made available on the arXiv in 2018. The main new feature with respect to these two preprints is that our results apply now without any further restriction on the matrices  $A(\mathbf{z})$ .
+In this paper, we develop a general theory of linear Mahler systems in several variables from the perspective of transcendental number theory, which also includes the possibility of dealing with several systems associated with sufficiently independent matrix transformations. It is condensed in three main results, Theorems 3.3, 3.6, and 3.8, which go far beyond the existing literature. In particular, Theorem 3.3 is a lifting theorem from which we deduce a multivariate extension of Nishoka's theorem (cf. Corollary 3.5): Equality (1.1) holds true for all  $A(z)$  under minimal assumptions on  $T$  and  $\alpha$ . These results also surpass those of two unpublished preprints [10, 11] the authors made available on the arXiv in 2018. The main new feature with respect to these two preprints is that our results apply now without any further restriction on the matrices  $A(z)$ .
 
-In this introduction, we focus on the consequence of the results obtained in the multivariate framework for the univariate framework. In the latter,
-
-we have  $n = 1$ ,  $T = (q)$  for some integer  $q \geq 2$ ,  $Tz = z^q$ , and the power series involved correspond to the so-called  $M_q$ -functions defined by (1.3). Our main result about these functions is Theorem 1.1. In Section 2, we give some applications of Theorem 1.1 to old problems concerning expansions of numbers in multiplicatively independent bases (cf. Theorems 2.2, 2.3, and 2.4). While proving these theorems was our initial objective, it seems to us that the general theory developed in Section 3 to achieve this goal is equally valuable in its own right.
+In this introduction, we focus on the consequence of the results obtained in the multivariate framework for the univariate framework. In the latter, we have  $n = 1$ ,  $T = (q)$  for some integer  $q \geq 2$ ,  $Tz = z^q$ , and the power series involved correspond to the so-called  $M_q$ -functions defined by (1.3). Our main result about these functions is Theorem 1.1. In Section 2, we give some applications of Theorem 1.1 to old problems concerning expansions of numbers in multiplicatively independent bases (cf. Theorems 2.2, 2.3, and 2.4). While proving these theorems was our initial objective, it seems to us that the general theory developed in Section 3 to achieve this goal is equally valuable in its own right.
 
 **1.1. Values of  $M$ -functions at algebraic points.** Given an integer  $q \geq 2$ ,  $f(z) \in \overline{\mathbb{Q}}[[z]]$  is said to be an  $M_q$ -function or a  $q$ -Mahler function if there exist polynomials  $p_0(z), \dots, p_m(z) \in \overline{\mathbb{Q}}[z]$ , not all zero, such that
 
@@ -64,7 +62,7 @@ We simply say that  $f(z)$  is an  $M$ -function if it is an  $M_q$ -function fo
 
 *Then  $f_1(\alpha_1), f_2(\alpha_2), \dots, f_r(\alpha_r)$  are algebraically independent over  $\overline{\mathbb{Q}}$ , unless one of them belongs to  $\mathbb{K}$ .*
 
-Until now, Theorem 1.1 was only proved when  $r = 1$ . This special case, conjectured by Cobham [22] in 1968 and settled by the authors [8] in 2017, implies that the decimal expansion of algebraic irrational numbers cannot be generated by finite automata<sup>1</sup>.
+Until now, Theorem 1.1 was only proved when  $r = 1$ . This special case, conjectured by Cobham [22] in 1968 and settled by the authors [8] in 2017, implies that the decimal expansion of algebraic irrational numbers cannot be generated by finite automata[^1].
 
 *Remark 1.2.* An algorithm to determine whether the numbers  $f_i(\alpha_i)$  belong to  $\mathbb{K}$  or not is given in [9]. We briefly describe it in Section 11.1.
 
@@ -72,17 +70,13 @@ Let us point out the four main difficulties we have to face when trying to prove
 
 - (i) We have to consider a bunch of *arbitrary  $M$ -functions*. In contrast, many results in the past were restricted to inhomogeneous order one equations (see Section 3). That is, equations of the form  $p_{-1}(z) + p_0(z)f(z) + p_1(z)f(z^q) = 0$ . Being able to deal with arbitrary equations becomes essential for applications involving automata.
 
-<sup>1</sup>This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
-
-- (ii) Given an  $M$ -function, we have to consider its values at *arbitrary algebraic points* where it is well-defined, while a classical feature of results in this framework is that they are only available for points which are *regular*<sup>2</sup> with respect to the underlying Mahler system.
+- (ii) Given an  $M$ -function, we have to consider its values at *arbitrary algebraic points* where it is well-defined, while a classical feature of results in this framework is that they are only available for points which are *regular*[^2] with respect to the underlying Mahler system.
 - (iii) We have to consider simultaneously values of  $M$ -functions at *different algebraic points*. In the setting of Siegel  $E$ -functions, the study of algebraic relations between values of  $E$ -functions at different algebraic points can be achieved by considering different  $E$ -functions at the same point. Indeed, if  $f(z)$  is an  $E$ -function and  $\alpha$  is an algebraic number, then the function  $f(\alpha z)$  is still an  $E$ -function. However, this trick no longer works for  $M$ -functions.
 - (iv) We have to consider  $M$ -functions associated with *different transformations* (*i.e.*,  $z \mapsto z^q$  with different  $q$ ).
 
 Thanks to the work of Ku. Nishioka [49], the transcendence theory of linear Mahler systems in one variable is well-developed. It has even reached a rather definitive stage after the recent works of Philippon [53] and the authors [8]. These new results provide tools to overcome (ii), and also (i) in some situations. However, Theorem 1.1 does not fall into the scope of Mahler's method in one variable. In particular, the problem raised by (iii) requires a major development of Mahler's method in several variables. Partial results in this direction are due to Mahler [41], Kubota [33], Loxton and van der Poorten [36, 38], and Nishioka [51]. Last but not least, (iv) is a source of well-known difficulties and only limited results, though of great interest, have been obtained by Nishioka [50] and Masser [44]. *In fine*, the new approach we follow allows us to overcome all the aforementioned difficulties.
 
 **1.2. Organization of the paper.** In Section 2, we first recall a famous conjecture of Furstenberg concerning expansions of real numbers in multiplicatively independent bases. Then we state our main results related to this conjecture, namely Theorems 2.2, 2.3, and 2.4. In Section 3, we state our main results concerning the study of linear Mahler systems in several variables, namely Theorems 3.3, 3.6, and 3.8. We also discuss the three main new ingredients of our approach in Section 3.4. Some notation are introduced in Section 4. As made clear in Section 3, the strength of our results strongly depends on our ability to provide simple and natural conditions that ensure certain admissibility conditions. This problem is addressed in Section 5 where concrete and optimal conditions are given. In Section 6 we prove a new vanishing theorem that is a key ingredient for proving Theorem 3.8. In Section 7, we state Theorem 7.2, a general result dealing with families of linear Mahler systems associated with sufficiently independent transformations. Some preliminary results for proving Theorem 7.2 are gathered in Section 8. Then Theorem 7.2 is proved in Section 9, while Theorems 3.3, 3.6, 3.8, and Corollaries 3.5 and 3.9 are derived from Theorem 7.2 in Section 10. Finally, we deduce Theorem 1.1 from Theorems 3.6 and 3.8 in Section 11, and Theorems 2.2, 2.3, and 2.4 from Theorem 1.1 in Section 12.
-
-<sup>2</sup>See Definition 3.2.
 
 *Acknowledgement.* We sincerely thank the referees for their careful reading of the paper and their valuable comments, which helped improve its presentation. We are also deeply grateful to Kumiko and Seiji Nishioka for identifying several inaccuracies in a preliminary version of this work and for suggesting the addition of Lemma 5.7.
 
@@ -130,9 +124,7 @@ In 1968, Cobham [22] first noticed the following fundamental connection between 
 
 $$f(z) := \sum_{n=0}^{\infty} a_n z^n$$
 
-is an  $M$ -function. In turn, problems about transcendence and algebraic independence of automatic real numbers can be translated and extended
-
-to problems concerning transcendence and algebraic independence of  $M$ -functions at algebraic points. Thanks to this connection, the apparently unrelated Theorem 1.1 turns out to be a powerful tool for confirming our general heuristic in this computational setting.
+is an  $M$ -function. In turn, problems about transcendence and algebraic independence of automatic real numbers can be translated and extended to problems concerning transcendence and algebraic independence of  $M$ -functions at algebraic points. Thanks to this connection, the apparently unrelated Theorem 1.1 turns out to be a powerful tool for confirming our general heuristic in this computational setting.
 
 We first deduce from Part (i) of Theorem 1.1 the following result.
 
@@ -148,7 +140,7 @@ Unlike Theorem 2.2, Theorem 2.3 is not implied by Furstenberg's conjecture. Theo
 
 **2.3. Representing natural numbers in independent bases.** Other astonishing consequences of Furstenberg's conjecture concern expansions of natural numbers. For instance, using an elementary construction, Furstenberg shown in [29] how to deduce from Conjecture 2.1 that any finite block of digits occurs in the decimal expansion of  $2^n$ , as soon as  $n$  is large enough. Note that, in the same vein, a conjecture of Erdős claims that the digit 2 occurs in the ternary expansion of  $2^n$  for all  $n > 8$  (see, for instance, [26]). These kinds of problems are notoriously difficult.
 
-Theorem 1.1 has also valuable consequences about expansions of natural numbers. We recall that a set  $\mathcal{E} \subset \mathbb{N}$  is  $q$ -automatic if its elements, when written in base  $q$ , can be recognized by a finite automaton (cf. [14, Chapter 5]). In that case, the generating series  $\sum_{n \in \mathcal{E}} z^n$  is an  $M_q$ -function. In this framework, Cobham [23] proved the following famous theorem: a set  $\mathcal{E} \subset \mathbb{N}$  that is both  $p$ - and  $q$ -automatic, where  $p$  and  $q$  are multiplicatively independent, is necessarily periodic (*i.e.*, the union of a finite set and finitely many arithmetic progressions). Cobham's theorem can be rephrased in terms of power series as follows: if  $\mathcal{E}$  is both  $p$ - and  $q$ -automatic, then its generating series is a rational function.
+Theorem 1.1 has also valuable consequences about expansions of natural numbers. We recall that a set  $\mathcal{E} \subset \mathbb{N}$  is  $q$ -automatic if its elements, when written in base  $q$ , can be recognized by a finite automaton (cf. [14, Chapter 5]). In that case, the generating series  $\sum_{n \in \mathcal{E}} z^n$  is an  $M_q$ -function. In this framework, Cobham [23] proved the following famounous theorem: a set  $\mathcal{E} \subset \mathbb{N}$  that is both  $p$ - and  $q$ -automatic, where  $p$  and  $q$  are multiplicatively independent, is necessarily periodic (*i.e.*, the union of a finite set and finitely many arithmetic progressions). Cobham's theorem can be rephrased in terms of power series as follows: if  $\mathcal{E}$  is both  $p$ - and  $q$ -automatic, then its generating series is a rational function.
 
 In 1987, Loxton and van der Poorten [55] conjectured the following generalization: if a power series is both an  $M_p$ -function and an  $M_q$ -function then it is rational. This conjecture was first proved by Bell and the first author in [2], while a different proof was given by Schäfke and Singer [57]. Very recently, the authors of [7] even proved a stronger result also conjectured by Loxton and van der Poorten [55]: given any  $M_p$ -function  $f(z)$  and any  $M_q$ -function  $g(z)$ , then  $f(z)$  and  $g(z)$  are algebraically independent over  $\overline{\mathbb{Q}}(z)$ , unless one of them is rational. This result refines Cobham's theorem by expressing, in algebraic terms, the discrepancy between aperiodic automatic sets associated with multiplicatively independent input bases. The proof given in [7] is based on a suitable parametrized Galois theory associated with linear Mahler equations and follows the strategy initiated in [6].
 
@@ -185,7 +177,7 @@ where  $A(\mathbf{z}) \in \mathrm{GL}_m(\overline{\mathbb{Q}}(\mathbf{z}))$ . A 
 
 As discussed in [1], these conditions are typical in Mahler's method.
 
-**3.2. The lifting theorem.** As a first contribution, we prove the following result. Let us recall that a field extension  $\mathbb{L}$  of a field  $\mathbb{K}$  is said to be *regular*<sup>3</sup> if  $\mathbb{K}$  is algebraically closed in  $\mathbb{L}$  and  $\mathbb{L}$  is separable over  $\mathbb{K}$ . If  $\boldsymbol{\alpha} \in \overline{\mathbb{Q}}^n$ , we let  $\overline{\mathbb{Q}}(\mathbf{z})_{\boldsymbol{\alpha}}$  denote the algebraic closure of  $\overline{\mathbb{Q}}(\mathbf{z})$  in  $\overline{\mathbb{Q}}\{\mathbf{z} - \boldsymbol{\alpha}\}$ .
+**3.2. The lifting theorem.** As a first contribution, we prove the following result. Let us recall that a field extension  $\mathbb{L}$  of a field  $\mathbb{K}$  is said to be *regular*[^3] if  $\mathbb{K}$  is algebraically closed in  $\mathbb{L}$  and  $\mathbb{L}$  is separable over  $\mathbb{K}$ . If  $\boldsymbol{\alpha} \in \overline{\mathbb{Q}}^n$ , we let  $\overline{\mathbb{Q}}(\mathbf{z})_{\boldsymbol{\alpha}}$  denote the algebraic closure of  $\overline{\mathbb{Q}}(\mathbf{z})$  in  $\overline{\mathbb{Q}}\{\mathbf{z} - \boldsymbol{\alpha}\}$ .
 
 **Theorem 3.3** (Lifting). *Let  $f_1(\mathbf{z}), \dots, f_m(\mathbf{z}) \in \overline{\mathbb{Q}}\{\mathbf{z}\}$  be related by a system of functional equations of the form (3.1). Let us assume that  $\boldsymbol{\alpha} \in (\overline{\mathbb{Q}}^*)^n$  is a regular point with respect to (3.1) and that the pair  $(T, \boldsymbol{\alpha})$  is admissible. Then for every homogeneous polynomial  $P \in \overline{\mathbb{Q}}[X_1, \dots, X_m]$  such that*
 
@@ -203,8 +195,6 @@ Theorem 3.3 is the first result in this area that applies to *all* linear Mahler
 
 $$\begin{pmatrix} 1 & 0 \\ 0 & A(\mathbf{z}) \end{pmatrix}.$$
 
-<sup>3</sup>The reader will take care that we use two totally different notions of regularity in this paper.
-
 As a corollary of the lifting theorem, we deduce the following multivariate extension of Nishioka's theorem.
 
 **Corollary 3.5.** *Let  $f_1(z), \dots, f_m(z) \in \overline{\mathbb{Q}}\{z\}$  be related by a system of the form (3.1). Let us assume furthermore that  $\alpha \in (\overline{\mathbb{Q}}^*)^n$  is a regular point with respect to (3.1) and that the pair  $(T, \alpha)$  is admissible. Then*
@@ -219,9 +209,7 @@ $$\text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\alpha), \dots, f_m(\alpha)) = \text
 
 for all matrices  $A(z)$  and all regular points  $\alpha \in \overline{\mathbb{Q}}$ ,  $0 < |\alpha| < 1$ . This is certainly a landmark result in Mahler's method, which corresponds to the case  $n = 1$  of Corollary 3.5. The proof of Nishioka's theorem is based on some technics from commutative algebra first introduced in the framework of algebraic independence by Nesterenko. More recently, Philippon [53] and then the authors [8] have refined Nishioka's theorem by proving the case  $n = 1$  of Theorem 3.3, which we refer to as Philippon's lifting theorem. Similar lifting theorems have first been obtained in the framework of Siegel  $E$ -functions by Nesterenko and Shidlovskii [47], by Beukers [19] using some results of André [15, 16] on the theory of  $E$ -operators, and then by André [17]. A recent proof of Philippon's lifting theorem in the spirit of [17] is also given in [48]. In [53, 8, 48], the latter is derived from Nishioka's theorem, while our proof of Theorem 3.3 has little in common with these papers and [49]. In particular, it provides a new and elementary way to prove the theorems of Nishioka and Philippon, which we have detailed in the subsequent paper [12].
 
-*The case  $n \geq 2$ .* Unfortunately, the method used in [49] for proving Nishioka's theorem hardly generalizes to higher dimension. In 1982, Loxton and van der Poorten [38] published a paper claiming that Equality (3.2) holds true when the matrix  $A(\mathbf{0})$  is well-defined and nonsingular, the pair  $(T, \alpha)$  is admissible, and  $\alpha$  is a regular algebraic point. It was the main result published in this area, but unfortunately some argument in their proof is flawed. This is reported, for instance, by Nishioka in [49]. In the end, Mahler's method in several variables has only been successfully applied to the following two much more restricted classes of matrices. In 1977, Kubota [33] proved that Equality (3.2) holds true when the matrix  $A(z)$  is *almost diagonal*, that is, when the functions  $f_i(z)$  satisfy a system of equations of
-
-the form
+*The case  $n \geq 2$ .* Unfortunately, the method used in [49] for proving Nishioka's theorem hardly generalizes to higher dimension. In 1982, Loxton and van der Poorten [38] published a paper claiming that Equality (3.2) holds true when the matrix  $A(\mathbf{0})$  is well-defined and nonsingular, the pair  $(T, \alpha)$  is admissible, and  $\alpha$  is a regular algebraic point. It was the main result published in this area, but unfortunately some argument in their proof is flawed. This is reported, for instance, by Nishioka in [49]. In the end, Mahler's method in several variables has only been successfully applied to the following two much more restricted classes of matrices. In 1977, Kubota [33] proved that Equality (3.2) holds true when the matrix  $A(z)$  is *almost diagonal*, that is, when the functions  $f_i(z)$  satisfy a system of equations of the form
 
 $$\begin{pmatrix} 1 \\ f_1(T\mathbf{z}) \\ \vdots \\ f_m(T\mathbf{z}) \end{pmatrix} = \begin{pmatrix} 1 & 0 & \dots & 0 \\ \hline b_1(\mathbf{z}) & a_1(\mathbf{z}) & & \\ \vdots & & \ddots & \\ b_m(\mathbf{z}) & & & a_m(\mathbf{z}) \end{pmatrix} \begin{pmatrix} 1 \\ f_1(\mathbf{z}) \\ \vdots \\ f_m(\mathbf{z}) \end{pmatrix}$$
 
@@ -297,9 +285,7 @@ $$\frac{\overline{\mathbb{Q}}[\mathbf{X}]}{\text{Alg}_{\overline{\mathbb{Q}}}(\m
 
 **3.4. Main new ingredients.** As already mentioned, all previous results concerning the transcendence theory of linear Mahler systems in several variables are very much inspired by the early work of Mahler [41]. We also start with the same initial strategy, but we add a number of fundamental new ingredients, including Hilbert's Nullstellensatz, tools from ergodic Ramsey theory, and a new vanishing theorem.
 
-In all previous works, a crucial step consists in expressing the coordinates of the iterated matrix  $A_k(\mathbf{z}) := A(\mathbf{z})A(T\mathbf{z}) \cdots A(T^{k-1}\mathbf{z})$  associated with the Mahler system (3.1) in terms of linear combinations of some convergent power series of the form  $g_i(T^k\mathbf{z})$ , possibly twisted by some multivariate exponential polynomials. This is really of great importance for one can then apply some vanishing theorems to the power series  $g_i(\mathbf{z})$ . This step has gradually become more difficult in the aforementioned works, as the matrices under consideration have taken a more general form. Its complexity culminated in [10]. Unfortunately, one cannot expect to find this kind of expression when  $A(\mathbf{z})$  is not regular singular in the sense of [10, Definition 1.1]. Hence this strategy suffers from an intrinsic limitation, which prevents it from dealing with arbitrary Mahler systems. We overcome this main deficiency by defining the so-called *relation matrices* in Section 8. Their existence and main properties are obtained by means of Hibert's Nullstellensatz and the notion of piecewise syndetic set. Introducing these matrices is a cornerstone of
-
-the present work and the main novelty with respect to our two unpublished preprints [10, 11].
+In all previous works, a crucial step consists in expressing the coordinates of the iterated matrix  $A_k(\mathbf{z}) := A(\mathbf{z})A(T\mathbf{z}) \cdots A(T^{k-1}\mathbf{z})$  associated with the Mahler system (3.1) in terms of linear combinations of some convergent power series of the form  $g_i(T^k\mathbf{z})$ , possibly twisted by some multivariate exponential polynomials. This is really of great importance for one can then apply some vanishing theorems to the power series  $g_i(\mathbf{z})$ . This step has gradually become more difficult in the aforementioned works, as the matrices under consideration have taken a more general form. Its complexity culminated in [10]. Unfortunately, one cannot expect to find this kind of expression when  $A(\mathbf{z})$  is not regular singular in the sense of [10, Definition 1.1]. Hence this strategy suffers from an intrinsic limitation, which prevents it from dealing with arbitrary Mahler systems. We overcome this main deficiency by defining the so-called *relation matrices* in Section 8. Their existence and main properties are obtained by means of Hibert's Nullstellensatz and the notion of piecewise syndetic set. Introducing these matrices is a cornerstone of the present work and the main novelty with respect to our two unpublished preprints [10, 11].
 
 In order to apply our results to transformations  $T$  and points  $\alpha$  that are as general as possible, it is of great importance to prove suitable *vanishing theorems*. That is, results that guarantee the nonvanishing of arbitrary multivariate analytic functions at special sets of points (typically, certain subsets of  $\{T^k \alpha, k \geq 0\}$ ). In the case of a single transformation, Masser [43] solved this problem in a rather definitive way. We note that Masser's vanishing theorem (in fact a refinement using the notion of piecewise syndetic set) is already strong enough to prove Theorems 3.3 and 3.6. In fact, as shown in [12], we only need the identity theorem for reproving Nishioka's theorem and Philippon's lifting theorem. Unfortunately, Masser's vanishing theorem is not suited to deal with Mahler systems associated with independent transformations. First results towards this goal were proved by Nishioka [50] and, again, by Masser [44]. Unfortunately, they remain too restricted for proving Theorem 3.8. In 2005, Corvaja and Zannier [24, Theorem 3] deduced from the subspace theorem a general result concerning the vanishing at  $\mathcal{S}$ -units of analytic multivariate power series with algebraic coefficients. They already noticed that it could be relevant for Mahler's method. Using the flexibility of their result and the notion of piecewise syndetic set, we cook up in Section 6 our own vanishing theorem, which is specifically shaped for our purpose.
 
@@ -315,7 +301,7 @@ The second advantage of Mahler's multivariate formalism comes from the possibili
 
 $$f_{\omega}(z) = \sum_{n=0}^{\infty} [n\omega] z^n,$$
 
-where  $\omega$  is a quadratic irrational real number. Though  $f_\omega(z)$  is not an  $M$ -function<sup>4</sup>, we have that  $f_\omega(z) = F_\omega(z, 1)$ , where
+where  $\omega$  is a quadratic irrational real number. Though  $f_\omega(z)$  is not an  $M$ -function[^4], we have that  $f_\omega(z) = F_\omega(z, 1)$ , where
 
 $$F_\omega(z_1, z_2) = \sum_{n_1=0}^{\infty} \sum_{n_2=0}^{\lfloor n_1\omega \rfloor} z_1^{n_1} z_2^{n_2}$$
 
@@ -337,11 +323,7 @@ $$T\mathbf{z} := (z_1^{t_{1,1}} z_2^{t_{1,2}} \cdots z_d^{t_{1,d}}, \dots, z_1^{
 
 This action is generally not linear. In order to limit confusion as much as possible, we will always use the letter  $T$ , adding possibly some subscripts (*i.e.*, using the general form  $T_*$ ), when using this specific action.
 
-**4.1.2. Linear action of general matrices.** For matrices which are not of the previous sort (*i.e.*, not of the form  $T_*$ ), we keep the standard notation for products of matrices and vectors. Let  $n, m, r$  be positive integers and  $\mathbb{K}$  be a field. Given  $A \in \mathcal{M}_{n \times m}(\mathbb{K})$  and  $B \in \mathcal{M}_{m \times r}(\mathbb{K})$ , we write  $AB \in \mathcal{M}_{n \times r}(\mathbb{K})$  for the usual linear action of matrices. In particular, if  $A \in \mathcal{M}_{n \times m}(\mathbb{K})$  and  $\mathbf{x} \in \mathbb{K}^m$  is a column vector (resp.  $\mathbf{x} \in \mathbb{K}^n$  a row vector), we write  $A\mathbf{x}$  (resp.  $\mathbf{x}A$ ) for the usual matrix product between  $A$  and  $\mathbf{x}$  (resp.  $\mathbf{x}$  and  $A$ ). We also let  ${}^t A \in \mathcal{M}_{m \times n}(\mathbb{K})$  denote the transpose of  $A$ . If  $A_1, \dots, A_r$  are matrices
-
-<sup>4</sup>This fact only very recently became known. It is an easy consequence of Theorem 3.8, but it can also be obtained by combining the results in [3] and [25].
-
-with coefficients in  $\mathbb{K}$ , we let  $A_1 \oplus \cdots \oplus A_r$  denote the direct sum of these matrices. That is,
+**4.1.2. Linear action of general matrices.** For matrices which are not of the previous sort (*i.e.*, not of the form  $T_*$ ), we keep the standard notation for products of matrices and vectors. Let  $n, m, r$  be positive integers and  $\mathbb{K}$  be a field. Given  $A \in \mathcal{M}_{n \times m}(\mathbb{K})$  and  $B \in \mathcal{M}_{m \times r}(\mathbb{K})$ , we write  $AB \in \mathcal{M}_{n \times r}(\mathbb{K})$  for the usual linear action of matrices. In particular, if  $A \in \mathcal{M}_{n \times m}(\mathbb{K})$  and  $\mathbf{x} \in \mathbb{K}^m$  is a column vector (resp.  $\mathbf{x} \in \mathbb{K}^n$  a row vector), we write  $A\mathbf{x}$  (resp.  $\mathbf{x}A$ ) for the usual matrix product between  $A$  and  $\mathbf{x}$  (resp.  $\mathbf{x}$  and  $A$ ). We also let  ${}^t A \in \mathcal{M}_{m \times n}(\mathbb{K})$  denote the transpose of  $A$ . If  $A_1, \dots, A_r$  are matrices with coefficients in  $\mathbb{K}$ , we let  $A_1 \oplus \cdots \oplus A_r$  denote the direct sum of these matrices. That is,
 
 $$A_1 \oplus \cdots \oplus A_r := \begin{pmatrix} A_1 & & & \\ & \ddots & & \\ & & A_r & \\ & & & \ddots \end{pmatrix}.$$
 
@@ -419,9 +401,7 @@ The strength of our results strongly depends on our ability to provide simple an
 
 *Remark 5.3.* If  $T \in \mathcal{T}$ , then  $\rho(T) > 1$ .
 
-Let us recall some basic facts about matrices with nonnegative real coefficients that can be found in [30]. Let  $T$  be such a matrix. Then its spectral radius  $\rho(T)$  is an eigenvalue of  $T$  and  $T$  always has an associated eigenvector with nonnegative real coefficients. When such a vector has positive coefficients, it is called a *Perron-Frobenius eigenvector*. A square matrix with
-
-nonnegative real coefficients is *irreducible* if there is no permutation of the rows and the columns such that it has a block decomposition of the form
+Let us recall some basic facts about matrices with nonnegative real coefficients that can be found in [30]. Let  $T$  be such a matrix. Then its spectral radius  $\rho(T)$  is an eigenvalue of  $T$  and  $T$  always has an associated eigenvector with nonnegative real coefficients. When such a vector has positive coefficients, it is called a *Perron-Frobenius eigenvector*. A square matrix with nonnegative real coefficients is *irreducible* if there is no permutation of the rows and the columns such that it has a block decomposition of the form
 
 $$\begin{pmatrix} A & 0 \\ B & C \end{pmatrix}.$$
 
@@ -504,9 +484,7 @@ Thus, Condition (a) is satisfied. Finally, Masser vanishing theorem [43] implies
 
 Now, we prove that (i) implies (ii). Let  $(T, \boldsymbol{\alpha})$  be an admissible pair. First, we note that Condition (b) implies that  $\lim_{k \rightarrow \infty} T^k \boldsymbol{\alpha} = 0$ . Secondly, we note that Condition (c) implies that  $\boldsymbol{\alpha}$  is  $T$ -independent. Indeed, otherwise there would exist two distinct tuples of nonnegative integers  $(s_1, \dots, s_n)$  and  $(t_1, \dots, t_n)$  such that  $P(T^k \boldsymbol{\alpha}) = 0$  for infinitely many  $k$ , where  $P(\boldsymbol{z}) := z_1^{s_1} \dots z_n^{s_n} - z_1^{t_1} \dots z_n^{t_n}$ , providing a contradiction with Condition (c). It thus remains to prove that  $T \in \mathcal{T}$ . Since it is proved in [33] that Condition (c) implies that the matrix  $T$  is nonsingular and that none of its eigenvalues is a root of unity, it only remains to prove that  $T$  has a Perron-Frobenius eigenvector.
 
-Replacing  $\boldsymbol{\alpha}$  by  $T^k \boldsymbol{\alpha}$  for some  $k$  if necessary, we can assume without any loss of generality that  $\|\boldsymbol{\alpha}\| < 1$ . As noticed in Remark 5.3,  $\rho(T) > 1$ . Let  $\rho$ 
-
-be as in Definition 5.1. By Gelfand's formula,  $\rho(T) = \lim_{k \rightarrow \infty} \|T^k\|^{1/k}$  and then Condition (a) implies that  $\rho(T) \leq \rho$ . On the other hand, setting
+Replacing  $\boldsymbol{\alpha}$  by  $T^k \boldsymbol{\alpha}$  for some  $k$  if necessary, we can assume without any loss of generality that  $\|\boldsymbol{\alpha}\| < 1$ . As noticed in Remark 5.3,  $\rho(T) > 1$ . Let  $\rho$ be as in Definition 5.1. By Gelfand's formula,  $\rho(T) = \lim_{k \rightarrow \infty} \|T^k\|^{1/k}$  and then Condition (a) implies that  $\rho(T) \leq \rho$ . On the other hand, setting
 
 $$c_0 := \min(-\log |\alpha_i| : 1 \leq i \leq n) > 0,$$
 
@@ -576,29 +554,27 @@ Part of Lemma 6.2 can be naturally rephrased as follows.
 
 $$(6.1) \quad \Theta := \left( \frac{1}{\log \rho(T_1)}, \dots, \frac{1}{\log \rho(T_r)} \right).$$
 
-*Let  $(\mathbf{k}_l = (k_{1,l}, \dots, k_{r,l}))_{l \in \mathbb{N}}$  denote a sequence of  $r$ -tuple of positive integers such that*
+Let  $(\mathbf{k}_l = (k_{1,l}, \dots, k_{r,l}))_{l \in \mathbb{N}}$  denote a sequence of  $r$ -tuple of positive integers such that
 
 $$(6.2) \quad \mathbf{k}_l = l\Theta + \mathcal{O}(1).$$
 
-*Let  $\boldsymbol{\alpha} = (\boldsymbol{\alpha}_1, \dots, \boldsymbol{\alpha}_r) \in (\mathbb{Q}^*)^N$  be such that the pair  $(T_i, \boldsymbol{\alpha}_i)$  is admissible for every  $i$ ,  $1 \leq i \leq r$ , and let  $g(\mathbf{z}) \in \overline{\mathbb{Q}}\{\mathbf{z}\}$  be nonzero. Then the set*
+Let  $\boldsymbol{\alpha} = (\boldsymbol{\alpha}_1, \dots, \boldsymbol{\alpha}_r) \in (\overline{\mathbb{Q}}^*)^N$  be such that the pair  $(T_i, \boldsymbol{\alpha}_i)$  is admissible for every  $i$ ,  $1 \leq i \leq r$ , and let  $g(\mathbf{z}) \in \overline{\mathbb{Q}}\{\mathbf{z}\}$  be nonzero. Then the set
 
 $$\left\{ l \in \mathbb{N} : g(T_1^{k_{1,l}} \boldsymbol{\alpha}_1, \dots, T_r^{k_{r,l}} \boldsymbol{\alpha}_r) = 0 \right\}$$
 
-*is negligible.*
+is negligible.
 
 Applying Mahler's method to several Mahler systems requires some uniform speed of convergence to the origin for the orbits of each algebraic point  $\boldsymbol{\alpha}_i$  under the matrix transformations  $T_i$ . As noticed by van der Poorten [55], one way to overcome this difficulty is to iterate each transformation  $T_i$   $k_i$ -times, and to choose the iteration vector  $\mathbf{k} = (k_1, \dots, k_r)$  so that asymptotically the matrices  $T_i^{k_i}$  have essentially the same radius of convergence. This explains why the assumption (6.2) is natural in this framework. In the rest of this section, we set
 
-$$T_{\mathbf{k}} := T_1^{k_1} \oplus \dots \oplus T_r^{k_r} \quad \text{so that } T_{\mathbf{k}} \boldsymbol{\alpha} = (T_1^{k_1} \boldsymbol{\alpha}_1, \dots, T_r^{k_r} \boldsymbol{\alpha}_r).$$
+$$T_{\mathbf{k}} := T_1^{k_1} \oplus \dots \oplus T_r^{k_r} \quad \text{so that} \quad T_{\mathbf{k}} \boldsymbol{\alpha} = (T_1^{k_1} \boldsymbol{\alpha}_1, \dots, T_r^{k_r} \boldsymbol{\alpha}_r).$$
 
 **Lemma 6.5.** *We continue with the notation and assumptions of Theorem 6.4. There exists a real number  $c > 0$  such that*
 
 $$\|T_{\mathbf{k}_l}\| = \mathcal{O}(e^l) \quad \text{and} \quad \log \|T_{\mathbf{k}_l} \boldsymbol{\alpha}\| \leq -ce^l, \quad \forall l \gg 1.$$
 
-*Proof.* From (6.2), there exists a positive real number  $B$ , such that, for every  $l \in \mathbb{N}$  and  $i$ ,  $1 \leq i \leq r$ , we have  $k_{i,l} = l/\log(\rho(T_i)) + \varepsilon(i, l)$ , for some real
+*Proof.* From (6.2), there exists a positive real number  $B$ , such that, for every  $l \in \mathbb{N}$  and  $i$ ,  $1 \leq i \leq r$ , we have  $k_{i,l} = l/\log(\rho(T_i)) + \varepsilon(i, l)$ , for some real number  $\varepsilon(i, l)$  with  $|\varepsilon(i, l)| \leq B$ . By Conditions (a) and (b) in Definition 5.1, we have, on the one hand, that
 
-number  $\varepsilon(i, l)$  with  $|\varepsilon(i, l)| \leq B$ . By Conditions (a) and (b) in Definition 5.1, we have, on the one hand, that
-
-$$\left\| T_i^{k_{i,l}} \right\| = \mathcal{O} \left( \rho(T_i)^{k_{i,l}} \right) = \mathcal{O} \left( \rho(T_i)^{l/\log(\rho(T_i)) + \varepsilon(i, l)} \right) = \mathcal{O} \left( e^l \right),$$
+$$\left\| T_i^{k_{i,l}} \right\| = \mathcal{O}\left(\rho(T_i)^{k_{i,l}}\right) = \mathcal{O}\left(\rho(T_i)^{l/\log(\rho(T_i)) + \varepsilon(i, l)}\right) = \mathcal{O}\left(e^l\right),$$
 
 while, on the other hand,
 
@@ -666,9 +642,7 @@ By assumption, we have
 
 $$\langle \boldsymbol{\mu}, T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}}) \rangle = 0$$
 
-for all  $l \in \mathcal{Z}$  and all  $\mathbf{v} \in \mathbf{M}_{\mathbb{K}}$ , where we let  $\langle \cdot, \cdot \rangle$  denote the usual scalar product. We recall that, according to the notation of Section 4.1,  $T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}})$  (with parentheses) stands for the usual product between the matrix  $T_{\mathbf{k}_l}$  and the column vector  $\mathbf{x}_{\mathbf{v}}$ . Let  $U$  denote the orthogonal complement to the vector  $\boldsymbol{\mu}$  in  $\mathbb{C}^N$ . This is a proper subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$ , which contains all vectors  $T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}})$ ,  $l \in \mathcal{Z}$ ,  $\mathbf{v} \in \mathbf{M}_{\mathbb{K}}$ . Given  $\mathcal{Z}' \subset \mathcal{Z}$ , we let  $U(\mathcal{Z}')$  denote the smallest vector subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$  and containing all  $T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}})$ ,  $l \in \mathcal{Z}'$ ,  $\mathbf{v} \in \mathbf{M}_{\mathbb{K}}$ . It follows that  $U(\mathcal{Z}) \subset U$ . Furthermore, if  $\mathcal{Z}'' \subset \mathcal{Z}'$ , then  $U(\mathcal{Z}'') \subset U(\mathcal{Z}')$ . The subspace  $U(\mathcal{Z})$  having finite dimension and  $\mathcal{Z}$  being piecewise syndetic, there exists a subset  $\mathcal{Z}_1 \subset \mathcal{Z}$  that is piecewise
-
-syndetic, and such that for all piecewise syndetic sets  $\mathcal{Z}' \subset \mathcal{Z}_1$ , one has  $U(\mathcal{Z}') = U(\mathcal{Z}_1)$ . Let  $B$  denote a bound for  $\mathcal{Z}_1$  and set
+for all  $l \in \mathcal{Z}$  and all  $\mathbf{v} \in \mathbf{M}_{\mathbb{K}}$ , where we let  $\langle \cdot, \cdot \rangle$  denote the usual scalar product. We recall that, according to the notation of Section 4.1,  $T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}})$  (with parentheses) stands for the usual product between the matrix  $T_{\mathbf{k}_l}$  and the column vector  $\mathbf{x}_{\mathbf{v}}$ . Let  $U$  denote the orthogonal complement to the vector  $\boldsymbol{\mu}$  in  $\mathbb{C}^N$ . This is a proper subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$ , which contains all vectors  $T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}})$ ,  $l \in \mathcal{Z}$ ,  $\mathbf{v} \in \mathbf{M}_{\mathbb{K}}$ . Given  $\mathcal{Z}' \subset \mathcal{Z}$ , we let  $U(\mathcal{Z}')$  denote the smallest vector subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$  and containing all  $T_{\mathbf{k}_l}(\mathbf{x}_{\mathbf{v}})$ ,  $l \in \mathcal{Z}'$ ,  $\mathbf{v} \in \mathbf{M}_{\mathbb{K}}$ . It follows that  $U(\mathcal{Z}) \subset U$ . Furthermore, if  $\mathcal{Z}'' \subset \mathcal{Z}'$ , then  $U(\mathcal{Z}'') \subset U(\mathcal{Z}')$ . The subspace  $U(\mathcal{Z})$  having finite dimension and  $\mathcal{Z}$  being piecewise syndetic, there exists a subset  $\mathcal{Z}_1 \subset \mathcal{Z}$  that is piecewise syndetic, and such that for all piecewise syndetic sets  $\mathcal{Z}' \subset \mathcal{Z}_1$ , one has  $U(\mathcal{Z}') = U(\mathcal{Z}_1)$ . Let  $B$  denote a bound for  $\mathcal{Z}_1$  and set
 
 $$\mathcal{E}_0 := \{\mathbf{e}(l, m) : l \in \mathcal{Z}_1, l + m \in \mathcal{Z}_1, m \in [m_0, m_0 + B - 1]\},$$
 
@@ -704,31 +678,29 @@ defined by
 
 $$V_{j,\mathbf{v}} := \text{Vect}_{\mathbb{Q}} \left\{ T_i^a(\mathbf{x}_{i,\mathbf{v}}), \dots, T_i^{a+jb}(\mathbf{x}_{i,\mathbf{v}}) \right\}.$$
 
-Since  $\dim V_{n_i-1,\mathbf{v}} < n_i$  for every  $\mathbf{v} \in M_{\mathbb{K}}$ , there exists  $j_{\mathbf{v}}$ ,  $0 \leq j_{\mathbf{v}} < n_i - 1$ , such that  $V_{j_{\mathbf{v}},\mathbf{v}} = V_{j_{\mathbf{v}}+1,\mathbf{v}}$ . The vector space  $V_{j_{\mathbf{v}},\mathbf{v}}$  is then invariant under  $T_i^b$ 
+Since  $\dim V_{n_i-1,\mathbf{v}} < n_i$  for every  $\mathbf{v} \in M_{\mathbb{K}}$ , there exists  $j_{\mathbf{v}}$ ,  $0 \leq j_{\mathbf{v}} < n_i - 1$ , such that  $V_{j_{\mathbf{v}},\mathbf{v}} = V_{j_{\mathbf{v}}+1,\mathbf{v}}$ . The vector space  $V_{j_{\mathbf{v}},\mathbf{v}}$  is then invariant under  $T_i^b$ and we get that  $\langle \nu_0, T_i^{a+kb}(\boldsymbol{x}_{i,\nu}) \rangle = 0$  for all  $k \in \mathbb{N}$ . By (6.7), this equality can be rephrased as
 
-and we get that  $\langle \nu_0, T_i^{a+kb}(\mathbf{x}_{i,\nu}) \rangle = 0$  for all  $k \in \mathbb{N}$ . By (6.7), this equality can be rephrased as
+$$\left| \left( T_i^{a+kb} \boldsymbol{\alpha}_i \right)^{\nu_0} \right|_{\nu} = 1, \text{ for all } k \in \mathbb{N}.$$
 
-$$\left| \left( T_i^{a+kb} \alpha_i \right)^{\nu_0} \right|_{\nu} = 1, \text{ for all } k \in \mathbb{N}.$$
+Since this holds for all  $\nu \in M_{\mathbb{K}}$ , we deduce that  $\left( T_i^{a+kb} \boldsymbol{\alpha}_i \right)^{\nu_0}$  is a root of unity for all  $k \in \mathbb{N}$ . Since all these numbers belong to the number field  $\mathbb{K}$ , there exists a positive integer  $d$  such that they are all  $d$ th roots of unity. Consequently, we have
 
-Since this holds for all  $\nu \in M_{\mathbb{K}}$ , we deduce that  $\left( T_i^{a+kb} \alpha_i \right)^{\nu_0}$  is a root of unity for all  $k \in \mathbb{N}$ . Since all these numbers belong to the number field  $\mathbb{K}$ , there exists a positive integer  $d$  such that they are all  $d$ th roots of unity. Consequently, we have
+$$\left( T_i^{a+kb} \boldsymbol{\alpha}_i \right)^{d\nu_0} = 1, \text{ for all } k \in \mathbb{N}.$$
 
-$$\left( T_i^{a+kb} \alpha_i \right)^{d\nu_0} = 1, \text{ for all } k \in \mathbb{N}.$$
+Hence  $\boldsymbol{\alpha}_i$  is not  $T_i$ -independent. By Theorem 5.10, this provides a contradiction with the assumption that the pair  $(T_i, \boldsymbol{\alpha}_i)$  is admissible.  $\square$ 
 
-Hence  $\alpha_i$  is not  $T_i$ -independent. By Theorem 5.10, this provides a contradiction with the assumption that the pair  $(T_i, \alpha_i)$  is admissible.  $\square$ 
+**Lemma 6.7.** *We continue with the notation and assumptions of Theorem 6.4. Let  $\gamma \in \overline{\mathbb{Q}}^\times$  and  $\boldsymbol{\mu}$  be a nonzero  $N$ -tuple of integers. Then the set*
 
-**Lemma 6.7.** *We continue with the notation and assumptions of Theorem 6.4. Let  $\gamma \in \overline{\mathbb{Q}}^\times$  and  $\mu$  be a nonzero  $N$ -tuple of integers. Then the set*
-
-$$\mathcal{Z} := \{l \in \mathbb{N} : (T_{\mathbf{k}_l} \alpha)^{\mu} = \gamma\}$$
+$$\mathcal{Z} := \{l \in \mathbb{N} : (T_{\boldsymbol{k}_l} \boldsymbol{\alpha})^{\boldsymbol{\mu}} = \gamma\}$$
 
 *is negligible.*
 
-*Proof.* We argue by contradiction, assuming that  $\mathcal{Z}$  is piecewise syndetic. Recall that, given two integers  $l, m$ , we set  $\mathbf{e}(l, m) = \mathbf{k}_{l+m} - \mathbf{k}_l$ . It follows from (6.2) that there exists a positive integer  $m_0$  such that  $\mathbf{e}(l, m)$  has positive coordinates for every  $m \geq m_0$  and all  $l \in \mathbb{N}$ . Let  $B$  be a bound for  $\mathcal{Z}$  and set
+*Proof.* We argue by contradiction, assuming that  $\mathcal{Z}$  is piecewise syndetic. Recall that, given two integers  $l, m$ , we set  $\mathbf{e}(l, m) = \boldsymbol{k}_{l+m} - \boldsymbol{k}_l$ . It follows from (6.2) that there exists a positive integer  $m_0$  such that  $\mathbf{e}(l, m)$  has positive coordinates for every  $m \geq m_0$  and all  $l \in \mathbb{N}$ . Let  $B$  be a bound for  $\mathcal{Z}$  and set
 
 $$\mathcal{E} := \{\mathbf{e}(l, m) : l \in \mathcal{Z}, l + m \in \mathcal{Z}, m \in [m_0, m_0 + B - 1]\}.$$
 
 This is a finite set. For every  $\mathbf{e} \in \mathcal{E}$ , set
 
-$$\mathcal{Z}_{\mathbf{e}} := \left\{ l \in \mathbb{N} : (T_{\mathbf{k}_l} \alpha)^{\mu - \mu T_{\mathbf{e}}} = 1 \right\}$$
+$$\mathcal{Z}_{\mathbf{e}} := \left\{ l \in \mathbb{N} : (T_{\boldsymbol{k}_l} \boldsymbol{\alpha})^{\boldsymbol{\mu} - \boldsymbol{\mu} T_{\mathbf{e}}} = 1 \right\}$$
 
 and
 
@@ -736,13 +708,13 @@ $$\mathcal{Z}' := \{l \in \mathcal{Z} : \exists m \in [m_0, m_0 + B - 1] \text{ 
 
 Property (iii) of Lemma 6.2 implies that  $\mathcal{Z}'$  is piecewise syndetic. For every  $l \in \mathcal{Z}'$ , there exists  $m \in [m_0, m_0 + B - 1]$  such that  $l + m \in \mathcal{Z}$ , so that  $\mathbf{e}(l, m) \in \mathcal{E}$  and
 
-$$(T_{\mathbf{k}_l} \alpha)^{\mu - \mu T_{\mathbf{e}(l,m)}} = \frac{(T_{\mathbf{k}_l} \alpha)^{\mu}}{(T_{\mathbf{e}(l,m)+\mathbf{k}_l} \alpha)^{\mu}} = \frac{(T_{\mathbf{k}_l} \alpha)^{\mu}}{(T_{\mathbf{k}_{l+m}} \alpha)^{\mu}} = \frac{\gamma}{\gamma} = 1.$$
+$$(T_{\boldsymbol{k}_l} \boldsymbol{\alpha})^{\boldsymbol{\mu} - \boldsymbol{\mu} T_{\mathbf{e}(l,m)}} = \frac{(T_{\boldsymbol{k}_l} \boldsymbol{\alpha})^{\boldsymbol{\mu}}}{(T_{\mathbf{e}(l,m)+\boldsymbol{k}_l} \boldsymbol{\alpha})^{\boldsymbol{\mu}}} = \frac{(T_{\boldsymbol{k}_l} \boldsymbol{\alpha})^{\boldsymbol{\mu}}}{(T_{\boldsymbol{k}_{l+m}} \boldsymbol{\alpha})^{\boldsymbol{\mu}}} = \frac{\gamma}{\gamma} = 1.$$
 
 Hence  $l \in \mathcal{Z}_{\mathbf{e}(l,m)}$ . It follows that
 
 $$\mathcal{Z}' \subset \bigcup_{\mathbf{e} \in \mathcal{E}} \mathcal{Z}_{\mathbf{e}}.$$
 
-Property (ii) of Lemma 6.2 ensures the existence of  $\mathbf{e} \in \mathcal{E}$  such that  $\mathcal{Z}_{\mathbf{e}}$  is piecewise syndetic. Fix such a vector  $\mathbf{e} \in \mathcal{E}$ . It follows from Lemma 6.6 that  $\mu - \mu T_{\mathbf{e}} = 0$ . Since the coordinates of  $\mathbf{e}$  are nonzero, we obtain a contradiction with the assumption that none of the eigenvalues of  $T_i$  is a root of unity.  $\square$ 
+Property (ii) of Lemma 6.2 ensures the existence of  $\mathbf{e} \in \mathcal{E}$  such that  $\mathcal{Z}_{\mathbf{e}}$  is piecewise syndetic. Fix such a vector  $\mathbf{e} \in \mathcal{E}$ . It follows from Lemma 6.6 that  $\boldsymbol{\mu} - \boldsymbol{\mu} T_{\mathbf{e}} = 0$ . Since the coordinates of  $\mathbf{e}$  are nonzero, we obtain a contradiction with the assumption that none of the eigenvalues of  $T_i$  is a root of unity.  $\square$ 
 
 *Proof of Theorem 6.4.* Set
 
@@ -782,9 +754,7 @@ By Lemma 6.7, the sets  $\mathcal{Z}_i$  are all negligible. It thus follows fro
 
 $$(6.9) \quad \mathbf{k}_l = \Theta l + \mathcal{O}(1) ,$$
 
-where  $\Theta$  is defined as in (6.1). However, in order to prove our main result (Theorem 7.2), we will have to choose a sequence  $(\mathbf{k}_l)_{l \in \mathbb{N}} \subset \mathbb{N}^r$  satisfying
-
-some additional properties. Lemma 6.8 will ensure that sequences with such properties do exist.
+where  $\Theta$  is defined as in (6.1). However, in order to prove our main result (Theorem 7.2), we will have to choose a sequence  $(\mathbf{k}_l)_{l \in \mathbb{N}} \subset \mathbb{N}^r$  satisfying some additional properties. Lemma 6.8 will ensure that sequences with such properties do exist.
 
 Let  $V$  denote the orthogonal complement to the vector  $\Theta$  in  $\mathbb{Z}^r$ . That is,
 
@@ -810,7 +780,7 @@ Recall that the notation  $\boldsymbol{k}_1 \leq \boldsymbol{k}_2$  means that t
 
 $$1/\log \rho(T_1), \dots, 1/\log \rho(T_r)$$
 
-are linearly independent over the rational numbers<sup>5</sup>. In that case, one can simply choose
+are linearly independent over the rational numbers[^5]. In that case, one can simply choose
 
 $$\boldsymbol{k}_l := \left( \left\lfloor \frac{l}{\log \rho(T_1)} \right\rfloor, \dots, \left\lfloor \frac{l}{\log \rho(T_r)} \right\rfloor \right), \quad \forall l \in \mathbb{N}.$$
 
@@ -826,11 +796,7 @@ Since all coordinates of  $\Theta$  are positive, there exists a nonnegative int
 
 $$\boldsymbol{a}_l := \lfloor l\lambda_1 \rfloor \boldsymbol{e}_1 + \dots + \lfloor l\lambda_s \rfloor \boldsymbol{e}_s \in V_+^\perp.$$
 
-The sequence  $(\boldsymbol{a}_l)_{l \geq l_0}$  agrees with the asymptotic (ii), but not necessarily with the partial order  $\leq$ . Let  $e := \sum_{i=1}^s \|\boldsymbol{e}_i\|$  and let  $\theta > 0$  denote the minimum of the coordinates of the vector  $\Theta$ . If  $l_1 \geq l_0$  and  $l_2 \geq l_1 + 2e/\theta$ ,
-
-<sup>5</sup>When  $r > 2$ , it is not known whether the pairwise multiplicative independence of the numbers  $\rho(T_i)$  implies that the reciprocals of their logarithms are linearly independent over  $\mathbb{Q}$ .
-
-then (6.11) implies that  $\mathbf{a}_{l_1} \leq \mathbf{a}_{l_2}$ . Set  $b := \lceil 2e/\theta \rceil$ . Let us define the sequence  $(\mathbf{k}_l)_{l \in \mathbb{N}} \subset \mathbb{N}^r$  by setting
+The sequence  $(\boldsymbol{a}_l)_{l \geq l_0}$  agrees with the asymptotic (ii), but not necessarily with the partial order  $\leq$ . Let  $e := \sum_{i=1}^s \|\boldsymbol{e}_i\|$  and let  $\theta > 0$  denote the minimum of the coordinates of the vector  $\Theta$ . If  $l_1 \geq l_0$  and  $l_2 \geq l_1 + 2e/\theta$ , then (6.11) implies that  $\mathbf{a}_{l_1} \leq \mathbf{a}_{l_2}$ . Set  $b := \lceil 2e/\theta \rceil$ . Let us define the sequence  $(\mathbf{k}_l)_{l \in \mathbb{N}} \subset \mathbb{N}^r$  by setting
 
 $$\mathbf{k}_{l_0+lb+j} := \mathbf{a}_{l_0+lb}$$
 
@@ -844,7 +810,7 @@ In this section, we state Theorem 7.2, a general lifting theorem dealing with fa
 
 $$(7.1.i) \quad \begin{pmatrix} f_{i,1}(\mathbf{z}_i) \\ \vdots \\ f_{i,m_i}(\mathbf{z}_i) \end{pmatrix} = A_i(\mathbf{z}_i) \begin{pmatrix} f_{i,1}(T_i\mathbf{z}_i) \\ \vdots \\ f_{i,m_i}(T_i\mathbf{z}_i) \end{pmatrix}$$
 
-where  $n_i$  and  $m_i$  are positive integers,  $\mathbf{z}_i = (z_{i,1}, \dots, z_{i,n_i})$  is a vector of indeterminates,  $T_i \in \mathcal{M}_{n_i}(\mathbb{N})$  with spectral radius  $\rho(T_i)$ ,  $A_i(\mathbf{z}_i)$  belongs to  $\text{GL}_{m_i}(\overline{\mathbb{Q}}(\mathbf{z}_i))$ , and  $f_{i,1}(\mathbf{z}_i), \dots, f_{i,m_i}(\mathbf{z}_i)$  belong to  $\overline{\mathbb{Q}}\{\mathbf{z}_i\}$ . We also let  $\boldsymbol{\alpha}_i \in (\overline{\mathbb{Q}}^*)^{n_i}$  and  $\mathbf{X}_i = (X_{i,1}, \dots, X_{i,m_i})$  denote a vector of indeterminates. Set  $\mathbf{z} := (\mathbf{z}_1, \dots, \mathbf{z}_r)$  and  $\boldsymbol{\alpha} := (\boldsymbol{\alpha}_1, \dots, \boldsymbol{\alpha}_r)$ .
+where  $n_i$  and  $m_i$  are positive integers,  $\mathbf{z}_i = (z_{i,1}, \dots, z_{i,n_i})$  is a vector of indeterminates,  $T_i \in \mathcal{M}_{n_i}(\mathbb{N})$  with spectral radius  $\rho(T_i)$ ,  $A_i(\mathbf{z}_i)$  belongs to  $\mathrm{GL}_{m_i}(\overline{\mathbb{Q}}(\mathbf{z}_i))$ , and  $f_{i,1}(\mathbf{z}_i), \dots, f_{i,m_i}(\mathbf{z}_i)$  belong to  $\overline{\mathbb{Q}}\{\mathbf{z}_i\}$ . We also let  $\boldsymbol{\alpha}_i \in (\overline{\mathbb{Q}}^*)^{n_i}$  and  $\mathbf{X}_i = (X_{i,1}, \dots, X_{i,m_i})$  denote a vector of indeterminates. Set  $\mathbf{z} := (\mathbf{z}_1, \dots, \mathbf{z}_r)$  and  $\boldsymbol{\alpha} := (\boldsymbol{\alpha}_1, \dots, \boldsymbol{\alpha}_r)$ .
 
 *Remark 7.1.* Note that one has to replace  $A_i(\mathbf{z}_i)$  by  $A_i(\mathbf{z}_i)^{-1}$  to obtain a system as in (3.1). However, it is more natural in our proof to work with systems written in the form (7.1.i). We recall that the notation  $\overline{\mathbb{Q}}(\mathbf{z})_{\boldsymbol{\alpha}}$  stands for the algebraic closure of  $\overline{\mathbb{Q}}(\mathbf{z})$  in  $\overline{\mathbb{Q}}\{\mathbf{z} - \boldsymbol{\alpha}\}$ .
 
@@ -1003,9 +969,7 @@ We will now prove the following lemma.
 
 **Lemma 8.5.** The ideal  $\mathcal{I}$  is a radical ideal of  $\overline{\mathbb{Q}}(\mathbf{z})[\mathbf{Y}]$ .
 
-*Proof.* Let  $P_1, P_2 \in \mathcal{I}$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[\mathbf{z}] \setminus \{0\}$  such that both  $a_1P_1$  and  $a_2P_2$  belong to  $\mathcal{A}[\mathbf{Y}]$ . By Lemma 8.4, we have that  $a_1P_1$  and  $a_2P_2$  belong to  $\mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2,  $a_1a_2(P_1 + P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1 + P_2 \in \mathcal{I}$ . Next, let  $P_1 \in \mathcal{I}$  and  $P_2 \in \overline{\mathbb{Q}}(\mathbf{z})[\mathbf{Y}]$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[\mathbf{z}] \setminus \{0\}$  such that  $a_1P_1 \in \mathcal{I}_{\mathcal{Z}_0}$  and  $a_2P_2 \in \mathcal{A}[\mathbf{Y}]$ . Since  $\mathcal{I}_{\mathcal{Z}_0}$  is an ideal,  $a_1a_2(P_1P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1P_2 \in \mathcal{I}$ . Finally, let  $P \in \overline{\mathbb{Q}}(\mathbf{z})[\mathbf{Y}]$  be such that  $P^r \in \mathcal{I}$  for some
-
- $r$ . Let  $a \in \overline{\mathbb{Q}}[\mathbf{z}] \setminus \{0\}$  be such that  $aP \in \overline{\mathbb{Q}}[\mathbf{z}, \mathbf{Y}]$ . Then  $a^r P^r \in \mathcal{A}[\mathbf{Y}]$  and, since  $P^r \in \mathcal{I}$ , it follows from (ii) of Lemma 8.4 that  $a^r P^r = (aP)^r \in \mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2, we conclude that  $aP \in \mathcal{I}_{\mathcal{Z}_0}$ . Hence,  $P \in \mathcal{I}$  and thus  $\mathcal{I}$  is a radical ideal.  $\square$ 
+*Proof.* Let  $P_1, P_2 \in \mathcal{I}$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[\mathbf{z}] \setminus \{0\}$  such that both  $a_1P_1$  and  $a_2P_2$  belong to  $\mathcal{A}[\mathbf{Y}]$ . By Lemma 8.4, we have that  $a_1P_1$  and  $a_2P_2$  belong to  $\mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2,  $a_1a_2(P_1 + P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1 + P_2 \in \mathcal{I}$ . Next, let  $P_1 \in \mathcal{I}$  and  $P_2 \in \overline{\mathbb{Q}}(\mathbf{z})[\mathbf{Y}]$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[\mathbf{z}] \setminus \{0\}$  such that  $a_1P_1 \in \mathcal{I}_{\mathcal{Z}_0}$  and  $a_2P_2 \in \mathcal{A}[\mathbf{Y}]$ . Since  $\mathcal{I}_{\mathcal{Z}_0}$  is an ideal,  $a_1a_2(P_1P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1P_2 \in \mathcal{I}$ . Finally, let  $P \in \overline{\mathbb{Q}}(\mathbf{z})[\mathbf{Y}]$  be such that  $P^r \in \mathcal{I}$  for some $r$ . Let  $a \in \overline{\mathbb{Q}}[\mathbf{z}] \setminus \{0\}$  be such that  $aP \in \overline{\mathbb{Q}}[\mathbf{z}, \mathbf{Y}]$ . Then  $a^r P^r \in \mathcal{A}[\mathbf{Y}]$  and, since  $P^r \in \mathcal{I}$ , it follows from (ii) of Lemma 8.4 that  $a^r P^r = (aP)^r \in \mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2, we conclude that  $aP \in \mathcal{I}_{\mathcal{Z}_0}$ . Hence,  $P \in \mathcal{I}$  and thus  $\mathcal{I}$  is a radical ideal.  $\square$
 
 **8.2. Estimates for the dimension of certain vector spaces.** Let  $\delta_1$  and  $\delta_2$  be two nonnegative integers. Set  $\mathcal{I}(\delta_1) := \mathcal{I} \cap \overline{\mathbb{Q}}(\mathbf{z})[\mathbf{Y}]_{\delta_1}$  and  $\mathcal{I}(\delta_1, \delta_2) := \mathcal{I} \cap \overline{\mathbb{Q}}[\mathbf{Y}, \mathbf{z}]_{\delta_1, \delta_2}$ . Note that  $\mathcal{I}(\delta_1, \delta_2)$  is a  $\overline{\mathbb{Q}}$ -vector subspace of  $\overline{\mathbb{Q}}[\mathbf{Y}, \mathbf{z}]_{\delta_1, \delta_2}$ . Let  $\mathcal{I}^c(\delta_1, \delta_2)$  denote a complement vector space in  $\overline{\mathbb{Q}}[\mathbf{Y}, \mathbf{z}]_{\delta_1, \delta_2}$ , that is
 
@@ -1067,9 +1031,7 @@ $$(8.8) \quad \dim V(\delta_1, \delta_2) \leq \dim \mathcal{I}^c(\delta_1, \delt
 
 where the underlying constant in  $\mathcal{O}$  depends on  $\delta_1$  but not on  $\delta_2$ .
 
-Now, let us estimate the dimension of  $V(\delta_1, \delta_2)$ . We first prove that all the linear forms  $L_{\boldsymbol{\gamma},i}$ ,  $1 \leq i \leq h - d$ ,  $\boldsymbol{\gamma} \in \Gamma(\delta_1, \delta_2)$  are linearly independent
-
-over  $\overline{\mathbb{Q}}$ . Let  $q_{i,\gamma}$  be algebraic numbers such that
+Now, let us estimate the dimension of  $V(\delta_1, \delta_2)$ . We first prove that all the linear forms  $L_{\boldsymbol{\gamma},i}$ ,  $1 \leq i \leq h - d$ ,  $\boldsymbol{\gamma} \in \Gamma(\delta_1, \delta_2)$  are linearly independent over  $\overline{\mathbb{Q}}$ . Let  $q_{i,\gamma}$  be algebraic numbers such that
 
 $$\sum_{i=1}^{h-d} \sum_{\gamma \in \Gamma(\delta_1, \delta_2)} q_{i,\gamma} L_{i,\gamma} = 0.$$
 
@@ -1187,7 +1149,7 @@ Thus,  $\sigma_{\mathbf{k}}(P)$  belongs to the ideal  $\mathcal{I}_{\mathcal{Z}
 
 **Fact 3.** Let  $P \in \mathcal{I}_{\mathcal{Z}_0}$  be such that  $P = \sigma_{\mathbf{k}}(Q)$  for some  $Q \in \mathcal{A}[\mathbf{Y}]$  and  $\mathbf{k} \in \mathcal{K}$ . Then  $Q \in \mathcal{I}_{\mathcal{Z}_0}$ .
 
-Consider a map  $\pi : \mathcal{Z}_0(\mathbf{k}) \rightarrow \mathbb{N}$  which sends every integer  $l \in \mathcal{Z}_0(\mathbf{k})$  to an ieger  $l' \in \mathcal{Z}_0$  such that  $\mathbf{k}_{l'} = \mathbf{k}_l + \mathbf{k}$ . It follows from Property (ii) of Definition 7.4 that  $|\pi(l) - l|$  is bounded. Since  $\mathcal{Z}_0(\mathbf{k})$  is piecewise syndetic, we infer from Property (v) of Lemma 6.2 that the set
+Consider a map  $\pi : \mathcal{Z}_0(\mathbf{k}) \rightarrow \mathbb{N}$  which sends every integer  $l \in \mathcal{Z}_0(\mathbf{k})$  to an integer  $l' \in \mathcal{Z}_0$  such that  $\mathbf{k}_{l'} = \mathbf{k}_l + \mathbf{k}$ . It follows from Property (ii) of Definition 7.4 that  $|\pi(l) - l|$  is bounded. Since  $\mathcal{Z}_0(\mathbf{k})$  is piecewise syndetic, we infer from Property (v) of Lemma 6.2 that the set
 
 $$\pi(\mathcal{Z}_0(\mathbf{k})) = \{\pi(l) : l \in \mathcal{Z}_0(\mathbf{k})\}$$
 
@@ -1285,7 +1247,7 @@ $$\mu = (\mu_{1,1}, \dots, \mu_{1,m_1}, \mu_{2,1}, \dots, \mu_{r,m_r}) \in \math
 
 then
 
-$$\mathbf{X}^\mu = \prod_{\substack{1 \leq i \leq r \\ 1 \leq j \leq m_i}} X_{i,j}^{\mu_{i,j}} \quad \text{and} \quad \mathbf{f}(z)^\mu = \prod_{\substack{1 \leq i \leq r \\ 1 \leq j \leq m_i}} f_{i,j}(z_i)^{\mu_{i,j}} \in \overline{\mathbb{Q}}\{z\}.$$
+$$\mathbf{X}^\mu = \prod_{\substack{1 \leq i \leq r \\ 1 \leq j \leq m_i}} \mathbf{X}_{i,j}^{\mu_{i,j}} \quad \text{and} \quad \mathbf{f}(z)^\mu = \prod_{\substack{1 \leq i \leq r \\ 1 \leq j \leq m_i}} f_{i,j}(z_i)^{\mu_{i,j}} \in \overline{\mathbb{Q}}\{z\}.$$
 
 Hence there exist  $\tau_1, \dots, \tau_t \in \overline{\mathbb{Q}}$  such that
 
@@ -1657,9 +1619,7 @@ Now, it just remains to find a lower bound for  $|b_{\mathbf{k}_l - \mathbf{k}_{
 
 $$(9.37) \quad \log H(b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\xi)^{(t^2+1)\delta_1}) \leq \beta_4 e^l \delta_1.$$
 
-Each  $\boldsymbol{\alpha}_i$  being by assumption regular w.r.t. (7.1.i),  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\xi) \neq 0$  for all  $l \geq l_0$ . Since the numbers  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\xi)$ ,  $l \geq l_0$ , belong to some fixed number
-
-field, we infer from (9.37) and Liouville's inequality (4.2) the existence of a real number  $\beta_5 > 0$  that does not depend on  $l$ ,  $\delta_1$ , and  $\delta_2$ , such that
+Each  $\boldsymbol{\alpha}_i$  being by assumption regular w.r.t. (7.1.i),  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\xi) \neq 0$  for all  $l \geq l_0$ . Since the numbers  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\xi)$ ,  $l \geq l_0$ , belong to some fixed number field, we infer from (9.37) and Liouville's inequality (4.2) the existence of a real number  $\beta_5 > 0$  that does not depend on  $l$ ,  $\delta_1$ , and  $\delta_2$ , such that
 
 $$(9.38) \quad |b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi})|^{(t^2+1)\delta_1} \geq e^{-\beta_5 e^l \delta_1}, \quad \forall l \geq l_0, \forall \delta_1 \in \mathbb{N}.$$
 
@@ -1725,7 +1685,7 @@ where
 
 $$\mathbf{V} := {}^t(\mathbf{X}^{\boldsymbol{\mu}_1}, \dots, \mathbf{X}^{\boldsymbol{\mu}_t}).$$
 
-It follows that  $Q_*(\mathbf{z}, \mathbf{X}) \in \overline{\mathbb{Q}}[\mathbf{z}, \varphi(T_{\mathbf{k}_{l_0}} \mathbf{z}), \mathbf{X}]$ . Since  $\varphi \circ T_{\mathbf{k}_{l_0}}$  is analytic at  $\boldsymbol{\alpha}$ , we deduce that  $Q_*(\mathbf{z}, \mathbf{X}) \in \overline{\mathbb{Q}}(\mathbf{z})_{\boldsymbol{\alpha}}[\mathbf{X}]$ . Moreover, since  $\Theta_{l_0}(T_{\mathbf{k}_{l_0}} \boldsymbol{\alpha}) = \Theta_{l_0}(\boldsymbol{\xi}) = \mathbf{R}_{\mathbf{k}_{l_0}}(\boldsymbol{\alpha})$ , we obtain that
+It follows that  $Q_*(\mathbf{z}, \mathbf{X}) \in \overline{\mathbb{Q}}[\mathbf{z}, \varphi(T_{\mathbf{k}_{l_0}} \mathbf{z}), \mathbf{X}]$ . Since  $\varphi \circ T_{\mathbf{k}_{l_0}}$  is analytic at  $\boldsymbol{\alpha}$ , we deduce that  $Q_*(\mathbf{z}, \mathbf{X}) \in \overline{Q(\mathbf{z})}_{\boldsymbol{\alpha}}[\mathbf{X}]$ . Moreover, since  $\Theta_{l_0}(T_{\mathbf{k}_{l_0}} \boldsymbol{\alpha}) = \Theta_{l_0}(\boldsymbol{\xi}) = \mathbf{R}_{\mathbf{k}_{l_0}}(\boldsymbol{\alpha})$ , we obtain that
 
 $$Q_*(\boldsymbol{\alpha}, \mathbf{X}) = \boldsymbol{\tau} \mathbf{V} = \sum_{j=1}^t \tau_j \mathbf{X}^{\boldsymbol{\mu}_j} = P_*(\mathbf{X}).$$
 
@@ -1753,15 +1713,15 @@ In this section, we complete the proof of our main results. Note that we establi
 
 **10.2. Proof of Corollary 3.5.** We first note that the inequality
 
-$$\text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\boldsymbol{\alpha}), \dots, f_m(\boldsymbol{\alpha})) \leq \text{tr.deg}_{\overline{\mathbb{Q}}}(z)(f_1(\mathbf{z}), \dots, f_m(\mathbf{z}))$$
+$$\text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\boldsymbol{\alpha}), \dots, f_m(\boldsymbol{\alpha})) \leq \text{tr.deg}_{\overline{\mathbb{Q}}}(z)(f_1(z), \dots, f_m(z))$$
 
 always holds. Recall that  $\mathbf{z} = (z_1, \dots, z_n)$ . When  $n = 1$ , this inequality is trivial. The general case can be proved by induction on  $n$ , arguing as in the proof of Lemma 10.1. Let  $\mathbb{K}$  denote the field of fractions of the ring  $\overline{\mathbb{Q}}(\mathbf{z})_{\boldsymbol{\alpha}}$ . Since  $\mathbb{K}$  is algebraic over  $\overline{\mathbb{Q}}(\mathbf{z})$ , we have
 
-$$\text{tr.deg}_{\overline{\mathbb{Q}}}(z)(f_1(\mathbf{z}), \dots, f_m(\mathbf{z})) = \text{tr.deg}_{\mathbb{K}}(f_1(\mathbf{z}), \dots, f_m(\mathbf{z})).$$
+$$\text{tr.deg}_{\overline{\mathbb{Q}}}(z)(f_1(z), \dots, f_m(z)) = \text{tr.deg}_{\mathbb{K}}(f_1(z), \dots, f_m(z)).$$
 
 It thus remains to prove that
 
-$$(10.1) \quad \text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\boldsymbol{\alpha}), \dots, f_m(\boldsymbol{\alpha})) \geq \text{tr.deg}_{\mathbb{K}}(f_1(\mathbf{z}), \dots, f_m(\mathbf{z})).$$
+$$(10.1) \quad \text{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\boldsymbol{\alpha}), \dots, f_m(\boldsymbol{\alpha})) \geq \text{tr.deg}_{\mathbb{K}}(f_1(z), \dots, f_m(z)).$$
 
 We follow the same strategy as the one used for proving the Siegel–Shidlovskii theorem in the framework of  $E$ -functions (see [27, Theorem 5.23, p. 230]). We first replace Proposition 5.1 in [27] by the following result.
 
@@ -1837,7 +1797,7 @@ as wanted.  $\square$
 
 **10.3. Proof of Corollary 3.9.** We first need the two following simple results.
 
-**Lemma 10.2.** Let  $z = (z_{1,1}, \dots, z_{1,n_1}, z_{2,1}, \dots, z_{r,n_r})$  be a tuple of  $n_1 + \dots + n_r$  distinct variables. For every  $i$ ,  $1 \leq i \leq r$ , let  $f_{i,1}(z_i), \dots, f_{i,m_i}(z_i) \in \overline{\mathbb{Q}}[[z_i]]$  be some power series, where  $z_i = (z_{i,1}, \dots, z_{i,n_i})$ . Then
+**Lemma 10.2.** *Let  $z = (z_{1,1}, \dots, z_{1,n_1}, z_{2,1}, \dots, z_{r,n_r})$  be a tuple of  $n_1 + \dots + n_r$  distinct variables. For every  $i$ ,  $1 \leq i \leq r$ , let  $f_{i,1}(z_i), \dots, f_{i,m_i}(z_i) \in \overline{\mathbb{Q}}[[z_i]]$  be some power series, where  $z_i = (z_{i,1}, \dots, z_{i,n_i})$ . Then*
 
 $$\begin{aligned} \text{tr.deg}_{\overline{\mathbb{Q}}}(z) \{f_{i,j}(z_i) : 1 \leq i \leq r, 1 \leq j \leq m_i\} &= \\ \sum_{i=1}^r \text{tr.deg}_{\overline{\mathbb{Q}}}(z_i) \{f_{i,j}(z_i) : 1 \leq j \leq m_i\}. \end{aligned}$$
 
@@ -1901,13 +1861,11 @@ where  $S := s_1 + \dots + s_r$  and, for every  $i$ ,  $1 \leq i \leq r$ ,  $s_
 
 $$\text{ht}\left(\text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E})\right) = \sum_{i=1}^r \text{ht}\left(\text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_i)\right).$$
 
-Set  $\mathcal{I} := \sum_{i=1}^r \text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_i \mid \mathcal{E})$ . Then the isomorphism<sup>6</sup>
+Set  $\mathcal{I} := \sum_{i=1}^r \text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_i \mid \mathcal{E})$ . Then the isomorphism[^6]
 
 $$\overline{\mathbb{Q}}[\mathbf{X}_1]/\text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_1) \otimes_{\overline{\mathbb{Q}}} \dots \otimes_{\overline{\mathbb{Q}}} \overline{\mathbb{Q}}[\mathbf{X}_r]/\text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_r) \cong \overline{\mathbb{Q}}[\mathbf{X}]/\mathcal{I}$$
 
 implies that  $\mathcal{I}$  is a prime ideal. Indeed, the tensor product of integral domains, over an algebraically closed field, is an integral domain. Furthermore, this isomorphism also gives that  $\text{ht}(\mathcal{I}) = \sum_{i=1}^r \text{ht}(\text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_i))$ . It follows that  $\text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E})$  and  $\sum_{i=1}^r \text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_i \mid \mathcal{E})$  are both prime ideals with the same height. By (10.9) and [56, Chapter VII, §7 (2)] these two ideals are equal. This ends the proof.  $\square$ 
-
-<sup>6</sup>See, for instance, [31, Chapter I, Exercise 3.15].
 
 11. PROOF OF THEOREM 1.1In this section, we show how to deduce Theorem 1.1 from the two purity theorems. We first prove the following lemma.
 
@@ -1936,11 +1894,7 @@ Furthermore, [8, Theorem 1.10] also ensures that  $\alpha$  is not a pole of the
 
 $$(11.4) \quad g(z) := a_1(\alpha)f_1(z^{q^l}) + \cdots + a_m(\alpha)f_m(z^{q^l}).$$
 
-Note that  $g(z)$  is an  $M_q$ -function for it is obtained as a linear combination over  $\overline{\mathbb{Q}}$  of  $M_q$ -functions<sup>7</sup>. Since  $f(\alpha)$  is transcendental, the vector  $(a_1(\alpha), \dots, a_m(\alpha))$  is nonzero. Then applying a suitable constant gauge transformation to the Mahler system associated with the matrix  $A_l(z^{q^l})$ , we can obtain a Mahler system which has a solution vector with  $g(z)$  as first
-
-<sup>7</sup>Indeed, if  $f(z)$  is an  $M_q$ -function then so is  $f(z^{q^l})$ .
-
-coordinate. Furthermore, since the point  $\alpha^q$  is regular w.r.t. (11.3),  $\alpha$  is a regular point w.r.t. this new system. On the other hand, we infer from (11.3) and (11.4) that  $g(\alpha) = f(\alpha)$ , as wanted.  $\square$ 
+Note that  $g(z)$  is an  $M_q$ -function for it is obtained as a linear combination over  $\overline{\mathbb{Q}}$  of  $M_q$ -functions[^7]. Since  $f(\alpha)$  is transcendental, the vector  $(a_1(\alpha), \dots, a_m(\alpha))$  is nonzero. Then applying a suitable constant gauge transformation to the Mahler system associated with the matrix  $A_l(z^{q^l})$ , we can obtain a Mahler system which has a solution vector with  $g(z)$  as first coordinate. Furthermore, since the point  $\alpha^q$  is regular w.r.t. (11.3),  $\alpha$  is a regular point w.r.t. this new system. On the other hand, we infer from (11.3) and (11.4) that  $g(\alpha) = f(\alpha)$ , as wanted.  $\square$
 
 *Proof of Theorem 1.1.* We keep on with the notation of Theorem 1.1. We assume that none of the numbers  $f_1(\alpha_1), \dots, f_r(\alpha_r)$  belong to  $\mathbb{K}$ , so that it remains to prove that  $f_1(\alpha_1), \dots, f_r(\alpha_r)$  are algebraically independent over  $\overline{\mathbb{Q}}$ . By [8, Corollaire 1.8], our assumption implies that the numbers  $f_1(\alpha_1), \dots, f_r(\alpha_r)$  are all transcendental. For every  $i$ ,  $1 \leq i \leq r$ , we let  $z_i$  denote an indeterminate.
 
@@ -1968,9 +1922,7 @@ Given  $k \in \{1, \dots, s\}$ , we consider the Mahler system in the variables 
 
 $$(T_k, \alpha_k := (\alpha_{i_{k,1}}, \dots, \alpha_{i_{k,\nu_k}})), \quad 1 \leq k \leq s,$$
 
-is admissible. Finally, the point  $\alpha_k$  is regular since each  $\alpha_i$  is regular w.r.t. (11.5.i). Since, by construction, the numbers  $\rho(T_1) = \rho_1, \dots, \rho(T_s) = \rho_s$  are pairwise multiplicatively independent, we can apply our second purity
-
-theorem, Theorem 3.8, to these  $s$  Mahler systems. We deduce that
+is admissible. Finally, the point  $\alpha_k$  is regular since each  $\alpha_i$  is regular w.r.t. (11.5.i). Since, by construction, the numbers  $\rho(T_1) = \rho_1, \dots, \rho(T_s) = \rho_s$  are pairwise multiplicatively independent, we can apply our second purity theorem, Theorem 3.8, to these  $s$  Mahler systems. We deduce that
 
 $$(11.6) \quad \text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}) = \sum_{k=1}^s \text{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_k \mid \mathcal{E}).$$
 
@@ -1996,9 +1948,7 @@ From the input data, one can first compute explicitly the *minimal inhomogeneous
 
 $$(11.7) \quad a_{-1}(z) + a_0(z)f(z) + a_1(z)f(z^q) + \dots + a_m(z)f(z^{q^m}) = 0$$
 
-where  $a_i(z) \in \overline{\mathbb{Q}}[z]$ ,  $-1 \leq i \leq m$ , are relatively prime and  $m$  is minimal. Let  $\rho$  be a lower bound for the modulus of the nonzero roots of the polynomials  $a_i(z)$ ,  $-1 \leq i \leq m$ , and  $\ell_0$  be a positive integer such that  $|\alpha|^{q^{\ell_0}} < \rho$ . Such an integer  $\ell_0$  can be effectively computed. Furthermore,  $\alpha^{q^{\ell_0}}$  is regular with
-
-respect to the linear Mahler system associated with Equation (11.7), so that the lifting theorem implies that the numbers
+where  $a_i(z) \in \overline{\mathbb{Q}}[z]$ ,  $-1 \leq i \leq m$ , are relatively prime and  $m$  is minimal. Let  $\rho$  be a lower bound for the modulus of the nonzero roots of the polynomials  $a_i(z)$ ,  $-1 \leq i \leq m$ , and  $\ell_0$  be a positive integer such that  $|\alpha|^{q^{\ell_0}} < \rho$ . Such an integer  $\ell_0$  can be effectively computed. Furthermore,  $\alpha^{q^{\ell_0}}$  is regular with respect to the linear Mahler system associated with Equation (11.7), so that the lifting theorem implies that the numbers
 
 $$1, f(\alpha^{q^{\ell_0}}), f(\alpha^{q^{\ell_0+1}}), \dots, f(\alpha^{q^{\ell_0+m-1}})$$
 
@@ -2028,9 +1978,7 @@ We first recall the following result due to Cobham [22]: if  $x$  is a real numb
 
 *Proof of Theorem 2.2.* Let us assume that  $x$  is a real number that is automatic in the two multiplicatively independent bases  $b_1$  and  $b_2$ . The result of Cobham mentioned just above implies that there exist two  $M$ -functions  $f_1(z)$  and  $f_2(z)$  with integer coefficients such that  $x = f_1(1/b_1) = f_2(1/b_2)$ . Note that the coefficients of these functions and the points  $1/b_1$  and  $1/b_2$  all belong to the field  $\mathbb{Q}$ . Since the numbers  $f_1(1/b_1)$  and  $f_2(1/b_2)$  are equal, they are obviously algebraically dependent over  $\overline{\mathbb{Q}}$ , and then Part (i) of Theorem 1.1 implies that one of them is rational. Hence  $x$  is rational.  $\square$ 
 
-*Proof of Theorem 2.3.* Let  $b_1, \dots, b_r \geq 2$  be multiplicatively independent integers and let us assume that for every  $i$ ,  $1 \leq i \leq r$ ,  $x_i$  is automatic in base  $b_i$ . The result of Cobham mentioned just above implies that, for every  $i$ ,  $1 \leq i \leq r$ , there exists an  $M$ -function  $f_i(z)$  with integer coefficients such
-
-that  $x_i = f_i(1/b_i)$ . Since the coefficients of  $f_i(z)$  and the point  $1/b_i$  all belong to  $\mathbb{Q}$ , we infer from [8, Corollaire 1.8] that either  $f_i(1/b_i)$  is rational or it is transcendental. Now, let us assume that  $x_1, \dots, x_r$  are all irrational. We thus deduce that these numbers are all transcendental. Since by assumption the numbers  $1/b_1, \dots, 1/b_r$  are multiplicatively independent, Part (i) of Theorem 1.1 implies that the numbers  $x_1 = f_1(1/b_1), \dots, x_r = f_r(1/b_r)$  are algebraically independent, as wanted.  $\square$ 
+*Proof of Theorem 2.3.* Let  $b_1, \dots, b_r \geq 2$  be multiplicatively independent integers and let us assume that for every  $i$ ,  $1 \leq i \leq r$ ,  $x_i$  is automatic in base  $b_i$ . The result of Cobham mentioned just above implies that, for every  $i$ ,  $1 \leq i \leq r$ , there exists an  $M$ -function  $f_i(z)$  with integer coefficients such that  $x_i = f_i(1/b_i)$ . Since the coefficients of  $f_i(z)$  and the point  $1/b_i$  all belong to  $\mathbb{Q}$ , we infer from [8, Corollaire 1.8] that either  $f_i(1/b_i)$  is rational or it is transcendental. Now, let us assume that  $x_1, \dots, x_r$  are all irrational. We thus deduce that these numbers are all transcendental. Since by assumption the numbers  $1/b_1, \dots, 1/b_r$  are multiplicatively independent, Part (i) of Theorem 1.1 implies that the numbers  $x_1 = f_1(1/b_1), \dots, x_r = f_r(1/b_r)$  are algebraically independent, as wanted.  $\square$
 
 *Proof of Theorem 2.4.* Let us assume that the functions  $f_1(z), \dots, f_r(z)$  are all irrational. Then, we infer from [52, Theorem 5.1.7] that they are all transcendental over  $\overline{\mathbb{Q}}(z)$ . Combining Nishioka's theorem and [18, Lemma 6], we deduce that there exists  $r > 0$  such that for all algebraic numbers  $\alpha$ , with  $0 < |\alpha| < r$ , the numbers  $f_1(\alpha), \dots, f_r(\alpha)$  are all transcendental. Picking such  $\alpha$  and applying Part (ii) of Theorem 1.1, we obtain that the numbers  $f_1(\alpha), \dots, f_r(\alpha)$  are algebraically independent over  $\overline{\mathbb{Q}}$ . Hence the functions  $f_1(z), \dots, f_r(z)$  are algebraically independent over  $\overline{\mathbb{Q}}(z)$ , as wanted.  $\square$ 
 
@@ -2085,9 +2033,9 @@ that  $x_i = f_i(1/b_i)$ . Since the coefficients of  $f_i(z)$  and the point  $
 - [45] C. Mauduit and C. G. Moreira, *Generalized Hausdorff dimensions of sets of real numbers with zero entropy expansion*, Ergodic Theory Dynam. Systems **32** (2012), 1073–1089.
 - [46] A. Medvedev, K. D. Nguyen, and T. Scanlon, *Skew-invariant curves and the algebraic independence of Mahler functions*, preprint arXiv:2203.05083 [math.NT], 79 pp.
 - [47] Yu. V. Nesterenko and A. B. Shidlovskii, *On the linear independence of values of  $E$ -functions*, Mat. Sb. **187** (1996), 93–108 ; translation in Sb. Math. 187 (1996), 1197–1211.
-- [48] L. Naguy and T. Szamuely, *A general theory of André's solution algebras*, to appear in Ann. Inst. Fourier.
-- [49] Ku. Nishioka, *New approach in Mahler's method*, J. reine angew. Math. **407** (1990), 202–219.
-- [50] Ku. Nishioka *Algebraic independence by Mahler's method and  $S$ -unit equations*, Compos. Math. **92** (1994), 87–110.
+- [48] L. Naguy and T. Szamuely, *A general theory of André’s solution algebras*, to appear in Ann. Inst. Fourier.
+- [49] Ku. Nishioka, *New approach in Mahler’s method*, J. reine angew. Math. **407** (1990), 202–219.
+- [50] Ku. Nishioka *Algebraic independence by Mahler’s method and  $S$ -unit equations*, Compos. Math. **92** (1994), 87–110.
 - [51] Ku. Nishioka *Algebraic independence of Mahler functions and their values*, Tohoku Math. J. **48** (1996), 51–70.
 - [52] Ku. Nishioka, Mahler functions and transcendence, Lecture Notes in Math. **1631**, Springer-Verlag, Berlin, 1997.
 - [53] P. Philippon, *Groupes de Galois et nombres automatiques*, J. Lond. Math. Soc. **92** (2015), 596–614.
@@ -2096,10 +2044,10 @@ that  $x_i = f_i(1/b_i)$ . Since the coefficients of  $f_i(z)$  and the point  $
 - [56] P. Samuel, O. Zariski, Commutative Algebra Vol. II, Graduate Texts in Mathematics **29** Springer-Verlag, New York-Heidelberg, 1975.
 - [57] R. Schäfke and M. Singer, *Consistent systems of linear differential and difference equations*, J. Eur. Math. Soc. **21** (2019), 2751–2792.
 - [58] A. B. Shidlovskii, Transcendental Numbers, de Gruyter Stud. Math. **12**, de Gruyter, Berlin, 1989.
-- [59] P. Shmerkin, *On Furstenberg's intersection conjecture, self-similar measures, and the  $L^q$  norms of convolutions*, Annals of Math. **189** (2019), 319–391.
+- [59] P. Shmerkin, *On Furstenberg’s intersection conjecture, self-similar measures, and the  $L^q$  norms of convolutions*, Annals of Math. **189** (2019), 319–391.
 - [60] E. Szemerédi, *On sets of integers containing no  $k$  elements in arithmetic progression*, Acta Arith. **27** (1975), 199–245.
 - [61] M. Waldschmidt, Diophantine approximation on linear algebraic groups. Transcendence properties of the exponential function in several variables, Grundlehren der Mathematischen Wissenschaften **326**, Springer-Verlag, Berlin, 2000.
-- [62] M. Wu, *A proof of Furstenberg's conjecture on the intersections of  $\times$ -p- and  $\times$ -q-invariant sets*, Annals of Math. **189** (2019), 707–751.
+- [62] M. Wu, *A proof of Furstenberg’s conjecture on the intersections of  $\times$ -p- and  $\times$ -q-invariant sets*, Annals of Math. **189** (2019), 707–751.
 - [63] U. Zannier, *On a functional equation relating a Laurent series  $f(x)$  to  $f(x^m)$* , Aequationes Math. **55** (1998), 15–43.
 
 UNIV LYON, UNIVERSITÉ CLAUDE BERNARD LYON 1, CNRS UMR 5208, INSTITUT  
@@ -2109,3 +2057,17 @@ UNIV LYON, UNIVERSITÉ CLAUDE BERNARD LYON 1, CNRS UMR 5208, INSTITUT
 UNIV LYON, UNIVERSITÉ CLAUDE BERNARD LYON 1, CNRS UMR 5208, INSTITUT  
  CAMILLE JORDAN, F-69622 VILLEURBANNE CEDEX, FRANCE  
 *Email address:* colin.faverjon@riseup.net
+
+[^1]: This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
+
+[^2]: See Definition 3.2.
+
+[^3]: The reader will take care that we use two totally different notions of regularity in this paper.
+
+[^4]: This fact only very recently became known. It is an easy consequence of Theorem 3.8, but it can also be obtained by combining the results in [3] and [25].
+
+[^5]: When  $r > 2$ , it is not known whether the pairwise multiplicative independence of the numbers  $\rho(T_i)$  implies that the reciprocals of their logarithms are linearly independent over  $\mathbb{Q}$ .
+
+[^6]: See, for instance, [31, Chapter I, Exercise 3.15].
+
+[^7]: Indeed, if  $f(z)$  is an  $M_q$ -function then so is  $f(z^{q^l})$ .

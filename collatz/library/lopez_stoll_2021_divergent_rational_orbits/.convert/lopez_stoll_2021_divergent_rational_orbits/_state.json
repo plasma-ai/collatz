@@ -12,18 +12,18 @@
   "source": {
     "name": "lopez_stoll_2021_divergent_rational_orbits.pdf",
     "size": 3711557,
-    "mtime_ns": 1790154592706207545,
+    "mtime_ns": 1790582607479645736,
     "pages": 51,
     "sha256": "e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c9a6c714a40bee8c96b30a50897658184223d5afca4037f24e323833f40149d9",
+      "stamp": "1f0029e347a5010f3dc295d34010ab0b94b0f5a9ef01e23b729fa232ca228c75",
       "sha256": "1e0b0992206560b178c29b5ca4e693da897b67c57e6347396e8cbebbeba8448e"
     },
     "tex": {
-      "stamp": "4c5dbb45cbf041c568443d1f54e9238f736c8a7d783db81504102ecf6959de44",
+      "stamp": "2ab440cf5ce8a164d115c37e90cb8144ed4f36f4a782e615dbea00ac87b7fe3a",
       "sha256": "bd4867440c408adf61db1648daae562c5cf4b793f88b23f4218e4adb35669c07"
     }
   },

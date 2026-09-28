@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:10:01.791515Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:25:08.790613Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "f4daee11b5b253639d8ef0833a834bbde9b984a42110802995f249b6ac9f74db",
+  "seed_sha256": "ba75607abd8090c0d9bcb17d57d4c8eeaf1775f972cafa11dd85ac9f248e75ab",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "korec_1994_density_estimate.pdf",
     "size": 383521,
-    "mtime_ns": 1790154592675317411,
+    "mtime_ns": 1790582607378405512,
     "pages": 6,
     "sha256": "3111bcc638a563fa4395d8a090a4b563116f1ffe30aee136f6e24a76d4d97c77",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:08.790613Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 13.918,
+      "pages": 6,
+      "chars": 8143,
+      "sha256": "18300188ae690be3b84fab7faae4728de09b1089e766662f1db59a13554b6822",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8487420430433464,
+      "tokens": 1604
     },
     "marker": {
       "timestamp": "2026-09-23T11:10:01.791515Z",
@@ -53,7 +53,7 @@
       "chars": 8379,
       "sha256": "bfe37f2fd5632e8eb68c37121a0c23d0ec573286e5b0e1dd37082326efa667d6",
       "notes": null,
-      "similarity": 0.7984701382759635,
+      "similarity": 0.7919976463665784,
       "tokens": 1661
     },
     "marker-ocr": {
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:08:40.690212Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:23:11.204687Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 48.8,
+      "seconds": 22.714,
       "pages": 6,
-      "chars": 8384,
-      "sha256": "f4daee11b5b253639d8ef0833a834bbde9b984a42110802995f249b6ac9f74db",
+      "chars": 8369,
+      "sha256": "ba75607abd8090c0d9bcb17d57d4c8eeaf1775f972cafa11dd85ac9f248e75ab",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 1681
+      "tokens": 1680
     },
     "markitdown": {
       "timestamp": null,

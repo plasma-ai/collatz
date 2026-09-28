@@ -26,9 +26,7 @@ Symbolic dynamics as the authors conceive it forms one of the three divisions
 2. (2) symbolic dynamics,
 3. (3) existence of space forms,
 
-of the whole theory. The representation theory is concerned with the conditions on space forms under which trajectories admit a one-to-one symbolic representation in terms of which the recurrence or transitivity of the trajectory can be determined. These conditions will involve the Poincaré fundamental
-
-group of the space and differential conditions such as that of uniform instability (cf. Morse [4], p. 64). In (3) one is concerned with the existence of space forms satisfying the conditions discovered in (1). The questions involved are rather deep extensions of the Hilbert, Koebe theory of spaces of negative curvature (cf. Hilbert [1], and Koebe [1]). A simple typical theorem is that there exists no two-dimensional Riemannian manifold of the topological type of the torus satisfying the condition of uniform geodesic instability. The bearing of such studies on questions of topological and metric transitivity will be made clear in later papers.
+of the whole theory. The representation theory is concerned with the conditions on space forms under which trajectories admit a one-to-one symbolic representation in terms of which the recurrence or transitivity of the trajectory can be determined. These conditions will involve the Poincaré fundamental group of the space and differential conditions such as that of uniform instability (cf. Morse [4], p. 64). In (3) one is concerned with the existence of space forms satisfying the conditions discovered in (1). The questions involved are rather deep extensions of the Hilbert, Koebe theory of spaces of negative curvature (cf. Hilbert [1], and Koebe [1]). A simple typical theorem is that there exists no two-dimensional Riemannian manifold of the topological type of the torus satisfying the condition of uniform geodesic instability. The bearing of such studies on questions of topological and metric transitivity will be made clear in later papers.
 
 **2. Symbolic sequences.** Having seen the significance of symbolic sequences we shall now develop their theory on an independent basis. We start with a finite set of  $\mu$  distinct symbols termed *generating symbols*. We suppose that  $\mu > 1$ . If  $a_n$  represents a generating symbol, sequences of the form
 
@@ -84,7 +82,7 @@ and these similar elements serve to define a symbolic element  $E$ . There are j
 
 $$c_{r-m} \cdots c_r \cdots c_{r+m}$$
 
-is centered at  $c_r$ . Let  $E_1$  and  $E_2$  be represented by indexed elements  $E(r, a)$  and  $E(s, b)$  respectively. If  $E_1 \not\equiv E_2$ , let  $m$  be the length of the longest  $I$ -blocks of  $(a)$  and  $(b)$  which are similar and centered at  $a_r$  and  $b_s$  respectively. We then set
+is centered at  $c_r$ . Let  $E_1$  and  $E_2$  be represented by indexed elements  $E(r, a)$  and  $E(s, b)$  respectively. If  $E_1 \neq E_2$ , let  $m$  be the length of the longest  $I$ -blocks of  $(a)$  and  $(b)$  which are similar and centered at  $a_r$  and  $b_s$  respectively. We then set
 
 $$(3.1) \quad E_1 E_2 = E(r, a) E(s, b) = 1/m \quad (m \neq 0).$$
 
@@ -168,7 +166,9 @@ $$(4.1) \quad [D_r(a), D_r(b)] = [a, b].$$
 
 Since  $D_r(D_{-r}(a)) = (a)$ , it is sufficient to prove (4.1) under the assumption that  $r > 0$ . Denoting  $D_r(b)$  by  $(b')$  we have
 
-$$\begin{aligned} \frac{1}{2n+1} \sum_{-n}^n |a'_i - b'_i| &= \frac{1}{2n+1} \sum_{-n-r}^{n-r} |a_i - b_i| \\ &= \frac{1}{2n+1} \sum_{-n}^n |a_i - b_i| + \frac{1}{2n+1} \sum_{-n-r}^{n-1} |a_i - b_i| - \frac{1}{2n+1} \sum_{n-r+1}^n |a_i - b_i|. \end{aligned}$$
+$$\frac{1}{2n+1} \sum_{-n}^n |a'_i - b'_i| = \frac{1}{2n+1} \sum_{-n-r}^{n-r} |a_i - b_i|$$
+
+$$= \frac{1}{2n+1} \sum_{-n}^{+n} |a_i - b_i| + \frac{1}{2n+1} \sum_{-n-r}^{-n-1} |a_i - b_i| - \frac{1}{2n+1} \sum_{n-r+1}^n |a_i - b_i|.$$
 
 Since  $0 \leq |a_i - b_i| \leq 1$ , the last two terms approach 0 as  $n$  becomes infinite. Thus
 
@@ -186,9 +186,7 @@ $$a_1, \cdots, a_p, a_1^{-1}, \cdots, a_p^{-1}, \quad (p > 1)$$
 
 in which  $a_i^{-1}$  is termed the inverse of  $a_i$ . In this case a sequence is inadmissible if a symbol and its successor are inverses. In other cases a circular order  $C$  of the generating symbols may appear and an integer  $r$ , with the restriction that  $p$ -blocks in the order  $C$  with  $p > r$  are to be excluded. Another type of restriction prohibits successive blocks of certain definite forms.
 
-In general problems restrictions of all of these types will appear. What these restrictions are in any problem depends upon the underlying group theory and topology. A detailed study of these restrictions will appear in a later
-
-paper. In the present paper we are fortunately able to abstract the essentials of these conditions as follows.
+In general problems restrictions of all of these types will appear. What these restrictions are in any problem depends upon the underlying group theory and topology. A detailed study of these restrictions will appear in a later paper. In the present paper we are fortunately able to abstract the essentials of these conditions as follows.
 
 Certain blocks of the generating symbols will be distinguished and termed admissible. A ray or trajectory all of whose subblocks are admissible will be termed admissible as well as any element based on an admissible trajectory. The conditions of admissibility on blocks are as follows.
 
@@ -212,9 +210,7 @@ To show that  $\Omega$  is perfect let  $E$  be an arbitrary admissible element.
 
 $$(5.1) \quad \dots e_{-n-2} e_{-n-1} A e_{n+1} e_{n+2} \dots,$$
 
-where the symbols  $e_i$  and  $e_{-i}$ ,  $i > n$ , can be successively chosen in two different
-
-ways. Let  $E'$  be an element of index 0 based on (5.1). With the freedom of choice of the symbols  $e_t$  and  $e_{-t}$  it appears that the elements  $E'$  include elements different from  $E$ . But these elements also include elements arbitrarily near  $E$  since  $A$  is arbitrarily long.
+where the symbols  $e_i$  and  $e_{-i}$ ,  $i > n$ , can be successively chosen in two different ways. Let  $E'$  be an element of index 0 based on (5.1). With the freedom of choice of the symbols  $e_t$  and  $e_{-t}$  it appears that the elements  $E'$  include elements different from  $E$ . But these elements also include elements arbitrarily near  $E$  since  $A$  is arbitrarily long.
 
 The set  $\Omega$  is accordingly perfect. It is totally disconnected since the space  $M$  is totally disconnected, and the proof of the theorem is complete.
 
@@ -298,9 +294,7 @@ The sets  $H_n$  form a decreasing sequence of closed sets. It follows from the 
 
 Every  $n$ -block of  $s$  is in  $t$  since  $s$  is minimal, so that  $s$  is a limit trajectory of  $t$ . To show that  $t$  is minimal, let  $r$  be one of its limit trajectories. Then  $r$  is also a limit trajectory of  $s$ . Since  $s$  is minimal, the  $n$ -th permutation numbers of  $t$  and  $r$  equal that of  $s$ , and so equal each other. Hence  $t$  is minimal, and the proof is complete.
 
-The set of limit trajectories of a trajectory  $t$  will be termed the *derived set* of  $t$ . If  $s$  is a non-periodic minimal trajectory, each member of its derived set  $S$  has  $s$  as a limit trajectory, and hence has the same derived set. That
-
-this property is characteristic of non-periodic minimal trajectories is implied by the following theorem.
+The set of limit trajectories of a trajectory  $t$  will be termed the *derived set* of  $t$ . If  $s$  is a non-periodic minimal trajectory, each member of its derived set  $S$  has  $s$  as a limit trajectory, and hence has the same derived set. That this property is characteristic of non-periodic minimal trajectories is implied by the following theorem.
 
 **THEOREM 6.3.** *A set  $S$  of trajectories which is the derived set of each of its members consists of non-periodic minimal trajectories.*
 
@@ -450,7 +444,7 @@ It may happen that  $R(n + 1) = R(n) + 1$  for infinitely many values of  $n$  a
 
 Recall that the symbols  $\alpha$  and  $\beta$  can be combined in any way to form admissible blocks. We here take  $\alpha$  and  $\beta$  as 1 and 2 respectively. Set
 
-$$(8.0) \quad \begin{array}{ccc} a_0 = 1, & b_0 = 2, & \\ a_1 = a_0 b_0, & b_1 = b_0 a_0, & \\ \dots & \dots & \dots \\ a_{n+1} = a_n b_n, & b_{n+1} = b_n a_n, & \end{array}$$
+$$(8.0) \quad \begin{array}{ll} a_0 = 1, & b_0 = 2, \\ a_1 = a_0 b_0, & b_1 = b_0 a_0, \\ \dots & \dots \\ a_{n+1} = a_n b_n, & b_{n+1} = b_n a_n, \end{array}$$
 
 understanding that the blocks  $a_n b_n$  and  $b_n a_n$  are to be expanded as blocks of 1's and 2's of length  $2^{n+1}$ . The  $I$ -trajectory  $T$  shall have the representation
 
@@ -482,9 +476,7 @@ Relations (8.6) are clearly true when  $n = 0$ , and their truth in general foll
 
 $$\begin{aligned} a_{n+1}^{-1} &= (a_n b_n)^{-1} = b_n^{-1} a_n^{-1}, \\ b_{n+1}^{-1} &= (b_n a_n)^{-1} = a_n^{-1} b_n^{-1}. \end{aligned}$$
 
-From (8.6) we infer that the  $2^n$ -block of (8.1) whose final index is  $-1$  is  $a_n^{-1} = a_n$  when  $n$  is even and  $a_n^{-1} = b_n$  when  $n$  is odd. Thus the  $2^{n+1}$ -block
-
-whose initial index is —  $2^n$  is  $a_n a_n$  when  $n$  is even and  $b_n a_n$  when  $n$  is odd. Each block of  $T$  appears in such a  $2^{n+1}$ -block for  $n$  sufficiently large. Since
+From (8.6) we infer that the  $2^n$ -block of (8.1) whose final index is  $-1$  is  $a_n^{-1} = a_n$  when  $n$  is even and  $a_n^{-1} = b_n$  when  $n$  is odd. Thus the  $2^{n+1}$ -block whose initial index is —  $2^n$  is  $a_n a_n$  when  $n$  is even and  $b_n a_n$  when  $n$  is odd. Each block of  $T$  appears in such a  $2^{n+1}$ -block for  $n$  sufficiently large. Since
 
 $$a_{n+3} = a_n b_n b_n a_n b_n a_n a_n b_n,$$
 
@@ -600,9 +592,7 @@ $$(8.12) \quad \rho(2m+1) = 2\rho(m+1).$$
 
 $$(8.13) \quad \rho(2m+1) \geq 2\rho(m+1).$$
 
-It remains to show that the equality prevails in (8.13). To that end let  $B$  be a  $2\rho(m+1)$ -block of  $T$ , and let  $c'$  and  $c''$  be respectively the symbols pre-
-
-ceding and following  $B$ . Let  $x$  be an arbitrary  $(2m+1)$ -block of  $T$ . We distinguish between several cases:
+It remains to show that the equality prevails in (8.13). To that end let  $B$  be a  $2\rho(m+1)$ -block of  $T$ , and let  $c'$  and  $c''$  be respectively the symbols preceding and following  $B$ . Let  $x$  be an arbitrary  $(2m+1)$ -block of  $T$ . We distinguish between several cases:
 
 Case 1. The index of  $c'$  is even, that of  $x$  odd.
 
@@ -636,9 +626,7 @@ Thus as  $r$  ranges over the values  $0, 1, 2, \dots$  and  $p$  over the corre
 
 $$(8.15) \quad \rho(n) = 10 \cdot 2^r + p - 1.$$
 
-When  $r = 0$  in (8.14)  $p = 2$  and  $n = 3$ . We have seen that  $\rho(3) = 11$ ,
-
-so that (8.15) holds when  $n = 3$ . When  $r = 1$ , we see that  $p = 2$  and 3 while  $n = 4$  and 5 respectively in (8.14). Relation (8.15) affirms that  $\rho(4) = 21$  and  $\rho(5) = 22$ , and these values are correct as follows from (8.11) and (8.12) respectively upon setting  $m = 2$ . We proceed inductively assuming that (8.15) holds for a fixed  $r$  and the related values of  $p$ , and seek to prove that
+When  $r = 0$  in (8.14)  $p = 2$  and  $n = 3$ . We have seen that  $\rho(3) = 11$ , so that (8.15) holds when  $n = 3$ . When  $r = 1$ , we see that  $p = 2$  and 3 while  $n = 4$  and 5 respectively in (8.14). Relation (8.15) affirms that  $\rho(4) = 21$  and  $\rho(5) = 22$ , and these values are correct as follows from (8.11) and (8.12) respectively upon setting  $m = 2$ . We proceed inductively assuming that (8.15) holds for a fixed  $r$  and the related values of  $p$ , and seek to prove that
 
 $$(8.16) \quad \rho(\mu) = 10 \cdot 2^{r+1} + q - 1$$
 
@@ -704,7 +692,7 @@ We are thus led to the following theorem.
 
 **THEOREM 8.3.** *If  $\rho(n)$  is the recurrency function of  $T$ ,*
 
-$$(8.21) \quad \lim_{n \rightarrow \infty} \inf \frac{\rho(n)}{n} = \frac{11}{2}, \quad \limsup_{n \rightarrow \infty} \frac{\rho(n)}{n} = 10,$$
+$$(8.21) \quad \liminf_{n \rightarrow \infty} \frac{\rho(n)}{n} = \frac{11}{2}, \quad \limsup_{n \rightarrow \infty} \frac{\rho(n)}{n} = 10,$$
 
 and 10 and 11/2 are the limits respectively of  $\rho(n)/n$  for sequences of values of  $n$  given by
 
@@ -722,9 +710,7 @@ For all values of  $n$ ,  $\rho(n) < 10n$ , while for each positive  $e$  and su
 
 That the trajectory  $T$  is not periodic follows from Theorem 7.6.
 
-In § 4 a trajectory has been defined as almost periodic if it admits a
-
-relatively dense set of  $\epsilon$ -translations for any positive  $\epsilon$ . We show that a recurrent trajectory is not necessarily almost periodic by proving that the Morse recurrent trajectory admits only the trivial  $\epsilon$ -translation if  $\epsilon < 1/4$ . To that end we first prove two lemmas.
+In § 4 a trajectory has been defined as almost periodic if it admits a relatively dense set of  $\epsilon$ -translations for any positive  $\epsilon$ . We show that a recurrent trajectory is not necessarily almost periodic by proving that the Morse recurrent trajectory admits only the trivial  $\epsilon$ -translation if  $\epsilon < 1/4$ . To that end we first prove two lemmas.
 
 **LEMMA 8.5.** *If  $\cdots \delta_1 \delta_0 \delta_1 \cdots$  is a sequence of the numbers 0 or 1, and  $p$  and  $\kappa$  are integers,  $\kappa > 0$ , then*
 
@@ -784,9 +770,7 @@ where  $(c)$  is again the indexed representation (8.1) of the Morse recurrent t
 
 $$\sigma_n = \sum_{i=n}^{n+3} |c'_i - c_i| = \sum_{i=n}^{n+3} |c_{i-r} - c_i|.$$
 
-Since  $r$  is odd, the first indices of  $c_{n-r}c_{n-r+1}c_{n-r+2}c_{n-r+3}$  and  $c_nc_{n+1}c_{n+2}c_{n+3}$  are not
-
-congruent mod 2. It follows from Lemma 8.3 that these two 4-blocks cannot be similar, so that  $\sigma_n \equiv 1$ . Applying Lemma 8.5, we find that
+Since  $r$  is odd, the first indices of  $c_{n-r}c_{n-r+1}c_{n-r+2}c_{n-r+3}$  and  $c_nc_{n+1}c_{n+2}c_{n+3}$  are not congruent mod 2. It follows from Lemma 8.3 that these two 4-blocks cannot be similar, so that  $\sigma_n \equiv 1$ . Applying Lemma 8.5, we find that
 
 $$\begin{aligned} [D_r(c), (c)] &= \limsup_{n \rightarrow \infty} \frac{1}{2n+1} \sum_{i=-n}^n |c'_i - c_i| \\ &= \limsup_{n \rightarrow \infty} \frac{1}{8n+1} \sum_{i=-4n}^{4n+3} |c'_i - c_i| \\ &= \limsup_{n \rightarrow \infty} \frac{1}{8n+1} \sum_{i=-n}^n \sigma_{4i}. \end{aligned}$$
 
@@ -902,7 +886,7 @@ $$R(n + r - 1) - r + 1 = R'(n) \geq 2n + P(r) - 1,$$
 
 from which (9.3) follows upon setting  $m = n + r - 1$ .
 
-Before coming to the next theorem we s shall need the following definition.
+Before coming to the next theorem we shall need the following definition.
 
 *A definition.* Let there be given a finite set  $S$  of  $q$ -blocks  $B_1, \dots, B_p$  of a set of generating symbols. Let  $n$  be a positive integer less than  $q$ . A least integer  $r(n) \leq q$  (if such exists) such that each  $n$ -block appearing in a block of the set  $S$  appears in each  $r(n)$ -subblock of each of the blocks  $B_j$  will be called the  $n$ -th *recurrency index* of the set  $S$ . For example, let the blocks  $B_i$  be the blocks
 
@@ -922,7 +906,7 @@ $$(9.5) \quad R^*(m) \leq r(m).$$
 
 $$(9.6) \quad R^*(s + 1) > sr,$$
 
-or else  $R^*(s + 1)$  fails to exist.
+*or else  $R^*(s + 1)$  fails to exist.*
 
 Statement (a) has already been proved. We therefore turn to the proof of (b).
 
@@ -1118,9 +1102,7 @@ $$(11.4) \quad Ac_n, \dots, Ac_1$$
 
 appear in  $M_r$ , if at all, in the order written. One of the blocks (11.4) is inadmissible since the last symbol in  $A$  cannot be followed by its inverse. If  $Ac_1$  is in  $M_r$ , all other admissible blocks in (11.4) are in  $M_r$ . If  $Ac_1$  is not admissible,  $Ac_2$  is admissible and is in  $M_r$  only if all of its predecessors in (11.4) are in  $M_r$ . We set  $E = c_1^{r-1}$ . We continue with a proof of (a) and (b).
 
-(a). *The block  $M_r$  ends with  $E$ . If  $M_r$  ended with an  $(r-1)$ -block  $A \neq E$ ,  $M_r$  could not begin with  $A$ , since  $M_r$  begins with  $E$ .  $A$  would then*
-
-appear in  $M_r$  at most  $n - 1$  times; otherwise some one of the  $n - 1$  admissible blocks  $c_4A$  would appear twice. Following  $A$ 's last appearance we can continue  $M_r$  with  $c_2$  (or  $c_1$  if  $Ac_2$  is inadmissible), contrary to the hypothesis that  $M_r$  ends with  $A$ . Hence  $M_r$  ends with  $E$ .
+(a). *The block  $M_r$  ends with  $E$ . If  $M_r$  ended with an  $(r-1)$ -block  $A \neq E$ ,  $M_r$  could not begin with  $A$ , since  $M_r$  begins with  $E$ .  $A$  would then* appear in  $M_r$  at most  $n - 1$  times; otherwise some one of the  $n - 1$  admissible blocks  $c_4A$  would appear twice. Following  $A$ 's last appearance we can continue  $M_r$  with  $c_2$  (or  $c_1$  if  $Ac_2$  is inadmissible), contrary to the hypothesis that  $M_r$  ends with  $A$ . Hence  $M_r$  ends with  $E$ .
 
 (b). The block  $M_r$  ends with  $Ec_1$ . Suppose  $M_r$  ends with an  $r$ -block  $B \not\equiv Ec_1$ . Set  $B = bE$  in accordance with (a). We are supposing that  $b \not\equiv c_1$ . The block  $E$  appears  $n$  times in  $M_r$ ; otherwise  $M_r$  could be continued. Hence  $Ec_1$  appears in  $M_r$  but not at the end. But  $Ec_1$  cannot be continued in accordance with the Martin rule. From this contradiction we infer the truth of (b).
 
@@ -1142,9 +1124,7 @@ $$\theta(r) = n(n-1)^{r-1} + r - 1.$$
 
 With this understood we shall prove the following theorem.
 
-THEOREM 11.3. When there are  $n$  generating symbols subject merely to
-
-the restriction of inverses, each ergodic function  $\psi(r)$  is at least  $\theta(r)$  and there exists an ergodic function  $\phi(r)$  such that
+THEOREM 11.3. When there are  $n$  generating symbols subject merely to the restriction of inverses, each ergodic function  $\psi(r)$  is at least  $\theta(r)$  and there exists an ergodic function  $\phi(r)$  such that
 
 $$(11.5) \quad \phi(r) < \left( \frac{n-1}{n-2} \right) n(n-1)^{r-1} < \frac{n-1}{n-2} \theta(r).$$
 
@@ -1206,9 +1186,7 @@ In proving (a) we have defined  $r$ -coverings  $A_r$ ,  $r=1, 2, \dots$ , such 
 
 **12. Category and sets of transitive rays.** In this section we shall determine the category of the set of transitive rays or of sets of relatively transitive rays. More particularly, we shall determine the category of various subsets of transitive rays defined by limitations on the ergodic functions. In this way we obtain an idea of the distribution of transitive rays. A similar use can be made of measure theory (cf. § 13), but the development of this phase of the theory is deferred to a later paper.
 
-In the category theory, the space used will be the space  $S$  of admissible rays with the Baire metric. Cf. § 4. Recall that the space  $S$  is compact, perfect, and totally disconnected. Let  $H$  be a perfect subset of  $S$ . A set  $A$  is of the *first category* relative to  $H$  if it is the sum of an at most enumerable set of nowhere dense (relative to  $H$ ) subsets of  $H$ . These subsets will be called the components of  $A$ . The components of  $A$  may vary from the extreme
-
-case where they are all null to the case where they are perfect. The complement  $H - A$  of a set  $A$  of the first category is termed a *residual set* of the second category. Such a set is everywhere dense in  $H$  and has the power of the continuum. Cf. Hobson [1], p. 132.
+In the category theory, the space used will be the space  $S$  of admissible rays with the Baire metric. Cf. § 4. Recall that the space  $S$  is compact, perfect, and totally disconnected. Let  $H$  be a perfect subset of  $S$ . A set  $A$  is of the *first category* relative to  $H$  if it is the sum of an at most enumerable set of nowhere dense (relative to  $H$ ) subsets of  $H$ . These subsets will be called the components of  $A$ . The components of  $A$  may vary from the extreme case where they are all null to the case where they are perfect. The complement  $H - A$  of a set  $A$  of the first category is termed a *residual set* of the second category. Such a set is everywhere dense in  $H$  and has the power of the continuum. Cf. Hobson [1], p. 132.
 
 1)-Let  $R$  be a given ray. The rays obtained by deleting a finite initial block of  $R$  will be said to be *based* on  $R$ , those obtained by the inverse process of adding a finite block to  $R$  will be termed *extensions* of  $R$ . The rays which are limit rays in the space  $S$  of the set of rays based on  $R$  will be called *limit rays* of  $R$ . A ray  $R$  which is a limit ray of itself will be said to be *transitive relative to its limit rays*. It is thereby necessary and sufficient that  $R$  be non-periodic and that every block of  $R$  appear infinitely many times in  $R$ . The limit rays of a relatively transitive ray  $R$  form a closed set  $H$ . This set is identical with its derived set since each ray based on  $R$  is a limit ray of the set. The set  $H$  is accordingly perfect. Concerning the set  $H$  we have the following theorem.
 
@@ -1284,7 +1262,7 @@ Let  $H(n)$  be a block of minimum length  $\theta(n)$  covering all admissible 
 
 **THEOREM 12.5.** *The set  $G$  of transitive rays with ergodic function  $\phi(n)$  such that*
 
-$$(12.4) \quad \lim_{n \rightarrow \infty} \inf. \frac{\phi(n)}{\theta(n)} = 1,$$
+$$(12.4) \quad \lim_{n \rightarrow \infty} \inf \frac{\phi(n)}{\theta(n)} = 1,$$
 
 where  $\theta(n)$  is the  $n$ -th covering index, is a residual set of the second category.
 

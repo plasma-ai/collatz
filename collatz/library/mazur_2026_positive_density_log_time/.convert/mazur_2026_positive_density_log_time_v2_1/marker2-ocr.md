@@ -136,9 +136,7 @@ Fix an initial scale  $b_0 \geq 32^5$  and put
 
 $$(3.4) \quad b_{j+1} = b_j + \lfloor b_j/100 \rfloor, \quad K_j = \lceil j/100 \rceil, \quad m_b = \lceil b^{3/5} \rceil.$$
 
-Starting from an odd  $M \geq 16^{b_0}$ , successively append admitted inverse words in  $\mathcal{W}(b_j, r_{b_j}, K_j)$ . Every history retains its entire word and all its intermediate endpoints. Distinct histories are not identified
-
-merely because their last integers agree. Multiply weights when words are appended. A history is called *central* if each appended word at scale  $b_j$  has length in  $[b_j - m_{b_j}, b_j + m_{b_j}]$ .
+Starting from an odd  $M \geq 16^{b_0}$ , successively append admitted inverse words in  $\mathcal{W}(b_j, r_{b_j}, K_j)$ . Every history retains its entire word and all its intermediate endpoints. Distinct histories are not identified merely because their last integers agree. Multiply weights when words are appended. A history is called *central* if each appended word at scale  $b_j$  has length in  $[b_j - m_{b_j}, b_j + m_{b_j}]$ .
 
 $$(3.5) \quad \frac{1}{4}(4/3)^b R \leq R' \leq 2^{K+1}(4/3)^b R.$$
 
@@ -176,9 +174,7 @@ To bound the resulting pairing at a fixed integer endpoint, group histories by t
 
 $$\begin{aligned} B_* - W_* &\leq D \leq B_* + W_*, \\ 2B_* + B(D) - B(B_*) - 2n &\leq A \leq 2B_* + B(D) - B(B_*) + K_* + 2n. \end{aligned}$$
 
-There are at most  $(2W_* + 1)(K_* + 4n + 1)$  such pairs. In a fixed pair the weight  $W = 3^D 2^{-A}$  is constant. Write the affine identity as  $WR + \beta = M$ . A single block at scale  $b$  has offset at most  $2^b$ , because its
-
-length is at most  $8b/5$  and  $(3/2)^8 < 2^5$ . Its weight is at most  $16^{-\lfloor b/100 \rfloor}$ : the physical inverse source is at least  $16^{\lfloor b/100 \rfloor}$  times its parent. Induction under composition therefore gives
+There are at most  $(2W_* + 1)(K_* + 4n + 1)$  such pairs. In a fixed pair the weight  $W = 3^D 2^{-A}$  is constant. Write the affine identity as  $WR + \beta = M$ . A single block at scale  $b$  has offset at most  $2^b$ , because its length is at most  $8b/5$  and  $(3/2)^8 < 2^5$ . Its weight is at most  $16^{-\lfloor b/100 \rfloor}$ : the physical inverse source is at least  $16^{\lfloor b/100 \rfloor}$  times its parent. Induction under composition therefore gives
 
 $$0 \leq \beta \leq 2^{b_0+1}, \quad W16^{b_n} \leq 16^{b_0}.$$
 
@@ -450,7 +446,7 @@ For clarity, the conversion from that coefficient to the coefficient used here i
 
 $$2C_* 20^{6409} q^{-7} + 2q^{-7}.$$
 
-The second term pays the exceptional probability once. Telescoping adjacent levels gives  $(2C_* 20^{6409} + 2)m^{-6}$  for  $m \geq 2^{80}$ . For  $m < 2^{80}$  the distance between two probability distributions is at most  $2 \leq 2^{481} m^{-6}$ . The displayed  $C$  covers both ranges. Finally multiply by the single normalization factor  $2/3$  in (2.2). In particular, the coefficient in this lemma contains no unspecified constant from the qualitative mixing theorem.  $\square$ 
+The second term pays the exceptional probability once. Telescoping adjacent levels gives  $(2C_* 20^{6409} + 2)m^{-6}$  for  $m \geq 2^{80}$ . For  $m < 2^{80}$  the distance between two probability distributions is at most  $2 \leq 2^{481}m^{-6}$ . The displayed  $C$  covers both ranges. Finally multiply by the single normalization factor  $2/3$  in (2.2). In particular, the coefficient in this lemma contains no unspecified constant from the qualitative mixing theorem.  $\square$ 
 
 **8.2. The arithmetic recipe.** Set  $b = 2^{80}$  and, for this section, use the overshoot caps  $K_j = 16 + \lfloor j/100 \rfloor$ . These replace the smaller caps in (3.4); the central restriction, physical intervals, history weights and terminal restriction are unchanged. Define
 
@@ -494,9 +490,7 @@ Indeed the exponential strip bound is at most  $2^{457}/b_j^6$ ;  $b \geq 2^{80}
 
 $$(8.7) \quad \prod_{j < s} p_j \geq 1 - \sum_{j < s} (1 - p_j) \geq 1 - 200(2^{-23} + 2^{-16}) \geq 255/256.$$
 
-Fix  $N$  and  $q$  before choosing a root. Pulling back the level  $\lfloor \beta(N)/4 \rfloor$  reference density through  $N$  central blocks gives a function on  $G_q$ . Lemma 2.1 shows that its full mean is  $(2/3) \prod_{j < N} p_j$ . It vanishes
-
-on nonunits: each nonempty transfer is supported on the image of  $F_w$ , and  $F_w(z) \equiv 2^{-a_1} \pmod{3}$ ; the initial reference density also vanishes on nonunits. Since  $q \geq 1$ , exactly  $2 \cdot 3^{q-1}$  of the  $3^q$  residue classes are units. Its mean over those classes is therefore exactly  $\prod_{j < N} p_j$ , so at least one class has mark at least  $255/256$ . This averaging is on a finite residue space; it does not condition or renormalize the physical history weights.
+Fix  $N$  and  $q$  before choosing a root. Pulling back the level  $\lfloor \beta(N)/4 \rfloor$  reference density through  $N$  central blocks gives a function on  $G_q$ . Lemma 2.1 shows that its full mean is  $(2/3) \prod_{j < N} p_j$ . It vanishes on nonunits: each nonempty transfer is supported on the image of  $F_w$ , and  $F_w(z) \equiv 2^{-a_1} \pmod{3}$ ; the initial reference density also vanishes on nonunits. Since  $q \geq 1$ , exactly  $2 \cdot 3^{q-1}$  of the  $3^q$  residue classes are units. Its mean over those classes is therefore exactly  $\prod_{j < N} p_j$ , so at least one class has mark at least  $255/256$ . This averaging is on a finite residue space; it does not condition or renormalize the physical history weights.
 
 The integers  $r_v = (4^v - 1)/3$  represent every residue modulo  $3^q$  as  $v$  runs over a period of length  $3^q$ . To see this, induction gives  $v_3(4^a - 1) = 1 + v_3(a)$  for  $a > 0$ , so  $r_{v+a} \equiv r_v \pmod{3^q}$  exactly when  $3^q \mid a$ . Choose the exponent in the interval  $2b + 1 \leq v < 2b + 1 + 3^q$  belonging to the favorable class. Its root  $M = r_v$  satisfies
 

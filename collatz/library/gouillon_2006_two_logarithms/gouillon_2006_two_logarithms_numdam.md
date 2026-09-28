@@ -240,7 +240,7 @@ Then as in paragraph 9.2.2 of [10] it is easy to prove that  $M$  and  $\tilde{M
 
 **Lemma 4.3.** *Let  $K$  be an integer  $\geq 1$ . We have the upper bound*
 
-$$\log \left( \prod_{\substack{(k_0, k_1) \in \mathbb{N}^2 \\ k_0 + k_1 \leq K}} \frac{1}{k_0!} \right) \leq \left( -\frac{K}{3} \frac{(K+1)(K+2)}{2} \right) \log(K) + \frac{11}{18} K \frac{(K+1)(K+2)}{2}.$$
+$$\begin{aligned} \log \left( \prod_{\substack{(k_0, k_1) \in \mathbb{N}^2 \\ k_0 + k_1 \leq K}} \frac{1}{k_0!} \right) &\leq \left( -\frac{K}{3} \frac{(K+1)(K+2)}{2} \right) \log(K) \\ &\quad + \frac{11}{18} K \frac{(K+1)(K+2)}{2}. \end{aligned}$$
 
 **Lemma 4.4.** *Let  $N$  be an integer  $\geq 1$  and let  $R, S, T$  be integers  $\geq 0$  verifying  $(R+1)(S+1)(T+1) \geq N$ . Let  $(t_1, \dots, t_N)$  be a sequence of integers between 0 and  $T$  with each value appearing at most  $(R+1)(S+1)$  times. Then we have*
 
@@ -248,7 +248,7 @@ $$\sum_{i=1}^N t_i \leq NT - \frac{N^2}{2(R+1)(S+1)} + 2T(R+1)(S+1) - \frac{N}{2
 
 **Lemma 4.5.** *Let  $T$  and  $T'$  be two integers so that  $0 < T' < T$ . Let  $(t_{k_0, k_1, l})$  be a sequence of  $N$  integers between 0 and  $T$  which is indexed by the triplets  $(k_0, k_1, l)$  where  $0 \leq k_0 + k_1 \leq K$  and  $0 \leq l \leq L$ . Assume that each  $t_{k_0, k_1, l}$  appears at most  $(R+1)(S+1)$  times. Then we have*
 
-$$\begin{aligned} \log \left( \prod_{l=0}^L \prod_{k_0+k_1 \leq K} \left| \frac{1}{k_0!} \delta_{T'}(l; t_{k_0, k_1, l}, k_0) \right| \right) \\ \leq \frac{KN}{3} \log \frac{T}{KL} + \frac{11}{18} KN + (\omega T + \omega_0 + T')N \\ + (\omega T + \omega_0)N \log \frac{\max\{L, T' - 1\}}{T'} \end{aligned}$$
+$$\begin{aligned} \log \left( \prod_{l=0}^L \prod_{k_0+k_1 \leq K} \left| \frac{1}{k_0!} \delta_{T'}(l; t_{k_0, k_1, l}, k_0) \right| \right) \\ \leq \frac{KN}{3} \log \frac{T}{KL} + \frac{11}{18} KN + (\omega T + \omega_0 + T')N \\ \quad + (\omega T + \omega_0)N \log \frac{\max\{L, T' - 1\}}{T'} \end{aligned}$$
 
 with  $\omega$  and  $\omega_0$  defined in Theorem 2.1.
 
@@ -274,7 +274,7 @@ $$\Delta = \det \left( \Delta (r_j b_2 + s_j b_1; k_{1,i}) \frac{\nu(T')^{k_{0,i
 
 $$\begin{aligned} g &= \frac{1}{4} - \frac{N}{12(R+1)(S+1)(T+1)}, \\ G_1 &= \frac{N(L+1)(R+1)g}{2} & G_2 &= \frac{N(L+1)(S+1)g}{2}, \\ M_1 &= \frac{L(r_1 + \dots + r_N)}{2}, & M_2 &= \frac{L(s_1 + \dots + s_N)}{2}. \end{aligned}$$
 
-Then we have the lower bound
+*Then we have the lower bound*
 
 $$\begin{aligned} \log |\Delta| &\geq -(D-1) \left[ \log(N!) + \frac{KN}{3} \log \left( \frac{Rb_2 + Sb_1}{2K} \right) + \frac{22KN}{18} \right. \\ &\quad + \frac{KN}{3} \log \left( \frac{T}{KL} \right) + (\omega T + \omega_0)N \log \left( \frac{\max\{L, T' - 1\}}{T'} \right) \\ &\quad \left. + \frac{107KNT'}{309} + (\omega T + \omega_0 + T')N \right] + (M_1 + G_1) \log(|\alpha_1|) \\ &\quad + (M_2 + G_2) \log(|\alpha_2|) - 2DG_1h(\alpha_1) - 2DG_2h(\alpha_2). \end{aligned}$$
 
@@ -282,9 +282,7 @@ $$\begin{aligned} \log |\Delta| &\geq -(D-1) \left[ \log(N!) + \frac{KN}{3} \log
 
 $$\begin{aligned} P(X, Y) &= \sum_{\sigma} \text{sgn}(\sigma) \prod_{i=1}^N \Delta (b_2 r_{\sigma(i)} + b_1 s_{\sigma(i)}; k_{1,i}) \nu(T')^{k_{0,i}} \\ &\quad \times \frac{\delta_{T'}(l_i; t_{\sigma(i)}, k_{0,i})}{k_{0,i}!} X^{l_i r_{\sigma(i)}} Y^{l_i s_{\sigma(i)}}, \end{aligned}$$
 
-where  $\sigma$  runs over all permutations  $\sigma \in \mathfrak{S}_N$  and where  $\text{sgn}(\sigma)$  means the signature of the permutation  $\sigma$ . By expanding the determinant  $\Delta$ , we get
-
- $\Delta = P(\alpha_1, \alpha_2)$ . By multilinearity of determinant we can write for any  $\eta \in \mathbb{C}$  :
+where  $\sigma$  runs over all permutations  $\sigma \in \mathfrak{S}_N$  and where  $\text{sgn}(\sigma)$  means the signature of the permutation  $\sigma$ . By expanding the determinant  $\Delta$ , we get $\Delta = P(\alpha_1, \alpha_2)$ . By multilinearity of determinant we can write for any  $\eta \in \mathbb{C}$  :
 
 $$P(z_1, z_2) = \det \left( \frac{(b_2 r_j + b_1 s_j - \eta)^{k_{1,i}}}{k_{1,i}!} \frac{\nu(T')^{k_{0,i}}}{k_{0,i}!} \delta_{T'}(l_i; t_j, k_{0,i}) z_1^{l_i r_j} z_2^{l_i s_j} \right).$$
 
@@ -294,7 +292,7 @@ $$(4.2) \quad L(P) \leq N! \left( \frac{Rb_2 + Sb_1}{2K} \right)^{\frac{KN}{3}} 
 
 To get a good lower bound for  $|\Delta|$  we have to notice that  $P$  is divisible by a large power of  $X$  and  $Y$ . More precisely we use the estimates
 
-$$M_1 - G_1 \leq \sum_{\nu=1}^N l_\nu r_\nu \leq G_1 + M_1, \quad M_2 - G_2 \leq \sum_{\nu=1}^N l_\nu s_\nu \leq G_2 + M_2,$$
+$$M_1 - G_1 \leq \sum_{\nu=1}^N l_{\nu} r_{\nu} \leq G_1 + M_1, \quad M_2 - G_2 \leq \sum_{\nu=1}^N l_{\nu} s_{\nu} \leq G_2 + M_2,$$
 
 which follow from Lemma 4 of [5] where to obtain  $G_1$  and  $M_1$  we replace  $K$  by  $(K+1)(K+2)/2$ ,  $L$  by  $L+1$ ,  $R$  by  $R+1$  and  $S$  by  $(S+1)(T+1)$ . Then we conclude in the same way as in the proof of Lemma 6 of [5].  $\square$ 
 
@@ -500,7 +498,7 @@ These choices enable us to show that the values chosen for  $g, \omega, \omega_0
 
 **Remark.** The significant hypotheses are (5.8) and (5.10).
 
-**Remark.** The numerical constants contained in the above conditions implie the three corollaries and can be changed to other applications.
+**Remark.** *The numerical constants contained in the above conditions implie the three corollaries and can be changed to other applications.*
 
 **5.2. Lower bound for  $|\Lambda|$ .** We assume here that the numbers  $rb_2 + sb_1$  ( $0 \leq r \leq R, 0 \leq s \leq S$ ) are pairwise distinct. If this last condition is not satisfied, Liouville's inequality furnishes a much better lower bound for  $|\Lambda|$  than the one which is required.
 
@@ -520,7 +518,7 @@ This inequality are clearly verified with our above choices.
 
 $$B = \frac{Rb_2 + Sb_1}{2K}.$$
 
-**Lemma 5.1.** Under the hypotheses (5.7) – (5.13) we have
+**Lemma 5.1.** *Under the hypotheses (5.7) – (5.13) we have*
 
 $$\log B + \frac{1454}{309} + \frac{\lambda}{D} + \frac{6}{K} \log \left( \frac{K + 2}{2} \right) + \log \left( \frac{T}{KL} \right) \leq h.$$
 
@@ -626,7 +624,7 @@ $$\log |\Lambda'| \geq -2\theta(K+2)(L+1)\lambda.$$
 
 Then in the same way as in [5] we obtain
 
-$$\log |\Lambda| \geq -2\theta(1+2.10^{-5})(K+2)(L+1)\lambda. \quad (5.20)$$
+$$\log |\Lambda| \geq -2\theta(1 + 2.10^{-5})(K+2)(L+1)\lambda. \quad (5.20)$$
 
 Therefore we have (5.20) if (2') and (5.7) – (5.13) are satisfied. Now we continue the specialization of the parameters to obtain the statements of Corollaries 2.2, 2.3 and 2.4. These corollaries are deduced from the lower bound
 
@@ -644,7 +642,7 @@ $$h = \max \left\{ \log b + 3.1, \frac{1000}{D}, 498 + \frac{284}{D} + 142 \log 
 
 Then (5.8) and (5.9) hold. Next we check (5.7) and (5.10) which follow respectively from
 
-$$\begin{aligned} E|\log \alpha_i| - \log |\alpha_i| + 2Dh(\alpha_i) &\leq E|\log \alpha_i| + 2Dh(\alpha_i) \\ &\leq (E+2)D \log A_i, \quad (i = 1, 2) \end{aligned}$$
+$$\begin{aligned} |E| \log \alpha_i - \log |\alpha_i| + 2Dh(\alpha_i) &\leq E|\log \alpha_i| + 2Dh(\alpha_i) \\ &\leq (E+2)D \log A_i, \quad (i = 1, 2) \end{aligned}$$
 
 and
 
@@ -656,9 +654,7 @@ The proof of Corollary 2.3 is similar. Without loss of generality we may assume 
 
 $$E = 5.5, \quad c_0 = 313, \quad c_1 = 5.386, \quad a_i = (E + 1)D \log A_i, \quad (i = 1, 2),$$
 
-$$\log E^* = 3.409 + \frac{1.705}{D} + 0.946 \log D,$$
-
-$$h = \max \left\{ \log b + 3.1, \frac{1000}{D}, 512 + \frac{256}{D} + 142 \log D \right\}.$$
+$$\begin{aligned} \log E^* &= 3.409 + \frac{1.705}{D} + 0.946 \log D, \\ h &= \max \left\{ \log b + 3.1, \frac{1000}{D}, 512 + \frac{256}{D} + 142 \log D \right\}. \end{aligned}$$
 
 In this case (5.7) and (5.10) follow respectively from
 
@@ -674,11 +670,7 @@ For Corollary 2.4, we choose
 
 $$c_0 = 368, \quad c_1 = 5.141, \quad a_i = 3D \log A_i, \quad (i = 1, 2),$$
 
-$$E = 1 + \min \left\{ \frac{D \log A_1}{\log \alpha_1}, \frac{D \log A_2}{\log \alpha_2} \right\},$$
-
-$$\log E^* = \max \left\{ \frac{\lambda}{D}, \frac{\lambda}{D} + 0.946 \log \frac{D}{\log \lambda} + 3.965 \right\},$$
-
-$$h = \max \left\{ \log b + \log \lambda + \frac{\lambda}{D} + 1.622, 150 \log E^*, \frac{500\lambda}{D} \right\}.$$
+$$\begin{aligned} E &= 1 + \min \left\{ \frac{D \log A_1}{\log \alpha_1}, \frac{D \log A_2}{\log \alpha_2} \right\}, \\ \log E^* &= \max \left\{ \frac{\lambda}{D}, \frac{\lambda}{D} + 0.946 \log \frac{D}{\log \lambda} + 3.965 \right\}, \\ h &= \max \left\{ \log b + \log \lambda + \frac{\lambda}{D} + 1.622, 150 \log E^*, \frac{500\lambda}{D} \right\}. \end{aligned}$$
 
 With these choices it is obvious to prove (5.8) – (5.10). To establish (5.7) we use the following upper bound :
 

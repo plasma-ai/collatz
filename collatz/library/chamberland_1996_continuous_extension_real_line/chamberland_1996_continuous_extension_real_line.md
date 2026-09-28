@@ -16,7 +16,7 @@ E-mail: marc@daniel.math.mcmaster.ca.
 
 The 3x + 1 Conjecture is an easily-stated conjecture which has circulated in mathematical circles for fifty years. Let  $T : \mathbb{Z}^+ \rightarrow \mathbb{Z}^+$  be defined as
 
-$$T(x) = \begin{cases} x/2, & x \text{ even} \\ (3x+1)/2, & x \text{ odd.} \end{cases}$$
+$$T(x) = \begin{cases} x/2, & \text{x even} \\ (3x+1)/2, & \text{x odd.} \end{cases}$$
 
 The conjecture is that for each positive integer  $n$  there exists a  $k$  such that  $T^k(n) = 1$ , where  $T^k(n)$  is the  $k^{th}$  iterate of  $n$  under the map  $T$ . This has been verified numerically for all  $n < 5.6 \times 10^{13}$  [11]. One easily sees that  $\{1, 2\}$  forms a two-cycle, which is sometimes referred to as the trivial cycle. It has been shown that if another cycle exists, its period must be at least 17,087,915 [7]. Lagarias[8] gives an excellent overview of the problem until 1985, making connections with topics such as continued fractions, ergodic theory and theoretical computer science. There has been a great deal of work on the problem since 1985; see Lagarias[9].
 
@@ -28,11 +28,9 @@ The non-negative real axis  $\mathbb{R}^+ = [0, \infty)$  is an invariant set fo
 
 By studying the map  $f$ , we shall determine not only some aspects of the asymptotic behaviour on  $\mathbb{R}^+$ , but also on  $\mathbf{Z}^+$ . Other work has been done in extending the map  $T$  to the rationals with odd denominators and to the 2-adic integers (see for example [1], [13], [14], [15]), but these extensions are not compatible with the function  $f$ .
 
-One reason which seems to make the  $3x+1$  problem so hard is the apparent randomness in the iterates for “large” initial values; whether an iterate bounces up or down seems difficult to determine. If this randomness was true, it would
+One reason which seems to make the  $3x+1$  problem so hard is the apparent randomness in the iterates for “large” initial values; whether an iterate bounces up or down seems difficult to determine. If this randomness was true, it would support the conjecture, for then on average, one goes down by a factor of
 
 Figure 1: The function  $f(x)$ .
-
-support the conjecture, for then on average, one goes down by a factor of
 
 $$\left(\frac{3}{2}\right)^{1/2} \left(\frac{3}{4}\right)^{1/4} \left(\frac{3}{8}\right)^{1/8} \cdots = \frac{3}{4}.$$
 
@@ -78,7 +76,7 @@ $$g(x) = \frac{2}{\pi^2} (f'(x))^2 Sf < 0$$
 
 for  $x \geq 0$  when  $f'(x) \neq 0$ . It is simple to see that  $f'(x) \neq 0$  when  $f''(x) = 0$ , hence we need only consider the case when  $f'(x) \neq 0$ . We may expand  $g(x)$  to obtain
 
-$$g(x) = \frac{1}{\pi^2} [2f' f''' - 3(f'')^2]$$
+$$g(x) = \frac{1}{\pi^2} [2f'f''' - 3(f'')^2]$$
 
 $$\begin{aligned}
 &= 2 \left[ 1 - \frac{1}{2} \cos(\pi x) + \pi \left( \frac{2x+1}{4} \right) \sin(\pi x) \right] \\
@@ -216,11 +214,9 @@ thus the periodic orbit is an attractor.  $\square$
 
 In pursuing the existence of attractive periodic orbits, note that equation (3) shows that if there is an attracting periodic orbit on  $\mathbb{R}^+$ , it must have at least one element “close” to an integer. In view of the conjecture that the  $3x+1$  function  $T$  has no nontrivial cycle on  $\mathbb{Z}^+$ , we extend this conjecture to propose: **Stable Set Conjecture.**  $S_f = \emptyset$ .
 
-Since the Schwarzian derivative is negative, we know that the immediate basin of attraction of  $\Omega$  contains a critical point<sup>1</sup>. By considering the  $\omega$ -limit sets of the critical points, numerical evidence indicates that few critical points approach  $A_2$ .
+Since the Schwarzian derivative is negative, we know that the immediate basin of attraction of  $\Omega$  contains a critical point[^1]. By considering the  $\omega$ -limit sets of the critical points, numerical evidence indicates that few critical points approach  $A_2$ .
 
 ---
-
-<sup>1</sup>Singer's Theorem 2.1 applies not only to maps on compact intervals, but also when the immediate basin of attraction is bounded, which clearly holds for the function  $f$ .
 
 | $n$ | $\mu_n$     | $c_n$       | $\omega(c_n)$ |
 |-----|-------------|-------------|---------------|
@@ -307,9 +303,7 @@ A similar method can be applied to gain information on the set  $U_f^\infty$ .
 
 **Theorem 4.4** *The set  $U_f^\infty$  contains a monotonically increasing divergent trajectory. In particular,  $U_f^\infty$  is infinite.*
 
-**Proof:** The continuity of  $f$  guarantees there exists an interval  $J_1 \subset [3, 4]$  such that  $f(J_1) \subset [4, 5]$ . Similarly, there is an interval  $J_2 \subset J_1$  such that
-
- $f^2(J_2) \subset [7, 8]$ . This process may be continued to give a sequence of intervals  $J_1 \supset J_2 \supset J_3 \supset \dots$  such that
+**Proof:** The continuity of  $f$  guarantees there exists an interval  $J_1 \subset [3, 4]$  such that  $f(J_1) \subset [4, 5]$ . Similarly, there is an interval  $J_2 \subset J_1$  such that $f^2(J_2) \subset [7, 8]$ . This process may be continued to give a sequence of intervals  $J_1 \supset J_2 \supset J_3 \supset \dots$  such that
 
 $$\inf_{x \in J_k} f^k(x) > \sup_{x \in J_{k-1}} f^{k-1}(x)$$
 
@@ -321,7 +315,7 @@ Since
 
 $$\bigcap_{k=1}^{\infty} J_k$$
 
-is non-empty, there exists a divergent trajectory.  $\square$ 
+is non-empty, there exists a divergent trajectory. □
 
 Although both  $U_f^0$  and  $U_f^\infty$  are both infinite sets, the preimages of integers  $\mathbb{Z}^+$  appear to be dense in  $I_3$ , so the  $3x + 1$  Conjecture suggests:
 
@@ -331,9 +325,7 @@ Theorem 4.2 shows that  $U_f^0$  contains an uncountable “scrambled set”. Th
 
 ## 5 Compactification of the Map $f$
 
-We study the iteration of  $f$  on the invariant interval  $I^* = [\mu_1, \infty)$ . This domain is not compact, but we can smoothly conjugate  $f$  to a function  $h$  which has a continuous extension to a compact domain as follows. Consider the homeomorphism  $\sigma(x) = 1/x$  which maps the domain  $I^*$  to  $(0, 1/\mu_1]$  and define  $h(x)$  by
-
- $\sigma(h(x)) = f(\sigma(x))$ , with
+We study the iteration of  $f$  on the invariant interval  $I^* = [\mu_1, \infty)$ . This domain is not compact, but we can smoothly conjugate  $f$  to a function  $h$  which has a continuous extension to a compact domain as follows. Consider the homeomorphism  $\sigma(x) = 1/x$  which maps the domain  $I^*$  to  $(0, 1/\mu_1]$  and define  $h(x)$  by $\sigma(h(x)) = f(\sigma(x))$ , with
 
 $$h(x) = \frac{4x}{4 + x - (2 + x) \cos(\pi/x)}$$
 
@@ -347,9 +339,7 @@ One can also consider the  $3x + 1$  problem on  $\mathbb{Z}^+$ , the negative i
 
 Studying iterates of the map  $f$  for complex values would be very different. One natural line of interest would be to determine properties of the Julia set  $J(f)$ .
 
-Lastly, it should be noted that some of the results given are dependent on the particular interpolation function  $f$ . Any continuous interpolation of the
-
-function  $T$  can be proven to have a three-cycle, a homoclinic orbit and divergent trajectories.
+Lastly, it should be noted that some of the results given are dependent on the particular interpolation function  $f$ . Any continuous interpolation of the function  $T$  can be proven to have a three-cycle, a homoclinic orbit and divergent trajectories.
 
 **Theorem 6.1** *Let  $g : \mathbb{R}^+ \rightarrow \mathbb{R}^+$  be a continuous function which interpolates the function  $T$ . Then  $g$  has a three-cycle, a homoclinic orbit and a divergent trajectory.*
 
@@ -383,3 +373,5 @@ If we can compactify the map  $g$ , then we would obtain chaos by Theorem 4.1. T
 - [15] H.A. Müller. Über eine klasse 2-adischer funktionen im zusammenhang mit dem ‘ $3x + 1$ ’-problem. *Abh. Math. Sem. Univ. Hamburg*, 64:293–302, 1994.
 - [16] D. Singer. Stable orbits and bifurcations of maps of the interval. *SIAM J. Applied Math.*, 35:260–267, 1978.
 - [17] S. Wagon. The Collatz problem. *Mathematical Intelligencer*, 7:72–76, 1985.
+
+[^1]: Singer's Theorem 2.1 applies not only to maps on compact intervals, but also when the immediate basin of attraction is bounded, which clearly holds for the function  $f$ .

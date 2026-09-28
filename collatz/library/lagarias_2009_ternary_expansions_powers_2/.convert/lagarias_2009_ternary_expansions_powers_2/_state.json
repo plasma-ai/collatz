@@ -12,18 +12,18 @@
   "source": {
     "name": "lagarias_2009_ternary_expansions_powers_2.pdf",
     "size": 282733,
-    "mtime_ns": 1790154592692977053,
+    "mtime_ns": 1790582607418259427,
     "pages": 28,
     "sha256": "565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "a3e44ffdd33c311708194a1e74899016e2a88cd1632408a100215693377ae84c",
+      "stamp": "bd826d9f90b66b55c0f622e690fafc910d512b49f9194ca66924e4300fb2e3b7",
       "sha256": "373c5d5d970398d513427edd33eec8385a2159c5e62b8c18450b30457217a32f"
     },
     "tex": {
-      "stamp": "60a8b42f543cdddfec764d657697a7df86c9d68c0654e99f355f4191fea48537",
+      "stamp": "4bfd85cf9e2be979d8378060fba5e59c666bd45354ee337809aa0cd242e66efc",
       "sha256": "f903278a2e56da1b060107fe8d29a2aaa1b105ba2e568259d48189b78b4e3c6d"
     }
   },

@@ -610,19 +610,19 @@ Observe that (2.2.5) implies the following relations.
 LEMMA 2.2.7. *If  $w = pab = qr$  for palindrome words  $p, q, r$ , and letters  $a \neq b$ , then one of the following holds*
 
 - (i)  $r = \varepsilon, p = (ba)^n b, q = (ba)^{n+1} b = w$  for some  $n \geq 0$ ;
-- (ii)  $r = b, p = a^n, q = a^{n+1}, w = a^{n+1} b$  for some  $n \geq 0$ ;
-- (iii)  $r = bab, p = b^{n+1}, q = b^n, w = b^{n+1} ab$  for some  $n \geq 0$ ;
+- (ii)  $r = b, p = a^n, q = a^{n+1}, w = a^{n+1}b$  for some  $n \geq 0$ ;
+- (iii)  $r = bab, p = b^{n+1}, q = b^n, w = b^{n+1}ab$  for some  $n \geq 0$ ;
 - (iv)  $r = basab, p = qbas, w = qbasab$  for some palindrome word  $s$ . ■
 
 We need another lemma.
 
 LEMMA 2.2.8. *Let  $x, y$  be words with  $|x|, |y| \geq 2$ . The pair  $(x, y)$  is a standard pair if and only if there exist palindrome words  $p, q, r$  such that*
 
-$$x = p10 = qr \quad \text{and} \quad y = q01 \tag{2.2.6}$$
+$$x = p10 = qr \quad \text{and} \quad y = q01 \quad (2.2.6)$$
 
 or
 
-$$x = q10 \quad \text{and} \quad y = p01 = qr. \tag{2.2.7}$$
+$$x = q10 \quad \text{and} \quad y = p01 = qr. \quad (2.2.7)$$
 
 *Proof.* Assume that (2.2.6) holds (the other case is symmetric). If  $r$  is the empty word, then by the previous lemma
 
@@ -634,7 +634,7 @@ If  $r = 0$ , then  $(x, y) = (1^n0, 1^n01) = \Gamma(1^n0, 1)$ , and if  $r = 01
 
 Thus, we may assume that  $r = 01s10$  for some palindrome word  $s$ . By (2.2.6), if follows that  $y$  is a prefix of  $x$ , so  $x = yz$  for some word  $z$ . We show that  $(z, y)$  is standard. From  $p = q01s = s10q$  it follows that  $q \neq s$ . Assume  $|q| < |s|$  (the other case is symmetric). Then  $s = qt$  for some word  $t$ , and the equation  $p = qt10q$  shows that the word  $r' = t10$  is a palindrome. Thus
 
-$$y = q01, z = qr' = s10$$
+$$y = q01, \quad z = qr' = s10$$
 
 and  $(z, y)$  satisfies (2.2.6).
 
@@ -1020,19 +1020,19 @@ We now want to count the number of balanced words of length  $n$ . We need a lem
 
 Before giving the proof, let us observe that there seems to be a difference, for a word  $w$ , to be right special or have both extensions  $w0$  and  $w1$  balanced. Indeed, a word  $w$  can only be right special with respect to some Sturmian word  $s$  that contains both factors  $w0$  and  $w1$ . On the contrary, if  $w0$  and  $w1$  are balanced, then there exist Sturmian words  $x$  and  $y$  such that  $w0 \in F(x)$  and  $w1 \in F(y)$ , but  $x$  and  $y$  need not be the same. In fact, one can show (Problem 2.2.7) that both notions coincide.
 
-*Proof* of Lemma 2.2.35. Since  $w0$  and  $w1$  are factors of Sturmian words, there exist letters  $a$  and  $b$  such that  $aw0$  and  $bw1$  are balanced. If  $a = b$ , we get the claim. If  $a = 1$  and  $b = 0$ , then  $w$  is central by Proposition 2.2.34, and therefore is balanced. Thus suppose  $a = 0$ ,  $b = 1$ . Then  $0w0$  and  $1w1$  are balanced, but neither  $1w0$  nor  $0w1$  are. According to Proposition 2.1.3, there exists a palindrome word  $u$  such that  $1u1$  and  $0u0$  are factors of  $1w0$ . However, since  $1w$  and  $w0$  are balanced,  $1u1$  is a prefix of  $1w0$  and  $0u0$  is a suffix of  $1w0$ . Thus there exist words  $p, s$  such that  $1w0 = 1u1s0 = 1p0u0$ , whence  $w = u1s = p0u$ . Similarly, there exist words  $u', p', s'$  such that  $w = u'0s' = p'1u'$ . We may assume  $|u| < |u'|$  and set  $u' = u1x = y0u$  for some words  $x, y$ . Then  $w = y0u0s' = p'1u1x$ , showing that  $w$  is unbalanced, a contradiction. ■
+*Proof* of Lemma 2.2.35. Since  $w0$  and  $w1$  are factors of Sturmian words, there exist letters  $a$  and  $b$  such that  $aw0$  and  $bw1$  are balanced. If  $a = b$ , we get the claim. If  $a = 1$  and  $b = 0$ , then  $w$  is central by Proposition 2.2.34, and therefore is balanced. Thus suppose  $a = 0$ ,  $b = 1$ . Then  $0w0$  and  $1w1$  are balanced, but neither  $1w0$  nor  $0w1$  are. According to Proposition 2.1.3, there exists a palindrome word  $u$  such that  $1u1$  and  $0u0$  are factors of  $1w0$ . However, since  $1w$  and  $w0$  are balanced,  $1u1$  is a prefix of  $1w0$  and  $0u0$  is a suffix of  $1w0$ . Thus there exist words  $p, s$  such that  $1w0 = 1u1s0 = 1p0u0$ , whence  $w = u1s = p0u$ . Similarly, there exist words  $u', p', s'$  such that  $w = u'0s' = p'1u'$ . We may assume  $|u| < |u'|$  and set  $u' = u1x = y0u$  for some words  $x, y. Then  $w = y0u0s' = p'1u1x$ , showing that  $w$  is unbalanced, a contradiction. ■$ 
 
 **THEOREM 2.2.36.** *The number of balanced words of length  $n$  is*
 
-$$1 + \sum_{i=1}^n (n+1-i)\phi(i)$$
+$$1 + \sum_{i=1}^n (n + 1 - i)\phi(i)$$
 
 where  $\phi$  is Euler's totient function.
 
 *Proof.* Let  $R(n)$  be the set of words  $w$  of length  $n$  such that  $0w$  and  $1w$  are balanced, and set  $r(n) = \text{Card } R(n)$ . Then  $r(0) = 1 = \phi(1)$  and
 
-$$r(n+1) = r(n) + \phi(n+2)$$
+$$r(n + 1) = r(n) + \phi(n + 2)$$
 
-Indeed, for each  $w \in R(n)$ , one has  $0w \in R(n+1)$  or  $1w \in R(n+1)$  by Lemma 2.2.35, and both  $0w, 1w \in R(n+1)$  if and only if  $w \in R(n)$  and  $0w1$  and  $1w0$  are balanced, that is if and only if  $w$  is central, by Proposition 2.2.34. Thus  $r(n+1) - r(n)$  is the number of central words of length  $n$ , which in turn is  $\phi(n+2)$  by Corollary 2.2.16. It follows that
+Indeed, for each  $w \in R(n)$ , one has  $0w \in R(n + 1)$  or  $1w \in R(n + 1)$  by Lemma 2.2.35, and both  $0w, 1w \in R(n + 1)$  if and only if  $w \in R(n)$  and  $0w1$  and  $1w0$  are balanced, that is if and only if  $w$  is central, by Proposition 2.2.34. Thus  $r(n + 1) - r(n)$  is the number of central words of length  $n$ , which in turn is  $\phi(n + 2)$  by Corollary 2.2.16. It follows that
 
 $$r(n) = \sum_{i=1}^{n+1} \phi(i).$$
 
@@ -1054,9 +1054,7 @@ Let  $x$  be an infinite word. Recall from Chapter 1 that the *factor graph*  $G
 
 If  $x$  is a Sturmian word, then there is exactly one vertex in  $G_n(x)$  with out-degree 2. This is the right special factor  $d_n$  of length  $n$ . The edges leaving  $d_n$  are  $(d_n, 0, d_{n-1}0)$  and  $(d_n, 1, d_{n-1}1)$ , because  $d_{n-1}$  is a suffix of  $d_n$ . Similarly, there is exactly one vertex with in-degree 2. This is the left special factor  $g_n$  of length  $n$ . Let  $a$  be the letter such that  $g_n = g_{n-1}a$ . Then the edges entering  $g_n$  are  $(0g_{n-1}, a, g_n)$  and  $(1g_{n-1}, a, g_n)$ . Observe that  $d_n = g_n$  if and only if  $d_n$  is a palindrome word. See Figure 2.6 for the word graphs of the Fibonacci word.
 
-The factor graph of order  $n$  of a Sturmian word  $x$  is composed of three paths: the first is from  $g_n$  to  $d_n$ , both vertices included. This path is never empty. There are two other paths, from  $d_n$  to  $g_n$ , one through vertex  $d_{n-1}0$  the
-
-other through  $d_{n-1}$ . We consider that the endpoints  $d_n$  and  $g_n$  are not part of these paths. Then such a path may be empty. This happens if and only if  $d_{n-1}0 = g_n$  or  $d_{n-1}1 = g_n$  which in turn is the case if and only if  $d_{n-1} = g_{n-1}$  because  $g_{n-1}$  is a prefix of  $g_n$ .
+The factor graph of order  $n$  of a Sturmian word  $x$  is composed of three paths: the first is from  $g_n$  to  $d_n$ , both vertices included. This path is never empty. There are two other paths, from  $d_n$  to  $g_n$ , one through vertex  $d_{n-1}0$  the other through  $d_{n-1}$ . We consider that the endpoints  $d_n$  and  $g_n$  are not part of these paths. Then such a path may be empty. This happens if and only if  $d_{n-1}0 = g_n$  or  $d_{n-1}1 = g_n$  which in turn is the case if and only if  $d_{n-1} = g_{n-1}$  because  $g_{n-1}$  is a prefix of  $g_n$ .
 
 Let  $s = s_{\alpha, \rho}$  be a Sturmian word of slope  $\alpha$ . We have seen how to associate to  $s$  a rotation  $R$  on the unit circle. Also (Equation 2.1.11), a word  $w$  is a factor of  $s$  if and only if the interval  $I_w$  of the unit circle is non empty. Moreover, an integer  $n \geq 0$  is the starting index of an occurrence of  $w$  in  $s$  if and only if  $R^n(\rho) \in I_w$ .
 
@@ -1072,13 +1070,13 @@ always exists and is equal to the length of the interval  $I_w$ . The number  $\
 
 *Proof.* There exists a letter  $b$  such that  $pa = bq \in F_{n+1}(s)$ . Since  $pb, aq \notin F_{n+1}$ , one has  $\mu(p) = \mu(pa) = \mu(bq) = \mu(q)$ . ■
 
-*Proof* of Theorem 2.2.37. By the lemma, the frequencies are constant on each of the three paths in the factor graph  $G_n(s)$ . Thus there are at most three frequencies. Assume that none of the three paths in the factor graph is empty. According to our discussion, this happens if and only if  $d_{n-1} \neq g_{n-1}$ . Moreover, the frequencies are those of any set of vertices taken in the paths, e.g.  $\mu(d_n)$ ,  $\mu(d_{n-1}0)$ , and  $\mu(d_{n-1}1)$ . Set  $d_n = 0d_{n-1}$ . Since  $d_{n-1}$  is not left special,  $1d_{n-1}$  is not a factor of  $s$ . Thus
+*Proof of Theorem 2.2.37.* By the lemma, the frequencies are constant on each of the three paths in the factor graph  $G_n(s)$ . Thus there are at most three frequencies. Assume that none of the three paths in the factor graph is empty. According to our discussion, this happens if and only if  $d_{n-1} \neq g_{n-1}$ . Moreover, the frequencies are those of any set of vertices taken in the paths, e.g.  $\mu(d_n)$ ,  $\mu(d_{n-1}0)$ , and  $\mu(d_{n-1}1)$ . Set  $d_n = 0d_{n-1}$ . Since  $d_{n-1}$  is not left special,  $1d_{n-1}$  is not a factor of  $s$ . Thus
 
 $$\mu(d_n) = \mu(0d_{n-1}) = \mu(d_{n-1}) = \mu(d_{n-1}0) + \mu(d_{n-1}1)$$
 
 showing the second part of the theorem. ■
 
-### 2.3. Sturmian morphisms
+## 2.3. Sturmian morphisms
 
 All morphisms will be endomorphisms of  $\{0, 1\}^*$ . The identity morphism  $Id$  and the morphism  $E$  that exchanges the letters 0 and 1 will be called *trivial* morphisms.
 
@@ -1086,7 +1084,7 @@ A morphism  $f$  is *Sturmian* if  $f(s)$  is a Sturmian word for every Sturmian
 
 ### 2.3.1. A set of generators
 
-The main result of this section is the characterization of Sturmian morphisms (Theorem 2.3.7). Consider the morphisms
+The main result of there is the characterization of Sturmian morphisms (Theorem 2.3.7). Consider the morphisms
 
 $$\varphi : \begin{array}{c} 0 \mapsto 01 \\ 1 \mapsto 0 \end{array} \quad \tilde{\varphi} : \begin{array}{c} 0 \mapsto 10 \\ 1 \mapsto 0 \end{array}$$
 
@@ -1461,7 +1459,7 @@ We first prove a special case of the theorem.
 
 Next, if  $f(0)$  is a prefix of  $f(1)$ , there exists a word  $u$  such that  $f(1) = f(0)u$ . Define a morphism  $g$  by  $g(0) = f(0)$  and  $g(1) = u$ . Then  $f = g \circ \varphi \circ E$ . Since  $f$  is a bijection,  $g$  is also a bijection. By induction on  $\|g\|$ , the morphism  $g$  is a standard Sturmian morphism, and so is  $f$ . ■
 
-*Proof* of Theorem 2.3.23. Let  $g$  be a positive automorphism. The words  $g(01)$  and  $g(10)$  are different because  $g$  is a bijection. They have same length. Let  $u$  be their longest common suffix. There exist words  $v_0, v_1$  over  $A$  of same length such that  $g(01) = v_0 u, g(10) = v_1 u$  and  $v_0, v_1$  do not end with the same letter. Since for letters  $a \neq b, g(aba) = v_a ug(a) = g(a)v_b u$ , the words  $ug(a)$  end with  $u$ . Define a morphism  $f$  by  $f(a) = ug(a)\bar{u}$  for  $a \in \{0, 1\}$ . Then  $f(w) = ug(w)\bar{u}$  for all  $w$  in  $F(A)$ . Since  $ug(a)$  ends with  $u$  for  $a \in \{0, 1\}$ , the morphism  $f$  is positive.
+*Proof* of Theorem 2.3.23. Let  $g$  be a positive automorphism. The words  $g(01)$  and  $g(10)$  are different because  $g$  is a bijection. They have same length. Let  $u$  be their longest common suffix. There exist words  $v_0, v_1$  over  $A$  of same length such that  $g(01) = v_0u, g(10) = v_1u$  and  $v_0, v_1$  do not end with the same letter. Since for letters  $a \neq b, g(aba) = v_a ug(a) = g(a)v_b u$ , the words  $ug(a)$  end with  $u$ . Define a morphism  $f$  by  $f(a) = ug(a)\bar{u}$  for  $a \in \{0, 1\}$ . Then  $f(w) = ug(w)\bar{u}$  for all  $w$  in  $F(A)$ . Since  $ug(a)$  ends with  $u$  for  $a \in \{0, 1\}$ , the morphism  $f$  is positive.
 
 Since  $g$  is a bijection,  $f$  is also a bijection. Moreover  $f(01) = uv_0$  and  $f(10) = uv_1$  end with different letters and since  $f$  is positive, also  $f(0)$  and  $f(1)$  end with different letters. By Proposition 2.3.24,  $f$  is a standard Sturmian morphism. Now  $f(0)u = ug(0)$  and  $f(1)u = ug(1)$  which means that  $g$  is a right conjugate of  $f$ . Consequently, by Proposition 2.3.18,  $g$  is a Sturmian morphism. ■
 
@@ -1779,9 +1777,7 @@ $$y'' + \phi(x)y = 0,$$
 
 where  $\phi(x)$  is continuous of period 1. If  $k_n$  is the number of zeroes of  $u$  in the interval  $[n, n+1]$ , then the infinite word  $01^{k_0} 0^{k_1} 0^{k_2} \dots$  is Sturmian (or eventually periodic). The papers by Coven and Hedlund (1973) and Coven (1974) contain many combinatorial properties (in particular the description of two-sided infinite words of minimal complexity), and the paper by Stolarsky (1976) shows the relation with continued fractions, fixpoints, and Beatty sequences. The last twenty years have seen large developments, from the point of view of arithmetics, dynamical systems and combinatorics on words. Surveys are by T. C. Brown (1993), Berstel (1996), Ziccardi (1995), partly De Luca (1997a) and for finite factors of Sturmian words Bender, Patashnik, and Rumsey (1994). Sturmian words are known under many other names. Each reflects the emphasis on a particular property. Thus, they are called two-distance sequences (see e.g. Lunnon and Pleasants 1992), Beatty sequences (de Bruijn 1989, 1981), characteristic sequences (Christoffel 1875), spectra (Boshernitzan and Fraenkel 1981, 1984, the *spectrum* of a number  $\alpha$  is the multiset  $\{\lfloor n\alpha \rfloor \mid n \geq 1\}$  in the book Graham, Knuth, and Patashnik 1989), digitized straight lines, cutting sequences and even musical sequence in a special case (Series 1985).
 
-Sturmian words are of lowest possible complexity. For an overview on complexity of infinite words, see Allouche (1994). Two-sided infinite words of complexity  $P(n) = n + 1$  include strictly mechanical words (Problem 2.1.1, Coven
-
-and Hedlund 1973). There is a large literature on infinite words with slightly more than minimal complexity (Coven 1974, Alessandri 1996, Cassaigne 1996, Ferenczi 1995, Rote 1994, Hubert 1995, 1996, Rauzy 1988). An extension to 3 letters has been initiated by Arnoux and Rauzy (1991), Arnoux, Mauduit, Shiokawa, and Tamura (1994), Castelli, Mignosi, and Restivo (1999) (the last paper relates Arnoux-Rauzy words to central words over 3 letters). Several properties have been extended to larger alphabets by Droubay et al. (2001). The property of balance and Theorem 2.1.5 are due to Morse and Hedlund (1940), our exposition benefits from Coven and Hedlund (1973). In particular, Proposition 2.1.3 is there. Theorem 2.1.13 is also from Morse and Hedlund (1940). The argument of the proof of Lemma 2.1.15 is from Tijdeman (1996). Christoffel words were investigated in Christoffel (1875). A systematic geometric study is in Borel and Laubie (1991, 1993). Several propositions of Section 2.1.3 Propositions 2.1.18, 2.1.19, 2.1.23 are from Mignosi (1989). He uses rotations (in a slightly different setting).
+Sturmian words are of lowest possible complexity. For an overview on complexity of infinite words, see Allouche (1994). Two-sided infinite words of complexity  $P(n) = n + 1$  include strictly mechanical words (Problem 2.1.1, Coven and Hedlund 1973). There is a large literature on infinite words with slightly more than minimal complexity (Coven 1974, Alessandri 1996, Cassaigne 1996, Ferenczi 1995, Rote 1994, Hubert 1995, 1996, Rauzy 1988). An extension to 3 letters has been initiated by Arnoux and Rauzy (1991), Arnoux, Mauduit, Shiokawa, and Tamura (1994), Castelli, Mignosi, and Restivo (1999) (the last paper relates Arnoux-Rauzy words to central words over 3 letters). Several properties have been extended to larger alphabets by Droubay et al. (2001). The property of balance and Theorem 2.1.5 are due to Morse and Hedlund (1940), our exposition benefits from Coven and Hedlund (1973). In particular, Proposition 2.1.3 is there. Theorem 2.1.13 is also from Morse and Hedlund (1940). The argument of the proof of Lemma 2.1.15 is from Tijdeman (1996). Christoffel words were investigated in Christoffel (1875). A systematic geometric study is in Borel and Laubie (1991, 1993). Several propositions of Section 2.1.3 Propositions 2.1.18, 2.1.19, 2.1.23 are from Mignosi (1989). He uses rotations (in a slightly different setting).
 
 Mechanical words are also known as digitized straight lines. They have been considered for a long time in pattern recognition, where the problem is to compute the slope and the intercept of a finite Sturmian word as fast as possible, to test whether a word is a finite Sturmian word and, if not, to get the polygonal decomposition (see Bruckstein 1991, Dorst and Smeulders 1991 and the literature quoted there, also Berstel and Pocchiola 1996). Words generated by rotations are in fact more general than Sturmian words when the partition of  $[0, 1]$  is defined independently from the angle of rotation (see Alessandri 1996, Gambaudo, Lanford, and Tresser 1984, Iwanik 1994, Rauzy 1988, Sidorov and Vershik 1993). Interval exchange is even more general, because the exchange functions are piecewise rotations (see e.g. Rauzy 1979, Didier 1997).
 
@@ -1793,6 +1789,4 @@ Lemmas 2.2.17 and 2.2.18 are from Parvaix (1997). Proposition 2.2.24 has been pr
 
 The proof of Theorem 2.2.37 by the factor graphs is from Berthé (1996). The result is also known as the *three distance theorem*. There is a large literature on this subject (see Berthé 1996 and the survey paper Alessandri and Berthé 1998).
 
-Sturmian morphisms were investigated in Séébold (1991). The equivalence (i) and (ii) of Theorem 2.3.7 is due to Mignosi and Séébold (1993), the third is adapted from Berstel and Séébold (1994a). Proposition 2.3.11 is from Berstel and Séébold (1994b). Theorem 2.3.12 appears in De Luca (1997c). The results of Section 2.3.4 are from Séébold (1998). The relation to automorphisms of
-
-free groups is from Wen and Wen 1994a. The proof given here is simpler than the original one. For results on free groups and their automorphisms, see e.g. Magnus, Karrass, and Solitar 1966 or Lyndon and Schupp 1977. Theorem 2.3.25 is from Crisp, Moran, Pollington, and Shiue (1993). Several weak versions of this theorem were known earlier (see Brown 1993 for a discussion). Our proof is adapted from Berstel and Sébold (1994a). A self-contained proof exists by Komatsu and van der Poorten (1996). The characterization of Sturm numbers is from Allauzen (1998). Several generalizations to non characteristic Sturmian words were proposed (see e.g. Komatsu 1996, Arnoux, Ferenczi, and Hubert 2000).
+Sturmian morphisms were investigated in Séébold (1991). The equivalence (i) and (ii) of Theorem 2.3.7 is due to Mignosi and Séébold (1993), the third is adapted from Berstel and Séébold (1994a). Proposition 2.3.11 is from Berstel and Séébold (1994b). Theorem 2.3.12 appears in De Luca (1997c). The results of Section 2.3.4 are from Séébold (1998). The relation to automorphisms of free groups is from Wen and Wen 1994a. The proof given here is simpler than the original one. For results on free groups and their automorphisms, see e.g. Magnus, Karrass, and Solitar 1966 or Lyndon and Schupp 1977. Theorem 2.3.25 is from Crisp, Moran, Pollington, and Shiue (1993). Several weak versions of this theorem were known earlier (see Brown 1993 for a discussion). Our proof is adapted from Berstel and Sébold (1994a). A self-contained proof exists by Komatsu and van der Poorten (1996). The characterization of Sturm numbers is from Allauzen (1998). Several generalizations to non characteristic Sturmian words were proposed (see e.g. Komatsu 1996, Arnoux, Ferenczi, and Hubert 2000).

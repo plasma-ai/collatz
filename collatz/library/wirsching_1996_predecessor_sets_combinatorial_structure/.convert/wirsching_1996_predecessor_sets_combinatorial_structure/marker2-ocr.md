@@ -34,13 +34,11 @@ This paper studies the combinatorial structure of  $3n + 1$  predecessor sets
 
 $$\mathcal{P}(a) := \{n \in \mathbb{Z} : a = T^k(n) \text{ for some } k \geq 0\}$$
 
-for noncyclic integers  $a$ . This is done through a representation of  $\mathcal{P}(a)$  as a set of certain “admissible” finite sequences of nonnegative integers, each of which serves as a description of the “history”  $n, T(n), \dots, T^k(n) = a$  of some point  $n \in \mathcal{P}(a)$  until its iterates hit  $a$ . Each element of such an admissible sequence associated to  $n \in \mathcal{P}(a)$  counts the number of consecutive iterates  $T^i(n) \equiv 0 \pmod{2}$ , whereas the admissible
+for noncyclic integers  $a$ . This is done through a representation of  $\mathcal{P}(a)$  as a set of certain “admissible” finite sequences of nonnegative integers, each of which serves as a description of the “history”  $n, T(n), \dots, T^k(n) = a$  of some point  $n \in \mathcal{P}(a)$  until its iterates hit  $a$ . Each element of such an admissible sequence associated to  $n \in \mathcal{P}(a)$  counts the number of consecutive iterates  $T^i(n) \equiv 0 \pmod{2}$ , whereas the admissible sequence itself has  $\mu + 1$  elements if the iterates of  $n$  achieve exactly  $\mu$  times a value  $T^i(n) \equiv 1 \pmod{2}$  before they hit  $a$ .
 
 ---
 
 <sup>1</sup> E-mail: guenther.wirsching@ku-eichstaett.de.
-
-sequence itself has  $\mu + 1$  elements if the iterates of  $n$  achieve exactly  $\mu$  times a value  $T^i(n) \equiv 1 \pmod{2}$  before they hit  $a$ .
 
 In Section 1, the necessary calculations for the combinatorial representation of  $\mathcal{P}(a)$  are worked out, and some relations to previous work on the  $3n + 1$  problem are given. Section 2 introduces the notion of “small sequences” which leads to something like a combinatorial base of the set of admissible sequences with respect to a noncyclic integer  $a$ .
 
@@ -268,9 +266,9 @@ $$v_t(a) \in \left(\frac{1}{3}\right)^{\ell(t)} \mathbb{Z}.$$
 
 On the other hand, using (1.3) we know that there is a sequence  $\tilde{s}$  satisfying  $s = \tilde{s} \cdot t$ , and (0.1) and Lemma 1.1 yield
 
-$$v_s(a) = v_{\tilde{s}}(v_t(a)) = c(\tilde{s})v_t(a) - r(\tilde{s}) \implies v_t(a) = \frac{3^{\ell(\tilde{s})}}{2^{\|\tilde{s}\|}}(v_s(a) + r(\tilde{s})) \in \left(\frac{1}{2}\right)^{\|\tilde{s}\|} \mathbb{Z},$$
+$$v_s(a) = v_{\tilde{s}}(v_t(a)) = c(\tilde{s}) v_t(a) - r(\tilde{s}) \implies v_t(a) = \frac{3^{\ell(\tilde{s})}}{2^{\|\tilde{s}\|}} (v_s(a) + r(\tilde{s})) \in \left(\frac{1}{2}\right)^{\|\tilde{s}\|} \mathbb{Z},$$
 
-because  $3^{\ell(\tilde{s})}r(\tilde{s})$  is an integer.
+because  $3^{\ell(\tilde{s})} r(\tilde{s})$  is an integer.
 
 Combining these two gives
 
@@ -756,9 +754,7 @@ This term tends to  $+\infty$  if  $\mu \rightarrow \infty$ , because we see by 
 
 Now, as we are not able to prove convergence of the sum (3.18), one could try to show its divergence. For this sake, one would need a lower estimate for the asymptotic behaviour of  $\phi$  when  $x \searrow 0$ . It is possible (with some sophistication) to derive such an estimate, but it seems to be more difficult to find one which proves divergence of the sum (3.18).
 
-To conclude, let us return to the original  $3n+1$  problem. The relation between it and the stuff considered in this section is, roughly speaking, the following. Any sufficiently
-
-precise estimates concerning Conjecture 3.6 and the asymptotics of  $\phi$  when  $x \searrow 0$  convey new informations on  $3n + 1$  predecessor sets.
+To conclude, let us return to the original  $3n+1$  problem. The relation between it and the stuff considered in this section is, roughly speaking, the following. Any sufficiently precise estimates concerning Conjecture 3.6 and the asymptotics of  $\phi$  when  $x \searrow 0$  convey new informations on  $3n + 1$  predecessor sets.
 
 ### Appendix: Sketch of a Proof of Theorem 3.5
 

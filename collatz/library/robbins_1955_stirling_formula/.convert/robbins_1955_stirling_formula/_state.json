@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:16:01.474377Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:27:55.024526Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "4bf5a96af3e557db8d4f00a945d4b66ebf2db1061d44f5e5a80e7ee49d0365ff",
@@ -12,7 +12,7 @@
   "source": {
     "name": "robbins_1955_stirling_formula.pdf",
     "size": 347321,
-    "mtime_ns": 1790154592758043006,
+    "mtime_ns": 1790582607593813330,
     "pages": 5,
     "sha256": "b4bb1e9209a800c5fc71318a3f27bd1bda000f43348e29e5446a524a85656a5a",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:27:55.024526Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 12.863,
+      "pages": 5,
+      "chars": 6058,
+      "sha256": "b7c77a3aaadfb451bf5f25922e90ef85ec0879ba2930861388b04c5735ccb0cf",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8343976160068114,
+      "tokens": 1123
     },
     "marker": {
       "timestamp": "2026-09-23T11:16:01.474377Z",
@@ -69,10 +69,10 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:13:00.977648Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:27:41.637496Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 25.424,
+      "seconds": 28.526,
       "pages": 5,
       "chars": 6397,
       "sha256": "4bf5a96af3e557db8d4f00a945d4b66ebf2db1061d44f5e5a80e7ee49d0365ff",

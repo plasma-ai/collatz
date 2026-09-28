@@ -12,18 +12,18 @@
   "source": {
     "name": "lagarias_2010_overview.pdf",
     "size": 548762,
-    "mtime_ns": 1790154592693767349,
+    "mtime_ns": 1790582607425283931,
     "pages": 27,
     "sha256": "e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "cd04a34bd46966dea07562ab8b4a7cc2d51dece1d9d554a0bb09917d17d4bb70",
+      "stamp": "64f82525466996f3f625bc878ee64108a2fa379b7e2576593cf881f8bd598aba",
       "sha256": "130a0d1250469147d5fef12646b2ef8f0831cb889081817668be948b530816c1"
     },
     "tex": {
-      "stamp": "d0e302e57d9a3b7a36945e7c03e0349421c5c4466e5b9d5737a53deaecc45f47",
+      "stamp": "cf2de37532704d890d8d51811d8aef3e6cb4eb172eaf31054b0f124fcb5aa1fc",
       "sha256": "9df9d0fab7a79663839a0d936a2b0e973b9b695a6efc04b4a1b150b431ae298c"
     }
   },

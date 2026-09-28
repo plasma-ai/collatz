@@ -12,18 +12,18 @@
   "source": {
     "name": "stephan_2026_steering_word_complexity_arxiv_v2.pdf",
     "size": 320275,
-    "mtime_ns": 1790154592777151782,
+    "mtime_ns": 1790582607648296594,
     "pages": 12,
     "sha256": "5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "215602c17bc8c6dd55e8683672f58d7ab03933c9de7db5b4ea71508e99bc18de",
+      "stamp": "5866ffb63f59bcc5c35823e25f3fce37ddb0371cfd1d1d55dd1a71f6e15a9e5e",
       "sha256": "31e2221ece5dd744da5ee2e2a4f9f03981d19f1ebdf8c08783aef7c2efbe089e"
     },
     "tex": {
-      "stamp": "ce77358ad8a079e690858258400bd861452d92090a67c1ce48b40d87b89e0f05",
+      "stamp": "25e4c12ce50fb0eb8d0063fc1313532f850b4f5e54ee75f3918726def7c9b00a",
       "sha256": "b469766130f9f1b986f7ca7f3cfba180e95921d93d7568e2bc97abf603b9f39e"
     }
   },

@@ -12,18 +12,18 @@
   "source": {
     "name": "hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf",
     "size": 426018,
-    "mtime_ns": 1790154592651148857,
+    "mtime_ns": 1790582607319721945,
     "pages": 27,
     "sha256": "882516616182669c64234d5f09d8558384b9c61d4c9642b6151905d491d49b2d",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "12f6ef262929036dc025cec1c49487590140abe0a9b4fe3ba17fe9a9fb6a20ec",
+      "stamp": "2d89b5aea31d70e1a902c272ab91e7c1c07aa17f3b69e805ceae8421e0bef956",
       "sha256": "415c53219fc54c5c19d4010b8647da68da9c396490b9276dcab7b2765e0b67ea"
     },
     "tex": {
-      "stamp": "92a7199414adbad0947e77041793d7b8788744589af969722fa46d28cc1ff178",
+      "stamp": "53789bc11fc653e4989d1f9bf971429bab1ca252d5de355bb313a7291521ef56",
       "sha256": "a1bc7a597077c7a84c48d53fa5fd4c716b6a5714be646b351855512b5db50114"
     }
   },

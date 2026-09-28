@@ -72,7 +72,7 @@ We state (at a high level) the key results on matrix/arctic interpretations that
 
 We extend the interpretation from symbols to strings  $s = s_1 \dots s_n \in \Sigma^*$  as  $[s] := [s_1] \circ \dots \circ [s_n]$ . The following general theorem characterizes relative termination (resp. top termination) as the existence of extended (resp. weakly) monotone algebras.
 
-**Theorem 1 ([6, Theorem 2]).** *Let  $R$  and  $S$  be SRSs over the alphabet  $\Sigma$ . We have  $\text{SN}(R/S)$  (resp.  $\text{SN}(R_{\text{top}}/S)$ ) if and only if there exists an extended (resp. weakly) monotone  $\Sigma$ -algebra  $(A, [\cdot]_{\Sigma}, >, \gtrsim)$  such that*
+**Theorem 1** ([6, Theorem 2]). *Let  $R$  and  $S$  be SRSs over the alphabet  $\Sigma$ . We have  $\text{SN}(R/S)$  (resp.  $\text{SN}(R_{\text{top}}/S)$ ) if and only if there exists an extended (resp. weakly) monotone  $\Sigma$ -algebra  $(A, [\cdot]_{\Sigma}, >, \gtrsim)$  such that*
 
 - – for each rule  $\ell \rightarrow r \in R$  we have  $[\ell](x) > [r](x)$  for all  $x \in A$ ,
 - – for each rule  $\ell \rightarrow r \in S$  we have  $[\ell](x) \gtrsim [r](x)$  for all  $x \in A$ .
@@ -93,9 +93,7 @@ In order to automate the search for the interpretations given a rewriting system
 
 We consider instances of the following generalization of the Collatz function. Its variants have commonly appeared in the literature [3, 12, 14, 16, 21, 24, 27].
 
-**Definition 7 (Generalized Collatz function).** *Let  $X$  be one of  $\mathbb{N}$ ,  $\mathbb{N}^+$ , or  $\mathbb{Z}$  and define  $X_{\perp} := X \cup \{\perp\}$ . A function  $f: X_{\perp} \rightarrow X_{\perp}$  is a generalized Collatz function if  $f(\perp) =$* 
-
- $\perp$  and there exist an integer  $d \geq 2$  and rational numbers  $q_0, \dots, q_{d-1}, r_0, \dots, r_{d-1}$  such that for all  $0 \leq i \leq d-1$  and all  $n \in X$ , we have
+**Definition 7 (Generalized Collatz function).** *Let  $X$  be one of  $\mathbb{N}$ ,  $\mathbb{N}^+$ , or  $\mathbb{Z}$  and define  $X_{\perp} := X \cup \{\perp\}$ . A function  $f: X_{\perp} \rightarrow X_{\perp}$  is a generalized Collatz function if  $f(\perp) =$* $\perp$  and there exist an integer  $d \geq 2$  and rational numbers  $q_0, \dots, q_{d-1}, r_0, \dots, r_{d-1}$  such that for all  $0 \leq i \leq d-1$  and all  $n \in X$ , we have
 
 $$\begin{aligned} f(n) &= q_i n + r_i \quad \text{if } n \equiv i \pmod{d} \\ \text{or } f(n) &= \perp \quad \text{if } n \equiv i \pmod{d}. \end{aligned}$$
 
@@ -121,9 +119,7 @@ This system can be seen as encoding the execution of a Turing machine with cells
 
 While the forward direction of the above theorem is easy to see (since  $\diamond h1^{2n}\diamond \rightarrow_{\mathcal{Z}}^* \diamond h1^n\diamond$  for  $n > 1$  and  $\diamond h1^{2n+1}\diamond \rightarrow_{\mathcal{Z}}^* \diamond h1^{3n+2}\diamond$  for  $n \geq 0$ ), the backward direction is far from obvious because not every string corresponds to a valid configuration of the underlying machine.
 
-As another example, consider the system  $\mathcal{W} = \{h11 \rightarrow 1h, 1h\diamond \rightarrow 1t\diamond, 1t \rightarrow t111, \diamond t \rightarrow \diamond h\}$  (originally due to Zantema<sup>4</sup>). Termination of this system has yet to be proved via automated methods. Nevertheless, there is a simple reason for its termination:
-
-<sup>4</sup> <https://www.lri.fr/~marche/tpdb/tpdb-2.0/SRS/Zantema/z079.srs>
+As another example, consider the system  $\mathcal{W} = \{h11 \rightarrow 1h, 1h\diamond \rightarrow 1t\diamond, 1t \rightarrow t111, \diamond t \rightarrow \diamond h\}$  (originally due to Zantema[^4]). Termination of this system has yet to be proved via automated methods. Nevertheless, there is a simple reason for its termination:
 
 It simulates iterated application of a partial generalized Collatz function  $W : \mathbb{N}_{\perp}^{+} \rightarrow \mathbb{N}_{\perp}^{+}$  defined as follows, which is easily seen to be convergent.
 
@@ -145,7 +141,7 @@ Now, define  $\beta_b^n(x) := bx + n$ . After rearranging, we see that the decim
 
 As the last ingredient before describing the rewriting system, we observe that we can write  $(\beta_b^n \circ \beta_c^m)(x) = bcx + bm + n$  equivalently as another composition  $(\beta_c^{m'} \circ \beta_b^{n'})(x) = cbx + cn' + m'$  for some suitable  $0 \leq n' < b$  and  $0 \leq m' < c$ . This allows us to swap the bases of adjacent positions while preserving the decimal value of the string.
 
-From this point on, we constrain ourselves to the mixed  $\{2, 3\}$ -ary (binary-ternary) representations as we shift our focus to simulating the Collatz function (noting that it is possible to adapt the rewriting system that we will end up with to other instances of the general case). More precisely, we simulate the following redefinition of the Collatz function where the odd case incorporates an additional division by 2.
+From this point on, we constrain ourselves to the mixed  $\{2, 3\}$ -ary (binary–ternary) representations as we shift our focus to simulating the Collatz function (noting that it is possible to adapt the rewriting system that we will end up with to other instances of the general case). More precisely, we simulate the following redefinition of the Collatz function where the odd case incorporates an additional division by 2.
 
 $$T(n) = \begin{cases} \frac{n}{2} & \text{if } n \equiv 0 \pmod{2} \\ \frac{3n+1}{2} & \text{if } n \equiv 1 \pmod{2} \end{cases}$$
 
@@ -163,19 +159,17 @@ $$\mathcal{D}_T = \left\{ \begin{array}{l} f \triangleright \rightarrow \triangl
 
 This SRS is split into subsystems  $\mathcal{D}_T$  (dynamic rules for  $T$ ) and  $\mathcal{X} = \mathcal{A} \cup \mathcal{B}$  (auxiliary rules). The two rules in  $\mathcal{D}_T$  encode the application of the Collatz function  $T$ , while the rules in  $\mathcal{X}$  serve to push binary symbols towards the rightmost end of the string by swapping the bases of adjacent positions without changing the represented value.
 
-*Example 4 (Rewrite sequence of  $\mathcal{T}$ ).* Consider the string  $s = \triangleleft f f 0 \triangleright$  that represents the number 12. Below is a possible rewrite sequence of  $\mathcal{T}$  that starts from  $s$ , with the
+*Example 4 (Rewrite sequence of  $\mathcal{T}$ ).* Consider the string  $s = \triangleleft f f 0 \triangleright$  that represents the number 12. Below is a possible rewrite sequence of  $\mathcal{T}$  that starts from  $s$ , with the corresponding decimal values (under the interpretations from (1)) displayed above the strings. Underlines indicate the parts of the strings where the rules are applied.
 
-corresponding decimal values (under the interpretations from (1)) displayed above the strings. Underlines indicate the parts of the strings where the rules are applied.
-
-$$\begin{array}{ccccccccccccccccc}
- 12 & & 12 & & 6 & & 6 & & 3 & & 3 & & 5 & & \\
- \langle f \underline{f} 0 \rangle & \rightarrow_A & \langle f 0 \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \underline{f} 0 \rangle & \rightarrow_A & \langle 0 \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \underline{0} \rangle & \rightarrow_B & \langle \underline{t} \rangle & \rightarrow_{\mathcal{D}_T} & \underline{2} \rangle & \\
- & & & & & & & & & & & & & \\
- 5 & & 8 & & 8 & & 8 & & 4 & & 2 & & 1 & \\
- \rightarrow_B & & \langle f \underline{t} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \underline{f} 2 \rangle & \rightarrow_A & \underline{1} \underline{f} \rangle & \rightarrow_B & \langle f \underline{f} \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \langle f \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \underline{f} \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \rangle
+$$\begin{array}{cccccccccccccccccc}
+ & 12 & & 12 & & 6 & & 6 & & 3 & & 3 & & 5 \\
+ & \langle f \underline{f} \underline{0} \rangle & \rightarrow_A & \langle f \underline{0} \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \underline{f} \underline{0} \rangle & \rightarrow_A & \langle \underline{0} \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \underline{\Delta} \underline{0} \rangle & \rightarrow_B & \langle \underline{t} \underline{\Delta} \rangle & \rightarrow_{\mathcal{D}_T} & \underline{\Delta} \underline{2} \rangle \\
+ & & & & & & & & & & & & \\
+ & 5 & & 8 & & 8 & & 8 & & 4 & & 2 & & 1 \\
+ & \rightarrow_B & \langle f \underline{t} \underline{\Delta} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \underline{f} \underline{2} \rangle & \rightarrow_A & \underline{\Delta} \underline{1} \underline{f} \rangle & \rightarrow_B & \langle f \underline{f} \underline{f} \rangle & \rightarrow_{\mathcal{D}_T} & \langle f \underline{f} \underline{\Delta} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \underline{f} \underline{\Delta} \rangle & \rightarrow_{\mathcal{D}_T} & \langle \Delta \rangle
  \end{array}$$
 
-The trajectory of  $T$  continues upon reaching 1, however, in order to be able to formulate the Collatz conjecture as a termination problem,  $\mathcal{T}$  is made in such a way that its rewrite sequences stop upon reaching the string representation  $\langle \triangleright \rangle$  of 1 since no rule is applicable.
+The trajectory of  $T$  continues upon reaching 1, however, in order to be able to formulate the Collatz conjecture as a termination problem,  $\mathcal{T}$  is made in such a way that its rewrite sequences stop upon reaching the string representation  $\langle \Delta \rangle$  of 1 since no rule is applicable.
 
 Termination of the subsystems of  $\mathcal{T}$  with  $\mathcal{B}$  or  $\mathcal{D}_T$  removed is easily seen. However, since we have matrix interpretations at our disposal, let us give a compact proof.
 
@@ -183,17 +177,17 @@ Termination of the subsystems of  $\mathcal{T}$  with  $\mathcal{B}$  or  $\math
 
 *Proof.* It is easily checked that the interpretations below show  $\text{SN}((\mathcal{T} \setminus \mathcal{B})^{\text{rev}})$ , which implies  $\text{SN}(\mathcal{T} \setminus \mathcal{B})$  by Lemma 2.
 
-$$[\underline{f}](x) = [t](x) = 2x + 1 \quad [\triangleright] = x \quad [0](x) = [1](x) = [2](x) = 2x$$
+$$[f](x) = [t](x) = 2x + 1 \quad [\Delta] = x \quad [\underline{0}](x) = [\underline{1}](x) = [\underline{2}](x) = 2x$$
 
 Below interpretations show  $\text{SN}((\mathcal{T} \setminus \mathcal{D}_T)^{\text{rev}})$ , which implies  $\text{SN}(\mathcal{T} \setminus \mathcal{D}_T)$  by Lemma 2.
 
-$$[\underline{f}](x) = [t](x) = [\langle \rangle](x) = x + 1 \quad [0](x) = [1](x) = [2](x) = 4x \quad \square$$
+$$[f](x) = [t](x) = [\underline{\Delta}](x) = x + 1 \quad [\underline{0}](x) = [\underline{1}](x) = [\underline{2}](x) = 4x \quad \square$$
 
 As a whole, the system  $\mathcal{T}$  simulates the iterated application of  $T$  (except at 1).
 
 **Theorem 3.**  $\mathcal{T}$  is terminating if and only if  $T$  is convergent.
 
-*Proof (sketch).* We observe that the rules of  $\mathcal{T}$  do not change the number of occurrences of  $\langle \rangle$  or  $\triangleright$  in a string and that the rewrite sequences operate strictly on one side of these symbols. Thus, we may view a given string as split into blocks delimited by  $\langle \rangle$  or  $\triangleright$  and consider the termination of each block separately. In this way, we conclude that there exists a nonterminating rewrite sequence for a string if and only if it contains a block of the *canonical form*  $\langle (\underline{f} | t | 0 | 1 | 2) \rangle^* \triangleright$  that can be rewritten indefinitely, since the rewrite sequences that start on blocks of all other forms are already seen to terminate by Lemma 3. Furthermore, under the interpretations in (1), the sequences of values attained by the rewrites of the blocks in canonical form correspond directly to Collatz trajectories, since the rules in  $\mathcal{X}$  do not change the value of the block and the rules in  $\mathcal{D}_T$  change the value of the block in exactly the same way as the Collatz function  $T$ .  $\square$ 
+*Proof (sketch).* We observe that the rules of  $\mathcal{T}$  do not change the number of occurrences of  $\langle \Delta \rangle$  or  $\Delta$  in a string and that the rewrite sequences operate strictly on one side of these symbols. Thus, we may view a given string as split into blocks delimited by  $\langle \Delta \rangle$  or  $\Delta$  and consider the termination of each block separately. In this way, we conclude that there exists a nonterminating rewrite sequence for a string if and only if it contains a block of the *canonical form*  $\langle (f|t|\underline{0}|\underline{1}|\underline{2})^* \rangle$  that can be rewritten indefinitely, since the rewrite sequences that start on blocks of all other forms are already seen to terminate by Lemma 3. Furthermore, under the interpretations in (1), the sequences of values attained by the rewrites of the blocks in canonical form correspond directly to Collatz trajectories, since the rules in  $\mathcal{X}$  do not change the value of the block and the rules in  $\mathcal{D}_T$  change the value of the block in exactly the same way as the Collatz function  $T$ .  $\square$ 
 
 When trying to remove a rule in  $\mathcal{D}_T$  or  $\mathcal{B}$  it suffices to show relative top termination, allowing us to use weakly (instead of extended) monotone algebras when applying Theorem 1 and take advantage of the more relaxed constraints when searching for matrix/arctic interpretations. The lemma below encapsulates dependency pairs, and it can in fact be automatically proved via the dependency pair framework [9].
 
@@ -242,10 +236,10 @@ $$[o](\vec{x}) = \begin{bmatrix} 0 & 4 & 0 \\ 4 & \\ 4 & 0 \\ 0 & 3 & 0 \end{bma
 It is also interesting to consider whether we can automatically prove terminations of proper subsets of  $\mathcal{T}$ . Specifically, we considered the 11 subsystems obtained by leaving out a single rewriting rule from  $\mathcal{T}$ , and we found proofs via matrix/arctic interpretations for all of the 11 subproblems. The reason for our interest in these problems is threefold:
 
 1. 1. Termination of  $\mathcal{T}$  implies the terminations of all of its subsystems, so proving its termination is at least as difficult a task as proving terminations of the 11 subsystems. Therefore, the subproblems serve as additional sanity checks that an automated approach aspiring to succeed for the Collatz conjecture ought to be able to pass.
-2. 2. When proving termination in a stepwise manner, we solve a sequence of relative termination problems. Having proved the terminations of all 11 subsystems is a partial solution to the full problem, since it implies that for any single rule  $\ell \rightarrow r \in \mathcal{T}$ , proving  $SN(\{\ell \rightarrow r\}/\mathcal{T})$  settles the Collatz conjecture.
+2. 2. When proving termination in a stepwise manner, we solve a sequence of relative termination problems. Having proved the terminations of all 11 subsystems is a partial solution to the full problem, since it implies that for any single rule  $\ell \rightarrow r \in \mathcal{T}$ , proving  $\text{SN}(\{\ell \rightarrow r\}/\mathcal{T})$  settles the Collatz conjecture.
 3. 3. After the removal of a rule, the termination of the remaining system still encodes a valid mathematical question about the Collatz trajectories. The question of termination of a proper subset is equivalent to asking if every corresponding Collatz trajectory that does not require the use of the left-out rule is convergent.
 
-*Example 5.* As an instance of leaving out a rule, consider the subsystem  $\mathcal{T} \setminus \{f 1 \rightarrow 0 t\}$ . There is a single-step matrix interpretations proof that this system is terminating:
+*Example 5.* As an instance of leaving out a rule, consider the subsystem  $\mathcal{T} \setminus \{f : 1 \rightarrow 0t\}$ . There is a single-step matrix interpretations proof that this system is terminating:
 
 $$\begin{aligned}
  [f](\vec{x}) &= \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} \vec{x} & [t](\vec{x}) &= \begin{bmatrix} 1 & 3 \\ 3 & 4 \end{bmatrix} \vec{x} + \begin{bmatrix} 1 \\ 1 \end{bmatrix} \\
@@ -253,15 +247,15 @@ $$\begin{aligned}
  [0](\vec{x}) &= \begin{bmatrix} 7 & 2 \\ 2 & 5 \end{bmatrix} \vec{x} + \begin{bmatrix} 2 \\ 1 \end{bmatrix} & [1](\vec{x}) &= \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix} \vec{x} + \begin{bmatrix} 1 \\ 0 \end{bmatrix} & [2](\vec{x}) &= \begin{bmatrix} 2 & 2 \\ 2 & 4 \end{bmatrix} \vec{x} + \begin{bmatrix} 0 \\ 2 \end{bmatrix}
  \end{aligned}$$
 
-With the above interpretations, we can show for instance that the Collatz trajectory starting at 3 (represented as  $\langle t \rangle$ ) is convergent, because the missing rule is not used in any derivation of 1 ( $\langle \triangleright \rangle$ ) from 3. Below is an example derivation along with the decimal values each string represents and a vector value of each string under the interpretations above (setting  $\vec{x} = (0, 0)$  for the purpose of demonstration). We omit the subscripts from the rewrite relations and simply write  $\rightarrow$ .
+With the above interpretations, we can show for instance that the Collatz trajectory starting at 3 (represented as  $\triangleleft t \triangleright$ ) is convergent, because the missing rule is not used in any derivation of 1 ( $\triangleleft \triangleright$ ) from 3. Below is an example derivation along with the decimal values each string represents and a vector value of each string under the interpretations above (setting  $\vec{x} = (0, 0)$  for the purpose of demonstration). We omit the subscripts from the rewrite relations and simply write  $\rightarrow$ .
 
 $$\begin{aligned}
- & 3 \quad 5 \quad 5 \quad 8 \quad 8 \quad 8 \quad 4 \quad 2 \quad 1 \\
- & \langle t \rangle \rightarrow \langle 2 \rangle \rightarrow \langle f t \rangle \rightarrow \langle f 2 \rangle \rightarrow \langle 1 f \rangle \rightarrow \langle f f f \rangle \rightarrow \langle f f \rangle \rightarrow \langle f \rangle \rightarrow \langle \triangleright \\
+ & 3 & 5 & 5 & 8 & 8 & 8 & 4 & 2 & 1 \\
+ & \triangleleft t \triangleright \rightarrow & \triangleleft 2 \triangleright \rightarrow & \triangleleft f t \triangleright \rightarrow & \triangleleft f 2 \triangleright \rightarrow & \triangleleft 1 f \triangleright \rightarrow & \triangleleft f f f \triangleright \rightarrow & \triangleleft f f \triangleright \rightarrow & \triangleleft f \triangleright \rightarrow & \triangleleft \triangleright \\
  & \begin{bmatrix} 79 \\ 0 \end{bmatrix} > \begin{bmatrix} 78 \\ 0 \end{bmatrix} > \begin{bmatrix} 68 \\ 0 \end{bmatrix} > \begin{bmatrix} 62 \\ 0 \end{bmatrix} > \begin{bmatrix} 41 \\ 0 \end{bmatrix} > \begin{bmatrix} 40 \\ 0 \end{bmatrix} > \begin{bmatrix} 26 \\ 0 \end{bmatrix} > \begin{bmatrix} 14 \\ 0 \end{bmatrix} > \begin{bmatrix} 12 \\ 0 \end{bmatrix}
  \end{aligned}$$
 
-Table 1 shows the parameters for the proofs that we found for the termination of each subsystem. For each rule  $\ell \rightarrow r$  that is left out, we searched for a stepwise proof to show that  $\mathcal{B} \setminus \{\ell \rightarrow r\}$  is terminating relative to  $\mathcal{T} \setminus \{\ell \rightarrow r\}$  (freely utilizing weakly monotone
+Table 1 shows the parameters for the proofs that we found for the termination of each subsystem. For each rule  $\ell \rightarrow r$  that is left out, we searched for a stepwise proof to show that  $\mathcal{B} \setminus \{\ell \rightarrow r\}$  is terminating relative to  $\mathcal{T} \setminus \{\ell \rightarrow r\}$  (freely utilizing weakly monotone algebras due to Lemma 4). Such a proof requires at most three steps since there are at most three rules in  $\mathcal{B} \setminus \{\ell \rightarrow r\}$ . On the table, we report the smallest parameters (in terms of matrix dimension) that work for all of these steps. As we already know that  $SN(\mathcal{T} \setminus \mathcal{B})$  holds (by Lemma 3), the interpretations found allow us to conclude the termination of each subsystem. This is not the only way to prove the terminations of the subsystems, however, we chose this uniform strategy for the sake of comparison.
 
 **Table 1.** Smallest proofs found for terminations of subsystems of  $\mathcal{T}$  in under 120 seconds. The columns show the matrix dimension  $d$  and the maximum number  $v$  of distinct coefficients that appear in the matrices, along with the median time to find an entire termination proof across 10 repetitions for the fixed  $d$  and  $v$ .
 
@@ -275,8 +269,6 @@ Table 1 shows the parameters for the proofs that we found for the termination of
 | $\triangleleft 2 \rightarrow \triangleleft ft$  | 4      | 4   | 8s    | 4      | 3   | 4s    | $t 1 \rightarrow 2f$ | 5      | 2   | 1s    | 4      | 3   | 1s    |
 |                                                 |        |     |       |        |     |       | $t 2 \rightarrow 2t$ | 4      | 4   | 28s   | 2      | 5   | 1s    |
 
-algebras due to Lemma 4). Such a proof requires at most three steps since there are at most three rules in  $\mathcal{B} \setminus \{\ell \rightarrow r\}$ . On the table, we report the smallest parameters (in terms of matrix dimension) that work for all of these steps. As we already know that  $SN(\mathcal{T} \setminus \mathcal{B})$  holds (by Lemma 3), the interpretations found allow us to conclude the termination of each subsystem. This is not the only way to prove the terminations of the subsystems, however, we chose this uniform strategy for the sake of comparison.
-
 #### 4.4 Odd Trajectories
 
 In the originally defined Collatz function  $C$ , applying  $2n + 1 \mapsto 6n + 4$  produces an even number, so we incorporate a single division by 2 into the definition of the odd case and obtain the function  $T$  with the same overall dynamics as  $C$ . Taking this idea further by performing as many divisions by 2 as possible leads to the so-called Syracuse function  $Syr: 2\mathbb{N} + 1 \rightarrow 2\mathbb{N} + 1$ , defined as  $Syr(n) = \frac{3n+1}{2^k}$  where  $k = \max\{k \in \mathbb{N}^+ \mid 2^k \text{ divides } 3n + 1\}$ .
@@ -285,11 +277,9 @@ Expressing the Syracuse function as a generalized Collatz function would require
 
 $$S(n) = \begin{cases} \frac{3n+1}{4} & \text{if } n \equiv 1 \pmod{8} \\ \frac{n-1}{4} & \text{if } n \equiv 5 \pmod{8} \\ \frac{3n+1}{2} & \text{if } n \equiv 3 \pmod{4} \end{cases}$$
 
- $S$  is convergent if and only if  $C$  (or  $T$ ) is convergent, and the number of steps that  $S$  takes to converge is between that of  $T$  and  $Syr$ . In a manner similar to before, we
+ $S$  is convergent if and only if  $C$  (or  $T$ ) is convergent, and the number of steps that  $S$  takes to converge is between that of  $T$  and  $Syr$ . In a manner similar to before, we can translate  $S$  into a rewriting system  $\mathcal{S} = \{ff\bullet \rightarrow 0\bullet, tf\bullet \rightarrow \bullet, t\bullet \rightarrow 2\bullet\} \cup \mathcal{X}$ . Since we are working with odd numbers we used a new symbol  $\bullet$  to mark the end of a string, viewed functionally as  $\bullet(x) = 2x + 1$ . Termination of the rewriting system  $\mathcal{S}$  is equivalent to the convergence of  $S$ . Similar to  $\mathcal{T}$ , proving the termination of  $\mathcal{S}$  is currently beyond our reach, although it may potentially be an easier path to the Collatz conjecture (compared to proving  $SN(\mathcal{T})$ ). Failing to prove the termination of  $\mathcal{S}$  itself, we considered the subsystems of  $\mathcal{S}$  as we did for  $\mathcal{T}$  in Section 4.3. With matrix/arctic interpretations, the terminations of all but two of the 11-rule subsystems of  $\mathcal{S}$  were automatically proved. Despite devoting thousands of CPU hours, we were not able to find interpretations to prove that  $\mathcal{S}_1 = \mathcal{S} \setminus \{ff\bullet \rightarrow 0\bullet\}$  or  $\mathcal{S}_2 = \mathcal{S} \setminus \{tf\bullet \rightarrow \bullet\}$  is terminating, so we leave them as challenges for automated termination proving.
 
 **Fig. 1.** Transition graphs of the iterates in the Collatz trajectories across residue classes modulo 8 for the functions  $C$  (left),  $T$  (middle),  $S$  (right). For each function  $f$ , the edge  $u \rightarrow v$  is part of its transition graph if and only if there exists some  $n \equiv u \pmod{8}$  such that  $f(n) \equiv v \pmod{8}$ . Bold edges indicate transitions where  $f(n) > n$ .
-
-can translate  $S$  into a rewriting system  $\mathcal{S} = \{ff\bullet \rightarrow 0\bullet, tf\bullet \rightarrow \bullet, t\bullet \rightarrow 2\bullet\} \cup \mathcal{X}$ . Since we are working with odd numbers we used a new symbol  $\bullet$  to mark the end of a string, viewed functionally as  $\bullet(x) = 2x + 1$ . Termination of the rewriting system  $\mathcal{S}$  is equivalent to the convergence of  $S$ . Similar to  $\mathcal{T}$ , proving the termination of  $\mathcal{S}$  is currently beyond our reach, although it may potentially be an easier path to the Collatz conjecture (compared to proving  $SN(\mathcal{T})$ ). Failing to prove the termination of  $\mathcal{S}$  itself, we considered the subsystems of  $\mathcal{S}$  as we did for  $\mathcal{T}$  in Section 4.3. With matrix/arctic interpretations, the terminations of all but two of the 11-rule subsystems of  $\mathcal{S}$  were automatically proved. Despite devoting thousands of CPU hours, we were not able to find interpretations to prove that  $\mathcal{S}_1 = \mathcal{S} \setminus \{ff\bullet \rightarrow 0\bullet\}$  or  $\mathcal{S}_2 = \mathcal{S} \setminus \{tf\bullet \rightarrow \bullet\}$  is terminating, so we leave them as challenges for automated termination proving.
 
 #### 4.5 Collatz Trajectories Modulo 8
 
@@ -301,9 +291,7 @@ It remains open whether the above holds for the residue classes of 0, 1, 5, 7 mo
 
 ## 5 More Problems to Approach via Rewriting
 
-*Mahler's 3/2 Problem.* Let  $\xi \in \mathbb{R}_{>0}$  be a real number. It is called a *Z-number* if for all  $k \in \mathbb{N}$  we have  $\text{frac}\left(\xi \left(\frac{3}{2}\right)^k\right) < \frac{1}{2}$ , where  $\text{frac}(\cdot)$  denotes the fractional part of the
-
-number. Mahler [20] conjectured that there are no  $Z$ -numbers. Moreover, he considered a generalized Collatz function  $M : \mathbb{N}^+ \rightarrow \mathbb{N}^+$ , defined as follows.
+*Mahler's 3/2 Problem.* Let  $\xi \in \mathbb{R}_{>0}$  be a real number. It is called a *Z-number* if for all  $k \in \mathbb{N}$  we have  $\text{frac}\left(\xi \left(\frac{3}{2}\right)^k\right) < \frac{1}{2}$ , where  $\text{frac}(\cdot)$  denotes the fractional part of the number. Mahler [20] conjectured that there are no  $Z$ -numbers. Moreover, he considered a generalized Collatz function  $M : \mathbb{N}^+ \rightarrow \mathbb{N}^+$ , defined as follows.
 
 $$M(n) = \begin{cases} \frac{3n}{2} & \text{if } n \equiv 0 \pmod{2} \\ \frac{3n+1}{2} & \text{if } n \equiv 1 \pmod{4} \\ \perp & \text{if } n \equiv 3 \pmod{4} \end{cases}$$
 
@@ -319,7 +307,7 @@ $$B(n) = \begin{cases} \frac{5n+18}{3} & \text{if } n \equiv 0 \pmod{3} \\ \frac
 
 Convergence of the above function can be studied via the termination of a rewriting system obtained by a mixed  $\{3, 5\}$ -ary (ternary–quinary) translation scheme. We were unable to prove the termination of the resulting system.
 
-*Ternary Expansions of  $2^n$ .* Erdős [7] asked: When does the ternary expansion of  $2^n$  omit the digit 2? This is the case for  $2^0 = (1)_3$ ,  $2^2 = (11)_3$ , and  $2^8 = (100111)_3$ . He conjectured that it does not happen for  $n > 8$ . This conjecture can be proved by showing that the rewriting system  $\mathcal{E} = \{0 \triangleright \rightarrow \triangleright, 1 \triangleright \rightarrow \triangleright, 4 \triangleright \rightarrow 4 \triangleright\} \cup \{r \rightarrow \ell \mid \ell \rightarrow r \in \mathcal{X}\}$  is terminating on all initial strings of the form  $4 \triangleright \rightarrow 4 \triangleright$ . Given a string that corresponds to the binary representation of a power of 2, this system essentially rewrites the string into ternary by pushing ternary symbols to the right without altering the value that the string represents, and removes the occurrences of the ternary digits 0 and 1 (but not 2). If the ternary expansion does not contain the digit 2 then all digits will be removed, resulting in the string  $4 \triangleright$  that can then be rewritten to itself indefinitely. This problem, as described, is an instance of “local termination” [28] since it is concerned with termination on not all possible strings but a subset of them. We have not performed experiments with this system or local termination yet and we leave this for future work.
+*Ternary Expansions of  $2^n$ .* Erdős [7] asked: When does the ternary expansion of  $2^n$  omit the digit 2? This is the case for  $2^0 = (1)_3$ ,  $2^2 = (11)_3$ , and  $2^8 = (100111)_3$ . He conjectured that it does not happen for  $n > 8$ . This conjecture can be proved by showing that the rewriting system  $\mathcal{E} = \{0 \triangleright \rightarrow \triangleright, 1 \triangleright \rightarrow \triangleright, 4 \triangleright \rightarrow 4 \triangleright\} \cup \{r \rightarrow \ell \mid \ell \rightarrow r \in \mathcal{X}\}$  is terminating on all initial strings of the form  $4^8 f^+ \triangleright$ . Given a string that corresponds to the binary representation of a power of 2, this system essentially rewrites the string into ternary by pushing ternary symbols to the right without altering the value that the string represents, and removes the occurrences of the ternary digits 0 and 1 (but not 2). If the ternary expansion does not contain the digit 2 then all digits will be removed, resulting in the string  $4 \triangleright$  that can then be rewritten to itself indefinitely. This problem, as described, is an instance of “local termination” [28] since it is concerned with termination on not all possible strings but a subset of them. We have not performed experiments with this system or local termination yet and we leave this for future work.
 
 ## 6 Related Work
 
@@ -369,3 +357,5 @@ Several extensions to this work can further our understanding of the potential o
 2. 27. Wagon, S.: The Collatz problem. The Mathematical Intelligencer **7**(1), 72–76 (1985)
 3. 28. Waldmann, J., de Vrijer, R., Endrullis, J.: Local termination: Theory and practice. Logical Methods in Computer Science **6**(3) (2010)
 4. 29. Zantema, H.: Termination of string rewriting proved automatically. Journal of Automated Reasoning **34**(2), 105–139 (2005)
+
+[^4]: <https://www.lri.fr/~marche/tpdb/tpdb-2.0/SRS/Zantema/z079.srs>

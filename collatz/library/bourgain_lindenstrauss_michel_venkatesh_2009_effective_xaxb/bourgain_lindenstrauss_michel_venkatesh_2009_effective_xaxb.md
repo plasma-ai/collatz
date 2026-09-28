@@ -507,9 +507,7 @@ This lemma is proved precisely as Lemma 3.6, with Figure 2 substituting for Figu
 
 $$H_\mu = H_\mu(\mathcal{P}_a^{[0,\ell]}) + H_\mu(\mathcal{P}_a^{[0,2\ell]} | \mathcal{P}_a^{[0,\ell]}) + H_\mu(\mathcal{P}_a^{[0,3\ell]} | \mathcal{P}_a^{[0,2\ell]}) + \dots$$
 
-**4.8. Proof of Theorem 1.4.** Let  $n = \lfloor \log_a N \rfloor$ . Then  $H_\mu(\mathcal{P}_{a^n}) \geq H_\mu(\mathcal{P}_N) - \log 2a \geq (\rho - \delta)n \log a$ . Without loss of generality, we may assume that  $\delta \geq 40/\kappa_{12} \log_a(\delta n)$  as otherwise  $\log(N)^{-\kappa_2\delta}$  is bounded from below by some constant that depends only on  $a, b$ , hence if  $\kappa_1$  is chosen to be sufficiently large the right hand side of (1.4a) is negative. Apply Lemma 4.7 with  $\rho' = \rho - \delta$  and  $\ell = \kappa_{12} \log_a(\delta n)/4$  to find
-
- $s$  with  $\delta n \leq s + \ell \leq n$ , probability measures  $\nu_i$  and weights  $w_i$  as in that lemma; in particular
+**4.8. Proof of Theorem 1.4.** Let  $n = \lfloor \log_a N \rfloor$ . Then  $H_\mu(\mathcal{P}_{a^n}) \geq H_\mu(\mathcal{P}_N) - \log 2a \geq (\rho - \delta)n \log a$ . Without loss of generality, we may assume that  $\delta \geq 40/\kappa_{12} \log_a(\delta n)$  as otherwise  $\log(N)^{-\kappa_2\delta}$  is bounded from below by some constant that depends only on  $a, b$ , hence if  $\kappa_1$  is chosen to be sufficiently large the right hand side of (1.4a) is negative. Apply Lemma 4.7 with  $\rho' = \rho - \delta$  and  $\ell = \kappa_{12} \log_a(\delta n)/4$  to find $s$  with  $\delta n \leq s + \ell \leq n$ , probability measures  $\nu_i$  and weights  $w_i$  as in that lemma; in particular
 
 $$w := \sum w_i \geq \rho - 4\delta \quad \text{and} \quad \sum w_i \|\nu_i(\mathcal{P}_{a^{s+1}})\|_2^2 \leq 2a^{-\ell\delta}.$$
 
@@ -607,7 +605,7 @@ $$Y = \{a^k b^\ell : d : a^k b^\ell < d^{-1}\} \subset X_{N^2} - X_{N^2}$$
 
 is  $2\kappa_{11}(\log d)^{-\kappa_{12}}$ -dense.
 
-Hence if  $M = (\log d)^{\kappa_{12}}/4\kappa_{11}$ , we can find a probability measure  $\mu$  (constructed similarly to the measure  $\mu$  in §5.5) supported on  $X_{N^2}$  with  $H_\mu(\mathcal{P}_M) \geq \frac{1}{2} \log M - \log 2$ .
+Hence if  $M = (\log d)^{\kappa_{12}/4\kappa_{11}}$ , we can find a probability measure  $\mu$  (constructed similarly to the measure  $\mu$  in §5.5) supported on  $X_{N^2}$  with  $H_\mu(\mathcal{P}_M) \geq \frac{1}{2} \log M - \log 2$ .
 
 **Step 3:** Applying Theorem 1.4, we conclude that the set
 

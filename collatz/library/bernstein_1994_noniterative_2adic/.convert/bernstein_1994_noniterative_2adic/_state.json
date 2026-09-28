@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:53:17.567071Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:20:44.879292Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "a7061bd3f227eb5c3cdd0a0bdcbc299f5d1cf35e02eb9985fd275d9258058f1e",
@@ -12,7 +12,7 @@
   "source": {
     "name": "bernstein_1994_noniterative_2adic.pdf",
     "size": 137610,
-    "mtime_ns": 1790154592538408174,
+    "mtime_ns": 1790582607031694135,
     "pages": 4,
     "sha256": "c0b063872fc36411218831742adedecdec0b6e84a047dc083abf0ff68ae6c2f8",
     "invalidated": false
@@ -33,10 +33,10 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": "2026-09-23T10:51:36.156917Z",
-      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=cca834688b9e89a983640a56f6415b935ea07a00ed3e164cd33ba891e3d8ed4f",
+      "timestamp": "2026-09-28T08:20:44.879292Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
       "status": "ok",
-      "seconds": 17.748,
+      "seconds": 17.498,
       "pages": 4,
       "chars": 7091,
       "sha256": "bb9d6f530dd1a80562df69b0decf68b03edce9863fe5b6425be7177b3791f233",
@@ -69,10 +69,10 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:39:18.795924Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:05.654146Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 27.629,
+      "seconds": 55.711,
       "pages": 4,
       "chars": 7451,
       "sha256": "a7061bd3f227eb5c3cdd0a0bdcbc299f5d1cf35e02eb9985fd275d9258058f1e",

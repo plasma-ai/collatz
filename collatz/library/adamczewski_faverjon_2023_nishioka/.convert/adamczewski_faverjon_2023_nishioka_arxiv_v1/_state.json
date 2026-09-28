@@ -12,18 +12,18 @@
   "source": {
     "name": "adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf",
     "size": 360988,
-    "mtime_ns": 1790154592489739855,
+    "mtime_ns": 1790582606913457866,
     "pages": 27,
     "sha256": "614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c478a479b122931deae63415ef55ab820cc61de43458039ad744abb882d39e25",
+      "stamp": "44dd31e7a9e797b44cf363896dfeac51c262350e9a8cb31165cd0425746df875",
       "sha256": "6125805df477d25a095f027523644b7c9ca66677bd44cdb9b3a1aeab3520251b"
     },
     "tex": {
-      "stamp": "3e67480d09574801d341aec7bc8ea4e27fda1701d2484ac2ba076fa4fffbaef5",
+      "stamp": "63a4e56c2d5dc14fd4bb51e29929a511f9c2e9d5f6f06310dd7d30820e7c1363",
       "sha256": "25dbcc428242bfa0b514f04acee3c8eefd8406d7744544b552e139ee40dd728d"
     }
   },

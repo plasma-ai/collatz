@@ -95,9 +95,7 @@ and  $c_0$  is an absolute constant (Theorem 4.3). The same proof shows that
 
 $$C_{\text{prim}}(k, \beta \log k) \leq 4(\beta \log k)^6 k^{f(\beta)}.$$
 
-For  $\beta \leq \beta_c$  this upper bound is quite close to the lower bound (1.4) attained for infinitely many  $k$ , e.g.  $C_{\text{prim}}(k, 1.01 \log k) < 5k(\log k)^5$ . Finally, we conjecture
-
-that there is a constant  $c$  such that for all  $n$  one has
+For  $\beta \leq \beta_c$  this upper bound is quite close to the lower bound (1.4) attained for infinitely many  $k$ , e.g.  $C_{\text{prim}}(k, 1.01 \log k) < 5k(\log k)^5$ . Finally, we conjecture that there is a constant  $c$  such that for all  $n$  one has
 
 $$F(n, M) \leq \begin{cases} n^c, & M \geq 2^n, \\ n^c 2^n/M, & 1 \leq M \leq 2^n. \end{cases}$$
 
@@ -248,7 +246,7 @@ The map  $T_k$  sends  $\mathbf{Z}$  to  $\mathbf{Z}$ ; more generally define fo
 
 The discussion so far describes a bijection between the set  $\mathcal{C}$  of elements of  $\mathcal{Q}[(2)]$  in some cycle of the  $3x+1$  function  $T_1$  and the set  $\mathcal{C}$  of all members of primitive cycles of some  $T_k$  with  $k > 0$  and  $k \equiv \pm 1 \pmod{6}$ . In the remainder of this section we shall therefore suppose that  $k > 0$  and  $k \equiv \pm 1 \pmod{6}$ .
 
-**3.1. Two conjectures about primitive cycles.** Let  $C_{\text{prim}}(k)$  count the number of primitive cycles of  $T_k$ , and let  $C_{\text{prim}}(k, y)$  be the somewhat more tractable function that counts the number of primitive cycles of  $T_k$  of period  $\leq y$ . One expects that the behavior of iterates of  $T_k$  on  $\mathbf{Z}(1, k)$  will be qualitatively similar to that of the  $3x+1$  function  $T_1$  on  $\mathbf{Z}$ . A heuristic argument similar to that in [10], Sec. 2.1, suggests that (averaged over a long series of iterates)  $T_k(n)$  is about  $(\frac{n}{2})^{1/2} n$ . One then expects that no trajectory can diverge to infinity, hence every trajectory becomes eventually periodic. This leads to the following conjecture.
+**3.1. Two conjectures about primitive cycles.** Let  $C_{\text{prim}}(k)$  count the number of primitive cycles of  $T_k$ , and let  $C_{\text{prim}}(k, y)$  be the somewhat more tractable function that counts the number of primitive cycles of  $T_k$  of period  $\leq y$ . One expects that the behavior of iterates of  $T_k$  on  $\mathbf{Z}(1, k)$  will be qualitatively similar to that of the  $3x+1$  function  $T_1$  on  $\mathbf{Z}$ . A heuristic argument similar to that in [10], Sec. 2.1, suggests that (averaged over a long series of iterates)  $T_k(n)$  is about  $(\frac{3}{4})^{1/2} n$ . One then expects that no trajectory can diverge to infinity, hence every trajectory becomes eventually periodic. This leads to the following conjecture.
 
 **PRIMITIVE CYCLES EXISTENCE CONJECTURE.** For each  $k \equiv \pm 1 \pmod{6}$  the  $3x+k$  function  $T_k$  has a primitive cycle, i.e.  $C_{\text{prim}}(k) \geq 1$ .
 
@@ -414,9 +412,7 @@ Let  $\Sigma_{n,l} = \{\mathbf{v}: \mathbf{v} \in \{0, 1\}^n \text{ and } \sum_{
 
 **HEURISTIC HYPOTHESIS.** *The numerators  $\{N(\mathbf{v}): \mathbf{v} \in \Sigma_{n,l}\}$  considered (mod  $D_{n,l}$ ) behave as if they were random variables drawn uniformly and independently from the interval  $[0, D_{n,l} - 1]$ .*
 
-Now one obtains a  $\mathbf{v}$  with  $k = \delta(\mathbf{v}) = 1$  if and only if  $N(\mathbf{v}) \equiv 0 \pmod{D_{n,l}}$ , and the heuristic hypothesis asserts that the probability of this is  $|\Sigma_{n,l}|/D_{n,l}$ . A key point is that in order to obtain a primitive cycle of length  $n$ , one must
-
-find  $n$  distinct  $v$  with  $\delta(v) = 1$ , and using the heuristic hypothesis the probability of this is  $(|\Sigma_{n,l}|/D_{n,l})^n$ . We divide the set of all pairs  $(n, l)$  into two classes:
+Now one obtains a  $\mathbf{v}$  with  $k = \delta(\mathbf{v}) = 1$  if and only if  $N(\mathbf{v}) \equiv 0 \pmod{D_{n,l}}$ , and the heuristic hypothesis asserts that the probability of this is  $|\Sigma_{n,l}|/D_{n,l}$ . A key point is that in order to obtain a primitive cycle of length  $n$ , one must find  $n$  distinct  $v$  with  $\delta(v) = 1$ , and using the heuristic hypothesis the probability of this is  $(|\Sigma_{n,l}|/D_{n,l})^n$ . We divide the set of all pairs  $(n, l)$  into two classes:
 
 Case 1:  $1 \leq l \leq \frac{3}{3}n$ . In this case  $D_{n,l} \geq 2^n - 3^{3n/5} \geq 2^{n-1}$  while
 
@@ -667,6 +663,4 @@ AT & T BELL LABORATORIES
 Murray Hill, New Jersey 07974-2070, USA
 
 Received on 22.11.1988  
-and in revised form on 20.4.1989
-
-(1885)
+and in revised form on 20.4.1989 (1885)

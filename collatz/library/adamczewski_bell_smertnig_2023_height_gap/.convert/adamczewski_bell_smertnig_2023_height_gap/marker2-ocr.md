@@ -222,7 +222,7 @@ Indeed, given  $f(z)$  satisfying a  $k$ -Mahler equation  $f(z) = r_1(z)f(z^k) 
 
 $$(f(z), \dots, f(z^{k^{d-1}}))^T$$
 
-satisfies an equation of the form (3.2) with  $A(z)$  a companion matrix. Conversely, iterating an equation of the form (3.2), and using the invertibility of  $A(z)$ , it follows that each  $f_i(z^{k^j})$  is contained in the finite-dimensional  $K(z)$ -vector space spanned by  $f_1(z), \dots, f_d(z)$ . Hence the power series  $f_1(z^{k^j})$ ,  $j \geq 0$ , are linearly dependent over  $K[[z]]$ .
+satisfies an equation of the form (3.2) with  $A(z)$  a companion matrix. Conversely, iterating an equation of the form (3.2), and using the invertibility of  $A(z)$ , it follows that each  $f_i(z^{k^j})$  is contained in the finite-dimensional  $K(z)$ -vector space spanned by  $f_1(z), \dots, f_d(z)$ . Hence the power series  $f_1(z^{k^j})$ ,  $j \geq 0$ , are linearly dependent over  $K[z]$ .
 
 *3.1.2. Analytic properties.* Let us assume that  $K = \overline{\mathbb{Q}}$ . If  $f(z) \in \overline{\mathbb{Q}}[[z]]$  is a  $k$ -Mahler function, then there exists a number field  $K$  with  $f(z) \in K[[z]]$ . This is so because all sufficiently high coefficients of  $f(z)$  are determined recursively by lower ones (see [23, Chapitre 3.2.2] or [6]). Let  $v$  be a place of  $K$  and  $|\cdot|_v$  be an absolute value associated with  $v$ . We let  $K_v$  denote the completion of  $K$  with respect to the absolute value  $|\cdot|_v$ . We also let  $C_v$  denote the completion of the algebraic closure of  $K_v$  and  $\overline{K}$  the algebraic closure of  $K$  in  $C_v$ . Recall that  $C_v$  is both algebraically closed and complete. The power series  $f(z)$  is analytic in a neighborhood of 0 in  $C_v$  (see, for instance, [23, Chapitre 3.3]). The Mahler equation then implies that  $f(z)$  is meromorphic in the open unit disk  $B_{|\cdot|_v}(0, 1)$  in  $C_v$ .
 
@@ -313,7 +313,7 @@ where  $A(z)$  is a matrix in  $\text{GL}_d(\overline{\mathbb{Q}}(z))$  and  $f_
 
 We recall that the power series  $f_1(z), \dots, f_d(z)$  are meromorphic in the open unit disc of  $C_v$  and analytic in some neighborhood of the origin. Moreover, if  $\alpha$  is a regular point such that  $|\alpha|_v < 1$ , then the functions  $f_1(z), \dots, f_d(z)$  are well-defined at  $\alpha$ . We also recall that given a field  $K$ , and elements  $a_1, \dots, a_m$  in some field extension of  $K$ , the notation  $\text{tr.deg}_K(a_1, \dots, a_m)$  stands for the transcendence degree over  $K$  of the field extension  $K(a_1, \dots, a_m)$ .
 
-**Theorem 4.2.** Let  $f_1(z), \dots, f_d(z) \in K[[z]]$  be related by a Mahler system of the form (4.1). Let  $\alpha \in \overline{K}$  with  $h$   $0 < |\alpha|_v < 1$  be a regular point with respect to this system. Then
+**Theorem 4.2.** Let  $f_1(z), \dots, f_d(z) \in K[[z]]$  be related by a Mahler system of the form (4.1). Let  $\alpha \in \overline{K}$  with  $0 < |\alpha|_v < 1$  be a regular point with respect to this system. Then
 
 $$\text{tr.deg}_{\overline{K}}(f_1(\alpha), \dots, f_d(\alpha)) = \text{tr.deg}_{\overline{K}(z)}(f_1(z), \dots, f_d(z)).$$
 
@@ -433,11 +433,11 @@ $$\|\mathbf{a}_0(n)\|_v \leq \varepsilon_v(dn)cn^s \cdot \max\{\|\mathbf{a}_0(n_
 
 where  $i \in \{1, \dots, d\}$  and  $j \in \{0, \dots, n-n_0-1\}$ . By induction hypothesis, we can use (5.2) to estimate
 
-$$\|\mathbf{a}_i(n+m-j)\|_v \leq \max\left\{c, \left(\frac{n+m}{k}\right)^{c \log(\frac{n+m}{k})}\right\}.$$
+$$\|\mathbf{a}_i(n+m-j)\|_v \leq \max\left\{c, \left(\frac{n+m}{k}\right)^{c \log\left(\frac{n+m}{k}\right)}\right\}.$$
 
 With the latter bound of the maximum,
 
-$$\begin{aligned} \|\mathbf{a}_0(n)\|_v &\leq dcn^{s+1} \cdot c \cdot \left(\frac{n+m}{k}\right)^{c \log(\frac{n+m}{k})} \leq dc^2 n^{s+1+c \log(\frac{n+m}{k})} \\ &\leq dc^2 n^{s+1+c \log n + c \log(1+m/n) - c \log k} \leq n^{c \log n}, \end{aligned}$$
+$$\begin{aligned} \|\mathbf{a}_0(n)\|_v &\leq dcn^{s+1} \cdot c \cdot \left(\frac{n+m}{k}\right)^{c \log\left(\frac{n+m}{k}\right)} \leq dc^2 n^{s+1+c \log\left(\frac{n+m}{k}\right)} \\ &\leq dc^2 n^{s+1+c \log n + c \log(1+m/n) - c \log k} \leq n^{c \log n}, \end{aligned}$$
 
 in case  $\|\mathbf{a}_i(n+m-j)\|_v \leq c$  we have
 
@@ -595,11 +595,11 @@ $$g'(m \log^2 m) \leq h'(m \log^2 m) = \frac{c'}{2m}.$$
 
 Since  $g(n)$  is concave for  $n \geq \exp(1)$ , this ensures  $g(n) \leq h(n)$  for  $n \geq m \log^2 m$ . This proves (7.1) and ends the proof of the lemma. ■
 
-**Lemma 7.3.** *Let  $f(z) = \sum_{n=0}^{\infty} a_n z^n \in \mathbb{R}[[z]]$  be a power series with non-negative coefficients. Let  $a \in \mathbb{R}_{\geq 0}$  and  $b, c \in \mathbb{R}_{>0}$ . Assume that there exist a sequence  $(t_j)_{j \geq 0} \rightarrow 1$  in  $[0, 1)$  and  $m_0 \in \mathbb{Z}_{\geq 0}$  such that*
+**Lemma 7.3.** Let  $f(z) = \sum_{n=0}^{\infty} a_n z^n \in \mathbb{R}[[z]]$  be a power series with non-negative coefficients. Let  $a \in \mathbb{R}_{\geq 0}$  and  $b, c \in \mathbb{R}_{>0}$ . Assume that there exist a sequence  $(t_j)_{j \geq 0} \rightarrow 1$  in  $[0, 1)$  and  $m_0 \in \mathbb{Z}_{\geq 0}$  such that
 
 $$f(t_j) \geq (1 - t_j)^a \exp(c \log^2 m) t_j^{m_0} \quad \text{for all } j \geq 0 \text{ and } m \geq m_0.$$
 
-*Then there exist  $c' \in \mathbb{R}_{>0}$  and infinitely many  $n \geq 1$  with  $a_n > \exp(c' \log^2 n)$ .*
+Then there exist  $c' \in \mathbb{R}_{>0}$  and infinitely many  $n \geq 1$  with  $a_n > \exp(c' \log^2 n)$ .
 
 *Proof.* Without any loss of generality we can assume that there exists a constant  $c' > 2c$  such that  $a_n \leq \exp(c' \log^2 n)$  for all sufficiently large  $n$ . Indeed, otherwise the result holds trivially. By the previous lemma, for all sufficiently large  $j$  and  $m \geq 3c'/(1 - t_j)$ , we have
 
@@ -869,7 +869,7 @@ Tame semigroups afford a particular block diagonal decomposition.
 
 **Lemma 8.5.** *Let  $\mathcal{S} \subseteq \overline{\mathbb{Q}}^{d \times d}$  be a finitely generated tame semigroup. Then there exist  $d_1, \dots, d_r \in \mathbb{Z}_{\geq 0}$  with  $d = d_1 + \dots + d_r$ , finite semigroups  $\mathcal{S}_i \in \overline{\mathbb{Q}}^{d_i \times d_i}$  for  $i \in \{1, \dots, r\}$ , and a matrix  $T \in \text{GL}_d(\overline{\mathbb{Q}})$  such that*
 
-$$T^{-1} \mathcal{S} T \subseteq \begin{pmatrix} \mathcal{S}_1 & \overline{\mathbb{Q}}^{d_1 \times d_2} & \overline{\mathbb{Q}}^{d_1 \times d_3} & \dots & \overline{\mathbb{Q}}^{d_1 \times d_r} \\ 0 & \mathcal{S}_2 & \overline{\mathbb{Q}}^{d_2 \times d_3} & \dots & \overline{\mathbb{Q}}^{d_2 \times d_r} \\ 0 & 0 &a & \mathcal{S}_3 & \dots & \overline{\mathbb{Q}}^{d_3 \times d_r} \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & \mathcal{S}_r \end{pmatrix}.$$
+$$T^{-1} \mathcal{S} T \subseteq \begin{pmatrix} \mathcal{S}_1 & \overline{\mathbb{Q}}^{d_1 \times d_2} & \overline{\mathbb{Q}}^{d_1 \times d_3} & \dots & \overline{\mathbb{Q}}^{d_1 \times d_r} \\ 0 & \mathcal{S}_2 & \overline{\mathbb{Q}}^{d_2 \times d_3} & \dots & \overline{\mathbb{Q}}^{d_2 \times d_r} \\ 0 & 0 & \mathcal{S}_3 & \dots & \overline{\mathbb{Q}}^{d_3 \times d_r} \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & 0 & \dots & \mathcal{S}_r \end{pmatrix}.$$
 
 *Proof.* If  $\mathcal{S}$  spans  $\overline{\mathbb{Q}}^{d \times d}$ , then  $\mu(\Sigma_k^*)$  is finite [18, Lemma 4] and we are done. Otherwise, we iterate [18, Lemma 5] to get a block-upper-triangular decomposition with finite semigroup diagonals. ■
 
@@ -907,7 +907,7 @@ $$\begin{aligned} h(u\mu(w)v) &= \log \prod_{v \in M_K} \max \{1, |u\mu(w)v|_v\}
 
 Finally, the equivalence (b)  $\Leftrightarrow$  (c) is precisely the equivalence proved by Bell, Coons, and Hare [18, Theorem 13 (i)  $\Leftrightarrow$  (ii)] (which does not require the sequences to be  $\mathbb{Z}$ -valued). ■
 
-**9. Fourth gap: characterization of automatic Mahler functions**
+### 9. Fourth gap: characterization of automatic Mahler functions
 
 In this section, we characterize Mahler functions  $f(z) = \sum_{n=0}^{\infty} a_n z^n \in \overline{\mathbb{Q}}[[z]]$  with  $h(a_n) \in o(\log \log n)$ , extending [17, Theorem 1.1].
 
@@ -982,10 +982,10 @@ $$a_{k^M n + j} = \sum_{e < M} \sum_{i=0}^{k^e - 1} c_{j,i,e} a_{k^e n + i} \qua
 
 For some  $s \geq 0$ , the power series  $f(z), f(z^k), \dots, f(z^{k^s})$  satisfy a Mahler system of the form (3.2) with some invertible matrix  $A(z)$  with entries in  $K(z)$ . Let  $R$  be a finitely generated  $\mathbb{Z}$ -algebra that contains:
 
-- (1)  $a_0, \dots, a_{k^M - 1}$ ;
-- (2) the roots of  $\mathfrak{d}(z)$  and the reciprocals of non-zero roots of  $\mathfrak{d}(z)$ ;
-- (3) the structure constants  $c_{i,j,e}$ .
-- (4) the non-zero coefficients and their inverses of each polynomial appearing in either the numerator or denominator of an entry of  $A(z)$ .
+1. (1)  $a_0, \dots, a_{k^M - 1}$ ;
+2. (2) the roots of  $\mathfrak{d}(z)$  and the reciprocals of non-zero roots of  $\mathfrak{d}(z)$ ;
+3. (3) the structure constants  $c_{i,j,e}$ .
+4. (4) the non-zero coefficients and their inverses of each polynomial appearing in either the numerator or denominator of an entry of  $A(z)$ .
 
 Then by construction,  $f(z) \in R[[z]]$ . If  $\mathfrak{p}$  is a prime ideal of  $R$  and  $g(z) \in R[[z]]$ , then we let  $g_{|\mathfrak{p}}(z)$  denote the power series in  $R/\mathfrak{p}[[z]]$  obtained by reducing the coefficients of  $g(z)$  modulo  $\mathfrak{p}$ . Then by construction,  $f_{|\mathfrak{p}}(z)$  is a regular power series in  $(R_{\mathfrak{p}}/\mathfrak{p}_{\mathfrak{p}})[[z]]$ .
 
@@ -1049,9 +1049,7 @@ Thus,  $g(z) = -\sum_{i=1}^d r_i(z)g(z^{k^i})$ , where  $r_i(z) = p_i(z)q(z^{k^i
 
 $$p_0(z)f(z) + p_1(z)f(z^k) + \cdots + p_d(z)f(z^{k^d}) = 0,$$
 
-where all roots of  $p_0(z)$  belong to  $\{0\} \cup \mathcal{U}_k$ . Thus, every non-zero root is a primitive  $\ell$ -root of unity for some  $\ell$  not coprime to  $k$ . For such a natural number  $\ell$ , there exist a positive integer  $r$  and a non-negative integer  $s$  such that  $\gcd(\ell, k^j) = r$  for all  $j > s$ . Let
-
- $s$  be minimal with this property. Let  $A$  denote the set of non-zero roots of  $p_0(z)$ , and, for  $\xi \in A$ , set  $a(\xi) := \ell(\xi)/r(\xi)$ . Let  $\phi_n(z)$  denote the  $n$ th cyclotomic polynomial. Then  $\phi_{\ell(\xi)}(z)\phi_{a(\xi)}(z^{k^s})$  divides  $\phi_{a(\xi)}(z^{k^{s+j}})$  for all  $j \geq 1$ . In particular,  $(z - \xi)\phi_{a(\xi)}(z^{k^s})$  divides  $\phi_{a(\xi)}(z^{k^{s+j}})$  for all  $j$ ,  $1 \leq j \leq m$ . Setting
+where all roots of  $p_0(z)$  belong to  $\{0\} \cup \mathcal{U}_k$ . Thus, every non-zero root is a primitive  $\ell$ -root of unity for some  $\ell$  not coprime to  $k$ . For such a natural number  $\ell$ , there exist a positive integer  $r$  and a non-negative integer  $s$  such that  $\gcd(\ell, k^j) = r$  for all  $j > s$ . Let $s$  be minimal with this property. Let  $A$  denote the set of non-zero roots of  $p_0(z)$ , and, for  $\xi \in A$ , set  $a(\xi) := \ell(\xi)/r(\xi)$ . Let  $\phi_n(z)$  denote the  $n$ th cyclotomic polynomial. Then  $\phi_{\ell(\xi)}(z)\phi_{a(\xi)}(z^{k^s})$  divides  $\phi_{a(\xi)}(z^{k^{s+j}})$  for all  $j \geq 1$ . In particular,  $(z - \xi)\phi_{a(\xi)}(z^{k^s})$  divides  $\phi_{a(\xi)}(z^{k^{s+j}})$  for all  $j$ ,  $1 \leq j \leq m$ . Setting
 
 $$q(z) := \prod_{\xi \in A} \phi_{a(\xi)}(z^{k^s}),$$
 
@@ -1158,17 +1156,17 @@ $$\|w(t\zeta)\| < |1-t|^{-c} \quad \text{for all } t \in (0, 1).$$
 
 *Proof.* Since the map  $[0, 1] \rightarrow \mathbb{C}^{d \times d}$ ,  $t \mapsto A(t\zeta)$ , is continuous, there exists  $c_0 \geq 1$  such that  $\|A(t\zeta)\| \leq c_0$  for all  $t \in [0, 1]$ . Let  $\varepsilon \in (0, 1)$  and  $c_1 = \max\{\|w(t\zeta)\| : t \in [0, \varepsilon]\}$ .
 
-Let  $t \in [0, 1)$ , and let  $n \in \mathbb{Z}_{\geq 0}$  be minimal such that  $t^{k^n} \leq \varepsilon$ . We can obtain an upper bound on  $n$  as follows. The inequality  $t^{k^n} \leq \varepsilon$  is equivalent to  $k^n \log t \leq \log \varepsilon$ , which is equivalent to  $k^n (-\log t) \geq -\log \varepsilon$ . In turn, this is equivalent to  $n + \log_k (-\log t) \geq \log_k (-\log \varepsilon)$ . So
+Let  $t \in [0, 1)$ , and let  $n \in \mathbb{Z}_{\geq 0}$  be minimal such that  $t^{k^n} \leq \varepsilon$ . We can obtain an upper bound on  $n$  as follows. The inequality  $t^{k^n} \leq \varepsilon$  is equivalent to  $k^n \log t \leq \log \varepsilon$ , which is equivalent to  $k^n (-\log t) \geq -\log \varepsilon$ . In turn, this is equivalent to  $n + \log_k(-\log t) \geq \log_k(-\log \varepsilon)$ . So
 
-$$n = \lceil \log_k (-\log \varepsilon) - \log_k (-\log t) \rceil.$$
+$$n = \lceil \log_k(-\log \varepsilon) - \log_k(-\log t) \rceil.$$
 
 Thus
 
-$$n \leq c_2 - \log_k (-\log t) \quad \text{with } c_2 = 1 + \log_k (-\log \varepsilon).$$
+$$n \leq c_2 - \log_k(-\log t) \quad \text{with } c_2 = 1 + \log_k(-\log \varepsilon).$$
 
 Now
 
-$$k^n \leq k^{c_2} k^{-\log_k (-\log t)} \leq k^{c_2} \frac{1}{-\log t} \leq k^{c_2} \frac{1}{1-t},$$
+$$k^n \leq k^{c_2} k^{-\log_k(-\log t)} \leq k^{c_2} \frac{1}{-\log t} \leq k^{c_2} \frac{1}{1-t},$$
 
 where we use  $\log t \leq t - 1$  for the last inequality. We have
 
@@ -1254,7 +1252,7 @@ Let us recall that by definition  $a \star b(n) = \sum_{i=0}^n a(i)b(n-i)$ .
 
 $$\Delta_r(a \star b)(n) = \sum_{0 \leq s \leq r} \Delta_s(a) \star \Delta_{r-s}(b)(n) + \sum_{r < s \leq k-1} \Delta_s(a) \star \Delta_{k+r-s}(b)(n-1). \quad (12.4)$$
 
-We will adapt this proof to the case where  $a$  and  $b$  are given by linear representations. Without restriction we can assume that the linear representations of  $a$  and  $b$  both have the same dimension  $d \geq 0$ . After a change of basis, we may take the linear representation of  $a$  to be  $(\mathbf{a}(0), \kappa, e_1)$ , where  $\mathbf{a}(0) = (a_1(0), \dots, a_d(0))$  with  $a_1(0) = a(0)$ , where  $e_1 = (1, 0, \dots, 0)^T$ , and where  $\kappa: \Sigma_k^* \rightarrow \overline{\mathbb{Q}}^{d \times d}$  is a monoid homomorphism. Define  $\mathbf{a}(n) := \mathbf{a}(0)\kappa(\langle n \rangle_k)$ , where  $\langle n \rangle_k \in \Sigma_k^*$  is the canonical base- $k$  expansion of  $n$ . Then, in particular,
+We will adapt this proof to the case where  $a$  and  $b$  are given by linear representations. Without restriction we can assume that the linear representations of  $a$  and  $b$  both have the same dimension  $d \geq 0$ . After a change of basis, we may take the linear representation of  $a$  to be  $\mathbf{a}(0), \kappa, e_1$ , where  $\mathbf{a}(0) = (a_1(0), \dots, a_d(0))$  with  $a_1(0) = a(0)$ , where  $e_1 = (1, 0, \dots, 0)^T$ , and where  $\kappa: \Sigma_k^* \rightarrow \overline{\mathbb{Q}}^{d \times d}$  is a monoid homomorphism. Define  $\mathbf{a}(n) := \mathbf{a}(0)\kappa(\langle n \rangle_k)$ , where  $\langle n \rangle_k \in \Sigma_k^*$  is the canonical base- $k$  expansion of  $n$ . Then, in particular,
 
 $$(a_1(kn + r), \dots, a_d(kn + r)) = (a_1(n), \dots, a_d(n))\kappa(r) \quad \text{for } r \in \Sigma_k.$$
 
@@ -1266,7 +1264,12 @@ $$\begin{aligned} \Delta_r(a_i) \star \Delta_s(b_j) &= \left( \sum_{\ell=1}^d a_
 
 Using (12.4), we obtain
 
-$$\begin{aligned}\Delta_r(a_i \star b_j)(n) &= \sum_{0 \leq s \leq r} \sum_{\ell, m=1}^d \kappa(s)_{\ell,i} \lambda(r-s)_{m,j} (a_\ell \star b_m)(n) \\ &\quad + \sum_{r < s \leq k-1} \sum_{\ell, m=1}^d \kappa(s)_{\ell,i} \lambda(k+r-s)_{m,j} (a_\ell \star b_m)(n-1) \\ &= \sum_{\ell, m=1}^d \left( \sum_{0 \leq s \leq r} \kappa(s)_{\ell,i} \lambda(r-s)_{m,j} \right) (a_\ell \star b_m)(n) \\ &\quad + \sum_{\ell, m=1}^d \left( \sum_{r < s \leq k-1} \kappa(s)_{\ell,i} \lambda(k+r-s)_{m,j} \right) (a_\ell \star b_m)(n-1).\end{aligned}$$
+$$\begin{aligned}
+ \Delta_r(a_i \star b_j)(n) &= \sum_{0 \leq s \leq r} \sum_{\ell, m=1}^d \kappa(s)_{\ell,i} \lambda(r-s)_{m,j} (a_\ell \star b_m)(n) \\
+ &\quad + \sum_{r < s \leq k-1} \sum_{\ell, m=1}^d \kappa(s)_{\ell,i} \lambda(k+r-s)_{m,j} (a_\ell \star b_m)(n-1) \\
+ &= \sum_{\ell, m=1}^d \left( \sum_{0 \leq s \leq r} \kappa(s)_{\ell,i} \lambda(r-s)_{m,j} \right) (a_\ell \star b_m)(n) \\
+ &\quad + \sum_{\ell, m=1}^d \left( \sum_{r < s \leq k-1} \kappa(s)_{\ell,i} \lambda(k+r-s)_{m,j} \right) (a_\ell \star b_m)(n-1).
+ \end{aligned}$$
 
 Further, note that if  $r \geq 1$ , then  $a_i \star b_j(kn + r - 1) = \Delta_{r-1}(a_i \star b_j)(n)$ . For  $r = 0$  we have  $a_i \star b_j(kn - 1) = a_i \star b_j(k(n - 1) + (k - 1)) = \Delta_{k-1}(a_i \star b_j)(n - 1)$ . In this case, in (12.4), the second sum vanishes, and we again obtain  $a_i \star b_j(kn - 1)$  as a linear combination of the  $a_\ell \star b_m(n - 1)$ , namely,
 
@@ -1314,9 +1317,7 @@ For this, we first need the following two lemmas.
 
 **Lemma 12.11.** *Let  $K$  be a number field and  $d \geq 0$ . For every  $r \geq 0$ , there exists a computable  $n = n(r, K)$  with the following property: if  $\mathcal{S} \subseteq K^{d \times d}$  is a finite semigroup generated by  $r$  matrices, then  $\#\mathcal{S} \leq n$ .*
 
-*Proof.* By a result of Mandel and Simon [35, Theorem 1.2] there exists such a bound  $n(r, K, g)$ , which however also depends on the maximal size  $g$  of a subgroup of  $\mathcal{S}$ . Over
-
-a number field, Schur [43] proved that there exists an explicit bound on the size of a finite subgroup of  $\mathrm{GL}_d(K)$ , so we can bound  $g$  independently of  $\mathcal{S}$ . (See also the (largely expository) article [28] for this and later results.) ■
+*Proof.* By a result of Mandel and Simon [35, Theorem 1.2] there exists such a bound  $n(r, K, g)$ , which however also depends on the maximal size  $g$  of a subgroup of  $\mathcal{S}$ . Over a number field, Schur [43] proved that there exists an explicit bound on the size of a finite subgroup of  $\mathrm{GL}_d(K)$ , so we can bound  $g$  independently of  $\mathcal{S}$ . (See also the (largely expository) article [28] for this and later results.) ■
 
 **Proposition 12.12.** *Let  $\mathcal{S} \subseteq \overline{\mathbb{Q}}^{d \times d}$  be a finitely generated matrix semigroup, given by a finite set of generators. It is decidable whether or not  $\mathcal{S}$  is*
 
@@ -1345,8 +1346,8 @@ a number field, Schur [43] proved that there exists an explicit bound on the siz
 
 - [9] Allouche, J.-P., Shallit, J.: The ring of  $k$ -regular sequences. *Theoret. Computer Sci.* **98**, 163–197 (1992) Zbl 0774.68072 MR 1166363
 - [10] Allouche, J.-P., Shallit, J.: The ring of  $k$ -regular sequences. II. *Theoret. Computer Sci.* **307**, 3–29 (2003) Zbl 1058.68066 MR 2014728
-- [11] André, Y.: Séries Gevrey de type arithmétique. I. Théorèmes de pureté et de dualité. *Ann. of Math. (2)* **151**, 705–740 (2000) Zbl 1037.11049
-- [12] André, Y.: Séries Gevrey de type arithmétique. II. Transcendance sans transcendance. *Ann. of Math. (2)* **151**, 741–756 (2000) Zbl 1037.11050 MR 1765708
+- [11] André, Y.: Séries Gevrey de type arithmétique. I. Théorèmes de pureté et de dualité. *Ann. of Math.* (2) **151**, 705–740 (2000) Zbl 1037.11049
+- [12] André, Y.: Séries Gevrey de type arithmétique. II. Transcendance sans transcendance. *Ann. of Math.* (2) **151**, 741–756 (2000) Zbl 1037.11050 MR 1765708
 - [13] Arapura, D., Peterson, C.: The common invariant subspace problem: an approach via Gröbner bases. *Linear Algebra Appl.* **384**, 1–7 (2004) Zbl 1067.15002 MR 2055339
 - [14] Becker, P.-G.:  $k$ -regular power series and Mahler-type functional equations. *J. Number Theory* **49**, 269–286 (1994) Zbl 0821.11013 MR 1307967
 - [15] Bell, J. P.: A gap result for the norms of semigroups of matrices. *Linear Algebra Appl.* **402**, 101–110 (2005) Zbl 1074.15033 MR 2141076

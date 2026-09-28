@@ -34,11 +34,11 @@ $$q_i \leq x < q_{i+1}$$
 
 ist, und  $x$  läßt sich dann in der Form schreiben
 
-$$(1) \quad x = bq_i + x', \quad x' = b'q_{i_1} + x'', \dots x^{(k)} = b^{(k)}q_{i_k} + x^{(k+1)},$$
+$$(1) \quad x = bq_i + x', \quad x' = b'q_{i+1} + x'', \dots, \quad x^{(k)} = b^{(k)}q_{i+1} + x^{(k+1)},$$
 
 wo  $b = b^{(0)}$ ,  $b', \dots$  ganze positive Zahlen sind und
 
-$$q_i \geq q_{i+1} > x' \geq q_{i_1}, \quad q_{i_1} \geq q_{i+1} > x'' \geq q_{i_2}, \dots$$
+$$q_i \geq q_{i+1} > x' \geq q_{i+1}, \quad q_{i+1} \geq q_{i+2} > x'' \geq q_{i+2}, \dots$$
 
 ist. Die Reihe der  $x^{(e)}$  bricht mit einem  $x^{(k+1)} = 0$  ab.
 
@@ -180,7 +180,7 @@ $$\frac{x^{(e)}}{q_{i_*}} > x^{1-\frac{1}{r}-\epsilon}, \quad q_{i_*} < \frac{x^
 
 Daher gilt
 
-$$x^{(e+1)} < x^{\frac{1}{2}(1+\frac{1}{r})}, \quad |S(x^{(e+1)})| < c_3 x^{\frac{1}{2}(1-\frac{1}{r})(1+\frac{1}{r})} \log x < 2 c_4 x^{1-\frac{1}{r}}.$$
+$$x^{(e+1)} < x^{\frac{1}{2}(1+\frac{1}{r})}, \quad |S(x^{(e+1)})| < c_3 x^{\frac{1}{2}(1-\frac{1}{r})} (1+\frac{1}{r}) \log x < 2 c_4 x^{1-\frac{1}{r}}.$$
 
 Ebenso gilt für die Summe der  $b$  vor  $b^{(e)}$ :
 
@@ -224,13 +224,13 @@ $$q_{i+1} < e^{\lambda q_i}.$$
 
 Man erhält hieraus leicht durch die Anwendung derselben Schlußweise wie oben
 
-$$|S(x)| = \left| \sum_{j=1}^x \left( R(n\alpha) - \frac{1}{2} \right) \right| < c \frac{x}{\log x},$$
+$$|S(x)| = \left| \sum_{j=1}^{\infty} \left( R(n\alpha) - \frac{1}{2} \right) \right| < c \frac{x}{\log x},$$
 
 wenn  $\alpha$  eine Irrationalität ist, auf welche sich der STÖRMERSCHE Satz bezieht.
 
 Ebenso hat Herr STÖRMER<sup>6)</sup> für solche reelle Irrationalitäten, die sich in der Form darstellen lassen
 
-$$\alpha = \frac{\int_{z_1}^{z_1'} \frac{dz}{\sqrt{4z^3 - g_2 z - g_8}}}{\int_{z_2}^{z_2'} \frac{dz}{\sqrt{4z^3 - g_2 z - g_8}}},$$
+$$\alpha = \frac{\int_{z_1}^{z_1'} \frac{dz}{\sqrt{4z^3 - g_2 z - g_8}}}{\int_{z_2}^{z_2'} \frac{dz}{\sqrt{4z^3 - g_3 z - g_8}}},$$
 
 wo  $z_1, z_1', z_2, z_2', g_2, g_8$  algebraische Zahlen sind, das Bestehen einer ähnlichen Ungleichung
 
@@ -242,7 +242,7 @@ $$|S(x)| < c \frac{x}{\sqrt{\log x}}. -$$
 
 Man kann aus den obigen Resultaten noch ein weiteres Resultat herleiten, welches sich auf die Summen von der Form bezieht<sup>7)</sup>:
 
-$$\bar{S}_\alpha(x) = \sum_{i=1}^x (-1)^i R(n\alpha) = - \sum_{i=1}^x \left( R(n\alpha) - \frac{1}{2} \right) + 2 \sum_{i=1}^x \left( R(n \cdot 2\alpha) - \frac{1}{2} \right) + \delta_x,$$
+$$\bar{S}_\alpha(x) = \sum_{i=1}^{\infty} (-1)^i R(n\alpha) = - \sum_{i=1}^{\infty} \left( R(n\alpha) - \frac{1}{2} \right) + 2 \sum_{i=1}^{\infty} \left( R(n \cdot 2\alpha) - \frac{1}{2} \right) + \delta_x,$$
 
 <sup>6)</sup> A. a. O.
 
@@ -302,7 +302,7 @@ $$\overline{\lim} \frac{|S(x_n)|}{\log x_n} > 0$$
 
 $$\overline{\lim} \frac{S(x)}{\log x} > 0, \quad \overline{\lim} \frac{S(x)}{\log x} < 0.$$
 
-Es möge zunächst ein Hilfssatz bewiesen werden: *Ist*
+Es möge zunächst ein Hilfssatz beweisen werden: *Ist*
 
 $$\frac{p}{q} = a_0 + \frac{1}{a_1} + \dots + \frac{1}{a_n} \quad ((p, q) = 1, q > 0)$$
 
@@ -355,7 +355,7 @@ $$\begin{aligned} S(x_i) &= - \left( \frac{1}{2} - \frac{(q_{4i} + 2x_{i-1} + 1)
 
 Nun ist aber für jedes  $n \geq 1$  (für  $n = 1$  ist  $x_0 = 0$  zu setzen)
 
-$$\begin{aligned} 1 - \frac{(q_{4n} + 2x_{n-1} + 1)\vartheta_{4n}}{q_{4n+1}} &> \frac{q_{4n+1} - q_{4n} - 2x_{n-1} - 1}{q_{4n+1}} > \\ &> \frac{q_{4n} + q_{4n-1} - q_{4n} - 2q_{4n-8}}{q_{4n+1}} \geq \frac{q_{4n} - 2 - q_{4n-8}}{q_{4n+1}} \geq \\ &\geq \frac{q_{4n-4}}{q_{4n+1}} > \frac{q_{4n-4}}{q_{4n-4}(A+1)^6} = \frac{1}{(A+1)^6}. \end{aligned}$$
+$$\begin{aligned} 1 - \frac{(q_{4n} + 2x_{n-1} + 1)\vartheta_{4n}}{q_{4n+1}} &> \frac{q_{4n+1} - q_{4n} - 2x_{n-1} - 1}{q_{4n+1}} > \\ &> \frac{q_{4n} + q_{4n-1} - q_{4n} - 2q_{4n-8}}{q_{4n+1}} \geq \frac{q_{4n-2} - q_{4n-8}}{q_{4n+1}} \geq \\ &\geq \frac{q_{4n-4}}{q_{4n+1}} > \frac{q_{4n-4}}{q_{4n-4}(A+1)^6} = \frac{1}{(A+1)^6}. \end{aligned}$$
 
 Folglich ist
 
@@ -415,9 +415,7 @@ eine von diesen Summen größer als  $\frac{1}{20} \log q_i$  sein. Es sei dies 
 
 $$a^{(4\nu-8)} = a_{i_1}, \quad a^{(4\nu-7)} = a_{i_2}, \dots, \quad a^{(5)} = a_{i_{\nu-1}}, \quad a^{(1)} = a_{i_\nu}$$
 
-eine Folge mit folgenden Eigenschaften: 1. Die Differenzen  $a_{i_k} - a_{i_{k+1}}$  sind wenigstens gleich 8. 2. Ist ein  $a_{i_k}$  unter diesen gleich 1, so ist das vorhergehende  $a(a_{i_k-1})$  auch gleich 1. 3. Die Summe der  $a_{i_k}$  ist größer als  $\frac{1}{20} \log q_i$ , wo  $i$  nicht kleiner ist als alle Indizes  $i_k$ . 4. Alle  $i_k$  sind
-
-ungerade (oder alle gerade). Wir ordnen nun jedem  $a_{i_k}$  eine Zahl  $b_k$  zu, indem wir setzen
+eine Folge mit folgenden Eigenschaften: 1. Die Differenzen  $a_{i_k} - a_{i_{k+1}}$  sind wenigstens gleich 8. 2. Ist ein  $a_{i_k}$  unter diesen gleich 1, so ist das vorhergehende  $a(a_{i_k-1})$  auch gleich 1. 3. Die Summe der  $a_{i_k}$  ist größer als  $\frac{1}{20} \log q_i$ , wo  $i$  nicht kleiner ist als alle Indizes  $i_k$ . 4. Alle  $i_k$  sind ungerade (oder alle gerade). Wir ordnen nun jedem  $a_{i_k}$  eine Zahl  $b_k$  zu, indem wir setzen
 
 $$b_k = \left[ \frac{a_{i_k}}{2} \right] (a_{i_k} \geq 2), \quad b_k = 1 (a_{i_k} = 1).$$
 
@@ -566,19 +564,21 @@ ein festes Intervall, zu dem 0 und  $q$  mitgerechnet werden.
 
 Wir nehmen zunächst an, daß  $[q_i q] \geq 1$ ,  $[q_i(1-q)] \geq 1$  ist. Es ist
 
-$$\alpha = \frac{p_i}{q_i} + \frac{\mathcal{D}_i}{q_i q_{i+1}}, \quad R(n\alpha) = R\left(\frac{np_i}{q_i} + \frac{n\mathcal{D}_i}{q_i q_{i+1}}\right).$$
+$$\alpha = \frac{p_i}{q_i} + \frac{\mathcal{S}_i}{q_i q_{i+1}}, \quad R(n\alpha) = R\left(\frac{np_i}{q_i} + \frac{n\mathcal{S}_i}{q_i q_{i+1}}\right).$$
 
-Für  $0 < n < q_{i+1}$  liegt nun  $R(n\alpha)$  für positive  $\mathcal{D}_i$  sicher dann in  $I$ , wenn  $R\left(\frac{np_i}{q_i}\right) < q - \frac{1}{q_i}$  ist und jedenfalls nur dann, wenn  $R\left(\frac{np_i}{q_i}\right) < q$  ist.
+Für  $0 < n < q_{i+1}$  liegt nun  $R(n\alpha)$  für positive  $\mathcal{S}_i$  sicher dann in  $I$ , wenn  $R\left(\frac{np_i}{q_i}\right) < q - \frac{1}{q_i}$  ist und jedenfalls nur dann, wenn  $R\left(\frac{np_i}{q_i}\right) < q$  ist.
 
-Für  $0 < n \leq bq_i$  kommt das erste wenigstens  $b([q_i q] - 2)$  mal und das letzte höchstens  $b([q_i q] + 1)$  mal vor. Für negative  $\mathcal{D}_i$  liegt  $R(n\alpha)$  sicher in  $I$ ,
+Für  $0 < n \leq bq_i$  kommt das erste wenigstens  $b([q_i q] - 2)$  mal und das letzte höchstens  $b([q_i q] + 1)$  mal vor. Für negative  $\mathcal{S}_i$  liegt  $R(n\alpha)$  sicher in  $I$ ,
 
-wenn  $R\left(\frac{np_i}{q_i}\right) \neq 0$  und in  $I$  liegt, und jedenfalls nur dann, wenn  $R\left(\frac{np_i}{q_i}\right) < q + \frac{1}{q_i}$ , also wenigstens  $b[q_i q]$  mal und höchstens  $b([q_i q] + 2)$  mal.
+wenn  $R\left(\frac{np_i}{q_i}\right) \neq 0$  und in  $I$  liegt, und jedenfalls nur dann, wenn
+
+ $R\left(\frac{np_i}{q_i}\right) < q + \frac{1}{q_i}$ , also wenigstens  $b[q_i q]$  mal und höchstens  $b([q_i q] + 2)$  mal.
 
 Daher liegen für  $0 < n \leq bq_i$  im ganzen  $bq_i q + \mathcal{O}$  Reste  $R(n\alpha)$  in  $I$ , wo  $|\mathcal{O}| \leq 3b$  ist.
 
 Wir betrachten nun  $R(n'\alpha)$  für  $bq_i < n' \leq bq_i + x'$ . Läuft  $n$  von 1 bis  $x'$ , so gilt
 
-$$R((bq + n)\alpha) = R\left(n\alpha + \frac{bq_i p_i}{q_i} + \frac{bq_i \mathcal{D}_i}{q_i q_{i+1}}\right) = R\left(n\alpha + \frac{bq_i \mathcal{D}_i}{q_i q_{i+1}}\right).$$
+$$R((bq + n)\alpha) = R\left(n\alpha + \frac{bq_i p_i}{q_i} + \frac{bq_i \mathcal{S}_i}{q_i q_{i+1}}\right) = R\left(n\alpha + \frac{bq_i \mathcal{S}_i}{q_i q_{i+1}}\right).$$
 
 Dies liegt nun im allgemeinen zugleich mit  $R(n\alpha)$  in  $I$ . Eine Ausnahme könnte nur eintreten, wenn
 

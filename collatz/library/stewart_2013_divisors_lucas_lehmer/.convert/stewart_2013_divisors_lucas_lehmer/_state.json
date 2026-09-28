@@ -12,18 +12,18 @@
   "source": {
     "name": "stewart_2013_divisors_lucas_lehmer.pdf",
     "size": 259247,
-    "mtime_ns": 1790154592783069857,
+    "mtime_ns": 1790582607657707378,
     "pages": 18,
     "sha256": "72cc5a8a864ae9d3b0eb98504dd87afe5adafcc23067ab0ecb5c656417f0e8c4",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "f0a7b8a485a6d81980f58bc7445275fc304a0879c51198e1074ea7b34f658c8b",
+      "stamp": "f6c298426119cb1c3e035671300a35d8bcabbc2fa8c2565b766c2e1ec81acce5",
       "sha256": "91a60e92c794a6e9fa21ee9210783313ec6101b25e344a699a72cb9ac6a520eb"
     },
     "tex": {
-      "stamp": "d239a512d0f0af83ebfd36402c4207d16d9ba7ddecfd697b335f1943ffde5174",
+      "stamp": "8b4af38b2c0894029afca1fcd802b21ff25e94c9d0e0cebf1b34caab1ae51bd0",
       "sha256": "2149ba3679434be7d0a4fe265c0123cc269ebf4b82418237815fcbae7c1ab9aa"
     }
   },

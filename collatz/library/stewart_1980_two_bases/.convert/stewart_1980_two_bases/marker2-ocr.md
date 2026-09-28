@@ -2,8 +2,6 @@
 
 By C. L. Stewart\*) at Waterloo
 
----
-
 ## 1. Introduction
 
 In 1970 Senge and Strauss [4] proved that the number of integers, the sum of whose digits in each of the bases  $a$  and  $b$  lies below a fixed bound, is finite if and only if  $\frac{\log a}{\log b}$  is irrational. Their proof, which depends upon a generalization due to Mahler of the Thue-Siegel-Roth theorem, is not effective since, given a fixed bound, it does not yield a method for determining the largest integer  $n$  for which the sum of the digits of  $n$  in each of base  $a$  and base  $b$  lies below the bound. In this paper we shall exhibit a lower bound for the sum of the digits of  $n$  in base  $a$  plus the sum of the digits of  $n$  in base  $b$  which is effectively computable and which tends to infinity as  $n$  tends to infinity.
@@ -148,37 +146,37 @@ $$\begin{aligned} (b-1)(a-1)n &= ((b-1)(a-1)a_1 + (b-1)\alpha)a^{m_1} \\ &\quad 
 
 where  $A_1$  and  $A_2$  are integers. We have
 
-$$0 < A_1 < (b-1)(a-1)a^{m_1 - m_p + 1} + (b-1)\alpha a^{m_1 - m_p}$$
+$$0 < A_1 < (b-1)(a-1)a^{m_1-m_p+1} + (b-1)\alpha a^{m_1-m_p}$$
 
 hence
 
-$$(8) \quad 0 < A_1 < 2(b-1)(a-1)a^{m_1 - m_p + 1}.$$
+$$(8) \quad 0 < A_1 < 2(b-1)(a-1)a^{m_1-m_p+1}.$$
 
 An easy calculation shows that
 
-$$0 \leq |A_2| < 2(b-1)(a-1)a^{m_p + 1}.$$
+$$0 \leq |A_2| < 2(b-1)(a-1)a^{m_p+1+1}.$$
 
 Similarly
 
-$$(b-1)(a-1)n = B_1 b^{l_q} + B_2$$
+$$(b-1)(a-1)n = B_1b^{l_q} + B_2$$
 
 where
 
-$$(9) \quad 0 < B_1 < 2(b-1)(a-1)b^{l_1 - l_q + 1},$$
+$$(9) \quad 0 < B_1 < 2(b-1)(a-1)b^{l_1-l_q+1},$$
 
 and
 
-$$0 \leq |B_2| < 2(b-1)(a-1)b^{l_q + 1}.$$
+$$0 \leq |B_2| < 2(b-1)(a-1)b^{l_q+1+1}.$$
 
 We have
 
-$$1 = \frac{A_1 a^{m_p} + A_2}{B_1 b^{l_q} + B_2} = \frac{A_1 a^{m_p}}{B_1 b^{l_q}} \left( 1 + \frac{A_2}{A_1 a^{m_p}} \right) \left( 1 + \frac{B_2}{B_1 b^{l_q}} \right)^{-1}.$$
+$$1 = \frac{A_1a^{m_p} + A_2}{B_1b^{l_q} + B_2} = \frac{A_1a^{m_p}}{B_1b^{l_q}} \left(1 + \frac{A_2}{A_1a^{m_p}}\right) \left(1 + \frac{B_2}{B_1b^{l_q}}\right)^{-1}.$$
 
 If  $x$  and  $y$  are real numbers with absolute values at most  $\frac{1}{2}$  then
 
 $$(10) \quad \max \left\{ \frac{1+x}{1+y}, \frac{1+y}{1+x} \right\} \leq 1 + 4 \max \{|x|, |y|\}.$$
 
-$$\frac{|A_2|}{A_1 a^{m_p}} < \frac{2(b-1)(a-1)a^{m_p + 1}}{(b-1)(a-1)a^{m_1}} \leq 2a^{-m_1 + m_p + 1},$$
+$$\frac{|A_2|}{A_1a^{m_p}} < \frac{2(b-1)(a-1)a^{m_p+1+1}}{(b-1)(a-1)a^{m_1}} \leq 2a^{-m_1+m_p+1+1},$$
 
 while, from (6),  $m_1 - m_{p+1} \geq \theta^s \geq \theta \geq c_1 \log \log n$  and thus for  $n$  sufficiently large  $\frac{|A_2|}{A_1 a^{m_p}} < \frac{1}{2}$ . In a similar manner we deduce that  $\frac{|B_2|}{B_1 b^{l_q}} < \frac{1}{2}$ . Therefore, putting
 

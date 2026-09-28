@@ -12,18 +12,18 @@
   "source": {
     "name": "mignotte_voutier_2022_three_logs_kit.pdf",
     "size": 530726,
-    "mtime_ns": 1790154592724972860,
+    "mtime_ns": 1790582607523557285,
     "pages": 44,
     "sha256": "b33893efa658c0e2f6ca967b0e188d27ab37eae04f140a402570009ba1e5321c",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "c17a9b96465cbb72df777487d396eff01e796f7effa23c12cc4c649f503fe775",
+      "stamp": "6cac86b5ceac610d083cd9466261552dbe8a2b8b6e4dacabd89648edd3b68d30",
       "sha256": "81b46e8faae22491cd7eb7758441c58f3bdef052a9114c0fa4f243ac7b4ca9a7"
     },
     "tex": {
-      "stamp": "b0f413daff85f3b998269aa4d276ac53a8530cafecfaa5945b89df74764cad05",
+      "stamp": "386fd3bff200e0583c9d913bb62080a1c5e457d866d6cdf8ebbf128767567e1a",
       "sha256": "afbead8a9501b668337082f070588fa87dee14cea387e930b5296c5824da17e8"
     }
   },

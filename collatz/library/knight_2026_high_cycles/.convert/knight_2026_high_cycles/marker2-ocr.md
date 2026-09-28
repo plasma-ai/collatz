@@ -34,7 +34,7 @@ $$T(n) = \begin{cases} \frac{3n+1}{2}, & \text{if } n \text{ is odd;} \\ \frac{n
 
 Iterating this function famously yields interesting sequences. For example:
 
-$$\begin{aligned} 31 &\rightarrow 47 \rightarrow 71 \rightarrow 107 \rightarrow 161 \rightarrow 242 \rightarrow 121 \rightarrow 182 \rightarrow 91 \rightarrow 137 \rightarrow 206 \\ &\rightarrow 103 \rightarrow 155 \rightarrow 233 \rightarrow 350 \rightarrow 175 \rightarrow 263 \rightarrow 395 \rightarrow 593 \rightarrow 890 \rightarrow 445 \\ &\rightarrow 668 \rightarrow 334 \rightarrow 167 \rightarrow 251 \rightarrow 377 \rightarrow 566 \rightarrow 283 \rightarrow 425 \rightarrow 638 \rightarrow 319 \\ &\rightarrow 479 \rightarrow 719 \rightarrow 1079 \rightarrow 1619 \rightarrow 2429 \rightarrow 3644 \rightarrow 1822 \rightarrow 911 \rightarrow 1367 \\ &\rightarrow 2051 \rightarrow 3077 \rightarrow 4616 \rightarrow 2308 \rightarrow 1154 \rightarrow 577 \rightarrow 866 \rightarrow 433 \rightarrow 650 \\ &\rightarrow 325 \rightarrow 488 \rightarrow 244 \rightarrow 122 \rightarrow 61 \rightarrow 92 \rightarrow 46 \rightarrow 23 \rightarrow 35 \rightarrow 53 \rightarrow 80 \\ &\rightarrow 40 \rightarrow 20 \rightarrow 10 \rightarrow 5 \rightarrow 8 \rightarrow 4 \rightarrow 2 \rightarrow 1 \rightarrow 2 \rightarrow 1 \rightarrow \dots \end{aligned}$$
+$$\begin{aligned} 31 \rightarrow 47 \rightarrow 71 \rightarrow 107 \rightarrow 161 \rightarrow 242 \rightarrow 121 \rightarrow 182 \rightarrow 91 \rightarrow 137 \rightarrow 206 \\ \rightarrow 103 \rightarrow 155 \rightarrow 233 \rightarrow 350 \rightarrow 175 \rightarrow 263 \rightarrow 395 \rightarrow 593 \rightarrow 890 \rightarrow 445 \\ \rightarrow 668 \rightarrow 334 \rightarrow 167 \rightarrow 251 \rightarrow 377 \rightarrow 566 \rightarrow 283 \rightarrow 425 \rightarrow 638 \rightarrow 319 \\ \rightarrow 479 \rightarrow 719 \rightarrow 1079 \rightarrow 1619 \rightarrow 2429 \rightarrow 3644 \rightarrow 1822 \rightarrow 911 \rightarrow 1367 \\ \rightarrow 2051 \rightarrow 3077 \rightarrow 4616 \rightarrow 2308 \rightarrow 1154 \rightarrow 577 \rightarrow 866 \rightarrow 433 \rightarrow 650 \\ \rightarrow 325 \rightarrow 488 \rightarrow 244 \rightarrow 122 \rightarrow 61 \rightarrow 92 \rightarrow 46 \rightarrow 23 \rightarrow 35 \rightarrow 53 \rightarrow 80 \\ \rightarrow 40 \rightarrow 20 \rightarrow 10 \rightarrow 5 \rightarrow 8 \rightarrow 4 \rightarrow 2 \rightarrow 1 \rightarrow 2 \rightarrow 1 \rightarrow \dots \end{aligned}$$
 
 The Collatz conjecture posits that every positive integer eventually reaches 1. The conjecture was verified in 2021 for all  $1 \leq n \leq 10^{21}$  [2], but it has not yet been proven or refuted.
 
@@ -127,7 +127,7 @@ $$2^k - 3^x > 2.56^x > 2 \cdot (1.5)^x \geq 2^{k-x} - 1.$$
 
  $2^{k-x} - 1 = 0$  only when  $k = 2$ ,  $x = 1$ ; setting aside this case, we obtain the contradiction  $0 < \frac{2^{k-x} - 1}{2^k - 3^x} < 1$ . Cases of  $x \leq 17$  are handled by the fact that any non-trivial Collatz cycle must contain many millions of odd terms [6].  $\square$ 
 
-To date, all no-circuit proofs depend on deep lower bounds for  $2^k - 3^x$ , such as Ellison's, which are all derived from Alan Baker's pioneering transcendental number theory work [1]. As Jeffrey Lagarias [9] remarks, "The most remarkable thing about Theorem [...] is the weakness of its conclusion compared to the strength of the methods used in its proof."<sup>1</sup>
+To date, all no-circuit proofs depend on deep lower bounds for  $2^k - 3^x$ , such as Ellison's, which are all derived from Alan Baker's pioneering transcendental number theory work [1]. As Jeffrey Lagarias [9] remarks, "The most remarkable thing about Theorem [...] is the weakness of its conclusion compared to the strength of the methods used in its proof."[^1]
 
 ## 4 The high cycle
 
@@ -136,8 +136,6 @@ In this section, characterize the Collatz high cycle.
 **Definition 4.1.** *Let  $\mathbf{v}_h$  be a  $(k, x)$ -parity vector with 1s indexed by  $d_i(\mathbf{v}) = \lfloor \frac{k}{x} i \rfloor$ , for  $0 \leq i \leq x - 1$ .*
 
 **Example 4.2.** *For  $k = 8$ ,  $x = 5$ ,  $\mathbf{v}_h = 11011010$ .*
-
-<sup>1</sup>Note that certain circuits can be ruled out without these deep bounds. For example, if  $k$  and  $x$  are not co-prime, then we can factor  $2^k - 3^x$ . E.g.,  $(2^{k/2} + 3^{x/2})(2^{k/2} - 3^{x/2}) > 2^{k/2} > 2^{x \log 3/2} > 1.72^x > 2^{k-x} - 1$ . Or for the case of  $\mathbf{v}_c = 111111100000$ , it follows that if  $f(\mathbf{v}_c) = \frac{3^8 - 2^8}{2^{13} - 3^8}$  is an integer, then so is  $31f(\mathbf{v}_c) + 206$ , but it happens that  $31\frac{3^8 - 2^8}{2^{13} - 3^8} + 206\frac{2^{13} - 3^8}{2^{13} - 3^8} = \frac{3^{12}}{2^{13} - 3^8}$ , which is not integral.
 
 **Example 4.3.** For  $k = 21, x = 13, \mathbf{v}_h = 110110101101101011010$ .
 
@@ -221,7 +219,7 @@ Notable features of our proof versus the no-circuit proof include:
 
 - • Instead of assuming, by way of contradiction, that  $f(\mathbf{v}_c)$  is an integer, we instead assume that both  $f(\mathbf{v}_h)$  and  $f(\mathbf{v}_h^R)$  are both integers.
 - • Unlike the no-circuit proof, we do not require deep lower bounds [1, 7] on the size of  $2^k - 3^x$ .
-- • We require no closed-form expression for any high cycle member; by contrast, the no-circuit proof relies on the expression  $f(\mathbf{v}_c) = \frac{3^{x-2^x}}{2^{x-3^x}}$ .
+- • We require no closed-form expression for any high cycle member; by contrast, the no-circuit proof relies on the expression  $f(\mathbf{v}_c) = \frac{3^{x-2^x}}{2^{k-3^x}}$ .
 
 ## References
 
@@ -235,3 +233,5 @@ Notable features of our proof versus the no-circuit proof include:
 - [8] Lorenz Halbeisen and Norbert Hungerbühler, *Optimal bounds for the length of rational Collatz cycles*, Acta Arithmetica **LXXVIII** (1997), 227–239.
 - [9] Jeffrey C. Lagarias, *The  $3x+1$  problem and its generalizations*, The  $3x+1$  Problem: The Ultimate Challenge (Jeffrey C. Lagarias, ed.), American Mathematical Society, 2010, pp. 31–54.
 - [10] R. P. Steiner, *A theorem on the Syracuse problem*, Proc. 7th Manitoba Conference on Numerical Mathematics, 1977, pp. 553–559.
+
+[^1]: Note that certain circuits can be ruled out without these deep bounds. For example, if  $k$  and  $x$  are not co-prime, then we can factor  $2^k - 3^x$ . E.g.,  $(2^{k/2} + 3^{x/2})(2^{k/2} - 3^{x/2}) > 2^{k/2} > 2^{x \log 3/2} > 1.72^x > 2^{k-x} - 1$ . Or for the case of  $\mathbf{v}_c = 111111100000$ , it follows that if  $f(\mathbf{v}_c) = \frac{3^8 - 2^8}{2^{13} - 3^8}$  is an integer, then so is  $31f(\mathbf{v}_c) + 206$ , but it happens that  $31\frac{3^8 - 2^8}{2^{13} - 3^8} + 206\frac{2^{13} - 3^8}{2^{13} - 3^8} = \frac{3^{12}}{2^{13} - 3^8}$ , which is not integral.

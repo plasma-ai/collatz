@@ -26,9 +26,7 @@ $$N_P \left( \delta_1 \dots \delta_n; \frac{a}{m} \right) = \frac{1}{q^n} P + P_
 
 В моей работе [1] для случая  $n=1$  и  $P=\tau$  были найдены условия, при которых справедлива нетривиальная оценка отклонения  $R_1$ , т. е. условия равномерности распределения отдельных знаков в полном периоде дроби (1).
 
-В первом параграфе настоящей работы вопрос о равномерности распределения знаков в полном периоде дроби решается для произвольного  $n \geq 1$  и любого выбора групп знаков  $\delta_1 \dots \delta_n$ . При этом выясняется (теорема 1), что полученная оценка отклонения  $R_n$  не допускает дальнейшего улучшения. Эта оценка зависит от характера разложения знаменателя дроби на простые сомножители и при фиксированных простых мо-
-
-жет быть записана в виде
+В первом параграфе настоящей работы вопрос о равномерности распределения знаков в полном периоде дроби решается для произвольного  $n \geq 1$  и любого выбора групп знаков  $\delta_1 \dots \delta_n$ . При этом выясняется (теорема 1), что полученная оценка отклонения  $R_n$  не допускает дальнейшего улучшения. Эта оценка зависит от характера разложения знаменателя дроби на простые сомножители и при фиксированных простых может быть записана в виде
 
 $$N_\tau \left( \delta_1 \dots \delta_n; \frac{a}{m} \right) = \frac{1}{q^n} \tau + O(1).$$
 
@@ -48,9 +46,9 @@ $$S(P) = \sum_{x=0}^{P-1} e^{\frac{2\pi i}{m} \frac{aq^x}{m}} \quad (P \leq \tau
 
 При определенных условиях для  $m \equiv m' \pmod{q^n}$  эта связь выражается равенством
 
-$$N_\tau \left( \delta_1 \dots \delta_v; \frac{a}{m} \right) - \frac{1}{q^v} \tau = N_{\tau'} \left( \delta_1 \dots \delta_v; \frac{a'}{m'} \right) - \frac{1}{q^{v'}} \tau', \quad (6)$$
+$$N_\tau \left( \delta_1 \dots \delta_n; \frac{a}{m} \right) - \frac{1}{q^n} \tau = N_{\tau'} \left( \delta_1 \dots \delta_n; \frac{a'}{m'} \right) - \frac{1}{q^{n'}} \tau', \quad (6)$$
 
-где  $\tau$  и  $\tau'$  — периоды дробей,  $v$  — любое целое из интервала  $1 \leq v \leq n$  и  $\delta_1 \dots \delta_v$  — произвольное  $v$ -значное число. Если  $m$  возрастает, сохраняя неизменными свои простые делители, так что величина  $m'$  не меняется, то равенство (6) позволяет судить о распределении групп знаков в периодах дробей  $\frac{a}{m}$  по распределению таких же групп знаков в периоде фиксированной дроби  $\frac{a'}{m'}$ .
+где  $\tau$  и  $\tau'$  — периоды дробей,  $v$  — любое целое из интервала  $1 \leq v \leq n$  и  $\delta_1 \dots \delta_n$  — произвольное  $v$ -значное число. Если  $m$  возрастает, сохраняя неизменными свои простые делители, так что величина  $m'$  не меняется, то равенство (6) позволяет судить о распределении групп знаков в периодах дробей  $\frac{a}{m}$  по распределению таких же групп знаков в периоде фиксированной дроби  $\frac{a'}{m'}$ .
 
 Во втором параграфе исследуется вопрос о распределении знаков в части периода дроби (1). В теореме 3 с помощью несложных оценок тригонометрических сумм вида (5) показано, что при любом  $\varepsilon > 0$  справедливо равенство
 
@@ -170,7 +168,7 @@ $$N_P \left( \delta_1 \dots \delta_n; \frac{a}{m} \right) = T_P(h_1, h_2). \quad
 
 Отсюда, пользуясь свойством  $1^\circ$ , при  $P = \tau$  получим
 
-$$N_\tau \left( \delta_1 \dots \delta_n, \frac{a}{m} \right) = \frac{h_2 - h_1 - h'}{m} \tau + T_{\tau'}(h_1, h_1 + h') = \frac{\tau}{q^n} + R_n,$$
+$$N_\tau \left( \delta_1 \dots \delta_n, \frac{a}{m} \right) = \frac{h_2 - h_1 - h'}{m} \tau + T_\tau(h_1, h_1 + h') = \frac{\tau}{q^n} + R_n,$$
 
 $$R = T_{\tau'}(h_1, h_1 + h') - \left\{ \frac{m}{m'q^n} \right\} \tau' + \begin{cases} \tau', & \text{если } h' = 0 \text{ и } \left\{ \frac{(t+1)m}{q^n} \right\} < \left\{ \frac{tm}{q^n} \right\}, \\ 0 & \text{в остальных случаях.} \end{cases} \quad (15)$$
 
@@ -254,13 +252,11 @@ $$p-1 = 2^{k_0}u_0, \quad 2 \nmid u_0; \quad \alpha - \beta = 2^k u, \quad 2 \nm
 
 $$n = \begin{cases} k+2, & \text{если } k_0 = 1 \text{ и } k \geq 1, \\ k+k_0 & \text{в остальных случаях.} \end{cases} \quad (18)$$
 
-Если, в частности,  $\beta = 1$ , то при  $\alpha > 1$  и  $v \leq n$  число появлений любого  $v$ -значного числа в периоде двойчного разложения дроби  $\frac{1}{p^\alpha}$  будет на одну
-
-и ту же величину (равную  $\frac{\tau - \tau'}{2^n}$ ) больше, чем в периоде двоичного разложения дроби  $\frac{1}{p}$ .
+Если, в частности,  $\beta = 1$ , то при  $\alpha > 1$  и  $v \leq n$  число появлений любого  $v$ -значного числа в периоде двойчного разложения дроби  $\frac{1}{p^\alpha}$  будет на одну и ту же величину (равную  $\frac{\tau - \tau'}{2^n}$ ) больше, чем в периоде двоичного разложения дроби  $\frac{1}{p}$ .
 
 Так, например, при  $m=27$  получим  $m'=3$ ,  $\tau=18$ ,  $\tau'=2$  и  $n=3$ . Следовательно, число появлений любой группы из одного, двух или трех
 
-Таблица значений  $N_\tau \left( \delta_1 \dots \delta_n; \frac{1}{\rho^\alpha} \right)$ 
+Таблица значений  $N_\tau \left( \delta_1 \dots \delta_n; \frac{1}{\rho^\alpha} \right)$ знаков в периоде дроби
 
 | $\delta_1 \dots \delta_n$<br>$\frac{1}{\rho^\alpha}$ | $\frac{1}{3}$ | $\frac{1}{9}$ | $\frac{1}{27}$ | $\frac{1}{81}$ | $\frac{1}{5}$ | $\frac{1}{25}$ | $\frac{1}{125}$ | $\frac{1}{7}$ | $\frac{1}{49}$ |
 |------------------------------------------------------|---------------|---------------|----------------|----------------|---------------|----------------|-----------------|---------------|----------------|
@@ -278,8 +274,6 @@ $$n = \begin{cases} k+2, & \text{если } k_0 = 1 \text{ и } k \geq 1, \\ k+k
 | 101                                                  | 1             | 0             | 3              | 6              | 0             | 3              | 12              | 1             | 2              |
 | 110                                                  | 0             | 1             | 2              | 7              | 1             | 2              | 13              | 0             | 2              |
 | 111                                                  | 0             | 1             | 2              | 7              | 0             | 3              | 12              | 0             | 3              |
-
-знаков в периоде дроби
 
 $$\frac{1}{27} = 0, (0000100110111101101)00 \dots \dots$$
 
@@ -301,7 +295,7 @@ $$\frac{4}{5} = 0, (0011) 00 \dots$$
 
 ### § 2. Распределение знаков в части периода
 
-Пусть  $P < \tau$ ,  $n \geq 1$  и  $\delta_1 \dots \delta_n$  — произвольное  $n$ -значное число в системе счисления с основанием  $q \geq 2$ . Вопрос о распределении групп знаков в части периода дроби  $\frac{a}{m}$ , т. е. вопрос о нахождении асимптотической формулы для величины  $N_P \left( \delta_1 \dots \delta_n; \frac{a}{m} \right)$  решается по-разному в зависимости от того, будет ли  $P$  больше или меньше  $m^{\frac{1}{2}+\varepsilon}$ , где  $\varepsilon$  — произвольное малое положительное число.
+Пусть  $P < \tau$ ,  $n \geq 1$  и  $\delta_1 \dots \delta_n$  — произвольное  $n$ -значное число в системе счисления с основанием  $q \geq 2$ . Вопрос о распределении групп знаков в части периода дроби  $\frac{a}{m}$ , т. е. вопрос о нахождении асимптотической формулы для величины  $N_P(\delta_1 \dots \delta_n; \frac{a}{m})$  решается по-разному в зависимости от того, будет ли  $P$  больше или меньше  $m^{\frac{1}{2}+\varepsilon}$ , где  $\varepsilon$  — произвольное малое положительное число.
 
 Распределение знаков в большой части периода (при  $P > m^{\frac{1}{2}+\varepsilon}$ ) исследуется сравнительно просто с помощью следующей леммы.
 
@@ -357,11 +351,11 @@ $$\left| \sum_{x=0}^{P-1} e^{2\pi i \frac{bqx}{m}} \right| = \left| \sum_{x=0}^{
 
 $$N_P \left( \delta_1 \dots \delta_n; \frac{a}{m} \right) = \frac{1}{q^n} P + O \left( m^{\frac{1}{2} + \varepsilon} \right),$$
 
-где константа в знаке 0 зависит только от  $\epsilon$ .
+где константа в знаке 0 зависит только от  $\varepsilon$ .
 
 Доказательство. Пусть целые  $t, h_1$  и  $h_2$  определены с помощью равенств
 
-$$0, \delta_1 \dots \delta_n = \frac{t}{q^n}, \quad h_1 = \left[ \frac{tm}{q^n} \right], \quad h_2 = \left[ \frac{(t+1)m}{q^n} \right] \quad (22)$$
+$$0, \delta_1 \dots \delta_n = \frac{t}{q^n}, \quad h_1 = \left\lfloor \frac{tm}{q^n} \right\rfloor, \quad h_2 = \left\lfloor \frac{(t+1)m}{q^n} \right\rfloor \quad (22)$$
 
 и  $T_P(h_1, h_2)$  — число решений сравнения
 
@@ -373,11 +367,11 @@ $$N_P\left(\delta_1 \dots \delta_n; \frac{a}{m}\right) = T_P(h_1, h_2),$$
 
 то, очевидно,
 
-$$N_P\left(\delta_1 \dots \delta_n; \frac{a}{m}\right) = \frac{1}{m} \sum_{x=0}^{P-1} \sum_{y=h_1+1}^{h_2} \sum_{z=0}^{m-1} e^{2\pi i \left( \frac{aq^x - y}{m} \right) z} = \frac{h_2 - h_1}{m} P + R, \quad (23)$$
+$$N_P\left(\delta_1 \dots \delta_n; \frac{a}{m}\right) = \frac{1}{m} \sum_{x=0}^{P-1} \sum_{y=h_1+1}^{h_2} \sum_{z=0}^{m-1} e^{2\pi i \left(\frac{aq^x-y}{m}\right)z} = \frac{h_2-h_1}{m} P + R, \quad (23)$$
 
 где
 
-$$\begin{aligned} |R| &\leq \frac{1}{m} \sum_{z=1}^{m-1} \left| \sum_{y=h_1+1}^{h_2} e^{-2\pi i \frac{yz}{m}} \right| \left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right| \leq \\ &\leq \sum_{z=1}^{m-1} \frac{1}{z} \left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right| = \sum_{\substack{d|m \\ 1 \leq z < m}} \sum_{\substack{d|m \\ 1 \leq m \\ 1 \leq d \leq m}} \frac{1}{z} \left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right|. \end{aligned} \quad (24)$$
+$$\begin{aligned} |R| &\leq \frac{1}{m} \sum_{z=1}^{m-1} \left| \sum_{y=h_1+1}^{h_2} e^{-2\pi i \frac{yz}{m}} \right| \left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right| \leq \\ &\leq \sum_{z=1}^{m-1} \frac{1}{z} \left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right| = \sum_{\substack{d|m \\ 1 \leq z < m}} \sum_{\substack{d|m \\ 1 \leq m \\ 1 \leq z < m}} \frac{1}{z} \left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right|. \end{aligned} \quad (24)$$
 
 Но из (19) следует, что при  $d < \frac{m}{m'}$ 
 
@@ -387,9 +381,9 @@ $$\left| \sum_{x=0}^{P-1} e^{2\pi i \frac{azq^x}{m}} \right| < \sqrt{m}(1 + \ln 
 
 $$\begin{aligned} |R| &\leq \sqrt{m}(1 + \ln m) \sum_{\substack{d|m \\ m'd < m}} \sum_{\substack{(z,m)=d \\ 1 \leq z < m}} \frac{1}{z} + P \sum_{\substack{d|m \\ m'd \geq m}} \sum_{\substack{(z,m)=d \\ 1 \leq z < m}} \frac{1}{z} \leq \\ &\leq \sqrt{m}(1 + \ln m)^2 + \tau \sum_{\substack{d|m \\ m'd \geq m}} \frac{1}{d} \sum_{\substack{1 \leq z_1 \leq \frac{m}{d}}} \frac{1}{z_1}. \end{aligned}$$
 
-Так как число делителей  $m$  не превосходит  $C(\epsilon)m^{\epsilon/2}$ , то отсюда следует, что
+Так как число делителей  $m$  не превосходит  $C(\varepsilon)m^{\varepsilon/2}$ , то отсюда следует, что
 
-$$|R| \leq \sqrt{m}(1 + \ln m)^2 + C(\epsilon) \frac{m'}{m} (1 + \ln m) m^{\epsilon/2}. \quad (25)$$
+$$|R| \leq \sqrt{m}(1 + \ln m)^2 + C(\varepsilon) \frac{m'}{m} (1 + \ln m) m^{\varepsilon/2}. \quad (25)$$
 
 Но, по условию,  $\alpha_v \geq 2$  ( $v=1, 2, \dots, s$ ) и, следовательно,
 
@@ -459,7 +453,7 @@ $$W_1 \leq (\ln 3Q)^n \prod_{v=1}^n \min \left[ P^{2v}, \left( \frac{P^v}{q^v} +
 
 Отсюда после очевидных преобразований следует утверждение леммы:
 
-$$|S|^{2k^2} \leq (8k)^n P^{2k(2k-1)} N_{k,n}(P) \sqrt{W_1} \leq (8k)^n \sqrt{\ln 3Q} P^{2k(2k-1)} N_{k,n}(P) W.$$
+$$|S|^{2k^2} \leq (8k)^n P^{2k(2k-1)} N_{k,n}(P) \sqrt{W_1} \leq (8k \sqrt{\ln 3Q})^n P^{2k(2k-1)} N_{k,n}(P) W.$$
 
 Всюду далее будем предполагать, что  $p$  — простое,  $m = p^\alpha$  и величины  $\beta$ ,  $\tau$  и  $\tau'$  выбраны согласно равенствам (7) и (9).
 
@@ -479,9 +473,9 @@ $$n > 5, \quad s > \beta, \quad p^s \leq P^4, \quad (8r)^3 s > n^2 \alpha, \quad
 
 $$n \geq \frac{\alpha}{2} - 1 \geq 4r - 1 > 5, \quad s > \frac{\alpha}{4r} - 1 > 2\beta - 1 \geq \beta, \quad p^s \leq p^{\frac{\alpha}{4r}} = P^{\frac{1}{4}},$$
 
-$$(8r)^3 s \geq \left[ \frac{4r(s+1)}{\alpha} \right]^3 \left( \frac{\alpha}{s} \right)^2 \alpha > n^2 \alpha, \quad p^s = P^{\frac{rs}{\alpha}} > e^{\frac{3s(8r)^3 s}{\alpha}} > e^{3^5 n^3} > n^{3^5 n},$$
+$$(8r)^3 s \geq \left[ \frac{4r(s+1)}{\alpha} \right]^3 \left( \frac{\alpha}{s} \right)^2 \alpha > n^2 \alpha, \quad p^s = P^{\frac{rs}{\alpha}} > e^{\frac{3s}{\alpha} \frac{(8r)^3 s}{\alpha}} > e^{3^5 n^3} > n^{3^5 n},$$
 
-$$n < 3^5 n \ln n < s \ln p < s(p-1).$$
+$$n < 3^5 n \ln n < s \ln p < s (p-1).$$
 
 Определим целые  $a_1, \dots, a_n$  с помощью равенства
 
@@ -493,7 +487,7 @@ $$n! (C_x^1 u p^s + \dots + C_x^n u^n p^{sn}) = a_1 p^s x + \dots + a_n p^{sn} x
 
 $$a_v p^{sv} \equiv \frac{n!}{v!} u^s p^{sv} \pmod{p^{s(v+1)}}, \quad a_v \equiv \frac{n!}{v!} u^s \pmod{p^s}.$$
 
-Пусть  $p^{\omega_v}$  — наивысшая степень  $p$ , делящая  $\frac{n!}{v!}$ . Тогда, так как  $n < s(p-1)$ , получим
+Пусть  $p^{\omega_v}$  — наивысшая степень  $p$ , делящая  $\frac{n!}{v!}$ . Тогда, так как  $n < s (p-1)$ , получим
 
 $$\omega_v \leq \left[ \frac{n}{p} \right] + \left[ \frac{n}{p^2} \right] + \dots < \frac{n}{p-1} < s,$$
 
@@ -579,9 +573,9 @@ $$\left| \sum_{x=0}^{P-1} e^{2\pi i \frac{\alpha q^x}{p^\alpha}} \right| < 3P^{1
 
 $$N_P \left( \delta_1 \dots \delta_n; \frac{a}{p^\alpha} \right) = \frac{1}{q^n} P + O(r P^{1-\frac{\gamma}{r^2}} \ln P).$$
 
-Доказательство. Как и при доказательстве теоремы 3, определим целые  $t$ ,  $h_1$  и  $h_2$  с помощью равенств
+Доказательство. Как и при доказательстве теоремы 3, определим целые  $t, h_1$  и  $h_2$  с помощью равенств
 
-$$0, \delta_1 \dots \delta_n = \frac{t}{q^n}, \quad h_1 = \left[ \frac{t p^\alpha}{q^n} \right], \quad h_2 = \left[ \frac{(t+1) p^\alpha}{q^n} \right]. \quad (36)$$
+$$0, \delta_1 \dots \delta_n = \frac{t}{q^n}, \quad h_1 = \left[ \frac{tp^\alpha}{q^n} \right], \quad h_2 = \left[ \frac{(t+1)p^\alpha}{q^n} \right]. \quad (36)$$
 
 Тогда, полагая в (23)  $m = p^\alpha$ , получим
 

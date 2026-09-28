@@ -12,18 +12,18 @@
   "source": {
     "name": "kowalski_2024_exponential_sums_small_subgroups.pdf",
     "size": 245142,
-    "mtime_ns": 1790154592680291397,
+    "mtime_ns": 1790582607386090858,
     "pages": 22,
     "sha256": "11ebd387fb00d6b4946d1cd04df59baa3a356497734d686ea3c5a3290a7e5c4e",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "6636d27d09a7afaad54a177fd5b3153790a77a77d7c5f04f811a0b4dcf9cdbfb",
+      "stamp": "c6c4ad5af8adfa2a5337761151b5e1815f99b69c11c736a3c2ddae835a949d07",
       "sha256": "0abbd335697933d26e7c8385d635c201eae93d09fef67b820948b9b4217549f2"
     },
     "tex": {
-      "stamp": "0a072586bd7adb8ecda291771d4e265f0e030c31249507f67d156296f4e99686",
+      "stamp": "7c4d6a588372d55d06f208d25c23f779303b1e161fcceb8a0a8439d99dab1efe",
       "sha256": "3b70cb058cc7151bc7d84659c918392c311a4b936f56ec80b088e331e9f588bd"
     }
   },

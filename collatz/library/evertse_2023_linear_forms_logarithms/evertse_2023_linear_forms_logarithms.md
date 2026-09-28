@@ -18,9 +18,7 @@ We recall Baker's transcendence result from the previous chapter. As before,  $e
 
 *Then  $\gamma + \beta_1 \log \alpha_1 + \dots + \beta_m \log \alpha_m \neq 0$ .*
 
-One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an extremely powerful tool, not only in transcendence theory, but also in applications
-
-which have nothing to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved first by Baker himself and subsequently by many others. We will give some applications to certain Diophantine equations.
+One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an extremely powerful tool, not only in transcendence theory, but also in applications which have nothing to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved first by Baker himself and subsequently by many others. We will give some applications to certain Diophantine equations.
 
 We recall a lower bound for linear forms in logarithms by Baker from 1975. In Chapter 3 we defined the height  $H(\alpha)$  of  $\alpha \in \overline{\mathbb{Q}}$  as the maximum of the absolute values of the coefficients of the primitive minimal polynomial  $F_\alpha$  of  $\alpha$ .
 
@@ -60,7 +58,7 @@ We apply this with  $z := \alpha_1^{b_1} \cdots \alpha_m^{b_m} - 1$ . If  $|z| >
 
 Recall that the complex logarithm is additive only modulo  $2\pi i$ . That is,
 
-$$\log(1+z) = b_1 \log \alpha_1 + \dots + b_m \log \alpha_m + 2k\pi i = b_1 \log \alpha_1 + \dots + b_m \log \alpha_m + 2k \log(-1)$$
+$$\log(1+z) = b_1 \log \alpha_1 + \cdots + b_m \log \alpha_m + 2k\pi i = b_1 \log \alpha_1 + \cdots + b_m \log \alpha_m + 2k \log(-1)$$
 
 for some  $k \in \mathbb{Z}$ , since  $\log(-1) = \pi i$ . Applying Theorem 5.2 we get
 
@@ -114,9 +112,7 @@ In 1844, Catalan conjectured that the equation in four unknowns,
 
 $$x^m - y^n = 1 \text{ in } x, y, m, n \in \mathbb{Z} \text{ with } x, y, m, n \geq 2$$
 
-has only one solution, that is,  $3^2 - 2^3 = 1$ . In 1976, as one of the striking consequences of the results on linear forms in logarithms mentioned above, Tijdeman proved that there is an effectively computable constant  $C$ , such that for every solution  $(x, y, m, n)$  of Catalan's equation, one has  $x^m, y^n \leq C$ . The constant  $C$  can be computed but it is extremely large. Several people tried to prove Catalan's conjecture, on
-
-the one hand by reducing Tijdeman's constant  $C$  using sharper linear forms in logarithm estimates, on the other hand by showing with techniques from algebraic number theory that  $x^m, y^n$  have to be very large as long as  $(x^m, y^n) \neq (3^2, 2^3)$ , and finally using heavy computations. This didn't lead to success. In 2000 Mihailescu managed to prove Catalan's conjecture by an algebraic method which is completely independent of linear forms in logarithms.
+has only one solution, that is,  $3^2 - 2^3 = 1$ . In 1976, as one of the striking consequences of the results on linear forms in logarithms mentioned above, Tijdeman proved that there is an effectively computable constant  $C$ , such that for every solution  $(x, y, m, n)$  of Catalan's equation, one has  $x^m, y^n \leq C$ . The constant  $C$  can be computed but it is extremely large. Several people tried to prove Catalan's conjecture, on the one hand by reducing Tijdeman's constant  $C$  using sharper linear forms in logarithm estimates, on the other hand by showing with techniques from algebraic number theory that  $x^m, y^n$  have to be very large as long as  $(x^m, y^n) \neq (3^2, 2^3)$ , and finally using heavy computations. This didn't lead to success. In 2000 Mihailescu managed to prove Catalan's conjecture by an algebraic method which is completely independent of linear forms in logarithms.
 
 We give another application. Consider the sequence  $\{a_n\}$  with  $a_n = 2^n$  for  $n = 0, 1, 2, \dots$ . Note that  $a_n - a_{n-1} = \frac{1}{2}a_n$ . Similarly, we may consider the increasing sequence  $\{a_n\}$  of numbers which are all composed of primes from  $\{2, 3\}$ , i.e.,  $1, 2, 3, 4, 6, 8, 9, 12, 16, 18, 24, 27, 32, \dots$  and ask how the gap  $a_n - a_{n-1}$  compares with  $a_n$  as  $n \rightarrow \infty$ . More generally, we may take a finite set of primes and ask this question about the sequence of consecutive integers composed of these primes.
 
@@ -226,7 +222,7 @@ The next lemma states that given  $\alpha \in O_K \setminus \{0\}$ , we can find
 
 $$(5.2) \quad c^{-1} |N_{K/\mathbb{Q}}(\alpha)|^{1/d} \leq |\bar{\varepsilon}\alpha| \leq c |N_{K/\mathbb{Q}}(\alpha)|^{1/d}.$$
 
-*Proof.* In general, if  $L$  is a lattice in  $H$ , then for every point  $\mathbf{x} \in H$  there is a point  $\mathbf{u} \in L$  such that  $\|\mathbf{u} - \mathbf{x}\|_2 \leq c(L)$  for some number  $c(L)$  depending only on  $L$ . This  $c(L)$  can be computed in terms of a basis of  $L$ . By applying this with  $L = \xrightarrow{\log} (O_K^*)$ , we see that there is an effectively computable number  $c_1 > 0$ , depending on the lattice  $\xrightarrow{\log} (O_K^*)$ , such that for every  $\mathbf{x} \in H$  there is  $\varepsilon \in O_K^*$  with  $\|\mathbf{x} - \xrightarrow{\log} (\varepsilon)\|_2 \leq c_1$ .<sup>1</sup> This implies
+*Proof.* In general, if  $L$  is a lattice in  $H$ , then for every point  $\mathbf{x} \in H$  there is a point  $\mathbf{u} \in L$  such that  $\|\mathbf{u} - \mathbf{x}\|_2 \leq c(L)$  for some number  $c(L)$  depending only on  $L$ . This  $c(L)$  can be computed in terms of a basis of  $L$ . By applying this with  $L = \xrightarrow{\log} (O_K^*)$ , we see that there is an effectively computable number  $c_1 > 0$ , depending on the lattice  $\xrightarrow{\log} (O_K^*)$ , such that for every  $\mathbf{x} \in H$  there is  $\varepsilon \in O_K^*$  with  $\|\mathbf{x} - \xrightarrow{\log} (\varepsilon)\|_2 \leq c_1$ .[^1] This implies
 
 $$|x_i - \log |\sigma_i(\varepsilon)|| \leq c_1 \text{ for } i = 1, \dots, d,$$
 
@@ -255,8 +251,6 @@ By exercise 3.6 (ii) from Chapter 3, there are only finitely many algebraic inte
 $$|\overline{\gamma}| \leq c |N_{K/\mathbb{Q}}(\alpha)|^{1/d}.$$
 
 ---
-
-<sup>1</sup>Much of basic algebraic number theory can be made constructive. With this constructive algebraic number theory one can in particular compute a system of fundamental units for  $K$  once  $K$  is given in some explicit way that it can serve as input for an algorithm. It would go too far here to discuss the details.
 
 Using constructive algebraic number theory, we can effectively determine these, and check for each of these  $\gamma$  whether it divides  $\alpha$  in  $O_K$ . Let  $\{\gamma_1, \dots, \gamma_m\}$  be the set of divisors of  $\alpha$  among these  $\gamma$ . Then  $\varepsilon\beta \in \{\gamma_1, \dots, \gamma_m\}$ , i.e.,  $\beta = \varepsilon^{-1}\gamma_i$  for some  $i$ .  $\square$ 
 
@@ -310,9 +304,7 @@ In general, a *form of degree  $d$  in  $n$  variables* is a homogeneous polynom
 
 $$F(X, Y) = a_0 X^d + a_1 X^{d-1} Y + \cdots + a_d Y^d.$$
 
-Suppose that  $F$  has its coefficients in  $\mathbb{C}$ , say. Let  $a_r$  be the first non-zero coefficient of  $F$  from the left. We can factor the polynomial  $F(X, 1)$  as  $a_r(X - \alpha_1)^{r_1} \cdots (X - \alpha_t)^{r_t}$ ,
-
-where  $\alpha_1, \dots, \alpha_t$  are distinct complex numbers, and the multiplicities  $r_1, \dots, r_t$  are positive integers with  $r_1 + \dots + r_t = r$ . Then we get
+Suppose that  $F$  has its coefficients in  $\mathbb{C}$ , say. Let  $a_r$  be the first non-zero coefficient of  $F$  from the left. We can factor the polynomial  $F(X, 1)$  as  $a_r(X - \alpha_1)^{r_1} \cdots (X - \alpha_t)^{r_t}$ , where  $\alpha_1, \dots, \alpha_t$  are distinct complex numbers, and the multiplicities  $r_1, \dots, r_t$  are positive integers with  $r_1 + \dots + r_t = r$ . Then we get
 
 $$(5.4) \quad F(X, Y) = Y^d F(X/Y, 1) = a_r Y^{d-r} (X - \alpha_1 Y)^{r_1} \dots (X - \alpha_t Y)^{r_t}.$$
 
@@ -438,9 +430,7 @@ The last inequality is called the *strong triangle inequality* or *ultrametric i
 
 $$(5.9) \quad |a_1 + \dots + a_r|_p = |a_1|_p.$$
 
-The strong triangle inequality implies that the  $p$ -adic absolute value  $|\cdot|_p$  defines a metric  $d_p$  on  $\mathbb{Q}$ , given by  $d_p(x - y) := |x - y|_p$ . Two numbers  $x, y \in \mathbb{Q}$  are  $p$ -adically close, if  $d_p(x - y)$  is small, which means that  $x - y = a/b$  where  $a, b$  are coprime integers and  $a$  is divisible by a high power of  $p$ . From topology it is known how to complete a metrical space, by considering the collection of all its Cauchy sequences, and identifying two such sequences if their difference converges to 0. The metrical completion of  $\mathbb{Q}$  with metric  $d_p$  is denoted  $\mathbb{Q}_p$ . As it turns out, addition and multiplication on  $\mathbb{Q}$  can be extended to  $\mathbb{Q}_p$  (in a similar way as addition and multiplication on  $\mathbb{Q}$  can be extended to  $\mathbb{R}$ ), and this makes  $\mathbb{Q}_p$  into a field, the *field of*
-
-*p-adic numbers.* In Diophantine approximation,  $|\cdot|_p$  and  $\mathbb{Q}_p$  have the same ‘status’ as the ordinary absolute value and  $\mathbb{R}$ , and many results in Diophantine approximation and transcendence theory have analogues in the *p*-adic setting. For more on *p*-adic numbers, see for instance Neal Koblitz, *p*-adic Numbers, *p*-adic Analysis and Zeta-Functions, 2nd edition, Springer Graduate Texts in Mathematics, 1984.
+The strong triangle inequality implies that the  $p$ -adic absolute value  $|\cdot|_p$  defines a metric  $d_p$  on  $\mathbb{Q}$ , given by  $d_p(x - y) := |x - y|_p$ . Two numbers  $x, y \in \mathbb{Q}$  are  $p$ -adically close, if  $d_p(x - y)$  is small, which means that  $x - y = a/b$  where  $a, b$  are coprime integers and  $a$  is divisible by a high power of  $p$ . From topology it is known how to complete a metrical space, by considering the collection of all its Cauchy sequences, and identifying two such sequences if their difference converges to 0. The metrical completion of  $\mathbb{Q}$  with metric  $d_p$  is denoted  $\mathbb{Q}_p$ . As it turns out, addition and multiplication on  $\mathbb{Q}$  can be extended to  $\mathbb{Q}_p$  (in a similar way as addition and multiplication on  $\mathbb{Q}$  can be extended to  $\mathbb{R}$ ), and this makes  $\mathbb{Q}_p$  into a field, the *field of* *p-adic numbers.* In Diophantine approximation,  $|\cdot|_p$  and  $\mathbb{Q}_p$  have the same ‘status’ as the ordinary absolute value and  $\mathbb{R}$ , and many results in Diophantine approximation and transcendence theory have analogues in the *p*-adic setting. For more on *p*-adic numbers, see for instance Neal Koblitz, *p*-adic Numbers, *p*-adic Analysis and Zeta-Functions, 2nd edition, Springer Graduate Texts in Mathematics, 1984.
 
 To gave a flavour, we give an analogue of Corollary 5.3 in the case that  $\alpha_1, \dots, \alpha_m$  are rational numbers. There is a more general version for algebraic  $\alpha_1, \dots, \alpha_m$  but it requires more knowledge of algebraic number theory to state this.
 
@@ -587,9 +577,7 @@ $$x^n - 2y^n = 1 \quad \text{in } x, y \in \mathbb{Z} \text{ with } x \geq 2, y 
 
 has no solutions if  $n > 15000$ .
 
-**Hint.** Applying the estimate of Laurent-Mignotte-Nesterenko from Exercise 5.4 to an appropriate linear form in two logarithms you will get a lower estimate depending on  $n$  and  $x, y$ . But you can derive also an upper estimate which depends on  $n, x, y$ . By comparing the two estimates, the dependencies on  $x, y$  will cancel out and one
-
-obtains an upper bound for  $n$  independent of  $x, y$ .
+**Hint.** Applying the estimate of Laurent-Mignotte-Nesterenko from Exercise 5.4 to an appropriate linear form in two logarithms you will get a lower estimate depending on  $n$  and  $x, y$ . But you can derive also an upper estimate which depends on  $n, x, y$ . By comparing the two estimates, the dependencies on  $x, y$  will cancel out and one obtains an upper bound for  $n$  independent of  $x, y$ .
 
 (ii) Let  $a, b, c$  be positive integers. Prove that there is a number  $C$ , effectively computable in terms of  $a, b, c$ , such that the equation
 
@@ -612,3 +600,5 @@ $$|(1 + a)^b - 1|_p = |ab|_p \geq 1/ab.$$
 **Hint.** You may either prove that  $|\binom{b}{k}a^k|_p < |ab|_p$  for  $k \geq 2$  or write  $b = up^t$  where  $u$  is an integer not divisible by  $p$  and  $t$  a non-negative integer, and use induction on  $t$ .
 
 (ii) Let  $p$  be a prime  $\geq 5$ . Using (i), prove that the equation  $p^x - 2^y = 1$  has no solutions in integers  $x \geq 2, y \geq 2$ . Prove also that the equation  $2^x - p^y = 1$  has no solutions in integers  $x \geq 2, y \geq 2$ .
+
+[^1]: Much of basic algebraic number theory can be made constructive. With this constructive algebraic number theory one can in particular compute a system of fundamental units for  $K$  once  $K$  is given in some explicit way that it can serve as input for an algorithm. It would go too far here to discuss the details.

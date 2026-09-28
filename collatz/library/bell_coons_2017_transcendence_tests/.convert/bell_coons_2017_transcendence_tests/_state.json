@@ -12,18 +12,18 @@
   "source": {
     "name": "bell_coons_2017_transcendence_tests.pdf",
     "size": 165145,
-    "mtime_ns": 1790154592531104674,
+    "mtime_ns": 1790582607011810012,
     "pages": 9,
     "sha256": "80829e1a53d2f3cb8d58ecd0bc186f51032c631b2f0f5bdd69840d679341d78f",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "8d7247be7a0224314aa00b99d69406df977f929c33530b79205c8db6bd3abfcf",
+      "stamp": "09f536316c72f1c5b4e0ddb5fe2c012f2afc15f9cd9e345c183d0b46a79c8437",
       "sha256": "e750345bce5ab2496abc11550142a970ebac1aa59e0545fe2a2974116e1d1446"
     },
     "tex": {
-      "stamp": "58cd5c60ed02f51dcaf44119c9232bd07dfedfb834f360067ffd8c46bc755b91",
+      "stamp": "fd6691a2649ba50433e8ae3dfea40bfea366f9e42a338e4a5ddbfd4319aa8619",
       "sha256": "689775202808c8fdee828d6b7492aeeabd08a44f4594e5f2b29e5f0ed10b2704"
     }
   },

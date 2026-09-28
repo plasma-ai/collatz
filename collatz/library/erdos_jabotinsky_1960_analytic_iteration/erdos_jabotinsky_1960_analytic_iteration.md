@@ -148,7 +148,7 @@ Conversely, the sequence  $\{l_k\}$  determines uniquely the sequence  $\{1, f_2
 
 Indeed the  $f_i$  with the highest subscript which appears in equations (9) is  $f_{k+1}$  and this appears only in the term for  $s = 1$ . In that term it appears with the coefficient 1. Therefore, writing equations (9) successively for  $k = 1, k = 2, \dots$ , we can solve them successively and determine the numbers  $l_k$ . Clearly equations (9) cannot yield the coefficient of  $z$  in  $F(z)$  but this coefficient is known to be 1 because  $F(z) \in \Omega$ .
 
-### 6. The function $L(z)$ .
+## 6. The function $L(z)$ .
 
 Consider the formal expansion:
 
@@ -178,11 +178,9 @@ All this holds however only if the function  $F(z)$  has an analytic iterate. Th
 
 We shall prove two theorems, corresponding to the two possibilities, which together will be seen to be equivalent to our Main Theorem.
 
-### 7. Two theorems.
+## 7. Two theorems.
 
-**Theorem I.** If the radius of convergence of the series (10) is  $\rho > 0$  then the series defines a function  $L(z)$  and permits to construct a uniquely defined function  $F(s, z)$  satisfying conditions (1) to (4) for  $|z| < \rho(s)$  with  $\rho(s) > 0$  for all finite complex  $s$ . This function  $F(s, z)$  is then analytic
-
-in  $s$  and in  $z$  for all finite complex  $s$  and for  $|z| < \rho(s)$ . It is the complete complex iterate of  $F(z)$  and is also the analytic iterate of  $F(z)$ .
+**Theorem I.** If the radius of convergence of the series (10) is  $\rho > 0$  then the series defines a function  $L(z)$  and permits to construct a uniquely defined function  $F(s, z)$  satisfying conditions (1) to (4) for  $|z| < \rho(s)$  with  $\rho(s) > 0$  for all finite complex  $s$ . This function  $F(s, z)$  is then analytic in  $s$  and in  $z$  for all finite complex  $s$  and for  $|z| < \rho(s)$ . It is the complete complex iterate of  $F(z)$  and is also the analytic iterate of  $F(z)$ .
 
 **Theorem II.** If the radius of convergence of the series in (10) is  $\rho = 0$ , then the radius of convergence  $\rho(s)$  of the series  $\sum_{k=1}^{\infty} f_k(s)s^k$  is  $= 0$  for almost all complex  $s$  and for almost all real  $s$ . The function  $F(z)$  then does not admit a complete complex or a complete real iterate.
 
@@ -276,7 +274,7 @@ $$\left. \frac{\partial \zeta(s, z)}{\partial s} \right|_{s=0} = M(z).$$
 
 By equations (11) we have:
 
-$$\left. \frac{\partial \zeta(s, z)}{\partial s} \right|_{s=0} = M[\zeta(s, z)].$$
+$$\frac{\partial \zeta(s, z)}{\partial s} = M[\zeta(s, z)].$$
 
 By equation (12) we have:
 
@@ -314,7 +312,7 @@ $$m_1 \leq \frac{ctB}{A}.$$
 
 Proof: We may suppose  $n \geq 1$ , for if  $n = 0$  then  $m_1 = 0$ .
 
-Choose any  $(n+1)$  numbers  $x_1, x_2, \dots, x_{n+1}$ . Then by Lagrange's interpolation theorem:
+Choose any  $(n + 1)$  numbers  $x_1, x_2, \dots, x_{n+1}$ . Then by Lagrange's interpolation theorem:
 
 $$p(x) = \sum_{i=1}^{i=n+1} \frac{s(x_i)}{s'(x_i)(x - x_i)} p(x_i),$$
 
@@ -330,23 +328,21 @@ We have:
 
 $$(14) \quad |p(0)| \leq \sum_{i=1}^{i=n+1} \frac{s(0)}{|s'(x_i)| \cdot |x_i|} |p(x_i)|.$$
 
-Now choose the  $(n+1)$  numbers  $x_i$  so that:
+Now choose the  $(n + 1)$  numbers  $x_i$  so that:
 
 $$(15) \quad x_i = \text{real}; \quad \frac{\alpha}{A} < |x_i| < t; \quad x_{i+1} - x_i > \frac{\alpha}{nA}; \quad |p(x_i)| < B^k,$$
 
 where  $\alpha$  is a positive number to be chosen presently.
 
-If we cannot find  $(n+1)$  numbers satisfying (15), then all numbers  $x_i$  such that  $|p(x_i)| < B^k$  are confined to, at most,  $n$  intervals of length  $\frac{\alpha}{nA}$ . Thus, in this case:
+If we cannot find  $(n + 1)$  numbers satisfying (15), then all numbers  $x_i$  such that  $|p(x_i)| < B^k$  are confined to, at most,  $n$  intervals of length  $\frac{\alpha}{nA}$ . Thus, in this case:
 
 $$(16) \quad m_1 \leq n \frac{\alpha}{nA} = \frac{\alpha}{A}.$$
 
-If, on the other hand, the  $(n+1)$  numbers  $x_i$  can be found to satisfy (15), then:
+If, on the other hand, the  $(n + 1)$  numbers  $x_i$  can be found to satisfy (15), then:
 
 $$A^k \leq |p(0)|, \quad |s(0)| < t^{n+1}; \quad \frac{1}{|x_i|} < \frac{A}{\alpha} \quad \text{and} \quad |p(x_i)| < B^k.$$
 
-Moreover we can estimate  $|s'(x_i)|$  by noting that it takes its smallest value
-
-when the  $x_j$  are the closest to each other, that is when
+Moreover we can estimate  $|s'(x_i)|$  by noting that it takes its smallest value when the  $x_j$  are the closest to each other, that is when
 
 $$x_{j+1} - x_j = \frac{\alpha}{nA}$$
 

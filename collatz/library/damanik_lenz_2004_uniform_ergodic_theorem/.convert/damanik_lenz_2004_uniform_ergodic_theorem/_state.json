@@ -12,18 +12,18 @@
   "source": {
     "name": "damanik_lenz_2004_uniform_ergodic_theorem.pdf",
     "size": 453541,
-    "mtime_ns": 1790154592583648848,
+    "mtime_ns": 1790582607199314481,
     "pages": 38,
     "sha256": "907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "ba334347057d873c8a11b4fe839984eda15aa59a8b9acf5d3c864337b533e15c",
+      "stamp": "63057d10c8f02c795618607b7e30b5a12aeb7d0566bfdf2da9d94b2bb58c0fa6",
       "sha256": "49e62dfbdfd662e341dbf94db94645d1b3363c2490313b4d70f14370fb7deecb"
     },
     "tex": {
-      "stamp": "d559103be0c759ad2309a2b0a5687967c873e01cc4641b7ef3edddc6a958837b",
+      "stamp": "4456ed5ae96400912f431981d6187a01249fb36d516901fd58042e123342bb56",
       "sha256": "eac69f45f48a958b6704c3a257af4d7315a37dc535ba80cd89bd3002b0e431a0"
     }
   },

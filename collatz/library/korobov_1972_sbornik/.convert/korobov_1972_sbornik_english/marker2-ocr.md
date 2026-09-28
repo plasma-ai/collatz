@@ -104,9 +104,7 @@ $$T_\tau(h_1, h_2) = \frac{h_2 - h_2' - (h_1 - h_1')}{m} \tau + T_{\tau'}(h_1', 
 
 The proof of the first property is based on the possibility of exactly calculating the sums  $S(\tau)$  given in Lemma 2 of [1]. To prove the second property we consider the congruences
 
-$$aq^x \equiv y \pmod{m'}, \quad 0 \leq x < \tau', \quad h_1 < y \leq h_1 + h,$$
-
-$$aq^x \equiv y \pmod{m'}, \quad 0 \leq x < \tau', \quad h_1' < y \leq h_1' + h,$$
+$$\begin{aligned} aq^x &\equiv y \pmod{m'}, & 0 &\leq x < \tau', & h_1 < y &\leq h_1 + h, \\ aq^x &\equiv y \pmod{m'}, & 0 &\leq x < \tau', & h_1' < y &\leq h_1' + h, \end{aligned}$$
 
 where  $b \geq 0$  is an arbitrary integer. Since by assumption  $b_1 \equiv b_1' \pmod{m'}$ , these congruences have the same number of solutions:
 
@@ -361,11 +359,11 @@ $$N_P \left( \delta_1 \dots \delta_n; \frac{a}{m} \right) = \frac{1}{q^n} P + O 
 
 where the constant in the symbol  $O$  depends only on  $\epsilon$ .
 
-**Proof.** Let the integers  $t$ ,  $h_1$  and  $h_2$  be defined by
+**Proof.** Let the integers  $t$ ,  $b_1$  and  $b_2$  be defined by
 
 $$0 \cdot \delta_1 \dots \delta_n = \frac{t}{q^n}, \quad h_1 = \left[ \frac{tm}{q^n} \right], \quad h_2 = \left[ \frac{(t+1)m}{q^n} \right] \quad (22)$$
 
-and let  $T_P(h_1, h_2)$  be the number of solutions of the congruence
+and let  $T_P(b_1, b_2)$  be the number of solutions of the congruence
 
 $$aq^x \equiv y \pmod{m}, \quad 0 \leq x < P, \quad h_1 < y \leq h_2.$$
 
@@ -389,7 +387,7 @@ Using this estimate and applying a trivial estimate when  $d \geq m/m'$ , we obt
 
 $$\begin{aligned} |R| &\leq \sqrt{m} (1 + \ln m) \sum_{\substack{d|m \\ m' < d < m}} \sum_{\substack{(z,m)=d \\ 1 \leq z < m}} \frac{1}{z} + P \sum_{\substack{d|m \\ m' < d < m}} \sum_{\substack{(z,m)=d \\ 1 \leq z < m}} \frac{1}{z} \\ &\leq \sqrt{m} (1 + \ln m)^2 + \tau \sum_{\substack{d|m \\ m' < d < m}} \frac{1}{d} \sum_{\substack{1 \leq z_1 \leq \frac{m}{d}}} \frac{1}{z_1}. \end{aligned}$$
 
-$$|R| \leq \sqrt{m}(1 + \ln m)^2 + C(\varepsilon) \tau \frac{m'}{m}(1 + \ln m) m^{\varepsilon/2}. \quad (25)$$
+$$|R| \leq \sqrt{m}(1 + \ln m)^2 + C(\varepsilon) \tau \frac{m'}{m} (1 + \ln m) m^{\varepsilon/2}. \quad (25)$$
 
 But by assumption  $\alpha_\nu \geq 2$  ( $\nu = 1, \dots, s$ ), and hence
 
@@ -397,7 +395,7 @@ $$\tau \frac{m'}{m} = \tau' < p_1 \dots p_s \leq \sqrt{m}.$$
 
 Substituting this estimate into (25), we obtain
 
-$$|R| \leq \sqrt{m}(\Gamma + \ln m)^2 + C(\varepsilon) m^{\frac{1}{2} + \frac{\varepsilon}{2}}(1 + \ln m) = O(m^{\frac{1}{2} + \frac{\varepsilon}{2}}).$$
+$$|R| \leq \sqrt{m}(\Gamma + \ln m)^2 + C(\varepsilon) m^{\frac{1}{2} + \frac{\varepsilon}{2}} (1 + \ln m) = O(m^{\frac{1}{2} + \frac{\varepsilon}{2}}).$$
 
 From this, by virtue of (23) and (22), we obtain the assertion of the theorem:
 
@@ -509,7 +507,7 @@ $$q^{\tau_s x} - 1 \equiv C_x^1 up^s + \dots + C_x^n u^n p^{sn} \pmod{p^\alpha}.
 
 In view of (28), (30) and (27) it follows that
 
-$$\begin{aligned} \left| \sum_{x=0}^{P-1} e^{\frac{aq^x}{p^\alpha}} \right| &\leq \frac{1}{p^{2s}} \sum_{x=0}^{P-1} \left| \sum_{y,z=1}^{p^s} \theta^{\frac{aq^x}{p^\alpha} \frac{\tau_s yz}{p^\alpha}} \right| + \tau_s p^{2s} \\ &\leq \frac{1}{p^{2s}} \sum_{x=0}^{P-1} \left| \sum_{y,z=1}^{p^s} e^{\frac{aq^x (C_y^1 u p^{s+\dots+C_z^n} u^n p^{sn})}{p^\alpha}} \right| + p^{3s}, \\ &\leq \frac{1}{p^{2s}} \sum_{x=0}^{P-1} \left| \sum_{y,z=1}^{p^s} e^{\frac{aq^x (a_1 p^s yz + \dots + a_n p^{sn} y^n z^n)}{n! p^\alpha}} \right| + P^{-3} \end{aligned}$$
+$$\begin{aligned} \left| \sum_{x=0}^{P-1} e^{\frac{aq^x}{p^\alpha}} \right| &\leq \frac{1}{p^{2s}} \sum_{x=0}^{P-1} \left| \sum_{y,z=1}^{p^s} \theta^{\frac{aq^x}{p^\alpha} \frac{\tau_s yz}{p^\alpha}} \right| + \tau_s p^{2s} \\ &\leq \frac{1}{p^{2s}} \sum_{x=0}^{P-1} \left| \sum_{y,z=1}^{p^s} e^{\frac{aq^x (C_y^1 u p^{s+\dots+C_z^n} u^n p^{sn})}{p^\alpha}} \right| + p^{3s}, \\ &\leq \frac{1}{p^{2s}} \sum_{x=0}^{P-1} \left| \sum_{y,z=1}^{p^s} e^{\frac{aq^x (a_1 p^s yz + \dots + a_n p^{sn} y^n z^n)}{n! p^\alpha}} \right| + P^3 \end{aligned}$$
 
 Now, using (29), we obtain
 

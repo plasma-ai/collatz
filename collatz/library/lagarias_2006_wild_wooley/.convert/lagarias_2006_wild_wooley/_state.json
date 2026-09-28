@@ -12,18 +12,18 @@
   "source": {
     "name": "lagarias_2006_wild_wooley.pdf",
     "size": 141602,
-    "mtime_ns": 1790154592691094501,
+    "mtime_ns": 1790582607415241139,
     "pages": 11,
     "sha256": "1456ac1b98bc800f27cecadbe1289d64700c3bf3b00be53fa2e24a70df3734e0",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "e1827917b7ef49c4b4e47a701404e3633c4aab714f9241f85f0580ed97bbd215",
+      "stamp": "04b066b1aa3d813ad014cca63ff1d4e6b94b180c91a6c9002f80c7da21b76c3a",
       "sha256": "26d90745b928f7dbad5d604cab176e87efdd4a7a7c5455ddfbff43b874bf6ab0"
     },
     "tex": {
-      "stamp": "4e3dfeb4cba43e1c87d04ed7cf6bd4fbf13ce0702f106dfbe789819990d348e6",
+      "stamp": "6ce312f1f9fd180a9d325bcb6392dcd1cf83c6022c3598138ef5c04dd0b86953",
       "sha256": "d07ccb911214e1355ce979bb2a6ac641994925765d78931b0130d1e56b229f23"
     }
   },

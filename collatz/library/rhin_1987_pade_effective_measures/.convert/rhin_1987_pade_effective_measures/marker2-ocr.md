@@ -50,15 +50,13 @@ $$\text{Arc tg}(z) = z {}_2F_1(1, \frac{1}{2}; \frac{1}{2}; -z^2)$$
 
 $$\text{et } (1-z)^\omega = {}_2F_1(1, -\omega; 1; z).$$
 
-En 1953 [14] Mahler reprenait les calculs d'Hermite qui par un changement de variable donnent un système d'approximants de Padé des fonctions  $1, \log(1+z), \dots, \log(1+z)^{m-1}$ . Ceci lui permit de donner des mesures d'irrationalité de logarithmes de nombres rationnels ou de nombres d'un corps quadratique imaginaire. Il obtint alors  $\mu(\pi) = 42$ . En 1973, améliorant l'estimation du reste, Mignotte [15] démontra que  $\mu(\pi) = 20$ . Par la suite le reste sera exprimé sous forme d'intégrale de Laplace par Chudnovsky et E. Reyssat qui démontra [16] :
+En 1953 [14] Mahler reprenait les calculs d'Hermite qui par un changement de variable donnent un système d'approximants de Padé des fonctions  $1, \log(1+z), \dots, \log(1+z)^{m-1}$ . Ceci lui permit de donner des mesures d'irrationnalité de logarithmes de nombres rationnels ou de nombres d'un corps quadratique imaginaire. Il obtint alors  $\mu(\pi) = 42$ . En 1973, améliorant l'estimation du reste, Mignotte [15] démontra que  $\mu(\pi) = 20$ . Par la suite le reste sera exprimé sous forme d'intégrale de Laplace par Chudnovsky et E. Reyssat qui démontra [16] :
 
 Théorème 1. Soient  $\alpha = p/q$  un rationnel  $> 1$ ,  $\epsilon$  un réel  $> 0$  et  $d, H, m \geq 2$  trois entiers. Alors pour tout nombre algébrique  $\xi$  de degré  $d$  et de hauteur  $\leq H$  on a  $|\log(\alpha) - \xi| > H^{-c-\epsilon}$  où
 
 $$c = \frac{m(m-1)(\log(\alpha^{1/m-1}) - \log(\alpha^{1/m+1}))}{d(m-1) + \log b) + (d-1)m \log(\alpha^{1/m+1}) + \log(\alpha^{1/m-1})}$$
 
-pourvu que  $c$  soit positif (ce qui est le cas si  $m$  est assez grand)
-
-et que  $H$  soit assez grand en fonction de  $r, m, \epsilon$  et  $d$  (ces conditions peuvent être explicitées).
+pourvu que  $c$  soit positif (ce qui est le cas si  $m$  est assez grand) et que  $H$  soit assez grand en fonction de  $r, m, \epsilon$  et  $d$  (ces conditions peuvent être explicitées).
 
 Ce résultat permet par exemple d'obtenir  $\mu(\log 3) = 14,7$ . En 1964 Baker démontre [4]  $\mu(\log 2) = 12,5$ . Ce résultat est amélioré en 1978 par Apéry [2,11] qui donne  $\mu(\log 2) = 4,622\dots$  et indépendamment par Danilov [12]. On trouve les calculs effectifs correspondants dans un article d'Alladi et Robinson de 1980 [1]. Ils considèrent l'intégrale
 
@@ -84,9 +82,7 @@ est une mesure effective d'irrationalité de  $\log(1-t/s)$ .
 
 On obtient comme corollaire  $\mu(\pi/\sqrt{3}) = 8,309\ 986\dots$  En 1980
 
-G.V. Chudnovsky donne une théorie générale utilisant les groupes de monodromie des équations différentielles satisfaites par les fonctions hypergéométriques [7] et démontre qu'il est possible d'obtenir les approximants de Padé de type I de systèmes plus généraux de fonctions hypergéométriques. En 1982, Chudnovsky donne  $\mu(\log 2) = 4,269\ 6549$  [8] et  $\mu(\pi/\sqrt{3}) = 5,817\dots$  [9] et annonce  $\mu(\log 2) = 4,134\ 400\ 029$  et  $\mu(\pi/\sqrt{3}) = 5,792\dots$ . Il explique que ces résultats s'obtiennent aussi par des considérations de monodromie mais que les polynômes obtenus ne
-
-sont plus des approximants de Padé des fonctions ypergéométriques considérées. D'autre part les calculs explicites ne sont pas aisés car les approximations utilisées vérifient des relations de récurrence linéaires compliquées.
+G.V. Chudnovsky donne une théorie générale utilisant les groupes de monodromie des équations différentielles satisfaites par les fonctions hypergéométriques [7] et démontre qu'il est possible d'obtenir les approximants de Padé de type I de systèmes plus généraux de fonctions hypergéométriques. En 1982, Chudnovsky donne  $\mu(\log 2) = 4,269\ 6549$  [8] et  $\mu(\pi/\sqrt{3}) = 5,817\dots$  [9] et annonce  $\mu(\log 2) = 4,134\ 400\ 029$  et  $\mu(\pi/\sqrt{3}) = 5,792\dots$ . Il explique que ces résultats s'obtiennent aussi par des considérations de monodromie mais que les polynômes obtenus ne sont plus des approximants de Padé des fonctions ypergéométriques considérées. D'autre part les calculs explicites ne sont pas aisés car les approximations utilisées vérifient des relations de récurrence linéaires compliquées.
 
 Dans le cas de plusieurs logarithmes G. Rhin et P. Toffin ont donné [17] les approximants de Padé de type II de  $l$ ,  $\log(l+\alpha_1 z), \dots, \log(l+\alpha_r z)$ . On obtient alors le résultat d'approximation suivant :
 
@@ -140,7 +136,7 @@ Il suffit alors d'utiliser des versions explicites du théorème des nombres pre
 
 $$\mu(\log(1-z)) = -\frac{b+1}{a+1} + 1.$$
 
-Pour  $\log 2$ ,  $z = -1$ ,  $d-dz = 1+t$  et  $\Delta = 2$ . Si  $H_n(t+1) = t^n(1-t)^n$  on obtient le résultat  $\mu(\log 2) = 4,622\dots$  donné par Apéry etc.... Si  $H_n(t+1) = [t(1-t)]^{[0,88n]} (t^2 + 2t - 1)^{2[0,06n]}$  on obtient le premier résultat de Chudnovsky  $\mu(\log 2) = 4,265\ 174\ 29\dots$  et si
+Pour  $\log 2$ ,  $z = -1$ ,  $d-dz t = 1+t$  et  $\Delta = 2$ . Si  $H_n(t+1) = t^n(1-t)^n$  on obtient le résultat  $\mu(\log 2) = 4,622\dots$  donné par Apéry etc.... Si  $H_n(t+1) = [t(1-t)]^{[0,88n]} (t^2 + 2t - 1)^{2[0,06n]}$  on obtient le premier résultat de Chudnovsky  $\mu(\log 2) = 4,265\ 174\ 29\dots$  et si
 
 $$H_n(t+1) = [t(1-t)]^{[0,9n]} (6t^2 - 5t + 1)^{2[0,05n]}$$
 
@@ -173,17 +169,17 @@ On étudie alors l'intégrale
 
 $$I_n = \int_0^1 \frac{t^{-1/2} H_n(d-dzt)}{d^n(1-zt)^{n+1}} dt$$
 
-où  $H_n$  est à coefficients entiers de degré inférieur ou égal à 1,5n et dans l'idéal  $((x, d) \mathbf{Z}[x])^n$  avec  $d = \text{ppcm}(4d, d-dz)$ .
+où  $H_n$  est à coefficients entiers de degré inférieur ou égal à 1,5n et dans l'idéal  $((x, 4) \mathbf{z}[x])^n$  avec  $4 = \text{ppcm}(4d, d-dz)$ .
 
-Pour  $z=-1/3$ ,  $d=12$ . Si l'on prend
+Pour  $z=-1/3$ ,  $4=12$ . Si l'on prend
 
 $$H_n(3+t) = (t(1-t))^{[0,75n]} \cdot 12^{[0,25]+2}$$
 
 on obtient le résultat de Chudnovsky  $\mu(\pi/\sqrt{3}) = 5,817$ . Si l'on ne fait intervenir dans les facteurs de  $H_n$  que des polynômes qui ont toutes leurs racines dans l'intervalle  $[0,1]$  on peut utiliser une méthode d'optimisation introduite par C.H. Smyth [18] qui permet une recherche quasi-automatique des "bons facteurs" de  $H_n$ . On obtient alors
 
- $\mu(\pi/\sqrt{3}) = 4,97$ . On peut aussi obtenir avec la même méthode  $\mu(\pi) = 23,918$  (avec  $z=-1$  et  $d=4$ ) ce qui est moins bon que le résultat de Mignotte.
+ $\mu(\pi/\sqrt{3}) = 4,97$ . On peut aussi obtenir avec la même méthode  $\mu(\pi) = 23,918$  (avec  $z=-1$  et  $4=4$ ) ce qui est moins bon que le résultat de Mignotte.
 
-Pour  $z=1/3$ ,  $d=2$  le polynôme
+Pour  $z=1/3$ ,  $4=2$  le polynôme
 
 $$H_n(3-t) = 144(2t(1-t))^{[0,5n]} \cdot (5t-3)^{[0,5n]}$$
 

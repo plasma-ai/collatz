@@ -12,18 +12,18 @@
   "source": {
     "name": "bell_bugeaud_coons_2015_mahler_numbers.pdf",
     "size": 534982,
-    "mtime_ns": 1790154592530344336,
+    "mtime_ns": 1790582607008179466,
     "pages": 53,
     "sha256": "36eae2509aa231a93d90457c13a21ac20f047ba07f641b61b28e8e6cac8f46e5",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "5a8bb73aa1f904af89c6efa9c290f87b7671d77317e778e91200c1352c0f350a",
+      "stamp": "e8ca8fe1cded0ad61de9020e49515158e51f8d59f71b1c98d1ba2c2a04362c67",
       "sha256": "ae03faa333917db9d4b4c4e65b8fc8c989ad5e9204249c9243cf85da572d1972"
     },
     "tex": {
-      "stamp": "0b47cdfde1e3937543e34a4ee073e12affe6ec035d24c7caf675164abb29ac95",
+      "stamp": "bbce85ceea2544b52f3d9ec3e21b1390981a5a4d996f84561158d0f9d8f15f8c",
       "sha256": "cb6d609d359678439eaf6b605c44f931ce74da30f568208b74477d32c360bfce"
     }
   },

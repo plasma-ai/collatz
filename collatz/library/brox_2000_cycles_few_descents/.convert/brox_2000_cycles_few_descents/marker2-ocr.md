@@ -126,7 +126,7 @@ $$(3.7) \quad \tilde{F}_{\tau(j)} = 2^{n_{j+1}} H_{j+1} \quad (j \in \mathbb{Z})
 
 By shift, it is enough to verify (3.7) for  $j = 0$ . Also by shift, we can assume that  $\tau(0) = 0$ . Then  $\tau(j)$  equals  $n_1 + \dots + n_j$  ( $1 \leq j \leq \nu$ ). In (3.1) only those terms can survive which are placed at  $l + 1 = \tau(j)$ . Hence
 
-$$\tilde{F}_{\tau(0)} = 2 \sum_{j=1}^{\nu} 3^{n - \tau(j)} 2^{h_1 + \dots + h_{j-1} + \tau(j) - 1} \{2^{h_j} - 1\}.$$
+$$\tilde{F}_{\tau(0)} = 2 \sum_{j=1}^{\nu} 3^{n-\tau(j)} 2^{h_1+\dots+h_{j-1}+\tau(j)-1} \{2^{h_j} - 1\}.$$
 
 In the last formula we take the 2-exponent  $n_1 - 1$  outside the sum. After some rearrangement, the remaining sum is easily identified as  $H_1$ .
 

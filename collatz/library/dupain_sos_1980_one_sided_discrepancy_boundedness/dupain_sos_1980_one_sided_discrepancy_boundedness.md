@@ -402,7 +402,7 @@ $$N = \sum_{r=1}^m d_r q_r \quad \text{and} \quad N^+ = N - \sum_r d_r q_{2r}.$$
 
 Then
 
-$$\Delta_N(\beta) \geq \Delta_N(\beta). \quad (32)$$
+$$\Delta_{N^+}(\beta) \geq \Delta_N(\beta). \quad (32)$$
 
 Proof. By (23) and (25)
 

@@ -31,7 +31,7 @@ Both  $G_C$  and  $G_T$  are subgroups of  $\text{CT}_{\{2,3\}}(\mathbb{Z})$ .
 
 **Remark 1.4.** The group  $CT_{\{2\}}(\mathbb{Z})$  is isomorphic to Higman's group  $G_{2,1}$  defined in [3]. This finitely presented infinite simple group is usually treated in the literature under the name *Thompson's group V*.
 
-The isomorphism between  $CT_{\{2\}}(\mathbb{Z})$  and Thompson's group  $V$  has been pointed out by John P. McDermott in response to the question of the author which known simple group the former group would be isomorphic to.
+The isomorphism between  $CT_{\{2\}}(\mathbb{Z})$  and Thompson's group V has been pointed out by John P. McDermott in response to the question of the author which known simple group the former group would be isomorphic to.
 
 If  $|\mathbb{P}| > 1$ , the group  $CT_{\mathbb{P}}(\mathbb{Z})$  has no underlying tree structure. This makes the situation notably more complicated. Anyway if  $\mathbb{P}$  is finite, then  $CT_{\mathbb{P}}(\mathbb{Z})$  is still finitely generated – cf. Theorem 3.2.
 
@@ -99,7 +99,7 @@ By Theorem 2.3 in [5], the group  $CT(\mathbb{Z})$  is not finitely generated. B
 
 Let  $p \in \mathbb{P}$ , and let  $k_1$  and  $k_2$  be the exponents of the highest powers of  $p$  which divide  $m_1$  or  $m_2$ , respectively. Without loss of generality, we can assume  $k_2 \geq k_1$  and  $k_2 > 2$ .
 
-We put  $m_3 := \gcd(m, m_2)$  and  $m_4 := m_3/p$ . Since  $r_1(m_1)$  and  $r_2(m_2)$  are disjoint residue classes and  $m_4 \geq 3$ , we can choose a residue class  $r_4(m_4)$  which intersects trivially with the support of  $\tau$ . Putting  $\sigma := \tau_{r_2(m_3), r_4(m_4)} \in \mathcal{C}_m$ , we have  $\tau^\sigma = \tau_{r_1(m_1), r_4(m_2/p)}$ . Now we can conclude by induction on  $k_i, i = 1, 2$ , carried out for all primes  $p \in \mathbb{P}$ , that there is a product  $\pi$  of elements of  $\mathcal{C}_m$  such that  $\tau^\pi \in \mathcal{C}_m$ . The assertion follows.  $\square$ 
+We put  $m_3 := \gcd(m, m_2)$  and  $m_4 := m_3/p$ . Since  $r_1(m_1)$  and  $r_2(m_2)$  are disjoint residue classes and  $m_4 \geq 3$ , we can choose a residue class  $r_4(m_4)$  which intersects trivially with the support of  $\tau$ . Putting  $\sigma := \tau_{r_2(m_3), r_4(m_4)} \in \mathcal{C}_m$ , we have  $\tau^\sigma = \tau_{r_1(m_1), r_4(m_2/p)}$ . Now we can conclude by induction on  $k_i$ ,  $i = 1, 2$ , carried out for all primes  $p \in \mathbb{P}$ , that there is a product  $\pi$  of elements of  $\mathcal{C}_m$  such that  $\tau^\pi \in \mathcal{C}_m$ . The assertion follows.  $\square$ 
 
 Small generating sets for the groups  $CT_{\{2\}}(\mathbb{Z}) \cong G_{2,1}$  and  $CT_{\{3\}}(\mathbb{Z})$  are immediate, and from Theorem 3.2, by means of computation with the GAP [2] package RCWA [6] we can also derive one for  $CT_{\{2,3\}}(\mathbb{Z})$ :
 

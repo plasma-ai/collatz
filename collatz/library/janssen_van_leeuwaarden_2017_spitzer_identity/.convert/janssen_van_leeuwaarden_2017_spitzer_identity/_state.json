@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T11:10:32.715923Z",
-  "run": "2026-09-23T11:01:41.370090Z",
+  "timestamp": "2026-09-28T08:25:19.309002Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
-  "seed_sha256": "f5c25b55281c0bd867ebd899abe368201cbd039302600846738b271c85be783c",
+  "seed_sha256": "d0c41b22aff992d4c4e330acf206facf7a089b74a57f6b849522a0ba62a537a6",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -12,7 +12,7 @@
   "source": {
     "name": "janssen_van_leeuwaarden_2017_spitzer_identity.pdf",
     "size": 116447,
-    "mtime_ns": 1790154592654721377,
+    "mtime_ns": 1790582607332526230,
     "pages": 10,
     "sha256": "70f0ca21f0458e9bf2677c9c9b26a3664c58ea183f716bfeaa6bbc6f15a6ec2a",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": null
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:25:19.309002Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 36.687,
+      "pages": 10,
+      "chars": 22061,
+      "sha256": "59305e6809cb663439c65a2ce903f67cabcd5587ebadeecaf01aed7954cbd6d2",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8578456758156395,
+      "tokens": 3797
     },
     "marker": {
       "timestamp": "2026-09-23T11:10:32.715923Z",
@@ -69,13 +69,13 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T11:07:54.448752Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:22:47.963882Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 37.387,
+      "seconds": 43.182,
       "pages": 10,
       "chars": 22409,
-      "sha256": "f5c25b55281c0bd867ebd899abe368201cbd039302600846738b271c85be783c",
+      "sha256": "d0c41b22aff992d4c4e330acf206facf7a089b74a57f6b849522a0ba62a537a6",
       "notes": null,
       "similarity": 1.0,
       "tokens": 3973

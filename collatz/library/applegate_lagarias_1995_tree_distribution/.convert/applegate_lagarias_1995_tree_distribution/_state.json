@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-23T10:54:03.184135Z",
-  "run": "2026-09-23T10:35:14.545637Z",
+  "timestamp": "2026-09-28T08:22:47.290013Z",
+  "run": "2026-09-28T08:07:08.733381Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "56b1e2e93274da4f523c9376c383b4b146afb18e023441f8c84289beb0360afe",
@@ -12,7 +12,7 @@
   "source": {
     "name": "applegate_lagarias_1995_tree_distribution.pdf",
     "size": 316651,
-    "mtime_ns": 1790154592508572254,
+    "mtime_ns": 1790582606960427703,
     "pages": 17,
     "sha256": "cc3df1accda2bf5aa335f31c08215283f3354b4b490c1bfca19baeb98be02390",
     "invalidated": false
@@ -33,16 +33,16 @@
       "tokens": 10112
     },
     "glm-ocr": {
-      "timestamp": null,
-      "version": null,
-      "status": "not_run",
-      "seconds": null,
-      "pages": null,
-      "chars": null,
-      "sha256": null,
+      "timestamp": "2026-09-28T08:22:47.290013Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=5506f4f6d50ad51a9c412526e8d4c274fa2f6f8a3535b943dad56d994ed86941",
+      "status": "ok",
+      "seconds": 68.959,
+      "pages": 17,
+      "chars": 46204,
+      "sha256": "06b017c4aec26a1627258a756f1f96b043babd9cd1ea122cd9424ecddca1eb76",
       "notes": null,
-      "similarity": null,
-      "tokens": null
+      "similarity": 0.8101742310174231,
+      "tokens": 8782
     },
     "marker": {
       "timestamp": "2026-09-23T10:45:26.721904Z",
@@ -69,16 +69,16 @@
       "tokens": null
     },
     "marker2-ocr": {
-      "timestamp": "2026-09-23T10:39:56.568955Z",
-      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "timestamp": "2026-09-28T08:14:46.626003Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=926e520265dfabff4af38b49a77afd2675963daf0b6d20cdcfa338e8ed824836",
       "status": "ok",
-      "seconds": 64.101,
+      "seconds": 94.612,
       "pages": 17,
-      "chars": 50948,
-      "sha256": "56b1e2e93274da4f523c9376c383b4b146afb18e023441f8c84289beb0360afe",
+      "chars": 50978,
+      "sha256": "a6312874fe3a3f2c5961e24eb1938e248cc4dc239a9ba92ad151ed31d2ddbe31",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 9228
+      "tokens": 9237
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:27.372186Z",

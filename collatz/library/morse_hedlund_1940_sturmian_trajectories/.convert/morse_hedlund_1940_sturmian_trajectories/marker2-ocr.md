@@ -2,7 +2,7 @@
 
 By MARSTON MORSE and GUSTAV A. HEDLUND.
 
-**1. Introduction.** In a recent paper<sup>1</sup> we initiated a theory of symbolic dynamics. In this theory we consider unending sequences of symbols or *symbolic trajectories* and devote attention to those properties of symbolic trajectories which are suggested by dynamical considerations. A symbolic trajectory is formed from symbols taken from a finite set of generating symbols subject to certain rules of admissibility. In SD admissibility conditions were formulated of such generality that the resulting symbolic trajectories include in particular those which arise in the geodesic problem on surfaces which satisfy the condition of uniform geodesic instability.
+**1. Introduction.** In a recent paper[^1] we initiated a theory of symbolic dynamics. In this theory we consider unending sequences of symbols or *symbolic trajectories* and devote attention to those properties of symbolic trajectories which are suggested by dynamical considerations. A symbolic trajectory is formed from symbols taken from a finite set of generating symbols subject to certain rules of admissibility. In SD admissibility conditions were formulated of such generality that the resulting symbolic trajectories include in particular those which arise in the geodesic problem on surfaces which satisfy the condition of uniform geodesic instability.
 
 However, no surface of the topological type of a torus satisfies the condition of uniform geodesic instability and the admissibility conditions of SD do not include those which arise in the case of the torus.
 
@@ -13,8 +13,6 @@ In the present paper we consider a class of symbolic trajectories formed from tw
 There are three types of Sturmian trajectories,—irrational, skew and periodic. The trajectories of irrational type are recurrent but not periodic; those of skew type are not recurrent. The recurrency function of a recurrent Sturmian trajectory is completely determined by the frequency  $\alpha$  of the trajectory and may be denoted by  $R(n, \alpha)$ . We introduce the variable  $\gamma = \alpha(1 + \alpha)^{-1}$ . Let  $C_v/D_v$  be the convergents in a continued fraction representation of  $\gamma$ . We have the following fundamental theorem:
 
 \*Received June 19, 1939.
-
-<sup>1</sup> Cf. Morse and Hedlund. (References will be found in the bibliography at the end of the paper.) This paper will hereafter be referred to as SD. Numerous references will be found in the bibliography at the end of SD.
 
 When  $\alpha$  is irrational,  $R(n, \alpha)$  increases by unity when  $n$  increases from  $n-1$  to  $n$  except when  $n = D_v$ ,  $v = 0, 1, \dots$ . For these exceptional values of  $n$  we have the relation
 
@@ -180,9 +178,7 @@ The  $b$ -lengths  $b_p$  of  $p$ -chains of  $R$  satisfy (2.11)' or (2.11)''. 
 
 We suppose the lemma false. There then exist two  $p$ -chains  $x$  and  $y$  of  $R$  with  $b$ -lengths  $q + 1$  and with different cell indices. Without loss of generality we can suppose that  $x$  precedes  $y$  in  $R$ . Let  $w$  be the  $m$ -chain of  $R$  with  $x$  as its initial  $p$ -chain and  $y$  its terminal  $p$ -chain. We distinguish two cases: Case I.  $m \geq 3p$ ; Case II.  $p < m < 2p$ .
 
-**Case I.** Let  $z$  be the subchain of  $w$  whose cells are not cells of  $x$  or  $y$ , and suppose that  $z$  is an  $r$ -chain. We understand that  $r$  may be zero. Let  $b_r$  and  $b_m$  be the  $b$ -lengths of  $z$  and  $w$  respectively. We have  $m = 2p + r$  and
-
- $b_m = b_r + 2q + 2$ . Upon applying (2.11)' to  $b_r$  and to  $b_m$  respectively, we find that
+**Case I.** Let  $z$  be the subchain of  $w$  whose cells are not cells of  $x$  or  $y$ , and suppose that  $z$  is an  $r$ -chain. We understand that  $r$  may be zero. Let  $b_r$  and  $b_m$  be the  $b$ -lengths of  $z$  and  $w$  respectively. We have  $m = 2p + r$  and $b_m = b_r + 2q + 2$ . Upon applying (2.11)' to  $b_r$  and to  $b_m$  respectively, we find that
 
 $$(3.2) \quad \frac{rq}{p} - 1 < b_r \leq \frac{rq}{p} + 1,$$
 
@@ -270,9 +266,7 @@ The case where  $C$  is of minimum type is similarly treated.
 
 **THEOREM 3.4.** *The  $b$ -length  $b_n$  of the  $n$ -chains of a skew Sturmian series  $T$  with frequency  $\alpha$  satisfy one of the conditions (2.11). Condition (2.11)'  $\{(2.11)'\}$  is satisfied if the critical chain is of  $\max$  type  $\{\min \text{ type}\}$ . The integers  $b_n$  assume all integral values satisfying (2.11)'  $\{(2.11)'\}$ .*
 
-That the numbers  $b_n$  satisfy one of the conditions (2.11)' or (2.11)'' follows from Theorem 2.3. Let us suppose that the conditions (2.11)' are satisfied. Since  $T$  is not periodic,  $b_n$  must assume two distinct values for each
-
-positive integer  $n$ . Corresponding to a given integer  $n$  there are only two integral values which satisfy (2.11)' and it follows that  $b_n$  must assume all integral values which satisfy (2.11)'. If  $\alpha = q/p$ , where  $(q, p) = 1$ , then  $b_p = q$  or  $q + 1$ . The critical  $p$ -chain of  $T$  must have  $b$ -length  $q + 1$  and hence is of max type.
+That the numbers  $b_n$  satisfy one of the conditions (2.11)' or (2.11)'' follows from Theorem 2.3. Let us suppose that the conditions (2.11)' are satisfied. Since  $T$  is not periodic,  $b_n$  must assume two distinct values for each positive integer  $n$ . Corresponding to a given integer  $n$  there are only two integral values which satisfy (2.11)' and it follows that  $b_n$  must assume all integral values which satisfy (2.11)'. If  $\alpha = q/p$ , where  $(q, p) = 1$ , then  $b_p = q$  or  $q + 1$ . The critical  $p$ -chain of  $T$  must have  $b$ -length  $q + 1$  and hence is of max type.
 
 Analogous arguments hold if the integers  $b_n$  satisfy (2.11)'' and the proof of the theorem is complete.
 
@@ -318,9 +312,7 @@ Let  $T$  be a Sturmian series and  $r$  an integer, positive, negative or zero.
 
 The series  $T$  has the minimum cell-period  $p$  (cf. Theorem 3.1). It follows that if  $n < p$ ,  $T$  must contain at least  $n + 1$  different  $n$ -chains, for otherwise (cf. SD § 7; the arguments given in SD concern blocks, but similar arguments apply to chains)  $T$  would have a cell-period less than  $p$ . The  $b$ -lengths of the  $n$ -chains of  $T$  satisfy one of the conditions (2.11) and we infer from Lemma 3.3 that  $T$  contains at most  $n + 1$  different  $n$ -chains. Thus  $T$  contains  $n + 1$  different  $n$ -chains if  $0 < n < p$ . Since the number of different  $n$ -chains of  $T$  is a non-decreasing function of  $n$ ,  $T$  contains at least  $p$  different  $n$ -chains if  $n \geq p$ . The periodicity of  $T$  implies that  $T$  contains at most  $p$  different  $n$ -chains.
 
-Let  $T$  and  $T'$  be periodic Sturmian series with the same frequency  $\alpha = q/p$ ,  $(q, p) = 1$ . The  $b$ -lengths of the  $n$ -chains of  $T$  and  $T'$  satisfy (3.5) and hence (2.11)'. It follows from Lemma 3.3 that the totality of  $(p-1)$ -chains in  $T$  and  $T'$  form a set containing at most  $p$  different  $(p-1)$ -chains. But it has been shown that each of the cell-series  $T$  and  $T'$  contains  $p$  different  $(p-1)$ -chains and we infer that  $T$  and  $T'$  contain the same  $(p-1)$ -chains. In particular,  $T$  and  $T'$  contain identical  $(p-1)$ -chains and since the  $b$ -length of any  $p$ -chain of  $T$  or  $T'$  is  $q$ , it follows that  $T$  and  $T'$  contain
-
-identical  $p$ -chains. Since  $T$  and  $T'$  are periodic with cell-period  $p$ , they are similar.
+Let  $T$  and  $T'$  be periodic Sturmian series with the same frequency  $\alpha = q/p$ ,  $(q, p) = 1$ . The  $b$ -lengths of the  $n$ -chains of  $T$  and  $T'$  satisfy (3.5) and hence (2.11)'. It follows from Lemma 3.3 that the totality of  $(p-1)$ -chains in  $T$  and  $T'$  form a set containing at most  $p$  different  $(p-1)$ -chains. But it has been shown that each of the cell-series  $T$  and  $T'$  contains  $p$  different  $(p-1)$ -chains and we infer that  $T$  and  $T'$  contain the same  $(p-1)$ -chains. In particular,  $T$  and  $T'$  contain identical  $(p-1)$ -chains and since the  $b$ -length of any  $p$ -chain of  $T$  or  $T'$  is  $q$ , it follows that  $T$  and  $T'$  contain identical  $p$ -chains. Since  $T$  and  $T'$  are periodic with cell-period  $p$ , they are similar.
 
 The proof of the theorem is complete.
 
@@ -362,15 +354,13 @@ If  $c_1 \equiv c_2 \pmod{\beta}$  the corresponding sets (4.0) are identical an
 
 **LEMMA 4.1.** *If  $P(r) \neq P(n+1)$  and  $\alpha > 0$ , an  $m$ -chain  $[r, n]$  of  $T(c, \alpha)$  is of max or min type respectively according as  $P(c)$  is on the interval  $P(r)P(n+1)$  or the complementary interval  $P(n+1)P(r)$  of the  $\beta$ -circle. If  $P(r) = P(n+1)$  all  $m$ -chains have the same  $b$ -length.*
 
-This follows at once from the conventions upon noting that the type of an  $m$ -chain  $[r, n]$  of  $T(c, \alpha)$  decreases when  $P(c)$  leaves the interval  $P(r)P(n+1)$  and remains invariant as  $P(c)$  varies on this interval, or its complement. In particular, suppose  $s$  is an integer between  $r$  and  $n+1$  inclusive. Suppose  $P(r) \neq P(n+1)$ . Then  $P(s) \neq P(s+1)$  whatever
-
-the integer  $s$ . As  $P(c)$  enters an interval beginning with  $P(s)$ ,  $P(c)$  varying in the positive sense on  $\Gamma$  the cells  $B_{s-1}$  and  $B_s$  change their types to min and max, respectively.
+This follows at once from the conventions upon noting that the type of an  $m$ -chain  $[r, n]$  of  $T(c, \alpha)$  decreases when  $P(c)$  leaves the interval  $P(r)P(n+1)$  and remains invariant as  $P(c)$  varies on this interval, or its complement. In particular, suppose  $s$  is an integer between  $r$  and  $n+1$  inclusive. Suppose  $P(r) \neq P(n+1)$ . Then  $P(s) \neq P(s+1)$  whatever the integer  $s$ . As  $P(c)$  enters an interval beginning with  $P(s)$ ,  $P(c)$  varying in the positive sense on  $\Gamma$  the cells  $B_{s-1}$  and  $B_s$  change their types to min and max, respectively.
 
 We define the *alternate interval*  $PQ$ ,  $P \neq Q$ , of  $\Gamma$  as the segment of  $\Gamma$  which begins with  $P$  and ends with  $Q$ , taking  $\Gamma$  in its positive sense, and including  $Q$  but not  $P$ . When  $P = Q$ , the alternate interval  $PQ$  shall be the whole of  $\Gamma$ . The proof of the following lemma is analogous to that of Lemma 4.1.
 
 LEMMA 4.1'. *Read Lemma 4.1 with  $T(c, \alpha)$  replaced by  $T'(c, \alpha)$  and with the term interval replaced by alternate interval.*
 
-THEOREM 4.1. *If  $\alpha$  is irrational, two series  $T(c, \alpha)$  and  $T(a, \alpha)$   $\{T'(c, \alpha) \text{ and } T'(a, \alpha)\}$  are identical if and only if  $c \equiv a \pmod{\beta}$ .*
+THEOREM 4.1. *If  $\alpha$  is irrational, two series  $T(c, \alpha)$  and  $T(a, \alpha)$   $\{T'(c, \alpha)$  and  $T'(a, \alpha)\}$  are identical if and only if  $c \equiv a \pmod{\beta}$ .*
 
 If  $\alpha$  is irrational, the points  $P(n)$ ,  $(n = 1, 2, \dots)$ , are everywhere dense on the  $\beta$ -circle  $\Gamma$ . If  $c \not\equiv a \pmod{\beta}$ ,  $P(c) \neq P(a)$ . There accordingly exist integers  $r$  and  $n$  with  $r < n$  such that  $P(c)$  lies on the interval  $P(r)P(n+1)$  of  $\Gamma$  while  $P(a)$  lies on the complementary interval. It follows from Lemma 4.1 that the chains  $[r, n]$  of  $T(c, \alpha)$  and  $T(a, \alpha)$  are different. If  $a \equiv c \pmod{\beta}$ ,  $T(a, \alpha) \equiv T(c, \alpha)$ . The proof of the theorem is complete for the Sturmian series  $T(c, \alpha)$  and  $T(a, \alpha)$ .
 
@@ -412,9 +402,7 @@ The following theorem is easily derived with the aid of Theorem 4.2.
 
 If  $c = a + p\beta + q$  it follows from Theorem 4.1 that  $T(c, \alpha) \equiv T(a + q, \alpha)$ . But the chain  $[r, s]$  of  $T(a, \alpha)$  is identical with the chain  $[r + q, s + q]$  of  $T(a + q, \alpha)$ , independently of the values of  $r$  and  $s$ , and hence  $T(a, \alpha) \sim T(a + q, \alpha) \equiv T(c, \alpha)$ .
 
-To prove the converse we assume that  $T(c, \alpha) \sim T(a, \alpha)$ . It follows that there exists an integer  $q$  such that the cell  $B_i$  of  $T(c, \alpha)$  is identical with the cell  $B_{i-q}$  of  $T(a, \alpha)$  for all integral values of  $i$ . The cell  $B_i$  of
-
- $T(a+q, \alpha)$  is identical with the cell  $B_i$  of  $T(c, \alpha)$ . Thus  $T(c, \alpha) \equiv T(a+q, \alpha)$  and we infer from Theorem 4.1 that  $c \equiv a+q \pmod{\beta}$ , or  $c = a+p\beta+q$ , where  $p$  and  $q$  are integers.
+To prove the converse we assume that  $T(c, \alpha) \sim T(a, \alpha)$ . It follows that there exists an integer  $q$  such that the cell  $B_i$  of  $T(c, \alpha)$  is identical with the cell  $B_{i-q}$  of  $T(a, \alpha)$  for all integral values of  $i$ . The cell  $B_i$  of $T(a+q, \alpha)$  is identical with the cell  $B_i$  of  $T(c, \alpha)$ . Thus  $T(c, \alpha) \equiv T(a+q, \alpha)$  and we infer from Theorem 4.1 that  $c \equiv a+q \pmod{\beta}$ , or  $c = a+p\beta+q$ , where  $p$  and  $q$  are integers.
 
 A similar proof applies to the pair  $T'(c, \alpha)$  and  $T'(a, \alpha)$ . The proof of the theorem is complete.
 
@@ -464,9 +452,7 @@ and in either case are different from  $q$ , the length of every other  $p$ -cha
 
 If  $\alpha = 0$  the only symbol appearing in  $U$  and  $T(c, 0)$  is  $a$  and the theorem is evident.
 
-We assume  $\alpha = q/p > 0$ , where  $(q, p) = 1$ . According to Theorem 4.6,  $T(c, \alpha)$  is a periodic Sturmian series. Since  $U$  and  $T(c, \alpha)$  are periodic Sturmian series with the same frequency, we infer from Theorem 3.5 that  $U$ 
-
-and  $T(c, \alpha)$  are similar. The series  $U$  has the cell-period  $p$  and thus there are at most  $p$  different Sturmian series which are similar to  $U$  and such that no two are identical. According to Theorem 4.2, the cell-series  $T(c, \alpha)$  and  $T(a, \alpha)$  are identical only if the points  $P(c)$  and  $P(a)$  lie on the same residue interval. Since there are  $p$  residue intervals corresponding to  $\alpha = q/p$  it follows that there are  $p$  cell-series  $T(c, \alpha)$ , no two of which are identical. Since all of these cell-series are similar to  $U$ , we infer that one of them is identical with  $U$ . The proof of the theorem is complete.
+We assume  $\alpha = q/p > 0$ , where  $(q, p) = 1$ . According to Theorem 4.6,  $T(c, \alpha)$  is a periodic Sturmian series. Since  $U$  and  $T(c, \alpha)$  are periodic Sturmian series with the same frequency, we infer from Theorem 3.5 that  $U$ and  $T(c, \alpha)$  are similar. The series  $U$  has the cell-period  $p$  and thus there are at most  $p$  different Sturmian series which are similar to  $U$  and such that no two are identical. According to Theorem 4.2, the cell-series  $T(c, \alpha)$  and  $T(a, \alpha)$  are identical only if the points  $P(c)$  and  $P(a)$  lie on the same residue interval. Since there are  $p$  residue intervals corresponding to  $\alpha = q/p$  it follows that there are  $p$  cell-series  $T(c, \alpha)$ , no two of which are identical. Since all of these cell-series are similar to  $U$ , we infer that one of them is identical with  $U$ . The proof of the theorem is complete.
 
 **THEOREM 5.2.** *A skew Sturmian series  $U$  with frequency  $\alpha$  is identical with one of the cell-series  $S(n, \alpha)$  or  $S'(n, \alpha)$  for suitable choice of the integer  $n$ .*
 
@@ -486,9 +472,7 @@ The case  $\alpha = 0$  is trivial since  $b_n = 0$  for each  $n$  when  $\alph
 
 If  $\alpha$  is irrational the cell series  $T(c, \alpha)$  contains  $m + 1$  different  $m$ -chains (cf. Theorem 3.7) whose  $n$ -chains satisfy (5.1) (cf. Theorem 3.2). If the  $n$ -chains of a set of  $m$ -chains satisfy (5.1), they satisfy (2.11)' and are Sturmian. It follows from Lemma 3.3 that the number of different  $m$ -chains in such a set cannot exceed  $m + 1$ . Thus  $T(c, \alpha)$  contains all  $m$ -chains whose  $n$ -chains satisfy (5.1) and in particular  $T(c, \alpha)$  contains  $B$ .
 
-If  $\alpha = q/p \neq 0$ , where  $(q, p) = 1$ , arguments similar to those of the irrational case apply if  $m < p$ . It follows from (5.1) that all  $p$ -chains of  $B$  have  $b$ -length  $q$ ;  $B$  is periodic with cell-period  $p$  and is completely determined by its initial  $(p-1)$ -chain  $B^*$  and the integer  $q$ . Since  $T(c, q/p)$  contains all the  $p$  possible  $(p-1)$ -chains whose  $n$ -chains satisfy (5.1) (cf. Theorem 3.5 and proof) it contains  $B^*$ . But  $T(c, q/p)$  is periodic with cell-
-
-period  $p$  and each of its  $p$ -chains is of  $b$ -length  $q$ . It follows that  $T(c, q/p)$  contains  $B$ .
+If  $\alpha = q/p \neq 0$ , where  $(q, p) = 1$ , arguments similar to those of the irrational case apply if  $m < p$ . It follows from (5.1) that all  $p$ -chains of  $B$  have  $b$ -length  $q$ ;  $B$  is periodic with cell-period  $p$  and is completely determined by its initial  $(p-1)$ -chain  $B^*$  and the integer  $q$ . Since  $T(c, q/p)$  contains all the  $p$  possible  $(p-1)$ -chains whose  $n$ -chains satisfy (5.1) (cf. Theorem 3.5 and proof) it contains  $B^*$ . But  $T(c, q/p)$  is periodic with cellperiod  $p$  and each of its  $p$ -chains is of  $b$ -length  $q$ . It follows that  $T(c, q/p)$  contains  $B$ .
 
 The proof of the lemma is complete.
 
@@ -552,9 +536,7 @@ In Part II a class of similar Sturmian series will be called a Sturmian trajecto
 
 ## II. THE RECURRENCY FUNCTION.
 
-**7. Sturmian trajectories and rays.** We return to the concept of trajectories and I-trajectories of SD, using the preceding symbols  $a$  and  $b$  as
-
-generating symbols. Recall that an I-trajectory  $\Lambda$  is an indexed sequence of the form
+**7. Sturmian trajectories and rays.** We return to the concept of trajectories and I-trajectories of SD, using the preceding symbols  $a$  and  $b$  as generating symbols. Recall that an I-trajectory  $\Lambda$  is an indexed sequence of the form
 
 $$(7.1) \quad \cdots c_{-2}c_{-1}c_0c_1c_2 \cdots$$
 
@@ -608,9 +590,7 @@ A non-special Sturmian trajectory  $\Omega$  will be said to have the frequency 
 
 A Sturmian trajectory  $\Omega$  defined by an irrational or skew Sturmian series, respectively, will be termed *irrational* or *skew*. The special trajectory (7.3) will also be termed skew Sturmian. Sturmian trajectories defined by periodic Sturmian series are periodic in the sense of SD. They include all periodic Sturmian trajectories except (7.2).
 
-A trajectory  $\Omega$  is recurrent if corresponding to any positive integer  $n$  there exists an integer  $m$  such that each  $m$ -block of  $\Omega$  contains a copy of every  $n$ -block of  $\Omega$ . The least such value of  $m$  is called the  $n$ -th *recurrency index*
-
- $R(n)$  of  $\Omega$  and the function  $R(n)$  is termed the recurrency function of  $\Omega$  (cf. SD, p. 827). It is clear that a skew Sturmian trajectory is not recurrent. We shall show that all other Sturmian trajectories are recurrent.
+A trajectory  $\Omega$  is recurrent if corresponding to any positive integer  $n$  there exists an integer  $m$  such that each  $m$ -block of  $\Omega$  contains a copy of every  $n$ -block of  $\Omega$ . The least such value of  $m$  is called the  $n$ -th *recurrency index* $R(n)$  of  $\Omega$  and the function  $R(n)$  is termed the recurrency function of  $\Omega$  (cf. SD, p. 827). It is clear that a skew Sturmian trajectory is not recurrent. We shall show that all other Sturmian trajectories are recurrent.
 
 The Sturmian trajectory  $\cdots bbb\cdots$  has the recurrency function  $R(n) = n$ . Any other periodic Sturmian trajectory has a finite rational frequency  $\alpha$  and is represented by  $T(0, \alpha)$ . It is clear that  $\Omega$  is recurrent. The recurrency function of  $\Omega$  depends merely on  $\alpha$  and will be denoted by  $R(n, \alpha)$ .
 
@@ -640,7 +620,7 @@ defined as follows. Let  $c_i = a$  if  $B_i$  is of minimum type, and let  $c_i
 
 $$(8.3) \quad \alpha' = \frac{\omega}{1 - \omega}$$
 
-where  $^3 \omega = \alpha - [\alpha]$ .
+where  ${}^3\omega = \alpha - [\alpha]$ .
 
 Let  $k$  be the number of  $b$ 's in a cell of  $\Omega$  of minimum type. Suppose  $\Omega$  represented by (8.1). Let  $x$  be an arbitrary  $n$ -chain of (8.1) and let  $y$  be the corresponding  $n$ -block of (8.2). Let  $b_n$  denote the  $b$ -length of  $x$  and let  $n_a$  and  $n_b$  denote the  $a$ -length and  $b$ -length respectively of  $y$ . Each symbol  $a$  in (8.2) corresponds to a cell of (8.1) of  $b$ -length  $k$ , and each symbol  $b$  of (8.2) corresponds to a cell of (8.1) of  $b$ -length  $k + 1$ . Hence
 
@@ -766,9 +746,7 @@ $$(9.6) \quad \rho(n, \alpha) \geq E[l(n+1, \alpha), \alpha] + n - 1.$$
 
 The theorem follows from (9.4) and (9.6).
 
-**10. The evaluation of the recurrency function of Sturmian trajectories.** According to (8.6) the recurrency function  $R(n, \alpha)$  of a recurrent Sturmian trajectory with frequency  $\alpha > 0$  is the chain recurrency function of a Sturmian trajectory with frequency  $\alpha(1 + \alpha)^{-1} = \gamma$ . As given by (9.1),
-
-the chain recurrency function  $\rho(n, \gamma)$  is completely determined by the function  $E[l(n+1, \gamma), \gamma]$ . We shall show that the latter function bears a simple relation to the denominators  $D_v$  of the successive convergents of the continued fraction representing  $\gamma$ .
+**10. The evaluation of the recurrency function of Sturmian trajectories.** According to (8.6) the recurrency function  $R(n, \alpha)$  of a recurrent Sturmian trajectory with frequency  $\alpha > 0$  is the chain recurrency function of a Sturmian trajectory with frequency  $\alpha(1 + \alpha)^{-1} = \gamma$ . As given by (9.1), the chain recurrency function  $\rho(n, \gamma)$  is completely determined by the function  $E[l(n+1, \gamma), \gamma]$ . We shall show that the latter function bears a simple relation to the denominators  $D_v$  of the successive convergents of the continued fraction representing  $\gamma$ .
 
 According to its definition  $l(n, \alpha)$ ,  $n \geq 1$ ,  $\alpha$  irrational, is the length of the shortest of the intervals of  $\Gamma$  determined by the points
 
@@ -784,7 +762,7 @@ $$l(n+1, \alpha) \leq |s - r\beta|.$$
 
 Hence we have the following lemma.
 
-LEMMA 10.0. *The function  $l(n+1, \alpha)$  is the least positive value of*
+**LEMMA 10.0.** *The function  $l(n+1, \alpha)$  is the least positive value of*
 
 $$|s - r\beta| = \frac{1}{\alpha} |s\alpha - r| \quad (\alpha > 0)$$
 
@@ -848,9 +826,9 @@ $$(10.6) \quad P(1), P(2), \dots, P(B_{v-1} + B_v).$$
 
 To prove (10.5) it is sufficient to show that each point of the set (10.6) is followed on  $\Gamma$  by a point of (10.6) at a distance not exceeding  $|M_{v-1}|$ . We distinguish two cases according to the sign of  $M_{v-1}$ .
 
-Case I.  $M_{v-1} > 0$ . It follows from Perron, p. 42, th, that
+Case I.  $M_{v-1} > 0$ . It follows from Perron, p. 42, that
 
-$$0 < M_{v-1} = \frac{1}{\alpha} (B_{v-1}\alpha - A_{v-1}) < \frac{1}{\alpha} |B_{-1}\alpha - A_{-1}| = \beta.$$
+$$0 < M_{v-1} = \frac{1}{\alpha} (B_{v-1}\alpha - A_{v-1}) < \frac{1}{\alpha} |B_{v-1}\alpha - A_{v-1}| = \beta.$$
 
 On the axis of reals the point  $B_{v-1} + i$  follows the point  $i$  at a distance  $B_{v-1}$ . But  $B_{v-1} \equiv M_{v-1} \pmod{\beta}$  and  $M_{v-1}$  lies between 0 and  $\beta$  so that  $P(B_{v-1} + i)$  follows  $P(i)$  on  $\Gamma$  at a distance equal to  $M_{v-1}$ . Since  $M_{v-1} > 0$ , it follows from Perron, p. 42, that  $M_v$  lies between 0 and  $-\beta$  so that the point  $P(i)$  follows  $P(B_v + i)$  on  $\Gamma$  at a distance equal to  $|M_v| < M_{v-1}$ . Thus each point of the set (10.6) is followed on  $\Gamma$  by a point of (10.6) at a distance not exceeding  $M_{v-1}$ . The proof of (10.5) is complete in Case I.
 
@@ -998,7 +976,7 @@ To prove that the set  $R(n, \alpha)/n$  is everywhere dense on the limit range,
 
 $$2 + \frac{D_v}{D_{v+1} - 1} < x < 2 + \frac{D_{v+1} - 1}{D_v}.$$
 
-According to (11.2), if  $n$  is an integer such that  $D_v \leq n < n + 1 < D_{v+1}$ , then
+According to (11.2), if  $n$  is an integer such that  $D_v \cong n < n + 1 < D_{v+1}$ , then
 
 $$\frac{R(n+1, \alpha)}{n+1} < \frac{R(n, \alpha)}{n}$$
 
@@ -1136,9 +1114,7 @@ $$\frac{R(n, \alpha)}{n} > 1 + \alpha = \frac{3 + \sqrt{5}}{2}.$$
 
 The proof of the theorem is complete.
 
-It is clear that  $R(n, \alpha)$  becomes infinite with  $n$ . For an irrational value
-
-of  $\alpha$  it follows from SD, p. 330, that  $R(n, \alpha) \geq 2n$  without exception. The following theorem is concerned with a more precise description of the manner in which  $R(n, \alpha)$  becomes infinite with  $n$ . It is natural in analysis of this character to be concerned with  $R(n, \alpha)$  for "almost all values" of  $\alpha$  rather than with the function  $R(n, \alpha)$  for individual values of  $\alpha$ .
+It is clear that  $R(n, \alpha)$  becomes infinite with  $n$ . For an irrational value of  $\alpha$  it follows from SD, p. 330, that  $R(n, \alpha) \geq 2n$  without exception. The following theorem is concerned with a more precise description of the manner in which  $R(n, \alpha)$  becomes infinite with  $n$ . It is natural in analysis of this character to be concerned with  $R(n, \alpha)$  for "almost all values" of  $\alpha$  rather than with the function  $R(n, \alpha)$  for individual values of  $\alpha$ .
 
 Let  $\phi(x)$  be a function which is positive and non-decreasing for  $x \geq 0$  and such that  $\lim_{x \rightarrow \infty} \phi(x) = + \infty$ .
 
@@ -1317,3 +1293,5 @@ Lévy, Paul, "Sur le développement en fraction continue d'un nombre choisi au h
 Morse, Marston and G. A. Hedlund, "Symbolic Dynamics," *American Journal of Mathematics*, vol. 60 (1938), pp. 815-866.
 
 Perron, Oskar, *Die Lehre von den Kettenbrüchen*, Teubner (1929).
+
+[^1]: Cf. Morse and Hedlund. (References will be found in the bibliography at the end of the paper.) This paper will hereafter be referred to as SD. Numerous references will be found in the bibliography at the end of SD.

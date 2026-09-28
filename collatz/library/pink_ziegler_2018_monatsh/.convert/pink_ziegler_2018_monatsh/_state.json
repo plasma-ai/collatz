@@ -12,18 +12,18 @@
   "source": {
     "name": "pink_ziegler_2018_monatsh.pdf",
     "size": 327074,
-    "mtime_ns": 1790154592755989245,
+    "mtime_ns": 1790582607589097854,
     "pages": 25,
     "sha256": "ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "ac2584204636d35a9a9ed93dfd1bad48c7fc4b7b69464553a027c529276ed1d7",
+      "stamp": "ddc0f36b0f27af5aa2c2d64f96bcd764627b3e4d307d85b46e4846229cf7da1a",
       "sha256": "56c59a3b5e4f925757623e423aed3ebeca6f329cddca8366c9ba01b64c8a33b8"
     },
     "tex": {
-      "stamp": "0f88245a7e6d2c78981b1c59e2d741e9845944595725b9ec2a0c551f6e1b7830",
+      "stamp": "637f7fa7d4dcb109f63d8e4ff36d8768aba1556b0c106f38ae0649f025405108",
       "sha256": "db33f3aef70f4fbc6234801e7e3fd9286a27da9aee2a888b5b5208f2338a1076"
     }
   },
