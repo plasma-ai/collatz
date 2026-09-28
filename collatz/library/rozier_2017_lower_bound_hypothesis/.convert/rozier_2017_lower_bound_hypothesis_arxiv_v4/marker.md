@@ -107,9 +107,7 @@ where q is the number of odd integers in the vector n, T(n), . . . , T(j−1)(n)
 
 It is easy to see that Hypotheses [2.2](#page-2-1) and [2.3](#page-3-1) are equivalent with the same constant C. For convenience purposes, we shall simply refer to both of them by LBH. Nonetheless, the formulation from Hypothesis [2.3](#page-3-1) will prove to be more suitable when studying all the implications related to the 3x+ 1 problem.
 
-One may first verify that LBH holds and is quite sharp in many cases, in the sense that there is an integer n ∈ I0(j, q) for which the lower bound is reached with a small value of C. For example, it is sharp with C near zero for the two extremal values of the ones-ratio r = 0 and r = 1, since
-
- $I_0(j,0) = \{2^j\}$  and  $I_0(j,j) = \{2^j - 1\}$  for all positive integer j. Remarkably, it is also sharp with C = 0 in the central case r = 1/2 arising when j = 2q. Indeed the set  $I_0(2q,q)$  contains the integer 1 which has parity vector  $V_j(1) = (1,0,1,0,\ldots)$ .
+One may first verify that LBH holds and is quite sharp in many cases, in the sense that there is an integer n ∈ I0(j, q) for which the lower bound is reached with a small value of C. For example, it is sharp with C near zero for the two extremal values of the ones-ratio r = 0 and r = 1, since $I_0(j,0) = \{2^j\}$  and  $I_0(j,j) = \{2^j - 1\}$  for all positive integer j. Remarkably, it is also sharp with C = 0 in the central case r = 1/2 arising when j = 2q. Indeed the set  $I_0(2q,q)$  contains the integer 1 which has parity vector  $V_j(1) = (1,0,1,0,\ldots)$ .
 
 In fact, LBH is true for any  $C \ge 0$  in all cases where  $r = q/j \le 1/2$ . This is a consequence of Lemma 2.4 below together with the inequality
 

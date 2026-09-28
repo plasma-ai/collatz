@@ -1188,9 +1188,7 @@ $$2ndA_3 + B_1 \le 2.45d^2n^5(2ndA + B),$$
 
 hence  $x_1, x_2$  satisfy (11), (12) for t > 0 and (13) for t = 0, with  $c'_i$  for k = 1 replaced by  $5d^2n^5c'_i$  for i = 1, 4, 2.
 
-Proof of Corollary 4. Below,  $c_{37}, \ldots, c_{43}$  will denote effectively computable positive constants which depend at most on F, K and  $N_0$ . Let
-
- $\mathbf{x} = (x_1, \dots, x_m) \in O_K^m$  with  $N((x_1, \dots, x_m)) \leq N_0$ . Suppose that  $F(\mathbf{x}) \neq 0$  and that  $l(\mathbf{x}) \neq 0$  for  $l \in \mathcal{L}_F'$  if k > 1. Denote by  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$  the distinct prime ideal divisors of  $F(\mathbf{x})$ , and by S the set consisting of  $S_\infty$  and of the finite places corresponding to  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$ . Keeping the above notation, by Lemma 3 there is an  $\varepsilon \in O_S^*$  such that
+Proof of Corollary 4. Below,  $c_{37}, \ldots, c_{43}$  will denote effectively computable positive constants which depend at most on F, K and  $N_0$ . Let $\mathbf{x} = (x_1, \dots, x_m) \in O_K^m$  with  $N((x_1, \dots, x_m)) \leq N_0$ . Suppose that  $F(\mathbf{x}) \neq 0$  and that  $l(\mathbf{x}) \neq 0$  for  $l \in \mathcal{L}_F'$  if k > 1. Denote by  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$  the distinct prime ideal divisors of  $F(\mathbf{x})$ , and by S the set consisting of  $S_\infty$  and of the finite places corresponding to  $\mathfrak{p}_1, \dots, \mathfrak{p}_t$ . Keeping the above notation, by Lemma 3 there is an  $\varepsilon \in O_S^*$  such that
 
 (81) 
 $$h(F(\varepsilon x_1, \dots, \varepsilon x_m)) \le c_{37} \log Q.$$
@@ -1226,9 +1224,7 @@ $$\log N \le dh(F(\varrho \varepsilon x_1, \dots, \varrho \varepsilon x_m))$$
 
 where  $N=|N_{K/\mathbb{Q}}(F_0)|$ . If now  $N\geq N_2$  with a sufficiently large and effectively computable  $N_2$ , then (85) and (86) imply the required lower estimates for P.
 
-**Acknowledgements.** The first author acknowledges with gratitude the hospitality of the Hong Kong University of Science and Technology and of
-
-the Forschungsinstitut f¨ur Mathematik, ETH-Z¨urich where some part of this work was done. The second author would also like to thank the hospitality of FIM, ETH-Z¨urich, where the two authors could have useful discussions on their work, as well as the hospitality of Professor G. W¨ustholz. Finally, we are grateful to Professor Y. Bugeaud for his useful comments.
+**Acknowledgements.** The first author acknowledges with gratitude the hospitality of the Hong Kong University of Science and Technology and of the Forschungsinstitut f¨ur Mathematik, ETH-Z¨urich where some part of this work was done. The second author would also like to thank the hospitality of FIM, ETH-Z¨urich, where the two authors could have useful discussions on their work, as well as the hospitality of Professor G. W¨ustholz. Finally, we are grateful to Professor Y. Bugeaud for his useful comments.
 
 ## References
 

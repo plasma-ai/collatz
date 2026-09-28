@@ -46,9 +46,7 @@ then we have the following result proved independently by Terras [14] and Everet
 
 **Theorem 2.1 (Terras).** Two positive integers n and m have same parity vector of length j if and only if  $n \equiv m \pmod{2^j}$ .
 
-An immediate consequence is that every positive integer  $n \leq 2^j$  is uniquely identified by its parity vector  $V_i(n)$ . Hereafter, let I(j,q) denote the set of positive
-
-integers n for which there are exactly q occurrences of 1 in  $V_j(n)$ . Then, from I(j,q), we extract the finite subset
+An immediate consequence is that every positive integer  $n \leq 2^j$  is uniquely identified by its parity vector  $V_i(n)$ . Hereafter, let I(j,q) denote the set of positive integers n for which there are exactly q occurrences of 1 in  $V_j(n)$ . Then, from I(j,q), we extract the finite subset
 
 $$I_0(j,q) = I(j,q) \cap \{1,2,3,\dots,2^j\}.$$
  (3)

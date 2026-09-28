@@ -53,9 +53,7 @@ $$\alpha^n - \beta^n = \prod_{d|n} \Phi_d(\alpha, \beta), \tag{4}$$
 
  $\Phi_1(\alpha,\beta) = \alpha - \beta$  and  $\Phi_2(\alpha,\beta) = \alpha + \beta$  we see that if n exceeds 2 and p is a primitive divisor of a Lucas number  $u_n$  or Lehmer number  $\tilde{u}_n$  then p divides  $\Phi_n(\alpha,\beta)$ . Further, a primitive divisor of a Lucas number  $u_n$  or Lehmer number  $\tilde{u}_n$ is not a divisor of n and so it is congruent to  $\pm 1 \pmod{n}$ . Estimates (1), (2) and (3) follow as consequences of the fact that the n-th term of the sequences in question possesses a primitive divisor. It was not until 1962 that this approach was extended to the case where  $\alpha$  and  $\beta$  are not real by Schinzel [31]. He proved, by means of an estimate for linear forms in two logarithms of algebraic numbers due to Gelfond [17], that there is a positive number C, which is effectively computable in terms of  $\alpha$  and  $\beta$ , such that if n exceeds C then  $\tilde{u}_n$  possesses a primitive divisor. In 1974 Schinzel [35] employed an estimate of Baker [2] for linear forms in the logarithms of algebraic numbers to show that C can be replaced by a positive number  $C_0$ , which does not depend on  $\alpha$  and  $\beta$ , and in 1977 Stewart [39] showed  $C_0$  could be taken to be  $e^{452}4^{67}$ . This was subsequently refined by Voutier [42, 43] to 30030. In addition Stewart [39] proved that  $C_0$  can be taken to be 6 for Lucas numbers and 12 for Lehmer numbers with finitely many exceptions and that the exceptions could be determined by solving a finite number of Thue equations. This program was successfully carried out by Bilu, Hanrot and Voutier [5] and as a consequence they were able to show that for n > 30 the n-th term of a Lucas or Lehmer sequence has a primitive divisor. Thus (1) and (3) hold for n > 30 without the restriction that  $\alpha$  and  $\beta$  be real.
 
-In 1962 Schinzel [30] asked if there exists a pair of integers a, b with ab different from  $\pm 2c^2$  and  $\pm c^h$  with  $h \geq 2$  for which  $P(a^n - b^n)$  exceeds 2n for all sufficiently
-
-large n. In 1965 Erdős [14] conjectured that
+In 1962 Schinzel [30] asked if there exists a pair of integers a, b with ab different from  $\pm 2c^2$  and  $\pm c^h$  with  $h \geq 2$  for which  $P(a^n - b^n)$  exceeds 2n for all sufficiently large n. In 1965 Erdős [14] conjectured that
 
 $$\frac{P(2^n-1)}{n} \to \infty \quad \text{as } n \to \infty.$$
 
@@ -495,9 +493,7 @@ We now suppose that  $[\mathbb{Q}(\alpha/\beta):\mathbb{Q}]=2$ . Let  $\pi_2,\ld
 
 $$\left(\frac{(\pi_i - \pi_i')^2}{p}\right) = \left(\frac{d}{p}\right),\,$$
 
-since  $\mathbb{Q}(\alpha/\beta) = \mathbb{Q}(\sqrt{d}) = \mathbb{Q}(\pi_i)$ . Thus, by Lemma 2, the order of  $\theta_i$  in  $(\overline{\mathbb{Q}(\alpha/\beta)}_{\wp})^{\times}$  is a divisor of 2 if p divides  $\pi_i^2 - \pi_i'^2$  and a divisor of  $p - \left(\frac{d}{p}\right)$  otherwise. Since p is
-
-odd and p does not divide d we conclude that the order of  $\theta_i$  in  $(\overline{\mathbb{Q}(\alpha/\beta)}_{\wp})^{\times}$  is a divisor of  $p - \left(\frac{d}{p}\right)$ .
+since  $\mathbb{Q}(\alpha/\beta) = \mathbb{Q}(\sqrt{d}) = \mathbb{Q}(\pi_i)$ . Thus, by Lemma 2, the order of  $\theta_i$  in  $(\overline{\mathbb{Q}(\alpha/\beta)}_{\wp})^{\times}$  is a divisor of 2 if p divides  $\pi_i^2 - \pi_i'^2$  and a divisor of  $p - \left(\frac{d}{p}\right)$  otherwise. Since p is odd and p does not divide d we conclude that the order of  $\theta_i$  in  $(\overline{\mathbb{Q}(\alpha/\beta)}_{\wp})^{\times}$  is a divisor of  $p - \left(\frac{d}{p}\right)$ .
 
 Put
 

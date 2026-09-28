@@ -114,9 +114,7 @@ Since M is measurable, then
 
 $$\mu_p(M) = \inf\{\mu_p(V) \colon V \supset M, V \text{ is open in } \mathbb{Z}_p\}.$$
 
-Since V is open, it is a disjoint union of a countable number of balls  $V_j$  of non-zero radius each:  $V = \bigcup_{j \in J} V_j$ . Then  $g(V) = \bigcup_{j \in J} g(V_j)$ , since g is a bijection. Note that in view of Claim 5, each  $g(V_j)$  is a ball of a radius that is equal to the one
-
-of the ball  $V_j$ ; that is,  $\mu_p(g(V_j)) = \mu_p(V_j)$ , for all  $j \in J$ . Moreover, the balls are disjoint:  $g(V_i) \cap g(V_j) = \emptyset$  whenever  $i \neq j$  (since  $f(g(V_i) \cap g(V_j)) = V_i \cap V_j$  in view of Claim 2). This implies that  $\mu_p(g(V)) = \mu_p(V)$ . Note that g(V) is open since g is a continuous bijection. Hence,
+Since V is open, it is a disjoint union of a countable number of balls  $V_j$  of non-zero radius each:  $V = \bigcup_{j \in J} V_j$ . Then  $g(V) = \bigcup_{j \in J} g(V_j)$ , since g is a bijection. Note that in view of Claim 5, each  $g(V_j)$  is a ball of a radius that is equal to the one of the ball  $V_j$ ; that is,  $\mu_p(g(V_j)) = \mu_p(V_j)$ , for all  $j \in J$ . Moreover, the balls are disjoint:  $g(V_i) \cap g(V_j) = \emptyset$  whenever  $i \neq j$  (since  $f(g(V_i) \cap g(V_j)) = V_i \cap V_j$  in view of Claim 2). This implies that  $\mu_p(g(V)) = \mu_p(V)$ . Note that g(V) is open since g is a continuous bijection. Hence,
 
 $$\mu_p(g(M)) \leq \inf\{\mu_p(g(V)) : V \supset M, V \text{ is open in } \mathbb{Z}_p\} = \mu_p(M).$$
 
@@ -212,9 +210,7 @@ Indeed, as any open subset of  $\mathbb{Z}_p^n$  is a countable union of balls, 
 
 $$\mu_p(A) = \sup \{ \mu_p(S) \colon S \subset A, S \text{ is closed in } \mathbb{Z}_p^n \},$$
 
-since  $\mu_p$  is a regular measure. Thus, there exists a closed subset  $B \subset A$  such that  $\mu_p(B) > 0$  since  $\mu_p(A) > 0$ . Hence, there exists a subset  $C \subset B$ , which is a ball of
-
-a positive radius r; thus,  $\mu_p(C) > 0$ . Since in force of Section 2 the mapping F is a compatible and measure-preserving bijection, both  $F^{-1}(C)$  and F(C) are balls of the same radius r. Thus, the set  $\overline{C} = \bigcup_{s=-\infty}^{\infty} F^s(C)$  is an F-invariant subset of A:  $F^{-1}(\overline{C}) = \overline{C}$ , and  $\overline{C} \subset A$ . As the union  $\bigcup_{s=-\infty}^{\infty} F^s(C)$  is a union of balls of the same radius r, then  $\overline{C}$  is a union of a finite number of balls of radius r, since there are only finitely many balls of the radius r. Obviously,  $\mu_p(\overline{C}) < 1$  since  $\mu_p(A) < 1$  by our assumption. Also,  $\mu_p(\overline{C}) \ge \mu_p(C) > 0$ .
+since  $\mu_p$  is a regular measure. Thus, there exists a closed subset  $B \subset A$  such that  $\mu_p(B) > 0$  since  $\mu_p(A) > 0$ . Hence, there exists a subset  $C \subset B$ , which is a ball of a positive radius r; thus,  $\mu_p(C) > 0$ . Since in force of Section 2 the mapping F is a compatible and measure-preserving bijection, both  $F^{-1}(C)$  and F(C) are balls of the same radius r. Thus, the set  $\overline{C} = \bigcup_{s=-\infty}^{\infty} F^s(C)$  is an F-invariant subset of A:  $F^{-1}(\overline{C}) = \overline{C}$ , and  $\overline{C} \subset A$ . As the union  $\bigcup_{s=-\infty}^{\infty} F^s(C)$  is a union of balls of the same radius r, then  $\overline{C}$  is a union of a finite number of balls of radius r, since there are only finitely many balls of the radius r. Obviously,  $\mu_p(\overline{C}) < 1$  since  $\mu_p(A) < 1$  by our assumption. Also,  $\mu_p(\overline{C}) \ge \mu_p(C) > 0$ .
 
 Now, to prove the 'if' part of the proposition we may additionally suggest that A is either a ball (of radius, say,  $1 > p^k > 0$ ), or A is not a ball, yet a union of a finite number of balls of radius  $r = p^k > 0$  each. In all cases the mapping  $\bar{F}_k$  is not transitive since it has a proper invariant subset, which consists of all images modulo  $p^k$  of these balls. Yet this contradicts our assumption that F is transitive modulo  $p^k$  for all  $k = 1, 2, \ldots$ 
 
@@ -232,9 +228,7 @@ Note that this sphere is a disjoint union of balls of radius  $\frac{1}{r^{r+1}}
 $$S_{p^{-r}}(y) = \bigcup_{s=1}^{p-1} (y + p^r s + p^{r+1} \mathbb{Z}_p),$$
  (5.0.1)
 
-since  $S_{p^{-r}}(y)$  is a set-theoretic complement of the ball  $y + p^{r+1}\mathbb{Z}_p$  to the ball  $y + p^r\mathbb{Z}_p$ . So  $S_{p^{-r}}(y)$  is a closed and simultaneously an open (whence, a measurable) subset of  $\mathbb{Z}_p$ . We consider a measure  $\hat{\mu}_p$  induced on  $S_{p^{-r}}(y)$  by the Haar measure  $\mu_p$  on the whole space  $\mathbb{Z}_p$ ; we assume that  $\hat{\mu}_p$  is normalized so that  $\hat{\mu}_p(S_{p^{-r}}(y)) = 1$ . Now, if  $f \in \mathcal{L}_1$  is a compatible mapping of  $\mathbb{Z}_p$  into  $\mathbb{Z}_p$  such that the sphere  $S_{p^{-r}}(y)$  is invariant under the action of f (that is,  $f(S_{p^{-r}}(y)) \subset S_{p^{-r}}(y)$ ), we can consider
-
-a restriction of f (which we denote by the same symbol f) on the sphere  $S_{p^{-r}}(y)$  and study ergodicity of the restriction f with respect to the measure  $\hat{\mu}_p$ . We say then that f is ergodic on the sphere  $S_{p^{-r}}(y)$  whenever  $S_{p^{-r}}(y)$  is invariant under action of f, and the action is ergodic with respect to  $\hat{\mu}_p$ , in the above mentioned meaning.
+since  $S_{p^{-r}}(y)$  is a set-theoretic complement of the ball  $y + p^{r+1}\mathbb{Z}_p$  to the ball  $y + p^r\mathbb{Z}_p$ . So  $S_{p^{-r}}(y)$  is a closed and simultaneously an open (whence, a measurable) subset of  $\mathbb{Z}_p$ . We consider a measure  $\hat{\mu}_p$  induced on  $S_{p^{-r}}(y)$  by the Haar measure  $\mu_p$  on the whole space  $\mathbb{Z}_p$ ; we assume that  $\hat{\mu}_p$  is normalized so that  $\hat{\mu}_p(S_{p^{-r}}(y)) = 1$ . Now, if  $f \in \mathcal{L}_1$  is a compatible mapping of  $\mathbb{Z}_p$  into  $\mathbb{Z}_p$  such that the sphere  $S_{p^{-r}}(y)$  is invariant under the action of f (that is,  $f(S_{p^{-r}}(y)) \subset S_{p^{-r}}(y)$ ), we can consider a restriction of f (which we denote by the same symbol f) on the sphere  $S_{p^{-r}}(y)$  and study ergodicity of the restriction f with respect to the measure  $\hat{\mu}_p$ . We say then that f is ergodic on the sphere  $S_{p^{-r}}(y)$  whenever  $S_{p^{-r}}(y)$  is invariant under action of f, and the action is ergodic with respect to  $\hat{\mu}_p$ , in the above mentioned meaning.
 
 The following easy proposition holds:
 

@@ -38,9 +38,7 @@ A p-adic number  $\xi$  is automatic if there exist two integers  $k,b \geq 2$  
 
 $$\left\{ \left( a(k^r n + s) \right)_{n \ge 0} \mid r \ge 0, \ 0 \le s < k^r \right\}$$
 
-is finite (For more on automatic sequences, see for example Allouche [Al87] and also the book of Allouche and Shallit [AS03]). By following the proof
-
-of Theorem 6 in [AB07], one can show that an automatic p-adic number is either rational or transcendental. We have thus a large family of "simple" transcendental p-adic numbers, and one can then try to determine their irrationality exponents. In the present paper we do not restrict our attention to automatic numbers and take a more general point of view.
+is finite (For more on automatic sequences, see for example Allouche [Al87] and also the book of Allouche and Shallit [AS03]). By following the proof of Theorem 6 in [AB07], one can show that an automatic p-adic number is either rational or transcendental. We have thus a large family of "simple" transcendental p-adic numbers, and one can then try to determine their irrationality exponents. In the present paper we do not restrict our attention to automatic numbers and take a more general point of view.
 
 Mahler's method [Ma29, Ma30a, Ma30b] is a method in transcendence theory whereby one uses a function F(z) ∈ Z[[z]] that satisfies a functional equation of the form
 
@@ -561,9 +559,7 @@ $$f(z) = \prod_{n=0}^{\infty} \frac{C(z^{3^n})}{D(z^{3^n})},$$
 
 with  $D(z), C(z) \in \mathbb{Z}[z]$  such that C(0) = D(0) = 1. Let p be a prime number, w a positive integer, and  $b = p^w$  such that  $C(b^{3^m})D(b^{3^m}) \neq 0$  for all integers  $m \geq 0$ . If  $f(z) \pmod{3}$  is not a rational function, then f(b) is transcendental and its irrationality exponent is equal to 2.
 
-*Proof.* Over the finite field  $\mathbb{F}_3$ , the power series  $F(z) = f(z) \pmod{3}$  satisfies the quadratic equation  $-D(z) + C(z)F(z)^2 = 0$ . Consequently by Theorem 5.2 (iv) in [BHWY15], the sequence  $\mathcal{H}(F)$  is ultimately periodic. Since F(z) is not a rational function in  $\mathbb{F}_3[[z]]$ , there exists an increasing
-
-sequence of positive integers  $(n_i)_{i\geq 0}$  such that  $\mathcal{H}_{n_i}(F)\neq 0$  for all integers  $i\geq 0$  and  $\lim_{i\to\infty}\frac{n_{i+1}}{n_i}=1$ . The conclusion follows from Theorem 3.1.
+*Proof.* Over the finite field  $\mathbb{F}_3$ , the power series  $F(z) = f(z) \pmod{3}$  satisfies the quadratic equation  $-D(z) + C(z)F(z)^2 = 0$ . Consequently by Theorem 5.2 (iv) in [BHWY15], the sequence  $\mathcal{H}(F)$  is ultimately periodic. Since F(z) is not a rational function in  $\mathbb{F}_3[[z]]$ , there exists an increasing sequence of positive integers  $(n_i)_{i\geq 0}$  such that  $\mathcal{H}_{n_i}(F)\neq 0$  for all integers  $i\geq 0$  and  $\lim_{i\to\infty}\frac{n_{i+1}}{n_i}=1$ . The conclusion follows from Theorem 3.1.
 
 Letting C(z) = 1 - z (resp.  $C(z) = 1 \pm z - z^2$ ) and D(z) = 1 in Theorem 4.7, we obtain at once the following corollary. The underlying Hankel determinants are evaluated in [H15a].
 

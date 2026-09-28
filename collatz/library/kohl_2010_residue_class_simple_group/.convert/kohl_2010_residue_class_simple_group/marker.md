@@ -100,9 +100,7 @@ The assertion follows.
 
 **Lemma 3.2.** Let  $\sigma, v \in \text{RCWA}(\mathbb{Z})$ , and put  $m := \text{Mod}(\sigma)$ . If v is integral and fixes all residue classes (mod m) setwise, then the commutator  $[\sigma, v]$  is integral as well.
 
-*Proof.* An affine partial mapping  $\alpha$  of  $[\sigma, v] = \sigma^{-1}v^{-1}\sigma v$  is the product of affine partial mappings  $\alpha_{\sigma^{-1}}$ ,  $\alpha_{v^{-1}}$ ,  $\alpha_{\sigma}$  and  $\alpha_v$  of  $\sigma^{-1}$ ,  $v^{-1}$ ,  $\sigma$  and v, respectively. Since v fixes all residue classes (mod m), we have  $\alpha_{\sigma^{-1}} = \alpha_{\sigma}^{-1}$ , and therefore  $\alpha = \alpha_{v^{-1}}^{\alpha_{\sigma}} \cdot \alpha_v$ . The
-
-assertion follows since the translations and reflections generate a normal subgroup of the affine group of the rationals.  $\Box$ 
+*Proof.* An affine partial mapping  $\alpha$  of  $[\sigma, v] = \sigma^{-1}v^{-1}\sigma v$  is the product of affine partial mappings  $\alpha_{\sigma^{-1}}$ ,  $\alpha_{v^{-1}}$ ,  $\alpha_{\sigma}$  and  $\alpha_v$  of  $\sigma^{-1}$ ,  $v^{-1}$ ,  $\sigma$  and v, respectively. Since v fixes all residue classes (mod m), we have  $\alpha_{\sigma^{-1}} = \alpha_{\sigma}^{-1}$ , and therefore  $\alpha = \alpha_{v^{-1}}^{\alpha_{\sigma}} \cdot \alpha_v$ . The assertion follows since the translations and reflections generate a normal subgroup of the affine group of the rationals.  $\Box$
 
 **Lemma 3.3.** Let G be a subgroup of RCWA( $\mathbb{Z}$ ) which contains  $CT(\mathbb{Z})$ . Then any non-trivial normal subgroup  $N \subseteq G$  has an integral element  $\iota \neq 1$ .
 
@@ -205,9 +203,7 @@ In Keller [12] it is shown that  $\alpha$  has at most finitely many cycles of a
 
 In spite of this we can show that the permutation  $\alpha$  lies in  $CT(\mathbb{Z})$  by determining an explicit factorization into generators.
 
-The major obstacle we are confronted with when trying to obtain such a factorization is the fact that the multiplier and the divisor of  $\alpha$  are coprime, whereas the multiplier and the divisor of a class transposition are always the same. We even need to form a product of
-
-class transpositions in such a way that one prime divisor gets eliminated from the multiplier of the product, but appears in the denominators of *all* of its affine partial mappings.
+The major obstacle we are confronted with when trying to obtain such a factorization is the fact that the multiplier and the divisor of  $\alpha$  are coprime, whereas the multiplier and the divisor of a class transposition are always the same. We even need to form a product of class transpositions in such a way that one prime divisor gets eliminated from the multiplier of the product, but appears in the denominators of *all* of its affine partial mappings.
 
 As a first step towards a solution of the factorization problem, we hence attempt to determine some product of class transpositions which has coprime multiplier and divisor. We find that given an odd prime p, the permutation
 

@@ -293,9 +293,9 @@ $$+ (M_2 + G_2) \log(|\alpha_2|) - 2DG_1 h(\alpha_1) - 2DG_2 h(\alpha_2).$$
 
 $$P(X,Y) = \sum_{\sigma} \operatorname{sgn}(\sigma) \prod_{i=1}^{N} \Delta (b_2 r_{\sigma(i)} + b_1 s_{\sigma(i)}; k_{1,i}) \nu(T')^{k_{0,i}} \times \frac{\delta_{T'}(l_i; t_{\sigma(i)}, k_{0,i})}{k_{0,i}!} X^{l_i r_{\sigma(i)}} Y^{l_i s_{\sigma(i)}},$$
 
-where  $\sigma$  runs over all permutations  $\sigma \in \mathfrak{S}_N$  and where  $\operatorname{sgn}(\sigma)$  means the signature of the permutation  $\sigma$ . By expanding the determinant  $\Delta$ , we get
+where  $\sigma$  runs over all permutations  $\sigma \in \mathfrak{S}_N$  and where  $\operatorname{sgn}(\sigma)$  means the signature of the permutation  $\sigma$ . By expanding the determinant  $\Delta$ , we get $\Delta = P(\alpha_1, \alpha_2)$ . By multilinearity of determinant we can write for any  $\eta \in \mathbb{C}$ :
 
-<span id="page-10-0"></span> $\Delta = P(\alpha_1, \alpha_2)$ . By multilinearity of determinant we can write for any  $\eta \in \mathbb{C}$ :
+<span id="page-10-0"></span>
 
 $$P(z_1, z_2) = \det\left(\frac{(b_2 r_j + b_1 s_j - \eta)^{k_{1,i}}}{k_{1,i}!} \frac{\nu(T')^{k_{0,i}}}{k_{0,i}!} \delta_{T'}(l_i; t_j, k_{0,i}) z_1^{l_i r_j} z_2^{l_i s_j}\right).$$
 

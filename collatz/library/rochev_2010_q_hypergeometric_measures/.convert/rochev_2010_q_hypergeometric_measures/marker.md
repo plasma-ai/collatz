@@ -29,7 +29,7 @@ Let  $s_1, \ldots, s_m \in \mathbb{Z}_{>0}$ . Put
 
 $$S = s_1 + \ldots + s_m, \tag{1.2}$$
 
-$$M = \begin{cases} dS + 1/2 + \sqrt{d^2S^2 + 1/4}, & P(z) = p_d z^d, \ p_d \in \mathbb{Q}^*, \\ dS + 1 + \sqrt{dS(dS + 1)} & otherwise. \end{cases}$$
+$$M = \begin{cases} dS + 1/2 + \sqrt{d^2 S^2 + 1/4}, & P(z) = p_d z^d, \ p_d \in \mathbb{Q}^*, \\ dS + 1 + \sqrt{dS(dS + 1)} & otherwise. \end{cases}$$
 (1.3)
 
 Suppose that

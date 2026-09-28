@@ -156,7 +156,7 @@ where  $\rho_m := \mathbf{P}(S_m > 0)$ : then  $b_n \in R_2$ ,  $c_n \in R_1$  a
 
 $$\left(\frac{T_n}{b_n}, \frac{H_n}{c_n}\right) \Rightarrow Z, \qquad \mathbf{P}\left(Z \in (\mathrm{d}x, \,\mathrm{d}y)\right) = \frac{e^{-1/2x}}{\sqrt{2\pi} \, x^{3/2}} \mathbf{1}_{(x \ge 0)} \,\mathrm{d}x \cdot \delta_1(\mathrm{d}y), \qquad (2.4)$$
 
-where  $\delta_1(dy)$  denotes the Dirac measure at y=1.
+where  $\delta_1(\mathrm{d}y)$  denotes the Dirac measure at y=1.
 
 Thus the first ladder epoch  $T_1$  is attracted to the positive stable law of index 1/2, as for the simple random walk case:
 
@@ -754,9 +754,7 @@ and this convergence is uniform for  $x \in \mathbb{R}^+$ , as it can be easily 
 
 $$\sup_{n \ge n_0} \sup_{x \in \mathbb{R}^+} \mu_n ([0, 1 - \varepsilon] \times [x, x + \delta_0]) \le \frac{\eta}{2 \|\Psi\|_{\infty, T}}.$$
 
-Finally, observe that for fixed  $\delta_0$  the family of functions  $\{\Psi_{\delta_0}^x\}_{x\in\mathbb{R}^+}$  is equibounded and equicontinuous: since  $\mu_n \Rightarrow \mu$ , from a classical result [10, Cor. in §VIII.1] we have that the
-
-third term in the r.h.s. of (C.3) with  $\delta = \delta_0$  is vanishing as  $n \to \infty$  uniformly for  $x \in \mathbb{R}^+$ . Therefore we can assume that  $n_0$  has been chosen so large that
+Finally, observe that for fixed  $\delta_0$  the family of functions  $\{\Psi_{\delta_0}^x\}_{x\in\mathbb{R}^+}$  is equibounded and equicontinuous: since  $\mu_n \Rightarrow \mu$ , from a classical result [10, Cor. in §VIII.1] we have that the third term in the r.h.s. of (C.3) with  $\delta = \delta_0$  is vanishing as  $n \to \infty$  uniformly for  $x \in \mathbb{R}^+$ . Therefore we can assume that  $n_0$  has been chosen so large that
 
 $$\sup_{n \ge n_0} \sup_{x \in \mathbb{R}^+} \left| \int_{D_{1-\varepsilon}^{\infty}} \mathrm{d}\mu_n \, \Psi_{\delta_0}^x \, - \, \int_{D_{1-\varepsilon}^{\infty}} \mathrm{d}\mu \, \Psi_{\delta_0}^x \, \right| \, \le \, \frac{\eta}{4} \, .$$
 

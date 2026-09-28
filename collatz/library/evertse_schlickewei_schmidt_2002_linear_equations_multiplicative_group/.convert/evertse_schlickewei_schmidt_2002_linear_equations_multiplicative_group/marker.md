@@ -123,9 +123,7 @@ where c is a function depending on n and s only. So (1.7) again is of the same t
 
 $$(1.8) c(n,s) \le 2^{35n^4s}.$$
 
-Now suppose  $\Gamma$  is an arbitrary finitely generated subgroup of rank r of the multiplicative group  $F^*$  of a number field F of degree d. Taking for S the places in  $M_{\infty}(F)$  and those
-
-finite places whose associated prime ideal divides some of the generators of  $\Gamma$ , we see that  $\Gamma$  will be a subgroup of the group  $\Gamma(S)$  of S-units. However the rank s-1 of  $\Gamma(S)$  may be much larger than the rank r of the original group  $\Gamma$ . So in general, even for groups  $\Gamma \subset F^*$  the bound A'(n,r) we obtain with (1.2) will be much better than the bound of type (1.6) or (1.8) we get using the group  $\Gamma(S)$ . Another disadvantage of  $\Gamma(S)$  is the fact that  $s = |S| \geq d/2$ , d being the degree of F. Therefore the device of estimating  $A'(a_1, \ldots, a_n; \Gamma)$  by  $A'(a_1, \ldots, a_n; \Gamma(S))$  implicitly always introduces a dependence upon the degree of F in the bound.
+Now suppose  $\Gamma$  is an arbitrary finitely generated subgroup of rank r of the multiplicative group  $F^*$  of a number field F of degree d. Taking for S the places in  $M_{\infty}(F)$  and those finite places whose associated prime ideal divides some of the generators of  $\Gamma$ , we see that  $\Gamma$  will be a subgroup of the group  $\Gamma(S)$  of S-units. However the rank s-1 of  $\Gamma(S)$  may be much larger than the rank r of the original group  $\Gamma$ . So in general, even for groups  $\Gamma \subset F^*$  the bound A'(n,r) we obtain with (1.2) will be much better than the bound of type (1.6) or (1.8) we get using the group  $\Gamma(S)$ . Another disadvantage of  $\Gamma(S)$  is the fact that  $s = |S| \geq d/2$ , d being the degree of F. Therefore the device of estimating  $A'(a_1, \ldots, a_n; \Gamma)$  by  $A'(a_1, \ldots, a_n; \Gamma(S))$  implicitly always introduces a dependence upon the degree of F in the bound.
 
 Schlickewei [19] has estimated  $A'(a_1, \ldots, a_n; \Gamma)$  in terms of n, r and d. And here Schlickewei and Schmidt [24] have shown that
 
@@ -433,9 +431,7 @@ Taking the quotient of (4.7), (4.9) we see that  $(x/u, \ldots, x/u, x_{\ell+1}/
 (4.11) 
 $$b'x' + \sum_{i=\ell+1}^{n} a'_i x'_i = 1$$
 
-where b' = b u,  $a'_i = a_i u_i$   $(i = \ell + 1, ..., n)$ . By induction, and since  $n - \ell + 1 < n$ , (4.11) has not more than  $A(n - \ell + 1, r_2)$  non-degenerate solutions. Combining this with the
-
-bound  $A(\ell-1, r_1)$  for the number of solutions of (4.6), we see that (4.5) gives rise to not more than
+where b' = b u,  $a'_i = a_i u_i$   $(i = \ell + 1, ..., n)$ . By induction, and since  $n - \ell + 1 < n$ , (4.11) has not more than  $A(n - \ell + 1, r_2)$  non-degenerate solutions. Combining this with the bound  $A(\ell-1, r_1)$  for the number of solutions of (4.6), we see that (4.5) gives rise to not more than
 
 $$(4.12) A(\ell-1, r_1) A(n-\ell+1, r_2) \le A(n-1, r)$$
 
@@ -506,9 +502,7 @@ $$W(\ell)W(n-\ell) \le \exp((6\ell)^{3\ell})\exp((6(n-\ell))^{3(n-\ell)})$$
 
 arithmetic progressions.
 
-Taking into account all possible subsets I of  $\{1, \ldots, n\}$ , we infer that the set of solutions  $k \in \mathbb{Z}$  of (5.2) for which some subsum of the left-hand side of (5.2) vanishes is contained in the union of at most  $2^nW(n-1)$  arithmetic progressions. Recall from (5.4) that the
-
-set of  $k \in \mathbb{Z}$  with (5.2) for which no subsum of (5.2) vanishes is the union of at most A(n-1,1) arithmetic progressions. So altogether, by (5.1), (5.4), the set of solutions of (5.2) is the union of at most
+Taking into account all possible subsets I of  $\{1, \ldots, n\}$ , we infer that the set of solutions  $k \in \mathbb{Z}$  of (5.2) for which some subsum of the left-hand side of (5.2) vanishes is contained in the union of at most  $2^nW(n-1)$  arithmetic progressions. Recall from (5.4) that the set of  $k \in \mathbb{Z}$  with (5.2) for which no subsum of (5.2) vanishes is the union of at most A(n-1,1) arithmetic progressions. So altogether, by (5.1), (5.4), the set of solutions of (5.2) is the union of at most
 
 $$\exp((6(n-1))^{3(n-1)}2) + 2^n \exp((6(n-1))^{3(n-1)}) \le \exp((6n)^{3n}) = W(n)$$
 
@@ -657,9 +651,7 @@ For  $v \in M(F)$  put
 
 $$\alpha_{ijv} = \log ||a_{ij}||_v \quad (1 \le i \le r, \ 1 \le j \le n)$$
 
-where  $\mathbf{a}_i = (a_{i1}, \dots, a_{in})$ . Then by the product formula  $\sum_{v \in M(F)} \alpha_{ijv} = 0$   $(1 \le i \le r, 1 \le j \le n)$ . Let S be the subset of M(F) consisting of those v's such that  $\alpha_{ijv} \ne 0$  for
-
-some pair  $i, j \ (1 \le i \le r, \ 1 \le j \le n)$ . Then also  $\sum_{v \in S} \alpha_{ijv} = 0 \ (1 \le i \le r, \ 1 \le j \le n)$ . For  $\boldsymbol{\xi} \in \mathbb{R}^r$  put
+where  $\mathbf{a}_i = (a_{i1}, \dots, a_{in})$ . Then by the product formula  $\sum_{v \in M(F)} \alpha_{ijv} = 0$   $(1 \le i \le r, 1 \le j \le n)$ . Let S be the subset of M(F) consisting of those v's such that  $\alpha_{ijv} \ne 0$  for some pair  $i, j \ (1 \le i \le r, \ 1 \le j \le n)$ . Then also  $\sum_{v \in S} \alpha_{ijv} = 0 \ (1 \le i \le r, \ 1 \le j \le n)$ . For  $\boldsymbol{\xi} \in \mathbb{R}^r$  put
 
 (7.10) 
 $$g_{jv}(\boldsymbol{\xi}) = \sum_{i=1}^{r} \alpha_{ijv} \, \xi_i \quad (1 \le j \le n, \ v \in M(F));$$
@@ -1043,7 +1035,7 @@ We quote Lemma 4 of [25].
 
 $$(11.11) \psi(\boldsymbol{u} - \boldsymbol{v}) > \delta_0 > 0$$
 
-for  $u \neq v$  in U. Then the number of  $u \in U$  with
+for  $\mathbf{u} \neq \mathbf{v}$  in U. Then the number of  $\mathbf{u} \in U$  with
 
 $$(11.12) \psi(\boldsymbol{u}) \le C$$
 
@@ -1074,7 +1066,7 @@ such that for any  $x \in \Gamma$  with (11.9) there is an element  $b \in \Delt
 (11.18) 
 $$h_s(\boldsymbol{x} * \boldsymbol{b}^{-1}) < \frac{1}{2} q_0(n)^{-1}.$$
 
-Now let y be a small solution of (6.2), (6.3), i.e., a solution with  $h(x) \le 4n \log n$ .
+Now let y be a small solution of (6.2), (6.3), i.e., a solution with  $h(x) \leq 4n \log n$ .
 
 We choose  $\mathbf{b} \in \Delta$  satisfying (11.18). Combination of (6.3), (7.5), (7.6), (11.1), (11.18) yields
 

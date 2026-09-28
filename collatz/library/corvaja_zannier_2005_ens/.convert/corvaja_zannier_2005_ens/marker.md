@@ -90,9 +90,7 @@ Condition (i) on the "dominant term", which amounts to condition (2) in Theorem 
 
 See also [9] for this corollary and for the following general conjecture on integral points on subvarieties of  $\mathbf{A}^1 \times \mathbf{G}_m^n$ : let V be an irreducible subvariety of  $\mathbf{A}^1 \times \mathbf{G}_m^n$  with a Zariski-dense set of S-integral points, such that the projection  $\pi: V \to \mathbf{G}_m^n$  is finite. Then  $\pi(V)$  is an algebraic translate  $\mathbf{u}H$  and there exist an integer  $d \geqslant 1$  and a morphism  $\tau: H \to V$  such that  $\mathbf{u}[d] = \pi \circ \tau$ . (Here [d] denotes the dth power map.) The conjecture is true for  $\dim V = 1$  as may be shown, e.g. by Siegel's Theorem on integral points (see [9]); Theorem 1 quickly yields another solution of this case: one reduces to the integral solutions for an equation F(x,y) = 0, where x is an S-unit. Taking for f in Theorem 1 an expansion of y as a Puiseux series gives the conclusion. We leave the details to the interested reader.
 
-The corollary allows to prove easily the finiteness of solutions to diophantine equations such as  $y^2 = 1 + 2^m + 6^n$  (one takes either the infinite absolute value or the 2-adic one as the case
-
-may be); see also [4], especially the corollary therein, for this and more general equations. On the contrary, the apparently similar equation  $y^2 = 1 + 2^m + 3^n$  is not known to have only finitely many integer solutions; our method does not apply since the required growth conditions may be not verified; what can be deduced from the present corollary is that, for any possible infinite sequence (m, n, y) of integral solutions, the ratio  $m \log 2/n \log 3$  converges to 1.
+The corollary allows to prove easily the finiteness of solutions to diophantine equations such as  $y^2 = 1 + 2^m + 6^n$  (one takes either the infinite absolute value or the 2-adic one as the case may be); see also [4], especially the corollary therein, for this and more general equations. On the contrary, the apparently similar equation  $y^2 = 1 + 2^m + 3^n$  is not known to have only finitely many integer solutions; our method does not apply since the required growth conditions may be not verified; what can be deduced from the present corollary is that, for any possible infinite sequence (m, n, y) of integral solutions, the ratio  $m \log 2/n \log 3$  converges to 1.
 
 A situation of Theorem 1 which has been implicitly investigated in [6] is when  $f(\mathbf{x}_h) = 0$  for a sequence of S-unit points  $\mathbf{x}_h$ . Note that in this case conditions (1), (3) and (4) are automatically verified. We shall emphasize this relevant special case in Theorem 3 below. We remark that Masser's Theorem is quite relevant in Mahler's method for transcendence. In this respect we also remark that Mahler's method applied to our function f would yield, with the assumptions above, that f coincides with an algebraic function on the sequence  $\{\mathbf{x}_h\}$ . In this situation, both an application of Masser's Theorem or of Theorem 1 (as the case may be) give further sharper conclusions.
 
@@ -178,9 +176,7 @@ If  $\mathbf{z} = (z_1, \dots, z_r)$  we then have that  $z_1 \mathbf{v}_1 + \do
 
 To prove the full claim, take a vector  $\mathbf{v}^* \in V^*$  in the first orthant, having a maximum number of nonzero coordinates. We show that in fact all of its coordinates are positive. Assume the contrary and renumber coordinates to assume  $\mathbf{v}^* = (x_1, \dots, x_h, 0, \dots, 0)$ , where  $x_i > 0$  for  $i = 1, \dots, h$ . Define  $U \subset \mathbf{R}^{n-h}$  to be the image of  $V^*$  under the projection on the last n-h coordinates. Suppose that U has a nonzero vector  $\mathbf{u}$  in the first orthant of  $\mathbf{R}^{n-h}$  and let  $\mathbf{u}' \in V^*$  be a vector whose projection is  $\mathbf{u}$ . Then we see that, for small positive t, the vector  $\mathbf{v}^* + t\mathbf{u}' \in V^*$  has at least h+1 positive coordinates and lies in the first orthant, a contradiction with the maximality of t. Therefore t0 has no nonzero vectors in the first orthant. By the weak form of the claim, proved above, applied this time to t0, there exists a nonzero vector  $\mathbf{w} \in \mathbf{R}^{n-h}$ , in the first orthant, which is orthogonal to t0. Consider now the vector  $\mathbf{w}' \in \mathbf{R}^n$  whose first t0 coordinates are 0 and whose projection on the last t0 coordinates is t0. Then t1 is nonzero, lies in the first orthant and is orthogonal to t2, namely lies in t3, against the assumption.
 
-This contradiction therefore proves that  $\mathbf{v}^*$  has strictly positive coordinates. In particular, a whole neighborhood of  $\mathbf{v}^*$  in  $\mathbf{R}^n$  lies in the interior of the first orthant. Intersecting this
-
-neighborhood with  $V^*$ , we get a nonempty open subset of  $V^*$  contained in the interior of the first orthant. Since every nonempty open subset of a real vector space contains a basis of it, the claim finally follows.
+This contradiction therefore proves that  $\mathbf{v}^*$  has strictly positive coordinates. In particular, a whole neighborhood of  $\mathbf{v}^*$  in  $\mathbf{R}^n$  lies in the interior of the first orthant. Intersecting this neighborhood with  $V^*$ , we get a nonempty open subset of  $V^*$  contained in the interior of the first orthant. Since every nonempty open subset of a real vector space contains a basis of it, the claim finally follows.
 
 We can now apply the claim to the real vector space V spanned by  $\Lambda_H$ . Observe that V cannot contain any nonzero vector in the first orthant: in fact, assume the contrary, and let  $\mathbf{v}$  be such a vector. Renumbering coordinates, we may assume that  $\mathbf{v}$  has the first h coordinates equal to 0 and has the remaining coordinates strictly positive. The subspace of V consisting of vectors with vanishing first h coordinates is defined over  $\mathbf{Q}$ , whence its rational points are dense in it. Since  $\mathbf{v}$  lies in this space, there exists a rational nonzero vector in V contained in the first orthant. But then, by multiplying this vector by a suitable positive integer, we would obtain a nonzero vector in  $\Lambda_H$ , contained in the first orthant, against the present assumption.
 
@@ -232,9 +228,7 @@ Let  $F \in K[\![\mathbf{X}]\!]$  be a formal power series over the field K. We 
 
 We have the following simple criterion for this vanishing.
 
-PROPOSITION 2. – Let  $f(\mathbf{X}) = \sum_{\mathbf{i}} a_{\mathbf{i}} \mathbf{X}^{\mathbf{i}} \in K[\![\mathbf{X}]\!]$  and let H be a torus passing through 0. Suppose that the restriction of  $f(\mathbf{X})$  to  $\mathbf{u}H$  coincides with a polynomial (resp. vanishes). Then, for all but finitely many (resp. for all) classes C of equivalence of monomials, with respect to H,
-
-we have
+PROPOSITION 2. – Let  $f(\mathbf{X}) = \sum_{\mathbf{i}} a_{\mathbf{i}} \mathbf{X}^{\mathbf{i}} \in K[\![\mathbf{X}]\!]$  and let H be a torus passing through 0. Suppose that the restriction of  $f(\mathbf{X})$  to  $\mathbf{u}H$  coincides with a polynomial (resp. vanishes). Then, for all but finitely many (resp. for all) classes C of equivalence of monomials, with respect to H, we have
 
 $$\sum_{\mathbf{X}^{i} \in C} a_{i} \mathbf{u}^{i} = 0,$$
 
@@ -396,9 +390,7 @@ for large h.
 
 The theorem will then follow immediately by applying the following proposition (which may have some independent interest) to the power series  $q(\mathbf{X})$ .
 
-PROPOSITION 3. – Let  $f(\mathbf{X}) = \sum_{\mathbf{i}} a_{\mathbf{i}} \mathbf{X}^{\mathbf{i}}$  be a power series with algebraic coefficients in  $\mathbf{C}_{\nu}$  converging in a neighborhood of the origin in  $\mathbf{C}_{\nu}^n$ . Let S and  $\mathbf{x}_h = (x_{h1}, \dots, x_{hn})$   $(h = 1, 2, \dots)$ 
-
-be a sequence satisfying (1), (2) of Theorem 1. Assume that for every fixed positive B, we have
+PROPOSITION 3. – Let  $f(\mathbf{X}) = \sum_{\mathbf{i}} a_{\mathbf{i}} \mathbf{X}^{\mathbf{i}}$  be a power series with algebraic coefficients in  $\mathbf{C}_{\nu}$  converging in a neighborhood of the origin in  $\mathbf{C}_{\nu}^n$ . Let S and  $\mathbf{x}_h = (x_{h1}, \dots, x_{hn})$   $(h = 1, 2, \dots)$ be a sequence satisfying (1), (2) of Theorem 1. Assume that for every fixed positive B, we have
 
 $$|f(\mathbf{x}_h)|_{\nu} = O(||\mathbf{x}_h||_{\nu}^B).$$
 

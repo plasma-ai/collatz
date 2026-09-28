@@ -24,7 +24,7 @@ $$c > \operatorname{rad}(abc)^{1+\varepsilon}$$
 
 where rad(abc) denotes the radical of abc, that is the product of its distinct prime factors.
 
-The purpose of the present article is to highlight a possible relationship between the abc and Collatz conjectures. Apparently, no direct relationship is mentioned in the literature, despite a previous attempt[1](#page-1-0) by M. Kaneda briefly related at the end of [\[8\]](#page-15-0). Let us recall that the abc conjecture originates in the theory of elliptic curves, an active field of research in number theory far from the Collatz conjecture [\[13\]](#page-16-1).
+The purpose of the present article is to highlight a possible relationship between the abc and Collatz conjectures. Apparently, no direct relationship is mentioned in the literature, despite a previous attempt[^1] by M. Kaneda briefly related at the end of [\[8\]](#page-15-0). Let us recall that the abc conjecture originates in the theory of elliptic curves, an active field of research in number theory far from the Collatz conjecture [\[13\]](#page-16-1).
 
 Both conjectures are nevertheless connected to linear forms in logarithms and, thus, to Baker theorem [\[2\]](#page-15-1). This number theoretic result is central when studying the existence of non-trivial Collatz cycles [\[18,](#page-16-3) [19\]](#page-16-4) and has a clear relationship with numerous Diophantine equations linked to the abc conjecture, e.g., Fermat last theorem [\[7,](#page-15-2) [13,](#page-16-1) [21\]](#page-16-2). Let us also point out that the set of Wieferich primes (namely, primes p such that 2p−1−1 is a multiple of p 2 ) is another example of a topic that is somehow connected to both conjectures. On the one hand, the existence of infinitely many non-Wieferich primes, a question which is still open despite numerical evidence, is implied by the abc conjecture [\[17\]](#page-16-5). On the other hand, the set of Wieferich numbers, a natural extension of the aforementioned set of primes, is at the heart of a partial solution to several variants of the Collatz conjecture [\[6\]](#page-15-3). Specifically, the existence of sequences not leading to 1 is established in the so-called "qx+1" variants for q a Wieferich number, whereas the existence of sequences that diverge to infinity remains elusive for every odd q > 3.
 
@@ -42,8 +42,6 @@ In other words, it is stated that integers n whose parity vector
 $$(n \mod 2, \dots, T^{j-1}(n) \mod 2)$$
 
 has low binary entropy are unlikely to be found below a certain lower bound. This conjecture is known to hold true when 2q ≤ j and when q = j.
-
-<span id="page-1-0"></span><sup>1</sup> In fact, Kaneda tried to apply the n-conjecture, which is a generalization of abc with n terms, first introduced in [\[3\]](#page-15-4).
 
 Like the abc conjecture, LBH is derived from heuristic considerations and supported by empirical data. In fact, both are linked to a particular representation of positive integers, their prime factorization for abc and their parity sequence for LBH [\[15\]](#page-16-7). Those representations may be viewed as a kind of information whose entropy is measurable and can be translated into probabilistic terms, then enabling accurate predictions.
 
@@ -309,7 +307,7 @@ To conclude that statement 1 holds true, observe that k(j − k) ≤ j 2 2 .
 
 Let us point out that Theorem [4.1](#page-9-1) is of interest for two reasons. On the one hand, the effective bound [\(13\)](#page-9-2) in statement 1 fully agrees with the expected bound [\(5\)](#page-2-1) derived from Hypothesis [1.2](#page-1-2) (LBH) when setting C = 1. One may further verify that [\(13\)](#page-9-2) is slightly stronger than [\(5\)](#page-2-1) for C = 1. On the other hand, Theorem [4.1](#page-9-1) also provides a method based on the Collatz function for finding large µ-hits.
 
-In Theorem [4.1,](#page-9-1) statement 2 seems unlikely to occur, except maybe on rare occasions in view of the low density expectations regarding Hµ, so that statement 1 should hold true in most cases. This prediction is straightforward to verify for Collatz sequences of various lengths j by computing the j elements of N (j). In practice, we conducted a
+In Theorem [4.1,](#page-9-1) statement 2 seems unlikely to occur, except maybe on rare occasions in view of the low density expectations regarding Hµ, so that statement 1 should hold true in most cases. This prediction is straightforward to verify for Collatz sequences of various lengths j by computing the j elements of N (j). In practice, we conducted a systematic search for all j ≤ 5 000. Due to the large size of the numbers considered, we used trial division to obtain a partial factorization with a size limit of 10<sup>6</sup> on prime factors. Therefore, we possibly missed µ-hits involving powers of large primes, although the probability is low. For all 5 000 < j ≤ 30 000, we restricted the search to sequences for which equality holds in LBH with C ≥ 0 (see Figure [1\)](#page-3-0). Such a restriction should not affect the verification of statement 1, but we probably missed many µ-hits for which equality holds in LBH with C < 0.
 
 | j      | k      | digits | pow(A)                        | pow(B)                      | q     | g     | C      |
 |--------|--------|--------|-------------------------------|-----------------------------|-------|-------|--------|
@@ -340,8 +338,6 @@ In Theorem [4.1,](#page-9-1) statement 2 seems unlikely to occur, except maybe o
 | 28 107 | 27 795 | 13 351 | 74                            | 3<br>5                      | 1.001 | 0.721 | 0.066  |
 
 <span id="page-11-0"></span>Table 2: For µ-hits of the form 1, 3 <sup>k</sup>A, 2 <sup>j</sup>−kB related to Collatz, length j of the corresponding sequence and index k of its unique even term, number of digits of 2j−kB, prime powers in the factorization of A and B, quality q and gain g of the triple, value of C for which the equality holds in LBH on j iterations.
-
-systematic search for all j ≤ 5 000. Due to the large size of the numbers considered, we used trial division to obtain a partial factorization with a size limit of 10<sup>6</sup> on prime factors. Therefore, we possibly missed µ-hits involving powers of large primes, although the probability is low. For all 5 000 < j ≤ 30 000, we restricted the search to sequences for which equality holds in LBH with C ≥ 0 (see Figure [1\)](#page-3-0). Such a restriction should not affect the verification of statement 1, but we probably missed many µ-hits for which equality holds in LBH with C < 0.
 
 According to the computation results, inequality [\(13\)](#page-9-2) is always satisfied in this range. Unexpectedly, we found a number of cases where statements 1 and 2 hold together. These cases are linked to a number of µ-hits detailed in Table [2.](#page-11-0) Remarkably, the smallest triple referenced in this table is 1, 3 16 · 7, 2 3 · 11 · 23 · 53<sup>3</sup> , which is one of the abc-hit with the highest known quality (rank 22 by quality to date) discovered by A. Nitaj [\[1,](#page-15-6) [3,](#page-15-4) [12\]](#page-16-9). Moreover, bound [\(13\)](#page-9-2) is very sharp (by less than 1%) for the second µ-hit in Table [2.](#page-11-0)
 
@@ -385,9 +381,7 @@ without taking into account the divisibility of  $2^L - 1$  by the prime powers 
 
 $$g(1, 2^L - 1, 2^L) \ge 8.228...$$
 
-which is likely to be the actual gain of this triple whose second element has 14 793 digits. From this particular example, it is possible to generate thousands of large  $\mu$ -hits of the form  $(1, 2^{mL} - 1, 2^{mL})$  by choosing adequate values of m. E.g., when setting  $m = q^k$  with
-
-q an odd prime such that q − 1 divides L (that is, q ∈ {3, 5, 7, 11, 13, 19, 29, . . . , 24 571}), we expect the gain of the resulting triples to decrease very slowly as k increases, due to the fact that 2<sup>q</sup> <sup>k</sup><sup>L</sup> − 1 is divisible by 3<sup>4</sup> · 5 2 · 7 2 · 13<sup>2</sup> · 1 093<sup>2</sup> · 3 511<sup>2</sup> · q k , where q k can be replaced by q <sup>k</sup>+1 whenever 2<sup>L</sup> − 1 is not divisible by q 2 . The proof by induction on k is straightforward.
+which is likely to be the actual gain of this triple whose second element has 14 793 digits. From this particular example, it is possible to generate thousands of large  $\mu$ -hits of the form  $(1, 2^{mL} - 1, 2^{mL})$  by choosing adequate values of m. E.g., when setting  $m = q^k$  with q an odd prime such that q − 1 divides L (that is, q ∈ {3, 5, 7, 11, 13, 19, 29, . . . , 24 571}), we expect the gain of the resulting triples to decrease very slowly as k increases, due to the fact that 2<sup>q</sup> <sup>k</sup><sup>L</sup> − 1 is divisible by 3<sup>4</sup> · 5 2 · 7 2 · 13<sup>2</sup> · 1 093<sup>2</sup> · 3 511<sup>2</sup> · q k , where q k can be replaced by q <sup>k</sup>+1 whenever 2<sup>L</sup> − 1 is not divisible by q 2 . The proof by induction on k is straightforward.
 
 Regarding the question of whether there exist infinitely many µ-hits, we present a heuristic argument directly related to the Wieferich primes. The main point is that this set of primes is expected to be infinite although only two are known, according to simple statistical considerations [\[4\]](#page-15-7). Indeed, one expects the number of primes p below x having presumably a given property with probability 1/p to grow like log log x, when applying the prime number theorem. Such a reasoning, whose prediction can hardly be neglected, was named the "log log Philosophy" by Jean-Pierre Serre (see [\[14,](#page-16-12) p413]).
 
@@ -446,3 +440,5 @@ The author is grateful to Nik Lygeros for helpful comments.
 - <span id="page-16-2"></span>[21] M. Waldschmidt, Open Diophantine problems, Mosc. Math. J. 4 (2004), 245–305.
 
 Institut de Physique du Globe de Paris, Universite Paris Cit ´ e, France ´ E-mail: rozier@ipgp.fr
+
+[^1]: In fact, Kaneda tried to apply the n-conjecture, which is a generalization of abc with n terms, first introduced in [\[3\]](#page-15-4).

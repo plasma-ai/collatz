@@ -114,9 +114,7 @@ $$F(x) = \begin{cases} \frac{mx + r_j}{d} & \text{if } n \equiv j \pmod{d^u}, \ 
 
 in which  $0 < r_j < d^u$  is determined by  $mj + r_j \equiv 0 \pmod{d^u}$ , and  $0 \le s_j < d^{u-1}$  is determined by  $\frac{j}{d} + r_j \equiv 0 \pmod{d^{u-1}}$ . The second function G(x) is defined by G(x) = F(x) + 1.
 
-These functions fall outside Hasse's class because each is linear on residue classes  $n \pmod{d^u}$  for some  $u \geq 2$ , rather than linear on residue classes (mod d). However both these
-
-functions exhibit behavior qualitatively like functions in Hasse's class: There is a constant C such that
+These functions fall outside Hasse's class because each is linear on residue classes  $n \pmod{d^u}$  for some  $u \geq 2$ , rather than linear on residue classes (mod d). However both these functions exhibit behavior qualitatively like functions in Hasse's class: There is a constant C such that
 
 $$|F(n) - \frac{n}{d}| \le C$$
  if  $n \equiv 0 \pmod{d}$ .  
@@ -136,7 +134,7 @@ For the parameters (1, 1, 1, 1) they show all orbits are eventually constant or 
 
 For the parameters (1, 1, 1, -1), the work of Clark and Lewis (1995) showed all orbits are eventually periodic.
 
-For the parameters (1,1,-1,1) all solutions are eventually periodic, and there are five relatively prime cycles, the fixed points (1), (-1), the 4-cycles (2,-1,3,1), (-2,1,-3,1) and the 6-cycle (1,0,1,-1,0,-1).
+For the parameters (1, 1, -1, 1) all solutions are eventually periodic, and there are five relatively prime cycles, the fixed points (1), (-1), the 4-cycles (2, -1, 3, 1), (-2, 1, -3, 1) and the 6-cycle (1, 0, 1, -1, 0, -1).
 
 For the parameters (1, 1, -1, -1) all solutions are eventually periodic, and there are four relatively prime cycles, the fixpoints (1), (-1) and the 3-cycles (-1, 0, 1), (1, 0, -1).
 
@@ -164,15 +162,13 @@ This paper describes two recursive algorithms for computing 3x + 1-trees, starti
 
 Let  $n_k(a)$  count the number of integers n having  $T^{(k)}(n) = a$ . Then for any  $a \not\equiv 0 \pmod{3}$  and sufficiently large k,  $(1.299)^k \leq n_k(a) \leq (1.361)^k$ . Let  $\pi_k(a)$  count the number of  $|n| \leq x$  which eventually reach a under iteration by T. If  $a \not\equiv 0 \pmod{3}$  then  $\pi_a(x) > x^{.643}$  for all sufficiently large x. The extremal distribution of number of leaves in 3x + 1 trees with root a and depth k (under iteration of  $T^{-1}$ ) as a varies are computed for  $k \leq 30$ . The proofs are computer-intensive.
 
-7. David Applegate and Jeffrey C. Lagarias (1995b), Density Bounds for the 3x + 1 Problem II. Krasikov Inequalities, Math. Comp., **64** (1995), 427–438. (MR 95c:11025)
+7. David Applegate and Jeffrey C. Lagarias (1995b), Density Bounds for the 3x + 1 Problem II. Krasikov Inequalities, Math. Comp., **64** (1995). 427–438. (MR 95c:11025)
 
 Let  $\pi_a(x)$  count the number of  $|n| \leq x$  which eventually reach a under iteration by T. If  $a \not\equiv 0 \pmod 3$ , then  $\pi_a(x) > x^{.809}$  for all sufficiently large x. It is shown that the inequalities of Krasikov (1989) can be used to construct nonlinear programming problems which yield lower bounds for the exponent  $\gamma$  in  $\pi_a(x) > x^{\gamma}$ . The exponent above was derived by computer for such a nonlinear program having about 20000 variables.
 
 8. David Applegate and Jeffrey C. Lagarias (1995c), On the distribution of 3x + 1 trees, Experimental Mathematics 4 (1995), 101–117. (MR 97e:11033).
 
-The extremal distribution of the number of leaves in 3x + 1 trees with root a and
-
-depth k (under iteration of  $T^{-1}$ ) as a varies were computed for  $k \leq 30$  in Applegate and Lagarias (1995a). These data appear to have a much narrower spread around the mean value  $(\frac{4}{3})^k$  of leaves in a 3x+1 tree of depth k than is predicted by (repeated draws from) the branching process models of Lagarias and Weiss (1992). Rigorous asymptotic results are given for the branching process models.
+The extremal distribution of the number of leaves in 3x + 1 trees with root a and depth k (under iteration of  $T^{-1}$ ) as a varies were computed for  $k \leq 30$  in Applegate and Lagarias (1995a). These data appear to have a much narrower spread around the mean value  $(\frac{4}{3})^k$  of leaves in a 3x+1 tree of depth k than is predicted by (repeated draws from) the branching process models of Lagarias and Weiss (1992). Rigorous asymptotic results are given for the branching process models.
 
 The paper also derives formulas for the expected number of leaves in a 3x+1 tree of depth k whose root node is  $a \pmod{3^\ell}$ . A 3-adic limit is proved to exist almost everywhere as  $k \to \infty$ , the expected number of leaves being  $W_{\infty}(a) \left(\frac{4}{3}\right)^k$  where the function  $W_{\infty}: \mathbb{Z}_3^{\times} \to \mathbb{R}$  almost everywhere satisfies the 3-adic functional equation
 
@@ -192,9 +188,7 @@ This paper numerically studies the "MU" functions  $F_D(x)$  of Wiggin (1988) on
 
 This comment gives more information of the problem of Klamkin (1963) concerning iteration of the original Collatz function, which is a permutation of the positive integers. Adding to the comment of Shanks (1965), he notes there is a method which in principle can determine all the cycles of a given period p of this map. This method determines upper and lower bounds on the integers that can appear in such a cycle. By computer calculation he shows that aside from the known cycles of periods 1, 2, 5 and 12 on the nonnegative integers, there are no other cycles of period less than 200.
 
-He gives an example casting some doubt on the heuristic of Shanks (1965) concerning the possible lengths of periods. He shows that for the related permutation f(3n) = 4n + 3, f(3n + 1) = 2n, f(3n + 2) = 4n + 1, which should obey a similar heuristic, that
-
-it has a cycle of period 94 ( least term n = 140), and 94 is not a denominator of the continued fraction convergent to  $\log_2 3$ .
+He gives an example casting some doubt on the heuristic of Shanks (1965) concerning the possible lengths of periods. He shows that for the related permutation f(3n) = 4n + 3, f(3n + 1) = 2n, f(3n + 2) = 4n + 1, which should obey a similar heuristic, that it has a cycle of period 94 ( least term n = 140), and 94 is not a denominator of the continued fraction convergent to  $\log_2 3$ .
 
 Atkin presents a heuristic argument asserting that the Collatz permutation should only have a finite number of cycles, since the iterates grow "on average" at an exponential rate.
 
@@ -321,9 +315,7 @@ A 3-smooth representation of an integer n is a representation as a sum of distin
 
 26. Corrado Böhm and Giovanna Sontacchi (1978), On the existence of cycles of given length in integer sequences like  $x_{n+1} = x_n/2$  if  $x_n$  even, and  $x_{n+1} = 3x_n + 1$  otherwise, Atti Accad. Naz. Lincei Rend. Cl. Sci. Fis. Mat. Natur. **64** (1978), 260–264. (MR 83h:10030)
 
-The authors are primarily concerned with cycles of a generalization of the 3x + 1 function. They consider the recursion in which  $x_{n+1} = ax_n + b$ , if a given recursive predicate  $P(x_n)$  is true, and  $x_{n+1} = cx_n + d$  if the predicate  $P(x_n)$  false, where a, b, c, d and  $x_n$  are rational numbers. They observe that as a consequence of linearity alone there are at most  $2^k$  possible cycles of period k, corresponding to all possible sequences of "true" and "false" of length n. Furthermore one can effectively determine the  $2^n$  rationals that are the solutions to each of these equations and check if they give cycles. Thus in principle one can determine all cycles below any given finite bound. They observe that a rational
-
-number x in a cycle of the 3x + 1-function  $T(\cdot)$  of period n necessarily has the form
+The authors are primarily concerned with cycles of a generalization of the 3x + 1 function. They consider the recursion in which  $x_{n+1} = ax_n + b$ , if a given recursive predicate  $P(x_n)$  is true, and  $x_{n+1} = cx_n + d$  if the predicate  $P(x_n)$  false, where a, b, c, d and  $x_n$  are rational numbers. They observe that as a consequence of linearity alone there are at most  $2^k$  possible cycles of period k, corresponding to all possible sequences of "true" and "false" of length n. Furthermore one can effectively determine the  $2^n$  rationals that are the solutions to each of these equations and check if they give cycles. Thus in principle one can determine all cycles below any given finite bound. They observe that a rational number x in a cycle of the 3x + 1-function  $T(\cdot)$  of period n necessarily has the form
 
 $$x = \frac{\sum_{k=0}^{n-1} 3^{m-k-1} 2^{v_k}}{2^n - 3^m}$$
 
@@ -403,9 +395,7 @@ The author shows that for any m-cycle of the Collatz map on positive rationals, 
 
 37. Vasik Chvatal, David A. Klarner and Donald E. Knuth (1972) Selected combinatorial research problems, Stanford Computer Science Dept. Technical Report STAN-CS-72-292, June 1972, 31pages.
 
-This report contains thirty-seven research problems, the first 16 of which are due to Klarner, the next 9 to Chvatal, and the remaining 11 to Knuth. This list contains two problems about iterating affine maps. Problem 1 asks whether the set of all positive integers reachable from 1 using the maps  $x \mapsto 2x + 1$  and  $x \mapsto 3x + 1$  can be partitioned into a disjoint union of infinite arithmetic progressions. Problem 14 considers for nonnegative integers  $(m_1, ..., m_r)$  the set  $S = \langle m_1 x_1 + \cdots + m_r x_r : 1 \rangle$  which is the smallest set of natural numbers containing 1 and which is closed under the operation of adjoining  $m_1 x_1 + \cdots + m_r x_r$  whenever  $x_i$  are in the set. It states that Klarner has shown that S is a finite union of arithmetic progressions provided that (i)  $r \geq 2$ , (ii)
-
-the greatest common divisor  $(m_1, ..., m)r = 1$ , and, (iii) the greatest common divisor  $(m_1 + m_2 + \cdots + m_r, \prod_i m_i) = 1$ . It asks if the same conclusion holds if hypothesis (iii) is dropped.
+This report contains thirty-seven research problems, the first 16 of which are due to Klarner, the next 9 to Chvatal, and the remaining 11 to Knuth. This list contains two problems about iterating affine maps. Problem 1 asks whether the set of all positive integers reachable from 1 using the maps  $x \mapsto 2x + 1$  and  $x \mapsto 3x + 1$  can be partitioned into a disjoint union of infinite arithmetic progressions. Problem 14 considers for nonnegative integers  $(m_1, ..., m_r)$  the set  $S = \langle m_1 x_1 + \cdots + m_r x_r : 1 \rangle$  which is the smallest set of natural numbers containing 1 and which is closed under the operation of adjoining  $m_1 x_1 + \cdots + m_r x_r$  whenever  $x_i$  are in the set. It states that Klarner has shown that S is a finite union of arithmetic progressions provided that (i)  $r \geq 2$ , (ii) the greatest common divisor  $(m_1, ..., m)r = 1$ , and, (iii) the greatest common divisor  $(m_1 + m_2 + \cdots + m_r, \prod_i m_i) = 1$ . It asks if the same conclusion holds if hypothesis (iii) is dropped.
 
 Note. Problem 1 was solved in the affirmative in Coppersmith (1975). Problem 14 relates to the theory developed in Klarner and Rado (1974), and was solved affirmatively in Hoffman and Klarner (1978), (1979).
 
@@ -429,9 +419,7 @@ $$x_{n+1} = \lfloor \frac{x_n + y_n}{2} \rfloor$$
   
 $$y_{n+1} = y_n - x_n,$$
 
-where  $\lfloor . \rfloor$  is the floor function (greatest integer function). Let  $T(x,y) = (\lfloor \frac{x+y}{2} \rfloor, y-x)$  be a map of the plane, noting that  $T(x_n,y_n) = (x_{n+1},y_{n+1})$ . The function T is an invertible map of the plane, with inverse  $S = T^{-1}$  given by  $S(x,y) = (\lceil x - \frac{y}{2} \rceil, \lceil x + \frac{y}{2} \rceil)$ , using the ceiling function  $\lceil . \rceil$ . One obtains an associated linear map of the plane, by not imposing the floor function above., i.e.  $\tilde{T}(x,y) = (\frac{x+y}{2}, -x + y)$ . The map  $\tilde{T}$  is invertible, and for arbitrary real initial conditions  $(x_0,y_0)$  the full orbit  $\{\tilde{T}^{(k)}(x_0,y_0) : -\infty < k < \infty\}$  is
-
-bounded, with all points on it being confined to an invariant ellipse. The effect of the floor function is to perturb this linear dynamics. The authors focus on the question of whether all orbits having integer initial conditions  $(x_0, y_0)$  remain bounded; however they don't resolve this question. Note that integer initial conditions imply the full orbit is integral; then invertibility implies that bounded orbits of this type must be periodic.
+where  $\lfloor . \rfloor$  is the floor function (greatest integer function). Let  $T(x,y) = (\lfloor \frac{x+y}{2} \rfloor, y-x)$  be a map of the plane, noting that  $T(x_n,y_n) = (x_{n+1},y_{n+1})$ . The function T is an invertible map of the plane, with inverse  $S = T^{-1}$  given by  $S(x,y) = (\lceil x - \frac{y}{2} \rceil, \lceil x + \frac{y}{2} \rceil)$ , using the ceiling function  $\lceil . \rceil$ . One obtains an associated linear map of the plane, by not imposing the floor function above., i.e.  $\tilde{T}(x,y) = (\frac{x+y}{2}, -x + y)$ . The map  $\tilde{T}$  is invertible, and for arbitrary real initial conditions  $(x_0,y_0)$  the full orbit  $\{\tilde{T}^{(k)}(x_0,y_0) : -\infty < k < \infty\}$  is bounded, with all points on it being confined to an invariant ellipse. The effect of the floor function is to perturb this linear dynamics. The authors focus on the question of whether all orbits having integer initial conditions  $(x_0, y_0)$  remain bounded; however they don't resolve this question. Note that integer initial conditions imply the full orbit is integral; then invertibility implies that bounded orbits of this type must be periodic.
 
 The difference equation given above for integer initial conditions  $(x_0, y_0)$  can be transformed to a second order nonlinear recurrence by eliminating the variable  $x_n$ , obtaining.
 
@@ -475,9 +463,7 @@ FRACTRAN is a method of universal computation based on Conway's (1972) earlier a
 $$g(m) := \frac{p_r}{q_r} m$$
  if  $m \equiv r \pmod{N}$ ,  $0 \le r \le N - 1$ ,
 
-and each fraction  $\frac{p_r}{q_r}$  is positive with denominator  $q_r$  dividing gcd(N, r), so that the function takes positive integers as positive integers. If the input integer is of the form  $m = 2^n$ 
-
-then the FRACTRAN program is said to halt at the first value encountered which is again a power of 2, call it  $2^{f(n)}$ . The output f(n) = \* is undefined if the program never halts. A FRACTRAN program is regarded as computing the partial recursive function  $\{f(n): n \in \mathbb{Z}_{>0}\}$ . FRACTRAN programs can compute any partial recursive function. The paper gives a number of examples of FRACTRAN programs, e.g. for computing the decimal digits of  $\pi$ , and for computing the successive primes. The prime producing algorithm was described earlier in Guy (1983b).
+and each fraction  $\frac{p_r}{q_r}$  is positive with denominator  $q_r$  dividing gcd(N, r), so that the function takes positive integers as positive integers. If the input integer is of the form  $m = 2^n$ then the FRACTRAN program is said to halt at the first value encountered which is again a power of 2, call it  $2^{f(n)}$ . The output f(n) = \* is undefined if the program never halts. A FRACTRAN program is regarded as computing the partial recursive function  $\{f(n): n \in \mathbb{Z}_{>0}\}$ . FRACTRAN programs can compute any partial recursive function. The paper gives a number of examples of FRACTRAN programs, e.g. for computing the decimal digits of  $\pi$ , and for computing the successive primes. The prime producing algorithm was described earlier in Guy (1983b).
 
 Section 11 of the paper discusses generalizations of the 3x+1 problem encoded as FRAC-TRAN programs, including a fixed such function for which the halting problem is undecidable.
 
@@ -557,9 +543,7 @@ An additive function is a function with domain  $\mathbb{Z}^+$ , which satisfies
 
 55. Paul Erdős and R. L. Graham (1979), Old and new problems and results in combinatorial number theory: van der Waerden's theorem and related topics, Enseign. Math. 25 (1979), no. 3-4, 325–344. (MR 81f:10005)
 
-This list of many problems includes problems raised in Klarner and Rado (1974), Hoffman (1976), and Hoffman and Klarner (1978), (1979) on the smallest set of nonnegative integers
-
-obtained from a given set A under iteration of a finite set R of functions  $\rho(x_1,...,x_r) = m_0 + m_1 x_1 + \cdots + m_r x_r$ , with nonnegative integer  $m_i$  for  $i \geq 1$ . Denoting this set < R : A >, one can ask for the size and structure of this set. In the case of one variable functions  $R = \{a_1 x + b_1, ..., a_r x + b_r\}$  Erdős showed (see Klarner and Rado (1974)) that if  $\sum \frac{1}{a_i} < 1$ , then the set has density 0. The case when  $\sum \frac{1}{a_i} = 1$  is pointed to as a source of unresolved problems. Erdős had proposed as a prize problem: For  $R = \{2x + 1, 3x + 1, 6x + 1\}$  and  $A = \{1\}$  is the set < R : A > of positive density? This was answered in the negative by D. J. Crampin and A. J. W. Hilton (unpublished), as summarized in Klarner (1982) and Klarner (1988).
+This list of many problems includes problems raised in Klarner and Rado (1974), Hoffman (1976), and Hoffman and Klarner (1978), (1979) on the smallest set of nonnegative integers obtained from a given set A under iteration of a finite set R of functions  $\rho(x_1,...,x_r) = m_0 + m_1 x_1 + \cdots + m_r x_r$ , with nonnegative integer  $m_i$  for  $i \geq 1$ . Denoting this set < R : A >, one can ask for the size and structure of this set. In the case of one variable functions  $R = \{a_1 x + b_1, ..., a_r x + b_r\}$  Erdős showed (see Klarner and Rado (1974)) that if  $\sum \frac{1}{a_i} < 1$ , then the set has density 0. The case when  $\sum \frac{1}{a_i} = 1$  is pointed to as a source of unresolved problems. Erdős had proposed as a prize problem: For  $R = \{2x + 1, 3x + 1, 6x + 1\}$  and  $A = \{1\}$  is the set < R : A > of positive density? This was answered in the negative by D. J. Crampin and A. J. W. Hilton (unpublished), as summarized in Klarner (1982) and Klarner (1988).
 
  Paul Erdős and R. L. Graham (1980), Old and new problems and results in combinatorial number theory Monographie No. 28 de L'Enseignement Mathématique, Kundig: Geneva 1980.
 
@@ -575,9 +559,7 @@ This paper shows that the parity vector  $10^k$  is not the parity vector of any
 
  Marc R. Feix, Amador Muriel, Danilo Merlini, and Remiglio Tartini (1995), The (3x+1)/2 Problem: A Statistical Approach, in: Stochastic Processes, Physics and Geometry II, Locarno 1991. (Eds: S. Albeverio, U. Cattaneo, D. Merlini) World Scientific, 1995, pp. 289–300.
 
-This paper formulates heuristic stochastic models imitating various behaviors of the 3x + 1 function, and compares them to some data on the 3x + 1 function. In Sect. 2 it
-
-describes a random walk model imitating "average" behavior of forward iterates of the 3x+1 function. In Sect. 3 it examines trees of inverse iterates of this function, and predicts that the number of leaves at level k of the tree should grow approximately like  $A(\frac{4}{3})^k$  as  $k \to \infty$ . In Sect. 4 it describes computer methods for rapid testing of the 3x+1 Conjecture. In Sect. 5 it briefly considers related functions. In particular, it considers the 3x-1 function and the function
+This paper formulates heuristic stochastic models imitating various behaviors of the 3x + 1 function, and compares them to some data on the 3x + 1 function. In Sect. 2 it describes a random walk model imitating "average" behavior of forward iterates of the 3x+1 function. In Sect. 3 it examines trees of inverse iterates of this function, and predicts that the number of leaves at level k of the tree should grow approximately like  $A(\frac{4}{3})^k$  as  $k \to \infty$ . In Sect. 4 it describes computer methods for rapid testing of the 3x+1 Conjecture. In Sect. 5 it briefly considers related functions. In particular, it considers the 3x-1 function and the function
 
 $$\tilde{T}(x) = \begin{cases} \frac{x}{3} & \text{if } x \equiv 0 \pmod{3} \\ \frac{2x+1}{3} & \text{if } x \equiv 1 \pmod{3} \\ \frac{7x+1}{3} & \text{if } x \equiv 2 \pmod{3} \end{cases}.$$
 
@@ -616,9 +598,7 @@ in which  $\alpha, \beta > 0$ . It has three chapters and a conclusion. The firs
 
 $$h(x) = 1 + h(\frac{x-1}{\alpha}) + h(\frac{x-1}{\beta}).$$
 
-It determines the growth rates of h(x) and M(x) in many circumstances. We describe here results only for the case  $\min(\alpha,\beta) > 1$ . Let  $\gamma$  be the unique positive solution to  $\alpha^{-\gamma} + \beta^{-\gamma} = 1$ . It is shown that the function h(x) has order of magnitude  $x^{\gamma}$  while M(x) has order of magnitude  $x^{1+\frac{1}{\gamma}}$ . Theorem 2.3.2 states that  $\lim_{x\to\infty} h(x)x^{-\gamma}$  exists if and only if  $\lim_{x\to\infty} M(x)x^{-1-\frac{1}{\gamma}}$  exists. It is shown the limits always exist if  $\frac{\log\alpha}{\log\beta}$  is irrational, but in general do not exist when  $\frac{\log\alpha}{\log\beta}$  is rational. Chapter 3 obtains less precise growth rate information for a wide class of driving functions g(x). Some of the proofs use complex
-
-analysis and Tauberian theorems for Dirichlet series. The conclusion of the thesis states applications and open problems. One given application is to answer a question raised by Klarner, see Klarner and Rado (1974). Fredman shows that the set S of integers obtained starting from 1 and iterating the affine maps  $x \mapsto 2x + 1$ ,  $x \mapsto 3x + 1$  has density 0, and in fact the number of such integers below x is at most  $O(x^{\gamma})$  where  $2^{-\gamma} + 3^{-\gamma} = 1$ . (Here  $\gamma \approx 0.78788$ .) This result follows from an upper bound on growth of h(x) above when  $\alpha = 2, \beta = 3, g(n) = n$ . It uses the fact that the function h(x) has an interpretation as counting the number of elements  $\leq x$  in the multiset  $\tilde{S} := \bigcup_{j=0}^{\infty} S_j$  generated by initial element  $S_0 = \{1\}$  and inductively letting  $S_{j+1}$  being the image of  $S_j$  under iteration of the two affine maps  $x \mapsto \alpha x + 1$ ,  $x \mapsto \beta x + 1$  (counting elements in  $\tilde{S}$  with the multiplicity they occur).
+It determines the growth rates of h(x) and M(x) in many circumstances. We describe here results only for the case  $\min(\alpha,\beta) > 1$ . Let  $\gamma$  be the unique positive solution to  $\alpha^{-\gamma} + \beta^{-\gamma} = 1$ . It is shown that the function h(x) has order of magnitude  $x^{\gamma}$  while M(x) has order of magnitude  $x^{1+\frac{1}{\gamma}}$ . Theorem 2.3.2 states that  $\lim_{x\to\infty} h(x)x^{-\gamma}$  exists if and only if  $\lim_{x\to\infty} M(x)x^{-1-\frac{1}{\gamma}}$  exists. It is shown the limits always exist if  $\frac{\log\alpha}{\log\beta}$  is irrational, but in general do not exist when  $\frac{\log\alpha}{\log\beta}$  is rational. Chapter 3 obtains less precise growth rate information for a wide class of driving functions g(x). Some of the proofs use complex analysis and Tauberian theorems for Dirichlet series. The conclusion of the thesis states applications and open problems. One given application is to answer a question raised by Klarner, see Klarner and Rado (1974). Fredman shows that the set S of integers obtained starting from 1 and iterating the affine maps  $x \mapsto 2x + 1$ ,  $x \mapsto 3x + 1$  has density 0, and in fact the number of such integers below x is at most  $O(x^{\gamma})$  where  $2^{-\gamma} + 3^{-\gamma} = 1$ . (Here  $\gamma \approx 0.78788$ .) This result follows from an upper bound on growth of h(x) above when  $\alpha = 2, \beta = 3, g(n) = n$ . It uses the fact that the function h(x) has an interpretation as counting the number of elements  $\leq x$  in the multiset  $\tilde{S} := \bigcup_{j=0}^{\infty} S_j$  generated by initial element  $S_0 = \{1\}$  and inductively letting  $S_{j+1}$  being the image of  $S_j$  under iteration of the two affine maps  $x \mapsto \alpha x + 1$ ,  $x \mapsto \beta x + 1$  (counting elements in  $\tilde{S}$  with the multiplicity they occur).
 
 Note. This thesis also appeared as Stanford Computer Science Technical Report STAN-CS-72-296. Some results of this thesis were subsequently published in Fredman and Knuth (1974).
 
@@ -632,9 +612,7 @@ for various choices of  $\alpha, \beta, g(n)$ . They denote this  $M_{g\alpha\be
 
 $$H(x) = H(\frac{x-1}{\alpha}) + H(\frac{x-1}{\beta}).$$
 
-They note that H(x) and M(x) are related using the fact that a depth n node has weight  $w(\sigma_n) \leq x$  if and only if H(x) > n. Now consider the case  $\alpha, \beta > 1$ , and let  $\gamma$  be the unique positive solution to  $\alpha^{-\gamma} + \beta^{-\gamma} = 1$ . Lemma 4.1 shows that H(x) is on the order of  $x^{\gamma}$ , and M(x) is on the order of  $x^{1+\frac{1}{\gamma}}$ , so that one can write  $H(x) = c(x)x^{\gamma}$ ,  $M(x) = C(x)x^{1+\frac{1}{\gamma}}$ , where c(x) and C(x) are positive bounded functions. The asymptotic behaviors of H(x) and M(x) now depends on properties of the positive real number  $\frac{\log \alpha}{\log \beta}$ . Theorem 4.1 shows that when  $\frac{\log \alpha}{\beta}$  is rational, the function C(x) is usually an oscillatory function having no limiting value at  $\infty$ . Theorem 4.3 shows that when  $\frac{\log \alpha}{\beta}$  is irrational, C(x) has a positive limiting value as  $x \to \infty$  so that  $M(x) \sim Cx^{1+\frac{1}{\gamma}}$ . (Similar results hold for c(x); this was explicitly shown in Fredman (1972).) This paper also analyzes various cases where  $0 < \alpha, \beta < 1$  and the growth rate is polynomial. Some proofs use generating
-
-functions, others use complex analysis and Tauberian theorems. See also Pippenger (1993) for proofs of some results by more elementary methods.
+They note that H(x) and M(x) are related using the fact that a depth n node has weight  $w(\sigma_n) \leq x$  if and only if H(x) > n. Now consider the case  $\alpha, \beta > 1$ , and let  $\gamma$  be the unique positive solution to  $\alpha^{-\gamma} + \beta^{-\gamma} = 1$ . Lemma 4.1 shows that H(x) is on the order of  $x^{\gamma}$ , and M(x) is on the order of  $x^{1+\frac{1}{\gamma}}$ , so that one can write  $H(x) = c(x)x^{\gamma}$ ,  $M(x) = C(x)x^{1+\frac{1}{\gamma}}$ , where c(x) and C(x) are positive bounded functions. The asymptotic behaviors of H(x) and M(x) now depends on properties of the positive real number  $\frac{\log \alpha}{\log \beta}$ . Theorem 4.1 shows that when  $\frac{\log \alpha}{\beta}$  is rational, the function C(x) is usually an oscillatory function having no limiting value at  $\infty$ . Theorem 4.3 shows that when  $\frac{\log \alpha}{\beta}$  is irrational, C(x) has a positive limiting value as  $x \to \infty$  so that  $M(x) \sim Cx^{1+\frac{1}{\gamma}}$ . (Similar results hold for c(x); this was explicitly shown in Fredman (1972).) This paper also analyzes various cases where  $0 < \alpha, \beta < 1$  and the growth rate is polynomial. Some proofs use generating functions, others use complex analysis and Tauberian theorems. See also Pippenger (1993) for proofs of some results by more elementary methods.
 
 67. David Gale (1991), Mathematical Entertainments: More Mysteries, Mathematical Intelligencer 13, No. 3, (1991), 54–55.
 
@@ -674,9 +652,7 @@ This paper shows that infinitely many pairs of consecutive integers have equal (
 
 73. Wolfgang Gaschütz (1982), *Linear abgeschlossene Zahlenmengen I.* [Linearly closed number sets I.] J. Reine Angew. Math. **330** (1982), 143–158. (MR 83m:10095).
 
-This paper studies subsets S of  $\mathbb{Z}$  or  $\mathbb{N}$  closed under iteration of an affine map  $f(x_1,\dots,x_r)=w_0+w_1x_1+w_2x_2+\dots+w_rx_r$  with integer  $w_0,w_1,\dots,w_r$ . He shows for a general function one can reduce analysis to the case  $w_0=1$  and initial seed value 0. A polynomial  $f(x_1,\dots,x_r)\in\mathbb{N}[x_1,\dots,x_r]$  is controlled ("gebremst") if  $f(x_1,\dots,x_r)\preccurlyeq (x_1+\dots+x_r)f(x_1,\dots,x_r)+f(0,0,\dots,0)$ , where  $f\preccurlyeq g$  means each coefficient of f is no larger than the corresponding coefficient of g. It is m-controlled if  $f(0,0,\dots,0)\leq m$ . Let  $F_{r,m}$  denote the set of m-controlled polynomials in r variables, and let  $F_{r,m}(w_1,\dots,w_r)=\{f(w_1,\dots,w_r):f\in F_{r,m}\}$ . Theorem 4.1 asserts that for  $f:=1+w_1x_1+\dots+w_rx_r$  the smallest set containing 0 and closed under iteration of f is  $F_{r,1}(w_1,w_2,\dots,w_r)$ . He also
-
-shows that if the greatest common divisor of (w1, ..., w<sup>r</sup> ) = 1 then (i) if w<sup>i</sup> are nonnegative then Fr,m(w1, .., w<sup>r</sup> ) = N for all large enough m; (ii) if some w<sup>i</sup> is negative and some other w<sup>i</sup> nonzero then for Fr,m(w1, .., wr) = Z for large enough m. He applies these results to obtain a characterization of those functions of two variables f(x1, x2) = w<sup>0</sup> +w1x<sup>1</sup> +w2x<sup>2</sup> such that the smallest set of integers containing 0 and closed under its action consists of all nonnegative integers N. They are exactly those functions with w<sup>0</sup> = 1, w1, w<sup>2</sup> ≥ 0, with greatest common divisor (w1, w2) = 1, having the extra property that iteration (mod w1w2) visits all residue classes (mod w1w2). He also obtains a criterion for the smallest set to be Z. He notes that similar results were obtained earlier by Hoffman and Klarner (1978), (1979).
+This paper studies subsets S of  $\mathbb{Z}$  or  $\mathbb{N}$  closed under iteration of an affine map  $f(x_1,\dots,x_r)=w_0+w_1x_1+w_2x_2+\dots+w_rx_r$  with integer  $w_0,w_1,\dots,w_r$ . He shows for a general function one can reduce analysis to the case  $w_0=1$  and initial seed value 0. A polynomial  $f(x_1,\dots,x_r)\in\mathbb{N}[x_1,\dots,x_r]$  is controlled ("gebremst") if  $f(x_1,\dots,x_r)\preccurlyeq (x_1+\dots+x_r)f(x_1,\dots,x_r)+f(0,0,\dots,0)$ , where  $f\preccurlyeq g$  means each coefficient of f is no larger than the corresponding coefficient of g. It is m-controlled if  $f(0,0,\dots,0)\leq m$ . Let  $F_{r,m}$  denote the set of m-controlled polynomials in r variables, and let  $F_{r,m}(w_1,\dots,w_r)=\{f(w_1,\dots,w_r):f\in F_{r,m}\}$ . Theorem 4.1 asserts that for  $f:=1+w_1x_1+\dots+w_rx_r$  the smallest set containing 0 and closed under iteration of f is  $F_{r,1}(w_1,w_2,\dots,w_r)$ . He also shows that if the greatest common divisor of (w1, ..., w<sup>r</sup> ) = 1 then (i) if w<sup>i</sup> are nonnegative then Fr,m(w1, .., w<sup>r</sup> ) = N for all large enough m; (ii) if some w<sup>i</sup> is negative and some other w<sup>i</sup> nonzero then for Fr,m(w1, .., wr) = Z for large enough m. He applies these results to obtain a characterization of those functions of two variables f(x1, x2) = w<sup>0</sup> +w1x<sup>1</sup> +w2x<sup>2</sup> such that the smallest set of integers containing 0 and closed under its action consists of all nonnegative integers N. They are exactly those functions with w<sup>0</sup> = 1, w1, w<sup>2</sup> ≥ 0, with greatest common divisor (w1, w2) = 1, having the extra property that iteration (mod w1w2) visits all residue classes (mod w1w2). He also obtains a criterion for the smallest set to be Z. He notes that similar results were obtained earlier by Hoffman and Klarner (1978), (1979).
 
 Note. This study was motivated by the author's earlier work on single-word criteria for subgroups of abelian groups: W. Gasch¨utz, Untergruppenkriterien f¨ur abelsche Gruppen, Math. Z. 146 (1976), 89–99.
 
@@ -718,7 +694,7 @@ where they have a choice if  $n_i$  is odd. The winner is the player who moves t
 
 The paper presents "optimal" upper bounds for the size of a minimal element in a rational cycle of length k for the 3x+1 function. These estimates improve on Eliahou (1993) but currently do not lead to a better linear bound for nontrivial cycle length than the value 17,087,915 obtained by Eliahou. They show that if the 3x+1 Conjecture is verified for  $1 \le n \le 212,366,032,807,211$ , which is about  $2.1 \times 10^{14}$ , then the lower bound on cycle length jumps to 102,225,496.
 
-[The 3x+1 conjecture now verified up to  $1.9 \times 10^{17}$  by E. Roosendaal, see the comment on Oliveira e Silva (1999).]
+[The 3x+1 conjecture now verified up to  $1.9\times10^{17}$  by E. Roosendaal, see the comment on Oliveira e Silva (1999).]
 
 81. Gisbert Hasenjager (1990), Hasse's Syracuse-Problem und die Rolle der Basen, in: Mathesis rationis. Festschrift für Heinrich Schepers, (A. Heinekamp, W. Lenzen, M. Schneider, Eds.) Nodus Publications: Münster 1990 (ISBN 3-89323-229-X), 329-336.
 
@@ -803,9 +779,7 @@ The main result of the paper is that there exists an OLOA L with modulus m=396 w
 
 This interesting paper describes how to do arithmetic in certain symbolic logical systems developed by G. Spencer Brown, Laws of Form, George Unwin & Brown: London 1969. Spencer-Brown's formal system starts from a primitive notion of the additive void 0 and the multiplicative void 1, and uses division of space by boundaries to create numbers, which are defined using certain transformation rules defining equivalent expressions. Kauffman argues that these rules give operations more primitive than addition and multiplication. He develops a formal natural number arithmetic in this context, specifying replacement rules for rearrangements of symbolic expressions, and gives a proof of consistency of value (Theorem, p. 27).
 
-In Appendix A he presents a second symbolic system, called *string arithmetic*. He discusses the 3x + 1 problem in this context. This system has three kinds of symbols  $*, \langle, \rangle$ , where in representing integers the angles occur only in matching pairs. The integer N is represented in unary as a string of N asterisks. This integer has alternate expressions, in which the angles encode multiplication by 2. Addition is given by concatenation of expressions. The transformation rules between equivalent expressions are, if W is any
-
-string of symbols
+In Appendix A he presents a second symbolic system, called *string arithmetic*. He discusses the 3x + 1 problem in this context. This system has three kinds of symbols  $*, \langle, \rangle$ , where in representing integers the angles occur only in matching pairs. The integer N is represented in unary as a string of N asterisks. This integer has alternate expressions, in which the angles encode multiplication by 2. Addition is given by concatenation of expressions. The transformation rules between equivalent expressions are, if W is any string of symbols
 
 $$\begin{array}{ccc}
 ** & \longleftrightarrow & \langle * \rangle \\
@@ -894,9 +868,7 @@ This paper studies sets of integers T that are closed under the iteration of cer
 
 $$\gamma_m(x,y) := mx + my + 1.$$
 
-Let  $\langle \gamma_m : 0 \rangle$  denote the set generated starting from the element  $\{0\}$ . using iteration of this function, which may have a complicated structure. They set  $G^{(1)} = \langle \gamma_m : 0 \rangle$  and consider the hierarchy of sumsets  $G^{(k+1)} = G^{(1)} + G^{(k)}$ . One finds that  $G^{(2k)} = \{0\} \cup \left(\bigcup_{i=1}^{2k} (mG^{(2i)} + i)\right)$ . They introduce the affine linear functions  $\mu_i(x) = mx + i$ , and prove that  $M^{(2k)} := \langle \mu_{k+1}, \mu_{k+2}, \cdots, \mu_{2k} : \{0, 1, ..., 2k\} \rangle$  has  $M^{(2k)} \subseteq G^{(2k)}$ . They deduce
-
-that  $M^{(2m-2)} = \mathbb{N}$  and hence in Theorem 1 that  $G^{(2k)} = \mathbb{N}$  for all  $k \geq m-1$ . They deduce from this that  $\langle \gamma_m : 0 \rangle$  is an m-recognizable set in the sense of Klarner (1988). They assert that for all m that the sets  $G^{(1)}$  and  $G^{(2k)}$  all have positive limiting natural densities. They carry this out for the case m = 5, and find that  $(G^{(1)}, G^{(2)}, G^{(4)}, G^{(6)}, G^{(8)})$  have natural densities  $(\frac{1}{40}, \frac{1}{8}, \frac{1}{2}, \frac{7}{8}, 1)$ , respectively. They then derive a finite automaton for generating the set  $\langle \gamma_5 : 0 \rangle$ .
+Let  $\langle \gamma_m : 0 \rangle$  denote the set generated starting from the element  $\{0\}$ . using iteration of this function, which may have a complicated structure. They set  $G^{(1)} = \langle \gamma_m : 0 \rangle$  and consider the hierarchy of sumsets  $G^{(k+1)} = G^{(1)} + G^{(k)}$ . One finds that  $G^{(2k)} = \{0\} \cup \left(\bigcup_{i=1}^{2k} (mG^{(2i)} + i)\right)$ . They introduce the affine linear functions  $\mu_i(x) = mx + i$ , and prove that  $M^{(2k)} := \langle \mu_{k+1}, \mu_{k+2}, \cdots, \mu_{2k} : \{0, 1, ..., 2k\} \rangle$  has  $M^{(2k)} \subseteq G^{(2k)}$ . They deduce that  $M^{(2m-2)} = \mathbb{N}$  and hence in Theorem 1 that  $G^{(2k)} = \mathbb{N}$  for all  $k \geq m-1$ . They deduce from this that  $\langle \gamma_m : 0 \rangle$  is an m-recognizable set in the sense of Klarner (1988). They assert that for all m that the sets  $G^{(1)}$  and  $G^{(2k)}$  all have positive limiting natural densities. They carry this out for the case m = 5, and find that  $(G^{(1)}, G^{(2)}, G^{(4)}, G^{(6)}, G^{(8)})$  have natural densities  $(\frac{1}{40}, \frac{1}{8}, \frac{1}{2}, \frac{7}{8}, 1)$ , respectively. They then derive a finite automaton for generating the set  $\langle \gamma_5 : 0 \rangle$ .
 
 100. David A. Klarner and Richard Rado (1973), Linear combinations of sets of consecutive integers, American Math. Monthly 80 (1973), No. 9, 985–989. (MR 48 #8378)
 
@@ -934,9 +906,7 @@ The author states the oft-discovered fact that  $T^{(k)}(2^kn-1)=3^kn-1$  and de
 
 107. Jeffrey C. Lagarias (1985), The 3x + 1 problem and its generalizations, Amer. Math. Monthly **92** (1985), 3–23. (MR 86i:11043).
 
-This paper is a survey with extensive bibliography of known results on 3x+1 problem
-
-and related problems up to 1984. It also contains improvements of previous results and some new results, including in particular Theorems D, E, F, L and M.
+This paper is a survey with extensive bibliography of known results on 3x+1 problem and related problems up to 1984. It also contains improvements of previous results and some new results, including in particular Theorems D, E, F, L and M.
 
 Theorem O has several misprints. The method of Conway (1972) gives, for any partial recursive function f, a periodic piecewise linear function g, with the property: iterating g with the starting value  $2^n$  will never be a power of 2 if f(n) is undefined, and will eventually reach a power of 2 if f(n) is defined, and the first such power of 2 will be  $2^{f(n)}$ . Thus, in parts (ii) and (iii) of Theorem O, occurrences of n must be replaced by  $2^n$ . On page 15, the thirteenth partial quotient of  $\log_2(3)$  should be  $q_{13} = 190537$ .
 
@@ -958,9 +928,7 @@ The examples above were the largest values of  $\gamma$  for 3x + 1 iterates kno
 
 110. Jeffrey C. Lagarias, Horacio A. Porta and Kenneth B. Stolarsky (1993), Asymmetric Tent Map Expansions I. Eventually Periodic Points, J. London Math. Soc., 47 (1993), 542– 556. (MR 94h:58139).
 
-This paper studies the set of eventually periodic points  $Per(T_{\alpha})$  of the asymmet-
-
-ric tent map
+This paper studies the set of eventually periodic points  $Per(T_{\alpha})$  of the asymmetric tent map
 
 $$T_{\alpha}(x) = \begin{cases} \alpha x & \text{if } 0 < x \le \frac{1}{\alpha} \\ \frac{\alpha}{\alpha - 1} (1 - x) & \text{if } \frac{1}{\alpha} \le x < 1 \end{cases},$$
 
@@ -991,7 +959,7 @@ This paper describes methods for computing 3x + 1 function iterates, and gives r
 
 [This bound for verifying the 3x + 1 conjecure is now superseded by that of Oliveira e Silva (1999).]
 
-114. George M. Leigh (1986), A Markov process underlying the generalized Syracuse algorithm, Acta Arithmetica **46** (1986), 125–143. (MR 87i:11099)
+114. George M. Leigh (1986), A Markov process underlying the generalized Syracuse algorithm, Acta Arithmetica 46 (1986), 125–143. (MR 87i:11099)
 
 This paper considers mappings  $T(x) = \frac{m_i x - r_i}{d}$  if  $x \equiv i \pmod{d}$ , where all  $r_i \equiv i m_i \pmod{d}$ . This work is motivated by earlier work of Matthews and Watts (1984), (1985), and introduces significant new ideas.
 
@@ -1019,9 +987,7 @@ The paper considers the Collatz problem, giving no prior history or references. 
 
 117. Kurt Mahler (1968), *An unsolved problem on the powers of* 3/2, J. Australian Math. Soc. **8** (1968), 313–321. (MR 37 #2694).
 
-A Z-number is a real number  $\xi$  such that  $0 \leq (\frac{3}{2})^k \xi \leq \frac{1}{2}$  holds for all  $k \geq 1$ , where x denotes the fractional part of x. Do Z-numbers exist? The Z-number problem was originally proposed by Prof. Saburo Uchiyama (Tsukuba Univ.) according to S. Ando (personal communication), and was motivated by a connection with the function g(k) in Waring's problem, for which see G. H. Hardy and E. M. Wright, An Introduction
-
-to the Theory of Numbers (4-th edition), Oxford Univ. Press 1960, Theorem 393 ff. and Stemmler (1964).
+A Z-number is a real number  $\xi$  such that  $0 \leq (\frac{3}{2})^k \xi \leq \frac{1}{2}$  holds for all  $k \geq 1$ , where x denotes the fractional part of x. Do Z-numbers exist? The Z-number problem was originally proposed by Prof. Saburo Uchiyama (Tsukuba Univ.) according to S. Ando (personal communication), and was motivated by a connection with the function g(k) in Waring's problem, for which see G. H. Hardy and E. M. Wright, An Introduction to the Theory of Numbers (4-th edition), Oxford Univ. Press 1960, Theorem 393 ff. and Stemmler (1964).
 
 Mahler shows that existence of Z-numbers relates to a question concerning the iteration of the function
 
@@ -1142,7 +1108,7 @@ This paper presents basic results on 3x+1 problem, with some overlap of Lagarias
 
 Let  $\alpha = \sum_{j=0}^{\infty} a_{0,j} 2^j$  be a 2-adic integer, and let  $T^{(k)}(\alpha) = \sum_{j=0}^{\infty} a_{k,j} 2^j$  denote its k-th iterate. Müller studies the functions  $Q_j : \mathbb{Z}_2 \to \mathbb{Z}_2$  defined by  $Q_j(\alpha) = \sum_{k=0}^{\infty} a_{kj} 2^k$ . He proves that each function  $Q_j$  is continuous and nowhere differentiable. He proves that the function  $f : \mathbb{Z}_2 \to \mathbb{Q}_2$  given by  $f = \sum_{j=1}^N A_j Q_j(\alpha)$  with constants  $A_j \in \mathbb{Q}_2$  is differentiable at a point  $\alpha$  with  $T^{(k)}(\alpha) = 0$  for some  $k \geq 0$  if and only if  $2A_0 + A_1 = 0$  and  $A_2 = A_3 = \ldots = A_N = 0$ .
 
-133. Władysław Narkiewicz (1980), A note on a paper of H. Gupta concerning powers of 2 and 3, Univ. Beograd. Publ. Elecktrotech. Fak. Ser. Mat. Fiz. No 678-715 (1980), 173-174.
+133. Władysław Narkiewicz (1980), A note on a paper of H. Gupta concerning powers of 2 and 3, Univ. Beograd. Publ. Elecktrotech. Fak. Ser. Mat. Fiz. No **678-715** (1980), 173-174.
 
 Erdös raised the question: "Does there exist an integer  $m \neq 0, 2, 8$  such that  $2^m$  is a sum of distinct integral powers of 3?" This was motivated by work of Gupta [Univ. Beograd. Publ. Elecktrotech. Fak. Ser. Mat. Fiz. Nos. **602–633** (1980), 151–158]. who checked numerically that the only solutions were m = 0, 2 and 8, for  $m \leq 4734$ . This paper shows that if N(T) denotes the number of such  $m \leq T$  then  $N(T) \leq 1.62T^{\theta}$  where  $\theta = \frac{\log 2}{\log 3}$ .
 
@@ -1186,7 +1152,7 @@ The paper also investigates the numbers M(N,n) of parity-sequences of length N w
 
 Note: The method of the authors for getting a lower bound on the length of non-trivial cycles is similar in spirit to earlier methods, cf. Eliahou (1993) and Halbeisen and Hüngerbuhler (1997). Later computations of the authors show that if one can take  $D = 2^{61} + 1 \approx 2.306 \times 10^{18}$ , then one may conclude there are no nontrivial cycles containing less than n = 6,586,818,670 odd integers. The calculations of T. Olivera e Silva, as of 2008, have verified the 3x + 1 conjecture to  $19 \times 2^{58} \approx 5.476 \times 10^{18}$ , so this improved cycle bound result is now unconditional.
 
-138. Clifford A. Pickover (1989), Hailstone 3n + 1 Number graphs, J. Recreational Math. **21** (1989), 120–123.
+138. Clifford A. Pickover (1989), Hailstone 3n + 1 Number graphs, J. Recreational Math. 21 (1989), 120–123.
 
 This paper gives two-dimensional graphical plots of 3x + 1 function iterates revealing "several patterns and a diffuse background of chaotically-positioned dots."
 
@@ -1238,9 +1204,7 @@ English Abstract: "The paper analyses the structure presented in the problem "3x
 
 Raymond Queneau (1903-1976) was a French poet and novelist, and a founding member in 1960 of the French mathematical-literary group Oulipo (Ouvroir de littérature potentielle). He was a member of the mathematical society of France from 1948 on, and published in 1972 a mathematical paper in additive number theory. His final essay in 1976 was titled: "Les fondaments de la littérature d'après David Hilbert" (La Bibliothèque Oulipienne, No. 3); it set out an axiomatic foundation of literature in imitiation of Hilbert's Foundations of Geometry, replacing "points", "straight line", and "plane" with "word", "sentence" and "paragraph", respectively, in some of Hilbert's axioms. [English translation: The Foundations of Literature (after David Hilbert), in: R. Queneau, I. Calvino, P. Fournel, J. Jouet, C. Berge and H. Mathews, Oulipo Laboratory, Texts from the Bibliothèque Oulipienne, Atlas Press: Bath 1995.] He deduces from his axioms: "THEOREM 7. Between two words of a sentence there exists an infinity of other words." To explain this result, he posits the existence of "imaginary words."
 
-This short note is a comment on a preceding article by A. Taverna, Arnaut Daniel et la Spirale, Subsidia Pataphysica, No. 1 (1969), 73–78. Arnaut Daniel was a 12-th century
-
-troubadour who composed poems in Occitan having a particular rhyming pattern, called a sestina. Dante admired him and honored him in several works, including the *Divine Comedy*, where Daniel is depicted as doing penance in Purgatory in *Purgatorio*. The rhyming pattern of the sestina had six sextets with rhyme pattern involving a cyclic permutation of order 6, followed by a triplet. The work of Taverna observes that this cyclic permutation can be represented using a spiral pattern.
+This short note is a comment on a preceding article by A. Taverna, Arnaut Daniel et la Spirale, Subsidia Pataphysica, No. 1 (1969), 73–78. Arnaut Daniel was a 12-th century troubadour who composed poems in Occitan having a particular rhyming pattern, called a sestina. Dante admired him and honored him in several works, including the *Divine Comedy*, where Daniel is depicted as doing penance in Purgatory in *Purgatorio*. The rhyming pattern of the sestina had six sextets with rhyme pattern involving a cyclic permutation of order 6, followed by a triplet. The work of Taverna observes that this cyclic permutation can be represented using a spiral pattern.
 
 Queneau considers the "spiral permutation" on numbers  $\{1, 2, ..., n\}$  which which takes 2p to p and 2p+1 to n-p. He raises the question: For which n is a similar spiral permutations in the symmetric group  $S_n$  a cyclic permutation? Call these allowable n. The example of the sestina is the case n=6; this pattern he terms the sextine. He says it is easy to show that numbers of the form n=2xy+x+y, with  $x,y\geq 1$ , are not allowable numbers; this excludes n=4,7,10 etc. He states that the following 31 integers  $n\leq 100$  are allowable: n=1,2,3,5,6,9,11,14,18,23,26,29,30,33,35,39,41,50,51,53,65,69,74,81,83,86,89,90,95,98,99.
 
@@ -1300,9 +1264,7 @@ restricted to the domain {1, 2, ..., n}.
 
 Roubaud summarizes the work of Bringer (1969) giving restrictions on admissible n. She observed p = 2n+1 must be prime and that 2 is a primitive root of p is a sufficient condition for admissibility. He advances the conjectures that the complete set of admissible n are those with p = 2n+ 1 a prime, such that either ordp(2) = 2n, so that 2 is a primitive root, or else ordp(2) = n. (This conjecture later turned out to require a correction; namely, to allow those n with ordp(2) = n only when n ≡ 3(mod 4).)
 
-Roubaud suggests various generalizations of the problem. Bringer(1969) had studied the
-
-inverse permutation to  $\delta_n$ , given by
+Roubaud suggests various generalizations of the problem. Bringer(1969) had studied the inverse permutation to  $\delta_n$ , given by
 
 $$d_n(x) := \begin{cases} 2x & \text{if } 1 \le x \le \frac{n}{2} \\ 2n + 1 - 2x & \text{if } \frac{n}{2} < x \le n \end{cases}$$
 
@@ -1424,7 +1386,7 @@ The author states that he invented the 3x + 1 problem in 1952. He derives basic 
 
 *Note.* The mathematical community generally credits L. Collatz as being the first to propose the (3x + 1)-problem, see Collatz (1986), and the comment of Shanks (1965). This would be an independent discovery of the problem.
 
-167. Bryan Thwaites (1996), *Two Conjectures, or how to win £ 1000*, Math. Gazette **80** (1996), 35–36.
+167. Bryan Thwaites (1996), *Two Conjectures, or how to win* £ 1000, Math. Gazette **80** (1996), 35–36.
 
 One of the two conjectures is the 3x + 1-problem, for which the author offers the stated reward.
 
@@ -1485,9 +1447,7 @@ These functions also interpolate  $\phi(x)$  at odd integers, i.e.  $\phi(2n+1) 
 
 172. Toshio Urata and Hisao Kajita (1998), Collatz Problem III, (Japanese), Epsilon (The Bulletin of the Society of Mathematics Education of Aichi Univ. of Education) [Aichi Kyoiku Daigaku Sugaku Kyoiku Gakkai shi] 40 (1998), 57–65.
 
-The authors study the speeded-up Collatz function  $\phi(x) = \frac{3x+1}{2^e}$  which takes odd integers to odd integers. They describe the infinite number of preimages of a given x as  $\{\frac{4^nx-1}{3}: n \geq 0\}$  if  $x \equiv 1 \pmod{3}$  and  $\{\frac{4^n(2x)-1}{3}: n \geq 0\}$  if  $x \equiv 2 \pmod{3}$ . They encode the trajectory of this function with a vector  $(p_1, p_2, p_3, ...)$  which keeps track of the
-
-powers of 2 divided out at each iteration. More generally they consider the speeded-up (ax + d)-function, with a, d odd. For  $y_0$  an initial value (with  $y_0 \neq -\frac{d}{a}$ ), the iterates are  $y_i = \frac{ay_{i-1} + d}{2^p i + 1}$ . They encode this iteration for n steps by an  $n \times n$  matrix
+The authors study the speeded-up Collatz function  $\phi(x) = \frac{3x+1}{2^e}$  which takes odd integers to odd integers. They describe the infinite number of preimages of a given x as  $\{\frac{4^nx-1}{3}: n \geq 0\}$  if  $x \equiv 1 \pmod{3}$  and  $\{\frac{4^n(2x)-1}{3}: n \geq 0\}$  if  $x \equiv 2 \pmod{3}$ . They encode the trajectory of this function with a vector  $(p_1, p_2, p_3, ...)$  which keeps track of the powers of 2 divided out at each iteration. More generally they consider the speeded-up (ax + d)-function, with a, d odd. For  $y_0$  an initial value (with  $y_0 \neq -\frac{d}{a}$ ), the iterates are  $y_i = \frac{ay_{i-1} + d}{2^p i + 1}$ . They encode this iteration for n steps by an  $n \times n$  matrix
 
 $$\Theta := \left[ \begin{array}{cccccc} 2^{p_1} & 0 & 0 & \cdots & 0 & -a \\ -a & 2^{p_2} & 0 & \cdots & 0 & 0 \\ 0 & -a & 2^{p_3} & \cdots & 0 & 0 \\ & \cdots & & \cdots & & \\ 0 & 0 & 0 & \cdots & -a & 2^{p_n} \end{array} \right],$$
 
@@ -1547,9 +1507,7 @@ Note. The author gives a general iteration scheme for computing certain recursiv
 
 181. Blanton C. Wiggin (1988), Wondrous Numbers – Conjecture about the 3n + 1 family, J. Recreational Math. **20**, No. 2 (1988), 52–56.
 
-This paper calls Collatz function iterates "Wondrous Numbers" and attributes this name to D. Hofstadter, Gödel, Escher, Bach. He proposes studying iterates of the class
-
-of "MU" functions
+This paper calls Collatz function iterates "Wondrous Numbers" and attributes this name to D. Hofstadter, Gödel, Escher, Bach. He proposes studying iterates of the class of "MU" functions
 
 $$F_D(x) = \begin{cases} \frac{x}{D} & \text{if } x \equiv 0 \pmod{D}, \\ (D+1)x - j & \text{if } x \equiv j \pmod{D}, \ 1 \le j \le D - 2, \\ (D+1)x + 1 & \text{if } x \equiv -1 \pmod{D}, \end{cases}$$
 
@@ -1687,9 +1645,7 @@ The paper shows that the 3x+1 Conjecture is true if, for any fixed  $k \ge 1$ , 
 
 This paper considers the Collatz function (denoted J(n)) viewing iteration of the function as a directed graph, with edges from  $n \to J(n)$ . The set  $N_J$  of Kakutani numbers is the set of all numbers that iterate to 1; these form a connected graph. It phrases the 3x + 1 conjecture as asserting that all positive integers are "Kakutani numbers."
 
-It also discusses the "black hole" problem, which concerns iteration on n-digit integers (in base 10), taking  $K(n) = n^+ - n^-$  where  $n^+$  is the n-digit integer obtained from n, arranging digits in decreasing order, and  $n^-$  arranging digits in increasing order. This iteration can be arranged in a directed graph with edges from n to T(n). It is known that for 3-digit numbers,  $T(\cdot)$  iterates to the fixed point n = 495, and for 4-digit numbers it iterates to the fixed point n = 6174 (the "Kaprekar constant"). For more than 4-digits, iterations may enter cycles of period exceeding one, called here "black holes". For n = 6
-
-there is a cycle of length 7 with n = 840852, and for n = 9 there is a cycle of length 14 starting with n = 864197532. The paper is descriptive, with examples but no proofs.
+It also discusses the "black hole" problem, which concerns iteration on n-digit integers (in base 10), taking  $K(n) = n^+ - n^-$  where  $n^+$  is the n-digit integer obtained from n, arranging digits in decreasing order, and  $n^-$  arranging digits in increasing order. This iteration can be arranged in a directed graph with edges from n to T(n). It is known that for 3-digit numbers,  $T(\cdot)$  iterates to the fixed point n = 495, and for 4-digit numbers it iterates to the fixed point n = 6174 (the "Kaprekar constant"). For more than 4-digits, iterations may enter cycles of period exceeding one, called here "black holes". For n = 6 there is a cycle of length 7 with n = 840852, and for n = 9 there is a cycle of length 14 starting with n = 864197532. The paper is descriptive, with examples but no proofs.
 
 Note. The "black hole" problem has a long history. The starting point was: D. R. Kaprekar, An interesting property of the number 6174, Scripa Math. 21 (1955) 244-245. Relevant papers include H. Hasse and G. D. Prichett, The determination of all four-digit Kaprekar constants, J. reine Angew. Math. 299/300 (1978), 113-124; G. Prichett, A. Ludington and J. F. Lapenta, The determination of all decadic Kaprekar constants, Fibonacci Quarterly 19 (1981), 45-52. The latter paper proves that "black holes" exist for every  $n \geq 5$ .
 
@@ -1707,11 +1663,9 @@ The author shows this conjecture is false for d = 4, 5, 6, 8 because there is a 
 
 The author then modifies the Kakutani (d, k)-Conjecture in these cases to say that every orbit on the positive integers enters one of the known cycles. For example he modifies Conjecture (4, k) to say that all orbits reach the value  $(11)^k$  or else enter the cycle containing  $17 \cdot (11)^k$ . He proves that the Conjecture (d, k) is equivalent to the modified Conjecture (d, 0) for d = 1, 2, 3, 4.
 
-195. Zhang, Zhongfu and Yang, Shiming (1998), *Problems on mapping sequences* (Chinese), Mathmedia [Shu xue chuan bo ji kan] **22** (1998), No. 2, 76–88.
+195. Zhang, Zhongfu and Yang, Shiming (1998), Problems on mapping sequences (Chinese), Mathmedia [Shu xue chuan bo ji kan] 22 (1998), No. 2, 76–88.
 
-This paper presents basic results on a number of iteration problems on integers,
-
-represented as directed graphs, and lists twelve open problems. This includes a discussion of the 3x + 1 problem. It also discusses iteration of the map V(n) which equals the difference of numbers given by the decimal digits of n rearranged in decreasing, resp. increasing order. On four digit numbers V(n) iterates to a fixed point 6174, the Kaprekar constant.
+This paper presents basic results on a number of iteration problems on integers, represented as directed graphs, and lists twelve open problems. This includes a discussion of the 3x + 1 problem. It also discusses iteration of the map V(n) which equals the difference of numbers given by the decimal digits of n rearranged in decreasing, resp. increasing order. On four digit numbers V(n) iterates to a fixed point 6174, the Kaprekar constant.
 
 196. Zhou, Chuan Zhong (1995), Some discussion on the 3x + 1 problem (Chinese), J. South China Normal Univ. Natur. Sci. Ed. [Hua nan shi fan da xue xue bao. Zi ran ke xue ban] 1995, No. 3, 103–105. (MR 97h:11021).
 

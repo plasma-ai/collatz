@@ -115,9 +115,7 @@ $$a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \dots}} + \frac{1}{a_n}$$
 
 **and call it a** *finite* **continued fraction—more precisely an nth-order continued fraction (so that an nth-order continued fraction has** *n* **+ 1 elements); in the second case, we shall write the continued fraction in the form (1) and call it an** *infinite* **continued fraction.**
 
-**Every finite continued fraction is the result of a finite number of rational operations on its elements. Therefore, under our assumptions regarding the elements, every finite continued fraction is equal to some real number. In particular, if all the elements are rational numbers, the fraction itself will be a rational number. On the other hand, we cannot**
-
-**immediately assign any numerical values to an infinite continued fraction. Until we adopt some convention, it is only a formal notation, similar to that for an infinite series whose convergence or divergence is not brought into question. Of course, it can, nonetheless, be the subject of mathematical investigations.**
+**Every finite continued fraction is the result of a finite number of rational operations on its elements. Therefore, under our assumptions regarding the elements, every finite continued fraction is equal to some real number. In particular, if all the elements are rational numbers, the fraction itself will be a rational number. On the other hand, we cannot** **immediately assign any numerical values to an infinite continued fraction. Until we adopt some convention, it is only a formal notation, similar to that for an infinite series whose convergence or divergence is not brought into question. Of course, it can, nonetheless, be the subject of mathematical investigations.**
 
 **Let us agree for reasons of technical convenience to write the infinite continued fraction (1) in the form**
 
@@ -659,9 +657,7 @@ $$\alpha = \frac{p_{n}r_{n+1} + p_{n-1}}{q_{n}r_{n+1} + q_{n-1}} = \frac{p'_{n}r
 
 **We note that the above argument would be impossible if we admitted finite continued fractions with the last element equal to unity; if, for example,** *an+l =* **1 were such a last element, we would have** *rn = a"* **+ 1 and** *an* **^ [r"].**
 
-**We have just shown that real numbers are uniquely represented by**
-
-**continued fractions. The basic significance of such a representation consists, of course, in the fact that, knowing the continued fraction that represents a real number, we can determine the value of that number with an arbitrary prestated degree of accuracy. Therefore, the apparatus of continued fractions can, at least in principle, claim a role in the representation of real numbers similar to that, for example, of decimal or of systematic fractions (that is, fractions constructed according to some system of calculation).**
+**We have just shown that real numbers are uniquely represented by** **continued fractions. The basic significance of such a representation consists, of course, in the fact that, knowing the continued fraction that represents a real number, we can determine the value of that number with an arbitrary prestated degree of accuracy. Therefore, the apparatus of continued fractions can, at least in principle, claim a role in the representation of real numbers similar to that, for example, of decimal or of systematic fractions (that is, fractions constructed according to some system of calculation).**
 
 **What are the basic advantages and shortcomings of continued fractions as a means of representing the real numbers in comparison with the much more widely used systematic representation? To answer this question, we need first to have a clear picture of the demands that may and should be made of such a representation. Clearly, the first and basic** *theoretical* **demand should be that the apparatus reflect as much as possible the properties of the number that it represents, so that these properties may be brought out as completely and as simply as possible each time that the representation of the number by this apparatus is given.**
 
@@ -1115,9 +1111,7 @@ $$\left|\alpha - \frac{p}{q}\right| < \frac{c}{q^2} \tag{33}$$
 
 **have an infinite set of solutions in integers** *p* **and** *q, q* **>** 0 **, for arbitrary real a? The final result of the preceding section leads us to the following theorem.**
 
-T iif .o k e m 21. *Inequality (33) has an infinite set of solutions in integers p and q (q* **> 0)** *for arbitrary real a if c >* **( l/\/5 ) .** *Hoiveier, if*
-
-*c <* **( l/\/5 ) ,** *inequality (33) will, for suitably chosen a, hare only a finite number of such solutions.*
+T iif .o k e m 21. *Inequality (33) has an infinite set of solutions in integers p and q (q* **> 0)** *for arbitrary real a if c >* **( l/\/5 ) .** *Hoiveier, if* *c <* **( l/\/5 ) ,** *inequality (33) will, for suitably chosen a, hare only a finite number of such solutions.*
 
 **The first assertion is an immediate consequence of Theorem 20. (In the case in which a is a rational number** *a/b* **and, therefore, has only a finite number of convergents, the first assertion of Theorem** 21 **can be proved in a trivial manner by setting** *q = nb* **and** *p* **=** *na,* **for** *n* **=** 1**,** 2**, 3, • • •)• Suppose, then, that** *c <* **(1 /V 5). As in section 7, let us set**
 
@@ -1219,9 +1213,7 @@ $$|\alpha x - y| < \frac{C}{x}, \tag{36}$$
 
 $$\alpha x - y = \beta \tag{37}$$
 
-**(where** *0* **is a given real number) and to investigate the existence and nature of its approximate solutions in integers** *x* **and** *y* **(in other words, to investigate the principles involved in attempting to make the difference** *ax — y — 1***3 as small as possible by a suitable choice of integers ,x and** *y).* **This problem was first posed by the great Russian mathematician I\ L. Chebyshev, who obtained the first basic results con-**
-
-**nected with it, and has been the subject of continued intensive study, especially by the Soviet arithmetic school.**
+**(where** *0* **is a given real number) and to investigate the existence and nature of its approximate solutions in integers** *x* **and** *y* **(in other words, to investigate the principles involved in attempting to make the difference** *ax — y — 1***3 as small as possible by a suitable choice of integers ,x and** *y).* **This problem was first posed by the great Russian mathematician I\ L. Chebyshev, who obtained the first basic results con-** **nected with it, and has been the subject of continued intensive study, especially by the Soviet arithmetic school.**
 
 **The first basic feature distinguishing the non-homogeneous case from the homogeneous one is that it is possible to make the quantity | a\* —** *y —* **|3| arbitrarily small for arbitrary** *0* **by a suitable choice of .r and** *y* **only if the number** *a* **is irrational (whereas, in the homogeneous case, the quantity |** *ax* **—** *y\* **can be made arbitrarily smali for** *any a).* **In fact, if** *a* **=** *a/b,* **where** *b* **> 0 and** *a* **are integers, then, by setting** *0 =* 1**/** 2*b,* **we obtain, for arbitrary integers** *x* **and** *y,*
 
@@ -1283,9 +1275,7 @@ $$|\alpha x - y - \beta| < \frac{9}{4x} + \frac{3}{4x} = \frac{3}{x}$$
 
 **Finally, since** *q* **can be chosen arbitrary large and since** *x > q/***2, it follows that** *x* **can be arbitrarily large. This proves the theorem.**
 
-**Hut the problem of an approximate solution to equation (37) in whole numbers can be put in a different, and somewhat more natural, form. Since the crux of the problem is to make the quantity |** *ax* *y —* **/3 [ as small as possible with as large integral values of** *x* **and** *y* **as possible, it is most natural to state the problem in the following manner. We know (from Theor. 24) that, for any positive number** *n* **(no**
-
-**matter how large), any irrational number a, and any real /**3**, we can find integers** *x* **>** 0 **and** *y* **satisfying the inequality**
+**Hut the problem of an approximate solution to equation (37) in whole numbers can be put in a different, and somewhat more natural, form. Since the crux of the problem is to make the quantity |** *ax* *y —* **/3 [ as small as possible with as large integral values of** *x* **and** *y* **as possible, it is most natural to state the problem in the following manner. We know (from Theor. 24) that, for any positive number** *n* **(no** **matter how large), any irrational number a, and any real /**3**, we can find integers** *x* **>** 0 **and** *y* **satisfying the inequality**
 
 $$|\alpha x - y - \beta| < \frac{1}{n}. \tag{40}$$
 
@@ -1366,9 +1356,7 @@ $$|ax - y - \beta| < \frac{1}{n},$$
 
 **which proves the first part of the theorem.**
 
-**To prove the second part, let us suppose that the set of elements a\* of the number a is unbounded above. Theorem 23 than indicates that,**
-
-in this case, for any positive number  $\epsilon$  there are integers q > 0 and p satisfying the inequality
+**To prove the second part, let us suppose that the set of elements a\* of the number a is unbounded above. Theorem 23 than indicates that,** in this case, for any positive number  $\epsilon$  there are integers q > 0 and p satisfying the inequality
 
 $$\left|\alpha-\frac{p}{q}\right|<\frac{\epsilon^2}{q^2}$$
 ,
@@ -1440,9 +1428,7 @@ $$\left|\alpha-\frac{p}{q}\right|>\frac{C}{q^n}$$
 
 **which completes the proof of Theorem 27.**
 
-**Liouville's theorem shows that algebraic numbers do not admit rational-fraction approximations of greater than a certain order of accuracy (this depending basically on the degree of the algebraic number in question). The main historical importance of this theorem consisted**
-
-**in the fact that it made possible the proof of the existence of transcendental numbers, and enabled one to give specific examples of such numbers. As we have seen, to do this, it is sufficient to exhibit an irrational number for which rational fractions give extremely close approximations, and theorem 22 shows that the possibilities for this are unlimited.**
+**Liouville's theorem shows that algebraic numbers do not admit rational-fraction approximations of greater than a certain order of accuracy (this depending basically on the degree of the algebraic number in question). The main historical importance of this theorem consisted** **in the fact that it made possible the proof of the existence of transcendental numbers, and enabled one to give specific examples of such numbers. As we have seen, to do this, it is sufficient to exhibit an irrational number for which rational fractions give extremely close approximations, and theorem 22 shows that the possibilities for this are unlimited.**
 
 **Specifically, Theorem 27 shows that if for arbitrary** *C* **> 0 and arbitrary natural** *n* **there exist integers** *p* **and** *q(q* **> 0), such that**
 
@@ -1565,9 +1551,7 @@ $$r_k = r_{k+h}.$$
 
 **In the course of the preceding chapter, we saw that real numbers can be quite different in their arithmetic properties. Besides the basic divisions of the real numbers into rational and irrational or algebraic and transcendental numbers, there are several considerably finer subdivisions of these numbers based on a whole series of criteria characterizing their arithmetic nature (most importantly, criteria involving the approx'imation by rational fractions that these numbers admit). In all these cases, we have, up to now, been content with simple proofs that numbers having certain arithmetic properties actually do exist. Thus, we know that numbers exist admitting approximation by rational fractions of the form** *p/q* **with order of accuracy not exceeding** 1*/q2* **(for example, all quadratic irrational numbers); but we also know that there exist numbers admitting approximation of much higher order (Theor. 22, Chap. II). The following question naturally arises: which of these two opposite properties should we consider the more "general," that is, which of these two types of real numbers do we "encounter more often"?**
 
-**If we wish to give a precise formulation of the question just posed, we must remember that each Lime we refer to some property or other of the real numbers (for example, irrationality, transcendentalily, possession of a bounded sequence of elements, etc.), the set of real numbers is partitioned with respect to that property into two sets: (**1**) the set of numbers possessing that property, and (**2**) the set of numbers not possessing it. The question is then clearly reduced to a comparative study of these two sets, with the purpose of determining which of them contains more numbers. However, sets of real numbers can be compared with each other from various points of view, and in terms of various characteristics. We can pose the question of their cardinality, of their measure, or of a number of other gauges. As regards both methods and results, the study of the** *measure* **of sets of numbers defined by**
-
-**a given property of their elements has proven the most interesting. This study, which we shall call the** *measure arithmetic of the continuum,* **has undergone considerable development in recent years, and has led to a large number of simple and interesting principles. As with every study of the arithmetic nature of irrational numbers, the apparatus of continued fractions is the most natural and the best investigating instrument. However, to make this apparatus an instrument for measure arithmetic (that is, to apply it to the study of the** *measure* **of sets whose members are defined by some arithmetic property), we must first subject the apparatus itseif to a detailed analysis from all aspects. We must, in other words, learn to determine the measure of numbers whose expansions in continued fractions possess some previously stated property. Questions of this kind can be quite varied: we may inquire about the measure of the set of numbers for which a**4 **=** 2**, or for which** *q*10 **is less than** 1**,**000**, or which have a bounded sequence of elements, or which have no even elements, and so on. The methods used in solving problems such as these constitute the** *measure theory of continued fractions.* **It is to the fundamentals and the elementary applications of this theory that the present chapter is devoted.**
+**If we wish to give a precise formulation of the question just posed, we must remember that each Lime we refer to some property or other of the real numbers (for example, irrationality, transcendentalily, possession of a bounded sequence of elements, etc.), the set of real numbers is partitioned with respect to that property into two sets: (**1**) the set of numbers possessing that property, and (**2**) the set of numbers not possessing it. The question is then clearly reduced to a comparative study of these two sets, with the purpose of determining which of them contains more numbers. However, sets of real numbers can be compared with each other from various points of view, and in terms of various characteristics. We can pose the question of their cardinality, of their measure, or of a number of other gauges. As regards both methods and results, the study of the** *measure* **of sets of numbers defined by** **a given property of their elements has proven the most interesting. This study, which we shall call the** *measure arithmetic of the continuum,* **has undergone considerable development in recent years, and has led to a large number of simple and interesting principles. As with every study of the arithmetic nature of irrational numbers, the apparatus of continued fractions is the most natural and the best investigating instrument. However, to make this apparatus an instrument for measure arithmetic (that is, to apply it to the study of the** *measure* **of sets whose members are defined by some arithmetic property), we must first subject the apparatus itseif to a detailed analysis from all aspects. We must, in other words, learn to determine the measure of numbers whose expansions in continued fractions possess some previously stated property. Questions of this kind can be quite varied: we may inquire about the measure of the set of numbers for which a**4 **=** 2**, or for which** *q*10 **is less than** 1**,**000**, or which have a bounded sequence of elements, or which have no even elements, and so on. The methods used in solving problems such as these constitute the** *measure theory of continued fractions.* **It is to the fundamentals and the elementary applications of this theory that the present chapter is devoted.**
 
 **Since the addition of an integer to a given real number does not change the fundamental properties of that real number, we shall henceforth confine ourselves to an examination of the real numbers between zero and one; that is, we shall always assume that a**0 **= 0. Such a restriction to a finite interval is necessary in measure theory if we do not wish the measure of a set, in the general case, to be infinite. We are assuming that the reader is familiar with the basic propositions of measure theory**.1
 
@@ -1794,9 +1778,7 @@ $$\frac{1}{3s^2} < \mathfrak{M}E\binom{n+1}{s} < \frac{2}{s^2}.$$
 
 **TiruoKi'.u 29.** *The set of all numbers in the interval* **(0, 1)** *•with bounded elements is of measure zero.*
 
-**Proof. We denote by** *E.\t* **the set of numbers in the interval (0, 1)**
-
-all of whose elements are less than M. Let  $J_n$  be any interval of rank n whose points satisfy the conditions
+**Proof. We denote by** *E.\t* **the set of numbers in the interval (0, 1)** all of whose elements are less than M. Let  $J_n$  be any interval of rank n whose points satisfy the conditions
 
 $$a_l < M$$
   $(l = 1, 2, ..., n).$  (58)
@@ -2231,9 +2213,7 @@ $$m'_{n+1}(x) = \sum_{k=1}^{\infty} \frac{1}{(k+x)^2} m'_n(\frac{1}{k+x}).$$
 
 **The validity of (72) can easily be shown in a rigorous manner. Since obviously** 2**o(a) = a, we have** *mo* **(:v) = ,v, and hence** *m'***o(.v) = 1. If the function** *m'n{x)* **is, in general, bounded and continuous for some** *u,* **the series on the right side of (72) converges uniformly in the interval (0, 1). The sum of this series is therefore bounded, continuous, and equal to** *m'n+\{x***) (due to the well-known theorem on termwise differentiation of series). Thus, (72) is proved inductively.**
 
-**Equation (72) is much more convenient for making investigations**
-
-than is equation (71). Kuz'min's basic result, which we shall now prove, has to do with this relationship.
+**Equation (72) is much more convenient for making investigations** than is equation (71). Kuz'min's basic result, which we shall now prove, has to do with this relationship.
 
 THEOREM 33. Suppose that  $f_1(x)$ ,  $f_2(x)$ ,  $\cdots$ ,  $f_n(x)$ ,  $\cdots$  is a sequence of real functions defined on the interval (0, 1) that, on that interval, satisfy the relationship
 
@@ -2270,9 +2250,9 @@ PROOF. For n = 0, (74) is trivial, because in that case there is a unique interv
 
 $$f_{n+1}(x) = \sum_{k=1}^{\infty} \frac{1}{(k+x)^2} f_n\left(\frac{1}{k+x}\right)$$
 
-$$= \sum_{k=1}^{\infty} \frac{1}{(k+x)^2} \sum_{n=1}^{\infty} f_0 \left( \frac{p_n + \frac{1}{k+x} p_{n-1}}{q_n + \frac{1}{k+x} q_{n-1}} \right) \frac{1}{\left(q_n + \frac{1}{k+x} q_{n-1}\right)^2}$$
+$$= \sum_{k=1}^{\infty} \frac{1}{(k+x)^2} \sum_{n=1}^{\infty} f_0 \left( \frac{p_n + \frac{1}{k+x} p_{n-1}}{q_n + \frac{1}{k+x} q_{n-1}} \right) \frac{1}{\left( q_n + \frac{1}{k+x} q_{n-1} \right)^2}$$
 
-$$= \sum_{k=1}^{(n)} \sum_{n=1}^{\infty} f_0 \left\{ \frac{(p_n k + p_{n-1}) + x p_n}{(q_n k + q_{n-1}) + x q_n} \right\} \frac{1}{\left\{(q_n k + q_{n-1}) + x q_n\right\}^2}$$
+$$= \sum_{k=1}^{\infty} \sum_{n=1}^{\infty} f_0 \left\{ \frac{(p_n k + p_{n-1}) + x p_n}{(q_n k + q_{n-1}) + x q_n} \right\} \frac{1}{\left\{ (q_n k + q_{n-1}) + x q_n \right\}^2}$$
 
 $$= \sum_{n=1}^{\infty} f_0 \left( \frac{p_{n+1} + x p_n}{q_{n+1} + x q_n} \right) \frac{1}{(q_{n+1} + x q_n)^2},$$
 
@@ -2671,9 +2651,7 @@ $$\mathfrak{M}E\left(\frac{1, 2, \dots, k, k+n+1}{r_1, r_2, \dots, r_k, r}\right
 
 **Finally, we can sum this relationship from 1 to °° for certain of the numbers** *r\, r«,* **■ • • ,** *rk* **(arbitrarily chosen). As a result of this summation, the terms with like subscripts disappear on both sides of the equation, so that instead of a succession of subscripts 1,2, • • • ,** *k,* **we obtain a succession of completely arbitrary subscripts Hi, «•, ••• ,** *nt.* **In all other ways, the equation remains unchanged. Thus, we obtain the following theorem.**
 
-T heorem **34.** *Two absolute positive constants* **.1** *and* **X** *exist such that,*
-
-for  $n_1 < n_2 < \cdots < n_t < n_{t+1}$  and for arbitrary positive integers  $r_1, r_2, \cdots, r_t, r$ ,
+T heorem **34.** *Two absolute positive constants* **.1** *and* **X** *exist such that,* for  $n_1 < n_2 < \cdots < n_t < n_{t+1}$  and for arbitrary positive integers  $r_1, r_2, \cdots, r_t, r$ ,
 
 $$\left| \frac{\mathfrak{M}E\binom{n_{1}, n_{2}, \dots, n_{t}, n_{t+1}}{r_{1}, r_{2}, \dots, r_{t}}}{\mathfrak{M}E\binom{n_{1}, n_{2}, \dots, n_{t}}{r_{1}, r_{2}, \dots, r_{t}}} - \frac{\ln\left\{1 + \frac{1}{r(r+2)}\right\}}{\ln 2} \right| < \frac{A}{r(r+1)} e^{-\lambda \sqrt{n_{t+1} - n_{t} - 1}}.$$
 

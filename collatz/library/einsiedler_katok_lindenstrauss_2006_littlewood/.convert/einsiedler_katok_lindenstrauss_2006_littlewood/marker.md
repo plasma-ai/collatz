@@ -118,9 +118,7 @@ Acknowledgment. The authors are grateful to Dave Morris Witte for pointing out s
 
 ### Part I. Measure rigidity
 
-Throughout this paper, let G = SL(k, R) for some k ≥ 3, let Γ be a discrete subgroup of G, and let X = G/Γ. As in the previous section, we let A < G denote the group of k×k positive diagonal matrices. We shall implicitly
-
-identify
+Throughout this paper, let G = SL(k, R) for some k ≥ 3, let Γ be a discrete subgroup of G, and let X = G/Γ. As in the previous section, we let A < G denote the group of k×k positive diagonal matrices. We shall implicitly identify
 
 $$\Sigma = \{ \mathbf{t} \in \mathbb{R}^k : t_1 + \dots + t_k = 0 \}$$
 
@@ -256,9 +254,7 @@ In this case we employ the techniques developed by the third named author in [20
 
 #### 3. More about entropy and the high entropy case
 
-A well-known theorem by Ledrappier and Young [19] relates the entropy, the dimension of conditional measures along invariant foliations, and Lyapunov exponents, for a general  $C^2$  map on a compact manifold, and in [26, §9] an adaptation of the general results to flows on locally homogeneous spaces is
-
-provided. In the general context, the formula giving the entropy in terms of the dimensions of conditional measures along invariant foliations requires consideration of a sequence of subfoliations, starting from the foliation of the manifold into stable leaves. However, because the measure  $\mu$  is invariant under the full A-action one can relate the entropy to the conditional measures on the one-dimensional foliations into orbits of  $U_{ij}$  for all pairs of indices i, j.
+A well-known theorem by Ledrappier and Young [19] relates the entropy, the dimension of conditional measures along invariant foliations, and Lyapunov exponents, for a general  $C^2$  map on a compact manifold, and in [26, §9] an adaptation of the general results to flows on locally homogeneous spaces is provided. In the general context, the formula giving the entropy in terms of the dimensions of conditional measures along invariant foliations requires consideration of a sequence of subfoliations, starting from the foliation of the manifold into stable leaves. However, because the measure  $\mu$  is invariant under the full A-action one can relate the entropy to the conditional measures on the one-dimensional foliations into orbits of  $U_{ij}$  for all pairs of indices i, j.
 
 We quote the following from [3]; in that paper, this proposition is deduced from the fine structure of the conditional measures on full stable leaves for A-invariant measure; however, it can also be deduced from a more general result of Hu regarding properties of commuting diffeomorphisms [10]. It should be noted that the constants  $s_{ij}(\mu)$  that appear below have explicit interpretation in terms of the pointwise dimension of  $\mu_x^{ij}$  [19].
 
@@ -344,9 +340,7 @@ Definition 4.1. We say for  $K \subset X$  that the  $A'_{ab}$ -returns to K are
 
 LEMMA 4.2. There exists a null set  $N \subset X$  such that for any compact  $K \subset X \setminus N$  with exceptional  $A'_{ab}$ -returns to K the  $A'_{ab}$ -returns to K are in fact strong exceptional.
 
-*Proof.* To simplify notation, we may assume without loss of generality that a = 1, b = 2, and write A', U, L, C for  $A'_{12}, U_{(12)}, L_{(12)}, C_{(12)}$  respectively. We
-
-write, for a given matrix  $g \in G$ ,
+*Proof.* To simplify notation, we may assume without loss of generality that a = 1, b = 2, and write A', U, L, C for  $A'_{12}, U_{(12)}, L_{(12)}, C_{(12)}$  respectively. We write, for a given matrix  $g \in G$ ,
 
 $$(4.1) g = \begin{pmatrix} a_1 & g_{12} & g_{1*} \\ g_{21} & a_2 & g_{2*} \\ g_{*1} & g_{*2} & a_* \end{pmatrix},$$
 
@@ -471,9 +465,7 @@ The main difficulty consists in ensuring that x(r), x'(r) belong to the compact 
 
 Our proof follows closely the methods of [20, §8]. The arguments can be simplified if one assumes additional regularity for the conditional measures  $\mu_z^{12}$ —see [20, §8.1] for more details.
 
-4.3. The construction of a nullset and three compact sets. As mentioned before we will work with two main assumptions: that  $\mu$  satisfies the assump-
-
-tions of the low entropy case and that the equivalent conditions in Proposition 4.3 fail. By the former there exists a nullset N so that all statements of Lemma 4.4 are satisfied for  $x \in X \setminus N$ . By the latter we can assume that for small enough  $\varepsilon$  and for any compact set with  $\mu(K) > 1 - \varepsilon$  the A'-returns to K are not strong exceptional.
+4.3. The construction of a nullset and three compact sets. As mentioned before we will work with two main assumptions: that  $\mu$  satisfies the assumptions of the low entropy case and that the equivalent conditions in Proposition 4.3 fail. By the former there exists a nullset N so that all statements of Lemma 4.4 are satisfied for  $x \in X \setminus N$ . By the latter we can assume that for small enough  $\varepsilon$  and for any compact set with  $\mu(K) > 1 - \varepsilon$  the A'-returns to K are not strong exceptional.
 
 We enlarge N so that  $X \setminus N \subset X'$  where X' is as in Section 2.1. Furthermore, we can assume that N also satisfies Lemma 4.2. This shows that for every compact set  $K \subset X \setminus N$  with  $\mu(K) > 1 - \varepsilon$  the A'-returns (which exist due to Poincaré recurrence) are not exceptional, i.e. for every  $\delta > 0$  there exists  $z \in K$  and  $\mathbf{s} \in A'$  with  $z' = \alpha^{\mathbf{s}} z \in B_{\delta}(z) \setminus B_{\delta}^{L}(z)$ .
 
@@ -496,9 +488,7 @@ $$\frac{1}{T} \int_0^T 1_{X_2}(\alpha^{-\tau \mathbf{t}} x) \, d\tau \ge (1 - \v
 
 $$\frac{1}{T} \int_0^T 1_{\mathcal{X}(\rho)}(\alpha^{-\tau \mathbf{t}} x) \, d\tau \ge (1 - \varepsilon).$$
 
-4.4. The construction of  $z, z' \in X_3$ ,  $x, x' \in X_2$ . Let  $\delta > 0$  be very small (later  $\delta$  will approach zero). In particular, the matrix  $g \in B^G_{\delta}$  (with entries as in (4.1)) is uniquely defined by z' = gz whenever  $z, z' \in X_3$  and  $d(z, z') < \delta$ . Since the A'-returns to  $X_3$  are not exceptional, we can find  $z \in X_3$  and  $\alpha^{\mathbf{s}} \in A'$ 
-
-with z ′ = α s z ∈ Bδ(z) ∩ X<sup>3</sup> so that
+4.4. The construction of  $z, z' \in X_3$ ,  $x, x' \in X_2$ . Let  $\delta > 0$  be very small (later  $\delta$  will approach zero). In particular, the matrix  $g \in B^G_{\delta}$  (with entries as in (4.1)) is uniquely defined by z' = gz whenever  $z, z' \in X_3$  and  $d(z, z') < \delta$ . Since the A'-returns to  $X_3$  are not exceptional, we can find  $z \in X_3$  and  $\alpha^{\mathbf{s}} \in A'$ with z ′ = α s z ∈ Bδ(z) ∩ X<sup>3</sup> so that
 
 (4.12) 
 $$\kappa(z, z') = \max(|a_2 - a_1|, |g_{21}|^{1/2}, ||g_{*1}||, ||g_{2*}||) \in (0, c\delta^{1/2}),$$
@@ -584,9 +574,7 @@ Definition of  $P_a$ . If  $\kappa(x, x') > \kappa_a(x, x')$  for all  $\tau \in
 
 Otherwise, it follows from (4.16) that  $\kappa(z,z') = \kappa_a(z,z')$ . We apply Lemma 4.5 for  $\eta = 0$  and  $\theta = -\log \kappa_a(z,z') = 4T$ , and see that (4.13) holds for  $\tau \in P_a$ , where  $P_a \subset [0,T]$  has density at least  $1 - 9\varepsilon$ , and  $S_a = \kappa_a(z,z')^{-1} = \kappa_a(x,x')^{-1}$ .
 
-Definition of  $P_u$ . If  $\kappa(x, x') > \kappa_u(x, x')$  for all  $\tau \in [0, T]$  we set  $P_u = [0, T]$ . Otherwise, it follows from (4.16) that  $\kappa(x, x') = e^{\tau} \kappa_u(z, z') \ge \kappa(z, z')$  for some  $\tau \in [0, T]$ ; hence  $\kappa_u(z, z') \in [\kappa(z, z')^{5/4}, \kappa(z, z')]$ . This time, we apply Lemma 4.5 with  $\eta = 1$  and  $\theta = -\log \kappa_u(z, z') \in [4T, 5T]$ . We conclude that in
-
-this case (4.13) holds for  $\tau \in P_u$ , where  $P_u \subset [0,T]$  is a set of density  $1-9\varepsilon$ , and  $S_u = \kappa_u(x,x')^{-1} = e^{\theta-\tau}$ .
+Definition of  $P_u$ . If  $\kappa(x, x') > \kappa_u(x, x')$  for all  $\tau \in [0, T]$  we set  $P_u = [0, T]$ . Otherwise, it follows from (4.16) that  $\kappa(x, x') = e^{\tau} \kappa_u(z, z') \ge \kappa(z, z')$  for some  $\tau \in [0, T]$ ; hence  $\kappa_u(z, z') \in [\kappa(z, z')^{5/4}, \kappa(z, z')]$ . This time, we apply Lemma 4.5 with  $\eta = 1$  and  $\theta = -\log \kappa_u(z, z') \in [4T, 5T]$ . We conclude that in this case (4.13) holds for  $\tau \in P_u$ , where  $P_u \subset [0,T]$  is a set of density  $1-9\varepsilon$ , and  $S_u = \kappa_u(x,x')^{-1} = e^{\theta-\tau}$ .
 
 Clearly, since  $\kappa(x, x')$  is either  $\kappa_u(x, x')$  or  $\kappa_a(x, x')$  at least one of the sets  $P_a$  or  $P_u$  is constructed using Lemma 4.5; so in particular if  $\tau \in P_a \cap P_u$  then  $x \in X_2$ . Furthermore, if  $\tau \in P_a \cap P_u$  we have that (4.13) holds for  $S = R = \kappa(x, x')^{-1} = \min(\kappa_a(x, x'), \kappa_u(x, x'))$ .
 
@@ -679,9 +667,7 @@ Proof of Proposition 5.2. Suppose  $\gamma \in SL(k,\mathbb{Z})$  is diagonaliza
 
 To prove Theorem 5.1, we need the following standard estimate:
 
-LEMMA 5.3. There is a neighborhood  $U_0$  of the identity in  $SL(m,\mathbb{R})$  so that for any  $\lambda_1, \lambda_2, \ldots, \lambda_m$  with  $|\lambda_i - \lambda_j| > 1$  and  $h \in U_0$  one has that
-
- $h \operatorname{diag}(e^{\lambda_1}, e^{\lambda_2}, \dots, e^{\lambda_m})$  is diagonalizable over  $\mathbb{R}$  with positive eigenvalues and the eigenvalues  $e^{\lambda'_1}, e^{\lambda'_2}, \dots, e^{\lambda'_m}$  satisfy  $|\lambda'_i - \lambda_i| < \frac{1}{2}$ .
+LEMMA 5.3. There is a neighborhood  $U_0$  of the identity in  $SL(m,\mathbb{R})$  so that for any  $\lambda_1, \lambda_2, \ldots, \lambda_m$  with  $|\lambda_i - \lambda_j| > 1$  and  $h \in U_0$  one has that $h \operatorname{diag}(e^{\lambda_1}, e^{\lambda_2}, \dots, e^{\lambda_m})$  is diagonalizable over  $\mathbb{R}$  with positive eigenvalues and the eigenvalues  $e^{\lambda'_1}, e^{\lambda'_2}, \dots, e^{\lambda'_m}$  satisfy  $|\lambda'_i - \lambda_i| < \frac{1}{2}$ .
 
 *Proof.* Without loss of generality, suppose  $\lambda_1 > \lambda_2 > \cdots > \lambda_m$ . Let  $f = \operatorname{diag}(e_1^{\lambda}, e_2^{\lambda}, \dots, e_m^{\lambda})$  and  $\eta_1, \eta_2, \dots$  be the eigenvalues of f' = hf ordered according to descending absolute value. Set for  $1 \leq i \leq m, \lambda_i' = \log |\eta_i|$ .
 
@@ -1024,9 +1010,7 @@ PROPOSITION 9.2. Let  $a \in A$ , and  $K \subset X$  be compact with  $aK \subs
 
 Recall that there exists r = r(K) > 0 with  $d(x, gx) = d(I_k, g)$  whenever  $d(I_k, g) < r$  and  $x \in K$ . Let  $\varepsilon < r$  be as in Lemma 8.4, let  $\mathcal{P}$  be a finite partition into measurable sets with diameter less than  $\delta$  (to be specified later), and define the  $\sigma$ -algebra  $\mathcal{A} = \bigvee_{i=-\infty}^{\infty} a^{-i}\mathcal{P}$  generated by the orbit of  $\mathcal{P}$ .
 
-Let  $x, y \in K$  belong to the same atom of A; in other words suppose that for all  $i \in \mathbb{Z}$  the images  $a^i x, a^i y \in P_i$  belong to the same partition element
-
-of  $\mathcal{P}$ . We claim that (for small enough  $\delta$ ) this implies  $x = f_C y$  for some small  $f_C \in C$ .
+Let  $x, y \in K$  belong to the same atom of A; in other words suppose that for all  $i \in \mathbb{Z}$  the images  $a^i x, a^i y \in P_i$  belong to the same partition element of  $\mathcal{P}$ . We claim that (for small enough  $\delta$ ) this implies  $x = f_C y$  for some small  $f_C \in C$ .
 
 Let x = fy with  $f \in B^G_{\delta}$  and suppose  $f \notin C$ . Let  $f = f_C f_U f_V$  with  $f_C \in C$ ,  $f_U \in U$ , and  $f_V \in V$ . For small enough  $\delta > 0$  we have  $d(f_C, I_k) < c_3 \varepsilon/2$ ,  $d(f_U, I_k) < r$  and  $d(f_V, I_k) < r$ . Let  $z = f_U f_V y = f_C^{-1} x$ ; then  $z \in B^U_r B^V_r y$ . Since  $af_C = f_C a$  we have  $d(a^n x, a^n z) = d(f_C, I_k) < c_3 \varepsilon/2$  for all n. By Lemma 8.4 there exists some integer n with  $d(a^n z, a^n y) \ge c_3 \varepsilon$ . We assume  $\delta < c_3 \varepsilon/2$ ; then
 
@@ -1135,9 +1119,7 @@ For any  $u, v \in \mathbb{R}$ , define  $\tau_{u,v}$  to be the point
 
 $$\tau_{u,v} = \begin{pmatrix} 1 & 0 & 0 \\ u & 1 & 0 \\ v & 0 & 1 \end{pmatrix} \operatorname{SL}(3, \mathbb{Z});$$
 
-in other words,  $\tau_{u,v}$  is the point in X corresponding to the lattice in  $\mathbb{R}^3$  generated by (1, u, v), (0, 1, 0), and (0, 0, 1). The following well-known proposition
-
-gives the reduction of Littlewood's conjecture to the dynamical question which we studied in Section 10; see also  $[24, \S 2]$  and  $[46, \S 30.3]$ . We include the proof for completeness.
+in other words,  $\tau_{u,v}$  is the point in X corresponding to the lattice in  $\mathbb{R}^3$  generated by (1, u, v), (0, 1, 0), and (0, 0, 1). The following well-known proposition gives the reduction of Littlewood's conjecture to the dynamical question which we studied in Section 10; see also  $[24, \S 2]$  and  $[46, \S 30.3]$ . We include the proof for completeness.
 
 Proposition 11.1. The tuple (u, v) satisfies
 

@@ -488,7 +488,7 @@ Theorem 4. Suppose (q, p) = 1, (a, p) = 1,  $\alpha > 12\beta$ ,  $\gamma = 1/3 
 
 $$\left|\sum_{x=0}^{P-1} e^{2\pi i \frac{aq^x}{p^a}}\right| < 3P^{1-\frac{\gamma}{r^2}}.$$
 
-**Proof.** Since the theorem is trivial when  $P \le e^{2^{9}3^{5}r^2}$ , we will assume that  $P > e^{2^{9}3^{5}r^2}$ . Define integers s and n by the conditions
+**Proof.** Since the theorem is trivial when  $P \le e^{2935\tau^2}$ , we will assume that  $P > e^{2935\tau^2}$ . Define integers s and n by the conditions
 
 $$\frac{\alpha}{4r} - 1 < s \leqslant \frac{\alpha}{4r}, \quad \frac{\alpha}{s} - 1 \leqslant n < \frac{\alpha}{s}.$$
 

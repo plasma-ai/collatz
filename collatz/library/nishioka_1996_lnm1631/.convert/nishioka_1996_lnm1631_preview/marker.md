@@ -22,9 +22,7 @@ $$a = a_{e-1}q^{e-1} + \ldots + a_1q + a_0, \quad 0 \le a_i < q,$$
 
 then
 
-$$\begin{array}{lcl} \tau_{a_{e-1}} \circ \cdots \circ \tau_{a_0} s(n) & = & \tau_{a_{e-1}} \circ \cdots \circ \tau_{a_1} s(qn+a_0) \\ & = & \tau_{a_{e-1}} \circ \cdots \circ \tau_{a_2} s(q(qn+a_1)+a_0) \end{array}$$
-
-$$= s(q^e n + a)$$
+$$\begin{array}{lcl} \tau_{a_{e-1}} \circ \cdots \circ \tau_{a_0} s(n) & = & \tau_{a_{e-1}} \circ \cdots \circ \tau_{a_1} s(qn+a_0) \\ & = & \tau_{a_{e-1}} \circ \cdots \circ \tau_{a_2} s(q(qn+a_1)+a_0) \\ & = & s(q^e n + a) \end{array}$$
 
 **Theorem 5.1.1.** Let  $s = \{s(n)\}_{n \geq 0} \in S(R)$ . Then the following are equivalent.
 

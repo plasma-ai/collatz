@@ -297,9 +297,7 @@ $$\left| \eta_0 + \sum_{j=1}^m \left( \sum_{\sigma=0}^{s_0 - 1} \eta_{j,0,\sigma
 
 holds, where  $H = \max\{H(\overline{\eta}); H_0\}$  and  $C_0 = 75m/(8\log|q|)$ .
 
-Corollary 1.4 refines the corollary in [2] for the function  $H_q(z)$ , where the corresponding qualitative result was proved for the field  $\mathbb{K} = \mathbb{Q}$  of rational numbers under the condition  $|\alpha_j \alpha_k^{-1}| \notin |q|^{\mathbb{Z}}$ ,  $j \neq k$ . Note that in Corollary in [2], the values
-
-of the antiderivatives  $H_q^{(-k)}(\alpha_j)$  are used instead of the values  $H_q(\alpha_j q^k)$ . However, using the functional equation
+Corollary 1.4 refines the corollary in [2] for the function  $H_q(z)$ , where the corresponding qualitative result was proved for the field  $\mathbb{K} = \mathbb{Q}$  of rational numbers under the condition  $|\alpha_j \alpha_k^{-1}| \notin |q|^{\mathbb{Z}}$ ,  $j \neq k$ . Note that in Corollary in [2], the values of the antiderivatives  $H_q^{(-k)}(\alpha_j)$  are used instead of the values  $H_q(\alpha_j q^k)$ . However, using the functional equation
 
 $$qH_q'(qz) = H_q(z)$$
 
@@ -537,9 +535,9 @@ We now estimate the terms on the right-hand side.
 
 Let  $1 \leq \nu \leq d$ . First we estimate
 
-$$\left| \prod_{k=\nu}^{l-1} \prod_{j=1}^{m} \mathcal{A}_{d_{0}-1+\nu-d-k,j}^{s_{j}+h+\lfloor kg_{1} \rfloor} \left( p_{d-\nu}(n+1)v_{n} \right) \right|_{w}$$
+$$\left| \prod_{k=\nu}^{l-1} \prod_{j=1}^{m} \mathcal{A}_{d_0-1+\nu-d-k,j}^{s_j+h+\lfloor kg_1 \rfloor} \left( p_{d-\nu}(n+1)v_n \right) \right|_{w}$$
 
-$$= \left| \prod_{k=0}^{l-\nu-1} \prod_{j=1}^{m} \mathcal{A}_{d_{0}-1-d-k,j}^{s_{j}+h+\lfloor (k+\nu)g_{1} \rfloor} \left( p_{d-\nu}(n+1)v_{n} \right) \right|_{w}$$
+$$= \left| \prod_{k=0}^{l-\nu-1} \prod_{j=1}^{m} \mathcal{A}_{d_0-1-d-k,j}^{s_j+h+\lfloor (k+\nu)g_1 \rfloor} \left( p_{d-\nu}(n+1)v_n \right) \right|_{w}$$
 
 for  $n \geqslant (s+mh)(l-\nu) + m \sum_{k=\nu}^{l-1} \lfloor kg_1 \rfloor$  when  $p_{d-\nu}(x) \neq 0$  (in this case s'=s). Since  $\deg p_{d-\nu}(x) \leqslant \lfloor \nu g_1 \rfloor$ , we obtain from Lemma 2.2 that
 

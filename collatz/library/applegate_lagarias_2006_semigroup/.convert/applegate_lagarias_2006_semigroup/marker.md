@@ -53,9 +53,7 @@ The semigroup S permits the possibility of going "uphill" by taking an initial v
 
 One can now ask: is there a finite j and a finite list  $\{m_1, m_2, \dots m_r\}$  of integer elements in  $\mathcal{W}$  such that suitable multiplications by elements of this list will decrease elements in every residue class (mod  $2^j$ ) in this fashion? If so, this would yield a proof of the weak 3x + 1 conjecture by induction on n.
 
-This approach comes very close to succeeding, but there is an obstruction that in principle prevents it from succeeding. We found by computer search, for small values of j, multiplier lists that established decrease for every residue class  $\pmod{2^j}$  except for the class  $-1 \pmod{2^j}$ . These searches revealed that the class  $-1 \pmod{2^j}$  resisted elimination for  $12 \le j \le 30$ . We then looked for and found the following proof that the class  $-1 \pmod{2^j}$  can never be eliminated by this method. The iterates of a positive integer n in the congruence class  $-1 \pmod{2^j}$  will behave exactly the same way as -1 does for the first j steps, allowing multipliers. We may write the j-th iterate of -1 obtained using multipliers as  $\frac{m_1 m_2 \cdots m_j a(-1) + b}{2^j}$ , in which  $m_k$  is the multiplier used at the k-th step (we allow  $m_k = 1$ ), a is a power of 3, and b is a positive integer. For this multiplier sequence any  $n \equiv -1 \pmod{2^j}$  will map
-
-to  $\frac{m_1m_2\cdots m_jan+b}{2^j}$  after j steps. However we must have
+This approach comes very close to succeeding, but there is an obstruction that in principle prevents it from succeeding. We found by computer search, for small values of j, multiplier lists that established decrease for every residue class  $\pmod{2^j}$  except for the class  $-1 \pmod{2^j}$ . These searches revealed that the class  $-1 \pmod{2^j}$  resisted elimination for  $12 \le j \le 30$ . We then looked for and found the following proof that the class  $-1 \pmod{2^j}$  can never be eliminated by this method. The iterates of a positive integer n in the congruence class  $-1 \pmod{2^j}$  will behave exactly the same way as -1 does for the first j steps, allowing multipliers. We may write the j-th iterate of -1 obtained using multipliers as  $\frac{m_1 m_2 \cdots m_j a(-1) + b}{2^j}$ , in which  $m_k$  is the multiplier used at the k-th step (we allow  $m_k = 1$ ), a is a power of 3, and b is a positive integer. For this multiplier sequence any  $n \equiv -1 \pmod{2^j}$  will map to  $\frac{m_1m_2\cdots m_jan+b}{2^j}$  after j steps. However we must have
 
 $$\frac{(m_1m_2\cdots m_j)a(-1)+b}{2^j} \le -1,$$
 
@@ -116,11 +114,11 @@ $$c(s) = \frac{3^l m_1 m_2 \cdots m_k}{2^k},$$
 | 111001101     | 0.6152     | 0.6156      | → 4712 → 2356 → 1178 → 589 →      |
 |               |            |             | → 884 → 442 → 221                 |
 | 231 (mod 256) | 135/256    | 122/231     | 231 ∗ 5 = 1155 → 1733 → 2600 →    |
+|               |            |             |                                   |
 | 11100111      | 0.5273     | 0.5281      | → 1300 → 650 → 325 → 488 →        |
 |               |            |             | → 244 → 122                       |
 | 23 (mod 32)   | 27/32      | 20/23       | 23 → 35 → 53 → 80 → 40 → 20       |
 | 11101         | 0.8438     | 0.8696      |                                   |
-|               |            |             |                                   |
 
 <span id="page-5-0"></span>Table 1. Decreasing weak 3x + 1 paths, for x 6≡ 15 (mod 16)).
 
@@ -202,9 +200,7 @@ so that  $s_2 s_1 mx \le \frac{76}{79} \frac{130}{128} x = \frac{1235}{1264} x$ 
 
 ### 3. WILD INTEGERS
 
-The wild integers are the integers in the wild semigroup W. The "multiplier" approach begun in §2 required the use of multipliers that are wild integers, and indicated that in taking this approach one would need to consider an infinite set of multipliers. This in turn seems to require understanding the complete structure
-
-of the integer elements in W, which leads to investigation of the wild numbers conjecture.
+The wild integers are the integers in the wild semigroup W. The "multiplier" approach begun in §2 required the use of multipliers that are wild integers, and indicated that in taking this approach one would need to consider an infinite set of multipliers. This in turn seems to require understanding the complete structure of the integer elements in W, which leads to investigation of the wild numbers conjecture.
 
 In this section we establish properties of wild integers, giving criteria for establishing their existence. We first show that the elements in H in §2 are wild integers. Here we write  $g(n) = \frac{3n+2}{2n+1}$ .
 

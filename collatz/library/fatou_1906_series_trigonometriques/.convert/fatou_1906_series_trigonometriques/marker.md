@@ -26,9 +26,7 @@ Dans sa th~se (intdgrale, longueur, aire), parue dans les Annali di Matematica (
 
 I1 semble que l'introduction de ces notions de mesure et d'int6grale g~n6ralisde, qui constitue un progrbs important dans l'6tude des ensembles ponctuels et des fonctions de variables rdelles, peut dgalement servir h r6soudre des probl~mes qui se posent dans des branches anciennement cultivdes de l'analyse.
 
-D~j~ M. LEBESGUE, dans un m6moire paru dans les Annales de l']~cole normale sup6rieure, avait appliqu6 sa notion d'intdgrale h l'dtude des s6ries triffonomdtriques, et d6montr6 entre autres choses, que si une sdrie trigonom6trique est convergente et reprdsente une fonction born6e les coefficients de cette sdrie sont donnds par les formules d'EuLER-FOURIEa oh les intdgrales sont prises au sens ggn6ralis6 du mot. Or il existe effectivement des fonctions bornfies, non intdgrables au sens de RI~.~ANN, qui sont repr6sentables par une s~rie trigonom6trique convergente en tout point:
-
-ce résultat permet donc de mettre plus d'unité et de généralité dans la théorie de la série de FOURIER.
+D~j~ M. LEBESGUE, dans un m6moire paru dans les Annales de l']~cole normale sup6rieure, avait appliqu6 sa notion d'intdgrale h l'dtude des s6ries triffonomdtriques, et d6montr6 entre autres choses, que si une sdrie trigonom6trique est convergente et reprdsente une fonction born6e les coefficients de cette sdrie sont donnds par les formules d'EuLER-FOURIEa oh les intdgrales sont prises au sens ggn6ralis6 du mot. Or il existe effectivement des fonctions bornfies, non intdgrables au sens de RI~.~ANN, qui sont repr6sentables par une s~rie trigonom6trique convergente en tout point: ce résultat permet donc de mettre plus d'unité et de généralité dans la théorie de la série de FOURIER.
 
 Dans ce travail je démontre un résultat analogue relatif à l'intégrale de Poisson: si une fonction harmonique régulière à l'intérieur d'un cercle y reste bornée, elle peut s'exprimer à l'aide d'une intégrale de Poisson, l'intégrale étant prise au sens de M. Lebesgue.
 
@@ -63,11 +61,9 @@ $$F(r,\theta) = \frac{1}{2\pi} \int_{-\pi}^{+\pi} \frac{1 - r^2}{1 - 2r\cos(\the
 
 qui ddfinit une fonction harmonique rdguli6re ~ l'intdrieur du cercle de rayon I, et prenant sur la circonfdrence, en un point d'argument u o la valeur *f(Uo). 1* Ce dernier fair n'est d'ailleurs exact, en gdndral, que moyennant la continuit6 de ]u fonction pdriodique *f(u),* mats il importe de l'emarquer que, sous la seule condition que *f(u)* soit une fonction *sommable*  en valeur absolue, au sens que M. LEBESGUE attribue h ce mot, l'intdgrale prdcddente conserve un sens et ddfinit toujours une fonction harmonique; mats alors, lorsque le point (r, 0) se rapproche d'un point (I, uo) de la circonf6rence, la fonction F ne tend pas ndcessairement vers une valeur ddterminde. C'est l'dtude des diffdrentes particularit6s qui peuvent se prdsenter, quand *f(u)* prdsente des discontinuitds ou devient infini qui fair l'objet du pr6sent chapitre.
 
-Faisons d'abord une remarque gdndrale: la fapon dent se eomporte au voisinage du point (I, %) de la circonfdrence la fonction *F(r, 0),* ne ddpend que des valeurs de la fonction *f(u)* dans un intervalle aussi petit qu'on ]e veut, comprenant ie point u 0 h son intdrieur. En effet, partagons l'intdgrale (~) en deux parties, l'une relative h l'intervalle (a, b)comprenant le point uo, l'autre relative h l'arc compldmentaire S de la circonfdrence; la deuxi~me intdgrale partielle tend vers zdro quand le point *M(r, O)tend*  vers le point (I , uo) , car le ddnominateur: I *--:rcos(O--u) -~- r 2,* qui reprdsente le carr5 de la distance d'un point de l'arc S au point ~/[ finit par devenir supdrieur ~ un nombre positif fixe et comme par hypoth~se
+Faisons d'abord une remarque gdndrale: la fapon dent se eomporte au voisinage du point (I, %) de la circonfdrence la fonction *F(r, 0),* ne ddpend que des valeurs de la fonction *f(u)* dans un intervalle aussi petit qu'on ]e veut, comprenant ie point u 0 h son intdrieur. En effet, partagons l'intdgrale (~) en deux parties, l'une relative h l'intervalle (a, b)comprenant le point uo, l'autre relative h l'arc compldmentaire S de la circonfdrence; la deuxi~me intdgrale partielle tend vers zdro quand le point *M(r, O)tend*  vers le point (I , uo) , car le ddnominateur: I *--:rcos(O--u) -~- r 2,* qui reprdsente le carr5 de la distance d'un point de l'arc S au point ~/[ finit par devenir supdrieur ~ un nombre positif fixe et comme par hypoth~se *flf(u)ldu* a une valeur finie, il en rdsulte que notre intdgrale tend vers z~ro comme I--r ~, de telle sorte que les valeurs de *f(u) ~* l'ext~rieur de *(a, b)* n'ont aucune influence sur les valeurs limites de la fonetion harmonique.
 
 <sup>1</sup> V. p. ex. : P~CARD, *Traitd d'analyse,* tome I.
-
-*flf(u)ldu* a une valeur finie, il en rdsulte que notre intdgrale tend vers z~ro comme I--r ~, de telle sorte que les valeurs de *f(u) ~* l'ext~rieur de *(a, b)* n'ont aucune influence sur les valeurs limites de la fonetion harmonique.
 
 2. Supposons maintenant qu'au point u----%, la fonetion *f(u)* devienne infinie en restant positive, de telle sorte qu'elle soit continue pour u = uo, ~ condition de hi attribuer en ce point la valeur -t-cxv. I1 est facile de montrer darts ce casque *F(r, O)* tend vers + cxv quand le point *M(r, 8)* vient ~ se confondre avec le point *Mo(I , Uo).* En effet la fonetion *f(u)* sera positive darts un intervalle fini *CD* entourant le point M o.
 
@@ -84,9 +80,7 @@ de sorte que
 
 $$\frac{1}{2\pi}\int\limits_{PQ}\frac{1-r^2}{1-2r\cos(\theta-u)+r^2}f(u)du>\frac{M}{2\pi},$$
 
-si la fonction *f(u)* est constamment plus grande que M dans le champ
-
-d'int6gration. Choisissons alors un nombre positif ~ tel que dans l'inter- ,~alle *(Uo~ , u o + ~),* on air: f(u)>M, et prenons:
+si la fonction *f(u)* est constamment plus grande que M dans le champ d'int6gration. Choisissons alors un nombre positif ~ tel que dans l'inter- ,~alle *(Uo~ , u o + ~),* on air: f(u)>M, et prenons:
 
 $$r - r < \frac{\delta}{2}$$
 
@@ -100,9 +94,7 @@ route quantit6 donn6e quand le point M tend par un chemin queleonque vers le poi
 
 Examinons ensuite le cas oh *f(u)* devient infinie , en changeant brusquement de signe lorsque u traverse la valeur u 0.
 
-I1 est bien facile de pr6voir .que dans ee cas la fonction harmonique es~ ind~termin~e au voisinage du point M o et peut s'approcher autant qu'on le veut de tout nombre r6el. Pour nous en assurer menons la corde *RS* perpendiculaire ~ *02Fl* et supposons que le point M 0 soit extgrieur
-
-à RS, ce qui aura lieu si M est extérieur au cercle décrit sur  $OM_0$  comme diamètre. Pour tous les points extérieurs à RS, on aura
+I1 est bien facile de pr6voir .que dans ee cas la fonction harmonique es~ ind~termin~e au voisinage du point M o et peut s'approcher autant qu'on le veut de tout nombre r6el. Pour nous en assurer menons la corde *RS* perpendiculaire ~ *02Fl* et supposons que le point M 0 soit extgrieur à RS, ce qui aura lieu si M est extérieur au cercle décrit sur  $OM_0$  comme diamètre. Pour tous les points extérieurs à RS, on aura
 
 $$\frac{1-r^2}{1-2r\cos(\theta-u)+r^2} < 1$$
 
@@ -315,7 +307,7 @@ Faisons tendre r vers  $\iota$ ; d'après ce qui a été dit plus haut, le premi
 
 $$\frac{1}{\pi} \int_{-}^{+\pi} f^{2}(\theta) d\theta.$$
 
-Il en résulte que la série de puissances de r, à coefficients positifs, qui figure au second membre, reste convergente pour r=1, car dans le cas contraire elle deviendrait infinie pour r tendant vers 1; l'application du second théorème d'Abel sur les séries de puissances nous donne alors:
+Il en résulte que la série de puissances de r, à coefficients positifs, qui figure au second membre, reste convergente pour r=1, car dans le cas contraire elle deviendrait infinie pour r tendant vers I; l'application du second théorème d'Abel sur les séries de puissances nous donne alors:
 
 $$\frac{1}{\pi} \int_{-\pi}^{+\pi} f^{2}(\theta) d\theta = 2 a_{0}^{2} + \sum_{n=1}^{\infty} (a_{n}^{2} + b_{n}^{2})$$
 
@@ -372,9 +364,7 @@ $$I = \frac{1}{2\pi} \int_{0}^{+\pi} \frac{2r(1-r^{2})}{\Delta^{2}} \left[ 2r\si
 
 $$\Delta = 1 + r^{2} - 2r\cos u,$$
 
-i I1 peut ~tre utile de remarquer que si la s6rie ,~b~ + b~ est convergente, les s6ries ~-, n ~- sent absolument convergentes pour a > 2-"
-
-et l'on a
+i I1 peut ~tre utile de remarquer que si la s6rie ,~b~ + b~ est convergente, les s6ries ~-, n ~- sent absolument convergentes pour a > 2-" et l'on a
 
 $$\lim_{u=0} \frac{f(u) + f(-u)}{u^2} = 0 \quad \text{par hypothèse.}$$
 
@@ -610,16 +600,14 @@ La seconde partie sera plus petite que:
 
 $$\frac{1}{2\pi r} \left( \frac{1-r}{2\sin\frac{\eta}{2}} \right)^2. M$$
 
-M désignant le module maximum de  $\varphi(t)$  dans  $(0, \pi)$ ; le facteur élevé au carré ayant une limite nulle, cette deuxième partie tend aussi vers zéro uniformément. Donc pour que  $\Phi(r, \theta)$  ait une limite pour r = 1, il faut et il suffit que l'intégrale
+M désignant le module maximum de  $\varphi(t)$  dans  $(0, \pi)$ ; le facteur élevé au carré ayant une limite nulle, cette deuxième partie tend aussi vers zéro uniformément. Donc pour que  $\Phi(r, \theta)$  ait une limite pour r=1, il faut et il suffit que l'intégrale
 
 (2) 
 $$\int_{a}^{t} [f(\theta+t) - f(\theta-t)] \cot \frac{t}{2} dt$$
 
 ait une limite quand  $\varepsilon$  tend vers zéro par valeurs positives et pour que  $O(r, \theta)$  tend uniformément vers la limite quand r tend vers l'unité il faut et il suffiit que l'intégrale (2) tende uniformément vers la limite.
 
-Si cette condition est remplie, la fonction harmonique  $\Phi(r, \theta)$  prendra
-
-sur le cercle de rayon 1, une suite de valeurs continues et bien déterminées représentées au facteur  $\frac{1}{2\pi}$  près, par la limite de l'expression (2) quand  $\varepsilon$  tend vers zéro; ce sera encore, si l'on veut, la valeur principale (au sens de Cauchy) de l'intégrale
+Si cette condition est remplie, la fonction harmonique  $\Phi(r, \theta)$  prendra sur le cercle de rayon 1, une suite de valeurs continues et bien déterminées représentées au facteur  $\frac{1}{2\pi}$  près, par la limite de l'expression (2) quand  $\varepsilon$  tend vers zéro; ce sera encore, si l'on veut, la valeur principale (au sens de Cauchy) de l'intégrale
 
 $$-\frac{1}{2\pi}\int_{-\pi}^{+\pi}f(\theta+t)\cot \frac{t}{2}dt.$$
 
@@ -800,9 +788,7 @@ Nous voyons aussi que les coefficients  $a_n$  et  $b_n$  tendent vers zéro ave
 
 $$\sum_{n=0}^{\infty} (a_n^2 + b_n^2) = \sum_{n=0}^{\infty} |c_n|^2$$
 
-est convergente. Si donc, pour une série de Taylor, de rayon de convergence égal à un, cette condition n'est pas remplie, on peut affirmer
-
-qu'eUe n'est pas born6e, c-est-~-dire qu'elle prend des valeurs infiniment grandes, au voisinage de certains points de son cercle de convergence.
+est convergente. Si donc, pour une série de Taylor, de rayon de convergence égal à un, cette condition n'est pas remplie, on peut affirmer qu'eUe n'est pas born6e, c-est-~-dire qu'elle prend des valeurs infiniment grandes, au voisinage de certains points de son cercle de convergence.
 
 En tout point r~gulier du cercle de convergence, les fonctions *f(u)*  et *g(u)* ayant des d615v6es, leurs sdries de FOURIER sont convergentes; il en rdsulte que ~(~) es~ convergente en tout point r6gulier de son eercle de convergence.
 
@@ -1049,9 +1035,7 @@ d~O~l <sup>9</sup>
 
 $$\lim_{r=1} \inf P(r, \theta) \ge f_n(\theta).$$
 
-Mais on a f.(O)= *f(O)* pour tous les points de rensemble E,. Or l'en-
-
-semble des points communs ~ tousles ensembles *C(E,)a* une mesure nulle; il en est de m~me de l'ensemble (F i +F, +... +F.+ ...). On aura done:
+Mais on a f.(O)= *f(O)* pour tous les points de rensemble E,. Or l'ensemble des points communs ~ tousles ensembles *C(E,)a* une mesure nulle; il en est de m~me de l'ensemble (F i +F, +... +F.+ ...). On aura done:
 
 $$\lim_{r=1} \inf P(r, \theta) \ge f(\theta)$$
 
@@ -1369,9 +1353,7 @@ Ainsi la condition nécessaire et suffisante pour que la série
 
 $$\sum (a_n \cos n\theta + b_n \sin n\theta),$$
 
-où  $na_n$  et  $nb_n$  tendent vers zéro avec  $\frac{1}{n}$  soit convergente pour une valeur dé-
-
-term née de  $\theta$ , est que la fonction  $g(\theta)$  obtenue en intégrant terme à terme la série proposée ait une dérivée  $g'(\theta)$ , qui est alors égale à la somme de la série donnée.
+où  $na_n$  et  $nb_n$  tendent vers zéro avec  $\frac{1}{n}$  soit convergente pour une valeur déterm née de  $\theta$ , est que la fonction  $g(\theta)$  obtenue en intégrant terme à terme la série proposée ait une dérivée  $g'(\theta)$ , qui est alors égale à la somme de la série donnée.
 
 En particulier, si  $\sum (a_n \cos n\theta + b_n \sin n\theta)$  est convergente en tous les points d'un intervalle, elle y représente une fonction dérivée c'est-à-dire une fonction qui ne peut passer d'une valeur à une autre sans prendre toutes les valeurs intermédiaires.
 
@@ -1492,9 +1474,7 @@ sera convergento.
 
 Si l'on suppose maintenant, non plus que los coefficients tendent vers zdro, mats qu'ils restent finis, il r6sulte du raisonnoment de RI~,~A~ que la diffgrence entre A o + A 1 +... + A, et l'int6grale consid&6e par lui reste born6e ~quand n crolt ind6finiment; *il en rdsulte qu'en tout point rdgulier du cercle de convergence, la sdrie dolt osciller entre des limites finies.* 
 
-Cos thdor6mes permettent d~ns un grand nombre de cas de mettro en 6vidence certains points singuliers d'une sdrie de TAYLOa sur son cercle de convergence; on peut d'ailleurs en augmenter le champ d'application en utilisant le principe de multiplication des singularit~s de M. ]~ADAMARD: si en multipliant los coefficients de la sdrie donnde par ceux d'une sdrie connuc admet~ant par exemple le point z ~ i comme point singulier unique,
-
-on obtient une nouvelle s~rie dent les coefficients tendent vers z6ro, sans former une s6rie absolument eonvergente, tous los points de divergence que l'on pourra mettre en ~videnee sur le eerele de convergence, seront des points singuliers pour la s~rie propos~e.
+Cos thdor6mes permettent d~ns un grand nombre de cas de mettro en 6vidence certains points singuliers d'une sdrie de TAYLOa sur son cercle de convergence; on peut d'ailleurs en augmenter le champ d'application en utilisant le principe de multiplication des singularit~s de M. ]~ADAMARD: si en multipliant los coefficients de la sdrie donnde par ceux d'une sdrie connuc admet~ant par exemple le point z ~ i comme point singulier unique, on obtient une nouvelle s~rie dent les coefficients tendent vers z6ro, sans former une s6rie absolument eonvergente, tous los points de divergence que l'on pourra mettre en ~videnee sur le eerele de convergence, seront des points singuliers pour la s~rie propos~e.
 
 Exemples. I. Consid6rons la s6rie sulvante, 6tudi~e par M. HADA-MARD dans sa th~se: ~
 
@@ -1559,9 +1539,7 @@ Signalons dgalement la proposition suivante, qui ddcoule aisdment de ce qui a gi
 
 Iqous allons donner maintenant quelques indications sur le rble que peut jouer la 'question de l'approximation des nombres incommensurables dans l'dtude de certaines particularit6s que peuvent prgsenter les sdries trigonomdtriques.
 
-Soit x un nombre incommensurable, ql q~... q,-.. une suite d'entiers positifs croissants et considgrons les valeurs approchges par execs et par dgfaut de x ~ I z ~ pr~s. Je dis que si l'on a constamment ql' q~'''" q, q,+l~ 2q, les valeurs par exc~s ne eroissent pas et les valeurs par d~faut ne dgcroissent pas. En effet le segment (P~ l~ + i) a pour longueur 1 qn I 2 **-->--;** il en rgsulte qu'il renferme en ggn~ral au moins deux points
-
-h dont les abseisses son~ de la forme q.+x de x ~ q-- pros par dfifaut, on aura: Si done P~ est la valeur approchge q.
+Soit x un nombre incommensurable, ql q~... q,-.. une suite d'entiers positifs croissants et considgrons les valeurs approchges par execs et par dgfaut de x ~ I z ~ pr~s. Je dis que si l'on a constamment ql' q~'''" q, q,+l~ 2q, les valeurs par exc~s ne eroissent pas et les valeurs par d~faut ne dgcroissent pas. En effet le segment (P~ l~ + i) a pour longueur 1 qn I 2 **-->--;** il en rgsulte qu'il renferme en ggn~ral au moins deux points h dont les abseisses son~ de la forme q.+x de x ~ q-- pros par dfifaut, on aura: Si done P~ est la valeur approchge q.
 
 $$\frac{p_n}{q_n} < \frac{p_{n+1}}{q_{n+1}} < x < \frac{p_{n+1}+1}{q_{n+1}} < \frac{p_n+1}{q_n}.$$
 

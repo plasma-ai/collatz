@@ -437,9 +437,7 @@ Wir betraehten nun die Summen aus den a(1),.., a(e): s~ ~ a(1)~ *~- a(5) + a(9)-
 
 $$a^{(4\nu-8)} = a_{i_1}, \ a^{(4\nu-7)} = a_{i_2}, \ldots, \ a^{(5)} = a_{i_{\nu-1}}, \ a^{(1)} = a_{i_{\nu}}$$
 
-eine Folge mit folgenden Eigenschaffen: 1. Die Differenzen *atk--at~+,*  sind wenigstens gleieh 8. 2. Ist ein ai, unter diesen gleich 1, so ist das vorhergehende a (ate-1) aueh gleieh 1. 3. Die Summe der *at~* ist grOl~er als log *qt,* wo i nicht kleiner ist als alle Indizes *ik.* 4. Alle *ik* sind
-
-ungerade (oder alle gerade). Wir ordnen nun jedem *ai~* eine Zahl b~ zu, indem wir setzen
+eine Folge mit folgenden Eigenschaffen: 1. Die Differenzen *atk--at~+,*  sind wenigstens gleieh 8. 2. Ist ein ai, unter diesen gleich 1, so ist das vorhergehende a (ate-1) aueh gleieh 1. 3. Die Summe der *at~* ist grOl~er als log *qt,* wo i nicht kleiner ist als alle Indizes *ik.* 4. Alle *ik* sind ungerade (oder alle gerade). Wir ordnen nun jedem *ai~* eine Zahl b~ zu, indem wir setzen
 
 $$b_k = \left[\frac{a_{i_k}}{2}\right](a_{i_k} \ge 2), \quad b_k = 1 (a_{i_k} = 1).$$
 

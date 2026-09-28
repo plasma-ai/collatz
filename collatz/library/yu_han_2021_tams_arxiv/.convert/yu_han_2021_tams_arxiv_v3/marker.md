@@ -270,7 +270,7 @@ otherwise if  $j \in W(A, a)$  we can still write
 
 $$\frac{\mu(B(a, 2^{-j-1}))}{\mu(B(a, 2^{-j}))} \ge D^{-1}.$$
 
-Since W(A, a) has natural density 0 uniformly across  $a \in A$ , we see that for all  $\epsilon > 0$  there exist a  $N_{\epsilon}$  such that for all  $a \in A, N \ge N_{\epsilon}$  we have
+Since W(A, a) has natural density 0 uniformly across  $a \in A$ , we see that for all  $\epsilon > 0$  there exist a  $N_{\epsilon}$  such that for all  $a \in A$ ,  $N \ge N_{\epsilon}$  we have
 
 $$\#W(A,a) \cap [1,N] \le \epsilon N.$$
 
@@ -508,9 +508,7 @@ $$\#W_K \cap [a, a+N] = O(N^{27s}).$$
 
 <span id="page-14-0"></span>In this section we introduce Sinai's factor theorem and prove Theorem 7.8. The main technicalities here are similar to that in [W19, Section 6] and our Theorem 7.8 can be seen as a generalization of [W19, Theorem 6.1].
 
-To have a intuitive idea in mind, consider a sequence of i.i.d random variables  $\{X_n\}_{n\geq 1}$  with values in  $\{0,1\}$  For any irrational number  $\alpha$  we consider the sequence  $\{X_nR_\alpha^n(0)\}_{n\geq 1}$ . Intuitively, imagine a casino with a clock (which is unrealistic) with only one finger rotating with irrational angular speed ( $+\alpha \mod 1$  system). Whenever a gambler throws a coin with head up then he will check the clock. Then a sample path of the above random sequence would be a series of time a gambler observed. The results in this section can be intuitively stated as follows. For each gambler, almost surely, the time series he observed equidistributes in [0,1], that is, the time series he observed does not depend
-
-on whether he is winning or losing. We shall discuss various different aspects towards the above intuition.
+To have a intuitive idea in mind, consider a sequence of i.i.d random variables  $\{X_n\}_{n\geq 1}$  with values in  $\{0,1\}$  For any irrational number  $\alpha$  we consider the sequence  $\{X_nR_\alpha^n(0)\}_{n\geq 1}$ . Intuitively, imagine a casino with a clock (which is unrealistic) with only one finger rotating with irrational angular speed ( $+\alpha \mod 1$  system). Whenever a gambler throws a coin with head up then he will check the clock. Then a sample path of the above random sequence would be a series of time a gambler observed. The results in this section can be intuitively stated as follows. For each gambler, almost surely, the time series he observed equidistributes in [0,1], that is, the time series he observed does not depend on whether he is winning or losing. We shall discuss various different aspects towards the above intuition.
 
 7.1. **Bernoulli system.** Let  $\Lambda$  be a finite set of symbols and let  $\Omega = \Lambda^{\mathbb{N}}$  be the space of one sided infinite sequences over  $\Lambda$ . We define S to be the shift operator, namely, for  $\omega = \omega_1 \omega_2 \cdots \in \Omega$ ,
 
@@ -540,7 +538,7 @@ $$A_{K(x,B)}(\alpha) = \overline{\{R_{\alpha}^k(0)\}}_{k \in K(x,B)}.$$
 
 $$A_{K(\omega,B_i)\cap K}$$
 
-has Lebesgue measure at least  $\rho - \delta$ .
+*has Lebesgue measure at least*  $\rho - \delta$ .
 
 *Proof.* For each  $i \in \mathcal{I}$ ,  $K(\omega, B_i)$  can be essentially viewed as a random sequence of integers obtained by deciding to choose each integer independently with probability  $\mu(B_i)$ . It is helpful to have this intuition in mind for what follows. We see that for almost all  $\omega \in \Omega$ , by the ergodicity of Bernoulli systems,
 
@@ -722,7 +720,7 @@ continuous and therefore  $\mu$  is S-invariant (see Theorem 3.3, statement 3). 
 
 $$\lim_{N \to \infty} \frac{1}{N} \sum_{i=0}^{N-1} g(S^{i}(a', t')).$$
 
-Thus for  $\mu$ .a.e (a', t') we denote  $\mu_{a',t'}$  to be the ergodic component of (a', t') and we see that,
+Thus for  $\mu$ .a.e (a',t') we denote  $\mu_{a',t'}$  to be the ergodic component of (a',t') and we see that,
 
 $$\lim_{N \to \infty} \frac{1}{N} \sum_{i=0}^{N-1} g(S^i(a', t')) = \int g(a, t) \mu_{a', t'}(a, t).$$
 
@@ -803,9 +801,7 @@ $$K = \{k \in \mathbb{N} : S^k(a'', t'') \in M_n\} \cap W'(a'', t'')$$
 
 has natural density at least  $\rho-\delta$ . For each  $k\in K$  we see that  $S^k(a'',t'')\in M_n$  and  $g(S^k(a'',t''))=1$ . Denote  $a_k'',t_k''$  to be the  $[0,1]^2$  and [0,1] components of  $S^k(a'',t'')$  respectively. Then we can find a point  $b_k''\in A$  such that  $|\pi_Y(a_k''-b_k'')|\in [0.5,1]$  and the line segment  $[a_k'',b_k'']$  has slope  $3^{t_k''}$ . This implies that  $|a_k''-b_k''|\in [0.5,\sqrt{2}]\subset [1/6,1.5]$ .
 
-As  $\mathcal{M}_n$  is a collection of at most  $O(2^{\delta n})$  many atoms in  $\vee_{i=0}^n S^{-i}\mathcal{A}$ , the  $[0,1]^2$  component of  $\mathcal{M}_n$  consist at most  $O(2^{\delta n})$  many almost squares, notices that they are not necessary disjoint. We denote the  $[0,1]^2$  component of  $\mathcal{M}_n$  as  $\mathcal{Q}_n$  and we see that for each  $k\in K$ , there exist a  $Q\in \mathcal{Q}_n$  such that  $a_k''\in Q$ . It is also easy to see that  $t_k''=R_\alpha^k(t'')$ . Let  $t^*$  be a limit point of  $\{t_k''\}_{k\in K}$ . Since  $\mathcal{Q}_n$  is a finite collection of closed sets we see that  $\bigcup_{Q\in\mathcal{Q}_n}Q$  s a closed set. Assume that  $\lim_{j\to\infty}t_{k_j}''=t^*$  for a subsequence  $\{k_j\}_{j\in\mathbb{N}}$  of K. Then  $\{a_{k_j}''\}_{j\in\mathbb{N}}$  has a limit point  $a^*$  in  $\bigcup_{Q\in\mathcal{Q}_n}Q$ . Since  $A_3,A_2$  are compact we see that this limit point is contained in  $A_3\times A_2$  as well. Moreover since A is also compact we see that we can assume the sequence  $\{b_{k_j}\}_{j\in\mathbb{N}}$  converges to a limit point  $b^*$  in A and  $|b^*-a^*|\in[1/6,1.5]$  and the line segment  $[a^*,b^*]$  has slope  $3^{t^*}$ . We have seen that  $A_K=\overline{\{R_\alpha^k(t''):k\in K\}}$  has Lebesgue measure at least  $\rho-\delta$ , see Lemma 5.1. Recall the smooth map  $e:[0,1]\to S^1$  constructed in the proof of Theorem 1.5. Then it is easy to see that there exists constant c>0 such that we can find a set E of directions with Lebesgue measure at least  $c(\rho-\delta)$  such that for each  $e'\in E$  there is a
-
-point  $x_{e'} \in A_3 \times A_2$  and  $Q \in \mathcal{Q}_n$  such that  $x_{e'} \in Q$ . Moreover there exists  $y_{e'} \in A$  with distance  $|x_{e'} - y_{e'}| \in [1/6, 1.5]$  and
+As  $\mathcal{M}_n$  is a collection of at most  $O(2^{\delta n})$  many atoms in  $\vee_{i=0}^n S^{-i}\mathcal{A}$ , the  $[0,1]^2$  component of  $\mathcal{M}_n$  consist at most  $O(2^{\delta n})$  many almost squares, notices that they are not necessary disjoint. We denote the  $[0,1]^2$  component of  $\mathcal{M}_n$  as  $\mathcal{Q}_n$  and we see that for each  $k\in K$ , there exist a  $Q\in \mathcal{Q}_n$  such that  $a_k''\in Q$ . It is also easy to see that  $t_k''=R_\alpha^k(t'')$ . Let  $t^*$  be a limit point of  $\{t_k''\}_{k\in K}$ . Since  $\mathcal{Q}_n$  is a finite collection of closed sets we see that  $\bigcup_{Q\in\mathcal{Q}_n}Q$  s a closed set. Assume that  $\lim_{j\to\infty}t_{k_j}''=t^*$  for a subsequence  $\{k_j\}_{j\in\mathbb{N}}$  of K. Then  $\{a_{k_j}''\}_{j\in\mathbb{N}}$  has a limit point  $a^*$  in  $\bigcup_{Q\in\mathcal{Q}_n}Q$ . Since  $A_3,A_2$  are compact we see that this limit point is contained in  $A_3\times A_2$  as well. Moreover since A is also compact we see that we can assume the sequence  $\{b_{k_j}\}_{j\in\mathbb{N}}$  converges to a limit point  $b^*$  in A and  $|b^*-a^*|\in[1/6,1.5]$  and the line segment  $[a^*,b^*]$  has slope  $3^{t^*}$ . We have seen that  $A_K=\overline{\{R_\alpha^k(t''):k\in K\}}$  has Lebesgue measure at least  $\rho-\delta$ , see Lemma 5.1. Recall the smooth map  $e:[0,1]\to S^1$  constructed in the proof of Theorem 1.5. Then it is easy to see that there exists constant c>0 such that we can find a set E of directions with Lebesgue measure at least  $c(\rho-\delta)$  such that for each  $e'\in E$  there is a point  $x_{e'} \in A_3 \times A_2$  and  $Q \in \mathcal{Q}_n$  such that  $x_{e'} \in Q$ . Moreover there exists  $y_{e'} \in A$  with distance  $|x_{e'} - y_{e'}| \in [1/6, 1.5]$  and
 
 $$\frac{y_{e'} - x_{e'}}{|y_{e'} - x_{e'}|} = e'.$$
 

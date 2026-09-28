@@ -93,11 +93,9 @@ We assign to each edge of a 3x + 1 tree between depth d and d - 1 an edge label 
 
 The structure of a pruned 3x + 1 tree  $T_k^*(a)$  of depth k is its isomorphism class as a rooted, edge-labelled tree. That is, we say that two pruned 3x + 1 trees  $T_k^*(a)$  and  $T_k^*(b)$  have the same structure if they are isomorphic as rooted trees by an isomorphism that preserves edge labels. The structure of a "pruned" 3x + 1 tree  $T_k^*(a)$  is completely determined by knowledge of  $a \pmod{3^{l+2}}$ , where  $l = w_{max}(a)$ . To demonstrate this, we grow the tree from the root, labelling each new node  $n \pmod{3^m}$ , where m is determined recursively, as follows. The root node is assigned  $m = w_{max}(a) + 2$ . For each node  $n \pmod{3^m}$  at level d, we assert  $m \ge 2$ , and if  $n \equiv 1, 4, 5$  or  $n \pmod{9}$  there is a single edge labelled  $n \pmod{9}$  there is one node at level  $n \pmod{4}$  as above plus a second edge labelled  $n \pmod{9}$ , there is one node at depth  $n \pmod{4}$  as above plus a second edge labelled  $n \pmod{9}$ , there is one node at depth  $n \pmod{4}$  as above plus a second edge labelled  $n \pmod{9}$ , there is one node at depth  $n \pmod{4}$ . Since we started with  $n \pmod{4}$  at the root node, and since no path has more than  $n \pmod{4}$  edge labels of  $n \pmod{4}$ , the value of the exponents  $n \pmod{4}$  stays at least 2 all the way to, and including, the leaves at level  $n \pmod{4}$ 
 
-We can improve on this bound, in one circumstance. We say that a tree  $\mathcal{T}_k^*(a)$  is *critical* at max-weight (or max-level) l if it has max-weight  $w_{max}(a) = l$  and if
+We can improve on this bound, in one circumstance. We say that a tree  $\mathcal{T}_k^*(a)$  is *critical* at max-weight (or max-level) l if it has max-weight  $w_{max}(a) = l$  and if all nodes at depth k-1 have weights  $w_{max}(a)-1$  or less in their path to the root. The structure of a critical tree is completely determined by  $a \pmod{3^{l+1}}$  where  $l=w_{max}(a)$ , rather than  $a \pmod{3^{l+2}}$ . The proof is the same as before, noting that the exponent  $m \geq 2$  on every node up to and including depth k-1, but m=1 may occur on some leaf nodes, on paths of weight exactly  $w_{max}(a)$ .
 
 FIGURE 1. 3x+1 trees  $\mathcal{T}_k(a)$  and "pruned" 3x+1 tree  $\mathcal{T}_k^*(a)$ 
-
-all nodes at depth k-1 have weights  $w_{max}(a)-1$  or less in their path to the root. The structure of a critical tree is completely determined by  $a \pmod{3^{l+1}}$  where  $l=w_{max}(a)$ , rather than  $a \pmod{3^{l+2}}$ . The proof is the same as before, noting that the exponent  $m \geq 2$  on every node up to and including depth k-1, but m=1 may occur on some leaf nodes, on paths of weight exactly  $w_{max}(a)$ .
 
 For trees of depth k one has  $l \leq k$ , and the case l = k is necessarily critical, so by the discussion above all pruned tree structures  $\mathcal{T}_k^*(a)$  are determined by  $a \pmod{3^{k+1}}$ . Thus there are at most  $2 \cdot 3^k$  distinct pruned tree structures  $\mathcal{T}_k^*(a)$  of depth k. The actual number R(k) of distinct tree structures is smaller but still grows exponentially in k.
 
@@ -115,13 +113,11 @@ where k is the depth of the tree, and l is its criticality level.
 
 #### 3. Lower Bound Certificates
 
-We describe a finite set of information ("certificates") that are sufficient to yield proof that there are infinitely many  $n \ge 1$  having a finite total stopping time whose
+We describe a finite set of information ("certificates") that are sufficient to yield proof that there are infinitely many  $n \ge 1$  having a finite total stopping time whose ones-ratio satisfies the lower bound
 
 <span id="page-7-0"></span>
 
 FIGURE 2. "Pruned" 3x+1 tree  $\mathcal{T}^*_{[k]}(\mathbf{c})$  with  $\mathbf{c}=110,$  for  $a=(011)_3.$ 
-
-ones-ratio satisfies the lower bound
 
 $$\rho(n) \ge \alpha .$$
 
@@ -201,7 +197,7 @@ We can find an infinite path  $\mathbf{s} = (s_1, s_2, s_3, \dots) \in \{0, 1\}^
 
 $$\mathbf{c}(a) = (c_0, c_1, c_2, c_3, \dots) \in \{0, 1, 2\}^{\mathbb{N}_0};$$
 
-in which  $c_0 \neq 0$  and  $c_j = 0$  for all sufficiently large j. Then  $\mathbf{c}(a)$  has a prefix in the certificate  $\mathcal{C}$ , of length l+1, say. By property (ii) of the certificate, there exists a
+in which  $c_0 \neq 0$  and  $c_j = 0$  for all sufficiently large j. Then  $\mathbf{c}(a)$  has a prefix in the certificate  $\mathcal{C}$ , of length l+1, say. By property (ii) of the certificate, there exists a path in the associated tree  $\mathcal{T}_{[l_1]}^*(\mathbf{c}(a))$  from leaf node n to a with
 
 <span id="page-10-0"></span>
 
@@ -245,8 +241,6 @@ in which  $c_0 \neq 0$  and  $c_j = 0$  for all sufficiently large j. Then  $\ma
 | 222                | 2 | 2     | 11              | 6     | 100001          |
 
 Table 2. Strong certificate for  $\rho = \frac{1}{3}$ 
-
-path in the associated tree  $\mathcal{T}_{[l_1]}^*(\mathbf{c}(a))$  from leaf node n to a with
 
 $$T^{(k_1)}(n_1) = a$$
 
@@ -364,7 +358,7 @@ $$\rho(n) \ge \min[\rho(n; 41), \rho(41)] \ge \frac{14}{29},$$
 
 as required.
 
-The corresponding results for strong certificates are given in Table [4](#page-15-0), giving the maximal value of α for which a strong certificate exists having trees with all critical paths having at most l ones. This table is slightly less extensive because
+The corresponding results for strong certificates are given in Table [4](#page-15-0), giving the maximal value of α for which a strong certificate exists having trees with all critical paths having at most l ones. This table is slightly less extensive because larger searches were required. The breakpoint values of α are not the same as for certificates. In many cases they do not involve a larger depth for the largest tree, but sometimes do.
 
 <span id="page-15-0"></span>
 
@@ -401,8 +395,6 @@ The corresponding results for strong certificates are given in Table [4](#page-1
 
 Table 4. Size and depth of strong certificates
 
-larger searches were required. The breakpoint values of α are not the same as for certificates. In many cases they do not involve a larger depth for the largest tree, but sometimes do.
-
 Let πα(x) count the number of n with 1 < n ≤ x which have finite total stopping time and ones-ratio ρ(n) ≥ α.
 
 Theorem 4.2. *A strong certificate* C *exists for ones-ratio* α = ≈ 0.4745*. Furthermore there is a positive constant* c *such that*
@@ -417,11 +409,9 @@ We now briefly describe the search method to find the maximal value of  $\alpha$
 
 The straightforward method of computation to determine the critical path for a given 3x+1 tree is to compute the entire tree. If the maximal level l to be searched is known in advance (as it is in the incremental search algorithm above) then we can get a speedup by pruning all branches of the tree at the point where they cannot contribute any critical path, i.e. even if extended to the full allowed depth  $k = \lfloor \frac{l}{\alpha} \rfloor$  with all edge labels 1 they never have ones-ratio exceeding  $\alpha$ .
 
-<span id="page-17-0"></span>To conclude the computational results, we give statistics on the structure of the certificates found, as described by the number of open vectors remaining at a given level l ′ ≤ l of the certificate search; this value counts the number of prefixes in the certificate having length at least l ′ . We present data on these values for different values of α. This data is plotted on a logarithmic scale in Figure 3. When
+<span id="page-17-0"></span>To conclude the computational results, we give statistics on the structure of the certificates found, as described by the number of open vectors remaining at a given level l ′ ≤ l of the certificate search; this value counts the number of prefixes in the certificate having length at least l ′ . We present data on these values for different values of α. This data is plotted on a logarithmic scale in Figure 3. When extrapolated, this data makes some indication of what depth of tree one is likely to have to search to get a certificate for larger values of α than we obtained. The rate of increase of α must slow down as l increases, so we view this extrapolation as indicating a *lower bound* on the depth to which one will have to search. We note, however, that the data in Figure [3](#page-14-0) exhibits some irregular jumps the value of α, including a strange non-increase in the value of α from level l = 5 to l = 6.
 
 Figure 3. Number of open vectors in C by depth, for various values of α
-
-extrapolated, this data makes some indication of what depth of tree one is likely to have to search to get a certificate for larger values of α than we obtained. The rate of increase of α must slow down as l increases, so we view this extrapolation as indicating a *lower bound* on the depth to which one will have to search. We note, however, that the data in Figure [3](#page-14-0) exhibits some irregular jumps the value of α, including a strange non-increase in the value of α from level l = 5 to l = 6.
 
 ### 5. Discussion
 
@@ -437,11 +427,11 @@ It remains surprising (to us) that a search to depth 60 of all trees was insuffi
 
 $$\gamma_0 \ge \frac{2}{\log 4/3} \approx 6.95212,$$
 
-a bound which is believed to apply to the vast majority of initial values n. The statistical evidence provided by the cutoff values for increasing values of the ones ratio from 0.41 through 0.48, when extrapolated, seem to indicate that a search to
+a bound which is believed to apply to the vast majority of initial values n. The statistical evidence provided by the cutoff values for increasing values of the ones ratio from 0.41 through 0.48, when extrapolated, seem to indicate that a search to max-weight l of at least 38, which corresponds to trees of depth 76, will be needed. We experimented on growing a few trees starting from the certificate with onesratio 0.48 to see how deep they had to become before a path with ones ratio of 0.50 or greater appeared; these seemed to require depth around 68. If this represents the "knee" of the curve for 0.50 in Figure [3](#page-17-0), then perhaps the depth necessary for a certificate might be smaller, say 72. In any case this would require a very large computation.
 
 <sup>3</sup> We actually require only that each such tree contain some subtree containing the root vertex, of possibly smaller depth, having a path which achieves the given bound γ ≥ γ<sup>0</sup>
 
-<span id="page-19-0"></span>max-weight l of at least 38, which corresponds to trees of depth 76, will be needed. We experimented on growing a few trees starting from the certificate with onesratio 0.48 to see how deep they had to become before a path with ones ratio of 0.50 or greater appeared; these seemed to require depth around 68. If this represents the "knee" of the curve for 0.50 in Figure [3](#page-17-0), then perhaps the depth necessary for a certificate might be smaller, say 72. In any case this would require a very large computation.
+<span id="page-19-0"></span>
 
 With regard to extending the computations further, we note that the certificate search algorithm of §4 is well suited to parallel and distributed computation, since each open vector can be analyzed separately. Thus it should be possible to search to considerably greater depth using a network of machines. We leave a rigorous proof of the lower bound <sup>1</sup> 2 as a challenge to future researchers.
 

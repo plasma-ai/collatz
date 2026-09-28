@@ -26,11 +26,9 @@ $$\Phi \circ S \circ \Phi^{-1} = T.$$
 
 In fact T is metrically conjugate to S: one map  $\Phi$  satisfying (1.3) preserves the 2-adic measure. Thus T is Bernoulli.
 
-The map  $\Phi$  is determined by (1.3) up to multiplication on the right by an automorphism of the shift S. It is known that the automorphism group of S is
+The map  $\Phi$  is determined by (1.3) up to multiplication on the right by an automorphism of the shift S. It is known that the automorphism group of S is isomorphic to Z/2Z, with nontrivial element V (x) = −1−x. (See [6, Theorem 6.9] and the introduction to [3].) We obtain a unique function Φ by adding to (1.3) the side condition Φ(0) = 0. We call Φ the 3x + 1 conjugacy map. This function has been constructed several times, apparently first in [8], where Φ−<sup>1</sup> is denoted Q∞, and also in [1], [2].
 
 <sup>1991</sup> Mathematics Subject Classification. Primary 11B75.
-
-isomorphic to Z/2Z, with nontrivial element V (x) = −1−x. (See [6, Theorem 6.9] and the introduction to [3].) We obtain a unique function Φ by adding to (1.3) the side condition Φ(0) = 0. We call Φ the 3x + 1 conjugacy map. This function has been constructed several times, apparently first in [8], where Φ−<sup>1</sup> is denoted Q∞, and also in [1], [2].
 
 An important property of Φ is that it is solenoidal. Here we say that a function f on Z<sup>2</sup> is solenoidal if, for every n, it induces a function mod 2n, i.e.,
 

@@ -177,7 +177,7 @@ This is the Main Theorem of [CZ04, p. 2], a consequence of the Schmidt subspace 
 
 $$||(3/2)^{a+s_0} - (3/2)^a|| \le \theta^{a+s_0}.$$
 
-*Proof.* Apply Theorem 4.1 with  $\delta = (3/2)^{s_0} - 1$  (a fixed nonzero rational), q = 1, and  $u = (3/2)^a \in \Gamma$ , so that  $\delta qu = (3/2)^{a+s_0} - (3/2)^a$  and  $\mathrm{H}(u) = 3^a$ . The hypotheses  $|\delta qu| > 1$  and  $||\delta qu|| > 0$  hold for  $a \geq 2$  (Lemma 2.8), and the threshold is met with  $\epsilon = \log \theta^{-1}/(2\log 3)$ , since  $\theta^{a+s_0} \leq \theta^a < (3^a)^{-\epsilon}$ . Finiteness follows.
+*Proof.* Apply Theorem 4.1 with  $\delta = (3/2)^{s_0} - 1$  (a fixed nonzero rational), q = 1, and  $u = (3/2)^a \in \Gamma$ , so that  $\delta qu = (3/2)^{a+s_0} - (3/2)^a$  and  $H(u) = 3^a$ . The hypotheses  $|\delta qu| > 1$  and  $||\delta qu|| > 0$  hold for  $a \ge 2$  (Lemma 2.8), and the threshold is met with  $\epsilon = \log \theta^{-1}/(2\log 3)$ , since  $\theta^{a+s_0} \le \theta^a < (3^a)^{-\epsilon}$ . Finiteness follows.
 
 <span id="page-6-2"></span>**Corollary 4.4** (Gap-bounded slice). For every S and every rational  $\theta \in (0,1)$ , the set of  $(a,c) \in V(\theta)$  with  $c \leq a + S$  is finite.
 
@@ -233,9 +233,7 @@ the threshold. The distance is also strictly positive:  $(3/2)^c - (3/2)^a$  is 
 
 <span id="page-8-2"></span>**Theorem 5.6** (The gap dichotomy: (K) holds). For every rational  $\theta \in (0,1)$  the set  $V(\theta)$  is finite; that is, the kernel (K) holds.
 
-Proof. Suppose  $V(\theta)$  were infinite and consider the image of  $V(\theta)$  under the gap map  $(a, c) \mapsto c - a$ . If that image is finite, then all violators have gap  $\leq S$  for some S, and  $V(\theta)$  is a gap-bounded slice, finite by Corollary 4.4 — contradiction. If the image is infinite, choose one violator per attained gap:
-
-this is an infinite subfamily of V (θ) on which the gap map is injective, finite by Lemma [5.5](#page-8-1) — contradiction. Hence V (θ) is finite. □
+Proof. Suppose  $V(\theta)$  were infinite and consider the image of  $V(\theta)$  under the gap map  $(a, c) \mapsto c - a$ . If that image is finite, then all violators have gap  $\leq S$  for some S, and  $V(\theta)$  is a gap-bounded slice, finite by Corollary 4.4 — contradiction. If the image is infinite, choose one violator per attained gap: this is an infinite subfamily of V (θ) on which the gap map is injective, finite by Lemma [5.5](#page-8-1) — contradiction. Hence V (θ) is finite. □
 
 <span id="page-9-0"></span>Theorem 5.7 (Main theorem). The subword complexity of the steering word is superlinear, p<sup>T</sup> (k)/k → ∞.
 

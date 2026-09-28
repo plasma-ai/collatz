@@ -170,7 +170,7 @@ $$\log H > \max \left\{ \left( \frac{m}{2} + 1 \right) \log 2, 0.519415m, \frac{
 
 Then
 
-$$|\Lambda_p|_p > c_2(m, M, Q, \alpha)H^{-\omega_2(m, M, Q, \alpha, H)}$$
+$$|\Lambda_p|_p > c_2(m, M, Q, \alpha) H^{-\omega_2(m, M, Q, \alpha, H)}$$
 
 Remark 2.9. Using same kind of reasoning as in the proofs of Corollary 2.3 and Theorem 2.10 and noting that the case is possible as in Remark 2.5, we see that the previous result is of size  $H^{-11m-1-\varepsilon}$  when H is large and  $\alpha$  small enough. The extra coefficient 11 comes from simplification of the results. As we shall see in the next theorem, it can be removed.
 
@@ -220,9 +220,7 @@ We make the assumption that
 
 $$|B_{k,\mu,0}(1)\Lambda_p|_p \le |\lambda_1 S_{k,\mu,1}(1) + \ldots + \lambda_m S_{k,\mu,m}(1)|_p.$$
 
-This implies  $|T(k,\mu)|_p \leq |\lambda_1 S_{k,\mu,1}(1) + \ldots + \lambda_m S_{k,\mu,m}(1)|_p$ . Then, using the product formula and the estimates for the terms  $B_{k,\mu,j}(1)$  and  $S_{k,\mu,j}(1)$  proved in Section 6, we
-
-get
+This implies  $|T(k,\mu)|_p \leq |\lambda_1 S_{k,\mu,1}(1) + \ldots + \lambda_m S_{k,\mu,m}(1)|_p$ . Then, using the product formula and the estimates for the terms  $B_{k,\mu,j}(1)$  and  $S_{k,\mu,j}(1)$  proved in Section 6, we get
 
 $$1 = |T(k,\mu)| \prod_{q \in \mathbb{P}} |T(k,\mu)|_{q}$$
 
@@ -394,7 +392,7 @@ $$|B_{k,\mu,0}(1)| \le 2^{k+\mu-1} d_{mk+\mu} \sum_{i=0}^{mk} 2^i |\sigma_i(k,\o
 
 By Lemma 4.1, the right-hand side is
 
-$$\leq 2^{k+\mu-1} d_{mk+\mu} \prod_{i=1}^{m} (|\alpha_i| + 2)^k \leq 2^{k+\mu-1} d_{mk+\mu} \prod_{i=1}^{m} (M+2)^k.$$
+$$\leq 2^{k+\mu-1}d_{mk+\mu}\prod_{i=1}^{m}(|\alpha_i|+2)^k\leq 2^{k+\mu-1}d_{mk+\mu}\prod_{i=1}^{m}(M+2)^k.$$
 
 The claim follows from the estimates M+2<3 for M<1 and  $M+2\leq 3M$  for M>1, and the fact  $\mu\leq m$ .
 
@@ -699,7 +697,7 @@ $$|T(k,\mu)| < \frac{H^{\omega(m,M,Q,\alpha,H)}}{c(m,M,Q,\alpha)},$$
 
 where
 
-$$c(m, M, Q, \alpha) = \left(2^{m-1}(m+1)e^{1.03883m}Q^m \frac{M^{m+1}}{M-1}\right)^{-1} \cdot \left(2 \cdot 3^m e^{1.03883m}Q^m M^m\right)^{-\frac{R_1(m, M, Q, \alpha)+1}{\log f(m, M, Q, \alpha)}-1}$$
+$$c(m, M, Q, \alpha) = \left(2^{m-1}(m+1)e^{1.03883m}Q^m \frac{M^{m+1}}{M-1}\right)^{-1} \cdot \left(2 \cdot 3^m e^{1.03883m}Q^m M^m\right)^{-\frac{R_1(m, M, Q, \alpha) + 1}{\log f(m, M, Q, \alpha)} - 1}$$
 
 and
 
@@ -758,8 +756,7 @@ $$\geq \frac{(m+1)\log\alpha}{\log f(m,M,Q,\alpha)} + \left(\frac{(m+1)\log\alph
 By assumption (6), the last line is
 
 <span id="page-19-0"></span>
-$$\geq -(m+1) - \frac{\varepsilon}{3} + \left(-m - \frac{\varepsilon}{3}\right) \frac{\log\log(2H)}{\log H}.$$
- (31)
+$$\geq -(m+1) - \frac{\varepsilon}{3} + \left(-m - \frac{\varepsilon}{3}\right) \frac{\log\log(2H)}{\log H}.\tag{31}$$
 
 The assumption
 

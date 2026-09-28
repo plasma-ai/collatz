@@ -80,9 +80,9 @@ We then apply these estimates to derive analogues of some results of [6] on the 
 $$u_n \equiv g^{u_{n-1}} \pmod{q}, \quad 1 \le u_n \le q - 1, \ n = 1, 2, \dots$$
  (5)
 
-Then, for an integer parameter  $k \geq 1$ , we consider the sequence of integers  $\xi_n^{(k)} \in \{0,\ldots,2^k-1\}$  formed by the k least significant bits of  $u_n, n=0,1,\ldots$ . This construction is called the *exponential pseudorandom number generator*. In the case when the modulus
+Then, for an integer parameter  $k \geq 1$ , we consider the sequence of integers  $\xi_n^{(k)} \in \{0,\ldots,2^k-1\}$  formed by the k least significant bits of  $u_n, n=0,1,\ldots$ . This construction is called the *exponential pseudorandom number generator*. In the case when the modulus q = p is a large prime number it has found numerous cryptographic applications, see [3–5, 8–10] and references therein. There is however no reason to expect that this generator is less useful for moduli that are large powers of small primes. Here, as in [6] we relate the periodic structure of the sequences  $\{u_n\}$  and  $\xi_n^{(k)}$ .
 
-<span id="page-2-0"></span>q = p is a large prime number it has found numerous cryptographic applications, see [3–5, 8–10] and references therein. There is however no reason to expect that this generator is less useful for moduli that are large powers of small primes. Here, as in [6] we relate the periodic structure of the sequences  $\{u_n\}$  and  $\xi_n^{(k)}$ .
+<span id="page-2-0"></span>
 
 We always assume that g and p are fixed, while  $\alpha$  is sufficiently large. In particular, all implied constants in the symbols 'O', ' $\ll$ ' and ' $\gg$ ' may depend on g and p and the real positive parameter  $\varepsilon$ . We recall that the notations U = O(V),  $U \ll V$  and  $V \gg U$  are all equivalent to the assertion that the inequality  $|U| \le c|V|$  holds for some constant c > 0.
 

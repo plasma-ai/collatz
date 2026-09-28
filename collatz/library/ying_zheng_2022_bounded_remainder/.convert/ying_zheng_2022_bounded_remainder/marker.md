@@ -243,9 +243,7 @@ A sequence  $(b_n)$  is called eventually a multiple of k if there exists N, suc
 <span id="page-5-1"></span>(3.1) 
 $$D_{a_{n+1}q_n+j} - D_j \ge D_{q_{n+1}} - D_{q_{n-1}} \ge 0.$$
 
-In particular, taking j=0, we get  $D_{a_{n+1}q_n} \geq 0$ . It follows from Proposition 2.3 (2a) that  $l_n \geq 1$ . Using Proposition 2.3 (2b) or the description of the path in §2,
-
- $D_{lq_n} \geq D_{q_n}$  for  $l = a_{n+1}$  is enough to ensure  $D_{lq_n} \geq D_{q_n}$  for all  $l = 1, \dots, a_{n+1}$ . Hence by Corollary 2.4 (2), for  $l \in [1, a_{n+1}]$  and  $j \in [1, q_n]$ ,
+In particular, taking j=0, we get  $D_{a_{n+1}q_n} \geq 0$ . It follows from Proposition 2.3 (2a) that  $l_n \geq 1$ . Using Proposition 2.3 (2b) or the description of the path in §2, $D_{lq_n} \geq D_{q_n}$  for  $l = a_{n+1}$  is enough to ensure  $D_{lq_n} \geq D_{q_n}$  for all  $l = 1, \dots, a_{n+1}$ . Hence by Corollary 2.4 (2), for  $l \in [1, a_{n+1}]$  and  $j \in [1, q_n]$ ,
 
 $$D_{(l-1)q_n+j} - D_j \ge D_{lq_n} - D_{q_n} \ge 0.$$
 

@@ -25,6 +25,4 @@ Wie üblich bezeichne  $| \ | = | \ |_{\infty}$  den archimedischen Betrag von  
 SATZ. Es seien 1,0 nichtnegative ganze Zahlen, q =  $r/s \in \emptyset$ , (r,s) = 1, |r| > 1,  $s \ge 1$ ,  $h = h(q) = max\{|r|,s\}$ .  $\alpha_i$ ,  $i = 1, \ldots, 1$ , seien von Null verschiedene rationale Zahlen,  $\alpha_i/\alpha_j \ne q^n$  für alle  $n \in \mathbb{Z}$  und  $i \ne j$ . Es sei p prim oder  $p = \infty$  und
 
 (2) 
-$$\gamma = \delta(p) + (\log |s|_p)/(\log h) < \Gamma = \Gamma(1,\sigma) =$$
-
-$$(21(\sigma + 1) + 1 - \sqrt{1 + 41^2(\sigma + 1)^2})/(21(\sigma + 1))$$
+$$\gamma = \delta(p) + (\log |s|_p)/(\log h) < \Gamma = \Gamma(1,\sigma) = (21(\sigma + 1) + 1 - \sqrt{1 + 41^2(\sigma + 1)^2})/(21(\sigma + 1))$$

@@ -54,9 +54,7 @@ $$P(a+b) > C_3 \log k \log \log k \tag{2}$$
 
 where  $C_3$  is an effectively computable positive constant. Other lower bounds for  $\max_{a \in A, b \in B} P(a + b)$  have been given by Balog and Sárközy [2], Sárközy and Stewart [36, 37], Györy, Stewart and Tijdeman [23, 24] and Stewart and Tijdeman [44]. For surveys of these results we refer to Stewart [43] and Stewart and Tijdeman [44].
 
-In this paragraph we want to show that (1) and (2) are not far from best possible, when l is small. It follows from Theorem 1 that when l = 2 the
-
-right hand sides of (1) and (2) cannot be replaced by ((1/8) + 8) (log k)2 loglog k and ((1/4) + 03B5) (log k loglog k)2 , respectively, for any e > 0. Theorem 1 deals with values of 1 which are o(log k). It follows from this theorem that the right hand sides of ( 1 ) and (2) cannot be replaced by (log k)' when 1 > 2 loglog k. In Theorem 2 we consider values of 1 of the form 03B4 log k with 0 03B4 1. It follows from this theorem that, even for such 1, the right hand side of (2) cannot be replaced by k' -F for every e > 0 and k k0(03B4, e). We conjecture, however, that for 1 > log k and for every e > 0 (2) can indeed be replaced by
+In this paragraph we want to show that (1) and (2) are not far from best possible, when l is small. It follows from Theorem 1 that when l = 2 the right hand sides of (1) and (2) cannot be replaced by ((1/8) + 8) (log k)2 loglog k and ((1/4) + 03B5) (log k loglog k)2 , respectively, for any e > 0. Theorem 1 deals with values of 1 which are o(log k). It follows from this theorem that the right hand sides of ( 1 ) and (2) cannot be replaced by (log k)' when 1 > 2 loglog k. In Theorem 2 we consider values of 1 of the form 03B4 log k with 0 03B4 1. It follows from this theorem that, even for such 1, the right hand side of (2) cannot be replaced by k' -F for every e > 0 and k k0(03B4, e). We conjecture, however, that for 1 > log k and for every e > 0 (2) can indeed be replaced by
 
 $$P(a+b) > k^{1-\epsilon}$$
 
@@ -346,9 +344,7 @@ and there exist integers  $a_1, \ldots, a_{m_2}$  in  $\{1, \ldots, N\}$  and b 
 
 $$P\left(\prod_{i=1}^{m_2} a_i(a_i+b)\right) \leqslant \left(1-\frac{\delta}{2}\right)^2 s \log s \leqslant p_s.$$
 
-Taking  $x_i = a_i + b$ ,  $y_i = a_i$  for  $i = 1, \ldots, m_2$  we obtain a positive integer k = b with  $k < \exp((s \log s)^{1/2})$  and  $m_2$  solutions  $x_i$ ,  $y_i$  of the equation x - y = k with  $P(x_i, y_i) \le p_s$ . Let  $d_i = \gcd(x_i, y_i)$  for  $i = 1, \ldots, m$ . Then  $d_i | k$  and  $x_i / d_i$ ,  $y_i / d_i$  is a solution of  $x - y = k / d_i$ . The number of possible values of  $k / d_i$  is at most the number of positive divisors of k. Since
-
- $k \le N$ , the number of divisors of k does not exceed exp  $((1 + (\delta/2)) (\log 2)(\log N)/(\log N))$  (see Theorem 317 of Hardy and Wright [25]). Thus there exist positive integers d and  $k_2 = k/d$  such that the equation  $x - y = k_2$  has at least
+Taking  $x_i = a_i + b$ ,  $y_i = a_i$  for  $i = 1, \ldots, m_2$  we obtain a positive integer k = b with  $k < \exp((s \log s)^{1/2})$  and  $m_2$  solutions  $x_i$ ,  $y_i$  of the equation x - y = k with  $P(x_i, y_i) \le p_s$ . Let  $d_i = \gcd(x_i, y_i)$  for  $i = 1, \ldots, m$ . Then  $d_i | k$  and  $x_i / d_i$ ,  $y_i / d_i$  is a solution of  $x - y = k / d_i$ . The number of possible values of  $k / d_i$  is at most the number of positive divisors of k. Since $k \le N$ , the number of divisors of k does not exceed exp  $((1 + (\delta/2)) (\log 2)(\log N)/(\log N))$  (see Theorem 317 of Hardy and Wright [25]). Thus there exist positive integers d and  $k_2 = k/d$  such that the equation  $x - y = k_2$  has at least
 
 $$m_2 \exp \left(-(1 + \delta)(1 - \delta) \left(\frac{s}{\log s}\right)^{1/2} 2 \log 2\right)$$
 

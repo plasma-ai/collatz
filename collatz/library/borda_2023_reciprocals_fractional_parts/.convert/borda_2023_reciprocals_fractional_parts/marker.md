@@ -233,9 +233,7 @@ Summation by parts resp. switching the order of summation leads to
 
 $$\sum_{\substack{n=1\\ \|n\alpha\|>1/(2n)}}^{N} \frac{1}{n\|n\alpha\|} = \sum_{n=1}^{N-1} \frac{T_n}{n(n+1)} + \frac{T_N}{N} + O\left(\sum_{\ell=1}^{N-1} \mathbb{1}_{\{1/(2N) \le \|\ell\alpha\| < 1/(2\ell)\}}\right).$$
 
-As above, Legendre's theorem shows that  $\sum_{q_k \leq \ell < q_{k+1}} \mathbbm{1}_{\{\|\ell\alpha\| < 1/(2\ell)\}} \ll a_{k+1}^{1/2}$ , hence the error term in the previous formula is  $\sum_{\ell=1}^{N-1} \mathbbm{1}_{\{1/(2N) \leq \|\ell\alpha\| < 1/(2\ell)\}} \ll \sum_{k=1}^{K+1} a_k^{1/2}$ . An application of Theorem 3
-
-with c = 1/2 gives
+As above, Legendre's theorem shows that  $\sum_{q_k \leq \ell < q_{k+1}} \mathbbm{1}_{\{\|\ell\alpha\| < 1/(2\ell)\}} \ll a_{k+1}^{1/2}$ , hence the error term in the previous formula is  $\sum_{\ell=1}^{N-1} \mathbbm{1}_{\{1/(2N) \leq \|\ell\alpha\| < 1/(2\ell)\}} \ll \sum_{k=1}^{K+1} a_k^{1/2}$ . An application of Theorem 3 with c = 1/2 gives
 
 $$\sum_{n=1}^{N-1} \frac{T_n}{n(n+1)} = \sum_{n=1}^{N-1} \frac{2\log n}{n+1} + O\left(\sum_{k=0}^K \sum_{q_k \le n < q_{k+1}} \frac{a_{k+1}^{1/2}}{n} + \sum_{n=1}^{N-1} \frac{\log s_{K+1}}{n}\right)$$
 $$= (\log N)^2 + O\left(\sum_{k=1}^{K+1} a_k^{1/2} \log a_k + (\log s_{K+1}) \log N\right),$$

@@ -12,7 +12,7 @@ Math. Subject Classification: 11B37, 39B32
 
 The mapping  $\tau: \mathbb{N} \to \mathbb{N}$ , defined, for  $n \in \mathbb{N}$ , by
 
-$$\tau(n) = \left\{ \begin{array}{ll} \frac{1}{2}n & \text{for} & n \equiv 0 \mod 2 \\ 3n+1 & \text{for} & n \equiv 1 \mod 2 \end{array} \right. ,$$
+$$\tau(n) = \begin{cases} \frac{1}{2}n & \text{for} \quad n \equiv 0 \mod 2 \\ 3n+1 & \text{for} \quad n \equiv 1 \mod 2 \end{cases},$$
 
 was introduced by L. Collatz and named after him, for the history cf. J. C. Lagarias [7]. Since, for odd n, the expression 3n+1 is always even, we will consider a modified mapping t, which is under all aspects equivalent to the Collatz mapping  $\tau$ . Most investigations are a bit easier to work out on t than on  $\tau$ , however. In addition, we continue t to the set of integers  $\mathbb{Z}$ , i.e. the mapping  $t: \mathbb{Z} \to \mathbb{Z}$  is defined, for  $n \in \mathbb{Z}$ , by
 

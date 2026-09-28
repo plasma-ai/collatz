@@ -153,9 +153,7 @@ COROLLARY 3.1. If  $m \mid n$  and  $S = \bigcup_{k=1}^{t} B(i_k, n)$  is an erg
 
 Proof. This divides naturally into several cases. We write m = MM', n = NN', where  $M, N \in \mathcal{N}_1$  and  $M', N' \in \mathcal{N}_2$  with  $M \mid N, M' \mid N'$ .
 
-(i) m = M', n = N'. This is straightforward and uses Lemmas 2.7 and 3.5 of [2]. For by an examination of the orbit nature of equivalence classes of Q(M') and Q(N'), it is easy to prove that if an ergodic set  $S' \mod M'$  splits into a union  $S_1 \cup \ldots \cup S_t$  of ergodic sets mod N', then
-
-each  $S_i$  is intersected by every congruence class in S' in the same number of congruence classes  $\operatorname{mod} N'$ .
+(i) m = M', n = N'. This is straightforward and uses Lemmas 2.7 and 3.5 of [2]. For by an examination of the orbit nature of equivalence classes of Q(M') and Q(N'), it is easy to prove that if an ergodic set  $S' \mod M'$  splits into a union  $S_1 \cup \ldots \cup S_t$  of ergodic sets mod N', then each  $S_i$  is intersected by every congruence class in S' in the same number of congruence classes  $\operatorname{mod} N'$ .
 
 - (ii) m = M, n = N. This was Remark 2.1 in [2].
 - (iii) The remaining cases use Lemma 3.1 to reduce the problem to cases (i) and (ii).

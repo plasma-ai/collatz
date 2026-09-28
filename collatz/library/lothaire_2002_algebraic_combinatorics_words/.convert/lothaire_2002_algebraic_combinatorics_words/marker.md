@@ -3300,9 +3300,7 @@ omplexity P (n) = n + 1 in
 lude stri
 tly me
 hani
-al words (Problem 2.1.1, Coven
-
-and Hedlund 1973). There is a large literature on innite words with slightly more than minimal 
+al words (Problem 2.1.1, Coven and Hedlund 1973). There is a large literature on innite words with slightly more than minimal 
 omplexity (Coven 1974, Alessandri 1996, Cassaigne 1996, Feren
 zi 1995, Rote 1994, Hubert 1995, 1996, Rauzy 1988). An extension to 3 letters has been initiated by Arnoux and Rauzy (1991), Arnoux, Mauduit, Shiokawa, and Tamura (1994), Castelli, Mignosi, and Restivo (1999) (the last paper relates Arnoux-Rauzy words to 
 entral words over 3 letters). Several properties have been extended to larger alphabets by Droubay et al. (2001). The property of balan
@@ -3355,9 +3353,7 @@ Sturmian morphisms were investigated in Seebold (1991). The equivalen
 e (i) and (ii) of Theorem 2.3.7 is due to Mignosi and Seebold (1993), the third is adapted from Berstel and Seebold (1994a). Proposition 2.3.11 is from Berstel and Seebold (1994b). Theorem 2.3.12 appears in De Lu
 a (1997
 ). The results of Se
-tion 2.3.4 are from Seebold (1998). The relation to automorphisms of
-
-free groups is from Wen and Wen 1994a. The proof given here is simpler than the original one. For results on free groups and their automorphisms, see e.g. Magnus, Karrass, and Solitar 1966 or Lyndon and S
+tion 2.3.4 are from Seebold (1998). The relation to automorphisms of free groups is from Wen and Wen 1994a. The proof given here is simpler than the original one. For results on free groups and their automorphisms, see e.g. Magnus, Karrass, and Solitar 1966 or Lyndon and S
 hupp 1977. Theorem 2.3.25 is from Crisp, Moran, Pollington, and Shiue (1993). Several weak versions of this theorem were known earlier (see Brown 1993 for a dis
 ussion). Our proof is adapted from Berstel and Seebold (1994a). A selfontained proof exists by Komatsu and van der Poorten (1996). The 
 hara

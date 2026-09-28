@@ -388,9 +388,7 @@ Similarly, we define  $O_v: A_v \to I_{\alpha(v)}$  to be the function that maps
 
 *Proof.* We first consider injectivity. By Fact 2.6 and Fact 2.7 a number in  $\mathbb{N}$  or in  $I_{\alpha(v)}$  only has one  $\alpha(v)$ -Ostrowski representation. So we only need to explain why such a representation will only have one encoding in  $A_v^{\text{fin}}$  (respectively  $A_v$ ). This follows from the uniqueness of binary representations up to the length of the representation, and from the fact that the requirement of having the # symbols aligned with v determines the length of each binary-encoded coefficient.
 
-For surjectivity we only need to explain why an  $\alpha(v)$ -Ostrowski representation can always be encoded into a string in  $A_v^{\text{fin}}$  (respectively  $A_v$ ). It suffices to show that the requirement of
-
-having the # symbols aligned with v will never result in needing to fit the binary encoding of a number into too few symbols, i.e., that it will never result in having to encode a natural number n in binary in fewer than 1 + ⌊log<sup>2</sup> n⌋ symbols. Since the function 1 + ⌊log<sup>2</sup> n⌋ is monotone increasing, we can encode any natural number below n in k symbols if we can encode n in binary in k symbols. However, by Fact [2.6](#page-7-2) and Fact [2.7,](#page-8-2) the coefficients in an α(v)-Ostrowski representation never exceed the corresponding coefficients in the continued fraction for α(v), i.e., b<sup>n</sup> ≤ an.
+For surjectivity we only need to explain why an  $\alpha(v)$ -Ostrowski representation can always be encoded into a string in  $A_v^{\text{fin}}$  (respectively  $A_v$ ). It suffices to show that the requirement of having the # symbols aligned with v will never result in needing to fit the binary encoding of a number into too few symbols, i.e., that it will never result in having to encode a natural number n in binary in fewer than 1 + ⌊log<sup>2</sup> n⌋ symbols. Since the function 1 + ⌊log<sup>2</sup> n⌋ is monotone increasing, we can encode any natural number below n in k symbols if we can encode n in binary in k symbols. However, by Fact [2.6](#page-7-2) and Fact [2.7,](#page-8-2) the coefficients in an α(v)-Ostrowski representation never exceed the corresponding coefficients in the continued fraction for α(v), i.e., b<sup>n</sup> ≤ an.
 
 Definition 3.13. Let v ∈ R. We write 0<sup>v</sup> for Z −1 v (0), and 1<sup>v</sup> for Z −1 v (1).
 
@@ -1271,7 +1269,7 @@ Theorem ("6 (b)", { \foralla. \forallp,n. p is $Per(a,n) iff p is $A(a,n) }).
 
 Let U be the set  $\{i!: i \in \mathbb{N}\}$ . Define  $u = u_1 u_2 \cdots \in \{0, 1\}^{\omega}$  such that  $u_i = 1$  if  $i \in U$ , and  $u_i = 0$  otherwise. Let  $v = v_1 v_2 \cdots \in \Sigma_{\#}^{\omega}$  be such that
 
-$$v_i = \begin{cases} # & i = 1, \\ # & i > 2 \text{ and } u_i = 1, \\ 1 & \text{otherwise.} \end{cases}$$
+$$v_i = \begin{cases} \# & i = 1, \\ \# & i > 2 \text{ and } u_i = 1, \\ 1 & \text{otherwise.} \end{cases}$$
 
 That is,
 

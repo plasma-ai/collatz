@@ -68,9 +68,7 @@ The long-term dynamics under iteration of the 5x + 1 map on the integers is conj
 
 This paper is concerned with probabilistic models for the behavior of the 3x + 1 function iterates, and for comparison, the 5x + 1 function iterates. The absence of rigorous analysis of the long-term behavior under iteration of these functions provides one motivation to formulate probabilistic models of the behavior of the 3x + 1 map and 5x + 1 map. These models can make predictions that can be compared to empirical data, which, by uncovering discrepancies, may lead to the discovery of new hidden regularities in their behavior under iterations. Note that both the 3x + 1 map and the 5x + 1 map have the positive integers and negative integers as invariant subsets; thus their dynamics can be studied separately on these domains. The original problems concern their dynamics restricted to the positive integers.
 
-Here we survey what is known about iteration of these maps, in frameworks which have a probabilistic interpretation. A great deal is known about the initial behavior of the iteration of the 3x + 1 map and 5x + 1 map; such results are summarized in §2 and §7, respectively. Here some models for the 5x + 1 problem are new, developed in parallel with models in Lagarias and Weiss [23]. The major unsolved questions have to do with the behavior of long term aspects of the iterations. It is here that stochastic models have an important role to play. We present models for forward iteration of the map which are of random walk or Markov process type, and
-
-models for backwards iteration of the map, which are branching processes or branching random walks. Such models can address how the iteration behaves for a randomly selected input value n. More sophisticated models address behavior of "extremal" input values. Analysis of these latter models typically uses some variant of the theory of large deviations.
+Here we survey what is known about iteration of these maps, in frameworks which have a probabilistic interpretation. A great deal is known about the initial behavior of the iteration of the 3x + 1 map and 5x + 1 map; such results are summarized in §2 and §7, respectively. Here some models for the 5x + 1 problem are new, developed in parallel with models in Lagarias and Weiss [23]. The major unsolved questions have to do with the behavior of long term aspects of the iterations. It is here that stochastic models have an important role to play. We present models for forward iteration of the map which are of random walk or Markov process type, and models for backwards iteration of the map, which are branching processes or branching random walks. Such models can address how the iteration behaves for a randomly selected input value n. More sophisticated models address behavior of "extremal" input values. Analysis of these latter models typically uses some variant of the theory of large deviations.
 
 We are interested in using these stochastic models to explore similarities and differences between the iteration behavior of the 3x + 1 and 5x + 1 functions. There are many similarities which are exact parallels, listed in the concluding §[11.](#page-60-0) The main differences are: in short term iteration on the integers Z, 3x + 1 iterates tend to get smaller, while 5x + 1 iterates tend to get larger (in absolute value). For long term iteration it is conjectured that all 3x + 1 trajectories eventually enter finite cycles; it is conjectured that almost all 5x + 1 trajectories diverge. Stochastic models permit making some quantitative versions of this behavior. These include the following (conjectural) predictions.
 
@@ -109,9 +107,7 @@ In §9 we discuss another property of 3x+1 iterates and 5x+1 iterates: Benford's
 
 In §10 we review results on the extensions to the domain of 2-adic integers  $\mathbb{Z}_2$  of the functions  $T_3(n)$  and  $T_5(n)$ . These functions have the pleasant property that their definition makes sense 2-adically, and each function has a unique continuous 2-adic extension, which we denote  $\tilde{T}_3: \mathbb{Z}_2 \to \mathbb{Z}_2$  and  $\tilde{T}_5: \mathbb{Z}_2 \to \mathbb{Z}_2$ , respectively. These extended maps are measure-preserving for the 2-adic Haar measure, and are ergodic in a very strong sense. The interesting feature is that at the level of 2-adic extensions the 3x+1 map and 5x+1 map are identical maps from the perspective of measure theory. They are both topologically and measurably conjugate to the full shift on the 2-adic integers, hence they are topologically and measurably conjugate to each other! Thus their dynamics are "the same." This contrasts with the great difference between these maps view on the domain of integers.
 
-In §11 we present concluding remarks, summarizing this paper, comparing properties under iteration of the 3x + 1 map and 5x + 1 map. The short-run behavior under iteration of these maps have some strong similarities. However all evidence indicates that the long-run behavior
-
-of iteration for the 3x + 1 map and the 5x + 1 map on the integers Z is very different. We also list a set of insights and topics for further investigation.
+In §11 we present concluding remarks, summarizing this paper, comparing properties under iteration of the 3x + 1 map and 5x + 1 map. The short-run behavior under iteration of these maps have some strong similarities. However all evidence indicates that the long-run behavior of iteration for the 3x + 1 map and the 5x + 1 map on the integers Z is very different. We also list a set of insights and topics for further investigation.
 
 Notation. For convenience, when comparing the 3x + 1 maps with the corresponding 5x + 1 maps, we may write C3(n), T3(n), U3(n) in place of C(n), T(n), U(n) above.
 
@@ -760,11 +756,9 @@ It asserts that extremal large deviation trajectories should approximate two lin
 
 #### <span id="page-25-1"></span>4.4. 3x + 1 RRW Model: Critique
 
-The 3x + 1 repeated random walk model has the feature that random walks for different n are independent. However the actual 3x + 1 map certainly has a great deal of dependency built in, due to the fact that trajectories coalesce under forward iteration. For example, trajectories of numbers 8n + 4 and 8n + 5 always coalesce after 3 iterations of T. After coalescence, the trajectories are completely correlated. In fact, the 3x + 1 Conjecture predicts that all trajectories of positive integers n reach the orbit  $\{1,2\}$  and then cycle, whence they all should coalesce into
+The 3x + 1 repeated random walk model has the feature that random walks for different n are independent. However the actual 3x + 1 map certainly has a great deal of dependency built in, due to the fact that trajectories coalesce under forward iteration. For example, trajectories of numbers 8n + 4 and 8n + 5 always coalesce after 3 iterations of T. After coalescence, the trajectories are completely correlated. In fact, the 3x + 1 Conjecture predicts that all trajectories of positive integers n reach the orbit  $\{1,2\}$  and then cycle, whence they all should coalesce into exactly two classes, namely those that reach 1 in an odd number of iterations of T, and those that reach this orbit under an even number of iterations.
 
 <span id="page-26-1"></span>Figure 4.4: Scaled trajectories of seeds n from Table 3, plotted against the predicted trajectory. The trajectory of n = 27 is thin, while the others are thick.
-
-exactly two classes, namely those that reach 1 in an odd number of iterations of T, and those that reach this orbit under an even number of iterations.
 
 For this reason, it is not apparent a priori whether the prediction in Conjecture 4.1 above of the constant  $\gamma = \gamma_{RRW}$  is reasonable. Our faith in Conjecture 4.1 relies on the fact that first, the same prediction is made using a branching random walk model that incorporates dependency in the model, see Theorem 6.4 in §6, and second, on comparison with empirical data in Table 1.
 
@@ -996,9 +990,7 @@ Starting from a root node labelled a we can grow an infinite tree  $\mathcal{T}(
 
 #### 6.1. Pruned 3x + 1 Trees
 
-Next we note that any  $a \equiv 0 \pmod{3}$  has exactly one inverse iterate, which itself is  $0 \pmod{3}$ . Thus if  $a \equiv 0 \pmod{3}$  the set of inverse iterates forms a single branch that never divides. However if  $a \not\equiv 0 \pmod{3}$  then the tree grows exponentially in size. It is convenient therefore to restrict to numbers  $a \not\equiv 0 \pmod{3}$  and furthermore to prune such a tree to remove all nodes
-
- $n \equiv 0 \pmod{3}$ . This produces an (infinite depth) pruned tree  $\mathcal{T}^*(a)$  which is described by inverse iterates of the modified map
+Next we note that any  $a \equiv 0 \pmod{3}$  has exactly one inverse iterate, which itself is  $0 \pmod{3}$ . Thus if  $a \equiv 0 \pmod{3}$  the set of inverse iterates forms a single branch that never divides. However if  $a \not\equiv 0 \pmod{3}$  then the tree grows exponentially in size. It is convenient therefore to restrict to numbers  $a \not\equiv 0 \pmod{3}$  and furthermore to prune such a tree to remove all nodes $n \equiv 0 \pmod{3}$ . This produces an (infinite depth) pruned tree  $\mathcal{T}^*(a)$  which is described by inverse iterates of the modified map
 
 $$\tilde{T}^{(-1)}(n) = \begin{cases}
 \{2n\} & \text{if } n \equiv 1, 4, 5 \text{ or } 7 \pmod{9}, \\
@@ -1483,9 +1475,7 @@ in which
 <span id="page-47-1"></span>
 $$g_{5,RRW}(a) := \sup_{\theta \in \mathbb{R}} \left( a\theta - \log M_{5,RRW}(\theta) \right) \tag{8.10}$$
 
-is a large deviations rate function, which is the Legendre transform of the logarithm of the moment generating function  $M_{5,RRW}(\theta) = \frac{1}{2} \left( 2^{\theta} + \frac{5}{2} \right)^{\theta}$ . The repeated random walk makes x
-
-trials 1 ≤ n ≤ x so the probability of a success over these trials is xP(r, H, x), and we want this to be at least x , so that a success occurs infinitely often as x → ∞. (We also will let → 0, so we set it equal to zero in what follows.) We want therefore to maximize H = ar subject to the constraint that g5,RRW (a)r ≤ 1. To maximize we may take g(a)r = 1, whence r = g(a) can be used to eliminate the variable r. We now have the maximization problem to maximize H := <sup>a</sup> g5,RRW (a) over 0 < a < ∞. One finds an extremality condition for maximization which yields
+is a large deviations rate function, which is the Legendre transform of the logarithm of the moment generating function  $M_{5,RRW}(\theta) = \frac{1}{2} \left( 2^{\theta} + \frac{5}{2} \right)^{\theta}$ . The repeated random walk makes x trials 1 ≤ n ≤ x so the probability of a success over these trials is xP(r, H, x), and we want this to be at least x , so that a success occurs infinitely often as x → ∞. (We also will let → 0, so we set it equal to zero in what follows.) We want therefore to maximize H = ar subject to the constraint that g5,RRW (a)r ≤ 1. To maximize we may take g(a)r = 1, whence r = g(a) can be used to eliminate the variable r. We now have the maximization problem to maximize H := <sup>a</sup> g5,RRW (a) over 0 < a < ∞. One finds an extremality condition for maximization which yields
 
 $$H^* = \frac{1}{\theta(a^*)},$$
 
@@ -1567,9 +1557,7 @@ We next formulate branching random walks to model the 5x + 1 iteration in exact 
 
 The more general models for  $j \geq 1$  are given as follows.
 
-5x + 1 Branching Random walk  $\mathcal{B}[5^j], (j \ge 1)$ . There are  $p = 4 \cdot 5^{j-1}$  types of individuals, indexed by residue classes  $a \pmod{5^j}$  with  $a \ne 0 \pmod{5}$ . The distribution of offspring of an
-
-individual of type  $a \pmod{5^j}$ , at any given generation (or depth) k in the branching, is determined as follows: Suppose  $a \pmod{5^j}$  is the type of a node at depth k-1. Now regard it as being, with probability  $\frac{1}{5}$  each, one of the five possible residue classes  $\tilde{a} \pmod{5^{j+1}}$  consistent with its class (mod  $5^j$ ). A tree of depth 1 having  $\tilde{a}$  as root node, then has either one or two progeny, at depth 1, given by  $(T^*)^{-1}(\tilde{a})$ , whose node labels are well-defined classes (mod  $5^j$ ), either  $2\tilde{a}$  or, if it legally occurs,  $\frac{2\tilde{a}-1}{3} \pmod{5^j}$ . The branching random walk then produces an individual of type  $2\tilde{a}$  at generation k whose position is additively shifted by  $\log 2$  from that of the generation k-1 progenitor node of type  $\tilde{a}$  plus, if legal, another node of type  $\frac{2\tilde{a}-1}{5} \pmod{5^j}$ , which is shifted in position by  $\log(\frac{2}{5})$  on the line from that of the generation k-1-node. The tree is grown from a single individual at depth 0, with specified type and location  $\log a$ .
+5x + 1 Branching Random walk  $\mathcal{B}[5^j], (j \ge 1)$ . There are  $p = 4 \cdot 5^{j-1}$  types of individuals, indexed by residue classes  $a \pmod{5^j}$  with  $a \ne 0 \pmod{5}$ . The distribution of offspring of an individual of type  $a \pmod{5^j}$ , at any given generation (or depth) k in the branching, is determined as follows: Suppose  $a \pmod{5^j}$  is the type of a node at depth k-1. Now regard it as being, with probability  $\frac{1}{5}$  each, one of the five possible residue classes  $\tilde{a} \pmod{5^{j+1}}$  consistent with its class (mod  $5^j$ ). A tree of depth 1 having  $\tilde{a}$  as root node, then has either one or two progeny, at depth 1, given by  $(T^*)^{-1}(\tilde{a})$ , whose node labels are well-defined classes (mod  $5^j$ ), either  $2\tilde{a}$  or, if it legally occurs,  $\frac{2\tilde{a}-1}{3} \pmod{5^j}$ . The branching random walk then produces an individual of type  $2\tilde{a}$  at generation k whose position is additively shifted by  $\log 2$  from that of the generation k-1 progenitor node of type  $\tilde{a}$  plus, if legal, another node of type  $\frac{2\tilde{a}-1}{5} \pmod{5^j}$ , which is shifted in position by  $\log(\frac{2}{5})$  on the line from that of the generation k-1-node. The tree is grown from a single individual at depth 0, with specified type and location  $\log a$ .
 
 Just as in the 3x + 1 branching random walk models, the behavior of the random walk part of the model can completely reconstructed from knowing the type of each node.
 
@@ -1587,9 +1575,7 @@ The *size* of the element  $\omega_{k,i}$ , viewed as analogues of the 5x+1 iter
 
 $$Z_{k,i} := e^{L(\omega_{k,i})}. (8.12)$$
 
-The branching random walk has the property that the sizes of most individuals in a tree will tend to get larger. (This initially seems rather surprising, but note that if a forward orbit is unbounded, then necessarily all backward orbits leading to it must be unbounded as well!) We
-
-are interested in individuals whose size under the 5x + 1 iteration is around a given value x. The tree models will detect individuals whose size is larger than x.
+The branching random walk has the property that the sizes of most individuals in a tree will tend to get larger. (This initially seems rather surprising, but note that if a forward orbit is unbounded, then necessarily all backward orbits leading to it must be unbounded as well!) We are interested in individuals whose size under the 5x + 1 iteration is around a given value x. The tree models will detect individuals whose size is larger than x.
 
 In the following subsections we address for the 5x + 1 branching random walk models the following questions.
 
@@ -1694,9 +1680,7 @@ Volkov's branching process stochastic models grow a complete binary tree, rather
 
 Another curious statistic satisfied by the 3x + 1 function was discovered by Kontorovich and Miller [17]: Benford's Law.
 
-In the late 1800s, Newcomb [29] noticed a surprising fact while perusing tables of logarithms: certain pages were significantly more worn than others. Numbers whose logarithm started with 1 were being referenced more frequently than other digits. Instead of observing one-ninth (about 11%) of entries having a leading digit of 1, as one would expect if the digits 1, 2, ..., 9 were
-
-equally likely, over 30% of the entries had leading digit 1, and about 70% had leading digit less than 5. Since log<sup>10</sup> 2 ≈ 0.301 and log<sup>10</sup> 5 ≈ 0.699, Newcomb speculated that the probability of observing a digit less than k was log<sup>10</sup> k. This logarithmic phenomenon became known as Benford's Law after Benford [\[6\]](#page-63-9) collected and in 1938 popularized extensive empirical evidence of this distribution in diverse data sets.
+In the late 1800s, Newcomb [29] noticed a surprising fact while perusing tables of logarithms: certain pages were significantly more worn than others. Numbers whose logarithm started with 1 were being referenced more frequently than other digits. Instead of observing one-ninth (about 11%) of entries having a leading digit of 1, as one would expect if the digits 1, 2, ..., 9 were equally likely, over 30% of the entries had leading digit 1, and about 70% had leading digit less than 5. Since log<sup>10</sup> 2 ≈ 0.301 and log<sup>10</sup> 5 ≈ 0.699, Newcomb speculated that the probability of observing a digit less than k was log<sup>10</sup> k. This logarithmic phenomenon became known as Benford's Law after Benford [\[6\]](#page-63-9) collected and in 1938 popularized extensive empirical evidence of this distribution in diverse data sets.
 
 Benford's law seems to hold for many sequences of numbers generated by dynamical systems having an "expanding" property, see Berger et al [\[7\]](#page-63-10) and Miller and Takloo-Bighash [\[28,](#page-64-12) Chap. 9]. Benford behavior has been empirically observed for initial digits of the first iterates of the 3x + 1 map or accelerated 3x + 1 map for a randomly chosen initial number n. Here we survey some rigorous theorems quantifying this statement, for initial iterates. Similar Benford results can be proved for the 5x + 1 function.
 

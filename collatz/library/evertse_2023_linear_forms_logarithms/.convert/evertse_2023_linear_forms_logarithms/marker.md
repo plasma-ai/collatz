@@ -16,9 +16,7 @@ log α1, . . . , log α<sup>m</sup> are linearly independent over Q.
 
 Then γ + β<sup>1</sup> log α<sup>1</sup> + · · · + β<sup>m</sup> log α<sup>m</sup> 6= 0.
 
-One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an extremely powerful tool, not only in transcendence theory, but also in applications
-
-which have nothing to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved first by Baker himself and subsequently by many others. We will give some applications to certain Diophantine equations.
+One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an extremely powerful tool, not only in transcendence theory, but also in applications which have nothing to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved first by Baker himself and subsequently by many others. We will give some applications to certain Diophantine equations.
 
 We recall a lower bound for linear forms in logarithms by Baker from 1975. In Chapter 3 we defined the height H(α) of α ∈ Q as the maximum of the absolute values of the coefficients of the primitive minimal polynomial F<sup>α</sup> of α.
 
@@ -597,9 +595,7 @@ $$x^n - 2y^n = 1$$
 
 has no solutions if n > 15000.
 
-**Hint.** Applying the estimate of Laurent-Mignotte-Nesterenko from Exercise 5.4 to an appropriate linear form in two logarithms you will get a lower estimate depending on n and x, y. But you can derive also an upper estimate which depends on n, x, y. By comparing the two estimates, the dependencies on x, y will cancel out and one
-
-obtains an upper bound for n independent of x, y.
+**Hint.** Applying the estimate of Laurent-Mignotte-Nesterenko from Exercise 5.4 to an appropriate linear form in two logarithms you will get a lower estimate depending on n and x, y. But you can derive also an upper estimate which depends on n, x, y. By comparing the two estimates, the dependencies on x, y will cancel out and one obtains an upper bound for n independent of x, y.
 
 (ii) Let a, b, c be positive integers. Prove that there is a number C, effectively computable in terms of a, b, c, such that the equation
 

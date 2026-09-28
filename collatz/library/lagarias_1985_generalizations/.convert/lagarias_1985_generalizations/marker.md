@@ -59,11 +59,9 @@ We call the sequence of iterates (n, T(n), T(2) (n), T(3) (n), ...) the trajecto
 - (ii) Non-trivial cyclic trajectory. The sequence T(k)(n) eventually becomes periodic and T(k)(n) \* 1 for any k > 1.
 - (iii) Divergent trajectory. liMk O,X T(k)(n) = o0.
 
-The 3x + 1 Conjecture asserts that all trajectories of positive n are convergent. It is certainly true for n > 1 that T(k)(n) = 1 cannot occur without some T(k)(n) < n occurring. Call the least
+The 3x + 1 Conjecture asserts that all trajectories of positive n are convergent. It is certainly true for n > 1 that T(k)(n) = 1 cannot occur without some T(k)(n) < n occurring. Call the least positive k for which  $T^{(k)}(n) < n$  the stopping time  $\sigma(n)$  of n, and set  $\sigma(n) = \infty$  if no k occurs with  $T^{(k)}(n) < n$ . Also call the least positive k for which  $T^{(k)}(n) = 1$  the total stopping time  $\sigma_{\infty}(n)$  of n, and set  $\sigma_{\infty}(n) = \infty$  if no such k occurs. We may restate the 3x + 1 Conjecture in terms of the stopping time as follows.
 
 Fig. 1. A portion of the Collatz graph of iterates of the function T(n).
-
-positive k for which  $T^{(k)}(n) < n$  the stopping time  $\sigma(n)$  of n, and set  $\sigma(n) = \infty$  if no k occurs with  $T^{(k)}(n) < n$ . Also call the least positive k for which  $T^{(k)}(n) = 1$  the total stopping time  $\sigma_{\infty}(n)$  of n, and set  $\sigma_{\infty}(n) = \infty$  if no such k occurs. We may restate the 3x + 1 Conjecture in terms of the stopping time as follows.
 
 3x + 1 Conjecture (Second form). Every integer  $n \ge 2$  has a finite stopping time.
 
@@ -77,16 +75,16 @@ $$s(27) = \frac{\sup_{k \ge 0} T^{(k)}(27)}{27} = \frac{4616}{27} \approx 171.$$
 
 Table 1 illustrates the concepts defined so far by giving data on the iterates  $T^{(k)}(n)$  for selected values of n.
 
-| n                           | $\sigma(n)$ | $\sigma_{\infty}(n)$ | s(n)                  |  |
-|-----------------------------|-------------|----------------------|-----------------------|--|
-| 1                           | ∞           | 2                    | 2                     |  |
-| 7                           | 7           | 11                   | 3.7                   |  |
-| 27                          | 59          | 70                   | 171.                  |  |
-| $2^{50} - 1$ $2^{50}$       | 143         | 383                  | $6.37 \times 10^{8}$  |  |
-| $2^{50}$                    | 1           | 50                   | 1                     |  |
-| $2^{50} + 1$                | 2           | 223                  | 1.50                  |  |
-| $2^{500} - 1$ $2^{500} + 1$ | 1828        | 4331                 | $1.11 \times 10^{88}$ |  |
-| $2^{500} + 1$               | 2           | 2204                 | 1.50                  |  |
+| n                           | $\sigma(n)$ | $\sigma_{\infty}(n)$ | s(n)                  |  |  |
+|-----------------------------|-------------|----------------------|-----------------------|--|--|
+| 1                           | ∞           | 2                    | 2                     |  |  |
+| 7                           | 7           | 11                   | 3.7                   |  |  |
+| 27                          | 59          | 70                   | 171.                  |  |  |
+| $2^{50} - 1$ $2^{50}$       | 143         | 383                  | $6.37 \times 10^{8}$  |  |  |
+| $2^{50}$                    | 1           | 50                   | 1                     |  |  |
+| $2^{50} + 1$                | 2           | 223                  | 1.50                  |  |  |
+| $2^{500} - 1$ $2^{500} + 1$ | 1828        | 4331                 | $1.11 \times 10^{88}$ |  |  |
+| $2^{500} + 1$               | 2           | 2204                 | 1.50                  |  |  |
 
 TABLE 1. Behavior of iterates  $T^{(k)}(n)$ .
 
@@ -173,19 +171,19 @@ I omit the details. U
 
 The cycle structure and order of the first few permutations Qk are given in Table 2. (One-cycles are omitted.) It is interesting to observe that the order of the permutation Qk seems to be much smaller than the upper bound 2k proved in Theorem B. Is there some explanation of this phenomenon?
 
-| TABLE 2. Cycle structure and order of permutation $Q_k$ . |                                                            |       |  |  |  |  |
-|-----------------------------------------------------------|------------------------------------------------------------|-------|--|--|--|--|
-| k                                                         | $\overline{Q}_k$                                           | order |  |  |  |  |
-| 1                                                         | identity                                                   | 1     |  |  |  |  |
-| 2                                                         | identity                                                   | 1     |  |  |  |  |
-| 3                                                         | (1,5)                                                      | 2     |  |  |  |  |
-| 4                                                         | (1,5)(2,10)(9,13)                                          | 2     |  |  |  |  |
-| 5                                                         | (1, 21)(2, 10)(4, 20)(5, 17)(7, 23)(9, 29, 25, 13)(18, 26) | 4     |  |  |  |  |
-| 6                                                         | (1,21)(2,42)(3,35)(4,20)(5,17,37,49)                       |       |  |  |  |  |
-|                                                           | (7,23)(8,40)(9,29,25,13)(10,34)                            |       |  |  |  |  |
-|                                                           | (18, 58, 50, 26)(19, 51)(27, 59)(33, 53)                   |       |  |  |  |  |
-|                                                           | (36, 52)(39, 55)(41, 61, 57, 45)                           | 4     |  |  |  |  |
-|                                                           |                                                            |       |  |  |  |  |
+| TABLE 2. Cycle structure and order of permutation $Q_k$ . |                                                   |       |  |  |  |  |
+|-----------------------------------------------------------|---------------------------------------------------|-------|--|--|--|--|
+| k                                                         | $\overline{Q}_k$                                  | order |  |  |  |  |
+| 1                                                         | identity                                          | 1     |  |  |  |  |
+| 2                                                         | identity                                          | 1     |  |  |  |  |
+| 3                                                         | (1,5)                                             | 2     |  |  |  |  |
+| 4                                                         | (1,5)(2,10)(9,13)                                 | 2     |  |  |  |  |
+| 5                                                         | (1,21)(2,10)(4,20)(5,17)(7,23)(9,29,25,13)(18,26) | 4     |  |  |  |  |
+| 6                                                         | (1,21)(2,42)(3,35)(4,20)(5,17,37,49)              |       |  |  |  |  |
+|                                                           | (7,23)(8,40)(9,29,25,13)(10,34)                   |       |  |  |  |  |
+|                                                           | (18, 58, 50, 26)(19, 51)(27, 59)(33, 53)          |       |  |  |  |  |
+|                                                           | (36, 52)(39, 55)(41, 61, 57, 45)                  | 4     |  |  |  |  |
+|                                                           |                                                   |       |  |  |  |  |
 
 TABLE 2. Cycle structure and order of permutation  $\overline{Q}_k$ 
 
@@ -746,9 +744,7 @@ in contrast to the at most countable number of solutions t of (3.4).
 
 4. Conclusion. Is the 3x + 1 problem intractably hard? The difficulty of settling the 3x + 1 problem seems connected to the fact that it is a deterministic process that simulates "random" behavior. We face this dilemma: On the one hand, to the extent that the problem has structure, we can analyze it-yet it is precisely this structure that seems to prevent us from proving that it behaves "randomly". On the other hand, to the extent that the problem is structureless and "random", we have nothing to analyze and consequently cannot rigorously prove anything. Of course there remains the possibility that someone will find some hidden regularity in the 3x + 1 problem that allows some of the conjectures about it to be settled. The existing general methods in number theory and ergodic theory do not seem to touch the 3x + 1 problem; in this sense it seems intractable at present. Indeed all the conjectures made in this paper seem currently to be out of reach if they are true; I think there is more chance of disproving those that are false.
 
-If the 3x + 1 problem is intractable, why should one bother to study it? One answer is provided by the following aphorism: "No problem is so intractable that something interesting cannot be said about it." Study of the 3x + 1 problem has uncovered a number of interesting phenomena; I believe further study of it may be rewarded by the discovery of other new phenomena. It also serves as a benchmark to measure the progress of general mathematical theories. For example,
-
-future developments in solving exponential Diophantine equations may lead to the resolution of the Finite Cycles Conjecture.
+If the 3x + 1 problem is intractable, why should one bother to study it? One answer is provided by the following aphorism: "No problem is so intractable that something interesting cannot be said about it." Study of the 3x + 1 problem has uncovered a number of interesting phenomena; I believe further study of it may be rewarded by the discovery of other new phenomena. It also serves as a benchmark to measure the progress of general mathematical theories. For example, future developments in solving exponential Diophantine equations may lead to the resolution of the Finite Cycles Conjecture.
 
 If all the conjectures made in this paper are intractable, where would one begin to do research on this deceptively simple problem? As a guide to doing research, I ask questions. Here are a few that occur to me: For the 3x + 1 problem, what restrictions are there on the growth in size of members of a divergent trajectory assuming that one exists? What interesting properties does the function QOO have? Is there some direct characterization of Q. other than the recursive definition (2.33)?
 

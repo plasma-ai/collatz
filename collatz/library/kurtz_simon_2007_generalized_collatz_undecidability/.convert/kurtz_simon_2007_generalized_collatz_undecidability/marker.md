@@ -62,9 +62,7 @@ A register machine is a simple mathematical model of a digital computer. Registe
 
 An increment instruction indicates which register is to be incremented, and the index of the next instruction to be executed. A decrement instruction indicates which register is to decremented, and two indices, one which will be the next instruction to be executed if the decrement succeeded, i.e., if the register to be decremented was originally nonzero, and the other which will be the next instruction if the decrement failed, i.e., if the register was originally zero.
 
-Each register machine M defines a function  $\psi_M$ , where  $\psi_M(i) = j$  if and
-
-only if when i is placed in register 0, and the machine is started in state 0, it halts with j in register 0.
+Each register machine M defines a function  $\psi_M$ , where  $\psi_M(i) = j$  if and only if when i is placed in register 0, and the machine is started in state 0, it halts with j in register 0.
 
 **Theorem 2.1** A function  $\varphi$  is partial recursive if and only if there is a register machine M such that  $\varphi = \psi_M$ .
 

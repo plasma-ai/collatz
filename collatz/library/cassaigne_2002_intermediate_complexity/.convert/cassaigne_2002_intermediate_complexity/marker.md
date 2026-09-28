@@ -46,9 +46,7 @@ $$2^{\lceil \sqrt{n} \rceil} \le p_{\mathbf{u}}(n) \le n^2 2^{\lceil \sqrt{n} \r
 
 for all  $n \geq 1$ , and consequently  $\log p_{\mathbf{u}}(n) \sim \sqrt{n}$ .
 
-*Proof.* First, let us check that  $Q \subseteq F(\mathbf{u})$ , which implies the lower bound on  $p_{\mathbf{u}}(n)$ . Let  $x = x_1 x_2 \dots x_k$  be any word in  $A_2^k$ . Let  $\tilde{x} = x_k x_{k-1} \dots x_2 x_1$  be the mirror image (also called retrograde) of x. Then  $\tilde{x}$  occurs at some position j in  $\mathbf{c}$ , since  $\mathbf{c}$  has maximal complexity, i.e.,  $c_j = x_k$ ,  $c_{j+1} = x_{k-1}$ , ...,  $c_{j+k-1} = x_1$ . Then
-
- $x_1x_200x_30000x_4000000...x_k0^{2k-2}$  is a prefix of  $q_{j+k}$ : every element of Q is a prefix of some  $q_i$ , therefore a factor of  $\mathbf{u}$ .
+*Proof.* First, let us check that  $Q \subseteq F(\mathbf{u})$ , which implies the lower bound on  $p_{\mathbf{u}}(n)$ . Let  $x = x_1 x_2 \dots x_k$  be any word in  $A_2^k$ . Let  $\tilde{x} = x_k x_{k-1} \dots x_2 x_1$  be the mirror image (also called retrograde) of x. Then  $\tilde{x}$  occurs at some position j in  $\mathbf{c}$ , since  $\mathbf{c}$  has maximal complexity, i.e.,  $c_j = x_k$ ,  $c_{j+1} = x_{k-1}$ , ...,  $c_{j+k-1} = x_1$ . Then $x_1x_200x_30000x_4000000...x_k0^{2k-2}$  is a prefix of  $q_{j+k}$ : every element of Q is a prefix of some  $q_i$ , therefore a factor of  $\mathbf{u}$ .
 
 We now have to establish the upper bound. First observe that when  $1 \le n \le 10$ ,
 
@@ -126,9 +124,9 @@ since  $n^{3/2} + n(n+1)/2 + n + n + 1 \le (n^2/4)2^{\lceil \sqrt{n} \rceil}$  a
 
 ### 3 Second Construction
 
-To get uniformly recurrent words, we need a new construction without arbitrarily long spacer blocks  $0^h$ . Instead, we will use prefixes of the infinite word
+To get uniformly recurrent words, we need a new construction without arbitrarily long spacer blocks  $0^h$ . Instead, we will use prefixes of the infinite word itself, which will be constructed in a doubly recursive way, again based on the Infinibonacci word.
 
-<span id="page-5-0"></span>itself, which will be constructed in a doubly recursive way, again based on the Infinibonacci word.
+<span id="page-5-0"></span>
 
 Also, we will choose a more general setting and construct not just one complexity function of intermediate growth, but a whole family of such functions.
 

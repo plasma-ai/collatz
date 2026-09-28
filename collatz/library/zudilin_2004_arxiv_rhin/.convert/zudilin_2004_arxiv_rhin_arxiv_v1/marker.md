@@ -215,9 +215,7 @@ The main idea is that the coefficient of  $\log a$  in the linear form (17) does
 
 **2.2.** Analytic and arithmetic ingredients. Our basic consideration will be devoted to the case k=2, which is ised in [Ha2] to give the linear independence measure of  $\pi$  and log 2 over  $\mathbb{Q}$  (in particular, the irrationality measure of  $\pi$ ) and the new irrationality measure of  $\pi/\sqrt{3}$ .
 
-Thus, Hata [Ha2] takes k = 2 (that really gives an extension of (16), and hence of (1)) and substitute  $a = a_1$  and  $a = a_2$  to get nice simultaneous approximations to  $\log a_1$  and  $\log a_2$ . Hata 'restricts' himself from the beginning to considering the
-
-particular case  $n_0 = n_1 = n_2 = 2n$  and m = 3n, where n is an increasing parameter. However, this simple choice produces the best possible number-theoretic results, and our consideration of the general case
+Thus, Hata [Ha2] takes k = 2 (that really gives an extension of (16), and hence of (1)) and substitute  $a = a_1$  and  $a = a_2$  to get nice simultaneous approximations to  $\log a_1$  and  $\log a_2$ . Hata 'restricts' himself from the beginning to considering the particular case  $n_0 = n_1 = n_2 = 2n$  and m = 3n, where n is an increasing parameter. However, this simple choice produces the best possible number-theoretic results, and our consideration of the general case
 
 $$n_0 = \alpha_0 n$$
 ,  $n_1 = \alpha_1 n$ ,  $n_2 = \alpha_2 n$ ,  $m = \alpha n$ ,
@@ -427,9 +425,7 @@ $$H_n(z) = \Delta^{2n}(z-1)^{\lfloor \beta_0 n \rfloor} (z-a_1)^{\lfloor \beta_1
 
 where  $\beta_j = \alpha_j/\alpha$  for j = 0, 1, ..., k, gives us exactly the same approximations as in Section 2. The case  $\beta_1 = \cdots = \beta_k$  was previously treated in [Rh1] and [RT].)
 
-Finding a suitable polynomial  $H_n(z)$  for a given set of the numbers  $a_1, \ldots, a_k$  is very similar to that of Section 3.2. The change of variable  $z_j = d - d(1 - a_j)x$ 
-
-in the integrals (24) (hence, integrating then a simpler expression over the segment  $[d, da_j]$ ) leads to the problem of finding a polynomial  $H_n(z) \in \mathbb{Z}[z]$  of degree  $\leq 2n$  with expansion (23) such that the quantity
+Finding a suitable polynomial  $H_n(z)$  for a given set of the numbers  $a_1, \ldots, a_k$  is very similar to that of Section 3.2. The change of variable  $z_j = d - d(1 - a_j)x$ in the integrals (24) (hence, integrating then a simpler expression over the segment  $[d, da_j]$ ) leads to the problem of finding a polynomial  $H_n(z) \in \mathbb{Z}[z]$  of degree  $\leq 2n$  with expansion (23) such that the quantity
 
 $$\max_{z \in Z} \left\{ \left| \frac{H_n(z)}{z} \right|^{1/n} \right\}, \qquad Z = \bigcup_{j=1}^k [d, da_j],$$
 

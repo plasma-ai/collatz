@@ -52,9 +52,9 @@ Remarque : toute paire de Lucas  $(\alpha,\beta)$  est également une paire de L
 
 $$u_n = \begin{cases} \tilde{u}_n & \text{si } n \text{ est impair,} \\ (\alpha + \beta)\tilde{u}_n & \text{si } n \text{ est pair.} \end{cases}$$
 
-Ainsi, si  $(\alpha, \beta)$  est une paire de Lucas et  $n \in \mathbb{N} \setminus \{2\}$ , tout nombre premier r est un diviseur primitif de  $u_n$  si et seulement si c'est un diviseur primitif
+Ainsi, si  $(\alpha, \beta)$  est une paire de Lucas et  $n \in \mathbb{N} \setminus \{2\}$ , tout nombre premier r est un diviseur primitif de  $u_n$  si et seulement si c'est un diviseur primitif de u˜<sup>n</sup> et une paire de Lucas (α, β) est n-défectueuse si et seulement si c'est une paire de Lehmer n-défectueuse.
 
-<span id="page-3-0"></span>de u˜<sup>n</sup> et une paire de Lucas (α, β) est n-défectueuse si et seulement si c'est une paire de Lehmer n-défectueuse.
+<span id="page-3-0"></span>
 
 Au vu de la forme des termes un(α, β) et u˜n(α, β), il est naturel de considérer les polynômes cyclotomiques
 

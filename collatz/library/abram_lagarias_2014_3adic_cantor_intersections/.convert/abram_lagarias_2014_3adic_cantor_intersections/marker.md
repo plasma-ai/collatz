@@ -322,9 +322,7 @@ We apply this theory to adjacency matrices of graphs. A (vertex-vertex)  $adjace
 
 <span id="page-9-0"></span>2.2. p-Adic path sets, sofic shifts and p-adic path set fractals. Our basic objects are special cases of the following definition. A pointed graph is a pair  $(\mathcal{G}, v)$  consisting of a directed labeled graph  $\mathcal{G} = (G, \mathcal{E})$  and a marked vertex v of  $\mathcal{G}$ . Here G is a (directed) graph and  $\mathcal{E}$  is an assignment of labels  $(e, \ell) = (v_1, v_2, \ell)$  to the edges of G, where every edge gets a unique label, and no two triples are the same (but multiple edges and loops are permitted otherwise).
 
-**Definition 2.1.** Given a pointed graph  $(\mathcal{G}, v)$  its associated path set  $\mathcal{P} = X_{\mathcal{G}}(v) \subset \mathcal{A}^{\mathbb{N}}$  is the set of all infinite one-sided symbol sequences  $(x_0, x_1, x_2, ...) \in \mathcal{A}^{\mathbb{N}}$ , giving
-
-the successive labels of all one-sided infinite walks in  $\mathcal{G}$  issuing from the distinguished vertex v. Many different  $(\mathcal{G}, v)$  may give the same path set  $\mathcal{P}$ , and we call any such  $(\mathcal{G}, v)$  a presentation of  $\mathcal{P}$ .
+**Definition 2.1.** Given a pointed graph  $(\mathcal{G}, v)$  its associated path set  $\mathcal{P} = X_{\mathcal{G}}(v) \subset \mathcal{A}^{\mathbb{N}}$  is the set of all infinite one-sided symbol sequences  $(x_0, x_1, x_2, ...) \in \mathcal{A}^{\mathbb{N}}$ , giving the successive labels of all one-sided infinite walks in  $\mathcal{G}$  issuing from the distinguished vertex v. Many different  $(\mathcal{G}, v)$  may give the same path set  $\mathcal{P}$ , and we call any such  $(\mathcal{G}, v)$  a presentation of  $\mathcal{P}$ .
 
 An important class of presentations have the following extra property. We say that a directed labeled graph  $\mathcal{G} = (G, v)$  is right-resolving if for each vertex of  $\mathcal{G}$  all directed edges outward have distinct labels. (In automata theory  $\mathcal{G}$  is called a deterministic automaton.) One can show that every path set has a right-resolving presentation.
 
@@ -583,9 +581,7 @@ $$\dim_H(\mathcal{C}(1, M_1, M_2, ..., M_n)) > 0. \tag{4.2}$$
 
 Proof. of Theorem 4.1. (1) Suppose the smallest nonzero 3-adic digit in the 3-adic expansion of the positive integer M is 2. Then the graph presentation of the path set X(1,M) associated to  $\mathcal{C}(1,M)$  constructed using Algorithm A consists of only the node labeled 0 and the self-loop labeled 0 at this node (i.e.  $\mathcal{C}(1,M) = \{0\}$ ), whence  $\dim_H(\mathcal{C}(1,M)) = 0$ . This holds because the smallest nonzero digit of MN for any  $N \in \Sigma_3$  is 2, so that  $MN \notin \Sigma_3$ .
 
-(2) Suppose  $M_1, \ldots, M_n \in \Sigma_3$  are positive integers so that all of their 3-adic expansions have only the digits 0 and 1. For each  $M_i$ , let  $m_i$  be the largest nonzero ternary position of  $M_i$  (i.e.  $M_i = 3^{m_i} + lower \ order \ terms$ ). Then in the graph presentation constructed for  $X(1, M_i)$  by Algorithm A, the walk starting at the origin, then moving along an edge labeled 1 (which exists since  $(M_i)_3$  omits the digit 2), then moving along  $m_i$  consecutive edges labeled 0, is a directed cycle at 0. Since the edge labeled 0 is a loop at 0, if we let  $m = \max_{1 \le i \le n} m_i$ , then the graph
-
-presentation the path set  $X(1, M_1, ..., M_j)$  of  $\mathcal{C}(1, M_1, ..., M_n)$  has a directed cycle at 0 of length m+1 given by first traversing the edge labeled 1, then traversing m consecutive edges labeled 0. This cycle and plus the loop of length one at 0 are distinct directed cycles at 0. It follows that the associated path set has positive topological entropy, and hence  $\mathcal{C}(1, M_1, ..., M_n)$  has positive Hausdorff dimension by [2, Theorem 3.1 (iii)].
+(2) Suppose  $M_1, \ldots, M_n \in \Sigma_3$  are positive integers so that all of their 3-adic expansions have only the digits 0 and 1. For each  $M_i$ , let  $m_i$  be the largest nonzero ternary position of  $M_i$  (i.e.  $M_i = 3^{m_i} + lower \ order \ terms$ ). Then in the graph presentation constructed for  $X(1, M_i)$  by Algorithm A, the walk starting at the origin, then moving along an edge labeled 1 (which exists since  $(M_i)_3$  omits the digit 2), then moving along  $m_i$  consecutive edges labeled 0, is a directed cycle at 0. Since the edge labeled 0 is a loop at 0, if we let  $m = \max_{1 \le i \le n} m_i$ , then the graph presentation the path set  $X(1, M_1, ..., M_j)$  of  $\mathcal{C}(1, M_1, ..., M_n)$  has a directed cycle at 0 of length m+1 given by first traversing the edge labeled 1, then traversing m consecutive edges labeled 0. This cycle and plus the loop of length one at 0 are distinct directed cycles at 0. It follows that the associated path set has positive topological entropy, and hence  $\mathcal{C}(1, M_1, ..., M_n)$  has positive Hausdorff dimension by [2, Theorem 3.1 (iii)].
 
 <span id="page-20-0"></span>4.2. The family  $L_k = (1^k)_3 = \frac{1}{2}(3^k - 1)$ . The path set presentations  $(\mathcal{G}, v_0)$  of the sets  $\mathcal{C}(1, L_k)$  are particularly simple to analyze.
 
@@ -716,9 +712,7 @@ $$\mathbf{A} = \begin{pmatrix} 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\ 0 & 0 & 1 & 1 & 
 
 Proof. First, we address the ordering of the vertices of  $\mathcal{G}$ . According to the prescription of the proposition,  $I_1=(0)_3,\ I_2=(10^{k-1})_3$ . In the next step, there is an out-edge labeled 1 from vertex  $(10^{k-1})_3$  to  $(110^{k-2})_3$ , and an out-edge labeled 0 from vertex  $(10^{k-1})_3$  to vertex  $(10^{k-2})_3$ . This gives  $I_3=(110^{k-2})_3$ ,  $I_4=(10^{k-2})_3$ . In general, for  $k_1+\cdots+k_r< k$  all nonnegative, if we have a vertex  $(1^{k_1}0^{k_2}1^{k_3}\cdots 1^{k_r}0^{k-\Sigma k_i})_3$ , it has an out-edge labeled 1 to a vertex  $(1^{k_1+1}0^{k_2}1^{k_3}\cdots 1^{k_r}0^{k-1-\Sigma k_i})_3$  and an out-edged labeled 0 to a vertex  $(1^{k_1}0^{k_2}1^{k_3}\cdots 1^{k_r}0^{k-1-\Sigma k_i})_3$ . On the other hand, a vertex labeled  $(1^{k_1}0^{k_2}1^{k_3}\cdots 1^{k_r})_3$  ending in 1 has a single out-edge labeled 0 to the vertex  $(1^{k_1}0^{k_2}1^{k_3}\cdots 1^{k_r-1})_3$ .
 
-Thus, if an edge-walk originating at the 0-vertex has label  $(e_r e_{r-1} \cdots e_1)_3$ , the terminal vertex of this edge walk is the vertex  $(e_r e_{r-1} \cdots e_1 0^{k-r})_3$ . Now, for any vertex ending in 0, edges labeled 0 and 1 are both admissible, which means that an edge walk labeled  $e_1 e_2 \cdots e_k$  is admissible for all values  $e_j = 0$  or  $e_j = 1$  for
-
-all  $1 \leq j \leq k$ . But this, then, says that all possible vertex labels from  $\{0,1\}^k$  are achieved. Moreover, we showed above that a vertex with label from  $\{0,1\}^k$  has out-edges only to other vertices labeled from  $\{0,1\}^k$ , so this is precisely the set of vertices of  $\mathcal{G}$ . The  $r^{th}$  step of the vertex ordering procedure adds precisely those vertices which end in  $0^{k-r}$ , of which there are  $2^{r-1} = 2 \cdot 2^{r-2}$ . The procedure ends at the kth step with those vertices which end in 1. In all, there are  $2^k$  vertices, one for each label from  $\{0,1\}^k$ .
+Thus, if an edge-walk originating at the 0-vertex has label  $(e_r e_{r-1} \cdots e_1)_3$ , the terminal vertex of this edge walk is the vertex  $(e_r e_{r-1} \cdots e_1 0^{k-r})_3$ . Now, for any vertex ending in 0, edges labeled 0 and 1 are both admissible, which means that an edge walk labeled  $e_1 e_2 \cdots e_k$  is admissible for all values  $e_j = 0$  or  $e_j = 1$  for all  $1 \leq j \leq k$ . But this, then, says that all possible vertex labels from  $\{0,1\}^k$  are achieved. Moreover, we showed above that a vertex with label from  $\{0,1\}^k$  has out-edges only to other vertices labeled from  $\{0,1\}^k$ , so this is precisely the set of vertices of  $\mathcal{G}$ . The  $r^{th}$  step of the vertex ordering procedure adds precisely those vertices which end in  $0^{k-r}$ , of which there are  $2^{r-1} = 2 \cdot 2^{r-2}$ . The procedure ends at the kth step with those vertices which end in 1. In all, there are  $2^k$  vertices, one for each label from  $\{0,1\}^k$ .
 
 Now we can understand the definition of the coefficients  $a_{ij}$  of the adjacency matrix **A** of the underlying graph G of  $\mathcal{G}$ . Vertex  $(0)_3$  maps into itself and vertex  $(10^k)_3$ , which are ordered first and second with respect to the ordering. Thus  $a_{11} = a_{12} = 1$ ,  $a_{1j} = 0$  for j > 2. Now suppose a vertex is ordered  $i^t h(I_i)$  at the  $r^{th}$  stage, and  $r \leq k-1$ , so that not all vertices have yet been ordered. There are  $2^r$  vertices ordered so far (so  $1 \le i \le 2^r$ ), and the  $(r+1)^{st}$  stage of the construction orders the next  $2^r$  vertices precisely so that the out-edges from vertex  $I_i$  go to vertices  $I_{2i-1}$  and  $I_{2i}$ . This gives the prescription for  $a_{ij}$  for  $1 \le i \le 2^{k-1}$ .
 
@@ -882,7 +876,7 @@ We begin with empirical results about the sets  $\mathcal{C}(1, 2^{m_1}, \dots, 
 | $C(1, 2^4)$                        | 0.255960            |
 | $C(1, 2^6)$                        | 0.278002            |
 | $C(1, 2^8)$                        | 0.287416            |
-| $C(1, 2^{10})$                     | 0.215201            |
+| $C(1,2^{10})$                      | 0.215201            |
 | $C(1,2^{12})$                      | 0.244002            |
 | $C(1, 2^{14})$                     | 0.267112            |
 | $C(1, 2^2, 2^4)$                   | 0.                  |
@@ -892,9 +886,9 @@ We begin with empirical results about the sets  $\mathcal{C}(1, 2^{m_1}, \dots, 
 | $C(1, 2^4, 2^6)$                   | 0.                  |
 | $C(1, 2^4, 2^8)$                   | 0.                  |
 | $C(1, 2^4, 2^{10})$                | 0.                  |
-| $C(1, 2^6, 2^8)$                   | 0.                  |
+| $\mathcal{C}(1, 2^6, 2^8)$         | 0.                  |
 | $\mathcal{C}(1, 2^6, 2^{10})$      | 0.                  |
-| $C(1, 2^8, 2^{10})$                | 0.                  |
+| $\mathcal{C}(1, 2^8, 2^{10})$      | 0.                  |
 | $C(1, 2^2, 2^8, 2^{12})$           | 0.                  |
 | $\mathcal{C}(1, 2^2, 2^8, 2^{14})$ | 0.                  |
 | $\mathcal{C}(1, 2^2, 2^8, 2^{16})$ | 0.                  |

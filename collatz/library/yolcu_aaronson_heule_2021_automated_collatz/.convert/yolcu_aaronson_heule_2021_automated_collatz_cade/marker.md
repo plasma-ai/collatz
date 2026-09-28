@@ -93,9 +93,7 @@ In order to automate the search for the interpretations given a rewriting system
 
 We consider instances of the following generalization of the Collatz function. Its variants have commonly appeared in the literature [3, 12, 14, 16, 21, 24, 27].
 
-**Definition 7** (Generalized Collatz function). Let X be one of  $\mathbb{N}$ ,  $\mathbb{N}^+$ , or  $\mathbb{Z}$  and define  $X_{\perp} := X \cup \{\bot\}$ . A function  $f : X_{\perp} \to X_{\perp}$  is a generalized Collatz function if  $f(\bot) = X_{\perp} = X_{\perp}$ 
-
- $\perp$  and there exist an integer  $d \geq 2$  and rational numbers  $q_0, \ldots, q_{d-1}, r_0, \ldots, r_{d-1}$  such that for all  $0 \leq i \leq d-1$  and all  $n \in X$ , we have
+**Definition 7** (Generalized Collatz function). Let X be one of  $\mathbb{N}$ ,  $\mathbb{N}^+$ , or  $\mathbb{Z}$  and define  $X_{\perp} := X \cup \{\bot\}$ . A function  $f : X_{\perp} \to X_{\perp}$  is a generalized Collatz function if  $f(\bot) = X_{\perp} = X_{\perp}$ $\perp$  and there exist an integer  $d \geq 2$  and rational numbers  $q_0, \ldots, q_{d-1}, r_0, \ldots, r_{d-1}$  such that for all  $0 \leq i \leq d-1$  and all  $n \in X$ , we have
 
 $$f(n) = q_i n + r_i$$
  if  $n \equiv i \pmod{d}$   
@@ -173,9 +171,7 @@ $$\mathcal{D}_{T} = \left\{ \begin{array}{l} f \triangleright \rightarrow \trian
 
 This SRS is split into subsystems  $\mathcal{D}_T$  (dynamic rules for T) and  $\mathcal{X} = \mathcal{A} \cup \mathcal{B}$  (auxiliary rules). The two rules in  $\mathcal{D}_T$  encode the application of the Collatz function T, while the rules in  $\mathcal{X}$  serve to push binary symbols towards the rightmost end of the string by swapping the bases of adjacent positions without changing the represented value.
 
-Example 4 (Rewrite sequence of  $\mathcal{T}$ ). Consider the string  $s = \triangleleft ff0 \triangleright$  that represents the number 12. Below is a possible rewrite sequence of  $\mathcal{T}$  that starts from s, with the
-
-corresponding decimal values (under the interpretations from (1)) displayed above the strings. Underlines indicate the parts of the strings where the rules are applied.
+Example 4 (Rewrite sequence of  $\mathcal{T}$ ). Consider the string  $s = \triangleleft ff0 \triangleright$  that represents the number 12. Below is a possible rewrite sequence of  $\mathcal{T}$  that starts from s, with the corresponding decimal values (under the interpretations from (1)) displayed above the strings. Underlines indicate the parts of the strings where the rules are applied.
 
 $$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
 
@@ -266,7 +262,7 @@ With the above interpretations, we can show for instance that the Collatz trajec
 
 $$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
 
-Table [1](#page-11-0) shows the parameters for the proofs that we found for the termination of each subsystem. For each rule ` → r that is left out, we searched for a stepwise proof to show that B \{` → r} is terminating relative to T \{` → r} (freely utilizing weakly monotone
+Table [1](#page-11-0) shows the parameters for the proofs that we found for the termination of each subsystem. For each rule ` → r that is left out, we searched for a stepwise proof to show that B \{` → r} is terminating relative to T \{` → r} (freely utilizing weakly monotone algebras due to Lemma 4). Such a proof requires at most three steps since there are at most three rules in  $\mathcal{B} \setminus \{\ell \to r\}$ . On the table, we report the smallest parameters (in terms of matrix dimension) that work for all of these steps. As we already know that  $\mathrm{SN}(\mathcal{T} \setminus \mathcal{B})$  holds (by Lemma 3), the interpretations found allow us to conclude the termination of each subsystem. This is not the only way to prove the terminations of the subsystems, however, we chose this uniform strategy for the sake of comparison.
 
 <span id="page-11-0"></span>**Table 1.** Smallest proofs found for terminations of subsystems of  $\mathcal{T}$  in under 120 seconds. The columns show the matrix dimension d and the maximum number v of distinct coefficients that appear in the matrices, along with the median time to find an entire termination proof across 10 repetitions for the fixed d and v.
 
@@ -286,8 +282,6 @@ Table [1](#page-11-0) shows the parameters for the proofs that we found for the 
 |                                                             | 5 2    | 1s   | 4 3    | 1s   |
 |                                                             | 4 4    | 28s  | 2 5    | 1s   |
 
-algebras due to Lemma 4). Such a proof requires at most three steps since there are at most three rules in  $\mathcal{B} \setminus \{\ell \to r\}$ . On the table, we report the smallest parameters (in terms of matrix dimension) that work for all of these steps. As we already know that  $\mathrm{SN}(\mathcal{T} \setminus \mathcal{B})$  holds (by Lemma 3), the interpretations found allow us to conclude the termination of each subsystem. This is not the only way to prove the terminations of the subsystems, however, we chose this uniform strategy for the sake of comparison.
-
 #### 4.4 Odd Trajectories
 
 In the originally defined Collatz function C, applying  $2n+1\mapsto 6n+4$  produces an even number, so we incorporate a single division by 2 into the definition of the odd case and obtain the function T with the same overall dynamics as C. Taking this idea further by performing as many divisions by 2 as possible leads to the so-called Syracuse function  $\mathrm{Syr}\colon 2\mathbb{N}+1\to 2\mathbb{N}+1$ , defined as  $\mathrm{Syr}(n)=\frac{3n+1}{2^k}$  where  $k=\max\{k\in\mathbb{N}^+\mid 2^k \text{ divides } 3n+1\}$ .
@@ -296,11 +290,9 @@ Expressing the Syracuse function as a generalized Collatz function would require
 
 $$S(n) = \begin{cases} \frac{3n+1}{4} & \text{if } n \equiv 1 \pmod{8} \\ \frac{n-1}{4} & \text{if } n \equiv 5 \pmod{8} \\ \frac{3n+1}{2} & \text{if } n \equiv 3 \pmod{4} \end{cases}$$
 
-S is convergent if and only if C (or T) is convergent, and the number of steps that S takes to converge is between that of T and Syr. In a manner similar to before, we
+S is convergent if and only if C (or T) is convergent, and the number of steps that S takes to converge is between that of T and Syr. In a manner similar to before, we can translate S into a rewriting system  $S = \{ff \bullet \to 0 \bullet, tf \bullet \to \bullet, t \bullet \to 2 \bullet\} \cup \mathcal{X}$ . Since we are working with odd numbers we used a new symbol  $\bullet$  to mark the end of a string, viewed functionally as  $\bullet(x) = 2x + 1$ . Termination of the rewriting system S is equivalent to the convergence of S. Similar to T, proving the termination of S is currently beyond our reach, although it may potentially be an easier path to the Collatz conjecture (compared to proving SN(T)). Failing to prove the termination of S itself, we considered the subsystems of S as we did for T in Section 4.3. With matrix/arctic interpretations, the terminations of all but two of the 11-rule subsystems of S were automatically proved. Despite devoting thousands of CPU hours, we were not able to find interpretations to prove that  $S_1 = S \setminus \{ff \bullet \to 0 \bullet\}$  or  $S_2 = S \setminus \{tf \bullet \to \bullet\}$  is terminating, so we leave them as challenges for automated termination proving.
 
 <span id="page-12-1"></span>Fig. 1. Transition graphs of the iterates in the Collatz trajectories across residue classes modulo 8 for the functions C (left), T (middle), S (right). For each function f, the edge  $u \to v$  is part of its transition graph if and only if there exists some  $n \equiv u \pmod 8$  such that  $f(n) \equiv v \pmod 8$ . Bold edges indicate transitions where f(n) > n.
-
-can translate S into a rewriting system  $S = \{ff \bullet \to 0 \bullet, tf \bullet \to \bullet, t \bullet \to 2 \bullet\} \cup \mathcal{X}$ . Since we are working with odd numbers we used a new symbol  $\bullet$  to mark the end of a string, viewed functionally as  $\bullet(x) = 2x + 1$ . Termination of the rewriting system S is equivalent to the convergence of S. Similar to T, proving the termination of S is currently beyond our reach, although it may potentially be an easier path to the Collatz conjecture (compared to proving SN(T)). Failing to prove the termination of S itself, we considered the subsystems of S as we did for T in Section 4.3. With matrix/arctic interpretations, the terminations of all but two of the 11-rule subsystems of S were automatically proved. Despite devoting thousands of CPU hours, we were not able to find interpretations to prove that  $S_1 = S \setminus \{ff \bullet \to 0 \bullet\}$  or  $S_2 = S \setminus \{tf \bullet \to \bullet\}$  is terminating, so we leave them as challenges for automated termination proving.
 
 #### 4.5 Collatz Trajectories Modulo 8
 
@@ -312,9 +304,7 @@ It remains open whether the above holds for the residue classes of 0, 1, 5, 7 mo
 
 ### <span id="page-12-0"></span>5 More Problems to Approach via Rewriting
 
-*Mahler's* 3/2 *Problem.* Let  $\xi \in \mathbb{R}_{>0}$  be a real number. It is called a *Z-number* if for all  $k \in \mathbb{N}$  we have  $\operatorname{frac}\left(\xi\left(\frac{3}{2}\right)^k\right) < \frac{1}{2}$ , where  $\operatorname{frac}(\cdot)$  denotes the fractional part of the
-
-number. Mahler [20] conjectured that there are no Z-numbers. Moreover, he considered a generalized Collatz function  $M: \mathbb{N}^+ \to \mathbb{N}^+$ , defined as follows.
+*Mahler's* 3/2 *Problem.* Let  $\xi \in \mathbb{R}_{>0}$  be a real number. It is called a *Z-number* if for all  $k \in \mathbb{N}$  we have  $\operatorname{frac}\left(\xi\left(\frac{3}{2}\right)^k\right) < \frac{1}{2}$ , where  $\operatorname{frac}(\cdot)$  denotes the fractional part of the number. Mahler [20] conjectured that there are no Z-numbers. Moreover, he considered a generalized Collatz function  $M: \mathbb{N}^+ \to \mathbb{N}^+$ , defined as follows.
 
 $$M(n) = \begin{cases} \frac{3n}{2} & \text{if } n \equiv 0 \pmod{2} \\ \frac{3n+1}{2} & \text{if } n \equiv 1 \pmod{4} \\ \bot & \text{if } n \equiv 3 \pmod{4} \end{cases}$$
 

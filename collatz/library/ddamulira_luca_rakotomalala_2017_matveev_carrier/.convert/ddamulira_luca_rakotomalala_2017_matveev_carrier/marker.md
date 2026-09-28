@@ -204,9 +204,7 @@ Conjugating this relation in  $\mathbb{Q}$ , we get that
 
 $$(10) \qquad (\alpha^{n-n_1} - 1)\alpha^{n_1} = -(\beta^{n-n_1} - 1)\beta^{n_1}.$$
 
-The absolute value of the left-hand side is at least  $\alpha^n - \alpha^{n_1} \ge \alpha^{n-2} \ge \alpha^{398}$ , while the absolute value of the right-hand side is at most  $(|\beta|^{n-n_1} + 1)|\beta|^{n_1} < 2$ , which is
-
-a contradiction. As for  $\Lambda_2$ , note that  $\Lambda_2 = 0$  implies  $\alpha^{2n} \in \mathbb{Q}$ , which is not possible. We then get that
+The absolute value of the left-hand side is at least  $\alpha^n - \alpha^{n_1} \ge \alpha^{n-2} \ge \alpha^{398}$ , while the absolute value of the right-hand side is at most  $(|\beta|^{n-n_1} + 1)|\beta|^{n_1} < 2$ , which is a contradiction. As for  $\Lambda_2$ , note that  $\Lambda_2 = 0$  implies  $\alpha^{2n} \in \mathbb{Q}$ , which is not possible. We then get that
 
  $\log |\Lambda_i| > -1.4 \times 30^6 \times 3^{4.5} \times 2^2 (1 + \log 2) (1 + \log n) (2.6 \times 10^{12} (1 + \log n)) 2(\log 2) \log \alpha,$  for i = 1, 2. Thus,
 
@@ -401,9 +399,7 @@ We discard the cases  $(k,l)=(4,1),\ (12,1),(8,2)$  for the time being. For the 
 
 $$n \le \frac{\log(13q/(7 \times 10^{-6}))}{\log \alpha} < 385.$$
 
-A similar conclusion is reached when  $\Gamma_3 < 0$ . Hence n < 400. Now we look at the cases (k, l) = (4, 1), (12, 1), (8, 2). The cases (k, l) = (4, 1), (12, 1) can be treated
-
-as we did before when we showed that  $n - n_1 \le 368$  implies  $m - m_1 \le 258$ . The case when (k, l) = (8, 2) can be dealt with similarly as well. Namely, it gives
+A similar conclusion is reached when  $\Gamma_3 < 0$ . Hence n < 400. Now we look at the cases (k, l) = (4, 1), (12, 1), (8, 2). The cases (k, l) = (4, 1), (12, 1) can be treated as we did before when we showed that  $n - n_1 \le 368$  implies  $m - m_1 \le 258$ . The case when (k, l) = (8, 2) can be dealt with similarly as well. Namely, it gives
 
 <span id="page-8-7"></span>
 $$|(n_1+4)\tau - m_1| < \frac{13}{\alpha^n}.$$

@@ -220,7 +220,7 @@ Introduction 1-5
 
 **Theorem 1.5 (Gel'fond's ineffective estimate).** — For every m-tuple  $(a_1, \ldots, a_m)$  of positive multiplicatively independent rational integers, and for every  $\delta > 0$ , there exists a positive constant  $C_2 = C_2(a_1, \ldots, a_m, \delta)$  such that, if  $b_1, \ldots, b_m$  are rational integers, not all of which are zero, and if we set  $B = \max\{|b_1|, \ldots, |b_m|, 2\}$ , then
 
-$$\left| a_1^{b_1} \cdots a_m^{b_m} - 1 \right| \ge C_2 \exp\left\{ -\delta B \right\}.$$
+$$\left| a_1^{b_1} \cdots a_m^{b_m} - 1 \right| \ge C_2 \exp\{-\delta B\}.$$
 
 For the proof of Theorem 1.5, the main tool is a result of Diophantine approximation, which we shall take for granted; Gel'fond used a result of his own, which was a refinement of earlier results due to Thue, Siegel and Dyson; here, for simplicity, we shall use the stronger result due to Roth (see [S], [L] or [B]):
 
@@ -290,7 +290,7 @@ $$C_3 = 2^{4m+16} m^{3m+5} \log a_1 \cdots \log a_m$$
 
 This bound has been computed by means of the method which is described in the present lectures (however an auxiliary function was introduced, in place of Laurent's determinant). The second part of Lang's book [L] deals with lower bounds for linear combinations in logarithms (either for the usual exponential function, or else for elliptic functions). The introduction to chapters 10 and 11 (p.212–217) proposes far reaching conjectures; for instance, for any  $\epsilon > 0$ , there should exist a constant  $C_4(\epsilon) > 0$  such that
 
-$$\left|a_1^{b_1}\cdots a_m^{b_m}-1\right|\geq \frac{C_4(\epsilon)^m}{B^{m-1+\epsilon}A^{m+\epsilon}}.$$
+$$\left|a_1^{b_1}\cdots a_m^{b_m}-1\right| \geq \frac{C_4(\epsilon)^m}{B^{m-1+\epsilon}A^{m+\epsilon}}.$$
 
 We come back to this question in Chapter 14.
 
@@ -764,7 +764,7 @@ is the set of rational numbers x such that the difference x-a is divisible by  $
 Writing, as usual, by | the usual absolute value on  $\mathbb{Q}$ , we have the product formula
 
 $$|x|\prod_{p}|x|_{p}=1$$
- for all  $x\in\mathbb{Q}^{*},$ 
+ for all  $x\in\mathbb{Q}^{*}$ ,
 
 which can also be written additively:
 
@@ -804,9 +804,7 @@ b) Let p be a prime number. We denote by  $\mathbb{C}_p$  the completion of an a
 
 $$\begin{array}{ccc} k & \longrightarrow & \mathbb{C}_p \\ \alpha & \longmapsto & \alpha_i^{(p)} \end{array}$$
 
- $(1 \le i \le d)$ . To each embedding  $\sigma: k \longrightarrow \mathbb{C}_p$  we associate an absolute value  $| \ |_{\sigma}$ , which is defined by  $|\gamma|_{\sigma} = |\sigma(\gamma)|_{p}$ . This gives all the places of k above p. Given a place v of k which extends the p-adic absolute
-
-value, there are usually several embeddings  $\sigma$  of k into  $\mathbb{C}_p$  to which this place is associated; their number  $d_v$  is the local degree at v; this is the degree of the extension  $k_v/\mathbb{Q}_p$ . Hence
+ $(1 \le i \le d)$ . To each embedding  $\sigma: k \longrightarrow \mathbb{C}_p$  we associate an absolute value  $| \ |_{\sigma}$ , which is defined by  $|\gamma|_{\sigma} = |\sigma(\gamma)|_{p}$ . This gives all the places of k above p. Given a place v of k which extends the p-adic absolute value, there are usually several embeddings  $\sigma$  of k into  $\mathbb{C}_p$  to which this place is associated; their number  $d_v$  is the local degree at v; this is the degree of the extension  $k_v/\mathbb{Q}_p$ . Hence
 
 $$d = \sum_{v|p} d_v.$$
 
@@ -1819,13 +1817,13 @@ $$P(X_1 + s_1' + s_{n+1}' \beta_1, \dots, X_n + s_n' + s_{n+1}' \beta_n, \alpha_
 
 for  $\underline{s}' \in \mathbb{Z}^{n+1}(S')$ , vanish at all points
 
-$$(s_1'' + s_{n+1}'' \beta_1, \dots, s_n'' + s_{n+1}'' \beta_n, \alpha_{1_1}^{s_1''} \dots \alpha_{n+1}^{s_{n+1}''}) \in K^n \times K^*$$
+$$(s_1'' + s_{n+1}'' \beta_1, \dots, s_n'' + s_{n+1}'' \beta_n, \alpha_{1_1}^{s_1''} \cdots \alpha_{n+1}^{s_{n+1}''}) \in K^n \times K^*$$
 
 for  $s'' \in \mathbb{Z}^{n+1}(S'')$ .
 
 1Elimination of Y In this section, we eliminate the last variable Y between the polynomials
 
-$$P(X_1 + s'_1 + s'_{n+1}\beta_1, \dots, X_n + s'_n + s'_{n+1}\beta_n, \alpha_1^{s'_1} \dots \alpha_{n+1}^{s'_{n+1}}Y), \quad \underline{s}' \in \mathbb{Z}^{n+1}(S')$$
+$$P(X_1 + s_1' + s_{n+1}' \beta_1, \dots, X_n + s_n' + s_{n+1}' \beta_n, \alpha_1^{s_1'} \dots \alpha_{n+1}^{s_{n+1}'} Y), \quad \underline{s}' \in \mathbb{Z}^{n+1}(S')$$
 
 ## a) Statement of the result
 
@@ -1956,7 +1954,7 @@ $$\left(\frac{2S}{n} - 1\right)^{n+1} > D^n,$$
 
 and also that there exists a non-zero polynomial  $P \in K[X_1, \dots, X_n]$ , of total degree  $\leq D$  which vanishes on the set
 
-$$\{(s_1+s_{n+1}\beta_1,\ldots,s_n+s_{n+1}\beta_n);(s_1,\ldots,s_{n+1})\in\mathbb{Z}^{n+1}(S)\}.$$
+$$\{(s_1+s_{n+1}\beta_1,\ldots,s_n+s_{n+1}\beta_n); (s_1,\ldots,s_{n+1})\in\mathbb{Z}^{n+1}(S)\}.$$
 
 Then  $1, \beta_1, \ldots, \beta_n$  are linearly dependent over  $\mathbb{O}$ .
 
@@ -2145,7 +2143,7 @@ in other terms  $\mathcal{W}$  is a subspace of  $K^{n+1}$  which is generated b
 
 For  $x \in \mathbb{R}$  we denote by  $\lfloor x \rfloor$  the smallest integer  $\geq x$ : in other words  $x \leq \lfloor x \rfloor < x + 1$ . Put  $S_1 = \lfloor S/n \rfloor$ ; this means that  $S_1$  is the integer defined by  $S \leq nS_1 \leq S + n - 1$ . If  $a_1, \ldots, a_n$  are rational integers with  $a_i < S_1$ , then  $a_1 + \cdots + a_n < S$ . Therefore, if we set
 
-$$E = \{(s_1 + s_n \beta_1, \dots, s_n + s_{n+1} \beta_n); |s_j| < S_1, (1 \le j \le n+1)\},\$$
+$$E = \{ (s_1 + s_n \beta_1, \dots, s_n + s_{n+1} \beta_n); |s_j| < S_1, (1 \le j \le n+1) \},$$
 
 then  $E[n] \subset Y(S)$ . Under the assumptions of lemma 5.5, the polynomial P vanishes on Y(S), hence on E[n]. From Proposition 5.8 we deduce that there exists a vector subspace  $\mathcal V$  of  $K^n$  of codimension  $r \geq 1$  in  $K^n$  such that
 
@@ -2665,7 +2663,7 @@ Step one: Lower bound for  $|\Delta_r|$
 
 Our hypothesis on the rank of the matrix shows that there exist L elements  $\underline{s}^{(1)}, \dots, \underline{s}^{(L)}$  in  $\mathbb{Z}^{n+1}(S)$ , such that the determinant
 
-$$\Delta_r = \det\left( (s_1^{(\mu)} + s_{n+1}^{(\mu)} \beta_1)^{\lambda_1} \cdots (s_n^{(\mu)} + s_{n+1}^{(\mu)} \beta_n)^{\lambda_n} \left( \alpha_1^{s_1^{(\mu)}} \cdots \alpha_{n+1}^{s_{n+1}^{(\mu)}} \right)^{\lambda_{n+1}} \right)_{\lambda,\mu}$$
+$$\Delta_r = \det \left( (s_1^{(\mu)} + s_{n+1}^{(\mu)} \beta_1)^{\lambda_1} \cdots (s_n^{(\mu)} + s_{n+1}^{(\mu)} \beta_n)^{\lambda_n} \left( \alpha_1^{s_1^{(\mu)}} \cdots \alpha_{n+1}^{s_{n+1}^{(\mu)}} \right)^{\lambda_{n+1}} \right)_{\lambda,\mu}$$
 
 does not vanish. From Proposition 3.15 we deduce
 
@@ -2840,7 +2838,7 @@ c) Choice of the parameters.
 
 Here is now the real choice we make. Recall that n = m - 1, hence
 
-$$T = [10^3(n+1)^3 D \log H].$$
+$$T = \left[10^3(n+1)^3 D \log H\right].$$
 
 We put
 
@@ -2955,7 +2953,7 @@ $$||b_1||_2 \cdots ||b_r||_2 \le m^{2(m-r)} (2S-1).$$
 
 4. Refine Theorem 7.10 by replacing the single parameter H by two parameters A and B satisfying
 
-$$\begin{split} \mathbf{h}(\beta_j) &\leq \log B, & (1 \leq j \leq m), \\ \max\{\mathbf{h}(\alpha_j), |\ell_j|/D\} &\leq \log A, & (1 \leq j \leq m), \\ \log B &\geq \log(D\log A); \end{split}$$
+$$\begin{split} \mathbf{h}(\beta_j) &\leq \log B, & (1 \leq j \leq m), \\ \max\{\mathbf{h}(\alpha_j), |\ell_j|/D\} &\leq \log A, & (1 \leq j \leq m), \\ \log B &\geq \log(D \log A); \end{split}$$
 
 then in the conclusion the factor  $(D \log H)^{2m^3}$  can be replaced by
 
@@ -3182,7 +3180,7 @@ This inequality and the preceding one show that the degree of the Hilbert–Samu
 
 Proof. We begin by establishing the following fact: if V' is an algebraic subvariety of  $K^d$ , then  $V' \cap G$  is an algebraic subvariety of G, and if moreover  $V' \cap G \neq \emptyset$ , then  $V' = \overline{V' \cap G}$ . In fact, let V' be an algebraic subvariety of  $K^d$ . If  $V' \cap G$  is empty, it is certainly irreducible. Assume  $V' \cap G \neq \emptyset$ . We observe that the complement of G in  $K^d$  is an algebraic subset U of  $K^d$ :
 
-$$U = \{(x_1, \dots, x_{d_0}, y_1, \dots, y_{d_1}) \in K^{d_0} \times K^{d_1}; y_1 \dots y_{d_1} = 0\},\$$
+$$U = \{(x_1, \dots, x_{d_0}, y_1, \dots, y_{d_1}) \in K^{d_0} \times K^{d_1}; y_1 \cdots y_{d_1} = 0\},\$$
 
 and that we have  $V' \subset (\overline{V' \cap G}) \cup U$ . Since V' is irreducible and not contained in U, this implies  $V' \subset \overline{V' \cap G}$ , hence  $V' = \overline{V' \cap G}$ . Moreover, let  $V_1, V_2$  be algebraic subsets of G whose union is  $V' \cap G$ . From the equality  $V' = \overline{V' \cap G}$ , we deduce  $V' = \overline{V}_1 \cup \overline{V}_2$ . Since V' is irreducible this implies  $V' = \overline{V}_i$  for i = 1 or 2, and therefore  $V' \cap G = V_i$  for the same value of i. This shows that  $V' \cap G$  is irreducible and proves our assertion. Let V' be an algebraic subset of  $K^d$  and let  $V'_1, \ldots, V'_s$  be the distinct irreducible components of V'
 
@@ -3373,7 +3371,7 @@ $$\operatorname{Card}(E/H) \ge \operatorname{Card}((\Sigma + H)/H).$$
 
 Hint. For all fields K and all subgroups  $\Phi$  of  $\mathbb{Z}^{d_1}$ , define  $G(K) = K^{d_0} \times (K^*)^{d_1}$  and
 
-$$T_{\Phi}(K) = \{(y_1, \dots, y_{d_1}) \in (K^*)^{d_1} ; y_1^{\varphi_1} \dots y_{d_n}^{\varphi_{d_n}} = 1 \text{ for all } \varphi = (\varphi_1, \dots, \varphi_{d_n}) \in \Phi \}.$$
+$$T_{\Phi}(K) = \{(y_1, \dots, y_{d_1}) \in (K^*)^{d_1} ; y_1^{\varphi_1} \dots y_{d_n}^{\varphi_{d_n}} = 1 \text{ for all } \varphi = (\varphi_1, \dots, \varphi_{d_n}) \in \Phi\}.$$
 
 Now, fix a field K of characteristic zero and denote by  $\bar{K}$  its algebraic closure. Assume that there exists a non-zero polynomial  $P \in K[\underline{X},\underline{Y}]$  of bidegree  $\leq (D_0,D_1)$  which vanishes at each point of  $\Sigma[d]$  where  $\Sigma$  is a finite subset of G(K) containing 0. Since P belongs to  $\bar{K}[\underline{X},\underline{Y}]$  and since  $\Sigma$  is contained in  $G(\bar{K})$ , we know that there exist a vector subspace V of  $\bar{K}^{d_0}$  of dimension  $\delta_0 \geq 0$  and a subgroup  $\Phi$  of  $\mathbb{Z}^{d_1}$  of rank  $d_1 - \delta_1$  with  $\delta = \delta_0 + \delta_1 < d$  such that the subgroup  $H = V \times T_{\Phi}(\bar{K})$  of  $G(\bar{K})$  satisfies
 
@@ -3416,7 +3414,7 @@ Hint. Show that for a finite algebraic subset F of  $K^n$ , the polynomial  $\ma
 
 Our purpose in this Chapter is to introduce two refinements in the estimates of Chapter 7: in the upper bound for  $|\Delta_n|$ , we replace the function  $\Phi_n(L)$  by a larger function  $\tilde{\Phi}_n(L_0, L)$ , which takes into account the fact that the interpolation determinant  $(f_{\lambda}(\zeta_{\mu}))$  involves functions  $f_{\lambda}$  of the form
 
-$$z_1^{\lambda_1}\cdots z_n^{\lambda_n}\varphi_{\lambda_{n+1}}(\ell_1z_1+\cdots+\ell_nz_n)$$
+$$z_1^{\lambda_1} \cdots z_n^{\lambda_n} \varphi_{\lambda_{n+1}} (\ell_1 z_1 + \cdots + \ell_n z_n)$$
 
 where  $0 \le \lambda_i \le L_0$  for  $1 \le i \le n$ , and  $\varphi_j$  are analytic functions of a single variable (see section 1). The point is that, apart from monomials in  $z_1, \ldots, z_n$ , the functions  $f_{\lambda}$  depend only of one variable. There is a connection (which is explained in [W]; see also Chapter 12) with the main idea of Baker's extrapolation argument, where derivatives are taken (in an *n*-dimensional space) of an auxiliary function, at several points which all lie on a complex line (of dimension 1).
 
@@ -3590,7 +3588,7 @@ $$\log |\Delta_I| \le -\tilde{\Theta}_n(L_0, |I|) \log E + \log L! + \sum_{\unde
 
 The assumption L<sup>1</sup> ≥ 4n implies |I| ≥ L <sup>0</sup> ≥ L/2 ≥ 2n <sup>L</sup>0+<sup>n</sup> n , hence by lemma 9.2 we have
 
-$$\tilde{\Theta}_n(L_0, |I|) \ge \frac{|I|^2}{4\binom{L_0+n-1}{n-1}} \ge \frac{|I|}{8n}(L_0+1)(L_1+1),$$
+$$\tilde{\Theta}_n(L_0, |I|) \ge \frac{|I|^2}{4\binom{L_0 + n - 1}{n - 1}} \ge \frac{|I|}{8n}(L_0 + 1)(L_1 + 1),$$
 
 because
 
@@ -3736,7 +3734,7 @@ $$(\delta+1)\operatorname{Card}\left(\left(\Sigma+(\mathcal{W}_1\times K^*)\righ
 
 or
 
-$$\operatorname{Card}\left(\left(\Sigma + (\mathcal{W}_1 \times T_{\Phi})\right)/(\mathcal{W}_1 \times T_{\Phi})\right) \le (d+1)L_0^{d-\delta}L_1 \quad \text{and} \quad \Phi \ne 0.$$
+$$\operatorname{Card}\left(\left(\Sigma + (\mathcal{W}_1 \times T_{\Phi})\right)/(\mathcal{W}_1 \times T_{\Phi})\right) \leq (d+1)L_0^{d-\delta}L_1 \quad \text{and} \quad \Phi \neq 0.$$
 
 We are going to prove firstly  $W_1 \neq 0$ , secondly  $\Phi = 0$ .
 
@@ -3882,7 +3880,7 @@ Step two: Choice of V
 
 We remark that there exist vector subspaces V of C <sup>n</sup>+1, containing (β1, . . . , βn, −1), such that
 
-$$\operatorname{Card}\left(\left(\mathbb{Z}^{n+1}(\underline{S}')+\mathcal{V}\right)/\mathcal{V}\right) \leq \frac{n+1}{d+1}L_0^{n-d}$$
+$$\operatorname{Card}\left(\left(\mathbb{Z}^{n+1}(\underline{S}') + \mathcal{V}\right)/\mathcal{V}\right) \le \frac{n+1}{d+1}L_0^{n-d}$$
 
 with d = dim V − 1; indeed V = C <sup>n</sup>+1 is such a space. Among them, we choose one (which we call V) which is of minimal dimension d + 1.
 
@@ -3940,11 +3938,11 @@ Step four: Conclusion of the proof
 
 For each  $\underline{\lambda}$  as before, we define a function  $f_{\underline{\lambda}}$  of d complex variables:
 
-$$f_{\underline{\lambda}}(z_{n-d+1},\ldots,z_n) = \prod_{i=n-d+1}^n \left(z_i^{\lambda_i} e^{\lambda_{n+1}\vartheta_i z_i}\right).$$
+$$f_{\underline{\lambda}}(z_{n-d+1},\ldots,z_n) = \prod_{i=n-d+1}^n \left(z_i^{\lambda_i} e^{\lambda_{n+1} \vartheta_i z_i}\right).$$
 
 For  $\underline{s} \in \mathcal{V} \cap \mathbb{Z}^{n+1}$ , if we set
 
-$$(z_{n-d+1},\ldots,z_n) = \left(s_{n-d+1}^{(\mu)} + s_{n+1}^{(\mu)}\beta_{n-d+1},\ldots,s_n^{(\mu)} + s_{n+1}^{(\mu)}\beta_n\right),\,$$
+$$(z_{n-d+1},\ldots,z_n) = \left(s_{n-d+1}^{(\mu)} + s_{n+1}^{(\mu)}\beta_{n-d+1},\ldots,s_n^{(\mu)} + s_{n+1}^{(\mu)}\beta_n\right),$$
 
 we have
 
@@ -4058,7 +4056,7 @@ $$4nV < (50n)^{3n+3}D^{n+3}(\log B)^2 \log A_1 \cdots \log A_{n+1}.$$
 - (iii) the restriction to V of the projection K<sup>m</sup> −→ K<sup>d</sup> on the last d coordinates is injective;
 - (iv) V is intersection of m − d hyperplanes of equations
 
-$$z_j = \sum_{i=m-d+1}^{m} a_{ij} z_i, \qquad (1 \le j \le m-d).$$
+$$z_j = \sum_{i=m-d+1}^m a_{ij} z_i, \qquad (1 \le j \le m-d).$$
 
 Hint. Compare with part b in the proof of lemma 5.7 and with step 2 in the proof of Theorem 10.5.
 
@@ -4498,7 +4496,7 @@ Hint. Use corollary 5.3 from [W] with  $W = K(1,0,\ldots,0,1), \ d_0 = n+1, \ a_
 
 b) Deduce that the conditions on  $L_0$ ,  $L_1$ , S and T in Proposition 11.2 can be replaced by the following ones:
 
-$$S > \max\{6n(n+2), 3\}, \quad (n+2)L_0 \ge 2S, \quad (2S)^{n+1} \ge (n+2)^{n+2}L_0^n$$
+$$S > \max\{6n(n+2), 3\}, \qquad (n+2)L_0 \ge 2S, \qquad (2S)^{n+1} \ge (n+2)^{n+2}L_0^n$$
 
 and
 
@@ -4523,7 +4521,7 @@ $$T < 2(n+1)$$
 
 **3.** For each  $k=(k_1,\ldots,k_d)$  in  $\mathbb{N}^d$ , we write ||k|| for  $k_1+\cdots+k_d$ . We introduce derivative operators: for  $x=(x_1,\ldots,x_d)\in\mathbb{C}^d$ , we set  $D_x=x_1(\partial/\partial z_1)+\cdots+x_d(\partial/\partial z_d)$ . If f is an analytic function in  $\mathbb{C}^d$  and  $\zeta$  a new variable in  $\mathbb{C}$ , we have
 
-$$D_x F(z) = \frac{\partial}{\partial \zeta} F(x\zeta + z)_{\zeta=0}.$$
+$$D_x F(z) = \frac{\partial}{\partial \zeta} F(x\zeta + z)_{\zeta = 0}.$$
 
 When  $w_1, \ldots, w_t$  are in  $\mathbb{C}^d$  and  $\tau$  in  $\mathbb{N}^t$ , we write  $\mathbf{w} = (w_1, \ldots, w_t)$  and we set  $D_{\mathbf{w}}^{\tau} = D_{w_1}^{\tau_1} \cdots D_{w_t}^{\tau_t}$ . Therefore, if  $\zeta_1, \ldots, \zeta_t$  are t new complex variables, then
 
@@ -4662,9 +4660,7 @@ $$U = 2^{6m+32}m^{3m+6}D^{m+2}(1 + \log D)(\log B + \log D)\log A_1 \cdots \log 
 
 The results in [P-W1] and [W5] include another parameter E (compare with Proposition 7.7 and Theorem 10.5) which makes the result slightly more complicated, but which is important in many applications. In the case m=2, better constants have already been derived from Schneider's method in [Mi-W1,2,3]. By the way, A.W. Glass told me that Tahei Okada went through all details in [Mi-W2]; he pointed out a few minor corrections which should be made in the arguments, but do not invalidate the final result. This result is now superseded by [Mi-W3], and more seriously by [La].
 
-There is an extensive literature on the so-called p-adic case; we refer to van der Poorten's survey [vdP], as well as Yu Kunrui's papers [Yu]; these works deal with Baker's method. Schneider's method in the p-adic
-
-case has been worked out by Dong Pingping [Dpp1,2,3,4], who derives also estimates for simultaneous linear relations. As suggested in §1 above, in the complex case also it is possible to derive stronger estimates for several independent linear combinations of logarithms (see [P-W2] for Baker's method).
+There is an extensive literature on the so-called p-adic case; we refer to van der Poorten's survey [vdP], as well as Yu Kunrui's papers [Yu]; these works deal with Baker's method. Schneider's method in the p-adic case has been worked out by Dong Pingping [Dpp1,2,3,4], who derives also estimates for simultaneous linear relations. As suggested in §1 above, in the complex case also it is possible to derive stronger estimates for several independent linear combinations of logarithms (see [P-W2] for Baker's method).
 
 Another quite different direction which leads very sharp estimates from below for linear combinations of logarithms is related with Padé approximation and with Siegel's G-functions. We quote only one such example due to G. Rhin, involving numerical computations by E. Dubois and Ph. Toffin [Rh]: for rational integers  $b_0, b_1, b_2$  with  $B = \max\{|b_1|, |b_2|\} \ge 2$ ,
 
@@ -4780,9 +4776,7 @@ $$\begin{pmatrix} \lambda_{11} \\ \lambda_{21} \end{pmatrix}, \quad \begin{pmatr
 
 belong to a vector subspace of  $\mathbb{C}^2$  of dimension 1; the six exponentials theorem says that this can happen only when the quotients  $\lambda_{1j}/\lambda_{2j}$  are rational numbers, which means that the subspace containing the three vectors is spanned by a rational vector  $(b_1, b_2) \in \mathbb{Q}^2$ .
 
-Michel Emsalem has noticed that this result can be extended to higher dimension thanks to the so-called theorem of the linear subgroup; we do not state this theorem in full generality (see [R1-4], [W1-2], [R-W]), but only the simplest consequences. Let  $\mathcal{V}$  be a hyperplane of  $\mathbb{C}^d$ ; the intersection  $\mathcal{V} \cap \mathcal{L}^d$  is a vector space
-
-over  $\mathbb{Q}$ ; if  $\mathcal{V}$  contains a non-zero rational point  $(b_1,\ldots,b_d)\in\mathbb{Q}^d$ , then this  $\mathbb{Q}$ -vector space  $\mathcal{V}\cap\mathcal{L}^d$  contains all the points  $(b_1\lambda, \ldots, b_d\lambda)$ , for  $\lambda \in \mathcal{L}$ ; therefore it is of infinite dimension. The result of M. Emsalem [E] is that the converse is true: if  $\mathcal{V}$  is a hyperplane of  $\mathbb{C}^d$  for which  $\mathcal{V} \cap \mathbb{Q}^d = 0$ , then  $\mathcal{V} \cap \mathcal{L}^d$  is a  $\mathbb{Q}$ -vector space of finite dimension, and this dimension is  $\leq d(d-1)$ . For d=2 this is just the six exponentials theorem.
+Michel Emsalem has noticed that this result can be extended to higher dimension thanks to the so-called theorem of the linear subgroup; we do not state this theorem in full generality (see [R1-4], [W1-2], [R-W]), but only the simplest consequences. Let  $\mathcal{V}$  be a hyperplane of  $\mathbb{C}^d$ ; the intersection  $\mathcal{V} \cap \mathcal{L}^d$  is a vector space over  $\mathbb{Q}$ ; if  $\mathcal{V}$  contains a non-zero rational point  $(b_1,\ldots,b_d)\in\mathbb{Q}^d$ , then this  $\mathbb{Q}$ -vector space  $\mathcal{V}\cap\mathcal{L}^d$  contains all the points  $(b_1\lambda, \ldots, b_d\lambda)$ , for  $\lambda \in \mathcal{L}$ ; therefore it is of infinite dimension. The result of M. Emsalem [E] is that the converse is true: if  $\mathcal{V}$  is a hyperplane of  $\mathbb{C}^d$  for which  $\mathcal{V} \cap \mathbb{Q}^d = 0$ , then  $\mathcal{V} \cap \mathcal{L}^d$  is a  $\mathbb{Q}$ -vector space of finite dimension, and this dimension is  $\leq d(d-1)$ . For d=2 this is just the six exponentials theorem.
 
 A connection with Baker's theorem arises in two different ways, corresponding to the point of view of either Gel'fond-Baker or Schneider. Let us start with Schneider's approach: instead of working with points whose coordinates are logarithms of algebraic numbers, we take points whose coordinates are either algebraic numbers, or logarithms of algebraic numbers. When  $d_0$  and  $d_1$  are two non-negative integers with  $d = d_0 + d_1 > 0$ , we denote by  $\Lambda_{d_0,d_1}$  the product  $\overline{Q}^{d_0} \times \mathcal{L}^{d_1}$ . Emsalem's result (which corresponds to  $d_0 = 0$ ,  $d = d_1$ ) can be extended as follows: let  $\mathcal{V}$  be a vector subspace of the product  $\mathbb{C}^d = \mathbb{C}^{d_0} \times \mathbb{C}^{d_1}$ , satisfying
 
@@ -4955,9 +4949,7 @@ Conjecture 14.4. – Let  $x_1, \ldots, x_m$  be  $\mathbb{Q}$ -linearly indepen
 
 $$|s_1x_1 + \dots + s_mx_m| > S^{-\kappa}.$$
 
-Let d be a positive integer. Then there exists a constant C > 0, depending on  $x_1, \ldots, x_m$  and d (and also on  $\kappa$ ) such that, for all  $P_1, \ldots, P_{m+1}$  polynomials in  $\mathbb{Z}[X_1, \ldots, X_m, Y_1, \ldots, Y_m]$  of degree  $\leq d$  generating an
-
-ideal of rank m+1, if  $H_j \ge e$  is an upper bound for the absolute values of the coefficients of  $P_j$ ,  $(1 \le j \le m)$ , then
+Let d be a positive integer. Then there exists a constant C > 0, depending on  $x_1, \ldots, x_m$  and d (and also on  $\kappa$ ) such that, for all  $P_1, \ldots, P_{m+1}$  polynomials in  $\mathbb{Z}[X_1, \ldots, X_m, Y_1, \ldots, Y_m]$  of degree  $\leq d$  generating an ideal of rank m+1, if  $H_j \ge e$  is an upper bound for the absolute values of the coefficients of  $P_j$ ,  $(1 \le j \le m)$ , then
 
 $$\sum_{j=1}^{m+1} |P_j(x_1, \dots, x_m, e^{x_1}, \dots, e^{x_m})| \cdot H_j^C \ge 1/C.$$
 
@@ -5043,7 +5035,7 @@ $$g = \frac{1}{4} - \frac{1}{12\gamma} + \max\left(\frac{1}{4\gamma L^2}, \frac{
 
 For integers b<sup>1</sup> ≥ 1, b<sup>2</sup> ≥ 1, call
 
-$$b = \left( (R-1)b_2 + (S-1)b_1 \right) \left( \prod_{k=1}^{K-1} k! \right)^{-2/(K^2 - K)}.$$
+$$b = ((R-1)b_2 + (S-1)b_1) \left(\prod_{k=1}^{K-1} k!\right)^{-2/(K^2 - K)}.$$
 
 Suppose now that α<sup>1</sup> and α<sup>2</sup> are multiplicatively independent, that the numbers rb<sup>2</sup> + sb1, (0 ≤ r ≤ R − 1, 0 ≤ s ≤ S − 1), are pairwise distinct, and that we have
 
@@ -5460,8 +5452,7 @@ $$|z_j| \le \frac{(R-1) + \beta(S-1)}{2}, \qquad (1 \le j \le N),$$
 
 so that
 
-$$\prod_{i=1}^{N} \frac{\left|b_2 x z_{\sigma(i)}\right|^{k_i}}{k_i!} \le \left(\frac{b_2 |x| \left((R-1) + \beta(S-1)\right)}{2}\right)^{(K-1)N/2} \left(\prod_{k=1}^{K-1} k!\right)^{-L} \\
-= \left(\frac{|x|b}{2}\right)^{(K-1)N/2}.$$
+$$\begin{split} \prod_{i=1}^{N} \frac{\left|b_2 x z_{\sigma(i)}\right|^{k_i}}{k_i!} &\leq \left(\frac{b_2 |x| \left((R-1) + \beta(S-1)\right)}{2}\right)^{(K-1)N/2} \left(\prod_{k=1}^{K-1} k!\right)^{-L} \\ &= \left(\frac{|x| b}{2}\right)^{(K-1)N/2}. \end{split}$$
 
 Remark. The determinant ∆ is nothing else that the interpolation determinant of the N functions in two variables x, y
 

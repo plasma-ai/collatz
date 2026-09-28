@@ -128,9 +128,7 @@ for some constant c. We use numerical integration to verify that we (just) have 
 
 #### 3. NOTATION
 
-We use the asymptotic notation  $\ll, \gg$ ,  $O(\cdot)$ ,  $o(\cdot)$  throughout, denoting a dependence of the implied constant on a parameter t by a subscript. As mentioned earlier,
-
-we use  $f \asymp g$  to denote that both  $f \ll g$  and  $g \ll f$  hold. Throughout the paper  $\epsilon$  will denote a single fixed positive constant which is sufficiently small;  $\epsilon = 10^{-100}$  would probably suffice. In particular, any implied constants may depend on  $\epsilon$ . We will assume that X is always a suitably large integral power of 10 throughout. We will exclusively use the letter p to denote a prime number, without always making this restriction explicit.
+We use the asymptotic notation  $\ll, \gg$ ,  $O(\cdot)$ ,  $o(\cdot)$  throughout, denoting a dependence of the implied constant on a parameter t by a subscript. As mentioned earlier, we use  $f \asymp g$  to denote that both  $f \ll g$  and  $g \ll f$  hold. Throughout the paper  $\epsilon$  will denote a single fixed positive constant which is sufficiently small;  $\epsilon = 10^{-100}$  would probably suffice. In particular, any implied constants may depend on  $\epsilon$ . We will assume that X is always a suitably large integral power of 10 throughout. We will exclusively use the letter p to denote a prime number, without always making this restriction explicit.
 
 We will use the nonstandard notation that  $n \sim X$  to mean that n lies in the interval (X/10, X] throughout the paper.
 
@@ -470,7 +468,7 @@ In particular, we have
 <span id="page-15-1"></span>(6.17) 
 $$\#\{p \in \mathcal{A}\} \ge (1 + o(1)) \frac{\kappa_{\mathcal{A}} \# \mathcal{A}}{1000 \log X}$$
 
-provided that I<sup>1</sup> +· · ·+I<sup>9</sup> ≤ 0.999. Numerical integration[1](#page-16-1) then gives the following bounds on I1, . . . , I<sup>9</sup> in the case when θ<sup>1</sup> and θ<sup>2</sup> in the definition of I1, . . . , I<sup>9</sup> are replaced by 9/25 and 17/40 respectively.
+provided that I<sup>1</sup> +· · ·+I<sup>9</sup> ≤ 0.999. Numerical integration[^1] then gives the following bounds on I1, . . . , I<sup>9</sup> in the case when θ<sup>1</sup> and θ<sup>2</sup> in the definition of I1, . . . , I<sup>9</sup> are replaced by 9/25 and 17/40 respectively.
 
 | I1               | I2         |
 |------------------|------------|
@@ -504,8 +502,6 @@ $$\mathbf{1}_{\mathcal{R}}(a) = \begin{cases} 1, & \text{if } a = p_1 \cdots p_\
 We caution that 1<sup>R</sup> counts numbers with a particular type of prime factorization, and should not be confused with 1A, the indicator function of the set A. We recall B = {n ∈ Z : 0 ≤ n < X}.
 
 Our two key propositions that we will use are given below.
-
-<span id="page-16-1"></span><sup>1</sup>A Mathematica <sup>R</sup> file detailing this computation is included with this article on <arxiv.org>.
 
 <span id="page-17-0"></span>**Proposition 7.1** (Type I estimate). Let A>0 and  $Q\leq X^{50/77}(\log X)^{-2A-2}$ . Then we have
 
@@ -541,9 +537,7 @@ where  $\sum^*$  indicates the same restriction of summation to  $L \geq 0$  for
 
 As before, we note that by inclusion-exclusion the same result holds if some of the constraints  $L \geq 0$  are replaced with L > 0. We see Proposition 6.2 follows immediately from Lemma 7.3 on choosing  $\eta = \theta_2 - \theta_1$ .
 
-Proof of Lemma 7.3 assuming Proposition 7.2. We just deal with the case when  $\prod_{i\in\mathcal{I}} p_i \in [X^{\theta_1}, X^{\theta_2}]$ ; the other case is entirely analogous with  $\theta_1$  and  $\theta_2$  simply replaced with  $1-\theta_2$  and  $1-\theta_1$  throughout. (Notice that if  $\mathbf{e} \in \mathcal{R} \subseteq \mathcal{Q}_{\ell}(\eta)$  satisfies
-
- $\sum_{i \in \mathcal{I}} e_i \in [23/40 + \epsilon, 16/25 - \epsilon]$ , then  $\sum_{i \notin \mathcal{I}} e_i \in [9/25 + \epsilon, 17/40 - \epsilon]$ . Thus the interval  $[9/25 + \epsilon, 17/40 - \epsilon]$  in Proposition 7.2 can be replaced by the interval  $[23/40 + \epsilon, 16/25 - \epsilon]$ , and so Proposition 7.2 applies similarly in both cases.)
+Proof of Lemma 7.3 assuming Proposition 7.2. We just deal with the case when  $\prod_{i\in\mathcal{I}} p_i \in [X^{\theta_1}, X^{\theta_2}]$ ; the other case is entirely analogous with  $\theta_1$  and  $\theta_2$  simply replaced with  $1-\theta_2$  and  $1-\theta_1$  throughout. (Notice that if  $\mathbf{e} \in \mathcal{R} \subseteq \mathcal{Q}_{\ell}(\eta)$  satisfies $\sum_{i \in \mathcal{I}} e_i \in [23/40 + \epsilon, 16/25 - \epsilon]$ , then  $\sum_{i \notin \mathcal{I}} e_i \in [9/25 + \epsilon, 17/40 - \epsilon]$ . Thus the interval  $[9/25 + \epsilon, 17/40 - \epsilon]$  in Proposition 7.2 can be replaced by the interval  $[23/40 + \epsilon, 16/25 - \epsilon]$ , and so Proposition 7.2 applies similarly in both cases.)
 
 Recall the definition (6.2) of  $S_d(z)$ . We see that  $S_{p_1\cdots p_\ell}(p_j)$  is a sum of  $w_n$  only involving integers n with at most  $1/\eta$  prime factors, since all prime factors are of size at least  $X^\eta$ . The terms with exactly r prime factors (for some  $r \leq 1/\eta$ ) are a sum of  $w_{p_1\cdots p_r}$  over  $p_1,\ldots,p_r$  with the summation only restricted by a bounded number of linear inequalities on  $\log p_1/\log X,\ldots,\log p_r/\log X$ . (These are the previous restrictions on  $p_1,\ldots,p_\ell$ , and the restriction  $p_j \leq p_{\ell+1} \leq \cdots \leq p_r$ ). We may write the condition  $X^\eta \leq p_1$  and the restriction on the size of  $\prod_{i\in\mathcal{I}} p_i$  and  $\prod_{i=1}^\ell p_i$  as linear conditions only involving  $\log p_1/\log X,\ldots,\log p_\ell/\log X$  with coefficients having constants depending only on  $\eta$ . Thus, after increasing  $\mathcal L$  to include these conditions, it suffices to show that
 
@@ -871,9 +865,7 @@ $$\frac{1}{X} \sum_{\substack{a \in \mathcal{E} \\ a \notin M}} S_{\mathcal{A}} 
 
 The implied constant depends on  $\eta$  and A, but not on  $\mathcal{R}_X$  or  $a_1, \ldots, a_{\ell-1}$ .
 
-We expect the contribution from the major arcs  $\mathcal{M}$  to give the main contribution. Proposition 9.1 shows that we can get an asymptotic formula from frequencies in  $\mathcal{M}$ . Proposition 9.2 shows that most frequencies contribute negligibly, and that
-
-any significant contribution must come from some small exceptional set  $\mathcal{E}$ . (In view of Proposition 9.1, we must have  $\mathcal{E}$  contains elements of  $\mathcal{M}$  and so  $\mathcal{E}$  is non-empty). We would expect that we can take  $\mathcal{E} = \mathcal{M}$ , but cannot quite show this. However, Proposition 9.3 shows that  $\mathcal{E} \setminus \mathcal{M}$  contributes negligibly to our sum, which is sufficient for our purposes.
+We expect the contribution from the major arcs  $\mathcal{M}$  to give the main contribution. Proposition 9.1 shows that we can get an asymptotic formula from frequencies in  $\mathcal{M}$ . Proposition 9.2 shows that most frequencies contribute negligibly, and that any significant contribution must come from some small exceptional set  $\mathcal{E}$ . (In view of Proposition 9.1, we must have  $\mathcal{E}$  contains elements of  $\mathcal{M}$  and so  $\mathcal{E}$  is non-empty). We would expect that we can take  $\mathcal{E} = \mathcal{M}$ , but cannot quite show this. However, Proposition 9.3 shows that  $\mathcal{E} \setminus \mathcal{M}$  contributes negligibly to our sum, which is sufficient for our purposes.
 
 Proof of Proposition 7.2 assuming Propositions 9.1, 9.2 and 9.3 and Lemma 7.4. Let  $\delta = (\log \log X)^{-1}$ . Clearly we may assume that  $\delta$  is sufficiently small in terms of  $\eta$ , since otherwise the result is trivial. We note that  $\ell \geq 2$ , since the sum of coordinates of points in  $\mathcal{R}$  is 1 but a non-trivial subset of them lies in [9/25, 17/40]. Given reals  $a_1, \ldots, a_{\ell-1} \geq 0$  and  $\gamma > 0$  and a set  $\mathcal{S} \in \mathbb{R}^{\ell}$ , let
 
@@ -1071,9 +1063,7 @@ $$\sum_{0 \leq a < 10^k} F_{10^k} \Big(\frac{a}{10^k}\Big)^t \ll_{J,t} \lambda_{
 
 $$F_Y(\theta) = \prod_{i=1}^k \frac{1}{9} \left| \frac{e(10^i \theta) - 1}{e(10^{i-1} \theta) - 1} - e(a_0 10^{i-1} \theta) \right|,$$
 
-where we interpret the term in parentheses as 9 if  $||10^{i-1}\theta|| = 0$ . Writing  $\theta = \sum_{i=1}^{k} t_i 10^{-i}$  for  $t_i \in \{0, \dots, 9\}$ , we see that the  $(k-j)^{th}$  term in the product depends only on  $t_{k-j}, \dots, t_k$ . Moreover, the value of the term is mainly dependent on the first few of these digits by continuity. Thus we may approximate the absolute
-
-value of  $F_Y(\theta)$  by a product where the  $j^{th}$  term depends only on  $t_j, \ldots, t_{j+J}$  for some constant J. Explicitly, we have
+where we interpret the term in parentheses as 9 if  $||10^{i-1}\theta|| = 0$ . Writing  $\theta = \sum_{i=1}^{k} t_i 10^{-i}$  for  $t_i \in \{0, \dots, 9\}$ , we see that the  $(k-j)^{th}$  term in the product depends only on  $t_{k-j}, \dots, t_k$ . Moreover, the value of the term is mainly dependent on the first few of these digits by continuity. Thus we may approximate the absolute value of  $F_Y(\theta)$  by a product where the  $j^{th}$  term depends only on  $t_j, \ldots, t_{j+J}$  for some constant J. Explicitly, we have
 
 $$F_Y\left(\sum_{i=1}^k \frac{t_i}{10^i}\right) \le \prod_{i=1}^k \sup_{|\gamma| \le 10^{-J-1}} \frac{1}{9} \left| \frac{e(\sum_{j=0}^J \frac{t_{i+j}}{10^j} + 10\gamma) - 1}{e(\sum_{j=0}^J \frac{t_{i+j}}{10^{j+1}} + \gamma) - 1} - e\left(a_0 \sum_{j=0}^J \frac{t_{i+j}}{10^{j+1}} + a_0\gamma\right) \right|$$
 
@@ -1228,7 +1218,7 @@ $$F_U(t) = F_U(s) + \int_s^t F_U'(v)dv.$$
 
 Thus integrating over  $s \in [t - \gamma, t + \gamma]$  for some  $\gamma > 0$ , we have
 
-$$F_U(t) \ll \frac{1}{\gamma} \int_{t-\gamma}^{t+\gamma} F_U(s) ds + \int_{t-\gamma}^{t+\gamma} |F'_U(s)| ds.$$
+$$F_U(t) \ll \frac{1}{\gamma} \int_{t-\gamma}^{t+\gamma} F_U(s) ds + \int_{t-\gamma}^{t+\gamma} |F_U'(s)| ds.$$
 
 <span id="page-37-1"></span> $<sup>^3\</sup>mathrm{A}$  Mathematica® file detailing this computation is included with this article on <code>arxiv.org</code>.
 
@@ -1440,9 +1430,7 @@ $$\Sigma' = \Sigma'(q_1, d_1, d_2) = \sum_{\substack{q_2 \sim Q_2 \\ (q_2, 10) =
 
 We note that  $\Sigma'(q_1, d_1, d_2)$  is the same as  $\Sigma'_3$  except we have increased the range of the supremum, and so we have  $\Sigma'_3 \leq \Sigma'(q_1, d_1, d_2)$ . Moreover, we see that  $\Sigma'_5$  is a special case of  $\Sigma'$  with  $d_2 = 1$ , so  $\Sigma'_5 = \Sigma'(q_1, d_1, 1)$ . Thus it will suffice to get suitable bounds on  $\Sigma'$ .
 
-Since  $F_R(\theta) \geq F_V(\theta)$  for  $R \leq V$ , we may replace  $F_V$  with  $F_R$  where  $R = 10^r$  is the largest power of 10 less than  $\min(V, d_1d_2Q_1Q_2^2)$ . Since  $R \leq V$  and  $D'EV/Y \ll 1/V$ , we see all quantities  $\gamma$  occurring in the supremum are of size at most O(1/R). Given any choice of reals  $\eta_{a,q_2} \ll 1/R$  for  $a \leq d_1d_2q_1q_2$  and  $q_2 \sim Q_2$  with  $(a, d_1d_2q_1q_2) = 1$ ,
-
-the numbers  $a/d_1d_2q_1q_2 + \eta_{a,q_2}$  can be arranged into  $O(d_1d_2Q_1Q_2^2/R)$  sets such that all numbers in any set are separated by  $\gg 1/R$ . (Recall that r is chosen such that  $R \leq d_1d_2Q_1Q_2^2$ .) Thus, as in the proof of Lemma 10.5 (specifically the argument leading up to (10.8)), we find that
+Since  $F_R(\theta) \geq F_V(\theta)$  for  $R \leq V$ , we may replace  $F_V$  with  $F_R$  where  $R = 10^r$  is the largest power of 10 less than  $\min(V, d_1d_2Q_1Q_2^2)$ . Since  $R \leq V$  and  $D'EV/Y \ll 1/V$ , we see all quantities  $\gamma$  occurring in the supremum are of size at most O(1/R). Given any choice of reals  $\eta_{a,q_2} \ll 1/R$  for  $a \leq d_1d_2q_1q_2$  and  $q_2 \sim Q_2$  with  $(a, d_1d_2q_1q_2) = 1$ , the numbers  $a/d_1d_2q_1q_2 + \eta_{a,q_2}$  can be arranged into  $O(d_1d_2Q_1Q_2^2/R)$  sets such that all numbers in any set are separated by  $\gg 1/R$ . (Recall that r is chosen such that  $R \leq d_1d_2Q_1Q_2^2$ .) Thus, as in the proof of Lemma 10.5 (specifically the argument leading up to (10.8)), we find that
 
 $$\Sigma' \leq \sum_{\substack{q_2 \sim Q_2 \\ (q_2, 10) = 1}} \sum_{\substack{a < d_1 d_2 q_1 q_2 \\ (a, d_1 d_2 q_1 q_2) = 1}} \sup_{|\eta| \ll 1/R} F_R \left(\frac{a}{d_1 d_2 q_1 q_2} + \eta\right)^2$$
 
@@ -1518,9 +1506,7 @@ where  $C = (a_1, a_1 + \delta] \times \cdots \times (a_{\ell-1}, a_{\ell-1} + \
 <span id="page-45-2"></span>(11.3) 
 $$\sum_{m \le X} \frac{\Lambda_{\mathcal{C}}(m)}{m} \le \left(\sum_{n \le X} \frac{\log p}{p}\right)^{\ell-1} \ll (\log X)^{\ell-1}.$$
 
-Let  $\Delta = \lceil \log X \rceil^{-10C-10\ell}$ . We note that if  $a \in \mathcal{M}_2$  then a/X = b/q + c/X for some integers  $b,q,|c| \leq (\log X)^C$  (c is an integer since q|X for the set  $\mathcal{M}_2$ ). We separate the sum  $S_{\mathcal{R}_X}(a/X)$  by putting the prime variable p occurring in (11.2) in short intervals of length  $\Delta x/m$  and in arithmetic progressions (mod q). We note that  $\Lambda_{\mathcal{C}}$  is supported on  $m \leq X^{\sum_i a_i + (\ell-1)\delta} < X^{1-\eta/3}$ , so we can drop the constraints  $p \geq X^{\eta/4}, X^{1-\sum_i a_i - \ell \delta}$  at the cost of some terms with  $mp < X^{1-\eta/12} + X^{1-\delta}$ . Thus
-
-we have
+Let  $\Delta = \lceil \log X \rceil^{-10C-10\ell}$ . We note that if  $a \in \mathcal{M}_2$  then a/X = b/q + c/X for some integers  $b,q,|c| \leq (\log X)^C$  (c is an integer since q|X for the set  $\mathcal{M}_2$ ). We separate the sum  $S_{\mathcal{R}_X}(a/X)$  by putting the prime variable p occurring in (11.2) in short intervals of length  $\Delta x/m$  and in arithmetic progressions (mod q). We note that  $\Lambda_{\mathcal{C}}$  is supported on  $m \leq X^{\sum_i a_i + (\ell-1)\delta} < X^{1-\eta/3}$ , so we can drop the constraints  $p \geq X^{\eta/4}, X^{1-\sum_i a_i - \ell \delta}$  at the cost of some terms with  $mp < X^{1-\eta/12} + X^{1-\delta}$ . Thus we have
 
 $$\begin{split} \sup_{a \in \mathcal{M}_2} S_{\mathcal{R}_X} \left( \frac{a}{X} \right) &= \sup_{a \in \mathcal{M}_2} \sum_{m < X^{1-\eta/3}} \Lambda_{\mathcal{C}}(m) \sum_{p < X/m} (\log p) e \left( \frac{amp}{X} \right) \\ &+ O_{\ell} \left( \sum_{pm < X^{1-\eta/12} + X^{1-\delta}} (\log X)^{\ell} \right) \\ &= O_{C,\eta} \left( \frac{X}{(\log X)^{4C}} \right) + \sup_{\substack{1 \le b \le q \\ q \le (\log X)^C \\ 0 < |c| \le (\log X)^C}} \sum_{m < X^{1-\eta/3}} \Lambda_{\mathcal{C}}(m) \sum_{r=0}^{q-1} \sum_{0 \le j < \Delta^{-1}} \sum_{0 \le |c| \le (\log X)^C} (\log p) e \left( mp \left( \frac{b}{q} + \frac{c}{X} \right) \right). \end{split}$$
 
@@ -1920,9 +1906,7 @@ $$\frac{a_1}{X} = \frac{b_1}{q} + \nu_1,
 
 for some  $q \ll X/NK$  and  $|\nu_1|, |\nu_2| \ll 1/NKq$ .
 
-By clearing common factors we may assume that  $(b_1, b_2, q) = 1$ . We let  $g_1 = (b_1, q)$  and  $g_2 = (b_2, q)$ . By symmetry we may assume that  $g_1 \leq g_2$ . We let  $d_1$  be the part of  $g_1$  not coprime to 10 (i.e.  $d_1|10^u$  for some integer u, and  $g_1 = g'_1d_1$  for some
-
- $(g_1',10)=1$ ). Similarly we let  $d_0$  be the part of  $q/g_1g_2$  which is not coprime to 10. To ease notation we let  $b_1'=b_1/g_1$ ,  $b_2'=b_2/g_2$ ,  $q'=q/g_1g_2d_0$  and  $g_1'=g_1/d_1$ . Thus  $q=g_1'g_2d_0d_1q'$ ,  $b_1=b_1'd_1g_1'$  and  $b_2=b_2'g_2$  with  $(b_1',d_0q'g_2)=(b_2',d_0d_1q'g_1')=1$  and  $(q',10)=(g_1',10)=1$ .
+By clearing common factors we may assume that  $(b_1, b_2, q) = 1$ . We let  $g_1 = (b_1, q)$  and  $g_2 = (b_2, q)$ . By symmetry we may assume that  $g_1 \leq g_2$ . We let  $d_1$  be the part of  $g_1$  not coprime to 10 (i.e.  $d_1|10^u$  for some integer u, and  $g_1 = g'_1d_1$  for some $(g_1',10)=1$ ). Similarly we let  $d_0$  be the part of  $q/g_1g_2$  which is not coprime to 10. To ease notation we let  $b_1'=b_1/g_1$ ,  $b_2'=b_2/g_2$ ,  $q'=q/g_1g_2d_0$  and  $g_1'=g_1/d_1$ . Thus  $q=g_1'g_2d_0d_1q'$ ,  $b_1=b_1'd_1g_1'$  and  $b_2=b_2'g_2$  with  $(b_1',d_0q'g_2)=(b_2',d_0d_1q'g_1')=1$  and  $(q',10)=(g_1',10)=1$ .
 
 We split the contribution of pairs  $(a_1,a_2) \in \mathcal{B}_1$  into  $O(\log X)^5$  subsets. We consider terms where we have the restrictions  $q' \sim Q_1, \ g'_1 \sim G_1, \ g_2 \sim G_2, \ d_0 \sim D_0$  and  $d_1 \sim D_1$  for some  $Q_1, G_1, G_2, D_0, D_1 \geq 1$  all integer powers of 10 with  $Q_0 := Q_1G_1G_2D_0D_1 \ll X/NK$ . Since  $g_1 = g'_1d_1 \leq g_2$  we have  $G_1D_1 \ll G_2$ . We relax the restriction  $|\nu_1|, |\nu_2| \ll 1/NKq$  to  $|\nu_1|, |\nu_2| \leq E_0/X$  for a suitable power of 10  $E_0 \approx X/NKQ_0$  with  $E_0 \geq 1$ . We see there are  $O(\log X)^5$  sets with such restrictions which cover all possible  $(b_1, b_2, q, \nu_1, \nu_2)$  and hence all  $(a_1, a_2) \in \mathcal{B}_1$ . For simplicity, the reader might like to consider the special case  $G_1 = G_2 = D_0 = D_1 = 1$  on a first reading.
 
@@ -2117,9 +2101,7 @@ $$\sum_{\substack{(a_1, a_2) \in \mathcal{B}_1(N, K, \delta) \\ a_1, a_2 \in \ma
 
 # 15. Line Estimates
 
-In this section we establish Proposition 13.4, which controls the contribution from pairs of angles which cause a large contribution to the bilinear sums considered in Section 13 to come from a line. If a line L makes a large contribution, then
-
- $(a_1, a_2, X)$  must lie close to the low height plane orthogonal to this line. We note that we do not make use of the fact that these angles lie outside the major arcs, but it is vital that the angles are restricted to the small set  $\mathcal{E}$ .
+In this section we establish Proposition 13.4, which controls the contribution from pairs of angles which cause a large contribution to the bilinear sums considered in Section 13 to come from a line. If a line L makes a large contribution, then $(a_1, a_2, X)$  must lie close to the low height plane orthogonal to this line. We note that we do not make use of the fact that these angles lie outside the major arcs, but it is vital that the angles are restricted to the small set  $\mathcal{E}$ .
 
 <span id="page-63-2"></span>**Lemma 15.1** (Line angles lie in low height plane). Let  $0 < \delta < 1$  and K, N, X > 1 be reals with  $\delta \ge N/X$  and  $NK \ge X^{17/40}$ . Let  $\mathcal{B}_2 = \mathcal{B}_2(N, K, \delta)$  be the set of integer pairs  $(a_1, a_2) \in [0, X)^2$  such that there is a line L through the origin such that
 
@@ -2355,3 +2337,5 @@ We thank Ben Green for introducing the author to this problem, Xuancheng Shao fo
 Magdalen College, Oxford, England, OX1 4AU
 
 E-mail address: james.alexander.maynard@gmail.com
+
+[^1]: A Mathematica <sup>R</sup> file detailing this computation is included with this article on <arxiv.org>.

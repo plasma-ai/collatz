@@ -40,9 +40,7 @@ If the linear form is inhomogeneous of the form
 
 $$\Lambda = x_1 \log \alpha_1 + \dots + x_n \log \alpha_n + \log \alpha_{n+1},$$
 
-it can of course be made homogeneous by introducing the variable x,+ i as coefficient of the last term. We may then solve this (n + 1)-dimensional approximation problem, and select all solutions with x,+ , = 1. There is, however, a different approach, which may ,be faster. See Baker and Davenport [4] for n = 2, and Ellison [6 3 for n > 2. It is then needed to find good simultaneous approximations pi/q to log a,/log a, (i = l,..., n - 1). Lenstra
-
-et al. [9, p. 5251 have indicated how the L3-BRA can be used to find such approximations. We do not work this out in the present paper.
+it can of course be made homogeneous by introducing the variable x,+ i as coefficient of the last term. We may then solve this (n + 1)-dimensional approximation problem, and select all solutions with x,+ , = 1. There is, however, a different approach, which may ,be faster. See Baker and Davenport [4] for n = 2, and Ellison [6 3 for n > 2. It is then needed to find good simultaneous approximations pi/q to log a,/log a, (i = l,..., n - 1). Lenstra et al. [9, p. 5251 have indicated how the L3-BRA can be used to find such approximations. We do not work this out in the present paper.
 
 Up to now we have only considered real linear forms in logarithms. There is a p-adic counterpart of the Gelfond-Baker theory, which provides lower bounds for the p-adic values of linear forms in p-adic logarithms of algebraic numbers. It is therefore a natural problem to devise p-adic analogues of the diophantine approximation methods sketched above. The simplest case is that of an inhomogeneous form with only one variable, such as
 
@@ -193,9 +191,7 @@ $$d_j \sum_{k=1}^j \frac{1}{d_{k-1}d_k} \lambda_{i,k} \mathbf{c}_k = d_j \sum_{k
 
 which is integral by [9, p. 523, l. 11].
 
-(B), (C) Note that the third and fourth line, starting from label (2), in the original algorithm are independent of the first, second, and fifth line. Thus a permutation of these lines is allowed. We rewrite the first, second,
-
-and fifth line as follows, where we indicate variables that have been changed by a prime,
+(B), (C) Note that the third and fourth line, starting from label (2), in the original algorithm are independent of the first, second, and fifth line. Thus a permutation of these lines is allowed. We rewrite the first, second, and fifth line as follows, where we indicate variables that have been changed by a prime,
 
 $$B'_{k-1} := B_k + \mu_{k,k-1}^2 B_{k,k-1}; (3.4)$$
 
@@ -1168,9 +1164,7 @@ These results do not seem to yield any heuristical evidence for the truth or fal
 
 #### ACKNOWLEDGMENTS
 
-The author wishes to thank Professor R. Tijdeman and Dr. F. Beukers for their helpful remarks. He was supported by the Netherlands Foundation for Mathematics (SMC) with
-
-linancial aid from the Netherlands Organization for the Advancement of Pure Research (ZWO). All machine computations were performed on the IBM-3083 computer at the Centraal Reken Instituut of the University of Leiden.
+The author wishes to thank Professor R. Tijdeman and Dr. F. Beukers for their helpful remarks. He was supported by the Netherlands Foundation for Mathematics (SMC) with linancial aid from the Netherlands Organization for the Advancement of Pure Research (ZWO). All machine computations were performed on the IBM-3083 computer at the Centraal Reken Instituut of the University of Leiden.
 
 #### REFERENCES
 

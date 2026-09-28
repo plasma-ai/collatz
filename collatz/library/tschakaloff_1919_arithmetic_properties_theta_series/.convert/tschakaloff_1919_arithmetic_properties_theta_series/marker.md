@@ -89,9 +89,7 @@ $$(1') \qquad \sum_{r=0}^{\infty} q^{r^2} y^r$$
 
 für jedes von Null verschiedene rationale y einen irrationalen Wert.
 
-Satz II ergibt sich als unmittelbare Folgerung aus Satz I, wenn man berücksichtigt, daß die Reihe (2) durch die Substitution  $a = \frac{1}{q^2}$ , x = qy in die Reihe (1') übergeht, wobei offenbar rationalen Werten von q und y auch rationale Werte von a und x entsprechen, und zwar so, daß einem rationalen Wert von q, der den Voraussetzungen des Satzes II genügt,
-
-ein rationaler Wert von a entspricht, der die Voraussetzungen des Satzes I erfüllt. Der Satz II enthält seinerseits als speziellen Fall die Ergebnisse von F. Bernstein und O. Szász über die Reihe (1). Denn die Menge der rationalen Werte q, für welche die genannten Autoren die Irrationalität von (1) bewiesen haben, ist  $\left( \text{wegen } \frac{3+\sqrt{5}}{2} < 3 \right)$  nur ein Teil der Menge der rationalen Zahlen q, für welche die Voraussetzungen des Satzes II erfüllt sind.
+Satz II ergibt sich als unmittelbare Folgerung aus Satz I, wenn man berücksichtigt, daß die Reihe (2) durch die Substitution  $a = \frac{1}{q^2}$ , x = qy in die Reihe (1') übergeht, wobei offenbar rationalen Werten von q und y auch rationale Werte von a und x entsprechen, und zwar so, daß einem rationalen Wert von q, der den Voraussetzungen des Satzes II genügt, ein rationaler Wert von a entspricht, der die Voraussetzungen des Satzes I erfüllt. Der Satz II enthält seinerseits als speziellen Fall die Ergebnisse von F. Bernstein und O. Szász über die Reihe (1). Denn die Menge der rationalen Werte q, für welche die genannten Autoren die Irrationalität von (1) bewiesen haben, ist  $\left( \text{wegen } \frac{3+\sqrt{5}}{2} < 3 \right)$  nur ein Teil der Menge der rationalen Zahlen q, für welche die Voraussetzungen des Satzes II erfüllt sind.
 
 Es sei a eine rationale Zahl, die absolut größer als 1 ist. Ich setze für ganze positive  $\nu$   $u_{\nu} = a^{\nu-1}$  und betrachte die beständig konvergente Potenzreihe
 

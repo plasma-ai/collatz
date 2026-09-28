@@ -30,13 +30,9 @@ Following [\[11\]](#page-57-0), now there is a rich literature of sieving applic
 
 The question about the expanding properties of mod q quotients was first studied only for "thick" groups, namely lattices in semisimple Lie groups. The first results used the representation theory of the underlying Lie group; property (T) in Kazhdan [\[38\]](#page-59-5) and Margulis [\[49\]](#page-60-2) and automorphic forms in e.g. [\[56\]](#page-60-3), [\[18\]](#page-58-0), [\[40\]](#page-59-6) and [\[20\]](#page-58-1). Later Sarnak and Xue [\[55\]](#page-60-4) developed a more elementary method. Kelmer and Silberman [\[39\]](#page-59-7) combined this method with recent advances on automorphic forms to obtain a very general result on arbitrary arithmetic lattices. The advantage of these results over our method is that they give explicit and very good bounds.
 
-Lubotzky was the first person who asked this question for a "thin" group in his famous 1-2-3 conjecture (see [\[47\]](#page-59-1)).[1](#page-1-0) Shalom [\[57\]](#page-60-5), [\[58\]](#page-60-6) obtained the first results which establish the expander property for quotients of certain non-lattices. A few years later Gamburd [\[27\]](#page-58-2) showed that quotients of Γ < SL2(Z) are expanders if the Hausdorff dimension of the limit set of Γ is larger than 5/6. The first paper which achieved a result which depend merely on the Zariski-closure of Γ was obtained by Bourgain and Gamburd [\[7\]](#page-57-1). Their assumptions were that the Zariski-closure of Γ is SL2, and the modulus q is prime. In the past four years, several articles appeared which extended that result, see [\[7\]](#page-57-1)–[\[11\]](#page-57-0), and [\[61\]](#page-60-7). However, there are still interesting questions to explore. For instance,
+Lubotzky was the first person who asked this question for a "thin" group in his famous 1-2-3 conjecture (see [\[47\]](#page-59-1)).[^1] Shalom [\[57\]](#page-60-5), [\[58\]](#page-60-6) obtained the first results which establish the expander property for quotients of certain non-lattices. A few years later Gamburd [\[27\]](#page-58-2) showed that quotients of Γ < SL2(Z) are expanders if the Hausdorff dimension of the limit set of Γ is larger than 5/6. The first paper which achieved a result which depend merely on the Zariski-closure of Γ was obtained by Bourgain and Gamburd [\[7\]](#page-57-1). Their assumptions were that the Zariski-closure of Γ is SL2, and the modulus q is prime. In the past four years, several articles appeared which extended that result, see [\[7\]](#page-57-1)–[\[11\]](#page-57-0), and [\[61\]](#page-60-7). However, there are still interesting questions to explore. For instance,
 
-Question 2. Does the family of Cayley graphs G(πq(Γ), π<sup>q</sup> (S)) form expanders as q runs through any positive integer with large prime factors if the connected
-
-<span id="page-1-0"></span><sup>1</sup>He asked this question for S = 1 ±3 0 1 , 1 0 <sup>±</sup>3 1 .
-
-component of the Zariski-closure of  $\Gamma$  is perfect?
+Question 2. Does the family of Cayley graphs G(πq(Γ), π<sup>q</sup> (S)) form expanders as q runs through any positive integer with large prime factors if the connected component of the Zariski-closure of  $\Gamma$  is perfect?
 
 Bourgain and the second author [13] give an affirmative answer to this question when the Zariski-closure of  $\Gamma$  is  $\mathbb{SL}_d$ .
 
@@ -56,9 +52,7 @@ Let k be a number field and  $\Gamma$  be a finitely generated subgroup of  $\op
 
 $$(v,t)\cdot(v',t') := (v+v',t+t'+h(v,v')).$$
 
-From the definition it is clear that  $\mathbb{H}$  is a central extension of the group scheme  $\mathbb{V}$  associated with V. The action of the symplectic group  $\mathrm{Sp}_{h,V}$  on  $\mathbb{V}$  can be
-
-naturally extended to an action on H by acting trivially on the center. Now let G = Sph,V ⋉ H and
+From the definition it is clear that  $\mathbb{H}$  is a central extension of the group scheme  $\mathbb{V}$  associated with V. The action of the symplectic group  $\mathrm{Sp}_{h,V}$  on  $\mathbb{V}$  can be naturally extended to an action on H by acting trivially on the center. Now let G = Sph,V ⋉ H and
 
 $$\Gamma := \{ (\gamma, (v, t)) \in \mathbb{G}(\mathbb{Z}[i]) | \gamma \in \mathrm{Sp}_{h, V}(\mathbb{Z}), \ v \in V, \ t \in \mathbb{Z}[i] \}.$$
 
@@ -101,9 +95,7 @@ In order to prove Proposition 8, first we prove a triple product theorem similar
 
 We comment on the new ideas of the current work compared to the previous results, especially to [61], where Theorem 1 was proved for  $\mathbb{G} = R_{k/\mathbb{Q}}(\mathrm{SL}_d)$ . We also indicate which of these ideas are relevant also when the Zariski closure  $\mathbb{G}$  of  $\Gamma$  is semisimple, since this case is of special interest.
 
-Compared to [61], the "ping-pong argument" used in the current work is more flexible. In [61], the argument applies only for representations that are both proximal and irreducible. Whereas in the current paper we give a more self-contained argument that needs only irreducibility. This is significant because even in the semisimple case, it could be difficult to construct suitable
-
-representations with both properties. Moreover, we do not rely on the result of Goldsheid and Margulis on proximality of Zariski dense subgroups. This allows us to work both in the Archimedean and the non-Archimedean setting which is needed to prove Theorem [1](#page-0-0) for S-integers. (The theorem of Goldsheid and Margulis does not hold over p-adic fields.)
+Compared to [61], the "ping-pong argument" used in the current work is more flexible. In [61], the argument applies only for representations that are both proximal and irreducible. Whereas in the current paper we give a more self-contained argument that needs only irreducibility. This is significant because even in the semisimple case, it could be difficult to construct suitable representations with both properties. Moreover, we do not rely on the result of Goldsheid and Margulis on proximality of Zariski dense subgroups. This allows us to work both in the Archimedean and the non-Archimedean setting which is needed to prove Theorem [1](#page-0-0) for S-integers. (The theorem of Goldsheid and Margulis does not hold over p-adic fields.)
 
 When G is not semi-simple further new ideas are needed. The unipotent radical is in the kernel of any irreducible representation. In order to detect proper subgroups which surject onto the semisimple factor of G, we introduce algebraic families of affine representations.
 
@@ -198,9 +190,7 @@ Let us also recall from Nori's paper [51, Theorem B and C] that for large enough
 
 ### <span id="page-9-0"></span>3.1 Description of subgroups
 
-In this section we describe in geometric terms the set  $\mathcal{L}_{\delta}(H)$  defined above. In fact what we show is that there is a subgroup  $H^{\sharp}$  of small index, such that  $\mathcal{L}_{\delta}(H^{\sharp})$  is contained in a certain proper algebraic subgroup of  $\mathbb{G}$ . It is well-known by Chevalley's theorem, that then there is a representation of  $\mathbb{G}$  in which  $\mathcal{L}_{\delta}(H^{\sharp})$  fixes a line that is not fixed by the whole group. For technical reasons we need that the representations come from a fixed finite family; therefore we construct them explicitly. In addition, the methods of the next section would require that the representations are irreducible, which is not possible to fulfill since  $\mathbb{G}$  is not necessarily semisimple. For this reason, besides the irreducible representations
-
-we also consider homomorphisms into the group of affine transformations. Unfortunately, a finite family of such homomorphism is not rich enough to capture all possible subgroups. We need to consider uncountable families, where the linear part of the action is the same and the translation part can be parametrized by elements of an affine space. The precise formulation is contained in the next proposition that we will use later as a black box in the paper.
+In this section we describe in geometric terms the set  $\mathcal{L}_{\delta}(H)$  defined above. In fact what we show is that there is a subgroup  $H^{\sharp}$  of small index, such that  $\mathcal{L}_{\delta}(H^{\sharp})$  is contained in a certain proper algebraic subgroup of  $\mathbb{G}$ . It is well-known by Chevalley's theorem, that then there is a representation of  $\mathbb{G}$  in which  $\mathcal{L}_{\delta}(H^{\sharp})$  fixes a line that is not fixed by the whole group. For technical reasons we need that the representations come from a fixed finite family; therefore we construct them explicitly. In addition, the methods of the next section would require that the representations are irreducible, which is not possible to fulfill since  $\mathbb{G}$  is not necessarily semisimple. For this reason, besides the irreducible representations we also consider homomorphisms into the group of affine transformations. Unfortunately, a finite family of such homomorphism is not rich enough to capture all possible subgroups. We need to consider uncountable families, where the linear part of the action is the same and the translation part can be parametrized by elements of an affine space. The precise formulation is contained in the next proposition that we will use later as a black box in the paper.
 
 <span id="page-10-0"></span>**Proposition 10.** Let  $\mathbb{G}$  be a Zariski-connected perfect  $\mathbb{Q}$ -group, and let  $\Gamma$  be a Zariski-dense, finitely generated subgroup of  $\mathbb{G}(\mathbb{Q})$ . Then there are non-trivial irreducible representations  $\rho_i$  for  $1 \leq i \leq m$  of  $\mathbb{G}$  and morphisms  $\varphi_i : \mathbb{G} \times \mathbb{V}_i \to \mathrm{Aff}(\mathbb{W}_{\rho_i})$  with the following properties:
 
@@ -237,9 +227,7 @@ We prove Proposition 11 in two steps. First we show that for an appropriate choi
 
 <span id="page-11-0"></span>**Lemma 12.** Let  $L = \prod_{i=1}^{m} L^{(i)}$ , where  $L^{(i)}$  are quasi-simple groups. Then any normal subgroup H of L is of the form  $\prod_{i \in I} L^{(i)} \times Z$ , where I is a subset of  $\{1, \ldots, m\}$  and  $Z \subseteq \prod_{i \notin I} Z(L^{(i)})$ .
 
-*Proof.* For any i, either  $\operatorname{pr}_i(H)$ , the projection onto  $L^{(i)}$ , is central or  $\operatorname{pr}_i(H) = L^{(i)}$ . If  $(s_1, \ldots, s_m)$  is in H, then, for any  $g \in L^{(i)}$ ,  $(1, \ldots, 1, [g, s_i], 1, \ldots, 1)$  is also in N. On the other hand, the group generated by  $[g, s_i]$  is a normal
-
-subgroup of  $L^{(i)}$ . If  $s_i$  is not central, then the above group cannot be central as  $Z\left(L^{(i)}/Z(L^{(i)})\right)=\{1\}$ , and so it is the full group  $L^{(i)}$ . The rest of the argument is straightforward.
+*Proof.* For any i, either  $\operatorname{pr}_i(H)$ , the projection onto  $L^{(i)}$ , is central or  $\operatorname{pr}_i(H) = L^{(i)}$ . If  $(s_1, \ldots, s_m)$  is in H, then, for any  $g \in L^{(i)}$ ,  $(1, \ldots, 1, [g, s_i], 1, \ldots, 1)$  is also in N. On the other hand, the group generated by  $[g, s_i]$  is a normal subgroup of  $L^{(i)}$ . If  $s_i$  is not central, then the above group cannot be central as  $Z\left(L^{(i)}/Z(L^{(i)})\right)=\{1\}$ , and so it is the full group  $L^{(i)}$ . The rest of the argument is straightforward.
 
 <span id="page-12-0"></span>**Lemma 13.** Let L be a direct product of quasi-simple finite groups which acts on a finite nilpotent group U. Then any normal subgroup H of  $L \ltimes U$  is of the form  $(H \cap L) \ltimes (H \cap U)$  if the prime factors of |U| are larger than an absolute constant depending only on the size of the center of L. Moreover  $H \cap L$  acts trivially on  $U/H \cap U$ .
 
@@ -330,9 +318,7 @@ Proof. We begin the proof by constructing  $H^{\sharp}$ . Let q'' be the product
 
 $$H^{\sharp} = \{ h \in H | \pi_{q''}(h) \in H_{q''}^{\sharp} \}.$$
 
-It is clear that  $[H:H^{\sharp}] \leq [\prod_{p|q''} \pi_p(H):H^{\sharp}_{q''}] \leq C^n$ , where n is the number of prime factors of q. We will see that without loss of generality we can replace
-
-q by q'' and H by  $H_{q''}^{\sharp}$ . By Lemma 15 and the discussions in the beginning of Section 3, we have that
+It is clear that  $[H:H^{\sharp}] \leq [\prod_{p|q''} \pi_p(H):H^{\sharp}_{q''}] \leq C^n$ , where n is the number of prime factors of q. We will see that without loss of generality we can replace q by q'' and H by  $H_{q''}^{\sharp}$ . By Lemma 15 and the discussions in the beginning of Section 3, we have that
 
 $$[G_q:H]^{\delta_1} \leq [G_{q''}:\prod_{p|q''}\pi_p(H)].$$
 
@@ -354,9 +340,7 @@ $$\frac{1}{D!}q^{\frac{1}{D(|\mathcal{S}|+1)}}$$
 
 in the  $\|\cdot\|_{\mathcal{S}}$ -norm, if we choose  $\delta$  sufficiently small. Recall that  $\mathcal{S}$  is the set of primes which occur in the denominators of elements of  $\Gamma$ . Now, the value of this subdeterminant is a nonzero rational number less than  $q^{1/(|\mathcal{S}|+1)}$ , whose denominator is less than  $q^{|\mathcal{S}|/(|\mathcal{S}|+1)}$ . This implies that the projection mod p of this determinant is still nonzero for some p|q, which contradicts the existence of  $P_p$  to be demonstrated below.
 
-So far we showed that for sufficiently small  $\delta$ ,  $\mathcal{L}_{\delta}(H^{\sharp})$  is contained in a proper subvariety  $\mathbb{X} \subseteq \mathbb{G}$ . By [24, Proposition 3.2], there is an integer N such that if  $A \subseteq \mathbb{G}(\mathbb{Q})$  is a finite symmetric set generating a Zariski dense subgroup of  $\mathbb{G}$ , then  $\prod_N A \not\subseteq \mathbb{X}(\mathbb{Q})$ . This implies that  $\mathcal{L}_{\delta/N}(H^{\sharp})$  is contained in a proper algebraic subgroup. We note that the proof of [24, Proposition 3.2] gives that N depends only on the dimension, the degree and the number of irreducible components of  $\mathbb{X}$ . The proof in [24, Proposition 3.2] is based on the idea, that by Zariski density, one can find an element  $g \in A$  such that  $\mathbb{X} \cap g\mathbb{X}$  is either of lower dimension or contains less components of maximal dimension than  $\mathbb{X}$ . N is the number of iterations we need to make to get a trivial intersection. It is
-
-clear that we can keep track of the dimension, the number of components and the degree of the varieties that arise this way. Hence the procedure terminates in N steps controlled by those parameters only.
+So far we showed that for sufficiently small  $\delta$ ,  $\mathcal{L}_{\delta}(H^{\sharp})$  is contained in a proper subvariety  $\mathbb{X} \subseteq \mathbb{G}$ . By [24, Proposition 3.2], there is an integer N such that if  $A \subseteq \mathbb{G}(\mathbb{Q})$  is a finite symmetric set generating a Zariski dense subgroup of  $\mathbb{G}$ , then  $\prod_N A \not\subseteq \mathbb{X}(\mathbb{Q})$ . This implies that  $\mathcal{L}_{\delta/N}(H^{\sharp})$  is contained in a proper algebraic subgroup. We note that the proof of [24, Proposition 3.2] gives that N depends only on the dimension, the degree and the number of irreducible components of  $\mathbb{X}$ . The proof in [24, Proposition 3.2] is based on the idea, that by Zariski density, one can find an element  $g \in A$  such that  $\mathbb{X} \cap g\mathbb{X}$  is either of lower dimension or contains less components of maximal dimension than  $\mathbb{X}$ . N is the number of iterations we need to make to get a trivial intersection. It is clear that we can keep track of the dimension, the number of components and the degree of the varieties that arise this way. Hence the procedure terminates in N steps controlled by those parameters only.
 
 It remains to show our claim about the existence of the polynomials  $P_p$ . In what follows, let  $\mathfrak{g}$  be the Lie algebra of  $\mathbb{G}$  and  $\mathfrak{g}^*$  its dual.
 
@@ -386,9 +370,7 @@ and  $\mathbb{L}_i(\mathbb{F}_{\mathfrak{p}})^+$  is quasi-simple, for any i and
 
 $$\operatorname{pr}(H_p^+) \subseteq \prod_I \mathbb{L}_i(\mathbb{F}_{\mathfrak{p}})^+ \times \prod_{I^c} Z(\mathbb{L}_i(\mathbb{F}_{\mathfrak{p}})^+),$$
 
-where  $I^c$  is the complement of I in the set of all the possible indices. Thus we have that  $\operatorname{pr}(H_p^+) = \prod_I \mathbb{L}_i(\mathbb{F}_{\mathfrak{p}})^+$  as  $H_p^+$  is generated by p-elements. We also
-
-notice that  $\mathfrak{g}=\mathfrak{l}\oplus\mathfrak{u},$  where  $\mathfrak{l}$  is the Lie algebra of  $\mathbb{L}$  and  $\mathfrak{u}$  is the Lie algebra of  $\mathbb{U}$ . Moreover
+where  $I^c$  is the complement of I in the set of all the possible indices. Thus we have that  $\operatorname{pr}(H_p^+) = \prod_I \mathbb{L}_i(\mathbb{F}_{\mathfrak{p}})^+$  as  $H_p^+$  is generated by p-elements. We also notice that  $\mathfrak{g}=\mathfrak{l}\oplus\mathfrak{u},$  where  $\mathfrak{l}$  is the Lie algebra of  $\mathbb{L}$  and  $\mathfrak{u}$  is the Lie algebra of  $\mathbb{U}$ . Moreover
 
 $$\mathfrak{g}(\mathbb{F}_p) = \left[\bigoplus_{i=1}^m \bigoplus_{\mathfrak{p} \in \mathcal{P}(k_i), \mathfrak{p} \mid p} \mathfrak{l}_i(\mathbb{F}_{\mathfrak{p}})\right] \oplus \mathfrak{u}(\mathbb{F}_p),$$
 
@@ -471,9 +453,7 @@ Both of the subspaces  $Con(\widetilde{\mathbb{W}}, \mathbb{W})$  and  $Hom_{\ma
 
 Now since  $\widetilde{\mathbb{W}}'$  is a proper  $\mathbb{L}$ -subspace of  $\widetilde{\mathbb{W}}$ , there is  $0 \neq f \in \operatorname{Hom}_{\mathbb{L}}(\widetilde{\mathbb{W}}, \mathbb{W})$  such that  $\widetilde{\mathbb{W}}' \subseteq \ker(f)$ . Thus, by the definition of  $\psi$ ,  $\psi(l, \widetilde{w}')(f) = f$ , for any  $(l, \widetilde{w}') \in \mathbb{L} \ltimes \widetilde{\mathbb{W}}'$ . Now assume that, for some  $w \in \mathbb{W}$  and  $f_{\text{lin}} \in \operatorname{Hom}_{\mathbb{L}}(\widetilde{\mathbb{W}}, \mathbb{W})$ ,  $f_w(x) = f_{\text{lin}}(x) + w$  is  $\mathbb{G}$ -invariant. Then  $f_w$  is a constant function as it is invariant under any translation, i.e.  $f_{\text{lin}} = 0$ . Hence w is  $\mathbb{L}$ -invariant and so w is also 0. Therefore this representation satisfies all the desired properties.
 
-Now, we assume that the projection of  $\mathbb{H}$  to  $\mathbb{L}$  is surjective and the group generated by the projection of  $\mathbb{H}$  to  $\mathbb{U}$  generates  $\mathbb{U}$ . By Corollary 14,  $\mathbb{H}$  is not a normal subgroup of  $\mathbb{G}$ . (In fact, Corollary 14 was stated for finite groups, however, the proof works verbatim for algebraic groups, as well.) Hence, again, in the representation  $\tilde{\rho} = \wedge^{\dim \mathfrak{h}} \mathrm{Ad}$ ,  $[w_0] = \wedge^{\dim \mathfrak{h}} \mathfrak{h} \in \widetilde{\mathbb{W}}$  is  $\mathbb{H}$ -invariant, but it is not  $\mathbb{G}$ -invariant. We claim that  $\mathbb{H}$  does not have any character, and therefore  $w_0$  is fixed by  $\mathbb{H}$ . Let  $\chi$  be a character of  $\mathbb{H}$ ; then  $\mathbb{H} \cap \mathbb{U} \subseteq \ker(\chi)$  as  $\mathbb{U} \cap \mathbb{H}$  is a
-
-unipotent group. So  $\chi$  factors through a character of  $\mathbb{H}/(\mathbb{H} \cap \mathbb{U}) \simeq \mathbb{L}$ . Since  $\mathbb{L}$  is semisimple,  $\chi$  is trivial.
+Now, we assume that the projection of  $\mathbb{H}$  to  $\mathbb{L}$  is surjective and the group generated by the projection of  $\mathbb{H}$  to  $\mathbb{U}$  generates  $\mathbb{U}$ . By Corollary 14,  $\mathbb{H}$  is not a normal subgroup of  $\mathbb{G}$ . (In fact, Corollary 14 was stated for finite groups, however, the proof works verbatim for algebraic groups, as well.) Hence, again, in the representation  $\tilde{\rho} = \wedge^{\dim \mathfrak{h}} \mathrm{Ad}$ ,  $[w_0] = \wedge^{\dim \mathfrak{h}} \mathfrak{h} \in \widetilde{\mathbb{W}}$  is  $\mathbb{H}$ -invariant, but it is not  $\mathbb{G}$ -invariant. We claim that  $\mathbb{H}$  does not have any character, and therefore  $w_0$  is fixed by  $\mathbb{H}$ . Let  $\chi$  be a character of  $\mathbb{H}$ ; then  $\mathbb{H} \cap \mathbb{U} \subseteq \ker(\chi)$  as  $\mathbb{U} \cap \mathbb{H}$  is a unipotent group. So  $\chi$  factors through a character of  $\mathbb{H}/(\mathbb{H} \cap \mathbb{U}) \simeq \mathbb{L}$ . Since  $\mathbb{L}$  is semisimple,  $\chi$  is trivial.
 
 Since  $\mathbb{U}$  is a unipotent and normal subgroup of  $\mathbb{G}$ ,
 
@@ -621,9 +601,7 @@ In the proof of Proposition 21 we will use Lemma 23 to produce an element  $g_0 
 
 <span id="page-24-0"></span>**Lemma 24.** Let  $\mathbb{G}$  be a Zariski-connected algebraic group defined over a local field K, and let  $\rho$  be an irreducible representation of it. Let  $V_1^+, V_1^-, V_2^+, V_2^- \subseteq W_{\rho}$  be subspaces such that  $V_1^+ \cap V_1^- = V_2^+ \cap V_2^- = \{0\}$  and  $V_1^+ \subseteq V_2^-$  and  $V_2^+ \subseteq V_1^-$ . Let M be an integer and denote by  $X \subseteq \mathbb{G}(K)^M$  the set of M-tuples  $(g_1, \ldots, g_M)$  such that the following hold. If we have  $\rho(g_{\alpha})(V_i^+) \subseteq \rho(g_{\beta})(V_j^-)$  for some  $1 \le i, j \le 2$  and  $1 \le \alpha, \beta \le M$ , then  $\alpha = \beta$  and i + j = 3. Then X is a nonempty Zariski-open set.
 
-*Proof.* Let  $v_1, \ldots, v_r$  be a basis for  $V_1^+$  and let  $\psi_1, \ldots, \psi_r$  be a basis for the space of functionals vanishing on  $V_2^-$ . Then the condition  $\rho(g_1)(V_1^+) \subseteq \rho(g_2)(V_2^-)$  is equivalent to the equations  $\langle \rho(g_1)v_j, \rho(g_2)^*\psi_i \rangle = 0$  for  $1 \leq i, j \leq r$ . The other
-
-conditions can be described in terms of algebraic equations similarly, whence the Zariski-openness follows.
+*Proof.* Let  $v_1, \ldots, v_r$  be a basis for  $V_1^+$  and let  $\psi_1, \ldots, \psi_r$  be a basis for the space of functionals vanishing on  $V_2^-$ . Then the condition  $\rho(g_1)(V_1^+) \subseteq \rho(g_2)(V_2^-)$  is equivalent to the equations  $\langle \rho(g_1)v_j, \rho(g_2)^*\psi_i \rangle = 0$  for  $1 \leq i, j \leq r$ . The other conditions can be described in terms of algebraic equations similarly, whence the Zariski-openness follows.
 
 It is clear that there is an M-tuple  $(g_1, \ldots, g_M)$  for which the single condition  $\rho(g_1)(V_1^+) \not\subseteq \rho(g_2)(V_2^-)$  is satisfied. For example we can take  $g_2 = 1$  pick a vector  $w_1 \in V_1^+$  and choose  $g_1$  in such a way that  $\rho(g_1)w_1 \notin V_2^-$ , the existence of  $g_1$  follows from irreducibility. It is a similar argument to show that the other constraints can be satisfied, so X, being the intersection of finitely many nonempty Zariski-open sets, is nonempty.
 
@@ -701,9 +679,7 @@ $$|\{g \in B_l | \rho(g)[w] = [w]\} \cap X_k| \le (|S'| - 2)^k,$$
 
 from where the first part of the proposition follows easily.
 
-Now we give an estimate for  $|\{g \in B_l | \varphi_v(g)w = w\}|$ . We show that there is an integer k such that for any  $v \in \mathbb{V}(\mathcal{K})$  with ||v|| = 1,  $w \in W_\rho$  and  $g \in S'$  there is a reduced word  $\omega \in B_k$  of length k with the following properties. The first letter of  $\omega$  is not g, and we have  $||\varphi_v(\omega)w|| > R$ ,  $||\varphi_v(\omega)w|| > ||w||$ 
-
-and  $\varphi_v(\omega)w \in K_{g'}$ , where g' is the last letter of  $\omega$ . If |w| > R, this is easy, since there are at least two letters  $g' \in S'$  such that  $w \in U_{g'}$ . We can also make an existing word longer, since we can preserve the required properties no matter how we continue it as long as it stays reduced. Consider the case when  $||w|| \leq R$ . Denote by  $D \subset W_\rho$  the solid ball of radius R. To each reduced word  $\omega$  we associate a set  $E_\omega \subset \{v \in \mathbb{V}(\mathcal{K}) : ||v|| = 1\} \times W_\rho$  defined by
+Now we give an estimate for  $|\{g \in B_l | \varphi_v(g)w = w\}|$ . We show that there is an integer k such that for any  $v \in \mathbb{V}(\mathcal{K})$  with ||v|| = 1,  $w \in W_\rho$  and  $g \in S'$  there is a reduced word  $\omega \in B_k$  of length k with the following properties. The first letter of  $\omega$  is not g, and we have  $||\varphi_v(\omega)w|| > R$ ,  $||\varphi_v(\omega)w|| > ||w||$ and  $\varphi_v(\omega)w \in K_{g'}$ , where g' is the last letter of  $\omega$ . If |w| > R, this is easy, since there are at least two letters  $g' \in S'$  such that  $w \in U_{g'}$ . We can also make an existing word longer, since we can preserve the required properties no matter how we continue it as long as it stays reduced. Consider the case when  $||w|| \leq R$ . Denote by  $D \subset W_\rho$  the solid ball of radius R. To each reduced word  $\omega$  we associate a set  $E_\omega \subset \{v \in \mathbb{V}(\mathcal{K}) : ||v|| = 1\} \times W_\rho$  defined by
 
 $$E_{\omega} = \{(v, x) : x \in \varphi_v(\omega^{-1})(D)\}.$$
 
@@ -734,9 +710,7 @@ Now consider a reduced word  $g_l\cdots g_1$  for which  $\varphi_v(g_l\cdots g_
 <span id="page-28-0"></span>
 $$\varphi_v(g_{jk}\cdots g_1g_l\cdots g_{jk+1})(\varphi_v(g_{jk}\cdots g_1)w) = \varphi_v(g_{jk}\cdots g_1)w. \tag{6}$$
 
-The above argument shows that out of the  $(|S'|-1)^k$  possibilities for  $g_{(j+1)k} \cdots g_{jk+1}$ , there is at least one for which (6) does not hold since the vector on the left
-
-hand side is longer than the one on the right. Although  $g_{jk} \cdots g_1 g_l \cdots g_{jk+1}$ may not be reduced, if j < l/k - 1, we still get a reduced word ending with  $g_{(i+1)k}\cdots g_{ik+1}$  after all possible reductions. This shows that
+The above argument shows that out of the  $(|S'|-1)^k$  possibilities for  $g_{(j+1)k} \cdots g_{jk+1}$ , there is at least one for which (6) does not hold since the vector on the left hand side is longer than the one on the right. Although  $g_{jk} \cdots g_1 g_l \cdots g_{jk+1}$ may not be reduced, if j < l/k - 1, we still get a reduced word ending with  $g_{(i+1)k}\cdots g_{ik+1}$  after all possible reductions. This shows that
 
 $$|\{g \in B_l | \varphi_v(g)w = w\}| < \left(\frac{(|S'| - 1)^k - 1}{(|S'| - 1)^k}\right)^{l/k - 2} |B_l|$$
 
@@ -767,9 +741,7 @@ From general properties of Markov chains (see [62, Lemma 1.9]) it follows that
 
 $$P_k(0) \le \left(\frac{2M-1}{M^2}\right)^k.$$
 
-Since  $\chi_{S'}^{(2k)}$  is symmetric, we have  $P_k(0) = \sum_q [\chi_{S'}^{(k)}(g)]^2$ , hence  $P_k(l) \leq P_k(0)$ 
-
-for all l by the Cauchy-Schwartz inequality. Now we can write for  $k \leq c_1 \log q/2$ :
+Since  $\chi_{S'}^{(2k)}$  is symmetric, we have  $P_k(0) = \sum_q [\chi_{S'}^{(k)}(g)]^2$ , hence  $P_k(l) \leq P_k(0)$ for all l by the Cauchy-Schwartz inequality. Now we can write for  $k \leq c_1 \log q/2$ :
 
 $$\chi_{S'}^{(2k)}(\mathcal{L}_{\delta}(H^{\sharp})) = \sum_{l} |B_{l} \cap \mathcal{L}_{\delta}(H^{\sharp})| P_{k}(l)$$
 
@@ -965,9 +937,7 @@ Let  $x_1, \ldots, x_m$  be generators for  $K_1$ . Then any element of  $K_{i+1
 
 $$\varphi_i(x_1^{a_{1,1}}\cdots x_m^{a_{1,m}},y_1)\cdots \varphi_i(x_1^{a_{l,1}}\cdots x_m^{a_{l,m}},y_l)$$
 
-for some  $a_{\cdot,\cdot} \in \mathbb{Z}$  and  $y_j \in K_i$ . Using that  $\varphi_i$  is a homomorphism in the first variable, we can expand this, then we can collect the factors containing  $x_k$  using
-
-the commutativity of  $K_{i+1}$  and finally we use that  $\varphi_i$  is a homomorphism in the second variable and get that the above is equal to
+for some  $a_{\cdot,\cdot} \in \mathbb{Z}$  and  $y_j \in K_i$ . Using that  $\varphi_i$  is a homomorphism in the first variable, we can expand this, then we can collect the factors containing  $x_k$  using the commutativity of  $K_{i+1}$  and finally we use that  $\varphi_i$  is a homomorphism in the second variable and get that the above is equal to
 
 $$\varphi_i(x_1, y_1^{a_{1,1}} \cdots y_l^{a_{l,1}}) \cdots \varphi_i(x_m, y_1^{a_{1,m}} \cdots y_l^{a_{l,m}}).$$
 
@@ -996,9 +966,7 @@ $$[U:N^{(l)}] < q^{\varepsilon}, \tag{13}$$
 
 where  $C_1$  is a constant depending only on d.
 
-Assume that m>0, and  $N_{p_i}^{(\bar{k})}$  is defined for k< m and they satisfy (11) and (12). If  $[U:N^{(m-1)}]< q^{\varepsilon}$ , then we can set l=m-1, and we are done. Assume the contrary. To apply Lemma 28 we take  $\hat{G}_i=G_{p_i}/N_{p_i}^{(m-1)}$ ,  $L=\hat{L}$  and we let  $\beta_i:\hat{G}_i\to \hat{L}$  be the homomorphism induced by pr. Consider the group  $\hat{G}=G/N^{(m-1)}$  and the set  $\overline{A}=AN^{(m-1)}\subset \hat{G}$ . By assumption,  $A\subset G$  cannot be covered with less than  $|\mathrm{Ker}(\beta)|^{\varepsilon}|G|^{-1/C}$  cosets of a subgroup of G of index  $|\mathrm{Ker}(\beta)|$ . We can assume that C is so large that  $|G|^{1/C}<|\mathrm{Ker}(\beta)|^{\varepsilon/2}$  and q is so large that  $2^n<|\mathrm{Ker}(\beta)|^{\varepsilon/4}$ . Then  $\overline{A}$  cannot be covered by less than  $2^n|Ker(\beta)|^{\varepsilon/4}$  cosets of a subgroup of  $\widehat{G}$  of order  $|\widehat{L}|$ . Using Lemma 28 we find an element  $g\in \overline{A}.\overline{A}.\overline{A}$  such that  $\beta(g)=1$  and  $d(g,1)>\varepsilon\log|\mathrm{Ker}(\beta)|/100$ , where  $d(\cdot,\cdot)$  is defined by (8). Let  $N_{p_i}^{(m)}$  be the smallest normal subgroup of  $G_p$  that contains  $N_{p_i}^{(m-1)}$  and  $\pi_{p_i}(g)$ . Then (11) follows from Lemma 29 applied for  $\widehat{G}=G/N^{(m-1)}$  and  $A=\overline{A}.\overline{A}.\overline{A}$ . However, we need to check the condition that the  $L_{p_i}$ -modules  $M_i$  defined in the paragraph preceding Lemma 29 do not contain one dimensional composition factors. Suppose the contrary. We can assume that one of the  $M_i$  contains the trivial representation as a subrepresentation, actually for this purpose we might need to enlarge  $N^{(m-1)}$ . By [34, Theorem A], it follows that  $M_i$  is completely reducible, hence we can write
-
- $M_i = M_i' \oplus M_i''$  as the sum of  $L_{p_i}$ -modules such that the action on  $M_i'$  is trivial. Then there is a proper normal subgroup  $N \triangleleft U_{p_i}$  of  $G_{p_i}$  corresponding to  $M_i''$  such that  $G_{p_i}$  acts trivially on  $U_{p_i}/N$ , hence  $G_{p_i}/N$  is isomorphic to the direct product  $L_{p_i} \times (U_{p_i}/N)$ . This contradicts to the assumption that  $\mathbb{G}$  and hence  $G_p$  is perfect.
+Assume that m>0, and  $N_{p_i}^{(\bar{k})}$  is defined for k< m and they satisfy (11) and (12). If  $[U:N^{(m-1)}]< q^{\varepsilon}$ , then we can set l=m-1, and we are done. Assume the contrary. To apply Lemma 28 we take  $\hat{G}_i=G_{p_i}/N_{p_i}^{(m-1)}$ ,  $L=\hat{L}$  and we let  $\beta_i:\hat{G}_i\to \hat{L}$  be the homomorphism induced by pr. Consider the group  $\hat{G}=G/N^{(m-1)}$  and the set  $\overline{A}=AN^{(m-1)}\subset \hat{G}$ . By assumption,  $A\subset G$  cannot be covered with less than  $|\mathrm{Ker}(\beta)|^{\varepsilon}|G|^{-1/C}$  cosets of a subgroup of G of index  $|\mathrm{Ker}(\beta)|$ . We can assume that C is so large that  $|G|^{1/C}<|\mathrm{Ker}(\beta)|^{\varepsilon/2}$  and q is so large that  $2^n<|\mathrm{Ker}(\beta)|^{\varepsilon/4}$ . Then  $\overline{A}$  cannot be covered by less than  $2^n|Ker(\beta)|^{\varepsilon/4}$  cosets of a subgroup of  $\widehat{G}$  of order  $|\widehat{L}|$ . Using Lemma 28 we find an element  $g\in \overline{A}.\overline{A}.\overline{A}$  such that  $\beta(g)=1$  and  $d(g,1)>\varepsilon\log|\mathrm{Ker}(\beta)|/100$ , where  $d(\cdot,\cdot)$  is defined by (8). Let  $N_{p_i}^{(m)}$  be the smallest normal subgroup of  $G_p$  that contains  $N_{p_i}^{(m-1)}$  and  $\pi_{p_i}(g)$ . Then (11) follows from Lemma 29 applied for  $\widehat{G}=G/N^{(m-1)}$  and  $A=\overline{A}.\overline{A}.\overline{A}$ . However, we need to check the condition that the  $L_{p_i}$ -modules  $M_i$  defined in the paragraph preceding Lemma 29 do not contain one dimensional composition factors. Suppose the contrary. We can assume that one of the  $M_i$  contains the trivial representation as a subrepresentation, actually for this purpose we might need to enlarge  $N^{(m-1)}$ . By [34, Theorem A], it follows that  $M_i$  is completely reducible, hence we can write $M_i = M_i' \oplus M_i''$  as the sum of  $L_{p_i}$ -modules such that the action on  $M_i'$  is trivial. Then there is a proper normal subgroup  $N \triangleleft U_{p_i}$  of  $G_{p_i}$  corresponding to  $M_i''$  such that  $G_{p_i}$  acts trivially on  $U_{p_i}/N$ , hence  $G_{p_i}/N$  is isomorphic to the direct product  $L_{p_i} \times (U_{p_i}/N)$ . This contradicts to the assumption that  $\mathbb{G}$  and hence  $G_p$  is perfect.
 
 Let q' be the product of primes  $p_i$  for which  $N_{p_i}^{(m-1)} \neq N_{p_i}^{(m)}$ . Then
 
@@ -1137,9 +1105,7 @@ Let us first show the necessary part. Let  $\mathbb{G}$  be the Zariski-closure 
 
 ### 5.2 Sufficiency
 
-Next we show that the condition that the connected component of the Zariski closure of  $\Gamma$  is perfect is sufficient for the Cayley graphs to form a family of
-
-expanders. The argument which shows this using Propositions 7 and 8 is based on the ideas of Sarnak and Xue [55] and Bourgain and Gamburd [7] and it is common to all of the papers [7]–[11] and [61]. In the previous section we have already remarked that  $\Gamma^{\circ} = \Gamma \cap \mathbb{G}^{\circ}$  is finitely generated. Using Proposition 7 for  $\Gamma^{\circ}$ , we get a symmetric set  $S' \subset \Gamma^{\circ}$  such that if q is square-free and coprime to the denominators of the entries in the elements of S,  $H \leq \pi_q(\Gamma)$  and l is an integer with  $l > \log q$ , then
+Next we show that the condition that the connected component of the Zariski closure of  $\Gamma$  is perfect is sufficient for the Cayley graphs to form a family of expanders. The argument which shows this using Propositions 7 and 8 is based on the ideas of Sarnak and Xue [55] and Bourgain and Gamburd [7] and it is common to all of the papers [7]–[11] and [61]. In the previous section we have already remarked that  $\Gamma^{\circ} = \Gamma \cap \mathbb{G}^{\circ}$  is finitely generated. Using Proposition 7 for  $\Gamma^{\circ}$ , we get a symmetric set  $S' \subset \Gamma^{\circ}$  such that if q is square-free and coprime to the denominators of the entries in the elements of S,  $H \leq \pi_q(\Gamma)$  and l is an integer with  $l > \log q$ , then
 
 $$\pi_q[\chi_{S'}^{(l)}](H) \ll [\pi_q(\Gamma^\circ):H]^{-\delta}.$$
 
@@ -1163,9 +1129,7 @@ $$\|\pi_q[\chi_{S'}^{(l)}]\|_2 \ll |\pi_q(\Gamma^\circ)|^{-1/2+\varepsilon/4}$$
 
 for some  $l \ll \log q$ .
 
-First apply Proposition 7 with  $H = \{1\}$ . It gives  $\pi_q[\chi_{S'}^{(l)}](1) \ll |\pi_q(\Gamma^\circ)|^{-\varepsilon}$  for  $l > \log q$  and for some  $\varepsilon > 0$ . If l is even then  $\pi_q[\chi_{S'}^{(l)}](1) > \pi_q[\chi_{S'}^{(l)}](g)$  for any
-
- $g \in \pi_q(\Gamma)$  by the Cauchy-Schwartz inequality and the definition of convolution (recall that S is symmetric). Then we get the estimate
+First apply Proposition 7 with  $H = \{1\}$ . It gives  $\pi_q[\chi_{S'}^{(l)}](1) \ll |\pi_q(\Gamma^\circ)|^{-\varepsilon}$  for  $l > \log q$  and for some  $\varepsilon > 0$ . If l is even then  $\pi_q[\chi_{S'}^{(l)}](1) > \pi_q[\chi_{S'}^{(l)}](g)$  for any $g \in \pi_q(\Gamma)$  by the Cauchy-Schwartz inequality and the definition of convolution (recall that S is symmetric). Then we get the estimate
 
 $$\|\pi_q[\chi_{S'}^{(l)}]\|_2 \ll |\pi_q(\Gamma^\circ)|^{-\varepsilon/2}.$$
 
@@ -1314,9 +1278,7 @@ Again computing Gröbner basis of the ideal generated by F in
 
 $$K(X'_1,\ldots,X'_d)[X'_{d+1},\ldots,X'_m]$$
 
-with respect to various orderings, we can compute the minimal polynomials of  $X'_i$  over  $K(X'_1, \ldots, X'_d)$ . Since  $X'_i$  are integral over  $K[X'_1, \ldots, X'_d]$  and the
-
-ring of polynomials over a field is integrally closed, all the minimal polynomials are monic polynomials with coefficients in  $K[X'_1,\ldots,X'_d]$ . Hence we can compute a non-zero element  $g \in R$  such that  $A_g$  is an integral extension of  $R_g[X'_1,\ldots,X'_d]$ . Moreover writing  $X'_i$  as a polynomial in terms of  $x_{d+1}$  with coefficients in  $K(X'_1,\ldots,X'_d)$ , we can find  $f_1 \in K[X'_1,\ldots,X'_d]$  such that  $A_{f_1} \otimes K = K[X'_1,\ldots,X'_d]_{f_1}[x_{d+1}]$ . We can also compute the minimal polynomial p of  $x_{d+1}$  over  $K(X'_1,\ldots,X'_d)$ . Now let f be the product of  $f_1$  by the product of all the denominators of the coefficients of the minimal polynomial. It is clear that these choices satisfy the desired properties.
+with respect to various orderings, we can compute the minimal polynomials of  $X'_i$  over  $K(X'_1, \ldots, X'_d)$ . Since  $X'_i$  are integral over  $K[X'_1, \ldots, X'_d]$  and the ring of polynomials over a field is integrally closed, all the minimal polynomials are monic polynomials with coefficients in  $K[X'_1,\ldots,X'_d]$ . Hence we can compute a non-zero element  $g \in R$  such that  $A_g$  is an integral extension of  $R_g[X'_1,\ldots,X'_d]$ . Moreover writing  $X'_i$  as a polynomial in terms of  $x_{d+1}$  with coefficients in  $K(X'_1,\ldots,X'_d)$ , we can find  $f_1 \in K[X'_1,\ldots,X'_d]$  such that  $A_{f_1} \otimes K = K[X'_1,\ldots,X'_d]_{f_1}[x_{d+1}]$ . We can also compute the minimal polynomial p of  $x_{d+1}$  over  $K(X'_1,\ldots,X'_d)$ . Now let f be the product of  $f_1$  by the product of all the denominators of the coefficients of the minimal polynomial. It is clear that these choices satisfy the desired properties.
 
 Proof of Theorem 40. By Lemma 45 and Lemma 42, we can compute a non-zero element  $g_1 \in R$  such that the projection map  $\operatorname{Spec}(A_{g_1}) \to \operatorname{Spec}(R_{g_1})$  is smooth and  $A_{g_1}$  is a free  $R_{g_1}$ -module. Let  $g_2 \in R$ , f and p be the parameters which are given by Lemma 46. Changing R to  $R_{g_1g_2}$  and using the above results, we can and will assume that
 
@@ -1693,3 +1655,5 @@ e-mail address: asalehigolsefidy@ucsd.edu
 Department of Mathematics, Princeton University, Princeton, NJ 08544, USA and
 
 Analysis and Stochastics Research Group of the Hungarian Academy of Sciences, University of Szeged, Szeged, Hungary e-mail address: ppvarju@gmail.com
+
+[^1]: He asked this question for S = 1 ±3 0 1 , 1 0 <sup>±</sup>3 1 .

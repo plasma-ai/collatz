@@ -26,15 +26,13 @@ The rest of the paper is organized as follows. Section [2](#page-1-0) reviews re
 
 Several past or ongoing projects are trying to verify or disprove the Collatz conjecture. These projects can be divided into two groups according to the algorithm they use: (1) The first group checks for the convergence of the problem for all numbers up to some upper bound. The bottom line is that they calculate the Collatz function iterates, starting from the initial number n, and stopping once an iterate drops below n. This is also known as computing the stopping time [\[6\]](#page-7-5), or glide. (2) The second group also checks all numbers up to some upper bound but searches for the highest number of iterates (steps) before reaching 1. This is known as computing the total stopping time [\[6\]](#page-7-5), or delay. Importantly, algorithms used for this second group are at least one order of magnitude slower compared to the first group. Our work targets the first group. The question is how fast (in terms of numbers per second) are state-ofthe-art methods in both these groups. The current upper bound under which the problem is verified is 2<sup>66</sup>.<sup>4</sup> [\[1\]](#page-7-0).
 
-The ongoing project of Eric Roosendaal[1](#page-1-1) asserts that their problem can check about 2<sup>27</sup>.<sup>3</sup> numbers per second. By examining his program on our AMD
-
-<span id="page-1-1"></span><sup>1</sup> <http://www.ericr.nl/wondrous/>
+The ongoing project of Eric Roosendaal[^1] asserts that their problem can check about 2<sup>27</sup>.<sup>3</sup> numbers per second. By examining his program on our AMD
 
 Ryzen Threadripper 2990WX we have however found out the speed of 225.<sup>7</sup> numbers per second. The algorithm belongs to the second group. All numbers up to 2<sup>60</sup> ≈ 10<sup>18</sup> have been checked for convergence.
 
-We are also aware of the ongoing BOINC project.[2](#page-2-1) But we are unable to find how fast their program is, and which algorithm uses. Based on our personal correspondence with Eric Roosendaal, we found that this ongoing BOINC project is meant to disprove the Collatz conjecture by trying to find a counter-example. The project started off at 271. It looks like they have reached roughly 272.<sup>3</sup> . No information can be found regarding whether all numbers up to that limit have indeed be checked.
+We are also aware of the ongoing BOINC project.[^2] But we are unable to find how fast their program is, and which algorithm uses. Based on our personal correspondence with Eric Roosendaal, we found that this ongoing BOINC project is meant to disprove the Collatz conjecture by trying to find a counter-example. The project started off at 271. It looks like they have reached roughly 272.<sup>3</sup> . No information can be found regarding whether all numbers up to that limit have indeed be checked.
 
-In 2017, the yoyo@home project [\[1\]](#page-7-0) checked for convergence all numbers up to 10<sup>20</sup> ≈ 2 66.4 . The work of Honda et al. [\[7\]](#page-7-6) claims that they can check 240.<sup>25</sup> numbers per second for the convergence (the first group), or 229.<sup>9</sup> numbers per second for the delay, both on GPU. Their programs are however only able to verify 64-bit numbers (which have been known to converge due to the yoyo@home project). The paper by Tom´as Oliveira e Silva [\[8\]](#page-7-7) from 2010 claims that the author verified in 2009 the conjecture up to 262.<sup>3</sup> ≈ 5.76×10<sup>18</sup> . According to information published on his website, the speed of his program was about 2.25×10<sup>9</sup> numbers per second on computers of that time. Earlier, in 2008, Tom´as Oliveira e Silva[3](#page-2-2) tested all numbers below 19×2 <sup>58</sup>. Much earlier, in 1992, Leavens and Vermeulen [\[9\]](#page-7-8) verified the convergence for all numbers below 5.6 × 10<sup>13</sup> ≈ 2 <sup>45</sup>.67. And as the first tracked record, in 1973, Dunn [\[10\]](#page-7-9) verified the convergence below ca. 224.78. According to [\[8\]](#page-7-7), there exist other unpublished records before the year 1992.
+In 2017, the yoyo@home project [\[1\]](#page-7-0) checked for convergence all numbers up to 10<sup>20</sup> ≈ 2 66.4 . The work of Honda et al. [\[7\]](#page-7-6) claims that they can check 240.<sup>25</sup> numbers per second for the convergence (the first group), or 229.<sup>9</sup> numbers per second for the delay, both on GPU. Their programs are however only able to verify 64-bit numbers (which have been known to converge due to the yoyo@home project). The paper by Tom´as Oliveira e Silva [\[8\]](#page-7-7) from 2010 claims that the author verified in 2009 the conjecture up to 262.<sup>3</sup> ≈ 5.76×10<sup>18</sup> . According to information published on his website, the speed of his program was about 2.25×10<sup>9</sup> numbers per second on computers of that time. Earlier, in 2008, Tom´as Oliveira e Silva[^3] tested all numbers below 19×2 <sup>58</sup>. Much earlier, in 1992, Leavens and Vermeulen [\[9\]](#page-7-8) verified the convergence for all numbers below 5.6 × 10<sup>13</sup> ≈ 2 <sup>45</sup>.67. And as the first tracked record, in 1973, Dunn [\[10\]](#page-7-9) verified the convergence below ca. 224.78. According to [\[8\]](#page-7-7), there exist other unpublished records before the year 1992.
 
 #### <span id="page-2-0"></span>3 New Approach
 
@@ -50,10 +48,6 @@ $$T(n) = \begin{cases} (3n+1)/2 & \text{if } n \equiv 1 \pmod{2}, \text{ or} \\ 
  (2)
 
 is often [\[2\]](#page-7-1) used. Multiplying by 3 and factoring out a power of 2 have only a small effect on the prime factorization of n. The question here is how does the prime factorization of n affect the prime factorization of n + 1.
-
-<span id="page-2-1"></span><sup>2</sup> <https://boinc.thesonntags.com/collatz/>
-
-<span id="page-2-2"></span><sup>3</sup> <http://sweet.ua.pt/tos/3x+1.html>
 
 We have realized that the additive step in the T(n) can be technically avoided when computing the function iterates. Rather than defining the T(n) as in [\(2\)](#page-2-4), and tracking the trajectory directly on n, we can track the same trajectory on n + 1 with the auxiliary function
 
@@ -118,11 +112,7 @@ $$T^{k}(2^{k}n_{H} + n_{L}) = 3^{\text{odd}(n_{L})}n_{H} + T^{k}(n_{L}), \tag{6}
 
 where odd(nL) is the number of odd steps of T(n) that were taken in the computation of T k (nL). Competitive programs use this equation to perform k steps at once (the tables have the size of 2<sup>k</sup> entries, indices correspond to nL). The difference between this and competitive algorithms lies in the fact that the competitive algorithms compute a fixed number of iterates in a single step (using the equation above). On the contrary, the number of steps in our algorithm depends on the specific number tested. One can verify that for odd n, the average number of iterates computed in a single step for both Algorithm [1](#page-3-0) and [2](#page-4-1) is 4. Thus, using k > 4 in [\(6\)](#page-4-2) leads to a higher number of iterations calculated in one step of the algorithm.
 
-However, even more important acceleration technique of the convergence test is the usage of a sieve (the sieve has the size of 2<sup>k</sup> entries). Using the sieve we test only those numbers that do not either converge or join[4](#page-4-3) the path of a lower number in k steps. The acceleration obtained from this method is significant. The disadvantage is a huge memory footprint of such sieves. For example, the sieve having the size of 2<sup>34</sup> occupies 2<sup>34</sup> bits which is exactly 2
-
-<span id="page-4-3"></span><sup>4</sup> enhancement proposed by Eric Roosendaal
-
-gigabytes. We have however found that these convergence sieves (considering values stored in bits) are formed by constantly repeated bit patterns. Specifically, the 2<sup>34</sup> sieve may have a memory footprint of 256 megabytes. The reason is that this sieve is formed by only fifty constantly repeated 64-bit patterns, so we can store only indices into a small look-up table. Here we consider 8-bit indices. Similarly, the 2<sup>24</sup> sieve has a size of 256 kilobytes. The compression ratio can reach the value around 1:10 (64 bits represented by 6-bit index).
+However, even more important acceleration technique of the convergence test is the usage of a sieve (the sieve has the size of 2<sup>k</sup> entries). Using the sieve we test only those numbers that do not either converge or join[^4] the path of a lower number in k steps. The acceleration obtained from this method is significant. The disadvantage is a huge memory footprint of such sieves. For example, the sieve having the size of 2<sup>34</sup> occupies 2<sup>34</sup> bits which is exactly 2 gigabytes. We have however found that these convergence sieves (considering values stored in bits) are formed by constantly repeated bit patterns. Specifically, the 2<sup>34</sup> sieve may have a memory footprint of 256 megabytes. The reason is that this sieve is formed by only fifty constantly repeated 64-bit patterns, so we can store only indices into a small look-up table. Here we consider 8-bit indices. Similarly, the 2<sup>24</sup> sieve has a size of 256 kilobytes. The compression ratio can reach the value around 1:10 (64 bits represented by 6-bit index).
 
 We experimented with many sieve sizes and came to the conclusion that the sieve size 2<sup>34</sup> is optimal for our CPU implementation, whereas the sieve size 2<sup>24</sup> is optimal for GPUs. We are aware that other authors have used even larger sieves (and therefore have reached higher performance), e.g., the sieve of the size 2<sup>37</sup> in [\[7\]](#page-7-6). However, such a sieve is absolutely impractical since it occupies 16 gigabytes of memory.
 
@@ -130,11 +120,9 @@ To speed up the convergence verification even further, our CPU program verifies 
 
 #### <span id="page-5-0"></span>5 Performance Evaluation
 
-Our CPU implementation (written in C), as well as GPU implementation (OpenCL), can verify work units of 2<sup>40</sup> 128-bit numbers. If the 128-bit arithmetic is not sufficient, the program switches to multi-precision arithmetic for the necessary amount of time. Both of these programs implement Algorithm [1.](#page-3-0) Partial (per work unit) path records are stored during the verification. Additionally, the program sums all the αs for all n inside a particular work unit as proof of work so that the results can be independently verified. This data was not collected in [\[7\]](#page-7-6), whereas our program is focused on practical use. A comparison of our program with competing programs is given in Table [1.](#page-6-1) Note that all other programs can process only 64-bit numbers while our program natively operates on 128-bit arithmetic. Note also that the comparison is made on different hardware. Finally note that all other programs require tables of the size O(2<sup>N</sup> ), whereas our program only requires a small table of the size O(N). To allow other developers and scientists to benefit from this work and build on it, the programs used in this article have been released as open-source software.[5](#page-5-1)
+Our CPU implementation (written in C), as well as GPU implementation (OpenCL), can verify work units of 2<sup>40</sup> 128-bit numbers. If the 128-bit arithmetic is not sufficient, the program switches to multi-precision arithmetic for the necessary amount of time. Both of these programs implement Algorithm [1.](#page-3-0) Partial (per work unit) path records are stored during the verification. Additionally, the program sums all the αs for all n inside a particular work unit as proof of work so that the results can be independently verified. This data was not collected in [\[7\]](#page-7-6), whereas our program is focused on practical use. A comparison of our program with competing programs is given in Table [1.](#page-6-1) Note that all other programs can process only 64-bit numbers while our program natively operates on 128-bit arithmetic. Note also that the comparison is made on different hardware. Finally note that all other programs require tables of the size O(2<sup>N</sup> ), whereas our program only requires a small table of the size O(N). To allow other developers and scientists to benefit from this work and build on it, the programs used in this article have been released as open-source software.[^5]
 
-The program presented in this paper runs as a part of a distributed computing project to check the convergence of the Collatz problem. From September 2019 to May 2020, the project managed to verify this conjecture for all
-
-<span id="page-5-1"></span><sup>5</sup> <https://github.com/xbarin02/collatz/>
+The program presented in this paper runs as a part of a distributed computing project to check the convergence of the Collatz problem. From September 2019 to May 2020, the project managed to verify this conjecture for all numbers below 268. Define t(n) the highest number occurring in the sequence starting at n. The n is called the path record if for all m < n the inequality t(m) < t(n) holds. Lagarias and Weiss [\[12\]](#page-7-11) predicted using the large deviation theory for random walks that
 
 | authors         | sieve   | numbers | speed       | hardware                   |
 |-----------------|---------|---------|-------------|----------------------------|
@@ -146,8 +134,6 @@ The program presented in this paper runs as a part of a distributed computing pr
 | this paper      | 24<br>2 | 128-bit | 2.20 × 1011 | NVIDIA GeForce RTX 2080    |
 
 <span id="page-6-1"></span>Table 1 Comparison with competitive programs. The speed is given in numbers per second.
-
-numbers below 268. Define t(n) the highest number occurring in the sequence starting at n. The n is called the path record if for all m < n the inequality t(m) < t(n) holds. Lagarias and Weiss [\[12\]](#page-7-11) predicted using the large deviation theory for random walks that
 
 $$\limsup_{n \to \infty} \frac{\log t(n)}{\log n} = 2. \tag{7}$$
 
@@ -176,3 +162,13 @@ Computational resources were supplied by the project "e-Infrastruktura CZ" (e-IN
 - <span id="page-7-9"></span>10. Dunn R (1973) On Ulam's problem. Tech. rep., University of Colorado at Boulder
 - <span id="page-7-10"></span>11. Oliveira e Silva T (1999) Maximum excursion and stopping time recordholders for the 3x + 1 problem: Computational results. Mathematics of Computation 68(225):371–384, DOI 10.1090/S0025-5718-99-01031-5
 - <span id="page-7-11"></span>12. Lagarias JC, Weiss A (1992) The 3x + 1 problem: Two stochastic models. Annals of Applied Probability 2(1):229–261, DOI 10.1214/aoap/ 1177005779
+
+[^1]: <http://www.ericr.nl/wondrous/>
+
+[^2]: <https://boinc.thesonntags.com/collatz/>
+
+[^3]: <http://sweet.ua.pt/tos/3x+1.html>
+
+[^4]: enhancement proposed by Eric Roosendaal
+
+[^5]: <https://github.com/xbarin02/collatz/>

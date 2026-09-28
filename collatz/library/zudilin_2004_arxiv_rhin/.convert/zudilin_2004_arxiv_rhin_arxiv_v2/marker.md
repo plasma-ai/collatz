@@ -386,9 +386,7 @@ The problem of minimizing the quantity (22) is deeply related to evaluating the 
 
 $$t_{\mathbb{Z}}(Y) = \inf_{\substack{G \in \mathbb{Z}[x] \\ \deg G > 1}} \max_{y \in Y} \{|G(y)|^{1/\deg G}\},$$
 
-see [1] for problems of computing the quantity.) This relationship is described in [2]; there one can also find the result  $\mu(\log 2) < 3.991$ , which may be achieved by
-
-the method. The latter estimate looks rather close to the inequality in Theorem 1; however, it seems to be very 'computer dependent'.
+see [1] for problems of computing the quantity.) This relationship is described in [2]; there one can also find the result  $\mu(\log 2) < 3.991$ , which may be achieved by the method. The latter estimate looks rather close to the inequality in Theorem 1; however, it seems to be very 'computer dependent'.
 
 The above method may be used in situations à la Section 2 as well. For example, we may go back to simultaneous  $\mathbb{Z}[i]$ -approximations to  $\log a_1$  and  $\log a_2$  and write
 

@@ -430,7 +430,8 @@ with  $\kappa_{10}$  an effective absolute constant (indeed, one can take  $\kap
 
 <span id="page-10-1"></span>4.4. Corollary. There exists  $\kappa_{11}, \kappa_{12} > 0$  depending on a, b so that if we write the elements of  $S_{a,b}$  as  $a_1 \leq a_2 \leq \ldots$ , then the gap
 
-$$(4.4a) a_{k+1} - a_k \le \frac{\kappa_{11} a_k}{(\log a_k)^{\kappa_{12}}}.$$
+(4.4a) 
+$$a_{k+1} - a_k \le \frac{\kappa_{11} a_k}{(\log a_k)^{\kappa_{12}}}.$$
 
 *Proof.* Let  $a_r = a^k b^n$ , and for notational convenience assume  $a^k > b^n$ . We want to show that there is an element  $t \in \mathcal{S}_{a,b}$  with
 

@@ -119,9 +119,7 @@ $$n(p,q) > (q-p)\log_3 2.$$
 
 Now, let  $0 = i_0 < i_1 < \ldots < i_m = l$ ,  $m \ge 1$ , be such that  $r_{i_0}, r_{i_1}, \ldots, r_{i_m}$  are all the new  $r_i$ 's in  $\{r_0, r_1, \ldots, r_l\}$ . We have that  $n = \sum_{k=1}^m n(i_{k-1}, i_k)$ ,  $l = \sum_{k=1}^m (i_k - i_{k-1})$  and that  $r_{i_{k-1}}$  and  $r_{i_k}$  are consecutive new for all  $k = 1, 2, \ldots, m$ . Consequently, inequality (12) gives us  $n > l \log_3 2$ , but this last inequality **contradicts** inequality (7).
 
-The previous theorem illustrated the relative ease one has in obtaining some results if he is allowed the freedom to work in  $\mathbb{R}_1$  (instead of his having
-
-to concentrate solely on  $\mathbb{N}_1$ ). For another example along these lines, consider the "flipped function"  $\widetilde{U}$ , namely the function  $\widetilde{U}: \mathbb{R}_0 \to \mathbb{R}_0$  given by
+The previous theorem illustrated the relative ease one has in obtaining some results if he is allowed the freedom to work in  $\mathbb{R}_1$  (instead of his having to concentrate solely on  $\mathbb{N}_1$ ). For another example along these lines, consider the "flipped function"  $\widetilde{U}$ , namely the function  $\widetilde{U}: \mathbb{R}_0 \to \mathbb{R}_0$  given by
 
 (13) 
 $$\widetilde{U}(x) = \begin{cases} \widetilde{U}_0(x) = U_1(x) & \text{if } \lfloor x \rfloor \text{ is even,} \\ \widetilde{U}_1(x) = U_0(x) & \text{if } \lfloor x \rfloor \text{ is odd.} \end{cases}$$

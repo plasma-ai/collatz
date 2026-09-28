@@ -50,9 +50,7 @@ Ce dernier point, ´evident en lui mˆeme, est important car il ouvre la porte `
 
 L'´etude des s´eries mahl´eriennes pose essentiellement deux probl`emes : d'une part la r´esolution des ´equations mahl´eriennes, d'autre part l'asymptotique des coefficients des s´eries mahl´eriennes complexes. La r´esolution des ´equations de Mahler lin´eaires repose sur deux types de r´esultat ; d'abord le comportement des fractions rationnelles vis-`a-vis de l'op´erateur fondamental, qui structure les polynˆomes en arborescence et met en valeur le rˆole particulier des polynˆomes cyclotomiques en caract´eristique nulle ; ensuite l'arithm´etique des op´erateurs sous-jacents `a ces ´equations, qui est assez similaire `a l'arithm´etique ´el´ementaire des entiers. L'utilisation conjointe de ces deux outils permet de donner des m´ethodes effectives de calcul, par exemple pour obtenir les solutions rationnelles d'une telle ´equation. En ce sens ce travail s'inscrit dans le d´eveloppement actuel du calcul formel qui tend `a automatiser les calculs math´ematiques classiques. Elle fournit aussi des r´esultats qualitatifs ; dans le cas complexe les s´eries mahl´eriennes d´efinissent des fonctions m´eromorphes dans le disque unit´e.
 
-L'analyse asymptotique des suites mahl´eriennes a d´ej`a donn´e lieu `a de nombreux travaux en
-
-combinatoire ou en analyse d'algorithmes. Nous privil´egions une approche globale en introduisant une classification qui donne un grand rˆole aux s´eries B-r´eguli`eres et aux produits infinis mahl´eriens. Les m´ethodes employ´ees sont de deux types, ´el´ementaires, ce qui permet de d´egrossir les probl`emes, ou sophistiqu´ees comme en th´eorie analytique des nombres et ceci fournit des d´eveloppements asymptotiques complets. Nous traitons en particulier un exemple dans son int´egralit´e, g´en´eralisant ainsi un travail de De Bruijn sur les partitions B-aires, o`u l'on voit fonctionner la m´ethode du cercle dans un cadre inhabituel. Deux points ´emergent particuli`erement : un comportement dominant des suites B-r´eguli`eres li´e aux valeurs propres d'une repr´esentation lin´eaire et des fluctuations p´eriodiques en ´echelle logarithmique cach´ees mais maintenant classiques pour les suites mahl´eriennes disons non triviales.
+L'analyse asymptotique des suites mahl´eriennes a d´ej`a donn´e lieu `a de nombreux travaux en combinatoire ou en analyse d'algorithmes. Nous privil´egions une approche globale en introduisant une classification qui donne un grand rˆole aux s´eries B-r´eguli`eres et aux produits infinis mahl´eriens. Les m´ethodes employ´ees sont de deux types, ´el´ementaires, ce qui permet de d´egrossir les probl`emes, ou sophistiqu´ees comme en th´eorie analytique des nombres et ceci fournit des d´eveloppements asymptotiques complets. Nous traitons en particulier un exemple dans son int´egralit´e, g´en´eralisant ainsi un travail de De Bruijn sur les partitions B-aires, o`u l'on voit fonctionner la m´ethode du cercle dans un cadre inhabituel. Deux points ´emergent particuli`erement : un comportement dominant des suites B-r´eguli`eres li´e aux valeurs propres d'une repr´esentation lin´eaire et des fluctuations p´eriodiques en ´echelle logarithmique cach´ees mais maintenant classiques pour les suites mahl´eriennes disons non triviales.
 
 Le texte est structur´e en trois parties et huit chapitres. La premi`ere partie (chapitres 1 `a 3) porte sur l'alg`ebre des s´eries mahl´eriennes. La deuxi`eme (chapitres 4 `a 6) est consacr´ee aux s´eries B-r´eguli`eres et la troisi`eme (chapitres 7 et 8) concerne l'asymptotique des suites mahl´eriennes.
 
@@ -79,9 +77,7 @@ L'ambiance du projet Algorithmes de l'Inria a ´et´e un puissant stimulant et l
 
 Jeanne-Marie m'a support´e avec constance pendant que je courais les math´ematiques et n'a rien n´eglig´e pour je r´eussisse cette entreprise. C'est bien d'elle que l'on peut dire cette th`ese n'existerait pas si . . .
 
-Enfin Philippe Flajolet a eu un apport essentiel dans ce travail, autant par les id´ees qu'il m'a inspir´ees que par ses encouragements amicaux associ´es `a la rigueur dont il est coutumier. Il m'a toujours pouss´e vers le haut et oblig´e `a r´efl´echir sur l'int´erˆet et la place des notions rencontr´ees. Il impr`egne son ´equipe, le projet Algorithmes, de cet esprit. Empruntant `a Jean-Henry Fabre, il pourrait dire : Les choses se pass`erent ainsi. Nous ´etions cinq ou six : moi le plus vieux, leur maˆıtre, mais encore plus leur compagnon et leur ami ; eux jeunes gens `a cœur chaleureux, `a riante imagination, d´ebordant de cette s`eve printani`ere qui nous rend si expansifs et si d´esireux
-
-de connaˆıtre. Devisant de choses et d'autres, par un sentier bord´e d'arbres bien enracin´es, on allait collecter des r´esidus sur les lignes de pˆoles imaginaires, `a l'espacement r´egulier source de comportements r´ecurrents ; on allait franchissant des cols `a l'abrupt relief voir si le terme dominant, juch´e tout l`a haut, l'emporterait bien sur ceux de la vall´ee.
+Enfin Philippe Flajolet a eu un apport essentiel dans ce travail, autant par les id´ees qu'il m'a inspir´ees que par ses encouragements amicaux associ´es `a la rigueur dont il est coutumier. Il m'a toujours pouss´e vers le haut et oblig´e `a r´efl´echir sur l'int´erˆet et la place des notions rencontr´ees. Il impr`egne son ´equipe, le projet Algorithmes, de cet esprit. Empruntant `a Jean-Henry Fabre, il pourrait dire : Les choses se pass`erent ainsi. Nous ´etions cinq ou six : moi le plus vieux, leur maˆıtre, mais encore plus leur compagnon et leur ami ; eux jeunes gens `a cœur chaleureux, `a riante imagination, d´ebordant de cette s`eve printani`ere qui nous rend si expansifs et si d´esireux de connaˆıtre. Devisant de choses et d'autres, par un sentier bord´e d'arbres bien enracin´es, on allait collecter des r´esidus sur les lignes de pˆoles imaginaires, `a l'espacement r´egulier source de comportements r´ecurrents ; on allait franchissant des cols `a l'abrupt relief voir si le terme dominant, juch´e tout l`a haut, l'emporterait bien sur ceux de la vall´ee.
 
 Et maintenant, en route vers ces hauteurs !
 
@@ -631,9 +627,7 @@ Soient F et G deux éléments non nuls de  $\mathbb{K}(z)[M]$ , l'idéal (F) + (
 
 $$D = \sum_{k=0}^{N} c_k(z) M^k$$
 
-avec des  $c_k(z)$  qui sont des polynômes premiers entre eux dans leur ensemble. Ainsi D est déterminé à multiplication près d'un élément non nul de  $\mathbb{K}$ . Si le corps de référence est  $\mathbb{Q}$ , on peut même
-
-se ramener à des polynômes à coefficients entiers premiers entre eux dans leur ensemble, ce qui détermine un pgcd à  $\pm 1$  près. L'algorithme d'Euclide permet de calculer un pgcd de deux éléments et de trouver une relation de Bézout, d'ailleurs minimale au sens des degrés. Cependant une relation de Bézout ne donne pas comme d'habitude une décomposition en somme directe du noyau d'un opérateur faute de commutativité.
+avec des  $c_k(z)$  qui sont des polynômes premiers entre eux dans leur ensemble. Ainsi D est déterminé à multiplication près d'un élément non nul de  $\mathbb{K}$ . Si le corps de référence est  $\mathbb{Q}$ , on peut même se ramener à des polynômes à coefficients entiers premiers entre eux dans leur ensemble, ce qui détermine un pgcd à  $\pm 1$  près. L'algorithme d'Euclide permet de calculer un pgcd de deux éléments et de trouver une relation de Bézout, d'ailleurs minimale au sens des degrés. Cependant une relation de Bézout ne donne pas comme d'habitude une décomposition en somme directe du noyau d'un opérateur faute de commutativité.
 
 Corollaire 4. Deux opérateurs de  $\mathbb{K}(z)[M]$  ont un pgcd, qui se calcule par l'algorithme d'Euclide.
 
@@ -764,7 +758,7 @@ et un multiple commun
 
 $$(z^{15} - M^2)zM^2 = (z^{12}M^2 + z^4M^3)(z - M) = z^{16}M^2 - z^4M^4$$
 
-Celui-ci est bien un multiple du ppcm :
+Celui-ci est bien un multiple du ppcm:
 
 $$z^{16}M^2 - z^4M^4 = z^4(z^8 + M)(z^4M^2 - M^3).$$
 
@@ -852,7 +846,7 @@ Les r´esultats d'arithm´etique permettent de supposer que l'´equation a un co
 
 Pour ce qui est des s´eries formelles, la r´esolution num´erique se fait en deux temps : d'abord par un syst`eme lin´eaire fini, qui d´etermine la dimension de l'espace des solutions, puis par it´eration, et ceci permet de montrer que les s´eries enti`eres obtenues ont un rayon de convergence non nul. Le traitement s'´etend d'ailleurs aux ´equations,
 
-$$c_0(z)f(\phi_0(z)) + c_1(z)f(\phi_1(z)) + \cdots + c_N(z)f(\phi_N(z)) = b(z),$$
+$$c_0(z)f(\phi_0(z)) + c_1(z)f(\phi_1(z)) + \dots + c_N(z)f(\phi_N(z)) = b(z),$$
 
 baptis´ees ici ´equations de Mahler lin´eaires g´en´erales, et fournit des r´esultats qualitativement similaires. Dans celles-ci les φk(z) sont des s´eries formelles, ou des fonctions analytiques au voisinage de 0, de valuation sup´erieure ou ´egale `a 2, sauf φ0(z) qui est r´eversible.
 
@@ -1262,7 +1256,7 @@ $$(m-\delta_0)B^k > m-j \text{ si } j \geq \delta_k.$$
 
 Ainsi pour  $n \geq m - \delta_0$  le monôme  $f_n z^n$  de la série f(z) produit dans  $f(z^{B^k})$  un terme de valuation au moins égale à  $nB^k$  et donc strictement plus grande que m-j pour  $j \geq \delta_k$ : il a une contribution nulle dans le terme d'indice  $k=1\ldots N$ :
 
-$$\sum_{j=\delta_k}^{d_k} c_{k,j}[z^{m-j}] f(z^{B^k}).$$
+$$\sum_{j=\delta_{k}}^{d_{k}} c_{k,j}[z^{m-j}] f(z^{B^{k}}).$$
 
 Il en est de même pour le terme d'indice k=0 si  $n>m-\delta_0$  car le z, qui intervient dans le terme d'indice 0 de l'équation, est de valuation 1. Quant au monôme  $f_{m-\delta_0}z^{m-\delta_0}$  il fournit exactement  $c_{0,\delta_0}f_{m-\delta_0}$  dans l'équation qui exprime l'égalité des coefficients de  $z^m$  dans les deux membres de l'équation de Mahler.
 
@@ -1418,7 +1412,7 @@ Combinatoirement elle exprime la classification des partitions B-aires suivant l
 
 Exemple 17 : Un mot `a bord sur un alphabet A est un mot de la forme bwb o`u w ∈ A<sup>∗</sup> et b ∈ A<sup>+</sup>. M. R´egnier a montr´e dans [\[61\]](#page-230-11) que la s´erie g´en´eratrice b(z) qui ´enum`ere les mots `a bord sur un alphabet de taille q v´erifie l'´equation
 
-$$(1 - qz)(1 - qz^2)b(z) + (1 - qz^2)b(z^2) = qz^2.$$
+$$(1 - qz)(1 - qz^{2})b(z) + (1 - qz^{2})b(z^{2}) = qz^{2}.$$
 
 Le syst`eme associ´e a l'allure suivante,
 
@@ -1554,7 +1548,7 @@ et
 
 $$\left| \sum_{|w|=\ell} a_w(z) \right| \le A(AN\rho)^{\ell}$$
 
-si  $|z| \le \rho$ . Il y a donc convergence normale de la série dans ce disque si  $\rho < 1/(AN)$ . La fonction F est analytique dans ce disque et il en est donc de même pour f.
+si  $|z| \leq \rho$ . Il y a donc convergence normale de la série dans ce disque si  $\rho < 1/(AN)$ . La fonction F est analytique dans ce disque et il en est donc de même pour f.
 
 On trouve un résultat similaire dans [47, p. 187] et [48, p. 164]. Les équations de Mahler au sens strict méritent un traitement plus précis.
 
@@ -1800,7 +1794,7 @@ $$P_2(z) = \frac{2z^2}{1-z}.$$
 
 D'autre part [9],  $P_m$  vérifie l'équation de Mahler
 
-$$z(1 - mz^{2})P_{m}(z) + (1 + z)P_{m}(z^{2}) = mz^{3}(1 + mz).$$
+$$z(1 - mz^2)P_m(z) + (1 + z)P_m(z^2) = mz^3(1 + mz).$$
 
 La résolution par itération fournit
 
@@ -2086,7 +2080,7 @@ est divisible par M − 1 (1 − 3z)(1 − 9z) .
 
 Pr´ecis´ement nous avons l'´egalit´e
 
-$$P(z,M) = \left[48z^2M - (1+5z)\right] \left[ (1-3z)(1-9z)M - 1 \right]$$
+$$P(z,M) = [48z^2M - (1+5z)][(1-3z)(1-9z)M - 1]$$
 
 et, par exemple, la r´esolution de l'´equation
 
@@ -2200,9 +2194,7 @@ Les deux chapitres suivants, 5 et 6, sont consacr´es `a la g´en´eralisation d
 
 Les s´eries B-r´eguli`eres `a coefficients dans un corps v´erifient une ´equation de Mahler. Ce r´esultat n'est pas surprenant car la m´ethode employ´ee pour les s´eries automatiques s'adapte directement aux s´eries r´eguli`eres. Cependant elle est ici effective et fournit souvent l'´equation mahl´erienne minimale v´erifi´ee par la s´erie. L'introduction d'une classe d'op´erateurs rationnels qui sert d'interm´ediaire entre les s´eries rationnelles et les s´eries r´eguli`eres permet de donner une seconde d´emonstration, dans l'esprit des s´eries rationnelles. L'arithm´etique du chapitre 2 montre que ces op´erateurs ont une ´ecriture fractionnaire et le d´enominateur d'une telle fraction fournit imm´ediatement une ´equation de Mahler pour la s´erie r´eguli`ere associ´ee.
 
-Le dernier chapitre de cette partie, le chapitre 6, donne des conditions suffisantes pour qu'une s´erie mahl´erienne soit B-r´eguli`ere. On rencontre d'abord un cas facile dans lequel la condition essentielle est imm´ediatement v´erifi´ee. Son importance pratique, en particulier dans l'´etude des r´ecurrences diviser pour r´egner, fait que nous l'´etendons en une version vectorielle de fa¸con `a pouvoir traiter les d´efinitions par cas. L'´etude de produits infinis mahl´eriens fait passer de ce cas simple `a un crit`ere g´en´eral, qui s'adapte `a diff´erentes situations. D'abord le th´eor`eme de Christol, Kamae, Mend`es France et Rauzy se transforme en un ´enonc´e o`u la caract´eristique du corps divise la base de num´eration mais ne lui est plus n´ecessairement ´egale. Ensuite un crit`ere pour les anneaux d'entiers r´eduits suivant un certain module permet d'atteindre le r´esultat dont la constatation empirique fut `a l'origine de toute cette partie : la suite du nombre de partitions binaires r´eduite modulo une
-
-puissance de 2 est 2-automatique. Enfin un crit`ere valable dans un corps alg´ebriquement clos permet d'´etudier des r´ecurrences diviser pour r´egner ou des suites li´ees aux probl`emes de num´eration, qui ne ressortissent pas au cas facile, que nous avons d'abord signal´e.
+Le dernier chapitre de cette partie, le chapitre 6, donne des conditions suffisantes pour qu'une s´erie mahl´erienne soit B-r´eguli`ere. On rencontre d'abord un cas facile dans lequel la condition essentielle est imm´ediatement v´erifi´ee. Son importance pratique, en particulier dans l'´etude des r´ecurrences diviser pour r´egner, fait que nous l'´etendons en une version vectorielle de fa¸con `a pouvoir traiter les d´efinitions par cas. L'´etude de produits infinis mahl´eriens fait passer de ce cas simple `a un crit`ere g´en´eral, qui s'adapte `a diff´erentes situations. D'abord le th´eor`eme de Christol, Kamae, Mend`es France et Rauzy se transforme en un ´enonc´e o`u la caract´eristique du corps divise la base de num´eration mais ne lui est plus n´ecessairement ´egale. Ensuite un crit`ere pour les anneaux d'entiers r´eduits suivant un certain module permet d'atteindre le r´esultat dont la constatation empirique fut `a l'origine de toute cette partie : la suite du nombre de partitions binaires r´eduite modulo une puissance de 2 est 2-automatique. Enfin un crit`ere valable dans un corps alg´ebriquement clos permet d'´etudier des r´ecurrences diviser pour r´egner ou des suites li´ees aux probl`emes de num´eration, qui ne ressortissent pas au cas facile, que nous avons d'abord signal´e.
 
 ## <span id="page-72-0"></span>Chapitre 4
 
@@ -2503,7 +2495,7 @@ $$\Xi = x_0 A_0 + x_1 A_1 = \begin{pmatrix} 2x_0 + 2x_1 & 0 & 0 & 0\\ 2x_1 & x_0
 
 $$\Xi_{+} = x_1 A_1 = \begin{pmatrix} 2x_1 & 0 & 0 & 0\\ 2x_1 & x_1 & 0 & 0\\ -x_1 & 0 & 0 & 0\\ -x_1 & 0 & 2x_1 & 0 \end{pmatrix},$$
 
-$$\lambda = \left(\begin{array}{ccc} 0 & 1 & 0 & 1 \end{array}\right), \quad \gamma = \left(\begin{array}{c} 1 \\ 0 \\ 0 \\ 0 \end{array}\right)$$
+$$\lambda = \left( \begin{array}{ccc} 0 & 1 & 0 & 1 \end{array} \right) \,, \ \ \gamma = \left( \begin{array}{c} 1 \\ 0 \\ 0 \\ 0 \end{array} \right)$$
 
 et une expression rationnelle de la série associée à j(z),
 
@@ -2603,9 +2595,7 @@ Une série S est rationnelle si elle appartient à un module de type fini stable
 
 $$H_{u,v} = (S, uv) \quad (u, v \in \mathcal{X}^*)$$
 
-est de rang fini, c'est-à-dire que la famille des vecteurs colonnes de H est contenue dans un sous-module de type fini de  $\mathbb{A}^{\mathcal{X}^*}$  [63, p. 25]. Comme les séries rationnelles qui nous intéressent sont
-
-essentiellement `a support dans ε + X+X ∗ les lignes dont les indices u ne sont pas dans ce langage sont nulles et ceci conduit `a les n´egliger.
+est de rang fini, c'est-à-dire que la famille des vecteurs colonnes de H est contenue dans un sous-module de type fini de  $\mathbb{A}^{\mathcal{X}^*}$  [63, p. 25]. Comme les séries rationnelles qui nous intéressent sont essentiellement `a support dans ε + X+X ∗ les lignes dont les indices u ne sont pas dans ce langage sont nulles et ceci conduit `a les n´egliger.
 
 D´efinition 28. La B-matrice de Hankel d'une s´erie formelle f(z) est la matrice infinie H de type N × X <sup>∗</sup> d´efinie par
 
@@ -2754,7 +2744,7 @@ où  $Q(\ell)$  est un polynôme dont le degré est  $\nu-1$  si  $\nu$  est le 
 
 $$S_0^{LT} f(z) = \prod_{k>0} \left( 1 + a_{k+LT} z^{2^k} \right),$$
 
-qui est aussi régulière, permet de supposer que le polynôme  $Q(\ell)$  associé ne s'annule pas sur les entiers naturels. Cela revient aussi à utiliser une certaine sous-matrice de la matrice de Hankel de f(z) et correspond à un simple décalage sur F(t). La sous-matrice de la matrice de Hankel de f(z) obtenue en ne conservant que les lignes et les colonnes dont les indices sont respectivement de la forme  $1+2^T+\cdots+2^{\ell T}$  et  $1(0^T1)^j$ , liées aux entiers dont l'écriture binaire est dans le langage  $1(0^T1)^*$ , vaut
+qui est aussi régulière, permet de supposer que le polynôme  $Q(\ell)$  associé ne s'annule pas sur les entiers naturels. Cela revient aussi à utiliser une certaine sous-matrice de la matrice de Hankel de f(z) et correspond à un simple décalage sur F(t). La sous-matrice de la matrice de Hankel de f(z) obtenue en ne conservant que les lignes et les colonnes dont les indices sont respectivement de la forme  $1 + 2^T + \cdots + 2^{\ell T}$  et  $1(0^T 1)^j$ , liées aux entiers dont l'écriture binaire est dans le langage  $1(0^T1)^*$ , vaut
 
 $$\begin{pmatrix} a_0 & a_0a_T & a_0a_Ta_{2T} & a_0a_Ta_{2T}a_{3T} & \cdots \\ a_0a_T & a_0a_Ta_{2T} & a_0a_Ta_{2T}a_{3T} & a_0a_Ta_{2T}a_{3T}a_{4T} \\ a_0a_Ta_{2T} & a_0a_Ta_{2T}a_{3T} & a_0a_Ta_{2T}a_{3T}a_{4T} & a_0a_Ta_{2T}a_{3T}a_{4T}a_{5T} \\ a_0a_Ta_{2T}a_{3T} & a_0a_Ta_{2T}a_{3T}a_{4T} & a_0a_Ta_{2T}a_{3T}a_{4T}a_{5T} & a_0a_Ta_{2T}a_{3T}a_{4T}a_{5T}a_{6T} \\ \vdots & & & & & & & & \\ \vdots & & & & & & \end{pmatrix}.$$
 
@@ -4015,7 +4005,7 @@ $$\check{S} = \sum_{w} (S, w) \check{w}$$
 
 est aussi rationnelle. En partant de
 
-$$S = \varepsilon + \mathcal{X}_{+}\mathcal{X}^{*},$$
+$$S = \varepsilon + \mathcal{X}_{+} \mathcal{X}^{*},$$
 
 nous trouvons que
 
@@ -4925,7 +4915,7 @@ L'hypoth`ese est que les racines de g, les ´el´ements de Z, sont dans B mais p
 
 Nous allons appliquer le crit`ere g´en´eral, en montrant que les
 
-$$S_{r_K}\cdots S_{r_1}\left(\frac{1}{g(z^{B^{K-1}})\cdots g(z^B)g(z)}\right),$$
+$$S_{r_K} \cdots S_{r_1} \left( \frac{1}{g(z^{B^{K-1}}) \cdots g(z^B)g(z)} \right),$$
 
 avec K ≥ 1 et 0 ≤ r<sup>k</sup> < B, sont dans l'espace vectoriel, de dimension (µ + 1)Card B, constitu´e des fractions rationnelles de partie enti`ere nulle, dont les pˆoles sont dans B et ont un ordre plus petit que µ, si µ est l'ordre maximum des racines de g. L'id´ee est fort simple : l'op´erateur de Mahler ´eloigne les racines du cycle et les op´erateurs de section les en rapprochent. L'hypoth`ese va permettre de contrˆoler les ordres de multiplicit´e.
 
@@ -5246,8 +5236,7 @@ Rappelons que  $\lambda_B(n)$  ou plus simplement  $\lambda(n)$  est le nombre d
 
 **Proposition 55.** Une suite B-régulière de rang N et de représentation linéaire réduite  $A_0$ ,  $A_1$ , ...,  $\lambda$ ,  $\gamma$ , satisfait
 
-$$|u_n| \le ||\lambda|| ||\gamma|| \rho_+(u)^{\lambda(n)}$$
-.
+$$|u_n| \le ||\lambda|| ||\gamma|| \rho_+(u)^{\lambda(n)}.$$
 
 DÉMONSTRATION. Munissons l'espace  $\mathbb{C}^N$  d'une norme  $\| \|$ . La même notation,  $\| \|$ , désigne la norme induite sur les endomorphismes de  $\mathbb{C}^N$ , c'est-à-dire les matrices de type  $N \times N$ , et sur le dual de  $\mathbb{C}^N$ , c'est-à-dire les matrices lignes. Si un entier n s'écrit en base B
 
@@ -5855,7 +5844,7 @@ d'o`u le r´esultat.
 
 Le but de ce chapitre est d'illustrer le cas modulaire et sp´ecialement le cas modulaire commensurable d´efini au chapitre 7, en d´eterminant le comportement asymptotique des coefficients du d´eveloppement en s´erie de certains produits infinis. L'exemple basique en est
 
-$$\prod_{k=0}^{+\infty} \frac{1}{1 + z^{2^k} + z^{2^{k+1}}}.$$
+$$\prod_{k=0}^{+\infty} \frac{1}{1+z^{2^k}+z^{2^{k+1}}}.$$
 
 Nous consid´ererons plus g´en´eralement le produit infini li´e au polynˆome cyclotomique Φa(z),
 
@@ -6104,7 +6093,7 @@ $$\Lambda_{\alpha}^{*}(s) = \frac{\Gamma(s)}{1 - 4^{-s}} \sum_{n \ge 1} \frac{\a
 
 Bien que  $\varphi(3) = 2$ , nous ne scindons pas la somme en deux car  $4 \equiv 1 \mod 3$  et  $\alpha^4 = \alpha$ .
 
-#### <span id="page-185-0"></span>8.2.2 Singularités de $\Lambda^*_{\omega}$
+#### <span id="page-185-0"></span>8.2.2 Singularités de $\Lambda_{\omega}^*$
 
 La formule (8.2) montre que la transformée de Mellin de  $\Lambda_{\omega}(t)$  se prolonge en une fonction méromorphe dans le plan complexe et l'étude des singularités de  $\Lambda_{\omega}^*(s)$  permet d'appliquer le théorème des résidus à l'intégrale qui provient de la transformation de Mellin inverse.
 
@@ -6192,8 +6181,7 @@ $$[t^{-s}\Lambda^*(s), s = -n] = \frac{(-t)^n}{n!} \frac{\zeta(1-n)}{1-2^n} = -\
 c'est-à-dire
 
 Rés 
-$$[t^{-s}\Lambda^*(s), s = -n] = \frac{(-1)^{n+1}t^n}{n \cdot n!} \frac{B_n}{1 - 2^n}$$
-.
+$$[t^{-s}\Lambda^*(s), s = -n] = \frac{(-1)^{n+1}t^n}{n \cdot n!} \frac{B_n}{1 - 2^n}.$$
 
 Nous avons utilisé la formule [71, §13.14 p. 267]
 
@@ -6214,7 +6202,7 @@ Le terme entre crochets devient en introduisant les fonctions d'Hurwitz
 
 $$\frac{1}{3^{s+1}} \left( \alpha \zeta(s+1, 1/3) + \alpha^2 \zeta(s+1, 2/3) + \zeta(s+1) \right)$$
 
-$$+\frac{2}{6s+1}\left(\alpha^2\zeta(s+1,1/3)+\alpha\zeta(s+1,2/3)+\zeta(s+1)\right)$$
+$$+\frac{2}{6s+1}\left(\alpha^2\zeta(s+1,1/3) + \alpha\zeta(s+1,2/3) + \zeta(s+1)\right)$$
 
 et les deux fonctions entre parenthèses sont entières. Ce sont  $L_{\alpha}(s+1)$  et  $L_{\alpha^2}(s+1)$ . De l'égalité asymptotique
 
@@ -6356,7 +6344,7 @@ en modifiant le chemin d'intégration, plus précisément en poussant la droite 
 
 Lemme 13. La fonction  $\Lambda_{\omega}(t)$  est égale à la somme des résidus de l'intégrande  $t^{-s}\Lambda_{\omega}^*(s)$ , si t vérifie
 
-$$|t| < \frac{2\pi}{R\ell_m}, \quad \Re \mathfrak{e}(t) > 0.$$
+$$|t| < \frac{2\pi}{R\ell_m}, \quad \mathfrak{Re}(t) > 0.$$
 
 #### CHAPITRE 8. VARIATIONS CYCLOTOMIQUES
 
@@ -6400,7 +6388,7 @@ $$\frac{1}{1 - B^{-s\varphi(m)}}$$
 
 il est majoré par 1, parce que le segments horizontaux passent à mi-chemin entre les pôles. D'autre part le module de  $|t^{-s}|$  est
 
-$$\exp\left(-\Re \mathfrak{e}(s)\ln|t|+y\operatorname{Arg} t\right)$$
+$$\exp\left(-\Re \mathfrak{e}(s) \ln |t| + y \operatorname{Arg} t\right)$$
 
 d'où un majorant en
 
@@ -6981,7 +6969,7 @@ $$I_{\omega} = leader(\omega)J_{\omega}$$
 
 avec
 
-$$leader(\omega) = \frac{\rho \, \omega^{-n} e^{n\rho}}{2\pi} \exp \left[ -\frac{\lambda_{\alpha}}{\ln B} \ln \rho + A_{\omega} \right]$$
+$$leader(\omega) = \frac{\rho \, \omega^{-n} e^{n\rho}}{2\pi} \exp\left[-\frac{\lambda_{\alpha}}{\ln B} \ln \rho + A_{\omega}\right]$$
 
 et
 
@@ -7211,7 +7199,7 @@ $$\frac{1}{N} \sum_{n=0}^{N-1} \nu(n) = \frac{1}{2} \ln_2 N + F(\ln_2 N).$$
 
 Les diff´erences de la suite ν(n) (graphique diffnu) sont directement li´ees `a la valuation dyadique puisque
 
-$$\Delta\nu(2\,n) = 1, \quad \Delta\nu(2\,n-1) = -v_2(n).$$
+$$\Delta \nu(2 n) = 1, \quad \Delta \nu(2 n - 1) = -v_2(n).$$
 
 On pourrait penser qu'en it´erant l'op´erateur de diff´erence sur une suite r´eguli`ere, on finit par obtenir une suite automatique. Il n'en est rien et les diff´erences k-i`emes de la suite ν(n) ont un comportement en 2<sup>k</sup> ln n (diff2nu, diff3nu).
 

@@ -12,9 +12,7 @@ $$(1.1) a^x - b^y = c$$
 
 in positive integers *a*, *b*, *x* and *y*, where *c* is a fixed nonzero integer. Indeed, his famous conjecture that, for each such *c*, equation (1.1) has at most finitely many solutions in integers *a*, *b*, *x* and *y* exceeding unity appears for the first time in [Pi2]. This remains an outstanding open problem, though the case *c* = 1 (Catalan's Conjecture) was essentially solved by Tijdeman [Ti] (see Mignotte [Mi2] for an excellent survey of recent developments on this front).
 
-In this paper, we will address the rather more modest problem of equation (1.1) when all three of *a*, *b* and *c* are fixed nonzero integers with *a*, *b* ≥ 2 (this is, in fact, the situation considered by Pillai in [Pi1] and [Pi2]). Here, we can relax the conditions on *x* and *y* to include the potential solutions *x* = 1 or *y* = 1. Already in this case, from work of Polya [Po], it was known that equation (1.1) could possess at most finitely many integral solutions. This result was subsequently quantified by Herschfeld [He] (applying arguments of Pillai [Pi1]) who demonstrated that at most nine pairs of positive (*x*, *y*) may satisfy (1.1), provided *c* is sufficiently large relative to *a* and *b* and gcd(*a*, *b*) = 1. Subsequently, Pillai [Pi2] showed that this equation has, again if *c* is sufficiently large and gcd(*a*, *b*) = 1, at most one such solution. His proof of this result relies upon Siegel's sharpening of Thue's theorem on rational approximation to algebraic numbers and is hence ineffective (in the sense that, *a priori*, there is no way to quantify the term "sufficiently large"). With a modicum of computation, we can, in fact, find a number of examples where there are two
-
-solutions to (1.1) in positive integers *x* and *y*, corresponding to the following set of equations:
+In this paper, we will address the rather more modest problem of equation (1.1) when all three of *a*, *b* and *c* are fixed nonzero integers with *a*, *b* ≥ 2 (this is, in fact, the situation considered by Pillai in [Pi1] and [Pi2]). Here, we can relax the conditions on *x* and *y* to include the potential solutions *x* = 1 or *y* = 1. Already in this case, from work of Polya [Po], it was known that equation (1.1) could possess at most finitely many integral solutions. This result was subsequently quantified by Herschfeld [He] (applying arguments of Pillai [Pi1]) who demonstrated that at most nine pairs of positive (*x*, *y*) may satisfy (1.1), provided *c* is sufficiently large relative to *a* and *b* and gcd(*a*, *b*) = 1. Subsequently, Pillai [Pi2] showed that this equation has, again if *c* is sufficiently large and gcd(*a*, *b*) = 1, at most one such solution. His proof of this result relies upon Siegel's sharpening of Thue's theorem on rational approximation to algebraic numbers and is hence ineffective (in the sense that, *a priori*, there is no way to quantify the term "sufficiently large"). With a modicum of computation, we can, in fact, find a number of examples where there are two solutions to (1.1) in positive integers *x* and *y*, corresponding to the following set of equations:
 
 $$3-2=3^{2}-2^{3}=1$$
 
@@ -497,7 +495,7 @@ $$\frac{x_2}{\log b} > \frac{y_2}{\log a} > \frac{73\log(c)}{\log a \log b},$$
 
 where the latter inequality follows from (4.4), (4.6) thus implies (with  $a \ge 6$  and  $b \ge 2$ ) that
 
-$$\frac{x_2}{\log b} < 0.2 + 24.6 \left(\log\left(\frac{x_2}{\log b}\right) + 2.4\right)^2$$
+$$\frac{x_2}{\log b} < 0.2 + 24.6 \left( \log \left( \frac{x_2}{\log b} \right) + 2.4 \right)^2$$
 
 which contradicts (4.5). We therefore have
 
@@ -694,9 +692,7 @@ We thus have
 (6.4) 
 $$a_{r+1} > \frac{b^{\gamma_2} \log a}{c \gamma_2} - 2 = \frac{b^{q_r} \log a}{c q_r} - 2.$$
 
-For each pair (a, b) under consideration, we compute the initial terms in the continued fraction expansions to  $\frac{\log b}{\log a}$  via Maple V and check to see if there exists a convergent  $p_r/q_r$  with  $p_r < 2410 \log b$ ,  $p_r \ge 2$ ,  $q_r \ge 3$  and related partial quotient  $a_{r+1}$  satisfying (6.4). This is a relatively substantial calculation, as there are roughly seven million pairs (a, b) to treat. We find that the numerators  $p_r$  satisfy  $p_{16} > 2410 \log b$ , with precisely three exceptions corresponding to (a, b) = (98, 17), (108, 53) and (165, 91). In the first of these, we have  $p_{18} > 2410 \log b$ , while in the second and third, we have  $p_{17} > 2410 \log b$ . The largest partial quotient we encounter, associated with a convergent for which  $p_r < 2410 \log b$ , is  $a_8 = 15741332$ , corresponding
-
-to (a,b)=(1968,1937) (this contradicts (6.4), however). In fact, the only (a,b) not excluded by Proposition 2.1 for which we find convergents and partial quotients satisfying all the desired properties have either  $(p_r,q_r)=(2,3)$  or are as given in the following table:
+For each pair (a, b) under consideration, we compute the initial terms in the continued fraction expansions to  $\frac{\log b}{\log a}$  via Maple V and check to see if there exists a convergent  $p_r/q_r$  with  $p_r < 2410 \log b$ ,  $p_r \ge 2$ ,  $q_r \ge 3$  and related partial quotient  $a_{r+1}$  satisfying (6.4). This is a relatively substantial calculation, as there are roughly seven million pairs (a, b) to treat. We find that the numerators  $p_r$  satisfy  $p_{16} > 2410 \log b$ , with precisely three exceptions corresponding to (a, b) = (98, 17), (108, 53) and (165, 91). In the first of these, we have  $p_{18} > 2410 \log b$ , while in the second and third, we have  $p_{17} > 2410 \log b$ . The largest partial quotient we encounter, associated with a convergent for which  $p_r < 2410 \log b$ , is  $a_8 = 15741332$ , corresponding to (a,b)=(1968,1937) (this contradicts (6.4), however). In fact, the only (a,b) not excluded by Proposition 2.1 for which we find convergents and partial quotients satisfying all the desired properties have either  $(p_r,q_r)=(2,3)$  or are as given in the following table:
 
 $$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
 
@@ -821,9 +817,7 @@ Here, j and t are integers with gcd(j, a) = 1, t odd and
 
 $$1 \le j \le a^{\frac{x_1 - y_1}{y_1}}, \quad 1 \le t < \frac{2410 \log a}{a^{x_1 - 1}}.$$
 
-For each of these quadruples, we obtain congruence conditions upon  $x_2$  such that  $a^{x_2} = b^{y_2} + c$ , by considering the equation modulo m for  $m \in \{3, 4, 5, 7, 11, 13\}$ . In conjunction with the fact that  $x_2 \equiv x_1 \pmod{s}$  where s is the smallest positive integer
-
-such that  $a^s \equiv 1 \pmod{b}$ , these conditions lead to contradictions in all cases except  $(a, b, c, y_2) = (79, 243321, 249718, 6242)$ . For this quadruple  $(a, b, c, y_2)$ , we have  $b^{y_2} + c \not\equiv 0 \pmod{a^6}$ , and hence conclude as desired.
+For each of these quadruples, we obtain congruence conditions upon  $x_2$  such that  $a^{x_2} = b^{y_2} + c$ , by considering the equation modulo m for  $m \in \{3, 4, 5, 7, 11, 13\}$ . In conjunction with the fact that  $x_2 \equiv x_1 \pmod{s}$  where s is the smallest positive integer such that  $a^s \equiv 1 \pmod{b}$ , these conditions lead to contradictions in all cases except  $(a, b, c, y_2) = (79, 243321, 249718, 6242)$ . For this quadruple  $(a, b, c, y_2)$ , we have  $b^{y_2} + c \not\equiv 0 \pmod{a^6}$ , and hence conclude as desired.
 
 Now, let us turn our attention to those  $b \equiv 1 \pmod{a}$  of the form  $b = 1 + la^{m(a,b)}$ , for  $l \in \mathbb{N}$  with  $\gcd(l,a) = 1$ . As mentioned previously, we may write  $x_1 = m(a,b) + k$  and  $y_2 - y_1 = ta^k$ , where k and t are positive integers and  $m(a,b) < \frac{\log b}{\log a}$ . Again, if  $x_2 \ge 2410 \log b$ , we have (7.1) and, from (7.2),
 

@@ -149,16 +149,12 @@ alled a fa
 tor (resp. a prex, resp. a suÆx) of a word u if there exist words x; y su
 h that u = xwy (resp. u = wy, resp. u = xw). The fa
 tor (resp. the prex, resp. the suÆx) is proper if xy 6= " (resp. y 6= ", resp. <sup>x</sup> 6= "). The set of words over a nite alphabet A an be 
-onveniently seen as a
+onveniently seen as a tree. Figure 1.1 represents fa; bg as a binary tree. The verti
+es are the elements of A . The root is the empty word ". The sons of a node x are the words xa for <sup>a</sup> <sup>2</sup> A. Every word <sup>x</sup> an also be viewed as the path from leading from the root to the node x. A word x is a prex of a word y of it is an an
+estor in the tree. We denote by alph w the set of letters having at least one o urren
+e in the word w.
 
 Figure 1.1. The tree of the free monoid.
-
-tree. Figure 1.1 represents fa; bg as a binary tree. The verti
-es are the elements of A . The root is the empty word ". The sons of a node x are the words xa for <sup>a</sup> <sup>2</sup> A. Every word <sup>x</sup> an also be viewed as the path from leading from the root to the node x. A word x is a prex of a word y of it is an an
-estor in the tree. We denote by alph w the set of letters having at least one o
-
-urren
-e in the word w.
 
 The set of fa
 tors of a word <sup>x</sup> is denoted F (x). We denote by F (X) the set of fa
@@ -192,15 +188,13 @@ The prex order is the partial order dened by x y if x is a prex of y.
 Two other orders, the radix order and the are renements of the prex order whi
 h are dened for words over an ordered alphabet A. Both are total orders.
 
-The radix order is dened by <sup>x</sup> y if jxj < jyj or jxj = jyj and <sup>x</sup> = uax0 y = uby0 with a; b letters and <sup>a</sup> b. If integers are represented in base k without
-
-Figure 1.2. The tree of integers in binary notation.
-
-leading zeroes, then the radix order on their representations 
+The radix order is dened by <sup>x</sup> y if jxj < jyj or jxj = jyj and <sup>x</sup> = uax0 y = uby0 with a; b letters and <sup>a</sup> b. If integers are represented in base k without leading zeroes, then the radix order on their representations 
 orresponds to the natural ordering of the integers. If we allow leading zeroes, the same holds provided the words have the same length (whi
 h always 
 an be a
 hieved by padding).
+
+Figure 1.2. The tree of integers in binary notation.
 
 For k = 2, the tree of words without leading zeroes is given in Figure 1.2. The radix order 
 orresponds to the order in whi
@@ -226,9 +220,7 @@ lass. Thus, ea
 h nonempty word is a 
 onjugate of a power of some Lyndon word.
 
-The following result is known as Fine and Wilf 's Theorem (see Proposi-
-
-tion 1.3.5 in Lothaire 1983 and Theorem 8.1.4). As usual, g
+The following result is known as Fine and Wilf 's Theorem (see Proposition 1.3.5 in Lothaire 1983 and Theorem 8.1.4). As usual, g
 d(n; m) denotes the greatest 
 ommon divisor of n and m.
 
@@ -595,9 +587,7 @@ For a set  $X \subset A^+$ , we denote by  $X^{\zeta}$  the closure under the sh
 
 $$\cdots a_{-1}a_0 = \cdots x_{-1}x_0, \quad a_1a_2 \cdots = x_1x_2 \cdots$$
 
-with  $x_n \in X$  for all  $n \in \mathbb{Z}$ . Observe that  $A^{\zeta}$  coincides with  $A^{\mathbb{Z}}$ . For a single word  $x = a_1 a_2 \dots a_n \in A^+$ , the set  $x^{\zeta}$  is composed of the sequences of the form
-
- an(a1a2 an)a1a2 . Ea
+with  $x_n \in X$  for all  $n \in \mathbb{Z}$ . Observe that  $A^{\zeta}$  coincides with  $A^{\mathbb{Z}}$ . For a single word  $x = a_1 a_2 \dots a_n \in A^+$ , the set  $x^{\zeta}$  is composed of the sequences of the form an(a1a2 an)a1a2 . Ea
 h word in <sup>x</sup> has a period whi
 h divides n. The period is n if and only if the word x is primitive.
 
@@ -930,11 +920,9 @@ A subsequential transducer  $(A, \omega)$  over  $A^* \times B^*$  is a pair com
 
 A function computed by a subsequential transducer is a *left subsequential function*. Right subsequential functions are obtained by reversal. The following example shows that the successor of an integer in base 2 is a right subsequential function.
 
-EXAMPLE 1.3.10. Let  $A = \{0,1\}$ . For every word x in  $A^*$ , let f(x) be the binary expansion of the successor of the integer represented by x in base 2, (most significant bit first). The pair  $(A, \omega)$ , with A given in Figure 1.7, and
+EXAMPLE 1.3.10. Let  $A = \{0,1\}$ . For every word x in  $A^*$ , let f(x) be the binary expansion of the successor of the integer represented by x in base 2, (most significant bit first). The pair  $(A, \omega)$ , with A given in Figure 1.7, and $\omega(i)=1,\,\omega(t)=\varepsilon$  computes the function  $\tilde{f}$ . Since  $\mathcal{A}$  is sequential, f is right subsequential.
 
 Figure 1.7. A transducer adding 1 in binary.
-
- $\omega(i)=1,\,\omega(t)=\varepsilon$  computes the function  $\tilde{f}$ . Since  $\mathcal{A}$  is sequential, f is right subsequential.
 
 Any sequential transdu
 er <sup>A</sup> over A - B denes a
@@ -1982,9 +1970,7 @@ al results due to Morse and Hedlund (Morse and Hedlund 1938).
 Unavoidable sets seem to appear for the rst time in S
 hutzenberger 1964. In this paper, he proves an asymptoti
  estimate of the minimal 
-ardinality (k; n)
-
-of an unavoidable set of words of xed length <sup>n</sup> on a k-letter alphabet (see Lothaire 1983 p. 99). No exa
+ardinality (k; n) of an unavoidable set of words of xed length <sup>n</sup> on a k-letter alphabet (see Lothaire 1983 p. 99). No exa
 t formula is known for (k; n).
 
 Further papers on unavoidable sets appeared later (see Chorut and Culik 1984, Cro

@@ -80,9 +80,7 @@ and, for any  $x \in E$ ,
 
 $$\|\mathbb{Q}_x(X_t \in \cdot) - \beta\|_{TV} \le 2(1 - c_1 c_2)^{\lfloor t/t_0 \rfloor}.$$
 
-The study of quasi-stationary distributions goes back to [34] for branching processes and [12, 29, 13] for Markov chains in finite or denumerable state spaces, satisfying irreducibility assumptions. In these works, the existence and the convergence to a quasi-stationary distribution are proved using
-
-spectral properties of the generator of the absorbed Markov process. This is also the case for most further works. For example, a extensively developed tool to study birth and death processes is based on orthogonal polynomials techniques of [19], applied to quasi-stationary distributions in [18, 6, 30]. For diffusion processes, we can refer to [26] and more recently [4, 5, 22], all based on the spectral decomposition of the generator. Most of these works only study one-dimensional processes, whose reversibility helps for the spectral decomposition. Processes in higher dimensions were studied either assuming self-adjoint generator in [5], or using abstract criteria from spectral theory like in [26, 10] (the second one in infinite dimension). Other formulations in terms of abstract spectral theoretical criteria were also studied in [20]. The reader can refer to [24, 11, 32] for introductory presentations of the topic.
+The study of quasi-stationary distributions goes back to [34] for branching processes and [12, 29, 13] for Markov chains in finite or denumerable state spaces, satisfying irreducibility assumptions. In these works, the existence and the convergence to a quasi-stationary distribution are proved using spectral properties of the generator of the absorbed Markov process. This is also the case for most further works. For example, a extensively developed tool to study birth and death processes is based on orthogonal polynomials techniques of [19], applied to quasi-stationary distributions in [18, 6, 30]. For diffusion processes, we can refer to [26] and more recently [4, 5, 22], all based on the spectral decomposition of the generator. Most of these works only study one-dimensional processes, whose reversibility helps for the spectral decomposition. Processes in higher dimensions were studied either assuming self-adjoint generator in [5], or using abstract criteria from spectral theory like in [26, 10] (the second one in infinite dimension). Other formulations in terms of abstract spectral theoretical criteria were also studied in [20]. The reader can refer to [24, 11, 32] for introductory presentations of the topic.
 
 Most of the previously cited works do not provide convergence results nor estimates on the speed of convergence. The articles studying these questions either assume abstract conditions which are very difficult to check in practice [29, 20], or prove exponential convergence for very weak norms [4, 5, 22].
 
@@ -102,9 +100,7 @@ We begin with some comments on Assumption (A).
 
 When E is a Polish space, Assumption (A1) implies that  $X_t$  comes back fast in compact sets from any initial conditions. Indeed, there exists a compact set K of E such that  $\nu(K) > 0$  and therefore,  $\inf_{x \in E} \mathbb{P}_x(\tau_{K \cup \{\partial\}} < t_0) > 0$ , where  $\tau_{K \cup \{\partial\}}$  is the first hitting time of  $K \cup \{\partial\}$  by  $X_t$ . When  $E = (0, +\infty)$  or  $\mathbb{N}$  and  $\partial = 0$ , this is implied by the fact that the process X comes down from infinity [4] (see Section 4.1 for the discrete case).
 
-Assumption (A2) means that the highest non-absorption probability among all initial points in E has the same order of magnitude as the non-
-
-absorption probability starting from distribution ν. Note also that (A2) holds true when, for some A ∈ E such that ν(A) > 0 and some c 0 <sup>2</sup> > 0,
+Assumption (A2) means that the highest non-absorption probability among all initial points in E has the same order of magnitude as the nonabsorption probability starting from distribution ν. Note also that (A2) holds true when, for some A ∈ E such that ν(A) > 0 and some c 0 <sup>2</sup> > 0,
 
 $$\inf_{y \in A} \mathbb{P}_{y} \left( t < \tau_{\partial} \right) \ge c_{2}' \sup_{x \in E} \mathbb{P}_{x} \left( t < \tau_{\partial} \right).$$
 
@@ -492,9 +488,7 @@ We consider a birth and death process X evolving in the set  $\mathcal{M}$  of f
 
 If  $X_t = \sum_{i=1}^n \delta_{x_i}$ , the population at time t is composed of n individuals of types  $x_1, \ldots, x_n$ . For simplicity, we assume that  $\mathbb{T}$  is the unit torus of  $\mathbb{R}^d$ ,  $d \geq 1$ , and that each individual's type is subject to mutation during its life according to independent standard Brownian motions in  $\mathbb{T}$ .
 
-We denote by  $\lambda(x) > 0$  the birth rate of an individual of type  $x \in \mathbb{T}$ ,  $\mu(x) > 0$  its death rate and by c(x, y) > 0 the death rate of an individual of type x from competition with an individual of type y, where  $\lambda$ ,  $\mu$  and c are
-
-continuous functions. More precisely, if ξ = P<sup>n</sup> <sup>i</sup>=1 δx<sup>i</sup> ∈ M \ {0}, denoting by b(x<sup>i</sup> , ξ) (resp. d(x<sup>i</sup> , ξ)) the birth (resp. death) rate of an individual of type x<sup>i</sup> in the population ξ, we have
+We denote by  $\lambda(x) > 0$  the birth rate of an individual of type  $x \in \mathbb{T}$ ,  $\mu(x) > 0$  its death rate and by c(x, y) > 0 the death rate of an individual of type x from competition with an individual of type y, where  $\lambda$ ,  $\mu$  and c are continuous functions. More precisely, if ξ = P<sup>n</sup> <sup>i</sup>=1 δx<sup>i</sup> ∈ M \ {0}, denoting by b(x<sup>i</sup> , ξ) (resp. d(x<sup>i</sup> , ξ)) the birth (resp. death) rate of an individual of type x<sup>i</sup> in the population ξ, we have
 
 $$\begin{cases} b(x_i, \xi) = \lambda(x_i), \\ d(x_i, \xi) = \mu(x_i) + \int_{\mathbb{T}} c(x_i, y) d\xi(y). \end{cases}$$
 
@@ -554,9 +548,7 @@ We consider a piecewise-deterministic process of neutron transport with constant
 
 Figure 1: A sample path of the neutron transport process (X, V). The times  $J_1 < J_2 < \ldots$  are the successive jump times of V.
 
-Remark 4. The assumptions of contant velocity, uniform jump distribution, uniform jump rates and on the dimension of the process can be relaxed but we restrict here to the simplest case to illustrate how conditions (A1) and (A2) can be checked. In particular, it is easy to extend our results to variants of the process which are not reversible, for example assuming a jump measure for V which might depend on the state of the process, but is
-
-absolutely continuous w.r.t.  $\sigma$  with density uniformly bounded from above and below.
+Remark 4. The assumptions of contant velocity, uniform jump distribution, uniform jump rates and on the dimension of the process can be relaxed but we restrict here to the simplest case to illustrate how conditions (A1) and (A2) can be checked. In particular, it is easy to extend our results to variants of the process which are not reversible, for example assuming a jump measure for V which might depend on the state of the process, but is absolutely continuous w.r.t.  $\sigma$  with density uniformly bounded from above and below.
 
 We denote by  $\partial D$  the boundary of the domain D, diam(D) its diameter, and for all  $A \subset \mathbb{R}^2$  and  $x \in \mathbb{R}^2$ , by d(x,A) the distance of x to the set A:  $d(x,A) = \inf_{y \in A} |x-y|$ . We also denote by B(x,r) the open ball of  $\mathbb{R}^2$  centered at x with radius r. We assume that the domain D is connected and smooth enough, in the following sense.
 

@@ -22,9 +22,7 @@ where p, q are given distinct primes, does not seem to be amenable by their (con
 
 $$1 + p^x q^y = p^z + q^w$$
 
-can be treated by Baker's method for estimating linear forms in the logarithms of algebraic numbers. The essential tool in §1 is Lemma 1, due to Ellison [3] and specially made for the primes p = 2, q = 3. De Weger [10] has proved a corresponding result for all primes p, q with  $2 \le p < q \le 200$  and the method works for any pair of prime
-
-numbers. Thus the methods in §§1 and 2 extend to any pair of prime numbers p, q in place of 2, 3. The referee kindly pointed out to the authors that the methods used in §1 are quite similar to the following result, which is Theorem 2.3 in Paul Vojta's thesis [8]. In particular, Vojta gives an effective procedure for obtaining our Theorems 1-3, although he does not actually carry out this procedure.
+can be treated by Baker's method for estimating linear forms in the logarithms of algebraic numbers. The essential tool in §1 is Lemma 1, due to Ellison [3] and specially made for the primes p = 2, q = 3. De Weger [10] has proved a corresponding result for all primes p, q with  $2 \le p < q \le 200$  and the method works for any pair of prime numbers. Thus the methods in §§1 and 2 extend to any pair of prime numbers p, q in place of 2, 3. The referee kindly pointed out to the authors that the methods used in §1 are quite similar to the following result, which is Theorem 2.3 in Paul Vojta's thesis [8]. In particular, Vojta gives an effective procedure for obtaining our Theorems 1-3, although he does not actually carry out this procedure.
 
 THEOREM (Vojta [8]). Let S be a finite set of places of **Z** containing at most 3 elements. Fix integers a, b, c, d. Then there are only finitely many solutions to the equation ax + by + cz + d = 0 in S-units x, y, z; and these solutions can be effectively bounded in terms of a, b, c, d, and S.
 
@@ -413,9 +411,7 @@ Case (a4). We may assume  $m=2^a3^b+c$  with  $a\in\{-3,-1,1,2\}$ ,  $b\in\mathb
 
 Case (b2). We may assume  $m=2^a+3^bc$  with  $a,b\in \mathbb{Z}, c\in\{13/4,5,7,11,13,17,19,25,35,43,73,97,145,259\}$ . Obviously  $3^bc$  should be split. If  $a\leq 0$ , then b is large and a splitting of  $3^bc$  as  $2^{\alpha}3^{\beta}+2^{\gamma}$  is impossible by Lemma 4, for  $m>M_4$  say. Thus  $3^bc=2^{\alpha}3^{\beta}+3^{\delta}$ . Put  $B=\min(b,\beta,\delta)$ . If  $b=\beta=B$ , then we have  $c=2^{\alpha}+3^{\delta-B}$  which has at most two solutions, since the values  $2^x+3^y$  of the solutions of Lemma 5 are distinct. If  $b=\delta=B$ , then  $c=2^{\alpha}3^{\beta-B}+1$ , which gives at most one solution. If  $\beta=\delta=B$ , then  $3^{b-B}c=2^{\alpha}+1$ . Suppose  $3^bc=2^{\alpha_1}3^{B_1}+3^{B_1}=2^{\alpha_2}3^{B_2}+3^{B_2}$  with  $B_1< B_2$ . Then  $2^{\alpha_1}+1=2^{\alpha_2}3^{B_2-B_1}+3^{B_2-B_1}$ . By Theorem 3, there are at most two possible splittings for any c, since the 3-free parts of  $2^2+1,2^4+1,2^5+1,2^7+1,2^9+1$  are distinct. Then there are at most two distinct representations of m.
 
-Case (b3). We may assume  $m = 2^a c + 3^b$  with  $a, b \in \mathbb{Z}$ ,  $c \in \{7/3, 5, 7, 73/9, 11, 13, 17, 19, 25, 35, 41, 73, 97, 145, 259\}$ . By a similar
-
-reasoning as in Case (b2) but applying Theorem 2 instead of Theorem 3, we reach the conclusion that there are at most three distinct representations of m.
+Case (b3). We may assume  $m = 2^a c + 3^b$  with  $a, b \in \mathbb{Z}$ ,  $c \in \{7/3, 5, 7, 73/9, 11, 13, 17, 19, 25, 35, 41, 73, 97, 145, 259\}$ . By a similar reasoning as in Case (b2) but applying Theorem 2 instead of Theorem 3, we reach the conclusion that there are at most three distinct representations of m.
 
 3. The number of representations of the form  $\sum_{i=1}^{n} p_1^{k_{i1}} \cdots p_t^{k_u}$ . Let  $T = \{p_1, \dots, p_t\}$  be a finite set of prime numbers. Let S be the set of integers of the form  $p_1^{k_1} \cdots p_t^{k_t}$  with  $k_1, \dots, k_t \in \mathbb{Z}$ .
 
@@ -474,9 +470,7 @@ $$\bigcup_{l=1}^{r} I_{l} = \bigcup_{l=1}^{r} J_{l} = I,$$
 
 $$\sum_{i \in I_{l}} w_{i} s_{i} - \sum_{j \in I_{l}} w'_{j} s'_{j} = 0 \quad \text{for } l = 1, \dots, r,$$
 
-but the left hand side of (3.3) has no vanishing subsums. If r = n then  $g_l + h_l = 2$  for all l = 1, ..., r, where  $g_l, h_l$  denote the cardinal numbers of  $I_l$  and  $I_l$ , respectively. Therefore the two representations are not distinct, have vanishing subsums or  $\alpha$  is zero. This is a contradiction
-
-with the hypothesis. Thus we have  $1 \le r \le n-1$ . Now apply Lemma 6 to each equation in (3.3). Hence there are only finitely many projective points in  $\mathbf{P}^{g_l+h_l-1}(S(W)S)$ :
+but the left hand side of (3.3) has no vanishing subsums. If r = n then  $g_l + h_l = 2$  for all l = 1, ..., r, where  $g_l, h_l$  denote the cardinal numbers of  $I_l$  and  $I_l$ , respectively. Therefore the two representations are not distinct, have vanishing subsums or  $\alpha$  is zero. This is a contradiction with the hypothesis. Thus we have  $1 \le r \le n-1$ . Now apply Lemma 6 to each equation in (3.3). Hence there are only finitely many projective points in  $\mathbf{P}^{g_l+h_l-1}(S(W)S)$ :
 
 $$(w_{i_{l1}}s_{i_{l1}}:\cdots:w_{i_{lg_{l}}}s_{i_{lg_{l}}}:w'_{j_{l1}}s'_{j_{l1}}:\cdots:w'_{j_{lh_{l}}}s'_{j_{lh_{l}}})$$
 
@@ -567,24 +561,24 @@ OREGON STATE UNIVERSITY UNIVERSITY OF WASHINGTON
 
 Vol. 132, No. 1 January, 1988
 
-| Scott W. Brown,<br>Full analytic subspaces for contractions with rich spectrum | 1  |
-|--------------------------------------------------------------------------------|----|
-| Robert Main Burton, Jr. and Tae-Sung Kim,<br>An invariance principle for       |    |
-| associated random fields<br>11                                                 |    |
-| Ana M. Viola-Prioli and Jorge Viola-Prioli,<br>Rings whose kernel functors     |    |
-| are linearly ordered<br>21                                                     |    |
-| David E. Handelman,<br>Representing polynomials by positive linear             |    |
-| functions on compact convex polyhedra<br>35                                    |    |
-| Patrick Keef,<br>On the Tor functor and some classes of abelian groups         | 63 |
-| Dennis R. Malm,<br>Simplicity of partial and Schmidt differential operator     |    |
-| rings<br>85                                                                    |    |
-| José M. Montesinos and Carmen Safont,<br>On the Birman invariants of           |    |
-| Heegaard splittings<br>113                                                     |    |
-| N. P. Mukherjee and Prabir Bhattacharya,<br>The normal index of a finite       |    |
-| group<br>143                                                                   |    |
-| Mario Petrich and Norman R. Reilly,<br>Semigroups generated by certain         |    |
-| operators on varieties of completely regular semigroups<br>151                 |    |
-| Robert Tijdeman and Lian Xiang Wang,<br>Sums of products of powers of          |    |
-| given prime numbers<br>177                                                     |    |
-| Joel Larry Weiner,<br>First integrals for a direction field on a simply        |    |
-| connected plane domain<br>195                                                  |    |
+| Scott W. Brown,<br>Full analytic subspaces for contractions with rich spectrum | 1 |
+|--------------------------------------------------------------------------------|---|
+| Robert Main Burton, Jr. and Tae-Sung Kim,<br>An invariance principle for       |   |
+| associated random fields<br>11                                                 |   |
+| Ana M. Viola-Prioli and Jorge Viola-Prioli,<br>Rings whose kernel functors     |   |
+| are linearly ordered<br>21                                                     |   |
+| David E. Handelman,<br>Representing polynomials by positive linear             |   |
+| functions on compact convex polyhedra<br>35                                    |   |
+| Patrick Keef,<br>On the Tor functor and some classes of abelian groups<br>63   |   |
+| Dennis R. Malm,<br>Simplicity of partial and Schmidt differential operator     |   |
+| rings<br>85                                                                    |   |
+| José M. Montesinos and Carmen Safont,<br>On the Birman invariants of           |   |
+| Heegaard splittings<br>113                                                     |   |
+| N. P. Mukherjee and Prabir Bhattacharya,<br>The normal index of a finite       |   |
+| group<br>143                                                                   |   |
+| Mario Petrich and Norman R. Reilly,<br>Semigroups generated by certain         |   |
+| operators on varieties of completely regular semigroups<br>151                 |   |
+| Robert Tijdeman and Lian Xiang Wang,<br>Sums of products of powers of          |   |
+| given prime numbers<br>177                                                     |   |
+| Joel Larry Weiner,<br>First integrals for a direction field on a simply        |   |
+| connected plane domain<br>195                                                  |   |

@@ -35,9 +35,7 @@ $$h_Y(P) < \epsilon h(P) \tag{1}$$
 
 for all  $P \in \Gamma \setminus Z$ . This result may be viewed as a geometric or projective version of Theorem 1.1.
 
-In the next two sections we describe and contextualize the above results in more detail. The remainder of the paper is organized as follows. In Sect. 2 we collect together and give the necessary background material. In Sect. 3 we
-
-prove Theorem 1.1 and some related results, and in the following Sect. 4 we derive consequences for Vojta's conjecture. In the final section, Sect. 5, we give an application to greatest common divisors of terms from simple linear recurrence sequences. As in nearly all previous work on these topics, the primary tool in our proofs is Schmidt's Subspace Theorem from Diophantine approximation.
+In the next two sections we describe and contextualize the above results in more detail. The remainder of the paper is organized as follows. In Sect. 2 we collect together and give the necessary background material. In Sect. 3 we prove Theorem 1.1 and some related results, and in the following Sect. 4 we derive consequences for Vojta's conjecture. In the final section, Sect. 5, we give an application to greatest common divisors of terms from simple linear recurrence sequences. As in nearly all previous work on these topics, the primary tool in our proofs is Schmidt's Subspace Theorem from Diophantine approximation.
 
 #### 1.1 Greatest common divisors
 
@@ -64,11 +62,9 @@ $$\log \gcd(u-1, v-1) \le \epsilon \max\{\log |u|, \log |v|\} \tag{3}$$
 
 for all but finitely many multiplicatively independent S-unit integers  $u, v \in \mathbb{Z}_S^*$ .
 
-More generally, Corvaja and Zannier [8] replace  $a^n$  and  $b^n$  by elements of a finitely generated subgroup  $\Gamma \subset \mathbb{G}_m^2(\overline{\mathbb{Q}}) = \overline{\mathbb{Q}}^* \times \overline{\mathbb{Q}}^*$  and replace u-1 and
+More generally, Corvaja and Zannier [8] replace  $a^n$  and  $b^n$  by elements of a finitely generated subgroup  $\Gamma \subset \mathbb{G}_m^2(\overline{\mathbb{Q}}) = \overline{\mathbb{Q}}^* \times \overline{\mathbb{Q}}^*$  and replace u-1 and v-1 by other pairs of polynomials. Before stating this generalization, we discuss extending the quantities in (3) to all algebraic numbers.
 
 <span id="page-2-2"></span>
-
-v-1 by other pairs of polynomials. Before stating this generalization, we discuss extending the quantities in (3) to all algebraic numbers.
 
 First, note that if u is an integer, then  $\log |u|$  is the same as the absolute logarithmic height h(u). Thus, in extending (3) to arbitrary algebraic numbers, the right-hand side readily generalizes. To make sense of greatest common divisors for arbitrary algebraic numbers, we note that if a and b are integers, not both zero, then
 
@@ -90,9 +86,7 @@ $$\log \gcd(\alpha, \beta) = h([1 : \alpha : \beta]) - h([\alpha : \beta]),$$
 
 where h is the standard height (on the appropriate projective spaces), and in particular, Definition 1.4 is independent of the choice of number field k containing  $\alpha$  and  $\beta$ . For completeness, if  $\alpha = \beta = 0$ , then by convention we also define  $\log \gcd(\alpha, \beta) = \infty$  and  $-\log^- \max\{|\alpha|_v, |\beta|_v\} = \infty$  (for any place v). Since this situation will always correspond to a codimension two phenomenon, it will be easily avoided (sometimes implicitly, and without comment).
 
-Finally, we note that the condition that u and v are multiplicatively independent can be rephrased as saying that (u, v) is not an element of a proper
-
-algebraic subgroup of  $\mathbb{G}_m^2$ . In fact, Corvaja and Zannier [8, Prop. 2] show that the multiplicative independence condition in Theorem 1.3 can be replaced by the assumption that (u, v) does not lie in one of finitely many proper algebraic subgroups of  $\mathbb{G}_m^2$  (depending only on  $\epsilon$ ). Explicitly, one needs to exclude subgroups given by an equation  $u^p = v^q$  with p and q coprime integers satisfying  $|p|, |q| \leq 1/\epsilon$  (in fact, Corvaja and Zannier prove this in the more general setting discussed below, with u and v lying in a finitely generated subgroup of  $\overline{\mathbb{Q}}^*$ ). When one replaces u-1 and v-1 in Theorem 1.3 by more general polynomials in u and v, proper algebraic subgroups must be replaced, in general, by translates of proper algebraic subgroups.
+Finally, we note that the condition that u and v are multiplicatively independent can be rephrased as saying that (u, v) is not an element of a proper algebraic subgroup of  $\mathbb{G}_m^2$ . In fact, Corvaja and Zannier [8, Prop. 2] show that the multiplicative independence condition in Theorem 1.3 can be replaced by the assumption that (u, v) does not lie in one of finitely many proper algebraic subgroups of  $\mathbb{G}_m^2$  (depending only on  $\epsilon$ ). Explicitly, one needs to exclude subgroups given by an equation  $u^p = v^q$  with p and q coprime integers satisfying  $|p|, |q| \leq 1/\epsilon$  (in fact, Corvaja and Zannier prove this in the more general setting discussed below, with u and v lying in a finitely generated subgroup of  $\overline{\mathbb{Q}}^*$ ). When one replaces u-1 and v-1 in Theorem 1.3 by more general polynomials in u and v, proper algebraic subgroups must be replaced, in general, by translates of proper algebraic subgroups.
 
 <span id="page-4-1"></span>We now state Corvaja and Zannier's generalization of Theorem 1.3.
 
@@ -132,7 +126,7 @@ for some constants  $A_i \in \mathbb{C}$ . To situate things in a larger context
 
 <span id="page-5-2"></span>
 $$F(n) = \sum_{i=1}^{s} f_i(n)\alpha_i^n, \quad n \in \mathbb{N},$$
- (6)
+(6)
 
 for some nonzero polynomials  $f_i \in \mathbb{C}[x]$  and distinct  $\alpha_i \in \mathbb{C}^*$ , classically called the *roots* of F. In fact,  $\alpha_1, \ldots, \alpha_s$  are precisely the distinct roots of the corresponding characteristic polynomial
 
@@ -253,9 +247,7 @@ holds for all points  $P \in \pi^{-1}(\mathbb{G}_m^n(\mathcal{O}_{k,S})) \setmin
 
 The last statement of the theorem is clear once one makes the easy observation that if  $\pi(\operatorname{Exc}(\pi))$  is in general position with  $X \setminus \mathbb{G}_m^n$  and  $D + D_0$  is a normal crossings divisor, then  $\operatorname{Supp} \pi_* D$  is in general position with  $X \setminus \mathbb{G}_m^n$ . Thus, the general position condition on  $\operatorname{Supp} \pi_* D$  is a weakening of the normal crossings condition present in Vojta's conjecture. We also note that  $R \subset X(k)$  is a set of  $(D_0, S)$ -integral points for some S if and only if  $R \subset \pi^{-1}(\mathbb{G}_m^n(\mathcal{O}_{k,S'}))$  for some S' (where S and S' are finite sets of places of k containing the archimedean places).
 
-Remark 1.15 The inequality of Theorem 1.14 is true without the O(1) term, but then the exceptional set Z must be allowed to depend on the choice of  $m_{D,S}$ ,
-
- $h_{K_X+D_0}$ , and  $h_A$  (which are only determined up to O(1)), as well as on the choice of  $\epsilon$ . Hence, we will typically include an O(1) term in such inequalities involving height functions (and when we omit it, the exceptional set Z will depend on the choice of height functions in addition to other data). Moreover, the O(1) term allows one to choose Z to consist only of positive-dimensional components. Since all of our results depend ultimately on applications of the Schmidt Subspace Theorem, it follows easily from our proofs and Vojta's refinement of the Subspace Theorem (Remark 2.5), that Z may be chosen independent of k and S (or  $\Gamma$ ) here and elsewhere (up to finitely many points in inequalities without an O(1) term, such as Theorem 1.1). However, since the constructions in the proofs depend crucially on  $\epsilon$ , we do not obtain any independence of Z from  $\epsilon$ .
+Remark 1.15 The inequality of Theorem 1.14 is true without the O(1) term, but then the exceptional set Z must be allowed to depend on the choice of  $m_{D,S}$ , $h_{K_X+D_0}$ , and  $h_A$  (which are only determined up to O(1)), as well as on the choice of  $\epsilon$ . Hence, we will typically include an O(1) term in such inequalities involving height functions (and when we omit it, the exceptional set Z will depend on the choice of height functions in addition to other data). Moreover, the O(1) term allows one to choose Z to consist only of positive-dimensional components. Since all of our results depend ultimately on applications of the Schmidt Subspace Theorem, it follows easily from our proofs and Vojta's refinement of the Subspace Theorem (Remark 2.5), that Z may be chosen independent of k and S (or  $\Gamma$ ) here and elsewhere (up to finitely many points in inequalities without an O(1) term, such as Theorem 1.1). However, since the constructions in the proofs depend crucially on  $\epsilon$ , we do not obtain any independence of Z from  $\epsilon$ .
 
 From a slightly different perspective, recall that every birational morphism of projective varieties  $\pi: \tilde{X} \to X$  is a blowup along some closed subscheme Y of X [19, Th. 7.17]. The inequality on  $\tilde{X}$  of Theorem 1.14 is closely related to inequalities on X for heights associated to closed subschemes Y (in fact, this is the basis of the proof of Theorem 1.14). For simplicity, we assume now that  $X = \mathbb{P}^n$  and we identify  $\mathbb{G}_m^n$  with  $\mathbb{P}^n \setminus \bigcup_{i=0}^n H_i$ , where  $H_0, \ldots, H_n$  are the n+1 coordinate hyperplanes of  $\mathbb{P}^n$ . Let Y be a nonsingular subvariety of  $\mathbb{P}^n$  of codimension  $r \geq 2$ , such that Y intersects  $\mathbb{P}^n \setminus \mathbb{G}_m^n = \bigcup_{i=0}^n H_i$  transversally. Let  $\pi: \tilde{X} \to \mathbb{P}^n$  be the blowup along Y. Then from our assumptions (using the notation of Theorem 1.14), we have
 
@@ -354,9 +346,7 @@ Toric varieties admit a rich combinatorial description and theory, for which we 
 
 # 2.3 Absolute values, heights, and Schmidt's Subspace Theorem
 
-Let k be a number field. Recall that we have a canonical set  $M_k$  of places (or absolute values) of k consisting of one place for each prime ideal  $\mathfrak{p}$  of  $\mathcal{O}_k$ , one place for each real embedding  $\sigma: k \to \mathbb{R}$ , and one place for each
-
-pair of conjugate embeddings  $\sigma, \overline{\sigma}: k \to \mathbb{C}$ . For  $v \in M_k$ , let  $k_v$  denote the completion of k with respect to v. We normalize our absolute values so that  $|p|_v = p^{-[k_v:\mathbb{Q}_p]/[k:\mathbb{Q}]}$  if v corresponds to  $\mathfrak p$  and  $\mathfrak p$  lies above a rational prime p, and  $|x|_v = |\sigma(x)|^{[k_v:\mathbb{R}]/[k:\mathbb{Q}]}$  if v corresponds to an embedding  $\sigma$  (in which case we say that v is archimedean).
+Let k be a number field. Recall that we have a canonical set  $M_k$  of places (or absolute values) of k consisting of one place for each prime ideal  $\mathfrak{p}$  of  $\mathcal{O}_k$ , one place for each real embedding  $\sigma: k \to \mathbb{R}$ , and one place for each pair of conjugate embeddings  $\sigma, \overline{\sigma}: k \to \mathbb{C}$ . For  $v \in M_k$ , let  $k_v$  denote the completion of k with respect to v. We normalize our absolute values so that  $|p|_v = p^{-[k_v:\mathbb{Q}_p]/[k:\mathbb{Q}]}$  if v corresponds to  $\mathfrak p$  and  $\mathfrak p$  lies above a rational prime p, and  $|x|_v = |\sigma(x)|^{[k_v:\mathbb{R}]/[k:\mathbb{Q}]}$  if v corresponds to an embedding  $\sigma$  (in which case we say that v is archimedean).
 
 Let *S* be a finite set of places of *k* containing the archimedean places. We use  $\mathcal{O}_k$ ,  $\mathcal{O}_{k,S}$ , and  $\mathcal{O}_{k,S}^*$  to denote the ring of integers of *k*, ring of *S*-integers of *k*, and group of *S*-units of *k*, respectively.
 
@@ -444,7 +434,7 @@ for  $P \in X(k) \setminus Y$ . Both functions are well-defined up to a bounded 
 
 Lastly, we define the notion of a set of (D, S)-integral points. Let D be an effective Cartier divisor on X,  $h_D = \sum_{v \in M_k} \lambda_{D,v}$  a height function associated to D, and S a finite set of places of k containing the archimedean places. A set of points  $R \subset X(k) \setminus \text{Supp } D$  is called a *set of* (D, S)-integral points on X if there exist constants  $c_v$ ,  $v \in M_k$ , such that  $c_v = 0$  for all but finitely many v, and for all  $v \in M_k \setminus S$ ,
 
-$$\lambda_{D,v}(P) \le c_v$$
+$$\lambda_{D,v}(P) \leq c_v$$
 
 for all  $P \in R$ . In this case, clearly
 
@@ -502,7 +492,7 @@ $$-\sum_{v \in M_k} \log^- \max\{|f(u_1, \dots, u_n)|_v, |g(u_1, \dots, u_n)|_v\
 $$< \epsilon \max\{h(u_1), h(u_2), \dots, h(u_n)\}$$
 
 for all 
-$$(u_1, \ldots, u_n) \in \mathbb{G}_m^n(\mathcal{O}_{k,S}) \backslash Z$$
+$$(u_1, \ldots, u_n) \in \mathbb{G}_m^n(\mathcal{O}_{k,S}) \setminus Z$$
 .
 
 We prove the theorem by breaking up the sum on the left-hand side in to a sum over places  $v \notin S$  and a sum over places  $v \in S$ . The inequality for the latter sum (Theorem 3.3) follows from work of Evertse [15], but we give a self-contained proof here for completeness (see also [8, Prop. 1]).
@@ -584,7 +574,7 @@ $$\sum_{v \in S} \sum_{\substack{|\mathbf{i}| \le m \\ \mathbf{i} \notin L}} \lo
 
 Since  $\phi_i \in (f, g)$ , we can write  $\phi_i = fp_i + gq_i$  for some  $p_i, q_i \in k[x_1, \dots, x_n]$ . Then for  $v \in M_k \setminus S$ ,
 
-$$\log |\phi_i(\mathbf{u})|_v \le \log^- \max\{|f(\mathbf{u})|_v, |g(\mathbf{u})|_v\} + C'_{i,v},$$
+$$\log |\phi_i(\mathbf{u})|_v \leq \log^- \max\{|f(\mathbf{u})|_v, |g(\mathbf{u})|_v\} + C'_{i,v},$$
 
 where  $C'_{i,v}$  depends only on v and the coefficients of  $f, g, p_i, q_i$ , and  $C'_{i,v} = 0$  for all but finitely many  $v \in M_k \setminus S$ .
 
@@ -785,9 +775,7 @@ $$h(i_{\sigma}(P)) \leq C_{\sigma,A}h_A(P)$$
 
 for all  $P \in \mathbb{G}_m^n(k) \backslash Z_{\sigma,A} \subset X(k)$ .
 
-The pullback  $(i_{\sigma}^{-1})^*(D|_{X_{\sigma}})$  of D to  $\mathbb{A}^n$  is defined by some nonzero polynomial  $f \in k[x_1, \ldots, x_n]$ . Since D is in general position with the boundary of  $\mathbb{G}_m^n$  in X, it follows that f does not vanish at the origin. From properties of
-
-local Weil functions, for  $P \in X_{\sigma}(k_{\nu})$ ,
+The pullback  $(i_{\sigma}^{-1})^*(D|_{X_{\sigma}})$  of D to  $\mathbb{A}^n$  is defined by some nonzero polynomial  $f \in k[x_1, \ldots, x_n]$ . Since D is in general position with the boundary of  $\mathbb{G}_m^n$  in X, it follows that f does not vanish at the origin. From properties of local Weil functions, for  $P \in X_{\sigma}(k_{\nu})$ ,
 
 $$\lambda_{D,v}(P) = -\log|f(i_{\sigma}(P))|_{v} + \alpha_{v}(i_{\sigma}(P))$$
 
@@ -847,9 +835,7 @@ for all  $P \in \tilde{X}(k) \setminus \operatorname{Supp}(D + E'')$ . Since  $\
 
 $$m_{D+E'',S}(P) \leq m_{\pi^*D',S}(P) + O(1) = m_{D',S}(\pi(P)) + O(1).$$
 
-Similarly, since E'' is supported on  $\operatorname{Exc}(\pi)$  and  $\pi(\operatorname{Exc}(\pi))$  has codimension at least 2 in X [12, p. 28], we can find a closed subscheme Y of X of
-
-codimension at least 2 such that
+Similarly, since E'' is supported on  $\operatorname{Exc}(\pi)$  and  $\pi(\operatorname{Exc}(\pi))$  has codimension at least 2 in X [12, p. 28], we can find a closed subscheme Y of X of codimension at least 2 such that
 
 $$N_{E'',S}(P) \le N_{\pi^*Y,S}(P) + O(1) = N_{Y,S}(\pi(P)) + O(1).$$
 
@@ -950,7 +936,7 @@ $$\sum_{v \in M_k \setminus S_0} -\log^- \max\{|F(m)|_v, |G(n)|_v\} > \epsilon \
 
 has infinitely many solutions (m, n), then all but finitely many of them satisfy one of finitely many linear relations
 
-$$(m, n) = (a_i t + b_i, c_i t + d_i), t \in \mathbb{Z}, i = 1, ..., r,$$
+$$(m, n) = (a_i t + b_i, c_i t + d_i), \quad t \in \mathbb{Z}, i = 1, \dots, r,$$
 
 where  $a_i, b_i, c_i, d_i \in \mathbb{Z}$ ,  $a_i c_i \neq 0$ , and the linear recurrences  $F(a_i \bullet + b_i)$  and  $G(c_i \bullet + d_i)$  have a nontrivial common factor for i = 1, ..., r.
 
@@ -958,9 +944,7 @@ In particular, if  $S_0 = \emptyset$ , then the same statement holds for the ine
 
 $$\log \gcd(F(m), G(n)) > \epsilon \max\{m, n\}.$$
 
-*Proof* We begin with a couple of convenient reductions. First, by considering finitely many arithmetic progressions in m and n, we may reduce to the case where the combined roots of F and G generate a torsion-free group  $\Gamma$  of rank r (in particular, both F and G are nondegenerate). Let  $S \supset S_0$  be a finite set of
-
-places of k, containing the archimedean places, such that  $c_i$ ,  $\alpha_i$ ,  $d_j$ ,  $\beta_j \in \mathcal{O}_{k,S}^*$  for all i and j. By Lemma 5.2,
+*Proof* We begin with a couple of convenient reductions. First, by considering finitely many arithmetic progressions in m and n, we may reduce to the case where the combined roots of F and G generate a torsion-free group  $\Gamma$  of rank r (in particular, both F and G are nondegenerate). Let  $S \supset S_0$  be a finite set of places of k, containing the archimedean places, such that  $c_i$ ,  $\alpha_i$ ,  $d_j$ ,  $\beta_j \in \mathcal{O}_{k,S}^*$  for all i and j. By Lemma 5.2,
 
 $$\sum_{v \in M_k \setminus S_0} -\log^- \max\{|F(m)|_v, |G(n)|_v\}$$
 
@@ -968,7 +952,7 @@ $$\leq \sum_{v \in M_k \setminus S} -\log^- \max\{|F(m)|_v, |G(n)|_v\} + \frac{\
 
 for all but finitely many  $m, n \in \mathbb{N}$ . Thus, it suffices to prove the statement of the theorem with the inequality (12) replaced by
 
-$$\sum_{v \in M_k \setminus S} -\log^{-} \max\{|F(m)|_v, |G(n)|_v\} > \epsilon \max\{m, n\}.$$
+$$\sum_{v \in M_k \setminus S} -\log^- \max\{|F(m)|_v, |G(n)|_v\} > \epsilon \max\{m, n\}.$$
  (13)
 
 Let  $u_1, \ldots, u_r$  be generators for  $\Gamma$ . Let  $f, g \in k[x_1, \ldots, x_r, x_1^{-1}, \ldots, x_r^{-1}]$  be the Laurent polynomials corresponding to F and G. We may write
@@ -1035,7 +1019,7 @@ $$\sum_{v \in M_k \setminus S} -\log^{-} \max\{|f(P_n)|_v, |g(P_n)|_v\} < \epsil
 
 for all but finitely many  $n \in \mathbb{N}$ . Since  $f(P_n) = F(n)$ ,  $g(P_n) = G(n)$ , and
 
-$$\max\{h(u_1^n),\ldots,h(u_r^n)\}=n\max\{h(u_1),\ldots,h(u_r)\},\$$
+$$\max\{h(u_1^n), \dots, h(u_r^n)\} = n \max\{h(u_1), \dots, h(u_r)\},\$$
 
 we obtain the desired inequality.
 

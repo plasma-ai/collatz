@@ -401,9 +401,7 @@ which can be rewritten as
 
 $$||q_{h-1}(n)\alpha^n|| < q_{h-1}(n)^{-2-\varepsilon}H(\alpha^n)^{-\varepsilon}.$$
 
-An application of our main theorem, with u=a n (for nEE), gives the conclusion that for large n the algebraic number *qh-l(n)a n* is pseudo-Pisot. Now, taking into account (3.5), our Lemma 4 implies that (~ is an algebraic integer (it cannot have a vanishing trace, since then it would be the square root of a rational number, which we excluded). This in
-
-turn implies that a n is a Pisot number. Since a is a quadratic irrational and an is not a rational, a itself is a Pisot number. []
+An application of our main theorem, with u=a n (for nEE), gives the conclusion that for large n the algebraic number *qh-l(n)a n* is pseudo-Pisot. Now, taking into account (3.5), our Lemma 4 implies that (~ is an algebraic integer (it cannot have a vanishing trace, since then it would be the square root of a rational number, which we excluded). This in turn implies that a n is a Pisot number. Since a is a quadratic irrational and an is not a rational, a itself is a Pisot number. []
 
 We can now finish the proof of Theorem 2. Let a be a real quadratic irrational number; let us first treat the case when c~ is not the square root of a rational number. Suppose that for all positive integers n in an infinite set E C N, the period of the continued fraction of oL n has the same length r. We would like to prove that a is a unit.
 

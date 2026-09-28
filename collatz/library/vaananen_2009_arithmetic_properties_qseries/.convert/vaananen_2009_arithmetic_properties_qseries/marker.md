@@ -183,9 +183,7 @@ $$\phi_{\mu\nu}(z) = \sum_{n=0}^{\infty} \frac{q^{s{n+1 \choose 2}}n^{\nu}}{a(q)
 
 Theorem 4 ([AMV]). Let  $\alpha_1, \ldots, \alpha_m$  satisfy the above conditions and assume that  $a(q^k) \neq 0$ ,  $k = 1, 2, \ldots$  Then there exists a  $\Lambda > 1$  such that the numbers  $1, \phi_{\mu\nu}(\alpha_j)$   $(\in K_v)$ ,  $j = 1, \ldots, m$ ;  $\mu = 0, 1, \ldots, s - 1$ ;  $\nu = 0, 1, \ldots, l$ , are linearly independent over K, if  $-\Lambda < \lambda \leq -1$ . Further, the measure of Theorem 3 holds true for these numbers with m replaced by M = ms(l+1).
 
-In particular Theorem 4 applies to the Tschakaloff function  $T_q(z)$ , q-exponential function  $e_q(z)$  and a q-analogue of the Bessel function by using the choices s=1,  $a(z)\equiv 1$ ; s=1, a(z)=1-z; s=2,  $a(z)=(1-z)^2$ , respectively. For the numbers 1,  $e_q^{(\nu)}(\alpha_j)$ ,  $j=1,\ldots,m$ ;  $\nu=0,1,\ldots,l$  it gives a measure  $\mathcal{O}(M^2)$  with M=m(l+1). In the case
-
-l=0 (no derivatives) this is very recently improved to  $\mathcal{O}(m)$  in [M2] by using explicit Padé approximation construction and (3).
+In particular Theorem 4 applies to the Tschakaloff function  $T_q(z)$ , q-exponential function  $e_q(z)$  and a q-analogue of the Bessel function by using the choices s=1,  $a(z)\equiv 1$ ; s=1, a(z)=1-z; s=2,  $a(z)=(1-z)^2$ , respectively. For the numbers 1,  $e_q^{(\nu)}(\alpha_j)$ ,  $j=1,\ldots,m$ ;  $\nu=0,1,\ldots,l$  it gives a measure  $\mathcal{O}(M^2)$  with M=m(l+1). In the case l=0 (no derivatives) this is very recently improved to  $\mathcal{O}(m)$  in [M2] by using explicit Padé approximation construction and (3).
 
 In the special case  $t = \deg a(z) < s$ ,  $a(z) = (1 - b_1 z) \cdots (1 - b_t z)$ ,  $b_i \in K^*$ , Stihl [St] proved Theorem 4 in the archimedean case without the derivatives, if  $K = \mathbb{Q}$  or I, Katsurada [Ka2] did the same with derivatives, and the case of general K and V is studied in [SV]. All these works use explicit Padé approximations of the second kind and in the measure  $\mu = \mathcal{O}(M)$  obtained there is better than  $\mu = \mathcal{O}(M^2)$  in Theorem 4.
 

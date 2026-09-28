@@ -130,9 +130,7 @@ If  $\alpha_1, \ldots, \alpha_n$  satisfy condition (1.11), then  $C^*(n, d, \ma
 
 It is straightforward to deduce, from Theorems 1 and 2, precise versions in terms of  $K_0 = \mathbb{Q}(\alpha_1, \ldots, \alpha_n)$  and  $\operatorname{ord}_{\mathfrak{p}_0}$ , and without assuming  $\operatorname{ord}_{\mathfrak{p}_0} \alpha_j = 0$   $(1 \leq j \leq n)$ , where  $\mathfrak{p}_0$  is a prime ideal of the ring of integers in  $K_0$ , also versions for  $\alpha_1, \ldots, \alpha_n$  being rational (see Yu [9], III, §4).
 
-For  $n \geq 2$ , Theorems 1 and 2 indicate that we can replace the term  $n^{n-1}$  that occurs in the expressions for  $C(n,d,\mathfrak{p})$  and  $C^*(n,d,\mathfrak{p})$  in [10], Theorems 1 and 2, by  $c_{\mathfrak{p}}^{n-1}$  where  $c_{\mathfrak{p}} = 2e\vartheta e_{\mathfrak{p}}f_{\mathfrak{p}}\log p$  with  $\vartheta$  defined by (1.6). Plainly this gives an improvement on our results in [10] when  $n > c_{\mathfrak{p}}$  and this is significant in applications. Indeed, the present paper and [10]
-
-have led to an improvement on Stewart and Yu [7] to the effect that 2*/*3 in the Theorem of [7] can be replaced by 1*/*3. (See our subsequent joint paper, *On the abc conjecture II*.) The refinement was stimulated by a lecture given by Matveev in Oberwolfach in 1996 (see [5]) in which he indicated that he could eliminate a term *n*! from certain linear form estimates in the complex case. The crucial new idea in the present paper came out from discussions with M. Waldschmidt during his short visit to my university at the end of May 1996. This is to apply the pigeon-hole principle to the set of integral points (*λ*1*, . . . , λr*), where *λ* = (*λ−*1*, λ*0*, λ*1*, . . . , λr*) *∈ Λ ♣* with *Λ ♣* defined by *§*10, (10.14), thereby constructing improved auxiliary rational functions (see *§*10). This idea is then incorporated into the whole structure of [10]. Thus, though stimulated by Matveev's lecture, our work in the *p*-adic case involves a different approach and it is in substance quite independent.
+For  $n \geq 2$ , Theorems 1 and 2 indicate that we can replace the term  $n^{n-1}$  that occurs in the expressions for  $C(n,d,\mathfrak{p})$  and  $C^*(n,d,\mathfrak{p})$  in [10], Theorems 1 and 2, by  $c_{\mathfrak{p}}^{n-1}$  where  $c_{\mathfrak{p}} = 2e\vartheta e_{\mathfrak{p}}f_{\mathfrak{p}}\log p$  with  $\vartheta$  defined by (1.6). Plainly this gives an improvement on our results in [10] when  $n > c_{\mathfrak{p}}$  and this is significant in applications. Indeed, the present paper and [10] have led to an improvement on Stewart and Yu [7] to the effect that 2*/*3 in the Theorem of [7] can be replaced by 1*/*3. (See our subsequent joint paper, *On the abc conjecture II*.) The refinement was stimulated by a lecture given by Matveev in Oberwolfach in 1996 (see [5]) in which he indicated that he could eliminate a term *n*! from certain linear form estimates in the complex case. The crucial new idea in the present paper came out from discussions with M. Waldschmidt during his short visit to my university at the end of May 1996. This is to apply the pigeon-hole principle to the set of integral points (*λ*1*, . . . , λr*), where *λ* = (*λ−*1*, λ*0*, λ*1*, . . . , λr*) *∈ Λ ♣* with *Λ ♣* defined by *§*10, (10.14), thereby constructing improved auxiliary rational functions (see *§*10). This idea is then incorporated into the whole structure of [10]. Thus, though stimulated by Matveev's lecture, our work in the *p*-adic case involves a different approach and it is in substance quite independent.
 
 Throughout the remaining part of this paper, [10] will be quoted frequently; for convenience, we shall refer to formulae, theorems and so on in [10] by adjoining a *♣*, e.g., (8*.*9)*♣*, Theorem 7*.*1 *♣*, *§*6 *♣*.
 
@@ -445,9 +443,7 @@ $$g_{12} = \frac{1}{g_{2}}\left(\frac{d-1}{g_{7}} + \frac{d\log d}{2g_{8}}\right
 
 $$f_{6} = (1 + 10^{-100})(1 + \epsilon_{1})(1 + \epsilon_{2})(2 + 1/g_{2})\varsigma_{1}c_{0}c_{1}c_{3}c_{4}q^{2}.$$
 
-In (9.1),  $c_0, \ldots, c_5$  are given in Table (9.2) below. The upper bounds for  $f_6$  can be obtained from the above formulae by direct calculation. Blocks I, II, III, IV are for cases (I), (II), (III), (IV) of (2.1), respectively. The lower
-
-bounds  $r \geq 3$  in I, II, III and  $r \geq 4$  in IV are determined by (8.12), (2.8) and the fact that  $f_{\mathfrak{p}} \geq 2$  when p = 2 (see [9], II, Appendix).
+In (9.1),  $c_0, \ldots, c_5$  are given in Table (9.2) below. The upper bounds for  $f_6$  can be obtained from the above formulae by direct calculation. Blocks I, II, III, IV are for cases (I), (II), (III), (IV) of (2.1), respectively. The lower bounds  $r \geq 3$  in I, II, III and  $r \geq 4$  in IV are determined by (8.12), (2.8) and the fact that  $f_{\mathfrak{p}} \geq 2$  when p = 2 (see [9], II, Appendix).
 
 |       | Case | r                | $c_0$ | $c_1$  | $\varsigma_2 c_2$ | $c_3$  | $c_4$ | $c_5$ | $f_6 \leq$ |
 |-------|------|------------------|-------|--------|-------------------|--------|-------|-------|------------|
@@ -907,9 +903,7 @@ $$(11.11) \quad \varphi^{(I)}(z;t) = \varphi^{(I)}(z, zq^{-\nu}\log(\alpha_1^{p^
 
 $$(11.12) f^{(I)}(z;t) = f^{(I)}(z, zq^{-\nu}\log(\alpha_1^{p^{\kappa}}\zeta^{a_1}), \dots, zq^{-\nu}\log(\alpha_{n-1}^{p^{\kappa}}\zeta^{a_{n-1}});t).$$
 
-For  $b \in \mathcal{B}^{(I)}$ , let  $\varphi_b^{(I)}(z_0, \dots, z_n; t)$  and  $f_b^{(I)}(z_0, \dots, z_{n-1}; t)$  be given by the
-
-right side of (11.9) and (11.10) with  $Q^{(I)}$  replaced by  $Q_b^{(I)}$ ; let  $\varphi_b^{(I)}(z;t)$  and  $f_b^{(I)}(z;t)$  be given by the right side of (11.11) and (11.12), with  $\varphi^{(I)}$  and  $f^{(I)}$  replaced by  $\varphi_b^{(I)}$  and  $f_b^{(I)}$ , respectively. Note that by (10.7), we have
+For  $b \in \mathcal{B}^{(I)}$ , let  $\varphi_b^{(I)}(z_0, \dots, z_n; t)$  and  $f_b^{(I)}(z_0, \dots, z_{n-1}; t)$  be given by the right side of (11.9) and (11.10) with  $Q^{(I)}$  replaced by  $Q_b^{(I)}$ ; let  $\varphi_b^{(I)}(z;t)$  and  $f_b^{(I)}(z;t)$  be given by the right side of (11.11) and (11.12), with  $\varphi^{(I)}$  and  $f^{(I)}$  replaced by  $\varphi_b^{(I)}$  and  $f_b^{(I)}$ , respectively. Note that by (10.7), we have
 
 (11.13) 
 $$\varphi^{(I)}(z;t) = Q^{(I)}(z, ({\alpha'_1}^{p^{\kappa}} \zeta^{a'_1})^z, \dots, ({\alpha'_r}^{p^{\kappa}} \zeta^{a'_r})^z; t)$$
@@ -1144,9 +1138,7 @@ $$\varphi_b^{(I)}(s/q;t) = 0$$
   
 for all  $b \in \mathcal{B}^{(I)}$ ,  $|s| \le q(\lceil S^{(I+1)} \rceil + 1)$ ,  $|t| \le T^{(I+1)}$ .
 
-Proof. Note that  $T^{(I+1)} = \eta^{r+1} T^{(I)}$  and by (9.9) we have (11.44) := (11.44). whence (11.43) for s with  $q \mid s$  follows from Lemma 11.2 with J = 1. Now we consider s with (s,q) = 1. For any fixed  $b \in \mathcal{B}^{(I)}$ , we may assume that  $\rho^{(I)}(\lambda)$ ,  $\lambda \in \Lambda_b^{(I)}$ , are not all zero. Now, by (11.32) with k = r we have,
-
-for  $s \in \mathbb{Z}$ ,  $|t| \leq T^{(I+1)}$ ,
+Proof. Note that  $T^{(I+1)} = \eta^{r+1} T^{(I)}$  and by (9.9) we have (11.44) := (11.44). whence (11.43) for s with  $q \mid s$  follows from Lemma 11.2 with J = 1. Now we consider s with (s,q) = 1. For any fixed  $b \in \mathcal{B}^{(I)}$ , we may assume that  $\rho^{(I)}(\lambda)$ ,  $\lambda \in \Lambda_b^{(I)}$ , are not all zero. Now, by (11.32) with k = r we have, for  $s \in \mathbb{Z}$ ,  $|t| \leq T^{(I+1)}$ ,
 
 (11.45) 
 $$\operatorname{ord}_{p} \varphi_{b}^{(I)} \left( \frac{s}{q}; t \right) + (D_{-1} + 1)(D_{0} + 1) \left( \mathfrak{N} + \frac{1}{p-1} \right) - \Delta_{b}^{(I)}$$
@@ -1254,9 +1246,7 @@ $$D_i^{(I+1)} = D_i$$
 
 (11.60) 
 $$\Lambda^{(I+1)}$$
- having properties (11.2) with I replaced by  $I+1$ ,
-
-and  $\rho^{(I+1)}(\lambda) = \rho^{(I+1)}(\lambda_{-1}, \dots, \lambda_r) \in \mathcal{O}_K \ (\lambda \in \Lambda^{(I+1)}), \text{ not all zero, satisfying } (11.17) \text{ with } I \text{ replaced by } I+1, \text{ such that}$ 
+ having properties (11.2) with I replaced by  $I+1$ , and  $\rho^{(I+1)}(\lambda) = \rho^{(I+1)}(\lambda_{-1}, \dots, \lambda_r) \in \mathcal{O}_K \ (\lambda \in \Lambda^{(I+1)}), \text{ not all zero, satisfying } (11.17) \text{ with } I \text{ replaced by } I+1, \text{ such that}$
 
 (11.61) 
 $$\varphi_b^{(I+1)}(s;t) = 0$$
@@ -1303,9 +1293,7 @@ whence
 
 $$\sum_{i=1}^{r} a_i' \lambda_i \equiv \varepsilon^{(I+1)} \pmod{G_1},$$
 
-where  $\varepsilon^{(I+1)} \in \mathbb{N}$  is a solution to the congruence  $qx \equiv -\sum_{i=1}^{r} a_i' \lambda_i^* \pmod{G_1}$ , which is soluble uniquely mod  $G_1$  by (10.1). Thus  $\Lambda^{(I+1)}$  satisfies (11.2)(ii)
-
-with I replaced by I+1 and (11.58) is valid. Finally if  $\lambda$  and  $\lambda'$  in  $\Lambda^{(I+1)}$ correspond to  $\iota$  and  $\iota'$  in  $\Lambda^{(I)}(\lambda_1^*,\ldots,\lambda_r^*)$ , then
+where  $\varepsilon^{(I+1)} \in \mathbb{N}$  is a solution to the congruence  $qx \equiv -\sum_{i=1}^{r} a_i' \lambda_i^* \pmod{G_1}$ , which is soluble uniquely mod  $G_1$  by (10.1). Thus  $\Lambda^{(I+1)}$  satisfies (11.2)(ii) with I replaced by I+1 and (11.58) is valid. Finally if  $\lambda$  and  $\lambda'$  in  $\Lambda^{(I+1)}$ correspond to  $\iota$  and  $\iota'$  in  $\Lambda^{(I)}(\lambda_1^*,\ldots,\lambda_r^*)$ , then
 
 $$\iota_i - \iota'_i = q(\lambda_i - \lambda'_i) \quad (1 \le i \le r).$$
 
@@ -1458,9 +1446,7 @@ since by (11.20), (9.7)(ii) and (9.8), the value of the left side of (11.81) inc
 
 $$\begin{split} \bigg(q + \frac{1}{2(c_0 - 1)}\bigg)\frac{2}{c_2} + \frac{107}{103} \cdot \frac{1}{e_{\mathfrak{p}}\vartheta_0 + 1}\bigg(\eta(2 - \eta^{r+1}) + \frac{1}{c_0 - 1}\bigg)\frac{1}{c_3} \\ & \geq \bigg(1 + \frac{1}{g_6}\bigg)\frac{1}{c_4(\mathfrak{N}/\vartheta)}\bigg\{\frac{\log q}{(q - 1)g_1} + \bigg(1 - \frac{1}{q}\bigg)\frac{5\log q}{\log(q\eta^{r+1})}\bigg\}, \end{split}$$
 
-which can be verified by direct computation, using (9.1)–(9.3) and (9.33). By (11.81) and (9.5), (11.80) contradicts (11.73). The fact that (11.80) con-
-
-tradicts (11.73) for all I as in the hypothesis of the lemma proves
+which can be verified by direct computation, using (9.1)–(9.3) and (9.33). By (11.81) and (9.5), (11.80) contradicts (11.73). The fact that (11.80) contradicts (11.73) for all I as in the hypothesis of the lemma proves
 
 $$\varphi_b^{(I+1)}(s;t) = 0$$
  for  $|s| \le q([S^{(I+1)}] + 1)$  with  $q \mid s, |t| \le \eta T^{(I+1)}$ .
@@ -1490,9 +1476,7 @@ $$\times \prod_{i=1}^{r-1} \Delta(\lambda_i - \lambda_i^{(I)}; t_i) \prod_{i=1}^
 
 for  $|s| \le qS^{(I)}$ ,  $|t| \le \eta T^{(I)}$ .
 
-Note that  $2D_1^{(I)} + \ldots + 2D_{r-1}^{(I)} \le \frac{1}{2}\eta T^{(I)}$  by (11.15),  $D_i^{(I)} \le q^{-I}D_i$  (1  $\le i < r$ ), (9.14), (9.17), (9.2), (9.3), (2.5), (2.6), (2.1), (9.33) and
-
-*qη<sup>r</sup>*+1 *>* 1. Thus (12.3) holds for *|s| ≤ qS*(*I*) and *t* with
+Note that  $2D_1^{(I)} + \ldots + 2D_{r-1}^{(I)} \le \frac{1}{2}\eta T^{(I)}$  by (11.15),  $D_i^{(I)} \le q^{-I}D_i$  (1  $\le i < r$ ), (9.14), (9.17), (9.2), (9.3), (2.5), (2.6), (2.1), (9.33) and *qη<sup>r</sup>*+1 *>* 1. Thus (12.3) holds for *|s| ≤ qS*(*I*) and *t* with
 
 $$0 \le t_0 \le \frac{1}{2} \eta T^{(I)}, \quad 0 \le t_i \le 2D_i^{(I)} \quad (1 \le i < r).$$
 
@@ -1525,9 +1509,7 @@ $$|\lambda_i - \lambda_i^{(I)}| \le D_i^{(I)} \quad (1 \le i \le r)$$
 (13.1) 
 $$I^* < [\log D_r / \log q] + 1,$$
 
-where *I ∗* is given by (9.8). Take *I* = *I ∗* in the main inductive argument (see *§*11). There exists *b ∈ B*(*I*) such that *ρ* (*I*) (*λ*), *λ ∈ Λ* (*I*) *b* , are not all
-
-zero. For every s with  $q^u \mid s$  we have, by (11.33)(i), (1.4), and on multiplying (11.18) by  $\prod_{i=1}^r \alpha_i'^{p^\kappa q^u s D_i^{(I)}}$ ,
+where *I ∗* is given by (9.8). Take *I* = *I ∗* in the main inductive argument (see *§*11). There exists *b ∈ B*(*I*) such that *ρ* (*I*) (*λ*), *λ ∈ Λ* (*I*) *b* , are not all zero. For every s with  $q^u \mid s$  we have, by (11.33)(i), (1.4), and on multiplying (11.18) by  $\prod_{i=1}^r \alpha_i'^{p^\kappa q^u s D_i^{(I)}}$ ,
 
 (13.2) 
 $$\sum_{\lambda \in \Lambda_{i}^{(I)}} \rho^{(I)}(\lambda) \Pi^{(I)}(t) \Theta(q^{-I} q^{u} s; t) \prod_{i=1}^{r} \alpha_{i}^{\prime p^{\kappa} q^{u} s(\lambda_{i} - \lambda_{i}^{(I)} + D_{i}^{(I)})} = 0$$
@@ -1619,7 +1601,7 @@ we obtain  $(6.1)^{\clubsuit}$  for  $1 \le m < r$ .
 
 (iii) m = r. We have, similarly to (13.12),
 
-$$(13.14) \qquad \mathcal{S}_r\binom{\mathcal{T}_r + r}{r} > \left(\frac{1}{r} \cdot \frac{3}{4}(q-1)\frac{e_{\mathfrak{p}}}{d} - \frac{10^{-18}}{g_2}\right) \frac{\eta^{r+(r+1)I(r-1)}}{(r+1)^r r!} ST^r.$$
+$$(13.14) \qquad \mathcal{S}_r\binom{\mathcal{T}_r + r}{r} > \left(\frac{1}{r} \cdot \frac{3}{4}(q-1)\frac{e_{\mathfrak{p}}}{d} - \frac{10^{-18}}{g_2}\right) \frac{\eta^{r + (r+1)I(r-1)}}{(r+1)^r r!} ST^r.$$
 
 By (13.6), (9.26), (9.17), we have
 

@@ -355,9 +355,7 @@ Furthermore, we note that  $r_0 = s_0 = 0$ , since we want A to accept if and on
 
 <span id="page-21-1"></span>**Theorem 2.2.** If the automaton in Figure 2.2 is to process an input of length  $i: w_{i-1} \cdots w_0$ , starting in an arbitrary state (r, s) for  $r, s \in \{-1, 0, 1\}$ , then the transitions from state (r, s) that may lead to an accepting state are of the form  $w_{i-1} = r + sd_i - t$  for  $t \in \{-1, 0, 1\}$ , and the destination state is (s, t).
 
-*Proof.* After reading in the first symbol  $w_{i-1}$ , the sum of the remaining input is bounded
-
-as follows:
+*Proof.* After reading in the first symbol  $w_{i-1}$ , the sum of the remaining input is bounded as follows:
 
 $$-2q_{i-1} + 2 \le \sum_{0 \le j < i-1} q_j w_j \le q_{i-1} - 1.$$
 
@@ -845,11 +843,7 @@ $$\tau(\varphi^{\omega}(0)) = g(f^{\omega}(0)).$$
 
 ### <span id="page-39-0"></span>4.2.2 Proof of Palindromic Richness
 
-We claim that the infinite word r = g(f ω (0)) = 001001100100110 · · · is rich[1](#page-39-4) . The proof is carried out using Walnut by constructing a set of predicates based on a characterization
-
-<span id="page-39-4"></span><sup>1</sup>We learned from Edita Pelantov´a that the word r is a complementary symmetric Rote word [\[48\]](#page-64-10), and hence by [\[8,](#page-60-8) [42\]](#page-63-10) it follows that r is rich. Yet, our approach is important because it lets us compute the critical exponent of the word.
-
-of rich words given by Glen et al. in [\[29\]](#page-62-9), that is also used by Schaeffer and Shallit in [\[52\]](#page-64-5). We say that a word w has a unioccurrent suffix s if s is not a factor of any proper prefix of w. The following theorem provides the characterization.
+We claim that the infinite word r = g(f ω (0)) = 001001100100110 · · · is rich[^1] . The proof is carried out using Walnut by constructing a set of predicates based on a characterization of rich words given by Glen et al. in [\[29\]](#page-62-9), that is also used by Schaeffer and Shallit in [\[52\]](#page-64-5). We say that a word w has a unioccurrent suffix s if s is not a factor of any proper prefix of w. The following theorem provides the characterization.
 
 <span id="page-40-0"></span>Theorem 4.7. (Glen et al. [\[29\]](#page-62-9)) A word w is rich if and only if every prefix of w has a unioccurrent palindromic suffix.
 
@@ -961,9 +955,7 @@ In [5], we conjectured using computational evidence that the word  $\mathbf{r}$ 
 
 ## <span id="page-43-0"></span>4.3 Infinite Binary Words Avoiding Antisquares
 
-In this section, we explore another application of our work to pattern avoidance. We construct an infinite binary word with critical exponent  $= 2 + \phi$ , which avoids all antisquares
-
-other than 01 and 10. Here φ is the golden ratio. We also claim that this is the minimum possible critical exponent that can be achieved by any infinite binary word with this property.
+In this section, we explore another application of our work to pattern avoidance. We construct an infinite binary word with critical exponent  $= 2 + \phi$ , which avoids all antisquares other than 01 and 10. Here φ is the golden ratio. We also claim that this is the minimum possible critical exponent that can be achieved by any infinite binary word with this property.
 
 An antisquare is defined as a finite word w = xx<sup>0</sup> where x 0 is the binary complement of x. For example, 00101101 is an antisquare since 1101 is the binary complement of 0010. Naturally, studying antisquare avoidance is meaningful only for the binary alphabet.
 
@@ -994,9 +986,7 @@ $$g(f^{n}(1))g(f^{n}(2)) = g(f^{n}(5))g(f^{n}(6)), \tag{4.12}$$
 $$g(f^{n}(6))g(f^{n}(3)) = g(f^{n}(9))g(f^{n}(a)).$$
 (4.13)
 
-Proof. We prove this by a simultaneous induction on n. For n = 0 and n = 1, we have the
-
-following base cases.
+Proof. We prove this by a simultaneous induction on n. For n = 0 and n = 1, we have the following base cases.
 
 $$g(1)g(2) = g(5)g(6) = 00,$$
   
@@ -1360,3 +1350,5 @@ Another natural extension to the problem is to ask the same question on several 
 - <span id="page-64-9"></span>[57] J. Vesti. Rich square-free words. Theoret. Comput. Sci., 687:48–61, 2017.
 - <span id="page-64-7"></span>[58] L. Vuillon. Balanced words. Bull. Belg. Math. Soc., 10(5):787–805, 12 2003.
 - <span id="page-64-0"></span>[59] E. Zeckendorf. Repr´esentation des nombres naturels par une somme de nombres de Fibonacci ou de nombres de Lucas. Bull. Soc. Roy. Li`ege, 41:179–182, 1972.
+
+[^1]: We learned from Edita Pelantov´a that the word r is a complementary symmetric Rote word [\[48\]](#page-64-10), and hence by [\[8,](#page-60-8) [42\]](#page-63-10) it follows that r is rich. Yet, our approach is important because it lets us compute the critical exponent of the word.

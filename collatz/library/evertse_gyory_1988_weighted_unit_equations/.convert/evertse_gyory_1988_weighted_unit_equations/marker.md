@@ -199,9 +199,7 @@ REMARK 1. In case that  $\Gamma$  is contained in an algebraic number field (alg
 
 REMARK 2. Using the above version of Lemma 1, Laurent [9] generalized Lemma 1 to the case that K is any subfield of  $\mathbb{C}$  and  $\Gamma$  is any subgroup of finite rank of  $\mathbb{C}^*$ .
 
-To state Lemma 2 we need some further notation. Next let  $n \ge 2$  be an integer. For every  $\alpha = (\alpha_1, \ldots, \alpha_n) \in (K^*)^n$ , denote by  $l_{\alpha}$  the linear
-
-polynomial  $\alpha_1 X_1 + \cdots + \alpha_n X_n - 1$  and by  $H_{\alpha}$  the (n-1)-dimensional linear subvariety (i.e., a hyperplane not necessarily containing  $\mathbf{0}$ ) of  $K^n$  which consists of  $\mathbf{y} \in K^n$  with  $I_{\alpha}(\mathbf{y}) = 0$ . For every subset  $\mathcal{S}$  of  $H_{\alpha}$  we define  $M(\mathcal{S}, H_{\alpha})$  as the smallest number of hyperspaces (i.e. (n-1)-dimensional linear subspaces) of  $K^n$ , the union of which contains  $\mathcal{S}$ . If  $k \ge 1$  is an integer and
+To state Lemma 2 we need some further notation. Next let  $n \ge 2$  be an integer. For every  $\alpha = (\alpha_1, \ldots, \alpha_n) \in (K^*)^n$ , denote by  $l_{\alpha}$  the linear polynomial  $\alpha_1 X_1 + \cdots + \alpha_n X_n - 1$  and by  $H_{\alpha}$  the (n-1)-dimensional linear subvariety (i.e., a hyperplane not necessarily containing  $\mathbf{0}$ ) of  $K^n$  which consists of  $\mathbf{y} \in K^n$  with  $I_{\alpha}(\mathbf{y}) = 0$ . For every subset  $\mathcal{S}$  of  $H_{\alpha}$  we define  $M(\mathcal{S}, H_{\alpha})$  as the smallest number of hyperspaces (i.e. (n-1)-dimensional linear subspaces) of  $K^n$ , the union of which contains  $\mathcal{S}$ . If  $k \ge 1$  is an integer and
 
 $$P(X_1, \ldots, X_k) = \sum_{(i_1, \ldots, i_k) \in I} a_{i_1, \ldots, i_k} X_1^{i_1} \ldots X_k^{i_k} \in K[X_1, \ldots, X_k]$$
 
@@ -235,9 +233,7 @@ Each subsum E of the determinant
 
 $$\Delta = \begin{pmatrix} X_{00} & \dots & X_{0n} \\ \vdots & & & \\ X_{n0} & \dots & X_{nn} \end{bmatrix}$$
 
-can be written as 03A30Xn0 + LI Xnl + ··· + 03A3nXnn where Y-, is either identically 0 or, up to sign, a subsum of some n x n subdeterminant of An,n for i = 0, ... , n. L is called full if none of the polynomials Lo, ... , Ln is identically 0. By Lemma 2 there are xo - (xo, , ... , x0n), ... , xn-1 = (Xn-1,1, ... , xn-1,n) in rn n H« such that each subsum of each n x n subdeterminant of An,n is different from zero in xo 1 ..., xn-I,n' To each subsum E of 0394 we associate the linear polynomial 1, = 0X0 + 1X1 + - - - + nXn where i, is obtained from 03A3l by substituting xoo, ... , xn-,,n for Xoo, ... , Xn-1,n, respectively. By our choice of x0,..., Xn -1' none of the polynomials IL is identically 0. Further, for every y in 0393n n Ha there is a subsum E
-
-such that
+can be written as 03A30Xn0 + LI Xnl + ··· + 03A3nXnn where Y-, is either identically 0 or, up to sign, a subsum of some n x n subdeterminant of An,n for i = 0, ... , n. L is called full if none of the polynomials Lo, ... , Ln is identically 0. By Lemma 2 there are xo - (xo, , ... , x0n), ... , xn-1 = (Xn-1,1, ... , xn-1,n) in rn n H« such that each subsum of each n x n subdeterminant of An,n is different from zero in xo 1 ..., xn-I,n' To each subsum E of 0394 we associate the linear polynomial 1, = 0X0 + 1X1 + - - - + nXn where i, is obtained from 03A3l by substituting xoo, ... , xn-,,n for Xoo, ... , Xn-1,n, respectively. By our choice of x0,..., Xn -1' none of the polynomials IL is identically 0. Further, for every y in 0393n n Ha there is a subsum E such that
 
 $$l_{\Sigma}(\mathbf{y}) = 0, \ l_{\Sigma'}(\mathbf{y}) \neq 0 \text{ for each subsum } \Sigma' \text{ of } \Sigma \text{ with } \Sigma' \neq \Sigma.$$
 (10)
@@ -321,9 +317,7 @@ This implies that each solution  $(x_1, \ldots, x_n) \in V$  of (1) satisfies
 
 $$\delta_{\iota_1} x_{\iota_1} + \cdots + \delta_{\iota_r} x_{\iota_r} = 1 \tag{13}$$
 
-for some positive integer s with s < p, where  $\delta_{i_1}, \ldots, \delta_{i_s}$  are non-zero elements of K. For every non-degenerate solution  $(x_1, \ldots, x_p)$  of (1) which
-
-satisfies (13) there is a non-empty subset J of  $\{1, \ldots, s\}$  such that
+for some positive integer s with s < p, where  $\delta_{i_1}, \ldots, \delta_{i_s}$  are non-zero elements of K. For every non-degenerate solution  $(x_1, \ldots, x_p)$  of (1) which satisfies (13) there is a non-empty subset J of  $\{1, \ldots, s\}$  such that
 
 $$\sum_{j \in J} \delta_{i_j} x_{i_j} = 1, \quad \sum_{j \in L} \delta_{i_j} x_{i_j} \neq 0 \text{ for each non-empty subset } L \text{ of } J.$$
  (14)
@@ -341,9 +335,7 @@ It follows from Theorem 4 that there exists a finite set  $\mathscr{J}$  of elem
 $$y_1 + \cdots + y_n = 1 \quad \text{in} \quad y_1, \ldots, y_n \in \Gamma_{\mathcal{J}}.$$
  (15)
 
-It follows now from Lemma 1 and the equivalence of Theorem 1 and Theorem 3 that the set of solutions of (15) is contained in the union of at
-
-most  $C_4(n, \Gamma)$  (n-1)-dimensional linear subspaces of  $K^n$ . This implies, however, that the set of solutions of (1) is also contained in the union of at most  $C_4(n, \Gamma)$  (n-1)-dimensional subspaces of  $K^n$ . This completes the proof of Theorem 3.
+It follows now from Lemma 1 and the equivalence of Theorem 1 and Theorem 3 that the set of solutions of (15) is contained in the union of at most  $C_4(n, \Gamma)$  (n-1)-dimensional linear subspaces of  $K^n$ . This implies, however, that the set of solutions of (1) is also contained in the union of at most  $C_4(n, \Gamma)$  (n-1)-dimensional subspaces of  $K^n$ . This completes the proof of Theorem 3.
 
 Proof of Theorem 2. We shall proceed by induction on n. For n = 1, Theorem 2 is true with  $C_2(1, \Gamma) = 1$ . Let  $p \ge 2$  be an integer, and suppose that the assertion has been already proved for all positive integers n < p. As we shall see, this implies Theorem 2 for n = p.
 
@@ -419,9 +411,7 @@ $$\{\log (g + 2)\} \times \{e(n + 1)\}^{(n+1)(n+2)}$$
 
 In the proof of Theorem 6' several lemmas will be needed. The first is a combinatorial lemma.
 
-LEMMA 3. Let B be a real number with 0 B 1, let q ~ 1 be an integer, and put R(B) = (1 - B)-1BB/(B-1). Then there exists a set W of cardinality at most max (1, (2B)-1)R(B)q-1, consisting of tuples (rl , ..., Uq) with 0393j ~ 0 forj = 1, ... , q and Li = 0393j = B, with the following property: .for every set
-
-of real there exists a tuple (03931, ... , rq) E 11/ such that
+LEMMA 3. Let B be a real number with 0 B 1, let q ~ 1 be an integer, and put R(B) = (1 - B)-1BB/(B-1). Then there exists a set W of cardinality at most max (1, (2B)-1)R(B)q-1, consisting of tuples (rl , ..., Uq) with 0393j ~ 0 forj = 1, ... , q and Li = 0393j = B, with the following property: .for every set of real there exists a tuple (03931, ... , rq) E 11/ such that
 
 $$G_j \geq \Gamma_j M$$
  for  $j = 1, \ldots, q$ .

@@ -97,9 +97,7 @@ $$\Delta(x) = P^{*}(x) - P^{*}(0)f(x)/f(0) = -\sum_{n=0}^{m} \gamma_{n} \sum_{i=
 Betrachtet man die Linearform (3), so folgt aus (7)
 
 (8) 
-$$h_0 P^*(0) + \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} P^{*(\tau)}(\alpha_j) =$$
-
-$$= \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} \Delta^{(\tau)}(\alpha_{j}) + P^{*}(0)L/f(0).$$
+$$h_0 P^*(0) + \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} P^{*(\tau)}(\alpha_j) = \sum_{\tau=0}^{\sigma} \sum_{j=1}^{1} h_{\tau,j} \Delta^{(\tau)}(\alpha_{j}) + P^{*}(0)L/f(0).$$
 
 Um zu einer guten unteren Abschätzung von L zu kommen hat man ein Polynom  $P(\mathbf{x})$  zu finden, für das die Linearform
 
@@ -412,9 +410,7 @@ Zusammen mit Hilfsatz 3, Hilfsatz 4 und (24) erhält man nun
 
 $$1 \leq |L|_{p} H^{\delta(p)} c_{27}^{\nu} (h^{\delta(p)} |s|_{p})^{f(\nu,t)} |q|_{p}^{g(\nu,t)}$$
 
-$$\leq |L|_{p} H^{\delta(p)} c_{28}^{\nu} (h^{\delta(p)} |r|_{p})^{\Gamma_{1}(1-\Gamma)\nu^{2}/2} =$$
-
-$$= |L|_{p} H^{\delta(p)} c_{28}^{\nu} h^{\Gamma_{1}(1-\Gamma)\nu^{2}/2}$$
+$$\leq |L|_{p} H^{\delta(p)} c_{28}^{\nu} (h^{\delta(p)} |r|_{p})^{\Gamma_{1}(1-\Gamma)\nu^{2}/2} = |L|_{p} H^{\delta(p)} c_{28}^{\nu} h^{\Gamma_{1}(1-\Gamma)\nu^{2}/2}$$
 
 $$\le |L|_{p} H^{\delta(p)} c_{29}^{\sqrt{\log H}} H^{(1+\epsilon)\Gamma_{1}(1-\Gamma)(\log h)/(-2\log R_{p})}$$
 

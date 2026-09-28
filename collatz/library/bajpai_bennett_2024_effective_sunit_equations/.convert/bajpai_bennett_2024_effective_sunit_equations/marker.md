@@ -1137,7 +1137,8 @@ $$z > a - 1 - \frac{2.2 \times 10^{11} \log(ea) \log \beta}{\log 2} > 0.9a.$$
 
 where the last inequality is a consequence of (72) and (74). Applying Proposition 4.4 to
 
-$$3^{\min\{y,w\}-b}\beta - c.$$
+$$3^{\min\{y,w\}-b}\beta-c$$
+.
 
 it follows that
 

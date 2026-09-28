@@ -17,9 +17,7 @@ A discrete dynamical system on a set X is obtained by iterating a map  $f: X \to
 
 Let  $\mathbb{Z}_2$  be the ring of 2-adic integers. Each  $x \in \mathbb{Z}_2$  can be represented as  $x_0x_1\cdots$  where every  $x_i \in \{0,1\}$  and interpreted algebraically as the formal power series  $\sum_{i=0}^{\infty} x_i 2^i$ . Arithmetic for 2-adic integers is defined by addition and multiplication of their formal power series. Define  $\mathbb{Q}_{odd}$  to be the set of rational numbers with odd denominators. It is known that  $\mathbb{Q}_{odd}$  is a subring of  $\mathbb{Z}_2$  (cf. [1]).
 
-The 3x + 1 map  $T : \mathbb{Z}_2 \to \mathbb{Z}_2$  is defined by  $T(x) = \frac{x}{2}$  if x is even and  $T(x) = \frac{3x+1}{2}$  if x is odd. The famous 3x + 1 conjecture claims that the T-orbit of every positive integer
-
-contains 1. Also known as the Collatz conjecture, this problem has remained unsolved since the 1930's. Erdős proclaimed mathematics "is not yet ready for such problems" and offered a monetary award for its solution [4, 7].
+The 3x + 1 map  $T : \mathbb{Z}_2 \to \mathbb{Z}_2$  is defined by  $T(x) = \frac{x}{2}$  if x is even and  $T(x) = \frac{3x+1}{2}$  if x is odd. The famous 3x + 1 conjecture claims that the T-orbit of every positive integer contains 1. Also known as the Collatz conjecture, this problem has remained unsolved since the 1930's. Erdős proclaimed mathematics "is not yet ready for such problems" and offered a monetary award for its solution [4, 7].
 
 The shift map  $S: \mathbb{Z}_2 \to \mathbb{Z}_2$  is defined by  $S(x) = \frac{x}{2}$  if x is even and  $S(x) = \frac{x-1}{2}$  if x is odd (i.e.  $S(x_0x_1x_2\cdots) = x_1x_2\cdots$  for all  $x_0x_1x_2\cdots\in\mathbb{Z}_2$ ). Lagarias [4] constructed a conjugacy from T to S (called  $\Phi^{-1}$  in [2]) defined by  $\Phi^{-1}(x) = \sum_{k=0}^{\infty} (T^k(x) \mod 2) \cdot 2^k$ . (In this paper we will use  $a \mod b$  to represent the remainder when a is divided by b.) This raises possibilities for progress on the 3x + 1 problem by studying conjugacies and properties of S.
 
@@ -191,9 +189,7 @@ Therefore  $\Psi_f$  and T are conjugate if and only if  $f_{\infty}$  is onto.
 
 Having classified the endomorphisms that induce maps conjugate to T, we now prove the results pertaining to  $M_k$ , our generalization of D. Let  $k \in \mathbb{Z}^+$ .
 
-**Proof of Theorem 2.** Let  $x = x_0 x_1 \cdots \in \mathbb{Z}_2$ , and let  $y_0 y_1 \cdots y_{k-2} \in \mathcal{B}_{k-1}$ . For  $i \geq 0$ , define  $y_{i+k-1} = \left(x_i - \sum_{j=i}^{i+k-2} y_j\right) \mod 2$ . Notice that this is the unique solution modulo 2
-
-to the equation  $x_i = \begin{pmatrix} \sum_{j=i}^{i+k-1} y_j \end{pmatrix} \mod 2$ . Therefore  $M_k(y_i y_{i+1} \cdots y_{i+k-1}) = x_i$  for all  $i \geq 0$ . Letting  $y = y_0 y_1 \cdots$ , we have  $(M_k)_{\infty}(y) = x$ , and so  $(M_k)_{\infty}$  is onto. This completes the proof.  $\blacksquare$ 
+**Proof of Theorem 2.** Let  $x = x_0 x_1 \cdots \in \mathbb{Z}_2$ , and let  $y_0 y_1 \cdots y_{k-2} \in \mathcal{B}_{k-1}$ . For  $i \geq 0$ , define  $y_{i+k-1} = \left(x_i - \sum_{j=i}^{i+k-2} y_j\right) \mod 2$ . Notice that this is the unique solution modulo 2 to the equation  $x_i = \begin{pmatrix} \sum_{j=i}^{i+k-1} y_j \end{pmatrix} \mod 2$ . Therefore  $M_k(y_i y_{i+1} \cdots y_{i+k-1}) = x_i$  for all  $i \geq 0$ . Letting  $y = y_0 y_1 \cdots$ , we have  $(M_k)_{\infty}(y) = x$ , and so  $(M_k)_{\infty}$  is onto. This completes the proof.  $\blacksquare$
 
 Notice that the construction of y in this proof was completely determined by the choice of  $y_0y_1\cdots y_{k-2}\in \mathcal{B}_{k-1}$ , and that any such choice allows for the construction of such a y. Thus every binary string of length k-1 is represented in each class exactly once as the starting block of one of its 2-adic elements. From the formal power series representation of any 2-adic integer  $x=x_0x_1\cdots=\sum_{i=0}^{\infty}x_i2^i$ , we obtain  $x \mod 2^a=\sum_{i=0}^{a-1}x_i2^i=x_0x_1\cdots x_{a-1}$ . Thus every remainder modulo  $2^{k-1}$  is represented exactly once in every class in  $\mathbb{Z}_2/M_k$ , proving Corollary 4.
 
@@ -342,9 +338,7 @@ We apply this to cycles to prove the desired result.
 
 **Proof.** Assume  $A \in \mathbb{Z}_2/M_k$  is  $\Psi_{M_k}$ -cyclic with minimum period n, and let  $a \in A$ . By Lemma 23, there exists a unique  $b_1 \in \mathbb{Z}_2$  such that  $a = T(b_1)$  and  $\Psi_{M_k}([b_1]) = A$  where  $[b_1]$  is in the same  $\Psi_{M_k}$ -cycle as A. Similarly, for any  $i \in \mathbb{Z}^+$  there exists a unique  $b_i$  such that  $a = T^i(b_i)$  and  $\Psi^i_{M_k}([b_i]) = A$  where  $[b_i]$  is in the same  $\Psi_{M_k}$ -cycle as A. Consider the sequence  $b_1, b_2, \ldots, b_{2^{k-1}n+1}$ . By Corollary 4, there are  $2^{k-1}n$  total elements in the classes in a  $\Psi_{M_k}$ -cycle with minimum period n. Thus, by the pigeonhole principle there exist  $p, q \in \{1, 2, \ldots, 2^{k-1}n+1\}$  with p < q such that  $b_p = b_q$ . By the definition of  $b_i$ , we have  $T^{q-p}(b_p) = b_q = b_p$ , so  $b_p$  is T-cyclic. Since  $a = T^p(b_p)$ , this implies a is T-cyclic.  $\blacksquare$ 
 
-With this understanding of the elements of  $\Psi_{M_k}$ -cyclic classes, we can prove Theorem 7. **Proof of Theorem 7.** Assume a T-cycle with minimum period m folds into a fixed point of  $\Psi_{M_k}$ . Applying Theorem 5 with n = 1, we have  $m \mid k$ . Therefore any T-cycle that folds into a fixed point must have (not necessarily minimum) period k. By Corollary 4, the
-
-two fixed points of  $\Psi_{M_k}$  have a total of  $2^k$  elements. There are  $2^k$  2-adic integers that are S-cyclic with period k (one for each binary string of length k). However,  $\Phi$  is a bijection between the set of T-cyclic 2-adic integers with period k and S-cyclic 2-adic integers with period k, so there are  $2^k$  T-cyclic 2-adic integers with period k as well. Thus every T-cycle with period k must fold into a fixed point (or else there would not be a total of  $2^k$  elements by Lemma 24).
+With this understanding of the elements of  $\Psi_{M_k}$ -cyclic classes, we can prove Theorem 7. **Proof of Theorem 7.** Assume a T-cycle with minimum period m folds into a fixed point of  $\Psi_{M_k}$ . Applying Theorem 5 with n = 1, we have  $m \mid k$ . Therefore any T-cycle that folds into a fixed point must have (not necessarily minimum) period k. By Corollary 4, the two fixed points of  $\Psi_{M_k}$  have a total of  $2^k$  elements. There are  $2^k$  2-adic integers that are S-cyclic with period k (one for each binary string of length k). However,  $\Phi$  is a bijection between the set of T-cyclic 2-adic integers with period k and S-cyclic 2-adic integers with period k, so there are  $2^k$  T-cyclic 2-adic integers with period k as well. Thus every T-cycle with period k must fold into a fixed point (or else there would not be a total of  $2^k$  elements by Lemma 24).
 
 We end with the proof of Theorem 9.
 
@@ -370,9 +364,7 @@ $$x_i - x_{i+2k} = \sum_{j=i}^{i+2k-1} x_j - \sum_{j=i+1}^{i+2k} x_j = 0.$$
 
 Hence x is T-cyclic with minimum period dividing 2k. By Theorem 5, 2k divides the period of x since  $\mathcal{O}_T(x)$  folds into a  $\Psi_{M_k}$ -cycle with minimum period 2k. Thus x has minimum period 2k, and hence every cycle contained in  $\mathcal{O}_{\Psi_{M_k}}(G_{M_k}^{-1}(z))$  has period 2k. Since there are exactly  $2^k k$  total elements in all of the equivalence classes in  $\mathcal{O}_{\Psi_{M_k}}(G_{M_k}^{-1}(z))$  by Corollary 4, it contains exactly  $2^{k-1}$  T-cycles. Thus the upper bound is attained.
 
-We now show that the lower bound is attained for prime k. When k=2, the lower bound is attained, as the fixed point  $\{1,2\}$  of  $\Psi_{M_2}$  contains only one T-cycle. Let k be an
-
-odd prime. Since k is odd,
+We now show that the lower bound is attained for prime k. When k=2, the lower bound is attained, as the fixed point  $\{1,2\}$  of  $\Psi_{M_2}$  contains only one T-cycle. Let k be an odd prime. Since k is odd,
 
 $$H_{M_k}(-1) = \Phi((M_k)_{\infty}(\Phi^{-1}(-1)))$$
 

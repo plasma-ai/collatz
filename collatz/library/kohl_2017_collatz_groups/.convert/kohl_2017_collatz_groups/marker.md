@@ -45,7 +45,7 @@ In this section we prove Proposition 1.2.
 
 *Proof.* We observe that  $C^{-1}(0(3)) = 0(6) \subset 0(3)$ , that the restrictions of C and a to 3(6) are the same and map this residue class to  $10(18) \subset \mathbb{Z} \setminus 0(3)$ , that  $10(18)^a = 3(6)$ , and that no trajectory of C contains only multiples of 3. Therefore it suffices to show that for any  $n \in \mathbb{N} \setminus 0(3)$  we have  $\{n, n^a, n^b, n^c\} = \{n\} \cup \{n^C\} \cup C^{-1}(n)$ . We treat four cases:
 
-| $n\bmod 6$ |               |                 |               |               |   |                     | ( /                                                                      |
+| $n\bmod 6$ |               |                 |               |               |   |                     | \ /                                                                      |
 |------------|---------------|-----------------|---------------|---------------|---|---------------------|--------------------------------------------------------------------------|
 | 1          | n             | 3n + 1          | 2n            | n             | n | 3n + 1              | $\{2n\}$                                                                 |
 | 2          | n             | n               | $\frac{n}{2}$ | 2n            | n | $\frac{n}{2}$       | $\{2n\}$                                                                 |

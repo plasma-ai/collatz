@@ -192,9 +192,7 @@ The b-lengths by of p-chains of FR satisfy (2.11)' or (2.11)". We consider the c
 
 We suppose the lemma false. There then exist two p-chains x and y of R with b-lengths ¢g+ 1 and with different cell indices. Without loss of generality we can suppose that x precedes y in R. Let w be the m-chain of RF with z as its initial p-chain and y its terminal p-chain. We distinguish two cases: Casel. m=2p; Case Il. p< m < 2p.
 
-Case I. Let z be the subchain of w whose cells are not cells of 2 or y, and suppose that z is an r-chain. We understand that r may be zero. Let b, and bm be the b-lengths of z and w respectively. We have m = 2p-+r and
-
-bm = by + 2q¢ +2. Upon applying (2. 11)' to and to bm respectively, we find that
+Case I. Let z be the subchain of w whose cells are not cells of 2 or y, and suppose that z is an r-chain. We understand that r may be zero. Let b, and bm be the b-lengths of z and w respectively. We have m = 2p-+r and bm = by + 2q¢ +2. Upon applying (2. 11)' to and to bm respectively, we find that
 
 $$(3.2) \frac{rq}{p} - 1 < b_r \leq \frac{rq}{p} + 1,$$
 
@@ -285,9 +283,7 @@ The case where C is of minimum type is similarly treated.
 
 THEOREM 3.4. The b-length bn of the n-chains of a skew Sturmian serles T with frequency « satisfy one of the conditions (2.11). Condition (2.11)' {(2.11)"} is satisfied if the critical chain is of max type {min type}. The integers b, assume all integral values satisfying (2.11)' {(2.11)"}.
 
-That the numbers bn satisfy one of the conditions (2.11)' or (2.11)" follows from Theorem 2.3. Let us suppose that the conditions (2.11)' are satisfied. Since 7 is not periodic, b» must assume two distinct values for each
-
-positive integer n. Corresponding to a given integer n there are only two integral values which satisfy (2.11)' and it follows that  $b_n$  must assume all integral values which satisfy (2.11)'. If  $\alpha = q/p$ , where (q, p) = 1, then  $b_p = q$  or q + 1. The critical p-chain of T must have b-length q + 1 and hence is of max type.
+That the numbers bn satisfy one of the conditions (2.11)' or (2.11)" follows from Theorem 2.3. Let us suppose that the conditions (2.11)' are satisfied. Since 7 is not periodic, b» must assume two distinct values for each positive integer n. Corresponding to a given integer n there are only two integral values which satisfy (2.11)' and it follows that  $b_n$  must assume all integral values which satisfy (2.11)'. If  $\alpha = q/p$ , where (q, p) = 1, then  $b_p = q$  or q + 1. The critical p-chain of T must have b-length q + 1 and hence is of max type.
 
 Analogous arguments hold if the integers  $b_n$  satisfy (2.11)" and the proof of the theorem is complete.
 
@@ -392,9 +388,7 @@ If c, = c, mod B the corresponding sets (4.0) are identical and 7'(¢,, «) T'(�
 
 Lemma 4.1. Jf P(r) AP(n+1) and «>0, an m-chain [r,n] of T'(c,«) is of max or min type respectively according as P(c) is on the interval P(r)P(n + 1) or the complementary interval P(n + 1)P(r) of the B-circle. If P(r) =P(n +1) all m-chains have the same b-length.
 
-This follows at once from the conventions upon noting that the type of an m-chain [r,n] of T'(c,a) decreases when P(c) leaves the interval P(r)P(n+ 1) and remains invariant as P(c) varies on this interval, or its complement. In particular, suppose s is an integer between r and n+ 1 inclusive. Suppose P(r) AP(n+1). Then P(s) AP(s +1) whatever
-
-the integer s. As P(c) enters an interval beginning with P(s), P(c) varying in the positive sense on T the cells Bs, and Bs, change their types to min and max, respectively.
+This follows at once from the conventions upon noting that the type of an m-chain [r,n] of T'(c,a) decreases when P(c) leaves the interval P(r)P(n+ 1) and remains invariant as P(c) varies on this interval, or its complement. In particular, suppose s is an integer between r and n+ 1 inclusive. Suppose P(r) AP(n+1). Then P(s) AP(s +1) whatever the integer s. As P(c) enters an interval beginning with P(s), P(c) varying in the positive sense on T the cells Bs, and Bs, change their types to min and max, respectively.
 
 We define the alternate interval PQ, P ~Q, of T as the segment of T which begins with P and ends with Q, taking T in its positive sense, and including Q but not P. When P= Q, the alternate interval PQ shall be the whole of T. The proof of the following lemma is analogous to that of Lemma 4, 1.
 
@@ -833,9 +827,7 @@ re
 
 (1
 
-As
-
-the chain recurrency function p(n, y) is completely determined by the function E[l(n + 1,7), 7]. 'We shall show that the latter function bears a simple relation to the denominators Dy of the successive convergents of the continued fraction representing y.
+As the chain recurrency function p(n, y) is completely determined by the function E[l(n + 1,7), 7]. 'We shall show that the latter function bears a simple relation to the denominators Dy of the successive convergents of the continued fraction representing y.
 
 According to its definition 1(n,#), n = 1, & irrational, is the length of the shortest of the intervals of I determined by the points
 
@@ -876,13 +868,11 @@ be the development of « as a continued fraction (cf. Perron, p. 39). The intege
 (10.1) 
 $$\begin{cases} A_{-1} = 1, & A_0 = b_0, & A_v = b_v A_{v-1} + A_{v-2}, \\ B_{-1} = 0, & B_0 = 1, & B_v = b_v B_{v-1} + B_{v-2}, \end{cases} \quad (v \ge 1)$$
 
-As is well known, the integers Ay and By are relatively prime and
+As is well known, the integers Ay and By are relatively prime and cl in
 
 |
 
 |
-
-cl in
 
 $$(10.2) 1 = B_0 \le B_1 < B_2 < \cdots.$$
 
@@ -944,11 +934,9 @@ We turn to the proof of (10.5)'. It follows from Lemma 10. 1 that
 
 $$l(B_{\nu}, \alpha) = |M_{\nu-1}| = l(B_{\nu-1} + 1, \alpha)$$
 
-so that there is no point of the set
+so that there is no point of the set e
 
 |
-
-e
 
 (10.7) 
 $$P(1), P(2), \cdots, P(B_{\nu}-1)$$
@@ -1264,9 +1252,7 @@ $$\frac{R(n,\alpha)}{n} > 1 + \alpha = \frac{3 + \sqrt{5}}{2}.$$
 
 The proof of the theorem is complete.
 
-It is clear that R(n, «) becomes infinite with n. For an irrational value
-
-of « it follows from SD, p. 830, that R(n,«) = 2n without exception. The following theorem is concerned with a more precise description of the manner in which R(n,«) becomes infinite with n. It is natural in analysis of this character to be concerned with R(n,«) for "almost all values" of a rather than with the function R(n, «) for individual values of «.
+It is clear that R(n, «) becomes infinite with n. For an irrational value of « it follows from SD, p. 830, that R(n,«) = 2n without exception. The following theorem is concerned with a more precise description of the manner in which R(n,«) becomes infinite with n. It is natural in analysis of this character to be concerned with R(n,«) for "almost all values" of a rather than with the function R(n, «) for individual values of «.
 
 Let ¢(x) be a function which is positive and non-decreasing for «= 0 and such that lim ¢(r) =+ o.
 

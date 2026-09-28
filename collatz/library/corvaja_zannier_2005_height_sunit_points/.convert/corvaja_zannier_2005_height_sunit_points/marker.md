@@ -261,9 +261,7 @@ $$\sum_{\mu \in M_K} \log^- \max\{|u - 1|_{\mu}, |v - 1|_{\mu}\} < -\epsilon \cd
 
 are contained in finitely many 1-dimensional subgroups of  $\mathbf{G}_m^2$  which can be effectively determined. Namely they are defined by an equation of the form  $u^p = v^q$  for coprime integers p, q with  $\max\{|p|, |q|\} \le \epsilon^{-1}$ .
 
-Proof of Proposition 2. Let us suppose that  $(u_i, v_i)$  is an infinite sequence in  $(\mathcal{O}_S^{\times})^2$  verifying the above inequality (2.8). We shall prove the existence of finitely many pairs  $(p, q) \in \mathbb{Z}^2 \setminus \{(0, 0)\}$  such that for all but finitely many indices,  $u_i$  and  $v_i$  verifie one dependence relation of the form  $u^p v^q = 1$  (in particular for
-
-all but finitely many indices, u<sup>i</sup> , v<sup>i</sup> are multiplicatively dependent). We shall later show how to bound the size of p and q. In the sequel, we will drop the index i for convenience of notation.
+Proof of Proposition 2. Let us suppose that  $(u_i, v_i)$  is an infinite sequence in  $(\mathcal{O}_S^{\times})^2$  verifying the above inequality (2.8). We shall prove the existence of finitely many pairs  $(p, q) \in \mathbb{Z}^2 \setminus \{(0, 0)\}$  such that for all but finitely many indices,  $u_i$  and  $v_i$  verifie one dependence relation of the form  $u^p v^q = 1$  (in particular for all but finitely many indices, u<sup>i</sup> , v<sup>i</sup> are multiplicatively dependent). We shall later show how to bound the size of p and q. In the sequel, we will drop the index i for convenience of notation.
 
 First of all, notice that by Ridout's theorem (the case N = 2 of the above Subspace Theorem) for all but finitely many (u, v) ∈ Γ we have
 

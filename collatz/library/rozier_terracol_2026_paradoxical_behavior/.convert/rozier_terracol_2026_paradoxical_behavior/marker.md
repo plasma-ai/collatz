@@ -18,9 +18,7 @@ gives rise to a sequence  $n, T(n), T^2(n), \ldots$  which invariably reaches th
 $$T^{j}(n) = \frac{3^{q}}{2^{j}} n + E_{j}(n)$$
  (2)
 
-where the fraction  $\frac{3^q}{2^j}$  is called the *coefficient*, hereafter noted  $C_j(n)$ . The rational number  $E_j(n)$ , called the *remainder* in [23], can be considered as an error term that accounts for all the increments occurring at every odd iterate. This term only depends
-
-on the parities of the successive iterates, namely, the parity vector of n. We omit the general expression of  $E_j(n)$  as it already appears in many papers [8, 11, 22, 23] and is superfluous in our study. When trying to predict whether  $T^j(n)$  exceeds the first term n of the sequence, it is often convenient to focus on  $C_j(n)$  and to neglect the contribution of  $E_j(n)$ , which seems reasonable for large n (see, e.g., [22, p7]). Hence, comparing the ratio  $\frac{q}{j}$  to the threshold value  $\frac{\log 2}{\log 3}$  is usually considered as a fairly reliable criterion in this regard [23].
+where the fraction  $\frac{3^q}{2^j}$  is called the *coefficient*, hereafter noted  $C_j(n)$ . The rational number  $E_j(n)$ , called the *remainder* in [23], can be considered as an error term that accounts for all the increments occurring at every odd iterate. This term only depends on the parities of the successive iterates, namely, the parity vector of n. We omit the general expression of  $E_j(n)$  as it already appears in many papers [8, 11, 22, 23] and is superfluous in our study. When trying to predict whether  $T^j(n)$  exceeds the first term n of the sequence, it is often convenient to focus on  $C_j(n)$  and to neglect the contribution of  $E_j(n)$ , which seems reasonable for large n (see, e.g., [22, p7]). Hence, comparing the ratio  $\frac{q}{j}$  to the threshold value  $\frac{\log 2}{\log 3}$  is usually considered as a fairly reliable criterion in this regard [23].
 
 The aim of our investigations will be to determine to what extent the coefficient  $C_j(n)$  controls whether the sequence grows or declines with respect to the first term. Since  $E_j(n) \geq 0$ , it is obvious that  $T^j(n) \geq n$  as soon as  $C_j(n) \geq 1$ . However, the converse does not hold. If we omit the trivial cases linked to the cycle (1,2), the most simple example is the sequence of 8 iterations
 
@@ -176,9 +174,7 @@ Much work remains to be done to better specify the distribution of the remainder
 
 In this section, and throughout the paper, it is important to make clear that finite sequences that differ in their first term or length are considered as distinct, no matter how many terms they have in common.
 
-As is easily seen, a counterexample to the Collatz conjecture is either a nontrivial cycle or a sequence diverging to infinity. The first case is obviously a paradoxical
-
-sequence whose first and last terms coincide. In fact, both cases lead to paradoxical sequences, as is demonstrated by the next theorem. Our proof makes use of a lemma which directly follows from the well-developed theory of continued fractions and is closely related to Dirichlet's approximation theorem.
+As is easily seen, a counterexample to the Collatz conjecture is either a nontrivial cycle or a sequence diverging to infinity. The first case is obviously a paradoxical sequence whose first and last terms coincide. In fact, both cases lead to paradoxical sequences, as is demonstrated by the next theorem. Our proof makes use of a lemma which directly follows from the well-developed theory of continued fractions and is closely related to Dirichlet's approximation theorem.
 
 **Lemma 3.1.** For every  $\varepsilon > 0$ , there are infinitely many pairs (a,b) of positive integers such that
 
@@ -357,9 +353,7 @@ $$q = \left\lfloor \frac{\log 2}{\log 3} j \right\rfloor$$
 
 always holds.
 
-A closer look at the iterates reveals that all sequences in Table 1 contain either the value 11 when j=8, or the value 103 otherwise. Consequently, most of them overlap. There are 138 occurrences of a sequence  $\Omega_j(n)$  starting and ending at even integers like  $\Omega_8(18) = (18, 9, 14, 7, 11, 17, 26, 13, 20)$ , in which case  $\Omega_j(\frac{n}{2})$  is also paradoxical and shares j terms with  $\Omega_j(n)$ . It can even happen that several paradoxical sequences
-
-start from the same integer. For example, the Collatz sequences starting at 859 are paradoxical after 46, 65 and 73 iterations, reaching the integers 890, 911 and 866 in that order. As a result, there are only 550 distinct integers n initiating the sequences in Table 1. Moreover, it is striking that near-cycles (i.e., sequences of the form Ω<sup>j</sup> (n) with T j (n) = n+ 1) occur 20 times in Table 1, suggesting that there may be a sort of self-avoiding property in Collatz sequences before reaching the value 1 (see Appendix B for further insights on near-cycles) .
+A closer look at the iterates reveals that all sequences in Table 1 contain either the value 11 when j=8, or the value 103 otherwise. Consequently, most of them overlap. There are 138 occurrences of a sequence  $\Omega_j(n)$  starting and ending at even integers like  $\Omega_8(18) = (18, 9, 14, 7, 11, 17, 26, 13, 20)$ , in which case  $\Omega_j(\frac{n}{2})$  is also paradoxical and shares j terms with  $\Omega_j(n)$ . It can even happen that several paradoxical sequences start from the same integer. For example, the Collatz sequences starting at 859 are paradoxical after 46, 65 and 73 iterations, reaching the integers 890, 911 and 866 in that order. As a result, there are only 550 distinct integers n initiating the sequences in Table 1. Moreover, it is striking that near-cycles (i.e., sequences of the form Ω<sup>j</sup> (n) with T j (n) = n+ 1) occur 20 times in Table 1, suggesting that there may be a sort of self-avoiding property in Collatz sequences before reaching the value 1 (see Appendix B for further insights on near-cycles) .
 
 Next, one might ask whether the results in Table 1 are still exhaustive without the condition n ≤ 10<sup>9</sup> . To address this question, the numerical data provided independently by Oliveira e Silva [16] and Roosendaal [18] will prove to be helpful. Two particular metrics will be considered, namely the delay and the maximum excursion, both related to the dynamics of Collatz sequences. Note that various terms are in use to refer to them<sup>2</sup> .
 

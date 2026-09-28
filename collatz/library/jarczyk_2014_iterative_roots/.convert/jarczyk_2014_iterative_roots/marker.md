@@ -210,9 +210,7 @@ Fact 2.1. Every continuous iterative root of a piecewise monotonic [strictly mon
 
 The paper [5] by A. Blokh, E. Coven, M. Misiurewicz and Zb. Nitecki is classical in the theory of iterative roots of piecewise monotonic functions. Here, however, we deal mainly with papers studying piecewise monotonic functions with respect to their nonmonotonicity heights.
 
-If H(F) = 0 then F is strictly monotonic. In 1961, in the paper [17], Marek Kuczma gave a complete description of iterative roots in such a case (see also [18], [58] and [19]). Roughly speaking he found that:
-
-if F is strictly increasing, then
+If H(F) = 0 then F is strictly monotonic. In 1961, in the paper [17], Marek Kuczma gave a complete description of iterative roots in such a case (see also [18], [58] and [19]). Roughly speaking he found that: if F is strictly increasing, then
 
 - it has continuous strictly increasing roots of an arbitrary order,
 - it has no decreasing roots of any odd order,
@@ -244,9 +242,7 @@ where a < t<sup>1</sup> < . . . < t<sup>r</sup> < b.
 
 The following lemma shows that if F ∈ PM(a, b) has a root f ∈ PM(a, b) of order r, then f has a very special form.
 
-Lemma 2.2. Let F ∈ PM(a, b) with H(F) ≥ 2. If f ∈ PM(a, b) is an iterative root of order r = #S(F) of F, then f has exactly one turning point. Moreover, one of the following possibilities holds: T1. either S(f) = {t1}, the function f reaches the minimum value at t<sup>1</sup> and f(t1) < t1,
-
-or S(f) = {tr}, the function f reaches the maximum value at t<sup>r</sup> and f(tr) < tr. T2. either S(f) = {t1}, the function f reaches the maximum value at t<sup>1</sup> and f(t1) > t1,
+Lemma 2.2. Let F ∈ PM(a, b) with H(F) ≥ 2. If f ∈ PM(a, b) is an iterative root of order r = #S(F) of F, then f has exactly one turning point. Moreover, one of the following possibilities holds: T1. either S(f) = {t1}, the function f reaches the minimum value at t<sup>1</sup> and f(t1) < t1, or S(f) = {tr}, the function f reaches the maximum value at t<sup>r</sup> and f(tr) < tr. T2. either S(f) = {t1}, the function f reaches the maximum value at t<sup>1</sup> and f(t1) > t1,
 
 or S(f) = {tr}, the function f reaches the minimum value at t<sup>r</sup> and f(tr) < tr.
 

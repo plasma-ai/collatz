@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T08:29:05.853484Z",
-  "run": "2026-09-28T08:07:08.733381Z",
+  "timestamp": "2026-09-28T09:37:36.561979Z",
+  "run": "2026-09-28T09:11:05.917529Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "48b340f120e652591cf4dcd694a0352b058ad90342bc149a11b67e27af2fb842",
@@ -45,13 +45,13 @@
       "tokens": 6006
     },
     "marker": {
-      "timestamp": "2026-09-23T11:18:04.481921Z",
-      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "timestamp": "2026-09-28T09:37:36.561979Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1 rendering=1",
       "status": "ok",
-      "seconds": 116.854,
+      "seconds": 117.785,
       "pages": 17,
       "chars": 29356,
-      "sha256": "32a22b2c1ef800472ea88ed8273cac8788d2b1201c6f54df9bd43ab27d8c4a0c",
+      "sha256": "26d15f52fce335fa6302f29dc2ff80000c1b88396a0991640f4a9914400dc0a2",
       "notes": null,
       "similarity": 0.7685878735314988,
       "tokens": 5998

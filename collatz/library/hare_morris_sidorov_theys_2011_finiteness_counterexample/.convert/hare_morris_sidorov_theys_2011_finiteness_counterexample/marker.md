@@ -57,7 +57,7 @@ which is rigorously accurate to all decimal places shown.
 
 We shall now briefly describe the technical results which underlie the proof of Theorem 1.1. For each  $\alpha \in [0,1]$  let us write  $A_0^{(\alpha)} := A_0$  and  $A_1^{(\alpha)} := \alpha A_1$  so that  $\mathsf{A}_\alpha = \left\{A_0^{(\alpha)}, A_1^{(\alpha)}\right\}$ . The principal technical question which is addressed in this paper is the following: if we are given that for some finite sequence of values  $u_1, \ldots, u_n \in \{0,1\}$ , the matrix
 
-$$A_{u_n}^{(\alpha)} A_{u_{n-1}}^{(\alpha)} \cdots A_{u_2}^{(\alpha)} A_{u_1}^{(\alpha)}$$
+$$(1.2) A_{u_n}^{(\alpha)} A_{u_{n-1}}^{(\alpha)} \cdots A_{u_2}^{(\alpha)} A_{u_1}^{(\alpha)}$$
 
 is "large" in some suitable sense – for example, if its spectral radius is close to the value  $\varrho(A_{\alpha})^n$  - then what may we deduce about the combinatorial structure of the sequence of values  $u_i$ , and how does this answer change as the parameter  $\alpha$  is varied? A key technical step in the proof of Theorem 1.1, therefore, is to show that the magnitude of the product (1.2) is maximised when the sequence  $u_1, u_2, \ldots, u_n$  is a balanced word. This result depends in a rather essential manner on
 
@@ -115,7 +115,7 @@ $$\mathcal{A}(x, n+m) = \mathcal{A}(T^n x, m) \mathcal{A}(x, n)$$
 
 for every  $x \in \Sigma$ , n, m > 1.
 
-Our main task in proving Theorem 1.1 is to characterise those infinite words  $x \in \Sigma$  for which  $\mathcal{A}(x,n)$  grows rapidly in terms of the sets  $X_{\gamma}$ . To do this we must be able to specify what is meant by rapid growth. Let us therefore say that an infinite word  $x \in \Sigma$  is a *strongly extremal* word for  $A_{\alpha}$  if there is a constant  $\delta > 0$  such that  $\|\mathcal{A}^{(\alpha)}(x,n)\| \ge \delta\varrho(\alpha)^n$  for all  $n \ge 1$ , and weakly extremal for  $A_{\alpha}$  if  $\lim_{n\to\infty} \|\mathcal{A}^{(\alpha)}(x,n)\|^{1/n} = \varrho(\alpha)$ . It is obvious that every strongly extremal word is also weakly extremal. Note also that since all norms on  $\mathbf{M}_2(\mathbb{R})$  are equivalent, these definitions are unaffected if another norm  $\|\cdot\|$  is substituted for  $\|\cdot\|$ . We shall say that  $\mathfrak{r} \in [0,1]$  is the unique optimal 1-ratio of  $A_{\alpha}$  if for every  $x \in \Sigma$  which is weakly extremal for  $A_{\alpha}$  we have  $\varsigma(\pi_n(x)) \to \mathfrak{r}$ . Note that the existence of a unique optimal 1-ratio is a nontrivial property, and is shown in Theorem 2.3. For example, if  $A \subset \mathbf{M}_2(\mathbb{R})$  is a pair of isometries then no unique optimal 1-ratio for A exists. It is not difficult to see that if  $A_{\alpha}$  has a unique optimal 1-ratio which is irrational, then  $A_{\alpha}$  cannot satisfy the finiteness property, and it is this principle which underlies the present work as well as the work of Bousch-Mairesse [8] and Kozyakin [29].
+Our main task in proving Theorem 1.1 is to characterise those infinite words  $x \in \Sigma$  for which  $\mathcal{A}(x,n)$  grows rapidly in terms of the sets  $X_{\gamma}$ . To do this we must be able to specify what is meant by rapid growth. Let us therefore say that an infinite word  $x \in \Sigma$  is a strongly extremal word for  $A_{\alpha}$  if there is a constant  $\delta > 0$  such that  $\|\mathcal{A}^{(\alpha)}(x,n)\| \ge \delta\varrho(\alpha)^n$  for all  $n \ge 1$ , and weakly extremal for  $A_{\alpha}$  if  $\lim_{n\to\infty} \|\mathcal{A}^{(\alpha)}(x,n)\|^{1/n} = \varrho(\alpha)$ . It is obvious that every strongly extremal word is also weakly extremal. Note also that since all norms on  $\mathbf{M}_2(\mathbb{R})$  are equivalent, these definitions are unaffected if another norm  $\|\cdot\|$  is substituted for  $\|\cdot\|$ . We shall say that  $\mathfrak{r} \in [0,1]$  is the unique optimal 1-ratio of  $A_{\alpha}$  if for every  $x \in \Sigma$  which is weakly extremal for  $A_{\alpha}$  we have  $\varsigma(\pi_n(x)) \to \mathfrak{r}$ . Note that the existence of a unique optimal 1-ratio is a nontrivial property, and is shown in Theorem 2.3. For example, if  $A \subset \mathbf{M}_2(\mathbb{R})$  is a pair of isometries then no unique optimal 1-ratio for A exists. It is not difficult to see that if  $A_{\alpha}$  has a unique optimal 1-ratio which is irrational, then  $A_{\alpha}$  cannot satisfy the finiteness property, and it is this principle which underlies the present work as well as the work of Bousch-Mairesse [8] and Kozyakin [29].
 
 The principal technical result of this paper is the following theorem which allows us to relate all of the concepts defined so far in this section:
 
@@ -507,9 +507,7 @@ It follows from the discussion subsequent to the statement of Theorem 2.1 that t
 
 Finally, we define  $\hat{\mathcal{A}}: \hat{X}_{\gamma} \times \mathbb{Z} \to \mathbf{M}_{2}(\mathbb{R})$  in the following manner: given  $x = (x_{i})_{i \in \mathbb{Z}} \in \hat{X}_{\gamma}$  and  $n \geq 1$ , we define  $\hat{\mathcal{A}}(x,n) := A_{x_{n}} \cdots A_{x_{1}}, \hat{\mathcal{A}}(x,-n) := A_{x_{-(n-1)}}^{-1} A_{x_{-(n-2)}}^{-1} \cdots A_{x_{0}}^{-1} = \hat{\mathcal{A}}(\hat{T}^{-n}x,n)^{-1}$ , and  $\hat{\mathcal{A}}(x,0) = I$ . It may be directly verified that  $\hat{\mathcal{A}}$  is continuous and satisfies the following cocycle relation: for all  $x \in \hat{X}_{\gamma}$  and  $n, m \in \mathbb{Z}$ , we have  $\hat{\mathcal{A}}(x,n+m) = \hat{\mathcal{A}}(\hat{T}^{n}x,m)\hat{\mathcal{A}}(x,n)$ .
 
-Now let  $N \ge 1$  be as given by Lemma 4.1. For each  $x \in X_{\gamma}$  we have  $0^N, 1^N \not\prec x$ . Since for each  $x = (x_i)_{i \in \mathbb{Z}} \in \hat{X}_{\gamma}$  we have  $(x_i)_{i=1}^{\infty} \in X_{\gamma}$ , it follows from this that the matrix product which defines  $\hat{A}(x, N)$  is a product of mixed powers of  $A_0$  and  $A_1$ , and does not simply equal  $A_0^N$  or
-
- $A_1^N$ . A simple calculation shows that this implies that for each  $x \in \hat{X}_{\gamma}$ , all of the entries of the matrix  $\hat{\mathcal{A}}(x,N)$  are strictly positive. We may therefore apply [17, Theorem 3] to deduce that there exists a real number  $S(\gamma)$  such that  $\frac{1}{n}\log \|\hat{\mathcal{A}}(x,n)\|$  converges uniformly to  $S(\gamma)$  for  $x \in \hat{X}_{\gamma}$ . Since clearly for each  $n \geq 1$ ,
+Now let  $N \ge 1$  be as given by Lemma 4.1. For each  $x \in X_{\gamma}$  we have  $0^N, 1^N \not\prec x$ . Since for each  $x = (x_i)_{i \in \mathbb{Z}} \in \hat{X}_{\gamma}$  we have  $(x_i)_{i=1}^{\infty} \in X_{\gamma}$ , it follows from this that the matrix product which defines  $\hat{A}(x, N)$  is a product of mixed powers of  $A_0$  and  $A_1$ , and does not simply equal  $A_0^N$  or $A_1^N$ . A simple calculation shows that this implies that for each  $x \in \hat{X}_{\gamma}$ , all of the entries of the matrix  $\hat{\mathcal{A}}(x,N)$  are strictly positive. We may therefore apply [17, Theorem 3] to deduce that there exists a real number  $S(\gamma)$  such that  $\frac{1}{n}\log \|\hat{\mathcal{A}}(x,n)\|$  converges uniformly to  $S(\gamma)$  for  $x \in \hat{X}_{\gamma}$ . Since clearly for each  $n \geq 1$ ,
 
 $$\left\{\hat{\mathcal{A}}(x,n)\colon x\in\hat{X}_{\gamma}\right\}=\left\{\mathcal{A}(x,n)\colon x\in X_{\gamma}\right\},$$
 
@@ -548,9 +546,7 @@ when  $x \in X_{1/2}$ . Let us show that  $\varrho(1) = \frac{1+\sqrt{5}}{2}$ . 
 
 $$\sup \left\{ \| \mathcal{A}(x,n) \|^{1/n} \colon x \in \Sigma \right\} = \lim_{n \to \infty} \| \mathcal{A}((01)^{\infty},n) \|^{1/n} = \frac{1+\sqrt{5}}{2}.$$
 
-Suppose x has a tail different from  $(01)^{\infty}$ . Then it must contain one of the following subwords:  $w_1 = 11(01)^n 1$ ,  $w_2 = 11(01)^n 00$ ,  $w_3 = 00(10)^n 0$ ,  $w_4 = 00(10)^n 11$  with  $n \ge 0$ . In view of mirror symmetry, it suffices to deal with  $w_1$  and  $w_2$ . We will show that it is possible to replace them
-
-with subwords of  $(01)^{\infty}$ ,  $w'_1$  and  $w'_2$  respectively, in such a way that the corresponding growth exponent does not decrease.
+Suppose x has a tail different from  $(01)^{\infty}$ . Then it must contain one of the following subwords:  $w_1 = 11(01)^n 1$ ,  $w_2 = 11(01)^n 00$ ,  $w_3 = 00(10)^n 0$ ,  $w_4 = 00(10)^n 11$  with  $n \ge 0$ . In view of mirror symmetry, it suffices to deal with  $w_1$  and  $w_2$ . We will show that it is possible to replace them with subwords of  $(01)^{\infty}$ ,  $w'_1$  and  $w'_2$  respectively, in such a way that the corresponding growth exponent does not decrease.
 
 Namely, put  $w_1' = (10)^{n+1}1$  and  $w_2' = (10)^{n+2}$ . It is easy to see that for  $n \ge 1$ ,
 
@@ -607,13 +603,13 @@ Note that  $\widetilde{S}$  is well-defined since S is bounded by Lemma 6.4. We 
 
 We first shall show that  $\widetilde{S}$  is concave. Let  $\gamma_1, \gamma_2, \lambda \in [0, 1]$ , and choose sequences of rationals  $\left(\gamma_1^{(n)}\right), \left(\gamma_2^{(n)}\right)$  and  $(\lambda_n)$  belonging to (0, 1), converging respectively to  $\gamma_1, \gamma_2$  and  $\lambda$ , such that  $\lim_{n\to\infty} S\left(\gamma_i^{(n)}\right) = \widetilde{S}(\gamma_i)$  for i = 1, 2. We then have
 
-$$\widetilde{S}(\lambda \gamma_{1} + (1 - \lambda) \gamma_{2}) \geq \limsup_{n \to \infty} S\left(\lambda_{n} \gamma_{1}^{(n)} + (1 - \lambda_{n}) \gamma_{2}^{(n)}\right)$$
+$$\widetilde{S}\left(\lambda\gamma_{1}+\left(1-\lambda\right)\gamma_{2}\right) \geq \limsup_{n\to\infty} S\left(\lambda_{n}\gamma_{1}^{(n)}+\left(1-\lambda_{n}\right)\gamma_{2}^{(n)}\right)$$
 
-$$\geq \limsup_{n \to \infty} \lambda_{n} S\left(\gamma_{1}^{(n)}\right) + (1 - \lambda_{n}) S\left(\gamma_{2}^{(n)}\right)$$
+$$\geq \limsup_{n\to\infty} \lambda_{n} S\left(\gamma_{1}^{(n)}\right)+\left(1-\lambda_{n}\right) S\left(\gamma_{2}^{(n)}\right)$$
 
-$$= \lim_{n \to \infty} \lambda_{n} S\left(\gamma_{1}^{(n)}\right) + (1 - \lambda_{n}) S\left(\gamma_{2}^{(n)}\right)$$
+$$= \lim_{n\to\infty} \lambda_{n} S\left(\gamma_{1}^{(n)}\right)+\left(1-\lambda_{n}\right) S\left(\gamma_{2}^{(n)}\right)$$
 
-$$= \lambda \widetilde{S}(\gamma_{1}) + (1 - \lambda) \widetilde{S}(\gamma_{2})$$
+$$= \lambda \widetilde{S}(\gamma_{1})+\left(1-\lambda\right) \widetilde{S}(\gamma_{2})$$
 
 using Lemma 6.5, and  $\widetilde{S}$  is concave as claimed. In particular the restriction of  $\widetilde{S}$  to the interval (0,1) is continuous (see for example [43, Thm 10.3]).
 

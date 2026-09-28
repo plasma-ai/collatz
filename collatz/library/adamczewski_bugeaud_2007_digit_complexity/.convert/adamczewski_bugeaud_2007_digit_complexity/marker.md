@@ -73,9 +73,7 @@ $$\mathbf{u} = 0121221222122221222221222221222\dots$$
 
 of the morphism defined by 0 → 012, 1 → 12, 2 → 2, and set *α* = k≥1 *u*k3−k.
 
-Our method does not apply to show the transcendence of *α*. Let us mention
-
-that this *α* is known to be transcendental: this is a consequence of deep transcendence results proved in [10] and in [17], concerning the values of theta series at algebraic points.
+Our method does not apply to show the transcendence of *α*. Let us mention that this *α* is known to be transcendental: this is a consequence of deep transcendence results proved in [10] and in [17], concerning the values of theta series at algebraic points.
 
 The proofs of Theorems 1 to 4 are given in Section 5. The key point for them is a new transcendence criterion, derived from the Schmidt Subspace Theorem, and stated in Section 4. Actually, we are able to deal also, under some conditions, with non-integer bases (see Theorems 5 and 5A). Given a real number *β >* 1, we can expand in base *β* every real number *ξ* in (0*,* 1) thanks to the greedy algorithm: we then get the *β*-expansion of *ξ*, introduced by R´enyi [32]. Using Theorem 5, we easily see that the conclusions of Theorems 1 to 4 remain true with the expansion in base *b* replaced by the *β*-expansion when *β* is a Pisot or a Salem number. Recall that a Pisot (resp. Salem) number is a real algebraic integer *>* 1, whose complex conjugates lie inside the open unit disc (resp. inside the closed unit disc, with at least one of them on the unit circle). In particular, any integer *b* ≥ 2 is a Pisot number. For instance, we get the following result.
 
@@ -301,9 +299,7 @@ Note that for a Salem number  $\beta$ , it is an important open problem to decid
 
 We begin by a short proof of Theorem 2.
 
-Proof of Theorem 2. Let  $\mathbf{a} = (a_k)_{k\geq 1}$  be a non-eventually periodic automatic sequence defined on a finite alphabet  $\mathcal{A}$ . Recall that a morphism is called uniform if the images of each letter have the same length. Following Cobham [15], there exist a morphism  $\phi$  from an alphabet  $\mathcal{B} = \{1, 2, \ldots, r\}$  to the alphabet  $\mathcal{A}$  and an uniform morphism  $\sigma$  from  $\mathcal{B}$  into itself such that
-
- $\mathbf{a} = \phi(\mathbf{u})$ , where  $\mathbf{u}$  is a fixed point for  $\sigma$ . Observe first that the sequence  $\mathbf{a}$  satisfies Condition  $(*)_w$  if this is the case for  $\mathbf{u}$ . Further, by the Dirichlet Schubfachprinzip, the prefix of length r+1 of  $\mathbf{u}$  can be written under the form  $W_1uW_2uW_3$ , where u is a letter and  $W_1$ ,  $W_2$ ,  $W_3$  are (possibly empty) finite words. We check that the assumptions of Theorem 1 are satisfied by  $\mathbf{u}$  with the sequences  $(U_n)_{n\geq 1}$  and  $(V_n)_{n\geq 1}$  defined for any  $n\geq 1$  by  $U_n=\sigma^n(W_1)$  and  $V_n=\sigma^n(uW_2)$ . Indeed, since  $\sigma$  is a morphism of constant length, we get, on the one hand, that
+Proof of Theorem 2. Let  $\mathbf{a} = (a_k)_{k\geq 1}$  be a non-eventually periodic automatic sequence defined on a finite alphabet  $\mathcal{A}$ . Recall that a morphism is called uniform if the images of each letter have the same length. Following Cobham [15], there exist a morphism  $\phi$  from an alphabet  $\mathcal{B} = \{1, 2, \ldots, r\}$  to the alphabet  $\mathcal{A}$  and an uniform morphism  $\sigma$  from  $\mathcal{B}$  into itself such that $\mathbf{a} = \phi(\mathbf{u})$ , where  $\mathbf{u}$  is a fixed point for  $\sigma$ . Observe first that the sequence  $\mathbf{a}$  satisfies Condition  $(*)_w$  if this is the case for  $\mathbf{u}$ . Further, by the Dirichlet Schubfachprinzip, the prefix of length r+1 of  $\mathbf{u}$  can be written under the form  $W_1uW_2uW_3$ , where u is a letter and  $W_1$ ,  $W_2$ ,  $W_3$  are (possibly empty) finite words. We check that the assumptions of Theorem 1 are satisfied by  $\mathbf{u}$  with the sequences  $(U_n)_{n\geq 1}$  and  $(V_n)_{n\geq 1}$  defined for any  $n\geq 1$  by  $U_n=\sigma^n(W_1)$  and  $V_n=\sigma^n(uW_2)$ . Indeed, since  $\sigma$  is a morphism of constant length, we get, on the one hand, that
 
 $$\frac{|U_n|}{|V_n|} \le \frac{|W_1|}{1 + |W_2|} \le r - 1$$
 
@@ -362,9 +358,7 @@ This implies the existence of a letter a in  $\mathcal{A}$  and of a strictly in
 
 $$|\phi^{n_k}(a)| = \max\{|\phi^{n_k}(j)| : j \in \mathcal{A}\}.$$
 
-Assume from now on that A has two elements. Since the sequence  $\mathbf{a}$  is not eventually periodic there exist at least two occurrences in  $\mathbf{a}$  of the two elements
-
-of  $\mathcal{A}$ . In particular, there exist at least two occurrences of the letter a in the sequence  $\mathbf{a}$ . We can thus find two (possibly empty) finite words  $W_1$  and  $W_2$  such that  $W_1aW_2a$  is a prefix of  $\mathbf{a}$ . We check that the assumptions of Theorem 5 are satisfied by  $\mathbf{a}$  with the sequences  $(U_k)_{k\geq 1}$  and  $(V_k)_{k\geq 1}$  defined by  $U_k = \phi^{n_k}(W_1)$  and  $V_k = \phi^{n_k}(aW_2)$  for any  $k \geq 1$ . Indeed, by definition of a, we have
+Assume from now on that A has two elements. Since the sequence  $\mathbf{a}$  is not eventually periodic there exist at least two occurrences in  $\mathbf{a}$  of the two elements of  $\mathcal{A}$ . In particular, there exist at least two occurrences of the letter a in the sequence  $\mathbf{a}$ . We can thus find two (possibly empty) finite words  $W_1$  and  $W_2$  such that  $W_1aW_2a$  is a prefix of  $\mathbf{a}$ . We check that the assumptions of Theorem 5 are satisfied by  $\mathbf{a}$  with the sequences  $(U_k)_{k\geq 1}$  and  $(V_k)_{k\geq 1}$  defined by  $U_k = \phi^{n_k}(W_1)$  and  $V_k = \phi^{n_k}(aW_2)$  for any  $k \geq 1$ . Indeed, by definition of a, we have
 
 $$\frac{|U_k|}{|V_k|} \le |W_1|$$
 

@@ -249,9 +249,7 @@ $$\{\lambda \in (1/2,1) : \dim \nu_{\lambda} < 1\} \subset \overline{\{\xi \in (
 
 where  $\overline{\mathbf{Q}}$  denotes the set of algebraic numbers and  $\overline{\{\cdot\}}$  denotes closure in the standard topology of real numbers.
 
-This result suggests that understanding the dimension of Bernoulli convolutions for algebraic parameters may lead to information about the dimension also for transcendental parameters. Here we note that the only known examples of Bernoulli convolutions for  $\lambda \in (1/2,1)$  (algebraic or transcendent) of dimension less than 1 are the inverses of Pisot numbers and that the set of Pisot numbers
-
-is known to be closed [53]. If there are no further examples among the algebraic parameters, then there are no further examples at all.
+This result suggests that understanding the dimension of Bernoulli convolutions for algebraic parameters may lead to information about the dimension also for transcendental parameters. Here we note that the only known examples of Bernoulli convolutions for  $\lambda \in (1/2,1)$  (algebraic or transcendent) of dimension less than 1 are the inverses of Pisot numbers and that the set of Pisot numbers is known to be closed [53]. If there are no further examples among the algebraic parameters, then there are no further examples at all.
 
 The fact that Bernoulli convolutions have dimension less than 1 for inverses of Pisot numbers can be traced back to Garsia [24] in some form. (He proved that  $h_{\lambda} < \log \lambda^{-1}$  with the below notation.) The dimension and finer properties of Bernoulli convolutions for special algebraic parameters (for inverses of Pisot numbers in most cases) have been studied by many authors, including [1], [2], [8], [20], [28], [33], [35], [39], [40], [41], [42] and [43].
 
@@ -275,9 +273,7 @@ $$0.44 \cdot \min\{1, \log M_{\lambda}\} \le h_{\lambda} \le \min\{1, \log M_{\l
 
 We add that the upper bound is often strict. Indeed, generalizing Garsia's [23], [24] arguments, Breuillard and the author proved that  $h_{\lambda} < \log M_{\lambda}$  if  $\lambda$  has no Galois conjugates on the unit circle.
 
-Recall that Lehmer's conjecture asserts the existence of a constant c > 0 such that  $M_{\lambda} > 1 + c$  for all algebraic numbers that are not roots of unity. Combining
-
-this with Theorem [4.8,](#page-9-0) we obtain a positive constant lower bound for hλ. Then Theorem [4.7](#page-9-1) implies that dim ν<sup>λ</sup> = 1 for all algebraic λ ∈ (1 − c, 1) for some c > 0. Combining this with Corollary [4.6,](#page-8-1) we obtain the following.
+Recall that Lehmer's conjecture asserts the existence of a constant c > 0 such that  $M_{\lambda} > 1 + c$  for all algebraic numbers that are not roots of unity. Combining this with Theorem [4.8,](#page-9-0) we obtain a positive constant lower bound for hλ. Then Theorem [4.7](#page-9-1) implies that dim ν<sup>λ</sup> = 1 for all algebraic λ ∈ (1 − c, 1) for some c > 0. Combining this with Corollary [4.6,](#page-8-1) we obtain the following.
 
 Corollary 4.9 (Breuillard, Varj´u). If Lehmer's conjecture holds, then there is a positive number c > 0 such that dim ν<sup>λ</sup> = 1 for all λ ∈ (1 − c, 1).
 

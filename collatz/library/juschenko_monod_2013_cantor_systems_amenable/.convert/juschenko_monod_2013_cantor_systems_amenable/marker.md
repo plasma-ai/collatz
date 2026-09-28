@@ -298,9 +298,7 @@ The next proposition will leverage the fact that  $\mathbf{N} \triangle g(\mathb
 
 It is known that the stabiliser of a forward orbit in the topological full group of a minimal Cantor system is locally finite [GPS99]. The corresponding more general situation for the group  $W(\mathbf{Z})$  is described in the following two lemmas.
 
-A subgroup G of  $W(\mathbf{Z})$  has the *ubiquitous pattern property* if for every finite set  $F \subseteq G$  and every  $n \in \mathbf{N}$  there exists a constant k = k(n, F) such that for every  $j \in \mathbf{Z}$  there exists
-
- $t \in \mathbf{Z}$  such that  $[t-n,t+n] \subseteq [j-k,j+k]$  and such that for every  $i \in [-n,n]$  and every  $g \in F$  we have g(i) = g(i+t).
+A subgroup G of  $W(\mathbf{Z})$  has the *ubiquitous pattern property* if for every finite set  $F \subseteq G$  and every  $n \in \mathbf{N}$  there exists a constant k = k(n, F) such that for every  $j \in \mathbf{Z}$  there exists $t \in \mathbf{Z}$  such that  $[t-n,t+n] \subseteq [j-k,j+k]$  and such that for every  $i \in [-n,n]$  and every  $g \in F$  we have g(i) = g(i+t).
 
 Informally: the partial action of F on [-n, n] can be found, suitably translated, within any interval of length 2k + 1.
 
@@ -328,9 +326,7 @@ The map  $\pi_p$  is a group homomorphism and is injective if the orbit of p is 
 
 Proof. For every  $g \in [[T]]$  the sets  $C_{g,i} = \{q : g(q) = T^i q\}$  define a clopen partition  $C = \bigsqcup_{i \in \mathbb{Z}} C_{g,i}$  with all but finitely many  $C_{g,i}$  empty. Suppose that the property fails. Then there is a finite set  $F \subseteq [[T]]$ , an integer  $n \in \mathbb{N}$  and a sequence  $\{j_k\}_{k \in \mathbb{N}}$  in  $\mathbb{Z}$  such that the none of the intervals  $[j_k - k, j_k + k]$  contains any translated copy of the partial action of  $\pi_p(F)$  on [-n, n]. Rephrased in C, this means the following. For every t with  $[t - n, t + n] \subseteq [j_k - k, j_k + k]$ , there is  $g \in F$  such that the partition of [t - n, t + n] induced by intersecting the  $C_{g,i}$  with  $\{T^r p : r \in [t - n, t + n]\}$  is different from the partition that they induce on [-n, n].
 
-Consider now the set  $M_k$  of all points  $q \in C$  such that for every t with  $[t-n, t+n] \subseteq [-k, k]$  there is  $g \in F$  such that the partition of [t-n, t+n] induced by intersecting the  $C_{g,i}$  with  $\{T^rq: r \in [t-n, t+n]\}$  is different from the partition induced on [-n, n]. The set  $M_k$  is non-empty because, in view of the previous observation, it contains  $q = T^{j_k}p$ . On the other hand, the successive  $M_k$  form a decreasing sequence of closed subsets of C. Therefore, the
-
-intersection of all  $M_k$  is a non-empty closed set. It is invariant by construction, but does not contain p since  $p \notin M_k$  as soon as  $k \ge n$ . This contradicts the minimality.
+Consider now the set  $M_k$  of all points  $q \in C$  such that for every t with  $[t-n, t+n] \subseteq [-k, k]$  there is  $g \in F$  such that the partition of [t-n, t+n] induced by intersecting the  $C_{g,i}$  with  $\{T^rq: r \in [t-n, t+n]\}$  is different from the partition induced on [-n, n]. The set  $M_k$  is non-empty because, in view of the previous observation, it contains  $q = T^{j_k}p$ . On the other hand, the successive  $M_k$  form a decreasing sequence of closed subsets of C. Therefore, the intersection of all  $M_k$  is a non-empty closed set. It is invariant by construction, but does not contain p since  $p \notin M_k$  as soon as  $k \ge n$ . This contradicts the minimality.
 
 Proof of Theorem A. By Lemma 4.2, the (injective image of the) topological full group [[T]] has the ubiquitous pattern property. Therefore, Lemma 4.1 shows that the stabiliser of  $E\triangle \mathbf{N}$  in G is amenable for every  $E \in \mathscr{P}_{\mathbf{f}}(\mathbf{Z})$ . Now Proposition 3.3 shows that [[T]] is amenable.  $\square$ 
 

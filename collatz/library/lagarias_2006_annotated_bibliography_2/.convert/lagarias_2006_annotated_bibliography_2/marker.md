@@ -159,9 +159,7 @@ This extends the analysis of Misiurewicz and Rodrigues (2005) to semigroups gene
 
 16. Konstantin Borovkov and Dietmar Pfeifer (2000), Estimates for the Syracuse problem via a probabilistic model, Theory of Probability and its Applications 45, No. 2 (2000), 300–310. (MR 1 967 765).
 
-This paper studies a multiplicative random walk imitating the 3x+1 iteration. Let  $X_0$  be given and set  $Y_j = X_0 X_1 \cdots X_j$  where each  $X_i$  for  $i \geq 1$  are i.i.d. random variables assuming the value  $\frac{1}{2}$  or  $\frac{3}{2}$  with probability  $\frac{1}{2}$  each. Let  $\sigma_{\infty}(X_0, \omega)$  be a random variable equal to the smallest J such that  $Y_j < 1$ . Then  $E[\sigma_{\infty}(X_0, \omega)] = (\frac{1}{2} \log \frac{4}{3})^{-1} \log X_0$  and
-
-the normalized variable
+This paper studies a multiplicative random walk imitating the 3x+1 iteration. Let  $X_0$  be given and set  $Y_j = X_0 X_1 \cdots X_j$  where each  $X_i$  for  $i \geq 1$  are i.i.d. random variables assuming the value  $\frac{1}{2}$  or  $\frac{3}{2}$  with probability  $\frac{1}{2}$  each. Let  $\sigma_{\infty}(X_0, \omega)$  be a random variable equal to the smallest J such that  $Y_j < 1$ . Then  $E[\sigma_{\infty}(X_0, \omega)] = (\frac{1}{2} \log \frac{4}{3})^{-1} \log X_0$  and the normalized variable
 
 $$\hat{\sigma}_{\infty}(X_0, \omega) = \frac{\sigma_{\infty}(X_0, \omega) - c_1 \log X_0}{c_2 (\log X_0)^{1/2}}$$
 
@@ -183,9 +181,7 @@ The gap is, suppose  $N_0$  is the starting value, and that  $N_k$  is the k-th 
 
 $$N_0 = A_k + T_k 2^{E_k}, \qquad N_k = B_k + T_k 3^k.$$
 
-Here  $T_k$  depends on k and may be positive or negative. The author then argues by contradiction, asserting in Section 2 the claim that the minimal counterexample  $N_0$ 
-
-must have  $2^{E_k} < 3^k$  for all  $k \ge 1$ , which would imply that the sequence of iterates of  $N_0$  diverges. The argument justifying this claim has a gap, it supposes  $2^{E_k} > 3^k$ , and asserts the contradiction that  $N_k < N_0$ . But  $N_k \ge N_0$  may hold if  $T_k$  is sufficiently negative, and in fact for every starting value  $n_0 \ge 1$  the values  $T_k \to -\infty$  as  $k \to \infty$ . This can be seen from the equation (11) saying that  $n_0 = A_k S_k + T_k 2^{N_k}$ , noting that  $n_0$  is fixed,  $S_k \to \infty$  by its recurrence  $S_{k+1} = 3S_k + 2^{E_k}$  and  $A_k \ge 1$ . (The author's argument as given would prove the cycle starting at 1 does not exist.)
+Here  $T_k$  depends on k and may be positive or negative. The author then argues by contradiction, asserting in Section 2 the claim that the minimal counterexample  $N_0$ must have  $2^{E_k} < 3^k$  for all  $k \ge 1$ , which would imply that the sequence of iterates of  $N_0$  diverges. The argument justifying this claim has a gap, it supposes  $2^{E_k} > 3^k$ , and asserts the contradiction that  $N_k < N_0$ . But  $N_k \ge N_0$  may hold if  $T_k$  is sufficiently negative, and in fact for every starting value  $n_0 \ge 1$  the values  $T_k \to -\infty$  as  $k \to \infty$ . This can be seen from the equation (11) saying that  $n_0 = A_k S_k + T_k 2^{N_k}$ , noting that  $n_0$  is fixed,  $S_k \to \infty$  by its recurrence  $S_{k+1} = 3S_k + 2^{E_k}$  and  $A_k \ge 1$ . (The author's argument as given would prove the cycle starting at 1 does not exist.)
 
 20. Charles C. Cadogan (2000), The 3x+1 problem: towards a solution, Caribbean J. Math. Comput. Sci. **10** (2000), paper 2, 11pp. (MR 2005g:11032)
 
@@ -229,9 +225,7 @@ The author presents some computer plots of values  $T(y_{n-1}, y_n) = (y_n, y_{n
 
 26. Lisbeth De Mol (2008), Tag Systems and Collatz-like functions, Theoretical Computer Science **390** (2008), 92–101.
 
-A Post tag stystem  $\mathcal{T}$  with alphabet size  $\mu$  and shift  $\nu$  consists of an alphabet  $\mathcal{A} = \{a_1, a_2, \dots, a_{\mu}\}$  and rules  $a_i \mapsto E_i$ , where  $E_i$  is a finite word with symbols drawn from this alphabet. Given an input word w with leftmost symbol  $a_i$ , the tag system
-
-iteration produces an output word w' which chops off the  $\nu$  leftmost symbols and tags on to the right end of w the word  $E_i$ , thus the new word w' has length  $|w'| = |w| + |E_i| - \nu$ . Given an initial word  $w_0$ , the tag system produces subsequent words  $w_1, w_2, \ldots$  It is said to halt at step n if  $w_n$  is the empty word. The halting problem for a tag system  $\mathcal{T}$  is to determine for each possible input word  $w_0$  whether or not the tag system eventually halts on that input. The reachability problem for  $\mathcal{T}$  is, given a word x, to determine for each input  $w_0$  whether or not the word x is eventually reached under repeated iteration. Let  $TS(\mu, \nu)$  denote the collection of all Tag systems with parameters  $(\mu, \nu)$ . In 1921 Emil Post showed the halting and reachability problems are decidable for all tag systems in TS(2,2); his proofs were not published. He could not resolve the case of TS(2,3). In 1961 Minsky showed that the halting problem, and hence the reachability problem are undecidable for tag systems in general. It was later shown that a universal Turing machine is encodable as a tag system in TS(576,2), so both the halting and reachability problems are unsolvable in this class.
+A Post tag stystem  $\mathcal{T}$  with alphabet size  $\mu$  and shift  $\nu$  consists of an alphabet  $\mathcal{A} = \{a_1, a_2, \dots, a_{\mu}\}$  and rules  $a_i \mapsto E_i$ , where  $E_i$  is a finite word with symbols drawn from this alphabet. Given an input word w with leftmost symbol  $a_i$ , the tag system iteration produces an output word w' which chops off the  $\nu$  leftmost symbols and tags on to the right end of w the word  $E_i$ , thus the new word w' has length  $|w'| = |w| + |E_i| - \nu$ . Given an initial word  $w_0$ , the tag system produces subsequent words  $w_1, w_2, \ldots$  It is said to halt at step n if  $w_n$  is the empty word. The halting problem for a tag system  $\mathcal{T}$  is to determine for each possible input word  $w_0$  whether or not the tag system eventually halts on that input. The reachability problem for  $\mathcal{T}$  is, given a word x, to determine for each input  $w_0$  whether or not the word x is eventually reached under repeated iteration. Let  $TS(\mu, \nu)$  denote the collection of all Tag systems with parameters  $(\mu, \nu)$ . In 1921 Emil Post showed the halting and reachability problems are decidable for all tag systems in TS(2,2); his proofs were not published. He could not resolve the case of TS(2,3). In 1961 Minsky showed that the halting problem, and hence the reachability problem are undecidable for tag systems in general. It was later shown that a universal Turing machine is encodable as a tag system in TS(576,2), so both the halting and reachability problems are unsolvable in this class.
 
 In this paper the author shows the 3x+1 problem is encodable as a reachability problem in TS(3,2). The tag system takes  $\mathcal{A} = \{a,b,c\}$  with rules  $a \mapsto bc$ ,  $b \mapsto a$ ,  $c \mapsto aaa$ . The reachability question concerns reaching x = a, Starting from  $w_0 = a^n$  (word repeating the letter a n times) the next word that is a power of a that the tag system reaches is  $a^{T(n)}$ , where T(n) is the 3x+1 function. To answer this reachability problem for all iterates requires solving the 3x+1 problem. It follows that in should be a difficult problem to find a decision procedure for the reachability problem on the class TS(3,2). The author also shows that the iteration of a generalized Collatz function which is affine on congruence classes (mod d) is encodable in a tag system in some  $TS(\mu, d)$  with  $\mu \leq 2d+3$ .
 
@@ -249,9 +243,7 @@ This paper solves the problem raised by Queneau (1963) on allowable spiral rhyme
 
 $$\sigma_n(x) := \left\{ \begin{array}{ccc} \frac{x}{2} & \text{if } x \text{ is even} \\ \\ \frac{2n+1-x}{2} & \text{if } x \text{ is odd} \end{array} \right.$$
 
-on the domain  $\{1, 2, ..., n\}$ . This function gives a permutation in the symmetric group  $S_n$  of this domain, which is called by the author a *quenine*. We also recall the inverse
-
-permutation  $\delta_{2,n}(x) = \sigma_n^{-1}(x)$  given by
+on the domain  $\{1, 2, ..., n\}$ . This function gives a permutation in the symmetric group  $S_n$  of this domain, which is called by the author a *quenine*. We also recall the inverse permutation  $\delta_{2,n}(x) = \sigma_n^{-1}(x)$  given by
 
 $$\delta_{2,n}(x) := \begin{cases} 2x & \text{if } 1 \le x \le \frac{n}{2} \\ 2n + 1 - 2x & \text{if } \frac{n}{2} < x \le n. \end{cases}$$
 
@@ -273,9 +265,7 @@ This pattern is named after Georges Perec, an Oulipo member, cf. Queneau (1963).
 
 29. Jeffrey P. Dumont and Clifford A. Reiter (2001), Visualizing Generalized 3x+1 Function Dynamics, Computers and Graphics 25 (2001), 883–898.
 
-This paper describes numerical and graphical experiments iterating generalizations of the 3x + 1 function. It plots basins of attraction and false color pictures of escape times for various generalizations of the 3x + 1 function to the real line, as in Chamberland (1996), and to the complex plane, as in Letherman, Schleicher and Wood (1999). It
-
-introduces a new generalization to the complex plane, the winding 3x+1 function,
+This paper describes numerical and graphical experiments iterating generalizations of the 3x + 1 function. It plots basins of attraction and false color pictures of escape times for various generalizations of the 3x + 1 function to the real line, as in Chamberland (1996), and to the complex plane, as in Letherman, Schleicher and Wood (1999). It introduces a new generalization to the complex plane, the winding 3x+1 function,
 
 $$W(z) := \frac{1}{2} \left( 3^{mod_2(z)} z + mod_2(z) \right),$$
 
@@ -551,9 +541,7 @@ This paper studies the 3x + 1 conjugacy map  $\Phi : \mathbb{Z}_2 \to \mathbb{Z}
 
 68. Florian Luca (2005), On the nontrivial cycles in Collatz's problem, SUT Journal of Mathematics 41 (2005), no. 1, 31–41 (MR 2006e:11034).
 
-This paper establishes conditions on non-trivial cycles on the positive integers of the 3x+1 function. Let n denote the cycle length, and let  $\{x_1, ..., x_k\}$  denote the set of odd integers that appear in such a cycle, so that  $1 \leq k < n$ , and let  $l_j$  denote the number of iterates between  $x_i$  and  $x_{i+1}$ , so that  $x_{i+1} = \frac{3x_i+1}{2^{l_i}}$ , and  $n = \sum_{i=1}^k l_i$ . Let  $1 \leq J \leq k$  denote the number of blocks of consecutive  $l_j$  taking the same value, say  $L_j$ , with the block length  $N_j$  for  $1 \leq j \leq J$ , so that  $l_i = l_{i+1} = ... = l_{i+N_j-1} = L_j$  with  $l_{i-1} \neq L_j, l_{i+N_j} \neq L_j$ . Then  $L_1N_1 + ... + L_jN_j = n$ . Call an ascent a value  $L_j = 1$ , i.e. a consecutive string of increasing values  $x_i < x_{i+1} < ... < x_{i+N_j-1}$  with  $x_{i-1} > x_i$  and  $x_{i+N_j} < x_{i+N_j-1}$ . The author's main result (Theorem 1) states that there is an absolute
-
-constant  $C_1$  such that there are at least  $C_1 \log n$  ascents in any cycle. In particular for any fixed c, there are only finitely many nontrivial cycles of positive integers having at most c ascents. This result improves on that of Mimuro (2001). The proof uses transcendence results coming from linear forms in logarithms.
+This paper establishes conditions on non-trivial cycles on the positive integers of the 3x+1 function. Let n denote the cycle length, and let  $\{x_1, ..., x_k\}$  denote the set of odd integers that appear in such a cycle, so that  $1 \leq k < n$ , and let  $l_j$  denote the number of iterates between  $x_i$  and  $x_{i+1}$ , so that  $x_{i+1} = \frac{3x_i+1}{2^{l_i}}$ , and  $n = \sum_{i=1}^k l_i$ . Let  $1 \leq J \leq k$  denote the number of blocks of consecutive  $l_j$  taking the same value, say  $L_j$ , with the block length  $N_j$  for  $1 \leq j \leq J$ , so that  $l_i = l_{i+1} = ... = l_{i+N_j-1} = L_j$  with  $l_{i-1} \neq L_j, l_{i+N_j} \neq L_j$ . Then  $L_1N_1 + ... + L_jN_j = n$ . Call an ascent a value  $L_j = 1$ , i.e. a consecutive string of increasing values  $x_i < x_{i+1} < ... < x_{i+N_j-1}$  with  $x_{i-1} > x_i$  and  $x_{i+N_j} < x_{i+N_j-1}$ . The author's main result (Theorem 1) states that there is an absolute constant  $C_1$  such that there are at least  $C_1 \log n$  ascents in any cycle. In particular for any fixed c, there are only finitely many nontrivial cycles of positive integers having at most c ascents. This result improves on that of Mimuro (2001). The proof uses transcendence results coming from linear forms in logarithms.
 
 This result complements a result of Brox(2000), who showed that there are only finitely many integer cycles having at most  $2 \log k$  descents, where a descent is a value i such that  $x_{i+1} < x_i$ .
 
@@ -571,9 +559,7 @@ This paper discusses the behavior of 3x + 1-like mappings and surveys many examp
 
 $$U(x) = \begin{cases} 7x + 3 & \text{if } x \equiv 0 \pmod{3} \\ \frac{7x + 2}{3} & \text{if } x \equiv 1 \pmod{3} \\ \frac{x - 2}{3} & \text{if } x \equiv 2 \pmod{3} \end{cases}.$$
 
-Almost all trajectories contain an element  $n \equiv 0 \pmod{3}$  and once a trajectory enters the set  $\{n : n \equiv 0 \pmod{3}\}$  it stays there. Matthews offers \$100 to show that if a trajectory has all iterates  $U^{(k)}(x) \equiv \pm 1 \pmod{3}$  then it must eventually enter one of the cycles  $\{1, -1\}$  or  $\{-2, -4, -2\}$ . The paper also considers some maps on the rings of
-
-integers of an algebraic number field, for example  $U: \mathbb{Z}[\sqrt{2}] \to \mathbb{Z}[\sqrt{2}]$  given by
+Almost all trajectories contain an element  $n \equiv 0 \pmod{3}$  and once a trajectory enters the set  $\{n : n \equiv 0 \pmod{3}\}$  it stays there. Matthews offers \$100 to show that if a trajectory has all iterates  $U^{(k)}(x) \equiv \pm 1 \pmod{3}$  then it must eventually enter one of the cycles  $\{1, -1\}$  or  $\{-2, -4, -2\}$ . The paper also considers some maps on the rings of integers of an algebraic number field, for example  $U: \mathbb{Z}[\sqrt{2}] \to \mathbb{Z}[\sqrt{2}]$  given by
 
 $$U(\alpha) = \begin{cases} \frac{(1-\sqrt{2})\alpha}{\sqrt{2}} & \text{if } \alpha \equiv 0 \pmod{(\sqrt{2})}, \\ \frac{3\alpha+1}{\sqrt{2}} & \text{if } \alpha \equiv 1 \pmod{(\sqrt{2})}. \end{cases}$$
 
@@ -611,9 +597,7 @@ The paper also constructs machines in small Turing classes that achieve new reco
 
 74. Tomoaki Mimuro (2001), On certain simple cycles of the Collatz conjecture, SUT Journal of Mathematics, 37, No. 2 (2001), 79–89. (MR 2002j:11018).
 
-The paper shows there are only finitely many positive integer cycles of the 3x+1 function whose symbol sequence has the form  $1^i \ (10^j)^k$ , where i,j,k vary over nonnegative integers. (The symbol sequence is read left to right.) This result includes the trivial cycle starting from n=1, whose symbol sequence is (10), where (i,j,k)=(0,1,1). Suppose that the periodic orbit has period p=i+k(j+1) terms, of which d=i+k are odd. The author shows by elementary arguments that there are no integer orbits of the above type with  $\frac{3}{4} > \frac{3^d}{2^p}$ , and the trivial cycle is the unique solution with  $\frac{3}{4} = \frac{3^d}{2^p}$ . Using bounds from transcendence theory (linear forms in logarithms) he shows that there are finitely many values of (i,j,k) giving an integer orbit with  $1 > \frac{3^d}{2^p} > \frac{3}{4}$ , with an effective
-
-bound on their size. Any orbit on the positive integers necessarily has  $1 > \frac{3^d}{2^p}$ , so the result follows.
+The paper shows there are only finitely many positive integer cycles of the 3x+1 function whose symbol sequence has the form  $1^i \ (10^j)^k$ , where i,j,k vary over nonnegative integers. (The symbol sequence is read left to right.) This result includes the trivial cycle starting from n=1, whose symbol sequence is (10), where (i,j,k)=(0,1,1). Suppose that the periodic orbit has period p=i+k(j+1) terms, of which d=i+k are odd. The author shows by elementary arguments that there are no integer orbits of the above type with  $\frac{3}{4} > \frac{3^d}{2^p}$ , and the trivial cycle is the unique solution with  $\frac{3}{4} = \frac{3^d}{2^p}$ . Using bounds from transcendence theory (linear forms in logarithms) he shows that there are finitely many values of (i,j,k) giving an integer orbit with  $1 > \frac{3^d}{2^p} > \frac{3}{4}$ , with an effective bound on their size. Any orbit on the positive integers necessarily has  $1 > \frac{3^d}{2^p}$ , so the result follows.
 
 For other papers using transcendence theory to classify some types of periodic orbits, see Steiner (1978), Belaga and Mignotte (1999), Brox (2000), Simons (2005), Simons and de Weger (2005). A further improvement on this result is given in Luca (2005).
 
@@ -637,9 +621,7 @@ This paper formulates a FRACTRAN program (see Conway(1987)) of the form  $R_i(n)
 
 77. Kenneth G. Monks and Jonathan Yazinski (2004), The Autoconjugacy of the 3x+1 function, Discrete Mathematics **275** (2004), No. 1, 219–236. MR2026287 (2004m:11030).
 
-This paper studies the iteration of the 3x + 1 map T(x) on the 2-adic integers  $\mathbb{Z}_2$ . It shows that the set of  $\operatorname{Aut}(T) = \{U \in \operatorname{Aut}(\mathbb{Z}_2) : UTU^{-1} = T\}$  consists of the
-
-identity map and a map  $\Omega = \Phi \circ V \circ \Phi^{-1}$  where V(x) = -1 - x is the map reversing the bits in a 2-adic integer and  $\Phi$  is the 3x + 1 Conjugacy map studied in Bernstein and Lagarias (1996). It formulates the Autoconjugacy Conjecture that  $\Omega(\mathbb{Q}_{odd}) \subseteq \mathbb{Q}_{odd}$ , and proves this conjecture is equivalent to no rational number with odd denominator having a divergent T-orbit. It defines a notion of self-conjugate cycle under the 3x + 1 map, which is a periodic orbit C such that  $\Omega(C) = C$ . It proves that  $\{1,2\}$  is the only self-conjugate cycle of integers. It shows that all self-conjugate cycles consist of positive rational numbers.
+This paper studies the iteration of the 3x + 1 map T(x) on the 2-adic integers  $\mathbb{Z}_2$ . It shows that the set of  $\operatorname{Aut}(T) = \{U \in \operatorname{Aut}(\mathbb{Z}_2) : UTU^{-1} = T\}$  consists of the identity map and a map  $\Omega = \Phi \circ V \circ \Phi^{-1}$  where V(x) = -1 - x is the map reversing the bits in a 2-adic integer and  $\Phi$  is the 3x + 1 Conjugacy map studied in Bernstein and Lagarias (1996). It formulates the Autoconjugacy Conjecture that  $\Omega(\mathbb{Q}_{odd}) \subseteq \mathbb{Q}_{odd}$ , and proves this conjecture is equivalent to no rational number with odd denominator having a divergent T-orbit. It defines a notion of self-conjugate cycle under the 3x + 1 map, which is a periodic orbit C such that  $\Omega(C) = C$ . It proves that  $\{1,2\}$  is the only self-conjugate cycle of integers. It shows that all self-conjugate cycles consist of positive rational numbers.
 
 78. Kenneth M. Monks (2006), *The sufficiency of arithmetic progressions for the* 3x + 1 conjecture, Proc. Amer. Math. Soc. **134** (2006), No. 10, 2861–2872. MR2231609 (2007c:11030).
 
@@ -661,9 +643,7 @@ Finally, a necessary and sufficient condition for the truth of the 3x+1 conjectu
 
 81. Tomas Oliveira e Silva (2004+), Computational verification of 3x + 1 conjecture, web document at http://www.ieeta.pt/  $\tilde{t}$ os/; email: tos@ieeta.pt.
 
-In Oliveira e Silva (1999) the author reported on computations verifying the 3x + 1 conjecture for  $n < 3 \cdot 2^{53} = 2.702 \times 10^{16}$ . In 2004 he implemented an improved version of
-
-this algorithm. As of February 2008 his computation verified the 3x+1 conjecture up to  $17 \cdot 2^{58} > 4.899 \times 10^{18}$ . This is the current record value for verifying the 3x+1 conjecture. Compare Roosendaal (2004+).
+In Oliveira e Silva (1999) the author reported on computations verifying the 3x + 1 conjecture for  $n < 3 \cdot 2^{53} = 2.702 \times 10^{16}$ . In 2004 he implemented an improved version of this algorithm. As of February 2008 his computation verified the 3x+1 conjecture up to  $17 \cdot 2^{58} > 4.899 \times 10^{18}$ . This is the current record value for verifying the 3x+1 conjecture. Compare Roosendaal (2004+).
 
 82. Reiko Ohira and Michinori Yamashita (2004), A Generalization of the Collatz problem (Japanese), PC Literacy [Pasocon Literacy] (Personal Computer Users Application Technology Association] **31** (2006), No. 4, pp. 16–21.
 
@@ -754,9 +734,7 @@ This paper gives complements Simons (2005) by giving another proof of the non-ex
 
 96. John L. Simons (2008), On the (non)-existence of m-cycles for generalized Syracuse sequences, Acta Arithmetica **131** (2008), No. 3, 217–254. (MR 2008m:11056)
 
-The author defines an m-cycle of the 3x + 1 problem to be a periodic orbit of the 3x + 1 function that contains m local minima, i.e. contains m blocks of consecutive
-
-odd integers. This paper genralizes a proof of Simons and de Weger (2005) to give criteria for the non-existence of m-cycles for the 3x + 1 problem of generalized Collatz sequences such as the 3x + q problem, the px + 1 problem and the inverse Collatz problem. (Note that such problems may have m-cycles for various small values of m.)
+The author defines an m-cycle of the 3x + 1 problem to be a periodic orbit of the 3x + 1 function that contains m local minima, i.e. contains m blocks of consecutive odd integers. This paper genralizes a proof of Simons and de Weger (2005) to give criteria for the non-existence of m-cycles for the 3x + 1 problem of generalized Collatz sequences such as the 3x + q problem, the px + 1 problem and the inverse Collatz problem. (Note that such problems may have m-cycles for various small values of m.)
 
 97. John L. Simons (2008), Exotic Collatz Cycles, Acta Arithmetica 134 (2008), 201–209. (MR 2438845)
 
@@ -795,9 +773,7 @@ The authors define an m-cycle of the 3x+1 problem to be an orbit of the 3x+1 fun
 
 This paper analyzes iterations of the variant of the 3x + 1 map that removes all powers of 2 at each step, so takes odd integers to odd integers; the author restricts the iteration to the set  $\Pi$  of positive integers congruent to  $\pm 1 \pmod{6}$ , which is closed under the iteration. It gives a Structure Theorem for the form of the iterates having a given symbolic dynamics. The discussion in section 5 can be roughly stated as asserting: There is an absolute constant c > 0 such that "most" 3x + 1 trees (mod  $3^m$ ) contain at most  $e^{c\sqrt{m\log m}}2^{2m}/3^m$  nodes whose path to the root node has length at most 2m and which has exactly m odd iterates. Here one puts a probability density on such trees which for a given tree counts the number of such nodes divided by the total number of such nodes summed over all trees, and "most" means that the set of such trees having the property contains 1 - O(1/m) of the total probability, as  $m \to \infty$ . (The total number of such nodes is  $2^{2m}$ , and the total number of trees is  $2 \cdot 3^{m-1}$ .) Furthermore at least  $\frac{1}{m}$  of the probability is distributed among trees having at most  $M^c 2^{2m}/3^m$  such nodes. From this latter result follows an entropy inequality (Theorem 5.1) which is the author's main result: The entropy  $H_m$  of this probability distribution satisfies  $H_m \ge m \log 3 - O(\log m)$ . For comparison the uniform distribution on  $[1,3^m]$  has the maximal possible entropy  $H = m \log 3$ . He conjectures that the entropy satisfies  $H_m \ge m \log 3 - O(1)$ .
 
-See Kontorovich and Sinai (2002) for related results on the paths of iterates of 3x + 1-like
-
-maps.
+See Kontorovich and Sinai (2002) for related results on the paths of iterates of 3x + 1-like maps.
 
 103. Yakov G. Sinai (2003b), Uniform distribution in the (3x + 1) problem, Moscow Math. Journal **3** (2003), No. 4, 1429–1440. (S. P. Novikov 65-th birthday issue). MR2058805 (2005a:11026).
 
@@ -835,9 +811,7 @@ The author constructs an entire function F(z) which interpolates the values of t
 
 110. Toshio Urata (2003), The Collatz problem over 2-adic integers, Bulletin Aichi Univ. Education (Natural Science) [Aichi Kyoiku Daigaku Kenkyu hokoku. Shizen kagaku.] **52** (2003), 5–11.
 
-This is an English version of Urata (1999). The author studies a 2-adic interpolation of the speeded-up Collatz function  $\phi(n)$  defined on odd integers n by dividing out
-
-all powers of 2, i.e. for an odd integer n,  $\phi(n) = \frac{3n+1}{2^p(3n+1)}$ , where  $p(m) = ord_2(m)$ . Let  $\mathbb{Z}_2^* = \{x \in \mathbb{Z}_2 : x \equiv 1 \pmod{2}\}$  denote the 2-adic units. The author sets  $OQ := \mathbb{Q} \cap \mathbb{Z}_2^*$ , and one has  $\mathbb{Z}_2^*$  is the closure  $\overline{OQ}$  of  $OQ \subset \mathbb{Z}_2$ . The author shows that the map  $\phi$  uniquely extends to a continuous function  $\phi : \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\} \to \mathbb{Z}_2^*$ . He shows that if  $f(x) = 2x + \frac{1}{3}$  then f(x) leaves  $\phi$  invariant, in the sense that  $\phi(f(x)) = \phi(x)$  for all  $x \in \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\}$ . It follows that f(f(x)) = 4x + 1 also leaves  $\phi$  invariant.
+This is an English version of Urata (1999). The author studies a 2-adic interpolation of the speeded-up Collatz function  $\phi(n)$  defined on odd integers n by dividing out all powers of 2, i.e. for an odd integer n,  $\phi(n) = \frac{3n+1}{2^p(3n+1)}$ , where  $p(m) = ord_2(m)$ . Let  $\mathbb{Z}_2^* = \{x \in \mathbb{Z}_2 : x \equiv 1 \pmod{2}\}$  denote the 2-adic units. The author sets  $OQ := \mathbb{Q} \cap \mathbb{Z}_2^*$ , and one has  $\mathbb{Z}_2^*$  is the closure  $\overline{OQ}$  of  $OQ \subset \mathbb{Z}_2$ . The author shows that the map  $\phi$  uniquely extends to a continuous function  $\phi : \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\} \to \mathbb{Z}_2^*$ . He shows that if  $f(x) = 2x + \frac{1}{3}$  then f(x) leaves  $\phi$  invariant, in the sense that  $\phi(f(x)) = \phi(x)$  for all  $x \in \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\}$ . It follows that f(f(x)) = 4x + 1 also leaves  $\phi$  invariant.
 
 To each  $x \in \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\}$  he associates the sequence of 2-exponents  $(p_1, p_2, ...)$  produced by iterating  $\phi$ . He proves that an element  $x \in \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\}$  uniquely determine x; and that every possible sequence corresponds to some value  $x \in \mathbb{Z}_2^* \setminus \{\frac{-1}{3}\}$  He shows that all periodic points of  $\phi$  on  $\mathbb{Z}_2^*$  are rational numbers  $x = \frac{p}{q} \in OQ$ , and that there is a unique such periodic point for any finite sequence  $(p_1, p_2, \dots, p_m)$  of positive integers, representing 2-exponents, having period m. If  $C(p_1, p_2, \dots, p_m) = \sum_{j=0}^{m-1} 2^{p_1 + \dots + p_j} 3^{m-1-j}$  then this periodic point is
 

@@ -38,9 +38,7 @@ In addition to the Pólya-Carlson theorem, we will make essential use of the Had
 
 **Hadamard Quotient Theorem.** Let  $\mathbb{K}$  be a field of characteristic zero, and suppose that  $\sum_{n\geqslant 0} b_n z^n$  and  $\sum_{n\geqslant 1} c_n z^n$  in  $\mathbb{K}[[z]]$  are expansions of rational functions. If there is a finitely-generated ring R over  $\mathbb{Z}$  with  $a_n = \frac{b_n}{c_n} \in R$  for all  $n\geqslant 1$ , then  $\sum_{n\geqslant 0} a_n z^n$  is also the expansion of a rational function.
 
-Given the fact that there are well-known arithmetical constraints on the possible sequences  $(F_{\theta}(n))$  of periodic point counts for any map (see Puri and the third author [18]), and additional (less well-known) constraints in the case of group automorphisms (see the thesis of Moss [13] for more details, or the survey of Staines et al. [12] for an example of linear recurrent divisibility sequence that counts periodic points for some map but that cannot be the periodic point count for a group automorphism), we should point out that the suggested dichotomy certainly cannot hold for all maps. To see this, notice for example that there is
-
-a continuous map  $\theta$  with  $F_{\theta}(n) = \binom{2n}{n}$  for all  $n \ge 1$  (by work of Puri and the third author [18]) and so
+Given the fact that there are well-known arithmetical constraints on the possible sequences  $(F_{\theta}(n))$  of periodic point counts for any map (see Puri and the third author [18]), and additional (less well-known) constraints in the case of group automorphisms (see the thesis of Moss [13] for more details, or the survey of Staines et al. [12] for an example of linear recurrent divisibility sequence that counts periodic points for some map but that cannot be the periodic point count for a group automorphism), we should point out that the suggested dichotomy certainly cannot hold for all maps. To see this, notice for example that there is a continuous map  $\theta$  with  $F_{\theta}(n) = \binom{2n}{n}$  for all  $n \ge 1$  (by work of Puri and the third author [18]) and so
 
 $$\sum_{n\geqslant 1}\mathsf{F}_{\theta}(n)z^n=\frac{1}{\sqrt{1-4z}}-1.$$
 
@@ -52,9 +50,7 @@ A one-dimensional solenoid X has a Pontryagin dual group isomorphic to a subgrou
 
 There is a convenient formula for  $F_{\theta}(n)$ , which we shall use as the basis for our discussion. Since there may be uncountably many non-conjugate automorphisms of one-dimensional solenoids that share the same zeta function (we refer to Miles [11, Ex. 1] for an example), this not only avoids complex classification problems for these systems but has the added advantage that no background in algebraic dynamics is needed to access the main results of this section; instead the formula (1) below serves as a starting point.
 
-Let  $\mathcal{P}(\mathbb{Q})$  denote the set of rational primes. For any  $x \in \mathbb{Q}$  and  $S \subset \mathcal{P}(\mathbb{Q})$ , write  $|x|_S = \prod_{p \in S} |x|_p$ . Miles [11, Th. 3.1] shows that there is a distinguished set of primes  $T \subset \mathcal{P}(\mathbb{Q})$  such that  $\mathsf{F}_{\theta}(n) = |r^n - 1|_T^{-1}$ , for all  $n \geqslant 1$ , and that  $|r|_p = 1$ 
-
-for all  $p \in T$  (see Miles [11, Rmk. 1]). Therefore, by the Artin product formula (see Weil [25, Sec. IV.4] for a complete treatment of the valuation theory of number fields used here) we have
+Let  $\mathcal{P}(\mathbb{Q})$  denote the set of rational primes. For any  $x \in \mathbb{Q}$  and  $S \subset \mathcal{P}(\mathbb{Q})$ , write  $|x|_S = \prod_{p \in S} |x|_p$ . Miles [11, Th. 3.1] shows that there is a distinguished set of primes  $T \subset \mathcal{P}(\mathbb{Q})$  such that  $\mathsf{F}_{\theta}(n) = |r^n - 1|_T^{-1}$ , for all  $n \geqslant 1$ , and that  $|r|_p = 1$ for all  $p \in T$  (see Miles [11, Rmk. 1]). Therefore, by the Artin product formula (see Weil [25, Sec. IV.4] for a complete treatment of the valuation theory of number fields used here) we have
 
 <span id="page-3-0"></span>
 $$\mathsf{F}_{\theta}(n) = |r^n - 1| \cdot |r^n - 1|_S,\tag{1}$$
@@ -182,9 +178,7 @@ PROOF. The proof above shows that if  $F_S$  is rational then  $f_S(n) = a^n - b
 
 PROOF. The theorem above shows that if  $F_S$  is rational, then  $f_S(n) = a^n - b^n$ , where  $a > |b| \ge 1$ , so  $F_S$  has radius of convergence  $\frac{1}{a} < 1$ . Thus,  $F_S$  having radius of convergence 1 implies that  $F_S$  is irrational, and the result follows from the Pólya–Carlson Theorem itself.
 
-As an example of Corollary 6, consider the case where  $\mathcal{P}(\mathbb{Q}) \setminus S$  is finite and non-empty, so  $f_S(n)$  grows polynomially in n (as  $f_S$  corresponds to a sequence of periodic point counts for a system of finite combinatorial rank [4]), and  $F_S$  has radius of convergence 1. Then the corollary shows that  $F_S$  has a natural
-
-boundary. Corollary 6 also applies to many of the cases where S is infinite, but it is not straightforward to exibit examples.
+As an example of Corollary 6, consider the case where  $\mathcal{P}(\mathbb{Q}) \setminus S$  is finite and non-empty, so  $f_S(n)$  grows polynomially in n (as  $f_S$  corresponds to a sequence of periodic point counts for a system of finite combinatorial rank [4]), and  $F_S$  has radius of convergence 1. Then the corollary shows that  $F_S$  has a natural boundary. Corollary 6 also applies to many of the cases where S is infinite, but it is not straightforward to exibit examples.
 
 We now turn our attention to finite S, for which the radius of convergence of  $F_S$  is always strictly less than 1. It will be useful to consider certain rational functions that arise from congruence conditions, especially for our subsequent work involving Lambert series. The following (a generating function analogue of the Euler product construction for certain Dirichlet series) is readily established using a simple application of the inclusion-exclusion principle.
 
@@ -338,7 +332,7 @@ $$G_N(z) = \sum_{n \in N} g(n)z^n.$$
 
 Then  $G_N$  has radius of convergence at least  $\frac{1}{s}$ , which is strictly greater than R. Hence the set of singularities of  $G(z) - G_N(z)$  that lie on the circle of radius R is identical to the set of singularities of G(z) on the circle of radius R. However
 
-$$G(z) - G_N(z) = \sum_{i} g(n_i) z^{n_i}$$
+$$G(z) - G_N(z) = \sum_{j} g(n_j) z^{n_j}$$
 
 <span id="page-11-0"></span>has the circle of radius R as its natural boundary by Fabry's gap Theorem.  $\square$ 
 

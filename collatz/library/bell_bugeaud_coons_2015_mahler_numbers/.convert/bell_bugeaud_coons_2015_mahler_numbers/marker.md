@@ -54,9 +54,7 @@ In this paper, we use Mahler's method to provide the following significant gener
 
 Historically, the application of Mahler's method had one major impediment. In order to consider numbers F(1/b) one must ensure that  $a_0((1/b)^{k^i}) \neq 0$  for all  $i \geq 0$ ; this condition is commonly referred to as *Mahler's condition*. Note that in the statement of Theorem 1.1 no such condition is stated. Indeed, we are able to remove Mahler's condition within the setting of this paper. As far as we know, this is the first time that Mahler's condition has been removed. We suspect that our trick, presented in Section 5, has further applications.
 
-Theorem 1.1 is obtained via a more general quantitative version (see Theorem 5.3) in which we give a bound for the irrationality exponent of the number F(a/b) in terms of information from the functional equation (1) and the rational
-
-number a/b when |a| is small enough compared to b. Futhermore, the rational approximations constructed to get the quantitative bound are of high enough quality that we may apply a p-adic version of Schmidt's Subspace Theorem to extend Adamczewski and Bugeaud's above-mentioned result to a much larger class of numbers.
+Theorem 1.1 is obtained via a more general quantitative version (see Theorem 5.3) in which we give a bound for the irrationality exponent of the number F(a/b) in terms of information from the functional equation (1) and the rational number a/b when |a| is small enough compared to b. Futhermore, the rational approximations constructed to get the quantitative bound are of high enough quality that we may apply a p-adic version of Schmidt's Subspace Theorem to extend Adamczewski and Bugeaud's above-mentioned result to a much larger class of numbers.
 
 To explain this extension formally, let  $\mathbf{a} = \{a(n)\}_{n\geq 0}$  be a sequence taking values in a field  $\mathbb{K}$ . We define the k-kernel of  $\mathbf{a}$ , denoted by  $\mathcal{K}_k(\mathbf{a})$ , as the set of distinct subsequences of the form  $\{a(k^\ell n + r)\}_{n\geq 0}$  with  $\ell \geq 0$  and  $0 \leq r < k^\ell$ . Christol [Chr79] showed that a sequence is k-automatic if and only if its k-kernel is finite. We say the sequence  $\mathbf{a}$  is k-regular (or just regular) provided the  $\mathbb{K}$ -vector space spanned by  $\mathcal{K}_k(\mathbf{a})$  is finite-dimensional. The notion of k-regularity was introduced by Allouche and Shallit [AS92, AS03]. We also use the term regular to refer to both the function  $\sum_{n\geq 0} a(n)x^n$  and its values at rationals 1/b, with  $b\geq 2$  an integer, for k-regular sequences  $\mathbf{a}$ .
 
@@ -120,7 +118,7 @@ This paper is organised as follows. In Section 2, we produce a family of rationa
 $$[F_1(x), \dots, F_d(x)]^T = \mathbf{A}(x)[F_1(x^k), \dots, F_d(x^k)]^T.$$
 
 - (7) We let  $\mathbf{F}(x)$  denote the  $d \times 1$  vector  $[F_1(x), \dots, F_d(x)]^T$ .
-- (8) We take  $a, b \in \mathbb{Z}$  with  $a \neq 0$ ,  $b \geq 2$ , and  $\rho := \log |a|/\log b \in [0, 1/(d+1))$  such that |a/b| is in the radius of convergence of  $F_i(x)$  for each  $i \in \{1, \ldots, d\}$  and  $B((a/b)^{k^n}) \neq 0$  for all  $n \geq 0$ .
+- (8) We take  $a, b \in \mathbb{Z}$  with  $a \neq 0$ ,  $b \geq 2$ , and  $\rho := \log |a| / \log b \in [0, 1/(d+1))$  such that |a/b| is in the radius of convergence of  $F_i(x)$  for each  $i \in \{1, \ldots, d\}$  and  $B((a/b)^{k^n}) \neq 0$  for all  $n \geq 0$ .
 - (9) We let  $\nu: \mathbb{Q}((x)) \to \mathbb{Z} \cup \{\infty\}$  be the valuation defined by  $\nu(0) = \infty$  and
 
 $$\nu\left(\sum_{n\geq -m} c_n x^n\right) := \inf\{i : c_i \neq 0\}$$
@@ -177,7 +175,7 @@ for  $i \in \{1, ..., d\}$ . Let  $\varepsilon \in (0, R)$ . Then there is a pos
 
 $$|G_1(x)|,\ldots,|G_d(x)|\leq C$$
 
-for  $|x| \le \varepsilon$ . Thus for  $i \in \{1, \dots, d\}$ ,
+for  $|x| \leq \varepsilon$ . Thus for  $i \in \{1, \dots, d\}$ ,
 
 $$\left| F_i(t) - \frac{P_i(t)}{Q(t)} \right| \le Ct^{d(d+2)H}$$
 
@@ -207,7 +205,7 @@ whenever  $t \in (0,\varepsilon)$  and in particular the order of vanishing of  
 $$P_{1,n}(x) = Q_n(x)$$
 .
 
-*Proof.* By Lemma 2.3, there are  $\varepsilon > 0$ , polynomials  $P_{1,0}(x), \ldots, P_{d,0}(x), Q_0(x) \in$  $\mathbb{Z}[x]$  of degree at most (d+2)(d-1)H with  $Q_0(0)=1$ , and a positive constant C such that for  $i \in \{1, ..., d\}$  we have
+*Proof.* By Lemma 2.3, there are  $\varepsilon > 0$ , polynomials  $P_{1,0}(x), \ldots, P_{d,0}(x), Q_0(x) \in$  $\mathbb{Z}[x]$  of degree at most (d+2)(d-1)H with  $Q_0(0)=1$ , and a positive constant C such that for  $i \in \{1, \ldots, d\}$  we have
 
 <span id="page-6-0"></span>
 $$|F_i(t) - P_i(t)/Q_0(t)| < Ct^{d(d+2)H}$$
@@ -262,7 +260,7 @@ Applying Lemma 2.2, we see there is a positive constant  $C_0 = C_0(t)$  such th
 
 $$\prod_{\ell=0}^{n-1} \left\| \mathbf{A}(t^{k^{\ell}}) \right\| < C_0^n$$
 
-for all  $n \ge 1$  and hence we have
+for all  $n \geq 1$  and hence we have
 
 $$|F_i(t) - P_{i,n}(t)/Q_n(t)| < C\sqrt{d}C_0^n t^{d(d+2)Hk^n}$$
 
@@ -368,7 +366,7 @@ In addition to the assumptions and notation of Notation 2.1, we adopt the fol-
 - (2) We take the integers  $p_{i,n}$  and  $q_n$  to be as defined in Equations (7) and (8).
 - (3) We take  $\Phi_n(x) := [P_{1,n}(x)/Q_n(x), \dots, P_{d,n}(x)/Q_n(x)]^T$  for n > 0.
 
-<span id="page-9-2"></span>**Lemma 3.2.** Assume the notation and assumptions of Notation 2.1 and let N be a positive integer. If  $c_1(x), \ldots, c_d(x) \in \mathbb{Q}[x]$  are polynomials of degree at most N, not all of which are zero, then
+<span id="page-9-2"></span>Lemma 3.2. Assume the notation and assumptions of Notation 2.1 and let N be a positive integer. If  $c_1(x), \ldots, c_d(x) \in \mathbb{Q}[x]$  are polynomials of degree at most N, not all of which are zero, then
 
 $$\nu\left(\sum_{i=1}^{d} c_i(x)F_i(x)\right) \le 2^{Hd}Nk^{2d+3}.$$
 
@@ -448,9 +446,7 @@ Let  $n_0$  be the unique natural number such that  $k^{n_0} > N \ge k^{n_0-1}$ 
 
 $$n \in \{n_0, n_0 + 1, \dots, n_0 + |H/(k-1) + 2|d\}$$
 
-the constructed vectors  $[b_{1,n}(x),\ldots,b_{d,n}(x)]$  are in the vector space of d-tuples of polynomials of degree less than H/(k-1)+1, which has dimension at most  $\lfloor H/(k-1)+2\rfloor d$  as a  $\mathbb{Q}$ -vector space. Hence for  $n\in\{n_0,n_0+1,\ldots,n_0+\lfloor H/(k-1)+2\rfloor d\}$ 
-
-the vectors  $[b_{1,n}(x), \ldots, b_{d,n}(x)]$  are linearly dependent over  $\mathbb{Q}$ . In particular, there exist constants  $\lambda_n$ , not all of which are zero, such that
+the constructed vectors  $[b_{1,n}(x),\ldots,b_{d,n}(x)]$  are in the vector space of d-tuples of polynomials of degree less than H/(k-1)+1, which has dimension at most  $\lfloor H/(k-1)+2\rfloor d$  as a  $\mathbb{Q}$ -vector space. Hence for  $n\in\{n_0,n_0+1,\ldots,n_0+\lfloor H/(k-1)+2\rfloor d\}$ the vectors  $[b_{1,n}(x), \ldots, b_{d,n}(x)]$  are linearly dependent over  $\mathbb{Q}$ . In particular, there exist constants  $\lambda_n$ , not all of which are zero, such that
 
 $$\sum_{n=n_0}^{n_0 + \lfloor H/(k-1) + 2 \rfloor d} \lambda_n \cdot [b_{1,n}(x), \dots, b_{d,n}(x)] = 0.$$
 
@@ -502,7 +498,7 @@ $$[b_1(x), \dots, b_d(x)](\mathbf{\Phi}_0(x), \mathbf{\Phi}_m(x), \dots, \mathbf
 then we have
 
 <span id="page-12-0"></span>
-$$[b_1(x), \ldots, b_d(x)] \mathbf{\Phi}_{mi}(x) = 0.$$
+$$[b_1(x), \dots, b_d(x)] \mathbf{\Phi}_{mi}(x) = 0.$$
 
 By Cramer's rule, there is a nonzero solution to (16) with  $b_i(x)$  equal—up to sign—to the determinant of a  $j \times j$  submatrix of  $(\Phi_0(x), \Phi_m(x), \ldots, \Phi_{m(j-1)}(x))$  for  $i = 1, \ldots, j+1$  and  $b_i(x) = 0$  for  $i = j+2, \ldots, d$ . By Lemma 2.4, if we define  $d_n$  to be  $\max_{1 \le i \le d} \{ \deg(P_{i,n}(x)), \deg(Q_n(x)) \}$  and define  $h_n$  to be  $\min_{1 \le i \le d} \{ \nu(F_i(x) - P_{i,n}(x)/Q_n(x)) \}$  for  $n \ge 0$ , then we have
 
@@ -519,7 +515,7 @@ $$[b_1(x),\ldots,b_d(x)](\Phi_0(x),\Phi_m(x),\ldots,\Phi_{m(j-1)}(x))=0,$$
 
 which gives
 
-$$[b_1(x), \ldots, b_d(x)] \mathbf{\Phi}_{mi}(x) = 0.$$
+$$[b_1(x), \dots, b_d(x)] \mathbf{\Phi}_{mi}(x) = 0.$$
 
 Thus
 
@@ -629,9 +625,7 @@ $$\|e_{i-1}^T \mathbf{C}_n^{(1)}(\alpha)\| = \|e_i^T \mathbf{C}_n(\alpha)\|$$
 
 for  $\alpha \in (-1,1)$  at which  $\mathbf{C}_n(x)$  is defined.
 
-From the first part of the lemma we have that  $\mathbf{C}_0^{(1)}(x)$  has nonzero determinant and by Lemma 2.4, its entries are rational functions with numerator and common
-
-denominator having degree bounded by  $((d-1)(d+2)+1)Hk^{m(d-1)}$ . Hence by Lemma 3.4, there is some  $\varepsilon > 0$  and some constant  $C_0 > 0$  such that
+From the first part of the lemma we have that  $\mathbf{C}_0^{(1)}(x)$  has nonzero determinant and by Lemma 2.4, its entries are rational functions with numerator and common denominator having degree bounded by  $((d-1)(d+2)+1)Hk^{m(d-1)}$ . Hence by Lemma 3.4, there is some  $\varepsilon > 0$  and some constant  $C_0 > 0$  such that
 
 $$\|\mathbf{C}_0^{(1)}(\alpha)^{-1}\| < C_0|\alpha|^{-(d-1)((d-1)(d+2)+1)Hk^{m(d-1)}}$$
 
@@ -855,7 +849,8 @@ $$1 + \varrho = (1 - \rho)dk^{m(d-1)}$$
 
 This gives
 
-$$\mu(F_i(a/b)) \le 3(1-\rho)d^4k^{2m(d-1)}.$$
+$$\mu(F_i(a/b)) \le 3(1-\rho)d^4k^{2m(d-1)}$$
+.
 
 Since m is the smallest natural number such that  $k^m \geq 2^{Hd}k^{2d+3}$ , we have  $k^m < 2^{Hd}k^{2d+4}$ . Thus
 
@@ -1033,9 +1028,7 @@ By the first step of this proof, we have that the right-hand side of (41) is a p
 <span id="page-22-2"></span>
 $$\frac{a_r(x)q_{s-j}(x^{k^r})q_0(x)q_0(x^k)\cdots q_0(x^{k^{r-1}})}{b_r(x)} \in \mathbb{Q}[x].$$
 
-Since  $\gcd(a_r(x), b_r(x)) = 1$ , we thus have that for each  $j \in \{0, \dots, s\}$ ,  $b_r(x)$  divides the  $q_{s-j}(x^{k^r})q_0(x)q_0(x^k)\cdots q_0(x^{k^{r-1}})$ . Since  $\gcd(q_0(x), \dots, q_s(x)) = 1$ , there exist
-
- $u_0(x), \ldots, u_s(x)$  such that
+Since  $\gcd(a_r(x), b_r(x)) = 1$ , we thus have that for each  $j \in \{0, \ldots, s\}$ ,  $b_r(x)$  divides the  $q_{s-j}(x^{k^r})q_0(x)q_0(x^k)\cdots q_0(x^{k^{r-1}})$ . Since  $\gcd(q_0(x), \ldots, q_s(x)) = 1$ , there exist $u_0(x), \ldots, u_s(x)$  such that
 
 $$\sum_{i=0}^{s} q_i(x)u_i(x) = 1,$$
 
@@ -1147,9 +1140,9 @@ $$\sum_{i=0}^{d} a_i(x) x^{Mk^i} E(x^{k^i}) = 0,$$
 
 and this cannot occur if  $M > H + k^d \delta$  since the order of vanishing at x = 0 for  $a_i(x)x^{Mk^i}E(x^{k^i})$  is exactly  $\delta + M$  for i = 0 and is at least  $Mk^i > M + \delta$  for i > 0. It follows that  $M \le H + k^d \delta$ .
 
-Observe that the order of vanishing of  $a_0(x)x^M$  at x=0 is precisely  $x^{\delta+M}$ , which is strictly less than the order of vanishing of  $a_i(x)x^{k^iM}$  at x=0 for i>0 since  $M>\delta$ . We let  $c_i(x)=a_i(x)x^{k^iM-M-\delta}$  for  $i=0,\ldots,d$  and  $R(x)=-Q(x)x^{-M-\delta}$ . Then the  $c_i(x)$  and R(x) are all polynomials. Moreover, each  $c_i(x)$  has degree at most  $H+k^dM-M-\delta\leq H+k^dM$  and R(x) has degree at most  $H+k^d\delta-M-\delta\leq H+k^dM$  and R(x) has degree at most  $H+k^d\delta-M-\delta\leq H+k^dM$  and R(x) has degree at most R(x) has degree at most R(x) and R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree
+Observe that the order of vanishing of  $a_0(x)x^M$  at x=0 is precisely  $x^{\delta+M}$ , which is strictly less than the order of vanishing of  $a_i(x)x^{k^iM}$  at x=0 for i>0 since  $M>\delta$ . We let  $c_i(x)=a_i(x)x^{k^iM-M-\delta}$  for  $i=0,\ldots,d$  and  $R(x)=-Q(x)x^{-M-\delta}$ . Then the  $c_i(x)$  and R(x) are all polynomials. Moreover, each  $c_i(x)$  has degree at most  $H+k^dM-M-\delta\leq H+k^dM$  and R(x) has degree at most  $H+k^d\delta-M-\delta\leq H+k^dM$  and R(x) has degree at most  $H+k^d\delta-M-\delta\leq H+k^dM$  and R(x) has degree at most R(x) has degree at most R(x) and R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree at most R(x) has degree $H + k^d M$ . Then we have
 
-<span id="page-26-1"></span> $H + k^d M$ . Then we have
+<span id="page-26-1"></span>
 
 (45) 
 $$\sum_{i=0}^{d} c_i(x) E(x^{k^i}) = R(x)$$
@@ -1227,7 +1220,7 @@ $$\mathbf{G}_n(x) := [G_1(x), \dots, G_{d+1}(x), G_1'(x), \dots, G_{d+1}'(x), \d
 
 and the upper triangular part of the matrix in the equality is all zeros. Again the degrees of all entries in this matrix are bounded by  $n(k-1) + (H+k^d)^2(k+1)$ .
 
-We are now set up to show that Mahler's condition can be removed. Towards this, suppose that  $a, b \in \mathbb{Z}, b > 0$ , and gcd(a, b) = 1.
+We are now set up to show that Mahler's condition can be removed. Towards this, suppose that  $a, b \in \mathbb{Z}$ , b > 0, and gcd(a, b) = 1.
 
 Since  $B(x) = b_0(x)$ , Lemma 5.2 gives that the leading coefficient of B(x) is at most
 
@@ -1586,9 +1579,7 @@ $$\mathbf{A}(x)\mathbf{A}(x^k)\cdots\mathbf{A}(x^{k^j})$$
 
 for all i > L - 1 as well.
 
-We start our proof, by finding a basis for  $K_{\mathbf{B}(x)}$ , each of whose coordinates are polynomials of degree at most  $2^L(k^L-1)$ . We use a reduction similar to that within the proof of Lemma 6.3; we row reduce  $[\mathbf{B}(x)|\mathbf{I}_{L\times L}]$  using Lemma 6.1 to obtain the
-
-row equivalent matrix
+We start our proof, by finding a basis for  $K_{\mathbf{B}(x)}$ , each of whose coordinates are polynomials of degree at most  $2^L(k^L-1)$ . We use a reduction similar to that within the proof of Lemma 6.3; we row reduce  $[\mathbf{B}(x)|\mathbf{I}_{L\times L}]$  using Lemma 6.1 to obtain the row equivalent matrix
 
 $$[\mathbf{B}(x)|\mathbf{I}_{L\times L}] \equiv \begin{bmatrix} a_1(x) & * & & & & & & & & \\ 0 & \cdots & 0 & a_2(x) & * & \cdots & & & * \\ & & & \ddots & & & & & \\ & & & 0 & a_m(x) & * & \cdots & * \\ & & & 0 & & \cdots & 0 \\ \vdots & & & & \vdots & \ddots & \vdots \\ 0 & & & \cdots & 0 & & \cdots & 0 \end{bmatrix},$$
 
@@ -1678,7 +1669,7 @@ $$D \leq \max_{0 \leq \ell \leq k^{L-1}} \left\{ \frac{D+k^L-1-\ell}{k^L} \right
 
 If D > 1, then we must have L = 0, which we are assuming is not the case. Thus D = 1. Hence there is a spanning set for W, namely
 
-$$\mathcal{B}_0 \cup \{ \mathbf{w}_i(x) \colon i \in \{1, \dots, n\} \},\$$
+$$\mathcal{B}_0 \cup \{\mathbf{w}_i(x) : i \in \{1, \dots, n\}\},\$$
 
 whose elements have polynomial coordinates of degree at most  $2^{L}(k^{L}-1)$ .
 
@@ -1815,9 +1806,7 @@ where the constant c can be explicitly given and depends on F(x) and  $\rho$ , b
 
 Since, by Theorem 7.2, we already know that F(a/b) is not a Liouville number, that is,  $w_1(F(a/b))$  is finite, it only remains for us to control the approximation to F(a/b) by algebraic numbers of any given degree  $m \geq 2$ . We will not only show that F(a/b) is transcendental or rational, but also bound from below the distance between F(a/b), when irrational, and any irrational algebraic number. To do this, we proceed as in [AB10, AB11] using a suitable quantitative version of the Schmidt Subspace Theorem.
 
-Since automatic numbers form a subset of regular numbers, Theorem 8.1 implies that any irrational automatic number is either an S-number or a T-number, a result already established in [AB11]. Although both proofs depend ultimately on the Schmidt Subspace Theorem, there are some important differences. Indeed, the transcendence results obtained in [AB07, AB11] depend on a result of Cobham [Cob72] asserting that an automatic sequence has sublinear complexity, while in the
-
-present paper we make use of the functional equation satisfied by the generating series of an automatic sequence.
+Since automatic numbers form a subset of regular numbers, Theorem 8.1 implies that any irrational automatic number is either an S-number or a T-number, a result already established in [AB11]. Although both proofs depend ultimately on the Schmidt Subspace Theorem, there are some important differences. Indeed, the transcendence results obtained in [AB07, AB11] depend on a result of Cobham [Cob72] asserting that an automatic sequence has sublinear complexity, while in the present paper we make use of the functional equation satisfied by the generating series of an automatic sequence.
 
 Before proceeding with the proof of Theorem 8.1, we present a few auxiliary results.
 
@@ -1978,14 +1967,12 @@ $$\varepsilon' = \min \left\{ \frac{\log 2}{2D \log b}, \frac{1}{6\delta(1 + \om
 
 (75) 
 $$e_{1,\infty} = 1$$
-,  $e_{i,\infty} = \frac{D - \ell_i}{D} + \varepsilon'$   $(2 \le i \le \delta)$ , and  $e_{\delta+1,\infty} = -\frac{1}{4d^2}$ 
-
-and, for every prime divisor p of b,
+,  $e_{i,\infty} = \frac{D - \ell_i}{D} + \varepsilon'$   $(2 \le i \le \delta)$ , and  $e_{\delta+1,\infty} = -\frac{1}{4d^2}$ and, for every prime divisor p of b,
 
 (76) 
 $$e_{i,p} = \frac{\log |b|_p}{\log b} \cdot \frac{D - \ell_i}{D} + \varepsilon' \quad (1 \le i \le \delta), \quad \text{and} \quad e_{\delta+1,p} = 0.$$
 
-Recall that the p-adic absolute value is normalised such that  $|b|_p = p^{-v}$  if  $p^v$  divides b and  $p^{v+1}$  does not. Set  $S = \{\infty\} \cup \{p : p \text{ divides } b\}$ . We check that
+Recall that the *p*-adic absolute value is normalised such that  $|b|_p = p^{-v}$  if  $p^v$  divides b and  $p^{v+1}$  does not. Set  $S = \{\infty\} \cup \{p : p \text{ divides } b\}$ . We check that
 
 <span id="page-47-4"></span><span id="page-47-0"></span>
 $$e_{i,\infty} \le 1$$

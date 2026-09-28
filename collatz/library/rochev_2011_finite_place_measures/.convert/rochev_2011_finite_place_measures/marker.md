@@ -93,9 +93,7 @@ Note that Theorem 1 allows one to describe all linear dependences (over  $\mathb
 <span id="page-2-0"></span>
 $$P\left(z\frac{\mathrm{d}}{\mathrm{d}z}, D_q\right)\left(f(z)\right) = P(0, 1) + Q\left(z\frac{\mathrm{d}}{\mathrm{d}z}\right)\left(zf(z)\right), \qquad D_q f(z) := f(qz), \tag{1.2}$$
 
-therefore, for any  $\alpha \in \mathbb{K}^*$  and  $s \geqslant \deg p_d(x)$  the number  $f^{(s)}(\alpha)$  can be expressed as a linear combination of the numbers 1,  $f^{(\sigma)}(\alpha)$  with  $0 \leqslant \sigma < \deg p_d(x)$ , and  $f^{(\sigma)}(\alpha q^{-\nu})$  with  $1 \leqslant \nu \leqslant d$  and  $\sigma \geqslant 0$ . It follows that, given numbers  $\beta_1, \ldots, \beta_l \in \mathbb{K}^*$  and  $t \in \mathbb{Z}_{>0}$ , there exist  $\alpha_j$  and  $s_{j,k}$  satisfying the conditions of Theorem 1 such that the numbers  $f^{(\tau)}(\beta_j)$   $(1 \leqslant j \leqslant l, 0 \leqslant \tau < t)$  can be expressed as linear combinations of  $1, f^{(\sigma)}(\alpha_j q^k)$   $(1 \leqslant j \leqslant m, 0 \leqslant k < d_0, 0 \leqslant \sigma < s_{j,k})$ . Hence
-
-any relation
+therefore, for any  $\alpha \in \mathbb{K}^*$  and  $s \geqslant \deg p_d(x)$  the number  $f^{(s)}(\alpha)$  can be expressed as a linear combination of the numbers 1,  $f^{(\sigma)}(\alpha)$  with  $0 \leqslant \sigma < \deg p_d(x)$ , and  $f^{(\sigma)}(\alpha q^{-\nu})$  with  $1 \leqslant \nu \leqslant d$  and  $\sigma \geqslant 0$ . It follows that, given numbers  $\beta_1, \ldots, \beta_l \in \mathbb{K}^*$  and  $t \in \mathbb{Z}_{>0}$ , there exist  $\alpha_j$  and  $s_{j,k}$  satisfying the conditions of Theorem 1 such that the numbers  $f^{(\tau)}(\beta_j)$   $(1 \leqslant j \leqslant l, 0 \leqslant \tau < t)$  can be expressed as linear combinations of  $1, f^{(\sigma)}(\alpha_j q^k)$   $(1 \leqslant j \leqslant m, 0 \leqslant k < d_0, 0 \leqslant \sigma < s_{j,k})$ . Hence any relation
 
 $$B_0 + \sum_{j=1}^{l} \sum_{\tau=0}^{t-1} B_{j,\tau} f^{(\tau)}(\beta_j) = 0$$
 

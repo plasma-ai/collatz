@@ -197,9 +197,7 @@ We shall prove two theorems, corresponding to the two possibilities, which toget
 
 #### 1. Two theorems.
 
-Theorem I. If the radius of convergence of the series (10) is p>O then the series defines a function L(Z) and permits to construct a uniquely defined function F(s,z) satisfying conditions (1) to (4) for jZ!<p(s) with p(s)>0 for all finite complex S. This function F(s,z) is then analytic
-
-in s and in 2 for all finite complex s and for IzI<,o(s). It is the complete complex iterate of F(z) and is also the analytic iterate of F(2).
+Theorem I. If the radius of convergence of the series (10) is p>O then the series defines a function L(Z) and permits to construct a uniquely defined function F(s,z) satisfying conditions (1) to (4) for jZ!<p(s) with p(s)>0 for all finite complex S. This function F(s,z) is then analytic in s and in 2 for all finite complex s and for IzI<,o(s). It is the complete complex iterate of F(z) and is also the analytic iterate of F(2).
 
 Theorem II. If the radius of convergence of the series in (10) is ,o=O, then the radius of convergence p(s) of the k=w series 2 f,\$(s)s' is =O for almost all complex s and for k=l
 
@@ -370,9 +368,7 @@ If, on the other hand, the (pz + 1) numbers xi can be found to satisfy (I 5), th
 
 $$A^k \le |p(0)|, |s(0)| < t^{n+1}; \frac{1}{|x_i|} < \frac{A}{\alpha} \text{ and } |p(x_i)| < B^k.$$
 
-Moreover we can estimate s'(x,) ( by noting that it takes its smallest vahte
-
-when the pi are the closest to each other, that is when
+Moreover we can estimate s'(x,) ( by noting that it takes its smallest vahte when the pi are the closest to each other, that is when
 
 $$x_{j+1} - x_j = \frac{\alpha}{nA}$$
 

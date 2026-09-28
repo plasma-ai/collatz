@@ -158,9 +158,7 @@ For (ii), let  $z_{k+1,k-1} = 2a_{k-1}$ . If  $x_{k-1} = y_{k-1} = a_{k-1}$ , we
 
 *Proof.* We prove the statements by induction on k. For k = m, both  $(i)_m$  and  $(ii)_m$  hold, because  $z_{m+1,m} = 0$ . For the induction step, suppose that  $(i)_{k+1}$  and  $(ii)_{k+1}$  hold. We need to establish  $(i)_k$  and  $(ii)_k$ .
 
-We first show (i)<sub>k</sub>. Suppose  $z_{k+1,k-1} > a_{k-1}$ . Towards a contradiction, assume that  $z_{k+1,k} \ge a_k$ . Since  $z_{k+1,k-1} > a_{k-1}$  and the algorithm does not increase the entry in position k-1 above  $a_{k-1}$  at step k+1, we have  $z_{k+2,k-1} > a_{k-1}$ . Because  $z_{k+1,k} \ge a_k$  and the algorithm
-
-either leaves the entry in position k at step k+1 untouched or decreases it by  $a_k$  or  $a_k+1$ , we get that either  $z_{k+2,k}=z_{k+1,k}$  or  $z_{k+2,k}\in\{2a_k,2a_k+1\}$ . We handle these cases separately.
+We first show (i)<sub>k</sub>. Suppose  $z_{k+1,k-1} > a_{k-1}$ . Towards a contradiction, assume that  $z_{k+1,k} \ge a_k$ . Since  $z_{k+1,k-1} > a_{k-1}$  and the algorithm does not increase the entry in position k-1 above  $a_{k-1}$  at step k+1, we have  $z_{k+2,k-1} > a_{k-1}$ . Because  $z_{k+1,k} \ge a_k$  and the algorithm either leaves the entry in position k at step k+1 untouched or decreases it by  $a_k$  or  $a_k+1$ , we get that either  $z_{k+2,k}=z_{k+1,k}$  or  $z_{k+2,k}\in\{2a_k,2a_k+1\}$ . We handle these cases separately.
 
 Suppose  $z_{k+2,k} \in \{2a_k, 2a_k+1\}$ . By (i) $_{k+1}$ ,  $z_{k+2,k+1} < a_{k+1}$ . It follows from Lemma 2.3 that, if  $z_{k+2,k} = 2a_k$ , then  $z_{k+2,k-1} \le a_{k-1}$ , and if  $z_{k+2,k} = 2a_k+1$ , then  $z_{k+2,k-1} = 0$ . Since one of the first two rules is applied at step k+1, we have that  $z_{k+1,k-1} < a_{k-1}$ . This contradicts our assumption that  $z_{k+1,k-1} > a_{k-1}$ .
 
@@ -430,9 +428,7 @@ We first explain informally the construction of  $\mathscr{A}_1$ . Suppose we ta
 
 $$(v_1, v_2, v_3, z_{k-3}) \mapsto (z'_k, v'_1, v'_2, v'_3),$$
 
-for a certain triple  $(v_1',v_2',v_3')\in \Sigma_a^3$  with  $A(P(i,l),v_1,v_2,v_3,z_{k-3},z_k',v_1',v_2',v_3')$ . The values in the moving window for step k-1 will be  $(v_1',v_2',v_3',z_{k-4})$ . Because the value of  $z_k'$  is only determined at step k, and thus at the same time  $z_{k-3}'$  is being read, we are required to store the value of  $z_k'$  for three steps. In order to save this information when moving from state to state, we introduce another triple  $(w_1,w_2,w_3)\in \Sigma_a^3$ . This triple will always contain the last three digits of z'. That means that before step k,  $(w_1,w_2,w_3)=(z_k',z_{k-1}',z_{k-2}')$ . We now define the set of states of  $\mathscr{A}_1$  as the set of quadruples (i,l,v,w), where  $i\leq v$ ,  $l\in\{0,1\}$ ,
-
- $v, w \in \Sigma_a^3$ . The idea is that in each state of the automaton the pair (i, l) codes the relevant part of the continued fraction expansion, v contains the entries of the moving window, and  $w \in \Sigma_a^3$  the values of  $z'_k$  that we needed to save. The automaton moves from one of these states to another according to the rules described in Algorithm 1.
+for a certain triple  $(v_1',v_2',v_3')\in \Sigma_a^3$  with  $A(P(i,l),v_1,v_2,v_3,z_{k-3},z_k',v_1',v_2',v_3')$ . The values in the moving window for step k-1 will be  $(v_1',v_2',v_3',z_{k-4})$ . Because the value of  $z_k'$  is only determined at step k, and thus at the same time  $z_{k-3}'$  is being read, we are required to store the value of  $z_k'$  for three steps. In order to save this information when moving from state to state, we introduce another triple  $(w_1,w_2,w_3)\in \Sigma_a^3$ . This triple will always contain the last three digits of z'. That means that before step k,  $(w_1,w_2,w_3)=(z_k',z_{k-1}',z_{k-2}')$ . We now define the set of states of  $\mathscr{A}_1$  as the set of quadruples (i,l,v,w), where  $i\leq v$ ,  $l\in\{0,1\}$ , $v, w \in \Sigma_a^3$ . The idea is that in each state of the automaton the pair (i, l) codes the relevant part of the continued fraction expansion, v contains the entries of the moving window, and  $w \in \Sigma_a^3$  the values of  $z'_k$  that we needed to save. The automaton moves from one of these states to another according to the rules described in Algorithm 1.
 
 Here is the definition of the automaton  $\mathcal{A}_1 = (S_1, I_1, T_1, F_1)$ .
 

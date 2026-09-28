@@ -18,9 +18,7 @@ log α1, . . . , log α<sup>m</sup> are linearly independent over Q.
 
 Then γ + β<sup>1</sup> log α<sup>1</sup> + · · · + β<sup>m</sup> log α<sup>m</sup> 6= 0.
 
-One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an
-
-extremely powerful tool, not only in transcendence theory, but also in applications which do not have anything to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved by Baker himself and others. We will give some applications to certain Diophantine equations.
+One may ask about quantitative versions of this theorem, i.e., can we give a strictly positive lower bound for the absolute value of the left-hand side? In 1967, Baker indeed obtained such a lower bound, which we conveniently refer to as a 'lower bound for a linear form in logarithms'. Baker's lower bound turned out to be an extremely powerful tool, not only in transcendence theory, but also in applications which do not have anything to do with transcendence, such as Diophantine equations and Gauss' class number 1 problem. For this reason, Baker's lower bound from 1967 was improved by Baker himself and others. We will give some applications to certain Diophantine equations.
 
 We recall a lower bound for linear forms in logarithms by Baker from 1975. Recall that the height H(α) of α ∈ Q is the maximum of the absolute values of the coefficients of the primitive minimal polynomial F<sup>α</sup> of α.
 
@@ -223,9 +221,7 @@ The next lemma states that given  $\alpha \in O_K \setminus \{0\}$ , we can find
 
 $$c^{-1}|N_{K/\mathbb{Q}}(\alpha)|^{1/d}\leqslant |\overline{\varepsilon\alpha}|\leqslant c|N_{K/\mathbb{Q}}(\alpha)|^{1/d}.$$
 
-Proof. In general, if L is a lattice in  $\mathbb{R}^r$ , then for every point  $\mathbf{x} \in \mathbb{R}^r$  there is a point  $\mathbf{u} \in L$  such that  $\|\mathbf{u} - \mathbf{x}\|_2 \leq c(L)$  for some number c(L) depending only on L. This c(L) can be computed in terms of a basis of L. By applying this with  $L = \log(O_K^*)$ , we see that there is an effectively computable number  $c_1 > 0$ ,
-
-depending on the lattice  $\overrightarrow{\log}(O_K^*)$ , such that for every  $\mathbf{x} \in \mathbb{R}^r$  there is  $\varepsilon \in O_K^*$  with  $\|\mathbf{x} - \overrightarrow{\log}(\varepsilon)\|_2 \leqslant c_1$ . This implies
+Proof. In general, if L is a lattice in  $\mathbb{R}^r$ , then for every point  $\mathbf{x} \in \mathbb{R}^r$  there is a point  $\mathbf{u} \in L$  such that  $\|\mathbf{u} - \mathbf{x}\|_2 \leq c(L)$  for some number c(L) depending only on L. This c(L) can be computed in terms of a basis of L. By applying this with  $L = \log(O_K^*)$ , we see that there is an effectively computable number  $c_1 > 0$ , depending on the lattice  $\overrightarrow{\log}(O_K^*)$ , such that for every  $\mathbf{x} \in \mathbb{R}^r$  there is  $\varepsilon \in O_K^*$  with  $\|\mathbf{x} - \overrightarrow{\log}(\varepsilon)\|_2 \leqslant c_1$ . This implies
 
 $$|x_i - \log |\sigma_i(\varepsilon)|| \leq c_1 \text{ for } i = 1, \dots, r,$$
 
@@ -502,9 +498,7 @@ The last inequality is called the strong triangle inequality or ultrametric ineq
 
 $$(5.10) |a_1 + \dots + a_r|_p = |a_1|_p.$$
 
-The strong triangle inequality implies that the p-adic absolute value |·|<sup>p</sup> defines a metric d<sup>p</sup> on Q, given by dp(x − y) := |x − y|p. Two numbers x, y ∈ Q are p-adically
-
-close, if dp(x − y) is small, which means that x − y = a/b where a, b are coprime integers and a is divisible by a high power of p. From topology it is known how to complete a metrical space, by adding to this space the limits of all its Cauchy sequences. The metrical completion of Q with metric d<sup>p</sup> is denoted Qp. As it turns out, addition and multiplication on Q can be extended to Qp, and this makes Q<sup>p</sup> into a field, the field of p-adic numbers. In Diophantine approximation, | · |<sup>p</sup> and Q<sup>p</sup> have the same 'status' as the ordinary absolute value and R, and many results in Diophantine approximation and transcendence theory have analogues in the p-adic setting. We will not go into this.
+The strong triangle inequality implies that the p-adic absolute value |·|<sup>p</sup> defines a metric d<sup>p</sup> on Q, given by dp(x − y) := |x − y|p. Two numbers x, y ∈ Q are p-adically close, if dp(x − y) is small, which means that x − y = a/b where a, b are coprime integers and a is divisible by a high power of p. From topology it is known how to complete a metrical space, by adding to this space the limits of all its Cauchy sequences. The metrical completion of Q with metric d<sup>p</sup> is denoted Qp. As it turns out, addition and multiplication on Q can be extended to Qp, and this makes Q<sup>p</sup> into a field, the field of p-adic numbers. In Diophantine approximation, | · |<sup>p</sup> and Q<sup>p</sup> have the same 'status' as the ordinary absolute value and R, and many results in Diophantine approximation and transcendence theory have analogues in the p-adic setting. We will not go into this.
 
 To gave a flavour, we give an analogue of Corollary 5.3 in the case that α1, . . . , α<sup>m</sup> are rational numbers. There is a more general version for algebraic α1, . . . , α<sup>m</sup> but it requires knowledge of algebraic number theory to state this.
 

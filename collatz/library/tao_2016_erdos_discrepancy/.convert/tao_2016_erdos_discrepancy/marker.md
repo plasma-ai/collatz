@@ -738,9 +738,9 @@ and by repeating the rest of the arguments in Section 4 (carrying along the  $\c
 
 # Acknowledgments
 
-The author is supported by NSF grant DMS-0649473 and by a Simons Investigator Award. The author thanks Uwe Stroinski for suggesting a possible connection between Elliott-type results and the Erdős discrepancy problem, leading to the blog post at terrytao.wordpress.com/2015/09/11 in which it was shown that a (non-averaged) version of the Elliott conjecture implied Theorem 1.1. Shortly
+The author is supported by NSF grant DMS-0649473 and by a Simons Investigator Award. The author thanks Uwe Stroinski for suggesting a possible connection between Elliott-type results and the Erdős discrepancy problem, leading to the blog post at terrytao.wordpress.com/2015/09/11 in which it was shown that a (non-averaged) version of the Elliott conjecture implied Theorem 1.1. Shortly afterwards, the author obtained the averaged version of that conjecture in [\[21\]](#page-26-2), which turned out to be sufficient to complete the argument. The author also thanks Timothy Gowers for helpful discussions and encouragement, as well as Cristóbal Camarero, Christian Elsholtz, Andrew Granville, Gergely Harcos, Gil Kalai, Joseph Najnudel, Royce Peng, Uwe Stroinski, and anonymous blog commenters for corrections and comments on the above-mentioned blog post and on other previous versions of this manuscript. Finally, we thank the anonymous referee for a thorough reading of the manuscript and for many comments and corrections.
 
-<span id="page-25-13"></span>afterwards, the author obtained the averaged version of that conjecture in [\[21\]](#page-26-2), which turned out to be sufficient to complete the argument. The author also thanks Timothy Gowers for helpful discussions and encouragement, as well as Cristóbal Camarero, Christian Elsholtz, Andrew Granville, Gergely Harcos, Gil Kalai, Joseph Najnudel, Royce Peng, Uwe Stroinski, and anonymous blog commenters for corrections and comments on the above-mentioned blog post and on other previous versions of this manuscript. Finally, we thank the anonymous referee for a thorough reading of the manuscript and for many comments and corrections.
+<span id="page-25-13"></span>
 
 ### References
 

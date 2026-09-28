@@ -87,9 +87,7 @@ For fixed values of the parameters  $\mu$  and  $\varrho$ , the leading coeffici
 
 $$\frac{16\mu}{9\lambda^3\sigma} = \frac{16}{9(\log \varrho)^3} \cdot \frac{16\mu}{(1+2\mu-\mu^2)^4}$$
 
-when h tends to infinity. The first factor  $(16/9)(\log \varrho)^{-3}$  already occurred in Théorème 2 of [5], while the second is equal to 1 for  $\mu = 1$ . When h is large, the optimal values for  $\mu$  are thus close to 0.63... where the factor  $16\mu/(1+2\mu-\mu^2)^4$ , viewed as a function of  $\mu$ , has a local minimum with
-
-value 0.83 . . . . Tables 2 and 3 in Section 4 illustrate the convergence of µ to 0.63 . . . as h grows.
+when h tends to infinity. The first factor  $(16/9)(\log \varrho)^{-3}$  already occurred in Théorème 2 of [5], while the second is equal to 1 for  $\mu = 1$ . When h is large, the optimal values for  $\mu$  are thus close to 0.63... where the factor  $16\mu/(1+2\mu-\mu^2)^4$ , viewed as a function of  $\mu$ , has a local minimum with value 0.83 . . . . Tables 2 and 3 in Section 4 illustrate the convergence of µ to 0.63 . . . as h grows.
 
 In order to make the comparison with the results in [5, 6] more apparent, we give analogues of Corollaires 1 and 2 of [5]. Set
 
@@ -187,9 +185,7 @@ Let  $\underline{\xi} = (\xi_1, \dots, \xi_\ell)$  be a point in  $\mathcal{S}$ 
 
 $$1 \ge \xi_1 \ge \dots \ge \xi_\ell \ge 0,$$
 
-since otherwise, permuting coordinates  $\xi_i < \xi_j$  with i < j would produce a point  $\underline{\xi}'$  for which  $P(\underline{\xi}')$  is smaller. We remark now that for any index k with  $2 \le k \le \ell$  and any real number y in the interval  $-\xi_k \le y \le \xi_1$ , the point  $(\xi_1 - y, \dots, \xi_k + y, \dots)$  obtained from  $\underline{\xi}$  by modifying only the first and kth coordinates lies in S. Since P attains its minimal value on S at  $\xi$ ,
-
-the partial derivative
+since otherwise, permuting coordinates  $\xi_i < \xi_j$  with i < j would produce a point  $\underline{\xi}'$  for which  $P(\underline{\xi}')$  is smaller. We remark now that for any index k with  $2 \le k \le \ell$  and any real number y in the interval  $-\xi_k \le y \le \xi_1$ , the point  $(\xi_1 - y, \dots, \xi_k + y, \dots)$  obtained from  $\underline{\xi}$  by modifying only the first and kth coordinates lies in S. Since P attains its minimal value on S at  $\xi$ , the partial derivative
 
 $$-\xi_1 + \xi_k + (k-1)\mu = -\frac{\partial P}{\partial x_1}(\underline{\xi}) + \frac{\partial P}{\partial x_k}(\underline{\xi}) = \frac{\partial}{\partial y} P(\xi_1 - y, \dots, \xi_k + y, \dots) \Big|_{y=0}$$
 
@@ -407,9 +403,7 @@ for any α ≥ 5/2, while the reverse inequalities, obtained by exchanging the u
 
 When α = 2, the function x 7→ x <sup>2</sup>/(x − H) attains its minimal value p in (8) at x = 2H, and reaches its maximal value at the extremities H + H<sup>2</sup> + 1/4 ± 1/2 of the interval. The estimate (11) is thus verified.
 
-We now proceed to show that L ≥ 4 and K ≥ 8, hence N ≥ 32. The lower bound L ≥ 4 immediately follows from (8), since H ≥ 2. As for K,
-
-using the definitions of k, V and W, we can write
+We now proceed to show that L ≥ 4 and K ≥ 8, hence N ≥ 32. The lower bound L ≥ 4 immediately follows from (8), since H ≥ 2. As for K, using the definitions of k, V and W, we can write
 
 $$\sqrt{kLa_1a_2} = \frac{L^{3/2}\sqrt{a_1a_2}}{6U} + \frac{1}{2}\sqrt{\left(\frac{L^{3/2}}{3U}\right)^2 a_1a_2 + \frac{4}{3}\frac{L}{U}(a_1 + a_2) + \frac{8}{3}\frac{L^{3/2}}{U}\sqrt{a_1a_2}}.$$
 
@@ -729,9 +723,7 @@ We now show that C'' is a decreasing function of  $h, a_1, a_2$ , for any values
 
 $$T := \frac{\log(C'(h+\lambda/\sigma)^2 a_1 a_2)}{(h+\lambda/\sigma)^2 a_1 a_2}$$
 
-is itself decreasing, since the other two terms C and  $\sqrt{\omega\theta} (h+\lambda/\sigma)^{-1} (a_1a_2)^{-1}$  are clearly decreasing, as is the factor  $(1+\lambda/(h\sigma))^2$ . For that purpose, we
-
-use (21) to write
+is itself decreasing, since the other two terms C and  $\sqrt{\omega\theta} (h+\lambda/\sigma)^{-1} (a_1a_2)^{-1}$  are clearly decreasing, as is the factor  $(1+\lambda/(h\sigma))^2$ . For that purpose, we use (21) to write
 
 $$C'(h+\lambda/\sigma)^2 a_1 a_2 = \frac{\omega^{3/2} \theta^{1/2} H^2 a_1 a_2}{6\lambda} + \frac{1}{2} \sqrt{\frac{\omega^3 \theta H^4 a_1^2 a_2^2}{9\lambda^2} + \frac{8\omega^{9/4} \theta^{5/4} H^{7/2} a_1^{3/2} a_2^{3/2}}{3\lambda} + \frac{4}{3} a_1 a_2 (a_1 + a_2) \frac{\omega^2 \theta H^3}{\lambda}}.$$
 

@@ -54,9 +54,7 @@ Another property of such a nontrivial cycle was investigated by Simons and de We
 
 **Definition 5.** Let  $n, C(n), \ldots, C^i(n) = n$  be a nontrivial cycle. (That is, n > 2.) Let us call it an m-cycle if it has exactly m local minima (and therefore also exactly m local maxima).
 
-Simons and de Weger [11] proved that  $m \geq 68$  for every nontrivial cycle. Based on the rate of growth of  $X_0$  in the year 2005, when [11] appeared, they estimated that bounds on m like  $m \geq 77$  were unlikely to be obtained before the year 2419. In an updated version
-
-of the paper [12] in 2010, the same authors used what was then a new bound  $X_0$  to prove that  $m \geq 76$ . Regarding future bounds, estimates suggested that  $m \geq 83$  could not be reached before the year 2429 if progress on  $X_0$  maintained the then-current pace and no new insights into the topic emerged. In 2018, Hercher [4, 5]—using his newly derived bound on  $X_0$ —proved that  $m \geq 77$ .
+Simons and de Weger [11] proved that  $m \geq 68$  for every nontrivial cycle. Based on the rate of growth of  $X_0$  in the year 2005, when [11] appeared, they estimated that bounds on m like  $m \geq 77$  were unlikely to be obtained before the year 2419. In an updated version of the paper [12] in 2010, the same authors used what was then a new bound  $X_0$  to prove that  $m \geq 76$ . Regarding future bounds, estimates suggested that  $m \geq 83$  could not be reached before the year 2429 if progress on  $X_0$  maintained the then-current pace and no new insights into the topic emerged. In 2018, Hercher [4, 5]—using his newly derived bound on  $X_0$ —proved that  $m \geq 77$ .
 
 With the current best bound on  $X_0$ , Simons and de Weger [11, 12] suggested that with methods of their paper  $m \geq 83$  could be proven.<sup>2</sup> In this paper, we prove that  $m \geq 92$ .
 
@@ -123,9 +121,7 @@ Similarly, for odd  $k_i$  we get
 $$C^{k_i+1}(n_i) = \frac{(2(2a+1)+1)\cdot 3^{k_i} - 1}{2} = \frac{4a\cdot 3^{k_i} + 3\cdot 3^{k_i} - 1}{2}$$
 $$= 2a\cdot 3^{k_i} + \frac{3^{k_i+1} - 1}{2}$$
 
-and therefore  $C^{k_i+2}(n_i) = a \cdot 3^{k_i} + \frac{3^{k_i+1}-1}{4}$ . Now this is  $C^{k_i+1}(n_i')$  with  $n_i' = \frac{n_i-1}{2} = a \cdot 2^{k_i+1} + 3 \cdot 2^{k_i-1} - 1$ , too: By  $n_i' \equiv 2^{k_i-1} - 1 \pmod{2^{k_i}}$ , we know  $C^{k_i}(n_i') = a \cdot 2 \cdot 3^{k_i-1} + \frac{3^{k_i-1}-1}{2}$ . As
-
- $k_i$  is odd,  $C^{k_i}(n_i')$  is odd, too, and we get
+and therefore  $C^{k_i+2}(n_i) = a \cdot 3^{k_i} + \frac{3^{k_i+1}-1}{4}$ . Now this is  $C^{k_i+1}(n_i')$  with  $n_i' = \frac{n_i-1}{2} = a \cdot 2^{k_i+1} + 3 \cdot 2^{k_i-1} - 1$ , too: By  $n_i' \equiv 2^{k_i-1} - 1 \pmod{2^{k_i}}$ , we know  $C^{k_i}(n_i') = a \cdot 2 \cdot 3^{k_i-1} + \frac{3^{k_i-1}-1}{2}$ . As $k_i$  is odd,  $C^{k_i}(n_i')$  is odd, too, and we get
 
 $$C^{k_i+1}(n_i') = a \cdot 3^{k_i} + \frac{3^{k_i} - 1}{4} = C^{k_i+2}(n_i).$$
 

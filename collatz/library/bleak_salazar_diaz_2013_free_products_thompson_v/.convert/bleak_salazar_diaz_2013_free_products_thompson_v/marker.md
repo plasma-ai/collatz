@@ -115,9 +115,7 @@ We note that given any  $v \in V$ , there is an induced "action" on "most" of th
 
 #### 2.3 Revealing pairs
 
-We will make use of Brin's revealing pair technology (see [4]) in order to define interesting subsets of the Cantor Set  $\mathfrak{C}$  for specific elements of V. The general argument can be given
-
-without using revealing pairs, but they provide a useful context for our discussion. We will define here everything which is required for this note. Lemmas and corollaries appearing in this subsection before Lemma 2.4 can all either be found in [4] or in [12], or are easy consequences of the results found therein.
+We will make use of Brin's revealing pair technology (see [4]) in order to define interesting subsets of the Cantor Set  $\mathfrak{C}$  for specific elements of V. The general argument can be given without using revealing pairs, but they provide a useful context for our discussion. We will define here everything which is required for this note. Lemmas and corollaries appearing in this subsection before Lemma 2.4 can all either be found in [4] or in [12], or are easy consequences of the results found therein.
 
 For the tree pair P = (D, R), we can consider the common tree  $C = D \cap R$ , which is the finite rooted subtree of  $\mathcal{T}_2$  with each node a node of both D and R. Each leaf of C is either the root of a descending subtree of D, or the root of a descending subtree of D (in either such case, we call these descending trees *components of*  $D \setminus R$  or of  $R \setminus D$ , as the case may be), or a leaf of both D and R (in this case, we call the leaf a neutral leaf of P).
 
@@ -445,9 +443,7 @@ Each subsubsection which follows carries out an algebraic selection of a subgrou
 
 Our first step is use Proposition 10.1 of [4] to pass to powers of  $\alpha$ ,  $\beta$ , and  $\gamma$  so that none of the resulting elements admit non-trivial finite orbits. In this subsubsection we will also develop some notation for various sets and quantities which will be important in the remainder.
 
-By Lemma 2.8 we see that  $\alpha$  and  $\beta$  have various components of support, some of which may be common to both elements. Each of the remaining components of support of  $\alpha$  or  $\beta$  will be disjoint from the support of  $\beta$  or  $\alpha$ , respectively. In particular, we can give name to these sets as follows. Let  $\{A_i\}_{i=1}^r$  represent the components of support of  $\alpha$  which are disjoint from
-
-the components of support of  $\beta$ . Let  $\{B_j\}_{j=1}^s$  represent the components of support of  $\beta$  which are disjoint from the components of support of  $\alpha$ . Finally, let  $\{C_k\}_{k=1}^t$  represent the common components of support of  $\alpha$  and  $\beta$ .
+By Lemma 2.8 we see that  $\alpha$  and  $\beta$  have various components of support, some of which may be common to both elements. Each of the remaining components of support of  $\alpha$  or  $\beta$  will be disjoint from the support of  $\beta$  or  $\alpha$ , respectively. In particular, we can give name to these sets as follows. Let  $\{A_i\}_{i=1}^r$  represent the components of support of  $\alpha$  which are disjoint from the components of support of  $\beta$ . Let  $\{B_j\}_{j=1}^s$  represent the components of support of  $\beta$  which are disjoint from the components of support of  $\alpha$ . Finally, let  $\{C_k\}_{k=1}^t$  represent the common components of support of  $\alpha$  and  $\beta$ .
 
 For each component of support  $C_k$ , fix non-trivial integers  $m_k$  and  $n_k$  so that  $\alpha^{m_k}\beta^{n_k}$  has trivial action over  $C_k$ . These integers exist by Corollary 2.9.
 
@@ -586,9 +582,7 @@ For each  $x \in R$ , set  $U_x = \mathfrak{C}_{n_x}$ . For each  $y \in A$ , se
 
 Set  $\mathcal{N}_a = \bigcup_{y \in A} V_y$ . This is a generalized neighborhood of the attracting fixed points of  $\gamma$  and  $\theta$  lying entirely in the supports of  $\gamma$  and  $\theta$ .
 
-Denote by M the set  $(\operatorname{Supp}(\gamma) \cup \operatorname{Supp}(\theta)) \setminus (\mathcal{N}_r \cup \mathcal{N}_a)$ . This is the set of potential support of  $\omega$  away from the neighborhoods of the attracting and repelling fixed points of  $\gamma$  and  $\theta$ . (The set M
-
-is the "middle" of the potential support of  $\omega$ .) The set M decomposes as a disjoint union of sets  $M_c = M \setminus \operatorname{Supp}(\alpha^x \beta^y), M_g = M \cap \operatorname{Supp}(\gamma) \cap \operatorname{Supp}(\alpha^x \beta^y), \text{ and } M_t = M \cap \operatorname{Supp}(\theta) \cap \operatorname{Supp}(\alpha^x \beta^y).$ 
+Denote by M the set  $(\operatorname{Supp}(\gamma) \cup \operatorname{Supp}(\theta)) \setminus (\mathcal{N}_r \cup \mathcal{N}_a)$ . This is the set of potential support of  $\omega$  away from the neighborhoods of the attracting and repelling fixed points of  $\gamma$  and  $\theta$ . (The set M is the "middle" of the potential support of  $\omega$ .) The set M decomposes as a disjoint union of sets  $M_c = M \setminus \operatorname{Supp}(\alpha^x \beta^y), M_g = M \cap \operatorname{Supp}(\gamma) \cap \operatorname{Supp}(\alpha^x \beta^y), \text{ and } M_t = M \cap \operatorname{Supp}(\theta) \cap \operatorname{Supp}(\alpha^x \beta^y).$
 
 We now use M to further decompose the sets  $U_x$  and  $V_y$  for  $x \in R$  and  $y \in A$ . Given  $x \in U_x$  set
 

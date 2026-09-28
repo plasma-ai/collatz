@@ -61,9 +61,7 @@ Théorème 1. Soient a=p/q un rationne l >1, *e* un réel >0 et d, H, m>2 troi s
 
 $$c = \frac{m(m-1)(\log(\alpha^{1/m}-1)-\log(\alpha^{1/m}+1))}{d(m-1+\log b)+(d-1)m \log(\alpha^{1/m}+1)+\log(\alpha^{1/m}-1)}$$
 
-pourvu que c soi t positi f (ce qui est l e cas s i m est assez grand)
-
-et que H soi t assez grand en fonctio n de r , m, **É** et d (ces conditions peuvent être explicitées).
+pourvu que c soi t positi f (ce qui est l e cas s i m est assez grand) et que H soi t assez grand en fonctio n de r , m, **É** et d (ces conditions peuvent être explicitées).
 
 Ce résultat permet par exemple d'obtenir *fj(log* 3) = 14,7. En 1964 Baker démontre [4] ^(lo g 2)= 12,5. Ce résultat est amélioré en 1978 par Apéry [2,11] qui donne /j(lo g 2)= 4,622... et indépendamment par Danilov [12] . On trouve les calcul s effectif s correspondants dans un articl e d'Allad i et Robinson de 1980 [1] . Il s considèrent l'intégrale
 
@@ -87,9 +85,7 @@ $$\mu = 1 + \frac{\log(\tau_2|t|)+1}{\log(\tau_2/|t|)-1}$$
 
 e st une mesure effectiv e d'irrationalité de log(l-t/s) .
 
-On obtien t comme corollair <sup>e</sup> */j(n^)=* 8,309 986... En 1980 G.V. Chudnovsky donne une théorie générale utilisan t les groupes de monodromie des équations différentielles satisfaite s par les fonctions hypergéométriques [7] et démontre qu'i l est possible d'obtenir le s approximants de Padé de type I de systèmes plus généraux de fonctions hypergéométriques. En 1982, Chudnovsky donne /j(lo g 2)= 4,269 6549 [8] et *fj(-n^) =* 5,817... [9] et annonce *fj(log* 2)= 4,134 400 029 e t *pinjj^) <sup>=</sup>* 5,732... . I l explique que ces résultats s'obtiennent aussi par des considérations de monodromie mais que les polynômes obtenus ne
-
-sont plus des approximants de Padé des fonction s ypergéométriques considérées. D'autre par t les calcul s explicite s ne sont pas aisés car l es approximations utilisées vérifient des relation s de récurrence linéaires compliquées.
+On obtien t comme corollair <sup>e</sup> */j(n^)=* 8,309 986... En 1980 G.V. Chudnovsky donne une théorie générale utilisan t les groupes de monodromie des équations différentielles satisfaite s par les fonctions hypergéométriques [7] et démontre qu'i l est possible d'obtenir le s approximants de Padé de type I de systèmes plus généraux de fonctions hypergéométriques. En 1982, Chudnovsky donne /j(lo g 2)= 4,269 6549 [8] et *fj(-n^) =* 5,817... [9] et annonce *fj(log* 2)= 4,134 400 029 e t *pinjj^) <sup>=</sup>* 5,732... . I l explique que ces résultats s'obtiennent aussi par des considérations de monodromie mais que les polynômes obtenus ne sont plus des approximants de Padé des fonction s ypergéométriques considérées. D'autre par t les calcul s explicite s ne sont pas aisés car l es approximations utilisées vérifient des relation s de récurrence linéaires compliquées.
 
 Dans l e cas de plusieur s logarithmes G. Rhin et P. Toffi n ont donné [17] le s approximants de Padé de type I I de 1, log(l-hx^z) , . . . , log(l-ttx^z). On obtien t alor s l e résultat d'approximation suivant :
 
@@ -140,7 +136,7 @@ on obtient des majorations du type
 
 $$0 < |I_n| \le e^{an}, |b_n| \le e^{bn}.$$
 
-Il suffit alors d'utiliser des versions explicites du théorème des nombres premiers pour majorer  $\ d_n$  et l'on obtient si  $\ a \!<\! -1.$ 
+Il suffit alors d'utiliser des versions explicites du théorème des nombres premiers pour majorer  $\ d_n$  et l'on obtient si a<-l.
 
 $$\mu(\log(1-z)) = -\frac{b+1}{a+1} + 1.$$
 

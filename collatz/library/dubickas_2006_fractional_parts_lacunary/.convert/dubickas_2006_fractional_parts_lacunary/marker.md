@@ -82,9 +82,7 @@ All results stated in this section will be proved in Section 5.
 
 #### 3. Proof of Theorem 4
 
-Let  $k_0 > \nu$  be an integer. Set  $T_n := t_n \sum_{j=n+1}^{\infty} t_j^{-1}$  for  $n = 0, 1, 2, \ldots$  and  $I_0 = [(k_0 - \nu)/t_0, (k_0 - \nu + T_0)/t_0]$ . It is clear that  $\{\zeta t_0 + \nu\} \leq T_0$  for each  $\zeta \in I_0$ . Suppose we have n closed intervals  $I_{n-1} \subseteq I_{n-2} \subseteq \cdots \subseteq I_0$ , where  $I_j = [(k_j - \nu)/t_j, (k_j - \nu + T_j)/t_j], k_j \in \mathbb{Z}$ , such that for each  $\zeta \in I_{n-1}$  the inequality  $\{\zeta t_j + \nu\} \leq T_j$  holds for every  $j = 0, 1, \ldots, n-1$ . We claim that
-
-there is an interval  $I_n = [(k_n - \nu)/t_n, (k_n - \nu + T_n)/t_n] \subseteq I_{n-1}$  with  $k_n \in \mathbb{Z}$ , such that  $\{\zeta t_n + \nu\} \leq T_n$  for each  $\zeta \in I_n$ .
+Let  $k_0 > \nu$  be an integer. Set  $T_n := t_n \sum_{j=n+1}^{\infty} t_j^{-1}$  for  $n = 0, 1, 2, \ldots$  and  $I_0 = [(k_0 - \nu)/t_0, (k_0 - \nu + T_0)/t_0]$ . It is clear that  $\{\zeta t_0 + \nu\} \leq T_0$  for each  $\zeta \in I_0$ . Suppose we have n closed intervals  $I_{n-1} \subseteq I_{n-2} \subseteq \cdots \subseteq I_0$ , where  $I_j = [(k_j - \nu)/t_j, (k_j - \nu + T_j)/t_j], k_j \in \mathbb{Z}$ , such that for each  $\zeta \in I_{n-1}$  the inequality  $\{\zeta t_j + \nu\} \leq T_j$  holds for every  $j = 0, 1, \ldots, n-1$ . We claim that there is an interval  $I_n = [(k_n - \nu)/t_n, (k_n - \nu + T_n)/t_n] \subseteq I_{n-1}$  with  $k_n \in \mathbb{Z}$ , such that  $\{\zeta t_n + \nu\} \leq T_n$  for each  $\zeta \in I_n$ .
 
 Note that  $\{\zeta t_n + \nu\} \le T_n$  if and only if there is an integer  $k_n$  such that  $k_n \le \zeta t_n + \nu \le k_n + T_n$ , that is,  $\zeta \in [(k_n - \nu)/t_n, (k_n - \nu + T_n)/t_n] = I_n$ . Clearly,  $I_n \subseteq I_{n-1}$  if and only if  $(k_n - \nu)/t_n \ge (k_{n-1} - \nu)/t_{n-1}$  and  $(k_n - \nu + T_n)/t_n \le (k_{n-1} - \nu + T_{n-1})/t_{n-1}$ . Setting  $s_n := (k_{n-1} - \nu)t_n/t_{n-1} + \nu$ , we see that these inequalities hold if
 
@@ -110,9 +108,7 @@ We will construct the sequence of closed nested intervals  $I_0, I_1, I_2, \ldot
 
 We begin with m=0. Note that  $\delta/r<1/2r<0.52<1-w$  for  $r\geq0.97$ . Hence we can take any subinterval of length  $\delta/rt_0<\delta/rt_{-1}$  of the interval  $[(k_{-1}-\nu)/t_{-1},(k_{-1}-\nu+1-w)/t_{-1}]$  of length  $(1-w)/t_{-1}$ , where  $k_{-1}>\nu$  is an arbitrary integer.
 
-For the induction step  $m \to m+1$ , let us suppose that there exist intervals  $I_m \subset I_{m-1} \subset \ldots \subset I_0$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for every  $\zeta \in I_m$  and  $n = -1, 0, 1, \ldots, gm-1$ . It remains to show that there is an interval  $I_{m+1} \subset I_m$  of length  $\delta/rt_{g(m+1)}$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for each  $\zeta \in I_{m+1}$  and  $n = gm, gm+1, \ldots, g(m+1)-1$ . Write  $I_m = [v, v']$ . For each
-
- $n \in \{gm, gm+1, \dots, g(m+1)-1\}$ , let  $S_n$  be the set of points of the form  $(k-v-w)/t_n$ , where  $k \in \mathbb{Z}$ , in the interval  $[v-w/t_n, v']$ . There are at most  $1+w+t_n|I_m|$  such points; at most  $1+t_n|I_m|$  of them belong to the interval  $I_m$ .
+For the induction step  $m \to m+1$ , let us suppose that there exist intervals  $I_m \subset I_{m-1} \subset \ldots \subset I_0$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for every  $\zeta \in I_m$  and  $n = -1, 0, 1, \ldots, gm-1$ . It remains to show that there is an interval  $I_{m+1} \subset I_m$  of length  $\delta/rt_{g(m+1)}$  such that  $\{\zeta t_n + \nu\} \leq 1 - w$  for each  $\zeta \in I_{m+1}$  and  $n = gm, gm+1, \ldots, g(m+1)-1$ . Write  $I_m = [v, v']$ . For each $n \in \{gm, gm+1, \dots, g(m+1)-1\}$ , let  $S_n$  be the set of points of the form  $(k-v-w)/t_n$ , where  $k \in \mathbb{Z}$ , in the interval  $[v-w/t_n, v']$ . There are at most  $1+w+t_n|I_m|$  such points; at most  $1+t_n|I_m|$  of them belong to the interval  $I_m$ .
 
 Let  $J_n$  be the union of all intervals  $(s, s + w/t_n)$ , where  $s \in S_n$ . For each point  $\zeta$  of  $I_m$  which is outside the union of intervals  $\bigcup_{n=gm}^{g(m+1)-1} J_n$  we clearly have  $\{\zeta t_n + v\} \leq 1 - w$ . So it remains to show that  $I_m - \bigcup_{n=gm}^{g(m+1)-1} J_n$  contains a closed interval of length  $\delta/rt_{g(m+1)}$ . The sum of lengths of all intervals in  $\bigcup_{n=gm}^{g(m+1)-1} J_n$  does not exceed
 
@@ -140,9 +136,7 @@ $$= g + r t_{g(m+1)} |I_m|.$$
 
 Hence the set  $I_m - \bigcup_{n=gm}^{g(m+1)-1} J_n$  is an interval from which at most  $g + rt_{g(m+1)}|I_m|$  open intervals are removed. Thus it consists of at most  $1+g+rt_{g(m+1)}|I_m|=1+g+\delta t_{g(m+1)}/t_{gm}$  closed intervals.
 
-We claim that at least one of them is of length  $\geq \delta/rt_{g(m+1)}$ . Clearly, this is the case if  $((1-gw-\delta)\delta/rt_{gm})/(1+g+\delta t_{g(m+1)}/t_{gm}) \geq \delta/rt_{g(m+1)}$ , that is,
-
-tg(m<sup>+</sup>1)(1 − gw − 2δ) ≥ tgm(1 + g). Using tg(m<sup>+</sup>1)/tgm ≥ (1 + r−1)<sup>g</sup> we see that the required inequality holds if
+We claim that at least one of them is of length  $\geq \delta/rt_{g(m+1)}$ . Clearly, this is the case if  $((1-gw-\delta)\delta/rt_{gm})/(1+g+\delta t_{g(m+1)}/t_{gm}) \geq \delta/rt_{g(m+1)}$ , that is, tg(m<sup>+</sup>1)(1 − gw − 2δ) ≥ tgm(1 + g). Using tg(m<sup>+</sup>1)/tgm ≥ (1 + r−1)<sup>g</sup> we see that the required inequality holds if
 
 $$gw + 2\delta + (g+1)(1+r^{-1})^{-g} < 1.$$
 

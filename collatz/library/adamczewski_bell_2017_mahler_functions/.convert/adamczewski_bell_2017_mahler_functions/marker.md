@@ -156,11 +156,9 @@ One motivation for proving Theorem 1.3 is that it provides a far-reaching genera
 
 Let  $k \geq 2$  be a natural number. A set  $\mathcal{N} \subset \mathbb{N}$  is said to be k-automatic if there is a finite automaton (more formally a k-deterministic finite automaton) that accepts as input the expansion of n in base k and outputs 1 if  $n \in \mathcal{N}$  and 0 otherwise. For example, the set of Thue-Morse integers  $1, 2, 4, 7, 8, 11, 13, \ldots$ , formed by the integers whose sum of binary digits is odd, is 2-automatic. The associated automaton is given in Figure 1 below. It has two states. This automaton successively reads the binary digits of n (starting, say, from the most significant digit and the initial state  $q_0$ ) and thus ends the reading either in state  $q_0$  or in state  $q_1$ . The initial state  $q_0$  gives the output 0, while  $q_1$  gives the output 1.
 
-Another typical 2-automatic set of integers is given by the powers of 2: 1, 2, 4, 8, 16, .... Though these integers have very simple expansions in base 2, one can observe that this is not the case when writing them in base 3. One of the most important results in the theory of automatic sets formalizes this idea. It says
+Another typical 2-automatic set of integers is given by the powers of 2: 1, 2, 4, 8, 16, .... Though these integers have very simple expansions in base 2, one can observe that this is not the case when writing them in base 3. One of the most important results in the theory of automatic sets formalizes this idea. It says that only very well-behaved sets of integers can be automatic with respect to two multiplicatively independent numbers. Indeed, in 1969 Cobham [12] proved the following result.
 
 **Figure 2.1.** The finite-state automaton recognizing the set of Thue-Morse integers.
-
-that only very well-behaved sets of integers can be automatic with respect to two multiplicatively independent numbers. Indeed, in 1969 Cobham [12] proved the following result.
 
 **Theorem 2.1 (Cobham).** *Let* k *and*  $\ell$  *be two multiplicatively independent integers. Then* a *set*  $\mathcal{N} \subseteq \mathbb{N}$  *is both* k- *and*  $\ell$ -*automatic if and only if it is the union of a finite set and a finite number of arithmetic progressions.* 
 
@@ -178,9 +176,7 @@ $$F_{\mathfrak{P}}(x) = \sum_{n=0}^{\infty} (f(n) \bmod \mathfrak{P}) x^n \in (R
 
 Let *K* be a field of characteristic zero and  $F(x) \in K[[x]]$  be both *k*- and  $\ell$ -Mahler.
 
-**Step 0.** This is a preliminary step. In the introduction, we defined Mahler functions as those satisfying Equation (1.3) but it is not always convenient to work with this
-
-general form of equations. In Sections 4 and 6 we show that there is no loss of generality to work with some more restricted types of functional equations. Also in Section 8, we prove that one can assume without loss of generality some additional assumptions on k and  $\ell$ ; namely that there are primes p and q such that p divides k but does not divide  $\ell$  and q divides  $\ell$  but does not divide k.
+**Step 0.** This is a preliminary step. In the introduction, we defined Mahler functions as those satisfying Equation (1.3) but it is not always convenient to work with this general form of equations. In Sections 4 and 6 we show that there is no loss of generality to work with some more restricted types of functional equations. Also in Section 8, we prove that one can assume without loss of generality some additional assumptions on k and  $\ell$ ; namely that there are primes p and q such that p divides k but does not divide  $\ell$  and q divides  $\ell$  but does not divide k.
 
 **Step 1.** A first observation, proved in Section 5, is that the coefficients of the formal power series F(x) only belong to some finitely generated  $\mathbb{Z}$ -algebra  $R \subseteq K$ . Then we prove the following useful local-global principle: F(x) is a rational function if it has rational reduction modulo a sufficiently large set of maximal ideals of R. Using classical results of commutative algebra about Jacobson rings, we derive from our local-global principle that there is no loss of generality to assume that K is a number field and that R is a localization of the ring of integers of K formed by inverting a positive integer (that is, R is of the form  $\mathcal{O}_K[1/N]$  for some positive integer N).
 
@@ -448,9 +444,7 @@ with  $R_0(x), \ldots, R_r(x) \in K[x]$  and  $R_0(0) = 1$ .
 
 # 7. Links with automatic and regular power series
 
-The aim of this section is to emphasize the relation between k-Mahler, k-regular, and k-automatic power series. We gather some useful facts about automatic and
-
-regular power series that will turn out to be useful for proving Theorem 1.3. We also recall a result of Dumas [14] showing that every k-Mahler power series can be decomposed as the product of a k-regular power series of a special type and the inverse of an infinite product of polynomials. Such a decomposition will play a key role in the proof of Theorem 1.3.
+The aim of this section is to emphasize the relation between k-Mahler, k-regular, and k-automatic power series. We gather some useful facts about automatic and regular power series that will turn out to be useful for proving Theorem 1.3. We also recall a result of Dumas [14] showing that every k-Mahler power series can be decomposed as the product of a k-regular power series of a special type and the inverse of an infinite product of polynomials. Such a decomposition will play a key role in the proof of Theorem 1.3.
 
 ### 7.1. Automatic and regular power series
 
@@ -586,9 +580,7 @@ $$F(x) = \sum_{i=1}^{n} a_i F\left(x^{k^i}\right)$$
 
 for some constants  $a_1, \ldots, a_n \in K$ . Then F(x) is constant.
 
-*Proof.* Let us denote by  $F(x) = \sum_{i \ge 0} f(i)x^i$  the power series expansion of F(x). If F(x) were non-constant, there would be some smallest positive integer  $i_0$  such
-
-that  $f(i_0) \neq 0$ . Thus  $F(x) = \lambda + x^{i_0} F_0(x)$  for some  $\lambda$  in K and some  $F_0(x) \in K[[x]]$ . But taking the coefficient of  $x^{i_0}$  in the right-hand side of the equation
+*Proof.* Let us denote by  $F(x) = \sum_{i \ge 0} f(i)x^i$  the power series expansion of F(x). If F(x) were non-constant, there would be some smallest positive integer  $i_0$  such that  $f(i_0) \neq 0$ . Thus  $F(x) = \lambda + x^{i_0} F_0(x)$  for some  $\lambda$  in K and some  $F_0(x) \in K[[x]]$ . But taking the coefficient of  $x^{i_0}$  in the right-hand side of the equation
 
 $$F(x) = \sum_{i=1}^{n} a_i F\left(x^{k^i}\right),\,$$
 
@@ -737,9 +729,7 @@ whenever  $t \in X_{\theta,\varepsilon}$ .
 
 *Proof.* We first prove the inequality on the right-hand side.
 
-We note that for each  $j \geq 0$  there are only finitely many complex solutions to the equation  $1 - \lambda t^{k^j} = 0$ , and thus there are at most countably many solutions as j ranges over all nonnegative integers. As already observed, for  $\theta \neq \theta'$  with  $\theta, \theta' \in [-1, 1]$  and for  $\varepsilon, \varepsilon' \in (0, 1)$ , one has  $X_{\theta,\varepsilon} \cap X_{\theta',\varepsilon'} = \emptyset$ . It follows that for all but countably many values of  $\theta \in [-1, 1]$  the equation  $1 - \lambda t^{k^j} = 0$  has no solution on  $X_{\theta,\varepsilon}$  whenever  $\varepsilon \in (0, 1)$ . Moreover, since  $\lambda \neq 1$ , t = 1 and t = 0 are
-
-never a solution, this equation has no solution in  $X_{\theta}$ . For the remainder of the proof we assume that  $\theta \in [-1, 1]$  has this property.
+We note that for each  $j \geq 0$  there are only finitely many complex solutions to the equation  $1 - \lambda t^{k^j} = 0$ , and thus there are at most countably many solutions as j ranges over all nonnegative integers. As already observed, for  $\theta \neq \theta'$  with  $\theta, \theta' \in [-1, 1]$  and for  $\varepsilon, \varepsilon' \in (0, 1)$ , one has  $X_{\theta,\varepsilon} \cap X_{\theta',\varepsilon'} = \emptyset$ . It follows that for all but countably many values of  $\theta \in [-1, 1]$  the equation  $1 - \lambda t^{k^j} = 0$  has no solution on  $X_{\theta,\varepsilon}$  whenever  $\varepsilon \in (0, 1)$ . Moreover, since  $\lambda \neq 1$ , t = 1 and t = 0 are never a solution, this equation has no solution in  $X_{\theta}$ . For the remainder of the proof we assume that  $\theta \in [-1, 1]$  has this property.
 
 Observe that  $X_{\theta}$  is a compact set that is closed under the map  $t \mapsto t^k$  and we have that  $1 - \lambda t$  is nonzero for  $t \in X_{\theta}$ . By compactness, we see that there exist two positive real numbers  $\varepsilon_0$  and  $c_0, c_0 < 1$  and depending upon  $\theta$ , such that
 
@@ -862,9 +852,7 @@ $$||w(t\alpha)|| > |1 - t|^C$$
 
 for all  $t \in S$ .
 
-*Proof.* Since  $A(\alpha)$  is not nilpotent, there is some natural number e such that the kernel of  $A(\alpha)^e$  and the kernel of  $A(\alpha)^{e+1}$  are equal to a same proper subspace of  $\mathbb{C}^d$ , say W. Then there is a nonzero vector subspace V such that  $A(\alpha)(V) \subseteq V$ 
-
-and  $V \oplus W = \mathbb{C}^d$ . Moreover, by compactness, there is a positive real number  $c_0$ ,  $c_0 < 1$ , such that
+*Proof.* Since  $A(\alpha)$  is not nilpotent, there is some natural number e such that the kernel of  $A(\alpha)^e$  and the kernel of  $A(\alpha)^{e+1}$  are equal to a same proper subspace of  $\mathbb{C}^d$ , say W. Then there is a nonzero vector subspace V such that  $A(\alpha)(V) \subseteq V$ and  $V \oplus W = \mathbb{C}^d$ . Moreover, by compactness, there is a positive real number  $c_0$ ,  $c_0 < 1$ , such that
 
 $$||A(\alpha)(w)|| \ge c_0 \tag{10.1}$$
 
@@ -1022,9 +1010,7 @@ At this point, one could use the results of Sections 7 and 9 to derive upper bou
 
 chosen points near this point since  $\widetilde{Q}_0(\alpha)=0$  and  $\alpha^{k^{i_0}}=\alpha$ . This would be enough to derive a contradiction if we were able to obtain a lower bound for |H(x)| around  $\alpha\zeta_0$ . Since H is a k-Becker function, it is easy to obtain a general upper bound (as we will do for G in Step 5), but we cannot obtain a suitable lower bound because the matrix associated with the underlying linear system of functional equations could be nilpotent.
 
-In order to overcome this difficulty, we will replace H by the function  $L(x) := H(x) \left( \prod_{j=0}^{\infty} (1 - \alpha^{-1} x^{k^{i_0 j}})^r \right)$ , for some well-chosen rational parameter r. The
-
-choice of the parameter r will be given at Step 2. Once this last modification is made, one obtains, instead of Equality (11.1), an equality of the form:
+In order to overcome this difficulty, we will replace H by the function  $L(x) := H(x) \left( \prod_{j=0}^{\infty} (1 - \alpha^{-1} x^{k^{i_0 j}})^r \right)$ , for some well-chosen rational parameter r. The choice of the parameter r will be given at Step 2. Once this last modification is made, one obtains, instead of Equality (11.1), an equality of the form:
 
 $$\left| \prod_{j=0}^{\infty} \left( 1 - \alpha^{-1} x^{k^{i_0 j}} \right)^{-b} \right| = \left| \left( \prod_{j=0}^{\infty} R_0 \left( x^{\ell^j} \right) \right)^{-1} G(x) \left( \prod_{j=0}^{\infty} S_0 \left( x^{k^{i_0 j}} \right) \right) L(x)^{-1} \right|,$$
 
@@ -1256,9 +1242,7 @@ Our proof is based on Chebotarev's density theorem for which we refer the reader
 
 **Lemma 12.2.** Let K be a number field and let  $\alpha$  be a nonzero element in K that is not a root of unity. Then for all sufficiently large natural numbers n the equation  $\beta^n = \alpha$  has no solution  $\beta \in K$ .
 
-*Proof.* Let  $\mathcal{O}_K$  be the ring of integers of K. Each nonzero prime ideal  $\pi$  of  $\mathcal{O}_K$  gives rise to a rank one discrete valuation  $\nu_{\pi}$  of the field K. Notice that if  $\beta^n = \alpha$  then  $\nu_{\pi}(\alpha) = n\nu_{\pi}(\beta)$ . In particular, if there exists some prime  $\pi$  for which  $\nu_{\pi}(\alpha)$  is nonzero then we see that, in the equation  $\beta^n = \alpha$ , n must divide  $\nu_{\pi}(\alpha)$  and we get the result. We may write  $\alpha = a/b$  with  $a, b \in \mathcal{O}_K$ , nonzero. Notice that since  $\mathcal{O}_K$  is a Dedekind domain, the ideals (a) and (b) must factor into prime ideals. Now if (a) or (b) are different ideals, then there must be some nonzero prime ideal  $\pi$  of K for which the induced valuation of K is nonzero. The previous remark thus shows that we must have K in K we thus may assume without loss of
-
-generality that  $\alpha$  is a unit in R. But if  $\beta^n = \alpha$  then, since  $\mathcal{O}_K$  is integrally closed, we must have  $\beta \in \mathcal{O}_K$  and  $\beta$  must be a unit. By Dirichlet's unit theorem, the group of units of  $\mathcal{O}_K$  is a finitely generated abelian group. Hence if  $\beta^n = \alpha$  for infinitely many n, then  $\alpha$  must be a torsion element of the units group. That is,  $\alpha$  must be a root of unity, which ends the proof.
+*Proof.* Let  $\mathcal{O}_K$  be the ring of integers of K. Each nonzero prime ideal  $\pi$  of  $\mathcal{O}_K$  gives rise to a rank one discrete valuation  $\nu_{\pi}$  of the field K. Notice that if  $\beta^n = \alpha$  then  $\nu_{\pi}(\alpha) = n\nu_{\pi}(\beta)$ . In particular, if there exists some prime  $\pi$  for which  $\nu_{\pi}(\alpha)$  is nonzero then we see that, in the equation  $\beta^n = \alpha$ , n must divide  $\nu_{\pi}(\alpha)$  and we get the result. We may write  $\alpha = a/b$  with  $a, b \in \mathcal{O}_K$ , nonzero. Notice that since  $\mathcal{O}_K$  is a Dedekind domain, the ideals (a) and (b) must factor into prime ideals. Now if (a) or (b) are different ideals, then there must be some nonzero prime ideal  $\pi$  of K for which the induced valuation of K is nonzero. The previous remark thus shows that we must have K in K we thus may assume without loss of generality that  $\alpha$  is a unit in R. But if  $\beta^n = \alpha$  then, since  $\mathcal{O}_K$  is integrally closed, we must have  $\beta \in \mathcal{O}_K$  and  $\beta$  must be a unit. By Dirichlet's unit theorem, the group of units of  $\mathcal{O}_K$  is a finitely generated abelian group. Hence if  $\beta^n = \alpha$  for infinitely many n, then  $\alpha$  must be a torsion element of the units group. That is,  $\alpha$  must be a root of unity, which ends the proof.
 
 **Lemma 12.3.** Let m be a natural number and let  $d_1, \ldots, d_m$  be positive integers. Suppose that H is a subgroup of  $\prod_{i=1}^m (\mathbb{Z}/d_i\mathbb{Z})$  with the property that there exist natural numbers  $r_1, \ldots, r_m$  with
 
@@ -1368,9 +1352,7 @@ is fixed by  $\tau$ . Since  $\tau$  belongs to  $\operatorname{Gal}(F/E)$ , we 
 
 $$\prod_{i=1}^{d} \prod_{j=1}^{e} \left( x^{p^n} - \gamma_i \right) \left( x^{q^n} - \delta_j \right).$$
 
-It follows from Chebotarev's density theorem (see for instance the discussion in [23]) that there is an infinite set of nonzero prime ideals  $S \subseteq \operatorname{Spec}(R)$  such that if
-
- $\mathfrak{P} \in \mathcal{S}$  then  $P(x)Q(x) \mod \mathfrak{P}$  factors into linear terms while the minimal polynomial of
+It follows from Chebotarev's density theorem (see for instance the discussion in [23]) that there is an infinite set of nonzero prime ideals  $S \subseteq \operatorname{Spec}(R)$  such that if $\mathfrak{P} \in \mathcal{S}$  then  $P(x)Q(x) \mod \mathfrak{P}$  factors into linear terms while the minimal polynomial of
 
 $$\prod_{i=1}^{d} \prod_{j=1}^{e} \left( x^{p^n} - \gamma_i \right) \left( x^{q^n} - \delta_j \right)$$
 
@@ -1425,9 +1407,7 @@ By Proposition 7.10, we can write
 
 $$F(x) = \left(\prod_{j=0}^{\infty} P_0\left(x^{k^j}\right)\right)^{-1} G(x),$$
 
-for some k-regular power series  $G(x) \in R[[x]]$ . Furthermore, we can decompose  $P_0(x)$  as  $P_0(x) = S_0(x)S_1(x)$ , where  $S_0(x)$  and  $S_1(x)$  are two polynomials, the zeros of  $S_0(x)$  are all roots of unity, none of the zeros of  $S_1(x)$  is a root of unity, and  $S_0(0) = S_1(0) = 1$ . Since by assumption all roots of  $P_0(x)$  lie in R, we get that
-
-both  $S_0(x)$  and  $S_1(x)$  belong to R[x]. By assumption if  $\alpha$  is a root of  $S_0(x)$  then for every positive integer j, one has  $\alpha^{kj} \neq \alpha$ . Then, it follows from Proposition 7.8 that
+for some k-regular power series  $G(x) \in R[[x]]$ . Furthermore, we can decompose  $P_0(x)$  as  $P_0(x) = S_0(x)S_1(x)$ , where  $S_0(x)$  and  $S_1(x)$  are two polynomials, the zeros of  $S_0(x)$  are all roots of unity, none of the zeros of  $S_1(x)$  is a root of unity, and  $S_0(0) = S_1(0) = 1$ . Since by assumption all roots of  $P_0(x)$  lie in R, we get that both  $S_0(x)$  and  $S_1(x)$  belong to R[x]. By assumption if  $\alpha$  is a root of  $S_0(x)$  then for every positive integer j, one has  $\alpha^{kj} \neq \alpha$ . Then, it follows from Proposition 7.8 that
 
 $$\left(\prod_{j=0}^{\infty} S_0\left(x^{k^j}\right)\right)^{-1} \in R[[x]]$$
 

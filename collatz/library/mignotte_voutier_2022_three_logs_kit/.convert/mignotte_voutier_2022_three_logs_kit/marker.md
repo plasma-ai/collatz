@@ -431,7 +431,7 @@ $$\Lambda' = |\Lambda| \cdot \frac{LTe^{LT|\Lambda|/(2b_3)}}{2b_3}.$$
 Let
 
 (3.7) 
-$$\phi_{i}(\eta,\zeta) = \frac{b_{3}^{\prime k_{i}}b_{3}^{\prime\prime m_{i}}}{k_{i}! m_{i}!} \eta^{k_{i}} \zeta^{m_{i}} \alpha_{1}^{\lambda_{i}\eta} \alpha_{2}^{\lambda_{i}\zeta},$$
+$$\phi_i(\eta,\zeta) = \frac{b_3^{\prime k_i} b_3^{\prime\prime m_i}}{k_i! m_i!} \eta^{k_i} \zeta^{m_i} \alpha_1^{\lambda_i \eta} \alpha_2^{\lambda_i \zeta},$$
 
 for any  $i = 1, \ldots, N$ , and
 
@@ -606,7 +606,7 @@ $$|f\left(\alpha_{1},\alpha_{2},\alpha_{3}\right)| \geq |f|^{-\mathcal{D}+1} \le
 
 $$where \ \mathcal{D} = \left[\mathbb{Q}\left(\alpha_{1},\alpha_{2},\alpha_{3}\right) : \mathbb{Q}\right] / \left[\mathbb{R}\left(\alpha_{1},\alpha_{2},\alpha_{3}\right) : \mathbb{R}\right],$$
 
-$$d_i = \deg_{X_i} f, \quad i = 1, 2, 3, \qquad |f| = \max \left\{ |f\left(z_1, z_2, z_3\right)| : |z_i| \le 1, \ i = 1, 2, 3 \right\},$$
+$$d_i = \deg_{X_i} f, \quad i = 1, 2, 3, \qquad |f| = \max \left\{ |f\left(z_1, z_2, z_3\right)| : |z_i| \leq 1, \ i = 1, 2, 3 \right\},$$
 
 and  $h(\alpha)$  is the absolute logarithmic height of the algebraic number  $\alpha$ , and  $\alpha^* = \max\{1, |\alpha|\}$ .
 
@@ -919,7 +919,7 @@ $$|A| \le \frac{(Y+1)(Z+1)}{M - \max\{Y, Z\}}, \quad |B| \le \frac{(X+1)(Z+1)}{M
 
 <span id="page-21-1"></span>Remark 3.19. When we apply part (b) of this lemma, we will assume that M is (possibly) even larger. Let  $\mathcal{V} = ((X+1)(Y+1)(Z+1))^{1/2}$  and suppose that  $\chi$  is a positive real number. We will assume that
 
-$$M \ge \max \{X + Y + 1, Y + Z + 1, Z + X + 1, \chi \mathcal{V}\}.$$
+$$M \ge \max\{X + Y + 1, Y + Z + 1, Z + X + 1, \chi \mathcal{V}\}.$$
 
 *Proof.* (a) Define
 
@@ -1019,7 +1019,7 @@ $$|B| \leq \frac{(X+1)(Z+1)}{M-X} \quad and \quad |C| \leq \frac{(X+1)(Y+1)}{M-X
 
 Remark. As with Lemma 3.18(b) and noted in Remark 3.19, when we apply part (b) of this lemma, we will assume that M is (possibly) even larger. Let  $\mathcal{V} = ((X+1)(Y+1)(Z+1))^{1/2}$  and suppose that  $\chi$  is a positive real number. We will assume that
 
-$$M > \max\{X + Y + 1, Y + Z + 1, Z + X + 1, \chi \mathcal{V}\}.$$
+$$M > \max\{X + Y + 1, Y + Z + 1, Z + X + 1, \gamma \mathcal{V}\}.$$
 
 *Proof.* The proof is similar to that of Lemma 3.18, but simpler.
 
@@ -1128,9 +1128,7 @@ We now use this information to obtain the linear relation we want between the  $
 
 Now we assume  $\mu \neq 0$  and, to simplify the notation, we take  $\mu = 1$ .
 
-•  $\lambda = 0$ : by the same argument as for  $\mu = 0$ , we have  $b_3(\lambda x_1 + \mu x_2) = b_3 \mu x_2 = b_3(s + t\beta_2) = b_3 s + tb_2 = b_3 c$  for some  $(x_1, x_2) \in \widetilde{\Sigma}_1$ . Here we apply Lemma 3.20 with  $(R_1, S_1, T_1)$  for (X, Y, Z) and
-
- $(b_3/d_1, b_2/d_1, b_3c/d_1)$  for (B, C, D), where  $d_1 = \gcd(b_2, b_3)$ . As in the case of  $\mu = 0$ , Lemma 3.20(b) gives us
+•  $\lambda = 0$ : by the same argument as for  $\mu = 0$ , we have  $b_3(\lambda x_1 + \mu x_2) = b_3 \mu x_2 = b_3(s + t\beta_2) = b_3 s + tb_2 = b_3 c$  for some  $(x_1, x_2) \in \widetilde{\Sigma}_1$ . Here we apply Lemma 3.20 with  $(R_1, S_1, T_1)$  for (X, Y, Z) and $(b_3/d_1, b_2/d_1, b_3c/d_1)$  for (B, C, D), where  $d_1 = \gcd(b_2, b_3)$ . As in the case of  $\mu = 0$ , Lemma 3.20(b) gives us
 
 $$|b_3/d_1| = |B| \le \frac{(R_1+1)(T_1+1)}{\mathcal{M}-R_1}$$
  and  $|b_2/d_1| = |C| \le \frac{(R_1+1)(S_1+1)}{\mathcal{M}-S_1}$ .
@@ -1317,9 +1315,7 @@ $$R_{1} = \lfloor c_{1}a_{2}a_{3} \rfloor, \qquad S_{1} = \lfloor c_{1}a_{1}a_{3
 R_{2} = \lfloor c_{2}a_{2}a_{3} \rfloor, \qquad S_{2} = \lfloor c_{2}a_{1}a_{3} \rfloor, \qquad T_{2} = \lfloor c_{2}a_{1}a_{2} \rfloor, 
 R_{3} = \lfloor c_{3}a_{2}a_{3} \rfloor, \qquad S_{3} = \lfloor c_{3}a_{1}a_{3} \rfloor, \qquad T_{3} = \lfloor c_{3}a_{1}a_{2} \rfloor,$$
 
-where the parameters  $c_1$ ,  $c_2$  and  $c_3$  will be chosen so that conditions (2.9) through (2.13) of Theorem 2.1 are satisfied. The motivation for this choice of these quantities is so that all three
-
-terms in  $a_1R + a_2S + a_3T$  on the right-hand side of equation (2.8) are roughly the same size,  $O(a_1a_2a_3)$ , and so that the  $gL(a_1R + a_2S + a_3T)$  term on the right-hand side of (2.8) is roughly the same size as the other main term on the right-hand side of (2.8),  $\mathcal{D}(K-1)\log b$ .
+where the parameters  $c_1$ ,  $c_2$  and  $c_3$  will be chosen so that conditions (2.9) through (2.13) of Theorem 2.1 are satisfied. The motivation for this choice of these quantities is so that all three terms in  $a_1R + a_2S + a_3T$  on the right-hand side of equation (2.8) are roughly the same size,  $O(a_1a_2a_3)$ , and so that the  $gL(a_1R + a_2S + a_3T)$  term on the right-hand side of (2.8) is roughly the same size as the other main term on the right-hand side of (2.8),  $\mathcal{D}(K-1)\log b$ .
 
 We first consider condition (2.9) of Theorem 2.1. Recalling that  $\mathcal{V} = ((R_1 + 1)(S_1 + 1)(T_1 + 1))^{1/2}$ , we see that  $(R_1 + 1)(S_1 + 1)(T_1 + 1) > K\chi\mathcal{V}$  holds, if  $(c_1^3(a_1a_2a_3)^2)^{1/2} \geq \chi ma_1a_2a_3L$ . I.e.,  $c_1 \geq (\chi mL)^{2/3}$ .
 
@@ -1394,7 +1390,7 @@ $$|u_1| \le \frac{(S_1+1)(T_1+1)}{\mathcal{M} - \max\{S_1, T_1\}}, \quad |u_2| \
 
 where
 
-$$\mathcal{M} = \max \left\{ R_1 + S_1 + 1, S_1 + T_1 + 1, R_1 + T_1 + 1, \chi \mathcal{V} \right\}.$$
+$$\mathcal{M} = \max \{ R_1 + S_1 + 1, S_1 + T_1 + 1, R_1 + T_1 + 1, \chi \mathcal{V} \}.$$
 
 This essentially implies that
 
@@ -1423,9 +1419,9 @@ $$-\log |\Lambda| \ll a_1 a_2 a_3 a_i (\mathcal{D} \log B)^{8/3},$$
 
 where we eliminate  $b_i$ . This suggests eliminating  $b_i$  where  $a_i = \min\{a_1, a_2, a_3\}$ . This choice works best in our examples below too.
 
-Of course, one could use [22] (or any log B type lower bound) instead of [20]. This would lead to a lower bound for  $\log |\Lambda|$  with  $(\log B)^{5/3}$  instead of  $(\log B)^{8/3}$ . However, it would also lead to
+Of course, one could use [22] (or any log B type lower bound) instead of [20]. This would lead to a lower bound for  $\log |\Lambda|$  with  $(\log B)^{5/3}$  instead of  $(\log B)^{8/3}$ . However, it would also lead to a much larger constant and it is that constant that is more important than the dependence on B for our use here.
 
-<span id="page-31-0"></span>a much larger constant and it is that constant that is more important than the dependence on B for our use here.
+<span id="page-31-0"></span>
 
 #### 6. Examples
 
@@ -1708,11 +1704,11 @@ As in [9], we repeated Steps (3) and (4) a second time to obtain the improved up
 
 We repeat this same search a third time with this further improved upper bound for p to obtain  $p < 17.92 \cdot 10^6$ .
 
-| iteration | initial upper bound for $p$ | L   | m    | $\rho$ | χ    | ρ   | $\mu$ | new upper bound for $p$ |
-|-----------|-----------------------------|-----|------|--------|------|-----|-------|-------------------------|
-| 1         | $1.8 \cdot 10^{12}$         | 167 | 6    | 10     | 0.75 | 10  | 0.61  | $43 \cdot 10^{6}$       |
-| 2         | $43 \cdot 10^{6}$           | 105 | 7.25 | 9.75   | 1.03 | 10  | 0.61  | $19.4 \cdot 10^6$       |
-| 3         | $19.4 \cdot 10^6$           | 104 | 7.4  | 9.4    | 1.06 | 9.8 | 0.61  | $17.92 \cdot 10^6$      |
+| iteration | initial upper bound for $p$ | L   | m    | ρ    | χ    | Q   | $\mu$ | new upper bound for $p$ |
+|-----------|-----------------------------|-----|------|------|------|-----|-------|-------------------------|
+| 1         | $1.8 \cdot 10^{12}$         | 167 | 6    | 10   | 0.75 | 10  | 0.61  | $43 \cdot 10^{6}$       |
+| 2         | $43 \cdot 10^{6}$           | 105 | 7.25 | 9.75 | 1.03 | 10  | 0.61  | $19.4 \cdot 10^6$       |
+| 3         | $19.4 \cdot 10^6$           | 104 | 7.4  | 9.4  | 1.06 | 9.8 | 0.61  | $17.92 \cdot 10^6$      |
 
 The three iterations took 180, 187 and 70 seconds on a Windows laptop with an Intel i7-9750H  $2.60\mathrm{GHz}$  CPU and  $16\mathrm{Gb}$  of RAM.
 
@@ -1987,9 +1983,7 @@ we define the multidegrees  $\delta_{a,b,c}(V)$  as the intersection degree
 
 $$\delta_{a,b,c}(V) = \operatorname{Card} \left\{ V \cap \pi_1^{-1}(L_a) \cap \pi_2^{-1}(L_b) \cap \pi_3^{-1}(L_c) \right\},\,$$
 
-where  $L_a$ ,  $L_b$  and  $L_c$  stand for generic linear subvarieties in  $\mathbf{P}^1(\mathbb{K})$  with respective dimensions a, b and c (thus  $L_1 = \mathbf{P}^1(\mathbb{K})$  and  $L_0$  is a point) and where the maps  $\pi_j : \mathbf{P} \to \mathbf{P}^1(\mathbb{K})$  denote the three
-
-canonical projections. We also extend to cycles (meaning formal linear combinations with integer coefficients of closed irreducible subvarieties of codimension r in  $\mathbf{P}$ ) the above definition of the multidegrees  $\delta_{a,b,c}$ . Let Z be a cycle of codimension  $r \leq 2$  in  $\mathbf{P}$  and let  $s \in \mathbb{K}[X_1, U_1; X_2, U_2; Y, V]$  be a non-zero polynomial which is homogeneous of respective degrees  $D_{X_1}$ ,  $D_{X_2}$ ,  $D_Y$  in each of the three pairs of variables  $(X_1, U_1)$ ,  $(X_2, U_2)$  and (Y, V). Assume that s does not vanish identically on each component of Z. Then Bezout's Theorem gives us the multidegrees of the intersection cycle  $Z \cdot (s)$  of codimension r+1 in  $\mathbf{P}$ . For any a, b and c as above with a+b+c=r+1, we have the equalities:
+where  $L_a$ ,  $L_b$  and  $L_c$  stand for generic linear subvarieties in  $\mathbf{P}^1(\mathbb{K})$  with respective dimensions a, b and c (thus  $L_1 = \mathbf{P}^1(\mathbb{K})$  and  $L_0$  is a point) and where the maps  $\pi_j : \mathbf{P} \to \mathbf{P}^1(\mathbb{K})$  denote the three canonical projections. We also extend to cycles (meaning formal linear combinations with integer coefficients of closed irreducible subvarieties of codimension r in  $\mathbf{P}$ ) the above definition of the multidegrees  $\delta_{a,b,c}$ . Let Z be a cycle of codimension  $r \leq 2$  in  $\mathbf{P}$  and let  $s \in \mathbb{K}[X_1, U_1; X_2, U_2; Y, V]$  be a non-zero polynomial which is homogeneous of respective degrees  $D_{X_1}$ ,  $D_{X_2}$ ,  $D_Y$  in each of the three pairs of variables  $(X_1, U_1)$ ,  $(X_2, U_2)$  and (Y, V). Assume that s does not vanish identically on each component of Z. Then Bezout's Theorem gives us the multidegrees of the intersection cycle  $Z \cdot (s)$  of codimension r+1 in  $\mathbf{P}$ . For any a, b and c as above with a+b+c=r+1, we have the equalities:
 
 <span id="page-42-0"></span>(A.4) 
 $$\delta_{a,b,c}(Z \cdot (s)) = D_{X_1} \delta_{a-1,b,c}(Z) + D_{X_2} \delta_{a,b-1,c}(Z) + D_Y \delta_{a,b,c-1}(Z),$$

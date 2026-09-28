@@ -778,9 +778,7 @@ Step III - The case that  $b\beta^n - a\alpha^m + b\beta^m = 0$ : One can easily
 
 Step IV - First reduction of n: We may suppose that n > m. We apply the reduction method described in Section 7.1 with the initial upper bound provided by Step I. Namely  $\max\{n, z_i\} < X_{00} := 2.6 \cdot 10^{117}$  and choose  $C := 10^{6300}$ . Further, put  $\tilde{c}_3 = 6$ ,  $\tilde{c}_4 = \log \frac{1+\sqrt{5}}{2}$ , k = 47,  $x_i = z_i$  with  $1 \le i \le 46$ ,  $x_{47} = n$  and  $\eta_0 = \log(\sqrt{5})$ ,  $\eta_i = \log p_i$  with  $1 \le i \le 46$ . After performing the LLL algorithm we found that  $(\tilde{c}_2)^{-1} := 1/25000$  and  $\sigma := 0.49$  is an appropriate choice. Thus, we may apply Lemma 6 and we obtain a reduced bound  $n - m \le T_1 = 30000$ .
 
-Inserting this bound for n-m into Proposition 1 we are able to derive a new, better bound for  $\max\{n, z_i\}$ . An easy calculation shows that  $\max\{n, z_i\}$ 
-
- $X_{01} := 199^{10}$  is an appropriate choice. By repeating once more the above procedure, with  $X_{01} := 199^{10}, C := 10^{1280}, (\tilde{c}_2)^{-1} := 1/81550$  and  $\sigma := 0.49$  we obtain  $n - m \le T_2 = 6010$ .
+Inserting this bound for n-m into Proposition 1 we are able to derive a new, better bound for  $\max\{n, z_i\}$ . An easy calculation shows that  $\max\{n, z_i\}$ $X_{01} := 199^{10}$  is an appropriate choice. By repeating once more the above procedure, with  $X_{01} := 199^{10}, C := 10^{1280}, (\tilde{c}_2)^{-1} := 1/81550$  and  $\sigma := 0.49$  we obtain  $n - m \le T_2 = 6010$ .
 
 Step V - Second reduction of n: We perform the reduction step described in Section 7.2 for each  $1 \le t \le T_2 = 6010$ . Since  $\max\{n, z_i\} < X_{01} := 199^{10}$  we apply the reduction step described in Section 7.2 for each prime  $p = p_i$  with  $1 \le i \le 46$  and for each  $1 \le t \le T_2 = 6010$ . In particular, we obtain that  $z = z_i \le Z_{1,i}$  with  $1 \le i \le 46$ , where the  $Z_{1,i}$  form a vector
 

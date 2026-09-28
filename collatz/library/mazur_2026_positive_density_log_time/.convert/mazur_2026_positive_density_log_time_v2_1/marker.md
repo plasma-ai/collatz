@@ -203,9 +203,7 @@ $$B_* - W_* \le D \le B_* + W_*,$$
 
 $$2B_* + B(D) - B(B_*) - 2n \le A \le 2B_* + B(D) - B(B_*) + K_* + 2n.$$
 
-There are at most  $(2W_* + 1)(K_* + 4n + 1)$  such pairs. In a fixed pair the weight  $W = 3^D 2^{-A}$  is constant. Write the affine identity as  $WR + \beta = M$ . A single block at scale b has offset at most  $2^b$ , because its
-
-length is at most 8b/5 and  $(3/2)^8 < 2^5$ . Its weight is at most  $16^{-\lfloor b/100 \rfloor}$ : the physical inverse source is at least  $16^{\lfloor b/100 \rfloor}$  times its parent. Induction under composition therefore gives
+There are at most  $(2W_* + 1)(K_* + 4n + 1)$  such pairs. In a fixed pair the weight  $W = 3^D 2^{-A}$  is constant. Write the affine identity as  $WR + \beta = M$ . A single block at scale b has offset at most  $2^b$ , because its length is at most 8b/5 and  $(3/2)^8 < 2^5$ . Its weight is at most  $16^{-\lfloor b/100 \rfloor}$ : the physical inverse source is at least  $16^{\lfloor b/100 \rfloor}$  times its parent. Induction under composition therefore gives
 
 $$0 < \beta < 2^{b_0 + 1}, \quad W16^{b_n} < 16^{b_0}.$$
 
@@ -562,9 +560,7 @@ Indeed the exponential strip bound is at most  $2^{457}/b_j^6$ ;  $b \ge 2^{80}$
 (8.7) 
 $$\prod_{j \le s} p_j \ge 1 - \sum_{j \le s} (1 - p_j) \ge 1 - 200(2^{-23} + 2^{-16}) \ge 255/256.$$
 
-Fix N and q before choosing a root. Pulling back the level  $\lfloor \beta(N)/4 \rfloor$  reference density through N central blocks gives a function on  $G_q$ . Lemma 2.1 shows that its full mean is  $(2/3) \prod_{j < N} p_j$ . It vanishes
-
-on nonunits: each nonempty transfer is supported on the image of  $F_w$ , and  $F_w(z) \equiv 2^{-a_1} \pmod 3$ ; the initial reference density also vanishes on nonunits. Since  $q \ge 1$ , exactly  $2 \cdot 3^{q-1}$  of the  $3^q$  residue classes are units. Its mean over those classes is therefore exactly  $\prod_{j < N} p_j$ , so at least one class has mark at least 255/256. This averaging is on a finite residue space; it does not condition or renormalize the physical history weights.
+Fix N and q before choosing a root. Pulling back the level  $\lfloor \beta(N)/4 \rfloor$  reference density through N central blocks gives a function on  $G_q$ . Lemma 2.1 shows that its full mean is  $(2/3) \prod_{j < N} p_j$ . It vanishes on nonunits: each nonempty transfer is supported on the image of  $F_w$ , and  $F_w(z) \equiv 2^{-a_1} \pmod 3$ ; the initial reference density also vanishes on nonunits. Since  $q \ge 1$ , exactly  $2 \cdot 3^{q-1}$  of the  $3^q$  residue classes are units. Its mean over those classes is therefore exactly  $\prod_{j < N} p_j$ , so at least one class has mark at least 255/256. This averaging is on a finite residue space; it does not condition or renormalize the physical history weights.
 
 The integers  $r_v = (4^v - 1)/3$  represent every residue modulo  $3^q$  as v runs over a period of length  $3^q$ . To see this, induction gives  $v_3(4^a - 1) = 1 + v_3(a)$  for a > 0, so  $r_{v+a} \equiv r_v \pmod{3^q}$  exactly when  $3^q \mid a$ . Choose the exponent in the interval  $2b + 1 \le v < 2b + 1 + 3^q$  belonging to the favorable class. Its root  $M = r_v$  satisfies
 

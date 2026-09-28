@@ -48,7 +48,7 @@ Let us point out the four main difficulties we have to face when trying to prove
 <span id="page-1-1"></span><sup>&</sup>lt;sup>1</sup>This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
 
 - order one equations (see Section [2\)](#page-3-0). That is, equations of the form p−1(z)+p0(z)f(z)+p1(z)f(z q ) = 0. Being able to deal with arbitrary equations becomes essential for applications involving automata.
-- (ii) Given an M-function, we have to consider its values at arbitrary algebraic points where it is well-defined, while a classical feature of results in this framework is that they are only available for points which are regular [2](#page-2-0) with respect to the underlying Mahler system.
+- (ii) Given an M-function, we have to consider its values at arbitrary algebraic points where it is well-defined, while a classical feature of results in this framework is that they are only available for points which are regular [^2] with respect to the underlying Mahler system.
 - (iii) We have to consider simultaneously values of M-functions at different algebraic points. In the setting of Siegel E-functions, the study of algebraic relations between values of E-functions at different algebraic points can be achieved by considering different E-functions at the same point. Indeed, if f(z) is an E-function and α is an algebraic number, then the function f(αz) is still an E-function. However, this trick no longer works for M-functions.
 - (iv) We have to consider M-functions associated with different transformations (i.e., z 7→ z <sup>q</sup> with different q).
 
@@ -56,11 +56,7 @@ Thanks to the work of Ku. Nishioka [\[49\]](#page-51-2), the transcendence theor
 
 In what follows, we develop a theory of linear Mahler systems in several variables from the perspective of transcendence and algebraic independence, which also includes the possibility of dealing with several systems associated with sufficiently independent matrix transformations. It is condensed in three main general results, Theorems [2.3,](#page-4-0) [2.6,](#page-6-0) and [2.8,](#page-7-0) which go far beyond the existing literature. These results also surpass those of two unpublished preprints [\[10,](#page-49-4) [11\]](#page-49-5) the authors made available on the arXiv in 2018. The main new feature with respect to these two preprints is that our results applies now without any restriction on the matrices defining the systems under consideration. In fine, the new approach we follow allows us to overcome all the aforementioned difficulties. To tell the truth, proving Conjectures [A.2](#page-47-0) and [A.3,](#page-47-1) and Corollary [A.4](#page-49-6) stated in Appendix [A,](#page-45-0) was our initial goal. In order to measure the relevance of the theory eventually developed in Section [2](#page-3-0) to reach this goal, the reader is thus encouraged to look at Appendix [A.](#page-45-0) However, in our opinion, this theory is equally valuable in its own right.
 
-Organization of the paper. In Section [2,](#page-3-0) we state our main results concerning the study of linear Mahler systems in several variables, namely Theorems [2.3,](#page-4-0) [2.6,](#page-6-0) and [2.8.](#page-7-0) We also discuss the three main new ingredients of our approach in Section [2.4.](#page-8-1) Some notation are introduced in Section [3.](#page-10-0) As
-
-<span id="page-2-0"></span><sup>2</sup>See Definition [2.2.](#page-3-1)
-
-made clear in Section 2, the strength of our results strongly depends on our ability to provide simple and natural conditions that ensure certain admissibility conditions. This problem is addressed in Section 4 where concrete and optimal conditions are given. In Section 5 we prove a new vanishing theorem that is a key ingredient for proving Theorem 2.8. In Section 6, we state Theorem 6.2, a general result dealing with families of linear Mahler systems associated with sufficiently independent transformations. Some preliminary results for proving Theorem 6.2 are gathered in Section 7. Then Theorem 6.2 is proved in Section 8, while Theorems 2.3, 2.6, 2.8, and Corollaries 2.5 and 2.9 are derived from Theorem 6.2 in Section 9. Finally, we deduce Theorem 1.1 from Theorems 2.6 and 2.8 in Section 10, and Conjectures A.2, A.3, and Corollary A.4 from Theorem 1.1 in Appendix A.
+Organization of the paper. In Section [2,](#page-3-0) we state our main results concerning the study of linear Mahler systems in several variables, namely Theorems [2.3,](#page-4-0) [2.6,](#page-6-0) and [2.8.](#page-7-0) We also discuss the three main new ingredients of our approach in Section [2.4.](#page-8-1) Some notation are introduced in Section [3.](#page-10-0) As made clear in Section 2, the strength of our results strongly depends on our ability to provide simple and natural conditions that ensure certain admissibility conditions. This problem is addressed in Section 4 where concrete and optimal conditions are given. In Section 5 we prove a new vanishing theorem that is a key ingredient for proving Theorem 2.8. In Section 6, we state Theorem 6.2, a general result dealing with families of linear Mahler systems associated with sufficiently independent transformations. Some preliminary results for proving Theorem 6.2 are gathered in Section 7. Then Theorem 6.2 is proved in Section 8, while Theorems 2.3, 2.6, 2.8, and Corollaries 2.5 and 2.9 are derived from Theorem 6.2 in Section 9. Finally, we deduce Theorem 1.1 from Theorems 2.6 and 2.8 in Section 10, and Conjectures A.2, A.3, and Corollary A.4 from Theorem 1.1 in Appendix A.
 
 ## 2. Mahler's method in several variables
 
@@ -142,9 +138,7 @@ when the matrix  $A(\mathbf{0})$  is well-defined and nonsingular, the pair  $(T
 
 $$(2.6) \qquad \begin{pmatrix} 1\\ f_1(Tz)\\ \vdots\\ f_m(Tz) \end{pmatrix} = \begin{pmatrix} \frac{1}{b_1(z)} & 0 & \cdots & 0\\ \vdots & a_1(z) & & \\ \vdots & & \ddots & \\ b_m(z) & & & a_m(z) \end{pmatrix} \begin{pmatrix} 1\\ f_1(z)\\ \vdots\\ f_m(z) \end{pmatrix}$$
 
-where  $a_i(z), b_i(z) \in \overline{\mathbb{Q}}(z)$  have no pole at  $\mathbf{0}$ , and  $a_i(\mathbf{0}) \neq 0$ . Such systems are precisely those arising from the study of several inhomogeneous equations of
-
-order one. A variant of this result is due to Nishioka [51], who proved in 1996 that Equality (2.5) also holds true when the matrix A(z) is almost constant, that is, for systems of the form
+where  $a_i(z), b_i(z) \in \overline{\mathbb{Q}}(z)$  have no pole at  $\mathbf{0}$ , and  $a_i(\mathbf{0}) \neq 0$ . Such systems are precisely those arising from the study of several inhomogeneous equations of order one. A variant of this result is due to Nishioka [51], who proved in 1996 that Equality (2.5) also holds true when the matrix A(z) is almost constant, that is, for systems of the form
 
 (2.7) 
 $$\begin{pmatrix} 1 \\ f_1(Tz) \\ \vdots \\ f_m(Tz) \end{pmatrix} = \begin{pmatrix} \frac{1}{b_1(z)} & 0 & \cdots & 0 \\ \vdots & & B \\ b_m(z) & & & \end{pmatrix} \begin{pmatrix} 1 \\ f_1(z) \\ \vdots \\ f_m(z) \end{pmatrix}$$
@@ -220,9 +214,7 @@ $$\frac{\overline{\mathbb{Q}}[\boldsymbol{X}]}{\mathrm{Alg}_{\overline{\mathbb{Q
 
 In all previous works, a crucial step consists in expressing the coordinates of the iterated matrix Ak(z) := A(z)A(Tz)· · · A(T <sup>k</sup>−1z) associated with the Mahler system [\(2.2\)](#page-3-2) in terms of linear combination some convergent power series of the form gi(T <sup>k</sup>z), possibly twisted by some multivariate exponential polynomials. This is really of great importance for one can then apply some vanishing theorems to the power series gi(z). This step has gradually become more difficult in the aforementioned works, as the matrices under consideration have taken a more general form. Its complexity culminated in [\[10\]](#page-49-4). Unfortunately, one cannot expect to find this kind of expression when A(z) is not regular singular in the sense of [\[10,](#page-49-4) Definition 1.1]. Hence this strategy suffers from an intrinsic limitation, which prevents from dealing with arbitrary Mahler systems. We overcome this main deficiency by defining the so-called relation matrices in Section [7.](#page-22-0) Their existence and main properties are obtained by means of Hibert's Nullstellensatz and the notion of piecewise syndetic set. Introducing these matrices is a cornerstone of the present work and the main novelty with respect to our two unpublished preprints [\[10,](#page-49-4) [11\]](#page-49-5).
 
-In order to apply our results to transformations T and points α that are as general as possible, it is of great importance to prove suitable vanishing theorems. That is, results that guarantee the nonvanishing of arbitrary multivariate analytic functions at special sets of points (typically, certain subsets of {T <sup>k</sup>α, k ≥ 0}). In the case of a single transformation, Masser [\[44\]](#page-51-13) solved this problem in a rather definitive way. We note that Masser's vanishing theorem (in fact a refinement using the notion of piecewise syndetic set) is
-
-already strong enough to prove Theorems 2.3 and 2.6. In fact, we only need the identity theorem for reproving Nishioka's theorem and Philippon's lifting theorem. Unfortunately, Masser's vanishing theorem is not suited to deal with Mahler systems associated with independent transformations. First results towards this goal were proved by Nishioka [50] and, again, by Masser [45]. Unfortunately, they remain too restricted for proving Theorem 2.8. In 2005, Corvaja and Zannier [22, Theorem 3] deduced from the subspace theorem a general result concerning the vanishing at  $\mathcal{S}$ -units of analytic multivariate power series with algebraic coefficients. They already noticed that it could be relevant for Mahler's method. Using the flexibility of their result and the notion of piecewise syndetic set, we cook up in Section 5 our own vanishing theorem, which is specifically shaped for our purpose.
+In order to apply our results to transformations T and points α that are as general as possible, it is of great importance to prove suitable vanishing theorems. That is, results that guarantee the nonvanishing of arbitrary multivariate analytic functions at special sets of points (typically, certain subsets of {T <sup>k</sup>α, k ≥ 0}). In the case of a single transformation, Masser [\[44\]](#page-51-13) solved this problem in a rather definitive way. We note that Masser's vanishing theorem (in fact a refinement using the notion of piecewise syndetic set) is already strong enough to prove Theorems 2.3 and 2.6. In fact, we only need the identity theorem for reproving Nishioka's theorem and Philippon's lifting theorem. Unfortunately, Masser's vanishing theorem is not suited to deal with Mahler systems associated with independent transformations. First results towards this goal were proved by Nishioka [50] and, again, by Masser [45]. Unfortunately, they remain too restricted for proving Theorem 2.8. In 2005, Corvaja and Zannier [22, Theorem 3] deduced from the subspace theorem a general result concerning the vanishing at  $\mathcal{S}$ -units of analytic multivariate power series with algebraic coefficients. They already noticed that it could be relevant for Mahler's method. Using the flexibility of their result and the notion of piecewise syndetic set, we cook up in Section 5 our own vanishing theorem, which is specifically shaped for our purpose.
 
 # 2.5. Relevance of Mahler's formalism. To end this section, we recall two major advantages that this multivariate formalism offers.
 
@@ -303,9 +295,7 @@ The strength of our results strongly depends on our ability to provide simple an
 
 In particular, if T belongs to the class  $\mathcal{M}$ , then  $\rho(T) > 1$ .
 
-Remark 4.3. Let us consider r Mahler systems associated with transformations  $T_1, \ldots, T_r$  in  $\mathcal{M}$ , all having the same spectral radius  $\rho$ . Then the direct sum  $T_1 \oplus \cdots \oplus T_r$  also belongs to the class  $\mathcal{M}$ . More generally, given r Mahler systems, associated with transformation matrices  $T_1, \ldots, T_r \in \mathcal{M}$  with pairwise multiplicatively dependent spectral radius, it is possible to gather them
-
-into a larger Mahler system whose transformation matrix also belongs to the class M, and then to apply Theorem [2.3.](#page-4-0)
+Remark 4.3. Let us consider r Mahler systems associated with transformations  $T_1, \ldots, T_r$  in  $\mathcal{M}$ , all having the same spectral radius  $\rho$ . Then the direct sum  $T_1 \oplus \cdots \oplus T_r$  also belongs to the class  $\mathcal{M}$ . More generally, given r Mahler systems, associated with transformation matrices  $T_1, \ldots, T_r \in \mathcal{M}$  with pairwise multiplicatively dependent spectral radius, it is possible to gather them into a larger Mahler system whose transformation matrix also belongs to the class M, and then to apply Theorem [2.3.](#page-4-0)
 
 Given a one-variable Mahler system associated with a matrix A(z), we can consider the same system twice but with different variables. That is, the system associated with the matrix
 
@@ -467,9 +457,7 @@ Let us remark that given any pair  $(\beta_1, \beta_2)$  of nonzero complex numb
 <span id="page-16-0"></span>
 $$\mathcal{E}_1 := \{ \boldsymbol{e} = (e_1, \dots, e_r) \in \mathcal{E} : \beta_1^{e_i} = \beta_2^{e_j} \}$$
 
-is finite. Indeed, the set of natural numbers u such that there exists a natural number v for which  $\beta_1^u = \beta_2^v$  is an ideal of  $\mathbb{Z}$ . Let  $u_0 \geq 0$  be a generator of
-
-this ideal and let  $v_0 \in \mathbb{N}$  be such that  $\beta_1^{u_0} = \beta_2^{v_0}$ . For every  $(e_1, \dots, e_r) \in \mathcal{E}_1$ , there exists an integer a such that  $e_i = au_0$ . We obtain that
+is finite. Indeed, the set of natural numbers u such that there exists a natural number v for which  $\beta_1^u = \beta_2^v$  is an ideal of  $\mathbb{Z}$ . Let  $u_0 \geq 0$  be a generator of this ideal and let  $v_0 \in \mathbb{N}$  be such that  $\beta_1^{u_0} = \beta_2^{v_0}$ . For every  $(e_1, \dots, e_r) \in \mathcal{E}_1$ , there exists an integer a such that  $e_i = au_0$ . We obtain that
 
 $$\beta_2^{e_j} = \beta_1^{e_i} = \beta_1^{au_0} = \beta_2^{av_0}.$$
 
@@ -507,9 +495,7 @@ where log stands for a suitable determination of the logarithm (that is, the cor
 
 $$\langle \boldsymbol{\mu}, T_{\boldsymbol{k}_l}(\boldsymbol{x}) \rangle = 0$$
 
-for all  $l \in \mathcal{Z}$ , where we let  $\langle , \rangle$  denote the usual scalar product. Let U denote the orthogonal complement to the vector  $\boldsymbol{\mu}$  in  $\mathbb{C}^N$ . This is a proper subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$ , which contains all vectors  $T_{\boldsymbol{k}_l}(\boldsymbol{x}), l \in \mathcal{Z}$ . Given  $\mathcal{Z}' \subset \mathcal{Z}$ , we let  $U(\mathcal{Z}')$  denote the smallest vector subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$  and containing all  $T_{\boldsymbol{k}_l}(\boldsymbol{x}), l \in \mathcal{Z}'$ . It follows that  $U(\mathcal{Z}) \subset U$ . Furthermore, if  $\mathcal{Z}'' \subset \mathcal{Z}'$ , then  $U(\mathcal{Z}'') \subset U(\mathcal{Z}')$ . The subspace  $U(\mathcal{Z})$  having finite dimension, there exists a subset  $\mathcal{Z}_1 \subset \mathcal{Z}$  that is piecewise syndetic, and
-
-such that for all piecewise syndetic set  $\mathcal{Z}' \subset \mathcal{Z}_1$ , one has  $U(\mathcal{Z}') = U(\mathcal{Z}_1)$ . Let B denote a bound for  $\mathcal{Z}_1$  and set
+for all  $l \in \mathcal{Z}$ , where we let  $\langle , \rangle$  denote the usual scalar product. Let U denote the orthogonal complement to the vector  $\boldsymbol{\mu}$  in  $\mathbb{C}^N$ . This is a proper subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$ , which contains all vectors  $T_{\boldsymbol{k}_l}(\boldsymbol{x}), l \in \mathcal{Z}$ . Given  $\mathcal{Z}' \subset \mathcal{Z}$ , we let  $U(\mathcal{Z}')$  denote the smallest vector subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$  and containing all  $T_{\boldsymbol{k}_l}(\boldsymbol{x}), l \in \mathcal{Z}'$ . It follows that  $U(\mathcal{Z}) \subset U$ . Furthermore, if  $\mathcal{Z}'' \subset \mathcal{Z}'$ , then  $U(\mathcal{Z}'') \subset U(\mathcal{Z}')$ . The subspace  $U(\mathcal{Z})$  having finite dimension, there exists a subset  $\mathcal{Z}_1 \subset \mathcal{Z}$  that is piecewise syndetic, and such that for all piecewise syndetic set  $\mathcal{Z}' \subset \mathcal{Z}_1$ , one has  $U(\mathcal{Z}') = U(\mathcal{Z}_1)$ . Let B denote a bound for  $\mathcal{Z}_1$  and set
 
 $$\mathcal{E}_0 := \{ e(l, m) : m \in [m_0, m_0 + B], l \in \mathcal{Z}_1, l + m \in \mathcal{Z}_1 \},$$
 
@@ -967,9 +953,7 @@ Since  $T_k$  is nonsingular and  $b(z) \neq 0$ , we obtain  $P(\phi R_k(z), T_k
 (7.10) 
 $$\phi = \sum_{j=0}^{\gamma-1} \phi_j(z) \phi^j,$$
 
-where the matrices  $\phi_j(z)$ ,  $0 \le j \le \gamma - 1$ , have coefficients in  $\overline{\mathbb{Q}}(z)$ . The field  $\mathbb{K}$  is a priori an abstract algebraic closure of  $\overline{\mathbb{Q}}(z)$ , but we can easily
-
-reduce the situation to the case where the coordinates of  $\phi$  are analytic at some suitable point  $T_{\mathbf{k}_{l_0}}\alpha$ .
+where the matrices  $\phi_j(z)$ ,  $0 \le j \le \gamma - 1$ , have coefficients in  $\overline{\mathbb{Q}}(z)$ . The field  $\mathbb{K}$  is a priori an abstract algebraic closure of  $\overline{\mathbb{Q}}(z)$ , but we can easily reduce the situation to the case where the coordinates of  $\phi$  are analytic at some suitable point  $T_{\mathbf{k}_{l_0}}\alpha$ .
 
 <span id="page-29-2"></span>**Lemma 7.7.** We continue with the previous notation. There exist an integer  $l_0 \geq 0$ , a neighborhood  $\mathcal{V}$  of  $T_{\mathbf{k}_{l_0}} \boldsymbol{\alpha}$ , and a function  $\varphi(\mathbf{z})$  that is analytic on  $\mathcal{V}$  and algebraic over  $\overline{\mathbb{Q}}(\mathbf{z})$  such that the following properties holds.
 
@@ -1218,9 +1202,7 @@ Let  $\nu_1, \ldots, \nu_s$  denote an enumeration of the  $t \times t$  matrice
 
 $$\boldsymbol{\nu}_l = M_l + N_l \,,$$
 
-where  $M_l$  has coefficients in the set  $\{0, 1, ..., \delta_1\}$  and  $N_l$  is a matrix with nonnegative integer coefficients whose sum is at most  $\delta_1$ . The sum of the
-
-coefficients of each matrix  $\nu_i$  is at most equal to  $(t^2 + 1)\delta_1$ . There exists a unique decomposition of the form
+where  $M_l$  has coefficients in the set  $\{0, 1, ..., \delta_1\}$  and  $N_l$  is a matrix with nonnegative integer coefficients whose sum is at most  $\delta_1$ . The sum of the coefficients of each matrix  $\nu_i$  is at most equal to  $(t^2 + 1)\delta_1$ . There exists a unique decomposition of the form
 
 $$G(\boldsymbol{Y}, \boldsymbol{z}) = \sum_{i=1}^{s} \sum_{|\boldsymbol{\lambda}| \geq p} g_{\boldsymbol{\lambda}, i} \boldsymbol{z}^{\boldsymbol{\lambda}} \boldsymbol{Y}^{\boldsymbol{\nu}_i},$$
 
@@ -1354,9 +1336,7 @@ $$= |e_{0,l}|$$
 
 $$\leq e^{-\beta_{1}e^{l}\delta_{1}^{1/N}\delta_{2}}, \forall l \gg \delta_{1}, \delta_{2}.$$
 
-Now, it just remains to find a lower bound for  $|b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{\xi})^{(t^2+1)\delta_1}|$ . By (8.17), there exists a positive real number  $\beta_2$  that does not depend on l,  $\delta_1$ , and  $\delta_2$ , such that the degree of the polynomial  $b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{z})^{(t^2+1)\delta_1}$  is at most equal to  $\beta_2 e^l \delta_1$ . Each  $\alpha_i$  being by assumption regular w.r.t. (6.1.*i*),  $b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{\xi}) \neq 0$  for all  $l \geq l_0$ . Since the numbers  $b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{\xi})$ ,  $l \geq l_0$ , belong to
-
-some fix number field, we infer from Liouville's inequality the existence of a real number  $\beta_3 > 0$  that does not depend on l,  $\delta_1$ , and  $\delta_2$ , such that
+Now, it just remains to find a lower bound for  $|b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{\xi})^{(t^2+1)\delta_1}|$ . By (8.17), there exists a positive real number  $\beta_2$  that does not depend on l,  $\delta_1$ , and  $\delta_2$ , such that the degree of the polynomial  $b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{z})^{(t^2+1)\delta_1}$  is at most equal to  $\beta_2 e^l \delta_1$ . Each  $\alpha_i$  being by assumption regular w.r.t. (6.1.*i*),  $b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{\xi}) \neq 0$  for all  $l \geq l_0$ . Since the numbers  $b_{\mathbf{k}_l-\mathbf{k}_{l_0}}(\boldsymbol{\xi})$ ,  $l \geq l_0$ , belong to some fix number field, we infer from Liouville's inequality the existence of a real number  $\beta_3 > 0$  that does not depend on l,  $\delta_1$ , and  $\delta_2$ , such that
 
 (8.32) 
 $$|b_{\mathbf{k}_{l}-\mathbf{k}_{l_{0}}}(\boldsymbol{\xi})|^{(t^{2}+1)\delta_{1}} \geq e^{-\beta_{3}e^{l}\delta_{1}}, \ \forall l, \forall \delta_{1}.$$
@@ -1718,9 +1698,7 @@ Cobham's theorem can be rephrased in terms of power series. Indeed, it is equiva
 
 $$\sum_{n \in \mathcal{E}_n} z^n =: f_p(z) \neq f_q(z) := \sum_{n \in \mathcal{E}_q} z^n.$$
 
-In 1987, Loxton and van der Poorten [55] conjectured the following generalization: a power series in  $\overline{\mathbb{Q}}[[z]]$  cannot be both p-Mahler and q-Mahler, unless it is rational. This conjecture was first proved by Bell and the first author in [2], while a different proof was given by Schäfke and Singer [57]. Very recently, the authors of [7] even proved a stronger result also conjectured by Loxton and van der Poorten [55]: a p-Mahler function  $f_p(z) \in \overline{\mathbb{Q}}[[z]]$  and a q-Mahler function  $f_q(z) \in \overline{\mathbb{Q}}[[z]]$  are algebraically independent over  $\overline{\mathbb{Q}}(z)$ , unless one of them is rational. This result refines Cobham's theorem by expressing, in algebraic terms, the discrepancy between aperiodic automatic sets associated with multiplicatively independent input bases. The proof
-
-given in [\[7\]](#page-49-13) is based on a suitable parametrized Galois theory associated with linear Mahler equations and follows the strategy initiated in [\[6\]](#page-49-14).
+In 1987, Loxton and van der Poorten [55] conjectured the following generalization: a power series in  $\overline{\mathbb{Q}}[[z]]$  cannot be both p-Mahler and q-Mahler, unless it is rational. This conjecture was first proved by Bell and the first author in [2], while a different proof was given by Schäfke and Singer [57]. Very recently, the authors of [7] even proved a stronger result also conjectured by Loxton and van der Poorten [55]: a p-Mahler function  $f_p(z) \in \overline{\mathbb{Q}}[[z]]$  and a q-Mahler function  $f_q(z) \in \overline{\mathbb{Q}}[[z]]$  are algebraically independent over  $\overline{\mathbb{Q}}(z)$ , unless one of them is rational. This result refines Cobham's theorem by expressing, in algebraic terms, the discrepancy between aperiodic automatic sets associated with multiplicatively independent input bases. The proof given in [\[7\]](#page-49-13) is based on a suitable parametrized Galois theory associated with linear Mahler equations and follows the strategy initiated in [\[6\]](#page-49-14).
 
 Part (ii) of Theorem [1.1](#page-1-0) leads to the following significant generalization of all the aforementioned results, providing in particular a totally new proof of Cobham's theorem.
 
@@ -1803,3 +1781,5 @@ Email address: Boris.Adamczewski@math.cnrs.fr
 Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France
 
 Email address: colin.faverjon@riseup.net
+
+[^2]: See Definition [2.2.](#page-3-1)

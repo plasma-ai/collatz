@@ -80,9 +80,7 @@ and, for any  $x \in E$ ,
 
 $$\|\mathbb{Q}_x(X_t \in \cdot) - \beta\|_{TV} \le 2(1 - c_1 c_2)^{\lfloor t/t_0 \rfloor}.$$
 
-The study of quasi-stationary distributions goes back to [38] for branching processes and [12, 33, 13] for Markov chains in finite or denumerable state spaces, satisfying irreducibility assumptions. In these works, the existence and the convergence to a quasi-stationary distribution are proved using
-
-spectral properties of the generator of the absorbed Markov process. This is also the case for most further works. For example, a extensively developed tool to study birth and death processes is based on orthogonal polynomials techniques of [23], applied to quasi-stationary distributions in [22, 6, 34]. For diffusion processes, we can refer to [30] and more recently [4, 5, 26], all based on the spectral decomposition of the generator. Most of these works only study one-dimensional processes, whose reversibility helps for the spectral decomposition. Processes in higher dimensions were studied either assuming self-adjoint generator in [5], or using abstract criteria from spectral theory like in [30, 10] (the second one in infinite dimension). Other formulations in terms of abstract spectral theoretical criteria were also studied in [24]. The reader can refer to [28, 11, 36] for introductory presentations of the topic.
+The study of quasi-stationary distributions goes back to [38] for branching processes and [12, 33, 13] for Markov chains in finite or denumerable state spaces, satisfying irreducibility assumptions. In these works, the existence and the convergence to a quasi-stationary distribution are proved using spectral properties of the generator of the absorbed Markov process. This is also the case for most further works. For example, a extensively developed tool to study birth and death processes is based on orthogonal polynomials techniques of [23], applied to quasi-stationary distributions in [22, 6, 34]. For diffusion processes, we can refer to [30] and more recently [4, 5, 26], all based on the spectral decomposition of the generator. Most of these works only study one-dimensional processes, whose reversibility helps for the spectral decomposition. Processes in higher dimensions were studied either assuming self-adjoint generator in [5], or using abstract criteria from spectral theory like in [30, 10] (the second one in infinite dimension). Other formulations in terms of abstract spectral theoretical criteria were also studied in [24]. The reader can refer to [28, 11, 36] for introductory presentations of the topic.
 
 Most of the previously cited works do not provide convergence results nor estimates on the speed of convergence. The articles studying these questions either assume abstract conditions which are very difficult to check in practice [33, 24], or prove exponential convergence for very weak norms [4, 5, 26].
 
@@ -328,7 +326,8 @@ $$\beta(dx) = \eta(x)\alpha(dx)$$
 
 and there exist constants C, γ > 0 such that, for any x ∈ E,
 
-$$\|\mathbb{Q}_x(X_t \in \cdot) - \beta\|_{TV} \le Ce^{-\gamma t}. \tag{4.4}$$
+$$\|\mathbb{Q}_x(X_t \in \cdot) - \beta\|_{TV} \le Ce^{-\gamma t}.$$
+(4.4)
 
 Remark 4. In view of Point 2. in Remark 2, we actually also have the following property. Conditionally on non-extinction, X converges uniformly in total variation to some probability measure α if and only if it satisfies (i–vi).
 
@@ -435,9 +434,7 @@ $$\begin{cases} b^{i}(x) = \sum_{j=1}^{d} \lambda_{ji} x_{j}, \\ d^{i}(x) = \mu_
 
 Note that  $\partial = 0$  is the only absorbing state for this process.
 
-The process X can be coupled with a birth and death process Y such
-
-that  $|X_t| \leq Y_t$  with birth and death rates
+The process X can be coupled with a birth and death process Y such that  $|X_t| \leq Y_t$  with birth and death rates
 
 $$b_n := nd \sup_{i,j} \lambda_{ij} \ge \sup_{x \in \mathbb{Z}_+^d, |x| = n} \sum_{i=1}^d b^i(x)$$
 
@@ -770,7 +767,7 @@ $$\mathbb{P}_{x_i}\left(X_1 \in A \mid t < \tau_{\partial}\right) \ge c_1 \nu_{x
 
 Using again the Markov property, we have
 
-$$\mathbb{P}_{x_i}\left(t < \tau_{\partial}\right) \le \mathbb{P}_{x_i}\left(1 < \tau_{\partial}\right) \sup_{y \in E} \mathbb{P}_y\left(t - 1 < \tau_{\partial}\right),\,$$
+$$\mathbb{P}_{x_i}\left(t < \tau_{\partial}\right) \leq \mathbb{P}_{x_i}\left(1 < \tau_{\partial}\right) \sup_{y \in E} \mathbb{P}_y\left(t - 1 < \tau_{\partial}\right),\,$$
 
 so that
 

@@ -96,7 +96,7 @@ $$Ker \mathcal{T} = \text{span}\{z^{2k+1} - z^{6k+4}, k \in \mathbb{N} \cup \{0\
 **Lemma 2.1.** Operator  $\mathcal{T} \in \mathcal{L}(H^2_{ber}(D)/X)$  is surjective and 3n+1 conjecture implies the following statement
 
 <span id="page-2-2"></span>
-$$H_{ber}^{2}(D)/X = \overline{\bigcup_{n=1}^{\infty} \operatorname{Ker}(\mathcal{T}^{n})}$$
+$$H_{ber}^2(D)/X = \overline{\bigcup_{n=1}^{\infty} \operatorname{Ker}(\mathcal{T}^n)}$$
  (2.2)
 
 *Proof.* Surjectivity follows from
@@ -170,7 +170,7 @@ and I is an identity operator. Let us look at the behaviour of the operator  $\m
 
 $$\mathcal{T}g(\phi) = \frac{1}{2} \left[ g\left(\frac{\phi}{2}\right) + g\left(\frac{\phi+1}{2}\right) \right] + \frac{e^{\pi i \phi}}{2} \left[ g\left(\frac{3\phi}{2}\right) - g\left(\frac{3\phi+1}{2}\right) \right],$$
 
-for  $g \in L^2_{loc}(\mathbb{R}, \mathbb{C}), g(\phi + 1) = g(\phi), \phi \in \mathbb{R}$ . As before, we have decomposition
+for  $g \in L^2_{loc}(\mathbb{R}, \mathbb{C})$ ,  $g(\phi + 1) = g(\phi)$ ,  $\phi \in \mathbb{R}$ . As before, we have decomposition
 
 $$\mathcal{T} = L(I+B)$$
 
@@ -385,7 +385,7 @@ The equivalence of Collatz conjecture and part (b) of the next corollary was fir
 
 - (a) Collatz conjecture
 - (b) The dimension of the vector space of eigenvectors of eigenvalue 1 of operator  $\mathcal{F} \in \mathcal{L}(A(D))$  is 2.
-- (c) Eigenvector  $\frac{z}{1-z} \in Z$
+- (c) Eigenvector  $\frac{z}{1-z} \in Z$ .
 - (d)  $\lim_{n\to\infty} \mathcal{F}^n(z+z^2) = \frac{z}{1-z}$ , where limit is in topology A(D).
 
 *Proof.* (a) (a) ⇒(b). Suppose that Collatz conjecture is true. Let us consider equation

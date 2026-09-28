@@ -182,9 +182,7 @@ The initial conditions  $\phi_2^2(0) = 1$  imply  $\phi_2^2(y) > 1$  for y > 6, 
 
 largest root of 1 =  $\lambda^{-6}$  +  $\lambda^{\alpha-5}$  +  $\lambda^{\alpha-4}$ .
 
- $\log_2\lambda \qquad \frac{3}{7},$  Finally, we obtain  $\theta(x) \ge c_2x \qquad > c_2x \qquad > c_2$  where  $\log_2\lambda \le 0.436$ . REMARK. Although system (2.4) seems to be very complicated and we were unable to
-
-solve it for  $n \ge 3$ , averaging it over all residue classes modulo  $3^{n-1}$  looks much more attractive. Namely, define
+ $\log_2\lambda \qquad \frac{3}{7},$  Finally, we obtain  $\theta(x) \ge c_2x \qquad > c_2x \qquad > c_2$  where  $\log_2\lambda \le 0.436$ . REMARK. Although system (2.4) seems to be very complicated and we were unable to solve it for  $n \ge 3$ , averaging it over all residue classes modulo  $3^{n-1}$  looks much more attractive. Namely, define
 
 $$F_n(y) = 3^{-n+1} \sum_{m \in \mathbb{R}_n^2} \phi_n^m(y).$$
 

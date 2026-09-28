@@ -244,9 +244,7 @@ if  $\alpha$  is a non-zero algebraic number of degree n. (19) is obvious, while
 
 ### § 3. Lemmas for the proofs of Theorems 2 and 3
 
-We shall use the same notation as in the previous sections. In particular, s is the cardinality of S and the rational primes corresponding to the finite places in S do not exceed  $P(\geq 2)$ . Let t denote the number of finite places in S, and define r such that r+1 is equal to the number of infinite places on K. Thus s=r+t+1. It is well known that the group  $U_S$  of S-units has rank r+t=s-1. In the remainder of the paper,  $c_1, c_2, \ldots$ , will denote effectively computable numbers >1, which depend only on d and the absolute value of the discriminant  $D_K$  of K. We shall use frequently the fact that the class number  $h_K$  of K and the regulator  $R_K$  of K can be estimated from above by effectively computable numbers depending only on d and  $|D_K|$ . This follows from an upper bound
-
-for  $h_K R_K$  derived by Siegel [16] and a lower bound for  $R_K$  due to Zimmert [17].
+We shall use the same notation as in the previous sections. In particular, s is the cardinality of S and the rational primes corresponding to the finite places in S do not exceed  $P(\geq 2)$ . Let t denote the number of finite places in S, and define r such that r+1 is equal to the number of infinite places on K. Thus s=r+t+1. It is well known that the group  $U_S$  of S-units has rank r+t=s-1. In the remainder of the paper,  $c_1, c_2, \ldots$ , will denote effectively computable numbers >1, which depend only on d and the absolute value of the discriminant  $D_K$  of K. We shall use frequently the fact that the class number  $h_K$  of K and the regulator  $R_K$  of K can be estimated from above by effectively computable numbers depending only on d and  $|D_K|$ . This follows from an upper bound for  $h_K R_K$  derived by Siegel [16] and a lower bound for  $R_K$  due to Zimmert [17].
 
 In the next three lemmas some estimates for S-units are given. We recall that  $d_v$  and the valuations  $|\cdot|_v$  were introduced in (12) and (13).
 
@@ -406,9 +404,7 @@ $$|\beta_1' x_i|_{w(i)} \le P^{c_{22}/s} m^{-1/(c_{23}s^2)}. \tag{28}$$
 
 This estimate will play a key role in our proof. To prove (28) we distinguish two cases: (a)  $N_S(\beta_1') \le m^{-d/4}$  and (b)  $N_S(\beta_1') > m^{-d/4}$ .
 
-We note that the case (a) can essentially be found in Györy [7]. The new aspect of Theorem 2 and its proof is that we can now prove (28), hence the
-
-theorem, in case (b). Further, we shall obtain a slight improvement of Györy [7] in case (a) by treating infinite and finite places uniformly.
+We note that the case (a) can essentially be found in Györy [7]. The new aspect of Theorem 2 and its proof is that we can now prove (28), hence the theorem, in case (b). Further, we shall obtain a slight improvement of Györy [7] in case (a) by treating infinite and finite places uniformly.
 
 Suppose first that  $N_S(\beta_1') \leq m^{-d/4}$ . Then, by the fact that  $x_i$  is an S-unit for  $i=1,\ldots,s+1$ , and by (16), (15), we have  $\prod_{v\in S} |\beta_1' x_i|_v \leq m^{-1/4}$  for  $i=1,\ldots,s+1$ .
 

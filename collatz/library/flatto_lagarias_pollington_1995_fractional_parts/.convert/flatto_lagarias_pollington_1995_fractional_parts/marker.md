@@ -20,9 +20,7 @@ One approach to such questions is to study the distribution of  $\{\xi\theta^n\}
 (1.2) 
 $$\limsup_{n \to \infty} \left\{ \xi \left( \frac{3}{2} \right)^n \right\} - \liminf_{n \to \infty} \left\{ \xi \left( \frac{3}{2} \right)^n \right\} \ge \frac{1}{3}$$
 
-holds for all real  $\xi > 0$ . This fact depends on the specific nature of 3/2,
-
-because if  $\theta = \lambda^2$  where  $\lambda$  is a totally real Pisot number, e.g.  $\theta = (3 + \sqrt{5})/2$ , then for any  $\varepsilon > 0$  one can find a positive real  $\xi$  with
+holds for all real  $\xi > 0$ . This fact depends on the specific nature of 3/2, because if  $\theta = \lambda^2$  where  $\lambda$  is a totally real Pisot number, e.g.  $\theta = (3 + \sqrt{5})/2$ , then for any  $\varepsilon > 0$  one can find a positive real  $\xi$  with
 
 (1.3) 
 $$\limsup_{n \to \infty} \{ \xi \theta^n \} - \liminf_{n \to \infty} \{ \xi \theta^n \} < \varepsilon.$$
@@ -491,9 +489,7 @@ Summation of the right inequality in (2.32) over k yields
 
 $$(2.33) \frac{n_k}{\beta^k} \le n_0 + \left(\frac{a+q-1}{q}\right) \left(\frac{1}{\beta} + \frac{1}{\beta^2} + \dots\right) = n_0 + \frac{a+q-1}{q(\beta-1)}.$$
 
-Now (2.32) shows that the sequence  $\{n_k/\beta^k : k = 0, 1, ...\}$  is monotonically increasing, and (2.33) shows that it is contained in the interval  $[n_0, n_0 +$ 
-
- $\left[\frac{a+q-1}{q(\beta-1)}\right]$ , so has a limit
+Now (2.32) shows that the sequence  $\{n_k/\beta^k : k = 0, 1, ...\}$  is monotonically increasing, and (2.33) shows that it is contained in the interval  $[n_0, n_0 +$ $\left[\frac{a+q-1}{q(\beta-1)}\right]$ , so has a limit
 
 (2.34) 
 $$\xi \in \left[ n_0 + \frac{a}{q(\beta - 1)}, n_0 + \frac{a + q - 1}{q(\beta - 1)} \right].$$
@@ -591,9 +587,7 @@ $$L_n := f^{-(n+1)}(L_{-1}), \quad R_n := f^{-(n+1)}(R_{-1}) \quad \text{for } n
 
 Lemma 3.2. The sets  $\{I_k: 0 \leq k \leq N-1\}$ ,  $\{L_k: k \geq 0\}$  and  $\{R_k: k \geq 0\}$  are all mutually disjoint intervals. The  $R_k$ 's are nonempty. The  $L_k$ 's are all nonempty unless  $L_{-1} = \emptyset$ , in which case all  $L_k$ 's are empty.
 
-Proof. Since  $I_{N-1} = L_{-1} \cup R_{-1}$ , a disjoint union,  $I_{N+n} = L_n \cup R_n$  for all  $n \geq 0$  is also a disjoint union. The property that each  $L_n$  and  $R_n$ 
-
-is an interval is proved by induction on n. It is true for n=0 because the intervals  $L_{-1}$  and  $R_{-1}$  do not cross over the discontinuity point of  $f^{-1}$ . Since  $\alpha \in I_{N-1}$ , Lemma 3.1 gives  $\alpha \notin I_{N+n} = L_n \cup R_n$ . Thus the induction step is completed by observing that no  $L_n$  or  $R_n$  contains the discontinuity point  $\alpha$ . The assertions that all  $R_k$  are nonempty and that all  $L_k$  are nonempty if and only if  $L_{-1}$  is nonempty, follow from  $f^{-1}$  having domain [0,1).
+Proof. Since  $I_{N-1} = L_{-1} \cup R_{-1}$ , a disjoint union,  $I_{N+n} = L_n \cup R_n$  for all  $n \geq 0$  is also a disjoint union. The property that each  $L_n$  and  $R_n$ is an interval is proved by induction on n. It is true for n=0 because the intervals  $L_{-1}$  and  $R_{-1}$  do not cross over the discontinuity point of  $f^{-1}$ . Since  $\alpha \in I_{N-1}$ , Lemma 3.1 gives  $\alpha \notin I_{N+n} = L_n \cup R_n$ . Thus the induction step is completed by observing that no  $L_n$  or  $R_n$  contains the discontinuity point  $\alpha$ . The assertions that all  $R_k$  are nonempty and that all  $L_k$  are nonempty if and only if  $L_{-1}$  is nonempty, follow from  $f^{-1}$  having domain [0,1).
 
 We now come to the main Lemma 3.3, which describes the precise way the intervals  $I_k$ ,  $L_k$ , and  $R_k$ 's interlace. Roughly speaking  $L_k$ ,  $L_{k+N}$ ,  $L_{k+2N}$ ,... line up contiguously to the left of  $I_k$  while  $R_k$ ,  $R_{k+N}$ ,  $R_{k+2N}$ ,... line up contiguously to its right. Here  $R_0$ ,  $R_N$ ,... are contiguous to 0 and are viewed as sitting to the right of  $I_0$  under the (mod 1) interpretation. The content of Lemma 3.3 is pictured in Figure 3.2.
 

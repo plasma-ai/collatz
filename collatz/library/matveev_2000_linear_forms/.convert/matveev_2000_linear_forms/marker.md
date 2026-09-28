@@ -91,9 +91,7 @@ where B may be replaced by  $B^*$  (see (1.4)).
 
 Remark 2.1. We include the factor D in the definition of  $A_j$ . Usually one regards D as a separate factor, which makes the expression similar to the absolute height and leads to the appearance of D in the estimate of  $\Lambda$ . But then the  $A_j$  become dependent on D as  $\frac{1}{D}|\ln \alpha_j|$ , and we see no major advantage in separating D. In all calculations we actually deal with  $A_j$  of the form (2.1).
 
-Remark 2.2. The fixed lower bound for  $A_j$  in (2.4) suffices for all known algebraic numbers except roots of unity, which may lead to a small A. We also note that
-
-lower bounds for  $A_j$  are necessary when we have no information on the linear independence of the logarithms. Otherwise a wrong improvement of the estimate may result, say, from splitting the component  $b_j \ln \alpha_j$  with small  $A_j$  into several summands.
+Remark 2.2. The fixed lower bound for  $A_j$  in (2.4) suffices for all known algebraic numbers except roots of unity, which may lead to a small A. We also note that lower bounds for  $A_j$  are necessary when we have no information on the linear independence of the logarithms. Otherwise a wrong improvement of the estimate may result, say, from splitting the component  $b_j \ln \alpha_j$  with small  $A_j$  into several summands.
 
 Theorem 2.2 does not exclude the possibility that some  $A_j$  are small. Moreover, if the field contains a root of unity  $\alpha_0$  of large degree ( $\alpha_0 \neq \alpha_j, j \geq 1$ ), then we can formally add  $\alpha_0$  to the linear form with  $b_0 = 0$ . This improves the estimate of the linear form. This phenomenon (strengthening the estimate when the field contains roots of unity) was discovered by Feldman (see [6]).
 
@@ -167,9 +165,7 @@ In what follows we encounter expressions depending on the parameters previously 
 
 ## § 4. Lattices
 
-We present necessary facts from the basic geometry of numbers (see, for example, [7] and [8]). Let  $\mathcal{V}$  be a vector space over  $\mathbb{R}$  with a norm  $\|\cdot\|$ . A *lattice* is a discrete subgroup  $M \subseteq \mathcal{V}$  (discrete means that for every R there are only finitely many vectors  $\mathbf{v} \in M$  with  $\|\mathbf{v}\| \leq R$ ). A lattice has a basis, in terms of which all
-
-vectors of the lattice are integrally expressed. The number of vectors in a basis is called the rank of the lattice (rank M). Since M is discrete,  $rank_{\mathbb{Z}} M = rank_{\mathbb{R}} M$ .
+We present necessary facts from the basic geometry of numbers (see, for example, [7] and [8]). Let  $\mathcal{V}$  be a vector space over  $\mathbb{R}$  with a norm  $\|\cdot\|$ . A *lattice* is a discrete subgroup  $M \subseteq \mathcal{V}$  (discrete means that for every R there are only finitely many vectors  $\mathbf{v} \in M$  with  $\|\mathbf{v}\| \leq R$ ). A lattice has a basis, in terms of which all vectors of the lattice are integrally expressed. The number of vectors in a basis is called the rank of the lattice (rank M). Since M is discrete,  $rank_{\mathbb{Z}} M = rank_{\mathbb{R}} M$ .
 
 Given a set  $\mathcal{U}$  of vectors and a set  $\mathcal{B} \subseteq \mathbb{R}$ , we denote by  $\langle \mathcal{U} \rangle_{\mathcal{B}}$  the set of (finite) linear combinations of vectors in  $\mathcal{U}$  with coefficients in  $\mathcal{B}$ . For a finitely generated additive subgroup M to be a lattice, we must have rank  $M = \dim \langle M \rangle_{\mathbb{R}}$ . If  $\langle M \rangle_{\mathbb{R}} = \mathcal{V}$ , the lattice is called *complete*. Only complete lattices are studied in [7], but every lattice M is obviously complete in  $\langle M \rangle_{\mathbb{R}}$ .
 
@@ -341,9 +337,7 @@ d)  $y_{\sigma} = -y_{\tau}$  if  $\sigma$  and  $\tau$  are complex conjugate.
 
 The space obtained is called the *extended logarithmic space*  $\mathcal{E}_{\varkappa} = \mathcal{E}_{\varkappa}(\mathbb{K})$ . We can assume that  $\mathcal{E} \subseteq \mathcal{E}_{\varkappa}$ , where  $\mathcal{E}$  consists of vectors with all  $y_{\sigma}$  equal to 0. There is a natural map of  $\mathcal{E}_{\varkappa}$  to  $\mathcal{E}$ : the projection that annihilates all  $y_{\sigma}$ .
 
-Let us describe how the group  $\mathbb{K}^*$  is related to the space  $\mathcal{E}_{\varkappa}$ . To do this, we define the coordinates  $x_{\sigma}$  as before and  $y_{\sigma}$  by  $y_{\sigma} = \operatorname{Arg} \alpha^{(\sigma)}$ . In other words,  $z_{\sigma} = \operatorname{Ln} \alpha^{(\sigma)}$ ,  $\sigma = 1, \varkappa$ . In constructing the corresponding lattice in  $\mathcal{E}_{\varkappa}$ , we take
-
-all possible values of the logarithm. The resulting set of points of  $\mathcal{E}_{\varkappa}$  is denoted by  $M_{\varkappa}(\mathbb{K})$ . If  $\mathbf{x} \in M_{\varkappa}(\mathbb{K})$ , then there is  $\alpha \in \mathbb{K}^*$  such that
+Let us describe how the group  $\mathbb{K}^*$  is related to the space  $\mathcal{E}_{\varkappa}$ . To do this, we define the coordinates  $x_{\sigma}$  as before and  $y_{\sigma}$  by  $y_{\sigma} = \operatorname{Arg} \alpha^{(\sigma)}$ . In other words,  $z_{\sigma} = \operatorname{Ln} \alpha^{(\sigma)}$ ,  $\sigma = 1, \varkappa$ . In constructing the corresponding lattice in  $\mathcal{E}_{\varkappa}$ , we take all possible values of the logarithm. The resulting set of points of  $\mathcal{E}_{\varkappa}$  is denoted by  $M_{\varkappa}(\mathbb{K})$ . If  $\mathbf{x} \in M_{\varkappa}(\mathbb{K})$ , then there is  $\alpha \in \mathbb{K}^*$  such that
 
 $$\begin{cases} \exp(x_{\sigma}) = |\alpha|_{\sigma}, & \sigma > \varkappa, \\ \exp(z_{\sigma}) = \alpha^{(\sigma)}, & \sigma \leqslant \varkappa. \end{cases}$$
 
@@ -843,9 +837,7 @@ The sets constructed in (10.5) are consistent with conditions (9.6). We note tha
 
 ## § 11. The scheme of arithmetic-analytic continuation
 
-In methods that go back to papers of Gel'fond, the proofs are based on constructing an auxiliary function with sufficiently many zeros, counting multiplicities. (This is done by an estimate usually called Siegel's lemma; see §§ 13–15.) Then one uses interpolation techniques and the assumption that the linear form is small to change the relation between zeros and their multiplicities (see §§ 16–18) in such a way that
-
-their number becomes inadmissible (the theorem on the zero estimate, § 19). This contradicts our assumption and proves the estimate of the linear form.
+In methods that go back to papers of Gel'fond, the proofs are based on constructing an auxiliary function with sufficiently many zeros, counting multiplicities. (This is done by an estimate usually called Siegel's lemma; see §§ 13–15.) Then one uses interpolation techniques and the assumption that the linear form is small to change the relation between zeros and their multiplicities (see §§ 16–18) in such a way that their number becomes inadmissible (the theorem on the zero estimate, § 19). This contradicts our assumption and proves the estimate of the linear form.
 
 In Baker's scheme the number of zeros increases at the expense of decreasing the multiplicity. On the other hand, increasing the number of zeros worsens the estimate of the linear form and thus requires maximal economy. An important novelty in [15] was the use of Kummer theory and the principle of dividing the argument to split the auxiliary function into pieces, which is equivalent to decreasing its degree. This enables one to apply the zero estimate and decrease the number of iterations. In [4], [1] and the present paper, the degree is decreased by a factor of two at each step. This gives the most efficient way of dividing the argument.
 
@@ -1298,9 +1290,7 @@ Moreover, in  $J_1$  there appears an exponential factor containing  $\zeta$ . B
 
 To estimate the interpolation part  $|Q(z)/Q(\zeta)|$  in  $J_1$  we use (16.2), and deg  $Q = |\mathcal{X}_{s,\nu}|(T_s+1)$  is estimated by the two-sided inequality (11.5).
 
-We note that if  $z \in \mathcal{X}_{s,\nu+1}$ , then we have  $z_0 \leq |\mathcal{X}_{s,\nu}|$  in Lemma 16.1. Combining the estimates in Lemmas 15.1, 15.2 for the components of  $J_1$ , taking (13.2), (11.5)
-
-into account and putting  $|\zeta| = R = R_{s,\nu}$ , we get
+We note that if  $z \in \mathcal{X}_{s,\nu+1}$ , then we have  $z_0 \leq |\mathcal{X}_{s,\nu}|$  in Lemma 16.1. Combining the estimates in Lemmas 15.1, 15.2 for the components of  $J_1$ , taking (13.2), (11.5) into account and putting  $|\zeta| = R = R_{s,\nu}$ , we get
 
 $$\ln(8|J_{1}|) \leqslant \frac{1}{\varkappa} (2^{\nu+1}X_{s})(2^{-s}L)n + \frac{D}{\varkappa} (2+n\varepsilon_{1})G$$
 
@@ -1426,9 +1416,7 @@ $$\delta(\mathbb{H}; 0, i_2, \dots, i_r) \geqslant d(i_2, \dots, i_r), \quad r =
   
 $$\delta(\mathbb{H}; i_1, \dots, i_r) \geqslant d(i_1, \dots, i_r), \quad r = \nu.$$
 
-Suppose that  $\bar{b} = (b_1, \dots, b_n)$  is a set of numbers,  $b_n \neq 0$ , and  $\bar{\vartheta} = (\vartheta_1, \dots, \vartheta_n)$  is an *n*-tuple of non-zero algebraic numbers. In the ring of polynomials  $\mathbb{C}[Y_0, \dots, Y_n]$ 
-
-we consider differential operators  $\partial_j$  as defined in (3.1). Suppose that there are integers
+Suppose that  $\bar{b} = (b_1, \dots, b_n)$  is a set of numbers,  $b_n \neq 0$ , and  $\bar{\vartheta} = (\vartheta_1, \dots, \vartheta_n)$  is an *n*-tuple of non-zero algebraic numbers. In the ring of polynomials  $\mathbb{C}[Y_0, \dots, Y_n]$ we consider differential operators  $\partial_j$  as defined in (3.1). Suppose that there are integers
 
 $$L'_0, \dots, L'_n \geqslant 0$$
  (degrees),  $X'_0 \geqslant \dots \geqslant X'_n \geqslant 0$ ,  $X'_0 + \dots + X'_n \leqslant X'$  (zeros),  $M'_0 \geqslant \dots \geqslant M'_n \geqslant 0$ ,  $M'_0 + \dots + M'_n \leqslant M'$  (multiplicities)

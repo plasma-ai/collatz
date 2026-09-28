@@ -44,9 +44,7 @@ Symbolic dynamics as the authors conceive it forms one of the three divisions
 - (2) symbolic dynamics,
 - (3) existence of space forms,
 
-of the whole theory. The representation theory is concerned with the colditions on space forms under which trajectories admit a one-to-one symbolic representation in terms of which the recurrence or transitivity of the trajectory can be determined. These conditions will involve the Poincaré fundamental ig ¢
-
-group of the space and differential conditions such as that of uniform instability (cf. Morse [4], p. 64). In (3) one is concerned with the existence of space forms satisfying the conditions discovered in (1). The questions involved are rather deep extensions of the Hilbert, Koebe theory of spaces of negative curvature (cf. Hilbert [1], and Koebe [1]). A simple typical theorem is that there exists no two-dimensional Riemannian manifold of the topological type of the torus satisfying the condition of uniform geodesic instability. The bearing of such studies on questions of topological and metric transitivity will be made clear in later papers.
+of the whole theory. The representation theory is concerned with the colditions on space forms under which trajectories admit a one-to-one symbolic representation in terms of which the recurrence or transitivity of the trajectory can be determined. These conditions will involve the Poincaré fundamental ig ¢ group of the space and differential conditions such as that of uniform instability (cf. Morse [4], p. 64). In (3) one is concerned with the existence of space forms satisfying the conditions discovered in (1). The questions involved are rather deep extensions of the Hilbert, Koebe theory of spaces of negative curvature (cf. Hilbert [1], and Koebe [1]). A simple typical theorem is that there exists no two-dimensional Riemannian manifold of the topological type of the torus satisfying the condition of uniform geodesic instability. The bearing of such studies on questions of topological and metric transitivity will be made clear in later papers.
 
 2. Symbolic sequences. Having seen the significance of symbolic sequences we shall now develop their theory on an independent basis. We start with a finite set of » distinct symbols termed generating symbols. We suppose that » > 1. If a» represents a generating symbol, sequences of the form
 
@@ -280,9 +278,7 @@ To show that © is perfect let / be an arbitrary admissible element. Represent b
 
 $$(5.1) \cdot \cdot \cdot e_{-n-2}e_{-n-1}Ae_{n+1}e_{n+2} \cdot \cdot \cdot ,$$
 
-where the symbols e; and e;, 1 > n, can be successively chosen in two different
-
-ways. Let L' be an element of index 0 based on (5.1). With the freedom of choice of the symbols e; and e\_, it appears that the elements EH' include elements different from H. But these elements also include elements arbitrarily near # since A is arbitrarily long.
+where the symbols e; and e;, 1 > n, can be successively chosen in two different ways. Let L' be an element of index 0 based on (5.1). With the freedom of choice of the symbols e; and e\_, it appears that the elements EH' include elements different from H. But these elements also include elements arbitrarily near # since A is arbitrarily long.
 
 The set Q is accordingly perfect. It is totally disconnected since the space M is totally disconnected, and the proof of the theorem is complete.
 
@@ -411,9 +407,7 @@ ea in h
 
 Every n-block of s is in ¢ since s is minimal, so that s is a limit trajectory of t. To show that ¢ is minimal, let r be one of its limit trajectories. Then r is also a limit trajectory of s. Since s is minimal, the n-th permutation numbers of ¢ and 7 equal that of s, and so equal each other. Hence ¢ is minimal, and the proof is complete.
 
-The set of limit trajectories of a trajectory ¢ will be termed the derived set of t. If s is a non-periodic minimal trajectory, each member of its derived set S has s as a limit trajectory, and hence has the same derived set. That
-
-this property is characteristic of non-periodic minimal trajectories is implied by the following theorem.
+The set of limit trajectories of a trajectory ¢ will be termed the derived set of t. If s is a non-periodic minimal trajectory, each member of its derived set S has s as a limit trajectory, and hence has the same derived set. That this property is characteristic of non-periodic minimal trajectories is implied by the following theorem.
 
 THEOREM 6.3. A set S of trajectories which is the derived set of each of its members consists of non-pertodic minimal trajectories.
 
@@ -695,9 +689,7 @@ $$a^{-1}_{m+1} = (a_m b_m)^{-1} = b_m^{-1} a_m^{-1},$$
   
  $b^{-1}_{m+1} = (b_m a_m)^{-1} = a_m^{-1} b_m^{-1}.$ 
 
-From (8.6) we infer that the 2"-block of (8.1) whose final index is —1 8 = when n is even and when n is odd. Thus the 2\*\*?-block
-
-whose initial index is — 2" ig dnd, when n is even and Bnd, when n is odd. Each block of 7' appears in such a 2"\*!-block for n sufficiently large. Since
+From (8.6) we infer that the 2"-block of (8.1) whose final index is —1 8 = when n is even and when n is odd. Thus the 2\*\*?-block whose initial index is — 2" ig dnd, when n is even and Bnd, when n is odd. Each block of 7' appears in such a 2"\*!-block for n sufficiently large. Since
 
 $$a_{n+3} = a_n b_n b_n a_n b_n a_n a_n b_n,$$
 
@@ -903,9 +895,7 @@ THEOREM 8.2. For values of n of the form (8.14) the recurrency function p(n) of 
 (8.15) 
 $$\rho(n) = 10 \cdot 2^r + p - 1.$$
 
-When + = 0 in (8.14) p=2 and n=3. We have seen that p(3) = 11,
-
-so that (8.15) holds when n=3. When r=1, we see that p=2 and 3 while n=4 and 5 respectively in (8.14). Relation (8.15) affirms that  $\rho(4)=21$  and  $\rho(5)=22$ , and these values are correct as follows from (8.11) and (8.12) respectively upon setting m=2. We proceed inductively assuming that (8.15) holds for a fixed r and the related values of p, and seek to prove that
+When + = 0 in (8.14) p=2 and n=3. We have seen that p(3) = 11, so that (8.15) holds when n=3. When r=1, we see that p=2 and 3 while n=4 and 5 respectively in (8.14). Relation (8.15) affirms that  $\rho(4)=21$  and  $\rho(5)=22$ , and these values are correct as follows from (8.11) and (8.12) respectively upon setting m=2. We proceed inductively assuming that (8.15) holds for a fixed r and the related values of p, and seek to prove that
 
 T
 
@@ -1026,9 +1016,7 @@ For all values of n, p(n) < 10n, while for each positive e and sufficiently larg
 
 That the trajectory 7' is not periodic follows from Theorem 7. 6.
 
-In § 4 a trajectory has been defined as almost periodic if it admits a
-
-relatively dense set of e-translations for any positive «. We show that a recurrent trajectory is not necessarily almost periodic by proving that the Morse recurrent trajectory admits only the trivial e-translation if «< 1/4. To that end we first prove two lemmas.
+In § 4 a trajectory has been defined as almost periodic if it admits a relatively dense set of e-translations for any positive «. We show that a recurrent trajectory is not necessarily almost periodic by proving that the Morse recurrent trajectory admits only the trivial e-translation if «< 1/4. To that end we first prove two lemmas.
 
 th
 
@@ -1111,9 +1099,7 @@ Case 1. r odd. Let
 
 $$\sigma_n = \sum_{i=n}^{n+8} |c'_i - c_i| = \sum_{i=n}^{n+8} |c_{i-r} - c_i|.$$
 
-Since r ig odd, the first indices Of Cn-r€n-rs1€n-rs2Cn-r+g3 ANA Cn€ny1Cns2Cnsg ae not
-
-congruent mod 2. It follows from Lemma 8. 3 that these two 4-blocks cannot be similar, so that o, = 1. Applying Lemma 8. 5, we find that
+Since r ig odd, the first indices Of Cn-r€n-rs1€n-rs2Cn-r+g3 ANA Cn€ny1Cns2Cnsg ae not congruent mod 2. It follows from Lemma 8. 3 that these two 4-blocks cannot be similar, so that o, = 1. Applying Lemma 8. 5, we find that
 
 p a 0
 
@@ -1623,9 +1609,7 @@ $$\theta(r) = n(n-1)^{r-1} + r - 1.$$
 
 With this understood we shall prove the following theorem.
 
-THEOREM 11.3. When there are n generating symbols subject merely 10
-
-the restriction of inverses, each ergodic function w(r) is at least 0(r) and there exists an ergodic function (17) such that
+THEOREM 11.3. When there are n generating symbols subject merely 10 the restriction of inverses, each ergodic function w(r) is at least 0(r) and there exists an ergodic function (17) such that
 
 (11.5) 
 $$\phi(r) < \left(\frac{n-1}{n-2}\right) n(n-1)^{r-1} < \frac{n-1}{n-2} \theta(r).$$
@@ -1723,9 +1707,7 @@ In proving (a) we have defined r-coverings  $A_r$ ,  $r = 1, 2, \cdots$ , such t
 
 12. Category and sets of transitive rays. In this section we shall determine the category of the set of transitive rays or of sets of relatively transitive rays. More particularly, we shall determine the category of various subsets of transitive rays defined by limitations on the ergodic functions. In this way we obtain an idea of the distribution of transitive rays. A similar use can be made of measure theory (cf. § 13), but the development of this phase of the theory is deferred to a later paper.
 
-In the category theory, the space used will be the space S of admissible rays with the Baire metric. Cf. § 4. Recall that the space S is compact, perfect, and totally disconnected. Let H be a perfect subset of S. A set A is of the *first category* relative to H if it is the sum of an at most enumerable set of nowhere dense (relative to H) subsets of H. These subsets will be called the components of A. The components of A may vary from the extreme
-
-case where they are all null to the case where they are perfect. The complement H — A of a set A of the first category is termed a residual set of the second category. Such a set is everywhere dense in H and has the power of the continuum. Cf. Hobson [1], p. 132.
+In the category theory, the space used will be the space S of admissible rays with the Baire metric. Cf. § 4. Recall that the space S is compact, perfect, and totally disconnected. Let H be a perfect subset of S. A set A is of the *first category* relative to H if it is the sum of an at most enumerable set of nowhere dense (relative to H) subsets of H. These subsets will be called the components of A. The components of A may vary from the extreme case where they are all null to the case where they are perfect. The complement H — A of a set A of the first category is termed a residual set of the second category. Such a set is everywhere dense in H and has the power of the continuum. Cf. Hobson [1], p. 132.
 
 Let & be a given ray. The rays obtained by deleting a finite initial block of R will be said to be based on RF, those obtained by the inverse process of adding a finite block to R will be termed extensions of R. The rays which are limit rays in the space S of the set of rays based on R will be called limit rays of R. A ray R which is a limit ray of itself will be said to be transitive relative to its limit rays. It is thereby necessary and sufficient that R be non-periodic and that every block of R appear infinitely many times in R. The limit rays of a relatively transitive ray R form a closed set H. This set is identical with its derived set since each ray based on F is a limit ray of the set. The set H is accordingly perfect. Concerning the set H we have the following theorem.
 

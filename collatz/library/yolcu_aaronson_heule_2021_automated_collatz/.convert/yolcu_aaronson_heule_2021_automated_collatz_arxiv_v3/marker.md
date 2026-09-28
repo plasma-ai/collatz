@@ -71,9 +71,7 @@ Definition 2.1 (String rewriting system). Let Σ be an alphabet, i.e., a set of 
 
 Definition 2.2 (Termination). A relation → on A is terminating if there is no infinite sequence s0, s1, . . . ∈ A such that s<sup>i</sup> → si+1 for all i ≥ 0. A terminating relation is also commonly called Noetherian, well-founded, or strongly normalizing. We write SN(→) to denote that → is terminating.
 
-We often conflate an SRS R with the rewrite relation it induces when discussing termination. In particular, we write "R is terminating" instead of "→<sup>R</sup> is terminating". We also often do not
-
-specify the alphabet and take it to be the set of all the symbols that appear in a given rewriting system.
+We often conflate an SRS R with the rewrite relation it induces when discussing termination. In particular, we write "R is terminating" instead of "→<sup>R</sup> is terminating". We also often do not specify the alphabet and take it to be the set of all the symbols that appear in a given rewriting system.
 
 #### <span id="page-5-0"></span>Example 2.3.
 
@@ -215,7 +213,7 @@ In order to automate the search for matrix interpretations given a rewriting sys
 
 ### <span id="page-9-0"></span>2.3.2 Arctic Integers
 
-Natural matrix interpretations can also be adapted to the max–plus algebra of arctic[4](#page-9-1) natural numbers A<sup>N</sup> = N ∪ {−∞} or arctic integers A<sup>Z</sup> = Z ∪ {−∞} as coefficients. This adaptation enables termination proofs in some cases where either there is no other automated method that leads to a proof or only relatively complicated proofs are known [\[KW09\]](#page-41-4).
+Natural matrix interpretations can also be adapted to the max–plus algebra of arctic[^4] natural numbers A<sup>N</sup> = N ∪ {−∞} or arctic integers A<sup>Z</sup> = Z ∪ {−∞} as coefficients. This adaptation enables termination proofs in some cases where either there is no other automated method that leads to a proof or only relatively complicated proofs are known [\[KW09\]](#page-41-4).
 
 Let R be an SRS over the alphabet Σ, and let A be either one of A<sup>N</sup> or AZ. In the method of arctic matrix interpretations [\[KW09,](#page-41-4) [ST14\]](#page-42-1) we use the arctic semiring (A, ⊕, ⊗), with the following operations:
 
@@ -231,8 +229,6 @@ $$x \ge y \iff x \ge_{\mathbb{Z}} y.$$
 We fix a dimension d ∈ N <sup>+</sup> and we extend both and ≥ to arctic vectors and arctic matrices elementwise. As these definitions allow −∞ −∞, the order is not well-founded. To ensure well-foundedness of we restrict the domain to N × A d−1 . Then, for interpreting each symbol σ ∈ Σ, we consider an affine function [σ]: A <sup>d</sup> → A d , written as
 
 $$[\sigma](\mathbf{x}) = \mathbf{M}_{\sigma} \otimes \mathbf{x} \oplus \mathbf{v}_{\sigma},$$
-
-<span id="page-9-1"></span><sup>4</sup>The name "arctic" was chosen to contrast with the min–plus algebra of the "tropical" semiring.
 
 where we require  $(M_{\sigma})_{1,1} \geq 0$  or  $(v_{\sigma})_1 \geq 0$  to ensure that  $[\sigma](\mathbf{z}) \in \mathbb{N} \times \mathbb{A}^{d-1}$  for  $\mathbf{z} \in \mathbb{N} \times \mathbb{A}^{d-1}$ . In this way, the structure  $(\mathbb{N} \times \mathbb{A}^{d-1}, [\cdot]_{\Sigma}, \gg, \geq)$  satisfies the requirements of Definition 2.14 for a weakly monotone algebra. Additionally choosing  $\mathbb{A} = \mathbb{A}_{\mathbb{N}}$  and setting each  $\mathbf{v}_{\sigma}$  to be the  $-\infty$  vector (consequently enforcing  $(M_{\sigma})_{1,1} \geq 0$ ) satisfies the requirements for an extended monotone algebra. This means that arctic integers (as opposed to arctic natural numbers) and vectors that contain finite elements (i.e., not all  $-\infty$ ) are used only when proving top termination.
 
@@ -401,11 +397,9 @@ $$\diamond_{\#} \mathtt{h1}^{8n+1} \diamond \rightarrow_{\mathcal{T} \sqcup \mat
 
 which crucially requires the use of both rules in  $\mathcal{I}$ , and, moreover, these rules are applied only at the leftmost end of a string. In particular, the rule  $\ell \to r$  is used in the above derivation to perform a top rewrite. Thus, by (5), for all n, we have g(8n+1) > g(9n+2), which contradicts Corollary 3.6.
 
-Analogues of Theorems 3.8 and 3.10 also hold for the system  $\mathcal{Z}^{\text{rev}}$ , with its rules reversed. Moreover, by arguments similar to above, we can show that natural matrix interpretations fail
+Analogues of Theorems 3.8 and 3.10 also hold for the system  $\mathcal{Z}^{\text{rev}}$ , with its rules reversed. Moreover, by arguments similar to above, we can show that natural matrix interpretations fail to prove the termination of W. It is natural to expect that if a proof of the Collatz conjecture is to be produced by some automated method that relies on rewriting, then that method better be able to prove a statement as simple as the convergence of W. With this in mind, we describe an alternative rewriting system that simulates the Collatz function and terminates upon reaching 1. We then provide examples where the alternative system is more suitable for use with termination tools (for instance allowing a matrix interpretations proof of the convergence of W). The arguments in this section that prove [Theorems 3.8](#page-13-5) and [3.10](#page-15-1) also appear not to apply to the alternative system, because the connection between rewrite sequences and N-rational sequences gets lost when not using unary representations. More specifically, the proofs crucially use the fact that, since the system Z represents numbers in unary, it is possible to form a sequence such that the nth element is represented by some product v <sup>T</sup>Mnw, where v and w are vectors and M is a matrix. There is no single such matrix that one can extract when using mixed binary–ternary, or even just binary, representations. Thus, the same kind of analysis, which uses the results known about N-rational sequences, does not go through for the alternative system.
 
 <span id="page-15-2"></span><sup>8</sup>Specifically, Theorem 3.10 holds for  $\mathbb{Z}^{\text{rev}}$  with  $\mathcal{J} = \{ \diamond_{\#} \text{hll} \rightarrow \diamond_{\#} \text{sll}, \diamond_{\#} \text{lh} \rightarrow \diamond_{\#} \text{llt} \}$  in place of  $\mathcal{I}$ . The corresponding version of Lemma 3.9 is again straightforward to establish using an automated termination prover.
-
-to prove the termination of W. It is natural to expect that if a proof of the Collatz conjecture is to be produced by some automated method that relies on rewriting, then that method better be able to prove a statement as simple as the convergence of W. With this in mind, we describe an alternative rewriting system that simulates the Collatz function and terminates upon reaching 1. We then provide examples where the alternative system is more suitable for use with termination tools (for instance allowing a matrix interpretations proof of the convergence of W). The arguments in this section that prove [Theorems 3.8](#page-13-5) and [3.10](#page-15-1) also appear not to apply to the alternative system, because the connection between rewrite sequences and N-rational sequences gets lost when not using unary representations. More specifically, the proofs crucially use the fact that, since the system Z represents numbers in unary, it is possible to form a sequence such that the nth element is represented by some product v <sup>T</sup>Mnw, where v and w are vectors and M is a matrix. There is no single such matrix that one can extract when using mixed binary–ternary, or even just binary, representations. Thus, the same kind of analysis, which uses the results known about N-rational sequences, does not go through for the alternative system.
 
 ## <span id="page-16-0"></span>3.2 Rewriting in Mixed Base
 
@@ -546,9 +540,7 @@ Proof of Claim 2. The string  $\triangleleft \triangleright$  has  $Val(\triangl
 
 Proof of Claim 3. Let  $\nu > 1$  be an integer, and let N be a string with  $\operatorname{Val}(N) = \nu$ . We will describe a rewrite sequence  $N \to_{\mathcal{X}}^* N' \to_{\mathcal{D}_T} N''$ , which implies by Claim 1 that  $\operatorname{Val}(N'') = T(\nu)$ . For the rest of the proof let  $b_i$  and  $t_i$  stand for binary and ternary symbols, respectively. Assume that N contains some binary symbol ( $\mathbf{f}$  or  $\mathbf{t}$ ), since otherwise it is of the form  $\triangleleft(0|\mathbf{1}|\mathbf{2})^* \triangleright$  and we can apply some rule from  $\mathcal{B}$  to produce a binary symbol. Then the string contains some substring  $b_1t_2t_3\ldots t_k \triangleright$ . We rewrite this substring into  $t'_1b_2t_3\ldots t_k \triangleright$  by applying some rule from  $\mathcal{X}$ . For each 1 < i < k, assuming the current string contains some substring  $b_it_{i+1}\ldots t_k \triangleright$ , we rewrite it into  $t'_ib_{i+1}t_{i+2}\ldots t_k \triangleright$ . In the end we obtain a string N' with  $\operatorname{Val}(N') = \nu$  that contains some  $b_k \triangleright$ , so we apply some rule from  $\mathcal{D}_T$  to obtain N'' such that  $\operatorname{Val}(N'') = T(\nu)$ .
 
-Assume that the SRS  $\mathcal{T}$  is not terminating. Let  $(N_i)_{i=0}^{\infty}$  be an infinite rewrite sequence for  $\mathcal{T}$ , and consider the sequence  $(\nu_i)_{i=0}^{\infty}$ , where  $\nu_i = \operatorname{Val}(N_i)$ . By Claim 1, for all  $i \in \mathbb{N}$ , we have either  $\nu_{i+1} = \nu_i$  or  $\nu_{i+1} = T(\nu_i)$  depending on the rewrite rule used. Let  $I = \{i \in \mathbb{N} \mid \nu_{i+1} = T(\nu_i)\}$ ,
-
-which is the same as the set of indices at which some rule from  $\mathcal{D}_T$  is applied in the rewrite sequence. By Lemma 3.15, the subsystem  $\mathcal{X} = \mathcal{T} \setminus \mathcal{D}_T$  is terminating, so the rewrite  $\to_{\mathcal{D}_T}$  is performed infinitely many times in the sequence. This implies that I is infinite, proving that the sequence  $(\nu_i)_{i \in I}$  is a Collatz trajectory. Moreover, this trajectory is nonconvergent, i.e., it does not contain 1, since otherwise the rewrite sequence could not be infinite (because of Claim 2). This proves the backward implication in the theorem statement.
+Assume that the SRS  $\mathcal{T}$  is not terminating. Let  $(N_i)_{i=0}^{\infty}$  be an infinite rewrite sequence for  $\mathcal{T}$ , and consider the sequence  $(\nu_i)_{i=0}^{\infty}$ , where  $\nu_i = \operatorname{Val}(N_i)$ . By Claim 1, for all  $i \in \mathbb{N}$ , we have either  $\nu_{i+1} = \nu_i$  or  $\nu_{i+1} = T(\nu_i)$  depending on the rewrite rule used. Let  $I = \{i \in \mathbb{N} \mid \nu_{i+1} = T(\nu_i)\}$ , which is the same as the set of indices at which some rule from  $\mathcal{D}_T$  is applied in the rewrite sequence. By Lemma 3.15, the subsystem  $\mathcal{X} = \mathcal{T} \setminus \mathcal{D}_T$  is terminating, so the rewrite  $\to_{\mathcal{D}_T}$  is performed infinitely many times in the sequence. This implies that I is infinite, proving that the sequence  $(\nu_i)_{i \in I}$  is a Collatz trajectory. Moreover, this trajectory is nonconvergent, i.e., it does not contain 1, since otherwise the rewrite sequence could not be infinite (because of Claim 2). This proves the backward implication in the theorem statement.
 
 Assume that the function T is not convergent. Let  $(\nu_i)_{i=0}^{\infty}$  be a nonconvergent trajectory, and note that  $\nu_i > 1$  for all  $i \in \mathbb{N}$ . We will inductively define a sequence  $(N_i)_{i=0}^{\infty}$  such that  $\operatorname{Val}(N_i) = \nu_i$  for all  $i \in \mathbb{N}$ . Let  $N_0$  be any string with  $\operatorname{Val}(N_0) = \nu_0$ . For each  $i \in \mathbb{N}^+$ , assuming  $\operatorname{Val}(N_{i-1}) = \nu_{i-1}$ , let  $N_i$  be a string such that  $N_{i-1} \to_{\mathcal{T}}^* N_i$  and  $\operatorname{Val}(N_i) = T(\nu_{i-1}) = \nu_i$ , which exists by Claim 3. Defined in this manner, the sequence  $(N_i)_{i=0}^{\infty}$  satisfies  $N_i \to_{\mathcal{T}}^* N_{i+1}$  for all  $i \in \mathbb{N}$ , meaning that  $\mathcal{T}$  is not terminating. This proves the forward implication in the theorem statement, which concludes the proof.
 
@@ -749,7 +741,7 @@ $$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
 
 ## <span id="page-28-0"></span>4.4 Odd Trajectories
 
-In the originally defined Collatz function C, applying 2n+ 1 7→ 6n+ 4 produces an even number, so we incorporate a single division by 2 into the definition of the odd case and obtain the
+In the originally defined Collatz function C, applying 2n+ 1 7→ 6n+ 4 produces an even number, so we incorporate a single division by 2 into the definition of the odd case and obtain the function T with the same overall dynamics as C. Taking this idea further by performing as many divisions by 2 as possible leads to the so-called Syracuse function Syr:  $2\mathbb{N} + 1 \to 2\mathbb{N} + 1$ , defined as
 
 <span id="page-29-0"></span>Table 1: Smallest proofs found for termination of subsystems of  $\mathcal{T}$  in under 30 seconds. The columns show the matrix dimension D and the maximum number V of distinct coefficients that appear in the matrices, along with the median time to find an entire termination proof across 25 repetitions for the fixed D and V.
 
@@ -767,8 +759,6 @@ In the originally defined Collatz function C, applying 2n+ 1 7→ 6n+ 4 produces
 | $\triangleleft 0 \rightarrow \triangleleft t$    | 2              | 2 | 0.40s  | 2              | 3 | 0.42s  |
 | $\triangle 1 \to \triangle \textsf{f}$           | 3              | 3 | 0.53s  | 3              | 4 | 0.57s  |
 | $\triangledown2 \to \triangledown$ ft            | 4              | 4 | 7.51s  | 4              | 3 | 4.04s  |
-
-function T with the same overall dynamics as C. Taking this idea further by performing as many divisions by 2 as possible leads to the so-called Syracuse function Syr:  $2\mathbb{N} + 1 \to 2\mathbb{N} + 1$ , defined as
 
 $$\mathrm{Syr}(n) = \frac{3n+1}{2^k}, \text{ where } k = \max\{k \in \mathbb{N}^+ \mid 2^k \text{ divides } 3n+1\}.$$
 
@@ -1118,9 +1108,7 @@ $$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
 
 The busy beaver problem [Rad62] concerns finding binary-alphabet Turing machines with n states that, when given an input tape of all 0s, write the largest number of 1s on the tape upon halting. For each n, a machine that achieves this is called an n-state Busy Beaver (or BB-n for short). Note that this definition only requires the machines to halt on all-0 inputs, leaving the behavior on other inputs unspecified and allowing them not to halt in general.
 
-Michel [Mic15] observed that for  $n \in \{2,3,4\}$ , the busy beaver machines are all *total Turing machines*, i.e., they halt on all inputs, and moreover proved that they all simulate some
-
-generalized Collatz function. It is an open problem whether all busy beavers are total Turing machines. In particular, it is unknown whether the current BB-5 candidate is total. Michel showed that the BB-5 candidate simulates the following generalized Collatz function.
+Michel [Mic15] observed that for  $n \in \{2,3,4\}$ , the busy beaver machines are all *total Turing machines*, i.e., they halt on all inputs, and moreover proved that they all simulate some generalized Collatz function. It is an open problem whether all busy beavers are total Turing machines. In particular, it is unknown whether the current BB-5 candidate is total. Michel showed that the BB-5 candidate simulates the following generalized Collatz function.
 
 $$B(n) = \begin{cases} \frac{5n+18}{3} & \text{if } n \equiv 0 \pmod{3} \\ \frac{5n+22}{3} & \text{if } n \equiv 1 \pmod{3} \\ \bot & \text{if } n \equiv 2 \pmod{3} \end{cases}$$
 
@@ -1150,3 +1138,5 @@ $$\begin{array}{cccccccccccccccccccccccccccccccccccc$$
 Given a string that corresponds to the binary representation of a power of 2, the inverted system  $\mathcal{X}$  essentially rewrites the string into ternary by pushing ternary symbols to the right without altering the value that the string represents. The two rules  $\{0 \triangleright \rightarrow \triangleright, \ 1 \triangleright \rightarrow \triangleright\}$  remove the occurrences of the ternary digits 0 and 1 (but not 2). If the ternary expansion does not contain the digit 2 then all digits will be removed, resulting in the string  $\triangleleft \triangleright$  that can then be rewritten to itself indefinitely.
 
 This problem, as described, is an instance of "local termination" [WdE10] since it is concerned with termination on not all possible strings but a subset of them. We have not performed experiments with this system or local termination yet and we leave this for future work.
+
+[^4]: The name "arctic" was chosen to contrast with the min–plus algebra of the "tropical" semiring.

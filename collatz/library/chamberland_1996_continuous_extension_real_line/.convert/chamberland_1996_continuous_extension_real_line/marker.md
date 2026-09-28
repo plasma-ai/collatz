@@ -29,11 +29,9 @@ The non-negative real axis  $\mathbb{R}^+ = [0, \infty)$  is an invariant set fo
 
 By studying the map f, we shall determine not only some aspects of the asymptotic behaviour on  $\mathbb{R}^+$ , but also on  $\mathbb{Z}^+$ . Other work has been done in extending the map T to the rationals with odd denominators and to the 2-adic integers (see for example [1], [13], [14], [15]), but these extensions are not compatible with the function f.
 
-One reason which seems to make the 3x + 1 problem so hard is the apparent randomness in the iterates for "large" initial values; whether an iterate bounces up or down seems difficult to determine. If this randomness was true, it would
+One reason which seems to make the 3x + 1 problem so hard is the apparent randomness in the iterates for "large" initial values; whether an iterate bounces up or down seems difficult to determine. If this randomness was true, it would support the conjecture, for then on average, one goes down by a factor of
 
 Figure 1: The function f(x).
-
-support the conjecture, for then on average, one goes down by a factor of
 
 $$\left(\frac{3}{2}\right)^{1/2} \left(\frac{3}{4}\right)^{1/4} \left(\frac{3}{8}\right)^{1/8} \cdots = \frac{3}{4}.$$
 
@@ -310,9 +308,7 @@ A similar method can be applied to gain information on the set  $U_f^{\infty}$ .
 
 **Theorem 4.4** The set  $U_f^{\infty}$  contains a monotonically increasing divergent trajectory. In particular,  $U_f^{\infty}$  is infinite.
 
-**Proof:** The continuity of f guarantees there exists an interval  $J_1 \subset [3,4]$  such that  $f(J_1) \subset [4,5]$ . Similarly, there is an interval  $J_2 \subset J_1$  such that
-
- $f^2(J_2)\subset [7,8]$ . This process may be continued to give a sequence of intervals  $J_1\supset J_2\supset J_3\supset\cdots$  such that
+**Proof:** The continuity of f guarantees there exists an interval  $J_1 \subset [3,4]$  such that  $f(J_1) \subset [4,5]$ . Similarly, there is an interval  $J_2 \subset J_1$  such that $f^2(J_2)\subset [7,8]$ . This process may be continued to give a sequence of intervals  $J_1\supset J_2\supset J_3\supset\cdots$  such that
 
 $$\inf_{x \in J_k} f^k(x) > \sup_{x \in J_{k-1}} f^{k-1}(x)$$
 

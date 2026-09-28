@@ -79,9 +79,7 @@ matrix **M** whose (i, j)-entry if f(i + j - 2).
 
 <span id="page-1-1"></span>FIGURE 2. Universal test for transcendence of Mahler functions.
 
-This paper contains three further sections. In Section 2, we prove the validity of our eigenvalue transcendence test via a result on the radial asymptotics of Mahler functions, which itself is of independent interest. In Section 3, we focus on our
-
-universal transcendence test. In the last section, we list a few examples and remarks about the our two tests.
+This paper contains three further sections. In Section 2, we prove the validity of our eigenvalue transcendence test via a result on the radial asymptotics of Mahler functions, which itself is of independent interest. In Section 3, we focus on our universal transcendence test. In the last section, we list a few examples and remarks about the our two tests.
 
 **Remark 1.** Our transcendence tests should be compared with two earlier results of Coons, [7, Theorem 2.2] and [8, Theorem 3.1], which established transcendence tests for very specific families of Mahler functions of degree one and two.
 

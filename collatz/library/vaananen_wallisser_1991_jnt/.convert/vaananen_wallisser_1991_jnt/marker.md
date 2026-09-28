@@ -118,9 +118,7 @@ where, for all k = 0, 1, ..., l,
 
 $$\begin{bmatrix} l \\ k \end{bmatrix}_c = (1-c, c)_l / ((1-c, c)_k (1-c, c)_{l-k}).$$
 
-We begin by proving a lemma which gives a common denominator for the coefficients of the polynomials  $A_{l,\lambda}$  and  $B_{l,\lambda,l'}$  and an upper estimate for
-
-the absolute values at z=1 of these polynomials. By  $c_1, c_2, ...$  we shall denote effectively computable positive constants independent of l and  $\lambda$ .
+We begin by proving a lemma which gives a common denominator for the coefficients of the polynomials  $A_{l,\lambda}$  and  $B_{l,\lambda,l'}$  and an upper estimate for the absolute values at z=1 of these polynomials. By  $c_1, c_2, ...$  we shall denote effectively computable positive constants independent of l and  $\lambda$ .
 
 LEMMA 2. Let  $h = h(q) = \max\{|s|, r\}$ , and let us put  $\gamma_i = a_i/b_i$ ,  $(a_i, b_i) = 1$ , i = 1, ..., D. Further, let  $\Omega_{L\lambda}$  denote a natural number
 

@@ -185,7 +185,7 @@ Contents ix
 | 3.4    | Global indices and $O\prod_{g}^{\circ}$              | 148 |
 | 3.5    | The indices transform                                | 150 |
 | 3.6    | Representations                                      | 152 |
-| 3.6.1  | The classes $O\prod_{g}$ , $O\prod_{g}$              | 152 |
+| 3.6.1  | The classes $O\prod_g$ , $O\prod_g$                  | 152 |
 | 3.6.2  | The class $E\prod_{g}$                               | 154 |
 | 3.6.3  | Canonical representations                            | 154 |
 | 3.6.4  | The class $\prod_{g}$                                | 158 |
@@ -315,53 +315,53 @@ Contents xi
 
 xii Contents
 
-| 6.3<br>6.4     | Multiplicative functions  Exercises and complements    | 290<br>295        |
-|----------------|--------------------------------------------------------|-------------------|
-|                |                                                        |                   |
-| 7<br>7.1       | Applications to complex analysis Entire functions      | <b>298</b><br>298 |
-| 7.1            |                                                        | 301               |
-|                | Entire functions with negative zeros                   | 301               |
-| 7.2.1<br>7.2.2 | Formulae<br>Non-integer order                          | 302               |
-| 7.2.2          | Extremal properties                                    | 305               |
-| 7.2.4          | M eromorphic junctions                                 | 306               |
-| 7.2.5          | Integer order                                          | 306               |
-|                | Order p, genus p                                       | 306               |
-|                | Order $p + 1$ , genus $p$                              | 308               |
-| 7.3            | Entire functions with real zeros                       | 308               |
-| 7.4            | Proximate orders                                       | 310               |
-| 7.4.1          | Proximate orders and regular variation                 | 310               |
-| 7.4.2          | Embeddin!]                                             | 312               |
-| 7.4.3          | Type                                                   | 313               |
-| 7.5            | Indicators                                             | 313               |
-| 7.5.1          | Definition and properties                              | 313               |
-| 7.5.2          | Examples                                               | 315               |
-| 7.53           | Order p = 1                                            | 315               |
-| 7.6            | Completely regular growth                              | 316               |
-| 7.6.1          | Definitions                                            | 316               |
-| 7.6.2          | Non-inte!]er order                                     | 317               |
-| 7.63           | Remarks                                                | 318               |
-| 7.6.4          | Inte!]er order                                         | 319               |
-| 7.6.5          | Inte!]eI' and non-inte!]er order                       | 320               |
-| 7.6.6          | Examples                                               | 321               |
-| 7.7            | The minimum modulus                                    | 321               |
-| 7.8            | Exercises and complements                              | 324               |
-| 8              | Applications to probability theory                     | 326               |
-| 8.0            | Preliminaries                                          | 326               |
-| 8.0.0          | Laws and transjorms                                    | 326               |
-| 8.0.1          | Conver!]ence in distribution                           | 327               |
-| 8.0.2          | Type                                                   | 327               |
-| 8.0.3          | Narrow convergence                                     | 328               |
-| 8.0.4          | Method of moments                                      | 329<br>329        |
-| 8.0.5          | laws                                                   | 330               |
-| 8.1            | Tail-behaviour and transforms                          | 330               |
-| 8.1.1          | Tail-sum and truncated variance                        | 330               |
-| 8.1.2          | n'uncated moments                                      | 333               |
-| 8.1.3          | n'ansforms: laws on a half-line                        | 336               |
-| 8.1.4<br>8.1.5 | Transforms: laws on the line Exponentially small tails | 337               |
-| 8.1.5          | Infinite divisibility                                  | 337               |
-| 8.2.1          | Compound Poisson limits                                | 338               |
-| 8.2.1          | Trian! Jular arrays                                    | 339               |
-| 0.4.4          |                                                        |                   |
+| 6.3<br>6.4 | Multiplicative functions  Exercises and complements | 290<br>295 |
+|------------|-----------------------------------------------------|------------|
+| 7          | Applications to complex analysis                    | 298        |
+| 7.1        | Entire functions                                    | 298        |
+| 7.1        | Entire functions with negative zeros                | 301        |
+| 7.2.1      | Formulae                                            | 301        |
+| 7.2.1      | Non-integer order                                   | 302        |
+| 7.23       | Extremal properties                                 | 305        |
+| 7.2.4      | M eromorphic junctions                              | 306        |
+| 7.2.5      | Integer order                                       | 306        |
+| 7.2.50     | Order p, genus p                                    | 306        |
+|            | Order $p + 1$ , genus $p$                           | 308        |
+| 7.3        | Entire functions with real zeros                    | 308        |
+| 7.4        | Proximate orders                                    | 310        |
+| 7.4.1      | Proximate orders and regular variation              | 310        |
+| 7.4.2      | Embeddin!]                                          | 312        |
+| 7.4.3      | Type                                                | 313        |
+| 7.5        | Indicators                                          | 313        |
+| 7.5.1      | Definition and properties                           | 313        |
+| 7.5.2      | Examples                                            | 315        |
+| 7.53       | Order p = 1                                         | 315        |
+| 7.6        | Completely regular growth                           | 316        |
+| 7.6.1      | Definitions                                         | 316        |
+| 7.6.2      | Non-inte!]er order                                  | 317        |
+| 7.63       | Remarks                                             | 318        |
+| 7.6.4      | Inte! Jer order                                     | 319        |
+| 7.6.5      | Inte!]eI' and non-inte!]er order                    | 320        |
+| 7.6.6      | Examples                                            | 321        |
+| 7.7        | The minimum modulus                                 | 321        |
+| 7.8        | Exercises and complements                           | 324        |
+| 8          | Applications to probability theory                  | 326        |
+| 8.0        | Preliminaries                                       | 326        |
+| 8.0.0      | Laws and transjorms                                 | 326        |
+| 8.0.1      | Conver!Jence in distribution                        | 327        |
+| 8.0.2      | Type                                                | 327        |
+| 8.0.3      | Narrow convergence                                  | 328        |
+| 8.0.4      | Method of moments                                   | 329        |
+| 8.0.5      | laws                                                | 329        |
+| 8.1        | Tail-behaviour and transforms                       | 330        |
+| 8.1.1      | Tail-sum and truncated variance                     | 330        |
+| 8.1.2      | n'uncated moments                                   | 330        |
+| 8.1.3      | n'ansforms: laws on a half-line                     | 333        |
+| 8.1.4      | Transforms: laws on the line                        | 336<br>337 |
+| 8.1.5      | Exponentially small tails                           | 337        |
+| 8.2        | Infinite divisibility                               | 338        |
+| 8.2.1      | Compound Poisson limits                             | 339        |
+| 8.2.2      | Trian! Jular arrays                                 | 339        |
 
 | xiii |
 |------|
@@ -472,6 +472,10 @@ xiv Contents
 | Al.4    | Higher dimensions                          | 426 |
 |         |                                            | 426 |
 | AU      | Multivariate extremes                      |     |
+
+| Contents | xv |
+|----------|----|
+|          |    |
 
 | 2    | Differential equations              | 427  |
 |------|-------------------------------------|------|
@@ -617,9 +621,7 @@ and this is non-meagre because *P* v *(x* + Q) is meagre. So *A r. (x* + *B)* is
 
 *Corollary* 1.1.3. *If* S c /R *contains a set of positive measure [a non-meagre Baire set] then the set* S + S := *{s* + *s' :s,* s' e S} *contains an open interval.* 
 
-*Proof.* Immediate, on taking *A* to be the set mentioned and *B* := { - *a: a* e *A},* 
-
-and applying Theorem 1.1.2.
+*Proof.* Immediate, on taking *A* to be the set mentioned and *B* := { - *a: a* e *A},* and applying Theorem 1.1.2.
 
 See Rudin (1974), p. 189 for alternative proofs of this corollary, hence of the previous two theorems. We note in passing that if S has measure zero S+S may be non-measurable (cf. Rubel (1963), and § 1.11.0).
 
@@ -764,9 +766,7 @@ $$\begin{aligned} |h(x_{n}+u_{n})-h(x_{n}+u)| \\ &\leq |h(x_{n}+u+v')-h(x_{n}+u_
 
 $$(1.2.5)$$
 
-The intervals *(u- V(u), u+ V(u»* form an open cover of *[-B,B],* so we may select
-
-a finite cover *(ui* - *V(ui), ui* + *V(ui)),* for some finite set *{u1 , .* .. , *u'}* c [ - *B, B].* Let *N* := max(N(u1), ... , *N(u'))* and then increase *N* so that also
+The intervals *(u- V(u), u+ V(u»* form an open cover of *[-B,B],* so we may select a finite cover *(ui* - *V(ui), ui* + *V(ui)),* for some finite set *{u1 , .* .. , *u'}* c [ - *B, B].* Let *N* := max(N(u1), ... , *N(u'))* and then increase *N* so that also
 
 $$|h(x_n + u^j) - h(x_n)| < \frac{1}{3}\varepsilon \quad (n \ge N, j = 1, ..., r).$$
  (1.2.6)
@@ -1081,9 +1081,7 @@ $$x^{\alpha}\ell(x) \to \infty$$
 
 ### 1. The limit function
 
-Suppose now that *f(* .) is a positive function, defined on *[X,* (0) for some X> 0 (taking *f(x) =f(X)* on (0, X) we can extend the domain of definition of *f* to (0, (0) if desired), and let S be the set of all A. > 0 such that
-
-o
+Suppose now that *f(* .) is a positive function, defined on *[X,* (0) for some X> 0 (taking *f(x) =f(X)* on (0, X) we can extend the domain of definition of *f* to (0, (0) if desired), and let S be the set of all A. > 0 such that o
 
 $$f(\lambda x)/f(x) \to g(\lambda) \in (0, \infty) \quad (x \to \infty).$$
  (1.4.1)

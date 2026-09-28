@@ -240,9 +240,7 @@ Nous aurons également besoin de généraliser le lemme de zéros utilisé dans 
 
 Card 
 $$\{a_1^r a_2^s ; (r,s) \in \mathcal{E}_1\} \ge L$$
-,
-
-et que
+, et que
 
 Card 
 $$\{b_2r + b_1s; (r,s) \in \mathcal{E}_2\} > (K-1)L$$

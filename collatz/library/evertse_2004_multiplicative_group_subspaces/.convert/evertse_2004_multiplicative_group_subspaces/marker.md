@@ -10,9 +10,7 @@ Key words and phrases: Exponential equations, linear equations with unknowns fro
 
 #### 1. Introduction
 
-Let K be a field of characteristic 0. Denote by  $(K^*)^n$  the n-fold direct product of the multiplicative group  $K^*$ . The group operation of  $(K^*)^n$  is coordinatewise multiplication, i.e., if  $\mathbf{x} = (x_1, \ldots, x_n)$ ,  $\mathbf{y} = (y_1, \ldots, y_n) \in (K^*)^n$ , then  $\mathbf{x} \cdot \mathbf{y} = (x_1y_1, \ldots, x_ny_n)$ . A subgroup  $\Gamma$  of  $(K^*)^n$  is said to be of finite rank if there are  $\mathbf{u}_1, \ldots, \mathbf{u}_r \in \Gamma$  with the property that for every  $\mathbf{x} \in \Gamma$  there are  $z \in \mathbb{Z}_{>0}$  and  $z_1, \ldots, z_r \in \mathbb{Z}$  such that  $\mathbf{x}^z = \mathbf{u}_1^{z_1} \cdots \mathbf{u}_r^{z_r}$ . The smallest r for which such  $\mathbf{u}_1, \ldots, \mathbf{u}_r$ 
-
-exist is called the rank of  $\Gamma$ ; the rank of  $\Gamma$  is equal to 0 if all elements of  $\Gamma$  have finite order.
+Let K be a field of characteristic 0. Denote by  $(K^*)^n$  the n-fold direct product of the multiplicative group  $K^*$ . The group operation of  $(K^*)^n$  is coordinatewise multiplication, i.e., if  $\mathbf{x} = (x_1, \ldots, x_n)$ ,  $\mathbf{y} = (y_1, \ldots, y_n) \in (K^*)^n$ , then  $\mathbf{x} \cdot \mathbf{y} = (x_1y_1, \ldots, x_ny_n)$ . A subgroup  $\Gamma$  of  $(K^*)^n$  is said to be of finite rank if there are  $\mathbf{u}_1, \ldots, \mathbf{u}_r \in \Gamma$  with the property that for every  $\mathbf{x} \in \Gamma$  there are  $z \in \mathbb{Z}_{>0}$  and  $z_1, \ldots, z_r \in \mathbb{Z}$  such that  $\mathbf{x}^z = \mathbf{u}_1^{z_1} \cdots \mathbf{u}_r^{z_r}$ . The smallest r for which such  $\mathbf{u}_1, \ldots, \mathbf{u}_r$ exist is called the rank of  $\Gamma$ ; the rank of  $\Gamma$  is equal to 0 if all elements of  $\Gamma$  have finite order.
 
 <span id="page-1-0"></span>For the moment, let n=2. We consider the equation
 

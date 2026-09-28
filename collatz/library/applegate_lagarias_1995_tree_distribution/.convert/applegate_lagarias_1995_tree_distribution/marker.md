@@ -25,9 +25,7 @@ $$T(n) = \begin{cases} \frac{1}{2}n & \text{if } n \equiv 0 \bmod 2, \\ \frac{1}
 
 The 3x+ 1 Conjecture asserts that, for each n 1, some iterate T (k) (n) equals 1; it has now been ver- 1013 [Leavens and Vermeulen 1992]. For each n we call the minimal k such that T (k) (n) = 1 the total stopping time of n and denote it 1(n), letting 1(n) = <sup>1</sup> if it is otherwise
 
-The 3x + 1 function is a deterministic process that apparently exhibits pseudorandom behavior. It has been extensively studied; see the surveys [Lagarias 1985; Muller 1991]. One approach to quantify its apparent pseudorandomness is to consider
-
-probabilistic models for its behavior on a "random" input, and then to compare model predictions with empirical data. Any systematic discrepancies or similarities uncovered may prove helpful in eventually establishing rigorous results.
+The 3x + 1 function is a deterministic process that apparently exhibits pseudorandom behavior. It has been extensively studied; see the surveys [Lagarias 1985; Muller 1991]. One approach to quantify its apparent pseudorandomness is to consider probabilistic models for its behavior on a "random" input, and then to compare model predictions with empirical data. Any systematic discrepancies or similarities uncovered may prove helpful in eventually establishing rigorous results.
 
 We now review several probabilistic models for the 3x+1 iteration. Consider taking input values ndrawn from the uniform distribution  $U_{2^k}$  on  $[1, 2^k]$ , and examine the induced probability distribution on  $T^{(j)}(n)$ , for  $1 \leq j \leq [\alpha k]$ , for a fixed positive  $\alpha$ . One can rigorously prove that, when  $0 < \alpha \leq 1$ , the successive iterates
 
@@ -53,9 +51,7 @@ $$\limsup_{n \to \infty} \frac{\sigma_{\infty}(n, \omega_n)}{\log n} = \gamma_{\
 
 with probability one, where  $\gamma_{\rm RW} \doteq 41.677647$  is the solution of a certain transcendental equation. This model has the deficiency that it assumes independence of trajectories for different starting values  $n_0$  and  $n_1$ . This is not true of 3x+1 trajectories: they must coalesce, since (empirically) all trajectories reach 1.
 
-The second type of stochastic model of [Lagarias and Weiss 1992] is a branching process model that mimics backwards iteration of the 3x + 1 function, and that explicitly includes dependencies among trajectories. Backwards iteration of the 3x + 1 map is multiple-valued; given an initial value a, it produces a tree  $\mathcal{T}(a)$  of preimages of a. The branching process models construct "random" trees whose structures imitate the structure of a 3x + 1 tree grown from a "random" starting point a. Lagarias and Weiss presented an infinite family  $\mathcal{B}[3^j]$ , for  $j = 0, 1, 2, \ldots$ , of increasingly refined branching
-
-process models, and proved that for these models an analogue of the asymptotically largest value of  $\sigma_{\infty}(n)/\log n$  as  $n\to\infty$  is almost surely a constant  $\gamma_{\rm BP}$ , which coincides with the  $\gamma_{\rm RW}$  of the preceding paragraph. Finally they observed that the existing empirical data for extremal trajectories of the 3x+1 function, computed up to  $5.6\times10^{13}$  in [Leavens and Vermeulen 1992], is consistent with the predictions made by these two types of models.
+The second type of stochastic model of [Lagarias and Weiss 1992] is a branching process model that mimics backwards iteration of the 3x + 1 function, and that explicitly includes dependencies among trajectories. Backwards iteration of the 3x + 1 map is multiple-valued; given an initial value a, it produces a tree  $\mathcal{T}(a)$  of preimages of a. The branching process models construct "random" trees whose structures imitate the structure of a 3x + 1 tree grown from a "random" starting point a. Lagarias and Weiss presented an infinite family  $\mathcal{B}[3^j]$ , for  $j = 0, 1, 2, \ldots$ , of increasingly refined branching process models, and proved that for these models an analogue of the asymptotically largest value of  $\sigma_{\infty}(n)/\log n$  as  $n\to\infty$  is almost surely a constant  $\gamma_{\rm BP}$ , which coincides with the  $\gamma_{\rm RW}$  of the preceding paragraph. Finally they observed that the existing empirical data for extremal trajectories of the 3x+1 function, computed up to  $5.6\times10^{13}$  in [Leavens and Vermeulen 1992], is consistent with the predictions made by these two types of models.
 
 This paper studies extremal properties of ensembles of 3x+1 trees of depth k. A 3x+1 tree  $\mathcal{T}_k(a)$  is a rooted, labeled tree of depth k, representing the inverse iterates  $T^{-j}(a)$  for  $0 \leq j \leq k$ . The inverse map  $T^{-1}(n)$  is multivalued:
 
@@ -69,11 +65,9 @@ We say that two pruned 3x + 1 trees  $\mathcal{T}_k^*(a)$  and  $\mathcal{T}_k^*
 
 We study the extreme (maximum and minimum) leaf counts  $N^+(k)$  and  $N^-(k)$  for the ensemble of all such trees of depth k. In Section 2 we present empirical data for all  $k \leq 30$ , which appeared in [Applegate and Lagarias 1995a]. These data suggest two conjectures concerning the asymptotic behavior of the extreme leaf counts as  $k \to \infty$ , which we call Conjecture C and the (stronger) Conjecture C#.
 
-We next ask: How well do repeated trials of the branching process models of [Lagarias and Weiss 1992] reproduce these empirical 3x + 1 data? We note that only the models  $\mathcal{B}[3^j]$  for  $j \geq 2$  can be
+We next ask: How well do repeated trials of the branching process models of [Lagarias and Weiss 1992] reproduce these empirical 3x + 1 data? We note that only the models  $\mathcal{B}[3^j]$  for  $j \geq 2$  can be reasonable models. The models B[1] and B[3] were already shown in [Lagarias and Weiss 1992, <sup>x</sup> 6] to fail to assign the correct distribution of residue more importantly, B[1] and B[3] do not possess the following \strict branching" property of pruned 3x+1 trees: every pruned 3x+1 tree branches after at most four steps from any node. B[1] and B[3] can produce trees having arbitrarily long chains of nodes with no branching.
 
 **FIGURE 1.** 3x + 1 trees  $\mathfrak{T}_k(a)$  and "pruned" 3x + 1 tree  $\mathfrak{T}_k^*(a)$ . Nodes  $n \equiv 5 \mod 9$  are circled to indicate that they have a preimage  $T^{-1}(n) \equiv 0 \mod 3$ , and nodes  $n \equiv 0 \mod 3$  are indicated with a square.
-
-reasonable models. The models B[1] and B[3] were already shown in [Lagarias and Weiss 1992, <sup>x</sup> 6] to fail to assign the correct distribution of residue more importantly, B[1] and B[3] do not possess the following \strict branching" property of pruned 3x+1 trees: every pruned 3x+1 tree branches after at most four steps from any node. B[1] and B[3] can produce trees having arbitrarily long chains of nodes with no branching.
 
 As far as one can tell, all the branching process models B[3<sup>j</sup> ] for j 2 provide reasonable imitations of the 3x + 1 trees. Therefore in Section 3 we study the simplest of these models, which is B[9]. We present data for k 30 on the expected value of extreme leaf counts for a \repeated branching process" model that takes R(k) independent trials using the branching process B[9]. (Recall that R(k) is the number of distinct tree structures of depth k.) These expected values for k 30 appear consistent with Conjecture C, but exhibit larger variability than that empirically observed for the 3x + 1 data up to k 30.
 
@@ -102,11 +96,9 @@ We remark that G. Wirsching [1994; 1995] has recently introduced other functions
 
 # **2.** 3x+1 **TREES**
 
-In studying 3x + 1 trees we follow [Applegate and Lagarias 1995a]. Assign to each a 6 0 mod 3 the pruned tree <sup>T</sup> k(a) of depth <sup>k</sup> whose root node is labeled a and whose other vertices at depth j for 1 j k correspond to labels in the set fn : n 6 0 mod 3 and T (j) (n) = ag. Each node labeled n at level j is connected to that labeled T (n) at level j 1: see Figure 2. The branching structure of the
+In studying 3x + 1 trees we follow [Applegate and Lagarias 1995a]. Assign to each a 6 0 mod 3 the pruned tree <sup>T</sup> k(a) of depth <sup>k</sup> whose root node is labeled a and whose other vertices at depth j for 1 j k correspond to labels in the set fn : n 6 0 mod 3 and T (j) (n) = ag. Each node labeled n at level j is connected to that labeled T (n) at level j 1: see Figure 2. The branching structure of the pruned tree  $\mathcal{T}_k^*(a)$  is completely determined by the value  $a \mod 3^{k+1}$ .
 
 **FIGURE 2.** Pruned 3x + 1 trees. The nodes that have labels  $n \equiv 5 \mod 9$  are circled; such nodes have a preimage  $n' = \frac{1}{3}(2n-1) \equiv 0 \mod 3$  in the corresponding unpruned tree.
-
-pruned tree  $\mathcal{T}_k^*(a)$  is completely determined by the value  $a \mod 3^{k+1}$ .
 
 Let  $N_k^*(a)$  denote the number of leaves at depth k of  $\mathcal{T}_k^*(a)$ , and set
 
@@ -131,39 +123,39 @@ $$D^{-}(k) := \left(\frac{4}{3}\right)^{-k} N^{-}(k),$$
 
 which must necessarily satisfy  $0 < D^-(k) \le 1 \le D^+(k)$  by (2.1). Table 1 gives empirical data for  $k \le 30$  using the data from [Applegate and Lagarias 1995a, § 2]. These data support Conjecture C, and also appear to support the following stronger conjecture.
 
-| k  | R(k)      | $N^-(k)$ | $N^+(k)$ | $\left(\frac{4}{3}\right)^k$ | $D^-(k)$ | $D^+(k)$ |
-|----|-----------|----------|----------|------------------------------|----------|----------|
-| 1  | 4         | 1        | 2        | 1.33                         | 0.750    | 1.500    |
-| 2  | 8         | 1        | 3        | 1.78                         | 0.562    | 1.688    |
-| 3  | 14        | 1        | 4        | 2.37                         | 0.422    | 1.688    |
-| 4  | 24        | $^2$     | 6        | 3.16                         | 0.633    | 1.898    |
-| 5  | 42        | $^2$     | 8        | 4.21                         | 0.475    | 1.898    |
-| 6  | 76        | 3        | 10       | 5.62                         | 0.534    | 1.780    |
-| 7  | 138       | 4        | 14       | 7.49                         | 0.534    | 1.869    |
-| 8  | 254       | 5        | 18       | 9.99                         | 0.501    | 1.802    |
-| 9  | 470       | 6        | 24       | 13.32                        | 0.451    | 1.802    |
-| 10 | 876       | 9        | 32       | 17.76                        | 0.507    | 1.802    |
-| 11 | 1638      | 11       | 42       | 23.68                        | 0.465    | 1.774    |
-| 12 | 3070      | 16       | 55       | 31.57                        | 0.507    | 1.742    |
-| 13 | 5766      | 20       | 74       | 42.09                        | 0.475    | 1.758    |
-| 14 | 10850     | 27       | 100      | 56.12                        | 0.481    | 1.782    |
-| 15 | 20436     | 36       | 134      | 74.83                        | 0.481    | 1.791    |
-| 16 | 38550     | 48       | 178      | 99.77                        | 0.481    | 1.784    |
-| 17 | 72806     | 64       | 237      | 133.03                       | 0.481    | 1.782    |
-| 18 | 137670    | 87       | 311      | 177.38                       | 0.490    | 1.753    |
-| 19 | 260612    | 114      | 413      | 236.50                       | 0.482    | 1.746    |
-| 20 | 493824    | 154      | 548      | 315.34                       | 0.488    | 1.738    |
-| 21 | 936690    | 206      | 736      | 420.45                       | 0.490    | 1.751    |
-| 22 | 1778360   | 274      | 988      | 560.60                       | 0.489    | 1.762    |
-| 23 | 3379372   | 363      | 1314     | 747.47                       | 0.486    | 1.758    |
-| 24 | 6427190   | 484      | 1744     | 996.62                       | 0.486    | 1.750    |
-| 25 | 12232928  | 649      | 2309     | 1328.83                      | 0.488    | 1.738    |
-| 26 | 23300652  | 868      | 3084     | 1771.77                      | 0.490    | 1.741    |
-| 27 | 44414366  | 1159     | 4130     | 2362.36                      | 0.491    | 1.748    |
-| 28 | 84713872  | 1549     | 5500     | 3149.81                      | 0.492    | 1.746    |
-| 29 | 161686324 | 2052     | 7336     | 4199.75                      | 0.489    | 1.747    |
-| 30 | 308780220 | 2747     | 9788     | 5599.67                      | 0.491    | 1.748    |
-|    |           |          |          |                              |          |          |
+| k  | R(k)      | $N^-(k)$ | $N^+(k$ | $\left(\frac{4}{3}\right)^k$ | $D^-(k)$ | $D^+(k)$ |
+|----|-----------|----------|---------|------------------------------|----------|----------|
+| 1  | 4         | 1        | 2       | 1.33                         | 0.750    | 1.500    |
+| 2  | 8         | 1        | 3       | 1.78                         | 0.562    | 1.688    |
+| 3  | 14        | 1        | 4       | 2.37                         | 0.422    | 1.688    |
+| 4  | 24        | 2        | 6       | 3.16                         | 0.633    | 1.898    |
+| 5  | 42        | 2        | 8       | 4.21                         | 0.475    | 1.898    |
+| 6  | 76        | 3        | 10      | 5.62                         | 0.534    | 1.780    |
+| 7  | 138       | 4        | 14      | 7.49                         | 0.534    | 1.869    |
+| 8  | 254       | 5        | 18      | 9.99                         | 0.501    | 1.802    |
+| 9  | 470       | 6        | 24      | 13.32                        | 0.451    | 1.802    |
+| 10 | 876       | 9        | 32      | 17.76                        | 0.507    | 1.802    |
+| 11 | 1638      | 11       | 42      | 23.68                        | 0.465    | 1.774    |
+| 12 | 3070      | 16       | 55      | 31.57                        | 0.507    | 1.742    |
+| 13 | 5766      | 20       | 74      | 42.09                        | 0.475    | 1.758    |
+| 14 | 10850     | 27       | 100     | 56.12                        | 0.481    | 1.782    |
+| 15 | 20436     | 36       | 134     | 74.83                        | 0.481    | 1.791    |
+| 16 | 38550     | 48       | 178     | 99.77                        | 0.481    | 1.784    |
+| 17 | 72806     | 64       | 237     | 133.03                       | 0.481    | 1.782    |
+| 18 | 137670    | 87       | 311     | 177.38                       | 0.490    | 1.753    |
+| 19 | 260612    | 114      | 413     | 236.50                       | 0.482    | 1.746    |
+| 20 | 493824    | 154      | 548     | 315.34                       | 0.488    | 1.738    |
+| 21 | 936690    | 206      | 736     | 420.45                       | 0.490    | 1.751    |
+| 22 | 1778360   | 274      | 988     | 560.60                       | 0.489    | 1.762    |
+| 23 | 3379372   | 363      | 1314    | 747.47                       | 0.486    | 1.758    |
+| 24 | 6427190   | 484      | 1744    | 996.62                       | 0.486    | 1.750    |
+| 25 | 12232928  | 649      | 2309    | 1328.83                      | 0.488    | 1.738    |
+| 26 | 23300652  | 868      | 3084    | 1771.77                      | 0.490    | 1.741    |
+| 27 | 44414366  | 1159     | 4130    | 2362.36                      | 0.491    | 1.748    |
+| 28 | 84713872  | 1549     | 5500    | 3149.81                      | 0.492    | 1.746    |
+| 29 | 161686324 | 2052     | 7336    | 4199.75                      | 0.489    | 1.747    |
+| 30 | 308780220 | 2747     | 9788    | 5599.67                      | 0.491    | 1.748    |
+|    |           |          |         |                              |          |          |
 
 **TABLE 1.** Normalized extreme values for 3x + 1 trees of depth k.
 
@@ -183,11 +175,9 @@ The multitype Galton–Watson branching process  $\mathcal{B}[9]$  has individua
 
 The model  $\mathcal{B}[9]$  permits an unambiguous assignment of node labels to all nodes of a branching process tree, provided that a root node label is given. If n is a node label at level l and n' is a node it is connected to at level l+1, we assign n'=2n or  $\frac{2}{3}n$  according to whether the edge connecting n to n' is labeled even or odd. The Galton-Watson process with the node labels added and interpreted as locations of the individuals on the line  $\mathbb{R}$  becomes a branching random walk; this is the term used for these models in [Lagarias and Weiss 1992]. The node labels are needed in that reference in order that the branching process can be viewed as imitating the growth of 3x+1 iterates, but they play no role in this paper.
 
-Now let  $X_k$  be a random variable equal to the number of leaves at depth k of a sample tree drawn from the branching process  $\mathcal{B}[9]$ , starting from a
+Now let  $X_k$  be a random variable equal to the number of leaves at depth k of a sample tree drawn from the branching process  $\mathcal{B}[9]$ , starting from a single individual of type drawn uniformly from the set f1; 2; 4; 5; 7; 8g. We are going to consider extreme value statistics for the quantity ( <sup>4</sup> )kXk for a specied number of repeated independent draws of such trees at depth k.
 
 **FIGURE 3.** Transitions of the branching process  $\mathcal{B}[9]$ . The parent (bottom) always yields a child by the map  $n\mapsto 2n$  (edge label 0), and it yields a child by the multivalued map  $n\mapsto \frac{1}{3}(2n-1)$  (edge label 1) if n=2 or 8 mod 9.
-
-single individual of type drawn uniformly from the set f1; 2; 4; 5; 7; 8g. We are going to consider extreme value statistics for the quantity ( <sup>4</sup> )kXk for a specied number of repeated independent draws of such trees at depth k.
 
 How many independent draws should one allow in such a \repeated branching process" model? A nave model is to take 2 3k sponds to allowing all residue classes a mod 3k+1 with a 6 0 mod 3. An alternative is to take instead the smaller number R(k) of possible distinct 3x + 1 tree structures <sup>T</sup> (a) of depth k. The quantities R(k) still grow exponentially in k, and based on the data for k 30, Applegate and Lagarias [1993] estimated (empirically) that
 
@@ -206,7 +196,7 @@ results appear in Table 2.
 In this table, both D~ <sup>+</sup> (k) = ( <sup>4</sup> )kE[N~ <sup>+</sup> (k)] and D~ (k) = ( <sup>4</sup> )kE[N~ (k)] exhibit some initial 
 uctuations, and then D~ (k) appears to steadily decrease with k, while D~ <sup>+</sup> (k) appears to steadily gous quantities in Table 1, which appear to be roughly constant. If we computed these expected values E[N~ (k)] and E[N~ <sup>+</sup> (k)] using 2 3k instead of R(k) draws, the disagreement with Table 1 would be even greater.
 
-In Section 5 we prove theoretical results concerning the analogues of Conjectures C and C# branching process model B[9]. We prove that the analogue of Conjecture C holds for these statistics, using a result on tail probabilities for leaf count
+In Section 5 we prove theoretical results concerning the analogues of Conjectures C and C# branching process model B[9]. We prove that the analogue of Conjecture C holds for these statistics, using a result on tail probabilities for leaf count distributions for a general class of branching processes, proved in Section 4. We prove that the analogue of Conjecture C# doesn't hold, and that D~ (k) ! 0 and D~ <sup>+</sup> (k) ! 1 as k ! 1.
 
 | k  | E[N~    | (k)] E[N~ +<br>(k)] | <br>k<br>4<br>3 | D~<br>(k) | D~ +<br>(k) |
 |----|---------|---------------------|-----------------|-----------|-------------|
@@ -242,8 +232,6 @@ In Section 5 we prove theoretical results concerning the analogues of Conjecture
 | 30 | 1331:40 | 13623:43            | 5599:67         | 0:238     | 2:433       |
 
 **TABLE 2.** Expected values of the branching process. The quantites E[N~ (k)] are dened in the opposite column, and calculated as explained in the sidebar on the next page. The last two columns are dened by D~ (k) = ( <sup>4</sup> )kE[N~ (k)].
-
-distributions for a general class of branching processes, proved in Section 4. We prove that the analogue of Conjecture C# doesn't hold, and that D~ (k) ! 0 and D~ <sup>+</sup> (k) ! 1 as k ! 1.
 
 ## **4. TAIL PROBABILITIES FOR LEAF COUNT DISTRIBUTIONS**
 
@@ -323,9 +311,7 @@ $$N(k) = \mathbf{v}(k)\mathbf{e}^T \le c_0 n(k+1)L(1+\delta)^{2k} \rho^k.$$
 
 If we therefore choose so that 1 < 1 + < <sup>p</sup> r=, this bound contradicts N(k) > r<sup>k</sup> provided that k k0, proving the claim.
 
-To bound ProbfN(k) > r<sup>k</sup> <sup>g</sup> it thus suces to bound the probability of the event (4.1) and (4.2) occurring over all triples (i; j; l). Now the random variable N(i;j) (l; l + 1) is a sum of N(i) (l) independent draws from an integer-valued probability distribution fpmg, where pm is the probability that an individual of type i on <sup>G</sup> has exactly m progeny of type j. By denition the distribution fpmg has expected value E[p] = Mi;j , and we also know
-
-that pm = 0 for all <sup>m</sup> L. Now we can apply Cherno 's theorem (as quoted in [Lagarias and Weiss 1992, p. 234]) with N(i) (l) draws to obtain
+To bound ProbfN(k) > r<sup>k</sup> <sup>g</sup> it thus suces to bound the probability of the event (4.1) and (4.2) occurring over all triples (i; j; l). Now the random variable N(i;j) (l; l + 1) is a sum of N(i) (l) independent draws from an integer-valued probability distribution fpmg, where pm is the probability that an individual of type i on <sup>G</sup> has exactly m progeny of type j. By denition the distribution fpmg has expected value E[p] = Mi;j , and we also know that pm = 0 for all <sup>m</sup> L. Now we can apply Cherno 's theorem (as quoted in [Lagarias and Weiss 1992, p. 234]) with N(i) (l) draws to obtain
 
 $$Prob\{N^{(i,j)}(l, l+1) \ge (1+\delta)E[p]N^{(i)}(l)\}$$
 
@@ -490,9 +476,7 @@ $$\frac{1}{2 \cdot 3^k} \sum_{\substack{a \bmod 3^{k+1} \\ a \neq 0 \bmod 3}} N_
 
 which is proved in [Lagarias and Weiss 1992, Theorem 3.1].
 
-We first establish recursions for the quantities  $E_k^*[l \mod 3^j]$ . The recursions are based on the bot-
-
-tom branching of the 3x + 1 tree, which depends on  $l \mod 9$ , and is as follows:
+We first establish recursions for the quantities  $E_k^*[l \mod 3^j]$ . The recursions are based on the bottom branching of the 3x + 1 tree, which depends on  $l \mod 9$ , and is as follows:
 
 This gives the recursion
 
@@ -633,7 +617,7 @@ The data in Table 3 suggest that the quantities  $W[l \mod 3^j]$  may explain al
 | 1  | $1_3$               | 0.857   | $2_3$               | 1.143   | _                       | 0.286      |
 | 2  | $21_{3}$            | 0.577   | $02_{3}$            | 1.369   | $2_3$                   | 0.599      |
 | 3  | $221_{3}$           | 0.528   | $202_{3}$           | 1.493   | $22_3$                  | 0.407      |
-| 4  | $2221_{3}$          | 0.517   | $0202_{3}$          | 1.561   | $222_{3}$               | 0.302      |
+| 4  | $2221_{3}$          | 0.517   | $0202_{3}$          | 1.561   | $222_3$                 | 0.302      |
 | 5  | $02221_{3}$         | 0.504   | $12122_{3}$         | 1.611   | $2222_3$                | 0.209      |
 | 6  | $202221_{3}$        | 0.503   | $212122_{3}$        | 1.649   | $22222_3$               | 0.166      |
 | 7  | $1002221_3$         | 0.498   | $1212122_3$         | 1.672   | $222222_3$              | 0.116      |

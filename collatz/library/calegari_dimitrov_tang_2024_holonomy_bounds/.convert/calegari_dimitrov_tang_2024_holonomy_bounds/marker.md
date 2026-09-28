@@ -10,95 +10,97 @@ The argument applies a new kind of arithmetic holonomy bound to a wellknown cons
 
 #### Contents
 
-| 1.    | Introduction                                                                  | 3  |
-|-------|-------------------------------------------------------------------------------|----|
-| 1.1.  | Dirichlet<br>L-values                                                         | 3  |
-| 1.2.  | Comparisons to the work of Ap´ery                                             | 5  |
-| 1.3.  | The paths to Theorems<br>A and<br>C, and an outline of the paper              | 9  |
-| 2.    | The main arithmetic holonomy bound                                            | 11 |
-| 2.1.  | The algebraic case                                                            | 11 |
-| 2.2.  | Denominators                                                                  | 12 |
-| 2.3.  | A preview of the various holonomy bounds                                      | 14 |
-| 2.4.  | Variants of the Nevanlinna growth characteristic                              | 15 |
-| 2.5.  | Arithmetic holonomy bounds, basic form                                        | 16 |
-| 2.6.  | Siegel's<br>G-functions                                                       | 17 |
-| 2.7.  | Univalent holonomy bounds and an arithmetic characterization of the logarithm | 19 |
-| 2.8.  | Arithmetic characterizations beyond the logarithm                             | 23 |
-| 2.9.  | Overconvergence and univalent leaves                                          | 25 |
-| 2.10. | First irrationality proofs                                                    | 27 |
-| 2.11. | The multivalent case: first new linear independence results                   | 29 |
-| 2.12. | How we prove holonomy bounds                                                  | 34 |
-| 2.13. | Refined methods                                                               | 36 |
-| 3.    | Filtered evaluation modules and Functional Transcendence                      | 46 |
-| 3.1.  | The evaluation module for Cartesian products                                  | 46 |
-| 3.2.  | Functional bad approximability                                                | 50 |
-| 3.3.  | Some explicit constructions of Hermite–Pad´e approximants                     | 54 |
-| 4.    | Concentration of measure                                                      | 59 |
-| 4.1.  | The Erd¨os–Tur´an bound                                                       | 60 |
-| 4.2.  | The large deviations bound                                                    | 60 |
-| 5.    | The cost of an integration                                                    | 62 |
-| 6.    | The fine holonomy bound                                                       | 66 |
-| 6.1.  | Horizontal integration                                                        | 70 |
-| 6.2.  | The auxiliary construction                                                    | 72 |
-| 6.3.  | The box principle step: proof of Lemma 6.2.6                                  | 75 |
-| 6.4.  | Seeding                                                                       | 76 |
-| 6.5.  | Equidistribution                                                              | 77 |
-| 6.6.  | Denominator arithmetic                                                        | 81 |
-| 6.7.  | Proof of Theorem 6.0.2                                                        | 87 |
-| 6.8.  | Completion of the proof of Theorem 2.8.4                                      | 87 |
-| 7.    | Convexity in Bost's slopes method                                             | 89 |
+| 1.<br>Introduction                                                                    | 3  |
+|---------------------------------------------------------------------------------------|----|
+| 1.1.<br>Dirichlet<br>L-values                                                         | 3  |
+| 1.2.<br>Comparisons to the work of Ap´ery                                             | 5  |
+| 1.3.<br>The paths to Theorems<br>A and<br>C, and an outline of the paper              | 9  |
+| 2.<br>The main arithmetic holonomy bound                                              | 11 |
+| 2.1.<br>The algebraic case                                                            | 11 |
+| 2.2.<br>Denominators                                                                  | 12 |
+| 2.3.<br>A preview of the various holonomy bounds                                      | 14 |
+| 2.4.<br>Variants of the Nevanlinna growth characteristic                              | 15 |
+| 2.5.<br>Arithmetic holonomy bounds, basic form                                        | 16 |
+| 2.6.<br>Siegel's<br>G-functions                                                       | 17 |
+| 2.7.<br>Univalent holonomy bounds and an arithmetic characterization of the logarithm | 19 |
+| 2.8.<br>Arithmetic characterizations beyond the logarithm                             | 23 |
+| 2.9.<br>Overconvergence and univalent leaves                                          | 25 |
+| 2.10.<br>First irrationality proofs                                                   | 27 |
+| 2.11.<br>The multivalent case: first new linear independence results                  | 29 |
+| 2.12.<br>How we prove holonomy bounds                                                 | 34 |
+| 2.13.<br>Refined methods                                                              | 36 |
+| 3.<br>Filtered evaluation modules and Functional Transcendence                        | 46 |
+| 3.1.<br>The evaluation module for Cartesian products                                  | 46 |
+| 3.2.<br>Functional bad approximability                                                | 50 |
+| 3.3.<br>Some explicit constructions of Hermite–Pad´e approximants                     | 54 |
+| 4.<br>Concentration of measure                                                        | 59 |
+| 4.1.<br>The Erd¨os–Tur´an bound                                                       | 60 |
+| 4.2.<br>The large deviations bound                                                    | 60 |
+| 5.<br>The cost of an integration                                                      | 62 |
+| 6.<br>The fine holonomy bound                                                         | 66 |
+| 6.1.<br>Horizontal integration                                                        | 70 |
+| 6.2.<br>The auxiliary construction                                                    | 72 |
+| 6.3.<br>The box principle step: proof of Lemma 6.2.6                                  | 75 |
+| 6.4.<br>Seeding                                                                       | 76 |
+| 6.5.<br>Equidistribution                                                              | 77 |
+| 6.6.<br>Denominator arithmetic                                                        | 81 |
+| 6.7.<br>Proof of Theorem 6.0.2                                                        | 87 |
+| 6.8.<br>Completion of the proof of Theorem 2.8.4                                      | 87 |
+| 7.<br>Convexity in Bost's slopes method                                               | 89 |
+|                                                                                       |    |
 
 1
 
-| 7.1.  | Improvements from convexity                                        | 91  |
-|-------|--------------------------------------------------------------------|-----|
-| 7.2.  | A brief review of Bost's slopes method                             | 94  |
-| 7.3.  | The Bost–Charles bound                                             | 97  |
-| 7.4.  | The convexity enhancement of the Bost–Charles bound                | 105 |
-| 7.5.  | Binomial metrics: proof of Theorem 7.1.13                          | 109 |
-| 7.6.  | A further improvement                                              | 113 |
-| 7.7.  | On bypassing the Kolchin–Shidlovsky type theorems from § 3.2       | 117 |
-| 8.    | The finer holonomy bound with the Bost–Charles integral            | 122 |
-| 8.1.  | Comparison of the Bost–Charles and the Rearrangement integrals     | 124 |
-| 8.2.  | Proof of Theorem 8.0.1                                             | 129 |
-| 8.3.  | The slopes method in Theorem 6.0.2                                 | 144 |
-| 9.    | The relationship between Y (2) and Y0(2)                           | 146 |
-| 10.   | Pure functions on P1 ∖<br>{0, 1, ∞} and on P1 ∖<br>{0, 4, ∞}       | 153 |
-| 10.1. | 2 on P1 ∖<br>Five functions of type [1, , n]<br>{0, 1, ∞}          | 153 |
-| 10.2. | Added integrations                                                 | 156 |
-| 10.3. | The multiple polylogarithm ring                                    | 156 |
-| 11.   | Zagier's sequences A and C                                         | 159 |
-| 11.1. | Definitions and basic properties                                   | 159 |
-| 11.2. | The symmetrization of H(x)                                         | 164 |
-| 12.   | Functional Linear Independence                                     | 164 |
-| 12.1. | Linear Independence of pure functions and Zagier functions         | 167 |
-| 13.   | Proof of the linear independence of 1, ζ(2), and L(2, χ−3)         | 171 |
-| 14.   | Products of two logarithms                                         | 174 |
-| 14.1. | Hadamard products and Ap´ery limits                                | 176 |
-| 14.2. | The differential equation L(GA) = 0                                | 179 |
-| 14.3. | Linear Independence of pure functions and functions arising from G | 184 |
-| 14.4. | Location of the singularities                                      | 186 |
-| 14.5. | The proof of Theorem C                                             | 187 |
-| 15.   | Complements and further questions                                  | 189 |
-| 15.1. | Comparison to the Siegel–Bombieri–Chudnovsky theory                | 189 |
-| 15.2. | Integral holonomic modules                                         | 193 |
-| 15.3. | Quantitative aspects of linear independence                        | 196 |
-| 15.4. | The structure ring                                                 | 196 |
-| 15.5. | Algorithmic Questions                                              | 197 |
-| 15.6. | The Gelfond–Schnirelman topic                                      | 198 |
-| 15.7. | A historical note and acknowledgments                              | 199 |
-|       | Appendix A.<br>Choosing a contour                                  | 199 |
-| A.1.  | Preliminaries on Lunes                                             | 200 |
-| A.2.  | Gobbles                                                            | 201 |
-| A.3.  | Slits                                                              | 202 |
-| A.4.  | Combining multiple slits and lunes                                 | 203 |
-| A.5.  | A contour for the L(2, χ−3) problem                                | 205 |
-| A.6.  | A contour for the logarithm problem                                | 205 |
-|       | Appendix B.<br>A dynamic box principle                             | 206 |
-| B.1.  | Evaluation module                                                  | 207 |
-| B.2.  | Box principle                                                      | 208 |
-| B.3.  | Diophantine analysis of the lowest order coefficient               | 209 |
-|       | References                                                         | 210 |
+| 7.1.  | Improvements from convexity                                                | 91         |
+|-------|----------------------------------------------------------------------------|------------|
+| 7.2.  | A brief review of Bost's slopes method                                     | 94         |
+| 7.3.  | The Bost–Charles bound                                                     | 97         |
+| 7.4.  | The convexity enhancement of the Bost–Charles bound                        | 105        |
+| 7.5.  | Binomial metrics: proof of Theorem 7.1.13                                  | 109        |
+| 7.6.  | A further improvement                                                      | 113        |
+| 7.7.  | On bypassing the Kolchin–Shidlovsky type theorems from § 3.2               | 117        |
+| 8.    | The finer holonomy bound with the Bost–Charles integral                    | 122        |
+| 8.1.  | Comparison of the Bost–Charles and the Rearrangement integrals             | 124        |
+| 8.2.  | Proof of Theorem 8.0.1                                                     | 129        |
+| 8.3.  | The slopes method in Theorem 6.0.2                                         | 144        |
+| 9.    | The relationship between Y (2) and Y0(2)                                   | 146        |
+| 10.   | Pure functions on P1 ∖<br>{0, 1, ∞} and on P1 ∖<br>{0, 4, ∞}               | 153        |
+| 10.1. | 2 on P1 ∖<br>Five functions of type [1, , n]<br>{0, 1, ∞}                  | 153        |
+| 10.2. | Added integrations                                                         | 156        |
+| 10.3. | The multiple polylogarithm ring                                            | 156        |
+| 11.   | Zagier's sequences A and C                                                 | 159        |
+| 11.1. | Definitions and basic properties                                           | 159        |
+| 11.2. | The symmetrization of H(x)                                                 | 164        |
+| 12.   | Functional Linear Independence                                             | 164        |
+| 12.1. | Linear Independence of pure functions and Zagier functions                 | 167        |
+| 13.   | Proof of the linear independence of 1, ζ(2), and L(2, χ−3)                 | 171        |
+| 14.   | Products of two logarithms                                                 | 174        |
+| 14.1. | Hadamard products and Ap´ery limits                                        | 176        |
+| 14.2. | The differential equation L(GA) = 0                                        | 179        |
+| 14.3. | Linear Independence of pure functions and functions arising from G         | 184        |
+| 14.4. | Location of the singularities                                              | 186        |
+| 14.5. | The proof of Theorem C                                                     | 187        |
+| 15.   | Complements and further questions                                          | 189        |
+| 15.1. | Comparison to the Siegel–Bombieri–Chudnovsky theory                        | 189        |
+| 15.2. | Integral holonomic modules                                                 | 193        |
+| 15.3. | Quantitative aspects of linear independence                                | 196        |
+| 15.4. | The structure ring                                                         | 196        |
+| 15.5. | Algorithmic Questions                                                      | 197        |
+| 15.6. | The Gelfond–Schnirelman topic                                              | 198        |
+|       |                                                                            |            |
+| 15.7. | A historical note and acknowledgments<br>Appendix A.<br>Choosing a contour | 199<br>199 |
+|       |                                                                            |            |
+| A.1.  | Preliminaries on Lunes                                                     | 200        |
+| A.2.  | Gobbles                                                                    | 201        |
+| A.3.  | Slits                                                                      | 202        |
+| A.4.  | Combining multiple slits and lunes                                         | 203        |
+| A.5.  | A contour for the L(2, χ−3) problem                                        | 205        |
+| A.6.  | A contour for the logarithm problem                                        | 205        |
+|       | Appendix B.<br>A dynamic box principle                                     | 206        |
+| B.1.  | Evaluation module                                                          | 207        |
+| B.2.  | Box principle                                                              | 208        |
+| B.3.  | Diophantine analysis of the lowest order coefficient                       | 209        |
+|       | References                                                                 | 210        |
 
 ## 1. Introduction
 
@@ -241,9 +243,9 @@ These arithmetic holonomy bounds are ultimately the main concern of this paper, 
 
 Remark 1.2.6 (A remark on exposition). We take the point of view that the readership of this paper might include mathematicians not familiar with either the details of our previous paper [CDT21] or the methods of Diophantine analysis more broadly. At the risk of interrupting the flow of the exposition, we have included a number of expositional asides denoted by "basic remarks" throughout the paper which are intended to help orient the reader less familiar with this material; the expert should feel free to skip over these.
 
-**Remark 1.2.7** (A remark on notation). We shall use  $\mathbf{N} = \{0, 1, 2, ...\}$  to denote the natural numbers with zero, and  $\mathbf{N}_{>0}$  to denote the positive integers. Depending
+**Remark 1.2.7** (A remark on notation). We shall use  $\mathbf{N} = \{0, 1, 2, ...\}$  to denote the natural numbers with zero, and  $\mathbf{N}_{>0}$  to denote the positive integers. Depending on the context,  $\mathbf{P}^1$  will signify either a scheme isomorphic to  $\operatorname{Proj} \mathbf{Z}[T_0, T_1]$  (the projective line over  $\mathbf{Z}$ ), or the complex manifold  $\mathbf{P}^1(\mathbf{C})$  of its  $\mathbf{C}$ -valued points (the Riemann sphere with coordinate  $z := T_0/T_1$ , elsewhere commonly denoted  $\widehat{\mathbf{C}}$ or  $\mathbb{CP}^1$ ). A similar ambiguity is adopted for the modular stacks  $Y_0(2)$  and Y(2). The complex disc D(0,R) of radius  $R \in (0,\infty]$  in the relevant coordinate (always clear by the context, but most frequently denoted z) will be denoted by  $\mathbf{D}_{R}$ , and we shall write  $\mathbf{D} := \mathbf{D}_1$  for the unit radius disc and  $\overline{\mathbf{D}}$  for its closure in  $\mathbf{C}$ . The unit circle  $\partial \overline{\mathbf{D}} = \{e^{2\pi i\theta} : \theta \in [0,1]\}$  is denoted **T** and its uniform measure  $d\theta$  is denoted  $\mu_{\text{Haar}}$ . For a connected complex manifold M, we shall denote by  $\mathcal{O}(M)$  and  $\mathcal{M}(M)$ , respectively, the ring of holomorphic functions the field of meromorphic functions on M. The notation  $\mathcal{O}(\overline{\mathbf{D}})$  and  $\mathcal{M}(\overline{\mathbf{D}})$  is used for the corresponding functions on some unspecified open neighborhood of the closed unit disc  $\overline{\mathbf{D}} \subset \mathbf{C}$ . Throughout our paper, we will usually write  $q := e^{\pi i \tau}$  for  $\tau$  belonging to the upper half plane **H**, although we will occasionally write  $q = e^{2\pi i \tau}$ . (As noted in [CDT21], this is forced upon us by historical convention, but we always use the first choice unless explicitly stated otherwise.) By a mild and harmless notational abuse, the modular lambda function
 
-<span id="page-8-2"></span>on the context,  $\mathbf{P}^1$  will signify either a scheme isomorphic to  $\operatorname{Proj} \mathbf{Z}[T_0, T_1]$  (the projective line over  $\mathbf{Z}$ ), or the complex manifold  $\mathbf{P}^1(\mathbf{C})$  of its  $\mathbf{C}$ -valued points (the Riemann sphere with coordinate  $z := T_0/T_1$ , elsewhere commonly denoted  $\widehat{\mathbf{C}}$ or  $\mathbb{CP}^1$ ). A similar ambiguity is adopted for the modular stacks  $Y_0(2)$  and Y(2). The complex disc D(0,R) of radius  $R \in (0,\infty]$  in the relevant coordinate (always clear by the context, but most frequently denoted z) will be denoted by  $\mathbf{D}_{R}$ , and we shall write  $\mathbf{D} := \mathbf{D}_1$  for the unit radius disc and  $\overline{\mathbf{D}}$  for its closure in  $\mathbf{C}$ . The unit circle  $\partial \overline{\mathbf{D}} = \{e^{2\pi i\theta} : \theta \in [0,1]\}$  is denoted **T** and its uniform measure  $d\theta$  is denoted  $\mu_{\text{Haar}}$ . For a connected complex manifold M, we shall denote by  $\mathcal{O}(M)$  and  $\mathcal{M}(M)$ , respectively, the ring of holomorphic functions the field of meromorphic functions on M. The notation  $\mathcal{O}(\overline{\mathbf{D}})$  and  $\mathcal{M}(\overline{\mathbf{D}})$  is used for the corresponding functions on some unspecified open neighborhood of the closed unit disc  $\overline{\mathbf{D}} \subset \mathbf{C}$ . Throughout our paper, we will usually write  $q := e^{\pi i \tau}$  for  $\tau$  belonging to the upper half plane **H**, although we will occasionally write  $q = e^{2\pi i \tau}$ . (As noted in [CDT21], this is forced upon us by historical convention, but we always use the first choice unless explicitly stated otherwise.) By a mild and harmless notational abuse, the modular lambda function
+<span id="page-8-2"></span>
 
 <span id="page-8-1"></span>
 $$\lambda(q) := \frac{\left(\sum_{n \in 1+2\mathbf{Z}} q^{n^2/4}\right)^4}{\left(\sum_{n \in 2\mathbf{Z}} q^{n^2/4}\right)^4} = 16q \prod_{n=1}^{\infty} \left(\frac{1+q^{2n}}{1+q^{2n-1}}\right)^8 : \mathbf{H} \to \mathbf{C} \setminus \{0,1\}, \ \{q=0\} \mapsto 0$$
@@ -253,13 +255,11 @@ will be written in the cusp-filling coordinate  $q \in \mathbf{D} := \{|q| < 1\}
 
 <span id="page-8-0"></span>1.3. The paths to Theorems A and C, and an outline of the paper. The following leitfaden (Figure 1.3.0) gives in summary the logical structure of our paper. Here the pair of dotted lines indicates that there are two alternate paths to Theorems A and C, either through § 6 (by multivariable methods, based on measure concentration) or § 7 (by single variable methods, based on some Arakelov theory and Bost's inequality on evaluation heights). We also omit § B, which is most closely related (though there is no dependency in either direction) to § 7. There could be some (modest) economy if we restricted ourselves to the shortest possible proof of Theorem A. However, with a view to both future developments and applications, we felt it was better to include all these new ideas. In many ways this reflects our experience with our previous paper [CDT21] which included three proofs of the main holonomicity theorem [CDT21, Theorem 2.0.1]. One of the referees of that paper recommended removing one particular proof of this theorem whose ideas subsequently proved essential for the advances in this paper.
 
-We now very briefly outline the paper. Section § 2 is mainly introductory, although §§ 2.5–2.11 present a basic form of our main results (which will not be proved until § 6) together with some applications, and §§ 2.12–2.13 outlines our approach to proving holonomy bounds, which is followed up in precise detail in § 3,
+We now very briefly outline the paper. Section § 2 is mainly introductory, although §§ 2.5–2.11 present a basic form of our main results (which will not be proved until § 6) together with some applications, and §§ 2.12–2.13 outlines our approach to proving holonomy bounds, which is followed up in precise detail in § 3, with elements of functional transcendence theory. In § 3, we also include some further exposition of related material in its proper historical context, intended to help place our ideas into a broader context. In § 4, we collect some basic facts concerning large deviations and the concentration of measure phenomenon in high dimensions. In § 5, we introduce the idea (possibly counterintuitive in light of the discussions in § 2) that it can sometimes be useful to integrate our putative functions despite introducing new denominators. Also included are some technical computations related to extra denominators arising from integrations, which follow from the prime number theorem. In § 6, we prove our first main holonomy bound Theorem 6.0.2. In § 7, based on the work of Bost and Charles [BC22], we prove our second main holonomy bound (or more precisely, several closely related bounds) using Bost's slopes method framework. In particular, Theorem 7.0.1 is essentially the bound of Bost-Charles in [BC22] incorporated with our treatment of denominators in § 6; Theorem 7.1.6 is a further improvement of Theorem 7.0.1 using the convexity property of a growth characteristic function which is closely related to the Bost-Charles bound and behaves similarly to a Nevanlinna characteristic function. In § 8, we unify our methods from §§ 6–7 and obtain, with an eye to future applications, the sharpest holonomy bound in our paper. In sections §§ 9–12 we return to a discussion of specific templates (situations in which the denominator types and singularities are fixed) in order to prepare for the application of our holonomy bounds to our main irrationality results. In § 9, we use the map of modular curves  $Y(2) \to Y_0(2)$  to relate two templates over  $\mathbf{P}^1 \setminus \{0, 1, \infty\}$  and  $\mathbf{P}^1 \setminus \{0, 4, \infty\}$ , respectively. In § 10, we discuss some G-functions on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  with simple denominator types (most of them well-known, but also one which was surprising to us), and in § 11 we introduce certain local systems arising in [Zag09] which, contingent on a hypothetical linear dependence of 1,  $\pi^2$ , and  $L(2,\chi_{-3})$ , give rise to more G-functions. § 12 is concerned with proving the linear independence of all these functions over C(x). In §§ 13 and 14 we give the proofs of Theorems A and C respectively, using some explicit computations which are explained in detail in § A. (For a proof of Theorem C only, a number of subsections, including all of § 11, can <span id="page-10-4"></span>also be omitted.) Finally, the short § B is intended as a showcase of the basic proof scheme, and can serve most particularly as an introduction to § 7.
 
 <span id="page-9-1"></span><span id="page-9-0"></span>
 
 FIGURE 1.3.0. Leitfaden: paths to Theorems A and C
-
-with elements of functional transcendence theory. In § 3, we also include some further exposition of related material in its proper historical context, intended to help place our ideas into a broader context. In § 4, we collect some basic facts concerning large deviations and the concentration of measure phenomenon in high dimensions. In § 5, we introduce the idea (possibly counterintuitive in light of the discussions in § 2) that it can sometimes be useful to integrate our putative functions despite introducing new denominators. Also included are some technical computations related to extra denominators arising from integrations, which follow from the prime number theorem. In § 6, we prove our first main holonomy bound Theorem 6.0.2. In § 7, based on the work of Bost and Charles [BC22], we prove our second main holonomy bound (or more precisely, several closely related bounds) using Bost's slopes method framework. In particular, Theorem 7.0.1 is essentially the bound of Bost-Charles in [BC22] incorporated with our treatment of denominators in § 6; Theorem 7.1.6 is a further improvement of Theorem 7.0.1 using the convexity property of a growth characteristic function which is closely related to the Bost-Charles bound and behaves similarly to a Nevanlinna characteristic function. In § 8, we unify our methods from §§ 6–7 and obtain, with an eye to future applications, the sharpest holonomy bound in our paper. In sections §§ 9–12 we return to a discussion of specific templates (situations in which the denominator types and singularities are fixed) in order to prepare for the application of our holonomy bounds to our main irrationality results. In § 9, we use the map of modular curves  $Y(2) \to Y_0(2)$  to relate two templates over  $\mathbf{P}^1 \setminus \{0, 1, \infty\}$  and  $\mathbf{P}^1 \setminus \{0, 4, \infty\}$ , respectively. In § 10, we discuss some G-functions on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  with simple denominator types (most of them well-known, but also one which was surprising to us), and in § 11 we introduce certain local systems arising in [Zag09] which, contingent on a hypothetical linear dependence of 1,  $\pi^2$ , and  $L(2,\chi_{-3})$ , give rise to more G-functions. § 12 is concerned with proving the linear independence of all these functions over C(x). In §§ 13 and 14 we give the proofs of Theorems A and C respectively, using some explicit computations which are explained in detail in § A. (For a proof of Theorem C only, a number of subsections, including all of § 11, can <span id="page-10-4"></span>also be omitted.) Finally, the short § B is intended as a showcase of the basic proof scheme, and can serve most particularly as an introduction to § 7.
 
 #### 2. The main arithmetic holonomy bound
 
@@ -292,7 +292,7 @@ but also the algebraicity fails without any additional hypothesis, as can be see
 From [FR17], we have a conjectural<sup>4</sup> understanding of the denominator types of Taylor series  $P(x) = \sum a_n x^n \in \mathbf{Q}[\![x]\!]$  arising from G-functions: there should exist  $A \in \mathbf{N}_{>0}$ ,  $b \in \mathbf{Q}_{>0}$ , and  $\sigma \in \mathbf{N}$  such that
 
 <span id="page-11-2"></span>
-$$a_n A^{n+1} [1, \dots, bn]^{\sigma} \in \mathbf{Z} \qquad \forall n \in \mathbf{N};$$
+$$a_n A^{n+1}[1, \dots, bn]^{\sigma} \in \mathbf{Z} \qquad \forall n \in \mathbf{N};$$
  (2.2.1)
 
 here and throughout our paper (as noted previously in the introduction),  $[1, \ldots, n]$  is used to denote the lowest common multiple of the first |n| positive integers.
@@ -303,7 +303,7 @@ $$\log(1-x) = \int \frac{dx}{x-1}$$
 
 <span id="page-11-1"></span><sup>&</sup>lt;sup>4</sup>This is an unconditional theorem for the case of G-functions that "arise from geometry," based on the existence of an F-crystal structure at all but the finitely many primes of bad reduction, cf. [And89, § V app.]. One can also be more precise: if  $\mathcal{L}(f)=0$  for some nonzero  $r^{\text{th}}$ -order Fuchsian operator having for x=0 local exponents rational numbers with denominators dividing b, then the denominators form of f may be taken as  $A^{n+1}[1,\ldots,bn+b_0]^{r-1}$  for some  $A\in \mathbf{N}_{>0}$  and  $b_0\in \mathbf{Z}$ .
 
-<span id="page-12-4"></span>is an integral of an algebraic function. It turns out, cf. § [5,](#page-61-0) that it will ultimately be important to exploit such refinements from integrals. In any case, the necessity of at least the [1, . . . , bn] denominators forces us to venture outside of the proper[5](#page-12-1) scope of the theory of formal-analytic arithmetic surfaces [\[Bos20,](#page-211-3) [BC22\]](#page-210-2).
+<span id="page-12-4"></span>is an integral of an algebraic function. It turns out, cf. § [5,](#page-61-0) that it will ultimately be important to exploit such refinements from integrals. In any case, the necessity of at least the [1, . . . , bn] denominators forces us to venture outside of the proper[^5] scope of the theory of formal-analytic arithmetic surfaces [\[Bos20,](#page-211-3) [BC22\]](#page-210-2).
 
 With the presence of denominators, for given holomorphic φ : D → C and parameters b ∈ Q≥<sup>0</sup> and σ ∈ N, we define the holonomic module H(φ; b; σ) to be the Q(x)-linear span of all the formal functions of the form
 
@@ -330,8 +330,6 @@ $$\dim_{\mathbf{Q}(x)} \mathcal{H}(\varphi; b; \sigma) \leq \frac{\iint_{\mathbf
  (2.2.5)
 
 This in particular implies (see, for example, Corollary [8.1.14\)](#page-126-0) that the coefficient e in [\(2.1.1\)](#page-10-2) and [\(2.2.3\)](#page-12-2) can be taken down to the better constant 2. Bost and Charles's work has been a major stimulus for our exploration of the applications to irrationality. Inspired by [\[BC22\]](#page-210-2), but going outside of their framework of formalanalytic arithmetic surfaces and incorporating an idea of Perelli and Zannier [\[PZ84\]](#page-215-6), we prove in § [B](#page-205-0) the reduction e ⇝ 2 in [\(2.2.3\)](#page-12-2). In § [7,](#page-88-0) we carry this further based on some of Bost and Charles's results from [\[BC22\]](#page-210-2) re-interpreted for analytic purposes into Bost's prior method of evaluation heights, in order to generalize [\(2.2.4\)](#page-12-0) and [\(2.2.5\)](#page-12-3) to incorporate a refined denominator term; see Theorem [2.5.1](#page-15-1) for a special case of our bounds from § [7.](#page-88-0) Our companion treatise [\[CDT24\]](#page-211-4) of the irrationality of the 2-adic zeta value ζ2(5) explores these bounds in a wider context.
-
-<span id="page-12-1"></span><sup>5</sup>A natural framework would be the construction and comparison of integrable connections over formal-analytic arithmetic varieties and their algebraizations. We do not attempt to get into such a concept in the present paper, apart from raising one specific finiteness problem in § [15.2,](#page-192-0) but we do hope to turn to it on another occasion.
 
 <span id="page-13-2"></span><span id="page-13-0"></span>2.3. A preview of the various holonomy bounds. The core of our present paper consists of refined holonomy bounds that improve (2.2.5) and unify the proof methods behind (2.2.3) and (2.2.4). One aspect of these bounds is to improve the  $\tau = b\sigma$  term in (2.2.3); here the high-dimensional methods ultimately yield a more precise information, although the difference is invisible to all our applications in this paper. The other aspect is to carry out a more refined complex analytic estimate (see § 2.13.10 and § 2.13.13 for a summary of ideas) to further improve the double integral in (2.2.4); here the improvements are the same in the single variable as in the high-dimensional treatments. One technical novelty is a probabilistic input from large deviations theory which accommodates the  $e \rightsquigarrow 2$  lowering in (2.1.1) even in the elementary multivariable framework of our original analysis in [CDT21, § 2]. This is established through a Diophantine approximation argument in d auxiliary variables, and the point of achieving the  $e \rightsquigarrow 2$  coefficient improvement in precisely this way is that the high-dimensional geometric features of the  $d \to \infty$  asymptotic make an additional room for further independent improvements. The sharpest holonomy bound (Theorem 8.0.1) that we have in this paper is a product of the measure concentration feature in the high-dimensional evaluation module.
 
@@ -402,8 +400,7 @@ $$f_i(x) = \sum_{n=0}^{\infty} a_{i,n} \frac{x^n}{[1, \dots, b_{i,1} \cdot n] \c
 such that  $f_i(\varphi(z)) \in \mathbb{C}[\![z]\!]$  is the germ of a meromorphic function on |z| < 1, for all i = 1, ..., m. Then we have the bound
 
 <span id="page-15-2"></span>
-$$m \leq \frac{\iint_{\mathbf{T}^2} \log |\varphi(z) - \varphi(w)| \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w)}{\log |\varphi'(0)| - \tau(\mathbf{b})}.$$
- (2.5.4)
+$$m \le \frac{\iint_{\mathbf{T}^2} \log |\varphi(z) - \varphi(w)| \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w)}{\log |\varphi'(0)| - \tau(\mathbf{b})}. \tag{2.5.4}$$
 
 If, moreover, all functions  $f_i$  are a priori assumed to be holonomic, the condition  $|\varphi'(0)| > e^{\sigma_m}$  can be relaxed to  $|\varphi'(0)| > e^{\tau(\mathbf{b})}$ .
 
@@ -432,9 +429,9 @@ For the rather rudimentary shape of the denominator type form (2.5.3) in our sta
 $$f(x) = \sum_{n=0}^{\infty} a_n \frac{x^n}{[1, \dots, b_1 n] \cdots [1, \dots, b_r n]}, \qquad a_n \in \mathbf{Z}$$
  (2.6.2)
 
-and admits an analytic mapping  $\varphi : (\mathbf{D}, 0) \to (\mathbf{C}, 0)$  with conformal size  $|\varphi'(0)| > e^{b_1 + \dots + b_r}$  and such that the composite function germ  $f(\varphi(z)) \in \mathbf{C}[\![z]\!]$  is the germ of
+and admits an analytic mapping  $\varphi : (\mathbf{D}, 0) \to (\mathbf{C}, 0)$  with conformal size  $|\varphi'(0)| > e^{b_1 + \dots + b_r}$  and such that the composite function germ  $f(\varphi(z)) \in \mathbf{C}[\![z]\!]$  is the germ of a meromorphic function on **D**, then f(x) is a holonomic function: there exists a nonzero linear differential operator  $\mathcal{L}$  with  $\mathbf{Q}[x]$ -coefficients that satisfies  $\mathcal{L}(f) = 0$ .
 
-<span id="page-17-1"></span>a meromorphic function on **D**, then f(x) is a holonomic function: there exists a nonzero linear differential operator  $\mathcal{L}$  with  $\mathbf{Q}[x]$ -coefficients that satisfies  $\mathcal{L}(f) = 0$ .
+<span id="page-17-1"></span>
 
 In this paper, we will exhibit and exploit such  $f \in \mathbf{Q}[\![x]\!]$  whose holonomicity can be recognized by this criterion. The special form of the denominators (2.6.2) then situates us more specifically into the context of Siegel's theory of G-functions; in particular, see Remark 3.2.12 for a discussion, the linear differential operator  $\mathcal{L}$  can a posteriori be taken to be of the Fuchsian class with only regular singular points and with rational exponents [DGS94, III 6.1, VII 2.1, and VIII 1.5]. A major open question, which is closely related to the discussion of § 15.2 with implications to irrationality proofs and effective Siegel integral points problems, is to control the possible apparent singularities of the linear differential operator  $\mathcal{L}$  in a minimal-order inhomogeneous ODE  $\mathcal{L}(f) \in \mathbf{Q}[x]$ .
 
@@ -522,9 +519,9 @@ We first prove (ii). Suppose  $Q_0(x)$  and  $Q_1(x)$  are not both in  $\mathbf
 
 $$Q_1(x) \in \mathbf{Q}[x] \subset (1/x)\mathbf{Q}[x],$$
 
-then  $Q_1(x) \log(1-x)$  is holomorphic at x=0, but then  $Q_0(x)=f(x)-Q_1(x)\log(1-x)$ x) is also holomorphic at x=0 and then  $Q_0(x)\in \mathbf{Q}[x]$ . Hence we may assume that  $Q_1(x) \in \mathbf{Q}[x, 1/x] \setminus \mathbf{Q}[x]$ . After multiplying f(x) by the correct power of x and
+then  $Q_1(x) \log(1-x)$  is holomorphic at x=0, but then  $Q_0(x)=f(x)-Q_1(x)\log(1-x)$ x) is also holomorphic at x=0 and then  $Q_0(x)\in \mathbf{Q}[x]$ . Hence we may assume that  $Q_1(x) \in \mathbf{Q}[x, 1/x] \setminus \mathbf{Q}[x]$ . After multiplying f(x) by the correct power of x and a suitably divisible positive integer, we may assume that  $Q_1(x) \in (\mathbf{Z}[x] + \mathbf{Z} \cdot x^{-1}) \setminus \mathbf{Z}[x]$  and  $Q_0(x)$  (which is now holomorphic by the argument above) lies in  $\mathbf{Z}[x, 1/x]$  and hence also in  $\mathbf{Z}[x]$ , and still with the denominator property (1) in place. In turn, upon subtracting from f(x) a suitable element of  $\mathbf{Z}[x] + \log(1-x)\mathbf{Z}[x]$ , we are left with analyzing the case
 
-<span id="page-20-2"></span>a suitably divisible positive integer, we may assume that  $Q_1(x) \in (\mathbf{Z}[x] + \mathbf{Z} \cdot x^{-1}) \setminus \mathbf{Z}[x]$  and  $Q_0(x)$  (which is now holomorphic by the argument above) lies in  $\mathbf{Z}[x, 1/x]$  and hence also in  $\mathbf{Z}[x]$ , and still with the denominator property (1) in place. In turn, upon subtracting from f(x) a suitable element of  $\mathbf{Z}[x] + \log(1-x)\mathbf{Z}[x]$ , we are left with analyzing the case
+<span id="page-20-2"></span>
 
 $$f(x) = \frac{q_1 \log(1 - x)}{x}$$
 
@@ -555,7 +552,7 @@ but then with the weaker conclusion  $Q_0, Q_1 \in \mathbf{Q}[x, 1/x, 1/(1-x)]$ 
 <span id="page-21-3"></span>**Remark 2.7.5.** In the conclusion of Theorem 2.7.2, we can completely characterize the possible  $Q_i(x)$ . Namely,  $f(x) = Q_0(x) + Q_1(x) \log(1-x)$  has the required form if and only if the following two conditions hold:
 
 - (1)  $Q_1(x) \in \mathbf{Z}[x, 1/(1-x)].$
-- (2)  $Q_0(x)$  lies in the  $\mathbf{Z}[x, 1/(1-x)]$ -module generated by  $x^n/[1, \dots, n]$  for each n equivalently, generated by  $x^q/q$  for each prime power q.
+- (2)  $Q_0(x)$  lies in the  $\mathbf{Z}[x, 1/(1-x)]$ -module generated by  $x^n/[1, \ldots, n]$  for each n equivalently, generated by  $x^q/q$  for each prime power q.
 
 This gives the full description by generators and relations of the (infinite)  $\mathbf{Z}[x, 1/(1-x)]$ -module of solutions in Theorem 2.7.2.
 
@@ -624,9 +621,9 @@ $$f(x) := \frac{\operatorname{Li}_2(x) - \operatorname{Li}_2(1/n)}{1 - nx} \in \
 
 meets all the conditions in (1) of the conjecture, but it is manifestly not contained in the solution  $\mathbf{Q}[x,1/(1-x)]$ -module prescribed by (2).
 
-For all  $|n| \geq N_0$ , where  $N_0$  is some (large, explicitly computable) number, the **Q**-linear independence of the x = 1/n special values of those five functions follows as a very particular case of the general Theorem 15.1.3 from the theory of special values of G-functions. For the dilogarithm function, the first such result was proved
+For all  $|n| \geq N_0$ , where  $N_0$  is some (large, explicitly computable) number, the **Q**-linear independence of the x = 1/n special values of those five functions follows as a very particular case of the general Theorem 15.1.3 from the theory of special values of G-functions. For the dilogarithm function, the first such result was proved already by Maier [Mai27, § 8], in a work that foreshadowed (and directly inspired) Siegel's 1929 paper [Zan14]. The irrationality  $\text{Li}_2(1/n) \notin \mathbf{Q}$  has at present only been proved [Hat93, RV05, RV19] for  $n \notin \{-4, -3, -2, 2, 3, 4, 5\}$ . The issue is discussed further in § 15.2.
 
-<span id="page-24-4"></span>already by Maier [Mai27, § 8], in a work that foreshadowed (and directly inspired) Siegel's 1929 paper [Zan14]. The irrationality  $\text{Li}_2(1/n) \notin \mathbf{Q}$  has at present only been proved [Hat93, RV05, RV19] for  $n \notin \{-4, -3, -2, 2, 3, 4, 5\}$ . The issue is discussed further in § 15.2.
+<span id="page-24-4"></span>
 
 In the main spirit of our paper, one could even ask for variations of Conjecture 2.8.1 that allow for further (possible) singularities in the convergence disc |x| < 1 of the original branch f(x), for example:
 
@@ -636,7 +633,7 @@ In particular, for a power series  $f(x) \in \mathbf{Q}[x]$  convergent on |x| <
 
 While these questions seem rather awkward for our method of rational holonomy bounds as developed in this paper, we are able to fully resolves a sub-problem intermediate in difficulty between Theorem 2.7.2 and Conjecture 2.8.1, namely when the denominator type has the form  $[1,2,\ldots,n][1,2,\ldots,n/2]$ , that is "a case of  $\tau = 3/2$ " where the first new function after  $\log(1-x)$  pops out, namely, the function  $\log^2(1-x)$ . Here Conjecture 2.8.1 becomes the  $\delta=0$  case of the following theorem, responding affirmatively to Question 2.8.3 for the subcase of  $[1, \ldots, n][1, \ldots, n/2]$ types:
 
-<span id="page-24-1"></span>**Theorem 2.8.4.** Suppose  $f(x) = \sum_{n=0}^{\infty} a_n x^n \in \mathbf{Q}[\![x]\!]$  has  $[1,\ldots,n][1,\ldots,n/2]a_n \in \mathbf{Z}$  for all  $n \in \mathbf{N}$ , is holomorphic in  $\mathbf{C} \setminus [1,\infty)$ , and is analytically continuable as a meromorphic function along all paths in  $\mathbf{P}^1 \setminus \{0, \delta, 1, \infty\}$ , for some  $\delta \in (-\infty, 1)$ . Then
+<span id="page-24-1"></span>**Theorem 2.8.4.** Suppose  $f(x) = \sum_{n=0}^{\infty} a_n x^n \in \mathbf{Q}[\![x]\!]$  has  $[1, \ldots, n][1, \ldots, n/2]a_n \in \mathbf{Z}$  for all  $n \in \mathbf{N}$ , is holomorphic in  $\mathbf{C} \setminus [1, \infty)$ , and is analytically continuable as a meromorphic function along all paths in  $\mathbf{P}^1 \setminus \{0, \delta, 1, \infty\}$ , for some  $\delta \in (-\infty, 1)$ . Then
 
 <span id="page-24-3"></span>
 $$f(x) = Q_0(x) + Q_1(x)\log(1-x) + Q_2(x)\log^2(1-x)$$
@@ -662,7 +659,7 @@ $$\varphi^{-1}\left(\varphi(\Omega)\cap\Sigma_f^+\right)\subset\Omega.$$
 
 Then, in particular,  $f(\varphi(z))$  is holomorphic on at least  $\Omega$ :
 
-$$\left(\varphi^{-1}\left(\Sigma\right)\cap\Omega\right)_{\varphi^{*}f}^{+} = \varphi^{-1}\left(\Sigma_{f}^{+}\right)\cap\Omega = \varphi^{-1}\left(\Sigma_{f}^{+}\cap\varphi(\Omega)\right). \tag{2.9.2}$$
+$$\left(\varphi^{-1}\left(\Sigma\right)\cap\Omega\right)_{\varphi^{*}f}^{+}=\varphi^{-1}\left(\Sigma_{f}^{+}\right)\cap\Omega=\varphi^{-1}\left(\Sigma_{f}^{+}\cap\varphi(\Omega)\right). \tag{2.9.2}$$
 
 This is the univalence input we alluded to. If now, in addition,  $\varphi(\mathbf{D}) \cap \Sigma = \Sigma_f^+ \cap \varphi(\Omega)$ , it follows at once that the multivalued holomorphic function  $f(\varphi(z))$  on  $\mathbf{D} \setminus \varphi^{-1}(\Sigma) = \mathbf{D} \setminus \varphi^{-1}\left(\Sigma_f^+ \cap \varphi(\Omega)\right) = \mathbf{D} \setminus \left(\varphi^{-1}(\Sigma) \cap \Omega\right)_{\varphi^*f}^+$  is in fact a (single-valued) holomorphic function on the whole disc  $\mathbf{D}$ , that is a convergent power series on that disc.
 
@@ -740,9 +737,9 @@ The Koebe map is 1:1 on the open unit disc but it extends to a 2:1 rational map 
 $$\varphi : \mathbf{D} \to \mathbf{C} \setminus \{1\}, \qquad \varphi(z) := G\left(\sqrt{G(z^2)}\right) = \frac{8(z+z^3)}{(1+z)^4} = 1 - \left(\frac{1-z}{1+z}\right)^4.$$
 (2.11.2)
 
-In the present section, analogously to the role of Koebe's univalent map for the proof of Theorem 2.7.2, we make a use of the basic properties of the bivalent map (2.11.2). This map bijects  $(-1,1) \stackrel{\simeq}{\to} (-\infty,1)$  and is bivalent on  $\mathbf{D} \setminus (-1,1)$ , taking either
+In the present section, analogously to the role of Koebe's univalent map for the proof of Theorem 2.7.2, we make a use of the basic properties of the bivalent map (2.11.2). This map bijects  $(-1,1) \stackrel{\simeq}{\to} (-\infty,1)$  and is bivalent on  $\mathbf{D} \setminus (-1,1)$ , taking either of the two connected halves conformally isomorphically onto  $\mathbf{C} \setminus (-\infty, 1]$ . This shows in particular that the case  $\varphi : (\mathbf{D}, 0) \to (\mathbf{C} \setminus \{1\}, 0)$  in Proposition 2.9.3 with  $\Sigma^1 = \{1, \infty\}$  and an arbitrary  $\Sigma^0 \subset (-\infty, 1)$  can have a derivative as big as  $|\varphi'(0)| = 8$ .
 
-<span id="page-29-2"></span>of the two connected halves conformally isomorphically onto  $\mathbf{C} \setminus (-\infty, 1]$ . This shows in particular that the case  $\varphi : (\mathbf{D}, 0) \to (\mathbf{C} \setminus \{1\}, 0)$  in Proposition 2.9.3 with  $\Sigma^1 = \{1, \infty\}$  and an arbitrary  $\Sigma^0 \subset (-\infty, 1)$  can have a derivative as big as  $|\varphi'(0)| = 8$ .
+<span id="page-29-2"></span>
 
 The continuation of this construction explains the central role of the modular lambda map in our paper:
 
@@ -917,7 +914,7 @@ In particular, the Mahler measure
 $$m\left(\frac{(1+x+y)^4}{3}\right) = \int_0^1 \int_0^1 \log \left| \frac{(1+e^{2\pi i s} + e^{2\pi i t})^4}{3} \right| ds dt \notin \mathbf{Q}$$
  (2.11.18)
 
- $is\ irrational.$ 
+is irrational.
 
 Proof. By Lemma 2.11.13, a C-linear combination
 
@@ -1012,10 +1009,10 @@ In the outline § 2.12, we considered some power series  $F(x) = \beta x^n + O(x
 
 <span id="page-37-3"></span>(vanishing) filtration jumps<sup>11</sup> form a size- $R_{D,\Omega}^I$  subset of  $\mathbf{N}^d$ , which we formally define in § 3.1.3.
 
-For our final results in this paper, we ultimately only consider single variable ODEs. The high-dimensional modules  $E_{D,\Omega}^I$  arise from involving the d-fold Cartesian power
+For our final results in this paper, we ultimately only consider single variable ODEs. The high-dimensional modules  $E^I_{D,\Omega}$  arise from involving the d-fold Cartesian power
 
 <span id="page-37-1"></span>
-$$E_{D,[0,1)^d}^{\{1,\dots,m\}^d} = E_D \times \dots \times E_D, \quad f_{\mathbf{i}}(\mathbf{x}) := \prod_{s=1}^d f_{i_s}(x_s), \quad \text{of rank } (mD)^d, \quad (2.13.2)$$
+$$E_{D,[0,1)^d}^{\{1,\ldots,m\}^d} = E_D \times \cdots \times E_D, \quad f_{\mathbf{i}}(\mathbf{x}) := \prod_{s=1}^d f_{i_s}(x_s), \quad \text{of rank } (mD)^d, \quad (2.13.2)$$
 
 of the univariate module  $E_D = E_{D,[0,1)}^{\{1,\ldots,m\}}$  generated by the functions  $f_1,\ldots,f_m \in \mathbf{Q}[\![x]\!]$  of Theorem 2.5.1, and their suitable submodules — this is the idea of measure concentration in the  $d \to \infty$  limit — given by restriction to statistically preponderant subsets  $\Omega \subset [0,1)^d$  and  $I \subset \{1,\ldots,m\}^d$ .
 
@@ -1080,9 +1077,9 @@ $$\beta_{\mathbf{n}} = 0 \quad \text{for all} \quad \mathbf{n} \in u([0, (m-\del
 
 provided  $\delta \in (0, \epsilon)$  is small enough to have  $(m - \delta)/(m + \delta) > \exp(-\epsilon^4/400)$ . For Theorem 2.5.1 when  $|\varphi'(0)| > e^{\sigma_m}$ , and for some further forms of our bounds that are discussed in § 7.7 (which do cover, in particular, the ultimate application to Theorem A), it is technically possible to devise a proof directly out of this construction, and without appeal to the ideas of § 2.13.3.
 
-In any event, for our practical purposes in this paper, if the reader would like to further simplify the essential mental picture, it would be very reasonable to imagine at this point that the filtration jumps are as simple as possible, namely given by u(i) = i - 1. Such is for example the case with the classical Hermite-Padé systems that we discuss in § 3.3. The tenor of the functional bad approximability
+In any event, for our practical purposes in this paper, if the reader would like to further simplify the essential mental picture, it would be very reasonable to imagine at this point that the filtration jumps are as simple as possible, namely given by u(i) = i - 1. Such is for example the case with the classical Hermite-Padé systems that we discuss in § 3.3. The tenor of the functional bad approximability theorems of § 3.2 is that, for the purposes of many applications including ours, such an assumption is not far from being satisfied: the Chudnovsky–Osgood theorem, as we formulated in § 2.13.3, can be stated as the upper bound  $u(mD) \leq (m + \varepsilon)D + C(\varepsilon)$ , which is at most  $(m + \epsilon)D$  for  $D \gg 1$  if we assume  $\varepsilon < \delta < \epsilon$ . We observe as a statistical effect that the difference between u(i) and its lower bound i-1 becomes negligible in the asymptotic analysis of  $D \to \infty$  followed by  $\epsilon \to 0$ . Our gateway to the functional bad approximability theorems is through André's holonomicity criterion (Corollary 2.6.1; unless, as in the applications, the  $f_i$  are a priori given holonomic), whose proof was outlined in § 2.12 and laid out in full in § B. With the Chudnovsky–Osgood theorem, the previous construction reduces simply to attaining
 
-<span id="page-41-1"></span>theorems of § 3.2 is that, for the purposes of many applications including ours, such an assumption is not far from being satisfied: the Chudnovsky–Osgood theorem, as we formulated in § 2.13.3, can be stated as the upper bound  $u(mD) \leq (m + \varepsilon)D + C(\varepsilon)$ , which is at most  $(m + \epsilon)D$  for  $D \gg 1$  if we assume  $\varepsilon < \delta < \epsilon$ . We observe as a statistical effect that the difference between u(i) and its lower bound i-1 becomes negligible in the asymptotic analysis of  $D \to \infty$  followed by  $\epsilon \to 0$ . Our gateway to the functional bad approximability theorems is through André's holonomicity criterion (Corollary 2.6.1; unless, as in the applications, the  $f_i$  are a priori given holonomic), whose proof was outlined in § 2.12 and laid out in full in § B. With the Chudnovsky–Osgood theorem, the previous construction reduces simply to attaining
+<span id="page-41-1"></span>
 
 <span id="page-41-0"></span>
 $$\beta_{\mathbf{n}} = 0 \quad \text{for all} \quad \mathbf{n} \in [0, (m - \delta)D]^d \cup (m + \delta)D \cdot B_{\epsilon}^d.$$
@@ -1095,7 +1092,7 @@ $$\mathbf{n} = (u(p_1), u(p_2), \dots, u(p_d)),$$
 
 Since our Thue–Siegel lemma construction disposed of all the multi-indices  $(p_1,\ldots,p_d)$  in  $(mD+\delta)\cdot B^d_\epsilon$  lying in the  $\epsilon$ -high discrepancy part of the hypercube, the above tuple  $(p_1,\ldots,p_d)$  must belong to the complementary part  $(mD+\delta)\cdot P^d_\epsilon$  of the statistically typical points. Heuristically speaking, the components  $n_j=u(p_j)$  of each lowest-order exponent vector  $\mathbf{n}$  in the Taylor series of  $F\in \mathbf{Q}[\![\mathbf{x}]\!]\setminus\{0\}$  are close — as  $d\to\infty$  followed by  $\epsilon\to0$  — to some ordering of the set
 
-$$\{u(\lfloor mD/d \rfloor), u(\lfloor 2mD/d \rfloor), \ldots, u(\lfloor dmD/d \rfloor)\}.$$
+$$\{u(\lfloor mD/d \rfloor), u(\lfloor 2mD/d \rfloor), \dots, u(\lfloor dmD/d \rfloor)\}.$$
 
 In particular, the vanishing order in this auxiliary construction satisfies
 
@@ -1106,9 +1103,9 @@ a notable improvement of the asymptotic vanishing order parameter  $\alpha \sim 
 
 This heuristic lower estimate does indeed match the accurate asymptotic formula from using the Chudnovsky–Osgood theorem and (2.13.8). The one (fundamentally minor) technical point in arguing directly from (2.13.7), for the reader who may desire additionally here to forsake the theorems in § 3.2, is that — for the discrepancy theory purposes of our proofs — the uniform distribution  $\{p_1,\ldots,p_d\}\approx\{\lfloor mD/d\rfloor,\lfloor 2mD/d\rfloor,\ldots,\lfloor dmD/d\rfloor\}$  does not preserve the  $\approx$  relation upon applying u to both sides. This is however irrelevant to the above outline; all that matters is that the facts that  $u(i)\geq i-1$  and that  $(p_1,\ldots,p_d)$  has asymptotically uniformly distributed components by themselves imply  $|\mathbf{n}|\geq (1+o(1))mdD/2$ .
 
-2.13.9. Effects on denominators. We now discuss how to obtain the refined denominators saving in Theorem 6.0.2, and by extension, in Theorem 8.0.1. To illustrate the idea, we use the construction (2.13.8) contingent upon the Chudnovsky-Osgood theorem, and we consider the lexicographically minimal term  $\beta \mathbf{x}^{\mathbf{n}}$  in  $F(\mathbf{x})$  among
+2.13.9. Effects on denominators. We now discuss how to obtain the refined denominators saving in Theorem 6.0.2, and by extension, in Theorem 8.0.1. To illustrate the idea, we use the construction (2.13.8) contingent upon the Chudnovsky-Osgood theorem, and we consider the lexicographically minimal term  $\beta \mathbf{x}^{\mathbf{n}}$  in  $F(\mathbf{x})$  among all the terms of the minimal total degree n = |n|. Thus n ∈ (m + δ)D · P d ϵ , and F is a Q[x]-linear combination of f<sup>i</sup> , where every i ∈ I is balanced, namely each i<sup>0</sup> ∈ {1, . . . , m} occurs about d/m times among all i<sup>j</sup> , 1 ≤ j ≤ d. The denominator of the nonzero rational number β ∈ Q<sup>×</sup> divides the lowest common multiple of the denominators of the x <sup>n</sup> terms in all formal functions from the modules Q[x]f<sup>i</sup> , as i ∈ I ranges over the balanced multi-index sets. The particular form of the denominators assumed in Theorem [2.5.1](#page-15-1) — with the types of f1, . . . , f<sup>m</sup> being "from best to worst" in this order — implies that said lowest common multiple formally agrees asymptotically with the x <sup>n</sup> coefficient of fi<sup>0</sup> , where i<sup>0</sup> is a balanced multi-index arranged in nondecreasing order. This observation yields our denominator saving term τ (b) as a "finite rearrangement integral" [\(2.5.6\)](#page-16-3). In general, there is not a single particular i to make the asymptotic denominator of β; this "collective i0" is rather the formal effect of working only with the balanced i, which — as another effect of the measure concentration[^13] advantage of d → ∞ — are statistically preponderant in {1, . . . , m} d .
 
-<span id="page-42-2"></span>all the terms of the minimal total degree n = |n|. Thus n ∈ (m + δ)D · P d ϵ , and F is a Q[x]-linear combination of f<sup>i</sup> , where every i ∈ I is balanced, namely each i<sup>0</sup> ∈ {1, . . . , m} occurs about d/m times among all i<sup>j</sup> , 1 ≤ j ≤ d. The denominator of the nonzero rational number β ∈ Q<sup>×</sup> divides the lowest common multiple of the denominators of the x <sup>n</sup> terms in all formal functions from the modules Q[x]f<sup>i</sup> , as i ∈ I ranges over the balanced multi-index sets. The particular form of the denominators assumed in Theorem [2.5.1](#page-15-1) — with the types of f1, . . . , f<sup>m</sup> being "from best to worst" in this order — implies that said lowest common multiple formally agrees asymptotically with the x <sup>n</sup> coefficient of fi<sup>0</sup> , where i<sup>0</sup> is a balanced multi-index arranged in nondecreasing order. This observation yields our denominator saving term τ (b) as a "finite rearrangement integral" [\(2.5.6\)](#page-16-3). In general, there is not a single particular i to make the asymptotic denominator of β; this "collective i0" is rather the formal effect of working only with the balanced i, which — as another effect of the measure concentration[13](#page-42-1) advantage of d → ∞ — are statistically preponderant in {1, . . . , m} d .
+<span id="page-42-2"></span>
 
 <span id="page-42-0"></span>2.13.10. Complex-analytic tools. The maximum principle can be replaced by the Poisson–Jensen formula (§ [8.2.11](#page-132-0) or [\[CDT21,](#page-211-2) § 2.4]) or enhanced by seeking the optimal quotient representation φ = v/u by holomorphic functions v, u ∈ O(D) with u(0) = 1 (§ [B.3](#page-208-0) and [\[CDT21,](#page-211-2) § 2.3]). But in the d → ∞ asymptotic we discussed in § [2.13.6,](#page-39-0) a better holomorphic dampener than u(z1) <sup>D</sup> · · · u(zd) <sup>D</sup> to use in the multivariable analytic function F(φ(z1), . . . , φ(zd)) would be to take a suitable power of the discriminant polynomial Q 1≤i<j≤d (z<sup>i</sup> − z<sup>j</sup> ), which is very small on the part of the torus z = (z1, . . . , zd) ∈ T<sup>d</sup> where the set {z1, . . . , zd} has a non-small discrepancy from the uniform measure µHaar of the circle T. This was the ad hoc method in [\[CDT21,](#page-211-2) § 2.5], which fits here the most naturally into the cross-variables integration scheme stemming from § [2.13.6,](#page-39-0) ultimately leading into the bound [\(2.13.5\)](#page-39-1). This is our treatment in § [6.5.](#page-76-0) In § [8.2.11,](#page-132-0) we give a second treatment based on the Poisson–Jensen formula.
 
@@ -1116,11 +1113,9 @@ The further refinements that we mentioned in § [2.3](#page-13-0) are based on t
 
 $$\prod_{1 \le i < j \le d, i, j \in S_1} (z_i - z_j) \prod_{1 \le i < j \le d, i, j \in S_2} (z_i - z_j),$$
 
-the main contribution to the growth of the auxiliary function pullback on T<sup>d</sup> comes from the part of the torus z ∈ T<sup>d</sup> where both sequences (z<sup>j</sup> )j∈S<sup>1</sup> and (z<sup>j</sup> )j∈S<sup>2</sup> have a small discrepancy from the uniform distribution on the circle T. The point is that, when we estimate the leading-order x <sup>n</sup> coefficient β by the analytic method, only the variables indexed by j ∈ S<sup>1</sup> use φ while the variables indexed by j ∈ S<sup>2</sup> use ψ. We select the partition so as to minimize the upper bound from maximum principle over z ∈ T<sup>d</sup> . For a given φ, we may certainly take our second (or, repeating the procedure, our "next") map to be ψ(z) := φ(rz) for an arbitrary 0 < r < 1. As far
+the main contribution to the growth of the auxiliary function pullback on T<sup>d</sup> comes from the part of the torus z ∈ T<sup>d</sup> where both sequences (z<sup>j</sup> )j∈S<sup>1</sup> and (z<sup>j</sup> )j∈S<sup>2</sup> have a small discrepancy from the uniform distribution on the circle T. The point is that, when we estimate the leading-order x <sup>n</sup> coefficient β by the analytic method, only the variables indexed by j ∈ S<sup>1</sup> use φ while the variables indexed by j ∈ S<sup>2</sup> use ψ. We select the partition so as to minimize the upper bound from maximum principle over z ∈ T<sup>d</sup> . For a given φ, we may certainly take our second (or, repeating the procedure, our "next") map to be ψ(z) := φ(rz) for an arbitrary 0 < r < 1. As far as  $\varphi$  is not univalent, we prove that depending on the size of  $n_j$ , one may choose for the variable  $z_j$  a certain optimal radius  $r = r(n_j) \in (0,1)$  to obtain a strictly better estimate. This is the idea behind the improvement from the bound (2.13.5) to the full Theorem 6.0.2.
 
-<span id="page-42-1"></span><sup>13</sup>Here basically amounting to the maximality of the central multinomial coefficients, cf. Lemma [6.2.4.](#page-72-1)
-
-<span id="page-43-1"></span>as  $\varphi$  is not univalent, we prove that depending on the size of  $n_j$ , one may choose for the variable  $z_j$  a certain optimal radius  $r = r(n_j) \in (0,1)$  to obtain a strictly better estimate. This is the idea behind the improvement from the bound (2.13.5) to the full Theorem 6.0.2.
+<span id="page-43-1"></span>
 
 2.13.11. A dynamic box principle or a finer Geometry of Numbers. The basic sketch given in § 2.12 was grounded in a "static" Thue-Siegel lemma construction: finding a nonzero auxiliary function  $F \in E_D$ , then arguing "by extrapolation" from putting together the arithmetic and the analytic properties of the lowest-order nonzero coefficient  $\beta \in \mathbf{Q}^{\times}$ . This simple-minded procedure is insufficient for obtaining the original holonomy bound (2.1.1) by a single-variable analysis, because in the Thue-Siegel lemma of § 2.12 it is impossible to attain a small Dirichlet exponent M/(N-M) < c all the while having a near-maximal vanishing order  $M \approx N$ . In [CDT21, § 2] we exploited the decaying Dirichlet exponent under  $d \to \infty$  (in the present paper, this is the step (6.3.4)), making the issue go away in the highdimensional analysis. As the Bost-Charles work [BC22] made it abundantly clear, it is possible to prove (2.2.3), even with the coefficient reduction  $e \rightsquigarrow 2$ , by onedimensional methods once the rudimentary Thue-Siegel lemma is replaced by a sufficiently precise arrangement of the pigeonhole or Minkowski arguments. Our Appendix § B gives an essentially elementary such proof based on the dynamic box principle technique of Perelli and Zannier [PZ84, Lemma 1]. This may be also read as an introduction to Bost's slopes method framework, whose idea is very similar but cast into the language of Hermitian vector bundles over Spec Z, and which is the content of  $\S$  7.
 
@@ -1128,17 +1123,17 @@ We now discuss the more specific ideas for the proofs of Theorems 7.0.1, 7.1.6, 
 
 <span id="page-43-0"></span>2.13.12. Bost's slopes method with ingredients from Bost-Charles [BC22]. We adapt the notation from § 2.13.1 to consider a filtered **Z**-module  $E_D$  and an evaluation homomorphism  $\psi_D$ . (In the bulk of § 7, we opt to rather work with  $x^{1-D}E_D$  as that allows for a more natural identification with the global sections of a certain ample line bundle; for simplicity here, we stick to the positive degree monomials, like we do in one of our more elementary slopes method variations in § 7.5.) We let  $E_D^{(n)} \subset E_D$  to denote the  $n^{\text{th}}$  vanishing order filtration, namely the submodule consisting of those elements whose image under  $\psi_D$  vanishes to order at least n at x=0. The evaluation homomorphism  $\psi_D: E_D \hookrightarrow \mathbf{Q}[\![x]\!]$  then induces a set of monomorphisms  $\psi_D^{(n)}$  on the graded quotients. Once one endows  $E_D$  with a Euclidean lattice structure, one can define an arithmetic degree of the underlying Hermitian vector bundle  $\overline{E}_D$ , and the heights of the evaluation maps  $\psi_D^{(n)}$ . (Doing this involves fixing a lattice of  $\mathbf{Q}[\![x]\!]$  and endowing it with a pro-Euclidean structure. This then defines the local and global heights of  $\psi_D^{(n)}$  following [Bos20, § 1.4.3]. We stick to the natural lattice choice, namely  $\mathbf{Z}[\![x]\!]$  with pro-Euclidean structure induced from using  $\{x^n\}_{n=0}^{N-1}$  for an orthonormal basis of each finite-dimensional quotient  $\mathbf{R}[\![x]\!]/x^N\mathbf{R}[\![x]\!]$  of  $\mathbf{R}[\![x]\!]$ .)
 
-Bost's slopes inequality (7.2.14) provides an upper bound on the arithmetic degree of  $\overline{E}_D$  in terms of the heights of the evaluation maps  $\psi_D^{(n)}$ . In [Bos01, Bos04], Bost proved various algebraicity criteria in arithmetic-geometric settings
+Bost's slopes inequality (7.2.14) provides an upper bound on the arithmetic degree of  $\overline{E}_D$  in terms of the heights of the evaluation maps  $\psi_D^{(n)}$ . In [Bos01, Bos04], Bost proved various algebraicity criteria in arithmetic-geometric settings similar to § 2.1. His methods combined a crude version of the global arithmetic Hilbert–Samuel formula, used as a lower bound on the arithmetic degree of  $\overline{E}_D$ , with local complex and p-adic analysis tools, employed to devise place-by-place upper bounds on all the local heights of all the evaluation maps  $\psi_D^{(n)}$ . The algebraization results then sift out from the slopes inequality under the  $D \to \infty$  asymptotic. The recent work of Bost and Charles [BC22] is written (in part) under the framework of Bost's theory [Bos20] of theta invariants of infinite-dimensional Hermitian vector bundles over arithmetic curves, but one can certainly interpret the arguments in the language of the more rudimentary slopes method. We stick to the latter choice because the convexity enhancements in § 7.1 seem to be more of an analytic than a geometric nature, and we do not attempt here to include these into the theory of the theta invariant.
 
-<span id="page-44-1"></span>similar to § 2.1. His methods combined a crude version of the global arithmetic Hilbert–Samuel formula, used as a lower bound on the arithmetic degree of  $\overline{E}_D$ , with local complex and p-adic analysis tools, employed to devise place-by-place upper bounds on all the local heights of all the evaluation maps  $\psi_D^{(n)}$ . The algebraization results then sift out from the slopes inequality under the  $D \to \infty$  asymptotic. The recent work of Bost and Charles [BC22] is written (in part) under the framework of Bost's theory [Bos20] of theta invariants of infinite-dimensional Hermitian vector bundles over arithmetic curves, but one can certainly interpret the arguments in the language of the more rudimentary slopes method. We stick to the latter choice because the convexity enhancements in § 7.1 seem to be more of an analytic than a geometric nature, and we do not attempt here to include these into the theory of the theta invariant.
+<span id="page-44-1"></span>
 
 The main ingredients of the proofs of the bounds (2.2.4) and (2.2.5) are the arithmetic Hilbert–Samuel formula for the exact asymptotic arithmetic degree of  $\overline{E}_D$ , and a choice of the Euclidean structure giving rise to  $\overline{E}_D$  based upon optimizing the complex analysis of the archimedean local heights of  $\psi_D^{(n)}$ . The latter relies on the standard tools of the subject: the Poincaré–Lelong and Poisson–Jensen formulas. One technical point in Bost and Charles's theory [BC22, § 4], needed for carrying out the arithmetic intersection number computations, is to extend the scope of the classical Arakelov theory to allow for Green functions and Hermitian metrics that are not necessarily smooth but have, in Bost and Charles's terminology, a  $\mathcal{C}^{\mathrm{b}\Delta}$  regularity: a condition [BC22, Def. 4.1.1] related to using continuous Green functions locally of bounded variation. We use this framework in §§ 7, 8.
 
 <span id="page-44-0"></span>2.13.13. Varia. To prove Theorem 7.0.1, we use the same Euclidean norm on  $E_D \otimes_{\mathbf{Z}} \mathbf{R}$  as alluded to in the final paragraph of § 2.13.12; and we adapt the same complex analytic estimates on the archimedean local heights of  $\psi_D^{(n)}$ . On the other hand, based on the denominator type (7.0.1), we choose a new **Z**-sublattice of  $E_D \otimes_{\mathbf{Z}} \mathbf{Q}$  to optimize the comparison between the arithmetic degree of  $\overline{E}_D$  and the combined non-archimedean heights of all the evaluation maps  $\psi_D^{(n)}$  involved in the slopes inequality (7.2.14). The latter brings out the vanishing filtration jumps sets § 2.13.1 of the evaluation module, and this is where the theorems from § 3.2 (as summarized by § 2.13.3) are used in this method also.
 
-The extra input for Theorem 7.1.6 rests on the idea of § 2.13.10 with the multiple holomorphic maps  $\varphi, \psi, \ldots$  for devising sharper estimates on the various archimedean local evaluation heights  $h_{\infty}(\psi_D^{(n)})$  in accordance with the range of n/D. We stick to the choice  $\psi(z) = \varphi(rz)$  derived from a single holomorphic ambience  $\varphi: \overline{\mathbf{D}} \to \mathbf{C}$ , where the convexity property in  $\log r$  for various Nevanlinnastyle growth characteristic functions implies that, in the multivalent case, there is always some improvement from every single intermediate radius  $r \in (0,1]$ . Ultimately this leads to the limiting form in Theorem 7.1.10, where the total convexity saving is presented as a dr/r integral over  $r \in [0,1]$  of the square of an analog of the Ahlfors–Shimizu covering area function. Such a principle applies to a number of variations of the Nevanlinna characteristic of a meromorphic map that could be used for the principal term of the holonomy bounds, including the traditional Ahlfors–Shimizu characteristic figuring in [BC22, Prop. 5.4.5]; more significantly for us (see Ex. 8.1.16 for an illustrative comparison), it holds for the Bost–Charles
+The extra input for Theorem 7.1.6 rests on the idea of § 2.13.10 with the multiple holomorphic maps  $\varphi, \psi, \ldots$  for devising sharper estimates on the various archimedean local evaluation heights  $h_{\infty}(\psi_D^{(n)})$  in accordance with the range of n/D. We stick to the choice  $\psi(z) = \varphi(rz)$  derived from a single holomorphic ambience  $\varphi: \overline{\mathbf{D}} \to \mathbf{C}$ , where the convexity property in  $\log r$  for various Nevanlinnastyle growth characteristic functions implies that, in the multivalent case, there is always some improvement from every single intermediate radius  $r \in (0,1]$ . Ultimately this leads to the limiting form in Theorem 7.1.10, where the total convexity saving is presented as a dr/r integral over  $r \in [0,1]$  of the square of an analog of the Ahlfors–Shimizu covering area function. Such a principle applies to a number of variations of the Nevanlinna characteristic of a meromorphic map that could be used for the principal term of the holonomy bounds, including the traditional Ahlfors–Shimizu characteristic figuring in [BC22, Prop. 5.4.5]; more significantly for us (see Ex. 8.1.16 for an illustrative comparison), it holds for the Bost–Charles characteristic that we define in § 7.1.2 (sticking for simplicity to the most basic case that we use of a holomorphic mapping  $\overline{\mathbf{D}} \to \mathbf{C}$ ).
 
-<span id="page-45-2"></span>characteristic that we define in § 7.1.2 (sticking for simplicity to the most basic case that we use of a holomorphic mapping  $\overline{\mathbf{D}} \to \mathbf{C}$ ).
+<span id="page-45-2"></span>
 
 We remark on the other hand that once we involve this new improvement on the archimedean local evaluation height bounds from using a finite set of intermediate radii r, Bost and Charles's choice of Euclidean norm on  $E_D \otimes_{\mathbf{Z}} \mathbf{R}$  is no longer the optimal in general (unless  $\varphi$  is univalent). We propose in Theorem 7.6.4 a heuristically optimal choice (see Remark 7.6.7) for the Euclidean norm.
 
@@ -1164,7 +1159,7 @@ $$\psi_D : E_{D,\Omega}^I \otimes_{\mathbf{Z}} \mathbf{Q} \hookrightarrow \mathb
 
 The evaluation map  $\psi_D$  is an *injective* homomorphism, precisely by the  $\mathbf{Q}(\mathbf{x})$ linear independence we assumed on the *I*-tuple  $f_i(\mathbf{x}) \in \mathbf{Q}[\![\mathbf{x}]\!]$ .
 
-<span id="page-46-0"></span>3.1.3. Evaluation filtration. Consider the filtration of the infinite-dimensional Qvector space  $\mathbb{Q}[\mathbf{x}]$  of formal power series in d commuting variables  $\mathbf{x} := (x_1, \dots, x_d)$ , obtained by firstly grading the monomial basis  $\mathbf{x}^{\mathbf{n}}$  by the total degree  $|\mathbf{n}| := n_1 +$  $\ldots + n_d$ , and then filtering the  $\binom{n+d-1}{d-1}$ -dimensional **Q**-vector space homogeneous piece of degree-n elements by the lexicographical ordering of the exponents  $\mathbf{n} =$  $(n_1,\ldots,n_d)$  with  $|\mathbf{n}|=n$ :
+<span id="page-46-0"></span>3.1.3. Evaluation filtration. Consider the filtration of the infinite-dimensional Qvector space  $\mathbb{Q}[\mathbf{x}]$  of formal power series in d commuting variables  $\mathbf{x} := (x_1, \dots, x_d)$ , obtained by firstly grading the monomial basis  $\mathbf{x}^{\mathbf{n}}$  by the total degree  $|\mathbf{n}| := n_1 +$  $\ldots + n_d$ , and then filtering the  $\binom{n+d-1}{d-1}$ -dimensional **Q**-vector space homogeneous piece of degree-n elements by the lexicographical ordering of the exponents  $\mathbf{n}$  $(n_1,\ldots,n_d)$  with  $|\mathbf{n}|=n$ :
 
  $\mathbf{m} \prec \mathbf{n} \iff \text{either } |\mathbf{m}| < |\mathbf{n}|, \text{ or } |\mathbf{m}| = |\mathbf{n}| \text{ and } \mathbf{m} \text{ precedes } \mathbf{n} \text{ lexicographically.}$ 
 
@@ -1226,7 +1221,7 @@ In view of the importance of this basic lemma for the sequel, we give two proofs
 
 First proof of Lemma 3.1.9. By (3.1.5) and (3.1.8), the two sets in the asserted equality (3.1.10) are finite and of the same cardinality
 
-$$\operatorname{rank}\big(E_{D,\Omega_1\times\Omega_2}^{I_2\times I_2}\big)=\operatorname{rank}\big(E_{D,\Omega_1}^{I_1}\big)\operatorname{rank}\big(E_{D,\Omega_2}^{I_2}\big).$$
+$$\operatorname{rank} \big( E_{D,\Omega_1 \times \Omega_2}^{I_2 \times I_2} \big) = \operatorname{rank} \big( E_{D,\Omega_1}^{I_1} \big) \operatorname{rank} \big( E_{D,\Omega_2}^{I_2} \big).$$
 
 It therefore suffices to prove that one of these sets is contained by the other. But
 
@@ -1236,9 +1231,7 @@ is made clear by the following product construction. For any pair  $\mathbf{n}_1
 
 $$G(\mathbf{x}^{(1)}, \mathbf{x}^{(2)}) := G_1(\mathbf{x}^{(1)})G_2(\mathbf{x}^{(2)}) \in \mathbf{Q}[\![\mathbf{x}^{(1)}, \mathbf{x}^{(2)}]\!].$$
 
-By construction of the Cartesian product, we see that G belongs to the evaluation range  $\psi_D\left(E_{D,\Omega_1\times\Omega_2}^{I_2\times I_2}\right)$ . It has the nonzero coefficient  $c_1c_2\in\mathbf{Q}^{\times}$  in the multidegree
-
- $(\mathbf{n}_1, \mathbf{n}_2) \in \mathbf{N}^{d_1} \times \mathbf{N}^{d_2} = \mathbf{N}^{d_1+d_2}$ . We claim that for the  $(\mathbf{N}^{d_1+d_2}, \prec)$  total ordering of the exponents, this is the minimal multidegree in G. It is certainly of the minimal possible vanishing order  $|\mathbf{n}_1| + |\mathbf{n}_2|$ , for by definition of  $\prec$  the factor power series  $G_1$  and  $G_2$  have respective vanishing orders  $|\mathbf{n}_1|$  and  $|\mathbf{n}_2|$ . Now the monomial degrees  $(\mathbf{u}, \mathbf{v})$  in G having the minimal possible order  $|\mathbf{u}| + |\mathbf{v}| = |\mathbf{n}_1| + |\mathbf{n}_2|$  have, by  $|\mathbf{u}| \geq |\mathbf{n}_1|$  and  $|\mathbf{v}| \geq |\mathbf{n}_2|$ , partial degrees  $|\mathbf{u}| = |\mathbf{n}_1|$  and  $|\mathbf{v}| = |\mathbf{n}_2|$ . We have  $\mathbf{n}_1 \preceq \mathbf{u}$  and  $\mathbf{n}_2 \preceq \mathbf{v}$ . By the definition of the lexicographical ordering, if  $(\mathbf{u}, \mathbf{v}) \neq (\mathbf{n}_1, \mathbf{n}_2)$ , it follows that  $(\mathbf{n}_1, \mathbf{n}_2) \prec (\mathbf{u}, \mathbf{v})$ . Hence, through the example of  $G(\mathbf{x}^{(1)}, \mathbf{x}^{(2)}) = c_1 c_2 \cdot (\mathbf{x}^{(1)})^{\mathbf{n}_1} (\mathbf{x}^{(2)})^{\mathbf{n}_2} + \ldots$ , we have found that  $(\mathbf{n}_1, \mathbf{n}_2) \in \mathcal{V}_{D,\Omega_1 \times \Omega_2}^{I_1 \times I_2}$ , and in this way we have proved the requisite inclusion  $\mathcal{V}_{D,\Omega_1}^{I_1} \times \mathcal{V}_{D,\Omega_2}^{I_2} \subseteq \mathcal{V}_{D,\Omega_1 \times \Omega_2}^{I_1 \times I_2}$ .
+By construction of the Cartesian product, we see that G belongs to the evaluation range  $\psi_D\left(E_{D,\Omega_1\times\Omega_2}^{I_2\times I_2}\right)$ . It has the nonzero coefficient  $c_1c_2\in\mathbf{Q}^{\times}$  in the multidegree $(\mathbf{n}_1, \mathbf{n}_2) \in \mathbf{N}^{d_1} \times \mathbf{N}^{d_2} = \mathbf{N}^{d_1+d_2}$ . We claim that for the  $(\mathbf{N}^{d_1+d_2}, \prec)$  total ordering of the exponents, this is the minimal multidegree in G. It is certainly of the minimal possible vanishing order  $|\mathbf{n}_1| + |\mathbf{n}_2|$ , for by definition of  $\prec$  the factor power series  $G_1$  and  $G_2$  have respective vanishing orders  $|\mathbf{n}_1|$  and  $|\mathbf{n}_2|$ . Now the monomial degrees  $(\mathbf{u}, \mathbf{v})$  in G having the minimal possible order  $|\mathbf{u}| + |\mathbf{v}| = |\mathbf{n}_1| + |\mathbf{n}_2|$  have, by  $|\mathbf{u}| \geq |\mathbf{n}_1|$  and  $|\mathbf{v}| \geq |\mathbf{n}_2|$ , partial degrees  $|\mathbf{u}| = |\mathbf{n}_1|$  and  $|\mathbf{v}| = |\mathbf{n}_2|$ . We have  $\mathbf{n}_1 \preceq \mathbf{u}$  and  $\mathbf{n}_2 \preceq \mathbf{v}$ . By the definition of the lexicographical ordering, if  $(\mathbf{u}, \mathbf{v}) \neq (\mathbf{n}_1, \mathbf{n}_2)$ , it follows that  $(\mathbf{n}_1, \mathbf{n}_2) \prec (\mathbf{u}, \mathbf{v})$ . Hence, through the example of  $G(\mathbf{x}^{(1)}, \mathbf{x}^{(2)}) = c_1 c_2 \cdot (\mathbf{x}^{(1)})^{\mathbf{n}_1} (\mathbf{x}^{(2)})^{\mathbf{n}_2} + \ldots$ , we have found that  $(\mathbf{n}_1, \mathbf{n}_2) \in \mathcal{V}_{D,\Omega_1 \times \Omega_2}^{I_1 \times I_2}$ , and in this way we have proved the requisite inclusion  $\mathcal{V}_{D,\Omega_1}^{I_1} \times \mathcal{V}_{D,\Omega_2}^{I_2} \subseteq \mathcal{V}_{D,\Omega_1 \times \Omega_2}^{I_1 \times I_2}$ .
 
 Second proof of Lemma 3.1.9. We can also directly see the reverse inclusion,
 
@@ -1301,7 +1294,7 @@ Mahler [Mah68] termed such systems *perfect*, and found a few other examples (in
 $$\{(1-x)^{\alpha_1}, \dots, (1-x)^{\alpha_m}\}, \quad \text{when all } \alpha_i - \alpha_j \notin \mathbf{Z},$$
  (3.2.4)
 
-<span id="page-50-5"></span>and, under the additional constraint<sup>14</sup>  $D_1 \leq D_2 \leq \cdots \leq D_m$ , the logarithm system [Mah19b, Jag64]
+<span id="page-50-5"></span>and, under the additional constraint  $D_1 \leq D_2 \leq \cdots \leq D_m$ , the logarithm system [Mah19b, Jag64]
 
 <span id="page-50-2"></span>
 $$\{1, \log(1-x), \log^2(1-x), \dots, \log^{m-1}(1-x)\}.$$
@@ -1432,9 +1425,9 @@ $$(3.3.5)$$
 
 is holonomic on  $\mathbb{C} \setminus \left\{ \left( \frac{1 \pm \sqrt{1 - \xi}}{2} \right)^{-2} \right\}$  and overconvergent at the smaller of these singularities  $\left( \frac{1 + \sqrt{1 - \xi}}{2} \right)^{-2}$ ; so the convergence disc of (3.3.5) is  $|z| < \left( \frac{1 - \sqrt{1 - \xi}}{2} \right)^{-2}$ , the distance to the next singularity. Baker [Bak64] famously used the  $\{2,3,\infty\}$ -adic properties of (3.3.5) with the choice  $\nu := -1/3$  and  $\xi := 3/128 -$ so  $(1 - \xi)^{\nu} = (8/5)\sqrt[3]{2}$ , and the 3-adic convergence radius is  $1/\sqrt{3}$ , thanks to  $|\xi|_3 = |3/128|_3 = 1/3$ , rather than the "generic"  $1/3\sqrt{3}$ , — to derive the explicit sub-Liouville inequality  $|\sqrt[3]{2} - p/q| > 10^{-6}q^{-2.995}$ . (Baker's analysis is synthesized by [Chu83b, Theorem 3.5], following which Chudnovsky sets forth to compute the exact denominators asymptotic to refine the crude  $4^n$  from  $\binom{2^n}{n}$ , and thus improve Baker's effective irrationality measure to 2.43; see also [Chu79].)
 
-For the general cubic (or higher) root  $\sqrt[r]{a/b}$ , this analysis stands no chance for a sub-Liouville effective irrationality measure (unless b is much bigger than a). But Thue [Thu77, § 9], in his groundbreaking paper Bemerkungen über gewisse Näherungsbrüche algebraischer Zahlen written in 1907, proved the ineffective irrationality measure  $1+r/2+\epsilon$  by — in effect — observing that one excellent rational
+For the general cubic (or higher) root  $\sqrt[r]{a/b}$ , this analysis stands no chance for a sub-Liouville effective irrationality measure (unless b is much bigger than a). But Thue [Thu77, § 9], in his groundbreaking paper Bemerkungen über gewisse Näherungsbrüche algebraischer Zahlen written in 1907, proved the ineffective irrationality measure  $1+r/2+\epsilon$  by — in effect — observing that one excellent rational approximant  $p/q \approx \sqrt[r]{a/b} \in \mathbf{Q}^{\times} \cap (0,1)$  yields the infinite set of fair rational approximants
 
-<span id="page-56-3"></span>approximant  $p/q \approx \sqrt[r]{a/b} \in \mathbf{Q}^{\times} \cap (0,1)$  yields the infinite set of fair rational approximants
+<span id="page-56-3"></span>
 
 $$\frac{pB_{n,n}\left(1 - aq^r/bp^r\right)}{qA_{n,n}\left(1 - aq^r/bp^r\right)} \approx \sqrt[r]{\frac{a}{b}},$$
 
@@ -1625,7 +1618,7 @@ Note that from our assumption γ ≥ γ0, the above sum is a finite sum with a u
 We now consider case [\(2\)](#page-61-3) of Lemma [5.0.1.](#page-61-1) The precise formulation of the first assertion is that for any ϵ > 0, there exist N = N(ϵ) and δ = δ(ϵ) such that for all n > N and all k < δn, we have Ln,k < ϵn. This is a consequence of (1). More precisely, for δ < 1/2 by definition, for all k < δn, we have
 
 $$L_{n,k} \le L_{n,\delta n} = \exp\left(\left(\sum_{h=1}^{\lfloor 1/\delta \rfloor - 1} \frac{1}{h}\right) \delta n + \frac{n}{\lfloor 1/\delta \rfloor} + o_{\delta}(n)\right)$$
-  
+
 $$\le \exp\left(\left(\delta(1 + \log(1/\delta)) + (1/\delta - 1)^{-1}\right) n + o_{\delta}(n)\right)$$
 
 Note that  $\lim_{\delta\to 0} \delta(1+\log(1/\delta)) + (1/\delta-1)^{-1} = 0$ ; we pick a  $\delta = \delta(\epsilon)$  with  $\delta(1+\log(1/\delta)) + (1/\delta-1)^{-1} < \epsilon/2$ . For this  $\delta$ , by (1), there exists  $N = N(\delta,\epsilon) = N(\epsilon)$  such that for n > N, the error term  $o_{\delta}(n) < (\epsilon/2)n$ . Then for all n > N and  $k < \delta n$ , we have  $L_{n,k} < \epsilon n$ .
@@ -1728,7 +1721,7 @@ $$\tau^{\flat}(\mathbf{b}) := \frac{1}{m^2} \sum_{i=1}^{m} (2i - 1)\sigma_i = \s
 and, with I m ξ (ξ) as in Definition [6.0.1,](#page-65-2)
 
 <span id="page-65-6"></span>
-$$\tau^{\sharp}(\mathbf{e}) := (2/m^2) \min_{\xi \in [0,m]} \left\{ \xi \sum_{i=1}^m e_i + \left( \max_{1 \le i \le m} e_i \right) I_{\xi}^m(\xi) \right\}.$$
+$$\tau^{\sharp}(\mathbf{e}) := (2/m^2) \min_{\xi \in [0,m]} \left\{ \xi \sum_{i=1}^{m} e_i + \left( \max_{1 \le i \le m} e_i \right) I_{\xi}^{m}(\xi) \right\}.$$
  (6.0.5)
 
 Define, finally,
@@ -1779,9 +1772,9 @@ Here, in  $g^*$ , we use the notation from (2.4.1) of the increasing rearrangeme
 $$n^{e_i}[1,\ldots,b_{i,1}\cdot n+c_{i,1}]\cdots[1,\ldots,b_{i,r}\cdot n+c_{i,r}],$$
  (6.0.13)
 
-for any fixed set of integers  $c_{i,j}$ . This follows upon applying the original statement of our theorem where all the nonzero  $b_{i,j}$  are changed to  $b_{i,j} + \varepsilon$ , for some sufficiently small positive number  $\varepsilon > 0$ . This subsumes the denominator type (6.0.13) for all but finitely many n, and any finite initial string of coefficients can be made to have
+for any fixed set of integers  $c_{i,j}$ . This follows upon applying the original statement of our theorem where all the nonzero  $b_{i,j}$  are changed to  $b_{i,j} + \varepsilon$ , for some sufficiently small positive number  $\varepsilon > 0$ . This subsumes the denominator type (6.0.13) for all but finitely many n, and any finite initial string of coefficients can be made to have any given denominator type by scaling. Then one takes the limit  $\varepsilon \to 0$ , after noting that the bounds always depend continuously on the  $b_{i,j}$ .
 
-<span id="page-67-4"></span>any given denominator type by scaling. Then one takes the limit  $\varepsilon \to 0$ , after noting that the bounds always depend continuously on the  $b_{i,j}$ .
+<span id="page-67-4"></span>
 
 As the special case l=0 of a single analytic map  $\varphi$ , we record the extension of the bound (2.5.5):
 
@@ -1816,7 +1809,7 @@ $$\mathbf{b} = (0, 1)^{t}, \qquad \mathbf{e} = (0, 0), \qquad \tau^{\flat}(\math
 
 and no improvement is made over § 2.5 in this example.
 
-In a moment, we will revisit and refine the Diophantine approximation framework of [CDT21, § 2.1]. In that framework on our running example, we have auxiliary functions (replicated to many variables) of the form  $P(x) + Q(x) \log(1-x)$ , where  $P,Q \in \mathbf{Z}[x]$  are polynomials of degrees less than D. By the discussion in § 3.3.7, the lowest order monomial  $\beta x^n$  of any such function is necessarily in degree  $n \leq 2D - 1$ , where the equality is attained uniquely by the Hermite-Padé approximants which are essentially given by Legendre polynomials. Our proof scheme combines an analytic upper bound on the coefficient  $\beta \in \mathbf{Q}^{\times}$  with the arithmetic lower bound  $|\beta| > 1/\text{den}(\beta)$  by the reciprocal of the denominator of the nonzero rational number  $\beta$ . We can directly see why in this case the finer denominators of  $\log(1-x) = -\sum_{k=1}^{\infty} x^k/k$  do not give any extra help in the arithmetic lower bound  $|\beta| \geq 1/\text{den}(\beta)$ . The denominator of the  $x^n$  coefficient  $\beta \in \mathbf{Q}$  is estimated by the lowest common multiple of all integers from the interval  $[n-D, n] \supset [n/2, n]$ . As  $[n/2,\ldots,n]=[1,\ldots,n]$  (for every integer  $k\in[1,n]$  has a unique 2-power multiple fitting into (n/2, n], this in the situation is equal to the lowest common multiple  $[1, \ldots, n]$  of the full initial string of integers: the estimate that we get from using  $[1, \ldots, k]$  instead of k as the coefficients denominators in the function  $f(x) = \log(1-x)$ . We also see that the finer denominators are expected to make a difference once we have at least  $m \geq 3$  functions, as already  $[2n/3, \ldots, n]$  is substantially smaller than  $[1, \ldots, n]$ . (See also Basic Remark 5.0.2.)
+In a moment, we will revisit and refine the Diophantine approximation framework of [CDT21, § 2.1]. In that framework on our running example, we have auxiliary functions (replicated to many variables) of the form  $P(x) + Q(x) \log(1-x)$ , where  $P,Q \in \mathbf{Z}[x]$  are polynomials of degrees less than D. By the discussion in § 3.3.7, the lowest order monomial  $\beta x^n$  of any such function is necessarily in degree  $n \leq 2D - 1$ , where the equality is attained uniquely by the Hermite-Padé approximants which are essentially given by Legendre polynomials. Our proof scheme combines an analytic upper bound on the coefficient  $\beta \in \mathbf{Q}^{\times}$  with the arithmetic lower bound  $|\beta| > 1/\text{den}(\beta)$  by the reciprocal of the denominator of the nonzero rational number  $\beta$ . We can directly see why in this case the finer denominators of  $\log(1-x) = -\sum_{k=1}^{\infty} x^k/k$  do not give any extra help in the arithmetic lower bound  $|\beta| \geq 1/\text{den}(\beta)$ . The denominator of the  $x^n$  coefficient  $\beta \in \mathbf{Q}$  is estimated by the lowest common multiple of all integers from the interval  $[n-D,n] \supset [n/2,n]$ . As  $[n/2,\ldots,n]=[1,\ldots,n]$  (for every integer  $k\in[1,n]$  has a unique 2-power multiple fitting into (n/2, n], this in the situation is equal to the lowest common multiple  $[1, \ldots, n]$  of the full initial string of integers: the estimate that we get from using  $[1, \ldots, k]$  instead of k as the coefficients denominators in the function  $f(x) = \log(1-x)$ . We also see that the finer denominators are expected to make a difference once we have at least  $m \geq 3$  functions, as already  $[2n/3,\ldots,n]$  is substantially smaller than  $[1, \ldots, n]$ . (See also Basic Remark 5.0.2.)
 
 **Remark 6.0.18.** Using a refined pair  $\mathbf{b} \in M_{m \times r}(\mathbf{N})$  with an  $\mathbf{e} \in \mathbf{N}^m$  instead of a crude concatenation with  $\mathbf{e} \leadsto \mathbf{0}$  may not always give an improvement in the estimate of Theorem 6.0.2. Consider the case m=3 with the situation with the proof of Theorem 2.7.2, but with the finer types
 
@@ -2039,9 +2032,9 @@ In the Siegel lemma, this gives a Dirichlet exponent
 $$\frac{M}{N-M} < \frac{1}{\frac{1}{2} \cdot \left(\frac{m-\delta/2}{m-\delta}\right)^d - 1} = o_{d\to\infty}(1).$$
 (6.3.4)
 
-For the height of our linear system, a simple estimate based on the prime number theorem shows that the system can be expressed into the form  $\mathbf{A} \cdot \mathbf{y} = 0$ , to be solved nontrivially for an integer vector  $\mathbf{y} \in \mathbf{Z}^N$  of a small height, with some  $M \times N$  integer matrix  $\mathbf{A} \in \mathbf{M}_{M \times N}(\mathbf{Z})$  whose entries are bounded in absolute value by  $C_0(A, B, \sigma, \rho)^{\alpha}$ . Here,  $C_0(A, B, \sigma, \rho)$  is a simple computable function, immaterial to us, in the parameters  $A, B, \sigma, \rho$  that we assume for the form (6.2.7)
+For the height of our linear system, a simple estimate based on the prime number theorem shows that the system can be expressed into the form  $\mathbf{A} \cdot \mathbf{y} = 0$ , to be solved nontrivially for an integer vector  $\mathbf{y} \in \mathbf{Z}^N$  of a small height, with some  $M \times N$  integer matrix  $\mathbf{A} \in \mathbf{M}_{M \times N}(\mathbf{Z})$  whose entries are bounded in absolute value by  $C_0(A, B, \sigma, \rho)^{\alpha}$ . Here,  $C_0(A, B, \sigma, \rho)$  is a simple computable function, immaterial to us, in the parameters  $A, B, \sigma, \rho$  that we assume for the form (6.2.7) of the functions  $f_i(x)$  (archimedeanly convergent on  $|x| < \rho$ ). At this point (6.3.4) and [BG06, Lemma 2.9.1] prove that, once  $d \gg_{\epsilon,\delta} 1$  and then  $D \gg_d 1$ , there exists a nonzero formal function  $F(\mathbf{x}) \in \mathbf{Q}[\![\mathbf{x}]\!] \setminus \{0\}$  of the form (6.3.2), in which all coefficients  $c_{\mathbf{i},\mathbf{j}} \in \mathbf{Z}$  on the left-hand side are rational integers smaller than  $e^{\epsilon dD}$  in absolute value, and having on the right-hand side the vanishing of all  $\beta_{\mathbf{n}} = 0$  with  $\mathbf{n} \notin (m+\delta)D \cdot P_{\epsilon}^d$ , as well as for all  $\mathbf{n} \notin [0, (m-\delta)D]^d$ .
 
-<span id="page-75-1"></span>of the functions  $f_i(x)$  (archimedeanly convergent on  $|x| < \rho$ ). At this point (6.3.4) and [BG06, Lemma 2.9.1] prove that, once  $d \gg_{\epsilon,\delta} 1$  and then  $D \gg_d 1$ , there exists a nonzero formal function  $F(\mathbf{x}) \in \mathbf{Q}[\![\mathbf{x}]\!] \setminus \{0\}$  of the form (6.3.2), in which all coefficients  $c_{\mathbf{i},\mathbf{j}} \in \mathbf{Z}$  on the left-hand side are rational integers smaller than  $e^{\epsilon dD}$  in absolute value, and having on the right-hand side the vanishing of all  $\beta_{\mathbf{n}} = 0$  with  $\mathbf{n} \notin (m+\delta)D \cdot P_{\epsilon}^d$ , as well as for all  $\mathbf{n} \notin [0, (m-\delta)D]^d$ .
+<span id="page-75-1"></span>
 
 The desired property  $(\star)$  (see Equation 6.2.9) now follows by Lemma 3.2.14, applied with  $\varepsilon := \delta/2$ , after noting our assumption that  $f_1, \ldots, f_m$  are holonomic functions.
 
@@ -2059,7 +2052,7 @@ $$G(\mathbf{z}) := h(z_1) \cdots h(z_d) \cdot (\Phi^* F)(\mathbf{z}) \in \mathca
 <span id="page-76-6"></span>holomorphic on some neighborhood of the closed unit polydisc. By construction, the  $\mathbf{z}^{\mathbf{n}}$  coefficient of  $G(\mathbf{z})$  equals<sup>21</sup>
 
 <span id="page-76-2"></span>
-$$[\mathbf{z}^{\mathbf{n}}] \{ G(\mathbf{z}) \} = \beta \cdot \exp \left( \sum_{k=0}^{l} \left( \sum_{\frac{d\gamma_k}{m} \le j < \frac{d\gamma_{k+1}}{m}}^{\prime} n_j \right) \log \varphi_k^{\prime}(0) \right), \tag{6.4.2}$$
+$$[\mathbf{z}^{\mathbf{n}}] \{G(\mathbf{z})\} = \beta \cdot \exp\left(\sum_{k=0}^{l} \left(\sum_{\frac{d\gamma_k}{m} \le j < \frac{d\gamma_{k+1}}{m}}^{\prime} n_j\right) \log \varphi_k^{\prime}(0)\right), \tag{6.4.2}$$
 
 where the dash in the inner summation is to remind us that for k = l the term j = d is supposed to also be included into the sum. By Lemma 6.2.11, the inner sum over j satisfies
 
@@ -2193,8 +2186,7 @@ $$\sum_{j=1}^{d} 2t_{j} \cdot \log |\Phi_{j}(z_{j})| \leq \sum_{j=1}^{d} (2j/d) 
 Therefore (6.5.14) and (6.5.19) imply the following upper estimate:
 
 $$\sup_{\mathbf{z} \in T_{\boldsymbol{\gamma}, \epsilon}^{d}} \left\{ \log |F(\Phi(\mathbf{z}))| \right\} \le \frac{1}{d} \left( \sum_{j=1}^{d} 2(j/d) \cdot g_{\boldsymbol{\varphi}, \boldsymbol{\gamma}}^{*}(j/d) \right) \frac{\alpha}{m} + O(\epsilon \alpha) + O\left(\frac{\alpha}{d}\right) + o(\alpha).$$
-
-$$(6.5.20)$$
+(6.5.20)
 
 <span id="page-79-0"></span><sup>&</sup>lt;sup>23</sup>Or rather, nondecreasing.
 
@@ -2291,7 +2283,7 @@ In other words, as π ∈ Skm ranges through all permutations of {1, . . . , km}
 
 Proof. The condition [\(6.6.8\)](#page-82-2) simplifies the requisite product [\(6.6.9\)](#page-82-1) to
 
-$$\prod_{i=u+1}^{m} \prod_{s=1}^{k} [1, \dots, c \cdot n \left( \pi \left( (i-1)k + s \right) \right)]. \tag{6.6.10}$$
+$$\prod_{i=u+1}^{m} \prod_{s=1}^{k} \left[ 1, \dots, c \cdot n \left( \pi \left( (i-1)k + s \right) \right) \right]. \tag{6.6.10}$$
 
 The lowest common multiple [1, . . . , N] of the first N positive integers has p-adic valuation equal to log N log p , and so the quantity in [\(6.6.9\)](#page-82-1) under maximization is exactly equal to
 
@@ -2299,9 +2291,7 @@ The lowest common multiple [1, . . . , N] of the first N positive integers has p
 $$\sum_{i=u+1}^{m} \sum_{s=1}^{k} \left\lfloor \frac{\log c}{\log p} + \frac{\log n \left( \pi \left( (i-1)k + s \right) \right)}{\log p} \right\rfloor.$$
  (6.6.11)
 
-From the km positive integers {n(1), . . . , n(km)}, we have to pick k(m − u) with pairwise distinct indices to maximize the sum [\(6.6.11\)](#page-82-3). Clearly this is maximized
-
-by picking the k(m-u) largest available numbers  $n(\bullet)$ , so in particular our monotonicity assumption on  $n(\bullet)$  gives that (6.6.11) is maximized by the identity permutation  $\pi = \mathrm{id}$ , with maximum
+From the km positive integers {n(1), . . . , n(km)}, we have to pick k(m − u) with pairwise distinct indices to maximize the sum [\(6.6.11\)](#page-82-3). Clearly this is maximized by picking the k(m-u) largest available numbers  $n(\bullet)$ , so in particular our monotonicity assumption on  $n(\bullet)$  gives that (6.6.11) is maximized by the identity permutation  $\pi = \mathrm{id}$ , with maximum
 
 $$\sum_{j=ku+1}^{km} \left\lfloor \frac{\log c}{\log p} + \frac{\log n(j)}{\log p} \right\rfloor.$$
 
@@ -2329,9 +2319,9 @@ recalling our definition (6.2.10) of the vanishing order parameter  $\alpha = md
 
 <span id="page-83-1"></span>Remark 6.6.15. Unlike for the archimedean growth estimate in § 6.5.15, our computation here ignored the uniform distribution constraint  $\mathbf{k} \in D \cdot P_{\epsilon}^d$  inside the trivial estimate  $\mathbf{k} \in [0, D]^d$ . This was how the growth rate  $\tau^{\flat}$  was defined, not to take account of the distribution of the exponents  $\mathbf{k}$  of the auxiliary polynomials; for this definition, it is an exact computation. In contrast, it was crucial for the horizontal integration idea to exploit the uniformly distributed components of the  $\prec$ -leading  $\mathbf{x} = \mathbf{0}$  exponent  $\mathbf{n} \in (m + \delta)D \cdot P_{\epsilon}^d$ .
 
-In principle (or in practice), upon calculating a denominator rate still more involved than the term  $\mathrm{Den}_N(\mathbf{b},\epsilon,d,\varepsilon)$  in Theorem 8.0.1, one could formulate a version of Theorem 6.0.2 in which  $\tau(\mathbf{b};\mathbf{e})$  is formally refined to a complicated limiting formula that does also takes account of the uniform components restriction on the exponent vectors  $\mathbf{k} \in [0,D]^d$  in the make-up of the auxiliary function (6.2.8); and where denominator shapes still finer than our template form (7.0.1) could be
+In principle (or in practice), upon calculating a denominator rate still more involved than the term  $\mathrm{Den}_N(\mathbf{b},\epsilon,d,\varepsilon)$  in Theorem 8.0.1, one could formulate a version of Theorem 6.0.2 in which  $\tau(\mathbf{b};\mathbf{e})$  is formally refined to a complicated limiting formula that does also takes account of the uniform components restriction on the exponent vectors  $\mathbf{k} \in [0,D]^d$  in the make-up of the auxiliary function (6.2.8); and where denominator shapes still finer than our template form (7.0.1) could be considered. The denominators in Remark [10.2.3,](#page-155-2) and similar forms involving products of binomial coefficients or products of primes from restricted intervals, are the typical example to have in mind for prospective applications; for deeper studies and more complicated examples, cf. [\[Vio04,](#page-216-20) [RV96,](#page-215-16) [Sor16,](#page-216-7) [Zud14,](#page-217-5) [DZ14\]](#page-212-17). In the situation of our application to our main Theorem [A,](#page-2-2) we did not succeed in making any (non-negligible) use of the uniformly distributed k for handling the more restricted denominator types of Remark [10.2.3.](#page-155-2) △
 
-<span id="page-84-3"></span>considered. The denominators in Remark [10.2.3,](#page-155-2) and similar forms involving products of binomial coefficients or products of primes from restricted intervals, are the typical example to have in mind for prospective applications; for deeper studies and more complicated examples, cf. [\[Vio04,](#page-216-20) [RV96,](#page-215-16) [Sor16,](#page-216-7) [Zud14,](#page-217-5) [DZ14\]](#page-212-17). In the situation of our application to our main Theorem [A,](#page-2-2) we did not succeed in making any (non-negligible) use of the uniformly distributed k for handling the more restricted denominator types of Remark [10.2.3.](#page-155-2) △
+<span id="page-84-3"></span>
 
 <span id="page-84-2"></span>6.6.16. The τ #(e) piece. To estimate the denominator surplus from the extra integration denominators n e , we will separately (as an upper bound) multiply the principal denominators cap [\(6.6.12\)](#page-83-0) by the lowest common denominator of all the possible x <sup>n</sup> coefficients β ∈ Q<sup>×</sup> of all possible products
 
@@ -2369,7 +2359,7 @@ It is clear then that, up to an exp(od→∞,ϵ→0(α)) factor, the lowest comm
 
 $$\frac{[1,\ldots,\xi D]^{\infty}}{(n_1-k_1)^{\max_i(e_i)}\cdots(n_d-k_d)^{\max_i(e_i)}}, \quad \mathbf{n}\in(m+\delta)D\cdot P_{\epsilon}^d, \quad \mathbf{k}\in D\cdot P_{\epsilon}^d$$
 
-and that, again up to an exp(od→∞,ϵ→0(α)) factor, this is a divisor[24](#page-85-0) of
+and that, again up to an exp(od→∞,ϵ→0(α)) factor, this is a divisor[^24] of
 
 <span id="page-85-1"></span>
 $$\prod_{j=1}^{d} \prod_{\substack{\text{primes } p > \xi D: \\ p \text{ divides some} \\ \text{positive integer in} \\ [mD(j/d) - D, mD(j/d)]}} p^{\max_{i}(e_{i})}.$$
@@ -2403,8 +2393,6 @@ $$\exp\left((2\alpha/m^2)\cdot\left(\xi\sum_{i=1}^m e_i + \left(\max_{1\leq i\le
 on the addition to the denominator from the n e factors in [\(6.0.9\)](#page-66-2) in any leading order coefficient of our auxiliary function F(x) in Lemma [6.2.6.](#page-72-0)
 
 Our definition of the rate exp α · τ ♯ (e) + o(α) is as the minimum of the total added denominators estimate [\(6.6.21\)](#page-85-2) over the parameter ξ ∈ [0, m].
-
-<span id="page-85-0"></span><sup>24</sup>Even upon including all k ∈ [0, D] <sup>d</sup>, that is once again ignoring the k ∈ P d ϵ constraint.
 
 <span id="page-86-0"></span>6.7. **Proof of Theorem 6.0.2.** We combine the upper bound (6.5.27) on the leading  $\mathbf{x}^{\mathbf{n}}$  coefficient  $\beta \in \mathbf{Q}^{\times}$  with the added up upper estimates that we computed in § 6.6.2 and § 6.6.16 on the denominator  $\operatorname{den}(\beta) \in \mathbf{N}_{>0}$  of that coefficient. The latter give:
 
@@ -2615,7 +2603,7 @@ $$\chi_0 \le \chi_1 := \frac{T(\varphi; r, \lambda, \mu) - \Gamma(\log R; r, \la
 Then
 
 <span id="page-92-4"></span>
-$$m \leq \frac{2T_{r,\lambda,\mu}(\varphi) - \frac{2}{m} \left(\frac{1}{2} \chi_1^2 \log \frac{|\varphi'(0)|}{R} + \chi_0 \Gamma(\log R; r, \lambda, \mu) - \chi_0^2 (\log R - \mu) \left(\frac{1}{2} - \frac{1}{r(r+1)}\right)\right)}{\log |\varphi'(0)| - \tau(\mathbf{b}; \mathbf{e})}.$$
+$$m \leq \frac{2T_{r,\lambda,\mu}(\varphi) - \frac{2}{m} \left(\frac{1}{2}\chi_1^2 \log \frac{|\varphi'(0)|}{R} + \chi_0 \Gamma(\log R; r, \lambda, \mu) - \chi_0^2 (\log R - \mu) \left(\frac{1}{2} - \frac{1}{r(r+1)}\right)\right)}{\log |\varphi'(0)| - \tau(\mathbf{b}; \mathbf{e})}.$$
 
 $$(7.1.14)$$
 
@@ -2778,7 +2766,7 @@ over  $\mathbb{Z}$ , where  $x \mapsto \varphi$  defines an isomorphism  $\mathb
 
 <span id="page-97-1"></span>7.3.3. Direct images and arithmetic Hilbert–Samuel. Fix a smooth probability measure  $\nu$  on  $\mathbf{P}^1(\mathbf{C})$ , for instance the Fubini–Study form  $\omega_{\mathrm{FS}} = \frac{\sqrt{-1}}{2\pi} \frac{dz \wedge d\bar{z}}{(1+|z|^2)^2}$ ; the choice of  $\nu$  is immaterial to the proof. As in [BC22, § 6], the Hermitian metric on  $\overline{\mathcal{L}}$  combines with fiberwise integration over the manifold  $\mathcal{X}(\mathbf{C})$  to define a Euclidean lattice structure on the **Z**-module  $\Gamma(\mathcal{X}, \mathcal{L}^{\otimes D})$ . Explicitly, we norm  $s \in \Gamma(\mathcal{X}, \mathcal{L}^{\otimes D})$  by
 
-$$\|s\| := \sqrt{\int_{\mathcal{X}(\mathbf{C})} \|s\|_{\mathcal{L}}^2 \nu}.$$
+$$||s|| := \sqrt{\int_{\mathcal{X}(\mathbf{C})} ||s||_{\mathcal{L}}^2 \nu}.$$
 
 Following [BC22, § 6.1.2.2], we denote by  $\Gamma_{L^2}\left(\mathcal{X},\nu;\overline{\mathcal{L}}^{\otimes D}\right)$  this Euclidean lattice. Up to the integration metric weight  $\nu$ , in a  $D\to\infty$  asymptotic sense, this is essentially the zeroth direct image of  $\overline{\mathcal{L}}=\overline{\mathcal{O}}(1)_{\varphi}$  under the structure morphism  $\widetilde{\mathcal{V}}(\varphi)\to\operatorname{Spec}\mathbf{Z}$ . As in [BC22, §8, Theorem 8.2.5], we can express the arithmetic Hilbert–Samuel formula on the arithmetic surface  $\mathcal{X}=\mathbf{P}^1_{\mathbf{Z}}$  into the form
 
@@ -3017,9 +3005,7 @@ This gives the desired inequality with r=1 since o(n+D)=o(D) by Theorem 3.2.13 a
 
 And so we start from the meromorphy  $\varphi^* f_i \in \mathcal{M}(\overline{\mathbf{D}})$  of all pullbacks. Choose and fix a holomorphic function  $h \in \mathcal{O}(\overline{\mathbf{D}})$  such that h(0) = 1 and all  $h \cdot \varphi^* f_i \in \mathcal{O}(\overline{\mathbf{D}})$  are holomorphic. We follow the notation  $h_r(z) := h(rz)$  for  $r \in (0, 1]$  and  $z \in \overline{\mathbf{D}}$ . Then, for any  $s = \sum_{i=1}^m f_i Q_i = c_n x^n + \dots$  as above,  $z^{-n} h_r(z) \cdot \varphi_r^* (s(x) \cdot x^D) \in \mathcal{O}(\overline{\mathbf{D}})$  is a holomorphic function whose z = 0 value equals  $c_n \varphi'_r(0)^n \neq 0$ . Therefore  $\log |z^{-n} h_r(z) \cdot \varphi_r^* (s(x) \cdot x^D)|$  is a subharmonic function on  $\overline{\mathbf{D}}$ .
 
-We modify the computation in [Bos20, §10.5.5]. Instead of using  $\varphi$  as in *loc. cit.*, we apply the Poisson–Jensen formula — or the subharmonic property — to
-
-this subharmonic function  $\log |z^{-n}h_r\varphi_r^*(s(x)\cdot x^D)|$ . This gets us the upper bound
+We modify the computation in [Bos20, §10.5.5]. Instead of using  $\varphi$  as in *loc. cit.*, we apply the Poisson–Jensen formula — or the subharmonic property — to this subharmonic function  $\log |z^{-n}h_r\varphi_r^*(s(x)\cdot x^D)|$ . This gets us the upper bound
 
 <span id="page-105-1"></span>
 $$\log |c_n| \le -n \log |\varphi_r'(0)| + \int_{\mathbf{T}} \log |h_r \varphi_r^*(s(x) \cdot x^D)| \, \mu_{\text{Haar}}$$
@@ -3338,7 +3324,7 @@ $$\chi_1 = 1.0522\dots, \quad \chi_0 = 0.57035\dots,$$
 
 meeting the special assumptions that we made in Theorem 7.1.13, and supplying the holonomy bound  $m \leq 13.8527... < 14$ . The contradiction supplies a proof of Theorem A (see § 13), with a better numeric than when we use Theorem 7.0.1 alone like in § A.5, prior to the convexity enhancement by Theorem 7.1.10.
 
-If we only work with 9 functions as in Remark A.5.2, with the same parameters above replacing m = 9,  $\tau(\mathbf{b}';0) = 2 \cdot \frac{157}{81}$ , we have the bound in Theorem 7.1.13 is 9.5234... < 10, but not enough to draw a contradiction to deduce Theorem A.
+If we only work with 9 functions as in Remark A.5.2, with the same parameters above replacing  $m=9, \tau(\mathbf{b}';0)=2\cdot\frac{157}{81}$ , we have the bound in Theorem 7.1.13 is 9.5234...<10, but not enough to draw a contradiction to deduce Theorem A.
 
 <span id="page-112-0"></span>7.6. A further improvement. The setup is similar to Theorem 7.1.6: fix a set of subradii  $1 = r_l > r_{l-1} > \cdots > r_0 > 0$ . The following is the counterpart — and ultimate sharpening — of the archimedean term in the refined bound from § 6. In place of using the Hermitian line bundle  $\overline{\mathcal{L}} = (\iota, \varphi)_*([0], \log^+ |z|^{-1})$ , we introduce weights  $s_0, \ldots, s_l \in [0, 1]$  with total mass  $\sum_{h=0}^l s_h = 1$ , and use the s-weighted average of the Hermitian line bundles defined by the restricted maps  $\varphi(r_k z)$ :
 
@@ -3353,7 +3339,7 @@ As in § [7.4,](#page-104-0) for 1 ≤ k ≤ l, set
 $$\beta_k := \frac{\overline{\mathcal{L}}' \cdot \overline{\mathcal{L}}_{r_k} - \overline{\mathcal{L}}' \cdot \overline{\mathcal{L}}_{r_{k-1}}}{\log r_k - \log r_{k-1}} = \frac{\sum_{h=0}^l s_h(\overline{\mathcal{L}}_{r_h} \cdot \overline{\mathcal{L}}_{r_k} - \overline{\mathcal{L}}_{r_h} \cdot \overline{\mathcal{L}}_{r_{k-1}})}{\log r_k - \log r_{k-1}}.$$
  (7.6.1)
 
-We note that by the same argument[30](#page-113-0) as in Lemma [7.4.5](#page-106-0) we have
+We note that by the same argument[^30] as in Lemma [7.4.5](#page-106-0) we have
 
 $$\overline{\mathcal{L}}_{r_h} \cdot \overline{\mathcal{L}}_{r_k} = \int_{\mathbf{T}^2} \log |\varphi(r_h z) - \varphi(r_k w)| \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w).$$
 
@@ -3374,8 +3360,6 @@ $$+ \sum_{k=0}^{l} (\beta_{k+1} - \beta_k) \overline{\mathcal{L}}' \cdot \overli
 We have the same estimate on hfin(ψ (n) <sup>D</sup> ) as in [\(7.3.15\)](#page-101-0). Finally,
 
 $$\widehat{\operatorname{deg}}\,\overline{E}_D = \left(\frac{m}{2}(\overline{\mathcal{L}}'.\overline{\mathcal{L}}') + \sum_{h=1}^r u_h y_h - \xi\Big(\sum_{i=1}^m e_i\Big)\right) D^2 + o(D^2).$$
-
-<span id="page-113-0"></span><sup>30</sup>These are actually the same statement upon changing φ(z) to φ(rkz) and r to rh/rk, if h ≤ k.
 
 Hence, by the slopes inequality (7.2.14) as before, we get  $m^2 (\log |\varphi'(0)| - \tau(\mathbf{b}; \mathbf{e}))$ 
 
@@ -3561,9 +3545,7 @@ For  $n/D \in [\alpha_k, \alpha_{k+1}] \cap [u_h, u_{h+1}]$  (here h does not ne
 <span id="page-118-1"></span>
 $$\overline{h}(\psi_D^{(n)}) = -n\log|\varphi'(0)| - n\log r_k + D(\overline{\mathcal{L}} \cdot \overline{\mathcal{L}}_r) + n\sum_{j=1}^h b_j + D\sum_{j=h+1}^r u_j b_j, \quad (7.7.8)$$
 
-which, if viewed as a piecewise linear function in s = n/D, is continuous on  $s \in [0, \infty)$ . The local minima can only occur at points of the form  $s = \alpha_k$ , or over a
-
-line segment of slope 0. But for  $n/D \ge m$  we use as archimedean height evaluation bound
+which, if viewed as a piecewise linear function in s = n/D, is continuous on  $s \in [0, \infty)$ . The local minima can only occur at points of the form  $s = \alpha_k$ , or over a line segment of slope 0. But for  $n/D \ge m$  we use as archimedean height evaluation bound
 
 $$\overline{h}(\psi_D^{(n)}) = -n\log|\varphi'(0)| + D(\overline{\mathcal{L}} \cdot \overline{\mathcal{L}}) + n\sigma_m,$$
 
@@ -3663,7 +3645,7 @@ This section combines the measure concentration input of § [6](#page-65-0) with
 
 The theoretical improvement from adding high-dimensional methods to the Bost– Charles calculus is, as far as we were able to tell in the framework of § [2,](#page-10-0) reflected only in the denominator term τ (b; e). It is inevitable to ask which of the growth integrals in § [6](#page-65-0) versus § [7](#page-88-0) is the smaller. In § [8.1,](#page-123-0) we present a proof by Fedor Nazarov that the Bost–Charles integral is strictly better than the rearrangement integral. This, in particular, implies that Theorem [7.6.4](#page-114-0) is more precise than Theorem [6.0.2,](#page-65-1) granting our heuristic Remark [7.6.7,](#page-115-0) and at least as far as the stated denominator is concerned in the latter theorem. (Remark [6.6.15](#page-83-1) indicates that the multidimensional proof in § [6](#page-65-0) can go further than § [7](#page-88-0) in the general denominator aspect, and at least as far as our choice of treatment in the present section § [8.](#page-121-0)) Remark [8.1.17](#page-127-1) further down in this section suggests that the difference in the archimedean growth terms is usually very small, implying that little is to be lost from working with the rearrangement integrals. For purposes of sampling and testing the holonomy bounds with different maps φ, the latter integrals have the practical advantage to allow for faster and more reliable numerical computations.
 
-We now proceed to formulating our unifying theorem. The following sums up the sharpest[32](#page-121-2) of all the holonomy bounds we prove in this paper.
+We now proceed to formulating our unifying theorem. The following sums up the sharpest[^32] of all the holonomy bounds we prove in this paper.
 
 <span id="page-121-1"></span>Theorem 8.0.1. We relax all assumptions on the denominators in Theorem [6.0.2,](#page-65-1) and allow for an arbitrary denominators matrix b ∈ Mm×<sup>r</sup> (R<sup>≥</sup>0) with nonnegative coefficients. Define
 
@@ -3677,8 +3659,6 @@ $$(8.0.2)$$
 where (j, h) runs through {1, . . . , d} × {1, . . . , r}, the set V d <sup>m</sup>(ϵ) ⊂ {1, . . . , m} d is defined as
 
 $$V_m^d(\epsilon) := \{ \mathbf{i} \in \{1, \dots, m\}^d : \forall i_0 \in \{1, \dots, m\}, \\ d/m - \epsilon d < \#\{1 \le j \le d \mid i_j = i_0\} < d/m + \epsilon d \},$$
-
-<span id="page-121-2"></span><sup>32</sup>Possibly up to considering other φ in addition to φr, as in Theorems [6.0.2](#page-65-1) or [7.1.13.](#page-92-0) Such variations are straightforward to incorporate as well, but we refrain from doing this here.
 
 and  $P_{\varepsilon}^{d}(N) \subset [0, N]^{d} \cap \mathbf{Z}^{d}$  denotes the subset of those **n** for which the normalized  $([0, 1), \mu_{\text{Lebesgue}})$  discrepancy of  $\{n_{i}/N\}_{i=1}^{d}$  is  $\leq \varepsilon$ .
 
@@ -3746,9 +3726,9 @@ $$= \iint_{\mathbf{T}^2} \log \frac{1}{|1 - zw^{-1}|} \nu(z) \nu(w) = \sum_{n \i
 
 where manifestly the equality holds if and only if the Fourier transform  $\widehat{\nu}$  is a scalar multiple of the Dirac mass at  $0 \in \widehat{\mathbf{T}} = \mathbf{Z}$ , and that in turn is the case if and only if  $\nu$  is a scalar multiple of the Haar measure  $\mu_{\text{Haar}}$ . This reflects the basic potential theory on the circle.
 
-On the circle |z|=R of arbitrary radius, the left-hand side of (8.1.3) scales by the additive summand  $(\log R) \left(\int \nu\right)^2$ , and so whereas for R>1 the inequality (8.1.3) is false for arbitrary measures  $\nu$  supported by that circle, it continues to be in place for the measures that are balanced in the sense that  $\int \nu = \nu(\mathbf{C}) = 0$ . As the
+On the circle |z|=R of arbitrary radius, the left-hand side of (8.1.3) scales by the additive summand  $(\log R) \left(\int \nu\right)^2$ , and so whereas for R>1 the inequality (8.1.3) is false for arbitrary measures  $\nu$  supported by that circle, it continues to be in place for the measures that are balanced in the sense that  $\int \nu = \nu(\mathbf{C}) = 0$ . As the logarithmic kernel is also invariant under additive translations, the latter remark continues to hold for balanced measures carried by any circle in  $\mathbf{C}$ .
 
-<span id="page-124-1"></span>logarithmic kernel is also invariant under additive translations, the latter remark continues to hold for balanced measures carried by any circle in  $\mathbf{C}$ .
+<span id="page-124-1"></span>
 
 As we review next, the positivity of the energy integral is a completely general fact about balanced measures on  $\mathbb{C}$ .
 
@@ -3810,8 +3790,7 @@ for any  $a \in \mathbf{T}$ , and with equality holding if and only if  $\nu_a =
 
 <span id="page-126-1"></span>**Proposition 8.1.13** (Nazarov). For any continuous function  $\varphi : \mathbf{T} \to \mathbf{C}$ ,
 
-$$\iint_{\mathbf{T}^2} \log |\varphi(z) - \varphi(w)| \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w) \le \iint_{\mathbf{T}^2} \log \max \left( |\varphi(z)|, |\varphi(w)| \right) \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w)$$
-
+$$\iint_{\mathbf{T}^2} \log |\varphi(z) - \varphi(w)| \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w) \leq \iint_{\mathbf{T}^2} \log \max \left( |\varphi(z)|, |\varphi(w)| \right) \, \mu_{\text{Haar}}(z) \mu_{\text{Haar}}(w)$$
 $$= \int_0^1 2t \cdot (\log |\varphi(e^{2\pi i t})|)^* \, dt,$$
 
 where  $g^*$  denotes the increasing rearrangement (2.4.1) of a continuous function  $(0,1) \to \mathbf{R}$ . Furthermore, equality holds if and only if  $\varphi(z) = cz^m$  for some  $c \in \mathbf{C}$  and  $m \in \mathbf{Z}$ .
@@ -3909,9 +3888,9 @@ $$\widehat{\operatorname{deg}} \, \Gamma_{L^{2}} \left( \mathcal{X}, \nu; \overl
 \widehat{\operatorname{deg}} \, \overline{E}_{D} = \frac{d \# V_{m}^{d}(\epsilon)}{2} \left( \overline{\mathcal{O}(1)} \cdot \overline{\mathcal{O}(1)} \right) D^{d+1} + o(D^{d+1}).$$
 (8.2.6)
 
-*Proof.* As Euclidean lattices,  $\Gamma(\mathcal{X}, \overline{\mathcal{L}}^{\otimes D}) \cong \bigotimes_{j=1}^{d} \Gamma\left(\mathbf{P}_{\mathbf{Z}}^{1}, \overline{\mathcal{O}(1)}^{\otimes D}\right)$ , where the norm on each factor  $\Gamma\left(\mathbf{P}_{\mathbf{Z}}^{1}, \overline{\mathcal{O}(1)}^{\otimes D}\right)$  is the  $L^{2}$ -norm using the Hermitian line bundle
+*Proof.* As Euclidean lattices,  $\Gamma(\mathcal{X}, \overline{\mathcal{L}}^{\otimes D}) \cong \bigotimes_{j=1}^{d} \Gamma\left(\mathbf{P}_{\mathbf{Z}}^{1}, \overline{\mathcal{O}(1)}^{\otimes D}\right)$ , where the norm on each factor  $\Gamma\left(\mathbf{P}_{\mathbf{Z}}^{1}, \overline{\mathcal{O}(1)}^{\otimes D}\right)$  is the  $L^{2}$ -norm using the Hermitian line bundle $\overline{\mathcal{O}(1)}$  and the Fubini–Study form  $\omega_{\text{FS}}$  on  $\mathbf{P}^1(\mathbf{C})$ . Therefore, by Lemma 7.2.7, we have
 
-<span id="page-130-0"></span> $\overline{\mathcal{O}(1)}$  and the Fubini-Study form  $\omega_{\text{FS}}$  on  $\mathbf{P}^1(\mathbf{C})$ . Therefore, by Lemma 7.2.7, we have
+<span id="page-130-0"></span>
 
 $$\widehat{\operatorname{deg}}\,\Gamma\left(\mathcal{X},\overline{\mathcal{L}}^{\otimes D}\right) = d(D+1)^{d-1}\widehat{\operatorname{deg}}\,\Gamma\left(\mathbf{P}_{\mathbf{Z}}^{1},\overline{\mathcal{O}(1)}^{\otimes D}\right).$$
 
@@ -3970,7 +3949,7 @@ $$J_n(F)(t_1,\ldots,t_d) := \sum_{|\mathbf{n}|=n} a_{\mathbf{n}} \mathbf{t}^{\ma
 - <span id="page-132-1"></span>(1) For the estimate of  $h_v$  at an archimedean place v, using the product structure of  $\overline{\mathbf{D}}^d \to \mathcal{X}(\mathbf{C})$ , we have an easy "variable by variable" subharmonic estimate similar to [CDT21, Lemma 2.4.1]. This obviates the blowing-up method in [Bos01, §4.3.2], which gives an upper bound on the Mahler measure of the leading order jet polynomial  $J_n(F) \in \mathbf{Q}[\mathbf{x}]_{(n)}$ , whereas the quantities that need to be estimated are the individual coefficients  $c_n$  in that leading order jet. The discrepancy in these quantities is too sensitive in the dimension  $d = \dim \mathcal{X}_{\mathbf{Q}}$ , which is fixed in [Bos01] whereas we want to have  $d \to \infty$  at the end.
 - (2) The advantage for the  $h_v$  estimate at a non-archimedean place v is crucial. Among all  $\mathbf{n}$  with  $|\mathbf{n}| = n$ , due to our specific construction of  $E_D$ , we will have a much better estimate of  $h_v\left(\psi_D^{(\mathbf{n})}\right)$  under the condition that  $\{n_j\}_{j=1}^d$  has asymptotically equidistributed components. Our complete filtration with including the lexicographical ordering allows us to take stock of this improvement.
 
-<span id="page-132-0"></span>8.2.11. Archimedean estimate. Recall that by the same reduction argument as in the beginning of the proof of Lemma 7.4.1, we may assume that  $f_i(\varphi(z))$  is meromorphic on an open neighborhood of  $|z| \leq 1$ , for all  $1 \leq i \leq m$ .
+<span id="page-132-0"></span>8.2.11. Archimedean estimate. Recall that by the same reduction argument as in the beginning of the proof of Lemma 7.4.1, we may assume that  $f_i(\varphi(z))$  is meromorphic on an open neighborhood of  $|z| \le 1$ , for all  $1 \le i \le m$ .
 
 For ease of notation, we use  $|\cdot|$  to denote the usual absolute value  $|\cdot|_{\infty}$ . The broader outline of the proof is similar to [Bos01, §4.3.3], with caveat the modification we described in Remark 8.2.10(1). Given  $s \in \psi_D^{(\mathbf{n})}(E_D^{\mathbf{n}} \setminus E_D^{\mathbf{n}^+})$ , we will follow [CDT21, § 2.4] in studying the  $n^{\text{th}}$  (leading) order jet  $J_n(\varphi^*s)(\mathbf{z}) \in \mathbf{C}[\mathbf{z}]_{(n)}$  at the point  $\mathbf{z} = \mathbf{0} \in \overline{\mathbf{D}}^d$ . Here and in the following, we use the notation  $n := |\mathbf{n}|$ , and by a slight abuse of notation, we continue to denote  $\varphi : \overline{\mathbf{D}}^d \to \mathcal{X}(\mathbf{C})$  for the analytic morphism  $\mathbf{x} \mapsto (\varphi(z_1), \dots, \varphi(z_d))$  given by  $\varphi : \overline{\mathbf{D}} \to \mathbf{C}$  diagonally on each factor. By extension of that notation, and in a manner unifying § 6 and § 7.4, we consider for every  $\mathbf{r} \in (0, 1]^d$  the analytic morphism
 
@@ -3983,9 +3962,9 @@ $$r(t) := \begin{cases} r_k, & \text{if } t/D \in [\alpha_k, \alpha_{k+1}), \\ 1
 
 $$(8.2.12)$$
 
-Throughout this section,  $\mathbf{z} = (z_1, \dots, z_d)$  denotes the coordinate on  $\overline{\mathbf{D}}^d$ . We use the trivialization  $\mathcal{L}^{\otimes D}|_{\mathbf{C}^d} \stackrel{\simeq}{\to} \mathcal{O}_{\mathbf{C}^d}$  of  $\mathcal{L}^{\otimes D}$  over  $\mathbf{A}^d_{\mathbf{C}}$  given by  $\mathbf{x}^{-D} \mapsto \mathbf{1}$ . Under this identification,  $s/\mathbf{x}^{-D} = s \cdot \mathbf{x}^D =: G(\mathbf{x})$  is naturally in  $\Gamma(\widehat{X}_{\mathbf{0}}, \mathcal{O}_{\widehat{X}_{\mathbf{0}}})$  with vanishing order n. Since our analytic  $\varphi_{r(\mathbf{n})}$ -pullback is defined by  $x_j = \varphi_{r(n_j)}(z_j) = (\varphi'(0) \cdot r(n_j))z_j + O(z_j^2)$ , we have by construction that  $\varphi^*_{r(\mathbf{n})}G$  has  $\mathbf{z} = \mathbf{0}$  vanishing order n, with  $c_{\mathbf{n}}\varphi'(0)^n\prod_{j=1}^d r(n_j)\mathbf{z}^{\mathbf{n}}$  for the lexicographically minimal term
+Throughout this section,  $\mathbf{z} = (z_1, \dots, z_d)$  denotes the coordinate on  $\overline{\mathbf{D}}^d$ . We use the trivialization  $\mathcal{L}^{\otimes D}|_{\mathbf{C}^d} \stackrel{\simeq}{\to} \mathcal{O}_{\mathbf{C}^d}$  of  $\mathcal{L}^{\otimes D}$  over  $\mathbf{A}^d_{\mathbf{C}}$  given by  $\mathbf{x}^{-D} \mapsto \mathbf{1}$ . Under this identification,  $s/\mathbf{x}^{-D} = s \cdot \mathbf{x}^D =: G(\mathbf{x})$  is naturally in  $\Gamma(\widehat{X}_{\mathbf{0}}, \mathcal{O}_{\widehat{X}_{\mathbf{0}}})$  with vanishing order n. Since our analytic  $\varphi_{r(\mathbf{n})}$ -pullback is defined by  $x_j = \varphi_{r(n_j)}(z_j) = (\varphi'(0) \cdot r(n_j))z_j + O(z_j^2)$ , we have by construction that  $\varphi^*_{r(\mathbf{n})}G$  has  $\mathbf{z} = \mathbf{0}$  vanishing order n, with  $c_{\mathbf{n}}\varphi'(0)^n\prod_{j=1}^d r(n_j)\mathbf{z}^{\mathbf{n}}$  for the lexicographically minimal term in  $J_n(\varphi_{r(\mathbf{n})}^*G)$  (as well as the overall  $\prec$ -minimal term in  $\varphi_{r(\mathbf{n})}^*G$ ). However, since we only assume in this theorem the *meromorphy* (as opposed to the holomorphy) of the pullbacks:  $\varphi^*f_i \in \mathcal{M}(\overline{\mathbf{D}})$ , the analytic germ  $\varphi_{r(\mathbf{n})}^*G \in \mathbf{C}[\![\mathbf{z}]\!]$  only extends meromorphically, rather than holomorphically through  $\overline{\mathbf{D}}$ . But if we choose  $h \in \mathcal{O}(\overline{\mathbf{D}})$  a holomorphic function such that h(0) = 1 and all  $h \cdot \varphi^*f_i \in \mathcal{O}(\overline{\mathbf{D}})$  are holomorphic, then  $h(z_1) \cdots h(z_d) \cdot \left(\varphi_{r(\mathbf{n})}^*\right) G(\mathbf{z}) \in \mathcal{O}\left(\overline{\mathbf{D}}^d\right)$  is holomorphic throughout  $\overline{\mathbf{D}}^d$ , and has the same leading order jet  $J_n\left(\varphi_{r(\mathbf{n})}^*G\right)$  as  $\varphi_{r(\mathbf{n})}^*G$ .
 
-<span id="page-133-4"></span>in  $J_n(\varphi_{r(\mathbf{n})}^*G)$  (as well as the overall  $\prec$ -minimal term in  $\varphi_{r(\mathbf{n})}^*G$ ). However, since we only assume in this theorem the *meromorphy* (as opposed to the holomorphy) of the pullbacks:  $\varphi^*f_i \in \mathcal{M}(\overline{\mathbf{D}})$ , the analytic germ  $\varphi_{r(\mathbf{n})}^*G \in \mathbf{C}[\![\mathbf{z}]\!]$  only extends meromorphically, rather than holomorphically through  $\overline{\mathbf{D}}$ . But if we choose  $h \in \mathcal{O}(\overline{\mathbf{D}})$  a holomorphic function such that h(0) = 1 and all  $h \cdot \varphi^*f_i \in \mathcal{O}(\overline{\mathbf{D}})$  are holomorphic, then  $h(z_1) \cdots h(z_d) \cdot \left(\varphi_{r(\mathbf{n})}^*\right) G(\mathbf{z}) \in \mathcal{O}\left(\overline{\mathbf{D}}^d\right)$  is holomorphic throughout  $\overline{\mathbf{D}}^d$ , and has the same leading order jet  $J_n\left(\varphi_{r(\mathbf{n})}^*G\right)$  as  $\varphi_{r(\mathbf{n})}^*G$ .
+<span id="page-133-4"></span>
 
 This puts us in a position to use [CDT21, Lemma 2.4.1] for upper-bounding the requisite coefficient  $|c_{\mathbf{n}}|$  in terms of the Mahler measure of the (homogeneous) polynomial  $J_n\left(\varphi_{r(\mathbf{n})}^*G\right) = J_n\left(h(z_1)\cdots h(z_d)\cdot \varphi_{r(\mathbf{n})}^*G\right)$ , in which certainly the overall lexicographically lowest term is the monomial  $c_{\mathbf{n}}\mathbf{z}^{\mathbf{n}}$  in the multidegree  $\mathbf{n}$ :
 
@@ -4013,11 +3992,11 @@ Then, by the  $\mathbf{z} \mapsto t\mathbf{z}$  substitution,
 $$\int_{\mathbf{T}^d} \log |U_t(\mathbf{z})| \, \mu_{\text{Haar}}(\mathbf{z}) = \int_{|t|\mathbf{T}^d} \log \left| h(z_1) \cdots h(z_d) \cdot \varphi_{r(\mathbf{n})}^* G \right| \, \mu_{\text{Haar}}(\mathbf{z}) - n \log |t|.$$
 (8.2.16)
 
-In particular,  $\int_{\mathbf{T}^d} \log |U_t(\mathbf{z})| \mu_{\text{Haar}}(\mathbf{z})$ , which by (8.2.15) is clearly a subharmonic function in the single complex variable t, only depends on that complex variable t through |t| by means of the right-hand side of the identity (8.2.16). Hence the value of that function at t = 1, which equals  $\int_{\mathbf{T}^d} \log |h(z_1) \cdots h(z_d) \cdot \varphi_{r(\mathbf{n})}^* G \mu_{\text{Haar}}$  but is also the  $t \in \mathbf{T}$  integral of  $\int_{\mathbf{T}^d} \log |U_t(\mathbf{z})| \mu_{\text{Haar}}(\mathbf{z})$ , is no less than its value at t = 0, which is the left-hand side of the requisite bound (8.2.14).
+In particular,  $\int_{\mathbf{T}^d} \log |U_t(\mathbf{z})| \, \mu_{\text{Haar}}(\mathbf{z})$ , which by (8.2.15) is clearly a subharmonic function in the single complex variable t, only depends on that complex variable t through |t| by means of the right-hand side of the identity (8.2.16). Hence the value of that function at t = 1, which equals  $\int_{\mathbf{T}^d} \log |h(z_1) \cdots h(z_d) \cdot \varphi_{r(\mathbf{n})}^* G |\mu_{\text{Haar}}|$  but is also the  $t \in \mathbf{T}$  integral of  $\int_{\mathbf{T}^d} \log |U_t(\mathbf{z})| \, \mu_{\text{Haar}}(\mathbf{z})$ , is no less than its value at t = 0, which is the left-hand side of the requisite bound (8.2.14).
 
-Next we follow the proof idea of [Bos20, Theorem 10.5.3], along with the discussion in [BC22, §§4.2–4.3] in order to pass from smooth Green functions to  $\mathcal{C}^{b\Delta}$  ones. By the product structure of  $\overline{\mathcal{L}}$  and the computation from the proof of Lemma 7.4.1,
+Next we follow the proof idea of [Bos20, Theorem 10.5.3], along with the discussion in [BC22, §§4.2–4.3] in order to pass from smooth Green functions to  $\mathcal{C}^{b\Delta}$  ones. By the product structure of  $\overline{\mathcal{L}}$  and the computation from the proof of Lemma 7.4.1, we have
 
-<span id="page-134-2"></span>we have
+<span id="page-134-2"></span>
 
 <span id="page-134-0"></span>
 $$\int_{\mathbf{T}^{d}} \log \|\varphi_{r(\mathbf{n})}^{*} \mathbf{x}^{-D}\|_{(\varphi_{r(\mathbf{n})}^{*}\overline{\mathcal{L}})} \mu_{\text{Haar}} = \sum_{j=1}^{d} \int_{\mathbf{T}} \log \|\varphi_{r(n_{j})}^{*}(x_{j}^{-D})\|_{\overline{\mathcal{O}(D)}} \mu_{\text{Haar}}$$
@@ -4124,7 +4103,7 @@ $$\mathcal{V}_D^d \subset \left[0, (m+\epsilon')D\right]^d$$
 $$\sum_{\mathbf{n}\in\mathcal{V}_D^d} h_{\infty}(\psi_D^{(\mathbf{n})})$$
 
 <span id="page-137-1"></span>
-$$\leq -\log|\varphi'(0)|\left(\sum_{\mathbf{n}\in\mathcal{V}_D^d}|\mathbf{n}|\right) + D\sum_{\mathbf{n}\in\mathcal{V}_D^d}\sum_{j=1}^d\left(-\frac{n_j}{D}\log r(n_j) + \widehat{T}(r(n_j),\varphi)\right) + o(D^{d+1}).$$
+$$\leq -\log|\varphi'(0)|\left(\sum_{\mathbf{n}\in\mathcal{V}_D^d}|\mathbf{n}|\right) + D\sum_{\mathbf{n}\in\mathcal{V}_D^d}\sum_{j=1}^d\left(-\frac{n_j}{D}\log r(n_j) + \widehat{T}(r(n_j),\varphi)\right)\right) + o(D^{d+1}).$$
 (8.2.22)
 
 $$h_{\infty}(\psi_D^{(\mathbf{n})}) \le -n \log |\varphi'(0)| - \sum_{j=1}^d n_j \log r(n_j) + D \sum_{j=1}^d \widehat{T}(r(n_j), \varphi)) + \epsilon(n+D).$$
@@ -4213,9 +4192,7 @@ $$\leq -\frac{m}{2} \log |\varphi'(0)| + \widehat{T}(1,\varphi) - \frac{1}{2m} \
 
 <span id="page-139-0"></span>8.2.29. Non-archimedean estimate. The main idea here is similar to  $\S$  6.6.
 
-Let  $h_{\text{fin}}(\psi_D^{(\mathbf{n})})$  denote  $\sum_{v \nmid \infty} h_v(\psi_D^{(\mathbf{n})})$ . For  $\mathbf{n} \in \mathcal{V}_D^d$  and a prime p, by definition,  $h_p(\psi_D^{(\mathbf{n})})$  is  $\log p$  times the maximal p-adic valuation  $v_{p,\mathbf{n}}$  of the denominators of the  $(\mathbf{n} - D)$ -th coefficient of  $\sum_{\mathbf{i} \in \mathcal{V}_m^d(\epsilon)} f_{\mathbf{i}} Q_{\mathbf{i}}$  across all  $(Q_{\mathbf{i}})_{\mathbf{i} \in \mathcal{V}_m^d(\epsilon)} \in E_D$ . Since all  $Q_{\mathbf{i}}(\mathbf{x})$  are  $\mathbf{Z}$ -linear combinations of monomials  $\mathbf{x}^{\mathbf{k}}$  with  $\mathbf{k} \in [-D, 0]^d$ , it follows that  $v_{p,\mathbf{n}}$  is at most the maximum of the p-adic valuations of the denominators of the
-
- $\mathbf{x}^{\mathbf{m}}$  coefficients of all  $f_{\mathbf{i}}(\mathbf{x})$  for all  $\mathbf{m}$  with  $(n_j - D)^+ \leq m_j \leq n_j$  for all  $1 \leq j \leq d$ ; here for once we write  $(n_j - D)^+ := \max(n_j - D, 0)$ . We consider separately the  $\prod_{h=1}^r [1, \ldots, b_{i,h} n]$  and the  $n^{e_i}$  pieces of the p-denominators of the coefficients of  $f_i(x)$ :
+Let  $h_{\text{fin}}(\psi_D^{(\mathbf{n})})$  denote  $\sum_{v \nmid \infty} h_v(\psi_D^{(\mathbf{n})})$ . For  $\mathbf{n} \in \mathcal{V}_D^d$  and a prime p, by definition,  $h_p(\psi_D^{(\mathbf{n})})$  is  $\log p$  times the maximal p-adic valuation  $v_{p,\mathbf{n}}$  of the denominators of the  $(\mathbf{n} - D)$ -th coefficient of  $\sum_{\mathbf{i} \in \mathcal{V}_m^d(\epsilon)} f_{\mathbf{i}} Q_{\mathbf{i}}$  across all  $(Q_{\mathbf{i}})_{\mathbf{i} \in \mathcal{V}_m^d(\epsilon)} \in E_D$ . Since all  $Q_{\mathbf{i}}(\mathbf{x})$  are  $\mathbf{Z}$ -linear combinations of monomials  $\mathbf{x}^{\mathbf{k}}$  with  $\mathbf{k} \in [-D, 0]^d$ , it follows that  $v_{p,\mathbf{n}}$  is at most the maximum of the p-adic valuations of the denominators of the $\mathbf{x}^{\mathbf{m}}$  coefficients of all  $f_{\mathbf{i}}(\mathbf{x})$  for all  $\mathbf{m}$  with  $(n_j - D)^+ \leq m_j \leq n_j$  for all  $1 \leq j \leq d$ ; here for once we write  $(n_j - D)^+ := \max(n_j - D, 0)$ . We consider separately the  $\prod_{h=1}^r [1, \ldots, b_{i,h} n]$  and the  $n^{e_i}$  pieces of the p-denominators of the coefficients of  $f_i(x)$ :
 
 $$v_{p,\mathbf{n}}^{\flat} := \max_{\mathbf{m} \leq \mathbf{n}, \ \mathbf{i} \in V_m^d(\epsilon)} \left\{ \sum_{j=1}^d \operatorname{val}_p([1, \dots, b_{i_j, 1} \cdot m_j] \cdots [1, \dots, b_{i_j, r} \cdot m_j]) \right\},$$
 
@@ -4310,7 +4287,7 @@ $$f_i(x) = a_{i,0} + \sum_{n=1}^{\infty} a_{i,n} \frac{x^n}{n^{e_i}[1,\dots,b_{i
 
 where  $e_i, b_{i,j}$  are the same as in Theorem 6.0.2, and such that for all  $i \in \{1, ..., m\}$  and  $\sigma : K \hookrightarrow \mathbf{C}$ , we have  $f_i(\varphi_{\sigma}(z)) \in \mathbf{C}[\![z]\!]$  convergent on |z| < 1. If
 
-$$\frac{1}{[K:\mathbf{Q}]} \sum_{\sigma: K \hookrightarrow \mathbf{C}} \log |\varphi_{\sigma}'(0)| > \sigma_{m},$$
+$$\frac{1}{[K:\mathbf{Q}]} \sum_{\sigma: K \hookrightarrow \mathbf{C}} \log |\varphi'_{\sigma}(0)| > \sigma_m,$$
 
 then all  $f_i$  are holonomic functions, and
 
@@ -4406,13 +4383,13 @@ is an involution of  $\mathbf{P}^1 \setminus \{0, 1, \infty\}$  that preserves 0
 
 <span id="page-145-5"></span>
 $$y := x + w(x) = x + \frac{x}{x - 1} = \frac{x^2}{x - 1}.$$
-(9.0.4)
+ (9.0.4)
 
 Consider  $c_1, \ldots, c_r \in [0, \infty)$ , and let  $f(x) \in \mathbf{Q}[x]$  be a power series of the form
 
 <span id="page-145-4"></span>
 $$f(x) = \sum_{n=0}^{\infty} a_n \frac{x^n}{\prod_{i=1}^r [1, \dots, c_i n]} \in \mathbf{Q}[\![x]\!], \qquad a_n \in \mathbf{Z} \quad \forall n \in \mathbf{N},$$
-(9.0.5)
+ (9.0.5)
 
 which converges on a neighborhood of x = 0 and continues analytically as a holomorphic function along all paths in  $\mathbf{P}^1 \setminus \{0, 1, S, \infty\}$ . Then:
 
@@ -4421,7 +4398,7 @@ which converges on a neighborhood of x = 0 and continues analytically as a holom
 
 <span id="page-145-6"></span>
 $$2F(y) = \sum_{n=0}^{\infty} b_n \frac{y^n}{\prod_{i=1}^r [1, \dots, 2c_i n]} \in \mathbf{Q}[\![y]\!], \qquad b_n \in \mathbf{Z} \quad \forall n \in \mathbf{N},$$
-(9.0.6)
+ (9.0.6)
 
 converges in a neighborhood of y = 0, continues analytically as a holomorphic function along all paths in  $\mathbf{P}^1 \setminus \{0, 4, \infty, T\}$ , and has finite local monodromy<sup>36</sup> of order dividing 2 around the point y = 4.
 
@@ -4498,7 +4475,7 @@ For brevity we also adopt the following definition, which formalizes the idea of
 
 has a univalent leaf over U at O if  $\varphi$  maps the connected component of  $\varphi^{-1}(U)$  containing O conformally isomorphically onto U:
 
-$$\varphi: (\varphi^{-1}(U))_{\mathcal{O}} \xrightarrow{\simeq} U.$$
+$$\varphi: (\varphi^{-1}(U))_O \xrightarrow{\simeq} U.$$
 
 We refer to  $(\varphi^{-1}(U))_O \subset D$  itself as the univalent leaf (at O over U).  $\triangle$ 
 
@@ -4529,8 +4506,7 @@ $$\varphi_{Y_0(2)}(z) := \varphi_{Y(2)}\left(\sqrt{z}\right) + \varphi_{Y(2)}\le
 $$F\left(\varphi_{Y_0(2)}(z)\right) = f\left(\varphi_{Y(2)}(\sqrt{z})\right) = f\left(w\left(\varphi_{Y(2)}(\sqrt{z})\right)\right)$$
 
 $$= \frac{f\left(\varphi_{Y(2)}(\sqrt{z})\right) + f\left(\left(\varphi_{Y(2)}(-\sqrt{z})\right)\right)}{2} \in \mathcal{O}(\overline{\mathbf{D}}).$$
-
-$$(9.0.16)$$
+(9.0.16)
 
 In particular, the pullback of F by  $\varphi_{Y_0(2)}$  is holomorphic on  $\overline{\mathbf{D}}$ .
 
@@ -4542,9 +4518,7 @@ subject to  $w(\varphi(z)) = \varphi(-z)$ .
 
 Proof. The holomorphy of  $\varphi_{Y(2)}^*f$  on  $\overline{\mathbf{D}}$  follows directly from Proposition 2.9.3 with  $\Omega:=\left(\varphi_{Y(2)}^{-1}(U_{Y(2)})\right)_0$ , as  $f\in\mathcal{O}\left(U_{Y(2)}\right)$ . We observe that  $U_{Y_0(2)}$  — a domain, by the open mapping theorem — is also a topological disc, as  $U_{Y(2)}\subset\mathbf{C}\smallsetminus\{2\}$  while the map  $y:=x^2/(x-1)$  has  $x\in\{0,2\}$  for its only ramification points, with branching values  $y\in\{0,4\}$ .
 
-Assume now the symmetries f(x) = f(w(x)) and  $w(\varphi_{Y(2)}(z)) = \varphi_{Y(2)}(-z)$ , and define the manifestly holomorphic map  $\varphi_{Y_0(2)} \in \mathcal{O}(\overline{\mathbf{D}})$  by (9.0.15). It is the
-
- $w(\varphi_{Y(2)}(z)) = \varphi_{Y(2)}(-z)$  symmetry that allows to descend the analytic data to the  $Y_0(2)$  picture, as the plus-symmetrization of  $\varphi_{Y(2)}$ :
+Assume now the symmetries f(x) = f(w(x)) and  $w(\varphi_{Y(2)}(z)) = \varphi_{Y(2)}(-z)$ , and define the manifestly holomorphic map  $\varphi_{Y_0(2)} \in \mathcal{O}(\overline{\mathbf{D}})$  by (9.0.15). It is the $w(\varphi_{Y(2)}(z)) = \varphi_{Y(2)}(-z)$  symmetry that allows to descend the analytic data to the  $Y_0(2)$  picture, as the plus-symmetrization of  $\varphi_{Y(2)}$ :
 
 <span id="page-149-1"></span>
 $$\varphi_{Y_0(2)}(z) := \varphi_{Y(2)}(\sqrt{z}) + \varphi_{Y(2)}(-\sqrt{z}) \in \mathcal{O}(\overline{\mathbf{D}}) 
@@ -4671,7 +4645,7 @@ $$B_5(y) = \sum_{n=1}^{\infty} y^n \cdot \frac{(n-1)!^2}{(2n-1)! \cdot (2n-1)} =
 The function  $B_5(y)$  arises in Nesterenko's approximations [Nes16] to Catalan's constant  $G = L(2, \chi_{-4})$  [Cat1882] in association with the equality
 
 <span id="page-153-2"></span>
-$$B_5(4) = 8G \tag{10.1.4}$$
+$$B_5(4) = 8G (10.1.4)$$
 
 <span id="page-154-4"></span>due to Nielsen [Nie1909, page 166]. Here  $B_5(y)$  is of type  $[1, 2, 3, ..., 2n]^2$  (and even somewhat better than this, see Lemma 10.2.2). One can easily define a corresponding function
 
@@ -4757,9 +4731,9 @@ Of these, the following eight functions form a maximal  $\mathbf{Q}(x)$ -linearl
 $$\text{Li}_1$$
 ,  $\text{Li}_1$ ,  $\text{Li}_2$ ,  $\text{Li}_{1,1}$ ,  $\text{Li}_1 \cdot \text{Li}_2$ ,  $\text{Li}_1$ ,  $\text{Li}_2$ ,  $\text{Li}_3$ . (10.3.2)
 
-In Remark 10.1.8, we found that the multiple polylogarithms do not exhaust all the  $\mathbf{P}^1 \smallsetminus \{0,1,\infty\}$  functions of the type  $[1,\ldots,n]^{\bullet}$ , and in particular, that we can add to (10.3.2) a ninth independent function (10.1.7) of the  $[1, \ldots, n]^2$  type. By symmetrization, these nine  $\mathbf{Q}(x)$ -linearly independent functions go to nine  $\mathbf{Q}(y)$ linearly independent functions on  $\mathbf{P}^1 \setminus \{0,4,\infty\}$  with  $\mathbf{Z}/2$  local monodromies at the elliptic point y = 4. However, whereas in Lemma 9.0.3 we proved that the two symmetrization operations  $F(x) \rightsquigarrow F^{\pm}(y)$  take the type  $[1,\ldots,n]^{\sigma}$  to the type  $[1, \ldots, 2n]^{\sigma}$ , an examination of the polynomials (9.0.7) of the proof reveals that the plus symmetrization  $F^+$  takes the integrated type  $n[1,\ldots,n]^{\sigma}$  to the integrated type  $n[1,\ldots,2n]^{\sigma}$ , but the minus symmetrization  $F^-$  spoils the integrated type  $n[1,\ldots,n]^{\sigma}$  into  $[1,\ldots,2n]^{\sigma+1}$ . This is why, as it turns out, the nine  $\mathbf{Q}(x)$ -independent functions of type  $n[1,\ldots,n]^2$  on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  go to only seven  $\mathbf{Q}(y)$ -independent functions of type  $n[1,\ldots,2n]^2$ : the above  $B_i(y)$ . A similar remark shall apply to § 12.1, where under a supposed Q-linear dependency among  $1, \zeta(2), L(2, \chi_{-3})$  we would get as many as 17 independent functions over  $x \in \mathbf{P}^1 \setminus \{0, 1/9, -1/8, 1, \infty\}$  with the integrated type  $n[1, \dots, n]^2$  and holomorphic at  $\{0, 1/9, -1/8\}$  (only the above-listed nine of which really exist), but only 14 of the symmetrizations (seven of them genuine) have the corresponding integrated type  $n[1, ..., 2n]^2$ .
+In Remark 10.1.8, we found that the multiple polylogarithms do not exhaust all the  $\mathbf{P}^1 \smallsetminus \{0,1,\infty\}$  functions of the type  $[1,\ldots,n]^{\bullet}$ , and in particular, that we can add to (10.3.2) a ninth independent function (10.1.7) of the  $[1, \ldots, n]^2$  type. By symmetrization, these nine  $\mathbf{Q}(x)$ -linearly independent functions go to nine  $\mathbf{Q}(y)$ linearly independent functions on  $\mathbf{P}^1 \setminus \{0,4,\infty\}$  with  $\mathbf{Z}/2$  local monodromies at the elliptic point y = 4. However, whereas in Lemma 9.0.3 we proved that the two symmetrization operations  $F(x) \rightsquigarrow F^{\pm}(y)$  take the type  $[1,\ldots,n]^{\sigma}$  to the type  $[1,\ldots,2n]^{\sigma}$ , an examination of the polynomials (9.0.7) of the proof reveals that the plus symmetrization  $F^+$  takes the integrated type  $n[1,\ldots,n]^{\sigma}$  to the integrated type  $n[1,\ldots,2n]^{\sigma}$ , but the minus symmetrization  $F^-$  spoils the integrated type  $n[1,\ldots,n]^{\sigma}$  into  $[1,\ldots,2n]^{\sigma+1}$ . This is why, as it turns out, the nine  $\mathbf{Q}(x)$ -independent functions of type  $n[1,\ldots,n]^2$  on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  go to only seven  $\mathbf{Q}(y)$ -independent functions of type  $n[1,\ldots,2n]^2$ : the above  $B_i(y)$ . A similar remark shall apply to § 12.1, where under a supposed Q-linear dependency among  $1, \zeta(2), L(2, \chi_{-3})$  we would get as many as 17 independent functions over  $x \in \mathbf{P}^1 \setminus \{0, 1/9, -1/8, 1, \infty\}$  with the integrated type  $n[1, \dots, n]^2$  and holomorphic at  $\{0, 1/9, -1/8\}$  (only the above-listed nine of which really exist), but only 14 of the symmetrizations (seven of them genuine) have the corresponding integrated type  $n[1, ..., 2n]^2$ .
 
-One of the key ideas in our paper is that while — as explained in Basic Remark 9.0.20 — our holonomy bounds are equivalent for the data  $(\varphi; \prod[1, ..., \mathbf{b}n]) := (\lambda^2/(\lambda-1), [1, ..., 2n]^2)$  and  $(\varphi; \prod[1, ..., \mathbf{b}n]) := (\lambda, [1, ..., n]^2)$ , the integrated type
+One of the key ideas in our paper is that while — as explained in Basic Remark 9.0.20 — our holonomy bounds are equivalent for the data  $(\varphi; \prod[1,\ldots,\mathbf{b}n]) := (\lambda^2/(\lambda-1),[1,\ldots,2n]^2)$  and  $(\varphi;\prod[1,\ldots,\mathbf{b}n]) := (\lambda,[1,\ldots,n]^2)$ , the integrated type
 
 $$(\varphi; \prod n^{\mathbf{e}}[1,\ldots,\mathbf{b}n]) := (\lambda^2/(\lambda-1), n[1,\ldots,2n]^2)$$
 
@@ -4991,7 +4965,7 @@ $$\max_{[0,1]^2} \left| \frac{(s-s^2)(t-t^2)}{1-st} \right| = \left( \frac{1+\sq
 
 <span id="page-163-4"></span>and indeed the singularities of the linear ODE are at 0,  $\left(\frac{1\pm\sqrt{5}}{2}\right)^5$ , and  $\infty$ : precisely the same as for Apéry's approximants to  $\zeta(2)$ . Unfortunately, due to the half-integral exponents in this integral representation, the denominators in these rational approximations are as big as  $16^n[1,\ldots,2n]^2$ .
 
-A different holonomic sequence of rational approximants to G was given by case  $\mathbf{E}$  in [Zag09], where the ODE singularities are  $\{0, 1/8; 1/4, \infty\}$  (the first two of which are overconvergent), and the denominator types are  $[1, \ldots, n]^2$ .
+A different holonomic sequence of rational approximants to G was given by case **E** in [Zag09], where the ODE singularities are  $\{0, 1/8; 1/4, \infty\}$  (the first two of which are overconvergent), and the denominator types are  $[1, \ldots, n]^2$ .
 
 Since  $e^2 > 16 \cdot (1/4)$  and  $e^4 > \left(\frac{1+\sqrt{5}}{2}\right)^5$  (by a wide margin!), this definitely precludes an approach to the irrationality of the Catalan constant by our method using either of these particular families of rational approximants, unless some completely new idea is discovered.
 
@@ -5031,7 +5005,7 @@ $$A_1(x) = 1$$
 After a suitably oriented loop around zero, we have
 
 $$\widehat{A}_1(x) = 1$$
-,  $\widehat{A}_2(x) = \log(1-x) + 2\pi i$ ,  $\widehat{A}_3(x) = \text{Li}_2(x) + 2\pi i \log(x)$ .
+,  $\widehat{A}_2(x) = \log(1 - x) + 2\pi i$ ,  $\widehat{A}_3(x) = \text{Li}_2(x) + 2\pi i \log(x)$ .
 
 Now, modulo holomorphic functions at zero, we obtain a linear relationship between the three functions 0, 0, and  $2\pi i \log(x)$ . Clearly this forces the coefficient of  $\widehat{A}_3(x)$  to be zero, and reduces us to showing that  $A_1(x)$  and  $A_2(x)$  are linearly independent because  $\log(1-x)$  is not a rational function. We will use this strategy a number of times below. Note that another argument in this case would be to consider the functions  $\widehat{A}_i(x) - A_i(x)$  which reduces the problem to the  $\mathbf{C}(x)$ -linear independence of 1 and  $\log x$ .
 
@@ -5046,7 +5020,7 @@ $$B_6(y) = \int \frac{B_3(y)}{y} \, dy, \quad B_7(y) = \int \frac{B_4(y)}{y} \, 
 Using the derivation formula
 
 <span id="page-165-2"></span>
-$$\frac{d}{dy}\left\{A(y)\int F(y)\,dy\right\} = A'(y)\int F(y)\,dy + A(y)F(y),\tag{12.0.2}$$
+$$\frac{d}{dy} \left\{ A(y) \int F(y) \, dy \right\} = A'(y) \int F(y) \, dy + A(y)F(y), \tag{12.0.2}$$
 
 we can firstly assume that the coefficients of our linear relation in Q(y) are polynomials, and then by differentiation reduce to an equality of the form
 
@@ -5273,7 +5247,7 @@ with no 1/y term, consistent with it being a derivative of a meromorphic functio
 $$a + b \cdot L(2, \chi_{-3})/2 + c \cdot \zeta(2)/4 = 0$$
  (13.0.1)
 
-with some rational integers  $a, b, c \in \mathbf{Z}$ , not all zero. Proposition 11.1.8 then constructs a certain G-function  $H(x) \in \mathbf{Q}[\![x]\!]$  with denominator type  $[1, \ldots, n]^2$  and continuing holonomically on  $\mathbf{P}^1 \setminus \{0, 1/9, 1, \infty\}$ .
+with some rational integers  $a,b,c \in \mathbf{Z}$ , not all zero. Proposition 11.1.8 then constructs a certain G-function  $H(x) \in \mathbf{Q}[\![x]\!]$  with denominator type  $[1,\ldots,n]^2$  and continuing holonomically on  $\mathbf{P}^1 \setminus \{0,1/9,1,\infty\}$ .
 
 Now § 11.2 converts the G-function H(x) to a G-function  $G(y) := \operatorname{Sym}^+ H(x) \in \mathbb{Q}[\![y]\!]$  in the symmetrization coordinate
 
@@ -5392,8 +5366,7 @@ $$A(a,x) := \frac{1}{\sqrt{1 - 2ax + x^2}} = \sum_{n=0}^{\infty} u_n(a)x^n$$
 
 <span id="page-174-2"></span>lies in  $\mathbf{Z}[x]$  if a is odd and in  $\mathbf{Z}[x/2]$  otherwise, and satisfies the first order ODE
 
-$$(1 - 2ax + x2)y' + (x - a)y = 0.$$
- (14.0.7)
+$$(1 - 2ax + x2)y' + (x - a)y = 0. (14.0.7)$$
 
 There is a unique solution to the non-homogenous ODE
 
@@ -5484,7 +5457,7 @@ Basic Remark 14.1.3. If a and b are large and a/b is very close to one, then the
 
 ## (3) One very large singularity ("close to $\infty$ ").
 
-In addition to these, 0 and  $\infty$  themselves are also (essential) singularities. We shall construct (assuming a linear relationship over  $\mathbf{Q}$  between the quantities (14.0.3)) a function  $H \in \mathbb{Q}[x]$  with denominator type  $\tau = [1, 2, 3, \dots, n]^2$ , satisfying a nonhomogenous version of (14.1.2), and overconvergent beyond  $\alpha$ . When considering functions on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  with  $\tau = [1,2,\ldots,n]^2$ , we are required by § 2.9.5 to choose an auxiliary function  $\varphi: \mathbf{D} \to \mathbf{C} \setminus \{1\}$  with  $\varphi(0) = 0$  and  $\varphi^{-1}(0) = 0$ . If we restrict  $\varphi$  to the disc  $D(0,1-\varepsilon)$  for any  $\epsilon \in (0,1/2]$ , then the image of  $\varphi$ will avoid a small open ball containing 1 and an open ball containing  $\infty$ , and satisfy  $\#\varphi^{-1}(\alpha) = 1$ . This is the type of setting where our holonomy bounds can be applied, for we can include not only the (presumably non-existent!) functions H(x)and their derivatives, but also the pure functions on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  the we devised in § 10. As a practical matter, our maps  $\varphi$  are of the form  $\lambda \circ \psi$  or, in the equivalent  $\mathbf{P}^1 \setminus \{0,4,\infty\}$  setting,  $h \circ \psi$  for some map  $\psi : \overline{\mathbf{D}} \to \mathbf{D}$ , which we take as the Riemann map of a suitably chosen domain in **D**. But even though the function  $\lambda$  for example avoids 1 on **D**, to avoid the values within  $\varepsilon$  of 1 requires taking  $\psi$  to have significantly smaller conformal radius unless  $\varepsilon$  is extremely small. For example, if the image of  $\psi(\mathbf{D})$  inside **D** included the point 3/4, then  $\varphi = \lambda \circ \psi$ on  $\mathbf{D}$  would already include the value
+In addition to these, 0 and  $\infty$  themselves are also (essential) singularities. We shall construct (assuming a linear relationship over  $\mathbf{Q}$  between the quantities (14.0.3)) a function  $H \in \mathbb{Q}[x]$  with denominator type  $\tau = [1, 2, 3, \dots, n]^2$ , satisfying a nonhomogenous version of (14.1.2), and overconvergent beyond  $\alpha$ . When considering functions on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  with  $\tau = [1,2,\ldots,n]^2$ , we are required by § 2.9.5 to choose an auxiliary function  $\varphi: \mathbf{D} \to \mathbf{C} \setminus \{1\}$  with  $\varphi(0) = 0$  and  $\varphi^{-1}(0) = 0$ . If we restrict  $\varphi$  to the disc  $D(0,1-\varepsilon)$  for any  $\epsilon\in(0,1/2]$ , then the image of  $\varphi$ will avoid a small open ball containing 1 and an open ball containing  $\infty$ , and satisfy  $\#\varphi^{-1}(\alpha) = 1$ . This is the type of setting where our holonomy bounds can be applied, for we can include not only the (presumably non-existent!) functions H(x)and their derivatives, but also the pure functions on  $\mathbf{P}^1 \setminus \{0,1,\infty\}$  the we devised in § 10. As a practical matter, our maps  $\varphi$  are of the form  $\lambda \circ \psi$  or, in the equivalent  $\mathbf{P}^1 \setminus \{0,4,\infty\}$  setting,  $h \circ \psi$  for some map  $\psi : \overline{\mathbf{D}} \to \mathbf{D}$ , which we take as the Riemann map of a suitably chosen domain in **D**. But even though the function  $\lambda$  for example avoids 1 on **D**, to avoid the values within  $\varepsilon$  of 1 requires taking  $\psi$  to have significantly smaller conformal radius unless  $\varepsilon$  is extremely small. For example, if the image of  $\psi(\mathbf{D})$  inside **D** included the point 3/4, then  $\varphi = \lambda \circ \psi$ on  $\mathbf{D}$  would already include the value
 
 $$\lambda(3/4) = 0.9999999999999999332...$$
 
@@ -5612,15 +5585,11 @@ $$(1-x)^4 R_4 \left(x + \frac{x}{x-1}\right)$$
 
 has (a± √ a <sup>2</sup> − 1)(b± √ b <sup>2</sup> − 1) as 4 of its 8 roots, together with the images of these roots under the involution w(x) = x/(x − 1). In particular, the roots of R4(y) are the singularities ya±,b<sup>±</sup> of L. The polynomial R4(y) is given explicitly by
 
-$$R_4(y) = 1 + 4y - 8a^2y - 4aby - 8b^2y + 16a^2b^2y + 4y^2 - 12a^2y^2 + 16a^4y^2$$
-
-$$+ 20aby^2 - 16a^3by^2 - 12b^2y^2 - 16ab^3y^2 + 16b^4y^2 - 8a^2y^3 + 16aby^3$$
-
-$$- 16a^3by^3 - 8b^2y^3 + 32a^2b^2y^3 - 16ab^3y^3 + 4a^2y^4 - 8aby^4 + 4b^2y^4,$$
+$$R_4(y) = 1 + 4y - 8a^2y - 4aby - 8b^2y + 16a^2b^2y + 4y^2 - 12a^2y^2 + 16a^4y^2 + 20aby^2 - 16a^3by^2 - 12b^2y^2 - 16ab^3y^2 + 16b^4y^2 - 8a^2y^3 + 16aby^3 - 16a^3by^3 - 8b^2y^3 + 32a^2b^2y^3 - 16ab^3y^3 + 4a^2y^4 - 8aby^4 + 4b^2y^4,$$
 
 Unlike with R4(y) or the other accompanying powers of y and (y − 4) appearing in c4(y) of [\(14.2.1\)](#page-178-2), the roots of R10(y) are not genuine singularities of L. More precisely, this is true if the roots of R10(y) are distinct from those of R4(y)y(y −4), and this will hold under our assumptions by Lemma [14.2.6](#page-182-0) and Lemma [14.2.4](#page-181-0) proved below. The polynomial  $R_{10}(y)$  is given explicitly by
 
-$$4a^2b^2 + 9y - 27a^2y - 102aby + 144a^3by - 27b^2y + 207a^2b^2y - 128a^4b^2y \\ + 144ab^3y - 160a^3b^3y - 128a^2b^4y + 64y^2 - 93a^2y^2 + 228a^4y^2 - 284aby^2 + 740a^3by^2 \\ - 992a^5by^2 - 93b^2y^2 - 818a^2b^2y^2 - 16a^4b^2y^2 + 740ab^3y^2 + 1208a^3b^3y^2 + 228b^4y^2 - 16a^2b^4y^2 \\ + 64a^4b^4y^2 - 992ab^5y^2 + 164y^3 - 132a^2y^3 - 804a^4y^3 + 432a^6y^3 - 100aby^3 + 1218a^3by^3 \\ + 2360a^5by^3 - 1536a^7by^3 - 132b^2y^3 - 1108a^2b^2y^3 - 856a^4b^2y^3 + 1856a^6b^2y^3 + 1218ab^3y^3 \\ - 3120a^3b^3y^3 - 448a^5b^3y^3 - 804b^4y^3 - 856a^2b^4y^3 - 16a^4b^4y^3 + 2360ab^5y^3 - 448a^3b^5y^3 + 432b^6y^3 \\ + 1856a^2b^6y^3 - 1556ab^7y^3 + 168y^4 - 18a^2y^4 - 1476a^4y^4 + 432a^6y^4 - 108aby^4 - 840a^3by^4 \\ + 688a^5by^4 + 334a^7by^4 - 1476b^4y^4 - 8864a^2b^4y^4 + 13920a^4b^4y^4 + 688ab^5y^4 - 11744a^3b^5y^4 \\ + 15744a^3b^3y^4 - 11744a^5b^3y^4 - 1476b^4y^4 - 8864a^2b^4y^4 + 13920a^4b^4y^4 + 688ab^5y^4 - 11744a^3b^5y^4 \\ + 432b^6y^4 + 4384a^2b^6y^4 + 334ab^7y^4 + 32y^5 + 180a^2y^5 + 2467a^4y^5 + 792a^6y^5 - 720a^8y^5 \\ - 424aby^5 - 4228a^3by^5 + 440a^5by^5 + 1824a^7by^5 + 180b^2y^5 + 3554a^2b^2y^5 \\ - 15928a^4b^2y^5 + 5104a^6b^2y^5 - 4228ab^3y^5 + 29392a^3b^3y^5 - 25088a^5b^3y^5 + 2467b^4y^5 \\ - 720b^8y^5 - 32y^6 - 336a^2y^6 + 258a^4y^6 - 3840a^6y^6 + 480a^8y^6 + 736aby^6 + 1064a^3by^6 \\ + 6680a^5by^6 - 4320a^7by^6 - 336b^2y^6 - 2676a^2b^2y^6 + 6976a^4b^2y^6 + 10688a^6b^2y^6 + 1064ab^3y^6 \\ - 19632a^3b^3y^6 - 12256a^5b^3y^6 + 258b^4y^6 + 6976a^2b^4y^6 + 10816a^4b^4y^6 + 6680ab^5y^6 - 12256a^3b^5y^6 \\ - 3840b^6y^6 + 10688a^2b^6y^6 - 4320ab^7y^6 + 480b^8y^6 - 576a^2y^7 - 1392a^4y^7 + 4368a^6y^7 + 1152aby^7 \\ + 5312ab^3y^7 - 8864a^3b^3y^7 - 768a^5b^3y^7 - 1392b^4y^7 + 12912a^2b^4y^7 + 2592a^4b^4y^7 - 12848ab^5y^7 - 768a^3b^5y^7 + 4368b^6y^7 - 1104a^2b^6y^7 + 576a^5y^7 + 7840a^2b^2y^7 + 12912a^4b^2y^7 - 1104a^6b^2y^7 + 15312a^3b^3y^8 - 1568a^5by^8 + 1152a^5b^3y^8 + 168b^4y^8 + 2368a^2b^4y^8 - 1728a^4b^4y^8 + 1568a^by^8 + 1568a^5b^3y^8 + 160a^4y^9 - 640a^3by^9 + 448a^5b^9 + 960a^2b^2y^9 - 1792a^4b^2y^9 - 640ab^3y^9 + 2688a^3b^3y^9$$
+$$4a^2b^2 + 9y - 27a^2y - 102aby + 144a^3by - 27b^2y + 207a^2b^2y - 128a^4b^2y \\ + 144ab^3y - 160a^3b^3y - 128a^2b^4y + 64y^2 - 93a^2y^2 + 228a^4y^2 - 284aby^2 + 740a^3by^2 \\ - 992a^5by^2 - 93b^2y^2 - 818a^2b^2y^2 - 16a^4b^2y^2 + 740ab^3y^2 + 1208a^3b^3y^2 + 228b^4y^2 - 16a^2b^4y^2 \\ + 64a^4b^4y^2 - 992ab^5y^2 + 164y^3 - 132a^2y^3 - 804a^4y^3 + 432a^6y^3 - 100aby^3 + 1218a^3by^3 \\ + 2360a^5by^3 - 1536a^7by^3 - 132b^2y^3 - 1108a^2b^2y^3 - 856a^4b^2y^3 + 1856a^6b^2y^3 + 1218ab^3y^3 \\ - 3120a^3b^3y^3 - 448a^5b^3y^3 - 804b^4y^3 - 856a^2b^4y^3 - 16a^4b^4y^3 + 2360ab^5y^3 - 448a^3b^5y^3 + 432b^6y^3 \\ + 1856a^2b^6y^3 - 1556ab^7y^3 + 168y^4 - 18a^2y^4 - 1476a^4y^4 + 432a^6y^4 - 108aby^4 - 840a^3by^4 \\ + 688a^5by^4 + 334a^7by^4 - 1476b^4y^4 - 8864a^2b^4y^4 + 13920a^4b^4y^4 + 688ab^5y^4 - 11744a^3b^5y^4 \\ + 15744a^3b^3y^4 - 11744a^5b^3y^4 - 1476b^4y^4 - 8864a^2b^4y^4 + 13920a^4b^4y^4 + 688ab^5y^4 - 11744a^3b^5y^4 \\ + 432b^6y^4 + 4384a^2b^6y^4 + 334ab^7y^4 + 32y^5 + 180a^2y^5 + 2467a^4y^5 + 792a^6y^5 - 720a^8y^5 \\ - 424aby^5 - 4228a^3by^5 + 440a^5by^5 + 1824a^7by^5 + 180b^2y^5 + 3554a^2b^2y^5 \\ - 15928a^4b^2y^5 + 5104a^6b^2y^5 - 4228ab^3y^5 + 29392a^3b^3y^5 - 25088a^5b^3y^5 + 2467b^4y^5 \\ - 720b^8y^5 - 32y^6 - 336a^2y^6 + 258a^4y^6 - 3840a^6y^6 + 480a^8y^6 + 736aby^6 + 1064a^3by^6 \\ + 6680a^5by^6 - 4320a^7by^6 - 336b^2y^6 - 2676a^2b^2y^6 + 6976a^4b^2y^6 + 10688a^6b^2y^6 + 1064ab^3y^6 \\ - 19632a^3b^3y^6 - 12256a^5b^3y^6 + 258b^4y^6 + 6976a^2b^4y^6 + 10816a^4b^4y^6 + 6680ab^5y^6 - 12256a^3b^5y^6 \\ - 3840b^6y^6 + 10688a^2b^6y^6 - 4320ab^7y^6 + 480b^8y^6 - 576a^2y^7 - 1392a^4y^7 + 4368a^6y^7 + 1152aby^7 \\ + 5312ab^3y^7 - 8864a^3b^3y^7 - 768a^5b^3y^7 - 1392b^4y^7 + 12912a^2b^4y^7 + 2592a^4b^4y^7 - 12848ab^5y^7 - 768a^3b^5y^7 + 4368b^6y^7 - 1104a^2b^6y^7 + 576a^5y^7 + 7840a^2b^2y^7 + 12912a^4b^2y^7 - 1104a^6b^2y^7 + 15312a^3b^3y^8 - 1568a^5by^8 + 1152a^5b^3y^8 + 168b^4y^8 + 2368a^2b^4y^8 - 1728a^4b^4y^8 + 1568a^by^8 + 1152a^5b^3y^8 + 168b^4y^8 + 2368a^2b^4y^8 - 1728a^4b^4y^8 + 1568a^by^8 + 160a^4y^9 - 640a^3b^9 + 448a^5b^9 - 32$$
 
 We also find that
 
@@ -5665,15 +5634,13 @@ $$1 < \varepsilon < \frac{2a}{2b-1} = \frac{a/b}{1 - \frac{1}{2l}} \le \frac{3/2
 
 On the other hand, any unit  $\varepsilon > 1$  of a real quadratic field satisfies
 
-$$\varepsilon \ge \frac{\sqrt{5}+1}{2} > \frac{16}{10},$$
+$$\varepsilon \ge \frac{\sqrt{5} + 1}{2} > \frac{16}{10},$$
 
-contradicting equation (14.2.5). The first claim follows. Now if  $R_{10}(y)$  has a common factor with  $R_4(y)$ , it must be divisible by  $R_4(y)$ . However, we may now
-
-synthetically divide one polynomial by the other and the four coefficients of the remaining polynomial of degree  $\leq 3$  must all be zero. But there are no such solutions in a and b to these four equations — already taking the resultant of any two of them gives an explicit polynomial in a with no integers roots in  $\mathbb{Z} \setminus \{-1,0,1\}$ .  $\square$ 
+contradicting equation (14.2.5). The first claim follows. Now if  $R_{10}(y)$  has a common factor with  $R_4(y)$ , it must be divisible by  $R_4(y)$ . However, we may now synthetically divide one polynomial by the other and the four coefficients of the remaining polynomial of degree  $\leq 3$  must all be zero. But there are no such solutions in a and b to these four equations — already taking the resultant of any two of them gives an explicit polynomial in a with no integers roots in  $\mathbb{Z} \setminus \{-1,0,1\}$ .  $\square$
 
 We also have the following slightly unpleasant calculus exercise:
 
-<span id="page-182-0"></span>**Lemma 14.2.6.** Assume that  $a, b \in \mathbb{Z} \setminus \{1, 0, -1\}$  satisfy:
+<span id="page-182-0"></span>**Lemma 14.2.6.** *Assume that*  $a, b \in \mathbb{Z} \setminus \{1, 0, -1\}$  *satisfy:* 
 
 $$0 < \left| \frac{a}{b} - 1 \right| < \frac{1}{10^3}.$$
 
@@ -5699,9 +5666,7 @@ $$\left|\frac{\Psi_{-1,12}(a)}{a^3\Phi_{14}(a,a)}\right| \le 10^{-10},$$
 
 $$\left|\frac{\Psi_{i,12}(a)}{a^4\Phi_{14}(a,a)}\right| \le 10^{-10}, i = 0, \dots, 12$$
 
-from which the non-vanishing of  $\Phi_{14}(a, b)$  comfortably follows from equation (14.2.7). For |a| < 1000, note that there are no integers b satisfying the assumed inequalities on a and b. Alternatively, for any integer  $|a| \le 1000$ , one can check that  $\Phi(a, b) = 0$  has no integer roots except for (a, b) = (1, 1) and (-1, -1). The argument
-
-for  $\Phi_{79}(a,b)$  is entirely similar. The analogue of (14.2.7) in this case is
+from which the non-vanishing of  $\Phi_{14}(a, b)$  comfortably follows from equation (14.2.7). For |a| < 1000, note that there are no integers b satisfying the assumed inequalities on a and b. Alternatively, for any integer  $|a| \le 1000$ , one can check that  $\Phi(a, b) = 0$  has no integer roots except for (a, b) = (1, 1) and (-1, -1). The argument for  $\Phi_{79}(a,b)$  is entirely similar. The analogue of (14.2.7) in this case is
 
 $$\frac{\Phi_{79}(a, a(1+x))}{a^{24}x^{12}\Phi_{79}(a, a)} = Q_{24}(x)$$
 
@@ -5804,7 +5769,9 @@ $$\sum_{i=-4}^{1} a_i y^i = \frac{S_{42}(y)}{y^4 R_{10}^4(y)}$$
 for a polynomial  $S_{42}(y) \in \mathbf{Q}(a,b,y)$  of degree 42. Note for degree reasons, this already implies that  $a_1 = a_0 = a_{-1} = 0$ ), Now solving for  $q_0, \ldots, q_9$  in order to account for a single factor of  $R_{10}(y)$ , we obtain a system of 10 linear equations in 10 unknowns. If we take the corresponding determinant of the matrix, we obtain a (symmetric) polynomial in a and b of the form:
 
 $$(a-b)^{98}a^4b^4(a+b)^{12}(1+4a^2-4ab)^2(1+4b^2-4ab)(-3+4a^2-4ab+4b^2)^2$$
+
 $$(9+16a^2-40ab+16b^2)^2(-45+80a^2-128ab+80b^2)^2$$
+
 $$\Phi_4(a,b)\Phi_6(a,b)\Phi_{14}(a,b)\Phi_{26}(a,b)\Phi_{79}(a,b).$$
 
 But each of these irreducibles factor is also a factor of
@@ -5821,7 +5788,7 @@ Let us assume that  $\varepsilon < 10^{-6}$ , and that
 
 $$\left|\frac{m}{n}-1\right|<\varepsilon.$$
 
-If m and n are distinct integers, then  $1 \leq |m-n| < |n|\varepsilon$ , so  $|m|, |n| \geq \varepsilon^{-1}$ . Let a = 2m+1 and b = 2n+1. An elementary computation shows that, if  $\eta = (a+\sqrt{a^2-1})(b-\sqrt{b^2-1})$ , that
+If m and n are distinct integers, then  $1 \leq |m-n| < |n|\varepsilon$ , so  $|m|, |n| \geq \varepsilon^{-1}$ . Let a = 2m + 1 and b = 2n + 1. An elementary computation shows that, if  $\eta = (a + \sqrt{a^2 - 1})(b - \sqrt{b^2 - 1})$ , that
 
 $$\left|\eta + \frac{\eta}{\eta - 1}\right| > \frac{1}{\varepsilon}.$$
 
@@ -5865,13 +5832,11 @@ and the added integrations vector is
 
 $$\mathbf{e} := (0, 0, 1; 0, 0, 0, 0, 0, 0; 1, 1, 1, 1, 1, 1, 1, 1).$$
 
-For the ambient analytic map  $\varphi \in \mathcal{O}(\overline{\mathbf{D}})$  we now select  $\varphi := h \circ \psi$ , where — yet again — h is the  $Y_0(2)$  hauptmodul written in the  $\tau = i\infty$  cusp-filling coordinate  $q = e^{2\pi i \tau}$  on the disc by the power series formula (9.0.1), and  $\psi : \overline{\mathbf{D}} \to \mathbf{D}$  is the holomorphic mapping from § A.6. Corollary 9.0.19 now applies with Proposition 14.1.11, taking  $\Sigma^0_{Y_0(2)} := \{y_{a^-,b^-}\}$  to be the  $y := x + w(x) = x^2/(x-1)$ 
+For the ambient analytic map  $\varphi \in \mathcal{O}(\overline{\mathbf{D}})$  we now select  $\varphi := h \circ \psi$ , where — yet again — h is the  $Y_0(2)$  hauptmodul written in the  $\tau = i\infty$  cusp-filling coordinate  $q = e^{2\pi i \tau}$  on the disc by the power series formula (9.0.1), and  $\psi : \overline{\mathbf{D}} \to \mathbf{D}$  is the holomorphic mapping from § A.6. Corollary 9.0.19 now applies with Proposition 14.1.11, taking  $\Sigma^0_{Y_0(2)} := \{y_{a^-,b^-}\}$  to be the  $y := x + w(x) = x^2/(x-1)$ image of
 
 <span id="page-187-0"></span>
 
 FIGURE 14.5.1. The  $\xi \in [1.5, 2]$  fragment of the graph of  $(2/17^2)(9\xi + I_{\xi}^{17}(\xi))$ , displaying the interval  $\xi \in [1.7, 1.78]$  being contained in the range of minimizer.
-
-image of
 
 $$\begin{split} \Sigma_{Y(2)}^0 &:= \left\{ (a - \sqrt{a^2 - 1})(b - \sqrt{b^2 - 1}) \right\} \\ &= \left\{ \frac{1}{(2n + 1 + 2\sqrt{n^2 + n})(2m + 1 + 2\sqrt{m^2 + m})} \right\}; \end{split}$$
 
@@ -5959,7 +5924,7 @@ $$f(1/n) = \log(1 - 1/n)\log(1 - 1/m) = F(1/n, 1/m).$$
 
 For notational simplicity alone, we shall only be concerned here with the irrationality of the product log(1 − 1/n) log(1 − 1/m), and not with its linear independence from the individual factors; this, of course, suffices for demonstrating the limitations of the general arithmetic theory of special values of G-functions. Thus we apply Theorem [15.1.3](#page-188-3) with {f1, . . . , fh} := {1, f}. Then we need to quantify the N<sup>0</sup> = N0(k) = N0(m − n) in Theorem [15.1.3](#page-188-3) as a function of k, that is essentially of the height of the linear ODE.
 
-We claim that log N0(k) ≍ log |k| for the minimal ODE of the function fk, by any of methods from the references that we listed in Remark [15.1.5](#page-189-2) on the general arithmetic G-function theory.[41](#page-190-0) Given this claim, the condition that guarantees f(1/n) ∈/ Q from [\(15.1.4\)](#page-188-6) becomes |n| > |k| c for some absolute constant c ∈ R>0, that is the condition
+We claim that log N0(k) ≍ log |k| for the minimal ODE of the function fk, by any of methods from the references that we listed in Remark [15.1.5](#page-189-2) on the general arithmetic G-function theory.[^41] Given this claim, the condition that guarantees f(1/n) ∈/ Q from [\(15.1.4\)](#page-188-6) becomes |n| > |k| c for some absolute constant c ∈ R>0, that is the condition
 
 $$|1 - m/n| < |k/n| < |n|^{1 - 1/c}$$
 .
@@ -5971,8 +5936,6 @@ $$0 < |1 - m/n| \ll |n|^{-\kappa}$$
 
 a condition necessary and sufficient for these general methods to apply; but a condition significantly stronger than our 0 < |1 − m/n| < 10<sup>−</sup><sup>6</sup> .
 
-<span id="page-190-0"></span><sup>41</sup>We omit the details, but the enterprising reader can find them in the latex source code for this paper available on the arXiv.
-
 <span id="page-191-0"></span>15.1.9. Multivariable G-function theory. The arithmetic theory of multivariable G-functions is still in its infancy; we refer to [AB97] for the geometric foundations, and to [Nag97] (for dimension two) and [DV01] (for arbitrary dimension) for the generalizations of the Chudnovskys' fundamental theorem. It seems likely that a two-dimensional version of Siegel's approximating forms scheme § 3.3.1, as carried out by Bombieri in [Bom81], might combine with standard nonvanishing methods [Dys47, Bom82] for Diophantine auxiliary constructions at a special point, to give the irrationality  $f(1/n, 1/m) \notin \mathbf{Q}$  of the specializations of a bivariate G-function  $f(x,y) \in \mathbf{Q}[\![x,y]\!] \setminus \mathbf{Q}(x,y)$  at arguments of the form x=1/n,y=1/m, where  $n,m \in \mathbf{Z} \setminus \{0\}$  with  $\log |n| \gg_f 1$  and  $\log |m|/\log |n| \gg_f 1$ ; to our knowledge, this kind of program has not as yet been worked out in the literature. The range  $|1-m/n| < 10^{-6}$  that we obtained for (15.1.6) from the Apéry limits method is entirely orthogonal to this!
 
 15.1.10. Avenues from Hermite–Padé constructions. As explained in §§ 3.3.7, 3.3.13, our proof in § 14 of Theorem C can be conceptually linked to the Hermite–Padé approximants to the logarithm function, used with the Hadamard product construction § 14.1. While products of three or more logarithms appear unreachable by our method here (by the numerology  $e^3 > 16$ ), it could be worthwhile to attempt linear independence of more than a single pair of products of two logarithms, starting from the simultaneous Hermite–Padé approximation theory with several logarithms worked out explicitly in [RT86] and [DHKK22].
@@ -5981,9 +5944,9 @@ A more general scheme, such as we indicated on the most basic examples in § 3.3
 
 Two other subjects that we have omitted here (in part, for reasons of space) are applications to non-rational algebraic arguments for the two logarithms, as well as *p*-adic logarithms. Another reason for omitting the later application is that, in this paper, we have emphasized the archimedean place as special when it comes to overconvergence. In [CDT24], we plan to write our holonomicity bound in a more general Arakelov adelic form over a global field.
 
-Finally, speaking more broadly of holonomic explicit constructions by any method, we remark that in many of the more intricate ones in the literature — such as in Zudilin's work [Zud14] on simultaneous approximation to  $\zeta(2)$  and  $\zeta(3)$ , and in Brown and Zudilin's work [BZ22] on  $\zeta(5)$  — progress towards a not-yet-attained irrationality goal is measured by setting up a complex set of parameters to maximize
+Finally, speaking more broadly of holonomic explicit constructions by any method, we remark that in many of the more intricate ones in the literature — such as in Zudilin's work [Zud14] on simultaneous approximation to  $\zeta(2)$  and  $\zeta(3)$ , and in Brown and Zudilin's work [BZ22] on  $\zeta(5)$  — progress towards a not-yet-attained irrationality goal is measured by setting up a complex set of parameters to maximize the worthiness exponent  $\limsup \left\{-\frac{\log |\eta - p/q|}{\log q}\right\}$ . The latter is very far from faithfully measuring worthiness as a potential for applying in our framework of rational holonomy bounds.
 
-<span id="page-192-5"></span>the worthiness exponent  $\limsup \left\{-\frac{\log |\eta - p/q|}{\log q}\right\}$ . The latter is very far from faithfully measuring worthiness as a potential for applying in our framework of rational holonomy bounds.
+<span id="page-192-5"></span>
 
 <span id="page-192-0"></span>15.2. Integral holonomic modules. Although  $N_0$  in Theorem 15.1.3 is effective, it is a wide open<sup>42</sup> problem to precisely (in principle) determine the left-hand side set in (15.1.4). Moreover, as we have seen with a case as simple as [Hat98], the bound on  $N_0$  in the general property (15.1.4) is, in practice, very big. Our findings with the  $\mathbf{Q}\left[x, \frac{1}{1-x}\right]$ -integrality refinements in §§ 2.7, 2.8, see especially Remarks 2.7.6 and 2.8.2, seem to point towards a completely different approach to those of the cases of (15.1.4) whose holonomicity is recognized by André's arithmetic criterion (Corollary 2.6.1). Our inspiration for hoping to reverse the proof logic in Remark 2.7.6 for the purpose of applying to similar other potential linear independence setups — many of them unproved conjectures — stems from the ideas of Bézivin and Robba [BR89] which they used for reproving the Hermite-Lindemann-Weierstrass theorem as an application of Bertrandias's arithmetic rationality criterion Ami75, Théorème 5.4.6] (see also [BBR90] for a historical dissection of that proof); and, ultimately, the refinement of those ideas at the hands of André [And00a, And00b] and Beukers [Beu06], using the Chudnovskys's theorem and the Fourier-Laplace duality between E- and G-functions, to reprove (and further refine) the qualitative Siegel–Shidlovsky theorem on special values of E-functions.
 
@@ -6122,9 +6085,9 @@ The second example which highlights the difficulty in computing denominator type
 
 <span id="page-197-0"></span>15.6. The Gelfond–Schnirelman topic. Recall the numerology of the very basic special case of Theorem 2.7.10 on which we based our arithmetic characterization of the logarithm: the slit plane domain  $\Omega := \mathbb{C} \setminus [1, \infty)$  has conformal mapping radius  $\rho(\Omega, 0) = 4$  with Riemann map  $\varphi(z) = 4z/(1+z)^2$ , and it admits the transcendental analytic function  $\log(1-x) = -\sum_{n=1}^{\infty} x^n/n$  whose denominator type can be expressed into the form (2.7.8) with r = 1 and  $b_1 = 1$ . We have  $(2/3) \log 4 = 0.924196 \dots$  for the right-hand side of (2.7.9) in this example.
 
-This broaches another popular topic that was considered [Chu83a, § II], [FW08, pages 493–494], presumably for its methodological relevance, by several of the creators of the arithmetic theory of G-functions that we described in § 15.1. This is the old idea of Gelfond and Schnirelman who observed in 1936 that some prime counting lower bound  $\pi(X) > (\log 2)X/\log X$  for all  $X \gg 1$  follows at one stroke just by remarking upon the pointwise  $\leq 4^{-n}$  integrand in  $[1, \ldots, 2n+1] \int_0^1 (t-t^2)^n dt \in \mathbb{N}_{>0}$ . Using the functional bad approximability property § 3.3.7 of  $\log(1-x)$  (the normality of the Hermite–Padé table), the use of the prime number theorem in the proof of Theorem 2.7.2 can be turned around to devise a Gelfond–Schnirelman style elementary proof of the integrated prime counting function estimate  $\int_1^X \psi(t) dt > (4/3) \log 2 \cdot X^2/2$ , for all sufficiently big X. The coefficient here is slightly better than Chebyshev's  $\log \left(2^{1/2}3^{1/3}5^{1/5}30^{-1/30}\right) = 0.921292\ldots$ , and now the point is that this proof is not really new: it is an isomorphic argument to Bombieri, Nair,
+This broaches another popular topic that was considered [Chu83a, § II], [FW08, pages 493–494], presumably for its methodological relevance, by several of the creators of the arithmetic theory of G-functions that we described in § 15.1. This is the old idea of Gelfond and Schnirelman who observed in 1936 that some prime counting lower bound  $\pi(X) > (\log 2)X/\log X$  for all  $X \gg 1$  follows at one stroke just by remarking upon the pointwise  $\leq 4^{-n}$  integrand in  $[1, \ldots, 2n+1] \int_0^1 (t-t^2)^n dt \in \mathbb{N}_{>0}$ . Using the functional bad approximability property § 3.3.7 of  $\log(1-x)$  (the normality of the Hermite–Padé table), the use of the prime number theorem in the proof of Theorem 2.7.2 can be turned around to devise a Gelfond–Schnirelman style elementary proof of the integrated prime counting function estimate  $\int_1^X \psi(t) dt > (4/3) \log 2 \cdot X^2/2$ , for all sufficiently big X. The coefficient here is slightly better than Chebyshev's  $\log \left(2^{1/2}3^{1/3}5^{1/5}30^{-1/30}\right) = 0.921292\ldots$ , and now the point is that this proof is not really new: it is an isomorphic argument to Bombieri, Nair, and Chudnovsky's opening estimates which they got from using the discriminant[^49] polynomial in the multivariable method; see [\[Chu83a,](#page-212-8) page 94], and note that the Cauchy determinant from the proof of [\[Nai82,](#page-214-26) Theorem 1] is none other than the Hankel determinant of the function log(1 − x) as applied to our Remark [1.2.5.](#page-7-0) As the logic of the prime number theorem can be reversed in every single one of our arithmetic holonomy bounds, one cannot help but be curious about the denominator arithmetic in "asymptotic near-misses" of our holonomy bounds.
 
-<span id="page-198-3"></span>and Chudnovsky's opening estimates which they got from using the discriminant[49](#page-198-2) polynomial in the multivariable method; see [\[Chu83a,](#page-212-8) page 94], and note that the Cauchy determinant from the proof of [\[Nai82,](#page-214-26) Theorem 1] is none other than the Hankel determinant of the function log(1 − x) as applied to our Remark [1.2.5.](#page-7-0) As the logic of the prime number theorem can be reversed in every single one of our arithmetic holonomy bounds, one cannot help but be curious about the denominator arithmetic in "asymptotic near-misses" of our holonomy bounds.
+<span id="page-198-3"></span>
 
 <span id="page-198-0"></span>15.7. A historical note and acknowledgments. We originally conceived of our new approach to irrationality in 2020, starting with an easy proof of the irrationality of the 2-adic avatar of ζ(5) (which now we finally exposit in a companion paper [\[CDT24\]](#page-211-4)), and even during that year we realized with the help of [\[Zag09\]](#page-217-0) that the method could apply in principle to L(2, χ−3). However, at the time, the holonomy bounds that we could prove following [\[And89,](#page-209-5) § VIII] were totally insufficient, as explained in § [2.](#page-10-0) Our first serious improvements — such as [\(2.2.3\)](#page-12-2) — over Andr´e's holonomy bound (sup<sup>T</sup> log |φ|) / (log |φ ′ (0)| − τ ) were still insufficient for this rather (as it seemed back then!) elusive application, but we found them nonetheless to carry a certain asymptotic precision which was the key to the proof [\[CDT21\]](#page-211-2) of the unbounded denominators conjecture (the case τ = 0 of algebraic functions). The paper [\[BC22\]](#page-210-2) cites [\[CDT21\]](#page-211-2) as a significant influence. In turn, [\[BC22\]](#page-210-2), which implicitly already has the bound [\(2.2.5\)](#page-12-3), has clearly been a crucial inspiration for our present paper, and (in part) it was by trying to synthesize our ideas with those of [\[BC22\]](#page-210-2) that lead to the optimal holonomy bounds here.
 
@@ -6142,8 +6105,6 @@ $$h := \lambda + \frac{\lambda}{\lambda - 1} = -256q \prod_{n=1}^{\infty} (1 + q
 For any biholomorphic map ψ : D → Ω ⊂ D with ψ(0) = 0, let φ = h(ψ(x)). Our task is to choose a function ψ for which:
 
 (1) The image of ψ inside D avoids all preimages of the point −1/72 under h except for the one preimage 0.0000541 . . . ∈ R. (This is the only preimage on the real line.)
-
-<span id="page-198-2"></span><sup>49</sup>In Bombieri's case, this inquiry led to the re-discovery of the Selberg integral and, bearing with this for the true mathematical fruit, the historic proof of the Dyson–Mehta conjecture along with cases of the Macdonald conjectures. This is the story recounted in [\[FW08,](#page-213-24) §§ 1.2, 1.3].
 
 (2) The quantity (compare equation (7.0.3))
 
@@ -6211,8 +6172,7 @@ One key property is that, for a wide range of parameters, the gobble is visually
 
 <span id="page-201-1"></span>Lemma A.2.2. The conformal radius of Gob(r, e, f)(D) centered at z = 0 is equal to
 
-$$r \cdot \frac{(e^2-1)(f^2-1)}{(e^2+1)(f^2+1)}$$
-.
+$$r \cdot \frac{(e^2 - 1)(f^2 - 1)}{(e^2 + 1)(f^2 + 1)}.$$
 
 <span id="page-201-0"></span>A.3. Slits. For a real number r ∈ (0, 1), a conformal isomorphism
 
@@ -6239,9 +6199,7 @@ We include a sketch of the derivation of the map [\(A.3.1\)](#page-201-2). The s
 $$z\mapsto z/(1+z)^2,$$
   $0\mapsto 0; \quad -1\mapsto \infty; \quad 1\mapsto 1/4; \quad -r\mapsto -r/(1-r)^2,$  with inverse  $z\mapsto \frac{1-2z+\sqrt{1-4z}}{2z},$ 
 
-takes our slit disc D ∖ (−1, −r] conformally isomorphically onto the z 7→ 1/z image of P<sup>1</sup> ∖ -−(1 − r) <sup>2</sup>/r, 4 . Now a line segment [A, B] ⊂ R has transfinite diameter ([∞]-capacitance) equal to a quarter of its length. This already proves the formula [\(A.3.2\)](#page-201-3) on the conformal size, for the complement in P<sup>1</sup> = C ∪ {∞} of a contractible compact K ⊂ C is a topological disc whose Riemann mapping radius from ∞ is equal to the reciprocal of the transfinite diameter of K. For the actual Riemann map [\(A.3.1\)](#page-201-2), we continue further by observing that the inverse Riemann
-
-map from  $\infty$  for a segment complement  $\mathbf{P}^1 \setminus [A, B]$  in the Riemann sphere is given by a square root function:
+takes our slit disc D ∖ (−1, −r] conformally isomorphically onto the z 7→ 1/z image of P<sup>1</sup> ∖ -−(1 − r) <sup>2</sup>/r, 4 . Now a line segment [A, B] ⊂ R has transfinite diameter ([∞]-capacitance) equal to a quarter of its length. This already proves the formula [\(A.3.2\)](#page-201-3) on the conformal size, for the complement in P<sup>1</sup> = C ∪ {∞} of a contractible compact K ⊂ C is a topological disc whose Riemann mapping radius from ∞ is equal to the reciprocal of the transfinite diameter of K. For the actual Riemann map [\(A.3.1\)](#page-201-2), we continue further by observing that the inverse Riemann map from  $\infty$  for a segment complement  $\mathbf{P}^1 \setminus [A, B]$  in the Riemann sphere is given by a square root function:
 
 $$\mathbf{P}^1 \smallsetminus [A,B] \xrightarrow{\simeq} \mathbf{H}, \quad z \mapsto i\sqrt{(z-A)/(z-B)}, \quad \infty \mapsto i,$$
  with inverse  $z \mapsto \frac{A+Bz^2}{1+z^2}, \quad i \mapsto \infty.$ 
@@ -6373,7 +6331,7 @@ $$\mathcal{I}_D(T) := \left\{ (Q_1, \dots, Q_m) \in \mathbf{Z}[x] : Q_i(x) = \su
 
 of cardinality
 
-$$#\mathcal{I}_D = T^{mD}. (B.1.2)$$
+$$\#\mathcal{I}_D = T^{mD}. (B.1.2)$$
 
 By the assumed  $\mathbf{Q}(x)$ -linear independence of the m formal power series  $f_i(x) \in \mathbf{Q}[x]$ , the **Z**-module evaluation map
 
@@ -6711,3 +6669,17 @@ Department of Mathematics, California Institute of Technology, Pasadena, CA 9112
 Email address: yungqing.tang@berkeley.edu
 
 Department of Mathematics, University of California, Berkeley, Evans Hall, Berkeley, CA 94720, USA
+
+[^5]: A natural framework would be the construction and comparison of integrable connections over formal-analytic arithmetic varieties and their algebraizations. We do not attempt to get into such a concept in the present paper, apart from raising one specific finiteness problem in § [15.2,](#page-192-0) but we do hope to turn to it on another occasion.
+
+[^13]: Here basically amounting to the maximality of the central multinomial coefficients, cf. Lemma [6.2.4.](#page-72-1)
+
+[^24]: Even upon including all k ∈ [0, D] <sup>d</sup>, that is once again ignoring the k ∈ P d ϵ constraint.
+
+[^30]: These are actually the same statement upon changing φ(z) to φ(rkz) and r to rh/rk, if h ≤ k.
+
+[^32]: Possibly up to considering other φ in addition to φr, as in Theorems [6.0.2](#page-65-1) or [7.1.13.](#page-92-0) Such variations are straightforward to incorporate as well, but we refrain from doing this here.
+
+[^41]: We omit the details, but the enterprising reader can find them in the latex source code for this paper available on the arXiv.
+
+[^49]: In Bombieri's case, this inquiry led to the re-discovery of the Selberg integral and, bearing with this for the true mathematical fruit, the historic proof of the Dyson–Mehta conjecture along with cases of the Macdonald conjectures. This is the story recounted in [\[FW08,](#page-213-24) §§ 1.2, 1.3].

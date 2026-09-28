@@ -44,9 +44,7 @@ Given *n* ∈ N, its representation in rational base 3/2 is the unique expressio
 
 $$n = \sum_{i=0}^{k} \frac{a_i}{2} \left(\frac{3}{2}\right)^i$$
 
-*<sup>b</sup>* CNRS FR 2037, France
-
-with digits  $a_i \in \{0, 1, 2\}$  for all  $i \ge 0$  and  $a_k \ne 0$  if  $n \ge 1$ . We then denote the corresponding word in  $\{0, 1, 2\}^*$  by
+*<sup>b</sup>* CNRS FR 2037, France with digits  $a_i \in \{0, 1, 2\}$  for all  $i \ge 0$  and  $a_k \ne 0$  if  $n \ge 1$ . We then denote the corresponding word in  $\{0, 1, 2\}^*$  by
 
 $$\langle n \rangle = a_k a_{k-1} \cdots a_0.$$
 

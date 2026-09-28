@@ -26,7 +26,7 @@ Thus (1.1) can be reformulated by saying that  $D_n(S, x) = o(n), n \to \infty$ 
 
 It was discovered that for certain special sets S, a far better estimate for the discrepancy can be given. Hecke [17] and Ostrowski [24, 25] showed that if  $I \subset \mathbb{T}$  is an interval with length in  $\mathbb{Z}\alpha + \mathbb{Z}$  then  $D_n(I, x)$  remains bounded as  $n \to \infty$ . The converse to this result, conjectured by Erdős and Szüsz in [5], was confirmed by Kesten [20], who proved that the discrepancy  $D_n(I, x)$  is bounded only if the length of I is in  $\mathbb{Z}\alpha + \mathbb{Z}$ .
 
-The study of this phenomenon for sets more general than intervals, and in higher dimensions, has led to the notion of a *bounded remainder set* (BRS). A measurable set
+The study of this phenomenon for sets more general than intervals, and in higher dimensions, has led to the notion of a bounded remainder set (BRS). A measurable set
 
 Date: October 21, 2014.
 
@@ -734,9 +734,7 @@ Finally, we show that every Riemann measurable BRS admits a Riemann integrable t
 
 <span id="page-18-1"></span>**Proposition 4.1.** Let S and S' be two bounded, measurable sets in  $\mathbb{R}^d$ . Suppose that S and S' are equidecomposable using only translations by vectors in  $\mathbb{Z}\alpha + \mathbb{Z}^d$ . If S is a bounded remainder set, then so is S'.
 
-*Proof.* We assume that S may be partitioned into a finite number of measurable subsets  $S_i$ , and that each  $S_i$  may be translated by a vector  $\gamma_i \in \mathbb{Z}\alpha + \mathbb{Z}^d$ , such that the translated
-
-sets  $S'_j := S_j + \gamma_j$  form, up to measure zero, a partition of S'. We also assume that S is a BRS, so there is a function  $g \in L^{\infty}(\mathbb{T}^d)$  such that
+*Proof.* We assume that S may be partitioned into a finite number of measurable subsets  $S_i$ , and that each  $S_i$  may be translated by a vector  $\gamma_i \in \mathbb{Z}\alpha + \mathbb{Z}^d$ , such that the translated sets  $S'_j := S_j + \gamma_j$  form, up to measure zero, a partition of S'. We also assume that S is a BRS, so there is a function  $g \in L^{\infty}(\mathbb{T}^d)$  such that
 
 $$\chi_S(x) - \text{mes } S = g(x) - g(x - \alpha)$$
  a.e.
@@ -956,9 +954,7 @@ up to measure zero. This completes the proof of Theorem 2.
 
 **Remarks.** (i) Observe that we have actually constructed a partition of A which is reassembled to obtain B using only translations by vectors in  $\mathbb{Z}^+\alpha + \mathbb{Z}^d$  (where  $\mathbb{Z}^+$  is the set of non-negative integers).
 
-(ii) The pieces of the partition are constructed by a finite number of translations, intersections and differences, starting from the sets A, B and the unit cube Q. It
-
-follows that if A and B are polytopes, then the pieces of the partition constructed will be polytopes as well.
+(ii) The pieces of the partition are constructed by a finite number of translations, intersections and differences, starting from the sets A, B and the unit cube Q. It follows that if A and B are polytopes, then the pieces of the partition constructed will be polytopes as well.
 
 4.6. Characterization of Riemann measurable bounded remainder sets. The characterization given by Corollary 3 now follows.
 
@@ -992,7 +988,7 @@ Proof of Theorem 3.8. Let  $P_0$  be the parallelepiped spanned by the vectors  
 
 ## <span id="page-24-0"></span>5. Polytopes of bounded remainder and Hadwiger invariants
 
-In this section we use the characterization of Riemann measurable bounded remainder sets to study polytopes of bounded remainder. The approach is based on the concept of *additive invariants*.
+In this section we use the characterization of Riemann measurable bounded remainder sets to study polytopes of bounded remainder. The approach is based on the concept of additive invariants.
 
 Recall that if G is a group of motions of the space  $\mathbb{R}^d$ , then a function  $\varphi$  defined on the set of all polytopes is said to be an additive G-invariant if (i) it is additive, namely if  $S_1, S_2$  are two polytopes with disjoint interiors then  $\varphi(S_1 \cup S_2) = \varphi(S_1) + \varphi(S_2)$ ; and (ii) it is invariant under motions of the group G, that is  $\varphi(S) = \varphi(g(S))$  whenever S is a polytope and  $g \in G$ . It is clear that a necessary condition for two polytopes S and S' to be G-equidecomposable is that  $\varphi(S) = \varphi(S')$  for any additive G-invariant  $\varphi$ .
 
@@ -1160,9 +1156,7 @@ The set  $T(P_t)$  is also a parallelepiped, spanned by the vectors  $Tw_1(t), \
 
 $$\sum_{j \in I} Tw_j(t),$$
 
-where J goes through all subsets of  $\{1, 2, ..., d\}$ . The vertex which corresponds to the empty subset lies at the origin, and by Theorem 5.4 it must differ from at least one
-
-other vertex by a vector in  $\mathbb{Z}\beta + \mathbb{Z}^d$ . We conclude that there exists a non-empty subset  $J_t$  of  $\{1, 2, \ldots, d\}$  such that
+where J goes through all subsets of  $\{1, 2, ..., d\}$ . The vertex which corresponds to the empty subset lies at the origin, and by Theorem 5.4 it must differ from at least one other vertex by a vector in  $\mathbb{Z}\beta + \mathbb{Z}^d$ . We conclude that there exists a non-empty subset  $J_t$  of  $\{1, 2, \ldots, d\}$  such that
 
 $$\sum_{j \in J_t} Tw_j(t) \in \mathbb{Z}\beta + \mathbb{Z}^d.$$
 

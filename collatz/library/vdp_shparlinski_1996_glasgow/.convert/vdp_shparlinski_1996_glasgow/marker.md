@@ -99,9 +99,7 @@ $$R_{-1}(X) = \sum_{i=0}^{d} \frac{n!}{i!} \sum_{j=0}^{n} t_{i,j} X^{n+i-j} \sum
 
 It is evident that at least one of the polynomials above is not identical to zero.  $\Box$ 
 
-Proof of the theorem: Part 1. As in the proof of Lemma 1 we obtain a representation (2) of the  $A_h$  as a power sum with the  $P_i(h)$  constants and the  $\alpha_i$  roots of unity,  $i=1,\ldots,m$ . Thus the only poles of the generating function f(X) are the reciprocals  $1/\alpha_i$ ,  $i=1,\ldots,m$ , and they are roots of unity. On the other hand, it follows from Lemma 2 that all poles of f(X) are zeros of the first non-zero polynomial among  $R_d, R_{d-1}, \ldots, R_0$ . Each is of degree at most n. Therefore, the degree of the field extension  $\mathbb{Q}(\alpha_1,\ldots,\alpha_m)$ , is at most n. Also, it is well known that if  $\alpha$  is a root of unity of degree N and T is the minimal positive integer t such that  $\alpha^t = 1$ —we shall refer to T as the period of  $\alpha$ —then  $\phi(T) = N$ , where  $\phi(T)$  is the Euler function. Thus if  $T_1, \ldots, T_m$  are the periods of  $\alpha_1, \ldots, \alpha_m$ , respectively, then  $\tau \leq LCM(T_1, \ldots, T_m)$ . The maximal possible value of this
-
-least common multiple is estimated in [2, Theorem 1] as exp((6« *\ogn)m)* and the bound for T follows.
+Proof of the theorem: Part 1. As in the proof of Lemma 1 we obtain a representation (2) of the  $A_h$  as a power sum with the  $P_i(h)$  constants and the  $\alpha_i$  roots of unity,  $i=1,\ldots,m$ . Thus the only poles of the generating function f(X) are the reciprocals  $1/\alpha_i$ ,  $i=1,\ldots,m$ , and they are roots of unity. On the other hand, it follows from Lemma 2 that all poles of f(X) are zeros of the first non-zero polynomial among  $R_d, R_{d-1}, \ldots, R_0$ . Each is of degree at most n. Therefore, the degree of the field extension  $\mathbb{Q}(\alpha_1,\ldots,\alpha_m)$ , is at most n. Also, it is well known that if  $\alpha$  is a root of unity of degree N and T is the minimal positive integer t such that  $\alpha^t = 1$ —we shall refer to T as the period of  $\alpha$ —then  $\phi(T) = N$ , where  $\phi(T)$  is the Euler function. Thus if  $T_1, \ldots, T_m$  are the periods of  $\alpha_1, \ldots, \alpha_m$ , respectively, then  $\tau \leq LCM(T_1, \ldots, T_m)$ . The maximal possible value of this least common multiple is estimated in [2, Theorem 1] as exp((6« *\ogn)m)* and the bound for T follows.
 
 Moreover, *(Ah)* is pure periodic. Assume that this is not so, and that *k* is minimal so that *Ak ¥=Ak-?.* Then *Ak+r = Ak+r-T* for all integer *r* > 1. In particular, from (1) we obtain
 
@@ -314,9 +312,7 @@ In respect of the general case we ask:
 
 OPEN QUESTION 2. *Does the collection of all linear recurrence sequences, satisfying equations with leading coefficient S0(h) without an integer zero, form a ring?*
 
-Given a positive answer to this question, one can bound *VN(A)* from below in any
-
-field, independent of any bounds for the height of the polynomials coefficients or for their zeros. Certainly a most interesting generalization would be on sequences over p-adic fields. The following question could be the first step in this direction.
+Given a positive answer to this question, one can bound *VN(A)* from below in any field, independent of any bounds for the height of the polynomials coefficients or for their zeros. Certainly a most interesting generalization would be on sequences over p-adic fields. The following question could be the first step in this direction.
 
 OPEN QUESTION 3. Can the approach of this paper be adjusted to get non-trivial lower bounds in p-adic norms of sequences of rational numbers satisfying the equation (1)?
 

@@ -116,9 +116,7 @@ Not surprisingly, results of a probabilistic nature abound concerning these 3x +
 
 $$\sum_{i=1}^{\infty} [1 + 2i + i \log_2 3] \frac{c_i}{2^{[i \log_2 3]}} \approx 9.477955$$
 
-where  $c_i$  is the number of sequences containing 3/2 and 1/2 with exactly i 3/2's such that the product of the whole sequence is less than 1, but the product
-
-of any initial sequence is greater than 1. Note that this formula bypasses the pesky "+1", perhaps justified asymptotically. This seems to be borne out in Wagon's numerical testing of stopping times for odd numbers up to n = 10<sup>9</sup> , which matches well with the approximation given above.
+where  $c_i$  is the number of sequences containing 3/2 and 1/2 with exactly i 3/2's such that the product of the whole sequence is less than 1, but the product of any initial sequence is greater than 1. Note that this formula bypasses the pesky "+1", perhaps justified asymptotically. This seems to be borne out in Wagon's numerical testing of stopping times for odd numbers up to n = 10<sup>9</sup> , which matches well with the approximation given above.
 
 ### 2.2 Total Stopping Time
 
@@ -180,9 +178,7 @@ For pictorial representations of stopping times for an extension of T, see Dumon
 
 The topic of stopping times is intricately linked with the Collatz tree or Collatz graph, the directed graph whose vertices are predecessors of one via the map T. It is depicted in Figure 2.3.
 
-The structure of the Collatz graph has attracted some attention. Andaloro[4](2002) studied results about the connectedness of subsets of the Collatz graph. Urvoy[79](2000)
-
-proved that the Collatz graph is non-regular, in the sense that it does not have a decidable monadic second order theory; this is related to the work of Conway mentioned in Section 4.
+The structure of the Collatz graph has attracted some attention. Andaloro[4](2002) studied results about the connectedness of subsets of the Collatz graph. Urvoy[79](2000) proved that the Collatz graph is non-regular, in the sense that it does not have a decidable monadic second order theory; this is related to the work of Conway mentioned in Section 4.
 
 Instead of analyzing how fast iterates approach one, one may consider the set of numbers which approach a given number a, that is, the predecessor set of a:
 
@@ -232,9 +228,7 @@ Wirsching proves the implication
 
 $$\liminf_{n\to\infty}\frac{s_n(a)}{\beta^n}>0\Longrightarrow Z_a(x)\geq C\left(\frac{x}{a}\right)^{\log_2\beta} \text{ for some constant } C>0 \text{ and large } x.$$
 
-Since  $e_l(k, a)$  depends on a only through its residue class to modulo  $3^l$ , Wirsching considers the functions  $e_l(k, \cdot)$  whose domain is  $\mathbb{Z}_3$ , the group of 3-adic integers. Since  $e_l(k, a) = 0$  whenever  $l \geq 1$  and 3|a, the set  $\{e_l(k, \cdot) : l \geq 1, k \geq 0\}$  is a family of functions on the compact topological group  $\mathbb{Z}_3^*$  of invertible 3-adic integers. This application of 3-adic integers to the 3x + 1 Problem was first seen in Wirsching[86](1994), and similar analysis was also done by Applegate
-
-and Lagarias[8](1995). The functions  $e_l(k,\cdot)$  are integrable with respect to  $\mathbb{Z}_3^*$ 's unique normalized Haar measure, yielding the 3-adic average
+Since  $e_l(k, a)$  depends on a only through its residue class to modulo  $3^l$ , Wirsching considers the functions  $e_l(k, \cdot)$  whose domain is  $\mathbb{Z}_3$ , the group of 3-adic integers. Since  $e_l(k, a) = 0$  whenever  $l \geq 1$  and 3|a, the set  $\{e_l(k, \cdot) : l \geq 1, k \geq 0\}$  is a family of functions on the compact topological group  $\mathbb{Z}_3^*$  of invertible 3-adic integers. This application of 3-adic integers to the 3x + 1 Problem was first seen in Wirsching[86](1994), and similar analysis was also done by Applegate and Lagarias[8](1995). The functions  $e_l(k,\cdot)$  are integrable with respect to  $\mathbb{Z}_3^*$ 's unique normalized Haar measure, yielding the 3-adic average
 
 $$\bar{e}_l(k) := \int_{\mathbf{Z}_3^*} e_l(k, a) da = \frac{1}{2 \cdot 3^{l-1}} \begin{pmatrix} k+l \\ l \end{pmatrix}.$$
 
@@ -264,9 +258,7 @@ for some  $q_m$  such that  $1 \le q_m \le 2^{k_1 + k_2 + \dots + k_m}$ . Moreov
 
 $$F^{(k_1)}F^{(k_2)}\cdots F^{(k_m)}(\sigma^{(k_1,k_2,\dots,k_m,\epsilon)}) = \{6\cdot(3^mp+r)+\delta\}$$
 
-for some r and  $\delta$  satisfying  $1 \le r \le 3^m$ ,  $\delta = \pm 1$ . Results in this spirit may be found in Andrei *et al.*[5](2000) and Kuttler[44](1994). Sinai uses this result
-
-to obtain some distributional information regarding trajectories of F. Let 1 ≤ m ≤ M, x<sup>0</sup> ∈ u and
+for some r and  $\delta$  satisfying  $1 \le r \le 3^m$ ,  $\delta = \pm 1$ . Results in this spirit may be found in Andrei *et al.*[5](2000) and Kuttler[44](1994). Sinai uses this result to obtain some distributional information regarding trajectories of F. Let 1 ≤ m ≤ M, x<sup>0</sup> ∈ u and
 
 $$\omega\left(\frac{m}{M}\right) = \frac{\log(F^{(m)}(x_0)) - \log(x_0) + m(2\log 2 - \log 3)}{\sqrt{M}}.$$
 
@@ -284,11 +276,9 @@ in which every power of 3 appears up to 3 k . For a fixed k, each n has at most 
 
 # 4 Reduction to Residue Classes and Other Sets
 
-Once one is convinced that the 3x + 1 problem is true, a natural approach is to find subsets S ⊂ Z <sup>+</sup> such that proving the conjecture on S implies it is true on Z <sup>+</sup>. It is obvious this holds if <sup>S</sup> <sup>=</sup> {<sup>x</sup> : <sup>x</sup> <sup>≡</sup> <sup>3</sup> mod <sup>4</sup>} since numbers in the other residue classes decrease after one or two iterations. Puddu[63](1986) and Cadogan[19](1984) showed that this works if S = {x : x ≡ 1 mod 4}. The work of B¨ohm and Sontacchi[14](1978) implies that m odd T-iterates of x
+Once one is convinced that the 3x + 1 problem is true, a natural approach is to find subsets S ⊂ Z <sup>+</sup> such that proving the conjecture on S implies it is true on Z <sup>+</sup>. It is obvious this holds if <sup>S</sup> <sup>=</sup> {<sup>x</sup> : <sup>x</sup> <sup>≡</sup> <sup>3</sup> mod <sup>4</sup>} since numbers in the other residue classes decrease after one or two iterations. Puddu[63](1986) and Cadogan[19](1984) showed that this works if S = {x : x ≡ 1 mod 4}. The work of B¨ohm and Sontacchi[14](1978) implies that m odd T-iterates of x equals (3/2)m(<sup>x</sup> <sup>+</sup> 1) <sup>−</sup> 1, hence odds must eventually become even. Coupling this with the dynamics of integers in Z<sup>4</sup> (see Figure 3b) implies both S = {x : x ≡ 1 mod 4} and S = {x : x ≡ 2 mod 4} are sufficient. Similarly, Figure 3a indicates S = {x : x ≡ 1 mod 3} or S = {x : x ≡ 2 mod 3} suffice. Andaloro[3](2000) has improved these to S = {x : x ≡ 1 mod 16}. All of these sets have an easily computed positive density, the lowest being Andaloro's set S at 1/16. Korec and Znam[40](1987) significantly improve this by showing the sufficiency of the set S = {x : x ≡ a mod p <sup>n</sup>} where <sup>p</sup> is an odd prime, <sup>a</sup> is <sup>a</sup> primitive root mod p 2 , p 6|a, and n ∈ Z <sup>+</sup>. This set has density p <sup>−</sup><sup>n</sup> which can be made arbitrarily small. In a similar vein, Yang[88](1998) proved the sufficiency of the set
 
 Figure 3: Dynamics of Integers (a) mod 3 and (b) mod 4.
-
-equals (3/2)m(<sup>x</sup> <sup>+</sup> 1) <sup>−</sup> 1, hence odds must eventually become even. Coupling this with the dynamics of integers in Z<sup>4</sup> (see Figure 3b) implies both S = {x : x ≡ 1 mod 4} and S = {x : x ≡ 2 mod 4} are sufficient. Similarly, Figure 3a indicates S = {x : x ≡ 1 mod 3} or S = {x : x ≡ 2 mod 3} suffice. Andaloro[3](2000) has improved these to S = {x : x ≡ 1 mod 16}. All of these sets have an easily computed positive density, the lowest being Andaloro's set S at 1/16. Korec and Znam[40](1987) significantly improve this by showing the sufficiency of the set S = {x : x ≡ a mod p <sup>n</sup>} where <sup>p</sup> is an odd prime, <sup>a</sup> is <sup>a</sup> primitive root mod p 2 , p 6|a, and n ∈ Z <sup>+</sup>. This set has density p <sup>−</sup><sup>n</sup> which can be made arbitrarily small. In a similar vein, Yang[88](1998) proved the sufficiency of the set
 
 $$\left\{ n : n \equiv 3 + \frac{10}{3} (4^k - 1) \bmod 2^{2k+2} \right\}$$
 
@@ -452,11 +442,9 @@ Chamberland shows that any cycle on Z <sup>+</sup> must be locally attractive. B
 
 $$A_1 := \{1, 2\}, \quad A_2 := \{1.192531907..., 2.138656335...\}.$$
 
-Chamberland conjectures that these are the only two attractive cycles of f on lR <sup>+</sup>. This is equivalent to the 3x + 1 problem. It is also shown that a monitonically increasing divergent orbit exists. Chamberland compactifies the map via the homeomorphism σ(x) = 1/x on [µ1, ∞) (µ<sup>1</sup> is the first positive
+Chamberland conjectures that these are the only two attractive cycles of f on lR <sup>+</sup>. This is equivalent to the 3x + 1 problem. It is also shown that a monitonically increasing divergent orbit exists. Chamberland compactifies the map via the homeomorphism σ(x) = 1/x on [µ1, ∞) (µ<sup>1</sup> is the first positive fixed point of the map f), yielding a dynamically equivalent map h defined on [0, µ1] as
 
 Figure 4: Julia set of Chamberland's map extended to the complex plane
-
-fixed point of the map f), yielding a dynamically equivalent map h defined on [0, µ1] as
 
 $$h(x) = \begin{cases} \frac{4x}{4+x-(2+x)\cos(\pi x)}, & x \in (0, \mu_1] \\ 0, & x = 0 \end{cases}$$
 
@@ -486,11 +474,9 @@ There have been many investigations of maps which have similar dynamics to T but
 
 Belaga and Mignotte[10](1998) considered the "3x+d" problem, and conjecture that for any odd d ≥ −1 and not divisible by three, all integer orbits enter a finite set (hence every orbit is eventually periodic). Note that the "3x − 1" problem is equivalent to the 3x+1 problem on the negative integers, considered in the previous section.
 
-Another obvious generalization is the class of "qx+1" problems. Steiner[72, 73](1981) extended his cycle results and showed that for q = 5, there is only one non-trivial circuit (13 → 208 → 13), while q = 7 has no non-trivial circuits. Franco and Pomerance[32](1995) showed that if q is a Wieferich number<sup>2</sup> , then some x ∈ Z <sup>+</sup> never iterates to one. Crandall[26](1978) conjectured that this is
+Another obvious generalization is the class of "qx+1" problems. Steiner[72, 73](1981) extended his cycle results and showed that for q = 5, there is only one non-trivial circuit (13 → 208 → 13), while q = 7 has no non-trivial circuits. Franco and Pomerance[32](1995) showed that if q is a Wieferich number<sup>2</sup> , then some x ∈ Z <sup>+</sup> never iterates to one. Crandall[26](1978) conjectured that this is true for any odd q ≥ 5. Wirsching[87](1998) offers a heuristic argument using p-adic averages that for q ≥ 5, the qx + 1 problem admits either a divergent trajectory or infinitely-many different periodic orbits.
 
 <sup>2</sup>An odd integer q is called a Wieferich number if 2 <sup>l</sup>(q) ≡ 1 mod q 2 , where l(q) is the order
-
-true for any odd q ≥ 5. Wirsching[87](1998) offers a heuristic argument using p-adic averages that for q ≥ 5, the qx + 1 problem admits either a divergent trajectory or infinitely-many different periodic orbits.
 
 Mignosi[55](1995) looked at a related generalization, namely
 

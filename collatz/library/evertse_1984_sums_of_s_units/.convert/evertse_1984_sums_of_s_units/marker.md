@@ -63,9 +63,7 @@ Let S be a finite set of primes on K, enclosing  $S_{\infty}$ . An S-unit is by 
 
 (i) all 
 $$x_k$$
- are S-integers (6)
-
-and
+ are S-integers (6) and
 
 (ii) 
 $$\prod_{v \in S} \prod_{k=0}^{n} ||x_k||_v \le c \cdot H(X)^d$$
@@ -207,9 +205,7 @@ Hence by Theorem 4, the  $x \in O_K^{n+1}$  satisfying (18), (19), (20) already 
 
 $$x_0 + x_1 + \ldots + x_m = \beta_{l_0} x_{l_0} + \beta_{l_1} x_{l_1} + \ldots + \beta_{l_n} x_{l_n} \quad (0 \le u < m). (22)$$
 
-We may assume that no subsums of the right-hand side are equal to zero by cancelling some of the terms  $\beta_{j_1}x_{j_1}$  if possible. We now show that all points  $x \in O_K^{n+1}$  satisfying (18), (19), (20), (22) also satisfy (14) with a constant C depending only on  $\epsilon$ , m, K, S, the permutations in (19) and the tuple  $(\beta_{j_0}, \ldots, \beta_{j_u})$ . Since we have only finitely many permutations of  $(0, 1, \ldots, m)$  and a finite set of tuples  $(\beta_{j_0}, \ldots, \beta_{j_u})$  which depends only on m, K, S,  $\epsilon$  and the permutations in (19), this suffices. Let  $\mathscr{V}_1 = \{j_0, j_1, \ldots, j_u\}, \mathscr{V}_2 = \{0, 1, \ldots, m\} - \mathscr{V}_1$ , let  $T_1$  be the subset of T such that  $i_{0v} \in \mathscr{V}_1$  and  $T_2$  the subset of T such that  $i_{0v} \in \mathscr{V}_2$ . The constants  $c_3, c_4, \ldots$  will depend only on  $\epsilon$ , K, S, m, the permutations in (19) and the tuple  $(\beta_{j_0}, \ldots, \beta_{j_u})$ . Let  $\delta$  be a number in K such that  $\delta\beta_{j_0}, \ldots, \delta\beta_{j_u}$  are algebraic integers and put  $z_l = \delta\beta_{l_l}x_{l_l}$  for  $l = 0, 1, \ldots, u, z = (z_0, z_1, \ldots, z_0)$ 
-
-zu). By (22) and the induction hypothesis we have
+We may assume that no subsums of the right-hand side are equal to zero by cancelling some of the terms  $\beta_{j_1}x_{j_1}$  if possible. We now show that all points  $x \in O_K^{n+1}$  satisfying (18), (19), (20), (22) also satisfy (14) with a constant C depending only on  $\epsilon$ , m, K, S, the permutations in (19) and the tuple  $(\beta_{j_0}, \ldots, \beta_{j_u})$ . Since we have only finitely many permutations of  $(0, 1, \ldots, m)$  and a finite set of tuples  $(\beta_{j_0}, \ldots, \beta_{j_u})$  which depends only on m, K, S,  $\epsilon$  and the permutations in (19), this suffices. Let  $\mathscr{V}_1 = \{j_0, j_1, \ldots, j_u\}, \mathscr{V}_2 = \{0, 1, \ldots, m\} - \mathscr{V}_1$ , let  $T_1$  be the subset of T such that  $i_{0v} \in \mathscr{V}_1$  and  $T_2$  the subset of T such that  $i_{0v} \in \mathscr{V}_2$ . The constants  $c_3, c_4, \ldots$  will depend only on  $\epsilon$ , K, S, m, the permutations in (19) and the tuple  $(\beta_{j_0}, \ldots, \beta_{j_u})$ . Let  $\delta$  be a number in K such that  $\delta\beta_{j_0}, \ldots, \delta\beta_{j_u}$  are algebraic integers and put  $z_l = \delta\beta_{l_l}x_{l_l}$  for  $l = 0, 1, \ldots, u, z = (z_0, z_1, \ldots, z_0)$ zu). By (22) and the induction hypothesis we have
 
 $$\left(\prod_{k=0}^{m}\prod_{v\in S}\|x_{k}\|_{v}\right)\prod_{v\in T}\|x_{0}+x_{1}+\ldots+x_{m}\|_{v}$$
 
@@ -341,9 +337,7 @@ hence
 $$N((f(r), g(s))) \le c_{23}|r-s|^{Dmn}$$
 .
 
-Since f(r)/g(s) is an S-unit this implies by (1), and f(X),  $g(X) \in O_K[X]$ 
-
-that
+Since f(r)/g(s) is an S-unit this implies by (1), and f(X),  $g(X) \in O_K[X]$ that
 
 $$\max \left( \prod_{v \in S} \|f(r)\|_{v}, \prod_{v \in S} \|g(s)\|_{v} \right)$$
 

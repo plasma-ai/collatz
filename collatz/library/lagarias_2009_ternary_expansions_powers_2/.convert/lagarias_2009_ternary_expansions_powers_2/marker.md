@@ -45,7 +45,7 @@ In the real number case dynamical systems of a related nature have been studied 
 
 The paper contains both results and conjectures;. We now state them in detail.
 
-# 1.1. Truncated Real Dynamical System: Results
+### 1.1. Truncated Real Dynamical System: Results
 
 For the truncated real dynamical system  $x_n = \lfloor \lambda 2^n \rfloor$ , we show that there is a uniform asymptotic upper bound valid for all nonzero  $\lambda$  on the number of  $n \leq X$  for which  $(\lfloor \lambda 2^n \rfloor)_3$  omits the digit 2. Let  $(k)_3$  denote the ternary digit expansion of the integer k.
 

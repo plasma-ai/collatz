@@ -19,9 +19,7 @@ $$\begin{pmatrix} f_1(z) \\ \vdots \\ f_m(z) \end{pmatrix} = A(z) \begin{pmatrix
 
 where  $A(z) \in \mathrm{GL}_m(\overline{\mathbb{Q}}(z))$  and  $f_1(z), \ldots, f_m(z) \in \overline{\mathbb{Q}}[[z]]$ . Then, each power series  $f_i(z)$  is an  $M_q$ -function. We recall that an  $M_q$ -function is meromorphic in the open unit disc of  $\mathbb{C}$  (see, for instance, [9, Théorème 31]). Furthermore, it admits the unit circle as a natural boundary, unless it is a rational function [24, Théorème 4.3]. A point  $\alpha \in \mathbb{C}$  is said to be regular with respect to (1.1) if the matrix  $A(\alpha^{q^k})$  is both well-defined and invertible for all integers  $k \geq 0$ .
 
-In this framework, the main aim of Mahler's method is to transfer results about the absence of algebraic (resp. linear) relations between the functions  $f_1(z), \ldots, f_m(z)$  over  $\overline{\mathbb{Q}}(z)$  to the absence of algebraic (resp. linear) relations over  $\overline{\mathbb{Q}}$  between their values at non-zero algebraic points lying in the
-
-open unit disc (assuming, of course, that these values are well-defined). In 1990, Ku. Nishioka [\[19\]](#page-26-3) proved the following theorem, which is the analog of the Siegel-Shidlovskii theorem in the theory of Siegel E-functions (see [\[25\]](#page-26-4)). Given a field K, a field extension L of K, and elements a1, . . . , a<sup>m</sup> in L, we let tr.degK(a1, . . . , am) denote the transcendence degree over K of the field extension K(a1, . . . , am).
+In this framework, the main aim of Mahler's method is to transfer results about the absence of algebraic (resp. linear) relations between the functions  $f_1(z), \ldots, f_m(z)$  over  $\overline{\mathbb{Q}}(z)$  to the absence of algebraic (resp. linear) relations over  $\overline{\mathbb{Q}}$  between their values at non-zero algebraic points lying in the open unit disc (assuming, of course, that these values are well-defined). In 1990, Ku. Nishioka [\[19\]](#page-26-3) proved the following theorem, which is the analog of the Siegel-Shidlovskii theorem in the theory of Siegel E-functions (see [\[25\]](#page-26-4)). Given a field K, a field extension L of K, and elements a1, . . . , a<sup>m</sup> in L, we let tr.degK(a1, . . . , am) denote the transcendence degree over K of the field extension K(a1, . . . , am).
 
 <span id="page-1-1"></span>Theorem 1.1 (Nishioka's theorem). Let f1(z), . . . , fm(z) be Mq-functions related by a q-Mahler system of the form [\(1.1\)](#page-0-0) and let α ∈ Q, 0 < |α| < 1, be regular with respect to this system. Then
 
@@ -249,9 +247,7 @@ $$F(\Theta_{k_0}(z), z) = 0$$
 
 $$(2.10) F(\mathbf{\Theta}_{k_0}(z), z) \neq 0.$$
 
-We divide the proof of Lemma 2.11 into the four steps (AF), (UB), (NV), and (LB), following the classical proof scheme in transcendental number theory. In Step (AF) we build an auxiliary function by considering some sort of Padé approximant of type I for the first powers of  $F(\mathbf{Y}, z)$ . In Step (UB) we compute some upper bound for the absolute value of the evaluation of our auxiliary function at  $(A_k(\alpha), \alpha^{q^k})$ , for large k, by means of analytic
-
-estimates. In Step (NV) we prove that our auxiliary function is non-vanishing at  $(A_k(\alpha), \alpha^{q^k})$  for infinitely many k. In Step (LB), we provide a lower bound for the absolute value of the evaluation of our auxiliary function at  $(A_k(\alpha), \alpha^{q^k})$ , for infinitely many k, by using Liouville's inequality. Finally, we show that the steps (UB) and (LB) lead to a contradiction.
+We divide the proof of Lemma 2.11 into the four steps (AF), (UB), (NV), and (LB), following the classical proof scheme in transcendental number theory. In Step (AF) we build an auxiliary function by considering some sort of Padé approximant of type I for the first powers of  $F(\mathbf{Y}, z)$ . In Step (UB) we compute some upper bound for the absolute value of the evaluation of our auxiliary function at  $(A_k(\alpha), \alpha^{q^k})$ , for large k, by means of analytic estimates. In Step (NV) we prove that our auxiliary function is non-vanishing at  $(A_k(\alpha), \alpha^{q^k})$  for infinitely many k. In Step (LB), we provide a lower bound for the absolute value of the evaluation of our auxiliary function at  $(A_k(\alpha), \alpha^{q^k})$ , for infinitely many k, by using Liouville's inequality. Finally, we show that the steps (UB) and (LB) lead to a contradiction.
 
 Step (AF). Given a formal power series  $E := \sum_{\lambda \geq 0} e_{\lambda}(Y) z^{\lambda} \in \overline{\mathbb{Q}}[Y][[z]]$  and an integer p > 0, we let
 
@@ -536,9 +532,7 @@ $$c_3 \geq c_2 \delta_1$$
 
 Since  $c_2$  and  $c_3$  are positive numbers which do not depend on  $\delta_1$ , this provides a contradiction, as soon as  $\delta_1$  is large enough.
 
-2.4. End of the proof of Theorem 2.1. The coordinates of  $\phi(z)$  being algebraic over  $\overline{\mathbb{Q}}(z)$ , they generate a finite extension of  $\overline{\mathbb{Q}}(z)$ . Let  $\mathbf{k} \subset \mathbb{A}$  denote this extension and let  $\gamma \geq 1$  be the degree of  $\mathbf{k}$ . We recall that  $\mathbb{A}$ 
-
-is the algebraic closure of  $\overline{\mathbb{Q}}(z)$  in the field of Puiseux series. Choosing a primitive element  $\varphi(z)$  in  $\mathbf{k}$ , we obtain a decomposition of the form
+2.4. End of the proof of Theorem 2.1. The coordinates of  $\phi(z)$  being algebraic over  $\overline{\mathbb{Q}}(z)$ , they generate a finite extension of  $\overline{\mathbb{Q}}(z)$ . Let  $\mathbf{k} \subset \mathbb{A}$  denote this extension and let  $\gamma \geq 1$  be the degree of  $\mathbf{k}$ . We recall that  $\mathbb{A}$ is the algebraic closure of  $\overline{\mathbb{Q}}(z)$  in the field of Puiseux series. Choosing a primitive element  $\varphi(z)$  in  $\mathbf{k}$ , we obtain a decomposition of the form
 
 (2.36) 
 $$\phi(z) =: \sum_{j=0}^{\gamma-1} \phi_j(z) \varphi(z)^j,$$

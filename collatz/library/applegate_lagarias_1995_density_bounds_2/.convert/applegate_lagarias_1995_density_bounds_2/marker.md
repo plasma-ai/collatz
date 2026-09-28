@@ -377,9 +377,7 @@ We note that A\*(L^T) are strictly increasing in k. This property is easy to pro
 
 $$c_k^m = c_k^{m+3^{k-1}} = c_k^{m+2\cdot 3^{k-1}} := c_{k-1}^m$$
 
-for all m e [3k]. Furthermore, this feasible solution can be shown to be not
-
-optimal5 for (L^T), hence
+for all m e [3k]. Furthermore, this feasible solution can be shown to be not optimal5 for (L^T), hence
 
 $$\lambda^*(\mathbf{L}_k^{\mathrm{NT}}) > \lambda^*(\mathbf{L}_{k-1}^{\mathrm{NT}})$$
 

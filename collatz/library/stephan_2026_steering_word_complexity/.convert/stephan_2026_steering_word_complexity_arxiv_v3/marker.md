@@ -44,9 +44,7 @@ What superlinearity does not decide is whether T is morphic, and here a rigidity
 
 *Proof.* Fix k and a positive integer  $M<(3/2)^k$ , so that  $(2/3)^k<1/M$ . The M points  $-\frac{1}{2}+j/M$ ,  $0\leq j< M$ , lie in  $[-\frac{1}{2},\frac{1}{2})$  and are 1/M-separated. Approximating each of them within  $\delta=\frac{1}{3}\big(1/M-(2/3)^k\big)>0$  by a point of the orbit produces M positions whose  $\varepsilon$ -values are pairwise more than  $1/M-2\delta=\frac{1}{3}\cdot\frac{1}{M}+\frac{2}{3}(2/3)^k>(2/3)^k$  apart, so  $p_T(k)\geq M$  by Proposition 1.2. Since  $\lceil (3/2)^k\rceil-1<(3/2)^k$ , the claim follows.
 
-Two readings of Corollary 1.3 place the main theorem. First, it identifies Theorem 1.1 as the weakest nontrivial instance of what the density conjecture predicts: the expected truth is exponential, and the difficulty of the subject lies in the gap between  $k \cdot \omega(1)$  and  $(3/2)^k$ . Second, read
-
-contrapositively, any subexponential upper bound  $p_T(k) = o((3/2)^k)$  would refute density of  $((3/2)^n)$  modulo one. This is why no upper bound of that strength is offered here: beyond the trivial alphabet ceiling  $p_T(k) \leq 5^k$ , the sharp known environment is Kopra's trace subshift [Kop21], which gives  $p_T(k) \leq 4 \cdot 3^k - 3 \cdot 2^k$  — of base 3 rather than 3/2.
+Two readings of Corollary 1.3 place the main theorem. First, it identifies Theorem 1.1 as the weakest nontrivial instance of what the density conjecture predicts: the expected truth is exponential, and the difficulty of the subject lies in the gap between  $k \cdot \omega(1)$  and  $(3/2)^k$ . Second, read contrapositively, any subexponential upper bound  $p_T(k) = o((3/2)^k)$  would refute density of  $((3/2)^n)$  modulo one. This is why no upper bound of that strength is offered here: beyond the trivial alphabet ceiling  $p_T(k) \leq 5^k$ , the sharp known environment is Kopra's trace subshift [Kop21], which gives  $p_T(k) \leq 4 \cdot 3^k - 3 \cdot 2^k$  — of base 3 rather than 3/2.
 
 Combining Corollary 1.3 with Pansiot's theorem: if  $((3/2)^n)$  is dense modulo one, then T is not morphic, and by [HL25] it does not represent an attracting fixed point of a free group automorphism either; equivalently, exhibiting a morphism that generates T would refute the density conjecture. It is Theorem 1.1 that makes the dichotomy non-vacuous, by eliminating the classes  $\Theta(1)$  and  $\Theta(k)$  outright.
 
@@ -61,9 +59,7 @@ Finally, on the shape of  $p_T$  as a function of k. The region bracketed by the
 $$m_n := \text{round}\left((3/2)^n\right), \qquad \varepsilon_n := (3/2)^n - m_n \in [-\frac{1}{2}, \frac{1}{2}), \qquad R_n := 3^n - 2^n m_n,$$
  so that  $\varepsilon_n = R_n/2^n$ ; here round rounds half-integers up, placing  $\varepsilon_n$  in the half-open window  $[-\frac{1}{2}, \frac{1}{2})$ . The steering letter is  $t_n := 2m_{n+1} - 3m_n$ , the steering word is  $T = (t_n)_{n \geq 0}$ , and the parity word is  $b = (b_n), b_n := m_n \mod 2$ .
 
-Elementary manipulations show  $t_n = 3\varepsilon_n - 2\varepsilon_{n+1}$ , whence  $|t_n| \leq 2$  (a five-letter alphabet) and  $t_n \equiv m_n \pmod{2}$ , so that b is the letter-to-letter reduction of T modulo 2. Moreover  $R_n$  is odd for  $n \geq 1$ ; this parity is the source
-
-of the trivial repulsion floor. The sequence begins  $m=1,2,2,3,5,8,\ldots$  and  $t=1,-2,0,1,1,\ldots$  All objects live in  $\mathbb Z$  or  $\mathbb Q$ ; no real analysis enters before Section 4.
+Elementary manipulations show  $t_n = 3\varepsilon_n - 2\varepsilon_{n+1}$ , whence  $|t_n| \leq 2$  (a five-letter alphabet) and  $t_n \equiv m_n \pmod{2}$ , so that b is the letter-to-letter reduction of T modulo 2. Moreover  $R_n$  is odd for  $n \geq 1$ ; this parity is the source of the trivial repulsion floor. The sequence begins  $m=1,2,2,3,5,8,\ldots$  and  $t=1,-2,0,1,1,\ldots$  All objects live in  $\mathbb Z$  or  $\mathbb Q$ ; no real analysis enters before Section 4.
 
 <span id="page-4-6"></span>**Definition 1.5** (Circuit sum). For  $a, k \in \mathbb{N}$  put
 
@@ -434,17 +430,13 @@ which exists by subadditivity. Our results say nothing about it: superlinearity 
 
 <span id="page-16-1"></span>**Problem 6.4.** Decide whether h(T) > 0. More modestly, close the gap between the base 3 of Kopra's ceiling and the base 3/2 that density would demand.
 
-Two structural obstacles are worth recording for anyone who takes this up. First, Proposition 1.2 is one-way: a length-k factor is governed not by  $\varepsilon_a$  alone but by the pair  $(\varepsilon_a, m_a \mod 2^k)$ , so the natural phase space is
-
- $[-\frac{1}{2},\frac{1}{2})\times\mathbb{Z}_2$  rather than the interval, and it is there that a converse — factors corresponding to separated points — would have to be sought. Establishing one would make the transfer between complexity and equidistribution two-way, which it currently is not. Second, the parity word b resists the method for a reason isolated in the remark after Proposition 2.12: a minimal desynchronization  $|t_{c+j}-t_{a+j}|=2$  carries no constraint on  $|\varepsilon_c-\varepsilon_a|$ , so Lemma 2.7 has no b-analogue. Any unconditional superlinear bound for  $p_b$  needs a substitute — plausibly a statistical bound on how often minimal desynchronization can occur along a window.
+Two structural obstacles are worth recording for anyone who takes this up. First, Proposition 1.2 is one-way: a length-k factor is governed not by  $\varepsilon_a$  alone but by the pair  $(\varepsilon_a, m_a \mod 2^k)$ , so the natural phase space is $[-\frac{1}{2},\frac{1}{2})\times\mathbb{Z}_2$  rather than the interval, and it is there that a converse — factors corresponding to separated points — would have to be sought. Establishing one would make the transfer between complexity and equidistribution two-way, which it currently is not. Second, the parity word b resists the method for a reason isolated in the remark after Proposition 2.12: a minimal desynchronization  $|t_{c+j}-t_{a+j}|=2$  carries no constraint on  $|\varepsilon_c-\varepsilon_a|$ , so Lemma 2.7 has no b-analogue. Any unconditional superlinear bound for  $p_b$  needs a substitute — plausibly a statistical bound on how often minimal desynchronization can occur along a window.
 
 6.3. Formal verification of number theory. That the formalization refuted a printed theorem is the outcome most worth generalizing. The defect in [NKR25, Thm. 1.3(i)] is a uniformity slip: the exponent produced in the proof depends on the tuple, whereas the lemma it feeds requires a fixed one, so the printed statement claims more than its argument delivers. There is accordingly more than one way to repair it — restore the missing hypothesis, as in Theorem 5.3, or weaken the conclusion, as the authors do in the correction they supplied on being shown the counterexample (Remark 5.5) — and the episode is worth recording in full for that reason: refutation identifies the false statement, not the intended one, and only the authors can say which repair their proof was reaching for. Errors of this shape are what human refereeing handles least well and what formalization catches automatically, because the proof assistant will not let a quantifier order remain implicit. Deep Diophantine machinery is almost always applied through interfaces bristling with such side conditions — fixed versus varying exponents, height normalizations, strict versus non-strict positivity — which suggests that formalizing the statements of the major theorems, with their hypotheses, may repay the effort faster than formalizing their proofs.
 
 The same episode carries a warning about the practice of recording literature results as axioms. An earlier state of this development axiomatized [NKR25, Thm. 1.3(i)] verbatim; since that statement is false, the development was inconsistent while the axiom stood, and every theorem depending on it was vacuous. Faithful transcription is no protection—it is precisely what propagates the error. The discipline we ended with is the one we would recommend: reduce to a small number of canonical inputs and derive the rest, so that the trust boundary is a single statement (here Subspace.evertseSchlickewei) that #print axioms exhibits mechanically; and attempt to refute anything that must nonetheless be axiomatized, since a successful refutation—as here—is far more informative than a failed one.
 
-What this required, and could not obtain, was library support. Mathlib currently offers Liouville's theorem, Dirichlet's approximation theorem, continued fractions and, recently, a theory of heights with the Northcott property; it contains neither Roth's theorem nor any form of the Subspace Theorem. The chain Roth  $\rightarrow$  Schmidt  $\rightarrow$  Evertse–Schlickewei is thus the
-
-missing infrastructure, and the present work is one measure of the demand for it: two theorems from the literature and one research paper all rest on a single unformalized input. Problem [6.2](#page-15-1) would additionally require the quantitative versions.
+What this required, and could not obtain, was library support. Mathlib currently offers Liouville's theorem, Dirichlet's approximation theorem, continued fractions and, recently, a theory of heights with the Northcott property; it contains neither Roth's theorem nor any form of the Subspace Theorem. The chain Roth  $\rightarrow$  Schmidt  $\rightarrow$  Evertse–Schlickewei is thus the missing infrastructure, and the present work is one measure of the demand for it: two theorems from the literature and one research paper all rest on a single unformalized input. Problem [6.2](#page-15-1) would additionally require the quantitative versions.
 
 Problem 6.5. Formalize Roth's theorem, and beyond it the Schmidt Subspace Theorem and its S-arithmetic form, so that developments of this kind can discharge their last axiom.
 
@@ -460,39 +452,39 @@ The author utilized Claude Code as an AI coding assistant to aid in the Lean 4 f
 
 Each numbered environment corresponds to a Lean 4 declaration in the accompanying repository (see https://github.com/rwst/Superlinear-Complexity). The table lists the formal name and the dependency beyond the ambient framework (std3 denotes the standard logical axioms propext, Classical.choice, Quot.sound). "S" denotes the single cited axiom of the development, Subspace.evertseSchlickewei: the Evertse–Schlickewei Sarithmetic subspace theorem [\[Sch91,](#page-24-3) [BG06\]](#page-23-2). Theorems [4.1](#page-8-1) and [5.3](#page-11-1) are derived inside the development, in the Q-specialized forms used here: CZ.pseudoPisot approx of subspace from S in two variables, and NKR.sUnit pair integrality of subspace (via the finiteness statement NKR.pair finite) from S in three variables. The machine-checked refutation of Theorem 1.3(i) as printed in [\[NKR25\]](#page-24-2) (Remark [5.4\)](#page-12-0) is NKR.thm13i unrepaired false, pure std3; the authors' correction (Remark [5.5\)](#page-12-1) is not formalized.
 
-| Env.       | Lean name                                     | Status           |
-|------------|-----------------------------------------------|------------------|
-| Prop. 1.2  | TH.card le complexity of separated            | proved (std3)    |
-| —          | TH.OrbitDense                                 | definition       |
-| Cor. 1.3   | TH.complexity ge ceil of orbitDense           | proved (std3)    |
-| Def. 1.4   | TH.m, TH.eps, TH.R, TH.t, TH.b                | definition       |
-| Def. 1.5   | TH.W                                          | definition       |
-| Lem. 2.1   | TH.W closed, TH.circuit sum                   | proved (std3)    |
-| Def. 2.2   | TH.IsRepetition                               | definition       |
-| Thm. 2.3   | TH.lemmaR eps, TH.lemmaR int                  | proved (std3)    |
-| Cor. 2.4   | TH.two pow dvd of repetition                  | proved (std3)    |
-|            | TH.three pow dvd of repetition                | proved (std3)    |
-| Prop. 2.5  | TH.repetition pow le                          | proved (std3)    |
-| Lem. 2.7   | TH.abs eps sub le of repetition               | proved (std3)    |
-| Lem. 2.8   | TH.one le two pow mul distToNearestInt orbit  | proved (std3)    |
-| Thm. 2.9   | TH.not eventually periodic                    | proved (std3)    |
-| Thm. 2.10  | TH.factor complexity lower                    | proved (std3)    |
-| Prop. 2.12 | TH.b repetition dichotomy                     | proved (std3)    |
-| Def. 3.1   | TH.kernelViolators, TH.Kernel, TH.Superlinear | definition       |
-| Thm. 3.2   | TH.superlinear of kernel                      | proved (std3)    |
-| —          | Subspace.evertseSchlickewei                   | cited axiom (S)  |
-| Thm. 4.1   | CZ.pseudoPisot approx of subspace             | proved, std3 + S |
-| Rem. 4.2   | (CZ.height23, CZ.sval)                        | definition       |
-| Thm. 4.3   | TH.boundedGap slice finite                    | proved, std3 + S |
-| Cor. 4.4   | TH.gapBounded slice finite                    | proved, std3 + S |
-| Thm. 4.5   | TH.hugeGap slice finite                       | proved, std3 + S |
-| Def. 5.1   | TH.middleBandViolators                        | definition       |
-| Thm. 5.2   | TH.superlinear of middleBand                  | proved, std3 + S |
-| Thm. 5.3   | NKR.sUnit pair integrality of subspace        | proved, std3 + S |
-| Lem. 5.6   | TH.finite of gap injOn                        | proved, std3 + S |
-| Thm. 5.7   | TH.pairRepulsion all, TH.kernel holds         | proved, std3 + S |
-| Thm. 5.8   | TH.complexity superlinear                     | proved, std3 + S |
-| Cor. 5.9   | TH.middleBandViolators finite                 | proved, std3 + S |
+| Env.       | Lean name                                     | Status           |  |
+|------------|-----------------------------------------------|------------------|--|
+| Prop. 1.2  | TH.card le complexity of separated            | proved (std3)    |  |
+| —          | TH.OrbitDense                                 | definition       |  |
+| Cor. 1.3   | TH.complexity ge ceil of orbitDense           | proved (std3)    |  |
+| Def. 1.4   | TH.m, TH.eps, TH.R, TH.t, TH.b                | definition       |  |
+| Def. 1.5   | TH.W                                          | definition       |  |
+| Lem. 2.1   | TH.W closed, TH.circuit sum                   | proved (std3)    |  |
+| Def. 2.2   | TH.IsRepetition                               | definition       |  |
+| Thm. 2.3   | TH.lemmaR eps, TH.lemmaR int                  | proved (std3)    |  |
+| Cor. 2.4   | TH.two pow dvd of repetition                  | proved (std3)    |  |
+|            | TH.three pow dvd of repetition                | proved (std3)    |  |
+| Prop. 2.5  | TH.repetition pow le                          | proved (std3)    |  |
+| Lem. 2.7   | TH.abs eps sub le of repetition               | proved (std3)    |  |
+| Lem. 2.8   | TH.one le two pow mul distToNearestInt orbit  | proved (std3)    |  |
+| Thm. 2.9   | TH.not eventually periodic                    | proved (std3)    |  |
+| Thm. 2.10  | TH.factor complexity lower                    | proved (std3)    |  |
+| Prop. 2.12 | TH.b repetition dichotomy                     | proved (std3)    |  |
+| Def. 3.1   | TH.kernelViolators, TH.Kernel, TH.Superlinear | definition       |  |
+| Thm. 3.2   | TH.superlinear of kernel                      | proved (std3)    |  |
+| —          | Subspace.evertseSchlickewei                   | cited axiom (S)  |  |
+| Thm. 4.1   | CZ.pseudoPisot approx of subspace             | proved, std3 + S |  |
+| Rem. 4.2   | (CZ.height23, CZ.sval)                        | definition       |  |
+| Thm. 4.3   | TH.boundedGap slice finite                    | proved, std3 + S |  |
+| Cor. 4.4   | TH.gapBounded slice finite                    | proved, std3 + S |  |
+| Thm. 4.5   | TH.hugeGap slice finite                       | proved, std3 + S |  |
+| Def. 5.1   | TH.middleBandViolators                        | definition       |  |
+| Thm. 5.2   | TH.superlinear of middleBand                  | proved, std3 + S |  |
+| Thm. 5.3   | NKR.sUnit pair integrality of subspace        | proved, std3 + S |  |
+| Lem. 5.6   | TH.finite of gap injOn                        | proved, std3 + S |  |
+| Thm. 5.7   | TH.pairRepulsion all, TH.kernel holds         | proved, std3 + S |  |
+| Thm. 5.8   | TH.complexity superlinear                     | proved, std3 + S |  |
+| Cor. 5.9   | TH.middleBandViolators finite                 | proved, std3 + S |  |
 
 The remark after Theorem [4.5](#page-9-1) corresponds to TH.boundedGap repetition short (proved, std3 + S); the remarks around Theorem [2.10](#page-5-1) and Proposition [2.12](#page-6-3) to TH.power repetition bound, TH.eps sub of sync and TH.desync eps lower (all proved, std3). The material of Section [1.1](#page-2-2) lives in TH/OrbitPacking.lean: besides the two entries above it contains the intermediate form TH.complexity ge of orbitDense (M ≤ p<sup>T</sup> (k) for every integer M < (3/2)<sup>k</sup> ) and the trivial alphabet ceiling TH.complexity le five pow (p<sup>T</sup> (k) ≤ 5 k ), both proved and pure std3. The derivations of Theorems [4.1](#page-8-1) and [5.3](#page-11-1) from S live in CITED/CorvajaZannierProof.lean, CITED/NairKumarRoutLemmas.lean and CITED/NairKumarRoutProof.lean; their supporting lemmas are documented there and not itemized here.
 
@@ -536,11 +528,9 @@ The complexity profile. The measured profile is, for  $k \leq 9$ ,
 
 Agreement is exact for  $1 \le k \le 6$ . At k=7 and k=8 the prefix falls short by 1 and by 33, which is the expected effect of rarity rather than evidence against the formula: the letter frequencies are far from uniform, so a factor built from extreme letters has probability about  $12^{-k}$  per position — at k=7, some three hundredths of an occurrence in  $10^6$  positions. Figure 2 exhibits the effect: for each N the ratio  $p_T^{(N)}(k)/(3^{k+1}-2^{k+1})$  sits at exactly 1 up to a threshold that moves right as N grows, and collapses beyond it.
 
-Three things would follow from Conjecture B.2. The topological entropy of the steering subshift would be exactly log 3, so the base of Kopra's ceiling
+Three things would follow from Conjecture B.2. The topological entropy of the steering subshift would be exactly log 3, so the base of Kopra's ceiling is sharp and only its constant (4 against 3) is not; this would settle Problem 6.4 in both its parts, with  $h(T) = \log 3 > 0$ . The complexity would exceed by the exponential factor  $2^k$  the bound  $\lceil (3/2)^k \rceil - 1$  that density forces through Corollary 1.3; the  $(3/2)^k$  there counts the  $\varepsilon$ -coordinate alone, and the missing  $2^k$  is exactly the parity coordinate  $m_a \mod 2^k$ , their product  $3^k$  being one more reason to regard  $\left[-\frac{1}{2},\frac{1}{2}\right) \times \mathbb{Z}_2$  as the right phase space (Section 6). And the distance to what is proved is stark: at k=8 the certified floor of Theorem 2.10 reads 10.7 against a measured 19 138.
 
 <span id="page-22-0"></span>FIGURE 2.  $p_T^{(N)}(k)$  normalized by the conjectured value, for four prefix lengths. The plateau at 1 lengthens with N; the collapse to its right is under-sampling, not a failure of the formula.
-
-is sharp and only its constant (4 against 3) is not; this would settle Problem 6.4 in both its parts, with  $h(T) = \log 3 > 0$ . The complexity would exceed by the exponential factor  $2^k$  the bound  $\lceil (3/2)^k \rceil - 1$  that density forces through Corollary 1.3; the  $(3/2)^k$  there counts the  $\varepsilon$ -coordinate alone, and the missing  $2^k$  is exactly the parity coordinate  $m_a \mod 2^k$ , their product  $3^k$  being one more reason to regard  $\left[-\frac{1}{2},\frac{1}{2}\right) \times \mathbb{Z}_2$  as the right phase space (Section 6). And the distance to what is proved is stark: at k=8 the certified floor of Theorem 2.10 reads 10.7 against a measured 19 138.
 
 **Repetitions.** Proposition 2.5 bounds repetition lengths linearly in the position: inside a prefix of length N it permits repeated factors of length up to 0.585 (N+1), that is  $585\,000$  at  $N=10^6$ . The longest repeated factor actually present there has length 24. What the measurements track instead is
 
@@ -549,11 +539,9 @@ $$2\log_3 N - \log_3 2 - 1$$
 
 the length at which, for a word of complexity  $3^{k+1}$ , the expected number of coinciding pairs among N windows falls below one; the fit is within one letter over three decades. This tests Conjecture B.2 at  $k \approx 24$ , far outside the range in which  $p_T(k)$  can be counted directly — though it tests the exponential base only, since replacing  $3^{k+1}$  by Kopra's  $4 \cdot 3^k$  would move the prediction by  $\log_3(4/3) \approx 0.26$ , well below the resolution of the data.
 
-The four orders of magnitude between the two curves of Figure 3 are the visual form of the gap that Sections 3–5 do not close. The mechanism
+The four orders of magnitude between the two curves of Figure 3 are the visual form of the gap that Sections 3–5 do not close. The mechanism of Section 2 forbids only very long repetitions, whereas in the word itself repetitions die out logarithmically; an argument that saw the true decay rate would deliver an exponential complexity bound, and the Diophantine input used here sees only the linear ceiling.
 
 <span id="page-23-8"></span>FIGURE 3. Longest repeated factor in a prefix of length N, against the ceiling certified by Proposition 2.5 and against the birthday prediction of Conjecture B.2. The certified ceiling is linear in N; the repetitions actually present die out logarithmically.
-
-of Section 2 forbids only very long repetitions, whereas in the word itself repetitions die out logarithmically; an argument that saw the true decay rate would deliver an exponential complexity bound, and the Diophantine input used here sees only the linear ceiling.
 
 ## References
 

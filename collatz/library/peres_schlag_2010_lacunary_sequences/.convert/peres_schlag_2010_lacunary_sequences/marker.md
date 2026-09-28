@@ -6,7 +6,7 @@ Abstract. Let {nk} be an increasing lacunary sequence, i.e., nk+1/n<sup>k</sup> 
 
 # 1. Introduction
 
-The chromatic number χ(G) of a graph G is the minimal number of colors that can be assigned to the vertices of G so that no edge connects two vertices of the same color. In 1987, Paul Erd˝os posed the following problem[1](#page-0-0) :
+The chromatic number χ(G) of a graph G is the minimal number of colors that can be assigned to the vertices of G so that no edge connects two vertices of the same color. In 1987, Paul Erd˝os posed the following problem[^1] :
 
 Problem A: Let ǫ > 0 be fixed and suppose S = {nj} ∞ <sup>j</sup>=1 is a sequence of positive integers such that n<sup>j</sup>+1 > (1 + ǫ)n<sup>j</sup> for all j ≥ 1. Define a graph G = G(S) with vertex set Z (the integers) by letting the pair (n, m) be an edge iff |n − m| ∈ S. Is the chromatic number χ(G) finite?
 
@@ -19,8 +19,6 @@ Problem B: Let ǫ > 0 and S be as above. Is there a number θ ∈ (0, 1) so that
 Key words and phrases. Lacunary sequence, chromatic number, diophantine approximation.
 
 Research of Peres was partially supported by NSF grant DMS-0605166. Research of Schlag was partially supported by NSF grant DMS-0617854.
-
-<span id="page-0-0"></span><sup>1</sup> according to Y. Katznelson [\[10\]](#page-7-1).
 
 The relation between Problem A and Problem B was discovered by Katznelson [10]: Let  $\delta > 0$  and  $\theta \in (0,1)$  be such that  $\inf_j \|\theta n_j\| > \delta$ , where  $\|\cdot\|$  denotes the distance to the closest integer. Partition the circle  $\mathbb{T} = [0,1)$  into  $k = \lceil \delta^{-1} \rceil$  disjoint intervals  $I_1, \ldots, I_k$  of length  $\frac{1}{k} \leq \delta$ . Let  $\mathcal{G}$  be the graph from Problem A and color the vertex  $n \in \mathbb{Z}$  with color j iff  $n\theta \in I_j \pmod{1}$ . Clearly, any two vertices connected by an edge must have different colors. Therefore,  $\chi(\mathcal{G}) \leq k = \lceil \delta^{-1} \rceil$ . From this, one can easily deduce that  $\chi(\mathcal{G}) < \infty$  for any lacunary sequence with ratio at least  $1 + \epsilon$  by partitioning into several subsequences (see the end of the introduction); however, the bound obtained this way grows exponentially in  $\epsilon^{-1}$ .
 
@@ -46,9 +44,7 @@ where c > 0 is a universal constant. Therefore, the graph  $\mathcal{G} = \mathc
 
 Up to the  $|\log \epsilon|^{-1}$  factor, (1.2) cannot be improved. Indeed, let  $n_j = j$  for  $j = 1, 2, ..., \lfloor \epsilon^{-1} \rfloor$  and continue this as a lacunary sequence with ratio  $1 + \epsilon$ . It is clear that  $\chi(\mathcal{G}) > \lfloor \epsilon^{-1} \rfloor$  in this case, so that the power of  $\epsilon$  in (1.2) cannot be decreased.
 
-In order to prove Theorem 1.1, we use the Lovász local lemma from probabilistic combinatorics, see [6] or [2, Chap. 5]. Loosely speaking, given events  $A_1, A_2, \ldots$  in a probability space, this lemma bounds  $\mathbb{P}\left(\bigcap_{j=1}^{N} A_j^c\right)$  from below if the events  $A_j$  have small probability and
-
-each  $A_i$  is almost independent of most of the others. See the following section for a precise statement. Theorem 1.1 is established in Section 3.
+In order to prove Theorem 1.1, we use the Lovász local lemma from probabilistic combinatorics, see [6] or [2, Chap. 5]. Loosely speaking, given events  $A_1, A_2, \ldots$  in a probability space, this lemma bounds  $\mathbb{P}\left(\bigcap_{j=1}^{N} A_j^c\right)$  from below if the events  $A_j$  have small probability and each  $A_i$  is almost independent of most of the others. See the following section for a precise statement. Theorem 1.1 is established in Section 3.
 
 Finally, we recall how the aforementioned relation between problems A and B yields an easy proof that  $\chi(\mathcal{G}) < \infty$  for any  $\epsilon > 0$ . See [10], [19, Chap. 5] and [17] for variants of this argument. First suppose that  $n_{j+1}/n_j > 4$  for all j. In this case,
 
@@ -245,3 +241,5 @@ Microsoft Research, Redmond, WA and University of California, Berkeley, CA E-mai
 Department of Mathematics, University of Chicago.
 
 E-mail address: schlag@math.uchicago.edu
+
+[^1]: according to Y. Katznelson [\[10\]](#page-7-1).

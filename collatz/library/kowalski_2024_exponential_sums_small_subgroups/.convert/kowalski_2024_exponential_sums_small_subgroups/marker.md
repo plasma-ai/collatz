@@ -166,7 +166,7 @@ $$(2.4) |A \cap A \cdot x| \geqslant \frac{|A|}{2\alpha}$$
 and
 
 <span id="page-4-2"></span>(2.5) 
-$$\left|\left\{(a,b)\in (\mathbf{A}\cap\mathbf{A}\cdot x)^2\mid r(ab^{-1})\geqslant \frac{\delta|\mathbf{A}|}{2\alpha^2}\right\}\right|\geqslant (1-\delta)|\mathbf{A}\cap\mathbf{A}\cdot x|^2.$$
+$$\left| \left\{ (a,b) \in (\mathbf{A} \cap \mathbf{A} \cdot x)^2 \mid r(ab^{-1}) \geqslant \frac{\delta |\mathbf{A}|}{2\alpha^2} \right\} \right| \geqslant (1-\delta)|\mathbf{A} \cap \mathbf{A} \cdot x|^2.$$
 
 *Proof.* The key idea is to take x "at random", but not according to the uniform probability measure on G. Rather, we pick a given element x with probability proportional to r(x). More precisely, since
 
@@ -475,9 +475,7 @@ $$\mathbf{P}(\widehat{\mathbf{Y}} = 0) = \frac{1}{\mathbf{M}_{\mathbf{X}}} = \fr
 
 $$\frac{1}{\mathcal{M}_{\mathcal{X}}^{2}} \sum_{x \in \mathbf{F}_{p}} \sum_{a \in \mathbf{F}_{p}} \varrho_{\mathcal{X}}(x) |\varphi_{\mathcal{X}}(a)|^{2} |\varphi_{\mathcal{X}}(ax)|^{2}.$$
 
-From an analytic number theory point of view, this can be interpreted as a kind of "amplified" average of the values of  $|\varphi_X|^2$ . To see why this can be useful, take the random variable X to be uniformly distributed over a subgroup H of  $\mathbf{F}_n^{\times}$ . Observe (as we will repeat
-
-later) that  $\varphi_{X}(ah) = \varphi_{X}(a)$  for any  $h \in H$  and  $a \neq 0$ ; it follows that  $\varrho_{Y}(0) = 1/|H|$ , and a simple computation shows that  $X\widehat{Y}$  is distributed like Y and that
+From an analytic number theory point of view, this can be interpreted as a kind of "amplified" average of the values of  $|\varphi_X|^2$ . To see why this can be useful, take the random variable X to be uniformly distributed over a subgroup H of  $\mathbf{F}_n^{\times}$ . Observe (as we will repeat later) that  $\varphi_{X}(ah) = \varphi_{X}(a)$  for any  $h \in H$  and  $a \neq 0$ ; it follows that  $\varrho_{Y}(0) = 1/|H|$ , and a simple computation shows that  $X\widehat{Y}$  is distributed like Y and that
 
 $$M_X = \sum_{a \in \mathbf{F}_p} \left| \frac{1}{p} \sum_{x \in \mathbf{H}} e\left(\frac{ax}{p}\right) \right|^2 = \frac{p}{|\mathbf{H}|}.$$
 
@@ -694,9 +692,7 @@ and therefore, by the Balog–Szemerédi–Gowers Theorem (Theorem 2.2, applied 
 
 $$|A_2| \leqslant 4(2^{25}\alpha^9)|A_3| = 2^{27}\alpha^9|A_3|, \qquad |A_3 \cdot A_3| \leqslant 2^{14}(2^{25}\alpha^9)^6|A_3| = 2^{164}\alpha^{54}|A_3|.$$
 
-But we can also control the additive properties of  $A_3$ . Precisely, we can apply Lemma 4.2 to the group  $\mathbf{F}_p$ , the random variables X and Y, and the set  $B = A_3$ , with parameters
-
- $(\alpha, \beta) = (8\alpha, 2^{29}\alpha^{10})$ , since  $A_3 \subset A_1$  and
+But we can also control the additive properties of  $A_3$ . Precisely, we can apply Lemma 4.2 to the group  $\mathbf{F}_p$ , the random variables X and Y, and the set  $B = A_3$ , with parameters $(\alpha, \beta) = (8\alpha, 2^{29}\alpha^{10})$ , since  $A_3 \subset A_1$  and
 
 $$|A_3| \geqslant \frac{|A_2|}{2^{27}\alpha^9} \geqslant \frac{1}{2^{29}\alpha^{10}\rho_Y(0)}$$
 
@@ -773,7 +769,7 @@ We now come to the proof of Proposition 5.4. Only in the last step will the spec
 Proof of Proposition 5.4. We recall the definition
 
 <span id="page-18-0"></span>
-$$X_k = \sum_{i=1}^k (S_{2i-1} - S_{2k}), \quad k \ge 1,$$
+$$X_k = \sum_{i=1}^k (S_{2i-1} - S_{2k}), \quad k \geqslant 1,$$
 
 of the random walk and the formula  $\varphi_{X_k} = |\varphi_S|^{2k}$ .
 
@@ -835,9 +831,7 @@ We conclude with a few brief remarks.
 
 (1) One interpretation of Theorem 1.1 is that it is one more avatar of the fact that the additive and multiplicative structures of a finite field (or of the integers) are fairly "independent": it concerns the *additive* Fourier transform of a *multiplicative* subgroup. In this sense, it is of a flavor comparable with the sum-product theorem.
 
-One may however then wonder about exchanging the role of addition and multiplication. And whereas the sum-product theorem is fully symmetric, the "dual" of Theorem 1.1 would become the problem of estimating sums of multiplicative (Dirichlet) characters modulo p over very short intervals in  $\mathbf{F}_p$  – a problem which is intimately related with the Generalized Riemann Hypothesis and properties of Dirichlet L-functions. (We see short intervals as analogues of small multiplicative subgroups in view of their additive properties, which
-
-makes them behave quite similarly to non-existent small additive subgroups; this is reasonable especially because Theorem 1.1 does extend to geometric progressions in addition to multiplicative subgroups.)
+One may however then wonder about exchanging the role of addition and multiplication. And whereas the sum-product theorem is fully symmetric, the "dual" of Theorem 1.1 would become the problem of estimating sums of multiplicative (Dirichlet) characters modulo p over very short intervals in  $\mathbf{F}_p$  – a problem which is intimately related with the Generalized Riemann Hypothesis and properties of Dirichlet L-functions. (We see short intervals as analogues of small multiplicative subgroups in view of their additive properties, which makes them behave quite similarly to non-existent small additive subgroups; this is reasonable especially because Theorem 1.1 does extend to geometric progressions in addition to multiplicative subgroups.)
 
 Could the proof of Theorem 1.1 give insight about such character sums? This doesn't seem to be likely, because there is no analogue of Lemma 5.3 (e.g., the existence of one large character sum for a non-trivial character does not, a priori, lead to the existence of any other). Ultimately, this reflects the fact that addition and multiplication are not symmetric in the definition of a field: multiplication is distributive with respect to addition, and not the opposite, so that multiplication by non-zero elements give automorphisms of the additive group of a field, leading to symmetry properties of the additive Fourier transform of multiplicative subgroups.
 
@@ -858,7 +852,7 @@ One related remark is that if we consider, instead of the crucial expression  $\
 - <span id="page-20-1"></span>[2] J. Bourgain: Exponential sums, equidistribution and pseudo-randomness, talk at I.A.S, December 3, 2008; https://www.youtube.com/watch?v=s1EhZQ5kSNw.
 - <span id="page-20-0"></span>[3] J. Bourgain: Mordell's exponential sums estimate revisited, Journal A.M.S. 18 (2005), 477–499.
 - [4] J. Bourgain, A.A. Glibichuk and S. Konyagin: Estimates for the number of sums and products and for exponential sums in fields of prime order, J. London Math. Soc. 73 (2006), 380–398.
-- <span id="page-20-5"></span>[5] J. Bourgain and A. Gamburd: Uniform expansion bounds for Cayley graphs of  $SL_2(\mathbf{F}_p)$ , Ann. of Math. 167 (2008), 625–642.
+- <span id="page-20-5"></span>[5] J. Bourgain and A. Gamburd: Uniform expansion bounds for Cayley graphs of  $\mathbf{SL}_2(\mathbf{F}_p)$ , Ann. of Math. 167 (2008), 625–642.
 - <span id="page-20-3"></span>[6] E. Breuillard: A brief introduction to approximate groups, in "Thin groups and super-strong approximation", edited by E. Breuillard and H. Oh, MSRI Publications Vol. 61, Cambridge Univ. Press, 2014.
 - <span id="page-20-4"></span>[7] H. Iwaniec and E. Kowalski: Analytic Number Theory, Colloquium Publ. 53, A.M.S, 2004.
 

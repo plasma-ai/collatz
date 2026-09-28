@@ -200,9 +200,7 @@ We expect that, with current technology and efforts, m = 76 and m = 77 can be ex
 
 We first describe an m-cycle in more detail.
 
-The existence of  $k_i$  successive odd numbers starting with  $x_i$  implies that  $x_i \equiv -1 \pmod{2^{k_i}}$ , i.e.  $x_i = 2^{k_i}a_i - 1$  for some integer  $a_i \geq 1$ . Going up from a local minimum  $x_i$  to the next local maximum  $y_i$  is now expressed in the formula  $y_i = 3^{k_i}a_i - 1$ . Then going down to the next local
-
-minimum  $x_{i+1}$  is done by  $y_i = 2^{\ell_i} x_{i+1}$  (with  $x_m = x_0$ ). Putting this together we arrive at the 'chain equation'
+The existence of  $k_i$  successive odd numbers starting with  $x_i$  implies that  $x_i \equiv -1 \pmod{2^{k_i}}$ , i.e.  $x_i = 2^{k_i}a_i - 1$  for some integer  $a_i \geq 1$ . Going up from a local minimum  $x_i$  to the next local maximum  $y_i$  is now expressed in the formula  $y_i = 3^{k_i}a_i - 1$ . Then going down to the next local minimum  $x_{i+1}$  is done by  $y_i = 2^{\ell_i} x_{i+1}$  (with  $x_m = x_0$ ). Putting this together we arrive at the 'chain equation'
 
 $$3^{k_i}a_i - 1 = 2^{k_{i+1} + \ell_i}a_{i+1} - 2^{\ell_i}$$
 
@@ -506,7 +504,7 @@ For each m let n(m) be the index n of the smallest champion for which  $K_1(m) <
 | $64 \le m \le 511$        | 218     | 55     | $1.3035 \cdot 10^{106}$    | $1.3133 \cdot 10^{106}$    |
 | $512 \le m \le 551$       | 230     | 100    | $1.4043 \cdot 10^{114}$    | $1.7807 \cdot 10^{114}$    |
 | $552 \le m \le 816$       | 330     |        | $2.0804 \cdot 10^{167}$    | $2.6341 \cdot 10^{167}$    |
-| $817 \le m \le 1340$      | 528     | 2436   | $2.1843 \cdot 10^{272}$    | $2.3119 \cdot 10^{272}$    |
+| $817 \le m \le 1340$      | 528     |        | $2.1843 \cdot 10^{272}$    | $2.3119 \cdot 10^{272}$    |
 | $1341 \le m \le 7009$     | 2764    | 3308   | $9.1127 \cdot 10^{1406}$   | $1.2197 \cdot 10^{1407}$   |
 | $7010 \le m \le 11143$    | 4312    | 4878   | $1.0938 \cdot 10^{2234}$   | $1.4973 \cdot 10^{2234}$   |
 | $11144 \le m \le 54234$   | 21150   | 8228   | $5.5425 \cdot 10^{10853}$  | $8.2400 \cdot 10^{10853}$  |
@@ -519,9 +517,7 @@ With the part of the continued fraction that we have at our disposal, we can der
 
 $$mc_m 2^{-\frac{\delta-1}{\delta^m-1}x} = \frac{\log 2}{(A(m)+2)x}.$$
 
-Note that  $j_2(m) = J_2(m)/(m\delta^m)$  is a bounded function, that tends to  $\log \delta/((\delta-1)\log 2) = 1.1358...$  when  $m \to \infty$ . Also put  $k_2(m) = K_2(m)/(m\delta^m)$ . As we don't know how A(m) will
-
-grow when m increases, we don't know the exact behaviour of  $k_2(m)$ , but most probably it will also tend to  $\log \delta/((\delta-1)\log 2)=1.1358\ldots$  when  $m\to\infty$ . Indeed:
+Note that  $j_2(m) = J_2(m)/(m\delta^m)$  is a bounded function, that tends to  $\log \delta/((\delta-1)\log 2) = 1.1358...$  when  $m \to \infty$ . Also put  $k_2(m) = K_2(m)/(m\delta^m)$ . As we don't know how A(m) will grow when m increases, we don't know the exact behaviour of  $k_2(m)$ , but most probably it will also tend to  $\log \delta/((\delta-1)\log 2)=1.1358\ldots$  when  $m\to\infty$ . Indeed:
 
 | m      | $ j_2(m)  <  j_2(m) $ | $J_2(m) <$                 | $k_2(m) <$ | $K_2(m) <$                 |
 |--------|-----------------------|----------------------------|------------|----------------------------|

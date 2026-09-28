@@ -73,15 +73,13 @@ Let us point out the four main difficulties we have to face when trying to prove
 
 <span id="page-2-2"></span><sup>&</sup>lt;sup>1</sup>This result was first proved by Bugeaud and the first author [4] by means of the subspace theorem.
 
-- (ii) Given an M-function, we have to consider its values at arbitrary algebraic points where it is well-defined, while a classical feature of results in this framework is that they are only available for points which are regular [2](#page-3-0) with respect to the underlying Mahler system.
+- (ii) Given an M-function, we have to consider its values at arbitrary algebraic points where it is well-defined, while a classical feature of results in this framework is that they are only available for points which are regular [^2] with respect to the underlying Mahler system.
 - (iii) We have to consider simultaneously values of M-functions at different algebraic points. In the setting of Siegel E-functions, the study of algebraic relations between values of E-functions at different algebraic points can be achieved by considering different E-functions at the same point. Indeed, if f(z) is an E-function and α is an algebraic number, then the function f(αz) is still an E-function. However, this trick no longer works for M-functions.
 - (iv) We have to consider M-functions associated with different transformations (i.e., z 7→ z <sup>q</sup> with different q).
 
 Thanks to the work of Ku. Nishioka [\[49\]](#page-67-1), the transcendence theory of linear Mahler systems in one variable is well-developed. It has even reached a rather definitive stage after the recent works of Philippon [\[53\]](#page-67-2) and the authors [\[8\]](#page-65-1). These new results provide tools to overcome (ii), and also (i) in some situations. However, Theorem [1.1](#page-2-0) does not fall into the scope of Mahler's method in one variable. In particular, the problem raised by (iii) requires a major development of Mahler's method in several variables. Partial results in this direction are due to Mahler [\[41\]](#page-66-4), Kubota [\[33\]](#page-66-6), Loxton and van der Poorten [\[36,](#page-66-7) [38\]](#page-66-8), and Nishioka [\[51\]](#page-67-4). Last but not least, (iv) is a source of well-known difficulties and only limited results, though of great interest, have been obtained by Nishioka [\[50\]](#page-67-5) and Masser [\[44\]](#page-67-6). In fine, the new approach we follow allows us to overcome all the aforementioned difficulties.
 
 1.2. Organization of the paper. In Section [2,](#page-4-0) we first recall a famous conjecture of Furstenberg concerning expansions of real numbers in multiplicatively independent bases. Then we state our main results related to this conjecture, namely Theorems [2.2,](#page-6-0) [2.3,](#page-6-1) and [2.4.](#page-7-1) In Section [3,](#page-7-0) we state our main results concerning the study of linear Mahler systems in several variables, namely Theorems [3.3,](#page-8-0) [3.6,](#page-11-0) and [3.8.](#page-11-1) We also discuss the three main new ingredients of our approach in Section [3.4.](#page-12-1) Some notation are introduced in Section [4.](#page-14-0) As made clear in Section [3,](#page-7-0) the strength of our results strongly depends on our ability to provide simple and natural conditions that ensure certain admissibility conditions. This problem is addressed in Section [5](#page-17-0) where concrete and optimal conditions are given. In Section [6](#page-21-0) we prove a new vanishing theorem that is a key ingredient for proving Theorem [3.8.](#page-11-1) In Section [7,](#page-30-0) we state Theorem [7.2,](#page-30-1) a general result dealing with families of linear Mahler systems associated with sufficiently independent transformations. Some preliminary results for proving Theorem [7.2](#page-30-1) are gathered in Section [8.](#page-33-0) Then Theorem [7.2](#page-30-1) is proved in Section [9,](#page-42-0) while Theorems [3.3,](#page-8-0) [3.6,](#page-11-0) [3.8,](#page-11-1) and Corollaries [3.5](#page-9-0) and [3.9](#page-12-0) are derived from Theorem [7.2](#page-30-1) in Section [10.](#page-56-0) Finally, we deduce Theorem [1.1](#page-2-0) from Theorems [3.6](#page-11-0) and [3.8](#page-11-1) in Section [11,](#page-61-0) and Theorems [2.2,](#page-6-0) [2.3,](#page-6-1) and [2.4](#page-7-1) from Theorem [1.1](#page-2-0) in Section [12.](#page-64-0)
-
-<span id="page-3-0"></span><sup>2</sup>See Definition [3.2.](#page-8-1)
 
 Acknowledgement. We sincerely thank the referees for their careful reading of the paper and their valuable comments, which helped improve its presentation. We are also deeply grateful to Kumiko and Seiji Nishioka for identifying several inaccuracies in a preliminary version of this work and for suggesting the addition of Lemma 5.7.
 
@@ -221,9 +219,7 @@ $$\operatorname{tr.deg}_{\overline{\mathbb{Q}}}(f_1(\alpha),\ldots,f_m(\alpha)) 
 
 for all matrices A(z) and all regular points  $\alpha \in \overline{\mathbb{Q}}$ ,  $0 < |\alpha| < 1$ . This is certainly a landmark result in Mahler's method, which corresponds to the case n=1 of Corollary 3.5. The proof of Nishioka's theorem is based on some technics from commutative algebra first introduced in the framework of algebraic independence by Nesterenko. More recently, Philippon [53] and then the authors |8| have refined Nishioka's theorem by proving the case n=1 of Theorem 3.3, which we refer to as Philippon's lifting theorem. Similar lifting theorems have first been obtained in the framework of Siegel E-functions by Nesterenko and Shidlovskii [47], by Beukers [19] using some results of André [15, 16] on the theory of E-operators, and then by André [17]. A recent proof of Philippon's lifting theorem in the spirit of [17] is also given in [48]. In [53, 8, 48], the latter is derived from Nishioka's theorem, while our proof of Theorem 3.3 has little in common with these papers and [49]. In particular, it provides a new and elementary way to prove the theorems of Nishioka and Philippon, which we have detailed in the subsequent paper [12].
 
-The case  $n \geq 2$ . Unfortunately, the method used in [49] for proving Nishioka's theorem hardly generalizes to higher dimension. In 1982, Loxton and van der Poorten [38] published a paper claiming that Equality (3.2) holds true when the matrix  $A(\mathbf{0})$  is well-defined and nonsingular, the pair  $(T, \alpha)$  is admissible, and  $\alpha$  is a regular algebraic point. It was the main result published in this area, but unfortunately some argument in their proof is flawed. This is reported, for instance, by Nishioka in [49]. In the end, Mahler's method in several variables has only been successfully applied to the following two much more restricted classes of matrices. In 1977, Kubota [33] proved that Equality (3.2) holds true when the matrix A(z) is almost diagonal, that is, when the functions  $f_i(z)$  satisfy a system of equations of
-
-the form
+The case  $n \geq 2$ . Unfortunately, the method used in [49] for proving Nishioka's theorem hardly generalizes to higher dimension. In 1982, Loxton and van der Poorten [38] published a paper claiming that Equality (3.2) holds true when the matrix  $A(\mathbf{0})$  is well-defined and nonsingular, the pair  $(T, \alpha)$  is admissible, and  $\alpha$  is a regular algebraic point. It was the main result published in this area, but unfortunately some argument in their proof is flawed. This is reported, for instance, by Nishioka in [49]. In the end, Mahler's method in several variables has only been successfully applied to the following two much more restricted classes of matrices. In 1977, Kubota [33] proved that Equality (3.2) holds true when the matrix A(z) is almost diagonal, that is, when the functions  $f_i(z)$  satisfy a system of equations of the form
 
 $$\begin{pmatrix} 1 \\ f_1(Tz) \\ \vdots \\ f_m(Tz) \end{pmatrix} = \begin{pmatrix} \frac{1}{b_1(z)} & 0 & \cdots & 0 \\ \vdots & & \ddots & \vdots \\ b_m(z) & & & a_m(z) \end{pmatrix} \begin{pmatrix} 1 \\ f_1(z) \\ \vdots \\ f_m(z) \end{pmatrix}$$
 
@@ -407,7 +403,7 @@ with  $a, b \in \mathbb{N}$  and  $b \neq 0$ .
 
 <span id="page-17-0"></span>A well-known feature of Mahler's method is that, independently of the choice of the matrix A(z) defining the system (3.1), some unavoidable restrictions on the transformation T and on the point  $\alpha$  are required.
 
-<span id="page-17-3"></span>**Definition 5.1.** Let  $T \in \mathcal{M}_n(\mathbb{N})$  and  $\alpha \in (\overline{\mathbb{Q}}^*)^n$ . The pair  $(T, \alpha)$  is said to be *admissible* if there exist two real numbers  $\rho > 1$  and c > 0 such that the following three conditions hold.
+<span id="page-17-3"></span>**Definition 5.1.** Let  $T \in \mathcal{M}_n(\mathbb{N})$  and  $\boldsymbol{\alpha} \in (\overline{\mathbb{Q}}^*)^n$ . The pair  $(T, \boldsymbol{\alpha})$  is said to be *admissible* if there exist two real numbers  $\rho > 1$  and c > 0 such that the following three conditions hold.
 
 - (a) The coefficients of the matrix  $T^k$  belong to  $\mathcal{O}(\rho^k)$ .
 - (b) Set  $T^k \boldsymbol{\alpha} =: (\alpha_1^{(k)}, \dots, \alpha_n^{(k)})$ . Then  $\log |\alpha_i^{(k)}| \leq -c\rho^k$ , for every integer  $i, 1 \leq i \leq n$ , and all sufficiently large integers k.
@@ -510,9 +506,7 @@ Thus, Condition (a) is satisfied. Finally, Masser vanishing theorem [43] implies
 
 Now, we prove that (i) implies (ii). Let  $(T, \boldsymbol{\alpha})$  be an admissible pair. First, we note that Condition (b) implies that  $\lim_{k\to\infty} T^k \boldsymbol{\alpha} = 0$ . Secondly, we note that Condition (c) implies that  $\boldsymbol{\alpha}$  is T-independent. Indeed, otherwise there would exist two distinct tuples of nonnegative integers  $(s_1, \ldots, s_n)$  and  $(t_1, \ldots, t_n)$  such that  $P(T^k \boldsymbol{\alpha}) = 0$  for infinitely many k, where  $P(\boldsymbol{z}) := z_1^{s_1} \cdots z_n^{s_n} - z_1^{t_1} \cdots z_n^{t_n}$ , providing a contradiction with Condition (c). It thus remains to prove that  $T \in \mathcal{T}$ . Since it is proved in [33] that Condition (c) implies that the matrix T is nonsingular and that none of its eigenvalues is a root of unity, it only remains to prove that T has a Perron-Frobenius eigenvector.
 
-Replacing  $\alpha$  by  $T^k \alpha$  for some k if necessary, we can assume without any loss of generality that  $\|\alpha\| < 1$ . As noticed in Remark 5.3,  $\rho(T) > 1$ . Let  $\rho$ 
-
-be as in Definition 5.1. By Gelfand's formula,  $\rho(T) = \lim_{k \to \infty} ||T^k||^{1/k}$  and then Condition (a) implies that  $\rho(T) \leq \rho$ . On the other hand, setting
+Replacing  $\alpha$  by  $T^k \alpha$  for some k if necessary, we can assume without any loss of generality that  $\|\alpha\| < 1$ . As noticed in Remark 5.3,  $\rho(T) > 1$ . Let  $\rho$ be as in Definition 5.1. By Gelfand's formula,  $\rho(T) = \lim_{k \to \infty} ||T^k||^{1/k}$  and then Condition (a) implies that  $\rho(T) \leq \rho$ . On the other hand, setting
 
 $$c_0 := \min(-\log |\alpha_i| : 1 \le i \le n) > 0$$
 ,
@@ -611,9 +605,7 @@ $$T_{\mathbf{k}} := T_1^{k_1} \oplus \cdots \oplus T_r^{k_r}$$
 $$||T_{\mathbf{k}_l}|| = \mathcal{O}(e^l)$$
  and  $\log ||T_{\mathbf{k}_l}\alpha|| \le -ce^l$ ,  $\forall l \gg 1$ .
 
-*Proof.* From (6.2), there exists a positive real number B, such that, for every  $l \in \mathbb{N}$  and  $i, 1 \leq i \leq r$ , we have  $k_{i,l} = l/\log(\rho(T_i)) + \varepsilon(i,l)$ , for some real
-
-number  $\varepsilon(i, l)$  with  $|\varepsilon(i, l)| \leq B$ . By Conditions (a) and (b) in Definition 5.1, we have, on the one hand, that
+*Proof.* From (6.2), there exists a positive real number B, such that, for every  $l \in \mathbb{N}$  and  $i, 1 \leq i \leq r$ , we have  $k_{i,l} = l/\log(\rho(T_i)) + \varepsilon(i,l)$ , for some real number  $\varepsilon(i, l)$  with  $|\varepsilon(i, l)| \leq B$ . By Conditions (a) and (b) in Definition 5.1, we have, on the one hand, that
 
 $$\|T_i^{k_{i,l}}\| = \mathcal{O}\left(\rho(T_i)^{k_{i,l}}\right) = \mathcal{O}\left(\rho(T_i)^{l/\log(\rho(T_i)) + \varepsilon(i,l)}\right) = \mathcal{O}\left(e^l\right)$$
 
@@ -690,9 +682,7 @@ By assumption, we have
 
 $$\langle \boldsymbol{\mu}, T_{\boldsymbol{k}_{\mathsf{v}}}(\boldsymbol{x}_{\mathsf{v}}) \rangle = 0$$
 
-for all  $l \in \mathcal{Z}$  and all  $v \in M_{\mathbb{K}}$ , where we let  $\langle , \rangle$  denote the usual scalar product. We recall that, according to the notation of Section 4.1,  $T_{k_l}(\boldsymbol{x}_{\mathsf{v}})$  (with parentheses) stands for the usual product between the matrix  $T_{k_l}$  and the column vector  $\boldsymbol{x}_{\mathsf{v}}$ . Let U denote the orthogonal complement to the vector  $\boldsymbol{\mu}$  in  $\mathbb{C}^N$ . This is a proper subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$ , which contains all vectors  $T_{k_l}(\boldsymbol{x}_{\mathsf{v}}), l \in \mathcal{Z}, v \in M_{\mathbb{K}}$ . Given  $\mathcal{Z}' \subset \mathcal{Z}$ , we let  $U(\mathcal{Z}')$  denote the smallest vector subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$  and containing all  $T_{k_l}(\boldsymbol{x}_{\mathsf{v}}), l \in \mathcal{Z}', v \in M_{\mathbb{K}}$ . It follows that  $U(\mathcal{Z}) \subset U$ . Furthermore, if  $\mathcal{Z}'' \subset \mathcal{Z}'$ , then  $U(\mathcal{Z}'') \subset U(\mathcal{Z}')$ . The subspace  $U(\mathcal{Z})$  having finite dimension and  $\mathcal{Z}$  being piecewise syndetic, there exists a subset  $\mathcal{Z}_1 \subset \mathcal{Z}$  that is piecewise
-
-syndetic, and such that for all piecewise syndetic sets  $\mathcal{Z}' \subset \mathcal{Z}_1$ , one has  $U(\mathcal{Z}') = U(\mathcal{Z}_1)$ . Let B denote a bound for  $\mathcal{Z}_1$  and set
+for all  $l \in \mathcal{Z}$  and all  $v \in M_{\mathbb{K}}$ , where we let  $\langle , \rangle$  denote the usual scalar product. We recall that, according to the notation of Section 4.1,  $T_{k_l}(\boldsymbol{x}_{\mathsf{v}})$  (with parentheses) stands for the usual product between the matrix  $T_{k_l}$  and the column vector  $\boldsymbol{x}_{\mathsf{v}}$ . Let U denote the orthogonal complement to the vector  $\boldsymbol{\mu}$  in  $\mathbb{C}^N$ . This is a proper subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$ , which contains all vectors  $T_{k_l}(\boldsymbol{x}_{\mathsf{v}}), l \in \mathcal{Z}, v \in M_{\mathbb{K}}$ . Given  $\mathcal{Z}' \subset \mathcal{Z}$ , we let  $U(\mathcal{Z}')$  denote the smallest vector subspace of  $\mathbb{C}^N$  defined over  $\mathbb{Q}$  and containing all  $T_{k_l}(\boldsymbol{x}_{\mathsf{v}}), l \in \mathcal{Z}', v \in M_{\mathbb{K}}$ . It follows that  $U(\mathcal{Z}) \subset U$ . Furthermore, if  $\mathcal{Z}'' \subset \mathcal{Z}'$ , then  $U(\mathcal{Z}'') \subset U(\mathcal{Z}')$ . The subspace  $U(\mathcal{Z})$  having finite dimension and  $\mathcal{Z}$  being piecewise syndetic, there exists a subset  $\mathcal{Z}_1 \subset \mathcal{Z}$  that is piecewise syndetic, and such that for all piecewise syndetic sets  $\mathcal{Z}' \subset \mathcal{Z}_1$ , one has  $U(\mathcal{Z}') = U(\mathcal{Z}_1)$ . Let B denote a bound for  $\mathcal{Z}_1$  and set
 
 $$\mathcal{E}_0 := \{ e(l, m) : l \in \mathcal{Z}_1, l + m \in \mathcal{Z}_1, m \in [m_0, m_0 + B - 1] \},$$
 
@@ -731,9 +721,7 @@ defined by
 $$V_{j,\mathsf{v}} := \operatorname{Vect}_{\mathbb{Q}} \left\{ T_i^a(\boldsymbol{x}_{i,\mathsf{v}}), \dots, T_i^{a+jb}(\boldsymbol{x}_{i,\mathsf{v}}) \right\}$$
 .
 
-Since dim  $V_{n_i-1,v} < n_i$  for every  $v \in M_{\mathbb{K}}$ , there exists  $j_v$ ,  $0 \le j_v < n_i - 1$ , such that  $V_{j_v,v} = V_{j_v+1,v}$ . The vector space  $V_{j_v,v}$  is then invariant under  $T_i^b$ 
-
-and we get that  $\langle \boldsymbol{\nu}_0, T_i^{a+kb}(\boldsymbol{x}_{i,\mathsf{v}}) \rangle = 0$  for all  $k \in \mathbb{N}$ . By (6.7), this equality can be rephrased as
+Since dim  $V_{n_i-1,v} < n_i$  for every  $v \in M_{\mathbb{K}}$ , there exists  $j_v$ ,  $0 \le j_v < n_i - 1$ , such that  $V_{j_v,v} = V_{j_v+1,v}$ . The vector space  $V_{j_v,v}$  is then invariant under  $T_i^b$ and we get that  $\langle \boldsymbol{\nu}_0, T_i^{a+kb}(\boldsymbol{x}_{i,\mathsf{v}}) \rangle = 0$  for all  $k \in \mathbb{N}$ . By (6.7), this equality can be rephrased as
 
 $$\left| \left( T_i^{a+kb} \alpha_i \right)^{\nu_0} \right|_{\mathsf{V}} = 1$$
 , for all  $k \in \mathbb{N}$ .
@@ -794,7 +782,7 @@ Now, let us check that (iii) holds. We infer from Lemma 6.5 that
 $$||T_{\mathbf{k}_l}|| = \mathcal{O}(e^l)$$
  and  $\log ||T_{\mathbf{k}_l}\alpha|| \le -ce^l$ ,
 
-for some positive real number c and all sufficiently large integers l. On the other hand, an easy computation using basic properties of the Weil height gives that  $\log H(T_{k_l}\alpha) = \mathcal{O}(\|T_{k_l}\|)$ . It thus follows that
+for some positive real number c and all sufficiently large integers l. On the other hand, an easy computation using basic properties of the Weil height gives that  $\log H(T_{k_l}\alpha) = \mathcal{O}(||T_{k_l}||)$ . It thus follows that
 
 $$\log H(T_{k_l}\alpha) = \mathcal{O}(-\log ||T_{k_l}\alpha||),$$
 
@@ -815,9 +803,7 @@ By Lemma 6.7, the sets  $\mathcal{Z}_i$  are all negligible. It thus follows fro
 
 $$(6.9) k_l = \Theta l + \mathcal{O}(1),$$
 
-where  $\Theta$  is defined as in (6.1). However, in order to prove our main result (Theorem 7.2), we will have to choose a sequence  $(\mathbf{k}_l)_{l\in\mathbb{N}}\subset\mathbb{N}^r$  satisfying
-
-some additional properties. Lemma 6.8 will ensure that sequences with such properties do exist.
+where  $\Theta$  is defined as in (6.1). However, in order to prove our main result (Theorem 7.2), we will have to choose a sequence  $(\mathbf{k}_l)_{l\in\mathbb{N}}\subset\mathbb{N}^r$  satisfying some additional properties. Lemma 6.8 will ensure that sequences with such properties do exist.
 
 Let V denote the orthogonal complement to the vector  $\Theta$  in  $\mathbb{Z}^r$ . That is,
 
@@ -1061,9 +1047,7 @@ We will now prove the following lemma.
 
 **Lemma 8.5.** The ideal  $\mathcal{I}$  is a radical ideal of  $\overline{\mathbb{Q}}(z)[Y]$ .
 
-Proof. Let  $P_1, P_2 \in \mathcal{I}$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[z] \setminus \{0\}$  such that both  $a_1P_1$  and  $a_2P_2$  belong to  $\mathcal{A}[Y]$ . By Lemma 8.4, we have that  $a_1P_1$  and  $aP_2$  belong to  $\mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2,  $a_1a_2(P_1 + P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1 + P_2 \in \mathcal{I}$ . Next, let  $P_1 \in \mathcal{I}$  and  $P_2 \in \overline{\mathbb{Q}}[z][Y]$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[z] \setminus \{0\}$  such that  $a_1P_1 \in \mathcal{I}_{\mathcal{Z}_0}$  and  $a_2P_2 \in \mathcal{A}[Y]$ . Since  $\mathcal{I}_{\mathcal{Z}_0}$  is an ideal,  $a_1a_2(P_1P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1P_2 \in \mathcal{I}$ . Finally, let  $P \in \overline{\mathbb{Q}}[z][Y]$  be such that  $P^r \in \mathcal{I}$  for some
-
-r. Let  $a \in \overline{\mathbb{Q}}[z] \setminus \{0\}$  be such that  $aP \in \overline{\mathbb{Q}}[z, Y]$ . Then  $a^r P^r \in \mathcal{A}[Y]$  and, since  $P^r \in \mathcal{I}$ , it follows from (ii) of Lemma 8.4 that  $a^r P^r = (aP)^r \in \mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2, we conclude that  $aP \in \mathcal{I}_{\mathcal{Z}_0}$ . Hence,  $P \in \mathcal{I}$  and thus  $\mathcal{I}$  is a radical ideal.
+Proof. Let  $P_1, P_2 \in \mathcal{I}$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[z] \setminus \{0\}$  such that both  $a_1P_1$  and  $a_2P_2$  belong to  $\mathcal{A}[Y]$ . By Lemma 8.4, we have that  $a_1P_1$  and  $aP_2$  belong to  $\mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2,  $a_1a_2(P_1 + P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1 + P_2 \in \mathcal{I}$ . Next, let  $P_1 \in \mathcal{I}$  and  $P_2 \in \overline{\mathbb{Q}}[z][Y]$ . Then there exist  $a_1, a_2 \in \overline{\mathbb{Q}}[z] \setminus \{0\}$  such that  $a_1P_1 \in \mathcal{I}_{\mathcal{Z}_0}$  and  $a_2P_2 \in \mathcal{A}[Y]$ . Since  $\mathcal{I}_{\mathcal{Z}_0}$  is an ideal,  $a_1a_2(P_1P_2) \in \mathcal{I}_{\mathcal{Z}_0}$ , and thus  $P_1P_2 \in \mathcal{I}$ . Finally, let  $P \in \overline{\mathbb{Q}}[z][Y]$  be such that  $P^r \in \mathcal{I}$  for some r. Let  $a \in \overline{\mathbb{Q}}[z] \setminus \{0\}$  be such that  $aP \in \overline{\mathbb{Q}}[z, Y]$ . Then  $a^r P^r \in \mathcal{A}[Y]$  and, since  $P^r \in \mathcal{I}$ , it follows from (ii) of Lemma 8.4 that  $a^r P^r = (aP)^r \in \mathcal{I}_{\mathcal{Z}_0}$ . By Lemma 8.2, we conclude that  $aP \in \mathcal{I}_{\mathcal{Z}_0}$ . Hence,  $P \in \mathcal{I}$  and thus  $\mathcal{I}$  is a radical ideal.
 
 <span id="page-35-2"></span>8.2. Estimates for the dimension of certain vector spaces. Let  $\delta_1$  and  $\delta_2$  be two nonnegative integers. Set  $\mathcal{I}(\delta_1) := \mathcal{I} \cap \overline{\mathbb{Q}}(\boldsymbol{z})[\boldsymbol{Y}]_{\delta_1}$  and  $\mathcal{I}(\delta_1, \delta_2) := \mathcal{I} \cap \overline{\mathbb{Q}}[\boldsymbol{Y}, \boldsymbol{z}]_{\delta_1, \delta_2}$ . Note that  $\mathcal{I}(\delta_1, \delta_2)$  is a  $\overline{\mathbb{Q}}$ -vector subspace of  $\overline{\mathbb{Q}}[\boldsymbol{Y}, \boldsymbol{z}]_{\delta_1, \delta_2}$ . Let  $\mathcal{I}^c(\delta_1, \delta_2)$  denote a complement vector space in  $\overline{\mathbb{Q}}[\boldsymbol{Y}, \boldsymbol{z}]_{\delta_1, \delta_2}$ , that is
 
@@ -1133,9 +1117,7 @@ $$\dim V(\delta_1, \delta_2) \leq \dim \mathcal{I}^c(\delta_1, \delta_2) \leq \d
 
 where the underlying constant in  $\mathcal{O}$  depends on  $\delta_1$  but not on  $\delta_2$ .
 
-Now, let us estimate the dimension of  $V(\delta_1, \delta_2)$ . We first prove that all the linear forms  $L_{\gamma,i}$ ,  $1 \le i \le h - d$ ,  $\gamma \in \Gamma(\delta_1, \delta_2)$  are linearly independent
-
-over Q. Let qi,<sup>γ</sup> be algebraic numbers such that
+Now, let us estimate the dimension of  $V(\delta_1, \delta_2)$ . We first prove that all the linear forms  $L_{\gamma,i}$ ,  $1 \le i \le h - d$ ,  $\gamma \in \Gamma(\delta_1, \delta_2)$  are linearly independent over Q. Let qi,<sup>γ</sup> be algebraic numbers such that
 
 $$\sum_{i=1}^{h-d} \sum_{\gamma \in \Gamma(\delta_1, \delta_2)} q_{i,\gamma} L_{i,\gamma} = 0.$$
 
@@ -1211,7 +1193,7 @@ Now, let us assume by contradiction that  $\det \phi = 0$  for all  $\phi$  in  
 
 The next lemma plays a central role in the proof of Theorem 7.2.
 
-<span id="page-38-1"></span>**Lemma 8.10.** There exists a piecewise syndetic set  $\mathcal{Z}_1 \subset \mathcal{Z}_0$  such that the following holds: For any relation matrix  $\phi \in GL_t(\mathbb{K})$ , any  $P \in \mathcal{I}$ , and any  $l', l \in \mathcal{Z}_1$  with  $l' \geq l$ , we have
+<span id="page-38-1"></span>**Lemma 8.10.** There exists a piecewise syndetic set  $\mathcal{Z}_1 \subset \mathcal{Z}_0$  such that the following holds: For any relation matrix  $\phi \in \mathrm{GL}_t(\mathbb{K})$ , any  $P \in \mathcal{I}$ , and any  $l', l \in \mathcal{Z}_1$  with  $l' \geq l$ , we have
 
 $$P(\boldsymbol{\phi}\boldsymbol{R}_{\boldsymbol{k}}(\boldsymbol{z}), T_{\boldsymbol{k}}\boldsymbol{z}) = 0$$
 
@@ -1830,9 +1812,7 @@ Now, it just remains to find a lower bound for  $|b_{\mathbf{k}_l-\mathbf{k}_{l_
 <span id="page-53-3"></span>(9.37) 
 $$\log H(b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi})^{(t^2 + 1)\delta_1}) \le \beta_4 e^l \delta_1.$$
 
-Each  $\alpha_i$  being by assumption regular w.r.t. (7.1.*i*),  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi}) \neq 0$  for all  $l \geq l_0$ . Since the numbers  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi})$ ,  $l \geq l_0$ , belong to some fixed number
-
-field, we infer from [\(9.37\)](#page-53-3) and Liouville's inequality [\(4.2\)](#page-17-4) the existence of a real number β<sup>5</sup> > 0 that does not depend on l, δ1, and δ2, such that
+Each  $\alpha_i$  being by assumption regular w.r.t. (7.1.*i*),  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi}) \neq 0$  for all  $l \geq l_0$ . Since the numbers  $b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi})$ ,  $l \geq l_0$ , belong to some fixed number field, we infer from [\(9.37\)](#page-53-3) and Liouville's inequality [\(4.2\)](#page-17-4) the existence of a real number β<sup>5</sup> > 0 that does not depend on l, δ1, and δ2, such that
 
 $$(9.38) |b_{\mathbf{k}_l - \mathbf{k}_{l_0}}(\boldsymbol{\xi})|^{(t^2 + 1)\delta_1} \ge e^{-\beta_5 e^l \delta_1}, \quad \forall l \ge l_0, \, \forall \delta_1 \in \mathbb{N}.$$
 
@@ -2043,7 +2023,7 @@ which ends the proof.
 
 We are now ready to prove Corollary 3.9.
 
-*Proof of Corollary 3.9.* We continue with the notation of Theorems 3.6 and 3.8.
+Proof of Corollary 3.9. We continue with the notation of Theorems 3.6 and 3.8.
 
 Let us first assume that the assumptions of Theorem 3.6 are satisfied. We can gather all the linear Mahler systems (3.3.i) into a big Mahler system of the form (3.1), where  $A(z) = A_1(z_1) \oplus \cdots \oplus A_r(z_r)$ ,  $z = (z_{1,1}, \ldots, z_{r,m_r})$ , and  $T := T_1 \oplus \cdots \oplus T_r$ . Then, we infer from assumptions (i) and (ii) of Theorem 3.6 and from Theorem 5.10 that the pair  $(T, \alpha)$  is admissible and that the point  $\alpha = (\alpha_1, \ldots, \alpha_r)$  is regular with respect to this T-Mahler system. Hence we can apply Corollary 3.5 to this larger system. We obtain that
 
@@ -2168,9 +2148,7 @@ Given  $k \in \{1, ..., s\}$ , we consider the Mahler system in the variables  $
 
 $$(T_k, \boldsymbol{\alpha}_k := (\alpha_{i_{k-1}}, \dots, \alpha_{i_{k-1}})), 1 \leq k \leq s,$$
 
-is admissible. Finally, the point  $\alpha_k$  is regular since each  $\alpha_i$  is regular w.r.t. (11.5.i). Since, by construction, the numbers  $\rho(T_1) = \rho_1, \ldots, \rho(T_s) = \rho_s$  are pairwise multiplicatively independent, we can apply our second purity
-
-theorem, Theorem [3.8,](#page-11-1) to these s Mahler systems. We deduce that
+is admissible. Finally, the point  $\alpha_k$  is regular since each  $\alpha_i$  is regular w.r.t. (11.5.i). Since, by construction, the numbers  $\rho(T_1) = \rho_1, \ldots, \rho(T_s) = \rho_s$  are pairwise multiplicatively independent, we can apply our second purity theorem, Theorem [3.8,](#page-11-1) to these s Mahler systems. We deduce that
 
 (11.6) 
 $$\operatorname{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}) = \sum_{k=1}^{s} \operatorname{Alg}_{\overline{\mathbb{Q}}}(\mathcal{E}_k \mid \mathcal{E}).$$
@@ -2228,9 +2206,7 @@ We first recall the following result due to Cobham [22]: if x is a real number w
 
 Proof of Theorem 2.2. Let us assume that x is a real number that is automatic in the two multiplicatively independent bases  $b_1$  and  $b_2$ . The result of Cobham mentioned just above implies that there exist two M-functions  $f_1(z)$  and  $f_2(z)$  with integer coefficients such that  $x = f_1(1/b_1) = f_2(1/b_2)$ . Note that the coefficients of theses functions and the points  $1/b_1$  and  $1/b_2$  all belong to the field  $\mathbb{Q}$ . Since the numbers  $f_1(1/b_1)$  and  $f_2(1/b_2)$  are equal, they are obviously algebraically dependent over  $\mathbb{Q}$ , and then Part (i) of Theorem 1.1 implies than one of them is rational. Hence x is rational.
 
-Proof of Theorem 2.3. Let  $b_1, \ldots, b_r \geq 2$  be multiplicatively independent integers and let us assume that for every  $i, 1 \leq i \leq r, x_i$  is automatic in base  $b_i$ . The result of Cobham mentioned just above implies that, for every  $i, 1 \leq i \leq r$ , there exists an M-function  $f_i(z)$  with integer coefficients such
-
-that x<sup>i</sup> = fi(1/bi). Since the coefficients of fi(z) and the point 1/b<sup>i</sup> all belong to Q, we infer from [\[8,](#page-65-1) Corollaire 1.8] that either fi(1/bi) is rational or it is transcendental. Now, let us assume that x1, . . . , x<sup>r</sup> are all irrational. We thus deduce that these numbers are all transcendental. Since by assumption the numbers 1/b1, . . . , 1/b<sup>r</sup> are multiplicatively independent, Part (i) of Theorem [1.1](#page-2-0) implies that the numbers x<sup>1</sup> = f1(1/b1), . . . , x<sup>r</sup> = fr(1/br) are algebraically independent, as wanted. □
+Proof of Theorem 2.3. Let  $b_1, \ldots, b_r \geq 2$  be multiplicatively independent integers and let us assume that for every  $i, 1 \leq i \leq r, x_i$  is automatic in base  $b_i$ . The result of Cobham mentioned just above implies that, for every  $i, 1 \leq i \leq r$ , there exists an M-function  $f_i(z)$  with integer coefficients such that x<sup>i</sup> = fi(1/bi). Since the coefficients of fi(z) and the point 1/b<sup>i</sup> all belong to Q, we infer from [\[8,](#page-65-1) Corollaire 1.8] that either fi(1/bi) is rational or it is transcendental. Now, let us assume that x1, . . . , x<sup>r</sup> are all irrational. We thus deduce that these numbers are all transcendental. Since by assumption the numbers 1/b1, . . . , 1/b<sup>r</sup> are multiplicatively independent, Part (i) of Theorem [1.1](#page-2-0) implies that the numbers x<sup>1</sup> = f1(1/b1), . . . , x<sup>r</sup> = fr(1/br) are algebraically independent, as wanted. □
 
 Proof of Theorem [2.4.](#page-7-1) Let us assume that the functions f1(z), . . . , fr(z) are all irrational. Then, we infer from [\[52,](#page-67-12) Theorem 5.1.7] that they are all transcendental over Q(z). Combining Nishioka's theorem and [\[18,](#page-66-25) Lemma 6], we deduce that there exists r > 0 such that for all algebraic numbers α, with 0 < |α| < r, the numbers f1(α), . . . , fr(α) are all transcendental. Picking such α and applying Part (ii) of Theorem [1.1,](#page-2-0) we obtain that the numbers f1(α), . . . , fr(α) are algebraically independent over Q. Hence the functions f1(z), . . . , fr(z) are algebraically independent over Q(z), as wanted. □
 
@@ -2309,3 +2285,5 @@ Email address: Boris.Adamczewski@math.cnrs.fr
 Univ Lyon, Université Claude Bernard Lyon 1, CNRS UMR 5208, Institut Camille Jordan, F-69622 Villeurbanne Cedex, France
 
 Email address: colin.faverjon@riseup.net
+
+[^2]: See Definition [3.2.](#page-8-1)

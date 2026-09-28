@@ -160,9 +160,7 @@ $$d_{\text{TV}}(\vec{a}^{(n)}(\mathbf{N}), \mathbf{Geom}(2)^n) \ll 2^{-c_1 n}$$
 
 for some absolute constant  $c_1 > 0$  (depending on  $c_0$ ). The implied constants in the asymptotic notation are also permitted to depend on  $c_0$ .
 
-Informally, this proposition asserts that Heuristic 1.8 is justified whenever N is expected to be uniformly distributed modulo  $2^{n'}$  for some n' slightly larger than 2n. The hypothesis (1.11) is somewhat stronger than what is actually needed for the conclusion (1.12) to hold, but this formulation of the implication will suffice for our applications. We will apply this proposition in Section 5, not to the original logarithmic distribution
-
- $\mathbf{Log}(2\mathbb{N}+1\cap[1,x])$  (which has too heavy a tail near 1 for the hypothesis (1.11) to apply), but to the variant  $\mathbf{Log}(2\mathbb{N}+1\cap[y,y^{\alpha}])$  for some large y and some  $\alpha>1$  close to 1.
+Informally, this proposition asserts that Heuristic 1.8 is justified whenever N is expected to be uniformly distributed modulo  $2^{n'}$  for some n' slightly larger than 2n. The hypothesis (1.11) is somewhat stronger than what is actually needed for the conclusion (1.12) to hold, but this formulation of the implication will suffice for our applications. We will apply this proposition in Section 5, not to the original logarithmic distribution $\mathbf{Log}(2\mathbb{N}+1\cap[1,x])$  (which has too heavy a tail near 1 for the hypothesis (1.11) to apply), but to the variant  $\mathbf{Log}(2\mathbb{N}+1\cap[y,y^{\alpha}])$  for some large y and some  $\alpha>1$  close to 1.
 
 Remark 1.10. Another standard way in the literature to justify Heuristic 1.8 is to consider the Syracuse dynamics on the 2-adic integers  $\mathbb{Z}_2 := \varprojlim_m \mathbb{Z}/2^m\mathbb{Z}$ , or more precisely on the odd 2-adics  $2\mathbb{Z}_2 + 1$ . As the 2-valuation  $\nu_2$  remains well defined on (almost all of)  $\mathbb{Z}_2$ , one can extend the Syracuse map Syr to a map on  $2\mathbb{Z}_2 + 1$ . As is well known (see e.g., [14]), the Haar probability measure on  $2\mathbb{Z}_2 + 1$  is preserved by this map, and if  $\mathbf{Haar}(2\mathbb{Z}_2 + 1)$  is a random element of  $2\mathbb{Z}_2 + 1$  drawn using this measure, then it is not difficult (basically using the 2-adic analogue of Lemma 2.1 below) to show that the random variables  $\nu_2(3\mathrm{Syr}^j(\mathbf{Haar}(2\mathbb{Z}_2 + 1)) + 1)$  for  $j \in \mathbb{N}$  are iid copies of  $\mathbf{Geom}(2)$ . However, we will not use this 2-adic formalism in this paper.
 
@@ -348,9 +346,7 @@ The author is supported by NSF grant DMS-1764034 and by a Simons Investigator Aw
 
 ## 2. NOTATION AND PRELIMINARIES
 
-We use the asymptotic notation  $X \ll Y$ ,  $Y \gg X$ , or X = O(Y) to denote the bound |X| < CY for an absolute constant C. We also write  $X \approx Y$  for  $X \ll Y \ll X$ . We
-
-also use c > 0 to denote various small constants that are allowed to vary from line to line, or even within the same line. If we need the implied constants to depend on other parameters, we will indicate this by subscripts unless explicitly stated otherwise, thus for instance  $X \ll_A Y$  denotes the estimate  $|X| \leq C_A Y$  for some  $C_A$  depending on A.
+We use the asymptotic notation  $X \ll Y$ ,  $Y \gg X$ , or X = O(Y) to denote the bound |X| < CY for an absolute constant C. We also write  $X \approx Y$  for  $X \ll Y \ll X$ . We also use c > 0 to denote various small constants that are allowed to vary from line to line, or even within the same line. If we need the implied constants to depend on other parameters, we will indicate this by subscripts unless explicitly stated otherwise, thus for instance  $X \ll_A Y$  denotes the estimate  $|X| \leq C_A Y$  for some  $C_A$  depending on A.
 
 If E is a set, we use  $1_E$  to denote its indicator, thus  $1_E(n)$  equals 1 when  $n \in E$  and 0 otherwise. Similarly, if S is a statement, we define the indicator  $1_S$  to equal 1 when S is true and 0 otherwise, thus for instance  $1_E(n) = 1_{n \in E}$ . If E, F are two events, we use  $E \wedge F$  to denote their conjunction (the event that both E, F hold) and  $\overline{E}$  to denote the complement of E (the event that E does not hold).
 
@@ -657,9 +653,7 @@ $$\operatorname{Syr}^{n_0}(\mathbf{N}_y) \le x,$$
 
 and hence  $T_x(\mathbf{N}_y) \leq n_0 < +\infty$  whenever  $|\vec{a}^{(n_0)}(\mathbf{N}_y)| > 1.9n_0$  (cf., the upper bound in (5.3)). The claim (1.19) now follows from (5.5).
 
-**Remark 5.1.** This argument already establishes that  $\operatorname{Syr}_{\min}(N) \leq N^{\theta}$  for almost all N for any  $\theta > 1/\alpha$ ; by optimising the numerical exponents in this argument one can eventually recover the results of Korec [9] mentioned in the introduction. It also shows
-
-that most odd numbers do not lie in a periodic Syracuse orbit, or more precisely that
+**Remark 5.1.** This argument already establishes that  $\operatorname{Syr}_{\min}(N) \leq N^{\theta}$  for almost all N for any  $\theta > 1/\alpha$ ; by optimising the numerical exponents in this argument one can eventually recover the results of Korec [9] mentioned in the introduction. It also shows that most odd numbers do not lie in a periodic Syracuse orbit, or more precisely that
 
 $$\mathbb{P}(\operatorname{Syr}^n(\mathbf{N}_y) = \mathbf{N}_y \text{ for some } n \in \mathbb{N} + 1) \ll x^{-c}.$$
 
@@ -971,9 +965,7 @@ Let  $(\mathbf{a}_1, \dots, \mathbf{a}_n) \equiv \mathbf{Geom}(2)^n$ , and defin
 
 $$\mathbf{X}_n := 2^{-\mathbf{a}_1} + 3^1 2^{-\mathbf{a}_{[1,2]}} + \dots + 3^{n-1} 2^{-\mathbf{a}_{[1,n]}} \mod 3^n$$
 
-thus  $\mathbf{X}_n \equiv \mathbf{Syrac}(\mathbb{Z}/3^n\mathbb{Z})$ . The strategy will be to split  $\mathbf{X}_n$  (after some conditioning and removal of exceptional events) as the sum of two independent components, one of which has quite large entropy (or more precisely, Renyi 2-entropy) in  $\mathbb{Z}/3^n\mathbb{Z}$  thanks to some elementary number theory, and the other having very small Fourier coefficients at
-
-high frequencies thanks to Proposition 1.17. The desired bound will then follow from some  $L^2$ -based Fourier analysis (i.e., Plancherel's theorem).
+thus  $\mathbf{X}_n \equiv \mathbf{Syrac}(\mathbb{Z}/3^n\mathbb{Z})$ . The strategy will be to split  $\mathbf{X}_n$  (after some conditioning and removal of exceptional events) as the sum of two independent components, one of which has quite large entropy (or more precisely, Renyi 2-entropy) in  $\mathbb{Z}/3^n\mathbb{Z}$  thanks to some elementary number theory, and the other having very small Fourier coefficients at high frequencies thanks to Proposition 1.17. The desired bound will then follow from some  $L^2$ -based Fourier analysis (i.e., Plancherel's theorem).
 
 We turn to the details. Let E denote the event that the inequalities
 
@@ -1369,9 +1361,7 @@ $$3^{n+1-2j}2^{l-l'}\varepsilon \ge \frac{1}{3},$$
 
 which is absurd for l' large enough. Thus it is not possible for (j, l') to be black for all  $l' \geq l$ .
 
-Now let  $(j, l) \in [n/2] \times \mathbb{Z}$  be black. By the preceding discussion, there exists a unique  $l_* = l_*(j, l) \ge l$  such that (j, l') is black for all  $l \le l' \le l_*$ , but such that  $(j, l_* + 1)$  is
-
-white. Now let  $j_* = j_*(j, l) \le j$  be the unique positive integer such that  $(j', l_*)$  is black for all  $j_* \le j' \le j$ , but such that either  $j_* = 1$  or  $(j_* - 1, l_*)$  is white. Informally,  $(j_*, l_*)$  is obtained from (j, l) by first moving upwards as far as one can go in B, then moving leftwards as far as one can go in B; see Figure 4. As one should expect from glancing at this figure (or Figure 3),  $(j_*, l_*)$  should be the top left corner of the triangle containing (j, l), and the arguments below are intended to support this claim.
+Now let  $(j, l) \in [n/2] \times \mathbb{Z}$  be black. By the preceding discussion, there exists a unique  $l_* = l_*(j, l) \ge l$  such that (j, l') is black for all  $l \le l' \le l_*$ , but such that  $(j, l_* + 1)$  is white. Now let  $j_* = j_*(j, l) \le j$  be the unique positive integer such that  $(j', l_*)$  is black for all  $j_* \le j' \le j$ , but such that either  $j_* = 1$  or  $(j_* - 1, l_*)$  is white. Informally,  $(j_*, l_*)$  is obtained from (j, l) by first moving upwards as far as one can go in B, then moving leftwards as far as one can go in B; see Figure 4. As one should expect from glancing at this figure (or Figure 3),  $(j_*, l_*)$  should be the top left corner of the triangle containing (j, l), and the arguments below are intended to support this claim.
 
 By construction,  $(j_*, l_*)$  is black, thus by (7.9) we have
 
@@ -1463,9 +1453,7 @@ Now suppose that  $l' < l_*$ . From (7.24),  $(j_* - 1, l')$  is weakly black. O
 
 $$|\theta(j_*, l'+1)| \le \varepsilon^{1-\frac{\log 2}{10}}$$
 
-so  $(j_*, l'+1)$  is also weakly black. By Claim (ii), this implies that  $(j_*-1, l'+1)$  is weakly black. Iterating this argument we see that  $(j_*-1, l'')$  is weakly black for all
-
- $l' \leq l'' \leq l_*$ , hence  $(j_* - 1, l_*)$  is weakly black and we can obtain a contradiction as before. This concludes the treatment of Case 3 of Claim (\*).
+so  $(j_*, l'+1)$  is also weakly black. By Claim (ii), this implies that  $(j_*-1, l'+1)$  is weakly black. Iterating this argument we see that  $(j_*-1, l'')$  is weakly black for all $l' \leq l'' \leq l_*$ , hence  $(j_* - 1, l_*)$  is weakly black and we can obtain a contradiction as before. This concludes the treatment of Case 3 of Claim (\*).
 
 We have now verified Claim (\*) in all cases. From this claim and the construction  $(j_*, l_*)$  from (j, l), we now see that (j, l) must lie in  $\Delta_*$ ; indeed, if  $(j, l_*)$  was outside of  $\Delta_*$  then one of the (necessarily black) points between  $(j_*, l_*)$  and  $(j, l_*)$  would violate Case 1 of Claim (\*), and similarly if  $(j, l_*)$  was in  $\Delta_*$  but (j, l) was outside  $\Delta_*$  then one of the (necessarily black points) between  $(j, l_*)$  and (j, l) would again violate Case 1 of Claim (\*); see Figure 4. Furthermore, for any  $(j', l') \in \Delta_*$ , that  $l_*(j', l') = l_*$  and  $j_*(j', l') = j_*$ . In other words, we have
 
@@ -1824,7 +1812,7 @@ The key estimate relating  $\mathbf{r}$  with the expression in (7.56) is then
 
 **Lemma 7.9** (Many triangles usually implies many white points). Let  $\mathbf{v}_1, \mathbf{v}_2, \ldots$  be iid copies of **Hold**. Then for any  $(j', l') \in (\mathbb{N} + 1) \times \mathbb{Z}$  and any positive integer R, we have
 
-$$\mathbb{E}1_{R \leq \mathbf{r}} \exp\left(-\sum_{p=1}^{\mathbf{t}_{\min(\mathbf{r},R)}} 1_W((j',l') + \mathbf{v}_{[1,p]}) + \varepsilon R\right) \leq \exp(\varepsilon), \tag{7.57}$$
+$$\mathbb{E}1_{R\leq\mathbf{r}}\exp\left(-\sum_{p=1}^{\mathbf{t}_{\min(\mathbf{r},R)}}1_{W}((j',l')+\mathbf{v}_{[1,p]})+\varepsilon R\right)\leq\exp(\varepsilon),\tag{7.57}$$
 
 where  $0 < \varepsilon < 1/100$  is the sufficiently small absolute constant that has been in use throughout this section.
 
@@ -2074,7 +2062,7 @@ $$s_{\Delta'} < 4^A (1+p)^3$$
 
 Thus by (7.11), for p ′ in the range
 
-$$p + 10 \times 4^{A}(1+p)^{3} < p' \le P - 1,$$
+$$p + 10 \times 4^{A} (1+p)^{3} < p' \le P - 1,$$
 
 we must have  $l + \mathbf{l}_{[1,\mathbf{k}+p']} > l_{\Delta'}$ , hence we exit  $\Delta'$  (and increment the random variable  $\mathbf{r}$ ). In particular, if
 

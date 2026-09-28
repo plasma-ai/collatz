@@ -72,7 +72,7 @@ One can extend this easily and determine the residue classes modulo  $2^k$  that
 | $2^{5}$  | 4                   | $2^{6}$  | 8                   |
 | $2^{7}$  | 13                  | $2^{8}$  | 19                  |
 | $2^{9}$  | 38                  | $2^{10}$ | 64                  |
-| :        | :                   | :        | <u>:</u>            |
+| :        | :                   | :        | :                   |
 | $2^{25}$ | 573162              | $2^{26}$ | 1037374             |
 | $2^{27}$ | 1762293             | $2^{28}$ | 3524586             |
 | $2^{29}$ | 6385637             | $2^{30}$ | 12771274            |
@@ -133,9 +133,7 @@ time repeat
   pol := PolyFast(n,steps);
 ```
 
-**Results.** The code above was applied to random numbers with up to  $10^{10}$  decimal places. In all cases, the iteration ends up in 1. The run time for one number and
-
-a statistic on the number of iterations to reach 1 are listed in the table below. All computations are performed on one core of an Intel i7-12700 processor running at 4.7 GHz.
+**Results.** The code above was applied to random numbers with up to  $10^{10}$  decimal places. In all cases, the iteration ends up in 1. The run time for one number and a statistic on the number of iterations to reach 1 are listed in the table below. All computations are performed on one core of an Intel i7-12700 processor running at 4.7 GHz.
 
 | Number of      | Number of | Average Number      | Standard  | Time  |
 |----------------|-----------|---------------------|-----------|-------|

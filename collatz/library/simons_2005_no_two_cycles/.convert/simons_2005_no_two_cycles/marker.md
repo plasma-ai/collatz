@@ -114,9 +114,7 @@ $$0 < (K+L)\log 2 - K\log 3 < \sum_{i=1}^{2} \frac{1}{a_i 2^{k_i} - 1},$$
 
 which proves this lemma.
 
-Note that this is a generalization of the result  $0 < (k+\ell)\log 2 - k\log 3 < 1/(2^k-1)$  in Steiner's proof. From there on Steiner derives a lower bound  $k_{\min}$  with the property that if  $k > k_{\min}$ , then  $(k+\ell)/k$  must be a convergent of the continued fraction expression of  $\log_2 3$ . A generalization is not straightforward,
-
-since if  $K = \sum_{i=1}^{2} k_i$  is large, a single  $k_i$  can still take a small value. However for the expression
+Note that this is a generalization of the result  $0 < (k+\ell)\log 2 - k\log 3 < 1/(2^k-1)$  in Steiner's proof. From there on Steiner derives a lower bound  $k_{\min}$  with the property that if  $k > k_{\min}$ , then  $(k+\ell)/k$  must be a convergent of the continued fraction expression of  $\log_2 3$ . A generalization is not straightforward, since if  $K = \sum_{i=1}^{2} k_i$  is large, a single  $k_i$  can still take a small value. However for the expression
 
 $$\sum_{i=1}^{2} \frac{1}{a_i 2^{k_i} - 1}$$
 
@@ -230,9 +228,7 @@ if K > 100, which proves this lemma.
 
 Remark 1. It is known from exterior calculations [2, pp. 215–218], [10, p. 23] that the cycle length K+L of a possible cycle satisfies  $K+L>357\,638\,239$ . Together with the upper bound  $K<86\,000$  of Lemma 6 this proves the nonexistence of 2-cycles. If for m>2 a generalization of Lemma 4 can be found, the upper bound  $K<86\,000$  of Lemma 6 will increase, so this ad hoc line of proof should vanish for some m>2.
 
-Remark 2. The nonexistence of nontrivial 2-cycles can alternatively be proved by applying a result of de Weger [9, p. 108]. He uses a result of Waldschmidt [8] to derive upper bounds for linear forms of the type  $a \log 2 - b \log 3$ . In particular he (implicitly) proves that the equation  $1 < 2^{k+\ell}/3^k < 1 + 3^{-0.1k}$  has for  $k \ge 32$  no solutions. This can shorten the proof for the nonexistence of 2-cycles (and also Steiner's proof). The result of de Weger can be reformulated as  $0 < (k+\ell) \log 2 - k \log 3 < 2^{-0.158k}$  has no solutions for  $k \ge 32$ . From Lemmas 4 and 5 it follows that  $0 < (K+L) \log 2 - K \log 3 < 2^{-0.2K+\frac{1}{4}} (< 2^{-0.158K})$ , so nontrivial 2-cycles cannot exist. De Weger's method can be applied for any coefficient  $0 < \alpha < 1$  in
-
- $1+3^{-\alpha k}$ . If for m>2 a generalization of Lemma 4 can be found, the coefficient 0.2 in the exponent  $-0.2K+\frac{1}{4}$  will decrease, so this line of proof can in principle be generalized for m>2.
+Remark 2. The nonexistence of nontrivial 2-cycles can alternatively be proved by applying a result of de Weger [9, p. 108]. He uses a result of Waldschmidt [8] to derive upper bounds for linear forms of the type  $a \log 2 - b \log 3$ . In particular he (implicitly) proves that the equation  $1 < 2^{k+\ell}/3^k < 1 + 3^{-0.1k}$  has for  $k \ge 32$  no solutions. This can shorten the proof for the nonexistence of 2-cycles (and also Steiner's proof). The result of de Weger can be reformulated as  $0 < (k+\ell) \log 2 - k \log 3 < 2^{-0.158k}$  has no solutions for  $k \ge 32$ . From Lemmas 4 and 5 it follows that  $0 < (K+L) \log 2 - K \log 3 < 2^{-0.2K+\frac{1}{4}} (< 2^{-0.158K})$ , so nontrivial 2-cycles cannot exist. De Weger's method can be applied for any coefficient  $0 < \alpha < 1$  in $1+3^{-\alpha k}$ . If for m>2 a generalization of Lemma 4 can be found, the coefficient 0.2 in the exponent  $-0.2K+\frac{1}{4}$  will decrease, so this line of proof can in principle be generalized for m>2.
 
 Remark 3. There is no straightforward generalization to prove the nonexistence of m-cycles (m > 2) for the 3x + 1 problem. We will sketch a trial proof for m = 3 to demonstrate this. It is easily verified that Lemmas 1, 2 and 3 can be generalized to
 

@@ -223,9 +223,7 @@ $$\int_{a-1}^{a} \frac{((x-(a-1))(x-a)(x-(a+1)))^{2n}}{x^{3n+1}} dx$$
 
 $$\int_{a}^{a+1} \frac{((x-(a-1))(x-a)(x-(a+1)))^{2n}}{x^{3n+1}} dx,$$
 
-nous constaterons aux théorèmes 1-2.8 et 1-2.11 que si a est petit, (a *5* 5) la méthode arithmétique fournit les meilleurs résultats et que
-
-si a > 6 c'est la méthode analytique qui donne la plus petite mesure d'indépendance linéaire.
+nous constaterons aux théorèmes 1-2.8 et 1-2.11 que si a est petit, (a *5* 5) la méthode arithmétique fournit les meilleurs résultats et que si a > 6 c'est la méthode analytique qui donne la plus petite mesure d'indépendance linéaire.
 
 On remarque que dans le tableau de comparaison des mesures d'indépendance linéaire que nous donnons à la fin du chapitre 1 on obtient par la méthode arithmétique une mesure d'indépendance linéaire de 1, log 2, log **3** inférieure ou égale à 10'14 . . **m.** Cependant, comme l'a montré G. Rhin, une étude plus poussée de la méthode analytique faisant intervenir des facteurs supplémentaires permet d'obtenir une meilleure mesure. Dans les chapitres suivants nous n'étudierons que la méthode analytique.
 
@@ -2144,9 +2142,7 @@ $$t_{\mathbb{Z}}(X) = \inf_{\substack{Q \in \mathbb{Z}[s] \ \deg Q \ge 1}} |Q|_{
 
 Pour toute partie X, on a  $t(X) \leq t_{\mathbb{Z}}(X)$  avec égalité si X est une partie symétrique par rapport à l'axe réel telle que  $t(X) \geq 1$ . D'autre part, on sait que, pour un tel X, si t(X) < 1 alors  $t_{\mathbb{Z}}(X) < 1$  ([LA]).
 
-Dans le cas particulier d'un intervalle I réel, la valeur de t(I) est bien connue: elle est égale au quart de sa longeur  $\delta(I)$ . Et donc  $t_{\mathbb{Z}}(I) = \frac{\delta(I)}{4}$ 
-
-pour *6(I)* > 4 ; pour 6(I) < 4, on ne possitde que des encadrements polir tz (1)
+Dans le cas particulier d'un intervalle I réel, la valeur de t(I) est bien connue: elle est égale au quart de sa longeur  $\delta(I)$ . Et donc  $t_{\mathbb{Z}}(I) = \frac{\delta(I)}{4}$ pour *6(I)* > 4 ; pour 6(I) < 4, on ne possitde que des encadrements polir tz (1)
 
 Pour le f-diamètre transfini entier, on définit comme suit :
 
@@ -2158,15 +2154,13 @@ Il montre aussi que le f-diamètre transfini entier est important pour étudier 
 
 $$f_c(x) = \begin{cases} 1 & x \in [0, \beta] \\ \exp(-c) & x \in [\beta, \alpha] \end{cases}$$
 
-Alors il donne les mesures d'irrationalité de log(l/m) suivantes
+Alors il donne les mesures d'irrationalité de log(l/m) suivantes et donc il améliore les résultats de G. Rhin de p(log 2) *5* 4,0765 **[RH21**  et p(log(513)) *5* 7,224 (RH31 et de Alladi et Robinson [AR] mais pas de p(1og **3)** *5* 8,616 [RH2], et p(1og 2) *5* 3,891 de Rukhadze [RU] et Hata [HA 11.
 
 | 5                | log 2   | log 3   | log 513 |
 |------------------|---------|---------|---------|
 | ~<br>(<br>r<br>) | 3,991   | 16,960  | 6,851   |
 | log 213          | log 314 | log 415 | log 715 |
 | 3,402            | 3,154   | 3,017   | 5,456   |
-
-et donc il améliore les résultats de G. Rhin de p(log 2) *5* 4,0765 **[RH21**  et p(log(513)) *5* 7,224 (RH31 et de Alladi et Robinson [AR] mais pas de p(1og **3)** *5* 8,616 [RH2], et p(1og 2) *5* 3,891 de Rukhadze [RU] et Hata [HA 11.
 
 Dans notre travail, nous introduisons une définition du diamètre transfini qui concerne l'idéal des polynômes qui appartiennent à (x, A)nZ[x] :
 
@@ -2737,9 +2731,7 @@ $$c_n = \min_{i+j=n} \|p_i p_j\|_{1,[a,b]} \qquad 1 \le i, j \le n-1$$
 
 On peut aussi utiliser l'algorithme LLL pour calculer une borne initiale. On explique d'abord comment on utilise cet algorithme.
 
-L'algorithme LLL a été introduit par A. K. Lenstra, H. W. Lenstra et L. Lovász en 1982 [LLL]. Soit H un réseau de base  $(e_i)_{1 \leq i \leq m}$ . Alors l'algorithme LLL fournit une nouvelle base  $(f_i)_{1 \leq i \leq m}$  de H LLL-réduite c'est-à-dire telle que la norme (au sens de la norme euclidienne
-
-habituelle) des vecteurs **fi** soit petite et en particulier telle que le vecteur **fi** ne soit pas trop loin d'être le plus petit vecteur non nul de H.
+L'algorithme LLL a été introduit par A. K. Lenstra, H. W. Lenstra et L. Lovász en 1982 [LLL]. Soit H un réseau de base  $(e_i)_{1 \leq i \leq m}$ . Alors l'algorithme LLL fournit une nouvelle base  $(f_i)_{1 \leq i \leq m}$  de H LLL-réduite c'est-à-dire telle que la norme (au sens de la norme euclidienne habituelle) des vecteurs **fi** soit petite et en particulier telle que le vecteur **fi** ne soit pas trop loin d'être le plus petit vecteur non nul de H.
 
 Par exemple, sur l'intervalle [O, 1/41) supposons que le meilleur polynôme p, de degré n admette le facteur
 
@@ -2807,9 +2799,7 @@ où *t* est un point n'appartenant pas à l'intervalle [a, b] que nous étudions
 
 On pose (~('1) = (S) constitué des formes linéaires L;') = Lj pour 1 < j *5* m et du second membre bi') = **c,,** et on note L2i1 = L. On note *M(')* la matrice constituée de la matrice identité d'ordre m à laquelle on ajoute une m + 1 ième ligne identiquement nulle et *A(')* la matrice à m + 1 lignes et *k* + 1 colonnes dont les lignes sont
 
-Supposons qu'à l'étape s > 1 on ait L::, **f** O. Décrivons comment on obtient le système à l'étape s + 1. On suppose que chaque ligne j *5* m de la matrice *M(')* représente les coefficients de comme combinaison (lf linéaire des formes linéaires Li1), L:), . -. ,Lm . On choisit alors un
-
-terme de  $L_{m+1}^{(s)}$  de plus grande valeur absolue (> 0 puisque  $L_{m+1}^{(s)} \not\equiv 0$ ) d'indice i. On choisit un terme de la colonne i de  $A^{(s)}$  et de ligne  $j \leq m$  dont le quotient par  $b_i^{(s)}$  est maximum.
+Supposons qu'à l'étape s > 1 on ait L::, **f** O. Décrivons comment on obtient le système à l'étape s + 1. On suppose que chaque ligne j *5* m de la matrice *M(')* représente les coefficients de comme combinaison (lf linéaire des formes linéaires Li1), L:), . -. ,Lm . On choisit alors un terme de  $L_{m+1}^{(s)}$  de plus grande valeur absolue (> 0 puisque  $L_{m+1}^{(s)} \not\equiv 0$ ) d'indice i. On choisit un terme de la colonne i de  $A^{(s)}$  et de ligne  $j \leq m$  dont le quotient par  $b_i^{(s)}$  est maximum.
 
 On effectue alors le pivot de Gauss dans la matrice  $A^{(s)}$  autour de ce terme  $A_{j,i}^{(s)}$ . On obtient  $A^{(s+1)}$ . On effectue les opérations identiques dans la matrice  $M^{(s)}$  de façon à ce que chaque ligne d'indice  $j \leq m$  de la nouvelle matrice  $M^{(s+1)}$  représente les coefficients de  $L_j^{(s+1)}$  comme combinaison linéaire des formes linéaires  $L_1^{(1)}, L_2^{(1)}, \cdots, L_m^{(1)}$ . La ligne d'indice m+1 représente les coefficients de la forme linéaire soustraite à  $L_{m+1}^{(1)}$  comme combinaison linéaire des formes  $L_1^{(1)}, L_2^{(1)}, \cdots, L_m^{(1)}$ . Si
 
@@ -2851,9 +2841,7 @@ On se fixe un degré 2d. On veut chercher d'abord un polynôme
 
 $$p_1^{2d} \in (\Delta, x)^d$$
 
-tel que llp:d111,12,41 soit "petit'' et deg (P:~) = 2d. On commence par
-
-d=3, on prend les polynômes initiaux pour d=3, 4, 5 comme suit :
+tel que llp:d111,12,41 soit "petit'' et deg (P:~) = 2d. On commence par d=3, on prend les polynômes initiaux pour d=3, 4, 5 comme suit :
 
 $$p_1^6(x) = 3(x-2)^2(x-3)^2(x-4)^2$$
 

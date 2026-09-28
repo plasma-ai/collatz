@@ -104,9 +104,7 @@ Letting  $p(z) = \sum_{R} p_{R}(z)$ ,  $q(z) = \sum_{R} q_{R}(z)$ , we have
 
 $$\begin{split} (*) \qquad & \left(\sum_{R} p_{R}(\Omega y) s^{\rho R}\right) \left(\sum_{R} q_{R}(y) s^{R}\right) \\ & = c \left(\sum_{R} p_{R}(y) s^{R}\right) \left(\sum_{R} q_{R}(\Omega y) s^{\rho R}\right) + d \left(\sum_{R} q_{R}(y) s^{R}\right) \left(\sum_{R} q_{R}(\Omega y) s^{\rho R}\right). \end{split}$$
 
-Take the least  $R_i$  and  $R_j$  such that  $p_{R_i}(y) \neq 0$  and  $q_{R_j}(y) \neq 0$ , respectively. We observe that  $R_i = R_j$ . For if  $R_i > R_j$ , then the term with least degree in s on the left hand side above is  $p_{R_i}(\Omega y) q_{R_i}(y) s^{\rho R_i + R_j}$  and that of the right hand side above is
-
-*dqRj(y)qRj(Ωy)sRj+pRj ,* a contradiction. In the case *Rt<Rj,* we can also deduce a contradiction. Hence *R<sup>t</sup> = Rj* and comparing the coefficients of the terms of lowest degree in *s* of both sides, we have
+Take the least  $R_i$  and  $R_j$  such that  $p_{R_i}(y) \neq 0$  and  $q_{R_j}(y) \neq 0$ , respectively. We observe that  $R_i = R_j$ . For if  $R_i > R_j$ , then the term with least degree in s on the left hand side above is  $p_{R_i}(\Omega y) q_{R_i}(y) s^{\rho R_i + R_j}$  and that of the right hand side above is *dqRj(y)qRj(Ωy)sRj+pRj ,* a contradiction. In the case *Rt<Rj,* we can also deduce a contradiction. Hence *R<sup>t</sup> = Rj* and comparing the coefficients of the terms of lowest degree in *s* of both sides, we have
 
 $$p_{R_i}(\Omega y) q_{R_i}(y) = c p_{R_i}(y) q_{R_i}(\Omega y) + d q_{R_i}(y) q_{R_i}(\Omega y)$$
 
@@ -293,9 +291,7 @@ where  $d_1, \ldots, d_m$  are not all zero. We can put
 $$g = p/q$$
 ,  $p \in \overline{C}[z_1, \ldots, z_n]$ ,  $q \in C[z_1, \ldots, z_n]$ .
 
-Let  $f \in C[[z_1, \ldots, z_n]]$  be a common denominator of  $f_1, \ldots, f_m$ . There exist elements  $\beta_1, \ldots, \beta_s$  of  $\overline{C}$  which are linearly independent over C such that  $d_1, \ldots, d_m$  and the
-
-coefficients of *p* are linear combinations of *β<sup>u</sup>* ..., *β<sup>s</sup>* over C Comparing the coefficients of *βi* in the equality
+Let  $f \in C[[z_1, \ldots, z_n]]$  be a common denominator of  $f_1, \ldots, f_m$ . There exist elements  $\beta_1, \ldots, \beta_s$  of  $\overline{C}$  which are linearly independent over C such that  $d_1, \ldots, d_m$  and the coefficients of *p* are linear combinations of *β<sup>u</sup>* ..., *β<sup>s</sup>* over C Comparing the coefficients of *βi* in the equality
 
 $$fqf_1d_1+\cdots+fqf_md_m=fp$$
 

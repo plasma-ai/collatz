@@ -677,9 +677,7 @@ Define the integer k by
 
 $$g^{2k} \leqslant N < g^{2k+2} \tag{8.2}$$
 
-so that  $k = [\log N/2 \log g]$ . Then clearly  $u, v \in \mathcal{W}_{\mathscr{D}}(g^k - 1)$  implies that  $u + g^k v \in \mathcal{W}_{\mathscr{D}}(N)$ . Assume that p is a prime greater than g, and  $\mathcal{W}_{\mathscr{D}}(g^k - 1)$  meets more than  $p^z/2$  residue classes modulo  $p^z$ . Then by p > g, the set
-
- $\{-g^k v: v \in \mathcal{W}_{\mathscr{D}}(g^k-1)\}$  meets the same number of residue classes module  $p^z$ . Thus by the pigeon hole principle, there are  $u, v \in \mathcal{W}_{\mathscr{D}}(g^k-1)$  with
+so that  $k = [\log N/2 \log g]$ . Then clearly  $u, v \in \mathcal{W}_{\mathscr{D}}(g^k - 1)$  implies that  $u + g^k v \in \mathcal{W}_{\mathscr{D}}(N)$ . Assume that p is a prime greater than g, and  $\mathcal{W}_{\mathscr{D}}(g^k - 1)$  meets more than  $p^z/2$  residue classes modulo  $p^z$ . Then by p > g, the set $\{-g^k v: v \in \mathcal{W}_{\mathscr{D}}(g^k-1)\}$  meets the same number of residue classes module  $p^z$ . Thus by the pigeon hole principle, there are  $u, v \in \mathcal{W}_{\mathscr{D}}(g^k-1)$  with
 
 $$u \equiv -g^k v \qquad (\bmod \, p^z)$$
 

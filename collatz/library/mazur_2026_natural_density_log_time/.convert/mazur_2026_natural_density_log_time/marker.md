@@ -485,9 +485,7 @@ $$\frac{1}{2\kappa} = \frac{5}{143} = 0.0349650349\ldots < \frac{1}{20},$$
 
 so (39) reduces to 0 *< d <* 5*/*143. This is why the exact margin in (5) matters: 0*.*034965 is below the open cap, not an alternate notation for it.
 
-We summarize the analytic proof of theorem 3.1. On each source block, the Syracuse valuation word is grouped first by its fiber data and then by phase. Lemma 3.3 controls the pha[se](#page-10-1) orbit; the affine and Gaussian estimates produce (26); the co[mm](#page-2-5)on-center calculation and terminal reconstruction give (29). Exact source mixing, top-endpoint control, finite
-
-totalization, and the real-floor triangle then give (37). The scheduled band argument above gives (12); the never-hit event is a subset of this scheduled event. Keeping the power error separate prevents the no-hit exponent from degrading the caller-selected d.
+We summarize the analytic proof of theorem 3.1. On each source block, the Syracuse valuation word is grouped first by its fiber data and then by phase. Lemma 3.3 controls the pha[se](#page-10-1) orbit; the affine and Gaussian estimates produce (26); the co[mm](#page-2-5)on-center calculation and terminal reconstruction give (29). Exact source mixing, top-endpoint control, finite totalization, and the real-floor triangle then give (37). The scheduled band argument above gives (12); the never-hit event is a subset of this scheduled event. Keeping the power error separate prevents the no-hit exponent from degrading the caller-selected d.
 
 For orientation, the load-bearing chain is
 
@@ -876,9 +874,7 @@ Thus  $\mathcal{T}(A, W)$  is the exact strict intrinsic tube used in the sums b
 $$\left|\log M - \left(\log B + m_0(B)\log(4/3)\right)\right| \le \frac{4}{25}W.$$
  (71)
 
-Its logarithmic radius (4/25)W is  $O((\log B)^{1/2}(\log \log B)^{1/2})$ , whereas the canonical lost-window radius is  $g_B = (\log B)^{7/10}$ . Thus the moderate window is eventually strictly contained in the lost window; the interior/exterior estimates below control the intervening region. The
-
-real center of the selector is  $S = \mathcal{A}/\delta$ . The exact endpoint-crossing and tube-containment inequalities give
+Its logarithmic radius (4/25)W is  $O((\log B)^{1/2}(\log \log B)^{1/2})$ , whereas the canonical lost-window radius is  $g_B = (\log B)^{7/10}$ . Thus the moderate window is eventually strictly contained in the lost window; the interior/exterior estimates below control the intervening region. The real center of the selector is  $S = \mathcal{A}/\delta$ . The exact endpoint-crossing and tube-containment inequalities give
 
 $$S > 0, \qquad |\nu - S| \le S/3 \tag{72}$$
 
