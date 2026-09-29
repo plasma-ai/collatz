@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T09:42:34.395767Z",
-  "run": "2026-09-28T09:11:05.917529Z",
+  "timestamp": "2026-09-29T02:29:06.564976Z",
+  "run": "2026-09-28T11:29:26.109449Z",
   "mdconvert": "0.0.0",
-  "seed": "pandoc-html",
-  "seed_sha256": "2cfedf9e60590c594e30a4d4bcb5867bdcac86bd0755fa477a5a43023623c2ca",
+  "seed": "luna-repair",
+  "seed_sha256": "155bb9371e530006fee8c5c76409bd17a17d49c4a66bab67deb22592d636e495",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -41,6 +41,18 @@
       "similarity": null,
       "tokens": null
     },
+    "luna-repair": {
+      "timestamp": "2026-09-29T02:29:06.548068Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "status": "ok",
+      "seconds": 4035.607,
+      "pages": 16,
+      "chars": 30892,
+      "sha256": "155bb9371e530006fee8c5c76409bd17a17d49c4a66bab67deb22592d636e495",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 3646
+    },
     "marker": {
       "timestamp": "2026-09-28T09:42:34.395767Z",
       "version": "marker-pdf==1.10.2 surya-ocr==0.17.1 rendering=1",
@@ -50,7 +62,7 @@
       "chars": 29215,
       "sha256": "85d77838fac748153caa9422ca088f5f14caa19799d7c97ad1d4831d806e405f",
       "notes": null,
-      "similarity": 0.645056349482979,
+      "similarity": 0.6312088909049671,
       "tokens": 5203
     },
     "markitdown": {
@@ -86,7 +98,7 @@
       "chars": 32155,
       "sha256": "2cfedf9e60590c594e30a4d4bcb5867bdcac86bd0755fa477a5a43023623c2ca",
       "notes": null,
-      "similarity": 1.0,
+      "similarity": 0.8488026073402296,
       "tokens": 3573
     },
     "pandoc-tex": {
@@ -116,5 +128,25 @@
       "tokens": null
     }
   },
-  "executions": {}
+  "executions": {
+    "luna-repair": {
+      "generation": "bf3f9e1b80cd4d3a9b367b7c559eadcb",
+      "source_sha256": "48f58b01e77eebd9b6cc6f2b0b86e9d5c9b7d588861020316fb6975bd1b8ba0d",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=2cfedf9e60590c594e30a4d4bcb5867bdcac86bd0755fa477a5a43023623c2ca",
+      "scan": false,
+      "pages": 16,
+      "completed": 16,
+      "pending": 0,
+      "status": "complete",
+      "reason": null,
+      "unknown": 0,
+      "unresolved": 0,
+      "tokens": 150431,
+      "seconds": 4035.607,
+      "measured_seconds": 4035.607,
+      "unpriced": 0,
+      "recoveries": 0,
+      "published": true
+    }
+  }
 }

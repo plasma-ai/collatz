@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T09:15:41.522548Z",
-  "run": "2026-09-28T09:11:05.917529Z",
+  "timestamp": "2026-09-28T11:30:57.954337Z",
+  "run": "2026-09-28T11:30:57.954148Z",
   "mdconvert": "0.0.0",
   "seed": "pandoc-html",
   "seed_sha256": "6f1a4babcd82178ab5815acc1b85e0e0f6febdd0e24b36a45a168615fd13dc59",
@@ -15,15 +15,15 @@
     "mtime_ns": 1790582606913457866,
     "pages": 27,
     "sha256": "614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f",
-    "invalidated": false
+    "invalidated": true
   },
   "sidecar": {
     "html": {
-      "stamp": "44dd31e7a9e797b44cf363896dfeac51c262350e9a8cb31165cd0425746df875",
+      "stamp": null,
       "sha256": "6125805df477d25a095f027523644b7c9ca66677bd44cdb9b3a1aeab3520251b"
     },
     "tex": {
-      "stamp": "63a4e56c2d5dc14fd4bb51e29929a511f9c2e9d5f6f06310dd7d30820e7c1363",
+      "stamp": null,
       "sha256": "25dbcc428242bfa0b514f04acee3c8eefd8406d7744544b552e139ee40dd728d"
     }
   },
@@ -114,5 +114,25 @@
       "tokens": 12383
     }
   },
-  "executions": {}
+  "executions": {
+    "luna-repair": {
+      "generation": "1315d2abbcd746e79b2971c301cdf5e0",
+      "source_sha256": "614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=6f1a4babcd82178ab5815acc1b85e0e0f6febdd0e24b36a45a168615fd13dc59",
+      "scan": false,
+      "pages": 27,
+      "completed": 8,
+      "pending": 19,
+      "status": "incomplete",
+      "reason": "page attempts remain",
+      "unknown": 8,
+      "unresolved": 0,
+      "tokens": 91465,
+      "seconds": null,
+      "measured_seconds": 1636.611,
+      "unpriced": 1,
+      "recoveries": 0,
+      "published": false
+    }
+  }
 }

@@ -1,816 +1,1084 @@
-# Amenability and paradoxical decompositions for pseudogroups and for discrete metric spaces
+# AMENABILITY AND PARADOXICAL DECOMPOSITIONS FOR PSEUDOGROUPS AND FOR DISCRETE METRIC SPACES
 
-Tullio Ceccherini-Silberstein, Rostislav I. Grigorchuk and Pierre de la Harpe
+TULLIO CECCHERINI-SILBERSTEIN, ROSTISLAV I. GRIGORCHUK,  
+AND PIERRE DE LA HARPE
 
-## Abstract.
-
-This is an expostion of various aspects of amenability and paradoxical decompositions for groups, group actions and metric spaces. First, we review the formalism of pseudogroups, which is well adapted to stating the alternative of Tarski, according to which a pseudogroup without invariant mean gives rise to paradoxical decompositions, and to defining a Følner condition. Using a Hall-Rado Theorem on matchings in graphs, we show then for pseudogroups that existence of an invariant mean is equivalent to the Følner condition; in the case of the pseudogroup of bounded perturbations of the identity on a locally finite metric space, these conditions are moreover equivalent to the negation of the Gromov’s so-called doubling condition, to isoperimetric conditions, to Kesten’s spectral condition for related simple random walks, and to various other conditions. We define also the minimal Tarski number of paradoxical decompositions associated to a non-amenable group action (an integer $\geq 4$), and we indicate numerical estimates (Sections II.4 and IV.2). The final chapter explores for metric spaces the notion of supramenability, due for groups to Rosenblatt.
-
-*Key words and phrases:* amenability, paradoxical decomposition, pseudogroup, metric space
-
-*2000 Mathematics Subject Classification* 43A07, 22F05, 54E40, 05C63
+**Abstract.** This is an exposition of various aspects of amenability and paradoxical decompositions for groups, group actions and metric spaces. First, we review the formalism of pseudogroups, which is well adapted to stating the alternative of Tarski, according to which a pseudogroup without invariant mean gives rise to paradoxical decompositions, and to defining a Følner condition. Using a Hall-Rado Theorem on matchings in graphs, we show then for pseudogroups that existence of an invariant mean is equivalent to the Følner condition; in the case of the pseudogroup of bounded perturbations of the identity on a locally finite metric space, these conditions are moreover equivalent to the negation of the Gromov’s so-called doubling condition, to isoperimetric conditions, to Kesten’s spectral condition for related simple random walks, and to various other conditions. We define also the minimal Tarski number of paradoxical decompositions associated to a non-amenable group action (an integer $\geq 4$), and we indicate numerical estimates (Sections II.4 and IV.2). The final chapter explores for metric spaces the notion of supramenability, due for groups to Rosenblatt.
 
 ## I. Introduction
 
-The present exposition shows various aspects of amenability and non-amenability. Our initial motivation comes from a note on the Banach-Tarski paradox where Deuber, Simonovitz and Sós indicate one kind of paradoxical decomposition for metric spaces, in relation with what they call an “exponential growth” property [DeSS]. Our first purpose is to revisit their work which, in our view, relates paradoxical decompositions with amenability rather than with growth (see in particular Observation 33 below).
+The present exposition shows various aspects of amenability and non-amenability. Our initial motivation comes from a note on the *Banach-Tarski paradox* where Deuber, Simonovitz and Sós indicate one kind of paradoxical decomposition for metric spaces, in relation with what they call an “exponential growth” property [DeSS]. Our first purpose is to revisit their work which, in our view, relates paradoxical decompositions with *amenability* rather than with growth (see in particular Observation 33 below).
 
-For this, we recall in Chapter II the formalism of set-theoretical pseudogroups which is well adapted to showing the many aspects of amenability: existence of invariant finitely additive measures, absence of paradoxical decompositions, existence of Følner sets and isoperimetric estimates. We also state one version of the basic Tarski alternative: a pseudogroup is either amenable or paradoxical.
+For this, we recall in Chapter II the formalism of set-theoretical pseudogroups which is well adapted to showing the many aspects of amenability: existence of *invariant finitely additive measures*, absence of *paradoxical decompositions*, existence of *Følner sets* and *isoperimetric estimates*. We also state one version of the basic *Tarski alternative*: a pseudogroup is either amenable or paradoxical.
 
-In Chapter III, we specialize the discussion to metric spaces and pseudogroups of bounded perturbations of the identity; metric spaces, there, are locally finite (except at the very end of the chapter). On one hand, this is an interesting class, with many examples given by finitely generated groups. On the other hand, it provides a convenient setting for proving Følner characterization as stated in Chapter II. We discuss also the Kesten characterization in terms of simple random walks.
+In Chapter III, we specialize the discussion to metric spaces and pseudogroups of bounded perturbations of the identity; metric spaces, there, are locally finite (except at the very end of the chapter). On one hand, this is an interesting class, with many examples given by
 
-For a group $G$ which is not amenable, we estimate in Chapter IV the Tarski number ${\mathcal{T}}(G)\in\{4,5,\ldots,\infty\}$, which indicates the minimal number of pieces involved in a paradoxical decomposition of $G$. It is known that ${\mathcal{T}}(G)=4$ if and only if $G$ has a subgroup which is free non abelian. We show that one has $5\leq{\mathcal{T}}(G)\leq 34$ \[respectively $6\leq{\mathcal{T}}(G)\leq 34$\] for some torsion-free groups \[resp. for some torsion groups\] constructed by Ol’shanskii [Ol1], and $6\leq{\mathcal{T}}\big(B(m,n)\big)\leq 14$ for $B(m,n)$ a Burnside group on $m\geq 2$ generators of odd exponent $n\geq 665$ [Ady2].
+---
 
-Building upon the seminal 1929 paper by von Neumann [NeuJ], Rosenblatt has defined for groups a notion of supramenability. He has shown that supramenable groups include those of subexponential growth, and it is not known whether there are others. In Chapter V, we investigate supramenability for pseudogroups and for locally finite metric spaces; in particular, we describe a simple example of a graph which is both supramenable and of superexponential growth.
+*Date:* March 15, 2016.  
+*2000 Mathematics Subject Classification.* 43A07, 22F05, 54E40, 05C63.  
+*Key words and phrases.* amenability, paradoxical decomposition, pseudogroup, metric space.  
+The authors acknowledge support from the Fonds National Suisse de la Recherche Scientifique.
+
+finitely generated groups. On the other hand, it provides a convenient setting for proving Følner characterization as stated in Chapter II. We discuss also the *Kesten characterization in terms of simple random walks*.
+
+For a group $G$ which is not amenable, we estimate in Chapter IV the *Tarski number* $\mathcal{T}(G)\in\{4,5,\ldots,\infty\}$, which indicates the minimal number of pieces involved in a paradoxical decomposition of $G$. It is known that $\mathcal{T}(G)=4$ if and only if $G$ has a subgroup which is free non abelian. We show that one has $5\leq\mathcal{T}(G)\leq34$ [respectively $6\leq\mathcal{T}(G)\leq34$] for some torsion-free groups [resp. for some torsion groups] constructed by Ol’shanskii [Ol1], and $6\leq\mathcal{T}\big(B(m,n)\big)\leq14$ for $B(m,n)$ a *Burnside group* on $m\geq2$ generators of odd exponent $n\geq665$ [Ady2].
+
+Building upon the seminal 1929 paper by von Neumann [NeuJ], Rosenblatt has defined for groups a notion of *supramenability*. He has shown that supramenable groups include those of subexponential growth, and it is not known whether there are others. In Chapter V, we investigate supramenability for pseudogroups and for locally finite metric spaces; in particular, we describe a simple example of a graph which is both supramenable and of superexponential growth.
 
 We are grateful to Joseph Dodziuk, Vadim Kaimanovich, Alain Valette and Wolfgang Woess for useful discussions and bibliographical informations, as well as to Laurent Bartholdi for Presentation 12, Example 74, and his critical reading of a preliminary version of this work.[^1]
 
 ## II. Amenable pseudogroups
 
-## II.1. Pseudogroups
+### II.1. PSEUDOGROUPS
 
-1\. Definition. In the present set-theoretical context, a pseudogroup ${\mathcal{G}}$ of transformations of a set $X$ is a set of bijections $\gamma\colon S\to T$ between subsets $S,T$ of $X$ which satisfies the following conditions (as listed, e.g., in [HS1]):
+**1. Definition.** In the present set-theoretical context, a *pseudogroup* $\mathcal{G}$ of transformations of a set $X$ is a set of bijections $\gamma\colon S\to T$ between subsets $S,T$ of $X$ which satisfies the following conditions (as listed, e.g., in [HS1]):
 
-1.  the identity $X\to X$ is in ${\mathcal{G}}$,
+(i) the identity $X\to X$ is in $\mathcal{G}$,
 
-2.  if $\gamma\colon S\to T$ is in ${\mathcal{G}}$, so is the inverse $\gamma^{-1}\colon T\to S$,
+(ii) if $\gamma\colon S\to T$ is in $\mathcal{G}$, so is the inverse $\gamma^{-1}\colon T\to S$,
 
-3.  if $\gamma\colon S\to T$ and $\delta\colon T\to U$ are in ${\mathcal{G}}$, so is their composition $\delta\gamma\colon S\to U$,
+(iii) if $\gamma\colon S\to T$ and $\delta\colon T\to U$ are in $\mathcal{G}$, so is their composition $\delta\gamma\colon S\to U$,
 
-4.  if $\gamma\colon S\to T$ is in ${\mathcal{G}}$ and if $S^{\prime}$ is a subset of $S$, the restriction $\gamma|S^{\prime}\colon S^{\prime}\to\gamma(S^{\prime})$ is in ${\mathcal{G}}$,
+(iv) if $\gamma\colon S\to T$ is in $\mathcal{G}$ and if $S'$ is a subset of $S$, the restriction $\gamma|S'\colon S'\to\gamma(S')$ is in $\mathcal{G}$,
 
-5.  if $\gamma\colon S\to T$ is a bijection between two subsets $S,T$ of $X$ and if there exists a finite partition $S=\sqcup_{1\leq j\leq n}S_{j}$ with $\gamma|S_{j}$ in ${\mathcal{G}}$ for $j\in\{1,\ldots,n\}$, then $\gamma$ is in ${\mathcal{G}}$ (where $\sqcup$ denotes a disjoint union).
+(v) if $\gamma\colon S\to T$ is a bijection between two subsets $S,T$ of $X$ and if there exists a finite partition $S=\sqcup_{1\leq j\leq n}S_j$ with $\gamma|S_j$ in $\mathcal{G}$ for $j\in\{1,\ldots,n\}$, then $\gamma$ is in $\mathcal{G}$ (where $\sqcup$ denotes a disjoint union).
 
-Property (v) expresses the fact that ${\mathcal{G}}$ is closed with respect to finite gluing up; together with (iv), they express the fact that, for a bijection $\gamma$, being in ${\mathcal{G}}$ is in some sense a local condition.
+Property (v) expresses the fact that $\mathcal{G}$ is closed with respect to *finite gluing up*; together with (iv), they express the fact that, for a bijection $\gamma$, being in $\mathcal{G}$ is in some sense a *local* condition.
 
-For $\gamma\colon S\to T$ in ${\mathcal{G}}$, we write also $\alpha(\gamma)$ for the domain $S$ of $\gamma$ and $\omega(\gamma)$ for its range $T$. For “a pseudogroup ${\mathcal{G}}$ of transformations of a set $X$” , we write shortly “a pseudogroup $({\mathcal{G}},X)$”, or even “a pseudogroup ${\mathcal{G}}$”.
+[^1]: This post on arXiv is the published version (Proc. Steklov Inst. Math. **224** (1999), 57–97) with the following changes: (i) the caution following Definition 28, (ii) the addition of a missing hypothesis in Proposition 38 (we are grateful to Volker Diekert for having pointed out this omission to us), (iii) the updating of some references, and (iv) the correction of a few minor typos. Moreover, we have collected comments on several items in a new Chapter VI, after the first list of references.
 
-2\. Examples. (i) Any action of a group $G$ on a set $X$ generates a pseudogroup ${\mathcal{G}}_{G,X}$. More precisely, a bijection $\gamma\colon S\to T$ is in ${\mathcal{G}}_{G,X}$ if there exists a finite partition $S=\sqcup_{1\leq j\leq n}S_{j}$ and elements $g_{1},\ldots,g_{n}\in G$ such that $\gamma(x)=g_{j}(x)$ for all $x\in S_{j},j\in\{1,\ldots,n\}$. If there exists such a $\gamma$, the subsets $S,T$ of $X$ are sometimes said to be $G$-equidecomposable (or “endlich zerlegungsgleich”  in [NeuJ]).
+For $\gamma:S\to T$ in $\mathcal{G}$, we write also $\alpha(\gamma)$ for the domain $S$ of $\gamma$ and $\omega(\gamma)$ for its range $T$. For “a pseudogroup $\mathcal{G}$ of transformations of a set $X$”, we write shortly “a pseudogroup $(\mathcal{G},X)$”, or even “a pseudogroup $\mathcal{G}$”.
 
-In case $G=X$ acts on itself by left multiplications, we write ${\mathcal{G}}_{G}$ instead of ${\mathcal{G}}_{G,G}$.
+**2. Examples.** (i) Any *action of a group* $G$ on a set $X$ generates a pseudogroup $\mathcal{G}_{G,X}$. More precisely, a bijection $\gamma:S\to T$ is in $\mathcal{G}_{G,X}$ if there exists a finite partition $S=\sqcup_{1\leq j\leq n}S_j$ and elements $g_1,\ldots,g_n\in G$ such that $\gamma(x)=g_j(x)$ for all $x\in S_j,j\in\{1,\ldots,n\}$. If there exists such a $\gamma$, the subsets $S,T$ of $X$ are sometimes said to be $G$-equidecomposable (or “endlich zerlegungsgleich” in [NeuJ]).
 
-\(ii\) Piecewise isometries of a metric space $X$ constitute a pseudogroup ${\mathcal{P}}i{\mathcal{I}}s(X)$, generated (in the obvious way) by the partial isometries between subsets of $X$. Observe that it may be much larger than the pseudogroup associated as in the previous example with the group of isometries of $X$; see for example the metric space obtained from the real line by gluing two hairs of different length at two distinct points of the line.
+In case $G=X$ acts on itself by left multiplications, we write $\mathcal{G}_G$ instead of $\mathcal{G}_{G,G}$.
 
-\(iii\) For a metric space $X$, the pseudogroup ${\mathcal{W}}(X)$ of bounded perturbations of the identity consists of bijections $\gamma\colon S\to T$ such that $\sup_{x\in S}d(\gamma(x),x)<\infty$. In agreement with the main example of [DeSS], we like to call ${\mathcal{W}}(X)$ the pseudogroup of wobbling bijections; the notion seems to come from the important work by Laczkovich [Lacz]. See also Item $0.5.C_{1}^{\prime\prime}$ in [Gro3].
+(ii) *Piecewise isometries* of a metric space $X$ constitute a pseudogroup $\mathcal{P}i\mathcal{I}s(X)$, generated (in the obvious way) by the partial isometries between subsets of $X$. Observe that it may be much larger than the pseudogroup associated as in the previous example with the group of isometries of $X$; see for example the metric space obtained from the real line by gluing two hairs of different length at two distinct points of the line.
 
-\(iv\) Given a pseudogroup ${\mathcal{G}}$ of transformations of a set $X$ and a subset $A$ of $X$, the set of bijections $\gamma\in{\mathcal{G}}$ with $\alpha(\gamma)\subset A$ and $\omega(\gamma)\subset A$ constitute a pseudogroup of transformations of $A$, denoted below by ${\mathcal{G}}_{(A)}$.
+(iii) For a metric space $X$, the pseudogroup $\mathcal{W}(X)$ of *bounded perturbations of the identity* consists of bijections $\gamma:S\to T$ such that $\sup_{x\in S}d(\gamma(x),x)<\infty$. In agreement with the main example of [DeSS], we like to call $\mathcal{W}(X)$ the pseudogroup of *wobbling bijections*; the notion seems to come from the important work by Laczkovich [Lacz]. See also Item $0.5.C_{1}^{\prime\prime}$ in [Gro3].
 
-\(v\) From a pseudogroup $({\mathcal{G}},X)$ and an integer $k\geq 1$, one obtains a pseudogroup ${\mathcal{G}}_{k}$ of transformations of the direct product $X_{k}$ of $X$ and $\{1,\ldots,k\}$, generated by the bijections of the form
+(iv) Given a pseudogroup $\mathcal{G}$ of transformations of a set $X$ and a *subset* $A$ of $X$, the set of bijections $\gamma\in\mathcal{G}$ with $\alpha(\gamma)\subset A$ and $\omega(\gamma)\subset A$ constitute a pseudogroup of transformations of $A$, denoted below by $\mathcal{G}_{(A)}$.
 
-$$\left\{\begin{aligned} S\times\{j\}\quad&\longrightarrow\quad T\times\{j^{\prime}\}\\
-(x,j)\quad&\longmapsto\quad(\gamma(x),j^{\prime})\end{aligned}\right.$$
+(v) From a pseudogroup $(\mathcal{G},X)$ and an integer $k>1$, one obtains a pseudogroup $\mathcal{G}_k$ of transformations of the direct product $X_k$ of $X$ and $\{1,\ldots,k\}$, generated by the bijections of the form
 
-where $\gamma\colon S\to T$ is in ${\mathcal{G}}$ and $1\leq j,j^{\prime}\leq k$.
+$$
+\left\{
+\begin{array}{rcl}
+S\times\{j\}&\longrightarrow&T\times\{j'\}\\
+(x,j)&\longmapsto&(\gamma(x),j')
+\end{array}
+\right.
+$$
 
-3\. Remarks. The above notion of pseudogroup of transformations is strongly motivated by the study of Banach-Tarski paradoxes, as shown by the first three observations below.
+where $\gamma:S\to T$ is in $\mathcal{G}$ and $1\leq j,j'\leq k$.
 
-\(i\) The very definition of a paradoxical decomposition with respect to a group action involves the associated pseudogroup as in Example 2.(i).
+**3. Remarks.** The above notion of pseudogroup of transformations is strongly motivated by the study of Banach-Tarski paradoxes, as shown by the first three observations below.
 
-\(ii\) Pseudogroups are easily restricted on subsets as in Example 2.(iv). This is important for the study of supramenability (see Chapter V below).
+(i) The very definition of a paradoxical decomposition with respect to a group action involves the associated pseudogroup as in Example 2.(i).
 
-\(iii\) Pseudogroups are easily induced on oversets, as in Example 2.(v). This is useful in the setting of a pseudogroup constituted by bijections with domains and range required to be in a given algebra (or $\sigma$-algebra) of subsets of $X$ (for example the measurable sets of a measure space), and in corresponding variations on the Tarski alternative [HS1].
+(ii) Pseudogroups are easily restricted on subsets as in Example 2.(iv). This is important for the study of supramenability (see Chapter V below).
 
-\(iv\) For a pseudogroup $({\mathcal{G}},X)$, the set
+(iii) Pseudogroups are easily induced on oversets, as in Example 2.(v). This is useful in the setting of a pseudogroup constituted by bijections with domains and range required to be in a given algebra (or $\sigma$-algebra) of subsets of $X$ (for example the measurable sets of a measure space), and in corresponding variations on the Tarski alternative [HS1].
 
-$${\mathcal{R}}=\left\{(x,y)\in X\times X\,\big|\,\text{there exists $\gamma\in{\mathcal{G}}$ such that $x\in\alpha(\gamma)$
-and $y=\gamma(x)$}\right\}$$
+(iv) For a pseudogroup $(\mathcal{G},X)$, the set
 
-is an equivalence relation. A natural problem is to study the existence of measures $\mu$ on $X$ such that, for each measurable subset $A$ of $X$ of measure zero, the saturated set $\{x\in A\,|\,\mbox{ there exists }a\in A\text{ with }(x,a)\in{\mathcal{R}}\}$ has also measure zero, see [CoFW], [Kai2], [Kai3].
+$$
+\mathcal{R}=\left\{(x,y)\in X\times X\mid \text{there exists }\gamma\in\mathcal{G}\text{ such that }x\in\alpha(\gamma)\text{ and }y=\gamma(x)\right\}
+$$
 
-\(v\) In a topological context, Conditions (iv) and (v) in Definition 1 are usually replaced by a condition involving restrictions to open subsets; see [Sac] and page 1 of [KoNo].
+is an *equivalence relation*. A natural problem is to study the existence of measures $\mu$ on $X$ such that, for each measurable subset $A$ of $X$ of measure zero, the saturated set $\{x\in A\mid \text{there exists }a\in A\text{ with }(x,a)\in\mathcal{R}\}$ has also measure zero, see [CoFW], [Kai2], [Kai3].
 
-\(vi\) Consider a metric space $X$, the pseudogroup ${\mathcal{W}}(X)$ of Example 2.(iii), and a subspace $A$ of $X$. It is then remarkable (though straightforward to check) that the pseudogroup ${\mathcal{W}}(A)$ coincides with the restriction of ${\mathcal{W}}(X)$ to $A$ in the sense of Example 2.(iv).
+(v) In a topological context, Conditions (iv) and (v) in Definition 1 are usually replaced by a condition involving restrictions to *open subsets*; see [Sac] and page 1 of [KoNo].
+
+(vi) Consider a metric space $X$, the pseudogroup $\mathcal{W}(X)$ of Example 2.(iii), and a subspace $A$ of $X$. It is then remarkable (though straightforward to check) that the pseudogroup $\mathcal{W}(A)$ coincides with the restriction of $\mathcal{W}(X)$ to $A$ in the sense of Example 2.(iv).
 
 ## II.2. Amenability and paradoxical decompositions - the Tarski alternative
 
-Let $({\mathcal{G}},X)$ be a pseudogroup. We denote by ${\mathcal{P}}(X)$ the set of all subsets of $X$.
+Let $(\mathcal{G},X)$ be a pseudogroup. We denote by $\mathcal{P}(X)$ the set of all subsets of $X$.
 
-4\. Definitions. A ${\mathcal{G}}$-invariant mean on $X$ is a mapping $\mu\colon{\mathcal{P}}(X)\to[0,1]$ which is
+**4. Definitions.** A $\mathcal{G}$-invariant mean on $X$ is a mapping $\mu:\mathcal{P}(X)\to[0,1]$ which is
 
-$(fa)$     finitely additive: $\mu(S_{1}\cup S_{2})\,=\,\mu(S_{1})+\mu(S_{2})$ for $S_{1},S_{2}\subset X$ with $S_{1}\cap S_{2}=\emptyset$,
+$(fa)$ finitely additive: $\mu(S_1\cup S_2)=\mu(S_1)+\mu(S_2)$ for $S_1,S_2\subset X$ with $S_1\cap S_2=\varnothing$,
 
-$(in)$     invariant: $\mu\big(\omega(\gamma)\big)\,=\,\mu\big(\alpha(\gamma)\big)$ for all $\gamma\in{\mathcal{G}}$,
+$(in)$ invariant: $\mu(\omega(\gamma))=\mu(\alpha(\gamma))$ for all $\gamma\in\mathcal{G}$,
 
-$(no)$     normalized: $\mu(X)\,=\,1$.
+$(no)$ normalized: $\mu(X)=1$.
 
-More generally, for $A\subset X$, a ${\mathcal{G}}$-invariant mean on $X$ normalized on $A$ is a mapping $\mu\colon{\mathcal{P}}(X)\to[0,\infty]$ which satisfies Conditions $(fa)$ and $(in)$ above, as well as
+More generally, for $A\subset X$, a $\mathcal{G}$-invariant mean on $X$ normalized on $A$ is a mapping $\mu:\mathcal{P}(X)\to[0,\infty]$ which satisfies Conditions $(fa)$ and $(in)$ above, as well as
 
-$(no^{\prime})$     $\mu(A)\,=\,1$.
+$(no')$ $\mu(A)=1$.
 
-The pseudogroup ${\mathcal{G}}$ is amenable if there exists a ${\mathcal{G}}$-invariant mean on $X$, and the triple $({\mathcal{G}},X,A)$ is amenable if there exists a ${\mathcal{G}}$-invariant mean on $X$ normalized on $A$. These notions are essentially due to von Neumann [NeuJ].
+The pseudogroup $\mathcal{G}$ is *amenable* if there exists a $\mathcal{G}$-invariant mean on $X$, and the triple $(\mathcal{G},X,A)$ is *amenable* if there exists a $\mathcal{G}$-invariant mean on $X$ normalized on $A$. These notions are essentially due to von Neumann [NeuJ].
 
-5\. Definition. A paradoxical ${\mathcal{G}}$-decomposition of $X$ is a partition $X=X_{1}\sqcup X_{2}$ such that there exist $\gamma_{j}\in{\mathcal{G}}$ with $\alpha(\gamma_{j})=X_{j}$ and $\omega(\gamma_{j})=X$ $(j=1,2)$.
+**5. Definition.** A *paradoxical* $\mathcal{G}$-decomposition of $X$ is a partition $X=X_1\sqcup X_2$ such that there exist $\gamma_j\in\mathcal{G}$ with $\alpha(\gamma_j)=X_j$ and $\omega(\gamma_j)=X$ $(j=1,2)$.
 
-A pseudogroup $({\mathcal{G}},X)$ is paradoxical if it has a paradoxical ${\mathcal{G}}$-decomposition, or equivalently (because of Theorem 7 below) if it is not amenable.
+A pseudogroup $(\mathcal{G},X)$ is *paradoxical* if it has a paradoxical $\mathcal{G}$-decomposition, or equivalently (because of Theorem 7 below) if it is not *amenable*.
 
-6\. Remarks. (i) There cannot exist such paradoxical ${\mathcal{G}}$-decomposition if ${\mathcal{G}}$ is amenable.
+**6. Remarks.** (i) There cannot exist such paradoxical $\mathcal{G}$-decomposition if $\mathcal{G}$ is *amenable*.
 
-This is obvious, because (with the notation of Definitions 4 and 5) one cannot have $1=\mu(X)=\mu(X_{1})+\mu(X_{2})=2$ !
+This is obvious, because (with the notation of Definitions 4 and 5) one cannot have $1=\mu(X)=\mu(X_1)+\mu(X_2)=2$ !
 
 It is remarkable that there is no further obstruction, as Theorem 7 shows.
 
-\(ii\) Let ${\mathcal{G}}$ and ${\mathcal{H}}$ be two pseudogroups of transformations of the same set $X,$ with ${\mathcal{G}}\subset{\mathcal{H}}$. If ${\mathcal{H}}$ is amenable, then so is ${\mathcal{G}};$ if ${\mathcal{G}}$ is paradoxical, then so is ${\mathcal{H}}$. This will be used for example in the proof of Theorem 25 (Item 36).
+(ii) Let $\mathcal{G}$ and $\mathcal{H}$ be two pseudogroups of transformations of the same set $X$, with $\mathcal{G}\subset\mathcal{H}$. If $\mathcal{H}$ is *amenable*, then so is $\mathcal{G}$; if $\mathcal{G}$ is *paradoxical*, then so is $\mathcal{H}$. This will be used for example in the proof of Theorem 25 (Item 36).
 
-\(iii\) In short-hand, Definition 5 reads $2[X]\overset{!!}{=}[X]$. It has variations in the literature; for example, one may ask $(n+1)[X]\overset{!!}{\leq}n[X]$, or more precisely:
+(iii) In short-hand, Definition 5 reads $2[X]\overset{!!}{=}[X]$. It has variations in the literature; for example, one may ask $(n+1)[X]\overset{!!}{\leq}n[X]$, or more precisely: there exists an integer $n\geq 1$ and elements $\gamma_1,\ldots,\gamma_N\in\mathcal{G}$ such that
 
-there exists an integer $n\geq 1$ and elements $\gamma_{1},\ldots,\gamma_{N}\in{\mathcal{G}}$ such that
+$$
+\left|\left\{j\in\{1,\ldots,N\}\mid x\in\alpha(\gamma_j)\right\}\right|\geq n+1 \text{ for all }x\in X,\text{ namely }\sum_{j=1}^{k}[\alpha(\gamma_j)]\geq(n+1)[X],
+$$
 
-$\left|\left\{j\in\{1,\ldots,N\}\mid x\in\alpha(\gamma_{j})\right\}\right|\geq n+1$ for all $x\in X$, namely $\sum_{j=1}^{k}[\alpha(\gamma_{j})]\geq(n+1)[X]$, and
+and
 
-$\big|\left\{j\in\{1,\ldots,N\}\mid x\in\omega(\gamma_{j})\right\}\big|\leq n$ for all $x\in X$, namely $\sum_{j=1}^{k}[\omega(\gamma_{j})]\leq n[X]$.
+$$
+\big|\left\{j\in\{1,\ldots,N\}\mid x\in\omega(\gamma_j)\right\}\big|\leq n \text{ for all }x\in X,\text{ namely }\sum_{j=1}^{k}[\omega(\gamma_j)]\leq n[X].
+$$
 
 Then Remark (i) still holds for the same obvious kind of reason. Indeed, the variation is equivalent to Definition 5, as can be seen either with manipulations à la Cantor-Bernstein (see for example [HS1]) or as a consequence of the following theorem.
 
-7\. Theorem (Tarski alternative). Let ${\mathcal{G}}$ be a pseudogroup of transformations of a set $X$. Exactly one of the following holds:
+**7. Theorem (Tarski alternative).** Let $\mathcal{G}$ be a pseudogroup of transformations of a set $X$. Exactly one of the following holds:
 
-\- either ${\mathcal{G}}$ is amenable,
+- either $\mathcal{G}$ is amenable,
+- or there exists a paradoxical $\mathcal{G}$-decomposition of $X$.
 
-\- or there exists a paradoxical ${\mathcal{G}}$-decomposition of $X$.
+Let moreover $A$ be a non-empty subset of $X$ and let $\mathcal{G}_{(A)}$ be the pseudogroup obtained by restriction of $\mathcal{G}$, as in Example 2.(iv). Exactly one of the following holds:
 
-Let moreover $A$ be a non-empty subset of $X$ and let ${\mathcal{G}}_{(A)}$ be the pseudogroup obtained by restriction of ${\mathcal{G}}$, as in Example 2.(iv). Exactly one of the following holds:
-
-\- either there exists a ${\mathcal{G}}$-invariant mean on $X$ normalized on $A$,
-
-\- or there exists a paradoxical ${\mathcal{G}}_{(A)}$-decomposition of $A$.
+- either there exists a $\mathcal{G}$-invariant mean on $X$ normalized on $A$,
+- or there exists a paradoxical $\mathcal{G}_{(A)}$-decomposition of $A$.
 
 The theorem originates in Tarski’s work: see [Tar3], as well as earlier papers by Tarski ([Tar1], [Tar2]).
 
-One proof for pseudogroups has been written up in [HS1]. Its starting point is an application of the Hahn-Banach theorem, to the Banach space $\ell^{\infty}(X)$ of bounded real-valued functions on $X$, to the subspace $d^{\infty}(X)$ of finite linear combinations of functions of the form $\chi\big(\omega(\gamma)\big)-\chi\big(\alpha(\gamma)\big)$ for some $\gamma\in{\mathcal{G}}$ (where $\chi(A)$ denotes the characteristic function of $A$), and to the open cone ${\mathcal{C}}$ of functions $F\in\ell^{\infty}(X)$ such that $\inf_{x\in X}F(x)>0;$ one has to observe that ${\mathcal{G}}$ has an invariant mean if and only if $d^{\infty}(X)\cap{\mathcal{C}}=\emptyset$. This proof uses also ideas of Banach, Cantor-Bernstein, Hausdorff, König, Kuratowski and von Neumann.
+One proof for pseudogroups has been written up in [HS1]. Its starting point is an application of the Hahn-Banach theorem, to the Banach space $\ell^\infty(X)$ of bounded real-valued functions on $X$, to the subspace $d^\infty(X)$ of finite linear combinations of functions of the form $\chi(\omega(\gamma))-\chi(\alpha(\gamma))$ for some $\gamma\in\mathcal{G}$ (where $\chi(A)$ denotes the characteristic function of $A$), and to the open cone $\mathcal{C}$ of functions $F\in\ell^\infty(X)$ such that $\inf_{x\in X}F(x)>0$; one has to observe that $\mathcal{G}$ has an invariant mean if and only if $d^\infty(X)\cap\mathcal{C}=\emptyset$. This proof uses also ideas of Banach, Cantor-Bernstein, Hausdorff, König, Kuratowski and von Neumann.
 
 We give here another proof, based on what we call the Hall-Rado theorem (Theorem 35), which is essentially the “König theorem” of [Wag]. More precisely, the first statement of Theorem 7 is a straightforward consequence of Theorem 25 and Theorem 32, and the second statement follows (see the sketch below).
 
 Much more complete information on all this can be found in Wagon’s book (see [Wag], in particular Corollary 9.2 on page 128). Important more recent work in this area include [DouF].
 
-Let us sketch the proof of the second statement of the theorem. Assume that the pseudogroup ${\mathcal{G}}_{(A)}$ is not paradoxical, so that, by the first statement, there exists a ${\mathcal{G}}_{(A)}$-invariant mean $\mu_{A}\colon{\mathcal{P}}(A)\to[0,1]$. Define then a mapping $\mu\colon{\mathcal{P}}(X)\to[0,\infty]$ as follows; for a subset $Y$ of $X$, if there exists a partition $Y=\sqcup_{1\leq j\leq n}Y_{j}$ and elements $\gamma_{1}\colon Y_{1}\to B_{1},\ldots,\gamma_{n}\colon Y_{n}\to B_{n}$ in ${\mathcal{G}}$ with $B_{1},\ldots,B_{n}\subset A$, then set $\mu(Y)=\sum_{j=1}^{n}\mu_{A}(B_{j});$ otherwise, set $\mu(Y)=\infty$. Then one checks that $\mu$ is well defined and that it is a ${\mathcal{G}}$-invariant mean on $X$ normalized on $A$.
+Let us sketch the proof of the second statement of the theorem. Assume that the pseudogroup $\mathcal{G}_{(A)}$ is not paradoxical, so that, by the first statement, there exists a $\mathcal{G}_{(A)}$-invariant mean $\mu_A\colon\mathcal{P}(A)\to[0,1]$. Define then a mapping $\mu\colon\mathcal{P}(X)\to[0,\infty]$ as follows; for a subset $Y$ of $X$, if there exists a partition $Y=\bigsqcup_{1\leq j\leq n}Y_j$ and elements $\gamma_1:Y_1\to B_1,\ldots,\gamma_n:Y_n\to B_n$ in $\mathcal{G}$ with $B_1,\ldots,B_n\subset A$, then set $\mu(Y)=\sum_{j=1}^{n}\mu_A(B_j)$; otherwise, set $\mu(Y)=\infty$. Then one checks that $\mu$ is well defined and that it is a $\mathcal{G}$-invariant mean on $X$ normalized on $A$.
 
-8\. Remark. A famous theorem of E. Hopf can be expressed very much like Tarski’s alternative.
+**8. Remark.** A famous theorem of E. Hopf can be expressed very much like Tarski’s alternative.
 
-Let $T\colon X\longrightarrow X$ be an ergodic non-singular transformation of a finite probability space $(X,{\mathcal{B}},m)$, with $m$ non-atomic. Let $[[T]]$ denote the set of all $1$-$1$ non-singular transformations $\phi\colon U\to V$ such that $\phi(x)$ belongs to the $T$-orbit of $x$ for all $x\in U$ (with $U,V\in{\mathcal{B}}$); this $[[T]]$ is the full groupoid of $T$ of Katznelson and Weiss [KaWe, page 324]. For two measurable subsets $A,B$ of $X$, say that $A$ is dominated by $B$, and write $A\prec B$, if there exists a measurable subset $B^{\prime}$ of $B$ with $m(B\setminus B^{\prime})>0$ and a bijective transformation $\phi\colon A\longrightarrow B^{\prime}$ in $[[T]]$.
+Let $T\colon X\longrightarrow X$ be an ergodic non-singular transformation of a finite probability space $(X,\mathcal{B},m)$, with $m$ non-atomic. Let $[[T]]$ denote the set of all 1-1 non-singular transformations $\phi\colon U\longrightarrow V$ such that $\phi(x)$ belongs to the $T$-orbit of $x$ for all $x\in U$ (with $U,V\in\mathcal{B}$); this $[[T]]$ is the *full groupoid* of $T$ of Katznelson and Weiss [KaWe, page 324]. For two measurable subsets $A$, $B$ of $X$, say that $A$ is *dominated* by $B$, and write $A\prec B$, if there exists a measurable subset $B'$ of $B$ with $m(B\setminus B')>0$ and a bijective transformation $\phi\colon A\longrightarrow B'$ in $[[T]]$.
 
-Hopf alternative. (i) In the situation above, exactly one of the following holds:
+**Hopf alternative.** *(i) In the situation above, exactly one of the following holds:*
 
-\- there exists a $T$-invariant probability measure on $(X,{\mathcal{B}})$ equivalent to $m$,
+- *there exists a $T$-invariant probability measure on $(X,\mathcal{B})$ equivalent to $m$,*
+- *one has $X\prec X$.*
 
-\- one has $X\prec X$.
+*(ii) Also, exactly one of the following holds:*
 
-\(ii\) Also, exactly one of the following holds:
+- *there exists a $T$-invariant infinite measure on $(X,\mathcal{B})$ equivalent to $m,$*
+- *one has $X\prec X$, and there exists $A\in\mathcal{B}$ with $m(A)>0$ such that $A$ is not dominated by $A$.*
 
-\- there exists a $T$-invariant infinite measure on $(X,{\mathcal{B}})$ equivalent to $m$,
+In other words, (i) says that there is a finite invariant measure in the measure class $m$ if and only if $X$ itself is *not* “Hopf-compressible”, and (ii) that there is an infinite invariant measure in the measure class $m$ if and only if $X$ is Hopf-compressible and *some* measurable subset of $X$ of positive measure is not Hopf-compressible [Weis].
 
-\- one has $X\prec X$, and there exists $A\in{\mathcal{B}}$ with $m(A)>0$ such that $A$ is not dominated by $A$.
-
-In other words, $(i)$ says that there is a finite invariant measure in the measure class $m$ if and only if $X$ itself is not “Hopf-compressible”, and (ii) that there is an infinite invariant measure in the measure class $m$ if and only if $X$ is Hopf-compressible and some measurable subset of $X$ of positive measure is not Hopf-compressible [Weis].
-
-If there exists a $T$-invariant probability measure \[respectively infinite measure\] on $(X,{\mathcal{B}})$ equivalent to $m$, then $T$ is said to be of type $II_{1}$ \[resp. of Type $II_{\infty}$\].
+If there exists a $T$-invariant probability measure [respectively infinite measure] on $(X,\mathcal{B})$ equivalent to $m$, then $T$ is said to be of *type* $II_{1}$ [resp. of *Type* $II_{\infty}$].
 
 ## II.3. The case of groups
 
-For any group $G$, we consider first the pseudogroup ${\mathcal{G}}_{G}$ which is associated with the action of $G$ on itself on the left, as in Example 2.(i).
+For any group $G$, we consider first the pseudogroup $\mathcal{G}_{G}$ which is associated with the action of $G$ on itself on the left, as in Example 2.(i).
 
-Let now $G$ be a group generated by a finite set $S$. Let $\ell_{S}\colon G\to\mathbf{N}$ denote the corresponding word length function; thus $\ell_{S}$ associates with $g\in G$ the smallest integer $n\geq 0$ for which there exist $s_{1},\ldots,s_{n}\in S\cup S^{-1}$ with $g=s_{1}\ldots s_{n}$. Let $d_{L}$ and $d_{R}$ denote respectively the left and right invariant metrics on $G$ defined by
+Let now $G$ be a group generated by a finite set $S$. Let $\ell_{S}\colon G\longrightarrow\mathbf{N}$ denote the corresponding word length function; thus $\ell_{S}$ associates with $g\in G$ the smallest integer $n\geq 0$ for which there exist $s_{1},\ldots,s_{n}\in S\cup S^{-1}$ with $g=s_{1}\ldots s_{n}$. Let $d_{L}$ and $d_{R}$ denote respectively the left and right invariant metrics on $G$ defined by
 
-$$\begin{aligned}d_{L}(x,y)&=\,\ell_{S}\left(x^{-1}y\right)\\ d_{R}(x,y)&=\,\ell_{S}\left(xy^{-1}\right)\end{aligned}$$
+$$
+\begin{aligned}
+d_{L}(x,y)&=\,\ell_{S}\left(x^{-1}y\right)\\
+d_{R}(x,y)&=\,\ell_{S}\left(xy^{-1}\right)
+\end{aligned}
+$$
 
 for all $x,y\in G$.
 
-Besides ${\mathcal{G}}_{G}$, we consider also the pseudogroup ${\mathcal{P}}i{\mathcal{I}}s(G)$ of piecewise isometries of the metric space $(G,d_{L})$, as in Example 2.(ii), as well as the pseudogroup ${\mathcal{W}}(G)$ of bounded perturbations of the identity of the metric space $(G,d_{R})$, as in Example 2.(iii). It is easy to check that the pseudogroup ${\mathcal{W}}(G)$ does not depend on the choice of $S$.
+Besides $\mathcal{G}_{G}$, we consider also the pseudogroup $\mathcal{P}i\mathcal{I}s(G)$ of piecewise isometries of the metric space $(G,d_{L})$, as in Example 2.(ii), as well as the pseudogroup $\mathcal{W}(G)$ of bounded perturbations of the identity of the metric space $(G,d_{R})$, as in Example 2.(iii). It is easy to check that the pseudogroup $\mathcal{W}(G)$ does not depend on the choice of $S$.
 
-9\. Observation With the notation above, one has ${\mathcal{G}}_{G}={\mathcal{W}}(G)$ for any finitely generated group $G$.
+**9. Observation** *With the notation above, one has $\mathcal{G}_{G}=\mathcal{W}(G)$ for any finitely generated group $G$.*
 
-Proof. It is obvious that ${\mathcal{G}}_{G}\subset{\mathcal{W}}(G)$. Conversely, let $\gamma\colon U\to V$ be in ${\mathcal{W}}(G)$. Set
+*Proof.* It is obvious that $\mathcal{G}_G \subset \mathcal{W}(G)$. Conversely, let $\gamma\colon U\to V$ be in $\mathcal{W}(G)$. Set
 
-$$\begin{aligned}k&=\,\sup_{x\in U}d_{R}(\gamma(x),x)\\ B&=\,\left\{\,g\in G\,|\,\ell_{S}(g)\leq k\,\right\}\end{aligned}$$
+$$
+\begin{aligned}
+k &= \sup_{x\in U} d_R(\gamma(x),x)\\
+B &= \{g\in G\mid \ell_S(g)\leq k\}
+\end{aligned}
+$$
 
 and observe that $B$ is a finite subset of $G$. For each $g\in B$, set
 
-$$U_{g}\,=\,\{\,x\in U\,|\,\gamma(x)=gx\,\}.$$
+$$
+U_g=\{x\in U\mid \gamma(x)=gx\}.
+$$
 
-One has $U=\sqcup_{g\in B}U_{g}$ and $\gamma(x)=gx$ for all $x\in U_{g}$. Hence $\gamma\in{\mathcal{G}}_{G}$. ∎
+One has $U=\bigsqcup_{g\in B}U_g$ and $\gamma(x)=gx$ for all $x\in U_g$. Hence $\gamma\in\mathcal{G}_G$. $\square$
 
-It is clear that ${\mathcal{G}}_{G}\subset{\mathcal{P}}i{\mathcal{I}}s(G)$. It is also clear that ${\mathcal{G}}_{G}\neq{\mathcal{P}}i{\mathcal{I}}s(G)$ in general (example: for $G=\mathbf{Z}$ generated by $\{1\}$, the isometry $n\mapsto-n$ is not in ${\mathcal{G}}_{\mathbf{Z}}$).
+It is clear that $\mathcal{G}_G\subset\mathcal{P}i\mathcal{I}s(G)$. It is also clear that $\mathcal{G}_G\neq\mathcal{P}i\mathcal{I}s(G)$ in general (example: for $G=\mathbf{Z}$ generated by $\{1\}$, the isometry $n\mapsto-n$ is not in $\mathcal{G}_{\mathbf{Z}}$).
 
-10\. Definition. A group $G$ is amenable if the pseudogroup ${\mathcal{G}}_{G}$ is amenable.
+**10. Definition.** A group $G$ is amenable if the pseudogroup $\mathcal{G}_G$ is amenable.
 
-If $G$ is finitely generated, the previous observation shows that one may equivalently define $G$ to be amenable if the pseudogroup ${\mathcal{W}}(G)$ is amenable.
+If $G$ is finitely generated, the previous observation shows that one may equivalently define $G$ to be amenable if the pseudogroup $\mathcal{W}(G)$ is amenable.
 
-11\. On the class of amenable groups. Amenability may be viewed as a finiteness condition. One of the main problems is to understand various classes of amenable groups, for example those which are finitely generated or finitely presented. (Recall that a group is amenable if and only if all its finitely generated subgroups are amenable; see Theorem 1.2.7 in [Gre1] and Observation 19 below.)
+**11. On the class of amenable groups.** Amenability may be viewed as a finiteness condition. One of the main problems is to understand various classes of amenable groups, for example those which are finitely generated or finitely presented. (Recall that a group is amenable if and only if all its finitely generated subgroups are amenable; see Theorem 1.2.7 in [Gre1] and Observation 19 below.)
 
-The following question, implicit in [NeuJ], was formulated explicitely by Day, at the end of Section 4 in [Day1]: does every non-amenable group contain a free group on $2$ generators? As much as we know and despite several misleading allusions in the literature to some “von Neumann conjecture”, von Neumann himself has never conjectured that a non-amenable group should contain a non-abelian free subgroup!
+The following question, implicit in [NeuJ], was formulated explicitely by Day, at the end of Section 4 in [Day1]: does every non-amenable group contain a free group on 2 generators? As much as we know and despite several misleading allusions in the literature to some “von Neumann conjecture”, von Neumann himself has *never conjectured* that a non-amenable group should contain a non-abelian free subgroup!
 
-Day’s question was answered negatively by A. Yu. Ol’shanskii [Ol1], Adyan [Ady2] and Gromov [Gro2, Corollary 5.6.D]; the first two use cogrowth criteria (see Item 52 below) and Gromov uses Property (T). For infinite groups, this Property (T) of Kazhdan [Kaz] is (among other things) a strong form of non-amenability: see [Sch] and [CoWe]. However, when restricted to the class of linear groups (i.e. of groups which have faithful finite-dimensional linear representations), Day’s question can be answered positively: this follows from an important result due to Tits [Tit].
+Day’s question was answered negatively by A. Yu. Ol’shanskii [Ol1], Adyan [Ady2] and Gromov [Gro2, Corollary 5.6.D]; the first two use cogrowth criteria (see Item 52 below) and Gromov uses *Property (T)*. For infinite groups, this *Property (T)* of *Kazhdan* [Kaz] is (among other things) a strong form of non-amenability: see [Sch] and [CoWe]. However, when restricted to the class of *linear groups* (i.e. of groups which have faithful finite-dimensional linear representations), Day’s question can be answered positively: this follows from an important result due to Tits [Tit].
 
 M. Day has defined the class EG of “elementary amenable groups”, which is the smallest class of groups which contains finite groups and abelian groups, and which is closed under the four operations of $(i)$ taking subgroups, $(ii)$ forming factor groups, $(iii)$ group extensions and $(iv)$ upwards directed unions. He has asked (again in [Day1]) whether the class EG coincides with the class AG of all amenable groups (see also [Cho]).
 
 Today, we know that there are finitely generated groups in AG which are not in EG; this has first been shown using growth estimates ([Gri2], [Gri3]), and more recently by an elegant argument of Stepin (see [Ste], based on [Gri2]).
 
-One knows also finitely presented groups in AG which are not in EG; more precisely, the finite presentation
+One knows also finitely *presented* groups in AG which are not in EG; more precisely, the finite presentation
 
-$$G\,=\,\left\langle\,\,a,b,c,d,t\,\,\,\bigg|\,\,\,\begin{aligned} &a^{2}=b^{2}=c^{2}=d^{2}=bcd=(ad)^{4}=(adacac)^{4}=1\,\,\\
-&t^{-1}at=aca\quad t^{-1}bt=d\quad t^{-1}ct=b\quad t^{-1}dt=c\,\,\end{aligned}\right\rangle$$
+$$
+G=\left\langle a,b,c,d,t\ \middle|\ 
+\begin{aligned}
+a^2&=b^2=c^2=d^2=bcd=(ad)^4=(adacac)^4=1\\
+t^{-1}at&=aca\quad t^{-1}bt=d\quad t^{-1}ct=b\quad t^{-1}dt=c
+\end{aligned}
+\right\rangle
+$$
 
 defines an amenable group which is not elementary amenable ([Gri6], [Gri7]).
 
-12\. Bartholdi’s presentation. It has later been shown that the group $G$ of [Gri6] has a presentation with two generators only (namely $a$ and $t$) and four relations of total length $109=2+19+32+56$. Here are Bartholdi’s computations, where $T$ stands for $t^{-1}$.
+**12. Bartholdi’s presentation.** It has later been shown that the group $G$ of [Gri6] has a presentation with two generators only (namely $a$ and $t$) and four relations of total length $109=2+19+32+56$. Here are Bartholdi’s computations, where $T$ stands for $t^{-1}$.
 
-The relations $c=aTata$, $d=tcT$ and $b=Tct$ show first that the relations $c^{2}=d^{2}=b^{2}=1$ may be deleted in the presentation above, and second that the generators $b,c,d$ may also be deleted. Thus
+The relations $c=aTata$, $d=tcT$ and $b=Tct$ show first that the relations $c^2=d^2=b^2=1$ may be deleted in the presentation above, and second that the generators $b,c,d$ may also be deleted. Thus
 
-$$G\,=\,\left\langle\,\,a,t\,\,\,\bigg|\,\,\,\begin{aligned} a^{2}=TctctcT&=(atcT)^{4}=(atcTacac)^{4}=1\,\,\\
-T^{2}ct^{2}&=tcT\,\,\end{aligned}\right\rangle$$
+$$
+G=\left\langle a,t\ \middle|\
+\begin{aligned}
+a^2&=TctctcT=(atcT)^4=(atcTacac)^4=1\\
+T^2ct^2&=tcT
+\end{aligned}
+\right\rangle
+$$
 
-where $c$ holds for $aTata$. The relation $TctctcT=1$ implies $T^{2}ctctc=1=tcT^{2}ctc$ (by conjugation), hence also (using $c^{-1}=c$)
+where $c$ holds for $aTata$. The relation $TctctcT=1$ implies $T^2ctctc=1=tcT^2ctc$ (by conjugation), hence also (using $c^{-1}=c$)
 
-$$1\,=\,\left(T^{2}ctctc\right)\left(tcT^{2}ctc\right)^{-1}\,=\,T^{2}ct^{2}\left(tcT\right)^{-1}$$
+$$
+1=(T^2ctctc)(tcT^2ctc)^{-1}=T^2ct^2(tcT)^{-1}
+$$
 
-using free simplifications, so that the relation $T^{2}ct^{2}=tcT$ may also be deleted. Finally, one observes that $atcT$ is conjugate to $Tatc=(Tata)^{2}$ so that $(atcT)^{4}=1$ may be written $(Tata)^{8}=1$, and one observes also that $atcTacac$ is equal to $ataTataTaaTataaaTata$, so is conjugate to $T^{2}ataTat^{2}aTata$. One obtains finally Bartholdi’s presentation
+using free simplifications, so that the relation $T^2ct^2=tcT$ may also be deleted. Finally, one observes that $atcT$ is conjugate to $Tatc=(Tata)^2$ so that $(atcT)^4=1$ may be written $(Tata)^8=1$, and one observes also that $atcTacac$ is equal to $ataTataTaaTataaaTata$, so is conjugate to $T^2ataTat^2aTata$. One obtains finally Bartholdi’s presentation
 
-$$G\,=\,\left\langle\,\,a,t\,\,\,\bigg|\,\,\,a^{2}=TaTatataTatataTataT=(Tata)^{8}=(T^{2}ataTat^{2}aTata)^{4}=1\,\,\right\rangle.$$
+$$
+G=\left\langle a,t\ \middle|\ a^2=TaTatataTatataTataT=(Tata)^8=(T^2ataTat^2aTata)^4=1\right\rangle.
+$$
 
-13\. Categorical considerations. For a given integer $k$, let $F_{k}$ be the free group on $k$ generators $\{s_{1},\ldots,s_{k}\}$ and let $X_{k}$ denote the space of all marked groups on $k$ generators, namely of all data $F_{k}\twoheadrightarrow\Gamma$, where $\twoheadrightarrow$ indicates a homomorphism onto. There is an appropriate topology on $X_{k}$, for which two quotients $\pi\colon F_{k}\twoheadrightarrow\Gamma$ and $\pi^{\prime}\colon F_{k}\twoheadrightarrow\Gamma^{\prime}$ are “near”  each other if the corresponding Cayley graphs have balls of “large”  radius around the unit element which are isomorphic. This makes $X_{k}$ a compact space; one shows for example that the closure of the subset of $X_{k}$ corresponding to finite groups contains the subset of $X_{k}$ corresponding to residually finite finitely generated groups. For details, see [Gri2], [Cha] and [Ste].
+**13. Categorical considerations.** For a given integer $k$, let $F_k$ be the free group on $k$ generators $\{s_1,\ldots,s_k\}$ and let $X_k$ denote the space of all *marked groups on $k$ generators*, namely of all data $F_k\twoheadrightarrow\Gamma$, where $\twoheadrightarrow$ indicates a homomorphism onto. There is an appropriate topology on $X_k$, for which two quotients $\pi:F_k\twoheadrightarrow\Gamma$ and $\pi':F_k\twoheadrightarrow\Gamma'$ are “near” each other if the corresponding Cayley graphs have balls of “large” radius around the unit element which are isomorphic. This makes $X_k$ a compact space; one shows for example that the closure of the subset of $X_k$ corresponding to finite groups contains the subset of $X_k$ corresponding to residually finite finitely generated groups. For details, see [Gri2], [Cha] and [Ste].
 
 It would be interesting to find pairs $(Y,Z)$ where
 
-$\bullet$ $Y$ is a compact subspace of $X_{k}$,
+$\bullet$ $Y$ is a compact subspace of $X_k$,
 
-$\bullet$ $Z$ is a “small”  (e.g. countable) subset of $Y$, consisting of amenable groups,
+$\bullet$ $Z$ is a “small” (e.g. countable) subset of $Y$, consisting of amenable groups,
 
-$\bullet$ $Y\setminus Z$ consists of non-elementary amenable groups, or more generally\
-ahahaha the set of elementary amenable groups in $Y\setminus Z$ is of first category.
+$\bullet$ $Y\setminus Z$ consists of non-elementary amenable groups, or more generally  
+the set of elementary amenable groups in $Y\setminus Z$ is of first category.
 
-The point is that the space $Y$ contains a dense $G_{\delta}$ consisting of amenable groups which are not elementary amenable. (As usual a $G_{\delta}$ in $Y$ is a countable intersection of open subsets of $Y$.)
+The point is that the space $Y$ contains a dense $G_\delta$ consisting of amenable groups which are not elementary amenable. (As usual a $G_\delta$ in $Y$ is a countable intersection of open subsets of $Y$.)
 
-One such pair has been constructed in [Gri2] and analyzed in [Ste], with $Z$ a countable set of virtually $2$-step solvable groups and with $Y\setminus Z$ consisting of infinite torsion groups. Understanding other such pairs would probably help us understanding the closures of $AG_{k}$ and of $EG_{k}$ in $X_{k}$, where $AG_{k}$ \[respectively $EG_{k}$\] denotes the subspace of $X_{k}$ containing marked groups $\pi\colon F_{k}\twoheadrightarrow\Gamma$ with $\Gamma$ amenable \[resp. elementary amenable\].
+One such pair has been constructed in [Gri2] and analyzed in [Ste], with $Z$ a countable set of virtually 2-step solvable groups and with $Y\setminus Z$ consisting of infinite torsion groups. Understanding other such pairs would probably help us understanding the closures of $AG_k$ and of $EG_k$ in $X_k$, where $AG_k$ [respectively $EG_k$] denotes the subspace of $X_k$ containing marked groups $\pi:F_k\twoheadrightarrow\Gamma$ with $\Gamma$ amenable [resp. elementary amenable].
 
-14\. Variation on one question of Day. Let us denote by BG the smallest class of groups containing finitely generated groups of subexponential growth (see Definition 64) and closed with respect to the four operations of Day listed in 11 above, namely with respect to $(i)$ taking subgroups, $(ii)$ forming factor groups, $(iii)$ group extensions and $(iv)$ upwards directed unions.
+**14. Variation on one question of Day.** Let us denote by $BG$ the smallest class of groups containing finitely generated groups of subexponential growth (see Definition 64) and closed with respect to the four operations of Day listed in 11 above, namely with respect to $(i)$ taking subgroups, $(ii)$ forming factor groups, $(iii)$ group extensions and $(iv)$ upwards directed unions.
 
-Question: does one have BG=AG ?
+Question: *does one have $BG=AG$ ?*
 
-15\. Other definitions of amenability for groups; topological groups. The natural setting for amenability of groups is that of topological groups, mainly locally compact groups. A substantial part of the theory consists in showing the equivalence of a large number of definitions.
+**15. Other definitions of amenability for groups; topological groups.** The natural setting for amenability of groups is that of topological groups, mainly locally compact groups. A substantial part of the theory consists in showing the equivalence of a large number of definitions.
 
-Let $G$ be a Hausdorff topological group. Denote by ${\mathcal{C}}^{b}(G)$ the Banach space of bounded continuous functions from $G$ to $\mathbf{C}$, with the supremum norm. For $\xi\in{\mathcal{C}}^{b}(G)$ and $g\in G$, let ${}_{g}\xi\in{\mathcal{C}}^{b}(G)$ be the function $x\to f(g^{-1}x)$. Denote by ${\mathcal{U}}{\mathcal{C}}^{b}(G)$ the closed subspace of ${\mathcal{C}}^{b}(G)$ of functions $\xi$ for which the mapping $g\mapsto{}_{g}\xi$ from $G$ to ${\mathcal{C}}^{b}(G)$ is continuous. The following are known to be equivalent (see Theorem 3 in [Day2] and Theorem 4.2 in [Ric2]):
+Let $G$ be a Hausdorff topological group. Denote by $\mathcal{C}^{b}(G)$ the Banach space of bounded continuous functions from $G$ to $\mathbf{C}$, with the supremum norm. For $\xi\in\mathcal{C}^{b}(G)$ and $g\in G$, let ${}_{g}\xi\in\mathcal{C}^{b}(G)$ be the function $x\mapsto f(g^{-1}x)$. Denote by $\mathcal{U}\mathcal{C}^{b}(G)$ the closed subspace of $\mathcal{C}^{b}(G)$ of functions $\xi$ for which the mapping $g\mapsto{}_{g}\xi$ from $G$ to $\mathcal{C}^{b}(G)$ is continuous. The following are known to be equivalent (see Theorem 3 in [Day2] and Theorem 4.2 in [Ric2]):
 
-1.  there exists a left-invariant mean on ${\mathcal{U}}{\mathcal{C}}^{b}(G)$,
-
-2.  any continuous action $G\times Q\to Q$ of $G$ by affine transformations of a non-empty compact convex subset $Q$ of a Hausdorff locally convex topological vector space has a fixed point.
+- there exists a left-invariant mean on $\mathcal{U}\mathcal{C}^{b}(G)$,
+- any continuous action $G\times Q\to Q$ of $G$ by affine transformations of a non-empty compact convex subset $Q$ of a Hausdorff locally convex topological vector space has a fixed point.
 
 The group $G$ is amenable if these properties hold. In case $G$ is assumed to be locally compact, here is a short list of other equivalent properties:
 
-1.  there exists a left-invariant mean on ${\mathcal{C}}^{b}(G)$,
-
-2.  there exists a left-invariant mean on $L^{\infty}(G)$,
-
-3.  the unit representation of $G$ is weakly contained in the left regular representation of $G$ on $L^{2}(G)$,
-
-4.  for any continuous action $G\times X\to X$ of $G$ by homeomorphisms of a non-empty compact space $X$, there exists a $G$-invariant probability measure on $X$.
+- there exists a left-invariant mean on $\mathcal{C}^{b}(G)$,
+- there exists a left-invariant mean on $L^\infty(G)$,
+- the unit representation of $G$ is weakly contained in the left regular representation of $G$ on $L^2(G)$,
+- for any continuous action $G\times X\to X$ of $G$ by homeomorphisms of a non-empty compact space $X$, there exists a $G$-invariant probability measure on $X$.
 
 The last point, on $G$-invariant measures, goes back to a paper by Bogolyubov, see [Bogl], quoted by Anosov [Ano]. This paper, published in Ukrainian in 1939, has remained unnoticed; the paper does not quote von Neumann [NeuJ], and it is conceivable that Bogolyubov has introduced independently the notion of amenability. About relations between amenability, growth and existence of invariant measures, we would also like to quote [Bekl].
 
 The list above is very far from being complete! (See 16; other items could be: several formulations of the Følner property for locally compact groups, the Reiter-Glicksberg property, the existence of approximate units in the Fourier algebra, $\ldots$) See, e.g., the books [Gre1], [Pat] and [Wag], as well as [Rei, Chapter 8], [Eym2], [Zim, Chapter 4], [Wag, in particular Theorem 10.11] and [Lub, Chapter 2]. In case of a countable group (with the discrete topology), here is the most recent characterization of amenability with which one of the authors has been involved: a countable group $G$ is amenable if and only if, for any action of $G$ by homeomorphisms on the Cantor discontinuum $K$, there exists a probability measure on $K$ which is invariant by $G$ [GiH2].
 
-We would like to point out that some attention has been given to topological groups which are not locally compact (in [Ric2, Section 4] among other places). For example, let ${\mathcal{U}}({\mathcal{H}})_{st}$ be the group of unitary operators on a separable infinite dimensional Hilbert space ${\mathcal{H}}$, with the strong topology; then ${\mathcal{U}}({\mathcal{H}})_{st}$ is amenable, namely there exists a left invariant mean on ${\mathcal{U}}{\mathcal{C}}^{b}\left({\mathcal{U}}({\mathcal{H}})_{st}\right)$, but there does not exist any left invariant mean on ${\mathcal{C}}^{b}\left({\mathcal{U}}({\mathcal{H}})_{st}\right)$ [Har1, Har2]. Moreover, this group does have closed subgroups which are not amenable; indeed, if ${\mathcal{H}}=\ell^{2}(F_{n})$ for a free group $F_{n}$ of rank $n\geq 2$, then ${\mathcal{U}}({\mathcal{H}})_{st}$ has clearly a discrete subgroup isomorphic to $F_{n}$, as observed in [Har3]. Here is another example involving non locally compact topologies; let $G$ be the group of real points of an $\mathbf{R}$-algebraic group and let $\Gamma$ be a subgroup of $G$ which is dense for the Zariski topology; if $\Gamma$ is amenable, so is $G$ (see [Moo], and Theorem 4.1.15 in [Zim]).
+We would like to point out that some attention has been given to topological groups which are not locally compact (in [Ric2, Section 4 among other places). For example, let $\mathcal{U}(\mathcal{H})_{st}$ be the group of unitary operators on a separable infinite dimensional Hilbert space $\mathcal{H}$, with the *strong topology*; then $\mathcal{U}(\mathcal{H})_{st}$ is amenable, namely there exists a left invariant mean on $\mathcal{U}\mathcal{C}^{b}\left(\mathcal{U}(\mathcal{H})_{st}\right)$, but there does not exist any left invariant mean on $\mathcal{C}^{b}\left(\mathcal{U}(\mathcal{H})_{st}\right)$ [Har1, Har2]. Moreover, this group does have closed subgroups which are not amenable; indeed, if $\mathcal{H}=\ell^{2}(F_n)$ for a free group $F_n$ of rank $n\geq 2$, then $\mathcal{U}(\mathcal{H})_{st}$ has clearly a discrete subgroup isomorphic to $F_n$, as observed in [Har3]. Here is another example involving non locally compact topologies; let $G$ be the group of real points of an $\mathbf{R}$-algebraic group and let $\Gamma$ be a subgroup of $G$ which is dense for the *Zariski topology*; if $\Gamma$ is amenable, so is $G$ (see [Moo], and Theorem 4.1.15 in [Zim]).
 
-Let us mention the following: for a locally compact group $G$ which is almost connected (this means that the quotient of $G$ by the connected component of $1$ is compact), the three properties
+Let us mention the following: for a locally compact group $G$ which is *almost connected* (this means that the quotient of $G$ by the connected component of $1$ is compact), the three properties
 
-    $G$ is amenable,\
-    $G$ does not contain a discrete subgroup which is free on $2$ generators,\
-    $G/r(G)$ is compact,
+$$
+\begin{array}{l}
+G\text{ is amenable,}\\
+G\text{ does not contain a discrete subgroup which is free on 2 generators,}\\
+G/r(G)\text{ is compact,}
+\end{array}
+$$
 
-are equivalent. This is due to Rickert: Theorem 5.5 in [Ric2], building on [Ric1]; see also Theorem 3.8 in [Pat]. Recall that the solvable radical $r(G)$ of a locally compact group $G$ is the largest connected closed normal solvable subgroup of $G$ [Iwa]. (One may define similarly the amenable radical of $G$ as the largest amenable closed normal subgroup of $G;$ see Lemma 1 of Section 4 in [Day1] and Proposition 4.1.12 in [Zim].)
+are equivalent. This is due to Rickert: Theorem 5.5 in [Ric2], building on [Ric1]; see also Theorem 3.8 in [Pat]. Recall that the *solvable radical* $r(G)$ of a locally compact group $G$ is the largest connected closed normal solvable subgroup of $G$ [Iwa]. (One may define similarly the *amenable radical* of $G$ as the largest amenable closed normal subgroup of $G$; see Lemma 1 of Section 4 in [Day1] and Proposition 4.1.12 in [Zim].)
 
 This result of Rickert reduces in some sense the problem of understanding the class of amenable locally compact groups to totally disconnected groups; we believe moreover that the most important (and difficult) part of the problem is that which concerns finitely generated groups.
 
-16\. Cohomological definitions of amenability. There are various (co)homological characterizations of amenability.
+**16. Cohomological definitions of amenability.** There are various (co)homological characterizations of amenability.
 
-One is that of Johnson: a group $G$ is amenable if and only if $H^{1}(\ell^{1}(G),M^{*})$ is reduced to $\{0\}$ whenever $M^{*}$ is a $G$-module dual to some Banach $G$-module $M$ [Joh]. It follows that the bounded cohomology of an amenable group is always reduced to $\{0\};$ this is given by Gromov (Section 3.0 in [Gro1]) together with a reference to an unpublished explanation of Philip Trauber - hence the name “Trauber theorem”.
+One is that of Johnson: a group $G$ is amenable if and only if $H^{1}(\ell^{1}(G),M^{*})$ is reduced to $\{0\}$ whenever $M^{*}$ is a $G$-module dual to some Banach $G$-module $M$ [Joh]. It follows that the bounded cohomology of an amenable group is always reduced to $\{0\}$; this is given by Gromov (Section 3.0 in [Gro1]) together with a reference to an unpublished explanation of Philip Trauber - hence the name “Trauber theorem”.
 
-Another one is in terms of “uniformly finite homology”; it applies to finitely generated groups, and indeed to metric spaces in a much broader class. Such a space $X$ is not amenable if and only if the group $H_{0}^{uf}(X)$ is reduced to $\{0\}$ (in this statement, one may take $\mathbf{R}$ as coefficients, or equivalently $\mathbf{Z}$); this is one way to express that the Følner condition does not hold in $X$ [BlW1].
+Another one is in terms of “uniformly finite homology”; it applies to finitely generated groups, and indeed to metric spaces in a much broader class. Such a space $X$ is *not* amenable if and only if the group $H_0^{uf}(X)$ is reduced to $\{0\}$ (in this statement, one may take $\mathbf{R}$ as coefficients, or equivalently $\mathbf{Z}$); this is one way to express that the Følner condition does *not* hold in $X$ [BlW1].
 
-It seems also appropriate to quote here a theorem of Brooks: let $G$ be the covering group of a normal covering $M$ of a compact manifold $X;$ then $G$ is amenable if and only if $0$ is in the spectrum of the Laplace-Beltrami operator acting on the space of square-integrable functions on $M$ (see [Bro], or the exposition in [Lot]).
+It seems also appropriate to quote here a theorem of Brooks: let $G$ be the covering group of a normal covering $M$ of a compact manifold $X$; then $G$ is amenable if and only if $0$ is in the spectrum of the Laplace-Beltrami operator acting on the space of square-integrable functions on $M$ (see [Bro], or the exposition in [Lot]).
 
-There are other conditions in terms of other “coarse”  (co)homology theories of the groups, or in terms of K-theory of appropriate algebras associated with the group (see various papers by G. Elek, including [Ele2]).
+There are other conditions in terms of other “coarse” (co)homology theories of the groups, or in terms of $K$-theory of appropriate algebras associated with the group (see various papers by G. Elek, including [Ele2]).
 
-Let us mention that there are interesting cohomological consequences of amenability. For example, let $G$ be a group which has an Eilenberg-MacLane space $K(G,1)$ which is a finite complex; if $G$ is amenable, then $G$ has Euler characteristic $\chi(G)=0$ (a particular case of Corollary 0.6 of Cheeger and Gromov [ChGr], who use $\ell^{2}$-cohomology methods, and also a result of B. Eckmann, who uses other methods [Eck]). Also, let $G$ be the fundamental group of some closed $4$-manifold $M;$ if $G$ is infinite and amenable, then $\chi(M)\geq 0$ [Eck].
+Let us mention that there are interesting cohomological *consequences* of amenability. For example, let $G$ be a group which has an Eilenberg-MacLane space $K(G,1)$ which is a finite complex; if $G$ is amenable, then $G$ has Euler characteristic $\chi(G)=0$ (a particular case of Corollary 0.6 of Cheeger and Gromov [ChGr], who use $\ell^2$-cohomology methods, and also a result of B. Eckmann, who uses other methods [Eck]). Also, let $G$ be the fundamental group of some closed $4$-manifold $M$; if $G$ is infinite and amenable, then $\chi(M)\geq 0$ [Eck].
 
-17\. Variations on amenability of groups. There are standard variations on the pseudogroup ${\mathcal{G}}_{G}$ and the notion of amenability.
+**17. Variations on amenability of groups.** There are standard variations on the pseudogroup $\mathcal{G}_G$ and the notion of amenability.
 
-One is to consider the pseudogroup ${\mathcal{G}}_{G\times G}$ associated as in Example 2.(i) with the action of $G\times G$ on $G$ defined by $(x,y)\circ g=xgy^{-1}$. It is classical that ${\mathcal{G}}_{G\times G}$ is amenable if and only if ${\mathcal{G}}_{G}$ is amenable. In other words: $G$ has a left invariant mean if and only if $G$ has a two-sided invariant mean (Lemma 1.1.1 and Lemma 1.1.3 in [Gre1]).
+One is to consider the pseudogroup $\mathcal{G}_{G\times G}$ associated as in Example 2.(i) with the action of $G\times G$ on $G$ defined by $(x,y)\circ g=xgy^{-1}$. It is classical that $\mathcal{G}_{G\times G}$ is amenable if and only if $\mathcal{G}_G$ is amenable. In other words: $G$ has a left invariant mean if and only if $G$ has a two-sided invariant mean (Lemma 1.1.1 and Lemma 1.1.3 in [Gre1]).
 
-Another variation is to consider the action of $G$ on $G\setminus\{1\}$ defined by $x\circ g=xgx^{-1}$ and the notion of inner amenability for a group. It is obvious that an amenable group is inner amenable. Straightforward examples (such as non-trivial direct products of free groups and amenable groups) show that there are non-amenable groups which are inner amenable. More on this in [BeHa], [Eff], [GiH1] and [HS2].
+Another variation is to consider the action of $G$ on $G\setminus\{1\}$ defined by $x\circ g=xgx^{-1}$ and the notion of *inner amenability* for a group. It is obvious that an amenable group is inner amenable. Straightforward examples (such as non-trivial direct products of free groups and amenable groups) show that there are non-amenable groups which are inner amenable. More on this in [BeHa], [Eff], [GiH1] and [HS2].
 
-A third variation is to consider a subgroup $H$ of $G$ and the pseudogroup ${\mathcal{G}}_{G/H}$ associated with the natural action of $G$ on $G/H$. The subgroup $H$ is said to be co-amenable in $G$ if ${\mathcal{G}}_{G/H}$ is amenable. There is a comprehensive analysis of this notion in [Eym1]; see also [Bekk], in particular Theorem 2.3. In case $G=F_{m}$ is a free group of finite rank, a criterion for co-amenability of a subgroup in terms of cogrowth is given in [Gri1] (see Item 52 below). One may generalize actions of $G$ on $G/H$ to actions of $G$ on locally compact spaces; co-amenability of $H$ is then a particular case of a notion of amenability for actions known as amenability in the sense of Greenleaf [Gre2].
+A third variation is to consider a subgroup $H$ of $G$ and the pseudogroup $\mathcal{G}_{G/H}$ associated with the natural action of $G$ on $G/H$. The subgroup $H$ is said to be *co-amenable* in $G$ if $\mathcal{G}_{G/H}$ is amenable. There is a comprehensive analysis of this notion in [Eym1]; see also [Bekk], in particular Theorem 2.3. In case $G=F_m$ is a free group of finite rank, a criterion for co-amenability of a subgroup in terms of *cogrowth* is given in [Gri1] (see Item 52 below). One may generalize actions of $G$ on $G/H$ to actions of $G$ on locally compact spaces; co-amenability of $H$ is then a particular case of a notion of amenability for actions known as *amenability in the sense of Greenleaf* [Gre2].
 
-The notion of amenability for a group and that of co-amenability for a subgroup may both be viewed as particular cases of a notion for $G$-mappings, for which we refer to [AnaR]. In case of a group $G$ with the discrete topology, it can be defined as follows. Let $X,Y$ be two Borel spaces given with measure classes $\mu,\nu$ and with actions of $G$ by non-singular invertible Borel mappings, and let $\phi\colon X\to Y$ be a surjective Borel mapping such that $\phi_{*}(\mu)=\nu;$ thus there is a canonical linear isometric mapping by which we identify the Banach space $L^{\infty}(Y,\nu)$ with a closed $G$-invariant subspace of $L^{\infty}(X,\mu)$. Say the mapping $\phi$ is amenable if there exists a $G$-equivariant linear mapping $E\colon L^{\infty}(X,\mu)\to L^{\infty}(Y,\nu)$ which is a conditional expectation, namely which is positive and which restricts to the identity on $L^{\infty}(Y,\nu)$. Example 1: $X=G$ and $Y$ is reduced to one point; then $X\to Y$ is amenable if and only if $G$ is amenable. Example 2: $X=G/H$ for a subgroup $H$ of $G$ and $Y$ is reduced to a point; then $X\to Y$ is amenable if and only if $H$ is co-amenable in $G$. Example 3: $X=G\times Z$ for a $G$-space $Z$ (with $G$ acting from the left on itself and diagonally on the product $G\times Z$); then the projection $G\times Z\to Z$ is amenable if and only if the action of $G$ on $Z$ is amenable in the sense of Zimmer [Zim, Section 4.3].
+The notion of amenability for a group and that of co-amenability for a subgroup may both be viewed as particular cases of a notion for $G$-mappings, for which we refer to [AnaR]. In case of a group $G$ with the discrete topology, it can be defined as follows. Let $X,Y$ be two Borel spaces given with measure classes $\mu,\nu$ and with actions of $G$ by non-singular invertible Borel mappings, and let $\phi:X\to Y$ be a surjective Borel mapping such that $\phi_{*}(\mu)=\nu$; thus there is a canonical linear isometric mapping by which we identify the Banach space $L^\infty(Y,\nu)$ with a closed $G$-invariant subspace of $L^\infty(X,\mu)$. Say the mapping $\phi$ is *amenable* if there exists a $G$-equivariant linear mapping $E:L^\infty(X,\mu)\to L^\infty(Y,\nu)$ which is a conditional expectation, namely which is positive and which restricts to the identity on $L^\infty(Y,\nu)$. Example 1: $X=G$ and $Y$ is reduced to one point; then $X\to Y$ is amenable if and only if $G$ is amenable. Example 2: $X=G/H$ for a subgroup $H$ of $G$ and $Y$ is reduced to a point; then $X\to Y$ is amenable if and only if $H$ is co-amenable in $G$. Example 3: $X=G\times Z$ for a $G$-space $Z$ (with $G$ acting from the left on itself and diagonally on the product $G\times Z$); then the projection $G\times Z\to Z$ is amenable if and only if the action of $G$ on $Z$ is amenable *in the sense of Zimmer* [Zim, Section 4.3].
 
-There are other notions, including the three following ones: K-amenability [Cun], weak amenability à la Cowling-Haagerup [CowH], and a-T-menability à la Gromov. (See 7.A and 7.E in [Gro3], and [BekCV]; in fact Gromov rediscovered the class of groups having “Property 3B” of Akemann and Walter in [AkWa].)
+There are other notions, including the three following ones: $K$-amenability [Cun], weak amenability à la Cowling-Haagerup [CowH], and $a$-$T$-menability à la Gromov. (See 7.A and 7.E in [Gro3], and [BekCV]; in fact Gromov rediscovered the class of groups having “Property 3B” of Akemann and Walter in [AkWa].)
 
 ## II.4. Tarski number of paradoxical group actions
 
-Consider more generally the pseudogroup ${\mathcal{G}}_{G,X}$ associated with a group action $G\times X\to X$ (see again Example 2.(i)).
+Consider more generally the pseudogroup $\mathcal{G}_{G,X}$ associated with a group action $G\times X\to X$ (see again Example 2.(i)).
 
-18\. Definition. For $\gamma\colon S\to T$ in ${\mathcal{G}}_{G,X}$, define the Tarski number of $\gamma$ as the smallest “number of pieces”  $n$ such that there exists a partition $S=\sqcup_{1\leq j\leq n}S_{j}$ and elements $g_{1},\ldots,g_{n}$ in $G$ with $\gamma(x)=g_{j}(x)$ for all $x\in S_{j},j\in\{1,\ldots,n\}$.
+**18. Definition.** For $\gamma:S\to T$ in $\mathcal{G}_{G,X}$, define the Tarski number of $\gamma$ as the smallest “number of pieces” $n$ such that there exists a partition $S=\bigsqcup_{1\leq j\leq n}S_j$ and elements $g_1,\ldots,g_n$ in $G$ with $\gamma(x)=g_j(x)$ for all $x\in S_j$, $j\in\{1,\ldots,n\}$.
 
-The Tarski number of a paradoxical ${\mathcal{G}}_{G,X}$-decomposition
+The *Tarski number* of a paradoxical $\mathcal{G}_{G,X}$-decomposition
 
-$$X\,=\,X_{1}\bigsqcup X_{2}\quad,\quad\gamma_{1}\colon X_{1}\to X\quad,\quad\gamma_{2}\colon X_{2}\to X$$
+$$
+X = X_1 \bigsqcup X_2 \quad,\quad \gamma_1:X_1\to X \quad,\quad \gamma_2:X_2\to X
+$$
 
-as above is the sum of the Tarski number of $\gamma_{1}$ and of that of $\gamma_{2}$. It is clear that such a sum is an integer $\geq 4$.
+as above is the sum of the Tarski number of $\gamma_1$ and of that of $\gamma_2$. It is clear that such a sum is an integer $\geq 4$.
 
-When ${\mathcal{G}}_{G,X}$ is not amenable, we define the Tarski number ${\mathcal{T}}(G,X)$ of the action $G\times X\to X$ as the minimum of the Tarski numbers of the paradoxical ${\mathcal{G}}_{G,X}$-decompositions of $X;$ when ${\mathcal{G}}_{G,X}$ is amenable, we set ${\mathcal{T}}(G,X)=\infty$. For a group $G$ acting on itself by left multiplication, we write ${\mathcal{T}}(G)$ rather than ${\mathcal{T}}(G,G)$.
+When $\mathcal{G}_{G,X}$ is not amenable, we define the *Tarski number* $\mathcal{T}(G,X)$ of the action $G\times X\to X$ as the minimum of the Tarski numbers of the paradoxical $\mathcal{G}_{G,X}$-decompositions of $X$; when $\mathcal{G}_{G,X}$ is amenable, we set $\mathcal{T}(G,X)=\infty$. For a group $G$ acting on itself by left multiplication, we write $\mathcal{T}(G)$ rather than $\mathcal{T}(G,G)$.
 
-19\. Observation. Let $G$ be a group given together with a subgroup $G^{\prime}$ and a quotient group $G^{\prime\prime}$. It is straightforward that one has
+**19. Observation.** Let $G$ be a group given together with a subgroup $G'$ and a quotient group $G''$. It is straightforward that one has
 
-$$\begin{aligned}{\mathcal{T}}(G)&\leq\,{\mathcal{T}}(G^{\prime})\\ {\mathcal{T}}(G)&\leq\,{\mathcal{T}}(G^{\prime\prime}).\end{aligned}$$
+$$
+\begin{aligned}
+\mathcal{T}(G)&\leq\mathcal{T}(G')\\
+\mathcal{T}(G)&\leq\mathcal{T}(G'').
+\end{aligned}
+$$
 
-For example, for the first of these inequalities, view $G$ as a disjoint union of cosets of $G^{\prime}$.
+For example, for the first of these inequalities, view $G$ as a disjoint union of cosets of $G'$.
 
-Each group $G$ has a finitely generated subgroup $G^{\prime}$ such that ${\mathcal{T}}(G^{\prime})={\mathcal{T}}(G)$. Indeed, assuming $G$ to be non-amenable, consider a paradoxical decomposition
+Each group $G$ has a finitely generated subgroup $G'$ such that $\mathcal{T}(G')=\mathcal{T}(G)$. Indeed, assuming $G$ to be non-amenable, consider a paradoxical decomposition
 
-$$G\,=\,X_{1}\sqcup\ldots\sqcup X_{m}\sqcup Y_{1}\ldots\sqcup Y_{n}\,=\,g_{1}X_{1}\sqcup\ldots\sqcup g_{m}X_{m}\,=\,h_{1}Y_{1}\sqcup\ldots\sqcup h_{n}Y_{n}$$
+$$
+G=X_1\bigsqcup\ldots\bigsqcup X_m\bigsqcup Y_1\ldots\bigsqcup Y_n
+=g_1X_1\bigsqcup\ldots\bigsqcup g_mX_m
+=h_1Y_1\bigsqcup\ldots\bigsqcup h_nY_n
+$$
 
-containing $m+n={\mathcal{T}}(G)$ pieces (where $X_{1},\ldots,X_{m},Y_{1},\ldots,Y_{n}$ are subsets of $G$ and $g_{1},\ldots,g_{m},h_{1},\ldots,h_{n}$ are elements of $G$). Let $G^{\prime}$ be the subgroup of $G$ generated by $\{g_{1},\ldots,g_{m},h_{1},\ldots,h_{n}\}$. Set $X^{\prime}_{i}=X_{i}\cap G^{\prime}$ for all $i\in\{1,\ldots,m\}$ and $Y^{\prime}_{j}=Y_{j}\cap G^{\prime}$ for all $j\in\{1,\ldots,n\}$. Then
+containing $m+n=\mathcal{T}(G)$ pieces (where $X_1,\ldots,X_m,Y_1,\ldots,Y_n$ are subsets of $G$ and $g_1,\ldots,g_m,h_1,\ldots,h_n$ are elements of $G$). Let $G'$ be the subgroup of $G$ generated by $\{g_1,\ldots,g_m,h_1,\ldots,h_n\}$. Set $X_i'=X_i\cap G'$ for all $i\in\{1,\ldots,m\}$ and $Y_j'=Y_j\cap G'$ for all $j\in\{1,\ldots,n\}$. Then
 
-$$G^{\prime}\,=\,X^{\prime}_{1}\sqcup\ldots\sqcup X^{\prime}_{m}\sqcup Y^{\prime}_{1}\ldots\sqcup Y^{\prime}_{n}\,=\,g_{1}X^{\prime}_{1}\sqcup\ldots\sqcup g_{m}X^{\prime}_{m}\,=\,h_{1}Y^{\prime}_{1}\sqcup\ldots\sqcup h_{n}Y^{\prime}_{n}$$
+$$
+G'=X'_1\bigsqcup\ldots\bigsqcup X'_m\bigsqcup Y'_1\bigsqcup\ldots\bigsqcup Y'_n
+=g_1X'_1\bigsqcup\ldots\bigsqcup g_mX'_m
+=h_1Y'_1\bigsqcup\ldots\bigsqcup h_nY'_n
+$$
 
-so that ${\mathcal{T}}(G^{\prime})\leq{\mathcal{T}}(G)$. With the first inequality of the present observation, this shows that ${\mathcal{T}}(G^{\prime})={\mathcal{T}}(G)$. (One may observe a fortiori that $X^{\prime}_{1},\ldots,Y^{\prime}_{n}$ are non-empty.) It follows that one has
+so that $\mathcal{T}(G')\leq\mathcal{T}(G)$. With the first inequality of the present observation, this shows that $\mathcal{T}(G')=\mathcal{T}(G)$. (One may observe a fortiori that $X'_1,\ldots,Y'_n$ are non-empty.) It follows that one has
 
-$${\mathcal{T}}(G)=\inf\big({\mathcal{T}}(G^{\prime})\big)$$
+$$
+\mathcal{T}(G)=\inf\big(\mathcal{T}(G')\big)
+$$
 
-where the infimum is taken over all finitely generated subgroups $G^{\prime}$ of $G$.
+where the infimum is taken over all finitely generated subgroups $G'$ of $G$.
 
 It should be interesting to study how the Tarski number behaves with respect to other group theoretical constructions such as extensions and HNN-constructions. In particular, for the latter, we have in mind some presentations of the Richard Thompson’s $F$ group [CaFP]; recall that $F$ is a group which does not have non-abelian free subgroups, which is an HNN-extension of itself [BrGe], that $F$ is inner-amenable [Jol], that $F$ has non-abelian free subsemigroups so that it is not supramenable (see Chapter V below), and that one does not know whether $F$ is amenable or not.
 
-20\. Proposition (Jonsson, Dekker). For a group $G$, one has ${\mathcal{T}}(G)=4$ if and only if $G$ contains a non-abelian free subgroup.
+20. Proposition (Jonsson, Dekker). *For a group $G$, one has $\mathcal{T}(G)=4$ if and only if $G$ contains a non-abelian free subgroup.*
 
-Proof. For the free group $F_{2}$ on $2$ generators $g$ and $h$, it is classical that ${\mathcal{T}}(F_{2})=4;$ see, e.g., Figure 4.1 in [Wag]. We recall this as follows. Set
+*Proof.* For the free group $F_2$ on 2 generators $g$ and $h$, it is classical that $\mathcal{T}(F_2)=4$; see, e.g., Figure 4.1 in [Wag]. We recall this as follows. Set
 
-$$\begin{aligned}A_{1}&=\,W\big(g\big)\\ A_{2}&=\,W\big(g^{-1}\big)\\ B_{1}&=\,W\big(h\big)\cup\left\{1,h^{-1},h^{-2},\ldots\right\}\\ B_{2}&=\,W\big(h^{-1}\big)\smallsetminus\left\{h^{-1},h^{-2},\ldots\right\}\end{aligned}$$
+$$
+\begin{aligned}
+A_1&=W(g)\\
+A_2&=W(g^{-1})\\
+B_1&=W(h)\cup\{1,h^{-1},h^{-2},\ldots\}\\
+B_2&=W(h^{-1})\setminus\{h^{-1},h^{-2},\ldots\}
+\end{aligned}
+$$
 
-where $W(x)$ denotes the subset of $F_{2}$ consisting of reduced words on $\{g,h\}$ with $x$ as first letter on the left, for $x\in\{g,g^{-1},h,h^{-1}\}$. Then
+where $W(x)$ denotes the subset of $F_2$ consisting of reduced words on $\{g,h\}$ with $x$ as first letter on the left, for $x\in\{g,g^{-1},h,h^{-1}\}$. Then
 
-$$F_{2}\,=\,A_{1}\bigsqcup A_{2}\bigsqcup B_{1}\bigsqcup B_{2}\,=\,A_{1}\bigsqcup gA_{2}\,=\,B_{1}\bigsqcup hB_{2}.$$
+$$
+F_2=A_1\bigsqcup A_2\bigsqcup B_1\bigsqcup B_2
+=A_1\bigsqcup gA_2
+=B_1\bigsqcup hB_2.
+$$
 
-It follows that ${\mathcal{T}}(F_{2})=4$.
+It follows that $\mathcal{T}(F_2)=4$.
 
-Observation 19 shows that ${\mathcal{T}}(G)=4$ for any group $G$ containing a subgroup isomorphic to $F_{2}$.
+Observation 19 shows that $\mathcal{T}(G)=4$ for any group $G$ containing a subgroup isomorphic to $F_2$.
 
-Conversely, let $G$ be a group with ${\mathcal{T}}(G)=4$, so that there exist subsets $X_{1},X_{2},Y_{1},Y_{2}$ and elements $g_{1},g_{2},h_{1},h_{2}$ in $G$ such that
+Conversely, let $G$ be a group with $\mathcal{T}(G)=4$, so that there exist subsets $X_1,X_2,Y_1,Y_2$ and elements $g_1,g_2,h_1,h_2$ in $G$ such that
 
-$$G\,=\,X_{1}\bigsqcup X_{2}\bigsqcup Y_{1}\bigsqcup Y_{2}\,=\,g_{1}X_{1}\bigsqcup g_{2}X_{2}\,=\,h_{1}Y_{1}\bigsqcup h_{2}Y_{2}.$$
+$$
+G=X_1\bigsqcup X_2\bigsqcup Y_1\bigsqcup Y_2
+=g_1X_1\bigsqcup g_2X_2
+=h_1Y_1\bigsqcup h_2Y_2.
+$$
 
-Set $g=g_{1}^{-1}g_{2}$ and $h=h_{1}^{-1}h_{2}$. Then, one has successively
+Set $g = g_1^{-1}g_2$ and $h = h_1^{-1}h_2$. Then, one has successively
 
-$$\begin{aligned}X_{1}&=\,G\smallsetminus gX_{2}\,=\,gX_{1}\bigsqcup gY_{1}\bigsqcup gY_{2}\\ X_{1}&\supset\,gX_{1}\,\supset\,\ldots\,\supset\,g^{k-1}X_{1}\,\supset g^{k}Y_{j}\qquad(k\geq 1\quad\text{and}\quad j=1,2)\\ X_{2}&=\,G\smallsetminus g^{-1}X_{1}\,=\,g^{-1}X_{2}\bigsqcup g^{-1}Y_{1}\bigsqcup g^{-1}Y_{2}\\ X_{2}&\supset\,g^{-1}X_{2}\,\supset\,\ldots\,\supset g^{-k+1}X_{2}\,\supset\,g^{-k}Y_{j}\qquad(k\geq 1\quad\text{and}\quad j=1,2)\end{aligned}$$
+$$
+\begin{aligned}
+X_1 &= G\smallsetminus gX_2 = gX_1\bigsqcup gY_1\bigsqcup gY_2\\
+X_1 &\supset gX_1\supset\ldots\supset g^{k-1}X_1\supset g^kY_j
+\qquad (k\geq 1\quad\text{and}\quad j=1,2)\\
+X_2 &= G\smallsetminus g^{-1}X_1 = g^{-1}X_2\bigsqcup g^{-1}Y_1\bigsqcup g^{-1}Y_2\\
+X_2 &\supset g^{-1}X_2\supset\ldots\supset g^{-k+1}X_2\supset g^{-k}Y_j
+\qquad (k\geq 1\quad\text{and}\quad j=1,2)
+\end{aligned}
+$$
 
 so that
 
-$$g^{k}Y_{j}\,\subset X_{1}\cup X_{2}\qquad\text{for all}\qquad k\in\mathbf{Z}\,,\,k\neq 0\quad\text{and}\quad j=1,2.$$
+$$
+g^kY_j\subset X_1\cup X_2
+\qquad\text{for all}\qquad
+k\in\mathbf{Z},\ k\neq 0
+\qquad\text{and}\qquad j=1,2.
+$$
 
 One has similarly
 
-$$h^{k}X_{j}\,\subset Y_{1}\cup Y_{2}\qquad\text{for all}\qquad k\in\mathbf{Z}\,,\,k\neq 0\quad\text{and}\quad j=1,2.$$
+$$
+h^kX_j\subset Y_1\cup Y_2
+\qquad\text{for all}\qquad
+k\in\mathbf{Z},\ k\neq 0
+\qquad\text{and}\qquad j=1,2.
+$$
 
-Hence $g$ and $h$ generate in $G$ a free subgroup of rank $2$, by a classical lemma going back essentially to F. Klein, and sometimes known as the “table-tennis lemma”  (see, e.g., [Har4]).
+Hence $g$ and $h$ generate in $G$ a free subgroup of rank 2, by a classical lemma going back es-
+sentially to F. Klein, and sometimes known as the “table-tennis lemma” (see, e.g., [Har4]).
+The argument above is our rephrasing of the proof of Theorem 4.8 in [Wag]. $\square$
 
-The argument above is our rephrasing of the proof of Theorem 4.8 in [Wag]. ∎
+Proposition 20 is an unpublished work from the 40’s by B. Jonsson (a student of Tarski)
+and is a particular case of results of Dekker published in the 50’s. For precise references,
+see the Notes of Chapter 4 in [Wag].
 
-Proposition 20 is an unpublished work from the 40’s by B. Jonsson (a student of Tarski) and is a particular case of results of Dekker published in the 50’s. For precise references, see the Notes of Chapter 4 in [Wag].
+Let us also mention that, for a group $G$ containing a non abelian free group and for an
+action $G\times X\to X$ with stabilizers $\{g\in G\mid gx=x\}$ which are abelian for all $x\in X$, the
+corresponding Tarski number is also given by $\mathcal{T}(G,X)=4$ (Theorem 4.5 in [Wag]).
 
-Let us also mention that, for a group $G$ containing a non abelian free group and for an action $G\times X\to X$ with stabilizers $\{g\in G\,|\,gx=x\}$ which are abelian for all $x\in X$, the corresponding Tarski number is also given by ${\mathcal{T}}(G,X)=4$ (Theorem 4.5 in [Wag]).
+**21. Proposition.** *For a non-amenable torsion group $G$, one has $\mathcal{T}(G)\geq 6$.*
 
-21\. Proposition. For a non-amenable torsion group $G$, one has ${\mathcal{T}}(G)\geq 6$.
+*Proof.* By Proposition 20 we know that $\mathcal{T}(G)\geq 5$. We assume that $\mathcal{T}(G)=5$, and we
+will reach a contradiction.
 
-Proof. By Proposition 20 we know that ${\mathcal{T}}(G)\geq 5$. We assume that ${\mathcal{T}}(G)=5$, and we will reach a contradiction.
+The hypothesis implies that there exist subsets $X_1,X_2,Y_1,Y_2,Y_3$ and elements $g_1,g_2,h_1,h_2,h_3
+in $G$ such that
 
-The hypothesis implies that there exist subsets $X_{1},X_{2},Y_{1},Y_{2},Y_{3}$ and elements $g_{1},g_{2},h_{1},h_{2},h_{3}$ in $G$ such that
+$$
+G=X_1\bigsqcup X_2\bigsqcup Y_1\bigsqcup Y_2\bigsqcup Y_3
+=g_1X_1\bigsqcup g_2X_2
+=h_1Y_1\bigsqcup h_2Y_2\bigsqcup h_3Y_3.
+$$
 
-$$G\,=\,X_{1}\bigsqcup X_{2}\bigsqcup Y_{1}\bigsqcup Y_{2}\bigsqcup Y_{3}\,=\,g_{1}X_{1}\bigsqcup g_{2}X_{2}\,=\,h_{1}Y_{1}\bigsqcup h_{2}Y_{2}\bigsqcup h_{3}Y_{3}.$$
+Let $n$ denote the order of $g\doteq g_1^{-1}g_2$. As in the proof of Proposition 11, one has
 
-Let $n$ denote the order of $g\Doteq g_{1}^{-1}g_{2}$. As in the proof of Proposition 11, one has
+$$
+X_1\supset gX_1\supset\ldots\supset g^{n-1}X_1\supset g^n(Y_1\bigsqcup Y_2\bigsqcup Y_3).
+$$
 
-$$X_{1}\,\supset\,gX_{1}\,\supset\,\ldots\,\supset\,g^{n-1}X_{1}\,\supset\,g^{n}\left(Y_{1}\bigsqcup Y_{2}\bigsqcup Y_{3}\right).$$
+But now $g^n=1$ and this is absurd. Hence $\mathcal{T}(G)>5$. $\square$
 
-But now $g^{n}=1$ and this is absurd. Hence ${\mathcal{T}}(G)>5$. ∎
-
-22\. Question. Does there exist a group $G$ with Tarski number ${\mathcal{T}}(G)$ equal to 5 ? to 6 ? More generally, what are the possible values of ${\mathcal{T}}(G)$ ?
+**22. Question.** Does there exist a group $G$ with Tarski number $\mathcal{T}(G)$ equal to 5 ? to 6 ? More generally, what are the possible values of $\mathcal{T}(G)$?
 
 ## II.5. Følner condition for pseudogroups
 
-Let $({\mathcal{G}},X)$ be a pseudogroup of transformations. For a subset ${\mathcal{R}}$ of ${\mathcal{G}}$ and a subset $A$ of $X$, we define the ${\mathcal{R}}$-boundary of $A$ as
+Let $(\mathcal{G},X)$ be a pseudogroup of transformations. For a subset $\mathcal{R}$ of $\mathcal{G}$ and a subset $A$ of $X$, we define the $\mathcal{R}$-boundary of $A$ as
 
-$$\partial_{\mathcal{R}}A\,=\,\left\{\,x\in X\smallsetminus A\,\Bigg|\,\begin{aligned} &\text{there exists $\rho\in{\mathcal{R}}\cup{\mathcal{R}}^{-1}$ such that}\\
-&\qquad x\in\alpha(\rho)\quad\text{ and }\quad\rho(x)\in A\,\end{aligned}\right\}.$$
+$$
+\partial_{\mathcal{R}}A=
+\left\{
+\begin{array}{c|l}
+x\in X\setminus A & \text{there exists }\rho\in\mathcal{R}\cup\mathcal{R}^{-1}\text{ such that}\\
+& x\in\alpha(\rho)\quad\text{and}\quad\rho(x)\in A
+\end{array}
+\right\}.
+$$
 
-23\. Definition. The pseudogroup $({\mathcal{G}},X)$ satisfies the Følner condition if
+**23. Definition.** *The pseudogroup $(\mathcal{G},X)$ satisfies the Følner condition if*
 
-$$\begin{aligned}&\text{for any finite subset ${\mathcal{R}}$ of ${\mathcal{G}}$ and for any real number
-$\epsilon>0$}\\ &\text{there exists a finite non-empty subset $F=F({\mathcal{R}},\epsilon)$
-of $X$}\\ &\text{such that}\quad|\partial_{\mathcal{R}}F|\,<\,\epsilon|F|\end{aligned}$$
+$$
+\begin{aligned}
+&\text{for any finite subset }\mathcal{R}\text{ of }\mathcal{G}\text{ and for any real number }\epsilon>0\\
+&\text{there exists a finite non-empty subset }F=F(\mathcal{R},\epsilon)\text{ of }X\\
+&\text{such that }\lvert\partial_{\mathcal{R}}F\rvert<\epsilon\lvert F\rvert
+\end{aligned}
+$$
 
 where $|F|$ denotes the cardinality of the set $F$.
 
-24\. Ahlfors and Følner. Ideas underlying the Følner condition go back at least to Ahlfors. (Følner does not refer to this work.) Ahlfors defines an open Riemann surface $S$ to be regularly exhaustible if, for some appropriate metric $g$ in the conformal class defined by the complex structure of $S$, there exists a nested sequence $\Omega_{1}\subset\Omega_{2}\subset\ldots$ of domains with smooth boundaries such that $\bigcup_{n\geq 1}\Omega_{n}$ is the whole surface and such that
+**24. Ahlfors and Følner.** Ideas underlying the Følner condition go back at least to Ahlfors. (Følner does *not* refer to this work.) Ahlfors defines an open Riemann surface $S$ to be *regularly exhaustible* if, for some appropriate metric $g$ in the conformal class defined by the complex structure of $S$, there exists a nested sequence $\Omega_1\subset\Omega_2\subset\ldots$ of domains with smooth boundaries such that $\bigcup_{n\geq 1}\Omega_n$ is the whole surface and such that
 
-$$\lim_{n\to\infty}\frac{|\partial\Omega_{n}|_{g}}{|\Omega_{n}|_{g}}\,=\,0$$
+$$
+\lim_{n\to\infty}\frac{|\partial\Omega_n|_g}{|\Omega_n|_g}=0
+$$
 
-where $|\Omega|_{g}$ denotes the area of a domain $\Omega$ and where $|\partial\Omega|_{g}$ denotes the length of its boundary, both with respect to $g$. (A lemma of Ahlfors shows that this does not depend on the choice of $g$.) These sequences may be used to define averaging processes, as Ahlfors did first and as Følner did later.
+where $|\Omega|_g$ denotes the area of a domain $\Omega$ and where $|\partial\Omega|_g$ denotes the length of its boundary, both with respect to $g$. (A lemma of Ahlfors shows that this does not depend on the choice of $g$.) These sequences may be used to define averaging processes, as Ahlfors did first and as Følner did later.
 
 Using this notion, Ahlfors has developped a geometric approach to the Nevanlinna theory of distribution of values of meromorphic functions, known as Ahlfors theory of covering surfaces. In particular, he gave a generalization of the second main theorem of Nevanlinna on defect. (See Section 25 in Chapter III of [Ahl]; see also Chapter XIII in [Nev], Chapter 5 in [Hay], Theorem 6.5 on page 1223 of [Oss], [Sto] and [ZoK].)
 
 Amenability of coverings of Riemann surfaces can also be expressed in terms of Teichmüller spaces [McM2].
 
-25\. Theorem. A pseudogroup of transformations is amenable if and only if it satisfes the Følner condition.
+**25. Theorem.** *A pseudogroup of transformations is amenable if and only if it satisfes the Følner condition.*
 
-Følner’s original proof (for a group acting on itself by left multiplications) goes back to 1955 [Fol]. The proof has been simplified by Namioka [Nam] (who generalized Følner’s result to one-sided cancellative semigroups), and extended to group actions by Rosenblatt [Ros1]; the best place to read it is probably Section 2.1 of [Co1]. In case of a group $G$ acting by conjugation on $G\smallsetminus\{1\}$, the proof can also be found in [BeHa], and it applies verbatim to an action of $G$ on any set $X$. All these references use essentially techniques of functional analysis. (See also Wagon’s comment about the implication $(6)\Longrightarrow(1)$ in Theorem 10.11 of [Wag].)
-
+Følner’s original proof (for a group acting on itself by left multiplications) goes back to 1955 [Fol]. The proof has been simplified by Namioka [Nam] (who generalized Følner’s result to one-sided cancellative semigroups), and extended to group actions by Rosenblatt [Ros1]; the best place to read it is probably Section 2.1 of [Co1]. In case of a group $G$ acting by conjugation on $G\setminus\{1\}$, the proof can also be found in [BeHa], and it applies *verbatim* to an action of $G$ on any set $X$. All these references use essentially techniques of functional analysis. (See also Wagon’s comment about the implication $(6)\Longrightarrow(1)$ in Theorem 10.11 of [Wag].)  
 The proof below, in Items 26 and 36, uses completely different techniques.
 
-26\. Beginning of the proof of Theorem 25. We prove here the implication “Følner condition $\Rightarrow$ existence of an invariant mean”.
+**26. Beginning of the proof of Theorem 25.** We prove here the implication “Følner condition $\Longrightarrow$ existence of an invariant mean”.
 
-Let ${\mathcal{M}}(X)$ denote the set of all means on $X$, namely of all finitely additive probability measures on $X$ (see Conditions (fa) and (no) in Definition 4). Let $\ell^{\infty}(X)$ denote the Banach space of all bounded functions on $X$, with the norm of uniform convergence; it is standard[^2] that ${\mathcal{M}}(X)$ can be identified with a subset of the unit ball in the dual space of $\ell^{\infty}(X)$. It is also standard that the weak<sup>∗</sup>-topology makes ${\mathcal{M}}(X)$ into a compact space.
+Let $\mathcal{M}(X)$ denote the set of all means on $X$, namely of all finitely additive probability measures on $X$ (see Conditions (fa) and (no) in Definition 4). Let $\ell^\infty(X)$ denote the Banach space of all bounded functions on $X$, with the norm of uniform convergence; it is standard[^2] that $\mathcal{M}(X)$ can be identified with a subset of the unit ball in the dual space of $\ell^\infty(X)$. It is also standard that the weak$^*$-topology makes $\mathcal{M}(X)$ into a compact space.
 
 For each finite non-empty subset $F$ of $X$, we consider the mean
 
-$$\mu_{F}\colon\quad\left\{\begin{aligned} {\mathcal{P}}(X)\qquad&\longrightarrow\qquad\quad[0,1]\\
-A\quad\qquad&\longmapsto\qquad\frac{|A\cap F|}{|F|}\end{aligned}\right.$$
+$$
+\mu_F:\quad
+\left\{
+\begin{aligned}
+\mathcal{P}(X)&\longrightarrow [0,1]\\
+A&\longmapsto \frac{|A\cap F|}{|F|}
+\end{aligned}
+\right.
+$$
 
-in ${\mathcal{M}}(X)$. Consider also the set
+in $\mathcal{M}(X)$. Consider also the set
 
-$$\mathcal{N}\,=\,\left\{\hspace{5.69046pt}(\mathcal{R},\epsilon)\hspace{5.69046pt}|\mathcal{R}\subset\mathcal{G}\hspace{5.69046pt}\text{is finite, and}\hspace{5.69046pt}\epsilon\in\mathbf{R},\hspace{2.84544pt}\epsilon>0\right\}$$
+$$
+\mathcal{N}=\left\{(\mathcal{R},\epsilon)\mid \mathcal{R}\subset\mathcal{G}\text{ is finite, and }\epsilon\in\mathbf{R},\ \epsilon>0\right\}
+$$
 
 ordered by
 
-$$({\mathcal{R}},\epsilon)\,\leq\,({\mathcal{R}}^{\prime},\epsilon^{\prime})\qquad\text{if}\qquad{\mathcal{R}}\subset{\mathcal{R}}^{\prime}\quad\text{and}\quad\epsilon\geq\epsilon^{\prime}.$$
+$$
+(\mathcal{R},\epsilon)\leq(\mathcal{R}',\epsilon')\qquad\text{if}\qquad\mathcal{R}\subset\mathcal{R}'\quad\text{and}\quad\epsilon\geq\epsilon'.
+$$
 
 Notation being as in Definition 23 of the Følner condition (which is now assumed to hold),
 
-$$\begin{split}(*)&\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \left(\mu_{F({\mathcal{R}},\epsilon)}\right)_{({\mathcal{R}},\epsilon)\in{\mathcal{N}}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \end{split}$$
+$$
+(*)\qquad\bigl(\mu_{F(\mathcal{R},\epsilon)}\bigr)_{(\mathcal{R},\epsilon)\in\mathcal{N}}
+$$
 
-becomes a net. By compacity of ${\mathcal{M}}(X)$, this net has a cluster point, say $\mu$ (we use the terminology of [Kel, Chapter 2]). The proof consists in showing that $\mu$ is ${\mathcal{G}}$-invariant; in other words, given a subset $A$ of $X$ and a transformation $\gamma$ in ${\mathcal{G}}$ with $A\subset\alpha(\gamma)$, one has to show that $\mu\big(\gamma(A)\big)=\mu(A)$.
+becomes a net. By compacity of $\mathcal{M}(X)$, this net has a cluster point, say $\mu$ (we use the terminology of [Kel, Chapter 2]). The proof consists in showing that $\mu$ is $\mathcal{G}$-invariant; in other words, given a subset $A$ of $X$ and a transformation $\gamma$ in $\mathcal{G}$ with $A\subset\alpha(\gamma)$, one has to show that $\mu(\gamma(A))=\mu(A)$.
 
-We choose a number $\delta>0$. As $\mu$ is a cluster point of the family $(*)$, there exists $({\mathcal{R}},\epsilon)\in{\mathcal{N}}$ such that
+We choose a number $\delta>0$. As $\mu$ is a cluster point of the family $(*)$, there exists $(\mathcal{R},\epsilon)\in\mathcal{N}$ such that
 
-$$\begin{aligned}(i)&({\mathcal{R}},\epsilon)\,\geq\,(\{\gamma\},\delta),\quad i.e.,\quad{\mathcal{R}}\ni\gamma\quad\text{and}\quad\epsilon\leq\delta,\\ (ii)&|\mu_{F({\mathcal{R}},\epsilon)}(A)-\mu(A)|\,\leq\,\delta,\\ (iii)&\big|\mu_{F({\mathcal{R}},\epsilon)}\big(\gamma(A)\big)-\mu\big(\gamma(A)\big)\big|\,\leq\,\delta.\end{aligned}$$
+$$
+\begin{aligned}
+(i)\quad&(\mathcal{R},\epsilon)\geq(\{\gamma\},\delta),\quad\textit{i.e.,}\quad\mathcal{R}\ni\gamma\quad\text{and}\quad\epsilon\leq\delta,\\
+(ii)\quad&\left|\mu_{F(\mathcal{R},\epsilon)}(A)-\mu(A)\right|\leq\delta,\\
+(iii)\quad&\left|\mu_{F(\mathcal{R},\epsilon)}(\gamma(A))-\mu(\gamma(A))\right|\leq\delta.
+\end{aligned}
+$$
 
-From now on, we write $F$ instead of $F({\mathcal{R}},\epsilon)$. Define
+From now on, we write $F$ instead of $F(\mathcal{R},\epsilon)$. Define
 
-$$\begin{aligned}A_{i,i}&=\,\left\{\,a\in A\,|\,a\in F\quad\text{and}\quad\gamma(a)\in F\,\right\}=A\cap F\cap\gamma^{-1}(F),\\ A_{i,o}&=\,\left\{\,a\in A\,|\,a\in F\quad\text{and}\quad\gamma(a)\in\partial_{{\mathcal{R}}}F\,\right\}=A\cap F\cap\gamma^{-1}(X\smallsetminus F),\\ A_{o,i}&=\,\left\{\,a\in A\,|\,a\in\partial_{{\mathcal{R}}}F\quad\text{and}\quad\gamma(a)\in F\,\right\}=A\cap(X\smallsetminus F)\cap\gamma^{-1}(F),\\ A_{o,o}&=\,\left\{\,a\in A\,|\,a\notin F\quad\text{and}\quad\gamma(a)\notin F\,\right\}=A\cap(X\smallsetminus F)\cap\gamma^{-1}(X\smallsetminus F)\end{aligned}$$
+$$
+\begin{aligned}
+A_{i,i}&=\left\{a\in A\mid a\in F\quad\text{and}\quad\gamma(a)\in F\right\}=A\cap F\cap\gamma^{-1}(F),\\
+A_{i,o}&=\left\{a\in A\mid a\in F\quad\text{and}\quad\gamma(a)\in\partial_{\mathcal{R}}F\right\}=A\cap F\cap\gamma^{-1}(X\smallsetminus F),\\
+A_{o,i}&=\left\{a\in A\mid a\in\partial_{\mathcal{R}}F\quad\text{and}\quad\gamma(a)\in F\right\}=A\cap(X\smallsetminus F)\cap\gamma^{-1}(F),\\
+A_{o,o}&=\left\{a\in A\mid a\notin F\quad\text{and}\quad\gamma(a)\notin F\right\}=A\cap(X\smallsetminus F)\cap\gamma^{-1}(X\smallsetminus F)
+\end{aligned}
+$$
 
-(think of “inside”  for “$i$”  and of “outside”  for “$o$”). Observe that $A=A_{i,i}\sqcup A_{i,o}\sqcup A_{o,i}\sqcup A_{o,o}$, with the first three sets being finite. Observe also that
+[^2]: See footnote 37 in [NeuJ], where von Neumann refers in turn to Lebesgue’s “Leçons sur l’intégration” (1905).
 
-$$\begin{aligned}(iv)&A\cap F\,=\,A_{i,i}\sqcup A_{i,o}\qquad\text{so that}\qquad|A\cap F|\,=\,|A_{i,i}|+|A_{i,o}|\\ (v)&\gamma\quad\text{induces a bijection}\quad A_{i,i}\sqcup A_{o,i}\to\gamma(A)\cap F\\ &\text{so that}\qquad|\gamma(A)\cap F|\,=\,|A_{i,i}|+|A_{o,i}|\\ (vi)&\partial_{\mathcal{R}}F\,\supset\,\partial_{\{\gamma,\gamma^{-1}\}}F\,\supset\,\gamma(A_{i,o})\cup A_{o,i}\\ &\text{so that}\qquad|A_{i,o}|+|A_{o,i}|\,\leq\,2|\partial_{\mathcal{R}}F|\,\leq\,2\epsilon|F|.\end{aligned}$$
+(think of “inside” for “$i$” and of “outside” for “$o$”). Observe that $A=A_{i,i}\sqcup A_{i,o}\sqcup A_{o,i}\sqcup A_{o,o}$, with the first three sets being finite. Observe also that
+
+$$
+\begin{aligned}
+(iv)\quad & A\cap F=A_{i,i}\sqcup A_{i,o}
+\qquad\text{so that}\qquad |A\cap F|=|A_{i,i}|+|A_{i,o}|\\
+(v)\quad & \gamma\ \text{induces a bijection}\quad A_{i,i}\sqcup A_{o,i}\to\gamma(A)\cap F\\
+& \text{so that}\qquad |\gamma(A)\cap F|=|A_{i,i}|+|A_{o,i}|\\
+(vi)\quad & \partial_{\mathcal{R}}F\supset\partial_{\{\gamma,\gamma^{-1}\}}F\supset\gamma(A_{i,o})\cup A_{o,i}\\
+& \text{so that}\qquad |A_{i,o}|+|A_{o,i}|\leq2|\partial_{\mathcal{R}}F|\leq2\epsilon|F|.
+\end{aligned}
+$$
 
 It follows from $(iv)$ to $(vi)$ that
 
-$$(vii)\qquad\big||\gamma(A)\cap F|-|A\cap F|\big|\,\leq\,2\epsilon|F|.$$
+$$(vii)\qquad \big||\gamma(A)\cap F|-|A\cap F|\big|\leq2\epsilon|F|.$$
 
-Using the definition of the mean $\mu_{F}$ and the conclusion of the Følner condition, one may rewrite $(vii)$ as
+Using the definition of the mean $\mu_F$ and the conclusion of the Følner condition, one may rewrite $(vii)$ as
 
-$$(viii)\qquad\big|\mu_{F}\big(\gamma(A)\big)-\mu_{F}(A)\big|\,\leq\,2\epsilon$$
+$$(viii)\qquad \big|\mu_F\big(\gamma(A)\big)-\mu_F(A)\big|\leq2\epsilon$$
 
 so that one obtains finally
 
-$$\big|\mu\big(\gamma(A)\big)-\mu(A)\big|\,\leq\,2\delta+2\epsilon\,\leq\,4\delta$$
+$$
+\big|\mu\big(\gamma(A)\big)-\mu(A)\big|\leq2\delta+2\epsilon\leq4\delta
+$$
 
-using $(ii)$, $(iii)$ and $(viii)$. As the choice of $\delta$ is arbitrary, this ends the proof of one implication of Theorem 25. ∎
+using $(ii)$, $(iii)$ and $(viii)$. As the choice of $\delta$ is arbitrary, this ends the proof of one implication of Theorem 25. \hfill$\square$
 
-27\. Remark. In case of a locally finite graph $X$ with finitely many orbits of vertices under the full automorphism group (for example in case of a Cayley graph), Følner condition is equivalent to the existence of a nested sequence $F_{1}\subset F_{2}\subset\ldots$ of finite subsets of the vertex set $X^{0}$ such that $\cup_{n\geq 1}F_{n}=X^{0}$ and $\lim_{n\to\infty}|\partial F_{n}|/|F_{n}|=0;$ see our Section III.2 for amenable graphs and for the notation $\partial F_{n}$, and Theorem 4.39 in [Soa] for the equivalence.
+**27. Remark.** In case of a locally finite graph $X$ with finitely many orbits of vertices under the full automorphism group (for example in case of a Cayley graph), Følner condition is equivalent to the existence of a nested sequence $F_1\subset F_2\subset\ldots$ of finite subsets of the vertex set $X^0$ such that $\cup_{n\geq1}F_n=X^0$ and $\lim_{n\to\infty}|\partial F_n|/|F_n|=0$; see our Section III.2 for amenable graphs and for the notation $\partial F_n$, and Theorem 4.39 in [Soa] for the equivalence.
 
-In the case of a group $G$ acting on a set $X$, the Følner condition is most often expressed in a way involving the symmetric difference between a finite subset $F$ of $X$ and its image $gF$ by some $g\in G;$ for the equivalence of this with the analogue of our Definition 23, see Proposition 4.3 in [Ros1].
+In the case of a group $G$ acting on a set $X$, the Følner condition is most often expressed in a way involving the symmetric difference between a finite subset $F$ of $X$ and its image $gF$ by some $g\in G$; for the equivalence of this with the analogue of our Definition 23, see Proposition 4.3 in [Ros1].
 
 For groups, Følner condition implies the existence of Følner sets with extra tiling properties, and this is useful for showing extensions to amenable groups of the Rohlin theorem from ergodic theory [OrWe].
 
 ## III. Amenability and paradoxical decompositions for metric spaces
 
-## III.1. Gromov condition and doubling condition
+### III.1. Gromov condition and doubling condition
 
-Let $X$ be a metric space and let $d$ denote the distance on $X$.
+Let $X$ be a metric space and let $d$ denote the distance on $X.
 
-For $S,T\subset X$, a mapping $\phi\colon S\to T$ (not necessarily a bijection) is a bounded perturbation of the identity if $\sup_{x\in S}d(\phi(x),x)<\infty$. We will denote by
+For $S,T\subset X$, a mapping $\phi\colon S\to T$ *(not necessarily a bijection)* is a *bounded perturbation* of the identity if $\sup_{x\in S}d(\phi(x),x)<\infty$. We will denote by
 
-$${\mathcal{B}}(X)$$
+$$
+\mathcal{B}(X)
+$$
 
 the collection of all these maps. (This would be an example of a “pseudo-semigroup”, but we will not use this term again below.)
 
-As in Example 2.(iii), we denote by ${\mathcal{W}}(X)$ the pseudogroup of all bijections, between subsets of $X$, which are bounded perturbations of the identity.
+As in Example 2.(iii), we denote by $\mathcal{W}(X)$ the pseudogroup of all bijections, between subsets of $X$, which are bounded perturbations of the identity.
 
 For a subset $A$ of $X$ and a real number $k>0$, we denote by
 
-$${\mathcal{N}}_{k}(A)\,=\,\{\,x\in X\,|\,d(x,A)\leq k\,\}$$
+$$
+\mathcal{N}_k(A)=\{x\in X\mid d(x,A)\leq k\}
+$$
 
 the $k$-neighbourhood of $A$ in $X$.
 
-Recall that a metric space is *locally finite*[^3] if its subsets of finite diameter are finite.
+Recall that a metric space is *locally finite*$^{3}$ if its subsets of finite diameter are finite.
 
-28\. Definitions. A locally finite metric space $X$ is said to be amenable \[respectively paradoxical\] if the pseudogroup ${\mathcal{W}}(X)$ is amenable \[resp. paradoxical\].
+**28. Definitions.** A locally finite metric space $X$ is said to be *amenable* [respectively *paradoxical*] if the pseudogroup $\mathcal{W}(X)$ is amenable [resp. paradoxical].
 
-Caution. This definition is not convenient for non-locally finite metric spaces, because the pseudogroup ${\mathcal{W}}(\mathbf{R})$ is paradoxical. Indeed, the bijections
+*Caution.* This definition is not convenient for non-locally finite metric spaces, because the pseudogroup $\mathcal{W}(\mathbf{R})$ is paradoxical. Indeed, the bijections
 
-$$\gamma_{even}\,\colon\,\bigcup_{n\in\mathbf{Z}}[2n,2n+1[\,\longrightarrow\,\mathbf{R}\qquad\text{and}\qquad\gamma_{odd}\,\colon\,\bigcup_{n\in\mathbf{Z}}[2n+1,2n+2[\,\longrightarrow\,\mathbf{R}$$
+$$
+\gamma_{even}\colon\bigcup_{n\in\mathbf{Z}}[2n,2n+1[\longrightarrow\mathbf{R}
+\qquad\text{and}\qquad
+\gamma_{odd}\colon\bigcup_{n\in\mathbf{Z}}[2n+1,2n+2[\longrightarrow\mathbf{R}
+$$
 
-defined by $\gamma_{even}|_{[2n,2n+1[}(t)=2t-(2n+1/2)$ and $\gamma_{odd}|_{[2n+1,2n+2[}(t)=2t-(2n+3/2)$, are in ${\mathcal{W}}(\mathbf{R})$ and define a paradoxical decomposition of $\mathbf{R}$.
+defined by $\gamma_{even}|_{[2n,2n+1[}(t)=2t-(2n+1/2)$ and $\gamma_{odd}|_{[2n+1,2n+2[}(t)=2t-(2n+3/2)$, are in $\mathcal{W}(\mathbf{R})$ and define a paradoxical decomposition of $\mathbf{R}$.
 
-A notion of amenability for some non-locally finite metric spaces is suggested in Remark 42.
+A notion of amenability for *some* non-locally finite metric spaces is suggested in Remark 42.
 
-29\. Definition. A locally finite metric space $X$ is said to satisfy the Gromov condition if there exists a mapping $\phi\colon X\to X$ in ${\mathcal{B}}(X)$ such that
+**29. Definition.** A locally finite metric space $X$ is said to satisfy the *Gromov condition* if there exists a mapping $\phi\colon X\to X$ in $\mathcal{B}(X)$ such that
 
-$$\big|\phi^{-1}(x)\big|\geq 2$$
+$$
+\big|\phi^{-1}(x)\big|\geq 2
+$$
 
-for all $x\in X$.
+for all $x\in X.
 
-This terminology refers in particular to the “lemme 6.17”  in [GrLP], introduced there as “le meilleur moyen de montrer qu’un groupe est non-moyennable”; see also Item 0.5$.C^{\prime\prime}_{1}$ in [Gro3].
+This terminology refers in particular to the “lemme 6.17” in [GrLP], introduced there as “le meilleur moyen de montrer qu’un groupe est non-moyennable”; see also Item 0.5.$C^{\prime\prime}_{1}$ in [Gro3].
 
-30\. Definition. The locally finite metric space $X$ satisfies the doubling condition if there exists a constant $K>0$ such that
+**30. Definition.** The locally finite metric space $X$ satisfies the *doubling condition* if there exists a constant $K>0$ such that
 
-$$\big|{\mathcal{N}}_{K}(F)\big|\,\geq\,2|F|$$
+$$
+\big|\mathcal{N}_K(F)\big|\geq 2|F|
+$$
 
 for any non-empty finite subset $F$ of $X$.
 
 It is of course equivalent to ask that there exists a constant $k>0$ and a number $\epsilon>0$ such that
 
-$$\big|{\mathcal{N}}_{k}(F)\big|\,\geq\,(1+\epsilon)|F|$$
+$$
+\big|\mathcal{N}_k(F)\big|\geq(1+\epsilon)|F|
+$$
 
-for any non-empty finite subset $F$ of $X;$ indeed, this implies $|{\mathcal{N}}_{K}(F)|\geq 2|F|$ for any non-empty finite subset $F$ of $X$, with $K=nk$ and $n$ an integer such that $(1+\epsilon)^{n}\geq 2$.
+for any non-empty finite subset $F$ of $X$; indeed, this implies $\big|\mathcal{N}_K(F)\big|\geq 2|F|$ for any non-empty finite subset $F$ of $X$, with $K=nk$ and $n$ an integer such that $(1+\epsilon)^n\geq 2$.
 
-31\. Bipartite graphs and matchings. Let $B=Bip(Y,Z;E)$ be a bipartite graph with two classes $Y,Z$ of vertices and with edge set $E;$ by definition of “bipartite”, any edge $e\in E$ is incident with one vertex in $Y$ and one vertex in $Z;$ we consider here simple graphs, namely graphs without loops and without multiple edges. Recall that, for integers $k,l\geq 1$, a perfect $(k,l)$-matching of $B$ is a subset $M$ of $E$ such that any $y\in Y$ \[respectively any $z\in Z$\] is incident to exactly $k$ edges in $M$ \[resp. $l$ edges in $M$\].
+$^{3}$The terminology “discrete” of the 1999 published version is not appropriate. More on this in Chapter VI.
 
-For a set $F$ of vertices of $B$, we denote by $\partial_{E}F$ the set of vertices in $B$ which are not in $F$, and are connected to some vertex of $F$ by some $e\in E$.
+31. Bipartite graphs and matchings. Let $B=Bip(Y,Z;E)$ be a bipartite graph with two classes $Y,Z$ of vertices and with edge set $E$; by definition of “bipartite”, any edge $e\in E$ is incident with one vertex in $Y$ and one vertex in $Z$; we consider here simple graphs, namely graphs without loops and without multiple edges. Recall that, for integers $k,l\geq 1$, a perfect $(k,l)$-matching of $B$ is a subset $M$ of $E$ such that any $y\in Y$ [respectively any $z\in Z$] is incident to exactly $k$ edges in $M$ [resp. $l$ edges in $M$].
 
-Let again $X$ be a metric space, as earlier in the present section. With two subsets $S,T\subset X$ and a real number $K\geq 0$, one associates the bipartite graph $B_{K}(S,T)$ with vertex classes $S$ and $T$, and with an edge connecting $x\in S$ and $y\in T$ whenever $d(x,y)\leq K$; note that, by definition, $S$ and $T$ are disjoint in the vertex set of $B_{K}(S,T)$, even if they need not be as subsets of $X$. Observe that $X$ is locally finite if and only if $B_{K}(X,X)$ is locally finite for all $K\geq 0$.
+For a set $F$ of vertices of $B$, we denote by $\partial_E F$ the set of vertices in $B$ which are not in $F$, and are connected to some vertex of $F$ by some $e\in E$.
 
-32\. Theorem. For a locally finite metric space $X$, the following conditions are equivalent (with ${\mathcal{B}}(X)$ as before Definition 28).
+Let again $X$ be a metric space, as earlier in the present section. With two subsets $S,T\subset X$ and a real number $K\geq 0$, one associates the bipartite graph $B_K(S,T)$ with vertex classes $S$ and $T$, and with an edge connecting $x\in S$ and $y\in T$ whenever $d(x,y)\leq K$; note that, by definition, $S$ and $T$ are disjoint in the vertex set of $B_K(S,T)$, even if they need not be as subsets of $X$. Observe that $X$ is locally finite if and only if $B_K(X,X)$ is locally finite for all $K\geq 0$.
+
+32. Theorem. For a locally finite metric space $X$, the following conditions are equivalent (with $\mathcal{B}(X)$ as before Definition 28).
 
 $(i)$ The space $X$ is paradoxical.
 
-$(ii)$ There exists a mapping $\phi\colon X\to X$ in ${\mathcal{B}}(X)$ such that $\big|\phi^{-1}(x)\big|=2$ for all $x\in X$.
+$(ii)$ There exists a mapping $\phi\colon X\to X$ in $\mathcal{B}(X)$ such that $\big|\phi^{-1}(x)\big|=2$ for all $x\in X$.
 
-$(iii)$ There exists a mapping $\phi\colon X\to X$ in ${\mathcal{B}}(X)$ such that $\big|\phi^{-1}(x)\big|\geq 2$ for all $x\in X$ (namely $X$ satisfies the Gromov condition).
+$(iii)$ There exists a mapping $\phi\colon X\to X$ in $\mathcal{B}(X)$ such that $\big|\phi^{-1}(x)\big|\geq 2$ for all $x\in X$ (namely $X$ satisfies the Gromov condition).
 
 $(iv)$ The space $X$ satisfies the doubling condition.
 
-$(v)$ There exists a real number $K>0$ for which the bipartite graph $B_{K}(X,X)$ has a perfect $(2,1)$-matching.
+$(v)$ There exists a real number $K>0$ for which the bipartite graph $B_K(X,X)$ has a perfect $(2,1)$-matching.
 
-$(vi)$ The pseudogroup ${\mathcal{W}}(X)$ does not satisfy the Følner condition.
+$(vi)$ The pseudogroup $\mathcal{W}(X)$ does not satisfy the Følner condition.
 
-33\. Observations. As there are amenable groups of exponential growth, for example finitely generated solvable groups which are not virtually nilpotent, Conditions $(ii)$ and $(iii)$ are not connected to growth, as suggested in [DeSS], but indeed to amenability, as already observed in our Introduction.
+33. Observations. As there are amenable groups of exponential growth, for example finitely generated solvable groups which are not virtually nilpotent, Conditions $(ii)$ and $(iii)$ are not connected to growth, as suggested in [DeSS], but indeed to amenability, as already observed in our Introduction.
 
 For a recent survey on growth and related matters, see [GriH].
 
 Some of the implications of Theorem 32 may be made more precise. See for example Proposition 54 below.
 
-34\. Proof of Theorem 32.
+34. Proof of Theorem 32.
 
-$(i)\Longleftrightarrow(ii)$. If $X$ is paradoxical, there exists a partition $X=X_{1}\sqcup X_{2}$ and two bijections $\gamma_{j}\colon X_{j}\to X$ in ${\mathcal{W}}(X)$. The mapping $\phi\colon X\to X$ defined by $\phi(x)=\gamma_{j}(x)$ for $x\in X_{j}\,(j=1,2)$ satisfies $(ii)$.
+$(i)\Longleftrightarrow(ii)$. If $X$ is paradoxical, there exists a partition $X=X_1\sqcup X_2$ and two bijections $\gamma_j\colon X_j\to X$ in $\mathcal{W}(X)$. The mapping $\phi\colon X\to X$ defined by $\phi(x)=\gamma_j(x)$ for $x\in X_j$ $(j=1,2)$ satisfies $(ii)$.
 
-Conversely, given a mapping $\phi\colon X\to X$ as in $(ii)$, one uses the axiom of choice to order the two points of $\phi^{-1}(x)$ for each $x\in X$, say as $\phi^{-1}(x)=\left(\gamma_{1}^{-1}(x),\gamma_{2}^{-1}(x)\right)$. This provides a paradoxical decomposition involving the mappings $\gamma_{1}$ and $\gamma_{2}$.
+Conversely, given a mapping $\phi\colon X\to X$ as in $(ii)$, one uses the axiom of choice to order the two points of $\phi^{-1}(x)$ for each $x\in X$, say as $\phi^{-1}(x)=(\gamma_1^{-1}(x),\gamma_2^{-1}(x))$. This provides a paradoxical decomposition involving the mappings $\gamma_1$ and $\gamma_2$.
 
 The implications $(ii)\Longrightarrow(iii)\Longrightarrow(iv)$ are straightforward. Condition $(v)$ is nothing but a rephrasing of Condition $(ii)$.
 
-$(vi)\Longrightarrow(iv)$. If ${\mathcal{W}}(X)$ does not satisfy the Følner condition, there exists $\epsilon>0$ and a non-empty finite subset ${\mathcal{R}}$ of ${\mathcal{W}}(X)$ such that, for any non-empty finite subset $F$ of $X$, one has $|F\cup\partial_{\mathcal{R}}F|\geq(1+\epsilon)|F|$. Setting
+$(vi)\Longrightarrow(iv)$. If $\mathcal{W}(X)$ does not satisfy the Følner condition, there exists $\epsilon>0$ and a non-empty finite subset $\mathcal{R}$ of $\mathcal{W}(X)$ such that, for any non-empty finite subset $F$ of $X$, one has $|F\cup\partial_{\mathcal{R}}F|\geq(1+\epsilon)|F|$. Setting
 
-$$C\,=\,\max_{\rho\in{\mathcal{R}}\cup{\mathcal{R}}^{-1}}\sup_{x\in\alpha(\rho)}d(\rho(x),x)$$
+$$
+C=\max_{\rho\in\mathcal{R}\cup\mathcal{R}^{-1}}\sup_{x\in\alpha(\rho)}d(\rho(x),x)
+$$
 
 (see Definition 1 for the notation $\alpha(\rho)$), one has a fortiori
 
-$$\big|{\mathcal{N}}_{C}(F)\big|\,\geq\,(1+\epsilon)|F|$$
+$$
+\big|\mathcal{N}_{C}(F)\big|\geq(1+\epsilon)|F|
+$$
 
 for any non-empty finite subset $F$ of $X$.
 
-$(i)\Longrightarrow(vi)$. The contraposition $\text{not}(vi)\Longrightarrow\text{not}(i)$ may be checked as follows: if the pseudogroup ${\mathcal{W}}(X)$ satisfies the Følner condition, it is amenable by Proof 26, so that ${\mathcal{W}}(X)$ is not paradoxical by the straightforward part of the Tarski alternative (Remark 6.(i)).
+$(i)\Longrightarrow(vi)$. The contraposition $\text{not}(vi)\Longrightarrow\text{not}(i)$ may be checked as follows: if the pseudogroup $\mathcal{W}(X)$ satisfies the Følner condition, it is amenable by Proof 26, so that $\mathcal{W}(X)$ is not paradoxical by the straightforward part of the Tarski alternative (Remark 6.(i)).
 
 We have now shown all but the right lowest $\Rightarrow$ in the following diagram:
 
-$$\begin{array}[]{*{20}c}&&&&(v)&&&&(vi)&&\\
+$$
+\begin{array}{ccccccccccc}
+&&&&(v)&&&(vi)&&\\
 &&&&&&&&&&\\
-&&&&\Updownarrow&&&&\Downarrow&&\\
+&&&&\Updownarrow&&&\Downarrow&&\\
 &&&&&&&&&&\\
-(vi)&\Leftarrow&(i)&\Leftrightarrow&(ii)&\Rightarrow&(iii)&\Rightarrow&(iv)&\Rightarrow&(v)\end{array}$$
+(vi)&\Leftarrow&(i)&\Leftrightarrow&(ii)&\Rightarrow&(iii)&\Rightarrow&(iv)&\Rightarrow&(v)
+\end{array}
+$$
 
-For the last implication $(iv)\Longrightarrow(v)$, we follow [DeSS] and call upon a form of the Hall-Rado Theorem. More precisely, with the notation of Theorem 35 below and with $k=K$, $(iv)$ implies that $\big|\partial_{E}F\big|\geq 2|F|$ for any subset $F$ of $Y$ or of $Z$, so that $(v)$ follows. ∎
+For the last implication $(iv)\Longrightarrow(v)$, we follow [DeSS] and call upon a form of the Hall-Rado Theorem. More precisely, with the notation of Theorem 35 below and with $k=K$, $(iv)$ implies that $\big|\partial_EF\big|\geq2|F|$ for any subset $F$ of $Y$ or of $Z$, so that $(v)$ follows. $\square$
 
-All what we will need about the Hall-Rado theorem can be found in [Mir] but, as a first background, we recommend also the discussion in Section III.3 of [Bol]. (Recall that “Hall”   refers to Philip Hall.)
+All what we will need about the Hall-Rado theorem can be found in [Mir] but, as a first background, we recommend also the discussion in Section III.3 of [Bol]. (Recall that “Hall” refers to Philip Hall.)
 
-35 Theorem (Hall-Rado). Let $B=Bip(Y,Z;E)$ be a locally finite bipartite graph and let $k\geq 1$ be an integer. Assume that one has
+35 Theorem (Hall-Rado). Let $B=Bip(Y,Z;E)$ be a locally finite bipartite graph and let $k\geq1$ be an integer. Assume that one has
 
-$$\begin{aligned}&\big|\partial_{E}F\big|\,\geq\,k|F|\qquad\text{for all finite subsets $F$ of $Y$}\\ &\big|\partial_{E}F\big|\,\geq\,\phantom{k}|F|\qquad\text{for all finite subsets $F$ of $Z$.}\end{aligned}$$
+$$
+\begin{aligned}
+\big|\partial_EF\big|&\geq k|F|\qquad\text{for all finite subsets }F\text{ of }Y\\
+\big|\partial_EF\big|&\geq\phantom{k}|F|\qquad\text{for all finite subsets }F\text{ of }Z.
+\end{aligned}
+$$
 
 Then there exists a perfect $(k,1)$-matching of $B$.
 
-On the proof. Consider the bipartite graph $B_{k}=B\left(\sqcup_{1\leq j\leq k}Y_{j},Z;E_{k}\right)$ where $\sqcup_{1\leq j\leq k}Y_{j}$ denotes a disjoint union of $k$ copies of $Y$, and where, for each edge $e\in E$ with ends $y\in Y$ and $z\in Z$, there is one edge $e_{j}\in E_{k}$ with ends the vertex $y_{j}\in Y_{j}$ corresponding to $y$ and the vertex $z$, this for each $j\in\{1\ldots k\}$.
+On the proof. Consider the bipartite graph $B_k=B\left(\sqcup_{1\leq j\leq k}Y_j,Z;E_k\right)$ where $\sqcup_{1\leq j\leq k}Y_j$ denotes a disjoint union of $k$ copies of $Y$, and where, for each edge $e\in E$ with ends $y\in Y$ and $z\in Z$, there is one edge $e_j\in E_k$ with ends the vertex $y_j\in Y_j$ corresponding to $y$ and the vertex $z$, this for each $j\in\{1\ldots k\}$.
 
 One the one hand, the hypothesis implies that
 
-$$\big|\partial_{E_{k}}F\big|\,\geq\,|F|$$
+$$
+\big|\partial_{E_k}F\big|\geq|F|
+$$
 
-for all finite subset $F$ of $\sqcup_{1\leq j\leq k}Y_{j}$ or of $Z$. On the other hand, there exists a perfect $(k,1)$-matching of $B$ if and only if there exists a perfect $(1,1)$-matching of $B_{k}$. It follows that one may assume $k=1$ without loss of generality.
+for all finite subset $F$ of $\bigsqcup_{1\leq j\leq k}Y_j$ or of $Z$. On the other hand, there exists a perfect $(k,1)$-matching of $B$ if and only if there exists a perfect $(1,1)$-matching of $B_k$. It follows that one may assume $k=1$ without loss of generality.
 
-By the most usual form of the Hall-Rado theorem, there are subsets $M_{Y},M_{Z}$ of $E$ such that the edges in $M_{Y}$ \[respectively in $M_{Z}$\] are pairwise disjoint, and such that each $y\in Y$ \[resp. each $z\in Z$\] is incident with exactly one edge in $M_{Y}$ \[resp. in $M_{Z}$\]; see, e.g., Theorem 4.2.1 in [Mir]. Thus $M_{Y}\cup M_{Z}$ define a spanning subgraph of $B$ whose connected components are either edges, or simple polygons with a number of edges which is even and at least $4$, or infinite lines. (This argument is standard: see e.g. the middle of page 317 in [Nas].)
+By the most usual form of the Hall-Rado theorem, there are subsets $M_Y,M_Z$ of $E$ such that the edges in $M_Y$ [respectively in $M_Z$] are pairwise disjoint, and such that each $y\in Y$ [resp. each $z\in Z$] is incident with exactly one edge in $M_Y$ [resp. in $M_Z$]; see, e.g., Theorem 4.2.1 in [Mir]. Thus $M_Y\cup M_Z$ define a spanning subgraph of $B$ whose connected components are either edges, or simple polygons with a number of edges which is even and at least 4, or infinite lines. (This argument is standard: see e.g. the middle of page 317 in [Nas].)
 
-One may color the edges of the latter subgraph in black and white such that each vertex of $B$ is incident to exactly one black edge. The set of black edges thus obtained is a perfect $(1,1)$-matching of $B$. ∎
+One may color the edges of the latter subgraph in black and white such that each vertex of $B$ is incident to exactly one black edge. The set of black edges thus obtained is a perfect $(1,1)$-matching of $B$. $\square$
 
 If $k=1$, observe that the condition of the Theorem is also necessary for the existence of a perfect $(1,1)$-matching. If $k\geq 2$, it is not so (consider a complete bipartite graph with $|Y|=1$ and $|Z|=k$), despite the statement following Definition 6 of [DeSS].
 
-36\. End of proof of Theorem 25. We show here the implication “existence of an invariant mean $\Rightarrow$ Følner condition”, or rather its contraposition: we assume that $({\mathcal{G}},X)$ does not satisfy the Følner condition, and we have to prove that $X$ has no ${\mathcal{G}}$-invariant mean.
+**36. End of proof of Theorem 25.** We show here the implication “existence of an invariant mean $\Rightarrow$ Følner condition”, or rather its contraposition: we assume that $({\mathcal G},X)$ does not satisfy the Følner condition, and we have to prove that $X$ has no ${\mathcal G}$-invariant mean.
 
-First case: $X$ is a metric space and ${\mathcal{G}}$ is the pseudogroup ${\mathcal{W}}(X)$. Implication $(vi)\Longrightarrow(i)$ of Theorem 32 shows that $X$ is paradoxical, hence that $X$ is not amenable. The proof of Theorem 25 is complete in this case.
+*First case:* $X$ is a metric space and ${\mathcal G}$ is the pseudogroup ${\mathcal W}(X)$. Implication $(vi)\Longrightarrow(i)$ of Theorem 32 shows that $X$ is paradoxical, hence that $X$ is not amenable. The proof of Theorem 25 is complete in this case.
 
-General case. If $({\mathcal{G}},X)$ does not satisfy the Følner condition, there exists a number $\epsilon>0$ and a non-empty finite subset ${\mathcal{R}}$ of ${\mathcal{G}}$ such that
+*General case.* If $({\mathcal G},X)$ does not satisfy the Følner condition, there exists a number $\epsilon>0$ and a non-empty finite subset ${\mathcal R}$ of ${\mathcal G}$ such that
 
-$$|\partial_{\mathcal{R}}F|\,>\,\epsilon|F|$$
+$$
+|\partial_{\mathcal R}F|>\epsilon|F|
+$$
 
-for any non-empty finite subset $F$ of $X$. Define a metric $d_{\mathcal{R}}$ on $X$ by
+for any non-empty finite subset $F$ of $X$. Define a metric $d_{\mathcal R}$ on $X$ by
 
-$$d_{\mathcal{R}}(x,y)\,=\,\min\left\{\,n\in\mathbf{N}\,\Bigg|\begin{aligned} &\text{there exists}\quad\rho_{1},\ldots,\rho_{n}\in{\mathcal{R}}\cup{\mathcal{R}}^{-1}\quad\text{such that}\\
-&\rho_{n}\Big(\rho_{n-1}\big(\ldots\rho_{1}(x)\ldots\big)\Big)\,\text{is defined and is equal to}\,y\end{aligned}\,\right\}$$
+$$
+d_{\mathcal R}(x,y)=\min\left\{n\in\mathbf{N}\,\Bigg|\begin{aligned}
+&\text{there exists}\quad\rho_1,\ldots,\rho_n\in{\mathcal R}\cup{\mathcal R}^{-1}\quad\text{such that}\\
+&\rho_n\big(\rho_{n-1}(\ldots\rho_1(x)\ldots)\big)\text{ is defined and is equal to }y
+\end{aligned}\right\}
+$$
 
-with the understanding that $d_{\mathcal{R}}(x,y)=\infty$ if there exists no such $n$. One has a posteriori
+with the understanding that $d_{\mathcal R}(x,y)=\infty$ if there exists no such $n$. One has a posteriori
 
-$$|{\mathcal{N}}_{1}(F)|\,\geq\,(1+\epsilon)|F|$$
+$$
+|{\mathcal N}_1(F)|\geq(1+\epsilon)|F|
+$$
 
-for any non-empty finite subset $F$ of $X$, where the neighborhood ${\mathcal{N}}_{1}(F)$ refers to the metric $d_{\mathcal{R}}$ (for the definition of ${\mathcal{N}}_{1}$, see before Definition 28). Hence the pseudogroup ${\mathcal{W}}(X,d_{\mathcal{R}})$ is not amenable by the previous case. As ${\mathcal{W}}(X,d_{\mathcal{R}})\subset{\mathcal{G}}$, the pseudogroup ${\mathcal{G}}$ itself is not amenable either. ∎
+for any non-empty finite subset $F$ of $X$, where the neighborhood ${\mathcal N}_1(F)$ refers to the metric $d_{\mathcal R}$ (for the definition of ${\mathcal N}_1$, see before Definition 28). Hence the pseudogroup ${\mathcal W}(X,d_{\mathcal R})$ is not amenable by the previous case. As ${\mathcal W}(X,d_{\mathcal R})\subset{\mathcal G}$, the pseudogroup ${\mathcal G}$ itself is not amenable either. $\square$
 
-37\. Definition. Recall that two metric spaces $X,Y$ are quasi-isometric if there exist constants $\lambda\geq 1\,,\,C\geq 0$ and a mapping $\phi\colon X\to Y$ such that
+**37. Definition.** Recall that two metric spaces $X,Y$ are *quasi-isometric* if there exist constants $\lambda\geq 1$, $C\geq 0$ and a mapping $\phi\colon X\to Y$ such that
 
-$$\frac{1}{\lambda}d(x_{1},x_{2})-C\,\leq\,d\big(\phi(x_{1}),\phi(x_{2})\big)\,\leq\,\lambda d(x_{1},x_{2})+C$$
+$$
+\frac{1}{\lambda}d(x_1,x_2)-C \leq d\big(\phi(x_1),\phi(x_2)\big) \leq \lambda d(x_1,x_2)+C
+$$
 
-for all $x_{1},x_{2}\in X$ and
+for all $x_1,x_2\in X$ and
 
-$$d\big(y,\phi(X)\big)\,\leq\,C$$
+$$
+d(y,\phi(X)) \leq C
+$$
 
 for all $y\in Y$.
 
-Recall also that $X$ and $Y$ are Lipschitz equivalent if there exists a constant $\lambda\geq 1$ and a bijection $\psi\colon X\to Y$ such that
+Recall also that $X$ and $Y$ are *Lipschitz equivalent* if there exists a constant $\lambda\geq 1$ and a bijection $\psi\colon X\to Y$ such that
 
-$$\frac{1}{\lambda}d(x_{1},x_{2})\,\leq\,d\big(\psi(x_{1}),\psi(x_{2})\big)\,\leq\,\lambda d(x_{1},x_{2})$$
+$$
+\frac{1}{\lambda}d(x_1,x_2) \leq d\big(\psi(x_1),\psi(x_2)\big) \leq \lambda d(x_1,x_2)
+$$
 
-for all $x_{1},x_{2}\in X$. (See also Item 0.2.C in [Gro3].)
+for all $x_1,x_2\in X$. (See also Item 0.2.C in [Gro3].)
 
-38\. Proposition. *Let $X$ and $Y$ be two uniformly locally finite metric spaces which are quasi-isometric. Then $X$ is amenable \[respectively paradoxical\] if and only if $Y$ is so.*
+**38. Proposition.** *Let $X$ and $Y$ be two uniformly locally finite metric spaces which are quasi-isometric. Then $X$ is amenable [respectively paradoxical] if and only if $Y$ is so.*
 
-*Proof.* For uniformly locally finite[^4] metric spaces, the Gromov condition of Definition 29 is clearly invariant by quasi-isometry. ∎
+*Proof.* For uniformly locally finite[^4] metric spaces, the Gromov condition of Definition 29 is clearly invariant by quasi-isometry. $\square$
 
-39\. Examples. For each prime $p$, there are uncountably many $2$-generated $p$-groups which are amenable and pairwise not quasi-isometric; see [Gri2] for $p=2$ and [Gri3] for $p\geq 2$.
+**39. Examples.** For each prime $p$, there are uncountably many $2$-generated $p$-groups which are amenable and pairwise *not* quasi-isometric; see [Gri2] for $p=2$ and [Gri3] for $p\geq 2$.
 
-40\. Examples. There are uncountably many $2$-generated torsion-free groups which are paradoxical and pairwise not quasi-isometric [Bow].
+**40. Examples.** There are uncountably many $2$-generated torsion-free groups which are paradoxical and pairwise *not* quasi-isometric [Bow].
 
-41\. Remark. It is a result due independently to Volodymyr Nekrashevych [Nek1] and Kevin Whyte [Why] that two uniformly discrete non-amenable metric spaces $X$ and $Y$ are quasi-isometric if and only if they are Lipschitz equivalent. This answers a question of Gromov (Item $1.A^{\prime}$ in [Gro3]); see also [Pap] and [Bogp] for partial answers.
+**41. Remark.** It is a result due independently to Volodymyr Nekrashevych [Nek1] and Kevin Whyte [Why] that two uniformly discrete non-amenable metric spaces $X$ and $Y$ are quasi-isometric if and only if they are Lipschitz equivalent. This answers a question of Gromov (Item $1.A^{\prime}$ in [Gro3]); see also [Pap] and [Bogp] for partial answers.
 
-42\. Remark. Let $(\Omega,d_{\Omega})$ be a metric space. A subset $X$ of $\Omega$ is a separated net if there exists a constant $r>0$ for which the two following properties hold: (i) $d_{\Omega}(x,y)\geq r$ for all $x,y\in X$, $x\neq y$, and (ii) $X$ is a maximal subset of $\Omega$ for this property (this implies $d_{\Omega}(\omega,X)\leq 2r$ for all $\omega\in\Omega$). Such nets exist by Zorn’s Lemma.
+**42. Remark.** Let $(\Omega,d_\Omega)$ be a metric space. A subset $X$ of $\Omega$ is a *separated net* if there exists a constant $r>0$ for which the two following properties hold: (i) $d_\Omega(x,y)\geq r$ for all $x,y\in X$, $x\neq y$, and (ii) $X$ is a maximal subset of $\Omega$ for this property (this implies $d_\Omega(\omega,X)\leq 2r$ for all $\omega\in\Omega$). Such nets exist by Zorn’s Lemma.
 
-If the metric space $\Omega$ is “slim and well-behaved”  in the sense of [MaMT], for example if $\Omega$ is a Riemannian manifold with Ricci curvature bounded from below and the injectivity radius of the exponential map positive, then two nets in $\Omega$ are quasi-isometric to each other. (See Theorems 3.3 and 3.4 in [MaMT], as well as [Kan1], [Kan2] and [Nek1], [Nek2].) For such slim and well-behaved spaces, there are natural notions of amenability and paradoxes, defined via their nets; this has appeared in several places, including [BlW1]. Proposition 38 carries over to these spaces, by definition.
+If the metric space $\Omega$ is “slim and well-behaved” in the sense of [MaMT], for example if $\Omega$ is a Riemannian manifold with Ricci curvature bounded from below and the injectivity radius of the exponential map positive, then two nets in $\Omega$ are quasi-isometric to each other. (See Theorems 3.3 and 3.4 in [MaMT], as well as [Kan1], [Kan2] and [Nek1], [Nek2].) For such slim and well-behaved spaces, there are natural notions of amenability and paradoxes,
 
-43\. Examples. There are uncountably many Riemann surfaces of constant curvature $-1$ which are amenable as metric spaces, and which are pairwise not quasi-isometric [Gri5].
+[^4]: We are grateful to Volker Diekert for having pointed out to us the omission of uniform local finiteness in the hypotheses in our previous version.
+
+defined via their nets; this has appeared in several places, including [BlW1]. Proposition 38 carries over to these spaces, by definition.
+
+**43. Examples.** There are uncountably many Riemann surfaces of constant curvature $-1$ which are amenable as metric spaces, and which are pairwise *not* quasi-isometric [Gri5].
 
 ## III.2. Graphs as metric spaces, isoperimetric constants
 
-Let $X=(X^{0},X^{1})$ be a graph with vertex set $X^{0}$ and with edge set $X^{1}$ (say $X$ has no loops and no multiple edges, for simplicity). If $X$ is connected, $X^{0}$ is naturally a uniformly discrete metric space, the distance $d(x,y)$ between two vertices $x,y\in X^{0}$ being the minimal number of edges in a path between them.
+Let $X=(X^0,X^1)$ be a graph with vertex set $X^0$ and with edge set $X^1$ (say $X$ has no loops and no multiple edges, for simplicity). If $X$ is connected, $X^0$ is naturally a uniformly discrete metric space, the distance $d(x,y)$ between two vertices $x,y\in X^0$ being the minimal number of edges in a path between them.
 
-For a disconnected graph $X$, there are also notions of combinatorial distances. For example, if $X$ is a subgraph of a connected graph $Y$ which is clear from the context, one may restrict to $X^{0}$ the distance defined on $Y^{0}$ as above. One may also set $d(x,y)=\infty$ for $x,y$ in different connected components of $X$.
+For a disconnected graph $X$, there are also notions of combinatorial distances. For example, if $X$ is a subgraph of a connected graph $Y$ which is clear from the context, one may restrict to $X^0$ the distance defined on $Y^0$ as above. One may also set $d(x,y)=\infty$ for $x,y$ in different connected components of $X$.
 
-In this section, we assume that $X=(X^{0},X^{1})$ is a graph given together with a metric $d\colon X^{0}\times X^{0}\longrightarrow{\mathbf{R}}_{+}$ such that $d(x,y)$ is the combinatorial distance whenever $x,y$ are vertices in the same connected component of $X$.
+In this section, we assume that $X=(X^0,X^1)$ is a graph given together with a metric $d\colon X^0\times X^0\longrightarrow\mathbf{R}_{+}$ such that $d(x,y)$ is the combinatorial distance whenever $x,y$ are vertices in the same connected component of $X$.
 
-44\. Definition. A locally finite graph $X$ is said to be amenable or paradoxical if the metric space $X^{0}$ is so in the sense of Definition 28.
+**44. Definition.** A locally finite graph $X$ is said to be *amenable* or *paradoxical* if the metric space $X^0$ is so in the sense of Definition 28.
 
-For a subset $F$ of $X^{0}$, the boundary $\partial_{E}F$ defined in graph theoretical terms in Item 31 (here $E=X^{1}$) coincides with ${\mathcal{N}}_{1}(F)\setminus F$, where ${\mathcal{N}}_{1}(F)$ is the neighborhood defined in metrical terms before Definition 28. We will write
+For a subset $F$ of $X^0$, the boundary $\partial_E F$ defined in graph theoretical terms in Item 31 (here $E=X^1$) coincides with $\mathcal{N}_1(F)\setminus F$, where $\mathcal{N}_1(F)$ is the neighborhood defined in metrical terms before Definition 28. We will write
 
-$$\partial F\,=\,{\mathcal{N}}_{1}(F)\setminus F$$
+$$
+\partial F=\mathcal{N}_1(F)\setminus F
+$$
 
 below.
 
-45\. Definition. The isoperimetric constant of the graph $X$ is
+**45. Definition.** The *isoperimetric constant* of the graph $X$ is
 
-$$\iota(X)\,=\,\inf\left\{\,\frac{|\partial F|Ê}{|F|}\,\Big|\,F\subset X^{0}\quad\text{is finite and non-empty }\,\right\}.$$
+$$
+\iota(X)=\inf\left\{\frac{|\partial F|}{|F|}\,\middle|\,F\subset X^0\text{ is finite and non-empty}\right\}.
+$$
 
 For example, $\iota(X)=0$ as soon as $X$ is finite.
 
-46\. Variations. There are several variations on the definition of the isoperimetric constant in the literature, because a boundary $\partial F$ could be defined using
+**46. Variations.** There are several variations on the definition of the isoperimetric constant in the literature, because a boundary $\partial F$ could be defined using
 
-either vertices outside $F$ as here (before Definition 45) or in [BeSc] and [McM1],
+either vertices *outside* $F$ as here (before Definition 45) or in [BeSc] and [McM1],
 
-or vertices inside $F$ as in [Dod] or [CoSa],
+or vertices *inside* $F$ as in [Dod] or [CoSa],
 
-or vertices both inside and outside $F$ as in [OrWe, page 24],
+or vertices *both inside and outside* $F$ as in [OrWe, page 24],
 
-or edges connecting vertices inside $F$ to those outside $F$ as in [BiMS] or [Kai1].
+or *edges* connecting vertices inside $F$ to those outside $F$ as in [BiMS] or [Kai1].
 
-For example, denoting by $\partial_{*}F$ the set of edges connecting a vertex of $F$ to a vertex outside $F$, there is another isoperimetric constant
+For example, denoting by $\partial_*F$ the set of *edges* connecting a vertex of $F$ to a vertex outside $F$, there is another isoperimetric constant
 
-$$\iota_{*}(X)\,=\,\inf\left\{\,\frac{|\partial_{*}F|Ê}{|F|}\,\Big|\,F\subset X^{0}\quad\text{is finite and non-empty }\,\right\}.$$
+$$
+\iota_*(X)=\inf\left\{\frac{|\partial_*F|}{|F|}\,\middle|\,F\subset X^0\text{ is finite and non-empty}\right\}.
+$$
 
-for the graph $X$. One has $\iota_{*}(X)\geq\iota(X);$ if $X$ has maximal degree $k$, one has also $\iota_{*}(X)\leq k\iota(X)$.
+for the graph $X$. One has $\iota_*(X)\geq\iota(X)$; if $X$ has maximal degree $k$, one has also $\iota_*(X)\leq k\iota(X)$.
 
 47\. Example Let $d$ be an integer, $d\geq 3$. For a tree $T$ in which every vertex is of degree at least $d$, the isoperimetric constant satisfies the inequality
 
-$$\iota(T)\,\geq\,d-2.$$
+$$
+\iota(T)\geq d-2.
+$$
 
 If $T$ is regular of degree $d$, then $\iota(T)=d-2$.
 
 Proof. As we have not found a convenient published reference for this very standard fact, we indicate now a proof. We denote by $T(d)$ the regular tree of degree $d$.
 
-Let $F$ be a finite subset of the vertex set of $T$, let $X$ denote the subgraph of $T$ induced by $F$, let $X_{1},\ldots,X_{N}$ denote its connected components, and let $F_{i}$ denote the vertex set of $X_{i}$, for $i\in\{1,\ldots,N\}$. We claim that
+Let $F$ be a finite subset of the vertex set of $T$, let $X$ denote the subgraph of $T$ induced by $F$, let $X_1,\ldots,X_N$ denote its connected components, and let $F_i$ denote the vertex set of $X_i$, for $i\in\{1,\ldots,N\}$. We claim that
 
-$$|\partial F|\,\geq\,(d-2)|F|+2.$$
+$$
+|\partial F|\geq(d-2)|F|+2.
+$$
 
-Assume first that $X$ is connected. We proceed by induction on $|F|$. If $|F|=1$, then $|\partial F|\geq d=(d-2)|F|+2$ and the claim is obvious. Assume now that $|F|=k\geq 2;$ let $y\in F$ be a vertex of $X$-degree $1$, and let $Y$ be the subgraph of $X$ induced by $F\setminus\{y\}$. One has
+Assume first that $X$ is connected. We proceed by induction on $|F|$. If $|F|=1$, then $|\partial F|\geq d=(d-2)|F|+2$ and the claim is obvious. Assume now that $|F|=k\geq 2$; let $y\in F$ be a vertex of $X$-degree $1$, and let $Y$ be the subgraph of $X$ induced by $F\setminus\{y\}$. One has
 
-$$|\partial F|\,\geq\,|\partial(F\setminus\{y\})|+d-2\,\overset{*}{\geq}\,(d-2)\big(|F|-1\big)+2+d-2\,=\,(d-2)|F|+2$$
+$$
+|\partial F|\geq|\partial(F\setminus\{y\})|+d-2\overset{*}{\geq}(d-2)(|F|-1)+2+d-2=(d-2)|F|+2
+$$
 
 where $\overset{*}{\geq}$ holds because of the induction hypothesis. (It is easy to check that $|\partial F|=(d-2)|F|+2$ in case $T=T(d)$.)
 
-Assume now that $X$ has $N\geq 2$ connected components, and proceed by induction on $N$. As $T$ is a tree, one may assume the enumeration of the $F_{i}$ ’s such that $\partial F_{1}$ has at most one vertex in common with $\partial\left(\bigcup_{2\leq i\leq N}F_{i}\right)$. Then
+Assume now that $X$ has $N\geq 2$ connected components, and proceed by induction on $N$. As $T$ is a tree, one may assume the enumeration of the $F_i$'s such that $\partial F_1$ has at most one vertex in common with $\partial\left(\bigcup_{2\leq i\leq N}F_i\right)$. Then
 
-$$\big|\partial F\big|\,\geq\,|\partial F_{1}|\,+\,\big|\partial\Big(\bigcup_{2\leq i\leq N}F_{i}\Big)\big|\,-\,1\,\overset{**}{\geq}\,(d-2)|F_{1}|+2+(d-2)\sum_{i=2}^{N}|F_{i}|+2-1\,>\,(d-2)|F|+2$$
+$$
+|\partial F|\geq|\partial F_1|+\left|\partial\left(\bigcup_{2\leq i\leq N}F_i\right)\right|-1\overset{**}{\geq}(d-2)|F_1|+2+(d-2)\sum_{i=2}^{N}|F_i|+2-1>(d-2)|F|+2
+$$
 
 where $\overset{**}{\geq}$ holds because of the induction hypothesis.
 
-It follows that $\iota(T)\geq d-2$, with equality for a $d$-regular tree. ∎
+It follows that $\iota(T)\geq d-2$, with equality for a $d$-regular tree. $\square$
 
-Recall that a hanging chain of length $k$ in a graph $X$ is a path of length $k$ (with $k+1$ vertices, $k-1$ so-called inner ones and the two end-vertices) with all inner vertices of degree $2$ in $X$. It is obvious that, if $X$ has hanging chains of arbitrarily large lengths, then $\iota(X)=0$. The following is a kind of converse, for trees.
+Recall that a *hanging chain* of length $k$ in a graph $X$ is a path of length $k$ (with $k+1$ vertices, $k-1$ so-called inner ones and the two end-vertices) with all inner vertices of degree $2$ in $X$. It is obvious that, if $X$ has hanging chains of arbitrarily large lengths, then $\iota(X)=0$. The following is a kind of converse, for trees.
 
-48\. Example Let $T$ be a connected infinite locally finite tree without end-vertices and let $k$ be an integer, $k\geq 2$.
+**48. Example** *Let $T$ be a connected infinite locally finite tree without end-vertices and let $k$ be an integer, $k\geq 2$.*
 
-If $T$ has no hanging chain of length $>k$, then
+*If $T$ has no hanging chain of length $>k$, then*
 
-$$\iota(T)\,\geq\,\frac{1}{2k}.$$
+$$
+\iota(T)\geq\frac{1}{2k}.
+$$
 
-Also $\iota(T)=0$ if and only if T has arbitrarily long hanging chains.
+*Also $\iota(T)=0$ if and only if $T$ has arbitrarily long hanging chains.*
 
-Proof: see the proof of Corollary 4.2 in [DeSS]. ∎
+*Proof:* see the proof of Corollary 4.2 in [DeSS]. $\square$
 
 Other interesting estimates of isoperimetric constants appear, for example, in Section 4 of [McM1].
 
-49\. Definitions. On a locally finite graph $X$, there is a natural simple random walk with corresponding Markov operator $T$. Suppose for simplicity that $X$ is connected and of bounded degree. Consider the Hilbert space $\ell^{2}(X^{0},\,deg)$ of functions $h$ from $X^{0}$ to $\mathbf{C}$ such that $\sum_{x\in X^{0}}deg(x)|h(x)|^{2}<\infty$, and the bounded self-adjoint operator $T$ defined on this Hilbert space by
+**49. Definitions.** On a locally finite graph $X$, there is a natural *simple random walk* with corresponding *Markov operator* $T$. Suppose for simplicity that $X$ is connected and of bounded degree. Consider the Hilbert space $\ell^2(X^0,deg)$ of functions $h$ from $X^0$ to $\mathbf{C}$ such that $\sum_{x\in X^0}deg(x)|h(x)|^2<\infty$, and the bounded self-adjoint operator $T$ defined on this Hilbert space by
 
-$$(Th)(x)\,=\,\frac{1}{deg(x)}\sum_{y\sim x}h(y)$$
+$$
+(Th)(x)=\frac{1}{deg(x)}\sum_{y\sim x}h(y)
+$$
 
-for $h\in\ell^{2}(X^{0},\,deg)$, $x\in X^{0}$, where $y\sim x$ indicates a summation over the neighbours $y$ of the vertex $x$. The spectral radius of $X$ is
+for $h\in\ell^2(X^0,deg)$, $x\in X^0$, where $y\sim x$ indicates a summation over the neighbours $y$ of the vertex $x$. The *spectral radius* of $X$ is
 
-$$\begin{aligned}\rho(X)&=\,\sup\left\{\,\langle h|Th\rangle\,\big|\,h\in\ell^{2}(X^{0},\,deg)\,,\,\|h\|_{2}\leq 1\,\right\}\\ &=\,\sup\left\{\,|\lambda|\,\,\,\big|\quad\lambda\quad\text{is in the spectrum of}\quad T\,\right\}.\end{aligned}$$
+$$
+\begin{aligned}
+\rho(X)&=\sup\left\{\langle h|Th\rangle\mid h\in\ell^2(X^0,deg),\ \|h\|_2\leq 1\right\}\\
+&=\sup\left\{|\lambda|\mid \lambda\text{ is in the spectrum of }T\right\}.
+\end{aligned}
+$$
 
 Observe that $1-T$ is a natural analogue on $X$ of a Laplacian, so that $1-\rho(X)$ is often referred to as the first eigenvalue of the Laplacian or (more appropriately) as the bottom of its spectrum.
 
 It is also known that, for a real number $\lambda$, the following are equivalent:
 
-$$\begin{aligned}(i)&\text{there exists}\quad F\colon X^{0}\to]0,\infty[\quad\text{such that}\quad\frac{1}{deg(x)}\sum_{y\sim x}F(y)=\lambda F(x),\\ (ii)&\text{there exists}\quad F\colon X^{0}\to]0,\infty[\quad\text{such that}\quad\frac{1}{deg(x)}\sum_{y\sim x}F(y)\leq\lambda F(x),\\ (iii)&\text{one has}\quad\lambda\geq\rho(X),\end{aligned}$$
+$$
+\begin{aligned}
+(i)&\quad\text{there exists}\quad F:X^0\longrightarrow]0,\infty[\quad\text{such that}\quad\frac{1}{deg(x)}\sum_{y\sim x}F(y)=\lambda F(x),\\
+(ii)&\quad\text{there exists}\quad F:X^0\longrightarrow]0,\infty[\quad\text{such that}\quad\frac{1}{deg(x)}\sum_{y\sim x}F(y)\leq\lambda F(x),\\
+(iii)&\quad\text{one has}\quad\lambda\geq\rho(X),
+\end{aligned}
+$$
 
-so that $(i)$ and $(ii)$ indicate alternative definitions of the spectral radius. In terms of the Laplace operator, $(i)$ and $(ii)$ are respectively conditions about $(1-\lambda)$-harmonic and $(1-\lambda)$-superharmonic functions. (For a proof in terms of graphs, see Proposition 1.5 in [DoKa]. But there are earlier proofs in the literature on irreducible stationary discrete Markov chains. The equivalence of (ii) and (iii) is standard; the equivalence with (i) is more delicate: [Harr] and [Pru].)
+so that $(i)$ and $(ii)$ indicate alternative definitions of the spectral radius. In terms of the Laplace operator, $(i)$ and $(ii)$ are respectively conditions about $(1-\lambda)$-harmonic and $(1-\lambda)$-superharmonic functions. (For a proof in terms of graphs, see Proposition 1.5 in [DoKa]. But there are earlier proofs in the literature on irreducible stationary discrete Markov chains. The equivalence of $(ii)$ and $(iii)$ is standard; the equivalence with $(i)$ is more delicate: [Harr] and [Pru].)
 
-For $x,y\in X^{0}$ and for an integer $n\geq 0$, denote by $p^{(n)}(x,y)$ the probability that a simple random walk starting at $x$ is at $y$ after $n$ steps. Then one has also
+For $x,y\in X^0$ and for an integer $n\geq 0$, denote by $p^{(n)}(x,y)$ the probability that a simple random walk starting at $x$ is at $y$ after $n$ steps. Then one has also
 
-$$\rho(X)=\limsup_{n\to\infty}\root n \of{p^{(n)}(x,y)};$$
+$$
+\rho(X)=\limsup_{n\to\infty}\sqrt[n]{p^{(n)}(x,y)};
+$$
 
-in particular, the value of this $\limsup$ is independent on $x$ and $y$. From this probabilistic interpretation of $\rho(X)$, one deduces easily that, for a connected graph $X$ which is regular of degree $d\geq 2$, one has $\rho(X)\geq 2\sqrt{d-1}/d;$ equality holds if and only if $X$ is a tree.
+in particular, the value of this $\limsup$ is independent on $x$ and $y$. From this probabilistic interpretation of $\rho(X)$, one deduces easily that, for a connected graph $X$ which is regular of degree $d\geq 2$, one has $\rho(X)\geq 2\sqrt{d-1}/d$; equality holds if and only if $X$ is a tree.
 
-(More generally, for any transition kernel $p\colon X^{0}\times X^{0}\to[0,\infty[$ with reversible measure $\mu\colon X^{0}\to]0,\infty[$, so that $\sum_{z\in X^{0}}p(x,z)=1$ and $\mu(x)p(x,y)=p(y,x)\mu(y)$ for all $x,y\in X^{0}$, one introduces the Hilbert space $\ell^{2}(X^{0},\mu)$, and the self-adjoint operator $T$ defined by the kernel $p$ on $\ell^{2}(X^{0},\mu)$. Then the norm of $T$ is again equal to $\limsup_{n\to\infty}\root n \of{p^{(n)}(x,y)}$.)
+(More generally, for any transition kernel $p:X^0\times X^0\to[0,\infty[$ with reversible measure $\mu:X^0\to]0,\infty[$, so that $\sum_{z\in X^0}p(x,z)=1$ and $\mu(x)p(x,y)=p(y,x)\mu(y)$ for all $x,y\in X^0$, one introduces the Hilbert space $\ell^2(X^0,\mu)$, and the self-adjoint operator $T$ defined by the kernel $p$ on $\ell^2(X^0,\mu)$. Then the norm of $T$ is again equal to $\limsup_{n\to\infty}\sqrt[n]{p^{(n)}(x,y)}$.)
 
-50\. Lemma (an isoperimetric inequality). For a graph $X$ which is regular of degree $d\geq 2$, one has
+**50. Lemma (an isoperimetric inequality).** *For a graph $X$ which is regular of degree $d\geq 2$, one has*
 
-$$\iota(X)\,\geq\,4\,\frac{1-\rho(X)}{\rho(X)}.$$
+$$
+\iota(X)\geq 4\frac{1-\rho(X)}{\rho(X)}.
+$$
 
-Proof. Let ${\mathbb{X}}^{1}$ denote the set of oriented edges of $X$. (If $X$ is finite, the cardinal of ${\mathbb{X}}^{1}$ is twice the number of geometric edges of $X$.) Each $e\in{\mathbb{X}}^{1}$ has a head $e_{+}\in X^{0}$ and a tail $e_{-}\in X^{0}$. For a function $h\in\ell^{2}(X^{0},deg)$ with real values, one has
+*Proof.* Let $\mathbb{X}^{1}$ denote the set of oriented edges of $X$. (If $X$ is finite, the cardinal of $\mathbb{X}^{1}$ is twice the number of geometric edges of $X$.) Each $e\in\mathbb{X}^{1}$ has a head $e_+\in X^0$ and a tail $e_-\in X^0$. For a function $h\in\ell^2(X^0,deg)$ with real values, one has
 
-$$\left\langle h|Th\right\rangle\,=\,\sum_{x\in X^{0}}h(x)\sum_{y\sim x}h(y)\,=\,\sum_{e\in{\mathbb{X}}^{1}}h(e_{+})h(e_{-})\,=\,\|h\|^{2}-\frac{1}{2}\sum_{e\in{\mathbb{X}}^{1}}\Big(h(e_{+})-h(e_{-})\Big)^{2}.$$
+$$
+\left\langle h|Th\right\rangle
+=\sum_{x\in X^0}h(x)\sum_{y\sim x}h(y)
+=\sum_{e\in\mathbb{X}^{1}}h(e_+)h(e_-)
+=\|h\|^2-\frac{1}{2}\sum_{e\in\mathbb{X}^{1}}\bigl(h(e_+)-h(e_-)\bigr)^2.
+$$
 
-Let now $F$ be a finite non-empty subset of $X^{0}$, with boundary $\partial F$. Consider the function $h\in\ell^{2}(X^{0},deg)$ defined by
+Let now $F$ be a finite non-empty subset of $X^0$, with boundary $\partial F$. Consider the function $h\in\ell^2(X^0,deg)$ defined by
 
-$$h(x)\,=\,\left\{\begin{aligned} \frac{1}{\sqrt{d}}\,\quad&\text{if}\quad x\in F\\
-\frac{1}{2\sqrt{d}}\quad&\text{if}\quad x\in\partial F\\
-0\,\,\,\quad&\text{otherwise}\end{aligned}\right.$$
+$$
+h(x)=
+\begin{cases}
+\frac{1}{\sqrt d} & \text{if } x\in F\\
+\frac{1}{2\sqrt d} & \text{if } x\in\partial F\\
+0 & \text{otherwise}
+\end{cases}
+$$
 
 One has clearly
 
-$$(*)\ \ \ \ \ \ \ \ \ \|h\|^{2}\,=\,|F|+\frac{1}{4}|\partial F|\,\geq\,|F|\left(1+\frac{\iota(X)}{4}\right).$$
+$$
+\text{(*)}\qquad \|h\|^2=|F|+\frac{1}{4}|\partial F|\geq |F|\left(1+\frac{\iota(X)}{4}\right).
+$$
 
 One has also
 
-$$\frac{1}{2}\sum_{e\in{\mathbb{X}}^{1}}\Big(h(e_{+})-h(e_{-})\Big)^{2}\,=\,\sum_{y\in\partial F}\,\sum_{x\sim y}\Big(h(y)-h(x)\Big)^{2}\,\leq\,|\partial F|\,d\,\frac{1}{4d}.$$
+$$
+\frac{1}{2}\sum_{e\in\mathbb{X}^{1}}\bigl(h(e_+)-h(e_-)\bigr)^2
+=\sum_{y\in\partial F}\sum_{x\sim y}\bigl(h(y)-h(x)\bigr)^2
+\leq |\partial F|\,d\,\frac{1}{4d}.
+$$
 
 Together with $(^{*})$, this implies that
 
-$$\rho(X)\,\geq\,\frac{\left\langle h|Th\right\rangle}{\|h\|^{2}}\,\geq\,1\,-\,\frac{|\partial F|}{4|F|\left(1+\frac{\iota(X)}{4}\right)}.$$
+$$
+\rho(X) \geq \frac{\langle h|Th\rangle}{\|h\|^2} \geq 1-\frac{|\partial F|}{4|F|\left(1+\frac{\iota(X)}{4}\right)}.
+$$
 
 Taking the infimum over $\frac{|\partial F|}{|F|}$ one obtains
 
-$$\rho(X)\,\geq\,1\,-\,\frac{\frac{\iota(X)}{4}}{1+\frac{\iota(X)}{4}}$$
+$$
+\rho(X) \geq 1-\frac{\frac{\iota(X)}{4}}{1+\frac{\iota(X)}{4}}
+$$
 
-and the lemma follows. ∎
+and the lemma follows. $\square$
 
-The previous lemma appears in several places (see N<sup>o</sup> 51 below). It is related to Theorem 3.1 of [BiMS], which is stated in terms of the constant $\iota_{*}(X)$ of our Item 46, and which shows that $\iota_{*}(X)\geq 4(1-\rho(X))$. Recently, T. Smirnova-Nagnibeda has improved the latter to
+The previous lemma appears in several places (see $N^o$ 51 below). It is related to Theorem 3.1 of [BiMS], which is stated in terms of the constant $\iota_*(X)$ of our Item 46, and which shows that $\iota_*(X) \geq 4(1-\rho(X))$. Recently, T. Smirnova-Nagnibeda has improved the latter to
 
-$$\iota_{*}(X)\,\geq\,\frac{d^{2}}{d-1}(1-\rho(X))$$
+$$
+\iota_*(X) \geq \frac{d^2}{d-1}(1-\rho(X))
+$$
 
 (the improvement comes from choosing a test-function, playing the role of the function $h$ in the proof above, which is more efficient than the one chosen in [BiMS]).
 
-For a majoration of $\iota(X)$ in terms of $1-\rho(X)$ and $d$ (namely for an analogue of the “Cheeger’s inequality”), see Theorem 2.3 in [Dod] or Theorem 3.2 in [BiMS] (in each case with normalizations different from ours).
+For a *majoration* of $\iota(X)$ in terms of $1-\rho(X)$ and $d$ (namely for an analogue of the “Cheeger’s inequality”), see Theorem 2.3 in [Dod] or Theorem 3.2 in [BiMS] (in each case with normalizations different from ours).
 
-51\. Theorem. Let $X$ be a connected graph which is of bounded degree. The following are equivalent:
+**51. Theorem.** *Let $X$ be a connected graph which is of bounded degree. The following are equivalent:*
 
-$$\begin{aligned}&(i)\qquad&&X\quad\text{is paradoxical}\qquad&&\text{(see Definition 44),}\\ &(ii)\qquad&&\iota(X)>0\qquad&&\text{(see Definition 45),}\\ &(iii)\qquad&&\rho(X)<1\qquad&&\text{(see Definition 49),}\\ &(iv)\qquad&&p^{(n)}(x,y)\,=\,o(\sigma^{n})\qquad&&\text{for some }\sigma\in]0,1[\text{ and for all }x,y\in X^{0}\end{aligned}$$
+$$
+\begin{aligned}
+(i)\quad &X\quad\text{is paradoxical}\qquad\text{(see Definition 44),}\\
+(ii)\quad &\iota(X)>0\qquad\text{(see Definition 45),}\\
+(iii)\quad &\rho(X)<1\qquad\text{(see Definition 49),}\\
+(iv)\quad &p^{(n)}(x,y)=o(\sigma^n)\qquad\text{for some }\sigma\in]0,1[\text{ and for all }x,y\in X^0
+\end{aligned}
+$$
 
 and they imply that
 
-$$(v)\qquad \text{ the simple random walk on $X$ is transient.}$$
+$$
+(v)\qquad\text{the simple random walk on }X\text{ is transient.}
+$$
 
-On the proof. The equivalence $(i)\Longleftrightarrow(ii)$ is a reformulation of Theorem 25 on the Følner condition.
+*On the proof.* The equivalence $(i)\Longleftrightarrow(ii)$ is a reformulation of Theorem 25 on the Følner condition.
 
-The equivalence $(ii)\Longleftrightarrow(iii)$ may be viewed as a discrete analogue of the Cheeger-Buser inequalities for Riemannian manifolds [Che], [Bus]. For graphs as in the present theorem, it can be found in [Dod], [Var], [DoKe], [DoKa], [Ger], [Anc], [Kai1]; there are also similar arguments showing appropriate estimates for finite graphs in several papers by Alon et alii, quoted in [Lub] (in particular near Propositions 4.2.4 and 4.2.5).
+The equivalence $(ii)\Longleftrightarrow(iii)$ may be viewed as a discrete analogue of the Cheeger-Buser inequalities for Riemannian manifolds [Che], [Bus]. For graphs as in the present theorem, it can be found in [Dod], [Var], [DoKe], [DoKa], [Ger], [Anc], [Kai1]; there are also similar arguments showing appropriate estimates for *finite* graphs in several papers by Alon et alii, quoted in [Lub] (in particular near Propositions 4.2.4 and 4.2.5).
 
 For $(iii)\Longleftrightarrow(iv)$ and for equivalence with other conditions, see Theorem 4.27 in Soardi’s notes on Networks [Soa].
 
@@ -818,19 +1086,32 @@ The implication $(iii)\Longrightarrow(v)$ is obvious.
 
 For groups, the equivalence
 
-$$\text{amenability}\qquad\Longleftrightarrow\qquad\rho(X)=1$$
+$$
+\text{amenability}\qquad\Longleftrightarrow\qquad\rho(X)=1
+$$
 
-goes back to the pioneering papers of Kesten [Kes1], [Kes2]. See also [Day3] and the review in [Woe]. ∎
+goes back to the pioneering papers of Kesten [Kes1], [Kes2]. See also [Day3] and the review in [Woe]. $\square$
 
-There are other conditions equivalent to $(i)$ to $(iv)$ above, for example in terms of norms of Markov operators on $\ell^{p}$-spaces; see [Kai1].
+There are other conditions equivalent to $(i)$ to $(iv)$ above, for example in terms of norms of Markov operators on $\ell^p$-spaces; see [Kai1].
 
-For locally finite graphs which are not necessarily of bounded degree, one has to modify some of the definitions above. Thus, for a finite set $F$ of vertices of a graph $X$, one considers the sum $\|F\|$ of the degrees of the vertices in $F$, the number $\|{\partial F}\|$ of edges with one end in $F$ and the other end outside $F$, and the infimum $\tilde{\iota}(X)$ of the quotients $\|{\partial F}\|/\|F\|$ (compare with Definition 45). For graphs of bounded degree, one has $\tilde{\iota}(X)=0\Longleftrightarrow\iota(X)=0$, but in general[^5] on may have $\tilde{\iota}(X)=0$ and $\iota(X)>0$. By a particular case of a result of Kaimanovich (Theorem 5.1 in [Kai1]), one has $\tilde{\iota}(X)>0\Longleftrightarrow\rho(X)<1$.
+For locally finite graphs which are not necessarily of bounded degree, one has to modify some of the definitions above. Thus, for a finite set $F$ of vertices of a graph $X$, one considers the sum $\|F\|$ of the degrees of the vertices in $F$, the number $\|\partial F\|$ of edges with one end in $F$ and the other end outside $F$, and the infimum $\tilde{\iota}(X)$ of the quotients $\|\partial F\|/\|F\|$ (compare with Definition 45). For graphs of bounded degree, one has $\tilde{\iota}(X)=0\Longleftrightarrow\iota(X)=0$, but in general[^5] one may have $\tilde{\iota}(X)=0$ and $\iota(X)>0$. By a particular case of a result of Kaimanovich (Theorem 5.1 in [Kai1]), one has $\tilde{\iota}(X)>0\Longleftrightarrow\rho(X)<1$.
 
 Graphs of unbounded degree are also covered by the arguments in [DoKa] and [DoKe].
 
-Graphs give rise to several kinds of algebras, and it is a natural question in each case to ask how the properties of Theorem 51 translate. For Gromov’s translation algebras (see the end of 8.C<sub>2</sub> in [Gro3]), there is a hint in [Ele1]. For other algebras associated with graphs (and more generally with oriented graphs), see [KPRR] and [KPR]. Amenable properties of certain kind of graphs (more precisely of bipartite graphs with appropriate weights) are also important in the study of subfactors; see various works by S. Popa, including [Pop1] and [Pop2].
+Graphs give rise to several kinds of algebras, and it is a natural question in each case to ask how the properties of Theorem 51 translate. For Gromov’s *translation algebras* (see the end of $8.C_2$ in [Gro3]), there is a hint in [Ele1]. For other algebras associated with graphs (and more generally with oriented graphs), see [KPRR] and [KPR]. Amenable properties of certain kind of graphs (more precisely of bipartite graphs with appropriate weights) are also important in the study of subfactors; see various works by S. Popa, including [Pop1] and [Pop2].
 
 Amenability has of course been one of the most important notions in the theory of operator algebras since the works of von Neumann. We will not discuss more of this here, but only refer to [Co2] and [Hel].
+
+[^5]: Here is an example shown to us by Vadim Kaimanovich. Let $(h_j)_{j\geq 1}$ be a sequence of integers, all at least 2, and consider first a rooted tree $Y$ in which a vertex at distance $n$ of the root is of degree
+
+$$
+\begin{cases}
+k+2 & \text{if } n=\displaystyle\sum_{j=1}^{k}h_j \text{ for some } k\geq 1,\\
+3 & \text{otherwise.}
+\end{cases}
+$$
+
+Consider then the graph $X$ obtained from $Y$ by adding, for each vertex $x$ of $Y$ at distance $n=\sum_{j=1}^k h_j$ from the root (for some $k$), the $\frac{1}{2}(k+1)(k+2)$ edges between the successors of $x$ in $Y$. Then one has $\iota(X)>0$ (because $Y$ is a spanning tree for $X$) and $\tilde{\iota}(X)=0$ (because $X$ contains induced subgraphs which are complete graphs on $k+2$ vertices for $k$ arbitrarily large). One has also $\rho(X)=1$.
 
 ## IV. Estimates of Tarski numbers
 
@@ -838,698 +1119,959 @@ Amenability has of course been one of the most important notions in the theory o
 
 Let $G$ be a finitely generated group, given as a quotient
 
-$$\pi\,\colon\,F_{m}\longrightarrow G$$
+$$
+\pi\colon F_m\longrightarrow G
+$$
 
-of the free group $F_{m}$ on $m$ generators $s_{1},\ldots,s_{m}$, for some $m\geq 1$. The purpose of the present section is to review notions which will be used in IV.2.
+of the free group $F_m$ on $m$ generators $s_1,\ldots,s_m$, for some $m\geq 1$. The purpose of the present section is to review notions which will be used in IV.2.
 
-52\. Recall: relative growth, spectral radius and isoperimetric constant. Let $\ell\colon F_{m}\to\mathbf{N}$ denote the word length on $F_{m}$ with respect to $s_{1},\ldots,s_{m}$. For each integer $k\geq 0$, let $\sigma(\ker(\pi),k)$ denote the cardinality of the set $\left\{\,w\in\ker(\pi)\,|\,\ell(w)=k\,\right\}$. The relative growth of $\ker(\pi)$ (some authors say “the cogrowth of $G$”!) is, by definition,
+**52. Recall: relative growth, spectral radius and isoperimetric constant.** Let $\ell\colon F_m\longrightarrow\mathbf{N}$ denote the word length on $F_m$ with respect to $s_1,\ldots,s_m$. For each integer $k\geq 0$, let $\sigma(\ker(\pi),k)$ denote the cardinality of the set $\{w\in\ker(\pi)\mid\ell(w)=k\}$. The relative growth of $\ker(\pi)$ (some authors say “the cogrowth of $G$”!), is, by definition,
 
-$$\alpha_{\ker(\pi)}\,=\,\limsup_{k\to\infty}\root k \of{\sigma(\ker(\pi),k)}.$$
+$$
+\alpha_{\ker(\pi)}=\limsup_{k\to\infty}\sqrt[k]{\sigma(\ker(\pi),k)}.
+$$
 
 If $\ker(\pi)\neq\{1\}$, it is easy to check that $\sqrt{2m-1}\leq\alpha_{\ker(\pi)}\leq 2m-1$, and one shows more precisely that $\sqrt{2m-1}<\alpha_{\ker(\pi)}$, see [Gri1].
 
 The corresponding Cayley graph (with vertex set $G$ and with an edge between two vertices $x,y$ if and only if $\ell(xy^{-1})=1$) has a spectral radius given by the formula
 
-$$\rho\,=\,\left\{\begin{aligned} \frac{\sqrt{2m-1}}{m}\hspace{71.13188pt}\hspace{14.22636pt}&\text{if}\hspace{14.22636pt}1\leq\alpha\leq\sqrt{2m-1}\\
-\frac{\sqrt{2m-1}}{2m}\left(\frac{\sqrt{2m-1}}{\alpha}\,+\,\frac{\alpha}{\sqrt{2m-1}}\right)\hspace{14.22636pt}&\text{if}\hspace{14.22636pt}\sqrt{2m-1}<\alpha\leq 2m-1\end{aligned}\right.$$
+$$
+\rho=
+\begin{cases}
+\dfrac{\sqrt{2m-1}}{m} & \text{if } 1\leq\alpha\leq\sqrt{2m-1}\\[6pt]
+\dfrac{\sqrt{2m-1}}{2m}\left(\dfrac{\sqrt{2m-1}}{\alpha}+\dfrac{\alpha}{\sqrt{2m-1}}\right) & \text{if } \sqrt{2m-1}<\alpha\leq 2m-1
+\end{cases}
+$$
 
 [Gri1]. It follows that the three conditions
 
-$$\begin{aligned}&\alpha\,=\,2m-1\\ &\rho\,=\,1\\ &G\quad\text{is amenable}\end{aligned}$$
+$$
+\begin{aligned}
+&\alpha=2m-1\\
+&\rho=1\\
+&G\quad\text{is amenable}
+\end{aligned}
+$$
 
-are equivalent; the equivalence of the last two is due to Kesten, as already recalled in the proof of Theorem 51. (In the present setting for the formula giving $\rho$ as a function of $\alpha$, one has $1\leq\alpha\leq\sqrt{2m-1}$ if and only if $\alpha=1$, if and only if $\ker(\pi)=\{1\};$ but the formula makes sense and is correct for subgroups of $F_{m}$ which need not be normal, and then the range $1\leq\alpha\leq\sqrt{2m-1}$ is meaningful.)
+are equivalent; the equivalence of the last two is due to Kesten, as already recalled in the proof of Theorem 51. (In the present setting for the formula giving $\rho$ as a function of $\alpha$, one has $1\leq\alpha\leq\sqrt{2m-1}$ if and only if $\alpha=1$, if and only if $\ker(\pi)=\{1\}$; but the formula makes sense and is correct for subgroups of $F_m$ which need not be normal, and then the range $1\leq\alpha\leq\sqrt{2m-1}$ is meaningful.)
 
-53\. Isoperimetric constant and doubling characteristic distance. Let $X$ be a graph, with its set $X^{0}$ of vertices viewed as a metric space for the combinatorial distance $d$ as in Section III.2. A doubling characteristic distance for $X$ is (if it exists) an integer $K$ for which the doubling condition of Definition 30 holds, namely an integer $K$ such that
+**53. Isoperimetric constant and doubling characteristic distance.** Let $X$ be a graph, with its set $X^0$ of vertices viewed as a metric space for the combinatorial distance $d$ as in Section III.2. A doubling characteristic distance for $X$ is (if it exists) an integer $K$ for which the doubling condition of Definition 30 holds, namely an integer $K$ such that
 
-$$|{\mathcal{N}}_{K}(F)|\,\geq\,2|F|$$
+$$
+\left|\mathcal{N}_K(F)\right|\geq 2|F| 
+$$
 
-for any non-empty finite subset $F$ of $X^{0}$. If the isoperimetric constant $\iota(X)$ of Definition 45 is strictly positive, the integer
+for any non-empty finite subset $F$ of $X^0$. If the isoperimetric constant $\iota(X)$ of Definition 45 is strictly positive, the integer
 
-$$K_{X}\,=\,\left\lceil\frac{\log 2}{Ê\log(1+\iota(X))}\right\rceil$$
+$$
+K_X=\left\lceil\frac{\log 2}{\log(1+\iota(X))}\right\rceil
+$$
 
 is clearly a doubling characteristic distance, where $\lceil t\rceil$ indicates the least integer larger than or equal to $t$.
 
-54\. Proposition. Let $X$ be a graph with isoperimetric constant $\iota(X)>0;$ define $K_{X}$ as in the previous paragraph. Then there exists a paradoxical decomposition involving a partition $X^{0}=X^{0}_{1}\sqcup X^{0}_{2}$ and two bounded perturbations of the identity $\phi_{i}\colon X^{0}_{j}\to X^{0}$ in ${\mathcal{W}}(X^{0})$ such that
+**54. Proposition.** Let $X$ be a graph with isoperimetric constant $\iota(X)>0$; define $K_X$ as in the previous paragraph. Then there exists a paradoxical decomposition involving a partition $X^0=X^0_1\sqcup X^0_2$ and two bounded perturbations of the identity $\phi_i:X^0_j\to X^0$ in $\mathcal{W}(X^0)$ such that
 
-$$\sup_{x\in X^{0}_{j}}d(\phi_{j}(x),x)\,\leq\,K_{X}\qquad(j=1,2).$$
+$$
+\sup_{x\in X^0_j}d(\phi_j(x),x)\leq K_X\qquad(j=1,2).
+$$
 
-Proof: this is a quantitative phrasing of the implication $(iv)\Longrightarrow(i)$ of Theorem 32, and follows from our Proof 34. ∎
+*Proof:* this is a quantitative phrasing of the implication $(iv)\Longrightarrow(i)$ of Theorem 32, and follows from our Proof 34. $\square$
 
-55\. Four functions. Let $m$ be an integer, $m\geq 2$.
+**55. Four functions.** Let $m$ be an integer, $m\geq 2$.
 
-For $\alpha\in]\sqrt{2m-1},2m-1]$, set $\rho_{m}(\alpha)\,=\,\frac{\sqrt{2m-1}}{2m}\left(\frac{\sqrt{2m-1}}{\alpha}\,+\,\frac{\alpha}{\sqrt{2m-1}}\right)\in\left]\frac{\sqrt{2m-1}}{m},1\right]$.
+For $\alpha\in]\sqrt{2m-1},2m-1]$, set $\rho_m(\alpha)=\frac{\sqrt{2m-1}}{2m}\left(\frac{\sqrt{2m-1}}{\alpha}+\frac{\alpha}{\sqrt{2m-1}}\right)\in]\frac{\sqrt{2m-1}}{m},1]$.
 
-For $\rho\in]0,1]$, set $\iota(\rho)=4\frac{1-\rho Ê}{\rho}\in[0,\infty[$.
+For $\rho\in]0,1]$, set $\iota(\rho)=4\frac{1-\rho}{\rho}\in[0,\infty[$.
 
-For $\iota\in[0,\infty[$, set $K(\iota)=\left\lceil\frac{\log 2}{Ê\log(1+\iota)}\right\rceil\in\{1,2,3,\ldots,\infty\}$, with $\left\lceil\ldots\right\rceil$ as in 53.
+For $\iota\in[0,\infty[$, set $K(\iota)=\left\lceil\frac{\log 2}{\log(1+\iota)}\right\rceil\in\{1,2,3,\ldots,\infty\}$, with $\lceil\ldots\rceil$ as in 53.
 
-For $K\in\{1,2,3,\ldots,\infty\}$, set $b_{m}(K)=\frac{m(2m-1)^{K}-1}{m-1}$.
+For $K\in\{1,2,3,\ldots,\infty\}$, set $b_m(K)=\frac{m(2m-1)^K-1}{m-1}$.
 
-Observe that $\alpha\mapsto\rho_{m}(\alpha)$ and $K\mapsto b_{m}(K)$ are increasing, while $\rho\mapsto\iota(\rho)$ and $\iota\mapsto K(\iota)$ are decreasing. Observe also that, in the Cayley graph of a group $G$ with respect to a set of $m$ generators, a ball of radius $K$ has at most $b_{m}(K)$ elements, and precisely $b_{m}(K)$ elements in case $G$ is free on $m$ generators.
+Observe that $\alpha\mapsto\rho_m(\alpha)$ and $K\mapsto b_m(K)$ are increasing, while $\rho\mapsto\iota(\rho)$ and $\iota\mapsto K(\iota)$ are decreasing. Observe also that, in the Cayley graph of a group $G$ with respect to a set of $m$ generators, a ball of radius $K$ has at most $b_m(K)$ elements, and precisely $b_m(K)$ elements in case $G$ is free on $m$ generators.
 
-56\. Theorem. Let $G=F_{m}/N$ be a group given as a quotient of the free group on $m$ generators by a normal subgroup $N\neq\{1\}$. Let $\alpha_{G}$ denote the corresponding relative growth and let $\iota(X)$ denote the isoperimetric constant of the corresponding Cayley graph $X$ (see Definition 45 and Item 52). Using the notation of the previous number, one has:
+**56. Theorem.** Let $G=F_m/N$ be a group given as a quotient of the free group on $m$ generators by a normal subgroup $N\neq\{1\}$. Let $\alpha_G$ denote the corresponding relative growth and let $\iota(X)$ denote the isoperimetric constant of the corresponding Cayley graph $X$ (see Definition 45 and Item 52). Using the notation of the previous number, one has:
 
-\(i\) if $\alpha_{G}\leq\alpha$ for some $\alpha\leq 2m-1$, the Tarski number of $G$ satisfies
+$(i)$ if $\alpha_G\leq\alpha$ for some $\alpha\leq 2m-1$, the Tarski number of $G$ satisfies
 
-$${\mathcal{T}}(G)\,\leq\,2b_{m}\bigg(K\Big(\iota\left(\rho_{m}(\alpha)\right)\Big)\bigg),$$
+$$
+\mathcal{T}(G)\leq 2b_m\left(K\left(\iota\left(\rho_m(\alpha)\right)\right)\right),
+$$
 
-\(ii\) if $\iota(X)\geq\iota$ for some $\iota\geq 0$, then
+$(ii)$ if $\iota(X)\geq\iota$ for some $\iota\geq 0$, then
 
-$${\mathcal{T}}(G)\,\leq\,2b_{m}\big(K(\iota)\big).$$
+$$
+\mathcal{T}(G)\leq 2b_m(K(\iota)).
+$$
 
-Proof. For (i), one has $\iota(X)\geq\iota\left(\rho_{m}(\alpha)\right)$ by the formula of Item 52 and by the isoperimetric inequality of Lemma 50, and this implies $K_{X}\leq K\left(\iota\left(\rho_{m}(\alpha)\right)\right)$. If $\phi_{j}\colon X^{0}_{j}\to X^{0}$ are as in Proposition 54, one may write $X^{0}_{j}$ as a finite disjoint union of the sets
+*Proof.* For (i), one has $\iota(X) \geq \iota(\rho_m(\alpha))$ by the formula of Item 52 and by the isoperimetric inequality of Lemma 50, and this implies $K_X \leq K(\iota(\rho_m(\alpha)))$. If $\phi_j\colon X_j^0\to X^0$ are as in Proposition 54, one may write $X_j^0$ as a finite disjoint union of the sets
 
-$$A_{j,g}\,=\,\left\{x\in X^{0}_{j}\mid\phi_{j}(x)=gx\right\}$$
+$$
+A_{j,g}=\{x\in X_j^0\mid\phi_j(x)=gx\}
+$$
 
-for $g$ in the ball $B^{G}(K_{X})=\left\{g\in G\mid\ell(g)\leq K_{X}\right\}$ (compare with Observation 9), this for $j=1$ and $j=2$. As $|B^{G}(K_{X})|\leq b_{m}(K_{X})$, this ends the proof of (i). The end of the argument shows also (ii). ∎
+for $g$ in the ball $B^G(K_X)=\{g\in G\mid\ell(g)\leq K_X\}$ (compare with Observation 9), this for $j=1$ and $j=2$. As $|B^G(K_X)|\leq b_m(K_X)$, this ends the proof of (i). The end of the argument shows also (ii). $\square$
 
-57\. Comments and examples. Observe that we have argued with the Cayley graph of $G$ related to the right-invariant distance $d(x,y)=\ell\left(xy^{-1}\right)$ on $G$, so that the left-multiplications $x\mapsto gx$ are bounded perturbations of the identity.
+**57. Comments and examples.** Observe that we have argued with the Cayley graph of $G$ related to the *right-invariant* distance $d(x,y)=\ell(xy^{-1})$ on $G$, so that the *left-*multiplications $x\mapsto gx$ are bounded perturbations of the identity.
 
 Let us now test the inequalities of Theorem 56.
 
-\(i\) Let $F_{2}$ denote the free group of rank $2$ and let $X$ denote the Cayley graph of $F_{2}$ with respect to some free basis ($X$ is of course a regular tree of degree $4$). Kesten [Kes1] has computed the spectral value of the corresponding simple random walk as $\rho(X)=\frac{\sqrt{3}}{2}\approx 0.86603$ so that $\iota(X)\geq 4\frac{1-\rho(X)}{\rho(X)}\approx 0.6188$. Hence $K_{X}=\left\lceil\frac{\log 2}{Ê\log(1.6188)}\right\rceil=2$ is a doubling characteristic distance. The resulting estimate
+(i) Let $F_2$ denote the free group of rank 2 and let $X$ denote the Cayley graph of $F_2$ with respect to some free basis ($X$ is of course a regular tree of degree 4). Kesten [Kes1] has computed the spectral value of the corresponding simple random walk as $\rho(X)=\frac{\sqrt{3}}{2}\approx 0.86603$ so that $\iota(X)\geq 4\frac{1-\rho(X)}{\rho(X)}\approx 0.6188$. Hence $K_X=\left\lceil\frac{\log 2}{\log(1.6188)}\right\rceil=2$ is a doubling characteristic distance. The resulting estimate
 
-$${\mathcal{T}}(F_{2})\,\leq\,2|B^{F_{2}}(2)|\,=\,2\big(2^{.}3^{2}-1\big)\,=\,34$$
+$$
+\mathcal{T}(F_2)\leq 2|B^{F_2}(2)|=2(2\cdot 3^2-1)=34
+$$
 
-compares rather badly with the correct value ${\mathcal{T}}(F_{2})=4$.
+compares rather badly with the correct value $\mathcal{T}(F_2)=4$.
 
-A similar computation with the Cayley graph $Y$ of $F_{3}$ with respect to a free basis gives $\rho(Y)=\frac{\sqrt{5}}{3}\approx 0.7454$, so that $\iota(Y)\geq 1.366$. Hence $K=1$ is a doubling characteristic distance. Consequently ${\mathcal{T}}(F_{3})\leq 2|B^{F_{3}}(1)|=14$. As $F_{3}$ is a subgroup of $F_{2}$ one may improve the previous estimate to
+A similar computation with the Cayley graph $Y$ of $F_3$ with respect to a free basis gives $\rho(Y)=\frac{\sqrt{5}}{3}\approx 0.7454$, so that $\iota(Y)\geq 1.366$. Hence $K=1$ is a doubling characteristic distance. Consequently $\mathcal{T}(F_3)\leq 2|B^{F_3}(1)|=14$. As $F_3$ is a subgroup of $F_2$ one may improve the previous estimate to
 
-$${\mathcal{T}}(F_{2})\,\leq\,14$$
+$$
+\mathcal{T}(F_2)\leq 14
+$$
 
 by Observation 19.
 
-\(ii\) Consider again the Cayley graph $X$ of $F_{2}$. Its isoperimetric constant is precisely $\iota(X)=deg(X)-2=2$ by Example 47. Hence $K_{X}=\left\lceil\frac{\log 2}{\log 3}\right\rceil=1$ is a doubling characteristic distance; thus
+(ii) Consider again the Cayley graph $X$ of $F_2$. Its isoperimetric constant is precisely $\iota(X)=\deg(X)-2=2$ by Example 47. Hence $K_X=\left\lceil\frac{\log 2}{\log 3}\right\rceil=1$ is a doubling characteristic distance; thus
 
-$${\mathcal{T}}(F_{2})\,\leq\,2|B^{F_{2}}(1)|\,=\,10,$$
+$$
+\mathcal{T}(F_2)\leq 2|B^{F_2}(1)|=10,
+$$
 
-which compares better than the previous estimate with ${\mathcal{T}}(F_{2})=4$.
+which compares better than the previous estimate with $\mathcal{T}(F_2)=4$.
 
 These computations indicate that some effort should be given to sharpen the isoperimetric inequality of Lemma 50 used above (see Question 62.(a)).
 
 ## IV.2. Tarski number for Ol’shanskii groups and for Burnside groups
 
-58\. On Ol’shanskii groups. We consider first a family of groups investigated in [Ol1]. (See also [Ol2] both for this family and for other ones, discovered by the same author, and relevant for the subject discussed here.) For any $\epsilon>0$, there exists one of these groups given as a quotient $\pi\colon F_{2}\twoheadrightarrow G$ for which the relative growth $\alpha_{G}$ satisfies
+**58. On Ol’shanskii groups.** We consider first a family of groups investigated in [Ol1]. (See also [Ol2] both for this family and for other ones, discovered by the same author, and relevant for the subject discussed here.) For any $\epsilon>0$, there exists one of these groups given as a quotient $\pi:F_{2}\twoheadrightarrow G$ for which the relative growth $\alpha_G$ satisfies
 
-$$\sqrt{3}\,<\,\alpha_{G}\,\leq\,\sqrt{3}+\epsilon$$
+$$
+\sqrt{3}<\alpha_G\leq\sqrt{3}+\epsilon
+$$
 
-and which is consequently non-amenable. Moreover Ol’shanskii has shown that these groups do not have any non-abelian free subgroups; thus their Tarski number satisfy ${\mathcal{T}}(G)\geq 5$, and ${\mathcal{T}}(G)\geq 6$ in case of torsion groups (Proposition 21). From the relative growth extimate above and from Theorem 56 (see also the first computation of Item 57), one obtains the following.
+and which is consequently non-amenable. Moreover Ol’shanskii has shown that these groups do not have any non-abelian free subgroups; thus their Tarski number satisfy $\mathcal{T}(G)\geq 5$, and $\mathcal{T}(G)\geq 6$ in case of torsion groups (Proposition 21). From the relative growth estimate above and from Theorem 56 (see also the first computation of Item 57), one obtains the following.
 
-59\. Proposition. There exists a two-generator non-amenable torsion-free group $G$ without non-abelian free subgroup, for which the Tarski number ${\mathcal{T}}(G)$ satisfies
+**59. Proposition.** *There exists a two-generator non-amenable torsion-free group $G$ without non-abelian free subgroup, for which the Tarski number $\mathcal{T}(G)$ satisfies*
 
-$$5\,\leq\,{\mathcal{T}}(G)\,\leq\,34.$$
+$$
+5\leq\mathcal{T}(G)\leq 34.
+$$
 
-There exist a two-generator non-amenable torsion group $G$, with all proper subgroups cyclic, for which
+*There exist a two-generator non-amenable torsion group $G$, with all proper subgroups cyclic, for which*
 
-$$6\,\leq\,{\mathcal{T}}(G)\,\leq\,34.$$
+$$
+6\leq\mathcal{T}(G)\leq 34.
+$$
 
-(The constructions of these groups are due to Ol’shanskii.)
+*(The constructions of these groups are due to Ol’shanskii.)*
 
-60\. On Burnside groups. We consider next the Burnside group $B(m,n)$, given as the quotient of the free group $F_{m}$ of rank $m\geq 2$ by the normal subgroup generated by $\left\{x^{n}\right\}_{x\in F_{m}}$, for an odd integer $n\geq 665$. It is obvious that $B(m,n)$ does not contain any free group not reduced to $\{1\}$. It is known that $B(m,n)$ is infinite, indeed of exponential growth (see VI.2.16 in [Ady1]), and indeed not amenable [Ady2].
+**60. On Burnside groups.** We consider next the Burnside group $B(m,n)$, given as the quotient of the free group $F_m$ of rank $m\geq 2$ by the normal subgroup generated by $\{x^n\}_{x\in F_m}$, for an odd integer $n\geq 665$. It is obvious that $B(m,n)$ does not contain any free group not reduced to $\{1\}$. It is known that $B(m,n)$ is infinite, indeed of exponential growth (see VI.2.16 in [Ady1]), and indeed not amenable [Ady2].
 
 From Theorem 3 and the last but one line in[^6] [Ady2], one has the relative growth estimate
 
-$$\alpha\,\leq\,(2m-1)^{\frac{1}{2}+\frac{1}{15}+\frac{5.69}{57}}$$
+$$
+\alpha\leq(2m-1)^{\frac{1}{2}+\frac{1}{15}+\frac{5.69}{57}}
+$$
 
 where $\frac{1}{2}+\frac{1}{15}+\frac{5.69}{57}$ is strictly smaller than, but near, $\frac{2}{3}$.
 
-For $m=2$, Theorem 56 shows that one has successively $\alpha<\root 3 \of{9}$, hence $\rho<\frac{\sqrt{3}}{4}\left(\frac{\sqrt{3}}{\root 3 \of{9}}+\frac{\root 3 \of{9}}{\sqrt{3}}\right)\approx 0.881$, hence $\iota(X)\geq 4\frac{1-\rho(X)}{\rho(X)}\approx 0.540$, hence $K=\,\left\lceil\frac{\log 2}{\log(1.540)}\right\rceil=2$, hence finally
+For $m=2$, Theorem 56 shows that one has successively $\alpha<\sqrt[3]{9}$, hence $\rho<\frac{\sqrt{3}}{4}\left(\frac{\sqrt{3}}{\sqrt[3]{9}}+\frac{\sqrt[3]{9}}{\sqrt{3}}\right)\approx 0.881$, hence $\iota(X)\geq 4\frac{1-\rho(X)}{\rho(X)}\approx 0.540$, hence $K=\left\lceil\frac{\log 2}{\log(1.540)}\right\rceil=2$, hence finally
 
-$${\mathcal{T}}(B(2,n))\,\leq\,2|B^{F_{2}}(2)|\,=\,2\big(2^{.}3^{2}-1\big)\,=\,34.$$
+$$
+\mathcal{T}(B(2,n))\leq 2|B^{F_2}(2)|=2\big(2\cdot 3^2-1\big)=34.
+$$
 
-For $m=3$, the corresponding computations give $\alpha<\root 3 \of{25}$, hence $\rho<\frac{\sqrt{5}}{6}\left(\frac{\sqrt{5}}{\root 3 \of{25}}+\frac{\root 3 \of{25}}{\sqrt{5}}\right)\approx 0.772$, hence $\iota\geq 1.181$, hence $K=1$, hence finally
+For $m=3$, the corresponding computations give $\alpha<\sqrt[3]{25}$, hence $\rho<\frac{\sqrt{5}}{6}\left(\frac{\sqrt{5}}{\sqrt[3]{25}}+\frac{\sqrt[3]{25}}{\sqrt{5}}\right)\approx 0.772$, hence $\iota\geq 1.181$, hence $K=1$, hence finally
 
-$${\mathcal{T}}(B(3,n))\,\leq\,2|B^{F_{3}}(1)|\,=\,14.$$
+$$
+\mathcal{T}(B(3,n))\leq 2|B^{F_3}(1)|=14.
+$$
 
-Let $m_{1},m_{2}$ be such that $2\leq m_{1}\leq m_{2}\leq\infty$ and let $n$ be as above. It follows from general principles on relatively free groups in varieties of groups that $B(m_{2},n)$ has a subgroup isomorphic to $B(m_{1},n);$ see [NeuH], Statements 12.62 and 13.41. It is also known that $B(m_{1},n)$ has a subgroup isomorphic to $B(m_{2},n);$ see [Sir], and also § 35.2 in [Ol2]. Thus, it follows from Observation 10 that one has ${\mathcal{T}}\big(B(m,n)\big)={\mathcal{T}}\big(B(3,n)\big)$ for any $m\geq 2$.
+[^6]: There are printing mistakes in the English version of [Ady2]. In Theorem 3 of this paper, first the $C$ should read $G$, and second the exponent of $(2m-1)$ should read
+
+$$
+\left[\frac{1}{2}+\frac{\beta}{\gamma_R}+\frac{4}{\delta_R}\left(\log_{2m-1}\left(\epsilon\left(1+\frac{\delta_R}{4\gamma_R}\right)\right)\right)\right]
+$$
+
+(with the largest parenthesis () as above). Also, in the last but one line of the paper, $\frac{1}{15}+\frac{6}{57}$ should be replaced by $\frac{1}{15}+\frac{5.69}{57}$, which is indeed a number strictly smaller than $\frac{1}{6}$!
+
+Let $m_{1},m_{2}$ be such that $2\leq m_{1}\leq m_{2}\leq\infty$ and let $n$ be as above. It follows from general principles on relatively free groups in varieties of groups that $B(m_{2},n)$ has a subgroup isomorphic to $B(m_{1},n)$; see [NeuH], Statements 12.62 and 13.41. It is also known that $B(m_{1},n)$ has a subgroup isomorphic to $B(m_{2},n)$; see [Sir], and also § 35.2 in [Ol2]. Thus, it follows from Observation 10 that one has $\mathcal{T}(B(m,n))=\mathcal{T}(B(3,n))$ for any $m\geq 2$.
 
 This and Proposition 21 show the following.
 
-61\. Theorem. For $m\geq 2$ and for $n$ odd and at least $665$, the Tarski number of the Burnside group $B(m,n)$ satisfies
+61\. Theorem. For $m\geq 2$ and for $n$ odd and at least 665, the Tarski number of the Burnside group $B(m,n)$ satisfies
 
-$$6\,\leq\,{\mathcal{T}}\big(B(m,n)\big)\,\leq\,14.$$
+$$6\leq\mathcal{T}(B(m,n))\leq14.$$
 
 Let us mention that it is unknown whether, for $n$ large, $B(m,n)$ has infinite amenable quotients. (A question of Stepin, which is Problem 9.7 of [Kou].) Similarly, one could ask what are the Tarski numbers of non-amenable quotients of these groups.
 
 62\. Questions of continuity.
 
-Question (a): given $\epsilon>0$, does there exist $\delta>0$ such that, for any quotient group $G$ of a free group $F$ with spectral radius satisfying $\rho(G)<\rho(F)+\delta$, one has necessarily an estimate $\iota(G)>\iota(F)-\epsilon$ for the isoperimetric constants ? More generally, can one sharpen the inequality $\iota(X)\geq 4\frac{1-\rho(X)}{\rho(X)}$ of Lemma 50?
+Question (a): given $\epsilon>0$, does there exist $\delta>0$ such that, for any quotient group $G$ of a free group $F$ with spectral radius satisfying $\rho(G)<\rho(F)+\delta$, one has necessarily an estimate $\iota(G)>\iota(F)-\epsilon$ for the isoperimetric constants? More generally, can one sharpen the inequality $\iota(X)\geq4\frac{1-\rho(X)}{\rho(X)}$ of Lemma 50?
 
 Question (b): given $\delta>0$, does there exist $\eta>0$ such that, for any quotient group $G$ of a free group $F$ with minimal growth rate satisfying $\omega(G)>\omega(F)-\eta$, one has necessarily an estimate $\rho(G)<\rho(F)+\delta$?
 
-(For $\omega(G)$, see [GriH]. If the free group $F$ above is of rank $m$ and is considered together with a free basis, recall that $\omega(F)=2m-1$, $\rho(F)=\frac{\sqrt{2m-1}}{m}$, and $\iota(F)=2m-2$. The coefficients $\rho(G)$ and $\iota(G)$ are of course taken with respect to the images in $G$ of free generators in $F$.)
+(For $\omega(G)$, see [GriH].) If the free group $F$ above is of rank $m$ and is considered together with a free basis, recall that $\omega(F)=2m-1$, $\rho(F)=\frac{\sqrt{2m-1}}{m}$, and $\iota(F)=2m-2$. The coefficients $\rho(G)$ and $\iota(G)$ are of course taken with respect to the images in $G$ of free generators in $F$.)
 
-Assume the two questions above have affirmative answers; then: (i) for a convenient group $G$ of Ol’shanskii, $\iota(G)\geq 2-\epsilon$, and $K=1$, and consequently ${\mathcal{T}}(G)\leq 10;$ (ii) for the Burnside groups $B(2,n)$ of Theorem 61 with $n$ large enough, one would have $\omega(G)\geq 3-\epsilon$ (VI.2.16 in [Ady1]), and $K=1$, and consequently also ${\mathcal{T}}\big(B(m,n)\big)\,=\,{\mathcal{T}}\big(B(2,n)\big)\,\leq\,10$ for any $m\geq 2$ and $n$ odd large enough.
+Assume the two questions above have affirmative answers; then: (i) for a convenient group $G$ of Ol’shanskii, $\iota(G)\geq2-\epsilon$, and $K=1$, and consequently $\mathcal{T}(G)\leq10$; (ii) for the Burnside groups $B(2,n)$ of Theorem 61 with $n$ large enough, one would have $\omega(G)\geq3-\epsilon$ (VI.2.16 in [Ady1]), and $K=1$, and consequently also $\mathcal{T}(B(m,n))=\mathcal{T}(B(2,n))\leq10$ for any $m\geq2$ and $n$ odd large enough.
 
 ## V. Supramenability
 
 ## V.1. Supramenability and subexponential growth
 
-63\. Definition. A pseudogroup $({\mathcal{G}},X)$ is supramenable if the pseudogroup $(\mathcal{G}_{(A)},A)$ defined in Example 2.(iv) is amenable for any nonempty subset $A$ of $X$.
+63\. Definition. A pseudogroup $(\mathcal{G},X)$ is supramenable if the pseudogroup $(\mathcal{G}_{(A)},A)$ defined in Example 2.(iv) is amenable for any nonempty subset $A$ of $X$.
 
-In case of a pseudogroup ${\mathcal{W}}(X)$, Remark 3.(vi) shows that one may read this definition in two ways. More precisely, a locally finite metric space $X$ is supramenable if, for any subspace $A$ of $X$, one has
+In case of a pseudogroup $\mathcal{W}(X)$, Remark 3.(vi) shows that one may read this definition in two ways. More precisely, a locally finite metric space $X$ is supramenable if, for any subspace $A$ of $X$, one has
 
-\(i\) the metric space $A$ is amenable, i.e. the pseudogroup ${\mathcal{W}}(A)$ is amenable,
-
+(i) the metric space $A$ is amenable, i.e. the pseudogroup $\mathcal{W}(A)$ is amenable,  
 or equivalently
 
-\(ii\) the restriction ${\mathcal{W}}(X)_{(A)}$ of the pseudogroup ${\mathcal{W}}(X)$ to $A$ is amenable.
+(ii) the restriction $\mathcal{W}(X)_{(A)}$ of the pseudogroup $\mathcal{W}(X)$ to $A$ is amenable.
 
 Observe that supramenability of uniformly locally finite metric spaces is invariant by quasi-isometry, because of Proposition 38.
 
-A finitely generated group is supramenable if it so as a metric space, for the combinatorial distance on its Cayley graph with respect to a finite generating set (this definition of supramenability does not depend on the choice of the generating set).
+A finitely generated group is *supramenable* if it so as a metric space, for the combinatorial distance on its Cayley graph with respect to a finite generating set (this definition of supramenability does not depend on the choice of the generating set).
 
 This notion, due to Rosenblatt [Ros2], carries over to not necessarily finitely generated groups, and indeed to topological groups, but we will not use this below.
 
-64\. Definition. Let $X$ be a locally finite metric space; for a point $x\in X$ and a number $r\geq 0$, we denote by $\beta^{X}_{x}(r)$ the cardinality of the closed ball of radius $r$ around $x$ in $X$. The space $X$ is of
+**64. Definition.** *Let $X$ be a locally finite metric space; for a point $x\in X$ and a number $r\geq 0$, we denote by $\beta^X_x(r)$ the cardinality of the closed ball of radius $r$ around $x$ in $X. The space $X$ is of*
 
-$$\begin{aligned}&\text{ {\it subexponential growth } if }\qquad&&\limsup_{r\to\infty}\root r \of{\beta^{X}_{x}(r)}\,=\,1\hspace{113.81102pt}\\ &\text{ {\it exponential growth } if }\qquad&1\,<&\limsup_{r\to\infty}\root r \of{\beta^{X}_{x}(r)}\,<\,\infty\\ &\text{ {\it superexponential growth } if }\qquad&&\limsup_{r\to\infty}\root r \of{\beta^{X}_{x}(r)}\,=\,\infty.\end{aligned}$$
+$$
+\begin{array}{rcl}
+\textit{subexponential growth} & \text{if} & \displaystyle\limsup_{r\to\infty}\sqrt[r]{\beta^X_x(r)}=1\\
+\textit{exponential growth} & \text{if} & \displaystyle 1<\limsup_{r\to\infty}\sqrt[r]{\beta^X_x(r)}<\infty\\
+\textit{superexponential growth} & \text{if} & \displaystyle\limsup_{r\to\infty}\sqrt[r]{\beta^X_x(r)}=\infty.
+\end{array}
+$$
 
-Observe[^7] that any of these holds for some $x\in X$ if and only if it holds for all $x\in X$, and also if and only if it holds for any pair $(X^{\prime},x^{\prime})$ with $X^{\prime}$ quasi-isometric to $X$. In particular, subexponential growth and exponential growth make sense for finitely generated groups, without any mention of a generating set.
+Observe[^7] that any of these holds for some $x\in X$ if and only if it holds for all $x\in X$, and also if and only if it holds for any pair $(X',x')$ with $X'$ quasi-isometric to $X$. In particular, subexponential growth and exponential growth make sense for finitely generated groups, without any mention of a generating set.
 
-65\. Lemma. Inside a locally finite metric space of subexponential growth, any subspace is also of subexponential growth.
+**65. Lemma.** *Inside a locally finite metric space of subexponential growth, any subspace is also of subexponential growth.*
 
-Proof. For a subspace $Y$ of a space $X$, one may choose in the previous definition the point $x$ inside $Y$. Then the lemma follows from the obvious inequality $\beta^{Y}_{x}(r)\leq\beta^{X}_{x}(r)$, for all $r\geq 0$. ∎
+*Proof.* For a subspace $Y$ of a space $X$, one may choose in the previous definition the point $x$ inside $Y$. Then the lemma follows from the obvious inequality $\beta^Y_x(r)\leq\beta^X_x(r)$, for all $r\geq 0$. $\square$
 
-For historical perspective, let us recall that a simple argument going back to [AdVS] shows that a finitely generated group which is of subexponential growth is amenable, and indeed supramenable (Theorem 4.6 in [Ros2]).
+For historical perspective, let us recall that a simple argument going back to [AdVS] shows that a finitely generated group which is of subexponential growth is amenable, and indeed *supramenable* (Theorem 4.6 in [Ros2]).
 
-As a consequence, one has $\iota(X)=0$ for any Cayley graph $X$ of a finitely generated group of subexponential growth. There are further connections between growth and isoperimetry, due to Varopoulos and others. More precisely, consider for example a finitely generated group $G$ generated by a finite set $S$, the corresponding growth function $\beta^{G}_{S}$ defined by
+As a consequence, one has $\iota(X)=0$ for any Cayley graph $X$ of a finitely generated group of subexponential growth. There are further connections between growth and isoperimetry, due to Varopoulos and others. More precisely, consider for example a finitely generated group $G$ generated by a finite set $S$, the corresponding growth function $\beta^G_S$ defined by
 
-$$\beta^{G}_{S}(n)\,=\,|\left\{\,g\in G\,|\,\text{ the $S$-word length of $g$ is at most $n$ }\,\right\}|$$
+$$
+\beta^G_S(n)=\left|\left\{g\in G\mid\text{the }S\text{-word length of }g\text{ is at most }n\right\}\right|
+$$
 
-for all $n\geq 0$, and the isoperimetric profile $I^{G}_{S}$ defined by
+[^7]: Unlike in some other places of this paper (such as Proof 36), we insist here that the distance between two points of $X$ is always *finite*.
 
-$$I^{G}_{S}(n)\,=\,\max_{m\leq n}\quad\min_{F\subset X^{0}\,,\,|F|=m}\,\,\,|\partial F|$$
+for all $n\geq 0$, and the *isoperimetric profile* $I^G_S$ defined by
 
-for all $n\geq 1$, where $X^{0}$ denotes the vertex set of the Cayley graph of $G$ with respect to $S$ (namely $X^{0}=G$!); then, for various classes of groups, there are quite precise estimates relating the growth function $\beta^{G}_{S}$ and the isoperimetric profile $I^{G}_{S};$ see in particular [CoSa] and [PiSa].
+$$
+I^G_S(n)=\max_{m\leq n}\min_{F\subset X^0,\ |F|=m}|\partial F|
+$$
+
+for all $n\geq 1$, where $X^0$ denotes the vertex set of the Cayley graph of $G$ with respect to $S$ (namely $X^0=G!$); then, for various classes of groups, there are quite precise estimates relating the growth function $\beta^G_S$ and the isoperimetric profile $I^G_S$; see in particular [CoSa] and [PiSa].
 
 In our context, the argument of [AdVS] provides the following result.
 
-66\. Theorem. A locally finite metric space of subexponential growth is supramenable.
+**66. Theorem.** *A locally finite metric space of subexponential growth is supramenable.*
 
 Proof. Let $X$ be a locally finite metric space of subexponential growth. By the previous lemma, it is enough to show that $X$ is amenable; we will show that $X$ satisfies the Følner condition.
 
-Consider a finite subset ${\mathcal{R}}$ in the pseudogroup ${\mathcal{W}}(X)$, a point $x_{0}\in X$ and a number $\epsilon>0$. Set
+Consider a finite subset $\mathcal{R}$ in the pseudogroup $\mathcal{W}(X)$, a point $x_0\in X$ and a number $\epsilon>0$. Set
 
-$$C\,=\,\left\lceil\max_{\rho\in{\mathcal{R}}\cup{\mathcal{R}}^{-1}}\sup_{x\in\alpha(\rho)}d(x,\rho(x))\right\rceil.$$
+$$
+C=\left\lceil\max_{\rho\in\mathcal{R}\cup\mathcal{R}^{-1}}\sup_{x\in\alpha(\rho)}d(x,\rho(x))\right\rceil.
+$$
 
 As
 
-$$\limsup_{r\to\infty}\root r \of{\beta^{X}_{x_{0}}(r)}\,=\,1$$
+$$
+\limsup_{r\to\infty}\sqrt[r]{\beta^X_{x_0}(r)}=1
+$$
 
-there exists a strictly increasing sequence of integers $\left(r_{k}\right)_{k\geq 1}$ such that
+there exists a strictly increasing sequence of integers $(r_k)_{k\geq 1}$ such that
 
-$$\lim_{k\to\infty}\frac{\beta^{X}_{x_{0}}(r_{k}+C)}{\beta^{X}_{x_{0}}(r_{k})}\,=\,1.$$
+$$
+\lim_{k\to\infty}\frac{\beta^X_{x_0}(r_k+C)}{\beta^X_{x_0}(r_k)}=1.
+$$
 
 Set
 
-$$F_{k}\,=\,\text{ball of radius}\quad r_{k}\quad\text{centered at}\quad x_{0}\quad\text{in}\quad X$$
+$$
+F_k=\text{ball of radius }r_k\text{ centered at }x_0\text{ in }X
+$$
 
 for all $k\geq 1$.
 
-As $\partial_{\mathcal{R}}F_{k}\subset{\mathcal{N}}_{C}F_{k}\smallsetminus F_{k}$ for all $k\geq 1$, one has
+As $\partial_{\mathcal{R}}F_k\subset\mathcal{N}_C F_k\smallsetminus F_k$ for all $k\geq 1$, one has
 
-$$\lim_{k\to\infty}\frac{|\partial_{\mathcal{R}}F_{k}|}{|F_{k}|}\,=\,0$$
+$$
+\lim_{k\to\infty}\frac{|\partial_{\mathcal{R}}F_k|}{|F_k|}=0
+$$
 
-so that $\left(F_{k}\right)_{k\geq 1}$ is a “Følner sequence”  (see Definition 23), and this ends the proof. ∎
+so that $(F_k)_{k\geq 1}$ is a “Følner sequence” (see Definition 23), and this ends the proof. $\square$
 
-The following criterium for graphs will be used in Section V.2. Recall that a metric space $X$ is long-range connected if there is a constant $C>0$ such that every two points $x$ and $y$ in $X$ can be joined by a finite chain of points
+The following criterium for graphs will be used in Section V.2. Recall that a metric space $X$ is *long-range connected* if there is a constant $C>0$ such that every two points $x$ and $y$ in $X$ can be joined by a finite chain of points
 
-$$x_{0}=x\,,\,x_{1}\,,\,\ldots\,,\,x_{n}=y$$
+$$
+x_0=x,\ x_1,\ \ldots,\ x_n=y
+$$
 
 such that
 
-$$d(x_{i-1},x_{i})\,\leq\,C$$
+$$
+d(x_{i-1},x_i)\leq C
+$$
 
-for all $i\in\{1,\ldots,n\}$ (see Item 0.2-$A_{2}$ in [Gro3]).
+for all $i\in\{1,\ldots,n\}$ (see Item 0.2-$A_2$ in [Gro3]).
 
-67\. Proposition. A connected locally finite graph is supramenable if and only if all its long-range connected subgraphs are amenable.
+**67. Proposition.** *A connected locally finite graph is supramenable if and only if all its long-range connected subgraphs are amenable.*
 
-Proof of the non-trivial implication. Given a graph $X$ which is not supramenable, we have to show that there exists a long-range connected subset $Z$ of its vertex set $X^{0}$ which is not amenable (as a metric space, for the combinatorial distance of $X$).
+*Proof of the non-trivial implication.* Given a graph $X$ which is not supramenable, we have to show that there exists a long-range connected subset $Z$ of its vertex set $X^0$ which is not amenable (as a metric space, for the combinatorial distance of $X$).
 
-By hypothesis, there exists a subset $Y$ of $X^{0}$ and a mapping $\phi\colon Y\to Y$ such that $\sup_{y\in Y}d(\phi(y),y)\leq C$ for some constant $C\geq 0$, and such that $|\phi^{-1}(y)|\geq 2$ for all $y\in Y$. Set $Z={\mathcal{N}}_{C}(Y)$, and let $\left(Z_{i}\right)_{i\in I}$ be an enumeration of the connected components of $Z$. For all $i\in I$, set $Y_{i}=Y\cap Z_{i}$. As $\phi$ is a $C$-bounded perturbation of the identity, one has $\phi^{-1}(Y_{i})\subset Z_{i}$, and it follows that $\phi^{-1}(Y_{i})\subset Y_{i}$, for all $i\in I$. Hence $Y_{i}$ is paradoxical for each $i\in I$. ∎
+By hypothesis, there exists a subset $Y$ of $X^0$ and a mapping $\phi:Y\to Y$ such that $\sup_{y\in Y}d(\phi(y),y)\leq C$ for some constant $C\geq 0$, and such that $|\phi^{-1}(y)|\geq 2$ for all $y\in Y$. Set $Z=\mathcal{N}_{C}(Y)$, and let $(Z_i)_{i\in I}$ be an enumeration of the connected components of $Z$. For all $i\in I$, set $Y_i=Y\cap Z_i$. As $\phi$ is a $C$-bounded perturbation of the identity, one has $\phi^{-1}(Y_i)\subset Z_i$, and it follows that $\phi^{-1}(Y_i)\subset Y_i$, for all $i\in I$. Hence $Y_i$ is paradoxical for each $i\in I$.
+
+$\square$
 
 ## V.2. Examples with trees
 
-Let ${\mathcal{S}}_{2}$ denote the free semigroup on two generators. From the natural word length, one defines on ${\mathcal{S}}_{2}$ a metric making it a uniformly locally finite metric space which is of exponential growth, and indeed paradoxical. Thus, any finitely generated group containing a subsemigroup isomorphic to ${\mathcal{S}}_{2}$ has a paradoxical subspace (the group being viewed as a metric space), and consequently is not supramenable.
+Let $\mathcal{S}_2$ denote the free *semigroup* on two generators. From the natural word length, one defines on $\mathcal{S}_2$ a metric making it a uniformly locally finite metric space which is of exponential growth, and indeed paradoxical. Thus, any finitely generated group containing a subsemigroup isomorphic to $\mathcal{S}_2$ has a paradoxical subspace (the group being viewed as a metric space), and consequently is not supramenable.
 
-68\. Question. Does there exist a finitely generated group which is amenable, not supramenable, and without subsemigroup isomorphic to ${\mathcal{S}}_{2}$ ?
+**68. Question.** Does there exist a finitely generated group which is amenable, not supramenable, and without subsemigroup isomorphic to $\mathcal{S}_2$?
 
-This question is due to Rosenblatt, who conjectured the answer to be negative (see [Ros2], just after Theorem 4.6 and after Corollary 4.20); he also observed the following alternative for a finitely generated solvable group: either the group has a nilpotent subgroup of finite index, and then the group is supramenable, or the group contains ${\mathcal{S}}_{2}$ as a subsemigroup, and then the group is not supramenable (Theorems 4.7 and 4.12 in [Ros2]).
+This question is due to Rosenblatt, who conjectured the answer to be negative (see [Ros2], just after Theorem 4.6 and after Corollary 4.20); he also observed the following alternative for a finitely generated solvable group: either the group has a nilpotent subgroup of finite index, and then the group is supramenable, or the group contains $\mathcal{S}_2$ as a subsemigroup, and then the group is not supramenable (Theorems 4.7 and 4.12 in [Ros2]).
 
 However, Question 68 has been answered positively by the second author as follows.
 
-69\. Examples [Gri4]. For each prime $p$, there exist uncountably many finitely generated $p$-groups which are
+**69. Examples** [Gri4]. *For each prime $p$, there exist uncountably many finitely generated $p$-groups which are*
 
-$\bullet$ of exponential growth,
+- *of exponential growth,*
+- *without any subsemigroup isomorphic to $\mathcal{S}_2$,*
+- *amenable,*
+- *not supramenable.*
 
-$\bullet$ without any subsemigroup isomorphic to ${\mathcal{S}}_{2}$,
+*On the proof.* This involves wreath products[^8] $G=C_p\wr H$, where $C_p$ denotes a cyclic group of order $p$ and where $H$ is one of the $p$-groups of intermediate growth constructed in [Gri2, Gri3].
 
-$\bullet$ amenable,
+To show that $G$ is not supramenable, the idea is to construct a paradoxical binary subtree in an appropriate Cayley graph of $G$. As a torsion group, $G$ does not contain $\mathcal{S}_2$. The two other claims are straightforward.
 
-$\bullet$ not supramenable.
+$\square$
 
-On the proof. This involves wreath products[^8] $G=C_{p}\wr H$, where $C_{p}$ denotes a cyclic group of order $p$ and where $H$ is one of the $p$-groups of intermediate growth constructed in [Gri2, Gri3].
+---
 
-To show that $G$ is not supramenable, the idea is to construct a paradoxical binary subtree in an appropriate Cayley graph of $G$. As a torsion group, $G$ does not contain ${\mathcal{S}}_{2}$. The two other claims are straightforward. ∎
+[^8]: In the English translation of [Gri4], the Russian word for “wreath product” has been incorrectly translated as “amalgamated product”!
 
-70\. Question. Does there exist a finitely generated group which is supramenable and of exponential growth ?
+**70. Question.** Does there exist a finitely generated group which is supramenable and of exponential growth?
 
 This question, formulated as Item 12.9.a and Problem C.12 of [Wag], is still open.
 
-One way to make the question more precise is recorded as Problem 16.11 in the Kourovka Notebook [Kou]: does there exist a finitely generated semigroup $S$ with cancellation having subexponential growth and such that the group of left quotients $G=S^{-1}S$ has exponential growth? (The group of quotients would exist, because the so-called “Ore condition”  holds; see for example Sections 1.10 and 12.4 in [ClPr].) The point is that such a semigroup of subexponential growth is supramenable and that a group of quotients of a supramenable semigroup is a supramenable group.
+One way to make the question more precise is recorded as Problem 16.11 in the *Kourovka Notebook* [Kou]: does there exist a finitely generated semigroup $S$ with cancellation having subexponential growth and such that the group of left quotients $G=S^{-1}S$ has exponential growth? (The group of quotients would exist, because the so-called “Ore condition” holds; see for example Sections 1.10 and 12.4 in [ClPr].) The point is that such a semigroup of subexponential growth is supramenable and that a group of quotients of a supramenable semigroup is a supramenable group.
 
 Here is however a straightforward construction.
 
-71\. Example. There exists a locally finite metric space which is of superexponential growth and which is supramenable.
+**71. Example.** *There exists a locally finite metric space which is of superexponential growth and which is supramenable.*
 
-Proof. Consider a sequence $\left(d_{k}\right)_{k\geq 0}$ of integers $\geq 2$ and a sequence $\left(h_{k}\right)_{k\geq 1}$ of integers $\geq 1$. Let $X$ be a rooted tree in which a vertex at distance $n$ of the root is of degree
+*Proof.* Consider a sequence $(d_k)_{k\geq 0}$ of integers $\geq 2$ and a sequence $(h_k)_{k\geq 1}$ of integers $\geq 1$. Let $X$ be a rooted tree in which a vertex at distance $n$ of the root is of degree
 
-$$\left\{\begin{aligned} d_{k}\qquad\qquad&\text{if}\qquad n=\sum_{j=1}^{k}h_{j}\\
-2\qquad\qquad&\text{otherwise}\end{aligned}\right.$$
+$$
+\left\{
+\begin{aligned}
+d_k\qquad\qquad&\text{if}\qquad n=\sum_{j=1}^{k}h_j\\
+2\qquad\qquad&\text{otherwise}
+\end{aligned}
+\right.
+$$
 
 (given the two sequences, this completely defines the tree up to isomorphism).
 
-If $\liminf_{k\to\infty}h_{k}=\infty$, a long-range connected subspace $Y$ of the vertex set of $X$ cannot satisfy the Gromov condition (compare with Proposition 35 above, i.e. with Corollary 4.2 of [DeSS]). It follows from Proposition 67 that $X$ is supramenable.
+If $\liminf_{k\to\infty}h_k=\infty$, a long-range connected subspace $Y$ of the vertex set of $X$ cannot satisfy the Gromov condition (compare with Proposition 35 above, i.e. with Corollary 4.2 of [DeSS]). It follows from Proposition 67 that $X$ is supramenable.
 
-Now the growth sequence of $X$ with respect to the root, say $x_{0}$, satisfies
+Now the growth sequence of $X$ with respect to the root, say $x_0$, satisfies
 
-$$\beta^{X}_{x_{0}}(n+1)\,\geq\,\prod_{j=0}^{k}d_{j}\qquad\text{for}\qquad n\,=\,\sum_{j=1}^{k}h_{j},$$
+$$
+\beta^X_{x_0}(n+1)\geq\prod_{j=0}^{k}d_j\qquad\text{for}\qquad n=\sum_{j=1}^{k}h_j,
+$$
 
-so that, if the sequence $\left(d_{k}\right)_{k\geq 0}$ is increasing rapidly enough, one has
+so that, if the sequence $(d_k)_{k\geq 0}$ is increasing rapidly enough, one has
 
-$$\limsup_{m\to\infty}\root m \of{\beta^{X}_{x_{0}}(m)}\,=\,\infty$$
+$$
+\limsup_{m\to\infty}\sqrt[m]{\beta^X_{x_0}(m)}=\infty
+$$
 
-and $X$ is of superexponential growth. For example, if $d_{j}=\left(\sum_{i=1}^{j}h_{i}\right)!$, then
+and $X$ is of superexponential growth. For example, if $d_j=\left(\sum_{i=1}^{j}h_i\right)!$, then
 
-$$\beta^{X}_{x_{0}}(n+1)\,\geq\,d_{k}\,=\,n!$$
+$$
+\beta^X_{x_0}(n+1)\geq d_k=n!
+$$
 
-whenever $n=\sum_{j=1}^{k}h_{j}$, and this implies $\limsup_{m\to\infty}\root m \of{\beta^{X}_{x_{0}}(m)}\,=\,\infty$ by Stirling’s formula. ∎
+whenever $n=\sum_{j=1}^{k}h_j$, and this implies $\limsup_{m\to\infty}\sqrt[m]{\beta^X_{x_0}(m)}=\infty$ by Stirling’s formula. \hfill$\square$
 
-72\. Variation on the previous example. There exists a graph of bounded degree which is of exponential growth and which is supramenable.
+**72. Variation on the previous example.** *There exists a graph of bounded degree which is of exponential growth and which is supramenable.*
 
-Proof. Consider a rooted tree $X$ in which a vertex at distance $n$ of the root is of degree
+*Proof.* Consider a rooted tree $X$ in which a vertex at distance $n$ of the root is of degree
 
-$2$ if $(k-1)k\leq n<k^{2}$ for some $k\geq 1$,
-
-$3$ if $k^{2}\leq n<k(k+1)$ for some $k\geq 1$.
+$2$ if $(k-1)k\leq n<k^2$ for some $k\geq1$,  
+$3$ if $k^2\leq n<k(k+1)$ for some $k\geq1$.
 
 The growth function of $X$ with respect to the root satisfies
 
-$$2^{\frac{k(k+1)}{2}}\,\leq\,\beta^{X}\big(k(k+1)\big)\,\leq\,3^{\frac{k(k+1)}{2}}$$
+$$
+2^{\frac{k(k+1)}{2}}\leq\beta^X\big(k(k+1)\big)\leq3^{\frac{k(k+1)}{2}}
+$$
 
-for all $k\geq 1$, so that $X$ is clearly of exponential growth. Example 48 implies that $X$ is supramenable. ∎
+for all $k\geq1$, so that $X$ is clearly of exponential growth. Example 48 implies that $X$ is supramenable. $\square$
 
-73\. Question. Let $G$ and $H$ be two finitely generated groups which are supramenable; is the product $G\times H$ supramenable ?
+**73. Question.** Let $G$ and $H$ be two finitely generated groups which are supramenable; is the product $G\times H$ supramenable ?
 
 This question appears in [Ros2] (just before Proposition 4.21), and the answer is still unknown. Here is however an example, for which we are grateful to Laurent Bartholdi.
 
-74\. Example. There exist two supramenable locally finite metric spaces $X,Y$ such that the direct product $X\times Y$ is not supramenable, for the metric defined by
+**74. Example.** *There exist two supramenable locally finite metric spaces $X,Y$ such that the direct product $X\times Y$ is not supramenable, for the metric defined by*
 
-$$d_{X\times Y}\big((x_{1},y_{1}),(x_{2},y_{2})\big)\,=\,d_{X}(x_{1},x_{2})+d_{Y}(y_{1},y_{2}).$$
+$$
+d_{X\times Y}\big((x_1,y_1),(x_2,y_2)\big)
+=d_X(x_1,x_2)+d_Y(y_1,y_2).
+$$
 
-Proof. Let $\left(h_{k}\right)_{k\geq 1}$ be a strictly increasing sequence of integers $\geq 1$. Let $X$ be a rooted tree in which a vertex at distance $n$ of the root is of degree
+*Proof.* Let $(h_k)_{k\geq1}$ be a strictly increasing sequence of integers $\geq1$. Let $X$ be a rooted tree in which a vertex at distance $n$ of the root is of degree
 
-$$\left\{\begin{aligned} 3\qquad&\text{if}\qquad\sum_{j=0}^{2k}h_{j}\,\leq\,n\,<\,\sum_{j=1}^{2k+1}h_{j}\qquad\text{for some}\quad k\geq 0,\\
-2\qquad&\text{otherwise}\end{aligned}\right.$$
+$$
+\begin{cases}
+3 & \text{if }\displaystyle\sum_{j=0}^{2k}h_j\leq n<\displaystyle\sum_{j=1}^{2k+1}h_j\text{ for some }k\geq0,\\
+2 & \text{otherwise}
+\end{cases}
+$$
 
-(with $\sum_{j=0}^{2k}h_{j}=0$ for $k=0$). And let $Y$ be a rooted tree in which a vertex at distance $n$ of the root is of degree
+(with $\sum_{j=0}^{2k}h_j=0$ for $k=0$). And let $Y$ be a rooted tree in which a vertex at distance $n$ of the root is of degree
 
-$$\left\{\begin{aligned} 3\qquad&\text{if}\qquad\sum_{j=1}^{2k+1}h_{j}\,\leq\,n\,<\,\sum_{j=1}^{2k+2}h_{j}\qquad\text{for some}\quad k\geq 0,\\
-2\qquad&\text{otherwise.}\end{aligned}\right.$$
+$$
+\begin{cases}
+3 & \text{if }\displaystyle\sum_{j=1}^{2k+1}h_j\leq n<\displaystyle\sum_{j=1}^{2k+2}h_j\text{ for some }k\geq0,\\
+2 & \text{otherwise.}
+\end{cases}
+$$
 
-Observe that both $X$ and $Y$ are supramenable, because each of their infinite connected subgraphs has arbitrarily large hanging chains. Observe also that, for each integer $n$, there is either in $X$ or in $Y$ a vertex of degree 3 at distance $n$ of the relevant root. It follows that the product of the two metric spaces defined by $X$ and $Y$, for the distance $d_{X\times Y}$ defined above, contains a paradoxical tree. Consequently, $X\times Y$ is not supramenable. ∎
+Observe that both $X$ and $Y$ are supramenable, because each of their infinite connected subgraphs has arbitrarily large hanging chains. Observe also that, for each integer $n$, there is either in $X$ or in $Y$ a vertex of degree 3 at distance $n$ of the relevant root. It follows that the product of the two metric spaces defined by $X$ and $Y$, for the distance $d_{X\times Y}$ defined above, contains a paradoxical tree. Consequently, $X\times Y$ is not supramenable. $\square$
 
-75\. Paradoxical subtrees in paradoxical graphs. It is known that a paradoxical graph contains a paradoxical tree [BeSc]. It is unknown whether a connected paradoxical graph necessarily contains a paradoxical tree which is spanning, i.e. which contains all vertices of the original graph (this is Problem 2 in Section 4 of [DeSS]).
+**75. Paradoxical subtrees in paradoxical graphs.** It is known that a paradoxical graph contains a paradoxical tree [BeSc]. It is unknown whether a connected paradoxical graph necessarily contains a paradoxical tree which is *spanning*, i.e. which contains all vertices of the original graph (this is Problem 2 in Section 4 of [DeSS]).
 
-However, Benjamini and Schramm have shown that, if $X$ is a paradoxical graph with $\iota(X)\geq n$ for some integer $n\geq 2$, then $X$ has a spanning forest of which every connected component is a tree with one vertex of degree $n-1$ and all other vertices of degree $n+1$. This implies that $X$ has a paradoxical spanning tree.
+However, Benjamini and Schramm have shown that, if $X$ is a paradoxical graph with $\iota(X) \geq n$ for some integer $n \geq 2$, then $X$ has a *spanning forest* of which every connected component is a tree with one vertex of degree $n-1$ and all other vertices of degree $n+1$. This implies that $X$ has a paradoxical *spanning tree*.
 
-76\. A question of V. Trofimov. This appears as Problem 12.87 in the Kourovka Notebook [Kou]. Let $X$ be a connected undirected graph without loops and multiple edges and suppose that its automorphism group $Aut(X)$ acts transitively on the vertices. Is it true that one of the following holds?
+**76. A question of V. Trofimov.** This appears as Problem 12.87 in the Kourovka Notebook [Kou]. Let $X$ be a connected undirected graph without loops and multiple edges and suppose that its automorphism group $Aut(X)$ acts transitively on the vertices. Is it true that one of the following holds?
 
-\(i\) the stabilizer of a vertex of $X$ is finite,
+(i) the stabilizer of a vertex of $X$ is finite,
 
-\(ii\) the action of $Aut(X)$ on the vertices of $X$ admits a non-trivial imprimitivity system $\sigma$ with finite blocks for which the stabilizer of a vertex of the factor-graph $X/\sigma$ in $Aut(X/\sigma)$ is finite,
+(ii) the action of $Aut(X)$ on the vertices of $X$ admits a non-trivial imprimitivity system $\sigma$ with finite blocks for which the stabilizer of a vertex of the factor-graph $X/\sigma$ in $Aut(X/\sigma)$ is finite,
 
-\(iii\) there exists a natural number $n$ such that the graph, obtained from $X$ by adding edges connecting distinct vertices the distance between which in $X$ is at most $n$, contains a tree all of whose vertices have valence $3$.
+(iii) there exists a natural number $n$ such that the graph, obtained from $X$ by adding edges connecting distinct vertices the distance between which in $X$ is at most $n$, contains a tree all of whose vertices have valence $3$.
 
 If the answer to this question was positive, this would imply that a graph of subexponential growth having a transitive group of automorphisms is essentially a Cayley graph of a group.
 
 ## References
 
-- [AdVS] G.M. Adel’son-Vel’skii and Yu. A. Sreider, The Banach mean on groups, Uspehi Mat. Nauk. (N.S.) 12 (1957) no. 6(78), 131–136.
-- [Ady1] S.I. Adyan, The Burnside problem and identites in groups, Springer, Ergebnisse der Math. 95, 1979 \[Russian original: Nauka, 1975\].
-- [Ady2] S.I. Adyan, Random walks on free periodic groups, Math. USSR Izvestiya 21:3 (1983), 425-434 \[Russian original: Izv. Akad. Nauk SSSR Ser. Mat. 46 (1982), no. 6, 1139–1149, 1343\].
-- [Ahl]  L. Ahlfors, Zur Theorie der Überlagerungsflächen, Acta Math. 65 (1935), 157-194.
-- [AkWa] C.A. Akemann and M.E. Walter, Unbounded negative definite functions, Canadian J. Math. 33 (1981), 862-871.
-- [AnaR]  C. Anantharaman-Delaroche and J. Renault, Amenable groupoids, With a foreword by Georges Skandalis and Appendix B by E. Germain. Monographie de L’Enseignement Mathématique 36, 2000.
-- [Anc]  A. Ancona, Théorie du potentiel sur les graphes et les variétés in “École d’été de probabilités de Saint-Flour XVIII - 1988”, Springer Lecture Notes in Math. 1427 (1990), 4–112.
-- [Ano] D.V. Anosov, On the contribution of N.N. Bogolyubov to the theory of dynamical systems, Russian Math. Surveys 49:5 (1994), 5–20.
-- [BeHa]  E. Bédos et P. de la Harpe, Moyennabilité intérieure des groupes : définitions et exemples, Enseign. Math. 32 (1986), 139–157.
-- [Bekk] M.E.B. Bekka, Amenable unitary representations of locally compact groups, Invent. Math. 100 (1990), 383–401.
-- [BekCV] M.E.B. Bekka, P.A. Cherix and A. Valette, Proper affine isometric actions of amenable groups, in “Novikov conjectures, index theorems and rigidity, vol 2”, S.C. Ferry, A. Ranicki and J. Rosenberg Eds, London Math. Soc. Lecture Note Series 227, Cambridge Univ. Press, 1995.
-- [Bekl] L.A. Beklaryan, On the classification of groups of orientation-preserving homeomorphisms of ${\mathbb{R}}$. I. Invariant measures. II. Projectively-invariant measures, Math. USSR Sbornik 187 (1996), 335–364 and 469–494.
-- [BeSc]  I. Benjamini and O. Schramm, Every graph with a positive Cheeger constant contains a tree with a positive Cheeger constant, GAFA, Geom. Funct. Anal. 7 (1997), 403–419.
-- [BiMS] N.L. Biggs, B. Mohar and J. Shawe-Taylor, The spectral radius of infinite graphs, Bull. London Math. Soc. 20 (1988), 116–120.
-- [BlW1]  J. Block and S. Weinberger, Aperiodic tilings, positive scalar curvature, and amenability of spaces, J. of the Amer. Math. Soc. 5 (1992), 907–918.
-- [BlW2]  J. Block and S. Weinberger, Large scale homology theories and geometry, in “Geometric topology, Studies in Advanced Mathematics, Volume 2, Part 1”, W.H. Kazez Ed., American Math. Soc. (1997), 522–569.
-- [Bogl] N.N. Bogolyubov, On some ergodic properties of continuous transformation groups, Nauch. Zap. Kiev Univ. Phys.-Mat. Sb. 4:3 (1939), 45–53 (see also N.N. Bogolyubov, Seclected works, vol 1, Naukova Dumka, Kiev 1969. pp. 561–569).
-- [Bogp] O.V. Bogopolski, Infinite commensurable hyperbolic groups are bi-Lipschitz equivalent, Algebra and Logic, 36, no. 3 (1997), 155–163.
-- [Bol]  B. Bollobás, Graph theory, an introductory course, Springer, Graduate Texts in Mathematics 63, 1979.
-- [Bow] B.H. Bowditch, Continuously many quasiisometry classes of 2-generator groups, Comment. Math. Helv. 73 (1998) 232–236.
-- [Bro]  R. Brooks, The fundamental group and the spectrum of the Laplacian, Comment. Math. Helv. 56 (1981), 581–598.
-- [BrGe] K.S. Brown and R. Geoghegan, An infinite-dimensional torsion-free $FP_{\infty}$ group, Invent. Math. 77 (1984), 367–381.
-- [Bus]  P. Buser, A note on the isoperimetric constant, Ann. Sci. Ecole Norm. Sup. 15 (1982), 213–230.
-- [CaFP] J.W. Cannon, W.J. Floyd and W.R. Parry, Introductory notes on Richard Thompson’s groups, Enseign. Math. 42 (1996), 215–256.
-- [Cha]  C. Champetier, L’espace des groupes de type fini, Topology 39 (2000), 657–-680.
-- [Che]  J. Cheeger, A lower bound for the smallest eigenvalue of the Laplacian, in “Problems in Analysis”, R.C. Gunning Ed., Princeton Univ. Press (1970), 195–199.
-- [ChGr]  J. Cheeger and M. Gromov, $L_{2}$-cohomology and group cohomology, Topology 25 (1986), 189–215.
-- [Cho]  C. Chou, Elementary amenable groups, Illinois J. Math. 24 (1980), 396–407.
-- [ClPr] A.H. Clifford and G.B. Preston, The algebraic theory of semigroups, Volumes I and II, Mathematical Surveys 7, Amer. Math. Soc. 1961 and 1967.
-- [Co1]  A. Connes, On the classification of von Neumann algebras and their automorphisms, Symposia Math. 20 (1976), 435–478.
-- [Co2]  A. Connes, Noncommutative geometry, Academic Press, 1994.
-- [CoFW]  A. Connes, J. Feldman and B. Weiss, An amenable equivalence relation is generated by a single transformation, Ergod. Th. & Dynam. Sys. 1 (1981), 431–450.
-- [CoWe]  A. Connes and B. Weiss, Property T and asymptotically invariant sequences, Israel J. Math. 37 (1980), 209–210.
-- [CoSa]  T. Coulhon and L. Saloff-Coste, Isopérimétrie pour les groupes et les variétés, Revista Mat. Iberoamericana 9 (1993), 293–314.
-- [Cun]  J. Cuntz, K-theoretic amenability for discrete groups, J. für reine angew. Math. 344 (1983), 180–195.
-- [CowH]  M. Cowling and U. Haagerup, Completely bounded multipliers of the Fourier algebra of a simple Lie group of real rank one, Invent. Math. 96 (1989), 507–549.
-- [Day1] M.M. Day, Amenable semigroups , Illinois J. Math. 1 (1957), 509–544.
-- [Day2] M.M. Day, Fixed-point theorems for compact convex sets, Illinois J. Math. 5 (1961), 585–590.
-- [Day3] M.M. Day, Convolutions, means, and spectra, Illinois J. Math. 8 (1964), 100–111.
-- [DeSS] W.A. Deuber, M. Simonovitz and V.T. Sós, A note on paradoxical metric spaces, Studia Math. 30 (1995), 7–23.
-- [Dod]  J. Dodziuk, Difference equations, isoperimetric inequality, and transience of certain random walks, Trans. Amer. Math. Soc. 284 (1984), 787–794.
-- [DoKa]  J. Dodziuk and L. Karp, Spectra and function theory for combinatorial Laplacians, Contemp. Math. 73 (1988), 25–40.
-- [DoKe]  J. Dodziuk and W.S. Kendall, Combinatorial Laplacians and isoperimetric inequality, in “From local times to global geometry, control and physics”, K.D. Elworthy Ed., Pitman Research Notes in Math. Series 150 (1986), 68–74.
-- [DouF]  R. Dougherty and M. Foreman, Banach-Tarski decompositions using sets with the property of Baire, J. Amer. Math. Soc. 7 (1994), 75–124.
-- [Eck]  B. Eckmann, Amenable groups and Euler characteristic, Comment. Math. Helv. 67 (1992), 383–393.
-- [Eff] E.G. Effros, Property $\Gamma$ and Inner Amenability, Proc. Amer. Math. Soc. 47 (1975), 483–486.
-- [Ele1]  G. Elek, The K-theory of Gromov’s translation algebras and the amenability of discrete groups, Proc. Amer. Math. Soc. 125 (1997), no. 9, 2551–2553.
-- [Ele2]  G. Elek, Amenability, $\ell_{p}$-homologies and translation invariant functionals, J. Austral. Math. Soc. Ser. A 65 (1998), no. 1, 111–119.
-- [Eym1]  P. Eymard, Moyennes invariantes et représentations unitaires, Springer Lecture Notes in Math. 300, 1972.
-- [Eym2]  P. Eymard, Initiation à la théorie des groupes moyennables, Springer Lecture Notes in Math. 497 (1975), 89–107.
-- [Fol]  E. Følner, On groups with full Banach mean value, Math. Scand. 3 (1955), 243–254.
-- [Ger]  P. Gerl, Random walks on graphs with a strong isoperimetric inequality, J. Theoret. Probab. 1 (1988), 171–187.
-- [GiH1]  T. Giordano and P. de la Harpe, Groupes de tresses et moyennabilité intérieure, Arkiv för Mat. 29 (1991), 63–72.
-- [GiH2]  T. Giordano and P. de la Harpe, Moyennabilité des groupes dénombrables et actions sur les espaces de Cantor, C. R. Acad. Sci. Paris Sér. I Math. 324 (1997), no. 11, 1255–1258.
-- [Gre1] F.P. Greenleaf, Invariant means on topological groups and their applications, Van Nostrand, 1969.
-- [Gre2] F.P. Greenleaf, Amenable actions of locally compact groups, J. Functional Analysis 4 (1969), 295–315.
-- [Gri1] R.I. Grigorchuk, Symmetrical random walks on discrete groups, in “Multicomponent random systems”, R.L. Dobrushin, Ya. G. Sinai and D. Griffeath Eds, Advances in Probability and Related Topics 6 (Dekker 1980), 285–325.
-- [Gri2] R.I. Grigorchuk, The growth degrees of finitely generated groups and the theory of invariant means, Math. USSR Izv. 25 (1985), 259–300 \[Russian original: Izv. Akad. Nauk. SSSR Ser. Mat. 48 (1984), no. 5, pp. 939–985\].
-- [Gri3] R.I. Grigorchuk, Degrees of growth of $p$-groups and torsion–free groups, Math. USSR Sbornik 54 (1986), 185–205 \[Russian original: Mat. Sb. (N.S.) 126(168) (1985), no. 2, pp. 194–214, 286\].
-- [Gri4] R.I. Grigorchuk, supramenability and the problem of occurence of free semigroups, Functional Analysis and its Applications 21:1 (1987), 64–66 \[Russian original: pp. 74–75\].
-- [Gri5] R.I. Grigorchuk, Topological and metric types of surfaces that regularly cover a closed surface, Math. USSR Izvestiya 34:3 (1990), 517–553 \[Russian original: Izv. Akad. Nauk SSSR Ser. Mat. 53 (1989), no. 3, pp. 498–536, 671\].
-- [Gri6] R.I. Grigorchuk, On a problem of Day on nonelementary amenable groups in the class of finitely presented groups, Math. Notes 60:5 (1996), 580–582 \[Russian original: pp. 774–775\].
-- [Gri7] R.I. Grigorchuk, An example of a finitely presented amenable group which does not belong to the class EG, Mat. Sb. 189, (1998), no. 1, 79–-100.
-- [GriH] R.I. Grigorchuk and P. de la Harpe, On problems related to growth, entropy and spectrum in group theory, J. Dynamical and Control Systems 3 (1997), 51–89.
-- [GrLP]  M. Gromov, J. Lafontaine and P. Pansu, Structures métriques pour les variétés riemanniennes, Cedic / F. Nathan, 1981.
-- [Gro1]  M. Gromov, Volume and bounded cohomology, Publ. IHÉS 56 (1982), 1–99.
-- [Gro2]  M. Gromov, Hyperbolic groups, in “Essays in Group Theory”, S.M. Gerstern Ed., M.S.R.I. Publ. 8, Springer (1987), 75–263.
-- [Gro3]  M. Gromov, Asymptotic invariants of infinite groups, Volume 2 of “Geometric group theory”, Ed. G.A. Niblo and M.A. Roller, London Math. Soc. Lecture Note Series 182, 1993.
-- [Har1]  P. de la Harpe, Moyennabilité de quelques groupes topologiques de dimension infinie, C. R. Acad. Sci. Paris Sér. A-B 277 (1973), A1037–A1040.
-- [Har2]  P. de la Harpe, Moyennabilité du groupe unitaire et propriété $P$ de Schwartz des algèbres de von Neumann, in “Algèbres d’opérateurs (Sém., Les Plans-sur-Bex, 1978)”, Springer Lecture Notes in Math. 725 (1979), 220–227.
-- [Har3]  P. de la Harpe, Classical groups and classical Lie algebras of operators, in “Operator algebras and applications”, Proc. Sympos. Pure Math., Amer. Math. Soc. 38 - 1 (1982), 477–513.
-- [Har4]  P. de la Harpe, Free groups in linear groups, Enseign. Math. 29 (1983), 129–144.
-- [HS1]  P. de la Harpe and G. Skandalis, Un résultat de Tarski sur les actions moyennables de groupes et les partitions paradoxales, Enseign. Math. 32 (1986), 121–138.
-- [HS2]  P. de la Harpe and G. Skandalis, Les réseaux dans les groupes semi-simples ne sont pas intérieurement moyennables, Enseign. Math. 40 (1994), 291–311.
-- [Harr] T.E. Harris, Transient Markov chains with stationary measures, Proc. Amer. Math. Soc. 8 (1957), 937–942.
-- [Hay] W.K. Hayman, Meromorphic functions, Oxford University Press, 1964.
-- [Hel]  A. Ya. Helemskii, The homology of Banach and topological algebras, Kluwer Academic Publishers, 1989 \[Russian original: Moscow University Press, 1986\].
-- [Iwa]  K. Iwasawa, On some types of topological groups, Annals of Math. 50 (1949), 507–557.
-- [Joh] B.E. Johnson, Cohomology in Banach algebras, Mem. Amer. Math. Soc. 127, 1972.
-- [Jol]  P. Jolissaint, Moyennabilité intérieure du groupe $F$ de Thompson, C.R Acad. Sci. Paris Sér. I 325 (1997), no. 1, 61–64.
-- [Kai1]  V. Kaimanovich , Dirichlet norms, capacities and generalized isoperimetric inequalities for Markov operators, Potential Analysis 1 (1992), 61–82.
-- [Kai2]  V. Kaimanovich, Equivalence relations with amenable leaves need not be amenable, in “Topology, ergodic theory, real algebraic geometry”, Amer. Math. Soc. Transl. Ser. 2, 202 (2001) 151–166.
-- [Kai3]  V. Kaimanovich, Amenability, hyperfiniteness, and isoperimetric inequalities, C. R. Acad. Sci. Paris S. I Math. 325 (1997), no. 9, 999–1004.
-- [Kan1]  M. Kanai, Rough isometries and the parabolicity of Riemannian manifolds, J. Math. Soc. Japan 38 (1986), 227–238.
-- [Kan2]  M. Kanai, Analytic inequalities, and rough isometries between non-compact Riemannian manifolds, in “Curvature and topology of Riemannian manifolds - Proceedings, Katata 1985”, Springer Lecture Notes in Math. 1201 (1986), 122–137.
-- [KaWe]  Y. Katznelson and B. Weiss, The classification of non-singular actions, revisited, Ergod. Th. & Dynam. Sys. 11 (1991), 333–348.
-- [Kaz]  D. Kazhdan, Connection of the dual space of a group with the structure of its closed subgroups, Funct. Anal. and its Appl. 1 (1967), 63–65 \[Russian original: Funkcional. Anal. i Priložen. 1 (1967) 71–74\].
-- [Kel] J.L. Kelley, General topology, Van Nostrand, 1955.
-- [Kes1]  H. Kesten, Symmetric random walks on groups, Trans. Amer. Math. Soc. 92 (1959), 336–354.
-- [Kes2]  H. Kesten, Full Banach mean values on countable groups, Math. Scand. 7 (1959), 146–156.
-- [KoNo]  S. Kobayashi and K. Nomizu, Foundations of differential geometry, Volume I, Interscience, 1963.
-- [Kou] V.D. Mazurov and E.I. Khukhro (Editors), Unsolved problems in group theory - The Kourovka notebook, thirteenth augmented edition, Russian Academy of Sciences, Siberian Division, Novosibirsk, 1995.
-- [KPR]  A. Kumjian, D. Pask and I. Raeburn, Cuntz-Krieger algebras of directed graphs, Pacific journal of mathematics 184 (1998), no. 1, 161–174.
-- [KPRR]  A. Kumjian, D. Pask, I. Raeburn and J. Renault, Graphs, groupoids, and Cuntz-Krieger algebras, J. Functional Analysis 144 (1997), 505–541.
-- [Lacz]  M. Laczkovich, Equidecomposability and discrepancy; a solution of Tarski’s circle squaring problem, J. reine angew. Math. (Crelle’s Journal) 404 (1990), 17–117.
-- [Lot]  J. Lott, The zero-in-the-spectrum question, Enseign. Math. 42 (1996), 341–376.
-- [Lub]  A. Lubotzky, Discrete groups, expanding graphs and invariant measures, Birkhäuser, 1994.
-- [McM1]  C. McMullen, Amenability, Poincaré series and quasiconformal maps, Invent. Math. 97 (1989), 95–127.
-- [McM2]  C. McMullen, Riemann surfaces and the geometrization of $3$-manifolds, Bull. Amer. Math. Soc. (N.S.) 27 (1992), 207–216.
-- [MaMT]  S. Markvorsen, S. McGuiness and C. Thomassen, Transient random walks on graphs and metric spaces with applications to hyperbolic surfaces, Proc. London Math. Soc. (3) 64 (1992), 1–20.
-- [Mir]  L. Mirsky, Transversal theory, Academic Press, 1971.
-- [Moh]  B. Mohar, Isoperimetric inequalities, growth, and the spectrum of graphs, Linear Algebra Appl. 103 (1988), 119–131.
-- [Moo] C.C. Moore, Amenable subgroups of semisimple groups and proximal flows, Israel J. Math. 34 (1979), 121–138.
-- [Nam]  I. Namioka, Følner’s condition for amenable semi-groups, Math. Scand. 15 (1964), 18–28.
-- [Nas] C.St.J.A. Nash-Williams, Marriage in denumerable societies, J. Combinatorial Theory A 19 (1975), 335–366.
-- [Nek1]  V. Nekrashevych, On equivalence of nets in hyperbolic spaces, Dopov. Nats. Akad. Nauk Ukr., Mat. Prirodozn. Tekh. Nauki (1997), no. 11, 18–21.
-- [Nek2]  V. Nekrashevych, Quasi-isometric hyperbolic groups are bi-Lipschitz equivalent, Dopov. Nats. Akad. Nauk Ukr., Mat. Prirodozn. Tekh. Nauki (1998), no. 1, 32–35.
-- [NeuH]  H. Neumann, Varieties of groups, Springer, 1967.
-- [NeuJ]  J. von Neumann, Zur allgemeinen Theorie des Masses, Fund. Math. 13 (1929), 73–116 and 333 (= Collected works, vol. I, pp. 599–643).
-- [Nev]  R. Nevanlinna, Analytic functions, Springer, 1970 \[Second German edition 1953\].
-- [Ol1]  A. Yu. Ol’shanskii, On the problem of the existence of an invariant mean on a group, Russian Math. Surveys 35:4 (1980), 180–181 \[Russian original: Uspekhi Mat. Nauk. 35:4 (1980) pp. 199–200\].
-- [Ol2]  A. Yu. Ol’shanskii, Geometry of defining relations in groups, Kluwer Academic Publishers 1991 \[Russian original: Nauka Publ., Moscow, 1989\].
-- [OrWe] D.S. Ornstein and B. Weiss, Entropy and isomorphism theorems for actions of amenable groups, J. d’Analyse Math. 48 (1987), 1–141.
-- [Oss]  R. Ossermann, The isoperimetric inequality, Bull. Amer. Math. Soc. 84 (1978), 1182–1238.
-- [Pap]  P. Papasoglu, Homogeneous trees are bi-Lipschitz equivalent, Geom. Dedicata 54 (1995), 301–306.
-- [Pat] A.T. Paterson, Amenability, Math. Surveys and Monographs 29, Amer. Math. Soc., 1988.
-- [PiSa]  C. Pittet and L. Saloff-Coste, Amenable groups, isoperimetric profiles and random walks, in “Geometric group theory down under (Canberra, 1996)”, de Gruyter (1999), 293–316.
-- [Pop1]  S. Popa, Classification of subfactors and of their endomorphisms, CBMS Lecture Notes 86 Amer. Math. Soc., 1995.
-- [Pop2]  S. Popa, Amenability in the theory of subfactors, Operator algebras and quantum field theory (Rome, 1996), 199–211, Int. Press, Cambridge, MA, 1997.
-- [Pru] W.E. Pruitt, Eigenvalues of non-negative matrices, Ann. Math. Stat. 35 (1964), 1797–1800.
-- [Rei]  H. Reiter, Classical harmonic analysis and locally compact groups, Oxford University Press, 1968.
-- [Ric1] N.W. Rickert, Some properties of locally compact groups, J. Austral. Math. Soc. 7 (1967), 433–454.
-- [Ric2] N.W. Rickert, Amenable groups and groups with the fixed point property, Trans. Amer. Math. Soc. 127 (1967), 221–232.
-- [Ros1] J.M. Rosenblatt, A generalization of Følner’s condition, Math. Scand. 33 (1973), 153–170.
-- [Ros2] J.M. Rosenblatt, Invariant measures and growth conditions, Trans. Amer. Math. Soc. 193 (1974), 33–53.
-- [Sac]  R. Sacksteder, Foliations and pseudogroups, American J. Math. 87 (1965), 79–102.
-- [Sch]  K. Schmidt, Amenability, Kazhdan’s property T, strong ergodicity and invariant means for ergodic group-actions, Ergod. Th. & Dynam. Sys. 1 (1981), 223–236.
-- [Sir] V.L. Sirvanjan, Embedding the group $B(\infty,n)$ in the group $B(2,n)$, Math. USSR Izvestiya 10:1 (1976), 181-189 \[Russian original: Izv. Akad. Nauk SSSR Ser. Mat. 40 (1976), no. 1, pp. 190-208\].
-- [Soa] P.M. Soardi, Potential theory on infinite networks, Springer Lecture Notes in Math. 1590, 1994.
-- [Ste] A.M. Stepin, Approximation of groups and group actions, the Cayley topology, in “Ergodic theory of ${\mathbb{Z}}^{d}$-actions”, M. Pollicott and K. Schmidt Eds, Cambridge Univ. Press (1996), 475–484.
-- [Sto]  S. Stoïlov, Teoria functiilor de o variabila complexa, vol. II, Editura Academiei R. S. Romania, 1954.
-- [Tar]  A. Tarski, Collected papers (4 volumes), Birkhäuser, 1986.
-- [Tar1]  A. Tarski, Sur les fonctions additives dans les classes abstraites et leurs applications au problème de la mesure, C.R. Séances Soc. Sci. Lettres Varsovie, Cl III 22 (1929), 114–117 (= \[Tar\], vol. 1, pp. 245-248).
-- [Tar2]  A. Tarski, Algebraische Fassung des Massproblems, Fund. Math. 31 (1938), 47–66 (= \[Tar\], vol. 2, pp. 453-472).
-- [Tar3]  A. Tarski, Cardinal algebras, Oxford University Press, 1949.
-- [Tit]  J. Tits, Free Subgroups in Linear Groups, J. of Algebra 20 (1979), 250–270.
-- [Var]  N. Varopoulos, Isoperimetric inequalities and Markov chains, J. Functional Analysis 63 (1985), 215–239.
-- [Wag]  S. Wagon, The Banach-Tarski paradox, Cambridge University Press, 1985.
-- [Weis]  B. Weiss, Orbit equivalence of nonsingular actions, in “Théorie ergodique, Les Plans-sur-Bex, 23-29 mars 1980”, Monographie de L’Enseignement Mathématique 29, 1981, 77–107.
-- [Why]  K. Whyte, Amenability, bilipschitz equivalence, and the von Neumann conjecture, Duke Math. J. 99 (1999), no 1, 93–112.
-- [Woe]  W. Woess, Random walks on infinite graphs and groups - a survey on selected topics, Bull. London Math. Soc. 26 (1994), 1–60.
-- [Zim] R.J. Zimmer, Ergodic theory and semi-simple groups, Birkhäuser, 1984.
-- [ZoK] V.A. Zorich and V.M. Kesel’man, On the conformal type of a Riemannian manifold, Functional Analysis and its Applications 30:2 (1996), 106–117 \[Russian Original: pp. 40-55\].
+[AdVS] G.M. Adel’son-Vel’skii and Yu. A. Sreider, *The Banach mean on groups*, Uspehi Mat. Nauk. (N.S.) **12** (1957) no. 6(78), 131–136.
+
+[Ady1] S.I. Adyan, *The Burnside problem and identites in groups*, Springer, Ergebnisse der Math. **95**, 1979 [Russian original: Nauka, 1975].
+
+[Ady2] S.I. Adyan, *Random walks on free periodic groups*, Math. USSR Izvestiya **21:3** (1983), 425-434 [Russian original: Izv. Akad. Nauk SSSR Ser. Mat. 46 (1982), no. 6, 1139–1149, 1343].
+
+[Ahl] L. Ahlfors, *Zur Theorie der Überlagerungsflächen*, Acta Math. **65** (1935), 157-194.
+
+[AkWa] C.A. Akemann and M.E. Walter, *Unbounded negative definite functions*, Canadian J. Math. **33** (1981), 862-871.
+
+[AnaR] C. Anantharaman-Delaroche and J. Renault, *Amenable groupoids*, With a foreword by Georges Skandalis and Appendix B by E. Germain. Monographie de L’Enseignement Mathématique 36, 2000.
+
+[Anc] A. Ancona, *Théorie du potentiel sur les graphes et les variétés* in “École d’été de probabilités de Saint-Flour XVIII - 1988”, Springer Lecture Notes in Math. **1427** (1990), 4–112.
+
+[Ano] D.V. Anosov, *On the contribution of N.N. Bogolyubov to the theory of dynamical systems*, Russian Math. Surveys **49:5** (1994), 5–20.
+
+[BeHa] E. Bédos et P. de la Harpe, *Moyennabilité intérieure des groupes : définitions et exemples*, Enseign. Math. **32** (1986), 139–157.
+
+[Bekk] M.E.B. Bekka, *Amenable unitary representations of locally compact groups*, Invent. Math. **100** (1990), 383–401.
+
+[BekCV] M.E.B. Bekka, P.A. Cherix and A. Valette, *Proper affine isometric actions of amenable groups*, in “Novikov conjectures, index theorems and rigidity, vol 2”, S.C. Ferry, A. Ranicki and J. Rosenberg Eds, London Math. Soc. Lecture Note Series **227**, Cambridge Univ. Press, 1995.
+
+[Bekl] L.A. Beklaryan, *On the classification of groups of orientation-preserving homeomorphisms of* $\mathbb{R}$. *I. Invariant measures. II. Projectively-invariant measures*, Math. USSR Sbornik **187** (1996), 335–364 and 469–494.
+
+[BeSc] I. Benjamini and O. Schramm, *Every graph with a positive Cheeger constant contains a tree with a positive Cheeger constant*, GAFA, Geom. Funct. Anal. **7** (1997), 403–419.
+
+[BiMS] N.L. Biggs, B. Mohar and J. Shawe-Taylor, *The spectral radius of infinite graphs*, Bull. London Math. Soc. **20** (1988), 116–120.
+
+[BlW1] J. Block and S. Weinberger, *Aperiodic tilings, positive scalar curvature, and amenability of spaces*, J. of the Amer. Math. Soc. **5** (1992), 907–918.
+
+[BlW2] J. Block and S. Weinberger, *Large scale homology theories and geometry*, in “Geometric topology, Studies in Advanced Mathematics, Volume 2, Part 1”, W.H. Kazez Ed., American Math. Soc. (1997), 522–569.
+
+[Bogl] N.N. Bogolyubov, *On some ergodic properties of continuous transformation groups*, Nauch. Zap. Kiev Univ. Phys.-Mat. Sb. **4:3** (1939), 45–53 (see also N.N. Bogolyubov, *Selected works*, vol 1, Naukova Dumka, Kiev 1969. pp. 561–569).
+
+[Bogp] O.V. Bogopolski, *Infinite commensurable hyperbolic groups are bi-Lipschitz equivalent*, Algebra and Logic, **36**, no. 3 (1997), 155–163.
+
+[Bol] B. Bollobás, *Graph theory, an introductory course*, Springer, Graduate Texts in Mathematics **63**, 1979.
+
+[Bow] B.H. Bowditch, *Continuously many quasiisometry classes of 2-generator groups*, Comment. Math. Helv. **73** (1998) 232–236.
+
+[Bro] R. Brooks, *The fundamental group and the spectrum of the Laplacian*, Comment. Math. Helv. **56** (1981), 581–598.
+
+[BrGe] K.S. Brown and R. Geoghegan, *An infinite-dimensional torsion-free $FP_{\infty}$ group*, Invent. Math. **77** (1984), 367–381.
+
+[Bus] P. Buser, *A note on the isoperimetric constant*, Ann. Sci. Ecole Norm. Sup. **15** (1982), 213–230.
+
+[CaFP] J.W. Cannon, W.J. Floyd and W.R. Parry, *Introductory notes on Richard Thompson’s groups*, Enseign. Math. **42** (1996), 215–256.
+
+[Cha] C. Champetier, *L’espace des groupes de type fini*, Topology **39** (2000), 657-680.
+
+[Che] J. Cheeger, *A lower bound for the smallest eigenvalue of the Laplacian*, in “Problems in Analysis”, R.C. Gunning Ed., Princeton Univ. Press (1970), 195–199.
+
+[ChGr] J. Cheeger and M. Gromov, *$L_{2}$-cohomology and group cohomology*, Topology **25** (1986), 189–215.
+
+[Cho] C. Chou, *Elementary amenable groups*, Illinois J. Math. **24** (1980), 396–407.
+
+[ClPr] A.H. Clifford and G.B. Preston, *The algebraic theory of semigroups, Volumes I and II*, Mathematical Surveys **7**, Amer. Math. Soc. 1961 and 1967.
+
+[Co1] A. Connes, *On the classification of von Neumann algebras and their automorphisms*, Symposia Math. **20** (1976), 435–478.
+
+[Co2] A. Connes, *Noncommutative geometry*, Academic Press, 1994.
+
+[CoFW] A. Connes, J. Feldman and B. Weiss, *An amenable equivalence relation is generated by a single transformation*, Ergod. Th. & Dynam. Sys. **1** (1981), 431–450.
+
+[CoWe] A. Connes and B. Weiss, *Property T and asymptotically invariant sequences*, Israel J. Math. **37** (1980), 209–210.
+
+[CoSa] T. Coulhon and L. Saloff-Coste, *Isopérimétrie pour les groupes et les variétés*, Revista Mat. Iberoamericana **9** (1993), 293–314.
+
+[Cun] J. Cuntz, *K-theoretic amenability for discrete groups*, J. für reine angew. Math. **344** (1983), 180–195.
+
+[CowH] M. Cowling and U. Haagerup, *Completely bounded multipliers of the Fourier algebra of a simple Lie group of real rank one*, Invent. Math. **96** (1989), 507–549.
+
+[Day1] M.M. Day, *Amenable semigroups* , Illinois J. Math. **1** (1957), 509–544.
+
+[Day2] M.M. Day, *Fixed-point theorems for compact convex sets*, Illinois J. Math. **5** (1961), 585–590.
+
+[Day3] M.M. Day, *Convolutions, means, and spectra*, Illinois J. Math. **8** (1964), 100–111.
+
+[DeSS] W.A. Deuber, M. Simonovitz and V.T. Sós, *A note on paradoxical metric spaces*, Studia Math. **30** (1995), 7–23.
+
+[Dod] J. Dodziuk, *Difference equations, isoperimetric inequality, and transience of certain random walks*,  
+Trans. Amer. Math. Soc. **284** (1984), 787–794.  
+[DoKa] J. Dodziuk and L. Karp, *Spectra and function theory for combinatorial Laplacians*, Contemp.  
+Math. **73** (1988), 25–40.  
+[DoKe] J. Dodziuk and W.S. Kendall, *Combinatorial Laplacians and isoperimetric inequality*, in “From  
+local times to global geometry, control and physics”, K.D. Elworthy Ed., Pitman Research Notes in  
+Math. Series **150** (1986), 68–74.  
+[DouF] R. Dougherty and M. Foreman, *Banach-Tarski decompositions using sets with the property of  
+Baire*, J. Amer. Math. Soc. **7** (1994), 75–124.  
+[Eck] B. Eckmann, *Amenable groups and Euler characteristic*, Comment. Math. Helv. **67** (1992), 383–393.  
+[Eff] E.G. Effros, *Property $\Gamma$ and Inner Amenability*, Proc. Amer. Math. Soc. **47** (1975), 483–486.  
+[Ele1] G. Elek, *The K-theory of Gromov’s translation algebras and the amenability of discrete groups*, Proc.  
+Amer. Math. Soc. **125** (1997), no. 9, 2551–2553.  
+[Ele2] G. Elek, *Amenability, $\ell_p$-homologies and translation invariant functionals*, J. Austral. Math. Soc.  
+Ser. A **65** (1998), no. 1, 111–119.  
+[Eym1] P. Eymard, *Moyennes invariantes et représentations unitaires*, Springer Lecture Notes in Math.  
+**300**, 1972.  
+[Eym2] P. Eymard, *Initiation à la théorie des groupes moyennables*, Springer Lecture Notes in Math. **497**  
+(1975), 89–107.  
+[Fol] E. Følner, *On groups with full Banach mean value*, Math. Scand. **3** (1955), 243–254.  
+[Ger] P. Gerl, *Random walks on graphs with a strong isoperimetric inequality*, J. Theoret. Probab. **1** (1988),  
+171–187.  
+[GiH1] T. Giordano and P. de la Harpe, *Groupes de tresses et moyennabilité intérieure*, Arkiv för Mat. **29**  
+(1991), 63–72.  
+[GiH2] T. Giordano and P. de la Harpe, *Moyennabilité des groupes dénombrables et actions sur les espaces  
+de Cantor*, C. R. Acad. Sci. Paris Sér. I Math. **324** (1997), no. 11, 1255–1258.  
+[Gre1] F.P. Greenleaf, *Invariant means on topological groups and their applications*, Van Nostrand, 1969.  
+[Gre2] F.P. Greenleaf, *Amenable actions of locally compact groups*, J. Functional Analysis **4** (1969), 295–  
+315.  
+[Gri1] R.I. Grigorchuk, *Symmetrical random walks on discrete groups*, in “Multicomponent random sys-  
+tems”, R.L. Dobrushin, Ya. G. Sinai and D. Griffeath Eds, Advances in Probability and Related  
+Topics **6** (Dekker 1980), 285–325.  
+[Gri2] R.I. Grigorchuk, *The growth degrees of finitely generated groups and the theory of invariant means*,  
+Math. USSR Izv. **25** (1985), 259–300 [Russian original: Izv. Akad. Nauk. SSSR Ser. Mat. **48** (1984),  
+no. 5, pp. 939–985].  
+[Gri3] R.I. Grigorchuk, *Degrees of growth of $p$-groups and torsion-free groups*, Math. USSR Sbornik **54**  
+(1986), 185–205 [Russian original: Mat. Sb. (N.S.) 126(168) (1985), no. 2, pp. 194–214, 286].  
+[Gri4] R.I. Grigorchuk, *supramenability and the problem of occurence of free semigroups*, Functional Anal-  
+ysis and its Applications **21:1** (1987), 64–66 [Russian original: pp. 74–75].  
+[Gri5] R.I. Grigorchuk, *Topological and metric types of surfaces that regularly cover a closed surface*, Math.  
+USSR Izvestiya **34:3** (1990), 517–553 [Russian original: Izv. Akad. Nauk SSSR Ser. Mat. **53** (1989),  
+no. 3, pp. 498–536, 671].  
+[Gri6] R.I. Grigorchuk, *On a problem of Day on nonelementary amenable groups in the class of finitely  
+presented groups*, Math. Notes **60:5** (1996), 580–582 [Russian original: pp. 774–775].  
+[Gri7] R.I. Grigorchuk, *An example of a finitely presented amenable group which does not belong to the  
+class EG*, Mat. Sb. **189**, (1998), no. 1, 79–100.  
+[GriH] R.I. Grigorchuk and P. de la Harpe, *On problems related to growth, entropy and spectrum in group  
+theory*, J. Dynamical and Control Systems **3** (1997), 51–89.  
+[GrLP] M. Gromov, J. Lafontaine and P. Pansu, *Structures métriques pour les variétés riemanniennes*,  
+Cedic / F. Nathan, 1981.
+
+[Gro1] M. Gromov, *Volume and bounded cohomology*, Publ. IHÉS **56** (1982), 1–99.
+
+[Gro2] M. Gromov, *Hyperbolic groups*, in “Essays in Group Theory”, S.M. Gerstern Ed., M.S.R.I. Publ.  
+**8**, Springer (1987), 75–263.
+
+[Gro3] M. Gromov, *Asymptotic invariants of infinite groups*, Volume 2 of “Geometric group theory”, Ed.  
+G.A. Niblo and M.A. Roller, London Math. Soc. Lecture Note Series **182**, 1993.
+
+[Har1] P. de la Harpe, *Moyennabilité de quelques groupes topologiques de dimension infinie*, C. R. Acad.  
+Sci. Paris Sér. A-B **277** (1973), A1037–A1040.
+
+[Har2] P. de la Harpe, *Moyennabilité du groupe unitaire et propriété de Schwartz des algèbres de von*  
+*Neumann*, in “Algèbres d’opérateurs (Sém., Les Plans-sur-Bex, 1978)”, Springer Lecture Notes in  
+Math. **725** (1979), 220–227.
+
+[Har3] P. de la Harpe, *Classical groups and classical Lie algebras of operators*, in “Operator algebras and*  
+*applications”,* Proc. Sympos. Pure Math., Amer. Math. Soc. **38 - 1** (1982), 477–513.
+
+[Har4] P. de la Harpe, *Free groups in linear groups*, Enseign. Math. **29** (1983), 129–144.
+
+[HS1] P. de la Harpe and G. Skandalis, *Un résultat de Tarski sur les actions moyennables de groupes et*  
+*les partitions paradoxales*, Enseign. Math. **32** (1986), 121–138.
+
+[HS2] P. de la Harpe and G. Skandalis, *Les réseaux dans les groupes semi-simples ne sont pas*  
+*intérieurement moyennables*, Enseign. Math. **40** (1994), 291–311.
+
+[Harr] T.E. Harris, *Transient Markov chains with stationary measures*, Proc. Amer. Math. Soc. **8** (1957),  
+937–942.
+
+[Hay] W.K. Hayman, *Meromorphic functions*, Oxford University Press, 1964.
+
+[Hel] A. Ya. Helemskii, *The homology of Banach and topological algebras*, Kluwer Academic Publishers,  
+1989 [Russian original: Moscow University Press, 1986].
+
+[Iwa] K. Iwasawa, *On some types of topological groups*, Annals of Math. **50** (1949), 507–557.
+
+[Joh] B.E. Johnson, *Cohomology in Banach algebras*, Mem. Amer. Math. Soc. **127**, 1972.
+
+[Jol] P. Jolissaint, *Moyennabilité intérieure du groupe $F$ de Thompson*, C.R Acad. Sci. Paris Sér. I **325**  
+(1997), no. 1, 61–64.
+
+[Kai1] V. Kaimanovich, *Dirichlet norms, capacities and generalized isoperimetric inequalities for Markov*  
+*operators*, Potential Analysis **1** (1992), 61–82.
+
+[Kai2] V. Kaimanovich, *Equivalence relations with amenable leaves need not be amenable*, in “Topology,  
+ergodic theory, real algebraic geometry”, Amer. Math. Soc. Transl. Ser. 2, **202** (2001) 151–166.
+
+[Kai3] V. Kaimanovich, *Amenability, hyperfiniteness, and isoperimetric inequalities*, C. R. Acad. Sci. Paris  
+S. I Math. **325** (1997), no. 9, 999–1004.
+
+[Kan1] M. Kanai, *Rough isometries and the parabolicity of Riemannian manifolds*, J. Math. Soc. Japan  
+**38** (1986), 227–238.
+
+[Kan2] M. Kanai, *Analytic inequalities, and rough isometries between non-compact Riemannian manifolds*,  
+in “Curvature and topology of Riemannian manifolds - Proceedings, Katata 1985”, Springer Lecture  
+Notes in Math. **1201** (1986), 122–137.
+
+[KaWe] Y. Katznelson and B. Weiss, *The classification of non-singular actions, revisited*, Ergod. Th. &  
+Dynam. Sys. **11** (1991), 333–348.
+
+[Kaz] D. Kazhdan, *Connection of the dual space of a group with the structure of its closed subgroups*,  
+Funct. Anal. and its Appl. **1** (1967), 63–65 [Russian original: Funkcional. Anal. i Priložen. **1** (1967)  
+71–74].
+
+[Kel] J.L. Kelley, *General topology*, Van Nostrand, 1955.
+
+[Kes1] H. Kesten, *Symmetric random walks on groups*, Trans. Amer. Math. Soc. **92** (1959), 336–354.
+
+[Kes2] H. Kesten, *Full Banach mean values on countable groups*, Math. Scand. **7** (1959), 146–156.
+
+[KoNo] S. Kobayashi and K. Nomizu, *Foundations of differential geometry, Volume I*, Interscience, 1963.
+
+[Kou] V.D. Mazurov and E.I. Khukhro (Editors), *Unsolved problems in group theory - The Kourovka*  
+*notebook, thirteenth augmented edition*, Russian Academy of Sciences, Siberian Division, Novosibirsk,  
+1995.
+
+[KPR] A. Kumjian, D. Pask and I. Raeburn, Cuntz-Krieger algebras of directed graphs, Pacific journal of mathematics 184 (1998), no. 1, 161–174.
+[KPRR] A. Kumjian, D. Pask, I. Raeburn and J. Renault, Graphs, groupoids, and Cuntz-Krieger algebras, J. Functional Analysis 144 (1997), 505–541.
+[Lacz] M. Laczkovich, Equidecomposability and discrepancy; a solution of Tarski’s circle squaring problem, J. reine angew. Math. (Crelle’s Journal) 404 (1990), 17–117.
+[Lot] J. Lott, The zero-in-the-spectrum question, Enseign. Math. 42 (1996), 341–376.
+[Lub] A. Lubotzky, Discrete groups, expanding graphs and invariant measures, Birkhäuser, 1994.
+[McM1] C. McMullen, Amenability, Poincaré series and quasiconformal maps, Invent. Math. 97 (1989), 95–127.
+[McM2] C. McMullen, Riemann surfaces and the geometrization of $3$-manifolds, Bull. Amer. Math. Soc. (N.S.) 27 (1992), 207–216.
+[MaMT] S. Markvorsen, S. McGuiness and C. Thomassen, Transient random walks on graphs and metric spaces with applications to hyperbolic surfaces, Proc. London Math. Soc. (3) 64 (1992), 1–20.
+[Mir] L. Mirsky, Transversal theory, Academic Press, 1971.
+[Moh] B. Mohar, Isoperimetric inequalities, growth, and the spectrum of graphs, Linear Algebra Appl. 103 (1988), 119–131.
+[Moo] C.C. Moore, Amenable subgroups of semisimple groups and proximal flows, Israel J. Math. 34 (1979), 121–138.
+[Nam] I. Namioka, Følner’s condition for amenable semi-groups, Math. Scand. 15 (1964), 18–28.
+[Nas] C.St.J.A. Nash-Williams, Marriage in denumerable societies, J. Combinatorial Theory A 19 (1975), 335–366.
+[Nek1] V. Nekrashevych, On equivalence of nets in hyperbolic spaces, Dopov. Nats. Akad. Nauk Ukr., Mat. Prirodozn. Tekh. Nauki (1997), no. 11, 18–21.
+[Nek2] V. Nekrashevych, Quasi-isometric hyperbolic groups are bi-Lipschitz equivalent, Dopov. Nats. Akad. Nauk Ukr., Mat. Prirodozn. Tekh. Nauki (1998), no. 1, 32–35.
+[NeuH] H. Neumann, Varieties of groups, Springer, 1967.
+[NeuJ] J. von Neumann, Zur allgemeinen Theorie des Masses, Fund. Math. 13 (1929), 73–116 and 333 (= Collected works, vol. I, pp. 599–643).
+[Nev] R. Nevanlinna, Analytic functions, Springer, 1970 [Second German edition 1953].
+[Ol1] A. Yu. Ol’shanskii, On the problem of the existence of an invariant mean on a group, Russian Math. Surveys 35:4 (1980), 180–181 [Russian original: Uspekhi Mat. Nauk. 35:4 (1980) pp. 199–200].
+[Ol2] A. Yu. Ol’shanskii, Geometry of defining relations in groups, Kluwer Academic Publishers 1991 [Russian original: Nauka Publ., Moscow, 1989].
+[OrWe] D.S. Ornstein and B. Weiss, Entropy and isomorphism theorems for actions of amenable groups, J. d’Analyse Math. 48 (1987), 1–141.
+[Oss] R. Ossermann, The isoperimetric inequality, Bull. Amer. Math. Soc. 84 (1978), 1182–1238.
+[Pap] P. Papasoglu, Homogeneous trees are bi-Lipschitz equivalent, Geom. Dedicata 54 (1995), 301–306.
+[Pat] A.T. Paterson, Amenability, Math. Surveys and Monographs 29, Amer. Math. Soc., 1988.
+[PiSa] C. Pittet and L. Saloff-Coste, Amenable groups, isoperimetric profiles and random walks, in “Geometric group theory down under (Canberra, 1996)”, de Gruyter (1999), 293–316.
+[Pop1] S. Popa, Classification of subfactors and of their endomorphisms, CBMS Lecture Notes 86 Amer. Math. Soc., 1995.
+[Pop2] S. Popa, Amenability in the theory of subfactors, Operator algebras and quantum field theory (Rome, 1996), 199–211, Int. Press, Cambridge, MA, 1997.
+[Pru] W.E. Pruitt, Eigenvalues of non-negative matrices, Ann. Math. Stat. 35 (1964), 1797–1800.
+[Rei] H. Reiter, Classical harmonic analysis and locally compact groups, Oxford University Press, 1968.
+[Ric1] N.W. Rickert, Some properties of locally compact groups, J. Austral. Math. Soc. 7 (1967), 433–454.
+[Ric2] N.W. Rickert, Amenable groups and groups with the fixed point property, Trans. Amer. Math. Soc. 127 (1967), 221–232.
+
+[Ros1] J.M. Rosenblatt, *A generalization of Følner’s condition*, Math. Scand. **33** (1973), 153–170.  
+[Ros2] J.M. Rosenblatt, *Invariant measures and growth conditions*, Trans. Amer. Math. Soc. **193** (1974), 33–53.  
+[Sac] R. Sacksteder, *Foliations and pseudogroups*, American J. Math. **87** (1965), 79–102.  
+[Sch] K. Schmidt, *Amenability, Kazhdan’s property T, strong ergodicity and invariant means for ergodic group-actions*, Ergod. Th. & Dynam. Sys. **1** (1981), 223–236.  
+[Sir] V.L. Sirvanjan, *Embedding the group $B(\infty,n)$ in the group $B(2,n)$*, Math. USSR Izvestiya **10:1** (1976), 181-189 [Russian original: Izv. Akad. Nauk SSSR Ser. Mat. **40** (1976), no. 1, pp. 190-208].  
+[Soa] P.M. Soardi, *Potential theory on infinite networks*, Springer Lecture Notes in Math. **1590**, 1994.  
+[Ste] A.M. Stepin, *Approximation of groups and group actions, the Cayley topology*, in “Ergodic theory of $\mathbb{Z}^d$-actions”, M. Pollicott and K. Schmidt Eds, Cambridge Univ. Press (1996), 475–484.  
+[Sto] S. Stoïlov, *Teoria functiilor de o variabila complexa*, vol. II, Editura Academiei R. S. Romania, 1954.  
+[Tar] A. Tarski, *Collected papers (4 volumes)*, Birkhäuser, 1986.  
+[Tar1] A. Tarski, *Sur les fonctions additives dans les classes abstraites et leurs applications au problème de la mesure*, C.R. Séances Soc. Sci. Lettres Varsovie, Cl III **22** (1929), 114–117 (= [Tar], vol. 1, pp. 245-248).  
+[Tar2] A. Tarski, *Algebraische Fassung des Massproblems*, Fund. Math. **31** (1938), 47–66 (= [Tar], vol. 2, pp. 453-472).  
+[Tar3] A. Tarski, *Cardinal algebras*, Oxford University Press, 1949.  
+[Tit] J. Tits, *Free Subgroups in Linear Groups*, J. of Algebra **20** (1979), 250–270.  
+[Var] N. Varopoulos, *Isoperimetric inequalities and Markov chains*, J. Functional Analysis **63** (1985), 215–239.  
+[Wag] S. Wagon, *The Banach-Tarski paradox*, Cambridge University Press, 1985.  
+[Weis] B. Weiss, *Orbit equivalence of nonsingular actions*, in “Théorie ergodique, Les Plans-sur-Bex, 23-29 mars 1980”, Monographie de L’Enseignement Mathématique **29**, 1981, 77–107.  
+[Why] K. Whyte, *Amenability, bilipschitz equivalence, and the von Neumann conjecture*, Duke Math. J. **99** (1999), no 1, 93–112.  
+[Woe] W. Woess, *Random walks on infinite graphs and groups - a survey on selected topics*, Bull. London Math. Soc. **26** (1994), 1–60.  
+[Zim] R.J. Zimmer, *Ergodic theory and semi-simple groups*, Birkhäuser, 1984.  
+[ZoK] V.A. Zorich and V.M. Kesel’man, *On the conformal type of a Riemannian manifold*, Functional Analysis and its Applications **30:2** (1996), 106–117 [Russian Original: pp. 40-55].
 
 ## VI. Comments and corrections (March 2016)
 
-On the article by Deuber, Simonovits and Sós, and their terminology of exponential growth. There is an annotated version of the 1995 version, dated 2004 \[DeSS–04\], and an exposition of related material \[ElSo–05\]. In the annotated version, the authors observe that their terminology of exponential growth is not standard in the group theory literature.
+**On the article by Deuber, Simonovits and Sós, and their terminology of exponential growth.** There is an annotated version of the 1995 version, dated 2004 [DeSS–04], and an exposition of related material [ElSo–05]. In the annotated version, the authors observe that their terminology of exponential growth is not standard in the group theory literature.
 
-On No. 11 and elementary amenable groups. Let $B_{0}$ denote the class consisting of all finite groups and the infinite cyclic group. The following fact was shown by Chou and refined by Osin \[Osin–02, Theorem 2.1\]: the class $EG$ of elementary amenable groups is the smallest class of groups which contains the trivial group $\{1\}$, which is closed under taking direct limits, and which is such that a group $G$ is in $EG$ whenever there exists an extension $\{1\}\to N\to G\to Q\to\{1\}$ with $N\in EG$ and $Q\in B_{0}$.
+**On No. 11 and elementary amenable groups.** Let $B_0$ denote the class consisting of all finite groups and the infinite cyclic group. The following fact was shown by Chou and refined by Osin [Osin–02, Theorem 2.1]: the class $EG$ of elementary amenable groups is the smallest class of groups which contains the trivial group $\{1\}$, which is closed under taking direct limits, and which is such that a group $G$ is in $EG$ whenever there exists an extension $\{1\}\to N\to G\to Q\to\{1\}$ with $N\in EG$ and $Q\in B_0$.
 
 Nekrashevych \[Nekr\] has recently discovered examples of finitely generated infinite groups that are simple, periodic, and of intermediate growth. In particular they are amenable (because of intermediate growth) and not elementary amenable (either because infinite finitely generated simple groups cannot be elementary amenable, or because infinite finitely generated periodic groups cannot be elementary amenable – both observations go back to Chou).
 
-On No. 13 and the space of marked groups. The space of marked groups has received a considerable amount of attention. Besides the articles cited in No. 13, we indicate \[ChGu–05\], \[CoGP–07\], and \[BCGS–14\].
+**On No. 13 and the space of marked groups.** The space of marked groups has received a considerable amount of attention. Besides the articles cited in No. 13, we indicate \[ChGu–05\], \[CoGP–07\], and \[BCGS–14\].
 
 See also \[WeWi, Corollary 6.25\] for an original proof of the existence of finitely generated groups that are amenable and are not elementary amenable: in the appropriate space of marked groups, the set of amenable groups is Borel and the set of elementary amenable groups is not.
 
-On No. 14 and subexponentially amenable groups. There are amenable groups (i.e. groups in $AG$) that are not subexponentially amenable (i.e. not in $BG$). Indeed, the so-called *Basilica group* was first shown to be not in $BG$ \[GrZu–02\], and later shown to be amenable \[BaVi–05\]. The method of Bartholdi and Virag was streamlined and generalized in \[Kaim–05\]. Further examples can be found in \[Ersc–06\], \[Brie–09\], \[BaKN–10\]. The finitely generated amenable simple groups that appear in \[JuMo–13\] are also amenable and not subexponentially amenable.
+**On No. 14 and subexponentially amenable groups.** There are amenable groups (i.e. groups in $AG$) that are not subexponentially amenable (i.e. not in $BG$). Indeed, the so-called *Basilica group* was first shown to be not in $BG$ \[GrZu–02\], and later shown to be amenable \[BaVi–05\]. The method of Bartholdi and Virag was streamlined and generalized in \[Kaim–05\]. Further examples can be found in \[Ersc–06\], \[Brie–09\], \[BaKN–10\]. The finitely generated amenable simple groups that appear in \[JuMo–13\] are also amenable and not subexponentially amenable.
 
-On Nos. 15 and 24, Ahlfors’ notion of regular exhaustion, and Bogolyubov’s ideas on amenability for topological groups. In \[Roe–88\], there is a discussion of regular exhaustion, introduced by Ahlfors in 1935 \[Ahl\]. In \[GrHa\], there is a discussion of Bogolyubov’s ideas on amenability, in his 1939 article \[BogL\] which went almost unnoticed.
+**On Nos. 15 and 24, Ahlfors’ notion of regular exhaustion, and Bogolyubov’s ideas on amenability for topological groups.** In \[Roe–88\], there is a discussion of regular exhaustion, introduced by Ahlfors in 1935 \[Ahl\]. In \[GrHa\], there is a discussion of Bogolyubov’s ideas on amenability, in his 1939 article \[BogL\] which went almost unnoticed.
 
 There is an exposition of basic material on amenability of topological groups (and the important case of locally compact groups) in Chapter II.G of \[BeHV–08\].
 
-On No. 15, amenability of groups and cellular automata. Let $G$ be a group and $A$ a finite set. Equip $A^{G}=\{u\colon G\to A\}$ with its *prodiscrete topology* (i.e. the topology of pointwise convergence) and with the *shift action* of $G$ defined by $gu(h):=u(g^{-1}h)$ for all $g,h\in G$ and $u\in A^{G}$. A *cellular automaton* over $G$ is a continuous map $\tau\colon A^{G}\to A^{G}$ that is $G$-equivariant, i.e., satisfies $\tau(gu)=g\tau(u)$ for all $g\in G$ and $u\in A^{G}$. For two maps $u,v\in A^{G}$ write $u\approx v$ if they coincide outside of a finite subset of $G$. It is clear that $\approx$ is an equivalence relation. A map $\tau\colon A^{G}\to A^{G}$ is said to be *pre-injective* if its restriction to each $\approx$-equivalence class is injective. Then the *Garden of Eden theorem* \[CeMS–99\] (see also \[Gro–99b\]), originally established by Moore \[Moo–63\] and Myhill \[Myh–63\] for $G=\mathbf{Z}$, states that a cellular automaton over an amenable group is surjective if and only if it is pre-injective. It follows from\[Bart–10\] that if a group $G$ is non-amenable then there exist cellular automata over $G$ that are surjective but not pre-injective. Thus, the Garden of Eden theorem yields a characterization of amenability for groups in terms of cellular automata. For more on the Garden of Eden theorem (consequences and variations) we refer to \[CeCo–10\].
+**On No. 15, amenability of groups and cellular automata.** Let $G$ be a group and $A$ a finite set. Equip $A^{G}=\{u\colon G\to A\}$ with its *prodiscrete topology* (i.e. the topology of pointwise convergence) and with the *shift action* of $G$ defined by $gu(h):=u(g^{-1}h)$ for all $g,h\in G$ and $u\in A^{G}$. A *cellular automaton* over $G$ is a continuous map $\tau\colon A^{G}\to A^{G}$ that is $G$-equivariant, i.e., satisfies $\tau(gu)=g\tau(u)$ for all $g\in G$ and $u\in A^{G}$. For two maps $u,v\in A^{G}$ write $u\approx v$ if they coincide outside of a finite subset of $G$. It is clear that $\approx$ is an equivalence relation. A map $\tau\colon A^{G}\to A^{G}$ is said to be *pre-injective* if its restriction to each $\approx$-equivalence class is injective. Then the *Garden of Eden theorem* \[CeMS–99\] (see also \[Gro–99b\]), originally established by Moore \[Moo–63\] and Myhill \[Myh–63\] for $G=\mathbf{Z}$, states that a cellular automaton over an amenable group is surjective if and only if it is pre-injective. It follows from \[Bart–10\] that if a group $G$ is non-amenable then there exist cellular automata over $G$ that are surjective but not pre-injective. Thus, the *Garden of Eden theorem* yields a characterization of amenability for groups in terms of cellular automata. For more on the *Garden of Eden theorem* (consequences and variations) we refer to \[CeCo–10\].
 
-On No. 17, inner amenability, and coamenability. An old question on inner amenability from [Eff] has been solved in \[Vaes–12\].
+**On No. 17, inner amenability, and coamenability.** An old question on inner amenability from [Eff] has been solved in [Vaes–12].
 
-Several claims of Theorem 5 in \[BeHa\] have to be corrected, as in \[Stal–06, Section 3\].
+Several claims of Theorem 5 in [BeHa] have to be corrected, as in [Stal–06, Section 3].
 
-For the notion of coamenability of a subgroup of a group, see also \[MoPo–03\] and \[Pest–03\].
+For the notion of coamenability of a subgroup of a group, see also [MoPo–03] and [Pest–03].
 
-On Definition 18, Question 22, and Tarski numbers. There are other definitions of Tarski numbers, see \[ErSP–15, Appendix A\]. Since 1999, there has been some progress on understanding of Tarski numbers. For example, there are $2$-generated non-amenable groups with arbitrarily large Tarski numbers, there are groups which we know have Tarski number exactly $5$, or $6$, and every number $\tau\geq 4$ is the Tarski number of some faithful transitive action of a finitely generated free group. See \[OzSa–13\], \[ErSP–15\], \[Gola–a\], and \[Gola–b\].
+**On Definition 18, Question 22, and Tarski numbers.** There are other definitions of Tarski numbers, see [ErSP–15, Appendix A]. Since 1999, there has been some progress on understanding of Tarski numbers. For example, there are $2$-generated non-amenable groups with arbitrarily large Tarski numbers, there are groups which we know have Tarski number exactly $5$, or $6$, and every number $\tau \geq 4$ is the Tarski number of some faithful transitive action of a finitely generated free group. See [OzSa–13], [ErSP–15], [Gola–a], and [Gola–b].
 
-On Definition 29 and the reference \[GrLP\]. In its second edition, this book has been considerably expanded \[Gro–99a\].
+**On Definition 29 and the reference [GrLP].** In its second edition, this book has been considerably expanded [Gro–99a].
 
-On Definition 30 and the terminology “doubling condition”. It is unfortunate that this terminology is used in several incompatible meanings. Some authors use them in our sense, see e.g. \[Kapo–02\]. But many more authors use them in a completely different meaning, most often for metric spaces with measures, and occasionally for metric spaces as such; see e.g. \[Gro–99a\], \[Hein–01\] and \[LoVi–07\].
+**On Definition 30 and the terminology “doubling condition”.** It is unfortunate that this terminology is used in several incompatible meanings. Some authors use them in our sense, see e.g. [Kapo–02]. But many more authors use them in a completely different meaning, most often for metric spaces with measures, and occasionally for metric spaces as such; see e.g. [Gro–99a], [Hein–01] and [LoVi–07].
 
-More precisely, a metric space $X$ is called *doubling* if there exists a constant $C>0$ such that, for all $d>0$, any subset of $X$ of diameter at most $d$ can be covered by $C$ subsets of $X$ of diametrer at most $d/2$ \[Hein–01, Definition 10.13\]. The doubling metric spaces are precisely the spaces of *finite Assouad dimension*; compare \[Hein–01, Definition 10.15\].
+More precisely, a metric space $X$ is called *doubling* if there exists a constant $C > 0$ such that, for all $d > 0$, any subset of $X$ of diameter at most $d$ can be covered by $C$ subsets of $X$ of diameter at most $d/2$ [Hein–01, Definition 10.13]. The doubling metric spaces are precisely the spaces of *finite Assouad dimension*; compare [Hein–01, Definition 10.15].
 
-In retrospect, our terminology for the notion of Defintion 30 was unfortunate.
+In retrospect, our terminology for the notion of Definition 30 was unfortunate.
 
 A change of terminology there should have some effect on the terminology “doubling characteristic distance” of No. 53.
 
-On Section III.1, discrete and locally finite metric spaces, and uniform notions. In the published version, just before Defintion 28, we have unfortunately used the word “discrete” for what should be “locally finite”.
+**On Section III.1, discrete and locally finite metric spaces, and uniform notions.** In the published version, just before Definition 28, we have unfortunately used the word “discrete” for what should be “locally finite”.
 
 For a metric space $(X,d)$, the four following properties should not be confused:
 
-1.  $(X,d)$ is *discrete* if, for every $x\in X$, there exists $\delta_{x}>0$ such that $d(x,y)\geq\delta_{x}$ for all $y\in X\smallsetminus\{x\}$; note that $(X,d)$ is discrete if and only if the topology on $X$ defined by $d$ is discrete;
+- $(X,d)$ is *discrete* if, for every $x \in X$, there exists $\delta_x > 0$ such that $d(x,y) \geq \delta_x$ for all $y \in X \smallsetminus \{x\}$; note that $(X,d)$ is discrete if and only if the topology on $X$ defined by $d$ is discrete;
+- $(X,d)$ is *uniformly discrete* if there exists $\delta > 0$ such that $d(x,y) \geq \delta$ for all $x,y \in X$ such that $x \neq y$;
+- $(X,d)$ is *locally finite* if every subset of $X$ of finite diameter is finite;
+- $(X,d)$ is *uniformly locally finite* if, for every $D \geq 0$, there exists a constant $C$ such that every subset of $X$ of diameter at most $D$ has at most $C$ elements.
 
-2.  $(X,d)$ is *uniformly discrete* if there exists $\delta>0$ such that $d(x,y)\geq\delta$ for all $x,y\in X$ such that $x\neq y$;
-
-3.  $(X,d)$ is *locally finite* if every subset of $X$ of finite diameter is finite;
-
-4.  $(X,d)$ is *uniformly locally finite* if, for every $D\geq 0$, there exists a constant $C$ such that every subset of $X$ of diameter at most $D$ has at most $C$ elements.
-
-Note that a discrete metric space is locally finite if and only if it is proper, i.e. if and only if its closed balls are compact. Note also that a uniformly locally finite metric space need not be uniformly discrete (example: the subspace $\{n\in\mathbf{Z}\mid n\geq 1\}\cup\{n+2^{-n}\mid n\geq 1\}$ of the real line). Let $X$ be a connected graph, and $(X^{0},d)$ its vertex set together with the combinatorial distance function; then $X^{0}$ is always uniformly discrete, and $X^{0}$ is locally finite \[respectively uniformly locally finite\] if and only if $X$ is locally finite \[respectively of bounded degree\].
+Note that a discrete metric space is locally finite if and only if it is proper, i.e. if and only if its closed balls are compact. Note also that a uniformly locally finite metric space need not be uniformly discrete (example: the subspace $\{n \in \mathbb{Z} \mid n \geq 1\} \cup \{n + 2^{-n} \mid n \geq 1\}$ of the real line). Let $X$ be a connected graph, and $(X^0,d)$ its vertex set together with the combinatorial distance function; then $X^0$ is always uniformly discrete, and $X^0$ is locally finite [respectively uniformly locally finite] if and only if $X$ is locally finite [respectively of bounded degree].
 
 In the present version (unlike in the published version), we have used “locally finite” instead of “discrete” in Nos. 28 to 36. Proposition 38, on invariance of amenability by quasi-isometries, holds for *uniformly* locally finite metric spaces.
 
-An example in \[DiMW\]. Here is the last example of \[DiMW\], showing that the hypothesis of uniform local finiteness cannot be deleted in Proposition 38.
+**An example in [DiMW].** Here is the last example of [DiMW], showing that the hypothesis of uniform local finiteness cannot be deleted in Proposition 38.
 
 Consider the graph $X$ defined as follows:
 
-1.  it has vertices $(n,1)$ for all $n\in\mathbf{Z}$ with $n\geq-1$,
+· it has vertices $(n,1)$ for all $n\in\mathbf{Z}$ with $n\geq -1$,  
+&nbsp;&nbsp;and $(n,k)$ for all $n\geq 1$ and $k\in\mathbf{N}$ such that $2\leq k\leq 2^n$;  
+· it has edges connecting $(n,1)$ to $(n+1,1)$ for all $n\in\mathbf{Z}$ with $n\geq -1$,  
+&nbsp;&nbsp;and $(n,1)$ to $(n,k)$ for all $n\geq 1$ and $k\in\mathbf{N}$ such that $2\leq k\leq 2^n$.
 
-2.  and $(n,k)$ for all $n\geq 1$ and $k\in\mathbf{N}$ such that $2\leq k\leq 2^{n}$;
+Observe that $X$ is locally finite and not uniformly locally finite. Denote by $X^0$ the vertex set of this graph, considered as a metric space for the combinatorial metric, say $d$; observe that $X^0$ is a uniformly discrete metric space. Let $\Phi : X^0 \longrightarrow X^0$ be the mapping defined as follows:
 
-3.  it has edges connecting $(n,1)$ to $(n+1,1)$ for all $n\in\mathbf{Z}$ with $n\geq-1$,
-
-4.  and $(n,1)$ to $(n,k)$ for all $n\geq 1$ and $k\in\mathbf{N}$ such that $2\leq k\leq 2^{n}$.
-
-Observe that $X$ is locally finite and not uniformly locally finite. Denote by $X^{0}$ the vertex set of this graph, considered as a metric space for the combinatorial metric, say $d$; observe that $X^{0}$ is a uniformly discrete metric space. Let $\Phi:X^{0}\longmapsto X^{0}$ be the mapping defined as follows:
-
-1.  $\Phi(-1,1)=\Phi(0,1)=(-1,1)$;
-
-2.  $\Phi(n,k)=\Phi(n,k+2^{n-1})=(n-1,k)$ for all $n\geq 1$ and $k$ with $1\leq k\leq 2^{n-1}$.
+· $\Phi(-1,1)=\Phi(0,1)=(-1,1)$;  
+· $\Phi(n,k)=\Phi(n,k+2^{n-1})=(n-1,k)$ for all $n\geq 1$ and $k$ with $1\leq k\leq 2^{n-1}$.
 
 Then $\Phi$ is a bounded perturbation of the identity and all its fibers have two elements, in other terms
 
-$$d(\Phi(x),x)\,\leq\,3\hspace{5.69046pt}\text{and}\hspace{5.69046pt}|\Phi^{-1}(x)|=2\hspace{5.69046pt}\text{for all}\hspace{5.69046pt}x\in X^{0}.$$
+$$
+d(\Phi(x),x)\leq 3\quad\text{and}\quad|\Phi^{-1}(x)|=2\quad\text{for all}\quad x\in X^0.
+$$
 
-Hence $X^{0}$ satisfies the Gromov condition of Definition 29, and $X^{0}$ is paradoxical by Theorem 32. Consider also the subgraph of this graph with vertex set $Y^{0}=\{(n,1)\mid n\in\mathbf{Z},n\geq-1\}$ and edges connecting $(n,1)$ to $(n+1,1)$ for all $n\in\mathbf{Z}$ with $n\geq-1$; observe that this graph is a half line, and that the corresponding discrete metric space $Y$ is amenable.
+Hence $X^0$ satisfies the Gromov condition of Definition 29, and $X^0$ is paradoxical by Theo-  
+rem 32. Consider also the subgraph of this graph with vertex set $Y^0=\{(n,1)\mid n\in\mathbf{Z},n\geq -1\}$ and edges connecting $(n,1)$ to $(n+1,1)$ for all $n\in\mathbf{Z}$ with $n\geq -1$; observe that this graph is a half line, and that the corresponding discrete metric space $Y$ is amenable.
 
-There is an obvious quasi-isometry from $X^{0}$ to $Y^{0}$, that maps $(n,k)$ to $(n,1)$ for all $(n,k)\in X^{0}$. Yet $X^{0}$ is paradoxical and $Y^{0}$ amenable.
+There is an obvious quasi-isometry from $X^0$ to $Y^0$, that maps $(n,k)$ to $(n,1)$ for all $(n,k)\in X^0$. Yet $X^0$ is paradoxical and $Y^0$ amenable.
 
-On metric spaces for which amenability could make sense. Logically, Definitions 28, 29, 30 would make sense for every metric space. In Theorem 32 implications
+**On metric spaces for which amenability could make sense.** Logically, Definitions 28, 29, 30 would make sense for every metric space. In Theorem 32 implications
 
-$$\begin{array}[]{*{20}c}&&&&(v)&&&&(vi)\\
+$$
+\begin{array}{*{20}c}
+&&&&(v)&&&&(vi)\\
 &&&&&&&&\\
 &&&&\Updownarrow&&&&\Downarrow\\
 &&&&&&&&\\
-(vi)&\Leftarrow&(i)&\Leftrightarrow&(ii)&\Rightarrow&(iii)&\Rightarrow&(iv)\end{array}$$
+(vi)&\Leftarrow&(i)&\Leftrightarrow&(ii)&\Rightarrow&(iii)&\Rightarrow&(iv)
+\end{array}
+$$
 
 would still be correct. But local finiteness is important for our proof of (iv) $\Rightarrow$ (v). Indeed, Hall-Rado Theorem, No. 35, does not carry over to arbitrary bipartite graphs, as the following example shows.
 
-Consider the bipartite graph $B=B(Y,Z;E)$ of which the vertex set is the disjoint union of two sets given with bijections with the integers, say $\alpha:Y\longrightarrow\mathbf{N}$ and $\beta:Z\longrightarrow\mathbf{N}$ (recall that $\mathbf{N}$ contains $0$), and the edge set is
+Consider the bipartite graph $B = B(Y, Z; E)$ of which the vertex set is the disjoint union of two sets given with bijections with the integers, say $\alpha : Y \longrightarrow \mathbb N$ and $\beta : Z \longrightarrow \mathbb N$ (recall that $\mathbb N$ contains 0), and the edge set is
 
-$$E\,=\,\{(y,z)\in Y\times Z\mid\alpha(y)=\beta(z)+1\}\sqcup\{(y,z)\in Y\times Z\mid\alpha(y)=0\}.$$
+$$
+E = \{(y, z) \in Y \times Z \mid \alpha(y) = \beta(z) + 1\} \sqcup \{(y, z) \in Y \times Z \mid \alpha(y) = 0\}.
+$$
 
-in other terms, $\alpha^{-1}(n+1)\in Y$ has a unique neighbour $\beta^{-1}(n)$ for all $n\geq 0$, and the set of neighbours of $\alpha^{-1}(0)$ is the whole of $Z$. Then $|\partial_{E}F|\geq|F|$ for all every finite subset $F$ of either $Y$ or $Z$, but there does not exist any $(1,1)$-matching of $B$, i.e. $B$ satisfies the hypothesis of Hall-Rado Theorem, but not the conclusion.
+in other terms, $\alpha^{-1}(n + 1) \in Y$ has a unique neighbour $\beta^{-1}(n)$ for all $n \geq 0$, and the set of neighbours of $\alpha^{-1}(0)$ is the whole of $Z$. Then $|\partial_E F| \geq |F|$ for all every finite subset $F$ of either $Y$ or $Z$, but there does not exist any $(1, 1)$-matching of $B$, i.e. $B$ satisfies the hypothesis of Hall-Rado Theorem, but not the conclusion.
 
 We wish to stress that local finiteness is important for our Theorem 32, and than an even stronger condition, *uniform* local finiteness, is important for Proposition 38.
 
-On Remark 42 and metric spaces for which amenability does make sense. A subspace $Y$ of a metric space $X$ is *cobounded* if $\sup_{x\in X}d(x,Y)<\infty$. A subspace $Y$ of $X$ which is both uniformly discrete and cobounded is a *net*, as defined in Remark 42, also called a *metric lattice* \[CoHa, Section 3.C\]. An application of Zorn Lemma shows that every metric space contains metric lattices. A metric space $X$ is *uniformly coarsely proper* if there exists $R_{0}\geq 0$ such that, for every $R\geq 0$, there exists an integer $N$ such that every ball of radius $R$ in $X$ can be covered by $N$ balls of radius $R_{0}$, equivalently if $X$ contains a uniformly locally finite metric lattice (for this equivalence, and others, see \[CoHa, Proposition 3.D.16\]).
+**On Remark 42 and metric spaces for which amenability does make sense.** A subspace $Y$ of a metric space $X$ is *cobounded* if $\sup_{x\in X} d(x,Y) < \infty$. A subspace $Y$ of $X$ which is both uniformly discrete and cobounded is a *net*, as defined in Remark 42, also called a *metric lattice* [CoHa, Section 3.C]. An application of Zorn Lemma shows that every metric space contains metric lattices. A metric space $X$ is *uniformly coarsely proper* if there exists $R_0 \geq 0$ such that, for every $R \geq 0$, there exists an integer $N$ such that every ball of radius $R$ in $X$ can be covered by $N$ balls of radius $R_0$, equivalently if $X$ contains a uniformly locally finite metric lattice (for this equivalence, and others, see [CoHa, Proposition 3.D.16]).
 
 For uniformly coarsely metric spaces, amenability makes good sense, and is invariant by coarse equivalence, in particular is invariant by quasi-isometry.
 
-On Lemma 50 and an isoperimetric inequality. A better inequality than that of the end of No. 50 appears in \[Moha–88, Theorem 3.1(b)\]. Particularized to our situation (regular graph) and with our notation, it reads
+**On Lemma 50 and an isoperimetric inequality.** A better inequality than that of the end of No. 50 appears in [Moha–88, Theorem 3.1(b)]. Particularized to our situation (regular graph) and with our notation, it reads
 
-$$\iota_{*}(X)\,\geq\,\frac{d^{2}}{d-1-(1-\rho(X))}(1-\rho(X))$$
+$$
+\iota_*(X) \geq \frac{d^2}{d - 1 - (1 - \rho(X))}(1 - \rho(X))
+$$
 
-(note that $\rho(X)\leq 1$). We are grateful to T. Nagnibeda for this reference.
+(note that $\rho(X) \leq 1$). We are grateful to T. Nagnibeda for this reference.
 
-On No. 52 and the formula expressing $\rho$ in terms of $\alpha$. For an elaboration of this formula, see \[Bart–99\]. There, Bartholdi establishes an equality between two generating functions, one related to numbers of circuits of length $n$ in some appropriate graph, and the other related to numbers of circuits of length $n$ with no backtracking in the same graph; the formula of No. 52 is then obtained as the equality between the radii of convergence of these two formal power series.
+**On No. 52 and the formula expressing $\rho$ in terms of $\alpha$.** For an elaboration of this formula, see [Bart–99]. There, Bartholdi establishes an equality between two generating functions, one related to numbers of circuits of length $n$ in some appropriate graph, and the other related to numbers of circuits of length $n$ with no backtracking in the same graph; the formula of No. 52 is then obtained as the equality between the radii of convergence of these two formal power series.
 
-On No. 61 and infinite amenable quotients of Burnside groups. The existence of such quotients still appears as an open question in a more recent edition of the Kourovka Notebook \[Kour–15\].
+**On No. 61 and infinite amenable quotients of Burnside groups.** The existence of such quotients still appears as an open question in a more recent edition of the Kourovka Notebook [Kour–15].
 
-On Question 62.b and amenable quotients of $F_{m}$ having large growth rate. Let $G$ be a finitely generated group and $S$ a finite generating set. For every integer $k\geq 0$, denote by $\beta^{G}_{S}(k)$ the number of elements $g\in G$ that can be written as products of at most $k$ elements in $S\cup S^{-1}$. The *exponential growth rate* of the pair $(G,S)$ is the limit $\omega(G,S)=\lim_{k\to\infty}\root k \of{\beta^{G}_{S}(k)}$; the existence of the limit follows from the submultiplicativity of the sequence $(\beta^{G}_{S}(k))_{k\geq 0}$.
+**On Question 62.b and amenable quotients of $F_m$ having large growth rate.** Let $G$ be a finitely generated group and $S$ a finite generating set. For every integer $k \geq 0$, denote by $\beta^G_S(k)$ the number of elements $g \in G$ that can be written as products of at most $k$ elements in $S\cup S^{-1}$. The *exponential growth rate* of the pair $(G,S)$ is the limit $\omega(G,S)=\lim_{k\to\infty}\sqrt[k]{\beta^G_S(k)}$; the existence of the limit follows from the submultiplicativity of the sequence $(\beta^G_S(k))_{k\geq 0}$.
 
-The answer to the analogue for exponential growth rates of Question (b) in No. 62 is negative; indeed the following is shown in \[ArGG–05\]. Consider an integer $m\geq 2$ and the free group $F_{m}$ of rank $m$; there exists a sequence $(N_{n})_{n\geq 1}$ of normal subgroups of $F_{m}$ such that the quotient group $G_{n}:=F_{m}/N_{n}$ is amenable for all $n\geq 1$ and $\lim_{n\to\infty}\omega(G_{n},S_{n})=2m-1$, where $S_{n}$ stands for the image of a free generating set of $F_{m}$ by the canonical projection of $F_{m}$ onto $G_{n}$. Moreover, the sequence $(N_{n})_{n\geq 1}$ can be chosen such that $G_{n}$ is abelian-by-nilpotent for all $n\geq 1$, or metabelian-by-finite for all $n\geq 1$.
+The answer to the analogue for exponential growth rates of Question (b) in No. 62 is negative; indeed the following is shown in [ArGG–05]. Consider an integer $m\geq 2$ and the free group $F_m$ of rank $m$; there exists a sequence $(N_n)_{n\geq 1}$ of normal subgroups of $F_m$ such that the quotient group $G_n:=F_m/N_n$ is amenable for all $n\geq 1$ and $\lim_{n\to\infty}\omega(G_n,S_n)=2m-1$, where $S_n$ stands for the image of a free generating set of $F_m$ by the canonical projection of $F_m$ onto $G_n$. Moreover, the sequence $(N_n)_{n\geq 1}$ can be chosen such that $G_n$ is abelian-by-nilpotent for all $n\geq 1$, or metabelian-by-finite for all $n\geq 1$.
 
-The *minimal growth rate* of a finitely generated group $G$ is the number $\omega(G)=\inf_{S}\omega(G,S)$, where the infimum is taken over all finite generating sets $S$ of $G$. For a group which can be generated by $m$ elements, it is standard that $1\leq\omega(G)\leq 2m-1$, with equality on the right if and only if $G$ is free of rank $m$. For this and more on minimal growth rates, see [GriH].
+The *minimal growth rate* of a finitely generated group $G$ is the number $\omega(G)=\inf_S\omega(G,S)$, where the infimum is taken over all finite generating sets $S$ of $G$. For a group which can be generated by $m$ elements, it is standard that $1\leq\omega(G)\leq 2m-1$, with equality on the right if and only if $G$ is free of rank $m$. For this and more on minimal growth rates, see [GriH].
 
-As much as we know, Question 62.b itself, on $\omega(G)$, is still open: For $m\geq 2$, does there exist a sequence $(N_{n})_{n\geq 1}$ of normal subgroups of $F_{m}$ such that the quotient group $G_{n}=F_{m}/N_{n}$ is amenable for all $n\geq 1$ and $\lim_{n\to\infty}\omega(G_{n})=2m-1$?
+As much as we know, Question 62.b itself, on $\omega(G)$, is still open: For $m\geq 2$, does there exist a sequence $(N_n)_{n\geq 1}$ of normal subgroups of $F_m$ such that the quotient group $G_n=F_m/N_n$ is amenable for all $n\geq 1$ and $\lim_{n\to\infty}\omega(G_n)=2m-1$?
 
-A misprint in No. 62. Watch out: with the normalization chosen in our paper (the same as in the original paper \[Kest–59\]), $\rho(F_{m})=\sqrt{2m-1}/m$; the value $\sqrt{2m-1}$ of the published version of our paper is a misprint.
+**A misprint in No. 62.** Watch out: with the normalization chosen in our paper (the same as in the original paper [Kest–59]), $\rho(F_m)=\sqrt{2m-1}/m$; the value $\sqrt{2m-1}$ of the published version of our paper is a misprint.
 
-On No. 63, and equivalent definitions of supramenability for groups. The following is established (among other things) in \[KeMR–13\]. For a group $G$ (which need not be finitely generated), the following conditions are equivalent:
+**On No. 63, and equivalent definitions of supramenability for groups.** The following is established (among other things) in [KeMR–13]. For a group $G$ (which need not be finitely generated), the following conditions are equivalent:
 
-1.  $G$ is supramenable,
-
-2.  every cocompact action of $G$ on a locally compact Hausdorff space admits a non-zero invariant Radon measure,
-
-3.  there is no injective Lipschitz map from the free group of rank two to $G$.
+- $G$ is supramenable,
+- every cocompact action of $G$ on a locally compact Hausdorff space admits a non-zero invariant Radon measure,
+- there is no injective *Lipschitz* map from the free group of rank two to $G$.
 
 A map $f$ from a group $G$ to a group $H$ is *Lipschitz* if, for every finite subset $S$ of $G$, there exists a finite subset $T$ of $H$ such that $f(x)f(y)^{-1}\in T$ for every $x,y\in G$ with $xy^{-1}\in S$.
 
-On No. 64, and types of growth for locally finite metric spaces. The notions of this definition, i.e. subexponential growth, exponential growth, and superexponential growth, should be restricted to uniformly locally finite metric spaces (rather than to discrete metric spaces as in the 1999 publication).
+**On No. 64, and types of growth for locally finite metric spaces.** The notions of this definition, i.e. subexponential growth, exponential growth, and superexponential growth, should be restricted to uniformly locally finite metric spaces (rather than to discrete metric spaces as in the 1999 publication).
 
-Note that they are meaningfull for locally finite metric spaces, but in this context they are not invariant by quasi-isometry. See the example given above in the comment on Proposition 38, or \[CoHa, Example 3.D.7\].
+Note that they are meaningful for locally finite metric spaces, but in this context they are not invariant by quasi-isometry. See the example given above in the comment on Proposition 38, or [CoHa, Example 3.D.7].
 
-On isoperimetric profiles, as in the remark that follows Lemma 65. For precise estimates of various isoperimetric profiles – or, equivalently, of the corresponding *Følner functions* – see \[Ersc–03\].
+**On isoperimetric profiles, as in the remark that follows Lemma 65.** For precise estimates of various isoperimetric profiles – or, equivalently, of the corresponding *Følner functions* – see [Ersc–03].
 
-On the terminology used for Proposition 67: coarsely connected metric spaces. Rather than “long-range connected”, here is the terminology used in various places, including \[CoHa\]: a metric space $X$ is *coarsely connected* if there exists a constant $C>0$ such that for every pair of points $(x,x^{\prime})$ in $X$, there exists a finite sequence of points $(x_{0}=x,x_{1},\ldots,x_{n}=x^{\prime})$ in $X$ such that $d(x_{i-1},x_{i})\leq C$ for all $i\in\{1,\ldots,n\}$. The point is that coarse connectedness is invariant by coarse equivalence.
+**On the terminology used for Proposition 67: coarsely connected metric spaces.** Rather than “long-range connected”, here is the terminology used in various places, including [CoHa]: a metric space $X$ is *coarsely connected* if there exists a constant $C > 0$ such that for every pair of points $(x,x')$ in $X$, there exists a finite sequence of points $(x_0 = x, x_1,\ldots,x_n = x')$ in $X$ such that $d(x_{i-1},x_i) \leq C$ for all $i \in \{1,\ldots,n\}$. The point is that coarse connectedness is invariant by coarse equivalence.
 
-On Questions 70 and 73 on supramenable groups. At the best of our knowledge, these two questions are still open:
+**On Questions 70 and 73 on supramenable groups.** At the best of our knowledge, these two questions are still open:
 
-1.  does there exist a supramenable group of exponential growth? (Rosenblatt’s question);
+- does there exist a supramenable group of exponential growth? (Rosenblatt’s question);
+- is it true that the direct product of two supramenable groups is always supramenable?
 
-2.  is it true that the direct product of two supramenable groups is always supramenable?
-
-On Question 76, of Trofimov. This appears still as an open question in a more recent edition of the Kourovka Notebook \[Kour–15\].
+**On Question 76, of Trofimov.** This appears still as an open question in a more recent edition of the Kourovka Notebook [Kour–15].
 
 ## References
 
-- [ArGG–05] G.N. Arzhantseva, V.S. Guba and L. Guyot, *Growth rates of amenable groups*, J. Group Theory 8 (2005), no.3, 389–394.
-- [Bart–99]  L. Bartholdi, *Counting paths in graphs*, Enseign. Math. 45 (1999), 83–131.
-- [Bart–10]  L. Bartholdi, *Gardens of Eden and amenability on cellular automata*, J. Eur. Math. Soc. (JEMS), 12 (2010), 241–248.
-- [BaVi–05]  L. Bartholdi and B. Virág, *Amenability via random walks*, Duke Math. J. 130 (2005), 39–56.
-- [BaKN–10]  L. Bartholdi, V. Kaimanovich and V. Nekrashevych, *On amenability of automata groups*, Duke Math. J. 154 (2010), 575–598.
-- [BeHV–08]  B. Bekka, P. de la Harpe and A. Valette, *Kazhdan’s Property (T)*, Cambridge University Press, 2008.
-- [BCGS–14]  R. Bieri, Y. Cornulier, L. Guyot and R. Strebel, *Infinite presentability of groups and condensation*, J. Inst. Math. Jussieu 13 (2014), 811–848.
-- [Brie–09]  J. Brieussel, *Amenability and non-uniform growth of some directed automorphisms groups of rooted tree*, Math. Z. 263 (2009), 265–293.
-- [CeCo–10]  T. Ceccherini-Silberstein and M. Coornaert, *Cellular automata and groups*, Springer Monographs in Mathematics, Berlin, 2010.
-- [CeMS–99]  T. Ceccherini-Silberstein, A. Machì, and F. Scarabotti, *Amenable groups and cellular automata*, Ann. Inst. Fourier (Grenoble), 49 (1999), 673–685.
-- [ChGu–05]  C. Champetier and V. Guirardel, *Limit groups as limits of free groups*, Israel J. Math. 146 (2005), 1–75.
-- [CoGP–07]  Y. de Cornulier, L. Guyot and W. Pitsch, *On the isolated points in the space of groups*, J. Algebra 307 (2007), 254–277.
-- [CoHa]  Y. de Cornulier and P. de la Harpe, *Metric geometry of locally compact groups*, Book project, arXiv:1403.3796v3, 2 Feb 2015.
-- [DeSS–04] W.A. Deuber, M. Simonovitz and V.T. Sós, A note on paradoxical metric spaces, Studia Math. 30 (1995), 7–23. Annotated version, 2004, available on http://mta.renyi.hu/ miki/walter07.pdf
-- [DiMW]  V. Diekert, A. Myasnikov and A. Weiss, *Amenability of Schreier graphs and strongly generic algorithms for the conjugacy problem*, arXiv:1501.05579v1, 22 Jan 2015.
-- [ElSo–05]  G. Elek and V.T. Sós, *Paradoxical decompositions*, Walter Deuber Memorial volume, Combin. Probab. Comput. 14 (2005), no. 1-2, 81–105.
-- [Ersc–03] A, Erschler, *On isoperimetric profiles of finitely generated groups*, Geom. Ded. 100 (2003), 157–171.
-- [Ersc–06]  A. Erschler, *Piecewise automatic groups*, Duke Math. J. 134 (2006), 591–613.
-- [ErSP–15]  M. Ershov, G. Golan and M. Sapir, *The Tarski number of groups*, Adv. Math. 284 (2015), 21–53.
-- [Gola–a]  G. Golan, *Groups with Tarski number 5*, arXiv:1406.2097v1, 9 Jun 2014.
-- [Gola–b]  G. Golan, *Tarski numbers of group actions*, arXiv:1406.5689v1, 22 Jun 2014.
-- [GrZu–02]  R. Grigorchuk and A. Zuk, *On a torsion-free weakly branch group defined by a three state automaton*, Internat. J. Algebra Comput. 12 (2002), 223–246.
-- [GrHa]  R. Grigorchuk and P. de la Harpe, *Amenability and ergodic properties of topological groups: from Bogolyubov onwards*, arXiv:1404.7030v2, 23 Jul 2015.
-- [Gro–99a]  M. Gromov, with appendices by J. Katz, P. Pansu, and S. Semmes, *Metric structures for Riemannian and non-Riemannian spaces*, edited by J. Lafontaine and P. Pansu, Birkhäuser, 1999. \[Based on the 1981 French original *Structures métriques pour les variétés riemanniennes*, Cedic, 1981.\]
-- [Gro–99b]  M. Gromov, Endomorphisms of symbolic algebraic varieties, J. Eur. Math. Soc. (JEMS), 1 (1999), 109–197.
-- [Harp–00]  P. de la Harpe, *Topics in geometric group theory*, The University of Chicago Press, 2000.
-- [Hein–01]  J. Heinonen, *Lectures on analysis on metric spaces*, Springer, 2001.
-- [JuMo–13]  K. Juschenko and N. Monod, *Cantor systems, piecewise translations and simple amenable groups*, Ann. of Math. (2) 178 (2013), 775–787.
-- [Kaim–05]  V. Kaimanovich, *“Münchhausen trick” and amenability of self-similar groups*, Int. J. Algebra Comput. 15 (2005), 907–937.
-- [Kapo–02]  I. Kapovich, *The nonamenability of Schreier graphs for infinite index quasiconvex subgroups of hyperbolic groups*, Enseign. Math. (2) 48 (2002), 359–375.
-- [KeMR–13]  J. Kellerhals, N. Monod and M. Rørdam, *Non-supramenable groups acting on locally compact spaces*, Doc. Math. 18 (2013), 1597–1626.
-- [Kest–59]  H. Kesten, *Symmetric random walks on groups*, Trans. Amer. Math. Soc. 92 (1959), 336–354.
-- [Kour–15] V.D. Mazurov and E.I. Khukhro (Editors), *Unsolved problems in group theory - The Kourovka notebook, No. 18*, arXiv:1401.0300v6, 1 Jun 2015.
-- [LoVi–07]  J. Lott and C. Villani, *Weak curvature conditions and functional inequalities*, J. Funct. Anal. 245 (2007), no. 1, 311–333.
-- [Moha–88]  B. Mohar, *Isoperimetric inequalities, growth, and the spectrum of graphs*, Linear Algebra Appl. 13 (1988), 119–131.
-- [MoPo–03]  N. Monod and S. Popa, *On co-amenability for groups and von Neumann algebras*, C.R. Math. Acad. Sci. Soc. R. Can. 25 (2003), no 3, 82–87.
-- [Moo–63] E.F. Moore, Machine models of self-reproduction, vol. 14 of Proc. Symp. Appl. Math., American Mathematical Society, Providence, 1963, pp. 17–34.
-- [Myh–63]  J. Myhill, The converse of Moore’s Garden-of-Eden theorem, Proc. Amer. Math. Soc., 14 (1963), 685–686.
-- [Nekr]  V. Nekrashevych *Palindromic subshifts and simple periodic groups of intermediate growth*, arXiv:1601.01033v2, 22 Feb 2016.
-- [OzSa–13]  N. Ozawa and M. Sapir, *Non-amenable groups with arbitrarily large Tarski number?*, Mathoverflow Question 137678, July 25, 2013.
-- [Osin–02]  D. Osin, *Elementary classes of groups*, Mat. Zametki (1) 72 (2002), 84–93.
-- [Pest–03]  V. Pestov, *On some questions of Eymard and Bekka concerning amenability of homogeneous spaces and induced representations*, C.R. Math. Acad. Sci. Soc. R. Can. 25 (2003), no 3, 76–81.
-- [Roe–88]  J. Roe, *An index theorem on open manifolds. I, II*, J. Differential Geom. 27, no. 1 (1988), 87–113, 115–136.
-- [Stal–06]  Y. Stalder, *Moyennabilité intérieure et extensions HNN*, Ann. Inst. Fourier 56 no. 2 (2006), 309–323.
-- [Vaes–12]  S. Vaes, *An inner amenable group whose von Neumann algebra does not have property Gamma*, Acta Math. 208 (2012), no 2, 389–394.
-- [WeWi]  P. Wesolek and J. Williams, *Chain conditions, elementary amenable groups, and descriptive set theory*, arXiv:1410.0975v4, 5 Feb 2015.
+[ArGG–05] G.N. Arzhantseva, V.S. Guba and L. Guyot, *Growth rates of amenable groups*, J. Group Theory **8** (2005), no.3, 389–394.
 
-[^1]: This post on arXiv is the published version (Proc. Steklov Inst. Math. 224 (1999), 57–97) with the following changes: (i) the caution following Definition 28, (ii) the addition of a missing hypothesis in Proposition 38 (we are grateful to Volker Diekert for having pointed out this omission to us), (iii) the updating of some references, and (iv) the correction of a few minor typos. Moreover, we have collected comments on several items in a new Chapter VI, after the first list of references.
+[Bart–99] L. Bartholdi, *Counting paths in graphs*, Enseign. Math. **45** (1999), 83–131.
 
-[^2]: See footnote $37$ in [NeuJ], where von Neumann refers in turn to Lebesgue’s “Leçons sur l’intégration”  (1905).
+[Bart–10] L. Bartholdi, *Gardens of Eden and amenability on cellular automata*, J. Eur. Math. Soc. (JEMS), **12** (2010), 241–248.
 
-[^3]: The terminology “discrete” of the 1999 published version is not appropriate. More on this in Chapter VI.
+[BaVi–05] L. Bartholdi and B. Virág, *Amenability via random walks*, Duke Math. J. **130** (2005), 39–56.
 
-[^4]: We are grateful to Volker Diekert for having pointed out to us the omission of uniform local finiteness in the hypotheses in our previous version.
+[BaKN–10] L. Bartholdi, V. Kaimanovich and V. Nekrashevych, *On amenability of automata groups*, Duke Math. J. **154** (2010), 575–598.
 
-[^5]: Here is an example shown to us by Vadim Kaimanovich. Let $\left(h_{j}\right)_{j\geq 1}$ be a sequence of integers, all at least $2$, and consider first a rooted tree $Y$ in which a vertex at distance $n$ of the root is of degree $$\left\{\begin{aligned} \quad k+2\phantom{3}\quad&\text{if}\quad n=\sum_{j=1}^{k}h_{j}\quad\text{for some}\quad k\geq 1,\\
-    \quad 3\phantom{k+2}\quad&\text{otherwise.}\end{aligned}\right.$$ Consider then the graph $X$ obtained from $Y$ by adding, for each vertex $x$ of $Y$ at distance $n=\sum_{j=1}^{k}h_{j}$ from the root (for some $k$), the $\frac{1}{2}(k+1)(k+2)$ edges between the successors of $x$ in $Y$. Then one has $\iota(X)>0$ (because $Y$ is a spanning tree for $X$) and $\tilde{\iota}(X)=0$ (because $X$ contains induced subgraphs which are complete graphs on $k+2$ vertices for $k$ arbitrarily large). One has also $\rho(X)=1$.
+[BeHV–08] B. Bekka, P. de la Harpe and A. Valette, *Kazhdan’s Property (T)*, Cambridge University Press, 2008.
 
-[^6]: There are printing mistakes in the English version of [Ady2]. In Theorem 3 of this paper, first the $C$ should read $G$, and second the exponent of $(2m-1)$ should read $$\left[\frac{1}{2}+\frac{\beta}{\gamma_{R}}+\frac{4}{\delta_{R}}\Bigg(log_{2m-1}\bigg(e\Big(1+\frac{\delta_{R}}{4\gamma_{R}}\Big)\bigg)\Bigg)\right]$$ (with the largest parenthesis $()$ as above). Also, in the last but one line of the paper, $\frac{1}{15}+\frac{6}{57}$ should be replaced by $\frac{1}{15}+\frac{5.69}{57}$, which is indeed a number strictly smaller than $\frac{1}{6}$!
+[BCGS–14] R. Bieri, Y. Cornulier, L. Guyot and R. Strebel, *Infinite presentability of groups and condensation*, J. Inst. Math. Jussieu **13** (2014), 811–848.
 
-[^7]: Unlike in some other places of this paper (such as Proof 36), we insist here that the distance between two points of $X$ is always finite.
+[Brie–09] J. Brieussel, *Amenability and non-uniform growth of some directed automorphisms groups of rooted tree*, Math. Z. **263** (2009), 265–293.
 
-[^8]: In the English translation of [Gri4], the Russian word for “wreath product”  has been incorrectly translated as “amalgamated product”!
+[CeCo–10] T. Ceccherini-Silberstein and M. Coornaert, *Cellular automata and groups*, Springer Monographs in Mathematics, Berlin, 2010.
+
+[CeMS–99] T. Ceccherini-Silberstein, A. Machì, and F. Scarabotti, *Amenable groups and cellular automata*, Ann. Inst. Fourier (Grenoble), **49** (1999), 673–685.
+
+[ChGu–05] C. Champetier and V. Guirardel, *Limit groups as limits of free groups*, Israel J. Math. **146** (2005), 1–75.
+
+[CoGP–07] Y. de Cornulier, L. Guyot and W. Pitsch, *On the isolated points in the space of groups*, J. Algebra **307** (2007), 254–277.
+
+[CoHa] Y. de Cornulier and P. de la Harpe, *Metric geometry of locally compact groups*, Book project, arXiv:1403.3796v3, 2 Feb 2015.
+
+[DeSS–04] W.A. Deuber, M. Simonovitz and V.T. Sós, *A note on paradoxical metric spaces*, Studia Math. **30** (1995), 7–23. Annotated version, 2004, available on `http://mta.renyi.hu/ miki/walter07.pdf`
+
+[DiMW] V. Diekert, A. Myasnikov and A. Weiss, *Amenability of Schreier graphs and strongly generic algorithms for the conjugacy problem*, arXiv:1501.05579v1, 22 Jan 2015.
+
+[ElSo–05] G. Elek and V.T. Sós, *Paradoxical decompositions*, Walter Deuber Memorial volume, Combin.  
+Probab. Comput. **14** (2005), no. 1-2, 81–105.  
+[Ersc–03] A. Erschler, *On isoperimetric profiles of finitely generated groups*, Geom. Ded. **100** (2003),  
+157–171.  
+[Ersc–06] A. Erschler, *Piecewise automatic groups*, Duke Math. J. **134** (2006), 591–613.  
+[ErSP–15] M. Ershov, G. Golan and M. Sapir, *The Tarski number of groups*, Adv. Math. **284** (2015),  
+21–53.  
+[Gola–a] G. Golan, *Groups with Tarski number 5*, arXiv:1406.2097v1, 9 Jun 2014.  
+[Gola–b] G. Golan, *Tarski numbers of group actions*, arXiv:1406.5689v1, 22 Jun 2014.  
+[GrZu–02] R. Grigorchuk and A. Zuk, *On a torsion-free weakly branch group defined by a three state  
+automaton*, Internat. J. Algebra Comput. **12** (2002), 223–246.  
+[GrHa] R. Grigorchuk and P. de la Harpe, *Amenability and ergodic properties of topological groups:  
+from Bogolyubov onwards*, arXiv:1404.7030v2, 23 Jul 2015.  
+[Gro–99a] M. Gromov, with appendices by J. Katz, P. Pansu, and S. Semmes, *Metric structures for  
+Riemannian and non-Riemannian spaces*, edited by J. Lafontaine and P. Pansu, Birkhäuser,  
+1999. [Based on the 1981 French original *Structures métriques pour les variétés riemanniennes*,  
+Cedic, 1981.]  
+[Gro–99b] M. Gromov, *Endomorphisms of symbolic algebraic varieties*, J. Eur. Math. Soc. (JEMS), **1**  
+(1999), 109–197.  
+[Harp–00] P. de la Harpe, *Topics in geometric group theory*, The University of Chicago Press, 2000.  
+[Hein–01] J. Heinonen, *Lectures on analysis on metric spaces*, Springer, 2001.  
+[JuMo–13] K. Juschenko and N. Monod, *Cantor systems, piecewise translations and simple amenable  
+groups*, Ann. of Math. (2) **178** (2013), 775–787.  
+[Kaim–05] V. Kaimanovich, *“Münchhausen trick” and amenability of self-similar groups*, Int. J. Algebra  
+Comput. **15** (2005), 907–937.  
+[Kapo–02] I. Kapovich, *The nonamenability of Schreier graphs for infinite index quasiconvex subgroups  
+of hyperbolic groups*, Enseign. Math. (2) **48** (2002), 359–375.  
+[KeMR–13] J. Kellerhals, N. Monod and M. Rørdam, *Non-supramenable groups acting on locally compact  
+spaces*, Doc. Math. **18** (2013), 1597–1626.  
+[Kest–59] H. Kesten, *Symmetric random walks on groups*, Trans. Amer. Math. Soc. **92** (1959), 336–354.  
+[Kour–15] V.D. Mazurov and E.I. Khukhro (Editors), *Unsolved problems in group theory - The Kourovka  
+notebook, No. 18*, arXiv:1401.0300v6, 1 Jun 2015.  
+[LoVi–07] J. Lott and C. Villani, *Weak curvature conditions and functional inequalities*, J. Funct. Anal.  
+**245** (2007), no. 1, 311–333.  
+[Moha–88] B. Mohar, *Isoperimetric inequalities, growth, and the spectrum of graphs, Linear Algebra  
+Appl. **13** (1988), 119–131.  
+[MoPo–03] N. Monod and S. Popa, *On co-amenability for groups and von Neumann algebras*, C.R. Math.  
+Acad. Sci. Soc. R. Can. **25** (2003), no 3, 82–87.  
+[Moo–63] E.F. Moore, *Machine models of self-reproduction*, vol. 14 of Proc. Symp. Appl. Math., Amer-  
+ican Mathematical Society, Providence, 1963, pp. 17–34.  
+[Myh–63] J. Myhill, *The converse of Moore’s Garden-of-Eden theorem*, Proc. Amer. Math. Soc., **14**  
+(1963), 685–686.  
+[Nekr] V. Nekrashevych *Palindromic subshifts and simple periodic groups of intermediate growth*,  
+arXiv:1601.01033v2, 22 Feb 2016.  
+[OzSa–13] N. Ozawa and M. Sapir, *Non-amenable groups with arbitrarily large Tarski number?*, Math-  
+overflow Question 137678, July 25, 2013.  
+[Osin–02] D. Osin, *Elementary classes of groups*, Mat. Zametki (1) **72** (2002), 84–93.  
+[Pest–03] V. Pestov, *On some questions of Eymard and Bekka concerning amenability of homogeneous  
+spaces and induced representations*, C.R. Math. Acad. Sci. Soc. R. Can. **25** (2003), no 3,  
+76–81.
+
+[Roe–88] J. Roe, *An index theorem on open manifolds. I, II*, J. Differential Geom. **27**, no. 1 (1988), 87–113, 115–136.
+
+[Stal–06] Y. Stalder, *Moyennabilité intérieure et extensions HNN*, Ann. Inst. Fourier **56** no. 2 (2006), 309–323.
+
+[Vaes–12] S. Vaes, *An inner amenable group whose von Neumann algebra does not have property Gamma*, Acta Math. **208** (2012), no 2, 389–394.
+
+[WeWi] P. Wesolek and J. Williams, *Chain conditions, elementary amenable groups, and descriptive set theory*, arXiv:1410.0975v4, 5 Feb 2015.
+
+\textsc{Dipartimento di Ingegneria, Università del Sannio, C.so Garibaldi 107, 82100 Benevento, Italy}
+
+*E-mail address:* \texttt{tceccher@mat.uniroma3.it}
+
+\textsc{Mathematics Department, Texas A \& M University, College Station, TX 77843-3368, USA}
+
+*E-mail address:* \texttt{grigorch@math.tamu.edu}
+
+\textsc{Section de Mathématiques, Section de Mathématiques, 2–4 rue du Lièvre C.P. 64. CH 1211 Genève 4. Switzerland}
+
+*E-mail address:* \texttt{Pierre.delaHarpe@unige.ch}

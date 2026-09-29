@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T08:36:35.894988Z",
-  "run": "2026-09-28T08:07:08.733381Z",
+  "timestamp": "2026-09-29T02:49:49.594847Z",
+  "run": "2026-09-28T11:29:26.109449Z",
   "mdconvert": "0.0.0",
   "seed": "marker2-ocr",
   "seed_sha256": "90474677d2d1d91bb6b118d7e33ec9b7af0c6e8d706e1d72cd27acc649296a83",
@@ -15,7 +15,7 @@
     "mtime_ns": 1790582607745618978,
     "pages": 64,
     "sha256": "42717ab25e530e145a6775e4f8bcd7ddee99edcafa9f5bd933224f859a111966",
-    "invalidated": false
+    "invalidated": true
   },
   "sidecar": {},
   "arxiv": null,
@@ -117,5 +117,25 @@
       "tokens": null
     }
   },
-  "executions": {}
+  "executions": {
+    "luna-repair": {
+      "generation": "71eaa37b999e4c23b1b159b3ba6f535e",
+      "source_sha256": "42717ab25e530e145a6775e4f8bcd7ddee99edcafa9f5bd933224f859a111966",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=90474677d2d1d91bb6b118d7e33ec9b7af0c6e8d706e1d72cd27acc649296a83",
+      "scan": true,
+      "pages": 64,
+      "completed": 48,
+      "pending": 16,
+      "status": "incomplete",
+      "reason": "luna-repair: 2 turns failed in a row; the last: {\"type\":\"turn.failed\",\"error\":{\"message\":\"Your workspace is out of credits. Add credits to continue.\"}}",
+      "unknown": 0,
+      "unresolved": 0,
+      "tokens": 502335,
+      "seconds": 6189.228,
+      "measured_seconds": 6189.228,
+      "unpriced": 0,
+      "recoveries": 0,
+      "published": false
+    }
+  }
 }

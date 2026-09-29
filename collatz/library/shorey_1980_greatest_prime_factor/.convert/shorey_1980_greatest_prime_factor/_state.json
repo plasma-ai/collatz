@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T08:29:13.283505Z",
-  "run": "2026-09-28T08:07:08.733381Z",
+  "timestamp": "2026-09-29T00:16:40.051374Z",
+  "run": "2026-09-28T11:29:26.109449Z",
   "mdconvert": "0.0.0",
-  "seed": "marker2-ocr",
-  "seed_sha256": "f5206d0ce205914b2525347310448836e3bcf81eb364a7044e42bb30e4bb61c1",
+  "seed": "luna-repair",
+  "seed_sha256": "d78d6bae2e1cb49bc6401694034eb25f219c5fe34ca297cb9aa22dea8a6515c3",
   "seed_origin": "auto",
   "scan": true,
   "ocr": false,
@@ -41,8 +41,20 @@
       "chars": 8765,
       "sha256": "dab821cda19c920c1811530f1caad2cb8686e7d405e530aa6c0b063980acf0f8",
       "notes": null,
-      "similarity": 0.7962138084632516,
+      "similarity": 0.7701863354037267,
       "tokens": 1833
+    },
+    "luna-repair": {
+      "timestamp": "2026-09-29T00:16:40.040468Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "status": "ok",
+      "seconds": 3737.753,
+      "pages": 3,
+      "chars": 9101,
+      "sha256": "d78d6bae2e1cb49bc6401694034eb25f219c5fe34ca297cb9aa22dea8a6515c3",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 1613
     },
     "marker": {
       "timestamp": "2026-09-23T11:14:59.012989Z",
@@ -77,7 +89,7 @@
       "chars": 8948,
       "sha256": "f5206d0ce205914b2525347310448836e3bcf81eb364a7044e42bb30e4bb61c1",
       "notes": null,
-      "similarity": 1.0,
+      "similarity": 0.7258160237388724,
       "tokens": 1918
     },
     "markitdown": {
@@ -117,5 +129,25 @@
       "tokens": null
     }
   },
-  "executions": {}
+  "executions": {
+    "luna-repair": {
+      "generation": "21fe9f4177f3441b9861f9d210e861c9",
+      "source_sha256": "241f281ae0d746c6601ac8bdee87e555a7ad499dc1521b37303a9e58e047770c",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=a2b62c969612a151208398b52d002a7188172b561aff5c57dfa154de5b28b1b1",
+      "scan": true,
+      "pages": 3,
+      "completed": 3,
+      "pending": 0,
+      "status": "complete",
+      "reason": null,
+      "unknown": 0,
+      "unresolved": 0,
+      "tokens": 58832,
+      "seconds": 3737.753,
+      "measured_seconds": 3737.753,
+      "unpriced": 0,
+      "recoveries": 0,
+      "published": true
+    }
+  }
 }
