@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T11:30:57.954337Z",
-  "run": "2026-09-28T11:30:57.954148Z",
+  "timestamp": "2026-09-29T04:40:21.832910Z",
+  "run": "2026-09-29T04:03:10.348885Z",
   "mdconvert": "0.0.0",
-  "seed": "pandoc-html",
-  "seed_sha256": "6f1a4babcd82178ab5815acc1b85e0e0f6febdd0e24b36a45a168615fd13dc59",
+  "seed": "luna-repair",
+  "seed_sha256": "cd3b91366b29ffb781d0757c4e28baa07c40a17528ea215501459bdc52373ea7",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -15,15 +15,15 @@
     "mtime_ns": 1790582606913457866,
     "pages": 27,
     "sha256": "614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f",
-    "invalidated": true
+    "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": null,
+      "stamp": "44dd31e7a9e797b44cf363896dfeac51c262350e9a8cb31165cd0425746df875",
       "sha256": "6125805df477d25a095f027523644b7c9ca66677bd44cdb9b3a1aeab3520251b"
     },
     "tex": {
-      "stamp": null,
+      "stamp": "63a4e56c2d5dc14fd4bb51e29929a511f9c2e9d5f6f06310dd7d30820e7c1363",
       "sha256": "25dbcc428242bfa0b514f04acee3c8eefd8406d7744544b552e139ee40dd728d"
     }
   },
@@ -38,8 +38,20 @@
       "chars": 46062,
       "sha256": "4cb581255b7cec38f3f68ecd2df2e102974f50214a603da6eb4e6052580b7bb0",
       "notes": null,
-      "similarity": 0.6342539221091674,
+      "similarity": 0.6246621123507151,
       "tokens": 11370
+    },
+    "luna-repair": {
+      "timestamp": "2026-09-29T04:40:21.782700Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "status": "ok",
+      "seconds": null,
+      "pages": 27,
+      "chars": 73988,
+      "sha256": "cd3b91366b29ffb781d0757c4e28baa07c40a17528ea215501459bdc52373ea7",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 9120
     },
     "marker": {
       "timestamp": "2026-09-28T09:15:41.522548Z",
@@ -50,7 +62,7 @@
       "chars": 72520,
       "sha256": "425a8aa928da82f37808525f295de240f417eb4327f154befea16543aa4f7e89",
       "notes": null,
-      "similarity": 0.6634365634365634,
+      "similarity": 0.6644788401253918,
       "tokens": 11325
     },
     "markitdown": {
@@ -62,7 +74,7 @@
       "chars": 47017,
       "sha256": "27075c350d64a8c527421fbc57b90cc73b56fb7685dca4718245066a5745c07f",
       "notes": null,
-      "similarity": 0.6077652982184353,
+      "similarity": 0.5971879156374691,
       "tokens": 12088
     },
     "opendataloader": {
@@ -74,7 +86,7 @@
       "chars": 45742,
       "sha256": "82ed06247fa7ec9f383d479157a17689509dd56b7e2c63cba4ae84185a42d87f",
       "notes": null,
-      "similarity": 0.6654125516016094,
+      "similarity": 0.6512056519735832,
       "tokens": 10590
     },
     "pandoc-html": {
@@ -86,7 +98,7 @@
       "chars": 77058,
       "sha256": "6f1a4babcd82178ab5815acc1b85e0e0f6febdd0e24b36a45a168615fd13dc59",
       "notes": null,
-      "similarity": 1.0,
+      "similarity": 0.40829619472060336,
       "tokens": 9026
     },
     "pandoc-tex": {
@@ -98,7 +110,7 @@
       "chars": 77134,
       "sha256": "24e8c47e191d885ca86dddf346be4d3f18745c90d93a28ccbf8aae480afbd74e",
       "notes": null,
-      "similarity": 0.7384485843595411,
+      "similarity": 0.740179399938138,
       "tokens": 10807
     },
     "pymupdf": {
@@ -110,7 +122,7 @@
       "chars": 51171,
       "sha256": "9cfc274f01bf02b86bdf5081b061f311a33162f03e141ffc1b7304e62926320c",
       "notes": null,
-      "similarity": 0.6114321188099899,
+      "similarity": 0.6049585227539017,
       "tokens": 12383
     }
   },
@@ -121,18 +133,18 @@
       "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=6f1a4babcd82178ab5815acc1b85e0e0f6febdd0e24b36a45a168615fd13dc59",
       "scan": false,
       "pages": 27,
-      "completed": 8,
-      "pending": 19,
-      "status": "incomplete",
-      "reason": "page attempts remain",
+      "completed": 27,
+      "pending": 0,
+      "status": "complete",
+      "reason": null,
       "unknown": 8,
       "unresolved": 0,
-      "tokens": 91465,
+      "tokens": 324518,
       "seconds": null,
-      "measured_seconds": 1636.611,
+      "measured_seconds": 3852.339,
       "unpriced": 1,
-      "recoveries": 0,
-      "published": false
+      "recoveries": 1,
+      "published": true
     }
   }
 }

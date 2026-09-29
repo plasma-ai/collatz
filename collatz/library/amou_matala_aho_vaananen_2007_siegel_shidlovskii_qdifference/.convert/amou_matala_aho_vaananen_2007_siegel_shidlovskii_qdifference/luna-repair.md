@@ -9,7 +9,9 @@ and KEIJO VÄÄNÄNEN (Oulu)
 
 **1. Introduction.** In the theory of $E$-functions Shidlovskii [Shi] proved an important auxiliary result, known as Shidlovskii’s lemma. The lemma, in the abstract setting, concerns a solution $\bar{y} = {}^t(f_1, \ldots, f_m) \in K[[z]]^m$ for the system of linear homogeneous differential equations
 
-$$\frac{d\bar{y}}{dz} = \mathcal{P}\bar{y},$$
+$$
+\frac{d\bar{y}}{dz} = \mathcal{P}\bar{y},
+$$
 
 where $K$ is an arbitrary field of characteristic zero, $\mathcal{P}$ is an $m$-dimensional square matrix with entries from $K(z)$, and $f_1,\ldots,f_m$ are linearly independent over $K(z)$. Then, starting from a linear form $L_1 = \sum A_{1j}f_j$, $A_{1j} \in K[z]$, we construct linear forms $L_{i+1} = \sum A_{i+1,j}f_j$, $A_{i+1,j} \in K(z)$, by taking the $i$th derivative of $L_1$, where we use the differential system above. For this construction (or its slightly modified version taking the denominator of $A_{ij}$ away) Shidlovskii’s lemma asserts the nonvanishing of the $m$-dimensional determinant $\det (A_{ij})$ whenever the order of the zero of $L_1$ at $z = 0$ is greater than $(m - 1) \max \deg A_{1j} + c_0$, where $c_0$ is a positive constant depending only on the differential system. The nonvanishing of this determinant is crucial in proving algebraic independence of the values of $E$-functions. On the other hand, the Chudnovsky brothers [CC] proved a result in some sense dual to Shidlovskii’s by replacing a single linear form $L_1$ by simultaneous linear forms $L_{1j} = A_{10}f_j + A_{1j}$ $(1 \leq j \leq m)$. The result plays an essential role in the theory of $G$-functions.
 
@@ -21,25 +23,25 @@ Research of M. Amou supported in part by Grant-in-Aid for Scientific Research (N
 
 tions, and secondly, to apply these to obtain a linear independence measure for the values of a fairly wide class of $q$-series.
 
-For the first aim we take (and fix) a nonzero element $q$ of $K$ which is not a root of unity, and denote by $J$ the $q$-difference operator on the rational function field $K(z)$, or more generally on the Laurent series field $K((z))$, that is, $J(a):=a(qz)$, $a\in K((z))$. Then we replace the differentiation operator above by the $q$-difference operator. It is worth noting that we may take a field $K$ with positive characteristic provided that it contains a nonzero element $q$ different from a root of unity, and that for the result analogous to Chudnovskys’ we may add an inhomogeneous term to our $q$-difference system.
+For the first aim we take (and fix) a nonzero element $q$ of $K$ which is not a root of unity, and denote by $J$ the $q$-difference operator on the rational function field $K(z)$, or more generally on the Laurent series field $K((z))$, that is, $J(a) := a(qz)$, $a \in K((z))$. Then we replace the differentiation operator above by the $q$-difference operator. It is worth noting that we may take a field $K$ with positive characteristic provided that it contains a nonzero element $q$ different from a root of unity, and that for the result analogous to Chudnovskys’ we may add an inhomogeneous term to our $q$-difference system.
 
 The first part, Sections 1–4, of the paper is organized as follows. First we state the main results of this part, Theorems 2.1 and 2.2. Since our proof formally follows the proof for the differential case, it is reasonable to isolate some arguments which are independent of such differential or difference system. That is done in Section 3. Then we give the crucial Lemma 4.1 by introducing an abstract difference system $(F,\phi)$, extending the difference field $(K(z),J)$, and deduce our main results from it together with the results formulated in the third section. The use of the abstract difference system $(F,\phi)$ is necessary because we have no a priori knowledge of the solution space, in contrast to the classical differential case. Also, in the proof of Lemma 4.1 we use a simple fact from the fundamentals of algebraic theory of linear difference equations, proved in the appendix. Further, we note that our considerations work also in the Mahler function case (see Remark 4.2).
 
-In the second part, Sections 5–10, we give an application of the first part by exhibiting a linear independence measure for the values of the solutions, analytic at $z=0$, of the $q$-difference equation
+In the second part, Sections 5–10, we give an application of the first part by exhibiting a linear independence measure for the values of the solutions, analytic at $z = 0$, of the $q$-difference equation
 
 $$
-z^s\bar{y}(qz)=a(z)C\bar{y}(z)+\bar{b}(z),
+z^s\bar{y}(qz) = a(z)C\bar{y}(z) + \bar{b}(z),
 $$
 
-where $s\in\mathbb{Z}^+$, $C\in\mathrm{GL}(m,\mathbb{K})$, and $a(z)$ and the components of $\bar{b}(z)$ belong to $\mathbb{K}[z]$. This result generalizes and improves the main result of [Vää] and implies a general quantitative linear independence result e.g. for the values of the $q$-series
+where $s \in \mathbb{Z}^+$, $C \in \mathrm{GL}(m,\mathbb{K})$, and $a(z)$ and the components of $\bar{b}(z)$ belong to $\mathbb{K}[z]$. This result generalizes and improves the main result of [Vää] and implies a general quantitative linear independence result e.g. for the values of the $q$-series
 
 $$
-\varphi_{\mu\nu}(z)=\sum_{n=0}^{\infty}\frac{q^{s\binom{n+1}{2}}n^\nu}{a(q)\cdots a(q^n)}(q^\mu z)^n,
+\varphi_{\mu\nu}(z) = \sum_{n=0}^{\infty}\frac{q^{s\binom{n+1}{2}}n^\nu}{a(q)\cdots a(q^n)}(q^\mu z)^n,
 $$
 
-$\mu=0,1,\ldots,s-1;\ \nu=0,1,\ldots,l-1;\ l\in\mathbb{Z}^+$. For detailed references on results concerning arithmetic properties of the values of $q$-series we refer to [AV3]. We begin the second part by introducing the notations and main results: Theorem 5.1, Corollaries 5.1 and 5.2. Then we prove Theorem 6.2 of general nature, which together with some Padé type approximation constructions implies the truth of our main results. In Section 9 we finally prove linear independence of the functions under consideration, which is needed in our results.
+$\mu = 0,1,\ldots,s-1; \nu = 0,1,\ldots,l-1; l \in \mathbb{Z}^+$. For detailed references on results concerning arithmetic properties of the values of $q$-series we refer to [AV3]. We begin the second part by introducing the notations and main results: Theorem 5.1, Corollaries 5.1 and 5.2. Then we prove Theorem 6.2 of general nature, which together with some Padé type approximation constructions implies the truth of our main results. In Section 9 we finally prove linear independence of the functions under consideration, which is needed in our results.
 
-**2. $q$-analogues of Shidlovskii's and Chudnovskys' lemmas.** In Sections 2–4 we denote by $K$ a field of arbitrary characteristic which has elements different from roots of unity, and fix such an element $q$. As in the introduction we denote by $J$ the $q$-difference operator on the rational function field $K(z)$, or more generally on the Laurent series field $K((z))$, that is,
+**2. $q$-analogues of Shidlovskii’s and Chudnovskys’ lemmas.** In Sections 2–4 we denote by $K$ a field of arbitrary characteristic which has elements different from roots of unity, and fix such an element $q$. As in the introduction we denote by $J$ the $q$-difference operator on the rational function field $K(z)$, or more generally on the Laurent series field $K((z))$, that is,
 
 $$
 J(a) := a(qz), \qquad a \in K((z)).
@@ -69,15 +71,15 @@ $$(2.2)\qquad \bar{A}_{i+1} := {}^t\mathcal{P}J(\bar{A}_i) \in K(z)^m,\qquad L_{
 
 inductively for any $i \in \mathbb{Z}^+$. The following result, which generalizes particular cases obtained in [AV1], is an analogue of Lemma 8 in Chapter III of [Shi].
 
-**THEOREM 2.1.** *Suppose that $(2.1)$ has a solution $\bar{y} = {}^t(f_1,\ldots,f_m) \in K[[z]]^m$ such that $f_1,\ldots,f_m$ are linearly independent over $K(z)$. Let $L_1 = \langle\bar{A}_1,\bar{y}\rangle$, where $\bar{A}_1 = {}^t(A_{11},\ldots,A_{1m}) \in K[z]^m \setminus \{\bar{0}\}$ with $\deg A_{1j} \leq n$ for some positive integer $n$, and let $\bar{A}_{i+1} \in K(z)^m$ for $i \in \mathbb{Z}^+$ be defined inductively by $(2.2)$. If the $K(z)$-vector space generated by $\bar{A}_i$ ($i \in \mathbb{Z}^+$) has dimension $r$, then*
+**THEOREM 2.1.** *Suppose that (2.1) has a solution $\bar{y} = {}^t(f_1,\ldots,f_m) \in K[[z]]^m$ such that $f_1,\ldots,f_m$ are linearly independent over $K(z)$. Let $L_1 = \langle\bar{A}_1,\bar{y}\rangle$, where $\bar{A}_1 = {}^t(A_{11},\ldots,A_{1m}) \in K[z]^m \setminus \{\bar{0}\}$ with $\deg A_{1j} \leq n$ for some positive integer $n$, and let $\bar{A}_{i+1} \in K(z)^m$ for $i \in \mathbb{Z}^+$ be defined inductively by (2.2). If the $K(z)$-vector space generated by $\bar{A}_i$ ($i \in \mathbb{Z}^+$) has dimension $r$, then*
 
 $$(2.3)\qquad \operatorname{ord} L_1 \leq rn + O(1),$$
 
-*where the constant implied in the $O$-symbol depends on the system $(2.1)$, but not on $n$.*
+*where the constant implied in the $O$-symbol depends on the system (2.1), but not on $n$.*
 
-**COROLLARY 2.1.** *Let the notations be as in Theorem 2.1. If $(2.3)$ does not hold for any $r < m$, then $\det (A_{ij})_{1 \leq i,j \leq m}$ does not vanish.*
+**COROLLARY 2.1.** *Let the notations be as in Theorem 2.1. If (2.3) does not hold for any $r < m$, then $\det (A_{ij})_{1 \leq i,j \leq m}$ does not vanish.*
 
-**REMARK 2.1.** As is shown in Theorem 3 of [AM], for certain cases of $(2.1)$, the determinant $\det(A_{ij})_{1\leq i,j\leq m}$ does not vanish without any additional assumption except the necessary condition $\bar{A}_1\neq\bar{0}$.
+**REMARK 2.1.** As is shown in Theorem 3 of [AM], for certain cases of (2.1), the determinant $\det (A_{ij})_{1\leq i,j\leq m}$ does not vanish without any additional assumption except the necessary condition $\bar{A}_1\neq\bar{0}$.
 
 We next consider a formal power series solution $\bar{y}={}^t(f_1,\ldots,f_m)\in K[[z]]^m$ of a linear inhomogeneous $q$-difference equation
 
@@ -85,7 +87,7 @@ $$(2.4)\qquad J(\bar{y})=\mathcal{P}\bar{y}+\bar{b},$$
 
 where $\mathcal{P}\in\mathrm{GL}(m,K(z))$ and $\bar{b}\in K(z)^m$. In order to consider $\bar{y}$ we shall utilize $\tilde{y}={}^t(1,f_1,\ldots,f_m)$, which is a solution of the linear homogeneous $q$-difference equation
 
-$$J(\tilde{y})=\tilde{\mathcal{P}}\tilde{y},\qquad \tilde{\mathcal{P}}=\begin{pmatrix}1&{}^t\bar{0}\\ \bar{b}&\mathcal{P}\end{pmatrix}.$$
+$$J(\tilde{y})=\tilde{\mathcal{P}}\tilde{y},\qquad \tilde{\mathcal{P}}=\begin{pmatrix}1&{}^t\bar{0}\\\bar{b}&\mathcal{P}\end{pmatrix}.$$
 
 For $B\in K(z)$ and $\tilde{A}\in K(z)^{m+1}$ having the first component $-B$, we define
 
@@ -111,11 +113,11 @@ inductively for any $i\in\mathbb{Z}^+$. By definition the first component of $\t
 
 The following result, which generalizes particular cases obtained in [Vää] and [AV2], is an analogue of Theorem 3.1 of [CC].
 
-**THEOREM 2.2.** *Suppose that $(2.4)$ has a solution $\bar{y}={}^t(f_1,\ldots,f_m)\in K[[z]]^m$ such that $1$ and $f_1,\ldots,f_m$ are linearly independent over $K(z)$. Let $\tilde{L}_1=A_{1,0}\tilde{y}+\tilde{A}_1$ with $\tilde{y}={}^t(1,f_1,\ldots,f_m)$, where $A_{1,0}\in K[z]\setminus\{0\}$ and $\tilde{A}_1={}^t(-A_{1,0},A_{1,1},\ldots,A_{1,m})\in K[z]^{m+1}\setminus\{\bar{0}\}$ satisfy $\max\deg A_{1,j}\leq n$ with a positive integer $n$, and let $\tilde{A}_i:={}^t(-A_{i,0},A_{i,1},\ldots,A_{i,m})\in K(z)^{m+1}$ for $i\in\mathbb{Z}^+$ be defined inductively by $(2.5)$. If the $K(z)$-vector space generated by $\tilde{A}_i$ $(i\in\mathbb{Z}^+)$ has dimension $r\leq m$, then*
+**THEOREM 2.2.** *Suppose that (2.4) has a solution $\bar{y}={}^t(f_1,\ldots,f_m)\in K[[z]]^m$ such that 1 and $f_1,\ldots,f_m$ are linearly independent over $K(z)$. Let $\tilde{L}_1=A_{1,0}\tilde{y}+\tilde{A}_1$ with $\tilde{y}={}^t(1,f_1,\ldots,f_m)$, where $A_{1,0}\in K[z]\setminus\{0\}$ and $\tilde{A}_1={}^t(-A_{1,0},A_{1,1},\ldots,A_{1,m})\in K[z]^{m+1}\setminus\{\bar{0}\}$ satisfy $\max\deg A_{1,j}\leq n$ with a positive integer $n$, and let $\tilde{A}_i:={}^t(-A_{i,0},A_{i,1},\ldots,A_{i,m})\in K(z)^{m+1}$ for $i\in\mathbb{Z}^+$ be defined inductively by (2.5). If the $K(z)$-vector space generated by $\tilde{A}_i$ $(i\in\mathbb{Z}^+)$ has dimension $r\leq m$, then*
 
 $$(2.7)\qquad \min_j\operatorname{ord}L_{1,j}\leq n+O(1),$$
 
-where $L_{1,j}=A_{1,0}f_j+A_{1,j}\in K[[z]]$ $(1\leq j\leq m)$ and the implied constant depends on the system (2.4), but not on $n$.
+*where $L_{1,j}=A_{1,0}f_j+A_{1,j}\in K[[z]]$ $(1\leq j\leq m)$ and the implied constant depends on the system (2.4), but not on $n$.*
 
 **COROLLARY 2.2.** *Let the notations be as in Theorem 2.2. If (2.7) does not hold, then $\det(A_{ij})_{1\leq i\leq m+1,\,0\leq j\leq m}$ does not vanish.*
 
@@ -133,15 +135,16 @@ if $r<d$, where $I$ in the first maximum runs over all subsets of $\{1,\ldots,d\
 
 **LEMMA 3.1** (Shidlovskii). *Let $m$ and $r$ be positive integers with $r\leq m$, $A=(a_{ij})$ be an $r\times m$ matrix with $a_{ij}\in K[z]$ having rank $r$, and $f_1,\ldots,f_m$ be elements of $K[[z]]$ which are linearly independent over $K(z)$. Then, for $l_i=\sum_{j=1}^m a_{ij}f_j$ $(1\leq i\leq r)$, we have*
 
-$$(3.1)\qquad \min_i\operatorname{ord}l_i\leq r\max_{i,j}\deg a_{ij}+c_1,$$
+$$
+(3.1)\qquad \min_i\operatorname{ord}l_i\leq r\max_{i,j}\deg a_{ij}+c_1,
+$$
 
-where $c_1$ is a positive constant depending only on $f_1,\ldots,f_m$ and $\delta(A)$.
+*where $c_1$ is a positive constant depending only on $f_1,\ldots,f_m$ and $\delta(A)$.*
 
 *Proof.* Renumbering the $f_i$ if necessary, we may assume that the first $r$ columns of $A$ are linearly independent over $K(z)$. Then we have a decomposition $A=(B,BB')=B(E_r,B')$, where $B$ is an element of $\operatorname{GL}(r,K[z])$, $B'=(b_{ij})$ is an $r\times(m-r)$ matrix with entries from $K(z)$, and $E_r$ is the $r$-dimensional unit matrix. Then, for $\bar f={}^t(f_1,\ldots,f_m)$ and $\bar L={}^t(l_1,\ldots,l_r)$, we have $\bar L=A\bar f=B(E_r,B')\bar f$. Hence, multiplying by $(\Delta_{ij})$, where $B^{-1}=\Delta^{-1}(\Delta_{ij})$ with $\Delta=\det B$, we get $(\Delta_{ij})\bar L=\Delta(E_r,B')\bar f$. Equating the first components on both sides, we have
 
 $$
-(3.2)\qquad \sum_{j=1}^{r}\Delta_{1j}l_j=\Delta g,\qquad
-g=f_1+\sum_{j=1}^{m-r}b_{1j}f_{r+j}.
+(3.2)\qquad \sum_{j=1}^{r}\Delta_{1j}l_j=\Delta g,\qquad g=f_1+\sum_{j=1}^{m-r}b_{1j}f_{r+j}.
 $$
 
 Let $D\in K[z]$ be a common denominator of $b_{1j}$'s with $\max(\deg(Db_{1j}),\deg D)\leq\delta(A)m$. Since $f_1,\ldots,f_m$ are linearly independent over $K(z)$, by Lemma 2.1 in Chapter VII, §3 of [Lan], we have a bound for $\operatorname{ord}(Dg)$ yielding $\operatorname{ord}g\leq c_1$. Hence the assertion of Lemma 3.1 follows directly from (3.2).
@@ -155,8 +158,7 @@ $$
 *where $c_2$ is a positive constant depending only on $f_1,\ldots,f_m$ and $\delta(A)$. In particular,*
 
 $$
-\min_{i,j}\operatorname{ord}l_{ij}\leq\max_{i,j}\deg a_{ij}+c_3
-\qquad (c_3=r^{-1}c_2).
+\min_{i,j}\operatorname{ord}l_{ij}\leq\max_{i,j}\deg a_{ij}+c_3\qquad(c_3=r^{-1}c_2).
 $$
 
 *Proof.* As in the proof of Lemma 3.1 we obtain a decomposition $A=(B,BB')=B(E_r,B')$, where $B$ is an element of $\mathrm{GL}(r,K[z])$ and $B'=(b_{ij})$ is an $r\times(m+1-r)$ matrix with entries from $K(z)$. Define an $(m+1)\times r$ matrix $G$ by
@@ -174,16 +176,14 @@ $$
 where $G_I$ and $G_{II}$ are an $r$-dimensional square matrix and an $(m+1-r)\times r$ matrix, respectively. Then we have $AG=(a_{i0}f_j+a_{ij})$. Hence, multiplying by $(\Delta_{ij})$, where $B^{-1}=\Delta^{-1}(\Delta_{ij})$ with $\Delta=\det B$, we get $(\Delta_{ij})(a_{i0}f_j+a_{ij})=\Delta(G_I+B'G_{II})$. Taking the determinants of both sides, we have
 
 $$
-(3.4)\qquad
-\Delta^{r-1}\det(a_{i0}f_j+a_{ij})
-=(-1)^{r+1}\Delta^r\left((b_{11}+f_r)-\sum_{j=1}^{r-1}b_{j+1,1}f_j\right).
+(3.4)\qquad \Delta^{r-1}\det(a_{i0}f_j+a_{ij})=(-1)^{r+1}\Delta^r\left((b_{11}+f_r)-\sum_{j=1}^{r-1}b_{j+1,1}f_j\right).
 $$
 
 As in the final part of the proof of Lemma 3.1, the assertion of the lemma follows directly from (3.4).
 
 The above lemmas show the importance of estimating $\delta(A)$ in the case $r<d$. To state the next lemma we use the following notations. Let $d$ and $r$ be again positive integers with $r\leq d$. Let $C$ be a field extension of $K$ and $F$ be a field extension of $K(z)$ satisfying $K(z)\subset C(z)\subset F$. For any $U \in \mathrm{GL}(d,F)$ we denote by $\mathcal{U}_C$ the $C$-vector space generated by the column vectors of $U$. Then, for any $r \times d$ matrix $A$ with entries from $K(z)$, we denote by $\mathcal{U}_C(A)$ the subspace of $\mathcal{U}_C$ consisting of the elements which are orthogonal to all row vectors of $A$.
 
-**LEMMA 3.3 (Shidlovskii).** *Let $F$, $C(z)$, $U$, and $\mathcal{U}_C$ be as above, and let $\mathcal{U}_C^{(d)}$ be the $C$-vector space generated by all monomials of the entries of $U$ with degrees at most $d$. Then, for any $r \times d$ matrix $A$ with entries from $K(z)$ having rank $r$ such that $\dim_C \mathcal{U}_C(A) \geq d-r$, $\delta(A)$ is uniformly bounded from above by a positive constant depending only on $\mathcal{U}_C^{(d)}$.*
+**LEMMA 3.3 (Shidlovskii).** *Let $F$, $C(z)$, $U$, and $\mathcal{U}_C$ be as above, and let $\mathcal{U}_C^{(d)}$ be the $C$-vector space generated by all monomials of the entries of $U$ with degrees at most $d$. Then, for any $r \times d$ matrix $A$ with entries from $K(z)$ having rank $r$ such that $\dim_C\mathcal{U}_C(A) \geq d-r$, $\delta(A)$ is uniformly bounded from above by a positive constant depending only on $\mathcal{U}_C^{(d)}$.*
 
 *Proof.* We may assume $r<d$. Let $U'$ be a $d \times (d-r)$ matrix whose column vectors belong to $\mathcal{U}_C(A)$ and are linearly independent over $C$. Since $U \in \mathrm{GL}(d,F)$, the rank of $U'$ is $d-r$. By the definition of $\mathcal{U}_C(A)$ we have $AU'=O$. Let us rearrange the column vectors of $A$ and the row vectors of $U'$ so that the resulting matrices $A'$ and $U''$ also satisfy $A'U''=O$, and $A'$ decomposes as $(B,BB')$, where $B$ is a nonsingular $r \times r$ matrix and $B'=(b_{ij})$ is an $r \times (d-r)$ matrix with $\max \deg b_{ij}=\delta(A)$. Then, denoting by $U_I$ and $U_{II}$ the matrices consisting of the first $r$ and the last $d-r$ rows of $U''$, we have
 
@@ -198,13 +198,15 @@ Since $B$ is nonsingular, we obtain $U_I+B'U_{II}=O$. This means that the rank o
 **LEMMA 4.1.** *Let $(K(z),\phi)$ be a difference field with constant field $K$. Assume that $\phi^i(z) \neq \phi^j(z)$ for any $i,j \in \mathbb{Z}^+$ with $i \neq j$, where $\phi^i$ is the $i$th iteration of $\phi$. Let $P \in \mathrm{GL}(d,K(z))$ with a positive integer $d$, and let $\bar{A}_1$ be a nonzero vector in $K(z)^d$. Starting from $\bar{A}_1$ we define for $i \in \mathbb{Z}^+$* *inductively*
 
 $$
-(4.1)\quad \bar{A}_{i+1}:={}^{t}P\phi(\bar{A}_i)\in K(z)^d,
+\tag{4.1}
+\bar{A}_{i+1}:={}^{t}P\phi(\bar{A}_i)\in K(z)^d,
 $$
 
 *and denote by $r$ the dimension of the $K(z)$-vector space generated by $\bar{A}_i$ ($i\in\mathbb{Z}^+$). Then the first $r$ vectors $\bar{A}_1,\ldots,\bar{A}_r$ are linearly independent, and for the $r\times d$ matrix $A$ having the transpose of $\bar{A}_i$ in the $i$th row, $\delta(A)$ is bounded from above by a positive constant which depends on the linear homogeneous difference system*
 
 $$
-(4.2)\quad \phi(\bar{y})=P\bar{y},\qquad \bar{y}={}^{t}(y_1,\ldots,y_d),
+\tag{4.2}
+\phi(\bar{y})=P\bar{y},\qquad \bar{y}={}^{t}(y_1,\ldots,y_d),
 $$
 
 *but not on the choice of any particular initial vector $\bar{A}_1$.*
@@ -212,7 +214,8 @@ $$
 *Proof.* Let $k$ be the positive integer such that the first $k$ vectors of $\bar{A}_i$ are linearly independent, but the first $k+1$ vectors are not. Using the expression
 
 $$
-(4.3)\quad \bar{A}_{k+1}=\sum_{i=1}^{k}g_i\bar{A}_i,\qquad g_i\in K(z),
+\tag{4.3}
+\bar{A}_{k+1}=\sum_{i=1}^{k}g_i\bar{A}_i,\qquad g_i\in K(z),
 $$
 
 we have
@@ -226,66 +229,78 @@ This implies that $k=r$, which proves the first assertion of the lemma.
 To estimate $\delta(A)$ we construct a difference field extending $(K(z),\phi)$ as follows. Let $u_{ij}$ ($1\leq i,j\leq d$) be indeterminates which are algebraically independent over $K(z)$, and denote by $F$ the rational function field $K(z,u_{ij})$. Then we extend $\phi$ to an automorphism of $F$, also called $\phi$, by
 
 $$
-(4.4)\quad \phi(U)=PU,\qquad U=(u_{ij})\in\mathrm{GL}(d,F),
+\tag{4.4}
+\phi(U)=PU,\qquad U=(u_{ij})\in\mathrm{GL}(d,F),
 $$
 
 which is well defined by our assumption $P\in\mathrm{GL}(d,K(z))$. Let $C$ be the constant field of $(F,\phi)$. We note an important fact that $z$ is still transcendental over $C$. To show this assume that
 
 $$
-(4.5)\quad \sum_{j=0}^{k}C_jz^j=0,\qquad C_j\in C.
+\tag{4.5}
+\sum_{j=0}^{k}C_jz^j=0,\qquad C_j\in C.
 $$
 
 Making $\phi$ act repeatedly on equality (4.5), we get the equalities $\sum C_j\phi^i(z)^j=0$ ($0\leq i\leq k$). Since $\det(\phi^i(z)^j)_{0\leq i,j\leq k}$ is a Vandermonde determinant, it does not vanish because of our assumption on $\phi$. This implies that $C_j=0$ for all $j$, as desired.
 
-To estimate $\delta(A)$ we introduce $\mathcal{U}_C$ and $\mathcal{U}_C(A)$ for $U$, $C$, and $A$ as in the previous section. Let $\mathcal{W}$ be the $C$-vector space consisting of $\sigma(\bar{u}):=\langle\bar{A}_1,\bar{u}\rangle$ for $\bar{u}\in\mathcal{U}_C$. Note that the map $\sigma$ from $\mathcal{U}_C$ to $\mathcal{W}$ is $C$-linear. We show that the kernel of $\sigma$ is $\mathcal{U}_C(A)$. In fact, the inclusion $\mathcal{U}_C(A)\subseteq\operatorname{Ker}\sigma$ holds trivially. To see the opposite inclusion, setting $P_i=\phi^i(P)\phi^{i-1}(P)\cdots P$, we note that $\bar{A}_{i+1} = {}^tP_i\phi^i(\bar{A}_1)$ and $\phi^i(\bar{u}) = P_i\bar{u}$ for $\bar{u} \in \mathcal{U}_C$. It follows that, for $u = \sigma(\bar{u})$ with $\bar{u} \in \mathcal{U}_C$ and for $i \in \mathbb{Z}^+$,
+To estimate $\delta(A)$ we introduce $\mathcal{U}_C$ and $\mathcal{U}_C(A)$ for $U$, $C$, and $A$ as in the previous section. Let $\mathcal{W}$ be the $C$-vector space consisting of $\sigma(\bar{u}):=\langle\bar{A}_1,\bar{u}\rangle$ for $\bar{u}\in\mathcal{U}_C$. Note that the map $\sigma$ from $\mathcal{U}_C$ to $\mathcal{W}$ is $C$-linear. We show that the kernel of $\sigma$ is $\mathcal{U}_C(A)$. In fact, the inclusion $\mathcal{U}_C(A)\subset\operatorname{Ker}\sigma$ holds trivially. To see the opposite inclusion, setting $P_i=\phi^i(P)\phi^{i-1}(P)\cdots P$, we note that $\bar{A}_{i+1} = {}^tP_i\phi^i(\bar{A}_1)$ and $\phi^i(\bar{u}) = P_i\bar{u}$ for $\bar{u} \in \mathcal{U}_C$. It follows that, for $u = \sigma(\bar{u})$ with $\bar{u} \in \mathcal{U}_C$ and for $i \in \mathbb{Z}^+$,
 
 $$
 \tag{4.6}
 \phi^i(u) = \langle \phi^i(\bar{A}_1), P_i\bar{u}\rangle = \langle {}^tP_i\phi^i(\bar{A}_1), \bar{u}\rangle = \langle \bar{A}_{i+1}, \bar{u}\rangle.
 $$
 
-Hence, for $u = \sigma(\bar{u})$ ($= \langle \bar{A}_1, \bar{u}\rangle$), $u = 0$ implies that $\phi^i(u) = \langle \bar{A}_{i+1}, \bar{u}\rangle = 0$, which shows the inclusion $\operatorname{Ker}\sigma \subseteq \mathcal{U}_C(A)$, as desired. Moreover, assuming the expression (4.3) with $k$ replaced by $r$, we deduce from (4.6) that, for $u = \sigma(\bar{u})$ with $\bar{u} \in \mathcal{U}_C$,
+Hence, for $u = \sigma(\bar{u})$ ($= \langle \bar{A}_1,\bar{u}\rangle$), $u = 0$ implies that $\phi^i(u) = \langle \bar{A}_{i+1},\bar{u}\rangle = 0$, which shows the inclusion $\operatorname{Ker}\sigma \subseteq \mathcal{U}_C(A)$, as desired. Moreover, assuming the expression (4.3) with $k$ replaced by $r$, we deduce from (4.6) that, for $u = \sigma(\bar{u})$ with $\bar{u} \in \mathcal{U}_C$,
 
 $$
-\phi^r(u) = \left\langle \sum_{i=1}^r g_i\bar{A}_i, \bar{u} \right\rangle = \sum_{i=1}^r g_i\langle \bar{A}_i, \bar{u}\rangle = \sum_{i=1}^r g_i\phi^{i-1}(u).
+\phi^r(u) = \left\langle \sum_{i=1}^r g_i\bar{A}_i,\bar{u}\right\rangle = \sum_{i=1}^r g_i\langle \bar{A}_i,\bar{u}\rangle = \sum_{i=1}^r g_i\phi^{i-1}(u).
 $$
 
 This means that every $u = \sigma(\bar{u})$ satisfies the same linear homogeneous difference equation of order $r$. Hence, as in the case of linear homogeneous differential equations, the dimension of $\mathcal{W}$ is at most $r$ by Corollary 11.1 in the Appendix. We now combine the above observations to get
 
 $$
 \tag{4.7}
-\dim_C \mathcal{U}_C(A) = \dim_C \operatorname{Ker}\sigma = d - \dim_C \operatorname{Im}\sigma \geq d-r.
+\dim_C\mathcal{U}_C(A) = \dim_C\operatorname{Ker}\sigma = d - \dim_C\operatorname{Im}\sigma \geq d-r.
 $$
 
-Thus, by Lemma 3.3, we obtain a bound for $\delta(A)$ depending on the system (4.2), but not on $A$. This completes the proof of the lemma.
+Thus, by Lemma 3.3, we obtain a bound for $\delta(A)$ depending on the sys-
+tem (4.2), but not on $A$. This completes the proof of the lemma.
 
-\textsc{Remark 4.1.} The idea of constructing $(F,\phi)$ comes from [PS], where van der Put and Singer construct a Picard–Vessiot ring for the system (4.2), which corresponds to a Picard–Vessiot extension in the case of differential equations. For the details, see [PS].
+\textsc{Remark 4.1.} The idea of constructing $(F,\phi)$ comes from [PS], where van der Put and Singer construct a *Picard–Vessiot* ring for the system (4.2), which corresponds to a *Picard–Vessiot* extension in the case of differential equations. For the details, see [PS].
 
-*Proof of Theorem 2.1 and Corollary 2.1.* Let $\bar{A}_i = {}^t(A_{i1}, \ldots, A_{im})$ ($i \in \mathbb{Z}^+$) and $r$ be as in Theorem 2.1. Since (4.1) with $d = m$, $\phi = J$, $P = \mathcal{P}$, and $\bar{A}_1 = \bar{A}_1$ corresponds to the definition of $\bar{A}_{i+1}$ given in (2.2), we see by the first assertion of Lemma 4.1 that the first $r$ vectors $\bar{A}_1, \ldots, \bar{A}_r$ are linearly independent over $K(z)$. Then, by the second assertion of Lemma 4.1, we have $\delta(\mathcal{A}) = O(1)$ for the $r \times m$ matrix $\mathcal{A} = (A_{ij})$, where the implied constant depends only on the system (2.1). We now apply Lemma 3.1 by taking a common denominator $D$ of all entries of $\mathcal{A}$ into account, where $\deg D = O(1)$ and $\operatorname{ord} D = O(1)$. This means that we set $a_{ij} = DA_{ij}$ and $l_i = DL_i$ in Lemma 3.1. Since, by the definition (2.2), $\deg a_{ij} \leq n + O(1)$ and $\operatorname{ord} l_i = \operatorname{ord} l_1$, and since $\delta(D\mathcal{A}) = \delta(\mathcal{A}) = O(1)$, we obtain the desired bound for $\operatorname{ord} L_1$ given in (2.3). This completes the proof of Theorem 2.1.
+*Proof of Theorem 2.1 and Corollary 2.1.* Let $\bar{A}_i = {}^t(A_{i1},\ldots,A_{im})$ ($i \in \mathbb{Z}^+$) and $r$ be as in Theorem 2.1. Since (4.1) with $d = m$, $\phi = J$, $P = \mathcal{P}$, and $\bar{A}_1 = \bar{A}_1$ corresponds to the definition of $\bar{A}_{i+1}$ given in (2.2), we see by the first assertion of Lemma 4.1 that the first $r$ vectors $\bar{A}_1,\ldots,\bar{A}_r$ are linearly independent over $K(z)$. Then, by the second assertion of Lemma 4.1, we have $\delta(\mathcal{A}) = O(1)$ for the $r \times m$ matrix $\mathcal{A} = (A_{ij})$, where the implied constant depends only on the system (2.1). We now apply Lemma 3.1 by taking a common denominator $D$ of all entries of $\mathcal{A}$ into account, where $\deg D = O(1)$ and $\operatorname{ord} D = O(1)$. This means that we set $a_{ij} = DA_{ij}$ and $l_i = DL_i$ in Lemma 3.1. Since, by the definition (2.2), $\deg a_{ij} \leq n + O(1)$ and $\operatorname{ord} l_i = \operatorname{ord} l_1$, and since $\delta(D\mathcal{A}) = \delta(\mathcal{A}) = O(1)$, we obtain the desired bound for $\operatorname{ord} L_1$ given in (2.3). This completes the proof of Theorem 2.1.
 
-Under the assumption of Corollary 2.1, it follows directly from Theorem 2.1 that the dimension of the $K(z)$-vector space generated by $\bar{A}_i$ ($i \in \mathbb{Z}^+$) is $m$. Then, as noted above, the first $m$ vectors $\bar{A}_1, \ldots, \bar{A}_m$ are linearly independent over $K(z)$. Thus Corollary 2.1 is proved.
+Under the assumption of Corollary 2.1, it follows directly from The-
+orem 2.1 that the dimension of the $K(z)$-vector space generated by $\bar{A}_i$ ($i \in \mathbb{Z}^+$) is $m$. Then, as noted above, the first $m$ vectors $\bar{A}_1,\ldots,\bar{A}_m$ are linearly independent over $K(z)$. Thus Corollary 2.1 is proved.
 
-*Proof of Theorem 2.2 and Corollary 2.2.* Let $\tilde{A}_i = {}^t(-A_{i,0}, A_{i,1}, \ldots, A_{i,m})$ ($i \in \mathbb{Z}^+$) and $r$ be as in Theorem 2.2. Then (4.1) with $d = m + 1$, $\phi = J$, $P = {}^t(\widetilde{\mathcal{P}}^{-1})$, and $\overline{A}_1 = \widetilde{A}_1$ corresponds to (2.6). The remaining part of the proof, using Lemma 3.2 instead of Lemma 3.1, is completely similar to the corresponding part of the proof of Theorem 2.1. The deduction of Corollary 2.2 from Theorem 2.2 is also similar to that of Corollary 2.1 from Theorem 2.1. This completes the proof of Theorem 2.2 and its corollary.
+*Proof of Theorem 2.2 and Corollary 2.2.* Let $\widetilde{A}_i = {}^t(-A_{i,0}, A_{i,1}, \ldots, A_{i,m})$ ($i \in \mathbb{Z}^+$) and $r$ be as in Theorem 2.2. Then (4.1) with $d = m + 1$, $\phi = J$, $P = {}^t(\widetilde{\mathcal{P}}^{-1})$, and $\overline{A}_1 = \widetilde{A}_1$ corresponds to (2.6). The remaining part of the proof, using Lemma 3.2 instead of Lemma 3.1, is completely similar to the corresponding part of the proof of Theorem 2.1. The deduction of Corollary 2.2 from Theorem 2.2 is also similar to that of Corollary 2.1 from Theorem 2.1. This completes the proof of Theorem 2.2 and its corollary.
 
-**Remark 4.2** (A variant for Mahler functions). We here explain briefly a variant of Theorem 2.2 for certain Mahler functions (see [Nis]). Let $\widehat{J}$ be an endomorphism of $K(z)$, or more generally of $K((z))$, defined by
+\textsc{Remark 4.2} (A variant for Mahler functions). We here explain briefly a variant of Theorem 2.2 for certain Mahler functions (see [Nis]). Let $\widehat{J}$ be an endomorphism of $K(z)$, or more generally of $K((z))$, defined by
 
-$$\widehat{J}(a) := a(z^h), \qquad a \in K((z)),$$
+$$
+\widehat{J}(a) := a(z^h), \qquad a \in K((z)),
+$$
 
 where $h \in \mathbb{Z}^+$, $h \geq 2$. In the theory of Mahler functions (of one variable) we consider solutions of certain (systems of) functional equations involving the transformation $\widehat{J}$. In particular, we can consider the system (2.4) with $\widehat{J}$ instead of $J$, namely,
 
-$$\widehat{J}\bar{y} = \mathcal{P}\bar{y} + \bar{b}.$$
+$$
+\widehat{J}\bar{y} = \mathcal{P}\bar{y} + \bar{b}.
+$$
 
 In this setting the statement of Theorem 2.2 with $\widehat{J}$ instead of $J$ remains valid. To show this we first note that Lemma 4.1 still holds upon replacing an automorphism $\phi$ of $K(z)$ with an endomorphism $\phi$ of $K(z)$. In fact, by the remark at the end of the Appendix, we do not need any essential change in the proof. Hence, by the inequality (3.3) in Lemma 3.2, we obtain
 
-$$\sum_{i=0}^{r-1} h^i \min_j \operatorname{ord} L_{1j} \leq \sum_{i=0}^{r-1} h^i \max_j \deg A_{1j} + O(1),$$
+$$
+\sum_{i=0}^{r-1} h^i \min_j \operatorname{ord} L_{1j} \leq \sum_{i=0}^{r-1} h^i \max_j \deg A_{1j} + O(1),
+$$
 
 which implies the desired assertion.
 
 **5. Linear independence results for function values.** Let $\mathbb{K}$ be an algebraic number field of degree $\kappa$ over $\mathbb{Q}$. In the following we shall consider arithmetic properties of certain analytic solutions of the $q$-difference equation
 
-$$z^s\bar{y}(qz) = a(z)\mathcal{C}\bar{y}(z) + \bar{b}(z), \tag{5.1}$$
+$$
+z^s\bar{y}(qz) = a(z)\mathcal{C}\bar{y}(z) + \bar{b}(z), \tag{5.1}
+$$
 
-where $s \in \mathbb{Z}^+$, $\mathcal{C} \in \mathrm{GL}(m,\mathbb{K})$, $a(z) \in \mathbb{K}[z]$ satisfies $a(0) \neq 0$ and $t := \deg a(z) \leq s$. Further, let $u := \deg \bar{b}(z) \leq s$ denote the maximum of the degrees of the components of $\bar{b}(z) \in \mathbb{K}[z]^m$.
+where $s \in \mathbb{Z}^+$, $\mathcal{C} \in \mathrm{GL}(m,\mathbb{K})$, $a(z) \in \mathbb{K}[z]$ satisfies $a(0) \ne 0$ and $t := \deg a(z) \leq s$. Further, let $u := \deg \bar{b}(z) \leq s$ denote the maximum of the degrees of the components of $\bar{b}(z) \in \mathbb{K}[z]^m$.
 
 We shall now introduce the notations to be used in our arithmetic results. If the finite place $v$ of $\mathbb{K}$ lies over the prime $p$, we write $v \mid p$, and for an infinite place $v$ of $\mathbb{K}$ we write $v \mid \infty$. We normalize the absolute value $|\ |_v$ of $\mathbb{K}$ so that
 
@@ -299,7 +314,7 @@ $$
 where $|\,|$ denotes the ordinary absolute value in $\mathbb{Q}$. By using the notation
 
 $$
-\|\alpha\|_v = |\alpha|_v^{\kappa_v/\kappa}, \quad \kappa_v = [\mathbb{K}_v : \mathbb{Q}_v],
+\|\alpha\|_v = |\alpha|_v^{\kappa_v/\kappa}, \qquad \kappa_v = [\mathbb{K}_v : \mathbb{Q}_v],
 $$
 
 the product formula has the form
@@ -311,13 +326,13 @@ $$
 The height $H(\alpha)$ of $\alpha$ is defined by the formula
 
 $$
-H(\alpha) = \prod_v \|\alpha\|_v^*, \quad \|\alpha\|_v^* = \max\{1,\|\alpha\|_v\},
+H(\alpha) = \prod_v \|\alpha\|_v^*, \qquad \|\alpha\|_v^* = \max\{1,\|\alpha\|_v\},
 $$
 
 and the height $H(\bar{\alpha})$ of the vector $\bar{\alpha} = {}^t(\alpha_1,\ldots,\alpha_m) \in \mathbb{K}^m$ is given by
 
 $$
-H(\bar{\alpha}) = \prod_v \|\bar{\alpha}\|_v^*, \quad \|\bar{\alpha}\|_v^* = \max_{i=1,\ldots,m} \{1,\|\alpha_i\|_v\}.
+H(\bar{\alpha}) = \prod_v \|\bar{\alpha}\|_v^*, \qquad \|\bar{\alpha}\|_v^* = \max_{i=1,\ldots,m}\{1,\|\alpha_i\|_v\}.
 $$
 
 Further, for any place $v$ of $\mathbb{K}$, and $q \in \mathbb{K}^*$ with $\|q\|_v \ne 1$, we define the number
@@ -326,59 +341,61 @@ $$
 l = l_q = \frac{\log H(q)}{\log \|q\|_v}.
 $$
 
-From now on we assume that $v$ is a place of $\mathbb{K}$ and $q \in \mathbb{K}^*$ is such that $\|q\|_v < 1$ (implying $\lambda \leq -1$). Then, as we prove in Section 7, the equation (5.1) has a unique solution $\bar{f}(z)$ with components $f_i(z)$ converging in some neighbourhood of the origin in $\mathbb{K}_v$, and using (5.1) we define $f_i(z)$ for all $z \in \mathbb{K}_v$ satisfying $a(q^k z) \ne 0$ for all $k = 0,1,\ldots$. We are interested in linear independence of the values of these functions.
+From now on we assume that $v$ is a place of $\mathbb{K}$ and $q \in \mathbb{K}^*$ is such that $\|q\|_v < 1$ (implying $\lambda \leq -1$). Then, as we prove in Section 7, the equation (5.1) has a unique solution $\bar{f}(z)$ with components $f_i(z)$ converging in some neighbourhood of the origin in $\mathbb{K}_v$, and using (5.1) we define $f_i(z)$ for all $z \in \mathbb{K}_v$ satisfying $a(q^kz) \ne 0$ for all $k = 0,1,\ldots$. We are interested in linear independence of the values of these functions.
 
 To state our result we choose $0 < \delta < 1$, and define
 
 $$
-A(\tau) = s\tau^2/2 + m\tau + K, \quad B(\tau) = s\tau^2/2 + (m + 1 - \delta)\tau,
+A(\tau) = s\tau^2/2 + m\tau + K, \qquad B(\tau) = s\tau^2/2 + (m+1-\delta)\tau,
 $$
 
 where
 
 $$
-K = m^2/2 + ((m + 1 - \delta)^3 - m^3)/(6\delta).
+K = m^2/2 + ((m+1-\delta)^3 - m^3)/(6\delta).
 $$
 
 Let
 
 $$
-(5.2)\quad \mu = \mu(\varrho_0) = \frac{B(\varrho_0)}{B(\varrho_0) + \lambda A(\varrho_0)},
+\mu = \mu(\varrho_0) = \frac{B(\varrho_0)}{B(\varrho_0) + \lambda A(\varrho_0)}, \tag{5.2}
 $$
 
 where $\varrho_0$ is the positive solution of
 
 $$
-(5.3)\quad s(1 - \delta)\varrho^2 + (s(1 - \delta)\delta m - 2sK)\varrho - (s\delta m + 2(m + 1 - \delta))K = 0.
+s(1-\delta)\varrho^2 + (s(1-\delta)\delta m - 2sK)\varrho - (s\delta m + 2(m+1-\delta))K = 0. \tag{5.3}
 $$
 
 Note that $B(\varrho_0) > A(\varrho_0)$. Then we have
 
-**THEOREM 5.1.** *Assume that the functions $1, f_1(z), \ldots, f_m(z)$ are linearly independent over $\mathbb{K}(z)$, and let $\alpha \in \mathbb{K}^*$ satisfy $a(\alpha q^k) \ne 0$, $k = 0,1,\ldots$. If*
+**THEOREM 5.1.** *Assume that the functions $1$, $f_1(z),\ldots,f_m(z)$ are linearly independent over $\mathbb{K}(z)$, and let $\alpha \in \mathbb{K}^*$ satisfy $a(\alpha q^k) \ne 0$, $k = 0,1,\ldots$. If*
 
 $$
-(5.4)\quad -\frac{B(\varrho_0)}{A(\varrho_0)} < \lambda \leq -1,
+-\frac{B(\varrho_0)}{A(\varrho_0)} < \lambda \leq -1, \tag{5.4}
 $$
 
-*then the numbers $1, f_1(\alpha), \ldots, f_m(\alpha)$ belonging to $\mathbb{K}_v$ are linearly independent over $\mathbb{K}$. Further, there exist positive constants $C$, $D$, $H_0$ depending on $(5.1)$, $\alpha$ and $\delta$ such that for all $\bar{l} = {}^t(l_0,l_1,\ldots,l_m) \in \mathbb{K}^{m+1} \setminus \{\bar{0}\}$, we have*
+*then the numbers $1$, $f_1(\alpha)$, $\ldots$, $f_m(\alpha)$ belonging to $\mathbb{K}_v$ are linearly independent over $\mathbb{K}$. Further, there exist positive constants $C$, $D$, $H_0$ depending on (5.1), $\alpha$ and $\delta$ such that for all $\bar l={}^t(l_0,l_1,\ldots,l_m)\in\mathbb{K}^{m+1}\setminus\{\bar 0\}$, we have*
 
 $$
-(5.5)\quad \left|l_0+l_1f_1(\alpha)+\cdots+l_mf_m(\alpha)\right|_v >
+\tag{5.5}
+\left|l_0+l_1f_1(\alpha)+\cdots+l_mf_m(\alpha)\right|_v>
 \frac{C}{H^{\mu\kappa/\kappa_v}H^{D(\log H)^{-1/2}}},
 $$
 
-*where $H=\max(H(\bar{l}),H_0)$ and $\mu$ is given in $(5.2)$.*
+*where $H=\max(H(\bar l),H_0)$ and $\mu$ is given in (5.2).*
 
-Clearly the condition $(5.4)$ restricts the choice of $q$, but already $\lambda=-1$ contains several interesting cases, for example the following:
+Clearly the condition (5.4) restricts the choice of $q$, but already $\lambda=-1$ contains several interesting cases, for example the following:
 
-1. $\mathbb{K}=\mathbb{Q}$ or an imaginary quadratic field, $v$ is the infinite place of $\mathbb{K}$, and $q=1/r$, $\|r\|_v>1$, $r\in\mathbb{Z}_{\mathbb{K}}$, the ring of integers in $\mathbb{K}$;
+1. $\mathbb{K}=\mathbb{Q}$ or an imaginary quadratic field, $v$ is the infinite place of $\mathbb{K}$, and $q=1/r$, $|r|_v>1$, $r\in\mathbb{Z}_{\mathbb{K}}$, the ring of integers in $\mathbb{K}$;
 2. $\mathbb{K}=\mathbb{Q}$, $v=p$, and $q=p^l$, $l\in\mathbb{Z}^+$;
 3. $q$ is a negative power of a PV-number, for example in $\mathbb{K}=\mathbb{Q}(\sqrt{5})$, $q_1=(1+\sqrt{5})/2$, $q=q_1^l$, $l\in\mathbb{Z}^-$.
 
 To give a more precise idea of $\mu$ we consider the values $\lambda=-1$ and $\delta=1/2$. Then we have (see Section 9)
 
 $$
-(5.6)\quad \mu\leq\frac{8m}{8m-1}(8sm^2+(s+4)m+s/3+2).
+\tag{5.6}
+\mu\leq\frac{8m}{8m-1}(8sm^2+(s+4)m+s/3+2).
 $$
 
 Theorem 5.1 generalizes and improves Theorem 1 of [Vää] (see also [AV3] for other earlier results generalized by our theorem).
@@ -386,7 +403,8 @@ Theorem 5.1 generalizes and improves Theorem 1 of [Vää] (see also [AV3] for ot
 Let $q$, $s$ and $a(z)$ be as above, and let $\alpha_1,\ldots,\alpha_m$ be nonzero elements of $\mathbb{K}$ satisfying
 
 $$
-(5.7)\quad \alpha_i/\alpha_j\ne q^n\qquad\text{for all }i\ne j,\ n\in\mathbb{Z}.
+\tag{5.7}
+\alpha_i/\alpha_j\ne q^n\qquad\text{for all }i\ne j,\ n\in\mathbb{Z}.
 $$
 
 Let
@@ -398,23 +416,24 @@ $$
 If $\deg a(z)=s$, assume further that for all $i=1,\ldots,m$ and $n=s,s+1,\ldots,
 
 $$
-(5.8)\quad \alpha_iq^n\ne a_s.
+\tag{5.8}
+\alpha_iq^n\ne a_s.
 $$
 
 Further, we use the notations $[a(z)]_0=1$ and $[a(z)]_n=a(z)a(qz)\cdots a(q^{n-1}z)$ for all $n\in\mathbb{Z}^+$. In Corollary 5.1 we consider the functions
 
 $$
-f_{j\mu\nu}(z)=\sum_{n=0}^{\infty}\frac{q^{s(\frac{n+1}{2})}z^{sn}}{[a(qz)]_n}n^\nu(q^\mu\alpha_j)^n,
+f_{j\mu\nu}(z)=\sum_{n=0}^{\infty}\frac{q^{s\left(\frac{n+1}{2}\right)}z^{sn}}{[a(qz)]_n}n^\nu(q^\mu\alpha_j)^n,
 $$
 
 where $j=1,\ldots,m$; $\mu=0,1,\ldots,s-1$; $\nu=0,1,\ldots,l-1$.
 
-**COROLLARY 5.1.** *Let $\alpha_1,\ldots,\alpha_m$ be as above, and let $\alpha\in\mathbb{K}^*$ satisfy $a(\alpha q^k)\ne0$, $k=1,2,\ldots$. Assume further that the condition $(5.4)$ of Theorem 5.1 is satisfied with $m$ replaced by $M=msl$. Then the $M+1$ num-* bers 1, $f_{j\mu\nu}(\alpha)$ belonging to $\mathbb{K}_v$ are linearly independent over $\mathbb{K}$ and have a linear independence measure given in Theorem 5.1.
+**COROLLARY 5.1.** *Let $\alpha_1,\ldots,\alpha_m$ be as above, and let $\alpha\in\mathbb{K}^*$ satisfy $a(\alpha q^k)\ne0$, $k=1,2,\ldots$. Assume further that the condition (5.4) of Theorem 5.1 is satisfied with $m$ replaced by $M=msl$. Then the $M+1$ num-* *bers $1, f_{j\mu\nu}(\alpha)$ belonging to $\mathbb{K}_v$ are linearly independent over $\mathbb{K}$ and have a linear independence measure given in Theorem 5.1.*
 
 If we define
 
 $$
-\varphi_\mu(z)=\sum_{n=0}^{\infty}\frac{q^{s\left(\frac{n+1}{2}\right)}}{[a(q)]_n}(q^\mu z)^n,\quad \mu=0,1,\ldots,s-1,
+\varphi_\mu(z)=\sum_{n=0}^{\infty}\frac{q^{s\left(\frac{n+1}{2}\right)}}{[a(q)]_n}(q^\mu z)^n,\qquad \mu=0,1,\ldots,s-1,
 $$
 
 and for $\nu=0,1,\ldots$,
@@ -445,7 +464,7 @@ $$(6.4)\quad \Delta_{n,T}=
 \begin{vmatrix}
 -B_{n,T} & -B_{n,T+1} & \cdots & -B_{n,T+m}\\
 A_{n,T,1} & A_{n,T+1,1} & \cdots & A_{n,T+m,1}\\
-\vdots & \vdots & \ddots & \vdots\\
+\cdots & \cdots & \cdots & \cdots\\
 A_{n,T,m} & A_{n,T+1,m} & \cdots & A_{n,T+m,m}
 \end{vmatrix}\ne 0$$
 
@@ -493,28 +512,22 @@ $$
 Using (6.1) we have
 
 $$
-B_{n,T}\Lambda
-=
-B_{n,T}\beta_0-\langle\hat{\beta},\bar{A}_{n,T}\rangle
-+\langle\hat{\beta},\bar{L}_{n,T}\rangle
-=
-G_{n,T}+\langle\hat{\beta},\bar{L}_{n,T}\rangle, \tag{6.9}
+B_{n,T}\Lambda=B_{n,T}\beta_0-\langle\hat{\beta},\bar{A}_{n,T}\rangle+\langle\hat{\beta},\bar{L}_{n,T}\rangle=G_{n,T}+\langle\hat{\beta},\bar{L}_{n,T}\rangle, \tag{6.9}
 $$
 
 where $\hat{\beta}={}^t(\beta_1,\ldots,\beta_m)$ and $G_{n,T}=B_{n,T}\beta_0-\langle\hat{\beta},\bar{A}_{n,T}\rangle$.
 
-From the determinant condition (6.4) it follows that $G_{n,T'}\neq 0$ with some integer $T'\in[\rho_1n,\rho_2n]$. Thus we may use the product formula and (6.9) to get
+From the determinant condition (6.4) it follows that $G_{n,T'}\ne 0$ with some integer $T'\in[\rho_1n,\rho_2n]$. Thus we may use the product formula and (6.9) to get
 
 $$
 \begin{aligned}
 1
-&=\prod_w\|G_{n,T'}\|_w\\
-&=\|B_{n,T'}\Lambda-\langle\hat{\beta},\bar{L}_{n,T'}\rangle\|_v
-\prod_{w\neq v}\|G_{n,T'}\|_w\\
-&\leq
-\bigl(\|\hat{\beta}\|_vR_v(n,T')+\|\Lambda\|_vP_v(n,T')\bigr)2^\kappa
-\prod_{w\neq v}P_w(n,T')
-\prod_{w\neq v}\|\bar{\beta}\|_w^* .
+&=\prod_w\|G_{n,T'}\|_w
+=\|B_{n,T'}\Lambda-\langle\hat{\beta},\bar{L}_{n,T'}\rangle\|_v
+\prod_{w\ne v}\|G_{n,T'}\|_w\\
+&\leq(\|\hat{\beta}\|_vR_v(n,T')+\|\Lambda\|_vP_v(n,T'))2^\kappa
+\prod_{w\ne v}P_w(n,T')
+\prod_{w\ne v}\|\bar{\beta}\|_w^* .
 \end{aligned} \tag{6.10}
 $$
 
@@ -539,29 +552,29 @@ $$
 W(n,\tau)=c_5^n\|\Lambda\|_vH(\bar{\beta})H(q)^{A(\tau)n^2}.
 $$
 
-Now we proceed in the usual way (see e.g. [Mat, formulae (3.22)–(3.28)]). Choosing $H$ large enough, say $H \ge H_0$, and using (6.7) we can find a largest $n_1 \ge c_4$ such that
+Now we proceed in the usual way (see e.g. [Mat, formulae (3.22)–(3.28)]). Choosing $H$ large enough, say $H \geq H_0$, and using (6.7) we can find a largest $n_1 \geq c_4$ such that
 
-$$(6.12)\qquad S(n_1,\tau) \ge 1/2.$$
+$$(6.12)\qquad S(n_1,\tau) \geq 1/2.$$
 
 Consequently, (6.12) implies
 
-$$(6.13)\qquad W(n_1+1,\tau) > 1/2.$$
+$$(6.13)\qquad W(n_1+1,\tau)>1/2.$$
 
 First we use the inequality (6.12) to get
 
 $$
 (B(\tau)+\lambda A(\tau))n_1^2+
 \frac{\log c_8}{\log \|q\|_v}n_1+
-\frac{\log H(\bar{\beta})}{\log \|q\|_v}\le 0,
+\frac{\log H(\bar{\beta})}{\log \|q\|_v}\leq 0,
 $$
 
 which implies the bounds
 
-$$(6.14)\qquad n_1 \le c_9+\sqrt{\frac{-\log H(\bar{\beta})}{(B(\tau)+\lambda A(\tau))\log \|q\|_v}}$$
+$$(6.14)\qquad n_1 \leq c_9+\sqrt{\frac{-\log H(\bar{\beta})}{(B(\tau)+\lambda A(\tau))\log \|q\|_v}}$$
 
 and
 
-$$(6.15)\qquad n_1^2 \le c_9^2+2c_9\sqrt{\frac{-\log H(\bar{\beta})}{(B(\tau)+\lambda A(\tau))\log \|q\|_v}}-\frac{\log H(\bar{\beta})}{(B(\tau)+\lambda A(\tau))\log \|q\|_v}.$$
+$$(6.15)\qquad n_1^2 \leq c_9^2+2c_9\sqrt{\frac{-\log H(\bar{\beta})}{(B(\tau)+\lambda A(\tau))\log \|q\|_v}}-\frac{\log H(\bar{\beta})}{(B(\tau)+\lambda A(\tau))\log \|q\|_v}.$$
 
 Then using (6.13) and the bounds (6.14), (6.15) we get
 
@@ -572,34 +585,40 @@ $$
 \end{aligned}
 $$
 
-where $c_{11}=c_{11}(\tau)$ and $c_{12}=c_{12}(\tau)$ are bounded by the assumption (6.7). The estimate (6.16) is valid for some $\varrho_1 \le \tau \le \varrho_2$ and hence the choice
+where $c_{11}=c_{11}(\tau)$ and $c_{12}=c_{12}(\tau)$ are bounded by the assumption (6.7). The estimate (6.16) is valid for some $\varrho_1 \leq \tau \leq \varrho_2$ and hence the choice
 
-$$\mu=\sup_{\varrho_1\le\tau\le\varrho_2}\frac{B(\tau)}{B(\tau)+\lambda A(\tau)}$$
+$$
+\mu=\sup_{\varrho_1\leq\tau\leq\varrho_2}\frac{B(\tau)}{B(\tau)+\lambda A(\tau)}
+$$
 
 proves (6.8).
 
 **7. A construction by Siegel’s lemma.** By setting
 
-$$a(z)=\sum_{\nu=0}^{t}a_\nu z^\nu,\qquad a_0a_t\ne 0,$$
+$$
+a(z)=\sum_{\nu=0}^{t}a_\nu z^\nu,\qquad a_0a_t\ne 0,
+$$
 
-$$\bar{b}(z)=\sum_{\nu=0}^{u}\bar{b}_\nu z^\nu,\qquad \bar{f}(z)=\sum_{\nu=0}^{\infty}\bar{f}_\nu z^\nu,$$
+$$
+\bar{b}(z)=\sum_{\nu=0}^{u}\bar{b}_\nu z^\nu,\qquad \bar{f}(z)=\sum_{\nu=0}^{\infty}\bar{f}_\nu z^\nu,
+$$
 
 we see that $\bar{y}=\bar{f}$ satisfies (5.1) if and only if
 
-$$(7.1)\qquad \bar{f}_\nu=-a_0^{-1}C^{-1}\bar{b}_\nu-a_0^{-1}\sum_{j=1}^{\min(t,\nu)}a_j\bar{f}_{\nu-j},\qquad 0\le\nu<s,$$
+$$(7.1)\qquad \bar{f}_\nu=-a_0^{-1}\mathcal{C}^{-1}\bar{b}_\nu-a_0^{-1}\sum_{j=1}^{\min(t,\nu)}a_j\bar{f}_{\nu-j},\qquad 0\leq\nu<s,$$
 
-$$(7.2)\qquad \bar{f}_\nu=-a_0^{-1}C^{-1}(\bar{b}_\nu-q^{\nu-s}\bar{f}_{\nu-s})-a_0^{-1}\sum_{j=1}^{t}a_j\bar{f}_{\nu-j},\qquad \nu\ge s,$
+$$(7.2)\qquad \bar{f}_\nu=-a_0^{-1}\mathcal{C}^{-1}(\bar{b}_\nu-q^{\nu-s}\bar{f}_{\nu-s})-a_0^{-1}\sum_{j=1}^{t}a_j\bar{f}_{\nu-j},\qquad \nu\geq s,$
 
 where $\bar{b}_\nu=\bar{0}$ for all $\nu>u$. If $v$ is a place of $\mathbb{K}$ such that $|q|_v<1$, it follows that
 
 $$
-\|\bar{f}_\nu\|_v\leq c_{13}^{\nu+1}\tag{7.3}
+\|\bar{f}_\nu\|_v\leq c_{13}^{\nu+1} \tag{7.3}
 $$
 
 for some constant $c_{13}\geq 1$ depending on $v$ and (5.1). Furthermore, the recursion (7.2) implies that for any place $w$,
 
 $$
-\|\bar{f}_\nu\|_w\leq (2m+t)^{\delta(w)\nu}\|\bar{\zeta}_1\|_w^{\nu+1}\|q\|_w^{*\binom{\nu}{2}},\tag{7.4}
+\|\bar{f}_\nu\|_w\leq (2m+t)^{\delta(w)\nu}\|\bar{\zeta}_1\|_w^{\nu+1}\|q\|_w^{*\binom{\nu}{2}}, \tag{7.4}
 $$
 
 where $\delta(w)=1$ if $w\mid\infty$, $\delta(w)=0$ if $w$ is finite, and $\bar{\zeta}_1$ is a constant vector with coordinates in $\mathbb{K}$ depending on (5.1) (as are also other $\bar{\zeta}_i$ later).
@@ -621,25 +640,25 @@ $$
 *satisfy*
 
 $$
-\operatorname{ord}L_i(z)\geq \sigma:=(m+1)n-[\delta n].\tag{7.5}
+\operatorname{ord}L_i(z)\geq\sigma:=(m+1)n-[\delta n]. \tag{7.5}
 $$
 
 *Furthermore, if $\eta=((m+1-\delta)^3-m^3)/(6\delta)$ and a place $v_0$ is given, the following estimates are valid (in $H(B)$ and $|B|_v$ we denote by $B$ the vector having the coefficients of $B(z)$ as components):*
 
 $$
-H(B)\leq 2^{O(n)}H(q)^{\eta n^2},\qquad \|B\|_w\leq 1\quad\text{for all }w\neq v_0,\tag{7.6}
+H(B)\leq2^{O(n)}H(q)^{\eta n^2},\qquad \|B\|_w\leq1\quad\text{for all }w\neq v_0, \tag{7.6}
 $$
 
 *and*
 
 $$
-\|\bar{A}\|_w^*\leq c_{14}^{\delta(w)n}\|\bar{\zeta}_2\|_w^n\|q\|_w^{*m^2n^2/2}H(q)^{\epsilon(w)\eta n^2},\tag{7.7}
+\|\bar{A}\|_w^*\leq c_{14}^{\delta(w)\eta}\|\bar{\zeta}_2\|_w^n\|q\|_w^{*m^2n^2/2}H(q)^{\epsilon(w)\eta n^2}, \tag{7.7}
 $$
 
 *where $\epsilon(v_0)=1$ and $\epsilon(w)=0$ if $w\neq v_0$. If $v\neq v_0$, then*
 
 $$
-\|\bar{L}(z)\|_v\leq 2^{\delta(v)O(n)}c_{13}^{\sigma+1}\|z\|_v^\sigma\quad\text{for all }\|z\|_v<1/(2c_{13}).\tag{7.8}
+\|\bar{L}(z)\|_v\leq2^{\delta(v)O(n)}c_{13}^{\sigma+1}\|z\|_v^\sigma\quad\text{for all }\|z\|_v<1/(2c_{13}). \tag{7.8}
 $$
 
 *The constants in $O(n)$ depend on the system (5.1).*
@@ -653,8 +672,7 @@ $$
 and
 
 $$
-\tag{7.9}
-\sum_{j=0}^{mn} b_j\bar{f}_{\nu-j}=0,\qquad mn+1\leq\nu\leq\sigma-1,
+\sum_{j=0}^{mn} b_j\bar{f}_{\nu-j}=0,\qquad mn+1\leq\nu\leq\sigma-1,\tag{7.9}
 $$
 
 is a set of $m(n-[\delta n]-1)$ linear homogeneous equations in $mn+1$ unknowns $b_j$. By (7.4),
@@ -665,14 +683,14 @@ $$
 \leq2^{O(n)}H(q)^{\binom{\nu}{2}},
 $$
 
-and therefore the use of Siegel’s lemma in the form given by [Bom] implies the existence of a polynomial $B(z)\neq0$ satisfying (7.9) and
+and therefore the use of Siegel’s lemma in the form given by [Bom] implies the existence of a polynomial $B(z)\ne0$ satisfying (7.9) and
 
 $$
 H(B)\leq2^{O(n)}H(q)^{m\sum_{\nu=mn+1}^{\sigma-1}\binom{\nu}{2}/(mn\delta)}
 \leq2^{O(n)}H(q)^{\eta n^2}.
 $$
 
-Furthermore, we may choose $B(z)$ in such a way that $\|B\|_w\leq1$ for all $w\neq v_0$.
+Furthermore, we may choose $B(z)$ in such a way that $\|B\|_w\leq1$ for all $w\ne v_0$.
 
 By defining
 
@@ -696,7 +714,7 @@ $$
 \end{aligned}
 $$
 
-where we used (7.4) and (7.6). Finally, if $v\neq v_0$ and $\|z\|_v<1/(2c_{13})$, then
+where we used (7.4) and (7.6). Finally, if $v\ne v_0$ and $\|z\|_v<1/(2c_{13})$, then
 
 $$
 \begin{aligned}
@@ -716,52 +734,93 @@ $$
 \widetilde{A}_0(z)={}^{t}(A_{0,0}(z),\ldots,A_{0,m}(z)),
 $$
 
-where $A_{0,0}(z)=-B_0(z)$ and $\widetilde{L}_{0,0}(z)\equiv 0$. We now construct inductively $B_k(z)$, $\widetilde{A}_k(z)$ and $\widetilde{L}_k(z)$ with $k=1,2,\ldots$ as in (2.6) but with a slight modification. It follows from (5.1) that $\widetilde{y}={}^t(1,f_1,\ldots,f_m)$ satisfies the homogeneous $q$-difference equation
+where $A_{0,0}(z)=-B_0(z)$ and $\widetilde{L}_{0,0}(z)\equiv 0$. We now construct inductively $B_k(z)$, $\widetilde{A}_k(z)$ and $\widetilde{L}_k(z)$ with $k=1,2,\ldots$ as in (2.6) but with a slight modification. It follows from (5.1) that $\widetilde{y}={}^{t}(1,f_1,\ldots,f_m)$ satisfies the homogeneous $q$-difference equation
 
-$$(8.1)\quad z^sJ(\widetilde{y})=\widetilde{\mathcal{C}}\widetilde{y},\quad \widetilde{\mathcal{C}}=\begin{pmatrix}z^s&{}^t\bar{0}\\ \bar{b}(z)&a(z)\mathcal{C}\end{pmatrix}.$$
+$$
+\tag{8.1}
+z^sJ(\widetilde{y})=\widetilde{\mathcal{C}}\widetilde{y},\qquad
+\widetilde{\mathcal{C}}=
+\begin{pmatrix}
+z^s&{}^t\bar{0}\\
+\bar{b}(z)&a(z)\mathcal{C}
+\end{pmatrix}.
+$$
 
 Hence $z^{-s}\widetilde{\mathcal{C}}$ plays the role of $\widetilde{\mathcal{P}}$ in Theorem 2.2. Since the inverse of $z^{-s}\widetilde{\mathcal{C}}$ contains rational components with the denominator $a(z)$, we define
 
-$$\widetilde{\mathcal{Q}}:=a(z)z^s\widetilde{\mathcal{C}}^{-1}=\begin{pmatrix}a(z)&{}^t\bar{0}\\ -\mathcal{C}^{-1}\bar{b}(z)&z^s\mathcal{C}^{-1}\end{pmatrix}$$
+$$
+\widetilde{\mathcal{Q}}:=a(z)z^s\widetilde{\mathcal{C}}^{-1}
+=
+\begin{pmatrix}
+a(z)&{}^t\bar{0}\\
+-\mathcal{C}^{-1}\bar{b}(z)&z^s\mathcal{C}^{-1}
+\end{pmatrix}
+$$
 
 and use it instead of the inverse of $z^{-s}\widetilde{\mathcal{C}}$. Therefore, $\widetilde{L}_k(z)$ here is defined inductively by
 
-$$(8.2)\quad \widetilde{L}_k:=\widetilde{\mathcal{Q}}J(\widetilde{L}_{k-1})=B_k\widetilde{y}+\widetilde{A}_k,\quad k\in\mathbb{Z}^+,$$
+$$
+\tag{8.2}
+\widetilde{L}_k:=\widetilde{\mathcal{Q}}J(\widetilde{L}_{k-1})=B_k\widetilde{y}+\widetilde{A}_k,\qquad k\in\mathbb{Z}^+,
+$$
 
 where
 
-$$(8.3)\quad \widetilde{A}_k:=\widetilde{\mathcal{Q}}J(\widetilde{A}_{k-1}),\quad B_k=a(z)J(B_{k-1}).$$
+$$
+\tag{8.3}
+\widetilde{A}_k:=\widetilde{\mathcal{Q}}J(\widetilde{A}_{k-1}),\qquad B_k=a(z)J(B_{k-1}).
+$$
 
 By definition the first component of $\widetilde{A}_k$ is $-B_k$ and that of $\widetilde{L}_k$ is 0. We then set
 
-$$(8.4)\quad \Delta_k(z)=\begin{vmatrix}
+$$
+\tag{8.4}
+\Delta_k(z)=
+\begin{vmatrix}
 -B_k(z)&-B_{k+1}(z)&\cdots&-B_{k+m}(z)\\
 A_{k,1}(z)&A_{k+1,1}(z)&\cdots&A_{k+m,1}(z)\\
 \vdots&\vdots&\ddots&\vdots\\
 A_{k,m}(z)&A_{k+1,m}(z)&\cdots&A_{k+m,m}(z)
-\end{vmatrix},\quad k=0,1,\ldots,$$
+\end{vmatrix},
+\qquad k=0,1,\ldots,
+$$
 
 for which the recursion $\Delta_k(z)=(\det\widetilde{\mathcal{Q}}(z))J\Delta_{k-1}(z)$ holds. Thus we have
 
-$$\Delta_k(z)=[\det\widetilde{\mathcal{Q}}(z)]_k\Delta_0(q^kz)=[z^sa(z)\mathcal{C}^{-1}]_k\Delta_0(q^kz).$$
+$$
+\tag{8.4}
+\Delta_k(z)=[\det\widetilde{\mathcal{Q}}(z)]_k\Delta_0(q^kz)
+=[z^sa(z)\mathcal{C}^{-1}]_k\Delta_0(q^kz).
+$$
 
 By Corollary 2.2 and the construction of Lemma 7.1 it follows that
 
-$$(8.5)\quad \Delta_0(z)\ne 0$$
+$$
+\tag{8.5}
+\Delta_0(z)\ne 0
+$$
 
 for all $n\ge c_{16}$, if the functions $1,f_1(z),\ldots,f_m(z)$ are linearly independent over $\mathbb{K}(z)$.
 
 To estimate $\deg\Delta_0(z)$ we note that using the recursions (8.3) we obtain $\deg B_i(z)\le mn+it$ and $\deg\widetilde{A}_i(z)\le mn+is$. Therefore
 
-$$\deg\Delta_0(z)\le (m+1)mn+\binom{m+1}{2}s.$$
+$$
+\deg\Delta_0(z)\le (m+1)mn+\binom{m+1}{2}s.
+$$
 
 Since $\operatorname{ord}\widetilde{L}_i(z)\ge\sigma+is$, $\operatorname{ord}\Delta_0(z)\ge m\sigma+\binom{m}{2}s$. These estimates give
 
-$$(8.6)\quad \deg\Delta_0(z)-\operatorname{ord}\Delta_0(z)\le\delta mn+c_{17}\quad\text{if }n\ge c_{16}.$$
+$$
+\tag{8.6}
+\deg\Delta_0(z)-\operatorname{ord}\Delta_0(z)\le\delta mn+c_{17}\quad\text{if }n\ge c_{16}.
+$$
 
 Thus, if $\alpha\ne 0$ and $k\ge 0$ is fixed,
 
-$$(8.7)\quad \Delta_0(q^{k+l}\alpha)\ne 0$$
+$$
+\tag{8.7}
+\Delta_0(q^{k+l}\alpha)\ne 0
+$$
 
 for some
 
@@ -812,7 +871,7 @@ $$
 (9.1)\qquad [\varrho_1,\varrho_2]=[\varrho,\varrho+\delta m]
 $$
 
-(taking $n$ large enough, $\varrho+\delta m+(c_{17}-m)/n$ approaches $\varrho+\delta m) and
+(taking $n$ large enough, $\varrho+\delta m+(c_{17}-m)/n$ approaches $\varrho+\delta m$) and
 
 $$
 P_w(T)=2^{\delta(w)O(n)}\|\bar{\zeta}_5\|_w^{O(n)}\|q\|_w^{*Tmn+sT^2/2+m^2n^2/2+\epsilon(w)\eta n^2},
@@ -826,7 +885,7 @@ Therefore, by writing $T=\tau n$, we have
 
 $$
 \begin{aligned}
-A(\tau)&=s\tau^2/2+m\tau+K,\qquad K=m^2/2+\frac{(m+1-\delta)^3-m^3}{6\delta},\\
+A(\tau)&=s\tau^2/2+m\tau+K,\qquad K=m^2/2+((m+1-\delta)^3-m^3)/(6\delta),\\
 B(\tau)&=s\tau^2/2+L\tau,\qquad L=m+1-\delta.
 \end{aligned}
 $$
@@ -845,7 +904,9 @@ $$
 
 will be attained when
 
-$$(9.3)\quad A(\varrho_0)/B(\varrho_0)=A(\varrho_0+\delta m)/B(\varrho_0+\delta m),\quad \varrho_0\leq\tau_0\leq\varrho_0+\delta m,$$
+$$
+(9.3)\qquad A(\varrho_0)/B(\varrho_0)=A(\varrho_0+\delta m)/B(\varrho_0+\delta m),\qquad \varrho_0\leq\tau_0\leq\varrho_0+\delta m,
+$$
 
 where the unique positive solution of (9.3) satisfies the equation
 
@@ -858,7 +919,7 @@ Here we note that, if $0<B(\varrho_0)/A(\varrho_0)+\lambda$, then $0<B(\tau)/A(\
 Finally, we prove (5.6). Let $\delta=1/2$ and $\lambda=-1$. Then
 
 $$
-\tau_0\geq\varrho_0\geq4K-m/2=:\varrho^*,\quad m<\varrho^*/(4m).
+\tau_0\geq\varrho_0\geq4K-m/2=:\varrho^*,\qquad m<\varrho^*/(4m).
 $$
 
 Because the function $A(\tau)/B(\tau)$ is decreasing on the interval $(0,\tau_0)$ we get
@@ -879,7 +940,9 @@ $$
 
 satisfying the $q$-difference equation
 
-$$(10.1)\quad \alpha(qz)^s f(qz)=a(qz)f(z)-a(qz).$$
+$$
+(10.1)\qquad \alpha(qz)^s f(qz)=a(qz)f(z)-a(qz).
+$$
 
 Further, set
 
@@ -889,13 +952,17 @@ $$
 
 and
 
-$$(10.2)\quad f_{j\mu\nu}(z)=f_\nu(z,q^\mu\alpha_j)=\sum_{n=0}^{\infty}\frac{q^{s(\frac{n+1}{2})}z^{sn}}{[a(qz)]_n}n^\nu(q^\mu\alpha_j)^n,$$
+$$
+(10.2)\qquad f_{j\mu\nu}(z)=f_\nu(z,q^\mu\alpha_j)=\sum_{n=0}^{\infty}\frac{q^{s(\frac{n+1}{2})}z^{sn}}{[a(qz)]_n}n^\nu(q^\mu\alpha_j)^n,
+$$
 
 where $j=1,\ldots,m$; $\mu=0,1,\ldots,s-1$; $\nu=0,1,\ldots,l-1$. We then have
 
 **LEMMA 10.1.** *The functions (10.2) satisfy a system of $q$-difference equations*
 
-$$(10.3)\quad q^\mu\alpha_j(qz)^s f_{j\mu\nu}(qz)=a(qz)\left(\sum_{i=0}^{\nu}(-1)^{\nu-i}\binom{\nu}{i}f_{j\mu i}(z)+(-1)^{\nu+1}\right).$$
+$$
+(10.3)\qquad q^\mu\alpha_j(qz)^s f_{j\mu\nu}(qz)=a(qz)\left(\sum_{i=0}^{\nu}(-1)^{\nu-i}\binom{\nu}{i}f_{j\mu i}(z)+(-1)^{\nu+1}\right).
+$$
 
 *Proof.* By writing $f_\nu(z)=f_\nu(z,\alpha)$ we have
 
@@ -903,12 +970,15 @@ $$
 \begin{aligned}
 \alpha(qz)^s f_\nu(qz)
 &=a(qz)\sum_{n=0}^{\infty}
-\frac{q^{s(\frac{n+2}{2})}z^{s(n+1)}}{a(qz)a(q^2z)\cdots a(q^{n+1}z)}n^\nu\alpha^{n+1}\\
+\frac{q^{s(\frac{n+2}{2})}z^{s(n+1)}}{a(qz)a(q^2z)\cdots a(q^{n+1}z)}
+n^\nu\alpha^{n+1}\\
 &=a(qz)\sum_{n=1}^{\infty}
-\frac{q^{s(\frac{n+1}{2})}z^{sn}}{a(qz)\cdots a(q^nz)}(n-1)^\nu\alpha^n\\
+\frac{q^{s(\frac{n+1}{2})}z^{sn}}{a(qz)\cdots a(q^nz)}
+(n-1)^\nu\alpha^n\\
 &=a(qz)\sum_{i=0}^{\nu}(-1)^{\nu-i}\binom{\nu}{i}
 \sum_{n=1}^{\infty}
-\frac{q^{s(\frac{n+1}{2})}z^{sn}}{a(qz)\cdots a(q^nz)}n^i\alpha^n\\
+\frac{q^{s(\frac{n+1}{2})}z^{sn}}{a(qz)\cdots a(q^nz)}
+n^i\alpha^n\\
 &=a(qz)\left\{(-1)^\nu(f_0(z)-1)+
 \sum_{i=1}^{\nu}(-1)^{\nu-i}\binom{\nu}{i}f_i(z)\right\}\\
 &=a(qz)\sum_{i=0}^{\nu}(-1)^{\nu-i}\binom{\nu}{i}f_i(z)
@@ -918,13 +988,13 @@ $$
 
 which implies (10.3).
 
-Lemma 10.1 tells us that $\bar{f}={}^{t}(f_0(z),f_1(z),\ldots,f_\nu(z))$ satisfies
+Lemma 10.1 tells us that $\bar f={}^{t}(f_0(z),f_1(z),\ldots,f_\nu(z))$ satisfies
 
 $$
-\alpha(qz)^sJ\bar{f}=a(qz)\mathcal{P}\bar{f}+a(qz)\bar{b}
+\alpha(qz)^sJ\bar f=a(qz)\mathcal{P}\bar f+a(qz)\bar b
 $$
 
-where $\mathcal{P}$ is a nonsingular constant matrix and $\bar{b}={}^{t}(-1,1,-1,1,\ldots,(-1)^{\nu+1})$. Also, we note that the system (10.3) is of the type (5.1). Therefore Corollary 5.1 follows from Theorem 5.1 immediately, once we prove the following
+where $\mathcal{P}$ is a nonsingular constant matrix and $\bar b={}^{t}(-1,1,-1,1,\ldots,(-1)^{\nu+1})$. Also, we note that the system (10.3) is of the type (5.1). Therefore Corollary 5.1 follows from Theorem 5.1 immediately, once we prove the following
 
 **LEMMA 10.2.** *The $msl+1$ functions*
 
@@ -932,7 +1002,7 @@ $$
 (10.4)\qquad 1,\ f_{j\mu\nu}(z),\quad j=1,\ldots,m;\ \mu=0,1,\ldots,s-1;\ \nu=0,1,\ldots,l-1,
 $$
 
-are linearly independent over $\mathbb{K}(z)$.
+are linearly independent over $\mathbb K(z)$.
 
 *Proof.* Let us first show that the functions
 
@@ -940,20 +1010,20 @@ $$
 (10.5)\qquad 1,\ f_{j\mu}(z)\quad (j=1,\ldots,m;\ \mu=0,1,\ldots,s-1)
 $$
 
-are linearly independent over $\mathbb{K}(z)$, where $f_{j\mu}(z)=f_{j\mu0}(z)$. Assume, on the contrary, that these functions are linearly dependent over $\mathbb{K}(z)$. So suppose we have a nontrivial relation
+are linearly independent over $\mathbb K(z)$, where $f_{j\mu}(z)=f_{j\mu0}(z)$. Assume, on the contrary, that these functions are linearly dependent over $\mathbb K(z)$. So suppose we have a nontrivial relation
 
 $$
 (10.6)\qquad F(z)=F_0(z)+\sum_{j=1}^{m}F_j(z)=0,\quad
 F_j(z)=\sum_{\mu=0}^{s-1}F_{j\mu}(z)f_{j\mu}(z),
 $$
 
-with $F_0,F_{j\mu}\in\mathbb{K}[z]$ such that
+with $F_0,F_{j\mu}\in\mathbb K[z]$ such that
 
 $$
 N=\#\{(j,\mu)\mid F_{j\mu}\ne0\}
 $$
 
-is minimal. Further define $\Lambda_j=\{\mu\mid F_{j\mu}\ne0\}$ and $\Lambda=\{j\mid\Lambda_j\ne\emptyset\}$. Under these notations we can rewrite the above linear dependence relation as
+is minimal. Further define $\Lambda_j=\{\mu\mid F_{j\mu}\ne 0\}$ and $\Lambda=\{j\mid\Lambda_j\ne\emptyset\}$. Under these notations we can rewrite the above linear dependence relation as
 
 $$
 (10.7)\quad F(z)=F_0(z)+\sum_{j\in\Lambda}F_j(z)=0,\qquad F_j(z)=\sum_{\mu\in\Lambda_j}F_{j\mu}(z)f_{j\mu}(z).
@@ -961,7 +1031,7 @@ $$
 
 In what follows, for each $j\in\Lambda$, we denote by $s_j$ the maximal element of $\Lambda_j$.
 
-CLAIM 1. *For each $j\in\Lambda$ there exist $d_{j0},\ldots,d_{js_j}\in\mathbb K$ with $d_{js_j}=1$ such that*
+**CLAIM 1.** *For each $j\in\Lambda$ there exist $d_{j0},\ldots,d_{js_j}\in\mathbb K$ with $d_{js_j}=1$ such that*
 
 $$
 (10.8)\quad z^{s_j}F_j(z)=F_{js_j}(z)\sum_{\mu=0}^{s_j}d_{j\mu}z^\mu f_{j\mu}(z).
@@ -976,11 +1046,11 @@ $$
 It follows from (10.3) that for each $k\in\Lambda$,
 
 $$
-\begin{aligned}
-q^{s_k}\alpha_k(qz)^sF_k(qz)
-&=a(qz)\sum_{\mu=0}^{s_k}q^{s_k-\mu}F_{k\mu}(qz)(f_{k\mu}(z)-1)\\
-&\equiv a(qz)\sum_{\mu=0}^{s_k}q^{s_k-\mu}F_{k\mu}(qz)f_{k\mu}(z)\pmod{\mathbb K[z]}.
-\end{aligned}
+q^{s_k}\alpha_k(qz)^sF_k(qz)=a(qz)\sum_{\mu=0}^{s_k}q^{s_k-\mu}F_{k\mu}(qz)(f_{k\mu}(z)-1)
+$$
+
+$$
+\equiv a(qz)\sum_{\mu=0}^{s_k}q^{s_k-\mu}F_{k\mu}(qz)f_{k\mu}(z)\pmod{\mathbb K[z]}.
 $$
 
 Hence, by setting $S_j=S-s_j$ with the maximum $S$ of $s_j$'s and $\beta_j=(\alpha_1\cdots\alpha_m)/\alpha_j$, the identity
@@ -1023,11 +1093,13 @@ $$
 
 Then, by (10.3), we have the following $q$-difference equation for $g_j(z)$:
 
-$$(10.10) \quad \alpha_j(qz)^s g_j(qz) = a(qz)(g_j(z) - Q_j(z)), \quad Q_j(z) = \sum_{\mu=0}^{s_j} d_{j\mu}z^\mu.$$
+$$
+(10.10)\quad \alpha_j(qz)^s g_j(qz) = a(qz)(g_j(z) - Q_j(z)), \quad Q_j(z) = \sum_{\mu=0}^{s_j}d_{j\mu}z^\mu.
+$$
 
 **CLAIM 2.** *None of the functions $g_j(z)$ is a polynomial.*
 
-*Proof of Claim 2.* Assume, on the contrary, that $g_j(z)$ is a polynomial of degree $n$. Since $a(0) \ne 0$, $g_j(z) - Q_j(z)$ is divisible by $z^s$ in $\mathbb{K}[z]$. By comparing both sides of (10.10) this implies that either $g_j(z) = Q_j(z)$ or $n \geq s$. The former gives $g_j(qz) = 0$ by (10.10), which is inconsistent with $g_j(z) = Q_j(z) \ne 0$. The latter gives, by comparing the degrees of both sides of (10.10), $\deg a = s$ and $\alpha_jq^n = a_s$, which contradicts (5.8). This proves Claim 2.
+*Proof of Claim 2.* Assume, on the contrary, that $g_j(z)$ is a polynomial of degree $n$. Since $a(0) \ne 0$, $g_j(z) - Q_j(z)$ is divisible by $z^s$ in $\mathbb{K}[z]$. By comparing both sides of (10.10) this implies that either $g_j(z) = Q_j(z)$ or $n \ge s$. The former gives $g_j(qz) = 0$ by (10.10), which is inconsistent with $g_j(z) = Q_j(z) \ne 0$. The latter gives, by comparing the degrees of both sides of (10.10), $\deg a = s$ and $\alpha_jq^n = a_s$, which contradicts (5.8). This proves Claim 2.
 
 We can now conclude the proof that the functions (10.5) are linearly independent over $\mathbb{K}(z)$. In fact, by Claim 1, we have
 
@@ -1039,7 +1111,9 @@ However, by Claim 2, it follows completely analogously to the proof of Lemma 1 o
 
 We next show our lemma in full generality. Assume, on the contrary, that the functions (10.4) are linearly dependent over $\mathbb{K}(z)$. Take a nontrivial linear dependence relation
 
-$$(10.11) \quad G(z) = F_0(z) + \sum_{j=1}^m \sum_{\mu=0}^{s-1} \sum_{\nu=0}^{l-1} F_{j\mu\nu}(z)f_{j\mu\nu}(z) = 0$$
+$$
+(10.11)\quad G(z) = F_0(z) + \sum_{j=1}^m \sum_{\mu=0}^{s-1} \sum_{\nu=0}^{l-1} F_{j\mu\nu}(z)f_{j\mu\nu}(z) = 0
+$$
 
 so that the number $L$ defined by
 
@@ -1050,7 +1124,7 @@ $$
 is minimum, where $l_{j\mu}$ for each $(j,\mu)$ is defined to be the maximal element of the set $\{\nu \mid F_{j\mu\nu} \ne 0\}$, or zero if this set is empty. Since $L \geq 1$, we can take $j$, $s_j$ and $l_j$ with $1 \leq j \leq m$, $0 \leq s_j \leq s-1$ and $1 \leq l_j \leq l-1$ such that
 
 $$
-F_{js_jl_j} \ne 0, \quad F_{js_j\nu} = 0 \quad (\nu = l_j + 1,\ldots,l-1).
+F_{js_jl_j} \ne 0, \quad F_{js_j\nu} = 0 \quad (\nu = l_j + 1,\ldots,l - 1).
 $$
 
 For simplicity, we write $f_{js_j\nu} = f_\nu$ and $F_{js_j\nu} = F_\nu$ for $0 \leq \nu \leq l_j$. Then, by (10.3) and (10.11),
@@ -1124,20 +1198,24 @@ The following corollary to Lemma 11.1 on a linear homogeneous difference equatio
 
 *Proof.* Take the maximum integer $s$ for which $d_{r-s}\neq 0$, and define a linear homogeneous difference operator $\widetilde L$ over $F$ by
 
-$$\widetilde L=\sum_{k=0}^{s}d_{r-k}\phi^{s-k}.$$
+$$
+\widetilde L=\sum_{k=0}^{s}d_{r-k}\phi^{s-k}.
+$$
 
 Then the set of solutions of $Ly=0$ is exactly that of $\widetilde Ly=0$. We may assume $d_r=1$; then for any solution $y\in F$ of $\widetilde Ly=0$, the vector $\bar y$ defined by $\bar y={}^t(y,\phi(y),\ldots,\phi^{s-1}(y))$ satisfies $\phi(\bar y)=P\bar y$, where
 
-$$P=\begin{pmatrix}
+$$
+P=\begin{pmatrix}
 0 & 1 & \cdots & 0\\
 \vdots & \vdots & \ddots & \vdots\\
 0 & 0 & \cdots & 1\\
 -d_{r-s} & -d_{r-s+1} & \cdots & -d_{r-1}
-\end{pmatrix}.$$
+\end{pmatrix}.
+$$
 
 Since $P\in\mathrm{GL}(s,F)$, and since $y$ is the first component of $\bar y$, the assertion of the corollary follows directly from Lemma 11.1.
 
-**REMARK 11.1.** Both Lemma 11.1 and its corollary remain valid for a pair $(F,\phi)$ with $F$ a field and $\phi$ an endomorphism of $F$, under the notations used in difference fields. Though there is no change in the proofs, we note a point in the proof of Corollary 11.1. Namely, to ensure that the set of solutions of $Ly = 0$ is exactly that of $\tilde{L}y = 0$, we use the inverse of the isomorphism $\phi^{r-s}$ from $F$ to $\phi^{r-s}(F)$.
+**REMARK 11.1.** Both Lemma 11.1 and its corollary remain valid for a pair $(F,\phi)$ with $F$ a field and $\phi$ an endomorphism of $F$, under the notations used in difference fields. Though there is no change in the proofs, we note a point in the proof of Corollary 11.1. Namely, to ensure that the set of solutions of $Ly = 0$ is exactly that of $\widetilde{L}y = 0$, we use the inverse of the isomorphism $\phi^{r-s}$ from $F$ to $\phi^{r-s}(F)$.
 
 **Note added in proof.** Daniel Bertrand has informed us about his recent work [Be], where he obtains independently a result (Corollary of Theorem 1) analogous to our Theorem 2.1.
 

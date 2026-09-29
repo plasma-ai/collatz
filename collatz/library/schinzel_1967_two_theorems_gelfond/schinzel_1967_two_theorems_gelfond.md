@@ -1321,10 +1321,12 @@ Suppose that $\eta_1=2\pi i$, $\eta_2/\eta_1$ is irrational or $\eta_1,\eta_2,2\
 
 $$
 q>1680\nu c,
+\tag{58}
 $$
 
 $$
 q^2-40,4\nu cq\left(\nu\log 2Hq-\frac{2}{3}\log\eta_1+\frac{4}{3}\log q+\frac{1}{4}\nu\right)-6\log C>0,
+\tag{59}
 $$
 
 where $C$ is the constant of Lemma 3, then
@@ -1335,6 +1337,7 @@ $$
 -10\nu c q^2 & \text{if }\eta_1=2\pi i,\\
 -9\nu c(q+1)^3 & \text{otherwise.}
 \end{cases}
+\tag{60}
 $$
 
 Proof. We set
@@ -1347,6 +1350,7 @@ and since $0<r_0s_0\leq\frac{1}{3}q^2$ we find, like in the proof of Lemma 6, in
 
 $$
 0<\max_{q_1,q_2}|C_{q_1q_2}|<C^{3/2}(q+1)\exp\left(\frac{1}{2}s_0\log 2Hq+\frac{1}{2}cqr_0\right)
+\tag{61}
 $$
 
 and
@@ -3189,6 +3193,73 @@ Since $|\alpha'|=\sqrt{N\alpha'}$, etc. we get (136) from (148), (149) and (144)
 $$
 x^2-d=\varepsilon P_1^{n_1}P_2
 $$
+
+and the assumption $(\nu^\nu x^{\nu(\nu-1)},P_1P_2^{\nu-1})=P_2^{\nu-1}$ that
+
+$$
+\tag{151}
+\frac{(x-d^{1/\nu})^\nu}{P_2}\cdot\frac{(x^\nu-d)^\nu}{P_2^{\nu-1}(x-d^{1/\nu})^\nu}=\varepsilon^\nu P_1^{\nu n_1},
+$$
+
+where the factors on the left hand side are integers and are coprime unless $P_2=n_1=1$ (case (iv)).
+
+If $d^{1/\nu}$ is rational, we get
+
+$$
+\frac{(x-d^{1/\nu})^\nu}{P_2}=\varepsilon\zeta\alpha''^{\nu n_1},
+$$
+
+where $\alpha''$ is a rational integer, $\zeta$ equals $\pm1$. Taking
+
+$$
+\alpha'=P_1,\qquad \beta'=\beta''=1,\qquad n=n_1,\qquad m=1
+$$
+
+we easily verify all the assertions of the lemma.
+
+Assume now that $d^{1/\nu}$ is irrational. The case $\nu=2$, $d<0$ is obtained from (i) or (ii) on setting $P_1=1$. In the remaining cases $R$ is real and has one fundamental unit $\eta>1$. We get from (151)
+
+$$
+\tag{152}
+\frac{(x-d^{1/\nu})^\nu}{(P_2)}=a^{\nu n_1},
+$$
+
+where $a$ is an ideal of $R$ such that $Na=P_1$. Let $g$ be the least positive exponent such that $a^{\nu g}$ is a principal ideal. Clearly $n_1=gn$ with $n$ integer and
+
+$$
+\tag{153}
+g\leq h(R).
+$$
+
+We choose for $a^{\nu g}$ a generator $\alpha''$ such that
+
+$$
+\tag{154}
+P_1^g\eta^{1/\nu-1}<|\alpha''|\leq P_1^g\eta^{1/\nu}.
+$$
+
+It follows from (152) that
+
+$$
+\tag{155}
+\frac{(x-d^{1/\nu})^\nu}{P_2}=\varepsilon\zeta\alpha''^{n}\eta^m,
+$$
+
+where $\zeta$ is a root of unity contained in $R$, $m$ is an integer.
+
+We set
+
+$$
+\alpha'=P_1^g,\qquad \beta''=1,\qquad \beta'=\eta
+$$
+
+and we find
+
+$$
+\frac{x^\nu-d}{P_2}=\varepsilon\alpha'^n\beta''^m.
+$$
+
+Now (134) and (135) follow from (155) and the equality $(P_1P_2,d)=(P_k,d)$.
 
 We notice further that $N\alpha'' = N\alpha^{vg} = P_1^{vg}$ and in the case $v = 3$ the two conjugates of $\alpha$ have the same absolute value. Hence, (154) implies
 

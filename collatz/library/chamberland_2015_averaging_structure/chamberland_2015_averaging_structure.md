@@ -550,6 +550,8 @@ $\square$
 In the $q = 3$ case, these theorems can be used to heuristically argue that any orbit is bounded. Theorem 4.1 asserts that if $s$ is a $2^n$-th root of unity, then the functions $A_{n,3,r}(s)$ and $B_{n,3,r}(s)$ remain fixed for all higher values of $n$. Equation (4) then suggests that the family of functions $\{f_{n,3,r}(x), n \geq 1\}$ are uniformly bounded on any compact set in the open unit disk. Montel's Theorem[3] then implies that this sequence of functions is normal, that is, there is a subsequence which converges uniformly. This would imply that the coef-
 ficients in the generating functions each enter a cycle, and so the $T$-orbit of every positive integer eventually enters a cycle. This same observation about the functions $A_{n,3,r}(s)$ and $B_{n,3,r}(s)$, coupled with Theorem 4.2, also suggests that the $T$-orbits of every positive integer are bounded.
 
+If $q \geq 5$, Theorem 4.1 asserts that both $A_{n,3,r}(s)$ and $B_{n,3,r}(s)$ diverge as $n \to \infty$ if they take non-zero values for some choice of $n$. Equation (4) or Theorem 4.2 suggest that the $T$-orbits of positive integers diverge. Care must be taken here, however, since some orbits may converge. For example, when $q = 5$ and $r = 1$, there is the cycle $\{1, 3, 8, 4, 2\}$. It is conjectured (see [5]) that the set of points which diverge has density one.
+
 ## 5 The $x+1$ Problem
 
 We illustrate our theorems with the very special case $q=r=1$. This case, the $x+1$ problem, is completely understood: for $m\geq 1$, the iterates of $T_{1,1}(m)$ strictly decrease until they reach the fixed point $m=1$. However, it is instructive to compute the generating functions $A_{n,1,1}(s)$ and $B_{n,1,1}(s)$.

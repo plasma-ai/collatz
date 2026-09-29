@@ -230,7 +230,7 @@ $$
 \end{aligned}
 $$
 
-Consider now $B_j=\{n\in B:jq_K<n<(j+1)q_K\}$ with some integer $0\leq j<[N/q_K]$. Observe that $|n\alpha-np_K/q_K|\leq n/(q_Kq_{K+1})<1/q_K$, and that $np_K\pmod{q_K}$ attains nonzero residue classes. Therefore the set $\{n\alpha\}$, $n\in B_j$ coincides with $\{\ell/q_K:1\leq\ell\leq q_K-1\}$ (or a subset thereof in case $j=[N/q_K]-1$) up to an error of $1/q_K$.
+Consider now $B_j=\{n\in B:jq_K<n<(j+1)q_K\}$ with some integer $0\leq j<\lceil N/q_K\rceil$. Observe that $|n\alpha-np_K/q_K|\leq n/(q_Kq_{K+1})<1/q_K$, and that $np_K\pmod{q_K}$ attains nonzero residue classes. Therefore the set $\{n\alpha\}$, $n\in B_j$ coincides with $\{\ell/q_K:1\leq\ell\leq q_K-1\}$ (or a subset thereof in case $j=\lceil N/q_K\rceil-1$) up to an error of $1/q_K$.
 
 Since $\operatorname{sgn}(\alpha-p_K/q_K)=(-1)^K$, for all $n\in B_j$ with $np_K\not\equiv(-1)^{K-1}\pmod{q_K}$, we have $\|n\alpha\|\geq 1/q_K$. The identity $q_Kp_{K-1}-q_{K-1}p_K=(-1)^K$ shows that the unique $n\in B_j$ with $np_K\equiv(-1)^{K-1}\pmod{q_K}$ is $n=jq_K+q_{K-1}$. The assumption $N<q_{K+1}/4$ ensures that
 
@@ -288,7 +288,7 @@ $$
 \sum_{\substack{n=1\\\|n\alpha\|\geq c/N}}^N\frac{1}{\|n\alpha\|}\geq 2N\log N+q_{K+1}-O(N\log R)=2N\log N+q_{K+1}-O((\log s_{K+1})N),
 $$
 
-as claimed. \hfill $\square$
+as claimed. $\square$
 
 **Theorem 4.** *For any $K\geq 0$ and $q_K\leq N<q_{K+1}$,*
 
@@ -453,7 +453,7 @@ $$
 \Bigg\{N\in\mathbb{N}\,:\,\sum_{n=1}^{N}\frac{1}{n\|n\alpha\|}\geq(\log N)^2+\varphi(\log N)\Bigg\}
 $$
 
-has upper asymptotic density 1, as claimed. \hfill$\square$
+has upper asymptotic density 1, as claimed. $\square$
 
 ### 2.3 Badly approximable irrationals
 

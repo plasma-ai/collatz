@@ -30,6 +30,46 @@ $$
 
 It was observed (T. Sós [16], [17], Monteferrante — unpublished) that analogously, though $\Delta_N([a,b);\alpha)$ is unbounded when $b-a\notin R(\alpha)$ yet it can be one-sidedly bounded. More detailed and specified results have been proved by Dupain [3], [4], e.g. the following ones:
 
+1. Suppose the partial quotients $(a_n)$ of the irrational $\alpha$ satisfy:
+
+$$a_{2n-1} = 2 \quad \text{for } n \in N \quad \text{and} \quad \sum_{n=1}^{\infty} \frac{1}{a_{2n}} < \infty.$$
+
+Then $\Delta_N([0, \frac{1}{2}); \alpha)$ is bounded from below.
+
+2. Suppose $\alpha$ has unbounded partial quotients. Then there exist $\beta \notin R(\alpha)$ for which $\Delta_N([0, \beta))$ is one-sidedly bounded.
+
+3. For $\alpha = (\sqrt{5}-1)/2$ and $\beta \notin R(\alpha)$ $\Delta_N([0, \beta))$ cannot be bounded from above.
+
+The following theorem gives a necessary and sufficient condition for the one-sided boundedness of $\Delta_N([0, \beta); \alpha)$ in the case when $\alpha$ has bounded partial quotients. The “sufficient” part remains true for arbitrary irrational $\alpha$ but not the “necessary” part. This result includes 1 and 3.
+
+**THEOREM A.** Suppose the irrational $\alpha$ has bounded partial quotients.
+
+Then $\Delta_N([0, \beta); \alpha)$ is bounded from above if and only if for some nonnegative integers $k, n$ (with the usual notation (7)–(9))
+
+(1) $\beta \equiv \{k\alpha\} - r\{q_{2n+1}\alpha\} \bmod 1,$
+
+where
+
+(2) $0 \leq k < q_{2n+2},$
+
+(3) $0 \leq r \leq 1$ and $ra_{2\nu}$ is nonnegative integer for $\nu > n$. ${}^{(1)}$
+
+Analogously, $\Delta_N([0, \beta); \alpha)$ is bounded from below if and only if for some nonnegative integers $k, n$
+
+(4) $\beta \equiv \{k\alpha\} + r\{-q_{2n}\alpha\} \quad (\{-q_0\alpha\} =: 1)$
+
+where
+
+(5) $0 \leq k < q_{2n+1},$
+
+(6) $0 \leq r \leq 1$ and $ra_{2\nu+1}$ is nonnegative integer for $\nu \geq n$.
+
+**THEOREM B.** Let $\alpha$ be an arbitrary irrational number and $\beta$ be a number given by (1)–(3), resp. (4)–(6). Then $\Delta_N([0, \beta); \alpha)$ is bounded from above, resp. from below.
+
+**Corollaries.** Let $\alpha$ be an irrational number, $(a_n)$ be the sequence of the partial quotients of $\alpha$.
+
+(1) i.e. for $r = p/q$, $(p, q) = 1$, $q|a_{2\nu}$ for $\nu > n$.
+
 I. Suppose
 
 $$

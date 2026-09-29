@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T12:33:44.263593Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-09-29T06:37:32.954469Z",
+  "run": "2026-09-29T06:00:56.255440Z",
   "mdconvert": "0.0.0",
   "seed": "luna-repair",
-  "seed_sha256": "24b0cb6d2d8aac4216c83b65a27446273f531830dd979bb9d3a513eb122be3fa",
+  "seed_sha256": "98b289c1ccf501579f0578256b20a385ed4ede73f9dea0d982711fcf778176d4",
   "seed_origin": "auto",
   "scan": false,
   "ocr": true,
@@ -29,7 +29,7 @@
       "chars": 38769,
       "sha256": "dd4dfb58a57cc6da0000067648b699f48bfc4b67c48f523bbed8db818024ba2a",
       "notes": null,
-      "similarity": 0.5486398746221874,
+      "similarity": 0.547778521991516,
       "tokens": 10085
     },
     "glm-ocr": {
@@ -41,20 +41,20 @@
       "chars": 54001,
       "sha256": "e9cc499b7d8cca14fe98983a7b1ed5d41d457e4423115912eb9667bc644b967b",
       "notes": null,
-      "similarity": 0.7108086284461875,
+      "similarity": 0.7051989878076834,
       "tokens": 10052
     },
     "luna-repair": {
-      "timestamp": "2026-09-28T12:33:44.217355Z",
+      "timestamp": "2026-09-29T06:37:32.944005Z",
       "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
       "status": "ok",
-      "seconds": 3847.349,
+      "seconds": 2173.371,
       "pages": 27,
-      "chars": 55588,
-      "sha256": "24b0cb6d2d8aac4216c83b65a27446273f531830dd979bb9d3a513eb122be3fa",
+      "chars": 55571,
+      "sha256": "98b289c1ccf501579f0578256b20a385ed4ede73f9dea0d982711fcf778176d4",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 8162
+      "tokens": 8154
     },
     "marker": {
       "timestamp": "2026-09-28T09:14:00.512425Z",
@@ -65,7 +65,7 @@
       "chars": 55179,
       "sha256": "d79e0d13727a0e9efc6e92b62b6fe2a3ab30cfa0d57d64b111b9ec8413a5179d",
       "notes": null,
-      "similarity": 0.6425734710087371,
+      "similarity": 0.6375876895225164,
       "tokens": 9953
     },
     "marker-ocr": {
@@ -89,7 +89,7 @@
       "chars": 54785,
       "sha256": "b7c3c90b284068a55a23bfa726618f192bf6a9389dc8398a0f74c6bbbba25f99",
       "notes": null,
-      "similarity": 0.6832945349739497,
+      "similarity": 0.652774707052841,
       "tokens": 10368
     },
     "markitdown": {
@@ -101,7 +101,7 @@
       "chars": 39113,
       "sha256": "9d72a4c55f3f15ca88a5eae58def1a6d4c0ab9f23f03026df97924f491e65125",
       "notes": null,
-      "similarity": 0.4541135016817041,
+      "similarity": 0.4529045311751238,
       "tokens": 10707
     },
     "opendataloader": {
@@ -113,7 +113,7 @@
       "chars": 37734,
       "sha256": "03c2524ce66ff60522cb670e3073560d2165be8daf55ab5207b37fcab2863851",
       "notes": null,
-      "similarity": 0.5638792443947508,
+      "similarity": 0.5624596608578302,
       "tokens": 9173
     },
     "pymupdf": {
@@ -125,15 +125,15 @@
       "chars": 44522,
       "sha256": "9e0cd574358fccf0604ac9a5a5186e7ebf166c921d7af2021feb4dffa41867a4",
       "notes": null,
-      "similarity": 0.49261582035201296,
+      "similarity": 0.4911714256886288,
       "tokens": 11900
     }
   },
   "executions": {
     "luna-repair": {
-      "generation": "fd43adcc12fc4dae9f3ec3fd3f03496a",
+      "generation": "7fa1dc01090f456691c00af79d5d2e9c",
       "source_sha256": "71b1f76747dcca9a10f334d25416766936c58d1a767690b62d5abf0a7130207a",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=b7c3c90b284068a55a23bfa726618f192bf6a9389dc8398a0f74c6bbbba25f99",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=24b0cb6d2d8aac4216c83b65a27446273f531830dd979bb9d3a513eb122be3fa",
       "scan": false,
       "pages": 27,
       "completed": 27,
@@ -142,9 +142,9 @@
       "reason": null,
       "unknown": 0,
       "unresolved": 0,
-      "tokens": 269009,
-      "seconds": 3847.349,
-      "measured_seconds": 3847.349,
+      "tokens": 248825,
+      "seconds": 2173.371,
+      "measured_seconds": 2173.371,
       "unpriced": 0,
       "recoveries": 0,
       "published": true

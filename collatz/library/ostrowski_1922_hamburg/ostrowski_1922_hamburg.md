@@ -102,13 +102,13 @@ $$
 \end{aligned}
 $$
 
-da $np_i$ modulo $q_i$ $b$mal die Reste $1,2,\ldots q_i-1,0$ durchläuft, falls $n$ von 1 bis $bq_i$ läuft. Daher folgt für $S_1$
+da $np_i$ modulo $q_i$ bmal die Reste $1,2,\ldots q_i-1,0$ durchläuft, falls $n$ von 1 bis $bq_i$ läuft. Daher folgt für $S_1$
 
 $$
 S_1=-\frac{b}{2}+\frac{b}{2}\frac{(bq_i+1)}{q_{i+1}}\vartheta_i.\qquad \vartheta_i>0
 $$
 
-2. $\vartheta_i<0$. In diesem Falle ist, solange $n\not\equiv0\pmod{q_i}$,
+2. $\vartheta_i<0$. In diesem Falle ist, solange $n\ne0$ (mod $q_i$),
 
 $$
 R\left(\frac{np_i}{q_i}+\frac{n\vartheta_i}{q_iq_{i+1}}\right)
@@ -116,20 +116,20 @@ R\left(\frac{np_i}{q_i}+\frac{n\vartheta_i}{q_iq_{i+1}}\right)
 \quad \left|\frac{n\vartheta_i}{q_iq_{i+1}}\right|<\frac{1}{q_i}.
 $$
 
-Ist aber $n\equiv0\pmod{q_i}$ (und dies findet $b$mal statt), so ist offenbar
+Ist aber $n\equiv0$ (mod $q_i$) (und dies findet bmal statt), so ist offenbar
 
 $$
 R\left(\frac{np_i}{q_i}+\frac{n\vartheta_i}{q_iq_{i+1}}\right)
 =1+\frac{n\vartheta_i}{q_iq_{i+1}}.
 $$
 
-Bei der Summation kommt also noch $b$mal der Summand $1$ vor, der im ersten Falle nicht auftrat. Daher ist jetzt
+Bei der Summation kommt also noch $b$mal der Summand 1 vor, der im ersten Falle nicht auftrat. Daher ist jetzt
 
 $$
-S_1=-\frac{b}{2}+\frac{b}{2}\frac{bq_i+1}{q_{i+1}}\vartheta_i+b=\frac{b}{2}+\frac{b}{2}\frac{bq_i+1}{q_{i+1}}\vartheta_i,\quad \vartheta_i<0.
+S_1=-\frac{b}{2}+\frac{b}{2}\frac{bq_i+1}{q_{i+1}}\vartheta_i+b=\frac{b}{2}+\frac{b}{2}\frac{bq_i+1}{q_{i+1}}\vartheta_i,\qquad \vartheta_i<0
 $$
 
-Bei der Behandlung von $S_2$ werden wir wieder die Fälle $\vartheta_i\geq 0$ zu unterscheiden haben:
+Bei der Behandlung von $S_2$ werden wir wieder die Fälle $\vartheta_i\gtreqless 0$ zu unterscheiden haben:
 
 $$
 S_2=\sum_{bq_i+1}^{x}\left(R(n\alpha)-\frac{1}{2}\right)=\sum_{1}^{x'}R(bq_i\alpha+n\alpha)-\frac{x'}{2}.
@@ -159,7 +159,7 @@ R(bq_i\alpha)+R(n\alpha)&=\\
 \end{aligned}
 $$
 
-Und dies ist sicher $<1$, da $R\left(\frac{np_i}{q_i}\right)$ jedenfalls um $\frac{1}{q_i}$ kleiner ist als $1$ und $\frac{\vartheta_i}{q_i}\frac{bq_i+n}{q_{i+1}}<\frac{1}{q_i}$ ist, da $bq_i+n\leq x<q_{i+1}$ ist. Daher erhalten wir schließlich:
+Und dies ist sicher $<1$, da $R\left(\frac{np_i}{q_i}\right)$ jedenfalls um $\frac{1}{q_i}$ kleiner ist als 1 und $\frac{\vartheta_i}{q_i}\frac{bq_i+n}{q_{i+1}}<\frac{1}{q_i}$ ist, da $bq_i+n\leqq x<q_{i+1}$ ist. Daher erhalten wir schließlich:
 
 $$
 R(bq_i\alpha+n\alpha)=\frac{bq_i\vartheta_i}{q_iq_{i+1}}+R(n\alpha),
@@ -193,62 +193,67 @@ $$
 R(bq_i\alpha)+R(n\alpha)=R\left(\frac{np_i}{q_i}\right)+1+\frac{(bq_i+n)\vartheta_i}{q_iq_{i+1}}>1,
 $$
 
-da $R\left(\frac{np_i}{q_i}\right)\geqq\frac{1}{q_i}$ und $\left|\frac{(bq_i+n)\vartheta_i}{q_iq_i+1}\right|<\frac{1}{q_i}$ ist, wegen $bq_i+n\leqq x<q_i+1$.
+da $R\left(\frac{np_i}{q_i}\right)\geqq\frac{1}{q_i}$ und $\left|\frac{(bq_i+n)\vartheta_i}{q_iq_{i+1}}\right|<\frac{1}{q_i}$ ist, wegen $bq_i+n\leqq x<q_{i+1}$.
 
 Daher ist jetzt:
 
 $$
 \sum_{1}^{x'}R((bq_i+n)\alpha)-\frac{x'}{2}
-=\sum_{1}^{x'}R(n\alpha)-\frac{x'}{2}
-+\frac{x'bq_i\vartheta_i}{q_iq_i+1}
-=S(x')+\frac{x'bq_i\vartheta_i}{q_iq_i+1},
+=\sum_{1}^{x'}R(n\alpha)-\frac{x'}{2}+\frac{x'bq_i\vartheta_i}{q_iq_{i+1}}
+=S(x')+\frac{x'bq_i\vartheta_i}{q_iq_{i+1}},
 $$
 
 $$
-S_2=\frac{x'b\vartheta_i}{q_i+1}+S(x'),\qquad \vartheta_i<0
+S_2=\frac{x'b\vartheta_i}{q_{i+1}}+S(x'),\qquad \vartheta_i<0
 $$
 
 Zusammenfassend erhalten wir für $S(x)$:
 
 $$
 \begin{cases}
-S(x)=-\frac{b^{(0)}}{2}+\frac{(b^{(0)}q_i+2x'+1)b^{(0)}\vartheta_i}{2q_i+1}+S(x'), & \vartheta_i>0,\\
-S(x)=\frac{b^{(0)}}{2}+\frac{(b^{(0)}q_i+2x'+1)b^{(0)}\vartheta_i}{2q_i+1}+S(x') & \vartheta_i<0
+S(x)=-\frac{b^{(0)}}{2}+\frac{(b^{(0)}q_i+2x'+1)b^{(0)}\vartheta_i}{2q_{i+1}}+S(x'), & \vartheta_i>0,\\
+S(x)=\frac{b^{(0)}}{2}+\frac{(b^{(0)}q_i+2x'+1)b^{(0)}\vartheta_i}{2q_{i+1}}+S(x') & \vartheta_i<0
 \end{cases}
 $$
 
 oder
 
-$$(2)\quad S(x)=\nu_i+S(x'),\quad \nu_i=-\frac{b^{(0)}}{2}\left(1-\frac{(bq_i+2x'+1)|\vartheta_i|}{q_i+1}\right)\operatorname{sign}\vartheta_i.$$
+$$(2)\quad S(x)=\nu_i+S(x'),\quad \nu_i=-\frac{b^{(0)}}{2}\left(1-\frac{(bq_i+2x'+1)|\vartheta_i|}{q_{i+1}}\right)\operatorname{sign}\vartheta_i.$$
 
-Und hier ist, wegen $bq_i+2x'+1<q_i+1+q_i\leqq2q_i+1$,
+Und hier ist, wegen $bq_i+2x'+1<q_{i+1}+q_i\leqq2q_{i+1}$,
 
-$$|\nu_i|<\frac{b^{(0)}}{2}.$$
+$$
+|\nu_i|<\frac{b^{(0)}}{2}.
+$$
 
 Daher ist insbesondere
 
 $$
-|S(x)|=\left|\sum_{e=0}^{e=k}\nu_{i_e}\right|
-\leqq\frac{1}{2}\sum_{e=0}^{k}b^{(e)}
-\leqq\frac{1}{2}\sum_{e=0}^{k}a_{i_e}+1,
+|S(x)|=\left|\sum_{e=0}^{e=k}\nu_{i_e}\right|\leqq\frac{1}{2}\sum_{e=0}^{k}b^{(e)}\leqq\frac{1}{2}\sum_{e=0}^{k}a_{i_e}+1,
 $$
 
 da $b^{(e)}\leqq a_{i_e}+1$ ist.
 
 Um unsere Formel anzuwenden, nehmen wir zunächst an, daß alle Kettenbruchnenner $a_i$ von $\alpha$ beschränkt sind:
 
-$$a_i\leqq A.$$
+$$
+a_i\leqq A.
+$$
 
 Daher erhalten wir für $S(x)$ wegen $b^{(e)}\leqq a_{i_e}+1\leqq A$ die Abschätzung  
 (für $x>10$)
 
-$$|S(x)|\leqq\frac{A}{2}(n(q_i)+1),$$
+$$
+|S(x)|\leqq\frac{A}{2}(n(q_i)+1),
+$$
 
 wo $n(x)$ die Anzahl der $a_i$ ($i>0$) bedeutet, die in der Kettenbruch-
 entwicklung von $\frac{p_i}{q_i}$ vorkommen. Für $n(q_i)$ besteht aber bekanntlich
 die leicht beweisbare Abschätzung
 
-$$n(q_i)\leqq\frac{\log q_i}{\log\frac{1+\sqrt{5}}{2}}^{3)}.$$
+$$
+n(q_i)\leqq\frac{\log q_i}{\log\frac{1+\sqrt{5}}{2}}^{3)}.
+$$
 
 $^{3)}$ Vgl. P. BACHMANN. Niedere Zahlentheorie I, p. 117. Übrigens folgt aus
 
@@ -319,39 +324,58 @@ $$
 
 Daher gilt
 
-$$x^{(e+1)}<x^{\frac{1}{2}(1+\frac{1}{r})},\qquad |S(x^{(e+1)})|<c_3x^{\frac{1}{2}(1-\frac{1}{r})}(1+\frac{1}{r})\log x<2c_4x^{1-\frac{1}{r}},$$
+$$
+x^{(e+1)}<x^{\frac{1}{2}(1+\frac{1}{r})},\qquad |S(x^{(e+1)})|<c_3x^{\frac{1}{2}(1-\frac{1}{r})}(1+\frac{1}{r})\log x<2c_4x^{1-\frac{1}{r}},
+$$
 
 Ebenso gilt für die Summe der $b$ vor $b^{(e)}$:
 
-$$\sum_{i=0}^{e-1}b^{(i)}\leq 8x^{\frac{1}{2}(1-\frac{1}{r})}\log x<2c_5x^{1-\frac{1}{r}}.$$
+$$
+\sum_{i=0}^{e-1}b^{(i)}\leqq 8x^{\frac{1}{2}(1-\frac{1}{r})}\log x<.2c_5x^{1-\frac{1}{r}}.
+$$
 
 Endlich gilt auch für $b^{(e)}$
 
-$$b^{(e)}<2c_1x^{1-\frac{1}{r}}.$$
+$$
+b^{(e)}<2c_1x^{1-\frac{1}{r}}.
+$$
 
 Zusammenfassend erhalten wir für $S(x)$
 
-$$|S(x)|<c_4x^{1-\frac{1}{r}}+c_5x^{1-\frac{1}{r}}+c_1x^{1-\frac{1}{r}}=c_6x^{1-\frac{1}{r}}.$$
+$$
+|S(x)|<c_4x^{1-\frac{1}{r}}+c_5x^{1-\frac{1}{r}}+c_1x^{1-\frac{1}{r}}=c_6x^{1-\frac{1}{r}}.
+$$
 
 Es sei z. B. $\alpha$ eine algebraische Zahl $n^{\text{ten}}$ Grades. Dann gilt nach einem Satze von Herrn C. SIEGEL$^{4)}$ für ganze $p,q$ ($q>0$) stets die Ungleichung
 
-$$\left|\alpha-\frac{p}{q}\right|>\frac{\gamma}{q^{2\sqrt{n}}},$$
+$$
+\left|\alpha-\frac{p}{q}\right|>\frac{\gamma}{q^{2\sqrt{n}}},
+$$
 
 wo $\gamma$ eine nur von $\alpha$ abhängige Konstante $>0$ ist. Ist andererseits $\frac{p_i}{q_i}$ ein Näherungswert von $\alpha$, der sich aus der Kettenbruchentwickelung ergibt, so gilt
 
-$$\left|\alpha-\frac{p_i}{q_i}\right|<\frac{1}{q_iq_{i+1}}.$$
+$$
+\left|\alpha-\frac{p_i}{q_i}\right|<\frac{1}{q_iq_{i+1}}.
+$$
 
 Aus diesen beiden Ungleichungen folgt
 
-$$q_{i+1}<\frac{1}{\gamma}q_i^{2\sqrt{n}-1}.$$
+$$
+q_{i+1}<\frac{1}{\gamma}q_i^{2\sqrt{n}-1}.
+$$
 
-Daher ist für eine algebraische Irrationalität $n^{\text{ten}}$ Grades $r\leq 2\sqrt{n}-1$ und
+Daher ist für eine algebraische Irrationalität $n^{\text{ten}}$ Grades $r\leqq 2\sqrt{n}-1$ und
 
-$$|S(x)|<c_6x^{1-\frac{1}{2\sqrt{n}-1}}.$$
+$$
+|S(x)|<c_6x^{1-\frac{1}{2\sqrt{n}-1}}.
+$$
 
-Herr C. STÖRMER hat für Verhältnisse von Logarithmen algebraischer Zahlen und für Verhältnisse von Werten inverser trigonometrischer Funktionen (arcsin, arctg) von algebraischen Zahlen eine ähnliche Ungleichung bewiesen$^{5)}$:
+Herr C. STÖRMER hat für Verhältnisse von Logarithmen algebra-
+ischer Zahlen und für Verhältnisse von Werten inverser trigonometrischer
+Funktionen (arcsin, arctg) von algebraischen Zahlen eine ähnliche
+Ungleichung bewiesen$^{5)}$:
 
-$^{4)}$ C. SIEGEL. Approximation algebraischer Zahlen. Math. Zeitschrift, Bd. 10 (1921), pp. 173–213. Der Exponent von $q$ läßt sich sogar, wie Herr SIEGEL beweist, durch $\operatorname{Min}_{\lambda=1,\ldots,n}\left(\frac{n}{\lambda+1}+\lambda\right)+\epsilon$ ersetzen, wo $\epsilon$ eine beliebige positive Zahl ist.
+$^{4)}$ C. SIEGEL. Approximation algebraischer Zahlen. Math. Zeitschrift, Bd. 10 (1921), pp. 173–213. Der Exponent von $q$ läßt sich sogar, wie Herr SIEGEL beweist, durch $\underset{\lambda=1,\ldots,n}{\operatorname{Min}}\left(\frac{n}{\lambda+1}+\lambda\right)+\epsilon$ ersetzen, wo $\epsilon$ eine beliebige positive Zahl ist.
 
 $^{5)}$ C. STÖRMER. Quelques propriétés arithmétiques des intégrales elliptiques et leurs applications à la théorie des fonctions entières transcendantes. Acta math., Bd. 27 (1903), pp. 185–208.
 
@@ -359,21 +383,26 @@ $$
 \left|\alpha-\frac{p}{q}\right|>e^{-\lambda q},\qquad (p,q\ \text{ganz};\ q\ \text{positiv})
 $$
 
-wo $\lambda$ eine positive, nur von $\alpha$ abhängige Konstante ist. Sind nun $\frac{p_i}{q_i}$ die Näherungsbrüche, die sich aus der Kettenbruchentwickelung einer solchen Zahl $\alpha$ ergeben, so gilt dann
+wo $\lambda$ eine positive, nur von $\alpha$ abhängige Konstante ist. Sind nun $\frac{p_i}{q_i}$  
+die Näherungsbrüche, die sich aus der Kettenbruchentwickelung einer  
+solchen Zahl $\alpha$ ergeben, so gilt dann
 
 $$
 q_{i+1}<e^{\lambda q_i}.
 $$
 
-Man erhält hieraus leicht durch die Anwendung derselben Schlußweise wie oben
+Man erhält hieraus leicht durch die Anwendung derselben Schlußweise  
+wie oben
 
 $$
-\left|S(x)\right|=\left|\sum_{1}^{x}\left(R(n\alpha)-\frac{1}{2}\right)\right|<c\,\frac{x}{\log x},
+|S(x)|=\left|\sum_{1}^{x}\left(R(n\alpha)-\frac{1}{2}\right)\right|<c\,\frac{x}{\log x},
 $$
 
-wenn $\alpha$ eine Irrationalität ist, auf welche sich der STÖRMERSCHE Satz bezieht.
+wenn $\alpha$ eine Irrationalität ist, auf welche sich der STÖRMERSCHE Satz  
+bezieht.
 
-Ebenso hat Herr STÖRMER<sup>6)</sup> für solche reelle Irrationalitäten, die sich in der Form darstellen lassen
+Ebenso hat Herr STÖRMER$^{6)}$ für solche reelle Irrationalitäten, die  
+sich in der Form darstellen lassen
 
 $$
 \alpha=
@@ -381,29 +410,34 @@ $$
 {\displaystyle\int_{z_2}^{z_2'}\frac{dz}{\sqrt{4z^3-g_2z-g_3}}},
 $$
 
-wo $z_1,z_1',z_2,z_2',g_2,g_3$ algebraische Zahlen sind, das Bestehen einer ähnlichen Ungleichung
+wo $z_1,z_1',z_2,z_2',g_2,g_3$ algebraische Zahlen sind, das Bestehen einer ähn-  
+lichen Ungleichung
 
 $$
 \left|\alpha-\frac{p}{q}\right|>e^{-\lambda q^2}
 $$
 
-für ganze $p,q$ ($q>0$) mit einem nur von $\alpha$ abhängigen $\lambda$. Unsere Schlußweise ergibt für solche $\alpha$
+für ganze $p,q$ ($q>0$) mit einem nur von $\alpha$ abhängigen $\lambda$. Unsere Schluß-  
+weise ergibt für solche $\alpha$
 
 $$
-\left|S(x)\right|<c\,\frac{x}{\sqrt{\log x}}.\;—
+|S(x)|<c\,\frac{x}{\sqrt{\log x}}.\;—
 $$
 
-Man kann aus den obigen Resultaten noch ein weiteres Resultat herleiten, welches sich auf die Summen von der Form bezieht<sup>7)</sup>:
+Man kann aus den obigen Resultaten noch ein weiteres Resultat her-  
+leiten, welches sich auf die Summen von der Form bezieht$^{7)}$:
 
 $$
 \bar{S}_\alpha(x)=\sum_{1}^{x}(-1)^nR(n\alpha)
 =-\sum_{1}^{x}\left(R(n\alpha)-\frac{1}{2}\right)
-+2\sum_{1}^{x}\left(R(n\cdot 2\alpha)-\frac{1}{2}\right)+\delta_x,
++2\sum_{1}^{x/2}\left(R(n\cdot 2\alpha)-\frac{1}{2}\right)+\delta_x,
 $$
 
-<sup>6)</sup> A. a. O.
+$^{6)}$ A. a. O.
 
-<sup>7)</sup> Solche Summen erwähnen die Herren HARDY und LITTLEWOOD am Schlusse ihrer großen Acta-Abhandlung: Some Problems of Diophantine Approximation. Acta math., Bd. 37 (1914), pp. 155--239.
+$^{7)}$ Solche Summen erwähnen die Herren HARDY und LITTLEWOOD am Schlusse  
+ihrer großen Acta-Abhandlung: Some Problems of Diophantine Approximation. Acta  
+math., Bd. 37 (1914), pp. 155--239.
 
 wo $\delta_x$ gleich $0$ oder $-\frac{1}{2}$ ist, je nachdem, ob das ganze positive $x$ gerade oder ungerade ist.
 
@@ -411,33 +445,45 @@ Um für $\bar{S}(x)$ dieselben Abschätzungen herzuleiten wie für $S(x)$, brauc
 
 Gilt für die Nenner $q_i$ der Näherungsbrüche von $\alpha$ die Abschätzung
 
-$$q_{i+1}<\varphi(q_i),$$
+$$
+q_{i+1}<\varphi(q_i),
+$$
 
 wo $\varphi(y)$ eine nicht abnehmende Funktion von $y$ ist, die für positive $y>1$ die Eigenschaften besitzt: $\varphi(y)\geq y$, $\varphi(2y)\geq2\varphi(y)$, so gilt eine analoge Abschätzung $\bar{q}_{i+1}<\varphi(4\bar{q}_i)$ auch für die Nenner $\bar{q}_i$ der Näherungsbrüche $\frac{\bar{p}_i}{\bar{q}_i}$ von $2\alpha$.
 
 Denn angenommen, es wäre für ein $i$
 
-$$\bar{q}_{i+1}\geq\varphi(4\bar{q}_i).$$
+$$
+\bar{q}_{i+1}\geq\varphi(4\bar{q}_i).
+$$
 
 Dann würde
 
-$$\left|2\alpha-\frac{\bar{p}_i}{\bar{q}_i}\right|<\frac{1}{\bar{q}_i\varphi(4\bar{q}_i)},\quad \left|\alpha-\frac{\bar{p}}{2\bar{q}}\right|<\frac{1}{2\bar{q}_i\varphi(4\bar{q}_i)}<\frac{1}{2\cdot(2\bar{q}_i)^2}.$$
+$$
+\left|2\alpha-\frac{\bar{p}_i}{\bar{q}_i}\right|<\frac{1}{\bar{q}_i\varphi(4\bar{q}_i)},\quad \left|\alpha-\frac{\bar{p}}{2\bar{q}}\right|<\frac{1}{2\bar{q}_i\varphi(4\bar{q}_i)}<\frac{1}{2\cdot(2\bar{q}_i)^2}.
+$$
 
 sein, daher müßte bekanntlich $\frac{\bar{p}_i}{2\bar{q}_i}$ ein Näherungsbruch $\frac{p_i}{q_i}$ von $\alpha$ sein<sup>8)</sup>.
 
 Nun ist aber bekanntlich<sup>9)</sup>
 
-$$\left|\alpha-\frac{p_i}{q_i}\right|>\frac{1}{q_i(q_{i+1}+q_i)}>\frac{1}{q_i(\varphi(q_i)+q_i)}>\frac{1}{\frac{3}{2}q_i\varphi(q_i)}.$$
+$$
+\left|\alpha-\frac{p_i}{q_i}\right|>\frac{1}{q_i(q_{i+1}+q_i)}>\frac{1}{q_i(\varphi(q_i)+q_i)}>\frac{1}{\frac{3}{2}q_i\varphi(q_i)}.
+$$
 
 Daher müßte
 
-$$\frac{1}{\frac{3}{2}q_i\varphi(q_i)}<\frac{1}{2\bar{q}_i\varphi(4\bar{q}_i)}$$
+$$
+\frac{1}{\frac{3}{2}q_i\varphi(q_i)}<\frac{1}{2\bar{q}_i\varphi(4\bar{q}_i)}
+$$
 
 sein. Nun ist aber $\bar{q}_i$ gleich $q_i$ oder $\frac{q_i}{2}$. Daher ist
 
-$$\frac{1}{2\bar{q}_i\varphi(4\bar{q}_i)}\leq\frac{1}{q_i\varphi(2q_i)}\leq\frac{1}{2q_i\varphi(q_i)}.$$
+$$
+\frac{1}{2\bar{q}_i\varphi(4\bar{q}_i)}\leq\frac{1}{q_i\varphi(2q_i)}\leq\frac{1}{2q_i\varphi(q_i)}.
+$$
 
-Dies widerspricht aber der obigen Ungleichung. Die hiermit bewiesene Tatsache gestattet nun ohne weiteres alle Abschätzungen, die wir für $\bar{S}(x)$ hergeleitet haben, auf $\bar{S}(x)$ zu übertragen. Hat z. B. $\alpha$ beschränkte Kettenbruchnenner $a_i\leq A$, so ist $q_{i+1}\leq(A+1)q_i$. Für $2\alpha$ gilt dann
+Dies widerspricht aber der obigen Ungleichung. Die hiermit bewiesene Tatsache gestattet nun ohne weiteres alle Abschätzungen, die wir für $S(x)$ hergeleitet haben, auf $\bar{S}(x)$ zu übertragen. Hat z. B. $\alpha$ beschränkte Kettenbruchnenner $a_i\leq A$, so ist $q_{i+1}\leq(A+1)q_i$. Für $2\alpha$ gilt dann
 
 <sup>8)</sup> PERRON, a. a. O., p. 45.
 
@@ -462,84 +508,92 @@ $$
 *ist. Ist aber $\alpha$ eine reelle Irrationalität mit beschränkten Kettenbruchnennern, so werde ich sogar beweisen:*
 
 $$
-\overline{\lim}\frac{S(x)}{\log x}>0,\quad \lim\frac{S(x)}{\log x}<0.
+\overline{\lim}\frac{\bar{S}(x)}{\log x}>0,\quad \lim\frac{S(x)}{\log x}<0.
 $$
 
 Es möge zunächst ein Hilfssatz bewiesen werden: *Ist*
 
 $$
 \frac{p}{q}=a_0+\frac{1}{a_1+\ddots+\frac{1}{a_n}}
-\quad ((p,q)=1,\ q>0)
+\qquad ((p,q)=1,\ q>0)
 $$
 
 *die Kettenbruchentwicklung von $\frac{p}{q}$, so gilt für die Summe der $a_k$:*
 
 $$
-\sum_1^n a_k > \log q.
+\sum_{1}^{n}a_k>\log q.
 $$
 
 <sup>10)</sup> Am zuerst (in der Fußnote <sup>1)</sup>) zitierten Orte, p. 229.
 
-In der Tat sei $\frac{p_0}{q_0}, \frac{p_1}{q_1}, \ldots, \frac{p_{n-1}}{q_{n-1}}, \frac{p_n}{q_n} = \frac{p}{q}$ die Folge der Näherungs-  
-brüche von $\frac{p}{q}$. Dann folgt aus $q_i = a_i q_{i-1} + q_{i-2}$ ($i \geq 2$)
+In der Tat sei $\frac{p_0}{q_0}, \frac{p_1}{q_1}, \ldots, \frac{p_{n-1}}{q_{n-1}}, \frac{p_n}{q_n}=\frac{p}{q}$ die Folge der Näherungs-  
+brüche von $\frac{p}{q}$. Dann folgt aus $q_i=a_iq_{i-1}+q_{i-2}$ $(i\geqq2)$
 
 $$
 \begin{gathered}
-q_i \leq (a_i + 1)q_{i-1} \leq (a_i + 1)(a_{i-1} + 1)q_{i-2} \leq \ldots\\
-\leq (a_i + 1)(a_{i-1} + 1)\ldots(a_2 + 1)(a_1 + 1) < e^{a_i}e^{a_{i-1}}\ldots e^{a_1} \leq e^{\sum_{1}^{i}a_k},\\
-\sum_{1}^{i}a_k > \log q_i.
+q_i\leqq(a_i+1)q_{i-1}\leqq(a_i+1)(a_{i-1}+1)q_{i-2}\leqq\ldots\\
+\leqq(a_i+1)(a_{i-1}+1)\ldots(a_2+1)(a_1+1)<e^{a_i}e^{a_{i-1}}\ldots e^{a_1}\leqq e^{\sum_1^i a_k},\\
+\sum_1^i a_k>\log q_i.
 \end{gathered}
 $$
 
-Hieraus folgt unsere Behauptung für $n = i \geq 2$, und für $n = 1$ ergibt sie sich direkt ohne weiteres.
-
+Hieraus folgt unsere Behauptung für $n=i\geqq2$, und für $n=1$ ergibt  
+sie sich direkt ohne weiteres.  
 Hieraus folgt insbesondere, daß für eine reelle Irrationalität
 
 $$
-\alpha = a_0 + \frac{1}{a_1 + \dots}
+\alpha=a_0+\frac{1}{a_1+\ddots}
 $$
 
-mit beschränkten Kettenbruchnennern ($a_n \leq A$) der Index $n$ eines Nenners $q_n$ der Näherungsbrüche die Ungleichung befriedigt:
+mit beschränkten Kettenbruchnennern ($a_n\leqq A$) der Index $n$ eines Nenners $q_n$  
+der Näherungsbrüche die Ungleichung befriedigt:
 
 $$
-n \geq \frac{1}{A}\log q_n.
+n\geqq\frac{1}{A}\log q_n.
 $$
 
-Wir beweisen zunächst unsere oben ausgesprochenen Behauptungen für den Fall einer reellen Irrationalität $\alpha = a_0 + \frac{1}{a_1 + \dots}$ mit beschränkten Kettenbruchnennern $a_i \leq A$. Wir bezeichnen die Nenner der zugehörigen Näherungsbrüche wieder durch
+Wir beweisen zunächst unsere oben ausgesprochenen Behauptungen für  
+den Fall einer reellen Irrationalität $\alpha=a_0+\frac{1}{a_1+\ddots}$ mit beschränkten  
+Kettenbruchnennern $a_i\leqq A$. Wir bezeichnen die Nenner der zugehörigen  
+Näherungsbrüche wieder durch
 
 $$
-q_0 = 1,\quad q_1 = a_1,\quad q_2,\ q_3,\ldots
+q_0=1,\quad q_1=a_1,\quad q_2,\ q_3,\ldots
 $$
 
-und betrachten die Folge der Zahlen $x_i$, die durch die Gleichungen definiert sind:
+und betrachten die Folge der Zahlen $x_i$, die durch die Gleichungen  
+definiert sind:
 
 $$
-x_1 = q_4,\quad x_2 = q_8 + q_4,\quad x_3 = q_{12} + x_2,\ldots,\quad x_i = q_{4i} + x_{i-1},\ldots
+x_1=q_4,\quad x_2=q_8+q_4,\quad x_3=q_{12}+x_2,\ldots,\quad x_i=q_{4i}+x_{i-1},\ldots
 $$
 
 Dann besteht für jedes $i$ die Ungleichung
 
 $$
-x_i < q_{4i+1} < q_{4i+4}.
+x_i<q_{4i+1}<q_{4i+4}.
 $$
 
-In der Tat gilt sie für $i = 1$. Gilt sie aber für die ersten $i - 1$ Zahlen $x$, so gilt sie wegen
+In der Tat gilt sie für $i=1$. Gilt sie aber für die ersten $i-1$ Zahlen $x$,  
+so gilt sie wegen
 
 $$
-x_i = q_{4i} + x_{i-1} < q_{4i} + q_{4i-8} < q_{4i} + q_{4i-1} \leq a_{4i+1}q_{4i} + q_{4i-1} = q_{4i+1}
+x_i=q_{4i}+x_{i-1}<q_{4i}+q_{4i-8}<q_{4i}+q_{4i-1}\leqq a_{4i+1}q_{4i}+q_{4i-1}=q_{4i+1}
 $$
 
 auch für das $x_i$.
 
 Entwickelt man also $x_i$ nach den $q_n$ nach dem Schema (1), so sind alle $b:b^{(0)}, b', b'',\ldots$ gleich 1 zu setzen, und es gilt dann
 
-$x'=x_{i-1}, x''=x_{i-2},\ldots, x^{(e)}=x_{i-e}, x^{(i)}=0; i_1=4(i-1),\ldots, i_e=4(i-e),\ldots$
+$$
+x'=x_{i-1},\ x''=x_{i-2},\ldots,\ x^{(e)}=x_{i-e},\ x^{(i)}=0;\ i_1=4(i-1),\ldots,\ i_e=4(i-e),\ldots
+$$
 
 Daher ergibt die Formel (2), wegen $\operatorname{sign}\vartheta_n=(-1)^n$, $\operatorname{sign}\vartheta_{4n}=+1$:
 
 $$
 \begin{aligned}
-S(x_i)&=-\left(\frac{1}{2}-\frac{(q_{4i}+2x_{i-1}+1)\vartheta_{4i}}{2q_{4i+1}}\right)+S(x_{i-1})={}\\
+S(x_i)&=-\left(\frac{1}{2}-\frac{(q_{4i}+2x_{i-1}+1)\vartheta_{4i}}{2q_{4i+1}}\right)+S(x_{i-1})=\\
 &=-\sum_{n=1}^{i}\left(\frac{1}{2}-\frac{(q_{4n}+2x_{n-1}+1)\vartheta_{4n}}{2q_{4n+1}}\right).
 \end{aligned}
 $$
@@ -550,37 +604,33 @@ $$
 \begin{aligned}
 1-\frac{(q_{4n}+2x_{n-1}+1)\vartheta_{4n}}{q_{4n+1}}
 &>\frac{q_{4n+1}-q_{4n}-2x_{n-1}-1}{q_{4n+1}}>\\
-&>\frac{q_{4n}+q_{4n-1}-q_{4n}-2q_{4n-8}}{q_{4n+1}}
-\geqq\frac{q_{4n-2}-q_{4n-8}}{q_{4n+1}}\geqq\\
-&\geqq\frac{q_{4n-4}}{q_{4n+1}}
->\frac{q_{4n-4}}{q_{4n-4}(A+1)^5}
-=\frac{1}{(A+1)^5}.
+&>\frac{q_{4n}+q_{4n-1}-q_{4n}-2q_{4n-8}}{q_{4n+1}}\geqq\frac{q_{4n-2}-q_{4n-8}}{q_{4n+1}}\geqq\\
+&\geqq\frac{q_{4n-4}}{q_{4n+1}}>\frac{q_{4n-4}}{q_{4n-4}(A+1)^5}=\frac{1}{(A+1)^5}.
 \end{aligned}
 $$
 
 Folglich ist
 
-$$S(x_i)<-\sum_{n=1}^{n=i}\frac{1}{2(A+1)^5}=\frac{-i}{2(A+1)^5}.$$
+$$
+S(x_i)<-\sum_{n=1}^{n=i}\frac{1}{2(A+1)^5}=\frac{-i}{2(A+1)^5}.
+$$
 
 Andererseits ist $x_i<q_{4i+1}$ und $\log q_{4i+1}\leqq A(4i+1)$. Daher folgt, wenn $x$ ganze positive Werte durchläuft:
 
 $$
-\overline{\lim}_{x=\infty}\frac{S(x)}{\log x}
-\leqq\overline{\lim}_{i=\infty}\frac{S(x_i)}{\log x_i}
-\leqq\lim\frac{-i}{2(A+1)^6(4i+1)}
-=-\frac{1}{8(A+1)^6}.
+\overline{\lim}_{x=\infty}\frac{S(x)}{\log x}\leqq\overline{\lim}_{i=\infty}\frac{S(x_i)}{\log x_i}\leqq\lim\frac{-i}{2(A+1)^6(4i+1)}=-\frac{1}{8(A+1)^6}.
 $$
 
 Genau ebenso beweist man, mit Hilfe der Folge
 
-$$y_1=q_5,\quad y_2=q_9+q_5,\quad y_3=q_{13}+y_2,\ldots,\quad y_i=q_{4i+1}+y_{i-1},\ldots,$$
+$$
+y_1=q_5,\quad y_2=q_9+q_5,\quad y_3=q_{13}+y_2,\ldots,\quad y_i=q_{4i+1}+y_{i-1},\ldots,
+$$
 
 daß
 
 $$
-\overline{\lim}_{x=\infty}\frac{S(x)}{\log x}
-\geqq\overline{\lim}_{x=\infty}\frac{S(y_i)}{\log y_i}
-=\frac{1}{8(A+1)^6},
+\overline{\lim}_{x=\infty}\frac{S(x)}{\log x}\geqq\overline{\lim}_{x=\infty}\frac{S(y_i)}{\log y_i}=\frac{1}{8(A+1)^6},
 $$
 
 womit unsere Behauptungen, sofern sie sich auf reelle Irrationalitäten mit beschränkten Kettenbruchnennern beziehen, erwiesen sind.
@@ -589,11 +639,15 @@ Es sei nunmehr $\alpha=a_0+\frac{1}{a_1+\frac{1}{a_2+\ddots}}$ eine beliebige re
 
 Wir betrachten für irgendein hinreichend großes gerades $i$ die Folge der Kettenbruchnenner
 
-$$a_1,\ a_2,\ldots,\ a_i.$$
+$$
+a_1,\ a_2,\ldots a_i.
+$$
 
 Nach dem vorhin Bewiesenen ist
 
-$$\sum_{1}^{i} a_k > \log q_i.$$
+$$
+\sum_{1}^{i} a_k>\log q_i.
+$$
 
 Wir fassen eine von den beiden Summen
 
@@ -603,32 +657,37 @@ $$
 
 ins Auge, die nicht kleiner ist als die andere. Es sei dies etwa für die erste Summe der Fall. Dann muß
 
-$$a_1+a_3+\ldots+a_{i-1}>\frac{1}{2}\log q_i$$
+$$
+a_1+a_3+\ldots+a_{i-1}>\frac{1}{2}\log q_i
+$$
 
 sein. Wir streichen nun unter den Zahlen $a_1, a_3, \ldots, a_{i-1}$ alle die-
 jenigen $a_k$, die selbst den Wert 1 haben und denen dabei ein $a_{k-1}>1$ oder überhaupt kein $a_k$ unmittelbar vorangeht. Wir ordnen sodann die übrig-
 gebliebenen $a_k$ mit ungeraden Indizes $k$ nach den wachsenden Indizes
 
-$$a^{(1)}, a^{(2)}, \ldots a^{(e)}$$
+$$
+a^{(1)},\ a^{(2)},\ \ldots a^{(e)}
+$$
 
 und behaupten, daß
 
-$$\sum_{1}^{e} a^{(k)} > \frac{1}{4}\log q_i - 1$$
+$$
+\sum_{1}^{e} a^{(k)}>\frac{1}{4}\log q_i-1
+$$
 
-ist. Wäre dies nicht der Fall, so würde die Anzahl der weggelassenen $a_k$
+ist. Wäre dies nicht der Fall, so würde die Anzahl der weggelassenen $a_k$ größer als $\frac{1}{2}\sum_{0}^{\frac{i}{2}-1}a_{2k+1}+1$ sein. Die Summe derjenigen $a_k$, die den weg-
+gelassenen unmittelbar vorangehen, wäre dann $>\sum_{0}^{\frac{i}{2}-1}a_{2k+1}$, daher wäre $a_2+a_4+\ldots+a_i>a_1+a_3+\ldots+a_{i-1}$, entgegen der Annahme.
 
-größer als $\frac{1}{2}\sum_{0}^{\frac{i}{2}-1} a_{2k+1}+1$ sein. Die Summe derjenigen $a_k$, die den weg-
-gelassenen unmittelbar vorangehen, wäre dann $>\sum_{0}^{\frac{i}{2}-1} a_{2k+1}$, daher wäre
+Wir betrachten nun die Summen aus den $a^{(1)},\ldots a^{(e)}$: $s_1=a^{(1)}+ +a^{(5)}+a^{(9)}+\ldots$, $s_2=a^{(2)}+a^{(6)}+\ldots$, $s_3=a^{(3)}+a^{(7)}+\ldots$, $s_4=a^{(4)}+a^{(8)}+\ldots$
 
-$a_2+a_4+\ldots+a_i>a_1+a_3+\ldots+a_{i-1}$, entgegen der Annahme.
+Wegen $s_1+s_2+s_3+s_4=\sum_{1}^{e}a^{(k)}>\frac{1}{4}\log q_i-1>\frac{1}{5}\log q_i$ muß wenigstens eine von diesen Summen größer als $\frac{1}{20}\log q_i$ sein. Es sei dies etwa für die erste der Fall. Dann haben wir in der Folge der Kettenbruchnenner, die in dieser Summe auftreten (es sei ihre Anzahl etwa durch $\nu$ bezeichnet):
 
-Wir betrachten nun die Summen aus den $a^{(1)},\ldots,a^{(e)}$: $s_1=a^{(1)}+ +a^{(5)}+a^{(9)}+\ldots$, $s_2=a^{(2)}+a^{(6)}+\ldots$, $s_3=a^{(3)}+a^{(7)}+\ldots$, $s_4=a^{(4)}+a^{(8)}+\ldots$
+$$
+a^{(4\nu-3)}=a_{i_1},\quad a^{(4\nu-7)}=a_{i_2},\ldots,\quad a^{(5)}=a_{i_{\nu-1}},\quad a^{(1)}=a_{i_\nu}
+$$
 
-Wegen $s_1+s_2+s_3+s_4=\sum_{1}^{e} a^{(k)}>\frac{1}{4}\log q_i-1>\frac{1}{5}\log q_i$ muß wenigstens eine von diesen Summen größer als $\frac{1}{20}\log q_i$ sein. Es sei dies etwa für die erste der Fall. Dann haben wir in der Folge der Kettenbruchnenner, die in dieser Summe auftreten (es sei ihre Anzahl etwa durch $\nu$ bezeichnet):
-
-$$a^{(4\nu-3)}=a_{i_1},\quad a^{(4\nu-7)}=a_{i_2},\ldots,\quad a^{(5)}=a_{i_{\nu-1}},\quad a^{(1)}=a_{i_\nu}$$
-
-eine Folge mit folgenden Eigenschaften: 1. Die Differenzen $a_{i_k}-a_{i_{k+1}}$ sind wenigstens gleich 8. 2. Ist ein $a_{i_k}$ unter diesen gleich 1, so ist das vorhergehende $a(a_{i_k-1})$ auch gleich 1. 3. Die Summe der $a_{i_k}$ ist größer als $\frac{1}{20}\log q_i$, wo $i$ nicht kleiner ist als alle Indizes $i_k$. 4. Alle $i_k$ sind ungerade (oder alle gerade). Wir ordnen nun jedem $a_{i_k}$ eine Zahl $b_k$ zu, indem wir setzen
+eine Folge mit folgenden Eigenschaften: 1. Die Differenzen $a_{i_k}-a_{i_{k+1}}$ sind wenigstens gleich 8. 2. Ist ein $a_{i_k}$ unter diesen gleich 1, so ist das vorhergehende $a(a_{i_k-1})$ auch gleich 1. 3. Die Summe der $a_{i_k}$ ist größer als $\frac{1}{20}\log q_i$, wo $i$ nicht kleiner ist als alle Indizes $i_k$. 4. Alle $i_k$ sind ungerade (oder alle gerade). Wir ordnen nun jedem $a_{i_k}$ eine Zahl $b_k$ zu,  
+indem wir setzen
 
 $$
 b_k=\left[\frac{a_{i_k}}{2}\right]\ (a_{i_k}\geq 2),\quad b_k=1\ (a_{i_k}=1).
@@ -669,10 +728,10 @@ wo $x^{(\nu)}=0$ zu setzen ist.
 Der Koeffizient von $\frac{b_k}{2}$ ist aber für $k<\nu$ größer als
 
 $$
-\frac{(a_{i_k}-b_k)q_{i_k-1}+q_{i_k-2}-2q_{i_k+1}}{q_{i_k}}
+\frac{(a_{i_k}-b_k)q_{i_k-1}+q_{i_k-2}-2q_{i_{k+1}}}{q_{i_k}}
 $$
 
-und dies ist für $a_{i_k}\geq 2$, da $q_{i_k-2}>2q_{i_k-4}>2q_{i_k+1}$ ist,
+und dies ist für $a_{i_k}\geq 2$, da $q_{i_k-2}>2q_{i_k-4}>2q_{i_{k+1}}$ ist,
 
 $$
 >\frac{\frac{a_{i_k}}{2}q_{i_k-1}}{a_{i_k}q_{i_k-1}+q_{i_k-2}}>\frac{1}{4}.
@@ -683,20 +742,21 @@ Für $a_{i_k}=1$ aber ist nach unserer Annahme auch $a_{i_k-1}=1$. Daher ist dan
 $$
 1-\frac{(b_kq_{i_k-1}+2x^{(k)}+1)|\vartheta_{i_k-1}|}{q_{i_k}}
 >
-\frac{q_{i_k-2}-2q_{i_k+1}}{q_{i_k-1}+q_{i_k-2}}
+\frac{q_{i_k-2}-2q_{i_{k+1}}}{q_{i_k-1}+q_{i_k-2}}
 =
-\frac{q_{i_k-2}-2q_{i_k+1}}{2q_{i_k-2}+q_{i_k-3}}.
+\frac{q_{i_k-2}-2q_{i_{k+1}}}{2q_{i_k-2}+q_{i_k-3}}.
 $$
 
 Wegen
 
 $$
-q_{i_k-2}>2q_{i_k-4}>4q_{i_k-6}>4q_{i_k+1},\quad q_{i_k-3}<q_{i_k-2}
+q_{i_k-2}>2q_{i_k-4}>4q_{i_k-6}>4q_{i_{k+1}},\quad q_{i_k-3}<q_{i_k-2}
+$$
 
 ist aber dieser Ausdruck
 
 $$
-> \frac{q_{i_k-2}-\frac{q_{i_k-2}}{2}}{3q_{i_k-2}}=\frac{1}{6}.
+>\frac{q_{i_k-2}-\frac{q_{i_k-2}}{2}}{3q_{i_k-2}}=\frac{1}{6}.
 $$
 
 Der Wert der Klammer ist also in beiden Fällen $>\frac{1}{6}$ und dasselbe  
@@ -748,39 +808,55 @@ $$
 
 ist. Zu dem Zwecke definieren wir $\alpha$ durch den Kettenbruch:
 
-$$\alpha=\frac{1}{1+\frac{1}{a_2+\frac{1}{1+\frac{1}{a_4+\frac{1}{1+\frac{1}{a_6+\ddots}}}}}}$$
+$$
+\alpha=\cfrac{1}{1+\cfrac{1}{a_2+\cfrac{1}{1+\cfrac{1}{a_4+\cfrac{1}{1+\cfrac{1}{a_6+\ddots}}}}}}
+$$
 
 Hier sind also alle Kettenbruchnenner mit ungeraden Indizes gleich 1. Für die Kettenbruchnenner mit geraden Indizes wählen wir aber solche Zahlen, die sehr rasch anwachsen. Ist nun ein $x$ durch seine Entwickelung nach den zugehörigen $q_i$ gegeben:
 
-$$x=bq_i+x',\quad x'=b'q_{i_1}+x'',....,x^{(k-1)}=b^{(k-1)}q_{i_{k-1}}+x^{(k)},\quad x^{(k)}=0,\quad (b=b^{(0)}),$$
+$$
+x=bq_i+x',\quad x'=b'q_{i_1}+x'',\ldots,x^{(k-1)}=b^{(k-1)}q_{i_{k-1}}+x^{(k)},\quad x^{(k)}=0,\quad (b=b^{(0)}),
+$$
 
 so ergibt sich dann für $S(x)$ aus der Formel (2)
 
-$$S(x)=\sum_{e=0}^{k-1}\nu_{i_e},\quad \nu_{i_e}=-\frac{b^{(e)}}{2}\left(1-\frac{(b^{(e)}q_{i_e}+2x^{(e+1)}+1)|\vartheta_{i_e}|}{q_{i_e+1}}\right)\operatorname{sign}\vartheta_{i_e}.$$
+$$
+S(x)=\sum_{e=0}^{k-1}\nu_{i_e},\quad \nu_{i_e}=-\frac{b^{(e)}}{2}\left(1-\frac{\left(b^{(e)}q_{i_e}+2x^{(e+1)}+1\right)\lvert\vartheta_{i_e}\rvert}{q_{i_e+1}}\right)\operatorname{sign}\vartheta_{i_e}.
+$$
 
 Ist $\vartheta_{i_e}>0$, $i_e$ gerade, so ist $b^{(e)}$ gleich 1. Da der Ausdruck in der Klammer in $\nu_{i_e}$ absolut $\leq 1$ ist, ist dann
 
-$$\nu_{i_e}>-\frac{1}{2}.$$
+$$
+\nu_{i_e}>-\frac{1}{2}.
+$$
 
 Ist aber $\vartheta_{i_e}<0$, so ist $i_e$ ungerade. Solange der Ausdruck in der Klammer $>0$ ist, ist $\nu_{i_e}>0$. Ist aber $\nu_{i_e}$ negativ, so gilt die Abschätzung
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \nu_{i_e}&>\frac{b^{(e)}}{2}\left(\frac{q_{i_e+1}-b^{(e)}q_{i_e}-2x^{(e+1)}-1}{q_{i_e+1}}\right)=\\
 &=\frac{b^{(e)}}{2}\left(\frac{(a_{i_e+1}-b^{(e)})q_{i_e}+q_{i_e-1}-2x^{(e+1)}-1}{a_{i_e+1}q_{i_e}+q_{i_e-1}}\right)>\frac{b^{(e)}}{2}\left(\frac{-2q_{i_e}}{a_{i_e+1}q_{i_e}+q_{i_e-1}}\right)>\\
 &>\frac{-a_{i_e+1}q_{i_e}}{a_{i_e+1}q_{i_e}+q_{i_e-1}}>-1.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Daher folgt für $S(x)$
 
-$$S(x)>-i.$$
+$$
+S(x)>-i.
+$$
 
 Nun gilt aber für $q_i$ die Ungleichung ($i>1$)
 
-$$q_i>a_1a_2a_3....a_i=a_2a_4a_6....$$
+$$
+q_i>a_1a_2a_3\ldots a_i=a_2a_4a_6\ldots
+$$
 
 Aus ihr folgt, daß man die $a_{2m}$ so rasch anwachsen lassen kann, daß $i$ als Funktion des Näherungsnenners $q_i$ beliebig langsam anwächst, so daß man für $q_i\to\infty$
 
-$$\frac{i}{\varphi(q_i)}\to0$$
+$$
+\frac{i}{\varphi(q_i)}\to0
+$$
 
 hat. Dann folgt aber, da $x \geq q_i$ ist:
 
@@ -810,7 +886,7 @@ plizierter zu sein, und ich habe diese Frage nicht näher untersucht.
 Mit Hilfe Ihrer Resultate über die Möglichkeit einer in bezug auf
 die einzelnen Intervalle *gleichmäßigen* Fehlerabschätzung in den Sätzen
 über die gleichmäßige Verteilung der Reste $R(n\alpha)$ mod. Eins läßt sich
-die WEYLsche Methode<sup>11)</sup> zum Nachweis von
+die WEYLsche Methode$^{11)}$ zum Nachweis von
 
 $$
 \sum_{1}^{x} e^{2\pi i n^k\alpha} = o(x)
@@ -826,7 +902,7 @@ $$
 $$
 
 beweisen. Dies ist zwar nicht das genaue Ergebnis der Herren HARDY
-und LITTLEWOOD<sup>12)</sup>:
+und LITTLEWOOD$^{12)}$:
 
 $$
 \sum_{1}^{x} e^{2\pi i n^2\alpha} = O\left(x^{\frac{1}{2}}\right),
@@ -836,10 +912,10 @@ welches von ihnen mit Hilfe einer asymptotischen Transformationsformel
 für die Partialsummen der Thetafunktionen hergeleitet wurde. Es ist
 indessen wohl von Interesse, auch den im folgenden dargelegten Weg
 
-<sup>11)</sup> H. WEYL. Über die Gleichverteilung von Zahlen modulo Eins. Math. Ann.,
+$^{11)}$ H. WEYL. Über die Gleichverteilung von Zahlen modulo Eins. Math. Ann.,
 Bd. 77, p. 313—352.
 
-<sup>12)</sup> In den beiden oben zitierten Abhandlungen.
+$^{12)}$ In den beiden oben zitierten Abhandlungen.
 
 zu gehen, weil diese Methode in vielen anderen Fällen sehr rasch zu  
 Resultaten führt, wo die Methode der Herren HARDY und LITTLEWOOD  
@@ -849,32 +925,40 @@ Ich will zunächst zeigen, daß meine Methode sich nicht nur zur
 Abschätzung von $S(x)$, sondern auch zur direkten Abschätzung der Anzahl  
 der $R(n\alpha)$ in einem vorgegebenen Intervall verwenden läßt.
 
-Es sei $\alpha = a_0+\frac{1}{a_1+\frac{1}{a_2+\dots}}$ die Kettenbruchentwickelung der reellen  
+Es sei $\alpha=a_0+\frac{1}{a_1+\frac{1}{a_2+\cdots}}$ die Kettenbruchentwickelung der reellen  
 Irrationalität $\alpha$,
 
-$$\frac{p_0}{q_0},\ \frac{p_1}{q_1},\ \dots,\ \frac{p_i}{q_i},\ \dots\quad(q_0=1,\ q_1=a_1,\dots)$$
+$$
+\frac{p_0}{q_0},\ \frac{p_1}{q_1},\ \ldots,\ \frac{p_i}{q_i},\ \ldots \quad (q_0=1,\ q_1=a_1,\ldots)
+$$
 
 die Folge der Näherungsbrüche von $\alpha$. Man entwickle ein ganzes $x>1$  
 nach dem Schema (1)
 
-$$x=bq_i+x',\quad x'=b'q_{i_1}+x'',\ \dots,\quad x^{(k-1)}=b^{(k-1)}q_{i_{k-1}}.$$
+$$
+x=bq_i+x',\quad x'=b'q_{i_1}+x'',\ \ldots,\quad x^{(k-1)}=b^{(k-1)}q_{i_{k-1}}.
+$$
 
 Nun sei
 
-$$(I)\quad 0\ldots\varrho,\quad \varrho\leq1$$
+$$
+(I)\quad 0\ldots\varrho,\quad \varrho\leq1
+$$
 
-ein festes Intervall, zu dem 0 und $\varrho$ mitgerechnet werden.
+ein festes Intervall, zu dem $0$ und $\varrho$ mitgerechnet werden.
 
 Wir nehmen zunächst an, daß $[q_i\varrho]\geq1$, $[q_i(1-\varrho)]\geq1$ ist. Es ist
 
-$$\alpha=\frac{p_i}{q_i}+\frac{\vartheta_i}{q_iq_{i+1}},\quad R(n\alpha)=R\left(\frac{np_i}{q_i}+\frac{n\vartheta_i}{q_iq_{i+1}}\right).$$
+$$
+\alpha=\frac{p_i}{q_i}+\frac{\vartheta_i}{q_iq_{i+1}},\quad R(n\alpha)=R\left(\frac{np_i}{q_i}+\frac{n\vartheta_i}{q_iq_{i+1}}\right).
+$$
 
 Für $0<n<q_{i+1}$ liegt nun $R(n\alpha)$ für positive $\vartheta_i$ sicher dann in $I$, wenn  
 $R\left(\frac{np_i}{q_i}\right)<\varrho-\frac{1}{q_i}$ ist und jedenfalls nur dann, wenn $R\left(\frac{np_i}{q_i}\right)<\varrho$ ist.
 
 Für $0<n\leq bq_i$ kommt das erste wenigstens $b([q_i\varrho]-2)$ mal und das letzte  
 höchstens $b([q_i\varrho]+1)$mal vor. Für negative $\vartheta_i$ liegt $R(n\alpha)$ sicher in $I$,  
-wenn $R\left(\frac{np_i}{q_i}\right)\neq0$ und in $I$ liegt, und jedenfalls nur dann, wenn  
+wenn $R\left(\frac{np_i}{q_i}\right)\ne0$ und in $I$ liegt, und jedenfalls nur dann, wenn  
 $R\left(\frac{np_i}{q_i}\right)<\varrho+\frac{1}{q_i}$, also wenigstens $b[q_i\varrho]$mal und höchstens $b([q_i\varrho]+2)$mal.
 
 Daher liegen für $0<n\leq bq_i$ im ganzen $bq_i\varrho+\Theta$ Reste $R(n\alpha)$ in $I$,  
@@ -883,16 +967,18 @@ wo $|\Theta|\leq3b$ ist.
 Wir betrachten nun $R(n'\alpha)$ für $bq_i<n'\leq bq_i+x'$. Läuft $n$ von 1  
 bis $x'$, so gilt
 
-$$R((bq_i+n)\alpha)=R\left(n\alpha+\frac{bq_ip_i}{q_i}+\frac{bq_i\vartheta_i}{q_iq_{i+1}}\right)=R\left(n\alpha+\frac{bq_i\vartheta_i}{q_iq_{i+1}}\right).$$
+$$
+R((bq_i+n)\alpha)=R\left(n\alpha+\frac{bq_ip_i}{q_i}+\frac{bq_i\vartheta_i}{q_iq_{i+1}}\right)=R\left(n\alpha+\frac{bq_i\vartheta_i}{q_iq_{i+1}}\right).
+$$
 
 Dies liegt nun im allgemeinen zugleich mit $R(n\alpha)$ in $I$. Eine Ausnahme  
 könnte nur eintreten, wenn
 
 1. $\vartheta_i>0$ ist, und ein Wert von $R(n\alpha)$ in $I$ in der Nähe von $\varrho$ liegt, näher als $\frac{b\vartheta_i}{q_i+1}$, also jedenfalls näher als $\frac{1}{q_i}$,
 
-2. $\vartheta_i>0$ ist, und ein Wert von $R(n\alpha)$ in der Nähe von $1$ liegt, näher als $\frac{b\vartheta_i}{q_i+1}$,
+2. $\vartheta_i>0$ ist, und ein Wert von $R(n\alpha)$ in der Nähe von 1 liegt, näher als $\frac{b\vartheta_i}{q_i+1}$,
 
-3. $\vartheta_i<0$ ist, und ein Wert von $R(n\alpha)$ in der Nähe von $0$ liegt, näher als $\frac{b|\vartheta_i|}{q_i+1}$,
+3. $\vartheta_i<0$ ist, und ein Wert von $R(n\alpha)$ in der Nähe von 0 liegt, näher als $\frac{b|\vartheta_i|}{q_i+1}$,
 
 4. $\vartheta_i<0$ ist, und ein Wert von $R(n\alpha)$ außerhalb $I$ in der Nähe von $\varrho$ liegt, näher als $\frac{b|\vartheta_i|}{q_i+1}$.
 
@@ -901,7 +987,7 @@ Jede von diesen Möglichkeiten kann aber höchstens zweimal eintreten. Denn lieg
 Bezeichnen wir also die Anzahl der Reste $R(n\alpha)$ für $0<n\leq x$, die innerhalb $I$ liegen, durch $N(x)$, so folgt
 
 $$
-N(x)=bq_i\varrho+\Theta_1+N(x').\quad (|\Theta_1|<3b+2\leq5b)
+N(x)=bq_i\varrho+\Theta_1+N(x').\qquad (|\Theta_1|<3b+2\leq5b)
 $$
 
 Ist aber $[q_i\varrho]<1$, so können innerhalb $I$ höchstens $2b+2$ Reste $R(n\alpha)$ ($n\leq x$) liegen. Denn liegt für $n'$ und $n''$ ($n''>n'$) $R(n\alpha)$ in demselben Intervall von der Länge $<\frac{1}{q_i}$, so ist der absolut kleinste Rest von
@@ -929,23 +1015,20 @@ $$
 Ist endlich $[q_i(1-\varrho)]<1$, so liegen fast alle $R(n\alpha)$ ($n\leq x$) innerhalb $I$, höchstens bis auf $2b+2$, und ebenso liegen alle $R(n\alpha)$ ($n\leq x'$) innerhalb $I$, höchstens bis auf 2. Daher gilt
 
 $$
-N(x)=x-\Theta_2,\quad |\Theta_2|\leq 2b+2,\quad N(x')=x'-\Theta_3,\quad |\Theta_3|\leq 2,
-$$
-
-$$
 \begin{aligned}
+N(x)&=x-\Theta_2,\quad |\Theta_2|\leq 2b+2,\quad N(x')=x'-\Theta_3,\quad |\Theta_3|\leq 2,\\
 N(x)&=bq_i+N(x')-\Theta_2+\Theta_3=bq_i\varrho+N(x')+bq_i(1-\varrho)-\Theta_2+\Theta_3=\\
 &=N(x)=bq_i\varrho+N(x')+\Theta_1,\qquad |\Theta_1|\leq 5b
 \end{aligned}
 $$
 
-womit diese Formel in allen Fällen bewiesen ist. Nummer folgt
+womit diese Formel in allen Fällen bewiesen ist. Nunmehr folgt
 
 $$
 N(x)=\sum_{e=0}^{e=k-1}b^{(e)}q_i\varrho+\Theta_4\sum_{e=0}^{e=k-1}b^{(e)}=x\varrho+\Theta_4\sum_{e=0}^{e=k-1}b^{(e)}.\qquad |\Theta_4|\leq 5
 $$
 
-Wollen wir nun allgemeiner die Anzahl der $R(n\alpha)$ berechnen, die in einem Intervall $\varrho_1\ldots\varrho_2$ ($0\leq\varrho_1<\varrho_2\leq 1$) von der Länge $\varrho$ liegen, so ist sie offenbar gleich der Differenz der Anzahlen $N(x)$, die sich auf die Intervalle $0\ldots\varrho_1$, $0\ldots\varrho_2$ beziehen, mit einem Fehler, der absolut höchstens gleich 2 ist. Bezeichnen wir diese Anzahl wieder durch $N(x)$, so gilt
+Wollen wir nun allgemeiner die Anzahl der $R(n\alpha)$ berechnen, die in einem Intervall $\varrho_1\ldots\varrho_2$ ($0\leq\varrho_1<\varrho_2\leq1$) von der Länge $\varrho$ liegen, so ist sie offenbar gleich der Differenz der Anzahlen $N(x)$, die sich auf die Intervalle $0\ldots\varrho_1$, $0\ldots\varrho_2$ beziehen, mit einem Fehler, der absolut höchstens gleich 2 ist. Bezeichnen wir diese Anzahl wieder durch $N(x)$, so gilt
 
 $$
 N(x)=x\varrho+\Theta_5\sum_{e=0}^{e=k-1}b^{(e)}.\qquad |\Theta_5|\leq 12
@@ -983,7 +1066,7 @@ $$
 N(x)=x\varrho+O\left(x^{1-\frac{1}{r}}\right).
 $$
 
-Für Irrationalitäten $\alpha$, die der ersten STÖRMERSCHEN Bedingung genügen:
+Für Irrationalitäten $\alpha$, die der ersten STÖRMERschen Bedingung genügen:
 
 $$
 q_{i+1}<e^{\lambda q_i},
@@ -995,7 +1078,7 @@ $$
 N(x)=x\varrho+O\left(\frac{x}{\log x}\right)
 $$
 
-und endlich für Irrationalitäten, die der zweiten STÖRMERSCHEN Bedingung genügen:
+und endlich für Irrationalitäten, die der zweiten STÖRMERschen Bedingung genügen:
 
 $$
 q_{i+1}<e^{\lambda q_i^2},
@@ -1012,45 +1095,46 @@ Und in allen diesen Abschätzungen ist $O$ gleichmäßig in bezug auf alle Inter
 Wir betrachten nun für eine reelle Irrationalität $\alpha$ die Summe:
 
 $$
-\sigma_x=\sum_{0}^{x}{}_{n} e^{2\pi i(\alpha n^2+\beta n)}
+\sigma_x=\sum_{n=0}^{x}e^{2\pi i(\alpha n^2+\beta n)}
 \qquad(\alpha,\beta\ \text{reell})
 $$
 
-und wenden auf sie die WEYLSCHE Umformung<sup>13)</sup> an.
+und wenden auf sie die WEYLsche Umformung$^{13)}$ an.
 
 Die Konjugierte von $\sigma_x$ ist
 
 $$
-\bar{\sigma}_x=\sum_{0}^{x}{}_{n} e^{-2\pi i(\alpha n^2+\beta n)}.
+\bar{\sigma}_x=\sum_{n=0}^{x}e^{-2\pi i(\alpha n^2+\beta n)}.
 $$
 
 Daher ist
 
 $$
-|\sigma_x|^2=\sum_{0}^{x}{}_{n,m} e^{2\pi i(\alpha m^2+\beta m-\alpha n^2-\beta n)}=\sum_\nu\sum_n e^{2\pi i\nu(2\alpha n+\alpha\nu+\beta)}.
+|\sigma_x|^2=\sum_{n,m=0}^{x}e^{2\pi i(\alpha m^2+\beta m-\alpha n^2-\beta n)}
+=\sum_\nu\sum_n e^{2\pi i\nu(2\alpha n+\alpha\nu+\beta)}.
 $$
 
-Hier ist $m=n+\nu$ gesetzt, so daß, wenn über $\nu$ und $n$ summiert wird, die Bedingungen $0\leq n\leq x$, $0\leq n+\nu\leq x$ Summationsintervalle für $n$ und $\nu$ definieren. Hier nimmt also $\nu$ alle ganzen Werte von $-x$ bis $+x$ an, und für ein festes $\nu$ nimmt $n$ alle Werte zwischen 0 und $n-|\nu|$ oder zwischen $|\nu|$ und $n$, je nachdem $\nu\geq0$ oder $\leq0$ ist. Wir erhalten daher für $|\sigma_x|^2$
+Hier ist $m=n+\nu$ gesetzt, so daß, wenn über $\nu$ und $n$ summiert wird, die Bedingungen $0\leq n\leq x$, $0\leq n+\nu\leq x$ Summationsintervalle für $n$ und $\nu$ definieren. Hier nimmt also $\nu$ alle ganzen Werte von $-x$ bis $+x$ an, und für ein festes $\nu$ nimmt $n$ alle Werte zwischen $0$ und $n-|\nu|$ oder zwischen $|\nu|$ und $n$, je nachdem $\nu\geq0$ oder $\leq0$ ist. Wir erhalten daher für $|\sigma_x|^2$
 
 $$
 |\sigma_x|^2\leq\sum_\nu |S_\nu|,\qquad S_\nu=\sum_n e^{2\pi i\nu 2\alpha n},
 $$
 
 wo $n$ in der Summe $S_\nu$ das durch $\nu$ festgelegte Summationsintervall durchläuft. Wir schätzen nun die Summen $S_\nu$ verschieden ab, je nach-
-dem $2\nu\alpha$ modulo 1 zwischen den Grenzen $-\varepsilon\dots+\varepsilon$ liegt oder nicht. Dabei ist $\varepsilon$ eine beliebige positive Zahl $<\frac{1}{2}$, die wir später von $x$
+dem $2\nu\alpha$ modulo 1 zwischen den Grenzen $-\varepsilon\ldots+\varepsilon$ liegt oder nicht. Dabei ist $\varepsilon$ eine beliebige positive Zahl $<\frac{1}{2}$, die wir später von $x$
 
-<sup>13)</sup> Vgl. WEYL a. a. O.
+$^{13)}$ Vgl. WEYL a. a. O.
 
 abhängig machen werden. Ist $2\nu\alpha$ modulo 1 nicht zwischen den Grenzen $-\varepsilon\ldots+\varepsilon$ enthalten, so summieren wir $S_\nu$ als eine geometrische Reihe und erhalten
 
 $$
-|S_\nu| < \frac{1}{\sin \pi\varepsilon}.
+|S_\nu|<\frac{1}{\sin\pi\varepsilon}.
 $$
 
 Liegt aber $2\nu\alpha$ modulo 1 zwischen den Grenzen $-\varepsilon\ldots+\varepsilon$, so ist $S_\nu$ jedenfalls absolut kleiner als $x+1$. So erhalten wir schließlich, wenn wir durch $N_\varepsilon(x)$ die Anzahl der $\nu$ bezeichnen, für die $2\nu\alpha$ modulo 1 zwischen den Grenzen $-\varepsilon\ldots+\varepsilon$ liegt,
 
 $$
-|\sigma_x|^2 \leq \frac{(2x+1-N_\varepsilon(x))}{\sin \pi\varepsilon}+N_\varepsilon(x)(x+1).
+|\sigma_x|^2\leq\frac{(2x+1-N_\varepsilon(x))}{\sin\pi\varepsilon}+N_\varepsilon(x)(x+1).
 $$
 
 Wir setzen nun $\varepsilon=\frac{1}{\sqrt{x}}$. Dann erhalten wir, wegen
@@ -1069,18 +1153,17 @@ $$
 N_\varepsilon(x)=4\sqrt{x}+O\left(\sum_{0}^{k-1}b^{(\varepsilon)}\right)+O\left(\sum_{0}^{\bar{k}-1}\bar{b}^{(\varepsilon)}\right),
 $$
 
-denn es sind erstens zwei Intervalle von der Länge $\frac{1}{\sqrt{x}}$ zu berücksichtigen,
-
-zweitens handelt es sich um die Reste von $\nu 2\alpha$ und von $\nu(-2\alpha)$ für nicht negative $\nu$. Dementsprechend beziehen sich die Zahlen $\bar{k}$, $\bar{b}^{(\varepsilon)}$ auf die Näherungsbrüche von $-2\alpha$. Es ist aber sofort einzusehen, daß wenn für die Nenner $q_i$ der Näherungsbrüche einer reellen Irrationalität $\alpha$ die Relation gilt
+denn es sind erstens zwei Intervalle von der Länge $\frac{1}{\sqrt{x}}$ zu berücksichtigen, zweitens handelt es sich um die Reste von $\nu 2\alpha$ und von $\nu(-2\alpha)$ für nicht negative $\nu$. Dementsprechend beziehen sich die Zahlen $\bar{k}$, $\bar{b}^{(\varepsilon)}$ auf die Näherungsbrüche von $-2\alpha$. Es ist aber sofort einzusehen, daß wenn für die Nenner $q_i$ der Näherungsbrüche einer reellen Irrationalität $\alpha$ die Relation gilt
 
 $$
 q_{i+1}<\varphi(q_i),
 $$
 
-wo die nicht abnehmende Funktion $\varphi(y)>2y$ ($y\geq1$) ist, eine ähnliche Relation $\bar{q}_{i+1}<2\varphi(\bar{q}_i)$ auch für die Nenner der Näherungsbrüche $\frac{-\bar{p}_i}{\bar{q}_i}$ von $-\alpha$ gilt. Denn wäre $\bar{q}_{i+1}>2\varphi(\bar{q}_i)>2\bar{q}_i$, so würde
+wo die nicht abnehmende Funktion $\varphi(y)>2y$ ($y\geq1$) ist, eine ähnliche Relation $\bar{q}_{i+1}<2\varphi(\bar{q}_i)$ auch für die Nenner der Näherungsbrüche $\frac{\bar{p}_i}{\bar{q}_i}$ von $-\alpha$ gilt. Denn wäre $\bar{q}_{i+1}>2\varphi(\bar{q}_i)>2\bar{q}_i$, so würde
 
 $$
-\left|-\alpha+\frac{\bar{p}_i}{\bar{q}_i}\right|<\frac{1}{\bar{q}_i\bar{q}_{i+1}}<\frac{1}{2\bar{q}_i\varphi(\bar{q}_i)},\qquad \left|\alpha-\frac{\bar{p}_i}{\bar{q}_i}\right|<\frac{1}{2\bar{q}_i\varphi(\bar{q}_i)}<\frac{1}{2\bar{q}_i^2}$$
+\left|-\alpha+\frac{\bar{p}_i}{\bar{q}_i}\right|<\frac{1}{\bar{q}_i\bar{q}_{i+1}}<\frac{1}{2\bar{q}_i\varphi(\bar{q}_i)},\qquad\left|\alpha-\frac{\bar{p}_i}{\bar{q}_i}\right|<\frac{1}{2\bar{q}_i\varphi(\bar{q}_i)}<\frac{1}{2\bar{q}_i^2}
+$$
 
 sein, $\frac{\bar{p}_i}{\bar{q}_i}$ würde dann ein Näherungsbruch $\frac{p_i}{q_i}$ von $\alpha$ sein, dann gilt aber
 
@@ -1096,9 +1179,14 @@ $$
 |\sigma_x|^2 = O\left(x^{\frac{3}{2}}\right), \quad \sigma_x = O\left(x^{\frac{3}{4}}\right).
 $$
 
-Diese Abschätzung gilt nun stets, wenn $\alpha$ beschränkte Kettenbruchnenner hat, oder allgemeiner, wenn $q_{i+1}=O(q_i^2)$. Dies findet man insbesondere nach den Sätzen von Herrn SIEGEL für alle reellen algebraischen Zahlen vom 2. und 3. Grade.
+Diese Abschätzung gilt nun stets, wenn $\alpha$ beschränkte Kettenbruch-
+nenner hat, oder allgemeiner, wenn $q_{i+1}=O(q_i^2)$. Dies findet man
+insbesondere nach den Sätzen von Herrn SIEGEL für alle reellen algebra-
+ischen Zahlen vom 2. und 3. Grade.
 
-Kann man aber $\sum b^{(e)}$ und $\sum \bar{b}^{(e)}$ nicht durch $O(\sqrt{x})$ abschätzen, so erhalten wir schwächere Abschätzungen für $\sigma_x$. Ist allgemein $q_{i+1}=O(q_i^r)$, $r>2$, so ist, wie wir gesehen haben,
+Kann man aber $\sum b^{(e)}$ und $\sum \bar{b}^{(e)}$ nicht durch $O(\sqrt{x})$ abschätzen,
+so erhalten wir schwächere Abschätzungen für $\sigma_x$. Ist allgemein $q_{i+1}=$
+$O(q_i^r)$, $r>2$, so ist, wie wir gesehen haben,
 
 $$
 \sum_{0}^{k-1} b^{(e)} = O\left(x^{1-\frac{1}{r}}\right), \quad \sum_{0}^{\bar{k}-1} \bar{b}^{(e)} = O\left(x^{1-\frac{1}{r}}\right).
@@ -1124,4 +1212,4 @@ $$
 
 Hamburg, Juli 1921.
 
-**Mathematisches Seminar der Universität.**
+Mathematisches Seminar der Universität.

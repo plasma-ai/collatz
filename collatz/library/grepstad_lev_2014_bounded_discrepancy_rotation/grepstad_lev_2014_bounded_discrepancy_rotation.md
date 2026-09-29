@@ -63,7 +63,7 @@ In the first of our main results in this paper we exhibit a new class of bounded
 By a parallelepiped spanned by vectors $v_1,\ldots,v_d$ we mean a set of the form
 
 $$
-P=\left\{\sum_{k=1}^{d}t_kv_k:0\leqslant t_k<1\right\},
+P=\left\{\sum_{k=1}^{d}t_kv_k: 0\leqslant t_k<1\right\},
 $$
 
 where $v_1,\ldots,v_d$ are linearly independent vectors in $\mathbb{R}^{d}$.
@@ -78,7 +78,9 @@ Recall that a zonotope is a convex polytope which can be represented as the Mink
 
 It is known that the measure $\gamma$ of any bounded remainder set $S$ must be of the form
 
-$$\gamma=n_{0}+n_{1}\alpha_{1}+\cdots+n_{d}\alpha_{d}, \tag{1.4}$$
+$$
+\gamma=n_{0}+n_{1}\alpha_{1}+\cdots+n_{d}\alpha_{d}, \tag{1.4}
+$$
 
 where $n_{0},\ldots,n_{d}$ are integers. This is a generalization of Kesten’s theorem, see Proposition 2.4 in §2. Conversely, any positive number $\gamma$ of the form (1.4) may be realized as the measure of some bounded remainder set [14]. It is a useful fact, as we will see below, that such a set may be chosen to be a parallelepiped of the form in Theorem 1.
 
@@ -88,17 +90,17 @@ We also show that if, moreover, $\gamma\leqslant 1$, then $P$ may be chosen to b
 
 ### 1.3.
 
-Two measurable sets $S$ and $S^{\prime}$ in $\mathbb{R}^{d}$ are said to be *equidecomposable*, or *scissors congruent*, if the set $S$ can be partitioned into finitely many measurable subsets that can be reassembled by rigid motions to form, up to measure zero, a partition of $S^{\prime}$. If $S$ and $S^{\prime}$ belong to a restricted class of sets, e.g. they are Riemann measurable sets, or they are polytopes, then we shall require the pieces of the partition to belong to the same class.
+Two measurable sets $S$ and $S'$ in $\mathbb{R}^{d}$ are said to be *equidecomposable*, or *scissors congruent*, if the set $S$ can be partitioned into finitely many measurable subsets that can be reassembled by rigid motions to form, up to measure zero, a partition of $S'$. If $S$ and $S'$ belong to a restricted class of sets, e.g. they are Riemann measurable sets, or they are polytopes, then we shall require the pieces of the partition to belong to the same class.
 
 Equidecomposability of polytopes has received much attention, as it goes back to Hilbert’s third problem – the question of whether two polyhedra of equal volume are necessarily equidecomposable (by polyhedral pieces). In two dimensions any two polygons of equal area are equidecomposable, but in three dimensions it was shown by Dehn that such a result is no longer true (see [2] for a detailed exposition of the subject).
 
 It is also interesting to consider a restricted notion of equidecomposability, where the pieces of the partition are allowed to be reassembled only by motions belonging to some given subgroup $G$ of all rigid motions. In this context, the most well studied case is the equidecomposability with respect to the group of all translations of $\mathbb{R}^{d}$.
 
-It is not difficult to show that if two sets $S$ and $S^{\prime}$ are equidecomposable using only translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, and if $S$ is a bounded remainder set, then so is $S^{\prime}$ (see Proposition 4.1 in §4). Our second main result establishes a converse statement in the case when the two sets are Riemann measurable.
+It is not difficult to show that if two sets $S$ and $S'$ are equidecomposable using only translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, and if $S$ is a bounded remainder set, then so is $S'$ (see Proposition 4.1 in §4). Our second main result establishes a converse statement in the case when the two sets are Riemann measurable.
 
-**Theorem 2.** *Let $S$ and $S^{\prime}$ be two Riemann measurable bounded remainder sets of the same measure. Then $S$ and $S^{\prime}$ are equidecomposable (by Riemann measurable pieces) using translations by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ only.*
+**Theorem 2.** *Let $S$ and $S'$ be two Riemann measurable bounded remainder sets of the same measure. Then $S$ and $S'$ are equidecomposable (by Riemann measurable pieces) using translations by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ only.*
 
-In the case when $S,S^{\prime}$ are polytopes, our proof yields an equidecomposition using pieces which are polytopes as well.
+In the case when $S,S'$ are polytopes, our proof yields an equidecomposition using pieces which are polytopes as well.
 
 A combination of Theorems 1, 2 and Corollary 2 allows us to obtain a characterization of the Riemann measurable bounded remainder sets:
 
@@ -126,7 +128,7 @@ In two dimensions we obtain the following characterization of the convex polygon
 
 *(ii) If the midpoints of the edges $e$ and $e^{\prime}$ do not differ by a vector in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$, then the vectors $e,e^{\prime}$ themselves belong to $\mathbb{Z}\alpha+\mathbb{Z}^{2}$.*
 
-Notice that conditions (i) and (ii) are satisfied if the vertices of $S$ lie in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$. See also [1], where a similar characterization is given of the convex polygons $S$ for which the function $\chi_{S}$ is constant a.e. (in particular, such a polygon is a BRS).
+Notice that conditions (i) and (ii) are satisfied if the vertices of $S$ lie in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$. See also [1], where a similar characterization is given of the convex polygons $S$ for which the function $\chi_S$ is constant a.e. (in particular, such a polygon is a BRS).
 
 In higher dimensions we also get non-trivial conditions for a polytope $S$ to be a bounded remainder set. For example:
 
@@ -152,7 +154,9 @@ We consider a more general situation of an invertible linear map $T$ on $\mathbb
 
 **Theorem 5.** *Let $\alpha$ and $\beta$ be two irrational vectors in $\mathbb{R}^{d}$, and let $T$ be an invertible linear map on $\mathbb{R}^{d}$. In order for the image under $T$ of every Riemann measurable BRS with respect to $\alpha$ to be a BRS with respect to $\beta$, it is necessary and sufficient that*
 
-$$T(\mathbb{Z}\alpha+\mathbb{Z}^{d})\subset\mathbb{Z}\beta+\mathbb{Z}^{d}. \tag{1.5}$$
+$$
+T(\mathbb{Z}\alpha+\mathbb{Z}^{d})\subset\mathbb{Z}\beta+\mathbb{Z}^{d} \tag{1.5}
+$$
 
 In particular, using this for the identity map allows us to characterize the situation when every BRS with respect to $\alpha$ is also a BRS with respect to $\beta$:
 
@@ -160,12 +164,10 @@ In particular, using this for the identity map allows us to characterize the sit
 
 See §6, where we also give a parametrization of all the couples $(\beta,T)$ satisfying condition (1.5) for a given irrational vector $\alpha$ (Theorem 6.1), and prove a version of Theorem 5 for not necessarily Riemann measurable bounded remainder sets (Theorem 6.2).
 
-### 1.6.
-
-Another result is concerned with the notion of the *transfer function* of a bounded remainder set. It is well-known that a measurable set $S$ is a BRS if and only if there exists a bounded, measurable function $g$ on the torus $\mathbb{T}^{d}$ such that
+1.6. Another result is concerned with the notion of the *transfer function* of a bounded remainder set. It is well-known that a measurable set $S$ is a BRS if and only if there exists a bounded, measurable function $g$ on the torus $\mathbb{T}^{d}$ such that
 
 $$
-\chi_{S}(x)-\mes S=g(x)-g(x-\alpha)\quad\text{a.e.} \tag{1.6}
+\chi_S(x)-\mes S=g(x)-g(x-\alpha)\quad\text{a.e.} \tag{1.6}
 $$
 
 This equation is known as the *cohomological equation* for $S$ (sometimes this equation is considered with $g(x+\alpha)$ instead of $g(x-\alpha)$ on the right hand side, but it is easy to change from one convention to the other). The function $g$ is unique a.e. up to an additive constant, and is called the *transfer function* for $S$.
@@ -174,9 +176,7 @@ Our proof of Theorem 1 is based on the explicit construction of a bounded transf
 
 **Theorem 6.** *If $S\subset\mathbb{R}^{d}$ is a Riemann measurable bounded remainder set, then it has a Riemann integrable transfer function.*
 
-### 1.7.
-
-The rest of the paper is organized as follows. In §2 we survey the basic results on bounded remainder sets. In §3 we study parallelepipeds of bounded remainder, and in particular prove that any parallelepiped spanned by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ is a bounded remainder set. In §4 we characterize the Riemann measurable bounded remainder sets in terms of equidecomposability with respect to translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. In §5 we study bounded remainder polytopes using Hadwiger-type invariants. In §6 we describe linear maps on $\mathbb{R}^{d}$ which map bounded remainder sets with respect to $\alpha$ to bounded remainder sets with respect to another irrational vector $\beta$. In the last §7 we give additional remarks and mention some open problems.
+1.7. The rest of the paper is organized as follows. In §2 we survey the basic results on bounded remainder sets. In §3 we study parallelepipeds of bounded remainder, and in particular prove that any parallelepiped spanned by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ is a bounded remainder set. In §4 we characterize the Riemann measurable bounded remainder sets in terms of equidecomposability with respect to translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. In §5 we study bounded remainder polytopes using Hadwiger-type invariants. In §6 we describe linear maps on $\mathbb{R}^{d}$ which map bounded remainder sets with respect to $\alpha$ to bounded remainder sets with respect to another irrational vector $\beta$. In the last §7 we give additional remarks and mention some open problems.
 
 **Acknowledgement.** We are grateful to Lev Buhovski, Leonid Polterovich and Barak Weiss for their help in various respects related to this work.
 
@@ -187,36 +187,36 @@ The rest of the paper is organized as follows. In §2 we survey the basic result
 For a bounded, measurable set $S\subset\mathbb{R}^{d}$ we denote by
 
 $$
-\chi_{S}(x)=\sum_{k\in\mathbb{Z}^{d}}\mathds{1}_{S}(x+k)
+\chi_S(x)=\sum_{k\in\mathbb{Z}^{d}}\mathds{1}_S(x+k)
 $$
 
-the multiplicity function of the projection of $S$ on $\mathbb{T}^{d}$. Since $\chi_{S}$ is $\mathbb{Z}^{d}$-periodic, we shall consider it as a function on $\mathbb{T}^{d}$. We say that $S$ is a *simple set* if $\chi_{S}$ is $\{0,1\}$-valued.
+the multiplicity function of the projection of $S$ on $\mathbb{T}^{d}$. Since $\chi_S$ is $\mathbb{Z}^{d}$-periodic, we shall consider it as a function on $\mathbb{T}^{d}$. We say that $S$ is a *simple set* if $\chi_S$ is $\{0,1\}$-valued.
 
 We say that $S$ is a *bounded remainder set* (BRS) if there is a constant $C=C(S,\alpha)$ such that
 
 $$
-\left|\sum_{k=0}^{n-1}\chi_{S}(x+k\alpha)-n\mes S\right|\leqslant C\quad(n=1,2,3,\ldots)\quad\text{a.e. }x\in\mathbb{T}^{d}. \tag{2.1}
+\left|\sum_{k=0}^{n-1}\chi_S(x+k\alpha)-n\mes S\right|\leqslant C\quad(n=1,2,3,\ldots)\quad\text{a.e. }x\in\mathbb{T}^{d}. \tag{2.1}
 $$
 
-A measurable function $g$ on $\mathbb{T}^{d}$ will be called a *transfer function* for $S$ if
+A measurable function $g$ on $\mathbb{T}^d$ will be called a *transfer function* for $S$ if
 
 $$
 \chi_S(x)-\mes S=g(x)-g(x-\alpha) \quad \text{a.e.} \tag{2.2}
 $$
 
-We denote by $\widehat{f}(n)$, $n\in\mathbb{Z}^{d}$, the Fourier coefficients of a function $f$ on $\mathbb{T}^{d}$. It is easy to check that for a bounded set $S\subset\mathbb{R}^{d}$ we have
+We denote by $\hat f(n)$, $n\in\mathbb{Z}^d$, the Fourier coefficients of a function $f$ on $\mathbb{T}^d$. It is easy to check that for a bounded set $S\subset\mathbb{R}^d$ we have
 
 $$
-\widehat{\chi}_{S}(n)=\int_{S}e^{-2\pi i\langle n,x\rangle}\,dx, \tag{2.3}
+\widehat{\chi}_S(n)=\int_S e^{-2\pi i\langle n,x\rangle}\,dx, \tag{2.3}
 $$
 
 and that the cohomological equation (2.2) is equivalent to the condition
 
 $$
-\widehat{g}(n)=\frac{\widehat{\chi}_{S}(n)}{1-e^{-2\pi i\langle n,\alpha\rangle}},\quad n\in\mathbb{Z}^{d}\setminus\{0\}. \tag{2.4}
+\widehat{g}(n)=\frac{\widehat{\chi}_S(n)}{1-e^{-2\pi i\langle n,\alpha\rangle}},\quad n\in\mathbb{Z}^d\setminus\{0\}. \tag{2.4}
 $$
 
-A bounded set $S\subset\mathbb{R}^{d}$ is called *Riemann measurable* if its boundary has measure zero, or equivalently, if its indicator function $\mathds{1}_{S}$ is a Riemann integrable function.
+A bounded set $S\subset\mathbb{R}^d$ is called *Riemann measurable* if its boundary has measure zero, or equivalently, if its indicator function $\mathds{1}_{S}$ is a Riemann integrable function.
 
 **2.2. Basic facts on bounded remainder sets.** Here we survey the basic results on bounded remainder sets. These results are basically well-known, but in order to make the exposition complete and self-contained we have included short proofs of them.
 
@@ -238,23 +238,23 @@ $$
 S_n(x)=\sum_{k=0}^{n-1}f(x+k\alpha). \tag{2.6}
 $$
 
-It is given that $\sup_n|S_n(x)|<\infty$ for all $x$ in some set $E$ of positive measure in $\mathbb{T}^{d}$. Then there is a constant $M$ such that $\sup_n|S_n(x)|\leqslant M$ in some subset $E'\subset E$ of positive measure. Since
+It is given that $\sup_n|S_n(x)|<\infty$ for all $x$ in some set $E$ of positive measure in $\mathbb{T}^d$. Then there is a constant $M$ such that $\sup_n|S_n(x)|\leqslant M$ in some subset $E'\subset E$ of positive measure. Since
 
 $$
 |S_n(x+j\alpha)|=|S_{n+j}(x)-S_j(x)|\leqslant 2M \tag{2.7}
 $$
 
-for $x\in E'$, it follows that $|S_n|\leqslant 2M$ on the union $\bigcup_{j=1}^{\infty}(E'+j\alpha)$, a set of full measure in $\mathbb{T}^{d}$. Hence $S$ is a BRS. $\square$
+for $x\in E'$, it follows that $|S_n|\leqslant 2M$ on the union $\bigcup_{j=1}^{\infty}(E'+j\alpha)$, a set of full measure in $\mathbb{T}^d$. Hence $S$ is a BRS. $\square$
 
-*Proof of Proposition 2.2.* With the same notations, we are given that there is a point $x_0$ such that $M:=\sup_n|S_n(x_0)|<\infty$. By (2.7) we obtain $|S_n|\leqslant 2M$ on the set $\{x_0+j\alpha\}$, a dense subset of $\mathbb{T}^{d}$. Since $S$ is Riemann measurable, $S_n$ is continuous at almost every point. It follows that $|S_n|\leqslant 2M$ a.e., hence $S$ is a BRS. $\square$
+*Proof of Proposition 2.2.* With the same notations, we are given that there is a point $x_0$ such that $M:=\sup_n|S_n(x_0)|<\infty$. By (2.7) we obtain $|S_n|\leqslant 2M$ on the set $\{x_0+j\alpha\}$, a dense subset of $\mathbb{T}^d$. Since $S$ is Riemann measurable, $S_n$ is continuous at almost every point. It follows that $|S_n|\leqslant 2M$ a.e., hence $S$ is a BRS. $\square$
 
 We proceed with the equivalence of the bounded remainder property and the existence of a bounded transfer function.
 
-**Proposition 2.3.** For a bounded, measurable set $S\subset\mathbb R^d$, the following are equivalent:
+**Proposition 2.3.** *For a bounded, measurable set $S\subset\mathbb R^d$, the following are equivalent:*
 
-(i) $S$ is a bounded remainder set.
+(i) *$S$ is a bounded remainder set.*
 
-(ii) There exists a (real-valued) bounded, measurable function $g$ on $\mathbb T^d$ satisfying the cohomological equation (2.2).
+(ii) *There exists a (real-valued) bounded, measurable function $g$ on $\mathbb T^d$ satisfying the cohomological equation (2.2).*
 
 *Proof.* Let $f(x)=\chi_S(x)-\mes S$. The cohomological equation (2.2) is equivalent to
 
@@ -282,7 +282,7 @@ yields $h(x+\alpha)=h(x)-f(x)$ a.e., so we obtain the required condition (2.8). 
 
 The next result imposes an arithmetical restriction on the measure of a bounded remainder set $S$. In the case when $S$ is an interval on $\mathbb R$, this is Kesten’s theorem [20]. The proof given is based on an argument due to Furstenberg, Keynes and Shapiro [7] and Petersen [26] (see also [14]).
 
-**Proposition 2.4.** Let $S$ be a BRS. Then there exist integers $n_0,n_1,\ldots,n_d$ such that
+**Proposition 2.4.** *Let $S$ be a BRS. Then there exist integers $n_0,n_1,\ldots,n_d$ such that*
 
 $$
 \mes S=n_0+n_1\alpha_1+\cdots+n_d\alpha_d. \tag{2.9}
@@ -300,7 +300,7 @@ since $\chi_S(x)$ is integer-valued. This shows that $\tau(x)$ is an eigenfuncti
 
 We conclude this section with a simple, yet useful, relation between bounded remainder sets corresponding to different irrational vectors.
 
-**Proposition 2.5.** Let $\beta\in\mathbb Z\alpha+\mathbb Z^d$, $\beta\notin\mathbb Z^d$. If $S\subset\mathbb R^d$ is a BRS with respect to $\beta$, then it is also a BRS with respect to $\alpha$.
+**Proposition 2.5.** *Let $\beta\in\mathbb Z\alpha+\mathbb Z^d$, $\beta\notin\mathbb Z^d$. If $S\subset\mathbb R^d$ is a BRS with respect to $\beta$, then it is also a BRS with respect to $\alpha$.*
 
 *Proof.* Let $\beta=q\alpha+p$, where $0\ne q\in\mathbb Z$ and $p\in\mathbb Z^d$. Suppose that $q>0$ (the case $q<0$ is similar). Since $S$ is a BRS with respect to $\beta$, there is a bounded function $g$ such that
 
@@ -314,35 +314,33 @@ $$
 g(x)-g(x-\beta)=g(x)-g(x-q\alpha)=g'(x)-g'(x-\alpha),
 $$
 
-where $g'(x):=\sum_{k=0}^{q-1}g(x-k\alpha)$. Hence, we see that $g'$ is a bounded transfer function with respect to $\alpha$ for the set $S$, so $S$ is a BRS with respect to $\alpha$. $\square$
+where $g'(x):=\sum_{k=0}^{q-1}g(x-k\alpha)$. Hence, we see that $g'$ is a bounded transfer function with respect to $\alpha$ for the set $S$, so $S$ is a BRS with respect to $\alpha$. \hfill$\square$
 
-### 2.3. Hecke-Ostrowski and Szüsz-Liardet constructions of BRS
-
-Next we recall the constructions of bounded remainder sets due to Hecke [17], Ostrowski [24, 25], Szüsz [34] and Liardet [21]. Simple proofs, based on an explicit construction of the transfer function, are included. The proofs show that these results, initially formulated for simple sets, can be extended to sets in $\mathbb R^d$ which are not necessarily simple.
+**2.3. Hecke-Ostrowski and Szüsz-Liardet constructions of BRS.** Next we recall the constructions of bounded remainder sets due to Hecke [17], Ostrowski [24, 25], Szüsz [34] and Liardet [21]. Simple proofs, based on an explicit construction of the transfer function, are included. The proofs show that these results, initially formulated for simple sets, can be extended to sets in $\mathbb R^d$ which are not necessarily simple.
 
 The first result on bounded remainder sets is due to Hecke [17] and Ostrowski [24, 25], who identified the bounded remainder intervals in one dimension. The proof given below is well-known.
 
-**Theorem 2.6 (Hecke-Ostrowski).** Any interval $I\subset\mathbb R$ with length in $\mathbb Z\alpha+\mathbb Z$ is a BRS.
+**Theorem 2.6 (Hecke-Ostrowski).** *Any interval $I\subset\mathbb R$ with length in $\mathbb Z\alpha+\mathbb Z$ is a BRS.*
 
-*Proof.* As the bounded remainder property is independent of position, we may assume that $I=[0,\beta)$, where $\beta\in\mathbb Z\alpha+\mathbb Z$, $\beta\notin\mathbb Z$ (the case $\beta\in\mathbb Z$ is trivial). By Proposition 2.5 it is sufficient to show that $I$ is a BRS with respect to $\beta$. We will show that $g(x):=-\{x\}$ is a transfer function for $I$, where $\{x\}$ denotes the fractional part of a number $x$. Indeed, the function $g(x)-g(x-\beta)$ has a jump discontinuity of magnitude $+1$ at $x=0$ and of magnitude $-1$ at $x=\beta$, it is constant between these jumps, and has zero integral on $\mathbb T$. These properties determine it uniquely as $\chi_I(x)-\mes I$, and so the claim is proved. $\square$
+*Proof.* As the bounded remainder property is independent of position, we may assume that $I=[0,\beta)$, where $\beta\in\mathbb Z\alpha+\mathbb Z$, $\beta\notin\mathbb Z$ (the case $\beta\in\mathbb Z$ is trivial). By Proposition 2.5 it is sufficient to show that $I$ is a BRS with respect to $\beta$. We will show that $g(x):=-\{x\}$ is a transfer function for $I$, where $\{x\}$ denotes the fractional part of a number $x$. Indeed, the function $g(x)-g(x-\beta)$ has a jump discontinuity of magnitude $+1$ at $x=0$ and of magnitude $-1$ at $x=\beta$, it is constant between these jumps, and has zero integral on $\mathbb T$. These properties determine it uniquely as $\chi_I(x)-\mes I$, and so the claim is proved. \hfill$\square$
 
 Recall that by Kesten’s theorem, for an interval to be a BRS it is not only sufficient, but also necessary, that its length belongs to $\mathbb Z\alpha+\mathbb Z$ (Proposition 2.4).
 
 In two dimensions the first non-trivial examples of bounded remainder sets were given by Szüsz [34], who constructed a family of bounded remainder parallelograms.
 
-**Theorem 2.7 (Szüsz).** Let $v=(v_1,v_2)\in\mathbb Z\alpha+\mathbb Z^2$, $v\notin\mathbb Z^2$, and let $\sigma\in\mathbb Z v_1/v_2+\mathbb Z$. Then the parallelogram spanned by the vectors $(v_1,v_2)$ and $(\sigma,0)$ is a BRS.
+**Theorem 2.7 (Szüsz).** *Let $v=(v_1,v_2)\in\mathbb Z\alpha+\mathbb Z^2$, $v\notin\mathbb Z^2$, and let $\sigma\in\mathbb Z v_1/v_2+\mathbb Z$. Then the parallelogram spanned by the vectors $(v_1,v_2)$ and $(\sigma,0)$ is a BRS.*
 
 (to be more precise, in [34] this was proved in the special case when $0<v_1<v_2<1$ and $\sigma=v_1/v_2$, but this case is not essentially different from the more general one above.)
 
 This construction was extended to higher dimensions by Liardet [21, Theorem 4], who showed how one can obtain “cylindric” BRS in dimension $d$ from BRS in dimension $d-1$. Let us denote a point in $\mathbb R^d=\mathbb R^{d-1}\times\mathbb R$ as $(x,y)$ where $x\in\mathbb R^{d-1}$ and $y\in\mathbb R$.
 
-**Theorem 2.8 (Liardet).** Let $v=(v_1,\ldots,v_d)\in\mathbb Z\alpha+\mathbb Z^d$, $v\notin\mathbb Z^d$, and let $\Sigma\subset\mathbb R^{d-1}$ be a BRS with respect to the vector $(v_1/v_d,v_2/v_d,\ldots,v_{d-1}/v_d)$. Then the set
+**Theorem 2.8 (Liardet).** *Let $v=(v_1,\ldots,v_d)\in\mathbb Z\alpha+\mathbb Z^d$, $v\notin\mathbb Z^d$, and let $\Sigma\subset\mathbb R^{d-1}$ be a BRS with respect to the vector $(v_1/v_d,v_2/v_d,\ldots,v_{d-1}/v_d)$. Then the set*
 
 $$
 S=S(\Sigma,v)=\{(x,0)+tv:x\in\Sigma,\,0\le t<1\}, \tag{2.10}
 $$
 
-is a BRS (with respect to $\alpha$).
+*is a BRS (with respect to $\alpha$).*
 
 Starting with a Hecke-Ostrowski type interval, and applying Theorem 2.8 iteratively, one can construct non-trivial bounded remainder sets in any dimension. In two dimensions this yields the bounded remainder parallelograms given by Theorem 2.7.
 
@@ -356,22 +354,22 @@ $$
 \chi_S(x,y)-\mes S=g(x,y)-g(x-v_0,y-v_d)\quad\text{for a.e. }(x,y)\in\mathbb{T}^{d-1}\times\mathbb{T}. \tag{2.11}
 $$
 
-We use (2.4) to reformulate this equation in terms of the Fourier coefficients $\widehat{g}(m,n)$ and $\widehat{\chi_S}(m,n)$, where $(m,n)\in\mathbb{Z}^{d-1}\times\mathbb{Z}$. The latter are easy to calculate using (2.3) and (2.10). This yields that the cohomological equation (2.11) is equivalent to the condition
+We use (2.4) to reformulate this equation in terms of the Fourier coefficients $\widehat{g}(m,n)$ and $\widehat{\chi}_S(m,n)$, where $(m,n)\in\mathbb{Z}^{d-1}\times\mathbb{Z}$. The latter are easy to calculate using (2.3) and (2.10). This yields that the cohomological equation (2.11) is equivalent to the condition
 
 $$
-\widehat{g}(m,n)=\frac{\widehat{\chi_\Sigma}(m)}{2\pi i\left((m,v_0)/v_d+n\right)},\qquad (m,n)\ne(0,0). \tag{2.12}
+\widehat{g}(m,n)=\frac{\widehat{\chi}_{\Sigma}(m)}{2\pi i\left(\langle m,v_0\rangle/v_d+n\right)},\qquad (m,n)\ne(0,0). \tag{2.12}
 $$
 
 We know that $\Sigma$ is a BRS with respect to the vector $v_0/v_d$, so it admits a bounded transfer function $h:\mathbb{T}^{d-1}\to\mathbb{R}$ satisfying
 
 $$
-\widehat{h}(m)=\frac{\widehat{\chi_\Sigma}(m)}{1-e^{-2\pi i(m,v_0)/v_d}},\qquad m\ne 0. \tag{2.13}
+\widehat{h}(m)=\frac{\widehat{\chi}_{\Sigma}(m)}{1-e^{-2\pi i\langle m,v_0\rangle/v_d}},\qquad m\ne 0. \tag{2.13}
 $$
 
 Combining (2.12) and (2.13) we thus get that equation (2.11) is equivalent to
 
 $$
-\widehat{g}(m,n)=\widehat{h}(m)\cdot\frac{1-e^{-2\pi i(m,v_0)/v_d}}{2\pi i\left((m,v_0)/v_d+n\right)},\qquad m\ne 0, \tag{2.14}
+\widehat{g}(m,n)=\widehat{h}(m)\cdot\frac{1-e^{-2\pi i\langle m,v_0\rangle/v_d}}{2\pi i\left(\langle m,v_0\rangle/v_d+n\right)},\qquad m\ne 0, \tag{2.14}
 $$
 
 $$
@@ -384,12 +382,14 @@ $$
 g(x,y)=h\left(x-\frac{v_0}{v_d}\{y\}\right)-\mes\Sigma\cdot\{y\},
 $$
 
-where $\{y\}$ denotes the fractional part of $y$. Note that $g$ is $\mathbb{Z}^d$-periodic, so it may be considered as a function on $\mathbb{T}^d$. It is straightforward to check that the Fourier coefficients of this function $g$ satisfy (2.14) and (2.15). Hence $g$ is a bounded transfer function for $S$, so the set $S$ is a BRS with respect to $v$. $\square$
+where $\{y\}$ denotes the fractional part of $y$. Note that $g$ is $\mathbb{Z}^d$-periodic, so it may be considered as a function on $\mathbb{T}^d$. It is straightforward to check that the Fourier coefficients of this function $g$ satisfy (2.14) and (2.15). Hence $g$ is a bounded transfer function for $S$, so the set $S$ is a BRS with respect to $v$.
+
+$\square$
 
 **Remark.** Actually, in [21] a more general version of Theorem 2.8 was formulated, where the cylindric set $S$ does not necessarily have $\Sigma\times\{0\}$ as its basis. Namely, under the conditions of Theorem 2.8, the set $S$ of the form
 
 $$
-S=\left\{(x,0)+tv : x\in\Sigma,\ \varphi(x)\leqslant t<\varphi(x)+1\right\}
+S=\{(x,0)+tv:x\in\Sigma,\ \varphi(x)\leqslant t<\varphi(x)+1\}
 $$
 
 is a BRS, where $\varphi:\Sigma\to\mathbb{R}$ is any bounded, measurable function. This is deduced from the special case above by an argument similar to Proposition 4.1 in §4 (see [21, p. 277]).
@@ -401,23 +401,23 @@ This section is devoted mainly to the proof of Theorem 1, which states that any 
 The proof of Theorem 1 is based on the explicit construction of a bounded transfer function $g$ satisfying the cohomological equation
 
 $$
-\chi_{P}(x)-\mes P=g(x)-g(x-\alpha)\quad\text{a.e.} \tag{3.1}
+\chi_P(x)-\mes P=g(x)-g(x-\alpha)\quad\text{a.e.} \tag{3.1}
 $$
 
 Moreover, we show that $g$ is Riemann integrable, a fact that will be needed later on for the proof of Theorem 6. We thus reformulate the result as follows.
 
-**Theorem 3.1.** *Let $P$ be a parallelepiped in $\mathbb{R}^{d}$ spanned by vectors $v_{1},\ldots,v_{d}$ belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. Then $P$ is a bounded remainder set, and moreover, $P$ admits a Riemann integrable transfer function.*
+**Theorem 3.1.** *Let $P$ be a parallelepiped in $\mathbb{R}^{d}$ spanned by vectors $v_1,\ldots,v_d$ belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. Then $P$ is a bounded remainder set, and moreover, $P$ admits a Riemann integrable transfer function.*
 
 Below we will assume $d\geqslant 2$. The parallelepiped $P$ is thus given by
 
 $$
-P=P(v_{1},\ldots,v_{d})=\left\{\sum_{k=1}^{d}t_{k}v_{k}\,:\,0\leqslant t_{k}<1\right\},
+P=P(v_1,\ldots,v_d)=\left\{\sum_{k=1}^{d}t_kv_k\,:\,0\leqslant t_k<1\right\},
 $$
 
-where $v_{1},\ldots,v_{d}$ are linearly independent vectors of the form
+where $v_1,\ldots,v_d$ are linearly independent vectors of the form
 
 $$
-v_{k}=q_{k}\alpha+p_{k},\quad q_{k}\in\mathbb{Z},\;p_{k}\in\mathbb{Z}^{d}. \tag{3.2}
+v_k=q_k\alpha+p_k,\quad q_k\in\mathbb{Z},\;p_k\in\mathbb{Z}^{d}. \tag{3.2}
 $$
 
 ### 3.1. Fourier series of the transfer function.
@@ -425,19 +425,19 @@ $$
 Recall that by (2.4) the cohomological equation (3.1) is equivalent to the condition
 
 $$
-\widehat{g}(\lambda)=\frac{\widehat{\chi}_{P}(\lambda)}{1-e^{-2\pi i\langle\alpha,\lambda\rangle}},\quad\lambda\in\mathbb{Z}^{d}\setminus\{0\}.
+\widehat{g}(\lambda)=\frac{\widehat{\chi}_{P}(\lambda)}{1-e^{-2\pi i\langle\alpha,\lambda\rangle}},\quad \lambda\in\mathbb{Z}^{d}\setminus\{0\}.
 $$
 
 The Fourier coefficients $\widehat{\chi}_{P}(\lambda)$ are easy to calculate; using (2.3) we have
 
 $$
-\widehat{\chi}_{P}(\lambda)=\int_{P}e^{-2\pi i\langle\lambda,x\rangle}dx=D\prod_{k=1}^{d}\widehat{\mathds{1}}_{I}\left(\langle v_{k},\lambda\rangle\right),
+\widehat{\chi}_{P}(\lambda)=\int_P e^{-2\pi i\langle\lambda,x\rangle}\,dx=D\prod_{k=1}^{d}\widehat{\mathds{1}}_{I}\left(\langle v_k,\lambda\rangle\right),
 $$
 
-where $D:=|\det(v_{1},\ldots,v_{d})|=\mes P$, and
+where $D:=|\det(v_1,\ldots,v_d)|=\mes P$, and
 
 $$
-\widehat{\mathds{1}}_{I}(\xi)=\frac{1-e^{-2\pi i\xi}}{2\pi i\xi}\quad(\xi\in\mathbb{R})
+\widehat{\mathds{1}}_{I}(\xi)=\frac{1-e^{-2\pi i\xi}}{2\pi i\xi}\qquad(\xi\in\mathbb{R})
 $$
 
 is the Fourier transform of the indicator function of the interval $I=[0,1)$. Our goal is thus to show that there is a Riemann integrable (and, in particular, bounded) function $g$ with Fourier series
@@ -449,14 +449,12 @@ $$
 where the coefficients $\{c(\lambda)\}$ are given by
 
 $$
-c(\lambda)=\frac{D}{1-e^{-2\pi i\langle\alpha,\lambda\rangle}}\cdot\prod_{k=1}^{d}\widehat{\mathds{1}}_{I}\left(\langle v_{k},\lambda\rangle\right),\quad\lambda\in\mathbb{Z}^{d}\setminus\{0\}, \tag{3.4}
+c(\lambda)=\frac{D}{1-e^{-2\pi i\langle\alpha,\lambda\rangle}}\cdot\prod_{k=1}^{d}\widehat{\mathds{1}}_{I}\left(\langle v_k,\lambda\rangle\right),\quad \lambda\in\mathbb{Z}^{d}\setminus\{0\}. \tag{3.4}
 $$
 
 and where $c(0)$ may be any real number.
 
-### 3.2. Directional derivatives.
-
-For a vector $h=(h_1,h_2,\ldots,h_d)\in\mathbb{R}^d$, we denote by $\partial/\partial h$ the differentiation operation with respect to $h$. Thus
+**3.2. Directional derivatives.** For a vector $h=(h_1,h_2,\ldots,h_d)\in\mathbb{R}^d$, we denote by $\partial/\partial h$ the differentiation operation with respect to $h$. Thus
 
 $$
 \frac{\partial}{\partial h}=h_1\frac{\partial}{\partial x_1}+h_2\frac{\partial}{\partial x_2}+\cdots+h_d\frac{\partial}{\partial x_d}.
@@ -492,7 +490,7 @@ $$
 It thus follows from (3.6) that if $h=v_r$, then (3.5) is the Fourier series of the measure
 
 $$
-D\cdot\Big(\prod_{k\neq r}\theta_k-dx\Big)*\sum_{j=0}^{q_r-1}\delta_{j\alpha} \tag{3.7}
+D\cdot\Big(\prod_{k\neq r}\theta_k-dx\Big)*\sum_{j=0}^{q_r-1}\delta_{j\alpha}. \tag{3.7}
 $$
 
 where by $\prod_{k\neq r}\theta_k$ we mean the convolution of the measures $\theta_k$ $(k\neq r)$, and $dx$ is the Lebesgue measure on $\mathbb{T}^d$ (the measure $dx$ enters into the formula (3.7) due to the vanishing of the central Fourier coefficient in (3.5)).
@@ -500,7 +498,7 @@ where by $\prod_{k\neq r}\theta_k$ we mean the convolution of the measures $\the
 To describe the measure (3.7) more explicitly, let $\Pi_{rj}$ denote the $(d-1)$-dimensional parallelepiped spanned by the vectors $\{v_k\}_{k\neq r}$ and based at the point $j\alpha$ on $\mathbb{T}^d$, that is
 
 $$
-\Pi_{rj}=\Big\{j\alpha+\sum_{k\neq r}t_kv_k:0\leqslant t_k<1\Big\}, \tag{3.8}
+\Pi_{rj}=\left\{j\alpha+\sum_{k\neq r}t_kv_k:0\leqslant t_k<1\right\}. \tag{3.8}
 $$
 
 and let $\sigma_{rj}$ denote the $(d-1)$-dimensional volume measure on $\Pi_{rj}$. Then the measure (3.7) is seen to be equal to
@@ -511,12 +509,12 @@ $$
 
 where $D_r$ denotes the common $(d-1)$-dimensional volume of the parallelepipeds $\Pi_{rj}$ corresponding to a fixed $r$. Observe that the first term consists of the singular part of the measure, while the second term is the absolutely continuous part.
 
-In a similar way, one can identify $(3.5)$ with $h=v_r$ as the Fourier series of a measure also in the cases when $q_r<0$ and $q_r=0$. This yields the following
+In a similar way, one can identify (3.5) with $h=v_r$ as the Fourier series of a measure also in the cases when $q_r<0$ and $q_r=0$. This yields the following
 
 **Lemma 3.2.** *For each $1\leqslant r\leqslant d$, the series*
 
 $$
-\sum_{\lambda\in\mathbb{Z}^{d}}2\pi i\langle v_r,\lambda\rangle c(\lambda)e^{2\pi i\langle\lambda,x\rangle}
+\sum_{\lambda\in\mathbb{Z}^d}2\pi i\langle v_r,\lambda\rangle c(\lambda)e^{2\pi i\langle\lambda,x\rangle}
 $$
 
 *is the Fourier series of the measure*
@@ -529,31 +527,31 @@ $$
 \end{aligned}
 $$
 
-*on the torus $\mathbb{T}^{d}$.*
+*on the torus $\mathbb{T}^d$.*
 
 **3.3. Gradient of the transfer function.** With the help of Lemma 3.2, we can also identify the vector-valued series
 
 $$
-\sum_{\lambda\in\mathbb{Z}^{d}}2\pi i\lambda c(\lambda)e^{2\pi i\langle\lambda,x\rangle}, \tag{3.9}
+\sum_{\lambda\in\mathbb{Z}^d}2\pi i\lambda c(\lambda)e^{2\pi i\langle\lambda,x\rangle}, \tag{3.9}
 $$
 
-obtained by applying the gradient operator $\left(\frac{\partial}{\partial x_{1}},\frac{\partial}{\partial x_{2}},\cdots,\frac{\partial}{\partial x_{d}}\right)$ term-by-term to the formal series (3.3). Observe that
+obtained by applying the gradient operator $\left(\frac{\partial}{\partial x_1},\frac{\partial}{\partial x_2},\cdots,\frac{\partial}{\partial x_d}\right)$ term-by-term to the formal series (3.3). Observe that
 
 $$
-\lambda=\sum_{r=1}^{d}\langle v_r,\lambda\rangle v_r^{*} \tag{3.10}
+\lambda=\sum_{r=1}^{d}\langle v_r,\lambda\rangle v_r^* \tag{3.10}
 $$
 
-where $v_1^{*},\dots,v_d^{*}$ is the system of vectors biorthogonal to $v_1,\dots,v_d$ satisfying
+where $v_1^*,\ldots,v_d^*$ is the system of vectors biorthogonal to $v_1,\ldots,v_d$ satisfying
 
 $$
-\langle v_k,v_r^{*}\rangle=\begin{cases}1,&k=r\\
-0,&k\neq r.\end{cases}
+\langle v_k,v_r^*\rangle=\begin{cases}1,&k=r\\
+0,&k\ne r.\end{cases}
 $$
 
 Using (3.10) and Lemma 3.2 we get that (3.9) is the Fourier series of the vector-valued measure
 
 $$
-\sum_{r=1}^{d}\left(\pm\frac{D}{D_r}v_r^{*}\sum_j\sigma_{rj}\right)-D\left(\sum_{r=1}^{d}q_rv_r^{*}\right)dx, \tag{3.11}
+\sum_{r=1}^{d}\left(\pm\frac{D}{D_r}v_r^*\sum_j\sigma_{rj}\right)-D\left(\sum_{r=1}^{d}q_rv_r^*\right)dx, \tag{3.11}
 $$
 
 where the sign $\pm$ is equal to the sign of $q_r$, and the summation with respect to $j$ is taken for $0\leqslant j<q_r$ if $q_r>0$, for $q_r\leqslant j<0$ if $q_r<0$, and understood to be zero if $q_r=0$.
@@ -567,10 +565,12 @@ $$
 where the summation with respect to $j$ is understood as in (3.11), and let $N(x)$ be the vector-valued function on the support of $\sigma$ given by
 
 $$
-N(x):=+\frac{v_r^{*}}{\|v_r^{*}\|},\quad x\in\Pi_{rj},\quad q_r>0,
+N(x):=+\frac{v_r^*}{\|v_r^*\|},\quad x\in\Pi_{rj},\quad q_r>0,
 $$
 
-$$N(x):=-\frac{v_r^*}{\|v_r^*\|},\quad x\in\Pi_{rj},\quad q_r<0.$$
+$$
+N(x):=-\frac{v_r^*}{\|v_r^*\|},\quad x\in\Pi_{rj},\quad q_r<0.
+$$
 
 Note that on each parallelepiped $\Pi_{rj}$, the vector $N(x)$ is a unit normal vector to this parallelepiped. We also define the vector
 
@@ -581,7 +581,9 @@ $$
 
 Using the fact that $\|v_r^*\|=D_r/D$, the measure in (3.11) thus may be written as
 
-$$N(x)\,d\sigma(x)-\omega\,dx.$$
+$$
+N(x)\,d\sigma(x)-\omega\,dx.
+$$
 
 This can be summarized by the following
 
@@ -604,7 +606,7 @@ $$
 It follows from Lemma 3.3 that the measures $\mu_1,\ldots,\mu_d$ in (3.14) satisfy the conditions
 
 $$
-\int_{\mathbb{T}^{d}}d\mu_k=0\qquad(1\leqslant k\leqslant d)
+\int_{\mathbb{T}^{d}}d\mu_k=0\qquad(1\leq k\leq d)
 \tag{3.15}
 $$
 
@@ -621,7 +623,7 @@ We remark that the converse is also true: if $\mu_1,\ldots,\mu_d$ are measures (
 
 With Lemma 3.3 established, we shall no longer need to refer to the specific form of the parallelepiped $P$ and the parallelepipeds $\Pi_{rj}$ associated to it. The rest of the argument essentially relies on (3.15) and (3.16) only.
 
-**3.4. Hypersurface of singularity.** We shall denote by $\Pi$ the collection of parallelepipeds $\{\Pi_{rj}\}$ (where $1\leqslant r\leqslant d$ and, as before, $0\leqslant j<q_r$ if $q_r>0$, and $q_r\leqslant j<0$ if $q_r<0$) equipped with the orientation determined by the unit normal vector $N(x)$. We think of $\Pi$ as a piecewise-linear, oriented hypersurface on $\mathbb{T}^{d}$. This hypersurface may be self-intersecting, and overlapping parts of the $\Pi_{rj}$ are counted with the corresponding multiplicity. Such an object is standard in homology theory, and is called a “$(d-1)$-chain”. Thus the measure $\sigma$ is the $(d-1)$-dimensional volume measure on $\Pi$.
+**3.4. Hypersurface of singularity.** We shall denote by $\Pi$ the collection of parallelepipeds $\{\Pi_{rj}\}$ (where $1\leq r\leq d$ and, as before, $0\leq j<q_r$ if $q_r>0$, and $q_r\leq j<0$ if $q_r<0$) equipped with the orientation determined by the unit normal vector $N(x)$. We think of $\Pi$ as a piecewise-linear, oriented hypersurface on $\mathbb{T}^{d}$. This hypersurface may be self-intersecting, and overlapping parts of the $\Pi_{rj}$ are counted with the corresponding multiplicity. Such an object is standard in homology theory, and is called a “$(d-1)$-chain”. Thus the measure $\sigma$ is the $(d-1)$-dimensional volume measure on $\Pi$.
 
 **Lemma 3.4.** *The oriented hypersurface $\Pi$ has no boundary, that is, $\Pi$ is a closed hypersurface.*
 
@@ -629,64 +631,80 @@ This means that the oriented boundaries of the parallelepipeds $\{\Pi_{rj}\}$ fi
 
 *Proof of Lemma 3.4.* We will prove the assertion by showing that
 
-$$\int_{\partial\Pi}\eta=0$$
+$$
+\int_{\partial\Pi}\eta=0
+$$
 
 for every smooth differential $(d-2)$-form $\eta$ on $\mathbb{T}^{d}$.
 
 Observe first that if $\phi$ is a smooth $(d-1)$-form given by
 
-$$\phi=\varphi(x)dx_1\wedge\cdots d\hat{x}_m\cdots\wedge dx_d,$$
+$$
+\phi=\varphi(x)dx_1\wedge\cdots d\hat{x}_m\cdots\wedge dx_d,
+$$
 
 where $d\hat{x}_m$ means that the term $dx_m$ is omitted, then
 
-$$\int_{\Pi}\phi=(-1)^{m-1}\int_{\mathbb{T}^{d}}\varphi(x)N_m(x)d\sigma(x), \tag{3.17}$$
+$$
+\int_{\Pi}\phi=(-1)^{m-1}\int_{\mathbb{T}^{d}}\varphi(x)N_m(x)d\sigma(x),\tag{3.17}
+$$
 
 where $N_m(x)$ is the $m$’th coordinate of the vector $N(x)$.
 
 Now suppose that $\eta$ is a smooth $(d-2)$-form. By Stokes’ theorem
 
-$$\int_{\partial\Pi}\eta=\int_{\Pi}d\eta, \tag{3.18}$$
+$$
+\int_{\partial\Pi}\eta=\int_{\Pi}d\eta,\tag{3.18}
+$$
 
 so it will be enough to prove that the right-hand side of (3.18) vanishes. It is enough to consider the case when
 
-$$\eta=\varphi(x)dx_1\wedge\cdots d\hat{x}_k\cdots d\hat{x}_m\cdots\wedge dx_d \tag{3.19}$$
+$$
+\eta=\varphi(x)dx_1\wedge\cdots d\hat{x}_k\cdots d\hat{x}_m\cdots\wedge dx_d \tag{3.19}
+$$
 
-where $1\leqslant k<m\leqslant d,$ since any $(d-2)$-form may be expressed as the sum of basic $(d-2)$-forms as in (3.19). In this case, we have
+where $1\leqslant k<m\leqslant d$, since any $(d-2)$-form may be expressed as the sum of basic $(d-2)$-forms as in (3.19). In this case, we have
 
-$$d\eta=(-1)^m\frac{\partial\varphi}{\partial x_m}dx_1\wedge\cdots d\hat{x}_k\cdots\wedge dx_d-(-1)^k\frac{\partial\varphi}{\partial x_k}dx_1\wedge\cdots d\hat{x}_m\cdots\wedge dx_d,$$
+$$
+d\eta=(-1)^m\frac{\partial\varphi}{\partial x_m}dx_1\wedge\cdots d\hat{x}_k\cdots\wedge dx_d-(-1)^k\frac{\partial\varphi}{\partial x_k}dx_1\wedge\cdots d\hat{x}_m\cdots\wedge dx_d,
+$$
 
 and hence by (3.17) we get
 
-$$\int_{\Pi}d\eta=(-1)^{k+m}\left\{\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_k}N_m\,d\sigma-\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_m}N_k\,d\sigma\right\}.$$
+$$
+\int_{\Pi}d\eta=(-1)^{k+m}\left\{\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_k}N_m\,d\sigma-\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_m}N_k\,d\sigma\right\}.
+$$
 
 By (3.14) and since the partial derivatives of $\varphi$ have zero integral on $\mathbb{T}^{d}$, this implies
 
-$$\int_{\Pi}d\eta=(-1)^{k+m}\left\{\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_k}d\mu_m-\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_m}d\mu_k\right\}=(-1)^{k+m}\big\langle\frac{\partial\mu_k}{\partial x_m}-\frac{\partial\mu_m}{\partial x_k},\varphi\big\rangle$$
+$$
+\int_{\Pi}d\eta=(-1)^{k+m}\left\{\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_k}d\mu_m-\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_m}d\mu_k\right\}=(-1)^{k+m}\left\langle\frac{\partial\mu_k}{\partial x_m}-\frac{\partial\mu_m}{\partial x_k},\varphi\right\rangle
+$$
 
 which vanishes according to (3.16) and so yields the desired conclusion. $\square$
 
 Let $\gamma$ be a smooth oriented curve in $\mathbb{T}^{d}$, connecting two points $a$ and $b$ lying outside of the hypersurface $\Pi$. We assume that $\gamma$ is in “general position” in the sense that it intersects $\Pi$ only at interior points of the parallelepipeds $\{\Pi_{rj}\}$, and that at each intersection point the curve $\gamma$ is transversal to $\Pi$. To each point $x$ in $\Pi\cap\gamma$ one can then associate a sign $+1$ if $\gamma$ crosses $\Pi$ in the direction of the normal vector $N(x)$, or $-1$ if $\gamma$ crosses $\Pi$ in the opposite direction. The sum of all these signs is called the *intersection number* of $\Pi$ and $\gamma$ and will be denoted by $\#(\Pi\cdot\gamma)$.
 
-**Lemma 3.5.** If $\gamma$ is a closed, oriented curve in $\mathbb{T}^{d}$ (in general position) then
+**Lemma 3.5.** *If $\gamma$ is a closed, oriented curve in $\mathbb{T}^{d}$ (in general position) then*
 
 $$
-\#(\Pi\cdot\gamma)=\int_{\gamma}\omega_{1}dx_{1}+\cdots+\omega_{d}dx_{d} \tag{3.20}
+\#(\Pi\cdot\gamma)=\int_{\gamma}\omega_1dx_1+\cdots+\omega_ddx_d \tag{3.20}
 $$
 
-where $\omega=(\omega_{1},\ldots,\omega_{d})$ is the vector from (3.14).
+*where $\omega=(\omega_1,\ldots,\omega_d)$ is the vector from (3.14).*
 
 *Proof.* Suppose that the lifting to $\mathbb{R}^{d}$ of the curve $\gamma$ is connecting the point $a$ to the point $b$, which (since $\gamma$ is closed) necessarily satisfy $b-a\in\mathbb{Z}^{d}$. Since the hypersurface $\Pi$ is closed, the number $\#(\Pi\cdot\gamma)$ depends on the difference $b-a$ only (this is a well-known fact in homology theory, that the intersection number depends only on the homology classes of $\Pi$ and $\gamma$, see e.g. [9, Section 0.4]). The same is true for the right-hand side of (3.20), which is equal to $\langle b-a,\omega\rangle$.
 
 Since both sides of (3.20) are additive with respect to concatenation of curves, it will be enough to prove (3.20) in the case when $\gamma$ is one of the “basic cycles”
 
 $$
-\tau_k:t\mapsto te_k,\quad 0\leqslant t\leqslant 1,
+\tau_k:t\mapsto te_k,\qquad 0\leq t\leq 1,
 $$
 
 where $e_1,\ldots,e_d$ denote the standard basis vectors in $\mathbb{R}^{d}$. Let $x+\tau_k$ denote the curve
 
 $$
-t\mapsto x+te_k,\qquad 0\leqslant t\leqslant 1,
+t\mapsto x+te_k,\qquad 0\leq t\leq 1,
 $$
 
 obtained by translating $\tau_k$ along $x$. We then have
@@ -698,76 +716,94 @@ $$
 and hence
 
 $$
-\#(\Pi\cdot\tau_k)=\int_{\mathbb{T}^{d}}\#(\Pi\cdot(x+\tau_k))dx=\int_{\mathbb{T}^{d}}N_k(x)\,d\sigma(x),
+\#(\Pi\cdot\tau_k)=\int_{\mathbb{T}^{d}}\#(\Pi\cdot(x+\tau_k))\,dx=\int_{\mathbb{T}^{d}}N_k(x)\,d\sigma(x),
 $$
 
-where $N_k(x)$ is the $k$’th coordinate of the vector $N(x)$. By (3.14) and (3.15), we have
+where $N_k(x)$ is the $k$'th coordinate of the vector $N(x)$. By (3.14) and (3.15), we have
 
 $$
-\int_{\mathbb{T}^{d}}N_k(x)\,d\sigma(x)=\int_{\mathbb{T}^{d}}\omega_k\,dx=\omega_k=\int_{\tau_k}\omega_1dx_1+\cdots+\omega_d dx_d.
+\int_{\mathbb{T}^{d}}N_k(x)\,d\sigma(x)=\int_{\mathbb{T}^{d}}\omega_k\,dx=\omega_k=\int_{\tau_k}\omega_1dx_1+\cdots+\omega_ddx_d.
 $$
 
-This establishes (3.20) for $\gamma=\tau_k$ $(1\leqslant k\leqslant d)$ and thus proves the lemma. $\square$
+This establishes (3.20) for $\gamma=\tau_k$ $(1\leq k\leq d)$ and thus proves the lemma. $\square$
 
-**Remark.** As the proof shows, we have $\omega_k=\#(\Pi\cdot\tau_k)$, and hence $\omega$ is a vector in $\mathbb{Z}^{d}$ representing the hypersurface $\Pi$ in the $(d-1)$’th homology group of $\mathbb{T}^{d}$.
+**Remark.** As the proof shows, we have $\omega_k=\#(\Pi\cdot\tau_k)$, and hence $\omega$ is a vector in $\mathbb{Z}^{d}$ representing the hypersurface $\Pi$ in the $(d-1)$'th homology group of $\mathbb{T}^{d}$.
 
-### 3.5. Construction of the transfer function
+**3.5. Construction of the transfer function.**
 
 Consider a function $g(x)$ defined on $\mathbb{T}^{d}\setminus\Pi$ by
 
 $$
-g(x)=\#(\Pi\cdot\gamma(x))-\int_{\gamma(x)}\omega_1dx_1+\cdots+\omega_d dx_d, \tag{3.21}
+g(x)=\#(\Pi\cdot\gamma(x))-\int_{\gamma(x)}\omega_1dx_1+\cdots+\omega_ddx_d, \tag{3.21}
 $$
 
 where $\gamma(x)$ is any curve (in general position) connecting some fixed point $x_0$ to the point $x$. It follows from Lemma 3.5 that the right-hand side of (3.21) does not depend on the particular choice of the curve $\gamma(x)$. The function $g(x)$ is linear on each connected component of $\mathbb{T}^{d}\setminus\Pi$ (and in particular is continuous there), and presents a jump discontinuity on $\Pi$.
 
-**Lemma 3.6.** We have
+**Lemma 3.6.** *We have*
 
 $$
-\frac{\partial g}{\partial x_k}=\mu_k\quad(1\leqslant k\leqslant d)
+\frac{\partial g}{\partial x_k}=\mu_k\quad(1\leq k\leq d)
 $$
 
-in the sense of distributions.
+*in the sense of distributions.*
 
 *Proof.* It is enough to prove that given any point $a\in\mathbb{T}^{d}$, there is an open neighborhood $U$ of $a$ such that
 
-$$\frac{\partial g}{\partial x_k}=\mu_k\quad\text{in }U. \tag{3.22}$$
+$$
+\frac{\partial g}{\partial x_k}=\mu_k\quad\text{in }U. \tag{3.22}
+$$
 
 If we choose $U$ to be a sufficiently small ball around the point $a$, then the (possibly self-intersecting) hypersurface $\Pi$ can be represented in $U$ as a finite union of non self-intersecting hypersurfaces $\Pi^{(i)}$, such that each one of the $\Pi^{(i)}$ divides $U$ into two connected components. We denote by $U_+^{(i)}$ the connected component of $U\setminus\Pi^{(i)}$ for which the normal vector $N(x)$ on $\Pi^{(i)}$ is inward-pointing, and by $U_-^{(i)}$ the other component, having $N(x)$ outward-pointing. Thus, we have
 
-$$g(x)=\sum_i\mathds{1}_{U_+^{(i)}}(x)-\langle x,\omega\rangle+c,\quad x\in U$$
+$$
+g(x)=\sum_i\mathds{1}_{U_+^{(i)}}(x)-\langle x,\omega\rangle+c,\qquad x\in U
+$$
 
-for an appropriate constant $c$.
+for an appropriate constant $c.
 
 Now let $\varphi$ be a smooth function with compact support contained in $U$. Then
 
-$$\big\langle\frac{\partial g}{\partial x_k},\varphi\big\rangle=-\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_k}(x)g(x)\,dx=-\sum_i\int_{U_+^{(i)}}\frac{\partial\varphi}{\partial x_k}(x)\,dx+\int_U\frac{\partial\varphi}{\partial x_k}(x)\langle x,\omega\rangle\,dx \tag{3.23}$$
+$$
+\big\langle\frac{\partial g}{\partial x_k},\varphi\big\rangle=-\int_{\mathbb{T}^{d}}\frac{\partial\varphi}{\partial x_k}(x)g(x)\,dx=-\sum_i\int_{U_+^{(i)}}\frac{\partial\varphi}{\partial x_k}(x)\,dx+\int_U\frac{\partial\varphi}{\partial x_k}(x)\langle x,\omega\rangle\,dx \tag{3.23}
+$$
 
 (the constant term $c$ does not appear since the integral of $\partial\varphi/\partial x_k$ over $U$ vanishes). The part common to the support of $\varphi$ and to the boundary of $U_+^{(i)}$ lies in $\Pi^{(i)}$, and $N(x)$ is the inward-pointing normal to $U_+^{(i)}$ on this part. Hence, by the divergence theorem,
 
-$$-\int_{U_+^{(i)}}\frac{\partial\varphi}{\partial x_k}(x)\,dx=\int_{\Pi^{(i)}}\varphi(x)N_k(x)\,d\sigma(x), \tag{3.24}$$
+$$
+-\int_{U_+^{(i)}}\frac{\partial\varphi}{\partial x_k}(x)\,dx=\int_{\Pi^{(i)}}\varphi(x)N_k(x)\,d\sigma(x), \tag{3.24}
+$$
 
 where $N_k(x)$ is the $k$'th coordinate of the vector $N(x)$. Also, integration by parts yields
 
-$$\int_U\frac{\partial\varphi}{\partial x_k}(x)\langle x,\omega\rangle\,dx=-\omega_k\int_{\mathbb{T}^{d}}\varphi(x)\,dx, \tag{3.25}$$
+$$
+\int_U\frac{\partial\varphi}{\partial x_k}(x)\langle x,\omega\rangle\,dx=-\omega_k\int_{\mathbb{T}^{d}}\varphi(x)\,dx, \tag{3.25}
+$$
 
 again since $\varphi$ is supported in $U$. Combining (3.23), (3.24) and (3.25), we get
 
-$$\big\langle\frac{\partial g}{\partial x_k},\varphi\big\rangle=\int\varphi(x)\,d\mu_k(x). \tag{3.26}$$
+$$
+\big\langle\frac{\partial g}{\partial x_k},\varphi\big\rangle=\int\varphi(x)\,d\mu_k(x). \tag{3.26}
+$$
 
 As this holds for any smooth function $\varphi$ with compact support contained in $U$, this proves (3.22). $\square$
 
 **3.6. Conclusion of the proof of Theorem 3.1.** We have thus constructed a Riemann integrable (and, in particular, bounded) function $g(x)$ satisfying
 
-$$\left(\frac{\partial g}{\partial x_1},\ldots,\frac{\partial g}{\partial x_d}\right)=(\mu_1,\ldots,\mu_d) \tag{3.27}$$
+$$
+\left(\frac{\partial g}{\partial x_1},\ldots,\frac{\partial g}{\partial x_d}\right)=(\mu_1,\ldots,\mu_d) \tag{3.27}
+$$
 
 in the sense of distributions. Hence both sides of (3.27) have the same Fourier series. But the Fourier series of the left-hand side of (3.27) is
 
-$$\sum_{\lambda\in\mathbb{Z}^{d}}2\pi i\lambda\widehat{g}(\lambda)e^{2\pi i\langle\lambda,x\rangle},$$
+$$
+\sum_{\lambda\in\mathbb{Z}^{d}}2\pi i\lambda\widehat{g}(\lambda)e^{2\pi i\langle\lambda,x\rangle},
+$$
 
 while the Fourier series of the right-hand side is the series (3.13). This shows that we must have
 
-$$\widehat{g}(\lambda)=c(\lambda),\qquad\lambda\in\mathbb{Z}^{d}\setminus\{0\},$$
+$$
+\widehat{g}(\lambda)=c(\lambda),\qquad\lambda\in\mathbb{Z}^{d}\setminus\{0\},
+$$
 
 and this completes the proof of Theorem 3.1. $\square$
 
@@ -796,7 +832,7 @@ $$
 Now suppose that $\gamma\leqslant 1$. Observe that a set $S$ is simple if and only if $(S-S)\cap\mathbb{Z}^{d}=\{0\}$. A point $z\in P-P$ is of the form
 
 $$
-z=\sum_{j=1}^{d-1}t_{j}p_{j}+t_{d}(q\alpha+rp_{d}),\quad -1<t_{j}<1.
+z=\sum_{j=1}^{d-1}t_{j}p_{j}+t_{d}(q\alpha+rp_{d}),\qquad -1<t_{j}<1.
 $$
 
 If, in addition, $z\in\mathbb{Z}^{d}$, then
@@ -807,7 +843,7 @@ $$
 
 and since $0<\gamma\leqslant 1$, it follows that $t_{d}=0$. Similarly, for each $j=1,\ldots,d-1$ we have $t_{j}=\langle z,m_{j}\rangle\in\mathbb{Z}$, and thus $t_{j}=0$. We conclude that $z=0$. Hence, $P$ is simple. $\square$
 
-**3.9. Generalization of Theorem 1.** Actually we can give a somewhat more general construction of bounded remainder parallelepipeds, that can be formulated as follows.
+3.9. **Generalization of Theorem 1.** Actually we can give a somewhat more general construction of bounded remainder parallelepipeds, that can be formulated as follows.
 
 **Theorem 3.8.** Let $v_1,\ldots,v_d\in\mathbb{Z}\alpha+\mathbb{Z}^d$, and let $P$ be a parallelepiped spanned by vectors $w_1,\ldots,w_d$ satisfying
 
@@ -840,7 +876,7 @@ Finally, we show that every Riemann measurable BRS admits a Riemann integrable t
 *Proof.* We assume that $S$ may be partitioned into a finite number of measurable subsets $S_j$, and that each $S_j$ may be translated by a vector $\gamma_j\in\mathbb{Z}\alpha+\mathbb{Z}^d$, such that the translated sets $S'_j := S_j + \gamma_j$ form, up to measure zero, a partition of $S'$. We also assume that $S$ is a BRS, so there is a function $g \in L^\infty(\mathbb{T}^d)$ such that
 
 $$
-\chi_S(x)-\mes S = g(x)-g(x-\alpha)\quad\text{a.e.}
+\chi_S(x)-\mes S = g(x)-g(x-\alpha) \quad\text{a.e.}
 $$
 
 Write $\gamma_j=n_j\alpha+m_j$ where $n_j\in\mathbb{Z}$ and $m_j\in\mathbb{Z}^d$. If $n_j>0$, observe that the function
@@ -871,8 +907,7 @@ that is, $g'$ is a bounded transfer function for $S'$. Hence, $S'$ is a BRS. $\s
 
 4.3. **Auxiliary lemmas.** The next two lemmas will be needed since we are working with sets in $\mathbb{R}^d$ which are not necessarily simple sets.
 
-**Lemma 4.2.** *Let $A\subset\mathbb{R}^d$ be a bounded, Riemann measurable set, and suppose that*  
-*$\varphi:\mathbb{T}^d\to\mathbb{Z}$ is a Riemann integrable function satisfying*
+**Lemma 4.2.** *Let $A\subset\mathbb{R}^d$ be a bounded, Riemann measurable set, and suppose that $\varphi:\mathbb{T}^d\to\mathbb{Z}$ is a Riemann integrable function satisfying*
 
 $$
 0\leq\varphi(x)\leq\chi_A(x),\qquad\text{a.e. }x\in\mathbb{T}^d. \tag{4.3}
@@ -917,57 +952,55 @@ $$
 *Proof.* Since $A$ and $B$ are bounded, there exist distinct vectors $m_1,\ldots,m_M\in\mathbb{Z}^d$ such that $A,B\subset\bigcup(Q+m_i)$, where $Q=[0,1)^d$. Define $A^1:=A\cap(Q+m_1)$. We have that
 
 $$
-\chi_{A^1}\leqslant\chi_A=\chi_B\quad\text{a.e.,}
+\chi_{A^1}\leq\chi_A=\chi_B \quad \text{a.e.,}
 $$
 
 so by Lemma 4.2 there is a subset $B^1\subset B$ for which $\chi_{A^1}=\chi_{B^1}$ a.e. Subtract $\chi_{A^1}=\chi_{B^1}$ from both sides in (4.5) to obtain
 
 $$
-\chi_{A\setminus A^1}(x)=\chi_{B\setminus B^1}(x),\quad\text{a.e. }x\in\mathbb{T}^d,
+\chi_{A\setminus A^1}(x)=\chi_{B\setminus B^1}(x),\qquad \text{a.e. }x\in\mathbb{T}^d,
 $$
 
 and repeat this procedure for $A^i:=A\cap(Q+m_i)$ with $i=2,\ldots,M$. With each iteration we find a subset $B^i\subset B$ for which $\chi_{B^i}=\chi_{A^i}$ a.e. At the $M$'th step both $A$ and $B$ are exhausted, and we obtain two partitions $A=\bigcup_{1}^{M}A_i$ and $B=\bigcup_{1}^{M}B_i$ up to measure zero. Finally we split each $A^i$ further by letting
 
 $$
-A_j^i=A^i\cap(B^i+m_i-m_j),\qquad 1\leqslant j\leqslant M.
+A_j^i=A^i\cap(B^i+m_i-m_j),\qquad 1\leq j\leq M.
 $$
 
 Then (since $\chi_{A^i}=\chi_{B^i}$ a.e.) we obtain
 
 $$
-A=\bigcup_{i,j=1}^{M}A_j^i\quad\text{and}\quad B=\bigcup_{i,j=1}^{M}\left(A_j^i+k_j^i\right)
+A=\bigcup_{i,j=1}^{M}A_j^i \quad\text{and}\quad B=\bigcup_{i,j=1}^{M}(A_j^i+k_j^i)
 $$
 
-up to measure zero, where $k_j^i:=m_j-m_i\in\mathbb{Z}^d$. $\square$
+up to measure zero, where $k_j^i:=m_j-m_i\in\mathbb{Z}^d$.
 
-**4.4. Main lemma.** The next lemma is the key step in the proof of Theorem 2.
+$\square$
+
+4.4. **Main lemma.** The next lemma is the key step in the proof of Theorem 2.
 
 **Lemma 4.4.** *Let $A$ and $B$ be bounded, Riemann measurable sets in $\mathbb{R}^d$ such that*
 
 $$
-\chi_A(x)-\chi_B(x)=g(x)-g(x-\alpha)\quad\text{a.e. }x\in\mathbb{T}^d,
-\tag{4.6}
+\chi_A(x)-\chi_B(x)=g(x)-g(x-\alpha)\quad\text{a.e. }x\in\mathbb{T}^d, \tag{4.6}
 $$
 
 *where $g$ is a measurable, non-negative function on $\mathbb{T}^d$. Assume that*
 
 $$
-\chi_A(x)\cdot\chi_B(x+k\alpha)=0\quad\text{a.e. for }0\leqslant k\leqslant n-1,
-\tag{4.7}
+\chi_A(x)\cdot\chi_B(x+k\alpha)=0\quad\text{a.e. for }0\leq k\leq n-1, \tag{4.7}
 $$
 
 *and let $A'\subset A$ be a Riemann measurable set such that*
 
 $$
-\chi_{A'}(x)=\min\{\chi_A(x),\chi_B(x+n\alpha)\}\quad\text{a.e.}
-\tag{4.8}
+\chi_{A'}(x)=\min\{\chi_A(x),\chi_B(x+n\alpha)\}\quad\text{a.e.} \tag{4.8}
 $$
 
 *We then have*
 
 $$
-g'(x):=\sum_{k=0}^{n-1}\chi_{A'}(x-k\alpha)\leqslant g(x)\quad\text{a.e.}
-\tag{4.9}
+g'(x):=\sum_{k=0}^{n-1}\chi_{A'}(x-k\alpha)\leq g(x)\quad\text{a.e.} \tag{4.9}
 $$
 
 **Remark.** Observe that condition (4.6) implies (by integration) that $A$ and $B$ have the same measure. Furthermore, Lemma 4.2 ensures that a set $A'\subset A$ satisfying (4.8) indeed exists. It also ensures the existence of a set $B'\subset B$ for which $\chi_{A'}(x)=\chi_{B'}(x+n\alpha)$ a.e. Notice that the function $g'$ defined in (4.9) is then a transfer function for the difference $\chi_{A'}-\chi_{B'}$, that is,
@@ -993,7 +1026,7 @@ $$
 This follows from the fact that the functions $\chi_{A'}(x-k\alpha)$, $k=0,1,\ldots,n-1$, have a.e. disjoint supports. Indeed, by (4.7) and (4.8), we have
 
 $$
-\chi_{A'}(x-k\alpha)\cdot\chi_{A'}(x-j\alpha)\leq\chi_{A}(x-k\alpha)\cdot\chi_{B}(x+(n-j)\alpha)=0\quad\text{a.e.,}
+\chi_{A'}(x-k\alpha)\cdot\chi_{A'}(x-j\alpha)\leq\chi_A(x-k\alpha)\cdot\chi_B(x+(n-j)\alpha)=0\quad\text{a.e.,}
 $$
 
 when $0\leq k<j\leq n-1$. Using the definition of $g'$ this implies (4.11).
@@ -1004,16 +1037,16 @@ $$
 g(x+m\alpha)=g(x)\quad\text{a.e. on }S. \tag{4.12}
 $$
 
-This is because both terms on the left hand side in (4.6) are zero a.e. on $S+k\alpha$ for $k=1,\ldots,n-1$. Indeed $\chi_{B}(x+k\alpha)=0$ a.e. on $S$, as
+This is because both terms on the left hand side in (4.6) are zero a.e. on $S+k\alpha$ for $k=1,\ldots,n-1$. Indeed $\chi_B(x+k\alpha)=0$ a.e. on $S$, as
 
 $$
-\chi_{B}(x+k\alpha)\cdot\chi_{A'}(x)\leq\chi_{B}(x+k\alpha)\cdot\chi_{A}(x)=0\quad\text{a.e.}
+\chi_B(x+k\alpha)\cdot\chi_{A'}(x)\leq\chi_B(x+k\alpha)\cdot\chi_A(x)=0\quad\text{a.e.}
 $$
 
-We also have that $\chi_{A}(x+k\alpha)=0$ a.e. on $S$, since
+We also have that $\chi_A(x+k\alpha)=0$ a.e. on $S$, since
 
 $$
-\chi_{A}(x+k\alpha)\cdot\chi_{A'}(x)\leq\chi_{A}(x+k\alpha)\cdot\chi_{B}(x+n\alpha)=0\quad\text{a.e.}
+\chi_A(x+k\alpha)\cdot\chi_{A'}(x)\leq\chi_A(x+k\alpha)\cdot\chi_B(x+n\alpha)=0\quad\text{a.e.}
 $$
 
 From (4.6) it then follows that
@@ -1025,7 +1058,7 @@ $$
 Lastly, observe that
 
 $$
-\chi_{A'}(x)\leq\chi_{A}(x)+g(x-\alpha)=g(x)\quad\text{a.e. on }S, \tag{4.13}
+\chi_{A'}(x)\leq\chi_A(x)+g(x-\alpha)=g(x)\quad\text{a.e. on }S, \tag{4.13}
 $$
 
 where the inequality is true since $g\geq 0$, while the equality follows from the cohomological equation (4.6). Combining (4.11), (4.12) and (4.13) we obtain (4.10). $\square$
@@ -1033,23 +1066,24 @@ where the inequality is true since $g\geq 0$, while the equality follows from th
 4.5. **Proof of Theorem 2.** Let $A$ and $B$ be two Riemann measurable bounded remainder sets of the same measure. Then there exists a bounded, measurable function $g$ on $\mathbb{T}^{d}$ such that
 
 $$
-\chi_{A}(x)-\chi_{B}(x)=g(x)-g(x-\alpha)\quad\text{a.e. }x\in\mathbb{T}^{d}. \tag{4.14}
+\chi_A(x)-\chi_B(x)=g(x)-g(x-\alpha)\quad\text{a.e. }x\in\mathbb{T}^{d}. \tag{4.14}
 $$
 
 Indeed, $g$ is the difference of the transfer functions for $A$ and $B$. By adding an appropriate constant to $g$, we may assume that $g$ is non-negative.
 
-We partition $A$ and $B$ simultaneously in the following inductive manner. First let $A^{0}\subset A$ be a set with
+We partition $A$ and $B$ simultaneously in the following inductive manner. First let $A^0\subset A$ be a set with
 
 $$
-\chi_{A^{0}}(x)=\min\{\chi_{A}(x),\chi_{B}(x)\}\quad\text{a.e.}
+\chi_{A^0}(x)=\min\{\chi_A(x),\chi_B(x)\}\quad\text{a.e.}
 $$
 
-Lemma 4.2 ensures the existence of such a set, and also guarantees that there is a subset $B^{0}\subset B$ with $\chi_{B^{0}}(x)=\chi_{A^{0}}(x)$ a.e. We observe that the difference $\chi_{A\setminus A^{0}}(x)-\chi_{B\setminus B^{0}}(x)$ satisfies the cohomological equation (4.14) with the same function $g(x)$.
+Lemma 4.2 ensures the existence of such a set, and also guarantees that there is a subset $B^0\subset B$ with $\chi_{B^0}(x)=\chi_{A^0}(x)$ a.e. We observe that the difference $\chi_{A\setminus A^0}(x)-\chi_{B\setminus B^0}(x)$ satisfies the cohomological equation (4.14) with the same function $g(x)$.
 
-We proceed (again by Lemma 4.2) by finding a set $A^{1}\subset A\setminus A^{0}$ such that
+We proceed (again by Lemma 4.2) by finding a set $A^1\subset A\setminus A^0$ such that
 
 $$
-\chi_{A^{1}}(x)=\min\{\chi_{A\setminus A^{0}}(x),\chi_{B\setminus B^{0}}(x+\alpha)\}\quad\text{a.e.}
+\chi_{A^1}(x)=\min\{\chi_{A\setminus A^0}(x),\chi_{B\setminus B^0}(x+\alpha)\}\quad\text{a.e.}
+$$
 
 Since the sets $A\setminus A^0$ and $B\setminus B^0$ satisfy (4.7) for $n=1$, we conclude from Lemma 4.4 that
 
@@ -1059,7 +1093,7 @@ $$
 
 We also find a set $B^1\subset B\setminus B^0$ for which $\chi_{B^1}(x+\alpha)=\chi_{A^1}(x)$ a.e., and observe that $g-g_1$ is a non-negative transfer function for the difference $\chi_{A\setminus(A^0\cup A^1)}-\chi_{B\setminus(B^0\cup B^1)}$.
 
-We then continue in the same way. At the $n$’th step in the iteration we have two sets, $A'=A\setminus\bigcup_{i=0}^{n-1}A^i$ and $B'=B\setminus\bigcup_{i=0}^{n-1}B^i$, which satisfy the cohomological equation with non-negative transfer function $g-\sum_{i=1}^{n-1}g_i$. We find a subset $A^n\subset A'$ such that
+We then continue in the same way. At the $n$'th step in the iteration we have two sets, $A'=A\setminus\bigcup_{i=0}^{n-1}A^i$ and $B'=B\setminus\bigcup_{i=0}^{n-1}B^i$, which satisfy the cohomological equation with non-negative transfer function $g-\sum_{i=1}^{n-1}g_i$. We find a subset $A^n\subset A'$ such that
 
 $$
 \chi_{A^n}(x)=\min\{\chi_{A'}(x),\chi_{B'}(x+n\alpha)\}\quad\text{a.e.}
@@ -1087,7 +1121,7 @@ $$
 
 Since the points $\{k\alpha\}$ are dense in $\mathbb{T}^d$, this is possible only if $U,V$ have measure zero.
 
-Next we claim that actually only finitely many of the sets $A^n$ can have positive measure. Suppose to the contrary that there are infinitely many $A^n$ for which $\mes A^n>0$. All the sets $A^n$ are Riemann measurable, so each $A^n$ must contain a ball. Since the finite set $\{j\alpha\}$ ($0\leq j\leq n-1$) is $\varepsilon$-dense in $\mathbb{T}^d$ for all sufficiently large $n\geq n(\alpha,\varepsilon)$, and due to the definition (4.15) of the function $g_n$, we can find an increasing sequence $n_j$ and a sequence of balls $\mathcal{B}_j$, such that $\mathcal{B}_{j+1}\subset\mathcal{B}_j$ and $g_{n_j}(x)\geq 1$ a.e. on $\mathcal{B}_j$. It follows that the sum $\sum_{i=1}^{n}g_i$ admits, with positive measure, arbitrarily large values as $n\to\infty$. But $\sum_{i=1}^{n}g_i(x)\leq g(x)$ a.e., and $g$ is a bounded function, so this is a contradiction.
+Next we claim that actually only finitely many of the sets $A^n$ can have positive measure. Suppose to the contrary that there are infinitely many $A^n$ for which $\mes A^n>0$. All the sets $A^n$ are Riemann measurable, so each $A^n$ must contain a ball. Since the finite set $\{j\alpha\}$ $(0\leq j\leq n-1)$ is $\varepsilon$-dense in $\mathbb{T}^d$ for all sufficiently large $n\geq n(\alpha,\varepsilon)$, and due to the definition (4.15) of the function $g_n$, we can find an increasing sequence $n_j$ and a sequence of balls $\mathcal{B}_j$, such that $\mathcal{B}_{j+1}\subset\mathcal{B}_j$ and $g_{n_j}(x)\geq 1$ a.e. on $\mathcal{B}_j$. It follows that the sum $\sum_{i=1}^{n}g_i$ admits, with positive measure, arbitrarily large values as $n\to\infty$. But $\sum_{i=1}^{n}g_i(x)\leq g(x)$ a.e., and $g$ is a bounded function, so this is a contradiction.
 
 We thus obtain a finite partition $A=\bigcup A^n$ a.e. and a corresponding partition $B=\bigcup B^n$ a.e., where $A^n$ and $B^n$ are related by (4.16). Finally, by using Lemma 4.3, we partition each $A^n$ further into finitely many sets $A_i^n$, and find corresponding vectors $k_i^n\in\mathbb{Z}^d$, such that setting $B_i^n:=A_i^n+n\alpha+k_i^n$ we have
 
@@ -1101,27 +1135,21 @@ up to measure zero. This completes the proof of Theorem 2. $\square$
 
 (ii) The pieces of the partition are constructed by a finite number of translations, intersections and differences, starting from the sets $A$, $B$ and the unit cube $Q$. It follows that if $A$ and $B$ are polytopes, then the pieces of the partition constructed will be polytopes as well.
 
-### 4.6. Characterization of Riemann measurable bounded remainder sets
+4.6. **Characterization of Riemann measurable bounded remainder sets.** The characterization given by Corollary 3 now follows.
 
-The characterization given by Corollary 3 now follows.
-
-*Proof of Corollary 3.* Suppose first that a Riemann measurable set $S\subset\mathbb{R}^{d}$ is equidecomposable to some parallelepiped $P$ spanned by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, using translations by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. By Theorem 1, $P$ is a BRS, so it follows from Proposition 4.1 that $S$ is a BRS as well.
+*Proof of Corollary 3.* Suppose first that a Riemann measurable set $S\subset \mathbb{R}^{d}$ is equidecomposable to some parallelepiped $P$ spanned by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, using translations by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. By Theorem 1, $P$ is a BRS, so it follows from Proposition 4.1 that $S$ is a BRS as well.
 
 Conversely, suppose that $S$ is a Riemann measurable BRS. By Proposition 2.4 and Corollary 2 there exists a parallelepiped $P$ of bounded remainder, spanned by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, with $\mes P=\mes S$. Theorem 2 implies that $S$ is equidecomposable to $P$ using only translations by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. $\square$
 
-### 4.7. Riemann integrability of the transfer function
-
-We continue to show that a Riemann measurable BRS admits a Riemann integrable transfer function, thus proving Theorem 6.
+4.7. **Riemann integrability of the transfer function.** We continue to show that a Riemann measurable BRS admits a Riemann integrable transfer function, thus proving Theorem 6.
 
 This relies essentially on the observation that (i) the transfer function for a parallelepiped spanned by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, constructed in the proof of Theorem 1, is Riemann integrable; and (ii) the equidecomposition of two Riemann measurable bounded remainder sets of the same measure, constructed in the proof of Theorem 2, consists of Riemann measurable pieces.
 
 *Proof of Theorem 6.* Let $S$ be a Riemann measurable BRS. By Corollary 3, $S$ is equidecomposable (with Riemann measurable pieces) to some parallelepiped $P$ spanned by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$, using translations by vectors belonging to $\mathbb{Z}\alpha+\mathbb{Z}^{d}$. By Theorem 3.1, $P$ is a bounded remainder set, and moreover has a Riemann integrable transfer function. The proof of Proposition 4.1 then shows that $S$ has a Riemann integrable transfer function as well (it is the difference of the transfer function for $P$ and the function $\sum g_j(x)$ from the proof of Proposition 4.1). $\square$
 
-### 4.8. Proof of Theorem 3.8
+4.8. **Proof of Theorem 3.8.** Now we can also give a proof of Theorem 3.8 formulated in §3 above. It is based on the following
 
-Now we can also give a proof of Theorem 3.8 formulated in §3 above. It is based on the following
-
-**Lemma 4.5.** Let $P$ be a parallelepiped spanned by vectors $v_1,\ldots,v_d$, and suppose that for some $j$ we have $v_j\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$. Let $P'$ be another parallelepiped, spanned by the vectors $v_1,\ldots,v_{k-1},v_k+sv_j,v_{k+1},\ldots,v_d$, where $s\in\mathbb{R}$ and $k\ne j$. Then $P$ and $P'$ are equidecomposable using only translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$.
+**Lemma 4.5.** *Let $P$ be a parallelepiped spanned by vectors $v_1,\ldots,v_d$, and suppose that for some $j$ we have $v_j\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$. Let $P'$ be another parallelepiped, spanned by the vectors $v_1,\ldots,v_{k-1},v_k+sv_j,v_{k+1},\ldots,v_d$, where $s\in\mathbb{R}$ and $k\ne j$. Then $P$ and $P'$ are equidecomposable using only translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$.*
 
 *Proof.* Suppose first that $0<s\leqslant 1$. In this case we partition the parallelepiped $P$ into two disjoint subsets $S_1$ and $S_2$ defined by
 
@@ -1132,14 +1160,14 @@ $$
 and
 
 $$
-S_2=\left\{\sum_{i=1}^{d}t_i v_i\,:\,st_k\leqslant t_j<1,\;0\leqslant t_i<1\;(i\ne j)\right\}
+S_2=\left\{\sum_{i=1}^{d}t_i v_i\,:\,st_k\leqslant t_j<1,\;0\leqslant t_i<1\;(i\ne j)\right\}.
 $$
 
-It is easy to verify that the two sets $S_1+v_j$ and $S_2$ constitute a partition of $P'$. Since $v_j\in\mathbb{Z}\alpha+\mathbb{Z}^d$, this proves the claim.
+It is easy to verify that the two sets $S_1+v_j$ and $S_2$ constitute a partition of $P'$. Since $v_j\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$, this proves the claim.
 
 Since equidecomposability (with respect to any group of motions) is an equivalence relation, the result can now be extended to the case $s>1$ by repeating the previous argument several times, and to the case $s<0$ by exchanging the roles of $P$ and $P'$. $\square$
 
-*Proof of Theorem 3.8.* Let $P_0$ be the parallelepiped spanned by the vectors $v_1,\ldots,v_d$. By iteratively applying Lemma 4.5 we conclude (again, since equidecomposability is an equivalence relation) that $P$ is equidecomposable to $P_0$ using translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^d$ only. Since $P_0$ is a BRS (by Theorem 1) it follows from Proposition 4.1 that $P$ is also a BRS. $\square$
+*Proof of Theorem 3.8.* Let $P_0$ be the parallelepiped spanned by the vectors $v_1,\ldots,v_d$. By iteratively applying Lemma 4.5 we conclude (again, since equidecomposability is an equivalence relation) that $P$ is equidecomposable to $P_0$ using translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ only. Since $P_0$ is a BRS (by Theorem 1) it follows from Proposition 4.1 that $P$ is also a BRS. $\square$
 
 ## 5. Polytopes of bounded remainder and Hadwiger invariants
 
@@ -1165,23 +1193,23 @@ $$
 
 be a sequence of affine subspaces such that $V_j$ has dimension $j$ (by an affine subspace we mean a translated linear subspace). Each subspace $V_j$ ($k\leq j\leq d-1$) divides $V_{j+1}$ into two half-spaces; let us call one of them the positive half-space, and the other the negative half-space. Such a sequence, consisting of affine subspaces and positive/negative half-spaces, will be called a $k$-flag, and will be denoted by $\Phi$ (to motivate the name “flag”, imagine a 0-flag in three dimensions).
 
-Let $S$ be a polytope in $\mathbb{R}^{d}$. Suppose that $S$ has a sequence of faces
+Let $S$ be a polytope in $\mathbb{R}^d$. Suppose that $S$ has a sequence of faces
 
 $$
-F_{k}\subset F_{k+1}\subset\cdots\subset F_{d-1}\subset F_{d}=S,
+F_k\subset F_{k+1}\subset\cdots\subset F_{d-1}\subset F_d=S,
 $$
 
-where $F_{j}$ is a $j$-dimensional face contained in $V_{j}$ for each $j=k,\ldots,d-1$. To each face $F_{j}$ we associate a coefficient $\varepsilon_{j}$, where $\varepsilon_{j}=+1$ if $F_{j+1}$ adjoins $V_{j}$ from the positive side, and $\varepsilon_{j}=-1$ if $F_{j+1}$ adjoins $V_{j}$ from the negative side. We then define the “weight function”
+where $F_j$ is a $j$-dimensional face contained in $V_j$ for each $j=k,\ldots,d-1$. To each face $F_j$ we associate a coefficient $\varepsilon_j$, where $\varepsilon_j=+1$ if $F_{j+1}$ adjoins $V_j$ from the positive side, and $\varepsilon_j=-1$ if $F_{j+1}$ adjoins $V_j$ from the negative side. We then define the “weight function”
 
 $$
-\omega_{\Phi}(S)=\sum\varepsilon_{k}\varepsilon_{k+1}\cdots\varepsilon_{d-1}\operatorname{Vol}_{k}(F_{k}), \tag{5.1}
+\omega_{\Phi}(S)=\sum\varepsilon_k\varepsilon_{k+1}\cdots\varepsilon_{d-1}\operatorname{Vol}_k(F_k), \tag{5.1}
 $$
 
-where the sum runs though all sequences of faces of $S$ with the above mentioned property, and where $\operatorname{Vol}_{k}$ stands for the $k$-dimensional volume. In particular, if no such sequences of faces of $S$ exist, then $\omega_{\Phi}(S)=0$. Remark that a $0$-dimensional face is simply a vertex $p$ of $S$, and $\operatorname{Vol}_{0}(p)=1$. The function $\omega_{\Phi}$ is then an additive function on the set of all polytopes in $\mathbb{R}^{d}$ (see e.g. [29, Section 2.6]).
+where the sum runs though all sequences of faces of $S$ with the above mentioned property, and where $\operatorname{Vol}_k$ stands for the $k$-dimensional volume. In particular, if no such sequences of faces of $S$ exist, then $\omega_{\Phi}(S)=0$. Remark that a 0-dimensional face is simply a vertex $p$ of $S$, and $\operatorname{Vol}_0(p)=1$. The function $\omega_{\Phi}$ is then an additive function on the set of all polytopes in $\mathbb{R}^d$ (see e.g. [29, Section 2.6]).
 
 It should be mentioned that here, a “polytope” is not assumed to be convex, nor even connected. Thus, a polytope may be understood as any finite union of $d$-dimensional simplices with disjoint interiors.
 
-**5.2. Hadwiger-type invariants.** Let $\Gamma$ be an arbitrary subgroup of $\mathbb{R}^{d}$. For each $k$-flag $\Phi$ we now define an additive invariant $H_{\Phi}$ with respect to the group of translations by vectors in $\Gamma$. This is done by considering the sum of weights
+5.2. **Hadwiger-type invariants.** Let $\Gamma$ be an arbitrary subgroup of $\mathbb{R}^d$. For each $k$-flag $\Phi$ we now define an additive invariant $H_{\Phi}$ with respect to the group of translations by vectors in $\Gamma$. This is done by considering the sum of weights
 
 $$
 H_{\Phi}(S)=H_{\Phi}(S,\Gamma)=\sum_{\Psi}\omega_{\Psi}(S), \tag{5.2}
@@ -1189,13 +1217,13 @@ $$
 
 where $\Psi$ runs through all distinct $k$-flags such that $\Psi=\Phi+\gamma$ for some $\gamma\in\Gamma$. Notice that only finitely many terms in the sum can be nonzero, as the number of nonzero terms is limited by the number of $k$-dimensional faces of $S$. The function $H_{\Phi}$ is easily seen to be an additive invariant, and will be called the Hadwiger invariant associated to $\Phi$. If $\Phi$ is a $k$-flag, then we will say that $H_{\Phi}$ is an invariant of rank $k$.
 
-Notice that if two $k$-flags $\Phi$ and $\Psi$ correspond to the same sequence of affine subspaces $V_{k}\subset\cdots\subset V_{d}=\mathbb{R}^{d}$, then the Hadwiger invariants $H_{\Phi}$ and $H_{\Psi}$ are either equal, or differ by a factor $-1$. Thus, each sequence of affine subspaces essentially provides one Hadwiger invariant. For this reason we will not always specify the choices of positive and negative half-spaces of the subspaces $V_{j}$ in what follows.
+Notice that if two $k$-flags $\Phi$ and $\Psi$ correspond to the same sequence of affine subspaces $V_k\subset\cdots\subset V_d=\mathbb{R}^d$, then the Hadwiger invariants $H_{\Phi}$ and $H_{\Psi}$ are either equal, or differ by a factor $-1$. Thus, each sequence of affine subspaces essentially provides one Hadwiger invariant. For this reason we will not always specify the choices of positive and negative half-spaces of the subspaces $V_j$ in what follows.
 
-If $\Gamma=\mathbb{R}^{d}$, then the invariants $H_{\Phi}$ are precisely the classical invariants proposed by Hadwiger. The case where $\Gamma$ is a proper subgroup of $\mathbb{R}^{d}$, however, seems to be less explored. In this case we do not know whether equality of Hadwiger invariants is not just a necessary, but also a sufficient, condition for two polytopes of equal volume to be equidecomposable using translations by vectors in $\Gamma$.
+If $\Gamma=\mathbb{R}^d$, then the invariants $H_{\Phi}$ are precisely the classical invariants proposed by Hadwiger. The case where $\Gamma$ is a proper subgroup of $\mathbb{R}^d$, however, seems to be less explored. In this case we do not know whether equality of Hadwiger invariants is not just a necessary, but also a sufficient, condition for two polytopes of equal volume to be equidecomposable using translations by vectors in $\Gamma$.
 
-We remark that in the classical case $\Gamma=\mathbb{R}^{d}$, $0$-rank invariants have not been considered, as they vanish identically and thus do not provide any information. To the contrary, when $\Gamma$ is a proper subgroup of $\mathbb{R}^{d}$, $0$-flags do provide nontrivial invariants.
+We remark that in the classical case $\Gamma=\mathbb{R}^d$, 0-rank invariants have not been considered, as they vanish identically and thus do not provide any information. To the contrary, when $\Gamma$ is a proper subgroup of $\mathbb{R}^d$, 0-flags do provide nontrivial invariants.
 
-**5.3. Bounded remainder polytopes and Hadwiger invariants.** Now we consider the case when $\Gamma=\mathbb{Z}\alpha+\mathbb{Z}^{d}$. Using the characterization of the Riemann measurable bounded remainder sets, we can use Hadwiger invariants to give explicit necessary conditions for a polytope to be a BRS.
+5.3. **Bounded remainder polytopes and Hadwiger invariants.** Now we consider the case when $\Gamma=\mathbb{Z}\alpha+\mathbb{Z}^d$. Using the characterization of the Riemann measurable bounded remainder sets, we can use Hadwiger invariants to give explicit necessary conditions for a polytope to be a BRS.
 
 **Theorem 5.1.** *For a polytope $S$ in $\mathbb{R}^{d}$ to be a bounded remainder set, it is necessary that*
 
@@ -1211,7 +1239,7 @@ It might be that the condition given in Theorem 5.1 is also sufficient for $S$ t
 
 ### 5.4. Dimension one. Finite unions of intervals.
 
-Let us first discuss what Theorem 5.1 says in dimension one. The polytope $S$ is then just a finite union of disjoint intervals $[a_{j},b_{j}]$, and a $0$-flag $\Phi$ is simply a point $p$, dividing $\mathbb{R}$ into a positive and a negative part. The corresponding Hadwiger invariant $H_{\Phi}$ sums up the number of endpoints $a_{j}$, with one sign, and $b_{j}$, with the opposite sign, contained in the orbit $\{p+\gamma\,:\,\gamma\in\mathbb{Z}\alpha+\mathbb{Z}\}$. Theorem 5.1 states that $H_{\Phi}(S)=0$ for any chosen point $p$. Hence, for a finite union of intervals to be a set of bounded remainder it is necessary that any orbit contains an equal number of left and right endpoints. This is a consequence of a result due to Oren [23, Theorem A] which shows that the latter condition in fact characterizes the finite unions of intervals with bounded remainder.
+Let us first discuss what Theorem 5.1 says in dimension one. The polytope $S$ is then just a finite union of disjoint intervals $[a_{j},b_{j}]$, and a $0$-flag $\Phi$ is simply a point $p$, dividing $\mathbb{R}$ into a positive and a negative part. The corresponding Hadwiger invariant $H_{\Phi}$ sums up the number of endpoints $a_{j}$, with one sign, and $b_{j}$, with the opposite sign, contained in the orbit $\{p+\gamma:\gamma\in\mathbb{Z}\alpha+\mathbb{Z}\}$. Theorem 5.1 states that $H_{\Phi}(S)=0$ for any chosen point $p$. Hence, for a finite union of intervals to be a set of bounded remainder it is necessary that any orbit contains an equal number of left and right endpoints. This is a consequence of a result due to Oren [23, Theorem A] which shows that the latter condition in fact characterizes the finite unions of intervals with bounded remainder.
 
 **Theorem 5.2 (Oren).** *Let $S\subset\mathbb{R}$ be the union of $N$ disjoint intervals $[a_{j},b_{j}]$, $1\leqslant j\leqslant N$. Then $S$ is a bounded remainder set if and only if there exists a permutation $\sigma$ of $\{1,\ldots,N\}$ such that*
 
@@ -1221,7 +1249,7 @@ $$
 
 Thus, the necessity part in this result is a consequence of Theorem 5.1. For completeness of the exposition, we also include a proof of the (easier) sufficiency part.
 
-*Proof of the sufficiency part in Theorem 5.2.* Suppose that there exists a permutation $\sigma$ satisfying (5.3). For each $1\leqslant j\leqslant N$, denote by $\varphi_{j}$ the function $\mathds{1}_{[a_{j},b_{\sigma(j)}]}$ if $a_{j}<b_{\sigma(j)}$, or $-\mathds{1}_{[b_{\sigma(j)},a_{j}]}$ if $a_{j}>b_{\sigma(j)}$. The function $\sum_{j=1}^{N}\varphi_{j}$ then has the following properties: it has a jump discontinuity of magnitude $+1$ at each $a_{j}$ and of magnitude $-1$ at each $b_{j}$, it is constant between these jumps, and it vanishes off the interval $[\min S,\max S]$. This determines $\sum\varphi_{j}$ uniquely a.e. as the indicator function $\mathds{1}_{S}$. Hence, $\mathds{1}_{S}$ is a finite linear combination (with coefficients $\pm 1$) of indicator functions of bounded remainder intervals, due to (5.3) and the Hecke-Ostrowski Theorem 2.6. It follows that $S$ must be a BRS. $\square$
+*Proof of the sufficiency part in Theorem 5.2.* Suppose that there exists a permutation $\sigma$ satisfying (5.3). For each $1\leqslant j\leqslant N$, denote by $\varphi_{j}$ the function $\mathds{1}_{[a_{j},b_{\sigma(j)}]}$ if $a_{j}<b_{\sigma(j)}$, or $-\mathds{1}_{[b_{\sigma(j)},a_{j}]}$ if $a_{j}>b_{\sigma(j)}$. The function $\sum_{j=1}^{N}\varphi_{j}$ then has the following properties: it has a jump discontinuity of magnitude $+1$ at each $a_{j}$ and of magnitude $-1$ at each $b_{j}$, it is constant between these jumps, and it vanishes off the interval $[\min S,\max S]$. This determines $\sum\varphi_{j}$ uniquely a.e. as the indicator function $\mathds{1}_{S}$. Hence, $\mathds{1}_{S}$ is a finite linear combination (with coefficients $\pm1$) of indicator functions of bounded remainder intervals, due to (5.3) and the Hecke-Ostrowski Theorem 2.6. It follows that $S$ must be a BRS. $\square$
 
 ### 5.5. Dimension two. Convex polygons.
 
@@ -1229,47 +1257,47 @@ Consider now the case when $S$ is a convex polygon in $\mathbb{R}^{2}$. If $S$ i
 
 Let us first check that the vanishing of Hadwiger invariants is equivalent to $S$ being centrally symmetric and satisfying conditions (i) and (ii) in Theorem 3.
 
-Let $e$ be an edge of $S$, and consider the $1$-flag $\Phi$ defined by the line $l$ containing $e$. The set $S$ is convex, so there is at most one other edge $e'$ parallel to $e$. The condition $H_{\Phi}(S)=0$ guarantees that there is indeed such an edge $e'$, and the length of $e'$ equals that of $e$. Since this holds for any edge $e$, $S$ must be centrally symmetric. Furthermore, for every pair of parallel edges $e$ and $e'$ there must exist a vector $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$ such that $e'\subset l+\gamma$, where $l$ is the line containing $e$.
+Let $e$ be an edge of $S$, and consider the 1-flag $\Phi$ defined by the line $l$ containing $e$. The set $S$ is convex, so there is at most one other edge $e'$ parallel to $e$. The condition $H_{\Phi}(S)=0$ guarantees that there is indeed such an edge $e'$, and the length of $e'$ equals that of $e$. Since this holds for any edge $e$, $S$ must be centrally symmetric. Furthermore, for every pair of parallel edges $e$ and $e'$ there must exist a vector $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$ such that $e'\subset l+\gamma$, where $l$ is the line containing $e$.
 
-Now let again $e$ be an edge of $S$, and let $p$ be one of the endpoints of $e$. Consider the $0$-flag $\Phi$ defined by the point $p$ and the line $l$ containing $e$. The condition $H_{\Phi}(S)=0$ implies that if the other endpoint of $e$ does not belong to the orbit $\{p+\gamma:\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{2}\}$, then this orbit must contain the unique endpoint $p'$ of $e'$ whose contribution to the sum (5.2) would cancel that of $p$. This is illustrated in Figure 1, and implies condition (ii) in Theorem 3. Combined with the fact that $e'\subset l+\gamma$ for some $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$, this also implies condition (i).
+Now let again $e$ be an edge of $S$, and let $p$ be one of the endpoints of $e$. Consider the 0-flag $\Phi$ defined by the point $p$ and the line $l$ containing $e$. The condition $H_{\Phi}(S)=0$ implies that if the other endpoint of $e$ does not belong to the orbit $\{p+\gamma:\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{2}\}$, then this orbit must contain the unique endpoint $p'$ of $e'$ whose contribution to the sum (5.2) would cancel that of $p$. This is illustrated in Figure 1, and implies condition (ii) in Theorem 3. Combined with the fact that $e'\subset l+\gamma$ for some $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$, this also implies condition (i).
 
 **Figure 1.** A convex polygon $S$ with parallel edges $e$ and $e'$. Condition (ii) says that $e$ or $p'-p$ must lie in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$.
 
-[[figure: a convex polygon with parallel edges $e$ and $e'$, points $p$ and $p'$, and an arrowed segment from $p$ to $p'$]]
+[[figure: a convex polygon with parallel edges e and e', endpoints p and p', and a directed segment from p to p']]
 
 In a similar way one can see that conversely, if $S$ is centrally symmetric and satisfies (i) and (ii), then it has vanishing rank 0 and 1 Hadwiger invariants. An equivalent formulation of Theorem 3 is thus the following.
 
-**Theorem 5.3.** *Let $S$ be a convex polygon in $\mathbb{R}^{2}$. Then $S$ is a bounded remainder set if and only if $H_{\Phi}(S,\mathbb{Z}\alpha+\mathbb{Z}^{2})=0$ for all $0$- and $1$-flags $\Phi$.*
+**Theorem 5.3.** *Let $S$ be a convex polygon in $\mathbb{R}^{2}$. Then $S$ is a bounded remainder set if and only if $H_{\Phi}(S,\mathbb{Z}\alpha+\mathbb{Z}^{2})=0$ for all 0- and 1-flags $\Phi$.*
 
 We now turn to the proof of this theorem.
 
-*Proof of Theorem 5.3.* By Theorem 5.1, the vanishing of all rank 0 and 1 invariants is a necessary condition for $S$ to be a BRS, so only the proof of the sufficiency remains. We therefore suppose that $H_{\Phi}(S)=0$ for all $0$- and $1$-flags $\Phi$, and prove that $S$ is a BRS.
+*Proof of Theorem 5.3.* By Theorem 5.1, the vanishing of all rank 0 and 1 invariants is a necessary condition for $S$ to be a BRS, so only the proof of the sufficiency remains. We therefore suppose that $H_{\Phi}(S)=0$ for all 0- and 1-flags $\Phi$, and prove that $S$ is a BRS.
 
 As $S$ is a centrally symmetric polygon, it can be represented as the Minkowski sum of several line segments. By translating $S$, we may thus assume that it is of the form
 
 $$
-S=\left\{\sum_{i=1}^{n}t_{i}v_{i}\,:\,0\leqslant t_{i}<1\right\},
+S=\left\{\sum_{i=1}^{n}t_i v_i:0\leqslant t_i<1\right\},
 $$
 
-where the vectors $v_{1},\ldots,v_{n}$ denote $n$ consecutive edges, enumerated in counterclockwise order, among a total of $2n$ edges of $S$. This is illustrated in Figure 2. The proof is done by induction on $n$.
+where the vectors $v_1,\ldots,v_n$ denote $n$ consecutive edges, enumerated in counterclockwise order, among a total of $2n$ edges of $S$. This is illustrated in Figure 2. The proof is done by induction on $n$.
 
-In the case $n=2$, $S$ is a parallelogram spanned by two vectors $v_{1}$ and $v_{2}$. By conditions (i) and (ii) in Theorem 3, one of these vectors, say $v_{1}$, belongs to $\mathbb{Z}\alpha+\mathbb{Z}^{2}$, while the other vector satisfies $v_{2}+tv_{1}\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$ for some $t\in\mathbb{R}$. Thus, $S$ is a BRS by Theorem 3.8.
+In the case $n=2$, $S$ is a parallelogram spanned by two vectors $v_1$ and $v_2$. By conditions (i) and (ii) in Theorem 3, one of these vectors, say $v_1$, belongs to $\mathbb{Z}\alpha+\mathbb{Z}^{2}$, while the other vector satisfies $v_2+tv_1\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$ for some $t\in\mathbb{R}$. Thus, $S$ is a BRS by Theorem 3.8.
 
-Now assume that $n>2$. If all the vectors $v_{1},\ldots,v_{n}$ lie in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$, then $S$ is a BRS by Corollary 1. So suppose this is not the case, and without loss of generality assume that $v_{n}\notin\mathbb{Z}\alpha+\mathbb{Z}^{2}$. Condition (ii) then implies that the midpoints of the two edges parallel to $v_{n}$ differ by a vector in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$. This means that the vector $\gamma_{1}$, shown in Figure 2, is in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$. Again by (i) and (ii), one can find a point on the edge parallel to $v_{1}$ which differs from the origin by a vector $\gamma_{2}\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$ (again see Figure 2).
+Now assume that $n>2$. If all the vectors $v_1,\ldots,v_n$ lie in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$, then $S$ is a BRS by Corollary 1. So suppose this is not the case, and without loss of generality assume that $v_n\notin\mathbb{Z}\alpha+\mathbb{Z}^{2}$. Condition (ii) then implies that the midpoints of the two edges parallel to $v_n$ differ by a vector in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$. This means that the vector $\gamma_1$, shown in Figure 2, is in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$. Again by (i) and (ii), one can find a point on the edge parallel to $v_1$ which differs from the origin by a vector $\gamma_2\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$ (again see Figure 2).
 
-**Figure 2.** The convex polygon $S$ and the vectors $\gamma_{1},\gamma_{2}\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$.
+**Figure 2.** The convex polygon $S$ and the vectors $\gamma_1,\gamma_2\in\mathbb{Z}\alpha+\mathbb{Z}^{2}$.
 
-[[figure: a convex polygon $S$ with vectors $\gamma_{1}$ and $\gamma_{2}$ indicated, and edge labels $v_{1}$, $v_{2}$, $v_{3}$, and $v_{n}$]]
+[[figure: a convex polygon with the origin at a lower vertex, edge labels $v_1$, $v_2$, $v_3$, and $v_n$, arrows from the origin labeled $\gamma_1$ and $\gamma_2$, and an ellipsis]]
 
-We now partition the polygon $S$ into five subsets $S_{1},\ldots,S_{5}$, as illustrated in Figure 3, where the vector $w$ in the figure is defined by $w=v_{n}-\gamma_{2}$. Consider the union $A=S_{2}\cup S_{3}\cup S_{4}$. It is equidecomposable (using translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$) to the (disjoint) union $P=S_{3}\cup(S_{2}+\gamma_{1})\cup(S_{4}+\gamma_{2})$. Notice that $P$ is a parallelogram spanned by the vectors $\gamma_{1}$ and $\gamma_{2}$, and hence it is a BRS (by Theorem 1). By Proposition 4.1 it follows that $A$ is a BRS, which implies by Theorem 5.1 that $H_{\Phi}(A)=0$ for any 0- or 1-flag $\Phi$. From the additivity of $H_{\Phi}$ it follows that also $H_{\Phi}(B)=0$, where $B=S_{1}\cup S_{5}$. Notice that $B$ is equidecomposable to the disjoint union $S^{\prime}=(S_{1}-\gamma_{2})\cup(S_{5}-\gamma_{1})$, a convex polygon which is the Minkowski sum of $n-1$ line segments. We have $H_{\Phi}(S^{\prime})=H_{\Phi}(B)=0$, so by the induction hypothesis $S^{\prime}$ is a BRS. Again by Proposition 4.1 it follows that $B$ is a BRS. The set $S$ is thus a union of two disjoint bounded remainder sets $A$ and $B$. Hence, $S$ is a BRS. $\square$
+We now partition the polygon $S$ into five subsets $S_1,\ldots,S_5$, as illustrated in Figure 3, where the vector $w$ in the figure is defined by $w=v_n-\gamma_2$. Consider the union $A=S_2\cup S_3\cup S_4$. It is equidecomposable (using translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{2}$) to the (disjoint) union $P=S_3\cup(S_2+\gamma_1)\cup(S_4+\gamma_2)$. Notice that $P$ is a parallelogram spanned by the vectors $\gamma_1$ and $\gamma_2$, and hence it is a BRS (by Theorem 1). By Proposition 4.1 it follows that $A$ is a BRS, which implies by Theorem 5.1 that $H_\Phi(A)=0$ for any 0- or 1-flag $\Phi$. From the additivity of $H_\Phi$ it follows that also $H_\Phi(B)=0$, where $B=S_1\cup S_5$. Notice that $B$ is equidecomposable to the disjoint union $S'=(S_1-\gamma_2)\cup(S_5-\gamma_1)$, a convex polygon which is the Minkowski sum of $n-1$ line segments. We have $H_\Phi(S')=H_\Phi(B)=0$, so by the induction hypothesis $S'$ is a BRS. Again by Proposition 4.1 it follows that $B$ is a BRS. The set $S$ is thus a union of two disjoint bounded remainder sets $A$ and $B$. Hence, $S$ is a BRS. $\square$
 
-### 5.6. Dimension three and higher.
+**5.6. Dimension three and higher.**
 
 We have seen that the vanishing of Hadwiger invariants is a necessary and sufficient condition for $S$ to be a BRS in the case when $S$ is a finite union of intervals in dimension one, and when $S$ is a convex polygon in two dimensions. In higher dimensions, this condition is still necessary (Theorem 5.1), but we do not know if it is sufficient even when the polytope $S$ is convex.
 
 **Figure 3.** The partition of the convex polygon $S$.
 
-[[figure: A convex polygon $S$ partitioned into five regions $S_1$, $S_2$, $S_3$, $S_4$, and $S_5$, with interior arrows labeled $w$, $\gamma_2$, $\gamma_1$, and $w$.]]
+[[figure: a convex polygon $S$ partitioned into five regions $S_{1},\ldots,S_{5}$, with interior arrows labeled $w$, $\gamma_{2}$, $\gamma_{1}$, and $w$]]
 
 The condition that $S$ is centrally symmetric, obtained for a convex polygon in $\mathbb{R}^{2}$, remains a necessary condition for a convex polytope in $\mathbb{R}^{d}$ to be a BRS, in any dimension $d$. Moreover, also the $(d-1)$-dimensional faces of $S$ must be centrally symmetric. This is the assertion of Theorem 4, which we shall now prove:
 
@@ -1281,7 +1309,7 @@ Recall that we also gave a sufficient condition for a convex polytope to be a BR
 
 We mention another necessary condition which follows from Theorem 5.1, and which will be useful later on (here, the polytope $S$ need not be convex).
 
-**Theorem 5.4.** Let $S$ be a polytope in $\mathbb{R}^{d}$. If $S$ is a bounded remainder set, then any vertex of $S$ differs by a vector in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ from at least one other vertex.
+**Theorem 5.4.** *Let $S$ be a polytope in $\mathbb{R}^{d}$. If $S$ is a bounded remainder set, then any vertex of $S$ differs by a vector in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ from at least one other vertex.*
 
 *Proof.* Let $p$ be a vertex of $S$. Choose a sequence $p=F_{0}\subset\cdots\subset F_{d}=S$ of faces of $S$, and let $\Phi$ be a $0$-flag defined by the sequence of affine subspaces $V_{0}\subset\cdots\subset V_{d}$ satisfying $F_{j}\subset V_{j}$ $(0\leqslant j\leqslant d)$. We then have $\omega_{\Phi}(S)=\pm1$. Now consider the Hadwiger invariant $H_{\Phi}(S)$. Since $H_{\Phi}(S)=0$ by Theorem 5.1, there is at least one $0$-flag $\Psi=\Phi+\gamma$, where $0\neq\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$, such that $\omega_{\Psi}(S)=-\omega_{\Phi}(S)$. This means that there exists a sequence of faces $p^{\prime}=F_{0}^{\prime}\subset\cdots\subset F_{d}^{\prime}=S$ such that $F_{j}^{\prime}\subset V_{j}+\gamma$ for each $j=0,\ldots,d$. In particular, the two vertices $p$ and $p^{\prime}$ satisfy $p^{\prime}=p+\gamma$, and this confirms the claim. $\square$
 
@@ -1297,17 +1325,17 @@ $$
 F_{d-2}=\{0\}\times\{0\}\times I_{3}\times\cdots\times I_{d},\qquad F_{d-1}=\{0\}\times I_{2}\times I_{3}\times\cdots\times I_{d},
 $$
 
-are the only pair contributing to the sum (5.1), then by an appropriate choice of positive-negative half-spaces of the flag $\Phi$ we have $\omega_{\Phi}(S)=\operatorname{Vol}_{d-2}(F_{d-2})$.
+are the only pair contributing to the sum $(5.1)$, then by an appropriate choice of positive-negative half-spaces of the flag $\Phi$ we have $\omega_{\Phi}(S)=\operatorname{Vol}_{d-2}(F_{d-2})$.
 
-Now consider the Hadwiger invariant $H_{\Phi}$, which by Theorem 5.1 vanishes on $S$. This implies that there is a $(d-2)$-flag $\Psi=\Phi+\gamma$ for some nonzero $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$, such that $\omega_{\Psi}(S)$ is negative. Hence, there is a pair of faces $F_{d-2}^{\prime}\subset F_{d-1}^{\prime}$ of $S$ such that $F_{d-2}^{\prime}\subset V_{d-2}+\gamma$ and $F_{d-1}^{\prime}\subset V_{d-1}+\gamma$, and this pair must be one among the following two possible pairs:
+Now consider the Hadwiger invariant $H_{\Phi}$, which by Theorem 5.1 vanishes on $S$. This implies that there is a $(d-2)$-flag $\Psi=\Phi+\gamma$ for some nonzero $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$, such that $\omega_{\Psi}(S)$ is negative. Hence, there is a pair of faces $F'_{d-2}\subset F'_{d-1}$ of $S$ such that $F'_{d-2}\subset V_{d-2}+\gamma$ and $F'_{d-1}\subset V_{d-1}+\gamma$, and this pair must be one among the following two possible pairs:
 
-(i) $F_{d-2}^{\prime}=F_{d-2}+l_{2}e_{2}$ and $F_{d-1}^{\prime}=F_{d-1}$. In this case, $F_{d-2}+l_{2}e_{2}\subset V_{d-2}+\gamma$ implies that the vector $\gamma-l_{2}e_{2}$ has vanishing first and second entries. The first entry is simply $\gamma_{1}\in\mathbb{Z}\alpha_{1}+\mathbb{Z}$, and since $\alpha_{1}$ is irrational this implies that $\gamma\in\mathbb{Z}^{d}$. The second entry is $\gamma_{2}-l_{2}$, and since $\gamma\in\mathbb{Z}^{d}$ it follows that $l_{2}=\gamma_{2}\in\mathbb{Z}$.
+(i) $F'_{d-2}=F_{d-2}+l_{2}e_{2}$ and $F'_{d-1}=F_{d-1}$. In this case, $F_{d-2}+l_{2}e_{2}\subset V_{d-2}+\gamma$ implies that the vector $\gamma-l_{2}e_{2}$ has vanishing first and second entries. The first entry is simply $\gamma_{1}\in\mathbb{Z}\alpha_{1}+\mathbb{Z}$, and since $\alpha_{1}$ is irrational this implies that $\gamma\in\mathbb{Z}^{d}$. The second entry is $\gamma_{2}-l_{2}$, and since $\gamma\in\mathbb{Z}^{d}$ it follows that $l_{2}=\gamma_{2}\in\mathbb{Z}$.
 
-(ii) $F_{d-2}^{\prime}=F_{d-2}+l_{1}e_{1}$ and $F_{d-1}^{\prime}=F_{d-1}+l_{1}e_{1}$. In this case, it follows by a similar argument that $l_{1}\in\mathbb{Z}$.
+(ii) $F'_{d-2}=F_{d-2}+l_{1}e_{1}$ and $F'_{d-1}=F_{d-1}+l_{1}e_{1}$. In this case, it follows by a similar argument that $l_{1}\in\mathbb{Z}$.
 
 Thus we have shown that there is at most one $j$ for which $l_{j}$ is not an integer.
 
-We now show that if $l_{j}\notin\mathbb{Z}$ for some $j$, then $l_{j}$ must belong to $\mathbb{Z}\alpha_{j}+\mathbb{Z}$. Again, the argument is the same for any $j$, so consider the case $j=1$. Let $\Phi$ be a $(d-1)$-flag defined by the subspace $V_{d-1}=\operatorname{span}\{e_{2},\ldots,e_{d}\}$. The face $F_{d-1}=\{0\}\times I_{2}\times I_{3}\times\cdots\times I_{d}$ is the unique one contained in $V_{d-1}$, and we may suppose that $\omega_{\Phi}(S)=\operatorname{Vol}_{d-1}(F_{d-1})$. Since $H_{\Phi}(S)=0$ (Theorem 5.1), it follows that the parallel face $F_{d-1}^{\prime}=F_{d-1}+l_{1}e_{1}$ must satisfy $F_{d-1}^{\prime}\subset V_{d-1}+\gamma$ for some $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$. This implies that the vector $\gamma-l_{1}e_{1}$ has vanishing first entry, and therefore $l_{1}=\gamma_{1}\in\mathbb{Z}\alpha_{1}+\mathbb{Z}$. This completes the proof. $\square$
+We now show that if $l_{j}\notin\mathbb{Z}$ for some $j$, then $l_{j}$ must belong to $\mathbb{Z}\alpha_{j}+\mathbb{Z}$. Again, the argument is the same for any $j$, so consider the case $j=1$. Let $\Phi$ be a $(d-1)$-flag defined by the subspace $V_{d-1}=\operatorname{span}\{e_{2},\ldots,e_{d}\}$. The face $F_{d-1}=\{0\}\times I_{2}\times I_{3}\times\cdots\times I_{d}$ is the unique one contained in $V_{d-1}$, and we may suppose that $\omega_{\Phi}(S)=\operatorname{Vol}_{d-1}(F_{d-1})$. Since $H_{\Phi}(S)=0$ (Theorem 5.1), it follows that the parallel face $F'_{d-1}=F_{d-1}+l_{1}e_{1}$ must satisfy $F'_{d-1}\subset V_{d-1}+\gamma$ for some $\gamma\in\mathbb{Z}\alpha+\mathbb{Z}^{d}$. This implies that the vector $\gamma-l_{1}e_{1}$ has vanishing first entry, and therefore $l_{1}=\gamma_{1}\in\mathbb{Z}\alpha_{1}+\mathbb{Z}$. This completes the proof. $\square$
 
 ## 6. LINEAR MAPS AND BOUNDED REMAINDER SETS
 
@@ -1452,20 +1480,20 @@ $$
 
 The first equality follows from (6.4), for instance by Sylvester’s determinant identity. The second equality is obtained by using the expression (6.5) for $\beta$, together with the fact that $\operatorname{adj}(A)\cdot A=(\det A)\cdot I$ (where $I$ is the identity matrix) and equality (6.6).
 
-### 6.3. Linear maps and non-Riemann measurable sets.
+### 6.3. **Linear maps and non-Riemann measurable sets.**
 
-The proof of Theorem 5 given above depends on the characterization of the Riemann measurable bounded remainder sets (Corollary 3). We do not know whether the result can be extended to all bounded remainder sets, namely also those which are not Riemann measurable. Nevertheless, we shall now present a different argument which shows that this is true under the stronger assumption that $T(\mathbb Z\alpha+\mathbb Z^d)=\mathbb Z\beta+\mathbb Z^d$.
+The proof of Theorem 5 given above depends on the characterization of the Riemann measurable bounded remainder sets (Corollary 3). We do not know whether the result can be extended to all bounded remainder sets, namely also those which are not Riemann measurable. Nevertheless, we shall now present a different argument which shows that this is true under the stronger assumption that $T(\mathbb{Z}\alpha+\mathbb{Z}^d)=\mathbb{Z}\beta+\mathbb{Z}^d$.
 
-**Theorem 6.2.** Let $\alpha$ and $\beta$ be two irrational vectors in $\mathbb R^d$, and let $T$ be an invertible linear map on $\mathbb R^d$. Then the condition
+**Theorem 6.2.** *Let $\alpha$ and $\beta$ be two irrational vectors in $\mathbb{R}^d$, and let $T$ be an invertible linear map on $\mathbb{R}^d$. Then the condition*
 
 $$
-T(\mathbb Z\alpha+\mathbb Z^d)=\mathbb Z\beta+\mathbb Z^d
+T(\mathbb{Z}\alpha+\mathbb{Z}^d)=\mathbb{Z}\beta+\mathbb{Z}^d
 \tag{6.8}
 $$
 
-is equivalent to the following one: for every bounded, measurable set $S$ in $\mathbb R^d$ (not necessarily Riemann measurable), $S$ is a bounded remainder set with respect to $\alpha$ if and only if its image $T(S)$ is a bounded remainder set with respect to $\beta$.
+*is equivalent to the following one: for every bounded, measurable set $S$ in $\mathbb{R}^d$ (not necessarily Riemann measurable), $S$ is a bounded remainder set with respect to $\alpha$ if and only if its image $T(S)$ is a bounded remainder set with respect to $\beta$.*
 
-**Remark.** Condition (6.8) means that the mapping $U$ of Theorem 6.1 is a *bijection* over $\mathbb Z^d\times\mathbb Z$, which is the case if and only if $\det U=\pm 1$. Hence the irrational vectors $\beta$ and the invertible linear maps $T$ satisfying condition (6.8) for a given irrational vector $\alpha$ are parametrized by the $(d+1)\times(d+1)$ integer matrices with determinant $\pm 1$.
+**Remark.** Condition (6.8) means that the mapping $U$ of Theorem 6.1 is a *bijection* over $\mathbb{Z}^d\times\mathbb{Z}$, which is the case if and only if $\det U=\pm1$. Hence the irrational vectors $\beta$ and the invertible linear maps $T$ satisfying condition (6.8) for a given irrational vector $\alpha$ are parametrized by the $(d+1)\times(d+1)$ integer matrices with determinant $\pm1$.
 
 **Remark.** Notice that also in Corollary 5 it was not required that the sets are Riemann measurable, and that this case is not covered by Theorem 6.2.
 
@@ -1477,7 +1505,7 @@ $$
 \nu_M(\beta,T(S),y)=\sum_{n'=0}^{M-1}\chi_{T(S)}(y+n'\beta)
 $$
 
-where $y\in\mathbb R^d$, and observe that $\nu_M(\beta,T(S),y)$ is equal to the number of vectors $(m',n')\in\mathbb Z^d\times\mathbb Z$ satisfying the two constraints
+where $y\in\mathbb{R}^d$, and observe that $\nu_M(\beta,T(S),y)$ is equal to the number of vectors $(m',n')\in\mathbb{Z}^d\times\mathbb{Z}$ satisfying the two constraints
 
 $$
 0\leqslant n'\leqslant M-1,
@@ -1489,7 +1517,7 @@ y+n'\beta+m'\in T(S).
 \tag{6.10}
 $$
 
-By condition (6.8), the mapping $U:(m,n)\mapsto(m',n')$ is a bijection over $\mathbb Z^d\times\mathbb Z$. By (6.1) and (6.3), the two constraints (6.9) and (6.10) may thus be reformulated as
+By condition (6.8), the mapping $U:(m,n)\mapsto(m',n')$ is a bijection over $\mathbb{Z}^d\times\mathbb{Z}$. By (6.1) and (6.3), the two constraints (6.9) and (6.10) may thus be reformulated as
 
 $$
 0\leqslant rn+\langle q,m\rangle\leqslant M-1,
@@ -1501,9 +1529,9 @@ x+n\alpha+m\in S,
 \tag{6.12}
 $$
 
-where $x\in\mathbb R^d$ is the point such that $Tx=y$.
+where $x\in\mathbb{R}^d$ is the point such that $Tx=y$.
 
-According to (6.7) we have $(\det T)^{-1}(\det U)=r-\langle q,\alpha\rangle$, and $\det U=\pm 1$ since $U$ is a bijection over $\mathbb Z^d\times\mathbb Z$. Hence another reformulation of the constraint (6.11) is
+According to (6.7) we have $(\det T)^{-1}(\det U)=r-\langle q,\alpha\rangle$, and $\det U=\pm1$ since $U$ is a bijection over $\mathbb{Z}^d\times\mathbb{Z}$. Hence another reformulation of the constraint (6.11) is
 
 $$
 0\leqslant\pm\frac{n}{|\det T|}+\langle q,n\alpha+m\rangle\leqslant M-1
@@ -1520,11 +1548,13 @@ $$
 where $C_1$ is a constant not depending on $M$ or $y$. Thus, if we consider the following new set of constraints on the vector $(m,n)\in\mathbb{Z}^d\times\mathbb{Z}$, namely
 
 $$
-0\leqslant\frac{n}{|\det T|}\leqslant M-1, \tag{6.13}
+0\leq\frac{n}{|\det T|}\leq M-1,
+\tag{6.13}
 $$
 
 $$
-x+n\alpha+m\in S, \tag{6.14}
+x+n\alpha+m\in S,
+\tag{6.14}
 $$
 
 then the number of solutions differs from $\nu_M(\beta,T(S),y)$ by at most some constant $C_2$. But observe that the number of solutions to (6.13) and (6.14) is just
@@ -1536,13 +1566,15 @@ $$
 where
 
 $$
-N=\big\lfloor|\det T|\cdot(M-1)\big\rfloor+1. \tag{6.15}
+N=\left\lfloor|\det T|\cdot(M-1)\right\rfloor+1.
+\tag{6.15}
 $$
 
 To summarize, we have proved that
 
 $$
-|\nu_M(\beta,T(S),y)-\nu_N(\alpha,S,x)|\leqslant C_2, \tag{6.16}
+|\nu_M(\beta,T(S),y)-\nu_N(\alpha,S,x)|\leq C_2,
+\tag{6.16}
 $$
 
 where $N$ is related to $M$ by (6.15) and where $x$ is related to $y$ by $Tx=y$.
@@ -1551,33 +1583,32 @@ Now we can show that $T(S)$ is a BRS with respect to $\beta$. Indeed, we have
 
 $$
 \begin{aligned}
-|\nu_M(\beta,T(S),y)-M\mes T(S)|&\leqslant|\nu_M(\beta,T(S),y)-\nu_N(\alpha,S,x)|\\
-&+|\nu_N(\alpha,S,x)-N\mes S|\\
-&+|N\mes S-M\mes T(S)|.
+|\nu_M(\beta,T(S),y)-M\mes T(S)|
+&\leq|\nu_M(\beta,T(S),y)-\nu_N(\alpha,S,x)|\\
+&\quad+|\nu_N(\alpha,S,x)-N\mes S|\\
+&\quad+|N\mes S-M\mes T(S)|.
 \end{aligned}
 $$
 
 The first summand on the right hand side is bounded by (6.16). The second summand is bounded by some constant $C_3$ for a.e. $x$, since $S$ is a BRS with respect to $\alpha$. The last summand is equal to
 
 $$
-(\mes S)\cdot\Big|N-|\det T|\cdot M\Big|\leqslant C_4,
+(\mes S)\cdot\left|N-|\det T|\cdot M\right|\leq C_4,
 $$
 
 due to (6.15). We conclude that
 
 $$
-|\nu_M(\beta,T(S),y)-M\mes T(S)|\leqslant C
+|\nu_M(\beta,T(S),y)-M\mes T(S)|\leq C
 $$
 
 for every $M$ and a.e. $y\in Q=[0,1)^d$, where the constant $C$ depends neither on $M$ nor on $y$. This shows that $T(S)$ is a BRS with respect to $\beta$, and concludes the proof. $\square$
 
-## 7. Remarks
+## 7. REMARKS
 
-### 7.1.
+7.1. An interesting question which is left open concerns the completeness of Hadwiger invariants with respect to the group of translations by vectors belonging to a general subgroup $\Gamma$ of $\mathbb{R}^d$. The condition that $H_\Phi(S,\Gamma)=H_\Phi(S',\Gamma)$ for all $k$-flags $\Phi$ $(0\leq k\leq d-1)$ is necessary for two polytopes $S$ and $S'$ of the same volume to be equidecomposable using translations by vectors in $\Gamma$. Is this condition also sufficient?
 
-An interesting question which is left open concerns the completeness of Hadwiger invariants with respect to the group of translations by vectors belonging to a general subgroup $\Gamma$ of $\mathbb{R}^{d}$. The condition that $H_{\Phi}(S,\Gamma)=H_{\Phi}(S^{\prime},\Gamma)$ for all $k$-flags $\Phi$ $(0\leqslant k\leqslant d-1)$ is necessary for two polytopes $S$ and $S^{\prime}$ of the same volume to be equidecomposable using translations by vectors in $\Gamma$. Is this condition also sufficient?
-
-For our purpose, the case $\Gamma=\mathbb{Z}\alpha+\mathbb{Z}^{d}$ is important. An affirmative answer in this case would imply that the bounded remainder polytopes can be characterized by the condition that $H_{\Phi}(S,\mathbb{Z}\alpha+\mathbb{Z}^{d})=0$ for any $k$-flag $\Phi$ $(0\leqslant k\leqslant d-1)$.
+For our purpose, the case $\Gamma=\mathbb{Z}\alpha+\mathbb{Z}^d$ is important. An affirmative answer in this case would imply that the bounded remainder polytopes can be characterized by the condition that $H_\Phi(S,\mathbb{Z}\alpha+\mathbb{Z}^d)=0$ for any $k$-flag $\Phi$ $(0\leq k\leq d-1)$.
 
 7.2. Another problem concerns the characterization of bounded remainder sets which are not necessarily Riemann measurable. Recall that in Proposition 4.1, the sets $S$ and $S'$ were not required to be Riemann measurable. Can one extend Theorem 2 and prove that any two bounded remainder sets of the same measure (not necessarily Riemann measurable) are equidecomposable using translations by vectors in $\mathbb{Z}\alpha+\mathbb{Z}^{d}$ only?
 
@@ -1633,7 +1664,7 @@ and if $f$ is Riemann integrable then $S$ may be chosen to be a Riemann measurab
 On the other hand, some of the basic results on bounded remainder sets extend, with essentially the same proofs, to general functions of bounded remainder. In particular, this is so for the equivalence of the bounded remainder property and the existence of a bounded transfer function. Namely, $f$ is a bounded remainder function if and only if there exists a bounded, measurable function $g$ on $\mathbb{T}^{d}$ satisfying the cohomological equation
 
 $$
-f(x)-\int f=g(x)-g(x-\alpha)\quad\text{a.e.}
+f(x)-\int f=g(x)-g(x-\alpha) \quad \text{a.e.}
 $$
 
 By a classical theorem of Gottschalk and Hedlund [8, Theorem 14.11] if a bounded remainder function $f$ is continuous, then it admits a continuous transfer function $g$. What about the analog of Theorem 6? That is, if $f$ is a Riemann integrable function of bounded remainder, does it have a Riemann integrable transfer function? See [30, Theorem 1] where such a result is proved for the class of piecewise continuous functions in dimension one.

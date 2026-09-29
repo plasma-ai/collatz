@@ -19,3 +19,70 @@ canonical after: sha256 a2b62c969612a151208398b52d002a7188172b561aff5c57dfa154de
 - Rationals (p. 22): "Set K = Q(alpha_1, ..., alpha_q) and [K:Q] = N" now uses \mathbf{Q} in both places, matching "f(x, y) in Q[x, y]" on p. 21 (bold at 1600 dpi) and the paper's bold Z; the p. 22 Q glyphs show the heavier left arc and tail of the bold face with a lighter impression than p. 21.
 - Nothing else changed: the theorem, equations (1)-(14), the unnumbered displays, the remarks and the references were compared line by line with the page images and agree with the previous canonical.
 - Open: the exponent in "N <= n^n" (p. 22) is still read as n; at 1600 dpi the superscript shows no descender, so n^q cannot be confirmed from the scan. Both bounds hold mathematically. No page was left unread.
+
+## 2026-09-29T06:08Z passage check after the repair: house bars, prime-ideal subscripts, bold Q and Z, page-turn duplicate, "(903)" restored
+
+canonical after: sha256 4f62eb9774d95c8026e31433e26eb2f1eba6e4bc74e2c8085da7c2a4ed4ee670
+
+- Front matter and labels (pp. 20-21): survived. The preceding paper's tail and
+  the journal masthead are absent; the title is the level-1 heading, References
+  is level 2, and "1.", "2.", THEOREM, COROLLARY, "Proof of the theorem" and
+  "Remarks" are bold.
+- Two restored lines (p. 22 last line, p. 24 last line): survived. "Set r = r_1
+  + r_2 - 1. We can choose r independent units ... such that" and "It follows
+  from (11) and (12) that ... Hence by (7)" are present and joined to their
+  continuations; the stray "that" beside the first is fixed below.
+- Equation (1) and the corollary (pp. 21-22): survived. wz^m, the display
+  "m < c_1", \gg_{a,b,n}, "constant implied by \gg" and both c'z^n agree with
+  the page.
+- Proof, p. 22: re-applied in part. vwz^m, alpha_1, ..., alpha_q, the constants
+  c_3, c_4, c_6, c_7, c_8, c_9, the conjugate bar in alpha^{(i+r_2)}, n^n and
+  "alpha^{(i)} is real" survived. The house notation was lost: the repair put
+  the bar inside the absolute value (the absolute value of a conjugate); the
+  page prints the bar over the whole |alpha_i| (p. 22), |eta_j| in (2) (p. 23)
+  and |pi_k'| in (4) (p. 23), and all three are restored as \overline{|...|},
+  matching the unchanged "Here \overline{|alpha|} denotes" on the same line.
+- Proof, p. 23: re-applied in part. c_5 in (2), the single subscript under each
+  product, s = m/(m, {k_1, ..., k_q}), pi_k' in the factorisation of beta_i^h
+  and the tau/sigma embedding max survived; the prime ideals are \mathfrak p as
+  the repair set them. The two p-adic subscripts in the display "log
+  max(|beta_1|_p^h, |beta_2|_p^h) >= -A^{c_16}" (p. 24, top) were set as the
+  italic rational prime p; at 600 dpi the page prints the upright prime-ideal p
+  there, the same glyph as in the display before it, and both are restored as
+  \mathfrak p in the repair's face.
+- Proof, p. 24: survived. The exponents m^{cc_17}, m^{cc_19}, m^{cc_20},
+  m^{cc_24}, the m^{2cc_17} in (11), (12) and the line after, m < c_23, the
+  (tau) superscripts and beta_1'^h / beta_2'^h in (7) and after "by (7)" agree
+  with the page.
+- References and end matter (p. 25): re-applied in part. [1] "y^2 = x^3 + k",
+  [6] "Abschaetzung von Einheiten" and the address block survived; the received
+  lines survived in the repair's italics, but the printer's mark "(903)" at the
+  right of the second line was dropped and is restored after it.
+- "(x, y) = d" (p. 21): survived; the repair's spacing inside inline math
+  stands.
+- Open glyph "N <= n^n" (p. 22, first record): survived as n^n; at 600 dpi the
+  superscript still shows no descender.
+- Corollary hypothesis "m > e^e" (p. 22): survived.
+- Upright prime ideals (pp. 23-24): re-applied in part, see the p. 23 bullet.
+  Seven of the nine occurrences are \mathfrak p in the repair, which stands as
+  its choice of face; the two italic subscripts on p. 24 are the ones restored.
+- Bold Q on p. 22: re-applied. The repair set "K = Q(alpha_1, ..., alpha_q)"
+  and "[K:Q] = N" as \mathbb{Q} while keeping \mathbf{Q} for "f(x, y) in
+  Q[x, y]" on p. 21; the page prints the same bold face in all three, and both
+  p. 22 occurrences are back to \mathbf{Q}.
+- Line-by-line agreement of the theorem, (1)-(14), the unnumbered displays, the
+  remarks and the references (second record): survived; re-read against the
+  three spreads and no further difference found.
+- Open glyph n^n (p. 22, second record): survived, as above.
+- Page-turn duplicate (pp. 22-23), not in the earlier records: the repair kept
+  "such that" at the end of p. 22 and also the "that" that opens p. 23 as a
+  one-word paragraph before (2); the stray paragraph is removed.
+- Bold Z on p. 23, not in the earlier records: "b_{i,j} in Z" was \mathbb{Z}
+  while "x, y, m in Z" on p. 21 is \mathbf{Z}; the page prints the same bold Z
+  in both, so it is set as \mathbf{Z}.
+- Open: only the n^n exponent (p. 22) as recorded above; no page was left
+  unread. The repair's formatting stands where it differs from the earlier
+  canonical: "by" and the author line as separate paragraphs, displays on their
+  own lines between $$ fences, references as paragraphs rather than a list,
+  "Gelfond-Baker" with a hyphen, \cdots in g(x, y) and the fraction form of the
+  display after "by (7)".

@@ -6,15 +6,15 @@ RIHO TERRAS (Del Mar, Calif.)
 
 Define a function $X$ on the natural numbers $N = \{0, 1, 2, \ldots\}$ by setting $X(n) = 1$ when $n$ is odd and $X(n) = 0$ when $n$ is even. Now define a function $T$ mapping $N$ into itself by setting
 
-$$T_n = (3^{X(n)}n + X(n))/2.$$
+$$Tn = (3^{X(n)}n + X(n))/2.$$
 
-Note that if $n$ is odd then $T_n = (3n + 1)/2$ else $T_n = n/2$. Given an $n \in N$ the number $T_n$ is to be regarded as a successor to $n$. We shall be interested in analyzing the successor function $T$ when it is applied iteratively to $n$.
+Note that if $n$ is odd then $Tn = (3n + 1)/2$ else $Tn = n/2$. Given an $n \in N$ the number $Tn$ is to be regarded as a successor to $n$. We shall be interested in analyzing the successor function $T$ when it is applied iteratively to $n$.
 
-Before describing the principal result it will be convenient to introduce some additional notation. Set $T^0$ to be the identity function on $N$. If $T^k$ has been defined then define $T^{k+1}$ by setting $T_n^{k+1} = T(T_n^k)$.
+Before describing the principal result it will be convenient to introduce some additional notation. Set $T^0$ to be the identity function on $N$. If $T^k$ has been defined then define $T^{k+1}$ by setting $T^{k+1}n = T(T^k n)$.
 
-DEFINITION 0.1. Set $\chi(n) = k$ if $k$ is the smallest positive integer such that $T_n^k < n$. If no such integer exists set $\chi(n) = \infty$. The number $\chi(n)$ will be called the *stopping time* of $n$.
+DEFINITION 0.1. Set $\chi(n) = k$ if $k$ is the smallest positive integer such that $T^k n < n$. If no such integer exists set $\chi(n) = \infty$. The number $\chi(n)$ will be called the *stopping time* of $n$.
 
-Observe that $\chi(0) = \chi(1) = \infty$. The conjecture concerning $\chi$ is that $\chi(n)$ is finite for all $n \geq 2$. It is easy to see that this conjecture is true if and only if for every integer $n \geq 2$ there exists a positive integer $k$ such that $T_n^k = 1$. In this guise the problem has fascinated computer scientists [3] and has also circulated in popular mathematics circles [1]. In mathematical circles this problem is frequently referred to as the Collatz–Kakutani problem.
+Observe that $\chi(0) = \chi(1) = \infty$. The conjecture concerning $\chi$ is that $\chi(n)$ is finite for all $n \geq 2$. It is easy to see that this conjecture is true if and only if for every integer $n \geq 2$ there exists a positive integer $k$ such that $T^k n = 1$. In this guise the problem has fascinated computer scientists [3] and has also circulated in popular mathematics circles [1]. In mathematical circles this problem is frequently referred to as the Collatz–Kakutani problem.
 
 The principal result of this paper touching on this problem is the demonstration that $\chi$ possesses a well defined distribution function
 
@@ -22,7 +22,45 @@ $$ (0) \quad F(k) = \lim_{m\to\infty}(1/m)\mu\{n \leq m \mid \chi(n) \geq k\} $$
 
 where $\mu$ denotes the counting function. The distribution $F$ will be derived theoretically and it shall be demonstrated that $\lim_{k\to\infty}F(k) = 0$.
 
-Perhaps the most useful technique to evolve from the machinery developed is an extremely simple technique for computing actual values
+Perhaps the most useful technique to evolve from the machinery developed is an extremely simple technique for computing actual values of $F(k)$ for large $k$. This technique concerns the computation of *modified binomial coefficients* and is of general probabilistic interest. Although these coefficients were computed in the case $p = 1/2$, the method extends to arbitrary $p$ which need not be fixed from trial to trial.
+
+The various tables in this paper were computed on the Burroughs B6700 computer at the University of California, San Diego.
+
+The form of this paper has benefited from discussions with A. Garsia. In particular, by using the notation $Tn = (3^{X(n)} + X(n))/2$, he demonstrated how to give a more concrete representation of formulas which were previously otherwise defined. FitzGerald (unpublished) is said to have used a method of bounds to exclude the existence of loops of fairly large period.
+
+## 1. The distribution function of $\chi$
+
+Define a sequence of functions $X_0, X_1, X_2, \dots$ on $N$ by setting
+
+$$X_k(n) = X(T^k n) \quad \text{for } k = 0, 1, 2, \dots$$
+
+**THEOREM 1.1** (Remainder representation). *Let $S_i = (X_0 + X_1 + \dots + X_{i-1})$ and $\lambda_i(n) = 2^{-i} 3^{S_i(n)}$. The integer $T^k n$ has the decomposition*
+
+$$(1) \quad T^k n = \lambda_k(n)n + \varrho_k(n),$$
+
+*where*
+
+$$(2) \quad \varrho_k = (\lambda_k/2)(X_0 \lambda_1^{-1} + X_1 \lambda_2^{-1} + \dots + X_{k-1} \lambda_k^{-1}).$$
+
+Proof. We shall do an induction on $k$. The formulas hold in the case $k = 1$. Assume the formulas are true in the case $k \geq 1$. Now
+
+$$T^{k+1} n = T(T^k n) = 2^{-1} 3^{(X_k(n))} T^k n + 2^{-1} X_k(n).$$
+
+It follows that
+
+$$\lambda_{k+1}(n) = 2^{-(k+1)} 3^{(S_{k+1}(n))}$$
+
+and thus
+
+$$\begin{aligned} \varrho_{k+1}(n) &= (\lambda_{k+1}(n)/2)(X_0(n) \lambda_1^{-1}(n) + \dots + X_{k-1}(n) \lambda_k(n)^{-1}) + 2^{-1} X_k(n) \\ &= (\lambda_{k+1}(n)/2)(X_0(n) \lambda_1(n)^{-1} + \dots + X_k(n) \lambda_{k+1}(n)^{-1}). \quad \blacksquare \end{aligned}$$
+
+Next we shall prove a remarkable periodicity phenomenon concerning the *encoding representation* (of *length* $k$) which assigns to $n$ the vector $(X_0(n), X_1(n), \dots, X_{k-1}(n)) = E_k(n)$.
+
+**THEOREM 1.2** (Periodicity). *Two positive integers $n$ and $m$ have same encoding vectors $E_k(n) = E_k(m)$ if and only if $n \equiv m \bmod 2^k$.*
+
+Proof. The formula $T^i(n + r2^k) = T^i n + r2^{k-i} 3^{S_i}$ holds for $i = 0, 1, \dots, k$. Since $2^{k-i} 3^{S_i}$ is even for $0 \leq i \leq k-1$, it follows that
+
+$$X_i(n + r2^k) = X_i(n) \quad \text{for } i = 0, 1, \dots, k-1.$$
 
 Thus if $n \equiv m \mod 2^k$ then $n$ and $m$ have the same encoding vectors of length $k$.
 
@@ -38,7 +76,7 @@ $$
 A=[X_{i_0}=\varepsilon_0, X_{i_1}=\varepsilon_1,\ldots,X_{i_{k-1}}=\varepsilon_{k-1}]
 $$
 
-denote the set of integers $n\in[1,2^{(i_{k-1})}]$ satisfying the condition that $X_{i_j}(n)=\varepsilon_j$ for $j=0,1,\ldots,k-1$. Let $P_A$ denote the proportion of numbers in $[1,2^{(i_{k-1})}]$ which also lie in $A$.
+denote the set of integers $n\in[1,2^{(i_{k-1})}]$ satisfying the condition that $X_{i_j}(n)=\varepsilon_j$ for $j=0,1,\ldots,k-1$. Let $PA$ denote the proportion of numbers in $[1,2^{(i_{k-1})}]$ which also lie in $A$.
 
 **COROLLARY 1.4.** *The sequence $X_0,X_1,X_2,\ldots$ constitutes a family of independent random variables and the following formula holds for a vector $\{\varepsilon_i\}\in\Pi_0^{k-1}\{0,1\}$ and distinct integers $i_j\in N$*
 
@@ -72,7 +110,7 @@ T^k n<n,
 $$
 
 $$
-\varrho_k(n)/[1-\lambda_k(n)]<n.
+\varrho_k(n)/(1-\lambda_k(n))<n.
 $$
 
 Proof. The above claim is a consequence of the remainder representation (1). $\blacksquare$
@@ -83,7 +121,7 @@ Proof. By formula (1) we have $T^k n=\lambda_k(n)n+\varrho_k(n)$. If $\lambda_k(
 
 **THEOREM 1.9.** *If $\tau(n)=k$ then there exists a positive integer $M$ such that $m\in[n:k]$ and $m\geq M$ imply that $\chi(m)=k$.*
 
-Proof. Suppose that $\tau(n)=k$. Let $\sigma(n)=\varrho_k(n)/[1-\lambda_k(n)]$. By the periodicity theorem it follows that $\sigma$ is constant on $[n:k]$. Find $M$ so large that $\sigma(n)<n+M2^k$ holds. Then for integers $r\geq M$ we have $\sigma(n+r2^k)<n+M2^k\leq n+r2^k$. From Proposition 1.7 it follows that $T^k(n+r2^k)<(n+r2^k)$. Thus $\chi(n+r2^k)\leq k$, and since by Proposition 1.9 the relation $\tau(m)\leq\chi(m)$ always holds it follows that $\chi(n+r2^k)=k$ when $r\geq M$. $\blacksquare$
+Proof. Suppose that $\tau(n)=k$. Let $\sigma(n)=\varrho_k(n)/(1-\lambda_k(n))$. By the periodicity theorem it follows that $\sigma$ is constant on $[n:k]$. Find $M$ so large that $\sigma(n)<n+M2^k$ holds. Then for integers $r\geq M$ we have $\sigma(n+r2^k)<n+M2^k\leq n+r2^k$. From Proposition 1.7 it follows that $T^k(n+r2^k)<(n+r2^k)$. Thus $\chi(n+r2^k)\leq k$, and since by Proposition 1.9 the relation $\tau(m)\leq\chi(m)$ always holds it follows that $\chi(n+r2^k)=k$ when $r\geq M$. $\blacksquare$
 
 **DEFINITION 1.10.** Define $P[\tau=k]$ to be the proportion of numbers in $[1,2^k]$ satisfying the condition that $\tau(n)=k$, i.e. define
 
@@ -164,7 +202,7 @@ $$
 c(a,k)n(a,k)+c(a-1,k)n(a-1,k)=n(a,k+1).
 $$
 
-Proof. An admissible sequence of length $k+1$ arises from an active sequence of length $k$. If the sequence has $a$ zeros then the truncation obtained by omitting the last coordinate must have either $a$ or $a-1$ zeros. Conversely any two active sequences of length $k$ extend to admissible sequences. Moreover, distinct sequences extend to distinct sequences. Now $c(a,k)n(a,k)$ is just the number of active sequences of length $k$ having $a$ zeros; and similarly $c(a-1,k)n(a-1,k)$ is the number of active sequences of length $k$ having $a-1$ zeros. It follows that $n(a,k)=c(a,k)n(a,k)+c(a-1,k)n(a-1,k)$. ■
+Proof. An admissible sequence of length $k+1$ arises from an active sequence of length $k$. If the sequence has $a$ zeros then the truncation obtained by omitting the last coordinate must have either $a$ or $a-1$ zeros. Conversely any two active sequences of length $k$ extend to admissible sequences. Moreover, distinct sequences extend to distinct sequences. Now $c(a,k)n(a,k)$ is just the number of active sequences of length $k$ having $a$ zeros, and similarly $c(a-1,k)n(a-1,k)$ is the number of active sequences of length $k$ having $a-1$ zeros. It follows that $n(a,k)=c(a,k)n(a,k)+c(a-1,k)n(a-1,k)$. ■
 
 **COROLLARY 1.15.** *The inequality $n(a,k)\leq\binom{k}{a}$, where $\binom{k}{a}$ is the usual binomial coefficient, holds for all integers $a$ and $k$.*
 
@@ -174,7 +212,7 @@ Proof. The function $c(a,k)$ is a Boolean function. The inequality is therefore 
 
 $$P[\tau\geq k]=\sum_{a=0}^{k}n(a,k)/2^k=F(k).$$
 
-**THEOREM 1.17.** *The sequence $F(k)$ converges monotonically to 0.*
+**THEOREM 1.17.** *The sequence $F(k)$ converges monotonly to 0.*
 
 Proof. Consider an admissible sequence $\{\varepsilon_i\}$ in $\Pi_0^{k-1}\{0,1\}$. Let $a$ denote the number of zeros in this sequence, and let $b=k-a$. If $\{\varepsilon_i\}$ is active then $3^b/2^k>1$, whence $a<k(1-\gamma)$, where $\gamma$ is the constant defined by (8). If $\{\varepsilon_i\}$ is terminal then $3^b/2^k<1$, but because the last coordinate is zero and corresponding truncation is active, it follows that $3^b/2^{k-1}>1$, whence $a<(k-1)(1-\gamma)$. Thus $n(a,k)=0$ whenever $a>[k(1-\gamma)]$, where $[x]$ denotes the greatest integer function. Since $n(a,k)\leq\binom{k}{a}$ one is thus led to the relation
 
@@ -188,13 +226,13 @@ By the central limit theorem
 
 $$(14)\quad \lim_{k\to\infty}P\left(\frac{S_k-k/2}{\sqrt{k}/2}\leq x\right)=\Phi(x)=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{x}e^{-t^2/2}\,dt.$$
 
-Given $\epsilon>0$ there exists $x\in R$ such that $\Phi(x)<\epsilon$. Since $1-2\gamma<0$ there exists $K$ such that both of the following inequalities hold when $k\geq K$:
+Given $\varepsilon>0$ there exists $x\in R$ such that $\Phi(x)<\varepsilon$. Since $1-2\gamma<0$ there exists $K$ such that both of the following inequalities hold when $k\geq K$:
 
 $$k(1-2\gamma)<x\quad\text{and}\quad P((S_k-k/2)/(\sqrt{k}/2)\leq x).$$
 
 It follows that
 
-$$\sum_{a=0}^{[k(1-\gamma)]}\binom{k}{a}\frac{1}{2^k}<\epsilon$$
+$$\sum_{a=0}^{[k(1-\gamma)]}\binom{k}{a}\frac{1}{2^k}<\varepsilon$$
 
 holds whenever $k>K$. Thus $\lim_{k\to\infty}F(k)=0$. ■
 

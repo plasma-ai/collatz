@@ -57,7 +57,7 @@ $$
 \hat{\sigma}_\infty(X_0,\omega) := \frac{\sigma_\infty(X_0,\omega)-c_1\log X_0}{c_2(\log X_0)^{1/2}}, \tag{1.1}
 $$
 
-in which $c_1 = \left(\frac{1}{2}\log \frac{4}{3}\right)^{-1}$ and $c_2 = c_1^{3/2}\left(\frac{1}{2}\log 3\right)$, have distribution converging to the unit normal distribution $N(0,1)$ as $X_0 \to \infty$. Although this model with $n_0$ drawn from $U_{2^k}$ is rigorously proved to approximate the distribution of $T^{(\alpha k)}(n_0)$ only for $\alpha \leq 1$, empirically it is found that the approximation seems good all the way up to $\alpha = \left(\frac{1}{2}\log \frac{4}{3}\right)^{-1} = 6.95212$. Furthermore the agreement with the central limit approximation (1.1) is also reasonably good. Thus this random walk model appears to accurately describe “average” trajectories of $3x+1$ iterates.
+in which $c_1 = \left(\frac{1}{2}\log \frac{4}{3}\right)^{-1}$ and $c_2 = c_1^{3/2}\left(\frac{1}{2}\log 3\right)$, have distribution converging to the unit normal distribution $N(0,1)$ as $X_0 \to \infty$. Although this model with $n_0$ drawn from $U_{2^k}$ is rigorously proved to approximate the distribution of $T^{(\alpha k)}(n_0)$ only for $\alpha \leq 1$, empirically it is found that the approximation seems good all the way up to $\alpha = \left(\frac{1}{2}\log \frac{4}{3}\right)^{-1} \doteq 6.95212$. Furthermore the agreement with the central limit approximation (1.1) is also reasonably good. Thus this random walk model appears to accurately describe “average” trajectories of $3x+1$ iterates.
 
 Lagarias and Weiss [1992] have introduced two types of probabilistic models intended to simulate “extreme” trajectories of $3x+1$ iterates, that is, those attaining the largest value of the quantity $\sigma_\infty(n)/\log n$ for all $n \in [1,2^k]$. The first of these models is (the additive counterpart of) a repeated multiplicative random walk, which takes $2^k$ entirely independent multiplicative random walks as above, with the $n$-th such walk $\omega_n$ starting from $X_0 = n$. An analogous model statistic $\gamma_k$ to consider is the maximum value of $\sigma_\infty(n,\omega_n)/\log n$ over $1 \leq n \leq 2^k$. For this model, the authors showed that with probability one the values $\gamma_k$ tend to a limit $\gamma_{\mathrm{RW}}$ as $k \to \infty$; in symbols,
 
@@ -85,15 +85,13 @@ We say that two pruned $3x+1$ trees $\mathcal{T}_k^*(a)$ and $\mathcal{T}_k^*(b)
 
 We study the extreme (maximum and minimum) leaf counts $N^+(k)$ and $N^-(k)$ for the ensemble of all such trees of depth $k$. In Section 2 we present empirical data for all $k \leq 30$, which appeared in [Applegate and Lagarias 1995a]. These data suggest two conjectures concerning the asymptotic behavior of the extreme leaf counts as $k \to \infty$, which we call Conjecture C and the (stronger) Conjecture C#.
 
-We next ask: How well do repeated trials of the branching process models of [Lagarias and Weiss 1992] reproduce these empirical $3x+1$ data? We note that only the models $\mathcal{B}[3^j]$ for $j \geq 2$ can be
+We next ask: How well do repeated trials of the branching process models of [Lagarias and Weiss 1992] reproduce these empirical $3x+1$ data? We note that only the models $\mathcal{B}[3^j]$ for $j \geq 2$ can be reasonable models. The models $\mathcal{B}[1]$ and $\mathcal{B}[3]$ were already shown in [Lagarias and Weiss 1992, § 6] to fail to assign the correct distribution of residue classes mod 3 to the node labels. Besides this, and more importantly, $\mathcal{B}[1]$ and $\mathcal{B}[3]$ do not possess the following “strict branching” property of pruned $3x+1$ trees: every pruned $3x+1$ tree branches after at most four steps from any node. $\mathcal{B}[1]$ and $\mathcal{B}[3]$ can produce trees having arbitrarily long chains of nodes with no branching.
 
-(i) $\mathcal{T}_5(1)$ \qquad (ii) $\mathcal{T}_5(4)$ \qquad (iii) $\mathcal{T}_5^*(4)$
+(i) $\mathcal{T}_5(1)$ $\qquad$ (ii) $\mathcal{T}_5(4)$ $\qquad$ (iii) $\mathcal{T}_5^*(4)$
 
 **FIGURE 1.** $3x+1$ trees $\mathcal{T}_k(a)$ and “pruned” $3x+1$ tree $\mathcal{T}_k^*(a)$. Nodes $n \equiv 5 \bmod 9$ are circled to indicate that they have a preimage $T^{-1}(n) \equiv 0 \bmod 3$, and nodes $n \equiv 0 \bmod 3$ are indicated with a square.
 
 [[figure: Three tree diagrams labeled (i) $\mathcal{T}_5(1)$, (ii) $\mathcal{T}_5(4)$, and (iii) $\mathcal{T}_5^*(4)$; nodes congruent to $5$ modulo $9$ are circled and nodes congruent to $0$ modulo $3$ are square-marked.]]
-
-reasonable models. The models $\mathcal{B}[1]$ and $\mathcal{B}[3]$ were already shown in [Lagarias and Weiss 1992, § 6] to fail to assign the correct distribution of residue classes mod 3 to the node labels. Besides this, and more importantly, $\mathcal{B}[1]$ and $\mathcal{B}[3]$ do not possess the following “strict branching” property of pruned $3x+1$ trees: every pruned $3x+1$ tree branches after at most four steps from any node. $\mathcal{B}[1]$ and $\mathcal{B}[3]$ can produce trees having arbitrarily long chains of nodes with no branching.
 
 As far as one can tell, all the branching process models $\mathcal{B}[3^j]$ for $j \geq 2$ provide reasonable imitations of the $3x+1$ trees. Therefore in Section 3 we study the simplest of these models, which is $\mathcal{B}[9]$. We present data for $k \leq 30$ on the expected value of extreme leaf counts for a “repeated branching process” model that takes $R(k)$ independent trials using the branching process $\mathcal{B}[9]$. (Recall that $R(k)$ is the number of distinct tree structures of depth $k$.) These expected values for $k \leq 30$ appear consistent with Conjecture C, but exhibit larger variability than that empirically observed for the $3x+1$ data up to $k \leq 30$.
 
@@ -123,15 +121,13 @@ We remark that G. Wirsching [1994; 1995] has recently introduced other functions
 
 ## 2. $3x+1$ TREES
 
-In studying $3x+1$ trees we follow [Applegate and Lagarias 1995a]. Assign to each $a \not\equiv 0 \bmod 3$ the pruned tree $\mathcal{T}_k^*(a)$ of depth $k$ whose root node is labeled $a$ and whose other vertices at depth $j$ for $1 \leq j \leq k$ correspond to labels in the set $\{n : n \not\equiv 0 \bmod 3 \text{ and } T^{(j)}(n) = a\}$. Each node labeled $n$ at level $j$ is connected to that labeled $T(n)$ at level $j-1$: see Figure 2. The branching structure of the
+In studying $3x+1$ trees we follow [Applegate and Lagarias 1995a]. Assign to each $a \not\equiv 0 \bmod 3$ the pruned tree $\mathcal{T}_k^*(a)$ of depth $k$ whose root node is labeled $a$ and whose other vertices at depth $j$ for $1 \leq j \leq k$ correspond to labels in the set $\{n : n \not\equiv 0 \bmod 3 \text{ and } T^{(j)}(n) = a\}$. Each node labeled $n$ at level $j$ is connected to that labeled $T(n)$ at level $j-1$: see Figure 2. The branching structure of the pruned tree $\mathcal{T}_k^*(a)$ is completely determined by the value $a$ mod $3^{k+1}$.
 
-(i) $\mathcal{T}_5^*(7)$ attains $N^-(5)=2$ \qquad (ii) $\mathcal{T}_5^*(20)$ attains $N^+(5)=8$
+(i) $\mathcal{T}_5^*(7)$ attains $N^-(5)=2$ $\qquad$ (ii) $\mathcal{T}_5^*(20)$ attains $N^+(5)=8$
 
 **FIGURE 2.** Pruned $3x+1$ trees. The nodes that have labels $n \equiv 5 \bmod 9$ are circled; such nodes have a preimage $n'=\frac{1}{3}(2n-1)\equiv 0 \bmod 3$ in the corresponding unpruned tree.
 
 [[figure: Two branching tree diagrams: a left tree with a long vertical chain from 7 to 224 and a branch ending at 74, and a right tree rooted at 20 with branches ending at 23 and 7; some nodes are circled.]]
-
-pruned tree $\mathcal{T}_k^*(a)$ is completely determined by the value $a$ mod $3^{k+1}$.
 
 Let $N_k^*(a)$ denote the number of leaves at depth $k$ of $\mathcal{T}_k^*(a)$, and set
 
@@ -218,13 +214,11 @@ The multitype Galton–Watson branching process $\mathcal{B}[9]$ has individuals
 
 The model $\mathcal{B}[9]$ permits an unambiguous assignment of node labels to all nodes of a branching process tree, provided that a root node label is given. If $n$ is a node label at level $l$ and $n'$ is a node it is connected to at level $l+1$, we assign $n' = 2n$ or $\frac{2}{3}n$ according to whether the edge connecting $n$ to $n'$ is labeled even or odd. The Galton–Watson process with the node labels added and interpreted as locations of the individuals on the line $\mathbb{R}$ becomes a *branching random walk*; this is the term used for these models in [Lagarias and Weiss 1992]. The node labels are needed in that reference in order that the branching process can be viewed as imitating the growth of $3x+1$ iterates, but they play no role in this paper.
 
-Now let $X_k$ be a random variable equal to the number of leaves at depth $k$ of a sample tree drawn from the branching process $\mathcal{B}[9]$, starting from a
+Now let $X_k$ be a random variable equal to the number of leaves at depth $k$ of a sample tree drawn from the branching process $\mathcal{B}[9]$, starting from a single individual of type drawn uniformly from the set $\{1,2,4,5,7,8\}$. We are going to consider extreme value statistics for the quantity $(\frac{4}{3})^{-k}X_k$ for a specified number of repeated independent draws of such trees at depth $k$.
 
 **FIGURE 3.** Transitions of the branching process $\mathcal{B}[9]$. The parent (bottom) always yields a child by the map $n \mapsto 2n$ (edge label 0), and it yields a child by the multivalued map $n \mapsto \frac{1}{3}(2n-1)$ (edge label 1) if $n = 2$ or $8 \bmod 9$.
 
 [[figure: Parent (bottom) to children (top): $1 \to 2$, $4 \to 8$, and $7 \to 5$ have edge label 0; $2 \to 4$ has edge label 0 and $2$ has an edge label 1 to one of $1$, $4$, or $7$, with probability $\frac{1}{3}$ each; $5 \to 1$ has edge label 0; $8 \to 7$ has edge label 0 and $8$ has an edge label 1 to one of $2$, $5$, or $8$, with probability $\frac{1}{3}$ each.]]
-
-single individual of type drawn uniformly from the set $\{1,2,4,5,7,8\}$. We are going to consider extreme value statistics for the quantity $(\frac{4}{3})^{-k}X_k$ for a specified number of repeated independent draws of such trees at depth $k$.
 
 How many independent draws should one allow in such a “repeated branching process” model? A naïve model is to take $2\cdot 3^k$ draws, which corresponds to allowing all residue classes $a\bmod 3^{k+1}$ with $a\not\equiv 0\bmod 3$. An alternative is to take instead the smaller number $R(k)$ of possible distinct $3x+1$ tree structures $\mathcal{T}^*(a)$ of depth $k$. The quantities $R(k)$ still grow exponentially in $k$, and based on the data for $k\leq 30$, Applegate and Lagarias [1993] estimated (empirically) that
 
@@ -274,7 +268,7 @@ using the values of $R(k)$ from Table 1, drawing the root node uniformly from $\
 | 29 | 1009.74 | 10159.40 | 4199.75 | 0.240 | 2.419 |
 | 30 | 1331.40 | 13623.43 | 5599.67 | 0.238 | 2.433 |
 
-**TABLE 2.** Expected values of the branching process. The quantities $E[\widetilde{N}^{\pm}(k)]$ are defined in the opposite column, and calculated as explained in the sidebar on the next page. The last two columns are defined by $\widetilde{D}^{\pm}(k)=(\frac{4}{3})^{-k}E[\widetilde{N}^{\pm}(k)]$.
+**TABLE 2.** Expected values of the branching process. The quantites $E[\widetilde{N}^{\pm}(k)]$ are defined in the opposite column, and calculated as explained in the sidebar on the next page. The last two columns are defined by $\widetilde{D}^{\pm}(k)=(\frac{4}{3})^{-k}E[\widetilde{N}^{\pm}(k)]$.
 
 In this table, both $\widetilde{D}^{+}(k)=(\frac{4}{3})^{-k}E[\widetilde{N}^{+}(k)]$ and $\widetilde{D}^{-}(k)=(\frac{4}{3})^{-k}E[\widetilde{N}^{-}(k)]$ exhibit some initial fluctuations, and then $\widetilde{D}^{-}(k)$ appears to steadily decrease with $k$, while $\widetilde{D}^{+}(k)$ appears to steadily increase with $k$. This contrasts with the analogous quantities in Table 1, which appear to be roughly constant. If we computed these expected values $E[\widetilde{N}^{-}(k)]$ and $E[\widetilde{N}^{+}(k)]$ using $2\cdot 3^k$ draws instead of $R(k)$ draws, the disagreement with Table 1 would be even greater.
 
@@ -490,7 +484,7 @@ $$
 \begin{aligned}
 \operatorname{Prob}\{N(k)<r^k\}
 &\leq \exp(-\alpha^*2^{k-l})\\
-&=\exp(-\alpha^*c^*2^{(1-\bar c)k})\\
+&=\exp(-\alpha^*c^*c^{(1-i)k})\\
 &\leq \exp(-\alpha(1+\delta)^k)
 \end{aligned}
 $$
@@ -527,7 +521,7 @@ $$
 $$
 \mathbf{M}:=
 \begin{array}{c|cccccc}
-\backslashbox{\text{Type}}{\text{Type}} & 1 & 4 & 7 & 2 & 5 & 8\\
+\text{Type} & 1 & 4 & 7 & 2 & 5 & 8\\
 \hline
 1 & 0 & 0 & 0 & 1 & 0 & 0\\
 4 & 0 & 0 & 0 & 0 & 0 & 1\\
@@ -602,7 +596,7 @@ $$
 \mathbf{w}_\infty = w \cdot \mathbf{v},
 $$
 
-where $\mathbf{v}$ is a constant vector and $w$ is a one-dimensional positive random variable that is absolutely continuous, except for a possible jump at the origin. (The jump at the origin represents the probability of extinction.) Furthermore $\mathbf{v}$ is the (unique) left eigenvector corresponding to the maximal real eigenvalue $\rho$ of the mean matrix $\mathbf{M}$ of the Galton–Watson process; in our case $\mathbf{M}$ is given in (5.1), and $\mathbf{v} = \mathbf{e} = (1,\ldots,1)$.
+where $\mathbf{v}$ is a constant vector and $w$ is a one-dimensional positive random variable that is absolutely continuous, except for a possible jump at the origin. (The jump at the origin represents the probability of extinction.) Furthermore $\mathbf{v}$ is the (unique) left eigenvector corresponding to the maximal real eigenvalue $\rho$ of the mean matrix $\mathbf{M}$ of the Galton–Watson process; in our case $\mathbf{M}$ is given in (5.1), and $\mathbf{v} = \mathbf{e} = (1,1,\ldots,1)$.
 
 The conditional distribution
 
@@ -616,7 +610,7 @@ $$
 E[w \mid \text{initial type } i] = u_i,
 $$
 
-where $\mathbf{u}$ is a right eigenvector of $\mathbf{M}$, and the jump $q_i$ at the origin depends on the type $i$. The $q_i$ are just probabilities of extinction, so in the case of $\mathcal{B}[9]$ there are no jumps (all $q_i = 0$), and each conditional distribution $w_i$ is strictly positive on $\mathbb{R}^+$, by [Athreya and Ney 1972, § V.6, Theorem 2(iv)]. (A detailed proof of the positivity of $w$ for the single-type Galton–Watson process appears in [Athreya and Ney 1972, § II.5, Theorem 2]. See also [Kesten and Stigum 1966, Lemma 7].)
+where $\mathbf{u}$ is a right eigenvector of $\mathbf{M}$, and the jump $q_i$ at the origin depends on the type $i$. The $q_i$ are just probabilities of extinction, so in the case of $\mathcal{B}[9]$ there are no jumps (all $q_i = 0$), and each conditional distribution $w_i$ is strictly positive on $\mathbb{R}^+$, by [Athreiya and Ney 1972, § V.6, Theorem 2(iv)]. (A detailed proof of the positivity of $w$ for the single-type Galton–Watson process appears in [Athreiya and Ney 1972, § II.5, Theorem 2]. See also [Kesten and Stigum 1966, Lemma 7].)
 
 Now the random variables
 
@@ -636,11 +630,11 @@ $$
 \left(\frac{4}{3}\right)^{-k}\widetilde{N}_{\tau}^{+}(k) \to \infty.
 $$
 
-Theorem 5.2 follows. \(\square\)
+Theorem 5.2 follows. $\square$
 
 ## 6. AVERAGE LEAF COUNTS AND CONJECTURE $C^\#$
 
-We return to the study of $3x+1$ trees, and study fluctuations in the leaf counts of such trees caused by the branching pattern at the base of the tree, in its first $j$ levels. That is, we estimate the expected size of pruned $3x+1$ trees $\mathcal{T}_k^*(a)$ whose root node lies in a fixed congruence class $l \bmod 3^j$. This expected value is
+We return to the study of $3x+1$ trees, and study fluctuations in the leaf counts of such trees caused by the branching pattern at the base of the tree, in its first $j$ levels. That is, we estimate the expected size of pruned $3x+1$ trees $\mathcal{T}_k^*(a)$ whose root node lies in a fixed congruence clase $l \bmod 3^j$. This expected value is
 
 $$
 E_k^*[l \bmod 3^j] := 3^{j-(k+1)}
@@ -649,7 +643,7 @@ $$
 
 for $j \geq 1$.
 
-**Theorem 6.1.** *For each $j \geq 1$ and $l \ne 0 \bmod 3$ there is a positive constant $W[l \bmod 3^j]$ such that*
+**Theorem 6.1.** *For each $j \geq 1$ and $l \not\equiv 0 \bmod 3$ there is a positive constant $W[l \bmod 3^j]$ such that*
 
 $$
 E_k^*[l \bmod 3^j] = (W[l \bmod 3^j] + o(1))\left(\frac{4}{3}\right)^k \qquad (6.1)
@@ -661,7 +655,7 @@ as $k \to \infty$.
 
 $$
 \frac{1}{2 \cdot 3^k}
-\sum_{\substack{a \bmod 3^{k+1}\\a\ne 0 \bmod 3}}
+\sum_{\substack{a \bmod 3^{k+1}\\a\not\equiv 0 \bmod 3}}
 N_k^*(a)
 = \left(\frac{4}{3}\right)^k,\qquad (6.2)
 $$
@@ -670,7 +664,7 @@ which is proved in [Lagarias and Weiss 1992, Theorem 3.1].
 
 We first establish recursions for the quantities $E_k^*[l \bmod 3^j]$. The recursions are based on the bottom branching of the $3x+1$ tree, which depends on $l \bmod 9$, and is as follows:
 
-[[figure: Left: a vertical edge connects $l \bmod 3^j$ to $2l \bmod 3^j$, labeled $l=1,4,5,7 \bmod 9$. Right: two edges connect $l \bmod 3^j$ to $2l \bmod 3^j$ and $\frac{1}{3}(2l-1) \bmod 3^{j-1}$, labeled $l=2,8 \bmod 9$.]]
+[[figure: Left: a vertical edge connects $l \bmod 3^j$ to $2l \bmod 3^j$, labeled $l\equiv 1,4,5,7 \bmod 9$. Right: two edges connect $l \bmod 3^j$ to $2l \bmod 3^j$ and $\frac{1}{3}(2l-1) \bmod 3^{j-1}$, labeled $l\equiv 2,8 \bmod 9$.]]
 
 This gives the recursion
 
@@ -964,7 +958,7 @@ We now prove by induction on $j\geq 1$ that
 
 $$
 A[l\bmod 3^{j+1}]
-:=\sum_{k=0}^{2}X[l+k\cdot 3^j\bmod 3^{j+1}]=0.
+:=\sum_{k=0}^{2}X[l+k\cdot 3^j\bmod 3^{j+1}]=0
 \tag{6.14}
 $$
 

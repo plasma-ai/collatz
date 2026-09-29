@@ -12,7 +12,7 @@
 
 **PURL:** http://resolver.sub.uni-goettingen.de/purl?PID=PPN365956996\_0065|LOG\_0016
 
-## **Terms and Conditions**
+## **<u>Terms and Conditions</u>**
 
 The Goettingen State and University Library provides access to digitized documents strictly for noncommercial educational, research and private purposes and makes no warranty with regard to their use for other purposes. Some of our collections are protected by copyright. Publication and/or broadcast in any form (including electronic) requires prior written permission from the Goettingen State- and University Library.
 
@@ -74,23 +74,32 @@ Wie üblich bezeichne $|\,|=|\,|_\infty$ den archimedischen Betrag von $\mathbb{
 SATZ. Es seien $l,\sigma$ nichtnegative ganze Zahlen, $q=r/s\in\mathbb{Q}$, $(r,s)=1$, $|r|>1$, $s\geq1$, $h=h(q)=\max\{|r|,s\}$. $\alpha_i$, $i=1,\ldots,l$, seien von Null verschiedene rationale Zahlen, $\alpha_i/\alpha_j\ne q^n$ für alle $n\in\mathbb{Z}$ und $i\ne j$. Es sei $p$ prim oder $p=\infty$ und
 
 $$
-(2)\quad \gamma=\delta(p)+(\log |s|_p)/(\log h)<\Gamma=\Gamma(l,\sigma)=(2l(\sigma+1)+1-\sqrt{1+4l^2(\sigma+1)^2})/(2l(\sigma+1))
+\tag{2}
+\gamma=\delta(p)+(\log |s|_p)/(\log h)<\Gamma=\Gamma(l,\sigma)=
+(2l(\sigma+1)+1-\sqrt{1+4l^2(\sigma+1)^2})/(2l(\sigma+1))
 $$
 
 mit $\delta(\infty)=0$ und $\delta(p)=1$ für $p$ prim.
 
-$$(3)\quad L=h_0f(0)+\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}f^{(\tau)}(\alpha_j)$$
+$$
+(3)\quad L=h_0f(0)+\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}f^{(\tau)}(\alpha_j)
+$$
 
-sei eine Linearform in den Werten $f(0)$, $f^{(\tau)}(\alpha_j)$ mit ganzen rationalen Koeffizienten $h_0$, $h_{\tau,j}$, die nicht alle Null sind. Dann gilt: Für jedes $\epsilon>0$ gibt es eine effek-
-tiv berechenbare positive Konstante $\Lambda=\Lambda(q,p,\alpha_1,\ldots,\alpha_l,l,\sigma,\epsilon)$, so daß mit
+sei eine Linearform in den Werten $f(0)$, $f^{(\tau)}(\alpha_j)$ mit ganzen rationalen Koeffizienten $h_0$, $h_{\tau,j}$, die nicht alle Null sind. Dann gilt: Für jedes $\epsilon>0$ gibt es eine effektiv berechenbare positive Konstante $\Lambda=\Lambda(q,p,\alpha_1,\ldots,\alpha_l,l,\sigma,\epsilon)$, so daß mit
 
-$$\theta=\theta(l,\sigma,\gamma)=\frac{2l(\sigma+1)-1+\sqrt{1+4l^2(\sigma+1)^2}}{2-\gamma(2l(\sigma+1)+1+\sqrt{1+4l^2(\sigma+1)^2})}$$
+$$
+\theta=\theta(l,\sigma,\gamma)=\frac{2l(\sigma+1)-1+\sqrt{1+4l^2(\sigma+1)^2}}{2-\gamma(2l(\sigma+1)+1+\sqrt{1+4l^2(\sigma+1)^2})}
+$$
 
 und
 
-$$H=\max\{|h_0|,\ |h_{\tau,j}|\}$$
+$$
+H=\max\{|h_0|,\ |h_{\tau,j}|\}
+$$
 
-$$|L|_p>\Lambda H^{-\delta(p)-\theta-\epsilon}$$
+$$
+|L|_p>\Lambda H^{-\delta(p)-\theta-\epsilon}
+$$
 
 ist.
 
@@ -100,39 +109,52 @@ ist.
 
 Es sei
 
-$$f(x)=\sum_{n=0}^{\infty}k_nx^n,\quad f(0)\ne0,$$
+$$
+f(x)=\sum_{n=0}^{\infty}k_nx^n,\quad f(0)\ne0,
+$$
 
 und
 
-$$(4)\quad P(x)=P_0(x)=\sum_{n=0}^{m}\gamma_nk_nx^n$$
+$$
+(4)\quad P(x)=P_0(x)=\sum_{n=0}^{m}\gamma_nk_nx^n
+$$
 
 irgendein Polynom. Diesem wird mit Hilfe der Polynome
 
-$$(5)\quad P_\mu(x)=\sum_{n=\mu}^{m}\gamma_nk_{n-\mu}x^{n-\mu}$$
+$$
+(5)\quad P_\mu(x)=\sum_{n=\mu}^{m}\gamma_nk_{n-\mu}x^{n-\mu}
+$$
 
 ein Polynom $P^*(x)$ zugeordnet durch
 
-$$(6)\quad P^*(x)=\sum_{\mu=0}^{m}P_\mu(x).$$
+$$
+(6)\quad P^*(x)=\sum_{\mu=0}^{m}P_\mu(x).
+$$
 
 Man erhält im Konvergenzbereich von $f$
 
-$$(7)\quad \Delta(x)=P^*(x)-P^*(0)f(x)/f(0)=-\sum_{n=0}^{m}\gamma_n\sum_{j=n+1}^{\infty}k_jx^j.$$
+$$
+(7)\quad \Delta(x)=P^*(x)-P^*(0)f(x)/f(0)=-\sum_{n=0}^{m}\gamma_n\sum_{j=n+1}^{\infty}k_jx^j.
+$$
 
 Betrachtet man die Linearform (3), so folgt aus (7)
 
-$$(8)\quad h_0P^*(0)+\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}P^{*(\tau)}(\alpha_j)= \sum_{\tau=0}^{\sigma} \sum_{j=1}^{l} h_{\tau,j}\Delta^{(\tau)}(\alpha_j) + P^*(0)L/f(0).$$
+$$
+(8)\quad h_0P^*(0)+\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}P^{*(\tau)}(\alpha_j)= \sum_{\tau=0}^{\sigma}\sum_{j=1}^{l} h_{\tau,j}\Delta^{(\tau)}(\alpha_j) + P^*(0)L/f(0).$$
 
 Um zu einer guten unteren Abschätzung von $L$ zu kommen  
 hat man ein Polynom $P(x)$ zu finden, für das die Linear-  
 form
 
-$$(9)\quad h_0P^*(0) + \sum_{\tau=0}^{\sigma} \sum_{j=1}^{l} h_{\tau,j}P^{*(\tau)}(\alpha_j)$$
+$$
+(9)\quad h_0P^*(0) + \sum_{\tau=0}^{\sigma}\sum_{j=1}^{l} h_{\tau,j}P^{*(\tau)}(\alpha_j)
+$$
 
 eine von Null verschiedene ganze rationale Zahl ist, und  
 für das der Ausdruck
 
 $$
-\sum_{\tau=0}^{\sigma} \sum_{j=1}^{l} h_{\tau,j}\Delta^{(\tau)}(\alpha_j)
+\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l} h_{\tau,j}\Delta^{(\tau)}(\alpha_j)
 $$
 
 betragsmäßig möglichst klein wird.
@@ -147,30 +169,34 @@ $$
 wobei $q$ den Voraussetzungen im Satz genügen soll. Da die  
 Funktion (1) die Funktionalgleichung
 
-$$(10)\quad f(qx)=xf(x)+1$$
+$$
+(10)\quad f(qx)=xf(x)+1
+$$
 
 erfüllt, haben wir in diesem Falle für die Polynome $P_\mu$  
 die folgende Rekursion,
 
-$$(11)\quad P_{\mu+1}(x)=(P_\mu(qx)-P_\mu(0))/x,\quad \mu=0,1,\ldots,m-1.$$
+$$
+(11)\quad P_{\mu+1}(x)=(P_\mu(qx)-P_\mu(0))/x,\quad \mu=0,1,\ldots,m-1.
+$$
 
 Für das Ausgangspolynom $P(x)=P_0(x)$ wählen wir in Abän-  
 derung des Ansatzes von Skolem [6] das bezüglich aller  
 $\alpha_j$ unsymmetrische Polynom
 
-$$(12)\quad P(x)=Kx^{\nu+t+1}\prod_{j=1}^{l}Q_j(x);$$
+$$
+(12)\quad P(x)=Kx^{\nu+t+1}\prod_{j=1}^{l}Q_j(x);
+$$
 
 dabei sind $\nu,t\in\mathbb{N}$, $K\ne0$ ist eine Konstante, die später  
 noch festgelegt wird, und
 
-$$(13)\quad Q_j(x)=(x-\alpha_j)^{\sigma+1}\cdots(x/q^{\nu(j)-1}-\alpha_j)^{\sigma+1}\times$$
-
 $$
-(x/q^{\nu(j)}-\alpha_j)^\sigma(x/q^{\nu(j)+1}-\alpha_j)^{\sigma-1}\cdots
-$$
-
-$$
-(x/q^{\nu(j)+\sigma-1}-\alpha_j)
+\begin{aligned}
+(13)\quad Q_j(x)={}&(x-\alpha_j)^{\sigma+1}\cdots(x/q^{\nu(j)-1}-\alpha_j)^{\sigma+1}\times\\
+&(x/q^{\nu(j)}-\alpha_j)^\sigma(x/q^{\nu(j)+1}-\alpha_j)^{\sigma-1}\cdots\\
+&(x/q^{\nu(j)+\sigma-1}-\alpha_j)
+\end{aligned}
 $$
 
 mit
@@ -187,13 +213,15 @@ $$
 
 Dann lassen sich die beiden folgenden Hilfssätze beweisen, aus denen sich das Nichtverschwinden der Linearform (9) ergibt.
 
-### 3. Zwei Hilfsätze über Teilbarkeit
+### 3. Zwei Hilfssätze über Teilbarkeit
 
-Wir wählen eine Primzahl $\rho$ mit $\rho\mid r$. Für eine rationale Zahl $u/v$ setzen wir $\nu_\rho(u/v)=a$, falls $u/v=\rho^a u_1/v_1$, $\rho\nmid u_1$, $\rho\nmid v_1$, gilt. Aufgrund der Funktionalgleichung (10) können wir o.B.d.A. (vgl. Bundschuh und Shiokawa [2]) die $\alpha_j$ so anordnen, daß die Teilbarkeitsordnungen $\nu_\rho(q)=f\geq1$, $\nu_\rho(\alpha_j)=g_j$ in der folgenden Weise geordnet sind,
+Wir wählen eine Primzahl $\rho$ mit $\rho\mid r$. Für eine ratio-  
+nale Zahl $u/v$ setzen wir $\nu_\rho(u/v)=a$, falls $u/v=\rho^a u_1/v_1$, $\rho\nmid u_1$, $\rho\nmid v_1$, gilt. Aufgrund der Funktionalgleichung (10) können wir o.B.d.A. (vgl. Bundschuh und Shiokawa [2]) die $\alpha_j$ so anordnen, daß die Teilbarkeitsordnungen $\nu_\rho(q)=f\geq1$, $\nu_\rho(\alpha_j)=g_j$ in der folgenden Weise ge-  
+ordnet sind,
 
 $$
-0\leq g_1\leq g_2\leq\cdots\leq g_l<f.
 \tag{14}
+0\leq g_1\leq g_2\leq\cdots\leq g_l<f.
 $$
 
 Für die Konstante $K$ in (12) wählen wir nun den Wert
@@ -208,7 +236,8 @@ $$
 
 Für die Ordnungen $\nu_\rho(P^{*(\sigma-i)}(\alpha_j))$ und $\nu_\rho(P^*(0))$ ergeben sich dann die in den folgenden Hilfssätzen angegebenen Relationen.
 
-HILFSATZ 1. Es gibt Konstanten $C_{j,i}$ und eine positive Konstante $C$, die alle nicht von $\nu$ und $t$ abhängen, so daß für alle $j=1,\ldots,l$; $i=0,1,\ldots,\sigma$ und für $t\geq C$
+HILFSATZ 1. Es gibt Konstanten $C_{j,i}$ und eine posi-  
+tive Konstante $C$, die alle nicht von $\nu$ und $t$ abhängen, so daß für alle $j=1,\ldots,l$; $i=0,1,\ldots,\sigma$ und für $t\geq C$
 
 $$
 \nu_\rho(P^{*(\sigma-i)}(\alpha_j))=((\nu(j)+i-\nu)f+g_j-g_1)t+C_{j,i}
@@ -219,14 +248,15 @@ gilt.
 Beweis. Für alle $\mu\leq\nu+t+1$ haben wir, wegen (11), (12) und (13),
 
 $$
-P_\mu(x)=q^{\binom{t+2}{2}-\binom{\nu+t+2-\mu}{2}}\rho^{-e(\nu,t)}x^{\nu+t+1-\mu}\prod_{j=1}^{l}Q_{j,\mu}(x)
 \tag{15}
+P_\mu(x)=q^{\binom{t+2}{2}-\binom{\nu+t+2-\mu}{2}}\rho^{-e(\nu,t)}x^{\nu+t+1-\mu}\prod_{j=1}^{l}Q_{j,\mu}(x)
 $$
 
 mit
 
 $$
 Q_{j,\mu}(x)=(q^\mu x-\alpha_j)^{\sigma+1}\cdots(q^{\mu-\nu(j)+1}x-\alpha_j)^{\sigma+1}x
+$$
 
 $$(q^{\mu-\nu(j)}x-\alpha_j)^\sigma\cdots(q^{\mu-\nu(j)-\sigma+1}x-\alpha_j).$$
 
@@ -271,15 +301,15 @@ Q_{k,\nu(j)+i}^{\nu(j)+i}(x)
 \end{aligned}
 $$
 
-Faßt man die $\rho$-Potenzen in diesen Ausdrücken zusammen, so findet man, wegen (14),
+Faßt man die $\rho$-Potenzen in diesen Ausdrücken zusammen, so findet man, wegen $(14)$,
 
 $$
 \begin{aligned}
-v_\rho\bigl(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j)\bigr)
+\nu_\rho\bigl(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j)\bigr)
 ={}&\left\{\binom{t+2}{2}
 -\binom{\nu+t+2-\nu(j)-i}{2}\right\}f-e(\nu,t)\\
 &+(\nu+t+1-\nu(j)-i)g_j
-+v_\rho\left\{(\sigma-i)!\times
++\nu_\rho\left\{(\sigma-i)!\times
 \prod_{k=j+1}^{l}(\alpha_j-\alpha_k)^{\sigma+1}\right\}\\
 &+\sum_{k=1}^{j-1}\left((\sigma+1)\nu(k)g_k+
 \binom{\sigma+1}{2}g_k\right)\\
@@ -294,8 +324,8 @@ $$
 
 $$
 \begin{aligned}
-(\sigma+1)\left\{\sum_{k=1}^{j}\nu(k)g_k+
-\sum_{k=j+1}^{l}\nu(j)g_k\right\}+C_{j,i}^{*}
+&(\sigma+1)\left\{\sum_{k=1}^{j}\nu(k)g_k+
+\sum_{k=j+1}^{l}\nu(j)g_k\right\}+C_{j,i}^{*}\\
 &= ((\nu(j)+i-\nu)f+g_j-g_1)t+C_{j,i}
 \end{aligned}
 $$
@@ -306,14 +336,13 @@ $$
 \nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))-tg_j+C_{j,i}^{**}
 $$
 
-enthält. Daher kommt in jedem Koeffizienten von $P_{\nu(j)+i+k}$, $k\geq 1$, $\rho$ mindestens in der folgenden Potenz vor,
+enthält. Daher kommt in jedem Koeffizienten von $P_{\nu(j)+i+k}$, $k\geq1$, $\rho$ mindestens in der folgenden Potenz vor,
 
 $$
 \begin{aligned}
-\nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))-tg_j+C_{j,i}^{**}
-+(\nu+t+1-\nu(j)-i)f
-&=\nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))\\
-&\quad +(f-g_j)t+C_{j,i}^{***}.
+&\nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))-tg_j+C_{j,i}^{**}
++(\nu+t+1-\nu(j)-i)f\\
+&=\nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))+(f-g_j)t+C_{j,i}^{***}.
 \end{aligned}
 $$
 
@@ -321,23 +350,25 @@ Ist nun $t\geq\max\{|C_{j,i}^{***}|\}+1$, so folgt aus diesen Betrachtungen
 
 $$
 \begin{aligned}
-\nu_\rho(P^*(\sigma-i)(\alpha_j))
-&=\nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))\\
-&=((\nu(j)+i-\nu)f+g_j-g_1)t+C_{j,i}.
+&\nu_\rho(P^{*(\sigma-i)}(\alpha_j))
+=\nu_\rho(P_{\nu(j)+i}^{(\sigma-i)}(\alpha_j))=\\
+&((\nu(j)+i-\nu)f+g_j-g_1)t+C_{j,i}.
 \end{aligned}
 $$
 
 Damit ist Hilfsatz 1 bewiesen.
 
-HILFSATZ 2. Es gibt eine Konstante $C_{0,0}$, die nicht von $\nu$ und $t$ abhängt, so daß für alle $t>l(\sigma+1)$
+<u>HILFSATZ 2. Es gibt eine Konstante $C_{0,0}$, die nicht
+von $\nu$ und $t$ abhängt, so daß für alle $t>l(\sigma+1)$</u>
 
 $$
 \nu_\rho(P^*(0))=\binom{t+2}{2}f-tg_1+C_{0,0}
 $$
 
-ist.
+<u>ist.</u>
 
-Beweis. Aus (15) ergibt sich sofort $P_\mu(0)=0,\ \mu=0,1,\ldots,\nu+t$. Ferner haben wir
+<u>Beweis.</u> Aus (15) ergibt sich sofort $P_\mu(0)=0,\ \mu=$
+$0,1,\ldots,\nu+t$. Ferner haben wir
 
 $$
 \begin{aligned}
@@ -352,11 +383,11 @@ wobei, für alle $t>l(\sigma+1)$, $n=1,2,\ldots$,
 
 $$
 \begin{aligned}
-\nu_\rho(c_n)>\nu_\rho(c_0)
-&=\binom{t+2}{2}f-e(\nu,t)
-+\sum_{j=1}^{l}\left\{(\sigma+1)\nu(j)g_j
-+\binom{\sigma+1}{2}g_j\right\}\\
-&=\binom{t+2}{2}f-tg_1+C_{0,0}
+&\nu_\rho(c_n)>\nu_\rho(c_0)
+=\binom{t+2}{2}f-e(\nu,t)
++\sum_{j=1}^{l}\left\{(\sigma+1)\nu(j)g_j\right.\\
+&\left.\qquad+\binom{\sigma+1}{2}g_j\right\}
+=\binom{t+2}{2}f-tg_1+C_{0,0}
 \end{aligned}
 $$
 
@@ -364,9 +395,9 @@ gilt. Hieraus läßt sich sofort auf Hilfssatz 2 schließen.
 
 4. Abschätzungen für gewisse Werte von $P^*(x)$ und $\Delta(x)$
 
-Im Folgenden bedeuten $c_1, c_2, \ldots$ positive Konstanten, die nicht von $\nu$ und $t$ abhängen.
+Im Folgenden bedeuten $c_1$, $c_2$, $\ldots$ positive Konstanten, die nicht von $\nu$ und $t$ abhängen.
 
-HILFSATZ 3. Es gibt natürliche Zahlen $c_1, c_2$ so daß mit
+HILFSATZ 3. Es gibt natürliche Zahlen $c_1$, $c_2$ so daß mit
 
 $$
 \Omega=s^{f(\nu,t)}|r_\rho|^{c_1}b^{2l(\sigma+1)\nu+t+c_2},
@@ -396,7 +427,7 @@ $$
 l(\sigma+1)\binom{\nu+1}{2}
 $$
 
-ist der Exponent der größten Potenz von $q$, die in den Koeffizienten von $P_\nu(x)$ auftritt, der Exponent der kleinsten ist $\geq -c_4$. Aus (11) ergibt sich dann, daß die größten und kleinsten Potenzen von $q$, die in den Koeffizienten der Polynome $P_\mu(x)$, $\mu=\nu,\ldots,m$, auftreten, einen Exponenten haben, der höchstens gleich $f(\nu,t)$ ist und mindestens $-c_4$ beträgt. Ferner genügen die Potenzprodukte
+ist der Exponent der größten Potenz von $q$, die in den Koeffizienten von $P_\nu(x)$ auftritt, der Exponent der kleinsten ist $\geq-c_4$. Aus (11) ergibt sich dann, daß die größten und kleinsten Potenzen von $q$, die in den Koeffizienten der Polynome $P_\mu(x)$, $\mu=\nu,\ldots,m$, auftreten, einen Exponenten haben, der höchstens gleich $f(\nu,t)$ ist und mindestens $-c_4$ beträgt. Ferner genügen die Potenzprodukte
 
 $$
 \alpha_1^{i_1}\alpha_2^{i_2}\cdots\alpha_l^{i_l},
@@ -421,7 +452,7 @@ $$l(\sigma + 1)\nu - t + c_5.$$
 Leicht leitet man auch die Abschätzungen ab,
 
 $$
-\max\{|\Omega P^*(0)|,|\Omega P^{*(\tau)}(\alpha_j)|\}
+\max\{|\Omega P^*(0)|,\ |\Omega P^{*(\tau)}(\alpha_j)|\}
 \leq
 \begin{cases}
 \Omega c_6^{\nu+t}|q|^{f(\nu,t)}, & |q|>1,\\
@@ -433,24 +464,30 @@ Damit ist Hilfsatz 3 bewiesen.
 
 HILFSATZ 4. Es sei $p$ eine Primzahl oder $\infty$. Ist $|q|_p>1$, dann gilt
 
-$$|P^*(0)|_p\leq c_8^{\nu+t}|q|_p^{g(\nu,t)},$$
+$$
+|P^*(0)|_p\leq c_8^{\nu+t}|q|_p^{g(\nu,t)},
+$$
 
 wobei
 
-$$g(\nu,t)=\binom{t+2}{2}+l(\sigma+1)\left(\binom{\nu+t+1}{2}-\binom{t+2}{2}\right)+\binom{m-\nu-t}{2}$$
+$$
+g(\nu,t)=\binom{t+2}{2}+l(\sigma+1)\left(\binom{\nu+t+1}{2}-\binom{t+2}{2}\right)+\binom{m-\nu-t}{2}
+$$
 
 ist.
 
 Beweis. Wir haben
 
-$$P_{\nu+t+1}(x)=q^{\binom{t+2}{2}}\rho^{-e(\nu,t)}\prod_{j=1}^{l}Q_{j,\nu+t+1}(x).$$
+$$
+P_{\nu+t+1}(x)=q^{\binom{t+2}{2}}\rho^{-e(\nu,t)}\prod_{j=1}^{l}Q_{j,\nu+t+1}(x).
+$$
 
 Daher ist die höchste Potenz von $q$, die in den Koeffizienten von $P_\mu(x)$, $\mu=\nu+t+1,\ldots,m$, vorkommt, höchstens von der Ordnung
 
 $$
 \begin{aligned}
 &\binom{t+2}{2}+\sum_{j=1}^{l}\left\{(\sigma+1)\left(\binom{\nu+t+1}{2}-\binom{\nu+t+2-\nu(j)}{2}\right)\right.\\
-&\left.\qquad+\sigma(\nu+t+1-\nu(j))+\cdots+(\nu+t+2-\nu(j)-\sigma)\right\}+\binom{m-\nu-t}{2}\\
+&\qquad\left.+\sigma(\nu+t+1-\nu(j))+\cdots+(\nu+t+2-\nu(j)-\sigma)\right\}+\binom{m-\nu-t}{2}\\
 &\leq g(\nu,t)+c_9t.
 \end{aligned}
 $$
@@ -461,7 +498,9 @@ Zum Beweis unseres Satzes benötigen wir noch eine obere Schranke für $|\Delta^
 
 HILFSATZ 5. $p$ sei prim oder $\infty$. Ist $|q|_p>1$, so gilt für alle $j=1,\ldots,l$; $\tau=0,1,\ldots,\sigma$ und für alle $\nu\geq c_{10}$
 
-$$|\Delta^{(\tau)}(\alpha_j)|_p\leq c_{11}^{\nu+t}|q|_p^{\binom{t+2}{2}-\binom{\nu+t+2}{2}}.$$
+$$
+|\Delta^{(\tau)}(\alpha_j)|_p\leq c_{11}^{\nu+t}|q|_p^{\binom{t+2}{2}-\binom{\nu+t+2}{2}}.
+$$
 
 \underline{Beweis.} Nach (7) haben wir für $|q|_p > 1$
 
@@ -472,11 +511,12 @@ $$
 Hier ist $\gamma_n=0$ für $n=0,1,\ldots,\nu+t$. Daher wird
 
 $$
-\Delta^{(\tau)}(x)=-\sum_{n=\nu+t+1}^{m}\gamma_n\sum_{j=n+1}^{\infty}j(j-1)\cdots(j-\tau+1)k_jx^{j-\tau}
-$$
-
-$$
-=-\sum_{n=\nu+t+1}^{m}\gamma_n k_nx^{n-\tau}\sum_{j=n+1}^{\infty}j(j-1)\cdots(j-\tau+1)k_jx^{j-n}/k_n,
+\begin{aligned}
+\Delta^{(\tau)}(x)
+&=-\sum_{n=\nu+t+1}^{m}\gamma_n\sum_{j=n+1}^{\infty}j(j-1)\cdots(j-\tau+1)k_jx^{j-\tau}\\
+&=-\sum_{n=\nu+t+1}^{m}\gamma_nk_nx^{n-\tau}
+\sum_{j=n+1}^{\infty}j(j-1)\cdots(j-\tau+1)k_jx^{j-n}/k_n,
+\end{aligned}
 $$
 
 $\tau=0,1,\ldots,\sigma$.
@@ -516,7 +556,11 @@ $$
 
 und so erhalten wir
 
-$$(16)\quad |\Delta^{(\tau)}(\alpha_j)|_\infty\leq c_{14}^{\nu+t}|q|_\infty^{\binom{t+2}{2}-\binom{\nu+t+2}{2}},\quad j=1,\ldots,l;$$
+$$
+(16)\quad |\Delta^{(\tau)}(\alpha_j)|_\infty
+\leq c_{14}^{\nu+t}|q|_\infty^{\binom{t+2}{2}-\binom{\nu+t+2}{2}},
+\quad j=1,\ldots,l;
+$$
 
 $$
 \tau=0,1,\ldots,\sigma,
@@ -531,45 +575,39 @@ $$
 $$
 
 $$
-\leq c_{16}^{\nu+t}|q|_p^{\binom{t+2}{2}-\binom{\nu+t+2}{2}},\quad n=0,1,\ldots,m.
+\leq c_{16}^{\nu+t}|q|_p^{\binom{t+2}{2}-\binom{\nu+t+2}{2}},
+\quad n=0,1,\ldots,m.
 $$
 
 Ferner gilt
 
 $$
+\begin{aligned}
 \left|j(j-1)\cdots(j-\tau+1)k_jx^{j-n}/k_n\right|_p
-\leq
-\left|q^{\binom{n+1}{2}-\binom{j+1}{2}}x^{j-n}\right|_p
-$$
-
-$$
-=
-\left(|q|_p^{-(j+n+1)/2}|x|_p\right)^{j-n},
-\quad \tau=0,1,\ldots,\sigma;
-$$
-
-$$
-j=n+1,\ldots;\quad n=\nu+t+1,\ldots,m,
+&\leq \left|q^{\binom{n+1}{2}-\binom{j+1}{2}}x^{j-n}\right|_p\\
+&=(|q|_p^{-(j+n+1)/2}|x|_p)^{j-n},\quad \tau=0,1,\ldots,\sigma;\\
+j&=n+1,\ldots;\quad n=\nu+t+1,\ldots,m,
+\end{aligned}
 $$
 
 und damit folgt sofort, daß für alle $\nu\geq c_{17}$
 
 $$
 \tag{17}
+\begin{aligned}
 \left|\Delta^{(\tau)}(\alpha_j)\right|_p
-\leq c_{18}^{\nu+t}|q|_p^{\binom{t+2}{2}-\binom{\nu+t+2}{2}},
-\quad j=1,\ldots,l;
-$$
-
-$$
-\tau=0,1,\ldots,\sigma,
+&\leq c_{18}^{\nu+t}|q|_p^{\binom{t+2}{2}-\binom{\nu+t+2}{2}},
+\quad j=1,\ldots,l;\\
+\tau&=0,1,\ldots,\sigma,
+\end{aligned}
 $$
 
 gilt. Mit (16) und (17) ist Hilfsatz 5 gezeigt.
 
 ### 5. Beweis des Satzes
 
-Es sei $p$ eine Primzahl oder $\infty$ und $|q|_p>1$. Bezeichnen wir
+Es sei $p$ eine Primzahl oder $\infty$ und $|q|_p>1$. Bezeich-
+nen wir
 
 $$
 Y=\Omega\left(h_0P^*(0)+\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}P^{*(\tau)}(\alpha_j)\right).
@@ -582,31 +620,31 @@ $$
 Y=\Omega\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}\Delta^{(\tau)}(\alpha_j)+\Omega P^*(0)L.
 $$
 
-Nach Hilfsatz 3 ist $Y$ eine ganze rationale Zahl. Wir zeigen, daß man $t$ so wählen kann, daß $Y\ne0$ ist. Dafür setzen wir
+Nach Hilfsatz 3 ist $Y$ eine ganze rationale Zahl. Wir zei-
+gen, daß man $t$ so wählen kann, daß $Y\ne0$ ist. Dafür set-
+zen wir
 
 $$
-\nu_p(h_0)=D_{0,0},\quad
-\nu_p(h_{\tau,j})=D_{j,\tau},\quad j=1,\ldots,l;
+\nu_p(h_0)=D_{0,0},\quad \nu_p(h_{\tau,j})=D_{j,\tau},\quad j=1,\ldots,l;
 $$
 
 $$
 \tau=0,1,\ldots,\sigma
 $$
 
-($\infty$ ist zugelassen). Nach Hilfsatz 1 und Hilfsatz 2 gilt dann
+($\infty$ ist zugelassen). Nach Hilfsatz 1 und Hilfsatz 2 gilt
+dann
 
 $$
-\nu_p(h_0P^*(0))
-=\binom{t+2}{2}f-tg_1+C_{0,0}+D_{0,0}
-=s_{0,0},
+\nu_p(h_0P^*(0))=\binom{t+2}{2}f-tg_1+C_{0,0}+D_{0,0}=s_{0,0},
 $$
 
 $$
+\begin{aligned}
 \nu_p\left(h_{\tau,j}P^{*(\tau)}(\alpha_j)\right)
-=\left((\nu(j)+\sigma-\tau-\nu)f+g_j-g_1\right)t
-+C_{j,\sigma-\tau}+D_{j,\tau}
-=s_{j,\tau},
-\quad j=1,\ldots,l;
+&=\left((\nu(j)+\sigma-\tau-\nu)f+g_j-g_1\right)t\\
+&\quad+C_{j,\sigma-\tau}+D_{j,\tau}=s_{j,\tau},\quad j=1,\ldots,l;
+\end{aligned}
 $$
 
 $$
@@ -617,50 +655,69 @@ Ist $(j,\tau)\ne(j^*,\tau^*)$, $j,j^*\geq1$, dann wird
 
 $$
 \begin{aligned}
-&(\nu(j^*)+\sigma-\tau^*-\nu)f+g_{j^*}-g_1
--(\nu(j)+\sigma-\tau-\nu)f-g_j+g_1\\
-&\qquad=(\nu(j^*)-\nu(j)+\tau-\tau^*)f+g_{j^*}-g_j
-\ne0,
+&(\nu(j^*)+\sigma-\tau^*-\nu)f+g_{j^*}-g_1-(\nu(j)+\sigma-\tau-\\
+&\nu)f-g_j+g_1=(\nu(j^*)-\nu(j)+\tau-\tau^*)f+g_{j^*}-g_j\\
+&\ne0,
 \end{aligned}
 $$
 
 wegen $|\tau-\tau^*|\leq\sigma$, $|g_{j^*}-g_j|<f$. Sind daher $s_{j,\tau}$ und $s_{j^*,\tau^*}$ endlich, so gibt es höchstens eine natürliche Zahl $t$, für welche $s_{j,\tau}=s_{j^*,\tau^*}$ gilt. Ist $s_{0,0}$ endlich, so existieren für jedes endliche $s_{j,\tau}$, $j\geq1$, höchstens zwei Werte $t\in\mathbb{N}$ mit der Eigenschaft $s_{0,0}=s_{j,\tau}$. Daher gibt es eine endliche Menge $S$, die Anzahl ihrer Elemente sei $N$, von natürlichen Zahlen, so daß $Y$ für alle $t$, die nicht in $S$ liegen, nicht verschwindet. Für ein solches ganz rationales und von Null verschiedenes $Y$ gilt die Produktformel ($P$ enthält die Primzahlen und $\infty$)
 
-$$(19)\quad 1=|Y|_p\prod_{P\ne p}|Y|_P.$$
+$$
+\tag{19}
+1=|Y|_p\prod_{P\ne p}|Y|_P.
+$$
 
-Wir koppeln nun $\nu$ und $t$ so, daß wir, mit einer positiven Zahl $\beta$, $t=[\beta\nu]$ setzen ($[x]$ = größte ganze Zahl $\leq x$) und wählen $\beta$ und $\nu$ später so, daß $t\notin S$ gilt.
+Wir koppeln nun $\nu$ und $t$ so, daß wir, mit einer positiven Zahl $\beta$, $t=[\beta\nu]$ setzen ($[x]=$ größte ganze Zahl $\leq x$) und wählen $\beta$ und $\nu$ später so, daß $t\notin S$ gilt.
 
 Für $p=\infty$ folgt aus (18) und (19),
 
-$$(20)\quad 1\leq|Y|=|\Omega|\left|\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}\Delta^{(\tau)}(\alpha_j)+P^*(0)L\right|.$$
+$$
+\tag{20}
+1\leq |Y|=|\Omega|\left|\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}\Delta^{(\tau)}(\alpha_j)+P^*(0)L\right|.
+$$
 
 Aus den Hilfssätzen 3 und 5 ergibt sich
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \left|\Omega\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}\Delta^{(\tau)}(\alpha_j)\right|
 &\leq Hc_{19}^{\nu+t}s^{f(\nu,t)}\times\\
 |q|^{\binom{t+2}{2}-\binom{\nu+t+2}{2}}
 &\leq Hc_{20}^{\nu}\left(s/|r|^{\Gamma(\beta)}\right)^{\Gamma_1(\beta)\nu^2/2}=\\
 &Hc_{20}^{\nu}\left(h^{\delta(\infty)-\Gamma(\beta)}|s|_\infty\right)^{\Gamma_1(\beta)\nu^2/2}
-\end{aligned}$$
+\end{aligned}
+$$
 
 mit
 
-$$\Gamma_1(\beta)=l^2(\sigma+1)^2+l(\sigma+1)+1+2(l(\sigma+1)+1)\beta+\beta^2,$$
+$$
+\Gamma_1(\beta)=l^2(\sigma+1)^2+l(\sigma+1)+1+2(l(\sigma+1)+1)\beta+\beta^2,
+$$
 
-$$\Gamma(\beta)=(1+2\beta)/\Gamma_1(\beta).$$
+$$
+\Gamma(\beta)=(1+2\beta)/\Gamma_1(\beta).
+$$
 
 Ist $p$ prim, dann wird
 
-$$(21)\quad 1\leq |Y||Y|_p\leq |Y|\max\left\{\left|\Omega\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}\Delta^{(\tau)}(\alpha_j)\right|_p,$$
+$$
+\begin{aligned}
+\tag{21}
+1\leq |Y||Y|_p
+&\leq |Y|\max\left\{\left|\Omega\sum_{\tau=0}^{\sigma}\sum_{j=1}^{l}h_{\tau,j}\Delta^{(\tau)}(\alpha_j)\right|_p,\\
+&\qquad\left|\Omega P^*(0)L\right|_p\right\}.
+\end{aligned}
+$$
 
-$$|\Omega P^*(0)L|_p\right\}.$$
+Aus Hilfsatz 3 schließen wir auf
 
-Aus Hilfssatz 3 schließen wir auf
+$$
+\tag{22}
+|Y|\leq Hc_{21}^{\nu+t}h^{f(\nu,t)}.
+$$
 
-$$(22)\quad |Y|\leq Hc_{21}^{\nu+t}h^{f(\nu,t)}.$$
-
-Schließlich folgt aus Hilfssatz 5
+Schließlich folgt aus Hilfsatz 5
 
 $$
 \begin{aligned}
@@ -717,12 +774,13 @@ $$
 
 $$
 \begin{aligned}
-&= |L|_p H^{\delta(p)} c_{28}^{\nu} h^{\Gamma_1(1-\Gamma)\nu^2/2}\\
-&\leq |L|_p H^{\delta(p)} c_{29}^{\sqrt{\log H}} H^{(1+\epsilon)\Gamma_1(1-\Gamma)(\log h)/(-2\log R_p)}\\
-&= |L|_p H^{\delta(p)} c_{29}^{\sqrt{\log H}} \times\\
-&\quad \frac{(1+\epsilon)(1-\Gamma)(\log h)}{(\Gamma-\delta(p))\log h-\log |s|_p}\\
-&\times H\\
-&= |L|_p H^{\delta(p)} c_{29}^{\sqrt{\log H}} H^{(1+\epsilon)(1-\Gamma)/(\Gamma-\gamma)}\\
+&= |L|_p H^{\delta(p)}c_{28}^{\nu}h^{\Gamma_1(1-\Gamma)\nu^2/2}\\
+&\leq |L|_p H^{\delta(p)}c_{29}^{\sqrt{\log H}}
+H^{(1+\epsilon)\Gamma_1(1-\Gamma)(\log h)/(-2\log R_p)}\\
+&= |L|_p H^{\delta(p)}c_{29}^{\sqrt{\log H}}\times
+H^{(1+\epsilon)(1-\Gamma)(\log h)/((\Gamma-\delta(p))\log h-\log|s|_p)}\\
+&= |L|_p H^{\delta(p)}c_{29}^{\sqrt{\log H}}
+H^{(1+\epsilon)(1-\Gamma)/(\Gamma-\gamma)}\\
 &\leq |L|_p H^{\delta(p)+(1+2\epsilon)(1-\Gamma)/(\Gamma-\gamma)}
 \end{aligned}
 $$
@@ -730,21 +788,21 @@ $$
 für alle $H \geq c_{30}$. Dabei ist $(1-\Gamma)/(\Gamma-\gamma)=\theta$, und der  
 Satz ist bewiesen.
 
-Literatur
+<u>Literatur</u>
 
 1. BEZIVIN, J.-P.: Indépendance linéaire des valeurs des  
 solutions transcendantes de certaines équations fonc-  
-tionelles. Manuscr. Math. 61, 103-129 (1988)
+tionelles. Manuscr. Math. <u>61</u>, 103-129 (1988)
 
 2. BUNDSCHUH, P., SHIOKAWA, I.: A measure for the linear  
-independence of certain numbers. Result. Math. 7,  
+independence of certain numbers. Result. Math. <u>7</u>,  
 130-144 (1984)
 
 3. KATSURADA, M.: Linear independence measures for cer-  
-tain numbers. Result. Math. 14, 318-329 (1988)
+tain numbers. Result. Math. <u>14</u>, 318-329 (1988)
 
 4. MAIER, W.: Potenzreihen irrationalen Grenzwertes.  
-J. Reine Angew. Math. 156, 93-148 (1927)
+J. Reine Angew. Math. <u>156</u>, 93-148 (1927)
 
 5. PERRON, O.: Irrationalzahlen; 2. Aufl. New York:  
 Chelsea Publishing Company 1951
@@ -754,7 +812,7 @@ ar independence. Den 11te Skandinaviske Matematiker-
 kongress Trondheim 1949, 77-98 (1949)
 
 7. STIHL, Th.: Arithmetische Eigenschaften spezieller  
-Heinescher Reihen. Math. Ann. 268, 21-41 (1984)
+Heinescher Reihen. Math. Ann. <u>268</u>, 21-41 (1984)
 
 8. VÄÄNÄNEN, K., WALLISSER, R.: A linear independence  
 measure for certain p-adic numbers. Eingereicht

@@ -50,17 +50,15 @@ where $v$ with $1\leq v\leq A^{c_2}$ is an integer and
 
 $$g(x,y)=(x-\alpha_1y)^{k_1}\cdots(x-\alpha_qy)^{k_q}.$$
 
-Here $k_1,\ldots,k_q$ are positive integers and $\alpha_1,\ldots,\alpha_q$ are distinct algebraic integers and $g(x,y)$ is a binary form with rational integer as coefficients which, in absolute value, do not exceed $A^{c_3}$. Observe that $|\overline{\alpha_i}|\leq A^{c_4}$, $i=1,\ldots,q$. Here $\overline{|\alpha|}$ denotes the maximum of the absolute values of the conjugates of $\alpha$.
+Here $k_1,\ldots,k_q$ are positive integers and $\alpha_1,\ldots,\alpha_q$ are distinct algebraic integers and $g(x,y)$ is a binary form with rational integer as coefficients which, in absolute value, do not exceed $A^{c_3}$. Observe that $\overline{|\alpha_i|}\leq A^{c_4}$, $i=1,\ldots,q$. Here $\overline{|\alpha|}$ denotes the maximum of the absolute values of the conjugates of $\alpha$.
 
-Set $K=\mathbb{Q}(\alpha_1,\ldots,\alpha_q)$ and $[K:\mathbb{Q}]=N$. Then $N\leq n^n$. We suppose that there are $r_1$ real conjugate fields of $K$ and $2r_2$ complex conjugate fields of $K$ and that they are chosen in the usual manner. If $\alpha$ is in $K$, then $\alpha^{(i)}$ is real, $1\leq i\leq r_1$ and
+Set $K=\mathbf{Q}(\alpha_1,\ldots,\alpha_q)$ and $[K:\mathbf{Q}]=N$. Then $N\leq n^n$. We suppose that there are $r_1$ real conjugate fields of $K$ and $2r_2$ complex conjugate fields of $K$ and that they are chosen in the usual manner. If $\alpha$ is in $K$, then $\alpha^{(i)}$ is real, $1\leq i\leq r_1$ and
 
 $$\alpha^{(i+r_2)}=\overline{\alpha^{(i)}},\quad r_1+1\leq i\leq r_1+r_2.$$
 
 Set $r=r_1+r_2-1$. We can choose $r$ independent units $\eta_1,\ldots,\eta_r$ such that
 
-that
-
-$$(2)\quad \prod_{j=1}^{r}\log|\overline{\eta_j}|\leq c_5R,$$
+$$(2)\quad \prod_{j=1}^{r}\log\overline{|\eta_j|}\leq c_5R,$$
 
 where $R$ denotes the regulator of the field $K$. (For this choice, see Stark [7], p. 253.)
 
@@ -74,9 +72,9 @@ Put $\beta_i=x-\alpha_i y$ for $1\leq i\leq q$ and $[\pi_k]=\mathfrak p_k^h$ for
 
 $$\beta_i^h=\varrho_i\prod_{j=1}^{r}\eta_j^{b_{i,j}}\prod_{k=1}^{t}\pi_k'^{u_{i,k}}\gamma_i^s,$$
 
-where $\varrho_i$ is a root of unity of $K$, $b_{i,j}\in\mathbb{Z}$, $u_{i,j}$ are non-negative integers and $\gamma_i$ is an integer of $K$. Further $\pi_k'$ is an associate on $\pi_k$ and
+where $\varrho_i$ is a root of unity of $K$, $b_{i,j}\in\mathbf{Z}$, $u_{i,j}$ are non-negative integers and $\gamma_i$ is an integer of $K$. Further $\pi_k'$ is an associate on $\pi_k$ and
 
-$$(4)\quad \log|\overline{\pi_k'}|\leq\log|\operatorname{Norm}(\pi_k)|+c_{12}R\leq A^{c_{13}}.$$
+$$(4)\quad \log\overline{|\pi_k'|}\leq\log|\operatorname{Norm}(\pi_k)|+c_{12}R\leq A^{c_{13}}.$$
 
 By incorporating every $s$th power in $\gamma_i$, we may assume that the integers $b_{i,j}$ and $u_{i,j}$ satisfy
 
@@ -95,7 +93,7 @@ $$0\ne|\beta_1^h-\beta_2^h|_{\mathfrak p}=|(x-\alpha_1y)^h-(x-\alpha_2y)^h|_{\ma
 We can show that
 
 $$
-\log\max(|\beta_1|_p^h,|\beta_2|_p^h) \geq -A^{c_{16}}.
+\log\max(|\beta_1|_{\mathfrak p}^h,|\beta_2|_{\mathfrak p}^h) \geq -A^{c_{16}}.
 $$
 
 Now it follows from a result of Van der Poorten ([3], Theorem 2) on $p$-adic linear forms in logarithms and from the inequalities $p \leq B$, (2), (3), (4), (5) that
@@ -201,4 +199,4 @@ TATA INSTITUTE OF FUNDAMENTAL RESEARCH
 Bombay, India
 
 *Received on 14. 12. 1976*  
-*and in revised form on 24. 5. 1977*
+*and in revised form on 24. 5. 1977* (903)
