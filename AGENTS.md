@@ -52,17 +52,22 @@ each by an exact path line in `.gitattributes` under "Data assets over 1 MB", so
 small JSON and TSV files stay plain text; a change that lands such a file adds
 its line. The rendered pages and the images inside the conversion sidecars
 (`.tex/`, `.html/` and `.arxiv/` beside a library PDF) are covered by the
-pattern lines under "Sidecar members" instead of exact path lines. The
-converter's working output under `.convert/` is tracked as plain text whatever
-its size, so `mdconvert diff` reads it on any clone; it is the one exception to
-the 1 MB rule. The canonical conversions and everything under `.convert/` land
-byte-exact, since pre-commit's rewriting hooks skip them, and the converter's
-`.mdconvert.lock` files are git-ignored. History is not rewritten: the file is
-re-added as a pointer. Install Git LFS and run `git lfs install` once before
-cloning, so the clone fetches the PDFs. In a clone whose PDFs are still pointer
-text, run `git lfs install` inside the clone and then `git lfs pull`;
-`git lfs pull` alone leaves the PDFs as pointer text until the clone has the LFS
-filters.
+pattern lines under "Sidecar members" instead of exact path lines. Under
+`.convert/`, the converter's working output, git tracks only each work's
+records: its state file and ledger (`_state.json`, `_history.jsonl`), its review
+notes (`_notes.md`) and the repair's committed page payloads
+(`_execution/*/pages/*.md`), all plain text; the bulk renderings stay out. The
+managed block that `mdconvert ignore collatz/library` writes into
+`collatz/library/.gitignore` makes that choice and is itself tracked, so a clone
+keeps every canonical's seed and repair record, while `mdconvert diff` against a
+rendering needs a local pass first. The canonical conversions and the tracked
+records land byte-exact, since pre-commit's rewriting hooks skip them, and the
+converter's tree lock (`collatz/library/.mdconvert.lock`) is git-ignored.
+History is not rewritten: the file is re-added as a pointer. Install Git LFS and
+run `git lfs install` once before cloning, so the clone fetches the PDFs. In a
+clone whose PDFs are still pointer text, run `git lfs install` inside the clone
+and then `git lfs pull`; `git lfs pull` alone leaves the PDFs as pointer text
+until the clone has the LFS filters.
 
 ### Python tooling
 

@@ -52,7 +52,6 @@
 # Converter working output: plain text proved by hash, never normalized
 **/.convert/** -text
 # Converter renderings: review tooling folds them
-**/.convert/**/*.md linguist-generated=true
 
 # Data assets over 1 MB
 collatz/library/mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz filter=lfs diff=lfs merge=lfs -text

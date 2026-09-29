@@ -1,6 +1,6 @@
 # Adapted from GitHub Python .gitignore template (https://github.com/github/gitignore/blob/master/Python.gitignore)
 
-# The converter's lock files; its .convert/ trees are tracked as plain text
+# The converter's tree lock; the library's own .gitignore keeps its records tracked
 .mdconvert.lock
 
 # Scratch directory

@@ -399,8 +399,11 @@ source's text.
 Conversion sidecars sit beside the PDF. An arXiv source may carry `.arxiv/` (the
 fetched source at the held version), `.tex/` and `.html/` (its extracted source
 and rendered pages) in its folder, tracked as pulled bytes with binaries in LFS
-and never edited; `.convert/` holds the converter's working output; it is
-tracked as plain text and, like the canonical `author_year_slug.md` beside it,
+and never edited; `.convert/` holds the converter's working output; git tracks
+only its records there (each work's state file, ledger, review notes and repair
+page payloads), through the managed block `mdconvert ignore` writes into the
+library's `.gitignore`, and leaves the renderings to a local pass. What is
+tracked is plain text and, like the canonical `author_year_slug.md` beside it,
 kept out of the wiki by the exclude patterns in `collatz/.wiki/settings.json`
 and landed byte-exact: pre-commit's rewriting hooks skip the canonical and
 `.convert/`. The converter writes one canonical `author_year_slug.md` beside
