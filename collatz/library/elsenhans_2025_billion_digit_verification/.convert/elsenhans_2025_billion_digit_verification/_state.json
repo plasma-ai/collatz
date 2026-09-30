@@ -3,9 +3,10 @@
   "timestamp": "2026-09-28T15:51:03.801944Z",
   "run": "2026-09-28T11:29:26.109449Z",
   "mdconvert": "0.0.0",
-  "seed": "luna-repair",
+  "seed": "repair",
   "seed_sha256": "ebbf2bb845bb049a325c2eb3799c2fa350fbe7061092f561a92175eb5ad49552",
   "seed_origin": "auto",
+  "protected": null,
   "scan": false,
   "ocr": true,
   "probe": "t3",
@@ -40,18 +41,6 @@
       "notes": null,
       "similarity": null,
       "tokens": null
-    },
-    "luna-repair": {
-      "timestamp": "2026-09-28T15:51:03.791893Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
-      "status": "ok",
-      "seconds": 3474.756,
-      "pages": 4,
-      "chars": 8869,
-      "sha256": "ebbf2bb845bb049a325c2eb3799c2fa350fbe7061092f561a92175eb5ad49552",
-      "notes": null,
-      "similarity": 1.0,
-      "tokens": 1631
     },
     "marker": {
       "timestamp": "2026-09-28T09:24:34.707506Z",
@@ -124,10 +113,22 @@
       "notes": null,
       "similarity": null,
       "tokens": null
+    },
+    "repair": {
+      "timestamp": "2026-09-28T15:51:03.791893Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "status": "ok",
+      "seconds": 3474.756,
+      "pages": 4,
+      "chars": 8869,
+      "sha256": "ebbf2bb845bb049a325c2eb3799c2fa350fbe7061092f561a92175eb5ad49552",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 1631
     }
   },
   "executions": {
-    "luna-repair": {
+    "repair": {
       "generation": "2c30e611182d4918956c9f09e4f05727",
       "source_sha256": "3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262",
       "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=108232a2ff1e5d65b439a95e1d96f7176ed69c37c575b759aab186ea46c70727",
