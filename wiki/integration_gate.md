@@ -14,6 +14,8 @@ updated: 2026-09-05T00:00:00Z
 
 # integration_gate
 
+***
+
 `collatz screen` is an optional aid for integrating coordinated contributions
 with assigned scopes, claim-ID blocks, or custody constraints. It checks those
 constraints, refuted standing, generated-view freshness, and lint cleanliness;

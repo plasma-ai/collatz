@@ -13,6 +13,8 @@ updated: 2026-09-18T08:15:36Z
 
 # verification
 
+***
+
 Independent review tests mathematical uncertainty through fresh-context
 adversarial attack. A focused review can inform a research decision without
 asserting a claim tier. Tier 1 is earned only by surviving a whole-statement

@@ -11,6 +11,8 @@ updated: 2026-07-24T07:18:48Z
 
 # lean_wall_windows
 
+***
+
 The L175 claim folder (`lean/Collatz/Wall/L175_WindowedFormatInfeasibility/`) is
 the FIRST consumer of the L160 window vocabulary, so per the first-consumer rule
 that vocabulary lives as shared leaves INSIDE the folder, in plain

@@ -13,6 +13,8 @@ updated: 2026-09-06T00:00:00Z
 
 # approach_vetting
 
+***
+
 Research should try to resolve consequential mathematical problems. Construct
 objects, attempt proofs, seek useful estimates, and revise the argument when the
 mathematics demands it. The corpus supplies prior knowledge, including valuable

@@ -12,6 +12,8 @@ updated: 2026-07-24T07:57:12Z
 
 # lean_wall_layout
 
+***
+
 The Wall area (`lean/Collatz/Wall/`) carries eight claim folders and one
 area-shared vocabulary module:
 

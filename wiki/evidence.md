@@ -13,6 +13,8 @@ updated: 2026-09-17T00:00:00Z
 
 # evidence
 
+***
+
 ## Statements and proof scope
 
 Record the exact hypotheses, quantifiers, parameter ranges, and conclusion.

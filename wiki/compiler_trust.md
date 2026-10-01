@@ -12,6 +12,8 @@ updated: 2026-09-18T23:36:34Z
 
 # compiler_trust
 
+***
+
 ## The policy
 
 The owner ruled: "Proofs using the compiler are fine. Only if we close a full

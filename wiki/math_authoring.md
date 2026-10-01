@@ -14,6 +14,8 @@ updated: 2026-09-05T00:00:00Z
 
 # math_authoring
 
+***
+
 Anatomy (`wiki/anatomy.md`) is the law of what a claim folder contains; this
 page is how the `wiki` CLI behaves while you write one. Consult the relevant
 mechanics when retaining mathematics; they are not a checklist to complete

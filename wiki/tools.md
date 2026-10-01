@@ -14,6 +14,8 @@ updated: 2026-09-05T00:00:00Z
 
 # tools
 
+***
+
 `tools/` at the repository root is the shared Python package behind the corpus's
 machine evidence (distribution `collatz-tools`, import name `tools`, one console
 script `collatz`). Root `pyproject.toml` owns packaging, dependencies, and check

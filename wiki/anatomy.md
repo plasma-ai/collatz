@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 # anatomy
 
+***
+
 `collatz/` is one mathematical wiki whose children include:
 
 - `library/` holds source digests and individual literature results.

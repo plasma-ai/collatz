@@ -13,6 +13,8 @@ updated: 2026-09-17T00:00:00Z
 
 # research
 
+***
+
 ## Homes and identities
 
 The mathematical wiki's `research/` holds free-form approaches, unpublished

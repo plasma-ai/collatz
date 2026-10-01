@@ -15,6 +15,8 @@ updated: 2026-09-05T00:00:00Z
 
 # weaving
 
+***
+
 Anatomy (`wiki/anatomy.md`) rules that every wikilink woven between claims,
 literature, and corpus states *why* — a labeled edge, never a naked link. This
 page is how that edge is written so it is true, so it survives the tooling, and
