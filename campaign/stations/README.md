@@ -79,12 +79,15 @@ research CHALLENGE of admiral, scout, and crew; both pins live in step
 frontmatter only. The pinned Claude steps of an iteration share one Claude
 session: the harness passes the model on every launch and resumes the session
 for continuous steps, so a Fable PLAN and an Opus 5.5 ATTACK or CHALLENGE share
-the session with the model switched per step. Shipwright and engineer run
-CHALLENGE as Astra in a fresh thread (`detached: true`) with a short
-step-specific reading list. The surveyor runs every step on the node route.
-Librarian keeps one continuous Codex session within each iteration, with
-explicit `effort: high` in all five steps over its Astra/max node preset; it has
-no pinned Claude or detached step.
+the session with the model switched per step. WORK runs as Astra in a fresh
+thread (`detached: true`) in all five mixed stations, reading PREPARE's handoff
+note and a short step-specific list; the closing steps resume PREPARE's session
+and read WORK's checkpoint rewrite and artifacts. Shipwright and engineer also
+run CHALLENGE as Astra in a fresh thread with a short step-specific reading
+list. The surveyor runs every step on the node route. Librarian keeps one
+continuous Codex session within each iteration, with explicit `effort: high` in
+all five steps over its Astra/max node preset; it has no pinned Claude or
+detached step.
 
 A node `--model` or `--effort` override moves only the unpinned Astra settings,
 so a bounded node may launch with `--effort=high`; librarian's explicit step

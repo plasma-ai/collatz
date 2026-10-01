@@ -23,7 +23,7 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-ATTACK.md` | Opus 5.5 max, Claude session | work_timeout | optional | an Opus 5.5 construction or derivation could open the route | `--exclude=steps/02-ATTACK.md` |
-| `steps/03-WORK.md` | Astra, node session | work_timeout | core | always | |
+| `steps/03-WORK.md` | Astra, fresh thread | work_timeout | core | always | |
 | `steps/04-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/04-MANAGE.md` |
 | `steps/05-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/05-INTEGRATE.md` |
 | `steps/06-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/06-CHALLENGE.md` |

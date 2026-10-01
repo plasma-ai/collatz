@@ -78,11 +78,15 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
   `fractal radio send --parent --subject <subject> --priority <0-10> <message>`; continue, or stop with a stated limitation.
   The answer arrives in this node's inbox and is read at the next PREPARE.
   No interactive prompt is answered in a headless run, so never wait on one.
-- **Sessions.** Astra steps share one Codex session within an iteration and
-  the pinned Claude steps share one Claude session (the model is set per
-  step); each agent reads the other's actual artifacts, never its
-  conversation. Sessions reset at every iteration; the checkpoint carries the
-  frontier.
+- **Sessions.** PREPARE and the closing Astra steps share one Codex session
+  within an iteration; WORK runs in its own fresh Astra thread
+  (`detached: true`) and hands its result to the closing steps through the
+  checkpoint rewrite and the artifacts. The closing steps resume PREPARE's
+  session, which predates WORK, so they re-read the checkpoint and the artifacts
+  WORK changed and reconsider any assumption carried from PREPARE. The pinned
+  Claude steps share one Claude session (the model is set per step). Each agent
+  reads the other's actual artifacts, never its conversation. Sessions reset at
+  every iteration; the checkpoint carries the frontier.
 - **Checkpoint.** `$MEMORY_DIR/frontier.md` holds the current frontier: the
   iteration reference, the question, the input identity (revision and dirty
   bytes), artifact paths, the reading taken so far (each source read, at what
@@ -90,8 +94,9 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
   intake, and the next move. PREPARE reads it first; the last owner step of
   the iteration rewrites it, carrying the reading forward so a later iteration
   re-reads a source only to go deeper or for a changed use.
-- **Notes.** PLAN and CHALLENGE write only their notes, `$NODE_DIR/tmp/plan.md`
-  and `$NODE_DIR/tmp/challenge.md`, plus any private scratch they need under
+- **Notes.** PREPARE writes `$NODE_DIR/tmp/prepare.md` for WORK's fresh thread.
+  PLAN and CHALLENGE write only their notes, `$NODE_DIR/tmp/plan.md` and
+  `$NODE_DIR/tmp/challenge.md`, plus any private scratch they need under
   `$NODE_DIR/tmp/`; canonical artifacts are edited only by the author steps.
   ATTACK writes `$NODE_DIR/tmp/attack.md` beside its artifacts. Every note opens
   with the iteration reference, the question, the input identity, artifact

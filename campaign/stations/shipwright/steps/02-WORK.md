@@ -1,14 +1,21 @@
 ---
 requires_approval: false
+detached: true
 timeout: {{ work_timeout }}
 ---
 
 ## Work
 
-If PLAN is retained, read `$NODE_DIR/tmp/plan.md` against its header. Adopt,
-repair, or reject its advice with reasons. Own the faithful kernel construction
-and substantive composition of PREPARE's intake; adjudicate unresolved findings
-with reasons.
+This fresh Astra thread first reads the charter's first-read list, then
+`$NODE_DIR/tmp/prepare.md`, then `$NODE_DIR/tmp/plan.md` if PLAN is retained,
+each against its header, the checkpoint `$MEMORY_DIR/frontier.md`, and the
+commission with the artifacts it names. Hand the result to the closing steps
+through the checkpoint rewrite and the artifacts, never through conversation:
+they resume PREPARE's session and never see this one.
+
+Adopt, repair, or reject PLAN's advice with reasons. Own the faithful kernel
+construction and substantive composition of PREPARE's intake; adjudicate
+unresolved findings with reasons.
 
 Validate or establish the correspondence before encoding: every commissioned
 prose clause, its formal surface, and the independently examined argument must

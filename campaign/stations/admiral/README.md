@@ -23,7 +23,7 @@ inputs, actual authority and resources, and completion condition.
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
-| `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
+| `steps/02-WORK.md` | Astra, fresh thread | work_timeout | core | always | |
 | `steps/03-MANAGE.md` | Astra, node session | node | core | always | |
 | `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
 | `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |

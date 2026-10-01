@@ -1,16 +1,23 @@
 ---
 requires_approval: false
+detached: true
 timeout: {{ work_timeout }}
 ---
 
 ## Work
 
-If PLAN is retained, read `$NODE_DIR/tmp/plan.md` against its header. If
-ATTACK is retained, read `$NODE_DIR/tmp/attack.md` against its header. Consume
-the actual artifacts, PREPARE's early intake, and unresolved findings in the
-checkpoint, including those from steps no longer retained. Adopt, repair, or
-reject material findings with mathematical reasons, then carry the
-commissioned work yourself.
+This fresh Astra thread first reads the charter's first-read list, then
+`$NODE_DIR/tmp/prepare.md`, then `$NODE_DIR/tmp/plan.md` if PLAN is retained and
+`$NODE_DIR/tmp/attack.md` if ATTACK is retained, each against its header, the
+checkpoint `$MEMORY_DIR/frontier.md`, and the commission with the artifacts it
+names. Hand the result to the closing steps through the checkpoint rewrite and
+the artifacts, never through conversation: they resume PREPARE's session and
+never see this one.
+
+Consume the actual artifacts, PREPARE's early intake, and unresolved findings in
+the checkpoint, including those from steps no longer retained. Adopt, repair, or
+reject material findings with mathematical reasons, then carry the commissioned
+work yourself.
 
 Sustain the attack: work on the argument, construct the missing object, or
 seek a counterexample to the pivotal assertion. Test whether reductions help

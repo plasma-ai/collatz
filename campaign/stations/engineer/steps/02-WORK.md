@@ -1,14 +1,21 @@
 ---
 requires_approval: false
+detached: true
 timeout: {{ work_timeout }}
 ---
 
 ## Work
 
-Own the commissioned product and execution, unresolved findings, and
-substantive composition of early PREPARE intake. If PLAN is retained, read
-`$NODE_DIR/tmp/plan.md` against its header; adopt, repair, or reject its
-advice with reasons.
+This fresh Astra thread first reads the charter's first-read list, then
+`$NODE_DIR/tmp/prepare.md`, then `$NODE_DIR/tmp/plan.md` if PLAN is retained,
+each against its header, the checkpoint `$MEMORY_DIR/frontier.md`, and the
+commission with the artifacts it names. Hand the result to the closing steps
+through the checkpoint rewrite and the artifacts, never through conversation:
+they resume PREPARE's session and never see this one.
+
+Own the commissioned product and execution, unresolved findings, and substantive
+composition of early PREPARE intake. Adopt, repair, or reject PLAN's advice with
+reasons.
 
 Validate or establish one computational contract beside the product: consumer,
 exact inputs, domain, map and arithmetic conventions, API or output schema,

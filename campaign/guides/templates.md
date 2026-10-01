@@ -213,10 +213,10 @@ matches the package seed. `detached: false` is omitted instead, because omission
 follows the node mode and the station `config.json` already sets it. PLAN adds
 `agent: claude`, `model: claude-fable-5-1`, and `effort: max`; crew ATTACK and
 the research CHALLENGE add `agent: claude`, `model: claude-opus-5-5`, and
-`effort: max`; the construction CHALLENGE adds `detached: true` and nothing
-else. Librarian adds `effort: high` to every step without an agent, model, or
-detached override. WORK, INTEGRATE, RESOLVE, crew's ATTACK, and librarian's
-INVENTORY and EXTRACT add `timeout: {{ work_timeout }}`.
+`effort: max`; WORK in the five mixed stations and the construction CHALLENGE
+add `detached: true`. Librarian adds `effort: high` to every step without an
+agent, model, or detached override. WORK, INTEGRATE, RESOLVE, crew's ATTACK, and
+librarian's INVENTORY and EXTRACT add `timeout: {{ work_timeout }}`.
 
 A step's `timeout:` replaces the node `--step-timeout` for that step; the run
 and iteration deadlines still cap it. The other steps keep the node ceiling. At
@@ -233,8 +233,11 @@ Claude steps share the Claude session even when Astra steps run between them
 (the model is set per step), and Astra has its own Codex session; neither
 receives the other's conversation, so each handoff reads the actual changed
 artifacts. A `detached: true` step gets a fresh session and no extra mode text;
-it does not by itself establish scientific independence. Sessions reset at every
-iteration, so sustained work rides one private checkpoint,
+it does not by itself establish scientific independence. The later continuous
+steps resume the session the detached step did not join, so a detached WORK
+hands its result forward through the checkpoint rewrite and the artifacts, and
+PREPARE hands its intake to WORK through `$NODE_DIR/tmp/prepare.md`. Sessions
+reset at every iteration, so sustained work rides one private checkpoint,
 `$MEMORY_DIR/frontier.md`, with the same header fields as the notes: PREPARE
 reads it first and the last owner step of the iteration rewrites it. Its reading
 line is cumulative, each source read so far with its depth and where the finding

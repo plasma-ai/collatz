@@ -404,11 +404,13 @@ crew ATTACK and the research CHALLENGE pin Opus 5.5 (`claude-opus-5-5`) at
 `max`, in their frontmatter, and each pinned step keeps its route when the node
 model or effort is overridden. The pinned Claude steps share one Claude session
 within the iteration, with the model set per step; Astra uses a separate Codex
-session. Shipwright and engineer CHALLENGE run as Astra in a fresh thread; the
-surveyor runs every step on the node route. Librarian keeps all five steps in
-the continuous Codex session with explicit high effort; its separate Surveyor
-fidelity pass uses the max node route. Validate the deployed inventory rather
-than inferring this from a station name.
+session. WORK runs as Astra in a fresh thread in the five mixed stations and
+hands forward through the checkpoint rewrite and the artifacts; shipwright and
+engineer CHALLENGE run as Astra in a fresh thread; the surveyor runs every step
+on the node route. Librarian keeps all five steps in the continuous Codex
+session with explicit high effort; its separate Surveyor fidelity pass uses the
+max node route. Validate the deployed inventory rather than inferring this from
+a station name.
 
 Stations use native harness instructions plus the explicit reading named in
 their charters. Check that each agent can read the applicable documents from its

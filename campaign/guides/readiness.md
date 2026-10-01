@@ -140,7 +140,8 @@ separately from a surveyor's subject pin, including its frozen-read, isolation,
 permitted-hook, and private-handoff exceptions to generic procedures. After a
 source inventory change or renumbering, initialize a fresh node; reseed can
 leave obsolete same-width filenames active. Match distinct changed runtime
-behavior to real engine tests: within-lap sessions and next-lap reset,
+behavior to real engine tests: within-lap sessions and next-lap reset, the
+detached WORK's fresh session and the closing steps' resumption of PREPARE's,
 failure/timeout tails, force-save and recovery, child-state visibility, and
 final returns after the last intake point. Reuse adequate engine tests. Scripted
 providers can exercise transitions, but cannot certify mathematical judgment,

@@ -531,6 +531,8 @@ def expected_frontmatter(station, step_name, case):
                      effort='max')
     if station in ('shipwright', 'engineer') and step_name == 'CHALLENGE':
         front['detached'] = 'true'
+    if station in ('admiral', 'scout', 'crew', 'engineer', 'shipwright') and step_name == 'WORK':
+        front['detached'] = 'true'
     if step_name in WORK_STEPS[station]:
         front['timeout'] = case.work_timeout
     return front

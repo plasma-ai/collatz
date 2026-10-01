@@ -118,16 +118,19 @@ frontmatter only. The pinned Claude steps of an iteration share one Claude
 session, separate from Astra's Codex session: the harness passes the model on
 every launch and resumes the session for continuous steps, so a Fable PLAN and
 an Opus 5.5 ATTACK or CHALLENGE share the session with the model switched per
-step. Shipwright and engineer run CHALLENGE as Astra in a fresh thread with a
-short reading list. The surveyor is Astra by default; the whole-node Fable
-surveyor described in [[verification]] is the one sanctioned agent override, and
-no mixed station takes a node `--agent` override. Librarian uses a continuous
-Codex/Astra session with explicit `effort: high` on every step, over the same
-max node preset. A bounded node may lower its unpinned Astra steps with
-`--effort=high`; librarian's step pins stay high. Its separate focused Surveyor
-uses Astra at max. A parent may commission Fable only for a concrete unresolved
-dispute in that librarian handoff. Confirm the served route before attributing a
-result to a model.
+step. WORK runs as Astra in a fresh thread in the five mixed stations, reading
+PREPARE's handoff note and a short step-specific list, and hands its result to
+the closing steps through the checkpoint rewrite and the artifacts. Shipwright
+and engineer run CHALLENGE as Astra in a fresh thread with a short reading list.
+The surveyor is Astra by default; the whole-node Fable surveyor described in
+[[verification]] is the one sanctioned agent override, and no mixed station
+takes a node `--agent` override. Librarian uses a continuous Codex/Astra session
+with explicit `effort: high` on every step, over the same max node preset. A
+bounded node may lower its unpinned Astra steps with `--effort=high`;
+librarian's step pins stay high. Its separate focused Surveyor uses Astra at
+max. A parent may commission Fable only for a concrete unresolved dispute in
+that librarian handoff. Confirm the served route before attributing a result to
+a model.
 
 ## Postures
 
