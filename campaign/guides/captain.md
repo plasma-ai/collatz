@@ -193,12 +193,14 @@ admiral owns across the branches, the Lean bar below, the claim-ID range
 granted, the rule that each child's clarification ask is worded so a
 continuation does not repeat it, and the rule that a private-only child's scope
 names the gate's cache writes so its `test.sh` stays inside scope; it tells the
-top admiral to carry both rules down to the commissions its children write. It
-also carries, in one paragraph, the roots the node may write under and the tools
-it may run, and the form each shell command takes so the harness runs it without
-a prompt, because an unattended node cannot answer one. Stations come from the
-charters ([[stations]] "Choose by the work"): MANAGE and INTEGRATE are kept on
-every admiral and excluded on leaves.
+top admiral to carry the Lean bar and both rules down to the commissions its
+children write, so that every commission states whether its node may use Lean
+([[children]] "The constraint"). It also carries, in one paragraph, the roots
+the node may write under and the tools it may run, and the form each shell
+command takes so the harness runs it without a prompt, because an unattended
+node cannot answer one. Stations come from the charters ([[stations]] "Choose by
+the work"): MANAGE and INTEGRATE are kept on every admiral and excluded on
+leaves.
 
 **Claim-ID coordination.** Before the first launch, read the highest allocated
 ID from the generated ledger and grant the top admiral one open range above it.
@@ -507,12 +509,12 @@ examined and settled, so that the shipwright's readiness condition holds
 exploratory in a campaign; crew and scout compile no Lean, and a crew, scout,
 librarian, surveyor or engineer node runs no `lake` or `lean` command while its
 hook skips the Lean leg visibly by the inherited receipt ([[operations]] "The
-ordinary operating chain"). [[stations]] keeps exploratory Lean available to
-crew and scout in general; a campaign under this guide does not exercise that
-allowance, because a compile is never exploratory here. The shipwright station
-is the one path to a compile, and the top admiral commissions at most one
-shipwright at a time, holding the next until the previous has committed and
-settled; a branch admiral asks the top admiral before commissioning one.
+ordinary operating chain"). Every commission under this guide states whether its
+node may use Lean ([[children]] "The constraint"), and only a shipwright's says
+yes. The shipwright station is the one path to a compile, and the top admiral
+commissions at most one shipwright at a time, holding the next until the
+previous has committed and settled; a branch admiral asks the top admiral before
+commissioning one.
 
 **The standing rules.** The jobs cap `LEAN_NUM_THREADS` (default 4) is exported
 by `lean/scripts/gate.sh` before any Lake command, so an incremental gate

@@ -153,8 +153,9 @@ explains its Fractal execution. Continuing provisionally remains available when
 an audit is not worth commissioning; the standing must remain truthful.
 
 Dedicated Lean formalization follows verification and receives its own bounded
-commission. Attackers may use Lean earlier when it helps discover a proof, test
-a formulation, or expose a gap. An experimental sketch is distinct from a
-trusted corpus declaration. Follow the
-[Lean project rules](../../lean/README.md) for kernel admission and statement
-fidelity; early exploratory use grants no tier by itself.
+commission. Attackers may use Lean earlier, when the commission allows it, to
+help discover a proof, test a formulation, or expose a gap; a commission silent
+on Lean allows none. An experimental sketch is distinct from a trusted corpus
+declaration. Follow the [Lean project rules](../../lean/README.md) for kernel
+admission and statement fidelity; early exploratory use grants no tier by
+itself.

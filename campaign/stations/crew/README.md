@@ -1,8 +1,9 @@
 # crew
 
 Own a sustained mathematical attack and its editable proof sketch: derive,
-construct, compute, and use early Lean to advance the argument, and replace the
-decomposition when the mathematics warrants it within the assigned objective.
+construct, compute, and, when the commission allows it, use early Lean to
+advance the argument, and replace the decomposition when the mathematics
+warrants it within the assigned objective.
 Choose scout for a supported research choice, obstruction, or source finding;
 admiral for the combined argument and decisions of a coordinated program;
 shipwright for dedicated formalization of independently examined mathematics;

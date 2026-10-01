@@ -42,10 +42,10 @@ Scouting can precede a credible sketch. Scout develops mechanisms and tests
 questions that discriminate between them; a supported research choice, source
 finding, or precise obstruction can itself complete its commission. It may prove
 within the assigned scope. Crew owns a sustained attempt and keeps an editable
-sketch it may replace. Both can use Lean, computation, or new tools immediately
-when these advance the mathematics. A programming language never forces a
-station change. Ordinary bounded repairs also fit a core-steps Crew without an
-invented proof sketch.
+sketch it may replace. Both can use computation or new tools immediately, and
+Lean when the commission allows it, when these advance the mathematics. A
+programming language never forces a station change. Ordinary bounded repairs
+also fit a core-steps Crew without an invented proof sketch.
 
 Use Librarian when the product is a maintained holding, digest, or canonical
 source extraction. Scout still owns open-ended literature discovery and research
@@ -66,7 +66,8 @@ with the assessed scope and assumptions accessible. An examined conditional
 argument can be encoded conditionally without a tier-1 card or a new grading
 assignment. A review of one premise does not cover its surrounding argument.
 Missing readiness is a specific gap to report, not an automatic commission for
-another review. Exploratory Lean stays available to Crew and Scout.
+another review. Crew and Scout may use exploratory Lean when their commission
+allows it; a campaign run under the captain guide never allows it to them.
 
 Shipwright also owns supporting generators, exact prechecks, and evaluator
 optimization needed for its kernel product. A theorem, generated certificate,

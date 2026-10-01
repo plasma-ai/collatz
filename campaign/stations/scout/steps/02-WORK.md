@@ -22,8 +22,9 @@ out. When a lead becomes a sustained attack, start or update its editable
 sketch.
 
 Test the consequential uncertainty with whatever answers it: a direct
-derivation, a source comparison, a counterexample search, a computation, or
-exploratory Lean. Check the inputs and the precise property under test. For an
+derivation, a source comparison, a counterexample search, a computation, or,
+when the commission allows it, exploratory Lean. Check the inputs and the
+precise property under test. For an
 analytic probe, exhibit the inference and the hypotheses it consumes.
 
 For a computation, state the domain, arithmetic, coverage, expected failure, and

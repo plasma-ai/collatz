@@ -22,13 +22,14 @@ its interfaces is the useful product. This guide commissions no work and
 supplies no budget.
 
 Choose among admiral, scout, crew, surveyor, shipwright, engineer, and librarian
-by the commissioned product. Crew and scout can use early Lean and computation;
-shipwright owns dedicated formalization of independently examined mathematics,
-engineer owns a specified computational product or execution, and librarian owns
-source holdings, digests, and canonical extraction. Their separate recipes do
-not require splitting one useful assignment across nodes. Use the
-[station contracts](../stations/README.md) for the input contract and routing;
-each station README carries its step table and worked recipes.
+by the commissioned product. Crew and scout can use computation, and early Lean
+when the commission allows it; shipwright owns dedicated formalization of
+independently examined mathematics, engineer owns a specified computational
+product or execution, and librarian owns source holdings, digests, and canonical
+extraction. Their separate recipes do not require splitting one useful
+assignment across nodes. Use the [station contracts](../stations/README.md) for
+the input contract and routing; each station README carries its step table and
+worked recipes.
 
 ## Write the commission
 

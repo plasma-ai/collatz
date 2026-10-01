@@ -19,7 +19,8 @@ needs. See [role selection](../guides/stations.md) and
 Dedicated formalization is a Shipwright assignment after independent examination
 of the argument being encoded, without a mandatory tier-promotion queue.
 Shipwright can own supporting generators and checker engineering. Attackers may
-use Lean and computation earlier when they advance discovery. Surveyors are
+use computation earlier when it advances discovery, and Lean when the
+commission allows it. Surveyors are
 commissioned for consequential uncertainty, never automatically when an attacker
 shares a result, closes a gap, or completes an iteration.
 

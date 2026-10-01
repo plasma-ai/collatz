@@ -59,8 +59,8 @@ sketch of its target, argument, held links with their standing, provisional
 premises, and gaps; improve or replace the decomposition when the mathematics
 warrants it. Share provisional premises freely, stated precisely in an
 accessible place, and carry their qualifications through dependent conclusions.
-Use derivation, computation, and exploratory Lean when they can decide a
-question.
+Use derivation and computation when they can decide a question, and
+exploratory Lean only when the commission allows it.
 
 ## Rules
 

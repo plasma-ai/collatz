@@ -5,7 +5,7 @@ argument, with the generators, certificates, exact prechecks, and evaluator
 optimization it needs; a mixed Python and Lean product is one node. Choose
 engineer when the deliverable is a specified computational instrument or
 execution, and crew or scout for an evolving mathematical attack, including
-early Lean discovery.
+early Lean discovery when their commission allows it.
 
 Supply one literal `commission` string through a private TOML values file (see
 [station inputs](../README.md) and

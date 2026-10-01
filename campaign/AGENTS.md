@@ -39,9 +39,9 @@ grading an independent audit.
    commissioned channel when that case newly arises. A tier requires the full
    neutral warrant. Dedicated formalization follows examination of the actual
    argument under a separate commission, without requiring a tier-promotion
-   queue; Lean may help an attack earlier. Shipwright owns faithful kernel
-   construction, including supporting generators; Engineer owns computational
-   products and exact execution scope.
+   queue; Lean may help an attack earlier when the commission allows it.
+   Shipwright owns faithful kernel construction, including supporting
+   generators; Engineer owns computational products and exact execution scope.
 5. **Inspect what will run.** `stations/` owns deployable behavior; root AGENTS
    and `wiki/` own shared mathematical guidance, and `guides/` owns its Fractal
    procedures. Retain the harness's native instructions. Every charter names its

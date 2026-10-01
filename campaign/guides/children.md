@@ -27,6 +27,11 @@ returns that no retained step returns. The default for every optional module is
 out. A kept module needs one sentence of the commission that keeps it, recorded
 in the commission's Composition bullet. No sentence, no step.
 
+Lean has the same shape. Every child's commission states whether the child may
+write under `lean/` or run `lake` or `lean`, and silence means it may not. Under
+the captain guide, [[captain]] "Lean and memory" decides which children may, and
+only a shipwright's commission says yes.
+
 ## Write the return first
 
 One sentence: "This child returns X to Y, accepted when Z." X is the product, Y

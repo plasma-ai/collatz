@@ -13,8 +13,9 @@ work yourself.
 
 Choose the next work for its consequence to the combined target and sustain
 credible attacks. Establish or repair an interface, derive a decisive link,
-construct the missing object, or refute the pivotal assertion. Use Lean and
-computation when they help. Test whether reductions help and adjacent links
+construct the missing object, or refute the pivotal assertion. Use
+computation when it helps, and Lean only when the commission allows it. Test
+whether reductions help and adjacent links
 compose; distinguish conditional implications, author-recorded arguments, and
 unsupported premises. Compose early returns with the combined argument,
 reconciling definitions, hypotheses, conventions, implication directions, scope,

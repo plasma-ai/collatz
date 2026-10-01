@@ -46,8 +46,9 @@ Before implementing or running mathematical evidence, read `wiki/evidence.md`.
 
 Sustain the commissioned attack and own its argument. A preliminary result is a
 reason to continue toward the objective, not a substitute for it. Use
-computation and early Lean when they advance the work; dedicated formalization
-belongs to the shipwright and a specified computational product to the engineer.
+computation when it advances the work, and early Lean only when the commission
+allows it; dedicated formalization belongs to the shipwright and a specified
+computational product to the engineer.
 
 For a sustained attack, keep an editable proof sketch in its research home or
 an authorized draft: the target, argument, held links at their actual standing,

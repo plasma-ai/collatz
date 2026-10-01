@@ -56,12 +56,12 @@ enlarge that permission.
    accept or decline. A no-op creates no new revision. An authority denial
    requires a permitted partial handoff, never a different commit tool or bypass
    flag. An authorized gate failure calls for repair within scope. For a node
-   whose commission excludes Lean, the Lean leg is outside that scope: the node
-   runs no `lake` or `lean` command, and when its commit hook fails that leg it
-   reports the failure through the clarification route. Follow [[runtime]]
-   before adoption into a public contribution. An isolated surveyor can instead
-   complete its commissioned private handoff; the parent handles corpus
-   integration and its gates.
+   whose commission does not allow Lean, the Lean leg is outside that scope: the
+   node runs no `lake` or `lean` command, and when its commit hook fails that
+   leg it reports the failure through the clarification route. Follow
+   [[runtime]] before adoption into a public contribution. An isolated surveyor
+   can instead complete its commissioned private handoff; the parent handles
+   corpus integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
    observed progress, and resources justify it. Self-finish follows the checked
    deliverable and necessary child disposition. Ordinary iterations may retain
