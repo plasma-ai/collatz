@@ -309,22 +309,6 @@ VI. $p\equiv 3\pmod{4}$ with $p\geq 7$ and $e_{\mathfrak{p}}\geq 2$;
 
 VII. $p=2$.
 
-**1.3. Numerical values.** We separate the following cases:
-
-I. $p=3$, including subcases I.1. $d>1$ and I.2. $d=1$;
-
-II. $p=5$ with $e_{\mathfrak{p}}\geq 2$;
-
-III. $p\equiv 1\pmod{4}$ with $e_{\mathfrak{p}}=1$;
-
-(1.35) IV. $p\equiv 3\pmod{4}$ with $p\geq 7$ and $e_{\mathfrak{p}}=1$, including subcases IV.1. $d>1$ and IV.2. $d=1$;
-
-V. $p\equiv 1\pmod{4}$ with $p\geq 13$ and $e_{\mathfrak{p}}\geq 2$;
-
-VI. $p\equiv 3\pmod{4}$ with $p\geq 7$ and $e_{\mathfrak{p}}\geq 2$;
-
-VII. $p=2$.
-
 $$
 \begin{aligned}
 a^{(1)} &= 16,\quad \kappa_1=20,\quad a_0^{(1)}=2+\log 16,\quad \text{in cases I, II, V, VI,}\\
