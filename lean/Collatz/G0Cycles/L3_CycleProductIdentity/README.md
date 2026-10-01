@@ -336,9 +336,9 @@ and the 3n-1 twin. That summary still does not identify the exact reviewed
 inputs or link its primary assessment.
 
 The separate [current fidelity record](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
-retains the independent examination by the Codex examiner and the accepted
-distinct grade by the separate Claude Fable 5.1 grader, both fresh-context and
-sealed, and both filed at commit `dcf6bc8f`.
+retains the independent examination by the examiner and the accepted distinct
+grade by the separate Claude Fable 5.1 grader, both fresh-context and sealed,
+and both filed at commit `dcf6bc8f`.
 The grade covers the shared scope, clauses (i)-(v), their consequence sentences
 and their conjunction at the frozen subject. It retains the positive
 hypotheses of (iii)-(iv), the traversal's multiplicities, and the reading of
