@@ -12,6 +12,8 @@ updated: 2026-09-22T00:00:00Z
 
 # captain
 
+***
+
 The captain is the operator of a whole campaign: a fresh session that starts on
 its own machine with only a clone of this repository and runs a tree of nodes
 around the clock until the campaign's cap or its question is spent. This guide
@@ -51,13 +53,13 @@ interpreter, writing the receipts outside the tracked tree:
 /path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
   --repo . --check-source --receipt <plan folder>/receipts/source_check.json
 /path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
-  --repo . --output <plan folder>/receipts/deploy --runtime-root tmp/validator_runtime
+  --repo . --output <plan folder>/receipts/deploy --runtime-root <plan folder>/runtime
 ```
 
 [[readiness]] "Deployment and runtime checks" states the passing result. The
-clone's `tmp/` is ignored, so the runtime root leaves no tracked residue, and
-`tmp/validator_runtime` is removed after the run. If the tip moves before the
-first launch, repeat both runs; a landing during the run does not move a
+runtime root and the receipts sit outside the clone, so the run leaves no
+tracked residue; remove the runtime root after the run. If the tip moves before
+the first launch, repeat both runs; a landing during the run does not move a
 receipt's candidate, but every node forks from the clone's current `main` and
 its receipt names that fork commit.
 
@@ -571,8 +573,8 @@ admiral's only) and `receipts/`, with one receipt per node and its capture
 folder, one per merge and push, and a closeout. Node runtime stays in the
 clone's `.fractal/` and on the local node branches. Nothing cites a session
 scratch location. The plan folder never sits under the clone, because
-`remove_clone.sh` removes the clone whole and the records outlive it; only
-`tmp/validator_runtime` and node runtime live inside the clone.
+`remove_clone.sh` removes the clone whole and the records outlive it; only node
+runtime lives inside the clone.
 
 **Receipt contract.** Candidate commit and tree; the fork commit; the engine and
 wiki revisions and dirty state at the receipt's start; station and template ref;

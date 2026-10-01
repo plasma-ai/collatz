@@ -12,6 +12,8 @@ updated: 2026-09-05T00:00:00Z
 
 # principles
 
+***
+
 The destination is a proof, a counterexample, or a decisive advance toward one.
 Choose work for its place in that pursuit. A growing ledger can record progress,
 but it cannot supply a strategy. Ask which obstacle changed, which implication

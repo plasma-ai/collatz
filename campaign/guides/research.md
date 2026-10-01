@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # research
 
+***
+
 Read [research arguments](../../wiki/research.md) for proof sketches and
 provisional premises, [evidence](../../wiki/evidence.md) for the evidence
 contract, [verification](../../wiki/verification.md) for mathematical standing,

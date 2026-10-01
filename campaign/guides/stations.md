@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # stations
 
+***
+
 A **station** is a reusable definition in [stations/](../stations/README.md). A
 **node** is a running instance with an actual commission and resources. The
 Fractal CLI calls instances nodes. Choose by the useful result, then compose the

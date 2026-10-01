@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # runtime
 
+***
+
 The tracked `campaign/` directory contains reusable stations and guides.
 Harness-managed `.fractal/` directories contain both committable setup, seed,
 and configuration artifacts and excluded mutable runtime state. Local node

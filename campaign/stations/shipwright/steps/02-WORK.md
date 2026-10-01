@@ -29,8 +29,10 @@ and the properties the proof consumes. Follow `wiki/lean_authoring.md` for the
 pinned build loop and accepted imports: no `sorry` or custom axiom in accepted
 sources, and no change to frozen Core or the toolchain. A proof that uses
 `native_decide` carries `assumes: compiler` and the compiler sentence on its
-card under `wiki/compiler_trust.md`. Reusable unfinished sketches stay outside
-the accepted import closure with assumptions and holes explicit.
+card under `wiki/compiler_trust.md`. Changes to shared foundational definitions
+or pinned dependencies require their own scope and affected checks. Reusable
+unfinished sketches stay outside the accepted import closure with assumptions
+and holes explicit.
 
 If the commission requires a named concern tested before expensive
 construction, prepare its reviewable correspondence and useful bounded

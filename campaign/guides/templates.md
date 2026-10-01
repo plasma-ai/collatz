@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # templates
 
+***
+
 The authoritative deployable sources live in [stations/](../stations/README.md).
 A **station** is a reusable role and workflow; a **node** is its launched
 instance. This guide is for maintaining or tailoring that behavior. Starting an

@@ -11,6 +11,8 @@ updated: 2026-09-07T07:04:12Z
 
 # readiness
 
+***
+
 Validate the configuration that will actually run. [[commissioning]] selects a
 station and removes unnecessary steps; this page checks the resulting launch and
 its operating boundaries. Keep executed receipts, runtime trees, accounting and

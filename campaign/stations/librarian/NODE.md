@@ -81,8 +81,9 @@ coverage. Report inaccessible or ambiguous material without guessing its text.
   source. An independent report covers only its frozen source, extraction,
   and consumer subjects; internal checks, fingerprints, or an earlier report
   cannot cover later edited bytes.
-- **Homes.** Follow `collatz/library/_index.md` for holdings and attribution.
-  Acquisition records stay outside the tracked corpus. Durable citations,
+- **Homes.** Follow `collatz/library/_index.md` and `wiki/evidence.md` for
+  source identity, versioned holdings, attribution, and evidence. Acquisition
+  records stay outside the tracked corpus. Durable citations,
   coverage, limitations, and result pages must remain readable from an ordinary
   clone. Commissions, budgets, logs, queues, review dispatches, and recovery
   notes stay private.

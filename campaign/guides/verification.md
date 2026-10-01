@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # verification
 
+***
+
 An independent audit tests a pivotal uncertain premise when its verdict can
 prevent substantial wasted work on a credible mathematical route. The
 commissioner makes that research decision under [[research]]; sharing a

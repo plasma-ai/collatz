@@ -12,6 +12,8 @@ updated: 2026-09-09T19:29:37Z
 
 # commissioning
 
+***
+
 A station supplies a superset of steps. A commission supplies the actual
 problem, authority, inputs, resources, and completion condition, and decides
 which optional modules run. Begin with one leaf when one worker can do the job;

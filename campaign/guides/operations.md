@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # operations
 
+***
+
 The operator owns the running assignment and its descendants through final
 integration. [[commissioning]] provides the launch path. The station provides
 the work sequence; this guide explains the observations and interventions that

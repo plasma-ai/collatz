@@ -12,6 +12,8 @@ updated: 2026-09-23T00:00:00Z
 
 # children
 
+***
+
 Read this page before naming, composing, or launching a child; then the child
 station's [README](../stations/README.md), and [[commissioning]] for the
 commission text and the flags. This page commissions nothing.

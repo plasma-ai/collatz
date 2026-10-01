@@ -25,8 +25,8 @@ Check every commissioned item against its final source and consumer bytes:
 citation and provenance, page and statement coverage, definitions,
 dependencies, source/result agreement, and the exact strength asserted by each
 link. Reconcile affected authored navigation, including
-`collatz/library/reading_routes.md`, within the write scope. Regenerate
-generated navigation through the wiki tools rather than editing index rows.
+`collatz/library/reading_routes.md`, within the write scope. Regenerate wiki
+navigation through the wiki tools; never edit generated rows.
 If regeneration needs writes outside the fence, use a bounded scratch copy
 and identify the changes the parent must integrate.
 
