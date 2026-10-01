@@ -16,9 +16,9 @@ explicit verification standing and remaining obligations.
 
 Pursue consequential mathematical gaps and promising new routes. Existing
 reductions and obstructions are useful prior knowledge, not restrictions on the
-strategy. Sustained attacks maintain editable proof sketches; collaborators can
-build on explicit provisional premises while keeping their conclusions honest.
-Independent review is commissioned when pivotal uncertainty threatens
+strategy. Sustained attacks own editable proof sketches. Collaborators may build
+on explicit provisional premises; sharing or reusing a result does not trigger
+an independent audit. Commission review when pivotal uncertainty threatens
 substantial wasted effort. See the [research conventions](wiki/anatomy.md).
 
 ## Reading the corpus
@@ -51,16 +51,16 @@ Some central results and targets:
 
 ## Layout
 
-| Directory           | Contents                                                                |
-| ------------------- | ----------------------------------------------------------------------- |
-| `collatz/library/`  | Source documents, digests, and individually addressable source results. |
-| `collatz/research/` | Approaches, experiments, obstructions, and useful continuations.        |
-| `collatz/theory/`   | Precise claims at every status, with proofs, refutations, and evidence. |
-| `wiki/`             | Repository conventions and context, independent of the agent harness.   |
-| `lean/`             | The Lean project and universal axiom audit.                             |
-| `tools/`            | Shared mathematical code, generators, and repository checks.            |
-| `tests/`            | Python tooling tests and repository-wide checks.                        |
-| `campaign/`         | Optional templates and the reference wiki in `campaign/guides/`.        |
+| Directory           | Contents                                                                                                                                       |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `collatz/library/`  | Source documents, digests, and individually addressable source results.                                                                        |
+| `collatz/research/` | Approaches, experiments, obstructions, and useful continuations.                                                                               |
+| `collatz/theory/`   | Precise claims at every status, with proofs, refutations, and evidence.                                                                        |
+| `wiki/`             | Repository conventions and context, extending `AGENTS.md`; start with [the corpus anatomy](wiki/anatomy.md).                                   |
+| `lean/`             | The Lean project and its universal axiom audit.                                                                                                |
+| `tools/`            | The shared Python package (`import tools`), mathematical code, evidence harness, and repository checks, exposed through the `collatz` command. |
+| `tests/`            | All Python tooling and repository tests, outside the mathematical corpus.                                                                      |
+| `campaign/`         | Optional templates and the reference wiki in `campaign/guides/`; start with [campaign/README.md](campaign/README.md).                          |
 
 The mathematics is one wiki with three subject directories. An open or refuted
 claim still belongs in `theory/`; exploratory work belongs in `research/` and
@@ -69,11 +69,12 @@ belong in ignored local storage. A fresh clone contains the knowledge needed to
 continue the research without cleaning up a previous run.
 
 PDF attachments and data assets over 1 MB use Git LFS. Install Git LFS and run
-`git lfs install` before cloning; in an existing clone whose PDF files contain
-LFS pointer text instead of PDF bytes, run `git lfs install` inside the clone,
+`git lfs install` before cloning; in an existing clone whose files contain LFS
+pointer text instead of their bytes, run `git lfs install` inside the clone,
 then `git lfs pull`. Run `collatz install-hooks` afterwards: it replaces Git
 LFS's own pre-push hook with the repository's, which performs the LFS upload
-itself (see [AGENTS.md](AGENTS.md)).
+itself (see [AGENTS.md](AGENTS.md)). The tracked `.gitattributes` defines this
+storage policy.
 
 ## Verification
 

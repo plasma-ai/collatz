@@ -1,8 +1,5 @@
 # Adapted from GitHub Python .gitignore template (https://github.com/github/gitignore/blob/master/Python.gitignore)
 
-# The converter's tree lock; the library's own .gitignore keeps its records tracked
-.mdconvert.lock
-
 # Scratch directory
 /tmp/
 /collatz/tmp/
@@ -254,3 +251,7 @@ __marimo__/
 # deliberately as a mathematical input when a claim needs it for verification.
 **/evidence/**/output
 **/evidence/aggregate_output
+
+# The converter's lock files while a pass runs: one at the library root and one
+# in each work folder it is converting.
+.mdconvert.lock

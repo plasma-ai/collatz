@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-19T06:12:40Z
+updated: 2026-10-01T23:53:17Z
 ---
 
 # collatz
@@ -68,8 +68,9 @@ evidence, with the Collatz-specific target identifiers, status words, and
 generated views in their own section.
 
 [[tools|tools]]: The shared Python layer: the evidence harness, the ledger
-generator and gate battery contracts, and how evidence code builds on them, with
-the Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
+generator and gate battery contracts, how evidence code builds on them, and the
+boundary between structural validation and mathematical verification, with the
+Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
 reference linter, display gate, merge screen, and hook installer contracts in
 their own section.
 
@@ -83,7 +84,7 @@ the corpus, what its label owes, where an edge may and may not live, the
 dependency-row duty, the roadmap currency test, the library hook form, and
 optional navigation diagnostics. Complements anatomy.md (the law of labeled
 edges) and math_authoring.md (the CLI mechanics); this page is the weaving
-how-to.
+how-to, with the Collatz-specific rules in their own section.
 
 ***
 

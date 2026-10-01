@@ -2,7 +2,8 @@
 name: tools
 desc: |
   The shared Python layer: the evidence harness, the ledger generator and
-  gate battery contracts, and how evidence code builds on them, with the
+  gate battery contracts, how evidence code builds on them, and the boundary
+  between structural validation and mathematical verification, with the
   Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
   reference linter, display gate, merge screen, and hook installer contracts
   in their own section.

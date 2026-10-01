@@ -6,7 +6,8 @@ desc: |
   dependency-row duty, the roadmap currency test, the library hook
   form, and optional navigation diagnostics. Complements anatomy.md
   (the law of labeled edges) and math_authoring.md (the CLI
-  mechanics); this page is the weaving how-to.
+  mechanics); this page is the weaving how-to, with the Collatz-specific
+  rules in their own section.
 tags: []
 sources: []
 created: 2026-07-25T06:00:00Z
