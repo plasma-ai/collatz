@@ -66,11 +66,11 @@ $$
 \tag{2}
 $$
 
-The periodicity conjecture states that $\Phi^{-1}(\mathbb{Q}_2)=\mathbb{Q}_2$. A proof of this conjecture must have two parts: $\Phi^{-1}(\mathbb{Q}_2)\supset\mathbb{Q}_2$ and $\Phi^{-1}(\mathbb{Q}_2)\subset\mathbb{Q}_2$. The first inclusion states that any eventually periodic $y\in\mathbb{Z}_2$ is parity vector of some eventually periodic $x\in\mathbb{Z}_2$. Since $\Phi^{-1}(\mathbb{Q}_2)\supset\mathbb{Q}_2$ is equivalent to $\mathbb{Q}_2\supset\Phi(\mathbb{Q}_2)$, the proof is easily done by computing the corresponding geometric series (1) under $2$-adic evaluation. However, the second inclusion
+The periodicity conjecture states that $\Phi^{-1}(\mathbb{Q}_2)=\mathbb{Q}_2$. A proof of this conjecture must have two parts: $\Phi^{-1}(\mathbb{Q}_2)\supset\mathbb{Q}_2$ and $\Phi^{-1}(\mathbb{Q}_2)\subset\mathbb{Q}_2$. The first inclusion states that any eventually periodic $y\in\mathbb{Z}_2$ is parity vector of some eventually periodic $x\in\mathbb{Z}_2$. Since $\Phi^{-1}(\mathbb{Q}_2)\supset\mathbb{Q}_2$ is equivalent to $\mathbb{Q}_2\supset\Phi(\mathbb{Q}_2)$, the proof is easily done by computing the corresponding geometric series (1) under $2$-adic evaluation. However, the second inclusion which states that the parity vector of any eventually periodic $x\in\mathbb{Z}_2$ is eventually periodic is still unproved. Hence we have the unsolved problem: Is it true that for any *aperiodic* word $v$ there is no $x\in\mathbb{Q}_{odd}$, having $v$ as parity vector?
+
+---
 
 [^4]: even: $x_0=0$; odd: $x_0=1$.
-
-which states that the parity vector of any eventually periodic $x\in\mathbb{Z}_2$ is eventually periodic is still unproved. Hence we have the unsolved problem: Is it true that for any *aperiodic* word $v$ there is no $x\in\mathbb{Q}_{odd}$, having $v$ as parity vector?
 
 In 1996 D. J. Bernstein and J. C. Lagarias proved that $\Phi$ is a *conjugacy map*. The 2-adic shift map $S$ is defined on the 2-adic integers $\mathbb{Z}_2$ by $S(x)=x/2$ for even $x$ and $S(x)=(x-1)/2$ for odd $x$. $T$ and $S$ are conjugates ([3]). There exists a unique homeomorphism $\Phi:\mathbb{Z}_2\to\mathbb{Z}_2$ (the $3x+1$ conjugacy map) with $\Phi(0)=0$ and
 
@@ -86,7 +86,7 @@ $$
 \tag{4}
 $$
 
-Moreover ([3]),
+Moreover, ([3]),
 
 $$
 \Phi(x)\equiv x\pmod{2}\qquad\text{for all }x\in\mathbb{Z}_2.
@@ -97,7 +97,7 @@ Since $\Phi\circ S=T\circ\Phi$, we have the following commutative scheme:
 
 **Scheme 1**
 
-[[figure: Commutative diagram with top row $v=v_0v_1v_2v_3\cdots\longrightarrow\Phi(v):=\zeta$, second row $v_1v_2v_3\cdots\longrightarrow T(\zeta)$, and third row $v_2v_3\cdots\longrightarrow T^2(\zeta)$; the downward arrows are labeled $S$, $\Phi$, and $T$.]]
+[[figure: Commutative diagram with top row $v=v_0v_1v_2v_3\cdots\longrightarrow\Phi(v):=\zeta$, second row $v_1v_2v_3\cdots\longrightarrow T(\zeta)$, and third row $v_2v_3\cdots\longrightarrow T^2(\zeta)$; the vertical arrows on the left are labeled $S$, the horizontal arrows are labeled $\Phi$, and the vertical arrows on the right are labeled $T$.]]
 
 Let $v$ be any *aperiodic* word. Then we have $T^i(\zeta)\ne T^j(\zeta)$ for all $i\ne j$ since $\Phi$ is injective. Hence $\mathcal{O}(\zeta)\subset\mathbb{Z}_2$ is an infinite set, and the trajectory of $\zeta$ is divergent. If $\zeta\in\mathbb{Q}_{odd}$, then the infinite set $\mathcal{O}(\zeta)\subset\mathbb{Q}_{odd}\subset\mathbb{R}$ cannot have accumulation points by ([8], Lemma 3.2). Throughout this paper we look for accumulation points in the set $\mathcal{O}(\zeta)$. If we can find one, then $\zeta\notin\mathbb{Q}_{odd}$.
 
@@ -105,19 +105,19 @@ If $\zeta\in\mathbb{Q}_{odd}$, then the trajectory $\mathcal{T}(\zeta)$ is stric
 
 Scheme 1 allows a coherent projection of the $3x+1$ periodicity conjecture from $\mathbb{Z}_2$ down to $\mathbb{R}$. To do so, we define a real-valued clone of $T$ as follows. Let $u=v_0v_1\cdots v_i\cdots v_{\ell-1}$ ($\ell\geq1$) be a prefix of an *aperiodic* word $v$. The function $T_u$ is defined for all $x\in\mathbb{R}$ and computed by following the instruction $u$; that is $T_{v_i}:=(3x+1)/2$ for $v_i=1$, $T_{v_i}:=x/2$ for $v_i=0$, and $T_u(x):=T_{v_{\ell-1}}\circ\cdots\circ T_{v_i}\circ\cdots\circ T_{v_1}\circ T_{v_0}(x)$.[^5] Obviously, $T_u(x)$ ignores the parity of $x$. The *pseudo trajectory* of $x\in\mathbb{R}$ relative to $v$ is defined by $\mathcal{T}_v(x):=(x,T_{v_0}(x),T_{v_0v_1}(x),T_{v_0v_1v_2}(x),\ldots)$.
 
-If the series (1) has a limit $\Phi_{\mathbb{R}}(v):=\zeta$ in $\mathbb{R}$, then we have the following commutative
+If the series (1) has a limit $\Phi_{\mathbb{R}}(v):=\zeta$ in $\mathbb{R}$, then we have the following commutative scheme:
 
 [^5]: The function $T_u(x)$ is the affine function $\phi:=\mathbb{R}\to\mathbb{R}$ of L. Halbeisen and N. Hungerbühler in [6]
 
 **Scheme 2**
 
-[[figure: Commutative diagram with $v=v_0v_1v_2v_3\cdots\longrightarrow\Phi_{\mathbb R}(v):=\zeta$, successive shifts mapping to $T_{v_0}(\zeta)$ and $T_{v_1}\circ T_{v_0}(\zeta)=T_{v_0v_1}(\zeta)$, with vertical labels $S$, $\Phi_{\mathbb R}$, $T_{v_0}$, $T_{v_1}$, and $T_{v_2}$.]]
+[[figure: Commutative diagram with $v=v_0v_1v_2v_3\cdots\longrightarrow\Phi_{\mathbb R}(v):=\zeta$, successive shifts mapping under $\Phi_{\mathbb R}$ to $T_{v_0}(\zeta)$ and $T_{v_1}\circ T_{v_0}(\zeta)=T_{v_0v_1}(\zeta)$, with vertical arrows labeled $S$, $T_{v_0}$, $T_{v_1}$, and $T_{v_2}$.]]
 
 Let $v=v_0v_1v_2v_3\cdots$ be an aperiodic word having the limit $\zeta=\Phi_{\mathbb R}(v)$. By Scheme 2 the pseudo trajectory $\mathcal{T}_v(\zeta)=(\zeta,T_{v_0}(\zeta),T_{v_0v_1}(\zeta),T_{v_0v_1v_2}(\zeta),\ldots)$ and the trajectory $\mathcal{T}(\zeta)$ defined by $\mathcal{T}(\zeta):=(\Phi_{\mathbb R}(v_0v_1v_2\cdots),\Phi_{\mathbb R}(v_1v_2v_3\cdots),\Phi_{\mathbb R}(v_2v_3v_4\cdots),\ldots)$ are the same sequence, and its terms are negative real numbers less than $-1$ (Lemma 23).
 
-For $\zeta\in\mathbb{Q}_{odd}$ in $\mathbb R$ Scheme 2 does the same as Scheme 1 in $\mathbb Z_2$ since $v$ is the parity vector of $\zeta$. For $\zeta\notin\mathbb{Q}_{odd}$ it is an extension for a value whose parity is undefined. For an aperiodic $v$ the elements of the pseudo trajectory $\mathcal{T}_v(\zeta)$ are all different from each other, so that the orbit $\mathcal{O}(\zeta)\subset(-\infty,-1)$ is an infinite set (Lemma 24). If this set has accumulation points, then $\zeta\notin\mathbb{Q}_{odd}$.
+For $\zeta\in\mathbb{Q}_{odd}$ in $\mathbb{R}$ Scheme 2 does the same as Scheme 1 in $\mathbb{Z}_2$ since $v$ is the parity vector of $\zeta$. For $\zeta\notin\mathbb{Q}_{odd}$ it is an extension for a value whose parity is undefined. For an aperiodic $v$ the elements of the pseudo trajectory $\mathcal{T}_v(\zeta)$ are all different from each other, so that the orbit $\mathcal{O}(\zeta)\subset(-\infty,-1)$ is an infinite set (Lemma 24). If this set has accumulation points, then $\zeta\notin\mathbb{Q}_{odd}$.
 
-We had originally thought that such accumulation points must exist for all aperiodic words having a limit $\Phi_{\mathbb R}(v)$. However, Example 7 is a counterexample. We furthermore thought that with a detailed knowledge of the structure of $v$ it would be relatively simple to find out some accumulation point. We were wrong again. Example 6 is such a case where we cannot guarantee a (probably existing) accumulation point. Our hope that things in $\mathbb R$ would be much easier than in $\mathbb Z_2$ where a sequence of eventually periodic 2-adic integers can have an eventually periodic 2-adic integer as 2-adic accumulation point —for instance, the sequence $\big(\frac{3+2^n}{7}\big)_{n=1,2,3,\cdots}$ converges to $3/7$)— was an illusion.
+We had originally thought that such accumulation points must exist for all aperiodic words having a limit $\Phi_{\mathbb R}(v)$. However, Example 7 is a counterexample. We furthermore thought that with a detailed knowledge of the structure of $v$ it would be relatively simple to find out some accumulation point. We were wrong again. Example 6 is such a case where we cannot guarantee a (probably existing) accumulation point. Our hope that things in $\mathbb R$ would be much easier than in $\mathbb Z_2$ where a sequence of eventually periodic 2-adic integers can have an eventually periodic 2-adic integer as 2-adic accumulation point —for instance, the sequence $\left(\frac{3+2^n}{7}\right)_{n=1,2,3,\cdots}$ converges to $3/7$)— was an illusion.
 
 Here it is convenient to use a function introduced by L. Halbeisen and N. Hungerbühler in [6]. Let $\mathbb{U}^*$ be the set of all *finite* words $u$ over the alphabet $\{0,1\}$. Function $\varphi:\mathbb{U}^*\to\mathbb{N}_0$ is defined recursively by
 
@@ -129,7 +129,7 @@ $$
 \end{aligned}
 $$
 
-where $\varepsilon$ is the empty word and $\ell(u)$ the length of $u$. Let $h(u)$ be the *height* of $u$; that is, the number of 1’s in $u$. Using the pointer notation $d_i$, we have ([6])
+where $\varepsilon$ is the empty word and $\ell(u)$ the length of $u$. Let $h(u)$ be the *height* of $u; that is, the number of 1’s in $u$. Using the pointer notation $d_i$, we have ([6])
 
 $$
 \varphi(u)=3^{h(u)}\sum_{i=0}^{h(u)-1}\frac{1}{3^{1+i}}2^{d_i}.
@@ -143,7 +143,7 @@ $$
 \tag{7}
 $$
 
-It can be proved that $\varphi$ is injective. Thus $\varphi(u)$ encodes the structure of $u$ with a non-negative integer. We define $\mathbb{U}:=\mathbb{U}^{*}-\varepsilon$. Then $\varphi(u)$ is not divisible by $3$ for all $u\in\mathbb{U}$; it is divisible by $2^n$ only if the first $n$ digits of $u\in\mathbb{U}$ are 0’s.
+It can be proved that $\varphi$ is injective. Thus $\varphi(u)$ encodes the structure of $u$ with a non-negative integer. We define $\mathbb{U}:=\mathbb{U}^{*}-\varepsilon$. Then $\varphi(u)$ is not divisible by 3 for all $u\in\mathbb{U}$; it is divisible by $2^n$ only if the first $n$ digits of $u\in\mathbb{U}$ are 0’s.
 
 Let $v=v_0v_1\cdots$ be an aperiodic word. In Section 4, we associate to any prefix $u\in\mathbb{U}$ of $v$ with length $\ell$ and height $h$ the following three magnitudes:
 
@@ -151,7 +151,7 @@ $$
 \Phi(u)=-\frac{\varphi(u)}{3^h},\qquad T_u(0)=\frac{\varphi(u)}{2^\ell},\qquad C(u)=\frac{\varphi(u)}{2^\ell-3^h}, \tag{8}
 $$
 
-where $C(u)$ is a well known formula (written with $\varphi$) for finite cycles of length $\ell$; height $h$, $\Phi(v)$ is the sum of the first $h$ terms in the infinite series (1), and $T_u(0)$ is the sum of the first $h$ non-zero terms in the finite series
+where $C(u)$ is a well known formula (written with $\varphi$) for finite cycles of length $\ell$; height $h, \Phi(v)$ is the sum of the first $h$ terms in the infinite series (1), and $T_u(0)$ is the sum of the first $h$ non-zero terms in the finite series
 
 $$
 T_u(0)=\sum_{i=0}^{h-1}\frac{3^{h-1-i}2^{d_i}}{2^\ell}=\sum_{i=0}^{\ell-1}v_i\cdot\frac{3^{v_i+v_{i+1}+\cdots+v_{\ell-1}-1}}{2^{\ell-i}} \tag{9}
@@ -168,10 +168,10 @@ $$
 The first relation is useful in $\mathbb{Z}_2$, because $\Phi(u)$, $C(u)$ and $2^\ell/3^h$ are 2-adic integers; the second one is useful in the ring $\mathbb{Z}_3$, because $T_u(0)$, $C(u)$ and $3^h/2^\ell$ are 3-adic integers; and the third one involves 2-adic or 3-adic fractions. However, the three relations are well-defined in $\mathbb{R}$ since $\Phi(u)$, $T_u(0)$ and $C(u)$ are rational numbers. Obviously,
 
 $$
-C_{\mathbb{R}}(u)\equiv\Phi_{\mathbb{R}}(u)\pmod{2^\ell}\quad\text{and}\quad C_{\mathbb{R}}(u)\equiv T_u(0)\pmod{3^h}. \tag{11}
+C_{\mathbb R}(u)\equiv\Phi_{\mathbb R}(u)\pmod{2^\ell}\quad\text{and}\quad C_{\mathbb R}(u)\equiv T_u(0)\pmod{3^h}. \tag{11}
 $$
 
-**Example 1** Suppose that $u=100101$ is the prefix of an aperiodic word $v$. Then $u$ is a prefix of the parity vector of $\Phi_{\mathbb{R}}(u)=-\frac{1}{3}-\frac{2^3}{3^2}-\frac{2^5}{3^3}=-\frac{65}{27}$, $u^\infty=uuu\cdots$ is the purely periodic parity vector of $C_{\mathbb{R}}(u)=\frac{65}{37}$, and $T_u(0)=\frac{3^2}{2^6}+\frac{3}{2^3}+\frac{1}{2}=\frac{65}{64}$ gives the output when instruction $u$ is applied on 0. Indeed, we have the trajectories
+**Example 1** Suppose that $u=100101$ is the prefix of an aperiodic word $v$. Then $u$ is a prefix of the parity vector of $\Phi_{\mathbb R}(u)=-\frac{1}{3}-\frac{2^3}{3^2}-\frac{2^5}{3^3}=-\frac{65}{27}$, $u^\infty=uuu\cdots$ is the purely periodic parity vector of $C_{\mathbb R}(u)=\frac{65}{37}$, and $T_u(0)=\frac{3^2}{2^6}+\frac{3}{2^3}+\frac{1}{2}=\frac{65}{64}$ gives the output when instruction $u$ is applied on 0. Indeed, we have the trajectories
 
 $\mathcal{T}\left(-\frac{65}{27}\right)=\left(-\frac{65}{27},-\frac{28}{9},-\frac{14}{9},-\frac{7}{9},-\frac{2}{3},-\frac{1}{3},0,0,\ldots\right)$, and $\mathcal{T}\left(-\frac{65}{27}\right)\bmod 2=10010100\cdots$.
 
@@ -371,30 +371,45 @@ $$
 C_{\mathbb R}(u^{(q_k)})=\frac{\varphi(u^{(q_k)})}{2^{q_k}-3^{p_k}}=\frac{\sum_{i=0}^{p_k-1}3^{p_k-1-i}\,2^{d_i}}{2^{q_k}-3^{p_k}}.
 $$
 
-[^8]: The subsequence $(C_{\mathbb R}(u^{(\ell)}))_{\ell\in\mathcal L}$ for $\mathcal L := (q_k)_{k\ \mathrm{even}}$ converges to $3\Phi^*_{\mathbb R}(1c_\alpha)+\frac{1}{2}$. The $w_k$ always end with $0$, but if $k$ is even we replace this ultimate $0$ by $1$ to get a prefix of $1c_\alpha$. For example, we have $u^{(5)}=11011$, $\frac{\varphi(11011)}{2^5-3^4}=-\frac{85}{49}$, but $w_4=11010$, $\frac{\varphi(11010)}{2^5-3^3}=\frac{23}{5}$.
+[^8]: The subsequence $(C_{\mathbb R}(u^{(\ell)}))_{\ell\in\mathcal L}$ for $\mathcal L := (q_k)_{k\ \mathrm{even}}$ converges to $3\Phi^*_{\mathbb R}(1c_\alpha)+\frac{1}{2}$. The $w_k$ always end with 0, but if $k$ is even we replace this ultimate 0 by 1 to get a prefix of $1c_\alpha$. For example, we have $u^{(5)}=11011$, $\frac{\varphi(11011)}{2^5-3^4}=-\frac{85}{49}$, but $w_4=11010$, $\frac{\varphi(11010)}{2^5-3^3}=\frac{23}{5}$.
 
 For $k \to \infty$ we obtain the inverse limits $X_\infty$ in $\mathbb{Z}_2$ and $Y_\infty$ in $\mathbb{Z}_3$. Thus
-$$X_\infty=1101111011100100011001111010001\cdots,\quad Y_\infty=101121021021202112100201211012\cdots.$$
 
-We can verify that $X_\infty$ and $\Phi(1c_\alpha)$ are the same $2$-adic integer. However, by Lemma 19, the limit $\Phi_{\mathbb{R}}(1c_\alpha)$ does not exist since $\frac{2}{1+\sqrt{5}}<\frac{\ln(2)}{\ln(3)}$. Things are quite different in $\mathbb{Z}_3$ where $Y_\infty$ is the inverse limit of $C_{\mathbb{R}}(1c_\alpha,\mathcal{L})$, that is, $\lim_{\leftarrow}C_{\mathbb{R}}(1c_\alpha,\mathcal{L})=\lim\left(C_{\mathbb{R}}(u^{(\ell)})\right)_{\ell\in\mathcal{L}}=\Phi_{\mathbb{R}}^*(1c_\alpha)$ for $\mathcal{L}=(q_k)_{k>1,\ \mathrm{odd}}$. Therefore, $Y_\infty=\lim_{\leftarrow}\Phi_{\mathbb{R}}^*(1c_\alpha)$ is an aperiodic $3$-adic integer, because the irrational $\Phi_{\mathbb{R}}^*(1c_\alpha)$ does not admit an eventually periodic $3$-adic expansion. Hence the irrational $10.370127141747049162\cdots$ is represented by the aperiodic $3$-adic integer $1011210210212021121002012110122\cdots$.
+$$
+X_\infty=1101111011100100011001111010001\cdots,\quad Y_\infty=101121021021202112100201211012\cdots.
+$$
 
-If $\lim\left(C_{\mathbb{R}}(u^{(\ell)})\right)_{\ell\in\mathcal{L}}$ exists as in Example 3, then $\lim\left(T_{u^{(\ell)}}(0)\right)_{\ell\in\mathcal{L}}$ exists as well by Lemma 34, since $\lim_{\ell\to\infty}\left(\frac{h}{\ell}\right)=\frac{2}{1+\sqrt{5}}<\frac{\ln(2)}{\ln(3)}$ and $\lim\left(C_{\mathbb{R}}(u^{(\ell)})\right)_{\ell\in\mathcal{L}}=\lim\left(T_{u^{(\ell)}}(0)\right)_{\ell\in\mathcal{L}}$. Therefore, it is no surprise that the new sequence
-$(T_{u^{(\ell)}}(0))_{\ell\in\mathcal{L}}=(\frac{5}{2^3},\frac{319}{2^8},\frac{5805215}{2^{21}},\frac{204377029899901229}{2^{55}},\ldots)$ yields the same inverse limit in $\mathbb{Z}_3$:
-$(1,1,10,37,199,442,442,4816,11377,11377,129475,306622,1369504,1369504,\ldots)$.
+We can verify that $X_\infty$ and $\Phi(1c_\alpha)$ are the same $2$-adic integer. However, by Lemma 19, the limit $\Phi_{\mathbb R}(1c_\alpha)$ does not exist since $\frac{2}{1+\sqrt{5}}<\frac{\ln(2)}{\ln(3)}$. Things are quite different in $\mathbb{Z}_3$ where $Y_\infty$ is the inverse limit of $C_{\mathbb R}(1c_\alpha,\mathcal L)$, that is, $\lim_{\leftarrow}C_{\mathbb R}(1c_\alpha,\mathcal L)=\lim\left(C_{\mathbb R}(u^{(\ell)})\right)_{\ell\in\mathcal L}=\Phi_{\mathbb R}^*(1c_\alpha)$ for $\mathcal L=(q_k)_{k>1,\ \mathrm{odd}}$. Therefore, $Y_\infty=\lim_{\leftarrow}\Phi_{\mathbb R}^*(1c_\alpha)$ is an aperiodic $3$-adic integer, because the irrational $\Phi_{\mathbb R}^*(1c_\alpha)$ does not admit an eventually periodic $3$-adic expansion. Hence the irrational $10.370127141747049162\cdots$ is represented by the aperiodic $3$-adic integer $1011210210212021121002012110122\cdots$.
+
+If $\lim\left(C_{\mathbb R}(u^{(\ell)})\right)_{\ell\in\mathcal L}$ exists as in Example 3, then $\lim\left(T_{u_\ell}(0)\right)_{\ell\in\mathcal L}$ exists as well by Lemma 34, since $\lim_{\ell\to\infty}\left(\frac{h}{\ell}\right)=\frac{2}{1+\sqrt{5}}<\frac{\ln(2)}{\ln(3)}$ and $\lim\left(C_{\mathbb R}(u^{(\ell)})\right)_{\ell\in\mathcal L}=\lim\left(T_{u_\ell}(0)\right)_{\ell\in\mathcal L}$. Therefore, it is no surprise that the new sequence
+
+$$
+\left(T_{u_\ell}(0)\right)_{\ell\in\mathcal L}=\left(\frac{5}{2^3},\frac{319}{2^8},\frac{5805215}{2^{21}},\frac{204377029899901229}{2^{55}},\ldots\right)
+$$
+
+yields the same inverse limit in $\mathbb{Z}_3$:
+
+$$
+(1,1,10,37,199,442,442,4816,11377,11377,129475,306622,1369504,1369504,\ldots).
+$$
 
 In $\mathbb{Z}_2$ it holds that $\left|\Phi(u)-C(u)\right|_2=\left|\frac{-\varphi(u)\cdot2^\ell}{3^h(2^\ell-3^h)}\right|_2\leq\frac{1}{2^\ell}$ where $u\in\mathbb{U}$ is a prefix of $v$ with length $\ell$. Hence $\Phi(u)$ and $C(u)$ coincide at least in the first $\ell$ digits. But, $\Phi(u)$ and $\Phi(v)$ coincide also in the first $\ell$ digits since $\left|\Phi(v)-\Phi(u)\right|_2=\left|v-u\right|_2$. It follows that $C(u)$ and $\Phi(v)$ coincide in the first $\ell$ digits. Since for any $v\in\mathbb{Z}_2$ exists $\Phi(v)$ we have
 
-$$\Phi(v)=\left(C_{\mathbb{R}}(u^{(\ell)})\bmod 2^\ell\right)_{\ell=1}^{\infty},\quad\textrm{or}\quad\Phi(v)=\lim_{\ell\to\infty}C(u^{(\ell)})\textrm{ with }C(u^{(\ell)})\in\mathbb{Z}_2.\tag{17}$$
+$$
+\Phi(v)=\left(C_{\mathbb R}(u^{(\ell)})\bmod 2^\ell\right)_{\ell=1}^{\infty},\quad\textrm{or}\quad\Phi(v)=\lim_{\ell\to\infty}C(u^{(\ell)})\textrm{ with }C(u^{(\ell)})\in\mathbb{Z}_2.\tag{17}
+$$
 
-The latter relation can be used to approximate $\Phi(v)$ for a given $v$. By choosing a prefix $u$ with length $\ell$, by calculating the rational $C(u)$ and converting it into a $2$-adic integer $x$, then $\Phi(v)$ and $x$ will coincide in the first $\ell$ digits. The magnitude $\Phi_{\mathbb{R}}(u)$ evaluated in $\mathbb{Z}_2$ will yield the same $\ell$ digits. This will work in all cases, even when $\left|\Phi_{\mathbb{R}}(u)-C_{\mathbb{R}}(u)\right|$ does not converge, or when the limits $\Phi_{\mathbb{R}}(v)$, $C_{\mathbb{R}}(v)$ do not exist. For instance, such a case is $1c_\alpha$ if $\alpha=\frac{\ln(2)}{\ln(3)}$. We obtain $\Phi(1c_\alpha)=110111111101101001111101100100111101010100000010100000001\cdots$; although the limits $\Phi_{\mathbb{R}}(v)$, $C_{\mathbb{R}}(v)$ do not exist.
+The latter relation can be used to approximate $\Phi(v)$ for a given $v$. By choosing a prefix $u$ with length $\ell$, by calculating the rational $C(u)$ and converting it into a $2$-adic integer $x$, then $\Phi(v)$ and $x$ will coincide in the first $\ell$ digits. The magnitude $\Phi_{\mathbb R}(u)$ evaluated in $\mathbb{Z}_2$ will yield the same $\ell$ digits. This will work in all cases, even when $\left|\Phi_{\mathbb R}(u)-C_{\mathbb R}(u)\right|$ does not converge, or when the limits $\Phi_{\mathbb R}(v)$, $C_{\mathbb R}(v)$ do not exist. For instance, such a case is $1c_\alpha$ if $\alpha=\frac{\ln(2)}{\ln(3)}$. We obtain $\Phi(1c_\alpha)=110111111101101001111101100100111101010100000010100000001\cdots$; although the limits $\Phi_{\mathbb R}(v)$, $C_{\mathbb R}(v)$ do not exist.
 
 In $\mathbb{Z}_3$ it holds that $\left|T_u(0)-C(u)\right|_3=\left|\frac{-\varphi(u)\cdot3^h}{2^\ell(2^\ell-3^h)}\right|_3=\frac{1}{3^h}$ where $u\in\mathbb{U}$ is a prefix of $v$ with length $\ell$ and height $h$. Hence $T_u(0)$ and $C(u)$ coincide exactly in the first $h$ $3$-adic digits. However, $T_{u1}(0)=\frac{3T_u(0)+1}{2}$ and $T_{u0}(0)=\frac{T_u(0)}{2}$, so that with any additional bit we have a division by $2$ in $\mathbb{Z}_3$ altering the first $h$ digits, and $T_v(0)$ is undefined for any infinite word $v$ without suffix $0^\infty$. If $u^{(\ell)}$ is a prefix of $v$ with length $\ell$ and height $h(\ell)$, then we have
 
-$$\left(T_{u^{(\ell)}}(0)\bmod 3^n\right)_{n=1}^{h(\ell)}=\left(C_{\mathbb{R}}(u^{(\ell)})\bmod 3^n\right)_{n=1}^{h(\ell)}\tag{18}$$
+$$
+\left(T_{u^{(\ell)}}(0)\bmod 3^n\right)_{n=1}^{h(\ell)}=\left(C_{\mathbb R}(u^{(\ell)})\bmod 3^n\right)_{n=1}^{h(\ell)}\tag{18}
+$$
 
 for the first $h(\ell)$ integers of the inverse limit in $\mathbb{Z}_3$. For instance, in the case $1c_\alpha$ with $\alpha=\frac{\ln(2)}{\ln(3)}$ we obtain a sequence of $3$-adic output for increasing $\ell$ in Table 1.
 
-Note that in Table 1 the first digit minus 1 of each $3$-adic integer gives the digits of the
+Note that in Table 1 the first digit minus 1 of each $3$-adic integer gives the digits of the parity vector $1c_\alpha$. This is true if and only if the parity vector does not contain two or more consecutive 0’s.
 
 | $\ell$ | $1c_\alpha$ | $T_{u^{(\ell)}}(0)$ | $C_{\mathbb R}(u^{(\ell)})$ | $\mod 3^n$ | $3$-adic |
 |---|---|---|---|---|---|
@@ -411,8 +426,6 @@ Note that in Table 1 the first digit minus 1 of each $3$-adic integer gives the 
 | $11$ | $11011011010$ | $\frac{3767}{2048}$ | $-\frac{3767}{139}$ | $(1,1,10,37,118,361,1090)$ | $1011111$ |
 
 Table 1: $3$-adic output
-
-parity vector $1c_\alpha$. This is true if and only if the parity vector does not contain two or more consecutive $0$’s.
 
 The infinite sequence of $3$-adic integers in Table 1 is not convergent in $\mathbb{Z}_3$. However, we have convergence in $\mathbb{Z}_3$ for the subsequence $\mathcal{L}=(q_k)_{k>1\ \mathrm{odd}}$ and also for $\mathcal{L}'=(q_k)_{k>1\ \mathrm{even}}$ being $\left(\frac{p_k}{q_k}\right)_{k=0}^{\infty}=\left(0,1,\frac{1}{2},\frac{2}{3},\frac{5}{8},\frac{12}{19},\frac{41}{65},\frac{53}{84},\frac{306}{485},\frac{665}{1054},\ldots\right)$ the convergents of $\frac{\ln(2)}{\ln(3)}$. Since $1c_\alpha$ is a Sturmian word, we get the inverse limits with
 
@@ -445,20 +458,19 @@ We propose the following model which relates $\mathbb{Z}_2$, $\mathbb{Z}_3$ and 
 We conjecture that if such an $\mathcal{L}$ always exists, then there are infinitely many of them. We interpret the pair $(v,\mathcal{L})$ as a machine with a parity vector $v$ and an instruction $\mathcal{L}$. The input is given in $\mathbb{Z}_2$ by the unique $\Phi(v)$, and the outputs are given in $\mathbb{Z}_3$ by $T_{v,\mathcal{L}}(0)$. In $\mathbb{R}$ we have access to $\Phi(v)$ and $T_{v,\mathcal{L}}(0)$ by means of
 
 $$
-\Phi(v)=\left(C_{\mathbb{R}}\big(u^{(\ell)}\big)\bmod 2^\ell\right)_{\ell=1}^{\infty}
+\Phi(v)=\left(C_{\mathbb{R}}\bigl(u^{(\ell)}\bigr)\mod 2^\ell\right)_{\ell=1}^{\infty}
 \quad\text{and}\quad
-T_{v,\mathcal{L}}(0)=\left(\left(C_{\mathbb{R}}\big(u^{(\ell)}\big)\bmod 3^n\right)_{n=1}^{h(\ell)}\right)_{\ell\in\mathcal{L}}.
+T_{v,\mathcal{L}}(0)=\left(\left(C_{\mathbb{R}}\bigl(u^{(\ell)}\bigr)\mod 3^n\right)_{n=1}^{h(\ell)}\right)_{\ell\in\mathcal{L}}.
 \tag{19}
 $$
 
-$\Phi(v)$ is an eventually periodic word with $1$’s and $0$’s if and only if $T_{v,\mathcal{L}}(0)$ is eventually periodic with digits $\{0,1,2\}$. So, the $2$-adic $\Phi(v)$ is aperiodic if and only if the $3$-adic $T_{v,\mathcal{L}}(0)$ is aperiodic. If $\Phi_{\mathbb{R}}(v)$ exists, then $C_{\mathbb{R}}(v,\mathcal{L})=\Phi_{\mathbb{R}}(v)$ is a negative irrational number which admits an aperiodic $2$-adic expansion. If $\Phi_{\mathbb{R}}(v)$ does not exist, but $C_{\mathbb{R}}(v,\mathcal{L})$ does, then $C_{\mathbb{R}}(v,\mathcal{L})=T_{v,\mathcal{L}}(0)$ is a non-negative real number. If this number is irrational, then it admits an aperiodic $3$-adic expansion.
+$\Phi(v)$ is an eventually periodic word with 1’s and 0’s if and only if $T_{v,\mathcal{L}}(0)$ is eventually periodic with digits $\{0,1,2\}$. So, the 2-adic $\Phi(v)$ is aperiodic if and only if the 3-adic $T_{v,\mathcal{L}}(0)$ is aperiodic. If $\Phi_{\mathbb{R}}(v)$ exists, then $C_{\mathbb{R}}(v,\mathcal{L})=\Phi_{\mathbb{R}}(v)$ is a negative irrational number which admits an aperiodic 2-adic expansion. If $\Phi_{\mathbb{R}}(v)$ does not exist, but $C_{\mathbb{R}}(v,\mathcal{L})$ does, then $C_{\mathbb{R}}(v,\mathcal{L})=T_{v,\mathcal{L}}(0)$ is a non-negative real number. If this number is irrational, then it admits an aperiodic 3-adic expansion.
 
 ## 3. Further Results and Examples
 
 The following results are enumerated in a different order from their proof in the text. They form part of a chain of $58$ Lemmas which begins in Section 4. In each result we indicate with brackets where the proof can be found.
 
-**Result 1** *(Figure 2).* If $\alpha$ is irrational and $1>\alpha>\ln(2)/\ln(3)$, then $\Phi_{\mathbb{R}}(1c_{\alpha})$ is the limit upper and $\Phi_{\mathbb{R}}(0c_{\alpha})=3\Phi_{\mathbb{R}}(1c_{\alpha})+1$ is the lower limit of the trajectory of $\Phi_{\mathbb{R}}(1c_{\alpha})$. Both limits are accumulation points of the orbit $\mathcal{O}(\Phi_{\mathbb{R}}(1c_{\alpha}))$. Hence $\Phi_{\mathbb{R}}(1c_{\alpha})\notin\mathbb{Q}_{\mathrm{odd}}$. Moreover, all points of the trajectory are accumulation points of $\mathcal{O}(\Phi_{\mathbb{R}}(1c_{\alpha}))$. The number $\Phi_{\mathbb{R}}^*(1c_{\alpha})$ does not exist $(=+\infty)$.
-
+**Result 1** *(Figure 2).* *If $\alpha$ is irrational and $1>\alpha>\ln(2)/\ln(3)$, then $\Phi_{\mathbb{R}}(1c_{\alpha})$ is the limit upper and $\Phi_{\mathbb{R}}(0c_{\alpha})=3\Phi_{\mathbb{R}}(1c_{\alpha})+1$ is the lower limit of the trajectory of $\Phi_{\mathbb{R}}(1c_{\alpha})$. Both limits are accumulation points of the orbit $\mathcal{O}(\Phi_{\mathbb{R}}(1c_{\alpha}))$. Hence $\Phi_{\mathbb{R}}(1c_{\alpha})\notin\mathbb{Q}_{\mathrm{odd}}$. Moreover, all points of the trajectory are accumulation points of $\mathcal{O}(\Phi_{\mathbb{R}}(1c_{\alpha}))$. The number $\Phi_{\mathbb{R}}^*(1c_{\alpha})$ does not exist $(=+\infty)$.*
 $\left[\text{Lemma 37}\right]\blacktriangleleft$
 
 Figure 2: Trajectory of $\Phi_{\mathbb{R}}(1c_{\ln(2)})\approx-2.5970181822928929618$
@@ -467,25 +479,25 @@ Figure 2: Trajectory of $\Phi_{\mathbb{R}}(1c_{\ln(2)})\approx-2.597018182292892
 
 What happens if we choose a real number $x\ne\Phi_{\mathbb{R}}(1c_{\alpha})$? Figure 3 illustrates the situation. For $x<\Phi_{\mathbb{R}}(1c_{\alpha})$ we have $\mathcal{T}_{1c_{\alpha}}(x)\to-\infty$ without an upper limit of the pseudo trajectory, and for $x>\Phi_{\mathbb{R}}(1c_{\alpha})$ we have $\mathcal{T}_{1c_{\alpha}}(x)\to\infty$ without a lower limit (Lemmas 3 and 13). But for $x=\Phi_{\mathbb{R}}(1c_{\alpha})$ we have by definition $\mathcal{T}_{1c_{\alpha}}(x)=\mathcal{T}(x)$ with the corresponding upper and lower limits. Thus $\Phi_{\mathbb{R}}(1c_\alpha)$ must be something special. Indeed, $\Phi_{\mathbb{R}}(1c_\alpha)$ is the real number that fits as input for the aperiodic $1c_\alpha$. We say that $1c_\alpha$ is the parity vector of the irrational $\Phi_{\mathbb{R}}(1c_\alpha)$.
 
-Figure 3: Trajectories $\mathcal{T}_{1c_{\ln(2)}}(-2.593)$, $\mathcal{T}_{1c_{\ln(2)}}(-2.599)$ for $\alpha=\ln(2)\approx 0.693147$
+Figure 3: Trajectories $\mathcal{T}_{1c_{\ln(2)}}(-2.593)$, $\mathcal{T}_{1c_{\ln(2)}}(-2.599)$ for $\alpha = \ln(2) \approx 0.693147$
 
-[[figure: plot showing trajectories with blue open-square and dark diamond markers, crossed by red dashed horizontal lines]]
+[[figure: plot showing trajectories with blue open-square and dark diamond markers, gridlines, and red dashed horizontal lines]]
 
-**Result 2** (*Figures 4 and 5*). If $\alpha$ is irrational and $0<\alpha<\ln(2)/\ln(3)$, then $\Phi_{\mathbb{R}}(1c_\alpha)$ does not exist $(=-\infty)$. But then $\Phi^*_{\mathbb{R}}(1c_\alpha)$ is the lower limit and $\Phi^*_{\mathbb{R}}(0c_\alpha)=3\Phi^*_{\mathbb{R}}(1c_\alpha)+1/2$ is the upper limit of the pseudo trajectory $\mathcal{T}_{1c_\alpha}(x)$ of any given $x\in\mathbb{R}$. Both limits are accumulation points of the orbit $\mathcal{O}(x)$. Therefore, no $\zeta\in\mathbb{Q}_{odd}$ has $1c_\alpha$ as parity vector. If we choose $x=\Phi^*_{\mathbb{R}}(1c_\alpha)$, then the whole trajectory lies within the semi-open interval $[\Phi^*_{\mathbb{R}}(1c_\alpha),3\Phi^*_{\mathbb{R}}(1c_\alpha)+1/2)$. [Lemmas 39, 40]$\blacktriangleleft$
+**Result 2** *(Figures 4 and 5)*. If $\alpha$ is irrational and $0<\alpha<\ln(2)/\ln(3)$, then $\Phi_{\mathbb{R}}(1c_\alpha)$ does not exist $(=-\infty)$. But then $\Phi^*_{\mathbb{R}}(1c_\alpha)$ is the lower limit and $\Phi^*_{\mathbb{R}}(0c_\alpha)=3\Phi^*_{\mathbb{R}}(1c_\alpha)+1/2$ is the upper limit of the pseudo trajectory $\mathcal{T}_{1c_\alpha}(x)$ of any given $x\in\mathbb{R}$. Both limits are accumulation points of the orbit $\mathcal{O}(x)$. Therefore, no $\zeta\in\mathbb{Q}_{odd}$ has $1c_\alpha$ as parity vector. If we choose $x=\Phi^*_{\mathbb{R}}(1c_\alpha)$, then the whole trajectory lies within the semi-open interval $[\Phi^*_{\mathbb{R}}(1c_\alpha),3\Phi^*_{\mathbb{R}}(1c_\alpha)+1/2)$. [Lemmas 39, 40]$\blacktriangleleft$
 
 Figure 4: Trajectory of $\Phi^*_{\mathbb{R}}(1c_{2/(1+\sqrt{5})})\approx 10.370127141747049162$
 
-[[figure: plot of a trajectory with blue circular markers between red dashed horizontal lines]]
+[[figure: plot of a trajectory with blue circular markers between red dashed horizontal lines, with gridlines and axes labeled trajectory and 0–100]]
 
-**Result 3** (*Figure 6*). If $\alpha=\ln(2)/\ln(3)$, then $\Phi_{\mathbb{R}}(1c_\alpha)$ $(=-\infty)$ and $\Phi^*_{\mathbb{R}}(1c_\alpha)$ $(=+\infty)$ do not exist. The pseudo trajectory $\mathcal{T}_{1c_\alpha}(0)$ lies entirely in a (slightly enlarged) cone bounded by two lines with slopes $\frac{1}{6\ln(3)}$ and $\frac{1}{2\ln(3)}$. The pseudo trajectory $\mathcal{T}_{1c_\alpha}(x)$ of any other $x\in\mathbb{R}$ (in the figure $x=20$ and $x=-10$) lies in a horizontally transferred cone with the same slopes. Since there are only finitely many points below any horizontal line, orbits $\mathcal{O}(0)$ and $\mathcal{O}(x)$ have no accumulation point. [Section 11]$\blacktriangleleft$
+**Result 3** *(Figure 6)*. If $\alpha=\ln(2)/\ln(3)$, then $\Phi_{\mathbb{R}}(1c_\alpha)$ $(=-\infty)$ and $\Phi^*_{\mathbb{R}}(1c_\alpha)$ $(=+\infty)$ do not exist. The pseudo trajectory $\mathcal{T}_{1c_\alpha}(0)$ lies entirely in a (slightly enlarged) cone bounded by two lines with slopes $\frac{1}{6\ln(3)}$ and $\frac{1}{2\ln(3)}$. The pseudo trajectory $\mathcal{T}_{1c_\alpha}(x)$ of any other $x\in\mathbb{R}$ (in the figure $x=20$ and $x=-10$) lies in a horizontally transferred cone with the same slopes. Since there are only finitely many points below any horizontal line, orbits $\mathcal{O}(0)$ and $\mathcal{O}(x)$ have no accumulation point. [Section 11]$\blacktriangleleft$
 
 **Figure 5:** Trajectories $\mathcal{T}_{1c_{\alpha}}(20)$ and $\mathcal{T}_{1c_{\alpha}}(0)$ for $\alpha=2/(1+\sqrt{5})$
 
-[[figure: Plot with blue open-square and purple diamond trajectories, and red horizontal reference lines.]]
+[[figure: plot with blue open-square and dark diamond markers, crossed by red horizontal lines]]
 
 **Figure 6:** Trajectories $\mathcal{T}_{1c_{\alpha}}(20)$, $\mathcal{T}_{1c_{\alpha}}(0)$ and $\mathcal{T}_{1c_{\alpha}}(-10)$ for $\alpha=\ln(2)/\ln(3)$
 
-[[figure: Plot with red open squares, black dots, and purple diamond trajectories, together with red, blue, and purple bounding lines.]]
+[[figure: plot with red open squares, black dots, and purple diamond markers, together with red, blue, and purple lines]]
 
 **Result 4** Let $v$ be an aperiodic word.
 
@@ -549,7 +561,8 @@ $[\text{Section 13}]\blacktriangleleft$
 
 If function $f(n)$ is growing faster than the exponential function in Result 6, then $\Phi_{\mathbb{R}}(v)$ diverges to $-\infty$. Example 5 illustrates Result 6.
 
-**Example 5** *(Figures 9 and 10).* Let $\alpha=\ln(2)$, then we have the constraint $f(n)\in\mathbf{O}\left((1.321366\ldots)^n\right)$. Polynomials of any degree with positive integers as coefficients satisfy this constraint, but, for instance, $2^n$ does not. We choose the exponential function $f(n)=\lfloor 1.3^n\rfloor$, replacing $n:=j$ by $n:=\lfloor 1.3^j\rfloor$ in the pseudo code. Then we have $v=01^{2}\;01^{2}\;0^{2}1^{5}\;0^{2}1^{4}\;0^{3}1^{7}\;0^{4}1^{9}\;0^{6}1^{13}\;0^{8}1^{18}\;0^{10}1^{23}\;0^{13}1^{29}\;0^{17}1^{39}\cdots$, $\Phi_{\mathbb{R}}(v)\approx-38.43026$,
+**Example 5** *(Figures 9 and 10).* Let $\alpha=\ln(2)$, then we have the constraint $f(n)\in\mathbf{O}((1.321366\ldots)^n)$. Polynomials of any degree with positive integers as coefficients sat-  
+isfy this constraint, but, for instance, $2^n$ does not. We choose the exponential function $f(n) = \lfloor 1.3^n\rfloor$, replacing $n:=j$ by $n:=\lfloor 1.3^j\rfloor$ in the pseudo code. Then we have $v=01^{2}\;01^{2}\;0^{2}1^{5}\;0^{2}1^{4}\;0^{3}1^{7}\;0^{4}1^{9}\;0^{6}1^{13}\;0^{8}1^{18}\;0^{10}1^{23}\;0^{13}1^{29}\;0^{17}1^{39}\cdots$, $\Phi_{\mathbb{R}}(v)\approx-38.43026$,
 
 $\overline{\lim}\left(\frac{h}{\ell}\right)=\alpha=\ln(2)$. Since $\underline{\lim}\left(\frac{h}{\ell}\right)\approx0.634>\frac{\ln(2)}{\ln(3)}$, orbit $\mathcal{O}(\Phi_{\mathbb{R}}(v))$ has accumulation points
 
@@ -563,30 +576,28 @@ Figure 10: Trajectory of $\Phi_{\mathbb{R}}(v)\approx-38.43026$
 
 [[figure: blue-dot trajectory plot descending to about $-400$]]
 
-**Example 6** (Figure 11, also Figure 12). We choose $f(n)=n-\lfloor\frac{5}{6}n\rfloor$, replacing $v:=v0^{n}1^{m}$ by $v:=v1^{m}0^{f(n)}$ and $\ell:=\ell+n+m$ by $\ell:=\ell+f(n)+m$ in the pseudo code. Then $v=10\;1^{4}0\;1^{3}0\;1^{3}0\;1^{4}0\;1^{3}0\;1^{4}0^{2}\;(1^{5}0^{2})^{5}\;1^{5}0^{3}\;(1^{7}0^{3})^{5}\;1^{7}0^{4}\;1^{8}0^{4}\;1^{9}0^{4}\;1^{8}0^{4}\;1^{9}0^{4}\;1^{8}0^{4}\;1^{9}0^{5}\cdots$, $\Phi_{\mathbb{R}}(v)\approx-2.29230$ and $\lim_{\ell\to\infty}\left(\frac{h}{\ell}\right)=\frac{\ln(2)}{\ln(3)}$. Figure 11 suggests that infinitely many points of trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(v))$ fall into range $(2\Phi_{\mathbb{R}}(v)+1,-1)$. It seems that $\Phi_{\mathbb{R}}(v)$ is an accumulation point. We have no proof. However, there is strong evidence that $\Phi_{\mathbb{R}}(v)$ is an irrational number (Section 14, at the end).
+**Example 6** *(Figure 11, also Figure 12).* We choose $f(n)=n-\lfloor\frac{5}{6}n\rfloor$, replacing $v:=v0^{n}1^{m}$ by $v:=v1^{m}0^{f(n)}$ and $\ell:=\ell+n+m$ by $\ell:=\ell+f(n)+m$ in the pseudo code. Then $v=10\;1^{4}0\;1^{3}0\;1^{3}0\;1^{4}0\;1^{3}0\;1^{4}0^{2}\;(1^{5}0^{2})^{5}\;1^{5}0^{3}\;(1^{7}0^{3})^{5}\;1^{7}0^{4}\;1^{8}0^{4}\;1^{9}0^{4}\;1^{8}0^{4}\;1^{9}0^{4}\;1^{8}0^{4}\;1^{9}0^{5}\cdots$, $\Phi_{\mathbb{R}}(v)\approx-2.29230$ and $\lim_{\ell\to\infty}\left(\frac{h}{\ell}\right)=\frac{\ln(2)}{\ln(3)}$. Figure 11 suggests that infinitely many points of trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(v))$ fall into range $(2\Phi_{\mathbb{R}}(v)+1,-1)$. It seems that $\Phi_{\mathbb{R}}(v)$ is an accumulation point. We have no proof. However, there is strong evidence that $\Phi_{\mathbb{R}}(v)$ is an irrational number (Section 14, at the end).
 
 **Result 7** Let $\alpha=\frac{\ln(2)}{\ln(3)}$, $v=(1^{m}0^{f(n)})_{n=1,2,3,\ldots}$, $m=\left\lfloor\frac{(\ell+f(n))\alpha-h}{1-\alpha}\right\rfloor$, and let $f(n)\in\mathbf{O}(n)$ be an increasing function with range in $\mathbb{N}$. Then limit $\Phi_{\mathbb{R}}(v)$ exists. [Section 14]$\blacktriangleleft$
 
-**Example 7** Let $1c_{v}$ be the associated word to the $v$ of Example 6. This word coincides piecewise with $1c_{\alpha}$ but has 1's instead of 0's at certain positions which depend on $v$ as follows:
+**Example 7** Let $1c_{v}$ be the associated word to the $v$ of Example 6. This word coincides piecewise with $1c_{\alpha}$ but has 1’s instead of 0’s at certain positions which depend on $v$ as follows:
 
-**Figure 11:** Sub-sequence $(\ell=9,17,25,38,52,74,\ldots)$ of the Trajectory of $\Phi_{\mathbb{R}}(v)\approx -2.29230$
+Figure 11: Sub-sequence $(\ell=9,17,25,38,52,74,\ldots)$ of the Trajectory of $\Phi_{\mathbb{R}}(v)\approx -2.29230$
 
 [[figure: scatter plot of the indicated trajectory sub-sequence]]
 
 Let $G(v)=(\ell,h)_{\ell=1}^{\infty}$, $G(1c_v)=(\ell,h')_{\ell=1}^{\infty}$ and $G(1c_\alpha)=(\ell,\lceil\ell\alpha\rceil)_{\ell=1}^{\infty}$ be the geometric representations. At positions $(1+\max\{\ell\mid h=\lceil\ell\alpha\rceil+j\})_{j=0}^{\infty}=(9,17,25,38,52,74,\ldots)$ of $G(v)$, we define $h':=\lceil\ell\alpha\rceil+j+1$ for the height of $G(1c_v)$, maintaining at all other positions $G(1c_v)$ piecewise parallel to $G(1c_\alpha)$ (see Figure 12). In this case we have $1c_v=1^{2}0\;1^{2}0\;1^{4}0\;1^{2}0\;1^{4}0\;1^{2}0\;1^{5}0\;10\;1^{2}0\;1^{2}0\;1^{4}0\;1^{2}0\;1^{2}0\;10\;1^{5}0\;10\;1^{2}0\;1^{2}0\;1^{2}0\;10\;1^{2}0\;1^{4}0\;\cdots$, $\Phi_{\mathbb{R}}(1c_v)\approx -2.33103$ and $\lim_{\ell\to\infty}\left(\frac{h}{\ell}\right)=\frac{\ln(2)}{\ln(3)}$. Trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(1c_v))$ diverges to $-\infty$, by Lemma 31, and there is no accumulation point (see Figure 13).
 
-**Figure 12:** Words $v$, $1c_v$ and $1c_{\ln(2)/\ln(3)}$ of Examples 6 and 7.
+Figure 12: Words $v$, $1c_v$ and $1c_{\ln(2)/\ln(3)}$ of Examples 6 and 7.
 
 [[figure: graph of height $h$ versus length $L$ showing $G(v)$, $G(1c_v)$, and $G(1c_{\ln(2)/\ln(3)})$]]
 
-**Result 8** Let $v$ be an aperiodic word having the limit $\Phi_{\mathbb{R}}(v):=\zeta$. Then $C_{\mathbb{R}}(v)=\zeta$ also
+**Result 8** Let $v$ be an aperiodic word having the limit $\Phi_{\mathbb{R}}(v):=\zeta$. Then $C_{\mathbb{R}}(v)=\zeta$ also *holds. If $u \to v$ (a prefix of $v$ such that $\ell(u) \to \infty$), then the trajectory of $C_{\mathbb{R}}(u)$ and the trajectory of $\Phi_{\mathbb{R}}(u)$ converge pointwise to the same limit trajectory $\mathcal{T}_{v}(\zeta)$.*
+[Section 8]$\blacktriangleleft$
 
 **Figure 13:** Trajectory of $\Phi_{\mathbb{R}}(1c_v) \approx -2.33103$
 
 [[figure: blue dotted trajectory plot]]
-
-*holds. If $u \to v$ (a prefix of $v$ such that $\ell(u) \to \infty$), then the trajectory of $C_{\mathbb{R}}(u)$ and the trajectory of $\Phi_{\mathbb{R}}(u)$ converge pointwise to the same limit trajectory $\mathcal{T}_{v}(\zeta)$.*
-[Section 8]$\blacktriangleleft$
 
 Since for any non-empty prefix $u$ of $v$ it holds that $T^{\ell}(C_{\mathbb{R}}(u))=T_u(C_{\mathbb{R}}(u))=C_{\mathbb{R}}(u)$ and for all prefixes, but finite many prefixes $\Phi_{\mathbb{R}}(u^\infty)=C_{\mathbb{R}}(u)$, we arrive to the following (perhaps controversial) interpretation.
 
@@ -638,10 +649,11 @@ where $\ell$ is the length, and $h=\sum_{j=0}^{\ell-1}v_j$ is the height of $u$.
 
 **Proof.** Function $T_u(x)$ ignores the parity of $x$ but depends on $u$ in the same way as it does $T^\ell(x)$ in (20). The term $\varphi(u)/2^\ell$ is a constant. Thus (21) is the equation of a line with slope $3^h/2^\ell$. Therefore, $\varphi(u)/2^\ell=T_u(0)$. $\Box$
 
-**Lemma 3** Let $u\in\mathbb{U}$ be a finite word with length $\ell$ and height $h$, and $x,y\in\mathbb{R}$. Then
+**Lemma 3** Let $u \in \mathbb{U}$ be a finite word with length $\ell$ and height $h$, and $x,y \in \mathbb{R}$. Then
 
 $$
-T_u(x+y)=T_u(x)+\frac{3^h}{2^\ell}y \tag{22}
+T_u(x+y)=T_u(x)+\frac{3^h}{2^\ell}y
+\tag{22}
 $$
 
 Proof. By Lemma 2, $T_u(x+y)=T_u(0)+\frac{3^h}{2^\ell}(x+y)=T_u(0)+\frac{3^h}{2^\ell}x+\frac{3^h}{2^\ell}y=T_u(x)+\frac{3^h}{2^\ell}y$. $\Box$
@@ -649,7 +661,8 @@ Proof. By Lemma 2, $T_u(x+y)=T_u(0)+\frac{3^h}{2^\ell}(x+y)=T_u(0)+\frac{3^h}{2^
 **Lemma 4** Let $u$, $w$ be finite words over the alphabet $\{0,1\}$. If $\ell(w)$ is the length and $h(w)$ the height of $w$, then
 
 $$
-T_{uw}(0)=T_w(0)+\frac{3^{h(w)}}{2^{\ell(w)}}T_u(0). \tag{23}
+T_{uw}(0)=T_w(0)+\frac{3^{h(w)}}{2^{\ell(w)}}T_u(0).
+\tag{23}
 $$
 
 Proof. $T_{uw}(0)=\frac{\varphi(uw)}{2^{\ell(u)+\ell(w)}}=\frac{3^{h(w)}\varphi(u)+2^{\ell(u)}\varphi(w)}{2^{\ell(w)}\cdot 2^{\ell(u)}}=\frac{3^{h(w)}\varphi(u)}{2^{\ell(w)}\cdot 2^{\ell(u)}}+\frac{\varphi(w)}{2^{\ell(w)}}$ by (7) and (8). $\Box$
@@ -670,12 +683,13 @@ $$
 \varphi(u')=\frac{\varphi(u'w)}{2^{\ell(w)}}.
 $$
 
-The same arguments given above for $u$ can be repeated now for $u'$ with length $\ell(u')<\ell(u)$. This process comes to an end, because $u$ is a finite word. Hence $T_u(0)=T_{uw}(0)$ implies that all digits of $uw$ are $0$'s. $\Box$
+The same arguments given above for $u$ can be repeated now for $u'$ with length $\ell(u')<\ell(u)$. This process comes to an end, because $u$ is a finite word. Hence $T_u(0)=T_{uw}(0)$ implies that all digits of $uw$ are 0's. $\Box$
 
 **Lemma 6** Let $u=v_0v_1\cdots v_{\ell-1}\in\mathbb{U}$ be a finite word with height $h=\sum_{j=0}^{\ell-1}v_j$, then we have
 
 $$
-\Phi(u)=-\frac{\varphi(u)}{3^h}. \tag{24}
+\Phi(u)=-\frac{\varphi(u)}{3^h}.
+\tag{24}
 $$
 
 Proof. The word $u$ is the prefix of the eventually periodic word $v_0v_1\cdots v_{\ell-1}0^\infty$. Then apply (1), and simplify with (6). $\Box$
@@ -716,10 +730,10 @@ T^i\left(\Phi(u)+\frac{2^\ell}{3^h}x\right)=
 \right.
 $$
 
-Let $u=u_0u_1\cdots u_{\ell-1}$ be the finite word with height $h=\sum_{j=0}^{\ell-1}u_j$. The word $u0^\infty$ is the parity vector of $\Phi(u)$. From $v_0=(\Phi(u)+\frac{2^\ell}{3^h}x)\bmod 2=(\Phi(u))\bmod 2$, and $\Phi(u)\equiv u\pmod{2}$ follows $v_0=u_0$. Furthermore, for $1\leq i<\ell$ we have
+Let $u=u_0u_1\cdots u_{\ell-1}$ be the finite word with height $h=\sum_{j=0}^{\ell-1}u_j$. The word $u0^\infty$ is the parity vector of $\Phi(u)$. From $v_0=(\Phi(u)+\frac{2^\ell}{3^h}x)\bmod 2=(\Phi(u))\bmod 2$, and $\Phi(u)\equiv u\quad(\bmod 2)$ follows $v_0=u_0$. Furthermore, for $1\leq i<\ell$ we have
 
 $$
-T^i\left(\Phi(u)+\frac{2^\ell}{3^h}x\right)\equiv T^i(\Phi(u))+\frac{2^{\ell-i}}{3^{h-(\ldots)}}x\equiv T^i(\Phi(u))\pmod{2}.
+T^i\left(\Phi(u)+\frac{2^\ell}{3^h}x\right)\equiv T^i(\Phi(u))+\frac{2^{\ell-i}}{3^{h-(\ldots)}}x\equiv T^i(\Phi(u))\quad(\bmod 2).
 $$
 
 Thus $v_{i-1}=u_{i-1}$, and $u$ is a prefix of $v$. Therefore, $u=v_0v_1\cdots v_{\ell-1}$ and $h=\sum_{j=0}^{\ell-1}v_j$.
@@ -746,39 +760,44 @@ $$
 
 $\Box$
 
-**Lemma 10** Let $u=u_0u_1\cdots u_{\ell-1}\in\mathbb{U}$ be fixed. The set of all 2-adic integers having $u$ as prefix of their parity vector is given by
+**Lemma 10** *Let $u=u_0u_1\cdots u_{\ell-1}\in\mathbb{U}$ be fixed. The set of all 2-adic integers having $u$ as prefix of their parity vector is given by*
 
-$$\left\{\Phi(u)+\frac{2^\ell}{3^h}x\mid x\in\mathbb{Z}_2\right\}.$$
+$$
+\left\{\Phi(u)+\frac{2^\ell}{3^h}x\mid x\in\mathbb{Z}_2\right\}.
+$$
 
-Proof. Any 2-adic integer with $u$ as prefix has the form $u_0u_1\cdots u_{\ell-1}v_\ell v_{\ell+1}\cdots$. Then $\Phi(u_0u_1\cdots u_{\ell-1}v_\ell v_{\ell+1}\cdots)=\Phi(u)+\frac{2^\ell}{3^h}\Phi(v_\ell v_{\ell+1}\cdots)$. We define $x:=\Phi(v_\ell v_{\ell+1}\cdots)$. Digits $v_\ell v_{\ell+1}\cdots$ are not fixed, so that they represent any of all possible 2-adic integers $y=v_\ell v_{\ell+1}\cdots$. But $\Phi$ is bijective and, therefore, for every $x\in\mathbb{Z}_2$ an appropriated $y=v_\ell v_{\ell+1}\cdots$ exists such that $x=\Phi(y)$. $\Box$
+*Proof.* Any 2-adic integer with $u$ as prefix has the form $u_0u_1\cdots u_{\ell-1}v_\ell v_{\ell+1}\cdots$. Then $\Phi(u_0u_1\cdots u_{\ell-1}v_\ell v_{\ell+1}\cdots)=\Phi(u)+\frac{2^\ell}{3^h}\Phi(v_\ell v_{\ell+1}\cdots)$. We define $x:=\Phi(v_\ell v_{\ell+1}\cdots)$. Digits $v_\ell v_{\ell+1}\cdots$ are not fixed, so that they represent any of all possible 2-adic integers $y=v_\ell v_{\ell+1}\cdots$. But $\Phi$ is bijective and, therefore, for every $x\in\mathbb{Z}_2$ an appropriated $y=v_\ell v_{\ell+1}\cdots$ exists such that $x=\Phi(y)$. $\Box$
 
-**Lemma 11** Let $u\in\mathbb{U}$ be the prefix with length $\ell$ and height $h$ of the parity vector $v$ of $x$. In $\mathbb{Z}_2$ it holds that
+**Lemma 11** *Let $u\in\mathbb{U}$ be the prefix with length $\ell$ and height $h$ of the parity vector $v$ of $x$. In $\mathbb{Z}_2$ it holds that*
 
-$$T^\ell(x)=x\quad\textrm{if and only if}\quad x=\frac{\varphi(u)}{2^\ell-3^h}.$$
+$$
+T^\ell(x)=x\quad\textrm{if and only if}\quad x=\frac{\varphi(u)}{2^\ell-3^h}.
+$$
 
-Proof. [only if]. By Lemma 1, $T^\ell(x)=x$ yields $x=\frac{\varphi(u)}{2^\ell-3^h}$.
+*Proof.* [only if]. By Lemma 1, $T^\ell(x)=x$ yields $x=\frac{\varphi(u)}{2^\ell-3^h}$.
 
 [if]. By Lemma 8, we have
 
-$$T^\ell\left(\Phi(u)+\frac{2^\ell}{3^h}\cdot\frac{\varphi(u)}{2^\ell-3^h}\right)=\frac{\varphi(u)}{2^\ell-3^h}.$$
+$$
+T^\ell\left(\Phi(u)+\frac{2^\ell}{3^h}\cdot\frac{\varphi(u)}{2^\ell-3^h}\right)=\frac{\varphi(u)}{2^\ell-3^h}.
+$$
 
-But the term inside the bracket is $\frac{\varphi(u)}{2^\ell-3^h}$. In fact, by Lemma 6 we have
+But the term inside the bracket is $\frac{\varphi(u)}{2^\ell-3^h}$. In fact, by Lemma 6 we have $\Phi(u)+\frac{2^\ell}{3^h}\cdot\frac{\varphi(u)}{2^\ell-3^h}=\frac{-\varphi(u)}{3^h}+\frac{2^\ell\varphi(u)}{3^h(2^\ell-3^h)}=\frac{\varphi(u)}{2^\ell-3^h}$. $\Box$
 
-$$\Phi(u)+\frac{2^\ell}{3^h}\cdot\frac{\varphi(u)}{2^\ell-3^h}=\frac{-\varphi(u)}{3^h}+\frac{2^\ell\varphi(u)}{3^h(2^\ell-3^h)}=\frac{\varphi(u)}{2^\ell-3^h}.$$
+**Lemma 12** *Let $u\in\mathbb{U}$ be a finite word with length $\ell$ and height $h$. The rational 2-adic number*
 
-$\Box$
+$$
+C(u):=\frac{\varphi(u)}{2^\ell-3^h}\tag{27}
+$$
 
-**Lemma 12** Let $u\in\mathbb{U}$ be a finite word with length $\ell$ and height $h$. The rational 2-adic number
+*generates a purely cyclic trajectory $\mathcal{T}(C(u))$ with parity vector $u^\infty=uuu\cdots$, and $\mathcal{O}(C(u))$ being a finite cycle.*
 
-$$C(u):=\frac{\varphi(u)}{2^\ell-3^h}\tag{27}$$
-
-generates a purely cyclic trajectory $\mathcal{T}(C(u))$ with parity vector $u^\infty=uuu\cdots$, and $\mathcal{O}(C(u))$ being a finite cycle.
-
-Proof. Clearly $C(u)\in\mathbb{Q}_{odd}$, and $T^\ell(C(u))=C(u)$ by Lemma 11. $\Box$
+*Proof.* Clearly $C(u)\in\mathbb{Q}_{odd}$, and $T^\ell(C(u))=C(u)$ by Lemma 11. $\Box$
 
 ## 5. Auxiliary results
 
-Let $u\in\mathbb{U}$ be a prefix with length $\ell$ and height $h$ converging to the aperiodic word $v$, that is, $\ell\rightarrow\infty$. Throughout this paper we summarize this situation by using the economic notation $u\rightarrow v$.
+Let $u\in\mathbb{U}$ be a prefix with length $\ell$ and height $h$ converging to the aperiodic word $v$, that is, $\ell\rightarrow\infty$. Throughout this paper we summarize this situation by using the economic notation
+$u\rightarrow v$.
 
 **Lemma 13** *Let $u\to v$.*
 
@@ -786,11 +805,13 @@ $$
 \underline{\lim}\;\bigg(\frac{h}{\ell}\bigg)>\frac{\ln(2)}{\ln(3)}\Longrightarrow\bigg(\frac{2^{\ell}}{3^{h}}\bigg)\to 0,\qquad \overline{\lim}\;\bigg(\frac{h}{\ell}\bigg)<\frac{\ln(2)}{\ln(3)}\Longrightarrow\bigg(\frac{3^{h}}{2^{\ell}}\bigg)\to 0. \tag{28}
 $$
 
-*Proof.* [Left side]. There is a $\delta>0$ such that $\underline{\lim}\;\big(\frac{h}{\ell}\big)-\frac{\ln(2)}{\ln(3)}>\delta$. Then there is a $L\in\mathbb{N}$ such that $\frac{h}{\ell}\geq\frac{\ln(2)}{\ln(3)}+\delta$ for all $\ell>L$. So we have
+*Proof.* [Left side]. There is a $\delta>0$ such that $\underline{\lim}\;\big(\frac{h}{\ell}\big)-\frac{\ln(2)}{\ln(3)}>\delta$. Then there is a $L\in\mathbb{N}$ such
+that $\frac{h}{\ell}\geq\frac{\ln(2)}{\ln(3)}+\delta$ for all $\ell>L$. So we have
 $\frac{2^{\ell}}{3^{h}}=\frac{e^{\ell\ln(2)}}{e^{h\ln(3)}}\leq e^{\ell\ln(2)-\ell\big(\frac{\ln(2)}{\ln(3)}+\delta\big)\ln(3)}=e^{-\ell\delta\ln(3)}$.
 The last term converges to $0$ for $\ell\to\infty$, since $\delta>0$.
 
-[Right side]. There is a $\delta>0$ such that $\frac{\ln(2)}{\ln(3)}-\overline{\lim}\;\big(\frac{h}{\ell}\big)>\delta$. Then there is a $L\in\mathbb{N}$ such that $\frac{h}{\ell}\leq\frac{\ln(2)}{\ln(3)}-\delta$ for all $\ell>L$. So we have
+[Right side]. There is a $\delta>0$ such that $\frac{\ln(2)}{\ln(3)}-\overline{\lim}\;\big(\frac{h}{\ell}\big)>\delta$. Then there is a $L\in\mathbb{N}$ such
+that $\frac{h}{\ell}\leq\frac{\ln(2)}{\ln(3)}-\delta$ for all $\ell>L$. So we have
 $\frac{3^{h}}{2^{\ell}}=\frac{e^{h\ln(3)}}{e^{\ell\ln(2)}}\leq e^{\ell\big(\frac{\ln(2)}{\ln(3)}-\delta\big)\ln(3)-\ell\ln(2)}=e^{-\ell\delta\ln(3)}$. $\Box$
 
 Relations (28) and (10) show that either $\Phi(u)$ and $C(u)$ are both negative, or that $T_u(0)$ and $C(u)$ are both positive for a sufficiently large $u$. Cases $\underline{\lim}=\frac{\ln(2)}{\ln(3)}$ or $\overline{\lim}=\frac{\ln(2)}{\ln(3)}$ need special attention.
@@ -823,7 +844,7 @@ $$
 \frac{h}{\ell}<\frac{\ln(2)}{\ln(3)}\quad\text{for all but finitely many points of }G(v),\qquad\frac{m_{\ell}}{\ell}\to 0,\qquad m_{\ell}\to\infty. \tag{31}
 $$
 
-*Proof.* [if]. Let $\alpha=\frac{\ln(2)}{\ln(3)}$. If $h>\ell\alpha$, then $\frac{1}{3^{n_\ell+1}}<\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}<\frac{1}{3^{n_\ell}}$ by Lemma 14. If $n_\ell\to\infty$, then $\frac{1}{3^{n_\ell+1}}\to0$ and $\frac{1}{3^{n_\ell}}\to0$. Thus $\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\to0$. Finally, $\frac{n_\ell}{\ell}\to0$ if and only if $\frac{h}{\ell}=\frac{\lceil\ell\alpha\rceil+n_\ell}{\ell}=\frac{\lceil\ell\alpha\rceil}{\ell}+\frac{n_\ell}{\ell}$ converges to $\alpha$.
+*Proof.* [if]. Let $\alpha=\frac{\ln(2)}{\ln(3)}$. If $h>\ell\alpha$, then $\frac{1}{3^{n_\ell+1}}<\frac{2^\ell}{3^{\ell\alpha+n_\ell}}<\frac{1}{3^{n_\ell}}$ by Lemma 14. If $n_\ell\to\infty$, then $\frac{1}{3^{n_\ell+1}}\to0$ and $\frac{1}{3^{n_\ell}}\to0$. Thus $\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\to0$. Finally, $\frac{n_\ell}{\ell}\to0$ if and only if $\frac{h}{\ell}=\frac{\lceil\ell\alpha\rceil+n_\ell}{\ell}=\frac{\lceil\ell\alpha\rceil}{\ell}+\frac{n_\ell}{\ell}$ converges to $\alpha$.
 
 If $h<\ell\alpha$, then $\frac{1}{3^{m_\ell+1}}<\frac{3^{\lfloor\ell\alpha\rfloor-m_\ell}}{2^\ell}<\frac{1}{3^{m_\ell}}$ by Lemma 14. If $m_\ell\to\infty$, then $\frac{1}{3^{m_\ell+1}}\to0$ and $\frac{1}{3^{m_\ell}}\to0$. Thus $\frac{3^{\lfloor\ell\alpha\rfloor-m_\ell}}{2^\ell}\to0$. Finally, $\frac{m_\ell}{\ell}\to0$ if and only if $\frac{h}{\ell}=\frac{\lfloor\ell\alpha\rfloor-m_\ell}{\ell}=\frac{\lfloor\ell\alpha\rfloor}{\ell}-\frac{m_\ell}{\ell}$ converges to $\alpha$.
 
@@ -895,11 +916,11 @@ $$
 
 Figure 14: Proof of Lemma 22
 
-[[figure: coordinate plot showing the blue path $G(v)$, the red path $G(1c_{\alpha})$, black rhomboids between them, and a $0$/$1$ rhombus diagram]]
+[[figure: coordinate plot showing the blue path $G(v)$, red path $G(1c_{\alpha})$, black rhomboids between them, and a 0/1 rhombus diagram]]
 
-By joining the points of $G(v)$ by a polygonal line $L_v$ and those of $G(1c_{\alpha})$ by $L_{1c_{\alpha}}$, the area between $L_v$ and $L_{1c_{\alpha}}$ can be subdivided into small rhomboids, each of them with two horizontal sides representing $0$’s, and the other two sides representing $1$’s in a $45$ degree angle with the axis $\ell$. Each rhomboid represents a replacement $01\to 10$. If there are $2$ or more rhomboids at the same level, the replacements are done from right to left. For instance, $0001\to 0010\to 0100\to 1000$.
+By joining the points of $G(v)$ by a polygonal line $L_v$ and those of $G(1c_{\alpha})$ by $L_{1c_{\alpha}}$, the area between $L_v$ and $L_{1c_{\alpha}}$ can be subdivided into small rhomboids, each of them with two horizontal sides representing $0$’s, and the other two sides representing $1$’s in a 45 degree angle with the axis $\ell$. Each rhomboid represents a replacement $01\to 10$. If there are 2 or more rhomboids at the same level, the replacements are done from right to left. For instance, $0001\to 0010\to 0100\to 1000$.
 
-The number of rhomboids from one level to the next one increases or decreases at most $1$. The first replacement $01\to 10$ corresponds to the rightmost rhomboid at the bottom. $\Box$
+The number of rhomboids from one level to the next one increases or decreases at most 1. The first replacement $01\to 10$ corresponds to the rightmost rhomboid at the bottom. \(\Box\)
 
 **Lemma 23** *Let $v$ be an aperiodic word.*
 
@@ -909,13 +930,13 @@ $$
 
 *Proof.* There is an irrational $\alpha$ such that $\underline{\lim}\;\big(\frac{h}{\ell}\big)_{\ell=1}^{\infty}>\alpha>\frac{\ln(2)}{\ln(3)}$. There is a $L\in\mathbb{N}$ such that $\frac{h}{\ell}>\alpha$ for all $\ell\geq L$. Let $L$ be the smallest one with this property. We compare $v$ with $1c_\alpha$. The limit $\Phi_{\mathbb R}(1c_\alpha)$ exists, since $\alpha>\frac{\ln(2)}{\ln(3)}$ ([9], Section 4). Let $1c_\alpha=s_0s_1\cdots s_{L-1}s_Ls_{L+1}\cdots$ and $v=v_0v_1\cdots v_{L-1}v_Lv_{L+1}\cdots$. Since $L$ is minimal, we have $v_{L-1}=1$, $s_{L-1}=0$, and the prefix $s_0\cdots s_{L-2}$ and $u:=v_0\cdots v_{L-2}$ reach the same height $h=\lceil(L-1)\alpha\rceil=\sum_{i=0}^{L-2}s_i=\sum_{i=0}^{L-2}v_i$.
 
-We apply Lemma 22. For all points of $G_L(v)=\big(\ell,h\big)_{\ell=L}^{\infty}$, $\frac{h}{\ell}>\alpha$ holds, thus $\frac{h}{\ell}\geq\frac{\lceil\ell\alpha\rceil}{\ell}$, so that these points do not fall below $G_L(1c_\alpha)$. Limit $\Phi_{\mathbb R}(us_{L-1}s_L\cdots)$ exists, because $\Phi_{\mathbb R}(s_{L-1}s_L\cdots)$ can be calculated by $\Phi_{\mathbb R}(s_{L-1}s_L\cdots)=T_{s_0s_1\cdots s_{L-2}}\big(\Phi_{\mathbb R}(1c_\alpha)\big)$ and therefore, $\Phi_{\mathbb R}(us_{L-1}s_L\cdots)=\Phi_{\mathbb R}(u)+\frac{2^{L-1}}{3^h}\Phi_{\mathbb R}(s_{L-1}s_L\cdots)$. Hence $us_{L-1}s_L\cdots$ can be lifted onto $uv_{L-1}v_L\cdots$, replacing (01)'s by (10)'s, first in $s_{L-1}s_L$. The lifting yields $-\infty<\Phi_{\mathbb R}(us_{L-1}s_L\cdots)<\Phi_{\mathbb R}(u10s_{L+2}\cdots)\leq\Phi_{\mathbb R}(uv_{L-1}v_L\cdots)=\Phi_{\mathbb R}(v)$ by Lemma 21. Finally, $v$ can be lifted onto $111\cdots$, thus $\Phi_{\mathbb R}(v)\leq-1$. But $v$ is aperiodic, so that $\Phi_{\mathbb R}(v)<-1$. $\Box$
+We apply Lemma 22. For all points of $G_L(v)=\big(\ell,h\big)_{\ell=L}^{\infty}$, $\frac{h}{\ell}>\alpha$ holds, thus $\frac{h}{\ell}\geq\frac{\lceil\ell\alpha\rceil}{\ell}$, so that these points do not fall below $G_L(1c_\alpha)$. Limit $\Phi_{\mathbb R}(us_{L-1}s_L\cdots)$ exists, because $\Phi_{\mathbb R}(s_{L-1}s_L\cdots)$ can be calculated by $\Phi_{\mathbb R}(s_{L-1}s_L\cdots)=T_{s_0s_1\cdots s_{L-2}}(\Phi_{\mathbb R}(1c_\alpha))$ and therefore, $\Phi_{\mathbb R}(us_{L-1}s_L\cdots)=\Phi_{\mathbb R}(u)+\frac{2^{L-1}}{3^h}\Phi_{\mathbb R}(s_{L-1}s_L\cdots)$. Hence $us_{L-1}s_L\cdots$ can be lifted onto $uv_{L-1}v_L\cdots$, replacing (01)'s by (10)'s, first in $s_{L-1}s_L$. The lifting yields $-\infty<\Phi_{\mathbb R}(us_{L-1}s_L\cdots)<\Phi_{\mathbb R}(u10s_{L+2}\cdots)\leq\Phi_{\mathbb R}(uv_{L-1}v_L\cdots)=\Phi_{\mathbb R}(v)$ by Lemma 21. Finally, $v$ can be lifted onto $111\cdots$, thus $\Phi_{\mathbb R}(v)\leq-1$. But $v$ is aperiodic, so that $\Phi_{\mathbb R}(v)<-1$. $\Box$
 
 **Lemma 24** *Let $v$ be an aperiodic word having the limit $\zeta=\Phi_{\mathbb R}(v)$. The elements of trajectory $\mathcal{T}(\zeta)$ are all different from each other, so that orbit $\mathcal{O}(\zeta)$ is an infinite set.*
 
 *Proof.* We assume that two elements of $\mathcal{T}(\zeta)$ are equal, then $T_u(\zeta)=T_{u'}(\zeta)$ for different (non-empty) prefixes $u$ and $u'$ of $v$. But $T_u(0)+\frac{3^h}{2^\ell}\zeta=T_{u'}(0)+\frac{3^{h'}}{2^{\ell'}}\zeta$ is a linear equation in $\zeta$ with rational coefficients. Thus $\zeta$ is a rational number.
 
-If $\zeta\notin\mathbb{Q}_{odd}$, then $\zeta$ is a fraction in its lowest terms with an odd numerator and an even denominator. If $2^n$ divides the denominator of $\zeta$, then $2^{n+1}$ divides the denominator of $T_{v_0}(\zeta)$, $2^{n+2}$ divides the denominator of $T_{v_0v_1}(\zeta)$, $\ldots$, introducing in each step an additional divisor $2$. However, it follows from $T_u(\zeta)=\frac{p}{q}$, $T_{u'}(\zeta)=\frac{p'}{q'}$, and $\frac{p}{q}=\frac{p'}{2^m q}$ ($m>0$), a contradiction given that numerator $p'=2^m p$ is even.
+If $\zeta\notin\mathbb{Q}_{odd}$, then $\zeta$ is a fraction in its lowest terms with an odd numerator and an even denominator. If $2^n$ divides the denominator of $\zeta$, then $2^{n+1}$ divides the denominator of $T_{v_0}(\zeta)$, $2^{n+2}$ divides the denominator of $T_{v_0v_1}(\zeta)$, $\ldots$, introducing in each step an additional divisor $2$. However, it follows from $T_u(\zeta)=\frac{p}{q}$, $T_{u'}(\zeta)=\frac{p'}{q'}$, and $\frac{p}{q}=\frac{p'}{2^m q}$ ($m>0$), a contradiction given that numerator $p'=2^mp$ is even.
 
 If $\zeta\in\mathbb{Q}_{odd}$, then the parity of $\zeta$ is well-defined. Thus the function $T_{v_i}$ ($i\in\mathbb{N}_0$) does the same as the map $T$, and $v$ is the aperiodic parity vector of $\zeta$. However, we have $T^i(\zeta)\ne T^j(\zeta)$ for all $i\ne j$ by Scheme 1 in contradiction with the assumption that two elements of $\mathcal{T}(\zeta)$ are equal. $\Box$
 
@@ -923,27 +944,27 @@ If $\zeta\in\mathbb{Q}_{odd}$, then the parity of $\zeta$ is well-defined. Thus 
 
 *Proof.* Let $\Phi_{\mathbb R}(s_Ls_{L+1}\cdots)$ be any element of the trajectory of $\Phi_{\mathbb R}(1c_\alpha)=\Phi_{\mathbb R}(s_0s_1\cdots s_L\cdots)$. Let $G(1c_\alpha)=\big(\ell,h\big)_{\ell=1}^{\infty}$ be the geometric representation of $1c_\alpha$. We have $h=\sum_{i=0}^{\ell-1}s_i$. Since $1c_\alpha=\big(\lceil(j+1)\alpha\rceil-\lceil j\alpha\rceil\big)_{j=0}^{\infty}=s_0s_1s_2\cdots s_j\cdots$, we have also $h=\lceil(j+1)\alpha\rceil$. Indeed, the telescopic sum $\lceil(j+1)\alpha\rceil=\sum_{i=0}^{j}\big(\lceil(i+1)\alpha\rceil-\lceil i\alpha\rceil\big)$ yields $\sum_{i=0}^{j}s_i=h$.
 
-We represent $s_Ls_{L+1}\cdots$ geometrically as a word starting from the origin, that is, $s_Ls_{L+1}\cdots=s'_0s'_1s'_2\cdots$. Digits $s_Ls_{L+1}s_{L+2}\cdots$ are given by $\lceil(j+1)\alpha-\lceil L\alpha\rceil\rceil-\lceil j\alpha-\lceil L\alpha\rceil\rceil$ for $j =$ $L,L+1,\ldots$. Substitution $k:=j-L$ yields digits $s'_0s'_1s'_2\cdots$, namely $\lceil(k+L+1)\alpha-\lceil L\alpha\rceil\rceil-\lceil(k+L)\alpha-\lceil L\alpha\rceil\rceil$ for $k=0,1,2\ldots$. Let $G(s'_0s'_1s'_2\cdots)=(\ell,h')_{\ell=1}^{\infty}$ be the geometric representation. Then $h'=\lceil(k+L+1)\alpha-\lceil L\alpha\rceil\rceil$.
+We represent $s_Ls_{L+1}\cdots$ geometrically as a word starting from the origin, that is, $s_Ls_{L+1}\cdots=s'_0s'_1s'_2\cdots$. Digits $s_Ls_{L+1}s_{L+2}\cdots$ are given by $\lceil(j+1)\alpha-\lceil L\alpha\rceil\rceil-\lceil j\alpha-\lceil L\alpha\rceil\rceil$ for $j =$ $L,L+1,\ldots$. Substitution $k:=j-L$ yields digits $s'_0s'_1s'_2\cdots$, namely $\lceil(k+L+1)\alpha-\lceil L\alpha\rceil\rceil-\lceil(k+L)\alpha-\lceil L\alpha\rceil\rceil$ for $k=0,1,2,\ldots$. Let $G(s'_0s'_1s'_2\cdots)=(\ell,h')_{\ell=1}^{\infty}$ be the geometric representation. Then $h'=\lceil(k+L+1)\alpha-\lceil L\alpha\rceil\rceil$.
 
 We have $h-h'=\lceil(j+1)\alpha\rceil-\lceil(k+L+1)\alpha-\lceil L\alpha\rceil\rceil$. Let $\delta:=L\alpha-\lceil L\alpha\rceil$. Thus $-1<\delta<0$. Then $h-h'=\lceil(j+1)\alpha\rceil-\lceil(k+1)\alpha+\delta\rceil$. Since $j$ and $k$ take simultaneously the same value, we have $h-h'=\lceil(k+1)\alpha\rceil-\lceil(k+1)\alpha+\delta\rceil$.
 
-The well known inequality $\lceil(k+1)\alpha\rceil+\lceil\delta\rceil-1\leq\lceil(k+1)\alpha+\delta\rceil\leq\lceil(k+1)\alpha\rceil+\lceil\delta\rceil$ yields $-\lceil\delta\rceil+1\geq\lceil(k+1)\alpha\rceil-\lceil(k+1)\alpha+\delta\rceil\geq\lceil\delta\rceil$. Hence $1\geq h-h'\geq0$. It follows that $h\geq h'$ and $h'\geq h-1$. Height $h$ is for points of $G(1c_\alpha)$ and $h-1$ for those of $G(0c_\alpha)$. Hence $0c_\alpha$ can be lifted onto $s'_0s'_1s'_2\cdots$ and $s'_0s'_1s'_2\cdots$ onto $1c_\alpha$. Therefore, $\Phi_{\mathbb R}(0c_\alpha)\leq\Phi_{\mathbb R}(s'_0s'_1s'_2\cdots)\leq\Phi_{\mathbb R}(1c_\alpha)$, where $\Phi_{\mathbb R}(s'_0s'_1s'_2\cdots)=\Phi_{\mathbb R}(s_Ls_{L+1}\cdots)$. By Lemma 37 $\Phi_{\mathbb R}(0c_\alpha)=3\Phi_{\mathbb R}(1c_\alpha)+1$. $\Box$
+The well known inequality $\lceil(k+1)\alpha\rceil+\lceil\delta\rceil-1\leq\lceil(k+1)\alpha+\delta\rceil\leq\lceil(k+1)\alpha\rceil+\lceil\delta\rceil$ yields $-\lceil\delta\rceil+1\geq\lceil(k+1)\alpha\rceil-\lceil(k+1)\alpha+\delta\rceil\geq\lceil\delta\rceil$. Hence $1\geq h-h'\geq0$. It follows that $h\geq h'$ and $h'\geq h-1$. Height $h$ is for points of $G(1c_\alpha)$ and $h-1$ for those of $G(0c_\alpha)$. Hence $0c_\alpha$ can be lifted onto $s'_0s'_1s'_2\cdots$ and $s'_0s'_1s'_2\cdots$ onto $1c_\alpha$. Therefore, $\Phi_{\mathbb{R}}(0c_\alpha)\leq\Phi_{\mathbb{R}}(s'_0s'_1s'_2\cdots)\leq\Phi_{\mathbb{R}}(1c_\alpha)$, where $\Phi_{\mathbb{R}}(s'_0s'_1s'_2\cdots)=\Phi_{\mathbb{R}}(s_Ls_{L+1}\cdots)$. By Lemma 37 $\Phi_{\mathbb{R}}(0c_\alpha)=3\Phi_{\mathbb{R}}(1c_\alpha)+1$. $\Box$
 
 **Lemma 26** *Let $v$ be an aperiodic word.*
 
 $$
-\textit{If}\quad\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}>\frac{\ln(2)}{\ln(3)},\quad\textit{then the orbit of }\Phi_{\mathbb R}(v)\textit{ has accumulation points.}
+\textit{If}\quad\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}>\frac{\ln(2)}{\ln(3)},\quad\textit{then the orbit of }\Phi_{\mathbb{R}}(v)\textit{ has accumulation points.}
 $$
 
-*Proof.* Limit $\Phi_{\mathbb R}(v)$ exists by Lemma 23. Let $k_0<k_1<\cdots<k_i<\cdots$ be indexes in $v=v_0v_1\cdots v_{k_i}\cdots$ and $G_{k_i}(v)=\bigl(\ell,h_i\bigr)_{\ell=1}^{\infty}$ the sequence of points representing geometrically the suffix $v_{k_i}v_{k_i+1}v_{k_i+2}\cdots$, where $h_i:=\sum_{j=0}^{\ell-1}v_{k_i+j}$. $\underline{\lim}\left(\frac{h_i}{\ell}\right)_{\ell=1}^{\infty}=\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}>\frac{\ln(2)}{\ln(3)}$ holds for the elements of $G_{k_i}(v)$ ([8], Lemma 4.1). Limits $\Phi_{\mathbb R}(v_{k_i}v_{k_i+1}\cdots)$ are elements of the trajectory $\mathcal{T}(\Phi_{\mathbb R}(v))$. We apply the arguments given for $\Phi_{\mathbb R}(v)$ in the proof of Lemma 23 on each of these $\Phi_{\mathbb R}(v_{k_i}v_{k_i+1}\cdots)$.
+*Proof.* Limit $\Phi_{\mathbb{R}}(v)$ exists by Lemma 23. Let $k_0<k_1<\cdots<k_i<\cdots$ be indexes in $v=v_0v_1\cdots v_{k_i}\cdots$ and $G_{k_i}(v)=(\ell,h_i)_{\ell=1}^{\infty}$ the sequence of points representing geometrically the suffix $v_{k_i}v_{k_i+1}v_{k_i+2}\cdots$, where $h_i:=\sum_{j=0}^{\ell-1}v_{k_i+j}$. $\underline{\lim}\left(\frac{h_i}{\ell}\right)_{\ell=1}^{\infty}=\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}>\frac{\ln(2)}{\ln(3)}$ holds for the elements of $G_{k_i}(v)$ ([8], Lemma 4.1). Limits $\Phi_{\mathbb{R}}(v_{k_i}v_{k_i+1}\cdots)$ are elements of the trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(v))$. We apply the arguments given for $\Phi_{\mathbb{R}}(v)$ in the proof of Lemma 23 on each of these $\Phi_{\mathbb{R}}(v_{k_i}v_{k_i+1}\cdots)$.
 
-Let $\alpha$ be an irrational such that $\underline{\lim}\left(\frac{h_i}{\ell}\right)_{\ell=1}^{\infty}>\alpha>\frac{\ln(2)}{\ln(3)}$ and $L_i$ is the smallest positive integer such that $\frac{h_i}{\ell}>\alpha$ for all $\ell\geq L_i$ in $G_{k_i}(v)$. Furthermore we define $u^{(i)}:=v_{k_i}v_{k_i+1}\cdots v_{k_i+L_i-1}$ and $1c_\alpha=s_0s_1\cdots s_{L_i-1}\cdots$. Then $\Phi_{\mathbb R}(u^{(i)}s_{L_i}s_{L_i+1}\cdots)\leq\Phi_{\mathbb R}(u^{(i)}v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$ and therefore, $\Phi_{\mathbb R}(s_{L_i}s_{L_i+1}\cdots)\leq\Phi_{\mathbb R}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$. Since $\Phi_{\mathbb R}(0c_\alpha)\leq\Phi_{\mathbb R}(s_{L_i}s_{L_i+1}\cdots)$ by Lemma 25, we conclude that for all $L_i$ bound $\Phi_{\mathbb R}(0c_\alpha)\leq\Phi_{\mathbb R}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)<-1$ holds. Limits $\Phi_{\mathbb R}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$ are elements of trajectory $\mathcal{T}(\Phi_{\mathbb R}(v))$. If we choose indexes $k_i$ so that $k_0+L_0<k_1$, $k_1+L_1<k_2$, $\ldots$, $k_i+L_i<k_{i+1},\ldots$, then $\Phi_{\mathbb R}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$ are all different from each other by Lemma 24. Hence $\{\Phi_{\mathbb R}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)\mid i=0,1,\ldots\}$ is an infinite set with an upper and a lower bound, having at least one accumulation point. $\Box$
+Let $\alpha$ be an irrational such that $\underline{\lim}\left(\frac{h_i}{\ell}\right)_{\ell=1}^{\infty}>\alpha>\frac{\ln(2)}{\ln(3)}$ and $L_i$ is the smallest positive integer such that $\frac{h_i}{\ell}>\alpha$ for all $\ell\geq L_i$ in $G_{k_i}(v)$. Furthermore we define $u^{(i)}:=v_{k_i}v_{k_i+1}\cdots v_{k_i+L_i-1}$ and $1c_\alpha=s_0s_1\cdots s_{L_i-1}\cdots$. Then $\Phi_{\mathbb{R}}(u^{(i)}s_{L_i}s_{L_i+1}\cdots)\leq\Phi_{\mathbb{R}}(u^{(i)}v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$ and therefore, $\Phi_{\mathbb{R}}(s_{L_i}s_{L_i+1}\cdots)\leq\Phi_{\mathbb{R}}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$. Since $\Phi_{\mathbb{R}}(0c_\alpha)\leq\Phi_{\mathbb{R}}(s_{L_i}s_{L_i+1}\cdots)$ by Lemma 25, we conclude that for all $L_i$ bound $\Phi_{\mathbb{R}}(0c_\alpha)\leq\Phi_{\mathbb{R}}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)<-1$ holds. Limits $\Phi_{\mathbb{R}}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$ are elements of trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(v))$. If we choose indexes $k_i$ so that $k_0+L_0<k_1$, $k_1+L_1<k_2$, $\ldots$, $k_i+L_i<k_{i+1},\ldots$, then $\Phi_{\mathbb{R}}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)$ are all different from each other by Lemma 24. Hence $\{\Phi_{\mathbb{R}}(v_{k_i+L_i}v_{k_i+L_i+1}\cdots)\mid i=0,1,\ldots\}$ is an infinite set with an upper and a lower bound, having at least one accumulation point. $\Box$
 
 **Proof of Theorem 1.** The word $v$ is aperiodic.
 
-If $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}>\frac{\ln(2)}{\ln(3)}$, then limit $\Phi_{\mathbb R}(v)$ exists by Lemma 23, and the orbit of $\Phi_{\mathbb R}(v)$ has accumulation points by Lemma 26, which implies $\Phi_{\mathbb R}(v)\notin\mathbb Q_{odd}$. From (15) and (16) it follows that the 2-adic $\Phi(v)$ is aperiodic.
+If $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}>\frac{\ln(2)}{\ln(3)}$, then limit $\Phi_{\mathbb{R}}(v)$ exists by Lemma 23, and the orbit of $\Phi_{\mathbb{R}}(v)$ has accumulation points by Lemma 26, which implies $\Phi_{\mathbb{R}}(v)\notin\mathbb{Q}_{odd}$. From (15) and (16) it follows that the 2-adic $\Phi(v)$ is aperiodic.
 
-If $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}<\frac{\ln(2)}{\ln(3)}$, then $\Phi(v)\notin\mathbb Q_{odd}$, because a divergent trajectory of an $\Phi(v)\in\mathbb Q_{odd}$ implies $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}\geq\frac{\ln(2)}{\ln(3)}$ (Monks, Yazinski [8], Theorem 2.7 b). Thus $\Phi(v)$ is aperiodic.
+If $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}<\frac{\ln(2)}{\ln(3)}$, then $\Phi(v)\notin\mathbb{Q}_{odd}$, because a divergent trajectory of an $\Phi(v)\in\mathbb{Q}_{odd}$ implies $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}\geq\frac{\ln(2)}{\ln(3)}$ (Monks, Yazinski [8], Theorem 2.7 b). Thus $\Phi(v)$ is aperiodic.
 
 Hence $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}$ is the only remaining possibility. $\Box$
 
@@ -951,74 +972,70 @@ Hence $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2
 
 The Sturmian word $1c_\alpha$ for $\alpha=\frac{\ln(2)}{\ln(3)}$ has exactly 3 different factors of length 2, namely 11, 10 and 01. There is no factor 00. When we replace many 0’s by 1’s infinitely in $1c_\alpha=1101101101011011010\cdots$ leaving many 0’s unchanged infinitely, we obtain an infinite word $v^{\prime}$ which coincides piecewise with $1c_\alpha$. The following Lemma shows that in the special case of $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}$, limit $\Phi_{\mathbb{R}}(v^{\prime})$ may not exist.
 
-**Lemma 27** Let $\alpha=\frac{\ln(2)}{\ln(3)}$. Let $1c_\alpha$ be written as a product of factors $u^{(0)}=s_0\cdots s_{\ell_0-2}0$, $u^{(1)}=s_{\ell_0}\cdots s_{\ell_1-2}0$, $u^{(2)}=s_{\ell_1}\cdots s_{\ell_2-2}0$, $\ldots$ terminating all of them with 0, and having length $\ell_{j+1}-\ell_j$ and height $h_j$ for $j=0,1,2,\cdots$. Let $v^{\prime}$ be the infinite word obtained by the substitution $(s_{\ell_j-1}=0)_{j=0}^{\infty}\longrightarrow(s_{\ell_j-1}=1)_{j=0}^{\infty}$. Then it holds that
+**Lemma 27** *Let $\alpha=\frac{\ln(2)}{\ln(3)}$. Let $1c_\alpha$ be written as a product of factors $u^{(0)}=s_0\cdots s_{\ell_0-2}0$, $u^{(1)}=s_{\ell_0}\cdots s_{\ell_1-2}0$, $u^{(2)}=s_{\ell_1}\cdots s_{\ell_2-2}0$, $\ldots$ terminating all of them with 0, and having length $\ell_{j+1}-\ell_j$ and height $h_j$ for $j=0,1,2,\cdots$. Let $v^{\prime}$ be the infinite word obtained by the substitution $(s_{\ell_j-1}=0)_{j=0}^{\infty}\longrightarrow(s_{\ell_j-1}=1)_{j=0}^{\infty}$. Then it holds that*
 
 $$
 \overline{\lim}\left(\frac{h_{j+1}}{h_j}\right)<\frac{3}{2}\Longrightarrow\Phi_{\mathbb{R}}(v^{\prime})\text{ exists},\qquad \underline{\lim}\left(\frac{h_{j+1}}{h_j}\right)>6\Longrightarrow\Phi_{\mathbb{R}}(v^{\prime})\to-\infty.
 $$
 
-Proof. The terms of $-\Phi_{\mathbb{R}}(1c_\alpha)$ are given by $\left(\frac{2^{\lfloor\frac{i}{\alpha}\rfloor}}{3^{1+i}}\right)_{i=0}^{\infty}:=(t_i)_{i=0}^{\infty}$ ([9], Lemma 11). Function $[0,\infty)\to\mathbb{R}$ defined by $\tau(x):=\frac{2^{\lfloor\frac{x}{\alpha}\rfloor}}{3^{1+x}}$ has a range $(\frac{1}{6},\frac{1}{3}]$. The $t_i$’s defined for non-negative integers fall within this range and therefore, $\frac{1}{6}<t_i<\frac{1}{3}$ for $i\ne 0$. The divergent series $-\Phi_{\mathbb{R}}(1c_\alpha)$ can be written formally as $-\Phi_{\mathbb{R}}(1c_\alpha)=\sum_{i=0}^{h_0-1}t_i+\sum_{i=h_0}^{h_1-1}t_i+\sum_{i=h_1}^{h_2-1}t_i+\cdots$. Introducing the arithmetic means $\mu_j:=\frac{1}{h_j}\sum_{i=h_{j-1}}^{h_j-1}t_i$ for $j\ne 0$ and $\mu_0:=\frac{1}{h_0}\sum_{i=0}^{h_0-1}t_i$, we have formally $-\Phi_{\mathbb{R}}(1c_\alpha)=h_0\mu_0+h_1\mu_1+h_2\mu_2+\cdots$.
+*Proof.* The terms of $-\Phi_{\mathbb{R}}(1c_\alpha)$ are given by $\left(\frac{2^{\lfloor\frac{i}{\alpha}\rfloor}}{3^{1+i}}\right)_{i=0}^{\infty}:=(t_i)_{i=0}^{\infty}$ ([9], Lemma 11). Function $[0,\infty)\to\mathbb{R}$ defined by $\tau(x):=\frac{2^{\lfloor\frac{x}{\alpha}\rfloor}}{3^{1+x}}$ has a range $(\frac{1}{6},\frac{1}{3}]$. The $t_i$’s defined for non-negative integers fall within this range and therefore, $\frac{1}{6}<t_i<\frac{1}{3}$ for $i\ne 0$. The divergent series $-\Phi_{\mathbb{R}}(1c_\alpha)$ can be written formally as $-\Phi_{\mathbb{R}}(1c_\alpha)=\sum_{i=0}^{h_0-1}t_i+\sum_{i=h_0}^{h_1-1}t_i+\sum_{i=h_1}^{h_2-1}t_i+\cdots$. Introducing the arithmetic means $\mu_j:=\frac{1}{h_j}\sum_{i=h_{j-1}}^{h_j-1}t_i$ for $j\ne 0$ and $\mu_0:=\frac{1}{h_0}\sum_{i=0}^{h_0-1}t_i$, we have formally $-\Phi_{\mathbb{R}}(1c_\alpha)=h_0\mu_0+h_1\mu_1+h_2\mu_2+\cdots$.
 
 Digit $s_{\ell_j-1}=0$ is replaced by $s_{\ell_j-1}=1$. Since $s_{\ell_j}=1$, there is an $i$ such that $d_i=\ell_j$ by equation (1). Thus $t_i=\frac{2^{d_i}}{3^{1+i}}=\frac{2^{\ell_j}}{3^{1+i}}$. For the same $i$ we have now $d_i=\ell_j-1$ pointing to the new 1, and the corresponding term is $\frac{2^{\ell_j-1}}{3^{1+i}}=\frac{t_i}{2}:=t_j^{\prime}$. For $s_{\ell_j}=1$ and all following 1’s the $i$’s have been increased by 1, dividing the corresponding terms $t_i$ by 3. Hence $-\Phi_{\mathbb{R}}(v^{\prime})=h_0\mu_0+t_0^{\prime}+\frac{1}{3}h_1\mu_1+\frac{1}{3}t_1^{\prime}+\frac{1}{9}h_2\mu_2+\frac{1}{9}t_2^{\prime}+\cdots$ where $\frac{1}{12}<t_j^{\prime}<\frac{1}{6}$ are the terms generated by the additional 1’s. Since $\frac{3}{2}\frac{1}{12}<t_0^{\prime}+\frac{1}{3}t_1^{\prime}+\frac{1}{9}t_2^{\prime}+\cdots<\frac{3}{2}\frac{1}{6}$, we have $-\Phi_{\mathbb{R}}(v^{\prime})=\vartheta+\sum_{j=0}^{\infty}\frac{1}{3^j}h_j\mu_j$ where $\frac{1}{8}<\vartheta<\frac{1}{4}$.
 
-We apply the ratio test and use the (rough) estimate $\frac{1}{6}h_j<\sum_{i=h_{j-1}}^{h_j-1}t_i<\frac{1}{3}h_j$ ($j\ne0$). For the ratio we have $\frac{1}{3}\frac{h_{j+1}\mu_{j+1}}{h_j\mu_j}=\frac{1}{3}\frac{\sum_{i=h_j}^{h_{j+1}-1}t_i}{\sum_{i=h_{j-1}}^{h_j-1}t_i}$. Thus $\frac{1}{3}\cdot\frac{1}{2}\cdot\frac{h_{j+1}}{h_j}<\frac{1}{3}\cdot\frac{\sum_{i=h_j}^{h_{j+1}-1}t_i}{\sum_{i=h_{j-1}}^{h_j-1}t_i}<\frac{1}{3}\cdot2\cdot\frac{h_{j+1}}{h_j}$. Hence, if $\overline{\lim}\left(\frac{h_{j+1}}{h_j}\right)<\frac{3}{2}$ the series $-\Phi_{\mathbb{R}}(v^{\prime})$ converges, and if $\underline{\lim}\left(\frac{h_{j+1}}{h_j}\right)>6$ the series diverges. $\Box$
+We apply the ratio test and use the (rough) estimate $\frac{1}{6}h_j<\sum_{i=h_{j-1}}^{h_j-1}t_i<\frac{1}{3}h_j$ ($j\ne 0$). For the ratio we have $\frac{1}{3}\frac{h_{j+1}\mu_{j+1}}{h_j\mu_j}=\frac{1}{3}\frac{\sum_{i=h_j}^{h_{j+1}-1}t_i}{\sum_{i=h_{j-1}}^{h_j-1}t_i}$. Thus $\frac{1}{3}\cdot\frac{1}{2}\cdot\frac{h_{j+1}}{h_j}<\frac{1}{3}\cdot\frac{\sum_{i=h_j}^{h_{j+1}-1}t_i}{\sum_{i=h_{j-1}}^{h_j-1}t_i}<\frac{1}{3}\cdot2\cdot\frac{h_{j+1}}{h_j}$. Hence, if $\overline{\lim}\left(\frac{h_{j+1}}{h_j}\right)<\frac{3}{2}$ the series $-\Phi_{\mathbb{R}}(v^{\prime})$ converges, and if $\underline{\lim}\left(\frac{h_{j+1}}{h_j}\right)>6$ the series diverges. $\Box$
 
 **Lemma 28** *Let $v$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$ such that $\bigl(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\bigr)_{\ell=1}^{\infty}\to0$.
 For any non-negative integer $j$ $\max\{\ell\mid n_\ell=j\}$ exists.*
 
 *Proof.* By applying Lemma 16, the conditions (30) are fulfilled. There is a positive integer $L$ such that $\frac{h}{\ell}>\frac{\lceil\ell\alpha\rceil}{\ell}$ for all $\ell\ge L$. Let $L$ be the smallest one with this property. Let $1c_\alpha=s_0s_1\cdots s_{L-1}s_Ls_{L+1}\cdots$ and $v=v_0v_1\cdots v_{L-1}v_Lv_{L+1}\cdots$. Since $L$ is minimal, we have $v_{L-1}=1$, $s_{L-1}=0$, and the prefix $s:=s_0\cdots s_{L-2}$ and $u:=v_0\cdots v_{L-2}$ reach the same height $\lceil(L-1)\alpha\rceil=\sum_{0}^{L-2}s_i=\sum_{0}^{L-2}v_i$. Thus $n_{L-1}=0$. From $n_\ell\to\infty$ it follows that $\max\{\ell\mid n_\ell=j\}$ exists for any non-negative integer $j$. $\Box$
 
-Let $v=v_0v_1\cdots v_i\cdots$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}$, $\bigl(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\bigr)_{\ell=1}^{\infty}\to0$ and $1c_\alpha=s_0s_1\cdots s_i\cdots$ for $\alpha=\frac{\ln(2)}{\ln(3)}$. The index $i$ in $v_i$ is related with the index $\ell$ in $n_\ell$ by $i=\ell-1$. Since $i=\max\{\ell\mid n_\ell=j\}-1$ is the largest index where $n_\ell=j$ for some fixed $j$, we have $v_{i+1}=1$ and $s_{i+1}=0$. We replace these special $0$’s in $1c_\alpha$ by $1$’s applying Lemma 28 and define the resulting word as follows:
+Let $v=v_0v_1\cdots v_i\cdots$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}$, $\bigl(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\bigr)_{\ell=1}^{\infty}\to0$ and $1c_\alpha=s_0s_1\cdots s_i\cdots$ for $\alpha=\frac{\ln(2)}{\ln(3)}$. The index $i$ in $v_i$ is related with the index $\ell$ in $n_\ell$ by $i=\ell-1$. Since $i=\max\{\ell\mid n_\ell=j\}-1$ is the largest index where $n_\ell=j$ for some fixed $j$, we have $v_{i+1}=1$ and $s_{i+1}=0$. We replace these special 0’s in $1c_\alpha$ by 1’s applying Lemma 28 and define the resulting word as follows:
 
 **Definition 1** *Let $v=v_0v_1\cdots v_i\cdots$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$ and $\bigl(\frac{2^\ell}{3^h}\bigr)_{\ell=1}^{\infty}\to0$. Let $\ell_j:=\max\{\ell\mid n_\ell=j\}$ and $1c_\alpha=s_0s_1\cdots s_i\cdots$.
-Word $1c_v:=s'_0s'_1\cdots s'_i\cdots$—called the associated word to $v$—is defined by $s'_i:=1$ if $i\in\{\ell_j\mid j=0,1,2,\ldots\}$ otherwise, $s'_i:=s_i$.*
+Word $1c_v:=s'_0s'_1\cdots s'_i\cdots$—called the associated word to $v—is defined by $s'_i:=1$ if $i\in\{\ell_j\mid j=0,1,2,\ldots\}$ otherwise, $s'_i:=s_i$.*
 
-Note that $s'_0=1$. Word $1c_v$ coincides piecewise with $1c_\alpha$, wherein infinitely many $0$’s have been replaced by $1$’s, depending on $v$, by means of Lemma 28.
+Note that $s'_0=1$. Word $1c_v$ coincides piecewise with $1c_\alpha$, wherein infinitely many 0’s have been replaced by 1’s, depending on $v$, by means of Lemma 28.
 
 **Lemma 29** *Let $v$ be an aperiodic word such that $\underline{\lim}\;\bigl(\frac{h}{\ell}\bigr)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$ such that $\bigl(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\bigr)_{\ell=1}^{\infty}\to0$.
 If $\Phi_{\mathbb{R}}(1c_v)$ exists, then limit $\Phi_{\mathbb{R}}(v)$ also exists.*
 
-*Proof.* We write $1c_\alpha=us^{(0)}s^{(1)}\cdots s^{(j)}\cdots$ where $u=s_0s_1\cdots s_{\ell_0-1}$ is a prefix,[^11] and $s^{(0)}=0s_{\ell_0+1}\cdots s_{\ell_1-1}$, $s^{(1)}=0s_{\ell_1+1}\cdots s_{\ell_2-1}$, $s^{(j)}=0s_{\ell_j+1}\cdots s_{\ell_{j+1}-1}$ are factors with length $\ell_{j+1}-\ell_j$, having $s_{\ell_j}=0$ as its first digit. These $0$’s will be replaced by $1$’s to get $1c_v$ according to $\ell_j:=\max\{\ell\mid n_\ell=j\}$. Consider the words
+*Proof.* We write $1c_\alpha=us^{(0)}s^{(1)}\cdots s^{(j)}\cdots$ where $u=s_0s_1\cdots s_{\ell_0-1}$ is a prefix,[^11] and $s^{(0)}=0s_{\ell_0+1}\cdots s_{\ell_1-1}$, $s^{(1)}=0s_{\ell_1+1}\cdots s_{\ell_2-1}$, $s^{(j)}=0s_{\ell_j+1}\cdots s_{\ell_{j+1}-1}$ are factors with length $\ell_{j+1}-\ell_j$, having $s_{\ell_j}=0$ as its first digit. These 0’s will be replaced by 1’s to get $1c_v$ according to $\ell_j:=\max\{\ell\mid n_\ell=j\}$. Consider the words
 
 $$
 v^{(j)}:=v_{\ell_j}v_{\ell_j+1}\cdots v_{\ell_{j+1}-1}=1v_{\ell_j+1}\cdots v_{\ell_{j+1}-1};\qquad s^{\prime(j)}=s'_{\ell_j}s'_{\ell_j+1}\cdots s'_{\ell_{j+1}-1}=1s_{\ell_j+1}\cdots s_{\ell_{j+1}-1}.
 $$
 
-Note that $v_{\ell_j}$ is the $(\ell_j+1)$’th digit of $v$. Thus $n_{\ell_j}=j$ and $n_{\ell_{j+1}}=j+1$. We have $n_\ell\ge j+1$ for $\ell_j+1\le\ell\le\ell_{j+1}$, because $n_{\ell_{j+1}}=j+1$ is the last $n_\ell$ with value $j+1$. Hence for the points of $G(v^{(j)}):=(\ell,h)_{\ell=1+\ell_j}^{\ell_{j+1}}$, $n_\ell\ge j+1$ and $n_{\ell_j+1}=n_{\ell_{j+1}}=j+1$ hold.
+Note that $v_{\ell_j}$ is the $(\ell_j+1)$’th digit of $v$. Thus $n_{\ell_j}=j$ and $n_{\ell_{j+1}}=j+1$. We have $n_\ell\ge j+1$ for $\ell_j+1\le\ell\le\ell_{j+1}$, because $n_{\ell_{j+1}}=j+1$ is the last $n_\ell$ with value $j+1. Hence for the points of $G(v^{(j)}):=(\ell,h)_{\ell=1+\ell_j}^{\ell_{j+1}}$, $n_\ell\ge j+1$ and $n_{\ell_j+1}=n_{\ell_{j+1}}=j+1$ hold.
 
 [^11]: $\ell_0-1$ is the largest index $i$ such that $n_{\ell_0}=0$ (see Lemma 28).
 
 Word $s^{\prime(j)}$ is a factor of $1c_v$. The 0’s in $1c_\alpha$ with index $i\in\{\ell_0,\ell_1,\ldots,\ell_j\}$ have been replaced by 1’s. With each of these $j+1$ substitutions the corresponding pieces $G_k(1c_\alpha):=(\ell,h'')_{\ell=1+\ell_k}^{\infty}$ for $k=0,1,\ldots,j$ have been moved one unit upwards. Hence for the points of $G(s^{\prime(j)}):=(\ell,h')_{\ell=1+\ell_j}^{\ell_{j+1}}$, $n'_\ell\ge 0$ holds. Since $n_\ell\ge j+1$, we have $n'_\ell=n_\ell-(j+1)\ge 0$. Thus $h-h'\ge 0$.
 
-Also, $G(v^{(j)})$ and $G(s^{\prime(j)})$ coincide in their first and their last points, so that they have the same length and the same height. It follows $\varphi(v^{(j)})\leq\varphi(s^{\prime(j)})$ ([6], Lemma 4). Then $\Phi_{\mathbb R}(v^{(j)})\geq\Phi_{\mathbb R}(s^{\prime(j)})$ by Lemma 6.
+Also, $G(v^{(j)})$ and $G(s^{\prime(j)})$ coincide in their first and their last points, so that they have the same length and the same height. It follows $\varphi(v^{(j)})\leq\varphi(s^{\prime(j)})$ ([6], Lemma 4). Then $\Phi_{\mathbb R}(v^{(j)})\ge\Phi_{\mathbb R}(s^{\prime(j)})$ by Lemma 6.
 
-We have $v=uv^{(0)}v^{(1)}\cdots v^{(j)}\cdots$ and $1c_v=us^{\prime(0)}s^{\prime(1)}\cdots s^{\prime(j)}\cdots$. Points $G(v)=(\ell,h)_{\ell=1}^{\infty}$ do not fall below points $G(1c_v)=(\ell,h')_{\ell=1}^{\infty}$. Sequences $G(v)$ and $G(1c_v)$ coincide at least in those points with $\ell\in\{\ell_0,\ell_0+1,\ell_1,\ell_1+1,\ell_2,\ell_2+1,\cdots\}$. Thus $1c_v$ can be lifted onto $v$. If $\Phi_{\mathbb R}(1c_v)$ exists, then $\Phi_{\mathbb R}(1c_v)\leq\Phi_{\mathbb R}(v)<-1$. $\Box$
+We have $v=uv^{(0)}v^{(1)}\cdots v^{(j)}\cdots$ and $1c_v=us^{\prime(0)}s^{\prime(1)}\cdots s^{\prime(j)}\cdots$. Points $G(v)=(\ell,h)_{\ell=1}^{\infty}$ do not fall below points $G(1c_v)=(\ell,h')_{\ell=1}^{\infty}$. Sequences $G(v)$ and $G(1c_v)$ coincide at least in those points with $\ell\in\{\ell_0,\ell_0+1,\ell_1,\ell_1+1,\ell_2,\ell_2+1,\cdots\}$. Thus $1c_v$ can be lifted onto $v$. If $\Phi_{\mathbb R}(1c_v)$ exists, then $\Phi_{\mathbb R}(1c_v)\le\Phi_{\mathbb R}(v)<-1$. $\Box$
 
-**Lemma 30** Let $v$ be an aperiodic word such that $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$ such that $\left(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\right)_{\ell=1}^{\infty}\to 0$.
-
-If $\Phi_{\mathbb R}(1c_v)$ exists, then
+**Lemma 30** *Let $v$ be an aperiodic word such that $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$ such that $\left(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\right)_{\ell=1}^{\infty}\to0$. If $\Phi_{\mathbb R}(1c_v)$ exists, then*
 
 $$
-\Phi_{\mathbb R}(1c_v)=\Phi_{\mathbb R}(u)+\frac{2^{\ell_0}}{3^{\lceil\ell_0\alpha\rceil}}\Phi_{\mathbb R}(s^{\prime(0)})+\frac{2^{\ell_1}}{3^{\lceil\ell_1\alpha\rceil+1}}\Phi_{\mathbb R}(s^{\prime(1)})\cdots+\frac{2^{\ell_j}}{3^{\lceil\ell_j\alpha\rceil+j}}\Phi_{\mathbb R}(s^{\prime(j)})+\cdots, \tag{35}
+\Phi_{\mathbb R}(1c_v)=\Phi_{\mathbb R}(u)+\frac{2^{\ell_0}}{3^{\lceil\ell_0\alpha\rceil}}\Phi_{\mathbb R}(s^{\prime(0)})+\frac{2^{\ell_1}}{3^{\lceil\ell_1\alpha\rceil+1}}\Phi_{\mathbb R}(s^{\prime(1)})\cdots+\frac{2^{\ell_j}}{3^{\lceil\ell_j\alpha\rceil+j}}\Phi_{\mathbb R}(s^{\prime(j)})+\cdots,\tag{35}
 $$
 
-where $1c_v=us^{\prime(0)}s^{\prime(1)}\cdots s^{\prime(j)}\cdots$, $u=s_0s_1\cdots s_{L-1}\cdots s_{\ell_0-1}$, and $s^{\prime(j)}=1s_{\ell_j+1}\cdots s_{\ell_{j+1}-1}$.
-
-$L-1$ is the smallest index and $\ell_0-1$ the largest index $i$ in $1c_\alpha$ for $\alpha=\frac{\ln(2)}{\ln(3)}$ such that $n_L=n_{\ell_0}=0$. If $\Phi_{\mathbb R}(v)$ exists, then
+*where $1c_v=us^{\prime(0)}s^{\prime(1)}\cdots s^{\prime(j)}\cdots$, $u=s_0s_1\cdots s_{L-1}\cdots s_{\ell_0-1}$, and $s^{\prime(j)}=1s_{\ell_j+1}\cdots s_{\ell_{j+1}-1}$. $L-1$ is the smallest index and $\ell_0-1$ the largest index $i$ in $1c_\alpha$ for $\alpha=\frac{\ln(2)}{\ln(3)}$ such that $n_L=n_{\ell_0}=0$. If $\Phi_{\mathbb R}(v)$ exists, then*
 
 $$
-\Phi_{\mathbb R}(v)=\Phi_{\mathbb R}(u)+\frac{2^{\ell_0}}{3^{\lceil\ell_0\alpha\rceil}}\Phi_{\mathbb R}(v^{(0)})+\frac{2^{\ell_1}}{3^{\lceil\ell_1\alpha\rceil+1}}\Phi_{\mathbb R}(v^{(1)})\cdots+\frac{2^{\ell_j}}{3^{\lceil\ell_j\alpha\rceil+j}}\Phi_{\mathbb R}(v^{(j)})+\cdots, \tag{36}
+\Phi_{\mathbb R}(v)=\Phi_{\mathbb R}(u)+\frac{2^{\ell_0}}{3^{\lceil\ell_0\alpha\rceil}}\Phi_{\mathbb R}(v^{(0)})+\frac{2^{\ell_1}}{3^{\lceil\ell_1\alpha\rceil+1}}\Phi_{\mathbb R}(v^{(1)})\cdots+\frac{2^{\ell_j}}{3^{\lceil\ell_j\alpha\rceil+j}}\Phi_{\mathbb R}(v^{(j)})+\cdots,\tag{36}
 $$
 
-where $v^{(j)}=1v_{\ell_j+1}\cdots v_{\ell_{j+1}-1}$.
+*where $v^{(j)}=1v_{\ell_j+1}\cdots v_{\ell_{j+1}-1}$.*
 
-Proof. Apply Lemma 9. $\Box$
+*Proof.* Apply Lemma 9. $\Box$
 
-**Lemma 31** Let $v$ be an aperiodic word such that $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$ such that $\left(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\right)_{\ell=1}^{\infty}\to 0$.
+**Lemma 31** *Let $v$ be an aperiodic word such that $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$ such that $\left(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\right)_{\ell=1}^{\infty}\to0$.*
 
-Lengths $\ell_{j+1}-\ell_j$ of words $s^{\prime(j)}$ in the associated word $1c_v$ diverge to $\infty$ for $j\to\infty$.
+*Lengths $\ell_{j+1}-\ell_j$ of words $s^{\prime(j)}$ in the associated word $1c_v$ diverge to $\infty$ for $j\to\infty$.*
 
-Proof. It should be noted that words $s^{\prime(j)}=1s_{\ell_j}\cdots s_{\ell_{j+1}-2}$ have a $\ell_{j+1}-\ell_j$ length. The sequence of slopes $\left(\frac{\lceil\ell_j\alpha\rceil+j}{\ell_j}\right)_{j=0}^{\infty}$ converges to $\alpha$. It follows that $\frac{\lceil\ell_{j+1}\alpha\rceil+j+1}{\ell_{j+1}}-\frac{\lceil\ell_j\alpha\rceil+j}{\ell_j}$ converges to 0.
+*Proof.* It should be noted that words $s^{\prime(j)}=1s_{\ell_j}\cdots s_{\ell_{j+1}-2}$ have a $\ell_{j+1}-\ell_j$ length. The sequence of slopes $\left(\frac{\lceil\ell_j\alpha\rceil+j}{\ell_j}\right)_{j=0}^{\infty}$ converges to $\alpha$. It follows that $\frac{\lceil\ell_{j+1}\alpha\rceil+j+1}{\ell_{j+1}}-\frac{\lceil\ell_j\alpha\rceil+j}{\ell_j}$ converges to 0.
 
 We have the following sum of slopes (adding numerator with numerator and denominator with denominator):
 
@@ -1054,13 +1071,13 @@ If the limit $C_{\mathbb{R}}(v,\mathcal{L}):=\lim(C_{\mathbb{R}}(u^{(\ell)}))_{\
 
 *Proof.* In $\mathbb{R}$ we have $\left|T_u(0)-C(u)\right|=\left|\frac{-\varphi(u)(3^h)}{2^\ell(2^\ell-3^h)}\right|=\left|C(u)\cdot\frac{3^h}{2^\ell}\right|$. For the selected $u^{(\ell)}$ the limit of $C(u)$ exists, and $\frac{3^h}{2^\ell}\to0$ by Lemma 17. $\Box$
 
-**Lemma 35** *Let $v$ be an aperiodic word. If limit $\Phi_{\mathbb{R}}(v)$ exists, then $\Phi_{\mathbb{R}}(u^\infty)=C_{\mathbb{R}}(u)$ holds for all, except for a finite number of prefix $u.*
+**Lemma 35** *Let $v$ be an aperiodic word. If limit $\Phi_{\mathbb{R}}(v)$ exists, then $\Phi_{\mathbb{R}}(u^\infty)=C_{\mathbb{R}}(u)$ holds for all, except for a finite number of prefix $u$.*
 
 Proof. Let $\ell$ be the length and $h$ the height of $u$. By Lemma 19 there is a positive integer $L$ such that $\frac{2^\ell}{3^h}<1$ for all $\ell>L$. Then $\Phi_{\mathbb R}(u^\infty)=\Phi_{\mathbb R}(u)+\frac{2^\ell}{3^h}\Phi_{\mathbb R}(u)+\frac{2^{2\ell}}{3^{2h}}\Phi_{\mathbb R}(u)+\frac{2^{3\ell}}{3^{3h}}\Phi_{\mathbb R}(u)\ldots=\Phi_{\mathbb R}(u)\frac{1}{1-\frac{2^\ell}{3^h}}=-\frac{\varphi(u)}{3^h}\cdot\frac{3^h}{3^h-2^\ell}=C_{\mathbb R}(u)$ for all $u$ larger than $L$. $\Box$
 
 **Lemma 36** Let $v$ be an aperiodic word having the limit $\zeta=\Phi_{\mathbb R}(v)$. The trajectory of $C_{\mathbb R}(u)$ and the trajectory of $\Phi_{\mathbb R}(u)$ converge pointwise to the same limit trajectory $\mathcal{T}_{v}(\zeta)$ for $u\rightarrow v$.
 
-Proof. Let $\ell_0$ be any fixed positive integer. The $(\ell_0+1)$’th term of the trajectory of $\zeta=\Phi_{\mathbb R}(v)=C_{\mathbb R}(v)$ is given by $\Phi_{\mathbb R}(v_{\ell_0}v_{\ell_0+1}\cdots)=T_{u_0}(\zeta)$, where $u_0:=v_0v_1\cdots v_{\ell_0-1}$ is the corresponding prefix of $v$ with height $h_0$. For any given $\varepsilon>0$ we define $\delta:=\frac{2^{\ell_0}}{3^{h_0}}\varepsilon$. There is a positive integer $L$ such that for all prefix $u$ with length $\ell>L$ we have $|\zeta-C_{\mathbb R}(u)|<\delta$ by Lemma 32. Then $\zeta=C_{\mathbb R}(u)+\xi$ for some $\xi\in\mathbb R$ with $|\xi|<\delta$. By Lemma 3 we have $T_{u_0}(\zeta)=T_{u_0}(C_{\mathbb R}(u)+\xi)=T_{u_0}(C_{\mathbb R}(u))+\frac{3^{h_0}}{2^{\ell_0}}\xi$. Thus $|T_{u_0}(\zeta)-T_{u_0}(C_{\mathbb R}(u))|=\frac{3^{h_0}}{2^{\ell_0}}|\xi|<\frac{3^{h_0}}{2^{\ell_0}}\delta=\varepsilon$ for all $u$ larger than $L$.
+Proof. Let $\ell_0$ be any fixed positive integer. The $(\ell_0 + 1)$’th term of the trajectory of $\zeta=\Phi_{\mathbb R}(v)=C_{\mathbb R}(v)$ is given by $\Phi_{\mathbb R}(v_{\ell_0}v_{\ell_0+1}\cdots)=T_{u_0}(\zeta)$, where $u_0:=v_0v_1\cdots v_{\ell_0-1}$ is the corresponding prefix of $v$ with height $h_0$. For any given $\varepsilon>0$ we define $\delta:=\frac{2^{\ell_0}}{3^{h_0}}\varepsilon$. There is a positive integer $L$ such that for all prefix $u$ with length $\ell>L$ we have $|\zeta-C_{\mathbb R}(u)|<\delta$ by Lemma 32. Then $\zeta=C_{\mathbb R}(u)+\xi$ for some $\xi\in\mathbb R$ with $|\xi|<\delta$. By Lemma 3 we have $T_{u_0}(\zeta)=T_{u_0}(C_{\mathbb R}(u)+\xi)=T_{u_0}(C_{\mathbb R}(u))+\frac{3^{h_0}}{2^{\ell_0}}\xi$. Thus $|T_{u_0}(\zeta)-T_{u_0}(C_{\mathbb R}(u))|=\frac{3^{h_0}}{2^{\ell_0}}|\xi|<\frac{3^{h_0}}{2^{\ell_0}}\delta=\varepsilon$ for all $u$ larger than $L$.
 
 A similar argument holds for $\Phi_{\mathbb R}(u)$. With the same $\varepsilon$ and $\delta$, there is a positive integer $L'$ such that for every prefix $u'$ with length $\ell>L'$ we have $|\zeta-\Phi_{\mathbb R}(u')|<\delta$ and, by Lemma 3 $|T_{u_0}(\zeta)-T_{u_0}(\Phi_{\mathbb R}(u'))|<\varepsilon$ for all $u'$ larger than $L'$. We thus conclude hence that for all prefixes $u$ larger than $\max(L,L')$, points $T_{u_0}(C_{\mathbb R}(u))$ and $T_{u_0}(\Phi_{\mathbb R}(u))$ lie inside an $\varepsilon$-neighborhood of $T_{u_0}(\zeta)$. $\Box$
 
@@ -1068,17 +1085,17 @@ A similar argument holds for $\Phi_{\mathbb R}(u)$. With the same $\varepsilon$ 
 
 **Lemma 37** Let $1>\alpha>\frac{\ln(2)}{\ln(3)}$ be irrational. Then $\Phi_{\mathbb R}(1c_\alpha)$ is the upper limit, and $\Phi_{\mathbb R}(0c_\alpha)=3\Phi_{\mathbb R}(1c_\alpha)+1$ is the lower limit of trajectory $\mathcal{T}(\Phi_{\mathbb R}(1c_\alpha))$.
 
-Proof. Let $\alpha=[0;a_1,a_2,\ldots]$ be the simple continued fraction expansion. The characteristic word $c_\alpha$ is the limit of the standard sequence $(s_n)$, which is recursively defined by $s_{-1}:=1$, $s_0:=0$, and $s_n=s_{n-1}^{d_n}s_{n-2}$ for $n>0$, where $d_1:=a_1-1$ and $d_k:=a_k$ for $k\ne 1$ ([5]). The finite words $s_n$ have suffix 10 for $n>0$ even and suffix 01 for $n>0$ odd.
+Proof. Let $\alpha=[0; a_1,a_2,\ldots]$ be the simple continued fraction expansion. The characteristic word $c_\alpha$ is the limit of the standard sequence $(s_n)$, which is recursively defined by $s_{-1}:=1$, $s_0:=0$, and $s_n=s_{n-1}^{d_n}s_{n-2}$ for $n>0$, where $d_1:=a_1-1$ and $d_k:=a_k$ for $k\ne1$ ([5]). The finite words $s_n$ have suffix 10 for $n>0$ even and suffix 01 for $n>0$ odd.
 
 [upper limit]. Consider the sequence $(1s_2,1s_4,1s_6,\ldots)=(1s_{2i}):=\big(u^{(i)}\big)_{i=1}^{\infty}$. We have
 
 $$
-1s_{2i+2}=1s_{2i+1}^{d_{2i+2}}s_{2i}=1\big(s_{2i}^{d_{2i+1}}s_{2i-1}\big)^{d_{2i+2}}s_{2i}=1s_{2i}(\cdots)1s_{2i}\;,
+1s_{2i+2}=1s_{2i+1}^{d_{2i+2}}s_{2i}=1(s_{2i}^{d_{2i+1}}s_{2i-1})^{d_{2i+2}}s_{2i}=1s_{2i}(\cdots)1s_{2i},
 $$
 
-because the last bit of $s_{2i-1}$ is 1. Thus $1s_{2i}=u^{(i)}$ is both a suffix and prefix of $1s_{2i+2}=u^{(i+1)}$. The $u^{(i)}$'s taken as prefix of $u^{(i+1)}$ are prefix of $1c_\alpha$. Hence $\Phi_{\mathbb R}(u^{(i)})\rightarrow\Phi_{\mathbb R}(1c_\alpha)$ for $i\rightarrow\infty$. The $u^{(i)}$'s taken as suffix of $u^{(i+1)}$ are factors of $1c_\alpha=v_0v_1v_2\cdots$, starting at indexes $\ell_1'<\ell_2'<\cdots<\ell_i'<\cdots$. Let $\ell_i$ be the length and $h_i$ the height of $u^{(i)}$. Then we have $\Phi_{\mathbb R}(v_{\ell_i'}v_{\ell_i'+1}v_{\ell_i'+2}\cdots)=\Phi_{\mathbb R}(u^{(i)})+\frac{2^{\ell_i}}{3^{h_i}}\Phi_{\mathbb R}(v_{\ell_i'+\ell_i}v_{\ell_i'+\ell_i+1}v_{\ell_i'+\ell_i+2}\cdots)$. From $\Phi_{\mathbb{R}}(0c_{\alpha}) \leq \Phi_{\mathbb{R}}(v_{\ell_i^{\prime}+\ell_i}v_{\ell_i^{\prime}+\ell_i+1}v_{\ell_i^{\prime}+\ell_i+2}\cdots) \leq \Phi_{\mathbb{R}}(1c_{\alpha})$ and $\frac{2^{\ell_i}}{3^{h_i}}\to 0$ for $i\to\infty$ it follows that $\Phi_{\mathbb{R}}(v_{\ell_i^{\prime}}v_{\ell_i^{\prime}+1}v_{\ell_i^{\prime}+2}\cdots)-\Phi_{\mathbb{R}}(u^{(i)})\to 0$ for $i\to\infty$. But $\Phi_{\mathbb{R}}(u^{(i)})\to\Phi_{\mathbb{R}}(1c_{\alpha})$. Therefore, elements $\Phi_{\mathbb{R}}(v_{\ell_i^{\prime}}v_{\ell_i^{\prime}+1}v_{\ell_i^{\prime}+2}\cdots)$ of the trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(1c_{\alpha}))$ converge to $\Phi_{\mathbb{R}}(1c_{\alpha})$.
+because the last bit of $s_{2i-1}$ is 1. Thus $1s_{2i}=u^{(i)}$ is both a suffix and prefix of $1s_{2i+2}=u^{(i+1)}$. The $u^{(i)}$'s taken as prefix of $u^{(i+1)}$ are prefix of $1c_\alpha$. Hence $\Phi_{\mathbb R}(u^{(i)})\rightarrow\Phi_{\mathbb R}(1c_\alpha)$ for $i\rightarrow\infty$. The $u^{(i)}$'s taken as suffix of $u^{(i+1)}$ are factors of $1c_\alpha=v_0v_1v_2\cdots$, starting at indexes $\ell'_1<\ell'_2<\cdots<\ell'_i<\cdots$. Let $\ell_i$ be the length and $h_i$ the height of $u^{(i)}$. Then we have $\Phi_{\mathbb R}(v_{\ell'_i}v_{\ell'_i+1}v_{\ell'_i+2}\cdots)=\Phi_{\mathbb R}(u^{(i)})+\frac{2^{\ell_i}}{3^{h_i}}\Phi_{\mathbb R}(v_{\ell'_i+\ell_i}v_{\ell'_i+\ell_i+1}v_{\ell'_i+\ell_i+2}\cdots)$. From $\Phi_{\mathbb{R}}(0c_{\alpha}) \leq \Phi_{\mathbb{R}}(v_{\ell_i^{\prime}+\ell_i}v_{\ell_i^{\prime}+\ell_i+1}v_{\ell_i^{\prime}+\ell_i+2}\cdots) \leq \Phi_{\mathbb{R}}(1c_{\alpha})$ and $\frac{2^{\ell_i}}{3^{h_i}}\to 0$ for $i\to\infty$ it follows that $\Phi_{\mathbb{R}}(v_{\ell_i^{\prime}}v_{\ell_i^{\prime}+1}v_{\ell_i^{\prime}+2}\cdots)-\Phi_{\mathbb{R}}(u^{(i)})\to 0$ for $i\to\infty$. But $\Phi_{\mathbb{R}}(u^{(i)})\to\Phi_{\mathbb{R}}(1c_{\alpha})$. Therefore, elements $\Phi_{\mathbb{R}}(v_{\ell_i^{\prime}}v_{\ell_i^{\prime}+1}v_{\ell_i^{\prime}+2}\cdots)$ of the trajectory $\mathcal{T}(\Phi_{\mathbb{R}}(1c_{\alpha}))$ converge to $\Phi_{\mathbb{R}}(1c_{\alpha})$.
 
-[lower limit]. Consider the sequence $(0s_{3},0s_{5},0s_{7},\ldots)=(0s_{2i+1}):=(u^{(i)})_{i=1}^{\infty}$. Then we have
+[lower limit]. Consider the sequence $(0s_3,0s_5,0s_7,\ldots)=(0s_{2i+1}):=(u^{(i)})_{i=1}^{\infty}$. Then we have
 
 $$
 0s_{2i+1}=0s_{2i}^{d_{2i+1}}s_{2i-1}=0(s_{2i-1}^{d_{2i}}s_{2i-2})^{d_{2i+1}}s_{2i-1}=0s_{2i-1}(\cdots)0s_{2i-1},
@@ -1088,9 +1105,9 @@ because the last bit of $s_{2i-2}$ is 0. Thus $0s_{2i-1}=u^{(i-1)}$ is both a su
 
 Since $1c_{\alpha}=2^{d_{0}}+2^{d_{1}}+2^{d_{2}}+\cdots$, $0c_{\alpha}=2^{d_{0}^{\prime}}+2^{d_{1}^{\prime}}+2^{d_{2}^{\prime}}+\cdots$ and $d_{0}^{\prime}=d_{1},d_{1}^{\prime}=d_{2},d_{2}^{\prime}=d_{3},\cdots$, it holds that $\Phi_{\mathbb{R}}(0c_{\alpha})=3\Phi_{\mathbb{R}}(1c_{\alpha})+1$. $\Box$
 
-**Lemma 38** Let $0<\alpha<\frac{\ln(2)}{\ln(3)}$ be irrational. Then $\Phi_{\mathbb{R}}^{*}(0c_{\alpha})=3\Phi_{\mathbb{R}}^{*}(1c_{\alpha})+\frac{1}{2}$.
+**Lemma 38** Let $0 < \alpha < \frac{\ln(2)}{\ln(3)}$ be irrational. Then $\Phi_{\mathbb{R}}^{*}(0c_{\alpha})=3\Phi_{\mathbb{R}}^{*}(1c_{\alpha})+\frac{1}{2}$.
 
-*Proof.* Let $0<\alpha<1$ be irrational with convergents $\frac{p_k}{q_k}$ ($k=0,1,2,\ldots$) of the simple continued fraction expansion of $\alpha$. The Christoffel words are defined by
+*Proof.* Let $0 < \alpha < 1$ be irrational with convergents $\frac{p_k}{q_k}$ ($k = 0,1,2,\ldots$) of the simple continued fraction expansion of $\alpha$. The Christoffel words are defined by
 
 $$
 \overline{m}_{p_k/q_k}:=\left(\left\lceil(j+1)\frac{p_k}{q_k}\right\rceil-\left\lceil j\frac{p_k}{q_k}\right\rceil\right)_{j=0}^{q_k-1}=1z_k0.
@@ -1102,13 +1119,15 @@ The height of $\overline{m}_{p_k/q_k}$ is $p_k$ and its length $q_k$. The centra
 
 *Proof.* Let $u\in\mathbb{U}$ be a prefix of $v$ with length $\ell$ and height $h$. We have $T_{u}(x)=T_{u}(0)+\frac{3^{h}}{2^{\ell}}x$ for any $x\in\mathbb{R}$ by Lemma 2, and $\frac{3^{h}}{2^{\ell}}\to 0$ for $\ell\to\infty$ by Lemma 13. Thus $\lvert T_{u}(x)-T_{u}(0)\rvert\to 0$ for $u\to v$. $\Box$
 
-**Lemma 40** Let $0<\alpha<\frac{\ln(2)}{\ln(3)}$ be irrational. Then $\Phi_{\mathbb{R}}^{*}(1c_{\alpha})$ is the lower limit, and $\Phi_{\mathbb{R}}^{*}(0c_{\alpha})=3\Phi_{\mathbb{R}}^{*}(1c_{\alpha})+\frac{1}{2}$ is the upper limit of pseudo trajectory $\mathcal{T}_{1c_{\alpha}}(x)$ for any given $x\in\mathbb{R}$ over the Sturmian word $1c_{\alpha}$.
+**Lemma 40** Let $0 < \alpha < \frac{\ln(2)}{\ln(3)}$ be irrational. Then $\Phi_{\mathbb{R}}^{*}(1c_{\alpha})$ is the lower limit, and $\Phi_{\mathbb{R}}^{*}(0c_{\alpha})=3\Phi_{\mathbb{R}}^{*}(1c_{\alpha})+\frac{1}{2}$ is the upper limit of pseudo trajectory $\mathcal{T}_{1c_{\alpha}}(x)$ for any given $x\in\mathbb{R}$ over the Sturmian word $1c_{\alpha}$.
 
-*Proof (Sketch).* Let $\mathcal{S}_{\ell,h}$ be the set of all words with fixed length $\ell$ and fixed height $h$, and let $\mathcal{R}$ be the set of left-rotate permutations of $s=s_{0}s_{1}\cdots s_{\ell-1}$ generated by $\rho:=(s_{0}s_{1}\cdots s_{\ell-1})\rightarrow(s_{1}s_{2}\cdots s_{\ell-1}s_{0})$. Halbeisen and Hungerbühler have shown that for any prefix $u\in\mathbb{U}$ of $1c_{\alpha}$ with length $\ell$ and height $h$, $\varphi(u)=\max_{s\in\mathcal{S}_{\ell,h}}\{\min_{t\in\mathcal{R}}\{\varphi(t)\}\}$ holds ([6], Lemma 5).[^12] In a
+*Proof (Sketch).* Let $\mathcal{S}_{\ell,h}$ be the set of all words with fixed length $\ell$ and fixed height $h$, and let $\mathcal{R}$ be the set of left-rotate permutations of $s=s_{0}s_{1}\cdots s_{\ell-1}$ generated by $\rho:=(s_{0}s_{1}\cdots s_{\ell-1})\rightarrow(s_{1}s_{2}\cdots s_{\ell-1}s_{0})$. Halbeisen and Hungerbühler have shown that for any prefix $u\in\mathbb{U}$ of $1c_{\alpha}$ with length $\ell$ and height $h$, $\varphi(u)=\max_{s\in\mathcal{S}_{\ell,h}}\{\min_{t\in\mathcal{R}}\{\varphi(t)\}\}$ holds ([6], Lemma 5).[^12] In a similar way it can be shown that for any prefix $u\in\mathbb{U}$ of $0c_{\alpha}$ with length $\ell$ and height $h$,
+\[
+\varphi(u)=\min_{s\in\mathcal{S}_{\ell,h}}\{\max_{t\in\mathcal{R}}\{\varphi(t)\}\}
+\]
+holds.
 
 [^12]: Therein $\varphi(u)$ is called $M_{\ell,n}$.
-
-similar way it can be shown that for any prefix $u\in\mathbb{U}$ of $0c_{\alpha}$ with length $\ell$ and height $h$, $\varphi(u)=\min_{s\in\mathcal{S}_{\ell,h}}\{\max_{t\in\mathcal{R}}\{\varphi(t)\}\}$ holds.
 
 [lower limit]. The Christoffel words $\overline{m}_{p_k/q_k}=1z_k0$ are prefixes of $1c_{\alpha}$ for $k$ odd. The orbit of
 
@@ -1149,7 +1168,6 @@ $$
 - $\tau$ has a period $\alpha$. In fact, $\tau(x+(n-1)\alpha)=\frac{2^{\left\lfloor(x+(n-1)\alpha-1)\frac{1}{\alpha}\right\rfloor}}{3^{x+(n-1)\alpha}}=\frac{2^{n-1}}{3^{(n-1)\alpha}}\tau(x)=\tau(x)$, since $3^\alpha=2$.
 
 - The range of $\tau$ is $\left(\frac{1}{6},\frac{1}{3}\right]$, since $\tau(1+(n-1)\alpha)=\tau(1)=\frac{1}{3}$ and $\lim_{x\to(1+n\alpha)^-}\tau(x)=\frac{1}{6}$.
-
 - $\tau$ is discontinuous exactly at $\{x=1+n\alpha\mid n=1,2,3,\ldots\}$.
 
 Each interval $[1+(n-1)\alpha,1+n\alpha)$ contains at most one of the integers $i=1,2,3,\ldots$. If $1+(n-1)\alpha\leq i<1+n\alpha$ for some $i$, then $n-1=\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor=d_{i-1}$. Thus for $x=i$ we have $\frac{2^{n-1}}{3^x}=\frac{2^{d_{i-1}}}{3^i}=t_i$, and $(i,t_i)$ is a point of the branch over the interval $\left[1+\left\lfloor\frac{i-1}{\alpha}\right\rfloor\alpha,1+\left\lfloor\frac{i-1}{\alpha}\right\rfloor\alpha+\alpha\right)$.
@@ -1158,31 +1176,42 @@ We project now the set $\{(i,t_i)\mid i\in\mathbb{N}\}$ horizontally onto the fi
 
 We have $i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha=1+\alpha\left((i-1)\frac{1}{\alpha}-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\right)$. But $\left((i-1)\frac{1}{\alpha}-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\right)_{i\in\mathbb{N}}$ is equidistributed in $[0,1)$ and therefore, $\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)_{i\in\mathbb{N}}$ is equidistributed in the interval $1+\alpha\cdot[0,1)=[1,1+\alpha)$ and hence equidistributed in $[1,1+\alpha]$. For any R-integrable function $f$ over $[1,1+\alpha]$ and especially for $\tau_1(x):=\frac{1}{3^x}$, it holds that
 
-$$\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m f\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)=\frac{1}{\alpha}\int_1^{1+\alpha}f(x)\,dx.\tag{38}$$
+$$
+\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m f\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)=\frac{1}{\alpha}\int_1^{1+\alpha}f(x)\,dx.\tag{38}
+$$
 
 $\Box$
 
 **Lemma 42** Let $\alpha=\frac{\ln(2)}{\ln(3)}$. The geometric mean $\mu_g$ of the terms in $-\Phi_{\mathbb{R}}(1c_\alpha)=\sum_{i=1}^{\infty}\frac{2^{d_{i-1}}}{3^i}:=\sum_{i=1}^{\infty}t_i$ is given by
 
-$$\mu_g=\lim_{m\to\infty}\left(\prod_{i=1}^m t_i\right)^{\frac{1}{m}}=3^{-\frac{1}{\alpha}\int_1^{1+\alpha}x\,dx}=\frac{1}{6}\sqrt{2}\approx 0.23570$$
+$$
+\mu_g=\lim_{m\to\infty}\left(\prod_{i=1}^m t_i\right)^{\frac{1}{m}}=3^{-\frac{1}{\alpha}\int_1^{1+\alpha}x\,dx}=\frac{1}{6}\sqrt{2}\approx0.23570
+$$
 
 *Proof.* Just as in the proof of Lemma 41 we have that $\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)_{i\in\mathbb{N}}$ is equidistributed in the interval $[1,1+\alpha]$. In relation (38) we choose the R-integrable function $f(x)=x$ over $[1,1+\alpha]$. Hence
 
-$$\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)=\frac{1}{\alpha}\int_1^{1+\alpha}x\,dx=1+\frac{\alpha}{2}.$$
+$$
+\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)=\frac{1}{\alpha}\int_1^{1+\alpha}x\,dx=1+\frac{\alpha}{2}.
+$$
 
-Since $\tau_1(x)=\frac{1}{3^x}$ and $\tau_1\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)=t_i$, we have $i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha=\frac{\ln(t_i)}{-\ln(3)}$. Therefore,
+Since $\tau_1(x):=\frac{1}{3^x}$ and $\tau_1\left(i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha\right)=t_i$, we have $i-\left\lfloor(i-1)\frac{1}{\alpha}\right\rfloor\alpha=\frac{\ln(t_i)}{-\ln(3)}$. Therefore,
 
-$$\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m\ln(t_i)=-\ln(3)\left(1+\frac{\alpha}{2}\right).$$
+$$
+\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m\ln(t_i)=-\ln(3)\left(1+\frac{\alpha}{2}\right).
+$$
 
 Finally,
 
-$$\lim_{m\to\infty}\left(\prod_{i=1}^m t_i\right)^{\frac{1}{m}}=e^{\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m\ln(t_i)}=e^{-\ln(3)(1+\frac{\alpha}{2})}=\frac{1}{3^{1+\frac{\alpha}{2}}}=\frac{1}{6}\sqrt{2}.$$
+$$
+\lim_{m\to\infty}\left(\prod_{i=1}^m t_i\right)^{\frac{1}{m}}=e^{\lim_{m\to\infty}\frac{1}{m}\sum_{i=1}^m\ln(t_i)}=e^{-\ln(3)(1+\frac{\alpha}{2})}=\frac{1}{3^{1+\frac{\alpha}{2}}}=\frac{1}{6}\sqrt{2}.
+$$
 
 $\Box$
 
 ## 11. Pseudo Trajectories over $1c_\alpha$ for $\alpha=\ln(2)/\ln(3)$
 
-Throughout this section, let $\alpha=\frac{\ln(2)}{\ln(3)}=[a_0;a_1,a_2,\ldots,a_k,\ldots]$ be the simple continued fraction expansion of $\alpha$ and $\left(\frac{p_k}{q_k}\right)_{k=0}^{\infty}$ its convergents. We have $\alpha=[0;1,1,1,2,2,3,1,5,2,23,2,\ldots]$ and $\left(\frac{p_k}{q_k}\right)_{k=0}^{\infty}=\left(\frac{0}{1},\frac{1}{1},\frac{1}{2},\frac{2}{3},\frac{5}{8},\frac{12}{19},\frac{41}{65},\frac{53}{84},\frac{306}{485},\frac{15601}{24727},\ldots\right)$. The Christoffel words $w_k:=1z_k0$ for small $k$ appear in Table 2.
+Throughout this section, let $\alpha=\frac{\ln(2)}{\ln(3)}=[a_0;a_1,a_2,\ldots,a_k,\ldots]$ be the simple continued frac-
+tion expansion of $\alpha$ and $\left(\frac{p_k}{q_k}\right)_{k=0}^{\infty}$ its convergents. We have $\alpha=[0;1,1,1,2,2,3,1,5,2,23,2,\ldots]$ and $\left(\frac{p_k}{q_k}\right)_{k=0}^{\infty}=\left(\frac{0}{1},\frac{1}{1},\frac{1}{2},\frac{2}{3},\frac{5}{8},\frac{12}{19},\frac{41}{65},\frac{53}{84},\frac{306}{485},\frac{15601}{24727},\ldots\right)$. The Christoffel words $w_k:=1z_k0$ for small $k$ appear in Table 2.
 
 | $b_k$ | $\frac{p_k}{q_k}$ | $a_k$ |  | $w_k$ |
 |---|---|---|---|---|
@@ -1209,7 +1238,8 @@ $$
 -\Phi_{\mathbb R}(w_k)=\sum_{i=0}^{p_k-1}\frac{2^{\lfloor\frac{i}{\alpha}\rfloor}}{3^{1+i}}=\sum_{i=1}^{p_k}\frac{2^{\lfloor\frac{i-1}{\alpha}\rfloor}}{3^i}:=\sum_{i=1}^{p_k}x_i.
 $$
 
-Index $i$ enumerates the $p_k$ terms of $-\Phi_{\mathbb R}(w_k)$ in the order they appear in the sum or equivalently, giving the position of the $1$’s in $w_k$. In the next Lemma we sort the $x_i$’s by their value into ascending order to represent them as numbers of the semi-open interval $(\frac{1}{6},\frac{1}{3}]$. The fact that this sorting can be done with a permutation modulo $p_k$ shows the random-like distribution of the $x_i$’s in $(\frac{1}{6},\frac{1}{3}]$, even for small $k$.
+Index $i$ enumerates the $p_k$ terms of $-\Phi_{\mathbb R}(w_k)$ in the order they appear in the sum or equiv-
+alently, giving the position of the $1$’s in $w_k$. In the next Lemma we sort the $x_i$’s by their value into ascending order to represent them as numbers of the semi-open interval $(\frac{1}{6},\frac{1}{3}]$. The fact that this sorting can be done with a permutation modulo $p_k$ shows the random-like distribution of the $x_i$’s in $(\frac{1}{6},\frac{1}{3}]$, even for small $k$.
 
 **Lemma 43** Let $-\Phi_{\mathbb R}(w_k)=\sum_{i=1}^{p_k}x_i$ $(k>1)$. The permutation defined by
 
@@ -1221,7 +1251,7 @@ where the sign $+$ means that modulo $p_k$ must be reduced to a number of the se
 
 *Proof.* The proof is based on a recursion over $k$. We show the first steps in Table 3. Instead of the $x_i$'s we have written only the $i$'s. In the row for $k=4$, numbers $4,2,5,3,1$ mean that $\frac{1}{6}<x_4<x_2<x_5<x_3<x_1=\frac{1}{3}$. Factors $b_5b_6,b_5,b_5b_6,b_5,b_5$ mean that $\frac{1}{6}b_5b_6=x_4$, $x_4b_5=x_2$, $x_2b_5b_6=x_5$, $x_5b_5=x_3$, $x_3b_5=x_1=\frac{1}{3}$.
 
-For $k=4$, $w_4=(w_3)^2w_2=(110)(110)10$, and the $1$'s correspond to $\frac{2^0}{3^1},\frac{2^1}{3^2},\frac{2^3}{3^3},\frac{2^4}{3^4},\frac{2^6}{3^5}$. By moving the first $(110)$ onto the second $(110)$, the corresponding $\big(\frac{2^0}{3^1},\frac{2^1}{3^2}\big)$ are multiplied by $\frac{2^3}{3^2}=\frac{1}{b_5}<1$, wherein exponent $3$ is the length and exponent $2$ is the height of $(110)$. Thus $x_3<x_1$ and $x_4<x_2$. Therefore, $x_3b_5=x_1$ and $x_4b_5=x_2$. Moreover, $x_3\frac{2^3}{3^2}=x_3\frac{1}{b_5}=x_5$. So $x_5b_5=x_3$. However, in the row for $k=3$ we have $x_2b_4b_5=x_1$, and $b_4b_5=(b_5)^2b_6b_5$ holds by Relation (39). Hence $x_2b_6b_5=x_2(b_5b_6)=x_5$. From $\frac{1}{6}b_4=x_2$, $b_4=(b_5)^2b_6$ and $x_4b_5=x_2$ it follows that $\frac{1}{6}b_5b_6=x_4$.
+For $k=4$, $w_4=(w_3)^2w_2=(110)(110)10$, and the 1's correspond to $\frac{2^0}{3^1},\frac{2^1}{3^2},\frac{2^3}{3^3},\frac{2^4}{3^4},\frac{2^6}{3^5}$. By moving the first $(110)$ onto the second $(110)$, the corresponding $(\frac{2^0}{3^1},\frac{2^1}{3^2})$ are multiplied by $\frac{2^3}{3^2}=\frac{1}{b_5}<1$, wherein exponent 3 is the length and exponent 2 is the height of $(110)$. Thus $x_3<x_1$ and $x_4<x_2$. Therefore, $x_3b_5=x_1$ and $x_4b_5=x_2$. Moreover, $x_3\frac{2^3}{3^2}=x_3\frac{1}{b_5}=x_5$. So $x_5b_5=x_3$. However, in the row for $k=3$ we have $x_2b_4b_5=x_1$, and $b_4b_5=(b_5)^2b_6b_5$ holds by Relation (39). Hence $x_2b_6b_5=x_2(b_5b_6)=x_5$. From $\frac{1}{6}b_4=x_2$, $b_4=(b_5)^2b_6$ and $x_4b_5=x_2$ it follows that $\frac{1}{6}b_5b_6=x_4$.
 
 For $k=4$ we have $\frac{2^3}{3^2}=\frac{1}{b_5}=\frac{1}{b_{k+1}}=\frac{2^{q_{k-1}}}{3^{p_{k-1}}}$. Also $x_i=\frac{2^{\lfloor\frac{i-1}{\alpha}\rfloor}}{3^i}$. Then
 
@@ -1234,8 +1264,6 @@ x_i\frac{1}{b_5b_6}=\frac{2^{\lfloor\frac{i-1}{\alpha}\rfloor}}{3^i}\cdot\frac{2
 $$
 
 Hence we conclude that in $(4,2,5,3,1)$, the neighbor of $i$ at the left side is $i+2=i+p_3\bmod p_4^+$.
-
-Table 3: Permutation $\sigma_k(i)$
 
 $$
 \begin{array}{ll}
@@ -1250,7 +1278,10 @@ w_5=w_3(w_4)^2 & 6\qquad 11\qquad 4\qquad 9\qquad 2\qquad 7\qquad 12\qquad 5\qqu
 \end{array}
 $$
 
-For $k=5$, $w_5=w_3(w_4)^2=110(11011010)(11011010)$. By moving the first $(11011010)$ onto the second $(11011010)$, the corresponding $\big(\frac{2^3}{3^3},\frac{2^4}{3^4},\frac{2^6}{3^5},\frac{2^7}{3^6},\frac{2^9}{3^7}\big)=(x_3,x_4,x_5,x_6,x_7)$ are multiplied by $\frac{2^8}{3^5}=b_6>1$. Elements $x_3,x_4,x_5$ already have been placed in the row for $k=4$. Thus $x_3b_6=x_8$, $x_4b_6=x_9$ and $x_5b_6=x_{10}$. However, $x_7\cdot\frac{1}{b_6}=x_2$ and $x_7b_6=x_{12}$. Also, $x_6\cdot\frac{1}{b_6}=\frac{1}{6}$ and $x_6b_6=x_{11}$. But $\frac{1}{6}$ is smaller than any $x_i$, and $x_1=\frac{1}{3}$ is larger than any other $x_i$. Therefore, it is convenient to define that $x_1$ maps onto $x_6$ by $b_6$.
+Table 3: Permutation $\sigma_k(i)$
+
+For $k=5$, $w_5=w_3(w_4)^2=110(11011010)(11011010)$. By moving the first $(11011010)$ onto the second $(11011010)$, the corresponding $(\frac{2^3}{3^3},\frac{2^4}{3^4},\frac{2^6}{3^5},\frac{2^7}{3^6},\frac{2^9}{3^7})=(x_3,x_4,x_5,x_6,x_7)$ are mul-
+tiplied by $\frac{2^8}{3^5}=b_6>1$. Elements $x_3,x_4,x_5$ already have been placed in the row for $k=4$. Thus $x_3b_6=x_8$, $x_4b_6=x_9$ and $x_5b_6=x_{10}$. However, $x_7\cdot\frac{1}{b_6}=x_2$ and $x_7b_6=x_{12}$. Also, $x_6\cdot\frac{1}{b_6}=\frac{1}{6}$ and $x_6b_6=x_{11}$. But $\frac{1}{6}$ is smaller than any $x_i$, and $x_1=\frac{1}{3}$ is larger than any other $x_i$. Therefore, it is convenient to define that $x_1$ maps onto $x_6$ by $b_6$.
 
 In the row for $k=4$ we have $x_2b_5b_6=x_5$, and it holds that $b_5b_6=(b_6)^2b_7b_6$ by Relation (39). Thus $x_2(b_6)^2b_7b_6=x_5$. But $x_2b_6=x_7$, $x_7b_6=x_{12}$, so that $x_{12}b_6b_7=x_5$. The same arguments hold for $\frac{1}{6}b_5b_6=x_4$. Moreover, we have $x_4b_5=x_2$ and it holds that $x_4(b_6)^2b_7=x_2$ by Relation (39). But $x_4b_6=x_9$, so that $x_9b_6b_7=x_2$.
 
@@ -1306,11 +1337,11 @@ $$
 
 Hence $y_j<b^jy_0<y_{j+1}$. $\Box$
 
-**Lemma 47** Let $b^{p_k}=2$ be such that $b\in\mathbb{R}^{+}$ and $k>1$. Then $p_k\frac{b-1}{b}<\ln(2)<p_k(b-1)$.
+**Lemma 47** *Let $b^{p_k}=2$ be such that $b\in\mathbb{R}^{+}$ and $k>1$. Then $p_k\frac{b-1}{b}<\ln(2)<p_k(b-1)$.*
 
 *Proof.* By defining $\beta:\left[\frac{1}{6},\frac{1}{3}\right]\rightarrow[3,6]$ by $\beta(x):=\frac{1}{x}$, then $\int_{\frac{1}{6}}^{\frac{1}{3}}\frac{1}{x}\,dx=\ln(2)$. We consider the partition $B_k:=\left(\frac{1}{6}=y_0<by_0<\cdots<b^jy_0<\cdots<b^{p_k-1}y_0<2y_0=\frac{1}{3}\right)$ of the interval $\left[\frac{1}{6},\frac{1}{3}\right]$. The lower Riemann sum is $p_k\frac{b-1}{b}$ and the upper Riemann sum $p_k(b-1)$. $\Box$
 
-**Lemma 48** Let $\mu=\frac{1}{6\ln(2)}$ be the arithmetic mean of Lemma 41 and $k>1$. Then
+**Lemma 48** *Let $\mu=\frac{1}{6\ln(2)}$ be the arithmetic mean of Lemma 41 and $k>1$. Then*
 
 $$
 \sum_{j=0}^{p_k-1}b^jy_0<p_k\mu<\sum_{j=1}^{p_k}b^jy_0=\sum_{j=0}^{p_k-1}b^jy_0+\frac{1}{6}.
@@ -1318,7 +1349,7 @@ $$
 
 *Proof.* From Lemma 47 it follows that $\frac{1}{6}\cdot\frac{1}{p_k(b-1)}<\frac{1}{6}\cdot\frac{1}{\ln(2)}<\frac{1}{6}\cdot\frac{b}{p_k(b-1)}$. Hence $\frac{1}{6(b-1)}<p_k\mu<\frac{b}{6(b-1)}$. We have $\sum_{j=0}^{p_k-1}b^jy_0=y_0\frac{b^{p_k}-1}{b-1}=\frac{1}{6(b-1)}$ and $\sum_{j=1}^{p_k}b^jy_0=\frac{b}{6(b-1)}=\frac{1}{6(b-1)}+\frac{1}{6}$. $\Box$
 
-**Lemma 49** Let $k>1$ be odd. Then $\left|-\Phi_{\mathbb{R}}(w_k)-p_k\mu\right|<\frac{1}{6}$.
+**Lemma 49** *Let $k>1$ be odd. Then $\left|-\Phi_{\mathbb{R}}(w_k)-p_k\mu\right|<\frac{1}{6}$.*
 
 *Proof.* By Lemma 46 we have $0<\sum_{j=1}^{p_k}b^jy_0-\sum_{j=1}^{p_k}y_j<\frac{1}{6}$, since $\sum_{j=1}^{p_k}(b^jy_0-y_j)$ is the sum of $p_k$ disjoint sub-intervals, and this sum is less than the length of $\left(\frac{1}{6},\frac{1}{3}\right]$. We combine this inequality with Lemma 48:
 
@@ -1345,18 +1376,10 @@ $$
 **Lemma 51** Let $\frac{p_k}{q_k}$ $(k=0,1,2,\ldots)$ be the convergents of the simple continued fraction expansion of $\alpha=\frac{\ln(2)}{\ln(3)}$, $\mathcal{T}_{1c_\alpha}(x)$ the pseudo trajectory of any $x\in\mathbb{R}$ over $1c_\alpha$ and $u(q_k)$ a prefix of $1c_\alpha$ with length $q_k$. Then
 
 $$
-\lim_{k\to\infty}\frac{T_{u(q_k)}(x)}{q_k}=\frac{1}{6\ln(3)}\quad\textrm{(for $k$ odd)}\quad\textrm{and}\quad\lim_{k\to\infty}\frac{T_{u(q_k)}(x)}{q_k}=\frac{1}{2\ln(3)}\quad\textrm{(for $k$ even)}.
+\lim_{k\to\infty}\frac{T_{u(q_k)}(x)}{q_k}=\frac{1}{6\ln(3)}\quad\text{(for }k\text{ odd)}\quad\text{and}\quad\lim_{k\to\infty}\frac{T_{u(q_k)}(x)}{q_k}=\frac{1}{2\ln(3)}\quad\text{(for }k\text{ even)}.
 $$
 
-*Proof.* [$k$ odd]. In this case $u(q_k)$ is a Christoffel word. We have $\left|-\Phi_{\mathbb{R}}(u(q_k))-p_k\mu\right|<\frac{1}{6}$ by Lemma 49. Then
-
-$p_k\mu-\frac{1}{6}<\frac{2^{q_k}}{3^{p_k}}T_{u(q_k)}(0)<p_k\mu+\frac{1}{6}$
-
-by (10). Thus
-
-$\frac{3^{p_k}}{2^{q_k}}\left(p_k\mu-\frac{1}{6}\right)<T_{u(q_k)}(0)<\frac{3^{p_k}}{2^{q_k}}\left(p_k\mu+\frac{1}{6}\right)$
-
-and therefore,
+*Proof.* [$k$ odd]. In this case $u(q_k)$ is a Christoffel word. We have $\left|-\Phi_{\mathbb{R}}(u(q_k))-p_k\mu\right|<\frac{1}{6}$ by Lemma 49. Then $p_k\mu-\frac{1}{6}<\frac{2^{q_k}}{3^{p_k}}T_{u(q_k)}(0)<p_k\mu+\frac{1}{6}$ by (10). Thus $\frac{3^{p_k}}{2^{q_k}}\left(p_k\mu-\frac{1}{6}\right)<T_{u(q_k)}(0)<\frac{3^{p_k}}{2^{q_k}}\left(p_k\mu+\frac{1}{6}\right)$ and therefore,
 
 $$
 \frac{3^{p_k}}{2^{q_k}}\left(\frac{p_k}{q_k}\mu-\frac{1}{6q_k}\right)<\frac{T_{u(q_k)}(0)}{q_k}<\frac{3^{p_k}}{2^{q_k}}\left(\frac{p_k}{q_k}\mu+\frac{1}{6q_k}\right). \tag{40}
@@ -1370,7 +1393,7 @@ Finally, we apply Lemma 2. For any $x\in\mathbb{R}$ it holds that $T_{u(q_k)}(x)
 
 ## 12. A sufficient condition for the existence of $\Phi_{\mathbb{R}}(1c_v)$
 
-**Lemma 52** Let $v$ be an aperiodic word such that $\underline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$, such that $\left(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\right)_{\ell=1}^{\infty}\to0$. Further, $\ell_j:=\max\{\ell\mid n_\ell=j\}$ for $j=0,1,2,\ldots$.
+**Lemma 52** Let $v$ be an aperiodic word such that $\overline{\lim}\left(\frac{h}{\ell}\right)_{\ell=1}^{\infty}=\frac{\ln(2)}{\ln(3)}=\alpha$, and let $n_\ell=h(\ell)-\lceil\ell\alpha\rceil$ be the relative height of $v$ over the Sturmian word $1c_\alpha$ at position $\ell$, such that $\left(\frac{2^\ell}{3^{\lceil\ell\alpha\rceil+n_\ell}}\right)_{\ell=1}^{\infty}\to0$. Further, $\ell_j:=\max\{\ell\mid n_\ell=j\}$ for $j=0,1,2,\ldots$.
 
 $$
 \text{If }\quad\overline{\lim}\left(\frac{\ell_{j+2}-\ell_{j+1}}{\ell_{j+1}-\ell_j}\right)_{j=1}^{\infty}<3,\quad\text{then limits }\Phi_{\mathbb{R}}(1c_v)\leq\Phi_{\mathbb{R}}(v)\text{ exist.}
@@ -1447,16 +1470,14 @@ $$
 = \left\lfloor\frac{(Z_n+n+1)\alpha}{1-\alpha}\right\rfloor-\sum_{i=1}^{n-1}m_i-\left(\left\lfloor\frac{(Z_{n-1}+n)\alpha}{1-\alpha}\right\rfloor-H_{n-1}\right)=\left\lfloor\frac{(Z_n+n+1)\alpha}{1-\alpha}\right\rfloor-\left\lfloor\frac{(Z_{n-1}+n)\alpha}{1-\alpha}\right\rfloor
 $$
 
-$$
-\text{Hence }H_n=\left\lfloor\frac{(Z_{n-1}+n)\alpha}{1-\alpha}\right\rfloor\quad\text{and}\quad m_{n+1}=\left\lfloor\frac{(Z_n+n+1)\alpha}{1-\alpha}\right\rfloor-\left\lfloor\frac{(Z_{n-1}+n)\alpha}{1-\alpha}\right\rfloor.
-$$
+Hence $H_n=\left\lfloor\frac{(Z_{n-1}+n)\alpha}{1-\alpha}\right\rfloor$ and $m_{n+1}=\left\lfloor\frac{(Z_n+n+1)\alpha}{1-\alpha}\right\rfloor-\left\lfloor\frac{(Z_{n-1}+n)\alpha}{1-\alpha}\right\rfloor$.
 
 Since $f(n)=n-\left\lfloor\frac{5}{6}n\right\rfloor=(1,1,1,1,1,1,\ 2,2,2,2,2,2,\ldots)$, we can write $v=B_1B_2B_3\cdots B_i\cdots$ as a product of blocks $B_i$ built up by 6 factors which have exactly $i$ 0’s (for instance $B_2=1^40^2\;1^50^2\;1^50^2\;1^50^2\;1^50^2\;1^50^2$). Thus $B_i=1^{m_{6i-5}}0^i\;1^{m_{6i-4}}0^i\;\cdots 1^{m_{6i}}0^i$.
 
 We count the number $Z_n$ of 0’s in the first $n$ factors. From $n=\left\lfloor\frac{n}{6}\right\rfloor6+(n\bmod 6)$ and $1+2+3+\cdots+\left\lfloor\frac{n}{6}\right\rfloor=\frac{\left\lfloor\frac{n}{6}\right\rfloor(\left\lfloor\frac{n}{6}\right\rfloor+1)}{2}$, it follows that
 
 $$
-Z_n=\frac{\left\lfloor\frac{n}{6}\right\rfloor(\left\lfloor\frac{n}{6}\right\rfloor+1)}{2}\cdot6+\left(\left\lfloor\frac{n}{6}\right\rfloor+1\right)\cdot(n\bmod 6).\qquad\Box
+Z_n=\frac{\left\lfloor\frac{n}{6}\right\rfloor(\left\lfloor\frac{n}{6}\right\rfloor+1)}{2}\cdot 6+\left(\left\lfloor\frac{n}{6}\right\rfloor+1\right)\cdot(n\bmod 6).\qquad\Box
 $$
 
 Function $m_n$ increases, because $Z_n$ is strictly monotone increasing. But, it holds that
@@ -1473,7 +1494,7 @@ $$
 m_{n+1}-m_n=\left(\frac{(Z_n+n+1)\alpha}{1-\alpha}-\xi_1\right)-2\left(\frac{(Z_{n-1}+n)\alpha}{1-\alpha}-\xi_2\right)+\left(\frac{(Z_{n-2}+n-1)\alpha}{1-\alpha}-\xi_3\right),
 $$
 
-where $0<\xi_k<1$. Thus $m_{n+1}-m_n=\frac{\alpha}{1-\alpha}\bigl(Z_n+n+1-2(Z_{n-1}+n)+Z_{n-2}+n-1\bigr)-\xi_1+2\xi_2-\xi_3=\frac{\alpha}{1-\alpha}(Z_n-Z_{n-1}+Z_{n-2}-Z_{n-1})-\xi_1+2\xi_2-\xi_3$, and $-2<-\xi_1+2\xi_2-\xi_3<2$.
+where $0<\xi_k<1$. Thus $m_{n+1}-m_n=\frac{\alpha}{1-\alpha}\bigl(Z_n+n+1-2(Z_{n-1}+n)+Z_{n-2}+n-1\bigr)-\xi_1+2\xi_2-\xi_3=\frac{\alpha}{1-\alpha}\bigl(Z_n-Z_{n-1}+Z_{n-2}-Z_{n-1}\bigr)-\xi_1+2\xi_2-\xi_3$, and $-2<-\xi_1+2\xi_2-\xi_3<2$.
 
 Exponent $m_{n+1}$ depends on $Z_{n-2}$, $Z_{n-1}$, and $Z_n$. Factor $1^{m_{n+1}}0^i$ belongs to block $B_i$ with $i=\left\lfloor\frac{n}{6}\right\rfloor+1$. We have three cases: factor $1^{m_{n+1}}0^i$ is the first, the second, or another term of $B_i$.
 
@@ -1485,11 +1506,11 @@ Z_{n-2}-Z_{n-1}=-i+1 & Z_{n-2}-Z_{n-1}=-i+1 & Z_{n-2}-Z_{n-1}=-i
 \end{array}
 $$
 
-Hence, if $1^{m_{n+1}}0^i$ is not the second term, then $-2<1.709\cdot0-\xi_1+2\xi_2-\xi_3<2$, so that $m_{n+1}-m_n\in\{-1,0,1\}$. However, if it is the second term, then $1.709-2<1.709\cdot1-\xi_1+2\xi_2-\xi_3<1.709+2$, so that $m_{n+1}-m_n\in\{0,1,2,3\}$. $\Box$
+Hence, if $1^{m_{n+1}}0^i$ is not the second term, then $-2<1.709\cdot 0-\xi_1+2\xi_2-\xi_3<2$, so that $m_{n+1}-m_n\in\{-1,0,1\}$. However, if it is the second term, then $1.709-2<1.709\cdot 1-\xi_1+2\xi_2-\xi_3<1.709+2$, so that $m_{n+1}-m_n\in\{0,1,2,3\}$. $\Box$
 
 **Lemma 55** *The quotient of the heights of consecutive factors converges to 1. The same holds for the quotient of lengths.*
 
-Proof. Since $m_n-1\leq m_{n+1}$, we have (for $n\geq 2$)
+*Proof.* Since $m_n-1\leq m_{n+1}$, we have (for $n\geq 2$)
 
 $$
 1-\frac{1}{m_n}\leq\frac{m_{n+1}}{m_n}=
@@ -1502,15 +1523,15 @@ $$
 
 Depending on the position of $1^{m_{n+1}}0^i$ in block $B_i$, we have $a\in\{1,2\}$ and $b\in\{-1,0\}$ as possible values for $a$ and $b$. $\Box$
 
-**Lemma 56** Let $v$ be the aperiodic word of Example 6 and $\ell_j=\max\{\ell\mid n_\ell=j\}$ as in Lemma 28 and Lemma 29. In interval $[1+\ell_j,\ell_{j+1}]$ lie at most three complete factors of the form $1^m0^{f(n)}$. If the end of the third factor is at $L_n$, then $L_n\leq\ell_{j+1}\leq L_n+2$.
+**Lemma 56** *Let $v$ be the aperiodic word of Example 6 and $\ell_j=\max\{\ell\mid n_\ell=j\}$ as in Lemma 28 and Lemma 29. In interval $[1+\ell_j,\ell_{j+1}]$ lie at most three complete factors of the form $1^m0^{f(n)}$. If the end of the third factor is at $L_n$, then $L_n\leq\ell_{j+1}\leq L_n+2.$*
 
-Proof. We explain the idea of the proof in Figure 16. We see that $\ell_8=113$, $\ell_9=146$ and $\ell_{10}=159$. The end of block $B_3=\cdots\cdot\cdot 1^7 0^3$ and the beginning of block $B_4=1^7 0^4\;1^8 0^4\;1^9 0^4\cdots$ is at $L=123$ (Note that the first digit of $B_4$ corresponds to $L=124$). Thus $\ell_9-\ell_8=33$, and the length of the three factors $1^7 0^3\;1^7 0^4\;1^8 0^4$ is 33 as well.
+*Proof.* We explain the idea of the proof in Figure 16. We see that $\ell_8=113$, $\ell_9=146$ and $\ell_{10}=159$. The end of block $B_3=\cdots\cdot\cdot 1^7 0^3$ and the beginning of block $B_4=1^7 0^4\;1^8 0^4\;1^9 0^4\cdots$ is at $L=123$ (Note that the first digit of $B_4$ corresponds to $L=124$). Thus $\ell_9-\ell_8=33$, and the length of the three factors $1^7 0^3\;1^7 0^4\;1^8 0^4$ is 33 as well.
 
 **Figure 16:** Proof of Lemma 56
 
 [[figure: A gridded coordinate plot with black, red, and blue point sequences, including highlighted red and blue segments.]]
 
-Associated to $1^7 0^3\;1^7 0^4\;1^8 0^4$ is the Sturmian word $s^{\prime(8)}=1s_{114}s_{115}\cdots s_{145}$ (see Lemma 29) which lies between $\ell_8+1$ and $\ell_9$ nine units above $1c_\alpha$. By construction of $v$ in each turn of the loop, the slope is re-adjusted, so that a new factor approximates $s^{\prime(8)}$ in the 9’th floor as closely as possible and therefore, $G(v)$ and $G(s^{\prime(8)})$ coincide in points $(123,87)$, $(134,94)$, $(146,102)$.
+Associated to $1^7 0^3\;1^7 0^4\;1^8 0^4$ is the Sturmian word $s^{\prime(8)}=1s_{114}s_{115}\cdots s_{145}$ (see Lemma 29) which lies between $\ell_8+1$ and $\ell_9$ nine units above $1c_\alpha$. By construction of $v$ in each turn of the loop, the slope is re-adjusted, so that a new factor approximates $s^{\prime(8)}$ in the 9'th floor as closely as possible and therefore, $G(v)$ and $G(s^{\prime(8)})$ coincide in points $(123, 87)$, $(134, 94)$, $(146, 102)$.
 
 Factor $1^7 0^3$ of $B_3$ has number $n=18$. Thus $f(18)=18-15$. If we adjoin 18 zeroes instead of only 3, starting at $(120,87)$, then the slope would be slightly less than $\ln(2)/\ln(3)$, and the last 0 would give point $(138,87)$ of $G(0c_\alpha)$. This is so, because $m$ and $0c_\alpha$ are calculated with the function floor. Hence the last but one 0 yields a point of $G(1c_\alpha)$ as indicated in Figure 16 by a horizontal line segment.
 
@@ -1589,17 +1610,13 @@ Let $G(v)$ and $G(v')$ be the geometric representations of $v$ and $v'$. They co
 
 Replacing the function $f'(n)$ of the foregoing proof by $f''(n):=n-\left\lfloor\frac{1}{q}n\right\rfloor$ for a large positive integer $q$ we get an aperiodic word $v''$ with a very fast increasing number of consecutive $0$’s such that $\Phi_{\mathbb{R}}(v'')$ is a lower bound of $\Phi_{\mathbb{R}}(v)$ for any $v$ considered in Result 7. For $q\geq 2$ we have
 
-$$
-Z_n''=\frac{n(n+1)}{2}-\frac{\left(\left\lfloor\frac{n}{q}\right\rfloor-1\right)\left\lfloor\frac{n}{q}\right\rfloor}{2}\cdot q-\left\lfloor\frac{n}{q}\right\rfloor\left((n\bmod q)+1\right).
-$$
+$$Z_n''=\frac{n(n+1)}{2}-\frac{\left(\left\lfloor\frac{n}{q}\right\rfloor-1\right)\left\lfloor\frac{n}{q}\right\rfloor}{2}\cdot q-\left\lfloor\frac{n}{q}\right\rfloor\left((n\bmod q)+1\right).$$
 
 The distance $D_n''$ between $1c_\alpha$ and $v''$ at the end of the $n$’th factor is given by
 
-$$
-D_n''=\left\lceil\left(L_n''+\left\lfloor\frac{1}{q}\cdot n\right\rfloor-1\right)\alpha\right\rceil-\left\lceil L_n''\alpha\right\rceil,
-$$
+$$D_n''=\left\lceil\left(L_n''+\left\lfloor\frac{1}{q}\cdot n\right\rfloor-1\right)\alpha\right\rceil-\left\lceil L_n''\alpha\right\rceil,$$
 
-where $L_n''=Z_n''+H_n''$. We can verify that in the sequence $(D_n'')_{n=1}^{\infty}$ there is no distance repeating more than $2q+1$ times and that $\lim\leq 2$ for any $q\geq 2$. $\Box$
+where $L_n''=Z_n''+H_n''$. We can verify that in the sequence $(D_n'')_{n=1}^{\infty}$ there is no distance repeating more than $2q+1$ times and that $\overline{\lim}\leq 2$ for any $q\geq 2$. $\Box$
 
 **Evidence that $\Phi_{\mathbb{R}}(v)$ of Example 6 is irrational.**
 
@@ -1607,9 +1624,9 @@ Figure 18: Devil’s staircase
 
 [[figure: a staircase plot with horizontal steps, vertical jumps, and gridlines, rising from about −2.5 to −1.1]]
 
-In the pseudo-code we have $\alpha$ as parameter. Let $\alpha$ be any real number (irrational or rational) such that $\frac{\ln(2)}{\ln(3)}<\alpha<1$. The limit $\Phi_{\mathbb{R}}(v_\alpha)$ with such a parameter exists by Lemma 23. Moreover by Lemma 26, it is an irrational number even in case of a rational $\alpha$ since $v_\alpha$ is aperiodic and $\Phi_{\mathbb{R}}(v_\alpha)\notin\mathbb{Q}_{odd}$. The plot of the function $\alpha\rightarrow\Phi_{\mathbb{R}}(v_\alpha)$ in Figure 18 reveals gaps at the points with rational $\alpha$, but $\frac{\ln(2)}{\ln(3)}$ is irrational. The biggest gaps occur at the rational $\frac{p}{q}$ with small $p$ and $q$. Hence we may expect that $\lim_{\alpha\rightarrow\ln(2)/\ln(3)}(\Phi_{\mathbb{R}}(v_\alpha))=\Phi_{\mathbb{R}}(v)$.
+In the pseudo-code we have $\alpha$ as parameter. Let $\alpha$ be any real number (irrational or rational) such that $\frac{\ln(2)}{\ln(3)}<\alpha<1$. The limit $\Phi_{\mathbb{R}}(v_\alpha)$ with such a parameter exist by Lemma 23. Moreover by Lemma 26, it is an irrational number even in case of a rational $\alpha$ since $v_\alpha$ is aperiodic and $\Phi_{\mathbb{R}}(v_\alpha)\notin\mathbb{Q}_{odd}$. The plot of the function $\alpha\rightarrow\Phi_{\mathbb{R}}(v_\alpha)$ in Figure 18 reveals gaps at the points with rational $\alpha$, but $\frac{\ln(2)}{\ln(3)}$ is irrational. The biggest gaps occur at the rational $\frac{p}{q}$ with small $p$ and $q$. Hence we may expect that $\lim_{\alpha\rightarrow\ln(2)/\ln(3)}(\Phi_{\mathbb{R}}(v_\alpha))=\Phi_{\mathbb{R}}(v)$.
 
-We note that the gaps arrise in a natural way, because the aperiodic words $v_\alpha$ behave likely as Sturmian words. Actually, the expression $m_n(\alpha)=\big\lfloor(Z_{n-1}+n)\frac{\alpha}{1-\alpha}\big\rfloor-\big\lfloor(Z_{n-2}+n-1)\frac{\alpha}{1-\alpha}\big\rfloor$ has aspect of a mechanical word with slope $\frac{\alpha}{1-\alpha}$, but the coefficients $Z_{n-1}+n$ and $Z_{n-2}+n-1$ are not consecutive integers.
+We note that the gaps arrise in a natural way, because the aperiodic words $v_\alpha$ behave likely as Sturmian words. Actually, the expression $m_n(\alpha) =\big\lfloor(Z_{n-1}+n)\frac{\alpha}{1-\alpha}\big\rfloor-\big\lfloor(Z_{n-2}+n-1)\frac{\alpha}{1-\alpha}\big\rfloor$ has aspect of a mechanical word with slope $\frac{\alpha}{1-\alpha}$, but the coefficients $Z_{n-1}+n$ and $Z_{n-2}+n-1$ are not consecutive integers.
 
 **References**
 
@@ -1640,5 +1657,5 @@ Math. **188** (1993), 45-56.
 [8] K. G. Monks and J. Yazinski, *The autoconjugacy of the $3x+1$ function,* Discrete Mathematics **275** (2004), 219–236.  
 electronic: *https://monks.scranton.edu/files/pubs/AutoConjV13.pdf*
 
-[9] Josefina López and Peter Stoll, *The $3x+1$ conjugacy map over a Sturmian word*, Integers 9 (2009), A 13, 141–162.  
-electronic: https://www.integers-ejcnt.org/vol19.html.
+[9] Josefina López and Peter Stoll, *The $3x+1$ conjugacy map over a Sturmian word*, Integers **9** (2009), A 13, 141–162.  
+electronic: *https://www.integers-ejcnt.org/vol19.html*.

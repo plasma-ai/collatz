@@ -94,11 +94,11 @@ e.g.: $[31]_8 = [25]_{10}$.
 
 ## Continued fraction
 
-Notation: $\alpha = [d_0; d_1, d_2, \dots]$, if $\alpha = d_0 + \frac{1}{d_1 + \frac{1}{d_2 + \dots}}$.
+Notation: $\alpha = [d_0; d_1, d_2, \cdots]$, if $\alpha = d_0 + \frac{1}{d_1 + \frac{1}{d_2 + \cdots}}$.
 
 ## Continued fraction
 
-Notation: $\alpha = [d_0; d_1, d_2, \dots]$, if $\alpha = d_0 + \frac{1}{d_1 + \frac{1}{d_2 + \dots}}$.
+Notation: $\alpha = [d_0; d_1, d_2, \dots]$, if $\alpha = d_0 + \frac{1}{d_1 + \frac{1}{d_2 + \cdots}}$.
 
 ## Examples
 
@@ -110,22 +110,19 @@ Notation: $\alpha = [d_0; d_1, d_2, \dots]$, if $\alpha = d_0 + \frac{1}{d_1 + \
 
 ## Examples
 
-- The golden ratio $\varphi = [\bar{1}] = [1; 1, 1, \dots]$.
+- The golden ratio $\varphi = [\overline{1}] = [1; 1, 1, \dots]$.
 - $e = [2; 1, 2, 1, 1, 4, 1, 1, 6, \dots]$.
 
 ## Continued fraction
 
-Notation: $\alpha = [d_0; d_1, d_2, \ldots]$, if
-$$\alpha = d_0 + \frac{1}{d_1 + \frac{1}{d_2 + \cdots}}.$$
+Notation: $\alpha = [d_0; d_1, d_2, \ldots]$, if $\alpha = d_0 + \frac{1}{d_1 + \frac{1}{d_2 + \cdots}}$.
 
 ## Examples
 
 - The golden ratio $\varphi = [\overline{1}] = [1; 1, 1, \ldots]$.
 - $e = [2; 1, 2, 1, 1, 4, 1, 1, 6, \ldots]$.
 - The real number $\frac{63-\sqrt{10}}{107} = 0.55923\ldots = [0; 1, 1, 3, \overline{1, 2, 1}]$.
-
   Preperiod: $0, 1, 1, 3$.
-
   Period: $1, 2, 1$.
 
 # Convergents
@@ -178,7 +175,7 @@ $$
 
 ## Ostrowski numeration system
 
-Named after **Alexander Markowich Ostrowski** (1922).
+Named after Alexander Markowich Ostrowski (1922).
 
 Use continued fraction of an irrational $\alpha$ to represent integers.
 
@@ -199,13 +196,15 @@ $$(q_i)_{i \geq 0} = 1, 3, 4, 11, 15, 41, \dots$$
 - $[1000]_\alpha = 11$
 - $[110]_\alpha = 7$
 
+# PRELIMINARIES
+
 ## Examples
 
 $$\alpha = 1/\phi^2 = [0; 2, \overline{1}]$$
 
 $$(q_i)_{i \geq 0} = 1, 2, 3, 5, 8, \ldots$$
 
-$$\alpha = 2 - \sqrt{3} = [0; 3, \overline{1, 2}]$$
+$$\alpha = 2 - \sqrt{3} = [0; 3, \overline{1,2}]$$
 
 $$(q_i)_{i \geq 0} = 1, 3, 4, 11, 15, 41, \ldots$$
 
@@ -213,8 +212,6 @@ $$(q_i)_{i \geq 0} = 1, 3, 4, 11, 15, 41, \ldots$$
 - $[100]_\alpha = 3$
 - $[1000]_\alpha = 11 = [210]_\alpha ?$
 - $[110]_\alpha = 7 = [103]_\alpha ?$
-
-# PRELIMINARIES
 
 ## Examples
 
@@ -256,11 +253,11 @@ Figure 1: DFAO computing the Thue-Morse sequence $\mathbf{t}$.
 # DECIDABILITY
 
 - The logical theory $\operatorname{Th}(\mathbb{N}, +)$ is decidable.
-- Büchi showed that adding $V_k(n)=k^e$, where $e=\max\{i:k^i\mid n\}$ maintains decidability.
+- Büchi showed that adding $V_k(n) = k^e$, where $e = \max\{i : k^i \mid n\}$ maintains decidability.
 
 ## Theorem 1
 
-There exists an algorithm that, given a proposition $\mathcal{P}$ phrased using only $\forall,\exists,+,-$, comparisons, logical operations, and indexing into one or more automatic sequences, will decide the truth of $\mathcal{P}$.
+There exists an algorithm that, given a proposition $\mathcal{P}$ phrased using only $\forall, \exists, +, -, $ comparisons, logical operations, and indexing into one or more automatic sequences, will decide the truth of $\mathcal{P}$.
 
 # DECIDABILITY
 
@@ -269,10 +266,10 @@ There exists an algorithm that, given a proposition $\mathcal{P}$ phrased using 
 
 ## Theorem 1
 
-There exists an algorithm that, given a proposition $\mathcal{P}$ phrased using only $\forall, \exists, +, -, $ comparisons, logical operations, and indexing into one or more automatic sequences, will decide the truth of $\mathcal{P}$.
+There exists an algorithm that, given a proposition $\mathcal{P}$ phrased using only $\forall, \exists, +, -,$ comparisons, logical operations, and indexing into one or more automatic sequences, will decide the truth of $\mathcal{P}$.
 
 - Schaeffer and Shallit (2012) showed that this is possible for $k$-automatic sequences.
-- Hamoon Mousavi implemented the decision procedures in $\mathit{Walnut}$ (2016).
+- Hamoon Mousavi implemented the decision procedures in Walnut (2016).
 
 # EXAMPLE FOR THE STANDARD CASE
 
@@ -280,9 +277,31 @@ There exists an algorithm that, given a proposition $\mathcal{P}$ phrased using 
 
 We need an automation that reads in 3 inputs $x, y, z$ in parallel, and accepts if and only if $x + y = z$.
 
+# EXAMPLE FOR THE STANDARD CASE
+
 ## Goal
 
-We need an automaton that reads in 3 inputs $x, y, z$ in parallel, and accepts if and only if $x + y = z$.
+We need an automation that reads in 3 inputs $x, y, z$ in parallel, and accepts if and only if $x + y = z$.
+
+Define:
+
+$$X = X_{b-1} \cdots X_0,$$
+
+$$Y = Y_{b-1} \cdots Y_0,$$
+
+$$Z = Z_{b-1} \cdots Z_0,$$
+
+$$W_i = Z_i - (X_i + Y_i) \text{ for } 0 \leq i < b.$$
+
+Figure 2: Base-$k$ adder automaton.
+
+[[figure: two-state automaton with an initial arrow into state 0; state 0 has a loop labeled 0 and an arrow labeled 1 to state 1; state 1 has a loop labeled $-k+1$ and an arrow labeled $-k$ back to state 0]]
+
+# EXAMPLE FOR THE STANDARD CASE
+
+## Goal
+
+We need an automation that reads in 3 inputs $x, y, z$ in parallel, and accepts if and only if $x + y = z$.
 
 Define:
 
@@ -298,28 +317,8 @@ Figure 2: Base-$k$ adder automaton.
 
 [[figure: a two-state automaton with an initial arrow into state 0, a loop labeled 0 on state 0, an arrow labeled 1 from state 0 to state 1, a loop labeled $-k+1$ on state 1, and an arrow labeled $-k$ from state 1 to state 0]]
 
-# EXAMPLE FOR THE STANDARD CASE
-
-## Goal
-
-We need an automaton that reads in 3 inputs $x, y, z$ in parallel, and accepts if and only if $x + y = z$.
-
-Define:
-
-$$X = X_{b-1} \cdots X_0,$$
-
-$$Y = Y_{b-1} \cdots Y_0,$$
-
-$$Z = Z_{b-1} \cdots Z_0,$$
-
-$$W_i = Z_i - (X_i + Y_i) \text{ for } 0 \leq i < b.$$
-
 - Transition $r \rightarrow s$  
   is of the form $-rk + s$.
-
-Figure 2: Base-$k$ adder automaton.
-
-[[figure: A two-state automaton with an initial arrow to state $0$, a loop on state $0$ labeled $0$, an arrow from $0$ to $1$ labeled $1$, a loop on state $1$ labeled $-k+1$, and an arrow from $1$ to $0$ labeled $-k$.]]
 
 # EXAMPLE FOR THE STANDARD CASE
 
@@ -339,7 +338,7 @@ $$W_i = Z_i - (X_i + Y_i) \text{ for } 0 \leq i < b.$$
 
 Figure 2: Base-$k$ adder automaton.
 
-[[figure: A two-state automaton with an initial arrow into state 0; state 0 has a loop labeled 0 and an arrow to state 1 labeled 1; state 1 has a loop labeled $-k+1$ and an arrow back to state 0 labeled $-k$.]]
+[[figure: a two-state automaton with an initial arrow into state 0, a loop labeled 0 on state 0, an arrow labeled 1 from state 0 to state 1, a loop labeled $-k+1$ on state 1, and an arrow labeled $-k$ from state 1 to state 0]]
 
 - Transition $r \to s$  
   is of the form $-rk + s$.
@@ -348,25 +347,31 @@ Figure 2: Base-$k$ adder automaton.
 
 # EXAMPLE FOR THE STANDARD CASE
 
-- Define state $r$ such that reading $w_{i-1}\cdots w_0$ while in state $r$ leads to an accepting state iff $\sum_{0\le j<i} w_jk^j=-rk^i$.
+- Define state $r$ such that reading $w_{i-1}\cdots w_0$ while in state $r$ leads
+  to an accepting state iff $\sum_{0\leq j<i}w_jk^j=-rk^i$.
 
 EXAMPLE FOR THE STANDARD CASE
 
-- Define state $r$ such that reading $w_{i-1}\cdots w_0$ while in state $r$ leads to an accepting state iff $\sum_{0\leq j<i}w_jk^j=-rk^i$.
+- Define state $r$ such that reading $w_{i-1}\cdots w_0$ while in state $r$ leads to an accepting state iff $\sum_{0\le j<i}w_jk^j=-rk^i$.
 
 - Separate out the first transition:
 
 $$
-w_{i-1}k^{i-1}+\sum_{0\leq j<i-1}w_jk^j=-rk^i
+\begin{aligned}
+w_{i-1}k^{i-1}+\sum_{0\le j<i-1}w_jk^j&=-rk^i\\
+\Longrightarrow\quad \sum_{0\le j<i-1}w_jk^j&=(rk-s)k^{i-1}-rk^i\\
+&=-sk^{i-1}.
+\end{aligned}
 $$
 
-$$
-\Longrightarrow\quad \sum_{0\leq j<i-1}w_jk^j=(rk-s)k^{i-1}-rk^i
-$$
+# CORE FRAMEWORK
 
-$$
-=-sk^{i-1}.
-$$
+| Given: | Goal: recognize $(x,y,z)$ s.t. $x+y=z$. |
+|---|---|
+| $\alpha = [0; d_1, d_2, \ldots],$ | • $W = W_{k-1}\cdots W_0,$ |
+| $X = X_{k-1}\cdots X_0,$ | $W_i = Z_i - (X_i + Y_i)$ for $0 \leq i < k$. |
+| $Y = Y_{k-1}\cdots Y_0,$ and | • Automaton reads the pair $(d,W)$. |
+| $Z = Z_{k-1}\cdots Z_0$. | • States are labelled $(r,s)$. |
 
 # CORE FRAMEWORK
 
@@ -377,29 +382,25 @@ $$
 | $y = y_{k-1}\cdots y_0,$ and | • Automaton reads the pair $(d,W)$. |
 | $z = z_{k-1}\cdots z_0$. | • States are labelled $(r,s)$. |
 
-# CORE FRAMEWORK
-
-| Given: | Goal: recognize $(x,y,z)$ s.t. $x+y=z$. |
-|---|---|
-| $\alpha = [0; d_1, d_2, \ldots],$ | • $w = w_{k-1} \cdots w_0,$ |
-| $x = x_{k-1} \cdots x_0,$ | &nbsp;&nbsp;&nbsp;&nbsp;$w_i = z_i - (x_i + y_i)$ for $0 \leq i < k$. |
-| $y = y_{k-1} \cdots y_0,$ and | • Automaton reads the pair $(d,w)$. |
-| $z = z_{k-1} \cdots z_0.$ | • States are labelled $(r,s)$. |
-
-The adder automaton accepts the input $w_{i-1}w_{i-2} \cdots w_0$, starting from  
+The adder automaton accepts the input $W_{i-1}W_{i-2}\cdots W_0$, starting from  
 state $(r,s)$, if and only if
 
 $$
-\sum_{0 \leq j < i} q_j w_j = r q_{i-1} + s q_i.
+\sum_{0\leq j<i} q_jW_j = rq_{i-1}+sq_i.
 $$
+
+Core Framework
 
 | Given: | Goal: recognize $(x,y,z)$ s.t. $x+y=z$. |
 |---|---|
-| $\alpha = [0; d_1, d_2, \ldots]$,<br>$x = x_{k-1} \cdots x_0$,<br>$y = y_{k-1} \cdots y_0$, and<br>$z = z_{k-1} \cdots z_0$. | • $w = w_{k-1} \cdots w_0$,<br>• $w_i = z_i - (x_i + y_i)$ for $0 \leq i < k$.<br>• Automaton reads the pair $(d,w)$.<br>• States are labelled $(r,s)$. |
+| $\alpha = [0; d_1, d_2, \ldots],$<br>$x = x_{k-1} \cdots x_0,$<br>$y = y_{k-1} \cdots y_0,$ and<br>$z = z_{k-1} \cdots z_0.$ | • $W = W_{k-1} \cdots W_0,$<br>$W_i = z_i - (x_i + y_i)$ for $0 \leq i < k$.<br>• Automaton reads the pair $(d,W)$.<br>• States are labelled $(r,s)$. |
 
-The adder automaton accepts the input $w_{i-1}w_{i-2} \cdots w_0$, starting from state $(r,s)$, if and only if
+The adder automaton accepts the input $W_{i-1}W_{i-2} \cdots W_0$, starting from  
+state $(r,s)$, if and only if
 
-$$\sum_{0 \leq j < i} q_j w_j = r q_{i-1} + s q_i.$$
+$$
+\sum_{0 \leq j < i} q_j W_j = r q_{i-1} + s q_i.
+$$
 
 Naturally, the initial state must be $(0,0)$ to accept a valid addition.
 
@@ -413,7 +414,7 @@ If the automaton is to process an input of length $i$: $w_{i-1} \cdots w_0$, sta
 
 ## Main Theorem
 
-If the automaton is to process an input of length $i$: $w_{i-1} \cdots w_0$, starting in the state $(r,s)$, then meaningful transitions from $(r,s)$ are of the form $w_{i-1}=r+sd_i-t$, and the destination state is $(s,t)$. Here, $r,s,t\in\{-1,0,1\}$.
+If the automaton is to process an input of length $i$: $w_{i-1}\cdots w_0$, starting in the state $(r,s)$, then meaningful transitions from $(r,s)$ are of the form $w_{i-1}=r+sd_i-t$, and the destination state is $(s,t)$. Here, $r,s,t\in\{-1,0,1\}$.
 
 Proof sketch:
 
@@ -429,28 +430,30 @@ $$
 -2q_{i-1} + 2 \leq \sum_{0 \leq j < i-1} q_j w_j \leq q_{i-1} - 1.
 $$
 
-PROOF: MAIN RESULT
+# PROOF: MAIN RESULT
 
 After reading $w_{i-1}$, the sum of the remaining input is bounded:
 
 $$
--2q_{i-1}+2 \leq \sum_{0\leq j<i-1} q_jw_j \leq q_{i-1}-1.
+-2q_{i-1} + 2 \leq \sum_{0\leq j<i-1} q_jw_j \leq q_{i-1} - 1.
 $$
 
 - Upper bound:
-  - $x_j,y_j=0$ for $j<i-1$,
-  - $[z_{i-2}\cdots z_0]_\alpha=q_{i-1}-1$.
+  - $x_j,y_j = 0$ for $j < i - 1$,
+  - $[z_{i-2}\cdots z_0]_\alpha = q_{i-1} - 1$.
 - Lower bound:
-  - $z_j=0$ for $j<i-1$,
-  - $[x_{i-2}\cdots x_0]_\alpha=[y_{i-2}\cdots y_0]_\alpha=q_{i-1}-1$.
+  - $z_j = 0$ for $j < i - 1$,
+  - $[x_{i-2}\cdots x_0]_\alpha = [y_{i-2}\cdots y_0]_\alpha = q_{i-1} - 1$.
 
-PROOF: MAIN RESULT
+# PROOF: MAIN RESULT
 
 Separate out the immediate next transition:
 
-$$-2q_{i-1} + 2 \leq (rq_{i-1} + sq_i) - w_{i-1}q_{i-1} \leq q_{i-1} - 1.$$
+$$
+-2q_{i-1} + 2 \leq (rq_{i-1} + sq_i) - w_{i-1}q_{i-1} \leq q_{i-1} - 1.
+$$
 
-PROOF: MAIN RESULT
+# PROOF: MAIN RESULT
 
 Separate out the immediate next transition:
 
@@ -468,7 +471,7 @@ w_{i-1}q_{i-1} &\leq rq_{i-1} + sq_i + 2q_{i-1} - 2 \\
 \end{aligned}
 $$
 
-PROOF: MAIN RESULT
+# PROOF: MAIN RESULT
 
 Separate out the immediate next transition:
 
@@ -489,9 +492,9 @@ $$
 We analyze this in two cases:
 
 - $s = 1$, and
-- $s \in \{-1, 0\}$.
+- $s \in \{-1,0\}$.
 
-# Proof: Main Result
+# PROOF: MAIN RESULT
 
 - For $s = 1$, we have
 
@@ -504,59 +507,48 @@ $$
 - For $s = 1$, we have
 
 $$
-w_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.
+W_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.
 $$
 
 Since $w_{i-1} = z_{i-1} - (x_{i-1} + y_{i-1})$, we have that $w_{i-1} \leq d_i$.
 
+# PROOF: MAIN RESULT
+
 - For $s = 1$, we have
 
 $$
-w_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.
+W_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.
 $$
 
 Since $w_{i-1} = z_{i-1} - (x_{i-1} + y_{i-1})$, we have that $w_{i-1} \leq d_i$.
 Hence, for $r \in \{-1, 0, 1\}$, we have
 
 $$
-w_{i-1} \leq r + d_i + 1.
+W_{i-1} \leq r + d_i + 1.
 $$
 
-PROOF: MAIN RESULT
+# PROOF: MAIN RESULT
 
-- For $s=1$, we have
-
-$$
-W_{i-1}q_{i-1} \leq (r+d_i+2)q_{i-1}+q_{i-2}-2.
-$$
-
-Since $w_{i-1}=z_{i-1}-(x_{i-1}+y_{i-1})$, we have that $w_{i-1}\leq d_i$.
-Hence, for $r\in\{-1,0,1\}$, we have
+- For $s = 1$, we have
 
 $$
-W_{i-1}\leq r+d_i+1.
+W_{i-1}q_{i-1} \leq (r + d_i + 2)q_{i-1} + q_{i-2} - 2.
 $$
 
-- For $s\in\{-1,0\}$, we have
+Since $w_{i-1} = z_{i-1} - (x_{i-1} + y_{i-1})$, we have that $w_{i-1} \leq d_i$.
+Hence, for $r \in \{-1, 0, 1\}$, we have
 
 $$
-\begin{aligned}
-W_{i-1}q_{i-1} &\leq (r+sd_i+2)q_{i-1}+s q_{i-2}-2 \\
-&< (r+sd_i+2)q_{i-1} \\
-&\Longrightarrow W_{i-1}\leq r+sd_i+1.
-\end{aligned}
+W_{i-1} \leq r + d_i + 1.
 $$
 
-PROOF: MAIN RESULT
-
-For the lower bound:
+- For $s \in \{-1, 0\}$, we have
 
 $$
 \begin{aligned}
-w_{i-1}q_{i-1} &\ge rq_{i-1} + sq_i - q_{i-1} + 1 \\
-&\ge rq_{i-1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1 \\
-&\ge (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1 \\
-\Longrightarrow\quad w_{i-1} &\ge r + sd_i - 1.
+W_{i-1}q_{i-1} &\leq (r + s d_i + 2)q_{i-1} + s q_{i-2} - 2 \\
+&< (r + s d_i + 2)q_{i-1} \\
+\Longrightarrow\quad W_{i-1} &\leq r + s d_i + 1.
 \end{aligned}
 $$
 
@@ -564,50 +556,52 @@ For the lower bound:
 
 $$
 \begin{aligned}
-w_{i-1}q_{i-1} &\ge rq_{i-1} + sq_i - q_{i-1} + 1 \\
-&\ge rq_{i-1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1 \\
-&\ge (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1 \\
-\Longrightarrow\quad w_{i-1} &\ge r + sd_i - 1.
-\end{aligned}
-$$
-
-Therefore, we have the following bounds on $w_{i-1}$.
-
-$$
-r + sd_i - 1 \leq w_{i-1} \leq r + sd_i + 1.
-$$
-
-For the lower bound:
-
-$$
-\begin{aligned}
-w_{i-1}q_{i-1} &\ge rq_{i-1} + sq_i - q_{i-1} + 1\\
+W_{i-1}q_{i-1} &\ge rq_{i-1} + sq_i - q_{i-1} + 1\\
 &\ge rq_{i-1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1\\
 &\ge (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1\\
-\Longrightarrow\quad w_{i-1} &\ge r + sd_i - 1.
+\Longrightarrow\quad W_{i-1} &\ge r + sd_i - 1.
 \end{aligned}
 $$
 
-Therefore, we have the following bounds on $w_{i-1}$.
+# PROOF: MAIN RESULT
+
+For the lower bound:
 
 $$
-r + sd_i - 1 \leq w_{i-1} \leq r + sd_i + 1.
+\begin{aligned}
+W_{i-1}q_{i-1} &\geq rq_{i-1} + sq_i - q_{i-1} + 1 \\
+&\geq rq_{i-1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1 \\
+&\geq (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1 \\
+\Longrightarrow\quad W_{i-1} &\geq r + sd_i - 1.
+\end{aligned}
+$$
+
+Therefore, we have the following bounds on $W_{i-1}$.
+
+$$
+r + sd_i - 1 \leq W_{i-1} \leq r + sd_i + 1.
+$$
+
+For the lower bound:
+
+$$
+\begin{aligned}
+W_{i-1}q_{i-1} &\ge rq_{i-1} + sq_i - q_{i-1} + 1 \\
+&\ge rq_{i-1} + sd_iq_{i-1} + sq_{i-2} - q_{i-1} + 1 \\
+&\ge (r + sd_i - 1)q_{i-1} + sq_{i-2} + 1 \\
+\Longrightarrow\quad W_{i-1} &\ge r + sd_i - 1.
+\end{aligned}
+$$
+
+Therefore, we have the following bounds on $W_{i-1}$.
+
+$$
+r + sd_i - 1 \leq W_{i-1} \leq r + sd_i + 1.
 $$
 
 Hence, all **transitions** are of the form $r + sd_i - t$ for $t \in \{-1, 0, 1\}$.
 
 # PROOF: MAIN RESULT
-
-Consider transition $r + sd_i - t$ from state $(r,s)$. Separate out the immediate next transition, we have that
-
-$$
-\begin{aligned}
-\sum_{0 \leq j < i-1} q_j w_j + w_{i-1}q_{i-1} &= rq_{i-1} + sq_i \\
-\sum_{0 \leq j < i-1} q_j w_j &= rq_{i-1} + sq_i - (r + sd_i - t)q_{i-1} \\
-&= s(d_iq_{i-1} + q_{i-2}) - (sd_i - t)q_{i-1} \\
-&= sq_{i-2} + tq_{i-1}.
-\end{aligned}
-$$
 
 Consider transition $r + sd_i - t$ from state $(r,s)$. Separate out the immediate next transition, we have that
 
@@ -620,18 +614,34 @@ $$
 \end{aligned}
 $$
 
+Consider transition $r + sd_i - t$ from state $(r,s)$. Separate out the immediate next transition, we have that
+
+$$
+\begin{aligned}
+\sum_{0 \leq j < i-1} q_jw_j + w_{i-1}q_{i-1} &= rq_{i-1} + sq_i \\
+\sum_{0 \leq j < i-1} q_jw_j &= rq_{i-1} + sq_i - (r + sd_i - t)q_{i-1} \\
+&= s(d_iq_{i-1} + q_{i-2}) - (sd_i - t)q_{i-1} \\
+&= sq_{i-2} + tq_{i-1}.
+\end{aligned}
+$$
+
 This gives us the transition function,
 
 $$
-\delta((r,s),r+sd_i-t)=(s,t),\text{ for all }r,s,t\in\{-1,0,1\}.
+\delta((r,s),r + sd_i - t) = (s,t), \text{ for all } r,s,t \in \{-1,0,1\}.
 $$
+
+# WALNUT IMPLEMENTATION
 
 We implement the adder for the case where $\alpha$ is a quadratic irrational.
 
-We implement the adder for the case where $\alpha$ is a quadratic
-irrational.
+# WALNUT IMPLEMENTATION
+
+We implement the adder for the case where $\alpha$ is a quadratic irrational.
 
 Why not for all $\alpha$?
+
+# WALNUT IMPLEMENTATION
 
 We implement the adder for the case where $\alpha$ is a quadratic irrational.
 
@@ -651,7 +661,8 @@ Why not for all $\alpha$?
 
 # WALNUT IMPLEMENTATION
 
-We implement the adder for the case where $\alpha$ is a quadratic irrational.
+We implement the adder for the case where $\alpha$ is a quadratic  
+irrational.
 
 Why not for all $\alpha$?
 
@@ -679,15 +690,17 @@ We apply the developed procedures to several problems in combinatorics on words.
 
 ## Balanced word
 
-A word $w$ over $\Sigma$ is **balanced** if, for all equal-length pair of factors $u, v$ of $w$, we have $||u|_a - |v|_a| \leq 1$ for all letters $a$.
+A word $w$ over $\Sigma$ is **balanced** if, for all equal-length pair of factors $u,v$ of $w$, we have $||u|_a-|v|_a|\leq 1$ for all letters $a$.
 
 ## Balanced word
 
-A word $w$ over $\Sigma$ is **balanced** if, for all equal-length pair of factors $u,v$ of $w$, we have $||u|_a-|v|_a|\leq 1$ for all letters $a$.
+A word $w$ over $\Sigma$ is **balanced** if, for all equal-length pair of factors $u, v$ of $w$, we have $||u|_a - |v|_a| \leq 1$ for all letters $a$.
 
 ## Period
 
-The word $w=\mathbf{alfalfa}$ has three periods: 3, 6, and 7. The corresponding exponents are $7/3$, $7/6$, and 1.
+The word $w = \mathbf{alfalfa}$ has three periods: 3, 6, and 7. The corresponding exponents are $7/3$, $7/6$, and 1.
+
+# BALANCED WORDS
 
 ## Balanced word
 
@@ -705,9 +718,13 @@ The **critical exponent** of an **infinite** word $w$, denoted $E(w)$, is the **
 
 A **Sturmian word**, denoted by $\mathbf{c}_\alpha$ is produced as the limit of the sequence of *standard words* $s_n$ defined as follows:
 
-$$s_0 = 0, \quad s_1 = 0^{d_1-1}1, \quad s_n = s_{n-1}^{d_n} s_{n-2} \text{ for } n \geq 2,$$
+$$
+s_0 = 0,\quad s_1 = 0^{d_1-1}1,\quad s_n = s_{n-1}^{d_n}s_{n-2}\text{ for } n \geq 2,
+$$
 
-where $[d_0, d_1, d_2, \dots]$ is the continued fraction expansion of $\alpha$.
+where $[d_0,d_1,d_2,\dots]$ is the continued fraction expansion of $\alpha$.
+
+# BALANCED WORDS
 
 ## Sturmian words
 
@@ -735,14 +752,14 @@ Rampersad et al. (2018).
 | 4 | $1/\varphi^2$ | $[0; 2, \overline{1}]$ |
 | 5 | $\sqrt{2} - 1$ | $[0; \overline{2}]$ |
 | 6 | $(78 - 2\sqrt{6})/101$ | $[0; 1, 2, 1, 1, \overline{1, 1, 1, 2}]$ |
-| 7 | $(63 - \sqrt{10})/107$ | $[0; 1, 1, 3, \overline{1, 2, \overline{1}}]$ |
+| 7 | $(63 - \sqrt{10})/107$ | $[0; 1, 1, 3, \overline{1, 2, 1}]$ |
 | 8 | $(23 + \sqrt{2})/31$ | $[0; 1, 3, 1, \overline{2}]$ |
 | 9 | $(23 - \sqrt{2})/31$ | $[0; 1, 2, 3, \overline{2}]$ |
 | 10 | $(109 + \sqrt{13})/138$ | $[0; 1, 4, 2, \overline{3}]$ |
 
 # BALANCED WORDS
 
-| $k$ | $\alpha$ | c.f. |
+| $k$ | $\alpha$ | C.f. |
 |---|---|---|
 | 3 | $\sqrt{2} - 1$ | $[0; \overline{2}]$ |
 | 4 | $1/\varphi^2$ | $[0; 2, \overline{1}]$ |
@@ -758,6 +775,8 @@ Rampersad et al. (2018).
 $$E(\mathbf{x}_k) = \frac{k-2}{k-3}, \text{ for } k \geq 5.$$
 
 We resolve the conjecture for $k \leq 8$.
+
+# BALANCED WORDS
 
 The words $x_k$ are Ostrowski-automatic. To determine the critical exponent:
 
@@ -777,19 +796,24 @@ The DFAO are small in size if we do everything in LSD-first notation.
 
 We create the numeration system and assert two first-order statements. Example for $x_6$:
 
+# COMMANDS
+
 We create the numeration system and assert two first-order statements. Example for $x_6$:
 
-1. `ost ns6 [0 1 2 1 1] [1 1 1 2];`
+1. `ost ns6 [0 1 2 1 1] [1 1 1 2]`;
 
-We create the numeration system and assert two first-order  
-statements. Example for $x_6$:
+# COMMANDS
+
+We create the numeration system and assert two first-order statements. Example for $x_6$:
 
 1. `ost ns6 [0 1 2 1 1] [1 1 1 2];`
 2. There exists a factor that has exponent $4/3$.
 
-    eval CritExp "?lsd_ns6 Ei,p
-        (i>=1) & (p>=1) & (Aj (3*j<p) =>
-        X6[i+j] = X6[i+j+p])";
+    `eval CritExp "?lsd_ns6 Ei,p`  
+    `(i>=1) & (p>=1) & (Aj (3*j<p) =>`  
+    `X6[i+j] = X6[i+j+p])";`
+
+# COMMANDS
 
 We create the numeration system and assert two first-order  
 statements. Example for $x_6$:
@@ -819,7 +843,7 @@ Both predicates produce the **true** automaton for all $5 \leq k \leq 8$, provin
 | 9 | 780 | — | — |
 | 10 | 1458 | — | — |
 
-Table 1: Computational statistics.
+**Table 1:** Computational statistics.
 
 Factors achieving the critical exponent.
 
@@ -834,8 +858,6 @@ Factors achieving the critical exponent.
 - A finite word $w$ is palindrome-rich, or simply *rich* if it contains $|w|$ nonempty distinct palindromic factors.
 - An infinite word is *rich* if all of its factors are rich.
 
-# REPETITIONS IN INFINITE RICH WORDS
-
 ## Rich words
 
 - A finite word $w$ is palindrome-rich, or simply *rich* if it contains $|w|$ nonempty distinct palindromic factors.
@@ -851,7 +873,7 @@ Factors achieving the critical exponent.
 ## Rich words
 
 - A finite word $w$ is palindrome-rich, or simply *rich* if it contains $|w|$ nonempty distinct palindromic factors.
-- An infinite word is **rich** if all of its factors are rich.
+- An infinite word is *rich* if all of its factors are *rich*.
 
 ## Examples
 
@@ -861,6 +883,8 @@ Factors achieving the critical exponent.
 ## Problem
 
 What is the repetition threshold for infinite rich words over a $k$-letter alphabet?
+
+# RICH WORDS
 
 ## Known results
 
@@ -887,10 +911,15 @@ What is the repetition threshold for infinite rich words over a $k$-letter alpha
 
 ## Morphisms
 
-| $\phi:$ | $0 \mapsto 01$ | $\tau:$ | $0 \mapsto 0$ |
-|---|---|---|---|
-|  | $1 \mapsto 02$ |  | $1 \mapsto 01$ |
-|  | $2 \mapsto 022$ |  | $2 \mapsto 011$ |
+$$
+\begin{array}{rcl@{\qquad\qquad}rcl}
+\phi: & 0 & \mapsto 01 & \tau: & 0 & \mapsto 0 \\
+      & 1 & \mapsto 02 &       & 1 & \mapsto 01 \\
+      & 2 & \mapsto 022 &      & 2 & \mapsto 011
+\end{array}
+$$
+
+# CONSTRUCTING THE WORD
 
 ## Morphisms
 
@@ -901,29 +930,20 @@ What is the repetition threshold for infinite rich words over a $k$-letter alpha
 
 ## Theorem
 
-The infinite word $r=\tau(\phi^\omega(0))=00100110010\cdots$ is rich, and has the critical exponent $2+\frac{\sqrt{2}}{2}$.
+The infinite word $r = \tau(\phi^\omega(0)) = 00100110010\cdots$ is rich, and has the critical exponent $2 + \frac{\sqrt{2}}{2}$.
+
+# CONSTRUCTING THE WORD
 
 ## Morphisms
 
-$\phi:$
-
-$0 \mapsto 01$
-
-$1 \mapsto 02$
-
-$2 \mapsto 022$
-
-$\tau:$
-
-$0 \mapsto 0$
-
-$1 \mapsto 01$
-
-$2 \mapsto 011$
+| $\phi:$ | $0 \mapsto 01$ | $\tau:$ | $0 \mapsto 0$ |
+|---|---|---|---|
+|  | $1 \mapsto 02$ |  | $1 \mapsto 01$ |
+|  | $2 \mapsto 022$ |  | $2 \mapsto 011$ |
 
 ## Theorem
 
-The infinite word $r = \tau(\phi^\omega(0)) = 00100110010\dots$ is rich, and has the critical exponent $2 + \frac{\sqrt{2}}{2}$.
+The infinite word $r = \tau(\phi^\omega(0)) = 00100110010\cdots$ is rich, and has the critical exponent $2 + \frac{\sqrt{2}}{2}$.
 
 **Remark:** Currie et al. have proved that our word achieves the repetition threshold.
 
@@ -937,6 +957,18 @@ $$
 L_0 = 1,\quad L_1 = 3,\quad \text{and}\quad L_i = 2L_{i-1} + L_{i-2}\text{ for all }i \geq 2.
 $$
 
+# CONSTRUCTING THE AUTOMATION
+
+## Observation
+
+The lengths $L_i = |\tau(\phi^i(0))|$ follow the recurrence relation:
+
+$$
+L_0 = 1,\quad L_1 = 3,\quad \text{and}\quad L_i = 2L_{i-1} + L_{i-2}\text{ for all }i \geq 2.
+$$
+
+The word $\mathbf{r}$ might be Pell-automatic.
+
 # CONSTRUCTING THE AUTOMATON
 
 ## Observation
@@ -944,17 +976,7 @@ $$
 The lengths $L_i = |\tau(\phi^i(0))|$ follow the recurrence relation:
 
 $$
-L_0 = 1,\quad L_1 = 3,\quad \text{and}\quad L_i = 2L_{i-1} + L_{i-2}\quad \text{for all } i \geq 2.
-$$
-
-The word $\mathbf{r}$ might be Pell-automatic.
-
-## Observation
-
-The lengths $L_i = |\tau(\phi^i(0))|$ follow the recurrence relation:
-
-$$
-L_0 = 1, L_1 = 3, \text{ and } L_i = 2L_{i-1} + L_{i-2} \text{ for all } i \geq 2.
+L_0 = 1, L_1 = 3, \text{and } L_i = 2L_{i-1} + L_{i-2} \text{ for all } i \geq 2.
 $$
 
 The word **r** might be **Pell-automatic**.
@@ -1002,6 +1024,8 @@ The word $\mathbf{R}[i..i + m - 1]$ occurs in the word $\mathbf{R}[j..j + n - 1]
 
 $$(m \leq n) \wedge (\exists k\ (k + m \leq n) \wedge \text{FactorEq}(i,j + k,m))$$
 
+# FUNDAMENTAL PREDICATES
+
 Length-$n$ factors of $R$ starting at indices $i$ and $j$ are equal.
 
 **FactorEq**($i,j,n$) 67 states
@@ -1042,31 +1066,31 @@ Figure 5: Constructing the predicate $RichFactor(i,n)$.
 
 $RichFactor(i,n)$:
 
-Figure 5: Constructing the predicate $\mathrm{RichFactor}(i,n)$.
+Figure 5: Constructing the predicate $\texttt{RichFactor}(i,n)$.
 
-[[figure: A horizontal rectangular array with white segments at both ends and an orange-highlighted interval divided into cells, with arrows labeled $i$, $j$, $i+m-1$, and $i+n-1$.]]
-
-$$
-\mathrm{RichFactor}(i,n):\ \forall m,\ (1 \leq m < n) \implies (\exists j,\ (i \leq j < i + m) \wedge
-$$
-
-Figure 5: Constructing the predicate $RichFactor(i,n)$.
-
-[[figure: A horizontal array diagram with labels $i$, $j$, $i+m-1$, and $i+n-1$, and a highlighted segment labeled $R[j..i+m-1]$.]]
+[[figure: A horizontal rectangular array with white segments at both ends and an orange-highlighted block divided into cells, with upward arrows labeled $i$, $j$, $i+m-1$, and $i+n-1$.]]
 
 $$
-RichFactor(i,n): \forall m, (1 \leq m < n) \Longrightarrow (\exists j, (i \leq j < i + m) \land
-Palindrome(j, i + m - j)
+\texttt{RichFactor}(i,n):\ \forall m,\ (1 \leq m < n) \Longrightarrow (\exists j,\ (i \leq j < i + m) \wedge
 $$
 
 Figure 5: Constructing the predicate $\texttt{RichFactor}(i,n)$.
 
-[[figure: A horizontal array with an orange interval from $i$ through $i+n-1$, marked at $i$, $j$, $i+m-1$, and $i+n-1$; below it are a green segment labeled $R[j..i+m-1]$ and a blue segment labeled $R[i..i+m-2]$.]]
+[[figure: A horizontal segmented array with white sections at both ends and an orange interval from $i$ through $i+n-1$, with arrows labeling $i$, $j$, $i+m-1$, and $i+n-1$; a green segment beneath is labeled $R[j..i+m-1]$.]]
+
+$$
+\texttt{RichFactor}(i,n):\ \forall m,\ (1 \le m < n) \Longrightarrow (\exists j,\ (i \le j < i + m) \land\\
+\texttt{Palindrome}(j, i + m - j)
+$$
+
+Figure 5: Constructing the predicate $\texttt{RichFactor}(i,n)$.
+
+[[figure: A horizontal segmented array with an orange interval from $i$ through $i+n-1$, arrows labeled $i$, $j$, $i+m-1$, and $i+n-1$, and green and blue bars below labeled $R[j..i+m-1]$ and $R[i..i+m-2]$, respectively.]]
 
 $$
 \begin{gathered}
-\texttt{RichFactor}(i,n):\ \forall m,\ (1 \leq m < n) \implies (\exists j,\ (i \leq j < i+m)\wedge\\
-\texttt{Palindrome}(j,i+m-j)\wedge\neg\texttt{Occurs}(j,i,i+m-j,m-1))
+\texttt{RichFactor}(i,n):\ \forall m,\ (1 \leq m < n)\ \Longrightarrow\ (\exists j,\ (i \leq j < i + m) \wedge\\
+\texttt{Palindrome}(j,i + m - j) \wedge \neg\texttt{Occurs}(j,i,i + m - j,m - 1))
 \end{gathered}
 $$
 
@@ -1082,6 +1106,8 @@ $$
 
 - In `Walnut`, this predicate evaluates to true.
 - `Conclusion` – The infinite word $r$ is rich.
+
+# CRITICAL EXPONENT
 
 ## Problem
 
@@ -1124,20 +1150,22 @@ Figure 6: Automaton for the predicate **HighPowerPeriods**.
 
 CRITICAL EXPONENT
 
-Compute pairs $(n,p)$ such that $r$ has a factor of length $n+p$ with period $p$, which cannot be extended with the same period.
+Compute pairs $(n,p)$ such that $r$ has a factor of length $n+p$ with  
+period $p$, which cannot be extended with the same period.
 
 **MaximalReps**$(n,p)$ 17 states
 
-$$\exists i(\forall j\ (j<n)\Longrightarrow R[i+j]=R[i+j+p])\wedge(R[i+n]\ne R[i+n+p]).$$
+$$
+\exists i(\forall j\ (j < n) \Longrightarrow R[i + j] = R[i + j + p]) \wedge (R[i + n] \ne R[i + n + p]).
+$$
 
 Compute pairs $(n,p)$ such that $r$ has a factor of length $n+p$ with  
 period $p$, which cannot be extended with the same period.
 
-**MaximalReps**$(n,p)$  
-17 states
+**MaximalReps**$(n,p)$ 17 states
 
 $$
-\exists i(\forall j (j < n) \implies R[i + j] = R[i + j + p]) \wedge (R[i + n] \neq R[i + n + p]).
+\exists i(\forall j\ (j < n) \Longrightarrow R[i + j] = R[i + j + p]) \wedge (R[i + n] \ne R[i + n + p]).
 $$
 
 Compute pairs $(n,p)$ where $p$ satisfies **HighPowerPeriods** and  
@@ -1146,24 +1174,27 @@ $n+p$ is the longest length of any factor with period $p$.
 **HighestPowers**$(n,p)$
 
 $$
-\texttt{HighPowerPeriods}(p)\wedge
-\texttt{MaximalReps}(n,p)\wedge
-(\forall m\ \texttt{MaximalReps}(m,p)\implies m\le n).
+\begin{aligned}
+\mathtt{HighPowerPeriods}(p)\wedge\\
+\mathtt{MaximalReps}(n,p)\wedge\\
+(\forall m\ \mathtt{MaximalReps}(m,p)\Longrightarrow m \le n).
+\end{aligned}
 $$
 
 Figure 7: Automaton for the predicate `HighestPowers`.
 
-[[figure: Finite automaton with states 0–5. An initial arrow enters state 0; state 0 has a loop labeled (0,0). The transitions are 0→1 labeled (2,1), 1→2 labeled (0,1), 2→3 labeled (1,0), 2→4 labeled (2,0), 4→5 labeled (0,0), 5→4 labeled (2,0), and 5→3 labeled (1,0). States 3 and 5 are double-circled.]]
+[[figure: Finite automaton with states 0–5; initial arrow to 0; transitions 0→0 labeled (0,0), 0→1 labeled (2,1), 1→2 labeled (0,1), 2→3 labeled (1,0), 2→4 labeled (2,0), 4→5 labeled (0,0), 5→4 labeled (2,0), and 5→3 labeled (1,0). States 3 and 5 are double-circled.]]
 
-Figure 7: Automaton for the predicate HighestPowers.
+Figure 7: Automaton for the predicate `HighestPowers`.
 
-[[figure: finite-state automaton with initial state 0, accepting states 3 and 5, and transitions labeled $(0,0)$ from 0 to 0, $(2,1)$ from 0 to 1, $(0,1)$ from 1 to 2, $(1,0)$ from 2 to 3, $(2,0)$ from 2 to 4, $(0,0)$ from 4 to 5, $(2,0)$ from 5 to 4, and $(1,0)$ from 5 to 3]]
+[[figure: Finite automaton with states 0–5. An initial arrow enters state 0; state 0 has a loop labeled $(0,0)$. The transitions are 0→1 labeled $(2,1)$, 1→2 labeled $(0,1)$, 2→3 labeled $(1,0)$, 2→4 labeled $(2,0)$, 4→5 labeled $(0,0)$, 5→4 labeled $(2,0)$, and 5→3 labeled $(1,0)$. States 3 and 5 are double-circled.]]
 
 This automaton accepts pairs $(n, p)$ of the following formats:
 
-1. $\binom{0}{0}^* \binom{2}{1} \binom{0}{1} \binom{2}{0} \binom{0}{0} \left\{\binom{2}{0} \binom{0}{0}\right\}^*$,
+1. $\binom{0}{0}^* \binom{2}{1} \binom{0}{1} \binom{2}{0} \binom{0}{0} \left\{ \binom{2}{0} \binom{0}{0} \right\}^*$,
+2. $\binom{0}{0}^* \binom{2}{1} \binom{0}{1} \binom{2}{0} \binom{0}{0} \left\{ \binom{2}{0} \binom{0}{0} \right\}^* \binom{1}{0}$.
 
-2. $\binom{0}{0}^* \binom{2}{1} \binom{0}{1} \binom{2}{0} \binom{0}{0} \left\{\binom{2}{0} \binom{0}{0}\right\}^* \binom{1}{0}$.
+CRITICAL EXPONENT
 
 - Case 1: $\binom{0}{0}^*\binom{2}{1}\binom{0}{1}\binom{2}{0}\binom{0}{0}\left\{\binom{2}{0}\binom{0}{0}\right\}^*$, corresponds to:
 
@@ -1179,13 +1210,12 @@ $$
 
 Substituting $m = 2k - 1$ in case 1, and $m = 2k$ in case 2, we notice that the expressions for the exponent coincide:
 
-Substituting $m = 2k - 1$ in case 1, and $m = 2k$ in case 2, we notice that the expressions for the exponent coincide:
+Substituting $m = 2k - 1$ in case 1, and $m = 2k$ in case 2, we notice  
+that the expressions for the exponent coincide:
 
 $$
-\begin{aligned}
-e &= \frac{P_{m+2} + P_{m+1} + P_m - 1}{P_{m+1} + P_m} \\
-&= 2 + \frac{P_{m+1} - 1}{P_{m+1} + P_m}.
-\end{aligned}
+e = \frac{P_{m+2} + P_{m+1} + P_m - 1}{P_{m+1} + P_m}
+= 2 + \frac{P_{m+1} - 1}{P_{m+1} + P_m}.
 $$
 
 Substituting $m = 2k - 1$ in case 1, and $m = 2k$ in case 2, we notice that the expressions for the exponent coincide:
@@ -1203,9 +1233,13 @@ $$
 E(r) = 2 + \frac{\sqrt{2}}{2}.
 $$
 
+# Antisquare avoidance
+
 ## Definition
 
 **Antisquare:** a finite word $xx'$ where $x'$ is the binary complement of $x$.
+
+# Antisquare avoidance
 
 ## Definition
 
@@ -1235,23 +1269,28 @@ $$
 \end{array}
 $$
 
+# CONSTRUCTION
+
 ## Morphisms
 
-$\varphi:$ $0 \mapsto 001$  
-$1 \mapsto 01,$
-
-$\tau:$ $0 \mapsto 0001$  
-$1 \mapsto 01.$
+$$
+\begin{array}{rcl@{\qquad}rcl}
+\varphi: & 0 & \mapsto 001 & \tau: & 0 & \mapsto 0001\\
+          & 1 & \mapsto 01, &       & 1 & \mapsto 01.
+\end{array}
+$$
 
 ## Claim
 
 The infinite word $\mathbf{w} = \tau(\varphi^\omega(0))$ does not have antisquares other than $01$ and $10$, and has a small critical exponent.
 
+CONSTRUCTION
+
 Fibonacci automaton producing the word.
 
 Figure 8: DFAO computing the infinite word $\mathbf{w}$ avoiding antisquares.
 
-[[figure: DFAO state diagram for the Fibonacci automaton computing the infinite word.]]
+[[figure: DFAO state diagram with states labeled $0/0$, $1/0$, $2/0$, $4/0$, $9/0$, $a/1$, $5/0$, $3/1$, $8/0$, $7/1$, and $6/0$, connected by directed transitions labeled $0$ and $1$.]]
 
 # ABSENCE OF ANTISQUARES
 
@@ -1261,34 +1300,34 @@ The word **w** does not contain antisquares other than 01 and 10.
 
 $$(p \mathrel{\geq} 1) \land (\forall (j < p)\ W[i+j] \ne W[i+j+p]).$$
 
+# ABSENCE OF ANTISQUARES
+
+The word **w** does not contain antisquares other than 01 and 10.
+
+**AntisqLengths**($p$)
+
+$$(p \mathrel{\geq} 1) \land (\forall (j < p)\ W[i+j] \ne W[i+j+p]).$$
+
+- **AntisqLengths** accepts only 1 as the input
+
+# ABSENCE OF ANTISQUARES
+
 The word $\mathbf{w}$ does not contain antisquares other than 01 and 10.
 
 **AntisqLengths**($p$)
 
-$$
-(p \geq 1) \wedge (\forall (j < p)\ W[i + j] \ne W[i + j + p]).
-$$
+$$(p \geq 1) \land (\forall (j < p)\ W[i + j] \ne W[i + j + p]).$$
 
-- **AntisqLengths** accepts only 1 as the input
-
-The word $w$ does not contain antisquares other than 01 and 10.
-
-**AntisqLengths($p$)**
-
-$$
-(p >= 1) \land (\forall (j < p)\ W[i+j] \ne W[i+j+p]).
-$$
-
-- AntisqLengths accepts only 1 as the input  
+- **AntisqLengths** accepts only 1 as the input  
   $\Rightarrow$ only antisquares: 01 and 10.
 
-The word $w$ does not contain antisquares other than 01 and 10.
+# ABSENCE OF ANTISQUARES
 
-**AntisqLengths($p$)**
+The word $\mathbf{w}$ does not contain antisquares other than 01 and 10.
 
-$$
-(p \geq 1) \land (\forall (j < p)\ W[i+j] \ne W[i+j+p]).
-$$
+**AntisqLengths**($p$)
+
+$$(p \geq 1) \land (\forall (j < p)\ W[i + j] \ne W[i + j + p]).$$
 
 - **AntisqLengths** accepts only 1 as the input  
   $\Rightarrow$ only antisquares: 01 and 10.
@@ -1298,7 +1337,7 @@ $$
 
 FURTHER DIRECTIONS
 
-FURTHER DIRECTIONS
+# FURTHER DIRECTIONS
 
 1. Implementing the 4-input adder that also reads the partial quotients in parallel.
 
@@ -1331,6 +1370,8 @@ $$q_i = aq_{i-1} + q_{i-2} \qquad (\text{Ostrowski})$$
 $$q_i = \sum_{i-n \leq j < i} a_jq_j \qquad (\text{Higher-order generalized})$$
 
 3. An easier way to resolve the repetition threshold conjecture for balanced words. New ideas by Pelantová et al. regarding complementary symmetric Rote words.
+
+FURTHER DIRECTIONS
 
 1. Implementing the 4-input adder that also reads the partial quotients in parallel.
 

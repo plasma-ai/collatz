@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T20:48:11.482203Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-01T19:41:22.392089Z",
+  "run": "2026-10-01T19:33:26.337004Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "f7e34469d1eb22a577e3e4da70164ed514a752106ae9a2f33604d543bfa62994",
+  "seed_sha256": "37190e12feafd8ec7d2b812cbfc65e8c5c79a6a1ff866d1ed391b1d589963a5c",
   "seed_origin": "auto",
   "protected": null,
   "scan": true,
@@ -13,7 +13,7 @@
   "source": {
     "name": "matthews_watts_1984_generalized_syracuse.pdf",
     "size": 332544,
-    "mtime_ns": 1790582607495006344,
+    "mtime_ns": 1790883140622821666,
     "pages": 5,
     "sha256": "ebfd8a3c23477409820dda5a05bcecf08b7ad2007133b023c1ca6776687437b1",
     "invalidated": false
@@ -42,8 +42,8 @@
       "chars": 13773,
       "sha256": "a8b1c648f74dd7ffe1312101d06736e0a5c300d7a3b161a7f32b13f1d02dc6ad",
       "notes": null,
-      "similarity": 0.536,
-      "tokens": 2596
+      "similarity": null,
+      "tokens": null
     },
     "marker": {
       "timestamp": "2026-09-23T11:10:42.058384Z",
@@ -78,8 +78,8 @@
       "chars": 14360,
       "sha256": "8a3856324b98ab716ddc687e47137cb4a675aff210521c397874f0f6e9727ed4",
       "notes": null,
-      "similarity": 0.5293333333333333,
-      "tokens": 2759
+      "similarity": null,
+      "tokens": null
     },
     "markitdown": {
       "timestamp": null,
@@ -118,23 +118,23 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-28T20:48:11.470431Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-01T19:41:22.381925Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e",
       "status": "ok",
-      "seconds": 4082.316,
+      "seconds": 469.487,
       "pages": 5,
-      "chars": 13263,
-      "sha256": "f7e34469d1eb22a577e3e4da70164ed514a752106ae9a2f33604d543bfa62994",
+      "chars": 14515,
+      "sha256": "37190e12feafd8ec7d2b812cbfc65e8c5c79a6a1ff866d1ed391b1d589963a5c",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 1784
+      "tokens": 2001
     }
   },
   "executions": {
     "repair": {
-      "generation": "9987989e938d46c584bbd145fcac832e",
+      "generation": "cf6e0eac411c43e481a5f292c52e1586",
       "source_sha256": "ebfd8a3c23477409820dda5a05bcecf08b7ad2007133b023c1ca6776687437b1",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=8a3856324b98ab716ddc687e47137cb4a675aff210521c397874f0f6e9727ed4",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e canonical=f7e34469d1eb22a577e3e4da70164ed514a752106ae9a2f33604d543bfa62994",
       "scan": true,
       "pages": 5,
       "completed": 5,
@@ -143,9 +143,9 @@
       "reason": null,
       "unknown": 0,
       "unresolved": 0,
-      "tokens": 76229,
-      "seconds": 4082.316,
-      "measured_seconds": 4082.316,
+      "tokens": 88828,
+      "seconds": 469.487,
+      "measured_seconds": 469.487,
       "unpriced": 0,
       "recoveries": 0,
       "published": true

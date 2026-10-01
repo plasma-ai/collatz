@@ -34,7 +34,7 @@ JEFFREY SHALLIT
 
 *University of Waterloo*
 
-**CAMBRIDGE**  
+CAMBRIDGE  
 UNIVERSITY PRESS
 
 CAMBRIDGE UNIVERSITY PRESS  
@@ -190,50 +190,48 @@ Contents
 
 *Contents*
 
-10.5 Sturmian Words 312  
-10.6 Sturmian Words and $k$th-Power-Freeness 320  
-10.7 Subword Complexity of Finite Words 323  
-10.8 Recurrence 324  
-10.9 Uniform Recurrence 328  
-10.10 Appearance 333  
-10.11 Exercises 334  
-10.12 Open Problems 340  
-10.13 Notes on Chapter 10 340  
-11 Cobham’s Theorem 345  
-11.1 Syndetic and Right Dense Sets 345  
-11.2 Proof of Cobham’s Theorem 347  
-11.3 Exercises 350  
-11.4 Notes on Chapter 11 350  
-12 Formal Power Series 351  
-12.1 Examples 352  
-12.2 Christol’s Theorem 354  
-12.3 First Application to Transcendence Results 359  
-12.4 Formal Laurent Power Series and Carlitz Functions 359  
-12.5 Transcendence of Values of the Carlitz–Goss Gamma Function 362  
-12.6 Application to Transcendence Proofs over $\mathbb{Q}(X)$ 365  
-12.7 Furstenberg’s Theorem 367  
-12.8 Exercises 371  
-12.9 Open Problems 375  
-12.10 Notes on Chapter 12 376  
-13 Automatic Real Numbers 379  
-13.1 Basic Properties of the Automatic Reals 379  
-13.2 Non-closure Properties of $L(k,b)$ 382  
-13.3 Transcendence: An Ad Hoc Approach 385  
-13.4 Transcendence of the Thue–Morse Number 387  
-13.5 Transcendence of Morphic Real Numbers 391  
-13.6 Transcendence of Characteristic Real Numbers 393  
-13.7 The Thue–Morse Continued Fraction 394  
-13.8 Exercises 400  
-13.9 Open Problems 402  
-13.10 Notes on Chapter 13 403  
-14 Multidimensional Automatic Sequences 405  
-14.1 The Sierpiński Carpet 405  
-14.2 Formal Definitions and Basic Results 408  
-14.3 Subword Complexity 412  
-14.4 Formal Power Series 413  
-14.5 Automatic Sequences in Base $-1+i$ 414
-
-*Contents*
+10.5 Sturmian Words \hfill 312  
+10.6 Sturmian Words and $k$th-Power-Freeness \hfill 320  
+10.7 Subword Complexity of Finite Words \hfill 323  
+10.8 Recurrence \hfill 324  
+10.9 Uniform Recurrence \hfill 328  
+10.10 Appearance \hfill 333  
+10.11 Exercises \hfill 334  
+10.12 Open Problems \hfill 340  
+10.13 Notes on Chapter 10 \hfill 340  
+11 Cobham’s Theorem \hfill 345  
+11.1 Syndetic and Right Dense Sets \hfill 345  
+11.2 Proof of Cobham’s Theorem \hfill 347  
+11.3 Exercises \hfill 350  
+11.4 Notes on Chapter 11 \hfill 350  
+12 Formal Power Series \hfill 351  
+12.1 Examples \hfill 352  
+12.2 Christol’s Theorem \hfill 354  
+12.3 First Application to Transcendence Results \hfill 359  
+12.4 Formal Laurent Power Series and Carlitz Functions \hfill 359  
+12.5 Transcendence of Values of the Carlitz–Goss Gamma Function \hfill 362  
+12.6 Application to Transcendence Proofs over $\mathbb{Q}(X)$ \hfill 365  
+12.7 Furstenberg’s Theorem \hfill 367  
+12.8 Exercises \hfill 371  
+12.9 Open Problems \hfill 375  
+12.10 Notes on Chapter 12 \hfill 376  
+13 Automatic Real Numbers \hfill 379  
+13.1 Basic Properties of the Automatic Reals \hfill 379  
+13.2 Non-closure Properties of $L(k,b)$ \hfill 382  
+13.3 Transcendence: An Ad Hoc Approach \hfill 385  
+13.4 Transcendence of the Thue–Morse Number \hfill 387  
+13.5 Transcendence of Morphic Real Numbers \hfill 391  
+13.6 Transcendence of Characteristic Real Numbers \hfill 393  
+13.7 The Thue–Morse Continued Fraction \hfill 394  
+13.8 Exercises \hfill 400  
+13.9 Open Problems \hfill 402  
+13.10 Notes on Chapter 13 \hfill 403  
+14 Multidimensional Automatic Sequences \hfill 405  
+14.1 The Sierpiński Carpet \hfill 405  
+14.2 Formal Definitions and Basic Results \hfill 408  
+14.3 Subword Complexity \hfill 412  
+14.4 Formal Power Series \hfill 413  
+14.5 Automatic Sequences in Base $-1+i$ \hfill 414
 
 14.6 The Pascal Triangle Modulo $d$ 420  
 14.7 Exercises 424  
@@ -259,13 +257,13 @@ Contents
 17 Physics 455  
 17.1 The One-Dimensional Ising Model 457  
 17.2 The Rudin–Shapiro Sequence and the One-Dimensional  
-Ising Model 459  
+    Ising Model 459  
 17.3 Distribution Results for the Rudin–Shapiro Sequence 462  
 17.4 The One-Dimensional Schrödinger Operator 464  
 17.5 Exercises 466  
 17.6 Notes on Chapter 17 467  
 Appendix  
-Hints, References, and Solutions for Selected Exercises 471  
+    Hints, References, and Solutions for Selected Exercises 471  
 A.1 Chapter 1 471  
 A.2 Chapter 2 472  
 A.3 Chapter 3 472  
@@ -461,7 +459,7 @@ Infinite words may be specified by the limit of a sequence of finite words. If $
 
 Let $k$ be an integer $\geq 2$. A *$k$-aligned subword* of an infinite word $\mathbf{x} = a_0a_1a_2\cdots$ is a subword of the form $a_{ki}a_{ki+1}\cdots a_{ki+k-1}$ for some integer $i \geq 0$.
 
-We can also concatenate a finite word on the left with an infinite word on the right, but not vice versa. Clearly we cannot concatenate two right-infinite or two left-infinite words, but it is possible to concatenate a left-infinite word with a right-infinite word; see below. If $x$ is a nonempty finite word, then $x^\omega$ is the right-infinite word $xxx\cdots$. Such a word is called *purely periodic*. An infinite word $\mathbf{w}$ of the form $xy^\omega$ for $y \ne \epsilon$ is called *ultimately periodic*. If $\mathbf{w}$ is ultimately periodic, then we can write it in the form $xy^\omega$ for finite words $x$, $y$ with $y \ne \epsilon$. Then $x$ is called a *preperiod* of $\mathbf{w}$, and $y$ is called a *period*. (Sometimes we abuse terminology by calling the length $|x|$ the preperiod and $|y|$ the period.) If $|x|$, $|y|$ are chosen as small as possible, then $x$ is called the *least preperiod*, and $y$ is called the *least period*.
+We can also concatenate a finite word on the left with an infinite word on the right, but not vice versa. Clearly we cannot concatenate two right-infinite or two left-infinite words, but it is possible to concatenate a left-infinite word with a right-infinite word; see below. If $x$ is a nonempty finite word, then $x^\omega$ is the right-infinite word $xxx\cdots$. Such a word is called *purely periodic*. An infinite word $\mathbf{w}$ of the form $x y^\omega$ for $y \ne \epsilon$ is called *ultimately periodic*. If $\mathbf{w}$ is ultimately periodic, then we can write it in the form $x y^\omega$ for finite words $x$, $y$ with $y \ne \epsilon$. Then $x$ is called a *preperiod* of $\mathbf{w}$, and $y$ is called a *period*. (Sometimes we abuse terminology by calling the length $|x|$ the preperiod and $|y|$ the period.) If $|x|$, $|y|$ are chosen as small as possible, then $x$ is called the *least preperiod*, and $y$ is called the *least period*.
 
 If $L$ is a language, we define
 
@@ -487,33 +485,33 @@ $$
 L^\mathbb{Z} := \{\cdots w_{-2}w_{-1}w_0.w_1w_2\cdots : w_i \in L \setminus \{\epsilon\} \text{ for all } i \in \mathbb{Z}\}.
 $$
 
-If $w = a_1a_2\cdots a_n$ and $x = b_1b_2\cdots b_n$ are finite words of the same length, then by $w \amalg x$ we mean the word $a_1b_1a_2b_2\cdots a_nb_n$, the *perfect shuffle* of $w$ and $x$. For example, $\mathtt{clip} \amalg \mathtt{aloe} = \mathtt{calliope}$. A similar definition can be given for infinite words.
+If $w = a_1a_2\cdots a_n$ and $x = b_1b_2\cdots b_n$ are finite words of the same length, then by $w \amalg x$ we mean the word $a_1b_1a_2b_2\cdots a_nb_n$, the *perfect shuffle* of $w$ and $x$. For example, $\mathtt{clip}\amalg\mathtt{aloe}=\mathtt{calliope}$. A similar definition can be given for infinite words.
 
-If $w = a_1a_2\cdots a_n$ is a finite word, then by $w^R$ we mean the *reversal* of the word $w$, that is, $w^R = a_na_{n-1}\cdots a_2a_1$. For example, $(\mathtt{drawer})^R = \mathtt{reward}$. Note that $(wx)^R = x^Rw^R$. A word $w$ is a *palindrome* if $w = w^R$. Examples of palindromes in English include $\mathtt{deified}$, $\mathtt{rotator}$, $\mathtt{repaper}$, and $\mathtt{redivider}$.
+If $w = a_1a_2\cdots a_n$ is a finite word, then by $w^R$ we mean the reversal of the word $w$, that is, $w^R = a_na_{n-1}\cdots a_2a_1$. For example, $(\mathtt{drawer})^R=\mathtt{reward}$. Note that $(wx)^R=x^Rw^R$. A word $w$ is a *palindrome* if $w=w^R$. Examples of palindromes in English include $\mathtt{deified}$, $\mathtt{rotator}$, $\mathtt{repaper}$, and $\mathtt{redivider}$.
 
-If $\mathbf{w} = a_0a_1a_2\cdots$ is a one-sided right-infinite word, then we define the *shift map* $\mathcal{S}(\mathbf{w})$ to be the word $a_1a_2a_3\cdots$. Similarly, for $k \geq 0$, we have $\mathcal{S}^k(\mathbf{w}) = a_ka_{k+1}a_{k+2}\cdots$. For $k < 0$, we define $\mathcal{S}^k(\mathbf{w}) = u\mathbf{w}$ for an arbitrarily chosen word $u$ of length $k$. For two-sided infinite words and $k \in \mathbb{Z}$, we define
-
-$$
-\mathcal{S}^k(\cdots a_{-2}a_{-1}a_0.a_1a_2a_3\cdots) = a_{k-2}a_{k-1}a_k.a_{k+1}a_{k+2}a_{k+3}\cdots.
-$$
-
-This notation is also extended to finite words, where for $k \geq 0$ we define
+If $\mathbf{w}=a_0a_1a_2\cdots$ is a one-sided right-infinite word, then we define the *shift map* $\mathcal{S}(\mathbf{w})$ to be the word $a_1a_2a_3\cdots$. Similarly, for $k\geq 0$, we have $\mathcal{S}^k(\mathbf{w})=a_ka_{k+1}a_{k+2}\cdots$. For $k<0$, we define $\mathcal{S}^k(\mathbf{w})=u\mathbf{w}$ for an arbitrarily chosen word $u$ of length $k$. For two-sided infinite words and $k\in\mathbb{Z}$, we define
 
 $$
-\mathcal{S}^k(a_0a_1\cdots a_j) =
+\mathcal{S}^k(\cdots a_{-2}a_{-1}a_0.a_1a_2a_3\cdots)=a_{k-2}a_{k-1}a_k.a_{k+1}a_{k+2}a_{k+3}\cdots.
+$$
+
+This notation is also extended to finite words, where for $k\geq 0$ we define
+
+$$
+\mathcal{S}^k(a_0a_1\cdots a_j)=
 \begin{cases}
-a_ka_{k+1}\cdots a_j & \text{if } 0 \leq k \leq j,\\
+a_ka_{k+1}\cdots a_j & \text{if } 0\leq k\leq j,\\
 \epsilon, & \text{otherwise.}
 \end{cases}
 $$
 
-If $\mathbf{w} = a_0a_1a_2\cdots$ is an infinite word over $\Sigma$ and $\mathbf{x} = b_0b_1b_2\cdots$ is an infinite word over $\Delta$, then by $\mathbf{w} \times \mathbf{x}$ we mean the infinite word $c_0c_1c_2\cdots$ over $\Sigma \times \Delta$ defined by $c_i = (a_i,b_i)$. We also extend the notation $\times$ to apply to finite words of the same length.
+If $\mathbf{w}=a_0a_1a_2\cdots$ is an infinite word over $\Sigma$ and $\mathbf{x}=b_0b_1b_2\cdots$ is an infinite word over $\Delta$, then by $\mathbf{w}\times\mathbf{x}$ we mean the infinite word $c_0c_1c_2\cdots$ over $\Sigma\times\Delta$ defined by $c_i=(a_i,b_i)$. We also extend the notation $\times$ to apply to finite words of the same length.
 
-If $\Sigma$ is an ordered set, we can define an ordering on words of $\Sigma^\omega$. We define a lexicographic order $\Sigma^\omega$ as follows: let $\mathbf{w} = a_1a_2a_3\cdots$ and $\mathbf{x} = b_1b_2b_3\cdots$. Define $\mathbf{w} < \mathbf{x}$ if there exists an index $i \geq 0$ such that $a_j = b_j$ for $j \leq i$ and $a_{i+1} < b_{i+1}$. A similar definition can be given for finite words of the same length.
+If $\Sigma$ is an ordered set, we can define an ordering on words of $\Sigma^\omega$. We define a lexicographic order $\Sigma^\omega$ as follows: let $\mathbf{w}=a_1a_2a_3\cdots$ and $\mathbf{x}=b_1b_2b_3\cdots$. Define $\mathbf{w}<\mathbf{x}$ if there exists an index $i\geq 0$ such that $a_j=b_j$ for $j\leq i$ and $a_{i+1}<b_{i+1}$. A similar definition can be given for finite words of the same length.
 
-Let $\mathbf{w} = a_0a_1a_2\cdots$ be an infinite word over $\Sigma$, and let $k$ be an integer $\geq 1$. The *$k$-block compression* of $\mathbf{w}$, which we write as $\operatorname{comp}(\mathbf{w},k)$, is an infinite word $b_0b_1b_2\cdots$ over the alphabet $\Sigma^k$ defined by $b_i = (a_{ki},a_{ki+1},\ldots,a_{ki+k-1})$.
+Let $\mathbf{w}=a_0a_1a_2\cdots$ be an infinite word over $\Sigma$, and let $k$ be an integer $\geq 1$. The *$k$-block compression* of $\mathbf{w}$, which we write as $\operatorname{comp}(\mathbf{w},k)$, is an infinite word $b_0b_1b_2\cdots$ over the alphabet $\Sigma^k$ defined by $b_i=(a_{ki},a_{ki+1},\ldots,a_{ki+k-1})$.
 
-If $L_1, L_2$ are languages over $\Sigma$, we define $L_1L_2 = \{xy : x \in L_1, y \in L_2\}$.
+If $L_1$, $L_2$ are languages over $\Sigma$, we define $L_1L_2=\{xy:x\in L_1,y\in L_2\}$.
 
 ## 1.2 Topology and Measure
 
@@ -521,11 +519,11 @@ Let $A$ be a set, and let $\mathcal{T}$ be a collection of subsets of $A$. Recal
 
 (i) $\emptyset$ and $A$ are members of $\mathcal{T}$;
 
-(ii) if $(X_i)_{i \in I}$ are members of $\mathcal{T}$, then so is $\bigcup_{i \in I} X_i$;
+(ii) if $(X_i)_{i\in I}$ are members of $\mathcal{T}$, then so is $\bigcup_{i\in I}X_i$;
 
-(iii) if $(X_i)_{1 \leq i \leq n}$ are members of $\mathcal{T}$ for some integer $n \geq 1$, then so is $\bigcap_{1 \leq i \leq n} X_i$.
+(iii) if $(X_i)_{1\leq i\leq n}$ are members of $\mathcal{T}$ for some integer $n\geq 1$, then so is $\bigcap_{1\leq i\leq n}X_i$.
 
-The elements of $\mathcal{T}$ are called *open sets*. A subset $F \subseteq A$ is called *closed* if its complement $A \setminus F$ is open. A topology may be specified by providing a *base* $B$; this is a collection of open sets such that each element of $\mathcal{T}$ may be expressed as a union of elements of $B$. A topology may be also specified by providing a *sub-base* $D$ of $B$; this is a collection of open sets such that each element of $B$ can be expressed as a nonempty finite intersection of elements of $D$.
+The elements of $\mathcal{T}$ are called *open sets*. A subset $F\subseteq A$ is called *closed* if its complement $A\setminus F$ is open. A topology may be specified by providing a *base* $B$; this is a collection of open sets such that each element of $\mathcal{T}$ may be expressed as a union of elements of $B$. A topology may be also specified by providing a *sub-base* $D$ of $B$; this is a collection of open sets such that each element of $B$ can be expressed as a nonempty finite intersection of elements of $D$.
 
 **Example 1.2.1** Let $A = \mathbb{R}$, and let the topology $T$ be specified by letting $B$, a base, consist of the open intervals of the form $(a, b)$ with $a, b \in \mathbb{R}$ and $a < b$.
 
@@ -557,11 +555,15 @@ A metric $d$ induces a topology as follows: we take as a base the family of all 
 
 We can make $\Sigma^\omega$ into a metric space by defining
 
-$$d(\mathbf{x}, \mathbf{y}) = \begin{cases} 0 & \text{if } \mathbf{x} = \mathbf{y}, \\ 2^{-n} & \text{otherwise,} \end{cases}$$
+$$
+d(\mathbf{x}, \mathbf{y}) = \begin{cases} 0 & \text{if } \mathbf{x} = \mathbf{y}, \\ 2^{-n} & \text{otherwise,} \end{cases}
+$$
 
 where $n = \min\{i : \mathbf{x}[i] \neq \mathbf{y}[i]\}$. Intuitively, two infinite sequences are “close together” if they agree on a long prefix. Note that in addition to the triangle inequality, $d$ satisfies the stronger *ultrametric inequality*
 
-$$d(\mathbf{x}, \mathbf{y}) \leq \max(d(\mathbf{x}, \mathbf{z}), d(\mathbf{y}, \mathbf{z}))$$
+$$
+d(\mathbf{x}, \mathbf{y}) \leq \max(d(\mathbf{x}, \mathbf{z}), d(\mathbf{y}, \mathbf{z}))
+$$
 
 for all $\mathbf{x}, \mathbf{y}, \mathbf{z} \in \Sigma^\omega$. It is not difficult to see that the topology induced by $d$ is the same as the topology mentioned above.
 
@@ -575,7 +577,9 @@ We can extend the metric $d$ to $\Sigma^\infty$ by introducing a new symbol $b$,
 
 Finally, we can put a measure $m$ on $\Sigma^\omega$ by defining the measure of the cylinders
 
-$$m(\Sigma^{i_1} a_1 \Sigma^{i_2} a_2 \cdots \Sigma^{i_j} a_j \Sigma^\omega) = k^{-j},$$
+$$
+m(\Sigma^{i_1} a_1 \Sigma^{i_2} a_2 \cdots \Sigma^{i_j} a_j \Sigma^\omega) = k^{-j},
+$$
 
 where $k = \text{Card } \Sigma$.
 
@@ -585,11 +589,15 @@ As we have seen above, a language over $\Sigma$ is a subset of $\Sigma^*$. Langu
 
 Let $L, L_1, L_2 \subseteq \Sigma^*$ be languages. Recall that we define the *product of languages* by
 
-$$L_1 L_2 = \{wx : w \in L_1, x \in L_2\}.$$
+$$
+L_1 L_2 = \{wx : w \in L_1, x \in L_2\}.
+$$
 
 We define $L^0 = \{\epsilon\}$ and define $L^i$ as $LL^{i-1}$ for $i \geq 1$. We define
 
-$$L^{\leq i} = L^0 \cup L^1 \cup \cdots \cup L^i.$$
+$$
+L^{\leq i} = L^0 \cup L^1 \cup \cdots \cup L^i.
+$$
 
 We define $L^*$ as $\bigcup_{i \geq 0} L^i$; the operation $L^*$ is sometimes called *Kleene closure*. We define $L^+ = L L^*$; the operation $+$ in the superscript is sometimes called *positive* *closure.* If $L$ is a language, then the *reversed* language is defined as follows: $L^R = \{x^R : x \in L\}$. Finally, we define the *quotient* of languages as follows:
 
@@ -689,7 +697,7 @@ Exercise 8.8 explores how big $e$ can be. Note: Theorem 1.4.3 is made more preci
 Let $h : \Sigma^* \rightarrow \Sigma^*$ be a morphism. A finite or infinite word $w$ such that $h(w) = w$ is said to be a *fixed point* of $h$. If there exists a letter $a \in \Sigma$ such that $h(a) = ax$, and $x \notin M_h^*$, we say $h$ is *prolongable* on $a$. In this case, the sequence of words $a, h(a), h^2(a), \ldots$ converges, in the limit, to the infinite word
 
 $$
-h^\omega(a) := ax h(x) h^2(x) \cdots,
+h^\omega(a) := axh(x)h^2(x) \cdots,
 $$
 
 which is a fixed point of $h$, that is, $h(h^\omega(a)) = h^\omega(a)$. Furthermore, it is easy to see that $h^\omega(a)$ is the unique fixed point of $h$ which starts with $a$. If $\mathbf{w} = h^\omega(a)$, then we call $\mathbf{w}$ a *pure morphic sequence*. If there is a coding $\tau : \Sigma \rightarrow \Delta$ and $\mathbf{w} = \tau(h^\omega(a))$, then we call $\mathbf{w}$ a *morphic sequence*.
@@ -757,7 +765,7 @@ $(1) \Longrightarrow (3)$: By induction on $|xy|$. If $|xy| = 2$, then $|x| = |y
 
 Now assume the implication is true for all $x, y$ with $|xy| < n$. We prove it for $|xy| = n$. Without loss of generality, assume $|x| \geq |y|$. Then we have a situation like the following:
 
-[[figure: two outlined horizontal rows; the top row has adjacent boxes labeled $x$ and $y$, the bottom row has adjacent boxes labeled $y$ and $x$, and dotted vertical guides between the rows enclose a segment labeled $w$]]
+[[figure: two outlined horizontal rows; the top row is divided into boxes labeled $x$ and $y$, the bottom row into boxes labeled $y$ and $x$, with dotted vertical guides between the rows and a segment labeled $w$]]
 
 Hence there exists $w \in \Sigma^*$ such that $x = wy = yw$. If $|w| = 0$ then $x = y$ and we can take $z = x = y$, $k = l = 1$.
 
@@ -826,7 +834,7 @@ $$
 a_i=b_i=b_{i+n}=a_{i+n}, \tag{1.3}
 $$
 
-where the indices on $a$ are taken mod $m$ and the indices on $b$ are taken mod $n$.
+where the indices on $\mathbf{a}$ are taken mod $m$ and the indices on $\mathbf{b}$ are taken mod $n$.
 
 Starting with $a_{n-1}$ and applying Eq. (1.3) $m-1$ times, it follows that
 
@@ -886,9 +894,9 @@ This completes the proof. ■
 
 Using the fact that $\mathbf{t}$ is overlap-free, we may now construct a squarefree infinite word over the alphabet $\Sigma_3 = \{0, 1, 2\}$.
 
-**Theorem 1.6.2** *For $n \geq 1$, define $c_n$ to be the number of $1$'s between the $n$th and $(n + 1)$st occurrence of $0$ in the word $\mathbf{t}$. Set $\mathbf{c} = c_1c_2c_3\cdots$. Then $\mathbf{c} = 210201\cdots$ is an infinite squarefree word over the alphabet $\Sigma_3$.*
+**Theorem 1.6.2** *For $n \geq 1$, define $c_n$ to be the number of $1$’s between the $n$th and $(n + 1)$st occurrence of $0$ in the word $\mathbf{t}$. Set $\mathbf{c} = c_1c_2c_3\cdots$. Then $\mathbf{c} = 210201\cdots$ is an infinite squarefree word over the alphabet $\Sigma_3$.*
 
-*Proof.* First, observe that $\mathbf{c}$ is over the alphabet $\{0, 1, 2\}$. For if there were three or more $1$'s between two consecutive occurrences of $0$ in $\mathbf{t}$, then $\mathbf{t}$ would not be overlap-free, a contradiction.
+*Proof.* First, observe that $\mathbf{c}$ is over the alphabet $\{0, 1, 2\}$. For if there were three or more $1$’s between two consecutive occurrences of $0$ in $\mathbf{t}$, then $\mathbf{t}$ would not be overlap-free, a contradiction.
 
 Next, assume that $\mathbf{c}$ is not squarefree. Then it contains a square of the form $xx$, with $x = x_1x_2\cdots x_n$ and $n \geq 1$. Then, from the definition of $\mathbf{c}$, the word $\mathbf{t}$ would contain a subword of the form
 
@@ -914,7 +922,7 @@ We start with some technical lemmas.
 
 (b) $|y| \leq 3$;
 
-(c) $y$ begins with $a\bar{a}a$.
+(c) $y$ begins with $a\bar{a}aa$.
 
 *Proof.* If $y$ begins with $aa$ or $|y| \leq 3$, then we are done. Hence assume $y$ does not begin with $aa$ and $|y| \geq 4$.
 
@@ -951,17 +959,17 @@ Hence $c=d$ and so $u=c(\bar{c}c)^t$. ■
 
 *Proof.* Suppose that $\mu(y)=zz$.
 
-If $|z|$ is even, the result is clear, since then $|\mu(y)|\equiv 0\pmod{4}$, and hence $|y|$ is even. Hence $z=\mu(w)$, where $w$ is the prefix of $y$ of length $|y|/2$.
+If $|z|$ is even, the result is clear, since then $|\mu(y)|\equiv 0 \pmod{4}$, and hence $|y|$ is even. Hence $z=\mu(w)$, where $w$ is the prefix of $y$ of length $|y|/2$.
 
 Let us show that $|z|$ cannot be odd. If it were, let $z=au=vb$, where $a,b\in\Sigma_2$ and $u$ and $v$ are words of even length. Then $\mu(y)=zz=vbau$; hence there exist $r,s\in\Sigma_2^*$ such that $u=\mu(r)$ and $v=\mu(s)$. Hence $zz=\mu(s)ba\mu(r)$, and $b=\bar{a}$. But $z=a\mu(r)=\mu(s)b$, hence by Lemma 1.7.2 we have $z=a(\bar{a}a)^{|r|}$. Then the last letter of $z$ equals $a$ and $\bar{a}$, a contradiction. ■
 
 We say a morphism $h$ is overlap-free if the image under $h$ of every finite overlap-free word is overlap-free. Our next lemma states that $\mu$, the Thue–Morse morphism, is overlap-free.
 
-**Lemma 1.7.4** Let $w \in \Sigma_2^*$ and $\mathbf{x} \in \Sigma_2^\omega$. Then
+**Lemma 1.7.4** *Let $w \in \Sigma_2^*$ and $\mathbf{x} \in \Sigma_2^\omega$. Then
 
 (a) $w$ contains an overlap if and only if $\mu(w)$ contains an overlap;
 
-(b) $\mathbf{x}$ contains an overlap if and only if $\mu(\mathbf{x})$ contains an overlap.
+(b) $\mathbf{x}$ contains an overlap if and only if $\mu(\mathbf{x})$ contains an overlap.*
 
 *Proof.* (a) $\Longrightarrow$: Suppose $w$ contains an overlap, say $w = xcycycz$ for $x,y,z \in \Sigma_2^*$ and $c \in \Sigma_2$. Then
 
@@ -1027,7 +1035,7 @@ Now $z$ has odd length; hence it must be a letter $b \in \Sigma_2$ (remember tha
 
 If $|v'| < |v|$, then $v'$ is a suffix of $v$, say $v = zv'$, with $z$ nonempty. Hence $a\mu(y)z = \mu(y')$.
 
-Now $z$ has odd length, hence it must be a letter $b \in \Sigma_2$. But then $a\mu(y)b = \mu(y')$. Hence
+Now $z$ has odd length, hence it must be a letter $b \in \Sigma_2$. But then $a\mu(y)b = \mu(y')$. Hence $y'$ must begin with $a$, say $y' = at$, with $t \ne \epsilon$, since $|y| \geq 2$. Hence $\mu(y)b = \bar{a}\mu(t)$. This is again not possible, using Lemma 1.7.2 and the fact that $|y| \geq 2$.
 
 Table 1.1.
 
@@ -1047,17 +1055,15 @@ Table 1.1.
 | $\cdots0011011$ | $11$ | $\cdots0110011$ | $1$ | $\cdots1010011$ | $1$ | $\cdots1101001$ | $\epsilon$ |
 | $\cdots0100101$ | $\epsilon$ | $\cdots0110100$ | $0$ | $\cdots1011001$ | $\epsilon$ | $\cdots1101100$ | $0$ |
 
-$y'$ must begin with $a$, say $y' = at$, with $t \ne \epsilon$, since $|y| \geq 2$. Hence $\mu(y)b = \bar{a}\mu(t)$. This is again not possible, using Lemma 1.7.2 and the fact that $|y| \geq 2$.
+Finally in this factorization of $x$, the word $u$ ($v$) depends only on the prefix (suffix) of $x$ of length 7. This is shown in Table 1.1, which gives all possible prefixes (suffixes) of length $\geq 7$: by inspection, we see that the word $u$ ($v$) is uniquely determined, assuming the factorization does indeed exist. (Note, however, that some of the words in the table, e.g., $0011011$, might not be extendable to longer overlap-free words.)
 
-Finally in this factorization of $x$, the word $u$ ($v$) depends only on the prefix (suffix) of $x$ of length $7$. This is shown in Table 1.1, which gives all possible prefixes (suffixes) of length $\geq 7$: by inspection, we see that the word $u$ ($v$) is uniquely determined, assuming the factorization does indeed exist. (Note, however, that some of the words in the table, e.g., $0011011$, might not be extendable to longer overlap-free words.)
-
-The bound $7$ is best possible, as shown by the example $x = 001011$, which has the two different factorizations $x = 00\mu(1)11 = 0\mu(00)1$.
+The bound 7 is best possible, as shown by the example $x = 001011$, which has the two different factorizations $x = 00\mu(1)11 = 0\mu(00)1$.
 
 (b): For any prefix $x_n$ of $\mathbf{x}$ such that, say, $|x_n| = n$, part (a) gives the existence of $u_n, v_n \in \{\epsilon, 0, 1, 00, 11\}$ and an overlap-free word $y_n \in \Sigma_2^*$ such that $x_n = u_n\mu(y_n)v_n$. Furthermore, $u_n$ does not depend on $n$ for $n \geq 7$. Define $u = u_7$. Hence $\mathbf{x} = \lim_{n \rightarrow \infty} x_n = \lim_{n \rightarrow \infty} u\mu(y_n)v_n$. Since $|\mu(y_n)|$ goes to infinity, this implies $\mathbf{x} = \lim_{n \rightarrow \infty} u\mu(y_n)$. Hence $\lim_{n \rightarrow \infty} \mu(y_n)$ exists, which gives the existence of $\mathbf{y} = \lim_{n \rightarrow \infty} y_n$. This sequence is overlap-free, as it is a limit of overlap-free words; and we have $\mathbf{x} = u\mu(\mathbf{y})$.
 
 Write $x_n = u\mu(y_n)v_n$ for $n \geq 7$. Now $|v_n| \leq 2$; hence $\mu(y_n)v_n$ is a prefix of $\mu(y_k)$ for $k$ sufficiently large. Hence $v_n$ is a prefix of the image by $\mu$ of some word. It follows that in the factorization of $x_n$, the word $v_n$ cannot be equal to $00$ or $11$, since these two words are not images of a word by $\mu$.
 
-Hence $v_n$ is either empty or is equal to $0$ or $1$. Finally, inspecting Table 1.1 shows that the prefix of length $4$ of a 7-letter word determines the word $u$ in all cases but the two cases where the word begins with $0010$ or $1101$, when we need to look at the prefix of length $5$.
+Hence $v_n$ is either empty or is equal to $0$ or $1$. Finally, inspecting Table 1.1 shows that the prefix of length 4 of a 7-letter word determines the word $u$ in all cases but the two cases where the word begins with $0010$ or $1101$, when we need to look at the prefix of length 5.
 
 ■
 
@@ -1113,7 +1119,7 @@ If $|u| = 4$, then $u = a\bar{a}\bar{b}b = \mu(a\bar{b})$.
 
 If $|u| \geq 5$, then $u = a\bar{a}z\bar{b}b$ for some word $z \in \Sigma_2^*$ of length $\geq 1$. Hence $vuv = \cdots b\bar{b}a\bar{a}z\bar{b}b\bar{a}a\cdots$. There are now two cases to consider.
 
-Case 1: $b = a$. Then $vuv = \cdots a\bar{a}a\bar{a}z\bar{a}a\bar{a}a\cdots$. We know that $|z| \geq 1$, and clearly $z$ cannot begin in $a$; hence let $z = \bar{a}t$, with $t \in \Sigma_2^*$. Then $vuv = \cdots a\bar{a}a\bar{a}t\bar{a}a\bar{a}a\cdots$. Now $t$ cannot be the empty word, for otherwise $vuv$ would contain the cube $\bar{a}\bar{a}\bar{a}$. Furthermore $t$ cannot end in $a$. Let $t = x\bar{a}$ for a word $x \in \Sigma_2^*$. Hence $vuv = \cdots a\bar{a}a\bar{a}\bar{a}x\bar{a}\bar{a}a\bar{a}a\cdots$. The word $a\bar{a}\bar{a}x\bar{a}\bar{a}a$ is a sub-
+Case 1: $b = a$. Then $vuv = \cdots a\bar{a}a\bar{a}z\bar{a}a\bar{a}a\cdots$. We know that $|z| \geq 1$, and clearly $z$ cannot begin in $a$; hence let $z = \bar{a}t$, with $t \in \Sigma_2^*$. Then $vuv = \cdots a\bar{a}a\bar{a}\bar{a}t\bar{a}a\bar{a}a\cdots$. Now $t$ cannot be the empty word, for otherwise $vuv$ would contain the cube $\bar{a}\bar{a}\bar{a}$. Furthermore $t$ cannot end in $a$. Let $t = x\bar{a}$ for a word $x \in \Sigma_2^*$. Hence $vuv = \cdots a\bar{a}a\bar{a}\bar{a}x\bar{a}\bar{a}a\bar{a}a\cdots$. The word $a\bar{a}\bar{a}x\bar{a}\bar{a}a$ is a sub-
 word of $vuv = h(101)$ and thus overlap-free. Hence we can apply the existence and uniqueness of the factorization of this word given by Proposition 1.7.5 to obtain that $a\bar{a}\bar{a}x\bar{a}\bar{a}a = \epsilon\mu(y_1)\epsilon$, i.e., $u = \mu(y_1)$.
 
 Case 2: $b = \bar{a}$. Then $vuv = \cdots \bar{a}aa\bar{a}za\bar{a}\bar{a}a\cdots$. By again applying the exis-
@@ -1145,7 +1151,7 @@ The following corollary is easily obtained.
 
 (d) $\Longrightarrow$ (e): The hypothesis asserts the existence of an infinite overlap-free infinite word $\mathbf{x}$ whose image under $h$ is overlap-free. Using Lemma 1.7.6 above, we see that $\mathbf{x}$ contains the subword $01101001$, hence the image $h(01101001)$ is certainly overlap-free.
 
-(e) $\Longrightarrow$ (a): If $h(0) = \epsilon$, then since $h(01) \neq \epsilon$, we know $h(1) \neq \epsilon$. Then $h(01101001) = h(1)^4$ contains an overlap, a contradiction. Similarly, $h(1) \neq \epsilon$. Thus $h$ is nonerasing. But every overlap-free word of length 3 on $\Sigma_2$ is a subword of $01101001$, and we are done. ■
+(e) $\Longrightarrow$ (a): If $h(0) = \epsilon$, then since $h(01) \ne \epsilon$, we know $h(1) \ne \epsilon$. Then $h(01101001) = h(1)^4$ contains an overlap, a contradiction. Similarly, $h(1) \ne \epsilon$. Thus $h$ is nonerasing. But every overlap-free word of length 3 on $\Sigma_2$ is a subword of $01101001$, and we are done. ■
 
 We say a morphism $h : \Sigma_2^* \rightarrow \Sigma_2^*$ is the identity morphism if $h(0) = 0$ and $h(1) = 1$. The following corollary completely characterizes the binary sequences that are fixed points of non-identity morphisms.
 
@@ -1193,7 +1199,7 @@ Another generalization is to study more general pattern avoidance problems. Let 
 
 (b) the converse is true if $\mathbf{w}$ is over an alphabet with $\leq 2$ letters, but is false for alphabets of size $\geq 3$.
 
-8. Suppose $\mathbf{w}_1, \mathbf{w}_2, \ldots, \mathbf{w}_j$ are ultimately periodic infinite words over $\Sigma_2 = \{0,1\}$. Show that any integer linear combination of the $\mathbf{w}_i$ is ultimately periodic.
+8. Suppose $\mathbf{w}_1, \mathbf{w}_2, \ldots, \mathbf{w}_j$ are ultimately periodic infinite words over $\Sigma_2 = \{0, 1\}$. Show that any integer linear combination of the $\mathbf{w}_i$ is ultimately periodic.
 
 9. Let $x, y \in \Sigma^*$ be words. Show that there exists $z \in \Sigma^*$ such that $x^2y^2 = z^2$ if and only if $xy = yx$.
 
@@ -1229,7 +1235,7 @@ obtained by iterating the morphism which maps $0 \to 001$ and $1 \to 110$, is fo
 
 19. Find some examples of words in languages other than English that are squares, cubes, fourth powers, overlaps, or palindromes.
 
-20. Find an English word containing two distinct squares, each of length $\geq 4$.
+20. Find an English word containing two distinct squares, each of length $> 4$.
 
 21. Is the decimal expansion of $\pi$ squarefree? Cubefree? How about the decimal expansion of $\sqrt{2}$, or $e$?
 
@@ -1294,7 +1300,7 @@ is squarefree.
 
 38. (Allouche) Let $t_0t_1t_2\cdots$ be the Thue–Morse sequence. Let $n \geq 1$ be an integer, and let $0 \leq j < 2^n$. Let $\operatorname{sgn} x = -1$ if $x < 0$; $0$ if $x = 0$; and $1$ if $x > 0$.
 
-(a) Show that $\operatorname{sgn}\left(\prod_{0 \leq i < n} \sin(2^i x)\right) = (-1)^{t_j}$ for all $x \in (j\pi/2^n, (j + 1)\pi/2^n)】【。
+(a) Show that $\operatorname{sgn}\left(\prod_{0 \leq i < n} \sin(2^i x)\right) = (-1)^{t_j}$ for all $x \in (j\pi/2^n, (j + 1)\pi/2^n)$.
 
 (b) Let $x$ be a real number, and let $n$ be an integer $\geq 1$. Show that
 
@@ -1304,9 +1310,9 @@ $$
 
 39. Give an $O(kn^2)$ algorithm for determining whether a word $s$ of length $n$ over an alphabet $\Sigma$ of size $k$ contains an abelian square. Can this running time be improved?
 
-40. Let $\Sigma$ be a finite alphabet, and let $A$ be an infinite subset of $\Sigma^*$. Show by means of an example that there need not be an infinite word $w\in\Sigma^\omega$ such that infinitely many members of $A$ are prefixes of $w$.
+40. Let $\Sigma$ be a finite alphabet, and let $A$ be an infinite subset of $\Sigma^*$. Show by means of an example that there need not be an infinite word $\mathbf{w}\in\Sigma^\omega$ such that infinitely many members of $A$ are prefixes of $\mathbf{w}$.
 
-41. Prove the following version of the König infinity lemma: let $\Sigma$ be a finite alphabet, and let $A$ be an infinite subset of $\Sigma^*$. Prove that there exists an infinite word $w\in\Sigma^\omega$ such that any prefix of $w$ is a prefix of at least one word in $A$.
+41. Prove the following version of the König infinity lemma: let $\Sigma$ be a finite alphabet, and let $A$ be an infinite subset of $\Sigma^*$. Prove that there exists an infinite word $\mathbf{w}\in\Sigma^\omega$ such that any prefix of $\mathbf{w}$ is a prefix of at least one word in $A$.
 
 42. (Currie) Let $w\in\{0,1,2\}^+$. We say $w$ is a *minimal square* if $w$ is a square (i.e., $w=xx$ for some $x\in\{0,1,2\}^+$) and no proper nonempty subword of $w$ is a square. Show there are infinitely many distinct minimal squares.
 
@@ -1328,7 +1334,7 @@ $$
 
 (a) Show that the lexicographically least infinite overlap-free word over $\Sigma_2=\{0,1\}$ starting with $1$ is $\mu^\omega(1)$.
 
-(b) Show that the lexicographically least infinite overlap-free word starting with $0$ is $001001\varphi^\omega(1)$.
+(b) Show that the lexicographically least infinite overlap-free word starting with $0$ is $001001\mu^\omega(1)$.
 
 (c) What is the lexicographically least infinite overlap-free word over $\Sigma_2$ that can be extended to a two-sided infinite overlap-free word?
 
@@ -1386,7 +1392,7 @@ $$
 
 ## 1.10 Open Problems
 
-1. Show that for $k \geq 5$ every sufficiently long word over a $k$-letter alphabet contains a $k/(k-1)$ power, and this bound is best possible. (Remark: This is *Dejean's conjecture*; see the notes to Section 1.8 in Section 1.11 below for further information.)
+1. Show that for $k \geq 5$ every sufficiently long word over a $k$-letter alphabet contains a $k/(k - 1)$ power, and this bound is best possible. (Remark: This is *Dejean's conjecture*; see the notes to Section 1.8 in Section 1.11 below for further information.)
 
 2. Characterize the lexicographically least squarefree word over $\{0, 1, 2\}$.
 
@@ -1412,11 +1418,11 @@ $$
 
    (b) $wx$ is not squarefree for all $x$ with $|x| \geq n$,
 
-then we say $w$ is of $s$-index $n$. For example, $0102010$ is of $s$-index $1$, and
+then we say $w$ is of $s$-index $n$. For example, $0102010$ is of $s$-index 1, and
 
 $$021012010201202101201020$$
 
-is of $s$-index $2$. Prove or disprove that there exist words of arbitrarily large $s$-index.
+is of $s$-index 2. Prove or disprove that there exist words of arbitrarily large $s$-index.
 
 10. Let $\mathbf{t}=t_0t_1t_2\cdots$ be the Thue–Morse sequence. Prove or disprove that there exist infinitely many primes $p$ such that $t_p=0$. (Remarks: This problem is apparently due to Gelfond. Olivier [1971a] claimed a proof, but it is apparently incomplete. See Montgomery [1994, Item 67, p. 208]. Also see Dartyge and Mauduit [2000].)
 
@@ -1549,7 +1555,7 @@ Our proof of Theorem 1.6.1 is based on a proof of a weaker result by D. Bernstei
 
 1.7 The results in this section are due to Séébold [1982, 1985c, 1985d]. Also see Harju [1986]; Kfoury [1988b]; Berstel and Séébold [1993a]; and Richomme and Séébold [1999].
 
-1.8 Dejean [1972] introduced the notion of fractional powers. She proved that every sufficiently long word over a three-letter alphabet contains a $\frac{7}{4}$ power, and this bound is best possible. She conjectured that this repetition threshold was equal to $k/(k-1)$ on alphabets of size $k \geq 5$; this conjecture is still open. Pansiot [1984c] showed that the repetition threshold for an alphabet of size 4 is $\frac{7}{5}$. Moulin-Ollagnier [1992] showed that Dejean’s conjecture is true for $5 \leq k \leq 11$.
+1.8 Dejean [1972] introduced the notion of fractional powers. She proved that every sufficiently long word over a three-letter alphabet contains a $\frac{7}{4}$ power, and this bound is best possible. She conjectured that this repetition threshold was equal to $k/(k - 1)$ on alphabets of size $k \geq 5$; this conjecture is still open. Pansiot [1984c] showed that the repetition threshold for an alphabet of size 4 is $\frac{7}{5}$. Moulin-Ollagnier [1992] showed that Dejean’s conjecture is true for $5 \leq k \leq 11$.
 
 Mignosi and Pirillo [1992] proved that the critical exponent for the Fibonacci word (discussed in Section 7.1) is $\frac{\sqrt{5}+5}{2} \doteq 3.618$. For other results on critical exponents, see Klepinin and Sukhanov [1999], Vandeth [2000], and Damanik and Lenz [2002].
 
@@ -1602,42 +1608,54 @@ The valuation $\nu_p$ can be extended to rational numbers as follows. If $r = a/
 
 **Theorem 2.2.1** *The number $\sqrt{2}$ is irrational.*
 
-*Proof.* Suppose $\sqrt{2}$ is rational. Then $\sqrt{2} = a/b$ for integers $a, b$, with $b \neq 0$. Hence $a^2 = 2b^2$. But $v_2(a^2)$ is even, while $v_2(2b^2)$ is odd, a contradiction. ■
+*Proof.* Suppose $\sqrt{2}$ is rational. Then $\sqrt{2}=a/b$ for integers $a$, $b$, with $b\neq 0$. Hence $a^2=2b^2$. But $\nu_2(a^2)$ is even, while $\nu_2(2b^2)$ is odd, a contradiction. $\blacksquare$
 
 **Theorem 2.2.2** *The number $e$ is irrational.*
 
-*Proof.* Suppose $e$ is rational. Then $e = a/b$ for integers $a, b \geq 1$. But then, since
+*Proof.* Suppose $e$ is rational. Then $e=a/b$ for integers $a$, $b\geq 1$. But then, since
 
-$$e = \frac{1}{0!} + \frac{1}{1!} + \frac{1}{2!} + \cdots,$$
+$$
+e=\frac{1}{0!}+\frac{1}{1!}+\frac{1}{2!}+\cdots,
+$$
 
 we have
 
-$$b! \cdot e = b! \left( \frac{1}{0!} + \frac{1}{1!} + \frac{1}{2!} + \cdots + \frac{1}{b!} \right) + \frac{1}{b+1} + \frac{1}{(b+1)(b+2)} + \cdots.$$
+$$
+b!e=b!\left(\frac{1}{0!}+\frac{1}{1!}+\frac{1}{2!}+\cdots+\frac{1}{b!}\right)+\frac{1}{b+1}+\frac{1}{(b+1)(b+2)}+\cdots.
+$$
 
 Hence, using the fact that
 
-$$\frac{1}{b+1} + \frac{1}{(b+1)(b+2)} + \cdots < \frac{1}{b+1} + \frac{1}{(b+1)^2} + \cdots = \frac{1}{b}$$
+$$
+\frac{1}{b+1}+\frac{1}{(b+1)(b+2)}+\cdots<\frac{1}{b+1}+\frac{1}{(b+1)^2}+\cdots=\frac{1}{b}
+$$
 
 we find
 
-$$b! \sum_{0 \leq i \leq b} \frac{1}{i!} < b! \cdot e < b! \sum_{0 \leq i \leq b} \frac{1}{i!} + \frac{1}{b},$$
+$$
+b!\sum_{0\leq i\leq b}\frac{1}{i!}<b!e<b!\sum_{0\leq i\leq b}\frac{1}{i!}+\frac{1}{b},
+$$
 
-so that $b! \cdot e$ is not an integer, a contradiction. ■
+so that $b!e$ is not an integer, a contradiction. $\blacksquare$
 
 **Theorem 2.2.3** *The number $\pi$ is irrational.*
 
-*Proof.* For integers $n \geq 0$, and real $a$, define
+*Proof.* For integers $n\geq 0$, and real $a$, define
 
-$$I_n = \int_{-1}^1 (1 - x^2)^n \cos ax \, dx.$$
+$$
+I_n=\int_{-1}^{1}(1-x^2)^n\cos ax\,dx.
+$$
 
 Integrate by parts to obtain
 
-$$\begin{aligned}
-I_n &= \frac{2n}{a} \int_{-1}^1 x(1 - x^2)^{n-1} \sin ax \, dx \\
-&= \frac{2n}{a} H_{n-1}
-\end{aligned}$$
+$$
+\begin{aligned}
+I_n&=\frac{2n}{a}\int_{-1}^{1}x(1-x^2)^{n-1}\sin ax\,dx\\
+&=\frac{2n}{a}H_{n-1}
+\end{aligned}
+$$
 
-for $n \geq 1$, where $H_n := \int_{-1}^1 x(1 - x^2)^n \sin(ax) \, dx$. Now integrate $H_{n-1}$ by parts to obtain
+for $n\geq 1$, where $H_n:=\int_{-1}^{1}x(1-x^2)^n\sin(ax)\,dx$. Now integrate $H_{n-1}$ by parts to obtain
 
 $$
 \begin{aligned}
@@ -1695,9 +1713,11 @@ where $a_0,a_1,\ldots,a_n\in\mathbb{Z}$ and $a_n\ne 0$. Examples of algebraic nu
 
 *Proof.* A number is algebraic if and only if it is the root of
 
-$$a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0 = 0 \tag{2.2}$$
+$$
+a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0 = 0 \tag{2.2}
+$$
 
-with $a_0, a_1, \ldots, a_n \in \mathbb{Z}$ and $a_n \neq 0$. Define the *rank* of Eq. (2.2) as $n + |a_0| + |a_1| + \cdots + |a_n|$. For any given rank, there are clearly only a finite number of equations, and each equation has finitely many roots. By listing the roots in order of increasing rank, we can arrange a 1–1 correspondence between the algebraic numbers and 1, 2, 3, $\ldots$. ■
+with $a_0, a_1, \ldots, a_n \in \mathbb{Z}$ and $a_n\ne 0$. Define the *rank* of Eq. (2.2) as $n + |a_0| + |a_1| + \cdots + |a_n|$. For any given rank, there are clearly only a finite number of equations, and each equation has finitely many roots. By listing the roots in order of increasing rank, we can arrange a 1–1 correspondence between the algebraic numbers and 1, 2, 3, $\ldots$. ■
 
 **Corollary 2.3.2** *Almost all real numbers are transcendental.*
 
@@ -1705,7 +1725,9 @@ with $a_0, a_1, \ldots, a_n \in \mathbb{Z}$ and $a_n \neq 0$. Define the *rank* 
 
 Let $\theta$ be a real number. We say that $\theta$ is *approximable by rationals to order n* if there exists a constant $c(\theta)$ such that the inequality
 
-$$\left|\frac{p}{q} - \theta\right| < \frac{c(\theta)}{q^n}$$
+$$
+\left|\frac{p}{q} - \theta\right| < \frac{c(\theta)}{q^n}
+$$
 
 has infinitely many distinct rational solutions $p/q$.
 
@@ -1713,23 +1735,33 @@ has infinitely many distinct rational solutions $p/q$.
 
 *Proof.* Suppose that $\theta$ is a real number satisfying
 
-$$f(\theta) = a_n\theta^n + \cdots + a_1\theta + a_0 = 0$$
+$$
+f(\theta) = a_n\theta^n + \cdots + a_1\theta + a_0 = 0
+$$
 
 with $a_0, a_1, \ldots, a_n \in \mathbb{Z}$, $a_n \neq 0$. Then there exists a number $M(\theta)$ such that
 
-$$|f'(x)| < M(\theta) \qquad \text{for } \theta - 1 < x < \theta + 1.$$
+$$
+|f'(x)| < M(\theta) \qquad \text{for } \theta - 1 < x < \theta + 1.
+$$
 
 Suppose that $p/q$ is an approximation to $\theta$. Without loss of generality we may assume that $\theta - 1 < p/q < \theta + 1$, and that $p/q$ is closer to $\theta$ than any other root of $f$, so $f(p/q) \neq 0$. Then
 
-$$\left|f\left(\frac{p}{q}\right)\right| = \frac{|a_n p^n + \cdots + a_1 p + a_0|}{q^n} \geq \frac{1}{q^n},$$
+$$
+\left|f\left(\frac{p}{q}\right)\right| = \frac{|a_n p^n + \cdots + a_1 p + a_0|}{q^n} \geq \frac{1}{q^n},
+$$
 
 and, by the mean value theorem, we have
 
-$$f\left(\frac{p}{q}\right) = f\left(\frac{p}{q}\right) - f(\theta) = \left(\frac{p}{q} - \theta\right) f'(x)$$
+$$
+f\left(\frac{p}{q}\right) = f\left(\frac{p}{q}\right) - f(\theta) = \left(\frac{p}{q} - \theta\right) f'(x)
+$$
 
 for some $x$ lying between $p/q$ and $\theta$. Thus
 
-$$\left|\frac{p}{q} - \theta\right| = \frac{|f(p/q)|}{|f'(x)|} > \frac{1}{M(\theta)q^n}.$$
+$$
+\left|\frac{p}{q} - \theta\right| = \frac{|f(p/q)|}{|f'(x)|} > \frac{1}{M(\theta)q^n}.
+$$
 
 So $\theta$ is not approximable to any order higher than $n$. ■
 
@@ -1779,15 +1811,13 @@ $$
 Hence
 
 $$
-0 < \left|Q(\beta)\right| =
+0 < |Q(\beta)| =
 \frac{\left|c_N^g \prod_{1\leq j\leq N} P(\gamma_j)\right|}
 {a_g^N \left|\prod_{2\leq i\leq g} Q(\beta_i)\right|}.
 \tag{2.3}
 $$
 
-Now the expression $\prod_{1\leq j\leq N} P(\gamma_j)$ is a symmetric polynomial in the $\gamma_j$'s with  
-integer coefficients, so the quantity $\left|c_N^g \prod_{1\leq j\leq N} P(\gamma_j)\right|$ is a positive integer. Hence  
-we deduce from Eq. (2.3) that
+Now the expression $\prod_{1\leq j\leq N} P(\gamma_j)$ is a symmetric polynomial in the $\gamma_j$'s with integer coefficients, so the quantity $\left|c_N^g \prod_{1\leq j\leq N} P(\gamma_j)\right|$ is a positive integer. Hence we deduce from Eq. (2.3) that
 
 $$
 Q(\beta) \geq \frac{1}{a_g^N\left(\sup_{2\leq i\leq g}|Q(\beta_i)|\right)^{g-1}}.
@@ -2091,7 +2121,7 @@ Dirichlet’s theorem states that for any real number $\theta$, some multiple of
 
 We say a set $S$ is *dense* in an interval $I$ if every subinterval of $I$ contains an element of $S$. Similarly, we say a sequence $(a_n)_{n\geq 0}$ is *dense* in $I$ if the associated set $\{a_0, a_1, \ldots\}$ is *dense* in $I$. Kronecker’s theorem can be expressed by saying that the sequence $(\{n\theta\})_{n\geq 0}$ is *dense* in the interval $[0, 1)$.
 
-*Proof.* By Dirichlet’s theorem (Theorem 2.5.1), for all $\epsilon > 0$ there exist integers $a, b$ with $|a\theta - b| < \epsilon$. Furthermore, since $\theta$ is irrational, $0 < |a\theta - b|$. Then the series of points $0, \{a\theta\}, \{2a\theta\}, \ldots$ form a *chain* across the interval $[0, 1)$ whose *mesh* (i.e., the distance between links in the chain) is less than $\epsilon$. (Note that the chain goes left to right if $a\theta - b > 0$, and right to left if $a\theta - b < 0$.) Thus $\{\alpha\}$ must fall between links, and so there exist integers $a, c$ with
+*Proof.* By Dirichlet’s theorem (Theorem 2.5.1), for all $\epsilon > 0$ there exist integers $a, b$ with $|a\theta - b| < \epsilon$. Furthermore, since $\theta$ is irrational, $0 < |a\theta - b|$. Then the series of points 0, $\{a\theta\}$, $\{2a\theta\}$, $\ldots$ form a *chain* across the interval $[0, 1)$ whose *mesh* (i.e., the distance between links in the chain) is less than $\epsilon$. (Note that the chain goes left to right if $a\theta - b > 0$, and right to left if $a\theta - b < 0$.) Thus $\{\alpha\}$ must fall between links, and so there exist integers $a, c$ with
 
 $$|a\theta - \alpha - c| < \epsilon. \quad \blacksquare$$
 
@@ -2123,7 +2153,7 @@ $$
 (\{hj\theta\}, \{(h+1)j\theta\}].
 $$
 
-(When $h = k$, this “interval” actually wraps around 1 to 0.) Define, as above, $m_h(n) := m_{I_h}(n)$ to be the number of points $\{\theta\}, \{2\theta\}, \dots, \{n\theta\}$ that lie in $I_h$. Now if $\{t\theta\} \in I_0$ then $\{(t + hj)\theta\} \in I_h$, and conversely. Hence
+(When $h = k$, this “interval” actually wraps around 1 to 0.) Define, as above, $m_h(n) := m_{I_h}(n)$ to be the number of points $\{\theta\}, \{2\theta\}, \ldots, \{n\theta\}$ that lie in $I_h$. Now if $\{t\theta\} \in I_0$ then $\{(t + hj)\theta\} \in I_h$, and conversely. Hence
 
 $$
 m_h(n) - m_h(hj) = m_0(n - hj),
@@ -2207,7 +2237,8 @@ $$
 Hence
 
 $$
-\frac{1}{k+1}\leq\liminf_{n\to\infty}\frac{m_0(n)}{n}\leq\limsup_{n\to\infty}\frac{m_0(n)}{n}\leq\frac{1}{k}.\tag{2.9}
+\frac{1}{k+1}\leq\liminf_{n\to\infty}\frac{m_0(n)}{n}\leq\limsup_{n\to\infty}\frac{m_0(n)}{n}\leq\frac{1}{k}.
+\tag{2.9}
 $$
 
 Now let $I=(\alpha,\beta)$ with $|I|=\beta-\alpha\geq\epsilon$. Then there are integers $u$, $v$ such that
@@ -2249,7 +2280,7 @@ $$
 Therefore
 
 $$
-\frac{|I|-2\delta}{\delta+1} \leq \liminf_{n\to\infty} \frac{m_I(n)}{n} \leq \limsup_{n\to\infty} \frac{m_I(n)}{m_0(n)} \leq \frac{|I|+2\delta}{1-\delta}.
+\frac{|I|-2\delta}{\delta+1} \leq \liminf_{n\to\infty}\frac{m_I(n)}{n} \leq \limsup_{n\to\infty}\frac{m_I(n)}{m_0(n)} \leq \frac{|I|+2\delta}{1-\delta}.
 $$
 
 But $\epsilon$ can be arbitrarily small, hence $\delta$ is also arbitrarily small, and thus
@@ -2294,7 +2325,9 @@ We now prove
 
 **Lemma 2.5.9** *If $k$ and $l$ are multiplicatively independent, then the set of quotients*
 
-$$\{k^p/l^q : p, q \geq 0\}$$
+$$
+\{k^p/l^q : p, q \geq 0\}
+$$
 
 *is dense in the positive reals.*
 
@@ -2306,7 +2339,9 @@ In this section we sketch the proof of a theorem that was originally conjectured
 
 Let $\alpha$ be an irrational real number with $0 < \alpha < 1$, and let its continued fraction expansion be $\alpha = [0, a_1, a_2, a_3, \ldots]$. As in Section 2.4, let $p_k/q_k = [0, a_1, a_2, \ldots, a_k]$ and $\eta_k = (-1)^k(q_k\alpha - p_k)$. Let $n$ be a positive integer. Consider the $n + 2$ numbers
 
-$$0, \{\alpha\}, \{2\alpha\}, \dots, \{n\alpha\}, 1.$$
+$$
+0, \{\alpha\}, \{2\alpha\}, \dots, \{n\alpha\}, 1.
+$$
 
 Arrange these numbers in increasing order $0 = c_0(n) < c_1(n) < \cdots < c_n(n) < c_{n+1}(n) = 1$, and for $0 \leq i \leq n$, define the half-open interval $L_i(n) = [c_i(n), c_{i+1}(n))$. The three-distance theorem says that for fixed $n$, there are at most three distinct interval lengths.
 
@@ -2316,7 +2351,7 @@ If we consider the numbers $\{i\alpha\}$ inserted consecutively, then intervals 
 
 *$r + 1$ intervals of length $\eta_{k-1} - m\eta_k$ (called type I), numbered $0, \dots, r$;*
 
-*$n + 1 - q_k$ intervals of length $\eta_k$ (called type II), numbered $0, \dots, n + 1 - q_k$;*
+*$n + 1 - q_k$ intervals of length of length $\eta_k$ (called type II), numbered $0, \dots, n + 1 - q_k$;*
 
 *$q_k - r - 1$ intervals of length $\eta_{k-1} - (m - 1)\eta_k$ (called type III), numbered $r + 1, \dots, q_k - 1$.*
 
@@ -2578,7 +2613,8 @@ $$
 
 \hfill$\blacksquare$
 
-**Example 2.10.3** Compute the inverse of $1 - X - X^2$ (considered as a formal power series) over $\mathbb{Q}[[X]]$.
+**Example 2.10.3** Compute the inverse of $1 - X - X^2$ (considered as a formal pow-
+er series) over $\mathbb{Q}[[X]]$.
 
 We must solve $A(X)B(X) = 1$ for $A(X) = 1 - X - X^2$. We find that
 
@@ -2644,7 +2680,7 @@ In this book, we will sometimes use $K((X))$ and sometimes $K((1/T))$, depending
 
 As we have seen in Section 2.4, every real number can be expanded as a continued fraction in an essentially unique way. This fact also holds for formal Laurent series. We state the following two theorems, leaving the proof to the reader as Exercise 31.
 
-**Theorem 2.10.6** *Let $t(X) = \sum_{k \geq -k_0} a_k X^{-k}$ be a formal Laurent series in $K((X^{-1}))$, where $K$ is a field. Then $t(X)$ has a unique expansion as a finite or infinite continued fraction $[a_0, a_1, a_2, \dots]$ where $a_i \in K[X]$ for $i \geq 0$ and $\deg a_i > 0$ for $i > 0$.*
+**Theorem 2.10.6** *Let $t(X) = \sum_{k \geq -k_0} a_k X^{-k}$ be a formal Laurent series in $K((X^{-1}))$, where $K$ is a field. Then $t(X)$ has a unique expansion as a finite or infinite continued fraction $[a_0, a_1, a_2, \ldots]$ where $a_i \in K[X]$ for $i \geq 0$ and $\deg a_i > 0$ for $i > 0$.*
 
 As usual for continued fractions, we define the numerators $p_n$ and denominators $q_n$ of the convergents as follows: $p_{-2} := 0$, $p_{-1} := 1$, $q_{-2} := 1$, $q_{-1} := 0$, and
 
@@ -2879,7 +2915,7 @@ Conclude that $\lim_{n\to\infty} A_n=\frac{7-\sqrt{5}}{2}$.
 
 18. Prove that, for any field $K$, $X^{1/2}$ cannot be expressed as a formal Laurent series in $K((X))$.
 
-19. (Erdős) Suppose $n_1 < n_2 < \cdots$ is a strictly increasing sequence of positive integers with
+19. (Erdős) Suppose $n_1<n_2<\cdots$ is a strictly increasing sequence of positive integers with
 
 $$
 \lim_{k\to\infty} \frac{n_k}{n_1n_2\cdots n_{k-1}}=\infty.
@@ -2895,7 +2931,9 @@ Show that $\sum_{i\geq 1} 1/n_i$ is irrational.
 
 21. An integer $n$ is said to be *squarefree* if it is not divisible by a square $>1$. Let $r_2(n)$ be the number of squarefree integers $j$ with $1\leq j\leq n$. Show that
 
-$\lim_{n\to\infty} r_2(n)/n=\frac{6}{\pi^2}$.
+$$
+\lim_{n\to\infty} r_2(n)/n=\frac{6}{\pi^2}.
+$$
 
 22. Let $q$ be an integer $\geq 2$, and let $k,n$ be integers $>1$. Show that $q^k-1\mid q^n-1$ if and only if $k\mid n$.
 
@@ -3008,7 +3046,7 @@ A *numeration system* is a way of expressing an integer $n$ (or, more generally,
 
 For example, in ordinary decimal notation the base elements are the powers of 10. As is certainly familiar to most readers, every non-negative integer can be expressed as a non-negative integer linear combination $\sum_{0\leq i\leq r} a_i 10^i$ with $0\leq a_i<10$.
 
-The *leading-zeros problem* is a minor annoyance we must deal with. For example, each of the strings $101, 0101, 00101, \dots$ is a different way to express the number 5 in base 2. In this book, we will assume unless stated otherwise that the leading digit of a representation, if it exists, is nonzero. In particular, the empty string $\epsilon$ is the usual representation for 0 in every numeration system.
+The *leading-zeros problem* is a minor annoyance we must deal with. For example, each of the strings $101, 0101, 00101, \ldots$ is a different way to express the number 5 in base 2. In this book, we will assume unless stated otherwise that the leading digit of a representation, if it exists, is nonzero. In particular, the empty string $\epsilon$ is the usual representation for 0 in every numeration system.
 
 More formally, we define a numeration system $\mathcal{N}$ for a semiring $S$ to be a triple $\mathcal{N} = (U, D, R)$, where $U = \{u_0, u_1, u_2, \dots\}$ is an infinite sequence of elements of $S$ called the *base sequence*, $D$ is a (usually finite) subset of $S$, called the *digit set*, and $R \subseteq D^*$ is the set of *valid representations*. (For an example of a numeration system with unbounded digits, see Exercise 37.) We define a mapping $[w]_U$ from $D^*$ to $S$ as follows: if $w = a_t a_{t-1} \cdots a_1 a_0$, then $[w]_U = \sum_{0\leq i\leq t} a_i u_i$.
 
@@ -3018,7 +3056,7 @@ Two desirable properties of a numeration system $\mathcal{N}$ are
 
 (b) that every element have no more than one valid representation – in which case we say $\mathcal{N}$ is *unambiguous*.
 
-If $\mathcal{N}$ is both complete and unambiguous, we say it is *perfect*. In this case, the mapping $[w]_U$ is invertible. Given $U$, we are particularly interested in specifying $D$ and $R$ in such a way that the resulting numeration system $(U,D,R)$ is perfect.
+If $\mathcal{N}$ is both complete and unambiguous, we say it is *perfect*. In this case, the mapping $[w]_U$ is invertible. Given $U$, we are particularly interested in specifying $D$ and $R$ in such a way that the resulting numeration system $(U, D, R)$ is perfect.
 
 Numeration systems can be specified in a number of ways. One way is to fix $D$ and then agree that the set $R$ is some simple subset of $D^*$. For example, a common choice for $R$ is $\{\epsilon\} \cup (D \setminus \{0\})D^*$; that is to say, any sequence of digits chosen from $D$ is permissible provided the leading digit is nonzero. Another way to specify a numeration system is to choose $U$ and then specify $R$ with a method called the *greedy algorithm*; it produces *greedy representations*. For purposes of concreteness assume that $S = \mathbb{N}$, and let
 
@@ -3095,7 +3133,8 @@ $$
 
 and furthermore we have $r_{i+1} < u_{i+1}$, so (3.2) is satisfied.
 
-Next, we prove uniqueness of the representation. Suppose $N$ has two distinct representations
+Next, we prove uniqueness of the representation. Suppose $N$ has two distinct re-
+presentations
 
 $$
 \begin{aligned}
@@ -3104,25 +3143,26 @@ N &= a_su_s + \cdots + a_0u_0\\
 \end{aligned}
 $$
 
-where the $a_i$ and $b_i$ are non-negative integers and the shorter representation has been padded with zeros, if necessary, to make the representations have the same length. Note that $s$ can be chosen such that at least one of $a_s, b_s$ is nonzero. Let $i$ be the largest integer such that $a_{i+1} \neq b_{i+1}$. Without loss of generality, assume $a_{i+1} > b_{i+1}$. Then
+where the $a_i$ and $b_i$ are non-negative integers and the shorter representation has been padded with zeros, if necessary, to make the representations have the same length. Note that $s$ can be chosen such that at least one of $a_s, b_s$ is nonzero. Let $i$ be the largest integer such that $a_{i+1} \ne b_{i+1}$. Without loss of generality, assume $a_{i+1} > b_{i+1}$. Then
 
 $$
 \begin{aligned}
 u_{i+1} &\leq (a_{i+1} - b_{i+1})u_{i+1} \\
 &= (b_i - a_i)u_i + \cdots + (b_0 - a_0)u_0 \\
-&\leq b_i u_i + \cdots + b_0 u_0,
+&\leq b_i u_i + \cdots + b_0u_0,
 \end{aligned}
 $$
 
 contradicting condition (3.2). $\blacksquare$
 
-As a corollary to Theorem 3.1.1, we obtain the fundamental theorem of base-$k$ representation. Let $\Sigma_k = \{0, 1, \dots, k - 1\}$, and define $C_k$ to be the regular language
+As a corollary to Theorem 3.1.1, we obtain the fundamental theorem of base-$k$ representation. Let $\Sigma_k = \{0, 1, \ldots, k - 1\}$, and define $C_k$ to be the regular language
 
 $$
 C_k := \{\epsilon\} \cup (\Sigma_k \setminus \{0\})\Sigma_k^*.
 $$
 
-Then the next theorem states that every non-negative integer has a unique representation by a word in $C_k$.
+Then the next theorem states that every non-negative integer has a unique repre-
+sentation by a word in $C_k$.
 
 **Corollary 3.1.2** *Let $k \geq 2$ be an integer. Then every non-negative integer has a unique representation of the form*
 
@@ -3130,24 +3170,24 @@ $$
 N = \sum_{0 \leq i \leq t} a_i k^i,
 $$
 
-where $a_t \neq 0$ and $0 \leq a_i < k$ for $0 \leq i \leq t$.
+where $a_t \ne 0$ and $0 \leq a_i < k$ for $0 \leq i \leq t$.
 
 *Proof.* In fact, this representation is obtained from the greedy algorithm. By (3.2) with $u_i = k^i$ we have $a_i k^i < k^{i+1}$, so $a_i < k$.
 
-On the other hand, every string $a_r a_{r-1} \cdots a_0$ with $a_r \neq 0$ and $0 \leq a_i < k$ for $0 \leq i \leq r$ represents a valid output of the greedy algorithm, since clearly
+On the other hand, every string $a_r a_{r-1} \cdots a_0$ with $a_r \ne 0$ and $0 \leq a_i < k$ for $0 \leq i \leq r$ represents a valid output of the greedy algorithm, since clearly
 
 $$
 a_0 + a_1 k + \cdots + a_r k^r \leq (k - 1)(1 + k + \cdots + k^r) = k^{r+1} - 1 < k^{r+1}. \quad \blacksquare
 $$
 
-We now define the *canonical base-$k$ representation*. We have proved that for each non-negative integer $N$ there is a unique representation of the form $N = \sum_{0 \leq i \leq t} a_i k^i$ with $a_t \neq 0$ and $0 \leq a_i < k$. In this case, we define $(N)_k = a_t a_{t-1} \cdots a_1 a_0 \in C_k$. Thus, for example, $(19)_2 = 10011$.
+We now define the *canonical base-$k$ representation*. We have proved that for each non-negative integer $N$ there is a unique representation of the form $N = \sum_{0 \leq i \leq t} a_i k^i$ with $a_t \ne 0$ and $0 \leq a_i < k$. In this case, we define $(N)_k = a_t a_{t-1} \cdots a_1 a_0 \in C_k$. Thus, for example, $(19)_2 = 10011$.
 
 We also define an inverse operation. For $w = b_1 b_2 \cdots b_r$, define $[w]_k = \sum_{1 \leq i \leq r} b_i k^{r-i}$. Clearly we have $[(N)_k]_k = N$.
 
 Although we have defined base-$k$ expansion for integers $k \geq 2$, it is possible to define it for $k = 1$. In this case we get the so-called *unary representation* in which an integer $n$ is represented by the string
 
 $$
-1^n = \overbrace{11 \cdots 1}^n.
+1^n = \overbrace{11 \cdots 1}^{n}.
 $$
 
 ### 3.2 Sums of Digits
@@ -3200,7 +3240,7 @@ $$
 \nu_p(n!) = \frac{n - s_p(n)}{p - 1}.
 $$
 
-*Proof.* The result follows from Theorem 3.2.1 and the fact that $\sum_{1 \leq m \leq n} v_p(m) = v_p(n!).$ $\blacksquare$
+*Proof.* The result follows from Theorem 3.2.1 and the fact that $\sum_{1 \leq m \leq n} \nu_p(m) = \nu_p(n!).$ $\blacksquare$
 
 The function $s_k(n)$ is not terribly well behaved; infinitely often it can be as large as $(k - 1)\log_k(n + 1)$, or as small as 1. In order to discuss the “average” behavior of $s_k(n)$ as $n \to \infty$, we introduce the summatory function $S_k(x)$, defined as follows:
 
@@ -3214,7 +3254,7 @@ $$
 S_k(k^n) = \frac{k - 1}{2} k^n n, \tag{3.4}
 $$
 
-which suggests that $S_k(x) \approx \frac{k - 1}{2\log k} x \log x$. In fact, this is true, as the following theorem shows:
+which suggests that $S_k(x) \approx \frac{k-1}{2\log k} x \log x$. In fact, this is true, as the following theorem shows:
 
 **Theorem 3.2.3** *Let $k$ be an integer $\geq 2$. Then*
 
@@ -3264,7 +3304,7 @@ $$
 \left|S_k(x_n)-\frac{k-1}{2\log k}x_n\log x_n\right|\geq Cx_n
 $$
 
-for all $n\geq 1$.
+for all $n \geq 1$.
 
 *Proof.* Let $x_n=(k+1)k^{n-1}$. Then
 
@@ -3411,7 +3451,7 @@ R(N, \theta) &= M(\theta) R(N - 1, 2\theta) \\
 \end{aligned} \quad (3.7)
 $$
 
-We now make a brief digression to discuss norms of vectors and matrices. Let us start with some notation. If $v=(v_1,v_2,\ldots,v_r)$ is a vector of real or complex numbers, then by $\|v\|$ we mean the Euclidean norm $(\sum_{1\leq i\leq r}|v_i|^2)^{1/2}$. Let $M$ be a square matrix of dimension $d$ with entries in $\mathbb{R}$ or $\mathbb{C}$. By $\|M\|$ we mean the $L^2$ norm, which is the matrix norm associated with the usual Euclidean norm on $\mathbb{R}^d$ or $\mathbb{C}^d$ by the formula $\|M\|=\sup_{\|x\|=1}\|Mx\|$. If $M$ is a matrix, then its *spectral radius* $\rho(M)$ is defined to be the largest absolute value of its eigenvalues. The following theorem is well known:
+We now make a brief digression to discuss norms of vectors and matrices. Let us start with some notation. If $v = (v_1, v_2, \ldots, v_r)$ is a vector of real or complex numbers, then by $\|v\|$ we mean the Euclidean norm $(\sum_{1\leq i\leq r}|v_i|^2)^{1/2}$. Let $M$ be a square matrix of dimension $d$ with entries in $\mathbb{R}$ or $\mathbb{C}$. By $\|M\|$ we mean the $L^2$ norm, which is the matrix norm associated with the usual Euclidean norm on $\mathbb{R}^d$ or $\mathbb{C}^d$ by the formula $\|M\| = \sup_{\|x\|=1}\|Mx\|$. If $M$ is a matrix, then its *spectral radius* $\rho(M)$ is defined to be the largest absolute value of its eigenvalues. The following theorem is well known:
 
 **Theorem 3.3.3** *The square of the $L^2$ norm of $M$ equals $\rho(MM^*)$, where $M^*$ is the conjugate transpose of $M$.*
 
@@ -3472,7 +3512,7 @@ $$\sum_{K\leq n<K+2^J} r_ne^{in\theta}=\sum_{0\leq n<2^J}r_{n+K}e^{i(n+K)\theta}
 
 Hence
 
-$$\left|\sum_{K\leq n<K+2^J}r_ne^{in\theta}\right|=\left|\sum_{0\leq n<2^J}r_ne^{in\theta}\right|\leq\sqrt{2}(2^{J/2}).$$
+$$\left|\sum_{K\leq n<K+2^J} r_ne^{in\theta}\right|=\left|\sum_{0\leq n<2^J}r_ne^{in\theta}\right|\leq\sqrt{2}(2^{J/2}).$$
 
 Going back to the sum $S(N,\theta)$ we thus have
 
@@ -3611,7 +3651,8 @@ $$
 
 Note that the sum is well defined because $F(0,0,\ldots,0)=0$.
 
-**Example 3.3.7** The sequence $s_k(n)$ is digital. It corresponds to the case $r=1$ and $F(x)=x$.
+**Example 3.3.7** The sequence $s_k(n)$ is digital. It corresponds to the case $r=1$ and  
+$F(x)=x$.
 
 **Example 3.3.8** Let $B_k(n)$ denote the number of blocks of adjacent identical digits in the base-$k$ representation of $n$. For example, the number $B_{10}(3331000022)=4$. Then $B_k(n)$ is digital, since we may take $r=2$ and $F(x,y)=1$ if $x\ne y$, and $0$ otherwise.
 
@@ -3666,12 +3707,12 @@ where $0 \le a_i < k$. If $x$ is not of the form $b/k^r$ for some integers $b$, 
 $$
 \begin{array}{l}
 \textsc{RealRep}(k,x_0)\\
-a_0 := [x_0]\\
+a_0 := \lfloor x_0\rfloor\\
 i := 0\\
 \text{while }a_i \ne x_i\text{ do}\\
 \qquad x_{i+1} := k(x_i-a_i)\\
 \qquad i := i + 1\\
-\qquad a_i := [x_i]\\
+\qquad a_i := \lfloor x_i\rfloor\\
 \qquad \text{output}(a_i)
 \end{array}
 $$
@@ -3680,13 +3721,13 @@ $$
 
 If the algorithm terminates on input $(k,x)$, then it is clear that $x = a_0 + \sum_{1 \le i \le r} a_i k^{-i}$ for some $r \ge 0$. On the other hand, if the algorithm does not terminate, then it is easy to see that the sequence $(a_0 + \sum_{1 \le i \le r} a_i k^{-i})_{r \ge 1}$ tends to $x$ from below. Hence every number has at least one representation.
 
-Suppose there are integers $b$, $r$ such that $x = b/k^r$. Then we can write $x = [x] + \{x\}$, where $\{x\} = c/k^r$ for some integer $c \ge 0$. Let the base-$k$ representation of the integer $c$ be $w = (c)_k$, and let $w' = 0^{r-|w|}w$. Then if $w' = d_1d_2\cdots d_r$, we have
+Suppose there are integers $b$, $r$ such that $x = b/k^r$. Then we can write $x = \lfloor x\rfloor + \{x\}$, where $\{x\} = c/k^r$ for some integer $c \ge 0$. Let the base-$k$ representation of the integer $c$ be $w = (c)_k$, and let $w' = 0^{r-|w|}w$. Then if $w' = d_1d_2\cdots d_r$, we have
 
 $$
 x = a_0 + \sum_{i \ge 1} a_i k^{-i} = a'_0 + \sum_{i \ge 1} a'_i k^{-i},
 $$
 
-where $a_0 = [x]$, and $a_i = d_i$ for $1 \le i \le r$, and $a_i = 0$ for $i > r$, and $a'_i = d_i$ for $1 \le i < r$; $a'_r = d_r - 1$, and $a'_i = k - 1$ for $i > r$. Finally, $a'_0 = a_0$ unless $r = 0$, in which case $a'_0 = a_0 - 1$. We leave it to the reader to verify that these two representations are the only ones possible.
+where $a_0 = \lfloor x\rfloor$, and $a_i = d_i$ for $1 \le i \le r$, and $a_i = 0$ for $i > r$, and $a'_i = d_i$ for $1 \le i < r$; $a'_r = d_r - 1$, and $a'_i = k - 1$ for $i > r$. Finally, $a'_0 = a_0$ unless $r = 0$, in which case $a'_0 = a_0 - 1$. We leave it to the reader to verify that these two representations are the only ones possible.
 
 Now suppose that there exist no integers $b$, $r$ such that $x = b/k^r$, and assume that $x$ has at least two different representations, say
 
@@ -3750,7 +3791,7 @@ $$
 \log(I + M) = \sum_{i \geq 1} \frac{(-1)^{i+1}}{i} M^{i+1};
 $$
 
-this is well defined if $\lim_{i \rightarrow \infty} \|M^i\| = 0$. Finally, assuming that $\log M$ is well defined, we define $M^x$ for a real number $x$ as $\exp(x \log M)$.
+this is well defined if $\lim_{i \rightarrow \infty} \|M^i\| = 0$. Finally, assuming that $\log M$ is well defined, we define $M^x$ for a real number $x$ as $\exp(x\log M)$.
 
 **Theorem 3.5.1** *Let $k \geq 2$ be an integer. Suppose there exist an integer $d \geq 1$, a sequence of vectors $(V_n)_{n \geq 0}$, $V_n \in \mathbb{C}^d$, defined by*
 
@@ -3766,11 +3807,11 @@ $$
 
 *and $k$ square matrices $\Gamma_0, \Gamma_1, \ldots, \Gamma_{k-1}$ of dimension $d$ such that*
 
-(a) $V_{kn+r} = \Gamma_r V_n$ for all $n \geq 0$ and all $r$, $0 \leq r < k$;
+*(a) $V_{kn+r} = \Gamma_r V_n$ for all $n \geq 0$ and all $r$, $0 \leq r < k$;*
 
-(b) $\|V_n\| = O(\log n)$; and
+*(b) $\|V_n\| = O(\log n)$; and*
 
-(c) there exist a $d \times d$ matrix $\Lambda$ and a constant $c > 0$ such that either $\|\Lambda\| < c$ or $\Lambda$ is nilpotent, i.e., $\Lambda^\tau = 0$ for some integer $\tau$, such that $\Gamma := \Gamma_0 + \Gamma_1 + \cdots + \Gamma_{k-1} = cI + \Lambda$. Furthermore, $\Gamma$ being clearly invertible, we assume that $\|\Gamma^{-1}\| < 1$.
+*(c) there exist a $d \times d$ matrix $\Lambda$ and a constant $c > 0$ such that either $\|\Lambda\| < c$ or $\Lambda$ is nilpotent, i.e., $\Lambda^\tau = 0$ for some integer $\tau$, such that $\Gamma := \Gamma_0 + \Gamma_1 + \cdots + \Gamma_{k-1} = cI + \Lambda$. Furthermore, $\Gamma$ being clearly invertible, we assume that $\|\Gamma^{-1}\| < 1$.*
 
 *Then there exists a continuous function $G : \mathbb{R} \rightarrow \mathbb{C}^d$ of period 1 such that if $A(N) := \sum_{0 \leq n < N} V_n$, then*
 
@@ -3815,7 +3856,7 @@ $$
 x = \varepsilon_0 + \sum_{r\geq 1} \varepsilon_r k^{-r},
 $$
 
-where $\varepsilon_0$ is a non-negative integer, $0 \leq \varepsilon_r < k$, for all $r \geq 1$, and the $\varepsilon_r$'s are not all eventually equal to $k-1$. Let
+where $\varepsilon_0$ is a non-negative integer, $0 \leq \varepsilon_r < k$, for all $r \geq 1$, and the $\varepsilon_r$'s are not all eventually equal to $k - 1$. Let
 
 $$
 x_i := \lfloor k^i x\rfloor = \sum_{0\leq r\leq i} \varepsilon_r k^{i-r},
@@ -3839,13 +3880,13 @@ $$
 \|T_i(x) - T_{i-1}(x)\| \leq \|\Gamma^{-1}\|^i \left(\sup_{0\leq r\leq k-1}\left\|\sum_{0\leq l<r} \Gamma_l\right\|\right)\|V_{x_{i-1}}\|.
 $$
 
-But $\|V_{x_{i-1}}\|=O(\log x_{i-1})=O(i\log x)$. Hence for any $x>0$, the series
+But $\|V_{x_{i-1}}\| = O(\log x_{i-1}) = O(i\log x)$. Hence for any $x > 0$, the series
 
 $$
 \sum_{i\geq 0}\|T_i(x)-T_{i-1}(x)\|
 $$
 
-converges for any $x>0$. Then, by telescopic cancellation, the sequence $(T_i(x))_{i\geq 0}$ converges.
+converges for any $x > 0$. Then, by telescopic cancellation, the sequence $(T_i(x))_{i\geq 0}$ converges.
 
 Let
 
@@ -4019,67 +4060,67 @@ $$
 =\sum_{i\geq 1}\Gamma^{-i}(\Gamma-\Gamma_{k-1})\Gamma_{k-1}^{i-1}V_{x-1}=V_{x-1}.
 $$
 
-Now, since $x$ is an integer, $A(\lfloor y\rfloor)\longrightarrow A(x-1)$, and hence
+Now, since $x$ is an integer, $A(\lfloor y\rfloor) \longrightarrow A(x - 1)$, and hence
 
 $$
-\Phi(y)\longrightarrow A(x-1)+V_{x-1}=A(x)=\Phi(x)
+\Phi(y) \longrightarrow A(x - 1) + V_{x-1} = A(x) = \Phi(x)
 $$
 
 using (3.14). $\blacksquare$
 
 We now state a proposition about the nondifferentiability of these sums.
 
-**Theorem 3.5.3** *Let $(a_n)_{n\geq 0}$ be a sequence of complex numbers such that there exist a function $L$, a continuous function $F$ with period 1, and a positive real number $\alpha\leq 1$ with*
+**Theorem 3.5.3** *Let $(a_n)_{n\geq 0}$ be a sequence of complex numbers such that there exist a function $L$, a continuous function $F$ with period 1, and a positive real number $\alpha \leq 1$ with*
 
 $$
-\sum_{0\leq n<N}a_n=L(N)+N^\alpha F\left(\frac{\log N}{\log k}\right). \tag{3.20}
+\sum_{0\leq n<N} a_n = L(N) + N^\alpha F\left(\frac{\log N}{\log k}\right). \tag{3.20}
 $$
 
 *Let $\lambda$ and $e$ be two integers $\geq 1$. Let $x$ be a real number in $(0,1)$. Define*
 
 $$
-k^x=\sum_{r\geq 0}\varepsilon_r k^{-r},\qquad\text{with }\varepsilon_r\in[0,k-1],
+k^x = \sum_{r\geq 0} \varepsilon_r k^{-r}, \qquad \text{with } \varepsilon_r \in [0,k-1],
 $$
 
 *and the $\varepsilon_r$ not all eventually equal to $k-1$,*
 
 $$
-N_i:=k^\lambda\sum_{0\leq r\leq i}\varepsilon_r k^{i-r}+e, \tag{3.21}
+N_i := k^\lambda \sum_{0\leq r\leq i} \varepsilon_r k^{i-r} + e, \tag{3.21}
 $$
 
 $$
-x_i:=\frac{\log N_i}{\log k}-i-\lambda,
+x_i := \frac{\log N_i}{\log k} - i - \lambda,
 $$
 
 $$
-y_i:=\frac{\log(N_i+1)}{\log k}-i-\lambda.
+y_i := \frac{\log(N_i+1)}{\log k} - i - \lambda.
 $$
 
 *Then*
 
 $$
-a_{N_i}=L(N_i+1)-L(N_i)+\frac{F(y_i)-F(x_i)}{((y_i-x_i)\log k)^\alpha}+\alpha N_i^{\alpha-1}F(x)+o(N_i^{\alpha-1}). \tag{3.22}
+a_{N_i} = L(N_i + 1) - L(N_i) + \frac{F(y_i) - F(x_i)}{((y_i - x_i)\log k)^\alpha} + \alpha N_i^{\alpha-1}F(x) + o(N_i^{\alpha-1}). \tag{3.22}
 $$
 
 *In particular:*
 
-*(i) If $\alpha<1$, $L=0$ and if there exists a constant $\gamma$ such that for all $n$, $a_n\geq\gamma>0$, then the function $F$ is nowhere differentiable. More precisely, we have*
+*(i) If $\alpha < 1$, $L = 0$ and if there exists a constant $\gamma$ such that for all $n$, $a_n \geq \gamma > 0$, then the function $F$ is nowhere differentiable. More precisely, we have*
 
 $$
-F(x+h)-F(x)=\Omega(|h|^\alpha)\qquad\text{when }h\longrightarrow 0.
+F(x + h) - F(x) = \Omega(|h|^\alpha) \qquad \text{when } h \longrightarrow 0.
 $$
 
-*(ii) If $\alpha=1$, $L(x)=\delta x\log x$, and there exist an integer $\lambda_1\geq 1$ and an integer $e_1$ such that for all $n$, $a_{k^{\lambda_1}n+e_1}-a_{k^{\lambda_1}n}=a_{e_1}-a_0\neq 0$, then $F$ is nowhere differentiable.*
+*(ii) If $\alpha = 1$, $L(x) = \delta x \log x$, and there exist an integer $\lambda_1 \geq 1$ and an integer $e_1$ such that for all $n$, $a_{k^{\lambda_1}n+e_1} - a_{k^{\lambda_1}n} = a_{e_1} - a_0 \neq 0$, then $F$ is nowhere differentiable.*
 
 *Proof.* Using (3.20) and the fact that $F$ has period 1 and is bounded, we have
 
 $$
 \begin{aligned}
 a_{N_i}
-&=\sum_{0\leq n<N_i+1}a_n-\sum_{0\leq n<N_i}a_n\\
-&=L(N_i+1)-L(N_i)+(N_i+1)^\alpha F\left(\frac{\log(N_i+1)}{\log k}\right)-N_i^\alpha F\left(\frac{\log N_i}{\log k}\right)\\
-&=L(N_i+1)-L(N_i)+N_i^\alpha(F(y_i)-F(x_i))+((N_i+1)^\alpha-N_i^\alpha)F(y_i)\\
-&=L(N_i+1)-L(N_i)+N_i^\alpha(F(y_i)-F(x_i))+\alpha N_i^{\alpha-1}F(x)+o(N_i^{\alpha-1}),
+&= \sum_{0\leq n<N_i+1} a_n - \sum_{0\leq n<N_i} a_n\\
+&= L(N_i + 1) - L(N_i) + (N_i + 1)^\alpha F\left(\frac{\log(N_i + 1)}{\log k}\right) - N_i^\alpha F\left(\frac{\log N_i}{\log k}\right)\\
+&= L(N_i + 1) - L(N_i) + N_i^\alpha(F(y_i) - F(x_i)) + ((N_i + 1)^\alpha - N_i^\alpha)F(y_i)\\
+&= L(N_i + 1) - L(N_i) + N_i^\alpha(F(y_i) - F(x_i)) + \alpha N_i^{\alpha-1}F(x) + o(N_i^{\alpha-1}),
 \end{aligned}
 $$
 
@@ -4140,25 +4181,25 @@ $$
 Recall that
 
 $$
-N_i=N_i(\lambda,e)=k^\lambda\sum_{0\le r\le i}\varepsilon_r k^{i-r}+e,
+N_i = N_i(\lambda,e) = k^\lambda \sum_{0\le r\le i} \varepsilon_r k^{i-r} + e,
 $$
 
-and observe that the dominant term in the right-hand side of Eq. (3.24) does not depend on $e$. Hence, writing this formula for $e\ne 0$ and $e=0$,
+and observe that the dominant term in the right-hand side of Eq. (3.24) does not depend on $e$. Hence, writing this formula for $e \ne 0$ and $e = 0$,
 
 $$
-a_{N_i(\lambda,e)}-a_{N_i(\lambda,0)}=o(1).
+a_{N_i(\lambda,e)} - a_{N_i(\lambda,0)} = o(1).
 $$
 
-Now take $\lambda=\lambda_1$, $e=e_1$, and note that $N_i(\lambda_1,e_1)=k^{\lambda_1}n(i)+e_1$ and $N_i(\lambda_1,0)=k^{\lambda_1}n(i)$, with $n(i)=\sum_{0\le r\le i}\varepsilon_r k^{i-r}$. Using the property of $\lambda_1$ and $e_1$, we obtain
+Now take $\lambda = \lambda_1$, $e = e_1$, and note that $N_i(\lambda_1,e_1)=k^{\lambda_1}n(i)+e_1$ and $N_i(\lambda_1,0)=k^{\lambda_1}n(i)$, with $n(i)=\sum_{0\le r\le i}\varepsilon_r k^{i-r}$. Using the property of $\lambda_1$ and $e_1$, we obtain
 
 $$
-a_{e_1}-a_0=a_{k^{\lambda_1}n(i)+e_1}-a_{k^{\lambda_1}n(i)}=a_{N_i(\lambda_1,e_1)}-a_{N_i(\lambda_1,0)}=o(1).
+a_{e_1} - a_0 = a_{k^{\lambda_1}n(i)+e_1} - a_{k^{\lambda_1}n(i)} = a_{N_i(\lambda_1,e_1)} - a_{N_i(\lambda_1,0)} = o(1).
 $$
 
 Hence
 
 $$
-a_{e_1}-a_0=0,
+a_{e_1} - a_0 = 0,
 $$
 
 which contradicts the hypothesis. $\blacksquare$
@@ -4167,13 +4208,13 @@ We now apply our results to three celebrated sums. First, we handle the case
 
 $S_k(N)=\sum_{0\le n<N}s_k(n)$:
 
-**Theorem 3.5.4** *Let $k$ be an integer $\ge 2$. Then there exists a continuous nowhere differentiable function $F=F_k$ of period 1 such that for all $N\ge 0$ we have*
+**Theorem 3.5.4** *Let $k$ be an integer $\ge 2$. Then there exists a continuous nowhere differentiable function $F = F_k$ of period 1 such that for all $N \ge 0$ we have*
 
 $$
 \sum_{0\le n<N}s_k(n)=\frac{k-1}{2}N\frac{\log N}{\log k}+NF_k\left(\frac{\log N}{\log k}\right). \tag{3.25}
 $$
 
-*Proof.* Define the sequence of vectors $(V_n)_{n\ge 0}$ in $(\mathbb{R}^k)^{\mathbb{N}}$ by
+*Proof.* Define the sequence of vectors $(V_n)_{n\ge 0}$ in $(\mathbb{R}^k)^\mathbb{N}$ by
 
 $$
 V_n:=\begin{pmatrix}
@@ -4208,7 +4249,7 @@ $$
 \end{pmatrix},
 $$
 
-the only 1 in the above matrix being in row 1 and in column $r+1$. Then, for $1 \le r \le k - 1$,
+the only 1 in the above matrix being in row 1 and in column $r + 1$. Then, for $1 \le r \le k - 1$,
 
 $$
 V_{kn+r} = \Gamma_r V_n,
@@ -4236,7 +4277,7 @@ $$
 \end{pmatrix}.
 $$
 
-Now $\|\Lambda\| = \sqrt{(k-1)} < k$ and $\Lambda^2 = 0$. Hence
+Now $\|\Lambda\| = \sqrt{(k - 1)} < k$ and $\Lambda^2 = 0$. Hence
 
 $$
 \log(I + k^{-1}\Lambda) = k^{-1}\Lambda
@@ -4251,7 +4292,7 @@ $$
 Hence, writing Eq. (3.9), we find that there exists a continuous (vector) function $G$ of period 1 such that
 
 $$
-A(N) = \sum_{0 \le n \le N} V_n = N\left(I + \frac{\log N}{k \log k}\Lambda\right)G\left(\frac{\log N}{\log k}\right). \tag{3.26}
+A(N) = \sum_{0 \le n \le N} V_n = N\left(I + \frac{\log N}{k\log k}\Lambda\right)G\left(\frac{\log N}{\log k}\right). \tag{3.26}
 $$
 
 But, inverting Eq. (3.26), we have
@@ -4313,7 +4354,7 @@ $$
 
 Figure 3.2: Graph of the Function $F_2(x)$ for $x \in [0, 1]$.
 
-[[figure: graph of the function $F_2(x)$ for $x \in [0,1]$]]
+[[figure: graph of the function $F_2(x)$ for $x \in [0, 1]$]]
 
 Now, going back to Eq. (3.26), we obtain
 
@@ -4336,7 +4377,7 @@ Figure 3.2 is a graph of the function $F_2$.
 
 Next, we consider the sum $\sum_{0 \leq n < N} (-1)^{s_2(3n)}$. This sum originally arose following an observation of Moser. He noted that among the first few multiples of 3, those with an even number of 1’s in their base-2 representation predominated over those with an odd number. Coquet explained this by proving the following theorem.
 
-**Theorem 3.5.5** *There exists a continuous nowhere differentiable function $G_0$ of period 1 such that, for all integers $N \geq 1$, we have*
+**Theorem 3.5.5** *There exists a continuous nowhere differentiable function $G_0$ of period 1 such that, for all integers $N \ge 1$, we have*
 
 $$
 \sum_{0 \leq n < N} (-1)^{s_2(3n)}
@@ -4389,7 +4430,7 @@ $$
 Hence, if we define
 
 $$
-G_0(x) = \frac{2}{3^{1-\frac{\log 3}{\log 4}}} \operatorname{Re} G\left(x + \frac{\log 3}{\log 4}\right),
+G_0(x) = \frac{2}{3^{1-\frac{\log 3}{\log 4}}} \operatorname{Re} G\left(x + \frac{\log 3}{\log 4}\right) ,
 \tag{3.29}
 $$
 
@@ -4400,7 +4441,9 @@ Figure 3.3: Graph of the Function $G_0(x)$ for $x \in [0, 1]$.
 then $G_0$ is continuous, has period 1, and satisfies the equation
 
 $$
-\sum_{0 \leq n < N} (-1)^{s_2(3n)} = \frac{1}{3} \sum_{0 \leq n < 3N} (-1)^{s_2(n)} + N^{\frac{\log 3}{\log 4}} G_0\left(\frac{\log N}{\log 4}\right). \quad (3.30)
+\sum_{0 \leq n < N} (-1)^{s_2(3n)}
+= \frac{1}{3} \sum_{0 \leq n < 3N} (-1)^{s_2(n)}
++ N^{\frac{\log 3}{\log 4}} G_0\left(\frac{\log N}{\log 4}\right). \quad (3.30)
 $$
 
 Finally, since $(-1)^{s_2(n)}$ and $(-1)^{s_2(2n+1)}$ always have opposite signs, we get
@@ -4420,13 +4463,11 @@ Figure 3.3 is a graph of the function $G_0$.
 
 Finally, we apply the technique to the Rudin–Shapiro sequence.
 
-**Theorem 3.5.6** *Let $e_{2;11}(n)$ be the number of (possibly overlapping) 11’s in the base-2 representation of the integer $n$, and define $r_n = (-1)^{e_{2;11}(n)}$. Then there exists a continuous nowhere differentiable function $G_1$ of period 1 such that, for*
+**Theorem 3.5.6** *Let $e_{2;11}(n)$ be the number of (possibly overlapping) 11’s in the base-2 representation of the integer $n$, and define $r_n = (-1)^{e_{2;11}(n)}$. Then there exists a continuous nowhere differentiable function $G_1$ of period 1 such that, for* *all integers $N \geq 1$ we have*
 
 Figure 3.4: Graph of the Function $G_1(x)$ for $x \in [0, 1]$.
 
-[[figure: line graph of $G_1(x)$ for $x \in [0,1]$]]
-
-*all integers $N \geq 1$ we have*
+[[figure: line graph of $G_1(x)$ for $x \in [0, 1]$]]
 
 $$
 \sum_{0 \leq n < N} r_n = \sqrt{N}G_1\left(\frac{\log N}{\log 4}\right). \tag{3.32}
@@ -4464,8 +4505,6 @@ $$
 To show that $G_1$ is nowhere differentiable, we apply Theorem 3.5.3(i) with $\alpha = \frac{1}{2}$. ■
 
 Figure 3.4 is a graph of the function $G_1$.
-
-[[figure: graph of the function $G_1$]]
 
 ### 3.6 Base-$k$ Representation with Alternate Digit Sets
 
@@ -4540,15 +4579,21 @@ We are now ready to prove Theorem 3.6.2.
 
 Now suppose that conditions (a) and (b) hold. We wish to conclude that $D$ is basic for $k$. Define $f(j) = (j - \bar{j})/k$, where $\bar{j}$ is the unique member of $D$ congruent to $j \pmod{k}$. Define $f^0(j) = j$, and $f^s(j) = f(f^{s-1}(j))$ for $s \geq 1$. Clearly, if $f^{s+1}(j) = 0$ for some $s$, then
 
-$$j = \bar{j} + \overline{f(j)}k + \cdots + \overline{f^s(j)}k^s.$$
+$$
+j = \bar{j} + \overline{f(j)}k + \cdots + \overline{f^s(j)}k^s.
+$$
 
 Now for $|j|$ sufficiently large we have $f(j) < j$. Hence either there exists an $s$ with $f^s(j) = 0$, or there exist $s \geq 0$, $t \geq 1$ with $f^s(j) = f^{s+t}(j) = a$ for some $a \neq 0$. In the former case, we get a representation for $j$ that is necessarily unique. In the latter case, we have $f^t(a) = a$. Hence
 
-$$a = \bar{a} + \cdots + \overline{f^{t-1}(a)}k^{t-1} + ak^t,$$
+$$
+a = \bar{a} + \cdots + \overline{f^{t-1}(a)}k^{t-1} + ak^t,
+$$
 
 and so
 
-$$-a(k^t - 1) = \bar{a} + \cdots + \overline{f^{t-1}(a)}k^{t-1}.$$
+$$
+-a(k^t - 1) = \bar{a} + \cdots + \overline{f^{t-1}(a)}k^{t-1}.
+$$
 
 It follows that $-a(k^t - 1) \in D^t$, which contradicts (b). ■
 
@@ -4560,25 +4605,27 @@ In some of the previous sections we examined the properties of various represent
 
 Let $S$ be a commutative ring with unit element, let $k \in S$, and let $U = (1, k, k^2, \dots)$. We usually specify a digit set $D$ containing 0 and then define the set of valid representations to be
 
-$$R = \{\epsilon\} \cup (D \setminus \{0\})D^*.$$
+$$
+R = \{\epsilon\} \cup (D \setminus \{0\})D^*.
+$$
 
-We now generalize concept of complete residue systems, introduced in the previous section, to arbitrary commutative rings. We say that $D$ constitutes a *complete residue system* for $S \pmod{k}$ if $D$ satisfies the following two conditions.
+We now generalize concept of complete residue systems, introduced in the previous section, to arbitrary commutative rings. We say that $D$ constitutes a *complete residue system* for $S$ (mod $k$) if $D$ satisfies the following two conditions.
 
-(a) For each $s \in S$, there exists $d \in D$ such that $s \equiv d \pmod{k}$.
+(a) For each $s \in S$, there exists $d \in D$ such that $s \equiv d$ (mod $k$).
 
-(b) If $d,d' \in D$ and $d \ne d'$, then $d \not\equiv d' \pmod{k}$.
+(b) If $d,d' \in D$ and $d \ne d'$, then $d \not\equiv d'$ (mod $k$).
 
 We then have the following useful lemma.
 
 **Lemma 3.7.1** *Let $S$ be a ring with $D \subseteq S$ and $k \in S$. Let $\mathcal{N} = (U,D,R)$ be a numeration system with $U = (1,k,k^2,\ldots)$ and $R = \{\epsilon\} \cup (D \setminus \{0\})D^*$.*
 
-*(a) If $\mathcal{N}$ is complete then $D$ contains a complete residue system for $S \pmod{k}$.*
+*(a) If $\mathcal{N}$ is complete then $D$ contains a complete residue system for $S$ (mod $k$).*
 
 *(b) If $D$ is a complete residue system with $0 \in D$, and if $kx = ky$ in $S$ implies $x = y$ and $\mathcal{N}$ is complete, then $\mathcal{N}$ is unambiguous.*
 
-*Proof.* (a): Since $D$ is complete, any $s \in S$ has a representation $s = \sum_{0\leq i\leq r} a_i k^i$. Then the set of all possible values for $a_0$ contains a complete residue system, since $s \equiv a_0 \pmod{k}$.
+*Proof.* (a): Since $D$ is complete, any $s \in S$ has a representation $s = \sum_{0\leq i\leq r} a_i k^i$. Then the set of all possible values for $a_0$ contains a complete residue system, since $s \equiv a_0$ (mod $k$).
 
-(b): Suppose $D$ is a complete residue system for $S \pmod{k}$. Let $\sum_{0\leq i\leq r} a_i k^i$ and $\sum_{0\leq j\leq r'} a'_j k^j$ be two different representations for some $s \in S$, with $a_i,a'_j \in D$ for $0\leq i\leq r$, $0\leq j\leq r'$. Without loss of generality, we may assume that $r \leq r'$ and $r$ is the smallest among all elements with two different representations. Then we have $s \equiv a_0 \pmod{k}$, and $s \equiv a'_0 \pmod{k}$, so $a_0 \equiv a'_0 \pmod{k}$, and hence $a_0 = a'_0$. Now consider $x := \sum_{1\leq i\leq r} a_i k^{i-1}$ and $y = \sum_{1\leq j\leq r'} a'_j k^{j-1}$. We see that $kx = ky = s-a_0$. By the cancellation property, $x = y$. But then $x$ has two different representations and one is of shorter length than before, a contradiction. ■
+(b): Suppose $D$ is a complete residue system for $S$ (mod $k$). Let $\sum_{0\leq i\leq r} a_i k^i$ and $\sum_{0\leq j\leq r'} a'_j k^j$ be two different representations for some $s \in S$, with $a_i,a'_j \in D$ for $0\leq i\leq r$, $0\leq j\leq r'$. Without loss of generality, we may assume that $r \leq r'$ and $r$ is the smallest among all elements with two different representations. Then we have $s \equiv a_0$ (mod $k$), and $s \equiv a'_0$ (mod $k$), so $a_0 \equiv a'_0$ (mod $k$), and hence $a_0 = a'_0$. Now consider $x := \sum_{1\leq i\leq r} a_i k^{i-1}$ and $y = \sum_{1\leq j\leq r'} a'_j k^{j-1}$. We see that $kx = ky = s-a_0$. By the cancellation property, $x = y$. But then $x$ has two different representations and one is of shorter length than before, a contradiction. ■
 
 As an application, we prove the following:
 
@@ -4606,12 +4653,12 @@ while $N \ne 0$ do
 It is easy to see that if the algorithm terminates, then there exists $r$ such that
 
 $$
-N = \sum_{0 \leq i \leq r} a_i(-k)^i.
+N = \sum_{0\leq i\leq r} a_i(-k)^i.
 $$
 
-It remains to see that NEGBASEREP terminates. We do this by induction on $|N|$. It is easy to see that the algorithm terminates if $|N| \leq 1$. Otherwise, in step (2) we replace $N$ with $N' = -(N-a_i)/k$. Now if $N \notin \{0,-1\}$, we have $|N'| < |N|$, and the proof is complete.
+It remains to see that NEGBASEREP terminates. We do this by induction on $|N|$. It is easy to see that the algorithm terminates if $|N| \leq 1$. Otherwise, in step (2) we replace $N$ with $N' = -(N-a_i)/k$. Now if $N \notin \{0, -1\}$, we have $|N'| < |N|$, and the proof is complete.
 
-To see that the representation is unique, we just apply Lemma 3.7.1. $\blacksquare$
+To see that the representation is unique, we just apply Lemma 3.7.1. ■
 
 If $N = \sum_{0 \leq i \leq r} a_i(-k)^i$ and $a_r \ne 0$, we define $(N)_{-k}$ to be the string $a_ra_{r-1}\cdots a_1a_0$. Also, if $w = c_1c_2\cdots c_t$, we write $[w]_{-k}$ for the integer
 
@@ -4637,7 +4684,7 @@ $$
 
 a contradiction for $t = i + 1$.
 
-On the other hand, suppose $a_i a_{i+1} = 0$ for $2 \leq i < r$. Then the maximum possible value of $a_t F_t + \cdots + a_2 F_2$ clearly occurs when $a_t = 1$, $a_{t-1} = 0$, $a_{t-2} = 1$, $a_{t-3} = 0$, etc. But it is easy to prove by induction that $F_t + F_{t-2} + \cdots + F_2 = F_{t+1} - 1$ if $t$ is even, and $F_t + F_{t-2} + \cdots + F_3 = F_{t+1} - 1$ if $t$ is odd. $\blacksquare$
+On the other hand, suppose $a_i a_{i+1} = 0$ for $2 \leq i < r$. Then the maximum possible value of $a_t F_t + \cdots + a_2 F_2$ clearly occurs when $a_t = 1$, $a_{t-1} = 0$, $a_{t-2} = 1$, $a_{t-3} = 0$, etc. But it is easy to prove by induction that $F_t + F_{t-2} + \cdots + F_2 = F_{t+1} - 1$ if $t$ is even, and $F_t + F_{t-2} + \cdots + F_3 = F_{t+1} - 1$ if $t$ is odd. ■
 
 It follows from Theorem 3.8.1 that there is a one–one correspondence between the non-negative integers and representations of the form $\sum_{2 \leq i \leq r} a_i F_i$ with $a_i a_{i+1} = 0$ for $2 \leq i < r$. We write $(n)_F$ for $a_ra_{r-1}\cdots a_2$, the Fibonacci representation of $n$, and if $w = a_1a_2\cdots a_j \in \{0, 1\}^*$, we write $[w]_F = \sum_{1 \leq i \leq j} a_i F_{j-i+2}$.
 
@@ -4699,7 +4746,9 @@ $\blacksquare$
 
 In previous sections we have considered representations for integers or positive integers. In this section, we turn to representation of the Gaussian integers,
 
-$$\mathbb{Z}[i] = \{a + bi : a, b \in \mathbb{Z}\},$$
+$$
+\mathbb{Z}[i] = \{a + bi : a, b \in \mathbb{Z}\},
+$$
 
 where $i = \sqrt{-1}$. We confine our discussion to base sets consisting of the powers of a single Gaussian integer, $\theta$. As in previous sections, we seek representations that are natural and that represent each integer exactly once.
 
@@ -4715,15 +4764,21 @@ $$(a + bi - c)(d - ei) = (a - c)d + be + (bd + (c - a)e)i.$$
 
 It follows that
 
-$$a + bi - c = (f + gi)(d + ei),$$
+$$
+a + bi - c = (f + gi)(d + ei),
+$$
 
 where
 
-$$f = \frac{(a - c)d + be}{d^2 + e^2}$$
+$$
+f = \frac{(a - c)d + be}{d^2 + e^2}
+$$
 
 and
 
-$$g = \frac{bd + (c - a)e}{d^2 + e^2}.$$
+$$
+g = \frac{bd + (c - a)e}{d^2 + e^2}.
+$$
 
 Now let $c \equiv a + be\bar{d} \pmod{d^2 + e^2}$. For this choice of $c$, it is clear that $f \in \mathbb{Z}$. To see that $g \in \mathbb{Z}$, note that
 
@@ -4841,7 +4896,7 @@ The remaining possibility, $\theta = \pm i$, is easily seen not to be the base o
 
 It now remains to see that if $\theta = -A \pm i$, then the associated numeration system $\mathcal{N}$ is perfect. By Lemma 3.7.1 and Theorem 3.10.4, it suffices to show that each Gaussian integer possesses at least one representation. We first consider the case where $\theta = -A + i$.
 
-The idea behind the proof is the following: we first show how to express any $\alpha = \mathbb{Z}[i]$ in the form $\sum_{0 \leq i \leq r} c_i\theta^i$ where the $c_i$ are non-negative integers that are not necessarily less than $N(\theta)$. We call such a representation *unnormalized*. Next, we show how to convert this representation to a normalized one where the digits $c_i$ satisfy $0 \leq c_i \leq N(\theta)$ by a series of steps called the *clearing algorithm*.
+The idea behind the proof is the following: we first show how to express any $\alpha = \mathbb{Z}[i]$ in the form $\sum_{0 \leq i \leq r} c_i\theta^i$ where the $c_i$ are non-negative integers that are not necessarily less than $N(\theta)$. We call such a representation *unnormalized*. Next, we show how to convert this representation to a normalized one where the digits $c_i$ satisfy $0 \leq c_i < N(\theta)$ by a series of steps called the *clearing algorithm*.
 
 We start by obtaining an unnormalized representation. Let $\alpha = e + fi$. Let $c = e + Af$. Then a simple computation shows that $c + f\theta = e + fi = \alpha$. Now it is easy to see that $\theta^2 + 2A\theta + A^2 = -1$, so if $c < 0$ we may replace $c$ with $(-c)(\theta^2 + 2A\theta + A^2)$. Similarly, if $f < 0$ we may replace $f$ with $(-f)(\theta^2 + 2A\theta + A^2)$. Hence, we get a representation
 
@@ -5029,14 +5084,14 @@ $$
 
 $$
 \begin{aligned}
-P_{n+1}(x) &= P_n(x) + x^{2^n}Q_n(x), \\
-Q_{n+1}(x) &= P_n(x) - x^{2^n}Q_n(x).
+P_{n+1}(x) &= P_n(x) + x^{2^n} Q_n(x), \\
+Q_{n+1}(x) &= P_n(x) - x^{2^n} Q_n(x).
 \end{aligned}
 $$
 
 Prove the following:
 
-(a) $Q_n(x) = (-1)^n x^{2^{n-1}}P_n(-1/x)$ for $n \geq 0$.
+(a) $Q_n(x) = (-1)^n x^{2^{n-1}} P_n(-1/x)$ for $n \geq 0$.
 
 (b) $P_{n+1}(x) = P_n(x^2) + xP_n(-x^2)$ for $n \geq 0$.
 
@@ -5078,11 +5133,11 @@ over the alphabet $\Sigma_{10}$ defined by concatenating the base-10 representat
 
 28. Prove Theorem 3.6.1: if $k \geq 2$ is an integer, then every non-negative integer can be represented uniquely in the form $\sum_{0 \leq i \leq r} b_i k^i$, where $b_i \in \{1,2,\ldots,k\}$.
 
-29. (Lenard) Let $S$ be the set of non-negative real numbers whose representation in base $4$ uses only the digits $0$ and $1$.
+29. (Lenard) Let $S$ be the set of non-negative real numbers whose representation in base 4 uses only the digits 0 and 1.
 
 (a) Prove that if $x \in S$ and $y \in S$, and $x \neq y$, then $(x+y)/2 \notin S$.
 
-(b) Suppose that $T$ is a set with $S \subseteq T$, $S \neq T$. Show that there exist $x, y \in T$ with $x \neq y$ such that $(x+y)/2 \in T$.
+(b) Suppose that $T$ is a set with $S \subseteq T$, $S \ne T$. Show that there exist $x, y \in T$ with $x \ne y$ such that $(x+y)/2 \in T$.
 
 30. Show that the integers $\{0,1,\ldots,a^k-1\}$ can be partitioned into $a$ disjoint sets $S_1,S_2,\ldots,S_a$ such that for each $i$ ($0 \leq i < k$) the sum $\sum_{s\in S_j} s^i$ is independent of $j$.
 
@@ -5102,7 +5157,7 @@ $$
 
 34. Show that every power of $5$ has a multiple whose representation in base $10$ contains no zeros.
 
-35. (Knuth) Let $m$ and $n$ be non-negative integers, with Fibonacci representations $\sum_{2\leq i\leq r}a_iF_i$ and $\sum_{2\leq j\leq s}b_jF_j$, respectively. Show that the operation $\circ$ defined by
+35. (Knuth) Let $m$ and $n$ be non-negative integers, with Fibonacci representations $\sum_{2\leq i\leq r}a_iF_i$ and $\sum_{2\leq j\leq s}b_jF_j$, respectively. Show that the operation $\circ$ defined
 
 $$
 m\circ n=\sum_{2\leq i\leq r}\sum_{2\leq j\leq s}a_i b_j F_{i+j}
@@ -5137,7 +5192,7 @@ $$
 40. Let $k$ be an integer $\geq 1$, and let $X$ be an indeterminate. Show that
 
 $$
-\sum_{0 \leq j < 2^k} (-1)^{s_2(j)}(X+j)^k = (-1)^k \cdot k! \cdot 2^{k(k-1)/2}.
+\sum_{0\leq j<2^k}(-1)^{s_2(j)}(X+j)^k=(-1)^k\cdot k!\cdot 2^{k(k-1)/2}.
 $$
 
 41. (a) Give a simpler proof of Theorem 3.10.5 in the case of representation in base $-1+i$, following the sketch below: First, prove that a representation
@@ -5180,7 +5235,7 @@ $$
 
 Here $\ell_k$ is the base-$k$ length function, defined in Section 3.2.
 
-43. Let $g(n)$ denote the number of digits greater than 4 in the base-10 representation of $n$. Show that $\sum_{n\geq 1} g(n)/2^n=\frac{2}{9}$.
+43. Let $g(n)$ denote the number of digits greater than 4 in the base-10 representation of $n$. Show that $\sum_{n>1} g(n)/2^n=\frac{2}{9}$.
 
 44. (Segal and Lepp) Let $f(n)=\sum 1/k$, where the sum is over all integers $k\geq 1$ having no 0 in their base-$n$ representation. Show that $f(n)=n\log n+O(1/n)$.
 
@@ -5350,7 +5405,7 @@ Another notion is that of the *Niven number* – a positive integer $n$ such tha
 
 Finally, Wilansky [1982] introduced the concept of a *Smith number* – a positive integer $n$ such that $s_{10}(n) = \sum_{1 \leq i \leq r} e_i s_{10}(p_i)$, where the prime factorization of $n$ is $p_1^{e_1} \cdots p_j^{e_j}$. See, for example, Oltikar and Wayland [1983]; McDaniel and Yates [1989]. There is an evident generalization to bases other than 10. For a critical appraisal of the Smith-number literature, see Dudley [1994].
 
-Terr [1996] discussed those indices $k$ for which $s_{10}(F_k) = k$, where $F_k$ is the $k$th Fibonacci number.
+Tern [1996] discussed those indices $k$ for which $s_{10}(F_k) = k$, where $F_k$ is the $k$th Fibonacci number.
 
 3.3 The Rudin–Shapiro sequence was studied by Shapiro [1952] and later Rudin [1959]; they obtained the square-root property. However, the sequence appeared previously (in a somewhat disguised form) in papers of Golay [1949, 1951]. The Rudin–Shapiro polynomials appear in Problem 19 in Littlewood’s delightful book of unsolved problems [1968]. Edwards and Price [1970], Figà-Talamanca and Price [1973], McMullen and Price [1976], Allouche and Liardet [1991], and Mauclaire [1994] studied various generalizations of the Rudin–Shapiro construction to compact groups and to locally compact groups. Körner [1979] studied a generalization to finite abelian groups.
 
@@ -5376,7 +5431,7 @@ $$
 
 and the exponent $(\log 3)/(\log 4)$ is optimal.
 
-Kervaire, Saffari, and Vaillancourt [1986] found non-Rudin–Shapiro polynomials satisfying the Rudin–Shapiro identity $|P(e^{i\theta})|^2 + |Q(e^{i\theta})|^2 = \text{constant}$.
+Kervaire, Saffari, and Vaillancourt [1986] found non-Rudin–Shapiro polynomials satisfying the Rudin–Shapiro identity $|P(e^{i\theta})|^2 + |Q(e^{i\theta})|^2 =$ constant.
 
 Queffélec [1987a] studied the spectral properties of the dynamical system associated with the Rudin–Shapiro sequence.
 
@@ -5458,11 +5513,11 @@ Theorem 3.10.5 is due to Kátai and Szabó [1975]. Earlier, Penney [1965] stated
 
 Davio, Deschamps, and Gossart [1978] explored digit sets other than $\{0, 1, \ldots, N(\theta) - 1\}$ for base $\theta \in \mathbb{Z}[i]$. Among other things, they proved that every $\theta$ with $N(\theta) \geq 5$ has a digit set leading to a perfect numeration system.
 
-We can also consider representations of complex numbers (not just Gaussian integers) using positive and negative powers of a complex base. Kátai and Szabó [1975] proved that every complex number can be so represented in base $-A + i$, where $A \geq 2$ is an integer. However, the expansions need not be unique; for example, $(1 - 2i)/5$ has three different representations in base $-1+i$. Gilbert [1982b] described all numbers with multiple representations in base $-A+i$.
+We can also consider representations of complex numbers (not just Gaussian integers) using positive and negative powers of a complex base. Kátai and Szabó [1975] proved that every complex number can be so represented in base $-A + i$, where $A \geq 2$ is an integer. However, the expansions need not be unique; for example, $(1 - 2i)/5$ has three different representations in base $-1 + i$. Gilbert [1982b] described all numbers with multiple representations in base $-A + i$.
 
-For general complex bases (not necessarily of the form $-A+i$) the set of representable complex numbers often has a fractal structure, and in some cases it is possible to explicitly compute the fractal dimension. For papers along these lines, see Gilbert [1981b, 1982a, 1986, 1987], S. Ito [1989], and Thuswaldner [1998b]. For topological properties, see Akiyama and Thuswaldner [2000].
+For general complex bases (not necessarily of the form $-A + i$) the set of representable complex numbers often has a fractal structure, and in some cases it is possible to explicitly compute the fractal dimension. For papers along these lines, see Gilbert [1981b, 1982a, 1986, 1987], S. Ito [1989], and Thuswaldner [1998b]. For topological properties, see Akiyama and Thuswaldner [2000].
 
-Robert [1994] studied a numeration system for $\mathbb{Q}(\sqrt{-3})$ with base $\sqrt{-3}$ and digits $\{0, 1, (1+\sqrt{-3})/2\}$.
+Robert [1994] studied a numeration system for $\mathbb{Q}(\sqrt{-3})$ with base $\sqrt{-3}$ and digits $\{0, 1, (1 + \sqrt{-3})/2\}$.
 
 4
 
@@ -5501,11 +5556,13 @@ $F \subseteq Q$ is the set of accepting states.
 
 Figure 4.1: DFA Accepting Strings with No Two Consecutive 1’s.
 
-[[figure: DFA transition diagram with initial arrow to accepting state $q_0$, accepting state $q_1$, and nonaccepting state $q_2$; $q_0$ loops on 0 and transitions to $q_1$ on 1; $q_1$ transitions to $q_0$ on 0 and to $q_2$ on 1; $q_2$ loops on 0 and 1.]]
+[[figure: DFA transition diagram with initial arrow to accepting state $q_0$, accepting state $q_1$, and nonaccepting state $q_2$; $q_0$ loops on $0$ and transitions to $q_1$ on $1$; $q_1$ transitions to $q_0$ on $0$ and to $q_2$ on $1$; $q_2$ loops on $0,1$.]]
 
 Note that a DFA is assumed to be *complete*, i.e., $\delta$ is defined for all pairs in its range. In order to formally define acceptance by a DFA, we need to extend the domain of $\delta$ to $Q \times \Sigma^*$. We do this as follows: first, we define $\delta(q, \epsilon) = q$ for all $q \in Q$, and define $\delta(q, xa) = \delta(\delta(q, x), a)$ for all $q \in Q$, $x \in \Sigma^*$, and $a \in \Sigma$. Then $L(M)$, the language accepted by $M$, is defined to be
 
-$$L(M) = \{w \in \Sigma^* : \delta(q_0, w) \in F\}.$$
+$$
+L(M) = \{w \in \Sigma^* : \delta(q_0, w) \in F\}.
+$$
 
 We call a state $q$ of a DFA *reachable* if there exists $x \in \Sigma^*$ such that $\delta(q_0, x) = q$, and *unreachable* otherwise. Clearly, unreachable states may be deleted without changing the language accepted by a DFA.
 
@@ -5521,13 +5578,11 @@ First, however, we prove some closure properties of the languages accepted by DF
 
 **Theorem 4.1.2** *Let $L_1, L_2 \subseteq \Sigma^*$ be languages accepted by DFAs with $m$ states and $n$ states, respectively. Then $L_1 \cap L_2$ and $L_1 \cup L_2$ can be accepted by DFAs with $mn$ states.*
 
-*Proof.* Let $L_1 = L(M_1)$ and $L_2 = L(M_2)$, where $M_1 = (Q_1, \Sigma, \delta_1, q_1, F_1)$ and $M_2 = (Q_2, \Sigma, \delta_2, q_2, F_2)$. We construct a new DFA $M$ whose state set is the direct product of the state sets of $M_1$ and $M_2$. Hence, states of $M$ are ordered pairs of the form $[p, q]$. In the first component, we simulate the computation of $M_1$, and in the second component, we simulate the computation of $M_2$. More formally, let
+*Proof.* Let $L_1 = L(M_1)$ and $L_2 = L(M_2)$, where $M_1 = (Q_1, \Sigma, \delta_1, q_1, F_1)$ and $M_2 = (Q_2, \Sigma, \delta_2, q_2, F_2)$. We construct a new DFA $M$ whose state set is the direct product of the state sets of $M_1$ and $M_2$. Hence, states of $M$ are ordered pairs of the form $[p, q]$. In the first component, we simulate the computation of $M_1$, and in the second component, we simulate the computation of $M_2$. More formally, let $M = (Q_1 \times Q_2, \Sigma, \delta, [q_1, q_2], F)$, where $\delta([p, q], a) = [\delta_1(p, a), \delta_2(q, a)]$ and $F = F_1 \times F_2$. It is now easy to see that $L(M) = L_1 \cap L_2$.
 
 Figure 4.2: NFA Accepting $L_k = \{0, 1\}^*1\{0, 1\}^k$.
 
 [[figure: NFA diagram with $q_0$ looping on $0,1$, a $1$-labeled transition to $q_1$, successive $0,1$-labeled transitions through $q_2$ and an ellipsis to accepting $q_{k+1}$]]
-
-$M = (Q_1 \times Q_2, \Sigma, \delta, [q_1, q_2], F)$, where $\delta([p, q], a) = [\delta_1(p, a), \delta_2(q, a)]$ and $F = F_1 \times F_2$. It is now easy to see that $L(M) = L_1 \cap L_2$.
 
 The proof for union is similar, except now we define $F = (F_1 \times Q_2) \cup (Q_1 \times F_2)$. ■
 
@@ -5630,7 +5685,9 @@ An equivalence relation on $\Sigma^*$ is said to be *right-invariant* if $x R y$
 
 *Proof.* (a) $\Longrightarrow$ (b): Let $L$ be accepted by a DFA $M$, where $M = (Q, \Sigma, \delta, q_0, F)$. Let $E$ be the equivalence relation defined by $x E y$ if and only if $\delta(q_0, x) = \delta(q_0, y)$. Then $E$ is right-invariant, since
 
-$$\delta(q_0, xz) = \delta(\delta(q_0, x), z) = \delta(\delta(q_0, y), z) = \delta(q_0, yz)$$
+$$
+\delta(q_0, xz) = \delta(\delta(q_0, x), z) = \delta(\delta(q_0, y), z) = \delta(q_0, yz)
+$$
 
 for all $z \in \Sigma^*$. The relation $E$ is of finite index, since it is bounded above by $\operatorname{Card} Q$. Also, we have $L = \bigcup_{\delta(q_0,x)\in F} [x]$, where $[x]$ is the equivalence class containing $x$.
 
@@ -5733,7 +5790,9 @@ Another effective tool for proving languages nonregular is the Myhill–Nerode t
 
 **Example 4.2.3** Let us prove that
 
-$$L = \{1^j0^j : j \geq 0\}$$
+$$
+L = \{1^j0^j : j \geq 0\}
+$$
 
 is not regular, using the Myhill–Nerode theorem. Then we claim that, for $j \geq 0$, the equivalence classes $\{[1^j] : j \geq 0\}$ of the relation $R_L$ are pairwise distinct. To see this, let $k \ne j$. Then $1^j0^j \in L$, but $1^k0^j \notin L$. Since there are infinitely many equivalence classes, $L$ cannot be regular.
 
@@ -5741,19 +5800,27 @@ Finally, it may sometimes be useful to apply the fact that regular languages are
 
 **Example 4.2.4** Let us prove that
 
-$$L = \{x x^R w : x, w \in \{a, b\}^+\}$$
+$$
+L = \{x x^R w : x, w \in \{a, b\}^+\}
+$$
 
 is not regular. Suppose it were. Then
 
-$$L' = L \cap (ab)^+ (ba)^+$$
+$$
+L' = L \cap (ab)^+ (ba)^+
+$$
 
 would also be regular. But it is not hard to see that
 
-$$L' = \{(ab)^m (ba)^n : 1 \leq m < n\}.$$
+$$
+L' = \{(ab)^m (ba)^n : 1 \leq m < n\}.
+$$
 
 Define $\varphi(c) = ab$ and $\varphi(d) = ba$. Then by Theorem 4.1.7,
 
-$$\varphi^{-1}(L') = \{c^m d^n : 1 \leq m < n\}$$
+$$
+\varphi^{-1}(L') = \{c^m d^n : 1 \leq m < n\}
+$$
 
 would be regular. But a simple argument using the pumping lemma shows it is not.
 
@@ -5762,10 +5829,6 @@ would be regular. But a simple argument using the pumping lemma shows it is not.
 In Section 4.1 we introduced the basic finite automaton model, which either accepts or rejects any given input string. Another way to look at this model is that a given DFA computes a function $f : \Sigma^* \rightarrow \{0, 1\}$, where 1 represents acceptance and 0 rejection. We are now interested in more general models of function computation by finite automata.
 
 Informally, this is how an automaton computes a function: the string $w$ is input, and the automaton moves from state to state according to its transition function $\delta$, while reading the symbols of $w$. When the end of the string is reached, the automaton halts in a state $q$. At this point the automaton outputs the symbol $\tau(q)$, where $\tau$ is the output mapping.
-
-Figure 4.6: DFAO Computing the mod-2 Sum of its Input Bits.
-
-[[figure: A two-state DFAO diagram with an initial arrow into $q_0/0$, a 0-labeled loop on each state, and 1-labeled arrows in both directions between $q_0/0$ and $q_1/1$.]]
 
 More formally, a *deterministic finite automaton with output* (DFAO) is defined to be a 6-tuple
 
@@ -5881,7 +5944,7 @@ F'' &= \{[q,q',\epsilon,0] : q\in F\}.
 \end{aligned}
 $$
 
-The idea behind this construction is as follows: if $w \in T(L)$, then there is a word $x \in L$ such that $w = T(x)$. Let $x = x_1x_2\cdots x_r$, with $x_i \in \Sigma$, and let $w_i \in \Delta^*$ be the output of $T$ on $x_i$, so that $w = w_1w_2\cdots w_r$. On input $w_i$, $M''$ simulates $M$ on the (guessed) word $x$; this is done in the first component of states of $M''$. $M''$ also simulates the computation of $T$ on $x$; this is done in the second component of states of $M''$. The third component is used to keep track of what letters of $x$ have been guessed; it is initially $\epsilon$. When a letter $a$ is guessed, it changes to $a$. The fourth component keeps track of how many letters of $w_i$ have been seen so far; it is initially $0$, and is incremented each time the next letter of $w_i$ is seen. Eventually the fourth component becomes $|w_i|$; at this point, there is an $\epsilon$-transition that resets the third component to $\epsilon$ and the fourth component to $0$, advancing the states in the first and second components at the same time.
+The idea behind this construction is as follows: if $w \in T(L)$, then there is a word $x \in L$ such that $w = T(x)$. Let $x = x_1x_2\cdots x_r$, with $x_i \in \Sigma$, and let $w_i \in \Delta^*$ be the output of $T$ on $x_i$, so that $w = w_1w_2\cdots w_r$. On input $w_i$, $M''$ simulates $M$ on the (guessed) word $x$; this is done in the first component of states of $M''$. $M''$ also simulates the computation of $T$ on $x$; this is done in the second component of states of $M''$. The third component is used to keep track of what letters of $x$ have been guessed; it is initially $\epsilon$. When a letter $a$ is guessed, it changes to $a$. The fourth component keeps track of how many letters of $w_i$ have been seen so far; it is initially 0, and is incremented each time the next letter of $w_i$ is seen. Eventually the fourth component becomes $|w_i|$; at this point, there is an $\epsilon$-transition that resets the third component to $\epsilon$ and the fourth component to 0, advancing the states in the first and second components at the same time.
 
 The formal proof is a bit messy. Here is just a sketch: we claim that $T(L) = L(M'')$. First, let us prove that $T(L) \subseteq L(M'')$. If $w \in T(L)$, then there exists an $x \in L$ such that $w = T(x)$. Let $k_i = |w_i|$. Now on input $x$, $M$ successively enters states $p_0 = q_0$, $p_1,\ldots,p_r$, and $p_r \in F$. Also, $T$ enters states $p'_0 = q'_0$, $p'_1,\ldots,p'_r$ and emits outputs $w_1,w_2,\ldots,w_r$, where $w_i = \lambda(p'_{i-1},x_i)$. Then, on input $w$, $M''$ enters states
 
@@ -5933,7 +5996,9 @@ $$
 
 Then if $T = (Q, \Sigma, \delta, q_0, \Delta, \lambda)$, we leave it to the reader to verify that
 
-$$T((n)_k^R 0) = w,$$
+$$
+T((n)_k^R 0) = w,
+$$
 
 where $[w^R]_k = n + 1$. Let $L' = T(L^R 0)$. By Theorems 4.3.5 and 4.3.6 we know that $L'$ is regular. Then so is $\left(L'/0^*\right)^R \cap C_k = \{(n + 1)_k : n \in S\}$, where $C_k$ is defined as in Section 3.1. ■
 
@@ -5967,7 +6032,7 @@ $V$ is a finite set of variables.
 
 $\Sigma$ is a finite set of terminals.
 
-$P$ is a set of rewriting rules called *productions*; it consists of finitely many pairs of the form $(A, \alpha)$ where $A \in V$ and $\alpha \in (V \cup \Sigma)^*$. Productions are typically written in the form $A \rightarrow \alpha$.
+$P$ is a set of rewriting rules called *productions*; it consists of finitely many pairs of the form $(A, \alpha)$ where $A \in V$ and $\alpha \in (V \cup \Sigma)^*$. Productions are typically written in the form $A \to \alpha$.
 
 $S$ is a distinguished variable called the *start symbol*.
 
@@ -6158,7 +6223,7 @@ A very famous problem, known as Hilbert’s tenth problem, is the following: giv
 
 5. Let $M = (Q, \Sigma, \delta, q_0, F)$ be a DFA. We say two states $p, q \in Q$ are distinguishable if there exists $x \in \Sigma^*$ such that exactly one of $\delta(p, x), \delta(q, x)$ is in $F$; otherwise they are indistinguishable. We say $p, q$ are $k$-distinguishable if there exists such an $x$ with $|x| \leq k$; otherwise they are $k$-indistinguishable.
 
-(a) If $p, q$ are states that are $k$-indistinguishable, then $p, q$ are $(k+1)$-indistinguishable if and only if $\delta(p,a), \delta(q,a)$ are $k$-indistinguishable for all $a \in \Sigma$.
+(a) If $p, q$ are states that are $k$-indistinguishable, then $p, q$ are $(k + 1)$-indistinguishable if and only if $\delta(p, a), \delta(q, a)$ are $k$-indistinguishable for all $a \in \Sigma$.
 
 (b) The states $p, q$ are indistinguishable if and only if they are $k$-indistinguishable, where $k = (\operatorname{Card} Q) - 2$.
 
@@ -6190,7 +6255,7 @@ is regular if and only if $a_1a_2a_3\cdots$ is ultimately periodic.
 
 Show that any NFA accepting $L$ has at least $n$ states.
 
-13. Use the state elimination technique of Theorem 4.1.5 to find regular expressions for the set of strings over $\{0,1\}$ having an even (resp., odd) number of occurrences of the subword $11$. (As in Section 3.3, these occurrences may be overlapping.)
+13. Use the state elimination technique of Theorem 4.1.5 to find regular expressions for the set of strings over $\{0,1\}$ having an even (resp., odd) number of occurrences of the subword 11. (As in Section 3.3, these occurrences may be overlapping.)
 
 14. Given a DFA $M$, describe an efficient procedure for determining $t_n := |\Sigma^n \cap L(M)|$. Also describe an efficient procedure for computing the $i$th string of length $n$ in $L(M)$, in lexicographic order.
 
@@ -6254,13 +6319,11 @@ If $M$ is as above, we say $M$ *generates* the sequence $(a_n)_{n \geq 0}$. Note
 
 Dozens of sequences of mathematical interest turn out to be $k$-automatic for some integer $k \geq 2$, including some that we already have seen in this book. We consider some examples.
 
-**Example 5.1.2 (The Thue–Morse Sequence)** This sequence $\mathbf{t} = (t_n)_{n \geq 0}$, already introduced in Section 1.6, counts the number of 1’s (mod 2) in the base-2
+**Example 5.1.2 (The Thue–Morse Sequence)** This sequence $\mathbf{t} = (t_n)_{n \geq 0}$, already introduced in Section 1.6, counts the number of 1’s (mod 2) in the base-2 representation of $n$. Here are the first few terms:
 
 Figure 5.1: Automaton Generating the Thue–Morse Sequence.
 
 [[figure: Two states labeled $q_0/0$ and $q_1/1$, each with a loop labeled 0; arrows labeled 1 go between the states in both directions; an initial arrow enters $q_0/0$.]]
-
-representation of $n$. Here are the first few terms:
 
 $$
 \begin{aligned}
@@ -6306,7 +6369,7 @@ $$
 
 Figure 5.2: DFAO Generating the Rudin–Shapiro Sequence.
 
-[[figure: A four-state DFAO with states $00/1$, $01/1$, $11/-1$, and $10/-1$ arranged from left to right, with a start arrow, loops labeled $0$, and paired transitions between adjacent states.]]
+[[figure: A four-state DFAO with states $00/1$, $01/1$, $11/-1$, and $10/-1$ arranged from left to right, with a start arrow, loops labeled 0, and paired transitions between adjacent states.]]
 
 Figure 5.3: Space-filling Curve Derived from the Rudin–Shapiro Sequence.
 
@@ -6343,7 +6406,7 @@ $$
 \begin{aligned}
 n &= 0\ 1\ 2\ 3\ 4\ 5\ 6\ 7\ 8\ 9\ 10\ 11\ 12\ 13\ 14\ 15\ \dots\\
 r_n &= 1\ 1\ 1\ -1\ 1\ 1\ -1\ 1\ 1\ 1\ 1\ -1\ -1\ -1\ +1\ -1\ \dots\\
-d_{n+1} &= R\ L\ L\ R\ R\ R\ L\ L\ R\ L\ L\ L\ R\ R\ L\ R\ \dots
+d_{n+1} &= R\ \llcorner\ \llcorner\ R\ R\ R\ \llcorner\ \llcorner\ R\ \llcorner\ \llcorner\ \llcorner\ R\ R\ \llcorner\ R\ \dots
 \end{aligned}
 $$
 
@@ -6372,7 +6435,9 @@ Figure 5.7: 2-DFAO for the Paperfolding Sequence.
 
 [[figure: Four-state automaton with states $A/1$, $B/1$, $C/-1$, and $D/-1$, labeled transitions 0 and 1, self-loops, and an initial arrow into $A/1$.]]
 
-There is another interesting method to generate the regular paperfolding sequence, called the *Toeplitz* construction. Start with the following infinite periodic word, of period length 4, over $\{-1, 0, +1\}$,
+There is another interesting method to generate the regular paperfolding se-
+quence, called the *Toeplitz* construction. Start with the following infinite periodic
+word, of period length 4, over $\{-1, 0, +1\}$,
 
 $$
 w = +1\ 0\ -1\ 0\ +1\ 0\ -1\ 0\ \dots.
@@ -6386,13 +6451,11 @@ $$
 
 Continue iterating this transformation; in the limit we get the paperfolding sequence $\mathbf{R}$. For a proof, see Exercise 7.
 
-**Example 5.1.7 (The Baum–Sweet Sequence)** This sequence $\mathbf{b} = (b_n)_{n \geq 0}$ takes the value 1 if the binary representation of $n$ contains no block of consecutive 0's of
+**Example 5.1.7 (The Baum–Sweet Sequence)** This sequence $\mathbf{b} = (b_n)_{n \geq 0}$ takes the value 1 if the binary representation of $n$ contains no block of consecutive 0's of odd length, and 0 otherwise. Here are the first few terms of this sequence:
 
 Figure 5.8: 2-DFAO for the Baum–Sweet Sequence.
 
 [[figure: A state diagram with an initial arrow into A/1; A loops on 0 and goes to B/1 on 1; B loops on 1 and goes to C/0 on 0; C goes back to B on 0 and to D/0 on 1; D loops on 0,1.]]
-
-odd length, and 0 otherwise. Here are the first few terms of this sequence:
 
 $$n = 0 \ 1 \ 2 \ 3 \ 4 \ 5 \ 6 \ 7 \ 8 \ 9 \ 10 \ 11 \ 12 \ 13 \ 14 \ 15 \ 16 \ 17 \ 18 \ 19 \ 20 \dots$$
 
@@ -6477,7 +6540,7 @@ Another variation on the automatic sequence concept is to allow the DFAO to proc
 
 (2) There exists a $k$-DFAO $M=(Q,\Sigma_k,\delta,q_0,\Delta,\tau)$ such that $a_n=\tau(\delta(q_0,w^R))$ for all $n\geq 0$ and all $w\in\Sigma_k^*$ such that $[w]_k=n$.
 
-(3) There exists a $k$-DFAO $M'=(Q',\Sigma_k,\delta',q'_0,\Delta,\tau')$ such that $a_n=\tau'(\delta'(q'_0,(n)_k^R))$ for all $n\geq 0$.
+(3) There exists a $k$-DFAO $M'=(Q',\Sigma_k,\delta',q'_0,\Delta,\tau')$ such that $a_n=\tau(\delta(q_0,(n)_k^R))$ for all $n\geq 0$.
 
 *Proof.* (1) $\Longrightarrow$ (2): Let $(a_n)_{n\geq 0}$ be a $k$-automatic sequence. By Theorem 4.3.3, the function $f^R$ that maps $w^R$ to $a_{[w]_k}$ is a finite-state function, so there exists a DFAO that computes it.
 
@@ -6497,24 +6560,22 @@ $$
 w\in\Sigma_k^*=\{0,1,\ldots,k-1\}^*,
 $$
 
-and $w = 0^i a_1a_2 \cdots a_r$ where $a_1 \ne 0$, then we write $\operatorname{rlz}(w) = a_1a_2 \cdots a_r$. Similarly, if $w = a_1a_2 \cdots a_r0^i$ where $a_r \ne 0$, then we write $\operatorname{rtz}(w) = a_1a_2 \cdots a_r$.
+and \(w = 0^i a_1a_2 \cdots a_r\) where \(a_1 \ne 0\), then we write \(\operatorname{rlz}(w) = a_1a_2 \cdots a_r\). Similarly, if \(w = a_1a_2 \cdots a_r0^i\) where \(a_r \ne 0\), then we write \(\operatorname{rtz}(w) = a_1a_2 \cdots a_r\). For a language \(L\) we write \(\operatorname{rlz}(L) = \{\operatorname{rlz}(w) : w \in L\}\) and \(\operatorname{rtz}(L) = \{\operatorname{rtz}(w) : w \in L\}\).
 
-For a language $L$ we write $\operatorname{rlz}(L) = \{\operatorname{rlz}(w) : w \in L\}$ and $\operatorname{rtz}(L) = \{\operatorname{rtz}(w) : w \in L\}$.
+**Lemma 5.2.5** *If \(L\) is a regular language, then so are \(\operatorname{rlz}(L)\) and \(\operatorname{rtz}(L)\).*
 
-**Lemma 5.2.5** *If $L$ is a regular language, then so are $\operatorname{rlz}(L)$ and $\operatorname{rtz}(L)$.*
+*Proof.* We have \(\operatorname{rlz}(L) = (L^R / 0^*)^R \cap C_k\), where \(C_k := \{\epsilon\} \cup (\Sigma_k \setminus \{0\})\Sigma_k^*\), and regular languages are closed under intersection, reversal, and quotient.
 
-*Proof.* We have $\operatorname{rlz}(L) = (L^R / 0^*)^R \cap C_k$, where $C_k := \{\epsilon\} \cup (\Sigma_k \setminus \{0\})\Sigma_k^*$, and regular languages are closed under intersection, reversal, and quotient.
+Similarly, \(\operatorname{rtz}(L) = (L / 0^*) \cap (C_k)^R\). ■
 
-Similarly, $\operatorname{rtz}(L) = (L / 0^*) \cap (C_k)^R$. ■
+Our second lemma provides a useful alternate characterization of automatic sequences. Let \(\mathbf{a} = (a_n)_{n\geq 0}\) be a sequence over \(\Delta\), let \(k\) be an integer \(\geq 2\), and let \(d \in \Delta\). We define the \(k\)-fiber \(I_k(\mathbf{a},d)\) to be the set \(\{(n)_k : a_n = d\}\).
 
-Our second lemma provides a useful alternate characterization of automatic sequences. Let $\mathbf{a} = (a_n)_{n\geq 0}$ be a sequence over $\Delta$, let $k$ be an integer $\geq 2$, and let $d \in \Delta$. We define the $k$-fiber $I_k(\mathbf{a},d)$ to be the set $\{(n)_k : a_n = d\}$.
+**Lemma 5.2.6** *Let \(\mathbf{a} = (a_n)_{n\geq 0}\). Then \(\mathbf{a}\) is \(k\)-automatic if and only if each of the fibers \(I_k(\mathbf{a},d)\) is a regular language for all \(d \in \Delta\).*
 
-**Lemma 5.2.6** *Let $\mathbf{a} = (a_n)_{n\geq 0}$. Then $\mathbf{a}$ is $k$-automatic if and only if each of the fibers $I_k(\mathbf{a},d)$ is a regular language for all $d \in \Delta$.*
-
-*Proof.* $\Longrightarrow$: Let $(a_n)_{n\geq 0}$ be generated by the $k$-DFAO $M = (Q, \Sigma_k, \delta, q_0, \Delta, \tau)$. Then the language
+*Proof.* \(\Longrightarrow\): Let \((a_n)_{n\geq 0}\) be generated by the \(k\)-DFAO \(M = (Q, \Sigma_k, \delta, q_0, \Delta, \tau)\). Then the language
 
 $$
-J_k(d) = \{w \in \Sigma_k^* : \tau(\delta(q_0,w)) = d\}
+J_k(d) = \{w \in \Sigma_k^* : \tau(\delta(q_0, w)) = d\}
 $$
 
 is evidently regular, as it is the union of regular languages:
@@ -6523,15 +6584,15 @@ $$
 J_k(d) = \bigcup_{\substack{q \\ \tau(q)=d}} \{w \in \Sigma_k^* : \delta(q_0,w)=q\}.
 $$
 
-Now $J_k(d) \cap C_k$ is a regular language, by Theorem 4.1.2, and $I_k(\mathbf{a},d) = J_k(d) \cap C_k$.
+Now \(J_k(d) \cap C_k\) is a regular language, by Theorem 4.1.2, and \(I_k(\mathbf{a}, d) = J_k(d) \cap C_k\).
 
-$\Longleftarrow$: Suppose that $I_k(\mathbf{a},d) = \{(n)_k : a_n = d\}$ is regular for all $d \in \Delta = \{1, 2, \ldots, r\}$, (renaming if necessary). Then so is $I'_k(i) := 0^* I_k(\mathbf{a},i)$, and the $I'_k(i)$ are disjoint and partition $\Sigma_k^*$. Using Theorem 4.3.2, we conclude that $(a_n)_{n\geq 0}$ is $k$-automatic. ■
+\(\Longleftarrow\): Suppose that \(I_k(\mathbf{a},d) = \{(n)_k : a_n = d\}\) is regular for all \(d \in \Delta = \{1, 2, \ldots, r\}\), (renaming if necessary). Then so is \(I'_k(i) := 0^* I_k(\mathbf{a},i)\), and the \(I'_k(i)\) are disjoint and partition \(\Sigma_k^*\). Using Theorem 4.3.2, we conclude that \((a_n)_{n\geq 0}\) is \(k\)-automatic. ■
 
-We are now ready to prove a theorem on bijective base-$k$ representations.
+We are now ready to prove a theorem on bijective base-\(k\) representations.
 
-**Theorem 5.2.7** *Let $\langle n \rangle_k$ denote the bijective representation of $n$ in base $k$ using the digits in $\{1, 2, \ldots, k\}$, as discussed in Theorem 3.6.1. Then $\mathbf{a} = (a_n)_{n\geq 0}$ is a $k$-automatic sequence if and only if there exists a DFAO $M = (Q, \{1, 2, \ldots, k\}, \delta, q_0, \Delta, \tau)$ such that $a_n = \tau(\delta(q_0,\langle n \rangle_k))$ for all $n \geq 0$.*
+**Theorem 5.2.7** *Let \(\langle n \rangle_k\) denote the bijective representation of \(n\) in base \(k\) using the digits in \(\{1, 2, \ldots, k\}\), as discussed in Theorem 3.6.1. Then \(\mathbf{a} = (a_n)_{n\geq 0}\) is a \(k\)-automatic sequence if and only if there exists a DFAO \(M = (Q, \{1, 2, \ldots, k\}, \delta, q_0, \Delta, \tau)\) such that \(a_n = \tau(\delta(q_0,\langle n \rangle_k))\) for all \(n \geq 0\).*
 
-*Proof.* Here is an overview of the proof. We use Lemma 5.2.6 to look at the fibers $I_k(\mathbf{a},d)$ corresponding to the base-$k$ expansions of the integers $n$ for which $a_n = d$.
+*Proof.* Here is an overview of the proof. We use Lemma 5.2.6 to look at the fibers \(I_k(\mathbf{a},d)\) corresponding to the base-\(k\) expansions of the integers \(n\) for which \(a_n = d\).
 
 Figure 5.11: Transducer from Bijective to Ordinary Base-$k$ Representation.
 
@@ -6565,7 +6626,7 @@ $\Longleftarrow$: Similarly, if $(a_n)_{n \geq 0}$ is $k$-automatic, then $I_k(\
 $$
 \begin{aligned}
 I'_k(\mathbf{a}, d) &= \{\langle n\rangle_k : a_n = d\}\\
-&= \operatorname{rlz}(T^{-1}(I_k(\mathbf{a}, d)^R)^R),
+&= \operatorname{rlz}(T^{-1}(I_k(\mathbf{a}, d)^R 0)^R),
 \end{aligned}
 $$
 
@@ -6577,13 +6638,13 @@ We have defined a sequence $(a_n)_{n \geq 0}$ to be $k$-automatic if there exist
 
 As we have seen in Theorem 3.7.2, if $k \geq 2$ is an integer, then every integer can be uniquely represented (up to leading zeros) in the form $\sum_{0 \leq i \leq r} a_i(-k)^i$, where $a_i \in \{0, 1, \ldots, k - 1\}$. This leads to the following generalization of automatic sequences to the two-sided case:
 
-**Definition 5.3.1** We say a two-sided infinite sequence $(a_n)_{n \in \mathbb{Z}}$ is $k$-automatic if there exists a $k$-DFAO $M = (Q, \Sigma_k, \delta, q_0, \Delta, \tau)$ such that $a_n = \tau(\delta(q_0, (n)_{-k}))$ for all $n \in \mathbb{Z}$.
+**Definition 5.3.1** We say a two-sided infinite sequence $(a_n)_{n\in\mathbb{Z}}$ is $k$-automatic if there exists a $k$-DFAO $M = (Q, \Sigma_k, \delta, q_0, \Delta, \tau)$ such that $a_n = \tau(\delta(q_0, (n)_{-k}))$ for all $n \in \mathbb{Z}$.
 
 We then have the following theorem:
 
-**Theorem 5.3.2** *A two-sided infinite sequence $(a_n)_{n \in \mathbb{Z}}$ is $(-k)$-automatic if and only if both subsequences $(a_n)_{n \geq 0}$ and $(a_{-n})_{n \geq 0}$ are $k$-automatic.*
+**Theorem 5.3.2** *A two-sided infinite sequence $(a_n)_{n\in\mathbb{Z}}$ is $(-k)$-automatic if and only if both subsequences $(a_n)_{n\geq 0}$ and $(a_{-n})_{n\geq 0}$ are $k$-automatic.*
 
-*Proof.* We first note that an analogue of Lemma 5.2.6 also holds when $k \leq -2$; i.e., a two-sided sequence $(a_n)_{n \in \mathbb{Z}}$ is $(-k)$-automatic ($k \geq 2$) if and only if the each of the fibers
+*Proof.* We first note that an analogue of Lemma 5.2.6 also holds when $k \leq -2$; i.e., a two-sided sequence $(a_n)_{n\in\mathbb{Z}}$ is $(-k)$-automatic ($k \geq 2$) if and only if the each of the fibers
 
 $$
 I_{-k}(\mathbf{a}, d) = \{(n)_{-k} : a_n = d\}
@@ -6597,7 +6658,7 @@ More precisely, the input to our transducer will be $(n)_k^R 00$, and the output
 
 Figure 5.12: Transducers for Converting from Base-$k$ to Base-$(-k)$ Representation.
 
-[[figure: Two finite-state transducers with states “even 0”, “odd 0”, “even 1”, and “odd −1”; upper transitions labeled $d/d$, $(d \geq 1)/(k-d)$, and $(k-1)/0$, lower reverse transitions labeled $0/0$, $(d < k-1)/(d+1)$, and $d/(k-1-d)$, with incoming arrows marked “$n$ positive” and “$-n$ negative”.]]
+[[figure: A diagram of four states from left to right, “even 0”, “odd 0”, “even 1”, and “odd $-1$”. Incoming arrows are labeled “$n$ positive” and “$-n$ negative”. The arrows are labeled $d/d$, $(d \geq 1)/(k-d)$, $(k-1)/0$, $0/0$, $(d < k-1)/(d+1)$, and $d/(k-1-d)$.]]
 
 We leave it to the reader to verify that the transducer $T$ does indeed map $(n)_k^R 00$ to one of $(n)_{-k}^R\{\epsilon, 0, 00\}$, for $n \geq 0$. (It may be helpful to observe that $T$ keeps track of the parity of the position, as well as the “carry” to the next place.) Similarly, by starting at the indicated state, the transducer $T'$ converts $(n)_k^R 00$ to one of $(-n)_{-k}^R\{\epsilon, 0, 00\}$.
 
@@ -6665,7 +6726,7 @@ $$
 
 which shows that both $(a_n)_{n\geq 0}$ and $(a_{-n})_{n\geq 0}$ are $k$-automatic. This completes the proof. ■
 
-**Example 5.3.3** We present an analogue to the Thue–Morse sequence in base $-2$. Define $s_{-2}(n)$ to be the sum of the base-$(-2)$ digits of $n$. Then $s_{-2}(n) \bmod 2$ is $(-2)$-automatic, and is generated by the DFAO in Figure 5.13.
+**Example 5.3.3** We present an analogue to the Thue–Morse sequence in base $-2$. Define $s_{-2}(n)$ to be the sum of the base-($-2$) digits of $n$. Then $s_{-2}(n) \bmod 2$ is $(-2)$-automatic, and is generated by the DFAO in Figure 5.13.
 
 Figure 5.13: Automaton for an Analogue of the Thue–Morse Sequence.
 
@@ -6730,7 +6791,7 @@ and the result follows. $\blacksquare$
 
 **Theorem 5.4.4** *Let $\mathbf{a} = (a_n)_{n \geq 0}$ and $\mathbf{b} = (b_n)_{n \geq 0}$ be two $k$-automatic sequences with values in $\Delta$ and $\Delta'$, respectively. Then $\mathbf{a} \times \mathbf{b} = ([a_n, b_n])_{n \geq 0}$ is $k$-automatic.*
 
-*Proof.* Let $M = (Q, \Sigma, \delta, q_0, \Delta, \tau)$ generate $(a_n)_{n \geq 0}$ and $M' = (Q', \Sigma, \delta', q'_0, \Delta', \tau')$ generate $(b_n)_{n \geq 0}$. Then $M'' = (Q \times Q', \Sigma, \delta'', [q_0, q'_0], \Delta \times \Delta', \tau'') generates $\mathbf{a} \times \mathbf{b}$, where
+*Proof.* Let $M = (Q, \Sigma, \delta, q_0, \Delta, \tau)$ generate $(a_n)_{n \geq 0}$ and $M' = (Q', \Sigma, \delta', q'_0, \Delta', \tau')$ generate $(b_n)_{n \geq 0}$. Then $M'' = (Q \times Q', \Sigma, \delta'', [q_0, q'_0], \Delta \times \Delta', \tau'') generates $\mathbf a \times \mathbf b$, where
 
 $$
 \delta''([q,q'],c) = [\delta(q,c),\delta'(q',c)] \qquad \text{for all } q \in Q, q' \in Q', c \in \Sigma
@@ -6754,7 +6815,8 @@ $\blacksquare$
 
 To prove a sequence is automatic, it suffices to exhibit a DFAO generating it. But how can we prove a sequence nonautomatic? One method is to use the pumping lemma for regular languages in combination with Lemma 5.2.6.
 
-**Example 5.5.1** Let us prove that $\mathbf{q} = 1100100001 \cdots$, the characteristic sequence of the squares, is not a 2-automatic sequence.
+**Example 5.5.1** Let us prove that $\mathbf{q} = 1100100001 \cdots$, the characteristic se-  
+quence of the squares, is not a 2-automatic sequence.
 
 First, we observe that the only solutions in positive integers to the equation
 
@@ -6762,7 +6824,7 @@ $$
 y^2 = (2^{2m} - 1)2^{2n+2} + 1
 $$
 
-are given by $m = n$, $y = 2^{2m+1}$. For if $y^2 - 1 = (2^{2m} - 1)2^{2n+2}$, then $2^{2n+2} \parallel (y - 1)(y + 1)$. However, if $4 \mid y - 1$, then $2 \parallel y + 1$. If $4 \mid y + 1$, then $2 \parallel y - 1$. Hence $2^{2n+1} \parallel y - 1$ or $2^{2n+1} \parallel y + 1$. Thus we can write $y = 2^{2n+1}r \pm 1$, where $r \geq 1$ is odd. Now $y^2 - 1 = 2^{4n+2}r^2 \pm r2^{2n+2} = (2^{2m} - 1)2^{2n+2}$. Dividing by $2^{2n+2}$, we get $2^{2n}r^2 \pm r = 2^{2m} - 1$. Hence $2^{2m} - 1 \geq 2^{2n}r^2 - r \geq 2^{2n} - 1$, and so $m \geq n$.
+are given by $m = n$, $y = 2^{2m+1} - 1$. For if $y^2 - 1 = (2^{2m} - 1)2^{2n+2}$, then $2^{2n+2} \parallel (y - 1)(y + 1)$. However, if $4 \mid y - 1$, then $2 \parallel y + 1$. If $4 \mid y + 1$, then $2 \parallel y - 1$. Hence $2^{2n+1} \parallel y - 1$ or $2^{2n+1} \parallel y + 1$. Thus we can write $y = 2^{2n+1}r \pm 1$, where $r \geq 1$ is odd. Now $y^2 - 1 = 2^{4n+2}r^2 \pm r2^{2n+2} = (2^{2m} - 1)2^{2n+2}$. Dividing by $2^{2n+2}$, we get $2^{2n}r^2 \pm r = 2^{2m} - 1$. Hence $2^{2m} - 1 \geq 2^{2n}r^2 - r \geq 2^{2n} - 1$, and so $m \geq n$.
 
 Now $m > n$ if and only if $m + n + 2 > 2n + 2$, if and only if $2^{m+n+2} > 2^{2n+2}$, if and only if $2^{2m+2n+2} - 2^{m+n+2} + 1 < 2^{2m+2n+2} - 2^{2n+2} + 1$, if and only if $(2^{m+n+1} - 1)^2 < y^2$, and clearly $y^2 < (2^{m+n+1})^2$. Hence if $m > n$, then $y^2$ lies strictly between two consecutive squares, a contradiction.
 
@@ -6809,7 +6871,8 @@ There are at most $|Q|\cdot r$ possibilities for $(q_i, i \bmod r)$, so eventual
 
 *Proof.* $(k^n)_k = 1\overbrace{0\cdots0}^{n}$, which corresponds to $v=1,w=0$; and $(k^n-1)_k = \overbrace{1\cdots1}^{n}$, which corresponds to $v=\epsilon,w=1$. $\blacksquare$
 
-**Example 5.5.4** Consider the sequence $b_n := s_2(\ell_2(n))$, where $s_2$ is (as usual) the sum-of-digits function and $\ell_2$ is the length function introduced in Section 3.2. We show that $(b_n \bmod 2)_{n \geq 0}$ is not 2-automatic. For if it were, by Corollary 5.5.3 we would have $(b_{2^n-1}\bmod 2)_{n\geq 0}$ ultimately periodic. But $b_{2^n-1}=s_2(\ell_2(2^n-1))=s_2(n)$, so $b_{2^n-1}\bmod 2=t_n$, the Thue–Morse sequence. This sequence is not ulti-
+**Example 5.5.4** Consider the sequence $b_n := s_2(\ell_2(n))$, where $s_2$ is (as usual) the sum-of-digits function and $\ell_2$ is the length function introduced in Section 3.2. We show that $(b_n \bmod 2)_{n \geq 0}$ is not 2-automatic. For if it were, by Corollary 5.5.3 we would have $(b_{2^n-1}\bmod 2)_{n\geq 0}$ ultimately periodic. But $b_{2^n-1}=s_2(\ell_2(2^n-1))=$
+$s_2(n)$, so $b_{2^n-1}\bmod 2=t_n$, the Thue–Morse sequence. This sequence is not ulti-
 mately periodic, since we proved in Theorem 1.6.1 that it is overlap-free.
 
 ### 5.6 $k$-Automatic Sets
@@ -6849,7 +6912,7 @@ $$
 M=(Q_R\times Q_S\times\{0,1\}\times\{a,r\},\Sigma_k,\delta,q_0,F)
 $$
 
-where $q_0 = [q_{R,0}, q_{S,0}, 0, a]$, and
+where $q_0=[q_{R,0},q_{S,0},0,a]$, and
 
 $$
 \delta([q,q',c,x],v)=\left\{\left[\delta_R(q,t),\delta_S(q',u),\left\lfloor\frac{t+u+c}{k}\right\rfloor,y\right]:0\leq t,u<k\right\},
@@ -6870,11 +6933,17 @@ For (e), use Lemma 4.3.11 and Lemma 5.2.6. Now (f) is similar to (d); as $x$ is 
 
 ### 5.7 1-Automatic Sequences
 
-As we have noted in Chapter 3, it is sometimes convenient to represent integers in “base 1”, or unary. The unary representation of $n$ is defined to be the string $1^n=\overbrace{11\cdots1}^{n}$. In analogy with our definition for $k$-automatic sequences ($k\geq 2$), we say a sequence $(a_n)_{n\geq 0}$ is 1-automatic if there exists a DFAO $(Q,\Sigma,\delta,q_0,\Delta,\tau)$, with $\Sigma=\{1\}$, such that $a_n=\tau(\delta(q_0,1^n))$.
+As we have noted in Chapter 3, it is sometimes convenient to represent integers in “base 1”, or unary. The unary representation of $n$ is defined to be the string
+
+$$
+1^n=\overbrace{11\cdots1}^{n}.
+$$
+
+In analogy with our definition for $k$-automatic sequences ($k\geq 2$), we say a sequence $(a_n)_{n\geq 0}$ is 1-automatic if there exists a DFAO $(Q,\Sigma,\delta,q_0,\Delta,\tau)$, with $\Sigma=\{1\}$, such that $a_n=\tau(\delta(q_0,1^n))$.
 
 **Theorem 5.7.1** *A sequence $(a_n)_{n\geq 0}$ is 1-automatic if and only if it is ultimately periodic.*
 
-*Proof.* $\Longrightarrow$: We have $a_n=\tau(\delta(q_0,1^n))$ for some 1-DFAO $M=(Q,\Sigma,\delta,q_0,\Delta,\tau)$. Now there are only finitely many states; hence there exist $r,s$ such that $s>0$ and $\delta(q_0,1^r)=\delta(q_0,1^{r+s})$. Then
+*Proof.* $\Longrightarrow$: We have $a_n=\tau(\delta(q_0,1^n))$ for some 1-DFAO $M=(Q,\Sigma,\delta,q_0,\Delta,\tau)$. Now there are only finitely many states; hence there exist $r$, $s$ such that $s>0$ and $\delta(q_0,1^r)=\delta(q_0,1^{r+s})$. Then
 
 $$
 \delta(q_0,1^{r+2s})=\delta(\delta(q_0,1^{r+s}),1^s)=\delta(\delta(q_0,1^r),1^s)=\delta(q_0,1^{r+s}),
@@ -7021,7 +7090,7 @@ As we saw in Section 5.1, $\mathbf{t}$ is a 2-automatic sequence, and can be gen
 
 Figure 6.1: Automaton Generating the Thue–Morse Sequence.
 
-[[figure: two-state automaton with states $q_0/0$ and $q_1/1$, loops labeled $0$, transitions labeled $1$ in both directions, and an initial arrow into $q_0/0$]]
+[[figure: two-state automaton with states $q_0/0$ and $q_1/1$, a loop labeled $0$ at each state, transitions labeled $1$ in both directions, and an initial arrow into $q_0/0$]]
 
 0 and 1. We find
 
@@ -7109,7 +7178,7 @@ $$
 \varphi(q):=\delta(q,0)\delta(q,1)\cdots\delta(q,k-1)
 $$
 
-for each $q\in Q$.
+for each $q\in Q.
 
 Let $\mathbf{w}=w_0w_1w_2\cdots$ be the fixed point, starting with $q_0$, of $\varphi$. (It exists because $\delta(q_0,0)=q_0$.) We now claim that $\delta(q_0,y)=w_{[y]_k}$ for all $y\in\Sigma^*$.
 
@@ -7118,15 +7187,15 @@ We prove this by induction on $|y|$. When $|y|=0$ we have $\delta(q_0,\varepsilo
 $$
 \begin{aligned}
 \delta(q_0,y) &= \delta(q_0,xa) = \delta(\delta(q_0,x),a)\\
-&= \delta(w_{[x]_k},a) && \text{(by induction)}\\
-&= \varphi(w_{[x]_k})_a && \text{(definition of $\varphi$)}\\
-&= w_{k[x]_k+a} && \text{(by Lemma 6.3.1)}\\
+&= \delta(w_{[x]_k},a) \qquad \text{(by induction)}\\
+&= \varphi(w_{[x]_k})_a \qquad \text{(definition of }\varphi\text{)}\\
+&= w_{k[x]_k+a} \qquad \text{(by Lemma 6.3.1)}\\
 &= w_{[xa]_k}\\
 &= w_{[y]_k}.
 \end{aligned}
 $$
 
-Hence,
+**Hence,**
 
 $$
 \begin{aligned}
@@ -7137,26 +7206,24 @@ $$
 
 and so $(u_n)_{n\geq 0}$ is the image (under $\tau$) of the fixed point of $\varphi$. $\blacksquare$
 
-**Example 6.3.3** Consider the Baum–Sweet sequence $\mathbf{b} = (b_n)_{n\geq 0}$, which is defined in Example 5.1.7. A DFAO generating this sequence was given in Figure 5.8. From this we deduce that $\mathbf{b} = \tau(h^\omega(A))$, where
+**Example 6.3.3** Consider the Baum–Sweet sequence $\mathbf{b} = (b_n)_{n\geq 0}$, which is defined in Example 5.1.7. A DFAO generating this sequence was given in Figure 5.8. From this we deduce that $\mathbf{b} = \tau(h^\omega(\mathrm{A}))$, where
 
 $$
 \begin{aligned}
-h(A) &= AB, & \tau(A) &= 1,\\
-h(B) &= CB, & \tau(B) &= 1,\\
-h(C) &= BD, & \tau(C) &= 0,\\
-h(D) &= DD, & \tau(D) &= 0.
+h(\mathrm{A}) &= \mathrm{AB}, & \tau(\mathrm{A}) &= 1,\\
+h(\mathrm{B}) &= \mathrm{CB}, & \tau(\mathrm{B}) &= 1,\\
+h(\mathrm{C}) &= \mathrm{BD}, & \tau(\mathrm{C}) &= 0,\\
+h(\mathrm{D}) &= \mathrm{DD}, & \tau(\mathrm{D}) &= 0.
 \end{aligned}
 $$
 
 **Example 6.3.4** Consider the *period-doubling sequence* $\mathbf{d} = (d_n)_{n\geq 0} = 0100010101000100\ldots$. This sequence is defined by $d_n := \nu_2(n+1) \bmod 2$, where the function $\nu_2$, introduced in Section 2.1, is the exponent of the highest power of 2 dividing its argument. Alternatively, we have $\mathbf{d} = h^\omega(0)$, where $h(0) = 01$ and $h(1) = 00$. A DFAO generating this sequence is given in Figure 6.2. For more discussion, see Chapter 17.
 
-If $\mathbf{u} = \tau(\varphi^\omega(a))$ for some $k$-uniform morphism $\varphi : \Delta^* \to \Delta^*$ that is prolongable on $a$ and some coding $\tau$, then $\varphi^\omega(a)$ is sometimes called an *interior sequence* of
+If $\mathbf{u} = \tau(\varphi^\omega(a))$ for some $k$-uniform morphism $\varphi : \Delta^* \to \Delta^*$ that is prolongable on $a$ and some coding $\tau$, then $\varphi^\omega(a)$ is sometimes called an *interior sequence* of **u.** If Depth $\varphi = |\Delta|$ is as small as possible, then $\varphi^\omega(a)$ is called a *minimal interior sequence*.
 
 Figure 6.2: DFAO for the Period-Doubling Sequence.
 
 [[figure: DFAO diagram with states $q_0/0$ and $q_1/1$; an initial arrow enters $q_0/0$, which has a loop labeled $0$; an arrow labeled $1$ goes to $q_1/1$, and an arrow labeled $0,1$ returns to $q_0/0$.]]
-
-**u.** If Depth $\varphi = |\Delta|$ is as small as possible, then $\varphi^\omega(a)$ is called a *minimal interior sequence*.
 
 **Theorem 6.3.5** *The minimal interior sequence is unique, up to renaming of the symbols.*
 
@@ -7168,11 +7235,11 @@ In this section, we give an detailed example of Cobham's theorem relating automa
 
 The *tower of Hanoi* puzzle consists of three numbered pegs and $N$ disks. Initially, the disks, which have radii $1, 2, \ldots, N$, are all placed on peg 1 in decreasing order of size, so that the smallest disk is on top, and the largest disk is at the bottom. See Figure 6.3.
 
-A *move* of the puzzle consists of taking the top disk off one peg and moving it to another. A move is called *legal* if it does not involve covering a smaller disk with
+A *move* of the puzzle consists of taking the top disk off one peg and moving it to another. A move is called *legal* if it does not involve covering a smaller disk with a larger one. The object of the puzzle is to transfer all of the disks from peg 1 to one of the other two pegs, using only legal moves. We are most interested in the *optimal* solutions to the puzzle; that is, solutions for $N$ disks that use the smallest number of legal moves.
 
 Figure 6.3: The tower of Hanoi puzzle: reprinted with permission from Ed. Lucas, *Récréations Mathématiques*, Editions Albert Blanchard, Paris.
 
-[[figure: three-panel illustration of a Tower of Hanoi puzzle, showing a stack of disks on the left peg, the disks split between the left and right pegs, and the stack transferred to the right peg]] a larger one. The object of the puzzle is to transfer all of the disks from peg 1 to one of the other two pegs, using only legal moves. We are most interested in the *optimal* solutions to the puzzle; that is, solutions for $N$ disks that use the smallest number of legal moves.
+[[figure: three-panel illustration of a Tower of Hanoi puzzle, showing a stack of disks on the left peg, the disks split between the left and right pegs, and the stack transferred to the right peg]]
 
 At each step there are at most six possible moves: moving a disk from peg 1 to peg 2, from peg 2 to peg 3, and from peg 3 to peg 1; and their inverses. (Of course, not all of these may be legal at any given time.) We code these moves using the letters $a$, $b$, $c$ and $\bar{a}$, $\bar{b}$, $\bar{c}$ respectively.
 
@@ -7216,7 +7283,8 @@ $$
 \mathbf{H} = h_0h_1h_2\cdots = a\bar{c}bac\bar{b}a\bar{c}b\bar{a}cb a\bar{c}b\cdots
 $$
 
-that codes the solution to the puzzle for $N = 1, 2, 3, \ldots$ disks. Another interpretation is that $\mathbf{H}$ solves the puzzle for an *infinite* number of disks.
+that codes the solution to the puzzle for $N = 1, 2, 3, \ldots$ disks. Another interpreta-
+tion is that $\mathbf{H}$ solves the puzzle for an *infinite* number of disks.
 
 The infinite string $\mathbf{H}$ can be described as the limit of the sequence of strings $(H_i)_{i \geq 0}$, where each $H_i$ is a string of length $2^i - 1$ that gives the solution to the puzzle for $i$ disks. We can obtain a recursive formula for the $H_i$ using the description of the optimal solution obtained previously:
 
@@ -7243,13 +7311,14 @@ H_4 &= a\bar{c}bac\bar{b}a\bar{c}b\bar{a}cb a\bar{c}b.
 \end{aligned}
 $$
 
-We now observe that we can describe the Hanoi sequence $\mathbf{H}$ as the fixed point of a certain 2-uniform morphism $\varphi$, defined below:
+We now observe that we can describe the Hanoi sequence $\mathbf{H}$ as the fixed point
+of a certain 2-uniform morphism $\varphi$, defined below:
 
 $$
 \begin{aligned}
 \varphi(a)&=a\bar{c}, & \varphi(\bar{a})&=ac,\\
 \varphi(b)&=c\bar{b}, & \varphi(\bar{b})&=cb,\\
-\varphi(c)&=b\bar{a}, & \varphi(\bar{c})&=ba.
+\varphi(c)&=b\bar{a}, & \varphi(\bar{c})&=\bar{b}a.
 \end{aligned}
 $$
 
@@ -7278,15 +7347,16 @@ $$
 \end{aligned}
 $$
 
-*Proof.* By induction on $i$. The assertions are easily verified for $i = 0$. Then for all $i > 0$,
+*Proof.* By induction on $i$. The assertions are easily verified for $i = 0$. Then for all
+$i > 0$,
 
 $$
 \begin{aligned}
 \varphi(H_{2i})\,a
 &= \varphi(H_{2i-1}\,\bar{c}\,\sigma(H_{2i-1}))\,a
 &&\text{(by (6.2))}\\
-&= \varphi(H_{2i-1})\,ba\,\varphi(\sigma(H_{2i-1}))\,a\\
-&= \varphi(H_{2i-1})\,ba\,\sigma^{-1}(\varphi(H_{2i-1})\,b)
+&= \varphi(H_{2i-1})\,\bar{b}a\,\varphi(\sigma(H_{2i-1}))\,a\\
+&= \varphi(H_{2i-1})\,\bar{b}a\,\sigma^{-1}(\varphi(H_{2i-1})\,b)
 &&\text{(by (6.3))}\\
 &= H_{2i}\,a\,\sigma^{-1}(H_{2i})
 &&\text{(by induction)}\\
@@ -7412,7 +7482,7 @@ Another consequence is the following:
 
 $\Longleftarrow$: By Theorem 6.5.2, if $n = 2^j(2k + 1)$, then $f_n = (-1)^k b_j$. Suppose the sequence $(b_j)_{j\geq 0}$ is ultimately periodic. Then it is easy to construct an automaton that on input $n$ determines $b_j$ and the parity of $k$, and hence $f_n$. $\blacksquare$
 
-Now we explain a surprising connection between paperfolding and certain continued fraction expansions of formal power series. We start with the following lemma, known as the *folding lemma*.
+Now we explain a surprising connection between paperfolding and certain continued fraction expansions of formal power series. We start with the following lemma, known as the *folding lemma.*
 
 **Lemma 6.5.5** *Suppose $p_n/q_n = [c_0, c_1, c_2, \ldots, c_n]$, and let $w$ represent the word $c_1, c_2, \ldots, c_n$. Then*
 
@@ -7449,8 +7519,8 @@ $$
 \end{bmatrix}
 =
 \begin{bmatrix}
-(-1)^{n+1}p_n & (-1)^n p_{n-1}\\
-(-1)^n q_n & (-1)^{n-1}q_{n-1}
+(-1)^{n+1}p_n & (-1)^np_{n-1}\\
+(-1)^nq_n & (-1)^{n-1}q_{n-1}
 \end{bmatrix}.
 \tag{6.5}
 $$
@@ -7473,8 +7543,8 @@ $$
 \end{bmatrix}
 =
 \begin{bmatrix}
-(-1)^{n+1}p_n & (-1)^n q_n\\
-(-1)^n p_{n-1} & (-1)^{n-1}q_{n-1}
+(-1)^{n+1}p_n & (-1)^nq_n\\
+(-1)^np_{n-1} & (-1)^{n-1}q_{n-1}
 \end{bmatrix}.
 \tag{6.6}
 $$
@@ -7511,7 +7581,7 @@ $$
 \end{bmatrix}
 =
 \begin{bmatrix}
-(-1)^n q_n & *\\
+(-1)^nq_n & *\\
 (-1)^{n-1}q_{n-1} & *
 \end{bmatrix},
 \tag{6.7}
@@ -7561,7 +7631,7 @@ t & 1\\
 1 & 0
 \end{bmatrix}
 \begin{bmatrix}
-(-1)^n q_n & *\\
+(-1)^nq_n & *\\
 (-1)^{n-1}q_{n-1} & *
 \end{bmatrix}\\
 &=
@@ -7792,7 +7862,7 @@ Furthermore, this sequence is $(1, 1)$-automatic, since it is generated by the $
 From this it is easy to see that the fixed point
 
 $$
-\cdots a_{-3}a_{-2}a_{-1}.a_0a_1a_2\cdots=\cdots 202.0101\cdots
+\cdots a_{-3}a_{-2}a_{-1}.a_0a_1a_2a_3\cdots=\cdots 202.0101\cdots
 $$
 
 counts, modulo 3, the sum of digits in the balanced ternary representation of $n$.
@@ -7813,9 +7883,9 @@ $$
 h(q)=\delta(q,-k)\delta(q,-(k-1))\cdots\delta(q,0)\cdots\delta(q,l)
 $$
 
-for all $q\in Q$. It is now easy to see that $\cdots a_{-3}a_{-2}a_{-1}.a_0a_1a_2\cdots$ is the image (under the coding $\tau$) of $\overleftrightarrow{h^\omega}(q_0)$.
+for all $q\in Q. It is now easy to see that $\cdots a_{-3}a_{-2}a_{-1}.a_0a_1a_2\cdots$ is the image (under the coding $\tau$) of $\overleftrightarrow{h^\omega}(q_0)$.
 
-For the converse, assume that $\cdots a_{-3}a_{-2}a_{-1}.a_0a_1a_2 \cdots$ is the image, under the coding $\tau : \Delta \rightarrow \Delta'$, of $h^\omega(a)$, where $h : \Delta^* \rightarrow \Delta^*$ such that $h(a) = wax$, $|w| = k$, $|x| = l$. Then define $M = (\Delta, \Sigma, \delta, q_0, \Delta', \tau)$ by setting $\Sigma = \{-k, \ldots, l\}$, $q_0 = a$, and letting $\delta(q, i) =$ the $(i+k)$th symbol of $h(q)$. The result now follows. ■
+For the converse, assume that $\cdots a_{-3}a_{-2}a_{-1}.a_0a_1a_2 \cdots$ is the image, under the coding $\tau : \Delta \rightarrow \Delta'$, of $\overleftrightarrow{h^\omega}(a)$, where $h : \Delta^* \rightarrow \Delta^*$ such that $h(a) = wax$, $|w| = k$, $|x| = l$. Then define $M = (\Delta, \Sigma, \delta, q_0, \Delta', \tau)$ by setting $\Sigma = \{-k, \ldots, l\}$, $q_0 = a$, and letting $\delta(q, i) =$ the $(i+k)$th symbol of $h(q)$. The result now follows. ■
 
 ### 6.8 Basic Closure Properties
 
@@ -7933,13 +8003,13 @@ $$
 u(k^e \cdot n + k^e - 1) = u_i(n)
 $$
 
-for all $n \geq 0$ and hence
+for all $n \geq 0 and hence
 
 $$
 u(k^e \cdot n - 1) = u_i(n - 1)
 $$
 
-for all $n \geq 1$. Thus
+for all $n \geq 1. Thus
 
 $$
 \begin{aligned}
@@ -8043,7 +8113,7 @@ $$
 \mathbf{x}[ik^r \ldots (i+1)k^r - 1] = \mathbf{x}[jk^r \ldots (j+1)k^r - 1].
 $$
 
-$\Longleftarrow$: Now suppose that $\mathbf{x} = (x_i)_{i \geq 0}$ is a sequence taking values in $\Delta'$, such that there exist integers $q, r$ with the stated properties. For non-negative integers $i, j we say $i \sim j$ if
+$\Longleftarrow$: Now suppose that $\mathbf{x} = (x_i)_{i \geq 0}$ is a sequence taking values in $\Delta'$, such that there exist integers $q, r$ with the stated properties. For non-negative integers $i, j$ we say $i \sim j$ if
 
 $$
 \mathbf{x}[ik^s \ldots (i+1)k^s - 1] = \mathbf{x}[jk^s \ldots (j+1)k^s - 1] \tag{6.9}
@@ -8054,8 +8124,7 @@ for $s = 0, 1, 2, \ldots, r - 1$. Clearly $\sim$ is an equivalence relation on $
 Let $C$ be this set of equivalence classes, and for $i \in \mathbb{N}$ let $\bar{i}$ denote the equivalence class to which $i$ belongs. If $i \sim j$, then (6.9) holds and so it holds for $s = q$. Then by hypothesis, Eq. (6.9) also holds for $s = r$. Hence
 
 $$
-\mathbf{x}[ik^{s+1}\dots(i+1)k^{s+1}-1]
-= \mathbf{x}[jk^{s+1}\dots(j+1)k^{s+1}-1]
+\mathbf{x}[ik^{s+1} \ldots (i+1)k^{s+1} - 1] = \mathbf{x}[jk^{s+1} \ldots (j+1)k^{s+1} - 1]
 $$
 
 for $s = 0, 1, 2, \ldots, r - 1$. Now for any $l$ with $0 \leq l < k$,
@@ -8126,11 +8195,7 @@ $$
 \lambda'(q,a)=\lambda(q,\tau(a)),
 $$
 
-and then replace $\delta,\lambda$ in the transducer $T$ by $\delta',\lambda'$. As a result, we can assume
-
-$$
-\mathbf{x}=\varphi^\infty(a).
-$$
+and then replace $\delta,\lambda$ in the transducer $T$ by $\delta',\lambda'$. As a result, we can assume $\mathbf{x}=\varphi^\infty(a)$.
 
 We may also assume without loss of generality that $\Delta''=Q\times\Delta$ and that $\lambda$ is the identity map. (For if not, we set $\Delta''=Q\times\Delta$ and let $\lambda$ be the identity map, and then apply a coding to the result.) Hence we may assume that
 
@@ -8161,7 +8226,7 @@ $$
 Then, since
 
 $$
-\mathbf{x}[k'] = \langle\delta(q_0,\mathbf{x}[0..k - 1]),\mathbf{x}[k]\rangle,
+\mathbf{x}'[k] = \langle\delta(q_0,\mathbf{x}[0..k - 1]),\mathbf{x}[k]\rangle,
 $$
 
 we have, by projection on the first component, that
@@ -8173,7 +8238,7 @@ $$
 Furthermore, by projection on the second component, we see that
 
 $$
-\mathbf{x}'[i k^r \ldots (i + 1) k^r - 1] = \mathbf{x}[j k^r \ldots (j + 1) k^r - 1].
+\mathbf{x}'[i k^r \ldots (i + 1)k^r - 1] = \mathbf{x}[j k^r \ldots (j + 1) k^r - 1].
 \tag{6.12}
 $$
 
@@ -8191,7 +8256,7 @@ $$
 Applying $\varphi^{s-r}$ to both sides of (6.12), we get
 
 $$
-\mathbf{x}[i k^s \ldots (i + 1) k^s - 1] = \mathbf{x}[j k^s \ldots (j + 1) k^s - 1].
+\mathbf{x}[i k^s \ldots (i + 1)k^s - 1] = \mathbf{x}[j k^s \ldots (j + 1) k^s - 1].
 \tag{6.14}
 $$
 
@@ -8268,11 +8333,11 @@ $$
 \delta(q_0,1\,0^{n-1}[j]_k)=\delta(q_0,1\,0^{n+Tc-1}[j]_k)
 $$
 
-for $n\ge r+1$, $c\ge0$. Since the automaton $M$ reaches the same state on these two inputs, it produces the same output, and the lemma follows. $\blacksquare$
+for $n \ge r+1, c \ge 0$. Since the automaton $M$ reaches the same state on these two inputs, it produces the same output, and the lemma follows. $\blacksquare$
 
 The next lemma is crucial for our argument.
 
-**Lemma 6.10.3** *Suppose* $p(X)=\sum_{0\le i\le d}a_iX^i$ *for some non-negative integers* $a_i$ *with* $a_d\ne0$, *and* $d\ge2$. *Let* $k,m$ *be integers with* $k\ge2$, $m\ge1$. *If* $(s_k(p(n))\bmod m)_{n\ge0}$ *is* $k$-automatic, *then* $s_k(a_{d-1}+(d+1)a_d)\equiv s_k(a_d)+s_k(a_{d-1}+da_d)\pmod m$.*
+**Lemma 6.10.3** *Suppose* $p(X)=\sum_{0\le i\le d}a_iX^i$ *for some non-negative integers* $a_i$ *with* $a_d\ne0$, *and* $d\ge2$. *Let* $k,m$ *be integers with* $k\ge2$, $m\ge1$. *If* $(s_k(p(n))\bmod m)_{n\ge0}$ *is* $k$-automatic, *then* $s_k(a_{d-1}+(d+1)a_d)\equiv s_k(a_d)+s_k(a_{d-1}+da_d)\pmod m$.
 
 *Proof.* Define $j=k^{(d-1)n}+k^{(d-2)n}$. Since $d\ge2$, the number $j$ is an integer. Using the binomial theorem twice, we have
 
@@ -8309,9 +8374,9 @@ Note that all the exponents in the right-hand side are distinct, and since they 
 $$
 \begin{aligned}
 s_k\left((b_{d,0}+b_{d-1,d-1})k^{(d-1)dn}
-+\sum_{\substack{0\leq l\leq d\\0\leq r\leq l\\(l,r)\notin\{(d,0),(d-1,d-1)\}}}
++\sum_{\substack{0\le l\le d\\0\le r\le l\\(l,r)\notin\{(d,0),(d-1,d-1)\}}}
 b_{l,r}k^{(d-1)nl+nr}\right)
-&=\left(\sum_{\substack{0\leq l\leq d\\0\leq r\leq l}}s_k(b_{l,r})\right)
+&=\left(\sum_{\substack{0\le l\le d\\0\le r\le l}}s_k(b_{l,r})\right)
 -s_k(b_{d,0})-s_k(b_{d-1,d-1})\\
 &\quad+s_k(b_{d,0}+b_{d-1,d-1})
 \end{aligned}
@@ -8322,7 +8387,7 @@ for all $n$ sufficiently large so that $k^n>2\max_{l,r}b_{l,r}$. Hence, combinin
 
 $$
 \begin{aligned}
-s_k(p(k^n j+1))&=\left(\sum_{\substack{0\leq l\leq d\\0\leq r\leq l}}s_k(b_{l,r})\right)
+s_k(p(k^n j+1))&=\left(\sum_{\substack{0\le l\le d\\0\le r\le l}}s_k(b_{l,r})\right)
 -s_k(b_{d,0})-s_k(b_{d-1,d-1})\\
 &\quad+s_k(b_{d,0}+b_{d-1,d-1})
 \end{aligned}
@@ -8334,11 +8399,11 @@ for all $n$ sufficiently large.
 In a similar fashion we can expand $s_k(p(k^{n+Tc}j+1))$ to find
 
 $$
-s_k(p(k^{n+Tc}j+1))=s_k\left(\sum_{0\leq l\leq d}\sum_{0\leq r\leq l}b_{l,r}k^{((d-1)n+Tc)l+nr}\right).
+s_k(p(k^{n+Tc}j+1))=s_k\left(\sum_{0\le l\le d}\sum_{0\le r\le l}b_{l,r}k^{((d-1)n+Tc)l+nr}\right).
 \tag{6.20}
 $$
 
-Once again we try to determine which exponents of $k$ coincide. Suppose $(l,r)\ne(l',r')$ with $0\leq r\leq l\leq d$, $0\leq r'\leq l'\leq d$. Now
+Once again we try to determine which exponents of $k$ coincide. Suppose $(l,r)\ne(l',r')$ with $0\le r\le l\le d$, $0\le r'\le l'\le d$. Now
 
 $$
 ((d-1)n+Tc)l+nr=((d-1)n+Tc)l'+nr'
@@ -8363,15 +8428,16 @@ $$
 Now choose a $c$ sufficiently large so that $k^{Tc}>\max_{l,r}b_{l,r}$. We find
 
 $$
-s_k\left(\sum_{0\leq l\leq d}\sum_{0\leq r\leq l}b_{l,r}k^{((d-1)n+Tc)l+nr}\right)
-=\sum_{\substack{0\leq l\leq d\\0\leq r\leq l}}s_k(b_{l,r})
+s_k\left(\sum_{0\le l\le d}\sum_{0\le r\le l}b_{l,r}k^{((d-1)n+Tc)l+nr}\right)
+=\sum_{\substack{0\le l\le d\\0\le r\le l}}s_k(b_{l,r})
 \tag{6.21}
 $$
 
 for all $n$ sufficiently large. Hence
 
 $$
-s_k(p(k^{n+Tc}j+1))=\sum_{\substack{0\leq l\leq d\\0\leq r\leq l}}s_k(b_{l,r}) \tag{6.22}
+s_k(p(k^{n+Tc}j+1))=\sum_{\substack{0\leq l\leq d\\0\leq r\leq l}}s_k(b_{l,r})
+\tag{6.22}
 $$
 
 for all $n$ sufficiently large.
@@ -8407,8 +8473,9 @@ $$
 \begin{aligned}
 &s_k(a)+s_k(b-ar)-s_k(ak^t-(ar-b'))\\
 &=s_k(a)+s_k(b-ar)-s_k((a-1)k^t+k^t-k^s+k^s-(ar-b'))\\
-&=s_k(a)+s_k(b-ar)-s_k(a-1)-s_k(k^t-k^s)-s_k(k^s-(ar-b')). \tag{6.23}
+&=s_k(a)+s_k(b-ar)-s_k(a-1)-s_k(k^t-k^s)-s_k(k^s-(ar-b')).
 \end{aligned}
+\tag{6.23}
 $$
 
 Note that all the quantities in this last expression are constants, with the possible exception of $s_k(k^t-k^s)=(k-1)(t-s)$. But $((k-1)(t-s)\bmod m)_{t\geq 0}$ is eventually constant if and only if $k-1\equiv 0\pmod m$. $\blacksquare$
@@ -8489,13 +8556,13 @@ $$
 
 Define $x_i = g^i(RRRR)$, and consider the figures specified by $x_i$, where the interpretations are as in the previous exercise. Show that $x_i$ codes the $i$th iteration in the construction of von Koch’s famous snowflake curve. The first four iterations are shown in Figure 6.7.
 
-9. Consider the sequence $(a_n)_{n \geq 0} = 1264224288\cdots$ that gives the least significant nonzero digit in the base-$10$ expansion of $n!$.
+9. Consider the sequence $(a_n)_{n\geq 0}=1264224288\cdots$ that gives the least significant nonzero digit in the base-$10$ expansion of $n!$.
 
-(a) Show that $(a_n)_{n \geq 0}$ is a $5$-automatic sequence.
+(a) Show that $(a_n)_{n\geq 0}$ is a $5$-automatic sequence.
 
-(b) Give a $5$-uniform morphism $h$ and a coding $\tau$ such that $(a_n)_{n \geq 0} = \tau(h^\omega(0))$.
+(b) Give a $5$-uniform morphism $h$ and a coding $\tau$ such that $(a_n)_{n\geq 0} = \tau(h^\omega(0))$.
 
-(c) Show that $(a_n)_{n \geq 0}$ is not ultimately periodic.
+(c) Show that $(a_n)_{n\geq 0}$ is not ultimately periodic.
 
 Figure 6.7: Four Iterations in the Construction of the von Koch Curve.
 
@@ -8505,7 +8572,7 @@ Figure 6.7: Four Iterations in the Construction of the von Koch Curve.
 
 11. Prove Theorem 6.3.5. Hint: Use a suitable generalization of Corollary 4.1.9.
 
-12. Let $\mathbf{t}=(t_n)_{n\geq 0}$ be the Thue–Morse sequence. We have seen in Example 6.6.1 that its $2$-kernel consists of two sequences, $\mathbf{t}$ and $\overline{\mathbf{t}}$. Show that as $k\to\infty$, the size of the $2$-kernel of the shifted sequence $\mathcal{S}^k(\mathbf{t})$ goes to $\infty$.
+12. Let $\mathbf{t}=(t_n)_{n\geq 0}$ be the Thue--Morse sequence. We have seen in Example 6.6.1 that its $2$-kernel consists of two sequences, $\mathbf{t}$ and $\overline{\mathbf{t}}$. Show that as $k\to\infty$, the size of the $2$-kernel of the shifted sequence $\mathcal{S}^k(\mathbf{t})$ goes to $\infty$.
 
 13. Let $\mathbf{R}=(R_n)_{n\geq 1}$ be the regular paperfolding sequence.
 
@@ -8551,7 +8618,7 @@ into two disjoint sets, $S$ and $T$, such that $\sum_{s\in S} s^i = \sum_{t\in T
 
 Deduce that $(n+2)I_{n+2}I_{n+1} = (n+1)I_{n+1}I_n = \cdots = \frac{\pi}{2}$.
 
-(b) Noting that the sequence $(I_n)_{n\geq 0}$ is nonincreasing, prove that $I_{n+2}/I_n \leq I_{n+1}/I_n \leq 1$. Deduce that $I_{n+1}\sim I_n$, and that $I_n\sim\sqrt{\pi/2n}$.
+(b) Noting that the sequence $(I_n)_{n\geq 0}$ is nonincreasing, prove that $I_{n+2}/I_n \leq I_{n+1}/I_n \leq 1$. Deduce that $I_{n+1} \sim I_n$, and that $I_n \sim\sqrt{\pi/2n}$.
 
 (c) Using the recurrence above, prove that $I_{2n} = (\pi/2)1\cdot 3\cdots(2n-1)/2\cdot 4\cdots 2n$.
 
@@ -8571,7 +8638,13 @@ $$
 \prod_{n\geq 0}\left(\frac{2n+1}{2n+2}\right)^{2(1-t_n)}\left(\frac{2n+3}{2n+2}\right)=\frac{2\sqrt{2}}{\pi}.
 $$
 
-20. With any paperfolding sequence $(v_k)_{k\geq 1}$ we can associate the real number $\sum_{k\geq 1} v_k2^{-k}$. Show that the set of real numbers specified by all paperfolding sequences is of Lebesgue measure 0.
+20. With any paperfolding sequence $(v_k)_{k\geq 1}$ we can associate the real number
+
+$$
+\sum_{k\geq 1} v_k2^{-k}.
+$$
+
+Show that the set of real numbers specified by all paperfolding sequences is of Lebesgue measure 0.
 
 21. Let $\mathbf{w} = a_0a_1a_2\cdots$ be an infinite word. Define its prefix language $\operatorname{Pref}(\mathbf{w})$ to be the set $\{a_0a_1\cdots a_i : i\geq 0\}$.
 
@@ -8598,9 +8671,13 @@ The \textit{Collatz conjecture} states that $g$ is well defined for each $n \geq
 
 25. Let $(r_n)_{n\geq 0}$ be the Rudin–Shapiro sequence. Show that the sequence $(v_n)_{n\geq 0}$ defined by $v_i=[r_{2i},r_{2i+1}]$ is the fixed point of a 2-uniform morphism.
 
-26. The proof of Lemma 6.9.1 used the fact that the number $B_n$ of distinct equivalence relations on a finite set is finite. In this exercise we explore the properties of this sequence.
+26. The proof of Lemma 6.9.1 used the fact that the number $B_n$ of distinct equiva-
+lence relations on a finite set is finite. In this exercise we explore the properties
+of this sequence.
 
-(a) Show $B_n$ is the total number of ways to distribute $n$ labeled balls onto labeled plates, such that each plate contains at least one ball. The numbers $B_k$ are sometimes called *Bell numbers*.
+(a) Show $B_n$ is the total number of ways to distribute $n$ labeled balls onto labeled plates,
+such that each plate contains at least one ball. The numbers $B_k$ are sometimes called
+*Bell numbers*.
 
 (b) Show that $B_1=1$, $B_2=2$, $B_3=5$, $B_4=15$, and $B_5=52$.
 
@@ -8637,9 +8714,7 @@ Determine the rule behind this triangle, and prove that it works.
 27. (von Haeseler, Allouche) Let $(R_n)_{n\geq 1}$ be the regular paperfolding sequence. Let $s$ be a complex number such that $\Re(s)>0$. Prove that
 
 $$
-\sum_{n\geq 1}\frac{R_n}{n^s}
-=
-\frac{2^s}{2^s-1}\sum_{n\geq 0}\frac{(-1)^n}{(2n+1)^s}.
+\sum_{n\geq 1}\frac{R_n}{n^s}=\frac{2^s}{2^s-1}\sum_{n\geq 0}\frac{(-1)^n}{(2n+1)^s}.
 $$
 
 Deduce as a special case that
@@ -8694,7 +8769,7 @@ $$
 
 (c) $(\mu(n)\bmod v)_{n\geq 0}$ for integers $v\geq 3$, where $\mu(n)$ denotes the Möbius function.
 
-36. The classical *van der Waerden theorem* asserts that for every mapping $\alpha : \mathbb{N} \to \Sigma$, where $\Sigma$ is a finite alphabet, and every finite $S \subseteq \mathbb{N}$, there exist integers $a \geq 1$, $b \geq 0$ and a letter $t \in \Sigma$ such that $\alpha(as+b)=t$ for all $s \in S$. Consider the following variant on this: let $S$ be a finite subset of $\mathbb{N}$, and let $k \geq 1$. We say the property $VW(S,k)$ holds if for every mapping $\alpha : \mathbb{N} \to \Sigma$ with $|\Sigma|=k$ there exist integers $a \geq 1$, $b \geq 0$ and a letter $t \in \Sigma$ such that $\alpha(a(s+b))=t$ for all $s \in S$. Show that $VW(\{0,1,2\},2)$ does not hold. Hint: Consider the mapping $\alpha : i \to \mathbf{w}[i]$, where $\mathbf{w}=001001101\cdots$ is a fixed point of the morphism $h(0)=001$ and $h(1)=101$.
+36. The classical *van der Waerden theorem* asserts that for every mapping $\alpha : \mathbb{N} \to \Sigma$, where $\Sigma$ is a finite alphabet, and every finite $S \subseteq \mathbb{N}$, there exist integers $a \geq 1$, $b \geq 0$ and a letter $t \in \Sigma$ such that $\alpha(as+b)=t$ for all $s \in S$. Consider the following variant on this: let $S$ be a finite subset of $\mathbb{N}$, and let $k \geq 1$. We say the property $VW(S,k)$ holds if for every mapping $\alpha : \mathbb{N} \to \Sigma$ with $|\Sigma|=k$ there exist integers $a \geq 1$, $b \geq 0$ and a letter $t \in \Sigma$ such that $\alpha(a(s+b))=t$ for all $s \in S$. Show that $VW(\{0,1,2\},2)$ does not hold. Hint: Consider the mapping $\alpha : i \mapsto \mathbf{w}[i]$, where $\mathbf{w}=001001101\cdots$ is a fixed point of the morphism $h(0)=001$ and $h(1)=101$.
 
 37. Prove that for all $i \geq 0$ we have
 
@@ -8747,7 +8822,7 @@ to $\sqrt{2}/2$. In particular, give a sharp estimate on $\sqrt{2}/2-R(2^m)$ as 
 
 8. Does the result of Exercise 21(a) above still hold if we define $\mathbf{w}=\tau(h^\omega(a))$ for some coding $\tau$?
 
-9. The *Liouville function* $\lambda(n)$ is defined as follows for integers $n\geq 1$: if the prime factorization of $n$ is $p_1^{e_1}\cdots p_t^{e_t}$, then $\lambda(n)=(-1)^{e_1+\cdots+e_t}$. For which $k\geq 2$ is $(\lambda(n))_{n\geq 1}$ a $k$-automatic sequence? (Remark: See Yazdani [2001].)
+9. The *Liouville function* $\lambda(n)$ is defined as follows for integers $n\geq 1: if the prime factorization of $n$ is $p_1^{e_1}\cdots p_t^{e_t}$, then $\lambda(n)=(-1)^{e_1+\cdots+e_t}$. For which $k\geq 2$ is $(\lambda(n))_{n\geq 1}$ a $k$-automatic sequence? (Remark: See Yazdani [2001].)
 
 ### 6.13 Notes on Chapter 6
 
@@ -8779,23 +8854,56 @@ For other papers on the tower of Hanoi, see de Parville [1884]; Scorer, Grundy, 
 
 For generalizations to $n > 3$ pegs, see Dudeney [1908]; B. Stewart [1939]; T. Roth [1974]; Brousseau [1976]; Cull and Ecklund [1982]; Bendisch [1985]; Boardman, Garrett, and Robson [1986]; Rohl and Gedeon [1986]; Lunnon
 
-[1986]; Er [1987a]; Lu [1988, 1989]; Hinz [1989b]; I. Chu and Johnsonbaugh [1991]; Gedeon [1992]; van de Liefvoort [1992]; Stockmeyer [1994]; Majumdar [1994a, 1994b, 1995, 1996]; Lu and Dillon [1995, 1996]; Mallol, López, and Serrato [1996]; Klavžar and Milutinović [1997]; Sarkar [2000].
+[1986]; Er [1987a]; Lu [1988, 1989]; Hinz [1989b]; I. Chu and Johnsonbaugh
+[1991]; Gedeon [1992]; van de Liefvoort [1992]; Stockmeyer [1994];
+Majumdar [1994a, 1994b, 1995, 1996]; Lu and Dillon [1995, 1996]; Mallol,
+López, and Serrato [1996]; Klavžar and Milutinović [1997]; Sarkar [2000].
 
-In 1975, Knuth (unpublished) suggested a variant of the tower of Hanoi problem in which disks are permitted to move only in one cyclic direction; see Lunnon [1986]. It was first published by Atkinson [1981]. For more on this variant, see Walsh [1983a]; Er [1984b, 1984c, 1984d, 1985a, 1986a, 1986c]; J. Wu and Chen [1993]; Allouche [1994b]; Ray and Majumdar [1995b].
+In 1975, Knuth (unpublished) suggested a variant of the tower of Hanoi
+problem in which disks are permitted to move only in one cyclic direction; see
+Lunnon [1986]. It was first published by Atkinson [1981]. For more on this
+variant, see Walsh [1983a]; Er [1984b, 1984c, 1984d, 1985a, 1986a, 1986c];
+J. Wu and Chen [1993]; Allouche [1994b]; Ray and Majumdar [1995b].
 
-6.5 The paperfolding sequence was apparently first discovered by J. E. Heighway around 1966; see Gardner [1967b]. Davis and Knuth [1970] gave a detailed study of these sequences. The three-part survey of Dekking, Mendès France, and van der Poorten [1982] provides a delightful introduction to the topic.
+6.5 The paperfolding sequence was apparently first discovered by J. E. Heighway
+around 1966; see Gardner [1967b]. Davis and Knuth [1970] gave a detailed
+study of these sequences. The three-part survey of Dekking, Mendès France,
+and van der Poorten [1982] provides a delightful introduction to the topic.
 
-For more on paperfolding, see Mendès France [1981, 1984c, 1989, 1990a]; Mendès France and Tenenbaum [1981]; Mendès France and van der Poorten [1981]; Blanchard and Mendès France [1982]; Dekking, Mendès France, and van der Poorten [1982]; and Bercoff [1995, 1997].
+For more on paperfolding, see Mendès France [1981, 1984c, 1989, 1990a];
+Mendès France and Tenenbaum [1981]; Mendès France and van der Poorten
+[1981]; Blanchard and Mendès France [1982]; Dekking, Mendès France, and
+van der Poorten [1982]; and Bercoff [1995, 1997].
 
-The folding lemma is from van der Poorten and Shallit [1992]. Earlier versions include Mendès France [1973a]; Shallit [1979, 1982a, 1982b]; Kmošek [1979]; and Dekking, Mendès France, and van der Poorten [1982]. The papers of Leighton and Scott [1939] and Scott and Wall [1940] contain similar results, but in a disguised form. The connection between paperfolding and continued fractions was noticed first by Mendès France [1981]. The convergents of folded continued fractions were studied by Allouche, Lubiw, Mendès France, van der Poorten, and Shallit [1996] and Mendès France, van der Poorten, and Shallit [1999].
+The folding lemma is from van der Poorten and Shallit [1992]. Earlier ver-
+sions include Mendès France [1973a]; Shallit [1979, 1982a, 1982b]; Kmošek
+[1979]; and Dekking, Mendès France, and van der Poorten [1982]. The papers
+of Leighton and Scott [1939] and Scott and Wall [1940] contain similar results,
+but in a disguised form. The connection between paperfolding and continued
+fractions was noticed first by Mendès France [1981]. The convergents of
+folded continued fractions were studied by Allouche, Lubiw, Mendès France,
+van der Poorten, and Shallit [1996] and Mendès France, van der Poorten, and
+Shallit [1999].
 
-For other interesting papers on continued fractions of formal power series, see Baum and Sweet [1976]; Mills and Robbins [1986]; Buck and Robbins [1995]; Lasjaunias [1997, 1999, 2000a, 2000b]; Thakur [1999]; W. Schmidt [2000]. Mkaouar [1995] and Yao [1997a] showed that the partial quotients of the continued fraction for the Baum–Sweet power series do not form an automatic sequence.
+For other interesting papers on continued fractions of formal power series,
+see Baum and Sweet [1976]; Mills and Robbins [1986]; Buck and Robbins
+[1995]; Lasjaunias [1997, 1999, 2000a, 2000b]; Thakur [1999]; W. Schmidt
+[2000]. Mkaouar [1995] and Yao [1997a] showed that the partial quotients
+of the continued fraction for the Baum–Sweet power series do not form an
+automatic sequence.
 
-Mendès France and Shallit [1989] considered the analogue of paperfolding sequences in three dimensions.
+Mendès France and Shallit [1989] considered the analogue of paperfolding
+sequences in three dimensions.
 
-Davis and Knuth [1970] discussed paperfolding curves resulting from folding into three pieces or more at each step, instead of folding in half. Other papers along these lines include Razafy Andriamampianina [1989, 1992, 1996]; Bercoff [1996]; Koskas [1996].
+Davis and Knuth [1970] discussed paperfolding curves resulting from fold-
+ing into three pieces or more at each step, instead of folding in half. Other pa-
+pers along these lines include Razafy Andriamampianina [1989, 1992, 1996];
+Bercoff [1996]; Koskas [1996].
 
-Prodinger and Urbanek [1979] showed that the regular paperfolding sequence contains no squares $w^2$ with $|w| > 5$; hence it is of bounded repetition. Allouche [1984] observed that in fact all paperfolding sequences have this property; for a detailed proof see Allouche and Bousquet-Mélou [1994b].
+Prodinger and Urbanek [1979] showed that the regular paperfolding se-
+quence contains no squares $w^2$ with $|w| > 5$; hence it is of bounded repetition.
+Allouche [1984] observed that in fact all paperfolding sequences have this
+property; for a detailed proof see Allouche and Bousquet-Mélou [1994b].
 
 Allouche [1992] discussed the subword complexity of paperfolding sequences. For other aspects of this topic, see Allouche and Bousquet-Mélou [1994a].
 
@@ -8874,13 +8982,13 @@ where we have used the fact that $c(xy) = xc(y)$ for $|y| \geq 2$. ■
 
 ## 7.2 Finite Fixed Points
 
-As we have seen above, a morphic sequence is the image, under a coding, of a word $h^\omega(a)$ that is the fixed point of a morphism. This raises the natural question, are there fixed points of morphisms *not* of the form $h^\omega(a)$? In this section we characterize the finite fixed points of a morphism.
+As we have seen above, a morphic sequence is the image, under a coding, of a word $h^\omega(a)$ that is the fixed point of a morphism. This raises the natural question, are there fixed points of morphisms *not* of the form $h^\omega(a)$ ? In this section we characterize the finite fixed points of a morphism.
 
 **Lemma 7.2.1** *Let $h : \Sigma^* \longrightarrow \Sigma^*$ be a morphism. Let $w \in \Sigma^+$ be a finite nonempty word such that $w$ is a subword of $h(w)$. Then there exists a letter $a \in \Sigma$ occurring in $w$ such that $a$ occurs in $h(a)$.*
 
-*Proof.* Let $w = c_1 c_2 \cdots c_n$, where $c_i \in \Sigma$ for $1 \leq i \leq n$. For $0 \leq i \leq n$ define $s_w(i) = |h(c_1 c_2 \cdots c_i)|$. (If the context is clear, we omit the subscript on $s$.) In particular, $s(0) = 0$.
+*Proof.* Let $w = c_1c_2 \cdots c_n$, where $c_i \in \Sigma$ for $1 \leq i \leq n$. For $0 \leq i \leq n$ define $s_w(i) = |h(c_1c_2 \cdots c_i)|$. (If the context is clear, we omit the subscript on $s$.) In particular, $s(0) = 0$.
 
-Let $h(w) = d_1 d_2 \cdots d_{s(n)}$, where $d_i \in \Sigma$ for $1 \leq i \leq s(n)$. Hence
+Let $h(w) = d_1d_2 \cdots d_{s(n)}$, where $d_i \in \Sigma$ for $1 \leq i \leq s(n)$. Hence
 
 $$
 h(c_i) = d_{s(i-1)+1} \cdots d_{s(i)}
@@ -8890,11 +8998,11 @@ for $1 \leq i \leq n$. Since $w$ is a subword of $h(w)$, we know there must exis
 
 Consider the least index $j \geq 1$ for which $s(j) \geq t + j$. Such an index must exist, since the inequality holds for $j = n$. There are now two cases to consider.
 
-Case 1: $j = 1$: Then $h(c_1) = d_1 d_2 \cdots d_{s(1)}$ and $s(1) \geq t + 1$. Hence $h(c_1)$ contains $d_{t+1} = c_1$. Let $a = c_1$.
+Case 1: $j = 1$: Then $h(c_1) = d_1d_2 \cdots d_{s(1)}$ and $s(1) \geq t + 1$. Hence $h(c_1)$ contains $d_{t+1} = c_1$. Let $a = c_1$.
 
 Case 2: $j > 1$: Then by the definition of $j$ we must have $s(j - 1) < t + j - 1$. Hence $s(j - 1) + 1 < t + j \leq s(j)$, and since $h(c_j) = d_{s(j-1)+1} \cdots d_{s(j)}$, we know $h(c_j)$ contains $d_{t+j-1}d_{t+j} = c_{j-1}c_j$ as a subword. Let $a = c_j$. ■
 
-**Corollary 7.2.2** *If $w \in \Sigma^+$ is a nonempty finite word with $h(w) = w$, then there exist words $w_1, w_2, w_3, w_4 \in \Sigma^*$ and a letter $a \in \Sigma$ such that $w = w_1 w_2 a w_3 w_4$, $h(w_1 w_2) = w_1$, $h(a) = w_2 a w_3$, and $h(w_3 w_4) = w_4$.*
+**Corollary 7.2.2** *If $w \in \Sigma^+$ is a nonempty finite word with $h(w) = w$, then there exist words $w_1, w_2, w_3, w_4 \in \Sigma^*$ and a letter $a \in \Sigma$ such that $w = w_1w_2aw_3w_4$, $h(w_1w_2) = w_1$, $h(a) = w_2aw_3$, and $h(w_3w_4) = w_4$.*
 
 *Proof.* If $h(w) = w$, then, using the notation in the proof of Lemma 7.2.1, we have $t = 0$ and $s(n) = n$. Define
 
@@ -8908,7 +9016,7 @@ w_4 &:= d_{s(j)+1} \cdots d_n.
 \end{aligned}
 $$
 
-The reader can now easily verify that $h(w_1 w_2) = w_1$, $h(a) = w_2 a w_3$, and $h(w_3 w_4) = w_4$. ■
+The reader can now easily verify that $h(w_1w_2) = w_1$, $h(a) = w_2aw_3$, and $h(w_3w_4) = w_4$. ■
 
 Now define
 
@@ -8924,7 +9032,7 @@ $$
 
 Note that there is at most one way to write $h(a)$ in the form $xay$ with $x, y \in M_h^*$.
 
-**Theorem 7.2.3** *Let $h : \Sigma^* \rightarrow \Sigma^*$ be a morphism. Then a finite word $w \in \Sigma^*$ has the property that $w = h(w)$ if and only if $w \in F_h^*$.*
+**Theorem 7.2.3** *Let $h : \Sigma^* \longrightarrow \Sigma^*$ be a morphism. Then a finite word $w \in \Sigma^*$ has the property that $w = h(w)$ if and only if $w \in F_h^*$.*
 
 *Proof.* $\Longleftarrow$: Suppose $w \in F_h^*$. Then we can write $w = w_1w_2\cdots w_r$, where each $w_i \in \Sigma^*$, and there exist letters $a_1, a_2, \ldots, a_r \in A_h$ such that $w_i = h^t(a_i)$, with $t = \exp(h)$.
 
@@ -9046,7 +9154,7 @@ $$
 s(i)>i \qquad \text{but} \qquad s(j)<j. \tag{7.3}
 $$
 
-Among all pairs $(i,j)$ with $1\leq i<j$ satisfying (7.3), choose one with $j-i$ minimal. Suppose there exists an integer $k$ with $i<k<j$. If $s(k)<k$, then $(i,k)$ has a smaller difference, while if $s(k)>k$, then $(k,j)$ has a smaller difference. It follows that $j=i+1$. Then $s(i)>i$, but $s(i+1)<i+1$, a contradiction, since $s(i)\leq s(i+1)$. It follows that either (a) $s(i)<i$ for all $i\geq 1$, or (b) there exists an integer $r\geq 1$ such that $s(i)<i$ for $1\leq i<r$ and $s(i)>i$ for all $i\geq r$.
+Among all pairs $(i,j)$ with $1\leq i<j$ satisfying (7.3), choose one with $j-i$ minimal. Suppose there exists an integer $k$ with $i<k<j$. If $s(k)<k$, then $(i,k)$ has a smaller difference, while if $s(k)>k$, then $(k,j)$ has a smaller difference. It follows that $j=i+1$. Then $s(i)>i$, but $s(i+1)<i+1$, a contradiction, since $s(i)\leq s(i+1)$. It follows that either (a) $s(i)\leq i$ for all $i\geq 1$, or (b) there exists an integer $r\geq 1$ such that $s(i)<i$ for $1\leq i<r$ and $s(i)>i$ for all $i\geq r$.
 
 Case 3a: $s_{\mathbf{w}}(i)<i$ for all $i\geq 1$. Since this is true for $i=j_0:=1$, in particular we see that $h(c_1)=\epsilon$. Now let $j_1$ be the least index such that
 
@@ -9069,15 +9177,13 @@ $$
 Put $a=c_r$. Then $h(a)=xay$ for some $x,y\in\Sigma^*$, and $|y|\geq 1$. Furthermore, the conditions (7.5) on $s$ imply that we can write $\mathbf{w}=u a\mathbf{v}$ and $h(\mathbf{w})=h(u)xayh(\mathbf{v}) such that $u = h(u)x$. An easy induction now gives
 
 $$
-h^i(\mathbf{w}) = h^i(u)h^{i-1}(x)\cdots h(x)xayh(y)\cdots h^{i-1}(y)h^i(\mathbf{v})
-\tag{7.6}
+h^i(\mathbf{w}) = h^i(u)h^{i-1}(x)\cdots h(x)xayh(y)\cdots h^{i-1}(y)h^i(\mathbf{v}) \tag{7.6}
 $$
 
 and
 
 $$
-u = h^i(u)h^{i-1}(x)\cdots h(x)x
-\tag{7.7}
+u = h^i(u)h^{i-1}(x)\cdots h(x)x \tag{7.7}
 $$
 
 for all $i \geq 0$. Since $|u| < \infty$, it follows from letting $i \to \infty$ in Eq. (7.7) that there exists an integer $j \geq 0$ such that $h^j(x) = \epsilon$. Hence $x \in M_h^*$, and so $h^t(x) = \epsilon$, where $t = \exp(h)$.
@@ -9138,11 +9244,11 @@ We first consider the equation $h(\mathbf{w}) = \mathbf{w}$ for two-sided infini
 
 (a) $\mathbf{w} \in F_h^{\mathbb{Z}}$; or
 
-(b) $\mathbf{w} \in \overleftarrow{h^\omega(a)}F_h^*.F_h^\omega$ for some $a \in \Sigma$, and there exist $x \notin M_h^*$, $y \in M_h^*$ such that $h(a) = xay$; or
+(b) $\mathbf{w} \in \overleftarrow{h^\omega(a)}F_h^* . F_h^\omega$ for some $a \in \Sigma$, and there exist $x \notin M_h^*$, $y \in M_h^*$ such that $h(a) = xay$; or
 
-(c) $\mathbf{w} \in {}^\omega F_h.F_h^*h^\omega(a)$ for some $a \in \Sigma$, and there exist $x \in M_h^*$, $y \notin M_h^*$ such that $h(a) = xay$; or
+(c) $\mathbf{w} \in {}^\omega F_h . F_h^*h^\omega(a)$ for some $a \in \Sigma$, and there exist $x \in M_h^*$, $y \notin M_h^*$ such that $h(a) = xay$; or
 
-(d) $\mathbf{w} \in \overleftarrow{h^\omega(a)}F_h^*.F_h^*h^\omega(b)$ for some $a, b \in \Sigma$, and there exist $x, z \notin M_h^*$, $y, w \in M_h^*$, such that $h(a) = xay$ and $h(b) = wbz$.
+(d) $\mathbf{w} \in \overleftarrow{h^\omega(a)}F_h^* . F_h^*h^\omega(b)$ for some $a, b \in \Sigma$, and there exist $x, z \notin M_h^*$, $y, w \in M_h^*$, such that $h(a) = xay$ and $h(b) = wbz$.
 
 *Proof.* Let $\mathbf{w} = \cdots c_{-2}c_{-1}c_0.c_1c_2c_3\cdots$. By definition, we have
 
@@ -9241,7 +9347,7 @@ where $x_i\in F_h$ for all $i\geq 1$, and $h(a)=xay$ with $x\notin M_h^*$ and $y
 
 Figure 7.1: Interpretation of the Function $s$.
 
-[[figure: Diagram of $\mathbf{w}$ above $h(\mathbf{w})$, with dotted lines mapping indexed blocks.]]
+[[figure: Diagram showing the indexed word $\mathbf{w}$ above $h(\mathbf{w})$, with dotted lines mapping letters to blocks.]]
 
 Cases (c) and (d) are similar to case (b).
 
@@ -9266,7 +9372,7 @@ $$
 
 and so $h(\mathbf{w})=\mathcal{S}^k(\mathbf{w})$ for $k=|x|$.
 
-$\Longrightarrow:$ Suppose $\mathbf{w}=\cdots c_{-2}c_{-1}c_0\cdot c_1c_2\cdots$, and there exists $k$ such that $h(\mathbf{w})=\mathcal{S}^k(\mathbf{w})$. Define
+$\Longrightarrow$: Suppose $\mathbf{w}=\cdots c_{-2}c_{-1}c_0\cdot c_1c_2\cdots$, and there exists $k$ such that $h(\mathbf{w})=\mathcal{S}^k(\mathbf{w})$. Define
 
 $$
 s(i):=
@@ -9299,21 +9405,28 @@ s(i)>i\quad\text{but}\quad s(j)<j.
 \tag{7.10}
 $$
 
-Among all pairs $(i,j)$ satisfying (7.10), choose one with $j-i$ minimal. Suppose there exists an integer $k$ with $i<k<j$. If $s(k)<k$, then $(i,k)$ is a pair satisfying (7.10) with smaller difference, while if $s(k)>k$, then $(k,j)$ is a pair satisfying (7.10) with smaller difference. Hence $s(k)=k$. But this is impossible by our assumption. It follows that $j=i+1$. Then $s(i)>i$, but $s(i+1)<i+1$, a contradiction, since $s(i)\leq s(i+1)$. Hence this case cannot occur.
+Among all pairs $(i,j)$ satisfying (7.10), choose one with $j-i$ minimal. Suppose there exists an integer $k$ with $i < k < j$. If $s(k) < k$, then $(i,k)$ is a pair satisfying (7.10) with smaller difference, while if $s(k) > k$, then $(k,j)$ is a pair satisfying (7.10) with smaller difference. Hence $s(k)=k$. But this is impossible by our assumption. It follows that $j=i+1$. Then $s(i)>i$, but $s(i+1)<i+1$, a contradiction, since $s(i)\leq s(i+1)$. Hence this case cannot occur.
 
 Case 2b: There exists an integer $r$ such that $s(i)<i$ for all $i<r$, and $s(i)>i$ for all $i\geq r$. Then $h(c_r)=c_{s(r-1)+1}\cdots c_{s(r)}$, which by the inequalities contains $c_{r-1}c_rc_{r+1}$ as a subword. Therefore, letting $a=c_r$, it follows that
 
-$$\mathbf{w}\sim\mathbf{u}x.ay\mathbf{v},$$
+$$
+\mathbf{w}\sim\mathbf{u}x\cdot ay\mathbf{v},
+$$
 
-where $\mathbf{u}=\cdots c_{s(r-1)-1}c_{s(r-1)}$ is a left-infinite word, $x=c_{s(r-1)+1}\cdots c_{r-1}$ and $y=c_{r+1}\cdots c_{s(r)}$ are finite words, and $\mathbf{v}=c_{s(r)+1}c_{s(r)+2}\cdots$ is a right-infinite word. Furthermore, we have $h(\mathbf{u}x)=\mathbf{u}$, $h(a)=xay$, and $h(y\mathbf{v})=\mathbf{v}$.
+where $\mathbf{u}=\cdots c_{s(r-1)-1}c_{s(r-1)}$ is a left-infinite word, $x=c_{s(r-1)+1}\cdots c_{r-1}$ and $y=$
+$c_{r+1}\cdots c_{s(r)}$ are finite words, and $\mathbf{v}=c_{s(r)+1}c_{s(r)+2}\cdots$ is a right-infinite word. Furthermore, we have $h(\mathbf{u}x)=\mathbf{u}$, $h(a)=xay$, and $h(y\mathbf{v})=\mathbf{v}$.
 
-Now the equation $h(y\mathbf{v})=\mathbf{v}$ implies that $h(y)$ is a prefix of $\mathbf{v}$, and by an easy induction we have $h(y)h^2(y)h^3(y)\cdots$ is a prefix of $\mathbf{v}$. Suppose this prefix is finite. Then $y\in M_h^*$, and so $h(y)h^2(y)h^3(y)\cdots=h(y)h^2(y)\cdots h^t(y)$, where $t=\exp(h)$. Define $z=h(y)h^2(y)\cdots h^t(y)$; then $h(yz)=z$. Now $\mathbf{w}[1..r+|y|+|z|]=\mathbf{w}[1..s(r-1)]xayz$, and $h(\mathbf{w}[1..s(r-1)]xayz)=\mathbf{w}[k+1..s(r-1)]xayz$. It follows that $s(r+|y|+|z|)=r+|y|+|z|$, a contradiction, since we have assumed $C=\emptyset$. It follows that $z:=h(y)h^2(y)h^3(y)\cdots$ is right-infinite and hence $y\notin M_h^*$.
+Now the equation $h(y\mathbf{v})=\mathbf{v}$ implies that $h(y)$ is a prefix of $\mathbf{v}$, and by an easy induction we have $h(y)h^2(y)h^3(y)\cdots$ is a prefix of $\mathbf{v}$. Suppose this prefix is fi-
+nite. Then $y\in M_h^*$, and so $h(y)h^2(y)h^3(y)\cdots=h(y)h^2(y)\cdots h^t(y)$, where $t=\exp(h)$. Define $z=h(y)h^2(y)\cdots h^t(y)$; then $h(yz)=z$. Now $\mathbf{w}[1..r+|y|+|z|]=$
+$\mathbf{w}[1..s(r-1)]xayz$, and $h(\mathbf{w}[1..s(r-1)]xayz)=\mathbf{w}[k+1..s(r-1)]xayz$. It fol-
+lows that $s(r+|y|+|z|)=r+|y|+|z|$, a contradiction, since we have assumed
+$C=\emptyset$. It follows that $z:=h(y)h^2(y)h^3(y)\cdots$ is right-infinite and hence $y\notin M_h^*$.
 
 By exactly the same reasoning, we find that $\cdots h^3(x)h^2(x)h(x)$ is a left-infinite suffix of $\mathbf{u}$. We conclude that $\mathbf{w}\sim h^{\omega;i}(a)$, and hence case (e) holds.
 
-Case 2c: $s(i)>i$ for all $i\in\mathbb{Z}$. Let $\mathbf{w}=\cdots c_{-2}c_{-1}c_0.c_1c_2\cdots$.
+Case 2c: $s(i)>i$ for all $i\in\mathbb{Z}$. Let $\mathbf{w}=\cdots c_{-2}c_{-1}c_0\cdot c_1c_2\cdots$.
 
-Now consider the following factorization of certain conjugates of $\mathbf{w}$, as follows: for $i\leq 0$, we have $\mathbf{w}\sim\mathbf{x}_i y_i.\mathbf{z}_i$, where $\mathbf{x}_i=\cdots c_{i-2}c_{i-1}$ (a left-infinite word), $y_i=c_i\cdots c_{s(i-1)}$ (a finite word), and $\mathbf{z}_i=c_{s(i-1)+1}c_{s(i-1)+2}\cdots$ (a right-infinite word). Note that $i-1<s(i-1)$ by assumption, so $i\leq s(i-1)$; hence $y_i$ is nonempty. Evidently we have
+Now consider the following factorization of certain conjugates of $\mathbf{w}$, as follows: for $i\leq 0$, we have $\mathbf{w}\sim\mathbf{x}_i y_i\cdot\mathbf{z}_i$, where $\mathbf{x}_i=\cdots c_{i-2}c_{i-1}$ (a left-infinite word), $y_i=c_i\cdots c_{s(i-1)}$ (a finite word), and $\mathbf{z}_i=c_{s(i-1)+1}c_{s(i-1)+2}\cdots$ (a right-infinite word). Note that $i-1<s(i-1)$ by assumption, so $i\leq s(i-1)$; hence $y_i$ is nonempty. Evidently we have
 
 $$
 \begin{aligned}
@@ -9338,18 +9451,19 @@ $$
 It now follows that
 
 $$
-s(ip) = l-q+iq \tag{7.12}
+s(ip) = l - q + iq
+\tag{7.12}
 $$
 
-for all integers $i$. Now $p < q$, so $p \leq q-1$, and hence $p < q-1+q/l$. Hence, multiplying by $-l$, we get $-lp > l-ql-q$. Now take $i = -l$ in Eq. (7.12); we obtain
+for all integers $i$. Now $p < q$, so $p \leq q - 1$, and hence $p < q - 1 + q/l$. Hence, multiplying by $-l$, we get $-lp > l - ql - q$. Now take $i = -l$ in Eq. (7.12); we obtain
 
 $$
-s(-lp) = l-q-lq < -lp,
+s(-lp) = l - q - lq < -lp,
 $$
 
 a contradiction, since $s(i) > i$ for all $i$. It follows that $|h(v)| = p$.
 
-Recall that $h(c_1c_2\cdots c_p) = c_{k+1}c_{k+2}\cdots c_{k+p}$. Using the division theorem, write $k = jp+r$, where $0 \leq r < p$. Define
+Recall that $h(c_1c_2\cdots c_p) = c_{k+1}c_{k+2}\cdots c_{k+p}$. Using the division theorem, write $k = jp + r$, where $0 \leq r < p$. Define
 
 $$
 \begin{aligned}
@@ -9358,11 +9472,11 @@ x &= c_{(j+1)p+1}\cdots c_{k+p} = c_1\cdots c_r.
 \end{aligned}
 $$
 
-We have $h(xy) = yx$ and $v = xy$. Then $\mathbf{w} = v^{\mathbb{Z}} = (xy)^{\mathbb{Z}}$.
+We have $h(xy) = yx$ and $v = xy$. Then $\mathbf{w} = \mathbf{v}^{\mathbb{Z}} = (xy)^{\mathbb{Z}}$.
 
 By the above we know $|v| \geq 1$, so $xy \neq \epsilon$. Suppose $y = \epsilon$. Then $h(x) = x$, and so $x \in F_h^*$. It follows that $\mathbf{w} \in F_h^{\mathbb{Z}}$. A similar argument applies if $x = \epsilon$. However, if $\mathbf{w} \in F_h^{\mathbb{Z}}$, then $C \neq \emptyset$, a contradiction. Thus $x, y \neq \epsilon$, and case (f) holds.
 
-Case 2c(ii): $\sup_{i\leq 0}(s(i)-i)=+\infty$. Recall that $s(i)>i$ for all $i \in \mathbb{Z}$ and $\mathbf{w} = \cdots c_{-2}c_{-1}c_0.c_1c_2\cdots$. Define
+Case 2c(ii): $\sup_{i\leq 0}(s(i) - i) = +\infty$. Recall that $s(i) > i$ for all $i \in \mathbb{Z}$ and $\mathbf{w} = \cdots c_{-2}c_{-1}c_0.c_1c_2\cdots$. Define
 
 $$
 \begin{aligned}
@@ -9374,9 +9488,9 @@ $$
 
 Then $\mathbf{w} = \mathbf{x}.y\mathbf{z}$ and $h(\mathbf{x}) = \mathbf{x}y$, $h(y\mathbf{z}) = \mathbf{z}$.
 
-For all integers $n$ define $B_j(n) := s^j(n)-s^{j-1}(n)$, where $s^j$ denotes the $j$-fold composition of the function $s$ with itself. First we prove the following technical lemma.
+For all integers $n$ define $B_j(n) := s^j(n) - s^{j-1}(n)$, where $s^j$ denotes the $j$-fold composition of the function $s$ with itself. First we prove the following technical lemma.
 
-**Lemma 7.4.7** *For all integers $r$, $t \geq 1$ there exists an integer $n \leq 0$ such that $B_j(n) > r$ for $1 \leq j \leq t$.*
+**Lemma 7.4.7** *For all integers $r$, $t \geq 1$ there exists an integer $n \leq 0$ such that $B_j(n) > r$ for $1 \leq j \leq t.*
 
 *Proof.* By induction on $t$. For $t = 1$ the result follows, since
 
@@ -9398,7 +9512,7 @@ $$
 s^j(n_1) - s^j(n_2) \leq m^j(n_1 - n_2) \leq m^j(m - 1) \tag{7.14}
 $$
 
-for all $j \geq 0. Thus we find
+for all $j \geq 0$. Thus we find
 
 $$
 \begin{aligned}
@@ -9606,7 +9720,7 @@ h^\omega(c) &= c y g(b) g(y) g^2(b) g^2(y) g^3(b) \cdots\\
 \end{aligned}
 $$
 
-Note that $x \notin M_g^*$, so either $b \notin M_g$ or $y \notin M_g^*$. Hence $yg(b) \notin M_g^*$, so $h$ is prolongable on $c$.
+Note that $x \notin M_g^*$, so either $b \notin M_g$ or $y \notin M_g^*$. Hence $y g(b) \notin M_g^*$, so $h$ is prolongable on $c$.
 
 Now define $\rho : \Gamma \to \Delta$ as follows:
 
@@ -9624,7 +9738,9 @@ $$
 \rho(h^\omega(c)) = \mathcal{S}(\tau(g^\omega(a))),
 $$
 
-where $\mathcal{S}$ is the shift function. $\blacksquare$
+where $\mathcal{S}$ is the shift function.
+
+$\blacksquare$
 
 **Example 7.6.2** Consider the Thue–Morse word $\mathbf{t}$, generated by the map $0 \to 01$, $1 \to 10$. Then $\mathcal{S}(\mathbf{t})$ can be generated as the image under $\rho$ of the fixed point of $2 \to 210$, $0 \to 01$, $1 \to 10$, where $\rho$ maps $2 \to 1$, $1 \to 1$, and $0 \to 0$.
 
@@ -9675,11 +9791,11 @@ $$
 
 Finally, we show that the class of morphic words is closed under direct product with a shift of the original word.
 
-**Theorem 7.6.4** *Let $g : \Sigma^* \to \Sigma^*$ be a morphism prolongable on the letter $a \in \Sigma$. Let $\tau : \Sigma \to \Delta$ be a coding, and write $\tau(g^\omega(a)) = a_0a_1a_2\cdots$. Then there exists an alphabet $\Gamma$, a morphism $h : \Gamma^* \to \Gamma^*$ prolongable on a letter $c \in \Gamma$, and a coding $\rho : \Gamma \to \Delta \times \Delta$ such that $\rho(h^\omega(c)) = [a_0,a_1][a_1,a_2][a_2,a_3]\cdots$.*
+**Theorem 7.6.4** *Let $g : \Sigma^* \to \Sigma^*$ be a morphism prolongable on the letter $a \in \Sigma$. Let $\tau : \Sigma \to \Delta$ be a coding, and write $\tau(g^\omega(a)) = a_0a_1a_2 \cdots$. Then there exists an alphabet $\Gamma$, a morphism $h : \Gamma^* \to \Gamma^*$ prolongable on a letter $c \in \Gamma$, and a coding $\rho : \Gamma \to \Delta \times \Delta$ such that $\rho(h^\omega(c)) = [a_0,a_1][a_1,a_2][a_2,a_3]\cdots$.*
 
 *Proof.* By Theorem 7.5.1 we may, without loss of generality, assume that $g$ is non-erasing. Suppose $g^\omega(a) = b_0b_1b_2\cdots$.
 
-Let $\Gamma = \Sigma \times \Sigma$. Intuitively speaking, the meaning of the ordered pair $[c,d]$ is “the symbol $c$ is followed by $d$”. If $g(c) = c_1c_2\cdots c_r$ and $g(d) = d_1d_2\cdots d_s$, then we define $h([c,d]) = [c_1,c_2][c_2,c_3]\cdots[c_r,d_1]$. Let $\rho([c,d]) = [\tau(c),\tau(d)]$, and define $a' = [b_0,b_1]$.
+Let $\Gamma = \Sigma \times \Sigma$. Intuitively speaking, the meaning of the ordered pair $[c,d]$ is “the symbol $c$ is followed by $d$”. If $g(c) = c_1c_2 \cdots c_r$ and $g(d) = d_1d_2 \cdots d_s$, then we define $h([c,d]) = [c_1,c_2][c_2,c_3]\cdots[c_r,d_1]$. Let $\rho([c,d]) = [\tau(c),\tau(d)]$, and define $a' = [b_0,b_1]$.
 
 Now it is easy to see that if $g^n(a) = b_0b_1b_2\cdots b_t$ for some $n \geq 1$, then
 
@@ -9703,7 +9819,7 @@ If we now define $\tau(c_d) = d$ for $c,d \in \{a,b\}$, then $\tau(h^\omega(a_b)
 
 **Theorem 7.6.6** *The class of words that are images of fixed points of morphisms is not closed under direct product.*
 
-*Proof.* (Sketch.) Let $\alpha$, $\beta$, $\gamma$ be any three linearly independent quadratic irrationals with purely periodic continued fraction expansion, and consider the associated Sturmian words (see Chapter 9). These are generated as the fixed points of morphisms. However, the direct product of the three words has subword complexity $(n+1)^3$, which means it cannot be generated as the image of a fixed point of a morphism; see Corollary 10.4.9. $\blacksquare$
+*Proof.* (Sketch.) Let $\alpha$, $\beta$, $\gamma$ be any three linearly independent quadratic irrationals with purely periodic continued fraction expansion, and consider the associated Sturmian words (see Chapter 9). These are generated as the fixed points of morphisms. However, the direct product of the three words has subword complexity $(n + 1)^3$, which means it cannot be generated as the image of a fixed point of a morphism; see Corollary 10.4.9. $\blacksquare$
 
 ## 7.7 Morphic Images of Morphic Words
 
@@ -9773,17 +9889,17 @@ a letter is $(\mu,\emptyset)$-robust if and only if it is immortal (see Section 
 
 (b) If $x$ is $(\varphi,\Gamma)$-robust, then for all $j > 0$ the word $\varphi^j(x)$ contains at least one letter in $\Sigma \setminus \Gamma$.
 
-*Proof.* For all $j \geq 0$ let $U(j) = \{x \in \Sigma : \mu^j(x) \text{ contains at least one letter in } \Sigma \setminus \Gamma\}$. We note that $x \in U(j + 1)$ if and only if $\mu(x)$ contains at least one letter that belongs to $U(j)$. Hence, if $U(j) = U(k)$, then $U(j + 1) = U(k + 1)$. Since all the sets $U(j)$ are subsets of $\Sigma$, the sequence of sets $(U(j))_{j \geq 0}$ is ultimately periodic.
+*Proof.* For all $j \geq 0$ let $U(j) = \{x \in \Sigma : \mu^j(x)$ contains at least one letter in $\Sigma \setminus \Gamma\}$. We note that $x \in U(j + 1)$ if and only if $\mu(x)$ contains at least one letter that belongs to $U(j)$. Hence, if $U(j) = U(k)$, then $U(j + 1) = U(k + 1)$. Since all the sets $U(j)$ are subsets of $\Sigma$, the sequence of sets $(U(j))_{j\geq 0}$ is ultimately periodic.
 
-Then there exists some multiple $T$ of the period such that $U(T)=U(2T)=\cdots=U(kT)=\cdots$. Define $\varphi=\mu^T$.
+Then there exists some multiple $T$ of the period such that $U(T) = U(2T) = \cdots = U(kT) = \cdots$. Define $\varphi = \mu^T$.
 
-(a): If $x$ is $(\varphi,\Gamma)$-moribund, then there exists $k$ such that $\varphi^k(x)$ contains at least one letter in $\Sigma\setminus\Gamma$, and for all $j>k$ the word $\varphi^j(x)$ contains only letters in $\Gamma$. Since $\varphi^k=\mu^{kT}$, we see that $x\in U(kT)$. If $k\ne0$, this implies $x\in U(T)=U(2T)=\cdots$. Hence for all $j>k$, the word $\varphi^j(x)=\mu^{jT}(x)$ contains at least one letter in $\Sigma\setminus\Gamma$, which is not the case. Hence $k=0$, and thus $x\in\Sigma\setminus\Gamma$.
+(a): If $x$ is $(\varphi,\Gamma)$-moribund, then there exists $k$ such that $\varphi^k(x)$ contains at least one letter in $\Sigma \setminus \Gamma$, and for all $j > k$ the word $\varphi^j(x)$ contains only letters in $\Gamma$. Since $\varphi^k = \mu^{kT}$, we see that $x \in U(kT)$. If $k \ne 0$, this implies $x \in U(T) = U(2T) = \cdots$. Hence for all $j > k$, the word $\varphi^j(x) = \mu^{jT}(x)$ contains at least one letter in $\Sigma \setminus \Gamma$, which is not the case. Hence $k = 0$, and thus $x \in \Sigma \setminus \Gamma$.
 
-(b): If $x$ is $(\varphi,\Gamma)$-robust, then there exist infinitely many $k$'s such that $\varphi^k(x)$ contains at least one letter that belongs to $\Sigma\setminus\Gamma$. Choose such a $k>0$. Then $\mu^{kT}(x)$ contains at least one letter belonging to $\Sigma\setminus\Gamma$. This means $x\in U(kT)$. Hence, as above, $x\in U(jT)$ for all $j>0$, which is exactly our claim. $\blacksquare$
+(b): If $x$ is $(\varphi,\Gamma)$-robust, then there exist infinitely many $k$’s such that $\varphi^k(x)$ contains at least one letter that belongs to $\Sigma \setminus \Gamma$. Choose such a $k > 0$. Then $\mu^{kT}(x)$ contains at least one letter belonging to $\Sigma \setminus \Gamma$. This means $x \in U(kT)$. Hence, as above, $x \in U(jT)$ for all $j > 0$, which is exactly our claim. $\blacksquare$
 
 We are now ready for our next theorem.
 
-**Theorem 7.7.4** *Let $\mathbf{u}$ be a morphic sequence defined on the finite alphabet $\Sigma$. Let $\Gamma\subseteq\Sigma$. Let $\mathbf{v}$ be the sequence obtained from $\mathbf{u}$ by erasing all occurrences of the letters belonging to $\Gamma$. Then the sequence $\mathbf{v}$ is either finite or morphic.*
+**Theorem 7.7.4** *Let $\mathbf{u}$ be a morphic sequence defined on the finite alphabet $\Sigma$. Let $\Gamma \subseteq \Sigma$. Let $\mathbf{v}$ be the sequence obtained from $\mathbf{u}$ by erasing all occurrences of the letters belonging to $\Gamma$. Then the sequence $\mathbf{v}$ is either finite or morphic.*
 
 *Proof.* First we give two reductions of the problem, and next we give the proof of the restricted case.
 
@@ -9791,7 +9907,7 @@ We are now ready for our next theorem.
 
 *Second reduction.* Up to replacing the morphism by a power (that is still prolongable on the same letter, and generates the same fixed point), we can suppose that the morphism $\mu$ that generates $\mathbf{u}$ has the properties listed for $\varphi$ in Lemma 7.7.3 above.
 
-*Proof of the restricted case.* We now suppose we have a morphism $\mu$ on the finite set $\Sigma$, and it is prolongable on $a_0\in\Sigma$. We have a subset $\Gamma\subseteq\Sigma$ that does not contain the letter $a_0$. The morphism $\mu$ and the set $\Gamma$ have the properties listed in Lemma 7.7.3 above. We define the morphisms $\lambda_\Delta$, $\lambda_M$, and $\lambda_\Gamma$, by
+*Proof of the restricted case.* We now suppose we have a morphism $\mu$ on the finite set $\Sigma$, and it is prolongable on $a_0 \in \Sigma$. We have a subset $\Gamma \subseteq \Sigma$ that does not contain the letter $a_0$. The morphism $\mu$ and the set $\Gamma$ have the properties listed in Lemma 7.7.3 above. We define the morphisms $\lambda_\Delta$, $\lambda_M$, and $\lambda_\Gamma$, by
 
 $$
 \begin{aligned}
@@ -9801,7 +9917,7 @@ $$
 \end{aligned}
 $$
 
-We know from the hypotheses on $\mu$ that, for any $b$ that is $(\mu,\Gamma)$-robust, the word $\mu(b)$ contains at least one letter in $\Sigma\setminus\Gamma$. Since any $(\mu,\Gamma)$-dead letter clearly belongs to $\Gamma$, we thus have that $\lambda_\Delta(\mu(b))$ contains at least one letter in $\Sigma \setminus \Gamma$. Define, for each $b$ that is $(\mu,\Gamma)$-robust,
+We know from the hypotheses on $\mu$ that, for any $b$ that is $(\mu,\Gamma)$-robust, the word $\mu(b)$ contains at least one letter in $\Sigma \setminus \Gamma$. Since any $(\mu,\Gamma)$-dead letter clearly belongs to $\Gamma$, we thus have that $\lambda_\Delta(\mu(b))$ contains at least one letter in $\Sigma \setminus \Gamma$. Define, for each $b$ that is $(\mu,\Gamma)$-robust,
 
 $$
 \lambda_\Delta(\mu(b)) := w(b,1)w(b,2)\cdots w(b,\ell_b),
@@ -9941,9 +10057,9 @@ We can write
 
 $$
 \begin{aligned}
-p(\theta^{n+1}(\alpha(a_0,1))) &= [p(\theta^n(z(a_0,1,1)))][p(\theta^n(\tilde{z}))] \\
-&= [p(\theta^n(\alpha(c(a_0,1,1),1)\cdots\alpha(c(a_0,1,1),\ell_{c(a_0,1,1)})))][p(\theta^n(\tilde{z}))] \\
-&= [\lambda_\Gamma(\mu^{n+1}(a_0))][p(\theta^n(\tilde{z}))].
+p(\theta^{n+1}(\alpha(a_0,1)))&=[p(\theta^n(z(a_0,1,1)))][p(\theta^n(\tilde{z}))]\\
+&=[p(\theta^n(\alpha(c(a_0,1,1),1)\cdots\alpha(c(a_0,1,1),\ell_{c(a_0,1,1)})))][p(\theta^n(\tilde{z}))]\\
+&=[\lambda_\Gamma(\mu^{n+1}(a_0))][p(\theta^n(\tilde{z}))].
 \end{aligned}
 $$
 
@@ -9995,7 +10111,9 @@ In this section we prove a theorem that shows that a large class of sequences ge
 
 **Definition 7.8.1** We say a sequence of words $(X_i)_{i\geq 0}$ over $\Sigma$ is *locally catenative* if there exist an integer $N\geq 0$, $N+1$ nonempty words $X_0, X_1, \ldots, X_N$, an integer $t\geq 1$, $t$ integers $1\leq c_1, \ldots, c_t\leq N+1$, and $t$ codings $\mu_1, \mu_2, \ldots, \mu_t$ such that
 
-$$X_n=X_{n-1}\mu_1(X_{n-c_1})\cdots\mu_t(X_{n-c_t})$$
+$$
+X_n=X_{n-1}\mu_1(X_{n-c_1})\cdots\mu_t(X_{n-c_t})
+$$
 
 for all $n>N$.
 
@@ -10011,7 +10129,9 @@ Define $X_0=0$, $X_1=01$, and $X_n=X_{n-1}\overline{X_{n-2}}$ for $n\geq 2$, whe
 
 We can write
 
-$$X_n=\prod_{0\leq s\leq t}\mu_s(X_{n-c_s}) \tag{7.19}$$
+$$
+X_n=\prod_{0\leq s\leq t}\mu_s(X_{n-c_s}) \tag{7.19}
+$$
 
 where $c_0=1$ and $\mu_0$ is defined to be the identity map.
 
@@ -10031,7 +10151,7 @@ $$
 \mu_l(a_{i,j}^{(h)}) = a_{i,j}^{(lh)}
 $$
 
-for $0 \leq i \leq N$, $0 \leq j < u_i$, and $0 \leq l \leq t$.
+for $0 \leq i \leq N, 0 \leq j < u_i$, and $0 \leq l \leq t$.
 
 Now define
 
@@ -10147,7 +10267,7 @@ $$
 g((c, \theta_h(w))) = d_1d_2\cdots d_r, \tag{7.23}
 $$
 
-where $h(c) = c_1c_2\cdots c_r$, and $d_i = (c_i, \theta_h(h(w)c_1\cdots c_{i-1}))$ for $1 \leq i \leq r$. (Note that we could have $\theta_h(w) = \theta_h(w')$ for $w \neq w'$, but this does not affect the definition of the $d_i$.) Furthermore, set $\mathbf{y} = g^\omega((a, \theta_h(\epsilon)))$ and assume $\mathbf{y} = b_1b_2b_3\cdots$. We claim
+where $h(c) = c_1c_2\cdots c_r$, and $d_i = (c_i, \theta_h(h(w)c_1\cdots c_{i-1}))$ for $1 \leq i \leq r$. (Note that we could have $\theta_h(w) = \theta_h(w')$ for $w \ne w'$, but this does not affect the definition of the $d_i$.) Furthermore, set $\mathbf{y} = g^\omega((a, \theta_h(\epsilon)))$ and assume $\mathbf{y} = b_1b_2b_3\cdots$. We claim
 
 $$
 b_j = (a_j, \theta_h(a_1a_2\cdots a_{j-1})) \tag{7.24}
@@ -10319,7 +10439,7 @@ and $\tau$ is a coding that removes the subscripts.
 
 19. Suppose $h$ possesses a nonempty finite fixed point $w$. How long can the shortest $w$ be, as a function of Width $h$ and Depth $h$?
 
-20. Let $h : \Sigma^* \rightarrow \Sigma^*$ be a morphism such that there exists a letter $a$ with $h(a) = xayaz$, with $x, z \notin M_h^*$. In this case there are at least two distinct two-sided infinite words of the form $h^{\omega:i}(a)$, one corresponding to $i = |xa|$ and the other to $i = |xaya|$. Give an example where these two words are conjugate, and give an example where they are not.
+20. Let $h : \Sigma^* \to \Sigma^*$ be a morphism such that there exists a letter $a$ with $h(a) = xayaz$, with $x, z \notin M_h^*$. In this case there are at least two distinct two-sided infinite words of the form $h^{\omega:i}(a)$, one corresponding to $i = |xa|$ and the other to $i = |xaya|$. Give an example where these two words are conjugate, and give an example where they are not.
 
 21. Characterize all solutions to the equation $h(\mathbf{y}) = x\mathbf{y}$, where $h$ is a morphism, $\mathbf{y}$ is a one-sided (right-)infinite word, and $x$ is a finite word.
 
@@ -10329,7 +10449,7 @@ and $\tau$ is a coding that removes the subscripts.
 
 24. Give an algorithm for the following problem: given two morphisms $g$ and $h$, decide if there exist integers $i, j \geq 1$ such that $g^i = h^j$.
 
-25. Let $k$ be an integer $\geq 2$. Let $a_0, a_1, \dots, a_{k-1}$ be distinct symbols and let $\Sigma = \{a_0, a_1, \dots, a_{k-1}\}$. Consider the morphism $\varphi : \Sigma^* \rightarrow \Sigma^*$ defined below, which generalizes the Fibonacci morphism:
+25. Let $k$ be an integer $\geq 2$. Let $a_0, a_1, \dots, a_{k-1}$ be distinct symbols and let $\Sigma = \{a_0, a_1, \dots, a_{k-1}\}$. Consider the morphism $\varphi : \Sigma^* \to \Sigma^*$ defined below, which generalizes the Fibonacci morphism:
 
 $$
 \begin{aligned}
@@ -10347,7 +10467,7 @@ $$
 
 (c) Show that every integer $n \geq 0$ can be written uniquely in the form $n = \sum_{i \geq 0} \epsilon_i(n)A_i$ where $\epsilon_i(n) \in \{0,1\}$, subject to the condition $\epsilon_i(n)\epsilon_{i+1}(n) \dots \epsilon_{i+k-1}(n) = 0$.
 
-(d) Define $X_m = b_0b_1b_2 \dots b_{A_m-1}$. for $m \geq 0$. Prove that, for all $n \geq 0$, $b_n = a_j$ if and only if $\epsilon_0(n) = 1, \epsilon_1(n) = 1, \dots, \epsilon_{j-1}(n) = 1$, and $\epsilon_j(n) = 0$.
+(d) Define $X_m = b_0b_1b_2 \dots b_{A_m-1}$. for $m \geq 0$. Prove that, for all $n \geq 0$, $b_n = a_j$ if and only if $\epsilon_0(n) = 1, \epsilon_1(n) = 1, \dots, \epsilon_{j-1}(n) = 1, and $\epsilon_j(n) = 0$.
 
 ### 7.11 Open Problems
 
@@ -10357,7 +10477,8 @@ $$
 
 3. Is the following problem decidable: given a morphism $h$, and a letter $a$, do there exist integers $i_1, i_2, \dots, i_t$ and an integer $n$ such that $h^n(a) = h^{n-i_1}(a) \dots h^{n-i_t}(a)$? (Remarks: For partial results see Choffrut [1992].)
 
-Figure 7.2: Melodic transcription of the Thue–Morse sequence, © 1996 Tom Johnson. Used by permission.
+Figure 7.2: Melodic transcription of the Thue–Morse sequence, © 1996 Tom Johnson. Used
+by permission.
 
 [[figure: Two systems of musical notation showing the Thue–Morse sequence with binary digits beneath the notes.]]
 
@@ -10365,21 +10486,44 @@ Figure 7.2: Melodic transcription of the Thue–Morse sequence, © 1996 Tom John
 
 Morphic sequences are sometimes called *substitutive* in the literature.
 
-Iterated morphisms and their properties are studied in the literature under several different names, including D0L (and CD0L) sequences and tag systems.
+Iterated morphisms and their properties are studied in the literature under several
+different names, including D0L (and CD0L) sequences and tag systems.
 
-A *D0L sequence* is specified a triple $(\Sigma, h, w)$ where $\Sigma$ is a finite alphabet, $h : \Sigma^* \rightarrow \Sigma^*$ is a morphism, and $w$ is a finite word. Given such a triple, the corresponding D0L sequence is $w, h(w), h^2(w), \dots$. A *CD0L sequence* is specified by a 4-tuple $(\Sigma, h, w, \tau)$, where $\tau$ is a coding, and the corresponding sequence is $\tau(w), \tau(h(w)), \tau(h^2(w)), \dots$. If $\lim_{n \rightarrow \infty} h^n(w)$ exists, it is sometimes called the $\omega$-word of the D0L system. Many of the properties of morphisms we discuss in this book appear, in suitably translated form, in papers devoted to D0L systems. Incidentally, the term “D0L system” is an abbreviation for “deterministic Lindenmayer system with 0 symbols of context”, named after the mathematical biologist A. Lindenmayer.
+A *D0L sequence* is specified a triple $(\Sigma, h, w)$ where $\Sigma$ is a finite alphabet,
+$h : \Sigma^* \rightarrow \Sigma^*$ is a morphism, and $w$ is a finite word. Given such a triple, the cor-
+responding D0L sequence is $w, h(w), h^2(w), \dots$. A *CD0L sequence* is specified
+by a 4-tuple $(\Sigma, h, w, \tau)$, where $\tau$ is a coding, and the corresponding sequence
+is $\tau(w), \tau(h(w)), \tau(h^2(w)), \dots$. If $\lim_{n \rightarrow \infty} h^n(w)$ exists, it is sometimes called
+the $\omega$-word of the D0L system. Many of the properties of morphisms we discuss
+in this book appear, in suitably translated form, in papers devoted to D0L sys-
+tems. Incidentally, the term “D0L system” is an abbreviation for “deterministic
+Lindenmayer system with 0 symbols of context”, named after the mathematical
+biologist A. Lindenmayer.
 
 For tag systems, see Cobham [1968b, 1972].
 
-Culik and Karhumäki [1994b] explored alternative methods for generating infinite words. Also see Lepistö [1996].
+Culik and Karhumäki [1994b] explored alternative methods for generating infi-
+nite words. Also see Lepistö [1996].
 
-For the use of iterated morphisms in musical composition, see Allouche and Johnson [1995, 1996]; Laakso [1996]. In Figure 7.2 we display some music written by the Paris-based composer Tom Johnson, inspired by the Thue–Morse sequence. Here 1 is coded as a descending semitone, and 0 as a rising semitone.
+For the use of iterated morphisms in musical composition, see Allouche and
+Johnson [1995, 1996]; Laakso [1996]. In Figure 7.2 we display some music written
+by the Paris-based composer Tom Johnson, inspired by the Thue–Morse sequence.
+Here 1 is coded as a descending semitone, and 0 as a rising semitone.
 
-7.1 It is hard to pin down precisely who first introduced the Fibonacci words. The infinite Fibonacci word $\mathbf{f}$ is a simple example of a Sturmian word, discussed further in Chapter 9. Sturmian words were studied prior to 1900 by Bernoulli, Christoffel, Smith, and Markoff.
+7.1 It is hard to pin down precisely who first introduced the Fibonacci words. The
+infinite Fibonacci word $\mathbf{f}$ is a simple example of a Sturmian word, discussed
+further in Chapter 9. Sturmian words were studied prior to 1900 by Bernoulli,
+Christoffel, Smith, and Markoff.
 
-The earliest reference we know where Fibonacci words appear explicitly is Recht and Rosenman [1947]. Also see Pennington [1956], Knuth [1968, Exercise 1.2.8-36], Cohn [1974], and Stolarsky [1976]. In the paper of Knuth, Morris, and Pratt [1977], Fibonacci strings appear as the worst case of a pattern-matching algorithm.
+The earliest reference we know where Fibonacci words appear explicitly
+is Recht and Rosenman [1947]. Also see Pennington [1956], Knuth [1968,
+Exercise 1.2.8-36], Cohn [1974], and Stolarsky [1976]. In the paper of Knuth,
+Morris, and Pratt [1977], Fibonacci strings appear as the worst case of a pattern-
+matching algorithm.
 
-Berstel [1980b, 1986b] was the first to systematically study Fibonacci words. Crochemore [1981] used Fibonacci words to show the optimality of an algorithm for computing square subwords.
+Berstel [1980b, 1986b] was the first to systematically study Fibonacci words.
+Crochemore [1981] used Fibonacci words to show the optimality of an algo-
+rithm for computing square subwords.
 
 Karhumäki [1983] proved that $\mathbf{f}$ contains cubes, but no fourth powers. This result was strengthened by Mignosi and Pirillo [1992], who showed that $\mathbf{f}$ has a critical exponent of $(5 + \sqrt{5})/2 \doteq 3.61803$. Pirillo [1993] studied maximal powers in Fibonacci strings. Iliopoulos, Moore, and Smyth [1996, 1997] characterized the squares appearing in Fibonacci strings.
 
@@ -10488,14 +10632,14 @@ $$
 and, as we will see in Section 9.1, we have
 
 $$
-f_i=\lfloor(i+1)\alpha\rfloor-\lfloor i\alpha\rfloor,
+f_i=[(i+1)\alpha]-[i\alpha],
 $$
 
-where $\alpha=\frac{1}{2}(\sqrt{5}-1)\doteq 0.61803$. Now it is easy to see that $|\mathbf{f}[1..n]|_1=\sum_{1\leq i\leq n}f_i=\lfloor(n+1)\alpha\rfloor$. Hence $\operatorname{Freq}_{\mathbf{f}}(1)=\frac{\sqrt{5}-1}{2}$.
+where $\alpha=\frac{1}{2}(\sqrt{5}-1)\doteq 0.61803$. Now it is easy to see that $|\mathbf{f}[1..n]|_1=\sum_{1\leq i\leq n}f_i=[(n+1)\alpha]$. Hence $\operatorname{Freq}_{\mathbf{f}}(1)=\frac{\sqrt{5}-1}{2}$.
 
 ## 8.2 The Incidence Matrix Associated with a Morphism
 
-Given a morphism $\varphi:\Sigma^*\to\Sigma^*$ for some finite set $\Sigma=\{a_1,a_2,\ldots,a_d\}$, we define the *incidence matrix* $M=M(\varphi)$ as follows:
+Given a morphism $\varphi:\Sigma^*\to\Sigma^*$ for some finite set $\Sigma=\{a_1, a_2, \ldots, a_d\}$, we define the *incidence matrix* $M=M(\varphi)$ as follows:
 
 $$
 M=(m_{i,j})_{1\leq i,j\leq d},
@@ -10652,16 +10796,21 @@ $$
 
 Starting from the last equation, we find successively $T_{e-1}=\alpha_eI$, $T_{e-2}=\alpha_eM+\alpha_{e-1}I$, $\ldots$, up to the second equation, which gives $T_0=\alpha_eM^{e-1}+\alpha_{e-1}M^{e-2}+\cdots+\alpha_1I$. Hence the first equation is satisfied if and only if $\alpha_0I=-MT_0=\alpha_eM^e+\alpha_{e-1}M^{e-1}+\cdots+\alpha_1M$, which is equivalent to $P(M)=0$. $\blacksquare$
 
-For our next proposition, we need a definition. If $\|\cdot\|$ is a norm on the vector space of $n\times n$ complex matrices that satisfies $\|MN\|\leq\|M\|\|N\|$ for all matrices $M,N$, then we say that $\|\cdot\|$ is *submultiplicative*. Operator norms, which are norms on the vector space of complex $n\times n$ matrices given by $\|M\|=\sup_{\|X\|=1}\|MX\|$, where $\|X\|$ is a norm on $\mathbb{C}^n$, are submultiplicative.
+For our next proposition, we need a definition. If $\| \|$ is a norm on the vector space of $n\times n$ complex matrices that satisfies $\|MN\|\leq\|M\|\|N\|$ for all matrices $M,N$, then we say that $\| \|$ is *submultiplicative*. Operator norms, which are norms on the vector space of complex $n\times n$ matrices given by $\|M\|=\sup_{\|X\|=1}\|MX\|$, where $\|X\|$ is a norm on $\mathbb{C}^n$, are submultiplicative.
 
 **Proposition 8.3.3** *Let $M$ be a matrix with complex coefficients. Let $Q(\lambda)$ be its characteristic polynomial, and let $q(\lambda)$ be its minimal polynomial. Let $g(\lambda)$ be the greatest common divisor of the (polynomial) coefficients of the matrix $\operatorname{adj}(\lambda I-M)$, and let $C(\lambda)=\operatorname{adj}(\lambda I-M)/g(\lambda)$. Then:*
 
-- (a) *The complex number $\lambda$ is an eigenvalue of $M$ if and only if $Q(\lambda)=0$.*
-- (b) *$Q(M)=0$ (the Cayley–Hamilton theorem).*
-- (c) *The minimal polynomial $q(\lambda)$ divides the polynomial $Q(\lambda)$. Furthermore, any root of $Q(\lambda)$ in $\mathbb{C}$, i.e., any eigenvalue of $M$, is a root of $q(\lambda)$.*
-- (d) *$q(\lambda)=Q(\lambda)/g(\lambda)$, and hence $C(\lambda)/q(\lambda)=\operatorname{adj}(\lambda I-M)/Q(\lambda)$. Furthermore, the relation $(\lambda I-M)C(\lambda)=C(\lambda)(\lambda I-M)=q(\lambda)I$ holds.*
-- (e) *$Q'(\lambda)=\operatorname{tr}(\operatorname{adj}(\lambda I-M))$, where $Q'$ is the derivative of $Q$.*
-- (f) *Let $\|\cdot\|$ be a submultiplicative norm on the vector space of $n\times n$ complex matrices. Let $M$ be a complex matrix such that $\|M\|\leq1$. If the minimal polynomial of $M$ has a root of modulus $1$, this root is simple.*
+*(a) The complex number $\lambda$ is an eigenvalue of $M$ if and only if $Q(\lambda)=0$.*
+
+*(b) $Q(M)=0$ (the Cayley–Hamilton theorem).*
+
+*(c) The minimal polynomial $q(\lambda)$ divides the polynomial $Q(\lambda)$. Furthermore, any root of $Q(\lambda)$ in $\mathbb{C}$, i.e., any eigenvalue of $M$, is a root of $q(\lambda)$.*
+
+*(d) $q(\lambda)=Q(\lambda)/g(\lambda)$, and hence $C(\lambda)/q(\lambda)=\operatorname{adj}(\lambda I-M)/Q(\lambda)$. Furthermore, the re-lation $(\lambda I-M)C(\lambda)=C(\lambda)(\lambda I-M)=q(\lambda)I$ holds.*
+
+*(e) $Q'(\lambda)=\operatorname{tr}(\operatorname{adj}(\lambda I-M))$, where $Q'$ is the derivative of $Q$.*
+
+*(f) Let $\| \|$ be a submultiplicative norm on the vector space of $n\times n$ complex matrices. Let $M$ be a complex matrix such that $\|M\|\leq1$. If the minimal polynomial of $M$ has a root of modulus $1$, this root is simple.*
 
 *Proof.* (a): The complex number $\lambda$ is an eigenvalue of the matrix $M$ if and only if there exists a nonzero vector $V$ such that $(M-\lambda I)V=0$. This happens if and only if the matrix $M-\lambda I$ is not invertible, which is equivalent to having $\det(M-\lambda I)=0$.
 
@@ -10772,11 +10921,11 @@ Hence
 $$
 \begin{aligned}
 k\|(M-\lambda I)B\| &= \|k\lambda^{k-1}(M-\lambda I)B\|\\
-&= \|M^kB-\lambda^kB\| \leq \|M\|^k\|B\|+\|B\|\leq 2\|B\|.
+&= \|M^kB-\lambda^kB\| \leq \|M^k\|\|B\|+\|B\|\leq 2\|B\|.
 \end{aligned}
 $$
 
-Since the right-hand term is bounded, the left-hand term is bounded; hence we have $\|(M-\lambda I)B\|=0$, i.e., $(M-\lambda I)B=0$. $\blacksquare$
+Since the right-hand term is bounded, the left-hand term is bounded; hence we have $\|(M-\lambda I)B\| = 0$, i.e., $(M-\lambda I)B = 0$. $\blacksquare$
 
 ### Proposition 8.3.4
 
@@ -10824,15 +10973,15 @@ $$
 f_M(x) := \min_{x_i \ne 0} \frac{(Mx)_i}{x_i}.
 $$
 
-**Proposition 8.3.6** Let $M$ be an irreducible $d \times d$ non-negative matrix. Let $f_M$ be its Collatz–Wielandt function.
+**Proposition 8.3.6** *Let $M$ be an irreducible $d \times d$ non-negative matrix. Let $f_M$ be its Collatz–Wielandt function.*
 
-(a) The function $f_M$ satisfies $f_M(tx) = f_M(x)$ for all $t > 0$.
+*(a) The function $f_M$ satisfies $f_M(tx) = f_M(x)$ for all $t > 0$.*
 
-(b) Let $x \ne 0$ be a vector of dimension $d$ with non-negative entries. Then $f_M(x)$ is the largest real number $\rho$ for which the vector $(M - \rho I)x$ has non-negative entries.
+*(b) Let $x \ne 0$ be a vector of dimension $d$ with non-negative entries. Then $f_M(x)$ is the largest real number $\rho$ for which the vector $(M - \rho I)x$ has non-negative entries.*
 
-(c) Let $x \ne 0$ be a vector of dimension $d$ with non-negative entries. Let $y = (I + M)^{d-1}x$; then $f_M(y) \geq f_M(x)$.
+*(c) Let $x \ne 0$ be a vector of dimension $d$ with non-negative entries. Let $y = (I + M)^{d-1}x$; then $f_M(y) \geq f_M(x)$.*
 
-(d) The function $f_M$ attains its maximum on the set $\mathcal{E}$ of vectors of dimension $d$ with non-negative entries and such that the sum of their entries is equal to 1.
+*(d) The function $f_M$ attains its maximum on the set $\mathcal{E}$ of vectors of dimension $d$ with non-negative entries and such that the sum of their entries is equal to 1.*
 
 *Proof.* (a) and (b): The proofs are straightforward and left to the reader.
 
@@ -10868,23 +11017,21 @@ since the matrix $M$ cannot have a row of zeros.
 
 Now, for $z$ as above we have that $Mz - rz = Mz - f_M(z)z$ has all its entries non-negative. If $Mz - rz \neq 0$, then, from Proposition 8.3.4(b), the vector $(I + M)^{d-1}(Mz - rz)$ has all its entries positive. Let $y := (I + M)^{d-1}z$. We thus have that $My - ry$ has all its entries positive. Hence there exists $\varepsilon > 0$ such that the vector $My - (r + \varepsilon)y$ has all its entries non-negative. This implies that $f_M(y) \geq r + \varepsilon$ by Proposition 8.3.6(b). Hence $r < f_M(y)$, which contradicts the maximality of $r$. Hence $Mz - rz = 0$. Thus $r$ is an eigenvalue of $M$, and $z$ is a non-negative eigenvector of $M$ corresponding to the eigenvalue $r$. We know by Proposition 8.3.4(d) that $z$ must have positive entries.
 
-Suppose now $\lambda$ is an eigenvalue of the matrix $M$. Then there exists a vector $x \ne 0$ such that $Mx = \lambda x$. This implies, for all $i = 1, 2, \ldots, d$, that $\lambda x_i = \sum_{1 \leq j \leq d} m_{i,j}x_j$. Hence $|\lambda||x_i| \leq \sum_{1 \leq j \leq d} m_{i,j}|x_j|$. In other words, if we denote by $x'$ the vector having the $|x_i|$'s as entries, the vector $Mx' - |\lambda|x'$ has non-negative entries. Hence
+Suppose now $\lambda$ is an eigenvalue of the matrix $M$. Then there exists a vector $x \ne 0$ such that $Mx = \lambda x$. This implies, for all $i = 1, 2, \ldots, d$, that $\lambda x_i = \sum_{1 \leq j \leq d} m_{i,j}x_j$. Hence $|\lambda||x_i| \leq \sum_{1 \leq j \leq d} m_{i,j}|x_j|$. In other words, if we denote by $x'$ the vector having the $|x_i|'s as entries, the vector $Mx' - |\lambda|x'$ has non-negative entries. Hence
 
 $$|\lambda| \leq f_M(x') \leq r.$$
 
 (b): We have just seen that there exists an eigenvector $z$ corresponding to the eigenvalue $r$ that has positive entries. To prove that the eigenspace of the matrix $M$ corresponding to the eigenvalue $r$ has dimension 1, we take the vector $z$ as in (a): this is an eigenvector of the matrix $M$ corresponding to the eigenvalue $r$, and $z$ has positive entries. Now let $y$ be an eigenvector of $M$ for the eigenvalue $r$. Let $y'$ be the vector whose entries are the moduli of the entries of $y$. Note that, by applying the inequalities at the end of the proof of (a) above, we have $f_M(y') = r$. Since $My = ry$ and $y \ne 0$, we have that $My' - ry'$ is non-negative and $y' \ne 0$. Then, as in the proof of (a), the vector $My' - ry'$ equals 0, and $y'$ must have positive entries. Hence all entries of $y$ are nonzero. Hence *all entries of any eigenvector of $M$ for the eigenvalue $r$ are nonzero*. Now take $x$ and $y$ two eigenvectors of $M$ for the eigenvalue $r$. Let $x_i$ and $y_i$ be their $i$th entries. The vector $y_1x - x_1y$ either is equal to 0 or is an eigenvector of $M$ for the eigenvalue $r$. But its first entry is 0: it thus cannot be an eigenvector for $r$. Hence $y_1x - x_1y = 0$, i.e., the vectors $x$ and $y$ are linearly dependent.
 
-(c): Let $Q(\lambda) = \det(\lambda I - M)$ be the characteristic polynomial of $M$. We want to show that $Q'(r) \ne 0$. We have by Proposition 8.3.3(e) the relation $Q'(r) = \operatorname{tr}(\operatorname{adj}(rI - M))$. Let $B(\lambda) := \operatorname{adj}(\lambda I - M)$. We have
+(c): Let $Q(\lambda) := \det(\lambda I - M)$ be the characteristic polynomial of $M$. We want to show that $Q'(r) \ne 0$. We have by Proposition 8.3.3(e) the relation $Q'(r) = \operatorname{tr}(\operatorname{adj}(rI - M))$. Let $B(\lambda) := \operatorname{adj}(\lambda I - M)$. We have
 
 $$(\lambda I - M)\operatorname{adj}(\lambda I - M) = \det(\lambda I - M)I = Q(\lambda)I;$$
 
 hence $(rI - M)B(r) = Q(r)I = 0$. Hence each column of $B(r)$ is either 0 or an eigenvector of $M$ for the eigenvalue $r$, and thus a real multiple of a vector having all its entries positive. Hence each column of $B(r)$ either is 0 or has all its entries positive or all its entries negative. Since the transpose of $M$ is irreducible and has $r$ as its Perron–Frobenius eigenvalue, each row of $B(r)$ either is 0 or has all its entries positive or all its entries negative. Furthermore at least one of the columns and one of the rows of $B(r)$ is nonzero: we have seen in (b) that the eigenspace of $M$ corresponding to the eigenvalue $r$ has dimension 1, hence the matrix $rI - M$ has rank $d - 1$, and its adjoint $B(r)$ cannot be zero. Finally, this implies that all entries of $B(r)$ are positive or all entries of $B(r)$ are negative. Hence, using Proposition 8.3.3(e), we have $Q'(r) = \operatorname{tr}(B(r)) \ne 0$. (Note that looking at $B(\lambda)$ for $\lambda \to \infty$ shows that actually all entries of $B(r)$ are positive.) ■
 
-**Theorem 8.3.8** *Let $M = (m_{i,j})_{i,j}$ be a $d \times d$ irreducible non-negative matrix. Let $B = (b_{i,j})_{i,j}$ be a $d \times d$ complex matrix, such that, for all $i, j$, we have $|b_{i,j}| \leq m_{i,j}$.*
+**Theorem 8.3.8** *Let $M = (m_{i,j})_{i,j}$ be a $d \times d$ irreducible non-negative matrix. Let $B = (b_{i,j})_{i,j}$ be a $d \times d$ complex matrix, such that, for all $i, j$, we have $|b_{i,j}| \leq m_{i,j}$* *($M$ is said to dominate $B$). Let $r$ be the Perron–Frobenius eigenvalue of $M$. Then, for every eigenvalue $s$ of $B$, we have $|s| \leq r$.*
 
-$(M$ is said to dominate $B$). Let $r$ be the Perron–Frobenius eigenvalue of $M$. Then, for every eigenvalue $s$ of $B$, we have $|s| \leq r$.
-
-Furthermore, there exists an eigenvalue $s$ of $B$ such that $|s| = r$ if and only if $B = e^{i\varphi}D^{-1}MD$, where $s = re^{i\varphi}$ and $D$ is a diagonal matrix with all its diagonal entries of modulus $1$.
+*Furthermore, there exists an eigenvalue $s$ of $B$ such that $|s| = r$ if and only if $B = e^{i\varphi}D^{-1}MD$, where $s = re^{i\varphi}$ and $D$ is a diagonal matrix with all its diagonal entries of modulus $1$.*
 
 *Proof.* Let $y \neq 0$ such that $By = sy$. Hence for all $i$ we have $\sum_{1 \leq j \leq d} b_{i,j}y_j = sy_i$, which implies
 
@@ -10918,7 +11065,7 @@ $$
 \sum_{1 \leq j \leq d}(m_{i,j} - |b_{i,j}|)|y_j| = 0.
 $$
 
-Since $m_{i,j} \geq |b_{i,j}|$ by hypothesis, and since $y'$ is a positive vector, we then have $m_{i,j} = |b_{i,j}|$ for all $i,j$. Let $D$ be the diagonal matrix whose diagonal entries are
+Since $m_{i,j} \geq |b_{i,j}|$ by hypothesis, and since $y'$ is a positive vector, we then have $m_{i,j} = |b_{i,j}|$ for all $i, j$. Let $D$ be the diagonal matrix whose diagonal entries are
 
 $$
 \frac{y_1}{|y_1|},\quad \frac{y_2}{|y_2|},\quad \dots,\quad \frac{y_d}{|y_d|},
@@ -10950,6 +11097,8 @@ $$
 $$
 
 Taking the real part and the imaginary part, and using that $|y_j|>0$ for all $j$, we deduce that $|g_{i,j}|=g_{i,j}$ for all $i,j$. Hence $g_{i,j}=m_{i,j}$ for all $i,j$, i.e., $B=e^{i\varphi}DMD^{-1}$.
+
+$\blacksquare$
 
 **Theorem 8.3.9** *Let $M$ be a $d\times d$ irreducible non-negative matrix, with index of imprimitivity $h$. Let $\lambda^d+a_1\lambda^{d_1}+a_2\lambda^{d_2}+\cdots+a_k\lambda^{d_k}$, with $d>d_1>d_2>\cdots>d_k$ and $a_j\neq0$ for all $j$, be its characteristic polynomial.*
 
@@ -10990,19 +11139,25 @@ $$
 
 (b): If the trace of $M$ is $>0$, then $d_1=d-1$. Hence, from (a), $h=\gcd(d-(d-1),\ldots)=1$.
 
+$\blacksquare$
+
 **Theorem 8.3.10 (Perron–Frobenius)** *Let $M$ be a $d \times d$ non-negative matrix.*
 
 *(a) If $M$ is irreducible, and if its Perron–Frobenius eigenvalue is equal to $r$ and its index of imprimitivity is equal to $h$, then the $h$ eigenvalues of $M$ of modulus $r$ are the numbers $e^{2i\ell\pi/h}r$, where $\ell = 0, 1, 2, \ldots, h - 1$. These eigenvalues are simple. Furthermore the whole set of eigenvalues of $M$ is closed under multiplication by $e^{2i\pi/h}$, and not closed under multiplication by $e^{i\alpha}$, where $\alpha$ is any positive number smaller than $2\pi/h$.*
 
 *(b) The matrix $M$ is primitive if and only if it is irreducible and its index of imprimitivity $h$ is equal to 1.*
 
-*Proof.* (a): Let $\lambda_t = re^{i\varphi_t}$, with $t = 1, 2, \ldots, h$, be the eigenvalues of $M$ of modulus $r$. Using Theorem 8.3.8 with $B = M$, there exists for each $t = 1, 2, \ldots, h$ a diagonal matrix $D_t$ (with diagonal entries of modulus 1) such that
+*Proof.* (a): Let $\lambda_t = r e^{i\varphi_t}$, with $t = 1, 2, \ldots, h$, be the eigenvalues of $M$ of modulus $r$. Using Theorem 8.3.8 with $B = M$, there exists for each $t = 1, 2, \ldots, h$ a diagonal matrix $D_t$ (with diagonal entries of modulus 1) such that
 
-$$M = e^{i\varphi_t}D_t M D_t^{-1}.$$
+$$
+M = e^{i\varphi_t}D_t M D_t^{-1}.
+$$
 
 Hence $M$ and $e^{i\varphi_t}M$ are similar. Since $r$ is a simple eigenvalue of $M$, the complex number $\lambda_t = re^{i\varphi_t}$ is a simple eigenvalue of $e^{i\varphi_t}M$, hence of $M$. Now for each $t$ and $s$ we have
 
-$$M = e^{i\varphi_t}D_t M D_t^{-1} = e^{i\varphi_t}D_t(e^{i\varphi_s}D_s M D_s^{-1})D_t^{-1} = e^{i(\varphi_t+\varphi_s)}(D_tD_s)M(D_tD_s)^{-1}.$$
+$$
+M = e^{i\varphi_t}D_t M D_t^{-1} = e^{i\varphi_t}D_t(e^{i\varphi_s}D_s M D_s^{-1})D_t^{-1} = e^{i(\varphi_t+\varphi_s)}(D_tD_s)M(D_tD_s)^{-1}.
+$$
 
 This shows that $M$ and $e^{i(\varphi_t+\varphi_s)}M$ are similar. Hence $re^{i(\varphi_t+\varphi_s)}$ is an eigenvalue of $M$ (of modulus $r$), which implies that $e^{i(\varphi_t+\varphi_s)} \in S := \{e^{i\varphi_1}, e^{i\varphi_2}, \ldots, e^{i\varphi_h}\}$. Hence the set $S$ is closed under multiplication. This implies that this set is exactly the set of $h$th roots of 1.
 
@@ -11010,7 +11165,7 @@ Since we have just seen that $M$ and $e^{2i\pi/h}M$ are similar, the spectrum of
 
 (b): Suppose that $M^m$ has positive entries for some integer $m$. Then $M$ is irreducible (if it were reducible, $M^m$ would also be reducible and would not have positive entries). Since $M$ is irreducible, it cannot have a row of zeros; hence the matrix $M^{m+1} = MM^m$ also has positive entries. Let $r$ be the Perron–Frobenius eigenvalue of $M$, and let $h$ be its index of imprimitivity. We know by Theorem 8.3.10(a) that the eigenvalues of $M$ of modulus $r$ are $re^{2i\pi t/h}$ for $t = 1, 2, \ldots, h - 1$. Hence the numbers $r^m e^{2im\pi t/h}$ are eigenvalues of $M^m$ of modulus $r^m$. Since $M^m$ is irreducible and has positive entries, its trace is positive; hence its index of imprimitivity is equal to 1 (Theorem 8.3.9(b)). The eigenvalues $r^m e^{2im\pi t/h}$ must then all be equal to $r^m$. Hence $h$ divides $m$. But we have seen that $M^{m+1}$ also has positive entries, and so $h \mid m + 1$. Hence $h = 1$.
 
-Suppose now that the matrix $M$ is irreducible, and that its index of imprimitivity is equal to 1. Up to dividing $M$ by its Perron–Frobenius value $r$, we may suppose that $r = 1$. Then, from properties (c) in Theorem 8.3.7 and (a) in Theorem 8.3.10, we know that this eigenvalue is simple and that no other eigenvalue of $M$ has modulus $1$. Hence $M$ admits a Jordan form of the type $M = S(J_1 + B)S^{-1}$ where $J_1$ is the matrix defined by $(J_1)_{1,1} = 1$ and $(J_1)_{i,j} = 0$ for $(i, j) \ne (1, 1)$, and $B$ is a matrix such that, in particular, $(J_1 + B)^k = J_1^k + B^k = J_1 + B^k$ and $\lim_{k \to \infty} B^k = 0$. Furthermore the first column of $S$ is an eigenvector of $M$ corresponding to the Perron–Frobenius eigenvalue $1$, and the first row of $S^{-1}$ is an eigenvector of the transpose of $M$ for the Perron–Frobenius eigenvalue $1$. Hence this column and this row have no zero entry. Then $\lim_{k \to \infty} M^k = SJ_1S^{-1}$. For all $i, j$ the entry of index $(i, j)$ of $SJ_1S^{-1}$ is $(S^{-1})_{i,1}S_{1,j}$ and hence is not zero. Since $\lim_{k \to \infty} M^k$ is non-negative, we see that all the entries of this limit are actually positive. Hence $M^k$ has positive entries for large $k$. $\blacksquare$
+Suppose now that the matrix $M$ is irreducible, and that its index of imprimitivity is equal to 1. Up to dividing $M$ by its Perron–Frobenius value $r$, we may suppose that $r = 1$. Then, from properties (c) in Theorem 8.3.7 and (a) in Theorem 8.3.10, we know that this eigenvalue is simple and that no other eigenvalue of $M$ has modulus 1. Hence $M$ admits a Jordan form of the type $M = S(J_1 + B)S^{-1}$ where $J_1$ is the matrix defined by $(J_1)_{1,1} = 1$ and $(J_1)_{i,j} = 0$ for $(i, j) \ne (1, 1)$, and $B$ is a matrix such that, in particular, $(J_1 + B)^k = J_1^k + B^k = J_1 + B^k$ and $\lim_{k \to \infty} B^k = 0$. Furthermore the first column of $S$ is an eigenvector of $M$ corresponding to the Perron–Frobenius eigenvalue 1, and the first row of $S^{-1}$ is an eigenvector of the transpose of $M$ for the Perron–Frobenius eigenvalue 1. Hence this column and this row have no zero entry. Then $\lim_{k \to \infty} M^k = SJ_1S^{-1}$. For all $i, j$ the entry of index $(i, j)$ of $SJ_1S^{-1}$ is $(S^{-1})_{i,1}S_{1,j}$ and hence is not zero. Since $\lim_{k \to \infty} M^k$ is non-negative, we see that all the entries of this limit are actually positive. Hence $M^k$ has positive entries for large $k$. $\blacksquare$
 
 **Theorem 8.3.11** *Let $M$ be a non-negative $d \times d$ matrix. Then there exists a real number $r \geq 0$ (called the Perron–Frobenius eigenvalue of $M$) such that:*
 
@@ -11020,7 +11175,7 @@ Suppose now that the matrix $M$ is irreducible, and that its index of imprimitiv
 
 *(c) There exists a positive integer $h$ such that any eigenvalue of $M$ with $|\lambda| = r$ satisfies $\lambda^h = r^h$.*
 
-*Proof.* Take any matrix $N$ with positive entries (for example the matrix whose all entries are equal to $1$), and consider the matrix $M + \varepsilon N$, where $\varepsilon$ is a positive real number. The matrix $M + \varepsilon N$ has clearly positive entries. We apply Theorem 8.3.7 to $M + \varepsilon N$. Hence $M + \varepsilon N$ has a Perron–Frobenius eigenvalue $r_\varepsilon$, all its other eigenvalues $\lambda_\varepsilon$ satisfy $|\lambda_\varepsilon| \leq r_\varepsilon$, and there exists a positive vector $x_\varepsilon \in \mathcal{E}$ such that $(M + \varepsilon N)x_\varepsilon = r_\varepsilon x_\varepsilon$. Now, letting $\varepsilon$ tend to zero, and using the fact that eigenvalues and eigenvectors are continuous functions of the entries of a matrix, we see that the eigenvalues $\lambda_\varepsilon$ tend to the eigenvalues of $M$ (and all eigenvalues of $M$ are limits of eigenvalues of $M_\varepsilon$), that $r_\varepsilon$ tends to a real non-negative eigenvalue $r$ of $M$, and that all the moduli of all eigenvalues of $M$ are at most equal to $r$. Furthermore $x_\varepsilon$ tends to a vector $x \in \mathcal{E}$: hence $x \ne 0$, $Mx = rx$, and hence $x$ is a non-negative vector of the matrix $M$ for the eigenvalue $r$. This gives assertions (a) and (b). For assertion (c), see Exercise 7. $\blacksquare$
+*Proof.* Take any matrix $N$ with positive entries (for example the matrix whose all entries are equal to 1), and consider the matrix $M + \varepsilon N$, where $\varepsilon$ is a positive real number. The matrix $M + \varepsilon N$ has clearly positive entries. We apply Theorem 8.3.7 to $M + \varepsilon N$. Hence $M + \varepsilon N$ has a Perron–Frobenius eigenvalue $r_\varepsilon$, all its other eigenvalues $\lambda_\varepsilon$ satisfy $|\lambda_\varepsilon| \leq r_\varepsilon$, and there exists a positive vector $x_\varepsilon \in \mathcal{E}$ such that $(M + \varepsilon N)x_\varepsilon = r_\varepsilon x_\varepsilon$. Now, letting $\varepsilon$ tend to zero, and using the fact that eigenvalues and eigenvectors are continuous functions of the entries of a matrix, we see that the eigenvalues $\lambda_\varepsilon$ tend to the eigenvalues of $M$ (and all eigenvalues of $M$ are limits of eigenvalues of $M_\varepsilon$), that $r_\varepsilon$ tends to a real non-negative eigenvalue $r$ of $M$, and that all the moduli of all eigenvalues of $M$ are at most equal to $r$. Furthermore $x_\varepsilon$ tends to a vector $x \in \mathcal{E}$: hence $x \ne 0$, $Mx = rx$, and hence $x$ is a non-negative vector of the matrix $M$ for the eigenvalue $r$. This gives assertions (a) and (b). For assertion (c), see Exercise 7. $\blacksquare$
 
 **Theorem 8.3.12** *Let $M$ be a primitive $d \times d$ matrix, and $r$ be its Perron–Frobenius eigenvalue. Let $C(\lambda)$ be the reduced adjoint matrix of $\lambda I - M$, and $q(\lambda)$ be the minimal polynomial of $M$. Then*
 
@@ -11048,7 +11203,7 @@ $$
 
 Hence $(rI-M)C(r)=0$. In other words, $MC(r)=rC(r)$. This means that each column of the matrix $C(r)$ is an eigenvector of $M$ associated with the Perron–Frobenius eigenvalue $r$. Hence all columns of $C(r)$ are proportional to some positive eigenvector $x$ for the eigenvalue $r$ (Theorem 8.3.7(b)).
 
-Similarly each row of the matrix $C(r)$ is a left eigenvector for the matrix $M$ and the (Perron–Frobenius) eigenvalue $r$. Hence all the rows of $C(r)$ are proportional to some positive (row) eigenvector $y$ for the eigenvalue $r$.
+Similarly each row of the matrix $C(r)$ is a left eigenvector for the matrix $M$ and the (Perron–Frobenius) eigenvalue $r$. Hence all the rows of $C(r)$ are proportional to some positive (row) eigenvector $y$ for the eigenvalue $r.
 
 We suppose that $x$ and $y$ are normalized so that $yx=1$. The properties of the columns and rows of $C(r)$ show that $C(r)=cxy$, where $c$ is some positive constant. Now from Proposition 8.3.3(d), we have $(\lambda I-M)C(\lambda)=q(\lambda)I$. Hence, by differentiating with respect to $\lambda$,
 
@@ -11146,10 +11301,10 @@ $$
 **Theorem 8.3.13** *Let $M$ be a stochastic $d\times d$ matrix. Then its Perron–Frobenius eigenvalue is equal to 1. This eigenvalue, and all other eigenvalues of modulus 1 if any, are simple roots of the minimal polynomial of $M$. If furthermore $M$ has no* *eigenvalue $\lambda \ne 1$ such that $|\lambda| = 1$, then*
 
 $$
-\lim_{n \to \infty} M^n = \frac{C(1)}{q'(1)},
+\lim_{n\to\infty} M^n = \frac{C(1)}{q'(1)},
 $$
 
-*where $C(\lambda)$ is the reduced adjoint matrix of $\lambda I - M$, and $q(\lambda)$ the minimal polynomial of $M$. In particular, if $M$ is a matrix with rational coefficients, then $\lim_{n \to \infty} M^n$ also has rational coefficients.*
+*where $C(\lambda)$ is the reduced adjoint matrix of $\lambda I - M$, and $q(\lambda)$ the minimal polynomial of $M$. In particular, if $M$ is a matrix with rational coefficients, then $\lim_{n\to\infty} M^n$ also has rational coefficients.*
 
 *Proof.* Let $M = (m_{i,j})_{i,j}$ be a stochastic matrix. Then 1 is an eigenvalue of $M$, since the vector $V$ whose entries are all equal to 1 clearly satisfies $MV = V$. Now, if $\lambda$ is an eigenvalue associated with the vector $W$ whose entries are $w_1, w_2, \ldots, w_d$, then the relation $MW = \lambda W$ gives
 
@@ -11370,27 +11525,27 @@ $$
 
 and $\Gamma' = \Gamma \setminus \Gamma''$.
 
-Up to replacing $M$ by $T^{-1}MT$, where $T$ is a permutation matrix, we can suppose that the letters in $\Gamma$ are ordered in such a way that the first $d'$ letters are precisely the letters in $\Gamma'$ and the remaining letters are the letters in $\Gamma''$. Hence the matrix $M$ can be written
+Up to replacing $M$ by $T^{-1}MT$, where $T$ is a permutation matrix, we can suppose that the letters in $\Gamma$ are ordered in such a way that the first $d'$ letters are precisely the letters in $\Gamma'$ and the remaining letters are the letters in $\Gamma''$. Hence the matrix $M can be written
 
 $$
-M=\begin{bmatrix} M' & 0 \\ N & M'' \end{bmatrix}
+M = \begin{bmatrix} M' & 0 \\ N & M'' \end{bmatrix}
 $$
 
 where $M'$ is a $d' \times d'$ matrix, $M''$ is a $d'' \times d''$ matrix, $d' + d'' = d$, and $N$ and $0$ are rectangular matrices of appropriate size. We also have
 
 $$
-M^n=\begin{bmatrix} (M')^n & 0 \\ N_n & (M'')^n \end{bmatrix}
+M^n = \begin{bmatrix} (M')^n & 0 \\ N_n & (M'')^n \end{bmatrix}
 $$
 
 where $N_n$ is some rectangular matrix.
 
-We apply Theorem 8.3.14 to the matrix $M$. Let $M=(m_{i,j})_{i,j}$, and let $M^n=(m_{i,j}^{(n)})_{i,j}$ be its $n$th power. There exist an integer $p>0$ and constants $e_{i,j}\geq 0$, such that, as $n\to\infty$,
+We apply Theorem 8.3.14 to the matrix $M$. Let $M = (m_{i,j})_{i,j}$, and let $M^n = (m_{i,j}^{(n)})_{i,j}$ be its $n$th power. There exist an integer $p > 0$ and constants $e_{i,j} \geq 0$, such that, as $n \to \infty$,
 
 $$
-m_{i,j}^{(n)}=e_{i,j}n^{p-1}r^n+o(n^{p-1}r^n).
+m_{i,j}^{(n)} = e_{i,j}n^{p-1}r^n + o(n^{p-1}r^n).
 $$
 
-We can also apply Theorem 8.3.14 to the matrix $M'$. Since $(m'_{i,j})^{(n)}=m_{i,j}^{(n)}$ for all $i,j$ for which $m'_{i,j}$ is defined, we obtain exactly the above asymptotic behavior. But, since we are now dealing *with the matrix* $M'$, we can say that there exist $i_0,j_0\in\Gamma'$ such that $e_{i_0,j_0}>0$. Since $a_1$ belongs to $\Gamma'$, and since $a_{j_0}$ occurs in $\mu^\omega(a_1)$, there exists $v\geq 1$ such that $m_{j_0,1}^{(v)}\geq 1$. Now, since $i_0\in\Gamma'$, there exist $\ell\in\Gamma'$ and $u\geq 1$ such that $\ell$ occurs in $\mu^u(a_{i_0})$. Hence $m_{\ell,i_0}^{(u)}\geq 1$. For all $n\geq 0$ we have
+We can also apply Theorem 8.3.14 to the matrix $M'$. Since $(m'_{i,j})^{(n)} = m_{i,j}^{(n)}$ for all $i, j$ for which $m'_{i,j}$ is defined, we obtain exactly the above asymptotic behavior. But, since we are now dealing *with the matrix* $M'$, we can say that there exist $i_0, j_0 \in \Gamma'$ such that $e_{i_0,j_0} > 0$. Since $a_1$ belongs to $\Gamma'$, and since $a_{j_0}$ occurs in $\mu^\omega(a_1)$, there exists $v \geq 1$ such that $m_{j_0,1}^{(v)} \geq 1$. Now, since $i_0 \in \Gamma'$, there exist $\ell \in \Gamma'$ and $u \geq 1$ such that $\ell$ occurs in $\mu^u(a_{i_0})$. Hence $m_{\ell,i_0}^{(u)} \geq 1$. For all $n \geq 0$ we have
 
 $$
 m_{\ell,1}^{(u+n+v)}
@@ -11398,10 +11553,10 @@ m_{\ell,1}^{(u+n+v)}
 \geq m_{i_0,j_0}^{(n)}.
 $$
 
-Now, replacing the $m$'s by their asymptotic behaviors given above, we see that $e_{\ell,1}>0$. The number of $a$ occurring in $\tau(\mu^n(a_1))$ is exactly $\sum_{1\leq i\leq d',\,\tau(a_i)=a}m_{i,1}^{(n)}$ and the total number of letters in $\tau(\mu^n(a_1))$ is equal to $\sum_{1\leq i\leq d}m_{i,1}^{(n)}$. The first sum satisfies
+Now, replacing the $m$'s by their asymptotic behaviors given above, we see that $e_{\ell,1} > 0$. The number of $a$ occurring in $\tau(\mu^n(a_1))$ is exactly $\sum_{1\leq i\leq d',\,\tau(a_i)=a}m_{i,1}^{(n)}$ and the total number of letters in $\tau(\mu^n(a_1))$ is equal to $\sum_{1\leq i\leq d}m_{i,1}^{(n)}$. The first sum satisfies
 
 $$
-\sum_{1\leq i\leq d',\,\tau(a_i)=a}m_{i,1}^{(n)}
+\sum_{\substack{1\leq i\leq d',\,\tau(a_i)=a}}m_{i,1}^{(n)}
 =en^{p-1}r^n+o(n^{p-1}r^n),
 $$
 
@@ -11421,7 +11576,7 @@ $$
 
 This frequency is an algebraic number by Theorem 8.3.14.
 
-Now let $\mathbf{x}$ be an automatic sequence on the alphabet $\Sigma$. Then there exist an alphabet $\Gamma$, a morphism of constant length $\mu$ on $\Gamma$, a letter $b\in\Gamma$, and a coding $\tau : \Gamma \rightarrow \Sigma$, such that $\mathbf{x} = \tau(\mu^\omega(b))$. Let $a$ be a letter in $\Sigma$. We suppose that the frequency of $a$ in $\mathbf{x}$ exists and is equal to $\alpha$. This implies that
+Now let $\mathbf{x}$ be an automatic sequence on the alphabet $\Sigma$. Then there exist an alphabet $\Gamma$, a morphism of constant length $\mu$ on $\Gamma$, a letter $b \in \Gamma$, and a coding $\tau : \Gamma \rightarrow \Sigma$, such that $\mathbf{x} = \tau(\mu^\omega(b))$. Let $a$ be a letter in $\Sigma$. We suppose that the frequency of $a$ in $\mathbf{x}$ exists and is equal to $\alpha$. This implies that
 
 $$
 \lim_{n\to\infty} \frac{|\tau(\mu^n(b))|_a}{|\tau(\mu^n(b))|} = \alpha.
@@ -11489,7 +11644,7 @@ $$
 0
 \end{bmatrix}
 =
-\frac{\tilde{C}(1)^T}{\tilde{q}'(1)}
+\frac{\widetilde{C}(1)^T}{\widetilde{q}'(1)}
 \begin{bmatrix}
 1\\
 0\\
@@ -11566,17 +11721,18 @@ $$
 \end{bmatrix}
 =
 \begin{bmatrix}
-\text{Freq}_{\mathbf{x}}(a_1)\\
-\text{Freq}_{\mathbf{x}}(a_2)\\
+\operatorname{Freq}_{\mathbf{x}}(a_1)\\
+\operatorname{Freq}_{\mathbf{x}}(a_2)\\
 \vdots\\
-\text{Freq}_{\mathbf{x}}(a_d)
+\operatorname{Freq}_{\mathbf{x}}(a_d)
 \end{bmatrix}
 $$
 
 and since at least one of the $\operatorname{Freq}_{\mathbf{x}}(a_i)$'s is not zero (since the $\operatorname{Freq}_{\mathbf{x}}(a_i)$'s sum to 1), we see that $|\mu^{n+1}(a_1)|/|\mu^n(a_1)|$ tends to a limit, say $\lambda$, for $n \to \infty$, and that
 
 $$
-M\begin{bmatrix}
+M
+\begin{bmatrix}
 \operatorname{Freq}_{\mathbf{x}}(a_1)\\
 \operatorname{Freq}_{\mathbf{x}}(a_2)\\
 \vdots\\
@@ -11723,7 +11879,7 @@ $$
 \lim_{s\to1+}(s-1)\sum_{n\geq1}\frac{x_n}{n^s}
 $$
 
-*exists. Furthermore this limit is explicitly given by the following converging series: let $\mathbf{x}$ be $k$-automatic, and let $\mathbf{x}^{(1)}=\mathbf{x}=(x_n^{(1)})_{n\geq0}$, $\mathbf{x}^{(2)}=(x_n^{(2)})_{n\geq0},\ldots,\mathbf{x}^{(d)}=(x_n^{(d)})_{n\geq0}$ be the (finitely many) sequences of the $k$-kernel of $\mathbf{x}$ (see Theorem 6.6.2). Defining $V(n)^T:=(x_n^{(1)},x_n^{(2)},\ldots,x_n^{(d)})$, there exist $k$ matrices of size $d\times d$, say $M_0,\ldots,M_{k-1}$ such that, for any $j=0,1,\ldots,k-1$ we have $V(kn+j)=M_jV(n)$. Let $M=(\sum_{0\leq j\leq k}M_j)/k$, let $C(\lambda)$ be the reduced adjoint matrix of $\lambda I-M$, and let $q(\lambda)$ be the minimal polynomial of $M$. Then*
+*exists. Furthermore this limit is explicitly given by the following converging series: let $\mathbf{x}$ be $k$-automatic, and let $\mathbf{x}^{(1)}=\mathbf{x}=(x_n^{(1)})_{n\geq0}$, $\mathbf{x}^{(2)}=(x_n^{(2)})_{n\geq0},\ldots,\mathbf{x}^{(d)}=(x_n^{(d)})_{n\geq0}$ be the (finitely many) sequences of the $k$-kernel of $\mathbf{x}$ (see Theorem 6.6.2). Defining $V(n)^T := (x_n^{(1)},x_n^{(2)},\ldots,x_n^{(d)})$, there exist $k$ matrices of size $d\times d$, say $M_0,\ldots,M_{k-1}$ such that, for any $j=0,1,\ldots,k-1$ we have $V(kn+j)=M_jV(n)$. Let $M=(\sum_{0\leq j\leq k}M_j)/k$, let $C(\lambda)$ be the reduced adjoint matrix of $\lambda I-M$, and let $q(\lambda)$ be the minimal polynomial of $M$. Then*
 
 $$
 \begin{aligned}
@@ -11757,7 +11913,7 @@ $$
 \end{aligned}
 $$
 
-Let $W(s)$ be the right-hand member of this equality, and let $M := \frac{1}{k} \sum_{0\leq j<k} M_j$. Since for each $j = 0, 1, \ldots, k-1$ the matrix $M_j$ has only 0's and 1's and exactly one 1 in each row, the matrix $M$ is stochastic. Hence its Perron–Frobenius eigenvalue is 1, and 1 is a simple root of the minimal polynomial (see Theorem 8.3.13 above). Denoting by $C(\lambda)$ the reduced adjoint matrix of $\lambda I - M$, and by $Q(\lambda)$ and $q(\lambda)$ the characteristic and the minimal polynomial of $M$, we have for real $s > 1$, using Proposition 8.3.3,
+Let $W(s)$ be the right-hand member of this equality, and let $M := \frac{1}{k} \sum_{0\leq j<k} M_j$. Since for each $j = 0, 1, \ldots, k - 1$ the matrix $M_j$ has only $0$'s and $1$'s and exactly one $1$ in each row, the matrix $M$ is stochastic. Hence its Perron–Frobenius eigenvalue is 1, and 1 is a simple root of the minimal polynomial (see Theorem 8.3.13 above). Denoting by $C(\lambda)$ the reduced adjoint matrix of $\lambda I - M$, and by $Q(\lambda)$ and $q(\lambda)$ the characteristic and the minimal polynomial of $M$, we have for real $s > 1$, using Proposition 8.3.3,
 
 $$
 \begin{aligned}
@@ -11784,7 +11940,7 @@ $$
 \lim_{s\to1+}\frac{s-1}{q(k^{s-1})}=\frac{1}{q'(1)\log k}.
 $$
 
-Hence the limit of $(s-1)G(s)$ for $s\to1+$ exists, and
+Hence the limit of $(s - 1)G(s)$ for $s\to1+$ exists, and
 
 $$
 \lim_{s\to1+}(s-1)G(s)=\frac{C(1)}{q'(1)\log k}W(1).\quad\blacksquare
@@ -11820,17 +11976,23 @@ Since the letter $b_2$ must be preceded and followed by $a_1$, we also see that 
 
 Suppose now that the sequence $\mathbf{c} = c_0 c_1 c_2 \cdots$ is automatic. Then, by combining the results of Theorems 5.4.4 and 6.8.1, we see that the sequence
 
-$$\mathbf{c}' := [c_0, c_1, c_2][c_1, c_2, c_3][c_2, c_3, c_4] \cdots$$
+$$
+\mathbf{c}' := [c_0, c_1, c_2][c_1, c_2, c_3][c_2, c_3, c_4] \cdots
+$$
 
 of its 3-letter subwords is also automatic. Hence, if the frequency of a “letter” of this new sequence $\mathbf{c}'$ exists, it is rational by Theorem 8.4.5 above. In particular, if the frequency of the “letter” $aba$ exists, it must be rational. But from the argument above, the frequency of this “letter” exists if and only if the frequency of the letter $b_2$ exists in the sequence $f^\omega(a_1)$, and the two frequencies are equal.
 
 To conclude, we note that the incidence matrix of the morphism $f$ is
 
-$$M := \begin{bmatrix} 2 & 0 & 0 & 1 & 0 & 1 \\ 0 & 2 & 0 & 1 & 1 & 0 \\ 0 & 0 & 2 & 0 & 1 & 1 \\ 0 & 0 & 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 & 0 & 0 \end{bmatrix}.$$
+$$
+M := \begin{bmatrix} 2 & 0 & 0 & 1 & 0 & 1 \\ 0 & 2 & 0 & 1 & 1 & 0 \\ 0 & 0 & 2 & 0 & 1 & 1 \\ 0 & 0 & 1 & 0 & 0 & 0 \\ 1 & 0 & 0 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 & 0 & 0 \end{bmatrix}.
+$$
 
-It is easy to compute the characteristic polynomial of this matrix: $Q(\lambda) = (\lambda - 1)^4(\lambda^2 - 2\lambda - 2)$. Hence the Perron–Frobenius eigenvalue of this matrix is equal to $1 + \sqrt{3}$. Furthermore, the matrix $M$ is primitive, since $M^4 > 0$. Therefore, we know that all frequencies exist, and the vector of frequencies is the normalized non-negative vector associated with the Perron–Frobenius value of the matrix. It is easy to find this vector:
+It is easy to compute the characteristic polynomial of this matrix: $Q(\lambda) = (\lambda - 1)^4(\lambda^2 - 2\lambda - 2)$. Hence the Perron-Frobenius eigenvalue of this matrix is equal to $1 + \sqrt{3}$. Furthermore, the matrix $M$ is primitive, since $M^4 > 0$. Therefore, we know that all frequencies exist, and the vector of frequencies is the normalized non-negative vector associated with the Perron-Frobenius value of the matrix. It is easy to find this vector:
 
-$$V = \begin{bmatrix} \frac{\sqrt{3}-1}{3} \\ \frac{\sqrt{3}-1}{3} \\ \frac{\sqrt{3}-1}{3} \\ \frac{2-\sqrt{3}}{3} \\ \frac{2-\sqrt{3}}{3} \\ \frac{2-\sqrt{3}}{3} \end{bmatrix}.$$
+$$
+V = \begin{bmatrix} \frac{\sqrt{3}-1}{3} \\ \frac{\sqrt{3}-1}{3} \\ \frac{\sqrt{3}-1}{3} \\ \frac{2-\sqrt{3}}{3} \\ \frac{2-\sqrt{3}}{3} \\ \frac{2-\sqrt{3}}{3} \end{bmatrix}.
+$$
 
 Hence the frequency of $b_2$ equals $\frac{2-\sqrt{3}}{3}$, which is an irrational number. This yields the desired contradiction. $\blacksquare$
 
@@ -11860,7 +12022,7 @@ $$
 
 *Proof.* Since $\mathbf{x}$ is $k$-automatic, we can write $\mathbf{x} = \tau(\mathbf{y})$, where $\mathbf{y} = \varphi^\omega(b)$, where $\tau$ is a coding, $b$ is a single symbol, and $\varphi$ is a $k$-uniform morphism prolongable on $b$.
 
-Let $u$ be the smallest integer such that every letter that appears in $\mathbf{y}' := \mathbf{y}[k^u..\infty]$ occurs infinitely often in $\mathbf{y}'$. Now suppose for all integers $i,r$ with $r \geq 0$ and $k^u \leq i < k^{u+1}$ we have $|\tau(\varphi^r(\mathbf{y}[i]))|_a \leq 1$. Then for all $r \geq 0$ we have
+Let $u$ be the smallest integer such that every letter that appears in $\mathbf{y}' := \mathbf{y}[k^u..\infty]$ occurs infinitely often in $\mathbf{y}'$. Now suppose for all integers $i, r$ with $r \geq 0$ and $k^u \leq i < k^{u+1}$ we have $|\tau(\varphi^r(\mathbf{y}[i]))|_a \leq 1$. Then for all $r \geq 0$ we have
 
 $$
 |\tau(\varphi^r(\mathbf{y}[k^u..k^{u+1}-1]))|_a \leq k^{u+1}-k^u
@@ -11892,7 +12054,9 @@ $$
 
 This contradicts the hypothesis.
 
-So it must be that in fact there exist integers $i, r$ with $\left|\tau(\varphi^r(\mathbf{y}[i]))\right|_a \geq 2$ with $k^u \leq i < k^{u+1}$ and $r \geq 0$. But $\mathbf{y}[i]$ occurs infinitely often in $\mathbf{y}$, so $\tau(\varphi^r(\mathbf{y}[i]))$ occurs infinitely often in $\mathbf{x} = \tau(\varphi^r(\mathbf{y}))$. Thus there are infinitely many consecutive occurrences of $a$ in $\mathbf{x}$ that are separated by at most $k^r < \infty$. This is the desired result. $\blacksquare$
+So it must be that in fact there exist integers $i, r$ with $\left|\tau(\varphi^r(\mathbf{y}[i]))\right|_a \geq 2$ with $k^u \leq i < k^{u+1}$ and $r \geq 0$. But $\mathbf{y}[i]$ occurs infinitely often in $\mathbf{y}$, so $\tau(\varphi^r(\mathbf{y}[i]))$ occurs infinitely often in $\mathbf{x} = \tau(\varphi^r(\mathbf{y}))$. Thus there are infinitely many consecutive occurrences of $a$ in $\mathbf{x}$ that are separated by at most $k^r < \infty$. This is the desired result.
+
+$\blacksquare$
 
 **Example 8.6.2** In Example 5.5.1 we proved that $\mathbf{q} = 1100100001\cdots$, the characteristic sequence of the squares, was not 2-automatic. Using Theorem 8.6.1, however, it easily follows that this sequence is not $k$-automatic for any $k \geq 2$. For we have
 
@@ -11959,7 +12123,7 @@ $\blacksquare$
 
 1. Prove that the characteristic sequence of the squarefree numbers is not morphic.
 
-2. Let $P\in\Sigma_k^+$, and let $\mathbf{a}_P=(a_n)_{n\geq 0}$ be a sequence over $\Sigma_2$ defined as follows: $a_n=1$ if $e_{k;P}(n)>0$, and 0 otherwise. (See Section 3.3 for the definition of $e_{k;P}$.) For example, if $k=2$ and $P=11$, then $\mathbf{a}_P=0001001100011111\cdots$.
+2. Let $P\in\Sigma_k^+$, and let $\mathbf{a}_P=(a_n)_{n\geq 0}$ be a sequence over $\Sigma_2$ defined as follows: $a_n=1$ if $e_{k;P}(n)>0$, and $0$ otherwise. (See Section 3.3 for the definition of $e_{k;P}$.) For example, if $k=2$ and $P=11$, then $\mathbf{a}_P=0001001100011111\cdots$.
 
 (a) Show that $\mathbf{a}_P$ is $k$-automatic for all $P$.
 
@@ -12086,7 +12250,8 @@ $$
 \mathbf{f}_\theta = 1011010110\cdots,
 $$
 
-which, as we will see below, is (up to a coding) the infinite Fibonacci word of Section 7.1.
+which, as we will see below, is (up to a coding) the infinite Fibonacci word of Sec-
+tion 7.1.
 
 There is a natural generalization of characteristic words called *Sturmian words*. If $\theta, \rho$ are real numbers with $0 < \theta < 1$, we define, for $n \geq 1$,
 
@@ -12162,7 +12327,7 @@ $$
 
 $$
 \begin{aligned}
-g_\alpha(n)=1 &\Longleftrightarrow \exists k\text{ such that }n=\lfloor k\alpha\rfloor\\
+g_\alpha(n)=1&\Longleftrightarrow \exists k\text{ such that }n=\lfloor k\alpha\rfloor\\
 &\Longleftrightarrow \exists k\text{ such that }n\leq k\alpha<n+1\\
 &\Longleftrightarrow \exists k\text{ such that }\frac{n}{\alpha}\leq k<\frac{n+1}{\alpha}\\
 &\Longleftrightarrow \exists k\text{ such that }\left\lfloor\frac{n}{\alpha}\right\rfloor=k-1\text{ and }\left\lfloor\frac{n+1}{\alpha}\right\rfloor=k\\
@@ -12244,7 +12409,7 @@ $$
 
 ■
 
-Recall from Section 2.4 that $[a_0,a_1,\ldots,a_n,\overline{a_{n+1},\ldots,a_{n+l}}]$ denotes a continued fraction with an ultimately periodic sequence of partial quotients.
+Recall from Section 2.4 that $[a_0,a_1,\ldots,a_n,\overline{a_{n+1},\ldots,a_{n+\ell}}]$ denotes a continued fraction with an ultimately periodic sequence of partial quotients.
 
 **Corollary 9.1.6** *Let $0<\alpha<1$ be an irrational real number with purely periodic continued fraction expansion, i.e.,*
 
@@ -12352,7 +12517,7 @@ Note that Theorem 9.1.10 is not necessarily true for $n = 0$. In fact, it is eas
 
 In Section 7.1, we saw that the consecutive Fibonacci words satisfied an “almost commutative” property. The same is true for the words $X_n$. Recall that, if $|w| \geq 2$, $c(w)$ is the map that interchanges the last two symbols of $w$ and leaves the other symbols unchanged.
 
-**Theorem 9.1.11** *For $n \geq 1$ we have $X_nX_{n-1} = c(X_{n-1}X_n)$. *
+**Theorem 9.1.11** *For $n \geq 1$ we have $X_nX_{n-1} = c(X_{n-1}X_n)$.*
 
 *Proof.* We prove the result by induction on $n$. The result is clearly true for $n = 1$, since then
 
@@ -12498,13 +12663,13 @@ $$
 \mathbf{c}_\theta = h(0\mathbf{f}_\theta)
 $$
 
-where $h(0) = 0$, $h(1) = 10$. Hence, by Exercise 9.2, we have
+where $h(0) = 0, h(1) = 10$. Hence, by Exercise 9.2, we have
 
 $$
 \mathbf{c}_\theta = h'(\mathbf{f}_\theta),
 $$
 
-where $h'(0) = 0$, $h'(1) = 01$.
+where $h'(0) = 0, h'(1) = 01$.
 
 Now notice that $h' = r \circ h_1$, where $r$ is the map $r(0) = 1, r(1) = 0$ introduced in Lemma 9.1.2, and $h_1$ is the characteristic morphism introduced after Lemma 9.1.3. Hence we have $\mathbf{c}_\theta = r(h_1(\mathbf{f}_\theta))$. Now use Lemma 9.1.4, and we have proved
 
@@ -12519,7 +12684,7 @@ $$
 In this section, we apply our theory of characteristic words to prove a theorem on continued fractions. The simplest example of our theorem is the following identity:
 
 $$
-\sum_{n \geq 1} 2^{-\lfloor n/\alpha \rfloor} = [0, 2^0, 2^1, 2^1, 2^2, 2^3, 2^5, 2^8, 2^{13}, 2^{21}, 2^{34}, \ldots].
+\sum_{n \geq 1} 2^{-[n/\alpha]} = [0, 2^0, 2^1, 2^1, 2^2, 2^3, 2^5, 2^8, 2^{13}, 2^{21}, 2^{34}, \ldots].
 $$
 
 Here $\alpha = (\sqrt{5} - 1)/2$, and the exponents in the right-hand side are the Fibonacci numbers.
@@ -12605,7 +12770,9 @@ We will show in Section 13.6 that the numbers $(b - 1)\sum_{k \geq 1} f_\alpha(k
 
 **Corollary 9.3.3** Let $b \geq 2$ be an integer, and let $F_i$ denote the $i$th Fibonacci number. Let $\mathbf{f} = f_1 f_2 \cdots$ be the Fibonacci word. Then $[0,b^{F_0},b^{F_1},b^{F_2},\ldots] = (b-1)\sum_{k \geq 1} f_kb^{-k}$.
 
-*Proof.* Choose $\alpha=[0,1,1,1,\ldots]=(\sqrt{5}-1)/2$. Then in Theorem 9.3.2 we have $q_n=F_{n+1}$, and an easy calculation gives $t_n=b^{F_{n-1}}$. ■
+*Proof.* Choose $\alpha = [0,1,1,1,\ldots] = (\sqrt{5}-1)/2$. Then in Theorem 9.3.2 we have $q_n = F_{n+1}$, and an easy calculation gives $t_n = b^{F_{n-1}}$.
+
+■
 
 ## 9.4 Exercises
 
@@ -12649,7 +12816,9 @@ a player can remove any number of counters from a single pile, or the same numbe
 
 12. Let $0<\alpha<1$ be an irrational real number, and let $X$ be an indeterminate. Prove the following power series identities:
 
-$$\sum_{k\geq 1} f_\alpha(k)X^{-k}=\sum_{n\geq 1}X^{-\lfloor n/\alpha\rfloor}=(X-1)\sum_{j\geq 1}\lfloor j\alpha\rfloor X^{-j}.$$
+$$
+\sum_{k\geq 1} f_\alpha(k)X^{-k}=\sum_{n\geq 1}X^{-\lfloor n/\alpha\rfloor}=(X-1)\sum_{j\geq 1}\lfloor j\alpha\rfloor X^{-j}.
+$$
 
 13. (Komatsu) Let $a$ be a positive integer, and let $0<\alpha<1$ be an irrational real number. Determine the continued fraction for $\sum_{n\geq 1}X^{-\lfloor n/\alpha\rfloor}$. Hint: Exercise 2.33 may be useful.
 
@@ -12659,7 +12828,9 @@ $$\sum_{k\geq 1} f_\alpha(k)X^{-k}=\sum_{n\geq 1}X^{-\lfloor n/\alpha\rfloor}=(X
 
 16. Recall that $\ell_k(n)$ denotes the number of digits in the base-$k$ representation of $n$. Is it true that
 
-$$\sum_{n\geq 1}\frac{\ell_{10}(2^n)}{2^n}=\frac{1169}{1023}?$$
+$$
+\sum_{n\geq 1}\frac{\ell_{10}(2^n)}{2^n}=\frac{1169}{1023}?
+$$
 
 17. Develop an efficient algorithm that, given a finite sequence of integers $(a_i)_{1\leq i\leq n}$, will determine whether there exist real numbers $\alpha$ and $\beta$ such that $a_i=\lfloor i\alpha+\beta\rfloor$ for $1\leq i\leq n$.
 
@@ -12682,17 +12853,19 @@ For $h>k$ we define $\sigma(h,k):=\sigma(h\bmod k,k)$.
 
 (c) In parts (c)–(f) assume $\gcd(h,k)=1$. Let $h/k=[0,a_1,a_2,\ldots,a_t]$. Show that
 
-$$\sigma(h,k)=(h_{a_t}\circ h_{a_{t-1}}\circ\cdots\circ h_{a_1})(0),$$
+$$
+\sigma(h,k)=(h_{a_t}\circ h_{a_{t-1}}\circ\cdots\circ h_{a_1})(0),
+$$
 
 where the $h_n$ are the characteristic morphisms introduced in Section 9.1.
 
 (d) Compute the number of 1’s in $\sigma(h,k)$. Hint: The number depends on $h^{-1}\bmod k$ and the length of the continued fraction for $h/k$.
 
-(e) (Jenkinson and Zamboni) Consider the $k \times k$ array $A$ formed by taking the conjugates of $\sigma(h,k)$ in increasing lexicographic order. Show that successive rows of $A$ can be obtained by cyclically shifting by the same amount. Prove the same thing for the columns.
+(e) (Jenkinson and Zamboni) Consider the $k \times k$ array A formed by taking the conjugates of $\sigma(h,k)$ in increasing lexicographic order. Show that successive rows of A can be obtained by cyclically shifting by the same amount. Prove the same thing for the columns.
 
 (f) (Gambaudo, Lanford, and Tresser) Show that the lexicographically least conjugate of $\sigma(h,k)$ is lexicographically $\geq$ the lexicographically least conjugate of any other word over $\{0,1\}$ of the same length with the same number of 1’s.
 
-19. Let $\alpha$ be irrational with continued fraction expansion $\alpha = [0,a_1,a_2,\ldots]$, and let $p_n/q_n$ be the $n$th convergent. Show that $\sum_{1 \leq i \leq q_n} \lfloor i\alpha \rfloor = \frac{1}{2}(p_nq_n - q_n + p_n + (-1)^n)$.
+19. Let $\alpha$ be irrational with continued fraction expansion $\alpha = [0, a_1, a_2,\ldots]$, and let $p_n/q_n$ be the $n$th convergent. Show that $\sum_{1\leq i\leq q_n} \lfloor i\alpha \rfloor = \frac{1}{2}(p_nq_n - q_n + p_n + (-1)^n)$.
 
 ### 9.5 Open Problems
 
@@ -12702,7 +12875,8 @@ where the $h_n$ are the characteristic morphisms introduced in Section 9.1.
 
 9.1 Johann (Jean) Bernoulli III (1744–1807) was apparently the first to investigate what are now generally called Sturmian words. In our notation, he studied $s_{\alpha,1/2}$ and found a connection with continued fractions; see Bernoulli [1772]. However, he did not provide any proofs.
 
-Christoffel [1875, 1888] and Smith [1876] independently found similar results for $s_{\alpha,0}$.
+Christoffel [1875, 1888] and Smith [1876] independently found similar re-
+sults for $s_{\alpha,0}$.
 
 Markoff [1882] proved Bernoulli’s assertions about $s_{\alpha,1/2}$. An exposition of Markoff’s work in English can be found in Venkov [1970, pp. 65–68].
 
@@ -12710,7 +12884,8 @@ The term “Sturmian” was introduced by Morse and Hedlund [1940] in their work
 
 Uspensky published a four-part paper on Bernoulli’s problem [1946a, 1946b]. This paper is a detailed study of the sequences $\lfloor n\alpha \rfloor$ for both rational and irrational $\alpha$.
 
-Stolarsky [1976] wrote an influential paper that gave several different descriptions of characteristic words. This paper also has a large bibliography. For related papers, see Fraenkel, Mushkin, and Tassa [1978]; Porta and Stolarsky [1990]; and Lunnon and Pleasants [1992].
+Stolarsky [1976] wrote an influential paper that gave several different de-
+scriptions of characteristic words. This paper also has a large bibliography. For related papers, see Fraenkel, Mushkin, and Tassa [1978]; Porta and Stolarsky [1990]; and Lunnon and Pleasants [1992].
 
 Sturmian words appear in other areas of mathematics. For an application to linear filters, see Kieffer [1988]. For an application to routing in networks, see Altman, Gaujal, and Hordijk [2000].
 
@@ -12794,13 +12969,18 @@ How many distinct subwords of $\mathbf{u}$ of length $n$ are there, and what is 
 
 Does every subword of $\mathbf{u}$ occur infinitely often in $\mathbf{u}$, and if so, how big are the gaps between successive occurrences?
 
-We start with the first question, which refers to a measure of complexity for infinite words, called *subword complexity*. This measure is of particular interest because automatic sequences and, more generally, morphic sequences have relatively low subword complexity, while the typical “random” sequence has high subword complexity.
+We start with the first question, which refers to a measure of complexity for in-
+finite words, called *subword complexity*. This measure is of particular interest be-
+cause automatic sequences and, more generally, morphic sequences have relatively
+low subword complexity, while the typical “random” sequence has high subword
+complexity.
 
 **Definition 10.1.1** Let $\mathbf{w} = a_0a_1a_2\cdots$ be an infinite word over a finite alphabet $\Sigma$. We define $\operatorname{Sub}_{\mathbf{w}}(n)$ to be the set of all subwords of length $n$ of $\mathbf{w}$. We define $\operatorname{Sub}(\mathbf{w})$ to be the set of all finite subwords of $\mathbf{w}$. Finally, we define $p_{\mathbf{w}}(n)$, the *subword complexity* function of $\mathbf{w}$, to be the function counting the number of distinct length-$n$ subwords of $\mathbf{w}$.
 
 **Example 10.1.2** If $\mathbf{w}$ is an ultimately periodic word, then it is easy to see (Theorem 10.2.6 below) that $p_{\mathbf{w}}(n) = O(1)$.
 
-**Example 10.1.3** Consider $\mathbf{f} = 0100101001001\cdots$, the Fibonacci word introduced in Section 7.1. Then a short computation shows
+**Example 10.1.3** Consider $\mathbf{f} = 0100101001001\cdots$, the Fibonacci word intro-
+duced in Section 7.1. Then a short computation shows
 
 $$
 \begin{array}{ll}
@@ -12811,18 +12991,24 @@ $$
 \end{array}
 $$
 
-and this suggests the conjecture $p_{\mathbf{f}}(n) = n + 1$. We prove this conjecture – and much more – in Section 10.5 below.
+and this suggests the conjecture $p_{\mathbf{f}}(n) = n + 1$. We prove this conjecture – and
+much more – in Section 10.5 below.
 
 **Example 10.1.4** The Barbier infinite word $\mathbf{B} =$  
-$123456789101112131415161718192021\cdots$, introduced in Exercise 3.26, consists of the concatenation of the decimal expansions of the positive integers, written in increasing order. For this word we have $p_{\mathbf{B}}(n) = 10^n$ for all $n \geq 0$.
+$123456789101112131415161718192021\cdots$, introduced in Exercise 3.26,
+consists of the concatenation of the decimal expansions of the positive integers,
+written in increasing order. For this word we have $p_{\mathbf{B}}(n) = 10^n$ for all $n \geq 0$.
 
 **Example 10.1.5** The infinite word $\mathbf{p} =$  
 $2357111317192329313741434753596167\cdots$ consists of the concatena-  
-tion of the decimal expansions of the prime numbers, written in increasing order. In Exercise 2 you are asked to prove that $p_{\mathbf{p}}(n) = 10^n$ for all $n \geq 0$.
+tion of the decimal expansions of the prime numbers, written in increasing order.
+In Exercise 2 you are asked to prove that $p_{\mathbf{p}}(n) = 10^n$ for all $n \geq 0$.
 
-The subword complexity in Examples 10.1.4 and 10.1.5 is actually typical of a “random” infinite word, as we now prove.
+The subword complexity in Examples 10.1.4 and 10.1.5 is actually typical of a
+“random” infinite word, as we now prove.
 
-**Theorem 10.1.6** *Almost all sequences $\mathbf{w}$ over a finite alphabet $\Sigma$ satisfy $p_{\mathbf{w}}(n) = |\Sigma|^n$ for all $n \geq 0$.*
+**Theorem 10.1.6** *Almost all sequences $\mathbf{w}$ over a finite alphabet $\Sigma$ satisfy $p_{\mathbf{w}}(n) =
+|\Sigma|^n$ for all $n \geq 0$.*
 
 *Proof.* Let $k = |\Sigma|$. Without loss of generality, assume $\Sigma = \{0,1,\ldots,k-1\}$. Let
 
@@ -12855,16 +13041,18 @@ Then $\overline{T_d} = \bigcup_{i \geq 0} U_d(i)$, and this union is disjoint.
 Now
 
 $$
-m(U_d(i)) = \left(\frac{k-1}{k}\right)^i \cdot \frac{1}{k},
+m(U_d(i)) = \left(\frac{k - 1}{k}\right)^i \cdot \frac{1}{k},
 $$
 
-since the first factor gives the measure of those sequences $\mathbf{w}$ for which the symbols $\mathbf{w}[0..i-1]$ all differ from $d$, while the second factor gives the measure of those sequences for which $\mathbf{w}[i] = d$. Hence
+since the first factor gives the measure of those sequences $\mathbf{w}$ for which the symbols
+$\mathbf{w}[0..i - 1]$ all differ from $d$, while the second factor gives the measure of those sequences for which $\mathbf{w}[i] = d$. Hence
 
 $$
 m(\overline{T_d}) = \sum_{i \geq 0} m(U_d(i)) = \sum_{i \geq 0} \left(\frac{k-1}{k}\right)^i \cdot \frac{1}{k} = \left(\frac{1}{1 - \frac{k-1}{k}}\right) \cdot \frac{1}{k} = 1.
 $$
 
-Thus we have $m(T_d) = 0$. That is, almost all sequences contain an occurrence of $d$ somewhere.
+Thus we have $m(T_d) = 0$. That is, almost all sequences contain an occurrence of
+$d$ somewhere.
 
 Now let $x \in \Sigma^+$, and, generalizing the definition of $T_d$, let
 
@@ -12874,19 +13062,25 @@ $$
 
 Then we can compute $m(T_x)$ by grouping the terms of $\mathbf{w}$ into blocks of size $|x|$.
 
-If $\mathbf{w} = a_0a_1a_2\cdots$, then let $B(\mathbf{w},r) = b_0b_1b_2\cdots$ where $b_i = [a_{ir}a_{ir+1}\cdots a_{ir+r-1}]_k$. In other words, $B(\mathbf{w},r)$ is the infinite word over $\{0,1,\ldots,k^r-1\}$ resulting from grouping the terms of $\mathbf{w}$ into blocks of size $r$, and treating each block as a base-$k$ number. Let $|x| = r$, and define $d = [x]_k$, so $0 \leq d < k^r$. For $0 \leq j < r$ define
+If $\mathbf{w} = a_0a_1a_2\cdots$, then let $B(\mathbf{w},r) = b_0b_1b_2\cdots$ where $b_i = [a_{ir}a_{ir+1}\cdots a_{ir+r-1}]_k$. In other words, $B(\mathbf{w},r)$ is the infinite word over $\{0,1,\ldots,k^r-1\}$ result-
+ing from grouping the terms of $\mathbf{w}$ into blocks of size $r$, and treating each block as
+a base-$k$ number. Let $|x| = r$, and define $d = [x]_k$, so $0 \leq d < k^r$. For $0 \leq j < r$
+define
 
 $$
-V_{r,j} = \{\mathbf{w} \in \Sigma^\omega : B(\mathcal{S}^j(\mathbf{w}),r)[i] \neq d \ \forall i \geq 0\},
+V_{r,j} = \{\mathbf{w} \in \Sigma^\omega : B(S^j(\mathbf{w}),r)[i] \neq d \ \forall i \geq 0\},
 $$
 
-where $\mathcal{S}$ denotes the shift map. Thus $V_{r,j}$ is the set of those $\mathbf{w}$ not containing any occurrences of the word $x$ that occur beginning at a position congruent to $j$ (mod $r$). Hence
+where $S$ denotes the shift map. Thus $V_{r,j}$ is the set of those $\mathbf{w}$ not containing any
+occurrences of the word $x$ that occur beginning at a position congruent to $j$ (mod $r$).
+Hence
 
 $$
 T_x = \bigcup_{0 \leq j < r} V_{r,j};
 $$
 
-this union is not disjoint. But, by analogy with $T_d$, we have $m(V_{r,j}) = 0$ for $0 \leq j < r$. Hence $m(T_x) = 0$.
+this union is not disjoint. But, by analogy with $T_d$, we have $m(V_{r,j}) = 0$ for $0 \leq
+j < r$. Hence $m(T_x) = 0$.
 
 Finally, we have
 
@@ -12898,17 +13092,19 @@ Then $Y$ is the countable union of sets of measure 0, and hence $m(Y) = 0$. ■
 
 ## 10.2 Basic Properties of Subword Complexity
 
-Let $\mathbf{w}$ be an infinite word over a finite alphabet $\Sigma$. In this section we study the basic properties of $p_{\mathbf{w}}(n)$.
+Let $\mathbf{w}$ be an infinite word over a finite alphabet $\Sigma$. In this section we study the basic
+properties of $p_{\mathbf{w}}(n)$.
 
 **Theorem 10.2.1** *For all $n \geq 0$ we have $p_{\mathbf{w}}(n) \geq 1$ and $p_{\mathbf{w}}(n) \leq |\Sigma|^n$.*
 
 *Proof.* Clear. ■
 
-**Theorem 10.2.2** *Let $\mathbf{w}$ be an infinite word over an alphabet $\Sigma$ of cardinality $k$. Then $p_{\mathbf{w}}(n) \leq p_{\mathbf{w}}(n + 1) \leq kp_{\mathbf{w}}(n)$ for all $n \geq 0$.*
+**Theorem 10.2.2** *Let $\mathbf{w}$ be an infinite word over an alphabet $\Sigma$ of cardinality $k$.
+Then $p_{\mathbf{w}}(n) \leq p_{\mathbf{w}}(n + 1) \leq kp_{\mathbf{w}}(n)$ for all $n \geq 0$.*
 
 *Proof.* Let $X = \{x_1, x_2, \ldots, x_j\}$ be the set of all subwords of length $n$ in $\mathbf{w}$. For $1 \leq i \leq j$, let $a_i$ be any letter that follows some occurrence of $x_i$ in $\mathbf{w}$. Then the words $x_i a_i$ for $1 \leq i \leq j$ are all distinct, and each is of length $n + 1$. Hence $p_{\mathbf{w}}(n) \leq p_{\mathbf{w}}(n + 1)$.
 
-On the other hand, any subword of length $n + 1$ must be of the form $x_i a$ for some $x_i \in X$ and $a \in \Sigma$. Hence $p_{\mathbf{w}}(n + 1) \leq k p_{\mathbf{w}}(n)$. $\blacksquare$
+On the other hand, any subword of length $n + 1$ must be of the form $x_i a$ for some $x_i \in X$ and $a \in \Sigma$. Hence $p_{\mathbf{w}}(n + 1) \leq kp_{\mathbf{w}}(n)$. $\blacksquare$
 
 **Theorem 10.2.3** *Let $\mathbf{w}$ be an infinite word over an alphabet $\Sigma$ of cardinality $k$. Then $p_{\mathbf{w}}(n + 1) - p_{\mathbf{w}}(n) \leq k(p_{\mathbf{w}}(n) - p_{\mathbf{w}}(n - 1))$ for all $n \geq 1$.*
 
@@ -12992,7 +13188,7 @@ $$
 
 Again by (10.1), we have $b_{i+m+1} = b_{j+m+1}$, and continuing in this fashion, we get that $b_{i+\ell} = b_{j+\ell}$ for all $\ell \geq 0$. It follows that $\mathbf{w}$ is ultimately periodic, and its period length is $j-i \leq k$.
 
-$(e) \Longrightarrow (a)$: If $\mathbf{w}$ is an ultimately periodic word, say $\mathbf{w} = xy^\omega$ with $x \in \Sigma^*$, $y \in \Sigma^+$, then $p_{\mathbf{w}}(n) \leq |x| + |y|$ for all $n \geq 0$. This follows because any subword begins at a position inside $x$ or a position inside a repetition of $y$, and there are at most $|x| + |y|$ such distinct positions. $\blacksquare$
+(e) $\Longrightarrow$ (a): If $\mathbf{w}$ is an ultimately periodic word, say $\mathbf{w} = xy^\omega$ with $x \in \Sigma^*$, $y \in \Sigma^+$, then $p_{\mathbf{w}}(n) \leq |x| + |y|$ for all $n \geq 0$. This follows because any subword begins at a position inside $x$ or a position inside a repetition of $y$, and there are at most $|x| + |y|$ such distinct positions. $\blacksquare$
 
 Subword complexity is related to the concept of (topological) entropy. Let $\mathbf{w}$ be an infinite word over the finite alphabet $\Delta$. The *entropy* $h(\mathbf{w})$ of $\mathbf{w}$ is defined as follows:
 
@@ -13044,21 +13240,30 @@ $$
 
 and the limit exists. ■
 
-Now to see that the limit (10.2) exists, put $A(n)=\log_{|\Delta|}p_{\mathbf{u}}(n)$. Then $A(n)$ satisfies the hypothesis of Lemma 10.2.7 by Lemma 10.2.5.
+Now to see that the limit (10.2) exists, put $A(n)=\log_{|\Delta|}p_{\mathbf{u}}(n)$. Then $A(n)$ sat-
+isfies the hypothesis of Lemma 10.2.7 by Lemma 10.2.5.
 
 ### 10.3 Results for Automatic Sequences
 
-In this section we give a linear upper bound on the subword complexity of an automatic sequence.
+In this section we give a linear upper bound on the subword complexity of an auto-
+matic sequence.
 
 **Theorem 10.3.1** *Let $h:\Sigma^*\to\Sigma^*$ be a $t$-uniform morphism prolongable on $a\in\Sigma$, and let $\tau:\Sigma\to\Delta$ be a coding. Let $\mathbf{u}=\tau(h^\omega(a))$. Then $p_{\mathbf{u}}(n)\leq tk^2n$ for all $n\geq1$, where $k=\text{Card }\Sigma$.*
 
-*Proof.* By Theorem 10.2.4, it suffices to prove the upper bound for $\mathbf{v}=h^\omega(a)$. Let $\mathbf{v}=v_0v_1v_2\cdots$. Let $n\geq1$, let $r$ be such that $t^{r-1}\leq n<t^r$, and let $v_i v_{i+1}\cdots v_{i+n-1}$ be any subword of $\mathbf{v}$ of length $n$. Let $j=\lfloor i/t^r\rfloor$; then $v_i v_{i+1}\cdots v_{i+n-1}$ is a subword of $v_{jt^r}\cdots v_{(j+1)t^r}\cdots v_{(j+2)t^r-1}$. But $v_{jt^r}\cdots v_{(j+2)t^r-1}=h^r(v_jv_{j+1})$, so $v_i\cdots v_{i+n-1}$ is completely determined by $i\pmod{t^r}$, $v_j$ and $v_{j+1}$. There are $t^r$ possibilities for $i\pmod{t^r}$, and $k^2$ possibilities for $v_j$ and $v_{j+1}$. Hence $p_{\mathbf{v}}(n)\leq t^rk^2\leq tk^2n$. ■
+*Proof.* By Theorem 10.2.4, it suffices to prove the upper bound for $\mathbf{v}=h^\omega(a)$. Let $\mathbf{v}=v_0v_1v_2\cdots$. Let $n\geq1$, let $r$ be such that $t^{r-1}\leq n<t^r$, and let $v_i v_{i+1}\cdots v_{i+n-1}$ be any subword of $\mathbf{v}$ of length $n$. Let $j=\lfloor i/t^r\rfloor$; then $v_i v_{i+1}\cdots v_{i+n-1}$ is a subword of $v_{jt^r}\cdots v_{(j+1)t^r}\cdots v_{(j+2)t^r-1}$. But $v_{jt^r}\cdots v_{(j+2)t^r-1}=h^r(v_jv_{j+1})$, so $v_i\cdots v_{i+n-1}$ is completely determined by $i\pmod{t^r}$, $v_j$ and $v_{j+1}$. There are $t^r$ possibilities for $i\pmod{t^r}$, and $k^2$ possibilities for $v_j$ and $v_{j+1}$. Hence $p_{\mathbf{v}}(n)\leq$
+
+$$
+t^rk^2\leq tk^2n.
+$$
+
+■
 
 Now, combining this result with Theorem 10.2.6, we get
 
 **Corollary 10.3.2** *If $\mathbf{u}$ is a $k$-automatic sequence that is not ultimately periodic, then $p_{\mathbf{u}}(n)=\Theta(n)$.*
 
-**Example 10.3.3** Let us now compute the subword complexity for a particular automatic sequence. Let $\mathbf{a}=(a_n)_{n\geq0}$ be the sequence, over the alphabet $\{A,B,C,D\}$, that is the fixed point of the map defined by
+**Example 10.3.3** Let us now compute the subword complexity for a particular au-
+tomatic sequence. Let $\mathbf{a}=(a_n)_{n\geq0}$ be the sequence, over the alphabet $\{A,B,C,D\}$, that is the fixed point of the map defined by
 
 $$
 \begin{aligned}
@@ -13141,12 +13346,12 @@ and $a_r a_{r+1} \cdots a_{r+n-1}$ is unique. We claim that $a_{2r+2n}$ is uniqu
 
 | $a_{2r+2n-2}a_{2r+2n-1}$ | $a_{2r+2n}$ |
 |---|---|
-| $AB$ | $C$ |
-| $CB$ | $A$ |
-| $AD$ | $C$ |
-| $CD$ | $A$ |
+| AB | C |
+| CB | A |
+| AD | C |
+| CD | A |
 
-For example, suppose that $a_{2r+2n-2}a_{2r+2n-1} = AB$; then $a_{r+n-1} = A$. Hence $a_{r+n} \in \{B, D\}$. Then $\varphi(a_{r+n}) = a_{2r+2n}a_{2r+2n+1} \in \{CB, CD\}$, and in any event $a_{2r+2n} = C$. Hence, as before, $e_{2n} = e_{2n+1}$. Using (i),(ii),(iii), and the fact that $e_1 = o_1 = 2$ and $e_2 = o_2 = 4$, we can easily prove by induction that
+For example, suppose that $a_{2r+2n-2}a_{2r+2n-1} = \mathrm{AB}$; then $a_{r+n-1} = \mathrm{A}$. Hence $a_{r+n} \in \{\mathrm{B}, \mathrm{D}\}$. Then $\varphi(a_{r+n}) = a_{2r+2n}a_{2r+2n+1} \in \{\mathrm{CB}, \mathrm{CD}\}$, and in any event $a_{2r+2n} = \mathrm{C}$. Hence, as before, $e_{2n} = e_{2n+1}$. Using (i),(ii),(iii), and the fact that $e_1 = o_1 = 2$ and $e_2 = o_2 = 4$, we can easily prove by induction that
 
 $$
 \begin{aligned}
@@ -13214,7 +13419,7 @@ $$
 
 *Proof.* We prove the result (10.3) for prefixes. The result (10.4) for suffixes follows by a similar argument.
 
-In fact, we prove a slightly stronger statement by induction on $t$. For each letter $c \in \Sigma$, consider the sequence $(\operatorname{Pref}_1(h^j(c)))_{j \geq 0}$. Clearly this sequence is ultimately periodic; let its period length be $p_c$. We have $1 \leq p_c \leq k$. Further, there exists an integer $0 \leq i_c < k$ such that $\operatorname{Pref}_1(h^j(c)) = \operatorname{Pref}_1(h^{j+p_c}(c))$ for all $j \geq i_c$. Then we prove that (10.3) holds with $g = \operatorname{lcm}_{c \in \Sigma} p_c$. It is now easy to see that $g \leq G(k)$.
+In fact, we prove a slightly stronger statement by induction on $t$. For each letter $c \in \Sigma$, consider the sequence $(\operatorname{Pref}_1(h^j(c)))_{j \geq 0}$. Clearly this sequence is ultimately periodic; let its period length be $p_c$. We have $1 \leq p_c \leq k$. Further, there exists an integer $0 \leq i_c < k$ such that $\operatorname{Pref}_1(h^j(c)) = \operatorname{Pref}_1(h^{j+p_c}(c))$ for all $j \geq i_c$. Then we prove that (10.3) holds with $g = \operatorname{lcm}_{c\in\Sigma} p_c$. It is now easy to see that $g \leq G(k)$.
 
 The base case of the argument is $t = 1$. Let $a_1$ be the first letter of $w$. Then there exists an integer $i$, $0 \leq i < k$, such that $\operatorname{Pref}_1(h^j(a_1)) = \operatorname{Pref}_1(h^{j+p_{a_1}}(a_1))$ for all $j \geq i$. Since $h$ is nonerasing, we have $\operatorname{Pref}_1(h^j(w)) = \operatorname{Pref}_1(h^j(a_1))$ for all $j \geq 0$. Moreover $p_{a_1} \mid g$. Thus $\operatorname{Pref}_1(h^j(w)) = \operatorname{Pref}_1(h^{j+ng}(w))$ for all $j \geq k$ and all $n \geq 0$. Hence the result holds for $t = 1$.
 
@@ -13226,11 +13431,15 @@ Case 1: $l_{(r+1)k} < r + 1$. Since $h$ is nonerasing, this means that $a_{u,r+1
 
 Case 2: There exists $u$ with $rk < u \leq (r + 1)k$ such that $a_{u,r+1}$ exists, and the parent of $a_{u,r+1}$ is one of $a_{u-1,1}, \ldots, a_{u-1,r}$. Then by induction
 
-$$a_{u-1,1} \cdots a_{u-1,r} = a_{u-1+ng,1} \cdots a_{u-1+ng,r}$$
+$$
+a_{u-1,1} \cdots a_{u-1,r} = a_{u-1+ng,1} \cdots a_{u-1+ng,r}
+$$
 
 for $n \geq 0$, so applying $h^e$ to both sides, and recalling that $h$ is nonerasing, we get
 
-$$\operatorname{Pref}_{r+1}(h^j(w)) = \operatorname{Pref}_{r+1}(h^{j+ng}(w))$$
+$$
+\operatorname{Pref}_{r+1}(h^j(w)) = \operatorname{Pref}_{r+1}(h^{j+ng}(w))
+$$
 
 for $j \geq u$.
 
@@ -13238,9 +13447,11 @@ Case 3: For all $u$ with $rk < u \leq (r + 1)k$ the parent of $a_{u,r+1}$ exists
 
 We are now ready to prove the main result of this section:
 
-**Theorem 10.4.7** *Let $h : \Sigma^* \to \Sigma^*$ be a nonerasing morphism, prolongable on the letter $a$. Let $\mathbf{u} = h^\omega(a)$. Let $k = \operatorname{Card} \Sigma$, $W = \max_{c \in \Sigma} |h(c)|$. Then for all $n > W$, we have*
+**Theorem 10.4.7** *Let $h : \Sigma^* \longrightarrow \Sigma^*$ be a nonerasing morphism, prolongable on the letter $a$. Let $\mathbf{u} = h^\omega(a)$. Let $k = \operatorname{Card} \Sigma$, $W = \max_{c \in \Sigma} |h(c)|$. Then for all $n > W$, we have*
 
-$$p_{\mathbf{u}}(n) < k \frac{W(W - 1)}{2} (kn^2 + 2nG(k)^2 + 2kn(n - 1) + W^k(G(k) + k)).$$
+$$
+p_{\mathbf{u}}(n) < k \frac{W(W - 1)}{2} (kn^2 + 2nG(k)^2 + 2kn(n - 1) + W^k(G(k) + k)).
+$$
 
 *Proof.* Let $n > W$ and let $u$ be a subword of length $n$ of $h^\omega(a)$. Then $u$ is a subword of $h^r(a)$ for some $r \geq 1$.
 
@@ -13248,9 +13459,9 @@ Once more, as in the proof of Lemma 10.4.6, we think of the words $a = h^0(a), h
 
 Figure 10.2: Tree of Substrings, $T$.
 
-[[figure: a stepped tree diagram with levels labeled $h^r(a)$ through $h^{r-j}(a)$ and central substrings $u=u_0,u_1,u_2,\ldots,u_{j-1},u_j$]]
+[[figure: a stepped tree diagram with levels labeled $h^{r-j}(a)$, $h^{r-j+1}(a)$, $\ldots$, $h^{r-2}(a)$, $h^{r-1}(a)$, and $h^r(a)$, containing subwords $u_j$, $u_{j-1}$, $\ldots$, $u_2$, $u_1$, and $u=u_0$]]
 
-We now define a finite sequence of subwords of $h^i(a)$, $i \leq r$, as follows: let $u_0 = u$, and for $i \leq r$, let $u_i$ be the subword of $h^{r-i}(a)$ corresponding to the parents of $u_{i-1}$ in $T(h,a)$. Thus $h(u_i)$ covers $u_{i-1}$, and in fact $u_i$ is the minimal subword of $h^{r-i}(a)$ that does so. We continue this procedure, ascending the tree $T(h,a)$, until we discover an index $j$ such that $|u_j| = 1$. We then get a picture as in Figure 10.2. Since we chose $|u| > W$, we must have $u_1 \geq 2$ and so $j \geq 2$.
+We now define a finite sequence of subwords of $h^i(a)$, $i \leq r$, as follows: let $u_0 = u$, and for $i \leq r$, let $u_i$ be the subword of $h^{r-i}(a)$ corresponding to the parents of $u_{i-1}$ in $T(h, a)$. Thus $h(u_i)$ covers $u_{i-1}$, and in fact $u_i$ is the minimal subword of $h^{r-i}(a)$ that does so. We continue this procedure, ascending the tree $T(h, a)$, until we discover an index $j$ such that $|u_j| = 1$. We then get a picture as in Figure 10.2. Since we chose $|u| > W$, we must have $u_1 \geq 2$ and so $j \geq 2$.
 
 Now let
 
@@ -13272,11 +13483,11 @@ Case 1: $\beta$ contains no growing letter. Then $S = \{h^i(\beta) : i \geq 0\}$
 
 Case 2: $\beta = c\alpha$ where $c$ is a growing letter and $\alpha \in \Sigma^+$. Write $\beta = cb\alpha'$, where $\alpha' \in \Sigma^*$. By construction each $u \in L(n,\beta)$ contains a descendant of $c$ and a descendant of $b$; if not, $\beta$ would not be minimal. Hence any subword of length $n$ of $h^i(\beta)$ in $L(n,\beta)$, for $i \geq 0$, must straddle the boundary between $h^i(c)$ and $h^i(b)$. It follows that $h^i(\beta)$ contains at most $n$ subwords of length $n$ in $L(n,\beta)$.
 
-Now by Lemma 10.4.6 we know that the sequence $(\operatorname{Suff}_{n-1}(h^i(c)))_{i \geq 0}$ is ultimately periodic with preperiod length bounded by $k(n - 1)$ and period length bounded by $G(k)$. Similarly, $(\operatorname{Pref}_{n-1}(h^i(b\alpha')))_{n \geq 0}$ is ultimately periodic with preperiod length bounded by $k(n - 1)$ and period length bounded by $G(k)$. Putting these results together, it follows that the subword of length $2n - 2$ centered at the boundary between $h^i(c)$ and $h^i(b)$ takes on at most $G(k)^2 + k(n - 1)$ different values. Thus in this case Card $L(n, \beta) \leq nG(k)^2 + kn(n - 1)$.
+Now by Lemma 10.4.6 we know that the sequence $(\operatorname{Suff}_{n-1}(h^i(c)))_{i\geq 0}$ is ultimately periodic with preperiod length bounded by $k(n - 1)$ and period length bounded by $G(k)$. Similarly, $(\operatorname{Pref}_{n-1}(h^i(b\alpha')))_{n\geq 0}$ is ultimately periodic with preperiod length bounded by $k(n - 1)$ and period length bounded by $G(k)$. Putting these results together, it follows that the subword of length $2n - 2$ centered at the boundary between $h^i(c)$ and $h^i(b)$ takes on at most $G(k)^2 + k(n - 1)$ different values. Thus in this case Card $L(n, \beta) \leq nG(k)^2 + kn(n - 1)$.
 
 Case 3: $\beta = \alpha c$ where $c$ is a growing letter and $\alpha \in \Sigma^+$. This case can be handled similarly to case 2, and again we get Card $L(n, \beta) \leq nG(k)^2 + kn(n - 1)$.
 
-Case 4: $\beta = \alpha_1 c \alpha_2$, where $c$ is a growing letter and $\alpha_1, \alpha_2 \in \Sigma^+$. Since $\alpha_1, \alpha_2 \neq \epsilon$, and $\beta$ is minimal, it follows that $h^{j-1}(c)$ is a subword of $u$. Thus $n = |u| > |h^{j-1}(c)|$. But $|h^{j-1}(c)| > (j - 1)/k$ by Exercise 33. It follows that $n > (j - 1)/k$, and so $j \leq kn$. Hence all the elements in $L(n, \beta)$ must be derived from $\beta$ by applying $h$ at most $kn$ times. But, by considering the position of $h^i(c)$ within $h^i(\beta)$, we see that there are at most $n$ subwords of length $n$ of $h^i(\beta)$ that have $h^i(c)$ as a subword. Hence Card $L(n, \beta) \leq kn^2$.
+Case 4: $\beta = \alpha_1c\alpha_2$, where $c$ is a growing letter and $\alpha_1, \alpha_2 \in \Sigma^+$. Since $\alpha_1, \alpha_2 \neq \epsilon$, and $\beta$ is minimal, it follows that $h^{j-1}(c)$ is a subword of $u$. Thus $n = |u| > |h^{j-1}(c)|$. But $|h^{j-1}(c)| > (j - 1)/k$ by Exercise 33. It follows that $n > (j - 1)/k$, and so $j \leq kn$. Hence all the elements in $L(n, \beta)$ must be derived from $\beta$ by applying $h$ at most $kn$ times. But, by considering the position of $h^i(c)$ within $h^i(\beta)$, we see that there are at most $n$ subwords of length $n$ of $h^i(\beta)$ that have $h^i(c)$ as a subword. Hence Card $L(n, \beta) \leq kn^2$.
 
 It follows that Card $L(n, \beta) \leq kn^2 + 2nG(k)^2 + 2kn(n - 1) + W^k(G(k) + k)$. Now Card $B \leq k(1 + 2 + \cdots + W - 1) = kW(W - 1)/2$. It follows that for $n > W$ we get $p_{\mathbf{u}}(n) < k \frac{W(W - 1)}{2}(kn^2 + 2nG(k)^2 + 2kn(n - 1) + W^k(G(k) + k))$. $\blacksquare$
 
@@ -13318,7 +13529,9 @@ Now $|u_{j+1}| \leq 3$, and $u$ is a subword of $g^{j+1}(u_{j+1})$, so $|u| \leq
 
 **Example 10.4.13** We continue with Examples 10.4.1 and 10.4.10. Let
 
-$$\mathbf{u} = h^\omega(a) = a \prod_{i \geq 0} b^{2^i} d c^i.$$
+$$
+\mathbf{u} = h^\omega(a) = a \prod_{i \geq 0} b^{2^i} d c^i.
+$$
 
 Then from Example 10.4.10, we know that $p_{\mathbf{u}}(n) = \Omega(n^2)$. By Theorem 10.4.12, $\mathbf{u}$ cannot be primitive morphic (i.e., the image, under a coding, of a word of the form $g^\omega(a)$ where $g$ is a primitive morphism prolongable on $a$), since then its subword complexity would be $O(n)$.
 
@@ -13449,7 +13662,8 @@ $$
 \left|\frac{|w_n|_1}{|w_n|} - \frac{|w_m|_1}{|w_m|}\right| \leq \frac{1}{|w_n|} + \frac{1}{|w_m|} = \frac{1}{n} + \frac{1}{m}.
 $$
 
-This implies that the sequence $|w_n|_1/n$ is a Cauchy sequence, and hence it converges. Denote its limit by $\alpha$. Hence the frequency of 1 in $\mathbf{u}$ exists and is equal to $\alpha$. Clearly the frequency of 0 in $\mathbf{u}$ also exists, and it is equal to $1 - \alpha$.
+This implies that the sequence $|w_n|_1/n$ is a Cauchy sequence, and hence it con-
+verges. Denote its limit by $\alpha$. Hence the frequency of 1 in $\mathbf{u}$ exists and is equal to $\alpha$. Clearly the frequency of 0 in $\mathbf{u}$ also exists, and it is equal to $1 - \alpha$.
 
 To prove (b), we first apply Proposition 10.5.5 to the words $z$ and $w_n$, where $z$ is any subword of $\mathbf{u}$, and $w_n$ is defined as above. This yields the inequality
 
@@ -13487,9 +13701,7 @@ $$
 \left||w|_1|z|-|z|_1|w|\right|=\left|(\alpha|w|+1)|z|-(\alpha|z|-1)|w|\right|=|z|+|w|,
 $$
 
-which contradicts Proposition 10.5.5.
-
-We prove (c): first note that if the word $\mathbf{u}$ is ultimately periodic, then trivially the frequency of 1 in $\mathbf{u}$ is rational. Let us now suppose that the frequency of 1 in $\mathbf{u}$ is rational, say equal to $p/q$. We suppose, from (b), that for each subword $z$ of the word $\mathbf{u}$, we have
+which contradicts Proposition 10.5.5. We prove (c): first note that if the word $\mathbf{u}$ is ultimately periodic, then trivially the frequency of 1 in $\mathbf{u}$ is rational. Let us now suppose that the frequency of 1 in $\mathbf{u}$ is rational, say equal to $p/q$. We suppose, from (b), that for each subword $z$ of the word $\mathbf{u}$, we have
 
 $$
 -1<|z|_1-\frac{p}{q}|z|\leq 1,
@@ -13522,15 +13734,15 @@ $$
 &\text{either}\quad
 \left\{
 \begin{aligned}
-|w_m|_1&<\lfloor\alpha m+\beta\rfloor,\ \text{i.e., } |w_m|_1\leq\lfloor\alpha m+\beta\rfloor-1\text{ and}\\
-|w_n|_1&>\lfloor\alpha n+\beta\rfloor,\ \text{i.e., } |w_n|_1\geq\lfloor\alpha n+\beta\rfloor+1,
+|w_m|_1&<[\alpha m+\beta],\ \text{i.e., } |w_m|_1\leq[\alpha m+\beta]-1\text{ and}\\
+|w_n|_1&>[\alpha n+\beta],\ \text{i.e., } |w_n|_1\geq[\alpha n+\beta]+1,
 \end{aligned}
 \right.\\
 &\text{or}\quad
 \left\{
 \begin{aligned}
-|w_m|_1&>\lfloor\alpha m+\beta\rfloor,\ \text{i.e., } |w_m|_1\geq\lfloor\alpha m+\beta\rfloor+1\text{ and}\\
-|w_n|_1&<\lfloor\alpha n+\beta\rfloor,\ \text{i.e., } |w_n|_1\leq\lfloor\alpha n+\beta\rfloor-1.
+|w_m|_1&>[\alpha m+\beta],\ \text{i.e., } |w_m|_1\geq[\alpha m+\beta]+1\text{ and}\\
+|w_n|_1&<[\alpha n+\beta],\ \text{i.e., } |w_n|_1\leq[\alpha n+\beta]-1.
 \end{aligned}
 \right.
 \end{aligned}
@@ -13586,17 +13798,23 @@ $$
 
 Of course $|y'| = |z'|$. If $a = 1$ and $b = 0$, then $||y'|_1 - |z'|_1| = ||y|_1 - |z|_1| \geq 2$, which would contradict the minimality of $\ell$. Hence $a = 0$ and $b = 1$. Hence
 
-$$y = 0w0y' \quad\text{and}\quad z = 1w1z'.$$
+$$
+y = 0w0y' \quad\text{and}\quad z = 1w1z'.
+$$
 
 Using the minimality of $\ell$ again we see that $y'$ and $z'$ must be empty, i.e.,
 
-$$y = 0w0 \quad\text{and}\quad z = 1w1.$$
+$$
+y = 0w0 \quad\text{and}\quad z = 1w1.
+$$
 
-It remains to prove that $w$ is a palindrome. Let $x$ be the (possibly empty) longest prefix of $w$ such that $x^R$ is a suffix of $w$. If $w$ is not a palindrome, then $|x| \neq |w|$, and there exists a letter $a \in \Sigma_2$ such that $xa$ is a prefix of $w$ and $\bar{a}x^R$ is a suffix of $w$, where, as usual, $\bar{0} = 1$ and $\bar{1} = 0$. Hence $0xa$ is a prefix of $y$, and $\bar{a}x^R1$ is a suffix of $z$.
+It remains to prove that $w$ is a palindrome. Let $x$ be the (possibly empty) longest prefix of $w$ such that $x^R$ is a suffix of $w$. If $w$ is not a palindrome, then $|x| \ne |w|$, and there exists a letter $a \in \Sigma_2$ such that $xa$ is a prefix of $w$ and $\bar{a}x^R$ is a suffix of $w$, where, as usual, $\bar{0} = 1$ and $\bar{1} = 0$. Hence $0xa$ is a prefix of $y$, and $\bar{a}x^R1$ is a suffix of $z$.
 
 If $a = 0$, then $0x0$ and $1x^R1$ are two subwords of $\mathbf{u}$ of length $< \ell$ such that $||0x0|_1 - |1x^R1|_1| = 2$, which contradicts the minimality of $\ell$. Hence $a = 1$, so $0x1$ is a prefix of $y$ and $0x^R1$ is a suffix of $z$. Their common length is $< \ell$; hence there exist two nonempty words $y''$ and $z''$ such that
 
-$$y = 0x1y'' \quad\text{and}\quad z = z''0x^R1.$$
+$$
+y = 0x1y'' \quad\text{and}\quad z = z''0x^R1.
+$$
 
 We clearly have $||y''|_1 - |z''|_1| = ||y|_1 - |z|_1| \geq 2$, contradicting once more the minimality of $\ell$. Hence $w$ is a palindrome, and we are done. ■
 
@@ -13610,9 +13828,10 @@ We now give the main result of this section.
 
 (iii) *the word $\mathbf{u}$ is Sturmian, i.e., $\mathbf{u}$ is equal either to $\mathbf{s}_{\alpha,\theta}$ or to $\mathbf{s}'_{\alpha,\theta}$ for some irrational $\alpha$ in $(0, 1)$ and $\theta$ in $[0, 1)$.*
 
-*Furthermore, the frequency of 1 in the word $\mathbf{u}$ exists, and it is equal to the number $\alpha$ that occurs in (iii).*
+*Furthermore, the frequency of 1 in the word $\mathbf{u}$ exists, and it is equal to the num-
+ber $\alpha$ that occurs in (iii).*
 
-*Proof.* We first prove that (i) $\Longrightarrow$ (ii). Since the complexity of $\mathbf{u}$ satisfies $p_{\mathbf{u}}(n) = n + 1$ for all $n$, the word $\mathbf{u}$ cannot be ultimately periodic from Theorem 10.2.6. We suppose that $\mathbf{u}$ is not balanced, and get a contradiction. If $\mathbf{u}$ is not balanced, we have, using Proposition 10.5.7, that there exists a palindromic subword $w$ of $\mathbf{u}$ such that both $0w0$ and $1w1$ are subwords of $\mathbf{u}$. We see in particular that both words $w0$ and $w1$ are subwords of $\mathbf{u}$. Since $p_{\mathbf{u}}(n) = n + 1$ for all $n$, then for each word $z \neq w$ such that $|z| = |w|$, each occurrence of $z$ in $\mathbf{u}$ must be always followed by the same letter, say $a_z \in \Sigma_2$. For the same reason there exists exactly one subword of $\mathbf{u}$ of length $|w| + 1$ whose occurrences in $\mathbf{u}$ can be followed either by 0 or by 1. Furthermore $w$ must be a suffix of this word. Without loss of generality, suppose this word is $0w$. Hence $0w0$, $0w1$, and $1w1$ are subwords of $\mathbf{u}$, and $1w0$ is not. In other words, each occurrence of $1w$ in $\mathbf{u}$ must be followed by $1$.
+*Proof.* We first prove that (i) $\Longrightarrow$ (ii). Since the complexity of $\mathbf{u}$ satisfies $p_{\mathbf{u}}(n) = n + 1$ for all $n, the word $\mathbf{u}$ cannot be ultimately periodic from Theorem 10.2.6. We suppose that $\mathbf{u}$ is not balanced, and get a contradiction. If $\mathbf{u}$ is not balanced, we have, using Proposition 10.5.7, that there exists a palindromic subword $w$ of $\mathbf{u}$ such that both $0w0$ and $1w1$ are subwords of $\mathbf{u}$. We see in particular that both words $w0$ and $w1$ are subwords of $\mathbf{u}$. Since $p_{\mathbf{u}}(n) = n + 1$ for all $n$, then for each word $z \ne w$ such that $|z| = |w|$, each occurrence of $z$ in $\mathbf{u}$ must be always followed by the same letter, say $a_z \in \Sigma_2$. For the same reason there exists exactly one subword of $\mathbf{u}$ of length $|w| + 1$ whose occurrences in $\mathbf{u}$ can be followed either by 0 or by 1. Furthermore $w$ must be a suffix of this word. Without loss of generality, suppose this word is $0w$. Hence $0w0$, $0w1$, and $1w1$ are subwords of $\mathbf{u}$, and $1w0$ is not. In other words, each occurrence of $1w$ in $\mathbf{u}$ must be followed by $1$.
 
 Let $1w1x$ be a subword of $\mathbf{u}$ such that $|x| = |w|$. We claim that $0w$ is not a subword of $1w1x$. For if it is, let $1w1x = z'0wz''$. The word $z'$ must begin with $1$, say $z' = 1y$. This gives $1w1x = 1y0wz''$, and hence $w1x = y0wz''$. Note that $|y| + |z''| = |x| = |w|$.
 
@@ -13680,7 +13899,7 @@ $$
 \{y\} = \{x + y\} - \{x\} < \frac{1}{2}
 $$
 
-by Exercise 2.3. Suppose, contrary to what we want to prove, that $\{x + 2y\} <$ $\{x + y\}$. Then
+by Exercise 2.3. Suppose, contrary to what we want to prove, that $\{x + 2y\} < $\{x + y\}$. Then
 
 $$
 \{-y\} = \{x + y\} - \{x + 2y\} < \frac{1}{2},
@@ -13798,15 +14017,15 @@ $$
 \frac{|L_h(m)|}{\min(\{-m\alpha\},\{m\alpha\})} \leq a_{k+1}+2 \leq K+2
 $$
 
-if $q_k \leq m < q_{k+1}$. Combining this inequality with (10.12), we have $k-1 \leq K+2$, and so $k \leq K+3$.
+if $q_k \leq m < q_{k+1}$. Combining this inequality with (10.12), we have $k - 1 \leq K + 2$, and so $k \leq K + 3$.
 
-On the other hand, if $m \leq C(\alpha)$, then there are only a finite number of different subwords of length $m$ contained in $\mathbf{s}_{\alpha,0}$, and by Corollary 10.6.6, each of these subwords has finite index. The proof of Mignosi's theorem is now complete. $\blacksquare$
+On the other hand, if $m \leq C(\alpha)$, then there are only a finite number of different subwords of length $m$ contained in $\mathbf{s}_{\alpha,0}$, and by Corollary 10.6.6, each of these subwords has finite index. The proof of Mignosi’s theorem is now complete. $\blacksquare$
 
 ### 10.7 Subword Complexity of Finite Words
 
 Up to now we have been largely concerned with the subword complexity of infinite words. However, it is also of interest to study the subword complexity of finite words. Here, the main questions are the following (let $\mathbf{u}$ be an infinite word):
 
-What is the length of the shortest finite word $w=w(n)$ for which $p_w(i)=p_{\mathbf{u}}(i)$ for $i=0,1,2,\ldots,n$?
+What is the length of the shortest finite word $w=w(n)$ for which $p_w(i)=p_{\mathbf{u}}(i)$ for $i = 0,1,2,\ldots,n$?
 
 How many such words are there?
 
@@ -13870,7 +14089,7 @@ We now examine some transformations which, when applied to recurrent words, prod
 
 **Theorem 10.8.6** *Let $\mathbf{x} \in \Sigma^\omega$ be a recurrent infinite word, and let $h : \Sigma^* \rightarrow \Sigma^*$ be a morphism that is nontrivial on the alphabet of $\mathbf{x}$, i.e., there exists at least one letter $a$ occurring in $\mathbf{x}$ for which $h(a) \neq \epsilon$. Then $h(\mathbf{x})$ is a recurrent infinite word.*
 
-*Proof.* Since $\mathbf{x}$ is recurrent, every letter occurring in $\mathbf{x}$ occurs infinitely often. Since $h$ is nontrivial on the alphabet of $\mathbf{x}$, $h(\mathbf{x})$ is infinite. Now let $w$ be a finite subword of $h(\mathbf{x})$. Then there exists a finite subword $y = \mathbf{x}[m..n]$ that covers $w$, i.e., $w$ is a subword of $h(y)$. Since $\mathbf{x}$ is recurrent, $y$ occurs infinitely often in $\mathbf{x}$, and hence $w$ occurs infinitely often in $h(\mathbf{x})$. ■
+*Proof.* Since $\mathbf{x}$ is recurrent, every letter occurring in $\mathbf{x}$ occurs infinitely often. Since $h$ is nontrivial on the alphabet of $\mathbf{x}$, $h(\mathbf{x})$ is infinite. Now let $w$ be a finite subword of $h(\mathbf{x})$. Then there exists a finite subword $\mathbf{y} = \mathbf{x}[m..n]$ that covers $w$, i.e., $w$ is a subword of $h(\mathbf{y})$. Since $\mathbf{x}$ is recurrent, $\mathbf{y}$ occurs infinitely often in $\mathbf{x}$, and hence $w$ occurs infinitely often in $h(\mathbf{x})$. ■
 
 We now consider the case of $k$-block compression. Recall that the $k$-block compression of a sequence is formed by grouping the terms into blocks of size $k$, and recoding this new sequence with a symbol for each distinct block.
 
@@ -13932,7 +14151,7 @@ As we have seen in the previous section, recurrent words have several pleasant p
 
 We say an infinite word $\mathbf{x}$ is *uniformly recurrent* if, corresponding to every finite subword $w$ of $\mathbf{x}$, there exists an integer $k$ such that every subword of length $k$ of $\mathbf{x}$ contains $w$. Clearly a uniformly recurrent word is recurrent. We define $R_{\mathbf{x}}(w)$, the recurrence function, to be the smallest such $k$, or $\infty$, if no such $k$ exists. If $\mathbf{x}$ is clear from the context, we may omit the subscript on $R$. We also define $R_{\mathbf{x}}(n) = \max_{w\in\text{Sub}_{\mathbf{x}}(n)} R_{\mathbf{x}}(w)$. Thus $R_{\mathbf{x}}(n)$ is the least integer $m$ such that every block of $m$ consecutive symbols in $\mathbf{x}$ contains at least one occurrence of every length-$n$ subword that appears anywhere in $\mathbf{x}$.
 
-**Example 10.9.1** We saw in Example 10.8.3 that every purely periodic infinite word is recurrent. Suppose $\mathbf{x}$ is purely periodic of period length $k$. Let $w$ be a subword of $\mathbf{x}$ of length $n$. By the periodicity of $\mathbf{x}$, for any $a \geq 0$ there exists an occurrence of $w$ beginning at one of the positions $a, a + 1, \ldots, a + k - 1$ of $\mathbf{x}$. Thus $w$ is a subword of $\mathbf{x}[a..a + n + k - 2]$, and so
+**Example 10.9.1** We saw in Example 10.8.3 that every purely periodic infinite word is recurrent. Suppose $\mathbf{x}$ is purely periodic of period length $k$. Let $w$ be a subword of $\mathbf{x}$ of length $n$. By the periodicity of $\mathbf{x}$, for any $a \geq 0$ there exists an occurrence of $w$ beginning at one of the positions $a, a + 1, \ldots a + k - 1$ of $\mathbf{x}$. Thus $w$ is a subword of $\mathbf{x}[a..a + n + k - 2]$, and so
 
 $$
 R_{\mathbf{x}}(n) \leq n + k - 1. \tag{10.13}
@@ -13952,7 +14171,7 @@ The following theorem gives some of the basic properties of the recurrence funct
 
 *Proof.* (a): Let $t = R_{\mathbf{x}}(n)$. Then from the definition of $R_{\mathbf{x}}(n)$ there exists an integer $j \geq 0$ such that $\mathbf{x}[j..j + t - 1]$ contains all of the length-$n$ subwords of $\mathbf{x}$, but $\mathbf{x}[j..j + t - 2]$ fails to contain at least one length-$n$ subword. In fact, it fails to contain $w := \mathbf{x}[j + t - n..j + t - 1]$. Let $a = \mathbf{x}[j + t]$. Then $wa$ does not appear in $\mathbf{x}[j..j + t - 1]$, for if it did, $w$ would be a subword of $\mathbf{x}[j..j + t - 2]$, a contradiction. It follows that $R_{\mathbf{x}}(n) \geq t + 1$.
 
-(b): A subword of any length $\ell \geq n$ contains at most $\ell - n + 1$ distinct subwords of length $n$. But $\mathbf{x}$ contains $p_{\mathbf{x}}(n)$ subwords of length $n. Therefore $p_{\mathbf{x}}(n) \leq R_{\mathbf{x}}(n) - n + 1$, which gives the desired inequality.
+(b): A subword of any length $\ell \geq n$ contains at most $\ell - n + 1$ distinct subwords of length $n$. But $\mathbf{x}$ contains $p_{\mathbf{x}}(n)$ subwords of length $n$. Therefore $p_{\mathbf{x}}(n) \leq R_{\mathbf{x}}(n) - n + 1$, which gives the desired inequality.
 
 (c): Suppose $\mathbf{x}$ is not periodic. Since it is recurrent, it cannot be ultimately periodic, by Exercise 37. Thus by Theorem 10.2.6 we have $p_{\mathbf{x}}(n) \geq n + 1$ for all $n$. Hence by part (b) we have $R_{\mathbf{x}}(n) \geq 2n$ for all $n$. On the other hand, if $\mathbf{x}$ is periodic with period length $p$, then as we remarked in Example 10.9.1, $R_{\mathbf{x}}(n) \leq n + p - 1$. Hence for $n = p$ we have $R_{\mathbf{x}}(n) \leq 2n - 1 < 2n$. $\blacksquare$
 
@@ -13967,9 +14186,7 @@ R_{\mathbf{t}}(n) =
 \end{cases}
 $$
 
-First, we observe that the subwords of $\mathbf{t}$ of length $\geq 4$ can be classified into two disjoint sets: those that occur only at an even-indexed position in $\mathbf{t}$, and those that occur only at an odd-indexed position in $\mathbf{t}$. (We call the former “even” and the latter
-
-“odd”. To see this, note that the even subwords of length 4 are $\{0110, 1010, 1001, 0101\}$ and the odd subwords of length 4 are $\{1101, 0100, 0011, 1100, 0010, 1011\}$. Then no even subword can be odd, or vice versa, since if one were, we would either have 11 or 00 as the image of a letter under $\mu$ (the Thue–Morse morphism), or have 000 or 111 as a subword of $\mathbf{t}$, contradicting Theorem 1.6.1. For words of length $>4$, simply consider a prefix of length 4.
+First, we observe that the subwords of $\mathbf{t}$ of length $\geq 4$ can be classified into two disjoint sets: those that occur only at an even-indexed position in $\mathbf{t}$, and those that occur only at an odd-indexed position in $\mathbf{t}$. (We call the former “even” and the latter “odd”. To see this, note that the even subwords of length 4 are $\{0110, 1010, 1001, 0101\}$ and the odd subwords of length 4 are $\{1101, 0100, 0011, 1100, 0010, 1011\}$. Then no even subword can be odd, or vice versa, since if one were, we would either have 11 or 00 as the image of a letter under $\mu$ (the Thue–Morse morphism), or have 000 or 111 as a subword of $\mathbf{t}$, contradicting Theorem 1.6.1. For words of length $>4$, simply consider a prefix of length 4.
 
 We start by showing that $R(2n) \leq 2R(n + 1) - 1$ for $n \geq 2$. It suffices to show that every subword $x$ of length $2n$ of $\mathbf{t}$ appears in every subword $B$ of $\mathbf{t}$ of length $2R(n + 1) - 1$. There are two cases to consider: $x$ is even and $x$ is odd.
 
@@ -13991,11 +14208,9 @@ If $x$ is even, then we write $x = \mu(y)c$ and repeat the previous argument.
 
 Case 2: $B$ is odd. If $x$ is odd, then $x = \bar{c}\mu(y)$ for some subword $cy$ of $\mathbf{t}$ of length $n + 1$. As before $B = \bar{a}\mu(w)b$ for some subword $awb$ of $\mathbf{t}$ of length $R(n + 1) + 1$. Then $aw$ contains every subword of $\mathbf{t}$ of length $n + 1$; hence it contains $cy$. Then $\mu(cy)$ is a subword of $\mu(aw)$; since both are even, it follows that $x = \bar{c}\mu(y)$ is a subword of $\bar{a}\mu(w)$, hence a subword of $B$.
 
-If $x$ is even, then we write $x = \mu(y)c$ and repeat the previous argument.
-
 If $x$ is even, then we write $x = \mu(y)c$ and repeat the previous argument. We have now shown that every subword of length $2n+1$ of $\mathbf{t}$ appears in every subword of length $2R(n+1)$ of $\mathbf{t}$, and so the inequality $R(2n+1) \leq 2R(n+1)$ follows.
 
-Next, we argue that $R(2n) \geq 2R(n+1)-1$ for $n \geq 2$. Call a subword $u$ of $\mathbf{t}$ an $n$-minimax block if $u$ contains all subwords of length $n$ of $\mathbf{t}$, but no proper subword of $u$ does. It follows that $|u| = R(n)$. Now let $g$ be an $(n+1)$-minimax block of length $R(n+1)$, and write $g = g'axb$, where $|x| = n-1$ and $a,b \in \{0,1\}$. Then $axb$ is not a subword of $g'ax$, for otherwise $g$ would not be minimax. We claim the subword $\mu(g'ax)$ omits the subword $v := \bar{a}\mu(x)b$. Now $v$ is clearly odd, and since $|v| \geq 4$, it cannot also be even. If $v$ appears in $\mu(g'ax)$, then since $\mu(g'ax)$ is even, it must be that $\mu(g'ax)$ contains $av\bar{b} = a\bar{a}\mu(x)b\bar{b} = \mu(axb)$. Hence $g'ax$ contains $axb$, a contradiction. It follows that $R(2n) > 2(R(n+1)-1)$, and so $R(2n) \geq 2R(n+1)-1$. Now $R(2n+1) > R(2n)$ by Theorem 10.9.2(a), and so $R(2n+1) \geq R(2n)+1 \geq 2R(n+1)$.
+Next, we argue that $R(2n) \geq 2R(n+1)-1$ for $n \geq 2$. Call a subword $u$ of $\mathbf{t}$ an $n$-minimax block if $u$ contains all subwords of length $n$ of $\mathbf{t}$, but no proper subword of $u$ does. It follows that $|u| = R(n)$. Now let $g$ be an $(n+1)$-minimax block of length $R(n+1)$, and write $g = g'axb$, where $|x| = n-1$ and $a, b \in \{0, 1\}$. Then $axb$ is not a subword of $g'ax$, for otherwise $g$ would not be minimax. We claim the subword $\mu(g'ax)$ omits the subword $v := \bar{a}\mu(x)b$. Now $v$ is clearly odd, and since $|v| \geq 4$, it cannot also be even. If $v$ appears in $\mu(g'ax)$, then since $\mu(g'ax)$ is even, it must be that $\mu(g'ax)$ contains $a v \bar{b} = a\bar{a}\mu(x)b\bar{b} = \mu(axb)$. Hence $g'ax$ contains $axb$, a contradiction. It follows that $R(2n) > 2(R(n+1)-1)$, and so $R(2n) \geq 2R(n+1)-1$. Now $R(2n+1) > R(2n)$ by Theorem 10.9.2(a), and so $R(2n+1) \geq R(2n)+1 \geq 2R(n+1)$.
 
 We have now shown
 
@@ -14102,7 +14317,7 @@ Note that for $k \geq 1$, the above result implies that $R'_{\mathbf{t}}(2^k + 1
 
 4. Suppose that $|\Sigma| \geq 2$. Give an explicit example of an infinite word $\mathbf{w} \in \Sigma^\omega$ such that $p_{\mathbf{w}}(n) = |\Sigma|^n$ for all $n \geq 0$.
 
-5. Suppose that $w_n := \lfloor (n+1)\alpha + \beta \rfloor - \lfloor n\alpha + \beta \rfloor$. Show that $w_n = 0 \Leftrightarrow \{n\alpha + \beta\} \in [0,1-\alpha)$.
+5. Suppose that $w_n := \lfloor (n + 1)\alpha + \beta \rfloor - \lfloor n\alpha + \beta \rfloor$. Show that $w_n = 0 \Leftrightarrow \{n\alpha + \beta\} \in [0, 1-\alpha)$.
 
 6. Show how, for all real numbers $0 \leq \alpha \leq 1$, to construct a sequence over $\{0,1\}$ with entropy $\alpha$.
 
@@ -14110,7 +14325,7 @@ Note that for $k \geq 1$, the above result implies that $R'_{\mathbf{t}}(2^k + 1
 
 8. Prove Theorem 10.8.5.
 
-9. A three-dimensional analogue to Sturmian words is the following. Let $\alpha_1,\alpha_2,\alpha_3$ be totally irrational (rationally independent). Consider the sequence on three letters $\{0,1,2\}$ defined by the path of the ray with parameterization $x = \alpha_1t$, $y = \alpha_2t$, $z = \alpha_3t$ for $t \geq 0$ through the integer lattice in $\mathbb{R}^3$. Show that these words have subword complexity $n^2+n+1$.
+9. A three-dimensional analogue to Sturmian words is the following. Let $\alpha_1, \alpha_2, \alpha_3$ be totally irrational (rationally independent). Consider the sequence on three letters $\{0,1,2\}$ defined by the path of the ray with parameterization $x = \alpha_1t$, $y = \alpha_2t$, $z = \alpha_3t$ for $t \geq 0$ through the integer lattice in $\mathbb{R}^3$. Show that these words have subword complexity $n^2+n+1$.
 
 10. Let $\mathbf{t}$ be the Thue–Morse infinite word. Show that for $n \geq 2$
 
@@ -14131,8 +14346,8 @@ p_{\mathbf{t}_k}(n+1) =
 \begin{cases}
 k & \text{if } n = 0,\\
 k^2 & \text{if } n = 1,\\
-k(kn-2^{a-1}) & \text{if } n = 2^a+b,\text{ where } a \geq 1,\ 0 \leq b < 2^{a-1},\\
-k(kn-2^{a-1}-b) & \text{if } n = 2^a+2^{a-1}+b,\text{ where } a \geq 1,\ 0 \leq b < 2^{a-1}.
+k(kn - 2^{a-1}) & \text{if } n = 2^a+b,\text{ where } a \geq 1,\ 0 \leq b < 2^{a-1},\\
+k(kn - 2^{a-1} - b) & \text{if } n = 2^a+2^{a-1}+b,\text{ where } a \geq 1,\ 0 \leq b < 2^{a-1}.
 \end{cases}
 $$
 
@@ -14166,11 +14381,11 @@ $$
 
 Define $P(a\mid y)$ (where $y\in\Sigma^*,a\in\Sigma$) to be the frequency of the subword $y$ of $\mathbf{w}$ occurring somewhere in $\mathbf{w}$ immediately followed by the letter $a$. Determine for $\mathbf{w}$:
 
-(a) $P(0)$, $P(1)$, $P(00)$, $P(11)$, $P(01)$, $P(10)$;
+(a) $P(0), P(1), P(00), P(11), P(01), P(10)$;
 
-(b) $P(1\mid1)$, $P(1\mid0)$, $P(0\mid1)$, $P(0\mid0)$;
+(b) $P(1\mid1), P(1\mid0), P(0\mid1), P(0\mid0)$;
 
-(c) $P(1\mid11)$, $P(0\mid11)$.
+(c) $P(1\mid11), P(0\mid11)$.
 
 19. Do the previous exercise, but for the Thue–Morse sequence $\mathbf{t}$.
 
@@ -14256,7 +14471,7 @@ $$
 
 Show that $\max_{0\leq h\leq m}|L_h(m)|<\frac{1}{2}$ if $m>C(\alpha)$.
 
-29. For a word $w\in\{0,1\}^*$, define $T_0(w)=ww$ and $T_1(w)=w\bar{w}$, where $\bar{w}$ is the coding that sends $0\to 1$, $1\to 0$. Extend the domain of $T$ as follows: $T_\epsilon(w)=w$, and if $x=ya$, with $a\in\{0,1\}$, define $T_x(w)=T_a(T_y(w))$. For an
+29. For a word $w\in\{0,1\}^*$, define $T_0(w)=ww$ and $T_1(w)=w\bar{w}$, where $\bar{w}$ is the coding that sends $0\to1$, $1\to0$. Extend the domain of $T$ as follows: $T_\epsilon(w)=w$, and if $x=ya$, with $a\in\{0,1\}$, define $T_x(w)=T_a(T_y(w))$. For an
 
 infinite word $\mathbf{z}$, define $T_{\mathbf{z}}(w) = \lim T_x(w)$, where $x$ runs through the prefixes of $\mathbf{z}$.
 
@@ -14310,7 +14525,7 @@ $$
 
 Here $\{\theta\}$ means, as usual, the fractional part of $x$. Show that $p_{\mathbf{x}}(n)=2n$ for all $n\geq 1$.
 
-42. Consider the following generalization of the Toeplitz construction mentioned in Example 5.1.6. Let $\Sigma$ be a finite alphabet, and let $\diamond$ be a new symbol not in $\Sigma$. For infinite words $\mathbf{u}\in(\Sigma\cup\{\diamond\})^\omega$ and $x\in\Sigma(\Sigma\cup\{\diamond\})^*$, define $F_x(\mathbf{u})$ to be the word that results from replacing the occurrences of $\diamond$ in $\mathbf{u}$ successively with the elements of $x^\omega$. Define $T_0(x)=\diamond^\omega$, and for $i\geq 1$ define $T_{i+1}(x)=F_x(T_i(x))$. Clearly $T(x)=\lim_{i\to\infty}T_i(x)$ exists. It is called the *Toeplitz word* generated by $x$. Show that Toeplitz words are uniformly recurrent.
+42. Consider the following generalization of the Toeplitz construction mentioned in Example 5.1.6. Let $\Sigma$ be a finite alphabet, and let $\diamond$ be a new symbol not in $\Sigma$. For infinite words $\mathbf{u}\in(\Sigma\cup\{\diamond\})^\omega$ and $x\in\Sigma(\Sigma\cup\{\diamond\})^*$, define $F_x(\mathbf{u})$ to be the word that results from replacing the occurrences of $\diamond$ in $\mathbf{u}$ successively with the elements of $x^\omega$. Define $T_0(x)=\diamond^\omega$, and for $i\geq 1$ define $T_{i+1}(x)=F_x(T_i(x))$. Clearly $T(x)=\lim_{i\to\infty}T_i(x)$ exists. It is called the *Toeplitz word generated by x*. Show that Toeplitz words are uniformly recurrent.
 
 43. Let $\mathbf{t}$ be the Thue–Morse sequence and $\mu$ the Thue–Morse morphism. Let $k\geq 1$ be an integer, and let $a=k\bmod 2$. Show that the subword $w$ of length $2^k+2$ that maximizes $R'_{\mu}(w)$ is $a\mu^k(0)1$.
 
@@ -14342,7 +14557,7 @@ the largest total number of subwords of a binary string of length $n$.
 
 48. Let $\mathbf{w}$ be a uniformly recurrent infinite word. Show that if $\operatorname{Sub}(\mathbf{w})$ is a context-free language, then $\mathbf{w}$ is periodic.
 
-49. Let $\mathbf{p}=0110101000101\cdots$ be the characteristic sequence of the prime numbers. Estimate $p_{\mathbf{p}}(n)$ and show that $\mathbf{p}$ has entropy $0$.
+49. Let $\mathbf{p}=0110101000101\cdots$ be the characteristic sequence of the prime numbers. Estimate $p_{\mathbf{p}}(n)$ and show that $\mathbf{p}$ has entropy 0.
 
 50. We say an infinite word $\mathbf{x}$ is *mirror-invariant* if whenever $w$ is a subword of $\mathbf{x}$, then so is $w^R$.
 
@@ -14350,33 +14565,50 @@ the largest total number of subwords of a binary string of length $n$.
 
 (b) Show that the converse is not true.
 
-51. The *arithmetic complexity* $a_w(n)$ of an infinite word $w=a_0a_1a_2\cdots$ is the cardinality of the set $\{a_r a_{r+k} a_{r+2k}\cdots a_{r+(n-1)k}: r\geq 0, k\geq 1\}$. In other words, the function $a_w(n)$ counts the number of distinct length-$n$ words obtained by choosing from $w$ the symbols at positions given by an arithmetic progression.
+51. The *arithmetic complexity* $a_{\mathbf{w}}(n)$ of an infinite word $\mathbf{w}=a_0a_1a_2\cdots$ is the cardinality of the set $\{a_r a_{r+k}a_{r+2k}\cdots a_{r+(n-1)k}: r\geq 0, k\geq 1\}$. In other words, the function $a_{\mathbf{w}}(n)$ counts the number of distinct length-$n$ words obtained by choosing from $\mathbf{w}$ the symbols at positions given by an arithmetic progression.
 
-(a) Show that if $t=0110\cdots$ is the infinite Thue–Morse sequence, then $a_t(n)=2^n$ for $n\geq 0$.
+(a) Show that if $\mathbf{t}=0110\cdots$ is the infinite Thue–Morse sequence, then $a_{\mathbf{t}}(n)=2^n$
+for $n\geq 0$.
 
-(b) Show that if $f$ is the paperfolding sequence, then $a_f(n)=8n+4$ for $n\geq 14$.
+(b) Show that if $\mathbf{f}$ is the paperfolding sequence, then $a_{\mathbf{f}}(n)=8n+4$ for $n\geq 14$.
 
-52. Let $u$ be a word having exactly $m$ subwords of length $n$. Suppose each of these $m$ subwords has the property that any of its occurrences in $u$ is always followed by the same letter. Further suppose that these $m$ words are subwords of a subword $x$ of $u$ of length $m+n$. Prove that $u$ is ultimately periodic.
+52. Let $\mathbf{u}$ be a word having exactly $m$ subwords of length $n$. Suppose each of
+these $m$ subwords has the property that any of its occurrences in $\mathbf{u}$ is always
+followed by the same letter. Further suppose that these $m$ words are subwords
+of a subword $x$ of $\mathbf{u}$ of length $m+n$. Prove that $\mathbf{u}$ is ultimately periodic.
 
-53. Suppose $x$ is purely periodic of period $k$. Show that $R_x(n)=n+k-1$ for $n\geq k$.
+53. Suppose $\mathbf{x}$ is purely periodic of period $k$. Show that $R_{\mathbf{x}}(n)=n+k-1$ for
+$n\geq k$.
 
 ### 10.12 Open Problems
 
 1. Determine the subword complexity of **Kol**, the Kolakoski word.
 2. Is it true that **Kol** contains exactly two palindromic subwords of each length?
-3. Is there a $k$-context-free sequence with bounded gaps that is not $k$-automatic? (For the definition of $k$-context-free, see Open Problem 6.3.)
+3. Is there a $k$-context-free sequence with bounded gaps that is not $k$-automatic?
+   (For the definition of $k$-context-free, see Open Problem 6.3.)
 4. Improve the upper bound in Theorem 10.4.7.
-5. Give necessary and sufficient conditions for a morphism $h$, prolongable on $a$, to be such that $h^\omega(a)$ is uniformly recurrent.
-6. Compute good upper and lower bounds for the subword complexity of the characteristic word of the squarefree numbers $111011100110\cdots$.
-7. Consider the infinite word $u=(t_{n^2})_{n\geq 0}$, where $t=t_0t_1t_2\cdots$ is the Thue–Morse sequence. Is it true that $p_u(n)=2^n$?
+5. Give necessary and sufficient conditions for a morphism $h$, prolongable on $a$, to
+   be such that $h^\omega(a)$ is uniformly recurrent.
+6. Compute good upper and lower bounds for the subword complexity of the char-
+   acteristic word of the squarefree numbers 111011100110$\cdots$.
+7. Consider the infinite word $\mathbf{u}=(t_{n^2})_{n\geq 0}$, where $\mathbf{t}=t_0t_1t_2\cdots$ is the Thue–Morse
+   sequence. Is it true that $p_{\mathbf{u}}(n)=2^n$?
 
 ### 10.13 Notes on Chapter 10
 
-10.1 In this chapter we have focused on the subword complexity of infinite words. However, it is also possible to study the subword complexity of *languages*; Rozenberg [1981] is a brief survey of this area. For other papers in this vein, see de Luca and Varricchio [1989b] and Baron and Urbanek [1989].
+10.1 In this chapter we have focused on the subword complexity of infinite
+words. However, it is also possible to study the subword complexity of
+*languages*; Rozenberg [1981] is a brief survey of this area. For other papers
+in this vein, see de Luca and Varricchio [1989b] and Baron and Urbanek
+[1989].
 
-Subword complexity for infinite words over a finite alphabet was apparently first studied by Morse and Hedlund [1938, p. 825 et seq.].
+Subword complexity for infinite words over a finite alphabet was appar-
+ently first studied by Morse and Hedlund [1938, p. 825 et seq.].
 
-Although subword complexity has been actively studied, the terminology and notation have not been standardized. For example, Morse and Hedlund [1938] used the terms “symbolic trajectory” and “ray” for what we call an infinite word, and “permutation number” for what we call subword complexity.
+Although subword complexity has been actively studied, the terminology
+and notation have not been standardized. For example, Morse and Hedlund
+[1938] used the terms “symbolic trajectory” and “ray” for what we call an in-
+finite word, and “permutation number” for what we call subword complexity.
 
 Many papers in the literature refer to subword complexity simply as “complexity”.
 
@@ -14580,7 +14812,7 @@ $$
 E_{tj} = \{y \in \mathbb{Z} : yk^j + t \in X\}
 $$
 
-is $l$-automatic for all $t$, $j \geq 0$. Now, choosing $u \in \{0,1,\ldots,k-1\}^*$ such that $|u|=j$ and $[u]_k=t$, we have
+is $l$-automatic for all $t, j \geq 0$. Now, choosing $u \in \{0,1,\ldots,k-1\}^*$ such that $|u|=j$ and $[u]_k=t$, we have
 
 $$
 (E_{tj})_k=(X)_k/u
@@ -14596,7 +14828,7 @@ $$
 w \sim x \pmod{\theta'} \quad \text{if and only if} \quad \delta(q_0,w)=\delta(q_0,x),
 $$
 
-and $\theta'$ is right-invariant. Hence there is an equivalence relation $\theta$ that is a refinement of $\rho_k$ and which is $l$-stable, i.e., which satisfies
+and $\theta'$ is right-invariant. Hence there is an equivalence relation $\theta$ that is a *refinement* of $\rho_k$ and which is $l$-*stable*, i.e., which satisfies
 
 $$
 x \sim y \pmod{\theta} \quad \Rightarrow \quad xl^j+t \sim yl^j+t \pmod{\theta}
@@ -14632,15 +14864,19 @@ Figure 11.1: Illustration of the Lemma.
 
 We now claim that for any recurrent subword $w$ (of length $m$) of $\mathbf{v}$, there exists an integer $y$ such that
 
-$$v_{yL}v_{yL+1}\cdots v_{(y+1)L-1}=\mathbf{v}[yL..(y+1)L-1]=swt$$
+$$
+v_{yL}v_{yL+1}\cdots v_{(y+1)L-1}=\mathbf{v}[yL..(y+1)L-1]=swt
+$$
 
 and $|s|\leq\epsilon K$.
 
 To see this, observe that $w$ is a recurrent subword of length at most $K$, and so appears infinitely often at the same position in subwords of the form $\mathbf{v}[xK..(x+2)K-1]$, $x\geq0$. Since $\rho_k$ is $k$-stable, $\mathbf{v}[xK..(x+2)K-1]$ is completely determined by $\mathbf{v}[x..x+1]$. By definition of $d$, every recurrent subword of length 2 of $\mathbf{v}$ has a second occurrence at distance at most $d$, so there exists a strictly increasing sequence of integers $(x_n)_{n\geq1}$ such that $x_{n+1}-x_n\leq d$ and
 
-$$\mathbf{v}[x_nK..(x_n+2)K-1]=w'ww''.$$
+$$
+\mathbf{v}[x_nK..(x_n+2)K-1]=w'ww''.
+$$
 
-Let $h=|w'|$. Now apply Lemma 11.1.5 with $a=K\epsilon/d$ and $X=\{x_1,x_2,\dots\}$. The lemma says there exist $x_n,y_n$ such that $y_nL\leq x_nK+h\leq y_nL+K\epsilon$. Thus we have a situation as in Figure 11.1. (Note that $x_nK+h\leq y_nL+K\epsilon$, so
+Let $h=|w'|$. Now apply Lemma 11.1.5 with $a=K\epsilon/d$ and $X=\{x_1,x_2,\ldots\}$. The lemma says there exist $x_n,y_n$ such that $y_nL\leq x_nK+h\leq y_nL+K\epsilon$. Thus we have a situation as in Figure 11.1. (Note that $x_nK+h\leq y_nL+K\epsilon$, so
 
 $$
 \begin{aligned}
@@ -14767,7 +15003,7 @@ Then we have
 
 $$
 \begin{aligned}
-T_p(X) &= \sum_{0\leq a<p}\sum_{n\geq 0} t_p(pn+a)X^{pn+a}
+T_p(X) &= \sum_{0\leq a<p}\sum_{n\geq 0}t_p(pn+a)X^{pn+a}
 = \sum_{0\leq a<p}\sum_{n\geq 0}(t_p(n)+a)X^{pn+a} \\
 &= \left(\sum_{0\leq a<p}X^aT_p(X)^p\right)
 + \left(\sum_{0\leq a<p}aX^a\left(\sum_{n\geq 0}X^n\right)^p\right) \\
@@ -14804,7 +15040,7 @@ Adding together the two relations for $S$ and $T$, we get $S(X)+T(X)=X/(1+X)^2$.
 **Example 12.1.5** Here is an example over $GF(3)$. Let $(c_i)_{i\geq 0}$ be the Cantor sequence, i.e., $c_i=1$ if the base-3 expansion of $i$ contains only 0’s and 2’s, and 0 otherwise. Define the Cantor formal power series $C(X)=\sum_{i\geq 0}c_iX^i$. Then we have
 
 $$
-C(X) = \sum_{i \geq 0} c_i X^{3i} + \sum_{i \geq 0} c_i X^{3i+2} = C(X^3) + X^2 C(X^3),
+C(X) = \sum_{i\geq 0} c_i X^{3i} + \sum_{i\geq 0} c_i X^{3i+2} = C(X^3) + X^2 C(X^3),
 $$
 
 and so we get $(1 + X^2)C(X)^3 - C(X) = 0$. Since $C(X) \ne 0$, this gives $(1 + X^2)C(X)^2 - 1 = 0$, and so $C(X) = \sqrt{1/(1 + X^2)}$.
@@ -14885,15 +15121,13 @@ $$
 
 *Furthermore we can suppose that $B_0\neq 0$.*
 
-*Proof.* The first part of this lemma is known as Ore's theorem. If $A$ is algebraic, the series $A$, $A^q$, $A^{q^2}$, $\ldots$ cannot be all linearly independent. Hence there exists a nontrivial linear relation
+*Proof.* The first part of this lemma is known as Ore’s theorem. If $A$ is algebraic, the series $A$, $A^q$, $A^{q^2}$, $\ldots$ cannot be all linearly independent. Hence there exists a nontrivial linear relation
 
 $$
 B_0A+B_1A^q+B_2A^{q^2}+\cdots+B_tA^{q^t}=0.
 $$
 
-On the other hand, if such a nontrivial relation holds, the series $A$ is clearly algebraic.
-
-Now let us prove that we can find such a relation with $B_0\neq 0$. Assume that
+On the other hand, if such a nontrivial relation holds, the series $A$ is clearly algebraic. Now let us prove that we can find such a relation with $B_0\neq 0$. Assume that
 
 $$
 B_0A+B_1A^q+B_2A^{q^2}+\cdots+B_tA^{q^t}=0
@@ -14905,27 +15139,27 @@ $$
 B_j=\sum_{0\leq r<q}X^r\left(\Lambda_r(B_j)\right)^q
 $$
 
-by (12.2), it follows that there exists an $r$ with $\Lambda_r(B_j) \ne 0$. Now, since $\sum_{j \le i \le t} B_i A(X)^{q^i} = 0$, we have
+by (12.2), it follows that there exists an $r$ with $\Lambda_r(B_j) \ne 0$. Now, since $\sum_{j \leq i \leq t} B_i A(X)^{q^i} = 0$, we have
 
 $$
-\sum_{j \le i \le t} \Lambda_r(B_i A^{q^i}) = 0,
+\sum_{j \leq i \leq t} \Lambda_r(B_i A^{q^i}) = 0,
 $$
 
 and, using (12.3), we see that, if $j \ne 0$,
 
 $$
-\sum_{j \le i \le t} \Lambda_r(B_i) A^{q^{i-1}} = 0,
+\sum_{j \leq i \leq t} \Lambda_r(B_i) A^{q^{i-1}} = 0,
 $$
 
 which gives a new relation with the coefficient of $A^{q^{j-1}} \ne 0$, a contradiction. Hence $j = 0$. We thus have the relation
 
 $$
-\sum_{0 \le i \le t} B_i A^{q^i} = 0,
+\sum_{0 \leq i \leq t} B_i A^{q^i} = 0,
 $$
 
 with $B_0 \ne 0$. ■
 
-**Lemma 12.2.4** *Suppose* $\mathbf{a} = (a_i)_{i \geq 0}$ *is a sequence over* $GF(q)$. *Then* $\mathbf{a}$ *is* $q$-*automatic if and only if there exists a finite collection of formal power series* $\mathcal{F}$ *such that (a)* $A \in \mathcal{F}$*, where* $A(X) := \sum_{i \geq 0} a_i X^i$*, and (b) for all* $g \in \mathcal{F}$*,* $0 \leq r < q$*, we have* $\Lambda_r(g) \in \mathcal{F}$*.*
+**Lemma 12.2.4** *Suppose* $\mathbf{a} = (a_i)_{i \geq 0}$ *is a sequence over* $GF(q)$. *Then* $\mathbf{a}$ *is* $q$-*automatic if and only if there exists a finite collection of formal power series* $\mathcal{F}$ *such that (a)* $A \in \mathcal{F}$*, where* $A(X) := \sum_{i \geq 0} a_i X^i$*; and (b) for all* $g \in \mathcal{F}$*,* $0 \leq r < q$*, we have* $\Lambda_r(g) \in \mathcal{F}$*.*
 
 *Proof.* Let $K_q(\mathbf{a}) = \{\mathbf{a}^{(1)}, \mathbf{a}^{(2)}, \ldots, \mathbf{a}^{(r)}\}$ be the $q$-kernel of the sequence $\mathbf{a}$, with $\mathbf{a} = \mathbf{a}^{(1)}$. Write $\mathbf{a}^{(i)} = (a_n^{(i)})_{n \geq 0}$.
 
@@ -14945,46 +15179,66 @@ We are now ready for one of the most important theorems of this book.
 
 Since $(a_i)_{i \geq 0}$ is $p$-automatic, we know from Theorem 6.6.4 that it is $q$-automatic, where $q = p^n$. By Theorem 6.6.2 we know that the $q$-kernel $K_q(\mathbf{a})$ is finite, say $K_q(\mathbf{a}) = \{\mathbf{a}^{(1)}, \mathbf{a}^{(2)}, \ldots, \mathbf{a}^{(d)}\}$, with $\mathbf{a}^{(1)} = \mathbf{a}$. Write $\mathbf{a}^{(i)} = (a_n^{(i)})_{n\geq 0}$. Define
 
-$$A_j(X) = \sum_{n\geq 0} a_n^{(j)} X^n \quad \text{for } 1 \leq j \leq d.$$
+$$
+A_j(X) = \sum_{n\geq 0} a_n^{(j)} X^n \quad \text{for } 1 \leq j \leq d.
+$$
 
 Then, for $1 \leq j \leq d$,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 A_j(X) &= \sum_{0\leq r\leq q-1} \sum_{m\geq 0} a_{qm+r}^{(j)} X^{qm+r} \\
 &= \sum_{0\leq r\leq q-1} X^r \sum_{m\geq 0} a_{qm+r}^{(j)} X^{qm}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 But the sequence $(a_{qm+r}^{(j)})_{m\geq 0}$ is one of the $\mathbf{a}^{(i)}$'s, which shows that $A_j(X)$ is a $GF(q)[X]$-linear combination of the power series $A_i(X^q)$. In other words $A_j(X)$ belongs to the $GF(q)(X)$-vector space generated by the series $A_i(X^q)$:
 
-$$\forall j \in [1,d], \quad A_j(X) \in \langle A_1(X^q), A_2(X^q), \ldots, A_d(X^q)\rangle.$$
+$$
+\forall j \in [1,d], \quad A_j(X) \in \langle A_1(X^q), A_2(X^q), \ldots, A_d(X^q)\rangle.
+$$
 
 But this implies that
 
-$$\forall j \in [1,d], \quad A_j(X^q) \in \langle A_1(X^{q^2}), A_2(X^{q^2}), \ldots, A_d(X^{q^2})\rangle,$$
+$$
+\forall j \in [1,d], \quad A_j(X^q) \in \langle A_1(X^{q^2}), A_2(X^{q^2}), \ldots, A_d(X^{q^2})\rangle,
+$$
 
 and also, by transitivity, that
 
-$$\forall j \in [1,d], \quad A_j(X) \in \langle A_1(X^{q^2}), A_2(X^{q^2}), \ldots, A_d(X^{q^2})\rangle.$$
+$$
+\forall j \in [1,d], \quad A_j(X) \in \langle A_1(X^{q^2}), A_2(X^{q^2}), \ldots, A_d(X^{q^2})\rangle.
+$$
 
 Hence
 
-$$\forall j \in [1,d], \quad A_j(X), A_j(X^q) \in \langle A_1(X^{q^2}), A_2(X^{q^2}), \ldots, A_d(X^{q^2})\rangle.$$
+$$
+\forall j \in [1,d], \quad A_j(X), A_j(X^q) \in \langle A_1(X^{q^2}), A_2(X^{q^2}), \ldots, A_d(X^{q^2})\rangle.
+$$
 
 This implies that
 
-$$\forall j \in [1,d], \quad A_j(X^q), A_j(X^{q^2}) \in \langle A_1(X^{q^3}), A_2(X^{q^3}), \ldots, A_d(X^{q^3})\rangle.$$
+$$
+\forall j \in [1,d], \quad A_j(X^q), A_j(X^{q^2}) \in \langle A_1(X^{q^3}), A_2(X^{q^3}), \ldots, A_d(X^{q^3})\rangle.
+$$
 
 Hence
 
-$$\forall j \in [1,d], \quad A_j(X), A_j(X^q), A_j(X^{q^2}) \in \langle A_1(X^{q^3}), A_2(X^{q^3}), \ldots, A_d(X^{q^3})\rangle.$$
+$$
+\forall j \in [1,d], \quad A_j(X), A_j(X^q), A_j(X^{q^2}) \in \langle A_1(X^{q^3}), A_2(X^{q^3}), \ldots, A_d(X^{q^3})\rangle.
+$$
 
 Iterating the reasoning, we finally have
 
-$$\forall j \in [1,d],\ \forall k \in [0,d], \quad A_j(X^{q^k}) \in \langle A_1(X^{q^{d+1}}), A_2(X^{q^{d+1}}), \ldots, A_d(X^{q^{d+1}})\rangle.$$
+$$
+\forall j \in [1,d],\ \forall k \in [0,d], \quad A_j(X^{q^k}) \in \langle A_1(X^{q^{d+1}}), A_2(X^{q^{d+1}}), \ldots, A_d(X^{q^{d+1}})\rangle.
+$$
 
 But the dimension of $\langle A_1(X^{q^{d+1}}), A_2(X^{q^{d+1}}), \ldots, A_d(X^{q^{d+1}})\rangle$ as a vector space over $GF(q)(X)$ is at most $d$, the number of generators, so for any $j \in [1,d]$, the formal power series
 
-$$A_j(X), A_j(X^q), \ldots, A_j(X^{q^d})$$
+$$
+A_j(X), A_j(X^q), \ldots, A_j(X^{q^d})
+$$
 
 are linearly related over $GF(p^n)(X)$. In particular for $j = 1$, this gives that $A_1(X) = \sum_{i\geq 0} a_i^{(1)} X^i$ is algebraic over $GF(p^n)(X)$.
 
@@ -15009,11 +15263,12 @@ $$
 and let $\mathcal{H}$ be defined as follows:
 
 $$
-\mathcal{H}=\left\{H\in GF(q)[[X]]: H=\sum_{0\leq i\leq t}D_iG^{q^i}\text{ with}
-$$
-
-$$
-D_i\in GF(q)[X]\text{ and }\deg D_i\leq N\right\}.
+\mathcal{H}=\left\{
+\begin{gathered}
+H\in GF(q)[[X]]: H=\sum_{0\leq i\leq t}D_iG^{q^i}\text{ with}\\
+D_i\in GF(q)[X]\text{ and }\deg D_i\leq N
+\end{gathered}
+\right\}.
 $$
 
 Now $\mathcal{H}$ is a finite set and $A=B_0G$ belongs to $\mathcal{H}$. We now show that $\mathcal{H}$ is mapped into itself by $\Lambda_r$. Let $H\in\mathcal{H}$. Then
@@ -15107,7 +15362,7 @@ $$
 \pi_q := \prod_{k \geq 1} \left(1 - \frac{X^{q^k} - X}{X^{q^{k+1}} - X}\right).
 $$
 
-Note, by the way, that $q - 1 = |GF(q)^*|$, just as in the real case we have $2 = |\mathbb{Z}^*|$. A proof that $\pi_q$ is transcendental was given by Wade. We now present a proof of Wade's result based on Christol's theorem (Theorem 12.2.5).
+Note, by the way, that $q - 1 = |GF(q)^*|$, just as in the real case we have $2 = |\mathbb{Z}^*|$. A proof that $\pi_q$ is transcendental was given by Wade. We now present a proof of Wade’s result based on Christol’s theorem (Theorem 12.2.5).
 
 **Theorem 12.4.1** *Let $q = p^k$, $p$ prime, $k \geq 1$. Then $\pi_q$ is transcendental over $GF(q)(X).*
 
@@ -15118,7 +15373,7 @@ $$
 = \sum_{k\geq 1}
 \left(\frac{1}{1-\frac{X^{q^k}-X}{X^{q^{k+1}}-X}}\right)
 \left(\frac{(X^{q^{k+1}}-X)-(X^{q^k}-X)}{(X^{q^{k+1}}-X)^2}\right)
-= \sum_{k\geq 1}\frac{1}{X^{q^{k+1}}-X}
+= \sum_{k\geq 1}\frac{1}{X^{q^{k+1}}-X}.
 \tag{12.4}
 $$
 
@@ -15169,10 +15424,10 @@ $$
 
 Now, by virtue of Christol’s theorem (Theorem 12.2.5), in order to show that $\sum_{k\geq 1}1/(X^{q^k}-X)$ is transcendental over $GF(q)(X)$, it suffices to prove that $(c(m))_{m\geq 1}$ is not $q$-automatic.
 
-If the sequence $(c(m))_{m \geq 1}$ were $q$-automatic, then by Corollary 5.5.3, the subsequence $(c(q^n - 1))_{n \geq 0}$ would be ultimately periodic. But
+If the sequence $(c(m))_{m\geq 1}$ were $q$-automatic, then by Corollary 5.5.3, the subsequence $(c(q^n - 1))_{n\geq 0}$ would be ultimately periodic. But
 
 $$
-c(q^n - 1) = \sum_{\substack{k \geq 1 \\ q^k - 1 \mid q^n - 1}} 1 = \sum_{\substack{k \geq 1 \\ k \mid n}} 1 = d(n)
+c(q^n - 1) = \sum_{\substack{k \geq 1\\q^k - 1 \mid q^n - 1}} 1 = \sum_{\substack{k \geq 1\\k \mid n}} 1 = d(n)
 $$
 
 by Exercise 2.22, where $d(n)$ is the number of positive integral divisors of $n$.
@@ -15254,7 +15509,7 @@ $$
 q^a(q^b-2)+1\equiv(1)(1-2)+1\equiv 0\pmod{q^c-1}.
 $$
 
-$\Rightarrow$: Suppose $q^c-1\mid q^a(q^b-2)+1$. Define $c_1=(a+b)\pmod c$ and $a_1=a\pmod c$, so that $0\leq a_1,c_1<c$. Then there exist natural numbers $s,t$ such that $a+b=sc+c_1$ and $a=tc+a_1$. It follows that
+$\Rightarrow$: Suppose $q^c-1\mid q^a(q^b-2)+1$. Define $c_1=(a+b)\bmod c$ and $a_1=a\bmod c$, so that $0\leq a_1,c_1<c$. Then there exist natural numbers $s,t$ such that $a+b=sc+c_1$ and $a=tc+a_1$. It follows that
 
 $$
 q^{c_1}-2q^{a_1}+1=(q^a(q^b-2)+1)-q^{c_1}(q^{sc}-1)+2q^{a_1}(q^{tc}-1).
@@ -15386,7 +15641,7 @@ $$
 B_0+B_1F+\cdots+B_dF^d=0. \tag{12.7}
 $$
 
-By clearing denominators, we may in fact assume that $B_i \in \mathbb{Z}[X]$ for $0 \leq i \leq d$. We can also assume that the greatest common divisor $e$ of the coefficients of all the $B_i$ is 1; for if not, we could divide $(12.7)$ by $e$. Now consider $(12.7)$ modulo $p$. Since not all the coefficients of the polynomials are divisible by $p$, the reduction of $(12.7)$ modulo $p$ gives a nontrivial relation for $F_p$ (of possibly lower degree). It then follows that $F_p$ is algebraic over $\operatorname{GF}(p)(X)$. $\blacksquare$
+By clearing denominators, we may in fact assume that $B_i \in \mathbb{Z}[X]$ for $0 \leq i \leq d$. We can also assume that the greatest common divisor $e$ of the coefficients of all the $B_i$ is 1; for if not, we could divide (12.7) by $e$. Now consider (12.7) modulo $p$. Since not all the coefficients of the polynomials are divisible by $p$, the reduction of (12.7) modulo $p$ gives a nontrivial relation for $F_p$ (of possibly lower degree). It then follows that $F_p$ is algebraic over $\operatorname{GF}(p)(X)$. $\blacksquare$
 
 We now apply Theorem 12.6.1 to some series of interest. Define
 
@@ -15461,19 +15716,26 @@ $$
 Since the relation $X/(1 + XY)^2 = X \sum_{i \geq 0}(XY)^{2i}$ holds over $GF(2)(X)$, we have
 
 $$
-\begin{aligned}
-R(X,Y) &= \frac{Y}{1 + Y(1 + XY) + X \sum_{i \geq 0}(XY)^{2i}} \\
-&= \sum_{j \geq 0} Y \left(Y(1 + XY) + X \sum_{i \geq 0}(XY)^{2i}\right)^j \\
-&= \sum_{j,k \geq 0} \binom{j}{k} Y^{k+1}(1 + XY)^k X^{j-k}
-\left(\sum_{i \geq 0}(XY)^{2i}\right)^{j-k} \\
-&:= \sum_{m,n \geq 0} a_{m,n}X^mY^n.
-\end{aligned}
+R(X,Y) = \frac{Y}{1 + Y(1 + XY) + X \sum_{i \geq 0}(XY)^{2i}}
+$$
+
+$$
+= \sum_{j \geq 0} Y\left(Y(1 + XY) + X \sum_{i \geq 0}(XY)^{2i}\right)^j
+$$
+
+$$
+= \sum_{j,k \geq 0} \binom{j}{k}Y^{k+1}(1 + XY)^kX^{j-k}
+\left(\sum_{i \geq 0}(XY)^{2i}\right)^{j-k}
+$$
+
+$$
+:= \sum_{m,n \geq 0} a_{m,n}X^mY^n.
 $$
 
 Now let us compute the diagonal of $R$, i.e., the formal power series $(\mathcal{D}R)(X) = \sum_{n \geq 0} a_{n,n}X^n$. In the expression
 
 $$
-\sum_{j,k \geq 0} \binom{j}{k} Y^{k+1}(1 + XY)^k X^{j-k}
+\sum_{j,k \geq 0} \binom{j}{k}Y^{k+1}(1 + XY)^kX^{j-k}
 \left(\sum_{i \geq 0}(XY)^{2i}\right)^{j-k}
 $$
 
@@ -15481,9 +15743,9 @@ the only indices $j,k$ that can give equal exponents for $X$ and $Y$ should sati
 
 $$
 \begin{aligned}
-(\mathcal{D}R)(X) &= \sum_{k \geq 0} \binom{2k + 1}{k} X^{k+1}(1 + X)^k
+(\mathcal{D}R)(X) &= \sum_{k \geq 0} \binom{2k + 1}{k}X^{k+1}(1 + X)^k
 \left(\sum_{i \geq 0}X^{2i}\right)^{k+1} \\
-&= \sum_{k \geq 0} \binom{2k + 1}{k} X^{k+1}(1 + X)^{-k-2}.
+&= \sum_{k \geq 0} \binom{2k + 1}{k}X^{k+1}(1 + X)^{-k-2}.
 \end{aligned}
 $$
 
@@ -15491,8 +15753,8 @@ Now, splitting into odd and even indices, we obtain
 
 $$
 \begin{aligned}
-(\mathcal{D}R)(X) &= \sum_{k \geq 0} \binom{4k + 1}{2k} X^{2k+1}(1 + X)^{-2k-2} \\
-&\quad + \sum_{k \geq 0} \binom{4k + 3}{2k + 1} X^{2k+2}(1 + X)^{-2k-3}.
+(\mathcal{D}R)(X) &= \sum_{k \geq 0} \binom{4k + 1}{2k}X^{2k+1}(1 + X)^{-2k-2} \\
+&\quad + \sum_{k \geq 0} \binom{4k + 3}{2k + 1}X^{2k+2}(1 + X)^{-2k-3}.
 \end{aligned}
 $$
 
@@ -15514,7 +15776,7 @@ Hence
 
 $$
 \begin{aligned}
-(\mathcal{D}R)(X) &= X(1+X)^{-2}+\sum_{k\geq 0}\binom{2k+1}{k}X^{2k+2}(1+X)^{-2k-3}\\
+(\mathcal{D}R)(X)&=X(1+X)^{-2}+\sum_{k\geq 0}\binom{2k+1}{k}X^{2k+2}(1+X)^{-2k-3}\\
 &=X(1+X)^{-2}+(1+X)(\mathcal{D}R)^2(X).
 \end{aligned}
 $$
@@ -15524,13 +15786,13 @@ Hence $(\mathcal{D}R)(X)$ satisfies the same quadratic equation as the Thue–Mo
 **Definition 12.7.2** Let
 
 $$
-F(X,Y)=\sum_{\substack{m\geq m_0\\ n\geq n_0}}a_{m,n}X^mY^n,
+F(X,Y)=\sum_{\substack{m\geq m_0\\n\geq n_0}}a_{m,n}X^mY^n,
 $$
 
 where $m_0,n_0\in\mathbb{Z}$, be a formal Laurent series in the two variables $X$ and $Y$. The diagonal $\mathcal{D}F$ is the formal Laurent series in one variable defined by
 
 $$
-\mathcal{D}F(X)=\mathcal{D}\left(\sum_{m\geq m_0,\,n\geq n_0}a_{m,n}X^mY^n\right):=\sum_{k\geq\max\{m_0,n_0\}}a_{k,k}X^k.
+\mathcal{D}F(X)=\mathcal{D}\left(\sum_{\substack{m\geq m_0,\,n\geq n_0}}a_{m,n}X^mY^n\right):=\sum_{k\geq\max\{m_0,n_0\}}a_{k,k}X^k.
 $$
 
 **Theorem 12.7.3 (Furstenberg)** *A formal Laurent series over a finite field is algebraic if and only if it is the diagonal of a rational formal Laurent series in two variables over that field.*
@@ -15543,10 +15805,10 @@ $$
 B_0F+B_1F^q+\cdots+B_tF^{q^t}=0,
 $$
 
-with $B_0\neq 0$. This relation shows that there exist relations of the form
+with $B_0\ne 0$. This relation shows that there exist relations of the form
 
 $$
-C_0H+C_1H^q+\cdots+C_tH^{q^t}+E(X)=0,\qquad (12.8)
+C_0H+C_1H^q+\cdots+C_tH^{q^t}+E(X)=0, \tag{12.8}
 $$
 
 with $E$ a polynomial and $F(X)=R(X)+X^hH(X)$, where $h\geq 0$, $R$ is a polynomial, $H$ is a formal power series, and each of the $C_i$ are polynomials. We claim that we can find such a relation (12.8) with $C_0(0) \ne 0$, and $H(0) = 0$. (The notation $H(0)$ stands for the constant term of $H$.) Suppose that we have such a relation with $r$ the largest integer for which $X^r$ divides $C_0$ and $X^{r+1}$ does not divide $C_0$, and $r$ minimal among all such relations. Then let $H(X) = \sum_{j \geq 0} \lambda_j X^j = \lambda_0 + XK(X)$. We have
@@ -15555,7 +15817,7 @@ $$
 C_0XK + C_1X^qK^q + \cdots + C_tX^{q^t}K^{q^t} + \widetilde{E} = 0, \tag{12.9}
 $$
 
-with $\widetilde{E} = E + \lambda_0C_0 + \lambda_0^qC_1 + \cdots + \lambda_0^{q^t}C_t$ and $F(X) = R(X) + \lambda_0X^h + X^{h+1}K$. Now, defining $s = \min(r+1,q)$, we see that $X^s$ divides all terms other than $\widetilde{E}$ of the equality (12.9); hence it also divides $\widetilde{E}$. If $r \ne 0$, then $0 \leq r-s+1 < r$. Dividing (12.9) by $X^s$ we obtain an equality of type (12.8) such that $X^{r-s+1}$ divides the coefficient analogous to $C_0$, and $X^{r-s+2}$ does not divide this coefficient, a contradiction. The claim follows if $H(0) = 0$. If $H(0) \ne 0$, putting $\widetilde{H} = H - H(0)$, we obtain a relation of type (12.8), with $H$ replaced by $\widetilde{H}$, $E$ replaced by $E + H(0)C_0 + \cdots + C_tH(0)^{q^t}$ and the $C_i$'s (in particular $C_0$) unchanged. Furthermore, $\widetilde{F} = (R + H(0)X^h) + X^h\widetilde{H}$, and we are done.
+with $\widetilde{E} = E + \lambda_0C_0 + \lambda_0^qC_1 + \cdots + \lambda_0^{q^t}C_t$ and $F(X) = R(X) + \lambda_0X^h + X^{h+1}K$. Now, defining $s = \min(r + 1, q)$, we see that $X^s$ divides all terms other than $\widetilde{E}$ of the equality (12.9); hence it also divides $\widetilde{E}$. If $r \ne 0$, then $0 \leq r-s+1 < r$. Dividing (12.9) by $X^s$ we obtain an equality of type (12.8) such that $X^{r-s+1}$ divides the coefficient analogous to $C_0$, and $X^{r-s+2}$ does not divide this coefficient, a contradiction. The claim follows if $H(0) = 0$. If $H(0) \ne 0$, putting $\widetilde{H} = H - H(0)$, we obtain a relation of type (12.8), with $H$ replaced by $\widetilde{H}$, $E$ replaced by $E + H(0)C_0 + \cdots + C_tH(0)^{q^t}$ and the $C_i$'s (in particular $C_0$) unchanged. Furthermore, $\widetilde{F} = (R + H(0)X^h) + X^h\widetilde{H}$, and we are done.
 
 Now, define
 
@@ -15572,17 +15834,14 @@ $$
 where $Q(X,Y)$ is a polynomial in $Y$ with coefficients in $GF(q)((X))$. Now notice from Eq. (12.10) that $\frac{\partial P}{\partial Y}(0,0) = C_0(0) \ne 0$. But from Eq. (12.11) we have $\frac{\partial P}{\partial Y}(0,0) = Q(0,0) - H(0)\frac{\partial Q}{\partial Y}(0,0) = Q(0,0)$. Hence $Q(0,0) \ne 0$. Now, taking the partial logarithmic derivative with respect to $Y$ of Eq. (12.11), we get
 
 $$
-\frac{1}{P}\frac{\partial P}{\partial Y}(X,Y) = \frac{1}{Y-H(X)} + \frac{1}{Q}\frac{\partial Q}{\partial Y}(X,Y).
+\frac{1}{P}\frac{\partial P}{\partial Y}(X,Y) = \frac{1}{Y - H(X)} + \frac{1}{Q}\frac{\partial Q}{\partial Y}(X,Y).
 $$
 
 Now, since $Q(0,0) \ne 0$, the term $\frac{1}{Q}\frac{\partial Q}{\partial Y}(X,Y)$ can be expanded as a formal Laurent series in two variables. Multiplying by $Y^2$, replacing $X$ by $XY$, and taking diagonals, we have
 
 $$
-\mathcal{D}\left(\frac{Y^2}{P(XY,Y)}\frac{\partial P}{\partial Y}(XY,Y)\right)
-=
-\mathcal{D}\left(\frac{Y^2}{Y-H(XY)}\right)
-+
-\mathcal{D}\left(\frac{Y^2}{Q(XY,Y)}\frac{\partial Q}{\partial Y}(XY,Y)\right).
+\mathcal{D}\left(\frac{Y^2}{P(XY,Y)}\frac{\partial P}{\partial Y}(XY,Y)\right) = \mathcal{D}\left(\frac{Y^2}{Y-H(XY)}\right)
++ \mathcal{D}\left(\frac{Y^2}{Q(XY,Y)}\frac{\partial Q}{\partial Y}(XY,Y)\right).
 $$
 
 The term $\mathcal{D}\left(\frac{Y^2}{Q(XY,Y)}\frac{\partial Q}{\partial Y}(XY,Y)\right)$ is the diagonal of a series in $XY$ and $Y$ multiplied by $Y^2$ and so is zero. On the other hand
@@ -15630,8 +15889,7 @@ at $x=0$ be $\sum_{n\geq 0}a_nx^n$. Show that $a_n\equiv t_n\pmod{2}$, where $(t
 9. Observe that $\prod_{n\geq 0}(1-X^{2^n})=\sum_{k\geq 0}(-1)^{s_2(k)}X^k$. Let $f(X)=\sum_{k\geq 0}(-1)^{s_2(k)}X^k$. Show that
 
 $$
-\frac{X}{1-X}-\frac{Xf'(X)}{f(X)}
-=2\sum_{k\geq 1}2^{\nu_2(k)}X^k.
+\frac{X}{1-X}-\frac{Xf'(X)}{f(X)}=2\sum_{k\geq 1}2^{\nu_2(k)}X^k.
 $$
 
 10. Show that $\prod_{k\geq 0}(1+X^{2^k})^{-(k+1)}=\sum_{i\geq 0}(-1)^{s_2(i)}X^i$. Conclude that
@@ -15687,7 +15945,9 @@ where $B_t$ is the $t$th Bernoulli number.
 
 19. (Thakur) Let $p$ be a prime number, and define $f = \sum_{n\ge 0} X^{p^n}$. Show that $f$ is the diagonal of the rational expression
 
-$$\frac{X}{1-(X^{p-1}+Y)}.$$
+$$
+\frac{X}{1-(X^{p-1}+Y)}.
+$$
 
 20. Show that the power series $f(z) = \sum_{n\ge 0} z^{2^n}$ has the unit circle as a natural boundary. Show that $f$ has precisely two real zeros, and give good approximations to them. Find some complex zeros of $f$. Does $f$ have zeros in every neighborhood of the unit circle?
 
@@ -15697,21 +15957,27 @@ $$\frac{X}{1-(X^{p-1}+Y)}.$$
 
 23. As in Section 12.6, let
 
-$$\theta_3(X) = \sum_{-\infty<n<\infty} X^{n^2}.$$
+$$
+\theta_3(X) = \sum_{-\infty<n<\infty} X^{n^2}.
+$$
 
 Show that
 
-$$\theta_3(x)^2 = 1 + 4\sum_{n\ge 0} (-1)^n \frac{X^{2n+1}}{1-X^{2n+1}}.$$
+$$
+\theta_3(x)^2 = 1 + 4\sum_{n\ge 0} (-1)^n \frac{X^{2n+1}}{1-X^{2n+1}}.
+$$
 
 24. Prove that the Hadamard product of two algebraic series over $GF(p)$ need not be of bounded degree. More precisely, prove that for all integers $a \geq 1$, there exists a prime $p$ and a formal power series modulo $p$ that is the Hadamard product of two quadratic series and whose degree is $> a$.
 
 25. Define an analogue of the Baum–Sweet sequence as follows: $a_n = 1$ if there is a nonempty block of $0$'s of even length in $(n)_2$, and $0$ otherwise. Thus, for example, $a_{12} = 1$ and $a_{49} = 0$. It is easy to see that $(a_n)_{n\geq 0}$ is a 2-automatic sequence. Define $A(X) = \sum_{n\geq 0} a_n X^n$, so
 
-$$A(X) = X^4 + X^9 + X^{12} + \cdots.$$
+$$
+A(X) = X^4 + X^9 + X^{12} + \cdots.
+$$
 
 Find an algebraic equation satisfied by $A$ over $GF(2)[X]$.
 
-26. Show that for all $n \geq 1$ there exist 2-automatic sequences $\mathbf{u}=(u_i)_{i\geq 0}$ such that $\operatorname{Card} K_2(\mathbf{u})\geq n$, while the degree of the algebraic equation of which $\sum_{i\geq 0}u_iX^i$ is a root is 2.
+26. Show that for all $n \geq 1$ there exist 2-automatic sequences $\mathbf{u}=(u_i)_{i\geq 0}$ such that $\operatorname{Card} K_2(\mathbf{u}) \geq n$, while the degree of the algebraic equation of which $\sum_{i\geq 0}u_iX^i$ is a root is 2.
 
 27. (Bowman) Let $t(X)=\sum_{n\geq 0}(-1)^{s_2(n)}X^n$ be the Thue–Morse power series on $\{-1,+1\}$. Show that $t(X)$ has continued fraction expansion
 
@@ -15737,7 +16003,7 @@ Hint: Apply Exercise 2.13.
 (a) Show that the continued fraction expansion of $T$ is
 
 $$
-T(X)=[0,X+1,\overline{X,X,X^3+X,X}]
+T(X)=[0, X+1, \overline{X, X, X^3+X, X}]
 $$
 
 where the vinculum denotes the periodic portion.
@@ -15745,12 +16011,12 @@ where the vinculum denotes the periodic portion.
 (b) Similarly, let $U(X):=\sum_{n\geq 0}(1+t_n)X^{-n}$. Show that
 
 $$
-U(X)=[1,X^3+X+1,\overline{X,X,X,X^3+X}].
+U(X)=[1, X^3+X+1, \overline{X, X, X, X^3+X}].
 $$
 
-29. Let $(s_n)_{n\geq 0}$ denote the Rudin–Shapiro sequence on $\{0,1\}$, i.e., $s_n=e_{2;11}(n)$ mod $2$. Let $S(X)=\sum_{n\geq 0}s_nX^{-n}$ be the Rudin–Shapiro power series over $GF(2)[[1/X]]$. Compute the continued fraction expansion of $S(X)$.
+29. Let $(s_n)_{n\geq 0}$ denote the Rudin–Shapiro sequence on $\{0,1\}$, i.e., $s_n=e_{2;11}(n)$ mod 2. Let $S(X)=\sum_{n\geq 0}s_nX^{-n}$ be the Rudin–Shapiro power series over $GF(2)[[1/X]]$. Compute the continued fraction expansion of $S(X)$.
 
-30. Let $C(X)=c_iX^{-i}$ be the Cantor formal power series in $GF(3)[[1/X]]$, where $c_i=1$ if the base-3 expansion of $i$ contains only 0’s and 2’s, and $c_i=0$ other-
+30. Let $C(X)=\sum_i c_iX^{-i}$ be the Cantor formal power series in $GF(3)[[1/X]]$, where $c_i=1$ if the base-3 expansion of $i$ contains only 0’s and 2’s, and $c_i=0$ other-
 wise. Compute the continued fraction expansion of $C(X)$.
 
 31. Let $p$ be a prime. In this exercise we give an algebraic construction of fi-
@@ -15758,7 +16024,7 @@ nite words of length $p^r+r-1$ over the alphabet $GF(p)$ that contain every subw
 
 (a) Show that $f$ divides $X^{p^r}-X$.
 
-(b) Prove that for every prime $p$ and $r\geq 1$ there exists a *primitive polynomial* $g$, i.e., an irreducible polynomial for which a root of $g$ generates $GF(p^r)$.
+(b) Prove that for every prime $p$ and $r\geq 1$ there exists a primitive polynomial $g$, i.e., an irreducible polynomial for which a root of $g$ generates $GF(p^r)$.
 
 (c) Suppose $g$ is primitive, of degree $r$. Show that the coefficients of the formal power series for $1/g$ are purely periodic with period $p^r-1$, and contain every subword of length $r$ except $0^r$.
 
@@ -15784,31 +16050,39 @@ $$
 
 (d) Prove that the continued fraction expansion of $f$ is $[0,X,X^2,X^4,X^8,\ldots]$.
 
-(e) Show that if $g^{2^n+1}+Xg+1=0$, then the continued fraction expansion of $g$ is $[0,X,X^{2^n},X^{2^{2n}},X^{2^{3n}},\ldots]$.
+(e) Show that if $g^{2^n+1}+Xg+1=0$, then the continued fraction expansion of $g$ is
 
-33. Use the folding lemma (Lemma 6.5.5) to describe the continued fraction expansion for the formal power series $\sum_{i\geq 0}X^{-a_i}$ over $GF(2)[[X^{-1}]]$, provided that $a_{i+1}\geq 2a_i$. In particular, deduce that
+$[0,X,X^{2^n},X^{2^{2n}},X^{2^{3n}},\ldots]$.
+
+33. Use the folding lemma (Lemma 6.5.5) to describe the continued fraction ex-
+pansion for the formal power series $\sum_{i\geq 0}X^{-a_i}$ over $GF(2)[[X^{-1}]]$, provided
+that $a_{i+1}\geq 2a_i$. In particular, deduce that
 
 $$
-[0,X,X^2,X,X^3,X,X^2,X,X^4,\ldots,X^{1+\nu_2(i)},\ldots]=\sum_{n\geq 2}X^{n+1-2^n}
+[0, X, X^2, X, X^3, X, X^2, X, X^4,\ldots, X^{1+\nu_2(i)},\ldots]=\sum_{n\geq 2}X^{n+1-2^n}
 $$
 
 and
 
 $$
-[0,X,X^2,X,X^4,X,X^2,X,X^8,\ldots,X^{2^{\nu_2(i)}},\ldots]=\sum_{n\geq 1}X^{-(n+1)2^n}.
+[0, X, X^2, X, X^4, X, X^2, X, X^8,\ldots, X^{2^{\nu_2(i)}},\ldots]=\sum_{n\geq 1}X^{-(n+1)2^n}.
 $$
 
-34. Let $C(n)=\binom{2n}{n}/(n+1)$ be the $n$th Catalan number. Let $p$ be a prime $\geq 2$. Is the sequence $(C(n)\bmod p)_{n\geq 0}$ $p$-automatic?
+34. Let $C(n)=\binom{2n}{n}/(n+1)$ be the nth Catalan number. Let $p$ be a prime $\geq 2$. Is the sequence $(C(n)\bmod p)_{n\geq 0}$ $p$-automatic?
 
 35. Show that $(1-X)^{p+1}Y^p-(1-X)^2Y+X$ is irreducible for all primes $p$.
 
-36. Suppose $\sum_{n\geq 0}f_nX^n\in GF(q)[[X]]$ is algebraic over $GF(q)(X)$. Show that for all $a\geq 1$, $b\geq 0$ the formal power series $\sum_{n\geq 0}f_{an+b}X^n$ is algebraic over $GF(q)(X)$.
+36. Suppose $\sum_{n\geq 0}f_nX^n\in GF(q)[[X]]$ is algebraic over $GF(q)(X)$. Show that
+for all $a\geq 1$, $b\geq 0$ the formal power series $\sum_{n\geq 0}f_{an+b}X^n$ is algebraic over
+$GF(q)(X)$.
 
 ## 12.9 Open Problems
 
-1. Prove or disprove: the continued fraction $[0,X,X^2,X^3,X^4,\ldots]$ is transcendental over $GF(q)(X)$ for all prime powers $q$.
+1. Prove or disprove: the continued fraction $[0, X, X^2, X^3, X^4,\ldots]$ is transcen-
+dental over $GF(q)(X)$ for all prime powers $q$.
 
-2. Prove or disprove: the continued fraction $[0,X,X^3,X^7,X^{15},X^{31},X^{63},\ldots]$ is transcendental over $GF(2)(X)$.
+2. Prove or disprove: the continued fraction $[0, X, X^3, X^7, X^{15}, X^{31}, X^{63},\ldots]$
+is transcendental over $GF(2)(X)$.
 
 3. (Thakur) Let $p$ be a prime number, and consider
 
@@ -15860,7 +16134,7 @@ scendence of the formal power series $\pi_q$ (first proved by Wade [1941]). Othe
 results for the Carlitz functions are described below. We mention a result due  
 to Becker [1993]: let $g$, $h \geq 2$ be natural integers, and let $(a_n(g,h))_{n \geq 1}$ be the  
 sequence obtained by concatenating the base-$h$ expansions of the numbers  
-$1, g, g^2, g^3, \ldots$ in order. Then the formal power series $\sum_{n \geq 1} a_n(g,h)X^n$ is  
+$1$, $g$, $g^2$, $g^3$, $\ldots$ in order. Then the formal power series $\sum_{n \geq 1} a_n(g,h)X^n$ is  
 transcendental over $GF(p)(X)$ for $p > h$. This result is a natural analogue  
 of a result of Mahler [1937a, 1937b, 1976b] in characteristic zero.
 
@@ -15990,9 +16264,9 @@ The idea of the proof is as follows: first, in a bounded number of steps, we rew
 
 For the first step, define $g_i = a_i \bmod b$ and $h_i = \lfloor a_{i+1}/b \rfloor$ for $i \geq 0$. Then clearly $y = \sum_{i \geq 0} a_i' b^{-i}$, where $a_i' = g_i + h_i$. Now $(g_i)_{i \geq 0}$ is easily seen to be $k$-automatic, and the fact that $(h_i)_{i \geq 0}$ is $k$-automatic follows from Theorems 5.4.3 and 6.8.1. Hence $(a_i')_{i \geq 0}$ is $k$-automatic.
 
-Now if $a_i \leq C$ for all $i \geq 1$, then $a_i' \leq b - 1 + \lfloor C/b \rfloor$ for all $i \geq 1$. If $C \geq b + 2$, then $C \geq b^2/(b - 1)$. Hence $b^2 \leq bC - C$, and so, adding $-b + C$ to both sides, we get $b^2 - b + C \leq bC - b$. Now, dividing by $b$, we get $a_i' \leq b - 1 + C/b \leq $C - 1$. On the other hand, if $C = b + 1$, then $a'_i \le b$. Finally, if $C \le b$, then $a'_i \le b$. Hence applying this transformation repeatedly, we eventually reach a $k$-automatic sequence, say $(e_i)_{i\ge 0}$, whose terms are all $\le b$, and $y = \sum_{i\ge 0} e_i b^{-i}$.
+Now if $a_i \leq C$ for all $i \geq 1$, then $a_i' \leq b - 1 + \lfloor C/b \rfloor$ for all $i \geq 1$. If $C \geq b + 2$, then $C \geq b^2/(b - 1)$. Hence $b^2 \leq bC - C$, and so, adding $-b + C$ to both sides, we get $b^2 - b + C \leq bC - b$. Now, dividing by $b$, we get $a_i' \leq b - 1 + C/b \leq $C - 1$. On the other hand, if $C = b + 1$, then $a'_i \leq b$. Finally, if $C \leq b$, then $a'_i \leq b$. Hence applying this transformation repeatedly, we eventually reach a $k$-automatic sequence, say $(e_i)_{i\geq 0}$, whose terms are all $\leq b$, and $y = \sum_{i\geq 0} e_i b^{-i}$.
 
-The second step of the construction involves determining the carry bits that arise from the terms of $e_i$ that equal $b$. Define the *carry sequence* $(c_i)_{i\ge 0}$ as follows:
+The second step of the construction involves determining the carry bits that arise from the terms of $e_i$ that equal $b$. Define the *carry sequence* $(c_i)_{i\geq 0}$ as follows:
 
 $$
 c_i =
@@ -16002,9 +16276,9 @@ c_i =
 \end{cases}
 $$
 
-Then it is easy to see that if $f_i = ((e_i + c_i) \bmod b)_{i\ge 0}$, then $y = \sum_{i\ge 0} f_i b^{-i}$, and $0 \le f_i < b$. Thus it suffices to create a DFAO $M$ that generates $(c_i)_{i\ge 0}$.
+Then it is easy to see that if $f_i = ((e_i + c_i) \bmod b)_{i\geq 0}$, then $y = \sum_{i\geq 0} f_i b^{-i}$, and $0 \leq f_i < b$. Thus it suffices to create a DFAO $M$ that generates $(c_i)_{i\geq 0}$.
 
-Our construction of $M = M_5$ goes in several stages. Let $M_0 = (Q, \Sigma, \delta, q_0, \Delta, \tau)$ be a DFAO generating $(e_i)_{i\ge 0}$; here $\Sigma = \{0, 1, \ldots, k - 1\}$. First, we create a nondeterministic finite automaton (NFA) $M_1 = (Q', \Sigma \times \Sigma, \delta', q'_0, F)$ that, roughly speaking, has two non-negative integer inputs, $i$ and $j$, and accepts if there exists $n$, $i < n < j$, such that $e_n \ne b - 1$. The inputs $i$ and $j$ are, of course, provided in base $k$, starting with the most significant digit, with the shorter padded by 0's in the front if necessary to make the lengths of the expansions the same. The NFA $M_1$ functions by nondeterministically guessing the base-$k$ digits of $n$, and maintaining the relationship of the current guessed $n$ with $i$ and $j$.
+Our construction of $M = M_5$ goes in several stages. Let $M_0 = (Q, \Sigma, \delta, q_0, \Delta, \tau)$ be a DFAO generating $(e_i)_{i\geq 0}$; here $\Sigma = \{0, 1, \ldots, k - 1\}$. First, we create a nondeterministic finite automaton (NFA) $M_1 = (Q', \Sigma \times \Sigma, \delta', q'_0, F)$ that, roughly speaking, has two non-negative integer inputs, $i$ and $j$, and accepts if there exists $n$, $i < n < j$, such that $e_n \ne b - 1$. The inputs $i$ and $j$ are, of course, provided in base $k$, starting with the most significant digit, with the shorter padded by 0's in the front if necessary to make the lengths of the expansions the same. The NFA $M_1$ functions by nondeterministically guessing the base-$k$ digits of $n$, and maintaining the relationship of the current guessed $n$ with $i$ and $j$.
 
 The states of $M_1$ are triples of the form $[q, u, v]$, where $q \in Q$, and $u, v \in \{<, =\}$. The meaning of the state $[q, u, v]$ is that the guessed expansion of $n$ seen so far would take us to state $q$ in $M_0$, and furthermore the relationship of $n$ to the currently seen inputs $i$ and $j$ is given by $i\,u\,n\,v\,j$ (e.g., $i < n = j$). The start state of $M_1$ is $q'_0 = [q_0, =, =]$. The transition function $\delta'$ is given by
 
@@ -16016,11 +16290,11 @@ $$
 & \text{if } (u, v) = (=, =) \text{ and } c = d,\\
 [\delta(q, c), =, <] \cup [\delta(q, d), <, =] \cup \displaystyle\bigcup_{c < z < d}[\delta(q, z), <, <]
 & \text{if } (u, v) = (=, =) \text{ and } c < d,\\
-[\delta(q, d), <, =] \cup \displaystyle\bigcup_{0 \le z < d}[\delta(q, z), <, <]
+[\delta(q, d), <, =] \cup \displaystyle\bigcup_{0 \leq z < d}[\delta(q, z), <, <]
 & \text{if } (u, v) = (<, =),\\
 [\delta(q, c), =, <] \cup \displaystyle\bigcup_{c < z < k}[\delta(q, z), <, <]
 & \text{if } (u, v) = (=, <),\\
-\displaystyle\bigcup_{0 \le z < k}[\delta(q, z), <, <]
+\displaystyle\bigcup_{0 \leq z < k}[\delta(q, z), <, <]
 & \text{if } (u, v) = (<, <).
 \end{cases}
 $$
@@ -16058,28 +16332,28 @@ It is natural to wonder, after seeing the results of the previous section, wheth
 *Proof.* Let $k \geq 2$ be an integer, and define
 
 $$
-f(X)=\sum_{r\geq 0}X^{k^r}=X+X^k+X^{k^2}+\cdots
+f(X) = \sum_{r\geq 0} X^{k^r} = X + X^k + X^{k^2} + \cdots
 $$
 
 and
 
 $$
-g(X)=\sum_{m\geq 1,\,n\geq 0}X^{(k^m-1)k^n}.
+g(X) = \sum_{\substack{m\geq 1,\,n\geq 0}} X^{(k^m-1)k^n}.
 $$
 
-Let $b\geq 2$ be an integer, and define $y=f(1/b)$, $z=g(1/b)$. Then $y\in L(k,b)$, since the base-$b$ representation of $y$ has 1's in those positions whose base-$k$ representation is given by the regular language $10^*$. Similarly, $z\in L(k,b)$, since the base-$b$ representation of $z$ has 1's in those positions whose base-$k$ representation is given by the regular language $(k-1)^+0^*$. We will show that $yz\notin L(k,b)$.
+Let $b \geq 2$ be an integer, and define $y=f(1/b)$, $z=g(1/b)$. Then $y \in L(k,b)$, since the base-$b$ representation of $y$ has 1's in those positions whose base-$k$ representation is given by the regular language $10^*$. Similarly, $z \in L(k,b)$, since the base-$b$ representation of $z$ has 1's in those positions whose base-$k$ representation is given by the regular language $(k-1)^+0^*$. We will show that $yz \notin L(k,b)$.
 
 First, note that
 
 $$
 \begin{aligned}
 f(X)g(X)
-&=\sum_{m\geq 1,\,n\geq 0,\,r\geq 0}X^{k^r}\cdot X^{(k^m-1)k^n}
-=\sum_{m\geq 1,\,n\geq 0,\,r\geq 0}X^{k^r+(k^m-1)k^n}\\
-&=\sum_{\substack{r<n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r+(k^m-1)k^n}
-+\sum_{\substack{r=n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r+(k^m-1)k^n}\\
-&\quad+\sum_{\substack{r>n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r+(k^m-1)k^n}\\
-&=S(X)+T(X)+U(X).
+&= \sum_{\substack{m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r}\cdot X^{(k^m-1)k^n}
+= \sum_{\substack{m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r+(k^m-1)k^n}\\
+&= \sum_{\substack{r<n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r+(k^m-1)k^n}
++ \sum_{\substack{r=n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r+(k^m-1)k^n}\\
+&\quad + \sum_{\substack{r>n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r+(k^m-1)k^n}\\
+&= S(X)+T(X)+U(X).
 \end{aligned}
 $$
 
@@ -16088,25 +16362,19 @@ Second, note that
 $$
 \begin{aligned}
 S(X)
-&=\sum_{\substack{r<n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r+(k^m-1)k^n}
-=\sum_{\substack{r<n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r(1+k^{n-r}(k^m-1))}\\
-&=\sum_{m\geq 1,\,p\geq 1,\,r\geq 0}X^{k^r(1+k^p(k^m-1))}
-=\sum_{m\geq 1,\,p\geq 1,\,r\geq 0}X^{k^r(k^{p+m}-k^p+1)}.
+&= \sum_{\substack{r<n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r+(k^m-1)k^n}
+= \sum_{\substack{r<n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r(1+k^{n-r}(k^m-1))}\\
+&= \sum_{\substack{m\geq 1,\,p\geq 1,\,r\geq 0}} X^{k^r(1+k^p(k^m-1))}
+= \sum_{\substack{m\geq 1,\,p\geq 1,\,r\geq 0}} X^{k^r(k^{p+m}-k^p+1)}.
 \end{aligned}
 $$
 
-Now $(k^r(k^{p+m}-k^p+1))_k=(k-1)^m0^{p-1}10^r$, so it follows that
+Now $(k^r(k^{p+m}-k^p+1))_k=(k-1)^m0^{p-1}10^r$, so it follows that $S(X)=\sum_{i\geq 0}s_iX^i$, where
 
 $$
-S(X)=\sum_{i\geq 0}s_iX^i,
-$$
-
-where
-
-$$
-s_i=
+s_i =
 \begin{cases}
-1 & \text{if }(i)_k\in(k-1)^+0^*10^*,\\
+1 & \text{if } (i)_k \in (k-1)^+0^*10^*,\\
 0 & \text{otherwise.}
 \end{cases}
 $$
@@ -16118,20 +16386,20 @@ Third, note that
 $$
 \begin{aligned}
 U(X)
-&=\sum_{\substack{r>n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r+(k^m-1)k^n}
-=\sum_{\substack{r>n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^n(k^{r-n}+k^m-1)}\\
-&=\sum_{m\geq 1,\,n\geq 0,\,q\geq 1}X^{k^n(k^q+k^m-1)}.
+&= \sum_{\substack{r>n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^r+(k^m-1)k^n}
+= \sum_{\substack{r>n\\m\geq 1,\,n\geq 0,\,r\geq 0}} X^{k^n(k^{r-n}+k^m-1)}\\
+&= \sum_{\substack{m\geq 1,\,n\geq 0,\,q\geq 1}} X^{k^n(k^q+k^m-1)}.
 \end{aligned}
 $$
 
 Now
 
 $$
-(k^n(k^q+k^m-1))_k =
+(k^n(k^q+k^m-1))_k=
 \begin{cases}
-1\,0^{q-m}(k-1)^m0^n & \text{if } m<q,\\
-1\,(k-1)^m0^n & \text{if } m=q,\\
-1\,0^{m-q}(k-1)^q0^n & \text{if } m>q.
+1\,0^{q-m}(k-1)^m0^n & \text{if }m<q,\\
+1\,(k-1)^m0^n & \text{if }m=q,\\
+1\,0^{m-q}(k-1)^q0^n & \text{if }m>q.
 \end{cases}
 $$
 
@@ -16140,8 +16408,8 @@ Hence $U(x)=\sum_{i\geq 0}u_iX^i$, where
 $$
 u_i=
 \begin{cases}
-2 & \text{if } (i)_k\in 1\,0^+(k-1)^+0^*,\\
-1 & \text{if } (i)_k\in 1\,(k-1)^+0^*,\\
+2 & \text{if }(i)_k\in 1\,0^+(k-1)^+0^*,\\
+1 & \text{if }(i)_k\in 1\,(k-1)^+0^*,\\
 0 & \text{otherwise.}
 \end{cases}
 $$
@@ -16152,8 +16420,8 @@ Finally, note that
 
 $$
 \begin{aligned}
-T(X)&=\sum_{\substack{r=n\\m\geq 1,\ n\geq 0,\ r\geq 0}}X^{k^r+(k^m-1)k^n}\\
-&=\sum_{\substack{r\geq 0,\ m\geq 1}}X^{k^{m+r}}=\sum_{n\geq 1}nX^{k^n}.
+T(X)&=\sum_{\substack{r=n\\m\geq 1,\,n\geq 0,\,r\geq 0}}X^{k^r+(k^m-1)k^n}\\
+&=\sum_{\substack{r\geq 0,\,m\geq 1}}X^{k^{m+r}}=\sum_{n\geq 1}nX^{k^n}.
 \end{aligned}
 $$
 
@@ -16179,7 +16447,7 @@ it would follow that $L(k,b)$ is closed under multiplication, a contradiction. �
 
 Actually, using the same method as used to prove Theorem 13.2.1, we can prove the following:
 
-**Theorem 13.2.3** *We have $g(1/b)^2\notin L(k,b)$, where $g(X)=\sum_{m\geq 1,\ n\geq 0}X^{(k^m-1)k^n}$.*
+**Theorem 13.2.3** *We have $g(1/b)^2\notin L(k,b)$, where $g(X)=\sum_{m\geq 1,\,n\geq 0}X^{(k^m-1)k^n}$.*
 
 *Proof.* Left to the reader as Exercise 13. ■
 
@@ -16276,19 +16544,22 @@ $$
 \end{aligned}
 $$
 
-which gives carries to at most $\lfloor \log_B(N + 2^m) \rfloor + 3$ positions to the left of position $N + 2^m$. Now multiply by $H$ and sum $e + 1$ terms, to get carries at most to position
+which gives carries to at most $\lfloor \log_B(N + 2^m)\rfloor + 3$ positions to the left of position $N + 2^m$. Now multiply by $H$ and sum $e + 1$ terms, to get carries at most to position
 
-$$\lfloor \log_B(N + 2^m) \rfloor + 4 + \lfloor \log_B H(e + 1) \rfloor.$$
+$$
+\lfloor \log_B(N + 2^m)\rfloor + 4 + \lfloor \log_B H(e + 1)\rfloor.
+$$
 
 As $m \to \infty$, these cannot come close to position $N$.
-
 It follows that the left-hand side of (13.2) looks, in base $B$, like
 
-[[figure: A horizontal four-cell diagram preceded by “...”: “0's”; “Expression of $c_e \cdot e!$”; “0's”; “Spillover from positions to right of $N+2^m$”. A curved arrow below points to the second cell and is labeled “The positions in interval $I$”.]]
+[[figure: A horizontal four-cell diagram preceded by “...”:
+“0’s”; “Expression of $c_e \cdot e!$”; “0’s”; “Spillover from positions to right of $N+2^m$”. A curved arrow below points to the second cell and is labeled “The positions in interval $I$”.]]
 
 while the right-hand side of (13.2) looks like
 
-[[figure: A horizontal four-cell diagram preceded by “...”: “0's”; “0's”; “0's”; “Spillover from positions to right of $N+2^m$”. A curved arrow below points to the second cell and is labeled “The positions in interval $I$”.]]
+[[figure: A horizontal four-cell diagram preceded by “...”:
+“0’s”; “0’s”; “0’s”; “Spillover from positions to right of $N+2^m$”. A curved arrow below points to the second cell and is labeled “The positions in interval $I$”.]]
 
 so they cannot be equal. ■
 
@@ -16302,7 +16573,7 @@ $$Z(f) = \{z \in \Omega : f(z) = 0\}.$$
 
 *Then either $Z(f) = \Omega$, or $Z(f)$ has no limit point in $\Omega$.*
 
-**Theorem 13.4.2** *Let $(a_n)_{n \geq 0}$ be the Thue–Morse sequence with values 0 and 1. Then the Thue–Morse number $\mathcal{T} = \sum_{n \geq 0} a_n 2^{-n}$ is transcendental.*
+**Theorem 13.4.2** *Let $(a_n)_{n \geq 0}$ be the Thue–Morse sequence with values 0 and 1. Then the Thue–Morse number $T = \sum_{n \geq 0} a_n 2^{-n}$ is transcendental.*
 
 *Proof.* First, we replace the sequence $(a_n)_{n\geq 0}$ by the sequence $(b_n)_{n\geq 0}$, where $b_n = 1 - 2a_n$. Now the sequence $(b_n)_{n\geq 0}$ takes the values $\pm 1$, and it suffices to show that the number $\sum_{n\geq 0} b_n2^{-n} = 2 - 2\sum_{n\geq 0}a_n2^{-n}$ is transcendental. We define for $|z| < 1$
 
@@ -16352,7 +16623,7 @@ $$
 
 Now we prove that the function $B(z)$ is transcendental over $\mathbb{Q}(z)$. Although the transcendence of $B$ can be seen as a consequence of more general results (see the Notes for more details), we give a direct elementary proof based upon the functional equation (13.5) satisfied by $B$.
 
-Suppose that $B$ is algebraic over $\mathbb{Q}(z)$. Then there exist an integer $d \geq 1$ and $d+1$ polynomials $Q_0, Q_1, \ldots, Q_d$, not all zero, such that
+Suppose that $B$ is algebraic over $\mathbb{Q}(z)$. Then there exist an integer $d \geq 1$ and $d + 1$ polynomials $Q_0, Q_1, \ldots, Q_d$, not all zero, such that
 
 $$
 \sum_{0 \leq k \leq d} Q_k(z)B^k(z)=0 \tag{13.10}
@@ -16388,7 +16659,9 @@ $$
 (1-z)^{u+v+d}P_d(z)(1+z)^uP_0(z^2)=(1-z)^{u+v}(1+z)^vP_d(z^2)P_0(z),
 $$
 
-giving a contradiction when we divide this identity by $(1-z)^{u+v}$ and set $z = 1$. $\blacksquare$
+giving a contradiction when we divide this identity by $(1-z)^{u+v}$ and set $z = 1$.
+
+$\blacksquare$
 
 We are now ready to show that the number $B(\frac{1}{2})$ is transcendental. Let us suppose that $B(\frac{1}{2})$ is algebraic of degree $g$. Let $N$ be a fixed integer such that $N > 2g$. We claim that it is possible to find $N + 1$ polynomials $P_0, P_1, \ldots, P_N$, with integer coefficients and not all 0, such that $\deg P_k \leq N$ for all $k \leq N$ and
 
@@ -16396,7 +16669,7 @@ $$
 \sum_{0 \leq k \leq N} P_k(z)B(z)^k=R(z)
 $$
 
-for all $z$ with $|z| < 1$, where the formal power series $R$ can be written $R(z) = z^{N^2}\sum_{k \geq 0} r_kz^k$, i.e., the first $N^2$ coefficients of $R$ are zero. This is indeed possible, since the coefficients of the $P_k$'s are $(N + 1)^2$ unknowns, and the condition on $R$ gives rise to $N^2$ linear homogeneous equations with integer coefficients.
+for all $z$ with $|z| < 1$, where the formal power series $R$ can be written $R(z) = z^{N^2}\sum_{k\geq 0} r_kz^k$, i.e., the first $N^2$ coefficients of $R$ are zero. This is indeed possible, since the coefficients of the $P_k$'s are $(N + 1)^2$ unknowns, and the condition on $R$ gives rise to $N^2$ linear homogeneous equations with integer coefficients.
 
 Now we define polynomials $P_{m,k}$, for $m \geq 1$ and $0 \leq k \leq N$, by
 
@@ -16434,7 +16707,8 @@ $$
 \tag{13.15}
 $$
 
-then these polynomials $\widetilde{P}_m$ have their coefficients in $\mathbb{Z}$, since $P_{m,k}$ is a polynomial with integer coefficients of degree $\leq N2^{2^m}$, and $W_m$ is a polynomial with integer coefficients of degree $2^m - 1$. Hence the product $P_{m,k}W_m^{N-k}$ is a polynomial with integer coefficients of degree $< N2^{2^{m+1}}$. Furthermore the polynomials $\widetilde{P}_m$ satisfy $\|\widetilde{P}_m\| \leq M2^{N2^{m+1}}$ for $m \geq 1$.
+then these polynomials $\widetilde{P}_m$ have their coefficients in $\mathbb{Z}$, since $P_{m,k}$ is a polynomial with integer coefficients of degree $\leq N2^{2^m}$, and $W_m$ is a polynomial with integer coefficients of degree $2^m - 1$. Hence the product $P_{m,k}W_m^{N-k}$ is a polynomial with integer coefficients of degree $< N2^{2^{m+1}}$. Furthermore the polynomials $\widetilde{P}_m$ satisfy
+$\|\widetilde{P}_m\| \leq M2^{N2^{m+1}}$ for $m \geq 1$.
 
 Then, defining $\beta = B\left(\frac{1}{2}\right)$, and putting $z = \frac{1}{2}$ in Eq. (13.14) and $z = B\left(\frac{1}{2}\right) = \beta$ in Eq. (13.15), we have
 
@@ -16469,7 +16743,8 @@ $$
 Since we chose $N > 2g$, Eq. (13.17) shows that
 
 $$
-\lim_{m\to\infty} \|\widetilde{P}_m\|^{g-1}|\widetilde{P}_m(\beta)| = 0. \tag{13.18}
+\lim_{m\to\infty} \|\widetilde{P}_m\|^{g-1}|\widetilde{P}_m(\beta)| = 0.
+\tag{13.18}
 $$
 
 But $\widetilde{P}_m(\beta) \ne 0$ for $m$ large enough. For if $\widetilde{P}_m(\beta)$ were equal to zero for infinitely many $m$, then Eq. (13.16) would imply that $R(2^{-2^m})$ was zero for infinitely many values of $m$. Then, by Theorem 13.4.1, $R$ would be zero, which, in view of the definition of $R$, would contradict the transcendence of the function $B$. This fact, the fact that $\deg \widetilde{P}_m = N$, Eq. (13.18), and Lemma 2.3.6 together prove that $\beta$ cannot be an algebraic number of degree $g$. $\blacksquare$
@@ -16496,7 +16771,7 @@ $$
 0 < |p'_n| \leq c_2 |p_n|^\lambda, \qquad 0 < |q'_n| \leq c_3 |q_n|^\mu
 $$
 
-*for all $n \geq 0$. Then*
+*for all $n \geq 0. Then*
 
 $$
 \rho \leq \lambda + \mu.
@@ -16504,48 +16779,61 @@ $$
 
 Note that the same hypotheses without the irreducibility of the fractions $p_n/q_n$ (i.e., there are infinitely many fractions $p_n/q_n$ but they may be not irreducible) yield the same conclusion.
 
-**Corollary 13.5.2** *Let $\xi$ be an irrational number. Suppose that, for every integer $n \geq 0$, the base-$k$ expansion of $\xi$ begins with $0.U_n V_n V_n V'_n$, where $U_n$ belongs to $\{0,1,\ldots,k-1\}^*$, $V_n$ belongs to $\{0,1,\ldots,k-1\}^+$, and the word $V'_n$* is a prefix of $V_n$. Furthermore suppose that $\lim_{n\to\infty}|V_n| = \infty$, and that there exist real numbers $0 \leq \alpha < \infty$ and $\beta > 0$ such that $\limsup_{n\to\infty}|U_n|/|V_n| = \alpha$ and $\liminf_{n\to\infty}|V'_n|/|V_n| = \beta$. Then $\xi$ is a transcendental number.
+**Corollary 13.5.2** *Let $\xi$ be an irrational number. Suppose that, for every integer $n \geq 0$, the base-$k$ expansion of $\xi$ begins with $0.U_n V_n V_n V'_n$, where $U_n$ belongs to $\{0,1,\ldots,k-1\}^*$, $V_n$ belongs to $\{0,1,\ldots,k-1\}^+$, and the word $V'_n$* *is a prefix of $V_n$. Furthermore suppose that $\lim_{n\to\infty}|V_n| = \infty$, and that there exist real numbers $0 \leq \alpha < \infty$ and $\beta > 0$ such that $\limsup_{n\to\infty}|U_n|/|V_n| = \alpha$ and $\liminf_{n\to\infty}|V'_n|/|V_n| = \beta$. Then $\xi$ is a transcendental number.*
 
-*Proof.* Let $r_n = |U_n|$, $s_n = |V_n|$, and $s'_n = |V'_n|$, so $\limsup_{n\to\infty} r_n/s_n = \alpha$ and $\liminf_{n\to\infty} s'_n/s_n = \beta$. Define $t_n$ to be the rational number whose base-$k$ expansion is $t_n = 0.U_nV_nV_nV_n\cdots$. Hence $t_n = p_n/k^{r_n}(k^{s_n} - 1)$ for some integer $p_n$. Note that
+*Proof.* Let $r_n = |U_n|$, $s_n = |V_n|$, and $s'_n = |V'_n|$, so $\limsup_{n\to\infty} r_n/s_n = \alpha$ and $\liminf_{n\to\infty} s'_n/s_n = \beta$. Define $t_n$ to be the rational number whose base-$k$ expansion is $t_n = 0.U_n V_n V_n V_n \cdots$. Hence $t_n = p_n/k^{r_n}(k^{s_n} - 1)$ for some integer $p_n$. Note that
 
-$$|\xi-t_n| \leq \frac{1}{k^{r_n+2s_n+s'_n}}.$$
+$$
+|\xi - t_n| < \frac{1}{k^{r_n+2s_n+s'_n}}.
+$$
 
 Now,
 
-$$\liminf_{n\to\infty}\frac{s_n}{r_n+s_n}=\left(\limsup_{n\to\infty}\frac{r_n+s_n}{s_n}\right)^{-1}=\frac{1}{1+\alpha}$$
+$$
+\liminf_{n\to\infty}\frac{s_n}{r_n+s_n}=\left(\limsup_{n\to\infty}\frac{r_n+s_n}{s_n}\right)^{-1}=\frac{1}{1+\alpha}
+$$
 
 and
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \liminf_{n\to\infty}\frac{r_n+2s_n+s'_n}{r_n+s_n}
 &=1+\liminf_{n\to\infty}\frac{s_n}{r_n+s_n}+\liminf_{n\to\infty}\frac{s'_n}{r_n+s_n}\\
 &\geq 1+\left(1+\liminf_{n\to\infty}\frac{s'_n}{s_n}\right)\left(\liminf_{n\to\infty}\frac{s_n}{r_n+s_n}\right)\\
 &=1+(1+\beta)\frac{1}{1+\alpha}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Hence there exist two positive real numbers $\mu$, $\rho$ such that
 
-$$1+\frac{s_n}{r_n+s_n}<1+\mu<\rho<\frac{r_n+2s_n+s'_n}{r_n+s_n} \tag{13.19}$$
+$$
+1+\frac{s_n}{r_n+s_n}<1+\mu<\rho<\frac{r_n+2s_n+s'_n}{r_n+s_n} \tag{13.19}
+$$
 
-for infinitely many $n$. With this choice of $\mu$ and $\rho$, let us take $p'_n=p_n$, $\lambda=1$, $c_2=1$, $q'_n=k^{s_n}-1$. Let us choose the primes $\omega_{r'+1},\ldots,\omega_{r'+r''}$ to be the prime divisors of $k$. Finally, defining $e_{r'+1},\ldots,e_{r'+r''}$ by $k^{r_n}=\prod_{i=r'+1}^{r'+r''}\omega_j^{e_j}$, we can apply Ridout's theorem and deduce that $\rho\leq\lambda+\mu$, which contradicts Eq. (13.19). Hence $\xi$ is transcendental. (Note that the $t_n$'s are not necessarily in their irreducible forms, but there are an infinite number of them, since the sequence $(t_n)_n$ converges to $\xi$, which is irrational from the hypothesis.) ■
+for infinitely many $n$. With this choice of $\mu$ and $\rho$, let us take $p'_n=p_n$, $\lambda=1$, $c_2=1$, $q'_n=k^{s_n}-1$. Let us choose the primes $\omega_{r'+1},\cdots,\omega_{r'+r''}$ to be the prime divisors of $k$. Finally, defining $e_{r'+1},\cdots,e_{r'+r''}$ by $k^{r_n}=\prod_{i=r'+1}^{r'+r''}\omega_j^{e_j}$, we can apply Ridout’s theorem and deduce that $\rho\leq\lambda+\mu$, which contradicts Eq. (13.19). Hence $\xi$ is transcendental. (Note that the $t_n$'s are not necessarily in their irreducible forms, but there are an infinite number of them, since the sequence $(t_n)_n$ converges to $\xi$, which is irrational from the hypothesis.) ■
 
 Now we are ready for a theorem giving the transcendence of some real numbers whose base-$k$ expansions are fixed points of morphisms.
 
 **Theorem 13.5.3** *If the expansion of the real number $\xi$ in some integer base $k \geq 2$ is a non-ultimately-periodic fixed point of a morphism $\sigma$ that either has constant length or is primitive, and if furthermore this expansion contains an overlap, then the number $\xi$ is transcendental.*
 
-*Proof.* First, we note that we can suppose without loss of generality that $0 < \xi < 1$. We then write the base-$k$ expansion of $\xi$ as $\xi = 0.UVVa,\ldots$, where $U$ and $V are finite words, and $a$ is the first letter of $V$. Since the expansion of $\xi$ is a fixed point of the morphism $\sigma$, this expansion also begins with $\sigma^n(U)\sigma^n(V)\sigma^n(V)\sigma^n(a)$ for every $n \geq 1$. We can apply the previous corollary with $U_n = \sigma^n(U)$, $V_n = \sigma^n(V)$, and $V'_n = \sigma^n(a)$. What remains to prove is that $|V_n|$ tends to infinity, that $\limsup_{n \rightarrow \infty} |U_n|/|V_n| < +\infty$, and that $\liminf_{n \rightarrow \infty} |V'_n|/|V_n| > 0$. These results are consequences of the asymptotic behavior $|\sigma^n(W)| \sim c(W)\ell^n$, where $c(W)$ is a positive constant and $\ell$ is the dominant eigenvalue of the incidence matrix of the morphism $\sigma$, when $\sigma$ is primitive; see Proposition 8.4.1. In the case where $\sigma$ has constant length $d \geq 2$, then easily $\ell = d$, and $c(W) = |W|$. ■
+*Proof.* First, we note that we can suppose without loss of generality that $0 < \xi < 1$. We then write the base-$k$ expansion of $\xi$ as $\xi = 0.UVVa,\cdots$, where $U$ and $V are finite words, and $a$ is the first letter of $V$. Since the expansion of $\xi$ is a fixed point of the morphism $\sigma$, this expansion also begins with $\sigma^n(U)\sigma^n(V)\sigma^n(V)\sigma^n(a)$ for every $n \geq 1$. We can apply the previous corollary with $U_n = \sigma^n(U)$, $V_n = \sigma^n(V)$, and $V'_n = \sigma^n(a)$. What remains to prove is that $|V_n|$ tends to infinity, that $\limsup_{n\to\infty}|U_n|/|V_n| < +\infty$, and that $\liminf_{n\to\infty}|V'_n|/|V_n| > 0$. These results are consequences of the asymptotic behavior $|\sigma^n(W)| \sim c(W)\ell^n$, where $c(W)$ is a positive constant and $\ell$ is the dominant eigenvalue of the incidence matrix of the morphism $\sigma$, when $\sigma$ is primitive; see Proposition 8.4.1. In the case where $\sigma$ has constant length $d \geq 2$, then easily $\ell = d$, and $c(W) = |W|$.
+
+■
 
 We can now state a transcendence result for positive real numbers whose base-$k$ expansions are certain fixed points of morphisms.
 
 **Theorem 13.5.4** *Let $x$ be a positive irrational real number whose base-$k$ expansion is a fixed point of a morphism on the alphabet $\{0, 1\}$. If the morphism either has constant length $\geq 2$ or is primitive, then the number $x$ is transcendental.*
 
-*Proof.* We can suppose that the number $x$ satisfies $0 < x < 1$. Let us suppose that $x$ is irrational. If the sequence of base-$k$ digits of $x$ contains an overlap, we can apply Theorem 13.5.3, and the number $x$ is transcendental. If this sequence contains no overlap, we can apply Theorem 1.7.9 to conclude that this sequence is either the Thue–Morse sequence beginning with 0 or the Thue–Morse sequence beginning with 1: the morphism that fixes the sequence of digits of $x$ is either of constant length $\geq 2$ or primitive, hence nontrivial. But then the number $x$ is either the Thue–Morse number $t = 0.110100110010110 \cdots$ or $2 - t$, and we proved the number $t$ transcendental in Section 13.4 above. ■
+*Proof.* We can suppose that the number $x$ satisfies $0 < x < 1$. Let us suppose that $x$ is irrational. If the sequence of base-$k$ digits of $x$ contains an overlap, we can apply Theorem 13.5.3, and the number $x$ is transcendental. If this sequence contains no overlap, we can apply Theorem 1.7.9 to conclude that this sequence is either the Thue–Morse sequence beginning with 0 or the Thue–Morse sequence beginning with 1: the morphism that fixes the sequence of digits of $x$ is either of constant length $\geq 2$ or primitive, hence nontrivial. But then the number $x$ is either the Thue–Morse number $t = 0.110100110010110 \cdots$ or $2 - t$, and we proved the number $t$ transcendental in Section 13.4 above.
+
+■
 
 ### 13.6 Transcendence of Characteristic Real Numbers
 
 As we have seen in Section 9.1, with each irrational real number $\theta$, $0 < \theta < 1$, we can associate an infinite word of 0’s and 1’s, called the characteristic word. We can consider the characteristic word as defining the base-$b$ expansion of a real number. A natural question is, are these numbers transcendental? The following theorem shows that the answer is yes.
 
-**Theorem 13.6.1** *Let $\theta$ be an irrational real number with $0 < \theta < 1$. Let its associated characteristic word be*
+**Theorem 13.6.1** *Let $\theta$ be an irrational real number with $0 < \theta < 1$. Let its asso-
+ciated characteristic word be*
 
 $$
 \mathbf{f}_\theta = f_1 f_2 f_3 \cdots
@@ -16557,7 +16845,7 @@ $$
 \alpha = \sum_{i \geq 1} f_i b^{-i}.
 $$
 
-*Then $\alpha$ is a transcendental number.*
+*Then $\alpha$ is a transcendental number:*
 
 *Proof.* The idea is to show that $\alpha$ can be well approximated by rationals. The rational numbers we use are those whose base-$b$ expansions are of the form
 
@@ -16575,11 +16863,21 @@ In case (b), we have $a_{i+1} = 1$ for all $i$ sufficiently large. In this case,
 
 ### 13.7 The Thue–Morse Continued Fraction
 
-An old, still-unsolved conjecture asserts that a positive real number whose continued fraction expansion has bounded partial quotients cannot be algebraic of degree $\geq 3$, even in the case where the quotients are, say 1 and 2. In the case where these quotients satisfy extra conditions some results are known. We will prove here that the continued fraction $[0, 1, 2, 2, 1, 2, 1, 1, 2, \ldots]$, whose partial quotients are given by the Thue–Morse sequence on the alphabet $\{1, 2\}$, is transcendental.
+An old, still-unsolved conjecture asserts that a positive real number whose contin-
+ued fraction expansion has bounded partial quotients cannot be algebraic of degree
+$\geq 3$, even in the case where the quotients are, say 1 and 2. In the case where these
+quotients satisfy extra conditions some results are known. We will prove here
+that the continued fraction $[0, 1, 2, 2, 1, 2, 1, 1, 2, \ldots]$, whose partial quotients
+are given by the Thue–Morse sequence on the alphabet $\{1, 2\}$, is transcendental.
 
-First, we state (without proof) a theorem of W. Schmidt that we will need. We recall the following definition: if $\xi$ is a root of the minimal equation $a\xi^2 + b\xi + c = 0$, with $a, b, c \in \mathbb{Z}$ and $\gcd(|a|, |b|, |c|) = 1$, the *height* $H(\xi)$ of $\xi$ is defined by $H(\xi) = \max(|a|, |b|, |c|)$.
+First, we state (without proof) a theorem of W. Schmidt that we will need. We
+recall the following definition: if $\xi$ is a root of the minimal equation $a\xi^2 + b\xi + c =
+0$, with $a, b, c \in \mathbb{Z}$ and $\gcd(|a|, |b|, |c|) = 1$, the *height* $H(\xi)$ of $\xi$ is defined by
+$H(\xi) = \max(|a|, |b|, |c|)$.
 
-**Theorem 13.7.1 (W. Schmidt)** *Let $x$ be a real number in $(0, 1)$. We suppose that $x$ is neither rational nor quadratic irrational. If there exist a real number $B > 3$ and infinitely many quadratic irrational numbers $\xi_k$ such that*
+**Theorem 13.7.1 (W. Schmidt)** *Let $x$ be a real number in $(0, 1)$. We suppose that
+$x$ is neither rational nor quadratic irrational. If there exist a real number $B > 3$ and
+infinitely many quadratic irrational numbers $\xi_k$ such that*
 
 $$|x - \xi_k| < H(\xi_k)^{-B},$$
 
@@ -16589,7 +16887,7 @@ The following proposition will prove useful.
 
 **Proposition 13.7.2**
 
-*(a) Let $\xi \in (0,1)$ be a number with periodic continued fraction expansion*
+*(a) Let $\xi \in (0, 1)$ be a number with periodic continued fraction expansion*
 
 $$
 \xi = [0, a_1, a_2, \ldots, a_k, a_1, a_2, \ldots, a_k, \ldots].
@@ -16597,7 +16895,7 @@ $$
 
 *Then the (quadratic irrational) number $\xi$ satisfies $H(\xi) \leq q_k$.*
 
-*(b) If $x, y \in (0,1]$ have the same first $k$ partial quotients $a_1, a_2, \ldots, a_k$, then*
+*(b) If $x, y \in (0, 1]$ have the same first $k$ partial quotients $a_1, a_2, \ldots, a_k$, then*
 
 $$
 |x-y| \leq \frac{1}{q_k^2}.
@@ -16609,7 +16907,7 @@ $$
 q_k \xi^2 + \xi(q_{k-1} - p_k) - p_{k-1} = 0.
 $$
 
-Since $\xi \in (0,1)$, we have $p_n \leq q_n$ for every $n \geq 1$; hence
+Since $\xi \in (0, 1)$, we have $p_n \leq q_n$ for every $n \geq 1$; hence
 
 $$
 H(\xi) \leq \max(q_k, |q_{k-1} - p_k|, p_{k-1}) \leq q_k.
@@ -16659,7 +16957,7 @@ $$
 [0,1,2,2,1,2,1,1,2,\ldots],
 $$
 
-*where the sequence of 1’s and 2’s is the Thue–Morse sequence on the alphabet $\{1,2\}$ that begins with 1. Define the norm $\|\cdot\|$ to be the $L^2$-norm on the $2\times2$ matrices. Define the matrices $A$ and $B$ by*
+*where the sequence of 1’s and 2’s is the Thue–Morse sequence on the alphabet $\{1,2\}$ that begins with 1. Define the norm $\|\cdot\|$ to be the $L^2$-norm on the $2\times2$ matrices. Define the matrices A and B by*
 
 $$
 A=\begin{bmatrix}1&1\\1&0\end{bmatrix},\qquad
@@ -16670,7 +16968,7 @@ $$
 
 *(a)* $\displaystyle\limsup_{n\to\infty}q_n^{1/n}\leq\sqrt{\|AB\|}$;
 
-*(b)* $\displaystyle\liminf_{n\to\infty}q_{5\cdot2^k}^{\frac{1}{5\cdot2^k}}\geq\sqrt{\rho(AB)}$, where $\rho(AB)$ is the spectral radius of the matrix $AB$,  
+*(b)* $\displaystyle\liminf_{n\to\infty}q_{5\cdot2^k}^{1/5\cdot2^k}\geq\sqrt{\rho(AB)}$, where $\rho(AB)$ is the spectral radius of the matrix $AB$,
 as defined in Section 3.3.
 
 *Proof.* (a): We have $q_0=1$ and $q_{-1}=0$, and hence
@@ -16911,7 +17209,7 @@ Show that $\sum_{i\geq 1} f(x_i)/2^i = \arctan(\frac{1}{2})/\pi$.
 
 7. Consider the set $T$ of real numbers $x$ that satisfy (a) $0 < x < 1$ and (b) $1 - x \leq \{2^k x\} \leq x$ for all $k \geq 0$. Show that the Thue–Morse real number $\mathcal{T}$ is the smallest accumulation point of $T$, as well as the smallest irrational point.
 
-8. (D. Wilson) Compute the appearance function $R'(n)$, $n = 1, 2, 3$, for the decimal expansions of the fractional parts of $\pi$ and $e$. What 1, 2, and 3-digit sequences $w$ maximize $R'(w)$?
+8. (D. Wilson) Compute the appearance function $R'(n)$, $n = 1, 2, 3$, for the decimal expansions of the fractional parts of $\pi$ and $e$. What 1-, 2-, and 3-digit sequences $w$ maximize $R'(w)$?
 
 9. Let $\mathcal{P}$ be the probability that a randomly chosen language $L$ over $\{0, 1\}$ contains at least one word of length $i$ for all $i \geq 0$. Here by “randomly chosen” we mean that each word $w$ appears in $L$ with probability $\frac{1}{2}$. Show that $\mathcal{P}$ and $\mathcal{T}$ (the Thue–Morse real number) are related.
 
@@ -16945,39 +17243,33 @@ Show that $\sum_{i\geq 1} f(x_i)/2^i = \arctan(\frac{1}{2})/\pi$.
 
 (a) Suppose $k, l$ are integers $\geq 2$ that are multiplicatively dependent. Show that if $\alpha$ is normal to base $k$, then it is normal to base $l$.
 
-(b) Show that the real number $0.123456789101112131415\ldots$ obtained by concatenating the base-10 representations of the integers together in increasing order is normal to base 10.
+(b) Show that the real number $0.123456789101112131415\cdots$ obtained by concatenating the base-10 representations of the integers together in increasing order is normal to base 10.
 
 (c) Show that the real number $0.2357111317192329\cdots$ obtained by concatenating the base-10 representations of the prime numbers together in increasing order is normal to base 10.
 
-(d) Show that the number
-$$
-\sum_{n\geq 0}3^{-2^n}2^{-3^{2^n}}
-$$
-is normal to base 2, and give an explicit description of its continued fraction expansion.
+(d) Show that the number $\sum_{n\geq 0}3^{-2^n}2^{-3^{2^n}}$ is normal to base 2, and give an explicit description of its continued fraction expansion.
 
 (e) Construct an irrational real number that is not normal to any base $k\geq 2$.
 
-20. Prove that
-$$
-\sum_{\substack{n\geq 1\\ n\ \mathrm{squarefree}}} n2^{-n}
-$$
-is irrational.
+20. Prove that $\sum_{\substack{n\geq 1\\ n\ \mathrm{squarefree}}} n2^{-n}$ is irrational.
 
-21. Let $\mathbf{t}=t_0t_1t_2\cdots$ be the Thue–Morse sequence, and let $\alpha$ be the unique real root in the interval $(1,2)$ of the equation $1=\sum_{n\geq 1}t_i x^{-i}$. Prove that $\alpha$ is transcendental.
+21. Let $\mathbf{t}=t_0t_1t_2\cdots$ be the Thue–Morse sequence, and let $\alpha$ be the unique real root in the interval $(1,2)$ of the equation $1=\sum_{n\geq 1}t_i x^{-i}$. Prove that $\alpha$ is trans-
+cendental.
 
 22. Show how to handle the small problem at the end of the proof of Lemma 13.1.4.
 
-23. In analogy with the set of real numbers $L(k,b)$, define $P(k,p)$ to be the set of $p$-adic numbers $\sum_{i\geq -i_0}a_i p^i$ such that the sequence $(a_i)_{i>0}$ is $k$-automatic. Prove the analogues of Theorems 13.1.3, 13.1.5, and 13.1.6 for $P(k,p)$.
+23. In analogy with the set of real numbers $L(k, b)$, define $P(k, p)$ to be the set of $p$-adic numbers $\sum_{i\geq -i_0}a_i p^i$ such that the sequence $(a_i)_{i>0}$ is $k$-automatic. Prove the analogues of Theorems 13.1.3, 13.1.5, and 13.1.6 for $P(k, p)$.
 
 ### 13.9 Open Problems
 
 1. Prove or disprove: every number whose base-$b$ expansion is a morphic sequence is either rational or transcendental. (Remarks: This conjecture, together with its more restricted form where we consider only $k$-automatic sequences instead of general morphic sequences, is the most difficult and important open problem in the area. Partial results have been given above in Section 13.5. See the Notes to Section 13.4 below for more information about the $k$-automatic case.)
 
-2. Provide an explicit example of an automatic real $r\ne 0$ such that $1/r$ is not automatic. (Remark: Applying Corollary 13.2.4 gives three numbers, at least one of which fulfills the desired conditions, but currently we do not know which.)
+2. Provide an explicit example of an automatic real $r\ne 0$ such that $1/r$ is not auto-
+matic. (Remark: Applying Corollary 13.2.4 gives three numbers, at least one of which fulfills the desired conditions, but currently we do not know which.)
 
-3. Show that $\log 2$ is not a $2$-automatic real. (Remark: Perhaps the identity $\log 2=\sum_{n\geq 1}1/(n\cdot 2^n)$ will prove useful.)
+3. Show that $\log 2$ is not a 2-automatic real. (Remark: Perhaps the identity $\log 2=\sum_{n\geq 1}1/(n\cdot 2^n)$ will prove useful.)
 
-4. Show that $\pi$ is not a $2$-automatic real. (Remark: Perhaps the identity
+4. Show that $\pi$ is not a 2-automatic real. (Remark: Perhaps the identity
 
 $$
 \pi=\sum_{n\geq 0}\left(\frac{4}{8n+1}-\frac{2}{8n+4}-\frac{1}{8n+5}-\frac{1}{8n+6}\right)\left(\frac{1}{16}\right)^n,
@@ -16987,11 +17279,14 @@ due to Bailey, Borwein, and Plouffe [1997], will prove useful.)
 
 5. In the novel *Microserfs* by Douglas Coupland, there is a scene where the two main characters recite the decimal digits of $\pi$ in unison. The digits they say are 470183890341. Where is the first occurrence of this block of digits in the decimal expansion of $\pi$? (Remark: The web site http://pi.nersc.gov allows you to search for patterns in the base-2 expansion of $\pi$.)
 
-6. Consider the class of real numbers whose base-$k$ expansion is a morphic sequence. Is it true that this class is closed under addition? Multiplication?
+6. Consider the class of real numbers whose base-$k$ expansion is a morphic se-
+quence. Is it true that this class is closed under addition? Multiplication?
 
 7. Let $b_1, b_2 \geq 2$ be multiplicatively independent integers. Prove or disprove:
 
-$$L(k, b_1) \cap L(k, b_2) = \mathbb{Q}.$$
+$$
+L(k, b_1) \cap L(k, b_2) = \mathbb{Q}.
+$$
 
 8. Consider the real number $r$ whose base-2 expansion is given by $h^\omega(0)$, where $h$ maps $0 \to 010$, and $1 \to 11$. Is $r$ transcendental?
 
@@ -17067,7 +17362,7 @@ $$
 
 Figure 14.1: The Array $\mathbf{s}$, the Sierpiński Carpet.
 
-[[figure: a black square array with recursively arranged white square holes forming a Sierpiński carpet]]
+[[figure: a black-and-white square array with recursively arranged white square holes forming a Sierpiński carpet]]
 
 The Sierpiński carpet has a visually interesting pictorial interpretation, if we let $0$ represent a white square and $1$ represent a black square. Figure 14.1 displays the first 243 rows and columns of $\mathbf{s}$.
 
@@ -17159,7 +17454,9 @@ Just as in Section 5.2, we can show that this definition is robust, in the sense
 
 We can also generalize the notion of $k$-kernel to two-dimensional arrays. We write
 
-$$K_{k,l}(\mathbf{u})=\{(u_{k^a\cdot m+r,l^a\cdot n+s})_{m,n\geq 0}:a\geq 0,\ 0\leq r<k^a,\ 0\leq s<l^a\}$$
+$$
+K_{k,l}(\mathbf{u})=\{(u_{k^a\cdot m+r,l^a\cdot n+s})_{m,n\geq 0}:a\geq 0,\ 0\leq r<k^a,\ 0\leq s<l^a\}
+$$
 
 for a two-dimensional array $\mathbf{u}=(u_{n,m})_{m,n\geq 0}$. If $k=l$, we sometimes write $K_k$ instead of $K_{k,k}$.
 
@@ -17167,22 +17464,30 @@ for a two-dimensional array $\mathbf{u}=(u_{n,m})_{m,n\geq 0}$. If $k=l$, we som
 
 *Proof.* (Sketch.) $\Longrightarrow$: Suppose that $(u_{n,m})_{m,n\geq 0}$ is $[k,l]$-automatic. Then it can be proved (in analogy with Theorem 5.2.3) that there exists a DFAO $(Q,\Sigma,\delta,q_0,\Delta,\tau)$ such that
 
-$$u_{m,n}=\tau\left(\delta\left(q_0,(m,n)_{k,l}^R[0,0]^t\right)\right)$$
+$$
+u_{m,n}=\tau\left(\delta\left(q_0,(m,n)_{k,l}^R[0,0]^t\right)\right)
+$$
 
 for all $t\geq 0$. Now let $w$ be a word over $(\{0,1,2,\ldots,k-1\}\times\{0,1,\ldots,l-1\})^*$ such that
 
-$$|w|=a\quad\text{and}\quad [w]_{k,l}=(i,j).$$
+$$
+|w|=a\quad\text{and}\quad [w]_{k,l}=(i,j).
+$$
 
 Define $q=\delta(q_0,w^R)$. Since for $(m,n)\ne(0,0)$ we have
 
-$$((k^a\cdot m+i,l^a\cdot n+j))_{k,l}=(m,n)_{k,l}w,$$
+$$
+((k^a\cdot m+i,l^a\cdot n+j))_{k,l}=(m,n)_{k,l}w,
+$$
 
 it follows that
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \delta(q_0,(k^a\cdot m+i,l^a\cdot n+j)_{k,l}^R)&=\delta(\delta(q_0,w^R),(m,n)_{k,l}^R)\\
 &=\delta(q,(m,n)_{k,l}^R),
-\end{aligned}$$
+\end{aligned}
+$$
 
 except possibly when $(m,n)=(0,0)$. Hence, except possibly at $(m,n)=(0,0)$, the subsequence $(u_{k^a\cdot m+i,l^a\cdot n+j})_{m,n\geq 0}$ is accepted by the same $[k,l]$-DFAO, but with $q$ replacing $q_0$ as the start state. Hence $|K_{k,l}(\mathbf{u})|$ is finite.
 
@@ -17190,7 +17495,9 @@ $\Longleftarrow$: Follow Theorem 6.6.2. $\blacksquare$
 
 Similarly, we can generalize the notion of uniform morphism to two dimensions (and higher). If
 
-$$A=(a_{ij})_{\substack{0\leq i<m\\0\leq j<n}}$$
+$$
+A=(a_{ij})_{\substack{0\leq i<m\\0\leq j<n}}
+$$
 
 is an $m\times n$ matrix with entries in $\Sigma$, and $\varphi:\Sigma\to\Delta^{k\times l}$ is a $[k,l]$-uniform matrix-valued morphism, i.e., a map sending each letter in $\Sigma$ to an $k\times l$ matrix, then $\varphi(A)$ is a $km \times ln$ matrix given by
 
@@ -17233,7 +17540,7 @@ We now show that the class of $k$-automatic two-dimensional arrays is closed und
 
 **Theorem 14.2.6** *Let $\mathbf{s}=(s_{m,n})_{m,n\geq 0}$ be a $k$-automatic two-dimensional array. Then:*
 
-(a) If $a$, $b$, $c$, $d$, $e$, $f$ are integers with $a,b,d,e\geq 0$, the two-dimensional array
+*(a) If $a$, $b$, $c$, $d$, $e$, $f$ are integers with $a,b,d,e\geq 0$, the two-dimensional array*
 
 $$
 (s_{am+bn+c,dm+en+f})_{m,n\geq 0}
@@ -17243,9 +17550,9 @@ Figure 14.4: Reverend Back’s Abbey Floor.
 
 [[figure: dense black-and-white checkerboard pattern inside a rectangular border]]
 
-*is also $k$-automatic (where, as usual, entries corresponding to negative indexes are deemed to be $0$).*
+*is also $k$-automatic (where, as usual, entries corresponding to negative indexes are deemed to be 0).*
 
-*(b) If $a$, $b$, $c$, $d$ are integers with $a, c \geq 0$, the sequence $(s_{an+b,cn+d})_{n \geq 0}$ is $k$-automatic.*
+*(b) If $a$, $b$, $c$, $d$ are integers with $a, c \geq 0$, the sequence $(s_{an+b,cn+d})_{n\geq 0}$ is $k$-automatic.*
 
 *Proof.* (a): It is possible to prove this using a method similar to the proof of Theorem 6.8.1, but here we sketch a different proof.
 
@@ -17255,19 +17562,19 @@ The idea is to use the technique of Theorem 6.8.6. Roughly speaking, on input $(
 
 We give a sort of converse of this theorem below.
 
-**Theorem 14.2.7** *Let $(s_{m,n})_{m,n \geq 0}$ be a two-dimensional array with values in a finite set such that there exist two integers $a \geq 1$ and $b \geq 1$ for which all the sequences $(s_{am+c,bn+d})_{m,n \geq 0}$ with $c \in \{0, 1, \ldots, a - 1\}$, $d \in \{0, 1, \ldots, b - 1\}$ are $k$-automatic for some integer $k \geq 2$. Then the two-dimensional array $(s_{m,n})_{m,n \geq 0}$ itself is $k$-automatic.*
+**Theorem 14.2.7** *Let $(s_{m,n})_{m,n\geq 0}$ be a two-dimensional array with values in a finite set such that there exist two integers $a \geq 1$ and $b \geq 1$ for which all the sequences $(s_{am+c,bn+d})_{m,n\geq 0}$ with $c \in \{0, 1, \ldots , a - 1\}$, $d \in \{0, 1, \ldots , b - 1\}$ are $k$-automatic for some integer $k \geq 2$. Then the two-dimensional array $(s_{m,n})_{m,n\geq 0}$ itself is $k$-automatic.*
 
 *Proof.* Our proof will mimic the proof of the analogous claim for the one-dimensional case. We first note that it suffices to prove the following assertions.
 
-(a) If $(w_{am+c,n})_{m,n \geq 0}$ is $k$-automatic for every $c \in \{0, 1, \ldots, a - 1\}$, then $(w_{m,n})_{m,n \geq 0}$ is $k$-automatic.
+(a) If $(w_{am+c,n})_{m,n\geq 0}$ is $k$-automatic for every $c \in \{0, 1, \ldots , a - 1\}$, then $(w_{m,n})_{m,n\geq 0}$ is $k$-automatic.
 
-(b) If $(w_{m,bn+d})_{m,n\geq 0}$ is $k$-automatic for every $d \in \{0,1,\ldots,b-1\}$, then $(w_{m,n})_{m,n\geq 0}$ is $k$-automatic.
+(b) If $(w_{m,bn+d})_{m,n \geq 0}$ is $k$-automatic for every $d \in \{0,1,\ldots,b-1\}$, then $(w_{m,n})_{m,n \geq 0}$ is $k$-automatic.
 
 If (a) and (b) are proved, let $(s_{m,n})_{m,n\geq 0}$ be a sequence that has the property given in Theorem 14.2.7 above. Then for every fixed $d \in [0,b-1]$ the sequence $(s_{am+c,bn+d})_{m,n\geq 0}$ is $k$-automatic for any $c \in [0,a-1]$. By (a) the sequence $(s_{m,bn+d})_{m,n\geq 0}$ is $k$-automatic for all $d \in [0,b-1]$. Now, (b) implies that $(s_{m,n})_{m,n\geq 0}$ is $k$-automatic.
 
 We conclude the proof by showing the validity of (a) and (b). It suffices to prove (a). Suppose that, for some integer $k \geq 2$, for some integer $a \geq 2$, and for every $c \in \{0,1,\ldots,a-1\}$, the sequence $(w_{am+c,n})_{m,n\geq 0}$ is $k$-automatic. To prove that the sequence $\mathbf{w}=(w_{m,n})_{m,n\geq 0}$ itself is $k$-automatic, we have to prove that its $k$-kernel, i.e., the set of subsequences
 
-$$\{(w_{k^\alpha m+\beta,k^\alpha n+\gamma})_{m,n\geq 0}:\alpha\geq 0,\ 0\leq\beta,\gamma\leq k^\alpha-1\}$$
+$$\{(w_{k^\alpha m+\beta,k^\alpha n+\gamma})_{m,n \geq 0}:\alpha\geq 0,\ 0\leq\beta,\gamma\leq k^\alpha-1\}$$
 
 is finite. Therefore it suffices to prove that there are only finitely many sequences of the form
 
@@ -17309,13 +17616,13 @@ $$
 G(X,Y) = \sum_{\substack{m\geq 0\\n\geq 0}} u_{m,n}X^mY^n \in F[[X,Y]].
 $$
 
-We say that $G$ is algebraic if (as before) there exist polynomials $p_0, p_1, \dots, p_r \in F[X,Y]$ such that
+We say that $G$ is algebraic if (as before) there exist polynomials $p_0, p_1, \ldots, p_r \in F[X,Y]$ such that
 
 $$
 \sum_{0\leq i\leq r} p_i(X,Y)G^i(X,Y) = 0.
 $$
 
-**Theorem 14.4.1** *Let $p$ be a prime number. The sequence $(u_{m,n})_{m,n\geq 0}$, over $\Delta$, is $p$-automatic if and only if there exists an integer $n \geq 1$ and an injective map *$b : \Delta \to GF(p^a)$ such that*
+**Theorem 14.4.1** *Let $p$ be a prime number. The sequence $(u_{m,n})_{m,n\geq 0}$, over $\Delta$, is $p$-automatic if and only if there exists an integer $n \geq 1$ and an injective map* *$b : \Delta \to GF(p^a)$ such that*
 
 $$
 \sum_{\substack{m \geq 0 \\ n \geq 0}} b(u_{m,n})X^mY^n
@@ -17437,7 +17744,7 @@ Hence each of the double sequences $\mathbf{a}_1$, $\mathbf{a}_2$, $\mathbf{a}_3
 
 On the other hand, if the four double sequences are 2-automatic, then each of the
 fibers $I_2(\mathbf{a}_1, d)$, $I_2(\mathbf{a}_2, d)$, $I_2(\mathbf{a}_3, d)$, and $I_2(\mathbf{a}_4, d)$ is regular, for all $d \in \Delta$. Hence the
-transductions of these sets into the corresponding representations in base $-1 + i are regular. The unions of the fibers corresponding to the four quadrants are regular, and hence the sequence $(a_z)_{z\in\mathbb{Z}[i]}$ is $(-1+i)$-automatic. This completes the sketch of the argument.
+transductions of these sets into the corresponding representations in base $-1 + i are regular. The unions of the fibers corresponding to the four quadrants are regular, and hence the sequence $(a_z)_{z\in\mathbb{Z}[i]}$ is $(-1 + i)$-automatic. This completes the sketch of the argument.
 
 Now we describe a transducer $M=(Q,\Sigma,\delta,q_0,\Delta,\tau)$ that converts its input from base 2 to base $-1+i$. (Actually, there are four separate transducers, depending on the quadrant of the input. These transducers differ only in the choice of the initial state. However, it is easier to speak of there being only one transducer.)
 
@@ -17563,7 +17870,8 @@ $$
 where
 
 $$
-(s'_x,s'_y)=\begin{cases}
+(s'_x,s'_y)=
+\begin{cases}
 (-1,1) & \text{if }(s_x,s_y)=(1,1),\\
 (-1,-1) & \text{if }(s_x,s_y)=(1,-1),\\
 (1,1) & \text{if }(s_x,s_y)=(-1,1),\\
@@ -17605,7 +17913,7 @@ Note that the base-$(-1+i)$ expansion of a Gaussian integer $x+iy$ may be slight
 
 To complete the proof, it suffices to show that we can determine the sign of the real and imaginary parts of $z$ with a finite automaton, given the expansion $(z)_{-1+i}$ in base $-1+i$.
 
-To do this, we break the representation $(z)_{-1+i}^{R}=e_0e_1e_2\cdots e_{r-1}$ into groups of size 8, possibly padding with leading zeros at the right (most significant bit), if necessary:
+To do this, we break the representation $(z)^R_{-1+i}=e_0e_1e_2\cdots e_{r-1}$ into groups of size 8, possibly padding with leading zeros at the right (most significant bit), if necessary:
 
 $$
 \begin{array}{ccccc}
@@ -17677,16 +17985,16 @@ and the states and inputs are:
 
 | State | $z_i$ | Input | Output |
 |---|---|---|---|
-| $(0, 1, -1, 0, 0)$ | $z_0 = 1 - i$ | [1, 1] | 01 |
-| $(1, 1, 1, 1, 1)$ | $z_1 = i + 1$ | [0, 0] | 01 |
-| $(0, -1, 1, 0, 1)$ | $z_2 = i$ | [0, 0] | 11 |
+| $(0, 1, -1, 0, 0)$ | $z_0 = 1 - i$ | $[1,1]$ | $01$ |
+| $(1, 1, 1, 1, 1)$ | $z_1 = i + 1$ | $[0,0]$ | $01$ |
+| $(0, -1, 1, 0, 1)$ | $z_2 = i$ | $[0,0]$ | $11$ |
 | $(1, -1, -1, 0, 0)$ | $z_3 = 0$ |  |  |
 
 Hence the representation of $1-i$ in base $-1+i$ is $111010$.
 
 ### 14.6 The Pascal Triangle Modulo $d$
 
-In this section we study the two-dimensional array defined by taking the Pascal triangle modulo $d$, where $d$ is an integer $\geq 2$, i.e., the two-dimensional sequence $(\binom{m}{n})_{m,n\geq 0}$, with as usual $\binom{m}{n}=0$ if $m<n$. We begin with a general theorem.
+In this section we study the two-dimensional array defined by taking the Pascal triangle modulo $d$, where $d$ is an integer $\geq 2$, i.e., the two-dimensional sequence $\left(\binom{m}{n}\right)_{m,n\geq 0}$, with as usual $\binom{m}{n}=0$ if $m<n$. We begin with a general theorem.
 
 **Theorem 14.6.1** *Let $R(X)$, $G(X)$ be two polynomials in $\mathcal{R}[X]$, where $\mathcal{R}$ is a finite commutative ring with unit element. Suppose that there exists an integer $k\geq 2$ such that $R(X^k)=R^k(X)$. Then the sequence $(s_{m,n})_{m,n\geq 0}$ defined by $G(X)R(X)^n=\sum_{m\geq 0}s_{m,n}X^m$ is $k$-automatic.*
 
@@ -17699,7 +18007,7 @@ the sequence $\mathbf{s}$ belongs to $S$;
 the set $S$ is invariant under the maps $\varphi_{u,v}$ defined for $0\leq u,v\leq k-1$ and any sequence $\mathbf{w}=(w_{m,n})_{m,n\geq 0}$ by
 
 $$
-\varphi_{u,v}\left((w_{m,n})_{m,n\geq 0}\right)=\left((w_{km+u,kn+v})_{m,n\geq 0}\right).
+\varphi_{u,v}\left((w_{m,n})_{m,n\geq 0}\right)=\left((w_{km+u,kn+v})_{m,n\geq 0}\right) .
 $$
 
 Now, if $H$ is a polynomial in $\mathcal{R}[X]$, say $H(X)=\sum b_nX^n$, define $\Lambda_u(H)$, for $0\leq u\leq k-1$, to be the polynomial $\Lambda_u(H)(X)=\sum b_{kn+u}X^n$ (see Definition 12.2.1). Note that $\deg\Lambda_u(H)\leq\frac{\deg H}{k}$, and for two polynomials $A$ and $B$ we have $\Lambda_u(A(X)B(X^k))=B(X)\Lambda_u(A(X))$ (see Eq. (12.3)).
@@ -17714,7 +18022,7 @@ S:=\left\{\mathbf{a}=(a_{m,n})_{m,n\geq 0};\ \exists H\in\mathcal{R}[X],\ \deg H
 \sum_{m\geq 0}a_{m,n}X^m=H(X)R(X)^n\right\}.
 $$
 
-As $H$ belongs to a finite set of polynomials (the ring $\mathcal R$ is finite), the set $S$ is finite. This set contains the sequence $R$ (take $H=G$). Let us prove that $S$ is stable under the maps $\varphi_{u,v}$. Let $\mathbf{a}=(a_{m,n})_{m,n\geq 0}$ be a sequence in $S$, and let $H$ be such that $H(X)R(X)^n=\sum_{m\geq 0}a_{m,n}X^m$ for all $n\geq 0$. Then for all $v\leq k-1$ and for all integers $n$ we have that
+As $H$ belongs to a finite set of polynomials (the ring $\mathcal R$ is finite), the set $S$ is finite. This set contains the sequence $R$ (take $H=G$). Let us prove that $S$ is stable under the maps $\varphi_{u,v}$. Let $\mathbf a=(a_{m,n})_{m,n\geq 0}$ be a sequence in $S$, and let $H$ be such that $H(X)R(X)^n=\sum_{m\geq 0}a_{m,n}X^m$ for all $n\geq 0$. Then for all $v\leq k-1$ and for all integers $n$ we have that
 
 $$
 H(X)R(X)^{kn+v}
@@ -17790,7 +18098,7 @@ $$
 u_{2t} = u_t, \qquad u_{4t+1} = u_t, \qquad u_{4t+3} = 0.
 $$
 
-Hence the sequence is $2$-automatic, since its $2$-kernel is equal to
+Hence the sequence is 2-automatic, since its 2-kernel is equal to
 
 $$
 \{(u_t)_{t\geq 0}, (u_{2t+1})_{t\geq 0}, 0\}.
@@ -17834,7 +18142,7 @@ $$
 
 That would imply that $X$ divides $P$, which is not possible, since $P$ and $Q$ are coprime.
 
-Now suppose that the sequence $\left(\binom{n}{m}\bmod d\right)_{m,n\geq 0}$ is $k$-automatic for some integer $k\geq 2$, and remember that $d=2^a p^b$. By the same reasoning as in the first case, $k$ must be a power of $p$. On the other hand, the hypothesis implies that the one-dimensional sequence $\left(\binom{3t}{t}\bmod d\right)_{t\geq 0}$ is $k$-automatic (Theorem 14.2.6(b)). Hence, by projection, the sequence $\left(\binom{3t}{t}\bmod 2\right)_{t\geq 0}$ is $k$-automatic. Since it is $2$-automatic and not ultimately periodic, using Cobham’s theorem again, we have that $k$ must be a power of $2$, which is impossible. $\blacksquare$
+Now suppose that the sequence $\left(\binom{n}{m}\bmod d\right)_{m,n\geq 0}$ is $k$-automatic for some integer $k\geq 2$, and remember that $d=2^a p^b$. By the same reasoning as in the first case, $k$ must be a power of $p$. On the other hand, the hypothesis implies that the one-dimensional sequence $\left(\binom{3t}{t}\bmod d\right)_{t\geq 0}$ is $k$-automatic (Theorem 14.2.6(b)). Hence, by projection, the sequence $\left(\binom{3t}{t}\bmod 2\right)_{t\geq 0}$ is $k$-automatic. Since it is 2-automatic and not ultimately periodic, using Cobham’s theorem again, we have that $k$ must be a power of 2, which is impossible. $\blacksquare$
 
 ### 14.7 Exercises
 
@@ -17883,7 +18191,7 @@ $$
 1 & 1 \\
 1 & -1
 \end{pmatrix},
-\quad
+\qquad
 \varphi(-1) =
 \begin{pmatrix}
 -1 & -1 \\
@@ -17891,7 +18199,7 @@ $$
 \end{pmatrix}.
 $$
 
-(a) Define $H_n = \varphi^n(1) = (m_{i,j})_{0\leq i,j<2^n}$. Show that $m_{i,j} = (-1)^e$, where $e = \sum_{0\leq t<n} i_tj_t$ and $[i_{n-1}\cdots i_1i_0]_2=i$, $[j_{n-1}\cdots j_1j_0]_2=j$.
+(a) Define $H_n = \varphi^n(1) = (m_{i,j})_{0\leq i,j<2^n}$. Show that $m_{i,j} = (-1)^e$, where $e = \sum_{0\leq t<n} i_tj_t$ and $[i_{n-1}\cdots i_1i_0]_2 = i$, $[j_{n-1}\cdots j_1j_0]_2 = j$.
 
 (b) Show that $H_n$ is a Hadamard matrix, i.e., that $H_nH_n^T=2^nI$, where $I$ is the identity matrix. Conclude that $\det H_n=\pm 2^{n\cdot 2^{n-1}}$.
 
@@ -17985,7 +18293,7 @@ For another generalization of multidimensional automatic sequences, see Tamura [
 
 14.3 Allouche and Berthé [1997] studied the subword complexity of the two-dimensional array $\left(\binom{m}{n} \bmod d\right)_{m,n\geq 0}$. This was generalized by Berthé [2000a] to the subword complexity of the two-dimensional patterns generated by one-dimensional linear cellular automata. Also see Berthé and Vuillon [2000a].
 
-Nivat has conjectured the following analogue of Theorem 10.2.6: if there exists a pair $(m,n)$ that $p_{\mathbf{w}}(m,n)\leq mn$, then $\mathbf{w}$ has a periodicity vector. This conjecture is still open; for partial results see Epifanio, Koskas, and Mignosi [1999]. Cassaigne [1999b] classified the two-dimensional arrays with subword complexity $mn+1$. Also see Cassaigne [2000].
+Nivat has conjectured the following analogue of Theorem 10.2.6: if there exists a pair $(m,n)$ that $p_{\mathbf{w}}(m,n) \leq mn$, then $\mathbf{w}$ has a periodicity vector. This conjecture is still open; for partial results see Epifanio, Koskas, and Mignosi [1999]. Cassaigne [1999b] classified the two-dimensional arrays with subword complexity $mn+1$. Also see Cassaigne [2000].
 
 Peyrière [1987] studied the frequencies with which particular blocks appear in automatic two-dimensional arrays.
 
@@ -18023,7 +18331,7 @@ Our first theorem proves some basic results about automaticity.
 
 - *(a) For all $n \geq 0$ we have $A_L(n) \leq A_L(n + 1)$.*
 - *(b) $L$ is regular if and only if $A_L(n) = O(1)$.*
-- *(c) $A_L(n) = A_{\overline{L}}(n)$. *
+- *(c) $A_L(n) = A_{\overline{L}}(n)$.*
 
 [^1]: We say “a smallest” rather than “the smallest” because there may be many such DFAs.
 
@@ -18065,7 +18373,7 @@ We observe that $|w'_i| \leq n$ for $1 \leq i \leq r$. For if not, then $|w'_i| 
 
 We now define a DFA $M = (Q, \Sigma, \delta, q_0, F)$ as follows: we set $Q = \{q_1, q_2, \ldots, q_r\}$. We define $\delta$ as follows: for each $i$, $1 \leq i \leq r$, and each $a \in \Sigma$, we choose a $j$, $1 \leq j \leq r$, such that $w'_i a \sim_n w'_j$. Such a $j$ always exists because $S'$ is a maximal set of pairwise $n$-dissimilar words. There may be more than one such $j$, in which case we choose one arbitrarily. We then define $\delta(q_i, a) := q_j$. We choose a $k$ such that $\epsilon \sim_n w_k$, and define $q_0 := q_k$. Finally, we define $F := \{q_i : w'_i \in L\}$. We claim that $L(M) \cap \Sigma^{\leq n} = L \cap \Sigma^{\leq n}$.
 
-First, we extend the domain of $\delta$ to $Q \times \Sigma^*$ in the usual way. We now prove by induction of $|w|$ that if $\delta(q_0, w) = q_j$, then $w \sim_n w'_j$. This is clear for $|w| = 0$. Now assume the result is true for all strings of length $< i$; we prove it for $|w| = i$. Write $w = xa$ with $x \in \Sigma^*$, $a \in \Sigma$. By induction $\delta(q_0, x) = q_j$, where $x \sim_n w'_j$. We also have $|w'_j| \leq |x|$. Now $xa \sim_n w'_j a$ and $|w'_j a| \leq |xa|$. We have $\delta(q_j, a) = q_k$ for some $k$, $1 \leq k \leq r$. Then $w'_j a \sim_n w'_k$. Now from Lemma 15.1.3 we have $w'_k \sim_n xa$. But $\delta(q_0, xa) = q_k$, and the result follows.
+First, we extend the domain of $\delta$ to $Q \times \Sigma^*$ in the usual way. We now prove by induction of $|w|$ that if $\delta(q_0, w) = q_j$, then $w \sim_n w'_j$. This is clear for $|w| = 0$. Now assume the result is true for all strings of length $< i$; we prove it for $|w| = i$. Write $w = xa$ with $x \in \Sigma^*, a \in \Sigma$. By induction $\delta(q_0, x) = q_j$, where $x \sim_n w'_j$. We also have $|w'_j| \leq |x|$. Now $xa \sim_n w'_j a$ and $|w'_j a| \leq |xa|$. We have $\delta(q_j, a) = q_k$ for some $k$, $1 \leq k \leq r$. Then $w'_j a \sim_n w'_k$. Now from Lemma 15.1.3 we have $w'_k \sim_n xa$. But $\delta(q_0, xa) = q_k$, and the result follows.
 
 Now suppose $w \in L(M) \cap \Sigma^{\leq n}$. By the definition of acceptance in a DFA, there exists $q_j \in F$ such that $\delta(q_0, w) = q_j$. From the preceding paragraph we have $w \sim_n w'_j$, and so $wz \in L$ if and only if $w'_jz \in L$, for all $z$ with $|wz|, |w'_jz| \leq n$. Set $z = \epsilon$, and observe that $q_j \in F$ implies that $w'_j \in L$. Since $|w| \leq n$, it follows that $w \in L$.
 
@@ -18079,7 +18387,7 @@ The following is a basic result on automaticity.
 
 **Theorem 15.1.6** *Let $L \subseteq \Sigma^*$ be a nonregular language. Then $A_L(n) \geq (n + 3)/2$ for infinitely many non-negative integers $n$.*
 
-*Proof.* Assume the contrary. Since $A_L(n)$ is an increasing function of $n$ by Theorem 15.1.2 (a), there exists an integer $n_0$ such that $A_L(n) < (n + 3)/2$ for all $n > n_0$. Since $n$ is an integer, $A_L(n) \leq (n + 2)/2$ for all $n > n_0$. By Theorem 15.1.2(b) we know $A_L(n)$ is unbounded, so there exists $r > n_0$ such that $A_L(r + 1) > A_L(r)$. Let $M_r$ and $M_{r+1}$ be DFAs with $A_L(r)$ and $A_L(r + 1)$ states, respectively, such that $L(M_r)$ is an $r$th-order approximation to $L$ and $L(M_{r+1})$ is an $(r + 1)$th-order approximation to $L$. Since $A_L(r + 1) > A_L(r)$, there must be a shortest word $w$ accepted by one of $M_r, M_{r+1}$ that is rejected by the other. Clearly $|w| = r + 1$. By Exercise 4.5 we have $r + 1 \leq A_L(r) + A_L(r + 1) - 2$. Hence $r + 1 \leq (r + 2)/2 + (r + 3)/2 - 2 = r + \frac{1}{2}$, a contradiction. ■
+*Proof.* Assume the contrary. Since $A_L(n)$ is an increasing function of $n$ by Theorem 15.1.2 (a), there exists an integer $n_0$ such that $A_L(n) < (n + 3)/2$ for all $n > n_0$. Since $n$ is an integer, $A_L(n) \leq (n + 2)/2$ for all $n > n_0$. By Theorem 15.1.2(b) we know $A_L(n)$ is unbounded, so there exists $r > n_0$ such that $A_L(r + 1) > A_L(r)$. Let $M_r$ and $M_{r+1}$ be DFAs with $A_L(r)$ and $A_L(r + 1)$ states, respectively, such that $L(M_r)$ is an $r$th-order approximation to $L$ and $L(M_{r+1})$ is an $(r + 1)$th-order approximation to $L$. Since $A_L(r + 1) > A_L(r)$, there must be a shortest word $w$ accepted by one of $M_r$, $M_{r+1}$ that is rejected by the other. Clearly $|w| = r + 1$. By Exercise 4.5 we have $r + 1 \leq A_L(r) + A_L(r + 1) - 2$. Hence $r + 1 \leq (r + 2)/2 + (r + 3)/2 - 2 = r + \frac{1}{2}$, a contradiction. ■
 
 ## 15.2 Nondeterministic Automaticity
 
@@ -18091,7 +18399,8 @@ The following theorem gives the basic properties of nondeterministic automaticit
 
 (a) *for all $n \geq 0$ we have $N_L(n) \leq N_L(n + 1)$;*
 
-(b) $L$ is regular if and only if $N_L(n) = O(1)$;  
+(b) $L$ is regular if and only if $N_L(n) = O(1)$;
+
 (c) for all $n \geq 0$ we have $N_L(n) \leq A_L(n) \leq 2^{N_L(n)}$.
 
 *Proof.* Left to the reader as Exercise 4. ■
@@ -18106,7 +18415,7 @@ Figure 15.2: Plan for NFA Accepting $n$th-Order Approximation to $UNPAL$.
 
 Often number theory is useful in bounding $N_L(n)$. Consider the following example.
 
-**Example 15.2.3** Let $EQ = \{x \in \{0,1\}^* : |x|_0 = |x|_1\}$, the language of strings with the same number of 0's as 1's, and let $UNEQ = \overline{EQ}$. It is easy to prove that $A_{EQ}(n) = A_{UNEQ}(n) = n + 1$ for $n \geq 0$. We now prove that $N_{UNEQ}(n) = O((\log n)^2/(\log\log n))$. To nondeterministically accept an $n$th-order approximation, it suffices to guess a small prime $p$, and compute $|x|_0 - |x|_1 \pmod{p}$ by using a counter modulo $p$. The counter is implemented with a cycle of states, increasing the state number when a 0 is encountered, and decreasing it when a 1 is encountered. By Exercise 2.23 if $|x|_0 \ne |x|_1$ then there is a prime $p \leq 4.4\log n$ with $|x|_0 \not\equiv |x|_1 \pmod{p}$. The total number of states used by this construction is $1 + \sum_{p\leq 4.4\log n} p = O((\log n)^2/(\log\log n))$, using the estimate given in Theorem 2.13.2.
+**Example 15.2.3** Let $EQ = \{x \in \{0, 1\}^* : |x|_0 = |x|_1\}$, the language of strings with the same number of 0's as 1's, and let $UNEQ = \overline{EQ}$. It is easy to prove that $A_{EQ}(n) = A_{UNEQ}(n) = n + 1$ for $n \geq 0$. We now prove that $N_{UNEQ}(n) = O((\log n)^2/(\log\log n))$. To nondeterministically accept an $n$th-order approximation, it suffices to guess a small prime $p$, and compute $|x|_0 - |x|_1 \pmod{p}$ by using a counter modulo $p$. The counter is implemented with a cycle of states, increasing the state number when a 0 is encountered, and decreasing it when a 1 is encountered. By Exercise 2.23 if $|x|_0 \ne |x|_1$ then there is a prime $p \leq 4.4\log n$ with $|x|_0 \not\equiv |x|_1 \pmod{p}$. The total number of states used by this construction is $1 + \sum_{p\leq 4.4\log n} p = O((\log n)^2/(\log\log n))$, using the estimate given in Theorem 2.13.2.
 
 ### 15.3 Unary Automaticity
 
@@ -18191,11 +18500,15 @@ It is possible for a sequence that is $k$-automatic to have large automaticity r
 
 *Proof.* If $m = O(k^{id})$ then there exists a constant $c$ such that $m \leq ck^{id} - 1$. Let $i = \lfloor(\log_k n - \log_k c)/(d + 1)\rfloor$. Then
 
-$$\frac{1}{k}\left(\frac{n}{c}\right)^{1/(d+1)} < k^i \leq \left(\frac{n}{c}\right)^{1/(d+1)}.$$
+$$
+\frac{1}{k}\left(\frac{n}{c}\right)^{1/(d+1)} < k^i \leq \left(\frac{n}{c}\right)^{1/(d+1)}.
+$$
 
 By hypothesis there exists $m \leq ck^{id} - 1$ such that $s(k^i m + a) \neq s(k^i m + b)$. However,
 
-$$k^i m + a < (ck^{id} - 1)k^i + k^i = ck^{i(d+1)} \leq c(n/c) = n,$$
+$$
+k^i m + a < (ck^{id} - 1)k^i + k^i = ck^{i(d+1)} \leq c(n/c) = n,
+$$
 
 and a similar bound holds for $k^i m + b$. It follows that if a DFAO $M$ computes $s(j)$ correctly for all $j \leq n$, then it must compute different values for $k^i m + a$ and $k^i m + b$. Then, by Exercise 4.17 we have that $M$ must have at least $k^i$ different states. Hence $\mathcal{A}_s^k(n) \geq k^i = \Omega(n^{1/(d+1)}/k)$. $\blacksquare$
 
@@ -18205,7 +18518,7 @@ Recall that $\nu_2(n)$ is the exponent of the highest power of 2 that divides $n
 
 *Proof.* We leave it to the reader to verify that $(s(i))_{i \geq 0}$ is 2-automatic. Otherwise assume $k \geq 3$ is odd. If we can show that for all $a, b$ with $1 < a < b \leq k^i$ there exists $m < 4k^i$ such that $\nu_2(mk^i + a) \not\equiv \nu_2(mk^i + b) \pmod{2}$, then the desired result will follow by Lemma 15.4.2.
 
-To see this, let $b-a = 2^c \cdot t$, where $t$ is odd, and let $r = k^i$. Let
+To see this, let $b - a = 2^c \cdot t$, where $t$ is odd, and let $r = k^i$. Let
 
 $$
 m \equiv (2^{c+1} - b)r^{-1} \pmod{2^{c+2}};
@@ -18237,7 +18550,7 @@ Since $t$ is odd, we have $\nu_2(rm + a) = c$. Now $0 \leq m < 2^{c+2} = 4 \cdot
 
 6. (L. Hellerstein) Consider the unary language $L = \{0^{2 \cdot 3 \cdot 5 \cdots p_n} : n \geq 1\}$, where $p_n$ is the $n$th prime, $p_1 = 2$. Show that $N_{\overline{L}}(n) = O((\log n)^5)$.
 
-7. Give an example of a language $L$ such that $N_L(n) = O((\log n)^2)$ but $A_L(n) \not\equiv O(n^c)$ for any $c$.
+7. Give an example of a language $L$ such that $N_L(n) = O((\log n)^2)$ but $A_L(n) \neq O(n^c)$ for any $c$.
 
 8. Give an example of a nonregular language $L$ with $N_L(n) = O(\log n)$.
 
@@ -18245,7 +18558,7 @@ Since $t$ is odd, we have $\nu_2(rm + a) = c$. Now $0 \leq m < 2^{c+2} = 4 \cdot
 
 ### 15.6 Open Problems
 
-1. Let $L = \{0^i : i \text{ is squarefree}\}$. Find good upper and lower bounds on $N_L(n)$ and $N_{\overline{L}}(n)$.
+1. Let $L = \{0^i : i \text{ is squarefree}\}$. Find good upper and lower bounds on $N_L(n)$ and $\overline{N}_L(n)$.
 
 2. Does there exist a unary language $L$ such that $N_L(n) = O((\log n)^2/(\log\log n))$?
 
@@ -18404,7 +18717,7 @@ The next theorem gives a connection between $k$-regular and $k$-automatic sequen
 
 *Proof.* Suppose $(a(n))_{n\geq 0}$ is $k$-automatic. Then by definition it takes finitely many values. By Theorem 6.6.2 its $k$-kernel is finite, and so the $\mathbb{Z}$-module generated by its $k$-kernel is finitely generated.
 
-Now suppose $(a(n))_{n\geq 0}$ is $k$-regular and takes on finitely many values. By Theorem 16.1.3 there exist $r$ sequences $a_1=a$, $a_2,\ldots,a_r$, which can be taken to be in the $k$-kernel of $(a(n))_{n\geq 0}$, and a matrix-valued morphism $\mu:\Sigma_k\to\mathbb{Z}^{r\times r}$ such that
+Now suppose $(a(n))_{n\geq 0}$ is $k$-regular and takes on finitely many values. By Theorem 16.1.3 there exist $r$ sequences $a_1=a$, $a_2,\ldots,a_r$, which can be taken to be in the $k$-kernel of $(a(n))_{n\geq 0}$, and a matrix-valued morphism $\mu:\Sigma_k\longrightarrow\mathbb{Z}^{r\times r}$ such that
 
 $$
 V(n)=
@@ -18472,17 +18785,17 @@ v_r(n)
 \end{bmatrix}.
 $$
 
-Then from our construction of $V$, it follows that $V(kn+a) = \mu(aa_ea_{e-1} \cdots a_1)\kappa = \mu(a)V(n)$, except possibly when $n = 0$ and $a = 0$. (This special case arises because the canonical representation of $kn$ is $a_1a_2 \cdots a_e0$ for $n \geq 1$, but not for $n = 0$.) Set $v' = V(0) - \mu(0)V(0)$; then $V(kn) = \mu(0)V(n) + v'u(n)$, where $(u(n))_{n \geq 0}$ is the sequence defined by $u(0) = 1$ and $u(i) = 0$ for all $i \geq 1$. By Theorem 16.1.3(d), each of the sequences $v_i(n)$, $1 \leq i \leq n$, is $k$-regular, and hence $\lambda V(n)$ is $k$-regular, by Theorem 16.2.1. $\blacksquare$
+Then from our construction of $V$, it follows that $V(kn+a) = \mu(aa_ea_{e-1} \cdots a_1)\kappa = \mu(a)V(n)$, except possibly when $n = 0$ and $a = 0$. (This special case arises because the canonical representation of $kn$ is $a_1a_2 \cdots a_e0$ for $n \geq 1$, but not for $n = 0$.) Set $v' = V(0) - \mu(0)V(0)$; then $V(kn) = \mu(0)V(n) + v'u(n)$, where $(u(n))_{n \geq 0}$ is the sequence defined by $u(0) = 1$ and $u(i) = 0$ for all $i \geq 1$. By Theorem 16.1.3(d), each of the sequences $v_i(n)$, $1 \leq i \leq n$, is $k$-regular, and hence $\lambda V(n)$ is $k$-regular, by Theorem 16.2.1. ■
 
 The following corollary shows that our characterization of $k$-regular sequences is robust, in the sense that it does not depend on the order in which base-$k$ expansion is processed (left to right or right to left):
 
-**Corollary 16.2.4** *Let $\Sigma_k = \{0, 1, \ldots, k-1\}$ and $R$ be a $\mathbb{Z}$-module. A sequence $(s(n))_{n \geq 0}$ taking values in $R$ is $k$-regular if and only if there exist a matrix-valued morphism $\mu' : \Sigma_k \rightarrow \mathbb{Z}^{r \times r}$ and vectors $\lambda', \kappa'$ with values in $R$ such that $s(n) = \lambda'\mu'(a_1 \cdots a_e)\kappa'$ for all $w = a_1a_2 \cdots a_e \in \Sigma_k^*$ such that $[w]_k = n$.*
+**Corollary 16.2.4** *Let $\Sigma_k = \{0, 1, \ldots, k-1\}$ and $R$ be a $\mathbb{Z}$-module. A sequence $(s(n))_{n \geq 0}$ taking values in $R$ is $k$-regular if and only if there exist a matrix-valued morphism $\mu' : \Sigma_k \longrightarrow \mathbb{Z}^{r \times r}$ and vectors $\lambda', \kappa'$ with values in $R$ such that $s(n) = \lambda'\mu'(a_1 \cdots a_e)\kappa'$ for all $w = a_1a_2 \cdots a_e \in \Sigma_k^*$ such that $[w]_k = n$.*
 
 *Proof.* Take the transpose of the identity $s(n) = \lambda\mu(a_e \cdots a_1)\kappa$, and set $\lambda' = \kappa^T$, $\kappa' = \lambda^T$, and $\mu'(i) = \mu(i)^T$ for $0 \leq i < k$. $\blacksquare$
 
 Finally, we show that, similar to the situation for automatic sequences in Theorem 6.8.6, a sequence remains $k$-regular if we transduce an input's digits before applying the matrix product.
 
-**Theorem 16.2.5** *Let $T = (Q, \Sigma_k, \delta, q_0, \Sigma_k, \tau)$ be a finite-state transducer. Suppose there exist a matrix-valued morphism $\mu : \Sigma^k \rightarrow \mathbb{Z}^{r \times r}$ and two vectors $\lambda, \kappa$ such that $s_n := \lambda\mu(b_1 \cdots b_i)\kappa$, where $b_1b_2 \cdots b_i = T((n)_k)$. Then the sequence $(s_n)_{n \geq 0}$ is $k$-regular.*
+**Theorem 16.2.5** *Let $T = (Q, \Sigma_k, \delta, q_0, \Sigma_k, \tau)$ be a finite-state transducer. Suppose there exist a matrix-valued morphism $\mu : \Sigma^k \longrightarrow \mathbb{Z}^{r \times r}$ and two vectors $\lambda, \kappa$ such that $s_n := \lambda\mu(b_1 \cdots b_i)\kappa$, where $b_1b_2 \cdots b_i = T((n)_k)$. Then the sequence $(s_n)_{n \geq 0}$ is $k$-regular.*
 
 *Proof.* The basic idea is to show how to simulate the computations of $T$ while accumulating the matrix product at the same time. To do so, for $a \in \Sigma_k$ we define $\mu'(a)$ to be a square matrix of dimension $r|Q|$ as follows: if $\tau(q_i, a) = c_1 \cdots c_s$, and $\delta(q_i, a) = q_j$ then the entries in rows $(i-1)r, \ldots, ir-1$ and columns $(j-1)r, \ldots, jr-1$ equal $\mu(c_1 \cdots c_s)$. A simple induction now shows that if on input $w = d_1 \cdots d_u$ the machine $T$ enters state $\delta(q_0, w) = q_l$ and outputs $T(w) = e_1 \cdots e_v$, then the entries in rows $0, \ldots, r-1$ and columns $(l-1)r, \ldots, lr-1$ of $\mu'(d_1 \cdots d_u)$ equal $\mu(e_1 \cdots e_v)$.
 
@@ -18505,33 +18818,41 @@ It now follows that if $b_1b_2 \cdots b_i = T((n)_k)$, then $\lambda\mu(b_1 \cdo
 
 *Proof.* Let the base-$k$ expansion of $n$ be $n=\sum_{0\leq i<t}a_i k^i$. Then $t\leq 1+\log_k n$. We use the characterization of Theorem 16.1.3(e). Then $V(n)=\mu(a_0a_1\cdots a_{t-1})V(0)$. If $v$ is a $d$-dimensional vector, define the norm
 
-$$\|v\|=\sum_{1\leq i\leq r}|v_i|,$$
+$$
+\|v\|=\sum_{1\leq i\leq r}|v_i|,
+$$
 
 and if $M$ is a $r\times r$ matrix, define
 
-$$\|M\|=\max_{1\leq i\leq r}\sum_{1\leq j\leq r}|M_{ij}|.$$
+$$
+\|M\|=\max_{1\leq i\leq r}\sum_{1\leq j\leq r}|M_{ij}|.
+$$
 
 Then it is easy to see that $\|Mv\|\leq\|M\|\|v\|$. Thus
 
-$$s(n)\leq\|V(n)\|\leq\|\mu(a_0)\|\|\mu(a_1)\|\cdots\|\mu(a_{t-1})\|\|V(0)\|.$$
+$$
+s(n)\leq\|V(n)\|\leq\|\mu(a_0)\|\|\mu(a_1)\|\cdots\|\mu(a_{t-1})\|\|V(0)\|.
+$$
 
 Now let $e=\max_{0\leq i<t}\|\mu(i)\|$ and $d=\|V(0)\|$. Then we have $s(n)\leq e^{1+\log_k n}d\leq edn^{\log_k e}=O(n^c)$, where $c=\log_k e$. ■
 
 **Theorem 16.3.2** *Let $F$ be a field with $a\in F$. Then the sequence of powers $(a^n)_{n\geq 0}$ is $k$-regular if and only if $a=0$ or $a$ is a root of unity.*
 
-*Proof.* One direction is simple, since if $a=0$ or a root of unity, the sequence of powers is periodic, and hence $k$-regular.
+*Proof.* One direction is simple, since if $a=0$ or $a$ is a root of unity, the sequence of powers is periodic, and hence $k$-regular.
 
 For the other direction, assume $(a^n)_{n\geq 0}$ is $k$-regular. Then there exist an integer $r<\infty$ and integers $\lambda_0,\lambda_1,\ldots,\lambda_{r-1}$, not all zero, such that $\sum_{0\leq j<r}\lambda_j a^{k^j n}=0$ for all $n\geq 0$.
 
 Now we use the Vandermonde determinant identity (see Exercise 1), which states that
 
-$$\det\begin{bmatrix}
+$$
+\det\begin{bmatrix}
 1 & b_0 & b_0^2 & \cdots & b_0^m\\
 1 & b_1 & b_1^2 & \cdots & b_1^m\\
 \vdots & \vdots & \vdots & \ddots & \vdots\\
 1 & b_m & b_m^2 & \cdots & b_m^m
 \end{bmatrix}
-=\prod_{0\leq i<j\leq m}(b_j-b_i).\qquad (16.1)$$
+=\prod_{0\leq i<j\leq m}(b_j-b_i).\qquad (16.1)
+$$
 
 It follows that the sequences $(b_j^n)_{n\geq 0}$ are linearly independent if and only if the numbers $b_0,b_1,\ldots,b_m$ are distinct. Hence the numbers $1,a^k,a^{k^2},\ldots,a^{k^r}$ are not all distinct, and we must have $a^{k^j}=a^{k^l}$ for some $j\neq l$. Thus either $a=0$ or $a$ is a root of unity. ■
 
@@ -18601,37 +18922,37 @@ $$
 f(X)=\sum_i\frac{c_i}{(1-\zeta_iX)^{e_i}},
 $$
 
-where $c_i \in F$, the $e_i$ are non-negative integers, and each $\zeta_i$ is a root of unity. To prove that $(s(n))_{n \geq 0}$ is $k$-regular, it suffices to show that the power series $(1-\zeta_i X)^{-1}$ is $k$-regular. But this power series has periodic coefficients and hence is $k$-regular.
+where \(c_i \in F\), the \(e_i\) are non-negative integers, and each \(\zeta_i\) is a root of unity. To prove that \((s(n))_{n \geq 0}\) is \(k\)-regular, it suffices to show that the power series \((1-\zeta_i X)^{-1}\) is \(k\)-regular. But this power series has periodic coefficients and hence is \(k\)-regular.
 
-For the converse, suppose $f(X) = p(X)/q(X)$ for polynomials $p$, $q$, and $f$ is $k$-regular. Let $1/\zeta$ be one of the poles of $f$; we may assume $\zeta \neq 0$. We can then write
+For the converse, suppose \(f(X) = p(X)/q(X)\) for polynomials \(p\), \(q\), and \(f\) is \(k\)-regular. Let \(1/\zeta\) be one of the poles of \(f\); we may assume \(\zeta \neq 0\). We can then write
 
 $$
 f(X) = \frac{p(X)}{q(X)} = \frac{r(X)}{s(X)(1-\zeta X)^e},
 $$
 
-where $r$, $s$ are polynomials, and $r(X)$ and $1-\zeta X$ are relatively prime. Then there exist two polynomials $u$, $v$ such that $u(X)r(X) + v(X)(1-\zeta X)^e = 1$. Now
+where \(r\), \(s\) are polynomials, and \(r(X)\) and \(1-\zeta X\) are relatively prime. Then there exist two polynomials \(u\), \(v\) such that \(u(X)r(X) + v(X)(1-\zeta X)^e = 1\). Now
 
 $$
 u(X)f(X)s(X) + v(X) = (1-\zeta X)^{-e} \tag{16.4}
 $$
 
-is also a $k$-regular power series. But $(1-\zeta X)^{e-1}$ is a polynomial, and hence a $k$-regular power series, so its product with (16.4) is $k$-regular, and thus $(1-\zeta X)^{-1}$ is $k$-regular. But the coefficients of this power series are $\zeta^n$, which, by Theorem 16.3.2, is $k$-regular if and only if $\zeta$ is a root of unity. $\blacksquare$
+is also a \(k\)-regular power series. But \((1-\zeta X)^{e-1}\) is a polynomial, and hence a \(k\)-regular power series, so its product with (16.4) is \(k\)-regular, and thus \((1-\zeta X)^{-1}\) is \(k\)-regular. But the coefficients of this power series are \(\zeta^n\), which, by Theorem 16.3.2, is \(k\)-regular if and only if \(\zeta\) is a root of unity. \(\blacksquare\)
 
 ## 16.5 Additional Examples
 
-In this section we give some additional examples of $k$-regular sequences.
+In this section we give some additional examples of \(k\)-regular sequences.
 
 Let us start with some of the sequences defined in Section 3.2.
 
-**Example 16.5.1** Recall that $S_k(n) = \sum_{0 \leq i < n} s_k(i)$, where $s_k(n)$ is the sum of the base-$k$ digits of $n$. It follows from Theorem 16.4.1 that $(S_k(n))_{n \geq 0}$ is $k$-regular, but this can also be established directly. From Exercise 3.5, it follows that
+**Example 16.5.1** Recall that \(S_k(n) = \sum_{0 \leq i < n} s_k(i)\), where \(s_k(n)\) is the sum of the base-\(k\) digits of \(n\). It follows from Theorem 16.4.1 that \((S_k(n))_{n \geq 0}\) is \(k\)-regular, but this can also be established directly. From Exercise 3.5, it follows that
 
 $$
 S_k(kn + a) = kS_k(n) + as_k(n) + k(k-1)n/2 + a(a-1)/2.
 $$
 
-Hence the $k$-kernel of $(S_k(n))_{n \geq 0}$ is generated by the sequences $(S_k(n))_{n \geq 0}$, $(s_k(n))_{n \geq 0}$, $(n)_{n \geq 0}$, and the constant sequence 1.
+Hence the \(k\)-kernel of \((S_k(n))_{n \geq 0}\) is generated by the sequences \((S_k(n))_{n \geq 0}\), \((s_k(n))_{n \geq 0}\), \((n)_{n \geq 0}\), and the constant sequence 1.
 
-**Example 16.5.2** Gauss proved that an integer $n \geq 0$ is the sum of three integer squares if and only if $n$ is not of the form $4^a(8k + 7)$ for integers $a$, $k \geq 0$. It is easy to prove that the sequence $(t(n))_{n \geq 0}$ defined by
+**Example 16.5.2** Gauss proved that an integer \(n \geq 0\) is the sum of three integer squares if and only if \(n\) is not of the form \(4^a(8k + 7)\) for integers \(a, k \geq 0\). It is easy to prove that the sequence \((t(n))_{n \geq 0}\) defined by
 
 $$
 t(n) =
@@ -18641,7 +18962,7 @@ t(n) =
 \end{cases}
 $$
 
-is 2-automatic; see Exercise 6.34. Hence, the sequence $Q(n) := \sum_{1 \leq i \leq n} t(i)$, which counts the number of positive integers $\leq n$ that are the sum of the three squares, is 2-regular.
+is 2-automatic; see Exercise 6.34. Hence, the sequence \(Q(n) := \sum_{1 \leq i \leq n} t(i)\), which counts the number of positive integers \(\leq n\) that are the sum of the three squares, is 2-regular.
 
 **Example 16.5.3** The Danish composer Per Nørgård (1932–) used a particular mathematical sequence $(c_n)_{n\geq 0}$, called by some commentators the “infinity series”, in many of his musical compositions. Here $(c_n)_{n\geq 0}$ is defined by $c_0 = 0$, and for $n \geq 0$ we have $c_{2n} = -c_n$ and $c_{2n+1} = c_n + 1$. The first few values of this sequence are given in the following table:
 
@@ -18706,7 +19027,7 @@ Table 16.1.
 
 7. Let $U(X)=\sum_{i\geq 0}u_iX^i$ be a 2-regular power series with $u_0=0$. Show that $V(X):=U(X)+U(X^2)+U(X^4)+\cdots$ is also 2-regular.
 
-8. Give an example of a 2-regular power series $f(X)$ such that $f(1/2)\notin L(2,2)$. (For the definition of $L(k,2)$, see Section 13.1.)
+8. Give an example of a 2-regular power series $f(X)$ such that $f(1/2)\notin L(2,2)$. (For the definition of $L(k,b)$, see Section 13.1.)
 
 9. Recall that $e_{2;P}(n)$ counts the number of occurrences of the pattern $P$ in the binary expansion of $n$. Show that $e_{2;P}(n)$ is 2-regular for all nonzero patterns $P$.
 
@@ -18770,7 +19091,7 @@ is 2-regular.
 
 21. Nim is a two-player game, with each player moving alternately. The initial configuration consists of three piles of counters, with no two piles containing the same number. A player moves by selecting a pile and removing any number of counters from it. A player wins when, at the conclusion of his/her turn, no
 
-counters are left. Show that the second player has a forced win if and only if the number of counters is initially $(i,j,i\oplus j)$, where $\oplus$ is the nim sum defined in Example 16.5.5.
+counters are left. Show that the second player has a forced win if and only if the number of counters is initially $(i, j, i \oplus j)$, where $\oplus$ is the nim sum defined in Example 16.5.5.
 
 22. Suppose the sequence $(a_n)_{n\geq 0}$ is 2-regular. Prove that the two-dimensional array given by $(a_{i\oplus j})_{i,j\geq 0}$ is 2-regular. Here $\oplus$ is the nim sum defined in Example 16.5.5.
 
@@ -18868,9 +19189,9 @@ For a subword $v=b_1b_2\cdots b_t$, we define $v-c=d_1d_2\cdots d_t$, where $d_i
 
 35. Show that the sequence $(k_n)_{n\geq 0}$, which counts the number of partitions of $n$ into Fibonacci number parts, can be computed as follows: there exist a
 
-matrix-valued morphism $\mu : \Sigma_k \rightarrow \mathbb{Z}^{r\times r}$ and vectors $\lambda, \kappa$ with integer entries such that $k(n) = \lambda\mu((n)_F)\kappa$, where $(n)_F$ denotes Fibonacci representation.
+matrix-valued morphism $\mu : \Sigma_k \to \mathbb{Z}^{r\times r}$ and vectors $\lambda, \kappa$ with integer entries such that $k(n) = \lambda\mu((n)_F)\kappa$, where $(n)_F$ denotes Fibonacci representation.
 
-36. Show that the following problem is unsolvable: given the matrix representation of a $k$-regular sequence $(a_n)_{n\geq 0}$, decide if there exists an index $n$ such that $a_n = 0$. Hint: Use Theorem 4.6.3.
+36. Show that the following problem is unsolvable: given the matrix representation of a $k$-regular sequence $(a_n)_{n>0}$, decide if there exists an index $n$ such that $a_n = 0$. Hint: Use Theorem 4.6.3.
 
 ### 16.7 Open Problems
 
@@ -18878,7 +19199,7 @@ matrix-valued morphism $\mu : \Sigma_k \rightarrow \mathbb{Z}^{r\times r}$ and v
 
 (a) Prove or disprove: $5^{e_{5;1}(n)+e_{5;3}(n)} \mid u_n$.
 
-(b) Define $b_n = v_5(u_n)$. Is $(b_n)_{n\geq 0}$ a 5-regular sequence?
+(b) Define $b_n = \nu_5(u_n)$. Is $(b_n)_{n\geq 0}$ a 5-regular sequence?
 
 (Remark: See, for example, Coster [1988, p. 42].)
 
@@ -18888,7 +19209,7 @@ $$
 a(n) = \sum_{0\leq k\leq n} \binom{n}{k}\binom{n+k}{k}.
 $$
 
-Let $b(n) = v_3(a(n))$. Prove or disprove that
+Let $b(n) = \nu_3(a(n))$. Prove or disprove that
 
 $$
 b(n) =
@@ -18900,9 +19221,9 @@ $$
 
 3. Let $f$ be a polynomial with rational coefficients. Prove or disprove:
 
-$(v_p(f(n)))_{n\geq 0}$ is a $p$-regular sequence.
+$(\nu_p(f(n)))_{n\geq 0}$ is a $p$-regular sequence.
 
-4. Define $f(n) = \min_{k\geq n+1}(k-v_2(k))$. Is $(f(n))_{n\geq 0}$ a 2-regular sequence? (Remark: See Lengyel [1994].)
+4. Define $f(n) = \min_{k\geq n+1}(k-\nu_2(k))$. Is $(f(n))_{n\geq 0}$ a 2-regular sequence? (Remark: See Lengyel [1994].)
 
 5. Suppose $(a_n)_{n\geq 0}$ and $(b_n)_{n\geq 0}$ are 2-regular sequences taking non-negative integer values. Must $(a_n\oplus b_n)_{n\geq 0}$ be 2-regular? Here $\oplus$ is the nim sum defined in Example 16.5.5. How about the two-dimensional array $(a_i\oplus b_j)_{i,j\geq 0}$?
 
@@ -18964,7 +19285,7 @@ Physics
 
 Quasicrystals, discovered by the materials scientist Dan Shechtman in April 1982, are materials that are intermediate between crystalline and random structures (*glasses*). They are formed, for example, in certain alloys of aluminum with other metals, such as copper or manganese.
 
-After their experimental discovery, it was proposed that a certain tiling of the plane, known as the Penrose tiling, could serve as a theoretical model of the structure of these alloys. The Penrose tiling is not periodic, but possesses fivefold symmetry and looks “regular”; see Figures 17.1 and 17.2. Figure 17.1 illustrates a partial Penrose tiling of the plane by two kinds of pieces: *kites* and *darts*. A local fivefold symmetry can be seen (local invariance under a rotation of $2\pi/5$). In Figure 17.2, some pieces have been glued together to form *bow ties* that are either long or short. If such an infinite line, or *worm*, of short and long bow ties can be found in a Penrose tiling, the bow ties are arranged according to the infinite Fibonacci word $\mathbf{f} = 010010100100101001010\dots$ introduced in Section 7.1, where a short bow tie is replaced by 0 and a long one by 1.
+After their experimental discovery, it was proposed that a certain tiling of the plane, known as the Penrose tiling, could serve as a theoretical model of the structure of these alloys. The Penrose tiling is not periodic, but possesses fivefold symmetry and looks “regular”; see Figures 17.1 and 17.2. Figure 17.1 illustrates a partial Penrose tiling of the plane by two kinds of pieces: *kites* and *darts*. A local fivefold symmetry can be seen (local invariance under a rotation of $(2\pi/5)$). In Figure 17.2, some pieces have been glued together to form *bow ties* that are either long or short. If such an infinite line, or *worm*, of short and long bow ties can be found in a Penrose tiling, the bow ties are arranged according to the infinite Fibonacci word $\mathbf{f} = 010010100100101001010\dots$ introduced in Section 7.1, where a short bow tie is replaced by 0 and a long one by 1.
 
 Because the Fibonacci word is associated with the Penrose tiling, theoretical physicists began to study the properties of $\mathbf{f}$. This word being both morphic and Sturmian, physicists became more generally interested in morphic sequences – including automatic sequences – and Sturmian sequences. Such sequences, when they are not ultimately periodic, are somewhere between periodicity (order) and chaos (disorder). They might correspond to (one-dimensional) materials having physical properties between crystals and glasses, and might be a good theoretical model of one-dimensional quasicrystals.
 
@@ -19067,10 +19388,10 @@ $$
 
 where we have used the fact that that $\sigma_n=\sigma_0$, and hence $\tau_n=\tau_0$. Note that the inner sum is the $(\tau_0,\tau_0)$ entry of the matrix $M_0M_1\cdots M_{N-1}$, and hence $Z_N(\eta,J,H,\beta)$ is the trace of this matrix product. ■
 
-The Ising model is called *homogeneous* if all the $\eta_q$ are equal; that is, if $\eta_q=\eta_0=\pm1$ for all $q$. In this case all the matrices $M_q$ are equal, and the partition func-
+The Ising model is called *homogeneous* if all the $\eta_q$ are equal; that is, if $\eta_q = \eta_0 = \pm1$ for all $q$. In this case all the matrices $M_q$ are equal, and the partition func-
 tion is easily computed.
 
-**Theorem 17.1.4** *The partition function of the $N$-site homogeneous Ising chain, with coupling constant $J$ and external field $H$, and where $\eta_q=\eta$ for all $q$, is given by*
+**Theorem 17.1.4** *The partition function of the $N$-site homogeneous Ising chain, with coupling constant $J$ and external field $H$, and where $\eta_q = \eta$ for all $q$, is given by*
 
 $$
 Z_N(\eta,J,H,\beta)=\lambda_1^N+\lambda_2^N,
@@ -19113,7 +19434,7 @@ $$
 u(2m+1) = \frac{1}{2}(1 - (-1)^m) + u(m).
 $$
 
-Let us change the definition of $(u(n))$ slightly. For a fixed $N \geq 1$ and any integer $n \in [0,2^N - 1]$, we define
+Let us change the definition of $(u(n))$ slightly. For a fixed $N \geq 1$ and any integer $n \in [0, 2^N - 1]$, we define
 
 $$
 \tilde{\varepsilon}_q(n) := \begin{cases}
@@ -19256,19 +19577,19 @@ Hence
 
 $$
 \begin{aligned}
-\sum_{0 \leq k < \lfloor N/2 \rfloor} E^k\left(R(N - 2k, x) - E R(N - 2k - 2, x)\right)
-&= (y_1 - E)\left(\sum_{0 \leq k < \lfloor N/2 \rfloor} y_1^{N - 2k - 1} E^k\right) \\
-&\quad + (y_2 - E)\left(\sum_{0 \leq k < \lfloor N/2 \rfloor} y_2^{N - 2k - 1} E^k\right).
+\sum_{0 \leq k < [N/2]} E^k\left(R(N - 2k, x) - E R(N - 2k - 2, x)\right)
+&= (y_1 - E)\left(\sum_{0 \leq k < [N/2]} y_1^{N - 2k - 1} E^k\right) \\
+&\quad + (y_2 - E)\left(\sum_{0 \leq k < [N/2]} y_2^{N - 2k - 1} E^k\right).
 \end{aligned}
 $$
 
-This gives, using that $E \ne y_1^2$ and $E \ne y_2^2$ (since $x$ is not an integer and $E=y_1y_2$),
+This gives, using that $E \ne y_1^2$ and $E \ne y_2^2$ (since $x$ is not an integer and $E = y_1y_2$),
 
 $$
 \begin{aligned}
-R(N,x)-E^{[N/2]}R(N-2[N/2],x)
-={}&\frac{y_1-E}{y_1^2-E}y_1^{N+1}
-+\frac{y_2-E}{y_2^2-E}y_2^{N+1}
+R(N, x) - E^{[N/2]} R(N - 2[N/2], x)
+={}&\frac{y_1 - E}{y_1^2 - E}y_1^{N+1}
++\frac{y_2 - E}{y_2^2 - E}y_2^{N+1}
 -WE^{[N/2]},
 \end{aligned}
 $$
@@ -19276,11 +19597,11 @@ $$
 where
 
 $$
-W:=\frac{y_1-E}{y_1^2-E}y_1^{N+1-2[N/2]}
-+\frac{y_2-E}{y_2^2-E}y_2^{N+1-2[N/2]}.
+W := \frac{y_1 - E}{y_1^2 - E}y_1^{N+1-2[N/2]}
++\frac{y_2 - E}{y_2^2 - E}y_2^{N+1-2[N/2]}.
 $$
 
-To compute $W$, it suffices to use that $y_1y_2=E$ and $y_1+y_2=\exp(i\pi x/2)(\lambda_1+\lambda_2)=E+2$. This gives easily $W=1$ if $N$ is even, and $W=2$ if $N$ is odd. Noting that $R(0,x)=1$ and $R(1,x)=2$, we thus have
+To compute $W$, it suffices to use that $y_1y_2 = E$ and $y_1 + y_2 = \exp(i\pi x/2)(\lambda_1 + \lambda_2) = E + 2$. This gives easily $W = 1$ if $N$ is even, and $W = 2$ if $N$ is odd. Noting that $R(0,x) = 1$ and $R(1,x) = 2$, we thus have
 
 $$
 R(N,x)=\frac{y_1-E}{y_1^2-E}y_1^{N+1}
@@ -19409,23 +19730,46 @@ $$
 With this operator is associated a measure called its *spectral measure*. The Lebesgue decomposition allows to write this measure as the sum of three measures: one is absolutely continuous (i.e., proportional to the Lebesgue measure), and one is sin-
 gular continuous (i.e., every point has measure 0, and the support of the measure has zero Lebesgue measure), and one is pure point (i.e., it is a sum of Dirac mea-
 sures). The spectral properties of $H_\omega$ then determine the “conductivity properties” of the given structure. Informally, a structure corresponding to an absolutely contin-
-uous spectrum behaves like a conductor, while a structure corresponding to a pure point spectrum behaves like an insulator. It is generally expected that the intermediate spectral case – singular continuous spectrum – corresponds to intermediate transport properties.
+uous spectrum behaves like a conductor, while a structure corresponding to a pure point spectrum behaves like an insulator. It is generally expected that the interme-
+diate spectral case – singular continuous spectrum – corresponds to intermediate
+transport properties.
 
-Although singular continuous spectra do not occur for periodic structures, it seems that they do typically occur for one-dimensional quasicrystals. One important result in this respect is Theorem 17.4.2 below. Note that this theorem deduces a singular continuous spectrum from combinatorial properties of the sequence $(u_n)_{n \geq 0}$. Suppose that the subwords of $u$ occur with well-defined, positive frequencies. (This is the case for a large class of sequences, including Sturmian sequences and sequences generated by primitive morphisms.) Then the following theorem holds, which we state without proof.
+Although singular continuous spectra do not occur for periodic structures, it
+seems that they do typically occur for one-dimensional quasicrystals. One important
+result in this respect is Theorem 17.4.2 below. Note that this theorem deduces a sin-
+gular continuous spectrum from combinatorial properties of the sequence $(u_n)_{n \geq 0}$.
+Suppose that the subwords of $u$ occur with well-defined, positive frequencies. (This
+is the case for a large class of sequences, including Sturmian sequences and se-
+quences generated by primitive morphisms.) Then the following theorem holds,
+which we state without proof.
 
-**Theorem 17.4.2** *Let $(u_n)_{n \geq 0}$ be a non-ultimately-periodic sequence on a finite alphabet. We suppose that $(u_n)_{n \geq 0}$ contains arbitrarily long palindromic subwords. Furthermore we suppose that the frequency of occurrence of every subword of $(u_n)_{n \geq 0}$ exists and is positive. Then, for uncountably many $\omega \in \Omega$, the operator $H_\omega$ has purely singular continuous spectrum.*
+**Theorem 17.4.2** *Let $(u_n)_{n \geq 0}$ be a non-ultimately-periodic sequence on a finite
+alphabet. We suppose that $(u_n)_{n \geq 0}$ contains arbitrarily long palindromic subwords.
+Furthermore we suppose that the frequency of occurrence of every subword of
+$(u_n)_{n \geq 0}$ exists and is positive. Then, for uncountably many $\omega \in \Omega$, the operator $H_\omega$
+has purely singular continuous spectrum.*
 
-**Remarks.** Note that, since the sequence $(u_n)_{n \geq 0}$ is uniformly recurrent, it suffices to assume that $(u_n)_{n \geq 0}$ is not periodic.
+**Remarks.** Note that, since the sequence $(u_n)_{n \geq 0}$ is uniformly recurrent, it suffices
+to assume that $(u_n)_{n \geq 0}$ is not periodic.
 
-Theorem 17.4.2 applies to any sequence that is generated by a primitive morphism and contains arbitrarily long palindromic subwords. Furthermore, it applies to all Sturmian sequences, and, more generally, to all sequences defined by circle maps.
+Theorem 17.4.2 applies to any sequence that is generated by a primitive morphism
+and contains arbitrarily long palindromic subwords. Furthermore, it applies to all
+Sturmian sequences, and, more generally, to all sequences defined by circle maps.
 
-Finally, there is a similar, purely combinatorial sufficient condition for singular continuous spectrum in terms of the *powers* occurring in the sequence $(u_n)_{n \geq 0}$.
+Finally, there is a similar, purely combinatorial sufficient condition for singular
+continuous spectrum in terms of the *powers* occurring in the sequence $(u_n)_{n \geq 0}$.
 
-In view of Theorem 17.4.2 above, it is interesting to know whether a given sequence contains arbitrarily long palindromic subwords. More precisely, we can define the *palindrome complexity* of a sequence $\mathbf{u} = (u_n)_{n \geq 0}$ on a finite alphabet as follows: $\text{pal}_{\mathbf{u}}(k)$ is defined to be the number of different palindromic subwords of length $k$ that occur in the sequence $\mathbf{u}$. Several examples are given in the exercises at the end of this chapter.
+In view of Theorem 17.4.2 above, it is interesting to know whether a given
+sequence contains arbitrarily long palindromic subwords. More precisely, we can
+define the *palindrome complexity* of a sequence $\mathbf{u} = (u_n)_{n \geq 0}$ on a finite alphabet as
+follows: $\text{pal}_{\mathbf{u}}(k)$ is defined to be the number of different palindromic subwords of
+length $k$ that occur in the sequence $\mathbf{u}$. Several examples are given in the exercises
+at the end of this chapter.
 
 ## 17.5 Exercises
 
-1. (a) Prove that the palindrome complexity $\mathbf{v}$ of the Fibonacci sequence $\mathbf{f}$ is given by $\text{pal}_{\mathbf{v}}(k) = 2$ if $k$ is odd, and $\text{pal}_{\mathbf{v}}(k) = 1$ if $k$ is even.
+1. (a) Prove that the palindrome complexity $\mathbf{v}$ of the Fibonacci sequence $\mathbf{f}$ is given by
+   $\text{pal}_{\mathbf{v}}(k) = 2$ if $k$ is odd, and $\text{pal}_{\mathbf{v}}(k) = 1$ if $k$ is even.
 
    (b) Prove that the same result as above holds for any Sturmian sequence.
 
@@ -19473,13 +19817,13 @@ Palindrome complexity was introduced by Allouche, Baake, Cassaigne, and Damanik 
 
 For a neat mathematical treatment of Schrödinger operators, see Guille-Biel [1997].
 
-The trace map was studied by Allouche and Peyrière [1986], Kolář and Nori [1990]; Peyrière [1991]; Baake, Grimm, and Joseph [1993]; Grimm and Baake [1994]; Roberts and Baake [1994a, 1994b]; and Avishai, Berend, and Glaubman [1994]. Among other references we mention the survey of Peyrière [1995].
+The trace map was studied by Allouche and Peyrière [1986], Kolár and Nori [1990]; Peyrière [1991]; Baake, Grimm, and Joseph [1993]; Grimm and Baake [1994]; Roberts and Baake [1994a, 1994b]; and Avishai, Berend, and Glaubman [1994]. Among other references we mention the survey of Peyrière [1995].
 
 For Schrödinger equations or related one-dimensional structures we mention only a few papers. Aubry, Godrèche, and Luck [1987, 1988] studied structures intermediate between quasiperiodicity and randomness. Quasiperiodicity and one- and two-dimensional tilings were studied in particular by Godrèche and Luck [1989a, 1989b]; Godrèche [1990]; and Godrèche, Luck, Janner, and Janssen [1993].
 
-The Fibonacci sequence $\mathbf{f}$ and generalizations occur, for example, in Gumbs and Ali [1998a, 1988b, 1989], Kolář and Ali [1990], Salejda [1995a], and Baake, Hermisson, and Pleasants [1997].
+The Fibonacci sequence $\mathbf{f}$ and generalizations occur, for example, in Gumbs and Ali [1998a, 1988b, 1989], Kolár and Ali [1990], Salejda [1995a], and Baake, Hermisson, and Pleasants [1997].
 
-The Thue–Morse sequence and generalizations occur, for example, in van Enter and Miękisz [1990]; Lin and Tao [1990]; Delyon and Peyrière [1991]; Axel and Terauchi [1991] (see comment in Kolář [1994] and reply to comment in Axel and Terauchi [1994]; Zhong, Yan, and You [1991]; Huang, Gumbs, and Kolář [1992] (see comment in Liviotti and Erdős [1995], and reply to comment in Huang, Gumbs, and Kolar [1995]); Lin and Tao [1992]; van Enter and Miękisz [1992]; Zhong, You, and Yan [1992]; Roy and Khan [1994b, 1994c]; Tao [1994] (where the Fibonacci sequence is also discussed); Turban, Berche, and Berche [1994]; Roy, Khan, and Basu [1995]; Roy, Basu, and Khan [1995]; Chakrabarti, Karmakar, and Moitra [1995] (see comment in Fan and Lin [1995]); Gumbs, Dubey, Salman, Mahmoud, and Huang [1995] (where the Fibonacci sequence is also discussed); de Brito, da Silva, and Nazareno [1995] (where the Fibonacci sequence is also discussed); Gasparian, Ruiz, Ortuño, and Cuevas [1996] (where the Fibonacci sequence is also discussed); Liviotti [1996]; Deych, Zaslavsky, and Lisyansky [1997]; Liu [1997]; Musikhin, Il’in, Rabizo, and Bakueva [1997]; Tong [1997]; Gazeau and Miękisz [1998]; Ghosh and Karmakar [1998]; and Pan, Jiao, Jin, Hu, and Jiang [1998].
+The Thue–Morse sequence and generalizations occur, for example, in van Enter and Miękisz [1990]; Lin and Tao [1990]; Delyon and Peyrière [1991]; Axel and Terauchi [1991] (see comment in Kolář [1994]) and reply to comment in Axel and Terauchi [1994]); Zhong, Yan, and You [1991]; Huang, Gumbs, and Kolář [1992] (see comment in Liviotti and Erdős [1995], and reply to comment in Huang, Gumbs, and Kolar [1995]); Lin and Tao [1992]; van Enter and Miękisz [1992]; Zhong, You, and Yan [1992]; Roy and Khan [1994b, 1994c]; Tao [1994] (where the Fibonacci sequence is also discussed); Turban, Berche, and Berche [1994]; Roy, Khan, and Basu [1995]; Roy, Basu, and Khan [1995]; Chakrabarti, Karmakar, and Moitra [1995] (see comment in Fan and Lin [1995]); Gumbs, Dubey, Salman, Mahmoud, and Huang [1995] (where the Fibonacci sequence is also discussed); de Brito, da Silva, and Nazareno [1995] (where the Fibonacci sequence is also discussed); Gasparian, Ruiz, Ortuño, and Cuevas [1996] (where the Fibonacci sequence is also discussed); Liviotti [1996]; Deych, Zaslavsky, and Lisyansky [1997]; Liu [1997]; Musikhin, Il’in, Rabizo, and Bakueva [1997]; Tong [1997]; Gazeau and Miękisz [1998]; Ghosh and Karmakar [1998]; and Pan, Jiao, Jin, Hu, and Jiang [1998].
 
 Riklund, Severin, and Liu [1987], Qin, Ma, and Tsai [1990], and Ryu, Oh, and Lee [1993] are other papers on the Thue–Morse sequence in physics. For an appraisal of these and other papers, see Bovier and Ghez [1995], where it is pointed out that some results are in error.
 
@@ -19663,30 +20007,47 @@ For the other direction, use Exercise 3.6. See Morton and Mourant [1991].
 ### A.4 Chapter 4
 
 1. (d): Choose $z = a^p b^{(p-1)!}$ where $p$ is a prime $> n$, the pumping-lemma constant.
+
 7. See, for example, Moore [1971].
+
 10. See Main [1985].
+
 11. Take $L$ to be the language of all finite subwords of $\mathbf{t}$, the Thue–Morse word. Then $L$ is clearly factorial. Assume $L$ has an infinite regular subset. Then by the pumping lemma there would be a word in $L$ of the form $uv^3w$ with $v \ne \epsilon$. But $\mathbf{t}$ contains no cubes, a contradiction.
+
 12. See Birget [1992] or Glaister and Shallit [1996].
+
 13. One regular expression for the set of strings over $\{0, 1\}$ having an even number of occurrences of the subword $11$ is $0^* + 0^*1(1(00^*1)^*1 + 00^*1)^*0^*$.
+
 15. See Mootha [1993] and Holzer and Rossmanith [1996].
+
 16. This question was raised by Marcus [1964] and answered by Friant [1969].
 
 ### A.5 Chapter 5
 
 1. See, for example, Lehmer [1947].
+
 3. The following DFAO generates the sequence $(s_{-2}(n) \bmod 2)_{n \geq 0}$. Let $Q = \{0, 1, \ldots, 11\}$, $\Delta = \Sigma = \{0, 1\}$, $q_0 = 0$, and $\delta$, $\tau$ be as defined in Table A.1.
+
 6. Let $(a(n))_{n \geq 0}$ be the sequence generated by the 2-DFAO given in Figure A.1.
+
 8. See de Weger [1991].
+
 10. Consider $S = T = \{2, 3, \ldots, \}$.
+
 11. See Shallit [1982b].
 
 ### A.6 Chapter 6
 
 3. See Allouche, Astoorian, Randall, and Shallit [1994]; Hinz [1996].
+
 5. See Niederreiter and Vielhaber [1996].
+
 6. See Allouche and Cohen [1985].
+
 9. (a) See, for example, Kakutani [1967]; Dekking [1979a].
+
 13. (a): See Davis and Knuth [1970, p. 74].
+
 14. See Davis and Knuth [1970, p. 136].
 
 Table A.1. DFAO for Exercise 3
@@ -19744,6 +20105,8 @@ $$[1,-1,-1,1,-1,1,-1,1,1,1,-1,-1,-1,1,-1,1,-1,1,1,-1,1,-1,-1,1,-1,1,1,-1,-1,-1,-
 
 40. See Doche and Mendès France [2000].
 
+### A.7 Chapter 7
+
 3. See Allouche, Bétréma, and Shallit [1989].
 
 5. The characteristic sequence of $(2^n + n)_{n\geq 0}$ has this property.
@@ -19776,7 +20139,7 @@ $$[1,-1,-1,1,-1,1,-1,1,1,1,-1,-1,-1,1,-1,1,-1,1,1,-1,1,-1,-1,1,-1,1,1,-1,-1,-1,-
 
 9. See Uspensky [1927] and Graham [1963].
 
-10. See, for example, Wythoff [1907]; Ahrens [1910]; Coxeter [1953]. For additional results on and generalization of Wythoff's game, see Connell [1959]; Fraenkel and Borosh [1973]; Silber [1976]; Horadam [1978]; Fraenkel [1984]; Turner [1989]; Stolarsky [1991]; Porta and Stolarsky [1991].
+10. See, for example, Wythoff’s [1907]; Ahrens [1910]; Coxeter [1953]. For additional results on and generalization of Wythoff’s game, see Connell [1959]; Fraenkel and Borosh [1973]; Silber [1976]; Horadam [1978]; Fraenkel [1984]; Turner [1989]; Stolarsky [1991]; Porta and Stolarsky [1991].
 
 11. See Downey and Griswold [1984]; Granville and Rasson [1988]; Gault and Clint [1988]; Dilcher [1993]; Grytczuk [1996b].
 
@@ -19798,7 +20161,7 @@ $$[1,-1,-1,1,-1,1,-1,1,1,1,-1,-1,-1,1,-1,1,-1,1,1,-1,1,-1,-1,1,-1,1,1,-1,-1,-1,-
 
 6. See Grillenberger [1973].
 
-7. Let $L \subseteq \{0, 1\}^*$ be the language of all words not containing two consecutive 1's, and write $L = \{w_1, w_2, \dots\}$. Then consider $\mathbf{w} = w_1 0 w_2 0 w_3 0 \dots$.
+7. Let $L \subseteq \{0, 1\}^*$ be the language of all words not containing two consecutive 1’s, and write $L = \{w_1, w_2, \dots\}$. Then consider $\mathbf{w} = w_1 0 w_2 0 w_3 0 \dots$.
 
 10. See Brlek [1989]; de Luca and Varricchio [1989a].
 
@@ -20329,7 +20692,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Berthé 2000b] V. Berthé. Sequences of low complexity: automatic and Sturmian sequences. In *Topics in Symbolic Dynamics and Applications (Temuco, 1997)*, Vol. 279 of *London Math. Soc. Lecture Note Ser.*, pp. 1–34. Cambridge University Press, 2000.
 
-[Berthé 2001] V. Berthé. Autour du système de numération d'Ostrowski. *Bull. Belg. Math. Soc.* **8** (2001), 209–239.
+[Berthé 2001] V. Berthé. Autour du système de numération d’Ostrowski. *Bull. Belg. Math. Soc.* **8** (2001), 209–239.
 
 [Berthé and Tijdeman 2002] V. Berthé and R. Tijdeman. Balance properties of multi-dimensional words. *Theoret. Comput. Sci.* **273** (2002), 197–224.
 
@@ -20455,7 +20818,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Brillhart, Lomont, and Morton 1976] J. Brillhart, J. S. Lomont, and P. Morton. Cyclotomic properties of the Rudin-Shapiro polynomials. *J. Reine Angew. Math.* **288** (1976), 37–65.
 
-[Brillhart and Morton 1978] J. Brillhart and P. Morton. Über Summen von Rudin-Shapiroschen Koeffizienten. *Illinois J. Math.* **22** (1978), 126–148.
+[Brillhart and Morton 1978] J. Brillhart and P. Morton. Über Summen von Rudin–Shapiroschen Koeffizienten. *Illinois J. Math.* **22** (1978), 126–148.
 
 [Brillhart and Morton 1996] J. Brillhart and P. Morton. A case study in mathematical research: the Golay–Rudin–Shapiro sequence. *Amer. Math. Monthly* **103** (1996), 854–869.
 
@@ -20661,7 +21024,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Christoffel 1888] E. B. Christoffel. Lehrsätze über arithmetische Eigenschaften der Irrationalzahlen. *Annali di Matematica Pura ed Applicata, Series II* **15** (1888), 253–276.
 
-[Christol 1970] G. Christol. Sur une opération analogue à l'opération de Cartier en caractéristique nulle. *C. R. Acad. Sci. Paris* **271** (1970), 1–3.
+[Christol 1970] G. Christol. Sur une opération analogue à l’opération de Cartier en caractéristique nulle. *C. R. Acad. Sci. Paris* **271** (1970), 1–3.
 
 [Christol 1972] G. Christol. Opération de Cartier et vecteurs de Witt. *Séminaire Delange-Pisot-Poitou* **12** (1972), 13.1–13.7.
 
@@ -20793,7 +21156,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Culik and Harju 1984] K. Culik II and T. Harju. The $\omega$-sequence equivalence problem for D0L systems is decidable. *J. Assoc. Comput. Mach.* **31** (1984), 282–298.
 
-[Culik and Karhumäki 1992] K. Culik II and J. Karhumäki. Iterative devices generating infinite words. In *STACS 92, Proc. 9th Symp. Theoretical Aspects of Comp. Sci., Vol. 577 of Lecture Notes in Computer Science*, pp. 531–543. Springer-Verlag, 1992.
+[Culik and Karhumäki 1992] K. Culik II and J. Karhumäki. Iterative devices generating infinite words. In *STACS 92, Proc. 9th Symp. Theoretical Aspects of Comp. Sci.*, Vol. 577 of *Lecture Notes in Computer Science*, pp. 531–543. Springer-Verlag, 1992.
 
 [Culik and Karhumäki 1994b] K. Culik II and J. Karhumäki. Iterative devices generating infinite words. *Internat. J. Found. Comp. Sci.* **5** (1994), 69–97.
 
@@ -20981,7 +21344,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Dupain and Sós 1980] Y. Dupain and V. T. Sós. On the one-sided boundedness of discrepancy-function of the sequence $\{n\alpha\}$. *Acta Arith.* **37** (1980), 363–374.
 
-[Durand 1998a] F. Durand. A generalization of Cobham's theorem. *Theory Comput. Systems* **31** (1998), 169–185.
+[Durand 1998a] F. Durand. A generalization of Cobham’s theorem. *Theory Comput. Systems* **31** (1998), 169–185.
 
 [Durand 1998b] F. Durand. A characterization of substitutive sequences using return words. *Discrete Math.* **179** (1998), 89–101.
 
@@ -21235,7 +21598,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Frougny 1989a] C. Frougny. Linear numeration systems, $\theta$-developments and finite automata. In B. Monien and R. Cori, editors, *STACS 89, Proc. 6th Symp. Theoretical Aspects of Comp. Sci.*, Vol. 349 of *Lecture Notes in Computer Science*, pp. 144–155. Springer-Verlag, 1989.
 
-[Frougny 1989b] C. Frougny. Systèmes de numération linéaires et automates finis (Thèse d'État). Technical Report 89-69, Laboratoire Informatique Théorique et Programmation, Université P. et M. Curie, Université Paris VII, September 1989.
+[Frougny 1989b] C. Frougny. Systèmes de numération linéaires et automates finis (Thèse d’État). Technical Report 89-69, Laboratoire Informatique Théorique et Programmation, Université P. et M. Curie, Université Paris VII, September 1989.
 
 [Frougny 1991] C. Frougny. Fibonacci representations and finite automata. *IEEE Trans. Inform. Theory* **37** (1991), 393–399.
 
@@ -21243,7 +21606,7 @@ http://www.math.nsc.ru/LBRT/k4/Frid_arithm.ps
 
 [Frougny 1992b] C. Frougny. Systèmes de numération linéaires et $\theta$-représentations. *Theoret. Comput. Sci.* **94** (1992), 223–236.
 
-[Frougny 1992d] C. Frougny. How to write integers in non-integer base. In I. Simon, editor, *1st Latin American Symposium on Theoretical Informatics (LATIN '92)*, Lecture Notes in Computer Science, pp. 154–164. Springer-Verlag, 1992.
+[Frougny 1992d] C. Frougny. How to write integers in non-integer base. In I. Simon, editor, *1st Latin American Symposium on Theoretical Informatics (LATIN ’92)*, Lecture Notes in Computer Science, pp. 154–164. Springer-Verlag, 1992.
 
 [Frougny 2000] C. Frougny. Number representation and finite automata. In F. Blanchard, A. Maass, and A. Nogueira, editors, *Topics in Symbolic Dynamics and Applications*, Vol. 279 of *London Math. Soc. Lect. Note Ser.*, pp. 207–228. Cambridge University Press, 2000.
 
@@ -21775,7 +22138,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Kitaev 2000a] S. Kitaev. There are no iterative morphisms that define the Arshon sequence and the $\sigma$-sequence. Unpublished manuscript, 2000. <http://www.cs.chalmers.se/~kitaev>
 
-[Klarner 1968] D. A. Klarner. Partitions of $N$ into distinct Fibonacci numbers. *Fibonacci Quart.* **6** (1968), 235–244.
+[Klarner 1968] D. A. Klarner. Partitions of N into distinct Fibonacci numbers. *Fibonacci Quart.* **6** (1968), 235–244.
 
 [Klavžar and Milutinović 1997] S. Klavžar and U. Milutinović. Graphs $S(n, k)$ and a variant of the Tower of Hanoi problem. *Czech. Math. J.* **47** (1997), 95–104.
 
@@ -21917,7 +22280,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Lecomte and Rigo 2001] P. B. A. Lecomte and M. Rigo. Numeration systems on a regular language. *Theory Comput. Systems* **34** (2001), 27–44.
 
-[Leconte 1985] M. Leconte. Kth power-free codes. In M. Nivat and D. Perrin, editors, *Automata on Infinite Words*, Vol. 192 of *Lecture Notes in Computer Science*, pp. 172–187. Springer-Verlag, 1985.
+[Leconte 1985] M. Leconte. $K$th power-free codes. In M. Nivat and D. Perrin, editors, *Automata on Infinite Words*, Vol. 192 of *Lecture Notes in Computer Science*, pp. 172–187. Springer-Verlag, 1985.
 
 [Leech 1957] J. Leech. A problem on strings of beads. *Math. Gazette* **41** (1957), 277–278.
 
@@ -21989,7 +22352,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Littlewood 1968] J. E. Littlewood. *Some Problems in Real and Complex Analysis*. Heath, 1968. See Problem 19.
 
-[Liu 1997] N.-h. Liu. Propagation of light waves in Thue–Morse dielectric multilayers. *Phys. Rev. B* **55** (1997), 3543–3547.
+[Liu 1997] N.-h. Liu. Propagation of light waves in Thue-Morse dielectric multilayers. *Phys. Rev. B* **55** (1997), 3543–3547.
 
 [Liviotti 1996] E. Liviotti. A study of the structure factor of Thue–Morse and period-doubling chains by wavelet analysis. *J. Phys.: Condens. Matter* **8** (1996), 5007–5015.
 
@@ -22063,7 +22426,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Lunnon, Pleasants, and Stephens 1979] W. F. Lunnon, P. A. B. Pleasants, and N. M. Stephens. Arithmetic properties of Bell numbers to a composite modulus I. *Acta Arith.* **35** (1979), 1–16.
 
-[Ly 2000] O. Ly. Automatic graphs and graph DOL-systems. In M. Nielsen and B. Rovan, editors, *Proc. 25th Symposium, Mathematical Foundations of Computer*
+[Ly 2000] O. Ly. Automatic graphs and graph DOL-systems. In M. Nielsen and B. Rovan, editors, *Proc. 25th Symposium, Mathematical Foundations of Computer
 
 *Science 2000*, Vol. 1893 of *Lecture Notes in Computer Science*, pp. 539–548. Springer-Verlag, 2000.
 
@@ -22387,7 +22750,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Oettinger 1961] A. G. Oettinger. Automatic syntactic analysis and the pushdown store. In *Structure of Language and Its Mathematical Aspects*, Vol. 12 of *Proc. Symp. Appl. Math.*, pp. 104–129, 1961.
 
-[Okada, Sekiguchi, and Shiota 1995] T. Okada, T. Sekiguchi, and Y. Shiota. Applications of binomial measures to power sums of digital sums. *J. Number Theory* **52** (1995), 256–266.
+[Okada, Sekiguchi, and Shiota 1995] M. Okada, T. Sekiguchi, and Y. Shiota. Applications of binomial measures to power sums of digital sums. *J. Number Theory* **52** (1995), 256–266.
 
 [de Oliveira 1995] C. R. de Oliveira. Dynamical localization for nonperiodic systems. *Phys. Lett. A* **201** (1995), 419–424.
 
@@ -22397,7 +22760,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Olivier 1976] M. Olivier. Fonctions $g$-additives et formule asymptotique pour la propriété $(n, f(n)) = q$. *Acta Arith.* **31** (1976), 361–384.
 
-[Ol'shanskii 1982] A. Yu. Ol'shanskii. On the Novikov–Adian theorem. *Math. USSR Sbornik* **46** (1982), 203–236. In Russian.
+[Ol’shanskii 1982] A. Yu. Ol’shanskii. On the Novikov–Adian theorem. *Math. USSR Sbornik* **46** (1982), 203–236. In Russian.
 
 [Oltikar and Wayland 1983] S. Oltikar and K. Wayland. Construction of Smith numbers. *Math. Mag.* **56** (1983), 36–37.
 
@@ -22421,7 +22784,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Pansiot 1984b] J.-J. Pansiot. Bornes inférieures sur la complexité des facteurs des mots infinis engendrés par morphismes itérés. In M. Fontet and K. Mehlhorn, editors, *STACS 84, Proc. 1st Symp. Theoretical Aspects of Comp. Sci.*, Vol. 166 of *Lecture Notes in Computer Science*, pp. 230–240. Springer-Verlag, 1984.
 
-[Pansiot 1984c] J.-J. Pansiot. A propos d'une conjecture de F. Dejean sur les répétitions dans les mots. *Discrete Appl. Math.* **7** (1984), 297–311.
+[Pansiot 1984c] J.-J. Pansiot. A propos d’une conjecture de F. Dejean sur les répétitions dans les mots. *Discrete Appl. Math.* **7** (1984), 297–311.
 
 [Pansiot 1985] J.-J. Pansiot. On various classes of infinite words obtained by iterated mappings. In M. Nivat and D. Perrin, editors, *Automata on Infinite Words*, Vol. 192 of *Lecture Notes in Computer Science*, pp. 188–197. Springer-Verlag, 1985.
 
@@ -22481,7 +22844,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Perron 1907a] O. Perron. Grundlagen für eine Theorie des Jacobischen Kettenbruchalgorithmus. *Math. Annalen* **64** (1907), 11–76.
 
-[Perron 1907b] O. Perron. Zur Theorie der Matrices. *Math. Annalen* **64** (1907), 248–263.
+[Perron 1907b] O. Perron. Zur Theorie der Matrices. *Math. Annalen* 64 (1907), 248–263.
 
 [Perron 1960] O. Perron. *Irrationalzahlen*. Walter de Gruyter, 1960.
 
@@ -22557,7 +22920,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Qin, Ma, and Tsai 1990] M.-G. Qin, H.-R. Ma, and C.-H. Tsai. A renormalisation analysis of the one-dimensional Thue-Morse aperiodic chain. *J. Phys.: Condens. Matter* **2** (1990), 1059–1072.
 
-[Queffélec 1987a] M. Queffelec. Une nouvelle propriété des suites de Rudin-Shapiro. *Ann. Inst. Fourier (Grenoble)* **37** (1987), 115–138.
+[Queffélec 1987a] M. Queffélec. Une nouvelle propriété des suites de Rudin-Shapiro. *Ann. Inst. Fourier (Grenoble)* **37** (1987), 115–138.
 
 [Queffélec 1987b] M. Queffélec. *Substitution Dynamical Systems – Spectral Analysis*, Vol. 1294 of *Lecture Notes in Mathematics*. Springer-Verlag, 1987.
 
@@ -23163,7 +23526,7 @@ Vol. 623 of *Lecture Notes in Computer Science*, pp. 41–52. Springer-Verlag, 1
 
 [Walsh 1998] T. R. Walsh. The generalized towers of Hanoi for space-deficient computers and forgetful humans. *Math. Intelligencer* **20** (1998), 32–38.
 
-[Wang and Shallit 1998] M.-w. Wang and J. Shallit. On minimal words with given subword complexity. *Electronic J. Combinatorics* **5** (1998), #R35 (electronic), [http://www.combinatorics.org/Volume_5/Abstracts/v5i1r35.html](http://www.combinatorics.org/Volume_5/Abstracts/v5i1r35.html)
+[Wang and Shallit 1998] M.-w. Wang and J. Shallit. On minimal words with given subword complexity. *Electronic J. Combinatorics* **5** (1998), #R35 (electronic), http://www.combinatorics.org/Volume_5/Abstracts/v5i1r35.html
 
 [Wang and Shallit 1999] M.-w. Wang and J. Shallit. An inequality for non-negative matrices. *Linear Algebra Appl.* **290** (1999), 135–144.
 
@@ -23286,7 +23649,10 @@ algebraic, 41, 57
 Ali, M. K., 468, 476  
 Allauzen, C., 296  
 Allen, Jr., D., 171  
-Allouche, J.-P., 27, 32, 34, 36, 121–123, 172, 205, 207, 209–211, 245, 282, 341, 344, 372, 376–378, 404, 426, 427, 437, 454, 467–469, 471, 473–479  
+Allouche, J.-P., 27, 32, 34, 36, 121–123, 172, 205,  
+    207, 209–211, 245, 282, 341, 344, 372,  
+    376–378, 404, 426, 427, 437, 454, 467–469,  
+    471, 473–479  
 almost periodic, 344  
 alphabet, 1  
 Althöfer, I., 476  
@@ -23326,9 +23692,9 @@ Autebert, J. M., 36
 automata, cellular, 437  
 automatic graphs, 171  
 automatic sequences  
-closure properties of, 189–197  
-definition of, 152  
-subword complexity of, 304  
+    closure properties of, 189–197  
+    definition of, 152  
+    subword complexity of, 304  
 automaticity, 428  
 Avgustinovich, S. V., 341, 477  
 Avishai, Y., 468  
@@ -23417,6 +23783,7 @@ Blanc, G., 341
 Blanchard, A., 210  
 Blanchard, F., 123, 343  
 Blanchet-Sadri, F., 32  
+
 Blech, I., 467  
 Blecksmith, R., 122, 123, 473  
 Bleuzen-Guernalec, N., 341  
@@ -23660,7 +24027,7 @@ Dejean, F., 36
 Dekking, F. M., 36, 37, 209, 210, 246, 404,  
     474–476  
 Delange, H., 120, 124  
-Deligne, P., 376, 378, 426  
+Deligne, P., 376, 378  
 Delyon, F., 468  
 Demaine, E., 118  
 Denef, J., 376, 378  
@@ -23865,7 +24232,7 @@ Gabrielian, A., 35, 36
 Galambos, J., 123  
 Galil, Z., 31, 35  
 Gambaudo, J.-M., 476  
-$\gamma_k(w)$, 331  
+$\gamma_x(w)$, 331  
 Gantmacher, F. R., 282  
 Gardner, M., 32, 121, 125, 210, 467
 
@@ -23920,10 +24287,10 @@ Gouyou-Beauchamps, D., 297, 378, 477
 Grabner, P. J., 120, 123–125  
 Graham, R. L., 68, 116, 297, 473, 476  
 grammar  
-  ambiguous, 144  
-  context-free, 143  
-  context-sensitive, 146  
-  unambiguous, 144  
+    ambiguous, 144  
+    context-free, 143  
+    context-sensitive, 146  
+    unambiguous, 144  
 Granville, A., 473  
 Granville, V., 476  
 Grassl, R. M., 208  
@@ -23944,7 +24311,7 @@ Griswold, R. E., 476
 Grossman, E. H., 126  
 Grounds, W. V., 32  
 group, 56  
-  abelian, 56  
+    abelian, 56  
 growing letter, 243  
 Grundman, H. G., 121  
 Grundy, P. M., 209  
@@ -23996,7 +24363,7 @@ Heath, F. G., 119
 Heath-Brown, D. R., 69  
 Hecke, E., 404  
 Hedlund, G. A., 32, 33, 35, 295, 340–344, 350, 471,  
-&nbsp;&nbsp;&nbsp;&nbsp;472  
+    472  
 Hegstrom, R. A., 32 height, 394  
 Heinis, A., 341  
 Hellegouarch, Y., 377  
@@ -24011,7 +24378,7 @@ Herstein, I. N., 68
 Heuberger, C., 473  
 Hickerson, D. R., 473  
 Higgins, P. M., 246  
-Hilbert's tenth problem, 148, 451  
+Hilbert’s tenth problem, 148, 451  
 Hillman, A. P., 473  
 Hinz, A. M., 34, 209, 210, 474  
 Hirschhorn, M. D., 478  
@@ -24025,15 +24392,15 @@ Holzer, M., 474
 Holzman, R., 68  
 homogeneous, 458  
 homomorphism, 8  
-    depth of, 9  
-    identity, 23  
-    inverse, 9  
-    iterated, 9  
-    length-preserving, 31  
-    nonerasing, 9  
-    overlap-free, 17  
-    size of, 9  
-    width of, 9  
+  depth of, 9  
+  identity, 23  
+  inverse, 9  
+  iterated, 9  
+  length-preserving, 31  
+  nonerasing, 9  
+  overlap-free, 17  
+  size of, 9  
+  width of, 9  
 Honkala, J., 171  
 Hopcroft, J. E., 31, 150  
 Horadam, A. F., 476  
@@ -24053,21 +24420,21 @@ Hungerford, T. W., 68
 Hurwitz, A., 68
 
 Ilie, L., 32  
-Il'in, V. I., 469  
+Il’in, V. I., 469  
 Iliopoulos, C. S., 246  
 incidence matrix, 248, 266  
 indegree, 323  
 index  
-    infinite, 322  
-    of a finite subword, 322  
+  infinite, 322  
+  of a finite subword, 322  
 index of imprimitivity, 256  
 
 indistinguishable states, 148  
 induced subshift, 464  
 infinite sequences, 2  
 infinite words, 2  
-    recurrent, 325  
-    uniformly recurrent, 328  
+  recurrent, 325  
+  uniformly recurrent, 328  
 infinity series, 448, 454  
 inflation rules, 208  
 Ingalls, C., 172  
@@ -24079,21 +24446,21 @@ interior sequence, 177
 inverse homomorphism, 9  
 Iochum, B., 468  
 irrationality  
-    of $\pi$, 40  
-    of $e$, 40  
+  of $\pi$, 40  
+  of $e$, 40  
 irreducible element, 66  
 irreducible matrix, 250  
 Ising chain, 457  
-    configuration of, 457  
-    cyclic, 457  
-    homogeneous, 458  
-    sites of, 457  
-    transfer matrix of, 457  
+  configuration of, 457  
+  cyclic, 457  
+  homogeneous, 458  
+  sites of, 457  
+  transfer matrix of, 457  
 Ising model, 457  
 Ising, E., 467  
 Istrail, S., 32, 472  
 iterated morphisms  
-    music and, 245  
+  music and, 245  
 Ito, M., 32, 150  
 Ito, S., 123, 127, 296  
 Ivanov, S. V., 34  
@@ -24232,7 +24599,8 @@ Kudlek, M., 32, 150
 Kuich, W., 68, 150  
 Kuipers, L., 68  
 Kullberg, E., 454  
-Kurka, P., 343  
+Kurka, P., 343
+
 $L^2$ norm, 80  
     of a function, 78  
 Laakso, T., 245  
@@ -24344,7 +24712,8 @@ Lothaire, M., 31, 32, 123
 Loxton, J. H., 403, 404
 Lu, X.-M., 209, 210
 Lubiw, A., 150, 210
-de Luca, A., 35, 36, 246, 296, 297, 340, 341, 476, 477
+de Luca, A., 35, 36, 246, 296, 297, 340, 341,
+    476, 477
 Lucas, E., 209
 Luccio, F., 297
 Luck, J.-M., 468
@@ -24409,7 +24778,8 @@ matrix
 - measure, 7
 - Meijer, H. G., 477
 - Mellin transform, 124
-- Mendès France, M., xv, 33, 120–123, 172, 210, 282, 363, 376, 377, 403, 467, 468, 472, 475, 479
+- Mendès France, M., xv, 33, 120–123, 172, 210, 282,
+    363, 376, 377, 403, 467, 468, 472, 475, 479
 - Mephisto waltz, 25
 - Merekin, Yu. V., 476
 - mesh, 49
@@ -24775,8 +25145,8 @@ Razafy Andriamampianina, D., 210
 reachable state, 129  
 Read, R. C., 35  
 real number  
-  algebraic, 41  
-  transcendental, 41  
+    algebraic, 41  
+    transcendental, 41  
 Recamán, B., 121  
 Recher, F., 377  
 Recht, L., 245  
@@ -24796,8 +25166,8 @@ regular expressions, 8
 regular language, 8  
 regular paperfolding sequence, 155, 182, 203,  
     205, 339  
-  bounded repetition of, 210  
-  Toeplitz characterization, 170  
+    bounded repetition of, 210  
+    Toeplitz characterization, 170  
 Reingold, E. M., 121  
 Reiter, C. A., 426  
 Reitwiesner, G. W., 473  
@@ -24806,11 +25176,11 @@ Rényi, A., 123
 repeat-free, 32  
 repetitions in words, 14–16  
 representation, 70  
-  bijective, 101  
-  Fibonacci, 105  
-  greedy, 71  
-  unary, 73  
-  valid, 70  
+    bijective, 101  
+    Fibonacci, 105  
+    greedy, 71  
+    unary, 73  
+    valid, 70  
 Le Rest, M., 38  
 Restivo, A., 30, 32, 33, 36, 472  
 Reutenauer, C., 36, 454, 472  
@@ -24832,7 +25202,7 @@ rightmost derivation, 144
 Rigo, M., 172  
 Riklund, R., 469  
 ring, 56  
-  Euclidean, 66  
+    Euclidean, 66  
 Risley, R. N., 342  
 Ritchie, R. W., 171, 172  
 Rivier, N., 469  
@@ -24867,12 +25237,12 @@ Rudin, W., 121, 403, 473
 Rudin–Shapiro formal power series, 353  
 Rudin–Shapiro sequence, 78, 121, 122, 154, 171, 192,  
     205, 339, 459, 462, 469  
-  2-kernel of, 186  
-  complete, 459, 462  
-  counterexamples and, 123  
-  generalized, 467, 479  
-  palindromes in, 468  
-  square-root property, 79, 80, 121  
+    2-kernel of, 186  
+    complete, 459, 462  
+    counterexamples and, 123  
+    generalized, 467, 479  
+    palindromes in, 468  
+    square-root property, 79, 80, 121  
 Ruiz, J., 469  
 ruler function, 27  
 run lengths, 25  
@@ -24880,7 +25250,8 @@ running product, 196
 running sum, 196, 206  
 Ruzsa, I. Z., 478  
 Rytter, W., 35  
-Ryu, C. S., 469  
+Ryu, C. S., 469
+
 s-index, 30  
 Saffari, B., 122, 123  
 Sajo, A., 342  
@@ -24912,7 +25283,7 @@ Schnellnhuber, H. J., 467
 Schoenberg, I. J., 476  
 Schoenfeld, L., 69  
 Schrödinger equation, 467, 468  
-    tight-binding, 464  
+  tight-binding, 464  
 Schröder numbers, 170  
 Schrödinger operator, 464  
 Schützenberger, M. P., 10, 32, 38, 150, 171, 472  
@@ -24922,7 +25293,7 @@ Scott, D., 150
 Scott, W. T., 210  
 Scoville, R., 125  
 Séébold, P., xv, 33, 36, 171, 208, 246, 296, 342,  
-    475, 476  
+  475, 476  
 Seeman, T., 341  
 Segal, A. C., 116, 473  
 Seki, S., 246  
@@ -24938,23 +25309,23 @@ Senge, H. G., 120
 Sentenac, P., 297  
 separating collection, 117  
 sequence  
-    digital, 83  
-    infinite, 2  
-    locally catenative, 237  
-    morphic, 10, 212  
-    paperfolding, 181–185  
-    pure morphic, 10, 212  
-    substitutive, 245  
+  digital, 83  
+  infinite, 2  
+  locally catenative, 237  
+  morphic, 10, 212  
+  paperfolding, 181–185  
+  pure morphic, 10, 212  
+  substitutive, 245  
 Series, C., 296  
 Serrato, D., 210  
 set  
-    closed, 5  
-    $k$-automatic, 168  
-    open, 5  
-    perfect, 24, 34  
+  closed, 5  
+  $k$-automatic, 168  
+  open, 5  
+  perfect, 24, 34  
 Severin, M., 469  
 Shallit, J. O., 32, 34, 67, 119, 123, 172, 209–211, 246,  
-    296, 341, 403, 426, 437, 454, 471–478  
+  296, 341, 403, 426, 437, 454, 471–478  
 Shamir, E., 150  
 Shank, H., 171  
 Shannon, C. E., 125  
@@ -24977,8 +25348,8 @@ Shur, A. M., 33, 38
 Shyr, H. J., 32, 471, 472  
 Siddiqi, J. A., 123  
 Sierpiński carpet, 405, 406, 425, 426  
-    automaton for, 407  
-    morphism for, 407  
+  automaton for, 407  
+  morphism for, 407  
 Sierpiński, W., 426  
 Siggia, E. D., 467  
 $\Sigma_k$, 1  
@@ -25020,22 +25391,22 @@ spins in Ising chain, 457
 Sprague, R., 476  
 Sproull, R. F., 297  
 square, 14  
-    abelian, 24  
-    minimal, 28, 31  
-square-root property  
-    of the Rudin–Shapiro sequence, 79, 80, 121 squarefree, 14–16, 24, 25, 27, 30, 32–35  
   abelian, 24  
-  strongly, 37  
+  minimal, 28, 31  
+square-root property  
+  of the Rudin–Shapiro sequence, 79, 80, 121 squarefree, 14–16, 24, 25, 27, 30, 32–35  
+    abelian, 24  
+    strongly, 37  
 squarefree integer, 66  
 squarefree morphism, 35  
 squarefree words  
-  algorithm for, 27  
-  enumeration of, 35  
-  lexicographically least, 30  
-  uncountably many, 27  
+    algorithm for, 27  
+    enumeration of, 35  
+    lexicographically least, 30  
+    uncountably many, 27  
 squares  
-  efficient detection of, 35  
-  maximum number of, 29  
+    efficient detection of, 35  
+    maximum number of, 29  
 start symbol, 143  
 Steacy, R., 476  
 Stearns, R. E., 403, 477  
@@ -25054,11 +25425,11 @@ stochastic matrix, 250
 Stockmeyer, L., 437, 478  
 Stockmeyer, P. K., 210  
 Stolarsky, K. B., 120, 124, 245, 295, 342,  
-  473, 476  
+    473, 476  
 Stolboushkin, A. P., 36  
 Stolfi, J., 426  
 straight-line program, 242  
-  length, 242  
+    length, 242  
 Straus, E. G., 120  
 Strauss, N., 478  
 strings, 1  
@@ -25070,14 +25441,14 @@ strongly primitive, 32
 strongly squarefree, 37  
 Sturmian morphism, 296  
 Sturmian sequences  
-  palindrome complexity of, 479  
+    palindrome complexity of, 479  
 Sturmian words, 284  
-  applications of, 295  
-  computer graphics and, 296  
-  repetitions in, 320  
-  slope of, 284  
-  subword complexity of, 312  
-  total number of subwords in, 297  
+    applications of, 295  
+    computer graphics and, 296  
+    repetitions in, 320  
+    slope of, 284  
+    subword complexity of, 312  
+    total number of subwords in, 297  
 Stux, I. E., 121  
 sub-base for a topology, 6  
 submultiplicative, 251  
@@ -25089,12 +25460,12 @@ substitution, 208
 substitution matrix, 282  
 substitutive sequence, 245  
 subword, 2  
-  bispecial, 341  
-  European use of, 31  
-  recurrent, 324  
+    bispecial, 341  
+    European use of, 31  
+    recurrent, 324  
 subword complexity, 298, 341  
-  generalizations, 341  
-  in two dimensions, 413  
+    generalizations, 341  
+    in two dimensions, 413  
 succinctness, 130  
 suffix, 2  
 Sukhanov, E. V., 37  
@@ -25115,7 +25486,7 @@ Szegő, G., 404
 Szüsz, P., 68, 476
 
 $t$ (Thue–Morse infinite word), 15, 16, 23, 24, 26–29,  
-  31, 32, 36  
+    31, 32, 36  
 tables, 405  
 Taitslin, M. A., 36  
 Tamura, J.-I., 209, 296, 297, 342, 426  
@@ -25146,15 +25517,15 @@ three-gap theorem, 53
 Thue, A., 32, 208  
 Thue–Morse continued fraction, 394  
 Thue–Morse formal power series, 352  
-  as diagonal of rational function, 369  
+    as diagonal of rational function, 369  
 Thue–Morse morphism, 9, 28, 33, 339  
 Thue–Morse partition, 208  
 Thue–Morse real number, 387, 400, 401, 403  
-  transcendence of, 387
+    transcendence of, 387
 
 Thue–Morse sequence, 15, 23, 122, 152, 173, 192,  
-201, 203, 204, 206–208, 327, 336, 338–340,  
-371, 425, 436  
+  201, 203, 204, 206–208, 327, 336, 338–340,  
+  371, 425, 436  
 appearance, 334  
 automaton for, 174  
 chess and, 32  
@@ -25216,6 +25587,7 @@ Tresser, C., 476
 triangle inequality, 6  
 triangular numbers, 449  
 Tribonacci morphism, 246  
+
 Trigg, C. W., 115, 473  
 trivial morphism, 9  
 Troi, G., 121  
@@ -25232,9 +25604,10 @@ Turner, J. C., 246, 476
 Turnwald, G., 121  
 Twaddle, R. D., 125  
 two-dimensional array, 405  
-two-dimensional $[k,l]$-DFAO, 408  
+two-dimensional $[k, l]$-DFAO, 408  
 two-sided infinite words, 3, 218  
   periodic, 24, 220  
+
 Uchida, Y., 120  
 Ullman, J. D., 31, 150  
 ultimately periodic, 4  
@@ -25258,6 +25631,7 @@ unreachable state, 129
 Urbanek, F. J., 36, 210, 340  
 Urzyczyn, P., 36  
 Uspensky, J. V., 295, 454, 476  
+
 Vaidya, A. M., 121  
 Vaillancourt, R., 123  
 valid representation, 70  

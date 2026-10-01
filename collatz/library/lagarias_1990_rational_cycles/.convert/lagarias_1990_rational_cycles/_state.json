@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T19:40:08.358414Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-01T19:55:28.307743Z",
+  "run": "2026-10-01T19:33:26.337004Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "9a3f724d66af5a6cae32252feeaa5580dc99549286e4b4f8d7d6c23918b1f4c0",
+  "seed_sha256": "e728ee1e8185564183c71b4e0d1c6b18fcc79a84f0750ccdf8fc06c82191e659",
   "seed_origin": "auto",
   "protected": null,
   "scan": true,
@@ -13,7 +13,7 @@
   "source": {
     "name": "lagarias_1990_rational_cycles.pdf",
     "size": 2559375,
-    "mtime_ns": 1790582607400960919,
+    "mtime_ns": 1790883140490781492,
     "pages": 11,
     "sha256": "7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005",
     "invalidated": false
@@ -42,8 +42,8 @@
       "chars": 40141,
       "sha256": "8a43268a9173b351de3ea954f33af01e532fcb0d605608b6b4cf528081adc3a0",
       "notes": null,
-      "similarity": 0.6820901475867571,
-      "tokens": 8181
+      "similarity": null,
+      "tokens": null
     },
     "marker": {
       "timestamp": "2026-09-23T11:09:54.423354Z",
@@ -78,8 +78,8 @@
       "chars": 43687,
       "sha256": "e219249f1f3142ed509a2122e629cf36fb3a74a3a74e0f52f68e154e28f65c06",
       "notes": null,
-      "similarity": 0.692254538601671,
-      "tokens": 8617
+      "similarity": null,
+      "tokens": null
     },
     "markitdown": {
       "timestamp": null,
@@ -118,23 +118,23 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-28T19:40:08.316855Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-01T19:55:28.298309Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e",
       "status": "ok",
-      "seconds": 4132.183,
+      "seconds": 1301.12,
       "pages": 11,
-      "chars": 43018,
-      "sha256": "9a3f724d66af5a6cae32252feeaa5580dc99549286e4b4f8d7d6c23918b1f4c0",
+      "chars": 43975,
+      "sha256": "e728ee1e8185564183c71b4e0d1c6b18fcc79a84f0750ccdf8fc06c82191e659",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 6761
+      "tokens": 6929
     }
   },
   "executions": {
     "repair": {
-      "generation": "0cbd3bf45bc14d07b3213ad7653aad83",
+      "generation": "52f6c2a190d64a048a001c301793c36a",
       "source_sha256": "7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=e219249f1f3142ed509a2122e629cf36fb3a74a3a74e0f52f68e154e28f65c06",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e canonical=9a3f724d66af5a6cae32252feeaa5580dc99549286e4b4f8d7d6c23918b1f4c0",
       "scan": true,
       "pages": 11,
       "completed": 11,
@@ -143,9 +143,9 @@
       "reason": null,
       "unknown": 0,
       "unresolved": 0,
-      "tokens": 216214,
-      "seconds": 4132.183,
-      "measured_seconds": 4132.183,
+      "tokens": 189627,
+      "seconds": 1301.12,
+      "measured_seconds": 1301.12,
       "unpriced": 0,
       "recoveries": 0,
       "published": true

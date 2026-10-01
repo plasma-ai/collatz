@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T16:15:09.068450Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-01T20:34:05.925739Z",
+  "run": "2026-10-01T19:33:26.337004Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "450ebd057d6816182c72b264f8af6104f65b57ecad3eefffcad0539e1a622986",
+  "seed_sha256": "6c43af2a78bfabdb0ec1f833cca70e11c2258a41d3141cc148dc785e5551a6b6",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,7 +13,7 @@
   "source": {
     "name": "baranwal_2020_ostrowski_decision_algorithms_slides.pdf",
     "size": 915781,
-    "mtime_ns": 1790582606991209212,
+    "mtime_ns": 1790883139861406553,
     "pages": 123,
     "sha256": "cd95b40a706153c5a108d85e1cea8c2f14cd8b6ed098c4e93e9e3d189a03c38c",
     "invalidated": false
@@ -30,8 +30,8 @@
       "chars": 29642,
       "sha256": "15607f60455aa523a9c729bc6ede882ef4ffd9ffb1ede4fb5a91df6a0e49e89a",
       "notes": null,
-      "similarity": 0.3667250704654529,
-      "tokens": 6872
+      "similarity": null,
+      "tokens": null
     },
     "glm-ocr": {
       "timestamp": "2026-09-28T08:22:07.494852Z",
@@ -42,8 +42,8 @@
       "chars": 27472,
       "sha256": "cae51d9305ba2dbaed4fae15002575b69a1e5e26104cc0decc3a6e0d9f8a1085",
       "notes": null,
-      "similarity": 0.6822688119616447,
-      "tokens": 5808
+      "similarity": null,
+      "tokens": null
     },
     "marker": {
       "timestamp": "2026-09-28T09:18:27.004237Z",
@@ -54,8 +54,8 @@
       "chars": 30758,
       "sha256": "cfc1e1baf71ca028e1071c8a988131a1dfe05ef64c29e674ccfc9e60a8e6c0fd",
       "notes": null,
-      "similarity": 0.5835676351140269,
-      "tokens": 6367
+      "similarity": null,
+      "tokens": null
     },
     "marker-ocr": {
       "timestamp": null,
@@ -78,8 +78,8 @@
       "chars": 29892,
       "sha256": "d1ec58237950a6cd0493af71bfe1eda20d880e38ee9bb3b6ea1a3642db60490a",
       "notes": null,
-      "similarity": 0.6136469131982052,
-      "tokens": 6147
+      "similarity": null,
+      "tokens": null
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:32.625204Z",
@@ -90,8 +90,8 @@
       "chars": 36434,
       "sha256": "e7655dedfb60635dd1e4ec4890567a1abe13dbf2b69b757e4acab670df396179",
       "notes": null,
-      "similarity": 0.2751445086705202,
-      "tokens": 9082
+      "similarity": null,
+      "tokens": null
     },
     "opendataloader": {
       "timestamp": "2026-09-23T10:53:36.469640Z",
@@ -102,8 +102,8 @@
       "chars": 18438,
       "sha256": "5bcead6ae3baae8c6ec947571d1182b55cc08aaea805964c986707ed980ed070",
       "notes": null,
-      "similarity": 0.4212569316081331,
-      "tokens": 4460
+      "similarity": null,
+      "tokens": null
     },
     "pymupdf": {
       "timestamp": "2026-09-23T10:53:41.507261Z",
@@ -114,27 +114,27 @@
       "chars": 26442,
       "sha256": "cf3372221f38c20a2099fdda580af0e8606ea408cb2dc0033b8ff7e699b1e607",
       "notes": null,
-      "similarity": 0.41873658386997853,
-      "tokens": 6738
+      "similarity": null,
+      "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-28T16:15:09.014114Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-01T20:34:05.904032Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e",
       "status": "ok",
-      "seconds": 17115.965,
+      "seconds": 3622.727,
       "pages": 123,
-      "chars": 32479,
-      "sha256": "450ebd057d6816182c72b264f8af6104f65b57ecad3eefffcad0539e1a622986",
+      "chars": 33299,
+      "sha256": "6c43af2a78bfabdb0ec1f833cca70e11c2258a41d3141cc148dc785e5551a6b6",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 6414
+      "tokens": 6720
     }
   },
   "executions": {
     "repair": {
-      "generation": "63af0112f349489d9b4e6cbc758c1e9b",
+      "generation": "e4a0d0e1f7bf4a3b8d1cf2ede5b7516e",
       "source_sha256": "cd95b40a706153c5a108d85e1cea8c2f14cd8b6ed098c4e93e9e3d189a03c38c",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=d1ec58237950a6cd0493af71bfe1eda20d880e38ee9bb3b6ea1a3642db60490a",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e canonical=450ebd057d6816182c72b264f8af6104f65b57ecad3eefffcad0539e1a622986",
       "scan": false,
       "pages": 123,
       "completed": 123,
@@ -143,9 +143,9 @@
       "reason": null,
       "unknown": 0,
       "unresolved": 0,
-      "tokens": 233320,
-      "seconds": 17115.965,
-      "measured_seconds": 17115.965,
+      "tokens": 253581,
+      "seconds": 3622.727,
+      "measured_seconds": 3622.727,
       "unpriced": 0,
       "recoveries": 0,
       "published": true

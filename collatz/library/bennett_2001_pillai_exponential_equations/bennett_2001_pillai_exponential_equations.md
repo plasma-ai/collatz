@@ -14,19 +14,7 @@ $$
 
 in positive integers $a, b, x$ and $y$, where $c$ is a fixed nonzero integer. Indeed, his famous conjecture that, for each such $c$, equation (1.1) has at most finitely many solutions in integers $a, b, x$ and $y$ exceeding unity appears for the first time in [Pi2]. This remains an outstanding open problem, though the case $c = 1$ (Catalan’s Conjecture) was essentially solved by Tijdeman [Ti] (see Mignotte [Mi2] for an excellent survey of recent developments on this front).
 
-In this paper, we will address the rather more modest problem of equation (1.1) when all three of $a, b$ and $c$ are fixed nonzero integers with $a, b \geq 2$ (this is, in fact, the situation considered by Pillai in [Pi1] and [Pi2]). Here, we can relax the conditions on $x$ and $y$ to include the potential solutions $x = 1$ or $y = 1$. Already in this case, from work of Polya [Po], it was known that equation (1.1) could possess at most finitely many integral solutions. This result was subsequently quantified by Herschfeld [He] (applying arguments of Pillai [Pi1]) who demonstrated that at most nine pairs of positive $(x, y)$ may satisfy (1.1), provided $c$ is sufficiently large relative to $a$ and $b$ and $\gcd(a, b) = 1$. Subsequently, Pillai [Pi2] showed that this equation has, again if $c$ is sufficiently large and $\gcd(a, b) = 1$, at most one such solution. His proof of this result relies upon Siegel’s sharpening of Thue’s theorem on rational approximation to algebraic numbers and is hence ineffective (in the sense that, *a priori*, there is no way to quantify the term “sufficiently large”). With a modicum of computation, we can, in fact, find a number of examples where there are two
-
----
-
-Received by the editors October 5, 2000; revised February 12, 2001.
-
-Supported in part by NSF Grant DMS-9700837.
-
-AMS subject classification: Primary: 11D61, 11D45; secondary: 11J86.
-
-©Canadian Mathematical Society 2001.
-
-solutions to $(1.1)$ in positive integers $x$ and $y$, corresponding to the following set of equations:
+In this paper, we will address the rather more modest problem of equation (1.1) when all three of $a, b$ and $c$ are fixed nonzero integers with $a, b \geq 2$ (this is, in fact, the situation considered by Pillai in [Pi1] and [Pi2]). Here, we can relax the conditions on $x$ and $y$ to include the potential solutions $x = 1$ or $y = 1$. Already in this case, from work of Polya [Po], it was known that equation (1.1) could possess at most finitely many integral solutions. This result was subsequently quantified by Herschfeld [He] (applying arguments of Pillai [Pi1]) who demonstrated that at most nine pairs of positive $(x, y)$ may satisfy (1.1), provided $c$ is sufficiently large relative to $a$ and $b$ and $\gcd(a, b) = 1$. Subsequently, Pillai [Pi2] showed that this equation has, again if $c$ is sufficiently large and $\gcd(a, b) = 1$, at most one such solution. His proof of this result relies upon Siegel’s sharpening of Thue’s theorem on rational approximation to algebraic numbers and is hence ineffective (in the sense that, *a priori*, there is no way to quantify the term “sufficiently large”). With a modicum of computation, we can, in fact, find a number of examples where there are two solutions to $(1.1)$ in positive integers $x$ and $y$, corresponding to the following set of equations:
 
 $$
 \begin{gathered}
@@ -73,7 +61,7 @@ $$b^y \geq 6000 \quad c^{1/\delta^*(a,b)}.$$
 
 Terai [Te, Theorem 3] obtained a result of this shape, under the additional assumptions that $(x, y) = (1, 1)$ is a solution of $(1.1)$ and that $\gcd(a, b) = 1$. His stated constant is 1697 rather than 6000, which reflects both the further constraints imposed and discrepancies between the lower bounds for linear forms in two logarithms used in [Te] and in the paper at hand. We note that the constant 6000 may be readily reduced by arguing somewhat more carefully.
 
-In case $c = 1$, Conjecture 1.2 is a well known theorem of Leveque [Lev] (proved, independently, by Cassels [Ca]). Terai (Theorem 4 of [Te]) considered the case $c = 2$ under the restrictive (and, as it transpires, unnecessary) condition that $(x, y) = (1, 2)$ is a solution to $(1.1)$. In fact, one may derive an efficient procedure for testing the validity of this conjecture for any fixed $c$, thereby generalizing Leveque's theorem; for small values, we have:
+In case $c = 1$, Conjecture 1.2 is a well known theorem of Leveque [Lev] (proved, independently, by Cassels [Ca]). Terai (Theorem 4 of [Te]) considered the case $c = 2$ under the restrictive (and, as it transpires, unnecessary) condition that $(x, y) = (1, 2)$ is a solution to $(1.1)$. In fact, one may derive an efficient procedure for testing the validity of this conjecture for any fixed $c$, thereby generalizing Leveque’s theorem; for small values, we have:
 
 **Theorem 1.5** *If $a$, $b$ and $c$ are integers with $a, b \geq 2$ and $1 \leq c \leq 100$, then equation $(1.1)$ has at most one solution in positive integers $x$ and $y$, except for triples $(a, b, c)$ satisfying*
 
@@ -83,7 +71,7 @@ $$(a, b, c) \in \{(3, 2, 1), (2, 3, 5), (2, 3, 13), (4, 3, 13), (16, 3, 13), \\ 
 
 Finally, if we restrict our attention to prime values of $a$ (where we assume that $c$ is positive), we may verify Conjecture 1.2 for a number of fixed values of $a$. The first result of this nature was obtained by Scott [Sc] in the case $a = 2$ (we will discuss this in more detail in Section 2). We prove:
 
-**Theorem 1.6** *If $a, b \geq 2$ and $c$ are positive integers, with $a$ prime and $b \equiv \pm 1 \pmod{a}$, then equation (1.1) has at most one positive solution $(x, y)$ unless*
+**Theorem 1.6** *If $a, b \geq 2$ and $c$ are positive integers, with $a$ prime and $b \equiv \pm 1 \pmod{a}$, then $(1.1)$ has at most one positive solution $(x, y)$ unless*
 
 $$
 (a, b, c) \in \{(3, 2, 1), (2, 3, 5), (2, 3, 13)\}.
@@ -93,15 +81,15 @@ $$
 
 An (almost) immediate corollary of this, which proves Conjecture 1.2 for $a = 2^n + 1$ prime (*i.e.*, for the Fermat primes; a presumably finite set), is the following:
 
-**Corollary 1.7** *If $a \in \{3, 5, 17, 257, 65537\}$ and $b \geq 2$, then equation (1.1) has at most one positive solution $(x, y)$ unless $(a, b, c) = (3, 2, 1)$, in which case there are two solutions $(x, y) = (1, 1)$ and $(x, y) = (2, 3)$.*
+**Corollary 1.7** *If $a \in \{3, 5, 17, 257, 65537\}$ and $b \geq 2$, then $(1.1)$ has at most one positive solution $(x, y)$ unless $(a, b, c) = (3, 2, 1)$, in which case there are two solutions $(x, y) = (1, 1)$ and $(x, y) = (2, 3)$.*
 
-It appears to be difficult to prove Conjecture 1.2 for an infinite family of values of $a$ or, for that matter, for even a single fixed $b$. We note that Conjecture 1.2, in the special case where equation (1.1) possesses a minimal solution $(x, y) = (1, 1)$, has been considered from a rather different viewpoint by Mignotte and Pethő [MP], motivated by computations of Fielder and Alford [FA]. Additionally, results of Mordell [Mo] and Pintér [Pin] on elliptic Diophantine equations may be recast as cases of Conjecture 1.2, where we specify values of positive solutions $(x_1, y_1)$ and $(x_2, y_2)$ as $(x_1, y_1, x_2, y_2) = (1, 1, 2, 3)$ and $(2, 1, 3, 2)$, respectively. Further, (1.1) is a simple example of an $S$-unit equation. Though general bounds for the number of solutions to such equations have reached an admirable state of refinement (see *e.g.* Beukers and Schlickewei [BS] or Shorey and Tijdeman [ShTi]), we feel there is still some merit in careful examination of a restricted situation.
+It appears to be difficult to prove Conjecture 1.2 for an infinite family of values of $a$ or, for that matter, for even a single fixed $b$. We note that Conjecture 1.2, in the special case where $(1.1)$ possesses a minimal solution $(x, y) = (1, 1)$, has been considered from a rather different viewpoint by Mignotte and Pethő [MP], motivated by computations of Fielder and Alford [FA]. Additionally, results of Mordell [Mo] and Pintér [Pin] on elliptic Diophantine equations may be recast as cases of Conjecture 1.2, where we specify values of positive solutions $(x_1, y_1)$ and $(x_2, y_2)$ as $(x_1, y_1, x_2, y_2) = (1, 1, 2, 3)$ and $(2, 1, 3, 2)$, respectively. Further, $(1.1)$ is a simple example of an $S$-unit equation. Though general bounds for the number of solutions to such equations have reached an admirable state of refinement (see *e.g.* Beukers and Schlickewei [BS] or Shorey and Tijdeman [ShTi]), we feel there is still some merit in careful examination of a restricted situation.
 
 ## 2 Elementary Results
 
 Before we proceed with the proofs of our Theorems, we will mention a related result due to Scott [Sc]. By applying elementary properties of integers in quadratic fields, Scott proved the following (an immediate consequence of Theorems 3 and 4 of [Sc]):
 
-**Proposition 2.1** *If $b > 1$ and $c$ are positive integers and $a$ is a positive rational prime, then equation (1.1) has at most one solution in positive integers $x$ and $y$ unless either $(a, b, c) = (3, 2, 1)$, $(2, 3, 5)$, $(2, 3, 13)$ or $(2, 5, 3)$, or $a > 2$, $\gcd(a, b) = 1$ and the smallest $t \in \mathbb{N}$ such that $b^t \equiv 1 \pmod{a}$ satisfies $t \equiv 1 \pmod{2}$. In these situations, the given equation has at most two such solutions. If equation (1.1), with the above hypotheses, has distinct positive solutions $(x_1, y_1)$ and $(x_2, y_2)$, then $y_2 - y_1 \equiv 1 \pmod{2}$, unless $(a, b, c) = (3, 2, 1)$, $(2, 3, 5)$, $(2, 3, 13)$, $(2, 5, 3)$ or $(13, 3, 10)$.*
+**Proposition 2.1** *If $b > 1$ and $c$ are positive integers and $a$ is a positive rational prime, then equation $(1.1)$ has at most one solution in positive integers $x$ and $y$ unless either $(a, b, c) = (3, 2, 1)$, $(2, 3, 5)$, $(2, 3, 13)$ or $(2, 5, 3)$, or $a > 2$, $\gcd(a, b) = 1$ and the smallest $t \in \mathbb{N}$ such that $b^t \equiv 1 \pmod{a}$ satisfies $t \equiv 1 \pmod{2}$. In these situations, the given equation has at most two such solutions. If equation $(1.1)$, with the above hypotheses, has distinct positive solutions $(x_1, y_1)$ and $(x_2, y_2)$, then $y_2 - y_1 \equiv 1 \pmod{2}$, unless $(a, b, c) = (3, 2, 1)$, $(2, 3, 5)$, $(2, 3, 13)$, $(2, 5, 3)$ or $(13, 3, 10)$.*
 
 This result establishes Conjecture 1.2 in the case $a = 2$ and includes the pairs $(a, b) = (3, 2)$ and $(2, 3)$ as special cases (Conjecture 1.2 for these pairs was an old question of Pillai [Pi2], resolved via the theory of linear forms in logarithms of algebraic numbers by Stroeker and Tijdeman [StTi]; see also Chein [Ch] and Herschfeld [He]). From Proposition 2.1, we can, in the proof of Theorem 1.1, restrict attention to those $a$ that possess at least two distinct prime factors (so that $a \geq 6$). For Theorems 1.3, 1.4 and 1.5, we will also suppose that $a \geq 6$, an assumption we will not justify until Section 7 (the proof of Theorem 1.6 will not rely upon any prior results). In all cases, we will henceforth assume, without loss of generality, that $a$ and $b$ are not perfect powers and that $c$ is positive.
 
@@ -159,7 +147,9 @@ $$
 \log |\Lambda_i| < \log \left( \frac{c}{b^{y_i}} \right).
 $$
 
-We will use this inequality to show, at least for $i \geq 2$, that $|\Lambda_i|$ is “small”. From this, we will (eventually) derive a contradiction. Arguing crudely, since $x_3 > x_2 > x_1$, we have
+We will use this inequality to show, at least for $i \geq 2$, that $|\Lambda_i|$ is “small”. From this,
+we will (eventually) derive a contradiction. Arguing crudely, since $x_3 > x_2 > x_1$, we
+have
 
 $$
 a^{x_3} \geq a^{x_1+2} > a^2c \quad\text{and}\quad a^{x_2} \geq a^{x_1+1} > ac,
@@ -195,7 +185,8 @@ $$
 (3.3) \quad \frac{x_{i+1}}{\log b} > \frac{y_{i+1}}{\log a} > \frac{1}{\Lambda_i}.
 $$
 
-The following is the Corollary to Theorem 2 of Mignotte [Mi]; here, $h(\alpha)$ denotes the absolute logarithmic Weil height of $\alpha$, defined, for an algebraic integer $\alpha$, by
+The following is the Corollary to Theorem 2 of Mignotte [Mi]; here, $h(\alpha)$ denotes
+the absolute logarithmic Weil height of $\alpha$, defined, for an algebraic integer $\alpha$, by
 
 $$
 h(\alpha) = \frac{1}{[\mathbb{Q}(\alpha):\mathbb{Q}]} \log \prod_{\sigma} \max\{1, |\sigma(\alpha)|\},
@@ -303,7 +294,8 @@ $$
 From (1.1), we obtain
 
 $$
-(3.5)\quad a^{x_{i+1}-x_i} \equiv 1 \pmod{b^{y_i}} \quad \text{and} \quad b^{y_{i+1}-y_i} \equiv 1 \pmod{a^{x_i}}
+\tag{3.5}
+a^{x_{i+1}-x_i} \equiv 1 \pmod{b^{y_i}} \quad \text{and} \quad b^{y_{i+1}-y_i} \equiv 1 \pmod{a^{x_i}}
 $$
 
 and, consequently,
@@ -323,7 +315,8 @@ contradicting (3.4).
 We therefore have that $h = 9.365$, whereby
 
 $$
-(3.6)\quad \frac{x_3}{\log b} < 5309.
+\tag{3.6}
+\frac{x_3}{\log b} < 5309.
 $$
 
 Since (3.2) and (3.3) yield
@@ -341,7 +334,7 @@ $$
 Since $a \geq 6$ and (via Proposition 2.1) $\omega(a) \geq 2$ (i.e., $a$ possesses at least two distinct prime factors), we are left to consider
 
 $$
-(3.7)\quad
+\tag{3.7}
 \begin{aligned}
 x_2 - x_1 &= 1 & 6 \leq a \leq 5308 \\
 x_2 - x_1 &= 2 & 6 \leq a \leq 72 \\
@@ -353,10 +346,12 @@ $$
 To deal with the remaining cases, we first note that, from (3.2), we have
 
 $$
-(3.8)\quad \left| \frac{\log b}{\log a} - \frac{x_i}{y_i} \right| < \frac{c}{y_i b^{y_i} \log a}.
+\tag{3.8}
+\left| \frac{\log b}{\log a} - \frac{x_i}{y_i} \right| < \frac{c}{y_i b^{y_i} \log a}.
 $$
 
-We may thus conclude that $\frac{x_i}{y_i}$ is a convergent in the simple continued fraction ex-pansion to $\frac{\log b}{\log a}$, provided
+We may thus conclude that $\frac{x_i}{y_i}$ is a convergent in the simple continued fraction ex-
+pansion to $\frac{\log b}{\log a}$, provided
 
 $$
 \frac{c}{y_i b^{y_i}\log a}<\frac{1}{2y_i^2}
@@ -392,7 +387,7 @@ $$
 \text{(3.9)}\qquad a_{r+1}>\frac{b^{y_3}\log a}{cy_3}-2>\frac{b^{\frac{1}{2}y_3+\frac{1}{2}+y_1}}{y_3}\log a-2.
 $$
 
-For each $1\leq x_2-x_1\leq 4$ and each $a$ in the ranges given in (3.7) we compute, for each $b$ dividing $a^{x_2-x_1}-1$, the initial terms in the infinite simple continued fraction expansion to $\frac{\log b}{\log a}$. To carry out this calculation, we utilize Maple V and find, in all cases except $(a,b)=(3257,148)$, $(4551,25)$ and $(5261,526)$, that the denominator of the 19-th convergent to $\frac{\log b}{\log a}$ satisfies $q_{19}\geq 5309\log a$. Since 3257 and 5261 are prime and $25=5^2$, these cases are excluded by hypothesis. It follows from
+For each $1\leq x_2-x_1\leq 4$ and each $a$ in the ranges given in (3.7) we compute, for each $b$ dividing $a^{x_2-x_1}-1$, the initial terms in the infinite simple continued fraction expansion to $\frac{\log b}{\log a}$. To carry out this calculation, we utilize Maple V and find, in all cases except $(a,b)=(3257,148)$, $(4551,25)$ and $(5261,526)$, that the denominator of the 19-th convergent to $\frac{\log b}{\log a}$ satisfies $q_{19}>5309\log a$. Since 3257 and 5261 are prime and $25=5^2$, these cases are excluded by hypothesis. It follows from
 
 $$
 \frac{y_3}{\log a}<\frac{x_3}{\log b}
@@ -400,7 +395,8 @@ $$
 
 and (3.6) that $y_3<5309\log a$ and so we necessarily have $\frac{x_3}{y_3}=\frac{p_r}{q_r}$ with $1\leq r\leq 18$.
 
-The only $a$ and $b$ under consideration for which we find a partial quotient $a_k$ with $k \leq 19$ and $a_k \geq 100000$ are given in the following table
+The only $a$ and $b$ under consideration for which we find a partial quotient $a_k$ with  
+$k \leq 19$ and $a_k \geq 100000$ are given in the following table
 
 (3.10)
 
@@ -445,12 +441,15 @@ $$
 with $l$ an integer, $\gcd(l,a) = 1$, $m(a,b) \geq 2$ and $n(a,b)$ minimal. That such $m(a,b)$
 and $n(a,b)$ exist follows from e.g. Ribenboim [Ri, (C6.5)]. We have
 
-**Lemma 4.1** Suppose that $a$ and $b$ are relatively prime integers with $a, b \geq 2$. If $N, M \geq 2$ are positive integers with $M \geq m(a,b)$ and $b^N \equiv 1 \pmod{a^M}$, then $N$ is
+**Lemma 4.1** Suppose that $a$ and $b$ are relatively prime integers with $a, b \geq 2$. If
+$N, M \geq 2$ are positive integers with $M \geq m(a,b)$ and $b^N \equiv 1 \pmod{a^M}$, then $N$ is
 divisible by $n(a,b)a^{M-m(a,b)}$.
 
 In essence, this follows from the well known fact that, if $x$ and $y$ are non-zero, relatively prime integers and $n > 1$, then
 
-$$\gcd\left(x-y,\frac{x^n-y^n}{x-y}\right)=\gcd(x-y,n).$$
+$$
+\gcd\left(x-y,\frac{x^n-y^n}{x-y}\right)=\gcd(x-y,n).
+$$
 
 To apply this lemma, we require an upper bound for $m(a,b)$.
 
@@ -458,39 +457,55 @@ To apply this lemma, we require an upper bound for $m(a,b)$.
 
 $$m(a,b)<\phi(a^2)\frac{\log b}{\log 2},$$
 
-where $\phi$ denotes Euler's totient function.
+where $\phi$ denotes Euler’s totient function.
 
 **Proof** We follow work of Pillai [Pi2, see the erratum on p. 215]. Let us begin by writing
 
-$$a=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r},$$
+$$
+a=p_1^{\alpha_1}p_2^{\alpha_2}\cdots p_r^{\alpha_r},
+$$
 
 where $p_1,\ldots,p_r$ are distinct primes and $\alpha_i\in\mathbb{N}$, and choosing $t_1\in\mathbb{N}$ minimal such that
 
-$$b^{t_1}\equiv 1\pmod{a^2}.$$
+$$
+b^{t_1}\equiv 1\pmod{a^2}.
+$$
 
 We thus have
 
-$$b^{t_1}=1+M_1p_1^{\beta_1}p_2^{\beta_2}\cdots p_r^{\beta_r}a^{s_1}$$
+$$
+b^{t_1}=1+M_1p_1^{\beta_1}p_2^{\beta_2}\cdots p_r^{\beta_r}a^{s_1}
+$$
 
 where $s_1\geq 2$, $M_1\in\mathbb{N}$, $\gcd(M_1,a)=1$ and $\beta_i\leq\alpha_i-1$ for at least one value of $1\leq i\leq r$. If $r=1$ and $a\geq 3$, it follows that
 
-$$b^{t_1p_1^{\alpha_1-\beta_1}}=1+M_2a^{s_1+1}$$
+$$
+b^{t_1p_1^{\alpha_1-\beta_1}}=1+M_2a^{s_1+1}
+$$
 
 where $\gcd(M_2,a)=1$, and so $m(a,b)\leq s_1+1$. By the definition of $t_1$, we have $t_1\leq\phi(a^2)$ and so, since $a^{s_1}<b^{t_1}$,
 
-$$m(a,b)<\phi(a^2)\frac{\log b}{\log a}+1<\phi(a^2)\frac{\log b}{\log 2}.$$
+$$
+m(a,b)<\phi(a^2)\frac{\log b}{\log a}+1<\phi(a^2)\frac{\log b}{\log 2}.
+$$
 
 On the other hand, if $a=2$, then necessarily $\beta_1=0$ and so
 
-$$m(a,b)=s_1<\phi(a^2)\frac{\log b}{\log 2}.$$
+$$
+m(a,b)=s_1<\phi(a^2)\frac{\log b}{\log 2}.
+$$
 
 If $r\geq 2$, then arguing as in (C6.5) of Ribenboim [Ri, see pp. 275–276], if $k\in\mathbb{N}$ is minimal such that $\beta_i<k\alpha_i$ for $1\leq i\leq r$, we have
 
-$$m(a,b)\leq s_1+k+1.$$
+$$
+m(a,b)\leq s_1+k+1.
+$$
 
 Suppose, without loss of generality, that $(k-1)\alpha_1\leq\beta_1<k\alpha_1$, so that
 
-$$a^{s_1}<(M_1p_1^{\beta_1}p_2^{\beta_2}\cdots p_r^{\beta_r})^{-1}b^{t_1}<p_1^{-(k-1)\alpha_1}b^{t_1}.$$
+$$
+a^{s_1}<(M_1p_1^{\beta_1}p_2^{\beta_2}\cdots p_r^{\beta_r})^{-1}b^{t_1}<p_1^{-(k-1)\alpha_1}b^{t_1}.
+$$
 
 From $t_1 \leq \phi(a^2)$, we have
 
@@ -501,13 +516,13 @@ $$
 whereby
 
 $$
-s_1 \log a + (k-1)\alpha_1 \log p_1 < \phi(a^2)\log b.
+s_1 \log a + (k - 1)\alpha_1 \log p_1 < \phi(a^2)\log b.
 $$
 
 Since we assume that $r \geq 2$, we thus have $a \geq 6$, whence
 
 $$
-s_1 \log 6 + (k-1)\log 2 < \phi(a^2)\log b.
+s_1 \log 6 + (k - 1)\log 2 < \phi(a^2)\log b.
 $$
 
 Using that $s_1 \geq 2$, we conclude that
@@ -553,7 +568,7 @@ If $\delta(a,b) > 0$, Theorem 1.3 is a consequence of the following result.
 **Proposition 4.4** *If $a$, $b$ and $c$ are positive integers with $a, b \geq 2$ and $\delta(a,b) > 0$, then equation (1.1) has at most a single solution in positive integers $(x,y)$ with*
 
 $$
-x \geq \frac{m(a_0,b) + 5}{\delta(a,b)}
+x \geq \frac{m(a_0,b) + 5}{\delta(a,b)}.
 $$
 
 **Proof** The constant 5 on the right hand side of the above inequality may likely be replaced by 0, with a certain amount of effort; we will not undertake this here. Since $\delta(a, b) > 0$, we have $2 \leq a_0 \leq a$. Let us suppose that we have two solutions to (1.1) in positive integers, say $(x_1, y_1)$ and $(x_2, y_2)$, with
@@ -589,7 +604,7 @@ $$
 The first inequality in (4.3) thus implies that
 
 $$
-\frac{y_2 \log b}{\log c} > \frac{(a/a_0)^{m(a_0,b)}a^k\log a_0\log b}{(m(a_0,b)+k)\log^2 a} \geq \frac{a^k\log b}{(m(a_0,b)+k)\log a}.
+\frac{y_2 \log b}{\log c} > \frac{(a/a_0)^{m(a_0,b)}a^k\log a_0\log b}{(m(a_0,b) + k)\log^2 a} \geq \frac{a^k\log b}{(m(a_0,b) + k)\log a}.
 $$
 
 From Lemma 4.2, we have
@@ -642,7 +657,7 @@ $$
 \frac{1}{a_1}+\frac{1}{a_2}\qquad\text{and}\qquad\frac{1}{a_1a_2}
 $$
 
-are both maximal for $(a,b)=(6,2)$ and hence, in Lemma 3.1, we have $C_0<0.87$.
+are both maximal for $(a,b)=(6,2)$ and hence, in Lemma 3.1, we have $C_0 < 0.87$.
 Applying this lemma, we conclude that
 
 $$
@@ -857,11 +872,15 @@ $$
 
 or
 
-$$\frac{x_2}{\log b} < 5768.$$
+$$
+\frac{x_2}{\log b}<5768.
+$$
 
 On the other hand, (3.2) and (3.3) imply that
 
-$$\frac{x_2}{\log b} > \frac{1}{\Lambda_1} > \frac{b^{y_1}}{c} > 6000,$$
+$$
+\frac{x_2}{\log b}>\frac{1}{\Lambda_1}>\frac{b^{y_1}}{c}>6000,
+$$
 
 which yields the desired contradiction.
 
@@ -871,15 +890,21 @@ In this section, we will prove Conjecture 1.2 for all $1 \leq c \leq 100$, inclu
 
 Suppose first that $\gcd(a, b) = 1$ and that we have two positive solutions $(x_1, y_1)$ and $(x_2, y_2)$ to (1.1), with $x_1 < x_2$ and $y_1 < y_2$. Once again, applying Lemma 3.1 to
 
-$$\Lambda_2 = x_2 \log a - y_2 \log b,$$
+$$
+\Lambda_2 = x_2 \log a - y_2 \log b,
+$$
 
 we may choose $\rho = 5.11$ and
 
-$$h = \max \left\{ 8.56, \log \left( \frac{x_2}{\log b} \right) + 0.773 \right\}.$$
+$$
+h = \max \left\{ 8.56, \log \left( \frac{x_2}{\log b} \right) + 0.773 \right\}.
+$$
 
 If we have
 
-$$h = \log \left( \frac{x_2}{\log b} \right) + 0.773,$$
+$$
+h = \log \left( \frac{x_2}{\log b} \right) + 0.773,
+$$
 
 then
 
@@ -887,24 +912,30 @@ $$(6.1) \quad \frac{x_2}{\log b} > 2409$$
 
 and thus, since $\frac{1}{a_1} + \frac{1}{a_2}$ and $\frac{1}{a_1a_2}$ are maximal for $(a, b) = (7, 2)$, $C_0 < 0.556$. Applying Lemma 3.1, we conclude that
 
-$$\log |\Lambda_2| > -22.997 \left( \log \left( \frac{x_2}{\log b} \right) + 2.405 \right)^2 \log a \log b.$$
+$$
+\log |\Lambda_2| > -22.997 \left( \log \left( \frac{x_2}{\log b} \right) + 2.405 \right)^2 \log a \log b.
+$$
 
 Combining this with (3.2), we find, since $a \geq 6$, that
 
-$$\frac{x_2}{\log b} < \frac{\log(6c/5)}{\log a \log b} + 22.997 \left( \log \left( \frac{x_2}{\log b} \right) + 2.405 \right)^2.$$
+$$
+\frac{x_2}{\log b} < \frac{\log(6c/5)}{\log a \log b} + 22.997 \left( \log \left( \frac{x_2}{\log b} \right) + 2.405 \right)^2.
+$$
 
 From $1 \leq c \leq 100$ and $\log a \log b \geq \log 7 \log 2$, we thus have
 
-$$\frac{x_2}{\log b} < 3.715 + 22.997 \left( \log \left( \frac{x_2}{\log b} \right) + 2.405 \right)^2,$
+$$
+\frac{x_2}{\log b} < 3.715 + 22.997 \left( \log \left( \frac{x_2}{\log b} \right) + 2.405 \right)^2,
+$$
 
-contradicting $(6.1)$. It follows that
+contradicting (6.1). It follows that
 
 $$
 \tag{6.2}
 \frac{b^{y_1}}{c}<\frac{x_2}{\log b}<2410.
 $$
 
-For each value of $1\leq c\leq 100$, this provides an upper bound upon $b^{y_1}$ and, via $a^{x_1}=b^{y_1}+c$, upon $a^{x_1}$. To complete the proof of Theorem 1.5 for relatively prime $a$ and $b$, we will argue as in Section 3. Let us first suppose that
+For each value of $1 \leq c \leq 100$, this provides an upper bound upon $b^{y_1}$ and, via $a^{x_1}=b^{y_1}+c$, upon $a^{x_1}$. To complete the proof of Theorem 1.5 for relatively prime $a$ and $b$, we will argue as in Section 3. Let us first suppose that
 
 $$
 \frac{b^{y_2}\log a}{cy_2}>2,
@@ -973,29 +1004,37 @@ $$
 (6.6)\qquad \frac{b^{y_2}\log a}{cy_2}\leq 2.
 $$
 
-Since $a\geq 6$, $y_2\geq 3$ and $1\leq c\leq 100$, we thus have $2\leq b\leq 7$. More precisely, if $b=7$, it follows that $y_2=3$ and $y_1=1$, whereby $a^{x_1}$ divides 48. This implies that $c\leq 41$, contradicting (6.6). Similarly, if $b=6$, $y_2=3$, $y_1=1$, 35 is divisible by $a^{x_1}$ and so $c\leq 29$, again contrary to (6.6). If $b=5$, $y_1=1$, $y_2=3$ or 4 and $a^{x_1}$ divides 24 or 124, respectively. We thus have $a^{x_1}\in\{6,12,24\}$ if $y_2=3$ or $a^{x_1}\in\{31,62,124\}$, if $y_2=4$, in each case contradicting (6.6). If $b=3$, then Proposition 2.1 implies that we may assume $a\geq 10$, so (6.6) and $c\leq 100$ yield $y_2\leq 5$, whence $a^{x_1}$ divides 8 (if $(y_1,y_2)=(1,3)$), 26 (if $(y_1,y_2)=(1,4)$ or $(2,5)$) or 80 (if $(y_1,y_2)=(1,5)$). The first of these is excluded by Proposition 2.1, the second and third by inequality (6.6).
+Since $a\geq 6$, $y_2\geq 3$ and $1\leq c\leq 100$, we thus have $2\leq b\leq 7$. More precisely, if $b=7$, it follows that $y_2=3$ and $y_1=1$, whereby $a^{x_1}$ divides 48. This implies that $c\leq 41$, contradicting (6.6). Similarly, if $b=6$, $y_2=3$, $y_1=1$, 35 is divisible by $a^{x_1}$ and so $c\leq 29$, again contrary to (6.6). If $b=5$, $y_1=1$, $y_2=3$ or 4 and $a^{x_1}$ divides 24 or 124, respectively. We thus have $a^{x_1}\in\{6,12,24\}$ if $y_2=3$ or $a^{x_1}\in\{31,62,124\}$, if $y_2=4$, in each case contradicting (6.6). If $b=3$, then Proposition 2.1 implies that we may assume $a\geq 10$, so (6.6) and $c\leq 100$ yield $y_2\leq 5$, whence $a^{x_1}$ divides 8 (if $(y_1,y_2)=(1,3)$), 26 (if $(y_1,y_2)=(1,4)$ or $(2,5)$) or 80 (if $(y_1,y_2)=(1,5)$. The first of these is excluded by Proposition 2.1, the second and third by inequality (6.6).
 
 If $b = 2$, $a \geq 7$ and so $y_2 \leq 10$. It follows that $a^{x_1}$ divides $2^{y_2-y_1} - 1$, where $2 \leq y_2-y_1 \leq 9$. From $a \geq 6$ and
 
-$$a^2 \leq a^{x_2} \leq 2^{y_2} + 100 \leq 1124,$$
+$$
+a^2 \leq a^{x_2} \leq 2^{y_2} + 100 \leq 1124,
+$$
 
 whereby $a \leq 33$, we have that $a^{x_1}$ is equal to one of 7 (with $y_2-y_1 \in \{3,6,9\}$), 15 ($y_2-y_1 \in \{4,8\}$), 17 ($y_2-y_1 = 8$), 21 ($y_2-y_1 = 6$) or 31 ($y_2-y_1 = 5$). The cases $a^{x_1} = 17$ and 21 immediately contradict (6.6). If $a^{x_1} = 7$ then (6.6) implies $(y_1,y_2) = (1,4)$ so that $7^{x_2} = 21$. Similarly, $a^{x_1} = 15$ leads to $15^{x_2} = 45$ and $a^{x_1} = 31$ implies $31^{x_2} = 93$. These contradictions complete the proof of Theorem 1.5 for pairs $(a,b)$ with $\gcd(a,b) = 1$.
 
 Finally, we turn our attention to triples $(a,b,c)$ with $\gcd(a,b) > 1$ and $1 \leq c \leq 100$. If the equation at hand has two positive solutions, then, from
 
-$$a^{x_1}(a^{x_2-x_1} - 1) = b^{y_1}(b^{y_2-y_1} - 1),$$
+$$
+a^{x_1}(a^{x_2-x_1} - 1) = b^{y_1}(b^{y_2-y_1} - 1),
+$$
 
 if $\operatorname{ord}_p a = \alpha$ and $\operatorname{ord}_p b = \beta$, equations (4.1) and (4.2) are necessarily satisfied. For fixed $c$, this yields bounds upon $\alpha$ and $x_2$, and hence upon $x_1$, $y_1$ and $\beta$. Since
 
-$$\tag{6.7} y_2\beta \geq x_2\alpha + 1,$$
+$$
+\tag{6.7} y_2\beta \geq x_2\alpha + 1,
+$$
 
 the equation
 
-$$\tag{6.8} (b^{y_1} + c)^{\frac{x_2}{x_1}} - b^{y_2} = c$$
+$$
+\tag{6.8} (b^{y_1} + c)^{\frac{x_2}{x_1}} - b^{y_2} = c
+$$
 
 provides explicit bounds upon $b$ and, via $a^{x_1} = b^{y_1} + c$, upon $a$.
 
-By way of example, we will give our arguments in detail for $c = 4, 8$ and 9, noting that we need not consider squarefree values of $c$. If $c = 4$, then $\gcd(a,b) > 1$ implies $\gcd(a,b) = 2$ and so, from (4.2), $x_2 = 2$ and $\alpha = 1$. Equation (4.1) thus implies that $x_1 = y_1 = \beta = 1$ and so, from (6.7) and (6.8),
+By way of example, we will give our arguments in detail for $c = 4, 8$ and 9, noting that we need not consider square free values of $c$. If $c = 4$, then $\gcd(a,b) > 1$ implies $\gcd(a,b) = 2$ and so, from (4.2), $x_2 = 2$ and $\alpha = 1$. Equation (4.1) thus implies that $x_1 = y_1 = \beta = 1$ and so, from (6.7) and (6.8),
 
 $$(b + 4)^2 - b^3 \geq 4.$$
 
@@ -1007,17 +1046,21 @@ $$(b + 8)^3 - b^4 \geq 8,$$
 
 whereby $b \leq 7$. Since $\operatorname{ord}_2 b = \beta = 1$, in this situation, we thus have $b = 2$ or $b = 6$, whence $2^{y_2} = 992$ or $6^{y_2} = 2736$, both contradictions. If $x_1 = 2$, then (4.1) implies that $y_1\beta = 2$. In case $y_1 = 1$, we have, from $y_2 \geq 2y_1 + 1$,
 
-$$(b + 8)^{3/2} - b^3 \geq 8,$
+$$(b + 8)^{3/2} - b^3 \geq 8,$$$
 
-and so $b \leq 3$, contradicting $\beta = 2$. If $y_1 = 2$, $y_2 \geq 5$ and
+and so $b \leq 3$, contradicting $\beta = 2$. If $y_1 = 2, y_2 \geq 5$ and
 
-$$(b^2 + 8)^{3/2} - b^5 \geq 8,$$
+$$
+(b^2 + 8)^{3/2} - b^5 \geq 8,
+$$
 
 whence $b \leq 2$ (so that $b = 2$). Since 12 is not a square, we conclude that equation (1.1) has at most one positive solution $(x, y)$ provided $c = 8$ and $\gcd(a, b) > 1$.
 
 Similarly, if we consider $c = 9$ with $\gcd(a, b) > 1$, then necessarily $x_1 = y_1 = \alpha = \beta = 1$ and $x_2 = 2$, so that
 
-$$(b + 9)^2 - b^3 \geq 9.$$
+$$
+(b + 9)^2 - b^3 \geq 9.
+$$
 
 This implies that $b \leq 6$. Since 3 divides $b$, we are thus left with the cases $b = 3$ and $b = 6$. In the former, (6.8) yields $3^{y_2} = 135$, a contradiction, while the latter leads to $6^{y_2} = 216$; i.e., to the known example $15 - 6 = 15^2 - 6^3 = 9$. Arguing similarly for the remaining 36 non-squarefree values of $c \leq 100$, we find no other additional triples $(a, b, c)$ for which (1.1) has two positive solutions and $\gcd(a, b) > 1$. This completes the proof of Theorem 1.5.
 
@@ -1025,7 +1068,9 @@ This implies that $b \leq 6$. Since 3 divides $b$, we are thus left with the cas
 
 In the previous section, we studied the problem of deducing Conjecture 1.2 for fixed values of $c$. Essentially, we used the fact that Theorem 1.4 enables one to bound $a$ and $b$ explicitly in terms of $c$. If instead, we suppose that $a$ is fixed (where $c$ is positive), we cannot usually obtain such bounds upon $c$, solely in terms of $a$. In the special case where $a = 2$, however, Conjecture 1.2 is a consequence of Proposition 2.1. We will now extend this to include all primes of the form $a = 2^n + 1$, for $n \in \mathbb{N}$. Unfortunately, this is, in all likelihood, just the set
 
-$$a \in \{3, 5, 17, 257, 65537\}$$
+$$
+a \in \{3, 5, 17, 257, 65537\}
+$$
 
 (i.e., the known Fermat primes). From Proposition 2.1, if $a$ is prime and $s$ is the smallest positive integer such that $b^s \equiv 1 \pmod{a}$, then Conjecture 1.2 obtains provided $s$ is even. Theorem 1.6 will therefore follow from showing that a like conclusion is valid for $s = 1$. We suppose, then, that $a \geq 3$ is prime and $b \equiv 1 \pmod{a}$. Further, assume, as usual, that we have distinct positive solutions $(x_1, y_1)$ and $(x_2, y_2)$ to (1.1), with $x_2 > x_1$. From Section 4, either $b = 1 + ja$ with $\gcd(j, a) = 1$ (whereby $n(a, b) = a$ and $m(a, b) = 2$) or $b = 1 + la^{m(a,b)}$ for some positive integer $l$ with $\gcd(l, a) = 1$. In the first case, $a^{x_1} > b^{y_1} \geq b > a$ and so $x_1 \geq 2$. Lemma 4.1 thus implies that $a^{x_1-1}$ divides $y_2 - y_1$. In the second, since $a^{x_1} > b > a^{m(a,b)}$, we have $x_1 \geq m(a, b) + 1$ and $y_2 - y_1$ divisible by $a^{x_1-m(a,b)}$.
 
@@ -1081,7 +1126,7 @@ $$
 1 \leq j \leq a^{\frac{x_1-y_1}{y_1}}, \quad 1 \leq t < \frac{2410 \log a}{a^{x_1-1}}.
 $$
 
-For each of these quadruples, we obtain congruence conditions upon $x_2$ such that $a^{x_2} = b^{y_2} + c$, by considering the equation modulo $m$ for $m \in \{3, 4, 5, 7, 11, 13\}$. In conjunction with the fact that $x_2 \equiv x_1 \pmod{s}$ where $s$ is the smallest positive integer such that $a^s \equiv 1 \pmod{b}$, these conditions lead to contradictions in all cases except $(a,b,c,y_2)=(79,243321,249718,6242)$. For this quadruple $(a,b,c,y_2)$, we have $b^{y_2}+c\not\equiv 0\pmod{a^6}$, and hence conclude as desired.
+For each of these quadruples, we obtain congruence conditions upon $x_2$ such that $a^{x_2} = b^{y_2} + c$, by considering the equation modulo $m$ for $m \in \{3, 4, 5, 7, 11, 13\}$. In conjunction with the fact that $x_2 \equiv x_1 \pmod{s}$ where $s$ is the smallest positive integer such that $a^s \equiv 1 \pmod{b}$, these conditions lead to contradictions in all cases except $(a,b,c,y_2) = (79, 243321, 249718, 6242)$. For this quadruple $(a,b,c,y_2)$, we have $b^{y_2} + c \not\equiv 0 \pmod{a^6}$, and hence conclude as desired.
 
 Now, let us turn our attention to those $b\equiv 1\pmod{a}$ of the form $b=1+la^{m(a,b)}$, for $l\in\mathbb{N}$ with $\gcd(l,a)=1$. As mentioned previously, we may write $x_1=m(a,b)+k$ and $y_2-y_1=ta^k$, where $k$ and $t$ are positive integers and $m(a,b)<\frac{\log b}{\log a}$. Again, if $x_2\geq 2410\log b$, we have (7.1) and, from (7.2),
 
@@ -1155,27 +1200,27 @@ where $a, b, c, r$ and $s$ are given positive integers (again, with $a, b \geq 2
 In: Applications of Fibonacci numbers, Vol. 7 (Graz, 1996), Kluwer Acad. Publ., Dordrecht,  
 1998, 93–103.
 
-- [He] A. Herschfeld, *The equation $2^x - 3^y = d$.* Bull. Amer. Math. Soc. **42**(1936), 231–234.
-- [Kh] A. Y. Khinchin, *Continued Fractions.* 3rd edition, P. Noordhoff Ltd., Groningen, 1963.
-- [Le] M. Le, *A note on the diophantine equation $ax^m - by^n = k$.* Indag. Math. (N.S.) **3**(1992), 185–191.
-- [Lev] W. J. Leveque, *On the equation $a^x - b^y = 1$.* Amer. J. Math. **74**(1952), 325–331.
-- [Mi] M. Mignotte, *A corollary to a theorem of Laurent-Mignotte-Nesterenko.* Acta Arith. **86**(1998), 101–111.
-- [Mi2] ———, *Catalan’s equation just before 2000.* Preprint.
-- [MP] M. Mignotte and A. Pethő, *On the Diophantine equation $x^p - x = y^q - y$.* Publ. Math. **43**(1999), 207–216.
-- [Mo] L. J. Mordell, *On the integer solutions of $y(y + 1) = x(x + 1)(x + 2)$.* Pacific J. Math. **13**(1963), 1347–1351.
-- [Pi1] S. S. Pillai, *On the inequality $0 < a^x - b^y \leq n$.* J. Indian Math. Soc. **19**(1931), 1–11.
-- [Pi2] ———, *On $a^x - b^y = c$.* J. Indian Math. Soc. (N.S.) **2**(1936), 119–122, and 215.
-- [Pi3] ———, *On $a^x - b^y = b^y \pm a^x$.* J. Indian Math. Soc. (N.S.) **8**(1944), 10–13.
-- [Pi4] ———, *On the equation $2^x - 3^y = 2^X + 3^Y$.* Bull. Calcutta Math. Soc. **37**(1945), 18–20.
-- [Pin] Á. Pintér, *On a diophantine problem of P. Erdős.* Arch. Math. **61**(1993), 64–67.
-- [Po] G. Pólya, *Zur Arithmetische Untersuchung der Polynome.* Math. Z. **1**(1918), 143–148.
-- [Ri] P. Ribenboim, *Catalan’s Conjecture.* Academic Press, London, 1994.
-- [Sc] R. Scott, *On the equations $p^x - b^y = c$ and $a^x + b^y = c^z$.* J. Number Theory **44**(1993), 153–165.
-- [Sh] T. N. Shorey, *On the equation $ax^m - by^n = k$.* Indag. Math. **48**(1986), 353–358.
-- [ShTi] T. N. Shorey and R. Tijdeman, *Exponential Diophantine Equations.* Cambridge, 1986.
-- [StTi] R. J. Stroeker and R. Tijdeman, *Diophantine Equations.* In: Computational Methods in Number Theory, Math. Centre Tracts **155**, Centr. Math. Comp. Sci., Amsterdam, 1982, 321–369.
-- [Te] N. Terai, *Applications of a lower bound for linear forms in two logarithms to exponential Diophantine equations.* Acta Arith. **90**(1999), 17–35.
-- [Ti] R. Tijdeman, *On the equation of Catalan.* Acta Arith. **29**(1976), 197–209.
+[He] A. Herschfeld, *The equation $2^x - 3^y = d$.* Bull. Amer. Math. Soc. **42**(1936), 231–234.  
+[Kh] A. Y. Khinchin, *Continued Fractions.* 3rd edition, P. Noordhoff Ltd., Groningen, 1963.  
+[Le] M. Le, *A note on the diophantine equation $ax^m - by^n = k$.* Indag. Math. (N.S.) **3**(1992), 185–191.  
+[Lev] W. J. Leveque, *On the equation $a^x - b^y = 1$.* Amer. J. Math. **74**(1952), 325–331.  
+[Mi] M. Mignotte, *A corollary to a theorem of Laurent-Mignotte-Nesterenko.* Acta Arith. **86**(1998), 101–111.  
+[Mi2] ———, *Catalan’s equation just before 2000.* Preprint.  
+[MP] M. Mignotte and A. Pethő, *On the Diophantine equation $x^p - x = y^q - y$.* Publ. Math. **43**(1999), 207–216.  
+[Mo] L. J. Mordell, *On the integer solutions of $y(y + 1) = x(x + 1)(x + 2)$.* Pacific J. Math. **13**(1963), 1347–1351.  
+[Pi1] S. S. Pillai, *On the inequality $0 < a^x - b^y \leq n$.* J. Indian Math. Soc. **19**(1931), 1–11.  
+[Pi2] ———, *On $a^x - b^y = c$.* J. Indian Math. Soc. (N.S.) **2**(1936), 119–122, and 215.  
+[Pi3] ———, *On $a^x - b^y = b^y \pm a^x$.* J. Indian Math. Soc. (N.S.) **8**(1944), 10–13.  
+[Pi4] ———, *On the equation $2^x - 3^y = 2^X + 3^Y$.* Bull. Calcutta Math. Soc. **37**(1945), 18–20.  
+[Pin] Á. Pintér, *On a diophantine problem of P. Erdős.* Arch. Math. **61**(1993), 64–67.  
+[Po] G. Pólya, *Zur Arithmetische Untersuchung der Polynome.* Math. Z. **1**(1918), 143–148.  
+[Ri] P. Ribenboim, *Catalan’s Conjecture.* Academic Press, London, 1994.  
+[Sc] R. Scott, *On the equations $p^x - b^y = c$ and $a^x + b^y = c^z$.* J. Number Theory **44**(1993), 153–165.  
+[Sh] T. N. Shorey, *On the equation $ax^m - by^n = k$.* Indag. Math. **48**(1986), 353–358.  
+[ShTi] T. N. Shorey and R. Tijdeman, *Exponential Diophantine Equations.* Cambridge, 1986.  
+[StTi] R. J. Stroeker and R. Tijdeman, *Diophantine Equations.* In: Computational Methods in Number Theory, Math. Centre Tracts **155**, Centr. Math. Comp. Sci., Amsterdam, 1982, 321–369.  
+[Te] N. Terai, *Applications of a lower bound for linear forms in two logarithms to exponential Diophantine equations.* Acta Arith. **90**(1999), 17–35.  
+[Ti] R. Tijdeman, *On the equation of Catalan.* Acta Arith. **29**(1976), 197–209.
 
 *Department of Mathematics*  
 *University of Illinois*  

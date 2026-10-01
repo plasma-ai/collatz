@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T22:33:02.594799Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-01T20:29:18.065042Z",
+  "run": "2026-10-01T19:33:26.337004Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "0d73638cb74c1ced76c5cb7e82b98a350432950ae014416090eb3d26ece3cb11",
+  "seed_sha256": "43fba39ad29119122817262a2319714af2517a605988f933d8d3614278fd6694",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -13,18 +13,18 @@
   "source": {
     "name": "lopez_stoll_2021_divergent_rational_orbits.pdf",
     "size": 3711557,
-    "mtime_ns": 1790582607479645736,
+    "mtime_ns": 1790883140592905860,
     "pages": 51,
     "sha256": "e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a",
     "invalidated": false
   },
   "sidecar": {
     "html": {
-      "stamp": "1f0029e347a5010f3dc295d34010ab0b94b0f5a9ef01e23b729fa232ca228c75",
+      "stamp": "773c7536a9077c9a04fc68e90e8820e7a7b02f96006e18e4d551a41cb51a481e",
       "sha256": "1e0b0992206560b178c29b5ca4e693da897b67c57e6347396e8cbebbeba8448e"
     },
     "tex": {
-      "stamp": "2ab440cf5ce8a164d115c37e90cb8144ed4f36f4a782e615dbea00ac87b7fe3a",
+      "stamp": "3c5813654f50b0619657b9ae830c677b984db6d04a07058d1d936086f50b4a7f",
       "sha256": "bd4867440c408adf61db1648daae562c5cf4b793f88b23f4218e4adb35669c07"
     }
   },
@@ -51,8 +51,8 @@
       "chars": 136411,
       "sha256": "a917ae6e1c9b1d5f1919ffc2a974873f6c46488567f48a50db38be52b144dbc4",
       "notes": null,
-      "similarity": 0.559733407386837,
-      "tokens": 21014
+      "similarity": null,
+      "tokens": null
     },
     "markitdown": {
       "timestamp": null,
@@ -87,8 +87,8 @@
       "chars": 147290,
       "sha256": "e5f6bbc854c88769f21875fcd0dd53023014ad45f06507681d1b2c6b79e69f7d",
       "notes": null,
-      "similarity": 0.7700737618545838,
-      "tokens": 14447
+      "similarity": null,
+      "tokens": null
     },
     "pandoc-tex": {
       "timestamp": "2026-09-23T10:55:43.048477Z",
@@ -99,8 +99,8 @@
       "chars": 151511,
       "sha256": "fd3f06c75b14cf1dde2be148ec268d934bd88f058c529090ec1e98b86873e83c",
       "notes": null,
-      "similarity": 0.7388387693731205,
-      "tokens": 15729
+      "similarity": null,
+      "tokens": null
     },
     "pymupdf": {
       "timestamp": null,
@@ -115,23 +115,23 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-28T22:33:02.460459Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-01T20:29:18.053906Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e",
       "status": "ok",
-      "seconds": 12442.546,
+      "seconds": 3325.704,
       "pages": 51,
-      "chars": 137313,
-      "sha256": "0d73638cb74c1ced76c5cb7e82b98a350432950ae014416090eb3d26ece3cb11",
+      "chars": 137385,
+      "sha256": "43fba39ad29119122817262a2319714af2517a605988f933d8d3614278fd6694",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 15021
+      "tokens": 15051
     }
   },
   "executions": {
     "repair": {
-      "generation": "5d1d8e415fed48fea270bb30dfcec999",
+      "generation": "a034ecd12c4548c097222bc48751e380",
       "source_sha256": "e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=e5f6bbc854c88769f21875fcd0dd53023014ad45f06507681d1b2c6b79e69f7d",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e canonical=0d73638cb74c1ced76c5cb7e82b98a350432950ae014416090eb3d26ece3cb11",
       "scan": false,
       "pages": 51,
       "completed": 51,
@@ -140,9 +140,9 @@
       "reason": null,
       "unknown": 0,
       "unresolved": 0,
-      "tokens": 626399,
-      "seconds": 12442.546,
-      "measured_seconds": 12442.546,
+      "tokens": 579516,
+      "seconds": 3325.704,
+      "measured_seconds": 3325.704,
       "unpriced": 0,
       "recoveries": 0,
       "published": true

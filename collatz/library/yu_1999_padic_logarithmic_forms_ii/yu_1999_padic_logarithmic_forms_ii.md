@@ -75,7 +75,7 @@ THEOREM 1. *Suppose that*
 
 $$(1.9)\qquad \operatorname{ord}_{\mathfrak p}\alpha_j=0\quad(1\leq j\leq n).$$
 
-If $\Xi=\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1\neq0$, then
+*If* $\Xi=\alpha_1^{b_1}\cdots\alpha_n^{b_n}-1\ne0$, *then*
 
 $$\operatorname{ord}_{\mathfrak p}\Xi<C(n,d,\mathfrak p)h'(\alpha_1)\cdots h'(\alpha_n)\log B,$$
 
@@ -91,9 +91,9 @@ $$
 
 with
 
-$a=16,\ c=712$ if $p>2$,
+$a=16, c=712$ if $p>2$,
 
-$a=32,\ c=58$ if $p=2$.
+$a=32, c=58$ if $p=2$.
 
 Furthermore if $\alpha_1,\ldots,\alpha_n$ satisfy
 
@@ -145,11 +145,9 @@ $$
 \tilde h=3\log(\delta^{-1}\Psi(d^{n-1}h'(\alpha_1)\cdots h'(\alpha_{n-1}))^2B_n).
 $$
 
-If $\alpha_1,\ldots,\alpha_n$ satisfy condition (1.11), then $C^*(n,d,\mathfrak p)$ can be replaced by
+If $\alpha_1,\ldots,\alpha_n$ satisfy condition (1.11), then $C^*(n,d,\mathfrak p)$ can be replaced by $C^*(n,d,\mathfrak p)/\omega_q(n)$, and $\Psi$ in (1.14) can be replaced by $\Psi=\max(p^{f_{\mathfrak p}},(5n)^{2n}d)$.
 
-$C^*(n,d,\mathfrak p)/\omega_q(n)$, and $\Psi$ in (1.14) can be replaced by $\Psi=\max(p^{f_{\mathfrak p}},(5n)^{2n}d)$.
-
-It is straightforward to deduce, from Theorems 1 and 2, precise versions in terms of $K_0=\mathbb Q(\alpha_1,\ldots,\alpha_n)$ and $\operatorname{ord}_{\mathfrak p_0}$, and without assuming $\operatorname{ord}_{\mathfrak p_0}\alpha_j=0$ ($1\leq j\leq n$), where $\mathfrak p_0$ is a prime ideal of the ring of integers in $K_0$, also versions for $\alpha_1,\ldots,\alpha_n$ being rational (see Yu [9], III, §4).
+It is straightforward to deduce, from Theorems 1 and 2, precise versions in terms of $K_0=\mathbb{Q}(\alpha_1,\ldots,\alpha_n)$ and $\operatorname{ord}_{\mathfrak p_0}$, and without assuming $\operatorname{ord}_{\mathfrak p_0}\alpha_j=0$ ($1\leq j\leq n$), where $\mathfrak p_0$ is a prime ideal of the ring of integers in $K_0$, also versions for $\alpha_1,\ldots,\alpha_n$ being rational (see Yu [9], III, §4).
 
 For $n\geq2$, Theorems 1 and 2 indicate that we can replace the term $n^{n-1}$ that occurs in the expressions for $C(n,d,\mathfrak p)$ and $C^*(n,d,\mathfrak p)$ in [10], Theorems 1 and 2, by $c_{\mathfrak p}^{n-1}$ where $c_{\mathfrak p}=2e\vartheta e_{\mathfrak p}f_{\mathfrak p}\log p$ with $\vartheta$ defined by (1.6). Plainly this gives an improvement on our results in [10] when $n>c_{\mathfrak p}$ and this is significant in applications. Indeed, the present paper and [10] have led to an improvement on Stewart and Yu [7] to the effect that $2/3$ in
 the Theorem of [7] can be replaced by $1/3$. (See our subsequent joint paper,
@@ -220,7 +218,9 @@ e_{\mathfrak p}\mathfrak N=(1+(2n)^{-1}\cdot 10^{-100})^{-1}(\mathfrak m+e_{\mat
 \tag{2.5}
 $$
 
-REMARK (The roles of $\mathfrak{m}$ and $\mathfrak{N}$). Here we introduce $\mathfrak{m}$ and $\mathfrak{N}$ under assumption $(2.2)$, which will occur as $(8.12)$ in §8. We shall define an equivalence relation on $\Lambda^\bullet$ (see §10, $(10.14)$) by $(10.15)$, in which $\mathfrak{m}$ will play an important role. Note that $\mathfrak{N}$ will appear in §11, $(11.24)$. In contrast, without assumption $(2.2)$, we take $\mathfrak{m}=0$ in $(2.5)$; then $\mathfrak{N}$ becomes $\theta$ which is defined by $(8.1)^\bullet$, and $(11.24)$ degenerates into $(11.24)^\bullet$, thus we return to the construction in [10].
+REMARK (The roles of $\mathfrak{m}$ and $\mathfrak{N}$). Here we introduce $\mathfrak{m}$ and $\mathfrak{N}$ under assumption $(2.2)$, which will occur as $(8.12)$ in §8. We shall define an equiv-
+alence relation on $\Lambda^\clubsuit$ (see §10, $(10.14)$) by $(10.15)$, in which $\mathfrak{m}$ will play an important role. Note that $\mathfrak{N}$ will appear in §11, $(11.24)$. In contrast, with-
+out assumption $(2.2)$, we take $\mathfrak{m}=0$ in $(2.5)$; then $\mathfrak{N}$ becomes $\theta$ which is defined by $(8.1)^\clubsuit$, and $(11.24)$ degenerates into $(11.24)^\clubsuit$, thus we return to the construction in [10].
 
 LEMMA 2.1. *We have*
 
@@ -274,20 +274,20 @@ $$
 
 where $x_2=1/(e_p\vartheta+1)-x_1$. The proof of $(2.7)$ and the lemma is thus complete.
 
-Recall $\omega_2(n)$ and $\omega_3(n)$ defined in §5$^\bullet$. That is, for $q=2,3$ we define $\omega_q(1)=\omega_q(2)=1$ and for $n>2$,
+Recall $\omega_2(n)$ and $\omega_3(n)$ defined in §5$^\clubsuit$. That is, for $q=2,3$ we define $\omega_q(1)=\omega_q(2)=1$ and for $n>2$,
 
 $$
-\omega_2(n)=4^{s-n}\cdot(s+n+1)!/(2s+1)!, \tag{5.1}^\bullet
+\omega_2(n)=4^{s-n}\cdot(s+n+1)!/(2s+1)!, \tag{5.1}^\clubsuit
 $$
 
 $$
-\omega_3(n)=6^{t-n}\cdot(2t+n+1)!/(3t+1)!, \tag{5.2}^\bullet
+\omega_3(n)=6^{t-n}\cdot(2t+n+1)!/(3t+1)!, \tag{5.2}^\clubsuit
 $$
 
 where
 
 $$
-s=[1/4+\sqrt{n+17/16}]. \tag{5.3}^\bullet
+s=[1/4+\sqrt{n+17/16}]. \tag{5.3}^\clubsuit
 $$
 
 and $t$ is the unique rational integer such that
@@ -400,17 +400,21 @@ $$
 \end{aligned}
 $$
 
-Now by (7.4), Theorem 7.1 follows from Theorem $7.1^{\clubsuit}$.
+Now by (7.4), Theorem 7.1 follows from Theorem 7.1$^{\clubsuit}$.
 
 Thus we may assume
 
-$$\tag{7.5} n/(f_p \log p) > e_p\vartheta + 0.6$$
+$$
+\tag{7.5} n/(f_{\mathfrak p}\log p)>e_{\mathfrak p}\vartheta+0.6
+$$
 
 in §8–§13, where we shall prove Theorem 7.1.
 
 **8. Basic hypothesis.** Let $b_1,\ldots,b_n$ be the rational integers in Theorem 7.1, satisfying (1.13), and set
 
-$$\tag{8.1} L = b_1z_1+\cdots+b_nz_n.$$
+$$
+\tag{8.1} L = b_1z_1+\cdots+b_nz_n.
+$$
 
 Let $\nu$ be defined as in §5<sup>♣</sup>, $l_0,l_1,\ldots,l_n$ be defined by (5.7)<sup>♣</sup>.
 
@@ -418,31 +422,45 @@ Our *basic hypothesis* is that there exists a set of linear forms $L_0,L_1,\ldot
 
 (i) $L_0=q^\nu z_0$; $L_0,L_1,\ldots,L_r$ are linearly independent, and
 
-$$\tag{8.2} L=B_0L_0+B_1L_1+\cdots+B_rL_r$$
+$$
+\tag{8.2} L=B_0L_0+B_1L_1+\cdots+B_rL_r
+$$
 
 for some rationals $B_0,B_1,\ldots,B_r$, with $B_r\ne0$.
 
 (ii) On writing
 
-$$l'_i=q^{-\nu}L_i(l_0,l_1,\ldots,l_n)\qquad(1\leq i\leq r),$$
+$$
+l'_i=q^{-\nu}L_i(l_0,l_1,\ldots,l_n)\qquad(1\leq i\leq r),
+$$
 
-the numbers $\alpha'_i=e^{l'_i}$ $(1\leq i\leq r)$ are in $K$, and satisfy $\operatorname{ord}_p\alpha'_i=0$ $(1\leq i\leq r)$ and
+the numbers $\alpha'_i=e^{l'_i}$ $(1\leq i\leq r)$ are in $K$, and satisfy $\operatorname{ord}_{\mathfrak p}\alpha'_i=0$ $(1\leq i\leq r)$ and
 
-$$\tag{8.3} [K(\alpha_0^{1/q},\alpha'_1{}^{1/q},\ldots,\alpha'_r{}^{1/q}):K]=q^{r+1}.$$
+$$
+\tag{8.3} [K(\alpha_0^{1/q},\alpha'_1{}^{1/q},\ldots,\alpha'_r{}^{1/q}):K]=q^{r+1}.
+$$
 
 (iii) We have
 
-$$\tag{8.4} h'(\alpha'_i)\leq\sigma_i\qquad(1\leq i\leq r),$$
+$$
+\tag{8.4} h'(\alpha'_i)\leq\sigma_i\qquad(1\leq i\leq r),
+$$
 
-$$\tag{8.5} \sum_{j=1}^n\left|\partial L_i/\partial z_j\right|h'(\alpha_j)\leq q^\nu\sigma_i\qquad(1\leq i\leq r),$$
+$$
+\tag{8.5} \sum_{j=1}^n\left|\partial L_i/\partial z_j\right|h'(\alpha_j)\leq q^\nu\sigma_i\qquad(1\leq i\leq r)
+$$
 
 for some positive real numbers $\sigma_1,\ldots,\sigma_r$ satisfying
 
-$$\tag{8.6} \sigma_1\cdots\sigma_r\leq\psi(r)h'(\alpha_1)\cdots h'(\alpha_n),$$
+$$
+\tag{8.6} \sigma_1\cdots\sigma_r\leq\psi(r)h'(\alpha_1)\cdots h'(\alpha_n),
+$$
 
 where
 
-$$\tag{8.7} \psi(r)=\left(\frac{a}{q}e^2p^\kappa d\right)^{n-r}\omega_q(n)\min\left(\frac{c^*}{q^\nu},1\right)$$
+$$
+\tag{8.7} \psi(r)=\left(\frac{a}{q}e^2p^\kappa d\right)^{n-r}\omega_q(n)\min\left(\frac{c^*}{q^\nu},1\right)
+$$
 
 with $a$ given by (1.10) and $c^*$ given by (5.24)<sup>♣</sup>. Furthermore, if $\nu=0$ then $\psi(r)$ in (8.6) is replaced by $\psi(r)/\omega_q(n)$.
 
@@ -454,7 +472,7 @@ $$
 
 *in our basic hypothesis.*
 
-REMARK. The difference between the basic hypotheses in §8<sup>♣</sup> and here is only at $(8.9)$<sup>♣</sup> and $(8.7)$.
+REMARK. The difference between the basic hypotheses in §8<sup>♣</sup> and here is only at (8.9)<sup>♣</sup> and (8.7).
 
 LEMMA 8.1. *If $r=1$, then Theorem 7.1 holds.*
 
@@ -470,7 +488,7 @@ $$
 
 *then Theorem 7.1 holds.*
 
-Proof. We assert that, under $(8.9)$, if the basic hypothesis in §8<sup>♣</sup> is replaced with that of this section, then all arguments in §9<sup>♣</sup>–§13<sup>♣</sup> remain valid. Hence Proposition 9.1<sup>♣</sup>, with $r$ given in the basic hypothesis of this section and with the choice of parameters and constants of §9<sup>♣</sup>, holds. To see this, we note that $(8.9)$ and $(2.8)$ yield
+Proof. We assert that, under (8.9), if the basic hypothesis in §8<sup>♣</sup> is replaced with that of this section, then all arguments in §9<sup>♣</sup>–§13<sup>♣</sup> remain valid. Hence Proposition 9.1<sup>♣</sup>, with $r$ given in the basic hypothesis of this section and with the choice of parameters and constants of §9<sup>♣</sup>, holds. To see this, we note that (8.9) and (2.8) yield
 
 $$
 (8.10)\qquad
@@ -480,13 +498,13 @@ $$
 <e^{r-\rho},
 $$
 
-where $\theta$ is given by $(8.1)$<sup>♣</sup> and $\rho$ is the integer with $1\le\rho<r$ appearing in the text of [10] above $(13.19)$<sup>♣</sup>. Further by the inequalities in the text of [10] above $(13.9)$<sup>♣</sup>,
+where $\theta$ is given by (8.1)<sup>♣</sup> and $\rho$ is the integer with $1\le\rho<r$ appearing in the text of [10] above (13.19)<sup>♣</sup>. Further by the inequalities in the text of [10] above (13.9)<sup>♣</sup>,
 
 $$
 (8.11)\qquad \eta^{(r+1)I}/\eta^\rho<\eta^{(r+1)(I-1)}<10^{-21}.
 $$
 
-On observing $(8.10)$ and $(8.11)$, it is readily seen, similarly to proving that $(13.24)$<sup>♣</sup> implies $(13.23)$<sup>♣</sup> in [10], that in order to prove $(13.23)$<sup>♣</sup>, it suffices to show
+On observing (8.10) and (8.11), it is readily seen, similarly to proving that (13.24)<sup>♣</sup> implies (13.23)<sup>♣</sup> in [10], that in order to prove (13.23)<sup>♣</sup>, it suffices to show
 
 $$
 \frac{e^\rho(\rho!)^3\rho^\rho r^\rho p^{f_p}}
@@ -494,9 +512,9 @@ $$
 \le (q\eta^{r+1})^{I\rho},
 $$
 
-which is a consequence of $(13.24)$<sup>♣</sup> (it is still true; see §13<sup>♣</sup>).
+which is a consequence of (13.24)<sup>♣</sup> (it is still true; see §13<sup>♣</sup>).
 
-Now we deduce Theorem 7.1 for $\nu>0$. On replacing $(8.8)$<sup>♣</sup>, $(8.9)$<sup>♣</sup> by $(8.6)$, $(8.7)$, and on observing $(n+1)^{n+1}/(n-1)!\ge e^{n-r}(r+1)^{r+1}/(r-1)!$, and by $(8.9)$ and $(2.8)$, we have
+Now we deduce Theorem 7.1 for $\nu>0$. On replacing (8.8)<sup>♣</sup>, (8.9)<sup>♣</sup> by (8.6), (8.7), and on observing $(n+1)^{n+1}/(n-1)!\ge e^{n-r}(r+1)^{r+1}/(r-1)!$, and by (8.9) and (2.8), we have
 
 $$
 \frac{e_p U^{\clubsuit}}
@@ -610,10 +628,8 @@ $$
 where $\vartheta_0$ and $\mathfrak{N}$ are defined by (2.8) and (2.5),
 
 $$
-\begin{aligned}
 \text{(9.6)}\quad
-c_1 &\geq c_5(\eta^r+g_{11})\left\{2+\frac{1}{g_2}+\frac{1}{(r+1)q^{r+1}}\cdot\frac{1+10^{-100}}{e_{\mathfrak{p}}\vartheta_0+1}\cdot\frac{1}{c_3}\right\},
-\end{aligned}
+c_1 \geq c_5(\eta^r+g_{11})\left\{2+\frac{1}{g_2}+\frac{1}{(r+1)q^{r+1}}\cdot\frac{1+10^{-100}}{e_{\mathfrak{p}}\vartheta_0+1}\cdot\frac{1}{c_3}\right\},
 $$
 
 $$
@@ -645,7 +661,7 @@ Let
 $$
 \begin{aligned}
 \text{(9.10)}\quad h
-&=\max\left\{\log\left(\frac{f_{\mathfrak{p}}\log p}{2d}\max_{1\leq j<n}\left(\frac{|b_n|}{h'(\alpha_j)}-\frac{|b_j|}{h'(\alpha_n)}\right)\right),\\
+&=\max\left\{\log\left(\frac{f_{\mathfrak{p}}\log p}{2d}\max_{1\leq j<n}\left(\frac{|b_n|}{h'(\alpha_j)}+\frac{|b_j|}{h'(\alpha_n)}\right)\right),\\
 &\qquad\log B^\circ,g_0,2f_{\mathfrak{p}}\log p\right\},
 \end{aligned}
 $$
@@ -761,10 +777,11 @@ $$
 \operatorname{ord}_p\Xi<U.
 $$
 
-Note that Proposition 9.1 implies Theorem 7.1. We verify this for the case $\nu>0$. By (9.12), (9.13), (8.6), (9.2), (8.7), (8.13)$^{\clubsuit}$, (7.2), (9.10), (2.3), (2.5), $(2.6)$, $(1.3)$, and the inequality $(n+1)^{n+1}/(n-1)! \geq e^{n-r}(r+1)^{r+1}/(r-1)!$, we have
+Note that Proposition 9.1 implies Theorem 7.1. We verify this for the case $\nu>0$. By (9.12), (9.13), (8.6), (9.2), (8.7), (8.13)$^{\clubsuit}$, (7.2), (9.10), (2.3), (2.5), $(2.6)$, $(1.3)$, and the inequality $(n+1)^{n+1}/(n-1)! \geq e^{n-r}(r+1)^{r+1}/(r-1)!,$
+we have
 
 $$
-\frac{e_{\mathfrak p}U}{\bigl(p^{-f_{\mathfrak p}e_{\mathfrak p}\vartheta}/\max(p^{-f_{\mathfrak p}e_{\mathfrak p}\vartheta},q^{-n})\bigr)\times\text{the right side of (7.1)}} \leq \frac{f_6}{cq^{n-r}}\leq 1.
+\frac{e_{\mathfrak p}U}{\bigl(p^{-f_{\mathfrak p}e_{\mathfrak p}\vartheta}/\max(p^{-f_{\mathfrak p}e_{\mathfrak p}\vartheta},q^{-n})\bigr)\times\text{the right side of (7.1)}} \leq \frac{f_6}{cq^{n-r}} \leq 1.
 $$
 
 The verification in the case $\nu=0$, i.e., when $\alpha_1,\ldots,\alpha_n$ satisfy $(1.11)$, is similar.
@@ -798,7 +815,8 @@ $$
 \tag{9.34}
 $$
 
-since its left side is positive for $r=16$, decreasing in $r$ and tends to 0 as $r\to\infty$; also it is readily verified, using $(9.1)$, $(9.3)$ and $(9.33)$, that for $r\geq16$,
+since its left side is positive for $r=16$, decreasing in $r$ and tends to 0 as $r\to\infty$; also it is readily verified, using $(9.1)$, $(9.3)$ and $(9.33)$, that for
+$r\geq16,$
 
 $$
 \begin{aligned}
@@ -813,7 +831,7 @@ $$
 
 Now $(9.5)$ for cases (II), (III), (IV) with $r \geq 16$ follows from $(9.34)$ and $(9.35)$. Finally $(9.6)$, $(9.7)$ and $(9.9)$ for $r = 16$ can be verified by direct computation, using $(9.1)$–$(9.3)$ and $(9.33)$, whence they hold for $r \geq 16$ by monotonicity in $r$. Our computation is carried out on a SUN SPARCStation 10 with PARI GP 1.39.
 
-In order to prove Lemma 11.2 of §11 in the sequel, we show the following inequality. Let $I \in \mathbb{Z}$ satisfy $0 \leq I < I^*$ with $I^*$ given by $(9.8)$ and $\delta_I = 0$ or $1$ according to $I = 0$ or $I > 0$. Then for $k = 0,\ldots,r - 1$ when $I = 0$ and for $k = 1,\ldots,r - 1$ when $I > 0$ we have
+In order to prove Lemma 11.2 of §11 in the sequel, we show the following inequality. Let $I \in \mathbb{Z}$ satisfy $0 \leq I < I^*$ with $I^*$ given by $(9.8)$ and $\delta_I = 0$ or 1 according to $I = 0$ or $I > 0$. Then for $k = 0,\ldots,r - 1$ when $I = 0$ and for $k = 1,\ldots,r - 1$ when $I > 0$ we have
 
 $$
 \begin{aligned}
@@ -847,16 +865,16 @@ $$
 Denote by $\zeta$ a fixed $G$th primitive root of 1 in $K_{\mathfrak p}$ such that
 
 $$
-(10.2)\quad \zeta^{G_0} = \zeta^{q^u}(= \alpha_0),
+(10.2)\quad \zeta^{G_0} = \zeta^{q^u} (= \alpha_0),
 $$
 
-by $\xi$ a fixed $(qG)$th root of $1$ in $\mathbb{C}_p$, and by $\alpha_0^{1/q}$ a $q$th root of $\alpha_0$ in $\mathbb{C}_p$, satisfying
+by $\xi$ a fixed $(qG)$th root of 1 in $\mathbb{C}_p$, and by $\alpha_0^{1/q}$ a $q$th root of $\alpha_0$ in $\mathbb{C}_p$, satisfying
 
 $$
 (10.3)\quad \xi^q=\zeta\qquad\text{and}\qquad \xi^{G_0}=\alpha_0^{1/q}.
 $$
 
-By (1.9), there exist $\tilde a_1,\ldots,\tilde a_n\in\mathbb{N}$ such that $\alpha_j\zeta^{\tilde a_j}\equiv1\pmod{p}$ ($1\leq j\leq n$). Now [9], III, Lemma 1.1 yields
+By (1.9), there exist $\tilde a_1,\ldots,\tilde a_n\in\mathbb{N}$ such that $\alpha_j\zeta^{\tilde a_j}\equiv1\pmod{p}$ $(1\leq j\leq n)$. Now [9], III, Lemma 1.1 yields
 
 $$
 (10.4)\quad \operatorname{ord}_p(\alpha_j^{p^\kappa}\zeta^{a_j}-1)\geq\vartheta+\frac{1}{p-1},\qquad 1\leq j\leq n,
@@ -876,7 +894,7 @@ $$
 
 We shall freely use the fundamental properties of the $p$-adic exponential and logarithmic functions (see, for example, [8], §1.1).
 
-Recall $L_i(z_0,\ldots,z_n)$ and $\alpha'_i$ ($1\leq i\leq r$) specified in the basic hypothesis in §8. It is proved (as $(10.7)^*$) that there exist $a'_1,\ldots,a'_r\in\mathbb{N}$ such that for $1\leq i\leq r$,
+Recall $L_i(z_0,\ldots,z_n)$ and $\alpha'_i$ $(1\leq i\leq r)$ specified in the basic hypothesis in §8. It is proved (as $(10.7)^*$) that there exist $a'_1,\ldots,a'_r\in\mathbb{N}$ such that for $1\leq i\leq r$,
 
 $$
 (10.7)\quad \exp\left(\frac{1}{q^\nu}L_i\left(0,\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_n^{p^\kappa}\zeta^{a_n})\right)\right)={\alpha'_i}^{p^\kappa}\zeta^{a'_i}.
@@ -894,7 +912,7 @@ $$
 (10.9)\quad {\alpha'_i}^{p^\kappa}\zeta^{a'_i}\equiv1\pmod{\mathfrak{p}^{\mathfrak{m}_0}},\qquad 1\leq i\leq r,
 $$
 
-where $\mathfrak{m}_0$ is the least integer $\geq e_{\mathfrak{p}}\left(\vartheta+\frac{1}{p-1}\right)$. Hence
+where $\mathfrak{m}_0$ is the least integer $\geq e_{\mathfrak p}(\vartheta+1/(p-1))$. Hence
 
 $$
 (10.10)\quad \prod_{i=1}^r({\alpha'_i}^{p^\kappa}\zeta^{a'_i})^{\lambda_i}\equiv1\pmod{\mathfrak{p}^{\mathfrak{m}_0}}\quad\text{for all }(\lambda_1,\ldots,\lambda_r)\in\mathbb{Z}^r.
@@ -937,21 +955,21 @@ $$
 
 $$
 \tag{10.14}
-\Lambda^\bullet=\left\{\lambda\in\mathbb{N}^{r+2}\mid \lambda_i\leq D_i,\ -1\leq i\leq r,\ \sum_{i=1}^r a'_i\lambda_i\equiv0\pmod{G_1}\right\},
+\Lambda^\ast=\left\{\lambda\in\mathbb{N}^{r+2}\mid \lambda_i\leq D_i,\ -1\leq i\leq r,\ \sum_{i=1}^r a'_i\lambda_i\equiv0\pmod{G_1}\right\},
 $$
 
-where $D_{-1},\ldots,D_r$ are given by (9.15)–(9.17). We define an equivalence relation on $\Lambda^\bullet$: $\lambda$ and $\lambda'$ in $\Lambda^\bullet$ are said to be *equivalent* if $\lambda_i=\lambda'_i$ ($i=-1,0$) and
+where $D_{-1},\ldots,D_r$ are given by (9.15)–(9.17). We define an equivalence relation on $\Lambda^\ast$: $\lambda$ and $\lambda'$ in $\Lambda^\ast$ are said to be *equivalent* if $\lambda_i=\lambda'_i$ ($i=-1,0$) and
 
 $$
 \tag{10.15}
 \prod_{i=1}^r(\alpha'_i{}^{p^\kappa}\zeta^{a'_i})^{\lambda_i}\equiv\prod_{i=1}^r(\alpha'_i{}^{p^\kappa}\zeta^{a'_i})^{\lambda'_i}\pmod{\mathfrak{p}^{\mathfrak{m}_0+\mathfrak{m}}},
 $$
 
-where $\mathfrak{m}_0$ is given in (10.9) and $\mathfrak{m}$ is given by (2.4). From (10.10) and the fact that $\mathfrak{m}_0\geq1$, we see that $\Lambda^\bullet$ decomposes into at most $N(\mathfrak{p})^{\mathfrak{m}}=p^{f_{\mathfrak{p}}\mathfrak{m}}$ equivalence classes, whence there exists an equivalence class, denoted by $\Lambda$, such that its cardinality satisfies
+where $\mathfrak{m}_0$ is given in (10.9) and $\mathfrak{m}$ is given by (2.4). From (10.10) and the fact that $\mathfrak{m}_0\geq1$, we see that $\Lambda^\ast$ decomposes into at most $N(\mathfrak{p})^{\mathfrak{m}}=p^{f_{\mathfrak{p}}\mathfrak{m}}$ equivalence classes, whence there exists an equivalence class, denoted by $\Lambda$, such that its cardinality satisfies
 
 $$
 \tag{10.16}
-\#\Lambda\geq\frac{\#\Lambda^\bullet}{p^{f_{\mathfrak{p}}\mathfrak{m}}}.
+\#\Lambda\geq\frac{\#\Lambda^\ast}{p^{f_{\mathfrak{p}}\mathfrak{m}}}.
 $$
 
 We have $\Lambda=\bigcup_{b\in\mathcal{B}}\Lambda_b$, where
@@ -982,18 +1000,21 @@ with coefficients $\rho(\lambda)=\rho(\lambda_{-1},\ldots,\lambda_r)$ in $\mathc
 Put $\partial_0^*=\partial/\partial Y_0$ and recall (8.14)$^{\clubsuit}$:
 
 $$
-\partial_j^*=(1/B_r)\sum_{i=1}^{r-1}(b_n\partial L_i/\partial z_j-b_j\partial L_i/\partial z_n)\partial_i \quad (1\leq j<n).
+\partial_j^*=(1/B_r)\sum_{i=1}^{r-1}(b_n\partial L_i/\partial z_j-b_j\partial L_i/\partial z_n)\partial_i\quad (1\leq j<n).
 $$
 
 Then we have
 
 $$
-\partial_j^*Y_1^{\lambda_1-\lambda_1^{(0)}}\cdots Y_r^{\lambda_r-\lambda_r^{(0)}}=\gamma_jY_1^{\lambda_1-\lambda_1^{(0)}}\cdots Y_r^{\lambda_r-\lambda_r^{(0)}} \quad (1\leq j<n),
+\partial_j^*Y_1^{\lambda_1-\lambda_1^{(0)}}\cdots Y_r^{\lambda_r-\lambda_r^{(0)}}=\gamma_jY_1^{\lambda_1-\lambda_1^{(0)}}\cdots Y_r^{\lambda_r-\lambda_r^{(0)}}\quad (1\leq j<n),
 $$
 
 where
 
-$$(10.20)\quad \gamma_j=\sum_{i=1}^r(b_n\partial L_i/\partial z_j-b_j\partial L_i/\partial z_n)(\lambda_i-\lambda_i^{(0)}).$$
+$$
+\tag{10.20}
+\gamma_j=\sum_{i=1}^r(b_n\partial L_i/\partial z_j-b_j\partial L_i/\partial z_n)(\lambda_i-\lambda_i^{(0)}).
+$$
 
 For any $t=(t_0,\ldots,t_{r-1})\in\mathbb{N}^r$, we write $|t|=t_0+\cdots+t_{r-1}$ and put
 
@@ -1007,11 +1028,16 @@ $$
 
 where $v(k)=\operatorname{lcm}(1,2,\ldots,k)$ for $k\in\mathbb{Z}_{>0}$. We introduce further rational functions $Q(t)=Q(Y_0,\ldots,Y_r;t)$ by
 
-$$(10.21)\quad Q(t)=\sum_{\lambda\in\Lambda}\rho(\lambda)\Pi(t)\Theta(Y_0;t)Y_1^{\lambda_1-\lambda_1^{(0)}}\cdots Y_r^{\lambda_r-\lambda_r^{(0)}},$$
+$$
+\tag{10.21}
+Q(t)=\sum_{\lambda\in\Lambda}\rho(\lambda)\Pi(t)\Theta(Y_0;t)Y_1^{\lambda_1-\lambda_1^{(0)}}\cdots Y_r^{\lambda_r-\lambda_r^{(0)}},
+$$
 
 and write $Q(t)=\sum_{b\in\mathcal{B}}Q_b(t)$, where $Q_b(t)$ is given by the right side of (10.21) with $\Lambda$ replaced by $\Lambda_b$.
 
-We shall use the notation of heights introduced in [1], §2. Now we apply [1], Lemma 1, which is a consequence of Bombieri and Vaaler [2], Theorem 9, to prove the following lemma, where
+We shall use the notation of heights introduced in [1], §2. Now we ap-
+ply [1], Lemma 1, which is a consequence of Bombieri and Vaaler [2], The-
+orem 9, to prove the following lemma, where
 
 $$
 \rho=(\rho(\lambda):\lambda\in\Lambda)\in\mathbb{P}^N\quad\text{with}\quad N=\#\Lambda\ (= \text{the number of elements of }\Lambda).
@@ -1019,15 +1045,23 @@ $$
 
 LEMMA 10.1. *There exist $\rho(\lambda)\in\mathcal{O}_K$, $\lambda\in\Lambda$, not all zero, with*
 
-$$(10.22)\quad h_0(\rho)\leq\frac{SD}{d}\left\{g_{12}+\frac{1}{c_0-1}\left[\frac{1}{2}g_9+\left(1+\frac{1}{2g_2+1}\right)\frac{1}{c_1c_2}+\left(\frac{107}{103}\cdot\frac{1}{e_p\mathfrak{N}}+g_{10}\right)\frac{1}{c_1c_3}+\left(1+\frac{1}{g_6}\right)\frac{1}{c_1c_4(\mathfrak{N}/\vartheta)}\right]\right\},$$
+$$
+\tag{10.22}
+h_0(\rho)\leq\frac{SD}{d}\left\{g_{12}+\frac{1}{c_0-1}\left[\frac{1}{2}g_9+\left(1+\frac{1}{2g_2+1}\right)\frac{1}{c_1c_2}+\left(\frac{107}{103}\cdot\frac{1}{e_p\mathfrak{N}}+g_{10}\right)\frac{1}{c_1c_3}+\left(1+\frac{1}{g_6}\right)\frac{1}{c_1c_4(\mathfrak{N}/\vartheta)}\right]\right\},
+$$
 
 *such that for all $b\in\mathcal{B}$ we have*
 
-$$(10.23)\quad Q_b(s,(\alpha'_1{}^{p^\kappa}\zeta^{a'_1})^s,\ldots,(\alpha'_r{}^{p^\kappa}\zeta^{a'_r})^s;t)=0$$
+$$
+\tag{10.23}
+Q_b(s,(\alpha'_1{}^{p^\kappa}\zeta^{a'_1})^s,\ldots,(\alpha'_r{}^{p^\kappa}\zeta^{a'_r})^s;t)=0
+$$
 
 *for $s\in\mathbb{Z}$ with $|s|\leq S$ and $t\in\mathbb{N}^r$ with $|t|\leq T$.*
 
-REMARK. In the sequel $s$ always denotes a rational integer and $t$ always denotes an $r$-tuple $(t_0,\ldots,t_{r-1})\in\mathbb{N}^r$. The expressions $s\in\mathbb{Z}$ and $t\in\mathbb{N}^r$ will be omitted.
+REMARK. In the sequel $s$ always denotes a rational integer and $t$ always
+denotes an $r$-tuple $(t_0,\ldots,t_{r-1})\in\mathbb{N}^r$. The expressions
+$s\in\mathbb{Z}$ and $t\in\mathbb{N}^r$ will be omitted.
 
 Proof (of Lemma 10.1). For each $\lambda \in \Lambda_b$, by (10.14), (10.17) and (10.18), there exists $w(\lambda) \in \mathbb{Z}$ such that
 
@@ -1059,7 +1093,7 @@ $$
 M\leq q^{\mu-u}(2S+1)\binom{[T]+r}{r}
 $$
 
-homogeneous linear equations in $N$ unknowns $\rho(\lambda)$, $\lambda \in \Lambda$, with coefficients in $E = \mathbb{Q}(\alpha_0,\alpha'_1,\ldots,\alpha'_r) \subseteq K$. Evidently $(10.22)^{\clubsuit}$ remains true. Now our proof follows closely that of Lemma 10.1$^{\clubsuit}$, and we indicate here only mod-
+homogeneous linear equations in $N$ unknowns $\rho(\lambda)$, $\lambda \in \Lambda$, with coefficients in $E = \mathbb{Q}(\alpha_0,\alpha'_1,\ldots,\alpha'_r) \subseteq K$. Evidently $(10.22)^{\clubsuit}$ remains true. Now our proof follows closely that of Lemma $10.1^{\clubsuit}$, and we indicate here only mod-
 ifications. From (10.16) and (9.23), we get
 
 $$
@@ -1067,16 +1101,18 @@ N\geq\frac{(D_{-1}+1)(D_0+1)G_1^{r-1}}{p^{f_p m}}
 \prod_{i=1}^{r}\left[\frac{D_i+1}{G_1}\right]\geq c_0M.
 $$
 
-By (9.28), (10.23)$^{\clubsuit}$ still holds. Also (10.24)$^{\clubsuit}$ remains true, since $|\lambda_i-\lambda_i^{(0)}| \leq D_i$ ($1 \leq i \leq r$) for $\lambda \in \Lambda$. (10.25)$^{\clubsuit}$ should be modified to: for $\lambda \in \Lambda$, $|s| \leq S$, $|t| \leq T$,
+By (9.28), $(10.23)^{\clubsuit}$ still holds. Also $(10.24)^{\clubsuit}$ remains true, since $|\lambda_i-\lambda_i^{(0)}| \leq D_i$ ($1 \leq i \leq r$) for $\lambda \in \Lambda$. $(10.25)^{\clubsuit}$ should be modified to: for $\lambda \in \Lambda$, $|s| \leq S$,
+
+$|t| \leq T$,
 
 $$
 \tag{10.25}
 \log|\Theta(s;t)|\leq\frac{107}{103}t_0(D_{-1}+1)+\left(1+\frac{1}{g_6}\right)\frac{1}{c_1c_4(\mathfrak{N}/\vartheta)}\cdot\frac{SD}{d},
 $$
 
-because (9.26)$^{\clubsuit}$ is changed to (9.26).
+because $(9.26)^{\clubsuit}$ is changed to (9.26).
 
-On combining (10.24)$^{\clubsuit}$ with (10.25), and by (9.25) and $g_0>48$, we obtain for $\lambda \in \Lambda$, $|s| \leq S$, $|t| \leq T$,
+On combining $(10.24)^{\clubsuit}$ with (10.25), and by (9.25) and $g_0 > 48$, we obtain for $\lambda \in \Lambda$, $|s| \leq S$, $|t| \leq T$,
 
 $$
 \tag{10.26}
@@ -1085,21 +1121,21 @@ $$
 +\left(1+\frac{1}{g_6}\right)\frac{1}{c_1c_4(\mathfrak{N}/\vartheta)}\right\}\frac{SD}{d}.
 $$
 
-Now let $|\ |_v$ be an absolute value on $E$ normalized as in [1], §2. On noting that $\Pi(t)\Theta(s;t) \in \mathbb{Z}$, we have for $v\mid\infty$, and for $\lambda \in \Lambda$, $|s| \leq S$, $|t| \leq T$,
+Now let $|\ |_v$ be an absolute value on $E$ normalized as in [1], §2. On noting that $\Pi(t)\Theta(s;t) \in \mathbb{Z}$, we have for $v \mid \infty$, and for $\lambda \in \Lambda$, $|s| \leq S$, $|t| \leq T$,
 
 $$
 \log \left|\Pi(t)\Theta(s;t)\alpha_0^{sw(\lambda)}
-\prod_{i=1}^r {\alpha'_i}^{p^\kappa s(\lambda_i-\lambda_i^{(0)}+D_i)}\right|_v
+\prod_{i=1}^{r}{\alpha'_i}^{p^\kappa s(\lambda_i-\lambda_i^{(0)}+D_i)}\right|_v
 \leq \log \left|\Pi(t)\Theta(s;t)\right|
-+\sum_{i=1}^r 2D_i\log\max\left(1,\left|{\alpha'_i}^{p^\kappa s}\right|_v\right);
++\sum_{i=1}^{r}2D_i\log\max\left(1,\left|{\alpha'_i}^{p^\kappa s}\right|_v\right);
 $$
 
 for $v\nmid\infty$, and for $\lambda\in\Lambda$, $|s|\leq S$, $|t|\leq T$,
 
 $$
 \log \left|\Pi(t)\Theta(s;t)\alpha_0^{sw(\lambda)}
-\prod_{i=1}^r {\alpha'_i}^{p^\kappa s(\lambda_i-\lambda_i^{(0)}+D_i)}\right|_v
-\leq \sum_{i=1}^r 2D_i\log\max\left(1,\left|{\alpha'_i}^{p^\kappa s}\right|_v\right).
+\prod_{i=1}^{r}{\alpha'_i}^{p^\kappa s(\lambda_i-\lambda_i^{(0)}+D_i)}\right|_v
+\leq \sum_{i=1}^{r}2D_i\log\max\left(1,\left|{\alpha'_i}^{p^\kappa s}\right|_v\right).
 $$
 
 Thus, by the product formula, by $(10.26)$, $(8.4)$, $(9.24)$, and on noting $[S]([S]+1)\leq S(2S+1)\cdot\frac{1}{2}(1+1/(2g_2+1))$ (by $(9.19)$), we have
@@ -1132,21 +1168,22 @@ $$
 and let $\Lambda^{(I)}$ be a subset of $\mathbb{Z}^{r+2}$ having the following three properties:
 
 $$
-\begin{aligned}
-(11.2)\quad &(i)\quad 0<\#\Lambda^{(I)}\leq\prod_{i=-1}^{r}(D_i+1),\\
-&(ii)\quad \lambda=(\lambda_{-1},\ldots,\lambda_r)\in\Lambda^{(I)}
-\text{ implies that }\lambda_i\text{ runs over }0,1,\ldots,D_i^{(I)}\\
-&\qquad (i=-1,0)\text{ and}\\
-&\qquad \sum_{i=1}^r a'_i\lambda_i\equiv\varepsilon^{(I)}\pmod{G_1},\\
-&(iii)\quad \text{if }\lambda,\lambda'\in\Lambda^{(I)}\text{ then }(10.15)\text{ holds and }
-|\lambda_i-\lambda'_i|\leq D_i^{(I)}\ (1\leq i\leq r).
-\end{aligned}
+\tag{11.2}
+\text{(i)}\quad 0<\#\Lambda^{(I)}\leq\prod_{i=-1}^{r}(D_i+1),
 $$
+
+(ii) $\lambda=(\lambda_{-1},\ldots,\lambda_r)\in\Lambda^{(I)}$ implies that $\lambda_i$ runs over $0,1,\ldots,D_i^{(I)}$ $(i=-1,0)$ and
+
+$$
+\sum_{i=1}^{r}a'_i\lambda_i\equiv\varepsilon^{(I)}\pmod{G_1},
+$$
+
+(iii) if $\lambda,\lambda'\in\Lambda^{(I)}$ then $(10.15)$ holds and $|\lambda_i-\lambda_i'|\leq D_i^{(I)}$ $(1\leq i\leq r)$.
 
 For $b \in \mathcal{B}^{(I)}$, set
 
 $$
-(11.3)\quad \Lambda_b^{(I)}=\left\{\lambda\in\Lambda^{(I)}\mid \sum_{i=1}^{r}a_i'\lambda_i\equiv\varepsilon^{(I)}+bG_1\pmod{G_0}\right\}.
+(11.3)\quad \Lambda_b^{(I)}=\left\{\lambda\in\Lambda^{(I)}\mid \sum_{i=1}^{r}a'_i\lambda_i\equiv\varepsilon^{(I)}+bG_1\pmod{G_0}\right\}.
 $$
 
 Fix $(\lambda_1^{(I)},\ldots,\lambda_r^{(I)})$ and $b^{(I)}\in\mathcal{B}^{(I)}$ such that
@@ -1213,7 +1250,7 @@ $$
 (11.12)\quad f^{(I)}(z;t)=f^{(I)}(z,zq^{-\nu}\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,zq^{-\nu}\log(\alpha_{n-1}^{p^\kappa}\zeta^{a_{n-1}});t).
 $$
 
-For $b\in\mathcal{B}^{(I)}$, let $\varphi_b^{(I)}(z_0,\ldots,z_n;t)$ and $f_b^{(I)}(z_0,\ldots,z_{n-1};t)$ be given by the right side of $(11.9)$ and $(11.10)$ with $Q^{(I)}$ replaced by $Q_b^{(I)}$; let $\varphi_b^{(I)}(z;t)$ and $f_b^{(I)}(z;t)$ be given by the right side of $(11.11)$ and $(11.12)$, with $\varphi^{(I)}$ and $f^{(I)}$ replaced by $\varphi_b^{(I)}$ and $f_b^{(I)}$, respectively. Note that by $(10.7)$, we have
+For $b\in\mathcal{B}^{(I)}$, let $\varphi_b^{(I)}(z_0,\ldots,z_n;t)$ and $f_b^{(I)}(z_0,\ldots,z_{n-1};t)$ be given by the right side of (11.9) and (11.10) with $Q^{(I)}$ replaced by $Q_b^{(I)}$; let $\varphi_b^{(I)}(z;t)$ and $f_b^{(I)}(z;t)$ be given by the right side of (11.11) and (11.12), with $\varphi^{(I)}$ and $f^{(I)}$ replaced by $\varphi_b^{(I)}$ and $f_b^{(I)}$, respectively. Note that by (10.7), we have
 
 $$
 \varphi^{(I)}(z;t)=Q^{(I)}(z,(\alpha'_1{}^{p^\kappa}\zeta^{a'_1})^z,\ldots,(\alpha'_r{}^{p^\kappa}\zeta^{a'_r})^z;t)\quad\text{for any }z\in\mathbb{Z}_p,
@@ -1225,7 +1262,7 @@ $$
 \tag{11.14}
 $$
 
-Recall $\eta$, $I^*$, $S$, $T$ given by $(9.3)$, $(9.8)$, $(9.12)$, $(9.14)$. Let
+Recall $\eta$, $I^*$, $S$, $T$ given by (9.3), (9.8), (9.12), (9.14). Let
 
 $$
 S^{(I)}=\eta^{-(r+1)I}S,\qquad T^{(I)}=\eta^{(r+1)I}T.
@@ -1241,7 +1278,7 @@ $$
 \tag{11.16}
 $$
 
-for some $\alpha_1,\ldots,\alpha_n\in K$ and $b_1,\ldots,b_n\in\mathbb{Z}$ satisfying $(1.9)$ and $(1.13)$ with $\alpha_1,\ldots,\alpha_n$ multiplicatively independent and $b_1,\ldots,b_n$ not all zero. Then for every $I\in\mathbb{Z}$ with $0\leq I\leq\min\left([\log D_r/\log q]+1,I^*\right)$ there exist $\varepsilon^{(I)}\in\mathbb{N}$, $D_i^{(I)}\in\mathbb{N}$ ($-1\leq i\leq r$), $\Lambda^{(I)}\subseteq\mathbb{Z}^{r+2}$ with $\gcd(a'_1,\ldots,a'_r,G_1)\mid\varepsilon^{(I)}$, $D_i^{(I)}=D_i$ ($i=-1,0$), $D_i^{(I)}\leq q^{-I}D_i$ ($1\leq i\leq r$), $\Lambda^{(I)}$ satisfying $(11.2)$, and $\rho^{(I)}(\lambda)=\rho^{(I)}(\lambda_{-1},\ldots,\lambda_r)\in\mathcal{O}_K$ ($\lambda\in\Lambda^{(I)}$), not all zero, with
+for some $\alpha_1,\ldots,\alpha_n\in K$ and $b_1,\ldots,b_n\in\mathbb{Z}$ satisfying (1.9) and (1.13) with $\alpha_1,\ldots,\alpha_n$ multiplicatively independent and $b_1,\ldots,b_n$ not all zero. Then for every $I\in\mathbb{Z}$ with $0\leq I\leq\min([\log D_r/\log q]+1,I^*)$ there exist $\varepsilon^{(I)}\in\mathbb{N}$, $D_i^{(I)}\in\mathbb{N}$ ($-1\leq i\leq r$), $\Lambda^{(I)}\subseteq\mathbb{Z}^{r+2}$ with $\gcd(a'_1,\ldots,a'_r,G_1)\mid\varepsilon^{(I)}$, $D_i^{(I)}=D_i$ ($i=-1,0$), $D_i^{(I)}\leq q^{-I}D_i$ ($1\leq i\leq r$), $\Lambda^{(I)}$ satisfying (11.2), and $\rho^{(I)}(\lambda)=\rho^{(I)}(\lambda_{-1},\ldots,\lambda_r)\in\mathcal{O}_K$ ($\lambda\in\Lambda^{(I)}$), not all zero, with
 
 $$
 \begin{aligned}
@@ -1258,7 +1295,7 @@ $$
 \tag{11.18}
 $$
 
-In the remainder of this section, we always keep $(11.16)$.
+In the remainder of this section, we always keep (11.16).
 
 LEMMA 11.1. Suppose $b\in\mathcal{B}^{(I)}$ and $\rho^{(I)}(\lambda)\in\mathcal{O}_K$ ($\lambda\in\Lambda_b^{(I)}$) are not all zero. Then for $y\in\mathbb{Q}\cap\mathbb{Z}_p$, $|t|\leq T$ we have
 
@@ -1271,25 +1308,25 @@ Proof. This is similar to the proof of Lemma 11.1$^\clubsuit$. We omit the detai
 Let $\varepsilon^{(0)}=0$, $D_i^{(0)}=D_i$ ($-1\leq i\leq r$). Then $\mathcal{B}^{(0)}=\mathcal{B}$. We can choose $\Lambda^{(0)}=\Lambda$, and let $\rho^{(0)}(\lambda)=\rho(\lambda)$ ($\lambda\in\Lambda^{(0)}$), which are determined by Lemma 10.1. Thus $\Lambda_b^{(0)}=\Lambda_b$, $\gamma_j^{(0)}=\gamma_j$, $\Pi^{(0)}(t)=\Pi(t)$, $Q^{(0)}(t)=Q(t)$, $Q_b^{(0)}(t)=Q_b(t)$, and by Lemma 10.1, (11.14) and (11.15), we have
 
 $$
-\tag{11.19}
 \varphi_b^{(0)}(s;t)=0\quad\text{for all }b\in\mathcal{B}^{(0)},\ |s|\leq S^{(0)},\ |t|\leq T^{(0)}.
+\tag{11.19}
 $$
 
 LEMMA 11.2. Suppose $I=0$ or $I$ is a positive integer with
 
 $$
-\tag{11.20}
 I\leq\min([\log D_r/\log q],I^*-1)
+\tag{11.20}
 $$
 
 for which the main inductive argument holds. Then for $J=1,\ldots,r$, we have
 
 $$
-\tag{11.21}
 \varphi_b^{(I)}(s;t)=0\quad\text{for all }b\in\mathcal{B}^{(I)},\quad |s|\leq q^J S^{(I)},\quad |t|\leq\eta^J T^{(I)}.
+\tag{11.21}
 $$
 
-Proof. We abbreviate $(\tau_0,\ldots,\tau_{r-1})\in\mathbb{N}^r$ to $\tau$, $(\mu_0,\ldots,\mu_{n-1})\in\mathbb{N}^n$ to $\mu$ and write $|\tau|=\tau_0+\cdots+\tau_{r-1}$, $|\mu|=\mu_0+\cdots+\mu_{n-1}$. (There should be no confusion with the $\mu$ defined by (10.1).) Similarly to the proof of $(11.19)^{\clubsuit}$, it is readily verified that for every $m\in\mathbb{N}$ we have
+Proof. We abbreviate $(\tau_0,\ldots,\tau_{r-1})\in\mathbb{N}^r$ to $\tau$, $(\mu_0,\ldots,\mu_{n-1})\in\mathbb{N}^n$ to $\mu$ and write $|\tau|=\tau_0+\cdots+\tau_{r-1},|\mu|=\mu_0+\cdots+\mu_{n-1}$. (There should be no confusion with the $\mu$ defined by (10.1).) Similarly to the proof of $(11.19)^\clubsuit$, it is readily verified that for every $m\in\mathbb{N}$ we have
 
 $$
 \begin{aligned}
@@ -1325,8 +1362,8 @@ To see this, we note, by (11.8) and (10.7), that
 
 $$
 \begin{aligned}
-&\prod_{i=1}^r \exp\{q^{-\nu}M_i(0,\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_{n-1}^{p^\kappa}\zeta^{a_{n-1}}))(\lambda_i-\lambda_i^{(I)})\}\\
-&=e^{\delta(\lambda)}\prod_{i=1}^r \exp\{q^{-\nu}L_i(0,\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_n^{p^\kappa}\zeta^{a_n}))(\lambda_i-\lambda_i^{(I)})\}\\
+&\prod_{i=1}^r\exp\{q^{-\nu}M_i(0,\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_{n-1}^{p^\kappa}\zeta^{a_{n-1}})(\lambda_i-\lambda_i^{(I)})\}\\
+&=e^{\delta(\lambda)}\prod_{i=1}^r\exp\{q^{-\nu}L_i(0,\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_n^{p^\kappa}\zeta^{a_n}))(\lambda_i-\lambda_i^{(I)})\}\\
 &=e^{\delta(\lambda)}\prod_{i=1}^r(\alpha_i'^{p^\kappa}\zeta^{a_i'})^{\lambda_i-\lambda_i^{(I)}},
 \end{aligned}
 $$
@@ -1349,11 +1386,11 @@ $$
 \operatorname{ord}_p\left(\prod_{i=1}^r(\alpha_i'^{p^\kappa}\zeta^{a_i'})^{\lambda_i-\lambda_i^{(I)}}-1\right)>\mathfrak N+\frac{1}{p-1}.
 $$
 
-Also, similarly to the proof of [8], Lemma 3.2, we have $a_1b_1+\ldots+a_nb_n\equiv0\pmod{G}$, whence by (11.16) and recalling (7.3), (9.10) and (9.32), we get
+Also, similarly to the proof of [8], Lemma 3.2, we have $a_1b_1+\ldots+a_nb_n\equiv0$ (mod $G$), whence by (11.16) and recalling (7.3), (9.10) and (9.32), we get
 
 $$
 \begin{aligned}
-\operatorname{ord}_p\delta(\lambda)&\geq\operatorname{ord}_pL(\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_n^{p^\kappa}\zeta^{a_n}))-\operatorname{ord}_p b_n\\
+\operatorname{ord}_p\delta(\lambda)&\geq\operatorname{ord}_p L(\log(\alpha_1^{p^\kappa}\zeta^{a_1}),\ldots,\log(\alpha_n^{p^\kappa}\zeta^{a_n}))-\operatorname{ord}_p b_n\\
 &\geq\operatorname{ord}_p(p^\kappa\log(\alpha_1^{b_1}\cdots\alpha_n^{b_n}))-(\log B^\circ)/\log p\\
 &\geq\operatorname{ord}_p\Xi-h/\log p\geq U-h/\log p>\mathfrak N+\frac{1}{p-1}.
 \end{aligned}
@@ -1368,7 +1405,7 @@ $$
 is a $p$-adic normal function of $z$. Hence for $|t|\leq\eta^{k+1}T^{(I)}$,
 
 $$
-(11.24)\quad F_b^{(I)}(z;t):=p^{(D_{-1}+1)(D_0+1)(\mathfrak N+1/(p-1))-\Delta_b^{(I)}}f_b^{(I)}(p^{-\mathfrak N}z;t)
+\text{(11.24)}\quad F_b^{(I)}(z;t):=p^{(D_{-1}+1)(D_0+1)(\mathfrak N+1/(p-1))-\Delta_b^{(I)}}f_b^{(I)}(p^{-\mathfrak N}z;t)
 $$
 
 are $p$-adic normal functions of $z$, where
@@ -1381,7 +1418,7 @@ Obviously
 
 $$
 \begin{aligned}
-(11.25)\quad &\frac{1}{m!}\left(\frac{d}{dz}\right)^mF_b^{(I)}(sp^{\mathfrak N};t)\\
+\text{(11.25)}\quad &\frac{1}{m!}\left(\frac{d}{dz}\right)^mF_b^{(I)}(sp^{\mathfrak N};t)\\
 &=p^{(D_{-1}+1)(D_0+1)(\mathfrak N+1/(p-1))-\Delta_b^{(I)}-m\mathfrak N}\frac{1}{m!}\left(\frac{d}{dz}\right)^mf_b^{(I)}(s;t).
 \end{aligned}
 $$
@@ -1389,16 +1426,13 @@ $$
 We now apply Lemma 2.1$^\clubsuit$ with $\theta=\mathfrak{N}$ to each function in (11.24), taking
 
 $$
-\begin{aligned}
-\text{(11.26)}\quad R&=[q^kS^{(I)}],\qquad M=\left[\frac{c_5}{r+1}\eta^kT^{(I)}\right].
-\end{aligned}
+R=[q^kS^{(I)}],\qquad M=\left[\frac{c_5}{r+1}\eta^kT^{(I)}\right].
 $$
 
 Similarly to §11$^\clubsuit$, we see, by (11.25), (11.22), (11.21) with $J=k$ and Lemma 11.1, that condition (2.3)$^\clubsuit$ with $\theta=\mathfrak{N}$ holds for each $F_b^{(I)}(z;t)$ with $|t|\leq\eta^{k+1}T^{(I)}$ whenever
 
 $$
 \begin{aligned}
-\text{(11.27)}\quad
 U+(D_{-1}+1)(D_0+1)\left(\mathfrak{N}+\frac{1}{p-1}\right)
 \geq{}&(M+1)(2R+1)\mathfrak{N}\\
 &+(M+1)\frac{\max(h+\nu\log q,\log(2R+1))}{\log p}.
@@ -1409,7 +1443,6 @@ Similarly to §11$^\clubsuit$, we see that (11.j) := (11.j)$^\clubsuit$ holds fo
 
 $$
 \begin{aligned}
-\text{(11.30)}\quad
 \frac{2c_5}{c_1}q^{k-r}\eta^k\left(1-\frac{1}{2g_2}\right)U
 &<(M+1)(2R+1)\mathfrak{N}\\
 &\leq\frac{2c_5}{c_1}q^{k-r}(\eta^k+g_{11})\left(1+\frac{1}{2g_2}\right)U.
@@ -1426,7 +1459,6 @@ This together with (11.28), (9.12), (9.14) and (9.32) gives
 
 $$
 \begin{aligned}
-\text{(11.31)}\quad
 (M+1)\frac{\max(h+\nu\log q,\log(2R+1))}{\log p}
 \leq{}&(\eta^k+g_{11})\frac{1}{(r+1)q^{r+1}}\cdot\frac{1}{e_p\mathfrak{N}}\\
 &\cdot\frac{c_5}{c_1c_3}U.
@@ -1449,7 +1481,6 @@ Further Lemma 11.1, (11.27) and (11.30) give
 
 $$
 \begin{aligned}
-\text{(11.32)}\quad
 \operatorname{ord}_p\varphi_b^{(I)}\left(\frac{s}{q};t\right)
 &+(D_{-1}+1)(D_0+1)\left(\mathfrak{N}+\frac{1}{p-1}\right)-\Delta_b^{(I)}\\
 &>\frac{U}{c_1}\cdot2c_5q^{k-r}\eta^k\left(1-\frac{1}{2g_2}\right)
@@ -1457,7 +1488,7 @@ $$
 \end{aligned}
 $$
 
-Now we assume $k<r$ and prove (11.21) for $J=k+1$. Suppose it were false, i.e., $\varphi_b^{(I)}(s;t)\ne 0$ for some $s,t$ with $|s|\le q^{k+1}S^{(I)}$, $|t|\le \eta^{k+1}T^{(I)}$. We proceed to deduce a contradiction. In the remaining part of the proof we fix this set of $s,t$.
+Now we assume $k<r$ and prove (11.21) for $J=k+1$. Suppose it were false, i.e., $\varphi_b^{(I)}(s;t)\ne 0$ for some $s,t$ with $|s|\le q^{k+1}S^{(I)}$, $|t|\leq\eta^{k+1}T^{(I)}$. We proceed to deduce a contradiction. In the remaining part of the proof we fix this set of $s,t$.
 
 For $\lambda\in\Lambda_b^{(I)}$, by (11.3) and (11.4), there exists $w^{(I)}(\lambda)\in\mathbb Z$ such that
 
@@ -1475,7 +1506,7 @@ $$
 \prod_{i=1}^r\alpha_i'^{p^\kappa s(\lambda_i-\lambda_i^{(I)})},\\
 \text{(ii)}\quad&
 \prod_{i=1}^r(\alpha_i'^{p^\kappa}\zeta^{a_i'})^{\frac{s}{q}(\lambda_i-\lambda_i^{(I)})}\\
-&=\xi^{s(b-b^{(I)})G_1}(\alpha_0^{1/q})^{sw^{(I)}(\lambda)}
+&=\zeta^{s(b-b^{(I)})G_1}(\alpha_0^{1/q})^{sw^{(I)}(\lambda)}
 \prod_{i=1}^r(\alpha_i'^{1/q})^{p^\kappa s(\lambda_i-\lambda_i^{(I)})}.
 \end{aligned}
 $$
@@ -1518,7 +1549,7 @@ $$
 (11.35)\quad \operatorname{ord}_p\varphi'=\frac{1}{e_{\mathfrak p}f_{\mathfrak p}\log p}(-\log|\varphi'|_{v_0})=\frac{1}{e_{\mathfrak p}f_{\mathfrak p}\log p}\sum_{v\ne v_0}\log|\varphi'|_v,
 $$
 
-by the product formula on $K$. Note $(11.36):=(11.36)^{\clubsuit}$ holds, by (11.2)(i) and (9.28). Also, $(11.j):=(11.j)^{\clubsuit}$ ($j=37,41$) remain valid. Now by (9.26),
+by the product formula on $K$. Note (11.36) := (11.36)$^\clubsuit$ holds, by (11.2)(i) and (9.28). Also, (11.j) := (11.j)$^\clubsuit$ ($j = 37, 41$) remain valid. Now by (9.26),
 
 $$
 \begin{aligned}
@@ -1530,14 +1561,14 @@ $$
 \end{aligned}
 $$
 
-By $(10.17)^{\clubsuit}$, [9], II, Lemma 1.6 and (11.15), $q\eta^{r+1}>1$, (9.29), we have
+By (10.17)$^{\clubsuit}$, [9], II, Lemma 1.6 and (11.15), $q\eta^{r+1}>1$, (9.29), we have
 
 $$
 \log|\Theta(q^{-I}s;t)|\leq \frac{107}{103}t_0(D_{-1}+1)+(D_{-1}+1)(D_0+1)
 \times\max(f_{\mathfrak p}\log p,g_1)\left(1+\frac{k\log q}{\max(f_{\mathfrak p}\log p,g_1)}\right).
 $$
 
-Further, it is readily seen that $(10.24)^{\clubsuit}$ with $\Pi(t)$ and $\gamma_j$ replaced by $\Pi^{(I)}(t)$ and $\gamma_j^{(I)}$ remains true for the fixed $t$ and any $\lambda\in\Lambda_b^{(I)}$, since $|\lambda_i-\lambda_i^{(I)}|\leq D_i^{(I)}$ $(1\leq i\leq r)$ by (11.2)(iii). These and (9.25), (9.26), $g_0>48$ imply for all $\lambda\in\Lambda_b^{(I)}$
+Further, it is readily seen that (10.24)$^{\clubsuit}$ with $\Pi(t)$ and $\gamma_j$ replaced by $\Pi^{(I)}(t)$ and $\gamma_j^{(I)}$ remains true for the fixed $t$ and any $\lambda\in\Lambda_b^{(I)}$, since $|\lambda_i-\lambda_i^{(I)}|\leq D_i^{(I)}$ $(1\leq i\leq r)$ by (11.2)(iii). These and (9.25), (9.26), $g_0>48$ imply for all $\lambda\in\Lambda_b^{(I)}$
 
 $$
 \begin{aligned}
@@ -1580,7 +1611,7 @@ $$
 
 \emph{for all} $b\in\mathcal{B}^{(I)}$, $|s|\leq q([S^{(I+1)}]+1)$, $|t|\leq T^{(I+1)}$.
 
-Proof. Note that $T^{(I+1)}=\eta^{r+1}T^{(I)}$ and by (9.9) we have (11.44) := $(11.44)^{\clubsuit}$, whence (11.43) for $s$ with $q\mid s$ follows from Lemma 11.2 with $J=1$. Now we consider $s$ with $(s,q)=1$. For any fixed $b\in\mathcal{B}^{(I)}$, we may assume that $\rho^{(I)}(\lambda)$, $\lambda\in\Lambda_b^{(I)}$, are not all zero. Now, by (11.32) with $k=r$ we have, for $s \in \mathbb{Z}$, $\lvert t\rvert \leq T^{(I+1)}$,
+Proof. Note that $T^{(I+1)}=\eta^{r+1}T^{(I)}$ and by (9.9) we have (11.44) := (11.44)$^{\clubsuit}$, whence (11.43) for $s$ with $q\mid s$ follows from Lemma 11.2 with $J=1$. Now we consider $s$ with $(s,q)=1$. For any fixed $b\in\mathcal{B}^{(I)}$, we may assume that $\rho^{(I)}(\lambda)$, $\lambda\in\Lambda_b^{(I)}$, are not all zero. Now, by (11.32) with $k=r$ we have, for $s \in \mathbb{Z}$, $\lvert t\rvert \leq T^{(I+1)}$,
 
 $$
 \begin{aligned}
@@ -1601,7 +1632,7 @@ $$
 e_{\mathfrak{P}_j}=e_{\mathfrak{p}},\qquad f_{\mathfrak{P}_j}=q^{r+1-r_1}f_{\mathfrak{p}},\qquad j=1,\ldots,q^{r_1}.
 $$
 
-Denote by $\left|\ \right|_{v'}$ an absolute value on $K'$ normalized as in [1], §2, and let $\left|\ \right|_{v'_j}$ be the one corresponding to $\mathfrak{P}_j$, and $K'_{\mathfrak{P}_j}$ be the completion of $K'$ with respect to $\left|\ \right|_{v'_j}$. The embedding of $K_{\mathfrak{p}}$ into $\mathbb{C}_p$ (see §1) can be extended to an embedding of $K'_{\mathfrak{P}_j}$ into $\mathbb{C}_p$ and we define, for $\beta\in K'_{\mathfrak{P}_j}$ with $\beta\neq 0$,
+Denote by $\left|\ \right|_{v'}$ an absolute value on $K'$ normalized as in [1], §2, and let $\left|\ \right|_{v'_j}$ be the one corresponding to $\mathfrak{P}_j$, and $K'_{\mathfrak{P}_j}$ be the completion of $K'$ with respect to $\left|\ \right|_{v'_j}$. The embedding of $K_{\mathfrak{p}}$ into $\mathbb{C}_p$ (see §1) can be extended to an embedding of $K'_{\mathfrak{P}_j}$ into $\mathbb{C}_p$ and we define, for $\beta\in K'_{\mathfrak{P}_j}$ with $\beta\ne 0$,
 
 $$
 \operatorname{ord}_p^{(j)}\beta:=\frac{1}{e_{\mathfrak{P}_j}f_{\mathfrak{P}_j}\log p}\left(-\log\lvert\beta\rvert_{v'_j}\right)=\frac{1}{q^{r+1-r_1}e_{\mathfrak{p}}f_{\mathfrak{p}}\log p}\left(-\log\lvert\beta\rvert_{v'_j}\right).
@@ -1622,10 +1653,10 @@ $$
 \end{aligned}
 $$
 
-Suppose that $(11.43)$ were false, that is,
+Suppose that (11.43) were false, that is,
 
 $$
-\varphi_b^{(I)}(s/q;t)\neq 0
+\varphi_b^{(I)}(s/q;t)\ne 0
 $$
 
 for some $s,t$ with $(s,q)=1$, $\lvert s\rvert\leq q([S^{(I+1)}]+1)$, $\lvert t\rvert\leq T^{(I+1)}$. We proceed to deduce a contradiction. In the sequel we fix this set of $s,t$.
@@ -1633,13 +1664,13 @@ for some $s,t$ with $(s,q)=1$, $\lvert s\rvert\leq q([S^{(I+1)}]+1)$, $\lvert t\
 Now by [9], III, Lemma 1.3, we have, for $\lambda\in\Lambda_b^{(I)}$,
 
 $$
-\text{(11.46)}\quad q^{(D_0+1)\{(D_{-1}+1)(I+1)+\operatorname{ord}_q((D_{-1}+1)!)\}}\Theta(q^{-(I+1)}s;t)\Pi^{(I)}(t)\in\mathbb{Z}.
+q^{(D_0+1)\{(D_{-1}+1)(I+1)+\operatorname{ord}_q((D_{-1}+1)!)\}}\Theta(q^{-(I+1)}s;t)\Pi^{(I)}(t)\in\mathbb{Z}.
 $$
 
-Hence, by (11.33)(ii) and $\operatorname{ord}_{\mathfrak{p}}\alpha'_i=0$ ($1\leq i\leq r$) (see §8), we have, for $j=1,\ldots,q^{r_1}$,
+Hence, by (11.33)(ii) and $\operatorname{ord}_{\mathfrak{p}}\alpha'_i=0$ $(1\leq i\leq r)$ (see §8), we have, for $j=1,\ldots,q^{r_1}$,
 
 $$
-\text{(11.47)}\quad \operatorname{ord}_p^{(j)}\varphi_b^{(I)}(s/q;t)=\operatorname{ord}_p^{(j)}\varphi'',
+\operatorname{ord}_p^{(j)}\varphi_b^{(I)}(s/q;t)=\operatorname{ord}_p^{(j)}\varphi'',
 $$
 
 where
@@ -1664,9 +1695,7 @@ $$
 \tag{11.49}
 $$
 
-where $\sum'$ signifies the summation over all $v'\ne v'_1,\ldots,v'_{q^{r_1}}$. Note that
-
-$(11.50):=(11.50)^{\clubsuit}$ holds. By (9.26), $(11.51):=(11.51)^{\clubsuit}$ with its right side divided by $(\mathfrak{N}/\vartheta)$ is valid. Similarly to the proof of $(11.52)^{\clubsuit}$ and (11.39), we can verify that for all $\lambda\in\Lambda_b^{(I)}$,
+where $\sum'$ signifies the summation over all $v'\ne v'_1,\ldots,v'_{q^{r_1}}$. Note that $(11.50):=(11.50)^{\clubsuit}$ holds. By (9.26), $(11.51):=(11.51)^{\clubsuit}$ with its right side divided by $(\mathfrak{N}/\vartheta)$ is valid. Similarly to the proof of $(11.52)^{\clubsuit}$ and (11.39), we can verify that for all $\lambda\in\Lambda_b^{(I)}$,
 
 $$
 \begin{aligned}
@@ -1693,7 +1722,7 @@ $$
 \begin{aligned}
 &\sum_{j=1}^{q^{r_1}}\operatorname{ord}_p^{(j)}\varphi_b^{(I)}\left(\frac{s}{q};t\right)+q^{r_1}(D_{-1}+1)(D_0+1)\left(\mathfrak{N}+\frac{1}{p-1}\right)-q^{r_1}\Delta_b^{(I)}\\
 &\leq\frac{U}{q^{r+1-r_1}c_1}\left\{c_1\left[g_{12}+\left(1+\frac{1}{2(c_0-1)}\right)g_9\right]\right.\\
-&\qquad\left.+\left[\frac{q}{(q\eta^{r+1})^I}+\frac{1}{2(c_0-1)}\left(1+\frac{1}{2g_2+1}\right)\right]\frac{2}{c_2}\right\}.
+&\qquad\left.+\left[\frac{q}{(q\eta^{r+1})^I}+\frac{1}{2(c_0-1)}\left(1+\frac{1}{2g_2+1}\right)\right]\frac{2}{c_2}
 \end{aligned}
 \tag{11.55}
 $$
@@ -1737,7 +1766,7 @@ $$
 \end{aligned}
 $$
 
-Proof. We prove (11.57) for the case $p = 2$. Then $\mathfrak p\mid 2$, $q = 3$ and $\zeta_3\in K_{\mathfrak p}$ by (1.2). Thus $(\beta-1)(\beta-\zeta_3)(\beta-\zeta_3^2)\equiv 0\pmod{\mathfrak p^m}$. We assert that $\beta-\zeta_3\not\equiv 0\pmod{\mathfrak p}$, for otherwise we would have $\zeta_3-1\equiv 0\pmod{\mathfrak p}$, whence $2\mid N_{\mathbb{Q}(\zeta_3)/\mathbb{Q}}(\zeta_3-1)\ (=3)$, which is absurd. Similarly, $\beta-\zeta_3^2\not\equiv 0\pmod{\mathfrak p}$. Hence $\beta\equiv 1\pmod{\mathfrak p^m}$. We omit the proof for the case $p > 2$.
+Proof. We prove (11.57) for the case $p = 2$. Then $\mathfrak p\mid 2$, $q = 3$ and $\zeta_3\in K_{\mathfrak p}$ by (1.2). Thus $(\beta-1)(\beta-\zeta_3)(\beta-\zeta_3^2)\equiv 0\pmod{\mathfrak p^m}$. We assert that $\beta-\zeta_3\not\equiv 0\pmod{\mathfrak p}$, for otherwise we would have $\zeta_3-1\equiv 0\pmod{\mathfrak p}$, whence $2\mid N_{\mathbb{Q}(\zeta_3)/\mathbb{Q}}(\zeta_3-1)\ (=3)$, which is absurd. Similarly, $\beta-\zeta_3^2\not\equiv 0$ (mod $\mathfrak p$). Hence $\beta\equiv 1\pmod{\mathfrak p^m}$. We omit the proof for the case $p > 2$.
 
 LEMMA 11.4. *For every $I$ as in Lemma 11.2, there exist $\varepsilon^{(I+1)}\in\mathbb{N}$, $D_i^{(I+1)}\in\mathbb{N}$ ($-1\leq i\leq r$), $\Lambda^{(I+1)}$ with*
 
@@ -1813,7 +1842,7 @@ $$
 \iota_i-\iota_i'=q(\lambda_i-\lambda_i') \qquad (1\leq i\leq r).
 $$
 
-So, by (11.2), $|\lambda_i-\lambda_i'|\leq D_i^{(I+1)}:=[q^{-1}D_i^{(I)}]\leq q^{-(I+1)}D_i$ $(1\leq i\leq r)$. We choose $D_i^{(I+1)}=D_i$ $(i=-1,0)$. Also by (11.2)(iii)
+So, by (11.2), $|\lambda_i-\lambda_i'|\leq D_i^{(I+1)} := [q^{-1}D_i^{(I)}]\leq q^{-(I+1)}D_i$ $(1\leq i\leq r)$. We choose $D_i^{(I+1)}=D_i$ $(i=-1,0)$. Also by (11.2)(iii)
 
 $$
 \left(\prod_{i=1}^r(\alpha_i^{\prime p^\kappa}\zeta^{a_i'})^{\lambda_i-\lambda_i'}\right)^q
@@ -1844,8 +1873,7 @@ where $\gamma_j^{(I+1)}$ is given by the right side of (10.20) with $\lambda_i^{
 $$
 \begin{aligned}
 \sum_{\lambda\in\Lambda^{(I+1)}}\rho^{(I+1)}(\lambda)\Theta(q^{-(I+1)}s;t)\\
-{}\times\prod_{j=1}^{r-1}\Delta(q\gamma_j^{(I+1)}+\gamma_j^*;t_j)
-\prod_{i=1}^r(\alpha_i^{\prime p^\kappa}\zeta^{a_i'})^{\lambda_i s}=0
+{}\times\prod_{j=1}^{r-1}\Delta(q\gamma_j^{(I+1)}+\gamma_j^*;t_j)\prod_{i=1}^r(\alpha_i^{\prime p^\kappa}\zeta^{a_i'})^{\lambda_i s}=0
 \end{aligned}
 $$
 
@@ -1862,7 +1890,7 @@ $$
 \end{aligned}
 $$
 
-Note that $\zeta^{G_1sb}$, $b=0,1,\ldots,q^{\mu-u}-1$, are linearly independent over $K$. (See the proof of [9], III, Lemma 2.1. Here we have used $(s,q)=1$.) By this fact and $(11.33)(i)$ with $I$ replaced by $I+1$, $(11.65)$ implies
+Note that $\zeta^{G_1sb}$, $b=0,1,\ldots,q^{\mu-u}-1$, are linearly independent over $K$. (See the proof of [9], III, Lemma 2.1. Here we have used $(s,q)=1$.) By this fact and (11.33)(i) with $I$ replaced by $I+1$, (11.65) implies
 
 $$
 \text{(11.66)}\qquad \varphi_b^{(I+1)}(s;t)=0
@@ -1870,19 +1898,19 @@ $$
 
 for all $b\in\mathcal{B}^{(I+1)}$, $|s|\leq q([S^{(I+1)}]+1)$ with $(s,q)=1$, $|t|\leq T^{(I+1)}$.
 
-It remains to verify $(11.61)$ for $s$ with $q\mid s$. In order to prove $(11.61)$ with any fixed $b\in\mathcal{B}^{(I+1)}$, we may assume $\rho^{(I+1)}(\lambda)$, $\lambda\in\Lambda_b^{(I+1)}$, are not all zero, and set
+It remains to verify (11.61) for $s$ with $q\mid s$. In order to prove (11.61) with any fixed $b\in\mathcal{B}^{(I+1)}$, we may assume $\rho^{(I+1)}(\lambda)$, $\lambda\in\Lambda_b^{(I+1)}$, are not all zero, and set
 
 $$
 \Delta_b^{(I+1)}=\min_{\lambda\in\Lambda_b^{(I+1)}}\operatorname{ord}_p\rho^{(I+1)}(\lambda).
 $$
 
-We now apply Lemma $2.2^{\clubsuit}$ to each function in $(11.24)$ with $I$ replaced by $I+1$ and with $|t|\leq\eta T^{(I+1)}$, taking
+We now apply Lemma $2.2^{\clubsuit}$ to each function in (11.24) with $I$ replaced by $I+1$ and with $|t|\leq\eta T^{(I+1)}$, taking
 
 $$
 \text{(11.67)}\qquad R=q([S^{(I+1)}]+1),\qquad M=\left[\frac{c_5}{r+1}T^{(I+1)}\right].
 $$
 
-Similarly to the deduction of $(11.27)$, by utilizing $(11.25)$, $(11.22)$, Lemma $11.1$ (with $I$ replaced by $I+1$) and $(11.66)$, we see that condition $(2.6)^{\clubsuit}$ with $\vartheta=\mathfrak{N}$ holds for each $F_b^{(I+1)}(z;t)$ with $|t|\leq\eta T^{(I+1)}$ whenever
+Similarly to the deduction of (11.27), by utilizing (11.25), (11.22), Lemma 11.1 (with $I$ replaced by $I+1$) and (11.66), we see that condition $(2.6)^{\clubsuit}$ with $\vartheta=\mathfrak{N}$ holds for each $F_b^{(I+1)}(z;t)$ with $|t|\leq\eta T^{(I+1)}$ whenever
 
 $$
 \begin{aligned}
@@ -1891,7 +1919,7 @@ $$
 \end{aligned}
 $$
 
-We now verify $(11.68)$. Note that $(11.69):=(11.63)^{\clubsuit}$ and $(11.70):=(11.64)^{\clubsuit}$ hold, whence $\eta^{(r+1)I}\log(2R)\leq h+\nu\log q$ (by $(9.12)$, $(9.10)$, $(9.1)$, $(9.2)$) and
+We now verify (11.68). Note that (11.69):=(11.63)$^{\clubsuit}$ and (11.70):=(11.64)$^{\clubsuit}$ hold, whence $\eta^{(r+1)I}\log(2R)\leq h+\nu\log q$ (by (9.12), (9.10), (9.1), (9.2)) and
 
 $$
 \begin{aligned}
@@ -1900,13 +1928,13 @@ $$
 \end{aligned}
 $$
 
-By $(11.69)$, $(11.70)$, $(9.14)$ and $(9.32)$ we have
+By (11.69), (11.70), (9.14) and (9.32) we have
 
 $$
 \text{(11.72)}\qquad \frac{2c_5}{c_1}\cdot\frac{q-1}{q^r}U<2\left(1-\frac{1}{q}\right)R(M+1)\mathfrak{N}\leq\frac{2c_5}{c_1}\cdot\frac{q-1}{q^{r-1}}\cdot(\eta^{r+1}+g_{11})U.
 $$
 
-From $(9.2)$, $(2.5)$, $(2.4)$ and $(2.8)$ we see that
+From (9.2), (2.5), (2.4) and (2.8) we see that
 
 $$
 \frac{2(q-1)}{q^{r-1}}+\frac{1}{(r+1)q^{r+1}e_p\mathfrak{N}c_3}\leq 2.
@@ -1919,36 +1947,36 @@ $$
 \leq\text{the right side of (9.6).}
 $$
 
-Thus (11.68) follows from (9.6), whence $(2.6)^{\clubsuit}$ with $\vartheta = \mathfrak{N}$ holds for each $F_b^{(I+1)}(z;t)$ with $|t| \leq \eta T^{(I+1)}$. By applying Lemma $2.2^{\clubsuit}$ with $\theta = \mathfrak{N}$ to $F_b^{(I+1)}(z;t)$, and utilizing (11.24), Lemma 11.1 with $I$ replaced by $I+1$, (11.68) and (11.72), we obtain
+Thus $(11.68)$ follows from $(9.6)$, whence $(2.6)^{\clubsuit}$ with $\vartheta=\mathfrak{N}$ holds for each $F_b^{(I+1)}(z;t)$ with $|t|\leq\eta T^{(I+1)}$. By applying Lemma $2.2^{\clubsuit}$ with $\theta=\mathfrak{N}$ to $F_b^{(I+1)}(z;t)$, and utilizing $(11.24)$, Lemma $11.1$ with $I$ replaced by $I+1$, $(11.68)$ and $(11.72)$, we obtain
 
 $$
 \begin{aligned}
-(11.73)\quad &\operatorname{ord}_p\varphi_b^{(I+1)}(s;t)+(D_{-1}+1)(D_0+1)\left(\mathfrak{N}+\frac{1}{p-1}\right)-\Delta_b^{(I+1)}\\
+\text{(11.73)}\quad &\operatorname{ord}_p\varphi_b^{(I+1)}(s;t)+(D_{-1}+1)(D_0+1)\left(\mathfrak{N}+\frac{1}{p-1}\right)-\Delta_b^{(I+1)}\\
 &> \frac{2c_5}{c_1}\cdot\frac{q-1}{q^r}U
 \end{aligned}
 $$
 
-for $|s| \leq q([S^{(I+1)}]+1)$ with $q\mid s$, $|t| \leq \eta T^{(I+1)}$.
+for $|s|\leq q([S^{(I+1)}]+1)$ with $q\mid s$, $|t|\leq\eta T^{(I+1)}$.
 
-We now assume $\varphi_b^{(I+1)}(s;t)\neq 0$ for some $s,t$ in the range stated in (11.73) and proceed to deduce a contradiction. In the sequel we fix this set of $s,t$.
+We now assume $\varphi_b^{(I+1)}(s;t)\ne 0$ for some $s,t$ in the range stated in $(11.73)$ and proceed to deduce a contradiction. In the sequel we fix this set of $s,t$.
 
 For $\lambda\in\Lambda_b^{(I+1)}$, by [9], III, Lemma 1.3 and the fact that $q\mid s$, we see that (recalling $\delta_I=0$ if $I=0$ and $\delta_I=1$ if $I>0$)
 
 $$
-(11.74)\quad q^{\delta_I(D_0+1)\{(D_{-1}+1)I+\operatorname{ord}_q((D_{-1}+1)!)\}}\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t)\in\mathbb{Z}.
+\text{(11.74)}\quad q^{\delta_I(D_0+1)\{(D_{-1}+1)I+\operatorname{ord}_q((D_{-1}+1)!)\}}\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t)\in\mathbb{Z}.
 $$
 
-Now by (11.33)(i) with $I$ replaced by $I+1$ and $\operatorname{ord}_p\alpha'_i=0$ $(1\leq i\leq r)$ (see §8),
+Now by $(11.33)(i)$ with $I$ replaced by $I+1$ and $\operatorname{ord}_p\alpha'_i=0$ $(1\leq i\leq r)$ (see §8),
 
 $$
-(11.75)\quad \operatorname{ord}_p\varphi_b^{(I+1)}(s;t)=\operatorname{ord}_p\varphi''',
+\text{(11.75)}\quad \operatorname{ord}_p\varphi_b^{(I+1)}(s;t)=\operatorname{ord}_p\varphi''',
 $$
 
 where
 
 $$
 \begin{aligned}
-(11.76)\quad \varphi'''={}&\sum_{\lambda\in\Lambda_b^{(I+1)}}\rho^{(I+1)}(\lambda)\left(q^{\delta_I(D_0+1)\{(D_{-1}+1)I+\operatorname{ord}_q((D_{-1}+1)!)\}}\\
+\text{(11.76)}\quad \varphi'''={}&\sum_{\lambda\in\Lambda_b^{(I+1)}}\rho^{(I+1)}(\lambda)\left(q^{\delta_I(D_0+1)\{(D_{-1}+1)I+\operatorname{ord}_q((D_{-1}+1)!)\}}\\
 &\quad\times\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t)\right)\alpha_0^{sw^{(I+1)}(\lambda)}
 \prod_{i=1}^r\alpha'_i{}^{p^{\kappa_s(\lambda_i-\lambda_i^{(I+1)}+D_i^{(I+1)})}}
 \end{aligned}
@@ -1957,26 +1985,25 @@ $$
 is in $K$ and non-zero. Let $\|\,\|_v$ and $\|\,\|_{v_0}$ be as in the proof of Lemma 11.2. Thus
 
 $$
-(11.77)\quad \operatorname{ord}_p\varphi'''=\frac{1}{e_pf_p\log p}(-\log|\varphi'''|_{v_0})=\frac{1}{e_pf_p\log p}\sum_{v\neq v_0}\log|\varphi'''|_v,
+\text{(11.77)}\quad \operatorname{ord}_p\varphi'''=\frac{1}{e_pf_p\log p}(-\log|\varphi'''|_{v_0})=\frac{1}{e_pf_p\log p}\sum_{v\ne v_0}\log|\varphi'''|_v,
 $$
 
-by the product formula on $K$. Note that (11.36)$^{\clubsuit}$ and (11.37)$^{\clubsuit}$ with $I$ replaced by $I+1$ remain valid. On noting $|t|\leq\eta T^{(I+1)}\leq\eta^{r+2}T$ and (9.29), (10.24)$^{\clubsuit}$ with $\Pi(t)$ and $\gamma_j$ replaced by $\Pi^{(I+1)}(t)$ and $\gamma_j^{(I+1)}$, we have
+by the product formula on $K$. Note that $(11.36)^{\clubsuit}$ and $(11.37)^{\clubsuit}$ with $I$ replaced by $I+1$ remain valid. On noting $|t|\leq\eta T^{(I+1)}\leq\eta^{r+2}T$ and $(9.29)$, $(10.24)^{\clubsuit}$ with $\Pi(t)$ and $\gamma_j$ replaced by $\Pi^{(I+1)}(t)$ and $\gamma_j^{(I+1)}$, we have
 
 $$
 \begin{aligned}
-(11.78)\quad &\log\left|\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t)\right|\\
-&\leq\left(\frac{107}{103}\cdot\frac{1}{e_p\mathfrak{N}}\eta^{r+2}+g_{10}\right)\cdot\frac{1}{c_1c_3}\cdot\frac{SD}{d}
-+\left(1+\frac{1}{g_6}\right)\cdot\frac{1}{c_1c_4(\mathfrak{N}/\vartheta)}\cdot\frac{SD}{d}.
+\text{(11.78)}\quad &\log|\Theta(q^{-(I+1)}s;t)\Pi^{(I+1)}(t)|\\
+&\leq\left(\frac{107}{103}\cdot\frac{1}{e_p\mathfrak{N}}\eta^{r+2}+g_{10}\right)\cdot\frac{1}{c_1c_3}\cdot\frac{SD}{d}+\left(1+\frac{1}{g_6}\right)\cdot\frac{1}{c_1c_4(\mathfrak{N}/\vartheta)}\cdot\frac{SD}{d}.
 \end{aligned}
 $$
 
-Further, (11.40) with $I$ replaced by $I+1$ holds for every $\lambda\in\Lambda_b^{(I+1)}$. Also, by (11.44) (= (11.44)$^\clubsuit$), for $1 \leq i \leq r$,
+Further, $(11.40)$ with $I$ replaced by $I+1$ holds for every $\lambda\in\Lambda_b^{(I+1)}$. Also, by $(11.44)$ (= $(11.44)^{\clubsuit}$), for $1\leq i\leq r$,
 
 $$
 (11.79)\qquad \sum_{v\ne v_0}\log\max(1,|\alpha_i'{}^s|_v)\leq q^2\eta^{-(r+1)I}Sd\sigma_i.
 $$
 
-Summing up, and using (11.38), we obtain
+Summing up, and using $(11.38)$, we obtain
 
 $$
 \begin{aligned}
@@ -1994,7 +2021,7 @@ $$
 \frac{c_1q^{r+1}}{U}\times\text{the right side of (11.80)}\leq\text{the right side of (9.5)},
 $$
 
-whence, by (9.5), (11.80) contradicts (11.73). If $I>0$ and $p>2$ (thus $q=2$), then, by (11.20), (9.7)(i) and $\eta^{r+1}<e^{-c_5}$, we have
+whence, by $(9.5)$, $(11.80)$ contradicts $(11.73)$. If $I>0$ and $p>2$ (thus $q=2$), then, by $(11.20)$, $(9.7)(i)$ and $\eta^{r+1}<e^{-c_5}$, we have
 
 $$
 \begin{aligned}
@@ -2004,13 +2031,13 @@ $$
 \end{aligned}
 $$
 
-Now by (9.5), (11.80) contradicts (11.73). If $I>0$ and $p=2$ (thus $q=3$), then
+Now by $(9.5)$, $(11.80)$ contradicts $(11.73)$. If $I>0$ and $p=2$ (thus $q=3$), then
 
 $$
 (11.81)\qquad \frac{c_1q^{r+1}}{U}\times\text{the right side of (11.80)}\leq 2\times\text{the right side of (9.5)},
 $$
 
-since by (11.20), (9.7)(ii) and (9.8), the value of the left side of (11.81) increases when $q/(q\eta^{r+1})^I$ is replaced by $q$ and $I\log q/\max(f_p\log p,g_1)$ is replaced by $5(1-1/q)\log q/\log(q\eta^{r+1})$, whence (11.81) follows from
+since by $(11.20)$, $(9.7)(ii)$ and $(9.8)$, the value of the left side of $(11.81)$ increases when $q/(q\eta^{r+1})^I$ is replaced by $q$ and $I\log q/\max(f_p\log p,g_1)$ is replaced by $5(1-1/q)\log q/\log(q\eta^{r+1})$, whence $(11.81)$ follows from
 
 $$
 \begin{aligned}
@@ -2020,10 +2047,10 @@ $$
 \end{aligned}
 $$
 
-which can be verified by direct computation, using (9.1)–(9.3) and (9.33). By (11.81) and (9.5), (11.80) contradicts (11.73). The fact that (11.80) contradicts (11.73) for all $I$ as in the hypothesis of the lemma proves
+which can be verified by direct computation, using $(9.1)$–$(9.3)$ and $(9.33)$. By $(11.81)$ and $(9.5)$, $(11.80)$ contradicts $(11.73)$. The fact that $(11.80)$ contradicts (11.73) for all $I$ as in the hypothesis of the lemma proves
 
 $$
-\varphi_b^{(I+1)}(s;t)=0 \quad \text{for } |s|\leq q([S^{(I+1)}]+1) \text{ with } q\mid s,\ |t|\leq \eta T^{(I+1)}.
+\varphi_b^{(I+1)}(s;t)=0 \quad \text{for } |s|\leq q([S^{(I+1)}]+1) \text{ with } q\mid s,\ |t|\leq\eta T^{(I+1)}.
 $$
 
 Since $b\in\mathcal{B}^{(I+1)}$ is arbitrarily chosen, this and (11.66) establish Lemma 11.4.
@@ -2049,7 +2076,7 @@ $$
 \gamma_j^{(I)}=\sum_{i=1}^{r-1}\left(b_n\frac{\partial L_i}{\partial z_j}-b_j\frac{\partial L_i}{\partial z_n}\right)(\lambda_i-\lambda_i^{(I)})\quad(1\leq j<r),
 $$
 
-since $\lambda_r=\lambda_r^{(I)}$ because of $D_r^{(I)}=0$. In virtue of (12.2) and $(8.15)\clubsuit$, each of $\lambda_1-\lambda_1^{(I)},\ldots,\lambda_{r-1}-\lambda_{r-1}^{(I)}$ is a linear combination of $\gamma_1^{(I)},\ldots,\gamma_{r-1}^{(I)}$. Thus $\prod_{i=1}^{r-1}\Delta(\lambda_i-\lambda_i^{(I)};t_i)$ ($t_i\in\mathbb{N}$, $1\leq i<r$) is a linear combination of $\gamma_1^{(I)\tau_1}\cdots\gamma_{r-1}^{(I)\tau_{r-1}}$, whence, by [8], Lemma 2.6, it is a linear combination of $\Pi(\gamma_1^{(I)},\ldots,\gamma_{r-1}^{(I)};\tau_1,\ldots,\tau_{r-1})$ with $(\tau_1,\ldots,\tau_{r-1})\in\mathbb{N}^{r-1}$ and $\tau_1+\cdots+\tau_{r-1}\leq t_1+\cdots+t_{r-1}$. So (12.1) gives
+since $\lambda_r=\lambda_r^{(I)}$ because of $D_r^{(I)}=0$. In virtue of (12.2) and $(8.15)\clubsuit$, each of $\lambda_1-\lambda_1^{(I)},\ldots,\lambda_{r-1}-\lambda_{r-1}^{(I)}$ is a linear combination of $\gamma_1^{(I)},\ldots,\gamma_{r-1}^{(I)}$. Thus $\prod_{i=1}^{r-1}\Delta(\lambda_i-\lambda_i^{(I)};t_i)$ $(t_i\in\mathbb{N}, 1\leq i<r)$ is a linear combination of $\gamma_1^{(I)\tau_1}\cdots\gamma_{r-1}^{(I)\tau_{r-1}}$, whence, by [8], Lemma 2.6, it is a linear combination of $\Pi(\gamma_1^{(I)},\ldots,\gamma_{r-1}^{(I)};\tau_1,\ldots,\tau_{r-1})$ with $(\tau_1,\ldots,\tau_{r-1})\in\mathbb{N}^{r-1}$ and $\tau_1+\cdots+\tau_{r-1}\leq t_1+\cdots+t_{r-1}$. So (12.1) gives
 
 $$
 \begin{aligned}
@@ -2063,7 +2090,7 @@ $$
 
 for $|s|\leq qS^{(I)}$, $|t|\leq\eta T^{(I)}$.
 
-Note that $2D_1^{(I)}+\cdots+2D_{r-1}^{(I)}\leq\frac{1}{2}\eta T^{(I)}$ by (11.15), $D_i^{(I)}\leq q^{-I}D_i$ $(1\leq i<r)$, (9.14), (9.17), (9.2), (9.3), (2.5), (2.6), (2.1), (9.33) and $q\eta^{r+1}>1$. Thus (12.3) holds for $|s|\leq qS^{(I)}$ and $t$ with
+Note that $2D_1^{(I)}+\cdots+2D_{r-1}^{(I)}\leq\frac{1}{2}\eta T^{(I)}$ by (11.15), $D_i^{(I)}\leq q^{-I}D_i$ $(1\leq i<r)$, (9.14), (9.17), (9.2), (9.3), (2.5), (2.6), (2.1), (9.33) and $q\eta^{r+1}>1$. Thus $(12.3)$ holds for $|s|\leq qS^{(I)}$ and $t$ with
 
 $$
 0\leq t_0\leq \frac{1}{2}\eta T^{(I)},\qquad 0\leq t_i\leq 2D_i^{(I)}\quad(1\leq i<r).
@@ -2094,7 +2121,7 @@ Thus the polynomial in (12.5) is identically zero. Further, $\bigl(\Delta(x+\lam
 $$
 \begin{aligned}
 \rho^{(I)}(\lambda_{-1},\ldots,\lambda_r)&=0,\quad 0\leq\lambda_i\leq D_i^{(I)}\quad(i=-1,0),\\
-|\lambda_i-\lambda_i^{(I)}|&\leq D_i^{(I)}\quad(1\leq i<r).
+|\lambda_i-\lambda_i^{(I)}|&\leq D_i^{(I)}\quad(1\leq i<r)
 \end{aligned}
 $$
 
@@ -2104,7 +2131,7 @@ $$
 
 $$(13.1)\qquad I^*<[\log D_r/\log q]+1,$$
 
-where $I^*$ is given by (9.8). Take $I=I^*$ in the main inductive argument (see §11). There exists $b\in\mathcal{B}^{(I)}$ such that $\rho^{(I)}(\lambda)$, $\lambda\in\Lambda_b^{(I)}$, are not all zero. For every $s$ with $q^u \mid s$ we have, by (11.33)(i), (1.4), and on multiplying (11.18) by $\prod_{i=1}^r \alpha_i'^{p^\kappa q^u sD_i^{(I)}}$,
+where $I^*$ is given by (9.8). Take $I=I^*$ in the main inductive argument (see §11). There exists $b\in\mathcal{B}^{(I)}$ such that $\rho^{(I)}(\lambda)$, $\lambda\in\Lambda_b^{(I)}$, are not all zero. For every $s$ with $q^u\mid s$ we have, by (11.33)(i), (1.4), and on multiplying (11.18) by $\prod_{i=1}^r \alpha_i'^{p^\kappa q^u sD_i^{(I)}}$,
 
 $$
 \sum_{\lambda\in\Lambda_b^{(I)}}\rho^{(I)}(\lambda)\Pi^{(I)}(t)\Theta(q^{-I}q^u s;t)\prod_{i=1}^r\alpha_i'^{p^\kappa q^u s(\lambda_i-\lambda_i^{(I)}+D_i^{(I)})}=0
@@ -2125,7 +2152,7 @@ $$
 $$
 
 $$
-N=p^\kappa q^u,\quad \mathcal{S}=q^{1-u}S^{(I)},\quad \mathcal{T}=\eta T^{(I)},\quad \theta_i=\alpha_i'\quad(1\leq i\leq r).
+N=p^\kappa q^u,\quad S=q^{1-u}S^{(I)},\quad T=\eta T^{(I)},\quad \theta_i=\alpha_i'\quad(1\leq i<r).
 \tag{13.4}
 $$
 
@@ -2142,9 +2169,9 @@ $$
 \tag{13.5}
 $$
 
-for $0\leq s\leq\mathcal{S}$, $t_0+\cdots+t_{r-1}\leq\mathcal{T}$.
+for $0\leq s\leq S$, $t_0+\cdots+t_{r-1}\leq T$.
 
-We note, as remarked in §8♣, that Proposition 6.1♣ holds with $\partial_1^*,\ldots,\partial_{r-1}^*$ in place of $\partial_1,\ldots,\partial_{r-1}$. Let
+We note, as remarked in §8♣, that Proposition 6.1♣ holds with $\partial_1^*,\ldots,\ldots,\partial_{r-1}^*$ in place of $\partial_1,\ldots,\partial_{r-1}$. Let
 
 $$
 \mathcal{D}_0=(D_{-1}+1)(D_0+1),\quad \mathcal{D}_i=2q^{-I}\widetilde{D}_i\quad(1\leq i\leq r),
@@ -2152,8 +2179,9 @@ $$
 $$
 
 $$
-\mathcal{S}_0=\left[\frac{1}{4}\mathcal{S}\right],\quad \mathcal{S}_i=\left[\frac{1}{r}\cdot\frac{3}{4}\mathcal{S}\right]\quad(1\leq i\leq r),
+\mathcal{S}_0=\left[\frac{1}{4}\mathcal{S}\right],\quad \mathcal{S}_i=\left[\frac{1}{r}\cdot\frac{3}{4}\mathcal{S}\right]\quad(1\leq i<r),
 $$
+
 $$
 \mathcal{T}_i=\left[\frac{1}{r+1}\mathcal{T}\right]\quad(0\leq i\leq r).
 \tag{13.7}
@@ -2176,19 +2204,22 @@ $$
 By (13.4), (13.7) and (9.20) we have, for $\rho\in\mathbb{Z}$ with $1\leq\rho\leq r$,
 
 $$
-\mathcal{T}_{\rho}+\rho\leq\left(\frac{\eta^{(r+1)I}}{r+1}+\frac{\rho}{g_3}\right)T<10^{-6}T. \tag{13.8}
+\mathcal{T}_{\rho}+\rho\leq\left(\frac{\eta^{(r+1)I}}{r+1}+\frac{\rho}{g_3}\right)T<10^{-6}T.
+\tag{13.8}
 $$
 
 Now (13.8), (13.6), (9.12), (9.14) and (9.16) yield
 
 $$
-\mathcal{T}_{\rho}+\rho<10^{-4}\mathcal{D}_0\quad(1\leq\rho\leq r), \tag{13.9}
+\mathcal{T}_{\rho}+\rho<10^{-4}\mathcal{D}_0\quad(1\leq\rho\leq r),
+\tag{13.9}
 $$
 
 whence $(6.2)^{\clubsuit}$ follows. Further by (13.6), (9.17), (9.16), (9.12), (2.5), (2.6), we get
 
 $$
-\mathcal{D}_i<\mathcal{D}_0\quad(1\leq i\leq r). \tag{13.10}
+\mathcal{D}_i<\mathcal{D}_0\quad(1\leq i\leq r).
+\tag{13.10}
 $$
 
 Now we verify $(6.1)^{\clubsuit}$.
@@ -2197,7 +2228,8 @@ Now we verify $(6.1)^{\clubsuit}$.
 
 $$
 \mathcal{S}_0(\mathcal{T}_0+1)>
-\left(\frac{(q-1)e_{\mathfrak p}}{4d}-\frac{10^{-18}}{g_2}\right)\frac{\eta}{r+1}ST. \tag{13.11}
+\left(\frac{(q-1)e_{\mathfrak p}}{4d}-\frac{10^{-18}}{g_2}\right)\frac{\eta}{r+1}ST.
+\tag{13.11}
 $$
 
 From (13.11), (13.6), (9.2), (9.3), (9.26), (9.14), we obtain
@@ -2206,7 +2238,7 @@ $$
 \mathcal{S}_0(\mathcal{T}_0+1)>\mathcal{D}_0.
 $$
 
-This and (13.10) establish $(6.1)^{\clubsuit}$ with $m=0$.
+This and (13.10) establish $(6.1)^{\clubsuit}$ with $m=0.
 
 (ii) $1\leq m<r$. By (13.7), (13.4), (11.15), (9.18), (9.19), we have
 
@@ -2226,7 +2258,7 @@ $$
 (m+1)!\mathcal{D}_0^{m_0}\cdots\mathcal{D}_r^{m_r}
 &\leq\left(1+\frac{1}{g_6}\right)\frac{1}{c_4(\mathfrak{N}/\vartheta)}
 \cdot\frac{1}{c_1^{m+1}(c_2p^\kappa)^m}
-\cdot\frac{(m+1)!2^m}{r^m q^{Im}}\\
+\cdot\frac{(m+1)!2^m}{r^mq^{Im}}\\
 &\quad{}\times\frac{SD^{m+1}}{d(f_{\mathfrak p}\log p)^{m+1}},
 \end{aligned}
 \tag{13.13}
@@ -2238,87 +2270,137 @@ $$
 (q\eta^{r+1})^{Im}>(e^4(r+1)d)^{5m}\quad(\text{see (9.8), (9.1)}),
 $$
 
-we obtain $(6.1)^{\clubsuit}$ for $1\leq m<r$.
+we obtain $(6.1)^{\clubsuit}$ for $1\leq m<r.
 
 (iii) $m = r$. We have, similarly to (13.12),
 
-$$(13.14) \quad \mathcal{S}_r \binom{\mathcal{T}_r + r}{r} > \left( \frac{1}{r} \cdot \frac{3}{4} (q - 1) \frac{e_{\mathfrak{p}}}{d} - \frac{10^{-18}}{g_2} \right) \frac{\eta^{r+(r+1)I(r-1)}}{(r+1)^r r!} ST^r.$$
+$$
+\mathcal{S}_r\binom{\mathcal{T}_r+r}{r}>
+\left(\frac{1}{r}\cdot\frac{3}{4}(q-1)\frac{e_{\mathfrak{p}}}{d}-\frac{10^{-18}}{g_2}\right)
+\frac{\eta^{r+(r+1)I(r-1)}}{(r+1)^r r!}ST^r.
+\tag{13.14}
+$$
 
 By (13.6), (9.26), (9.17), we have
 
-$$\begin{aligned}
-(13.15) \quad &(r+1)!\mathcal{D}_0\mathcal{D}_1\cdots\mathcal{D}_r \\
-&\leq \frac{(r+1)!2^r}{q^{Ir}r^r} \left(1 + \frac{1}{g_6}\right) \frac{SD^{r+1}}{c_1^{r+1}(c_2p^\kappa)^r c_4(\mathfrak{N}/\vartheta)d^{r+1}\sigma_1\cdots\sigma_r\max(f_{\mathfrak{p}}\log p,g_1)}.
-\end{aligned}$$
+$$
+\begin{aligned}
+(r+1)!\mathcal{D}_0\mathcal{D}_1\cdots\mathcal{D}_r
+&\leq \frac{(r+1)!2^r}{q^{Ir}r^r}
+\left(1+\frac{1}{g_6}\right)
+\frac{SD^{r+1}}{c_1^{r+1}(c_2p^\kappa)^r c_4(\mathfrak{N}/\vartheta)d^{r+1}\sigma_1\cdots\sigma_r\max(f_{\mathfrak{p}}\log p,g_1)}.
+\end{aligned}
+\tag{13.15}
+$$
 
-In virtue of (13.14), (13.15), (9.13), (9.14), (2.5), (2.6), (2.3), in order to prove (6.1)<sup>♣</sup> with $m = r$, it suffices to show
+In virtue of (13.14), (13.15), (9.13), (9.14), (2.5), (2.6), (2.3), in order to prove $(6.1)^{\clubsuit}$ with $m = r$, it suffices to show
 
-$$\begin{aligned}
-(13.16) \quad &\left( \frac{1}{r} \cdot \frac{3}{4} (q - 1) \frac{e_{\mathfrak{p}}}{d} - \frac{10^{-18}}{g_2} \right) (q\eta^{r+1})^{Ir}\eta^{r-(r+1)I} \\
-&\geq (1 + 10^{-100}) \left(1 + \frac{1}{g_6}\right)(1 + \epsilon_1)(1 + \epsilon_2)\left(2 + \frac{1}{g_2}\right) \\
-&\quad \times c_0(r+1)!(r+1)^r(2e\varsigma_1\varsigma_2)^r\cdot\frac{p^{f_{\mathfrak{p}}}-1}{q^u}.
-\end{aligned}$$
+$$
+\begin{aligned}
+&\left(\frac{1}{r}\cdot\frac{3}{4}(q-1)\frac{e_{\mathfrak{p}}}{d}-\frac{10^{-18}}{g_2}\right)(q\eta^{r+1})^{Ir}\eta^{r-(r+1)I}\\
+&\geq (1+10^{-100})\left(1+\frac{1}{g_6}\right)(1+\epsilon_1)(1+\epsilon_2)\left(2+\frac{1}{g_2}\right)\\
+&\quad{}\times c_0(r+1)!(r+1)^r(2e\varsigma_1\varsigma_2)^r\cdot\frac{p^{f_{\mathfrak{p}}}-1}{q^u}.
+\end{aligned}
+\tag{13.16}
+$$
 
 Now, by $I = I^*$, (9.8) and (9.1),
 
 $$(q\eta^{r+1})^I > \exp(5\max(f_{\mathfrak{p}}\log p,g_1)) \geq p^{f_{\mathfrak{p}}}(e^4(r+1)d)^4.$$
 
-This implies (13.16) at once. Hence (6.1)<sup>♣</sup> with $m = r$ is valid.
+This implies (13.16) at once. Hence $(6.1)^{\clubsuit}$ with $m = r$ is valid.
 
 Note that in (13.5), $\mathcal{P}(Y_0,\dots,Y_r)\neq 0$ and $\theta_i = \alpha'_i$ ($1 \leq i \leq r$) are mul-
-tiplicatively independent, since $l'_0 (= l_0),l'_1,\dots,l'_r$ are linearly independent over $\mathbb{Q}$ by (5.8)<sup>♣</sup> and §8(i), (ii). Having verified (6.1)<sup>♣</sup> and (6.2)<sup>♣</sup>, we can apply Proposition 6.1<sup>♣</sup> with $a_i = \sigma_i$ ($1 \leq i \leq r$). Thus there exists $\rho \in \mathbb{Z}$ with $1 \leq \rho < r$ and there is a set of primitive linear forms $\mathcal{L}_1,\dots,\mathcal{L}_\rho$ in $Z_1,\dots,Z_r$ with coefficients in $\mathbb{Z}$ such that $B_1Z_1+\dots+B_rZ_r$ is in the module generated by $\mathcal{L}_1,\dots,\mathcal{L}_\rho$ over $\mathbb{Q}$ and, on defining
+tiplicatively independent, since $l'_0 (= l_0),l'_1,\dots,l'_r$ are linearly independent over $\mathbb{Q}$ by $(5.8)^{\clubsuit}$ and §8(i), (ii). Having verified $(6.1)^{\clubsuit}$ and $(6.2)^{\clubsuit}$, we can apply Proposition $6.1^{\clubsuit}$ with $a_i = \sigma_i$ ($1 \leq i \leq r$). Thus there exists $\rho \in \mathbb{Z}$ with $1 \leq \rho < r$ and there is a set of primitive linear forms $\mathcal{L}_1,\dots,\mathcal{L}_\rho$ in $Z_1,\dots,Z_r$ with coefficients in $\mathbb{Z}$ such that $B_1Z_1+\dots+B_rZ_r$ is in the module generated by $\mathcal{L}_1,\dots,\mathcal{L}_\rho$ over $\mathbb{Q}$ and, on defining
 
-$$(13.17) \quad \mathcal{R}_i = \sum_{j=1}^r \left|\partial\mathcal{L}_i/\partial Z_j\right|\sigma_j \quad (1 \leq i \leq \rho),$$
+$$
+\mathcal{R}_i=\sum_{j=1}^r\left|\partial\mathcal{L}_i/\partial Z_j\right|\sigma_j\quad(1\leq i\leq\rho),
+\tag{13.17}
+$$
 
-we have at least one of (6.3)<sup>♣</sup> and (6.4)<sup>♣</sup>, whence (6.4)<sup>♣</sup> holds always, since (6.3)<sup>♣</sup> implies (6.4)<sup>♣</sup> by (13.4), (13.6), (13.7) and (13.9). We shall prove shortly that (6.4)<sup>♣</sup> implies
+we have at least one of $(6.3)^{\clubsuit}$ and $(6.4)^{\clubsuit}$, whence $(6.4)^{\clubsuit}$ holds always, since $(6.3)^{\clubsuit}$ implies $(6.4)^{\clubsuit}$ by (13.4), (13.6), (13.7) and (13.9). We shall prove shortly that $(6.4)^{\clubsuit}$ implies
 
-$$(13.18) \quad \mathcal{R}_1\cdots\mathcal{R}_\rho \leq \psi(\rho)h'(\alpha_1)\cdots h'(\alpha_n),$$
+$$
+\mathcal{R}_1\cdots\mathcal{R}_\rho\leq\psi(\rho)h'(\alpha_1)\cdots h'(\alpha_n),
+\tag{13.18}
+$$
 
-where $\psi(\rho)$ is given by (8.7) with $r$ replaced by $\rho$; thus (13.18) together with the same analysis as in §13<sup>♣</sup> shows that the basic hypothesis in §8 holds with $\rho$ in place of $r$. By the minimal choice of $r$, we have a contradiction and this establishes Proposition 9.1.
+where $\psi(\rho)$ is given by (8.7) with $r$ replaced by $\rho$; thus (13.18) together with the same analysis as in §13$^{\clubsuit}$ shows that the basic hypothesis in §8 holds with $\rho$ in place of $r$. By the minimal choice of $r$, we have a contradiction and this establishes Proposition 9.1.
 
-Now, by (6.4)$^\clubsuit$, (13.4), (13.6), (13.7), (9.13), (9.14), (9.17), (9.18), (9.19), (9.26), (8.6), (8.7), (2.5), (2.6), (2.3), (2.1) and $e^r \geq r^r/r!$, in order to prove (13.18), it suffices to show
+Now, by $(6.4)^\clubsuit$, $(13.4)$, $(13.6)$, $(13.7)$, $(9.13)$, $(9.14)$, $(9.17)$, $(9.18)$, $(9.19)$,  
+$(9.26)$, $(8.6)$, $(8.7)$, $(2.5)$, $(2.6)$, $(2.3)$, $(2.1)$ and $e^r \geq r^r/r!$, in order to prove  
+$(13.18)$, it suffices to show
 
-$$(13.19)\qquad \frac{(\varsigma_1\varsigma_2e^2)^\rho(\rho+1)(\rho!)^3\rho^\rho r^\rho p^{f_p}}{\frac{1}{r}\cdot\frac{3}{4}(q-1)\frac{e_p}{d}-\frac{10^{-18}}{g_2}}\leq(q\eta^{r+1})^{I\rho}.$$
+$$
+(13.19)\qquad
+\frac{(\varsigma_1\varsigma_2e^2)^\rho(\rho+1)(\rho!)^3\rho^\rho r^\rho p^{f_{\mathfrak p}}}
+{\frac{1}{r}\cdot\frac{3}{4}(q-1)\frac{e_{\mathfrak p}}{d}-\frac{10^{-18}}{g_2}}
+\leq(q\eta^{r+1})^{I\rho}.
+$$
 
-Note that $(\rho+1)(\rho!)^3\rho^\rho r^\rho\leq(r+1)^{5\rho-2}$ and that by $I=I^*$ and (9.8) we have
+Note that $(\rho+1)(\rho!)^3\rho^\rho r^\rho\leq(r+1)^{5\rho-2}$ and that by $I=I^*$ and $(9.8)$ we  
+have
 
-$$(q\eta^{r+1})^{I\rho}>p^{f_p}(e^4(r+1)d)^{5\rho-1}.$$
+$$
+(q\eta^{r+1})^{I\rho}>p^{f_{\mathfrak p}}(e^4(r+1)d)^{5\rho-1}.
+$$
 
-Hence (13.19) follows. The proof of Proposition 9.1 is thus complete, whence Theorem 7.1 is established.
+Hence $(13.19)$ follows. The proof of Proposition 9.1 is thus complete, whence  
+Theorem 7.1 is established.
 
 ## 14. Proof of Theorem 1
 
-LEMMA 14.1. *It suffices to prove Theorem 1 on a further assumption that $\alpha_1,\ldots,\alpha_n$ are multiplicatively independent.*
+LEMMA 14.1. *It suffices to prove Theorem 1 on a further assumption that  
+$\alpha_1,\ldots,\alpha_n$ are multiplicatively independent.*
 
-Proof. Note that from (1.10), (1.12), Lemma 2.2 and $(1+1/n)^{n+1}>e$, we have for $n=2,3,\ldots$,
+Proof. Note that from $(1.10)$, $(1.12)$, Lemma 2.2 and $(1+1/n)^{n+1}>e$,  
+we have for $n=2,3,\ldots$,
 
-$$(14.1)\qquad \frac{C(n,d,\mathfrak p)}{C(n-1,d,\mathfrak p)}>\frac{C^*(n,d,\mathfrak p)}{C^*(n-1,d,\mathfrak p)}>\frac{16}{9}e^2(n+2)d.$$
+$$
+(14.1)\qquad
+\frac{C(n,d,\mathfrak p)}{C(n-1,d,\mathfrak p)}
+>
+\frac{C^*(n,d,\mathfrak p)}{C^*(n-1,d,\mathfrak p)}
+>
+\frac{16}{9}e^2(n+2)d.
+$$
 
-Using (14.1), the proof is the same as that of Lemma 14.1$^\clubsuit$.
+Using $(14.1)$, the proof is the same as that of Lemma 14.1$^\clubsuit$.
 
-*Proof of Theorem 1.* By [9], II, Lemma 1.4, it is readily seen that Theorem 1 is true for $n=1$. Thus we may assume that $n\geq2$ and $\alpha_1,\ldots,\alpha_n$ are multiplicatively independent by Lemma 14.1. Note that
+*Proof of Theorem 1.* By [9], II, Lemma 1.4, it is readily seen that Theo-  
+rem 1 is true for $n=1$. Thus we may assume that $n\geq2$ and $\alpha_1,\ldots,\alpha_n$ are  
+multiplicatively independent by Lemma 14.1. Note that
 
-$$\frac{d}{f_p\log p}\log2<0.001C(n,d,\mathfrak p)h'(\alpha_1)\cdots h'(\alpha_n)\log B.$$
+$$
+\frac{d}{f_{\mathfrak p}\log p}\log 2<0.001C(n,d,\mathfrak p)h'(\alpha_1)\cdots h'(\alpha_n)\log B.
+$$
 
-Hence we may assume, by (1.6), (1.10), (14.2)$^\clubsuit$, (14.3)$^\clubsuit$ and Stirling’s formula, that
+Hence we may assume, by $(1.6)$, $(1.10)$, $(14.2)^\clubsuit$, $(14.3)^\clubsuit$ and Stirling’s for-  
+mula, that
 
-$$\frac{B}{\log B}>30(8e^2)^n n^{3/2}(p^{f_p}-1)d>e^{13},$$
+$$
+\frac{B}{\log B}>30(8e^2)^n n^{3/2}(p^{f_{\mathfrak p}}-1)d>e^{13},
+$$
 
 whence we obtain
 
-$$(14.2)\qquad B>260(8e^2)^n n^{3/2}p^{f_p}d.$$
-
-We may further assume, without loss of generality, that (1.13) is satisfied, since the main inequality in Theorem 1 is symmetric in $\alpha_1,\ldots,\alpha_n$. On appealing to Theorem 7.1 and observing that (14.2) implies
-
-$$(n+1)\log B\geq\log\max\{\tilde cB,\tilde c(5n)^{6n}d^{1.2},\tilde cp^{2f_p}\}\geq h^*+\log c^*,$$
-
-where $h^*$ is given by $(7.2)$ and
-
 $$
-(14.3)\quad \tilde c=\left(\frac{3}{4}\log^3(5d)\cdot f_p\log p\right)^n\cdot n!\geq c^*
+(14.2)\qquad B>260(8e^2)^n n^{3/2}p^{f_{\mathfrak p}}d.
 $$
 
-by $(5.21)^{\clubsuit}$ and $(5.24)^{\clubsuit}$, Theorem 1 follows at once.
+We may further assume, without loss of generality, that $(1.13)$ is satisfied,  
+since the main inequality in Theorem 1 is symmetric in $\alpha_1,\ldots,\alpha_n$. On  
+appealing to Theorem 7.1 and observing that $(14.2)$ implies
+
+$$
+(n+1)\log B\geq\log\max\{\tilde cB,\tilde c(5n)^{6n}d^{1.2},\tilde cp^{2f_{\mathfrak p}}\}\geq h^*+\log c^*,
+$$
+
+where $h^*$ is given by (7.2) and
+
+$$(14.3)\qquad \tilde c=\left(\frac{3}{4}\log^3(5d)\cdot f_p\log p\right)^n\cdot n!\geq c^*$$
+
+by $(5.21)^\clubsuit$ and $(5.24)^\clubsuit$, Theorem 1 follows at once.
 
 ## 15. Proof of Theorem 2
 

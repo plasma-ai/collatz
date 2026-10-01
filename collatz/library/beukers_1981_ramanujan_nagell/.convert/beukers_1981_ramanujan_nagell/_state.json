@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T13:24:31.521960Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-01T20:01:23.130143Z",
+  "run": "2026-10-01T19:33:26.337004Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "1c43a845175ed28b46a35f6acbc2171e12aef34fecdf4e5b6d4e0575a56fbcbe",
+  "seed_sha256": "7654818fdab258a37cb0f0b047aa65712881224e958457678692cd54c3d8aa67",
   "seed_origin": "auto",
   "protected": null,
   "scan": true,
@@ -13,7 +13,7 @@
   "source": {
     "name": "beukers_1981_ramanujan_nagell.pdf",
     "size": 978388,
-    "mtime_ns": 1790582607042384269,
+    "mtime_ns": 1790883139927262911,
     "pages": 12,
     "sha256": "f18c4a097b0fdc45d7657c2ae9c9cf4410c39787cb5e47ce6b7b42b930471d07",
     "invalidated": false
@@ -42,8 +42,8 @@
       "chars": 46924,
       "sha256": "9271508b45e5409b155f58293dc228d69a2664d838ff1f00c25b7f4c4c90de88",
       "notes": null,
-      "similarity": 0.5640283605845753,
-      "tokens": 8356
+      "similarity": null,
+      "tokens": null
     },
     "marker": {
       "timestamp": "2026-09-23T10:46:53.610662Z",
@@ -78,8 +78,8 @@
       "chars": 42925,
       "sha256": "56c2647d3f71de804855e933f9cb4bc482af3531d9a258ca61b87976905030a8",
       "notes": null,
-      "similarity": 0.5363157894736842,
-      "tokens": 9131
+      "similarity": null,
+      "tokens": null
     },
     "markitdown": {
       "timestamp": "2026-09-23T10:53:17.675241Z",
@@ -118,23 +118,23 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-28T13:24:31.485958Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-01T20:01:23.122043Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e",
       "status": "ok",
-      "seconds": 3045.225,
+      "seconds": 1659.612,
       "pages": 12,
-      "chars": 43037,
-      "sha256": "1c43a845175ed28b46a35f6acbc2171e12aef34fecdf4e5b6d4e0575a56fbcbe",
+      "chars": 43924,
+      "sha256": "7654818fdab258a37cb0f0b047aa65712881224e958457678692cd54c3d8aa67",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 5710
+      "tokens": 5809
     }
   },
   "executions": {
     "repair": {
-      "generation": "571df82f93344e7ba5dd5508be91d237",
+      "generation": "c0181edadbf240dda65940d1b5eb6626",
       "source_sha256": "f18c4a097b0fdc45d7657c2ae9c9cf4410c39787cb5e47ce6b7b42b930471d07",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d canonical=56c2647d3f71de804855e933f9cb4bc482af3531d9a258ca61b87976905030a8",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=22ebaf7416d18b844d5225e69017a40bbfdee76c696319ddd2a11c0af8268b2e canonical=1c43a845175ed28b46a35f6acbc2171e12aef34fecdf4e5b6d4e0575a56fbcbe",
       "scan": true,
       "pages": 12,
       "completed": 12,
@@ -143,9 +143,9 @@
       "reason": null,
       "unknown": 0,
       "unresolved": 0,
-      "tokens": 291174,
-      "seconds": 3045.225,
-      "measured_seconds": 3045.225,
+      "tokens": 250673,
+      "seconds": 1659.612,
+      "measured_seconds": 1659.612,
       "unpriced": 0,
       "recoveries": 0,
       "published": true
