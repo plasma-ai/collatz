@@ -55,6 +55,47 @@ Use the private checkpoint described in [[templates]] across context changes;
 resume from the actual frontier and supporting artifacts. The public sketch
 explains the mathematics without a run's assignments, budget, or checkpoints.
 
+## Reading
+
+A node reads enough to act on its commission and stops when the next page cannot
+change the decision in front of it. Reading comes in three tiers, and every note
+records which were used.
+
+1. **The charter list.** The station's `NODE.md` names the pages a fresh context
+   reads first and the pages it opens before particular work. The list is small,
+   and where a page is long it names the sections a first read needs; the rest
+   of the page is opened when the work reaches it.
+2. **The commission's named inputs.** The commission names the sketch, cards,
+   result pages, sources, and artifacts the work rests on, at their actual
+   identities; read them as the work needs them, in full where the work depends
+   on them. For a surveyor they are the frozen read set, and nothing is added to
+   it ([[verification]]).
+3. **Discovery reading.** Reading beyond the named inputs starts from a written
+   question: the decision it must settle. Prior corpus work comes first (the
+   research topic's sketches, obstruction records, and leads, then the library
+   cards), the literature after it. Read a result's statement and its standing
+   before its proof, and the proof only when the use needs it: a lemma applied
+   as stated needs its hypotheses checked against the use, not its argument
+   re-derived; a load-bearing premise gets its proof read. In a reading copy or
+   a book, read the section or pages the question points at, not the whole work
+   ([[sources]]). Stop when the next page cannot change the decision, and record
+   the question that remains open.
+
+Every note header carries one line recording what was read and how deeply
+(statement, proof, section, or whole), so the reading shows in the artifacts and
+not only in the bill; [[templates]] gives the header. The checkpoint carries
+that line forward across iterations, with each source read, its depth, and the
+durable home of its finding (the sketch, an obstruction record, a card), so a
+later iteration or a fresh context re-reads a source only to go deeper or for a
+changed use; a library card's read coverage remains the librarian's record of
+its extraction, not a node's reading log. PREPARE reads the deltas since the
+checkpoint, `git log` and `git diff` from the revision the checkpoint records to
+the current worktree, rather than the corpus again. A parent's commission brief
+names the specific pages, sections, and sources the child must read
+([[commissioning]]). No page count or token budget replaces the stop rule: a
+hard cap under-reads a load-bearing premise as readily as a loose one over-reads
+a book.
+
 ## Scout and probe with a purpose
 
 A scout asks a specific strategic question: which route might resolve this

@@ -129,9 +129,11 @@ inputs.
 Every consumer of a note says only that it reads `$NODE_DIR/tmp/plan.md`,
 `$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/attack.md` against its header
 when the producing step is retained. The header fields (iteration reference,
-question, input identity, artifact paths, status) let a reader tell an
-applicable note from a stale one and an excluded producer from a missing return,
-so the steps need no case analysis of their own.
+question, input identity, artifact paths, reading taken, status) let a reader
+tell an applicable note from a stale one and an excluded producer from a missing
+return, so the steps need no case analysis of their own. The reading line
+records what was read and how deeply, statement, proof, section, or whole, under
+[[research]] "Reading", so over-reading shows in the artifacts.
 
 ## Core steps and optional modules
 
@@ -234,10 +236,12 @@ artifacts. A `detached: true` step gets a fresh session and no extra mode text;
 it does not by itself establish scientific independence. Sessions reset at every
 iteration, so sustained work rides one private checkpoint,
 `$MEMORY_DIR/frontier.md`, with the same header fields as the notes: PREPARE
-reads it first and the last owner step of the iteration rewrites it. Reusable
-failed approaches, a precise obstruction a fresh session would plausibly retry,
-go to the corpus obstruction record; other continuation stays private. Avoid
-forced reorientation or a new method merely because an iteration ended.
+reads it first and the last owner step of the iteration rewrites it. Its reading
+line is cumulative, each source read so far with its depth and where the finding
+is recorded, so the next iteration re-reads only to go deeper. Reusable failed
+approaches, a precise obstruction a fresh session would plausibly retry, go to
+the corpus obstruction record; other continuation stays private. Avoid forced
+reorientation or a new method merely because an iteration ended.
 
 A dispatch brief names the question, applicable inputs and conventions, allowed
 writes, expected artifact, consumer, and acceptance test. Results crossing

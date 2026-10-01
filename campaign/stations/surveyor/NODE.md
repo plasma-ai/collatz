@@ -31,9 +31,13 @@ pin: {{ pin }}
 First confirm that the operating pages below match the instruction sources
 pinned by the commission; a mismatch is a boundary defect to resolve before
 reading. Each fresh context then reads, from this worktree, `README.md`,
-`wiki/anatomy.md`, `wiki/verification.md`, `campaign/guides/verification.md`,
-and `campaign/AGENTS.md`; root `AGENTS.md` is already loaded by the harness.
-Allowed operating context, opened when the examination requires it:
+`wiki/anatomy.md` ("Claims", "Evidence", "Tiers", and "Collatz-specific"; the
+rest when the examination touches it), `wiki/verification.md`,
+`campaign/guides/verification.md`, and `campaign/AGENTS.md`; root `AGENTS.md` is
+already loaded by the harness. The "Reading" section of
+`campaign/guides/research.md` states the general rule; for this station the
+commissioned read set is the whole of its second tier, frozen, and there is no
+third. Allowed operating context, opened when the examination requires it:
 `wiki/approach_vetting.md` for scoped obstructions and `wiki/evidence.md` for
 source fidelity, and `lean/README.md` with the statement-fidelity section of
 `wiki/lean_authoring.md` for kernel fidelity examinations. These pages are

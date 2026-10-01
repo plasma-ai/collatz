@@ -24,6 +24,7 @@ answer is binding for this iteration.
 
 Read permitted messages, including unanswered artifact-reading requests, and
 reconcile stop directives and changed premises. Read deltas since the
-checkpoint rather than the whole corpus, then refresh it with the inputs,
-child census, and unresolved findings WORK receives. Productive work needs no
-new plan when nothing material changed.
+checkpoint rather than the whole corpus, with `git log` and `git diff` from the
+revision the checkpoint records to the current worktree, then refresh it with
+the inputs, child census, and unresolved findings WORK receives. Productive
+work needs no new plan when nothing material changed.

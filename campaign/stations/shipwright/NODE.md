@@ -26,10 +26,13 @@ resources with `fractal node time remaining` and `fractal node cost remaining`.
 ## Reading
 
 Each fresh context first reads, from this worktree, `README.md`,
-`wiki/anatomy.md`, `campaign/AGENTS.md`, `wiki/lean_authoring.md`, and
-`lean/README.md`; root `AGENTS.md` is already loaded by the harness. Open
-`wiki/approach_vetting.md` and `campaign/guides/research.md` only when the
-commission asks you to choose or attack a route; `wiki/math_authoring.md` and
+`wiki/anatomy.md` ("Claims", "Evidence", "Tiers", and "Collatz-specific"; the
+rest when the work touches it), `campaign/AGENTS.md`, `wiki/lean_authoring.md`,
+and `lean/README.md`; root `AGENTS.md` is already loaded by the harness. The
+"Reading" section of `campaign/guides/research.md` governs every read beyond
+this list. Open `wiki/approach_vetting.md` and the rest of
+`campaign/guides/research.md` only when the commission asks you to choose or
+attack a route; `wiki/math_authoring.md` and
 `wiki/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
 and `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
 and `wiki/verification.md` with `campaign/guides/verification.md`, in full,
@@ -82,17 +85,20 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
   frontier.
 - **Checkpoint.** `$MEMORY_DIR/frontier.md` holds the current frontier: the
   iteration reference, the question, the input identity (revision and dirty
-  bytes), artifact paths, unresolved findings, pending intake, and the next
-  move. PREPARE reads it first; the last owner step of the iteration rewrites
-  it.
+  bytes), artifact paths, the reading taken so far (each source read, at what
+  depth, and where its finding is recorded), unresolved findings, pending
+  intake, and the next move. PREPARE reads it first; the last owner step of
+  the iteration rewrites it, carrying the reading forward so a later iteration
+  re-reads a source only to go deeper or for a changed use.
 - **Notes.** PLAN and CHALLENGE write only their notes, `$NODE_DIR/tmp/plan.md`
   and `$NODE_DIR/tmp/challenge.md`, plus any private scratch they need under
   `$NODE_DIR/tmp/`; canonical artifacts are edited only by the author steps.
   ATTACK writes `$NODE_DIR/tmp/attack.md` beside its artifacts. Every note opens
   with the iteration reference, the question, the input identity, artifact
-  paths, and complete or partial status. A reader checks that header against
-  the current inputs; an excluded step owes no note, and an unresolved finding
-  survives the removal of the step that raised it.
+  paths, the reading taken (what was read and how deeply: statement, proof,
+  section, or whole), and complete or partial status. A reader checks that
+  header against the current inputs; an excluded step owes no note, and an
+  unresolved finding survives the removal of the step that raised it.
 - **Standing.** Author checks and internal advice confer no tier; never
   promote your own work. Request independent review only when pivotal
   uncertainty threatens substantial wasted effort, and notify the parent

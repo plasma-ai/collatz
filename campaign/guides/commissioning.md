@@ -515,11 +515,13 @@ excluded from its sum. Distinguish these estimates from actual provider billing.
 Use init's returned locations to inspect the node's `NODE.md`, `config.json`,
 `_template.toml`, complete `steps/` inventory, scripts, and agent instructions.
 Check the task against the user instruction, every input's reachability, actual
-caps and locality, required repository reading, and the final product expected
-by the consumer. Reading material comes from the child's repository, which can
-differ from a template selected with `@REF`; inspect both source revisions and
-confirm that the effective agent config retains native instructions. Run the
-station's real preflight and inspect:
+caps and locality, required repository reading (the specific pages, sections,
+and sources the child must read, named under [[research]] "Reading", never a
+page count), and the final product expected by the consumer. Reading material
+comes from the child's repository, which can differ from a template selected
+with `@REF`; inspect both source revisions and confirm that the effective agent
+config retains native instructions. Run the station's real preflight and
+inspect:
 
 ```sh
 fractal node diff NODE
