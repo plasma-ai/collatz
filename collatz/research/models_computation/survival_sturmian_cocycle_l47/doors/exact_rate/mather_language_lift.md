@@ -16,6 +16,8 @@ updated: 2026-09-15T01:42:58Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift
 
+***
+
 Editable proof sketch for one question of the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact-rate door]]:
 can a finite-memory restriction of a finite matrix alphabet be represented

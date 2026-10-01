@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Non-enumerative bridge price for the 46-dimensional certificate
 
+***
+
 Keep only one source-specific unknown:
 
 `M_1 = sum_{i=1}^{46} (N(a_i)+N(-a_i))`,

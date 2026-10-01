@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Subject (d) verifier harness
 
+***
+
 `independence_attack.py` attacks the claimed independence itself: both
 purported instruments enumerate every odd exit forward with the same Syracuse
 primitive, valuation extraction, gap predicate, and chain predicate. Agreement

@@ -17,6 +17,8 @@ updated: 2026-09-18T21:05:00Z
 
 # L335 — grade of the refutation-charge whole-claim review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; given only this grading
 assignment. No messages received from any agent; nothing delegated.

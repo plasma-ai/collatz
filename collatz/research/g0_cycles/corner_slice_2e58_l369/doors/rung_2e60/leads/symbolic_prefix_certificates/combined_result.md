@@ -12,6 +12,8 @@ updated: 2026-09-13T13:21:26Z
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/combined_result
 
+***
+
 The finite products establish exact representation bounds and additional
 local exclusions in the fixed corner cell. They do not close the 2^60 door,
 the full first-order window, the m = 92 target, or the Collatz conjecture.

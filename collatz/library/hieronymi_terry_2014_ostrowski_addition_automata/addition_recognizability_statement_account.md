@@ -11,6 +11,8 @@ updated: 2026-09-13T19:28:50Z
 
 # library/hieronymi_terry_2014_ostrowski_addition_automata/addition_recognizability_statement_account
 
+***
+
 This is the canonical account of **Theorem B** in Philipp Hieronymi and Alonza
 Terry Jr., *Ostrowski numeration systems, addition and finite automata*. The
 [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|source card]]

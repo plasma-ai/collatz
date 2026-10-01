@@ -16,6 +16,8 @@ updated: 2026-09-09T18:01:13Z
 
 [[library/lopez_stoll_2021_divergent_rational_orbits/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 4–5, 7–8). For a finite or infinite word u over {0, 1},

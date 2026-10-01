@@ -12,6 +12,8 @@ updated: 2026-09-09T06:16:54Z
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report
 
+***
+
 Retained subjects 1–4 of the six-claim batch verification report. The
 original subject sections are reproduced below verbatim, including the original
 restatements, checklist, weakest steps, strongest attack, dependency check and

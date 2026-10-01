@@ -16,6 +16,8 @@ updated: 2026-07-23T21:41:19Z
 
 # Proof of L191 (B-floor at theta_4 = 41/64)
 
+***
+
 Setting and notation as in the
 [[theory/g2_divergence/b1/L191_b_floor_theta4/_index|claim statement]]:
 C, T, B, V = 2^68, sigma_T, S_V, Pred, P_y, N_B as there, and

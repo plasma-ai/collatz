@@ -17,6 +17,8 @@ updated: 2026-09-09T17:59:05Z
 
 [[library/beukers_1981_ramanujan_nagell/_index|Source digest]]
 
+***
+
 ## Statement
 
 Lemma 7 (§5, page 399), which the proof uses: let d ∈ N be square-free with

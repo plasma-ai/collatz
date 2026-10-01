@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Subject (f) harness — symbolic boundary and exact ledger
 
+***
+
 `symbolic_boundary_and_ledger.py` uses exact Python integers. It replaces the
 author's large forward `(D,b)` sweeps with a complete symbolic quotient table
 modulo `2^(e+1)` and computes fixed-origin representatives by a closed deposit

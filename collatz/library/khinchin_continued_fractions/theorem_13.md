@@ -15,6 +15,8 @@ updated: 2026-09-09T20:42:29Z
 
 [[library/khinchin_continued_fractions/_index|Source digest]]
 
+***
+
 ## Statement
 
 In the setting of section 4 (natural elements; finite fractions with last

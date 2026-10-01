@@ -17,6 +17,8 @@ updated: 2026-07-26T09:23:52Z
 
 # The standard-word phase law and the critical-boundary asymptotic
 
+***
+
 Notation as on [[theory/g0_cycles/L337_necklace_gcd_package/_index|L337]]:
 words are finite sequences of positive integers (2-adic step
 exponents of x -> (3x + 1)/2^e), |w| the length, E(w) the letter

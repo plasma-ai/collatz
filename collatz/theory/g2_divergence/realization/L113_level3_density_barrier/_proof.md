@@ -18,6 +18,8 @@ updated: 2026-07-23T22:00:00Z
 
 # Proof of L113 (level-3 density barrier and model projection)
 
+***
+
 Throughout: the congruence-counting class, its axioms (i)-(vii), the
 split-adversary game, certificates, and the certified optima gamma*_k are
 those of [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]];

@@ -16,6 +16,8 @@ updated: 2026-07-23T22:27:12Z
 
 # Proof of L271 (taut-crash absorption / depth-uniform slack floor)
 
+***
+
 ## Conventions
 
 T_c(n) = (3n + c)/2^{v2(3n+c)} on odd n > 0, c in {+1, -1};

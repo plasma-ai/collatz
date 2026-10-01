@@ -16,6 +16,8 @@ updated: 2026-07-24T00:21:26Z
 
 # Proof of L297 (the excursion ledger)
 
+***
+
 Conventions as in the statement: U_c(u) = (3u + c)/2^{v_2(3u + c)}
 on odd u, INTO-1 chains w_r -> ... -> w_0 = 1, letters
 e_i = v_2(3 w_i + c), loop letter s = v_2(3 + c).

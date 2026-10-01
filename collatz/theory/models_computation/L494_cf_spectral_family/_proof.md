@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L494_cf_spectral_family/_index|..]]
 
+***
+
 Notation as in the statement: theta' = log_m 2, Beatty block
 w(p/q), truncated step matrices M_0^(E), M_1^(E) on excess states
 {0..E}, block product Q(p/q, E) with w_1 applied first, and

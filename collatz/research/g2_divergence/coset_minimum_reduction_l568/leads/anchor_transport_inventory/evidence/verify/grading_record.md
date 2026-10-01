@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Report-contract grading record
 
+***
+
 **Ladder label:** grading of the report against the verify contract
 (tier 0).  This record does not promote the claim; its tier remains subject to the
 repository's independent verification requirements.

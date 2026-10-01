@@ -18,6 +18,8 @@ updated: 2026-09-10T00:44:46Z
 
 [[library/mazur_2026_natural_density_log_time/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Section 2, pages 4–5). For odd N and real x ≥ 1 the extended-natural

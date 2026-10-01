@@ -19,6 +19,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|..]]
 
+***
+
 Throughout, "class" means a residue class mod the current modulus.
 Values t(n) are defined and in Q_{>=0} for all n >= 1; the
 polynomial form holds for n >= N0. Every limit argument runs inside

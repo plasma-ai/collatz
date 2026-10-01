@@ -17,6 +17,8 @@ updated: 2026-09-18T21:00:00Z
 
 # Refutation-charge whole-claim review of L330 (entry/crossing ledger and the run reformulation)
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:

@@ -12,6 +12,8 @@ updated: 2026-09-11T05:18:15Z
 
 # library/chamberland_1996_continuous_extension_real_line/extension_definition
 
+***
+
 ## Source and location
 
 Marc Chamberland, *A continuous extension of the 3x+1 problem to the real

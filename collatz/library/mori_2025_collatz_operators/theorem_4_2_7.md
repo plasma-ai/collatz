@@ -16,6 +16,8 @@ updated: 2026-09-09T20:34:51Z
 
 [[library/mori_2025_collatz_operators/_index|Source digest]]
 
+***
+
 ## Statement
 
 With H, {e_n}_{n ∈ N}, the Collatz map f and the partial isometries T_1

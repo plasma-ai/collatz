@@ -18,6 +18,8 @@ updated: 2026-07-24T02:22:16Z
 
 # Proof
 
+***
+
 Throughout, chains are INTO-1 odd chains in orbit order: q v_i + c =
 2^(e_i) v_(i+1) with v_(i+1) odd (so e_i = v_2(q v_i + c) is forced),
 v_r = 1, class (r, E) with E = sum e_i. Unwinding the relation r times

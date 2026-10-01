@@ -12,6 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent verification record
 
+***
+
 **Candidate verdict: refuted-as-stated.**  The verifier worked from a frozen commit,
 used a structurally disjoint exact-arithmetic leg, and exhibited inputs that
 make the leg fail.  This page records that result at tier 0; it makes no tier

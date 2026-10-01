@@ -17,6 +17,8 @@ updated: 2026-09-18T11:30:00Z
 
 # Grade of the L20 refutation-charge review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 
 - Report graded: `report.md` in this folder

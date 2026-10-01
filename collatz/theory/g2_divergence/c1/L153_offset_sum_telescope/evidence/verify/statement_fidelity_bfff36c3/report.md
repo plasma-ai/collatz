@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # L153 whole-statement fidelity audit: `Collatz.L153.claim` against the card statement
 
+***
+
 Verdict: **refutation-failed** (the Lean statement renders the whole card
 statement faithfully; three minor, non-load-bearing rendering gaps are
 filed as findings 1-3).

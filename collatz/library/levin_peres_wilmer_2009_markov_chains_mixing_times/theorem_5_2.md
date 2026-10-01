@@ -10,6 +10,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/levin_peres_wilmer_2009_markov_chains_mixing_times/theorem_5_2
 
+***
+
 Source: [[library/levin_peres_wilmer_2009_markov_chains_mixing_times/_index|Levin, Peres, and Wilmer,
 first edition]], Section 5.2, printed p. 64 (PDF p. 81 in the inspected
 388-page electronic copy), equations (5.2)-(5.4).

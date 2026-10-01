@@ -14,6 +14,8 @@ updated: 2026-07-29T19:48:53Z
 
 # theory/g0_cycles/L574_corner_unit_interval_certificate/_refutation
 
+***
+
 ## The false clause
 
 The statement asserts, in Corollary G2:

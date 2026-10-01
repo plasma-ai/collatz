@@ -16,6 +16,8 @@ updated: 2026-09-09T20:37:38Z
 
 [[library/akiyama_frougny_sakarovitch_2008/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Section 4, pages 70–74). T_{p/q} is the labeled infinite tree

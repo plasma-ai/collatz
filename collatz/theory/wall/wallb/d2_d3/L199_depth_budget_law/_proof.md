@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|..]]
 
+***
+
 Map convention: T(n) = (3n+1)/2 for odd n, n/2 for even n; q = 3.
 
 ## Lemma (the window bijection)

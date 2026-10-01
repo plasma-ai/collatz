@@ -14,6 +14,8 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record
 
+***
+
 An isolated fresh-context non-author pass (batch verification, subject 2;
 the independent reviewer, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) regraded the repaired L587

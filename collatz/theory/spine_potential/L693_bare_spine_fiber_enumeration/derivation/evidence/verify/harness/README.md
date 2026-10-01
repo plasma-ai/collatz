@@ -12,6 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent composition verification instruments
 
+***
+
 These instruments support the component assessments in `../report.md`.
 Their audited subject is frozen at
 `30cb19ae82bde6635850e2bb28df26d5979295f3`. Mathematical calculations use

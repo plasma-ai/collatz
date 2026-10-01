@@ -17,6 +17,8 @@ updated: 2026-09-18T11:30:00Z
 
 # Refutation-charge whole-claim review of L325
 
+***
+
 Verdict: **refutation-failed** (written in full; the claim survived the
 commissioned attacks; one minor non-load-bearing statement-surface finding is
 filed below).

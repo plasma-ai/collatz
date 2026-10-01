@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Deepening formulation fixed before the push
 
+***
+
 At the `(7,5)` exemplar (`P=44,835,377,399`, dimension 46), reconstruct the
 linear-form coefficient vector `a_z=beta G^z` on the 46 recorded states and
 the exact set `S` of 31,939 source residues.  Exhaustively scan dual classes

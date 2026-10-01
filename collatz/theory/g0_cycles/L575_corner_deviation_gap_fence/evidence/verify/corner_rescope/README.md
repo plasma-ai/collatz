@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L575 independent verification harness
 
+***
+
 This harness judges frozen commit
 `42d65f4366d45736499f7c469a453643ab532b87`. Run from the repository
 root. Prepare an isolated Python interpreter; there are no third-party

@@ -17,6 +17,8 @@ updated: 2026-07-23T22:27:09Z
 
 # Proof of L263 (OLA-3 termwise identification and certified bracket)
 
+***
+
 Notation as on the claim page: menu words over the 2-of-3-filtered
 even alphabet, placements S_i = e_1 + ... + e_i, channel object rho
 by the append recursion R -> 2^(e) R + 3^(i-1) at generation i,

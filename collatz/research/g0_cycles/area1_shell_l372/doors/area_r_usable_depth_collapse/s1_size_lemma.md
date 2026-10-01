@@ -16,6 +16,8 @@ updated: 2026-07-30T09:16:32Z
 
 # (S1) proved — the explicit Archimedean window for the depth continuant
 
+***
+
 **Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
 adversarial audit. This is the size lemma the bar-item-4 reduction note
 ([[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_reduction|selector_reduction]])

@@ -18,6 +18,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Batch adversarial pass, L600 surface — verdict of record
 
+***
+
 A batch isolated fresh-context reviewer audited L600's frozen
 evidence surface at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed

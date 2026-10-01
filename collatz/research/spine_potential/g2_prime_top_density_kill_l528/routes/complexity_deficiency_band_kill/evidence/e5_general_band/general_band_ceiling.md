@@ -16,6 +16,8 @@ updated: 2026-07-31T03:41:16Z
 
 # The generalized band ceiling (candidate proof, tier 0)
 
+***
+
 ## The theorem (generalized band ceiling)
 
 Let `phi : [0, inf) -> R` be increasing and **strictly concave** with

@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Pinch-route verifier harness
 
+***
+
 Run from the repository root (stdlib only, exact `int`/`Fraction`
 arithmetic; the full run takes about 90 seconds):
 

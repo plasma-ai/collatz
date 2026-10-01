@@ -16,6 +16,8 @@ updated: 2026-07-23T23:19:05Z
 
 # L310 -- proof
 
+***
+
 Throughout, T is the shortcut map T(x) = (3x+1)/2 (x odd), x/2
 (x even); v(x) = v_2(x + 1); D3(x) = max_{k >= 0}
 (3 v(T^k x) - 2k); a coast is an index with D3 = 0; a pd time is

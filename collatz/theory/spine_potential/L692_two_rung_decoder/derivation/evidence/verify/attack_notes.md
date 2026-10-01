@@ -13,6 +13,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Attack notes: keyhole renderings and coordinate intrinsics
 
+***
+
 Frozen subject: commit
 `fefd0171547395d888c6c7c82e43a5f1462ac5a1`.  Components D1--D6 are the
 shell-rendering card and D7--D9 the coordinate-intrinsics card.  These are

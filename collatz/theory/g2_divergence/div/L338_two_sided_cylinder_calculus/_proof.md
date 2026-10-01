@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/div/L338_two_sided_cylinder_calculus/_proof
 
+***
+
 Notation as in the statement. Part (a) works with the Terras map U
 on positive integers in (x+1) coordinates; parts (b)-(c) work with
 Syracuse odd points and the block vocabulary of

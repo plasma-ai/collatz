@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/_index|..]]
 
+***
+
 The merged verifier report is adopted at `evidence/verify/report.md`; the
 parent grading **CONCURS in full** with both verdicts below. This is a frozen
 candidate record at tier 0 and makes no promotion.

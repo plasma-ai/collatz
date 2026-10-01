@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L326 GLOBAL CAP / L581-PI statement correspondence
 
+***
+
 Author-recorded correspondence instrument (tier 0 as a record), the
 companion statement walk to
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/kernel_correspondence|kernel_correspondence]].

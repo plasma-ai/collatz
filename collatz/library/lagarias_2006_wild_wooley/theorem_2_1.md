@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/lagarias_2006_wild_wooley/_index|Source digest]]
 
+***
+
 Let `W0` consist of nonempty finite products of
 `g(n)=(3n+2)/(2n+1)`, for integers `n>=0`, with repetition allowed.
 This is the paper's Wooley semigroup without a unit: the empty product is

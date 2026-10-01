@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L587 independent verification harness
 
+***
+
 These programs are verifier-written, standard-library-only, exact-arithmetic
 legs. They do not import or execute the candidate's evidence code.
 

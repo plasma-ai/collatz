@@ -11,6 +11,8 @@ updated: 2026-09-05T08:35:32Z
 
 # library/stewart_1975_greatest_prime_factor/theorem_2
 
+***
+
 Source: [[library/stewart_1975_greatest_prime_factor/_index|Stewart (1975)]], p. 428; notation on p. 427. Read status: **claims checked**; proof not verified.
 
 ## Statement

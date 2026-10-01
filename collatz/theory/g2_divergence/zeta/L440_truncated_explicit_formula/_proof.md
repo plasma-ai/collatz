@@ -15,6 +15,8 @@ updated: 2026-07-23T23:05:00Z
 
 # Proof of L440 (truncated explicit formula)
 
+***
+
 **Frame.** As in the statement: T_d on Z_2, itineraries W(y),
 branch constants C(V), Delta(V) = 2^A - 3^k (odd), branch fixed
 points x_d(V) = d C(V)/Delta(V) in Z_2, agreement length ell,

@@ -19,6 +19,8 @@ updated: 2026-09-09T15:11:17Z
 
 [[library/evertse_1984_sums_of_s_units/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 225–227). K is an algebraic number field of degree D; a prime

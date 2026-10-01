@@ -19,6 +19,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/slater_1967_pcps/_index|Source digest]]
 
+***
+
 ## Statement
 
 Carrier. Section 4, "The three gap theorem", of the held survey

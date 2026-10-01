@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/rozier_terracol_2026_paradoxical_behavior/_index|Source digest]]
 
+***
+
 ## Statement
 
 If the set of all paradoxical finite Collatz segments is finite, then every positive integer eventually reaches 1 under the shortcut map.

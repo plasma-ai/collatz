@@ -18,6 +18,8 @@ updated: 2026-09-18T21:05:00Z
 
 # Grade of the L27 refutation-charge review
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this grading
   assignment; delegated nothing; received no messages.

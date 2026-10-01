@@ -18,6 +18,8 @@ updated: 2026-07-24T01:18:13Z
 
 # Proof of L348 (run-count law, kernel form)
 
+***
+
 Throughout, x, y, P are positive integers, x and y odd, P >= 4,
 W = [P, 2P), and S(x) = (3x+1)/2^{v_2(3x+1)} is the Syracuse odd
 successor; v(x) := v_2(3x+1) is the letter of the step at x. Write

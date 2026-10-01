@@ -18,6 +18,8 @@ updated: 2026-07-30T21:15:53Z
 
 # The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
 
+***
+
 (Retitled after a later non-author verification pass, whose report is not
 retained here: theorem (D) assigns the three-clause conjunction to DE_sel —
 full selector availability — and DE_b is obtained by dropping CP; the

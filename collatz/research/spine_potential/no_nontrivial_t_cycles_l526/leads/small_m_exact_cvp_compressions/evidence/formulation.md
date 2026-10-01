@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation actually probed
 
+***
+
 ## Survey lead (original)
 
 > At an (m=3) block compression, the congruence kernel has dimension two.

@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/rozier_terracol_2026_paradoxical_behavior/_index|Source digest]]
 
+***
+
 ## Conventions and statement
 
 Use the shortcut map `T(n)=n/2` for even n and `T(n)=(3n+1)/2` for odd n. Its stopping time is the least j with `T^j(n)<n`, or infinity if there is no such j.

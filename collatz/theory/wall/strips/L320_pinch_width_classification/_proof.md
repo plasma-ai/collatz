@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/strips/L320_pinch_width_classification/_index|..]]
 
+***
+
 Notation as on the claim card: parity words w_k of T_s-orbits,
 O_k ones among w_0..w_{k-1}, L3 = log2 3, delta_k = O_k L3 - k,
 strip at phase c and half-width B the condition

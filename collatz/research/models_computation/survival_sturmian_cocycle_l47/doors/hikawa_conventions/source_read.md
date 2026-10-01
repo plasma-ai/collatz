@@ -11,6 +11,8 @@ updated: 2026-09-15T07:11:15Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions/source_read
 
+***
+
 ## Identity and read depth
 
 Kazunobu Hikawa, *Finite-Dimensional Combinatorial and Arithmetic Structures

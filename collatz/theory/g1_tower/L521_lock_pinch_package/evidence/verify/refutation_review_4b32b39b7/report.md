@@ -17,6 +17,8 @@ updated: 2026-09-18T21:05:00Z
 
 # L521 (the lock pinch) — refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:

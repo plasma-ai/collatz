@@ -15,6 +15,8 @@ updated: 2026-09-09T15:23:06Z
 
 [[library/de_weger_1989_algorithms_diophantine_equations/_index|Source digest]]
 
+***
+
 ## Statement
 
 Lemma 2.6 of the tract (page 31), attributed there to Yu, bounds how

@@ -16,6 +16,8 @@ updated: 2026-07-23T19:09:39Z
 
 # L374 — proof: the m = 92-stack free kills, ladder closures, and instrument rebuild
 
+***
+
 Map convention throughout: the shortcut map C(n) = n/2 (n even),
 (3n + 1)/2 (n odd); on odd elements we use the odd map
 x -> (3x + 1)/2^{v_2(3x+1)} and write the cycle by its odd elements.

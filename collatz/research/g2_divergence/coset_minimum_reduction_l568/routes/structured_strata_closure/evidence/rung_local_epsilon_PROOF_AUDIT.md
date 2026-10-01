@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # E-5 rung-local epsilon — proof and finite-record audit
 
+***
+
 This is a Tier-0 lead record for REVIEW, not a result of record.  It audits
 only the rung-local epsilon and the two numerical thresholds already named by
 the route.  It does not re-audit the Evertse–Ferretti theorem, the route's

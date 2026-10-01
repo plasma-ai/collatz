@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/models_computation/L274_per_r_buchi_definability/_proof
 
+***
+
 ## 1. Domain, re-derived
 
 The committed INTO-1 odd-chain convention at q = 3, FULL

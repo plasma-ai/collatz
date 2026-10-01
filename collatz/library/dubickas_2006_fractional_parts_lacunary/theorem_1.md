@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # Theorem 1
 
+***
+
 Source: [[library/dubickas_2006_fractional_parts_lacunary/_index|Dubickas]],
 Mathematica Scandinavica **99** (2006), p. 136.
 

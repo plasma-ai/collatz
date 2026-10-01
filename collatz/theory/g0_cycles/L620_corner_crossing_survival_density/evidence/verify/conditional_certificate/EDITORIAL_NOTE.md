@@ -13,6 +13,8 @@ updated: 2026-09-12T03:11:47Z
 
 # Editorial note on the filed review
 
+***
+
 This is the focused assessment of L620 part (B) at revision
 `ff6c9f2dc4fef9b086b544c458139bb2a8865095`. It carries no tier and does not
 assess the rest of L620 or its consumers.

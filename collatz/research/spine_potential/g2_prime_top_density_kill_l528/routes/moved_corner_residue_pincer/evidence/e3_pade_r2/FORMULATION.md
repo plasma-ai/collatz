@@ -18,6 +18,8 @@ updated: 2026-07-31T03:37:04Z
 
 # The r=2 Padé determinant leg — formulation
 
+***
+
 Exact `Fraction` arithmetic throughout.
 
 The page asserts (probe record, staircase-Padé wedge): the literal

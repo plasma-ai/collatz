@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/lagarias_soundararajan_2006_benford/_index|Source digest]]
 
+***
+
 Fix an integer base `B>=2`. Use the shortcut map `T(n)=n/2` for even
 positive integers and `T(n)=(3n+1)/2` for odd integers. For an integer
 seed `x0`, put `xk=T^k(x0)`. For a list `Y=(y1,...,yN)`, define normalized

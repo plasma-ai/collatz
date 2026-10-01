@@ -13,6 +13,8 @@ updated: 2026-07-29T20:30:01Z
 
 # Adversarial audit of the band-form sharpening
 
+***
+
 Tier-0 candidate proof only.  The imported rows and their live tiers are
 L325(a), tier 1, and L326(iii), tier 0.  No claim tier is changed here.
 

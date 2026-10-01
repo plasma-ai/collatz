@@ -20,6 +20,8 @@ updated: 2026-07-30T04:09:57Z
 
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/_index|..]]
 
+***
+
 [[research/g2_divergence/carry_four_gap_reduction_l566/leads/complexity_transfer_ledger/evidence/_index|evidence/]]:
 the shape kill executed in exact arithmetic — one typing construction erected
 over four \(\Pi_1\) sentences from three unrelated subject matters at both

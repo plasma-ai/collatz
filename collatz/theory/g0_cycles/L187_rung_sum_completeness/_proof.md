@@ -14,6 +14,8 @@ updated: 2026-07-23T16:45:13Z
 
 # Proof of L187 (rung-sum completeness at the (19, 22) instance)
 
+***
+
 Margin convention: delta(x) = ceil(x theta) - x theta, theta = log2 3.
 Continued-fraction terms a_j of theta (a_1 = a_2 = 1), convergents
 p_j/q_j, beta_j = |q_j theta - p_j|, eta_j = q_j theta - p_j =

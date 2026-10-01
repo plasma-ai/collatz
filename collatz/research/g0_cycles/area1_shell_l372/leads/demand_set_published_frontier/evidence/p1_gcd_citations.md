@@ -15,6 +15,8 @@ updated: 2026-07-30T23:06:40Z
 
 # P1 citation audit
 
+***
+
 The rows below were reopened at the linked primary source during this
 experiment.  “Effective” means that the cited statement supplies a computable
 threshold/constants in the displayed asymptotic assertion, not merely that a

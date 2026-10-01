@@ -19,6 +19,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L137_macro_step_cone/_index|..]]
 
+***
+
 Notation as in the statement: canonical states (S, i, j) with i the
 a-count and j the pair-count, sub-rows T1-T7 with weak rows T1, T2,
 T3, T4, T6 and strict rows T5, T7 (naming pinned on

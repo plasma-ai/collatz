@@ -10,6 +10,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/adamczewski_bell_2017_mahler_functions/theorem_1_3
 
+***
+
 Source: [[library/adamczewski_bell_2017_mahler_functions/_index|Adamczewski–Bell (2017)]],
 Theorem 1.3, published p. 1306; Definition 1.1 on p. 1303.
 Read status: **claims checked**; proofs not verified.

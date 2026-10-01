@@ -16,6 +16,8 @@ updated: 2026-09-09T20:24:11Z
 
 [[library/abouzaid_2006_jtnb/_index|Source digest]]
 
+***
+
 ## Statement
 
 As printed on pages 312–313 ("4. Conclusion"), in the coordinates of

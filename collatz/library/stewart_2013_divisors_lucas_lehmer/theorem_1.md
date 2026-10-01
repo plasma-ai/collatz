@@ -11,6 +11,8 @@ updated: 2026-09-11T07:50:23Z
 
 # library/stewart_2013_divisors_lucas_lehmer/theorem_1
 
+***
+
 Source: C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
 [held preprint](stewart_2013_divisors_lucas_lehmer.pdf),
 arXiv:1008.1274v1 [math.NT], 6 Aug 2010. The statement is on manuscript

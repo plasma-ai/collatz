@@ -17,6 +17,8 @@ updated: 2026-07-24T00:55:50Z
 
 # L272 — proofs
 
+***
+
 Conventions as on the claim page: T_c(u) = (q u + c) / 2^{v_2(qu+c)}
 on odd u coprime to q; INTO-u chains, rungs, budgets as on
 [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index]] and

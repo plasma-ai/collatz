@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/excursion/L333_consumption_battery/_index|..]]
 
+***
+
 Setting and notation as on the claim page. Every leg below is either
 a short exact-arithmetic derivation or a finite machine check at the
 printed window; the proof's job is to show that each verdict is

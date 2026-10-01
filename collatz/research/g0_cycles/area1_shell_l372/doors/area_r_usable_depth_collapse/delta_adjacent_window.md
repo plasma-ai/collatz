@@ -18,6 +18,8 @@ updated: 2026-07-30T17:33:52Z
 
 # The adjacent-depth analytic window: DE(a)
 
+***
+
 **Standing: tier 0; one independent fresh-context adversarial verification
 cycle survived.** That independent verification returned
 **refutation-failed** for the page's explicitly conditional theorem

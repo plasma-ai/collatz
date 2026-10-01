@@ -14,6 +14,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_proof
 
+***
+
 Throughout, (x_j)_{j<k} are the odd points of a positive T-orbit in
 Syracuse form, pairwise distinct, and P_k = prod_{j<k} (1 + 1/(3 x_j)).
 All conventions are those of

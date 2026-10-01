@@ -10,6 +10,8 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation fixed before probing
 
+***
+
 Original formulation, fixed before the probe ran (verbatim):
 
 > **P2 prepaid_agreement_ledger** — exact script mod 2^16 over all hop

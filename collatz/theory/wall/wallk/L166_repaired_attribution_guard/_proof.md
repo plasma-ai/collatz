@@ -16,6 +16,8 @@ updated: 2026-07-23T22:19:27Z
 
 # Proof of L166 (the repaired attribution guard)
 
+***
+
 Setting as in
 [[theory/wall/wallk/L144_ancestry_rate_recomputation/_index|L144]]: for
 k >= 2 and eps in {+1, -1}, the level-k one-step ancestry engine

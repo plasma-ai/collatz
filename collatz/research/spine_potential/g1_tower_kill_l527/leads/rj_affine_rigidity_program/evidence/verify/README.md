@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/_index|..]]
 
+***
+
 At frozen commit `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`, the candidate
 package verdict is **refutation-failed**. The non-author grading record concurs
 with that frozen-surface verdict. This is a tier-0 candidate record and makes no

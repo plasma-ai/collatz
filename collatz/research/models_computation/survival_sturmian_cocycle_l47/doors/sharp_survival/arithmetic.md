@@ -13,6 +13,8 @@ updated: 2026-09-15T06:53:01Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic
 
+***
+
 Use the shortcut map $T_{3,b}(n)=n/2$ for even $n$ and
 $(3n+b)/2$ for odd $n$, with $b$ any odd integer. The combinatorics use
 $\beta=\log_3 2$. All new derivations here are at the author standing of

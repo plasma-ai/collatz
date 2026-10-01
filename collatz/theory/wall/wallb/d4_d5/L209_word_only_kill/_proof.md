@@ -16,6 +16,8 @@ updated: 2026-07-24T22:43:46Z
 
 # Proof -- L209 (word-only wholesale kill + separation)
 
+***
+
 Conventions per
 [[theory/wall/wallb/d4_d5/L206_completion_criterion/_index|L206]]. K = 5
 throughout. The four kill families and the recession template

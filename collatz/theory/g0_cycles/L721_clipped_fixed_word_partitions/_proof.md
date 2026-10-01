@@ -10,6 +10,8 @@ updated: 2026-09-13T13:21:26Z
 
 # theory/g0_cycles/L721_clipped_fixed_word_partitions/_proof
 
+***
+
 ## Fixed finite domain and certificate predicates
 
 Use the odd-to-odd map y -> (3y+1)/2^v_2(3y+1), with positive odd starts.

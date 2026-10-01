@@ -15,6 +15,8 @@ updated: 2026-07-24T00:42:20Z
 
 # Proof of L244 (first-letter dichotomy)
 
+***
+
 Let v and q be odd integers with q >= 3. Then qv is odd, so qv + 1
 and qv - 1 are consecutive even integers.
 

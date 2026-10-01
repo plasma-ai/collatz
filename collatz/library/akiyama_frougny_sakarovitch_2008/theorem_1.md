@@ -16,6 +16,8 @@ updated: 2026-09-09T20:37:38Z
 
 [[library/akiyama_frougny_sakarovitch_2008/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Section 3.1, pages 61–63). Let p > q ≥ 1 be coprime integers and

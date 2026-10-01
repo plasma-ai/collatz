@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Lemma-shaped formulation actually probed
 
+***
+
 Let (K,A\ge1) be coprime, let
 (N=|2^A-3^K|>1), and choose integers (x,y) with (Kx+Ay=1).
 Because (gcd(6,N)=1), put

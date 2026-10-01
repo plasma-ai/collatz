@@ -14,6 +14,8 @@ updated: 2026-07-31T19:46:03Z
 
 # Refutation-first audit of the universal-prefix candidate
 
+***
+
 This is a same-author audit, not the independent fresh-context audit required
 for a tier change.
 

@@ -10,6 +10,8 @@ updated: 2026-09-11T01:51:40Z
 
 # library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/source_map
 
+***
+
 This map accompanies [the review](_index.md). It identifies the Terras article within the
 held seven-sheet PDF and the source images used for the focused comparison.
 The article is Riho Terras, *A stopping time problem on the positive integers*,

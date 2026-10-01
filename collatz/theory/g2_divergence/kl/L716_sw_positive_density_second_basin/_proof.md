@@ -13,6 +13,8 @@ updated: 2026-09-07T08:04:56Z
 
 # Proof of L716 (positive-density second basin)
 
+***
+
 This is an author-recorded composition of L715, L9(0), L49, L99, and
 L101. It assumes L715 at its recorded standing. No time estimate is
 transported between maps, and no claim is independently verified here.

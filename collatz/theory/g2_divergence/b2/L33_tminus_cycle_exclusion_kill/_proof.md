@@ -15,6 +15,8 @@ updated: 2026-09-18T13:38:46Z
 
 # Proof of L33 (T-minus cycle-exclusion kill)
 
+***
+
 Throughout, "residue" means residue mod a power of 2, V_k is the
 k-itinerary (parity word) as on
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (whose axiom

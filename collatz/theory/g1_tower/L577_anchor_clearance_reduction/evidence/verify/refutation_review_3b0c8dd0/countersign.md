@@ -17,6 +17,8 @@ updated: 2026-09-18T00:36:14Z
 
 # Root countersign of the L577 booking
 
+***
+
 **Provenance.** Lines 1473-1512 of
 `3feb4bdb5:.fractal/<the parent node>/memory/audits.md` (the parent node's
 audit page; the excerpt is the addendum headed "the L577 countersign", ending

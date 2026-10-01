@@ -16,6 +16,8 @@ updated: 2026-07-30T02:45:00Z
 
 # Proof
 
+***
+
 The endpoint law's derivation ((1.3)/(1.4)/(1.5)) is three lines and rides
 in the statement's §1. This page proves the recursion legs. Numbering
 follows the statement's; the body below is the height-recursion engine

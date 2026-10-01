@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L619 independent verification harness
 
+***
+
 These programs are verifier-owned, standard-library-only, and use exact integer
 or rational arithmetic.  They do not import the frozen author's implementation.
 Run the complete battery from the repository root:

@@ -17,6 +17,8 @@ updated: 2026-07-30T09:16:32Z
 
 # Symbolic finite-frame selector for the usable depth collapse
 
+***
+
 **Standing:** candidate proof awaiting adversarial audit; author-recorded,
 tier 0.
 

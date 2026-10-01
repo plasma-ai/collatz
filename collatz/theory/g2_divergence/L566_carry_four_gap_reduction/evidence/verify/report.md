@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Batch fresh-context verification report
 
+***
+
 - **Verify vehicle:** an isolated fresh-context verifier
 
 - **Frozen author branch:** the author branch at freeze, commit `dc7eab8c`

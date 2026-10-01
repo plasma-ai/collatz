@@ -14,6 +14,8 @@ updated: 2026-07-31T16:10:51Z
 
 # Probed formulation
 
+***
+
 Expand each exact closure as a signed multiset of 2^a 3^b monomials:
 on the forward side S + x*3^K - x*2^A = 0, and on the twin side
 S + x*2^A - x*3^K = 0, with x expanded in binary. Enumerate every zero

@@ -11,6 +11,8 @@ updated: 2026-09-11T07:10:24Z
 
 # library/maynard_2016_primes_restricted_digits/lemma_10_1
 
+***
+
 James Maynard, *Primes with restricted digits*, arXiv:1604.01041v2 [math.NT],
 dated 28 October 2019 in the held PDF. The statement is on printed page 33,
 PDF index 32 (zero-based), file page 33. The

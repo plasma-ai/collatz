@@ -16,6 +16,8 @@ updated: 2026-07-23T20:57:32Z
 
 # Proof of L104 (sharpened power-law size floor)
 
+***
+
 Setting and notation as in the
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|claim statement]]:
 C, T, B, V = 2^68, sigma_T, S_V, Pred, P_y, N_B as there, and

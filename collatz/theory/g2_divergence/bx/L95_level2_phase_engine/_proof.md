@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/bx/L95_level2_phase_engine/_index|..]]
 
+***
+
 ## Setting and consumed inputs
 
 S = (X, T, s, pi) is a class-A member

@@ -14,6 +14,8 @@ updated: 2026-09-14T10:31:27Z
 
 # Non-author clean Lean gate for the retained L3 bundle
 
+***
+
 On 2026-09-14 a validator with no L3 proof or Lean-source authorship ran, from
 the repository root:
 

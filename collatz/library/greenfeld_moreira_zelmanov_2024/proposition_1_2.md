@@ -17,6 +17,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/greenfeld_moreira_zelmanov_2024/_index|Source digest]]
 
+***
+
 ## Statement
 
 Definitions (arXiv v2 pages 1–3). Σ is a finite alphabet and a subshift

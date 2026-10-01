@@ -14,6 +14,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/c2/L162_pin_graft_calculus/_proof
 
+***
+
 Throughout, work with the level-k congruence-counting class
 (i)-(vii) of [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]]
 (which fixes the axioms this page composes over) and the value-pinned

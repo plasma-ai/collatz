@@ -18,6 +18,8 @@ updated: 2026-07-23T22:56:02Z
 
 # L237 -- proof
 
+***
+
 **Claim.** See the statement in [_index.md](_index.md): the all-upper
 exclusion of
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]] fires,

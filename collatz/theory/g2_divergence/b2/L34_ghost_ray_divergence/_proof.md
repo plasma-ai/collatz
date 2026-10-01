@@ -18,6 +18,8 @@ updated: 2026-07-23T20:45:33Z
 
 # Proof of L34 (ghost-ray divergence)
 
+***
+
 ## Setting
 
 A (2,3) parity system is a tuple S = (X, T, s, pi) with constants

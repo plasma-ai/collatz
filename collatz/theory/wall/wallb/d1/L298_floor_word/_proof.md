@@ -17,6 +17,8 @@ updated: 2026-07-24T02:00:00Z
 
 # Proof of L298 (the floor word)
 
+***
+
 Notation as in the statement: segment from coast to coast, N steps,
 O odd interior steps, interior offsets 1..N-1, m = N - 1; the ramp
 constraint set is offset-1 even, maximal 1-runs <= 2, entry cone

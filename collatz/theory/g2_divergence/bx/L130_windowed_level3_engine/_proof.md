@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/bx/L130_windowed_level3_engine/_index|..]]
 
+***
+
 Everything below is about counting floors, certified transfer
 systems, and what this engine FORMAT can or cannot certify -- never
 about the truth of convergence statements for any system. All

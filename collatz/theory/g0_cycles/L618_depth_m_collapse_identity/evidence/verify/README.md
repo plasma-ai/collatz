@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L618 independent verifier
 
+***
+
 This harness audits claim L618 at frozen commit
 `cc80536bce517002b68f5ef7319a0ccdbaa940da`. The independent mathematical legs
 import no author code.

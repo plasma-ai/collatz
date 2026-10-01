@@ -17,6 +17,8 @@ updated: 2026-09-19T01:30:00Z
 
 # Review report: L521 (the lock pinch package)
 
+***
+
 ## Subject
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Refutation-charge

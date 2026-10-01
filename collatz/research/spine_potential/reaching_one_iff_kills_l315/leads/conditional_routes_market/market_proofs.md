@@ -14,6 +14,8 @@ updated: 2026-07-30T05:25:41Z
 
 # Proofs and derivations behind the market
 
+***
+
 Every new statement here is Tier 0.  The strongest new mathematical claim is
 labeled **Candidate proof**.  Published theorems are quoted in
 `source_notes.md`; corpus claims are cited at their live tiers and not

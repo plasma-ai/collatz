@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Verification report: keyhole renderings and coordinate intrinsics
 
+***
+
 ## Header block
 
 - **Verifier:** an independent, fresh-context non-author, without author

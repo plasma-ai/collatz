@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent leg (the batch report's Subject 3)
 
+***
+
 Run from the repository root:
 
 ```sh

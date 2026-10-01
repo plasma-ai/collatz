@@ -18,6 +18,8 @@ updated: 2026-07-30T17:33:52Z
 
 # The L328 selector-inference obstruction
 
+***
+
 **Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
 adversarial audit. Consumes L328 at its live tier and the corpus's own
 (H3-W)/(H3-G)/(H1) statements verbatim; mints nothing; promotes nothing.

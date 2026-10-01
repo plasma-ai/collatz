@@ -16,6 +16,8 @@ updated: 2026-09-09T18:11:02Z
 
 [[library/eliahou_verger_gaugry_2025_cras/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 330): every n ∈ N has a unique expression

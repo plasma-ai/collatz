@@ -17,6 +17,8 @@ updated: 2026-08-01T07:38:16Z
 
 # FD3 hostile verdict
 
+***
+
 Scope: tier-0 hostile verification of only the finiteness-upgrade paragraph in
 `ifs_finiteness_reformulation`.  This is a lead record, not a tier promotion.
 

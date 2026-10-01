@@ -13,6 +13,8 @@ updated: 2026-09-15T00:45:17Z
 
 # research/g2_divergence/gf/pinning_package_l180/doors/ap_dichotomy_indicator/backward_union_transfer
 
+***
+
 The direct finite-backward-union transfer fails: the indicator of a
 hypothetical infinite nonrepeating positive $T_1$ forward orbit cannot agree,
 even up to finitely many coefficients, with the positive-support indicator of

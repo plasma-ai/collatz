@@ -18,6 +18,8 @@ updated: 2026-09-09T23:13:06Z
 
 [[library/mazur_2026_natural_density_log_time/_index|Source digest]]
 
+***
+
 ## Statement
 
 Conventions (pages 1 and 3–5 of the version 2 paper). Col(n) = n/2 for even n

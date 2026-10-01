@@ -19,6 +19,8 @@ updated: 2026-09-09T17:54:16Z
 
 [[library/baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Chapter 3, Section 3.7, page 143 of the web edition). Matrices

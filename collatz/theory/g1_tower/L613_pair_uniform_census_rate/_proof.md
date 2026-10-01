@@ -15,6 +15,8 @@ updated: 2026-07-30T08:51:47Z
 
 # Proof
 
+***
+
 Notation is L612's throughout: L379 anchor coordinates, all-anchor index
 `k`, mantissas \(m_k\), \(a_i=d_{i+1}+g_i\), \(A_i=\sum_{j<i}a_j\),
 \(D_i=\sum_{j=i}^{W-1}d_j\), and

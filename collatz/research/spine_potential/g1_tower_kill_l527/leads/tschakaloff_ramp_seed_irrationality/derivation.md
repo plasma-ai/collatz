@@ -16,6 +16,8 @@ updated: 2026-07-30T10:37:49Z
 
 # Candidate AP-ramp irrationality proof
 
+***
+
 ## Precise statement
 
 For positive integers \(a,b,g\), let

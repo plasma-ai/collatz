@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/bx/L103_level3_phase_engine/_index|..]]
 
+***
+
 ## Setting and consumed inputs
 
 Exactly the setting of

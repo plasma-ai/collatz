@@ -17,6 +17,8 @@ updated: 2026-08-01T06:05:00Z
 
 # Candidate proof: exact universal ladder below cap pressure
 
+***
+
 Lead evidence: a candidate elementary proof, reviewed whole under the
 corpus's refutation charge with refutation failed. Not a ledger claim of
 record (no L-id), so it carries no claim tier; consumption from outside the

@@ -12,6 +12,8 @@ updated: 2026-09-15T07:45:00Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds
 
+***
+
 Put $\beta=\log_3 2$, $q=(1-\beta)/\beta$, and $r=2^{H(\beta)}$.
 Use the boundary-seeded counts and the integer excess
 $E_k=a_k-\lceil\beta k\rceil$ from the

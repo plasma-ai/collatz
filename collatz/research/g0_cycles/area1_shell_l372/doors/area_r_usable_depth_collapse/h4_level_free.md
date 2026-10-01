@@ -17,6 +17,8 @@ updated: 2026-07-30T17:33:52Z
 
 # The finite tie datum is level-free; (H4) can be deleted
 
+***
+
 **Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
 adversarial audit. Consumes L618's continuant recurrence and the (S1)/(S2)
 package at their live tier-0 candidate standing; mints nothing.

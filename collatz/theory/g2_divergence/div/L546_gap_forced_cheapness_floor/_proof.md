@@ -12,6 +12,8 @@ updated: 2026-07-26T12:23:40Z
 
 # theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_proof
 
+***
+
 Use the map and down-window convention in
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]].  The proof uses
 only the raw endpoint conditions and \(v_i\ge1\), except in section 5, which

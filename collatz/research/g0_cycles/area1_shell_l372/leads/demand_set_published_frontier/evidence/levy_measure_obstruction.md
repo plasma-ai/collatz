@@ -15,6 +15,8 @@ updated: 2026-07-30T23:06:40Z
 
 # Why an effective irrationality measure cannot supply the HR lower-growth horn
 
+***
+
 This is a probe note, not a corpus claim.  It isolates the quantifier mismatch
 between L328 and the requested Lévy-type statement.
 

@@ -10,6 +10,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/adamczewski_bell_smertnig_2023_height_gap/theorems_1_1_1_2
 
+***
+
 Source: [[library/adamczewski_bell_smertnig_2023_height_gap/_index|Adamczewski–Bell–Smertnig (2023)]],
 pp. 2526–2528, especially Theorems 1.1–1.2 and Section 1.1.2.
 Read status: **claims checked**; proofs not verified.

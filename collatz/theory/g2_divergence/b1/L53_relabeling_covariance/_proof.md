@@ -16,6 +16,8 @@ updated: 2026-07-23T21:22:33Z
 
 # Proof of L53 (relabeling covariance of counting floors)
 
+***
+
 Setting as in the
 [[theory/g2_divergence/b1/L53_relabeling_covariance/_index|claim statement]]:
 phi: Z_{>=1} -> Z_{>=1} strictly increasing with

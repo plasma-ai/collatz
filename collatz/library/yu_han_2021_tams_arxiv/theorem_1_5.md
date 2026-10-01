@@ -17,6 +17,8 @@ updated: 2026-09-09T20:40:36Z
 
 [[library/yu_han_2021_tams_arxiv/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting. For p ≥ 2, A_p denotes a closed ×p mod 1 invariant subset of

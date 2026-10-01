@@ -16,6 +16,8 @@ updated: 2026-07-24T01:37:38Z
 
 # Proof of L169 (index-fixed record identity)
 
+***
+
 Throughout: p is an odd prime, the driver (q, d) has q = p and
 d in {+1, -1}, and the odd-step map on odd positive integers is
 n_{k+1} = (q n_k + d)/2^{a_k} with a_k = v_2(q n_k + d) >= 1,

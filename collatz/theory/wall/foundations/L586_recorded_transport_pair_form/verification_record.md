@@ -13,6 +13,8 @@ updated: 2026-07-29T23:28:42Z
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/verification_record
 
+***
+
 An isolated fresh-context verifier audited the six frozen D1--D3 claims at
 commit `000f274e3b86af8167b2a0700c6a80094d9da96b`.  The claim-level
 disposition and the verifier-authored executable leg are adopted locally in

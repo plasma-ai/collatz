@@ -12,6 +12,8 @@ updated: 2026-07-30T13:37:07Z
 
 # Endpoint-bank window ceiling: boundary falsifier sweep
 
+***
+
 The sweep pack's artifacts; tier-0 lead material. Its results are recorded on
 [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route page]].

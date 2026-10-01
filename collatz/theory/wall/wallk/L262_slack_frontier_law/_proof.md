@@ -18,6 +18,8 @@ updated: 2026-07-23T23:09:18Z
 
 # Proof of L262 (the slack-frontier law)
 
+***
+
 The claim is a finite, exactly-fenced assertion (q = 3, depth
 pairs r <= 7, E <= 30, both signs); its proof is a structural
 decomposition that reduces everything to a finite exact

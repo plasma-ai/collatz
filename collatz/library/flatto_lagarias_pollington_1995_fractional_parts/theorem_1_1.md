@@ -16,6 +16,8 @@ updated: 2026-09-09T15:13:08Z
 
 [[library/flatto_lagarias_pollington_1995_fractional_parts/_index|Source digest]]
 
+***
+
 ## Statement
 
 Suppose that p > q ≥ 2 are relatively prime integers, and that the

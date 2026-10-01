@@ -17,6 +17,8 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/verification_record
 
+***
+
 An isolated fresh-context non-author verifier (the independent
 verifier for the corridor packages) audited this lead frozen at
 commit `009a3af42b189bd38eb6cf0a99a102c5c69b9313` in two packages and

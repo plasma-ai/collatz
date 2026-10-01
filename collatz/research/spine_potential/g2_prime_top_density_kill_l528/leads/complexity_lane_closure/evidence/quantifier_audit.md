@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # P5 F1 quantifier audit
 
+***
+
 This is an audit of a tier-0 lead, not a tier promotion.
 
 Recorded wall interval from frozen `PRECOMMIT.md` through verdict write:

@@ -13,6 +13,8 @@ updated: 2026-07-29T20:30:01Z
 
 # Fixed-threshold interpretation audit and adaptive repair
 
+***
+
 This is a tier-0 audit of consequences claimed for the exact sampled-hop
 display.  It does not alter the display, which survived the bounded probe.
 

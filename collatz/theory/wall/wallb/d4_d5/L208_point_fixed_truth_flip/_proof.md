@@ -17,6 +17,8 @@ updated: 2026-07-24T03:02:31Z
 
 # Proof of L208 (the point-fixed truth-flip at p_3 = -1/3)
 
+***
+
 Conventions of
 [[theory/wall/wallb/d4_d5/L206_completion_criterion/_index|L206]]; shortcut
 map T_{q,c}(x) = (qx + c)/2^{e_{q,c}(x)} with

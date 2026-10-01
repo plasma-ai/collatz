@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L109_all_degrees_annotation_kill/_index|..]]
 
+***
+
 Conventions as on the claim index: rigs T_{m,b}, words p as parity
 prefixes (LSB-first), j = |p|, a_p, val(p), d_p = 2^j - m^{a_p},
 class representative s_p, threshold N_p. W(q, j) denotes the

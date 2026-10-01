@@ -15,6 +15,8 @@ updated: 2026-07-31T16:58:06Z
 
 # Carry-spectrum T1--T3 exact probe
 
+***
+
 Battery: all 78 cells with 3 <= K < A <= 15; exact integers; window 8 on each side.
 
 ## Mandatory twin control

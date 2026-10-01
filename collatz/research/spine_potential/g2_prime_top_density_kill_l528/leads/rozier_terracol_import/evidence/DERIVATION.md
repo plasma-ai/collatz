@@ -10,6 +10,8 @@ updated: 2026-07-29T22:21:23Z
 
 # Exact derivation and translation
 
+***
+
 Source: the staged PDF, converted to `source.txt`.  Definition 1.1 is at
 `source.txt:70`; Theorem 4.2 and its proof are at `source.txt:525`.
 

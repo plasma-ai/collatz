@@ -11,6 +11,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_proof
 
+***
+
 This class cannot work, because: the only two ways a horizon MARF
 can pay for per-window decrease are the Archimedean atom and the
 bounded 2-adic/congruence reads; the horizon's own family arithmetic

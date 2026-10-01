@@ -11,6 +11,8 @@ updated: 2026-09-11T04:25:44Z
 
 # library/barina_2020_convergence_verification/historical_verification_scope
 
+***
+
 **Source.** David Barina, *Convergence verification of the Collatz problem*,
 the eight-page manuscript/postprint held with
 [[library/barina_2020_convergence_verification/_index|the source identity and version record]].

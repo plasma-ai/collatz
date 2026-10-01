@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent verification report: area-2 shell assessment
 
+***
+
 This is a pre-adjudication verifier report. It makes no tier change.
 Historical subject paths below identify files at the pinned revision; rerun
 commands use the verifier harnesses at their current repository locations.

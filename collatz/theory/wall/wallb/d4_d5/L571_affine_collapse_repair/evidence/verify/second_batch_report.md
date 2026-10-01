@@ -12,6 +12,8 @@ updated: 2026-09-09T06:16:54Z
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report
 
+***
+
 Retained subject 5 of the six-claim frozen-batch verification report. The
 original subject sections are reproduced below with the substitutions listed
 under Source, including the original restatements, checklist, weakest steps,

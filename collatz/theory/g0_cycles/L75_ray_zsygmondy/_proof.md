@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g0_cycles/L75_ray_zsygmondy/_index|..]]
 
+***
+
 Notation as on the claim page: g := gcd(n, k), (n_hat, k_hat) :=
 (n/g, k/g), W_B the abstract cycle window at floor B (ratio form), [Z]
 the cited classical theorem with its exception list and citation

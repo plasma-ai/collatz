@@ -16,6 +16,8 @@ updated: 2026-09-09T15:13:08Z
 
 [[library/lopez_stoll_2009_sturmian_conjugacy/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let α = [0; a_1, a_2, ...] be the simple continued fraction expansion of

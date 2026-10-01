@@ -17,6 +17,8 @@ updated: 2026-09-09T20:24:11Z
 
 [[library/corvaja_zannier_2005_ens/_index|Source digest]]
 
+***
+
 ## Statement
 
 As printed on pages 79–80, in the notation of page 77 (K a number field;

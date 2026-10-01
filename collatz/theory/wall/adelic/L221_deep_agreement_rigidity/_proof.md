@@ -19,6 +19,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/adelic/L221_deep_agreement_rigidity/_index|..]]
 
+***
+
 Throughout, V is a word of length A with k ones, D = D_d(V, n) =
 Delta(V) n - d C(V), and ell = ell(W(n), V^infinity). The halo law
 ([[theory/wall/adelic/L219_halo_law/_index|L219]]) gives v2(D) = ell for

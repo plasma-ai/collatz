@@ -18,6 +18,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Terminating-tape quantifier audit — reviewer-filed record (not graded)
 
+***
+
 **Standing: reviewer verdict filed; not graded; no tier asserted.** An
 isolated fresh-context reviewer filed this verdict at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran

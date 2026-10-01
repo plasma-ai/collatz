@@ -16,6 +16,8 @@ updated: 2026-07-26T09:23:52Z
 
 # Signed Schreier geometry: the orbit/component correspondence
 
+***
+
 Notation: T(n) = n/2 for even n, (3n + 1)/2 for odd n, on all of Z.
 The undirected T-graph joins n to T(n). G_T = <a, b, c> with
 a = tau_{0(2),1(2)}, b = tau_{1(2),2(4)}, c = tau_{1(4),2(6)}, where

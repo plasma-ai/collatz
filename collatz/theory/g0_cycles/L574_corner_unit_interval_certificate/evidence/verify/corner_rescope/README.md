@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L574 independent verification harness
 
+***
+
 Run every command from the repository root.  Every claim byte is extracted
 from commit `42d65f4366d45736499f7c469a453643ab532b87` with `git archive`;
 no author working-tree byte is read.  `PYTHONDONTWRITEBYTECODE=1` keeps the

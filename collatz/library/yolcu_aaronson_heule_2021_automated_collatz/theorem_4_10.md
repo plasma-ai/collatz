@@ -16,6 +16,8 @@ updated: 2026-09-09T17:59:59Z
 
 [[library/yolcu_aaronson_heule_2021_automated_collatz/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (arXiv §4.5, pages 32–34; CADE §4.5, CADE copy page 13). The

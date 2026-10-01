@@ -8,6 +8,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Fresh-context capacity verification report
 
+***
+
 ## Header block
 
 **Outcome label: Partial result.** This is a candidate-verdict report, not a

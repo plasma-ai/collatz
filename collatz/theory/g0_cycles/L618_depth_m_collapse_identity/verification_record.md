@@ -17,6 +17,8 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/verification_record
 
+***
+
 An isolated fresh-context non-author pass (batch verification, subject 5;
 the independent reviewer, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`, judged against the D/E

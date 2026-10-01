@@ -14,6 +14,8 @@ updated: 2026-09-22T04:43:35Z
 
 # research/leads
 
+***
+
 This page indexes every `leads/` shelf under the research collections. The
 corpus keeps its problem-specific leads on those collections: a collection, and
 some of its doors, holds a `leads/` folder with one directory per idea (a

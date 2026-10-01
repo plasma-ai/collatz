@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L393(a)+(b) kernel-content statement correspondence
 
+***
+
 ## Scope and standing
 
 This is a **candidate correspondence awaiting adversarial audit**.  It maps

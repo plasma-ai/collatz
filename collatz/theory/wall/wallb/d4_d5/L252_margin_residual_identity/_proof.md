@@ -16,6 +16,8 @@ updated: 2026-07-24T03:39:43Z
 
 # Proof of L252
 
+***
+
 Conventions as on L250: fixed odd prime power q and sign
 c in {+1, -1}; an INTO-a chain is a realized orbit
 V = (v_0, ..., v_r = a) of the map v -> (q v + c)/2^{e}, e = nu_2(q

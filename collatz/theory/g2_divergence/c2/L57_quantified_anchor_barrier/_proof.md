@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/_index|..]]
 
+***
+
 Throughout, T_eps, tree_eps(b), the level-k axioms (i)-(vii),
 certificates, and the soundness theorem are those of
 [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]] (the certificate

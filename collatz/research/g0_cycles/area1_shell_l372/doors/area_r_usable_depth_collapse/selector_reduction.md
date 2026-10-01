@@ -17,6 +17,8 @@ updated: 2026-07-30T09:16:32Z
 
 # Bar item 4 reduced to one size lemma
 
+***
+
 **Standing: author-recorded, tier 0, audit open.** This is a **reduction note**,
 not a claim page: it mints nothing, proves no bar item, and must not be read as
 discharging bar item 4. Its content is that bar item 4's remaining obligation is

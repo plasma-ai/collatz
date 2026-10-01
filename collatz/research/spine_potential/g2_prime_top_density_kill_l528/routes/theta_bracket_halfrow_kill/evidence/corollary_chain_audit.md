@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Whole-chain audit of Corollary B
 
+***
+
 This is a refutation-first audit of a tier-0 candidate proof, not a result of
 record.  It composes the already-audited Theorem A′ with the inherited
 theta-bracket, parity-conversion, height-envelope, firing, and seed-cylinder

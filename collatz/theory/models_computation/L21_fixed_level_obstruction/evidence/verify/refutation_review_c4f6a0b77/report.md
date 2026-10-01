@@ -17,6 +17,8 @@ updated: 2026-09-18T13:45:00Z
 
 # L21 whole-claim refutation-charge review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1.

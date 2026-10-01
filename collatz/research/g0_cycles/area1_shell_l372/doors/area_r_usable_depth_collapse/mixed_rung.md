@@ -18,6 +18,8 @@ updated: 2026-07-30T13:12:38Z
 
 # Theorem M21-X: the mixed 2+1 rung (bar item 6)
 
+***
+
 **Standing: candidate proof, author-recorded (tier 0); the non-author
 audit (bar item 7) is the open act before any tier motion.**
 

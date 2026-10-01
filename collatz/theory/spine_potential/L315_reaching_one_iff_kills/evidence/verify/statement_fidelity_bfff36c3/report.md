@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # Whole-statement fidelity audit: `Collatz.L315.claim` against claim L315
 
+***
+
 Verdict: **refutation-failed** (verdict word written in full; see the Verdict
 section). The Lean statement renders the whole card statement faithfully.
 

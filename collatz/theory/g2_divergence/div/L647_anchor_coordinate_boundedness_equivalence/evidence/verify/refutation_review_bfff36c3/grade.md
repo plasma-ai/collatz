@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # L647 grade: refutation-charge whole-claim review
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this grading
   assignment; delegated nothing; sent and received no messages during the

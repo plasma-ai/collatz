@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Sealed six-claim cycle, subject (a) — verdict record and adopted legs
 
+***
+
 Source: an isolated fresh-context verifier's sealed six-claim report,
 frozen pin `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` (the durable reference;
 an ancestor of the corpus history). L583's whole page was that assignment's subject

@@ -17,6 +17,8 @@ updated: 2026-09-18T11:30:00Z
 
 # Grade of the L12 whole-claim refutation-charge review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; given only this grading
 assignment. Read for the grade: `wiki/verification.md` (Independence and

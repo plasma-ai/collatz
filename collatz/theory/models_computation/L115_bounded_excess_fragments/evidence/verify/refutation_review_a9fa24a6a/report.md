@@ -17,6 +17,8 @@ updated: 2026-09-18T02:00:00Z
 
 # L115 (bounded-excess fragments) — refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Not the author, not a

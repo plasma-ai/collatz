@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # Grade: L260 whole-statement fidelity audit
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; received only this
 grading assignment, the law pages, the report, and read access to the

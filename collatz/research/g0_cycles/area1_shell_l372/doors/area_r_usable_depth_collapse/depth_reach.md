@@ -18,6 +18,8 @@ updated: 2026-07-30T09:16:32Z
 
 # The selector's depth-admissibility and reach law
 
+***
+
 **Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
 adversarial audit. This note is not a re-statement of
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/selector_theorem|selector_theorem]]:

@@ -16,6 +16,8 @@ updated: 2026-09-09T15:29:19Z
 
 [[library/zudilin_2005_tschakaloff_irrationality/_index|Source digest]]
 
+***
+
 ## Statement
 
 T_q(z) = Σ_{n≥0} z^n q^{−n(n−1)/2}, display (1) on page 1, convergent in

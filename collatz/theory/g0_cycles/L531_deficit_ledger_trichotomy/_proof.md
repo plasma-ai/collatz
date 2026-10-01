@@ -17,6 +17,8 @@ updated: 2026-07-24T11:38:46Z
 
 # L531: proofs and derivations
 
+***
+
 The complete derivations behind L531: the block form of the carry
 sum, LEMMA T and the survivor trichotomy, the realized branch
 certificates at p = 7, p = 13, and the corner prime 17218217, the

@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b1/L105_odd_step_size_law/_proof
 
+***
+
 Notation as in the statement: C is the charter map, alpha = log2 3
 (irrational; used only as an exponent of 2 -- every displayed
 inequality involving alpha is equivalent to an integer comparison via

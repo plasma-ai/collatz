@@ -12,6 +12,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/abram_lagarias_2014_3adic_cantor_intersections/_index|Source card]]
 
+***
+
 ## Theorem 1.6
 
 Put \(\Sigma=\{\sum_{j\ge0}d_j3^j:d_j\in\{0,1\}\}\).

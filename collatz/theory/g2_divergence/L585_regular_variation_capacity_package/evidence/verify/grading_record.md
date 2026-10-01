@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Commissioning-manager grading record
 
+***
+
 **Ladder label:** computational evidence for report-contract compliance
 (tier 0).  This is a grade of the report, not a mathematical re-verification
 and not a tier move.

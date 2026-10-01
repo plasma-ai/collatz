@@ -12,6 +12,8 @@ updated: 2026-07-31T11:31:03Z
 
 # Stage-(b) finite local rule schema (lead draft)
 
+***
+
 ## 1. Arithmetic configuration
 
 A round-boundary configuration has the form

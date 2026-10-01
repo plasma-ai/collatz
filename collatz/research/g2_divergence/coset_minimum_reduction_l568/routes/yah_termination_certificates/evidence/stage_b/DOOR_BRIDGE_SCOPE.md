@@ -14,6 +14,8 @@ updated: 2026-07-31T11:31:03Z
 
 # One-way termination-to-corner bridge
 
+***
+
 **Status: candidate proof, tier-0 lead evidence.** This note isolates the soundness direction needed from a future termination certificate. It does not assert termination, L568, or L528.
 
 ## Setup

@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g1_tower/L381_u2_collar/_index|..]]
 
+***
+
 Everything below is elementary: classical continued fraction facts
 (the best-approximation law and ||q_k alpha|| < 1/q_{k+1}), exact
 integer ledgers, and the certified CF data of L3 consumed from

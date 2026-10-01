@@ -16,6 +16,8 @@ updated: 2026-09-09T15:23:06Z
 
 [[library/gouillon_2006_two_logarithms/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Section 2, pages 126–127): α_1 and α_2 are non-zero complex

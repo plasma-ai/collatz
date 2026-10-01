@@ -18,6 +18,8 @@ updated: 2026-07-23T20:58:19Z
 
 # Proof of L49 (two-track witness)
 
+***
+
 Throughout, A is the class of (2,3) parity systems S = (X, T, s, pi)
 with axioms Ax1 (counting: |count(N) - N| <= C0 N^(1/2)), Ax2 (branch
 geometry: |s(Tx) - s(x)/2| <= C1 when pi(x) = 0,

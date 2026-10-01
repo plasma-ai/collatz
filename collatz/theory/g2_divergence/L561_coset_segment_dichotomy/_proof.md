@@ -15,6 +15,8 @@ updated: 2026-07-27T00:00:00Z
 
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]]
 
+***
+
 Fix \(n\ge2\), write \(m=3^n\), and put
 \[
  U_n=(\mathbb Z/m\mathbb Z)^\times,\qquad

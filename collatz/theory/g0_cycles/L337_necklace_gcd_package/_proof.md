@@ -16,6 +16,8 @@ updated: 2026-07-24T11:50:04Z
 
 # L337: proofs
 
+***
+
 Notation as on [[theory/g0_cycles/L375_c1_kernel/_index|L375]]: words are
 finite sequences of positive integers (the 2-adic step exponents of
 the exact dynamics x -> (3x+1)/2^e), E(w) the letter sum, |w| the

@@ -13,6 +13,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Deepening: can rotations be upgraded to a dihedral quantum?
 
+***
+
 The cheapest possible enlargement of the admissible symmetry group is word
 reversal: if reversal preserved the closure fiber, rotations and reflections
 would give a dihedral action and might double the (A)-quantum.  Because the

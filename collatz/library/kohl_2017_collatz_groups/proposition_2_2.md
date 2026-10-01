@@ -17,6 +17,8 @@ updated: 2026-09-09T18:08:05Z
 
 [[library/kohl_2017_collatz_groups/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 1). r(m) is the residue class r + mZ, 0 ≤ r < m; the class

@@ -17,6 +17,8 @@ updated: 2026-07-24T07:19:11Z
 
 # L238 — proof
 
+***
+
 Canonical proof of the certified wedge census pin. The frame is
 consumed as printed (section 1); the mathematics this claim adds is
 the certified-complete enumeration (section 2) and its

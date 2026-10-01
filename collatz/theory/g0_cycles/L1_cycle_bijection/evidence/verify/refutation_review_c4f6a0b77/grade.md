@@ -17,6 +17,8 @@ updated: 2026-09-18T13:45:00Z
 
 # Grade of the L1 (cycle bijection) refutation-charge review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1. Role:
 grader under the Collatz corpus verification contract, distinct from the author
 and from the reviewer; spawned separately with only this assignment.

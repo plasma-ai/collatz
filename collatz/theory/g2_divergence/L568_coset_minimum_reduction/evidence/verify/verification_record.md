@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/verification_record
 
+***
+
 An isolated fresh-context non-author pass (a reviewer dedicated to
 this row) audited the **re-scoped** L568 statement at
 pin `363fde285d4b853069cfe1c820ea5d7b50278498` and returned

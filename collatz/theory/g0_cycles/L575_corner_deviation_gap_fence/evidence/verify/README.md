@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L575 independent verification harness
 
+***
+
 This harness audits the repaired L575 statement frozen at commit
 `cc80536bce517002b68f5ef7319a0ccdbaa940da`.
 

@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b2/L434_tao_consumption_map/_proof
 
+***
+
 Throughout, S = (X, T, s, pi, theta) is a member of A+ with constants
 (C0, C1, C2, C4) and unit offset beta, per
 [[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] (whose derived

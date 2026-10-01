@@ -12,6 +12,8 @@ updated: 2026-09-15T09:55:00Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/residual_life
 
+***
+
 Use the irrational slope $\beta\in(1/2,1)$ and the counts of the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]].
 Here the letters are independent fair bits. Put

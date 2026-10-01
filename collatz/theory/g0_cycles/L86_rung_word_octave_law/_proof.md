@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g0_cycles/L86_rung_word_octave_law/_index|..]]
 
+***
+
 Conventions are those of the statement: theta = log2 3; (n, k) a
 ladder rung with k >= 2 (odd j, k = q_j + t q_{j+1},
 0 <= t <= a_{j+2} - 1, n = n_min(k) = p_j + t p_{j+1}, in the

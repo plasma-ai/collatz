@@ -17,6 +17,8 @@ updated: 2026-07-23T21:40:00Z
 
 # Proof of L102 (KL-profile transport and the exponent-complete wall)
 
+***
+
 Kind guard: every statement below is about COUNTING FLOORS and about
 PROOFS consuming them, never about the truth of any convergence
 statement for the genuine map.

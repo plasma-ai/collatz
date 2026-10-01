@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Bridge-package verifier harness
 
+***
+
 Run from the repository root (stdlib only, exact `int`/`Fraction`
 arithmetic; about five seconds):
 

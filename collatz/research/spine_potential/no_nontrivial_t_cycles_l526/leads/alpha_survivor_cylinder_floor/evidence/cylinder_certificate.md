@@ -17,6 +17,8 @@ updated: 2026-08-01T01:47:30Z
 
 # Exact surviving-cylinder floor for the L620 perpetuity
 
+***
+
 This is a tier-0 experiment derivation, not a filed claim.
 
 Under L620(C), take the cylinder

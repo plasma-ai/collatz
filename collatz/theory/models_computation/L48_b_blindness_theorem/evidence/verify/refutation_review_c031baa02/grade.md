@@ -17,6 +17,8 @@ updated: 2026-09-18T05:20:00Z
 
 # Grade of the L48 refutation-charge whole-claim review
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this grading
   assignment; delegated nothing, received nothing, no web access.

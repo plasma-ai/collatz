@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b2/L435_tao_axiom_compliance/_proof
 
+***
+
 Axioms and derived structure (labels (C), (R), (S), L1, L1b, L1c)
 per [[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]]. Level-M
 systems T_b -- modulus 2^j, odd offsets b(r) over the odd residues r

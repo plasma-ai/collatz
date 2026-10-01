@@ -16,6 +16,8 @@ updated: 2026-07-23T23:12:15Z
 
 # Proof of L269 (realized-zeta atomicity with determinant packaging)
 
+***
+
 Throughout, conventions are those of
 [[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]], whose
 chi-completeness theorem is the input this proof consumes: fix an odd

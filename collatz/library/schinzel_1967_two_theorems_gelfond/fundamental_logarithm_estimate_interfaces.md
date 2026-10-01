@@ -11,6 +11,8 @@ updated: 2026-09-14T21:28:37Z
 
 # library/schinzel_1967_two_theorems_gelfond/fundamental_logarithm_estimate_interfaces
 
+***
+
 A. Schinzel, *On two theorems of Gelfond and some of their applications*,
 Acta Arithmetica 13(2) (1967), 177–236, §2, **Theorems 1 and 2**, printed
 p. 180. Both statements occupy the left half of

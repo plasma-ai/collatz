@@ -17,6 +17,8 @@ updated: 2026-09-09T17:59:59Z
 
 [[library/yolcu_aaronson_heule_2021_automated_collatz/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting. Zantema's system Z (arXiv Example 3.1, page 13; CADE Example 2,

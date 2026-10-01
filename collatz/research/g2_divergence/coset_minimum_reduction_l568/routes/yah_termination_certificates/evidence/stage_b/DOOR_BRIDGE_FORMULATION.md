@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # Pre-registered semantic-bridge deepening
 
+***
+
 **Lead language only.** Before the exact arithmetic check, test the following one-way implication, which is the only direction a termination certificate needs:
 
 > If the 223-rule exact-string system terminates on all finite strings, then there is no infinite plus-lane, all-odd, low-lift corner word whose every sufficiently late endpoint is supercritical and whose depth letters lie in `{1,2}`.

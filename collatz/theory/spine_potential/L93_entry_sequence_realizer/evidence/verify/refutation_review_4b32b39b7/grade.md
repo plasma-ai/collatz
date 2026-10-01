@@ -17,6 +17,8 @@ updated: 2026-09-18T21:00:00Z
 
 # Grade of the L93 whole-claim refutation review
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this assignment.
 - **Report graded:** `report.md` in this record folder (reviewer:

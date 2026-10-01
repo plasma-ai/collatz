@@ -16,6 +16,8 @@ updated: 2026-09-09T17:52:13Z
 
 [[library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Definition 1, pages 2–3; Definitions 4 and 5, page 4, of the

@@ -15,6 +15,8 @@ updated: 2026-07-23T23:15:58Z
 
 # Proof of L253 (margin-Collatz lemma + three-way comparison)
 
+***
+
 Throughout, conventions as in the statement: M_{q,c} is the
 full-extraction odd map v -> (q v + c)/2^{v_2(q v + c)}, chains are
 realized backward INTO-1 chains v_0 -> ... -> v_r = 1 with

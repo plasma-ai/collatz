@@ -17,6 +17,8 @@ updated: 2026-09-18T21:15:24Z
 
 # Review report: L34 (ghost-ray divergence), refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Role: independent

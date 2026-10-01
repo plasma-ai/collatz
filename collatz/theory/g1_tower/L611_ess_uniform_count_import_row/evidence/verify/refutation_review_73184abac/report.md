@@ -16,6 +16,8 @@ updated: 2026-09-18T04:20:00Z
 
 # L611 post-repair refutation-charge review report at 73184abac
 
+***
+
 **Provenance.** Copied from
 `c5073f17c:.fractal/<the reviewer's node>/REPORT.md` (1052 lines; deleted
 from the tree at c38df5acb with the other runtime records). What the file

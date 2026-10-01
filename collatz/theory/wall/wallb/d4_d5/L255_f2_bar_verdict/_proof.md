@@ -16,6 +16,8 @@ updated: 2026-07-24T03:46:36Z
 
 # Proof of L255
 
+***
+
 Conventions: M_{q,c} on odd nonzero integers, ORBIT letters,
 s = c*a (L250); the exact residual identity M0 is L252's. The
 five-leg admission bar and the leg-(iii) T1/T2/T3 protocol are

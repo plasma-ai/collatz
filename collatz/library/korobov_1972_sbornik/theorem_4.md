@@ -18,6 +18,8 @@ updated: 2026-09-09T20:39:32Z
 
 [[library/korobov_1972_sbornik/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Russian 656 and 666 / English 661 and 671). For

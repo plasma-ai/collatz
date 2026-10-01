@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L599 independent attack harness
 
+***
+
 Exact bounded rerun from the repository root:
 
 ```sh

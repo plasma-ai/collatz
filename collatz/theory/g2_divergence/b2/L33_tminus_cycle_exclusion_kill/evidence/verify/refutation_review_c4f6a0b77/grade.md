@@ -17,6 +17,8 @@ updated: 2026-09-18T13:38:46Z
 
 # Grade: L33 (T-minus cycle-exclusion kill), refutation-charge whole-claim review
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1;
   distinct from the author and from the reviewer, given only this assignment.
 - **Report graded:** `report.md` in this folder (in the reviewer's scratch

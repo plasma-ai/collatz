@@ -13,6 +13,8 @@ updated: 2026-09-12T03:11:47Z
 
 # Focused review of L620 part (B): the displacement identity and the conditional crossing certificate
 
+***
+
 Disposition of (B): **refutation-failed for (B) under the stated assumptions.**
 No tier is asserted for L620 by this report. Parts (A), (C), (D) and the Haar
 law were not examined.

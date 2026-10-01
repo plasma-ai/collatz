@@ -18,6 +18,8 @@ updated: 2026-07-31T17:30:00Z
 
 # The five-state halving realizer, candidate proofs
 
+***
+
 Everything on this page is tier 0 (author-recorded); the ladder label
 for every theorem below is **candidate proof awaiting adversarial
 audit**. The executable checks cited beside the statements are finite

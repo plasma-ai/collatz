@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Formulation fixed before execution
 
+***
+
 Original lead: **Theorem A′ + Corollary B — arc-sharing and the near/far split give `p_depth(q) <= X0+(q+1)+q(q+1)/2+(J0+1)`, hence the theta-bracket kill for every `theta<1/2`.**
 
 Sharpening actually probed (verbatim):

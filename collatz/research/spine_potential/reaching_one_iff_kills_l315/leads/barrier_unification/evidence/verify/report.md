@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Second-cycle verification report
 
+***
+
 ## Header block
 
 - **Verify vehicle:** the independent fresh-context verifier, isolated for a

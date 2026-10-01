@@ -17,6 +17,8 @@ updated: 2026-09-18T04:00:00Z
 
 # L376 refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:

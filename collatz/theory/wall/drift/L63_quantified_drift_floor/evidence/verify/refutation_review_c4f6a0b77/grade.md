@@ -17,6 +17,8 @@ updated: 2026-09-18T13:45:00Z
 
 # Grade: L63 (quantified drift floor), refutation-charge whole-claim review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct
 from the author and from the reviewer; received only the grading assignment;
 delegated nothing; received no messages during grading. As the non-blind

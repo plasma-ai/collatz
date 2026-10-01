@@ -16,6 +16,8 @@ updated: 2026-07-24T03:00:00Z
 
 # Proof of L205 (Terras certificate family)
 
+***
+
 Throughout, T = T_{q,c} is the shortcut map, the committed instance is
 (3, +1), and for a length-K parity word w the window affine identity
 is T^K(x) 2^K = q^o x + c_w on w's residue class mod 2^K, where o =

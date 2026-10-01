@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation fixed before probing
 
+***
+
 Original survey probe:
 
 > At cells `(8,13)`, `(41,65)`, and twin `(7,11)`, enumerate

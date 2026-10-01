@@ -18,6 +18,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/champagnat_villemonais_2016/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting and Assumption (A) with (A1), (A2) are as on

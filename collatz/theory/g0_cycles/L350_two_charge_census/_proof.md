@@ -15,6 +15,8 @@ updated: 2026-07-24T12:50:00Z
 
 # L350: proof
 
+***
+
 ## 0. Setup
 
 **Words and carry sums.** A word of the cell (K, A) is a sequence

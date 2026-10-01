@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Verification report: keyhole ladder rigidity
 
+***
+
 Outcome: two assignment components are **refuted-as-stated** and six are
 **refutation-failed**.  C4's coordinate theorem survives, but its closing
 claim that translation ambiguity is fatal because “Collatz-truth is not

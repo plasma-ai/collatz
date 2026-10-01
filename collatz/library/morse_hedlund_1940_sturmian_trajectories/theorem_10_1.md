@@ -18,6 +18,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/morse_hedlund_1940_sturmian_trajectories/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§ 7, pages 22–24). A trajectory Ω is a two-sided sequence of

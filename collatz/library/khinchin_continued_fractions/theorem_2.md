@@ -15,6 +15,8 @@ updated: 2026-09-09T20:42:29Z
 
 [[library/khinchin_continued_fractions/_index|Source digest]]
 
+***
+
 ## Statement
 
 In Khinchin's notation a continued fraction [a_0; a_1, a_2, ...] has

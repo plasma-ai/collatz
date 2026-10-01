@@ -13,6 +13,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Tier-0 probe verdict
 
+***
+
 The crude scalar q-Lucas extrapolation is falsified.  Across 100 exact block
 tests (25 per modulus), the no-3 control and the correctly channelized
 deformed concatenation law had zero failures, while the scalar transport to

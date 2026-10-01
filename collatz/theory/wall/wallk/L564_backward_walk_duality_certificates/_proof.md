@@ -17,6 +17,8 @@ updated: 2026-07-27T12:31:08Z
 
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|..]]
 
+***
+
 ## The two recursions, and which letter each one peels
 
 Both are consequences of the carry's splitting identity: for a prefix `u` and

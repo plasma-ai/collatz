@@ -10,6 +10,8 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation frozen before probe
 
+***
+
 ## Lead as posed
 
 `kill_w_welded_bar`: measure the per-dyadic-block funding

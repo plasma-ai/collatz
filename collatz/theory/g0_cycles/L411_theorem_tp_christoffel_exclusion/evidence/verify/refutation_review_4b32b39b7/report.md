@@ -17,6 +17,8 @@ updated: 2026-09-18T21:20:00Z
 
 # L411 whole-claim refutation-charge review
 
+***
+
 ## Subject
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts are in

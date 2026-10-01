@@ -16,6 +16,8 @@ updated: 2026-07-23T16:28:46Z
 
 # Proof of L20 (D_k exactly regular)
 
+***
+
 Map convention: the shortcut map T on Z_{>=1}, T(n) = n/2 for even
 n, (3n + 1)/2 for odd n; step data (3, +1) throughout. sigma(n) is
 the least j >= 1 with T^j(n) < n. Encodings are LSB-first canonical

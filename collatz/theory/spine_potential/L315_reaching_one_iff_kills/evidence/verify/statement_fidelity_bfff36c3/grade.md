@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # Grade: whole-statement fidelity audit of `Collatz.L315.claim` (claim L315)
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 
 - Report graded:

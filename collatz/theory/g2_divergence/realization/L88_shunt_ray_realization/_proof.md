@@ -16,6 +16,8 @@ updated: 2026-07-23T21:03:59Z
 
 # Proof of L88 (shunt-ray realization)
 
+***
+
 Throughout, the congruence-counting class, its axioms (i)-(vii), the
 split-adversary game, certificates (k, eps, e, o, c, r), the certified
 optima gamma*_k, and the soundness theorem are those of

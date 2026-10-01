@@ -18,6 +18,8 @@ updated: 2026-09-18T04:15:00Z
 
 # Grade of the L328 refutation-charge whole-claim review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; given only this grading
 assignment; no messages sent or received; nothing delegated; no web access.

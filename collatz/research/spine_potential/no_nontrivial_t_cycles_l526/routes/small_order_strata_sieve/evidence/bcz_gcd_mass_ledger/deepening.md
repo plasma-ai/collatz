@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Deepening: aggregate coprimality audit
 
+***
+
 The primary ledger computes each (G_d=\gcd(\Delta,H_d)) separately.  The
 independent audit instead forms the exact balanced product
 (P_D=\prod_{d\le D,\,H_d>1}H_d) and performs one aggregate calculation

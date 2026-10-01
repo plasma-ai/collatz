@@ -14,6 +14,8 @@ updated: 2026-07-23T16:36:51Z
 
 # Proof of L117 (rotation identity catalog)
 
+***
+
 Map convention: the shortcut map T (odd step (3x + 1)/2, even step
 x/2). Fix a cyclic parity word of period n with K >= 1 odd letters,
 and let y_1, ..., y_K be the odd elements, in cyclic order, of a

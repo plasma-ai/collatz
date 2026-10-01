@@ -18,6 +18,8 @@ updated: 2026-07-30T03:12:41Z
 
 # P5 — exact classwise path-merging invariant
 
+***
+
 Tier-0 implementation note.
 
 The port follows Angeltveit's path-merging condition from

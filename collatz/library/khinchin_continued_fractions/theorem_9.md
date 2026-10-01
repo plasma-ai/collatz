@@ -16,6 +16,8 @@ updated: 2026-09-09T20:42:29Z
 
 [[library/khinchin_continued_fractions/_index|Source digest]]
 
+***
+
 ## Statement
 
 THEOREM 9 (page 9). The value alpha of the convergent infinite continued

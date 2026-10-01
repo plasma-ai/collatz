@@ -10,6 +10,8 @@ updated: 2026-07-31T19:21:34Z
 
 # Carry sustainability on the AFS halving machine: candidate derivation
 
+***
+
 Every displayed result below has ladder label **candidate proof awaiting adversarial audit** (tier 0) except where a narrower label is stated inline. The finite checks are support, not substitutes for the quantified arguments. The imported carriers are the candidate C1/C3/C5 package in `halving_realizer_correctness`, the printed append-1 bridge fact on the route page, and L577(E) at tier 1. Put `r = 3/2`, write `ell(x) = len ⟨x⟩`, and keep all AFS words least-significant digit first. Sections are labeled `D1`–`D6` and `N1`–`N27.2`; displayed equations carry plain numeric tags `(1)`–`(5)`.
 
 ## Candidate statement

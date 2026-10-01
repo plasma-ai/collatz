@@ -14,6 +14,8 @@ updated: 2026-07-23T21:41:19Z
 
 # Proof of L192 (extremal regime-I excursion profile)
 
+***
+
 Conventions as in the
 [[theory/g2_divergence/b1/L192_bs4_excursion_profile/_index|claim
 statement]]: Syracuse blocks, R_j = 3^j/2^{e_j} = 6^{D_j}, prefix

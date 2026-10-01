@@ -13,6 +13,8 @@ updated: 2026-07-30T03:32:21Z
 
 # Conditional derivation and scope audit
 
+***
+
 Fix \(0<\eta<1\) and put
 \(\delta=\eta/(1-\eta)\).  In the plus cell
 \[

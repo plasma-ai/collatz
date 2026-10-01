@@ -11,6 +11,8 @@ updated: 2026-09-14T20:11:40Z
 
 # library/calegari_dimitrov_tang_2024_holonomy_bounds/log_plane_statement_inventory
 
+***
+
 ## Source and scope
 
 Frank Calegari, Vesselin Dimitrov, and Yunqing Tang, *The linear independence

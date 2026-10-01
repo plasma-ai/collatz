@@ -14,6 +14,8 @@ updated: 2026-07-31T16:10:51Z
 
 # Probed formulation
 
+***
+
 For a toy cell (K,A), take the complete rational phase family
 Phi(K,A) = {S(w) mod N : w has K ones in A positions}/N, where
 N = |2^A - 3^K|, gamma = log(3)/log(2), and M = A. On each convergent

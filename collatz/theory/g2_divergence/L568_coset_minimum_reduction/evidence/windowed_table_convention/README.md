@@ -14,6 +14,8 @@ updated: 2026-08-05T00:00:00Z
 
 # L568 maintained convention leg
 
+***
+
 This is the maintained convention leg named by the reviewer's repair shape
 on the claim's verification record: it audits that the card's live
 `statement:` still carries the ruled table conventions and the live

@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-1 formulation registered before computation
 
+***
+
 ## Route formulation (verbatim)
 
 > Compute c'(tau) = log_{3/2}((3/2)^tau / min_offstem(tau)) /

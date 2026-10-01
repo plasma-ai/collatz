@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Grading record
 
+***
+
 **Standing:** commissioning-chain grading of the independent report against the
 verification contract (tier 0). This grading record does not itself promote
 a claim; promotion requires the repository's independent verification gates.

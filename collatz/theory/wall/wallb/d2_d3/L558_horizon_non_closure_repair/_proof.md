@@ -18,6 +18,8 @@ updated: 2026-07-27T13:05:08Z
 
 [[theory/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index|..]]
 
+***
+
 Throughout,
 \[
 T(x)=

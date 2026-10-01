@@ -15,6 +15,8 @@ updated: 2026-07-26T13:15:50Z
 
 [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]]
 
+***
+
 ## 1. The affine recurrence and its sign-site
 
 If \(u\) has budget \(A_u\) and carry \(c_u\), appending one valuation

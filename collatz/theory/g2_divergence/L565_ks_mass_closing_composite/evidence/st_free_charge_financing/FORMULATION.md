@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-2 formulation registered before computation
 
+***
+
 ## Route formulation (verbatim)
 
 > Extend the L341-style exhaustive orbit-free census (j = 10/12/14,

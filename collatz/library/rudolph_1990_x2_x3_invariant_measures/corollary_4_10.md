@@ -14,6 +14,8 @@ updated: 2026-09-13T00:00:00Z
 
 # Corollary 4.10 — almost-sure invertibility of the circle maps
 
+***
+
 Corollary 4.10 and its proof are on **printed page 405 / PDF page 11** of the
 [[library/rudolph_1990_x2_x3_invariant_measures/_index|held journal edition]].
 This extraction fixes **p=2, q=3**, retaining the coprimality assumption of

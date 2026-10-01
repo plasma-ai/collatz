@@ -16,6 +16,8 @@ updated: 2026-07-29T14:30:41Z
 
 # Proof
 
+***
+
 Fix a positive shortcut-`T` orbit `x_k = T^k(n)`, `n >= 1`, and write
 `a_k = v2(x_k + 1)` (L527's checkpoint depth) and `B_k = 3a_k − 2k`. L527's
 statement module supplies, kernel-proved, that `D3` is an attained max

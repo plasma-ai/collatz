@@ -17,6 +17,8 @@ updated: 2026-07-23T17:15:38Z
 
 # Proof of L69 (Terras coding relation not synchronized-regular)
 
+***
+
 Notation and conventions as on the
 [[theory/models_computation/L69_terras_coding_nonregular/_index|claim page]]:
 T is the shortcut map at step data (3, +1), letters are pairs

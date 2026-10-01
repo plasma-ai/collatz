@@ -12,6 +12,8 @@ updated: 2026-07-29T23:28:42Z
 
 # theory/g2_divergence/L585_regular_variation_capacity_package/_proof
 
+***
+
 ## 1. Regular-variation floor
 
 Write \(w(x)=x^{-\rho}L(x)\), with \(L\) positive and slowly varying, and

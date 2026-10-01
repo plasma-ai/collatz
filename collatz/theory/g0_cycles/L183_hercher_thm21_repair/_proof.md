@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g0_cycles/L183_hercher_thm21_repair/_proof
 
+***
+
 Notation ([H] = Hercher arXiv:2201.00406v3; [HJ] = the same paper as
 JIS 26 (2023) art. 23.3.5): C(n) = n/2 for even n, (3n+1)/2 for odd
 n; an m-cycle has local minima n_1, ..., n_m (cyclic), k_i >= 1

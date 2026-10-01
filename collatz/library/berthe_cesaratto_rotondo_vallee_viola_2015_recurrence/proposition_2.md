@@ -17,6 +17,8 @@ updated: 2026-09-09T17:55:09Z
 
 [[library/berthe_cesaratto_rotondo_vallee_viola_2015_recurrence/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Section 2, pages 2–3 of the author copy). For an infinite word

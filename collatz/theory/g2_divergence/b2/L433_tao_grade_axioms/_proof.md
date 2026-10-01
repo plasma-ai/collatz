@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b2/L433_tao_grade_axioms/_proof
 
+***
+
 Throughout, S = (X, T, s, pi, theta) is a member of A+ with constants
 (C0, C1, C2, C4) and unit offset beta, per the claim statement. All
 divisions by powers of 2 are exact in Z_3 (2 is a unit). Words act on

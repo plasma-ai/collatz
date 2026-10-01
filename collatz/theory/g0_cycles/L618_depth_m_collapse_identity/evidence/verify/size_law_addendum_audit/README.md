@@ -10,6 +10,8 @@ updated: 2026-09-17T17:09:26Z
 
 # L618 size-law addendum audit harness
 
+***
+
 Run from the repository root:
 
 ```sh

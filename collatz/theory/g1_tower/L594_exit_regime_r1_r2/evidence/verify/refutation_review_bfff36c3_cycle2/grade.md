@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # Grade — L594 at bfff36c3, whole-claim refutation-charge review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Independence facts: distinct from the author and from the reviewer; given
 only this grading assignment; no part in authoring L594, its proof, its

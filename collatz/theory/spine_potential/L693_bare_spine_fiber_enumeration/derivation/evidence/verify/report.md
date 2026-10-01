@@ -18,6 +18,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Verification report: the compositions assignment
 
+***
+
 The pinned assignment is **refuted in part**.  The decisive mathematical error is
 the unqualified C4 stopping consequence: on a tight cofinal ladder the
 nonsingleton prefix `r_1=1`, with `E_1={5,6}`, forces every next fiber to be a

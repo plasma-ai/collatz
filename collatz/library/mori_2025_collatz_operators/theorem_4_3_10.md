@@ -17,6 +17,8 @@ updated: 2026-09-09T20:34:51Z
 
 [[library/mori_2025_collatz_operators/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Section 4.3, pages 13–14). Let f be the Collatz map and

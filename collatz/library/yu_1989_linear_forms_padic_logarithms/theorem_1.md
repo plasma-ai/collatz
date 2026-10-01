@@ -17,6 +17,8 @@ updated: 2026-09-09T20:24:11Z
 
 [[library/yu_1989_linear_forms_padic_logarithms/_index|Source digest]]
 
+***
+
 ## Statement
 
 As printed on pages 108–110, in this card's rendering of the notation,

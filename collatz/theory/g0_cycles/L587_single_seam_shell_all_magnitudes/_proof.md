@@ -10,6 +10,8 @@ updated: 2026-07-29T19:48:53Z
 
 # Proof: the single-seam shell at every magnitude
 
+***
+
 **Candidate proof awaiting adversarial audit.** Imported claims are L372,
 author-recorded (tier 0), and L328, tier 1, both read live. No L576 input.
 This proof assigns itself no tier.

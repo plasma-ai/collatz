@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # RECURRENCE independent attack harness
 
+***
+
 All decisions use Python integers or `fractions.Fraction`; no
 floating-point value enters a claim-bearing check; stdlib only. Exact
 reruns from the repository root:

@@ -14,6 +14,8 @@ updated: 2026-07-23T16:52:38Z
 
 # Proof of L18 (regular over-approximation)
 
+***
+
 Conventions as in
 [[theory/models_computation/L17_tag_system_equivalence/_index|L17]]: D is
 the 2-tag system over {a, b, c} with P(a) = bc, P(b) = a,

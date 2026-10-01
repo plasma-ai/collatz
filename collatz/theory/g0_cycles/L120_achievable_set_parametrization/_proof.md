@@ -14,6 +14,8 @@ updated: 2026-07-23T16:36:51Z
 
 # Proof of L120 (achievable-set parametrization)
 
+***
+
 Map convention: the shortcut map T (odd step (3x + 1)/2, even step
 x/2). Fix a rung (n, k) with D = 2^n - 3^k > 0.
 

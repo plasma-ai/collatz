@@ -14,6 +14,8 @@ updated: 2026-07-26T08:12:12Z
 
 [[theory/g2_divergence/div/L547_logarithmic_corset/_index|..]]
 
+***
+
 All series below have nonnegative terms, so rearrangement and monotone limits
 need no prior convergence hypothesis. Block, run, and dwell vocabulary is
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]]'s.

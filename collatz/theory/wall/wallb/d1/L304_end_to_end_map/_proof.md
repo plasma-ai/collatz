@@ -17,6 +17,8 @@ updated: 2026-07-24T02:30:59Z
 
 # Proof
 
+***
+
 T is the 2-branch map on Z_{>=1}; D3(x) = max_{k>=0}
 (3 v_2(T^k(x)+1) - 2k); Phi(x) = x^24 2^(5 D3(x)). Write v(x) =
 v_2(x + 1) and L3 = log2 3.

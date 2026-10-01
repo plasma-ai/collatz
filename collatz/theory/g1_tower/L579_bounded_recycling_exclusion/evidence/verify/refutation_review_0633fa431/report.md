@@ -17,6 +17,8 @@ updated: 2026-09-18T06:10:00Z
 
 # L579 whole-claim refutation-charge review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1.

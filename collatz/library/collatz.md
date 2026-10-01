@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # library/collatz
 
+***
+
 The 3x+1 literature supplies exact encodings, density theorems, arithmetic
 restrictions, computational methods, and alternative formulations. This guide
 identifies what an import establishes and the additional bridge an attack could

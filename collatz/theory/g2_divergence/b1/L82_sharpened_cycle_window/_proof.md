@@ -15,6 +15,8 @@ updated: 2026-07-24T06:16:03Z
 
 # Proof of L82 (sharpened cycle-pinning window)
 
+***
+
 Throughout, C is the charter map, V = 2^68 the verified floor, and
 the cycle carries a odd values, e even values, period p = a + e,
 odd values v_1, ..., v_a. All logarithms are exact real logarithms.

@@ -13,6 +13,8 @@ updated: 2026-09-09T06:16:54Z
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report
 
+***
+
 Retained subject 6 of the six-claim frozen-batch verification report. The
 original subject sections are reproduced below with the one substitution
 listed under Source, including the original restatements, checklist, weakest

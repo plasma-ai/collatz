@@ -17,6 +17,8 @@ updated: 2026-09-09T14:08:18Z
 
 [[library/bohm_sontacchi_1978_cycles_given_length/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let u be the map on the integers with u(x) = x/2 for even x and

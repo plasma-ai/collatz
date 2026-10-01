@@ -15,6 +15,8 @@ updated: 2026-07-31T16:58:06Z
 
 # Staircase definition checker
 
+***
+
 The defect-ledger rewrite in `DEFINITION.md` was checked with exact integers.
 
 Filed census reproduced: True across 7 cells and 205174 words.

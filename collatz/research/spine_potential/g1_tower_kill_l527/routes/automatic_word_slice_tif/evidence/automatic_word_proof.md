@@ -10,6 +10,8 @@ updated: 2026-07-31T15:26:17Z
 
 # Exact infinite argument for the probed witness
 
+***
+
 For `m>=1`, on `[2^m,2^(m+1))` the word is `1^d_m 0^(2^m-d_m)`, where `d_m=ceil(2^(m+1)/3)`. Comparison of a binary suffix to `.101010..._2=2/3` is implemented by the five recorded DFAO states. (The pre-run formulation wrote `floor`; the first execution found the boundary error at `n=3`. Since a finite truncation equal to the threshold prefix is still strictly below the nonterminating number `2/3`, `ceil` is the correct count.)
 
 For `m>=3`, the anchor score is `3d_m-2^(m+1)`, equal to `2` for odd `m` and `1` for even `m`. Scores within a 1-run fall by 5 per step, and zero scores are `-2n`. Hence, after the finite merged initial run, the pd positions are exactly the odd-`m` anchors. Their depths `d_m` tend to infinity, so H1 holds in the eventually-always TENDING form.

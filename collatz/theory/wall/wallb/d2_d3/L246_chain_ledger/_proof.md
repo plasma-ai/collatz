@@ -11,6 +11,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/wall/wallb/d2_d3/L246_chain_ledger/_proof
 
+***
+
 Setting as in the claim statement: horizon schedule k(x) =
 bitlen(x) - 1, hop(x) = T^{k(x)}(x), MARF R with alpha = 0 (forced
 for the horizon class by the L301 slope rows, imported here as a

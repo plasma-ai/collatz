@@ -17,6 +17,8 @@ updated: 2026-09-18T07:10:00Z
 
 # L47 whole-claim review (refutation charge)
 
+***
+
 Verdict: **refutation-failed** (written in full; the claim survived).
 
 ## Subject

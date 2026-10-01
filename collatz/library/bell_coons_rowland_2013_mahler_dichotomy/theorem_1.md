@@ -10,6 +10,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/bell_coons_rowland_2013_mahler_dichotomy/theorem_1
 
+***
+
 Source: [[library/bell_coons_rowland_2013_mahler_dichotomy/_index|Bell–Coons–Rowland]],
 arXiv:1210.2070v2, Theorem 1 on p. 3, with equation (2) on p. 2.
 The authors attribute this result to Bézivin and supply a new proof.

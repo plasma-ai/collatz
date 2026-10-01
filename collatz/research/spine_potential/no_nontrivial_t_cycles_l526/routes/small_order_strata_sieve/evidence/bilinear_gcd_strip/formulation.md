@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation fixed before probing
 
+***
+
 Survey/route formulation, verbatim:
 
 > For exponent pairs `(c,e)`, `c,e >= 1`, at a cell `(K,A)` with

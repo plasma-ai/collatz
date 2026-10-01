@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/bx/L156_wsat_engine_witness/_index|..]]
 
+***
+
 Conventions: shortcut form throughout; class-A axioms Ax1-Ax3 and
 the backward package BX(eps, K) per
 [[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]] (page-level

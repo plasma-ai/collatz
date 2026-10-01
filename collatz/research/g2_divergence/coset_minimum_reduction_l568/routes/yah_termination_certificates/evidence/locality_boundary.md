@@ -15,6 +15,8 @@ updated: 2026-07-31T06:35:17Z
 
 # Why the stage-(a) binary driver is not yet a finite local rewrite system
 
+***
+
 The driver stores the conductor \(P'=3^{D'}\) as the end-marked ternary
 word \(10^{D'}\), but its dynamic-rule implementation decodes that word
 globally before adding \(jP'\).  Replacing this global operation by finite

@@ -17,6 +17,8 @@ updated: 2026-09-09T18:11:45Z
 
 [[library/beresnevich_leong_2017_inhomogeneous_shifted/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 1–2): α ∈ R \ Q with continued fraction

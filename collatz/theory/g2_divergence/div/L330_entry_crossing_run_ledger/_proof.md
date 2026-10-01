@@ -15,6 +15,8 @@ updated: 2026-09-18T13:45:00Z
 
 # Proof of L330 (entry/crossing ledger and the run reformulation)
 
+***
+
 Setting as in
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]]: T(x)
 = (3x+1)/2 for odd x, x/2 for even; Syracuse step x -> (3x+1)/2^v,

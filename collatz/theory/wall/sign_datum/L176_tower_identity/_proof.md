@@ -17,6 +17,8 @@ updated: 2026-07-23T21:07:18Z
 
 # Proof of L176 (tower identity)
 
+***
+
 Setting: the backward tree of M_{3,c} in the fenced generation-step
 form of L159 Lemma 4. An odd node v has children the odd positive
 integers v' = (2^s v - c)/3 with s >= 1; equivalently every realized

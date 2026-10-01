@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Deepening formulation: finite-abstraction rail obstruction
 
+***
+
 This is a tier-0 probe of the survey's proposed *spectral formulation* of
 `(U′)`, not a new probe of the positive-reachable census itself.
 

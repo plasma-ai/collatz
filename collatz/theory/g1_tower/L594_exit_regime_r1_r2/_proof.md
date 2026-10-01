@@ -15,6 +15,8 @@ updated: 2026-07-30T02:55:00Z
 
 # Proof
 
+***
+
 Setting: L577's anchor vocabulary; THEOREM U
 ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0,
 author-recorded, fenced to hop identities): consecutive anchors on a positive

@@ -14,6 +14,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/c2/L151_missing_ingredient_characterization/_proof
 
+***
+
 ## 1. Scope: what is proved and what is not
 
 The claim's statement has three parts. Part (I), Hypothesis MI, is a

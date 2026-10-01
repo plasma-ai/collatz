@@ -17,6 +17,8 @@ updated: 2026-09-09T17:55:36Z
 
 [[library/erdos_stewart_tijdeman_1988_many_solutions/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§2, page 48): S = {p_1, ..., p_s} is a set of prime numbers, and

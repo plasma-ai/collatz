@@ -12,6 +12,8 @@ updated: 2026-09-11T23:36:59Z
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/contract
 
+***
+
 The consumer accepts the following finite statement: every odd integer in each
 specified slice is either excluded by the safe floor-adic pinch or has a valid
 DIP/BUDGET certificate. A missing record, duplicate, out-of-range candidate,

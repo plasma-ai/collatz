@@ -17,6 +17,8 @@ updated: 2026-07-23T17:00:00Z
 
 # Proof of L184 (cycle subsum nondegeneracy; boundary sharp)
 
+***
+
 Map convention: the odd map T(n) = (3n+1)/2^{v2(3n+1)} on the odd
 positive integers, and its twin U(n) = (3n-1)/2^{v2(3n-1)}. A k-cycle
 n = n_0 -> n_1 -> ... -> n_k = n_0 carries halving exponents a_i

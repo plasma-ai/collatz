@@ -16,6 +16,8 @@ updated: 2026-07-24T03:28:04Z
 
 # L303 -- proof
 
+***
+
 This is a dead-end record: valuation-growth windows cannot be a
 measure-relaxed decrease shape, because their validity domain is
 provably never small. Throughout, w is a length-m parity word with

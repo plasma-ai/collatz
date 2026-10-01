@@ -18,6 +18,8 @@ updated: 2026-07-30T17:33:52Z
 
 # The size-law addendum: the two-sided growth law for the depth-m cofactor
 
+***
+
 **Standing: candidate, tier 0; one batch adversarial verification
 returned refuted-as-stated on this page's consequence and evidence
 surfaces, repaired in place.** The central Dirichlet-only size law and

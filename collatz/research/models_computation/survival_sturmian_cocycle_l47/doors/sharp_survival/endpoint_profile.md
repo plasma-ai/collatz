@@ -12,6 +12,8 @@ updated: 2026-09-15T07:01:34Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/endpoint_profile
 
+***
+
 Use the notation and author standing of the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-survival argument]].
 Choose a length-$k$ surviving word uniformly, and define the nonnegative

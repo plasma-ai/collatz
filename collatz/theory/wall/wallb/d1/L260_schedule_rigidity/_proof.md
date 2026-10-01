@@ -17,6 +17,8 @@ updated: 2026-07-24T01:11:16Z
 
 # Proof of L260 (schedule rigidity)
 
+***
+
 Throughout, T(x) = (3x+1)/2 for odd x, x/2 for even x; the parity
 word records the parity before each step; w is a period-p word with
 k ones. The q-analog replaces 3 by odd q >= 3; every step below is

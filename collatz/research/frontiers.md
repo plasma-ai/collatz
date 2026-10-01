@@ -11,6 +11,8 @@ updated: 2026-09-05T00:54:50Z
 
 # research/frontiers
 
+***
+
 The Collatz conjecture remains open. This page connects precise claims to
 research approaches and records the gaps that prevent their composition into a
 proof. It is a navigation aid: the owning claim or research page carries the

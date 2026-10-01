@@ -17,6 +17,8 @@ updated: 2026-09-19T03:00:00Z
 
 # L68 refutation-charge whole-claim review (subject revision 5d7790ed9)
 
+***
+
 Verdict: **refutation-failed**. Every clause of the frozen statement field
 survived independent recomputation by structurally different routes, and the
 proof's load-bearing steps re-derive. Findings 1 and 2 below are defects in

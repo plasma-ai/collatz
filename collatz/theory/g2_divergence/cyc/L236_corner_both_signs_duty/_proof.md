@@ -16,6 +16,8 @@ updated: 2026-07-23T22:40:00Z
 
 # Proof of L236 (corner both-signs duty)
 
+***
+
 ## 1. Setting
 
 Notation as in

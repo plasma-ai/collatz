@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|..]]
 
+***
+
 ## Setting
 
 Fix a prime p not in {2, 3} and let H := <2, 3> <= F_p^* — a cyclic

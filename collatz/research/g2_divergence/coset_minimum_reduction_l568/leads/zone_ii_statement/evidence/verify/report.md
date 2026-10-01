@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Zone-II independent verification report
 
+***
+
 **Outcome: Partial result.** The mathematical coordinate, witnesses, gap
 lemma, S2/S2-prime counterexamples, deep identities, elementary lemmas, census,
 pole, and sibling paragraph all survived fresh exact-arithmetic attacks.

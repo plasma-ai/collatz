@@ -16,6 +16,8 @@ updated: 2026-07-24T02:20:00Z
 
 # Proof of L296 (the re-certification quantum)
 
+***
+
 Setting as in the claim statement: q = 3; T the 2-branch map;
 v(x) = v_2(x+1); D3 the certified forward sup; pd iff D3 = 3v;
 coast = pd with D3 = 0; segment = window between consecutive coast

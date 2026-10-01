@@ -15,6 +15,8 @@ updated: 2026-07-23T22:51:00Z
 
 # Proof of L439 (within-stratum anti-collision and the linear conductor)
 
+***
+
 **Frame.** For d in {+1, -1} let T_d(n) = n/2 (n even),
 (3n + d)/2 (n odd) on the 2-adic integers Z_2; W(y) is the parity
 itinerary of y. For a branch word V in {0,1}^A with k ones:

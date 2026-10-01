@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # THETA R1/R2 independent core harness
 
+***
+
 All claim-bearing decisions in `check_core.py` use Python integers or
 `fractions.Fraction`; no floating-point value is computed; stdlib
 only. The route is structurally disjoint from the author's: finite

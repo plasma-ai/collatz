@@ -17,6 +17,8 @@ updated: 2026-07-23T20:36:25Z
 
 # Proof of L32 (class-A statistics)
 
+***
+
 Throughout, S = (X, T, s, pi) is a (2,3) parity system with constants
 (C0, C1, C2) as in the statement, and we write a(w) := #{i : w_i = 1}
 for the number of 1s in a word w in {0,1}^k. Fix once and for all

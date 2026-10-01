@@ -15,6 +15,8 @@ updated: 2026-07-31T16:58:06Z
 
 # D1-only no-shrink lemma
 
+***
+
 **Lemma (candidate proof, elementary).** Fix a cell `(K,A)`. Under D1 and its
 inverse, a monomial coordinate `(a,b)` can move only inside its lattice coset
 

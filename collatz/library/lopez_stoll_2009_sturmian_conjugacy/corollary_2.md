@@ -16,6 +16,8 @@ updated: 2026-09-09T15:13:08Z
 
 [[library/lopez_stoll_2009_sturmian_conjugacy/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let α, (p_k/q_k) and 1c_α be as in

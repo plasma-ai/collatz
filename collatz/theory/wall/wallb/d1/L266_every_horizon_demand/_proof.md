@@ -16,6 +16,8 @@ updated: 2026-07-24T01:21:12Z
 
 # Proof of L266 (the every-horizon demand)
 
+***
+
 Conventions as on the claim page: T-map, q = 3, v(x) = v_2(x+1),
 D3(x) = max_{k>=0} (3 v(T^k x) - 2k) (attained, certified stopping),
 x pd iff D3(x) = 3 v(x), Phi(x) = x^24 2^{5 D3(x)}, K_up =

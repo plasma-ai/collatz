@@ -16,6 +16,8 @@ updated: 2026-07-23T21:00:59Z
 
 # Proof of L100 (KL-Count interlock)
 
+***
+
 Inputs, at their filed statements: the class-A axioms (L32); the backward
 package BX(eps, K) with labels lambda_k and the backward maps E/O (L96);
 the engine floor (L97(i)): in any class-A member with BX(eps, 2), every

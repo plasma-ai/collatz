@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L588 independent verification harness
 
+***
+
 These four verifier-written legs use only Python's standard library. Every
 load-bearing comparison is an exact integer or `fractions.Fraction` comparison.
 They do not import or execute the candidate's evidence code.

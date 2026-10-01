@@ -12,6 +12,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/lagarias_2009_ternary_expansions_powers_2/_index|Source card]]
 
+***
+
 ## Theorem 1.4
 
 Let \(\Sigma=\{\sum_{j\ge0}d_j3^j:d_j\in\{0,1\}\}\subset\mathbb Z_3\).

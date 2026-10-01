@@ -19,6 +19,8 @@ updated: 2026-09-09T18:08:31Z
 
 [[library/vaananen_wallisser_1991_jnt/_index|Source digest]]
 
+***
+
 ## Statement
 
 The print is held on the source card, whose digest states Theorem 1 as

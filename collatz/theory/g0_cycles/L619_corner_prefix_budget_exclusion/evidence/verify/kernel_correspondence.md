@@ -18,6 +18,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L619 kernel-triple statement-correspondence record
 
+***
+
 **Ladder label: author-recorded correspondence instrument (tier 0 as a
 record).** This page carries the recorded correspondence content a
 non-author whole-statement fidelity auditor needs; it is not a tier

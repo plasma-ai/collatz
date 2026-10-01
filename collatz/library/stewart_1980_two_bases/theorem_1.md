@@ -15,6 +15,8 @@ updated: 2026-09-09T15:21:55Z
 
 [[library/stewart_1980_two_bases/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let a, b and n be integers larger than 1, and let alpha and beta be

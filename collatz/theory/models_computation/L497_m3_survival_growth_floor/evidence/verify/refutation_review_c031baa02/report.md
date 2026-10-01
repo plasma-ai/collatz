@@ -17,6 +17,8 @@ updated: 2026-09-18T07:10:00Z
 
 # L497 refutation-charge whole-claim review
 
+***
+
 Verdict: **refutation-failed** (written in full; the opposite verdict
 is refuted-as-stated). Part (e) fails under the current ledger reading
 and passes under the prospective one; see (e).

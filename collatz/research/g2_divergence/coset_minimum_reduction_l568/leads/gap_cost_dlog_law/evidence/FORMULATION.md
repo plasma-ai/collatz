@@ -10,6 +10,8 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation fixed before probing
 
+***
+
 Original formulation, fixed before probing (verbatim):
 
 > **P5 gap_cost_dlog_law** — 3-part census: (i) ord(3 mod 2^k) =

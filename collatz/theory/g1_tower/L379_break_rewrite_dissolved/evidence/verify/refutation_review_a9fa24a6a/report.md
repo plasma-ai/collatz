@@ -17,6 +17,8 @@ updated: 2026-09-18T06:10:00Z
 
 # L379 refutation-charge whole-claim review
 
+***
+
 Verdict: **refutation-failed** (verdict word spelled in full; the opposite
 verdict, refuted-as-stated, was NOT reached). The dependency audit (e) FAILS at
 the frozen revision because both consumed premises stand at tier 0; see (e).

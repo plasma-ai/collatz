@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-3 deepening registered before literal-rule execution
 
+***
+
 The breadth smoke called the long-division recurrence directly. This deepening asks whether the same computation can actually be factored into bounded-context string rewrites rather than hiding a global scan.
 
 For each fresh stage-(a) row and each candidate carry j, execute only these literal local phases on a token list:

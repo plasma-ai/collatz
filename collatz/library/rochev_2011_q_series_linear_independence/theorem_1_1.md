@@ -17,6 +17,8 @@ updated: 2026-09-09T15:29:19Z
 
 [[library/rochev_2011_q_series_linear_independence/_index|Source digest]]
 
+***
+
 ## Statement
 
 Notation of § 1 (pages 177–178): K a number field of degree κ, M its

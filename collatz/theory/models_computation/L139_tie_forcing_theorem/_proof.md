@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L139_tie_forcing_theorem/_index|..]]
 
+***
+
 Statement, conventions, and the definitions of "weakly T-monotone,"
 "eventually per-residue polynomial," and "realized edge / realized
 digraph" are on the

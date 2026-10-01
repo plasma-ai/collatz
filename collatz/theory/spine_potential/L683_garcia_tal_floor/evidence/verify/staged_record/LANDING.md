@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L683 kernel triple — audited author record
 
+***
+
 Landed at `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` (eight modules,
 as landed at commit `0c557eaa` — the byte set fixed at the author's own
 adjudication step, whose comment-only delta from the canonical set is

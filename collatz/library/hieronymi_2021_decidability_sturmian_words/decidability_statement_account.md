@@ -11,6 +11,8 @@ updated: 2026-09-14T12:01:01Z
 
 # library/hieronymi_2021_decidability_sturmian_words/decidability_statement_account
 
+***
+
 This is an author-recorded statement account of **Theorem A**, not a proof
 verification. The [source card](_index.md) records the holding and prospective
 corpus hooks. The primary is the held [*Decidability for Sturmian words*](hieronymi_2021_decidability_sturmian_words.pdf)

@@ -15,6 +15,8 @@ updated: 2026-07-31T15:19:10Z
 
 # The P6 derivation of the R1 family H1 boundary
 
+***
+
 *Author-recorded candidate-proof material (tier 0): the P6 derivation
 for
 [[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|the perimeter lead]]

@@ -13,6 +13,8 @@ updated: 2026-09-15T06:53:01Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/fluctuations
 
+***
+
 The notation and author standing are those of the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp-order argument]].
 In particular $1/2<\beta<1$ is irrational,

@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Exemplar certificate push
 
+***
+
 For the exact `(7,5)` source residue set `S` and target window
 `C=[1,203490]`, evaluate the aggregate theta certificate at `s=1/2`
 without enumerating every lattice vector:

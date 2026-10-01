@@ -15,6 +15,8 @@ updated: 2026-07-23T16:45:13Z
 
 # Proof of L188 (Ostrowski anchor dichotomy and support forcing)
 
+***
+
 Setup: theta = log2 3 with continued-fraction terms a_j
 (a_1 = a_2 = 1), convergents p_j/q_j, beta_j = |q_j theta - p_j|,
 eta_j = q_j theta - p_j = (-1)^j beta_j. Margin convention

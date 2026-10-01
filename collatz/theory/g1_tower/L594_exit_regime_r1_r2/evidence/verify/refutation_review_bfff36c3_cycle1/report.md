@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # L594 whole-claim review (refutation charge)
 
+***
+
 Verdict: **refutation-failed**. Verdict words in full throughout; see the
 Verdict section for the exact scope.
 

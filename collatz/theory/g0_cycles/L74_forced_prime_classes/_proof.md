@@ -14,6 +14,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g0_cycles/L74_forced_prime_classes/_index|..]]
 
+***
+
 Throughout, n >= 3, k >= 1, D := 2^n - 3^k. All congruence classes of
 primes are classes of odd primes coprime to 3 (automatic for p | D by
 [[theory/g0_cycles/L73_divisor_lattice_structure/_index|L73]](i)).

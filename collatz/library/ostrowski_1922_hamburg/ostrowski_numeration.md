@@ -20,6 +20,8 @@ updated: 2026-09-09T20:48:36Z
 
 [[library/ostrowski_1922_hamburg/_index|Source digest]]
 
+***
+
 ## Statement
 
 In the source: the paper never labels the system as a theorem. Its

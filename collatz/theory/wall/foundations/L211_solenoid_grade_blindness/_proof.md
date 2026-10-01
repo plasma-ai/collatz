@@ -18,6 +18,8 @@ updated: 2026-07-23T21:55:00Z
 
 # Proof of L211 (solenoid-grade blindness)
 
+***
+
 Conventions as in the statement: Syracuse block form n_{t+1} =
 (3 n_t + c)/2^(e_t), e_t = v_2(3 n_t + c), sign c in {+1, -1}; word
 w = (e_0, ..., e_{k-1}), prefix sums E_0 = 0, E_i = e_0 + ... +

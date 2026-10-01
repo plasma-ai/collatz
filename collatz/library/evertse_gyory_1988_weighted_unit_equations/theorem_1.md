@@ -16,6 +16,8 @@ updated: 2026-09-09T15:15:07Z
 
 [[library/evertse_gyory_1988_weighted_unit_equations/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§1, page 330), as printed: Let K be a finitely generated extension

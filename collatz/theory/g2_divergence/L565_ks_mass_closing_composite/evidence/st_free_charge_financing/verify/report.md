@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Sealed verification report — six-claim frozen batch
 
+***
+
 - **Vehicle:** the batch reviewer, an isolated fresh-context
   independent reviewer.
 

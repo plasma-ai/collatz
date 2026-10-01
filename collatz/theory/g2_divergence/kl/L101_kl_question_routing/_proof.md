@@ -17,6 +17,8 @@ updated: 2026-07-23T21:16:39Z
 
 # Proof of L101 (Q(KL): the exceptional-set answer and the routing reduction)
 
+***
+
 Conventions: class A (Ax1-Ax3) as on
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]]; the backward
 package BX(eps, K) with maps E (even preimage) and O (odd preimage),

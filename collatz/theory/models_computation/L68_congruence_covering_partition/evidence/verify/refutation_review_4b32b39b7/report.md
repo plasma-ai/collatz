@@ -15,6 +15,8 @@ updated: 2026-09-18T22:10:39Z
 
 # L68 refutation-charge whole-claim review (frozen at 4b32b39b7)
 
+***
+
 Verdict: **refuted-as-stated** (one clause of the frozen statement, the
 (3, -1) piece inventory, is false under the statement's own description of
 what it counts; every other clause survived the attacks below). Details in

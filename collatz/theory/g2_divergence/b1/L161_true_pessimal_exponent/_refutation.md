@@ -11,6 +11,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b1/L161_true_pessimal_exponent/_refutation
 
+***
+
 ## 1. Refutation of the headline
 
 **Lemma R1 (realized menus).** For fertile odd w, the admissible

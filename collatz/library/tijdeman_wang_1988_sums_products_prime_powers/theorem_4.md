@@ -11,6 +11,8 @@ updated: 2026-09-05T08:35:32Z
 
 # library/tijdeman_wang_1988_sums_products_prime_powers/theorem_4
 
+***
+
 Source: [[library/tijdeman_wang_1988_sums_products_prime_powers/_index|Tijdeman–Wang (1988)]], p. 186; exponent convention on p. 185 and distinctness convention on p. 177. Read status: **claims checked**; proof not verified.
 
 ## Statement

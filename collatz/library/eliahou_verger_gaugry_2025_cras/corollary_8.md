@@ -17,6 +17,8 @@ updated: 2026-09-09T18:11:02Z
 
 [[library/eliahou_verger_gaugry_2025_cras/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 329–330): ⟨n⟩ = a_k ⋯ a_0 is the base-3/2 word of n, with

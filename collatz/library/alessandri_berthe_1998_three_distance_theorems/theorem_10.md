@@ -12,6 +12,8 @@ updated: 2026-09-11T08:14:50Z
 
 # library/alessandri_berthe_1998_three_distance_theorems/theorem_10
 
+***
+
 Pascal Alessandri and Valérie Berthé, *Three distance theorems and
 combinatorics on words*, Theorem 10, printed author-copy page 16 (one-based
 PDF file page 16; zero-based PDF index 15). The

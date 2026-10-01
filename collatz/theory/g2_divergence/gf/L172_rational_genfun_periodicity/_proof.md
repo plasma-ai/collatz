@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof
 
+***
+
 ## Setting
 
 Fix an odd integer a >= 3, an odd integer k, and sigma in {0, 1}.

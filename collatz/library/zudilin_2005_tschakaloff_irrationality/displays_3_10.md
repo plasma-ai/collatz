@@ -16,6 +16,8 @@ updated: 2026-09-09T15:29:19Z
 
 [[library/zudilin_2005_tschakaloff_irrationality/_index|Source digest]]
 
+***
+
 ## Statement
 
 Section 2, pages 2–3, with q first treated as a variable. For a

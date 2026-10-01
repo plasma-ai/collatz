@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Adversarial audit of the W_TM composition
 
+***
+
 ## Precise candidate statement
 
 Let `t_m` be the Thue--Morse bit `popcount(m) mod 2`, and let `W_TM` be

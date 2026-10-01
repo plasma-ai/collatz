@@ -15,6 +15,8 @@ updated: 2026-09-09T18:03:29Z
 
 [[library/rozier_2017_lower_bound_hypothesis/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 9). T(n) = (3n + 1)/2 for odd n, n/2 for even n;

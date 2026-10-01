@@ -17,6 +17,8 @@ updated: 2026-09-09T18:05:16Z
 
 [[library/stephan_2026_steering_word_complexity/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 3 and 6). ‖x‖ is the distance from x to the nearest

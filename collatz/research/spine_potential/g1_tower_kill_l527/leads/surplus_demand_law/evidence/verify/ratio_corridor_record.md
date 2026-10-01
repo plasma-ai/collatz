@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/evidence/verify/ratio_corridor_record
 
+***
+
 This is the verification record of the **ratio-corridor candidate** — the
 corridor instance that the lead page's deduplication paragraph names as
 folding in here. Two isolated, independent, fresh-context verifiers,

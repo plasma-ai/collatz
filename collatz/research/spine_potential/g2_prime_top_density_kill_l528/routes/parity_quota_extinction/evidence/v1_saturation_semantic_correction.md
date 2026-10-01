@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Saturation-ledger v1 semantic correction
 
+***
+
 The first side-leg run reported 122 apparent failures of
 
 ```

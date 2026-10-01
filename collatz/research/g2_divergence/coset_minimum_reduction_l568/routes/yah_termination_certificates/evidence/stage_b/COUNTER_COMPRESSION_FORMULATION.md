@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-3 SAT-surface deepening registered before computation
 
+***
+
 The literal unary quota interface is exact but contributes 2,003 of 2,133 rules. Replace only that interface by an unbounded little-endian binary counter tape (distinct symbols `c0,c1`, at least 11 digits). Implement addition of 581 and conditional subtraction of 1419 by finite-state digit heads. A subtraction branch accepts iff the final borrow clears; underflow reaches the right delimiter with borrow one and has no rule.
 
 Pre-registered pass conditions:

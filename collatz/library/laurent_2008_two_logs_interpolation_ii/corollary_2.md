@@ -13,6 +13,8 @@ updated: 2026-09-11T07:40:50Z
 
 # library/laurent_2008_two_logs_interpolation_ii/corollary_2
 
+***
+
 Michel Laurent, *Linear forms in two logarithms and interpolation determinants
 II*, Acta Arithmetica 133(4) (2008), 325-348,
 [DOI 10.4064/aa133-4-3](https://doi.org/10.4064/aa133-4-3).

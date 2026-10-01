@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Census scope note — the conditional two-point cap (kernel-checked)
 
+***
+
 **Ladder label:** author-recorded scope instrument (tier 0 as a record),
 kernel-checked. It moves no tier cell — the ledger row stays
 `proved | 2 | Collatz.L683.claim` — and it refutes nothing: `GT6Census` is

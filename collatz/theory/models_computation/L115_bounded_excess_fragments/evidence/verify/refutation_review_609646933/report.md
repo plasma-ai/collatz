@@ -17,6 +17,8 @@ updated: 2026-09-18T03:45:00Z
 
 # L115 refutation-charge whole-claim review (repaired statement)
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Isolated assignment;

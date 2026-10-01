@@ -16,6 +16,8 @@ updated: 2026-07-23T20:36:25Z
 
 # Proof of L35 (periodic itinerary rigidity)
 
+***
+
 Throughout, T_b is a Level-M system with modulus 2^j, odd offsets
 b(r), and (WD), as on
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]]; the

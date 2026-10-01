@@ -12,6 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Fresh-context audit of the D1-D3 and Theorem R subjects
 
+***
+
 **Outcome label: Partial result.** The mathematical cores of claims 1a--1e and
 2a--2d survived independent derivation and adversarial tests. Claim 1f has a
 direct logical counterexample and is refuted-as-stated. Two evidence-surface

@@ -15,6 +15,8 @@ updated: 2026-09-09T20:42:29Z
 
 [[library/khinchin_continued_fractions/_index|Source digest]]
 
+***
+
 ## Statement
 
 From section 4 (page 12) on, the elements a_1, a_2, ... are natural

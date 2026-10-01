@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Subject (c) verifier harness
 
+***
+
 All verdict-bearing arithmetic in the three verifier programs is integer or
 `fractions.Fraction` arithmetic. Floating point appears only in a
 parenthesized ratio display in `independent_horizon.py`; no assertion reads

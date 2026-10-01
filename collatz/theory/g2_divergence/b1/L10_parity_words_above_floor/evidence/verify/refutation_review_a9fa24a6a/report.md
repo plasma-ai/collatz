@@ -18,6 +18,8 @@ updated: 2026-09-18T04:13:00Z
 
 # L10 (parity words above the floor) — refutation-charge whole-claim review
 
+***
+
 **Verdict: refutation-failed.** No real defect in the frozen statement or its
 proof survived the attacks below. Dependency standing: the one cited premise,
 L9, is author-recorded (tier 0) at the subject revision; see part (e).

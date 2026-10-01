@@ -16,6 +16,8 @@ updated: 2026-07-24T03:53:23Z
 
 # Proof of L249 (the general affine collapse; death of shapes s4 and s4b)
 
+***
+
 Setting: Syracuse aggregation Syr_{q,c}(n) = (q n + c)/2^a with
 a = v_2(q n + c) >= 1, on odd n of either sign; q odd >= 3,
 c = +-1. Along an orbit n_0, n_1, ... write a_i for the i-th

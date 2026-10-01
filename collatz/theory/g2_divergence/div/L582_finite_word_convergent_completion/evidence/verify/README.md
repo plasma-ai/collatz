@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L582 independent attack harness
 
+***
+
 This verifier is structurally disjoint from the frozen author evidence.  The
 author enumerates words with `itertools.product`, brute-forces each discrete
 logarithm, and advances every completion to \(1\).  This harness instead:

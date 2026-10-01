@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/chains/L224_c2b_theorem_r6/_index|..]]
 
+***
+
 Conventions as on the [claim page](_index.md): q = 3, INTO-1 odd
 chains, full extraction, ORBIT words, margin identity
 2^E - 3^r v_0 = c rho. Throughout r = 6, so delta_3(6) = 3^5 = 243,

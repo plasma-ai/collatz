@@ -11,6 +11,8 @@ updated: 2026-09-11T03:38:41Z
 
 # library/kesten_1966_bounded_remainder/theorem_4
 
+***
+
 Harry Kesten, *On a conjecture of Erdos and Szusz related to uniform
 distribution mod 1*, *Acta Arithmetica* 12 (1966), 193–212. The statement is
 **Theorem 4 in the introduction, p. 193**, with definitions immediately above

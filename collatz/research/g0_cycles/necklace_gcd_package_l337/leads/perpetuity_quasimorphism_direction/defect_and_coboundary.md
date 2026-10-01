@@ -16,6 +16,8 @@ updated: 2026-07-27T00:00:00Z
 
 # The D-sign defect is a bounded coboundary, and the structure group behind it
 
+***
+
 Notation as on [[theory/g0_cycles/L337_necklace_gcd_package/_index|L337]]:
 words are finite sequences of positive integers (2-adic step
 exponents of x -> (3x + 1)/2^e), |w| the length (written n(w) where

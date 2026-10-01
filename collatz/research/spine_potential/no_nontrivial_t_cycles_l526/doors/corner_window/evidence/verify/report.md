@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Batch fresh-context verification report — five-subject filing
 
+***
+
 All five commissioned subjects have been audited in dependency order. This
 report records four `refuted-as-stated` verdicts and one `refutation-failed`
 verdict. It moves no tier; grading and any adoption belong to the commissioner

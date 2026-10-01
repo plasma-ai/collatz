@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation actually probed
 
+***
+
 At the corner
 
 \[

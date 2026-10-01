@@ -11,6 +11,8 @@ updated: 2026-09-11T09:38:03Z
 
 # library/mahler_1968_powers_three_halves/statement_24
 
+***
+
 K. Mahler, *An unsolved problem on the powers of 3/2*, *Journal of the
 Australian Mathematical Society* **8**, part 2 (1968), 313–321, numbered
 result **(24)** on p. 321. The [held journal reprint](mahler_1968_powers_three_halves.pdf)

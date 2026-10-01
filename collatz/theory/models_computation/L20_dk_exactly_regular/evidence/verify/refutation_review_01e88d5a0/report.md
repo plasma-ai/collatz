@@ -17,6 +17,8 @@ updated: 2026-09-18T11:30:00Z
 
 # L20 (D_k exactly regular): refutation-charge whole-claim review
 
+***
+
 Verdict: **refutation-failed**.
 
 ## Subject

@@ -17,6 +17,8 @@ updated: 2026-09-09T18:05:16Z
 
 [[library/stephan_2026_steering_word_complexity/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 3). Γ = ⟨2, 3⟩ ≤ Q^×, H the height, ‖·‖ the distance to

@@ -18,6 +18,8 @@ updated: 2026-09-09T18:09:37Z
 
 [[library/rochev_2011_finite_place_measures/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 1–2). K is a number field of degree κ, M_K its places,

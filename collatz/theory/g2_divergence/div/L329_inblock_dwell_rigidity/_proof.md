@@ -15,6 +15,8 @@ updated: 2026-07-23T23:41:07Z
 
 # Proof of L329 (in-block dwell rigidity)
 
+***
+
 Throughout, T(x) = (3x+1)/2 for odd x and x/2 for even x; for odd x
 the Syracuse step is x -> (3x+1)/2^v with v = v_2(3x+1) >= 1, and
 one Syracuse step is exactly v T-steps (one odd step, then v-1

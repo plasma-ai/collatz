@@ -16,6 +16,8 @@ updated: 2026-07-29T17:35:00Z
 
 # Proof
 
+***
+
 All hops below are consecutive-anchor hops of a positive shortcut-`T` orbit
 in the anchor coordinates of
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s THEOREM U (cited,

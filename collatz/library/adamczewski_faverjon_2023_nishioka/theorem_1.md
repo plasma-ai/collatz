@@ -10,6 +10,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/adamczewski_faverjon_2023_nishioka/theorem_1
 
+***
+
 Source: [[library/adamczewski_faverjon_2023_nishioka/_index|Adamczewski–Faverjon (2023)]],
 published Theorem 1 on p. 1012 and system (1) on p. 1011.
 This is Theorem 1.1 in arXiv:2210.14528v1.

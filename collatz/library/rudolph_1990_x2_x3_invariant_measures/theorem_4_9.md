@@ -14,6 +14,8 @@ updated: 2026-09-13T00:00:00Z
 
 # Theorem 4.9 — zero entropy outside the Lebesgue lift
 
+***
+
 Theorem 4.9 is on **printed page 405 / PDF page 11** of the
 [[library/rudolph_1990_x2_x3_invariant_measures/_index|held journal edition]].
 This extraction fixes **p=2, q=3**. The printed theorem explicitly assumes

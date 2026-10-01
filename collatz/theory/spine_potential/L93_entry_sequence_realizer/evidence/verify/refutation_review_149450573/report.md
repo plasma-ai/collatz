@@ -17,6 +17,8 @@ updated: 2026-09-19T04:30:00Z
 
 # L93 (entry sequence realizer, stage 1): refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:

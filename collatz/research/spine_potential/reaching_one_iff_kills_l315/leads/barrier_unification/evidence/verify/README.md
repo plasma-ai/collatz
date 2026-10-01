@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/_index|..]]
 
+***
+
 The merged verifier report is adopted at `evidence/verify/report.md`; the
 parent grading **CONCURS in full** with both verdicts below. This is a frozen
 candidate record at tier 0 and makes no promotion.

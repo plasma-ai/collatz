@@ -18,6 +18,8 @@ updated: 2026-09-05T00:54:50Z
 
 # m=2 kill plus adjacent-cluster re-scope (the batch report's Subject 4)
 
+***
+
 Run from anywhere inside the repository:
 
 ```sh

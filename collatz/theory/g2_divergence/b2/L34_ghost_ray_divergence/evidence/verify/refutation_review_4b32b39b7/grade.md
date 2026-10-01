@@ -18,6 +18,8 @@ updated: 2026-09-18T21:15:24Z
 
 # Grade: L34 (ghost-ray divergence), refutation-charge whole-claim review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct
 from the author and from the reviewer; given only this grading assignment.
 

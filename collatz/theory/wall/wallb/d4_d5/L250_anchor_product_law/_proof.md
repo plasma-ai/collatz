@@ -17,6 +17,8 @@ updated: 2026-07-24T03:04:11Z
 
 # Proof of L250 (anchor-product law)
 
+***
+
 Conventions as on the claim page: charter family
 M_{q,c}(v) = (q v + c)/2^{nu_2(q v + c)} at an odd prime power q,
 sign c in {+1, -1}, over odd nonzero integers; INTO-a chains are

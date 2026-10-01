@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/lagarias_1990_rational_cycles/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let R be the rationals expressible with odd denominator. Their parity is the parity of the numerator, and the shortcut map is `T(x)=x/2` for even x and `T(x)=(3x+1)/2` for odd x.

@@ -16,6 +16,8 @@ updated: 2026-09-18T21:00:00Z
 
 # Grade of the L330 refutation-charge whole-claim review at 4b32b39b7
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct
 from the author and from the reviewer; given only this assignment, the
 reviewer's report, the frozen subject, the extraction and the two law pages.

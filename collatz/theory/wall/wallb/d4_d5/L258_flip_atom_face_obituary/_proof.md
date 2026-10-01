@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/d4_d5/L258_flip_atom_face_obituary/_index|..]]
 
+***
+
 Conventions as in the statement (charter family; the admission bar
 and leg-(iii) protocol are stated on the card and bind the three
 shape rows). This row is an assembly theorem: every mathematical

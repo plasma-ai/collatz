@@ -12,6 +12,8 @@ updated: 2026-09-14T10:55:37Z
 
 # library/grepstad_lev_2014_bounded_discrepancy_rotation/bounded_remainder_characterization_statement_account
 
+***
+
 Sigrid Grepstad and Nir Lev, *Sets of bounded discrepancy for multi-dimensional
 irrational rotation*, [held primary PDF](grepstad_lev_2014_bounded_discrepancy_rotation.pdf),
 arXiv:1404.0165v2 [math.DS]. The first-page margin is dated 22 October 2014;

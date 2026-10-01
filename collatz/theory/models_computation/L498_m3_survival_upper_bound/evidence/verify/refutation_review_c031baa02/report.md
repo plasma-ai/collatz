@@ -17,6 +17,8 @@ updated: 2026-09-18T07:05:00Z
 
 # L498 refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Not the author, not a

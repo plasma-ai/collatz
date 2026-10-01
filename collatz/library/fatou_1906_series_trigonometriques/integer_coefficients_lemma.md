@@ -16,6 +16,8 @@ updated: 2026-09-09T15:23:06Z
 
 [[library/fatou_1906_series_trigonometriques/_index|Source digest]]
 
+***
+
 ## Statement
 
 The source prints no labeled lemma. The statement is a sentence inside

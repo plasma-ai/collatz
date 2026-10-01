@@ -15,6 +15,8 @@ updated: 2026-07-29T15:45:30Z
 
 # Deepening: every finite spike staircase has a convergent global realization
 
+***
+
 Tier-0 experiment note.
 
 For the schedule checked by `probe.py`, let the \(k\)-th deep anchor have

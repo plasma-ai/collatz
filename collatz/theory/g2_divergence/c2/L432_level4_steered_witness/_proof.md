@@ -17,6 +17,8 @@ updated: 2026-07-23T22:30:00Z
 
 # Proof of L432 (level-4 steered witness)
 
+***
+
 Throughout, T_eps (eps in {+1, -1}) are the shortcut maps, (i)-(vii)
 is the level-k congruence-counting class of L15 instantiated at
 k = 4 (residue classes mod 3^4 = 81), and element models, counting

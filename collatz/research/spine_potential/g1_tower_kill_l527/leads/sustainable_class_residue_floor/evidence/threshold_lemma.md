@@ -15,6 +15,8 @@ updated: 2026-07-30T13:37:07Z
 
 # Tier-0 lead argument: exact nonemptiness threshold of the outer surrogate
 
+***
+
 This note concerns only the finite-word `ACCEPT` predicate implemented by
 the copied census source.  It is not a statement about true-orbit
 realizability and not a Collatz result.

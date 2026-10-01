@@ -17,6 +17,8 @@ updated: 2026-07-23T22:29:51Z
 
 # Proof of L235 (Theorem BA repaired pin)
 
+***
+
 ## 1. Setting and notation
 
 Shortcut map C(n) = (3n+1)/2 (n odd), n/2 (n even). A nontrivial cycle

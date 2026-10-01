@@ -17,6 +17,8 @@ updated: 2026-09-18T04:15:00Z
 
 # L328 refutation-charge whole-claim review
 
+***
+
 Verdict (in full): **refutation-failed**. No defect in the frozen statement or
 in its supplied proof survived the attacks below. Seven low or informational
 findings are filed; none is load-bearing for the measure.

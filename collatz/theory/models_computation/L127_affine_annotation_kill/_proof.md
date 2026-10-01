@@ -19,6 +19,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L127_affine_annotation_kill/_index|..]]
 
+***
+
 Conventions as on the claim page: rig (m, b), m >= 3 odd, b = +-1;
 words are LSB-first parity prefixes; j = |p|, a_p = #ones,
 val(p) = sum w_i 2^{i-1}, d_p = 2^j - m^{a_p}; rho_p by the signed

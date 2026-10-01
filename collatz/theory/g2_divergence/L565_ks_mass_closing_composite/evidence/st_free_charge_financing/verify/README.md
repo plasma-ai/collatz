@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Sealed six-claim cycle — batch record and adopted legs
 
+***
+
 Source: an isolated fresh-context reviewer's sealed six-claim report,
 frozen pin `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` (the durable reference;
 an ancestor of the corpus history). The report is adopted whole beside this

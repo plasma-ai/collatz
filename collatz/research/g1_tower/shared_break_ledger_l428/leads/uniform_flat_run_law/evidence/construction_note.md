@@ -16,6 +16,8 @@ updated: 2026-07-29T15:45:30Z
 
 # Arbitrarily long flat pd-anchor runs (tier-0 experiment note)
 
+***
+
 This note adversarially tests only [03-M5]'s first minted target.  It is not a
 claim filing.
 

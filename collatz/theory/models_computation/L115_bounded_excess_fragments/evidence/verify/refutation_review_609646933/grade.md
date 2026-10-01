@@ -17,6 +17,8 @@ updated: 2026-09-18T03:45:00Z
 
 # Grade of the L115 refutation-charge whole-claim review (repaired statement)
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this grading
   assignment; delegated nothing, received nothing, no web access.

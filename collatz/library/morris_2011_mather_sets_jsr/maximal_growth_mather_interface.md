@@ -12,6 +12,8 @@ updated: 2026-09-14T20:23:09Z
 
 # library/morris_2011_mather_sets_jsr/maximal_growth_mather_interface
 
+***
+
 Ian D. Morris, *Mather sets for sequences of matrices and applications to the
 study of joint spectral radii*, arXiv:1109.4615v1, 21 September 2011.
 This account uses the [held v1 PDF](morris_2011_mather_sets_jsr.pdf), whose

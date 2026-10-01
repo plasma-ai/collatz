@@ -19,6 +19,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|..]]
 
+***
+
 Conventions as on
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]] and
 [[theory/models_computation/L139_tie_forcing_theorem/_index|L139]]: T is

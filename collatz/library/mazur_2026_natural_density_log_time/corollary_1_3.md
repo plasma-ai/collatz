@@ -18,6 +18,8 @@ updated: 2026-09-09T23:13:06Z
 
 [[library/mazur_2026_natural_density_log_time/_index|Source digest]]
 
+***
+
 ## Statement
 
 **Corollary 1.3** (Raw-time order optimality; page 4). For a

@@ -16,6 +16,8 @@ updated: 2026-07-24T01:37:38Z
 
 # Proof of L170 (size-forced concentration)
 
+***
+
 Frame (from
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169]],
 consumed as the definition of the record calculus): odd prime p,

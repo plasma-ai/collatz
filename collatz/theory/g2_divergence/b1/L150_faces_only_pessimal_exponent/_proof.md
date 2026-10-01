@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_proof
 
+***
+
 Throughout, C is the charter map (C(n) = n/2 for even n, 3n + 1 for odd
 n), alpha = log2 3, and a positive integer is *fertile* when 3 does not
 divide it, *sterile* otherwise. All decided inequalities reduce to exact

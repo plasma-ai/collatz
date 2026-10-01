@@ -18,6 +18,8 @@ updated: 2026-07-23T17:14:29Z
 
 # Proof of L91 (certificate-family validity decidable)
 
+***
+
 Setting. Fix an odd m >= 3. A **certificate word** is a nonempty
 parity word p in {0, 1}^+ (LSB-first, 1 = odd step), with a_p the
 number of 1s and |p| the length; p is **valid** iff m^{a_p} < 2^{|p|}

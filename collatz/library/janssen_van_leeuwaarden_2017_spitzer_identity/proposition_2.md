@@ -9,6 +9,8 @@ updated: 2026-09-15T06:53:01Z
 
 # library/janssen_van_leeuwaarden_2017_spitzer_identity/proposition_2
 
+***
+
 For iid integer increments bounded below, let $S_j$ be their partial sums
 and $M_n=\max(0,S_1,\ldots,S_n)$. Proposition 2, equation (1.4),
 printed page 3, states

@@ -17,6 +17,8 @@ updated: 2026-09-09T20:43:25Z
 
 [[library/zudilin_2004_arxiv_rhin/_index|Source digest]]
 
+***
+
 ## Statement
 
 Page 1 of both versions: the irrationality exponent of a real irrational

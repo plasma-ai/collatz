@@ -10,6 +10,8 @@ updated: 2026-07-31T07:12:25Z
 
 # A de-Bruijn-coded greedy-band class satisfying (H)
 
+***
+
 Outcome rung: **Candidate proof awaiting adversarial audit**.  Everything below
 is tier 0.  The imported positional-height dictionary is the proved/tier-0
 THEOREM D′ on

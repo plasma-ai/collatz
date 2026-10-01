@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|..]]
 
+***
+
 Map convention: T(n) = (3n+1)/2 for odd n, n/2 for even n; q = 3.
 
 ## Pinning stops at the budget

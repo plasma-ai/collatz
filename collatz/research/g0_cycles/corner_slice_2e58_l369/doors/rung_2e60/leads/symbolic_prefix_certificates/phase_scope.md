@@ -13,6 +13,8 @@ updated: 2026-09-13T04:50:00Z
 
 # Alpha decay, the threshold event, and finite coverage
 
+***
+
 The alpha test, the thresholded crossing certificate, and a complete finite
 integer partition have different conclusions. This author-recorded argument
 keeps their implication directions explicit. It uses

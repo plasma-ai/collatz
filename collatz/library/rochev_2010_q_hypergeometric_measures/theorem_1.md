@@ -17,6 +17,8 @@ updated: 2026-09-09T15:42:08Z
 
 [[library/rochev_2010_q_hypergeometric_measures/_index|Source digest]]
 
+***
+
 ## Statement
 
 From I. Rochev, *New linear independence measures for values of

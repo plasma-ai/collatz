@@ -17,6 +17,8 @@ updated: 2026-09-18T07:10:00Z
 
 # L115 — refutation-charge whole-claim review, cycle 3
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:

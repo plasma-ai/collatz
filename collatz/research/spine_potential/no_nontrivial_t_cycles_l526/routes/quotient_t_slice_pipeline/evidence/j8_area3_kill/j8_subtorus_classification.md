@@ -18,6 +18,8 @@ updated: 2026-07-30T17:46:02Z
 
 # The j=8 area-3 branch: definition-first exact classification
 
+***
+
 **Ladder label:** computational evidence, with a candidate proof of the
 finite reduction awaiting adversarial audit.
 

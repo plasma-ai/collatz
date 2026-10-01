@@ -16,6 +16,8 @@ updated: 2026-07-23T17:33:43Z
 
 # Proof of L375 (necklace coprimality law and the loophole cells)
 
+***
+
 Throughout, a **word** is a finite sequence w = (e_0, ..., e_{k-1}) of
 positive integers, read as the 2-adic step exponents of the exact
 dynamics x -> (3x + 1)/2^e on nonzero integers. Write E(w) for the

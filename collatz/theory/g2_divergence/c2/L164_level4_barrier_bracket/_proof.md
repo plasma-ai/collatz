@@ -16,6 +16,8 @@ updated: 2026-07-23T22:05:04Z
 
 # Proof of L164 (level-4 barrier bracket)
 
+***
+
 Throughout, T_eps (eps in {+1, -1}) are the shortcut maps
 (n -> n/2 for even n, n -> (3n + eps)/2 folded to its odd successor
 under the class dynamics below), (i)-(vii) is the level-k

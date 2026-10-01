@@ -17,6 +17,8 @@ updated: 2026-09-18T04:00:00Z
 
 # Grade of the L376 refutation-charge whole-claim review
 
+***
+
 **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
 Independence facts: distinct from the author and from the reviewer; given
 only this grading assignment; no messages received or sent; no delegation;

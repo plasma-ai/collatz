@@ -17,6 +17,8 @@ updated: 2026-07-31T03:37:04Z
 
 # Recovered-(RES)-sawtooth composition leg
 
+***
+
 The recovered `(RES)` sawtooth is regenerated independently with exact
 `Fraction` thresholds to 200,000 parity symbols. The expected SHA-256 of
 the computed word (a digest of the regenerated symbols, not of any file) is

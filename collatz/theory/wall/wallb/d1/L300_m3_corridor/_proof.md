@@ -16,6 +16,8 @@ updated: 2026-07-24T02:00:00Z
 
 # Proof of L300 (the corridor at M = 3)
 
+***
+
 Inputs: L299's RM3 (the ramp cap O_max(N) = floor((3N - 6)/4) for
 N >= 4 and N = 2, O_max(3) = 1) and L295's FR1(b) (a funded segment
 at cell (O, N) satisfies 41^O 2^N <= 124^O, exact integers). A cell

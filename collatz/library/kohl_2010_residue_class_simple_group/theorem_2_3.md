@@ -16,6 +16,8 @@ updated: 2026-09-09T18:06:13Z
 
 [[library/kohl_2010_residue_class_simple_group/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 2). A mapping f : Z → Z is residue-class-wise affine if for

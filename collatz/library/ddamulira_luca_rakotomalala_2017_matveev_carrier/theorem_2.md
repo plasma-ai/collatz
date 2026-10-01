@@ -17,6 +17,8 @@ updated: 2026-09-09T18:00:49Z
 
 [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§2, page 2). The paper fixes its height first: for an algebraic

@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g0_cycles/L372_area1_shell/_proof
 
+***
+
 ## 0. Objects
 
 Word w = (e_0, ..., e_{k-1}), letters e_i >= 1; heights E_0 = 0,

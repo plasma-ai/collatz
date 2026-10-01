@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Subject (b) verifier harness
 
+***
+
 Both legs use only exact Python integers and `fractions.Fraction`; there is no
 floating-point verdict arithmetic and no third-party dependency. The reviewer
 ran them under a local CPython 3.13 standard library environment; any

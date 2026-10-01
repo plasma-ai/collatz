@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # Adversarial audit of the drafted macro-step lemma
 
+***
+
 ## Exact theorem supported by the schema
 
 Fix a well-formed round state `(D,b,d,c)` with `D>=1`, `d in {1,2}`, `0<b<3^D`, and unary capital `c>=0`. Fix a chosen next depth `delta in {1,2}`, set `D'=D+d`, `q=2^(1+delta)`, and `A=3^d b+1`.

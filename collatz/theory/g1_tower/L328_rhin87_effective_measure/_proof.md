@@ -17,6 +17,8 @@ updated: 2026-07-23T20:28:19Z
 
 # Proof of L328: EIM(14.3, 360, 1) for log2(3) from Rhin's 1987 Proposition
 
+***
+
 Every step below Rhin's Proposition is exact -- an integer power
 comparison, an exact rational identity, or a cited published theorem
 -- and every machine-checkable step is certified by

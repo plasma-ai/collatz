@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L618 independent verification harness
 
+***
+
 Run every command from the repository root. Claim bytes are read only from
 frozen commit `42d65f4366d45736499f7c469a453643ab532b87`. The dependency leg's
 dependency-standing input is the original verdict-time ledger at

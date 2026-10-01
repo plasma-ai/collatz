@@ -17,6 +17,8 @@ updated: 2026-07-23T20:40:00Z
 
 # Proof (Lemma D2-3 signed block, decided by gates)
 
+***
+
 Fix K in {2, 4} and a sign c in {+1, -1}, on the T map at m = 0 with
 gauge-fixed alpha >= 1. The *signed block* adjoins to the pure
 degree-2 window block the r-uniform order-coupled chain columns (the

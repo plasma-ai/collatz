@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # First completed independent verification cycle — adopted keeper legs
 
+***
+
 Source: the sealed fresh-context verifier's six-claim batch report on
 this package, frozen pin `402c91c3` (the post-repair bytes,
 byte-identical to the card here).

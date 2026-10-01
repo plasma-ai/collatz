@@ -15,6 +15,8 @@ updated: 2026-07-29T15:45:30Z
 
 # Cluster deepening: P6 no longer needs the carry-finiteness detour
 
+***
+
 Tier-0 experiment note.
 
 Let \(i<j\) be consecutive pd anchors, and let \(h\) be the anchor immediately

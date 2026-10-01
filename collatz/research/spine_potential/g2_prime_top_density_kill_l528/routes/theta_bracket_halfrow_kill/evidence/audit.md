@@ -13,6 +13,8 @@ updated: 2026-09-17T16:43:23Z
 
 # Refutation-first audit of Theorem A'
 
+***
+
 Everything here audits a tier-0 candidate proof. It is not a result of record.
 
 ## Dependency chain audited

@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # LEMMA RS audit: literal deadline false, strict stratum lemma repairable
 
+***
+
 Tier-0 lead record.  This note distinguishes the probe's falsified deadline
 from the underlying rung-shadow idea.
 

@@ -12,6 +12,8 @@ updated: 2026-09-15T08:47:00Z
 
 # library/caravenna_2005_positive_local_limit/theorem_2
 
+***
+
 The [held source](./_index.md), printed page 2, Theorem 2, assumes
 span one and $S_n/a_n$ converging to a standard normal law without
 additional centering. With support $b+\mathbb Z$ and

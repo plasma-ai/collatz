@@ -15,6 +15,8 @@ updated: 2026-09-09T20:37:38Z
 
 [[library/akiyama_frougny_sakarovitch_2008/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting: p > q ≥ 1 coprime and L_{p/q} the set of p/q-expansions of the

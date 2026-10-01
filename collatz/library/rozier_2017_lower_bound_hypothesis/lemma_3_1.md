@@ -16,6 +16,8 @@ updated: 2026-09-09T18:03:29Z
 
 [[library/rozier_2017_lower_bound_hypothesis/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting. LBH is Hypothesis 2.3 (page 10): a constant C ≥ 0 with

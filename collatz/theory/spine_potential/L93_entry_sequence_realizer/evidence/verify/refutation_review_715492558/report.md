@@ -17,6 +17,8 @@ updated: 2026-09-19T01:30:00Z
 
 # Review report: L93 (entry sequence realizer, stage 1)
 
+***
+
 Refutation-charge whole-claim review under the Collatz corpus verification
 contract (`wiki/verification.md`, report contract and audit checklist).
 

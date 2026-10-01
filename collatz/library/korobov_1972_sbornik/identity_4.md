@@ -17,6 +17,8 @@ updated: 2026-09-09T20:39:32Z
 
 [[library/korobov_1972_sbornik/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (Russian 654–655 / English 659–660). Let a/m be an irreducible

@@ -13,6 +13,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-3 typed-handoff deepening registered before execution
 
+***
+
 Complete the literal one-round rules with the missing well-formed handoffs:
 
     L S_d [D ternary digits] R C u^c E

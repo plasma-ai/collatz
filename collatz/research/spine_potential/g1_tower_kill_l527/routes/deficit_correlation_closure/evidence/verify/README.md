@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # PDHORIZON independent attack harness
 
+***
+
 All decisions are Python integer operations; stdlib only. Exact reruns
 from the repository root:
 

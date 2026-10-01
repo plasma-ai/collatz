@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L582 whole-statement fidelity audit
 
+***
+
 **Overall verdict: fidelity-confirmed.** At pinned commit
 `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
 `Collatz.L582.claim` renders the ledger statement's four clauses without a

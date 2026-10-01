@@ -16,6 +16,8 @@ updated: 2026-07-23T21:41:19Z
 
 # Proof of L190 (B-floor at theta_3 = 149/256)
 
+***
+
 Setting and notation as in the
 [[theory/g2_divergence/b1/L190_b_floor_theta3/_index|claim statement]]:
 C, T, B, V = 2^68, sigma_T, S_V, Pred, P_y, N_B as there, and

@@ -16,6 +16,8 @@ updated: 2026-07-23T23:19:05Z
 
 # L312 -- proof
 
+***
+
 Setting as on
 [[theory/wall/value_floors/L310_blindness_boundary/_index|L310]]; c =
 log2(124/41) exactly, as integer pairs. Note 2c - 3 > 0: it says

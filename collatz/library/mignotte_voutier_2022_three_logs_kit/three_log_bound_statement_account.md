@@ -11,6 +11,8 @@ updated: 2026-09-13T19:28:50Z
 
 # library/mignotte_voutier_2022_three_logs_kit/three_log_bound_statement_account
 
+***
+
 Maurice Mignotte and Paul Voutier, with an appendix by Michel Laurent,
 *A kit for linear forms in three logarithms*,
 [arXiv:2205.08899v3](https://arxiv.org/abs/2205.08899v3), version date

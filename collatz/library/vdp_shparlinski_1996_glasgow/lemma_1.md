@@ -18,6 +18,8 @@ updated: 2026-09-09T20:35:47Z
 
 [[library/vdp_shparlinski_1996_glasgow/_index|Source digest]]
 
+***
+
 ## Statement
 
 Standing hypotheses (Section 1, page 147): (A_h) is a sequence over Q

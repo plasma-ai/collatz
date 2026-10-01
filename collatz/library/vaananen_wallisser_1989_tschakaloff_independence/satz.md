@@ -20,6 +20,8 @@ updated: 2026-09-09T15:42:08Z
 
 [[library/vaananen_wallisser_1989_tschakaloff_independence/_index|Source digest]]
 
+***
+
 ## Statement
 
 The function is f(x) = Σ_{n≥0} q^{−binom(n+1, 2)} x^n, display (1) on

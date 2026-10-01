@@ -11,6 +11,8 @@ updated: 2026-09-11T03:21:32Z
 
 # library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2
 
+***
+
 The [source digest](_index.md) identifies Halbeisen and Hungerbühler,
 *Optimal bounds for the length of rational Collatz cycles*, Acta Arith.
 78 (1997), 227–239. This extraction uses only its held 13-page author copy,

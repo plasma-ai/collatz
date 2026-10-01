@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/div/L327_occupancy_criterion_capacity/_proof
 
+***
+
 Conventions are those of
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]:
 odd points x_0, x_1, ... in Syracuse form, blocks B_j = [2^j,

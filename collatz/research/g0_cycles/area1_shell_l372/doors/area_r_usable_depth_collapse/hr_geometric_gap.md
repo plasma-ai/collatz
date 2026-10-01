@@ -18,6 +18,8 @@ updated: 2026-07-30T20:00:00Z
 
 # The HR clause as a geometric-gap demand on large continued-fraction digits
 
+***
+
 **Standing:** author-recorded, tier 0. Results (A), (A'), (A''), (B), (C), (D)
 and the characterization in (G2) are proved here from the definitions and cited
 rows only; results (E), (F) and every count in (G2) are exact finite

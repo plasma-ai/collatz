@@ -16,6 +16,8 @@ updated: 2026-09-09T18:05:16Z
 
 [[library/stephan_2026_steering_word_complexity/_index|Source digest]]
 
+***
+
 ## Statement
 
 As printed on page 3 of the v2 copy: "Definition 1.2 (The orbit

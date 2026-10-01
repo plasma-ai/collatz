@@ -17,6 +17,8 @@ updated: 2026-09-18T08:37:48Z
 
 # L620(B) read-set exposure ruling
 
+***
+
 Ruling by a separately spawned fresh-context grader (Claude Fable 5.1), made at
 corpus revision `f75ee811c` from the read-only worktree. Every fact below was
 checked against the tree. Paths are relative to

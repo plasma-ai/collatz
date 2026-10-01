@@ -18,6 +18,8 @@ updated: 2026-09-09T20:45:04Z
 
 [[library/nishioka_1996_lnm1631/_index|Source digest]]
 
+***
+
 ## Statement
 
 Not read in the source. Theorem 5.1.7 sits in chapter 5, "Regular

@@ -14,6 +14,8 @@ updated: 2026-07-30T11:30:29Z
 
 [[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|..]]
 
+***
+
 Extract the fenced block below to `scan_ext.c` (strip nothing),
 compile `cc -O3 -o scan_ext scan_ext.c`, and run as
 `./scan_ext <bits> <sign> <offset-cap>` (e.g. `./scan_ext 30 1 12`

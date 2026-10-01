@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|..]]
 
+***
+
 Notation as on the claim card: D_m^(N) = det(a_{N+i+j})_{0<=i,j<m}
 over an orbit value sequence (a_j) of one of the three maps in
 either norm; parity word w_j = a_j mod 2.

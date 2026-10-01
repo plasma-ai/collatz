@@ -14,6 +14,8 @@ updated: 2026-07-26T00:00:00Z
 
 [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index|..]]
 
+***
+
 All sums below have nonnegative terms.  Thus finite rearrangements and
 monotone limits are legitimate without a prior convergence assumption.
 The block/run vocabulary is that of

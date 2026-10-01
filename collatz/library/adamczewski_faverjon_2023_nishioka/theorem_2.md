@@ -10,6 +10,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/adamczewski_faverjon_2023_nishioka/theorem_2
 
+***
+
 Source: [[library/adamczewski_faverjon_2023_nishioka/_index|Adamczewski–Faverjon (2023)]],
 published Theorem 2 on p. 1012; Theorem 1.2 in arXiv:2210.14528v1.
 Read status: **claims checked** in both versions; proofs not verified.

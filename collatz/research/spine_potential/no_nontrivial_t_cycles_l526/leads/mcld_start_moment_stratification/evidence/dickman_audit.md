@@ -17,6 +17,8 @@ updated: 2026-08-01T01:47:30Z
 
 # Audit of the claimed Dickman floor and MCLD refutation
 
+***
+
 The finite-population P1 separation is real, but it does not establish the
 survey's corner-scale lower bound or refute MCLD.  Two independent implications
 are missing.

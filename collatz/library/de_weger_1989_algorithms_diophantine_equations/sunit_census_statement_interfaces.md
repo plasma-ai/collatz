@@ -13,6 +13,8 @@ updated: 2026-09-14T00:00:00Z
 
 # de Weger: Theorems 5.1, 5.5, 6.1 and 6.2
 
+***
+
 These are source-attributed statements from B.M.M. de Weger,
 *Algorithms for Diophantine Equations*, CWI Tract 65 (1989), ISBN
 90 6196 375 3. The [source card](_index.md) records the edition and holding

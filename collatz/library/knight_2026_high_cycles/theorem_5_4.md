@@ -11,6 +11,8 @@ updated: 2026-09-11T09:57:33Z
 
 # library/knight_2026_high_cycles/theorem_5_4
 
+***
+
 Kevin Knight, *Collatz High Cycles Do Not Exist*,
 [HAL hal-04261183v1](https://hal.science/hal-04261183v1), paper dated
 23 September 2023, deposited 26 October 2023. The

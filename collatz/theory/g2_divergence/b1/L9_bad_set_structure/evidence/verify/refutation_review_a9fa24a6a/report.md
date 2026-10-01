@@ -17,6 +17,8 @@ updated: 2026-09-18T04:30:00Z
 
 # L9 (bad set structure) — refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Role: independent

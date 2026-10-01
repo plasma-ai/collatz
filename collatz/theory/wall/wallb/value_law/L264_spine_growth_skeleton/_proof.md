@@ -17,6 +17,8 @@ updated: 2026-07-24T00:20:00Z
 
 # Proof of L264 (spine-growth skeleton)
 
+***
+
 Conventions as in the statement; chain, word, rho, census, and
 equality-locus objects as fixed on
 [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]

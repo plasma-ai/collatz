@@ -18,6 +18,8 @@ updated: 2026-07-23T23:40:00Z
 
 # Proof of L240 (one-bit window form)
 
+***
+
 ## 1. Setting and the window input
 
 All base objects are those of

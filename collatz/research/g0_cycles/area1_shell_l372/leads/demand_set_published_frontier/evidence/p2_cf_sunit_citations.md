@@ -15,6 +15,8 @@ updated: 2026-07-30T23:06:40Z
 
 # P2 citation audit
 
+***
+
 Only rows reopened at a primary source are used below.  Search misses are
 reported as bounded-search results, never as proofs that no paper exists.
 

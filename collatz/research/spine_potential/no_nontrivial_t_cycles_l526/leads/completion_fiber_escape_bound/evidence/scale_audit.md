@@ -17,6 +17,8 @@ updated: 2026-08-01T01:47:30Z
 
 # Scale audit of the corrected escape estimate
 
+***
+
 This note audits only the reach of the estimate, not the truth of a uniform
 fiber theorem.
 

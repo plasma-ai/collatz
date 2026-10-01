@@ -13,6 +13,8 @@ updated: 2026-07-29T20:30:01Z
 
 # Rosetta biconditional and L305/L241 join audit
 
+***
+
 Tier-0 candidate derivation only.  The first part consumes L577(B)/(C);
 the join compares, but does not re-prove, the live L305 and L241 meters.
 

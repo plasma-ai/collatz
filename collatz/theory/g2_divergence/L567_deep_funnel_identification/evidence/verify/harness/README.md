@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L567 independent attack harness
 
+***
+
 L567 has no author evidence of its own. This verifier leg reconstructs its
 checkable depth–mantissa and arithmetic-rider fragments directly from the
 frozen statements. It exhausts odd-pair factorization, searches a bounded

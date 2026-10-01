@@ -13,6 +13,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/c2/L132_rd_entailment_elimination/_proof
 
+***
+
 ## 1. Setting and the candidate axiom
 
 Work with element models in the sense of Definition R1 (the

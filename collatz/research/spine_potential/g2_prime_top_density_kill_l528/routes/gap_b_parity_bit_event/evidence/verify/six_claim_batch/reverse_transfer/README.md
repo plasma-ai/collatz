@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Subject (e) harness — reverse/high-bit-lift transfer
 
+***
+
 `independent_reverse_transfer.py` uses only exact Python integers. Its seed
 residue is discovered by high-bit-first two-lift trials against the actual
 shortcut orbit, and its band representative uses a closed deposit sum. The

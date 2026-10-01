@@ -17,6 +17,8 @@ updated: 2026-07-31T22:32:12Z
 
 # Author-side shared-nothing check appendix (for the ledger_census_power_saving lead's evidence)
 
+***
+
 Author-record attribution: a detached author-side assessment. The retained
 instrument is
 `resolve_independent.py` beside this appendix. This is a tier-0

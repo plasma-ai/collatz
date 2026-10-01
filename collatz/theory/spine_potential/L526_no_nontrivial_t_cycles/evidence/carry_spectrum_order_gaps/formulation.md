@@ -14,6 +14,8 @@ updated: 2026-07-31T16:10:51Z
 
 # Probed formulation
 
+***
+
 For each toy cell, enumerate and sort the entire carry spectrum.
 Verify exactly that the only values at most 3^K are 3^K - 2^K and
 3^K - 2^(K-1), that 3^K is absent, and that the first value above it

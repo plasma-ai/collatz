@@ -18,6 +18,8 @@ updated: 2026-07-30T18:38:25Z
 
 # Band-to-digit transfer specification
 
+***
+
 **Ladder label: designed instrument with candidate-proof components awaiting
 adversarial audit.  The arithmetic engine hypothesis remains open.**
 

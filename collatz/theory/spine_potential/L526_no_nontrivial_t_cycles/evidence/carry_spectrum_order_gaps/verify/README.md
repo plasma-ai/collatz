@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Four-claim batch verification — batch record and adopted keeper legs
 
+***
+
 Source: an independent fresh-context reviewer's four-claim report over the
 ladder/corner batch, frozen pin `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
 (the durable reference; an ancestor of the corpus history). The report is

@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent keyhole-renderings verification harness
 
+***
+
 This independent harness attacks the two lead cards frozen at commit
 `fefd0171547395d888c6c7c82e43a5f1462ac5a1`.  It does not import or execute
 author code.

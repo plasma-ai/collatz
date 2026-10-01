@@ -17,6 +17,8 @@ updated: 2026-09-18T05:00:00Z
 
 # L25 whole-claim review (refutation charge)
 
+***
+
 Verdict: **refutation-failed** (the claimed proof of the whole statement field
 survived the commissioned attacks). Part (e) has two readings; see (e).
 

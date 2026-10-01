@@ -16,6 +16,8 @@ updated: 2026-08-04T23:27:19Z
 
 # theory/g1_tower/L604_toll_transfer_seed_lift/verification_record
 
+***
+
 An isolated fresh-context reviewer audited this card whole at
 commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the verdict was
 graded accepted after the grader's own harness spot-check (baseline

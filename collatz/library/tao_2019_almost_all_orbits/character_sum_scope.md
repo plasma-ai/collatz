@@ -12,6 +12,8 @@ updated: 2026-09-11T03:47:21Z
 
 # library/tao_2019_almost_all_orbits/character_sum_scope
 
+***
+
 This map concerns the held arXiv:1909.03562v7 of Terence Tao's *Almost all
 orbits of the Collatz map attain almost bounded values*, dated 16 July 2026.
 The [source card](_index.md) records its bytes and the selected twelve

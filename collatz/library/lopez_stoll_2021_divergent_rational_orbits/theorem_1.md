@@ -17,6 +17,8 @@ updated: 2026-09-09T18:01:13Z
 
 [[library/lopez_stoll_2021_divergent_rational_orbits/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 1–6). T(x) = x/2 for even x and (3x + 1)/2 for odd x on

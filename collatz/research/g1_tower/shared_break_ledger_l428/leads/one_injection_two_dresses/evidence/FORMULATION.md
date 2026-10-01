@@ -10,6 +10,8 @@ updated: 2026-07-29T22:21:23Z
 
 # Formulation fixed before probing
 
+***
+
 Original formulation, fixed before the probe ran (verbatim):
 
 > **P3 one_injection_two_dresses** — Fraction check of both identities: H1

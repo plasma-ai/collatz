@@ -13,6 +13,8 @@ updated: 2026-07-29T22:10:33Z
 
 # Candidate proof: descent word-faithfulness above the envelope floor
 
+***
+
 **Candidate proof awaiting adversarial audit.** The argument is self-contained
 apart from its transparent finite exact-arithmetic leg, `evidence/main.py`. It
 consumes no other claim as a premise and assigns itself no tier. For

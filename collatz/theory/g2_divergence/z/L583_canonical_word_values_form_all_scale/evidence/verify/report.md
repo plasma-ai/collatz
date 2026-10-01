@@ -16,6 +16,8 @@ updated: 2026-09-09T05:26:58Z
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report
 
+***
+
 Retained subject 2 of the four-claim batch fresh-context verification report
 of the independent verifier, filed at commit 50226448. Its
 subject was the L584 card frozen at the pin below — the minted statement

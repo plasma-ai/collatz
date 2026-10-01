@@ -17,6 +17,8 @@ updated: 2026-09-09T20:24:11Z
 
 [[library/pink_ziegler_2018_monatsh/_index|Source digest]]
 
+***
+
 ## Statement
 
 As printed on preprint pages 7–8 (arXiv:1604.04720v1), in Section 3. Let

@@ -11,6 +11,8 @@ updated: 2026-09-13T19:28:50Z
 
 # library/corvaja_zannier_2005_height_sunit_points/corollary_1
 
+***
+
 This is a literal source account with explicit definition gaps. The statements
 and definitions below have been compared by the author with the selected page
 images. That comparison does not establish definition closure, verify a source

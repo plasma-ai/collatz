@@ -17,6 +17,8 @@ updated: 2026-09-18T13:39:38Z
 
 # L30 (golden-mean conjugacy) — refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Refutation charge:

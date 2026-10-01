@@ -11,6 +11,8 @@ updated: 2026-09-05T00:54:50Z
 
 # research/spine_potential/g1_tower_kill_l527/routes/pin_deficit_ledger/obstruction_form
 
+***
+
 Tier-0 lead note; no tail theorem is claimed.
 
 At a fixed schedule prefix let \(M=3^O\),

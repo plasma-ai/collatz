@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/models_computation/L41_trajectory_forcing_kill/_proof
 
+***
+
 Notation is the statement's: mu is a termination measure for D on a
 step-closed S containing all encodings, t(n) = mu(a^n). "Eventually
 monotone nondecreasing" for t means: there is N with t(n) <= t(n')

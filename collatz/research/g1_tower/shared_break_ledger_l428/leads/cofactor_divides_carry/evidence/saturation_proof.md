@@ -13,6 +13,8 @@ updated: 2026-07-29T20:30:01Z
 
 # Exact local saturation family (tier-0 lead audit)
 
+***
+
 For every integer \(t\ge0\), put
 \[
 a=5+32t,\qquad b=1+6t,\qquad

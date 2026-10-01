@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|..]]
 
+***
+
 Throughout, the charter map is C(n) = n/2 (n even), 3n + 1 (n odd);
 backward odd steps from an odd w recover the odd n with
 C-trajectory reaching w by one tripling: n = (2^k w - 1)/3 for a

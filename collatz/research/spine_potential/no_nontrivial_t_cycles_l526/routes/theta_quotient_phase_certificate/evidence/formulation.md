@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation fixed before probing
 
+***
+
 Original survey formulation:
 
 > For the cyclic kernel lattice `Lambda=ker(phi)` at the wall's toy

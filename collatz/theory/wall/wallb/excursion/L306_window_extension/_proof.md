@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/wall/wallb/excursion/L306_window_extension/_proof
 
+***
+
 All objects are those of
 [[theory/wall/wallb/excursion/L297_excursion_ledger/_index|L297]]: U_c,
 excursions, X_c(l), B_1^c(r), t(l) = 4^l/(2 3^l), the window W(l)

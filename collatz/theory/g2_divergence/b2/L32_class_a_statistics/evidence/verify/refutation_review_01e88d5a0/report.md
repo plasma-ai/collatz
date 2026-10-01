@@ -17,6 +17,8 @@ updated: 2026-09-18T11:30:00Z
 
 # Review report: L32 (class-A statistics), refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts: fresh

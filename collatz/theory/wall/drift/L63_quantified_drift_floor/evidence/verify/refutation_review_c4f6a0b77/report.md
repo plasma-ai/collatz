@@ -17,6 +17,8 @@ updated: 2026-09-18T13:45:00Z
 
 # L63 (quantified drift floor): refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:

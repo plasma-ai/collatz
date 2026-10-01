@@ -17,6 +17,8 @@ updated: 2026-09-18T11:30:00Z
 
 # Refutation-charge whole-claim review of L329 (in-block dwell rigidity)
 
+***
+
 ## Subject
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts: fresh

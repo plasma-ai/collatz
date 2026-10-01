@@ -19,6 +19,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/d1/L293_manufacture_funnel/_index|..]]
 
+***
+
 Setting as on the claim page: q = 3, T the 2-branch map,
 v(x) = v_2(x+1), D3 the certified forward sup, pd iff D3 = 3v,
 Phi(x) = x^24 2^{5 D3(x)}. Consumed inputs: RL-defer(b) — for a

@@ -12,6 +12,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/bajpai_bennett_2024_effective_sunit_equations/_index|Source card]]
 
+***
+
 ## Theorem 1
 
 Fix a number field \(K\), a finite set \(S\) of its places containing

@@ -16,6 +16,8 @@ updated: 2026-07-31T03:37:04Z
 
 # The bounded-depth event \(\mathcal E(V)\) and the separator frontier
 
+***
+
 ## Precise result
 
 **Ladder label: candidate proof awaiting adversarial audit.**

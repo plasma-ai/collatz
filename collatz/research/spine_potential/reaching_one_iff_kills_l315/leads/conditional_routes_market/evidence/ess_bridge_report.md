@@ -13,4 +13,6 @@ updated: 2026-07-30T05:25:41Z
 
 # ESS bridge-coordinate probe
 
+***
+
 Checked 149720 exact normalized bridge windows over 503 seeds, widths 1 through 5. Every normalized equation, ratio-recovery identity, rank cap, and ESS exponent formula passed; a corrupted-gap-word implementation mutation was rebuilt through the same construction and rejected on every window. This does not test the published ESS theorem or prove a height bound.

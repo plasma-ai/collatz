@@ -13,6 +13,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/div/L278_welded_lp_feasibility_verdict/_proof
 
+***
+
 The claim quantifies over a FINITE, explicitly serialized family of
 linear programs, so the proof is a certificate argument: exhibit,
 check, and account. Each step below names the evidence leg that

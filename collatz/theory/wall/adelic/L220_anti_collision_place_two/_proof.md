@@ -16,6 +16,8 @@ updated: 2026-07-23T22:25:32Z
 
 # Proof of L220 (perfect anti-collision at the place 2)
 
+***
+
 All notation is that of
 [[theory/wall/adelic/L219_halo_law/_index|L219]]: for a word V of length A
 with k ones, C(V) = sum_{i<A} v_i 3^{sigma_i} 2^i, Delta(V) =

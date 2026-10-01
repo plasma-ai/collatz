@@ -17,6 +17,8 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record
 
+***
+
 An isolated fresh-context non-author pass (the independent verifier,
 harness preserved under `evidence/verify/m2_kill_adjacent_rescope/`, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) audited this lead's m = 2

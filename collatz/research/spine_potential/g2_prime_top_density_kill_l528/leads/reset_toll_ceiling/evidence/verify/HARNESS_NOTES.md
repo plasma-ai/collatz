@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent harness (the batch report's Subject 1)
 
+***
+
 Run from the repository root:
 
 ```sh

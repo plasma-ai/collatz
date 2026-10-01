@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Subject 2 rerun — 2-adic depth wall
 
+***
+
 Path repair on adoption: the invocations below name the copy committed at
 this claim's verification home; the reviewer filed them against its own node
 estate. Nothing else in this page changed, and the programs are byte-identical

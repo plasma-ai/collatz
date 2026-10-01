@@ -12,6 +12,8 @@ updated: 2026-07-27T12:52:50Z
 
 # theory/g2_divergence/L417_carry_four_gap_reduction/_refutation
 
+***
+
 ## False predicate
 
 The proposition explicitly asserts, as a bookkeeping predicate, that its

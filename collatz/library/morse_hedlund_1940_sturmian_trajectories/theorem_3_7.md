@@ -16,6 +16,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/morse_hedlund_1940_sturmian_trajectories/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 3–12). Cell-series, n-chains, b-lengths and the

@@ -12,6 +12,8 @@ updated: 2026-09-07T12:56:34Z
 
 # theory/g0_cycles/L717_one_defect_uck_exclusion/_proof
 
+***
+
 This is the author-recorded proof composition for
 [the claim](_index.md). The full algebra remains in the canonical
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/wronskian_transfer|Wronskian transfer derivation]]

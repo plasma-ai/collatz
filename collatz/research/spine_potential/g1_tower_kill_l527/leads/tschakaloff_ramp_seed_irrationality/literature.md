@@ -15,6 +15,8 @@ updated: 2026-07-30T10:37:49Z
 
 # Novelty and dependency audit
 
+***
+
 This is a tier-0 novelty and dependency audit.  It is not a claim that the
 candidate theorem is new.
 

@@ -16,6 +16,8 @@ updated: 2026-07-23T21:03:59Z
 
 # Proof of L89 (level-2 density barrier)
 
+***
+
 Throughout: the congruence-counting class, its axioms (i)-(vii), the
 split-adversary game, certificates, and the certified optima gamma*_k are
 those of [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]];

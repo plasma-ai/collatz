@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/applegate_lagarias_2003_total_stopping_time/_index|Source digest]]
 
+***
+
 Use `T(n)=n/2` on even positive integers and `T(n)=(3n+1)/2` on odd ones.
 For an input that reaches 1, let `sigma_inf(n)` be the least nonnegative
 iteration count reaching 1. Its ones-ratio `rho(n)` is the proportion of odd

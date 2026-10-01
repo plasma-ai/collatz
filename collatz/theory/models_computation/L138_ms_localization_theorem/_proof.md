@@ -18,6 +18,8 @@ updated: 2026-07-23T17:14:51Z
 
 # Proof of L138 (MS localization theorem)
 
+***
+
 Notation as in the statement: D, R, the parses S1/S2/S3, the sub-rows
 T1-T7 with weak rows {T1, T2, T3, T4, T6} and strict rows {T5, T7},
 the shortcut map T, and the MS certificate conditions. Throughout,

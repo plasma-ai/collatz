@@ -17,6 +17,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/bingham_goldie_teugels_regular_variation/_index|Source digest]]
 
+***
+
 ## Statement
 
 Definition (§ 1.2, page 6). Let ℓ be a positive measurable function,

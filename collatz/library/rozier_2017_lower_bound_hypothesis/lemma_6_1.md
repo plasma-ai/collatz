@@ -17,6 +17,8 @@ updated: 2026-09-09T18:03:29Z
 
 [[library/rozier_2017_lower_bound_hypothesis/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 21). I_0(j, q) is the set of integers 1 ≤ n ≤ 2^j with

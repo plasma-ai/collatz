@@ -17,6 +17,8 @@ updated: 2026-09-18T08:16:24Z
 
 # L579 read-set exposure ruling
 
+***
+
 Ruled by a second, separately spawned fresh-context grader (Claude Fable
 5.1), distinct from the author, the reviewer and the grade's author. Every
 fact below was re-read from the worktree at `f75ee811c` with `cat`, `sed`,

@@ -11,6 +11,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/probability
 
+***
+
 These sources develop tools for stochastic objects. The cards provide reading
 maps and record their actual read depth; no Collatz transfer theorem is supplied
 by cataloging them. Read alongside

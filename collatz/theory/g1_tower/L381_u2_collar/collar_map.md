@@ -18,6 +18,8 @@ updated: 2026-07-23T23:05:00Z
 
 [[theory/g1_tower/L381_u2_collar/_index|..]]
 
+***
+
 ## 1. The kill list and the finite computations
 
 An anchor pair on a positive T-orbit with window floor 2^F carries

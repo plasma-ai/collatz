@@ -16,6 +16,8 @@ updated: 2026-07-24T02:20:26Z
 
 # Proof of L204 (exclusion ledger + density-0 robustness)
 
+***
+
 Throughout, T = T_{3,+1} is the shortcut map, nu2 is the 2-adic
 valuation, and the four killer families with their inequality system
 (C1)-(C4), the MARF class, and the recession reduction (P7 of L167's proof)

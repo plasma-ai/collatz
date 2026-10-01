@@ -16,6 +16,8 @@ updated: 2026-07-23T22:25:32Z
 
 # Proof of L219 (the halo law)
 
+***
+
 Throughout, d in {+1, -1} is fixed; T = T_d is the signed shortcut
 map T(y) = y/2 (y even), (3y + d)/2 (y odd) on Z_2; parity means the
 image in Z/2. For a finite word V = (v_0, ..., v_{A-1}) with k ones,

@@ -17,6 +17,8 @@ updated: 2026-09-18T04:15:00Z
 
 # L29 (divergence dichotomy) — refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts: fresh

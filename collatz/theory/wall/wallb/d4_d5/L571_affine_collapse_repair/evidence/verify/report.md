@@ -15,6 +15,8 @@ updated: 2026-09-09T05:26:58Z
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report
 
+***
+
 Retained subject 1 of the four-claim batch fresh-context verification report of
 the independent verifier, recorded at commit 50226448 — the report
 the card's Tier 1 paragraph cites, charged to refute L571 frozen at the pin

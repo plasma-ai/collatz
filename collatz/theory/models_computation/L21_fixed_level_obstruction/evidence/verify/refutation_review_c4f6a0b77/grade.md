@@ -17,6 +17,8 @@ updated: 2026-09-18T13:45:00Z
 
 # L21 grade
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
 - **Report graded:** `report.md` in this folder
   (`collatz/theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review_c4f6a0b77/report.md`;

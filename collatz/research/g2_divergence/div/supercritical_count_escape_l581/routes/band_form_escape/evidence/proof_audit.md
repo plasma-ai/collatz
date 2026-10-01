@@ -13,6 +13,8 @@ updated: 2026-07-29T20:30:01Z
 
 # Candidate derivation of the band form (tier-0 lead record)
 
+***
+
 Fix a positive shortcut orbit tail and \(W\). Write
 \(A(N)=3^{O(N)}/2^N\), \(T_W=\{N\ge1:A(N)\le2^W\}\), and
 \[

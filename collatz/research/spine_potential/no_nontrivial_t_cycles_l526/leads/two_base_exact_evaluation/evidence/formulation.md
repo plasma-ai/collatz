@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation fixed before probing
 
+***
+
 Original survey lead: compute toy fiber vectors and phase ledgers, verify a
 classical no-3 q-Lucas/CSP control, then look for an exact `(2,3)`-deformed
 periodicity/reduction law; absence kills only the crude “visible toy law.”

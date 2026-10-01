@@ -13,6 +13,8 @@ updated: 2026-09-18T11:30:00Z
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/_proof
 
+***
+
 Throughout, T(x) = (3x+1)/2 for odd x and x/2 for even x on Z_{>=1};
 the odd points of a positive T-orbit are its successive odd values
 x_0, x_1, x_2, ..., related by the Syracuse form

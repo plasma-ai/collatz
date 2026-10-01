@@ -17,6 +17,8 @@ updated: 2026-09-18T13:45:00Z
 
 # Refutation-charge whole-claim review of L330 (frozen at c4f6a0b77)
 
+***
+
 ## Subject
 
 - Reviewer: fresh-context session, Claude Fable 5.1.

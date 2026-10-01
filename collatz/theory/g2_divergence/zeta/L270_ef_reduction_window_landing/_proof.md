@@ -16,6 +16,8 @@ updated: 2026-07-23T23:25:00Z
 
 # Proof of L270 (EF reduction and truncation error)
 
+***
+
 **Frame.** As in the statement: T_d on Z_2, itineraries W(y),
 branch constants C(V) and Delta(V) = 2^A - 3^k (odd, so invertible
 in Z_2), branch fixed points x_d(V) = d C(V)/Delta(V) in Z_2,

@@ -17,6 +17,8 @@ updated: 2026-07-31T03:37:04Z
 
 # The repaired same-event statement — formulation
 
+***
+
 Exact integer / `Fraction` arithmetic; no floating point in any
 decision path.
 

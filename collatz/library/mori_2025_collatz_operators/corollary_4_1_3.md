@@ -17,6 +17,8 @@ updated: 2026-09-09T20:34:51Z
 
 [[library/mori_2025_collatz_operators/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let H be a Hilbert space over C with dim H = ℵ_0 and complete orthonormal

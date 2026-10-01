@@ -17,6 +17,8 @@ updated: 2026-09-18T07:05:00Z
 
 # L29 refutation-charge review at cf5c9132f — materiality ruling on the read-set exposure
 
+***
+
 ## Subject
 
 - **Ruling grader:** a separately spawned fresh-context grader (Claude Fable 5.1),

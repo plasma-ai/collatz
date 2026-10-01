@@ -18,6 +18,8 @@ updated: 2026-07-24T22:43:46Z
 
 # Proof — L331 (the pre-payment ledger)
 
+***
+
 Conventions as on the claim page: T is the shortcut map, v_2 the
 2-adic valuation, D3_s(x) = max_{k >= 0} (3 v_2(T^k(x) + s) - 2k)
 for integer shifts s >= 1 (exact sups throughout, by the certified

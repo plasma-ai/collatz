@@ -11,6 +11,8 @@ updated: 2026-09-05T00:54:50Z
 
 # research/verification_obligations
 
+***
+
 These are gaps in verification and mathematical reconstruction. The owning
 pages hold the exact target statements and their standing. A repaired statement
 does not inherit a verdict on an earlier statement; a fragment's warrant does

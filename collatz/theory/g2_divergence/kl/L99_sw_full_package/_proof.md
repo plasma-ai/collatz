@@ -15,6 +15,8 @@ updated: 2026-07-23T20:55:10Z
 
 # Proof of L99 (S_W full package)
 
+***
+
 The argument is self-contained given the exact statements consumed from
 L49 (the witness construction and its Ax1-Ax3 verdicts), L96 (the backward
 package and the gauge lemma), and L97 (the engine floor). Section 1 restates

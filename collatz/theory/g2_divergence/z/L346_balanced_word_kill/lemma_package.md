@@ -14,6 +14,8 @@ updated: 2026-07-24T06:31:19Z
 
 # theory/g2_divergence/z/L346_balanced_word_kill/lemma_package
 
+***
+
 The input layer of [_proof.md](_proof.md): every lemma below is stated
 with exact constants and carries a machine leg under `evidence/util/`
 (`checks_core.py`, `checks_jaws.py`, `checks_gaps.py`,

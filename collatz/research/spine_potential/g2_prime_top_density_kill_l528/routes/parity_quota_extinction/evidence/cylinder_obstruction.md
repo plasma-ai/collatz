@@ -14,6 +14,8 @@ updated: 2026-07-31T06:36:26Z
 
 # Finite-cylinder obstruction for cone-aware operator definitions
 
+***
+
 This note records an obstruction to the finite-cylinder instantiation, not
 an impossibility theorem for arbitrary finite operators.
 

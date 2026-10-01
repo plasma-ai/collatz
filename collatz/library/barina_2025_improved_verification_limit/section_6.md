@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/barina_2025_improved_verification_limit/_index|Source digest]]
 
+***
+
 ## Reported result
 
 For the integer map `C(n) = n/2` when n is even and `C(n) = 3n+1` when n is odd, Barina reports that every positive integer `n < 2^71` eventually reaches 1. Section 6 gives the bound, and Table 10 dates attainment to January 15, 2025. The strict endpoint follows Table 10's formulation; no endpoint convention needs to be inferred from the phrase “up to.”

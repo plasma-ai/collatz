@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Tier-0 probe verdict
 
+***
+
 The classifier-layer sharpening survived.  Exhaustive translation-reduced
 enumeration covered 106,854 support sets of sizes 5 and 6 at the route's
 recorded inhabited orders `d=6,18,28`.  For every support, the exact rational

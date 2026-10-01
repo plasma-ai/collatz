@@ -18,6 +18,8 @@ updated: 2026-09-09T18:16:17Z
 
 [[library/ying_zheng_2022_bounded_remainder/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 1–2): for c ∈ (0, 1) and a sequence ω = (ω_n),

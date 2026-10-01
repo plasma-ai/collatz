@@ -17,6 +17,8 @@ updated: 2026-07-30T09:16:32Z
 
 # The finite frame rule proved across the horizon j = 10..13
 
+***
+
 **Standing: author-recorded, tier 0, audit open.** Candidate proof awaiting
 adversarial audit. Composes L618(i),(iii) (tier 0 candidate), L372 / Theorem CG
 (tier 0), L375(i) (tier 0), and L337 (tier 0) at their live ledger standing;

@@ -17,6 +17,8 @@ updated: 2026-07-23T23:20:00Z
 
 # Proof of L239 (corner reduction theorem)
 
+***
+
 ## 1. Setting and corner data
 
 Map convention: shortcut map C(n) = (3n+1)/2 for odd n, n/2 for even

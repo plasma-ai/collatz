@@ -15,6 +15,8 @@ updated: 2026-07-24T03:05:00Z
 
 # Proof of L197
 
+***
+
 Setting as in the claim: q = 3, T the shortcut map, R the MARF
 potential over (m, U_PRIMARY). The schedules read the start's
 2-adic potential: s2 is k(x) = c nu2(x+1), and its repair s2a is

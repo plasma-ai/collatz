@@ -17,6 +17,8 @@ updated: 2026-07-23T21:51:19Z
 
 # Proof of L54 (residue-classes + scaled-cutoffs route no-go)
 
+***
+
 Maps and objects as in the statement: charter map C (n/2 even,
 3n + 1 odd), the 3n - 1 sign mirror where named; Memb_m(x) and
 Within_m(x) as defined there. Throughout, an "odd step" from odd v

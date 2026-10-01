@@ -15,6 +15,8 @@ updated: 2026-07-29T14:30:41Z
 
 # Proof
 
+***
+
 Vocabulary and the anchor/clearance frame are
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s, cited, never
 re-derived: anchors, depths, exits, the closed anchor form of `Q_r`, the

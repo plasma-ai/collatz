@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/gf/L180_pinning_package/_proof
 
+***
+
 ## Setting
 
 As in

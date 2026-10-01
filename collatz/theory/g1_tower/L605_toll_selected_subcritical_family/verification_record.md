@@ -17,6 +17,8 @@ updated: 2026-08-04T23:27:19Z
 
 # theory/g1_tower/L605_toll_selected_subcritical_family/verification_record
 
+***
+
 An isolated fresh-context reviewer audited this card whole at
 commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the verdict was
 graded accepted. No tier move: the row entered and left at tier 0.

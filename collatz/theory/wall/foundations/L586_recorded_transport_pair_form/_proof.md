@@ -13,6 +13,8 @@ updated: 2026-07-29T23:28:42Z
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/_proof
 
+***
+
 ## Exact setting
 
 For \(c\in\{+1,-1\}\), let

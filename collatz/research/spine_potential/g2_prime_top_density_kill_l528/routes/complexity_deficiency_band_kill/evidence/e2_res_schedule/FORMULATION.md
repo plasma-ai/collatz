@@ -10,6 +10,8 @@ updated: 2026-07-30T19:16:11Z
 
 # P2 formulation fixed before execution
 
+***
+
 Original lead: **E2 re-materialization**.
 
 Probe exactly the plan's recipe.  Locate, in the repository history starting

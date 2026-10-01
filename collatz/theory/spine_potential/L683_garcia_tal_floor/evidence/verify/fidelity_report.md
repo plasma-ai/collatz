@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L683 whole-statement fidelity audit
 
+***
+
 - **Verifier:** an independent, fresh-context non-author.
 - **Frozen commit:** `7840f2ce30cbd07cdf88029c005e29590e612c18`
 - **Claim surfaces read from the freeze:** `math/lemmas.md` (L683 row),

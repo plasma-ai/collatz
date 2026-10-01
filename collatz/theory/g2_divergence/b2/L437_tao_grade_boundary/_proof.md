@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b2/L437_tao_grade_boundary/_proof
 
+***
+
 Setting per the statement: class A and Ax1-Ax3 per
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]]; Ax4/Ax5, class
 A+, and the derived lemmas (L1)-(L5) per

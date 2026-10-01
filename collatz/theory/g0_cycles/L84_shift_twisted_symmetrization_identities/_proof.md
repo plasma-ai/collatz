@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g0_cycles/L84_shift_twisted_symmetrization_identities/_index|..]]
 
+***
+
 ## Setting
 
 Fix an odd prime p != 3, a window length n >= 2, and weights

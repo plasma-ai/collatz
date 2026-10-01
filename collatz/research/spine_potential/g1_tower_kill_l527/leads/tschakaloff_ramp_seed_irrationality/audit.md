@@ -16,6 +16,8 @@ updated: 2026-07-30T10:37:49Z
 
 # Refutation-first author-chain audit of the derivation
 
+***
+
 Standing: candidate proof, tier 0. The audit below found no fatal gap, but it
 is still an author-chain audit rather than an independent fresh-context review.
 

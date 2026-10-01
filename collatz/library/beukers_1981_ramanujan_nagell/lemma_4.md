@@ -16,6 +16,8 @@ updated: 2026-09-09T17:59:05Z
 
 [[library/beukers_1981_ramanujan_nagell/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§1, page 390): F(a, β, γ, z) = 1 + (aβ/(1·γ)) z +

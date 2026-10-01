@@ -16,6 +16,8 @@ updated: 2026-09-09T20:39:32Z
 
 [[library/korobov_1972_sbornik/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting: as on [[library/korobov_1972_sbornik/theorem_4|Theorem 4]] — p

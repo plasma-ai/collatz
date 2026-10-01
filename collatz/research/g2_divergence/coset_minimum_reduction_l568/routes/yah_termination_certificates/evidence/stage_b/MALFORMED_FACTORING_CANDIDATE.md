@@ -14,6 +14,8 @@ updated: 2026-07-31T11:31:03Z
 
 # Candidate all-string factorization lemma for the 223-rule system
 
+***
+
 **Status: candidate proof awaiting independent adversarial audit.** This is a lead artifact, not a result of record.
 
 Let R be the exact rule list in `compact_typed_rules.json`. Let A be the generalized round system whose states are

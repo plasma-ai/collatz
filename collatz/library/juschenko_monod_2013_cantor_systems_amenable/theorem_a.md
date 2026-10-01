@@ -16,6 +16,8 @@ updated: 2026-09-09T17:51:03Z
 
 [[library/juschenko_monod_2013_cantor_systems_amenable/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 1 of the arXiv copy). A Cantor system (T, C) is a

@@ -16,6 +16,8 @@ updated: 2026-07-30T18:38:14Z
 
 # L302 -- proof
 
+***
+
 The claim has two layers: the exact facts of the reconstruction
 M1-M5 (proved below), and the classification verdict assembled from
 them (the two-leg argument at the end). Throughout, q is odd,

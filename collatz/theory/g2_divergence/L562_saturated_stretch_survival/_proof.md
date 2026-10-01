@@ -15,6 +15,8 @@ updated: 2026-07-27T00:00:00Z
 
 [[theory/g2_divergence/L562_saturated_stretch_survival/_index|..]]
 
+***
+
 Let \(x_i\in\{0,1\}\) denote digit \(i\) of \(x\), counted from the least
 significant digit.  Thus an odd \(L\)-bit integer has
 \(x_0=x_{L-1}=1\).  Brackets \([P]\) denote \(1\) when \(P\) is true and \(0\)

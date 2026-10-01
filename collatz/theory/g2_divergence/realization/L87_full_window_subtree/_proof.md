@@ -17,6 +17,8 @@ updated: 2026-07-23T21:43:19Z
 
 # L87 — proof
 
+***
+
 The windowed full-window subtree W_h: an explicit stationary exact
 subsystem of the backward tree of 1 with deterministic per-node
 structure, a complete pruned enumeration, an exact counting

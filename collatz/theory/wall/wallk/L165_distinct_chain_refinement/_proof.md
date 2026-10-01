@@ -16,6 +16,8 @@ updated: 2026-07-23T22:27:09Z
 
 # Proof of L165 (distinct-chain window refinement)
 
+***
+
 Throughout, q is odd, q >= 3, and the map is the charter family
 M_{q,-1} in Syracuse block form: S(v) = (qv - 1)/2^(v_2(qv - 1)) on
 odd v. A backward chain of depth r is (v_0, ..., v_r), positive

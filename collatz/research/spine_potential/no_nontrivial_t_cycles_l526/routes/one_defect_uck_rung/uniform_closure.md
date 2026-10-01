@@ -13,6 +13,8 @@ updated: 2026-09-07T11:36:01Z
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/uniform_closure
 
+***
+
 This is the complete candidate closure argument for the
 [one-defect transfer sketch](wronskian_transfer.md). The argument is
 author-recorded, tier 0, and has not received independent verification.

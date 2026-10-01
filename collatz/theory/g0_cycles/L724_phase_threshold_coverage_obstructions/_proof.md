@@ -10,6 +10,8 @@ updated: 2026-09-13T13:21:26Z
 
 # theory/g0_cycles/L724_phase_threshold_coverage_obstructions/_proof
 
+***
+
 Put q=2/3, D_0=0, D_j=delta_1+...+delta_j and
 E_j=h_0+...+h_(j-1). For nu>=1 define
 

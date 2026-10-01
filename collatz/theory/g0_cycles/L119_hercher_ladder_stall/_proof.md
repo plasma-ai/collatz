@@ -18,6 +18,8 @@ updated: 2026-07-23T17:39:29Z
 
 # Proof of L119 (Hercher ladder stall)
 
+***
+
 Conventions: shortcut map T(x) = (3x+1)/2 for odd x, x/2 for even
 (Hercher's operator C); an m-cycle is a nontrivial cycle with exactly
 m local minima n_1, ..., n_m (cyclic order), K its odd-member count,

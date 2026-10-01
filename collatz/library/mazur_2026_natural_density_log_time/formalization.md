@@ -19,6 +19,8 @@ updated: 2026-09-10T01:22:50Z
 
 [[library/mazur_2026_natural_density_log_time/_index|Source digest]]
 
+***
+
 ## What the paper says about its formalization
 
 Section 8 (page 16) names the paper-facing import

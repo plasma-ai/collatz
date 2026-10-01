@@ -13,6 +13,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Formulation fixed before execution
 
+***
+
 Original lead: **`(U′)`: for every slack, every reachable plus-lane state has a finite credit-bounded all-odd subtree; the twin has an infinite `b=1` ray.**
 
 Sharpening actually probed (verbatim):

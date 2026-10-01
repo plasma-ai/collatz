@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/_index|..]]
 
+***
+
 Frozen commit:
 `db7d3fb5d358295e5e49e1f8e8e678aa54331423`.  The verifier extracted every
 target from that commit and did not read a working-tree target.  The preserved

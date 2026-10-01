@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L393(a)+(b) kernel content — hypothesis-form fragment, permanent plain decls
 
+***
+
 Kernel content for **clauses (a) and (b)** of L393 — the EXACT
 FACTORIZATION and FAKE-DIV sentences of
 `math/g2_divergence/L393_exact_factorization/_index.md` (the live row is

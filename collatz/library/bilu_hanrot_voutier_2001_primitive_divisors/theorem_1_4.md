@@ -15,6 +15,8 @@ updated: 2026-09-09T15:23:06Z
 
 [[library/bilu_hanrot_voutier_2001_primitive_divisors/_index|Source digest]]
 
+***
+
 ## Statement
 
 As printed on page 6 of the report: "Theorem 1.4 Every integer n > 30 is

@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L683 statement-correspondence note (repaired draft — Tier 0)
 
+***
+
 ## Standing and scope
 
 **Candidate proof awaiting adversarial audit; Tier 0, author-recorded.** This

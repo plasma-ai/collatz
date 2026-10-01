@@ -18,6 +18,8 @@ updated: 2026-09-18T08:30:40Z
 
 # L577 read-set exposure: materiality ruling
 
+***
+
 Ruling by a separately spawned fresh-context grader (Claude Fable 5.1) on the
 read-set exposure in the filed independent review of L577. Read set for this
 ruling, in the detached checkout at `f75ee811c`: `wiki/verification.md`

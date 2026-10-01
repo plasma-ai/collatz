@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L571 — adopted keeper legs of the independent verification
 
+***
+
 The three legs of the batch fresh-context verification's harness whose
 refutation-failed pass carries this row's tier (the card's tier
 paragraph holds the grading record), adopted here as the claim-local

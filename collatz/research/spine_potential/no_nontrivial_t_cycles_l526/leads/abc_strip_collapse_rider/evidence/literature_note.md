@@ -14,6 +14,8 @@ updated: 2026-07-30T03:32:21Z
 
 # Primary-source scope audit
 
+***
+
 Current arXiv source `2306.15284v2` (revised 2025-10-21) was downloaded as data
 and not compiled.
 

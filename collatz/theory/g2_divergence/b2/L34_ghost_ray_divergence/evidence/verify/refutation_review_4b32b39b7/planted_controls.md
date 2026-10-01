@@ -14,6 +14,8 @@ updated: 2026-09-18T21:15:24Z
 
 # Planted-control mutations of the author's evidence/main.py (copies; the extraction is untouched)
 
+***
+
 ## P1
 < E_NUM, E_DEN = 271828183, 10 ** 8
 > E_NUM, E_DEN = 28, 10

@@ -16,6 +16,8 @@ updated: 2026-07-23T21:18:13Z
 
 # Proof of L83 (asymptotic size floor at 0.84)
 
+***
+
 Setting and notation as in the
 [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|claim statement]]:
 C is the charter map (C(n) = n/2 for even n, 3n + 1 for odd n), T the

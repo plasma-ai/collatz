@@ -18,6 +18,8 @@ updated: 2026-07-23T21:29:56Z
 
 # Proof of L153 (offset sum telescope)
 
+***
+
 The statement is in [_index.md](_index.md). Everything used is
 defined and proved here.
 

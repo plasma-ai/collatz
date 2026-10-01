@@ -18,6 +18,8 @@ updated: 2026-07-23T21:33:47Z
 
 # L131 — proof
 
+***
+
 One negation involution, three formalisms. The theorem proved on
 this page is the chain-coordinate transport (Lemma 1) and its
 consequences: the count identity, the one-point boundary law for the

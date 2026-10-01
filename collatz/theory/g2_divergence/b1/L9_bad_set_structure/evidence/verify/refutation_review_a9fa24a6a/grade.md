@@ -18,6 +18,8 @@ updated: 2026-09-18T04:30:00Z
 
 # Grade — L9 (bad set structure) refutation-charge whole-claim review
 
+***
+
 **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
 Role: grader under the verification contract (`wiki/verification.md`,
 "Grading and claim standing"); distinct from the author and from the

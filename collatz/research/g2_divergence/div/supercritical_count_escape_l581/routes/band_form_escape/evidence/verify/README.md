@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Independent fresh-context pass: L581 `band_form_escape`
 
+***
+
 ## Result
 
 No refuting defect was found in the frozen route candidate.  The four-step

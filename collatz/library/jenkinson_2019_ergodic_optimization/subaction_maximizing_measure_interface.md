@@ -12,6 +12,8 @@ updated: 2026-09-14T20:53:27Z
 
 # library/jenkinson_2019_ergodic_optimization/subaction_maximizing_measure_interface
 
+***
+
 Jenkinson's survey supplies a precise interface between invariant-measure
 maximization and a potential corrected by an additive coboundary. Its support
 conclusions concern maximizing invariant probability measures. They do not

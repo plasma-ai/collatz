@@ -17,6 +17,8 @@ updated: 2026-09-18T04:20:00Z
 
 # Root countersign of the L611 booking
 
+***
+
 **Provenance.** Lines 1700-1711 of
 `3feb4bdb5:.fractal/<the parent node>/memory/audits.md` (the parent node's
 audit page; the excerpt is the second item under the heading "Countersigns

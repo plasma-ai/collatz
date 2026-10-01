@@ -14,6 +14,8 @@ updated: 2026-09-07T00:00:00Z
 
 [[library/mazur_2026_positive_density_log_time/_index|Source digest]]
 
+***
+
 ## Public statement and interpretation
 
 The public entry module is `CollatzPositiveDensity.lean`. Its

@@ -17,6 +17,8 @@ updated: 2026-07-23T23:27:45Z
 
 # Proof of L336 (THEOREM UC, the undercut ledger)
 
+***
+
 Conventions, the window/anchor calculus, and the certificate
 inventory are those of the claim statement; the setting is that of
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332]]

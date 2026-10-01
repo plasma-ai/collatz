@@ -17,6 +17,8 @@ updated: 2026-09-18T13:40:00Z
 
 # Grade of the L13 refutation-charge review
 
+***
+
 - **Grader:** separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author of L13 and L12 and from the reviewer; given only
   this grading assignment.

@@ -17,6 +17,8 @@ updated: 2026-07-23T23:55:00Z
 
 # L472 -- proof
 
+***
+
 Setting as on
 [[theory/wall/value_floors/L312_mean_lag_floor/_index|L312]] with the
 cap at 3; c = log2(124/41) exactly, as integer pairs. Note

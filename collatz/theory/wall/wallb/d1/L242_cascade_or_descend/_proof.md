@@ -16,6 +16,8 @@ updated: 2026-07-24T00:39:32Z
 
 # Proof of L242 (cascade-or-descend)
 
+***
+
 All lemma labels are [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]'s;
 window notation as in the statement (off-base pd window from s to
 s + N, O odd steps, Delta v the checkpoint depth change).

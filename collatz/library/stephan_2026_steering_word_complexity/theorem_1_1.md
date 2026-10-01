@@ -16,6 +16,8 @@ updated: 2026-09-09T18:05:16Z
 
 [[library/stephan_2026_steering_word_complexity/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 1–3). With m_n = round((3/2)^n) and ε_n = (3/2)^n − m_n ∈

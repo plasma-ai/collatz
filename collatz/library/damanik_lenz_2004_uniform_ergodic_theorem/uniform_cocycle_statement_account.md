@@ -12,6 +12,8 @@ updated: 2026-09-14T10:55:37Z
 
 # library/damanik_lenz_2004_uniform_ergodic_theorem/uniform_cocycle_statement_account
 
+***
+
 This is an author-recorded statement account of David Damanik and Daniel
 Lenz, *A Condition of Boshernitzan and Uniform Convergence in the
 Multiplicative Ergodic Theorem*, arXiv:math/0403190v1 [math.DS],

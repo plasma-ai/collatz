@@ -10,6 +10,8 @@ updated: 2026-07-31T15:26:17Z
 
 # Candidate proof of the H1 obligation for the W_F skeleton
 
+***
+
 Tier-0 lead argument, adversarially checked here; it discharges only obligation (i), not DIV*, factor complexity, or integer realizability.
 
 Put `lambda=log_2 3`, `delta=lambda-1`, `beta=3-lambda`. Thus `0<delta<1`, `1<beta<2`, and `lambda<5/3` because `3^3=27<32=2^5`. At stage parameter `j`, choose `g_j` nearest to `(j-4)/beta`, as in the finite reconstruction. A gap has the form `00 + g_j cells + 00`; every cell has length 3 and exactly one 1. Its length and margin loss are

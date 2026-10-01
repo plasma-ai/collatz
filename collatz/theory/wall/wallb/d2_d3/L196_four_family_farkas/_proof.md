@@ -14,6 +14,8 @@ updated: 2026-07-24T02:32:33Z
 
 # Proof of L196
 
+***
+
 Setting as in the claim: q = 3, T the shortcut map, R the MARF
 potential over (m, U_PRIMARY), s1 the schedule k(x) = floor(c log2 x)
 with rational c = p/q' in (0, 1). Suppose (R, delta > 0, n0) were a

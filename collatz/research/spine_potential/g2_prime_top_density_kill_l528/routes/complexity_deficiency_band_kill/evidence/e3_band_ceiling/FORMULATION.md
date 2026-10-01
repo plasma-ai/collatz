@@ -16,6 +16,8 @@ updated: 2026-07-31T03:37:04Z
 
 # Greedy-band cubic-complexity leg
 
+***
+
 The proof target is the exact owed lane A lemma: for every fixed
 `c > 0`, the gap-one depth-`{1,2}` greedy word tracking
 `rho_j = c log2(j+2) + O(1)` has parity-factor complexity `O_c(N^3)`.

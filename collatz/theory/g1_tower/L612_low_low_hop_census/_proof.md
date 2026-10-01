@@ -13,6 +13,8 @@ updated: 2026-07-30T07:37:07Z
 
 # Proof
 
+***
+
 Fix a positive shortcut-\(T\) orbit and use the anchor notation of
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]].  A \(W\)-hop
 chain has depths \(d_0,\ldots,d_W\), gaps

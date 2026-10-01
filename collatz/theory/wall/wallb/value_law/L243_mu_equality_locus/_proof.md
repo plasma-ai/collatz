@@ -15,6 +15,8 @@ updated: 2026-07-23T23:15:58Z
 
 # Proof of L243 (mu-equality locus of the trailing-one ladder)
 
+***
+
 Conventions as in the statement; all chain, word, rho, and census
 objects as fixed on
 [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]].

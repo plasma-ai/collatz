@@ -18,6 +18,8 @@ updated: 2026-07-24T01:34:38Z
 
 # Proof of L313 (the critical-line residue routing)
 
+***
+
 The statement being proved is the `statement:` field of
 [_index.md](_index.md). Sections 1-8 prove it; appendices A and B
 carry the two folded waypoints (provenance and consumption riders

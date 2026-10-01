@@ -17,6 +17,8 @@ updated: 2026-09-17T10:05:17Z
 
 # Evidence for carry_nonstabilization_principle
 
+***
+
 `resolve_battery.py` — stdlib-only exact battery (397,513 exit-determining
 checks; no float in any assertion; horizons fixed and printed):
 

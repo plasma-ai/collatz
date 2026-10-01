@@ -13,6 +13,8 @@ updated: 2026-09-15T07:11:15Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions/weight_length_transfer
 
+***
+
 This page derives the translation in the [dictionary](./_index.md).
 All arguments are author-recorded. The conditional equivalence below does not
 use a sharp upper-bound theorem. The separate

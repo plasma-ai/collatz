@@ -16,6 +16,8 @@ updated: 2026-07-23T19:03:50Z
 
 # Proof (Lemma D2-1, decided by exact certificate)
 
+***
+
 Fix an instance (K, m) with K in {1,2,3,4,6,8,10,12} and m in {0,2},
 on the T map with c = +1, gauge-fixed alpha >= 1. A degree <= 2
 candidate q is a quadratic form in the window coordinates; it beats

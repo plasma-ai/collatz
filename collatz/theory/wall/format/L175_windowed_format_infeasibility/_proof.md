@@ -17,6 +17,8 @@ updated: 2026-07-23T23:08:07Z
 
 # L175 -- proof
 
+***
+
 **Theorem.** Let T_q be the C1 = 0 windowed level-3 operator of
 [[theory/wall/format/L160_windowed_format_recomputation/_index|L160]] on
 nonnegative vectors over U27 = (Z/27)^x, in either sign gauge:

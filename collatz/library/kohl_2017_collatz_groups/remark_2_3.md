@@ -17,6 +17,8 @@ updated: 2026-09-09T18:08:05Z
 
 [[library/kohl_2017_collatz_groups/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (pages 1–2). G_T = ⟨τ_{0(2),1(2)}, τ_{1(2),2(4)}, τ_{1(4),2(6)}⟩ is

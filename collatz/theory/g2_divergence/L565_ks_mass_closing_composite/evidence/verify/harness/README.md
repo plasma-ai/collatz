@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L565 independent attack harness
 
+***
+
 From the repository root, reconstruct the frozen input in a new temporary
 `<scratch>` directory (replace that placeholder in the commands):
 

@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # L260 whole-statement fidelity audit: `Collatz.L260.claim` against the card statement
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Role: independent

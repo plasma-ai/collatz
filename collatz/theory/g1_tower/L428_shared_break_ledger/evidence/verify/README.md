@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L428-repair independent attack harness
 
+***
+
 Exact rerun from the repository root:
 
 ```sh

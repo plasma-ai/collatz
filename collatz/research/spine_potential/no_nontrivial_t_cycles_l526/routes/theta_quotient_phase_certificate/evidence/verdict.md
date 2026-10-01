@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Tier-0 probe verdict
 
+***
+
 The theta quotient survived the toy-scale phase test and was strongly
 non-flat.  At all three corner-format models, the actual phase `t=0` is
 avoiding and the aggregate upper interval is below 1 at every tested scale:

@@ -13,6 +13,8 @@ updated: 2026-09-13T08:35:36Z
 
 # Theorem 2.1 — three-symbol tag reduction
 
+***
+
 **Source.** Liesbeth De Mol, *Tag systems and Collatz-like functions*, held
 17-page manuscript dated 22 October 2007, section 2.1, **PDF pp. 7-8**, ending
 before section 2.2. The statement and construction are on p. 7; the step counts,

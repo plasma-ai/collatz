@@ -16,6 +16,8 @@ updated: 2026-07-23T23:19:05Z
 
 # L311 -- proof
 
+***
+
 This cannot work, and here is exactly why. Setting as on
 [[theory/wall/value_floors/L310_blindness_boundary/_index|L310]]; write
 s_0 < s_1 < ... for the coast anchors of an orbit tail.

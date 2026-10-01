@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|..]]
 
+***
+
 Write alpha = log2 3. The fence is the statement's: canonical
 faces-only inventory, shift menu {2, 4, 6, ...}, sterility triples
 {2,4,6}, {8,10,12}, ..., placement P unrestricted. Each leg is

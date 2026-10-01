@@ -16,6 +16,8 @@ updated: 2026-07-24T12:20:00Z
 
 # L349: proofs
 
+***
+
 Notation as on [[theory/g0_cycles/L375_c1_kernel/_index|L375]]: a word w of
 shape (length) r with letters e_1, ..., e_r >= 1 and letter sum
 E(w) = E has

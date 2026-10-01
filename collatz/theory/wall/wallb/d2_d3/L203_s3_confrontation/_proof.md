@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/wall/wallb/d2_d3/L203_s3_confrontation/_proof
 
+***
+
 Setting as on the claim page: q = 3 (T(x) = (3x+1)/2 odd, x/2 even;
 general-q displays are mechanism notes), template (K, m, U) with
 K >= 2, U = U_PRIMARY committed, general finite U under the

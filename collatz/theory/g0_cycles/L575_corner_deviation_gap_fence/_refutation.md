@@ -14,6 +14,8 @@ updated: 2026-07-29T19:48:53Z
 
 # theory/g0_cycles/L575_corner_deviation_gap_fence/_refutation
 
+***
+
 ## The false clause
 
 The statement asserts, as an unconditional equivalent of the orbit

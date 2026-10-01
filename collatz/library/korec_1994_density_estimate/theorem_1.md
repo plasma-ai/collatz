@@ -11,6 +11,8 @@ updated: 2026-09-11T03:01:46Z
 
 # library/korec_1994_density_estimate/theorem_1
 
+***
+
 Ivan Korec, *A density estimate for the 3x+1 problem*, *Mathematica Slovaca*
 **44** (1994), no. 1, 85–89. The statement is **Theorem 1**, with its set
 displayed as **(2)**, on journal page 85 of the

@@ -16,6 +16,8 @@ updated: 2026-07-24T00:38:53Z
 
 # Proof of L363 (rotation-constant budget: M2 at A = 3 strict)
 
+***
+
 Everything below is exact integer and rational arithmetic; L3 =
 log2 3 appears only through integer power comparisons and the two
 classical convergent facts re-derived in step 0.

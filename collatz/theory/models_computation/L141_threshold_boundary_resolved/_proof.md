@@ -17,6 +17,8 @@ updated: 2026-07-23T18:49:24Z
 
 # Proof of L141 (threshold boundary resolved)
 
+***
+
 Conventions as on
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]],
 [[theory/models_computation/L139_tie_forcing_theorem/_index|L139]],

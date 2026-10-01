@@ -18,6 +18,8 @@ updated: 2026-07-30T17:33:52Z
 
 # The renewal selector at adjacent, two-step, and fixed horizon
 
+***
+
 **Standing: tier 0; one independent fresh-context adversarial verification
 cycle survived** — that independent verification returned
 **refutation-failed** for the page's three conditional selector

@@ -16,6 +16,8 @@ updated: 2026-09-18T00:36:14Z
 
 # L577 refutation-charge review report at 3b0c8dd0
 
+***
+
 **Provenance.** Copied from
 `c26b4d87c:.fractal/<the reviewer's node>/REPORT.md` (1525 lines; an
 identical copy sat at `report/verdict_report.md` on the same node; both were

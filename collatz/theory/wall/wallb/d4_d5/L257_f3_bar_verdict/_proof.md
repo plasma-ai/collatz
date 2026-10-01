@@ -17,6 +17,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/d4_d5/L257_f3_bar_verdict/_index|..]]
 
+***
+
 Conventions as in the statement (charter family, Syracuse at q = 3,
 INTO-1 chains, ORBIT words). The five-leg admission bar and the
 leg-(iii) T1/T2/T3 protocol are the program's, stated on

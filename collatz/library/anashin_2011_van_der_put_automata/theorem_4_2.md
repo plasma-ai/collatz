@@ -12,6 +12,8 @@ updated: 2026-09-11T03:13:23Z
 
 # library/anashin_2011_van_der_put_automata/theorem_4_2
 
+***
+
 Vladimir Anashin, *Automata finiteness criterion in terms of van der Put
 series of automata functions*, arXiv:1112.5089v1 [cs.FL], 21 December 2011.
 The [[library/anashin_2011_van_der_put_automata/_index|source digest records the

@@ -12,6 +12,8 @@ updated: 2026-09-11T01:51:40Z
 
 # library/terras_1976_stopping_time_problem/theorem_1_2
 
+***
+
 **Source.** Riho Terras, *A stopping time problem on the positive integers*,
 Acta Arith. 30 (1976), 241-252. Theorem 1.2 starts on printed p. 242 and its
 proof continues on p. 243; Corollaries 1.3 and 1.4 are on p. 243. These are

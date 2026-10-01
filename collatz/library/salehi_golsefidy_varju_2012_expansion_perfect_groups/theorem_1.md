@@ -12,6 +12,8 @@ updated: 2026-09-11T09:58:25Z
 
 # library/salehi_golsefidy_varju_2012_expansion_perfect_groups/theorem_1
 
+***
+
 Alireza Salehi Golsefidy and Péter P. Varjú, *Expansion in perfect groups*,
 [held primary](salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf),
 Theorem 1, printed p. 2 (zero-based PDF index 1). The first page bears

@@ -18,6 +18,8 @@ updated: 2026-07-23T21:35:15Z
 
 # Proof of L66 (no affine linearization)
 
+***
+
 Conventions and orbit bookkeeping as in the statement: C is the
 charter map on Z_2; for a C-orbit (n_t), b_t is the parity, a_k / e_k
 count odd / even steps t < k, and 2^(e_k) n_k = 3^(a_k) n_0 + rho_k

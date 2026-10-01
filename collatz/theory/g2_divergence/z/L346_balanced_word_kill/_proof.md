@@ -12,6 +12,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/z/L346_balanced_word_kill/_proof
 
+***
+
 The lemma package ([lemma_package.md](lemma_package.md)) prices
 Sturmian divergence words and kills all slopes below 0.9130901, plus
 the characteristic phase at every slope; the residue it left --

@@ -16,6 +16,8 @@ updated: 2026-09-09T18:16:17Z
 
 [[library/eliahou_verger_gaugry_2025_cras/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting: T : N → N is the Collatz function of display (1) (page 330),

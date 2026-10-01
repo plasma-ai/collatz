@@ -18,6 +18,8 @@ updated: 2026-07-31T12:05:00Z
 
 # The q-ladder reach boundary, candidate proofs
 
+***
+
 Everything on this page is tier 0 (author-recorded); each statement
 carries its own rung label. Every irrationality statement is conditional
 on the published Vaananen-Wallisser theorem (Manuscripta Math. 65 (1989)

@@ -18,6 +18,8 @@ updated: 2026-07-23T21:22:19Z
 
 # Proof of L234 (the wall datum is a point)
 
+***
+
 Conventions as in the statement: M_{q,c} is the block family on odd
 integers, x -> (qx + c)/2^{e_{q,c}(x)} with e_{q,c}(x) = v_2(qx + c),
 q odd >= 3, c in {+1, -1}. All congruences are exact integer

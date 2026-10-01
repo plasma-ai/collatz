@@ -14,6 +14,8 @@ updated: 2026-07-26T00:00:00Z
 
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|..]]
 
+***
+
 Only clause (e) is proved here. Clauses (a)--(d) are relocated at recorded
 standing and carry the external warrant the claim's standing paragraph
 discloses; this page adds nothing to them.

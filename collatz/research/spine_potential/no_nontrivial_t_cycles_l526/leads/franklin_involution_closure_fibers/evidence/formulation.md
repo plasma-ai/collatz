@@ -12,6 +12,8 @@ updated: 2026-07-31T15:11:55Z
 
 # Formulation actually probed
 
+***
+
 ## Survey lead (original)
 
 > Find a signed enriched configuration space whose signed count equals the

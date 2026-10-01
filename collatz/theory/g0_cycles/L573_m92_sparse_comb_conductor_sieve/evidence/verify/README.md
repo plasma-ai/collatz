@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L573 independent verifier
 
+***
+
 This harness independently audits frozen commit
 `cc80536bce517002b68f5ef7319a0ccdbaa940da`, claim L573. It imports no author
 code in its independent legs.

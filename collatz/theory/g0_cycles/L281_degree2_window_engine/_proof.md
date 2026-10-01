@@ -18,6 +18,8 @@ updated: 2026-07-23T18:05:31Z
 
 # Proof of L281 (degree-2 window engine)
 
+***
+
 ## Setting
 
 Map: the 2-branch map T_c on positive integers, c = +-1: odd

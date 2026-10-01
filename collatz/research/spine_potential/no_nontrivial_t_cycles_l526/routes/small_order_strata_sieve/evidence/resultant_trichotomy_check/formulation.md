@@ -14,6 +14,8 @@ updated: 2026-07-31T16:10:51Z
 
 # Probed formulation
 
+***
+
 Use the route's cyclotomic toy systems Phi_d(T) = 0, d in {6, 18, 28}.
 For relation polynomial R, compute the exact Sylvester resultant and
 classify three cases: R = 0 (global), Res(Phi_d, R) != 0 (exceptional

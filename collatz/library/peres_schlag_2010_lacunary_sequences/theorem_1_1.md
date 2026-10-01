@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # Theorem 1.1
 
+***
+
 Source: [[library/peres_schlag_2010_lacunary_sequences/_index|Peres–Schlag]],
 arXiv:0706.0223v1, p. 2, with Problem A on p. 1.
 

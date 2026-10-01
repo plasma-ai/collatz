@@ -17,6 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record
 
+***
+
 This is the record of the **first** independent, non-author,
 fresh-context, refutation-charged cycle on the AP-ramp candidate — the
 cycle the second-cycle record in this directory's `_index.md` counts

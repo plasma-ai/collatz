@@ -16,6 +16,8 @@ updated: 2026-07-31T03:37:04Z
 
 # Exact composition obstruction
 
+***
+
 **Ladder label: candidate proof awaiting adversarial audit.**
 
 Let \(O\) be the number of `1` symbols and \(N\) the total number of

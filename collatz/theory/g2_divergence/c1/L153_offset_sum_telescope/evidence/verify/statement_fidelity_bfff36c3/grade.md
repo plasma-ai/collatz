@@ -10,6 +10,8 @@ updated: 2026-09-17T20:45:00Z
 
 # Grade: L153 whole-statement fidelity audit (`Collatz.L153.claim`)
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; given only this
 assignment, the law pages, the report, and the frozen subject.

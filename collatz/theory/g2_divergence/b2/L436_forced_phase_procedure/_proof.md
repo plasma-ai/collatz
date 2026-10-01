@@ -14,6 +14,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/g2_divergence/b2/L436_forced_phase_procedure/_proof
 
+***
+
 Setting per the statement: Level-M members with modulus 2^j
 ([[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]]'s
 family), and the fold algebra (C)/(R) of

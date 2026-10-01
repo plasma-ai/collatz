@@ -17,6 +17,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/lothaire_2002_algebraic_combinatorics_words/_index|Source digest]]
 
+***
+
 ## Statement
 
 Definitions (chapter file pages 41–42). Words are over A = {0, 1}. The

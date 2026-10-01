@@ -16,6 +16,8 @@ updated: 2026-07-24T02:00:00Z
 
 # Proof of L299 (the M = 3 re-certification ramp)
 
+***
+
 Notation as in the statement: interior offsets 1..m, m = N - 1; a
 legal word has offset 1 even, maximal 1-runs r_1, ..., r_t at entry
 offsets k_1 < ... < k_t with lengths L_i <= 3 and 3 L_i <= 2 k_i.

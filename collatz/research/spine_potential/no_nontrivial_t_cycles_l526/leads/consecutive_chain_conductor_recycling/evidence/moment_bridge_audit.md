@@ -17,6 +17,8 @@ updated: 2026-08-01T01:47:30Z
 
 # What the consecutive-chain reduction does and does not buy
 
+***
+
 The exact algebra replaces all nonconsecutive recycling congruences for a
 fixed odd prime power by consecutive-block congruences.  This reduces the
 description of **repeat hits**.  It does not, by itself, identify the lcm

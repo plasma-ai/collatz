@@ -15,6 +15,8 @@ updated: 2026-07-31T16:58:06Z
 
 # Draft definition: defect-ledger cell rewrites and a uniform normal family
 
+***
+
 Fix integers `1 <= K < A` with
 `Delta = 2^A - 3^K != 0`. Let `M` be a finite signed multiset of pairs
 `(a,b) in Z_{>=0}^2`; a pair denotes the integer monomial `2^a 3^b`, and

@@ -14,6 +14,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L568 disjoint verifier harness
 
+***
+
 This harness is the verdict-carrying reproduction leg for the frozen L568
 commission at pin `363fde285d4b853069cfe1c820ea5d7b50278498`. It uses only
 Python standard-library arbitrary-precision integers. It imports no code

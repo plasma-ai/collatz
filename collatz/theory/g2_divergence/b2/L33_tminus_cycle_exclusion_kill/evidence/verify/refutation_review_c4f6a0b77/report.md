@@ -17,6 +17,8 @@ updated: 2026-09-18T13:38:46Z
 
 # Review report: L33 (T-minus cycle-exclusion kill), refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1.

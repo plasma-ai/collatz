@@ -11,6 +11,8 @@ updated: 2026-09-11T03:47:21Z
 
 # library/tao_2019_almost_all_orbits/remark_1_18
 
+***
+
 Source: Terence Tao, *Almost all orbits of the Collatz map attain almost
 bounded values*, arXiv:1909.03562v7, 16 July 2026. The
 [held PDF](tao_2019_almost_all_orbits.pdf) is identified byte-for-byte on the

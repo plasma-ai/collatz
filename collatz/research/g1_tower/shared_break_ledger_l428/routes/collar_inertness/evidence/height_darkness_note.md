@@ -16,6 +16,8 @@ updated: 2026-07-29T15:45:30Z
 
 # research/g1_tower/shared_break_ledger_l428/routes/collar_inertness/evidence/height_darkness_note
 
+***
+
 ## Height-darkness pricing (why the machinery cannot reach the bulk; the obstruction stated to be sharpened)
 
 **The theorem-shape, own voice.** Let (d, m) be an anchor with h = h(m).

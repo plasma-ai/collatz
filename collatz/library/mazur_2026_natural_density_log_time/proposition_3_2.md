@@ -17,6 +17,8 @@ updated: 2026-09-09T23:13:06Z
 
 [[library/mazur_2026_natural_density_log_time/_index|Source digest]]
 
+***
+
 ## Statement
 
 For t ∈ R let ‖t‖_{R/Z} = inf_{k ∈ Z} |t − k| (Section 3.1, page 6). The

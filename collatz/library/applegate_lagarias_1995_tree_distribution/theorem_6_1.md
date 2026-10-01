@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/applegate_lagarias_1995_tree_distribution/_index|Source digest]]
 
+***
+
 Use the shortcut map `T(n)=n/2` for even integers and `(3n+1)/2` for odd
 integers. A depth-`k` inverse tree rooted at `a` unrolls cycles, so the same
 integer label can occur at different levels. Prune every node divisible by 3,

@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Zone-II independent verifier harness
 
+***
+
 This is the runnable verifier-side harness for the artifact pinned at
 `8c826aa4b8410e5b7d226684be1f33d2228056a4`. It was written from the frozen
 card's definitions, not copied from the author's probe code.

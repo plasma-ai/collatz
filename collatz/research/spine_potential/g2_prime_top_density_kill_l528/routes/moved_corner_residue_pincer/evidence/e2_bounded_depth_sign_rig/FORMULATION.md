@@ -17,6 +17,8 @@ updated: 2026-07-31T03:37:04Z
 
 # Formulation fixed before the run
 
+***
+
 Arithmetic is exact Python integer / `fractions.Fraction` arithmetic.
 
 ## Gate falsifier

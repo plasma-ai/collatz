@@ -12,6 +12,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-3 malformed-string audit registered before computation
 
+***
+
 Attack the next named gap directly on the generated 223-rule system. Mechanically check every rule for the syntactic invariants needed by a controller-factorization proof:
 
 - each rule has exactly one controller on each side (no controller creation, loss, duplication, or crossing);

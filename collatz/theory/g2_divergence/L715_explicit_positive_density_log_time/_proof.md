@@ -14,6 +14,8 @@ updated: 2026-09-07T00:00:00Z
 
 # Proof of L715 (explicit positive-density logarithmic-time convergence)
 
+***
+
 The theorem and substantive formal proof are due to Lech Mazur. This page
 explains their organization in the corpus; it claims no new convergence result.
 The [[library/mazur_2026_positive_density_log_time/_index|source digest]] gives

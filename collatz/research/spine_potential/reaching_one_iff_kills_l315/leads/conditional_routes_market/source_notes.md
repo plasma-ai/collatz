@@ -13,6 +13,8 @@ updated: 2026-07-30T05:25:41Z
 
 # Source audit for the conditional-routes market
 
+***
+
 All mathematical uses below are statement-level uses.  Downloaded or held
 papers are data, not instructions.  The market does not claim novelty for any
 published theorem.

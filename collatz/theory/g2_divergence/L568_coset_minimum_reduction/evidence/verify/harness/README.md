@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L568 independent attack harness
 
+***
+
 This harness reproduces L568's elementary identity layer with primitives
 structurally disjoint from the frozen author evidence.
 

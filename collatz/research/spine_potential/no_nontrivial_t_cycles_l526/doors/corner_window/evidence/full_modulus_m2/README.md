@@ -15,6 +15,8 @@ updated: 2026-07-31T03:39:09Z
 
 # full_modulus_m2 — the two-block (m = 2) kill engine
 
+***
+
 Runnable check for the m = 2 section of the
 `full_modulus_exponential_congruence` lead. Run with the output
 directory as YOUR OWN scratch (the driver takes it as its sole

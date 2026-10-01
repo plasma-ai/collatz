@@ -15,6 +15,8 @@ updated: 2026-07-24T22:43:46Z
 
 # Proof -- L210 (Wieferich collapse, Corollary P, the W4 sweep)
 
+***
+
 Conventions per
 [[theory/wall/wallb/d4_d5/L206_completion_criterion/_index|L206]]: odd
 v -> (pv + c)/2^e with full extraction; an INTO-1 chain of depth r

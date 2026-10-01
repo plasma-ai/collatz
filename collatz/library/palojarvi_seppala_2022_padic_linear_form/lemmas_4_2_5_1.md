@@ -12,6 +12,8 @@ updated: 2026-09-11T09:58:25Z
 
 # library/palojarvi_seppala_2022_padic_linear_form/lemmas_4_2_5_1
 
+***
+
 **Source.** Neea Palojärvi and Louna Seppälä, *A p-adic lower bound for
 a linear form in logarithms*, arXiv:2107.00971v2, 18 May 2022;
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|source identity and reading coverage]].

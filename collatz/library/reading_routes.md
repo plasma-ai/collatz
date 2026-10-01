@@ -11,6 +11,8 @@ updated: 2026-09-05T08:30:44Z
 
 # library/reading_routes
 
+***
+
 These routes organize reading around a mathematical task. The source cards
 record edition and read depth; this page neither verifies their proofs nor
 asserts the proposed Collatz applications. An attack can adopt a bridge as an

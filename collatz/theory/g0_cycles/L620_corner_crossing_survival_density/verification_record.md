@@ -16,6 +16,8 @@ updated: 2026-08-04T00:00:00Z
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/verification_record
 
+***
+
 An isolated fresh-context non-author pass — the batch fresh-context
 verification whose report of record audited L620 against the frozen subject
 at revision `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` — returned

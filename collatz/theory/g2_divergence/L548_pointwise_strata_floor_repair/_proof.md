@@ -14,6 +14,8 @@ updated: 2026-07-26T00:00:00Z
 
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|..]]
 
+***
+
 The proof is algebraic except for the explicitly finite
 \(2{,}000{,}000\)-census.  All congruences with rational denominators are in
 \(\mathbb Z_3\); every denominator displayed below is a 3-adic unit.

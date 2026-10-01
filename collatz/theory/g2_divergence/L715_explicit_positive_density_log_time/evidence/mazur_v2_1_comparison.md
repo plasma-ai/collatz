@@ -16,6 +16,8 @@ updated: 2026-09-22T18:07:21Z
 
 # Mazur version 2.1 against the recorded version 2 statements
 
+***
+
 Tier-0 author reading. This page is not an independent verification and
 is not part of the fidelity record beside it; the
 [graded assessment](verify/fidelity_v2_graded.md) and the

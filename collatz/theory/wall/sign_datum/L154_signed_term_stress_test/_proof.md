@@ -17,6 +17,8 @@ updated: 2026-07-23T21:07:18Z
 
 # Proof of L154 (stress-test verdict)
 
+***
+
 The candidate under stress: "the signed additive term is the
 +1-consuming input every certificate family is missing." The
 verdict has two halves. The refutation half is one absorption

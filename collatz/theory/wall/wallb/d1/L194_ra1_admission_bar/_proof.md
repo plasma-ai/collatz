@@ -18,6 +18,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/d1/L194_ra1_admission_bar/_index|..]]
 
+***
+
 Throughout, T(x) = (3x+1)/2 for odd x, x/2 for even x; L3 = log2 3;
 x_k = T^k(x_0); every sign decision reduces to an integer power
 comparison.

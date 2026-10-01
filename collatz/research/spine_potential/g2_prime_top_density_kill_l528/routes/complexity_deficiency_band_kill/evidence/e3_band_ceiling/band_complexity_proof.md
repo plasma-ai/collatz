@@ -15,6 +15,8 @@ updated: 2026-07-31T03:37:04Z
 
 # Cubic factor complexity of every logarithmic greedy band
 
+***
+
 ## Precise statement
 
 **Ladder label: candidate proof awaiting adversarial audit.**

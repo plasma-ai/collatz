@@ -10,6 +10,8 @@ updated: 2026-07-30T02:24:28Z
 
 # L618 — proof dossier: the depth-\(m\) collapse identity package
 
+***
+
 **Standing: candidate proof, author-recorded (tier 0); the independent
 adversarial audit is the Roadmap's open act.** Imports: L372(iii)
 Theorem CG (tier 0, author-recorded) — the uniqueness of the nontrivial

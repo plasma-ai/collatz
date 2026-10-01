@@ -16,6 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L579 independent attack harness
 
+***
+
 Exact rerun from the repository root:
 
 ```sh

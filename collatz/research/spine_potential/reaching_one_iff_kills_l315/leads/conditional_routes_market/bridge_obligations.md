@@ -15,6 +15,8 @@ updated: 2026-07-30T05:25:41Z
 
 # Priced bridge obligations for the live market rows
 
+***
+
 These are Tier-0 future obligations.  They inform; they support no current
 claim.  Each names a target ladder, exact quantifiers, first increment, and
 kill condition.

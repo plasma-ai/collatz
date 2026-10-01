@@ -12,6 +12,8 @@ updated: 2026-07-30T05:25:41Z
 ---
 # Certified p-adic two-log fit
 
+***
+
 ## Result
 
 The integer-exact rerun agrees with the tracked 64-bit census through

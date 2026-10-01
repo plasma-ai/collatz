@@ -16,6 +16,8 @@ updated: 2026-09-09T15:11:17Z
 
 [[library/evertse_1984_sums_of_s_units/_index|Source digest]]
 
+***
+
 ## Statement
 
 Corollary 1 (page 227), as printed: Let c, d be constants with c > 0,

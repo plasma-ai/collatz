@@ -17,6 +17,8 @@ updated: 2026-07-24T02:20:05Z
 
 # Proof of L301 (the horizon non-closure)
 
+***
+
 Setting as in the statement: T(x) = (3x+1)/2 for odd x, x/2 for even x;
 MARF R(x) = alpha log2 x + sum_u beta_u nu2(u(x)) + gamma_{x mod 2^m}
 over U_PRIMARY = {x, x+1, x-1, x+3, 3x+1}; horizon schedule

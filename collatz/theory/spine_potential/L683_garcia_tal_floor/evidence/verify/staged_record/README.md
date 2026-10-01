@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L683 author record and correspondence material
 
+***
+
 This directory retains the author record inspected by the independent
 fidelity audit. It does not itself warrant a tier; the claim's standing and
 the independent assessment are recorded outside this author record.

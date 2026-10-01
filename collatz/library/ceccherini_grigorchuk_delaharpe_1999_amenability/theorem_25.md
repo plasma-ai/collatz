@@ -16,6 +16,8 @@ updated: 2026-09-09T17:52:13Z
 
 [[library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 15 of the arXiv copy; pseudogroups and amenability as on

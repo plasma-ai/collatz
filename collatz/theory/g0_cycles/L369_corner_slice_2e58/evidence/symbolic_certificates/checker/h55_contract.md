@@ -13,6 +13,8 @@ updated: 2026-09-13T04:58:24Z
 
 # H55 symbolic input and partition checks
 
+***
+
 The h55 extension of [check.py](check.py) operates on the odd slice
 `(F,F+2^55]`, where `F=11235001691093021257301`, inclusive upper endpoint
 `11235037719890040221269`, and odd occupancy `18014398509481984`. K and A,

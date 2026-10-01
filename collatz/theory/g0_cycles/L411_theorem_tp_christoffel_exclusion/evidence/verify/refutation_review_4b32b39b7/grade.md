@@ -17,6 +17,8 @@ updated: 2026-09-18T21:20:00Z
 
 # L411 grade: PASS (verdict refuted-as-stated upheld; no tier asserted)
 
+***
+
 - Grader: separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this assignment,
   the law pages, the frozen subject and the report.

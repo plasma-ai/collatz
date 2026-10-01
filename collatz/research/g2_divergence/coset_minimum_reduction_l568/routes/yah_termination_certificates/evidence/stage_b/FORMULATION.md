@@ -12,6 +12,8 @@ updated: 2026-07-31T11:31:03Z
 
 # P-3 formulation registered before the stage-(b) smoke computation
 
+***
+
 ## Route formulation (verbatim)
 
 > Draft the stage-(b) rule schema on paper against the registered domain:

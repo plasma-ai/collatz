@@ -17,6 +17,8 @@ updated: 2026-07-23T21:41:19Z
 
 # Proof of L189 (Regime-I theorem, window discrepancy)
 
+***
+
 ## Conventions
 
 Syracuse map on odd positive integers: Syr(n) = (3n + 1)/2^{v(n)},

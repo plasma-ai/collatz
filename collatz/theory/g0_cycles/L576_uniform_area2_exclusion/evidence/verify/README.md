@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L576 independent verification harness
 
+***
+
 These four legs were written from the frozen statement and definitions. They do
 not import or execute either author implementation (`uniform_check.py` or
 `tail_closure.py`). Every decision uses Python integers or `fractions.Fraction`;

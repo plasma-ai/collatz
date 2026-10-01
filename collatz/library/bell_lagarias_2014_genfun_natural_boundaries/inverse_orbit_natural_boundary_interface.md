@@ -12,6 +12,8 @@ updated: 2026-09-14T20:41:40Z
 
 # library/bell_lagarias_2014_genfun_natural_boundaries/inverse_orbit_natural_boundary_interface
 
+***
+
 Bell and Lagarias characterize rational generating functions of finite unions
 of backward orbits and obtain natural boundaries for almost every positive
 inverse target, in the precise cofinite sense of Theorem 1.4 below. These

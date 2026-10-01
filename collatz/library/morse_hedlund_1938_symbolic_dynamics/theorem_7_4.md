@@ -17,6 +17,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/morse_hedlund_1938_symbolic_dynamics/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§ 2, page 817; § 6, page 825). A *trajectory* is the class of

@@ -11,6 +11,8 @@ updated: 2026-09-11T07:54:33Z
 
 # library/applegate_lagarias_1995_density_bounds_1/theorem_1_2
 
+***
+
 David Applegate and Jeffrey C. Lagarias, *Density Bounds for the 3x+1
 Problem. I. Tree-Search Method*, *Mathematics of Computation* **64**, no. 209
 (January 1995), pp. 411–426. The

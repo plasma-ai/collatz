@@ -11,6 +11,8 @@ updated: 2026-09-05T00:00:00Z
 
 # Theorem 1.5
 
+***
+
 Source: [[library/einsiedler_katok_lindenstrauss_2006_littlewood/_index|Einsiedler–Katok–Lindenstrauss]],
 arXiv:math/0612721v1, journal p. 516.
 

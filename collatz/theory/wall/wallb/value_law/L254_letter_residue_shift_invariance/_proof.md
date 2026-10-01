@@ -17,6 +17,8 @@ updated: 2026-07-23T23:45:00Z
 
 # Proof of L254 (letter-residue shift invariance)
 
+***
+
 Conventions as in the statement; chain, word, rho, and census
 objects as fixed on
 [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/_index|L253]]

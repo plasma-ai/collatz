@@ -17,6 +17,8 @@ updated: 2026-09-19T01:30:00Z
 
 # Review report: L335 (circle pinning and the subadditive run-count law)
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Refutation-charge

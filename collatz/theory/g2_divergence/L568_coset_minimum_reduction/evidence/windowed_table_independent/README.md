@@ -10,6 +10,8 @@ updated: 2026-07-30T04:42:27Z
 
 # Independent windowed-table harness
 
+***
+
 This directory independently reconstructs the 18 anchored rung/sign rows
 commissioned from frozen commit
 `f372071c8d662b6387106d16d5453362d52dcf81`.  It does not edit or import the

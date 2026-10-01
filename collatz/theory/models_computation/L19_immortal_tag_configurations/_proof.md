@@ -15,6 +15,8 @@ updated: 2026-07-23T16:52:38Z
 
 # Proof of L19 (immortal tag configurations)
 
+***
+
 Conventions as in
 [[theory/models_computation/L17_tag_system_equivalence/_index|L17]]: one
 step of D reads the head symbol, deletes the first two symbols, and

@@ -13,6 +13,8 @@ updated: 2026-09-15T08:47:00Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/positive_walk_toolkit
 
+***
+
 Let $1/2<\beta<1$ be irrational, put $v=1-\beta$ and
 $\sigma^2=\beta v$, and let $S_n=\sum_{i=1}^n(V_i-\beta)$ for
 independent Bernoulli($\beta$) letters. Write

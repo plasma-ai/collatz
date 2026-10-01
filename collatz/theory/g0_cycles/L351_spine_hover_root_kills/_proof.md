@@ -15,6 +15,8 @@ updated: 2026-07-24T12:40:00Z
 
 # L351: proofs
 
+***
+
 Setting: the exact dynamics T(x) = (3x+1)/2^{v_2(3x+1)} on positive
 odd integers. A pair orbit is (x_r, y_r) with both coordinates
 iterating T; write v_x(r) = v_2(3 x_r + 1), A^x_r = sum_{i<r} v_x(i)

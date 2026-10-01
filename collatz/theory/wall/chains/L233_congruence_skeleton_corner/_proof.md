@@ -17,6 +17,8 @@ updated: 2026-07-23T21:45:00Z
 
 # Proof of L233 (the blocked corner is congruence-skeleton-forced)
 
+***
+
 Conventions as in the statement: q = 3 except in the addendum,
 INTO-1 odd chains, ORBIT words, rho = sum_i 3^{r-1-i} 2^{E_{i-1}},
 margin identity 2^E - 3^r v_0 = c rho. At r = 4 the channel reads

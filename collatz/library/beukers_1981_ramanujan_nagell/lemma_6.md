@@ -16,6 +16,8 @@ updated: 2026-09-09T17:59:05Z
 
 [[library/beukers_1981_ramanujan_nagell/_index|Source digest]]
 
+***
+
 ## Statement
 
 Lemma 6 (§5, page 397). Let D > 0, D ≡ 1 (mod 8), D not a square. Suppose

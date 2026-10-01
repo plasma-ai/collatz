@@ -14,6 +14,8 @@ updated: 2026-07-29T19:48:53Z
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation
 
+***
+
 ## The false clause
 
 The statement asserts, after the exceptional-progression enclosure:

@@ -19,6 +19,8 @@ updated: 2026-07-26T03:26:28Z
 
 [[theory/g0_cycles/L46_records_are_rungs/_index|..]]
 
+***
+
 Conventions are those of
 [[theory/g0_cycles/L46_records_are_rungs/_proof|_proof]]: theta = log2 3,
 convergents p_j / q_j, signed errors e_j = q_j theta - p_j (j odd

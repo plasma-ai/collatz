@@ -18,6 +18,8 @@ updated: 2026-07-24T01:53:06Z
 
 # Proof of L362 (ZK+-: the G2'-Z fence sentence, sign-blind)
 
+***
+
 Statement, conventions, and scope: see the claim index. Throughout,
 T(x) = (3x+1)/2 for x odd, x/2 for x even; L3 = log2 3;
 beta = 1/L3 = log_3 2; gamma in [0,1); W_gamma(n) =

@@ -12,6 +12,8 @@ updated: 2026-09-14T21:28:37Z
 
 # library/bell_miles_ward_2013_polya_carlson_dichotomy/algebraic_dynamics_dichotomy_interface
 
+***
+
 Bell, Miles and Ward prove rationality/natural-boundary results for particular
 algebraic dynamical systems. Their coefficients count periodic points, and their
 zeta function is an exponential of a weighted counting series. The results do

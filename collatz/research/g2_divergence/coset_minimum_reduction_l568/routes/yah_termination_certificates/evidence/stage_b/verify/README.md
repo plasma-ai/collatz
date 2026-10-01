@@ -13,6 +13,8 @@ updated: 2026-07-31T22:45:00Z
 
 # YAH stage-(b) hostile-audit harness
 
+***
+
 Two disjoint keeper harnesses from the stage-(b) independent verification
 cycle (a blind independent verifier's fresh-context pass), retained in
 this route's evidence and runnable from this location. Standard

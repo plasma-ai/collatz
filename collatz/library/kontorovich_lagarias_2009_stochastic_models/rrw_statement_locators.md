@@ -14,6 +14,8 @@ updated: 2026-09-13T19:28:50Z
 
 # library/kontorovich_lagarias_2009_stochastic_models/rrw_statement_locators
 
+***
+
 This is an author-recorded source account of Alex V. Kontorovich and Jeffrey C.
 Lagarias, *Stochastic Models for the 3x + 1 and 5x + 1 Problems*, held
 arXiv:0910.1944v1, arXiv strip dated 11 October 2009, document dated 7 October

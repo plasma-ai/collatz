@@ -13,6 +13,8 @@ updated: 2026-07-27T12:52:50Z
 
 # theory/g2_divergence/L419_coset_minimum_reduction/_refutation
 
+***
+
 ## False predicate
 
 The proposition asserts without qualification, as a bookkeeping predicate,

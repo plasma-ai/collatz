@@ -12,6 +12,8 @@ updated: 2026-09-13T05:00:26Z
 
 # theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/h55_contract
 
+***
+
 The product is a finite partition of the odd integers in `(F,F+2^55]`, where
 F = 11235001691093021257301 and the upper endpoint is
 11235037719890040221269. Its consumer may use `ACCEPT COMPLETE` to exclude

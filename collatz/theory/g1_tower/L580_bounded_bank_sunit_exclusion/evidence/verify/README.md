@@ -15,6 +15,8 @@ updated: 2026-09-05T00:54:50Z
 
 # L580 independent attack harness
 
+***
+
 The citation-carriage leg audits the frozen pre-repair artifact the
 independent verification pass adjudicated. Recreate that frozen root
 first, from the repository root:

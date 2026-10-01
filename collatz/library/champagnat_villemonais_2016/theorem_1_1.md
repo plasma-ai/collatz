@@ -17,6 +17,8 @@ updated: 2026-09-09T20:49:41Z
 
 [[library/champagnat_villemonais_2016/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§ 1, arXiv v2 pages 1–2). (Ω, (F_t)_{t≥0}, (X_t)_{t≥0},

@@ -15,6 +15,8 @@ updated: 2026-07-30T10:37:49Z
 
 # The bridge derivation tested by the harness
 
+***
+
 This is tier-0 lead evidence, not a claim of record.
 
 Let \((x_k)_{k\ge0}\) be one forward tail of the shortcut map.  Assume:

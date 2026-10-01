@@ -18,6 +18,8 @@ updated: 2026-09-18T21:05:00Z
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|..]]
 
+***
+
 Throughout, j >= 2 is fixed, B_j = [2^j, 2^{j+1}),
 b_j = floor((2^{j+2}-2)/3), gamma_j = (2^{j+2}-1)/3, and E_min, W,
 L*, runs, dwell, and internal words are as in

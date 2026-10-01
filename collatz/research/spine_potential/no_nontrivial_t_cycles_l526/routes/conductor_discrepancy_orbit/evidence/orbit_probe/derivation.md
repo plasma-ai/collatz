@@ -15,6 +15,8 @@ updated: 2026-07-30T23:06:40Z
 
 # Conductor-discrepancy orbit: candidate derivation and exact finite test
 
+***
+
 Tier-0 evidence note, not a claim of record.  It isolates
 an exact finite-place invariant behind the \(j=7,r=5\) zero and states its
 remaining bridge honestly.

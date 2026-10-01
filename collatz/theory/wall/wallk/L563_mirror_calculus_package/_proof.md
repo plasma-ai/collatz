@@ -19,6 +19,8 @@ updated: 2026-07-27T12:31:08Z
 
 [[theory/wall/wallk/L563_mirror_calculus_package/_index|..]]
 
+***
+
 Throughout, `A_i`, `A`, `c_w`, `Phi_w`, `r_w`, `x_end`, `gamma_w` and `Q_w` are
 as in the claim statement, and the carry's splitting identity is
 

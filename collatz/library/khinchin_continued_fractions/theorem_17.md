@@ -16,6 +16,8 @@ updated: 2026-09-09T20:42:29Z
 
 [[library/khinchin_continued_fractions/_index|Source digest]]
 
+***
+
 ## Statement
 
 Definition (page 24). A rational fraction a/b (b > 0) is a best

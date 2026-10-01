@@ -11,6 +11,8 @@ updated: 2026-09-13T12:23:03Z
 
 # theory/g0_cycles/L720_finite_depth_three_corner_band/_proof
 
+***
+
 This is an author-recorded proof of [L720](_index.md). Detailed invariant
 residue formulas, a complete finite construction and its exact witness are
 retained with the

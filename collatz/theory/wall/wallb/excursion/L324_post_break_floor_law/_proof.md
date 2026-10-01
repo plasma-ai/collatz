@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/excursion/L324_post_break_floor_law/_index|..]]
 
+***
+
 Setting and the consumed lemmas EX0/VF1/VF2 are L297's; the l <= 20
 and l = 21..24 cells are L306's and L314's. All comparisons are
 exact.

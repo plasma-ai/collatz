@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # Batch G0 corner verification report
 
+***
+
 **Pre-adjudication subject-1 verdict: refuted-as-stated.** The repaired
 canonical frontmatter proposition survived every independent attack in this
 pass. The frozen claim page nevertheless falsely says its plus-map orbit laws

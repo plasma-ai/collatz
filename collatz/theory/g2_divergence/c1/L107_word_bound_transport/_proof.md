@@ -17,6 +17,8 @@ updated: 2026-07-23T21:50:00Z
 
 # Proof of L107 (word-bound transport)
 
+***
+
 The statement is in [_index.md](_index.md); the element-model
 conventions (Definition R1's size laws, words, skeletons) are named
 there and used here without change. Throughout, M = (X, size, cl,

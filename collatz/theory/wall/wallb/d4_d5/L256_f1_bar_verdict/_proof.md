@@ -15,6 +15,8 @@ updated: 2026-07-24T21:55:27Z
 
 # theory/wall/wallb/d4_d5/L256_f1_bar_verdict/_proof
 
+***
+
 Conventions as on the claim page: M_{q,c} on odd nonzero integers,
 ORBIT letters, blocks cut at strict local minima of |v_i|,
 Lambda_b-signs the integer comparisons [2^{E_b} > q^{ell_b}]. The

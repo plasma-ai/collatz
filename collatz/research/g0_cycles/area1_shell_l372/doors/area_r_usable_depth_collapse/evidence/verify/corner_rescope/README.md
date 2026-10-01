@@ -10,6 +10,8 @@ updated: 2026-09-05T00:54:50Z
 
 # M21-X independent verification harness
 
+***
+
 All verifier-owned legs use Python's standard library and exact integer or
 rational arithmetic.  Legs 1--4 do not import or execute the dossier's code.
 In particular, the finite reproduction never uses the dossier's lifted

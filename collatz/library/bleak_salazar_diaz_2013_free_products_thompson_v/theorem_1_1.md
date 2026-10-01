@@ -17,6 +17,8 @@ updated: 2026-09-09T17:53:02Z
 
 [[library/bleak_salazar_diaz_2013_free_products_thompson_v/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (page 1 of the arXiv copy). V is R. Thompson's group V. FPV

@@ -16,6 +16,8 @@ updated: 2026-07-24T00:21:26Z
 
 # Proof of L288 (M1-G reduction legs)
 
+***
+
 Conventions as in the statement: U_c(u) = (3u + c)/2^{e(u)} on odd
 u, e(u) = v_2(3u + c), c in {+1, -1}; an INTO-1 chain of depth r is
 w_r -> ... -> w_0 = 1 with w_{i-1} = U_c(w_i) and letters

@@ -17,6 +17,8 @@ updated: 2026-09-18T21:00:00Z
 
 # L111 whole-claim refutation-charge review
 
+***
+
 Verdict: **refutation-failed** (written in full; the opposite verdict is
 refuted-as-stated). One statement-precision defect is filed against the
 (iv) fence sentence (Finding 1, medium, not load-bearing, with an

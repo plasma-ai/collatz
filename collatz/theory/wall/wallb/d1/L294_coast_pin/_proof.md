@@ -17,6 +17,8 @@ updated: 2026-07-24T01:51:18Z
 
 # Proof of L294 (the coast pin)
 
+***
+
 Setting as in the claim statement: q = 3; T the 2-branch map;
 v(x) = v_2(x+1); D3 the certified forward sup with the W2 recursion
 D3(x) = max(3 v(x), D3(Tx) - 2); pd iff D3 = 3v; coast = pd with

@@ -13,6 +13,8 @@ updated: 2026-09-15T08:47:00Z
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/renewal_profiles
 
+***
+
 Use the notation of the [positive-walk toolkit](positive_walk_toolkit.md):
 $v=1-\beta$, $g=(2\pi\beta v)^{-1/2}$, and the strict and non-strict
 ascending-height potentials $V_+(y)$ and $U_+(y)$. Put

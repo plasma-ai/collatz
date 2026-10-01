@@ -17,6 +17,8 @@ updated: 2026-09-09T15:13:08Z
 
 [[library/berthe_holton_zamboni_2006_initial_powers/_index|Source digest]]
 
+***
+
 ## Statement
 
 Let w and r be as in Proposition 3.2 and let m, ω^{(m)}, and w^{(m)} be

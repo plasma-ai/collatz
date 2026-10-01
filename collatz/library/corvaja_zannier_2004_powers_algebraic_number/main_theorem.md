@@ -17,6 +17,8 @@ updated: 2026-09-09T17:59:57Z
 
 [[library/corvaja_zannier_2004_powers_algebraic_number/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting: ‖x‖ := min{|x − m| : m ∈ Z} is the distance of a complex number x

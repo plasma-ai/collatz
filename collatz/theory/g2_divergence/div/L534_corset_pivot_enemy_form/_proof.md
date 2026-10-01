@@ -15,6 +15,8 @@ updated: 2026-07-26T08:12:12Z
 
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|..]]
 
+***
+
 All series have nonnegative terms, and every partition below is disjoint.
 
 ## 1. The enemy form

@@ -13,6 +13,8 @@ updated: 2026-09-07T16:38:27Z
 
 # L715 independent whole-statement fidelity examination
 
+***
+
 ## Editorial note and controlling assessment
 
 This is an **edited publication**, not a verbatim copy or a new independent examination.

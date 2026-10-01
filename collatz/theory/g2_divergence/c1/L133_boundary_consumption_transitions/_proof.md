@@ -18,6 +18,8 @@ updated: 2026-07-23T20:52:12Z
 
 # Proof of L133 (boundary consumption transitions)
 
+***
+
 Everything below is exact integer arithmetic; `frac` and `log_2`
 appear only as names for integer cut conditions. Statement and
 notation as on the claim index; C is the charter map (n/2 on evens,

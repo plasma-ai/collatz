@@ -16,6 +16,8 @@ updated: 2026-07-24T21:55:27Z
 
 [[theory/wall/wallb/excursion/L314_diagonal_break/_index|..]]
 
+***
+
 Setting, notation, and the consumed lemmas EX0, VF1, VF2 are L297's;
 the l = 13..20 cells are L306's. Everything below is exact
 arithmetic on a finite census.

@@ -14,6 +14,8 @@ updated: 2026-09-17T15:18:18Z
 
 # Matrix-lift Lemmas 3 and 4: correspondence
 
+***
+
 This exploratory construction targets the Construction and Lemmas 3–4 of
 [the matrix-lift argument](../mather_language_lift.md) at revision
 `37d5c2f5c2a4bf0437a24e46e1b029644ce34938`.

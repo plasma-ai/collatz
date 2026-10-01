@@ -18,6 +18,8 @@ updated: 2026-09-18T13:40:00Z
 
 # Independent review of L26 (schema v1 reduction) — refutation charge
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1.

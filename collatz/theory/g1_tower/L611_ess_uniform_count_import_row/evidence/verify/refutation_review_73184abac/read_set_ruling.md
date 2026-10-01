@@ -17,6 +17,8 @@ updated: 2026-09-18T08:30:40Z
 
 # L611 read-set exposure ruling: refutation_review_73184abac
 
+***
+
 Ruling by a separately spawned fresh-context grader (Claude Fable 5.1), made
 on a detached read-only checkout of the corpus at `f75ee811c`. Every fact
 below was read from the files named. Line numbers refer to the files at

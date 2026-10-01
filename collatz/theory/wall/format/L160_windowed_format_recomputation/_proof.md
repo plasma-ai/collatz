@@ -17,6 +17,8 @@ updated: 2026-07-23T22:42:08Z
 
 # L160 -- proof
 
+***
+
 Setting as on the [index](_index.md): shortcut-form sign family
 T_eps, windowed level-3 format on U27 = (Z/27)^x, window length
 P = 40, weight q^-(64p + G) at doubling depth p, with G = 27 (additive

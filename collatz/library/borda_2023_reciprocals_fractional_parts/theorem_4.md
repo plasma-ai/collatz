@@ -18,6 +18,8 @@ updated: 2026-09-09T18:12:46Z
 
 [[library/borda_2023_reciprocals_fractional_parts/_index|Source digest]]
 
+***
+
 ## Statement
 
 Setting (§ 2, page 3): α irrational with continued fraction

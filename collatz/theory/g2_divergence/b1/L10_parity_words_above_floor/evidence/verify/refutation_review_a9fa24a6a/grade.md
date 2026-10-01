@@ -18,6 +18,8 @@ updated: 2026-09-18T04:13:00Z
 
 # Grade: L10 (parity words above the floor) refutation-charge review
 
+***
+
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 
 **Grade: PASS.** Tier asserted: **1, conditional on dependency standing at

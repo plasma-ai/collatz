@@ -15,6 +15,8 @@ updated: 2026-07-23T17:54:42Z
 
 # Proof of L371 (T = F identity package)
 
+***
+
 Everything below is stated for the Syracuse map
 Syr(x) = (3x+1)/2^{v2(3x+1)} on odd positive integers; the 3n-1 twin is the
 same algebra with Delta' = 3^K - 2^A > 0 in place of Delta = 2^A - 3^K > 0,

@@ -17,6 +17,8 @@ updated: 2026-07-24T01:57:54Z
 
 # Proof of L295 (the flat-return ledger)
 
+***
+
 Setting as in the claim statement: q = 3; T the 2-branch map;
 v(x) = v_2(x+1); D3 the certified forward sup; pd iff D3 = 3v;
 coast = pd with D3 = 0; segment = window between consecutive coast

@@ -18,6 +18,8 @@ updated: 2026-09-18T07:10:00Z
 
 # L48 (b-blindness theorem) — refutation-charge whole-claim review
 
+***
+
 ## Subject
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Role only; no

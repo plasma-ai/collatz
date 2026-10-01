@@ -13,6 +13,8 @@ updated: 2026-09-05T00:00:00Z
 
 [[library/brox_2000_cycles_few_descents/_index|Source digest]]
 
+***
+
 ## Statement
 
 For each odd integer x, set `k(x) = v_2(3x+1)` and `T_1(x) = (3x+1)/2^k(x)`. A cycle Gamma consists of distinct odd integers cyclically permuted by T_1. Write `|Gamma|` for its number of members and `delta(Gamma)` for the number of its members with `k(x) >= 2`.
