@@ -1,15 +1,16 @@
 ---
-name: collatz
+name: wiki
 desc: |
-  Repository conventions and mathematical working methods: corpus
-  anatomy, verification, authoring, source use, and shared tooling.
+  Repository conventions and mathematical working methods for the Collatz
+  corpus, extending AGENTS.md: corpus anatomy, verification, authoring,
+  source use, and shared tooling.
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-10-01T23:53:17Z
+updated: 2026-10-02T16:59:34Z
 ---
 
-# collatz
+# wiki
 
 [[anatomy|anatomy]]: The corpus law: repository layout, precise claims,
 free-form research, evidence, verification tiers, generated views, source
