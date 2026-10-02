@@ -158,6 +158,18 @@ nonzero exit, including under `python -O`; bare `assert` cannot carry theorem
 checks. Use the shared `Checker` and `evidence_parser` described in [[tools]]. A
 success banner without successful checks warrants nothing.
 
+`collatz evidence` finds every `main.py` under an `evidence/` folder of the
+mathematics root, plus programs declared `# evidence: entry`, and runs them in
+its reports, which gate nothing; [[tools]] "Evidence command contract" states
+the runner's rules. An entry point may carry one `# evidence:` line among its
+leading comments, after any shebang and before the docstring: `full` for a
+program whose quick mode still exceeds a quick run, `manual` for one that needs
+external supervision or dedicated machine time, `historical <YYYY-MM-DD>` for
+one that read text of that date and is never started, `lean` for one that needs
+the built Lean project, `entry` to enroll a program not named `main.py`, and
+`args <argv>` for documented full-check arguments. Without a line the program
+runs in both modes and needs only the repository environment.
+
 Checks must test the stated property and have meaningful failure cases. A bound
 or enclosure routine must fail on exhausted limits rather than returning an
 uncertified approximation. Use exact arithmetic or justified error bounds when

@@ -10,9 +10,10 @@ import typer
 from typer.testing import CliRunner
 
 import tools
+import tools.core.evidence
 import tools.core.gate
 import tools.core.screen
-from tools.cli.cmd.tools import gate, screen
+from tools.cli.cmd.tools import evidence, gate, screen
 
 from .._helpers import run_git, write_claim, write_page, write_registered_displays
 from .conftest import run_collatz
@@ -26,6 +27,10 @@ __all__ = [
     'test_gate_reports_missing_repository_as_command_error',
     'test_gate_forwards_the_receipt_and_strict_flags',
     'test_gate_splits_findings_and_disclosures_between_streams',
+    'test_evidence_rejects_bad_options_before_any_program_starts',
+    'test_evidence_lists_entry_points_declarations_and_gaps',
+    'test_evidence_reports_outcomes_with_exit_codes',
+    'test_evidence_forwards_flags_to_the_runner',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_hits_and_findings_with_exit_codes',
     'test_screen_exclusions_are_optional_and_repeatable',
@@ -209,6 +214,176 @@ def test_gate_splits_findings_and_disclosures_between_streams(
     assert result.exit_code == exit_code, result.output
     assert result.stdout == stdout
     assert result.stderr == stderr
+
+
+@pytest.mark.parametrize(
+    argnames=('arguments', 'message'),
+    argvalues=[
+        (('--jobs', '0'), '--jobs must be at least 1.'),
+        (('--select', 'nowhere'), "--select 'nowhere' matches no entry point"),
+        (('--path', 'missing'), 'Error: No repository at '),
+        (('--stop-file', 'tmp/STOP'), 'Error: Stop file '),
+    ],
+    ids=['jobs', 'select', 'path', 'stop file'],
+)
+def test_evidence_rejects_bad_options_before_any_program_starts(
+    tmp_path: pathlib.Path,
+    arguments: tuple[str, ...],
+    message: str,
+) -> None:
+    """Test that usage errors exit 2 on stderr before any program runs."""
+    root = _evidence_repository(tmp_path)
+    write_page(root / 'tmp' / 'STOP', '')
+    result = run_collatz(root, 'evidence', *arguments)
+    assert result.returncode == 2, (result.stdout, result.stderr)
+    assert result.stdout == ''
+    assert message in result.stderr
+    assert 'Traceback' not in result.stderr
+    assert not (root / 'tmp' / 'evidence').exists()
+
+
+def test_evidence_lists_entry_points_declarations_and_gaps(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test that --list prints each entry point, its declaration and the gaps, running nothing."""
+    root = _evidence_repository(tmp_path)
+    owner = root / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'evidence'
+    write_page(
+        owner / 'verify' / 'main.py',
+        '# evidence: historical 2026-03-01',
+        'import sys',
+        'sys.exit(1)',
+    )
+    write_page(
+        owner / 'probe' / 'main.py',
+        'import multiprocessing',
+        'import sys',
+        "sys.exit(0 if '--quick' in sys.argv else 1)",
+    )
+    write_page(owner / 'verify' / 'leg_b' / 'check.py', 'pass')
+    result = run_collatz(root, 'evidence', '--list')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert result.stdout == (
+        'collatz/theory/wall/L1_first/evidence/main.py  owner\n'
+        'collatz/theory/wall/L1_first/evidence/probe/main.py  probe'
+        '  takes --quick  spawns a worker pool\n'
+        'collatz/theory/wall/L1_first/evidence/verify/main.py  leg'
+        '  declared: historical 2026-03-01\n'
+        'gap: collatz/theory/wall/L1_first/evidence/verify/leg_b'
+        '  collatz/theory/wall/L1_first/evidence/verify/leg_b/check.py\n'
+    )
+    assert result.stderr == (
+        'evidence: 3 entry points, 1 program region without a main.py\n'
+    )
+    assert not (root / 'tmp' / 'evidence').exists()
+
+
+def test_evidence_reports_outcomes_with_exit_codes(tmp_path: pathlib.Path) -> None:
+    """Test the stream split, the final lines and the exit codes of a run."""
+    root = _evidence_repository(tmp_path)
+    manual = root / 'collatz' / 'theory' / 'wall' / 'L2_second' / 'evidence' / 'main.py'
+    write_page(manual, '# evidence: manual', 'import sys', 'sys.exit(1)')
+    # a pass beside a declared skip passes, with the skip visible on stderr
+    result = run_collatz(root, 'evidence', '--jobs', '1')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert result.stdout == 'Evidence run passed.\n'
+    lines = result.stderr.splitlines()
+    assert lines[0] == 'Running the full evidence set: 2 entry points ...'
+    assert lines[1] == (
+        '[SKIPPED] collatz/theory/wall/L2_second/evidence/main.py  declared manual'
+    )
+    assert lines[2].startswith('[PASS] collatz/theory/wall/L1_first/evidence/main.py  ')
+    assert lines[3] == '[NOTE] working tree  dirty at start, not compared'
+    assert lines[4] == (
+        'evidence: 2 entry points: 1 passed, 0 failed, 0 stopped, 1 skipped;'
+        ' 0 program regions without a main.py'
+    )
+    assert lines[5].startswith('Report written to ')
+    assert lines[5].endswith('-full.jsonl.')
+    assert (root / 'tmp' / 'evidence').is_dir()
+    # a failure goes to stdout with the summary and exits 1
+    failing = root / 'collatz' / 'theory' / 'wall' / 'L3_third' / 'evidence' / 'main.py'
+    write_page(failing, 'import sys', "print('bad input')", 'sys.exit(1)')
+    result = run_collatz(root, 'evidence', '--quick', '--path', f'{root}')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == (
+        '[FAIL] collatz/theory/wall/L3_third/evidence/main.py  exit 1: bad input\n'
+        'evidence: 3 entry points: 1 passed, 1 failed, 0 stopped, 1 skipped;'
+        ' 0 program regions without a main.py (quick run: reduced scope)\n'
+    )
+    assert 'Evidence run passed.' not in result.stdout
+    assert 'Running the quick evidence set: 3 entry points ...' in result.stderr
+    # nothing runnable passing is incomplete, not a pass
+    result = run_collatz(root, 'evidence', '--select', 'collatz/theory/wall/L2_second')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == (
+        'evidence: 1 entry point: 0 passed, 0 failed, 0 stopped, 1 skipped;'
+        ' 0 program regions without a main.py\n'
+        'Evidence run incomplete: 0 stopped, 1 skipped\n'
+    )
+
+
+def test_evidence_forwards_flags_to_the_runner(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Test that every option reaches discovery and the runner unchanged."""
+    received: dict[str, object] = {}
+    entry = tools.core.evidence.EntryPoint(
+        'collatz/a/evidence/main.py', 'collatz/a', 'owner'
+    )
+
+    def discover_evidence(
+        root: pathlib.Path, **kwargs: object
+    ) -> tuple[list[tools.core.evidence.EntryPoint], list[tools.core.evidence.Gap]]:
+        received.update(root=root, **kwargs)
+        return [entry], []
+
+    def run_evidence(
+        root: pathlib.Path,
+        entries: list[tools.core.evidence.EntryPoint],
+        gaps: list[tools.core.evidence.Gap],
+        **kwargs: object,
+    ) -> tools.core.evidence.RunResult:
+        received.update(entries=entries, gaps=gaps, **kwargs)
+        results = (tools.core.evidence.ProgramResult(entry, 'PASS', detail='0.1 s'),)
+        return tools.core.evidence.RunResult(results, (), tmp_path / 'r.jsonl')
+
+    # stub only the result boundary; core tests own the runner's decisions
+    monkeypatch.setattr(tools.core.evidence, 'discover_evidence', discover_evidence)
+    monkeypatch.setattr(tools.core.evidence, 'run_evidence', run_evidence)
+    app = evidence(typer.Typer())
+    arguments = [
+        '--path',
+        f'{tmp_path}',
+        '--quick',
+        '--lean',
+        '--jobs',
+        '2',
+        '--select',
+        'collatz/a',
+        '--select',
+        'collatz/b',
+        '--stop-file',
+        'tmp/STOP',
+        '--report',
+        'tmp/r.jsonl',
+    ]
+    result = CliRunner().invoke(app, arguments)
+    assert result.exit_code == 0, result.output
+    assert received.pop('on_result') is not None
+    assert received == {
+        'root': tmp_path.resolve(),
+        'select': ('collatz/a', 'collatz/b'),
+        'entries': [entry],
+        'gaps': [],
+        'jobs': 2,
+        'report': pathlib.Path('tmp/r.jsonl'),
+        'stop_file': pathlib.Path('tmp/STOP'),
+        'quick': True,
+        'lean': True,
+    }
+    assert result.stdout == 'Evidence run passed.\n'
 
 
 def test_reflint_command_reports_findings_with_exit_codes(
@@ -730,3 +905,22 @@ def test_install_hooks_never_clobbers_a_foreign_hook(
     result = run_collatz(plain, 'install-hooks')
     assert result.returncode == 2, result.stdout
     assert result.stderr.startswith('Error: No git directory at:')
+
+
+# ------ helpers
+
+
+def _evidence_repository(tmp_path: pathlib.Path) -> pathlib.Path:
+    """Build a committed checkout with one passing owner and ignored scratch."""
+    root = tmp_path / 'repo'
+    write_page(root / '.gitignore', 'tmp/')
+    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(
+        root / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'main.py',
+        'import sys',
+        'sys.exit(0)',
+    )
+    run_git(root, 'init', '-q', '-b', 'main')
+    run_git(root, 'add', '-A')
+    run_git(root, 'commit', '-qm', 'seed')
+    return root

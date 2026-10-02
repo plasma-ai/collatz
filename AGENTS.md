@@ -135,7 +135,10 @@ skipping it. The gate never runs mathematical evidence and awards no
 verification tier. Corpus checks require no Fractal installation. Run expensive
 claim evidence separately when the change affects it; passing the repository
 battery does not certify every mathematical computation. `wiki/tools.md` "Gate
-battery contract" states the battery's rules.
+battery contract" states the battery's rules. `collatz evidence` runs every
+evidence entry point (or `--select <owner path>` for one owner's) and writes a
+private report under ignored `tmp/evidence/`; it gates nothing, and
+`wiki/tools.md` "Evidence command contract" states its rules.
 
 ## Binding conventions
 

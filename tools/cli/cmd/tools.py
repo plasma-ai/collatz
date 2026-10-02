@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import pathlib
 from typing import Optional
 
 import typer
 
 import tools
 import tools.core.display_extinction
+import tools.core.evidence
 import tools.core.gate
 import tools.core.hooks
 import tools.core.ledger
@@ -23,6 +25,7 @@ __all__ = [
     'reflint',
     'display_gate',
     'gate',
+    'evidence',
     'screen',
     'install_hooks',
 ]
@@ -275,6 +278,184 @@ def gate(app: typer.Typer) -> typer.Typer:
         if failed:
             raise SystemExit(1)
         typer.echo('Gate battery passed.')
+
+    return app
+
+
+def evidence(app: typer.Typer) -> typer.Typer:
+    """Register the ``evidence`` command."""
+    # repository root option
+    path_help = 'Repository root holding the evidence (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+    # quick flag
+    quick_help = (
+        'Run the reduced set: skip programs declared full and pass --quick to'
+        ' programs that take it (default: the full declared computation).'
+    )
+    quick = typer.Option(False, '--quick', help=quick_help)
+    # lean flag
+    lean_help = (
+        'Run programs declared lean after the others, one at a time, with the'
+        ' Lean toolchain visible (blocked otherwise).'
+    )
+    lean = typer.Option(False, '--lean', help=lean_help)
+    # jobs option
+    jobs_help = (
+        "Owners running at once; one owner's programs run one after another"
+        ' (minimum 1).'
+    )
+    jobs = typer.Option(4, '--jobs', help=jobs_help)
+    # select option
+    select_help = (
+        'Repository-relative path prefix restricting the run (repeatable; each'
+        ' must match an entry point or a program region).'
+    )
+    select = typer.Option([], '--select', help=select_help)
+    # stop-file option
+    stop_file_help = (
+        'File whose appearance ends the run: nothing new starts, running'
+        ' programs are stopped (must not exist at start).'
+    )
+    stop_file = typer.Option(None, '--stop-file', help=stop_file_help)
+    # report option
+    report_help = (
+        'JSON Lines report (default: tmp/evidence/<UTC stamp>-<full|quick>.jsonl;'
+        ' a path inside the repository must be ignored by Git).'
+    )
+    report = typer.Option(None, '--report', help=report_help)
+    # list flag
+    list_help = (
+        'Print the entry points, their declarations and the program regions'
+        ' without a main.py, and run nothing.'
+    )
+    list = typer.Option(False, '--list', help=list_help)
+
+    @command(app, 'evidence')
+    def _evidence(
+        path: Optional[str] = path,
+        quick: bool = quick,
+        lean: bool = lean,
+        jobs: int = jobs,
+        select: list[str] = select,
+        stop_file: Optional[str] = stop_file,
+        report: Optional[str] = report,
+        list: bool = list,
+    ) -> None:
+        """Run every evidence entry point and report, gating nothing.
+
+        Finds every `main.py` under an `evidence/` folder of the
+        mathematics root, plus programs declared `# evidence: entry`,
+        runs each from the repository root with this interpreter, and
+        writes a private JSON Lines report under ignored `tmp/evidence/`.
+        The default run is each program's full declared computation;
+        `--quick` skips programs declared `full` and passes `--quick` to
+        programs that take it. Programs declared `manual` or `historical`
+        never start; programs declared `lean` run only with `--lean`,
+        after the others and one at a time, and the Lean toolchain is
+        blocked otherwise. `--jobs` owners run at once, one owner's
+        programs one after another. The only stop is the cooperative
+        stop file: once it appears nothing new starts, running programs
+        are stopped and reported STOPPED, and pending ones SKIPPED. A
+        working tree clean at the start is compared at the end; any
+        change is a failure of the run. With `--list`, prints the entry
+        points, their declarations and the program regions without a
+        `main.py`, and runs nothing.
+
+        No gate leg, hook or merge step runs this command. Scripts should
+        branch on the exit code rather than parse the lines (0 at least
+        one program passed and none failed or stopped, 1 a failure or
+        nothing passed, 2 a command or usage error, a stop file present
+        at start included).
+        """
+        # validate arguments before any program starts
+        if jobs < 1:
+            raise typer.BadParameter('--jobs must be at least 1.')
+        # resolve the repository root
+        root = resolve_root(path)
+        # find the entry points and the program regions none covers
+        prefixes = tuple(select)
+        try:
+            entries, gaps = tools.core.evidence.discover_evidence(root, select=prefixes)
+        except ValueError as e:
+            raise typer.BadParameter(str(e)) from None
+        count = len(entries)
+        s = 's' if count != 1 else ''
+        gap_count = len(gaps)
+        gap_s = 's' if gap_count != 1 else ''
+        regions = f'{gap_count} program region{gap_s}'
+        # list mode: the entry points, then the gaps, then the counts
+        if list:
+            for entry in entries:
+                tags = [entry.path, entry.kind]
+                if entry.declaration:
+                    tags.append(f'declared: {entry.declaration}')
+                if entry.error:
+                    tags.append(f'invalid declaration: {entry.error}')
+                if entry.quick_flag:
+                    tags.append('takes --quick')
+                if entry.pool:
+                    tags.append('spawns a worker pool')
+                typer.echo('  '.join(tags))
+            for gap in gaps:
+                programs = ', '.join(gap.programs)
+                typer.echo(f'gap: {gap.region}  {programs}')
+            typer.echo(
+                f'evidence: {count} entry point{s}, {regions} without a main.py',
+                err=True,
+            )
+            return
+        # state the mode and the count before anything runs
+        mode = 'quick' if quick else 'full'
+        starting = f'Running the {mode} evidence set: {count} entry point{s} ...'
+        typer.echo(starting, err=True)
+
+        def _echo(result: tools.core.evidence.ProgramResult) -> None:
+            """Print one program's line as it lands, under the stream convention."""
+            detail = f'  {result.detail}' if result.detail else ''
+            line = f'[{result.state}] {result.entry.path}{detail}'
+            typer.echo(line, err=not result.failed)
+
+        # run the selected entry points
+        report_path = pathlib.Path(report) if report else None
+        stop_path = pathlib.Path(stop_file) if stop_file else None
+        run = tools.core.evidence.run_evidence(
+            root,
+            entries,
+            gaps,
+            jobs=jobs,
+            report=report_path,
+            stop_file=stop_path,
+            quick=quick,
+            lean=lean,
+            on_result=_echo,
+        )
+        # report the tree comparison
+        if run.tree_changed:
+            changed = ', '.join(run.tree_changed)
+            typer.echo(f'[FAIL] working tree  changed during the run: {changed}')
+        elif not run.tree_checked:
+            typer.echo('[NOTE] working tree  dirty at start, not compared', err=True)
+        if run.head_moved:
+            typer.echo('[NOTE] HEAD moved during the run', err=True)
+        # summarize and gate the exit code
+        passed = run.count('PASS')
+        failed = run.count('FAIL')
+        stopped = run.count('STOPPED')
+        skipped = run.count('SKIPPED')
+        scope = ' (quick run: reduced scope)' if quick else ''
+        summary = (
+            f'evidence: {count} entry point{s}: {passed} passed, {failed} failed,'
+            f' {stopped} stopped, {skipped} skipped; {regions} without a main.py{scope}'
+        )
+        typer.echo(summary, err=run.passed)
+        typer.echo(f'Report written to {run.report}.', err=True)
+        if run.failed:
+            raise SystemExit(1)
+        if run.passed:
+            typer.echo('Evidence run passed.')
+            return
+        typer.echo(f'Evidence run incomplete: {stopped} stopped, {skipped} skipped')
+        raise SystemExit(1)
 
     return app
 

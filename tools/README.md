@@ -2,7 +2,8 @@
 
 Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim
 ledger generator, the reference linter, the display-extinction gate, the gate
-battery, the merge screen, and the repo-local hook installer.
+battery, the report-only evidence runner, the merge screen, and the repo-local
+hook installer.
 
 The package holds the logic the corpus's machine evidence shares, so every
 claim's `evidence/main.py` states its check against one set of exactly-defined
@@ -33,6 +34,8 @@ primitives instead of restating them:
 - `tools.core.files` -- the working files and prospective tree ids the gate and
   the screen read, as a commit made now would see them.
 - `tools.core.gate` -- the convention-6 gate battery behind `collatz gate`.
+- `tools.core.evidence` -- the report-only evidence runner behind
+  `collatz evidence`.
 - `tools.core.screen` -- the merge screen behind `collatz screen`.
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
@@ -206,6 +209,27 @@ leg fails when `lean/scripts/gate.sh` refuses a cold `lean/.lake` cache (no
 compiled mathlib objects) before any build or finds no `lake` at `lake build`.
 `collatz gate --strict` fails any leg whose required tool (wiki, pre-commit) is
 unavailable instead of skipping it.
+
+Run the corpus's executable evidence and report, gating nothing:
+
+```shell
+uv run --no-sync collatz evidence --list
+uv run --no-sync collatz evidence --quick --jobs 1
+uv run --no-sync collatz evidence --select collatz/theory/wall/L1_first
+```
+
+`collatz evidence` finds every `main.py` under an `evidence/` folder of
+`collatz/`, plus programs declared `# evidence: entry`, runs each from the
+repository root with the same interpreter, prints one line per program under the
+stream convention, and writes a JSON Lines report under ignored `tmp/evidence/`.
+The default run is each program's full declared computation; `--quick` is the
+reduced run, `--lean` admits programs declared `lean` and unblocks the Lean
+toolchain, `--jobs` sets how many owners run at once, and `--stop-file` names
+the cooperative stop. Exit 0 means at least one program passed and none failed
+or stopped; 1 a failure or nothing passed; 2 a command or usage error. The
+third-party packages the evidence programs import live in the `evidence`
+dependency group, a default group the sync above installs. No gate leg or hook
+runs the command; `wiki/tools.md` "Evidence command contract" states its rules.
 
 `collatz screen` rehearses a candidate merge using ordinary Git and the corpus
 checks. It checks the entire contribution by default. An integration that

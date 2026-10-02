@@ -2,6 +2,7 @@
 
 from .display_extinction import *
 from .dyadic import *
+from .evidence import *
 from .exactlog import *
 from .files import *
 from .gate import *

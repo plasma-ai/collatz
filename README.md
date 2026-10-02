@@ -87,8 +87,10 @@ uv run --no-sync collatz gate
 
 The gate checks the repository and never runs mathematical evidence. Verify a
 claim by running its `evidence/main.py`; cached success output warrants nothing.
-[Evidence](wiki/evidence.md) "Local executable evidence" states the contract
-that evidence follows.
+`uv run --no-sync collatz evidence --select <owner path>` runs an owner's entry
+points and writes a private report under ignored `tmp/evidence/`; without
+`--select` it runs them all, and it gates nothing. [Evidence](wiki/evidence.md)
+"Local executable evidence" states the contract that evidence follows.
 
 Verification tiers describe the scrutiny the retained record supports:
 

@@ -262,9 +262,10 @@ A claim's independent verification legs are alternative derivations or
 constructions made by a fresh-context verifier. Computational legs follow the
 same executable contract as `main.py`: deterministic, with failure reported by a
 nonzero exit. Noncomputational legs retain the mathematical derivation and
-attacks. These are frozen records, not continuously gated checks. Re-run
-relevant computational legs when assessing their content and for promotion,
-re-verification, and removal of a stale mark.
+attacks. These are frozen records, not continuously gated checks; the evidence
+command (`collatz evidence`) runs the computational legs in its reports, which
+gate nothing. Re-run relevant computational legs when assessing their content
+and for promotion, re-verification, and removal of a stale mark.
 
 Verification legs are **maintained, never re-derived**: mechanical maintenance
 of paths, filenames, comments, or self-containment is legal and recorded in Git;

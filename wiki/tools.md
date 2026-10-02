@@ -89,7 +89,9 @@ Each leg prints one `[PASS]`, `[FAIL]`, or `[SKIPPED]` line: passing and skipped
 legs and a passing count summary go to stderr, failed legs and a failing count
 summary go to stdout, the final success line goes to stdout, and the exit code
 is 0 when no leg failed, 1 when any leg failed, and 2 on a command or usage
-error.
+error. The evidence command (`collatz evidence`, "Evidence command contract"
+below) and the one-off audits are not gate legs: nothing in the gate, the hooks,
+or the merge path runs them.
 
 Root pytest discovery is limited to `tests/` and `tools/`, including package
 doctests; it does not collect mathematical evidence or campaign scripts. The
@@ -133,6 +135,99 @@ gate executes it.
 - `--strict` turns a `SKIPPED` leg whose required tool is unavailable (`wiki`,
   `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`, a
   receipt match) stay `SKIPPED`.
+
+## Evidence command contract
+
+`collatz evidence [--path <repo root>] [--quick] [--lean] [--jobs N] [--select <prefix>]... [--stop-file <file>] [--report <file>] [--list]`
+runs the corpus's executable evidence and reports; it gates nothing. No gate
+leg, pre-commit hook, station script, merge screen check or merge step runs it,
+and a wrapper that schedules it records exit 1 as failures reported and keeps
+going.
+
+- **Entry points.** Every `main.py` under an `evidence/` folder of the
+  mathematics root, plus every program there declared `# evidence: entry`, among
+  the tracked and non-ignored untracked files; an `assets/`, `util/` or
+  `output/` folder or a dot-folder between `evidence/` and the file keeps it
+  out. Each carries a kind -- `owner` (`<owner>/evidence/main.py`), `leg` (below
+  `verify/`) or `probe` (any other) -- that is reported, never used to filter.
+  The owner is the path before the first `evidence/` component.
+- **Declarations.** The runner reads one optional `# evidence:` line among the
+  leading comment lines, after any shebang and before the docstring: `full`
+  (runs only in the full run), `manual` (never started; its page states the
+  procedure), `historical <YYYY-MM-DD>` (never started; listed with the date of
+  the text it read), `lean` (runs only with `--lean`), `entry` (enrolls a
+  program not named `main.py`) and `args <argv>` (the documented full-check
+  arguments, where `{output}` names a private output directory the runner
+  supplies). An unknown word, two mode words, `historical` without its date, a
+  second line, or a declaration on a program that is neither `main.py` nor
+  `entry` fails the program without running it. Whether a program takes
+  `--quick` or `--stop-file` is read from its source: the flag as a string
+  literal, or for `--quick` a call of `evidence_parser(...)` without
+  `quick=False`.
+- **Modes.** The full run (the default) starts every entry point not declared
+  `manual` or `historical` with its declared arguments and no time limit.
+  `--quick` skips programs declared `full` and passes `--quick` to programs that
+  take it. Neither mode has a wall-clock stop.
+- **Lean.** Programs declared `lean` run only with `--lean`, after all other
+  programs and one at a time, with `LEAN_NUM_THREADS` defaulting to 4. Without
+  `--lean` a shim directory first on each child's `PATH` holds failing `lean`
+  and `lake` stubs, so an undeclared Lean use fails visibly instead of starting
+  a compile. `--list` reports programs that spawn worker pools
+  (`multiprocessing`, `concurrent.futures`) so a schedule can place them.
+- **Parallelism.** `--jobs N` (default 4, minimum 1) owners run at once; one
+  owner's entry points run one after another, because an aggregator and its
+  probes share `output/`.
+- **Stop file.** The only stop is cooperative. Once the `--stop-file` appears,
+  nothing new starts: a running program that takes `--stop-file` was given the
+  path and ends itself, every other running process group gets SIGTERM and then
+  SIGKILL after a grace, each reports STOPPED with no verdict, and pending
+  programs report SKIPPED. A stop file present at start is a usage error.
+- **Environment.** Each program runs as `sys.executable <path> [args]` (a shell
+  entry with `bash`) with the repository root as its working directory, the root
+  prepended to `PYTHONPATH` so `import tools` resolves to the checkout being
+  run, `PYTHONDONTWRITEBYTECODE=1`, and `PYTHONOPTIMIZE` removed. Two preflights
+  fail the command before any program starts: a child must `import tools`, and
+  no file under the mathematics root may be a Git LFS pointer. The third-party
+  packages the programs import form the `evidence` dependency group, a default
+  group that `uv sync --group test --group lint --group type` installs; a
+  failure ending in `ModuleNotFoundError` reads
+  `missing module X (sync the evidence group)` and is still a FAIL.
+- **Output.** Streams follow the convention above. Each program prints one line
+  as it completes -- `[PASS] path  1.2 s`,
+  `[FAIL] path  exit 1: <last output, folded>`,
+  `[STOPPED] path  stop file (no verdict)`, `[SKIPPED] path  declared manual` --
+  and the summary reads
+  `evidence: N entry points: P passed, F failed, S stopped, K skipped; G program regions without a main.py`,
+  with `(quick run: reduced scope)` appended in a quick run. The run ends with
+  `Evidence run passed.` on stdout and exit 0 only when at least one entry point
+  ran and none failed or stopped. Otherwise it prints
+  `Evidence run incomplete: S stopped, K skipped` and exits 1, as any failure
+  does. A command or usage error exits 2: no Git checkout, a bad option, an
+  unmatched `--select`, a report path Git would publish, a stop file present at
+  start, or a failed preflight.
+- **Report.** The private report is JSON Lines at `--report` (default
+  `tmp/evidence/<UTC stamp>-<full|quick>.jsonl`, ignored): a header record
+  (mode, lean, jobs, UTC start, root, HEAD, dirty paths, Python), one record per
+  program written as it finishes (path, owner, kind, declaration, argv, state,
+  detail, exit code, milliseconds, the last 4,000 characters of each stream),
+  one per gap, a tree record, and a summary record, so a crash still leaves a
+  valid prefix. A `--report` path inside the repository that Git does not ignore
+  is refused. Git runs with `--no-optional-locks`. Tracked pages cite a run by
+  program path and date only.
+- **Tree check.** When the working tree is clean at the start -- a checkout
+  dedicated to the run -- `git status --porcelain` is compared after the run:
+  any change is a run-level FAIL naming the paths, and a moved HEAD is a note. A
+  tree dirty at the start is recorded in the header and not compared.
+- **Coverage gaps.** `--list` and the report name every program region holding a
+  `.py`, `.sh` or `.lean` file (`produce.py` and `__init__.py` excepted) but no
+  entry point: an owner's `evidence/` tree with its `util/` and `assets/`, each
+  probe folder directly under `evidence/`, the files directly in `verify/`, each
+  folder directly under `verify/`, and any folder outside an `evidence/` tree.
+  Dot-folders are outside the scan. Gaps never run; the run summary prints only
+  their count.
+- **Selection.** `--select <prefix>` (repeatable) restricts the run to the entry
+  points and gaps under a repository-relative path prefix, whole components at a
+  time; a prefix matching neither is a usage error.
 
 ## Collatz-specific
 
