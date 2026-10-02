@@ -311,7 +311,18 @@ Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
   distinct from author, reviewer and grader, it cites the grade and the clean
   gate, and whoever files it supplies no tier assertion. The warrant stays bound
   to the Lean tree that the dated clean gate checked until a fresh non-author
-  clean gate checks a changed tree.
+  clean gate checks a changed tree. A later change under `lean/` does not by
+  itself lower the card: the tier field keeps the tier the warrant established,
+  and the card names the dated gate, says the warrant covers only that tree,
+  lists each later change to the examined subject by date and says whether it
+  touches the declaration, the statement surface or the import closure, and
+  carries the fresh gate as an open item until a grade or decision for the claim
+  cites one. A record's own validity condition governs: when a condition it
+  states ("holds only while", "takes effect only when", "falls if", or a
+  condition on a premise's tier) fails, its assertion is not in force and the
+  card states what its other retained records warrant; only a grader can waive a
+  grader's condition. A card promoted under an earlier wording keeps tier 2 only
+  if its records meet the tier law as it stands.
 - **1:** the claim survived independent, fresh-context adversarial verification
   charged to refute it.
 - **0:** the claim is recorded by its author.
