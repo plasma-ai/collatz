@@ -11,6 +11,7 @@ maintainers = [
     { name = "Plasma AI", email = "eng@plasma.ai" },
 ]
 dependencies = [
+    "packaging>=24.2,<27",
     "plasma-wiki>=1.5,<2",
     "PyYAML>=6,<7",
     "typer>=0.24,<1",

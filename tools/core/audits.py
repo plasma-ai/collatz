@@ -9,19 +9,44 @@ vocabulary only: a closed page's outcome is read from the ``Closed
 (<outcome>): `` prefix of its ``desc``, and the prose rules (a deferred page
 records its reason) are not checked. It writes nothing and gates nothing: no
 gate leg, hook, or merge step calls it.
+
+The license audit reads every library card -- the ``_index.md`` of a folder at
+the card depth below the mathematics root's library, among the same files --
+and reports each defect of its ``license`` key against the third-party files
+held directly in the card folder: a scalar term for one held file, a mapping
+from file name to term for several, each term an SPDX license identifier, a
+Creative Commons license named without a version, ``reserved`` or
+``unstated``, and the term of each PDF with an arXiv record agreeing with the
+license the record names. It writes nothing and gates nothing either.
 """
 
 from __future__ import annotations
 
 import datetime as dt
+import json
 import pathlib
 import re
-from typing import Any
+from typing import Any, Optional
+
+import packaging.licenses
 
 import tools.core.files
-from tools.constants import LEAD_FORBIDDEN_KEYS, LEAD_TARGET_FIELDS, MATH_DIR
+from tools.constants import (
+    LEAD_FORBIDDEN_KEYS,
+    LEAD_TARGET_FIELDS,
+    LIBRARY_CARD_DEPTH,
+    LIBRARY_DIR,
+    MATH_DIR,
+)
 
-__all__ = ['RESEARCH_STATES', 'REVIEW_STATUSES', 'CLOSED_OUTCOMES', 'audit_lead_pages']
+__all__ = [
+    'RESEARCH_STATES',
+    'REVIEW_STATUSES',
+    'CLOSED_OUTCOMES',
+    'LICENSE_REFS',
+    'audit_lead_pages',
+    'audit_library_licenses',
+]
 
 #: the research_state vocabulary of a lead page
 RESEARCH_STATES = ('candidate', 'ready', 'blocked', 'deferred', 'closed')
@@ -29,11 +54,42 @@ RESEARCH_STATES = ('candidate', 'ready', 'blocked', 'deferred', 'closed')
 REVIEW_STATUSES = ('unreviewed', 'reviewed', 'needs_update')
 #: the outcomes a closed lead's desc prefix names
 CLOSED_OUTCOMES = ('resolved', 'refuted', 'superseded', 'no longer applicable')
+#: the Creative Commons licenses a card may name without a version
+LICENSE_REFS = (
+    'LicenseRef-CC-BY',
+    'LicenseRef-CC-BY-SA',
+    'LicenseRef-CC-BY-ND',
+    'LicenseRef-CC-BY-NC',
+    'LicenseRef-CC-BY-NC-SA',
+    'LicenseRef-CC-BY-NC-ND',
+)
 
 # the folder whose direct children's indexes are lead pages
 _LEADS_DIR = 'leads'
 # the page carrying a folder's metadata
 _INDEX = '_index.md'
+# the name endings of the third-party files a card holds, each carrying a term
+_HELD_SUFFIXES = ('.pdf', '.ps.gz', '.html.gz', '.tar.gz')
+# the name endings of the corpus's own records beside them, carrying none
+_RECORD_SUFFIXES = ('.json', '.json.gz')
+# the folder of arXiv records inside a card folder, one per held PDF
+_ARXIV_DIR = '.arxiv'
+# the two terms outside SPDX: all rights reserved, and no terms found
+_RESERVED = 'reserved'
+_UNSTATED = 'unstated'
+# the shape a term must take, named in its findings
+_TERMS = (
+    'an SPDX license identifier, an unversioned Creative Commons LicenseRef-CC-*'
+    f' term, {_RESERVED} or {_UNSTATED}'
+)
+# the license URLs an arXiv record names, http or https, trailing slash optional
+_CC_LICENSE = re.compile(
+    r'https?://creativecommons\.org/licenses/([a-z-]+)/([0-9]+\.[0-9]+)/?'
+)
+_CC_ZERO = re.compile(r'https?://creativecommons\.org/publicdomain/zero/1\.0/?')
+_ARXIV_NONEXCLUSIVE = re.compile(
+    r'https?://arxiv\.org/licenses/nonexclusive-distrib/1\.0/?'
+)
 # the text shape of a calendar date
 _DATE = re.compile(r'[0-9]{4}-[0-9]{2}-[0-9]{2}')
 # the shape each target field must take, named in its findings
@@ -97,6 +153,97 @@ def audit_lead_pages(
         issues = _issues(metadata, target_fields, forbidden_keys)
         findings.extend(f'{where}: {issue}' for issue in issues)
     notes = [f'lead audit: {len(pages)} lead page(s), {len(findings)} finding(s)']
+    return findings, notes
+
+
+def audit_library_licenses(
+    root: pathlib.Path,
+    *,
+    card_depth: int = LIBRARY_CARD_DEPTH,
+) -> tuple[list[str], list[str]]:
+    """Return library license findings, then the notes and the count summary.
+
+    One finding per defect, each naming its card: held files without a
+    ``license``, a ``license`` without a held file, a mapping for one held
+    file or a scalar for several, mapping keys that do not name exactly the
+    held files or are out of byte order, a term outside the vocabulary (an
+    SPDX license identifier as the SPDX list spells it, one of
+    ``LICENSE_REFS``, ``reserved`` or ``unstated``), the term of a PDF
+    disagreeing with the license its arXiv record names, a record naming a
+    license URL with no mapping, or frontmatter that is missing or invalid (a
+    duplicate key included), which ends that card's checks. The notes name
+    each file directly in a card folder that is neither held, a record nor
+    markdown, each ``reserved`` term whose arXiv record maps differently, and
+    a missing library; the count summary ends them. Nothing is written.
+
+    Raises:
+        NotADirectoryError: If ``root`` is not a directory.
+        FileNotFoundError: If ``root`` holds no mathematics root.
+        RuntimeError: If ``root`` is not a Git checkout or Git cannot list it.
+
+    """
+    # require the mathematics root
+    root = root.expanduser().resolve()
+    if not root.is_dir():
+        raise NotADirectoryError(f'No repository at {str(root)!r}.')
+    if not (root / MATH_DIR).is_dir():
+        raise FileNotFoundError(f'No {MATH_DIR}/ root at {str(root)!r}.')
+    # collect the files directly in each folder at card depth under the library,
+    # outside dot-folders, and the arXiv records one dot-folder below them, each
+    # record filed under the name of the PDF it describes
+    depth = 2 + card_depth
+    files: dict[pathlib.Path, list[str]] = {}
+    records: dict[pathlib.Path, dict[str, pathlib.Path]] = {}
+    for path in tools.core.files.repository_files(root):
+        relative = path.relative_to(root)
+        parts = relative.parts
+        if parts[:2] != (MATH_DIR, LIBRARY_DIR):
+            continue
+        if any(part.startswith('.') for part in parts[2:depth]):
+            continue
+        if len(parts) == depth + 1:
+            files.setdefault(relative.parent, []).append(parts[-1])
+        elif len(parts) == depth + 2 and parts[-2] == _ARXIV_DIR:
+            if parts[-1].endswith('.json'):
+                name = relative.with_suffix('.pdf').name
+                records.setdefault(relative.parent.parent, {})[name] = relative
+    # a mathematics root without a library has no cards to audit
+    findings: list[str] = []
+    notes: list[str] = []
+    library = pathlib.Path(MATH_DIR, LIBRARY_DIR)
+    if not (root / library).is_dir():
+        notes.append(f'{library.as_posix()}/: no such folder, nothing to audit')
+    # check each card's license against the files its folder holds
+    cards = sorted(folder for folder, names in files.items() if _INDEX in names)
+    held_count = 0
+    for folder in cards:
+        where = (folder / _INDEX).as_posix()
+        names = sorted(files[folder])
+        held = [name for name in names if name.endswith(_HELD_SUFFIXES)]
+        held_count += len(held)
+        # the files the audit cannot classify, for the reader to settle
+        for name in names:
+            carries_none = (_INDEX, *_RECORD_SUFFIXES, '.md')
+            if name not in held and not name.endswith(carries_none):
+                notes.append(f'{where}: unclassified file {name}')
+        try:
+            metadata = _metadata(root / where)
+        except ValueError as error:
+            findings.append(f'{where}: {error}')
+            continue
+        # the arXiv records of the held PDFs
+        arxiv = {
+            name: _record(root / relative)
+            for name, relative in records.get(folder, {}).items()
+            if name in held
+        }
+        issues, remarks = _license_issues(metadata, held, arxiv)
+        findings.extend(f'{where}: {issue}' for issue in issues)
+        notes.extend(f'{where}: {remark}' for remark in remarks)
+    notes.append(
+        f'license-audit: {len(cards)} cards, {held_count} held files,'
+        f' {len(findings)} findings, {len(notes)} notes'
+    )
     return findings, notes
 
 
@@ -209,3 +356,127 @@ def _targets(value: Any) -> bool:
         )
         and len(set(value)) == len(value)
     )
+
+
+def _record(path: pathlib.Path) -> dict[str, Any]:
+    """Read an arXiv record, the corpus's own JSON object beside a held PDF."""
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def _license_issues(
+    metadata: dict[str, Any],
+    held: list[str],
+    arxiv: dict[str, dict[str, Any]],
+) -> tuple[list[str], list[str]]:
+    """Return one issue per defect in a card's license, and the remarks beside them.
+
+    ``held`` names the card's held files in byte order and ``arxiv`` maps a
+    held PDF's name to its arXiv record.
+    """
+    issues: list[str] = []
+    remarks: list[str] = []
+    # the key, present exactly when the card holds a file
+    if 'license' not in metadata:
+        if held:
+            issues.append(f'missing license (holds {", ".join(held)})')
+        return issues, remarks
+    value = metadata['license']
+    if not held:
+        issues.append('license on a card holding no file')
+        return issues, remarks
+    # its shape: a scalar term for one held file, a mapping from file name to
+    # term for several, the keys naming exactly the held files in byte order
+    if isinstance(value, dict):
+        if len(held) == 1:
+            issues.append(f'license must be a scalar term (holds only {held[0]})')
+        terms = {f'{key}': term for key, term in value.items()}
+        missing = [name for name in held if name not in terms]
+        extra = [key for key in terms if key not in held]
+        if missing or extra:
+            parts = []
+            if missing:
+                parts.append(f'missing {", ".join(missing)}')
+            if extra:
+                parts.append(f'extra {", ".join(extra)}')
+            issues.append(f'license keys must name the held files ({"; ".join(parts)})')
+        if list(terms) != sorted(terms):
+            issues.append('license keys must be in byte order')
+    else:
+        if len(held) > 1:
+            issues.append(
+                f'license must map each held file to its term (holds {", ".join(held)})'
+            )
+        terms = dict.fromkeys(held, value)
+    # each term, from the vocabulary
+    for name, term in terms.items():
+        if not _valid_term(term):
+            at = f' for {name}' if isinstance(value, dict) else ''
+            issues.append(f'license term {term!r}{at} is not {_TERMS}')
+    # each held PDF with an arXiv record: the record's license, mapped to a
+    # term, is the card's term, a reserved term apart (a notice the card
+    # quotes from the PDF may be stricter than the license arXiv recorded)
+    for name, record in arxiv.items():
+        url = f'{record.get("license") or ""}'
+        mapped = _arxiv_term(url)
+        if mapped is None:
+            issues.append(
+                f'arXiv record for {name} names an unmapped license URL {url!r}'
+            )
+        elif name not in terms or not _valid_term(terms[name]):
+            continue
+        elif terms[name] == _RESERVED and mapped != _RESERVED:
+            remarks.append(
+                f'license {_RESERVED} for {name} while its arXiv record maps to'
+                f' {mapped}: confirm the card quotes the printed notice'
+            )
+        elif terms[name] != mapped:
+            issues.append(
+                f'license term {terms[name]!r} for {name} disagrees with its arXiv'
+                f' record ({mapped})'
+            )
+    return issues, remarks
+
+
+def _valid_term(term: Any) -> bool:
+    """Return whether a license term is in the vocabulary.
+
+    An SPDX license identifier as the SPDX list spells it, a single identifier
+    (no space, ``+`` or parenthesis) that canonicalizes to itself; a Creative
+    Commons license named without a version, one of ``LICENSE_REFS`` and no
+    other ``LicenseRef-`` term; ``reserved``; or ``unstated``.
+    """
+    if not isinstance(term, str):
+        return False
+    if term in (_RESERVED, _UNSTATED) or term in LICENSE_REFS:
+        return True
+    if term.startswith('LicenseRef-') or any(mark in term for mark in ' +()'):
+        return False
+    try:
+        canonical = packaging.licenses.canonicalize_license_expression(term)
+    except packaging.licenses.InvalidLicenseExpression:
+        return False
+    return canonical == term
+
+
+def _arxiv_term(url: str) -> Optional[str]:
+    """Return the term an arXiv record's license URL maps to, or None for no mapping.
+
+    A Creative Commons license URL maps to its SPDX identifier
+    (``creativecommons.org/licenses/by-nc/4.0/`` to ``CC-BY-NC-4.0``), the CC0
+    URL to ``CC0-1.0`` and arXiv's nonexclusive-distribution URL to
+    ``reserved``; http and https, with or without a trailing slash, both
+    match. An empty URL maps to ``reserved``: arXiv's assumed license, every
+    other right reserved.
+    """
+    # no license recorded: arXiv's assumed license
+    if not url:
+        return _RESERVED
+    # a Creative Commons license, its elements and version in the path
+    if match := _CC_LICENSE.fullmatch(url):
+        return f'CC-{match.group(1).upper()}-{match.group(2)}'
+    if _CC_ZERO.fullmatch(url):
+        return 'CC0-1.0'
+    # arXiv's own perpetual nonexclusive license, every other right reserved
+    if _ARXIV_NONEXCLUSIVE.fullmatch(url):
+        return _RESERVED
+    return None

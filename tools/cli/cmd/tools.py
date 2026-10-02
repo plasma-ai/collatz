@@ -28,6 +28,7 @@ __all__ = [
     'gate',
     'evidence',
     'lead_audit',
+    'license_audit',
     'screen',
     'install_hooks',
 ]
@@ -500,6 +501,55 @@ def lead_audit(app: typer.Typer) -> typer.Typer:
         if findings:
             raise SystemExit(1)
         typer.echo('Lead audit passed.')
+
+    return app
+
+
+def license_audit(app: typer.Typer) -> typer.Typer:
+    """Register the ``license-audit`` command."""
+    # repository root option
+    path_help = 'Repository root holding the library cards (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+
+    @command(app, 'license-audit')
+    def _license_audit(
+        path: Optional[str] = path,
+    ) -> None:
+        """Audit the library cards' license terms and report, gating nothing.
+
+        Finds every library card -- the `_index.md` of a folder at the
+        card depth under the mathematics root's `library/`, among the
+        tracked and non-ignored untracked files -- and prints one line
+        per defect of its `license` key against the third-party files
+        held directly in the card folder (`.pdf`, `.ps.gz`, `.html.gz`,
+        `.tar.gz`): held files without a `license`, a `license` without
+        a held file, a mapping for one held file or a scalar for
+        several, mapping keys that do not name exactly the held files
+        in byte order, a term outside the vocabulary (an SPDX license
+        identifier, an unversioned Creative Commons `LicenseRef-CC-*`
+        term, `reserved` or `unstated`), the term of a PDF disagreeing
+        with its arXiv record, a record naming a license URL with no
+        mapping, or frontmatter that is missing or invalid. Files the
+        audit cannot classify and `reserved` terms whose arXiv record
+        maps differently are notes, as is a missing `library/`. Nothing
+        is written.
+
+        No gate leg, hook or merge step runs this command. Scripts should
+        branch on the exit code rather than parse the lines (0 no
+        findings, 1 findings, 2 a command or usage error).
+        """
+        # resolve the repository root and audit its library cards
+        root = resolve_root(path)
+        findings, notes = tools.core.audits.audit_library_licenses(root)
+        # report the findings, then the notes and the summary as disclosures,
+        # and gate the exit code
+        for finding in findings:
+            typer.echo(finding)
+        for note in notes:
+            typer.echo(note, err=True)
+        if findings:
+            raise SystemExit(1)
+        typer.echo('License audit passed.')
 
     return app
 

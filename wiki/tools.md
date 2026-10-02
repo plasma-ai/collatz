@@ -234,7 +234,6 @@ going.
 A one-off audit is a report-only command that checks one slice of the corpus's
 metadata against its documented vocabulary. It writes nothing, and it is not a
 gate leg: no gate leg, pre-commit hook, station script or merge step runs it.
-The license audit joins this section when it lands.
 
 ### Lead audit contract
 
@@ -265,6 +264,63 @@ keys and vocabulary under [[research]] "Lead pages".
   stdout otherwise), then `Lead audit passed.` on stdout with exit 0 when there
   are no findings. Findings exit 1. A command or usage error exits 2: no
   checkout at the root, or no mathematics root under it.
+
+### License audit contract
+
+`collatz license-audit [--path <repo root>]` audits the library cards' `license`
+terms against the third-party files they hold; `collatz/library/_index.md`
+"Holding policy" states what a card records.
+
+- **Cards.** The `_index.md` exactly `LIBRARY_CARD_DEPTH` folders
+  (`tools/constants.py`, 1 here) below the mathematics root's `library/`
+  (`LIBRARY_DIR` there), outside dot-folders, among the tracked and non-ignored
+  untracked files. The library's own `_index.md` is never one, nor is any index
+  at another depth. A mathematics root without `library/` is a note, not an
+  error.
+- **Held files.** The files directly in the card folder whose names end in
+  `.pdf`, `.ps.gz`, `.html.gz` or `.tar.gz` are the third-party files the card
+  holds, each carrying a term. Files ending `.json` or `.json.gz` are the
+  corpus's own records and carry none; markdown pages and files inside
+  dot-folders (`.arxiv/`, `.convert/`, `.html/`, `.tex/`) carry none. Any other
+  file directly in the card folder is a note,
+  `<card>: unclassified file <name>`, so a new kind of capture is seen before
+  the audit rules on it.
+- **The `license` key.** A scalar term when the card holds exactly one held
+  file; a mapping from file name to term, keys in byte order, when it holds
+  several; absent when it holds none.
+- **Vocabulary.** An SPDX license identifier as the SPDX list spells it, a
+  single identifier with no space, `+` or parenthesis
+  (`packaging.licenses.canonicalize_license_expression(term) == term`); a
+  Creative Commons license named without a version, one of `LicenseRef-CC-BY`,
+  `LicenseRef-CC-BY-SA`, `LicenseRef-CC-BY-ND`, `LicenseRef-CC-BY-NC`,
+  `LicenseRef-CC-BY-NC-SA`, `LicenseRef-CC-BY-NC-ND` (`LICENSE_REFS` in
+  `tools/core/audits.py`; no other `LicenseRef-` term); `reserved` (all rights
+  reserved, the usage notice quoted on the card); `unstated` (no terms found).
+- **arXiv cross-check.** For each held `<stem>.pdf` with a record
+  `.arxiv/<stem>.json` in the card folder, the card's term for the file must
+  equal the record's mapped license: a Creative Commons URL
+  `creativecommons.org/licenses/<elements>/<version>/` maps to
+  `CC-<ELEMENTS>-<version>` with the elements uppercased,
+  `creativecommons.org/publicdomain/zero/1.0/` to `CC0-1.0`,
+  `arxiv.org/licenses/nonexclusive-distrib/1.0/` to `reserved`, and an empty or
+  absent license to `reserved`, arXiv's assumed license; http and https, with or
+  without a trailing slash, both match. A record URL with no mapping is a
+  finding. A card term `reserved` against a different mapped value is a note
+  (`confirm the card quotes the printed notice`), not a finding; a term outside
+  the vocabulary is not cross-checked.
+- **Findings.** One per defect, each naming its card: held files without a
+  `license`; a `license` without a held file; a mapping for one held file or a
+  scalar for several; mapping keys that do not name exactly the held files (the
+  missing and extra ones named) or are out of byte order; a term outside the
+  vocabulary; the term of a PDF disagreeing with its arXiv record; a record URL
+  with no mapping; frontmatter missing or invalid, a duplicate key included,
+  which ends that card's checks.
+- **Output.** Streams follow the convention above. Each finding prints on its
+  own line on stdout as `<path>: <message>`; the notes and the summary
+  `license-audit: N cards, H held files, F findings, M notes` print on stderr;
+  then `License audit passed.` prints on stdout with exit 0 when there are no
+  findings. Findings exit 1. A command or usage error exits 2: no checkout at
+  the root, or no mathematics root under it.
 
 ## Collatz-specific
 

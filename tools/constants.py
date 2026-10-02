@@ -29,6 +29,10 @@ LEAN_MANIFEST = 'lean/Manifest.json'
 LEAD_TARGET_FIELDS: tuple[str, ...] = ()
 #: the keys a lead page must not carry (the lead metadata replaces the status word)
 LEAD_FORBIDDEN_KEYS = ('status',)
+#: the library of held sources, a child of the mathematics wiki
+LIBRARY_DIR = 'library'
+#: the depth of a card's folder below the library (1: ``library/<slug>/_index.md``)
+LIBRARY_CARD_DEPTH = 1
 #: claim index filename inside every claim folder
 CLAIM_INDEX = '_index.md'
 #: claim folder name pattern (``L<id>_<slug>``)

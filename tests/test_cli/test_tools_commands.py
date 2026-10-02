@@ -33,6 +33,8 @@ __all__ = [
     'test_evidence_forwards_flags_to_the_runner',
     'test_lead_audit_reports_findings_with_exit_codes',
     'test_lead_audit_reports_unusable_roots_as_command_errors',
+    'test_license_audit_reports_findings_with_exit_codes',
+    'test_license_audit_reports_unusable_roots_as_command_errors',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_hits_and_findings_with_exit_codes',
     'test_screen_exclusions_are_optional_and_repeatable',
@@ -435,6 +437,58 @@ def test_lead_audit_reports_unusable_roots_as_command_errors(
     if root == 'not a checkout':
         write_page(path / 'collatz' / '_index.md', '# collatz')
     result = run_collatz(tmp_path, 'lead-audit', '--path', f'{path}')
+    assert result.returncode == 2, (result.stdout, result.stderr)
+    assert result.stdout == ''
+    assert message in result.stderr
+    assert 'Traceback' not in result.stderr
+
+
+def test_license_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) -> None:
+    """Test the stream split, the summary, the final line and the exit codes."""
+    root = _license_repository(tmp_path)
+    # a clean library passes, with the summary as a disclosure on stderr
+    result = run_collatz(root, 'license-audit')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert result.stdout == 'License audit passed.\n'
+    assert (
+        result.stderr == 'license-audit: 1 cards, 1 held files, 0 findings, 0 notes\n'
+    )
+    # a defective card puts its finding on stdout and exits 1, the notes and the
+    # summary staying on stderr
+    second = root / 'collatz' / 'library' / 'second'
+    second.mkdir()
+    (second / 'second.pdf').write_bytes(b'')
+    (second / 'figure.png').write_bytes(b'')
+    write_page(second / '_index.md', '---', 'name: second', '---')
+    result = run_collatz(tmp_path, 'license-audit', '--path', f'{root}')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == (
+        'collatz/library/second/_index.md: missing license (holds second.pdf)\n'
+    )
+    assert result.stderr == (
+        'collatz/library/second/_index.md: unclassified file figure.png\n'
+        'license-audit: 2 cards, 2 held files, 1 findings, 1 notes\n'
+    )
+
+
+@pytest.mark.parametrize(
+    argnames=('root', 'message'),
+    argvalues=[
+        ('missing', 'Error: No repository at '),
+        ('not a checkout', 'not a git repository'),
+    ],
+    ids=['missing', 'not a checkout'],
+)
+def test_license_audit_reports_unusable_roots_as_command_errors(
+    tmp_path: pathlib.Path,
+    root: str,
+    message: str,
+) -> None:
+    """Test that a missing root or one outside a checkout exits 2 on stderr."""
+    path = tmp_path / 'repo'
+    if root == 'not a checkout':
+        write_page(path / 'collatz' / '_index.md', '# collatz')
+    result = run_collatz(tmp_path, 'license-audit', '--path', f'{path}')
     assert result.returncode == 2, (result.stdout, result.stderr)
     assert result.stdout == ''
     assert message in result.stderr
@@ -993,6 +1047,20 @@ def _lead_repository(tmp_path: pathlib.Path) -> pathlib.Path:
         'problems: [158]',
         '---',
     )
+    run_git(root, 'init', '-q', '-b', 'main')
+    run_git(root, 'add', '-A')
+    run_git(root, 'commit', '-qm', 'seed')
+    return root
+
+
+def _license_repository(tmp_path: pathlib.Path) -> pathlib.Path:
+    """Build a committed checkout with one library card holding a licensed PDF."""
+    root = tmp_path / 'repo'
+    write_page(root / 'collatz' / '_index.md', '# collatz')
+    first = root / 'collatz' / 'library' / 'first'
+    first.mkdir(parents=True)
+    (first / 'first.pdf').write_bytes(b'')
+    write_page(first / '_index.md', '---', 'license: CC-BY-4.0', '---')
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')
     run_git(root, 'commit', '-qm', 'seed')
