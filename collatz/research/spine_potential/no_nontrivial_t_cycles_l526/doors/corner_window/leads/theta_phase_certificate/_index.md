@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate
 desc: |
-  Closed lead: the discrete-Gaussian theta phase
+  Closed (refuted): the discrete-Gaussian theta phase
   certificate at the (7,5) exemplar — the genre has no reductive
   power. The exemplar is real (a census-free empty-window proof), but
   the aggregate satisfies Q(t) >= N(t) (F_s(0) = 1), so proving
@@ -11,7 +11,8 @@ desc: |
   for the normalized-kernel amendment. Tier 0.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: needs_update
 created: 2026-07-31T16:02:27Z
 updated: 2026-09-05T00:54:50Z
 ---

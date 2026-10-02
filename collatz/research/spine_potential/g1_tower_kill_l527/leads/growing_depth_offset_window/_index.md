@@ -11,7 +11,8 @@ desc: |
   20-block exact driver green.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-08-05T22:32:00Z
 updated: 2026-09-05T00:54:50Z
 ---

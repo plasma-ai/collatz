@@ -10,7 +10,8 @@ desc: |
   finite firing fraction remain distinct.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-11T23:16:00Z
 updated: 2026-09-11T23:41:47Z
 ---

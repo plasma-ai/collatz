@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum
 desc: |
-  Dead lead (recorded against re-derivation): transposing the windowed
+  Closed (refuted) (recorded against re-derivation): transposing the windowed
   coset-minimum geometry of the center gate to the E-steady anchors
   dies at the one-coset collapse — the <2>-coset space mod 3^D is a
   SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
@@ -10,7 +10,8 @@ desc: |
   index > 1 and the anchor stream actually cuts cosets).
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-08-01T06:48:00Z
 updated: 2026-09-05T00:54:50Z
 ---

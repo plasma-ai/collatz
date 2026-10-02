@@ -11,7 +11,8 @@ desc: |
   candidate standing. Tier-0 author-recorded.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T09:16:57Z
 updated: 2026-09-05T00:54:50Z
 ---

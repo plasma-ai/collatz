@@ -11,7 +11,8 @@ desc: |
   complexity. Positional only; nothing here closes L527.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T07:12:25Z
 updated: 2026-09-17T13:24:44Z
 ---

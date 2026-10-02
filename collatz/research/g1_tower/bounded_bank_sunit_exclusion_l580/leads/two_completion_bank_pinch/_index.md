@@ -11,7 +11,8 @@ desc: |
   <= 15. Tier-0; candidate proof awaiting adversarial audit.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T04:52:24Z
 updated: 2026-09-05T00:54:50Z
 ---

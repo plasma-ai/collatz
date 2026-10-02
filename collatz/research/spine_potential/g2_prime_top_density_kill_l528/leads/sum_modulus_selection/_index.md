@@ -10,7 +10,8 @@ desc: |
   of a spanning set of kernel vectors. All tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-09T00:40:00Z
 updated: 2026-09-09T00:40:00Z
 ---

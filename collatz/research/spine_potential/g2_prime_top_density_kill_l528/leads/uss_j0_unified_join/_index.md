@@ -11,7 +11,8 @@ desc: |
   complement census with owners. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T05:19:25Z
 updated: 2026-09-05T00:54:50Z
 ---

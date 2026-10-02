@@ -11,7 +11,8 @@ desc: |
   no kill language.
 tags: []
 sources: []
-status: open
+research_state: blocked
+review_status: needs_update
 created: 2026-07-31T22:19:49Z
 updated: 2026-09-17T20:07:56Z
 ---

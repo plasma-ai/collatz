@@ -11,7 +11,8 @@ desc: |
   L393's kill(FD) cell. Machine-checked exact-integer.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-29T21:08:55Z
 updated: 2026-09-05T00:54:50Z
 ---

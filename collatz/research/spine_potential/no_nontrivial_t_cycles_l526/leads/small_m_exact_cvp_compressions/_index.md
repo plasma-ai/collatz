@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/small_m_exact_cvp_compressions
 desc: |
-  Dead lead: exact CVP via structured classes at small-m compressions.
+  Closed (refuted): exact CVP via structured classes at small-m compressions.
   The monomial hope is exactly falsified — canonical Gauss reduction
   of the m = 3 kernel basis leaves the signed 2-3-monomial class in
   111/111 toy splits (first kill at (3,7): remainder primes 11, 17).
@@ -10,7 +10,8 @@ desc: |
   continued-fraction or symbolic-Gauss) proved at toys first.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T15:05:00Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -1,7 +1,7 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/tao_decay_instrument
 desc: |
-  Dead lead: the Fourier-decay import idea dies at the pin's
+  Closed (refuted): the Fourier-decay import idea dies at the pin's
   conductors -- with the valuation word FIXED, the offset law is a
   Dirac mass, worst-case squared Fourier coefficient exactly 1 at
   every 3^n tested (witness: the all-ones word), while bounded
@@ -11,7 +11,8 @@ desc: |
   instrument, not a repair).
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-08-05T20:35:00Z
 updated: 2026-09-05T00:54:50Z
 ---

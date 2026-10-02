@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall
 desc: |
-  Dead: the classical vanishing-sum shelf does not transport to
+  Closed (refuted): the classical vanishing-sum shelf does not transport to
   (Z/Delta)^x at unknown factorization. Every classical closer of
   m-term vanishing sums — Mann descent, Conway-Jones, norms, BCH
   spectra, field descent — consumes Galois conjugates at a
@@ -11,7 +11,8 @@ desc: |
   small-order gcd sieve is the recorded legal shape).
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T05:20:35Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -11,7 +11,8 @@ desc: |
   both sides; one completion enterable at orbit grade. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: needs_update
 created: 2026-07-30T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

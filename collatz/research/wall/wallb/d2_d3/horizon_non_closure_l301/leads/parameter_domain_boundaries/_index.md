@@ -8,7 +8,8 @@ desc: |
   requires odd t >= 3 (at t = 1 the x-1 endpoint read vanishes).
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T13:05:08Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -10,7 +10,8 @@ desc: |
   (unread, 233 pp) and Rozier–Terracol arXiv 2502.00948 v5.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-29T17:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

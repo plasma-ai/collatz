@@ -1,7 +1,7 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency
 desc: |
-  Dead lane, recorded so it is never re-walked: the demand rate law
+  Closed lane (refuted), recorded so it is never re-walked: the demand rate law
   is unreachable from schedule-level data. A witness schedule
   satisfies every schedule-expressible constraint of the held price
   rows while realizing the tower horn; financing words are dense;
@@ -11,7 +11,8 @@ desc: |
   test.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-29T15:30:00Z
 updated: 2026-09-05T00:54:50Z
 ---

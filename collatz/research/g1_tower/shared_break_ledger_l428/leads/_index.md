@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads
@@ -125,7 +125,7 @@ demanded five properties fencing all recorded kills; the property
 list is not carried here and must be reconstructed from the lane's
 recorded kills before the pose can be relied on.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Dead lane, recorded so it is never re-walked: the demand rate law
+[[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Closed lane (refuted), recorded so it is never re-walked: the demand rate law
 is unreachable from schedule-level data. A witness schedule
 satisfies every schedule-expressible constraint of the held price
 rows while realizing the tower horn; financing words are dense;
@@ -141,7 +141,7 @@ one mint on the coincidence species pays both shells at once.
 Upgrade gated on the event-level census probe (designed, never
 run).
 
-[[research/g1_tower/shared_break_ledger_l428/leads/tao_decay_instrument/_index|tao_decay_instrument/]]: Dead lead: the Fourier-decay import idea dies at the pin's
+[[research/g1_tower/shared_break_ledger_l428/leads/tao_decay_instrument/_index|tao_decay_instrument/]]: Closed (refuted): the Fourier-decay import idea dies at the pin's
 conductors -- with the valuation word FIXED, the offset law is a
 Dirac mass, worst-case squared Fourier coefficient exactly 1 at
 every 3^n tested (witness: the all-ones word), while bounded
@@ -159,7 +159,7 @@ demanded target. One proper-segment floor mod 3^n transports into
 a self-tuning rate constraint, paying the demand_rate_law door and
 the kernel-pointwise program at once.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law/_index|uniform_flat_run_law/]]: Dead lead, killed constructively: no uniform bound on consecutive
+[[research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law/_index|uniform_flat_run_law/]]: Closed (refuted), killed constructively: no uniform bound on consecutive
 flat record decrements holds -- an exact seed realizes three zero
 decrements at its first pd anchors, and a schedule construction
 completed by a power-of-two tail realizes arbitrarily long flat

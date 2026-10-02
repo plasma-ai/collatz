@@ -9,7 +9,8 @@ desc: |
   every configuration of levels j = 5, 7, 8 for the area-1 family itself.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-29T19:48:53Z
 updated: 2026-09-05T00:54:50Z
 ---

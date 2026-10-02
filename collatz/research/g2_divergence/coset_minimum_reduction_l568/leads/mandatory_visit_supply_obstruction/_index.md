@@ -11,7 +11,8 @@ desc: |
   proxy implies divergent residual membership.  Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: reviewed
 created: 2026-07-31T22:34:59Z
 updated: 2026-09-05T00:54:50Z
 ---

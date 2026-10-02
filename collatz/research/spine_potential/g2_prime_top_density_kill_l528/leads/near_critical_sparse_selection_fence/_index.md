@@ -9,7 +9,8 @@ desc: |
   mantissa: all gaps are one, so L579(iv) forces an unbounded bank.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T04:10:00Z
 updated: 2026-09-05T00:54:50Z
 ---

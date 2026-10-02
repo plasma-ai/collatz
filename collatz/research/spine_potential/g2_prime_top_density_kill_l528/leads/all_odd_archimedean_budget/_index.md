@@ -10,7 +10,8 @@ desc: |
   density inequality carrying 0.18 of slack.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T22:00:59Z
 updated: 2026-09-07T06:00:46Z
 ---

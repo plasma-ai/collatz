@@ -11,7 +11,8 @@ desc: |
   head-count question.  Tier-0 refutation record.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: reviewed
 created: 2026-07-30T21:18:17Z
 updated: 2026-09-05T00:54:50Z
 ---

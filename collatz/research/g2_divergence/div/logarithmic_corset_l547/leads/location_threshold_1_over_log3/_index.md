@@ -8,7 +8,8 @@ desc: |
   c log2 j for every c > 1/log2 3.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-29T13:50:00Z
 updated: 2026-09-05T00:54:50Z
 ---

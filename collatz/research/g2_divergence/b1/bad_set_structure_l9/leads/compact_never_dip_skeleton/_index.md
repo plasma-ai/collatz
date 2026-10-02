@@ -1,14 +1,15 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9/leads/compact_never_dip_skeleton
 desc: |
-  Dead lead: compactness of the coefficient-survival cylinders
+  Closed (refuted): compactness of the coefficient-survival cylinders
   produces a 2-adic itinerary whose periodic cores are the
   negative-rational twin skeleton, but that b-blind class is not
   L9's integer threshold set S_V. The missing threshold/integrality
   bridge is exactly where +1 enters.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-26T09:23:52Z
 updated: 2026-09-05T00:54:50Z
 ---

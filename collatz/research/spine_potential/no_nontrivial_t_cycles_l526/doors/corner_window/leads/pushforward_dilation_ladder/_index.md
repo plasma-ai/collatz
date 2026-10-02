@@ -1,17 +1,18 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder
 desc: |
-  Walled lead: the oriented push-forward comparison, and the proof
+  Closed (refuted): the oriented push-forward comparison, and the proof
   that the whole dilation/covariance genre is content-blind. The
   factor-mismatch certificate kills the common-G ladder shift; the
   ladder/monodromy/Fourier/covariance/bit-recursion algebra holds for
   arbitrary weights on the 2-3 monomials, so it cannot imply
   emptiness (the 5n+1 rigs are inhabited). An escape must consume
   character additivity at the literal Delta; the survivor spends the
-  margin binom(A,K) < 2^(A-74) < Delta. Tier 0.
+  margin binom(A,K) < 2^(A-74) < Delta.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T19:05:00Z
 updated: 2026-09-05T00:54:50Z
 ---

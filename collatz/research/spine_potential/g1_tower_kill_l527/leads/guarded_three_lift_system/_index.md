@@ -11,7 +11,8 @@ desc: |
   of high exit-register mass. Tier 0 throughout.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T10:45:06Z
 updated: 2026-09-05T00:54:50Z
 ---

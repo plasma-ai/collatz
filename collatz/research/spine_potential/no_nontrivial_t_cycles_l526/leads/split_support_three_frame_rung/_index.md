@@ -11,7 +11,8 @@ desc: |
   dense-comparability wall, not coefficient growth.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T15:39:10Z
 updated: 2026-09-17T00:52:45Z
 ---

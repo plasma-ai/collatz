@@ -9,7 +9,8 @@ desc: |
   H1-implies-DIV* theorem from the false arbitrary-word reading.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

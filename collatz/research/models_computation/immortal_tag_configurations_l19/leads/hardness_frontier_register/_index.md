@@ -10,7 +10,8 @@ desc: |
   (affine x2x3 at the wild places is virgin terrain).
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-05T20:35:00Z
 updated: 2026-09-05T00:54:50Z
 ---

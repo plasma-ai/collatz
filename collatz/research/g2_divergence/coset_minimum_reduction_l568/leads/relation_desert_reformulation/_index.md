@@ -10,7 +10,8 @@ desc: |
   classifier. Survives: the bridge and the restricted-regime ask.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-31T06:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

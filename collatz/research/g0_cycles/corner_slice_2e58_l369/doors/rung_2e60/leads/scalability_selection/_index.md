@@ -6,6 +6,8 @@ desc: |
   152-object finite discriminator with a dominant-band transfer obstruction.
 tags: []
 sources: []
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-13T04:54:26Z
 updated: 2026-09-13T04:54:26Z
 ---

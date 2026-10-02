@@ -11,7 +11,8 @@ desc: |
   composition; consumable only after TAIL TRANSPORT.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-08-05T22:31:05Z
 updated: 2026-09-18T11:45:00Z
 ---

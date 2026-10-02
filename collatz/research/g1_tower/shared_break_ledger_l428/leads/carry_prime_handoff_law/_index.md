@@ -10,7 +10,8 @@ desc: |
   licensed consumer is the word-oracle payment column.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T13:32:36Z
 updated: 2026-09-05T00:54:50Z
 ---

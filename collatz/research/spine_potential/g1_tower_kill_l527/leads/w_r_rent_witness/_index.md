@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness
 desc: |
-  The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
+  Closed (refuted). The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
   g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
   THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
   archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
@@ -10,7 +10,8 @@ desc: |
   Valuation-exact/bit-level compositions are explicitly NOT killed.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T16:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

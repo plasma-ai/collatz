@@ -1,7 +1,7 @@
 ---
 name: research/wall/foundations/no_affine_linearization_l66/leads/livsic_direction_grave
 desc: |
-  Dead lead: classical Livsic rigidity transports periodic data to
+  Closed (refuted): classical Livsic rigidity transports periodic data to
   global conclusions -- the transpose of the direction the
   conjecture needs, which L66 obstructs -- so it is an organizing
   frame, never an engine. The durable frame: the +1-class is
@@ -11,7 +11,8 @@ desc: |
   trivial algebraic class -- L154's verdict, mechanized.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

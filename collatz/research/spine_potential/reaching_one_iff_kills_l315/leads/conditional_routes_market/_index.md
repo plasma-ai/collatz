@@ -12,7 +12,8 @@ tags: []
 sources:
   - https://doi.org/10.1006/jnth.1996.0152
   - https://doi.org/10.4064/aa123-1-2
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T00:00:00Z
 updated: 2026-09-07T06:00:46Z
 ---

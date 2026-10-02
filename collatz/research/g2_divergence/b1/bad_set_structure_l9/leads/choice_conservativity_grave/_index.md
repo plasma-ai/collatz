@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave
 desc: |
-  Dead lead, no reopening condition for the literal form:
+  Closed (refuted), no reopening condition for the literal form:
   choice/forcing/diagonalization cannot construct a divergent
   integer -- forcing adds no naturals (Shoenfield absoluteness
   covers even the instrument layer), ZFC is conservative over ZF
@@ -11,7 +11,8 @@ desc: |
   asset, its per-point leg citing L29.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

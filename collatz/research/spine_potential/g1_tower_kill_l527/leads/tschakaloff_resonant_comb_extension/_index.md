@@ -11,7 +11,8 @@ desc: |
   periodic gaps; otherwise impossible. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T22:22:46Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -11,7 +11,8 @@ desc: |
   THEOREM Y2 conditional on L699 at its filed tier.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T02:23:50Z
 updated: 2026-09-05T00:54:50Z
 ---

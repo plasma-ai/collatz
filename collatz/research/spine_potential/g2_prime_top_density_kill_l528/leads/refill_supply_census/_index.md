@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census
 desc: |
-  Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
+  Closed (refuted): the finite-prefix genuine-versus-CRT refill diagnostic is
   impossible in principle — every CRT hop schedule is realized by a
   genuine positive integer on its whole finite prefix. The exhibit
   realizer (50,171 bits, 10,000 hops, every hop identity verified,
@@ -11,7 +11,8 @@ desc: |
   bounded-depth orbit.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-29T22:15:27Z
 updated: 2026-09-05T00:54:50Z
 ---

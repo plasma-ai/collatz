@@ -11,7 +11,8 @@ desc: |
   residual gap is the bounded-run recurrence. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T11:29:20Z
 updated: 2026-09-05T00:54:50Z
 ---

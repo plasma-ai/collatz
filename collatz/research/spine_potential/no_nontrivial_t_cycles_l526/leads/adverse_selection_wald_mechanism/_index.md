@@ -11,7 +11,8 @@ desc: |
   theorem-grade curve. Lead language throughout.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T13:25:00Z
 updated: 2026-09-05T00:54:50Z
 ---

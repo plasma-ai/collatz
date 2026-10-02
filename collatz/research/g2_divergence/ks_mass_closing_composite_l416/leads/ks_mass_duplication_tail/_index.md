@@ -12,7 +12,8 @@ desc: |
 tags: []
 sources:
 - https://doi.org/10.1017/CBO9780511721434
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-26T09:15:00Z
 updated: 2026-09-05T00:54:50Z
 ---

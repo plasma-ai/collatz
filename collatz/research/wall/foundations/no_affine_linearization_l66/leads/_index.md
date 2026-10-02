@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/wall/foundations/no_affine_linearization_l66/leads
@@ -53,7 +53,7 @@ object with x + 1 retained as a group unitary -- the remark2_repair
 shape in the one category L66 does not price. Katsura's sequences
 make the K_*(O_2) = 0 covariance-flip risk a finite computation.
 
-[[research/wall/foundations/no_affine_linearization_l66/leads/livsic_direction_grave/_index|livsic_direction_grave/]]: Dead lead: classical Livsic rigidity transports periodic data to
+[[research/wall/foundations/no_affine_linearization_l66/leads/livsic_direction_grave/_index|livsic_direction_grave/]]: Closed (refuted): classical Livsic rigidity transports periodic data to
 global conclusions -- the transpose of the direction the
 conjecture needs, which L66 obstructs -- so it is an organizing
 frame, never an engine. The durable frame: the +1-class is

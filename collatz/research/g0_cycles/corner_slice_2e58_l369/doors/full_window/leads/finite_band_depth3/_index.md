@@ -10,7 +10,8 @@ desc: |
   certificate event, an exact residual with no omitted tail.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-13T04:20:00Z
 updated: 2026-09-13T04:24:28Z
 ---

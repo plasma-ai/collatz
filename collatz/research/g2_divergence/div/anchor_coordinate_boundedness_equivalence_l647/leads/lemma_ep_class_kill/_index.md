@@ -11,7 +11,8 @@ desc: |
   on two profiles plus the twin control.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T06:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

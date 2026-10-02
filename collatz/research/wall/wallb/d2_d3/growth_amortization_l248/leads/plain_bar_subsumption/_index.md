@@ -10,7 +10,8 @@ desc: |
   a refutation coupling, not independence.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T23:39:26Z
 updated: 2026-09-05T00:54:50Z
 ---

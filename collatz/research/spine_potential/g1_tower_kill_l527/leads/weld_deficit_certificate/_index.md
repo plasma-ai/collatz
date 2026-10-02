@@ -8,7 +8,8 @@ desc: |
   integer witnesses through threshold 21. Tier 0 throughout.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T07:10:39Z
 updated: 2026-09-05T00:54:50Z
 ---

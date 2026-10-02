@@ -9,7 +9,8 @@ desc: |
   coprimality; choosing good pairs remains open. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-09T01:47:48Z
 updated: 2026-09-09T01:47:48Z
 ---

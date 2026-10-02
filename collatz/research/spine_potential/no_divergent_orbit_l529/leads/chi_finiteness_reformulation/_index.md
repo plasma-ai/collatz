@@ -11,7 +11,8 @@ desc: |
   read — re-confirm those rows before any mint.
 tags: []
 sources: []
-status: open
+research_state: blocked
+review_status: unreviewed
 created: 2026-08-05T20:30:00Z
 updated: 2026-09-05T00:54:50Z
 ---

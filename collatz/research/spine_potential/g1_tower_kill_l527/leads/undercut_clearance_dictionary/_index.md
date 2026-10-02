@@ -11,7 +11,8 @@ desc: |
   to positive-demand terrain.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T12:56:59Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -35,8 +36,7 @@ print.
 **Status: open (tier 0, author-recorded throughout). No tier is asserted.
 Blocks (A), (B), (D) are exact identities or reformulations given the
 stated hypotheses; (C) consumes divergence exactly once, through L683;
-the pd-block chain dictionary carries the ladder label candidate proof
-awaiting adversarial audit.**
+the pd-block chain dictionary carries a verifier-filed, ungraded refuted-as-stated record under evidence/verify/ (clauses (i)-(v) survived; the tally and clause (D) repairs are owed).**
 
 ## The statement (tier 0, author-recorded)
 
@@ -124,7 +124,7 @@ given the stated hypotheses; (C) consumes divergence exactly once,
 through L683. The `h ≥ 2`, `x_p ≥ 13`, `K ≥ p+h−1` hypotheses are L332's
 and are never dropped.
 
-## The pd-block chain dictionary (candidate proof awaiting adversarial audit)
+## The pd-block chain dictionary (candidate proof; verifier-filed ungraded record under evidence/verify/, repairs owed)
 
 Extended vocabulary (L577's, carried verbatim): positive
 shortcut-`T` orbit; `a_k = v2(x_k+1)`; `B_k = 3a_k − 2k`; pd at `k` iff

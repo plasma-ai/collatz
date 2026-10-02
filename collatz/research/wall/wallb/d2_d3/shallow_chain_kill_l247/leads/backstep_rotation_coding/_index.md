@@ -11,7 +11,8 @@ desc: |
   the Sturmian consequences are direction, not results.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T18:41:15Z
 updated: 2026-09-05T00:54:50Z
 ---

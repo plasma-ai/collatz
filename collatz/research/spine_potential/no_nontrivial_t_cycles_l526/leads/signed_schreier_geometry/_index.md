@@ -11,7 +11,8 @@ tags: []
 sources:
   - https://doi.org/10.1515/jgth-2017-0012
   - https://stefan-kohl.github.io/articles/collatzgroups.pdf
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-26T09:23:52Z
 updated: 2026-09-05T00:54:50Z
 ---

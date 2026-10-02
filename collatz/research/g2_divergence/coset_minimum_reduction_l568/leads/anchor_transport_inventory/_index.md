@@ -12,7 +12,8 @@ desc: |
   material.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: reviewed
 created: 2026-07-31T13:55:25Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -1,10 +1,10 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form
 desc: |
-  Dead lead (dead by shape): once an exact polynomial-time L568
+  Closed (refuted, dead by shape): once an exact polynomial-time L568
   window/floor family is pinned, a violating offset is
   NP-verifiable without walking and its count is #P, while the
-  bound is exactly emptiness of that counterexample language.
+  bound is emptiness of that counterexample language.
   Primary brick: the shape barrier on the L566 compass lead -- the
   typing is shape-determined and transfers nothing. Secondary
   bricks: the live MISSING object pins no family/floor predicate,
@@ -12,7 +12,8 @@ desc: |
   D = 5, 13, 7153.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-30T03:48:00Z
 updated: 2026-09-07T06:00:46Z
 ---

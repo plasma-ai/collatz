@@ -1,17 +1,18 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor
 desc: |
-  The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
-  that does not exist. DEAD (candidate disproof, two agreeing
+  Closed (refuted): the geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
+  that does not exist (candidate disproof, two agreeing
   derivations): the survey conflated the prior and current-plus-prior
   depth-sum normalizations; corrected, d_i/A_i -> R-1, so both the
   block-height instrument and the virtual LOCK fire — no fixed m realizes
-  these words. The family is genuinely DIV* and H1, so what dies is the
+  these words. The family is DIV* and H1, so what dies is the
   claimed silence, not the class. Does NOT exclude irregular nongeometric
   schedules.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T11:35:00Z
 updated: 2026-09-17T13:24:44Z
 ---

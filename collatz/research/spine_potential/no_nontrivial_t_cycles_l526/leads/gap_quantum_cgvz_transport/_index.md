@@ -10,7 +10,8 @@ desc: |
   proposals. Cheap exhaustive probe at A <= 13, both completions.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-31T20:42:00Z
 updated: 2026-09-05T00:54:50Z
 ---

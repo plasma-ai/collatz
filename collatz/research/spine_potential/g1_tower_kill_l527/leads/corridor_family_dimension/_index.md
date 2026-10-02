@@ -11,7 +11,8 @@ desc: |
   nothing here closes L527.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-31T10:45:00Z
 updated: 2026-09-17T13:24:44Z
 ---

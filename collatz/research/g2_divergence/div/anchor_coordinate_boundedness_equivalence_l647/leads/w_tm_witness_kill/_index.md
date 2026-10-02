@@ -11,7 +11,8 @@ desc: |
   family uniformity, closes no shell.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T06:00:00Z
 updated: 2026-09-17T00:52:45Z
 ---

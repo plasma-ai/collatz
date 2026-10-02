@@ -10,7 +10,8 @@ desc: |
   survived refutation cycles (evidence/verify/); novelty unresolved.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T10:25:06Z
 updated: 2026-09-05T00:54:50Z
 ---

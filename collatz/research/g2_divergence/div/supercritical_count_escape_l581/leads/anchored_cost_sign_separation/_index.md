@@ -11,7 +11,8 @@ desc: |
   distinction a kill consuming L321's plus-only obstruction needs.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T11:35:00Z
 updated: 2026-09-05T00:54:50Z
 ---

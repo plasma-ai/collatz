@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -158,7 +158,7 @@ together — so a projectively-scaled Frobenius family threading one
 word's alignment set would falsify it and name G1's compulsory
 char-0 consumption. A proposed filter run, genuinely open both ways.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Dead lead, kept for its obstruction: no gap-financed H1 word sits
+[[research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Closed (refuted), kept for its obstruction: no gap-financed H1 word sits
 below the kappa complexity slope -- unbounded zero-gaps beside H1's
 unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
 factors), so the would-be sub-kappa witness class of long-gap
@@ -392,7 +392,7 @@ unfilled, the wrong-completion genres, the tape-form voids, the
 Siegel F_{2,3} frame dictionary with its refuted import direction,
 and no foreign clause-(ii) supplier.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|rj_affine_rigidity_program/]]: Dead as posed: positive-entropy Collatz empirical laws carry only a
+[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index|rj_affine_rigidity_program/]]: Closed (refuted): positive-entropy Collatz empirical laws carry only a
 branch-affine split balance, not joint times-2/times-3 invariance;
 Bernoulli parity laws are non-Haar positive-entropy countermodels,
 while every positive-Haar finite residue cylinder recurs on positional
@@ -419,7 +419,7 @@ dies to E'. On the U-slice the open boundary sharpens to
 sub-critical AND limsup E' finite; the named survivors are
 untouched. Tier 0.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Dead lead: the Signed Presentation Inequality (factor complexity vs.
+[[research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality/_index|signed_presentation_inequality/]]: Closed (refuted): the Signed Presentation Inequality (factor complexity vs.
 K^A x log positional height at the appearance horizon x plus-lift
 storage) is false as stated (presentation-delay plateau; candidate
 proof) and inert for L527 even where true (no height ceiling from DIV*
@@ -483,7 +483,7 @@ is an identity); the counting face must supply G_V, whose problem now
 sits at the dip-survival frontier; its rateless form is
 termination-strength.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Dead-with-obstruction record for the FLOOR branch of the weld
+[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument/]]: Open lead (scoped obstruction record) for the FLOOR branch of the weld
 dichotomy's surviving shape (f): FLOOR's word law is Archimedean
 convergence of the Bernstein series whose 2-adic limit IS nu(w);
 nonvacuous in DIV*-and-H1 yet washout, not vacuity. The residual
@@ -607,7 +607,7 @@ record with a free rate upgrade on H1^DIV* (N1(2)'s beta floor) and a
 channel relabeling: the LOCK is natively exact-delta; delta-hat is only
 its slope. Tier-0 composition; nothing closes L527.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
+[[research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: Closed (refuted). The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
 g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
 THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
 archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
@@ -639,12 +639,12 @@ PROPOSITION Delta makes the deficit law exact (candidate proof) — only
 the Delta-vs-grammar correlation stays open, the named claim-sized
 question.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor/]]: The geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
-that does not exist. DEAD (candidate disproof, two agreeing
+[[research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor/]]: Closed (refuted): the geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
+that does not exist (candidate disproof, two agreeing
 derivations): the survey conflated the prior and current-plus-prior
 depth-sum normalizations; corrected, d_i/A_i -> R-1, so both the
 block-height instrument and the virtual LOCK fire — no fixed m realizes
-these words. The family is genuinely DIV* and H1, so what dies is the
+these words. The family is DIV* and H1, so what dies is the
 claimed silence, not the class. Does NOT exclude irregular nongeometric
 schedules.
 

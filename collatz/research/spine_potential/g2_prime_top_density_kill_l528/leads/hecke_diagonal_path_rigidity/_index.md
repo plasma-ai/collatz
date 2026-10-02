@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity
 desc: |
-  Dead reformulation lead as recorded, under every convention its text
+  Closed (refuted) reformulation lead as recorded, under every convention its text
   offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and
   the path is constant; any S containing 2 erases the unipotent (+1)
   coordinate from the left quotient; in the one reading with content
@@ -10,7 +10,8 @@ desc: |
   six-part asymmetric-receiver condition. Tier 0.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: needs_update
 created: 2026-07-30T19:29:52Z
 updated: 2026-09-05T00:54:50Z
 ---

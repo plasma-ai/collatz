@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals
 desc: |
-  Dead lead (crude formulation): Cell(V,W,N) was UNDEFINED as posed
+  Closed (refuted) (crude formulation): Cell(V,W,N) was UNDEFINED as posed
   -- three defensible finite models disagree on the extremum in 144
   cells over all 33,554,430 words of length <= 24, and the primary
   model has non-mechanical extrema in 112 cells including all six
@@ -10,7 +10,8 @@ desc: |
   canonical cell from L581's actual quantifiers plus a swap lemma.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-08-05T20:35:00Z
 updated: 2026-09-05T00:54:50Z
 ---

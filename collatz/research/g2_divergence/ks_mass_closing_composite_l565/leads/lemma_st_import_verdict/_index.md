@@ -11,7 +11,8 @@ desc: |
   census-testable ST candidate.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-31T16:05:00Z
 updated: 2026-09-05T00:54:50Z
 ---

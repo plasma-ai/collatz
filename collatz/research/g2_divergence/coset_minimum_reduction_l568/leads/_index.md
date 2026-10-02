@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-23T00:09:29Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -56,7 +56,7 @@ alone. Exactly the genre of the dlog-avoidance lead's missing
 pointwise clause and L561's asked-for positional statement.
 Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/_index|defect_word_supply_classification/]]: Dead lead (dead at creation, obstruction on its face): the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/_index|defect_word_supply_classification/]]: Closed (refuted) (dead at creation, obstruction on its face): the
 bounded-defect word supply was to be the "supply classification
 predicting the unplanted minima" the dead planted route's reopening
 condition asks for. It is not: the coverage predicate is vacuous
@@ -172,7 +172,7 @@ theorem (exact side condition; four exact data points), the slow
 padded witness is dead at every base value, and the thin-funding
 dichotomy's surviving enemy space is the band-wide half alone.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]: Dead lead: repulsion from modulus-averaged or modulus-constructed
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]: Closed (refuted): repulsion from modulus-averaged or modulus-constructed
 mechanisms -- Linnik dispersion and large-sieve averages,
 Graham-Ringrose Omega-constructions, effective x2x3 density --
 cannot reach the pointwise per-rung object; obstructions and
@@ -334,10 +334,10 @@ so pricing and dead ground transport; the conditioning is vacuous
 at the smooth-index rung (84,53), live only where d > 1. One
 mechanism pays both. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/_index|succinct_witness_form/]]: Dead lead (dead by shape): once an exact polynomial-time L568
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/_index|succinct_witness_form/]]: Closed (refuted, dead by shape): once an exact polynomial-time L568
 window/floor family is pinned, a violating offset is
 NP-verifiable without walking and its count is #P, while the
-bound is exactly emptiness of that counterexample language.
+bound is emptiness of that counterexample language.
 Primary brick: the shape barrier on the L566 compass lead -- the
 typing is shape-determined and transfers nothing. Secondary
 bricks: the live MISSING object pins no family/floor predicate,

@@ -17,7 +17,8 @@ sources:
   - "M. Andrieu, S. Eliahou, L. Vivion, A Normality Conjecture on Rational Base Number Systems, arXiv:2510.11723"
   - "R. Stephan, Superlinear complexity of the (3/2)^n steering word, arXiv:2607.11648"
   - "Fernandez, Ibanez, Christoffel words as extremal structures in Collatz dynamics, arXiv:2607.24844"
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T00:39:57Z
 updated: 2026-09-05T00:54:50Z
 ---

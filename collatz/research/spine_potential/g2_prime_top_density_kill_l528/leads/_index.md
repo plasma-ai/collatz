@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -125,7 +125,7 @@ emptiness survive exhaustively; the crude rule "degeneracy implies
 planted" is false with witness; open refinement = monomial-equality
 stratification.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum/_index|esteady_coset_minimum/]]: Dead lead (recorded against re-derivation): transposing the windowed
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum/_index|esteady_coset_minimum/]]: Closed (refuted) (recorded against re-derivation): transposing the windowed
 coset-minimum geometry of the center gate to the E-steady anchors
 dies at the one-coset collapse — the <2>-coset space mod 3^D is a
 SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
@@ -194,7 +194,7 @@ unresolved). The r-tail is finite since theta = Delta/S lies in
 [1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
 multiplicative-order lower bound at the reduced conductors M_pi.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/h2_flat_spike_split/_index|h2_flat_spike_split/]]: Dead lead (probe-design tautology): the flat/spike split of H2
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/h2_flat_spike_split/_index|h2_flat_spike_split/]]: Closed (refuted) (probe-design tautology): the flat/spike split of H2
 events has no measurable arithmetic content beyond its definition
 -- flat is P and spike is NOT-P, so the split's XOR is exhaustive
 under EVERY threshold and the required non-tunability control
@@ -203,7 +203,7 @@ cannot fire; even the strengthened interior cap did not fail
 characterizations of flat and spike whose equivalence to the
 P/NOT-P split is a theorem.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Dead reformulation lead as recorded, under every convention its text
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/_index|hecke_diagonal_path_rigidity/]]: Closed (refuted) reformulation lead as recorded, under every convention its text
 offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and
 the path is constant; any S containing 2 erases the unipotent (+1)
 coordinate from the left quotient; in the one reading with content
@@ -346,7 +346,7 @@ since. (d) No even-step product law. (e) No waiting-time/stall
 theorem; trace: Rozier LBH §5(ii). (f) Ones-ratio: published
 lim inf >= log_3(2) only; the Lopez-Stoll equality is unpublished.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/_index|refill_supply_census/]]: Dead: the finite-prefix genuine-versus-CRT refill diagnostic is
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/_index|refill_supply_census/]]: Closed (refuted): the finite-prefix genuine-versus-CRT refill diagnostic is
 impossible in principle — every CRT hop schedule is realized by a
 genuine positive integer on its whole finite prefix. The exhibit
 realizer (50,171 bits, 10,000 hops, every hop identity verified,

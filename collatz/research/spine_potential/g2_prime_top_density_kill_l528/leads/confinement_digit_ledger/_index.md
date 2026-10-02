@@ -11,7 +11,8 @@ desc: |
   THEOREM E strictly enlarges A's class. All candidate/tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T23:44:52Z
 updated: 2026-09-05T00:54:50Z
 ---

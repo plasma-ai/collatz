@@ -12,7 +12,8 @@ desc: |
   attached.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -30,9 +31,7 @@ control, the S_a single-step boundary, the N5 crosscheck, and the
 
 ***
 
-**Status: open** (the (UW)/(UT) unimodular-Wronskian-transport
-upgrade below has been reviewed and its evidence re-run on bare
-python3 by a second reader — "ALL ASSERTED IDENTITIES HOLD", with the
+**Status: open** (the (UW)/(UT) unimodular-Wronskian-transport upgrade below has had its evidence re-run on bare python3 by a second reader; no review record is retained and an independent pass is still owed — "ALL ASSERTED IDENTITIES HOLD", with the
 unfactored-modulus NOT-VERIFIED row and the (149,94) I >= 1920
 certification both reproduced; the upgrade stands as tier-0 lead
 content and has no claim page of its own). The claim's nine-rung

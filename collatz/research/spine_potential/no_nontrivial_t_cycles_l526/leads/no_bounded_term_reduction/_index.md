@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction
 desc: |
-  Dead: no bounded-term reduction of the m-block closure equation
+  Closed (refuted): no bounded-term reduction of the m-block closure equation
   exists. Content-freeness blocks rescaling, wrap quantization blocks
   recentering, multiplicative independence of 2 and 3 conserves the
   monomial count, and x is word-determined — so "absorb the rest into
@@ -11,7 +11,8 @@ desc: |
   identity checked at a toy cell.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T05:20:35Z
 updated: 2026-09-05T00:54:50Z
 ---

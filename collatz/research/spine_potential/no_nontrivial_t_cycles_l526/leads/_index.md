@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-17T21:21:26Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -55,7 +55,7 @@ Tarski-safe. The two poles sandwich the problem, parity is the
 piece structure separating them, and each pole enforces a design
 law on instruments.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|auxiliary_modulus_vacuity/]]: Dead: auxiliary-modulus programs against the closure demand are
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity/_index|auxiliary_modulus_vacuity/]]: Closed (refuted): auxiliary-modulus programs against the closure demand are
 vacuous. The demand Delta | Sigma(w) is p-adically supported exactly
 on the primes of Delta: for any modulus M coprime to Delta the
 demand imposes no constraint mod M whatsoever, killing every
@@ -98,7 +98,7 @@ cells. Uniformity progress IS proof progress, and provable
 fragmentation is the only honest independence evidence this
 problem can exhibit. Probe: a bookkeeping pass on the corpus.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling/]]: Dead: character/symbol arguments cannot close primitive m >= 3
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/character_one_bit_ceiling/_index|character_one_bit_ceiling/]]: Closed (refuted): character/symbol arguments cannot close primitive m >= 3
 vanishing demands at the full modulus. Characters are
 multiplicative, the demand is additive: a primitive m-term
 vanishing sum admits NO symbol consequence, so every character
@@ -169,7 +169,7 @@ germ groupoid, so D3's implies-the-kill clause becomes a
 groupoid-local target, with the three -1 relations (Kohl's negative
 components; L269's twin atoms) as pinned calibration.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves/]]: Dead lead: four geometric-group-theory kills with reopening conditions:
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|ggt_symbolic_instrument_graves/]]: Closed (refuted): four geometric-group-theory kills with reopening conditions:
 BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
 the faithful but non-contracting BS(1,3) automaton action; and failure of the
 forward affine germ monoid's right-Ore condition. The first and third remain
@@ -238,7 +238,7 @@ bridge is published, so the entry is pure domain freedom: any
 future positive argument may choose one AP to its liking. No
 corpus consumer yet; twin-transports verbatim (consumes nothing).
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction/]]: Dead: no bounded-term reduction of the m-block closure equation
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_bounded_term_reduction/_index|no_bounded_term_reduction/]]: Closed (refuted): no bounded-term reduction of the m-block closure equation
 exists. Content-freeness blocks rescaling, wrap quantization blocks
 recentering, multiplicative independence of 2 and 3 conserves the
 monomial count, and x is word-determined — so "absorb the rest into
@@ -247,7 +247,7 @@ Fences proposals feeding the m-block demand to fixed-arity
 machinery. Reopen only with an explicit term-count-reducing
 identity checked at a toy cell.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall/_index|no_conjugation_wall/]]: Dead: the classical vanishing-sum shelf does not transport to
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/no_conjugation_wall/_index|no_conjugation_wall/]]: Closed (refuted): the classical vanishing-sum shelf does not transport to
 (Z/Delta)^x at unknown factorization. Every classical closer of
 m-term vanishing sums — Mann descent, Conway-Jones, norms, BCH
 spectra, field descent — consumes Galois conjugates at a
@@ -334,7 +334,7 @@ obstruction: the orbit partition IS the component partition, and
 descent statistics project to undirected T-paths, so neither
 supplies an invariant the dynamics does not already carry.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/small_m_exact_cvp_compressions/_index|small_m_exact_cvp_compressions/]]: Dead lead: exact CVP via structured classes at small-m compressions.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/small_m_exact_cvp_compressions/_index|small_m_exact_cvp_compressions/]]: Closed (refuted): exact CVP via structured classes at small-m compressions.
 The monomial hope is exactly falsified — canonical Gauss reduction
 of the m = 3 kernel basis leaves the signed 2-3-monomial class in
 111/111 toy splits (first kill at (3,7): remainder primes 11, 17).
@@ -386,7 +386,7 @@ refuting the uniform excursion cap. Surviving: (TC-EXISTS), one
 usable strip crossing, in element form the near-integrality pin —
 g1's integrality core. Tier 0.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port/]]: Dead: the naive three-distance port of the displacement demand
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port/_index|three_gap_rotation_port/]]: Closed (refuted): the naive three-distance port of the displacement demand
 fails on exact data — the ladder's rank increments across one
 window vary 233 to 1, and its gap alphabet roughly doubles per
 octave, so no finite interval-exchange
@@ -394,7 +394,7 @@ model covers any fixed scale. Only a band-renormalized,
 infinite-alphabet S-adic version remains, and no published
 three-gap/Slater/bounded-remainder theorem covers that class.
 Reopens only on a published S-adic three-gap theorem for expanding
-alphabets. Tier 0.
+alphabets.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|tight_groupoid_localization/]]: Open literature lead: the GGT grave's Ore leg (d) states its
 reopening condition -- a non-Ore localization retaining the domain
@@ -413,12 +413,12 @@ probing; the scalar and visible-affine instantiations are falsified
 obstruction every re-entry must control: the 3^l suffix-count
 channel.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/uniform_baker_davenport_gap/_index|uniform_baker_davenport_gap/]]: Dead lead: a uniform Baker–Davenport reduction over the admissible
+[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/uniform_baker_davenport_gap/_index|uniform_baker_davenport_gap/]]: Closed (refuted): a uniform Baker–Davenport reduction over the admissible
 exponential phase family as the missing containment tool. Circular
 at the decisive step: every NONZERO rational phase clears the
 positivity test automatically while the zero phase fails at every
 q, so the common-epsilon premise decides exactly whether the zero
-phase is in the family — the containment question itself. Reopening
+phase is in the family — the containment question. Reopening
 requires a family-level inequality proving zero-phase absence
 before reduction — the demand verbatim.
 

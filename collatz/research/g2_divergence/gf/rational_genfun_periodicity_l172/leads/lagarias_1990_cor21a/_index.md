@@ -11,7 +11,8 @@ desc: |-
   parametrizes and L135 differences within a cycle.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

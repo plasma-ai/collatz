@@ -12,7 +12,8 @@ desc: |
 tags: []
 sources:
   - "J. Lopez, P. Stoll, The 3x+1 conjugacy map over a Sturmian word, INTEGERS 9 (2009), #A13, 141-162; Theorem 1 + Corollary 2 pp. 144-145"
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-31T00:39:57Z
 updated: 2026-09-05T00:54:50Z
 ---

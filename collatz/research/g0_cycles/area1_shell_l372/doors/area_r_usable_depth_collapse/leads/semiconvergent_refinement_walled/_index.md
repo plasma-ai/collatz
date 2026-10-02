@@ -2,7 +2,7 @@
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled
 title: "Walled: consecutive semiconvergent refinement shrinks no demand"
 desc: |
-  Walled lead (tier 0). The consecutive-refinement variant — insert
+  Closed (refuted). The consecutive-refinement variant — insert
   intermediate-fraction depths inside a {1,2}-run — adds no W1-active
   depth (both refined budgets negative symbolically), and the
   sign-uniform outer extension to semiconvergent cells is FALSE: the
@@ -12,7 +12,8 @@ desc: |
   never a DE(b) demand shrink.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-30T21:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

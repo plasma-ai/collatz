@@ -11,7 +11,8 @@ desc: |
   open on the sub-critical region, w* inside.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-31T17:21:44Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -11,7 +11,8 @@ desc: |
   bar. Tier 0; computational evidence.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-29T13:37:02Z
 updated: 2026-09-07T06:00:46Z
 ---

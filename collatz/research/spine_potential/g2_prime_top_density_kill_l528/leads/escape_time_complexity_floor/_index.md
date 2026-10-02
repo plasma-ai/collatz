@@ -10,7 +10,8 @@ desc: |
   the corrected cap law as eventual finite localization only.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T02:11:11Z
 updated: 2026-09-05T00:54:50Z
 ---

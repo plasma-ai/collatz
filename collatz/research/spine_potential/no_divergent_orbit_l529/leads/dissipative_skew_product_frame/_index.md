@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame
 desc: |
-  Dead lead: the measure frame for divergence. The skew product
-  over the shortcut map preserves Haar x e^{-t}dt exactly
+  Closed (superseded): the measure frame for divergence. The skew product
+  over the shortcut map preserves Haar x e^{-t}dt
   (kappa = 1) and is totally dissipative, but it is a
   re-coordinatization of the drift identity: everything its
   marked-lattice bridge can say is carried by L31/L44/L63/L189 in
@@ -12,7 +12,8 @@ desc: |
   measure algebra.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

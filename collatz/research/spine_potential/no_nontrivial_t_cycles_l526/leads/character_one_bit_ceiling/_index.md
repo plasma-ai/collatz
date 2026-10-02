@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/character_one_bit_ceiling
 desc: |
-  Dead: character/symbol arguments cannot close primitive m >= 3
+  Closed (refuted): character/symbol arguments cannot close primitive m >= 3
   vanishing demands at the full modulus. Characters are
   multiplicative, the demand is additive: a primitive m-term
   vanishing sum admits NO symbol consequence, so every character
@@ -11,7 +11,8 @@ desc: |
   additive-multiplicative bridge with a named sign-site.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T05:20:35Z
 updated: 2026-09-05T00:54:50Z
 ---

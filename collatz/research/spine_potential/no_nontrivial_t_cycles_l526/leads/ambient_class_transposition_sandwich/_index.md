@@ -15,7 +15,8 @@ sources:
   - https://stefan-kohl.github.io/articles/collatzgroups.pdf
   - https://doi.org/10.1007/s00209-009-0497-8
   - https://arxiv.org/abs/0911.0979
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

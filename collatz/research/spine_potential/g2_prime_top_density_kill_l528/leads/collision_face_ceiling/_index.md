@@ -11,7 +11,8 @@ desc: |
   strictly. Tier 0; prior-art reading owed.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T06:06:58Z
 updated: 2026-09-05T00:54:50Z
 ---

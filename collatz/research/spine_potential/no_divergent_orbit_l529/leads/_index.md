@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -27,7 +27,7 @@ gives the digit formula bit_N = (a_N + w_N) mod 2, whose w = 0 case
 is the filed fixed-modulus long division. A structural increment,
 no route. Tier 0.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel/_index|banach_tarski_mean_channel/]]: Dead lead: the Tarski-alternative bridge from paradoxical
+[[research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel/_index|banach_tarski_mean_channel/]]: Closed (refuted): the Tarski-alternative bridge from paradoxical
 decompositions to no-divergence is severed unconditionally --
 T-invariant finitely-additive probability means on the positive
 integers vanishing on finite sets exist in every world
@@ -45,7 +45,7 @@ corridor deficit cap S(M) >= (M-3)/64, so infinite-corridor words
 have S_inf infinite. H* and the C1-C4 clause bodies are
 reconstruction-owing; the audit-shaped increment is posed.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/cell_a_import_stones/_index|cell_a_import_stones/]]: Dead lead: the cell-(a) import stones -- finite-modulus
+[[research/spine_potential/no_divergent_orbit_l529/leads/cell_a_import_stones/_index|cell_a_import_stones/]]: Closed (refuted): the cell-(a) import stones -- finite-modulus
 equidistribution is exact and vacuous (dies at the carry
 crossing); pure-2-power coset repulsion is provably absent
 (Terras saturation: the center gate never gets cheaper at
@@ -80,8 +80,8 @@ bounded-storage coasting creature is realized as a genuine cycle in
 fiber q = 5077565, forcing cell-(a) legs to consume the
 conductor/height datum. Its relation to L568 remains open.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Dead lead: the measure frame for divergence. The skew product
-over the shortcut map preserves Haar x e^{-t}dt exactly
+[[research/spine_potential/no_divergent_orbit_l529/leads/dissipative_skew_product_frame/_index|dissipative_skew_product_frame/]]: Closed (superseded): the measure frame for divergence. The skew product
+over the shortcut map preserves Haar x e^{-t}dt
 (kappa = 1) and is totally dissipative, but it is a
 re-coordinatization of the drift identity: everything its
 marked-lattice bridge can say is carried by L31/L44/L63/L189 in

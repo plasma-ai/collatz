@@ -1,14 +1,15 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/modulus_averaged_repulsion
 desc: |
-  Dead lead: repulsion from modulus-averaged or modulus-constructed
+  Closed (refuted): repulsion from modulus-averaged or modulus-constructed
   mechanisms -- Linnik dispersion and large-sieve averages,
   Graham-Ringrose Omega-constructions, effective x2x3 density --
   cannot reach the pointwise per-rung object; obstructions and
   reopen conditions recorded so the ground is not re-walked.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-26T07:37:13Z
 updated: 2026-09-05T00:54:50Z
 ---

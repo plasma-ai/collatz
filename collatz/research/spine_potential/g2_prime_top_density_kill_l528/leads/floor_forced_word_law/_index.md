@@ -11,7 +11,8 @@ desc: |
   every finite index, eventually periodic corner words dead. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T07:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

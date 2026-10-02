@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T11:48:33Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/leads
@@ -25,7 +25,7 @@ plus-only by a proved group fact; the diagonal exposure statement
 is sign-blind — it walls routes but cannot supply the sign
 distinction a kill consuming L321's plus-only obstruction needs.
 
-[[research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals/_index|christoffel_cell_extremals/]]: Dead lead (crude formulation): Cell(V,W,N) was UNDEFINED as posed
+[[research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals/_index|christoffel_cell_extremals/]]: Closed (refuted) (crude formulation): Cell(V,W,N) was UNDEFINED as posed
 -- three defensible finite models disagree on the extremum in 144
 cells over all 33,554,430 words of length <= 24, and the primary
 model has non-mechanical extrema in 112 cells including all six

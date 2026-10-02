@@ -9,7 +9,8 @@ desc: |
   held exclusion height or new verification tier.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-12T04:28:47Z
 updated: 2026-09-13T13:21:26Z
 ---

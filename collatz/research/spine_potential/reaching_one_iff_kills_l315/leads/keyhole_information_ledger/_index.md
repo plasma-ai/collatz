@@ -10,7 +10,8 @@ desc: |
   a verified TIF*-class word in EVERY cylinder.  Tables executable beside.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T02:58:33Z
 updated: 2026-09-05T00:54:50Z
 ---

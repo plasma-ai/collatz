@@ -11,7 +11,8 @@ desc: |
   Needs a claim id before filing in theory.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T13:12:38Z
 updated: 2026-09-17T09:33:17Z
 ---

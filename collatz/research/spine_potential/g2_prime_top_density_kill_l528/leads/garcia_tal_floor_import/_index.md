@@ -11,7 +11,8 @@ desc: |
   (tier-1 fragment warrant, tier-0 row) it yields kill(FD).
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: reviewed
 created: 2026-07-30T05:41:20Z
 updated: 2026-09-05T00:54:50Z
 ---

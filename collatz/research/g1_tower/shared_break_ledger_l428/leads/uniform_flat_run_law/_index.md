@@ -1,7 +1,7 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law
 desc: |
-  Dead lead, killed constructively: no uniform bound on consecutive
+  Closed (refuted), killed constructively: no uniform bound on consecutive
   flat record decrements holds -- an exact seed realizes three zero
   decrements at its first pd anchors, and a schedule construction
   completed by a power-of-two tail realizes arbitrarily long flat
@@ -10,7 +10,8 @@ desc: |
   alone.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-29T15:30:00Z
 updated: 2026-09-05T00:54:50Z
 ---

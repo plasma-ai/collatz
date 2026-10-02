@@ -11,7 +11,8 @@ desc: |
   word-arithmetic lane; any bank consumer must spend the plus sign.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: reviewed
 created: 2026-07-30T03:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -35,8 +36,7 @@ are excluded before any attempt; the fence composes with the
 post_floor_counting_fence (the counting route is closed against the full
 post-FLOOR hypothesis set by explicit witness).
 
-**Lead, tier 0 (author-recorded).** The family theorem and its corollaries are
-**candidate proofs awaiting adversarial audit**; the finite replay is
+**Lead, tier 0 (author-recorded).** The family theorem and its corollaries are candidate proofs (tier 0) that survived the independent refutation cycle retained under evidence/verify/; the finite replay is
 **computational evidence**; the lane disposition is a **failed approach and
 the obstruction it revealed**. No verification tier is asserted.
 

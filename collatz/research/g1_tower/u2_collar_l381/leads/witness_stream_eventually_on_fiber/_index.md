@@ -10,7 +10,8 @@ desc: |
   late H1 witness stream, not just outside a band.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-29T17:52:00Z
 updated: 2026-09-05T00:54:50Z
 ---

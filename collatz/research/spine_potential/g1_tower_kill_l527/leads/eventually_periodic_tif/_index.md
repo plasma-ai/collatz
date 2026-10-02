@@ -9,7 +9,8 @@ desc: |
   rational-to-periodic implication is an open Periodicity Conjecture.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T13:27:09Z
 updated: 2026-09-05T00:54:50Z
 ---

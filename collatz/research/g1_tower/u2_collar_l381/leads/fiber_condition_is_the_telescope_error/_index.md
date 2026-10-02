@@ -10,7 +10,8 @@ desc: |
   adversarial consistency test of L381 on 622,620 pairs.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-29T17:50:00Z
 updated: 2026-09-05T00:54:50Z
 ---

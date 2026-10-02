@@ -11,7 +11,8 @@ desc: |-
   which strata the p^{5/6} bar can bite. Tier-0 context.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

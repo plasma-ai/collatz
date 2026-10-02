@@ -10,7 +10,8 @@ desc: |
   count r (r + 1 collapse monomials), not the metric area.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-29T19:48:53Z
 updated: 2026-09-05T00:54:50Z
 ---

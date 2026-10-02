@@ -11,7 +11,8 @@ desc: |
   controls Q_{p_1}; no divergence statement; no H1 progress.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: reviewed
 created: 2026-07-30T19:00:00Z
 updated: 2026-09-07T06:00:46Z
 ---

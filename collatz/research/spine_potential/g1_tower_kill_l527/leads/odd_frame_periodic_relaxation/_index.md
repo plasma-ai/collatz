@@ -11,7 +11,8 @@ desc: |
   rationals), and the descent identity.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-09-04T07:54:41Z
 updated: 2026-09-05T00:54:50Z
 ---

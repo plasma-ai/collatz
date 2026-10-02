@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/cell_a_import_stones
 desc: |
-  Dead lead: the cell-(a) import stones -- finite-modulus
+  Closed (refuted): the cell-(a) import stones -- finite-modulus
   equidistribution is exact and vacuous (dies at the carry
   crossing); pure-2-power coset repulsion is provably absent
   (Terras saturation: the center gate never gets cheaper at
@@ -11,7 +11,8 @@ desc: |
   conditions recorded per stone.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-08-05T20:35:00Z
 updated: 2026-09-05T00:54:50Z
 ---

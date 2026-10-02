@@ -11,7 +11,8 @@ desc: |
   to 24, twin bounded.  The compactness gap is named in-statement.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-08-01T06:00:00Z
 updated: 2026-09-07T06:00:46Z
 ---

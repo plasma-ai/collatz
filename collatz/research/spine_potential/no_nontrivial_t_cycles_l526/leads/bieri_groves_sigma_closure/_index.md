@@ -10,7 +10,8 @@ desc: |
   as an impossibility inside the valuation framework. Tier-0 context.
 tags: []
 sources: []
-status: open
+research_state: ready
+review_status: unreviewed
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

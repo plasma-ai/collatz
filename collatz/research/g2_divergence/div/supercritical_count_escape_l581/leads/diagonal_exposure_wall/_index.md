@@ -11,7 +11,8 @@ desc: |
   unqualified reading is refuted; the wall stands on A alone.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T11:45:00Z
 updated: 2026-09-05T00:54:50Z
 ---

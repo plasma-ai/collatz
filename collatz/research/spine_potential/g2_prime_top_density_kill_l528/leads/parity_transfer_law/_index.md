@@ -10,7 +10,8 @@ desc: |
   dynamics: iterating costs 2-adic precision.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: reviewed
 created: 2026-07-30T22:00:59Z
 updated: 2026-09-07T06:00:46Z
 ---
@@ -36,8 +37,7 @@ tier is asserted; the lead remains tier 0.
 
 ***
 
-**Tier 0 (author-recorded). Standing: candidate proof awaiting
-adversarial audit.** The derivation was re-walked line by line and
+**Tier 0 (author-recorded). Standing: candidate proof; one non-author adversarial pass survived (refutation-failed, see verification_record).** The derivation was re-walked line by line and
 re-implemented on a disjoint code path in a second author-side pass, no
 gap found. Neither pass is a non-author audit, so no tier above 0 is
 asserted.

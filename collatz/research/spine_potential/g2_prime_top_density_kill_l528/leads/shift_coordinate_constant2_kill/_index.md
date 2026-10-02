@@ -11,7 +11,8 @@ desc: |
   corrected to the reduced conductor M_pi; successor filed.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T22:00:59Z
 updated: 2026-09-07T06:00:46Z
 ---

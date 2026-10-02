@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument
 desc: |
-  Dead-with-obstruction record for the FLOOR branch of the weld
+  Open lead (scoped obstruction record) for the FLOOR branch of the weld
   dichotomy's surviving shape (f): FLOOR's word law is Archimedean
   convergence of the Bernstein series whose 2-adic limit IS nu(w);
   nonvacuous in DIV*-and-H1 yet washout, not vacuity. The residual
@@ -11,7 +11,8 @@ desc: |
   bound. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-30T15:30:05Z
 updated: 2026-09-05T00:54:50Z
 ---

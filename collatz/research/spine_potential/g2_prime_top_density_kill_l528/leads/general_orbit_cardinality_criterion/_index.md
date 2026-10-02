@@ -11,7 +11,8 @@ desc: |
   multiplicative-order lower bound at the reduced conductors M_pi.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: needs_update
 created: 2026-07-31T02:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

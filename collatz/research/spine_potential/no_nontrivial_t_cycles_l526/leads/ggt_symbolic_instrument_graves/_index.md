@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves
 desc: |
-  Dead lead: four geometric-group-theory kills with reopening conditions:
+  Closed (refuted): four geometric-group-theory kills with reopening conditions:
   BNS/Sigma finite-place blindness; finite-language statistics on a full shift;
   the faithful but non-contracting BS(1,3) automaton action; and failure of the
   forward affine germ monoid's right-Ore condition. The first and third remain
@@ -9,7 +9,8 @@ desc: |
   Tier-0 ladder material.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

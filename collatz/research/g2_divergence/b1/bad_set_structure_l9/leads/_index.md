@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads
@@ -28,7 +28,7 @@ majorant-Chernoff bounds on heavy-weight leaves count exactly
 the small-value descendants the door's within-window re-aim
 piece asks to bound. The S3 excursion wall is untouched.
 
-[[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave/]]: Dead lead, no reopening condition for the literal form:
+[[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave/]]: Closed (refuted), no reopening condition for the literal form:
 choice/forcing/diagonalization cannot construct a divergent
 integer -- forcing adds no naturals (Shoenfield absoluteness
 covers even the instrument layer), ZFC is conservative over ZF
@@ -37,7 +37,7 @@ with a Delta^0_2 least element. The Banach-limit mean variant
 dies with it; the arithmetic-hierarchy ledger is the banked
 asset, its per-point leg citing L29.
 
-[[research/g2_divergence/b1/bad_set_structure_l9/leads/compact_never_dip_skeleton/_index|compact_never_dip_skeleton/]]: Dead lead: compactness of the coefficient-survival cylinders
+[[research/g2_divergence/b1/bad_set_structure_l9/leads/compact_never_dip_skeleton/_index|compact_never_dip_skeleton/]]: Closed (refuted): compactness of the coefficient-survival cylinders
 produces a 2-adic itinerary whose periodic cores are the
 negative-rational twin skeleton, but that b-blind class is not
 L9's integer threshold set S_V. The missing threshold/integrality

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads
@@ -31,7 +31,7 @@ certificates green at j = 7,8, envelopes exact at j = 7..13, uniform
 for j >= 14 via L328); arbitrary width is unproved, not refuted.
 Needs a claim id before filing in theory.
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled/_index|semiconvergent_refinement_walled/]]: Walled lead (tier 0). The consecutive-refinement variant — insert
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled/_index|semiconvergent_refinement_walled/]]: Closed (refuted). The consecutive-refinement variant — insert
 intermediate-fraction depths inside a {1,2}-run — adds no W1-active
 depth (both refined budgets negative symbolically), and the
 sign-uniform outer extension to semiconvergent cells is FALSE: the

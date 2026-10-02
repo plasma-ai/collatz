@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/signed_presentation_inequality
 desc: |
-  Dead lead: the Signed Presentation Inequality (factor complexity vs.
+  Closed (refuted): the Signed Presentation Inequality (factor complexity vs.
   K^A x log positional height at the appearance horizon x plus-lift
   storage) is false as stated (presentation-delay plateau; candidate
   proof) and inert for L527 even where true (no height ceiling from DIV*
@@ -10,7 +10,8 @@ desc: |
   class-local satisfaction costs superpolynomial complexity. Tier 0.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T04:29:40Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion
 desc: |
-  Dead lead, kept for its obstruction: no gap-financed H1 word sits
+  Closed (refuted), kept for its obstruction: no gap-financed H1 word sits
   below the kappa complexity slope -- unbounded zero-gaps beside H1's
   unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
   factors), so the would-be sub-kappa witness class of long-gap
@@ -11,7 +11,8 @@ desc: |
   different idea. Tier 0.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T03:40:00Z
 updated: 2026-09-05T00:54:50Z
 ---

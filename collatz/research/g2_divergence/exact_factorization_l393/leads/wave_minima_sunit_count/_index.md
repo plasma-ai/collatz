@@ -11,7 +11,8 @@ desc: |
   count-shape programs; no longer a FLOOR route after L683.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T12:11:54Z
 updated: 2026-09-05T00:54:50Z
 ---

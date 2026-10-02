@@ -10,7 +10,8 @@ desc: |
   already guarantees is unbounded.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-29T17:54:00Z
 updated: 2026-09-05T00:54:50Z
 ---

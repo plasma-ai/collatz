@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads
@@ -22,7 +22,7 @@ meet-in-the-middle, still exponential at rate A/2; F4 walls the
 quotient-blind kernel-phase compression class (Delta-periodic
 queries cannot answer integer successors). Tier 0, author-recorded.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion/]]: Closed lead (survey negative of record): the published shelf at the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion/]]: Closed (refuted) (survey negative of record): the published shelf at the
 corner's distinguished point is EMPTY. Every published technology
 there runs on one of four currencies, each fenced: named places
 with computable valuation (Delta's unknown factorization), bounded
@@ -49,16 +49,16 @@ corridor and crown collapse leave four crowns; later rungs close
 the ladder base and force at least 91 jumps. Tier 0,
 author-recorded.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder/]]: Walled lead: the oriented push-forward comparison, and the proof
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder/_index|pushforward_dilation_ladder/]]: Closed (refuted): the oriented push-forward comparison, and the proof
 that the whole dilation/covariance genre is content-blind. The
 factor-mismatch certificate kills the common-G ladder shift; the
 ladder/monodromy/Fourier/covariance/bit-recursion algebra holds for
 arbitrary weights on the 2-3 monomials, so it cannot imply
 emptiness (the 5n+1 rigs are inhabited). An escape must consume
 character additivity at the literal Delta; the survivor spends the
-margin binom(A,K) < 2^(A-74) < Delta. Tier 0.
+margin binom(A,K) < 2^(A-74) < Delta.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion/]]: Closed lead (survey negative of record): the published spacing
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion/]]: Closed (refuted) (survey negative of record): the published spacing
 shelf is EMPTY at the displacement demand. Every surveyed genre —
 the three-distance family, its lacunary replacements, powers-mod-N,
 the Ostrowski staircase — came back wall-shaped, paying in a
@@ -67,7 +67,7 @@ four_currency precedent again). Reopen: a published
 specified-element gap theorem for any exponential-image multiset,
 or a failure of the spectrum's doubling law at depth. Tier 0.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate/]]: Closed lead: the discrete-Gaussian theta phase
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate/]]: Closed (refuted): the discrete-Gaussian theta phase
 certificate at the (7,5) exemplar — the genre has no reductive
 power. The exemplar is real (a census-free empty-window proof), but
 the aggregate satisfies Q(t) >= N(t) (F_s(0) = 1), so proving

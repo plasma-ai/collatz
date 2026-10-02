@@ -11,7 +11,8 @@ desc: |
   corner kill, not yet an instrument. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T12:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -31,10 +32,8 @@ all-ones certificate. Eight firing mutations.
 
 ***
 
-**Lead, tier 0 (author-recorded); one independent adversarial pass
-survived on the in-scope surface.** The page (its already-survived
-fourth-lane section excluded from the scope) survived a fresh-context
-adversarial pass WHOLE — verdict refutation-failed: every in-scope
+**Lead, tier 0 (author-recorded); one adversarial pass is reported survived on the in-scope surface, with no retained review record.** The page (its already-survived
+fourth-lane section excluded from the scope) is reported to have survived a fresh-context adversarial pass whole (verdict refutation-failed); no review record is retained: every in-scope
 exact identity, fence, conditionality boundary, consequence
 sentence, evidence mutation, and disjoint reproduction leg held (exact
 affine exhaustion 4,072 cases / 16,288 lift checks; carry local-lift

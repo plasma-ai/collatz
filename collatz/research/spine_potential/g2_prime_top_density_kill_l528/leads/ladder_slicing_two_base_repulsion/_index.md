@@ -11,7 +11,8 @@ desc: |
   windowed band-count, gated by the profiles' dimension sum.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T03:28:07Z
 updated: 2026-09-05T00:54:50Z
 ---

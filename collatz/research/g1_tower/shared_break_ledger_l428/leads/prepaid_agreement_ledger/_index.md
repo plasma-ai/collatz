@@ -10,7 +10,8 @@ desc: |
   40 → 58 from four- to eight-hop windows.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-29T22:15:27Z
 updated: 2026-09-05T00:54:50Z
 ---

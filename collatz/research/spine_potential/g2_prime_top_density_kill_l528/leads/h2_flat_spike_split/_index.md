@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/h2_flat_spike_split
 desc: |
-  Dead lead (probe-design tautology): the flat/spike split of H2
+  Closed (refuted) (probe-design tautology): the flat/spike split of H2
   events has no measurable arithmetic content beyond its definition
   -- flat is P and spike is NOT-P, so the split's XOR is exhaustive
   under EVERY threshold and the required non-tunability control
@@ -11,7 +11,8 @@ desc: |
   P/NOT-P split is a theorem.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-08-05T20:35:00Z
 updated: 2026-09-05T00:54:50Z
 ---

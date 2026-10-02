@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T18:19:00Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l419/leads
@@ -49,7 +49,7 @@ recurrences as step data and gives family closure across step
 changes, including the first irregular step -- deprecating the
 13-recurrence in favor of the law. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l419/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]: Dead lead: repulsion from modulus-averaged or modulus-constructed
+[[research/g2_divergence/coset_minimum_reduction_l419/leads/modulus_averaged_repulsion/_index|modulus_averaged_repulsion/]]: Closed (refuted): repulsion from modulus-averaged or modulus-constructed
 mechanisms -- Linnik dispersion and large-sieve averages,
 Graham-Ringrose Omega-constructions, effective x2x3 density --
 cannot reach the pointwise per-rung object; obstructions and

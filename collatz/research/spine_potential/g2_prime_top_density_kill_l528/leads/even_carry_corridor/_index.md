@@ -10,7 +10,8 @@ desc: |
   (recorded); the dip-localized form is what the evidence sustains.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-30T10:25:06Z
 updated: 2026-09-05T00:54:50Z
 ---

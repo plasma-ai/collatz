@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_divergent_orbit_l529/leads/banach_tarski_mean_channel
 desc: |
-  Dead lead: the Tarski-alternative bridge from paradoxical
+  Closed (refuted): the Tarski-alternative bridge from paradoxical
   decompositions to no-divergence is severed unconditionally --
   T-invariant finitely-additive probability means on the positive
   integers vanishing on finite sets exist in every world
@@ -11,7 +11,8 @@ desc: |
   equivalent is basin-anchored and oracle-circular.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-29T18:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -12,7 +12,8 @@ desc: |
   candidate/tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-01T02:17:08Z
 updated: 2026-09-19T01:07:53Z
 ---

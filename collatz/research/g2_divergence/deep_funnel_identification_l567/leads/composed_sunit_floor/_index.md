@@ -11,7 +11,8 @@ desc: |-
   with 2*3^{2k_1-1} | A. Tier-0 lead material.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-28T09:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

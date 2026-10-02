@@ -14,7 +14,8 @@ sources:
   - https://arxiv.org/abs/1211.4806
   - https://doi.org/10.1006/jfan.1994.1031
   - https://arxiv.org/abs/math/0508025
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

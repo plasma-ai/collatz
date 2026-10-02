@@ -11,7 +11,8 @@ desc: |
 tags: []
 sources:
   - https://arxiv.org/abs/2411.08084
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

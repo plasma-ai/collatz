@@ -11,7 +11,8 @@ desc: |
   carried at every endpoint, dlog-free.  Tier-0 author-recorded.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T15:48:33Z
 updated: 2026-09-05T00:54:50Z
 ---

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/three_gap_rotation_port
 desc: |
-  Dead: the naive three-distance port of the displacement demand
+  Closed (refuted): the naive three-distance port of the displacement demand
   fails on exact data — the ladder's rank increments across one
   window vary 233 to 1, and its gap alphabet roughly doubles per
   octave, so no finite interval-exchange
@@ -9,10 +9,11 @@ desc: |
   infinite-alphabet S-adic version remains, and no published
   three-gap/Slater/bounded-remainder theorem covers that class.
   Reopens only on a published S-adic three-gap theorem for expanding
-  alphabets. Tier 0.
+  alphabets.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-08-01T01:40:00Z
 updated: 2026-09-05T00:54:50Z
 ---

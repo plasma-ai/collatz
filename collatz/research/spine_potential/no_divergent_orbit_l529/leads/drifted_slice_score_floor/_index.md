@@ -11,7 +11,8 @@ desc: |
   improves SLOW-KILL's 200/199. Tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-08-05T22:39:01Z
 updated: 2026-09-05T00:54:50Z
 ---

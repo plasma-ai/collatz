@@ -11,7 +11,8 @@ desc: |
   pre-registered kills; the phase half stays the route's surface.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T20:44:00Z
 updated: 2026-09-05T00:54:50Z
 ---

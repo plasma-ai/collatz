@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/auxiliary_modulus_vacuity
 desc: |
-  Dead: auxiliary-modulus programs against the closure demand are
+  Closed (refuted): auxiliary-modulus programs against the closure demand are
   vacuous. The demand Delta | Sigma(w) is p-adically supported exactly
   on the primes of Delta: for any modulus M coprime to Delta the
   demand imposes no constraint mod M whatsoever, killing every
@@ -10,7 +10,8 @@ desc: |
   with Delta without naming it.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T05:20:35Z
 updated: 2026-09-05T00:54:50Z
 ---

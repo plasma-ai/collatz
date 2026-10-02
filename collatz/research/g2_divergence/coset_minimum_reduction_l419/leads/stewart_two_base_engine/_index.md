@@ -11,7 +11,8 @@ desc: |
   ST-LOCALIZE, ST-SCALE. Tier-0 lead material.
 tags: []
 sources: []
-status: open
+research_state: blocked
+review_status: unreviewed
 created: 2026-07-26T07:37:13Z
 updated: 2026-09-05T00:54:50Z
 ---

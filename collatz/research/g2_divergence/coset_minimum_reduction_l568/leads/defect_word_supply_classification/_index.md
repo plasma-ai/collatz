@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification
 desc: |
-  Dead lead (dead at creation, obstruction on its face): the
+  Closed (refuted) (dead at creation, obstruction on its face): the
   bounded-defect word supply was to be the "supply classification
   predicting the unplanted minima" the dead planted route's reopening
   condition asks for. It is not: the coverage predicate is vacuous
@@ -11,7 +11,8 @@ desc: |
   reopening clause does not rebuild it.
 tags: []
 sources: []
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-29T20:40:00Z
 updated: 2026-09-05T00:54:50Z
 ---

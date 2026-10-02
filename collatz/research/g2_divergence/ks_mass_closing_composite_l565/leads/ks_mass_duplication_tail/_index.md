@@ -11,7 +11,8 @@ desc: |
   the sharpened copy under L416 is the one to consume.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-26T09:15:00Z
 updated: 2026-09-05T00:54:50Z
 ---

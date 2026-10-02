@@ -11,7 +11,8 @@ desc: |
   2^60, not because the construction fails there.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-27T13:28:23Z
 updated: 2026-09-05T00:54:50Z
 ---

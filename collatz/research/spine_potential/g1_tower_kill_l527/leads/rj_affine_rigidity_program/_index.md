@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program
 desc: |
-  Dead as posed: positive-entropy Collatz empirical laws carry only a
+  Closed (refuted): positive-entropy Collatz empirical laws carry only a
   branch-affine split balance, not joint times-2/times-3 invariance;
   Bernoulli parity laws are non-Haar positive-entropy countermodels,
   while every positive-Haar finite residue cylinder recurs on positional
@@ -13,7 +13,8 @@ tags: []
 sources:
   - "D. J. Rudolph, Times 2 and times 3 invariant measures and entropy, Ergodic Theory Dynam. Systems 10 (1990), 395-406."
   - "M. Tal, Furstenberg's Times 2, Times 3 Conjecture (a Short Survey), arXiv:2110.05989."
-status: dead
+research_state: closed
+review_status: unreviewed
 created: 2026-07-31T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

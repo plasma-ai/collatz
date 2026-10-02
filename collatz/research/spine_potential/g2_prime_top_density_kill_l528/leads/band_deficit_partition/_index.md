@@ -11,7 +11,8 @@ desc: |
   non-archimedean obligation on a non-empty class. All candidate/tier 0.
 tags: []
 sources: []
-status: open
+research_state: candidate
+review_status: unreviewed
 created: 2026-07-31T21:33:32Z
 updated: 2026-09-05T00:54:50Z
 ---
