@@ -3,12 +3,12 @@ name: research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_ir
 desc: |
   Five legs behind the AP-ramp candidate proof and its growing-gap
   extension: the 4096-bit collapse/q-difference/tail-transport battery,
-  the 64-case collapse grid with 28 integer-form valuations and the
-  beta=0 mutation, the independently coded direct-I_n seam check, the
-  AMV window instance check, and the growing-gap two-value theta
-  battery (R1 identity, VW certificates, membership, boundary,
-  silence); main.py aggregates (exit 0 = green). Assets preserve the
-  fetched Zudilin and Vaananen sources.
+  the 64-case collapse grid, 28 integer-form valuations and the beta=0
+  mutation, the direct-I_n seam check, the AMV window check, and the
+  growing-gap two-value battery (R1 identity, VW certificates,
+  membership, boundary, silence); main.py aggregates (exit 0 = green).
+  Assets preserve the fetched Zudilin source; the Väänänen survey is
+  held on its library card.
 tags: []
 sources: []
 created: 2026-07-30T10:37:49Z
@@ -40,6 +40,8 @@ tail-transport battery, the collapse grid with its integer-form
 valuations, the direct-I_n seam check, the AMV window instance check,
 and the growing-gap two-value theta battery carried by
 growing_gap_theta_check.py. The independently coded legs live under
-util/, the fetched Zudilin and Vaananen sources under assets/, and the
-verify/ lane keeps the second independent cycle's survival record with
-the verifier's retained runnable instrument.
+util/, the fetched Zudilin source under assets/ (the Väänänen survey is
+held on its library card), and the verify/ lane keeps the second
+independent cycle's survival record with the verifier's retained
+runnable instrument, beside the blind re-review of 2026-10-02 and its
+grade.

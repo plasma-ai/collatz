@@ -5,14 +5,15 @@ desc: |
   named missing object, at the exact layer: digit extraction, the
   zero-run/coset weld, the lift dichotomy, the interface identity
   (anchored-floor EQUIVALENT to the kill — no importable engine),
-  the branch and parity criteria (moduli 8 and 2), and the diagonal
-  subclass, first theorem on the datum. Carries the folded
+  the branch and parity criteria (moduli at most 16 and 2), and the
+  diagonal subclass, first theorem on the datum. Carries the
   demand-law flank (firing/exclusion law, greedy-witness kill,
   O(q^4) bound, theta-bracket kill, cap law). Tier 0.
 tags: []
 sources: []
-research_state: candidate
-review_status: needs_update
+research_state: ready
+review_status: reviewed
+last_reviewed: 2026-10-02
 created: 2026-07-30T18:52:00Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -33,11 +34,11 @@ drivers live under demand_law_flank/ (own card).
 ***
 
 **Lead, tier 0 (author-recorded).** Every result below is at the
-mathematical rung stated in place — candidate proof awaiting
-adversarial audit unless marked otherwise — checked by two independent
-fresh-context re-implementations and an audit re-derivation (four
-implementations total), working hygiene rather than a tier. The cited
-rows are consumed at their live `collatz/lemmas.md` standing.
+mathematical rung stated in place — candidate proof unless marked
+otherwise — checked by two independent fresh-context
+re-implementations and an audit re-derivation (four implementations
+total), working hygiene rather than a tier. The cited rows are
+consumed at their live `collatz/lemmas.md` standing.
 
 **Reconciliation note (discharged by the fold).** The independent
 filing formerly at
@@ -92,8 +93,8 @@ m_* := −S_2 ≡ −C_N 3^{−D_N}          (mod 2^{H_N}),
 m_*        ≡ (2^{H_N} − C_N) 3^{−D_N} (mod 2^{H_N+1}).
 ```
 
-The valuation is exact because `H_{k+1} − H_k = g_k + d_{k+1} >= 2`
-makes the `2^{H_N}`-normalized tail odd; the cutoff is sharp (the
+The valuation is exact because `H_{k+1} − H_k >= 1` already makes the
+normalized tail odd (here it is `>= 2`); the cutoff is sharp (the
 finite rational and the seed differ exactly at bit `H_N`). General in
 `(d, g)`; gap one is a corollary, not a restriction. The real limit
 and the 2-adic limit are never identified.
@@ -171,8 +172,9 @@ minimality reads `2^{L_N − 1} a_N < P_N <= 2^{L_N} a_N`). Once
 point of `floor_forced_word_law` (`m_N = b_N` once `m_N < 3^{D_N}`;
 "the coset route's entire refutable content is the boundedness of
 `(r_N)`"). The marginal content here is the high-lift branch as an
-outright kill, the hypotheses weakened to `B` alone (no growth band
-needed), and the frontier rate.
+outright kill (vacuous past `Q_N > B`: no word with bounded carry is
+eventually high lift, see (E5)), the hypotheses weakened to `B` alone
+(no growth band needed), and the frontier rate.
 
 *Live-branch scope (three independent implementations, 3,000+ hops):*
 on the live corner words — named and adversarially chosen — every
@@ -235,7 +237,7 @@ only 75/403 hops); the unguarded greedy minimizer in the wider grammar
 collapses onto the trivial cycle's word — the only bounded track a
 minimizer can find is an actual realization.
 
-## (E) The branch criterion — proved statement (the datum at modulus <= 8)
+## (E) The branch criterion — proved statement (the datum at modulus <= 16)
 
 With `b_N = [C_N 2^{−H_N}]_{3^{D_N}}` (defined iff `g_{N−1}` odd;
 automatic at gap one):
@@ -255,23 +257,35 @@ EXACT_N ⟺ v_2(3^{d_N} b_N + 2^{g_N} − 1) = g_N + d_{N+1}
    integer `2^{d_{N_0}} b_{N_0} − 1`, realizing the word's *tail*; the
    full word is realized iff additionally the pullback
    `(2^{H_{N_0}} b_{N_0} − C_{N_0})/3^{D_{N_0}}` is positive.
-4. On the gap-one depth-`{1,2}` corner the modulus is `<= 8`: the
-   door's datum is a prescribed **mod-8 congruence demand on the
-   conductor-canonical representatives** at every large `N`, replacing
+4. On the gap-one depth-`{1,2}` corner `EXACT_N` is the congruence
+   `3^{d_N} b_N + 1 ≡ 2^{1+d_{N+1}} (mod 2^{2+d_{N+1}})` on `b_N`, of
+   modulus 8 at a depth-one target and 16 at a depth-two target; its
+   divisibility half `j_N = 0` alone has modulus `2^{1+d_{N+1}} <= 8`,
+   and the remaining bit is the oddness of `b_{N+1}`. The door's datum
+   is thus a bounded-modulus (at most 16) congruence demand on the
+   conductor-canonical representatives at every large `N`, replacing
    the exponential-scale anchored floor. Measured firing density on
    live corner words: 0.912 (member c), 0.925 (`P^∞`), 0.940
    (`(PQ)^∞`), 0.922 (`(QP)^∞`), with `b_N mod 8` empirically flat.
 5. Sign: the test fires at every tested index on twin-realized words
    (negative-integer seeds inside the two nontrivial `3x−1` cycles) —
    correctly, since those have no positive realization. The plus/twin
-   split is the lift dichotomy: `m_* ∈ Z_{<0}` ⟺ eventual high lift;
-   `m_* ∈ Z_{>0}` ⟺ eventual low lift with `EXACT_N`; the twin form
-   reads the negated coset.
+   split is carried by `j_N`, not by the lift branch: once
+   `2^{H_N} > |m_*| + S_N`, an integer seed `m_*` is low lift, with
+   `a_N = m_N` for `m_* > 0` and `a_N = P_N + m_N` for `m_* < 0` (`m_N`
+   the mantissa of the realizing orbit, negative in the second case);
+   `m_* ∈ Z_{>0}` gives `j_N = 0` with `EXACT_N` at every such `N`,
+   while `m_* ∈ Z_{<0}` gives `b_N = P_N + m_N`,
+   `j_N = 2^{g_N + d_{N+1}} − 1` and `EXACT_N` failing at every such
+   `N` (the constant control: `a_N = b_N = 3^{D_N} − 1`); the twin form
+   reads the negated coset. Eventual high lift occurs on no word with
+   bounded carry.
 6. Cross-validation: on the corner words the last firing index
-   certifies `m_0 >= 2^{1109}` against a directly computed least
-   representative of 1,103–1,109 bits at the same index — the one-hop
-   certificate recovers the filed seed floor; its advantage is
-   locality (modulus `<= 8` at a single hop), not strength.
+   certifies `m_0 >= 2^{1109} − S_N`, i.e. `m_0 >= 2^{1109} − 1` for an
+   integer seed, against a directly computed least representative of
+   1,103–1,109 bits at the same index — the one-hop certificate
+   recovers the filed seed floor; its advantage is locality (modulus
+   `<= 16` at a single hop), not strength.
 
 Filed relation:
 [[theory/g1_tower/L596_coset_minimum_duality_lemma/_index|L596]] (tier 0 —
@@ -313,10 +327,13 @@ only 0.4333, with the NT guard consuming 215/300 of its choices.
 
 (Correction note, exact: the 0.3886 plateau is NOT a resistance floor
 — it is choice-budget arithmetic: a coin model with the dodger's
-choice budget reproduces 0.3886/0.4333/0.5891 to the digit, and a
-lookahead-20 dodger under true NT credit reaches even-density 0.052
-(≈ 1/horizon, no floor resolved) while STILL admitting no all-odd
-tail — the adaptive-stress "resistant" reading downgrades to
+choice budget gives even-densities of the same order (best of two
+nine-hop fair-coin blocks: 0.41 and 0.59 against the measured 0.3886
+and 0.5891), and a lookahead-20 dodger under true NT credit is
+recorded as reaching even-density 0.052 (≈ 1/horizon, no floor
+resolved) while still admitting no all-odd tail — a search figure with
+no retained program under this lead's evidence; the adaptive-stress
+"resistant" reading downgrades to
 budget-limited-search; the extinction record is on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/_index|parity_quota_extinction]].)
 
@@ -325,17 +342,21 @@ The restatement chain, with standings:
 | form | modulus | standing |
 |---|---|---|
 | anchored floor with `f(N) → ∞` | `2^{H_N}` | equivalent to the kill on the class (D) |
-| branch exactness fails i.o. | `<= 8` on the corner | equivalent up to the pullback-sign clause (E) |
+| branch exactness fails i.o. | `<= 16` on the corner (`<= 8` for the divisibility half `j_N = 0`) | equivalent up to the pullback-sign clause (E) |
 | `b_N` even i.o. | `2` | sufficient, not claimed necessary (E′) |
 
 ## (E″) Failed: the greedy branch-violating construction
 
-Choosing `d_{N+1}` at each hop to violate exactness degenerates:
-`b_N` is even at every hop, so both choices violate, the rule never
-binds, and the word drifts into the constant depth-two neighborhood
-already closed by the periodic dichotomy
+Choosing `d_{N+1}` at each hop to violate exactness degenerates when
+a free hop (both choices violating) defaults to depth two: `b_N` is
+then even at every hop, the rule never binds, and the word is the
+constant depth-two word already closed by the periodic dichotomy
 ([[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a),
-[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c)).
+[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c));
+with control bits on the free hops the rule binds at a positive
+fraction of hops (75 and 70 of 400 in the recorded controls) and the
+output is an escaping word on which exactness fails at every hop by
+construction.
 Obstruction: steering to indices where the branch choice is
 informative requires controlling the parity of `b_N`, which the
 greedy rule does not have. Never re-walk without a parity-control
@@ -387,9 +408,10 @@ Caveats that travel with it:
   `2^{g_j} − 1`, making the plus seed `−S_2`; on `3x − 1` the carry
   reverses and the seed is `+S_2`. The constant `d = 2, g = 1` control
   has plus seed `−1` and twin seed `+1`, the latter realized by
-  `5 → 7 → 10 → 5`. Sharper: the twin lane is the eventual-high-lift
-  branch of (E5), so the transfer's own dichotomy carries the sign; no
-  law on this page is sign-blind.
+  `5 → 7 → 10 → 5`. Sharper: on the twin lane
+  `j_N = 2^{g_N + d_{N+1}} − 1` and `EXACT_N` fails at every large `N`,
+  while a positive seed has `j_N = 0`, so the branch identity carries
+  the sign; no law on this page is sign-blind.
 - **Divergence** is consumed exactly once, upstream (the corner class
   encodes NT through
   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
@@ -440,11 +462,9 @@ Fraction comparison; run commands and green lines on its card.
 
 **Rungs, per clause (tier 0, author-recorded).** The firing condition,
 the exclusion law, the cap law, the `O(q^4)` factor bound and the
-greedy kill are **candidate proofs awaiting adversarial audit**; every
-certificate table is **computational evidence** at exactly its stated
-range; the trichotomy reading is **prose judgment**, labeled where it
-appears. No tier is asserted; nothing here has been through an
-independent pass.
+greedy kill are **candidate proofs**; every certificate table is
+**computational evidence** at exactly its stated range; the trichotomy
+reading is **prose judgment**, labeled where it appears.
 
 **Reconciliation with (D): agreement in aim, not equivalence as
 stated — open reconciliation item.** The cap law below and the
@@ -580,7 +600,8 @@ so at most `K_q + 1` regions, so at most `(q+2)(K_q+1)` factors. ∎
 
 A length-`N` **parity** factor is fixed by its offset in its opening block
 (`≤ 3` values) and the depth factor of the `≤ ⌈N/2⌉+1` blocks it meets, so
-`p_w(N) ≤ 3·C_{⌈N/2⌉+1} = O(N^4)` as well.
+`p_w(N) ≤ 3·C_{⌈N/2⌉+1} + 3·74 = O(N^4)` as well (the constant covers the
+windows overlapping the pre-seam prefix).
 
 **(c) Firing.** The word is not eventually periodic: a period of length `p`
 and depth sum `D` shifts `ρ` by the nonzero constant `log₂(3^D/2^{D+p})`
@@ -597,8 +618,8 @@ odd integer, already excluded. ∎
 word: its parity complexity grows at slope ≈ 3.3 (`p_w(39) = 129`, measured),
 above `κ = 1.7095`, so the floor `2^{K − αp_w(K)}` is vacuous. The quadratic
 envelope is what makes the mechanism fire, and with `Φ(n) = 40(M+2)(n+4)²`
-the inequality at `K = 39` already forces `M > 7.8·10^5`, growing like
-`2^K/K²`.
+the inequality at `K = 39` already forces `M ≥ 776,973`, i.e. `M > 7.7·10^5`,
+growing like `2^K/K²`.
 
 **Effective finite-depth form.** For `q ≥ 1`, take the first equal pair
 `s < t` of length-`q` depth factors among starts `74,…,74+C_q`, put
@@ -612,8 +633,11 @@ k = min{k>=1 : A^k (s+2)^2 >= 4 B_0^k (s+kp+2)^2}   if A > B_0,
 Equal anchor values at `s,t` would force `p`-periodicity through `kp`
 anchors, whence `|k log₂(A/B₀) − 2log₂((s+kp+2)/(s+2))| < 2` from the strip
 `|ρ − τ| < 1` at the two endpoints — contradicted by the choice of `k`. So at
-prefix depth `N_q = t + max(q,kp) + 1` the anchor values at `s,t` are
-distinct and congruent modulo `2^ℓ`, `ℓ = Σ_{i∈[s,s+q)}(d_i+1) ≥ 2q`, giving
+any prefix depth `N` beyond the first index at which the two factors stop
+agreeing (`N = t + b + 1` with `b` the maximal agreement length; the table
+uses this `N`), or at `N_q = t + max(q, kp) + 1` through the band at `s` and
+`s + kp`, the anchor values at `s, t` are distinct and congruent modulo
+`2^ℓ`, `ℓ = Σ_{i∈[s,s+q)}(d_i+1) ≥ 2q`, giving
 `r_{N_q} > 2^ℓ/(16(t+2)²) − 2`. For an input bound `R`,
 `q_R = min{q : 2^{2q} > 16(R+2)(C_q+76)²}` and `N(R) = N_{q_R}` satisfy
 `r_{N(R)} > R`. All comparisons are integer comparisons.
@@ -651,7 +675,8 @@ step changes. Certificates:
 **Non-uniformity, stated.** The seam *shrinks* as `c ↓ 1` (34 at `c = 11/10`),
 because a lower target is crossed sooner. The non-uniformity is in the
 **carry**: `S_∞(c) → ∞` as `c ↓ 1` (the series diverges at `c = 1`;
-`S_∞(11/10) ≈ 4.6` against `S_∞(2) < 2`). Harmless at each fixed `c` — the
+`S_∞(11/10)` exceeds 1.6 and is below 3.4 by the band, against
+`S_∞(2) < 1.002`). Harmless at each fixed `c` — the
 contradiction is exponential against polynomial — but the transfer's `S`
 constant is unbounded on the family, so no statement here is uniform in `c`.
 
@@ -710,8 +735,8 @@ dead below the explicit boundary exponent `θ* = (√13−3)/2`.
 ### The middle row: inhabited at every rate, dead below θ* = (√13−3)/2
 
 Rungs per clause: the construction, strip, corner-conjunction membership,
-factor bound, and the kill below `θ*` are **candidate proofs awaiting
-adversarial audit** (tier 0); the `θ = 1/4` certificate tables are
+factor bound, and the kill below `θ*` are **candidate proofs** (tier 0);
+the `θ = 1/4` certificate tables are
 **computational evidence** at exactly their stated ranges; the two closing
 readings are **prose judgment**, labeled. Extra conventions here:
 `μ = log₂3`, `β = log₂(4/3) = 2 − μ`, `θ₀ = β/λ = 0.7095…`.
@@ -751,9 +776,8 @@ only if `x^θ = n ∈ Z`, and then `3^{a+x} = 2^{a+2x+n}` contradicts
 unique factorization (`a + x ≥ 1`); the irrational-algebraic case is
 transcendental by Gelfond–Schneider.
 
-**Scope repair of record (independent re-check; verdict
-refuted-as-stated on the unrestricted sentence; the θ = 1/4 word and
-every retained certificate surviving).** For arbitrary REAL θ the
+**Scope repair (the θ = 1/4 word and every retained certificate
+surviving).** For arbitrary REAL θ the
 never-integer claim and its strict-strip consequence are FALSE:
 Gelfond–Schneider needs an algebraic irrational exponent, and resonant
 real θ exist — exact witness `x = 100`, `a = 88` with
@@ -1034,9 +1058,10 @@ surviving strength:
 
 The exact remaining obstruction, in its three coordinates: prove, for
 every word of the adaptive aperiodic corner class, the anchored floor
-(equivalent to the kill, (D)) — or the mod-8 branch demand failing
-infinitely often ((E), equivalent up to the pullback clause) — or the
-mod-2 parity demand `b_N` even infinitely often ((E′), sufficient).
+(equivalent to the kill, (D)) — or the bounded-modulus (at most 16)
+branch demand failing infinitely often ((E), equivalent up to the
+pullback clause) — or the mod-2 parity demand `b_N` even infinitely
+often ((E′), sufficient).
 The cheapest target is (E′): one parity bit per hop, certificate
 `m_0 + S_N >= 2^{H_N}` per even index, measured at coin-flip density
 on every live corner word (the adversarial-hunt resistance datum is
@@ -1048,10 +1073,96 @@ pointwise non-avoidance at a fixed small modulus on the adaptive
 class. Nothing on this page shortens the primary sketch — the
 instrument space is re-coordinatized, not the chain of reductions.
 
-**Verification debt (standing).** The pullback-sign qualifier on (E)
-is undischarged: a consuming scope lemma — the eventually-all-odd leg
-of the composition refutation filed on
+**The pullback-sign qualifier on (E).** A consuming scope lemma — the
+eventually-all-odd leg of the composition refutation filed on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
 — reads (E) as an unqualified equivalence, while the criterion holds
-only up to the pullback-sign clause. The qualifier is a standing
-verification debt; every consumer of (E) carries it until discharged.
+only up to the pullback-sign clause; every consumer of (E) carries the
+qualifier.
+
+## Current review
+
+The exact layer's four sections (A), (B), (D) and (E′) were adjudicated, as
+the Verification record above states, on the six-claim batch report of an
+independent fresh-context verifier dated 2026-07-30, whose retained copy of
+2026-09-09 is
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|report]]:
+(A) and (E′) refutation-failed; (B) and (D) refuted-as-stated and repaired in
+place, (B) to the scope `C > 0` with brick 6 and (D) to the best exponent
+`L_N`. The middle row's nonresonance hypothesis was re-checked independently,
+with the unrestricted real-θ sentence refuted by the witness `x = 100`,
+`a = 88` and the θ = 1/4 word and every retained certificate surviving; the
+adjudication and the scope repair were both recorded on this page on
+2026-07-31. Until the review below the page recorded itself as tier 0,
+author-recorded, with the exact layer awaiting adversarial audit and the
+demand-law flank through no independent pass.
+
+The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
+of this page and its evidence index kept outside the repository, by an
+independent reviewer charged with refutation and then by a distinct grader;
+the records are
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/rereview|rereview]]
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/rereview_grade|rereview_grade]],
+and the grade's outcome is review status reviewed and research state ready,
+with no closed outcome. Every statement the route rests on is
+refutation-failed: the conventions and hop law; (A), with the exact tail
+valuation and both seed congruences; (B) in its `C > 0` scope, with the
+odd-last-gap condition and its witness `C_4 = 303`; (C), with its four
+displays, the best exponent and the all-low-lift census; (D), with the one-bit
+localization, the equivalence under the finite-carry premise and the
+`(1, 1, 2)` example; (E) items 1 to 3, with the branch identity and `j_N`
+unique; (E′), with its onset and per-index certificate; (F), with the strict
+escape, the coordinate weld and the rate `2^{50n−1}`; the ghost, twin and
+divergence bullets; bricks 1 to 6; and the flank's firing condition and
+exclusion law, the greedy seed escape with its band envelope, rounding
+identity and `O(q^4)` factor bound, the `c`-family as scoped, the corrected
+cap law with its two mutations, the θ-bracket family (i) to (v) and the kill
+below `θ*`. Every quoted count was reproduced, by the lead's programs rerun
+outside the repository and by independent exact-integer code: the firing
+densities 0.912 to 0.940; the 1,123-bit representative at `H = 1123` with the
+floor flat at 75 of 403 hops; the parity densities 0.48 to 0.52 and the 145
+odd indices; the stress figures 0.3886, 0.4333 and 0.5891 with 215 of 300
+guarded choices; the 1,103 to 1,109-bit representatives at `H = 1109`;
+`p_w(39) = 129`; the equal pairs, `ℓ` values and certified floors of both
+collision tables; the seams 51, 74, 123 and 34; `S_2200 = 14.9007…`; the
+factor counts 16 to 2194; the `q_R` values of both effective forms; and the
+evidence index's counts. The refuted sentences are expository, none
+load-bearing, and each is corrected above in the grade's exact text: `EXACT_N`
+on the corner is a congruence of modulus 8 at a depth-one target and 16 at a
+depth-two target, not a mod-8 demand (two corner words with `b_12 ≡ 5 (mod 8)`
+at `(d_12, d_13) = (1, 2)` take both values), so (E) item 4, the restatement
+table and this page's other modulus words now read at most 16; the sign is
+carried by `j_N`, not by the lift branch, since every integer seed is low lift
+once `2^{H_N} > |m_*| + S_N`, the constant control included, so the
+eventual-high-lift reading in (E) item 5 and in the Twin bullet ends; the
+greedy rule of (E″) binds at 75 and 70 of 400 hops in the recorded controls
+and degenerates only when a free hop defaults to depth two; the certificate
+table's prefix depth is `t + b + 1` with `b` the maximal agreement length, not
+the displayed `N_q`; `S_∞(11/10)` exceeds 1.6 and is below 3.4, not about 4.6;
+the `K = 39` inequality forces `M ≥ 776,973`, not `M > 7.8·10^5`; the
+coin-model and lookahead-20 figures of the (E′) correction note have no
+retained program under this lead's evidence and are now so marked; and the
+evidence index's two run lines, the audit's run order and the stress driver's
+runtime, now name the seven primary drivers the audit reads and the measured
+runtime of about one second. Landed as well, as the grade's suggested text:
+the `>= 1` reason for the odd normalized tail in (A); the vacuity of the
+high-lift kill past `Q_N > B` in (C); the `− S_N` in (E) item 6's certificate;
+the pre-seam constant in the flank's parity conversion; and `checks=41` on the
+flank card's green line. The route rests on three stated premises, none proved
+here: the finite carry `B = sup_N S_N` on every adaptive corner word, cited
+from
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
+and recomputed for the greedy family through the band and for the `{P,Q}`
+family through `3^53 > 2^84`; the band `|ρ_j − τ_j| < 1` of the greedy
+witness, an author-recorded proof on that page, read and found sound and
+recomputed exactly to depth 3000; and the rows L683, L325(e), L582(ii),
+L268(a), L440(c), L260(T1) and L545(d), consumed at their live ledger
+standing, which neither record read. Owed program maintenance, not executed by
+this review: `independent_audit.py` reads each driver's results file beside
+the drivers while `main.py` writes under `output/`, so the two should share
+one set of paths, and the "~3 min" in `main.py`'s docstring should follow the
+index. The named gap is unchanged: the anchored floor, equivalently the kill
+on the adaptive aperiodic corner class, remains open, with (E′)'s pointwise
+parity demand as the cheapest target. No tier is assigned by this review, and
+no claim's status changes.

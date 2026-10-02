@@ -40,7 +40,7 @@ all three legs):
 
 ```
 BAND_TO_DIGIT_TRANSFER PASS depth=2000 factor_starts=1800 certificates=4 family=3 gates=6
-MIDDLE_ROW_CHECKS PASS depth=3000 starts=2700 checks=40 fails=0 certificates=4 report=<scratch>/report.json
+MIDDLE_ROW_CHECKS PASS depth=3000 starts=2700 checks=41 fails=0 certificates=4 report=<scratch>/report.json
 MUTATION_CONTROLS PASS controls=6 escaped=0
 ```
 

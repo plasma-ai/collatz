@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-02T20:48:14Z
+updated: 2026-10-02T21:07:05Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -48,8 +48,8 @@ non-archimedean obligation on a non-empty class. All candidate/tier 0.
 named missing object, at the exact layer: digit extraction, the
 zero-run/coset weld, the lift dichotomy, the interface identity
 (anchored-floor EQUIVALENT to the kill — no importable engine),
-the branch and parity criteria (moduli 8 and 2), and the diagonal
-subclass, first theorem on the datum. Carries the folded
+the branch and parity criteria (moduli at most 16 and 2), and the
+diagonal subclass, first theorem on the datum. Carries the
 demand-law flank (firing/exclusion law, greedy-witness kill,
 O(q^4) bound, theta-bracket kill, cap law). Tier 0.
 
@@ -133,14 +133,13 @@ L557(c) (tier 0). Reopens only on a genuinely different conductor family (a
 modulus at which <2> has index > 1 and the anchor stream actually cuts
 cosets).
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Lead: the even bank is ledger-decided. Its total is capped by a
-pure (d,g) quantity in the slope excess R of reset-toll clause (f);
-divergence is EQUIVALENT to sum 2^{-R_j} = infinity -- the word
-decides the bank both ways. Linear slope excess gives
-geometric convergence, so the bank is bounded -- including on the
-face-freeze fence-witness stream. Closes the ceiling's injection 2
-both ways at the ledger level and pins the surviving corner as
-L393's kill(FD) cell. Machine-checked exact-integer.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap/]]: Closed (resolved): the even bank is ledger-decided. Its total is capped
+by a pure (d,g) quantity in the slope excess R of reset-toll clause (f),
+and divergence is EQUIVALENT to sum 2^{-R_j} = infinity -- the word
+decides the bank both ways. Linear slope excess gives a bounded bank on
+the face-freeze fence-witness stream and, given FLOOR, on every
+divergent orbit. Injection 2 is closed at the ledger level; the
+surviving corner, L393's kill(FD) cell, moved to floor_forced_word_law.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_carry_corridor/_index|even_carry_corridor/]]: On every Div-and-CT germ the U-clock identity U_N 2^N = U_0 3^{O_N} Q_N
 forces the even-carry residual Q to infinity, while the unconditional
@@ -185,14 +184,14 @@ the commissioning grading. With L325(e) (tier 1) it empties the
 cofinally-tame side, no L393 clause consumed; through L393(a)
 (tier-1 fragment warrant, tier-0 row) it yields kill(FD).
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead (Tier 0, author-recorded): the orbit-cardinality counting
-mechanism replacing the -1 involution. A THEOREM lands: no
-canonical all-odd tail is eventually periodic with any
-supercritical depth pattern through the exact period-15 boundary,
-with extension totals through period 32 (zero survivors, zero
-unresolved). The r-tail is finite since theta = Delta/S lies in
-[1/log2 3, 2/3]; all-pattern PP-COS-ESC reduces to one
-multiplicative-order lower bound at the reduced conductors M_pi.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead: the orbit-cardinality counting mechanism replacing the -1
+involution. Conditional on the sibling shift-coordinate lead's
+periodic-pattern bridge, no canonical all-odd tail is eventually
+periodic with a supercritical depth pattern of least period exactly
+15 (committed gate). Periods 2-14 and 16-32 are author-recorded
+computation reports with zero survivors. All-pattern PP-COS-ESC
+reduces to a multiplicative-order lower bound at the reduced
+conductors M_pi.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/h2_flat_spike_split/_index|h2_flat_spike_split/]]: Closed (refuted): probe-design tautology; the flat/spike split of H2
 events has no measurable arithmetic content beyond its definition --
@@ -379,14 +378,14 @@ dead — no L326 consumption, and its o(1) slope needs unproved
 q = o(n). Surviving object: the exact finite tail-minimum bound,
 the sharpest quantitative form of the reset-chain funding-cap question.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill/]]: Lead (Tier 0, author-recorded): the 2-adic shift coordinate
-u_N = -A_N/P_{N+1} rewrites the parity transfer law as one exact
-renewal on Z_2; the pure-depth-2 sustaining set is the explicit
-self-similar set 8*3^{-M} + 2K with an exact capital formula; and
-a THEOREM lands: no all-odd tail is eventually constant depth 2
-(-1 in <8> mod 3^v kills the digit window). The capital ledger
-toward (H) is refuted as stated; the periodic bridge is
-corrected to the reduced conductor M_pi; successor filed.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|shift_coordinate_constant2_kill/]]: Closed (resolved): the 2-adic shift coordinate u_N = -A_N/P_{N+1}
+rewrites the parity transfer law as one exact renewal on Z_2; the
+pure-depth-2 sustaining set is the explicit self-similar set
+8*3^{-M} + 2K with an exact capital formula; and a THEOREM lands: no
+all-odd tail is eventually constant depth 2 (-1 in <8> mod 3^v kills
+the digit window). The capital ledger toward (H) is dead as stated;
+the periodic bridge is corrected to the reduced conductor M_pi and
+handed to the sibling lead.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual/]]: P5 on unit-gap depth-{2,3} germs: return system, lift criterion,
 scoped walls and conserved-offset window. Candidate proofs exclude

@@ -1,20 +1,21 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill
 desc: |
-  Lead (Tier 0, author-recorded): the 2-adic shift coordinate
-  u_N = -A_N/P_{N+1} rewrites the parity transfer law as one exact
-  renewal on Z_2; the pure-depth-2 sustaining set is the explicit
-  self-similar set 8*3^{-M} + 2K with an exact capital formula; and
-  a THEOREM lands: no all-odd tail is eventually constant depth 2
-  (-1 in <8> mod 3^v kills the digit window). The capital ledger
-  toward (H) is refuted as stated; the periodic bridge is
-  corrected to the reduced conductor M_pi; successor filed.
+  Closed (resolved): the 2-adic shift coordinate u_N = -A_N/P_{N+1}
+  rewrites the parity transfer law as one exact renewal on Z_2; the
+  pure-depth-2 sustaining set is the explicit self-similar set
+  8*3^{-M} + 2K with an exact capital formula; and a THEOREM lands: no
+  all-odd tail is eventually constant depth 2 (-1 in <8> mod 3^v kills
+  the digit window). The capital ledger toward (H) is dead as stated;
+  the periodic bridge is corrected to the reduced conductor M_pi and
+  handed to the sibling lead.
 tags: []
 sources: []
-research_state: candidate
-review_status: needs_update
+research_state: closed
+review_status: reviewed
+last_reviewed: 2026-10-02
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-02T20:14:43Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill
@@ -26,7 +27,7 @@ carry recurrence ((U0)-(U3), 298 hops at 1536-bit precision), the
 reverse construction, the traveling fixed point, the capital
 formula, the theorem's group and digit-window legs (v = 2..9), the
 ledger refutation datum, and the (2,2,2,1) bridge probe; exit 0 =
-green.
+green in the default interpreter mode.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/verification_record|verification_record]]: Non-author adversarial disposition for the shift-coordinate
 constant-2 kill (frozen sections 1-3): REFUTED-AS-STATED on the
@@ -37,8 +38,7 @@ No tier is asserted; the lead remains tier 0.
 
 ***
 
-**Tier 0 (author-recorded); ladder rungs per clause below.** This
-lead consumes (PT) from the
+This lead consumes (PT) from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/parity_transfer_law/_index|parity_transfer_law]]
 lead and feeds the
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge]]
@@ -55,7 +55,7 @@ canonical representative of the parity-transfer law (PT): conventions
 No low-lift hypothesis is used anywhere in this lead: (PT) governs the
 canonical representative unconditionally on the grammar.
 
-## 1. The shift coordinate (candidate proof awaiting adversarial audit)
+## 1. The shift coordinate
 
 Define, at each anchor `N`, the 2-adic number
 
@@ -99,7 +99,7 @@ precision across five fresh words, zero failures (development records not
 retained in this tree); the filed gate re-runs 298 hops at 1536-bit
 precision.
 
-## 2. The pure-depth-2 sustaining set (candidate proof awaiting adversarial audit)
+## 2. The pure-depth-2 sustaining set
 
 Fix `(u_0, M)` with `u_0` even (current representative odd). Call `u_0`
 **s-sustaining** if the pure-depth-2 continuation keeps the representative
@@ -150,14 +150,19 @@ random states plus the test word's orbit states.
 Consequences the corpus already observed, now exact: the repunit family
 `b ≡ (8^m-1)/7` of the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/all_odd_archimedean_budget/_index|all_odd_archimedean_budget]]
-lead's failed-approach record is the ray `σ_k = 1` of `C(M)` (the
-run-length law `run = m-1` is (C3) evaluated on that ray); arbitrarily
-long finite runs exist as residue classes ((C1) at each `s`); and no
+lead's failed-approach record lies, at `d_N = 2` and conductor phase
+`M = 3`, on the ray `σ_k = 1` of `C(M)`: its 2-adic limit `b = -1/7` is
+exactly that ray's state, and truncating at `m` digits changes digit
+`m-1` of `y/2` from 1 to 5, so (C3) gives the run `m-1`; the
+identification is phase-dependent (the same run recurs along other rays
+of `C(M)` at `(d_N, M) = (2, 4)`, `(2, 5)` and `(1, 3)`, and at other
+phases the run law need not hold); arbitrarily long finite runs exist as
+residue classes ((C1) at each `s`); and no
 fixed-modulus automaton can decide sustainment (the digits of `σ` are
 unbounded data) — the standing precision-growth obstruction, now with its
 exact extremal structure.
 
-## 3. THEOREM: no all-odd tail is eventually constant depth 2 (candidate proof awaiting adversarial audit)
+## 3. THEOREM: no all-odd tail is eventually constant depth 2
 
 **Statement.** On the gap-one depth-{1,2} corner grammar, there is no index
 `N_1` and infinite word with `d_N = 2` for all `N ≥ N_1` whose canonical
@@ -181,8 +186,11 @@ Write the tail value after the preperiod as `x`. Shifting a digit-constrained
 stream keeps it digit-constrained, so `x` also has all digits in `{0,1,2,3}`,
 and `x` is purely periodic. Every shift of `x` is again a rational with the
 same reduced denominator `3^v` (`0 ≤ v ≤ M`): explicitly, if
-`x = -c'/3^v` with `gcd(c', 3) = 1`, `0 < c' < 3^v`, the shifted tails are
-`x_k = -c'_k/3^v` with `c'_k = c'·8^{-k} mod 3^v` reduced into `(0, 3^v)` —
+`x = -c'/3^v` with `gcd(c', 3) = 1`, `0 < c' < 3^v` (each digit shift
+sends the numerator `c` to `(c + d_0 3^M)/8`, which stays in `(0, 3^M)`;
+equivalently, the block `D` of a purely periodic stream satisfies
+`0 ≤ D < 8^p`), the shifted tails are `x_k = -c'_k/3^v` with
+`c'_k = c'·8^{-k} mod 3^v` reduced into `(0, 3^v)` —
 the tail numerators run over the multiplicative coset `c'⟨8⟩ mod 3^v`.
 
 *(iii) The degenerate tails die.* If `v = 0`: `x` is an integer. A negative
@@ -254,15 +262,17 @@ The natural successor — a potential argument "each depth-1 move gains at
 most γ capital, each depth-2 move spends 1, so depth-2 density
 `≤ γ/(1+γ) < p*` for `γ ≤ 2`" — is **dead as stated**: on the measured
 ledger (development records not retained in this tree), a depth-1 move
-jumps κ by up to
-**+9** in a 312-state sample (histogram mass: Δκ ≤ 0: 226, +1: 58, +2: 32,
-≥+3: 27), and
-the jump size is structurally unbounded (a depth-1 shift can align `u` with
-a deep `C(M)` cylinder). **Brick:** any (H)-mechanism on this coordinate
+jumps κ by up to **+9** in a development sample whose recorded histogram
+(Δκ ≤ 0: 226, +1: 58, +2: 32, ≥+3: 27) totals 343 moves against its
+stated 312 states, a discrepancy the unretained records cannot resolve;
+the load-bearing datum, a depth-1 jump ≥ +3, is reproduced by the filed
+gate on 5 of its word's 144 odd orbit states; and the jump size is
+structurally unbounded (a depth-1 shift can align `u` with a deep `C(M)`
+cylinder). **Brick:** any (H)-mechanism on this coordinate
 must bound the *frequency* of large capital injections, not their size —
 i.e. it must bound how often the depth-1 map can land in the exponentially
-thin sets `{κ ≥ k}` (measure `2^{-k}` per (C1)), which is a recurrence
-statement, not a one-step bound.
+thin sets `{κ ≥ k}` (relative Haar measure `2^{-k}` among even states
+per (C1)), which is a recurrence statement, not a one-step bound.
 
 ## 5. The periodic-pattern bridge (corrected law, candidate proof; successor filed)
 
@@ -273,8 +283,9 @@ pattern `π = (d_0, …, d_{L-1})`: with `Δ = Σ d_i`, `S = L + Δ`,
     C_0 = 0,   C_{i+1} = 3^{d_i} C_i + 2^{s_{i+1}},   C_π := C_L,
 
 the sustaining constant is the traveling point `z_π = C_π/(3^Δ - 2^S)`
-(a 2-adic geometric sum of ratio `2^S/3^Δ`), and its reduced
-denominator is
+(a 2-adic geometric sum of ratio `2^S/3^Δ`) at conductor exponent 0; at
+exponent `M` it is `u*_π(M) = 3^{-M} z_π`, as section 6 writes it; and
+its reduced denominator is
 
     M_π = |3^Δ - 2^S| / gcd(C_π, |3^Δ - 2^S|)
 
@@ -285,9 +296,10 @@ witness**: the primitive supercritical `π = (1,1,2,2,2,2,2,2)` has
 `C_π = 49350364`, `F = 3^14 - 2^22 = 588665 = 5·7·11^2·139`,
 `gcd = 7`, reduced `7050052/84095` (earlier cancellations: first
 nonconstant `(1,2,1,2)`, `gcd = 59`; first primitive `(1,1,2,2,2)`,
-`gcd = 7`). Every periodic-pattern statement must be posed at `M_π`,
-never at `3^Δ - 2^S`. The reduced numerator moreover lies in the
-single `⟨3⟩`-coset `(C_π/(2G))⟨3⟩` of `(Z/M_π)^*`
+`gcd = 7`, both subcritical). Every periodic-pattern statement must be
+posed at `M_π`, never at `3^Δ - 2^S`. The reduced numerator of the digit
+variable `(u − u*_π(M))/2 = −(A(3^Δ − 2^S) + C_π)/(2(3^Δ − 2^S)·3^M)`
+moreover lies in the single `⟨3⟩`-coset `(C_π/(2G))⟨3⟩` of `(Z/M_π)^*`
 (`G = gcd(C_π, |3^Δ - 2^S|)`), an orbit-invariant constraint since
 `2^S ≡ 3^Δ (mod 3^Δ - 2^S)`.
 
@@ -304,23 +316,25 @@ and the §3(iv-v) symmetry does not transport. The successor is filed
 as the sibling
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
 lead: a counting principle replacing the `-1` involution, carrying
-the prefix parameter `3^M` uniformly, killing every supercritical
-pattern of period ≤ 14, with the all-pattern residual stated as one
+the prefix parameter `3^M` uniformly, with an author-recorded exact
+sweep reporting zero survivors among the 2,508 primitive supercritical
+patterns of periods 2 to 14 and the all-pattern residual stated as one
 multiplicative-order import on L568's ladder.
 
 ## 6. The traveling-phase parity calculation (restricted candidate; the whole-pattern route is a failed approach)
 
-**Restricted candidate theorem (candidate proof awaiting adversarial
-audit).** For the pattern `π = (1,2,2,2,2)` (depth sum `Δ = 9`, total
-shift `S = L + Δ = 14`, reduced conductor
+**Restricted candidate theorem.** For the pattern `π = (1,2,2,2,2)`
+(depth sum `Δ = 9`, total shift `S = L + Δ = 14`, reduced conductor
 `M_π = 3299 = 3^9 − 2^14`, prime), the zero-boundary traveling
 phase-zero point is `−26281/3299`. Since `ord_3299(3) = 1649` and
 `gcd(9, 1649) = 1`, every full-period exponent progression
-`D ↦ D + 9` reaches arbitrarily large `D ≡ 2 (mod 1649)`, and on that
-class `[26281·3^{−D}]_{3299} = 2187` — odd, as is `26281` — so the
-least canonical representative of the traveling point is EVEN,
-infinitely often along that slice. Small-`D` guard (load-bearing): at
-`D = 2` the unreduced quotient is `−2` while the canonical residue is
+`D ↦ D + 9` reaches arbitrarily large `D ≡ 2 (mod 1649)`, and the least
+canonical representative at exponent `D` is the integer `b_D` in
+`(0, 3^D)` with `3299 b_D ≡ −26281 (mod 3^D)`, that is
+`b_D = (t 3^D − 26281)/3299` with `t = [26281·3^{−D}]_{3299}` once
+`3^D > 26281`; on that class `t = 2187`, odd, as is `26281`, so `b_D` is
+EVEN, infinitely often along that slice. Small-`D` guard (load-bearing):
+at `D = 2` the unreduced quotient is `−2` while the canonical residue is
 `7`; the parity conclusion is used only at arbitrarily large
 exponents in the same residue class, never at small `D`.
 
@@ -347,11 +361,6 @@ zero-boundary traveling slice (computational evidence at exactly that
 range). It samples no prefix data and must not be presented as
 evidence for the whole-pattern theorem.
 
-Audit debt carried: the phase-rational/canonical-representative
-bridge, the sufficiently-large-`D` step, and the boundary-parameter
-gap with its full `M_π·3^M` quantifiers are the named attack points
-for an independent fresh-context audit.
-
 ## Evidence
 
 `evidence/main.py`: (U0)–(U3) against the definitional carry recurrence on
@@ -362,5 +371,68 @@ random states and the test word's orbit states; the theorem legs
 (`-1 = 8^{3^{v-2}} mod 3^v`, coset symmetry and half-interval exclusion for
 `v = 2..9`, the tail-numerator coset trace, the `v = 0` digit failure); the
 §4 refutation datum (a depth-1 κ-jump `≥ +3`; every depth-2 move spends
-exactly 1); and the §5 probe. Exit 0 = green. Standard library, integers
-only.
+exactly 1); and the §5 probe. Exit 0 = green in the default interpreter
+mode only: the checks are bare `assert`s, which `python -O` strips (see
+the evidence index). Standard library, integers only.
+
+## Current review
+
+An earlier non-author adversarial disposition, scoped to sections 1 to 3 as
+they stood on 2026-08-05, is retained at
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/verification_record|verification_record]]:
+refuted-as-stated on the twin-coordinate display alone, while the plus-lane
+core (the shift coordinate and its renewal, the exact sustaining set, the
+capital formula and the theorem excluding eventually constant depth 2)
+survived every attack; the corrected twin coordinate `u^- = -1 - u` and
+its mod-2 witness are carried in the Fences above; that record asserted no
+tier, and until the review below the page recorded itself as tier 0,
+author-recorded, with named attack points awaiting a fresh audit.
+
+The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
+of this page and its evidence index kept outside the repository, by an
+independent reviewer charged with refutation and then by a distinct grader;
+the records are
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/evidence/verify/rereview|rereview]]
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/evidence/verify/rereview_grade|rereview_grade]],
+and the grade's outcome is review status reviewed and research state closed
+with outcome resolved. The section 3 theorem is refutation-failed in every
+step, (i) to (v), with its one unstated bound `0 < c' < 3^v` now written
+out; its inputs (U0) to (U3) and (C1) to (C3) of sections 1 and 2 are
+refutation-failed by exact-rational and exhaustive legs structurally
+different from the filed gate (every unit coset of `⟨8⟩` modulo `3^v` for
+`v ≤ 8`; every odd state at conductor exponent `M ≤ 9`, all 4,373 with
+finite capital); its only consumed result, (PT), was re-derived from the
+conventions, and the classical primitive-root fact is proved for every `v`.
+The arithmetic of sections 4 to 6 is refutation-failed: the depth-2 spend
+of exactly 1 and the unbounded depth-1 jump; the traveling point and the
+reduced conductor `M_π` with the witness `(1,1,2,2,2,2,2,2)` and the earlier
+cancellations; the digit-variable coset; the `(2,2,2,1)` instance and the
+non-uniform `(1,2,2,2,2)`; the restricted parity fact with its
+small-`D` guard; the displayed identity; and the census count 143,135. Two
+sentences were refuted-as-stated and are corrected above in the grade's
+exact text: the section 2 remark reading the repunit family as the ray
+`σ_k = 1` of `C(M)` without its conductor phase, true at
+`(d_N, M) = (2, 3)` and phase-dependent elsewhere; and the section 4
+histogram, whose bins total
+343 moves against the stated 312 states, a discrepancy the unretained
+records cannot resolve while the load-bearing jump `≥ +3` is reproduced by
+the filed gate. The evidence program reran green in the default interpreter
+mode, but every check is a bare `assert`, so a run under `python -O` prints
+the same lines and exits 0 with no check performed; the Evidence section
+and the evidence index now say so, and the move of the checks to the shared
+`tools.Checker` is owed program maintenance not executed by this review.
+Landed as well, as the grade's suggested text: the exponent-0 reading of
+`z_π` with `u*_π(M) = 3^{-M} z_π`; the digit variable named in the
+`⟨3⟩`-coset sentence; the subcritical label on the earlier cancellations;
+the sibling's sweep stated as an author-recorded count of 2,508 patterns
+rather than a kill; the numerator bound in step (ii); the relative Haar
+measure in section 4; and the explicit dictionary
+`b_D = (t 3^D − 26281)/3299` in section 6. The lead is closed as resolved:
+its named objective, the kill of eventually-constant-depth-2 all-odd tails
+on the grammar, is reached by the section 3 theorem; the capital ledger
+toward (H) is dead with its brick; the whole-pattern phase-parity route is
+dead with its reopening condition; and the periodic-pattern bridge,
+corrected to `M_π`, is handed to the sibling
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]]
+lead. No tier is assigned by this review, and no claim's status changes.

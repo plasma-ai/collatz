@@ -141,10 +141,11 @@ exponents over the 475 exact Zone-II heads at (27,17)).
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure/]]: Open lead: the exact conductor step identity explains the ladder's
 recurrences as step data. The fan closed form determines the
 transported twist from the determinant mode alone (no discrete
-log); signed closure (q <= 2) is refuted at seven deep conductors,
-and (BETA-CL) shows <2,3>-level closure is automatic, so the beta
-index absorbs the failure. Closed-form sign/beta/phase transport
-at every rung. Tier-0 lead material.
+log); signed closure fails at ten certified turns past (149,94) (six
+through a divisor with q > 2, four through the q = 2 branch), and
+(BETA-CL) shows <2,3>-level closure is automatic, so the beta index
+absorbs the failure. Closed-form sign/beta/phase transport at every
+rung. Tier-0 lead material.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]: Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is
 the published home of the question shared by L548's F1

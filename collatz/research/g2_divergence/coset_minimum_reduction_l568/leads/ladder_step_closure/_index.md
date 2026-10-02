@@ -4,14 +4,16 @@ desc: |
   Open lead: the exact conductor step identity explains the ladder's
   recurrences as step data. The fan closed form determines the
   transported twist from the determinant mode alone (no discrete
-  log); signed closure (q <= 2) is refuted at seven deep conductors,
-  and (BETA-CL) shows <2,3>-level closure is automatic, so the beta
-  index absorbs the failure. Closed-form sign/beta/phase transport
-  at every rung. Tier-0 lead material.
+  log); signed closure fails at ten certified turns past (149,94) (six
+  through a divisor with q > 2, four through the q = 2 branch), and
+  (BETA-CL) shows <2,3>-level closure is automatic, so the beta index
+  absorbs the failure. Closed-form sign/beta/phase transport at every
+  rung. Tier-0 lead material.
 tags: []
 sources: []
-research_state: candidate
-review_status: needs_update
+research_state: ready
+review_status: reviewed
+last_reviewed: 2026-10-02
 created: 2026-07-26T07:37:13Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -27,7 +29,7 @@ exit-gated by main.py.
 
 ***
 
-**Status: open.** Author-recorded, exact at all
+**Conductor step identity.** Exact at all
 eight consecutive certified rung pairs: with
 (a, c) = (A_k - A_{k-1}, K_k - K_{k-1}) and e' := 2^a - 3^c, the
 signed errors satisfy **e_k = 2^a e_{k-1} + 3^{K_{k-1}} e'**, with
@@ -40,37 +42,6 @@ observed 13-recurrence) is STEP DATA, not law -- and the step changes
 to (a, c) = (65,41) exactly at rung (149,94), the first structural
 break, precisely where the earlier record records the observed
 recurrence and collapse lemma dying.
-
-**Verification status (candidate; frozen pin `d6730a83`, verifier report
-commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**.
-The step identity, fan closed form, PROJ, seven deep quotient witnesses,
-explicit signed-closure failure, BETA-CL, transport laws, exact periods, and
-phase representatives all survived attack. The frozen page's claims that
-`main.py` covered all C1 witnesses and that either frozen script checked
-phase-order minimality fell. The present page assigns each finite statement to
-the script that actually checks it, and `phase_orders.py` supplies the missing
-complete certificates. This is author repair and asserts no verification tier.
-
-**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
-report commit `2d729e2a`).** The independent fresh-context pass returned
-**refutation-failed** for the whole filed package: conductor step
-identity/gcd riders, fan closed form, PROJ and signed-closure criterion;
-seven C1 conductors, the explicit C2 turn and C3 at its stated grade;
-BETA-CL and all-rung sign/beta/phase transport; seven phase/order
-certificates, the bounded PRUNE census, and premised stride collapse. This
-records one independent adversarial cycle. The lead remains tier 0; no
-promotion is asserted here.
-
-**Second-cycle verification status (candidate; frozen pin `481aa091`, merged
-report preserved at `evidence/verify/report.md`).** Two
-surfaces are distinguished. The frozen all-parts package was
-**refuted-as-stated** because the external transport theorem was counted as an
-internal component, the stated 10-turn/6-straight run had only a 3+3 carrier,
-and the PRUNE generator accepted deletion of its deep rows. The conductor/fan/
-PROJ/C1/C2/BETA/phase/stride mathematical core at that same pin was
-**refutation-failed** under a structurally disjoint cyclic-coordinate pass. The
-present scope and evidence changes are author repairs; later bytes inherit
-neither verdict and no promotion is asserted.
 
 **Dependency fence.** L261 and L146 supply coordinate vocabulary only;
 L337, L545, L568, L600, and L601 are theorem homes, target settings, or named
@@ -133,7 +104,12 @@ is that signed closure is NOT general: it holds exactly when the
 turn-quotient condition below does. For w = (a,c) write E(w) = 2^a - 3^c.
 Let v = (A,K), r = (R,S), u = (a,c) have positive coordinates with
 |det(v,r)| = |det(v,u)| = 1, D = |E(v)| > 1, gcd(E(r),D) = 1; put
-x = E(u) E(r)^{-1} mod D and H = <2>.
+x = E(u) E(r)^{-1} mod D and H = <2>. The gcd hypothesis is automatic, as
+is gcd(E(u),D) = 1 below: an odd prime dividing both 2^A - 3^K and
+2^R - 3^S divides 2^{AS - KR} - 1 = 2^{+/-1} - 1, which no odd prime does,
+and D is odd and prime to 3; so the eligible steps are exactly the
+unimodular ones with D > 1 (the transport shift below also asks
+|E(r)| > 1).
 
 - **Straight** (det(v,u) = det(v,r), so u = r + n v): x ≡ 2^{nA} (mod D).
   In particular x in H automatically.
@@ -181,15 +157,19 @@ at `d_{i-1} = L, d_i = L`, `u_{i+1} = hi_i = hi_{i-1}`, so
 straight. ∎ Hence the mode word is the adjacent-equality indicator of the
 direction word, and the direction word of a Stern-Brocot path is the
 continued fraction in unary (classical): a partial quotient `a` contributes
-`a-1` turns closed by one straight. So the ladder's turn/straight word is the
-continued fraction of `log_2 3` read as run lengths, and the mode at any
-depth is read off the partial quotients with no search and no census: the
-recorded spine's eligible counts — 10 turns / 6 straights at depth 19, 21 / 6
-at depth 30 (both carried by the evidence legs below) — follow from the large
-early partial quotients of `log_2 3` (its continued fraction is classically
-tabulated; the early quotient 23 is why turns dominate the deep ladder). This
-settles the mode half of the (C3) reconstruction below: "the second turn past
-`(149,94)`" is canonically defined. It settles nothing about which turns fail
+`a-1` turns closed by one straight. So the Stern-Brocot path's turn/straight
+word is the continued fraction of `log_2 3` read as run lengths, and the mode
+at any depth of that path is read off the partial quotients with no search
+and no census; the recorded spine, which omits `(11,7)`, agrees with the path
+from `(27,17)` on but differs at `(19,12)`, where the skip makes the step
+`(19,12) -> (27,17)` a straight (`u = r = (8,5)`) while the path's mode there
+is a turn. The recorded spine's eligible counts — 10 turns / 6 straights at
+depth 19, 21 / 6 at depth 30 (both carried by the evidence legs below) —
+follow from the large early partial quotients of `log_2 3` (its continued
+fraction is classically tabulated; the early quotient 23 is why turns
+dominate the deep ladder). This settles the mode half of the (C3)
+reconstruction below: "the second turn past `(149,94)`" is canonically
+defined. It settles nothing about which turns fail
 signed closure — that depends on the divisor quotients `q_m`, not the mode
 word.
 
@@ -202,7 +182,16 @@ small divisor with q_m > 2 proves q_D > 2 — no factorization of D
 required. This gets past the factoring wall this ladder's index
 computations keep hitting, one-directionally: it refutes closure and cannot
 certify it. (If the local orders ord_{p^a}(2) are pairwise coprime the
-kernel is trivial and q_D = lcm_p q_{p^a} exactly.) Naming fence: the label
+kernel is trivial and q_D = lcm_p q_{p^a} exactly.) Complement, once D is
+factored: q_D | gcd(K, I) with I = phi(D)/ord_D(2), and for each prime l
+dividing that gcd the l-torsion of 3H_D is detected by the characters of
+(Z/D)^* of order l that are trivial at 2 — this certifies closure where
+(PROJ) can only refute it, still with no discrete log, as at (233,147) (the
+computation is in the re-review record `evidence/verify/rereview.md`). The
+test certifies closure only when the l-Sylow subgroup of (Z/D)^*/H_D has
+exponent l, so when v_l(I) = 1, as at (233,147); when that subgroup has a
+larger exponent the characters of order l detect only that 3H_D is not an
+l-th power, which is weaker. Naming fence: the label
 (LOC) is already taken on
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]]
 for the localization congruence; the two compose — (LOC) says which (A,K) a
@@ -215,10 +204,12 @@ path to log_2 3, each certified by small divisors alone via (PROJ):
 (317,200) (310 bits: 2593 gives q = 8, 6791 gives q = 5, so 40 | q_D);
 (3647,2301) (601: q = 3); (6809,4296) (961: q = 6); (13133,8286)
 (8719: q = 6); (22619,14271) (43 and 5953: q = 3); (25781,16266)
-(5167: q = 6); (125743,79335) (125,725 bits, factorization out of the
-question: 42937 gives q = 3). (C2) At r = (233,147), v = (317,200),
-u = (84,53) — a genuine unimodular fan turn (|det| = 1 both, opposite
-signs, u + r = v, gcd(E(r),D) = 1) — the twist x satisfies
+(5167: q = 6), a straight step of the spine, where q_D > 2 obstructs nothing
+at that rung and bites only through (PRUNE); (125743,79335) (125,725 bits,
+factorization out of the question: 42937 gives q = 3). (C2) At
+r = (233,147), v = (317,200), u = (84,53) — a genuine unimodular fan turn
+(|det| = 1 both, opposite signs, u + r = v, gcd(E(r),D) = 1) — the twist x
+satisfies
 x mod 2593 = 886, and neither 886 nor -886 lies in <2>_{2593} (a group of
 order 81, enumerated exhaustively); since reduction maps <2>_D into
 <2>_{2593}, x is outside +/-<2>_D. Signed-class closure fails at this turn;
@@ -227,33 +218,42 @@ q_{2593} = 8 > 2. (C3, weaker — computational evidence + inference:
 reconstructing the spine as the Stern-Brocot path minus (11,7) reproduces
 all 9 recorded rungs and all 7 recorded fan modes; under that
 reconstruction the failing turn is the second turn past (149,94) and the
-first that fails, with five further failing spine turns. The corpus
-records no continuation past (149,94); the continuation's mode word,
-however, is canonical rather than fitted — the continued fraction of
-log_2 3 read as run lengths, per the mode-word paragraph above — so "the
-second turn past (149,94)" is well defined, while which turns fail stays
-computational evidence from the divisor quotients q_m; C1 and C2 do not
-depend on it.)
+first that fails — the first turn, at (233,147), closes (q = 1, settled by a
+cubic-character test on the factored conductor in the re-review record
+`evidence/verify/rereview.md`) — and the census divisors certify nine
+further failing spine turns to depth 46: (3647,2301), (6809,4296),
+(13133,8286), (22619,14271), (125743,79335) by q_m > 2 and (485,306),
+(2593,1636), (4701,2966), (21565,13606) by the q_m = 2 branch of the
+criterion. The corpus records no continuation past (149,94); the
+continuation's mode word, however, is canonical rather than fitted — the
+continued fraction of log_2 3 read as run lengths, per the mode-word
+paragraph above — so "the second turn past (149,94)" is well defined, while
+which turns fail stays computational evidence from the divisor quotients
+q_m; C1 and C2 do not depend on it.)
 
 **(BETA-CL): beta-level closure is automatic (rung: candidate proof).**
 Under the same hypotheses, x in +/-<2,3> at EVERY unimodular fan step:
 straight gives x = 2^{nA}, a turn gives x = -2^a 3^{-S}, and both are +/- a
 product of powers of 2 and 3. Since g D_pp = -sigma eps eta 3^{beta-K_p}
 x^{-1}, membership of the transported base in +/-3^{beta'} D_pp^{-1} <2>
-for some beta' is equivalent to x in +/-<2,3> — hence automatic. Verified
-on 1998 generic fan cells (1168 straight, 830 turns) and on the spine. So
-the q <= 2 condition was the <2>-level question, while the transport
-route's hover family is <2,3>-level: the failure C1/C2 exhibit is absorbed
-by the beta index the route already carries — do NOT read the refutation
-as "the route must carry a new class index of order 40"; that reading was
-tested and is false (all 1296 transported bases at the failing turn stay
-inside the predecessor's signed family). The closure obligation dissolves:
-false at the <2> level, unnecessary at the <2,3> level. The surviving
-obstruction is the window restriction 3^{beta'} 2^{r+T} < D_p on the
-index — DL-POSITION on
+for some beta' is equivalent to x in +/-<2,3> — hence automatic.
+Corroborated on the 1107 generic fan cells (691 straight, 416 turns) that
+the bounded loop in `main.py` visits, and on the spine. So the q <= 2
+condition was the <2>-level question, while the transport route's hover
+family is <2,3>-level: the failure C1/C2 exhibit is absorbed by the beta
+index the route already carries — do NOT read the refutation as "the route
+must carry a new class index of order 40"; that reading is false: by the
+closed form every transported base at the failing turn stays inside the
+predecessor's signed <2,3>-family. The closure obligation dissolves: false
+at the <2> level, unnecessary at the <2,3> level. The surviving obstruction
+is the window restriction 3^{beta'} 2^{r+T} < D_p on the index —
+DL-POSITION on
 [[research/g2_divergence/coset_minimum_reduction_l419/leads/dlog_avoidance_count/_index|dlog_avoidance_count]],
-nothing else; its Fourier fence rides with it (character-sum
-equidistribution of the dlogs is ruled out at L545(c)/L568).
+nothing else; its Fourier fence rides with it (L545(c) prices the Fourier,
+moment and completion detours of the kernel aggregate as closed for
+pointwise minima and names L568's coset-segment family as the residual; no
+card records a result on character sums over the dlog positions
+themselves).
 
 **Closed-form transport shift (rung: proved; the finite runs corroborate).**
 Keep the notation of the fan closed form above, with `v = (A,K)` the predecessor
@@ -366,3 +366,70 @@ premise get nothing (the fence above).
 **Sign-site.** The identity is conductor arithmetic among realizer
 denominators |2^A - 3^K| -- the +1's shadow -- and is the algebraic
 carrier of the transport law's recursion.
+
+## Current review
+
+Three earlier independent passes are on record. A fresh-context pass reported
+on 2026-07-30 returned refuted-as-stated on the page as it then stood: the
+step identity, the fan closed form, (PROJ), the seven deep quotient witnesses,
+the explicit signed-closure failure, (BETA-CL), the transport laws, the exact
+periods and the phase representatives survived attack, while the page's claims
+that `main.py` covered all C1 witnesses and that either frozen script checked
+phase-order minimality fell; the page was then repaired to assign each finite
+statement to the script that checks it, with `phase_orders.py` supplying the
+complete certificates. A postrepair pass, also reported on 2026-07-30,
+returned refutation-failed for the whole filed package. A second cycle on the
+page as it stood on 2026-07-31, recorded at
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/report|report]],
+distinguished two surfaces: the all-parts package was refuted-as-stated (the
+external transport theorem was counted as an internal component, the stated
+10-turn/6-straight run had only a 3+3 carrier, and the PRUNE generator
+accepted deletion of its deep rows), while the conductor, fan, (PROJ), C1, C2,
+(BETA-CL), phase and stride mathematical core was refutation-failed under a
+structurally disjoint cyclic-coordinate pass; the author repairs that followed
+inherited neither verdict, and until the review below the page recorded itself
+as author-recorded at tier 0.
+
+The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
+of this page and its evidence index kept outside the repository, by an
+independent reviewer charged with refutation and then by a distinct grader;
+the records are
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/rereview|rereview]]
+and
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/rereview_grade|rereview_grade]],
+and the grade's outcome is review status reviewed and research state ready.
+The mathematical core is refutation-failed throughout: the conductor step
+identity with its gcd riders, the fan closed form and its criterion, (PROJ),
+the C1 divisor quotients and the C2 turn, (BETA-CL), the closed-form transport
+shift with its corroboration figures and parity corollary, the 3-index
+condition, the premised stride collapse and the seven phase certificates; the
+(PRUNE) spot checks and the census recount as filed, and every evidence
+program reran green. Five sentences were refuted-as-stated and are corrected
+above in the grade's exact text: the `desc` clause counting seven deep
+conductors (signed closure fails at ten certified turns past (149,94), six
+through a divisor with q > 2 and four through the q = 2 branch of the
+criterion, which the C1 list had not applied to the census's q_m = 2 rows);
+the mode-word sentence, true of the Stern-Brocot path but not of the recorded
+spine at (19,12), where the skip of (11,7) makes the step a straight; the (C3)
+count of five further failing turns (the census divisors certify nine to depth
+46); the (BETA-CL) figure of 1998 generic fan cells (the bounded loop in
+`main.py` visits 1107, 691 straight and 416 turns); and the L545(c)/L568
+citation, which neither card carries as a statement about character sums over
+dlog positions. The (BETA-CL) figure of 1296 transported bases had no carrier
+in any evidence program and is replaced by the closed-form statement it
+illustrated. The (233,147) turn, which the (C3) reconstruction left as the
+first turn past (149,94) without settling it, closes: q = 1 by a
+cubic-character test on the factored conductor, so (317,200) is the first
+failing turn past (149,94). Three suggested page notes are landed as well:
+the straight-step note at (25781,16266) in (C1), the note that both gcd
+hypotheses follow from unimodularity, and the closure-certifying complement of
+(PROJ) with the grader's qualification on the l-Sylow exponent. The remaining
+suggestions are program maintenance owed, not done here: named checks in
+place of the bare `assert` statements in `main.py` (the step identity, the gcd
+riders and the `canon()` guard), the census ground-truth leg named as a
+lane-nonemptiness check or dropped, a loud failure for control 2 of
+`transport_shift.py` on an empty set of rung-skipping triples, the trailing
+newline in the census writer, and a `main.py` docstring that names the lead.
+No tier is assigned and no claim's status changes by this review; a lead
+carries no tier, and no claim's statement or proof relies on a refuted
+sentence.

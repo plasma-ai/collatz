@@ -559,8 +559,8 @@ collapses to a single Tschakaloff value, and a self-contained candidate
 proof gives irrationality for the even-AP family and eventual-tail
 shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
 conclusion; parity-free algebra extends coverage to every integer
-increment, including the canonical L614 witness word. Tier 0; two
-survived refutation cycles (evidence/verify/); novelty unresolved.
+increment, including the canonical L614 witness word. Tier 0; novelty
+unresolved.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_resonant_comb_extension/_index|tschakaloff_resonant_comb_extension/]]: The specialized 2-adic Tschakaloff lemma of
 tschakaloff_ramp_seed_irrationality applies verbatim to a strictly
@@ -628,14 +628,13 @@ all-anchors-pd block grammar; the exact linear deficit demand on that
 special subgrammar; the Mersenne-tail cost obstruction; and exact
 integer witnesses through threshold 21. Tier 0 throughout.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The finite escape from the clearance-conditioned wall: whole-history
-and positive-density grammar conditioning evade the block-support
-restriction, and the escape is REAL on integers — three named seeds
-carry post-tape compliant pd anchors at V up to 12, where the measured
-~1.5-1.6 bits/V cost law predicted. The staircase route is dead;
-PROPOSITION Delta makes the deficit law exact (candidate proof) — only
-the Delta-vs-grammar correlation stays open, the named claim-sized
-question.
+[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/_index|whole_history_weld_escape/]]: The escape from the clearance-conditioned wall: whole-history and
+positive-density conditioning evade the block-support restriction, and it
+is real on integers — named seeds carry post-tape compliant pd anchors at
+V up to 12, as the cost law predicted. The staircase route failed on every
+tested schedule; PROPOSITION Delta makes the deficit law exact (candidate
+proof) — the Delta-vs-grammar correlation stays open; the claim-sized
+question is the two-anchor existence statement of section 6.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor/_index|wide_gap_ratio_corridor/]]: Closed (refuted): the geometric wide-gap ratio corridor: an advertised DIV*^H1 blind spot
 that does not exist (candidate disproof, two agreeing

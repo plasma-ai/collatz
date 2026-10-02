@@ -1,18 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/evidence
 desc: |
-  Three stdlib exact-integer gates: main.py (census: closed forms,
-  reduced-denominator law, ⟨3⟩-coset clause, criterion and tail
-  through period 8, word-fuse decisions, three teeth),
-  extension_main.py (extension: float-free tail threshold, period-11
-  residual from scratch, bounded MITM with zero survivors, four
-  teeth, 600-state bridge) and t7_main.py ((T7)+boundary: phase-cover
-  census at periods 15–16, Lemma P1, the period-15 boundary row via
-  the exact coset-transversal branch); exit 0 = green.
+  Three stdlib gates: main.py (census through period 8: closed forms,
+  denominator law, coset clause, criterion, tail, word-fuse decisions,
+  three teeth), extension_main.py (integer tail threshold, period-11
+  residual, bounded MITM, four teeth, bridge) and t7_main.py
+  ((T7) census at periods 15–16, Lemma P1, the full period-15 row);
+  exit 0 = green when run without `-O`; every check is a bare `assert`
+  and `extension_main.py` exits 0 unconditionally, so a `python -O` run
+  certifies nothing.
 tags: []
 sources: []
 created: 2026-07-31T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T21:07:05Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/evidence
@@ -25,10 +25,15 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/evidence/t7_main.py|t7_main.py]]: ...
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/evidence/verify/_index|verify/]]: The blind re-review of this lead as it stood on 2026-10-02 and the
+distinct grade that decided its corrections and outcome.
+
 ***
 
-Three independent runnable legs, all standard library, exact integers
-only, no third-party dependency.
+Three independent runnable legs, all standard library, exact integers,
+except that the census leg's `θ`-interval test and tail threshold use
+floating-point logarithms (the extension gate carries the exact-integer
+forms), no third-party dependency.
 
 `main.py` (~20 s): **(1)** the window closed forms — `|Q_π| = 2^Δ`
 and `max Q_π = 2^{S-1} - (1 + Σ 2^{s_i})/2 < B/2` — plus
@@ -117,7 +122,9 @@ PASS leg 3: period-15 boundary row: patterns=1935 classes=129 phase=116 finite_r
 t7 evidence: ALL GATES GREEN (3 legs)
 ```
 
-Exit code 0 for all three. The full decision sweeps behind the
+Exit code 0 for all three when run without `-O`; every check is a bare
+`assert` and `extension_main.py` exits 0 unconditionally, so a
+`python -O` run certifies nothing. The full decision sweeps behind the
 theorem's §1 accounting (3084 + 901 + 168 pairs and 327,083,139,247
 states for periods ≤ 14; the period-15–32 table and the twin-coset
 re-runs) are author-recorded computations not retained in this tree —

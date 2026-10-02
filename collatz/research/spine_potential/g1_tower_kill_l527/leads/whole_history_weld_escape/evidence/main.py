@@ -95,6 +95,10 @@ def anchors_pd_Q(seed: int) -> list[tuple[int, int, bool, int]]:
         b = 3 * dep[i] - 2 * rho[i]
         pd = suffix is None or b >= suffix
         e = rho[i] + dep[i]
+        # The orbit stops at its first arrival at 1, so the terminal
+        # anchor's reported clearance 0 is 1 in truth (the next anchor of
+        # the 1-2 cycle has depth 1 after a gap of 1) and immaterial for
+        # V >= 1, where neither 0 nor 1 exceeds V.
         q = 0 if suffix is None else max(0, suffix + 2 * e)
         out[i] = (rho[i], dep[i], pd, q)
         suffix = b if suffix is None else max(suffix, b)

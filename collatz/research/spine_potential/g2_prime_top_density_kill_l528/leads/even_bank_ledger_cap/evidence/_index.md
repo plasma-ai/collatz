@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:08:55Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T20:10:12Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence
@@ -20,6 +20,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence/main.py|main.py]]: ...
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence/verify/_index|verify/]]: Blind re-review of the even-bank ledger cap lead as it stood on
+2026-10-02: the independent review record and its distinct grade.
 
 ***
 
@@ -32,8 +35,9 @@ python3 main.py
 Exit 0 with `OVERALL PASS` on the last line is green. No arguments, no output
 files, no dependencies outside the standard library. Every decision is `int` or
 `Fraction`; `log_2 3` enters only through integer certificates
-(`3^12 > 2^19`, `3^17 < 2^27`, and one `2^20`-denominator binary-search window
-for the stage-doubled word), all asserted at run time.
+(`3^12 > 2^19`, `3^17 < 2^27`, and two binary-search windows for the
+stage-doubled word, of denominators `2^20` for the rule `r` and `2^21` for the
+margin), all asserted at run time.
 
 ## The legs
 
@@ -90,7 +94,7 @@ Each leg carries a mutation the driver requires to fail:
 - dropping the `(1+u)` factor from (A)'s right side breaks the factorization;
 - replacing `2^{D+E}/3^D` by `3^D/2^{D+E}` in (B) inverts the cap and it fails;
 - replacing `2 log_2 3 − 3` by `log_2 3 − 2` in (C) makes the coefficient
-  negative and the series diverge;
+  certificate fail (the leg stops before any series is summed);
 - widening (D)'s filed lower half from `1/(2x'+1)` to `1/(2x'−1)` breaks it at
   `g = 1`, the equality case;
 - dropping the cone from (E) breaks the cubed inequality;

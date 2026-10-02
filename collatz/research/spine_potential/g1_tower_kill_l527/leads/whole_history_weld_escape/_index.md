@@ -1,18 +1,18 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape
 desc: |
-  The finite escape from the clearance-conditioned wall: whole-history
-  and positive-density grammar conditioning evade the block-support
-  restriction, and the escape is REAL on integers — three named seeds
-  carry post-tape compliant pd anchors at V up to 12, where the measured
-  ~1.5-1.6 bits/V cost law predicted. The staircase route is dead;
-  PROPOSITION Delta makes the deficit law exact (candidate proof) — only
-  the Delta-vs-grammar correlation stays open, the named claim-sized
-  question.
+  The escape from the clearance-conditioned wall: whole-history and
+  positive-density conditioning evade the block-support restriction, and it
+  is real on integers — named seeds carry post-tape compliant pd anchors at
+  V up to 12, as the cost law predicted. The staircase route failed on every
+  tested schedule; PROPOSITION Delta makes the deficit law exact (candidate
+  proof) — the Delta-vs-grammar correlation stays open; the claim-sized
+  question is the two-anchor existence statement of section 6.
 tags: []
 sources: []
-research_state: candidate
-review_status: needs_update
+research_state: ready
+review_status: reviewed
+last_reviewed: 2026-10-02
 created: 2026-07-30T19:00:00Z
 updated: 2026-09-07T06:00:46Z
 ---
@@ -33,30 +33,29 @@ tier is asserted; the lead remains tier 0.
 
 ***
 
-**Status: open; tier 0 throughout — author-recorded. Rung:
-`Computational evidence` for the sweeps (extrapolations labeled as such);
-`candidate proof` for Proposition Δ; one open question sized as a claim.**
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
+**Rung: `Computational evidence` for the sweeps (extrapolations labeled as
+such); `candidate proof` for Proposition Δ; one open question sized as a
+claim.** [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]] and
-[[theory/g1_tower/L600_post_tape_universality/_index|L600]] are consumed at tier 0,
-read live.
+[[theory/g1_tower/L600_post_tape_universality/_index|L600]] are consumed at
+their live standing, read from their cards.
 
 ## 1. What this lead is about
 
 The
-[[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance-conditioned
-post-tape wall]] is cofinal only in finite sub-demands of `DIV* ∧ CG`
-**supported on one late consecutive block of pd anchors**. Its witnesses
-obtain post-tape placement with a transplantation prelude, and every prelude
-anchor has depth exactly **1** (that lead's Lemma 1), so by L578(a) a pd
-one carries `Q ≤ 5` and the threshold clause dies there. Measured (the
-wall's prelude census): of its own 89-block witness, **87 prelude anchors
-are pd, all of depth 1, all with `Q ≤ 4`, all violating `CG(4)`'s
-threshold clause**; the very first anchor of the orbit is pd with
-`d = 1, Q = 1`. CG-density (core anchors / all anchors to the core's end)
-falls `4/94 → 5/151 → 6/239` as the schedule lengthens — the core grows
-like `L` while the prelude grows like `log_3 y`, i.e. like the word
-length.
+[[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance-conditioned post-tape wall]]
+is cofinal only in finite sub-demands of `DIV* ∧ CG` **supported on one late
+consecutive block of pd anchors**. Its witnesses obtain post-tape placement
+with a transplantation prelude, and every prelude anchor has depth exactly
+**1** (that lead's Lemma 1), so by L578(a) a pd one carries `Q ≤ 5`, and for
+`V ≥ 5` the threshold clause dies there (a depth-1 pd anchor can carry
+`Q = 5`: the seed 61 is one). Measured (the wall's prelude census): of its
+own 89-block witness, **87 prelude anchors are pd, all of depth 1, all with
+`Q ≤ 4`, all violating `CG(4)`'s threshold clause**; the very first anchor
+of the orbit is pd with `d = 1, Q = 1`. CG-density (core anchors / all
+anchors to the core's end) falls `4/94 → 5/151 → 6/239` as the schedule
+lengthens — the core grows like `L` while the prelude grows like `log_3 y`,
+i.e. like the word length.
 
 So two finite (or near-finite) conditionings escape the wall's family:
 
@@ -90,8 +89,10 @@ clause via L578(a). Post-tape placement and the clearance-threshold clause
 are in direct competition, and the competition is quantified — the same
 tension that forces the wall's shallow prelude, seen from the other side.
 
-**The staircase family cannot supply a whole-history witness, and the
-reason is a tape statement about its own cylinder residue.**
+**No tested staircase word — 28 near-critical schedules and 9 perturbations
+— supplied a whole-history witness, and in every case the reason was a tape
+statement about its own cylinder residue; the family-wide exclusion is
+open.**
 
 ## 3. But the escape route IS realizable — by ordinary integers
 
@@ -130,16 +131,19 @@ missed them.
 ## 4. Boundary test: the cost law is measured and predictive
 
 Least seed with `k ≥ 2`, in bits: `9.6, 9.8, 9.8, 10.9, 15.0, 19.3` at
-`V = 1, 2, 3, 5, 7, 10` — a slope of ≈ 1.4–1.7 bits of seed per unit
-threshold from `V = 3` on (extrapolation, labeled as such). That law
-placed `V = 12`'s first two-anchor witness near `2^22`; extending the
-sweep to `4·10^7` odd seeds found it at **seed 7429887 = 2^22.8** — a
-23-bit seed whose pd-anchor clearance prefix stays above 12 through two
-post-tape anchors (clock 28 on, depths `[10, 5]`, clearances `[13, 14]`).
-Updated slope ≈ 1.6 bits per unit `V` from `V = 7` on, putting `V = 15`
-near `2^27.6` — an order of magnitude past that sweep. So the route is
-alive at every threshold tested, and the remaining blanks are range, not
-obstruction (`Computational evidence`; the extrapolation is not a proof).
+`V = 1, 2, 3, 5, 7, 10` — a least-squares slope of about 1.4 bits of seed
+per unit threshold over `V = 3, 5, 7, 10` (local increments 0.55, 2.05 and
+1.44); the slope is an extrapolation, labeled as such. That law placed
+`V = 12`'s first two-anchor witness near `2^22`; extending the sweep to
+`4·10^7` odd seeds found it at **seed 7429887 = 2^22.8** — a 23-bit seed
+whose pd-anchor clearance prefix stays above 12 through two post-tape
+anchors (clock 28 on, depths `[10, 5]`, clearances `[13, 14]`). Updated
+slope ≈ 1.6 bits per unit `V` from `V = 7` on, putting `V = 15` near
+`2^27.6` — about 2.5 times that sweep's bound of `8·10^7`; no seed with
+`k ≥ 2` at `V = 15` exists below `4·10^8 ≈ 2^28.6`, so the 1.6 bits per unit
+extrapolation is at least one bit low there. So the route is alive at every
+threshold tested, and the remaining blanks are range, not obstruction
+(`Computational evidence`; the extrapolation is not a proof).
 
 ## 5. PROPOSITION Δ — the deficit law is exact
 
@@ -162,12 +166,13 @@ obstruction (`Computational evidence`; the extrapolation is not a proof).
 > residues below `2^{N−K}`. ∎
 
 **Reconciliation of the measured deviations.** An exhaustive sweep that
-enumerates `value ∈ [2^{N−1}, 2^N)` with `word[k] = bit k of value`
-silently conditions on `w_{N−1} = 1` in addition to `w_0 = 1` (`2^{N−2}`
-words), and that conditioned family's histogram deviates from the exact
-powers of two. Re-running the conditioned family reproduces such a sweep's
-histogram exactly, so the deviation from powers of two is entirely the
-last-letter conditioning, and on the full `w_0 = 1` family the law is
+enumerates `value ∈ [2^{N−1}, 2^N)` with `word[k] = bit k of value` silently
+conditions on `w_{N−1} = 1` in addition to `w_0 = 1` (`2^{N−2}` words), and
+that conditioned family's histogram deviates from the exact powers of two
+for `N ≥ 4` (the conditioned family coincides with the law at `N = 2, 3`;
+checked through `N = 16`). Re-running the conditioned family reproduces such
+a sweep's histogram exactly, so the deviation from powers of two is entirely
+the last-letter conditioning, and on the full `w_0 = 1` family the law is
 exact.
 
 **Consequence.** The "uniformly random odd residue" model for `R_N`'s
@@ -197,14 +202,14 @@ evidence either way.
 > `≥ bitlength(n)`.
 
 An explicit construction, a counting argument, or a density argument over
-the compliant residue classes would settle it; the measured ≈ 1.5·V bits
-law gives a construction its target size. The **entry link is already
+the compliant residue classes would settle it; the measured ≈ 1.5·V bits law
+gives a construction its target size. The **entry link is already
 theorem-fed at every threshold**:
 [[research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/_index|post_tape_entry_theorem]]
 proves per-`V` first-link compliance on a zero-prelude Mersenne family and
 constructs a `k = 2` witness at `V = 1` (`q = 1183`, `n = 2^{2366} − 1`),
 localizing the open pivot to exactly one consecutive-pd link past the seed
-horizon.
+horizon; `q = 7` (`n = 2^14 − 1`) already carries `k = 2` at `V = 1`.
 
 ## Fences
 
@@ -220,9 +225,11 @@ horizon.
 4. Odd seeds only in §3; an even seed's opening even segment belongs to no
    block (L577 fence 1) and only shifts the clock.
 5. Whether a post-tape prelude with **deep** anchors can carry the
-   threshold clause is not checked here; the zero-anchor Mersenne prelude
-   of the entry theorem reduces the load that question carried, though the
-   question itself remains open.
+   threshold clause is not checked here; the one-anchor Mersenne prelude of
+   the entry theorem (the seed's own run of depth `2q`, a pd anchor whose
+   clearance `3d' − 6` is set by the first post-tape anchor's depth `d'`)
+   reduces the load that question carried, though the question itself
+   remains open.
 
 ## Evidence
 
@@ -231,15 +238,17 @@ arguments, from its own directory, under a minute: (A) the whole-history
 sweep bounded to odd `n < 20000`, reproducing the recorded census exactly
 (best witnesses, full nonzero histograms at `V = 1, 2, 3, 5, 7`, emptiness
 at `V = 10` in range, least seeds with `k ≥ 2`); (B) direct full-orbit
-verification of the three named witnesses 1853211 (`V = 1, k = 13`),
-655961 (`V = 10, k = 2`), 7429887 (`V = 12, k = 2`) with their depth,
-clearance, clock and bitlength data; (C) Proposition Δ's exact histogram
-at `N = 12` and `14` — the word-to-residue bijection onto the odd
-residues, `#(Δ ≥ K) = 2^{N−1−K}` for every `K`, and the
-conditioned-family reconciliation. The full 1,500,000-seed and
-`4·10^7`-seed sweeps and the 28+9-word staircase table are reported above
-at their rung (`Computational evidence`); the bounded legs re-derive the
-census slice and the named witnesses this page's claims lean on.
+verification of the three named witnesses 1853211 (`V = 1, k = 13`), 655961
+(`V = 10, k = 2`), 7429887 (`V = 12, k = 2`) with their depth, clearance,
+clock and bitlength data; (C) Proposition Δ's exact histogram at `N = 12`
+and `14` — the word-to-residue bijection onto the odd residues,
+`#(Δ ≥ K) = 2^{N−1−K}` for every `K`, and the conditioned-family
+reconciliation. The full 1,500,000-seed and `4·10^7`-seed sweeps and the
+28+9-word staircase table are reported above at their rung
+(`Computational evidence`); leg A re-derives the `n < 20000` census slice
+against the constants recorded in `main.py` (every best-`k` seed of section
+3's table lies above 20000 and is not re-derived), and leg B verifies three
+of the four named witnesses (378043 is not in leg B).
 
 ## Relation to the existing entries
 
@@ -265,3 +274,59 @@ census slice and the named witnesses this page's claims lean on.
   Proposition Δ's marginal law is consumed there at tier 0) and carried
   to the constructed frontier through threshold 25 on
   [[research/spine_potential/g1_tower_kill_l527/leads/rooted_growth_certificate/_index|rooted_growth_certificate]].
+
+## Current review
+
+An earlier non-author adversarial disposition, scoped to PROPOSITION Δ only
+and dated 2026-08-05, is retained at
+[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/verification_record|verification_record]]:
+refuted-as-stated on the mandatory dependency leg alone, because the filed
+proof consumes the live L600 dictionary row, while PROPOSITION Δ itself
+survived every direct attack, including the boundary and sample-space
+checks; that record asserted no tier, and until the review below the page
+recorded itself as tier 0 throughout, author-recorded.
+
+The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
+of this page and its evidence index kept outside the repository, by an
+independent reviewer charged with refutation and then by a distinct grader;
+the records are
+[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/evidence/verify/rereview|rereview]]
+and
+[[research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/evidence/verify/rereview_grade|rereview_grade]],
+and the grade's outcome is review status reviewed and research state ready,
+with no closing outcome. Every statement the escape route rests on survived:
+the §3 definitions against L577 (A) and (B); the nine-row census of §3,
+reproduced entry for entry by a structurally different sweep over all odd
+seeds below `3·10^6`; the named witnesses 1853211, 655961, 378043 and
+7429887 by direct full-orbit runs, with 7429887 confirmed as the least seed
+with `k ≥ 2` at `V = 12` below `8·10^7`; the bit values of §4; the cap
+L578(a); PROPOSITION Δ with its proof, re-derived and checked by a forward
+route at every `N` from 2 to 16, and its reconciliation; and Fences 2 and 4.
+Three sentences did not survive as written. The §1 inference that the
+threshold clause dies at a depth-1 pd anchor was refuted-as-stated for
+`V ≤ 4` (the seed 61 is a depth-1 pd anchor with `Q = 5`) and now carries
+the `V ≥ 5` restriction. The §2 bold sentence drew a family-wide exclusion
+from 37 unretained instances and now reports the tested schedules, with the
+exclusion left open. The §4 phrase "an order of magnitude past that sweep"
+was refuted-as-stated (`2^27.6` is about 2.5 times `8·10^7`) and now carries
+the factor. Unresolved, with no defect found: the 28 + 9 staircase schedules
+of §2 and the earlier value-enumeration histogram of §5 are not retained, so
+the §2 Δ table stands as a historical record until the schedules land as an
+asset, which this review leaves owed; the wall's prelude census and Lemma 1
+(§1), the entry theorem's per-`V` statement (§6) and the threshold-25
+frontier live on sibling pages outside the review's read set. The grade
+reads the review's "proof defective" label on the §1 sibling-page data as
+unresolved outside the subject and on the §5 reconciliation sentence as
+refutation-failed with the earlier histogram unretained, finds Fence 5's
+"zero-anchor" prelude off by one, and measured no seed with `k ≥ 2` at
+`V = 15` below `4·10^8`.
+
+Applied here as the grade's exact text: the three required corrections; the
+desc; the §4 least-squares slope; the `N ≥ 4` qualifier in §5; the `q = 7`
+witness in §6; the Evidence sentence on what legs A and B re-derive; the
+one-anchor Mersenne prelude in Fence 5; the `V = 15` lower bound in §4; and
+a comment in `evidence/main.py` that the terminal anchor's reported
+clearance 0 is 1 in truth and immaterial for `V ≥ 1`. L577, L578 and L600
+are read live; on 2026-10-02 L577 stands proved at tier 1 and L578 and L600
+proved at tier 0. No tier is assigned by this review, and no claim's status
+changes.

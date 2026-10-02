@@ -6,11 +6,11 @@ desc: |
   reverse construction, the traveling fixed point, the capital
   formula, the theorem's group and digit-window legs (v = 2..9), the
   ledger refutation datum, and the (2,2,2,1) bridge probe; exit 0 =
-  green.
+  green in the default interpreter mode.
 tags: []
 sources: []
 created: 2026-07-30T22:00:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T20:14:43Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/evidence
@@ -18,6 +18,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/evidence/main.py|main.py]]: ...
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/shift_coordinate_constant2_kill/evidence/verify/_index|verify/]]: The blind re-review of this lead as it stood on 2026-10-02 and the
+distinct grade that decided its corrections and outcome.
 
 ***
 
@@ -51,4 +54,9 @@ G: -1 in <2^11> mod 139 and mod 139*3^4 (the (2,2,2,1) bridge probe)
 EVIDENCE PASS: all assertions held
 ```
 
-Exit code 0. No third-party dependency (stdlib only, Python 3.13).
+Exit code 0 in the default interpreter mode. Every check is a bare
+`assert`, so a run under `python -O` prints the same lines and exits 0 with
+no check performed; the program does not meet the evidence contract's
+nonzero-exit requirement under `python -O` until its checks move to the
+shared `tools.Checker`. No third-party dependency (stdlib only, Python
+3.13).

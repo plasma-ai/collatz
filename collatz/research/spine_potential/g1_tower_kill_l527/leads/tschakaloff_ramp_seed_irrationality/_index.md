@@ -6,14 +6,15 @@ desc: |
   proof gives irrationality for the even-AP family and eventual-tail
   shifts -- the first explicit DIV*-and-H1 family carrying TIF*'s
   conclusion; parity-free algebra extends coverage to every integer
-  increment, including the canonical L614 witness word. Tier 0; two
-  survived refutation cycles (evidence/verify/); novelty unresolved.
+  increment, including the canonical L614 witness word. Tier 0; novelty
+  unresolved.
 tags: []
 sources: []
-research_state: candidate
-review_status: needs_update
+research_state: blocked
+review_status: reviewed
+last_reviewed: 2026-10-02
 created: 2026-07-30T10:25:06Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T20:23:37Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality
@@ -36,12 +37,12 @@ refutation cycles (evidence/verify/).
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/_index|evidence/]]: Five legs behind the AP-ramp candidate proof and its growing-gap
 extension: the 4096-bit collapse/q-difference/tail-transport battery,
-the 64-case collapse grid with 28 integer-form valuations and the
-beta=0 mutation, the independently coded direct-I_n seam check, the
-AMV window instance check, and the growing-gap two-value theta
-battery (R1 identity, VW certificates, membership, boundary,
-silence); main.py aggregates (exit 0 = green). Assets preserve the
-fetched Zudilin and Vaananen sources.
+the 64-case collapse grid, 28 integer-form valuations and the beta=0
+mutation, the direct-I_n seam check, the AMV window check, and the
+growing-gap two-value battery (R1 identity, VW certificates,
+membership, boundary, silence); main.py aggregates (exit 0 = green).
+Assets preserve the fetched Zudilin source; the Väänänen survey is
+held on its library card.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature]]: What the candidate proof imports (Zudilin's finite polynomial algebra,
 preserved in assets), why the imported paper's own theorem does not
@@ -50,9 +51,6 @@ cover the ramp value, the p-adic Tschakaloff literature located
 standing: novelty unresolved.
 
 ***
-
-**Status: open lead (tier 0 throughout; candidate proof, author-recorded —
-not a claim of record).**
 
 ## The candidate theorem
 
@@ -82,12 +80,14 @@ it is not a fresh-context non-author review.
 The collapse and the candidate proof's algebra are parity-free in the
 increment. For ANY depth schedule and constant gap `g` the seed obeys
 the universal display (one telescoping from the block cocycle
-`C⁺ = 3^d C + 2^N(3^d − 2^d)`; verified 2-adically mod `2^{2400}` on
-non-AP in-window schedules and mod `2^{3000}` on AP cases):
+`C⁺ = 3^d C + 2^N(3^d − 2^d)`):
 
-    −ν(w) = 1 + (2^g − 1) · Σ_{u≥0} 2^{g·u} · (2/3)^{O_{u+1}}   (in Z_2),
+    −ν(w) = 1 + (2^g − 1) · Σ_{u≥0} 2^{g·u} · (2/3)^{D_{u+1}}   (in Z_2),
 
-the Mersenne carry factoring out of the entire seed globally; and for
+where `D_{u+1} = Σ_{i≤u} d_i` is the block-indexed count of ones
+through block `u` (the derivation's `D_i`, distinct from L601's
+position-indexed `O_N`), the Mersenne carry factoring out of the
+entire seed globally; and for
 `d_i = c·i + b` with ANY integer `c ≥ 1` this collapses to the single
 Tschakaloff value `ν = −1 − (2^g − 1)(2/3)^b·T_Q(2^{b+c+g}·3^{−(b+c)})`
 with `Q = (3/2)^c` — the even-increment case `c = 2a` is the family
@@ -100,26 +100,32 @@ Archimedean height, rationality contradiction, tail transport, and the
 L577 positional membership) finds no parity use: with `q₁ = 3^c`,
 `q₂ = 2^c`, `e = v₂(q₂) = c > 0`, both asymptotic coefficients acquire
 the same factor `c`, which cancels, leaving the identical integer
-certificate `3^89 < 2^144`. Exact checks: twenty AP collapses at
-`1 ≤ c ≤ 5` at 512-bit 2-adic precision (a deliberately wrong increment
-changes every value) and twenty-four independently constructed
-odd-increment integer forms, all integral with exactly the predicted 2-adic
-valuations. Standing unchanged, stated loudly: the extension stands or
-falls exactly with the base derivation, and that coupling is
-author-recorded — neither survived cycle audited the odd-increment
-re-walk itself. The base derivation carries two survived independent
-fresh-context refutation cycles (evidence/verify/), so the covered
-family includes the canonical witness word at the survived-candidate
-rung, and the candidate conclusion there is the first proved-candidate
-non-integrality (indeed irrationality) of that word's seed — per-word,
-never the class (link 4's transfer gap is untouched); no tier is
-moved. A companion
-exchange display states what any measure-strength version would give:
-a finite 2-adic irrationality measure `μ` on a fiber family forces the
-sub-par deficit ceiling `δ₂(w, K) ≤ (1 − 1/μ)·K + O_c(1)` on the
-fibers — the currency the deficit-weighted operator's high-deficit
-sector consumes
-([[research/spine_potential/g1_tower_kill_l527/routes/deficit_weighted_census/_index|deficit_weighted_census]]).
+certificate `3^89 < 2^144`. The retained legs under `evidence/` check
+even increments only (`deep_probe.py`, `audit_forms.py`); no
+odd-increment collapse or integer form is retained there. The
+extension stands or falls exactly with the base derivation, so the
+covered family includes the canonical witness word, and the candidate
+conclusion there is the first proved-candidate non-integrality (indeed
+irrationality) in this corpus of that word's seed — per-word, never
+the class (link 4's transfer gap is untouched). A companion exchange
+display states what any measure-strength version would give. Here a
+fiber family is a set of named words, each the single fiber of the
+homeomorphism `ν` over its own seed — the ramp words `w_{a,b,g}` and
+the words eventually agreeing with their shifts — as against the whole
+DIV\*-and-H1 class; a finite 2-adic irrationality measure `μ` on it is
+a constant `C > 0` per word with `|A₀ + A₁·ν(w)|₂ ≥ C·H^{−μ}` for
+every integer pair `(A₀, A₁) ≠ (0, 0)`, with height
+`H = max(|A₀|, |A₁|)`; and the sub-par deficit is
+`δ₂(w, K) = K − bitlen(R_K)`, where `R_K ∈ [0, 2^K)` is the residue of
+`ν(w)` modulo `2^K`, the least nonnegative integer realizing the first
+`K` letters (the currency of
+[[research/spine_potential/g1_tower_kill_l527/routes/deficit_weighted_census/_index|deficit_weighted_census]]).
+Such a measure forces the sub-par deficit ceiling
+`δ₂(w, K) ≤ (1 − 1/μ)·K + O_c(1)` on the fibers: at
+`(A₀, A₁) = (−R_K, 1)` the form is `|ν(w) − R_K|₂ ≤ 2^{−K}`, so
+`max(R_K, 1)^μ ≥ C·2^K` and `bitlen(R_K) ≥ K/μ − O(1)`, the constant
+depending on the word's parameters through `C` — the currency the
+deficit-weighted operator's high-deficit sector consumes.
 
 ## The chain to the kill
 
@@ -132,15 +138,14 @@ sector consumes
    its author audit, and its machine legs live in this entry). What
    must exist: a claim of record stating `nu(w_{a,b,g}) notin Q` for
    all `a, b, g >= 1` with
-   the eventual-tail extension. What it delivers: the first explicit,
-   infinite, named DIV\*-and-H1 subfamily of TIF\*'s domain proved
-   seed-irrational — strictly stronger than tape infinitude on the
-   family, and the first inhabitant of
-   [[theory/g1_tower/L600_post_tape_universality/_index|L600]]'s survivor
-   route (i) (statements consuming integer realization). Two
-   independent fresh-context refutation cycles stand on record
-   (evidence/verify/); the first construction step is now recording the
-   claim of record itself (no tier is moved by the records alone).
+   the eventual-tail extension. What it delivers: in this corpus, the
+   first explicit, infinite, named DIV\*-and-H1 subfamily of TIF\*'s
+   domain proved seed-irrational — strictly stronger than tape
+   infinitude on the family, and the first inhabitant in this corpus of
+   the surviving branch
+   [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]]'s
+   COROLLARY 2 names — L600's route (ii), instruments consuming the
+   integrality of `ν(w)`.
 3. HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
    (proved, tier 1 read live; scope: the anchor-only record criterion
    and clearance form). The derivation's §4 computes the anchor score
@@ -174,9 +179,12 @@ the AMV window instance check behind
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|the literature audit]];
 and the growing-gap two-value battery
 ([evidence/growing_gap_theta_check.py](evidence/growing_gap_theta_check.py),
-behind the extension section below). Every leg's checks are
-content-coupled (falsifying an asserted identity or valuation flips the
-leg nonzero at that check).
+behind the extension section below). Every leg's identity and
+valuation checks are content-coupled (falsifying an asserted identity
+or valuation flips the leg nonzero at that check); the growing-gap
+battery's hypothesis-shape clauses — B2, the pairwise clause of B1 and
+the `h ≥ 1` clause of E2 — restate the family's defining hypotheses
+and have no failing input.
 
 ## Placement among the shelf's entries
 
@@ -213,14 +221,9 @@ infinitude legally, uniformly in the multiplier.
 
 ## What would sharpen this
 
-The posed sub-problem: a fresh-context, non-author, refutation-charged
-audit of [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/derivation|the derivation]]
-(the audit page records what the author chain already tried). On
-survival, whether the result is recorded as a claim, and at what tier,
-is decided under the decision of record below. The named next attack
-is the transfer gap (link 4): non-AP H1 schedules whose regrouping
-still collapses to one Tschakaloff-type value.
-Novelty is unresolved
+The named next attack is the transfer gap (link 4): non-AP H1
+schedules whose regrouping still collapses to one Tschakaloff-type
+value. Novelty is unresolved
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature]]):
 the located p-adic Tschakaloff primaries were not hypothesis-checked
 here (the 1991 print is held on its card, claims checked there for
@@ -229,20 +232,19 @@ validity does not rest on novelty.
 
 ## Assessment
 
-**Why this lead matters.** The first explicit, infinite,
-named DIV\*-and-H1 family carrying TIF\*'s conclusion — the exact
-object the integrality address
+**Why this lead matters.** In this corpus, the first explicit,
+infinite, named DIV\*-and-H1 family carrying TIF\*'s conclusion — the
+exact object the integrality address
 ([[research/spine_potential/g1_tower_kill_l527/leads/integrality_sole_address/_index|integrality_sole_address]])
 demands and the only candidate instrument on record that consumes
 integer realization rather than positional data. The candidate proof
-is self-contained with four exit-determining legs; a non-author audit
-is the next requirement; recording the result as a claim of record
-remains subject to both conditions in the decision of record below.
-Consumption condition: no G1 chain leans on the family's irrationality
-until the audit survives; until then the lead navigates (link 4's
-transfer gap — non-AP H1 schedules whose regrouping still collapses to
-a one-value q-ladder — is the named attack and is itself the size of a
-claim).
+is self-contained with four exit-determining legs; recording the
+result as a claim of record remains subject to both conditions in the
+decision of record below. Consumption condition: no G1 chain leans on
+the family's irrationality while it stands as a candidate rather than
+a claim of record; the lead navigates (link 4's transfer gap — non-AP
+H1 schedules whose regrouping still collapses to a one-value q-ladder
+— is the named attack and is itself the size of a claim).
 Composes with
 [[research/spine_potential/g1_tower_kill_l527/leads/hop_cancellation_chain/_index|hop_cancellation_chain]]
 (the deposit series is the same object in exit-scale coordinates) and
@@ -264,11 +266,10 @@ it against the entropy-indexed bar. And the canonical
 [[theory/g1_tower/L614_supply_side_positional_saturation/_index|L614]], which
 lies outside firing.
 
-**Decision of record.** The ramp result is not yet recorded as a claim.
-Conditions to record it, both required: the family mechanism reaching a
-second survived independent cycle — which routes to kernel
-verification — and the profile verified against the entropy-indexed
-bar.
+**Decision of record.** Conditions to record the ramp result as a
+claim, both required: the family mechanism reaching a second survived
+independent cycle — which routes to kernel verification — and the
+profile verified against the entropy-indexed bar.
 
 ## The proof route and literature closure
 
@@ -314,7 +315,11 @@ Reusable single-value lemma, same hypothesis check, since `T_q(z) = f_q(qz)`:
 linear saturation ray is exactly `c = g = 1` (machine-checked against the
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
 harness's `l614_word(d0=4)`), settling that card's open integrality
-question. **Does not cover:** L614's `ceil(3d/2)` variant, STRATA-2, or a
+question; the linear ray's irrationality also follows unconditionally
+from the parity-free self-contained argument at `c = g = 1` (the
+integer-increment extension above), so the settlement of L614's open
+point does not depend on the import. **Does not cover:** L614's
+`ceil(3d/2)` variant, STRATA-2, or a
 general H1 word — STRATA-2 falls instead to the block-height criterion on
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]].
 **Does not extend to two values:** at `ℓ = 2, σ = 0` the paper's own
@@ -354,8 +359,8 @@ evidence (its sections B/C).
 
 ## The growing-gap two-value extension
 
-Candidate proof, tier 0, author-recorded, held at *awaiting adversarial
-audit*; **conditionality identical to the closure above** (the imported
+Candidate proof, tier 0, author-recorded; **conditionality identical to
+the closure above** (the imported
 VW theorem's proof is not audited; every hypothesis of the import checked
 against the primary scan at page-image level).
 
@@ -371,8 +376,8 @@ and it pumps the factor `2^h` per block into the theta modulus, turning
 of `q` and drives the paper's exponent `γ` down below `Γ(2,0)` exactly
 when `h/c > θ* := ((√17−1)/4)·log₂3 − 1 = 0.2375013…`. The corridor
 `θ* < h/c < log₂3 − 1 = 0.5849625…` lies inside DIV\* ∧ H1: an infinite
-two-parameter family of residual-cell words, every prior corpus
-instrument provably silent on it.
+two-parameter family of residual-cell words, the prior corpus
+instruments named in checker leg E silent on it.
 
 **The family.** For positive integers `d₀, g₀, c, h` (note `h ≥ 1`;
 `h = 0` is the constant-gap family above) let
@@ -489,9 +494,10 @@ coefficients and `β/(β2^{−h}) = 2^h`: the same SATZ instance applies. ∎
   2(r_{j+K} − r_j)` for all `K ≥ 1`. LHS `= 3cK`; RHS `= 2Σ_{i=j}^{j+K−1}
   (d_i + g_i) ≥ 2K(d_j + g_j)` (schedules monotone). So every anchor with
   `2(d_j + g_j) ≥ 3c` is pd — all `j ≥ j*` where
-  `j* = min{ j : 2(d₀+g₀+(c+h)j) ≥ 3c }`. (Checker leg C verifies the
-  onset law exactly on four instances; e.g. `(1,1,3,1)` has `j* = 1` and
-  anchor 0 is genuinely not pd.)
+  `j* = min{ j : 2(d₀+g₀+(c+h)j) ≥ 3c }`. (Checker leg C checks the law
+  as a sufficient condition on four instances — every anchor from `j*`
+  on is pd; e.g. `(1,1,3,1)` has `j* = 1`, and anchor 0 there is not
+  pd, which the checker does not assert.)
 - **Clearance → ∞.** L577(B)'s closed form with `ρ = r_{j+1}`:
   `Q_{r_j} ≥ 3d_{j+1} − 2g_j = (3c − 2h)j + (3d₀ + 3c − 2g₀)`, and
   `3c − 2h > 0` throughout the corridor (`h/c < 0.585 < 3/2`), so
@@ -527,9 +533,19 @@ periodic gaps to all subladder regroupings, at every modulus.)
   by the paper's own threshold: e.g. `(c,h) = (5,1)` has
   `γ ≥ 1 − (6/5)(12/19) = 23/95` (from `2^19 < 3^12`) and
   `(5 − 4·23/95)² = 146689/9025 < 17`, so `γ > Γ(2,0)` — certified
-  (checker leg D). These words are covered by NOTHING on the corpus:
-  not the constant-gap closure (`h = 0` only), not R1. **Named open
-  strip:** `1 ≤ h, h/c ≤ θ*` — regrouping cannot repair it (R2).
+  (checker leg D). No instrument of this lead built on the VW SATZ
+  covers these words — not the constant-gap closure (`h = 0` only),
+  not R1 — and regrouping cannot repair that within the VW frame (R2).
+  The strip is nonetheless covered in print: Rochev (2011),
+  [[library/rochev_2011_q_series_linear_independence/theorem_1_1|Theorem 1.1]]
+  at `K = Q`, `w = 2`, `P(y) = y`, `m = 2`, `s_1 = s_2 = 1` has the
+  window `λ < (7/8)/(2/3 − γ_R) = 1.7139…` with
+  `γ_R = 7/54 + Z(4,3) + Z(4,4) = 0.1561…`, and
+  `λ = c·log 3/((c+h)·log 2) ≤ log₂3 = 1.5849…` for every `c ≥ 1`,
+  `h ≥ 1` with `3^c > 2^{c+h}`; so `1, f_q(ρ), f_q(ρ/2^h)` are linearly
+  independent over Q on the whole strip and `ν(v) ∉ Q` there,
+  conditional on that paper's proof (claims checked on its card, proof
+  not read).
 - **Prior instruments are silent on the corridor** (checker leg E): the
   block-height criterion's bounded-gap corollary needs bounded gaps
   (these grow); its ratio form needs depth ratio `> log₂3` (here → 1);
@@ -560,17 +576,19 @@ periodic gaps to all subladder regroupings, at every modulus.)
 **The printed boundary at the strip and the corridor — the retrieval
 census of record.**
 
-- **No print covers any sub-region of the escape strip.** The
-  three-print wall — the VW Satz above (`ℓ = 2`), its 1991
+- **The VW–SV–Rochev-2010 M-formula lineage covers no sub-region of
+  the escape strip; Rochev (2011), Theorem 1.1 covers all of it
+  (Novelty state above).** The three-print wall — the VW Satz above
+  (`ℓ = 2`), its 1991
   measure-strength companion (the `D = 2` point), and the SV 2007 /
   Rochev M-formula lineage — terminates exactly ON the strip's lower
   boundary `Γ(2,0) = (5−√17)/4`: with the SV 2007 window constant
   `M̃ = 17`, the threshold `M/(M−1) = (√17+1)/4` lies in
   `(1.280776250, 1.280776500)` — the strip infimum exactly — certified
   in exact rationals with no floating point in any decisive comparison;
-  beside it, the AMV Acta Arith. 127 `(1,2)`-window grid maximum
+  beside it, the AMV Acta Arith. 127 `(s, m) = (1, 2)`-window grid maximum
   `1.024926012` at `δ = 359/1000` is rigorously `< 1.03` (a 999-point
-  grid scope, not a continuum bound), the `(1,1)` window maximum
+  grid scope, not a continuum bound), the `(s, m) = (1, 1)` window maximum
   `1.072518517 < 1.281`, the KRVZ band endpoint is enclosed in
   `(0.034316665, 0.034316730) < 0.03434` with `(c,h) = (30,1)` inside
   the band, and `log₂3` enters only through integer power inequalities.
@@ -630,11 +648,12 @@ census of record.**
   weights, archimedean). A general-word transfer here is assessed as
   genuinely new mathematics, not retrieval.
 
-Open questions, named: the escape strip `1 ≤ h, h/c ≤ θ*` joins
-`pade_threshold_below_log2_3` (the barrier flag's lane on
-surplus_demand_law) as the two named sub-`Γ(2,0)`-threshold questions;
-they are the same Hermite–Padé shape (more approximants at fixed
-modulus) and should be treated as ONE lane, not two.
+Open question, named: within the VW frame the escape strip `1 ≤ h,
+h/c ≤ θ*` is below threshold and joins `pade_threshold_below_log2_3`
+(the barrier flag's lane on surplus_demand_law) as a sub-`Γ(2,0)` Hermite–Padé
+question — the same shape (more approximants at fixed modulus), to be
+treated as ONE lane; as a coverage question it is closed in print by
+Rochev (2011), Theorem 1.1, conditional on its proof.
 
 ## The measure-strength companion print, primary-read
 
@@ -657,9 +676,11 @@ single-value exclusion.** Theorem 1 at `D = 1`, transcribed: for
 5·89²` (giving `144/89 < φ`) — and `θ ≈ 48.93`. The window condition
 depends on `q` only: one condition covers every evaluation point, so
 the exclusion holds per depth for ALL depths. Delta over the 1989
-route above: QUANTITATIVE — under `ν ∈ Z_{≥0}` the measure prices the
-clearance `v₂(1 + 2ν + Θ) ≤ (θ+ε)·log₂(1+2ν) + O_{q,γ₁,ε}(1)`, a
-non-pointwise budget uniform over the whole integer family (the 1989
+route above: QUANTITATIVE — for every `n ∈ Z_{≥0}` the collapse writes
+`ν − n = −3^{−b}·(H₀ + H₁·T_Q(z₂))` with `H₀ = (n+1)·3^b` and
+`H₁ = (2^g − 1)·2^b`, and the measure prices the clearance
+`v₂(ν − n) = v₂(H₀ + H₁·T_Q(z₂)) ≤ (θ+ε)·log₂(n+1) + O_{a,b,g,ε}(1)`,
+a non-pointwise budget uniform over the whole integer family (the 1989
 route excludes; this one also meters). Sign-site: the `+1` is consumed
 in the integer coordinate `H₀` (the `n = 0` ladder rung, the unique
 `v₂ = 0` term, sitting in the constant coefficient of the Padé linear
@@ -735,3 +756,87 @@ exact q-power-ladder rays this shelf has no instrument — the
 sub-critical, non-theta-laddered band has no printed tool in this
 genre, restating the digit-forcing door's standing obstruction with
 the literature's boundary drawn through it.
+
+## Current review
+
+The refutation-first author-chain audit of 2026-07-30 is
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/audit|the audit]];
+it is not a fresh-context review. Two earlier independent fresh-context
+refutation cycles are retained under `evidence/verify/`: the first, whose
+record is dated 2026-08-05, at
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record|first_cycle_record]]
+— refutation-failed on the AP-ramp candidate against a pre-frozen attack
+list, with a structurally disjoint keeper leg adopted beside it — and the
+second, recorded 2026-08-04 on
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|the verify index]]
+with its keeper leg `check_core.py` — the R1/R2 core survived by an
+exact-Fraction route. Neither record moved a tier, and until the review
+below the page recorded itself as tier 0 throughout, author-recorded,
+with no claim of record.
+
+The page as it stood on 2026-10-02 was re-reviewed blind, from an
+extraction of this page and its evidence index kept outside the
+repository, by an independent reviewer charged with refutation and then
+by a distinct grader; the records are
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/rereview|rereview]]
+and
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/rereview_grade|rereview_grade]],
+and the grade's outcome is review status reviewed and research state
+blocked, with no closing outcome. The self-contained proof survived by
+routes independent of the lead's legs (a forward-orbit realizer with
+bitwise lifting, L601's carry recursion, q-binomial closed forms for
+the integer-form coefficients): the collapse to one Tschakaloff value,
+the 2-adic Tschakaloff lemma — integrality, the exact valuation, the
+Archimedean height and the race `3^89 < 2^144` — the tail transport,
+the AP-ramp theorem with its eventual-tail extension, and the
+DIV\*-and-H1 membership under the word-level reading of L577 are
+refutation-failed; so is the parity-free extension to every integer
+increment `c ≥ 1`, hence to L614's linear ray, with the collapse
+confirmed on 45 words at `c ≤ 5` and the exact valuation on sixteen
+odd-increment forms. The constant-gap proof route, R1(a), R1(c), R2,
+the strip certificate at `(5,1)`, the three-print wall arithmetic, the
+AMV window, the S-unit wall and the 1991 transcription are
+refutation-failed, and R1(b) is refutation-failed conditional on the
+imported SATZ at `ℓ = 2`, whose proof is unread on its card. Five
+sentences were refuted as stated by the review and now carry the
+grade's text: the three coverage sentences naming the escape strip
+open — Rochev (2011), Theorem 1.1 covers it from its held card,
+conditional on that paper's proof; the L600 route label in chain item
+2 — the integrality branch is L600's route (ii), the one L614's
+COROLLARY 2 names; and, with the evidence index, the assets sentence —
+no Väänänen source is preserved under `evidence/assets/`. The grade
+refuted a sixth as stated, the harness sentence under Machine
+verification, since three hypothesis-shape clauses of the growing-gap
+battery have no failing input; it too carries the grade's text.
+Unresolved, with no defect found in the mathematics: the
+integer-increment section's reproducibility figures (the 2400- and
+3000-bit checks, the twenty 512-bit collapses at `c ≤ 5` and the
+twenty-four odd-increment forms) are performed by no retained program
+and are replaced by what the retained legs check; the 288/288 run at
+another lead's evidence lies outside the read set; and the exchange
+display and the clearance pricing were undefined in `δ₂`, the fiber
+family and `Θ`, and now carry the definitions and the `H₀`, `H₁`
+restatement the review's reading pins.
+
+Applied here as the grade's exact text: the seven required corrections
+— the escape-strip bullet with the link to Rochev's theorem page, the
+printed-boundary opening, the closing open-question paragraph, the
+route label in chain item 2, the integer-increment figures, the assets
+sentence in the evidence index's desc, and the harness sentence — and
+the suggested page-text corrections: "the prior corpus instruments
+named in checker leg E" for "every prior corpus instrument", "in this
+corpus" on the "first" sentences of chain item 2, the Assessment and
+the integer-increment extension, the unconditional sentence under
+"Covers", the AMV pair as `(s, m) = (1, 2)`, the onset sentence in
+R1(c)'s proof, the definitions of `δ₂(w, K)`, the fiber family and the
+measure's height, the pricing restated in `H₀` and `H₁`, and `D_i` for
+the block-indexed count in the universal display. Owed program
+maintenance, not landed by this review: replacing clause B2, the
+pairwise clause of B1 and the `h ≥ 1` clause of E2 in
+`evidence/growing_gap_theta_check.py` with checks that can fail, and
+asserting there that anchor 0 of `(1,1,3,1)` is not pd. The lead is
+blocked: the missing prerequisite is the transfer from eventual-AP
+schedules, and the linear-gap and comb extensions this page records, to
+arbitrary DIV\*-and-H1 words (link 4), for which no bounded next
+investigation with its inputs in hand is on the page. No tier is
+assigned by this review, and no claim's status changes.

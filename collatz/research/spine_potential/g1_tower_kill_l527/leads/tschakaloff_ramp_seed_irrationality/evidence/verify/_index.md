@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T20:23:37Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify
@@ -34,6 +34,24 @@ lemma, tail transport, and the family's DIV*-and-H1 membership all
 survived a pre-frozen attack list and a structurally disjoint keeper
 leg, adopted runnable beside this record. All the lead's fences
 retained; no tier moved.
+
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/rereview|rereview]]: Refutation-charged blind re-review of the Tschakaloff ramp lead as it
+stood on 2026-10-02: every mathematical statement of the route
+re-derived with a verdict; the escape-strip coverage sentences refuted
+by a held print, two citation and provenance sentences refuted, the
+integer-increment section's reproducibility figures unsupported by
+retained evidence; the self-contained AP-ramp proof, its parity-free
+extension, the growing-gap identity and the membership proofs
+surviving attack.
+
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/rereview_grade|rereview_grade]]: Grade of the blind re-review of the Tschakaloff ramp lead as it stood
+on 2026-10-02: the report passes as a record; every verdict re-derived
+and agreed, two with corrected detail; the six required corrections
+accepted (one with a link added), one suggested correction upgraded to
+required (the harness sentence is false as written), the rest kept
+suggested; outcome reviewed once the corrections land and blocked on
+the transfer gap; no refuted sentence bears on a tier 1 or tier 2
+claim.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/verify_tschakaloff.py|verify_tschakaloff.py]]: ...
 
@@ -74,3 +92,12 @@ the mint HELD decision of record is the lead page's.
 The keeper leg `check_core.py` is the verifier's instrument, adopted
 unchanged; `README` carries the rerun command and the named failing
 inputs.
+
+The blind re-review of the lead page as it stood on 2026-10-02 and its
+distinct grade are
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/rereview|rereview]],
+the review record with every statement of the route re-derived and
+given a verdict, and
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/rereview_grade|rereview_grade]],
+the grade that re-derives each verdict, rules on the corrections and
+states the outcome.

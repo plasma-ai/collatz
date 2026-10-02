@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T06:16:54Z
-updated: 2026-09-17T05:19:32Z
+updated: 2026-10-02T21:05:32Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify
@@ -18,6 +18,10 @@ updated: 2026-09-17T05:19:32Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|report]]: Historical subjects 1–4 of the six-claim batch report on band-to-digit transfer
 sections A, B, D and E′, reproduced verbatim with source, shared
 sections, attribution, and the original mixed verdicts.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/rereview|rereview]]: Independent fresh-context re-review, charged to refute, of the band-to-digit transfer lead from a blind extraction frozen on 2026-10-02; per-statement verdicts, the lead's evidence rerun, required and suggested corrections.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/rereview_grade|rereview_grade]]: Grade, by a distinct grader in a fresh context, of the blind re-review record of the band-to-digit transfer lead frozen on 2026-10-02; the record checked as a record, every verdict re-derived, the corrections accepted or modified with the exact text to land, and the lead's outcome.
 
 ***
 
@@ -85,3 +89,9 @@ moves no L571 tier, and subject 6 does not lift L302’s stale marker.
 The current text, including the readable copy under `assets/`, is the reviewed
 text edited in place under convention 9; subject revision, paths and verdicts
 are unchanged.
+
+`rereview.md` is the blind re-review record of this lead as it stood on
+2026-10-02, written from an extraction kept outside the repository, and
+`rereview_grade.md` is its distinct grade of the same date, which re-derives
+every verdict, decides each correction with the exact text to land and
+states the lead's outcome.

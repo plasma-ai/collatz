@@ -104,7 +104,11 @@ Primary implementation (the attack dossier's drivers; each takes
   nothing load-bearing stands on it).
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/independent_audit.py|independent_audit.py]]: reconstructs every formula without importing
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/transfer_common.py|transfer_common.py]] or any driver, checks every primary result JSON,
-  requires all mutations FIRED (run after a full primary pass).
+  requires all mutations FIRED (run after the seven primary drivers
+  `digit_extraction.py`, `zero_run_coset.py`, `quantitative_criterion.py`,
+  `spec_controls.py`, `diagonal_escape.py`, `stretch_obstructions.py` and
+  `explore_twin_cycles.py` have been run from this folder with their default
+  outputs; `main.py` writes to `output/` and does not feed it).
 
 Second implementation (an independent verification pass, written from the
 statements alone): [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/independent_verify.py|independent_verify.py]] (true-orbit anchoring binding the recursion
@@ -126,7 +130,7 @@ statements alone; shared machinery in [[research/spine_potential/g2_prime_top_de
 coherence; two-route S2 agreement at H ≈ 834–900),
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r2_dictionary.py|r2_dictionary.py]] (15,976 (C,P) pairs including C > P; both zero-run
 directions on 3.45M windows; 27,659 early-reduction witnesses),
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r3_criterion_stress.py|r3_criterion_stress.py]] (~3 min; the adaptive stress: macro {P,Q} and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r3_criterion_stress.py|r3_criterion_stress.py]] (about one second; the adaptive stress: macro {P,Q} and
 NT-guarded letter adversaries against four objectives, with planted
 realizable controls and exact onsets; the per-hop C3/CV1/CV2/CV4
 battery on every adversarial word),

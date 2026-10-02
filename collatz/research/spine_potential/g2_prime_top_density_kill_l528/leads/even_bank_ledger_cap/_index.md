@@ -1,18 +1,18 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap
 desc: |
-  Lead: the even bank is ledger-decided. Its total is capped by a
-  pure (d,g) quantity in the slope excess R of reset-toll clause (f);
-  divergence is EQUIVALENT to sum 2^{-R_j} = infinity -- the word
-  decides the bank both ways. Linear slope excess gives
-  geometric convergence, so the bank is bounded -- including on the
-  face-freeze fence-witness stream. Closes the ceiling's injection 2
-  both ways at the ledger level and pins the surviving corner as
-  L393's kill(FD) cell. Machine-checked exact-integer.
+  Closed (resolved): the even bank is ledger-decided. Its total is capped
+  by a pure (d,g) quantity in the slope excess R of reset-toll clause (f),
+  and divergence is EQUIVALENT to sum 2^{-R_j} = infinity -- the word
+  decides the bank both ways. Linear slope excess gives a bounded bank on
+  the face-freeze fence-witness stream and, given FLOOR, on every
+  divergent orbit. Injection 2 is closed at the ledger level; the
+  surviving corner, L393's kill(FD) cell, moved to floor_forced_word_law.
 tags: []
 sources: []
-research_state: candidate
-review_status: needs_update
+research_state: closed
+review_status: reviewed
+last_reviewed: 2026-10-02
 created: 2026-07-29T21:08:55Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -32,8 +32,8 @@ mutations, exit 0 = green.
 
 ***
 
-**Status: open** (what other work consumes from this page is its fence
-clauses, which the witness repair below does not change; the closure
+**Status: closed (resolved)** (what other work consumes from this page is its
+fence clauses, which the witness repair below does not change; the closure
 composes with the reset route's obstruction (iv) brick and does not touch
 it, and the kill(FD) identification cross-checks
 against L393(a)'s cell vocabulary as filed. It is the first consumer of
@@ -44,35 +44,34 @@ not as a route). Where it points: the even-bank term of the
 ceiling]] — its **Reopening condition** item 2, the "lower bound on the even-bank
 product `P` beyond `P > 1`" that the ceiling names as the only Archimedean
 injection the `(d,g)` ledger cannot see. What it rests on:
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](C), (D);
-[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi); **L379's
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](C), (D); **L379's
 two-sided f-bracket, carried verbatim in
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]'s own row (tier 1)**;
-and, as the filed kin of the dichotomy mechanism,
+FLOOR ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], imported on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]])
+for the FLOOR status section;
+[[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a) for
+the periodic-word closure; and, as filed kin cited rather than consumed,
+[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]](vi) of the
+factorization (a) and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
-(tier 1). What would upgrade it: `kill(FD)` of
-[[theory/g2_divergence/L393_exact_factorization/_index|L393]](a) landing — which
-would make the bank bounded on the whole CARRY face and turn this closure
-into a permanent kill of the injection (see **The surviving corner**);
-nothing else moves it.
+(tier 1) of the dichotomy mechanism. What would upgrade it: nothing at the
+ledger level — FLOOR
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], imported
+on [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]])
+already makes the even-factor bank bounded on every divergent positive
+orbit, the permanent kill of the injection that `kill(FD)` of
+[[theory/g2_divergence/L393_exact_factorization/_index|L393]](a) would
+have given (see **The surviving corner**); the live residue is the
+moved convergent-series corner, whose kill belongs to the mantissa and
+seed layer filed on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]].
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
 and composes on L577, L579, L379 and L325 (all tier 1), cited never
 re-proved. Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.
-
-**Verification and repair record.** Independent fresh-context
-adjudication of the superseded formulation is **refuted-as-stated**. Its
-half-open telescope, exact factorization, cap, fence-word bound, retained
-clause (f), both directions of the bank equivalence, epsilon direction,
-initial-segment fence, and L393-cell identification survived. Its
-stage-doubled corner witness did not: in the stated order its ledger series is
-below `108`, not divergent; its evidence also cross-paired two enclosure
-endpoints and promoted a 20,000-step adaptive check to an all-step statement.
-The present formulation keeps every surviving clause, records the stage word
-as a refutation certificate, and replaces it by the proved adaptive-greedy
-witness. It remains author-recorded and awaits a fresh independent pass.
 
 ## The frame
 
@@ -109,17 +108,18 @@ carries it into the telescope's error term), (a) gives
 Proof: `Σ u_j < Σ_{j≥1} 1/x_{r_j}`, and by (a)
 `1/x_{r_j} = 2^{−R_j}/((x_{r_0}+1)P_j) · (x_{r_j}+1)/x_{r_j}`, with `P_j > 1` and
 `(x+1)/x ≤ 2`. The constant `2` is what the proof gives. **The sharper
-constant `1` is tight and unproved**: on the single-block orbits
-`(4^k − 1)/3` the constant-1 ratio equals `1 − 2^{−(2k−1)}` exactly (machine
-check), so no constant below 1 can hold, and 1 itself would need a lower
-bound on `P_j` absorbing `(x+1)/x` — unavailable at the first block.
+constant `1` is tight and unproved**: after the first block of the orbits
+`(4^k − 1)/3` (depth 1, gap `2k − 1`) the constant-1 ratio equals
+`1 − 2^{−(2k−1)}` exactly (machine check), so no constant below 1 can hold,
+and 1 itself would need a lower bound on `P_j` absorbing `(x+1)/x` —
+unavailable at the first block.
 
 **The reading, and the reason this lead exists.** The right-hand side is a pure
 `(d,g)`-ledger quantity, the seed entering only through the single normalization
 `x_{r_0}+1`. So the even bank's *size* is ledger-bounded. The ceiling's
-Reopening condition item 2 rests on the premise that the bank "is the only
+Reopening condition item 2 was posed on the premise that the bank is the only
 Archimedean term in the instrument and the only one the `(d,g)` ledger cannot
-see"; the cap falsifies the load-bearing half of that premise, and (e) below
+see; the cap falsifies the load-bearing half of that premise, and (e) below
 replaces it with an equivalence.
 
 ## (c) The fence-witness stream is inside the convergent regime
@@ -156,8 +156,8 @@ A^3 · 3^{3O} · P_{e,k}^3 ≤ 2^{5τ+Q_r} · M^3,
 ```
 
 with the bank on the **left**, where a lower bound is restrictive — equivalently
-`5E + cO ≥ 3log_2(A/M) − Q_r + 3log_2 P` with `c = 5 − 3log_2 3 > 0`. The corpus
-states clause (f) with `P > 1` already dropped; retaining it is strictly stronger.
+`5E + cO ≥ 3log_2(A/M) − Q_r + 3log_2 P` with `c = 5 − 3log_2 3 > 0`. Clause (f)
+with `P > 1` dropped is its weaker form; retaining the bank is strictly stronger.
 So the injection's missing consumer was never missing. By (b)–(c), however, the
 bank contributes `O(1)` on the **linearly-runaway fence stream** against
 companions growing linearly in `τ`, so the retained form gains nothing there.
@@ -182,7 +182,7 @@ with `P_j ≥ 1` gives `2^{−R_j} ≥ (x_{r_0}+1)/(x_{r_j}+1)`, so
 
 **Mechanism disposition: CITE, NOT DERIVE.** The corpus already carries this
 dichotomy mechanism at **tier 1** for the odd-step product on the odd-point
-clock:
+clock, on orbits with pairwise distinct odd points:
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)'s
 five-way equivalence (`Σ1/x_j < ∞ ⟺ P_∞ < ∞ ⟺ y_∞ < ∞ ⟺ Σ1/R_p < ∞ ⟺
 ΣV_j/2^j < ∞`, with `Σ1/R_p = Σ2^{e_p}/3^p` a pure Syracuse-word series), and
@@ -197,8 +197,10 @@ values grow geometrically (`x_{r+s} ≥ (3/2)^s x_r`, so
 `Σ_{odd} 1/x ≤ 3 Σ_{anchors} 1/x_r`).
 
 **What (e) establishes.** Injection 2 is closed by an **equivalence**, not merely a
-cap: the bank's divergence on any orbit is decided by the `(d,g)` word alone,
-in both directions, so the bank cannot carry non-ledger content either way.
+cap: the bank's finiteness on any orbit is decided by the `(d,g)` word alone,
+in both directions, while its size is ledger-bounded by (b) only up to the seed
+normalization `x_{r_0} + 1`; so the bank cannot carry non-ledger content either
+way beyond that normalization.
 A "lower bound on `P` beyond `P > 1`" strong enough to matter would be a
 ledger statement about `Σ2^{−R_j}` — and the corner word below shows the
 ledger cannot decide the remaining question either.
@@ -240,7 +242,8 @@ the conjunction on this alphabet.  What is new is a **near-critical** member:
 the greedy word on the same alphabet `{(2,1),(1,1)}` — this page's
 adaptive-band technique with the target changed — eventually tracking
 `2 log_2(j+2)` within one (the unit band holds for all `j ≥ 66`, not from
-`j = 0`; the countermodel at `j = 0` is on the verify record) has
+`j = 0`: run from `j = 0` the greedy rule starts at error `−2`, enters the
+unit band at `j = 66` and first crosses the target at `j = 74`) has
 NT, a series bounded by a constant multiple of
 `sum_j (j+2)^{-2}`, every anchor pd with `Q_j in {1,4}`, and polynomially
 growing anchors adjacent to the FLOOR boundary; it is one member of a
@@ -259,12 +262,16 @@ finite even-factor bank.
 Two facts sharpen the corner's word class, both resting on filed rows. First,
 the corner holds **no eventually periodic word**: a period block with depth
 sum `D`, gap sum `G`, hop sum `H = G + D` and odd carry `C` forces any
-integer realization onto the rational fixed point `C/(2^H − 3^D)` (2-adically
-attracting at rate `2^{−kH}`), and
+integer realization onto the rational fixed point `C/(2^H − 3^D)` (the period
+map is 2-adically repelling — the 2-adic valuation of the distance to the fixed
+point falls by `H` per period — so an integer realization sits at the fixed
+point exactly), and
 [[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a)'s sign
 criterion decides: positive `ρ`-drift — `(log₂3 − 1)D > G`, the constant word
-`d ≡ 2, g ≡ 1` among them — is unrealizable outright, and every period below
-that drift closes into a bounded cycle;
+`d ≡ 2, g ≡ 1` among them — is unrealizable outright, and any positive integer
+realization of a period below that drift is forced onto the fixed point and is
+a bounded cycle (none exists when the fixed point is not a positive odd
+integer, as for the one-hop period `(d, g) = (1, 2)` with fixed point `3/5`);
 [[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c) is the
 same forcing in parity-word coordinates. The corner's live enemy set is
 aperiodic words only. Second, the corner's seed layer carries a margin its
@@ -423,3 +430,71 @@ proof and not an orbit construction.
   frozen face is empty, or the conjecture. It closes one named injection into one
   instrument, identifies its residue with a chartered cell, and its (c) is
   conditional on realization of a grammar word.
+
+## Current review
+
+An earlier fresh-context adjudication of this lead's superseded formulation,
+recorded on this page on 2026-09-04, was refuted-as-stated: its half-open
+telescope, exact factorization, cap, fence-word bound, retained clause (f),
+both directions of the bank equivalence, epsilon direction, initial-segment
+fence and L393-cell identification survived, while its stage-doubled corner
+witness did not (in the stated order its ledger series is below `108`, not
+divergent) and its evidence cross-paired two enclosure endpoints and promoted
+a 20,000-step adaptive check to an all-step statement. The formulation above
+keeps every surviving clause, retains the stage word as a refutation
+certificate, and replaces it by the proved adaptive-greedy witness; until the
+review below the page recorded itself as author-recorded and awaiting a fresh
+independent pass.
+
+The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
+of this page and its evidence index kept outside the repository, by an
+independent reviewer charged with refutation and then by a distinct grader;
+the records are
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence/verify/rereview|rereview]]
+and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence/verify/rereview_grade|rereview_grade]],
+and the grade's outcome is review status reviewed and research state closed
+with outcome resolved. Every mathematical display is refutation-failed: the
+frame; the factorization (a) and its L579(vi) correspondence; the constant-2
+cap (b) and the constant-1 tightness family; the fence-witness series (c)
+below 31 with its coefficient certificates, majorant and tail; the retained
+clause (f) of (d); both directions of the dichotomy (e) with the carry-mass
+form and the run comparison; the FLOOR composition, conditional on L683 taken
+as the imported premise; the live corner's three witnesses, with the
+near-critical greedy word in the unit band from `j = 66`; the two-bank
+distinction at `g = 1`; the periodic-word fixed-point mechanism and its
+positive-drift exclusion; the seed-layer margin; the necessary form under NT;
+the kill(FD) identification; the adaptive-greedy band with its base, step and
+H2 clauses; and the stage word's `<108` certificate. The evidence program
+reran green with all eight mutations firing and its printed figures matching
+the asset. Four prose sentences were refuted-as-stated and are corrected above
+in the grade's exact text: the status sentence naming `kill(FD)` as the only
+upgrade, when the page's own FLOOR section records the bounded bank it would
+have given as already supplied; the parenthesis calling the period map
+2-adically attracting, when the valuation of the distance to the fixed point
+falls by `H` per period; the clause reading every negative-drift period as
+closing into a bounded cycle, when only a realization is forced onto one and
+the one-hop period `(1, 2)` has none; and the evidence index's count of one
+binary-search window, when the program builds two. Two findings about another
+page's current wording — the premise behind the ceiling's item 2 and its
+statement of clause (f) — were downgraded to suggestions because they rest on
+a page outside the commissioned read set, and both sentences now carry a
+timeless wording. The suggested wording changes are landed as well: the
+dependency list names FLOOR and L268(a) and files L579(vi) as kin; the
+constant-1 family is read after the first block; L325(c) carries its
+distinct-odd-points hypothesis; "What (e) establishes" separates word-decided
+finiteness from the size bound up to the seed normalization; the greedy
+countermodel at `j = 0` is stated inline; and the (C) mutation description
+names the certificate it fails. Four maintenance items on `evidence/main.py`
+are owed and were not executed by this review: gate leg (B) on the proved
+constant 2 and report the constant-1 ratio as information; record in leg (C)
+that `κ_j ≤ log_2 j + 1` holds for every `j`, since the tail uses the majorant
+beyond the checked head; give leg (F)'s red mutation a failing input or name it
+a certificate check; and drop the tier word from leg (D)'s print line. The
+lead is closed as resolved: the bank's divergence is word-decided in both
+directions, injection 2 is closed at the ledger level, and the surviving
+corner is identified with L393(a)'s kill(FD) cell and, after FLOOR, moved to
+the convergent-series corner, whose mantissa and seed layer live on
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]];
+the page remains in force as a fence consumed by the route and its sibling
+leads. No tier is assigned by this review, and no claim's status changes.
