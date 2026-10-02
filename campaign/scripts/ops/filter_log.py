@@ -8,7 +8,8 @@ logs and stdout/stderr captures pass through here. The path rules run first,
 the longest path first, so that a campaign folder under the clone becomes
 `<campaign folder>` before the clone rule reaches it and the clone becomes
 `<clone>` before the home directory becomes `~`; the other-worktree rule
-follows the path rules, and the home, committer and account rules come last.
+follows the path rules, and the home, committer and account rules come last,
+the account name replaced only as a whole token.
 
 Nothing machine-specific is written into this file: every pattern is derived
 from the arguments and the environment. The home directory comes from
@@ -75,8 +76,13 @@ TAIL = [(HOME, '~')]
 if committer:
     TAIL.append((committer, '<committer address>'))
 # `ls -la` and `ps` captures carry the login account name bare; after the
-# path rules above, any occurrence left is that token.
-TAIL.append((ACCOUNT, '<account>'))
+# path rules above, any occurrence left is that token. It is replaced only as
+# a whole token, bounded by whitespace, quotes, slashes or punctuation other
+# than the characters that extend a name, so an account name that spells a
+# placeholder's or another word's letters never corrupts it.
+ACCOUNT_TOKEN = re.compile(
+    r'(?<![\w<>~.-])' + re.escape(ACCOUNT) + r'(?![\w<>~.-])'
+)
 
 for path in args:
     # A caller may pass an optional product or an unmatched glob; skip it.
@@ -101,6 +107,9 @@ for path in args:
         if n:
             hits[new] = n
             text = text.replace(old, new)
+    text, n = ACCOUNT_TOKEN.subn('<account>', text)
+    if n:
+        hits['<account>'] = n
     with open(path, 'wb') as fh:
         fh.write(text.encode('utf-8', errors='surrogateescape'))
     print(f"{path.rsplit('/', 1)[-1]}: {hits if hits else 'no machine path found'}")
