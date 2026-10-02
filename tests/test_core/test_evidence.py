@@ -562,11 +562,18 @@ def test_owners_run_in_parallel_and_their_programs_in_order(
     )
     entries, gaps = discover_evidence(repository)
     run = run_evidence(repository, entries, gaps, jobs=2)
-    assert [(result.entry.path, result.state) for result in run.results] == [
-        (f'{_OWNER_B}/evidence/main.py', 'PASS'),
+    # every program passed, so the owners overlapped and the markers landed in
+    # order; which of the two owners reports first is a matter of scheduling
+    outcomes = [(result.entry.path, result.state) for result in run.results]
+    assert sorted(outcomes) == [
         (f'{_OWNER_A}/evidence/main.py', 'PASS'),
         (f'{_OWNER_A}/evidence/verify/main.py', 'PASS'),
+        (f'{_OWNER_B}/evidence/main.py', 'PASS'),
     ]
+    paths = [path for path, _ in outcomes]
+    assert paths.index(f'{_OWNER_A}/evidence/main.py') < paths.index(
+        f'{_OWNER_A}/evidence/verify/main.py'
+    )
     assert run.passed
 
 
