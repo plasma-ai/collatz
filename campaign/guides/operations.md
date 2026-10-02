@@ -80,7 +80,11 @@ closeout. For unattended work, a fifteen-minute liveness check is a starting
 default: it catches a broken loop without interrupting each mathematical step.
 An actively attended leaf can omit that periodic check; a different workload can
 use a stated replacement. The operator arranges the actual monitor before
-leaving work unattended. This guide does not schedule one.
+leaving work unattended. This guide does not schedule one. An unattended
+campaign also runs the quick evidence set once a day in a fresh checkout of the
+current `main`, a pass skipped only while a `lean` or `lake` process runs or
+free memory is under the Lean threshold; [[captain]] "Each launch" states the
+pass, its receipts and what the captain reports.
 
 Read the target's status and its whole relevant descendant population:
 

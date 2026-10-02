@@ -139,6 +139,29 @@ free-page readings. `clone_dirs=lean/.lake` (below) copies the receipt into
 every node worktree, so a node's commit hook skips the Lean leg for an unchanged
 `lean/`.
 
+**Evidence run at the launch tip.** With the clone hydrated, its environment
+synced (the documented sync installs the `evidence` dependency group:
+`wiki/tools.md` "Evidence command contract") and the Lean cache in place, run
+the complete evidence set once from the clone, the programs declared `lean`
+included, under the Lean rules below, with the stop file and the report outside
+the tracked tree:
+
+```sh
+bash campaign/scripts/ops/host_reading.sh lean
+uv run --no-sync collatz evidence --lean --jobs 4 \
+  --stop-file <campaign folder>/receipts/evidence/STOP \
+  --report <campaign folder>/receipts/evidence/<stamp>-full.jsonl
+```
+
+The run gates nothing and blocks no launch by itself: its summary line enters
+the ledger, and the launch checkpoint report gives each FAIL or STOPPED program
+a disposition. Before launch, every FAIL on a claim's evidence is either fixed
+or recorded on the claim's card as `standing: stale` or a lower tier
+(`wiki/anatomy.md` "Claims"), landed on `main` ahead of the launch tip like any
+other change; raising a standing is the maintainer's alone. A program declared
+`lean` runs only here and in the closeout run ("Records and closeout"), never
+while a node runs.
+
 **Fractal initialization and the setup commit.** On the clone's `main`, never a
 detached HEAD, run the initialization block of [[commissioning]] "Render and
 launch one leaf" with `clone_dirs=lean/.lake` and `local=true`, inspect that
@@ -296,6 +319,18 @@ each in the node's receipt folder.
    readings (stale during a Codex step), the root inbox, the classifier, the
    host reading, the node's memory and the tail of `headless.log`. A missed
    check is recorded as missed. A liveness check observes; it stops nothing.
+   Beside it, at the first launch of a wave, start
+   `evidence_loop.sh <root> <clone> <campaign folder>/receipts/evidence` in the
+   background: once a day it runs the quick evidence set,
+   `collatz evidence --quick --jobs 1`, in a fresh detached worktree of the
+   clone's `main` under that folder and removes the worktree afterwards, so no
+   landing moves the tree under a pass and a merge needs no stop file. A pass
+   skips itself only while a `lean` or `lake` process runs or free memory is
+   under the Lean threshold, and no pass exit stops the loop; the loop ends with
+   the root's subtree, as the liveness loop does. At each checkpoint the captain
+   reads the newest `pass` line of `evidence.log` in that folder and reports new
+   failures, and a second skip in a row, to the maintainer. Touching `STOP` in
+   that folder ends a running pass; the next pass removes it first.
 7. **The inbox read.** The captain reads the root node's inbox from the clone
    and answers a clarification request with `fractal radio reply`, never by
    reading inside the node's worktree, which would clear the node's unread flag;
@@ -533,16 +568,18 @@ if it fails.
 `validate.sh` merge validation, whose Lean leg is unconditional; a node's hooked
 `fractal commit` when the inherited receipt does not cover `lean/`, either
 because the node changed a byte under `lean/` or because the receipt was stale
-at the fork; `lean/scripts/audit_selftest.sh`; any `lake build` by hand. The
-stale-receipt fork is prevented, not sequenced: `inspect_node.sh` refuses the
-launch and `run_merge.sh` asserts the clone's receipt after every merge (exit
-6), so nothing forks until `validate.sh` has been rerun. Merge validations run
-under the one-at-a-time rule and do not wait for a host with no paid node: the
-Lean reading gates them and the rows of any running node are kept with the
-receipt. [[commissioning]] "Render and launch one leaf" and the Lean project's
-`README.md` "Building" state the general rule, no Lean build outside a paid node
-while it runs, and name this page's one-compile rule as the campaign's
-exception.
+at the fork; `lean/scripts/audit_selftest.sh`; any `lake build` by hand; the two
+evidence runs started with `--lean`, before the first launch and at closeout, in
+which the programs declared `lean` compile (the daily passes block the
+toolchain). The stale-receipt fork is prevented, not sequenced:
+`inspect_node.sh` refuses the launch and `run_merge.sh` asserts the clone's
+receipt after every merge (exit 6), so nothing forks until `validate.sh` has
+been rerun. Merge validations run under the one-at-a-time rule and do not wait
+for a host with no paid node: the Lean reading gates them and the rows of any
+running node are kept with the receipt. [[commissioning]] "Render and launch one
+leaf" and the Lean project's `README.md` "Building" state the general rule, no
+Lean build outside a paid node while it runs, and name this page's one-compile
+rule as the campaign's exception.
 
 **The wave boundary.** A wave is the root's run: it ends when the top admiral's
 run has ended on its cap, its iteration count or its finish, which settles the
@@ -615,6 +652,16 @@ The clone is long-lived across waves; `remove_clone.sh` runs only when the
 maintainer retires it, after every batch is pushed and every receipt folder is
 complete. Before the captain leaves, the idle list prints `[]` and the
 classifier shows no live row.
+
+**The closeout evidence run.** After the tree has stopped, the idle list
+printing `[]` and the classifier showing no live row, and after the last
+landings are merged, take the Lean host reading and run the complete evidence
+set once more from the clone with `--lean`: the command of "Before the first
+launch" with a fresh stamp, into the same `receipts/evidence/` folder. Its
+summary line and the disposition of each FAIL or STOPPED program enter the
+closeout record, and a FAIL on a claim's evidence goes to the maintainer with
+the card record it calls for. The last wave's `evidence_loop.sh` has ended by
+then; no `--lean` run starts while any node runs.
 
 **Where things go.** Mathematics, evidence, source records and their generated
 views reach the repository through validated merges, never by hand from the
@@ -713,6 +760,8 @@ the campaign's tooling.
 | `chain_check.py`         | The pre-start chain check; exit 7 refuses a launch that breaks a station rule.               |
 | `liveness.sh`            | One liveness block for a root and its subtree.                                               |
 | `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                 |
+| `evidence_pass.sh`       | One daily evidence pass in a fresh worktree of `main`; exit 4 is a second skip in a row.     |
+| `evidence_loop.sh`       | The evidence loop, one pass a day until the root and its subtree have ended.                 |
 | `watch_work_end.sh`      | Poll the activity rows and run `work_capture.sh` once when WORK ends.                        |
 | `work_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.        |
 | `end_records.sh`         | The run-end records, with the preflight token count for the ledger.                          |
