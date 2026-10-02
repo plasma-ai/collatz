@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-10-02T19:35:12Z
+updated: 2026-10-02T20:49:07Z
 ---
 
 # theory/g2_divergence/div
@@ -221,8 +221,7 @@ computable word law "no corner word keeps the anchor coordinate Phi_j
 bounded along a subsequence": Phi_j <= B infinitely often stabilizes the
 cylinder-minimum ladder to one positive realizer, which NT drives
 divergent; conversely B1 pins Phi_j on every realized divergent orbit.
-Proved; tier 0: the graded acceptance is out of force while L683 reads
-tier 0.
+Proved; tier 0: the graded acceptance is out of force while L683 reads 0.
 
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651_ks_ledger_power_saving/]]: L651 (KS-ledger power saving): on every divergent positive
 T-orbit the level-resolved run ledger is absolutely bounded --

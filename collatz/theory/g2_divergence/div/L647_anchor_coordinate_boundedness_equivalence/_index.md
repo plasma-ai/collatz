@@ -7,8 +7,7 @@ desc: |
   bounded along a subsequence": Phi_j <= B infinitely often stabilizes the
   cylinder-minimum ladder to one positive realizer, which NT drives
   divergent; conversely B1 pins Phi_j on every realized divergent orbit.
-  Proved; tier 0: the graded acceptance is out of force while L683 reads
-  tier 0.
+  Proved; tier 0: the graded acceptance is out of force while L683 reads 0.
 tags: []
 sources: []
 id: L647
