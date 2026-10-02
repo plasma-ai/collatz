@@ -272,7 +272,9 @@ uniform drop bound, [d2], and (e)'s exact display and log form; the
 LP5 triple 45,514 / 17,362 / 6,458 was reproduced by a structurally
 different forward pd computation.
 
-The repair that grade specified was made at that filing, so the text
+Both records were filed on 2026-09-18, the day the repair below was
+made, and the earlier record read the unrepaired text. The repair that
+grade specified was made at that filing, so the text
 reviewed at 715492558 -- the current text -- differs from the text
 reviewed at 4b32b39b7 by exactly the following edits, each one that
 grade names. In the statement: [d1] carries the hypothesis that s* is

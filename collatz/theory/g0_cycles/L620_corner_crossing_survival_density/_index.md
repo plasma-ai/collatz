@@ -272,6 +272,19 @@ The door's Haar-law comparisons that cite them inherit that standing;
 finite counts still require cylinder and endpoint accounting. They are
 reported bounds, not values, and the statement above does not assert them.
 
+Two later edits touched text the examiner records read. On 2026-09-17 the
+proof's Lemma E was retitled from "the rigorous lower bounds" to "the
+lower-bound scheme" and its depth 3-20 figures re-described as
+author-recorded with no retained derivation, the proof's Scope gained
+L723's conditional decay bound and L724's phase obstruction, and the
+evidence's band-20 count was re-attributed from L369's certified count to
+the count L720's proof computes (the frozen L369 card carries none), in
+`main.py`'s comments and the How to verify paragraph, with the value
+`537027836109` and every check unchanged (finding F8 of the
+whole-statement examination). The examinations of 2026-09-12 and the
+read-set ruling of 2026-07-31 read the earlier text; neither is
+re-adjudicated by these edits, and the row stays at tier 0.
+
 ## Roadmap
 
 - [x] Parts (A)–(D) proved; `sigma_1`, `sigma_2` certified as brackets;

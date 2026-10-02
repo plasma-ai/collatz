@@ -16,7 +16,7 @@
   - `math/g0_cycles/L167_marf_no_decrease_certificate/_proof.md`
 - **Frozen pages/code read for Subject 2:**
   - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
-  - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/`
+  - `collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/`
     (the index, all four Python legs, driver, and committed output)
   - `math/wall/wallb/d1/L261_cf_ladder/_index.md` and `_proof.md`
   - `math/g2_divergence/z/L363_rotation_constant_budget/_index.md` and

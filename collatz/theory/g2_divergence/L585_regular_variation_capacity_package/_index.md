@@ -57,6 +57,7 @@ statement: |
     46-node antichain of mass 5344744/4782969); the caterpillar separation
     (indicator-dead from j = 11, content-feasible at theta = log_2(15/8)).
 status: proved
+standing: stale
 tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
@@ -125,6 +126,30 @@ and the reviewer's structurally disjoint checker
 `evidence/verify/disjoint_verifier.py` -- is retained under
 `evidence/verify/`.  The card asserts no tier of its own; the author never
 made a promotion.
+
+Standing stale since 2026-10-02.  The source paragraph above, added on
+2026-09-09, records that the step from BGT's real-variable theorems to
+the integer weight w(x) = x^{-rho} L(x) (interpolation, or the sequence
+theory of § 1.9, not held) is not stated on this page or its reports;
+the review of 2026-07-29 predates that paragraph and cannot have checked
+a step the page did not state.  Under `standing: stale`
+(`wiki/anatomy.md`, Claims) the row no longer warrants its prior
+verified standing, though qualified provisional use remains available;
+the `tier:` field keeps the tier the record established, qualified by
+the stale mark, until the step is stated on the page and an independent
+re-verification of the whole rechecks it.  Stale does not assert that
+any clause is false.
+
+On 2026-10-02 the card's statement (the map convention and clauses 2a to
+2d) was compared with the clause block the review of 2026-07-29
+verdicted, the commission's docket text, and found identical apart from
+formatting.  Measured against the fuller lead page the review derived
+from, that clause block is a condensation: it omits auxiliary facts and
+examples, and in 2b it states the oscillatory witness as a summable
+index-one weight without the page's explicit hypothesis a > 1, which the
+card carries through the word "pinned" and in its proof.  The statement
+field itself is left unchanged, since a change would make a new frozen
+subject; the omission is recorded here.
 
 ## Roadmap
 

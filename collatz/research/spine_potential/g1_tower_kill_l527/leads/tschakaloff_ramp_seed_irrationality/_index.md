@@ -774,6 +774,14 @@ exact-Fraction route. Neither record moved a tier, and until the review
 below the page recorded itself as tier 0 throughout, author-recorded,
 with no claim of record.
 
+One section changed between those cycles and the re-review below. On
+2026-09-22 the measure-strength companion section recorded the library's
+clause-by-clause check of Väänänen–Wallisser 1991 Theorem 1 (the
+transcription agrees with the print; `H = max{|H_0|, |H_1|}`) and pinned
+the SV 2007 minimal case to `M = φ²`, whose window covers `log₂3`; both
+retained cycles read the page as it stood on 2026-07-30, whose text left
+`M` unpinned.
+
 The page as it stood on 2026-10-02 was re-reviewed blind, from an
 extraction of this page and its evidence index kept outside the
 repository, by an independent reviewer charged with refutation and then

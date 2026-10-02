@@ -244,7 +244,7 @@ grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field with its Conventions and Scope
 paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
 `evidence/main.py` as they stand at `01e88d5a0`. The
-current text differs from the reviewed text in three places, none
+current text differs from the reviewed text in four places, none
 mathematical: the Scope paragraph's tier remark on L325(e) and the
 Conventions paragraph's tier remark on L63, two of the three tier remarks
 the commissioning extraction redacted from the reviewer's subject, now read
@@ -254,6 +254,11 @@ described, appended at `c4f6a0b77`, the commit that filed this record; the
 statement field and `evidence/main.py` are byte-identical to `01e88d5a0`,
 and every reviewed sentence of `evidence/_index.md` is unchanged (its
 `evidence/verify/` link row, which the extraction omitted, is regenerated).
+The fourth place, since 2026-10-02: the Scope paragraph's gloss of L683's
+tier reads tier 0, kernel-checked, where the reviewed text read tier 2,
+recording the live standing of the floor premise that sentence composes
+with; the gloss is not examined mathematics, and the grade is not
+conditional on it.
 The proof consumes no claim as a premise (`depends_on: []`, confirmed by the
 review's dependency reading, which classified the mentions of L92, L326,
 L683 and L63 as none of them load-bearing), so no premise's later standing

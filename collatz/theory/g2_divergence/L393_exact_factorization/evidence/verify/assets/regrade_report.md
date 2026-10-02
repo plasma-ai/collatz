@@ -15,9 +15,9 @@ or any consumer, and it asserts no tier.
   `math/lemmas.md`;
   `math/g2_divergence/L393_exact_factorization/_index.md`;
   `math/g2_divergence/L393_exact_factorization/_proof.md`;
-  `math/g2_divergence/L393_exact_factorization/doors/_index.md`;
+  `collatz/research/g2_divergence/exact_factorization_l393/doors/_index.md`;
   `math/g2_divergence/L393_exact_factorization/doors/two_band_residual/_index.md`;
-  `math/g2_divergence/L393_exact_factorization/evidence/_index.md`;
+  `collatz/theory/g2_divergence/L393_exact_factorization/evidence/_index.md`;
   `math/g2_divergence/L393_exact_factorization/evidence/main.py`;
   `math/g2_divergence/L393_exact_factorization/evidence/verify/_index.md`;
   `math/g2_divergence/L393_exact_factorization/evidence/verify/verify_l393_ab.py`;

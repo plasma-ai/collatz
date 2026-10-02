@@ -390,6 +390,12 @@ structurally disjoint cyclic-coordinate pass; the author repairs that followed
 inherited neither verdict, and until the review below the page recorded itself
 as author-recorded at tier 0.
 
+A premise page the second-cycle report read changed after it: on 2026-09-07
+the proof page of L101 changed its verdict table for the literal basin form
+(finite K and K = infinity) from OPEN to WITNESS via the author-recorded L716
+under its L715 premise, and reworded its Parts (a), (b) and 5 to cite L716;
+that report read the earlier text.
+
 The page as it stood on 2026-10-02 was re-reviewed blind, from an extraction
 of this page and its evidence index kept outside the repository, by an
 independent reviewer charged with refutation and then by a distinct grader;

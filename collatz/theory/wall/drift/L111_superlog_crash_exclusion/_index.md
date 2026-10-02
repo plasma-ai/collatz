@@ -222,7 +222,9 @@ evidence modes, the reviewer's checks and the five planted controls, graded
 the report **PASS**, and asserted tier 1 for the reviewed text, to be
 recorded on the card only under its condition 1: the fence sentence
 repaired to its bounded-offset form at filing and the difference disclosed
-here. The repair was made at that filing. The statement field differs from
+here. The repair was made at that filing, on 2026-09-18, the day both
+records were filed; the earlier record read the unrepaired text. The
+statement field differs from
 the text reviewed at 4b32b39b7 by exactly the (iv) fence sentence, which
 read "a word with liminf exactly -1/(6 log 6) is NOT excluded (the
 n_0-dependent constant absorbs any fixed offset)" and since that filing

@@ -175,7 +175,13 @@ right-continuity; `word_prefix` in `evidence/main.py` returns first
 letter 1 where the statement's s_1 = 0, an index no check consumes; and
 the Scope paragraph's display for B(3, 512)^(1/512) read ~1.907 and was
 repaired at this filing to ~1.905 (exactly
-1.905251 < B(3, 512)^(1/512) < 1.905252). The commissioning extraction
+1.905251 < B(3, 512)^(1/512) < 1.905252). That repair was made on
+2026-09-18, the day of the filing, as the textual repair the grade's
+condition 5 names ("~1.907" -> "~1.905" may be repaired in place, the
+statement field unchanged, not required for the tier); the review read
+the earlier display, which placed the value near 2^(477/512), and the
+Scope paragraph lies outside the statement field, so the acceptance
+stays in force. The commissioning extraction
 carried, beyond the statement field and the Conventions and Scope
 paragraphs, this card's Area frame, How to verify, Standing, Roadmap and
 Research paragraphs; the reviewer disclosed the exposure and the grader

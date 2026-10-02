@@ -106,7 +106,12 @@ sensitive to the measured additive constant. Tier 0, elementary.
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-09-05 the third amendment was rewritten: Lemma
+D's depth-91 absorbing-tail error bound is recorded as refuted-as-stated,
+the N_occ >= 2^70.02 and >= 2^68.09 figures as conditional on a finite-net
+transfer, and the parity-cylinder floor as not held; the verification
+recorded under `evidence/verify/` (report of 2026-07-31) read the earlier
+text, which called N_occ >= 2^70.02 proved.
 
 **The way in.** The corner window is where the cycle front's
 next exclusions have a measured computational cost rather than

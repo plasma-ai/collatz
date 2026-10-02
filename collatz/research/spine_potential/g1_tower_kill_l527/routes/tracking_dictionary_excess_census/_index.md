@@ -38,6 +38,17 @@ all 16,382 words of length ≤ 13 at every position, 4,132 integer seeds to
 300 bits with both N_0 off-by-ones refuted on every seed, 8,191 prefixes'
 tracked continuations, six-way mutation controls all caught).**
 
+Two paragraphs changed after the verification recorded under
+`evidence/verify/`, which read the page as it stood on 2026-08-01. On
+2026-09-07 the saturation-demand paragraph gained the pair-rigidity
+route's author proof (tier 0) of the supply for the (6/5, 3/10, 3/20)
+family at every d₀ ≥ 24, with its explicit inequalities, where the
+earlier text named the demand as the one open input. On 2026-09-11 the
+design-fence sentence on the forecast automaton was changed from
+established to asserted, and a source-scope paragraph was added saying
+that Anashin's Theorem 4.2 alone does not establish the finite-state
+restriction. Neither change was examined by that verification.
+
 ## The dictionary (candidate lemma)
 
 Three lines from [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s carry

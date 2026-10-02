@@ -125,6 +125,10 @@ its own charged fresh-context pass (all five clauses and the whole statement
 refutation-failed), and the commissioning grader's non-author countersign
 warrants the tier-1 standing; the countersign record and the full-card
 fidelity walk executed at the row edit are held on `verification_record.md`.
+On 2026-10-02 the card's statement was compared with the whole statement
+that full-statement review of 2026-07-30 examined and found byte-identical;
+the component report of 2026-07-29 under `evidence/verify/` examined the
+draft clauses, not this statement, and is not the warrant.
 
 **Dependency standing.** The whole-statement report's dependency check
 (`evidence/verify/report.md`, part (e)) read the four consumed premises

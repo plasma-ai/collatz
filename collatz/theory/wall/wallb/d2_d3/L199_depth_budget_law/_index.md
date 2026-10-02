@@ -1,8 +1,8 @@
 ---
 name: theory/wall/wallb/d2_d3/L199_depth_budget_law
 desc: |
-  TIER 1 — independent fresh-context verification; refutation failed
-  and the whole-statement contract was met. L199 (depth-budget law):
+  TIER 0 — author-recorded: statement field reworded on 2026-09-17,
+  after the acceptance of 2026-07-27. L199 (depth-budget law):
   for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
   T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
   word plus endpoint congruence mod 2^d meets every block iff
@@ -58,7 +58,7 @@ statement: |
   at c > 1 (L200's vacuity), and the census is exhaustive at three
   scales only [map: T, q = 3]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L195]
 created: 2026-07-24T03:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -163,13 +163,22 @@ record, shared with L195/L196/L197): lemma, corollary-as-fenced, and census all
 verified, the anchor counterexample machine-confirmed, and a skeptic
 re-check ran green on the restated form. The cross-row note of that
 verification calls this row otherwise self-contained. The statement
-text was reworded to remove predecessor identifiers and stale
-standing glosses; its mathematical content is unchanged (see the
-verification record).
+field was reworded on 2026-09-17: the realization hypothesis that the
+horizon corollary says fails is named by its source, L167's recession
+reduction (P7 of its proof), in place of the bare identifier that the
+graded report's finding F2 found undefined; the rest of the field is
+unchanged in words. Under the frozen-statement rule
+(`wiki/verification.md`, Grading and claim standing) the reworded
+statement is a new frozen subject, so the acceptance of 2026-07-27
+warrants no tier for it: the card is author-recorded at tier 0, the
+reviewed statement is preserved under `evidence/assets/frozen_subject/`,
+and a blind fresh-context comparison of the reviewed statement with
+the current one, graded by a grader distinct from the comparer,
+restores the tier.
 
-**Tier 1.** The commissioning grader graded the contract-complete
-report of an isolated fresh-context reviewer (working on its own
-branch) against the frozen statement at
+**The acceptance of 2026-07-27.** The commissioning grader graded the
+contract-complete report of an isolated fresh-context reviewer
+(working on its own branch) against the frozen statement at
 pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. The verifier was
 charged to refute the whole displayed row; it restated every clause,
 attacked the horizon quantifier by exhaustive depth-forcing search
@@ -184,13 +193,17 @@ import is definitional with the definition displayed inline. The
 commissioner's verdict is refutation-failed / contract met. The
 adopted keeper legs and the graded report live at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|evidence/verify]].
+The acceptance is read at its filing and covers the statement as
+frozen there; it does not reach the field as reworded on 2026-09-17
+(see Standing).
 
 ## Roadmap
 
 - [x] Contract-complete verification outcome booked: refutation
   failed at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`;
-  tier 1 asserted by the commissioning grader (record in Standing;
-  keeper legs and graded report under `evidence/verify/`).
+  tier 1 asserted by the commissioning grader for the statement as
+  frozen there (record in Standing; keeper legs and graded report
+  under `evidence/verify/`).
 - [x] Proved: the window bijection, the guaranteed-membership budget
   k + d <= n - 1 with its sharp boundary (the anchor class holds
   exactly one member per scale), and the zero-budget horizon
@@ -201,14 +214,19 @@ adopted keeper legs and the graded report live at
   sporadic census at n in {16, 18, 20}; full 0.8 s.
 - [x] Survived the batch independent fresh-context adversarial
   verification (the boundary restatement is a recorded correction it
-  confirmed) — the warrant for the card's tier 1.
+  confirmed) — the warrant for the tier 1 the card carried until the
+  statement field was reworded on 2026-09-17.
 - [ ]
   [[research/wall/wallb/d2_d3/depth_budget_law_l199/doors/sporadic_deep_enders/_index|sporadic_deep_enders]]
   — existence of deep-ending horizon windows at unbounded scale, open in both
   directions; a proof would re-arm the jump directions sporadically against
   c = 1.
-- [ ] Whole-statement fidelity audit toward tier 2; the card stands at
-  tier 1 until then.
+- [ ] A blind fresh-context comparison of the reviewed statement
+  (`evidence/assets/frozen_subject/_index.md.txt`) with the current
+  statement field, graded by a grader distinct from the comparer,
+  restores tier 1; the card stands at tier 0 until then.
+- [ ] Whole-statement fidelity audit toward tier 2, after the tier is
+  restored.
 
 **Next:**
 

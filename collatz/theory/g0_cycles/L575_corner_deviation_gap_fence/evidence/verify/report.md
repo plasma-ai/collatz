@@ -60,14 +60,14 @@ mathematical identities. No tier motion is asserted here.
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_proof.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_refutation.md`
-  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index.md`
+  - `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/gap_bound.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/independent_caps.py`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation.md`
-  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
+  - `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/base_floors.tsv`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv`
@@ -76,7 +76,7 @@ mathematical identities. No tier motion is asserted here.
   - `math/g0_cycles/L574_corner_unit_interval_certificate/_index.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/_proof.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/_refutation.md`
-  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/_index.md`
+  - `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/_index.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/main.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/theorem_g.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/depth2.py`

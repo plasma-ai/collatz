@@ -120,6 +120,30 @@ certified corner floor t_0 (with the window's odd count); the dossier never
 recomputes floor(3^K/Delta) -- the evidence verifies the derived integer
 facts only.
 
+**Paths the record names.** The corner re-verification report
+(`evidence/verify/corner_rescope_report.md`) lists the paths it read at its
+pin under the `math/` root that preceded the move of 2026-09-04. Among them
+are evidence outputs that this repository treats as regenerate-on-demand and
+never commits (`evidence/output/`, under `wiki/anatomy.md`, Claims), removed
+with no copy kept: L573's `evidence/output/base_floors.tsv`,
+`classes.tsv.summary` and `probe.txt` (removed 2026-07-30), L574's
+`evidence/output/depth2_summary.txt` (removed 2026-09-04), L618's
+`evidence/output/_index.md` (removed 2026-08-04) and
+`evidence/output/report.json` and `python_version.txt` (removed 2026-09-04),
+and L619's `evidence/output/result.json` (removed 2026-08-04); the record names them, and no retained file answers to those paths. It also names the
+mixed-rung door's `evidence/mixed_rung/output_independent/` and
+`output_kill/` folders: their `result.json` files are retained under the
+door's `evidence/assets/mixed_rung/independent/` and `kill/`, where the
+report now points, while each folder's `_index.md` and `SHA256SUMS.txt` were
+dropped on 2026-08-04 with no copy. It also names the L618 size-law
+addendum's working tree (`leads/size_law_addendum_package/`, with its
+`evidence/size_law_135/`), which was never retained in this repository: the
+four basenames that exist under L618's `evidence/size_law_135/`
+(`_index.md`, `pairs.tsv`, `probe.py`, `result.json`) belong to the retained
+evidence and are not comparable with the files the report read, and no
+`SHA256SUMS.txt` exists there. Pages the record names that moved on
+2026-09-04 are re-pointed in it at their current homes.
+
 **Roadmap.**
 
 - Independent adversarial audit: FIRST CYCLE SURVIVED

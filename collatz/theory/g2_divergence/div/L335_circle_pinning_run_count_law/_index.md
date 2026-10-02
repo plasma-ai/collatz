@@ -357,7 +357,10 @@ matching (f) sentence and the uniform-in-j comparison argument in
 so that under the frozen-statement rule (`wiki/verification.md`, Grading and
 claim standing) the repaired statement was a new frozen statement the earlier
 record did not warrant at any tier; the record above is the fresh review of
-that repaired text. The earlier fresh-context harness retained under
+that repaired text. The repair was made on 2026-09-18, the day both records
+were filed, and the earlier record read the unrepaired text, whose (f) closing
+sentence read j^{1+eps} and "linear divergence". The earlier fresh-context
+harness retained under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|evidence/verify/]]
 (`main.py`; its lone probe failure was its verifier's own unconditional
 misreading of the in-block dichotomy fence, corrected on its side) is a leg

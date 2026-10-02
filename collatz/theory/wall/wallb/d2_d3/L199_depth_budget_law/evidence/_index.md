@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:17:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T23:03:25Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence
@@ -22,8 +22,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|verify/]]: Adopted keeper harness from the fresh-context whole-row
 verification of L199 (charged to refute; verdict refutation-failed,
-contract met — the tier-1 pass): explicit inverse construction of
-the word/endpoint bijection, closed-form budget-floor counting, the
+contract met — the acceptance of 2026-07-27): explicit inverse
+construction of the word/endpoint bijection, closed-form budget-floor
+counting, the
 anchor family at every orbit step, exhaustive depth-forcing attack
 over every coarser modulus, and a word-side DFS census reproducing
 every pinned count against the author's start-side route. Exit 0 =

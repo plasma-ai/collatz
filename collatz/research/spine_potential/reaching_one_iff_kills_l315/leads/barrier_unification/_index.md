@@ -65,6 +65,12 @@ core at that same pin was **refutation-failed** under a structurally disjoint
 scaling reproduction. The present preamble and census gate are author
 repairs; later bytes inherit neither verdict and no promotion is asserted.
 
+A premise page the second-cycle report (`evidence/verify/report.md`) read
+changed after it: on 2026-09-07 the proof page of L101 changed its verdict
+table for the literal basin form (finite K and K = infinity) from OPEN to
+WITNESS via the author-recorded L716 under its L715 premise, and reworded
+its Parts (a), (b) and 5 to cite L716; that report read the earlier text.
+
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do
 not consume L580. Any reading that makes L580's boundary instrument

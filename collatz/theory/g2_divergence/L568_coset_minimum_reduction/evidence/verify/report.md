@@ -52,7 +52,7 @@ updated: 2026-09-05T00:54:50Z
     `math/g2_divergence/div/L538_far_band_window_cap/`, and
     `math/g2_divergence/L539_chain_suffix_visit_cap/` (each `_index.md`,
     `evidence/_index.md`, and `evidence/main.py`);
-  - `math/g2_divergence/div/L341_spray_window_census/evidence/_index.md`
+  - `collatz/theory/g2_divergence/div/L341_spray_window_census/evidence/_index.md`
     and `evidence/main.py`.
 
 - **Repository-rooted frozen paths read for Subject 5:**

@@ -87,11 +87,11 @@ finding only; it moves neither a tier nor the door’s bar.
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_proof.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_refutation.md`
-  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index.md`
+  - `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/main.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/gap_bound.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/util/independent_caps.py`
-  - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/first_deviation_cap/_index.md`
+  - `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/first_deviation_cap/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/first_deviation_cap/main.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/first_deviation_cap/strip_narrowing.py`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/README.md`
@@ -101,26 +101,26 @@ finding only; it moves neither a tier nor the door’s bar.
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_refutation.md`
-  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
+  - `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/base_floors.tsv`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/classes.tsv.summary`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/output/probe.txt`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/README.md`
-  - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/_index.md`
+  - `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/_index.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/report.md`
   - `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/_index.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/_proof.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/_refutation.md`
-  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/_index.md`
+  - `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/_index.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/main.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/theorem_g.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/util/depth2.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2.tsv`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/output/depth2_summary.txt`
-  - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/_index.md`
+  - `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/_index.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/README.md`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py`
   - `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/report.md`
@@ -133,7 +133,7 @@ finding only; it moves neither a tier nor the door’s bar.
   - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/report.json`
   - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/output/python_version.txt`
   - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/README.md`
-  - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index.md`
+  - `collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index.md`
   - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/main.py`
   - `math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report.md`
   - `math/g0_cycles/L618_depth_m_collapse_identity/leads/_index.md`
@@ -157,8 +157,8 @@ finding only; it moves neither a tier nor the door’s bar.
   - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/independent_audit.py`
   - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/kill_tests.py`
   - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output/`
-  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_independent/`
-  - `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/mixed_rung/output_kill/`
+  - `collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/assets/mixed_rung/independent/`
+  - `collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/assets/mixed_rung/kill/`
   - `math/g0_cycles/L375_c1_kernel/_index.md`
   - `math/g0_cycles/L375_c1_kernel/_proof.md`
   - `math/lemmas.md`

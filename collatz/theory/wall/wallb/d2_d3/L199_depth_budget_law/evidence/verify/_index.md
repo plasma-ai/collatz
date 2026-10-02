@@ -3,8 +3,9 @@ name: theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify
 desc: |
   Adopted keeper harness from the fresh-context whole-row
   verification of L199 (charged to refute; verdict refutation-failed,
-  contract met — the tier-1 pass): explicit inverse construction of
-  the word/endpoint bijection, closed-form budget-floor counting, the
+  contract met — the acceptance of 2026-07-27): explicit inverse
+  construction of the word/endpoint bijection, closed-form budget-floor
+  counting, the
   anchor family at every orbit step, exhaustive depth-forcing attack
   over every coarser modulus, and a word-side DFS census reproducing
   every pinned count against the author's start-side route. Exit 0 =
@@ -79,9 +80,9 @@ evidence green from pinned bytes, full and quick (leg H).
 **Verdict context.** Refutation-failed with the report contract met and
 the dependency check clean — the only consumed premise is L167 at
 tier 1; the SETTING import is definitional with the definition displayed
-inline. This is the harness behind the row's tier-1 grade; the grading
-record is quoted on the claim card and the graded report is
-`report.txt`.
+inline. This is the harness behind the tier-1 grade of the statement as
+frozen at the pin; the grading record is quoted on the claim card and
+the graded report is `report.txt`.
 
 **Statement rewording after the audit.** The claim's `statement:` field
 was reworded once after this verification, to remove the bare predecessor
@@ -91,9 +92,15 @@ its proof)", the repointing that finding asked for. The audited text is
 the statement at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
 (preserved as `../assets/frozen_subject/_index.md.txt`, identical to the
 statement at revision `e5da114b8a51fbf58695844b79608aa523b9191e`, the
-last before the rewording); the reworded statement is mathematically
-identical to it -- no hypothesis, conclusion, quantifier, convention or
-constant changed -- so the audit's object is unchanged.
+last before the rewording). The rewording landed on 2026-09-17. Under
+the frozen-statement rule (`wiki/verification.md`, Grading and claim
+standing) the reworded field is a new frozen subject that this record
+does not warrant at any tier: the card is author-recorded at tier 0 from
+that date, and the tier returns on a blind fresh-context comparison of
+the preserved statement with the current one, graded by a grader
+distinct from the comparer. That no hypothesis, conclusion, quantifier,
+convention or constant changed is the author's reading, for that
+comparison to check, not a finding of this record.
 
 **Running it.** `bash run_all.sh` (exit 0 = all legs pass; exact integer
 arithmetic in every leg; per-leg rerun instructions in each header).

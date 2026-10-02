@@ -202,7 +202,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L196 | [four family farkas](theory/wall/wallb/d2_d3/L196_four_family_farkas/_index.md) | wall | proved | 0 |  |
 | L197 | [entry blindness](theory/wall/wallb/d2_d3/L197_entry_blindness/_index.md) | wall | proved | 0 |  |
 | L198 | [coupled perk sweep](theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index.md) | wall | proved | 0 |  |
-| L199 | [depth budget law](theory/wall/wallb/d2_d3/L199_depth_budget_law/_index.md) | wall | proved | 1 |  |
+| L199 | [depth budget law](theory/wall/wallb/d2_d3/L199_depth_budget_law/_index.md) | wall | proved | 0 |  |
 | L200 | [beyond horizon](theory/wall/wallb/d2_d3/L200_beyond_horizon/_index.md) | wall | proved | 0 |  |
 | L201 | [threshold table](theory/wall/wallb/d2_d3/L201_threshold_table/_index.md) | wall | proved | 0 |  |
 | L202 | [schedule uniform kill](theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index.md) | wall | proved | 0 |  |
@@ -437,7 +437,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L582 | [finite word convergent completion](theory/g2_divergence/div/L582_finite_word_convergent_completion/_index.md) | g2_divergence | proved | 0 | `Collatz.L582.claim` |
 | L583 | [canonical word values form all scale](theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index.md) | g2_divergence | proved | 0 |  |
 | L584 | [canonical word values form all scale](theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md) | g2_divergence | refuted | 0 |  |
-| L585 | [regular variation capacity package](theory/g2_divergence/L585_regular_variation_capacity_package/_index.md) | g2_divergence | proved | 1 |  |
+| L585 | [regular variation capacity package](theory/g2_divergence/L585_regular_variation_capacity_package/_index.md) | g2_divergence | proved (stale) | 1 |  |
 | L586 | [recorded transport pair form](theory/wall/foundations/L586_recorded_transport_pair_form/_index.md) | wall | proved | 1 |  |
 | L587 | [single seam shell all magnitudes](theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index.md) | g0_cycles | open |  |  |
 | L588 | [corner window word faithfulness](theory/g0_cycles/L588_corner_window_word_faithfulness/_index.md) | g0_cycles | open |  |  |
