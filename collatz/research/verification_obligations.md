@@ -289,7 +289,7 @@ candidacy is not an open literature target.
 
 | Claim | Existing standing | Owed |
 | --- | --- | --- |
-| L3 | Whole row tier 0, kernel-checked: the whole-statement fidelity examination and accepted grade are retained, the promotion decision's tier-2 warrant lapsed when the Lean subtree changed, and the earlier refutation review is unretained | Either route back up: a fresh retained refutation review for tier 1, or a fresh non-author clean-checkout gate with a fresh decision for tier 2 |
+| L3 | Whole row tier 0, kernel-checked: the whole-statement fidelity examination and accepted grade are retained, the promotion decision's tier-2 warrant lapsed when the Lean subtree changed and a gold keeper subject file was edited on 2026-10-01, and the earlier refutation review is unretained | Either route back up: a fresh retained graded refutation review for tier 1, or the gold file's edit recorded in the record's transformation list, then a fresh non-author clean-checkout gate with a fresh decision for tier 2 |
 | L302 | Whole row tier 0, `proved (stale)`: its supply was repointed onto L571 and whole-row re-verification is owed; no Lean surface | Independent re-verification of the whole row against the reconstruction it binds to |
 | L303 | Whole row tier 0, `proved (stale)`: a fragment-survival dependent of refuted L204 under the marking rule; no Lean surface | Independent re-verification of the dependent whole, which alone lifts the stale mark |
 

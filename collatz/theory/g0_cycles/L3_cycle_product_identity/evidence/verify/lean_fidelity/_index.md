@@ -38,9 +38,11 @@ scope and qualifications.
 [The non-author decider's decision](promotion/DECISION.json) applied the
 retained whole-statement fidelity finding and accepted distinct grade after
 confirming the grader's filing conditions, and warranted tier 2 while the
-Lean subtree it named stood unchanged; the subtree has changed since, so tier
-2 waits on a fresh non-author clean-checkout gate and a fresh decision. This
-filing adds no examination or verification run.
+Lean subtree it named and the retained evidence stood as filed; the subtree
+has changed since and the gold keeper subject file
+`assets/examiner/keeper/subject/ASSIGNMENT_DRAFT.md` was edited on 2026-10-01,
+so tier 2 waits on a fresh non-author clean-checkout gate and a fresh
+decision. This filing adds no examination or verification run.
 
 ## Clean gate and promotion
 

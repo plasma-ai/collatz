@@ -124,9 +124,15 @@ above remains separate.
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md)
 (Legendre's criterion cited classically). Kernel-checked and recorded by its
-author (tier 0): the Lean subtree has changed since the non-author
+author (tier 0): the non-author
 [promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
-was issued, so by that decision's own terms tier 2 needs a fresh non-author
+of 2026-09-14 held only while the Lean subtree, the retained evidence, and the
+statement and Lean field stayed as filed. The Lean subtree has changed since
+2026-09-17 (comments in 72 modules, an unimported module deleted, the audit
+program, gate scripts and fixtures, the manifest's compiler fields and this
+claim's Lean README) without touching L3's declaration modules, statement
+surface or import closure, and a gold keeper subject file was edited on
+2026-10-01, so by the decision's own terms tier 2 needs a fresh non-author
 clean-checkout gate and a fresh decision, and the earlier refutation review
 this card describes confers no tier because its report, grade and exact
 reviewed inputs are not retained. The retained whole-statement fidelity
@@ -180,9 +186,9 @@ time, and the non-author decider's
 [separate promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
 found the grader's filing conditions met and warranted tier 2 while that
 Lean subtree, the statement and Lean field, and the retained evidence as
-filed remained unchanged; the subtree has changed since, so the warrant has
-lapsed and tier 2 waits on a fresh non-author clean-checkout gate and a
-fresh decision. The exact decision preserves the disclosed independence,
+filed remained unchanged; the subtree has changed since and a gold keeper
+subject file was edited on 2026-10-01, so the decision no longer holds and
+tier 2 waits on a fresh non-author clean-checkout gate and a fresh decision. The exact decision preserves the disclosed independence,
 role and interpretation limits. The decider was also the lifecycle
 operator, distinct from the examiner, grader and author; the decision
 discloses the shared model family with the grader. The gate checked
@@ -206,13 +212,15 @@ and the frontier beyond its convergent window (iv) belongs to the
 Hercher-style block arguments, not to this card. The retained whole-statement
 fidelity finding, completed non-author clean gate and non-author promotion
 decision are filed; the tier they warranted lapsed with the Lean subtree they
-named, and the card stands at tier 0 until a fresh non-author clean-checkout
-gate and a fresh decision.
+named and with the gold keeper file edited on 2026-10-01, and the card stands
+at tier 0 until a fresh non-author clean-checkout gate and a fresh decision.
 
-- [ ] Tier 2 restored: a fresh non-author clean-checkout gate and a fresh
-  decision on the current Lean subtree (or a fresh retained refutation review
-  for tier 1); the whole-statement fidelity examination and accepted distinct
-  grade are retained with their exact subject and disclosed limits.
+- [ ] Tier 2 restored: the edited gold keeper file's edit recorded in the
+  record's transformation list, then a fresh non-author clean-checkout gate of
+  the current Lean subtree and a fresh decision (or a fresh retained graded
+  refutation review for tier 1); the whole-statement fidelity examination and
+  accepted distinct grade are retained with their exact subject and disclosed
+  limits.
 - [x] Evidence green: the exact product identity on all four known
   cycles, certified-enclosure approximation and convergent checks, the
   negative sign flips.

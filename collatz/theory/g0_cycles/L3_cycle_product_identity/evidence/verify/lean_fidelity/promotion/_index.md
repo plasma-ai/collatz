@@ -35,9 +35,12 @@ filed the decision mechanically. The decision's validity predicate requires
 that Lean subtree, the statement and Lean field, and the retained evidence as
 filed to remain unchanged, the integrator's records carrying later editions
 only when their own transformation lists disclose every change. The Lean
-subtree has changed since, so the decision no longer warrants the tier and L3
-stands at tier 0 until a fresh non-author clean-checkout gate and a fresh
-decision.
+subtree has changed since, and the gold keeper subject file
+`assets/examiner/keeper/subject/ASSIGNMENT_DRAFT.md` was edited on 2026-10-01
+while the examiner's `RETENTION.json` still lists it as exact, so the decision
+no longer warrants the tier and L3 stands at tier 0 until that edit is
+recorded in the record's transformation list, then a fresh non-author
+clean-checkout gate and a fresh decision.
 
 The [gate summary](CLEAN_GATE_SUMMARY.md) is the receipt of the validator's
 gate run of 2026-09-14, citing the gated commit, its paths and the toolchain
