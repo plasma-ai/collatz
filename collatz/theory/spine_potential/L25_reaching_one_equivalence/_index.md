@@ -64,7 +64,7 @@ instantiates at (Z_{>=1}, T, 1) and (odd Z_{>=1}, Syr, 1). Tier 1 on a
 graded independent review whose acceptance, written conditional on L24's
 tier, is in force from this landing; the card cites the grade and asserts no
 tier of its own. The record is retained under
-[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]]:
+[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 at subject revision 01e88d5a0 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`), reading the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` with L24's statement field and
@@ -84,7 +84,7 @@ in the live ledger", L24's acceptance filed and its tier recorded first. That
 condition is met at this landing: L24 moves to tier 1 on its own graded
 refutation-charge review at the same subject revision, filed under its card
 at
-`collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review_01e88d5a0/`,
+`collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/`,
 and the two rows move in the order L24, then L25, recorded here and on the
 record. An accepted review is read at its filing, and a grade written
 conditional on a premise's tier is governed by its condition: should L24
@@ -132,7 +132,7 @@ declaration.
 - [x] Tier 1: the fresh-context refutation-charge review of the whole
   statement at 01e88d5a0 (verdict refutation-failed) and its PASS grade
   asserting tier 1 behind L24 are retained under
-  `evidence/verify/refutation_review_01e88d5a0/` with the reviewer's two
+  `evidence/verify/refutation_review/` with the reviewer's two
   legs, their logs and the grader's spot-check; the grade's condition is
   met with L24 at tier 1, promoted first.
 - [ ] Tier 2: needs a record filed under `evidence/verify/` of an

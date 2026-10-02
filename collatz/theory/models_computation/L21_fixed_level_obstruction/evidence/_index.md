@@ -20,7 +20,7 @@ updated: 2026-09-18T14:16:56Z
 
 [[theory/models_computation/L21_fixed_level_obstruction/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/_index|verify/]]: Verification lane for L21: refutation_review_c4f6a0b77/, the record of
+[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/_index|verify/]]: Verification lane for L21: refutation_review/, the record of
 the graded fresh-context refutation-charge review at c4f6a0b77 (verdict
 refutation-failed; grade PASS, tier 1 in force, with the realization
 witness added to the proof page as the grade's first condition), which

@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify
 desc: |
-  L611's verification lane: refutation_review_73184abac/ holds the
+  L611's verification lane: refutation_review/ holds the
   retained record of the independent pass on the repaired row (report with
   verdict refutation-failed, the reviewer's disjoint leg, the separately
   spawned grader's grade PASS asserting tier 1, the author-node booking
@@ -21,7 +21,7 @@ updated: 2026-09-19T01:07:53Z
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/_index|refutation_review_73184abac/]]: The retained record of L611's independent post-repair verification at
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index|refutation_review/]]: The retained record of L611's independent post-repair verification at
 73184abac, from git history: the reviewer's report on the five-row batch
 (L611 third; verdict refutation-failed) with its disjoint L611 leg, run
 sheet and inputs, and the separately spawned grader's grade (PASS, tier
@@ -31,7 +31,7 @@ retained; a fresh grader ruled the read-set exposure immaterial.
 
 ***
 
-The verification lane for L611. `refutation_review_73184abac/` is the
+The verification lane for L611. `refutation_review/` is the
 record of the independent post-repair pass on the repaired row at subject
 revision `73184abac139bc17170eb233fae1fc499986b086`; its filing page names
 the paths read, quotes the verdict and the grade, identifies the reviewer

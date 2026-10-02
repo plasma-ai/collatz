@@ -20,7 +20,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/wall/drift/L134_depth_capacity_ledger/evidence/main.py|main.py]]: ...
 
-[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/_index|verify/]]: Independent verification records for L134: refutation_review_4b32b39b7/
+[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/_index|verify/]]: Independent verification records for L134: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and five planted controls,

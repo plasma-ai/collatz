@@ -19,11 +19,11 @@ updated: 2026-09-19T02:29:57Z
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/_index|verify/]]: Independent verification records for L521: refutation_review_4b32b39b7/
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/_index|verify/]]: Independent verification records for L521: refutation_review/
 holds the review of the statement frozen at 4b32b39b7 (verdict
 refuted-as-stated on clause [d1] alone; grade PASS, no tier asserted),
 whose specified repair is the current statement;
-refutation_review_715492558/ holds the review of that repaired statement
+refutation_review_2/ holds the review of that repaired statement
 (verdict refutation-failed; grade PASS, tier 1 asserted) -- the record
 the card's tier 1 cites. Both by fresh-context sessions named by role
 and model.

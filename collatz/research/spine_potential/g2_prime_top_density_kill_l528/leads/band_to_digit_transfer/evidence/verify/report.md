@@ -24,7 +24,7 @@ verdict. Their scope remains the historical frozen subject.
 batch report of the independent fresh-context verification. It was tracked at
 that commit and removed with the runtime records at
 `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04). The original contains
-1,258 lines. Its [readable copy](assets/original_report_048ffdbd.md) is held at
+1,258 lines. Its [readable copy](assets/original_report.md) is held at
 the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification
 home, which records the copy’s substitutions]]. The readable copy names the

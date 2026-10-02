@@ -169,7 +169,7 @@ refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, the grade's three conditions, and the
 dependency rows as read and as live. The review ran eleven attacks: the
@@ -227,8 +227,8 @@ an edit to a reviewed byte, disclosed here when made or reviewed on its
 own. The grade's first condition: the two premises L32 (the class
 definition and its derived statistics, consumed in part (c)) and L33
 (Lemma M's j = 1 form, load-bearing in the Ax3 budgets) were accepted at
-their own records (`evidence/verify/refutation_review_01e88d5a0/` on L32,
-`evidence/verify/refutation_review_c4f6a0b77/` on L33) before this
+their own records (`evidence/verify/refutation_review/` on L32,
+`evidence/verify/refutation_review/` on L33) before this
 acceptance, and stood at tier 1 with no stale mark in the live ledger at
 this filing; if either later falls to tier 0 for want of a retained
 record rather than by refutation, this acceptance stays in force and this
@@ -257,7 +257,7 @@ walled by exact counterexample;
 dormant, resolved off-page in both directions) are folded into the standing
 prose.
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, eleven attacks and verdict refutation-failed,
   the reviewer's program and eight planted controls with their outputs,

@@ -192,7 +192,7 @@ record -- report, grade, the reviewer's `independent_checks.py` and
 `planted_controls.py`, the six controls as unified diffs against the frozen
 `evidence/main.py` with their outputs, the grader's `grader_check.py`, and the
 outputs captured at filing -- is retained under
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_149450573/_index|evidence/verify/refutation_review_149450573/]],
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the grade's six conditions and how each is met, the
 dependency rows as read and as live, the rerun line, interpreter and exit code
@@ -325,7 +325,7 @@ review (reviewer: fresh-context session, Claude Fable 5.1; `report.md`), graded
 (Claude Fable 5.1; `grade.md`), distinct from author and reviewer; the record --
 report, grade, the reviewer's attacks, probes and planted controls, the grader's
 check, and the outputs captured at filing -- is retained under
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, and the dependency rows as read and as live.
 Refuted: the statement field's "negative exactly when b > 0", false for
@@ -438,7 +438,7 @@ v2(0) = +infinity is the standard value). The record -- report, grade, the
 reviewer's leg and two witness scripts, the five planted controls as diffs
 against the frozen `evidence/main.py` with the reviewer's logs, the grader's
 check, and the outputs captured at filing -- is retained under
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_715492558/_index|evidence/verify/refutation_review_715492558/]],
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, and the dependency rows as read and as live. The
 grade's condition 3 repairs are made at the `149450573` landing as a new
@@ -523,20 +523,20 @@ shadow entries is allowed to claim]].
   the sign remark restricted to a > 0, the d_1 > v_1 qualifier on genuine
   re-entries and orbit positivity for a > 0 and a + b > 0, from the earlier
   repair), under the verification contract, filed under
-  `evidence/verify/refutation_review_149450573/`: the report (subject revision
+  `evidence/verify/refutation_review_3/`: the report (subject revision
   149450573, paths, scope, twenty-one attacks, independence section, parts
   (a)-(e)) with verdict refutation-failed, and a distinct grader's grade PASS
   with tier 1 asserted; the reviewer's leg `independent_checks.py`, the six
   planted controls as diffs against the frozen evidence with their outputs (each
   caught, exit 1) and the grader's check `grader_check.py` retained, with the
   outputs captured at filing. The graded review at `715492558` under
-  `evidence/verify/refutation_review_715492558/` (verdict as written
+  `evidence/verify/refutation_review_2/` (verdict as written
   refutation-failed, Finding 1 deferred to the grader; grade FAIL on the verdict
   category only, the explicitness side clause ruled refuted-as-stated; no tier
   asserted) covers the text repaired after `4b32b39b7`, not the current text,
   and its grade "does not pre-accept that outcome, although the record supports
   it"; the earlier graded review at `4b32b39b7` under
-  `evidence/verify/refutation_review_4b32b39b7/` (verdict refuted-as-stated on
+  `evidence/verify/refutation_review/` (verdict refuted-as-stated on
   two side clauses; grade PASS, no tier asserted) covers the text before that
   repair.
 - [ ] Items arising from the reviews' findings, not applied; an edit to a

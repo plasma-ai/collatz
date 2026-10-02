@@ -116,13 +116,13 @@ written conditional on its premises' tiers, is in force from this landing;
 the card cites the grade and asserts no tier of its own. Two fresh-context
 reviews of the repaired statement at subject revision bfff36c3 are retained
 under this claim's `evidence/verify/`. The first,
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/_index|refutation_review_bfff36c3_cycle1/]],
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/_index|refutation_review_cycle1/]],
 is a focused record carrying no tier: the reviewer (fresh-context session,
 Claude Fable 5.1) returned refutation-failed, and the grader (separately
 spawned fresh-context session, Claude Fable 5.1) recorded WITHHELD on an
 isolation boundary -- the reviewer's disclosed over-read of this card's
 body -- not on the mathematics, which it found sound. The second,
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle2/_index|refutation_review_bfff36c3_cycle2/]],
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle2/_index|refutation_review_cycle2/]],
 is the record of standing: on a tightened read set that excluded this
 card's body, the first-cycle report and every grade, the reviewer
 (fresh-context session, Claude Fable 5.1; `report.md`) re-derived THEOREM U
@@ -158,11 +158,11 @@ acceptance stayed out of force and the row author-recorded through
 44a692135; the filing page records the rows read. The condition is met at
 this landing. L379 reads tier 1 on the regrade of its refutation-charge
 review at subject a9fa24a6a, filed under its card at
-`collatz/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review_a9fa24a6a/`
+`collatz/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/`
 (promoted in the order L328, L376, L379); L579 reads tier 1 on the blind
 re-review at subject 0633fa431 (verdict refutation-failed), filed under its
 card at
-`collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/`
+`collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/`
 with its grade's conversion condition met in the same landing, in the order
 L29, L379, L579; L577 reads tier 1 on its own record. So the acceptance is
 in force in the order L577, L579, then L594, recorded here and on the

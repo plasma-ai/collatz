@@ -158,7 +158,7 @@ whose pass adjudicated the pre-repair statement refuted-as-stated — a record
 of an earlier statement's refutation, which asserts no tier for this one. The
 reports of both pre-repair passes, each with an L580 section returning
 refuted-as-stated, are filed as context into
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/_index|L577's
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/_index|L577's
 record folder]] (`pre_repair_report.md` and `report.md`, reduced on filing
 to L577's sections, this card's sections cut to their headings and verdict
 words); they are filed for

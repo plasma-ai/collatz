@@ -16,7 +16,7 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/spine_potential/L25_reaching_one_equivalence/evidence/main.py|main.py]]: ...
 
-[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/_index|verify/]]: Independent verification records for L25: refutation_review_01e88d5a0/
+[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/_index|verify/]]: Independent verification records for L25: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed)
 with its independent leg, its planted controls and their logs, and the

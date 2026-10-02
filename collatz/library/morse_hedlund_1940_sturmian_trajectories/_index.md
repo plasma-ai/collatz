@@ -266,7 +266,7 @@ absorb their intercept quantifier through the same window, written
 n + h_{m+1} + h_m − 1 "(Morse-Hedlund recurrence function)"; L583's
 verification report and the original report preserved under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's verification home]]
-(`assets/original_report_50226448.md`) name "the complete classical
+(`assets/original_report.md`) name "the complete classical
 Morse–Hedlund recurrence theorem" as the alternative reading of that
 step. Research:
 [[research/g1_tower/shared_break_ledger_l428/leads/quantized_record_improvement/_index|quantized_record_improvement]]

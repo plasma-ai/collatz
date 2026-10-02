@@ -249,7 +249,7 @@ is custody only and asserts no tier and no refutation: the second pass's
 keeper legs `l201_anchor_leg.py` and `exactlog2.py`, the first pass's
 `leg_a_disjoint.py` (its report was graded void on a reporting-ceremony
 omission), and the plain-file snapshot of the reviewed pages at the pin
-under `evidence/assets/frozen_subject_c4f63274/`.
+under `evidence/assets/frozen_subject/`.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
 pass by the same second verifier.  That batch verification supplied no

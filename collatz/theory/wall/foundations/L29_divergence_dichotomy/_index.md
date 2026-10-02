@@ -123,7 +123,7 @@ graded **PASS** with tier 1 asserted by a separately spawned
 fresh-context grader (Claude Fable 5.1); the record — report, grade,
 the reviewer's two runnable legs, the grader's spot-check and the
 materiality ruling on the read-set exposure — is retained under
-[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/_index|evidence/verify/refutation_review_cf5c9132f/]],
+[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 and this card records the tier citing that grade, asserting none of its
 own. Through a defect in the commissioning extraction, since repaired
 (the extraction now ends at the Conventions paragraph), the reviewer's
@@ -160,7 +160,7 @@ filed with it; no other record is retained under `evidence/verify/`.
 - [x] Tier 1: an independent fresh-context refutation-charge review of
   the whole statement at cf5c9132f, graded PASS with tier 1 asserted by
   a separate grader, is retained under
-  `evidence/verify/refutation_review_cf5c9132f/` with the report, the
+  `evidence/verify/refutation_review/` with the report, the
   grade, the reviewer's two runnable legs, the grader's spot-check and
   the materiality ruling on the read-set exposure.
 - [x] Machine evidence green in quick and full modes; the unbounded

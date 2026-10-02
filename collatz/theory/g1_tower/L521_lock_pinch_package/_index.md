@@ -180,7 +180,7 @@ was reviewed under the refutation charge by a fresh-context reviewer
 (fresh-context session, Claude Fable 5.1) and graded by a separately
 spawned fresh-context grader (Claude Fable 5.1), neither the author;
 the record is filed under
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_715492558/_index|evidence/verify/refutation_review_715492558/]]
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]
 (`report.md`, `grade.md`, the reviewer's two programs, the grader's
 check, nine planted controls as diffs against the frozen evidence
 beside the unmodified copy's log, and the outputs captured at filing).
@@ -249,7 +249,7 @@ History by revision. The statement as frozen at 4b32b39b7 was reviewed
 under the same charge by a fresh-context reviewer (Claude Fable 5.1)
 and graded by a separately spawned fresh-context grader (Claude Fable
 5.1), neither the author; the record is filed under
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]]
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 (`report.md`, `grade.md`, the reviewer's two programs and three
 planted controls, the grader's check, the outputs captured at that
 filing). Its verdict was **refuted-as-stated** on clause [d1] alone:
@@ -356,14 +356,14 @@ tower-shaped divergence scenario the ledger and forge confront]].
 
 - [x] The refutation-charge review of the statement frozen at
   4b32b39b7 is filed under
-  `evidence/verify/refutation_review_4b32b39b7/` with its report,
+  `evidence/verify/refutation_review/` with its report,
   grade, legs and planted controls; its refutation of the frozen
   [d1] is repaired in the statement and proof and disclosed in
   Standing.
 - [x] Tier 1: the fresh blind refutation-charge review of the
   statement as repaired after 4b32b39b7 ([d1] carrying the minimality
   hypothesis, with the three label repairs), frozen at 715492558, is
-  filed under `evidence/verify/refutation_review_715492558/` with its
+  filed under `evidence/verify/refutation_review_2/` with its
   report (subject revision, paths, scope, verdict, independence
   section, parts (a)-(e)), a distinct grader's grade, legs and planted
   controls; verdict refutation-failed, grade PASS, tier 1 asserted;

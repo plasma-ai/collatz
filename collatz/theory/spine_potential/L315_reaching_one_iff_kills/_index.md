@@ -79,7 +79,7 @@ Quot.sound; no sorry, no native_decide). Its kernel statement is literally
 L528.statement)`: the equivalence between the charter conjecture and the
 conjunction of the L526, L527 and L528 statement shells. The independent
 whole-statement fidelity audit of that declaration is retained under
-[[theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity_bfff36c3/_index|evidence/verify/statement_fidelity_bfff36c3/]]:
+[[theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
 at subject revision bfff36c3 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) audited the declaration's type against this
 statement field with its `[map: C/T]` convention and the L526, L527 and
@@ -134,7 +134,7 @@ chapter's three kill shells, which stay open by design]].
   `Collatz.L315.claim` at subject revision bfff36c3 -- the reviewer's
   report (refutation-failed), the separate grader's grade (PASS, tier 2
   asserted) and the non-author clean-checkout Lean gate at filing -- is
-  filed under `evidence/verify/statement_fidelity_bfff36c3/`.
+  filed under `evidence/verify/statement_fidelity/`.
 - [ ] A fresh non-author clean gate of the current Lean tree, cited by a
   decision that applies the filed grade, so the warrant covers it.
 - [x] The assembly is anchor-free: the

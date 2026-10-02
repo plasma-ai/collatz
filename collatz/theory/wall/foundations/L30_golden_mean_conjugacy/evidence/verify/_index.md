@@ -1,7 +1,7 @@
 ---
 name: theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify
 desc: |
-  Independent verification records for L30: refutation_review_c4f6a0b77/
+  Independent verification records for L30: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed)
   with its leg and seven planted controls, and the separate grader's grade
@@ -17,7 +17,7 @@ updated: 2026-09-18T13:39:38Z
 
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/_index|..]]
 
-[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review_c4f6a0b77/_index|refutation_review_c4f6a0b77/]]: Independent refutation-charge whole-claim review of L30 at subject
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L30 at subject
 revision c4f6a0b77: the reviewer's report (verdict refutation-failed;
 four findings, none load-bearing) and the separate grader's grade (PASS;
 the tier-1 acceptance), both by fresh-context sessions identified by role
@@ -27,7 +27,7 @@ reviewer's read-set exposure; the record L30's tier 1 cites.
 
 ***
 
-The verification lane for L30. `refutation_review_c4f6a0b77/` is the record
+The verification lane for L30. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement, proof and author
 evidence as they stand at `c4f6a0b77`; its filing page names the subject
 revision and paths, quotes the verdict and the grade, identifies the

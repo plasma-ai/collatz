@@ -82,7 +82,7 @@ is complete, uses no more than the stated hypotheses, and survives the hand
 and machine counterexample searches), graded **PASS** by a separately
 spawned fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer, who asserted tier 1; the record is retained under
-[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency reading. The review
 re-derived every proof step and gave an independent direct proof by
@@ -148,7 +148,7 @@ only on tier 2 and on two non-blocking wording repairs.
 - [x] Proved by the self-contained minimal-counterexample argument in
   [_proof.md](_proof.md); the kernel declaration `Collatz.L24.claim`
   passes the axiom audit.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   independent leg and planted controls, and the grade PASS by a grader

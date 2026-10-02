@@ -120,7 +120,7 @@ an independent fresh-context refutation-charge review at revision
 `a9fa24a6a` (reviewer: fresh-context session, Claude Fable 5.1),
 graded **PASS** by a separately spawned fresh-context grader (Claude
 Fable 5.1); the record is retained under
-[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]],
+[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer
 and the grader by role and model, and the dependency rows read. The
 reviewer disclosed that displaying the card whole exposed its body
@@ -194,7 +194,7 @@ residual collapse and the sqrt-height cost law]].
 - [x] Proved: clause (a) elementary end-to-end below the fence
   (kappa = 57 integer-optimal; 56 fails at q_13), clause (b) through
   the L328 depth law; evidence green at the stated bounds.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_a9fa24a6a/`
+- [x] Tier 1: filed at `evidence/verify/refutation_review/`
   -- the subject revision and paths, the fresh-context reviewer's
   report with its restatement, attacks and verdict refutation-failed,
   the reviewer's leg with its recorded output, and the grade PASS by a

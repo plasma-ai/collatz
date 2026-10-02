@@ -32,7 +32,7 @@ records from the tree, and the report never had a home in the corpus proper
 (theory, research, library), which is why it is filed here. The original is
 1291 lines; the index beside this page records its source path and the
 command that reads it from the repository history. The readable copy
-`evidence/verify/assets/original_report_50226448.md` differs from it by the
+`evidence/verify/assets/original_report.md` differs from it by the
 disclosed substitutions its index records and sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first subject's claim, whose index records the provenance

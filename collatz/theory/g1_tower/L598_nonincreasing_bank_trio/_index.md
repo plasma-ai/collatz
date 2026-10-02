@@ -188,7 +188,7 @@ the consumed L577 row is read live at tier 1 (the batch
 dependency-ordered verify pass ran and booked it). The statement's
 gloss "L379, tier 1" records the standing L379 held until 5155ab64
 lowered it; L379 has since returned to tier 1 on the record filed under
-its `evidence/verify/refutation_review_a9fa24a6a/`. Nothing here
+its `evidence/verify/refutation_review/`. Nothing here
 promotes.
 
 ## Roadmap

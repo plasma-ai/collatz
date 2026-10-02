@@ -56,7 +56,7 @@ regime — and the budget side
 stated finite censuses and engineered prefixes and proving no divergence
 statement; [[theory/g1_tower/L521_lock_pinch_package/_index|L521]] tier 1 (on
 the acceptance record under its card's
-`evidence/verify/refutation_review_715492558/`), whose divergent clauses are
+`evidence/verify/refutation_review_2/`), whose divergent clauses are
 fenced to anchored windows and which explicitly does not kill re-anchored
 DEEP-TOP; the financing caps of
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]], tier read live).

@@ -137,7 +137,7 @@ survived an independent fresh-context refutation-charge review at revision
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
-[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency row read. The review
 re-derived the heavy-word count bound as an exact combinatorial inequality
@@ -182,7 +182,7 @@ strongest recorded attack
 ([[research/g2_divergence/b2/class_a_statistics_l32/doors/c2_slack_allocation/_index|c2_slack_allocation]])
 are folded into the standing prose.
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   programs and six planted controls with outputs captured at filing, and

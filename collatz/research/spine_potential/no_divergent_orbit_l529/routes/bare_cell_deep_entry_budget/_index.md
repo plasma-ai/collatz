@@ -37,7 +37,7 @@ Composition note: the three readings that share `1/(log2 3 − 1)` are not
 independent — they are one budget read three ways. The archimedean growth
 budget is exact and already held (L31(i)–(ii) log accounting, tier 1;
 L521's IDENTITY, tier 1 on the acceptance record under its card's
-`evidence/verify/refutation_review_715492558/`; L11's affine-block
+`evidence/verify/refutation_review_2/`; L11's affine-block
 mechanism, tier 0), and each reading spends it against a different
 2-adic demand: entry depth here, block divisibility on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]],

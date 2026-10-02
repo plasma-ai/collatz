@@ -111,7 +111,7 @@ tier 1 asserted by a separately spawned fresh-context grader (Claude Fable
 5.1), distinct from author and reviewer; the record -- report, grade, the
 reviewer's leg and five planted controls with their recorded outputs, and
 the grader's third route with its output -- is retained under
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency row read; this card
 records the tier citing that grade (`grade.md`) and the report
@@ -168,7 +168,7 @@ template are already their own claims
 ([[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]] and
 [[theory/g2_divergence/c1/L36_child_count_identity/_index|L36]]). Open:
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
   reviewer's leg and five planted controls with their recorded outputs,

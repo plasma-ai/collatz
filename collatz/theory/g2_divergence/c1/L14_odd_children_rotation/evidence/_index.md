@@ -18,7 +18,7 @@ updated: 2026-09-18T22:31:09Z
 
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/_index|verify/]]: Independent verification records for L14: refutation_review_4b32b39b7/
+[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/_index|verify/]]: Independent verification records for L14: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 4b32b39b7 -- the reviewer's report with its runnable
 independent leg, a cross-check of the author's shape routine and twelve

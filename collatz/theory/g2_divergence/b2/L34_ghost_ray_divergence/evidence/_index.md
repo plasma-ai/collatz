@@ -21,7 +21,7 @@ updated: 2026-09-18T21:15:24Z
 
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/_index|verify/]]: Independent verification records for L34: refutation_review_4b32b39b7/
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/_index|verify/]]: Independent verification records for L34: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable leg and eight planted controls,

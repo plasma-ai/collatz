@@ -165,7 +165,7 @@ contract-complete report of the isolated fresh-context verifier against the
 whole five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  That pin is not in this
 repository's history; the row it froze is preserved as plain files under
-`evidence/assets/frozen_subject_55465184/`, each mapped to its original path
+`evidence/assets/frozen_subject/`, each mapped to its original path
 by `provenance.json` there, and the card at that pin read tier 0.  The
 verifier was charged to refute; it read only bytes extracted from that pin by
 `git archive`, was isolated from the author from first orientation to filing,

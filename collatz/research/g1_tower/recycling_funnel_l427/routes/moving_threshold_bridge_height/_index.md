@@ -49,7 +49,7 @@ this route.
 The standing rows are read at their live tiers: L577, L328, L29, L379,
 L579, and L134 are tier 1; L578 and L580 are tier 0 (at a9fa24a6a they
 read tier 1); L381 is tier 0 and L521 is tier 1 (on the acceptance
-record under its card's `evidence/verify/refutation_review_715492558/`).
+record under its card's `evidence/verify/refutation_review_2/`).
 Everything new on this page is author-recorded only.
 
 ## 1. The W-uniform endpoint law

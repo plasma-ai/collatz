@@ -205,7 +205,7 @@ grader (Claude Fable 5.1), distinct from author and reviewer; the record —
 report, grade, the reviewer's standard-library leg and eleven mutants of
 the author evidence, with the outputs captured at filing — is retained
 under
-[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, the dependency rows read, and the
 reviewer's one read-set exposure (twenty one-line fragments of
@@ -325,7 +325,7 @@ the reviewer's leg does).
   2^60 > 6^23, the load-bearing caveats, and the discriminating
   cousin displays, every constant behind an exact integer
   certificate.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` —
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` —
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, eleven attacks and verdict refutation-failed, the
   reviewer's leg and eleven mutants of the author evidence with the

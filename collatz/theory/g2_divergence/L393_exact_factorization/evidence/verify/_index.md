@@ -82,7 +82,7 @@ assignment), and the path of
 the review contract the verifiers read, `wiki/nodes/verify.md`, carries
 a one-line gloss naming its surviving law, `wiki/verification.md`.
 
-`assets/batch_report_2ea1eea7.md` is the five-claim batch fresh-context
+`assets/batch_report.md` is the five-claim batch fresh-context
 verification report whose Subject 1 is the repaired (a)+(b) statement at
 pin `97dee8c3ceefca73a2079e4a4250a6d240d02449` (verdict
 refutation-failed) and whose Subject 5 audits L582's verification record.
@@ -113,7 +113,7 @@ Subject 5's dependency check (original lines 2044–2045), keeping the read
 by commit and path; and writes "the verifier's venv" for the vehicle's
 venv (original line 358).
 
-`assets/regrade_report_6b3e19e1.md` is the report of the separate
+`assets/regrade_report.md` is the report of the separate
 fresh-context verification of the repaired (a)+(b) statement at pin
 `363fde285d4b853069cfe1c820ea5d7b50278498` (verdict
 refutation-failed; disjoint harness; blind to the first cycle),

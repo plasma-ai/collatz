@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify
 desc: |
-  Independent verification records for L55: refutation_review_4b32b39b7/
+  Independent verification records for L55: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed)
   with its attack leg and seven planted controls, and the grade (PASS; the
@@ -20,7 +20,7 @@ updated: 2026-09-18T21:00:00Z
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L55 at subject revision
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L55 at subject revision
 4b32b39b7: the reviewer's report (verdict refutation-failed; four findings,
 none load-bearing) and the separate grader's grade (PASS; the tier-1
 acceptance in force from its filing), both by fresh-context sessions named
@@ -30,7 +30,7 @@ with its output; the record L55's tier 1 cites.
 
 ***
 
-The verification lane for L55. `refutation_review_4b32b39b7/` is the
+The verification lane for L55. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement, proof and
 evidence as they stand at `4b32b39b7`; its filing page names the subject
 revision and paths, quotes the verdict and the grade, identifies the

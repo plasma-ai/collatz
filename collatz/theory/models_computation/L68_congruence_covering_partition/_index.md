@@ -197,7 +197,7 @@ its transcript, the planted-controls runner with its transcript and the ten
 controls as unified diffs beside the reviewer's recorded outcomes, the
 author-evidence transcripts, and the grader's recount `grader_recount.py`
 with its transcript and its rerun of the reviewer's leg -- is retained under
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_5d7790ed9/_index|evidence/verify/refutation_review_5d7790ed9/]],
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the grade's six conditions and how each is met, the
 dependency rows as read and as live, the rerun line, interpreter and exit
@@ -299,9 +299,9 @@ that section 1 proves (Finding 2); L20 is declared and not consumed (Finding
 the live ledger at this landing (`collatz/standing.md` at 149450573, the tip
 this filing builds on, and as regenerated at this landing), their records
 retained under
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_01e88d5a0/_index|L20's refutation_review_01e88d5a0/]]
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|L20's refutation_review/]]
 and
-[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review_c4f6a0b77/_index|L21's refutation_review_c4f6a0b77/]].
+[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/_index|L21's refutation_review/]].
 The acceptance rests on L21 at tier 1 with no stale mark, and the grade is
 written conditional on the premise rows (its second condition); under
 `wiki/verification.md`, Grading and claim standing, if a load-bearing premise
@@ -317,7 +317,7 @@ its (3, -1) piece-inventory clause by an independent fresh-context
 refutation-charge whole-claim review (`report.md`), graded **PASS** with no
 tier asserted by a separately spawned fresh-context grader (`grade.md`); the
 record is retained under
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]].
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]].
 The refuted clause read "For (3, -1) ray covering FAILS on finite pieces
 (levels j with 2^j < m^{a_j} and rho_j < 0, where exactly the members
 1 <= n <= U dip): the inventory is exactly 1,755 level-(j <= 12) piece
@@ -470,7 +470,7 @@ this page. No Lean declaration exists for this claim in this tree.
   permanent evidence legs and the second route is preserved runnable
   (a leg, not a record).
 - [x] Independent refutation-charge whole-claim review at 4b32b39b7
-  filed under `evidence/verify/refutation_review_4b32b39b7/`: verdict
+  filed under `evidence/verify/refutation_review/`: verdict
   refuted-as-stated on the (3, -1) piece-inventory clause (exact
   witness level 3, class 5 mod 8, U = 4; 48 of the 1,755 entries have
   a dipping member), every other clause surviving; grade PASS with no
@@ -492,7 +492,7 @@ this page. No Lean declaration exists for this claim in this tree.
   paragraph lists every difference from the reviewed text.
 - [x] Tier 1: a fresh blind refutation-charge review of the repaired
   statement under the verification contract, filed under
-  `evidence/verify/refutation_review_5d7790ed9/`: the report (subject
+  `evidence/verify/refutation_review_2/`: the report (subject
   revision 5d7790ed9, paths, scope, thirteen attacks, independence
   section with one disclosed exposure, parts (a)-(e)) with verdict
   refutation-failed on every clause, and a distinct grader's grade PASS

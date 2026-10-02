@@ -19,7 +19,7 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/main.py|main.py]]: ...
 
-[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/_index|verify/]]: Independent verification records for L29: refutation_review_cf5c9132f/
+[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/_index|verify/]]: Independent verification records for L29: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision cf5c9132f -- the reviewer's report (verdict refutation-failed
 on all four clauses) with its two runnable legs, the separate grader's

@@ -139,7 +139,7 @@ fresh-context session, Claude Fable 5.1; verdict **refutation-failed**), graded
 **PASS** by a separately spawned fresh-context grader (Claude Fable 5.1),
 distinct from author and reviewer, whose grade asserts tier 1 for L496 at that
 revision; the record is retained under
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and exit codes, the
 planted controls with their reconstruction line, and the dependency reading.
@@ -200,8 +200,8 @@ the Conventions paragraph, the scope sentences below in this paragraph,
 reading: `depends_on: [L21, L497, L498]`; all three read proved, tier 1, no
 stale mark at `4b32b39b7` and read the same in the live ledger at this filing,
 each having reached tier 1 on its own record before this filing (L497 and
-L498 at `refutation_review_c031baa02/`, L21 at
-`refutation_review_c4f6a0b77/`), so no acceptance filed together with this one
+L498 at `refutation_review/`, L21 at
+`refutation_review/`), so no acceptance filed together with this one
 is behind them; L21 is consumed as attribution of the class-level Beatty
 mechanism only, L497 and L498 as the definition of N_m, well-defined without
 their bounds. The grade's tier assertion was written conditional on that
@@ -243,7 +243,7 @@ precedent). No Lean formalization is planned for this claim.
   certified minimality algorithm-independently by Myhill-Nerode
   certificates; its second route is retained runnable under
   `evidence/verify/`, without a report or grade.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, eleven attacks and verdict refutation-failed, the
   reviewer's five legs and seven planted controls with recorded outputs,

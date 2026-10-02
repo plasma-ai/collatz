@@ -35,7 +35,7 @@ directory at that commit. Commit
 directory from the tree and ignored it, and the report never had a home in
 the corpus proper (theory, research, library), which is why it is filed here.
 The original is 1291 lines. Its readable copy,
-`evidence/verify/assets/original_report_50226448.md`, sits under
+`evidence/verify/assets/original_report.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first subject's claim, whose index records the source
 path and revision and lists the copy's substitutions]]. The subject sections

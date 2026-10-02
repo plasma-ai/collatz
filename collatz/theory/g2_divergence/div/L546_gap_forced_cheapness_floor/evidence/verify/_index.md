@@ -22,7 +22,7 @@ verifier's delivered `independent_check.py` for the whole row frozen at commit
 only this claim-local index and path provide its durable corpus home.  Revision
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69` is not in the repository's history.
 The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject_ad19553d/`: `_index.md.txt`, `_proof.md.txt`,
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `evidence__index.md.txt`, `evidence_main.py.txt` and the evidence helper
 `evidence_util_excess_identity.py.txt`, each mapped to its original path in
 `provenance.json` there.

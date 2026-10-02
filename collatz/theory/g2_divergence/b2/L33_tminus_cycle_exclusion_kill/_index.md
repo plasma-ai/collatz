@@ -133,7 +133,7 @@ independent fresh-context refutation-charge review at revision
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
-[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer
 and the grader by role and model, the grade's four conditions, and the
 dependency row as read and as live. The review ran fourteen attacks:
@@ -210,7 +210,7 @@ walling of its lone recorded attack
 ([[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/doors/untested_level_break/_index|untested_level_break]],
 (Nd) shown sharp by the degenerate control) are folded into the standing prose.
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, fourteen attacks and verdict refutation-failed,
   the reviewer's program and four planted controls with outputs captured

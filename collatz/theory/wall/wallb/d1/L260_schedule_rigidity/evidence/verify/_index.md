@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/main.py|main.py]]: ...
 
-[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity_bfff36c3/_index|statement_fidelity_bfff36c3/]]: Independent whole-statement fidelity audit of `Collatz.L260.claim` at
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent whole-statement fidelity audit of `Collatz.L260.claim` at
 subject revision bfff36c3: the reviewer's report (verdict
 refuted-as-stated for the whole-statement rendering; every rendered
 conjunct holds at equal or greater strength) and the separate
@@ -43,7 +43,7 @@ verification record: the per-commit battery runs the claim's
 primary `main.py` only, and this leg re-runs at the ceremonies
 that touch this claim.
 
-`statement_fidelity_bfff36c3/` is the record of the independent
+`statement_fidelity/` is the record of the independent
 whole-statement fidelity audit of `Collatz.L260.claim`: verdict
 refuted-as-stated for the whole-statement rendering, grade PASS with no
 tier asserted, and the partial-kernel-warrant standing the card carries.

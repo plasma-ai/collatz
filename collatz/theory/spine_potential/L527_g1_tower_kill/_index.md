@@ -139,7 +139,7 @@ mathematics lives in the tower-descent corpus it names]].
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
 
 L577 has independent verification at tier 1; L579 reads tier 1 on the record
-filed under its `evidence/verify/refutation_review_0633fa431/` (lowered at
+filed under its `evidence/verify/refutation_review/` (lowered at
 d27d5376c for want of a retained record, it read tier 0 through 44a692135;
 at a9fa24a6a it read tier 1); L578 reads tier 0 (author-recorded: no report
 or grade of the pass it went through is retained under its `evidence/verify/`;

@@ -18,10 +18,10 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]: Independent verification records for L330: refutation_review_4b32b39b7/,
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]: Independent verification records for L330: refutation_review_2/,
 the graded review of the statement as repaired (verdict
 refutation-failed; grade PASS, the tier-1 acceptance the card cites);
-refutation_review_c4f6a0b77/, the earlier graded review of the text
+refutation_review/, the earlier graded review of the text
 before the (e) display repair (grade PASS conditional on that repair,
 made at its filing); and main.py, an earlier review's harness kept as a
 leg without a report (it confers no tier).

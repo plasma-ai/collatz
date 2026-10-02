@@ -216,7 +216,7 @@ The two statement repairs above are repairs of WORDING relative to an
 earlier form of the claim; the mathematics proved here is the corrected
 form, and nothing in this corpus consumes the refuted readings. Tier 1 on
 the retained record
-[[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]]:
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 an independent fresh-context refutation-charge review of the whole
 statement and proof at revision a9fa24a6a (reviewer: fresh-context
 session, Claude Fable 5.1) returned **refutation-failed** after seventeen
@@ -234,7 +234,7 @@ L9(c), while (a), (a'), (b), the finite-k display of (c) and the
 conditional parts of (d) consume no premise. At a9fa24a6a L9 read tier 0,
 so the assertion was not then in effect. L9 now stands at tier 1 on its
 own record of the same subject revision
-(`collatz/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review_a9fa24a6a/`),
+(`collatz/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/`),
 promoted first at the landing that filed both records, and this
 acceptance took effect second, as the grade directs. The condition
 governs: the tier lapses if L9 is lowered or marked stale. This card
@@ -279,7 +279,7 @@ door, whose re-aimed invariant is stated in this claim's language.
 - [x] Tier 1 on a retained record under `evidence/verify/`: the report of an
   independent fresh-context refutation review naming its subject revision,
   paths and verdict, graded PASS by a separate grader, filed as
-  `evidence/verify/refutation_review_a9fa24a6a/`, with the grade's condition
+  `evidence/verify/refutation_review/`, with the grade's condition
   on L9's standing met by L9's own record, promoted first.
 - [ ] Non-blocking repairs the grade names, none needed for the tier: write
   "L9(0)" for "L9(0)(i)" in [_proof.md](_proof.md), since L9's clause (0)

@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/_index|verify/]]: Independent verification records for L9: refutation_review_a9fa24a6a/
+[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/_index|verify/]]: Independent verification records for L9: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision a9fa24a6a -- the reviewer's report (verdict refutation-failed,
 four precision findings, none load-bearing) with its runnable attack.py,

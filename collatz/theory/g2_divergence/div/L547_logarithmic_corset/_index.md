@@ -146,7 +146,7 @@ tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
 inherited. L329, L330 and L335 read tier 1 in the live ledger on the
 refutation reviews filed under their `evidence/verify/` (L335 on
-`refutation_review_715492558/`, after reading tier 0 from a9fa24a6a for want
+`refutation_review_2/`, after reading tier 0 from a9fa24a6a for want
 of a retained record of its own); L343 reads tier 0 (lowered for want of a
 retained record of its own; at 6c1c2eefb all four read tier 1); the four are
 consumed at the standing on their own cards.
@@ -171,7 +171,7 @@ same filing, an order the disposition records.  What is retained of that
 pass is the disposition note and the adopted independent harness at
 [[theory/g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|evidence/verify]],
 with the four reviewed pages preserved as a frozen-subject snapshot under
-`evidence/assets/frozen_subject_ad19553d/`.  The reviewer's report itself
+`evidence/assets/frozen_subject/`.  The reviewer's report itself
 is not retained, and the grader is named only by the commissioning role
 while the reviewed card reads "Recorded by the filing author", so no grade
 distinct from the author is shown; the description therefore confers no

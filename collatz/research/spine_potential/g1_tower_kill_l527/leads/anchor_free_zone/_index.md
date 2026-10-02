@@ -37,7 +37,7 @@ rows read at their live tiers —
 [[theory/g1_tower/L308_tower_ledger/_index|L308]](TL3) integer form (a) at
 tier 0 and [[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s LOCK
 primitive at tier 1 (on the acceptance record under its card's
-`evidence/verify/refutation_review_715492558/`), as cited by
+`evidence/verify/refutation_review_2/`), as cited by
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) — and the
 composition below is elementary algebra with an executed check. Nothing
 here is claimed as new mathematics: the value is the assembled decision

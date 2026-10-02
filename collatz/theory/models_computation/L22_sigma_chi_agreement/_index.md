@@ -131,7 +131,7 @@ refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct from author
 and reviewer; the record is retained under
-[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and the dependency
 reading. The review restated the theorem with its quantifier and the four
@@ -199,7 +199,7 @@ door. No Lean declaration exists for this claim in this tree.
   with strict-monotonicity propagation, enumeration completeness via
   the Terras bijection, and the finite exact audit of all 1,166,059
   classes with n = 1 the unique tight point.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` — the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade

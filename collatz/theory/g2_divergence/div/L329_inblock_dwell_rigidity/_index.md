@@ -192,7 +192,7 @@ form of the pin, which implies the record's same-word form, and the
 kept-as-stated per-class count) named in the statement notes. Tier 1,
 citing the grade of the independent refutation-charge whole-claim
 review retained under
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]]:
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 at subject revision 01e88d5a0 (the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py`, with L325's statement
 field and the L325 and L329 standing rows) the reviewer
@@ -247,7 +247,7 @@ standing rests on the proof, the evidence, and the filed record.
   subject revision 01e88d5a0, with its report (subject revision, paths,
   scope, verdict, independence section, parts (a)-(e)) and the distinct
   grader's grade (PASS, tier 1), is retained under
-  `evidence/verify/refutation_review_01e88d5a0/` with the reviewer's legs,
+  `evidence/verify/refutation_review/` with the reviewer's legs,
   six planted controls and the grader's spot-check; the earlier reviewer
   harness under `evidence/verify/` is a leg without a report. The (f) proof
   text carries the one correction the grade's first condition names.

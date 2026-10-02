@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L376_no_u1_return_pw/evidence/verify
 desc: |
-  Independent verification records for L376: refutation_review_a9fa24a6a/
+  Independent verification records for L376: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision a9fa24a6a -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable leg, and the separate grader's
@@ -18,7 +18,7 @@ updated: 2026-09-18T04:00:00Z
 
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/_index|..]]
 
-[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review_a9fa24a6a/_index|refutation_review_a9fa24a6a/]]: Independent refutation-charge whole-claim review of L376 at subject
+[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L376 at subject
 revision a9fa24a6a: the reviewer's report (verdict refutation-failed on
 the whole statement, clause (b) noted as riding L328) and the separate
 grader's grade (PASS; the tier-1 acceptance once L328 stands at tier at
@@ -28,7 +28,7 @@ check and both recorded outputs; the record L376's tier 1 cites.
 
 ***
 
-The verification lane for L376. `refutation_review_a9fa24a6a/` is the
+The verification lane for L376. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement and proof
 as they stood at `a9fa24a6a`; its filing page names the subject revision and
 paths, quotes the verdict and the grade, identifies the reviewer and the

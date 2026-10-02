@@ -173,12 +173,12 @@ countersign of the L578/L579/L580 bookings (tracked `REPORT.md` at commit
 Independently of the record, the four declared premises L577, L521, L134
 and L29 read tier 1 in the live ledger: the load-bearing premise L521 reads
 tier 1 again on the refutation review filed under its card at
-`evidence/verify/refutation_review_715492558/` (lowered to tier 0 by
+`evidence/verify/refutation_review_2/` (lowered to tier 0 by
 5155ab64 for want of a retained record of its own; at the pin it read
 tier 1), and L134 and L29, lowered with it, read tier 1 again, their review
 records filed under their cards at
-`evidence/verify/refutation_review_4b32b39b7/` and
-`evidence/verify/refutation_review_cf5c9132f/`; what keeps this row
+`evidence/verify/refutation_review/` and
+`evidence/verify/refutation_review/`; what keeps this row
 author-recorded is the absence of a retained record of its own, not a
 premise's standing. The card directory was
 byte-identical to that pin at booking; the statement field now differs from

@@ -135,7 +135,7 @@ refutation-charge review at revision `c4f6a0b77` (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer; the record is retained under
-[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and the dependency
 reading. The review restated all three clauses with their quantifiers, ran
@@ -210,7 +210,7 @@ proof. No Lean declaration exists for this claim in this tree.
   DP for the exact counts to k = 40, the two-line exact-integer dip
   law pinning first dips to the Beatty levels, and the threshold form
   with n = 1 as the realized obstruction.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` — the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade

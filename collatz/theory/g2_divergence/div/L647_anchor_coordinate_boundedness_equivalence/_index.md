@@ -112,7 +112,7 @@ only; exit 0 = green.
 (tier 0): the graded independent review's acceptance, written conditional
 on its premises' tiers, is out of force while L683 reads tier 0; the card
 cites the grade and asserts no tier of its own. The record is retained under
-[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review_bfff36c3/_index|evidence/verify/refutation_review_bfff36c3/]]:
+[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 at subject revision bfff36c3 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) attacked the whole statement and proof -- A1's
 storage identity, proved unconditionally by a negative-seed route; the
@@ -134,13 +134,13 @@ named premise read tier 0, and the card stayed author-recorded through
 01e88d5a0; the filing page records the six rows read. L10, L115 and L379
 returned to tier 1, each with its own record filed under its
 `evidence/verify/` (L115 on the review at subject revision c031baa02, filed
-under its card as `evidence/verify/refutation_review_c031baa02/`, its tier
+under its card as `evidence/verify/refutation_review_3/`, its tier
 moving in the order L47, L48, L498, L497, then L115). L325, lowered to tier
 0 by a9fa24a6a on the same ground (at 6c1c2eefb it read tier 1), returned to
 tier 1 at the landing of 2026-09-18 on the graded fresh-context
 refutation-charge review at subject revision 01e88d5a0 (verdict
 refutation-failed; grade PASS asserting tier 1) filed under its card at
-`collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_01e88d5a0/`.
+`collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`.
 Checked against the live table at that landing (2026-09-18), the grade's
 condition 2 (every one of the six rows at tier at least 1 with no stale
 mark) held on all six: L10 tier 1, L115 tier 1, L325 tier 1, L379 tier 1,
@@ -246,7 +246,7 @@ exact plus integrality at every hop.
 - [x] Independent review filed: the fresh-context refutation-charge review
   at subject revision bfff36c3 (verdict refutation-failed) and its PASS
   grade asserting tier 1 are retained under
-  `evidence/verify/refutation_review_bfff36c3/` with the reviewer's two
+  `evidence/verify/refutation_review/` with the reviewer's two
   legs. The report at commit 6a6cf3af6 (verdict refutation-failed at
   subject revision 9b36b5b9) is history-only and ungraded.
 - [ ] Tier 1 in force: the grade was written conditional on L10, L115,

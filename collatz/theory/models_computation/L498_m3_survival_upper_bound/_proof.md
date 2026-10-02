@@ -96,7 +96,7 @@ see the tighten_the_relaxation door.
 
 **Gloss at filing, not part of the reviewed text.** The last
 sentence above is false as literally written. The refutation-charge
-review filed under `evidence/verify/refutation_review_c031baa02/`
+review filed under `evidence/verify/refutation_review/`
 (Finding 1, confirmed by the grader) ran Steps 1-5 unchanged with
 the next convergent from below, 306/485, of log_3 2 in place of
 41/65: 3^306 < 2^485, the floor 485 nu3(k) >= 306 k + 1 by the

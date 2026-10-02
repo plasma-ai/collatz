@@ -186,7 +186,7 @@ what is certified here is the arithmetic OF the consumption: the
 threshold value, its interval, and the safe rounding direction
 53/100 > log2(1/ln 2). Tier 1, citing the grade of the independent
 refutation-charge whole-claim review retained under
-[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]]:
+[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 at subject revision a9fa24a6a the reviewer (fresh-context session,
 Claude Fable 5.1; `report.md`) attacked the transcription of Rhin's
 (7) against the held primary's p. 160 and the pinned Wu page, the
@@ -214,7 +214,7 @@ earlier fresh-context harness design, a provenance fact that carries
 no standing. This card is filed first in the pair L328 then L376:
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] consumes this
 measure in its clause (b), and its own graded acceptance (under
-`L376_no_u1_return_pw/evidence/verify/refutation_review_a9fa24a6a/`)
+`L376_no_u1_return_pw/evidence/verify/refutation_review/`)
 takes effect once this claim stands at tier 1, with no new review of
 L376. The reviewed text is the current mathematical text: the
 statement field, `_proof.md`, `sources_and_sharpening.md` and
@@ -238,7 +238,7 @@ stack every return-side kill is priced against]].
   triple-route L3 certification, both planted negative controls, and
   the consumption threshold (294.03, 294.05) by two unrelated routes.
 - [x] Tier 1: the record under
-  `evidence/verify/refutation_review_a9fa24a6a/` -- subject revision
+  `evidence/verify/refutation_review/` -- subject revision
   a9fa24a6a and paths, the fresh-context reviewer's report (verdict
   refutation-failed) with its runnable check, and the separate
   grader's grade (PASS, tier 1 asserted for the derivation from

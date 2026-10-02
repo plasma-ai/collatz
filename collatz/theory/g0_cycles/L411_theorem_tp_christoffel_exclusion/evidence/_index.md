@@ -19,7 +19,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/main.py|main.py]]: ...
 
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/_index|verify/]]: Independent verification records for L411: refutation_review_4b32b39b7/
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/_index|verify/]]: Independent verification records for L411: refutation_review/
 holds the graded fresh-context refutation-charge whole-claim review at
 subject revision 4b32b39b7 -- the reviewer's report (verdict
 refuted-as-stated: the escape sentence false by the T_{-1} 17-cycle,
@@ -43,7 +43,7 @@ classes (1900 distinct words), the tested quantity being rotation-
 and sign-invariant; the |du dv| < 2 branch never fires on the grid;
 and the grid omits the trivial words 0 and 1 (slopes 0/1 and 1/0),
 which the statement's formula admits. The legs of
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review_4b32b39b7/_index|the graded review under verify/]]
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/_index|the graded review under verify/]]
 check the same bound by two routes disjoint from `main.py`'s rho
 summation, far beyond the grid and with the trivial words included.
 Extending `main.py` to the trivial words is owed on the card's

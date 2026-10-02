@@ -113,7 +113,7 @@ asserted by a separately spawned fresh-context grader (Claude Fable 5.1),
 distinct from author and reviewer; the record -- report, grade, the
 reviewer's leg and seven planted controls, the grader's spot-check and the
 recorded outputs -- is retained under
-[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, and the dependency rows read; this card records
 the tier citing that grade (`grade.md`) and the report (`report.md`) and
@@ -183,7 +183,7 @@ part of the statement, not a gap. Tier 1 is filed; the open item is the
 fidelity-audit record for tier 2.
 
 - [x] Proved; the declaration `Collatz.L2.claim` passes the axiom audit.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` -- the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's leg and
   seven planted controls with recorded outputs, the grader's spot-check, and

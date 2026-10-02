@@ -140,7 +140,7 @@ survived an independent fresh-context refutation-charge review at revision
 **refutation-failed**), graded **PASS** by a separately spawned fresh-context
 grader (Claude Fable 5.1), distinct from author and reviewer; the record is
 retained under
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and the dependency
 reading. The review re-derived every proof step by hand (the Terras
@@ -210,7 +210,7 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved by the self-contained argument on [_proof.md](_proof.md)
   (prefix algebra, exact threshold form, per-class collapse, and the
   trie-plus-shared-comparator DFA with exact minimal counts).
-- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` — the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade

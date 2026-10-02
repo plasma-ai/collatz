@@ -20,7 +20,7 @@ updated: 2026-09-18T04:15:00Z
 
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/_index|verify/]]: Independent verification records for L328: refutation_review_a9fa24a6a/
+[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/_index|verify/]]: Independent verification records for L328: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision a9fa24a6a -- the reviewer's report (verdict refutation-failed,
 seven findings, none load-bearing) with its runnable check, and the
@@ -38,5 +38,5 @@ sharpened negative controls, and single-shot bit-length threshold
 pin -- plus the shared tools log2 enclosure as a third route. That is
 a provenance fact about the legs and carries no standing; the
 retained independent verification record is
-`verify/refutation_review_a9fa24a6a/`, the fresh-context review and
+`verify/refutation_review/`, the fresh-context review and
 grade whose own runnable checks are separate from this program.

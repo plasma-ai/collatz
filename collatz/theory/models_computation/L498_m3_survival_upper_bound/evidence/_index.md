@@ -19,7 +19,7 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/models_computation/L498_m3_survival_upper_bound/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/_index|verify/]]: Independent verification records for L498: refutation_review_c031baa02/
+[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/_index|verify/]]: Independent verification records for L498: refutation_review/
 holds the fresh-context refutation-charge review of the whole statement,
 proof and evidence at c031baa02 (verdict refutation-failed; grade PASS with
 tier 1 asserted once L47 stands at tier at least 1, met at this landing in

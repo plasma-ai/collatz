@@ -194,7 +194,7 @@ grader graded the contract-complete whole-row report of the isolated
 fresh-context verifier against these statement bytes frozen at
 `516e138917a80a8d9eecd321dd40236f87efafa1`. That revision is not in this
 repository's history; the frozen pages are preserved as plain files under
-`evidence/assets/frozen_subject_516e1389/`. The mathematical verdict is
+`evidence/assets/frozen_subject_2/`. The mathematical verdict is
 **refutation-failed**. It verifies the displayed implication
 \(H_{\rm Fa}\Rightarrow\) "no s1 \(c=1\) member"; it does not prove
 \(H_{\rm Fa}\). Clause (e) is filed under both readings for L196, L200,

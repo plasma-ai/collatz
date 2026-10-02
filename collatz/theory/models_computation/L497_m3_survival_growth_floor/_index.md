@@ -146,7 +146,7 @@ a chaining step, with all arithmetic reduced to integer power
 comparisons. Machine evidence green in quick and full modes. Tier 1 on
 the graded fresh-context refutation-charge review of the whole
 statement, proof and evidence as they stood at `c031baa02`, filed under
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02]]:
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review]]:
 the reviewer (fresh-context session, Claude Fable 5.1) returned
 refutation-failed after re-deriving the block rule, the partition
 coverage, shift monotonicity and the chaining step, rebuilding the
@@ -213,7 +213,7 @@ this claim in this tree.
   text, recomputed both certificate constants from scratch, and confirmed
   the floors against its own DP counts -- nothing refuted; its checker is
   retained runnable under `evidence/verify/`, without a report or grade.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, its attacks and verdict refutation-failed, its
   runnable legs, fifteen planted controls and three equivalent-edit

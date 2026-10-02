@@ -63,7 +63,7 @@ legs (`farkas_survival.py`, `predicate_census.py`,
 mathematical check are unchanged; all three legs rerun green (exit 0)
 after the edit.
 
-**Preserved original report.** `assets/original_report_50226448.md` is the
+**Preserved original report.** `assets/original_report.md` is the
 whole four-claim report of the independent verifier, recovered from commit
 `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was the
 verifier's tracked `REPORT.md`.

@@ -135,7 +135,7 @@ the orbit-minimum bridge every divergence claim in the area stands on]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes. Tier 1
 by the retained record
-[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]]:
+[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 at revision a9fa24a6a the whole statement -- parts (0), (a), (b), (c), (d) with
 the in-statement convention -- and the proof survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session, Claude

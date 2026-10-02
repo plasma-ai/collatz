@@ -16,7 +16,7 @@ updated: 2026-09-19T01:07:53Z
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: L611's verification lane: refutation_review_73184abac/ holds the
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: L611's verification lane: refutation_review/ holds the
 retained record of the independent pass on the repaired row (report with
 verdict refutation-failed, the reviewer's disjoint leg, the separately
 spawned grader's grade PASS asserting tier 1, the author-node booking

@@ -66,7 +66,7 @@ statement shells; no tier rides any of them.
    [[theory/g1_tower/L521_lock_pinch_package/_index|L521]], the pd manufacture and
    window-price instruments (L305 at tier 0 and L521 at tier 1 on the
    acceptance record under its card's
-   `evidence/verify/refutation_review_715492558/`, with L305 fenced to its
+   `evidence/verify/refutation_review_2/`, with L305 fenced to its
    stated finite censuses/engineered prefixes and L521's divergent clauses
    fenced to anchored windows).**  Both rows use the same shortcut map, depth
    \(a_k=v_2(T^k(n)+1)\), attained \(D_3\), and pd predicate as L527.  L305

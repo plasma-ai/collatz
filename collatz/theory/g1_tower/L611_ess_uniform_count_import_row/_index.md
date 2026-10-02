@@ -200,7 +200,7 @@ python3 \
 
 The source theorems remain imported facts.  The independent fresh-context
 review of the transcription and every hypothesis is on file under
-`evidence/verify/refutation_review_73184abac/`, whose page gives the rerun
+`evidence/verify/refutation_review/`, whose page gives the rerun
 lines of the reviewer's leg; see Current standing.
 
 ## Current standing
@@ -208,7 +208,7 @@ lines of the reviewer's leg; see Current standing.
 Proved, tier 1 — the repaired card above survived an independent
 fresh-context adversarial verification charged to refute it, and the
 record is retained under
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/_index|evidence/verify/refutation_review_73184abac/]]:
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 the batch dependency-ordered post-repair pass (L591, L610, L611, L612,
 L613; L611 third, with no batch-internal premise), an isolated
 fresh-context reviewer reading only bytes at pin
@@ -298,7 +298,7 @@ in this corpus.
   filing); the report, the reviewer's leg with its run sheet and inputs,
   the grade, and the parent node's non-author grader's countersign of the
   earlier booking are retained under
-  `evidence/verify/refutation_review_73184abac/`.
+  `evidence/verify/refutation_review/`.
 - [ ] A further review cycle itemizes the four checklist patterns added
   to `wiki/verification.md` after the pin (extremal claims in the
   claim's own units, a composition inherits its unproved premises,

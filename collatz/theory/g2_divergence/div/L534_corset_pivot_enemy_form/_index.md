@@ -134,7 +134,7 @@ chain requires, and the disposition records it.  What is retained of that
 pass is the disposition note and the adopted independent harness at
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/evidence/verify/_index|evidence/verify]],
 with the four reviewed pages preserved as a frozen-subject snapshot under
-`evidence/assets/frozen_subject_ad19553d/`.  The reviewer's report itself is
+`evidence/assets/frozen_subject/`.  The reviewer's report itself is
 not retained, and the grader is named only by the commissioning role while
 the reviewed card reads "Recorded by the filing author", so no grade distinct
 from the author is shown; the description therefore confers no tier, and the

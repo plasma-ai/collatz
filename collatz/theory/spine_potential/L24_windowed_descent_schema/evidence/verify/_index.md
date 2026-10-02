@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L24_windowed_descent_schema/evidence/verify
 desc: |
-  Independent verification records for L24: refutation_review_01e88d5a0/
+  Independent verification records for L24: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at
   01e88d5a0 (verdict refutation-failed; grade PASS, tier 1 asserted, tier
   2 declined for want of a fidelity audit of Collatz.L24.claim); the
@@ -16,7 +16,7 @@ updated: 2026-09-18T11:30:00Z
 
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/_index|..]]
 
-[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Independent refutation-charge whole-claim review of L24 at subject
+[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L24 at subject
 revision 01e88d5a0 from a frozen extraction: the reviewer's report
 (verdict refutation-failed; four findings, none load-bearing) with a
 structurally distinct independent search leg and six planted controls
@@ -27,7 +27,7 @@ tier 1 cites.
 
 ***
 
-One record is retained here. `refutation_review_01e88d5a0/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement, proof and evidence as they stood at `01e88d5a0` (verdict
 refutation-failed; grade PASS, tier 1 asserted, tier 2 declined), whose

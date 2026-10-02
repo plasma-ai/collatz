@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L498_m3_survival_upper_bound/evidence/verify
 desc: |
-  Independent verification records for L498: refutation_review_c031baa02/
+  Independent verification records for L498: refutation_review/
   holds the fresh-context refutation-charge review of the whole statement,
   proof and evidence at c031baa02 (verdict refutation-failed; grade PASS with
   tier 1 asserted once L47 stands at tier at least 1, met at this landing in
@@ -16,7 +16,7 @@ updated: 2026-09-18T07:05:00Z
 
 [[theory/models_computation/L498_m3_survival_upper_bound/evidence/_index|..]]
 
-[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review_c031baa02/_index|refutation_review_c031baa02/]]: Independent refutation-charge whole-claim review of L498 at revision
+[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L498 at revision
 c031baa02: the reviewer's report (verdict refutation-failed) with its runnable
 exact-arithmetic leg, transcript and six planted controls as diffs, and the
 separate grader's grade (PASS, tier 1 asserted once L47 stands at tier at
@@ -26,7 +26,7 @@ record L498's tier 1 cites.
 
 ***
 
-The verification lane for L498. `refutation_review_c031baa02/` is the
+The verification lane for L498. `refutation_review/` is the
 record of standing: the graded fresh-context refutation-charge review of
 the whole statement, proof and evidence as they stood at `c031baa02`
 (verdict refutation-failed; grade PASS with tier 1 asserted effective once

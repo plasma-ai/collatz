@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify
 desc: |
-  Independent verification records for L330: refutation_review_4b32b39b7/,
+  Independent verification records for L330: refutation_review_2/,
   the graded review of the statement as repaired (verdict
   refutation-failed; grade PASS, the tier-1 acceptance the card cites);
-  refutation_review_c4f6a0b77/, the earlier graded review of the text
+  refutation_review/, the earlier graded review of the text
   before the (e) display repair (grade PASS conditional on that repair,
   made at its filing); and main.py, an earlier review's harness kept as a
   leg without a report (it confers no tier).
 tags: []
 sources: []
 created: 2026-07-24T05:10:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-02T22:18:14Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify
@@ -20,7 +20,16 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L330 at subject
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L330 at subject
+revision c4f6a0b77: the reviewer's report (verdict refutation-failed; six
+findings, none a disproof, one a precision defect in the (e) display)
+with its checks and seven planted controls, and the separate grader's
+grade (PASS; tier 1 for L330 as frozen, conditional on the display
+repair, made at that filing) with its spot-check, both by fresh-context
+sessions; the repaired statement's own review is
+refutation_review_2/.
+
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L330 at subject
 revision 4b32b39b7, the statement as repaired: the reviewer's report
 (verdict refutation-failed; seven findings, none load-bearing) with its
 legs, six planted controls and two probes, and the separate grader's
@@ -28,18 +37,9 @@ grade (PASS; the tier-1 acceptance the card's tier 1 cites) with its
 third-route check; both by fresh-context sessions named by role and
 model; the disclosed exposure ruled immaterial.
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_c4f6a0b77/_index|refutation_review_c4f6a0b77/]]: Independent refutation-charge whole-claim review of L330 at subject
-revision c4f6a0b77: the reviewer's report (verdict refutation-failed; six
-findings, none a disproof, one a precision defect in the (e) display)
-with its checks and seven planted controls, and the separate grader's
-grade (PASS; tier 1 for L330 as frozen, conditional on the display
-repair, made at that filing) with its spot-check, both by fresh-context
-sessions; the repaired statement's own review is
-refutation_review_4b32b39b7/.
-
 ***
 
-**Standing of this folder.** `refutation_review_4b32b39b7/` is the record of
+**Standing of this folder.** `refutation_review_2/` is the record of
 standing: the graded fresh-context refutation-charge review of the whole
 statement as repaired, the proof and the author evidence as they stood at
 `4b32b39b7` -- the reviewer's report (verdict refutation-failed; seven
@@ -53,7 +53,7 @@ records the dependency rows as read and as live, gives the rerun line and
 exit code of each leg, states the reviewer's disclosed exposure with the
 grader's ruling, and discloses the filing edits. The grade's PASS is the
 tier-1 acceptance in force; the card records tier 1 citing the grade and
-asserts none of its own. `refutation_review_c4f6a0b77/` is the earlier
+asserts none of its own. `refutation_review/` is the earlier
 graded review of the text before the (e) display repair: the reviewer's
 report (verdict refutation-failed; six findings, none a disproof), the
 separate grader's grade (PASS; tier 1 asserted for the reviewed text with

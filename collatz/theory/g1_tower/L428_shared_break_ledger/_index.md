@@ -154,7 +154,7 @@ isolated blind pass refutation-failed, the event this row's provisional
 rider waited for, so the rider is discharged; no report or grade of
 that pass is retained, but a later fresh-context review of the card at
 subject 0633fa431, retained and graded under L579's
-`evidence/verify/refutation_review_0633fa431/`, warrants its tier 1,
+`evidence/verify/refutation_review/`, warrants its tier 1,
 its grade's conversion condition being met at this landing — it read
 tier 0 under the rider and at 44a692135, tier 1 at a9fa24a6a), and the
 card's two batch-pass rosters disagreed about L580 (they now agree:

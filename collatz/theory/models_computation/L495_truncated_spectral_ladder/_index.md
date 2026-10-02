@@ -179,13 +179,13 @@ in full by the evidence in both modes. Machine evidence green in
 quick and full modes. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page; the
 premise L115 reads tier 1 in the live ledger on the refutation review
-filed under its `evidence/verify/refutation_review_c031baa02/` (it
+filed under its `evidence/verify/refutation_review_3/` (it
 read tier 0 at f75ee811c), and L494 is consumed at the standing on
 its own card. L115's statement changed at 609646933 -- clause (ii)'s
 upper implication, refuted-as-stated over num/den > 2 by the review
 recorded under
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_a9fa24a6a/_index|L115's
-evidence/verify/refutation_review_a9fa24a6a/]], is narrowed to
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review/_index|L115's
+evidence/verify/refutation_review/]], is narrowed to
 1 < num/den <= 2 -- and the certified bracket rows this card carries
 all have upper rates at most 2, inside the surviving range, so this
 card's reading of L115 never relied on the refuted quantifier range

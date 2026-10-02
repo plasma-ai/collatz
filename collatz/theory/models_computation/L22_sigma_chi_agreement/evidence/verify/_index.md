@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L22_sigma_chi_agreement/evidence/verify
 desc: |
-  Verification lane for L22: refutation_review_4b32b39b7/, the record of
+  Verification lane for L22: refutation_review/, the record of
   the graded fresh-context refutation-charge review at 4b32b39b7 (verdict
   refutation-failed; grade PASS, tier 1 in force, conditioned on L20 and L21
   standing at tier 1 at filing), which the claim's tier 1 cites.
@@ -15,7 +15,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/_index|..]]
 
-[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Refutation-charge whole-claim review of L22 at 4b32b39b7: the reviewer's
+[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L22 at 4b32b39b7: the reviewer's
 report (verdict refutation-failed; four findings, none a counterexample or
 an unproved load-bearing step) with three runnable legs and nine planted
 controls, and the separate grader's grade (PASS; the tier-1 acceptance,

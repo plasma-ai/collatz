@@ -111,7 +111,7 @@ when sum_p 1/x_p = infinity both members of the display are
 holds with <= on the left. Neither the equivalence (1) <=> (5) nor
 the contrapositive in (e) uses the strictness. This is Finding 1 of
 the refutation-charge review filed under
-`evidence/verify/refutation_review_01e88d5a0/`, confirmed by its
+`evidence/verify/refutation_review/`, confirmed by its
 grader; the statement's display is not edited.
 
 ## (e) DIV-CLOSE, self-contained form

@@ -1,7 +1,7 @@
 ---
 name: theory/wall/drift/L134_depth_capacity_ledger/evidence/verify
 desc: |
-  Independent verification records for L134: refutation_review_4b32b39b7/
+  Independent verification records for L134: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable legs and five planted controls,
@@ -17,7 +17,7 @@ updated: 2026-09-18T21:00:00Z
 
 [[theory/wall/drift/L134_depth_capacity_ledger/evidence/_index|..]]
 
-[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L134 at subject
+[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L134 at subject
 revision 4b32b39b7: the reviewer's report (verdict refutation-failed on
 the whole statement; seven findings, none load-bearing) and the separate
 grader's grade (PASS; the tier-1 acceptance), both by fresh-context
@@ -27,7 +27,7 @@ outputs captured at filing; the record L134's tier 1 cites.
 
 ***
 
-The verification lane for L134. `refutation_review_4b32b39b7/` is the record
+The verification lane for L134. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement, proof and
 evidence as they stood at `4b32b39b7`; its filing page names the subject
 revision and paths, quotes the verdict and the grade, identifies the

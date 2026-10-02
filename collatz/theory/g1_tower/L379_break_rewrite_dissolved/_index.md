@@ -177,7 +177,7 @@ L376 and L328 read tier 0, then graded **PASS** by a second
 separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author, reviewer and first grader, once both premises stood at
 tier 1 on filed records; the record is retained under
-[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]],
+[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the
 reviewer and both graders by role and model, and the dependency
 rows read. The reviewer disclosed that printing the card whole exposed
@@ -245,7 +245,7 @@ depth law]].
   characterization, the five dagger promotions, the certified
   thresholds 80/662, and the EIM splices E1/E2/E3 (the first
   cycles-side consumption of L328); evidence green.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_a9fa24a6a/`
+- [x] Tier 1: filed at `evidence/verify/refutation_review/`
   — the subject revision and paths, the fresh-context reviewer's
   report with its restatement, attacks and verdict refutation-failed,
   the reviewer's legs and planted controls with recorded outputs, the

@@ -66,7 +66,7 @@ the `run_all.sh` header, `README.txt` and the docstring of
 `l247lib.py`. Revision
 `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
 history. The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject_9c3fef71/`: `_index.md.txt`, `_proof.md.txt`,
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `doors__index.md.txt`, `doors_finite_u_extension__index.md.txt`,
 `doors_margin_events__index.md.txt`, `evidence__index.md.txt` and
 `evidence_main.py.txt`, each mapped to its original path in
@@ -112,7 +112,7 @@ These legs warrant no promotion. The author-evidence rerun leg of that
 channel is deliberately not adopted: `../main.py` already is that leg.
 Revision `516e138917a80a8d9eecd321dd40236f87efafa1` is not in the
 repository's history. The reviewed pages at it are preserved as plain
-files under `../assets/frozen_subject_516e1389/`: `_index.md.txt`,
+files under `../assets/frozen_subject_2/`: `_index.md.txt`,
 `_proof.md.txt`, `doors__index.md.txt`,
 `doors_finite_u_extension__index.md.txt`,
 `doors_margin_events__index.md.txt`, `evidence__index.md.txt`,

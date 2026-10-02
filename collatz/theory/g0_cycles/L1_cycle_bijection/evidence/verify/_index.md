@@ -1,7 +1,7 @@
 ---
 name: theory/g0_cycles/L1_cycle_bijection/evidence/verify
 desc: |
-  Independent verification records for L1: refutation_review_c4f6a0b77/
+  Independent verification records for L1: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable set-level leg and six planted
@@ -17,7 +17,7 @@ updated: 2026-09-18T13:45:00Z
 
 [[theory/g0_cycles/L1_cycle_bijection/evidence/_index|..]]
 
-[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review_c4f6a0b77/_index|refutation_review_c4f6a0b77/]]: Independent refutation-charge whole-claim review of L1 at c4f6a0b77
+[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L1 at c4f6a0b77
 from a frozen extraction: the reviewer's report (verdict
 refutation-failed; four findings, none a counterexample or a defect in a
 load-bearing step) with a set-level independent leg and six planted
@@ -27,7 +27,7 @@ sessions named by role and model, with the outputs captured at filing.
 
 ***
 
-One record is retained here. `refutation_review_c4f6a0b77/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement, proof and evidence as they stood at `c4f6a0b77` (verdict
 refutation-failed; grade PASS with tier 1 asserted), whose filing page names

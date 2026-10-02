@@ -249,7 +249,7 @@ Bernstein–Lagarias conjugacy already carries. The prior-art
 sweep (Steiner / Simons–de Weger) remains owed. The statement's gloss
 "L379, tier 1" records the standing L379 held until 5155ab64 lowered
 it; L379 has since returned to tier 1 on the record filed under its
-`evidence/verify/refutation_review_a9fa24a6a/`.
+`evidence/verify/refutation_review/`.
 
 ## Known consumers
 

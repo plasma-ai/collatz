@@ -1,7 +1,7 @@
 ---
 name: theory/wall/foundations/L29_divergence_dichotomy/evidence/verify
 desc: |
-  Independent verification records for L29: refutation_review_cf5c9132f/
+  Independent verification records for L29: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision cf5c9132f -- the reviewer's report (verdict refutation-failed
   on all four clauses) with its two runnable legs, the separate grader's
@@ -18,7 +18,7 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/_index|..]]
 
-[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/_index|refutation_review_cf5c9132f/]]: Independent refutation-charge whole-claim review of L29 at subject
+[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L29 at subject
 revision cf5c9132f: the reviewer's report (verdict refutation-failed on
 all four clauses, three presentational findings) and the separate
 grader's grade (PASS, tier 1 asserted), both by fresh-context sessions
@@ -29,7 +29,7 @@ standing.
 
 ***
 
-The verification lane for L29. `refutation_review_cf5c9132f/` is the
+The verification lane for L29. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement, proof
 and author evidence as they stood at `cf5c9132f`; its filing page names
 the subject revision and paths, quotes the verdict and the grade,

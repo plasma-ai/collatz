@@ -160,7 +160,7 @@ an unproved load-bearing step; graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), whose own re-derivations and
 third-route spot-check confirmed the verdict. The record is retained
 under
-[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]].
+[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]].
 The grade asserts tier 1 under the accepted-together ordering rule,
 because the one load-bearing premise,
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]],
@@ -196,7 +196,7 @@ k = 2..13. No Lean declaration exists for this claim in this tree.
   by inspection, the class-level negation involution with the m = 3
   disjointness, and the honest-consequence fence with the
   threshold-layer vacuity argument.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
   reviewer's legs and planted controls with recorded outputs, the

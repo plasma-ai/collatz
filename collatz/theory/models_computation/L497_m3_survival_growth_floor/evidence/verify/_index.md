@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L497_m3_survival_growth_floor/evidence/verify
 desc: |
-  Independent verification records for L497: refutation_review_c031baa02/
+  Independent verification records for L497: refutation_review/
   holds the graded fresh-context refutation-charge review of the whole
   claim at c031baa02 (verdict refutation-failed; grade PASS, tier 1 in
   force in the order L47, L48, L498, L497), the record L497's tier 1
@@ -24,7 +24,7 @@ updated: 2026-09-18T08:06:15Z
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/iv_survival.py|iv_survival.py]]: ...
 
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review_c031baa02/_index|refutation_review_c031baa02/]]: Independent refutation-charge whole-claim review of L497 at c031baa02
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L497 at c031baa02
 from a frozen extraction: the reviewer's report (verdict
 refutation-failed; five findings, none a counterexample or an unproved
 load-bearing step) with eight scripts, a planted-controls runner and
@@ -37,7 +37,7 @@ L498, L497).
 
 ***
 
-**Records.** `refutation_review_c031baa02/` is the record of the graded
+**Records.** `refutation_review/` is the record of the graded
 fresh-context refutation-charge review of the whole statement, proof and
 author evidence as they stood at `c031baa02`: verdict refutation-failed,
 grade PASS with tier 1 asserted on the condition that L47 and L498 stand

@@ -98,7 +98,7 @@ asserted by a separately spawned fresh-context grader (Claude Fable 5.1),
 distinct from author and reviewer; the record -- report, grade, the
 reviewer's set-level leg and six planted controls, and the outputs captured
 at filing -- is retained under
-[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, and the dependency rows read; this card records
 the tier citing that grade (`grade.md`) and the report (`report.md`) and
@@ -150,7 +150,7 @@ conclusion]].
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md), with
   green machine evidence (the bridge re-run on every cycle found by
   exhaustive sweeps under both maps, plus mutation checks).
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` -- the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, fifteen attacks and verdict refutation-failed, the reviewer's
   set-level leg and six planted controls with the outputs captured at filing,

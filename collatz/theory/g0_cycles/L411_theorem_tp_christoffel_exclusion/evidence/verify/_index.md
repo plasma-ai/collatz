@@ -1,7 +1,7 @@
 ---
 name: theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify
 desc: |
-  Independent verification records for L411: refutation_review_4b32b39b7/
+  Independent verification records for L411: refutation_review/
   holds the graded fresh-context refutation-charge whole-claim review at
   subject revision 4b32b39b7 -- the reviewer's report (verdict
   refuted-as-stated: the escape sentence false by the T_{-1} 17-cycle,
@@ -19,7 +19,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/_index|..]]
 
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Refutation-charge whole-claim review of L411 at 4b32b39b7: the
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L411 at 4b32b39b7: the
 reviewer's report (verdict refuted-as-stated: the escape sentence false
 by the T_{-1} cycle through 17, |D| = 139; THEOREM TP without a proof;
 TP itself not disproved; nine findings) with its legs and run log, and
@@ -29,7 +29,7 @@ open and the refuted clause is removed from the statement at filing.
 
 ***
 
-One record is retained here. `refutation_review_4b32b39b7/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement field and author evidence as they stood at `4b32b39b7` (verdict
 refuted-as-stated; grade PASS with no tier asserted), whose filing page

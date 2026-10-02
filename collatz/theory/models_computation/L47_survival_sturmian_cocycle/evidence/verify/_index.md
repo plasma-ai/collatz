@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify
 desc: |
-  Independent verification records for L47: refutation_review_c031baa02/
+  Independent verification records for L47: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision c031baa02 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable legs and planted-control harness,
@@ -18,7 +18,7 @@ updated: 2026-09-18T07:10:00Z
 
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/_index|..]]
 
-[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review_c031baa02/_index|refutation_review_c031baa02/]]: Independent refutation-charge whole-claim review of L47 at subject
+[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L47 at subject
 revision c031baa02: the reviewer's report (verdict refutation-failed on
 the whole statement) and the separate grader's grade (PASS; the tier-1
 acceptance, first in the order L47, L48, L498, L497, L115), both by
@@ -28,7 +28,7 @@ recorded outputs; the record L47's tier 1 cites.
 
 ***
 
-The verification lane for L47. `refutation_review_c031baa02/` is the record
+The verification lane for L47. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement, proof and
 evidence as they stood at `c031baa02`; its filing page names the subject
 revision and paths, quotes the verdict and the grade, identifies the

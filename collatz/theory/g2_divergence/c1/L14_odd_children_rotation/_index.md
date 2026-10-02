@@ -171,7 +171,7 @@ author and reviewer; the record -- report, grade, the reviewer's
 independent leg and cross-check with their outputs captured at filing,
 and twelve planted controls with the reviewer's transcripts -- is retained
 under
-[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency rows read; this card
 records the tier citing that grade (`grade.md`) and the report
@@ -213,8 +213,8 @@ reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
 (R) only, in the frozen rows at `4b32b39b7` (the reviewer's reading), in
 the live ledger at `13fd3be16` (the grader's) and at this filing, the
 reading the grade's first condition requires; L12's tier rests on its
-record `evidence/verify/refutation_review_01e88d5a0/` and L13's on
-`evidence/verify/refutation_review_c4f6a0b77/`; L12 consumes nothing, so
+record `evidence/verify/refutation_review/` and L13's on
+`evidence/verify/refutation_review/`; L12 consumes nothing, so
 there is no cycle. Under the standing rules, if L12 later falls to tier 0
 for want of a retained record rather than by refutation, the acceptance
 stays in force and this card discloses L12's live standing, the grade
@@ -238,7 +238,7 @@ not asserted.
 - [ ] The phase-as-coordinate exact system -- the open
   [[research/g2_divergence/c1/odd_children_rotation_l14/doors/phase_tower_exact_system/_index|phase_tower_exact_system]]
   door.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, ten attacks and verdict refutation-failed, the
   reviewer's independent leg and cross-check with outputs captured at

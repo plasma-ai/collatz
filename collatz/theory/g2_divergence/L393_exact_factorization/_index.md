@@ -220,14 +220,14 @@ REPAIRED statement of clauses (a)+(b) has survived TWO independent
 fresh-context adversarial cycles: the batch fresh-context
 verification whose subject 1 was this statement (report of record filed
 at commit 2ea1eea7; its readable copy is
-`evidence/verify/assets/batch_report_2ea1eea7.md`, with provenance
+`evidence/verify/assets/batch_report.md`, with provenance
 and substitutions recorded on
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|the
 verification home]]), and a separate regrade verification (disjoint
 harness, git-archive isolation, blind to the first cycle; verdict
 REFUTATION-FAILED on the complete bounded repaired (a)+(b)
 statement; report of record filed at commit 6b3e19e1, readable copy
-`evidence/verify/assets/regrade_report_6b3e19e1.md` on the same
+`evidence/verify/assets/regrade_report.md` on the same
 home). The tier-1 warrant for clauses (a)+(b) therefore stands on
 this tree with both verdicts cited. The ROW's tier is held at 0 solely
 by clauses (c) and (d), which carry no independent verification — the

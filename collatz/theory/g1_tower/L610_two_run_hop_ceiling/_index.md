@@ -421,7 +421,7 @@ hypothesis, and constant in the repaired statement traced to its proof
 or evidence line; no orphan claims. The statement's glosses "tier 1 —
 read live" on L328 in §2 and "L328, tier 1, read live" in §6 match the
 live ledger again: L328 read tier 0 from 5155ab64, which lowered it,
-until the record `evidence/verify/refutation_review_a9fa24a6a/` on its
+until the record `evidence/verify/refutation_review/` on its
 own card returned it to tier 1.
 
 The paragraph below records the pre-pass verification state, kept for

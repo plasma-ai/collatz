@@ -171,7 +171,7 @@ validity premises. The statement's glosses "L379, tier 1", "L561(e)
 (tier 1)" and "L557(c) (tier 1)" record the standing those rows held
 until they were lowered: 5155ab64 lowered L379, and L561 and L557 read
 tier 1 through a9fa24a6a. L379 has since returned to tier 1 on the record
-filed under its `evidence/verify/refutation_review_a9fa24a6a/`; L561 and
+filed under its `evidence/verify/refutation_review/`; L561 and
 L557 read tier 0 in the live ledger for want of a retained record of
 their own. Adoption history: adopted onto L428's ladder after a challenge
 pass of record (the identity machine-walked, both exhibits verified,

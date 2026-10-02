@@ -96,7 +96,7 @@ planted controls, and the cited premise L26 stands at tier 1), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer, who asserted tier 1 for the whole statement field; the
 record is retained under
-[[theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, and the dependency reading. The reviewer read the
 frozen extraction (the statement field with the scope paragraph,
@@ -178,7 +178,7 @@ where the surviving gauge families begin]].
 - [x] Both parts proved in [_proof.md](_proof.md) -- pointwise increase
   for every alpha > 0, schema emptiness at alpha = 1 -- by the
   trailing-ones mechanism (D1)-(D3).
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   independent attacks and planted controls, the grader's own checks, and

@@ -99,7 +99,7 @@ fresh-context refutation-charge review at revision `01e88d5a0`
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
-[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer
 and the grader by role and model, and the dependency row read. The
 review re-derived by hand the odd branch (an odd preimage exists iff
@@ -139,7 +139,7 @@ mathematical content, none about L12 in the headings, and nothing in
 the report could only have come from excluded material), and the
 record's filing page states the ruling. The grade's PASS is the
 tier-1 acceptance: this card cites the grade
-(`collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review_01e88d5a0/grade.md`)
+(`collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/grade.md`)
 and the report (`report.md` beside it) and asserts no tier of its
 own. It applies to the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stand at
@@ -159,7 +159,7 @@ the Remark points forward to later bookkeeping.
   `Collatz.L12` (the preimage set equality, the branching
   biconditional, and the residue facts as companions); the `lean:`
   field stays empty until it lands.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
   reviewer's legs and six planted controls, the grader's check and

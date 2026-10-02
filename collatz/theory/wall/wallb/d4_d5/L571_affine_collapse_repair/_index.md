@@ -176,7 +176,7 @@ negated by `neg_l` with moduli and counts unchanged, the mechanism clause
 (iv)'s layer transport instantiates on the AP layers]].
 [[theory/models_computation/L48_b_blindness_theorem/_index|L48's clause (ii),
 at tier 1 on the refutation review filed under its
-`evidence/verify/refutation_review_c031baa02/`, is the set-level precedent for
+`evidence/verify/refutation_review/`, is the set-level precedent for
 the narrowed wording: the `(m, -b)` never-dip set is the exact
 mod-`2^k` negation of the `(m, b)` set — counts equal while the sets are
 disjoint at `m = 3`, `k >= 2`]]. And

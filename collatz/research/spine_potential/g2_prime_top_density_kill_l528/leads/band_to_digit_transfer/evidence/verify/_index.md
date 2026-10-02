@@ -44,7 +44,7 @@ the runtime records from the tree. The original contains 1,258 lines and is read
 from the repository history by its blob id with `git cat-file -p
 036eef2d02c2d85e74ba765bb658e0808158d589`.
 
-The [readable copy](assets/original_report_048ffdbd.md) carries every subject
+The [readable copy](assets/original_report.md) carries every subject
 section, finding and verdict as the verifier wrote them. It differs from the
 original in mechanical ways only. In the shared sections the verify vehicle and
 the author branch under audit (original lines 5–6) are named by role; the
@@ -61,7 +61,7 @@ records; `git ls-tree -r --name-only 048ffdbd` lists them under that directory,
 and they are not adopted here. The commands ran from the worktree root, so
 `--root .` is the repository root. The earlier batch verification’s report of
 record is the report committed at `50226448`, whose readable copy is
-`evidence/verify/assets/original_report_50226448.md` under
+`evidence/verify/assets/original_report.md` under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571’s
 verification home]], with its `harness/lot1_l571/` tree beside it at that
 commit. In the Independence section (original lines 29–79) the three SHA-256
@@ -75,7 +75,7 @@ scratch paths. In the subject 5 section the earlier batch verification, its legs
 and its report are written by role where the original wrote a run name and the
 commissioning reviewer is written by role (original lines 953–954, 959, 964,
 985, 1009, 1021, 1024, 1044–1045, 1050, 1053 and 1081). No other subject section
-is changed. The copy is filed as `assets/original_report_048ffdbd.md`.
+is changed. The copy is filed as `assets/original_report.md`.
 
 The shared subject block (lines 1–28), Independence (29–79), and Harness
 index (80–136) remain in the full retained report. The subject pages reproduce

@@ -18,12 +18,12 @@ updated: 2026-09-19T05:15:30Z
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py|main.py]]: ...
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/_index|verify/]]: Independent verification records for L93: refutation_review_4b32b39b7/
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/_index|verify/]]: Independent verification records for L93: refutation_review/
 (verdict refuted-as-stated on two side clauses; grade PASS, no tier),
-refutation_review_715492558/ on the text repaired after it (verdict as
+refutation_review_2/ on the text repaired after it (verdict as
 written refutation-failed; grade FAIL on the verdict category only, the
 explicitness side clause refuted-as-stated; no tier), and
-refutation_review_149450573/ on the text repaired again
+refutation_review_3/ on the text repaired again
 (refutation-failed; PASS, tier 1 asserted), the acceptance the card's
 tier cites.
 

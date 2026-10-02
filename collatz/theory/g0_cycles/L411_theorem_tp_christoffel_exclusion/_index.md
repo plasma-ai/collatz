@@ -139,7 +139,7 @@ proof is recorded; its 4176 quick cases are 856 distinct rotation
 classes (the tested quantity is rotation- and sign-invariant), and
 it omits the trivial words 0 and 1 (slopes 0/1 and 1/0), which the
 statement's formula admits. The review's legs under
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]]
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 check the bound by two routes disjoint from `main.py`'s rho
 summation, far beyond the grid and with the trivial words included
 (route A: 467,840 concatenations with p <= 60, q <= 40, m, n <= 8
@@ -155,7 +155,7 @@ refutation-charge whole-claim review (reviewer: fresh-context
 session, Claude Fable 5.1; `report.md`), graded **PASS** with no
 tier asserted by a separately spawned fresh-context grader (Claude
 Fable 5.1; `grade.md`); the record is retained under
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]].
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]].
 The verdict's exact defect, in the report's words: "the frozen
 statement field asserts 'THEOREM TP' over an infinite family with no
 proof anywhere in the subject and only base-case finite coverage
@@ -246,7 +246,7 @@ the two-block Christoffel concatenations]].
   adopted; UK-1/UK-2 and the coverage inventory recorded, not
   warranted.
 - [x] Independent refutation-charge whole-claim review at 4b32b39b7
-  filed under `evidence/verify/refutation_review_4b32b39b7/`:
+  filed under `evidence/verify/refutation_review/`:
   verdict refuted-as-stated (the escape sentence false by the T_{-1}
   17-cycle, |D| = 139; THEOREM TP without a proof, the grid
   base-case coverage), TP itself proof absent, statement unresolved,

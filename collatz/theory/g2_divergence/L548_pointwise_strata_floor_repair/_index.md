@@ -236,7 +236,7 @@ contract-complete report of an isolated fresh-context verifier against the
 entire NPT/BTF/K-TAIL/DIV/F1 row frozen at subject revision
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`, a revision outside this
 repository's history whose reviewed pages are preserved under
-`evidence/assets/frozen_subject_ad19553d/`.  The verifier was charged to
+`evidence/assets/frozen_subject/`.  The verifier was charged to
 refute the signed and any-alphabet quantifiers, exception classification,
 finite-census boundary, expanding-period scope, conductor fence, and every
 consequence sentence.  Its strongest attack exhibited a failure of the

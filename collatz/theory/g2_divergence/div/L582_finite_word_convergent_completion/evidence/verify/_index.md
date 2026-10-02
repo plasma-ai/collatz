@@ -79,7 +79,7 @@ charged against the L582 verification RECORD frozen at pin
 `97dee8c3ceefca73a2079e4a4250a6d240d02449` — not against the row's
 mathematics. That verification's report of record, filed at commit
 `2ea1eea7`, is retained as a readable copy,
-`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report_2ea1eea7.md`,
+`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report.md`,
 under
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|L393's
 verification home, its first subject's claim, whose index records the

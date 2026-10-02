@@ -18,7 +18,7 @@ updated: 2026-09-18T04:50:52Z
 
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/_index|verify/]]: Independent verification records for L376: refutation_review_a9fa24a6a/
+[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/_index|verify/]]: Independent verification records for L376: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision a9fa24a6a -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable leg, and the separate grader's

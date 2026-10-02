@@ -220,7 +220,7 @@ step), graded by a separately spawned fresh-context grader (Claude Fable
 5.1); the record — report, grade, the reviewer's five runnable attack
 scripts, the author run's results file and the read-set ruling — is
 retained under
-[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/_index|evidence/verify/refutation_review_0633fa431/]],
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency rows read. The grade was
 **WITHHELD** at its writing on report part (e) alone — the consumed
@@ -236,10 +236,10 @@ governs (`wiki/verification.md`: a grade written conditional on a
 premise's tier is governed by its condition).
 [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] stands at
 tier 1 on its filed record
-(`evidence/verify/refutation_review_cf5c9132f/`, from `44a692135`);
+(`evidence/verify/refutation_review/`, from `44a692135`);
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] stands at
 tier 1 on the regrade of its filed record
-(`evidence/verify/refutation_review_a9fa24a6a/`), promoted in this landing
+(`evidence/verify/refutation_review/`), promoted in this landing
 once L328 and L376 stood at tier 1 (both from `44a692135`), in the order
 L328, L376, L379;
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] read tier 2 at
@@ -356,7 +356,7 @@ carries the Pillai-equation check alongside the standing flags on
   returned refuted-as-stated on the surfaces above; clauses (i)–(vi)
   survived its disjoint route); neither its report nor a grade the tier
   law counts is retained here, so it confers no tier.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_0633fa431/` —
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` —
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, seventeen attacks and verdict refutation-failed, the
   five runnable attack scripts, the grade by a grader distinct from author

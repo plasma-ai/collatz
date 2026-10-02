@@ -29,7 +29,7 @@ unedited; only this claim-local index and path give it a durable corpus home.
 adopted byte-for-byte from the grading battery.  Revision
 `55465184a61da3df2b34fbb9dcf21524001ec3bf` is not in the repository's history.
 The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject_55465184/`: `_index.md.txt`, `_proof.md.txt`,
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its original
 path in `provenance.json` there.
 

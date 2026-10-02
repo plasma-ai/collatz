@@ -19,7 +19,7 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/g2_divergence/b2/L32_class_a_statistics/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/_index|verify/]]: Independent verification records for L32: refutation_review_01e88d5a0/
+[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/_index|verify/]]: Independent verification records for L32: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and six planted controls, and

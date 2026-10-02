@@ -29,7 +29,7 @@ The source programs and mathematical checks are unchanged. This asset does not
 update the reviewed statement or establish a new verdict or verification tier.
 The source revision is not in the repository's history. The claim folder's own
 pages at that revision (card, proof, doors, evidence index and program) are
-preserved as plain files in ../frozen_subject_9c3fef71/; pin-context pages
+preserved as plain files in ../frozen_subject/; pin-context pages
 outside the folder that the report also read are not part of this snapshot.
 No successful run output, run logs, private runtime archives, tests, or
 unrelated research pages are included. Python and third-party packages remain

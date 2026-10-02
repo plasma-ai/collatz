@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L496_first_dip_automata/evidence/verify
 desc: |
-  Independent verification records for L496: refutation_review_4b32b39b7/,
+  Independent verification records for L496: refutation_review/,
   the record of the graded fresh-context refutation-charge review at
   4b32b39b7 (verdict refutation-failed; grade PASS, tier 1 in force),
   which the claim's tier 1 cites; and the second-route checker of an
@@ -22,7 +22,7 @@ updated: 2026-09-18T21:05:00Z
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/l436.py|l436.py]]: ...
 
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Refutation-charge whole-claim review of L496 at 4b32b39b7: the reviewer's
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L496 at 4b32b39b7: the reviewer's
 report (verdict refutation-failed; seven low-severity findings, none
 load-bearing) with five runnable legs and seven planted controls, and the
 separate grader's grade (PASS; the tier-1 acceptance, conditional on L21,
@@ -34,7 +34,7 @@ the record L496's tier 1 cites.
 
 ***
 
-**Standing of this folder.** `refutation_review_4b32b39b7/` is the record of
+**Standing of this folder.** `refutation_review/` is the record of
 the graded fresh-context refutation-charge review of the whole statement,
 proof and author evidence as they stood at `4b32b39b7`: the reviewer's report
 (verdict refutation-failed; seven low-severity findings, none load-bearing),

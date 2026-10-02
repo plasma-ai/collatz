@@ -3,7 +3,7 @@ name: theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify
 desc: |
   Independent verification records for L329: main.py, the harness of an
   earlier fresh-context adversarial review, kept as a leg without a
-  report (it confers no tier), and refutation_review_01e88d5a0/, the
+  report (it confers no tier), and refutation_review/, the
   graded refutation-charge whole-claim review at subject revision
   01e88d5a0 (verdict refutation-failed; grade PASS, tier 1) with the
   reviewer's legs, six planted controls and the grader's spot-check; the
@@ -20,7 +20,7 @@ updated: 2026-09-18T11:30:00Z
 
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Independent refutation-charge whole-claim review of L329 at subject
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L329 at subject
 revision 01e88d5a0: the reviewer's report (verdict refutation-failed;
 six findings, one a defect in the written (f) proof with its corrected
 argument, none a disproof) with its legs and six planted controls, and
@@ -30,7 +30,7 @@ identified by role and model; the record of L329's tier-1 standing.
 
 ***
 
-**Standing of this folder.** `refutation_review_01e88d5a0/` is the
+**Standing of this folder.** `refutation_review/` is the
 record of the graded fresh-context refutation-charge review of the
 whole statement, proof and author evidence as they stood at
 `01e88d5a0`: the reviewer's report (verdict refutation-failed, six

@@ -172,7 +172,7 @@ revision `c4f6a0b77` (reviewer: fresh-context session, Claude Fable 5.1;
 verdict **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency row read. The review
 re-derived all five clauses -- the identity (i) by the additive integer
@@ -222,7 +222,7 @@ not in question.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, ten attacks and verdict refutation-failed, the
   reviewer's programs and two planted controls with their transcripts, the

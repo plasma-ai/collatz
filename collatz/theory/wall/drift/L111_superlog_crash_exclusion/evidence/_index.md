@@ -20,10 +20,10 @@ updated: 2026-09-19T01:35:00Z
 
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py|main.py]]: ...
 
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/_index|verify/]]: Independent verification records for L111: refutation_review_715492558/,
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/_index|verify/]]: Independent verification records for L111: refutation_review_2/,
 the graded fresh blind review of the statement as repaired (verdict
 refutation-failed; grade PASS, the tier-1 acceptance the card cites), and
-refutation_review_4b32b39b7/, the earlier graded review of the text
+refutation_review/, the earlier graded review of the text
 before the (iv) fence repair (grade PASS conditional on that repair, made
 at its filing; it warranted no tier for the repaired statement).
 

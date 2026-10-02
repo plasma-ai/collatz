@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L27_schema_v1_impossibility/evidence/verify
 desc: |
-  Independent verification records for L27: refutation_review_4b32b39b7/
+  Independent verification records for L27: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at
   4b32b39b7 (verdict refutation-failed; grade PASS, tier 1 asserted, in
   force while L26 stands at tier at least 1 with no stale mark; tier 2
@@ -16,7 +16,7 @@ updated: 2026-09-18T21:05:00Z
 
 [[theory/spine_potential/L27_schema_v1_impossibility/evidence/_index|..]]
 
-[[theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Refutation-charge whole-claim review of L27 at 4b32b39b7: the
+[[theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L27 at 4b32b39b7: the
 reviewer's report (verdict refutation-failed; five findings, none
 load-bearing) with its attacks and seven planted controls filed as
 diffs, and the separate grader's grade (PASS; tier 1 in force while L26
@@ -27,7 +27,7 @@ record L27's tier 1 cites.
 
 ***
 
-One record is retained here. `refutation_review_4b32b39b7/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement field with its scope paragraph, the proof and the evidence as
 they stood at `4b32b39b7` (verdict refutation-failed; grade PASS, tier 1

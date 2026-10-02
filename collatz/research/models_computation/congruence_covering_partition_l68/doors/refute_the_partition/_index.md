@@ -30,7 +30,7 @@ narrative, not as verification records: no report, grade or subject
 revision of either pass is retained, and
 [[theory/models_computation/L68_congruence_covering_partition/_index|L68]]
 reads tier 1 on its live card by the filed record
-`evidence/verify/refutation_review_5d7790ed9/` -- the fresh blind
+`evidence/verify/refutation_review_2/` -- the fresh blind
 refutation-charge review of its repaired statement at 5d7790ed9,
 verdict refutation-failed, grade PASS with tier 1 asserted -- not by
 either attack; what the second attack left behind is its harness,

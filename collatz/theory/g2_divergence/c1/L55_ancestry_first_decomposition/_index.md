@@ -145,7 +145,7 @@ from author and reviewer; the record -- report, grade, the reviewer's
 attack leg with its two recorded logs, the seven planted controls with
 their driver and recorded log, and the grader's spot-check with its
 output -- is retained under
-[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency rows read; this card
 records the tier citing that grade (`grade.md`) and the report
@@ -197,8 +197,8 @@ and `updated:` stamp in `evidence/verify/_index.md`, and the added
 record. Dependency reading: L12 and L13 proved, tier 1, no
 `standing: stale` mark in the live ledger at `4b32b39b7` and at this
 filing, the reading the grade's first condition requires, each on its
-own filed record (L12 at `refutation_review_01e88d5a0/`, L13 at
-`refutation_review_c4f6a0b77/` under their cards' `evidence/verify/`);
+own filed record (L12 at `refutation_review/`, L13 at
+`refutation_review/` under their cards' `evidence/verify/`);
 L13 consumes L12 and L12 consumes nothing, so there is no cycle; neither
 is load-bearing, the proof re-deriving the preimage facts and the ray
 identity inline. Under the standing rules, if either premise later falls
@@ -219,7 +219,7 @@ Nothing mathematical is open; a zero-loss reduction frame of identities
 and equivalences, with an earlier review's one robustness note folded
 in. Open:
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
   reviewer's attack leg and seven planted controls with their recorded

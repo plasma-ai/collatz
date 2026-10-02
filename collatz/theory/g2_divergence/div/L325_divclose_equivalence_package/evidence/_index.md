@@ -18,7 +18,7 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify/]]: Independent verification records for L325: refutation_review_01e88d5a0/
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify/]]: Independent verification records for L325: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed)
 with two legs and eight planted controls, and the separate grader's grade

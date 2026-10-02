@@ -146,7 +146,7 @@ review at revision `c4f6a0b77` (reviewer: fresh-context session, Claude
 Fable 5.1; verdict **refutation-failed**), graded **PASS** by a separately
 spawned fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
-[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths (the statement field
 with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py`, this claim's row of
@@ -213,7 +213,7 @@ or leg and conferred no tier; the record that does is the one above.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, ten attacks and verdict refutation-failed, the reviewer's
   leg and seven planted controls with their outputs, and the grade PASS by

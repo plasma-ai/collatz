@@ -110,7 +110,7 @@ load-bearing step, and the author evidence reruns green in both modes),
 graded **PASS** by a separately spawned fresh-context grader (Claude Fable
 5.1), distinct from author and reviewer, who asserted tier 1 for the whole
 statement field; the record is retained under
-[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency reading. The reviewer
 read the frozen extraction (the statement field, [_proof.md](_proof.md),
@@ -218,7 +218,7 @@ consumers, and the kernel surface is landed; open only on tier 2 and on
 the review's four non-blocking repairs.
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md).
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   independent leg and planted controls, the grader's own checks, and the

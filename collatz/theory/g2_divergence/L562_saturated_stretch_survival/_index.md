@@ -131,7 +131,7 @@ as a local binary-language survival law, not as a divergence mechanism]].
 an independent verification is retained under `evidence/verify/`; what is
 retained there is the reviewer's harness, the commissioner's corroboration leg
 and the commissioner's disposition note, described below, with the reviewed
-pages preserved under `evidence/assets/frozen_subject_55465184/`.  The
+pages preserved under `evidence/assets/frozen_subject/`.  The
 universal argument is elementary and self-contained; the executable grids are
 finite corroboration and have not been substituted for proof.
 
@@ -181,7 +181,7 @@ nor is any countersign.  The grading leg's docstring speaks of
 the proof's author, not a grader distinct from author and reviewer as the tier
 law requires.  The pin `55465184a61da3df2b34fbb9dcf21524001ec3bf` is not in
 this repository's history; the reviewed pages are preserved as plain files
-under `evidence/assets/frozen_subject_55465184/`, and the current statement is
+under `evidence/assets/frozen_subject/`, and the current statement is
 byte-identical to the frozen statement while `_proof.md` differs from its
 frozen copy only in its path prefix, so the subject text a future review would
 read is the text that was reviewed.

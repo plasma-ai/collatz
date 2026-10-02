@@ -19,7 +19,7 @@ updated: 2026-09-18T06:10:00Z
 
 [[theory/g1_tower/L379_break_rewrite_dissolved/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/_index|verify/]]: Independent verification records for L379: refutation_review_a9fa24a6a/
+[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/_index|verify/]]: Independent verification records for L379: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision a9fa24a6a -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and planted controls, the

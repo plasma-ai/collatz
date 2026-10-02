@@ -150,7 +150,7 @@ review at revision `4b32b39b7` (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
-[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer
 and the grader by role and model, the grade's five conditions, the
 readings under which the acceptance covers the consequence glosses,
@@ -225,7 +225,7 @@ used only for the continuity of C on Z_2, which L30's statement
 asserts and the proof re-derives inline; L30 stood at tier 1 with no
 stale mark at `4b32b39b7` and in the live ledger at this filing, its
 own acceptance filed first (at `4b32b39b7`, under
-[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review_c4f6a0b77/_index|its record]])
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/_index|its record]])
 and this one after it; if L30 later falls to tier 0 for want of a
 retained record, this acceptance stays in force and this card
 discloses L30's live standing. The record page discloses, in one
@@ -249,7 +249,7 @@ it. No Lean declaration exists for this claim in this tree.
 - [x] Machine evidence green in quick and full modes; slope attainment
   machine-attested for m <= 4 and load-bearing nowhere -- consumers
   use only the valuation lower bound.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, eleven attacks and verdict refutation-failed,
   the reviewer's leg and eleven planted controls with outputs captured

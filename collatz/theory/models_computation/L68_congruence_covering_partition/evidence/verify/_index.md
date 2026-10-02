@@ -33,16 +33,16 @@ updated: 2026-09-19T03:31:31Z
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/l68d.py|l68d.py]]: ...
 
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L68 at subject
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L68 at subject
 revision 4b32b39b7: the reviewer's report with its runnable legs, saved
 outputs and nine mutation probes filed as diffs, and the separate
 grader's grade (PASS, no tier asserted) with its recount and rerun
 transcript, both by fresh-context sessions identified by role and model;
 the reviewed text is this record's subject; the clause was repaired
-after this review and reviewed afresh at refutation_review_5d7790ed9/
+after this review and reviewed afresh at refutation_review_2/
 (tier 1).
 
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_5d7790ed9/_index|refutation_review_5d7790ed9/]]: Independent refutation-charge whole-claim review of L68 at subject
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L68 at subject
 revision 5d7790ed9, the statement as repaired after 4b32b39b7: the
 reviewer's report (verdict refutation-failed; seven findings, none
 load-bearing) with its leg and ten planted controls filed as diffs, and
@@ -55,7 +55,7 @@ immaterial.
 
 ***
 
-**Standing of this folder.** `refutation_review_4b32b39b7/` is the record of
+**Standing of this folder.** `refutation_review/` is the record of
 the graded fresh-context refutation-charge review of the whole statement,
 proof and author evidence as they stood at `4b32b39b7`: the reviewer's report
 (verdict refuted-as-stated on the (3, -1) piece-inventory clause -- 1,755
@@ -71,7 +71,7 @@ the dependency rows as read and as live, gives the rerun line and exit code
 of each leg, states that the reviewed statement and proof stood unrepaired
 at that filing (the grade's repair sketch, since made as the card's Standing
 records), records the preparer's removals as independence facts, and lists
-the filing edits. `refutation_review_5d7790ed9/` is the record of the fresh
+the filing edits. `refutation_review_2/` is the record of the fresh
 blind refutation-charge review of the repaired statement, proof and author
 evidence at `5d7790ed9`: the reviewer's report (verdict refutation-failed;
 thirteen attacks; seven findings, none load-bearing, Findings 1 and 2

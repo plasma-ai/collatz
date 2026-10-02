@@ -2,9 +2,9 @@
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify
 desc: |
   Independent verification records for L594 at subject revision
-  bfff36c3: refutation_review_bfff36c3_cycle1/ is the first fresh-context
+  bfff36c3: refutation_review_cycle1/ is the first fresh-context
   review, a focused record carrying no tier (grade WITHHELD on an
-  isolation boundary); refutation_review_bfff36c3_cycle2/ is the second,
+  isolation boundary); refutation_review_cycle2/ is the second,
   on a tightened read set, with verdict refutation-failed, grade PASS
   asserting tier 1, two runnable legs and a run sheet.
 tags: []
@@ -17,14 +17,14 @@ updated: 2026-09-17T20:45:00Z
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/_index|..]]
 
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/_index|refutation_review_bfff36c3_cycle1/]]: First fresh-context refutation-charge review of L594 at subject
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/_index|refutation_review_cycle1/]]: First fresh-context refutation-charge review of L594 at subject
 revision bfff36c3, kept as a focused record carrying no tier: the
 reviewer's report (verdict refutation-failed; fifteen attacks, a
 direct-anchor recount filed as independent_recount.py) and the
 grader's grade, WITHHELD on an isolation boundary -- the reviewer's
 disclosed over-read of the card body -- not on the mathematics.
 
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle2/_index|refutation_review_bfff36c3_cycle2/]]: Second independent refutation-charge review of L594 at subject
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle2/_index|refutation_review_cycle2/]]: Second independent refutation-charge review of L594 at subject
 revision bfff36c3 on a tightened read set: the reviewer's report
 (verdict refutation-failed) with its two runnable legs
 recount_c_map.py and math_checks.py, the separate grader's grade

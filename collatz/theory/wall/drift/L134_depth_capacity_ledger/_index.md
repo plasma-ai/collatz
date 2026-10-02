@@ -149,7 +149,7 @@ refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
-[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency row read. The review
 re-derived all five clauses -- the span identity (i) by telescoping,
@@ -200,7 +200,7 @@ one declared premise (its (ii) certificate chain carries the log shape of
 (iii); L29 is terrain whose one used direction the proof proves itself),
 stood proved at tier 1 with no stale mark in the live ledger at this
 filing, on its own retained record under
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review_c4f6a0b77/_index|its card's evidence/verify/refutation_review_c4f6a0b77/]];
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|its card's evidence/verify/refutation_review/]];
 the acceptance is in force in that order, L63 first and then L134. If L63
 later falls to tier 0 for want of a retained record rather than by
 refutation, this acceptance stays in force and this card discloses L63's
@@ -218,7 +218,7 @@ tier 2 is not in question.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, eleven attacks and verdict refutation-failed, the
   reviewer's programs, transcript and five planted controls, with the

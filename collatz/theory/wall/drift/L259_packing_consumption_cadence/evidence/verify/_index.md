@@ -1,7 +1,7 @@
 ---
 name: theory/wall/drift/L259_packing_consumption_cadence/evidence/verify
 desc: |
-  Independent verification records for L259: refutation_review_4b32b39b7/
+  Independent verification records for L259: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable leg and twelve planted controls,
@@ -17,7 +17,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/_index|..]]
 
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L259 at subject
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L259 at subject
 revision 4b32b39b7: the reviewer's report (verdict refutation-failed on
 the whole statement; eight findings, none load-bearing) and the separate
 grader's grade (PASS; the tier-1 acceptance), both by fresh-context
@@ -27,7 +27,7 @@ and the outputs captured at filing; the record L259's tier 1 cites.
 
 ***
 
-The verification lane for L259. `refutation_review_4b32b39b7/` is the record
+The verification lane for L259. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement, proof and
 evidence as they stood at `4b32b39b7`; its filing page names the subject
 revision and paths, quotes the verdict and the grade, identifies the

@@ -88,9 +88,9 @@ rested on them. Replacing them with MASTER moves the joint from those bank
 compositions, which have no ledger row of their own, onto proved ledger rows
 (L10(a′), L115(i)). Both read tier 1 until 5155ab64 lowered them; L10 reads
 tier 1 in the live ledger by the acceptance record under its card's
-`evidence/verify/refutation_review_a9fa24a6a/` (behind L9, promoted first)
+`evidence/verify/refutation_review/` (behind L9, promoted first)
 and L115 by the acceptance record under its card's
-`evidence/verify/refutation_review_c031baa02/` (behind L47, L497 and L498,
+`evidence/verify/refutation_review_3/` (behind L47, L497 and L498,
 promoted first).
 
 ## The derivation

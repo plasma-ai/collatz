@@ -87,7 +87,7 @@ is a gap.
    payment.** The record staircase decays linearly
    ([[theory/g1_tower/L521_lock_pinch_package/_index|L521]], tier 1 on the
    acceptance record under its card's
-   `evidence/verify/refutation_review_715492558/`, the ceiling
+   `evidence/verify/refutation_review_2/`, the ceiling
    `L3 − 1 < 2/3` in window form): the exact-line enemy is dead, and H1
    therefore owes a forced payment per induced hop — the demand law's LOWER
    branch, already in the shape L428's demand-rate ground states. OWNER:

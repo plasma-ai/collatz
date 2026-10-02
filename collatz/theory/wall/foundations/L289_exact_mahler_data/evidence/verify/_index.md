@@ -1,7 +1,7 @@
 ---
 name: theory/wall/foundations/L289_exact_mahler_data/evidence/verify
 desc: |
-  Independent verification records for L289: refutation_review_4b32b39b7/
+  Independent verification records for L289: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable leg and eleven planted controls,
@@ -17,7 +17,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/_index|..]]
 
-[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L289 at subject
+[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L289 at subject
 revision 4b32b39b7: the reviewer's report (verdict refutation-failed; six
 findings, none load-bearing) and the separate grader's grade (PASS; the
 tier-1 acceptance, under five conditions), both by fresh-context sessions
@@ -27,7 +27,7 @@ the record L289's tier 1 cites.
 
 ***
 
-The verification lane for L289. `refutation_review_4b32b39b7/` is the record
+The verification lane for L289. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement (with its
 Conventions and Scope paragraphs), proof and evidence as they stood at
 `4b32b39b7`; its filing page names the subject revision and paths, quotes

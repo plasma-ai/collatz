@@ -140,7 +140,7 @@ revision `c031baa02` (reviewer: fresh-context session, Claude Fable 5.1;
 verdict **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
-[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]],
+[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency rows read. The review
 re-derived the exact-remainder lift, the level-by-level injectivity and the
@@ -205,7 +205,7 @@ for this claim in this tree.
 - [x] Proved on [_proof.md](_proof.md): the driving-word dichotomy,
   the M_0/M_1 recursion, the encoding bridge over Z (all odd b), and
   the exact per-level corollaries.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   legs and planted-control harness with recorded outputs, and the grade

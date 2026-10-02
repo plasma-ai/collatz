@@ -48,7 +48,7 @@ live on the claim card and derive from the whole report, not from possession of
 code.  Neither report commit `f7460d0` nor claim pin
 `c4f63274ec2969223b6bda01b5f6321a74d6e370` is in the repository's history.  The
 reviewed pages at the claim pin are preserved as plain files under
-`../assets/frozen_subject_c4f63274/`: `_index.md.txt`, `_proof.md.txt`,
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `doors__index.md.txt`, `doors_sporadic_deep_enders__index.md.txt`,
 `evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its original
 path in `provenance.json` there.  The vehicle's report is not preserved in this

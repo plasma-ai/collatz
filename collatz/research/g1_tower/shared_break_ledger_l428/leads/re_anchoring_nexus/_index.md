@@ -72,7 +72,7 @@ boundary as consumptions, and lifts L304's d1l5_1 premise off exhibit
 grade — hardening the H1 horn of the kernel dichotomy toward G1.
 
 **What it rests on.** The instruments stand in this area at their own tiers on their own
-pages (L380 at tier 0, L521 at tier 1 on `refutation_review_715492558`), in
+pages (L380 at tier 0, L521 at tier 1 on `refutation_review_2`), in
 the wall rows' own vocabulary:
 [[theory/g1_tower/L380_theorem_nd/_index|L380 works the identical potential —
 Phi = x^24 2^{15 v} at pd points is L304's pd-point form verbatim, the

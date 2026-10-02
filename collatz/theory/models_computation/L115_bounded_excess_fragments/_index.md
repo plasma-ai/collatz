@@ -189,7 +189,7 @@ independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1), graded **PASS** with no tier
 asserted by a separately spawned fresh-context grader (Claude
 Fable 5.1); the record is retained under
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]].
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]].
 That reviewer disclosed that printing the card displayed its then Significance,
 How-to-verify, Standing and Roadmap prose beyond the statement and convention
 block, the Standing paragraph then describing an earlier unretained pass; the
@@ -225,7 +225,7 @@ independent fresh-context refutation-charge review (reviewer: fresh-context
 session, Claude Fable 5.1), verdict **refutation-failed**: every clause
 survived, with six findings, none a counterexample or an unsupported
 load-bearing step; the record is retained under
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_609646933/_index|evidence/verify/refutation_review_609646933/]].
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
 That reviewer disclosed that the card was read as one file, so its then Standing
 and Roadmap prose (card lines 181-297 at 609646933, carrying the first review's
 verdict and witness and the account of an earlier unretained pass) entered
@@ -264,7 +264,7 @@ the cocycle to level 36,818, both (ii) conclusions on the actual word to
 k = 6000, and eight planted controls — with seven findings, none a
 counterexample or an unsupported load-bearing step; the record is retained
 under
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]].
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]].
 The separately spawned fresh-context grader (Claude Fable 5.1) graded it
 **PASS**, the tier-1 acceptance, asserting tier 1 for L115 at c031baa02
 effective only once L47, L497 and L498 stand at tier at least 1 with no stale
@@ -357,7 +357,7 @@ declaration is planned for this claim; kernel status: none.
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` — the
+- [x] Tier 1: filed at `evidence/verify/refutation_review_3/` — the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, nine attacks and verdict refutation-failed, the reviewer's
   eight legs and eight planted controls with recorded outputs, and the grade

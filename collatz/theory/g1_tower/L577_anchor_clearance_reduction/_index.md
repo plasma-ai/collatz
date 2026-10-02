@@ -147,7 +147,7 @@ is what carries the claim for divergent orbits.
 Proved, tier 1 — the pinned statement survived an independent fresh-context
 adversarial verification charged to refute it, and the record is retained
 under
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/_index|evidence/verify/refutation_review_3b0c8dd0/]]:
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 the batch dependency-ordered verification (L577, L578, L579, L580, the
 repaired L428), an isolated fresh-context reviewer reading only bytes at pin
 `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed L577 refutation-failed —
@@ -212,7 +212,7 @@ primary-source literature pass.
   whole-row pass); the report, the reviewer's leg, the parent node's
   non-author grader's countersign (the grade asserting tier 1) and the void
   author-node grade are retained under
-  `evidence/verify/refutation_review_3b0c8dd0/`.
+  `evidence/verify/refutation_review/`.
 - [ ] Literature flag discharged by the primary-source literature pass.
 
 **Next:**

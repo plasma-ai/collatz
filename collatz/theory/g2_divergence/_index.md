@@ -663,7 +663,7 @@ run-count law
 ([[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]];
 its graded fresh-context review of the statement repaired after its first
 review is retained under its `evidence/verify/` as
-`refutation_review_715492558/`),
+`refutation_review_2/`),
 and one holds at tier 2 — a kernel proof with an independent, graded
 whole-statement fidelity audit and the non-author clean gate run at
 promotion — the explicit positive-density log-time theorem

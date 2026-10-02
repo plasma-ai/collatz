@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity_bfff36c3/_index|statement_fidelity_bfff36c3/]]: Independent whole-statement fidelity audit of `Collatz.L153.claim` at
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent whole-statement fidelity audit of `Collatz.L153.claim` at
 subject revision bfff36c3: the reviewer's report (verdict
 refutation-failed, three non-conjunct sentences filed as findings)
 and the separate grader's grade (PASS, tier 2 asserted conditional
@@ -43,7 +43,7 @@ rather than step-bounded search).
 **Runtime.** ~1 s; no quick/full split (the `--quick` flag is
 accepted and ignored).
 
-**Fidelity record.** `statement_fidelity_bfff36c3/` is the record of the
+**Fidelity record.** `statement_fidelity/` is the record of the
 independent whole-statement fidelity audit of `Collatz.L153.claim` that,
 with the kernel proof and the non-author clean-checkout gate run at
 filing, warrants tier 2 only once the grade's L25 condition holds; the

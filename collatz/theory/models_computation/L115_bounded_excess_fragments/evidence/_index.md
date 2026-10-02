@@ -21,12 +21,12 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/_index|verify/]]: Independent verification records for L115: refutation_review_a9fa24a6a/
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/_index|verify/]]: Independent verification records for L115: refutation_review/
 (verdict refuted-as-stated on clause (ii); grade PASS, no tier), answered
 by the clause (ii) repair;
-refutation_review_609646933/ (the repaired statement; verdict
+refutation_review_2/ (the repaired statement; verdict
 refutation-failed; grade WITHHELD on part (e) alone, no tier), answered
-by the statement-surface repairs; refutation_review_c031baa02/ (the
+by the statement-surface repairs; refutation_review_3/ (the
 statement as it now stands; verdict refutation-failed; grade PASS, tier 1
 in force), which the claim's tier 1 cites.
 

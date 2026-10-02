@@ -64,7 +64,7 @@ this kill as its first gap in chain order is accurate.
    [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], and
    [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (L29,
    L63, L134, and L521 tier 1, L521's on the acceptance record under its
-   card's `evidence/verify/refutation_review_715492558/`; fences
+   card's `evidence/verify/refutation_review_2/`; fences
    carried).** At pd anchors
    `Q <= 5d`; on every positive-clearance witness window
    `Q <= 3(log2 x_e + 1) + 3η − 5E − c·O` (`c = 5 − 3·L3`, certificate
@@ -383,7 +383,7 @@ L577 holds at tier 1 (whole repaired statement, refutation-failed at
 an isolated blind pass); L579 holds at tier 1 (whole statement,
 refutation-failed at a blind re-review of 0633fa431 whose report,
 grade and attack scripts are retained under its
-`evidence/verify/refutation_review_0633fa431/`; at 44a692135 it read
+`evidence/verify/refutation_review/`; at 44a692135 it read
 tier 0 for want of a retained record, and at a9fa24a6a tier 1); L578
 and L580 read tier 0 (at a9fa24a6a they read tier 1 on the isolated
 blind passes their cards describe, but no report or grade of those

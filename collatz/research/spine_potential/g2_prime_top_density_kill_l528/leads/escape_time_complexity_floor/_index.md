@@ -128,7 +128,7 @@ identity**: the affine bookkeeping through which all three are read is held —
 (exact orbit algebra and log accounting, tier 1),
 [[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 1, on
 the acceptance record under its card's
-`evidence/verify/refutation_review_715492558/`), and
+`evidence/verify/refutation_review_2/`), and
 [[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]]'s affine-block
 mechanism (tier 0).
 

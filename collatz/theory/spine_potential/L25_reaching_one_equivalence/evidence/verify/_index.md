@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L25_reaching_one_equivalence/evidence/verify
 desc: |
-  Independent verification records for L25: refutation_review_01e88d5a0/
+  Independent verification records for L25: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed)
   with its independent leg, its planted controls and their logs, and the
@@ -18,7 +18,7 @@ updated: 2026-09-18T11:30:00Z
 
 [[theory/spine_potential/L25_reaching_one_equivalence/evidence/_index|..]]
 
-[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Independent refutation-charge whole-claim review of L25 at subject
+[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L25 at subject
 revision 01e88d5a0: the reviewer's report (verdict refutation-failed;
 six findings, none load-bearing) with its independent leg, planted
 controls and logs, and the separate grader's grade (PASS; tier 1 in
@@ -29,7 +29,7 @@ cites.
 
 ***
 
-The verification lane for L25. `refutation_review_01e88d5a0/` is the
+The verification lane for L25. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement, proof
 and author evidence as they stood at `01e88d5a0`; its filing page names
 the subject revision and paths, quotes the verdict and the grade,

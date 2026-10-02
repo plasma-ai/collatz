@@ -129,7 +129,7 @@ import quoted on L580's row (tier 0, read live; at a9fa24a6a it read
 tier 1). (C) is conditional on
 **[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]** (tier 1,
 read live, on the graded post-repair review filed under its
-`evidence/verify/refutation_review_73184abac/`; at 0633fa431 it read
+`evidence/verify/refutation_review/`; at 0633fa431 it read
 tier 0 for want of a filed record, and at a9fa24a6a tier 1; an earlier
 independent verification pass returned **refuted-as-stated** on a
 card-surface defect — the Evertse 2004 carrier's printed

@@ -104,7 +104,7 @@ upper bounds and a proved recurrence bootstrap.
 These conclusions retain author standing; the inherited L47/L492/L497
 certificates confer no independent verification on them. L47 and L497 read
 tier 1 by the acceptance records under their cards'
-`evidence/verify/refutation_review_c031baa02/` (L497 also read tier 1 at
+`evidence/verify/refutation_review/` (L497 also read tier 1 at
 a9fa24a6a); L492 is author-recorded at tier 0.
 
 The

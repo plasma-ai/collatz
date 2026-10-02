@@ -18,7 +18,7 @@ updated: 2026-09-18T07:10:00Z
 
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/_index|verify/]]: Independent verification records for L47: refutation_review_c031baa02/
+[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/_index|verify/]]: Independent verification records for L47: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision c031baa02 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and planted-control harness,

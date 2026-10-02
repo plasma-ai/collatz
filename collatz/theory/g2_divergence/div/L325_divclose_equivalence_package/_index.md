@@ -195,7 +195,7 @@ review at revision `01e88d5a0` (reviewer: fresh-context session, Claude
 Fable 5.1; verdict **refutation-failed**), graded **PASS** by a separately
 spawned fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths (the statement field
 with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py`, this claim's row of
@@ -323,7 +323,7 @@ refinements; they are not needed to establish the floor or tame-face result.
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].
   L325 itself still supplies only the forward implication, with no converse
   proof here.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` -- the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, twelve attacks and verdict refutation-failed, the reviewer's
   two legs and eight planted controls, the grader's spot-check, and the grade

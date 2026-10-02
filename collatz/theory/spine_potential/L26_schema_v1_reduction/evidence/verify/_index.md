@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L26_schema_v1_reduction/evidence/verify
 desc: |
-  Independent verification records for L26: refutation_review_c4f6a0b77/
+  Independent verification records for L26: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at
   c4f6a0b77 (verdict refutation-failed; grade PASS, tier 1 asserted, in
   force only while L24 and L25 stand at tier at least 1 with no stale
@@ -17,7 +17,7 @@ updated: 2026-09-18T13:40:00Z
 
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/_index|..]]
 
-[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_c4f6a0b77/_index|refutation_review_c4f6a0b77/]]: Refutation-charge whole-claim review of L26 at c4f6a0b77: the
+[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L26 at c4f6a0b77: the
 reviewer's report (verdict refutation-failed; five findings, none
 load-bearing, the first that (C1)+(C2) are jointly unsatisfiable) with
 its leg and seven planted controls filed as diffs, and the separate
@@ -28,7 +28,7 @@ L26's tier 1 cites.
 
 ***
 
-One record is retained here. `refutation_review_c4f6a0b77/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement, proof and evidence as they stood at `c4f6a0b77` (verdict
 refutation-failed; grade PASS, tier 1 asserted under a premise condition on

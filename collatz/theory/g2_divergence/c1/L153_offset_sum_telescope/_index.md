@@ -168,7 +168,7 @@ named in the `lean:` field, `Collatz.L153.claim`, is kernel-proved and
 passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
 native_decide), and its independent whole-statement fidelity audit is
 retained under
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity_bfff36c3/_index|evidence/verify/statement_fidelity_bfff36c3/]],
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]],
 but the grade's tier-2 acceptance is out of force.
 At subject revision bfff36c3 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) audited `Collatz.L153.statement` against this
@@ -258,5 +258,5 @@ page's claim.
   bfff36c3 -- the reviewer's report (refutation-failed), the separate
   grader's grade (PASS, tier 2 asserted on conditions) and the non-author
   clean-checkout Lean gate at filing -- is retained under
-  `evidence/verify/statement_fidelity_bfff36c3/`; the earlier reviewer
+  `evidence/verify/statement_fidelity/`; the earlier reviewer
   harness under `evidence/verify/` remains a leg, not a report.

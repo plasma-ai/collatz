@@ -165,7 +165,7 @@ separately spawned fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer; the record -- report, grade, the reviewer's leg and
 twelve planted controls with their transcripts, and the grader's spot-check
 with its output -- is retained under
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency rows read; this card
 records the tier citing that grade (`grade.md`) and the report
@@ -216,7 +216,7 @@ names adding p >= 1, extending the two-ahead scan to M = 60 and replacing
 Dependency reading: L63 proved, tier 1, no `standing: stale` mark at
 `4b32b39b7` and in the live ledger at this filing, the reading the grade's
 second condition requires; L63 was accepted first, on its own record at
-`evidence/verify/refutation_review_c4f6a0b77/` filed at the landing whose
+`evidence/verify/refutation_review/` filed at the landing whose
 tip is `4b32b39b7`, and L259 second, at this landing; L63 consumes nothing,
 so there is no cycle. An accepted review is read at its filing, and a grade
 written conditional on a premise's tier is governed by its condition: the
@@ -250,7 +250,7 @@ stands behind the page. No Lean declaration exists for this claim, so tier
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` --
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, eleven attacks and verdict refutation-failed, the
   reviewer's leg and twelve planted controls with their transcripts, the

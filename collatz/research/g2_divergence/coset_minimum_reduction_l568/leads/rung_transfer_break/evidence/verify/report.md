@@ -34,7 +34,7 @@ tree. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed
 that tree from the repository and ignored it, and the report never had a home
 in the corpus proper (theory, research, library), which is why it is filed
 here. The original is 1291 lines. A readable copy,
-`evidence/verify/assets/original_report_50226448.md`, sits under
+`evidence/verify/assets/original_report.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first subject's claim, whose index records the provenance
 and lists the copy's substitutions]]. The subject sections below are lines

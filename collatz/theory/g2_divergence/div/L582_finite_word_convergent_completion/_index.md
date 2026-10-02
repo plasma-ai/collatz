@@ -160,7 +160,7 @@ evidence page's verify-leg entry, and the cited batch report/harness
 — was adjudicated **refuted-as-stated** in the report of the later
 fresh-context verification, filed at commit 2ea1eea7 and retained as a
 readable copy at
-`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report_2ea1eea7.md`.
+`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report.md`.
 Record defects only: the row's mathematics and its ledger standing
 were not re-adjudicated and are untouched. Defects found:
 

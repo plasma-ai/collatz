@@ -21,7 +21,7 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|verify/]]: Independent verification records for L497: refutation_review_c031baa02/
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|verify/]]: Independent verification records for L497: refutation_review/
 holds the graded fresh-context refutation-charge review of the whole
 claim at c031baa02 (verdict refutation-failed; grade PASS, tier 1 in
 force in the order L47, L48, L498, L497), the record L497's tier 1

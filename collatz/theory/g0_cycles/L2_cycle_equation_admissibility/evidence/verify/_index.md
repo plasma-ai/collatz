@@ -1,7 +1,7 @@
 ---
 name: theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify
 desc: |
-  Independent verification records for L2: refutation_review_01e88d5a0/
+  Independent verification records for L2: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable leg and seven planted controls,
@@ -18,7 +18,7 @@ updated: 2026-09-18T11:30:00Z
 
 [[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/_index|..]]
 
-[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Independent refutation-charge whole-claim review of L2 at 01e88d5a0
+[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L2 at 01e88d5a0
 from a frozen extraction: the reviewer's report (verdict
 refutation-failed; four findings, none a counterexample or an unproved
 load-bearing step) with an independent leg and seven planted controls,
@@ -28,7 +28,7 @@ fresh-context sessions named by role and model.
 
 ***
 
-One record is retained here. `refutation_review_01e88d5a0/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement, proof and evidence as they stood at `01e88d5a0` (verdict
 refutation-failed; grade PASS with tier 1 asserted), whose filing page names

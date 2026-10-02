@@ -146,7 +146,7 @@ tier of its own." The record -- report, grade, the reviewer's two legs and
 planted-control driver with their outputs, seven planted controls filed as
 diffs beside the reviewer's outputs, and the grader's third-route check --
 is retained under
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_715492558/_index|evidence/verify/refutation_review_715492558/]],
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, the grade's four conditions and the
 dependency rows as read and as live; this card records the tier citing that
@@ -201,7 +201,7 @@ L29 is cited in the proof's (iv) as terrain and consumed by no step;
 disclosed no exposure; the grade rules "independence holds; no exposure to
 rule on". The earlier graded review of the text before the (iv) fence
 repair is retained under
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]]:
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 at subject revision 4b32b39b7 (the statement field with the body's
 Conventions paragraph, `_proof.md`, `evidence/_index.md` and
 `evidence/main.py`, with the statement fields of L63 and the proof-cited L29
@@ -254,7 +254,7 @@ recorded on that record page, none applied.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_715492558/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review_2/` --
   the fresh blind refutation-charge review of the statement in its
   bounded-offset fence form: the subject revision and paths, the
   fresh-context reviewer's report with its restatement, fifteen attacks
@@ -263,7 +263,7 @@ recorded on that record page, none applied.
   third-route check, and the grade PASS by a grader distinct from author
   and reviewer, the tier-1 acceptance of the statement as repaired. The
   graded review at 4b32b39b7 under
-  `evidence/verify/refutation_review_4b32b39b7/` (verdict
+  `evidence/verify/refutation_review/` (verdict
   refutation-failed; grade PASS, tier 1 conditional on the repair made at
   that filing) covers the text before the repair.
 - [ ] The review's findings at 715492558, recorded and not applied:

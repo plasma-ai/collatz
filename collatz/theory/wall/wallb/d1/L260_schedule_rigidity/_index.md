@@ -225,7 +225,7 @@ with named part defs, fidelity pins in `Fidelity.lean`), re-runnable
 in-corpus, passing the axiom audit (propext, Classical.choice, Quot.sound;
 no sorry, no native_decide). Its independent whole-statement fidelity
 audit is retained under
-[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity_bfff36c3/_index|evidence/verify/statement_fidelity_bfff36c3/]]:
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
 at subject revision bfff36c3 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) returned **refuted-as-stated** for the assertion
 that `Collatz.L260.claim` renders the whole statement -- "every clause the
@@ -324,7 +324,7 @@ the entropy class — is the open door below.
   fidelity-preserving.
 - [ ] Tier 2: the independent whole-statement fidelity audit of
   `Collatz.L260.claim` at subject revision bfff36c3 is retained under
-  `evidence/verify/statement_fidelity_bfff36c3/` (verdict
+  `evidence/verify/statement_fidelity/` (verdict
   refuted-as-stated for the whole-statement rendering; grade PASS, no
   tier asserted). Tier 2 needs the per-window corollary, the window
   exhibit, the rational-sign sentences and the negation-conjugacy

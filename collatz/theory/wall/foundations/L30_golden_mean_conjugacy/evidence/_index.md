@@ -19,7 +19,7 @@ updated: 2026-09-18T14:16:56Z
 
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/main.py|main.py]]: ...
 
-[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/_index|verify/]]: Independent verification records for L30: refutation_review_c4f6a0b77/
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/_index|verify/]]: Independent verification records for L30: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed)
 with its leg and seven planted controls, and the separate grader's grade

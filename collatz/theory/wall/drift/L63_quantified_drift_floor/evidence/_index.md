@@ -22,7 +22,7 @@ updated: 2026-09-18T14:16:56Z
 
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/main.py|main.py]]: ...
 
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/_index|verify/]]: Independent verification records for L63: refutation_review_c4f6a0b77/
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/_index|verify/]]: Independent verification records for L63: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and two planted controls, the

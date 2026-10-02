@@ -278,7 +278,7 @@ conjugacy, lifting the exponent at 2 — and the inverse-cylinder
 construction is published in substance). The statement's SETTING
 gloss "L379, tier 1" records the standing L379 held until 5155ab64
 lowered it; L379 has since returned to tier 1 on the record filed
-under its `evidence/verify/refutation_review_a9fa24a6a/`.
+under its `evidence/verify/refutation_review/`.
 
 ## Known consumers
 

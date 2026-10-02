@@ -138,7 +138,7 @@ stands at tier at least 1 with no stale mark, L47 promoted first and the
 order recorded on both cards. The record -- report, grade, the reviewer's
 runnable leg with its transcript, and the six planted controls as diffs
 with their transcript -- is retained under
-[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]],
+[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, the dependency rows read, and the
 reconstruction of the controls. Through a defect in the commissioning
@@ -150,12 +150,12 @@ earlier, unretained review; the grader ruled that exposure not a breach on
 a content test recorded in the grade, and the acceptance stands. The
 condition is met at this landing: L47 stands at tier 1 on its own filed
 record of the same subject revision
-(`collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review_c031baa02/`,
+(`collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`,
 grade PASS, tier 1 accepted), promoted first;
 [[theory/models_computation/L48_b_blindness_theorem/_index|L48]], declared
 in `depends_on` and cited in the statement's parenthetical, stands at tier 1
 on its record
-(`collatz/theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review_c031baa02/`,
+(`collatz/theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/`,
 grade PASS, tier 1 under the ordering rule behind L47), and the grader
 ruled its citation here not load-bearing -- a scope remark, every object in
 the statement being defined without reference to b and the b-independence
@@ -205,7 +205,7 @@ of record is the one filed above.
 - [x] Proved: N3(k)^65 <= R^k for every k >= 1, with r3 = R^(1/65)
   isolated in (19319/10000, 1932/1000); the never-dip class density
   decays geometrically at an exact rational ratio bound.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` -- the
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, twelve attacks and verdict refutation-failed, the runnable
   leg with its transcript and the six planted controls as diffs, and the

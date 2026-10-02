@@ -19,7 +19,7 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/main.py|main.py]]: ...
 
-[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/_index|verify/]]: Independent verification records for L289: refutation_review_4b32b39b7/
+[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/_index|verify/]]: Independent verification records for L289: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable leg and eleven planted controls,

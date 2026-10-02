@@ -22,7 +22,7 @@ updated: 2026-09-19T01:07:53Z
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/pd_anchor_recurrence.py|pd_anchor_recurrence.py]]: ...
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: L577's verification lane: refutation_review_3b0c8dd0/ holds the
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: L577's verification lane: refutation_review/ holds the
 retained record of the independent pass on the repaired statement
 (report with verdict refutation-failed, the reviewer's disjoint leg,
 the parent node's non-author grader's countersign as the grade, the

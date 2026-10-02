@@ -19,7 +19,7 @@ updated: 2026-09-18T07:10:00Z
 
 [[theory/models_computation/L48_b_blindness_theorem/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/_index|verify/]]: Independent verification records for L48: refutation_review_c031baa02/
+[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/_index|verify/]]: Independent verification records for L48: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at
 c031baa02 (verdict refutation-failed; grade PASS, tier 1 under the
 accepted-together ordering rule, effective once L47 stood at tier 1,

@@ -26,7 +26,7 @@ runtime record of the independent verifier at that commit, removed
 with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
 (2026-09-04). The original contains 1,258 lines and is read from the
 repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
-Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report_048ffdbd.md) is held at the first subject’s
+Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
 verifier and the root branch by role where the original named them,

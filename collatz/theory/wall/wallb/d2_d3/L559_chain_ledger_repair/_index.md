@@ -193,7 +193,7 @@ and the adopted verifier legs under
 [[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/verify/_index|evidence/verify/]]
 check the same inventory by structurally different routes. Those legs, the
 plain-file snapshot of the reviewed pages under
-`evidence/assets/frozen_subject_01b66969/`, and the disposition on the verify
+`evidence/assets/frozen_subject/`, and the disposition on the verify
 page are custody only and warrant no tier: the reviewer's report and a grade
 by a grader separate from the commissioning chain are retained neither in the
 tree nor in its history, and the reviewed pin is not in this repository's

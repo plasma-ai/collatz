@@ -499,7 +499,7 @@ record with its exact class boundary, a self-contained proof page,
 and deterministic exact-arithmetic evidence that exits zero. Ten
 read tier 1 in the live ledger on refutation reviews filed under
 their `evidence/verify/` (L20, L21, L22, L47, L48, L68, L115, L496,
-L497 and L498; L68's is `refutation_review_5d7790ed9/`, the fresh
+L497 and L498; L68's is `refutation_review_2/`, the fresh
 blind review of its repaired statement) and thirty-two read tier 0.
 Forty held tier 1 until 5155ab64 lowered the cards whose retained
 evidence did not warrant it; eight more (L20, L68, L69, L114, L129,

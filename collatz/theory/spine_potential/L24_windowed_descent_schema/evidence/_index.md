@@ -18,7 +18,7 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/main.py|main.py]]: ...
 
-[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/_index|verify/]]: Independent verification records for L24: refutation_review_01e88d5a0/
+[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/_index|verify/]]: Independent verification records for L24: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at
 01e88d5a0 (verdict refutation-failed; grade PASS, tier 1 asserted, tier
 2 declined for want of a fidelity audit of Collatz.L24.claim); the

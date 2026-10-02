@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L48_b_blindness_theorem/evidence/verify
 desc: |
-  Independent verification records for L48: refutation_review_c031baa02/
+  Independent verification records for L48: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at
   c031baa02 (verdict refutation-failed; grade PASS, tier 1 under the
   accepted-together ordering rule, effective once L47 stood at tier 1,
@@ -17,7 +17,7 @@ updated: 2026-09-18T08:06:15Z
 
 [[theory/models_computation/L48_b_blindness_theorem/evidence/_index|..]]
 
-[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review_c031baa02/_index|refutation_review_c031baa02/]]: Independent refutation-charge whole-claim review of L48 at c031baa02
+[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L48 at c031baa02
 from a frozen extraction: the reviewer's report (verdict
 refutation-failed; six findings, none a counterexample or an unproved
 load-bearing step) with a disjoint reproduction leg and five planted
@@ -28,7 +28,7 @@ role and model.
 
 ***
 
-One record is retained here. `refutation_review_c031baa02/` is the record
+One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
 statement, proof and evidence as they stood at `c031baa02` (verdict
 refutation-failed; grade PASS, tier 1 under the accepted-together ordering

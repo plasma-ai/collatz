@@ -270,7 +270,7 @@ tier of its own." The record -- report, grade, the reviewer's two legs with
 their recorded outputs, the five planted controls as unified diffs with their
 outputs, and the grader's spot-check program with its output -- is retained
 under
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_715492558/_index|evidence/verify/refutation_review_715492558/]],
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the grade's five conditions and how each is met, the
 dependency rows as read and as live, the rerun line and exit code of each leg,
@@ -324,13 +324,13 @@ L325(c)(5) as the occupancy currency) and read proved, tier 1, no stale mark
 in the live ledger at this landing (`collatz/standing.md` at 800657389, the
 tip this filing builds on, and as regenerated here), their records retained
 under
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review_01e88d5a0/_index|L329's refutation_review_01e88d5a0/]]
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|L329's refutation_review/]]
 and
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_01e88d5a0/_index|L325's refutation_review_01e88d5a0/]];
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|L325's refutation_review/]];
 L330 is declared in `depends_on` and only compared ((f)'s
 "supersedes-by-improvement L330(e), which remains true" and "widening
 L330(e)'s beta < 18/25"), consumed by no proof step, its tier-1 record under
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_4b32b39b7/_index|L330's refutation_review_4b32b39b7/]];
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|L330's refutation_review/]];
 L327 (tier 0) is a limitation citation only (the FENCES, the proof's Remark,
 the uncited 2^j/3 + 3 figure of Display 2), consumed by no proof step; L93 is
 context only. The acceptance rests on L329 and L325 at tier 1 with no stale
@@ -347,7 +347,7 @@ content test (both are cited in the frozen statement itself; nothing in the
 report could only have come from the quotations; no attack direction follows
 from them); the record page carries the ruling in full. The earlier graded
 review is retained under
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]]
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 (subject revision 4b32b39b7; twelve attacks; verdict refuted-as-stated,
 narrowly, on the (f) closing sentence, whose exponent j^{1+eps} was false as
 worded; grade PASS, no tier): the repair the grade specified -- the (f)
@@ -366,7 +366,7 @@ claim; tier 2 is not in question.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_715492558/` -- the
+- [x] Tier 1: filed at `evidence/verify/refutation_review_2/` -- the
   subject revision and paths, the fresh-context reviewer's report with its
   restatement, thirteen attacks and verdict refutation-failed, the reviewer's
   two legs with their recorded outputs, five planted controls as unified
@@ -374,7 +374,7 @@ claim; tier 2 is not in question.
   PASS by a grader distinct from author and reviewer, the tier-1 acceptance of
   the statement as repaired after 4b32b39b7 (clauses (a)-(f), the GUARD and
   the FENCES; clause (g) carried under its label, uncertified). The graded
-  review under `evidence/verify/refutation_review_4b32b39b7/` (verdict
+  review under `evidence/verify/refutation_review/` (verdict
   refuted-as-stated on the (f) closing sentence; grade PASS, no tier) covers
   the text before the repair; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.

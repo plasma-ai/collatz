@@ -187,7 +187,7 @@ commissioning manager graded the contract-complete report of the isolated
 fresh-context verifier against the whole four-clause row frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  That pin is not in this
 repository's history; the row it froze is preserved as plain files under
-`evidence/assets/frozen_subject_ad19553d/`.  The verifier was charged to
+`evidence/assets/frozen_subject/`.  The verifier was charged to
 refute the exact representative and factored-unit identities, conductor
 fence, uniform run-fraction hypotheses, decimal displays, and every scope
 sentence.  Its strongest attack hunted the only possible representative

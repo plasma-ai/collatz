@@ -24,9 +24,9 @@ updated: 2026-09-17T09:33:17Z
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/main.py|main.py]]: ...
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/_index|verify/]]: Independent verification records for L594 at subject revision
-bfff36c3: refutation_review_bfff36c3_cycle1/ is the first fresh-context
+bfff36c3: refutation_review_cycle1/ is the first fresh-context
 review, a focused record carrying no tier (grade WITHHELD on an
-isolation boundary); refutation_review_bfff36c3_cycle2/ is the second,
+isolation boundary); refutation_review_cycle2/ is the second,
 on a tightened read set, with verdict refutation-failed, grade PASS
 asserting tier 1, two runnable legs and a run sheet.
 

@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L20_dk_exactly_regular/evidence/verify
 desc: |
-  Verification lane for L20: refutation_review_01e88d5a0/, the record of
+  Verification lane for L20: refutation_review/, the record of
   the graded fresh-context refutation-charge review at 01e88d5a0 (verdict
   refutation-failed; grade PASS, tier 1 in force), which the claim's tier 1
   cites; and the second-route harness of an earlier fresh-context round
@@ -22,7 +22,7 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/l20_check.py|l20_check.py]]: ...
 
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Refutation-charge whole-claim review of L20 at 01e88d5a0: the reviewer's
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L20 at 01e88d5a0: the reviewer's
 report (verdict refutation-failed; eight findings, none a counterexample
 or an unproved load-bearing step) with two runnable legs and seven
 planted controls, and the separate grader's grade (PASS; the tier-1
@@ -34,7 +34,7 @@ tier 1 cites.
 
 ***
 
-The verification lane for L20. `refutation_review_01e88d5a0/` is the record
+The verification lane for L20. `refutation_review/` is the record
 of the graded fresh-context refutation-charge review of the whole statement,
 proof and author evidence as they stand at `01e88d5a0`: verdict
 refutation-failed, grade PASS, the tier-1 acceptance the card cites; its

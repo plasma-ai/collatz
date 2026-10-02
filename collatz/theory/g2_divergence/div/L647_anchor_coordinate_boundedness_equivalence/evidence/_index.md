@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/_index|verify/]]: Independent verification records for L647: refutation_review_bfff36c3/
+[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/_index|verify/]]: Independent verification records for L647: refutation_review/
 holds the fresh-context refutation-charge whole-claim review at
 subject revision bfff36c3 -- the reviewer's report (verdict
 refutation-failed) with its two runnable legs, and the separate

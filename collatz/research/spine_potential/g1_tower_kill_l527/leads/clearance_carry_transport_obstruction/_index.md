@@ -49,7 +49,7 @@ the residual class is subsumed**: the free zone
 integer form (a) at ledger tier 0, composed with
 [[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s LOCK primitive
 (tier 1, on the acceptance record under its card's
-`evidence/verify/refutation_review_715492558/`) as cited by
+`evidence/verify/refutation_review_2/`) as cited by
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) (tier 0) — already
 confines every 14/41 depth-strip anchor to `O_r < 1.6763·log2(M+1)`, hence
 to a finite opening window on every orbit whose odd-step count grows, with

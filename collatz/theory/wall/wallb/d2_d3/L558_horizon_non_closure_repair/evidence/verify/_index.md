@@ -35,7 +35,7 @@ and read committed bytes only. The runner is adapted only to execute the
 adopted legs from this corpus home. Revision
 `01b669694c250c06132d1b711d38ec3e5dae0a18` is not in the repository's history.
 The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject_01b66969/`: `_index.md.txt`, `_proof.md.txt`,
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `evidence__index.md.txt`, `evidence_main.py.txt` and the committed evidence
 output `evidence_output_l558_evidence.json.txt`, each mapped to its original
 path in `provenance.json` there.

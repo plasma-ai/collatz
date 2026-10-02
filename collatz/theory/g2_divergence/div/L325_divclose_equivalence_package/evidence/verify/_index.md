@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
 desc: |
-  Independent verification records for L325: refutation_review_01e88d5a0/
+  Independent verification records for L325: refutation_review/
   holds the fresh-context refutation-charge whole-claim review at subject
   revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed)
   with two legs and eight planted controls, and the separate grader's grade
@@ -28,7 +28,7 @@ whole-statement audit is the open tier-2 gate.
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Independent refutation-charge whole-claim review of L325 at subject
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L325 at subject
 revision 01e88d5a0: the reviewer's report (verdict refutation-failed on
 the whole statement; six findings, none load-bearing) and the separate
 grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
@@ -38,7 +38,7 @@ spot-check; the record L325's tier 1 cites.
 
 ***
 
-The verification lane for L325. `refutation_review_01e88d5a0/` is the
+The verification lane for L325. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement, proof and
 author evidence as they stand at `01e88d5a0`; its filing page names the
 subject revision and paths, quotes the verdict and the grade, identifies the

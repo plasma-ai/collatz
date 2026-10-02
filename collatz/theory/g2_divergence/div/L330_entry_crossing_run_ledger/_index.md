@@ -185,7 +185,7 @@ acceptance of L330 as frozen at `4b32b39b7` (the statement field,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py`); the record --
 report, grade, the reviewer's legs, six planted controls and two probes with
 the copies they ran, and the grader's third-route check -- is retained under
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
 whose filing page names the subject revision and paths, the reviewer and the
 grader by role and model, the grade's five conditions and the dependency rows
 as read and as live; this card records the tier citing that grade
@@ -245,7 +245,7 @@ report could only have come from those lines, and neither the direction of
 any attack nor the strength of the refutation charge followed them), and the
 record page states the exposure and the ruling. The earlier graded review of
 the text before the (e) display repair is retained under
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]]
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 (subject revision `c4f6a0b77`; verdict refutation-failed; grade PASS with
 tier 1 asserted for the reviewed text conditional on the display repair,
 which was made at the `4b32b39b7` landing and is declared in the statement
@@ -259,14 +259,14 @@ declaration exists for this claim in this tree; tier 2 is not in question.
 
 ## Roadmap
 
-- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+- [x] Tier 1: filed at `evidence/verify/refutation_review_2/` --
   the subject revision and paths, the fresh-context reviewer's report
   with its restatement, fourteen attacks and verdict refutation-failed,
   the reviewer's legs, six planted controls and two probes with the
   copies they ran, the grader's third-route check, and the grade PASS by
   a grader distinct from author and reviewer, the tier-1 acceptance of
   the statement as repaired at `4b32b39b7`. The graded review at
-  `c4f6a0b77` under `evidence/verify/refutation_review_c4f6a0b77/`
+  `c4f6a0b77` under `evidence/verify/refutation_review/`
   covers the text before the (e) display repair; the retained reviewer
   harness under `evidence/verify/` is a leg, not a report.
 - [ ] The review's wording findings, each an edit to a reviewed byte of
