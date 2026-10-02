@@ -12,7 +12,7 @@ desc: |
   answer.
 tags: []
 sources: []
-research_state: candidate
+research_state: deferred
 review_status: unreviewed
 created: 2026-07-30T05:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -32,7 +32,7 @@ re-derivations on disjoint bands), run by a thin exit-0 driver.
 
 ***
 
-**Status: open (tier 0, author-recorded throughout). Every item below
+**Status: deferred (tier 0, author-recorded throughout; direct work on (S) is de-prioritized, with the reason on the record). Every item below
 carries its own rung — candidate proof, conjecture, or computational
 evidence, exactly as marked — and nothing here is a claim of record.
 The instrument is SUFFICIENT for L527, never claimed equivalent: the

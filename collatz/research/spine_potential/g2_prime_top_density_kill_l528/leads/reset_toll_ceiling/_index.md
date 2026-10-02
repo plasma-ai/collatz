@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling
 desc: |
-  Lead: the reset-toll instrument on the bounded-clearance anchor
+  Closed (refuted): the reset-toll instrument on the bounded-clearance anchor
   stream and its ceiling -- the local toll is L577(C) read off the
   max, its Archimedean form is the honest hop cubed (an identity on
   the local-demand branch), and the whole instrument reduces to
@@ -10,7 +10,7 @@ desc: |
   exact H2 bridge through L577(E); machine-checked exact-integer.
 tags: []
 sources: []
-research_state: candidate
+research_state: closed
 review_status: reviewed
 created: 2026-07-29T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -31,7 +31,7 @@ grammar/creature controls. Exact int/Fraction; 16 legs, exit 0.
 
 ***
 
-**Status: open.** Where it points: the frozen CARRY face of the G2' working
+**Status: closed (refuted; reopens only on an injection of content L577(C) does not carry).** Where it points: the frozen CARRY face of the G2' working
 decomposition — the joint slope-runaway ∧ H2 stream — as the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
 map]]'s posed sub-problem #1 poses it, in the clearance currency in which

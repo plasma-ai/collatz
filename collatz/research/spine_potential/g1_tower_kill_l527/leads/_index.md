@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T18:22:21Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -375,7 +375,7 @@ H1 and DIV*, lock vacuous, so lock-based exclusion is family-bound
 forcing. Least realizers sit at nearly full cylinder scale: the
 remaining gap. Nothing closes L527.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free/_index|record_drop_is_free/]]: Walled route: "exclude sustained record DROP on a divergent H1
+[[research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free/_index|record_drop_is_free/]]: Closed (refuted) walled route: "exclude sustained record DROP on a divergent H1
 orbit" is dead — the suffix-record score S = 3δ − 2p drops at
 linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
 Archimedean growth cap and the LOCK alone, no H1 input. DROP is

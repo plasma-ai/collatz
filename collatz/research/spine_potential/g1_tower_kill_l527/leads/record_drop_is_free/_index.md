@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free
 desc: |
-  Walled route: "exclude sustained record DROP on a divergent H1
+  Closed (refuted) walled route: "exclude sustained record DROP on a divergent H1
   orbit" is dead — the suffix-record score S = 3δ − 2p drops at
   linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
   Archimedean growth cap and the LOCK alone, no H1 input. DROP is
@@ -10,7 +10,7 @@ desc: |
   already guarantees is unbounded.
 tags: []
 sources: []
-research_state: candidate
+research_state: closed
 review_status: unreviewed
 created: 2026-07-29T17:54:00Z
 updated: 2026-09-05T00:54:50Z
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open (a walled route of record — the wall is a theorem; the
+**Status: closed (refuted; a walled route of record — the wall is a theorem; the
 reopening condition is stated at the end).**
 
 ## The statement (tier 0, author-recorded)

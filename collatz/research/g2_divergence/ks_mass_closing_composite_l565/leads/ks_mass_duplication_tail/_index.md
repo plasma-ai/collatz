@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail
 desc: |
-  Open lead: the up-window tail read in the volume
+  Closed (superseded by L416's copy): the up-window tail read in the volume
   register -- level-j window classes are Haar tubes of measure
   2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
   per-level window caps 2^(theta j), theta < 1, are exactly
@@ -11,7 +11,7 @@ desc: |
   the sharpened copy under L416 is the one to consume.
 tags: []
 sources: []
-research_state: candidate
+research_state: closed
 review_status: unreviewed
 created: 2026-07-26T09:15:00Z
 updated: 2026-09-05T00:54:50Z
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open.** The G2 door's tail (beyond-census
+**Status: closed (superseded by the sharpened copy under L416).** The G2 door's tail (beyond-census
 j > 100000, currently riding the analytic per-level estimate at recorded
 standing) re-read in the volume register. A level-j window class is a
 residue tube of Haar measure 2^(-j)

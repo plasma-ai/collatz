@@ -1,11 +1,11 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision
 desc: |
-  Folded into band_to_digit_transfer; this stub preserves the link
-  target.
+  Closed (superseded): folded into band_to_digit_transfer; this stub
+  preserves the link target.
 tags: []
 sources: []
-research_state: candidate
+research_state: closed
 review_status: unreviewed
 created: 2026-07-30T15:20:00Z
 updated: 2026-09-05T00:54:50Z

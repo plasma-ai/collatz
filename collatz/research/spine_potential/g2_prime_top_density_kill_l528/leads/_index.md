@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T18:22:21Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -211,8 +211,8 @@ the orbit's own integrality vector certifies exponential escape —
 total escape of mass, nothing to classify. Reopen only on the
 six-part asymmetric-receiver condition. Tier 0.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision/]]: Folded into band_to_digit_transfer; this stub preserves the link
-target.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision/]]: Closed (superseded): folded into band_to_digit_transfer; this stub
+preserves the link target.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/_index|ifs_finiteness_reformulation/]]: Reformulation lead (equivalent): the canonical-cell kill is
 equivalent to the attractor V of the 2-adic IFS {(8z-4)/9,
@@ -365,7 +365,7 @@ its inventory proof has a false gap-sum lemma. THEOREM V
 support; the dividing line is bounded repetition demand, not
 exponent.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Lead: the reset-toll instrument on the bounded-clearance anchor
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/_index|reset_toll_ceiling/]]: Closed (refuted): the reset-toll instrument on the bounded-clearance anchor
 stream and its ceiling -- the local toll is L577(C) read off the
 max, its Archimedean form is the honest hop cubed (an identity on
 the local-demand branch), and the whole instrument reduces to

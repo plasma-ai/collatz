@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-02T18:22:21Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/_index|..]]
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Open lead: the up-window tail read in the volume
+[[research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Closed (superseded by L416's copy): the up-window tail read in the volume
 register -- level-j window classes are Haar tubes of measure
 2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
 per-level window caps 2^(theta j), theta < 1, are exactly
