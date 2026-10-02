@@ -2,7 +2,8 @@
 name: research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence
 desc: |
   Five exact-integer/Boolean legs: live-row fidelity for every row the
-  lead cites (fifteen tier-pinned carrying rows, ten quoted rows); the
+  lead cites (fifteen carrying and ten quoted rows, all asserted present
+  and proved); the
   two direction-law premises (the ghost ray's strict divergence from
   size 4, the three closed T_{-1} cycles with their exact tree census);
   the corrected universal-companion truth table and concrete

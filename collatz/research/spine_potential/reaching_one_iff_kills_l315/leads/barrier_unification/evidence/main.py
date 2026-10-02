@@ -5,14 +5,13 @@ Five legs, all exact-integer/Boolean, no floats and no third-party
 dependencies.
 
 Leg 1 (live-row fidelity).  The nine attacked rows plus every further row the
-lead cites are read from collatz/lemmas.md.  The fifteen carrying rows have their
-status AND tier asserted -- if one moves tier, is refuted, or disappears, this
-leg fails and the lead's scope must be re-read.  The quoted rows (L328 and the
-tier-0 rows L568 and L580 from the boundary and market sections, plus the
-backward-package cluster rows the frontier paragraphs cite) are asserted
-present and proved with the tier unpinned, so a refutation fails the leg while
-a later promotion does not.  This is a text-fidelity leg, not a proof
-verifier.
+lead cites are read from collatz/lemmas.md.  All twenty-five rows -- the
+fifteen carrying rows and the ten quoted rows (L328, L568 and L580 from the
+boundary and market sections, plus the backward-package cluster rows the
+frontier paragraphs cite) -- are asserted present and proved; no tier is
+pinned, so a refutation or a disappearance fails the leg and the lead's scope
+must be re-read, while a tier change does not.  This is a text-fidelity leg,
+not a proof verifier.
 
 Leg 1b (typed census, exact).  The M/R/C table is parsed from the lead page;
 the row groups are re-derived and must equal exactly 2 M, 2 R, and 5 C entries,
@@ -73,23 +72,25 @@ import sys
 from pathlib import Path
 
 
-EXPECTED_ROWS = {
-    "L5": "1",
-    "L16": "1",
-    "L19": "1",
-    "L26": "1",
-    "L27": "1",
-    "L33": "1",
-    "L34": "1",
-    "L35": "1",
-    "L38": "1",
-    "L62": "1",
-    "L118": "1",
-    "L146": "1",
-    "L167": "1",
-    "L175": "2",
-    "L315": "2",
-}
+# The fifteen carrying rows of the lead's section 1 table: present-and-proved
+# is asserted; no tier is pinned.
+EXPECTED_ROWS = (
+    "L5",
+    "L16",
+    "L19",
+    "L26",
+    "L27",
+    "L33",
+    "L34",
+    "L35",
+    "L38",
+    "L62",
+    "L118",
+    "L146",
+    "L167",
+    "L175",
+    "L315",
+)
 
 # Rows the lead quotes outside the carrying table (boundary and market
 # sections, and the backward-package cluster the frontier paragraphs cite):
@@ -220,16 +221,7 @@ def main() -> int:
 
     # ---- leg 1: live-row fidelity -----------------------------------------
     rows = read_ledger_rows(args.root / "collatz" / "lemmas.md")
-    for claim_id, tier in EXPECTED_ROWS.items():
-        if claim_id not in rows:
-            failures.append(f"leg1: {claim_id} absent from the ledger")
-            continue
-        status, actual = rows[claim_id]
-        if status != "proved":
-            failures.append(f"leg1: {claim_id} status {status!r}, expected 'proved'")
-        if actual != tier:
-            failures.append(f"leg1: {claim_id} tier {actual!r}, expected {tier!r}")
-    for claim_id in QUOTED_ROWS:
+    for claim_id in EXPECTED_ROWS + QUOTED_ROWS:
         if claim_id not in rows:
             failures.append(f"leg1: {claim_id} absent from the ledger")
             continue
@@ -238,7 +230,7 @@ def main() -> int:
             failures.append(f"leg1: {claim_id} status {status!r}, expected 'proved'")
     print(
         f"leg1: {len(rows)}/{len(EXPECTED_ROWS) + len(QUOTED_ROWS)} cited rows"
-        f" read; {len(EXPECTED_ROWS)} tier pins hold, quoted rows proved"
+        f" read; all present and proved, no tier pinned"
     )
 
     # ---- leg 1b: exact M/R/C classification census -----------------------

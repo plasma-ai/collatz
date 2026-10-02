@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T06:50:39Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T19:52:00Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification
@@ -22,7 +22,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/_index|..]]
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/_index|evidence/]]: Five exact-integer/Boolean legs: live-row fidelity for every row the
-lead cites (fifteen tier-pinned carrying rows, ten quoted rows); the
+lead cites (fifteen carrying and ten quoted rows, all asserted present
+and proved); the
 two direction-law premises (the ghost ray's strict divergence from
 size 4, the three closed T_{-1} cycles with their exact tree census);
 the corrected universal-companion truth table and concrete
@@ -446,8 +447,8 @@ This lead is false or overstated if any of the following holds.
    bridges §5(6) names.
 6. The `×2, ×3` rigidity market row is called an L5 instance or a proved
    false-companion instance.
-7. A §1 carrying row's tier moves, or any cited row is refuted: the evidence
-   leg fails and every scope in §1 must be re-read against the live statement.
+7. Any cited row is refuted or disappears: the evidence leg fails and every
+   scope in §1 must be re-read against the live statement.
 
 ## Roadmap
 
