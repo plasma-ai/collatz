@@ -507,11 +507,9 @@ $$
 
 This action is generally not linear. In order to limit confusion as much as possible, we will always use the letter $T$, adding possibly some subscripts (*i.e.*, using the general form $T_*$), when using this specific action.
 
-4.1.2. *Linear action of general matrices.* For matrices which are not of the previous sort (*i.e.*, not of the form $T_*$), we keep the standard notation for products of matrices and vectors. Let $n,m,r$ be positive integers and $\mathbb{K}$ be a field. Given $A\in\mathcal{M}_{n\times m}(\mathbb{K})$ and $B\in\mathcal{M}_{m\times r}(\mathbb{K})$, we write $AB\in\mathcal{M}_{n\times r}(\mathbb{K})$ for the usual linear action of matrices. In particular, if $A\in\mathcal{M}_{n\times m}(\mathbb{K})$ and $\mathbf{x}\in\mathbb{K}^m$ is a column vector (resp. $\mathbf{x}\in\mathbb{K}^n$ a row vector), we write $A\mathbf{x}$ (resp. $\mathbf{x}A$) for the usual matrix product between $A$ and $\mathbf{x}$ (resp. $\mathbf{x}$ and $A$). We also let ${}^tA\in\mathcal{M}_{m\times n}(\mathbb{K})$ denote the transpose of $A$. If $A_1,\ldots,A_r$ are matrices
+4.1.2. *Linear action of general matrices.* For matrices which are not of the previous sort (*i.e.*, not of the form $T_*$), we keep the standard notation for products of matrices and vectors. Let $n,m,r$ be positive integers and $\mathbb{K}$ be a field. Given $A\in\mathcal{M}_{n\times m}(\mathbb{K})$ and $B\in\mathcal{M}_{m\times r}(\mathbb{K})$, we write $AB\in\mathcal{M}_{n\times r}(\mathbb{K})$ for the usual linear action of matrices. In particular, if $A\in\mathcal{M}_{n\times m}(\mathbb{K})$ and $\mathbf{x}\in\mathbb{K}^m$ is a column vector (resp. $\mathbf{x}\in\mathbb{K}^n$ a row vector), we write $A\mathbf{x}$ (resp. $\mathbf{x}A$) for the usual matrix product between $A$ and $\mathbf{x}$ (resp. $\mathbf{x}$ and $A$). We also let ${}^tA\in\mathcal{M}_{m\times n}(\mathbb{K})$ denote the transpose of $A$. If $A_1,\ldots,A_r$ are matrices with coefficients in $\mathbb{K}$, we let $A_1 \oplus \cdots \oplus A_r$ denote the direct sum of these matrices. That is,
 
 [^4]: This fact only very recently became known. It is an easy consequence of Theorem 3.8, but it can also be obtained by combining the results in [3] and [25].
-
-with coefficients in $\mathbb{K}$, we let $A_1 \oplus \cdots \oplus A_r$ denote the direct sum of these matrices. That is,
 
 $$
 A_1 \oplus \cdots \oplus A_r := \begin{pmatrix}
@@ -1208,11 +1206,9 @@ $$
 \boldsymbol{a}_l := \lfloor l\lambda_1\rfloor\boldsymbol{e}_1+\cdots+\lfloor l\lambda_s\rfloor\boldsymbol{e}_s \in V_+^\perp.
 $$
 
-The sequence $(\boldsymbol{a}_l)_{l\geq l_0}$ agrees with the asymptotic (ii), but not necessarily with the partial order $\leq$. Let $e := \sum_{i=1}^s \|\boldsymbol{e}_i\|$ and let $\theta > 0$ denote the minimum of the coordinates of the vector $\Theta$. If $l_1 \geq l_0$ and $l_2 \geq l_1 + 2e/\theta$,
+The sequence $(\boldsymbol{a}_l)_{l\geq l_0}$ agrees with the asymptotic (ii), but not necessarily with the partial order $\leq$. Let $e := \sum_{i=1}^s \|\boldsymbol{e}_i\|$ and let $\theta > 0$ denote the minimum of the coordinates of the vector $\Theta$. If $l_1 \geq l_0$ and $l_2 \geq l_1 + 2e/\theta$, then $(6.11)$ implies that $\mathbf{a}_{l_1} \leq \mathbf{a}_{l_2}$. Set $b := \lceil 2e/\theta\rceil$. Let us define the sequence $(\mathbf{k}_l)_{l\in\mathbb{N}}\subset\mathbb{N}^r$ by setting
 
 [^5]: When $r > 2$, it is not known whether the pairwise multiplicative independence of the numbers $\rho(T_i)$ implies that the reciprocals of their logarithms are linearly independent over $\mathbb{Q}$.
-
-then $(6.11)$ implies that $\mathbf{a}_{l_1} \leq \mathbf{a}_{l_2}$. Set $b := \lceil 2e/\theta\rceil$. Let us define the sequence $(\mathbf{k}_l)_{l\in\mathbb{N}}\subset\mathbb{N}^r$ by setting
 
 $$
 \mathbf{k}_{l_0+lb+j}:=\mathbf{a}_{l_0+lb}
@@ -2978,11 +2974,9 @@ $$
 g(z) := a_1(\alpha)f_1(z^{q^l})+\cdots+a_m(\alpha)f_m(z^{q^l}).
 $$
 
-Note that $g(z)$ is an $M_q$-function for it is obtained as a linear combination over $\overline{\mathbb{Q}}$ of $M_q$-functions[^7]. Since $f(\alpha)$ is transcendental, the vector $(a_1(\alpha),\ldots,a_m(\alpha))$ is nonzero. Then applying a suitable constant gauge transformation to the Mahler system associated with the matrix $A_l(z^{q^l})$, we can obtain a Mahler system which has a solution vector with $g(z)$ as first
+Note that $g(z)$ is an $M_q$-function for it is obtained as a linear combination over $\overline{\mathbb{Q}}$ of $M_q$-functions[^7]. Since $f(\alpha)$ is transcendental, the vector $(a_1(\alpha),\ldots,a_m(\alpha))$ is nonzero. Then applying a suitable constant gauge transformation to the Mahler system associated with the matrix $A_l(z^{q^l})$, we can obtain a Mahler system which has a solution vector with $g(z)$ as first coordinate. Furthermore, since the point $\alpha^{q^l}$ is regular w.r.t. (11.3), $\alpha$ is a regular point w.r.t. this new system. On the other hand, we infer from (11.3) and (11.4) that $g(\alpha)=f(\alpha)$, as wanted. $\square$
 
 [^7]: Indeed, if $f(z)$ is an $M_q$-function then so is $f(z^q$).
-
-coordinate. Furthermore, since the point $\alpha^{q^l}$ is regular w.r.t. (11.3), $\alpha$ is a regular point w.r.t. this new system. On the other hand, we infer from (11.3) and (11.4) that $g(\alpha)=f(\alpha)$, as wanted. $\square$
 
 *Proof of Theorem 1.1.* We keep on with the notation of Theorem 1.1. We assume that none of the numbers $f_1(\alpha_1),\ldots,f_r(\alpha_r)$ belong to $\mathbb{K}$, so that it remains to prove that $f_1(\alpha_1),\ldots,f_r(\alpha_r)$ are algebraically independent over $\mathbb{Q}$. By [8, Corollaire 1.8], our assumption implies that the numbers $f_1(\alpha_1),\ldots,f_r(\alpha_r)$ are all transcendental. For every $i$, $1\leq i\leq r$, we let $z_i$ denote an indeterminate.
 

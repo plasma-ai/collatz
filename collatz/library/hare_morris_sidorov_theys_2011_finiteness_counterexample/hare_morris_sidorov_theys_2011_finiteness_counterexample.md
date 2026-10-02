@@ -76,11 +76,9 @@ $$
 A_{u_n}^{(\alpha)}A_{u_{n-1}}^{(\alpha)}\cdots A_{u_2}^{(\alpha)}A_{u_1}^{(\alpha)}\tag{1.2}
 $$
 
-is “large” in some suitable sense – for example, if its spectral radius is close to the value $\varrho(\mathsf{A}_\alpha)^n$ - then what may we deduce about the combinatorial structure of the sequence of values $u_i$, and how does this answer change as the parameter $\alpha$ is varied? A key technical step in the proof of Theorem 1.1, therefore, is to show that the magnitude of the product (1.2) is maximised when the sequence $u_1,u_2,\ldots,u_n$ is a *balanced word*. This result depends in a rather essential manner on
+is “large” in some suitable sense – for example, if its spectral radius is close to the value $\varrho(\mathsf{A}_\alpha)^n$ - then what may we deduce about the combinatorial structure of the sequence of values $u_i$, and how does this answer change as the parameter $\alpha$ is varied? A key technical step in the proof of Theorem 1.1, therefore, is to show that the magnitude of the product (1.2) is maximised when the sequence $u_1,u_2,\ldots,u_n$ is a *balanced word*. This result depends in a rather essential manner on several otherwise unpublished results from the fourth named author’s 2005 PhD thesis [47], which are substantially strengthened in the present paper.
 
 [^1]: This is the sequence A022405 from Sloane’s On-Line Encyclopedia of Integer Sequences.
-
-several otherwise unpublished results from the fourth named author’s 2005 PhD thesis [47], which are substantially strengthened in the present paper.
 
 In the following section we shall introduce the combinatorial ideas needed to describe balanced words. We are then able to state our main technical theorem, describe its relationship to previous research in ergodic theory and the theory of the joint spectral radius, and give a brief overview of how Theorem 1.1 is subsequently deduced. The detailed structure of this paper is described at the end of the following section.
 

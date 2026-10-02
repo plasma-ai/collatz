@@ -92,9 +92,7 @@ The Collatz problem is the problem to determine for any $n \in \mathbb{N}$, whet
 
 In [15] it was proven that the Collatz problem can be reduced to a tag system with $\nu = 2$, $\mu = 3$. The production rules are: $a_0 \to a_1a_2, a_1 \to a_0, a_2 \to a_0a_0a_0$. Note that $l_{\max} - \nu = \nu - l_{\min} = 1$.
 
-The Collatz problem had previously already been reduced to several small Turing machines by Baiocchi,
-
-(mentioned in [7]), Margenstern [7] and Michel [9]. However, the description of these machines is longer than that of the Collatz tag system.
+The Collatz problem had previously already been reduced to several small Turing machines by Baiocchi, (mentioned in [7]), Margenstern [7] and Michel [9]. However, the description of these machines is longer than that of the Collatz tag system.
 
 These results are very significant because the $3n+1$-problem is known to be a very intricate problem of number theory. Given the complexities involved with the Collatz problem, it might thus be very hard to prove the class $TS(3, 2)$ recursively solvable.
 
@@ -124,11 +122,9 @@ Six computer experiments were performed on 52 different tag systems in the class
 
 In the experiments 50 out of the 52 tag systems tested were selected from a randomly generated set of tag systems. The maximum value for $\nu$ was set to 15. Besides Wang’s decidability criterion with $l_{\max} - \nu \ge 1, \nu - l_{\min} \ge 1$ the two most important selection criteria used are heuristic in nature. The first criterion concerns the relative proportion between the total number of occurrences $\#a_0, \#a_1, \dots, \#a_{\mu-1}$ of each of the symbols $a_0, a_1, \dots, a_{\mu-1}$ in the appendants of a given tag system $T$. For each symbol $a_i$, we can measure the effect of reading $a_i$ on the length of a word $A$ produced by $T$, i.e., it can lead to a decrease, an increase or have no effect on $l_A$. This effect is computed by $l_{wa_i} - \nu$. If we then sum up the products $\#a_i \cdot (l_{wa_i} - \nu)$ for each of the symbols $a_i$, and the result is a negative resp. a positive number, one might expect that, on the average, $T$ will halt or become periodic resp. show unbounded growth. Although this is not true in general, the criterion allows for a quick selection of tag systems for which it is not immediately obvious that they have a solvable reachability problem. It should be noted that this criterion is based on the fact that Post’s tag system also has this property.[^1]
 
-The tag systems thus selected were each run with 20 different and randomly selected initial words of length 300. If the tag system did not lead to a halt, periodicity or was not recognized as a possible case of unbounded growth after 10.000.000 computation steps for any of these initial words, it was selected. Since it is very difficult to track unbounded growth, we simply placed a bound on the lengths of the
+The tag systems thus selected were each run with 20 different and randomly selected initial words of length 300. If the tag system did not lead to a halt, periodicity or was not recognized as a possible case of unbounded growth after 10.000.000 computation steps for any of these initial words, it was selected. Since it is very difficult to track unbounded growth, we simply placed a bound on the lengths of the words produced. If the tag system produced a word $W$ with $l_W > 15000$ it was excluded.[^2] From the 50 tag systems thus generated, the smallest resp. the largest $v$ was 3 resp. 13. The smallest resp. largest value for $l_{\max} - v$ and $v - l_{\min}$ was 1 and 4.
 
 [^1]: This was first pointed out by Minsky [12].
-
-words produced. If the tag system produced a word $W$ with $l_W > 15000$ it was excluded.[^2] From the 50 tag systems thus generated, the smallest resp. the largest $v$ was 3 resp. 13. The smallest resp. largest value for $l_{\max} - v$ and $v - l_{\min}$ was 1 and 4.
 
 The other two tag systems tested are, on the one hand, Post’s tag system, and, on the other hand, a tag system that we ourselves had already constructed and tested to some extend.
 
@@ -181,16 +177,14 @@ As is clear from these 5 experiments, the class of tag systems with $\mu = 2, 2 
 
 # 4 Discussion. In search of small universal tag systems.
 
-As was explained in Sec. 2.1, there are three known decidability criteria for tag systems, i.e., $\nu, l_{\max} - \nu, \nu - l_{\min}$ and $\mu$. The frontier value for the first two is known, the frontier value for $\mu$ is unknown. As
-
-[^5]: This was first noticed by Shearer [24].
-
-a consequence, there is a significant gap between the size of the known universal tag systems and the  
+As was explained in Sec. 2.1, there are three known decidability criteria for tag systems, i.e., $\nu, l_{\max} - \nu, \nu - l_{\min}$ and $\mu$. The frontier value for the first two is known, the frontier value for $\mu$ is unknown. As a consequence, there is a significant gap between the size of the known universal tag systems and the  
 tag systems known to have a decidable reachability problem. Despite the relatively large size of $\mu$ for  
 the known universal tag systems, there are some clear indications that it might be possible to decrease  
 $\mu$. The fact that the Collatz problem can be reduced to a tag system in TS(3, 2) is one such indication.  
 The experimental results from Sec.3, serve as another such indication as they show that very small tag  
 systems show very complicated behavior.
+
+[^5]: This was first noticed by Shearer [24].
 
 There are two main approaches to tackle the problem of finding smaller universal tag systems. The first,  
 more theoretical, approach, is to search for a simulation of a known universal class of computational  

@@ -12,15 +12,13 @@ The famous $3x + 1$ Conjecture has been an open problem in dynamical systems the
 
 Andaloro [And] proved that the set $1 + 16\mathbb{N}$ is sufficient. As any superset of a sufficient set is also sufficient, it follows that $1 + 2^n\mathbb{N}$ is sufficient for $n \leq 4$. In the same paper, Andaloro asks if $1 + 2^n\mathbb{N}$ is sufficient for any or all $n > 4$.
 
-All of the sets $1 + 2^n\mathbb{N}$ are members of the more general family of sets of the form $A + B\mathbb{N}$ where $A$ and $B$ are natural numbers and $B \neq 0$. We will call any such set an *arithmetic progression* since
+All of the sets $1 + 2^n\mathbb{N}$ are members of the more general family of sets of the form $A + B\mathbb{N}$ where $A$ and $B$ are natural numbers and $B \neq 0$. We will call any such set an *arithmetic progression* since it is the set of terms in the nonconstant arithmetic sequence $A, A+B, A+2B,\dots$. It is natural to ask which of these sets are sufficient. We answer this question with our main result.
 
 ---
 
 1991 *Mathematics Subject Classification.* Primary 11B25, 11B83.
 
 *Key words and phrases.* $3x + 1$ problem, Arithmetic sequences, Orbits.
-
-it is the set of terms in the nonconstant arithmetic sequence $A, A+B, A+2B,\dots$. It is natural to ask which of these sets are sufficient. We answer this question with our main result.
 
 **Theorem 1.1.** *Every arithmetic progression is sufficient.*
 

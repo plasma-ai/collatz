@@ -31,11 +31,9 @@ $$
 \mathcal{P}(a) := \{n \in \mathbb{Z}: a = T^k(n) \text{ for some } k \geq 0\}
 $$
 
-for noncyclic integers $a$. This is done through a representation of $\mathcal{P}(a)$ as a set of certain “admissible” finite sequences of nonnegative integers, each of which serves as a description of the “history” $n, T(n), \ldots, T^k(n) = a$ of some point $n \in \mathcal{P}(a)$ until its iterates hit $a$. Each element of such an admissible sequence associated to $n \in \mathcal{P}(a)$ counts the number of consecutive iterates $T^i(n) \equiv 0 \mod 2$, whereas the admissible
+for noncyclic integers $a$. This is done through a representation of $\mathcal{P}(a)$ as a set of certain “admissible” finite sequences of nonnegative integers, each of which serves as a description of the “history” $n, T(n), \ldots, T^k(n) = a$ of some point $n \in \mathcal{P}(a)$ until its iterates hit $a$. Each element of such an admissible sequence associated to $n \in \mathcal{P}(a)$ counts the number of consecutive iterates $T^i(n) \equiv 0 \mod 2$, whereas the admissible sequence itself has $\mu+1$ elements if the iterates of $n$ achieve exactly $\mu$ times a value $T^i(n)\equiv 1 \bmod 2$ before they hit $a$.
 
 $^{1}$ E-mail: guenther.wirsching@ku-eichstaett.de.
-
-sequence itself has $\mu+1$ elements if the iterates of $n$ achieve exactly $\mu$ times a value $T^i(n)\equiv 1 \bmod 2$ before they hit $a$.
 
 In Section 1, the necessary calculations for the combinatorial representation of $\mathcal{P}(a)$ are worked out, and some relations to previous work on the $3n+1$ problem are given. Section 2 introduces the notion of “small sequences” which leads to something like a combinatorial base of the set of admissible sequences with respect to a noncyclic integer $a$.
 

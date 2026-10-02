@@ -29,13 +29,11 @@ $$
 
 uniformly for $x\in\mathbb{R}$ and $h$ in compact sets in $\mathbb{R}^{+}$.
 
-In this paper we consider the asymptotic behavior of the random walk $\{S_n\}$ conditioned to stay positive. More precisely, let $\mathcal{C}_n:=(S_1>0,\ldots,S_n>0)$ and let $S_n^+$ denote the
+In this paper we consider the asymptotic behavior of the random walk $\{S_n\}$ conditioned to stay positive. More precisely, let $\mathcal{C}_n:=(S_1>0,\ldots,S_n>0)$ and let $S_n^+$ denote the random variable $S_n$ under the conditional probability $\boldsymbol{\mathrm{P}}(\,\cdot\,|\,\mathcal{C}_n)$: if (1.1) holds then one has an analogous weak convergence result for $S_n^+/a_n$, namely
 
 *2000 Mathematics Subject Classification.* 60G50, 60F05, 60K05.
 
 *Key words and phrases.* Local Limit Theorem, Random Walks, Renewal Theory, Fluctuation Theory.
-
-random variable $S_n$ under the conditional probability $\boldsymbol{\mathrm{P}}(\,\cdot\,|\,\mathcal{C}_n)$: if (1.1) holds then one has an analogous weak convergence result for $S_n^+/a_n$, namely
 
 $$
 S_n^+/a_n\Rightarrow\varphi^+(x)\,\text{\rm d}x,\qquad\varphi^+(x):=x\,e^{-x^{2}/2}\,\boldsymbol{1}_{(x\geq 0)}\,. \tag{1.3}

@@ -1008,11 +1008,9 @@ $$
 
 ## 4.2.2 Proof of Palindromic Richness
 
-We claim that the infinite word $\mathbf{r} = g(f^\omega(0)) = 001001100100110\cdots$ is rich[^1]. The proof is carried out using **Walnut** by constructing a set of predicates based on a characterization
+We claim that the infinite word $\mathbf{r} = g(f^\omega(0)) = 001001100100110\cdots$ is rich[^1]. The proof is carried out using **Walnut** by constructing a set of predicates based on a characterization of rich words given by Glen et al. in [29], that is also used by Schaeffer and Shallit in [52]. We say that a word $w$ has a *unioccurrent* suffix $s$ if $s$ is not a factor of any proper prefix of $w$. The following theorem provides the characterization.
 
 [^1]: We learned from Edita Pelantová that the word $\mathbf{r}$ is a complementary symmetric Rote word [48], and hence by [8, 42] it follows that $\mathbf{r}$ is rich. Yet, our approach is important because it lets us compute the critical exponent of the word.
-
-of rich words given by Glen et al. in [29], that is also used by Schaeffer and Shallit in [52]. We say that a word $w$ has a *unioccurrent* suffix $s$ if $s$ is not a factor of any proper prefix of $w$. The following theorem provides the characterization.
 
 **Theorem 4.7.** (*Glen et al. [29]*) *A word $w$ is rich if and only if every prefix of $w$ has a unioccurrent palindromic suffix.*
 

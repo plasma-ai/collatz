@@ -32,12 +32,10 @@ Further in the paper we say that the function $f\colon\mathbb{Z}_p\to\mathbb{Z}_
 
 The paper study measure-preserving (in particular, ergodic) transformations of the space of $p$-adic integers; within this context the paper is a contribution to the theory of $p$-adic dynamical systems. The latter are of growing interest now because of their possible applications in different areas: For instance, applications of the $p$-adic dynamics to physics, cognitive sciences, and neural networks are discussed in [17]. Recently ergodic transformations of the space of $2$-adic integers were successfully applied to pseudorandom number generation for computer simulations and especially for cryptography (stream cipher design), see [2], [10] as well as [7, 8, 6]. The following theorem was announced in [5]:
 
-**1.2 Theorem.** *For $m=n=1$, a compatible function $F\colon\mathbb{Z}_p^n\to\mathbb{Z}_p^m$ is measure-preserving (or, accordingly, ergodic) if and only if it is bijective (accordingly,*
+**1.2 Theorem.** *For $m=n=1$, a compatible function $F\colon\mathbb{Z}_p^n\to\mathbb{Z}_p^m$ is measure-preserving (or, accordingly, ergodic) if and only if it is bijective (accordingly,* transitive) modulo $p^k$ for all $k=1,2,3,\ldots$.
+For $n\geq m$, the function $F$ is measure-preserving if and only if it is balanced modulo $p^k$, for all $k=1,2,3,\ldots$.
 
 [^2]: We used the term *equiprobable* instead of balanced in [5]; however, the latter is more common in cryptographic literature
-
-transitive) modulo $p^k$ for all $k=1,2,3,\ldots$.
-For $n\geq m$, the function $F$ is measure-preserving if and only if it is balanced modulo $p^k$, for all $k=1,2,3,\ldots$.
 
 In the paper we prove this theorem, see Sections 2, 3 and 4. It worth notice here that from further considerations it follows that a compatible measure-preserving function $F\colon\mathbb{Z}_{p}^{n}\rightarrow\mathbb{Z}_{p}^{n}$ is an isometry, see Note 2.5. Theorem 1.2 in a combination with earlier results of the author on transitivity modulo $p^k$ (see [3], [5] and [9]) is used further to obtain the following characterization of ergodic transformations of spheres:
 

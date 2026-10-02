@@ -14,15 +14,13 @@ For general, almost surely absorbed Markov processes, we obtain necessary and su
 
 ## 1 Introduction
 
-Let $(\Omega,(\mathcal{F}_t)_{t\geq 0},(X_t)_{t\geq 0},(P_t)_{t\geq 0},(\mathbb{P}_x)_{x\in E\cup\{\partial\}})$ be a time homogeneous Markov process with state space $E\cup\{\partial\}$ [27, Definition III.1.1], where $(E,\mathcal{E})$ is a measurable space and $\partial\notin E$. We recall that $\mathbb{P}_x(X_0=x)=1$, $P_t$ is the transition function of the process satisfying the usual measurability assumptions and Chapman-Kolmogorov equation. The family $(P_t)_{t\geq 0}$ defines a semi-group of operators on the set $\mathcal{B}(E\cup\{\partial\})$ of bounded Borel functions on
+Let $(\Omega,(\mathcal{F}_t)_{t\geq 0},(X_t)_{t\geq 0},(P_t)_{t\geq 0},(\mathbb{P}_x)_{x\in E\cup\{\partial\}})$ be a time homogeneous Markov process with state space $E\cup\{\partial\}$ [27, Definition III.1.1], where $(E,\mathcal{E})$ is a measurable space and $\partial\notin E$. We recall that $\mathbb{P}_x(X_0=x)=1$, $P_t$ is the transition function of the process satisfying the usual measurability assumptions and Chapman-Kolmogorov equation. The family $(P_t)_{t\geq 0}$ defines a semi-group of operators on the set $\mathcal{B}(E\cup\{\partial\})$ of bounded Borel functions on $E\cup\partial$ endowed with the uniform norm. We will also denote by $p(x;t,dy)$ its transition kernel, i.e. $P_t f(x)=\int_{E\cup\{\partial\}}f(y)p(x;t,dy)$ for all $f\in\mathcal{B}(E\cup\{\partial\})$. For all probability measure $\mu$ on $E\cup\{\partial\}$, we will use the notation
 
 $^{1}$Université de Lorraine, IECN, Campus Scientifique, B.P. 70239, Vandœuvre-lès-Nancy  
 Cedex, F-54506, France
 
 $^{2}$Inria, TOSCA team, Villers-lès-Nancy, F-54600, France.  
 E-mail: Nicolas.Champagnat@inria.fr, Denis.Villemonais@univ-lorraine.fr
-
-$E\cup\partial$ endowed with the uniform norm. We will also denote by $p(x;t,dy)$ its transition kernel, i.e. $P_t f(x)=\int_{E\cup\{\partial\}}f(y)p(x;t,dy)$ for all $f\in\mathcal{B}(E\cup\{\partial\})$. For all probability measure $\mu$ on $E\cup\{\partial\}$, we will use the notation
 
 $$
 \mathbb{P}_{\mu}(\cdot):=\int_{E\cup\{\partial\}}\mathbb{P}_{x}(\cdot)\mu(dx).

@@ -106,11 +106,9 @@ where $h(m)$ denotes the entropy of $m$. Any $m\in\mathcal{M}_{T}$ attaining the
 
 *(iii) $\lim_{t\to\infty}h(m_t)=h(m)$.*
 
-In particular, under the hypotheses of Theorem 4.1, if $\mathcal{M}_{\max}(f)=\{m\}$ then $m_t\to m$ as $t\to\infty$, so Theorem 2.4 implies that for typical $f$ the weak$^{*}$ limit $\lim_{t\to\infty}m_t$ exists, and is characterised as being the unique $f$-maximizing measure. A wider investigation of the nature of the set of accumulation points of $(m_t)$, and of whether $\lim_{t\to\infty}m_t$ *always* exists, was initially focused on the case of $(X,T)$ a subshift of finite type and $f$ locally constant (hypotheses guaranteeing that the unique equilibrium measure $m_{tf}$ is Markov); it was found [48, 82, 139] that limits $\lim_{t\to\infty}m_{tf}$ are not necessarily ergodic, nor necessarily the evenly weighted centroid of ergodic maximizing measures of maximal entropy. In this setting, the
+In particular, under the hypotheses of Theorem 4.1, if $\mathcal{M}_{\max}(f)=\{m\}$ then $m_t\to m$ as $t\to\infty$, so Theorem 2.4 implies that for typical $f$ the weak$^{*}$ limit $\lim_{t\to\infty}m_t$ exists, and is characterised as being the unique $f$-maximizing measure. A wider investigation of the nature of the set of accumulation points of $(m_t)$, and of whether $\lim_{t\to\infty}m_t$ *always* exists, was initially focused on the case of $(X,T)$ a subshift of finite type and $f$ locally constant (hypotheses guaranteeing that the unique equilibrium measure $m_{tf}$ is Markov); it was found [48, 82, 139] that limits $\lim_{t\to\infty}m_{tf}$ are not necessarily ergodic, nor necessarily the evenly weighted centroid of ergodic maximizing measures of maximal entropy. In this setting, the convergence question was resolved by Brémont [37], who showed[^3] that the zero temperature limit *does always exist*, even when $\mathcal{M}_{\max}(f)$ is not a singleton:
 
 [^2]: Upper semi-continuity of entropy holds if $T$ is expansive (see [157]), or more generally if $T$ admits a finite generating partition (see [100, Cor. 4.2.5]); in particular this includes all symbolic systems. Upper semi-continuity is also guaranteed (see [134]) whenever $T$ is a $C^\infty$ map of a compact manifold.
-
-convergence question was resolved by Brémont [37], who showed[^3] that the zero temperature limit *does always exist*, even when $\mathcal{M}_{\max}(f)$ is not a singleton:
 
 **Theorem 4.2. [37] (Zero temperature convergence for locally constant functions)**
 
@@ -148,15 +146,13 @@ For the case of $(X,T)$ a countable alphabet subshift of finite type, where $X$ 
 
 Zero temperature limits have been analysed for certain specific families of functions: in [82] for $T$ the doubling map and $f$ a degree-one trigonometric polynomial, in [13] a specific class of functions defined on the full shift on two symbols and taking countably many values, in [11] a one-parameter family of functions defined on the full shift on three symbols, each sharing the same two ergodic maximizing measures, and in [10, 111] for the XY model of statistical mechanics. Connections with large deviation theory have been studied in [14, 110, 112], and the role of the flatness of the potential function has been investigated in [108].
 
-One source of interest in zero temperature limits of equilibrium measures is *multifractal analysis*, i.e. the study of level sets of the form $K_\gamma=\{x\in X:\lim_{n\to\infty}\frac{1}{n}S_n f(x)=\gamma\}$. Each $K_\gamma$ is $T$-invariant, and the *entropy spectrum of Birkhoff averages*, i.e. the function $H:[\alpha(f),\beta(f)]\to\mathbb{R}_{\geq 0}$ defined by[^7] $H(\gamma)=h_{\mathrm{top}}(K_\gamma)$, is in certain (hyperbolic) settings
+One source of interest in zero temperature limits of equilibrium measures is *multifractal analysis*, i.e. the study of level sets of the form $K_\gamma=\{x\in X:\lim_{n\to\infty}\frac{1}{n}S_n f(x)=\gamma\}$. Each $K_\gamma$ is $T$-invariant, and the *entropy spectrum of Birkhoff averages*, i.e. the function $H:[\alpha(f),\beta(f)]\to\mathbb{R}_{\geq 0}$ defined by[^7] $H(\gamma)=h_{\mathrm{top}}(K_\gamma)$, is in certain (hyperbolic) settings described by the family of equilibrium measures $(m_{tf})_{t\in\mathbb R}$, in the sense that $\Gamma:t\mapsto\int f\,dm_{tf}$ is a homeomorphism $\mathbb R\to(\alpha(f),\beta(f))$, and (see [106], and e.g. [25, 69, 72, 135])
 
 [^5]: Zero temperature non-convergence results for higher dimensional shifts are also proved in [53].
 
 [^6]: The proof of Theorem 4.6 in [46] relied on work of Hochman [73] establishing that certain one-dimensional subshifts can be simulated in finite type subshifts of dimension $d=3$; this fact has now been generalised to dimension $d=2$ (see [7, 57]), suggesting that Theorem 4.6 is probably valid for all $d\geq 2$ (though certainly not for $d=1$, in view of Theorem 4.2).
 
 [^7]: The topological entropy $h_{\mathrm{top}}(K_\gamma)$ of the (in general non-compact) invariant set $K_\gamma$ is as defined by Bowen [34], or equivalently by Pesin & Pitskel’ [136].
-
-described by the family of equilibrium measures $(m_{tf})_{t\in\mathbb R}$, in the sense that $\Gamma:t\mapsto\int f\,dm_{tf}$ is a homeomorphism $\mathbb R\to(\alpha(f),\beta(f))$, and (see [106], and e.g. [25, 69, 72, 135])
 
 $$
 H(\gamma)=h(m_{\Gamma^{-1}(\gamma)f})=\max\left\{h(\mu):\mu\in\mathcal{M}_T,\int f\,d\mu=\gamma\right\}\quad\text{for all }\gamma\in(\alpha(f),\beta(f)).
@@ -184,13 +180,11 @@ $$
 
 and such that $f+\psi$ is revealed, then $\beta(f)=\beta(f+\psi)$ equals $\max(f+\psi)$, and $\mathcal{M}_{\max}(f)=\mathcal{M}_{\max}(f+\psi)$ is precisely the set of $T$-invariant measures whose support is contained in the set $(f+\psi)^{-1}(\max(f+\psi))$.
 
-A natural choice of function $\psi$ satisfying (4) is a *continuous coboundary*, i.e. $\psi=\varphi-\varphi\circ T$ for some $\varphi\in C(X)$, and the ergodic optimization literature has focused mainly (though not
+A natural choice of function $\psi$ satisfying (4) is a *continuous coboundary*, i.e. $\psi=\varphi-\varphi\circ T$ for some $\varphi\in C(X)$, and the ergodic optimization literature has focused mainly (though not exclusively, see e.g. [124] on such $\psi$, since for practical purposes it usually suffices. This motivates the following definition:
 
 ---
 
 [^8]: The terms *revelation* and *revealed function* are introduced here, since despite the ubiquity of these concepts there is as yet no established consensus on terminology. The function $\psi=\varphi-\varphi\circ T$ we call a *revelation* has previously been referred to as a *sub-coboundary* or the solution of a *sub-cohomology equation*, and the function $\varphi$ in this context has been called a *sub-action*, a *Barabanov function*, a *transfer function*, or a *maximizing function*. The notion of a revealed function has sometimes gone by the name of a *normal form*, or in the context of joint spectral radius problems corresponds to a (*maximizing*) *Barabanov norm*.
-
-exclusively, see e.g. [124] on such $\psi$, since for practical purposes it usually suffices. This motivates the following definition:
 
 **Definition 5.2.** For $(X,T,f)\in\mathfrak{C}$, a continuous coboundary $\psi$ is called a *revelation* if $f+\psi$ is a revealed function, i.e. if
 
@@ -402,11 +396,9 @@ If $(X,T)\in\mathfrak{D}$ is a suitably hyperbolic dynamical system, and $V$ is 
 
 The earliest published paper containing specific articulations of the TPO Conjecture was that of Yuan & Hunt [159], where $(X,T)$ was assumed to be either an expanding map or an Axiom A diffeomorphism; the analogue of the TPO Conjecture was conjectured [159, Conj. 1.1] for $V$ a space of smooth (e.g. $C^{1}$) functions on $X$, though the case $V=Lip$ was discussed in more detail. In subsequent years this case $V=Lip$ became a focus of attention among workers in ergodic optimization, culminating in its resolution (see Theorem 7.10 below) by Contreras [50], building on work of [125, 141, 159].
 
-The first proved (infinite-dimensional) version of the TPO Conjecture was due to Contreras, Lopes & Thieullen [51], in a paper prepared at around the same time as [159]. In the context of (smooth) expanding maps (on the circle), they noted a significant consequence
+The first proved (infinite-dimensional) version of the TPO Conjecture was due to Contreras, Lopes & Thieullen [51], in a paper prepared at around the same time as [159]. In the context of (smooth) expanding maps (on the circle), they noted a significant consequence of the revelation theorem (a version of which they proved [51, Thm. 9]), which would also be exploited by subsequent authors: if it is known that $(X,T,f)$ has a revelation $\psi$ for every $f\in V$, then the revealed function $f+\psi$ is usually more amenable to analysis, and in particular it may be possible to exhibit small perturbations of $f+\psi$ which lie in the desired set $V_{Per}$, and thus deduce that $f$ itself can be approximated by members of $V_{Per}$. Their choice of $V=V^\alpha$ was as a closed subspace of $H^\alpha$, the space of $\alpha$-Hölder functions on $X$; the space $V^\alpha$ is defined to consist of the closure (in $H^\alpha$) of those functions which are actually *better* than $\alpha$-Hölder, i.e. they are $\beta$-Hölder for some $\beta>\alpha$ (so $V^\alpha$ is defined for $\alpha<1$, but undefined in the Lipschitz class $\alpha=1$). The superior approximation properties enjoyed by $V^\alpha$ yield:
 
 [^13]: Note that although the majority of work on ergodic optimization has been placed in the setting of discrete time, there have been various developments in the context of flows (see [28, 113, 115, 116, 140, 158]).
-
-of the revelation theorem (a version of which they proved [51, Thm. 9]), which would also be exploited by subsequent authors: if it is known that $(X,T,f)$ has a revelation $\psi$ for every $f\in V$, then the revealed function $f+\psi$ is usually more amenable to analysis, and in particular it may be possible to exhibit small perturbations of $f+\psi$ which lie in the desired set $V_{Per}$, and thus deduce that $f$ itself can be approximated by members of $V_{Per}$. Their choice of $V=V^\alpha$ was as a closed subspace of $H^\alpha$, the space of $\alpha$-Hölder functions on $X$; the space $V^\alpha$ is defined to consist of the closure (in $H^\alpha$) of those functions which are actually *better* than $\alpha$-Hölder, i.e. they are $\beta$-Hölder for some $\beta>\alpha$ (so $V^\alpha$ is defined for $\alpha<1$, but undefined in the Lipschitz class $\alpha=1$). The superior approximation properties enjoyed by $V^\alpha$ yield:
 
 **Theorem 7.4.** [51] (**TPO on a proper closed subspace of Hölder functions**)
 
@@ -522,15 +514,13 @@ The set of increasing functions on $[0,1]$ is also a function cone. For the doub
 
 For any cone $K$ such that $K-K$ is dense in $C(X)$, a partial order $\prec$ on Borel probability measures arises by declaring that $\mu\prec\nu$ if and only if $\int f\,d\mu\leq\int f\,d\nu$ for all $f\in K$. Both the cone of increasing functions and the cone of concave functions enjoy this property, and for these cases the associated partial order is known as a *stochastic dominance order* (see e.g. [16, 102, 119, 146]). We therefore use the term *ergodic dominance* to refer to the study of the partially ordered set $(\mathcal{M}_T,\prec)$, and the identification of maximal and minimal elements in $(\mathcal{M}_T,K)$ may be viewed as a generalisation of ergodic optimization. For $K$ the cone of increasing functions, ergodic dominance in the context of the full shift on two symbols has been investigated in [2, 3].
 
-For $K$ the cone of concave functions, ergodic dominance has been studied in [97] for orientation-reversing expanding maps $T:[0,1]\to[0,1]$, and in [149] for certain unimodal maps. A necessary condition for the comparability of two measures $\mu,\nu$ is that their barycentres coincide, i.e. $\int x\,d\mu(x)=\int x\,d\nu(x)$, so if $T$ is the doubling map then $(\mathcal{M}_T,\prec)$ cannot
+For $K$ the cone of concave functions, ergodic dominance has been studied in [97] for orientation-reversing expanding maps $T:[0,1]\to[0,1]$, and in [149] for certain unimodal maps. A necessary condition for the comparability of two measures $\mu,\nu$ is that their barycentres coincide, i.e. $\int x\,d\mu(x)=\int x\,d\nu(x)$, so if $T$ is the doubling map then $(\mathcal{M}_T,\prec)$ cannot have a maximum element, though each of the sets $\mathcal{M}_{T,\varrho}=\{\mu\in\mathcal{M}_{T}:\int x\,d\mu(x)=\varrho\}$ does turn out to have such an element:
 
 [^17]: Although the doubling map on $[0,1]$ is not continuous, its set of invariant probability measures is nevertheless weak$^*$ compact, so $\mathcal{M}_{\max}(f)\neq\varnothing$ for all continuous $f$.
 
 [^18]: For $\beta>2$ there is a slightly different version of Theorem 9.2 for analogous maps $T_\beta$ (see [5] for details).
 
 [^19]: Sturmian measures can, as before, be defined in terms of circle rotations; alternatively, in this context they are characterised by having support contained in a closed interval of length $1/\beta$.
-
-have a maximum element, though each of the sets $\mathcal{M}_{T,\varrho}=\{\mu\in\mathcal{M}_{T}:\int x\,d\mu(x)=\varrho\}$ does turn out to have such an element:
 
 **Theorem 9.3.** [88, 89] **(Sturmian measures as maximum elements in each $\mathcal{M}_{T,\varrho}$)**
 

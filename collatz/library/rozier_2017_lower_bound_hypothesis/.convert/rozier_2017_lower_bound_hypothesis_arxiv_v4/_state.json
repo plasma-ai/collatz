@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T23:39:52.889044Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-02T15:36:13.794857Z",
+  "run": "2026-10-02T15:36:12.272914Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "d49752f3a45ffe3f8f95d493d3f631b77d1456eb2867adfdc9d4cb80d006a93b",
+  "seed_sha256": "90b28c8f5054832cec5d55a91a1d3ec78bfe3f20ce6e2b90e767fdecb4cb53ce",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -51,7 +51,7 @@
       "chars": 31253,
       "sha256": "5435ac5bd84f458fbb5606c043b4b6ffe8710df85b5b01afe55cb64834dd038b",
       "notes": null,
-      "similarity": 0.712314591238358,
+      "similarity": null,
       "tokens": 5979
     },
     "markitdown": {
@@ -87,7 +87,7 @@
       "chars": 30334,
       "sha256": "740940c878fd21ac4ac90742b44f9ab4499b556669fe63ab8b8336cffc627fcc",
       "notes": null,
-      "similarity": 0.7226569956098492,
+      "similarity": null,
       "tokens": 5043
     },
     "pandoc-tex": {
@@ -99,7 +99,7 @@
       "chars": 31826,
       "sha256": "f8a8ee7fbde68ca94463b9407dd6eb96b604a84cdbd9ef6cfd2a6bb0a383853e",
       "notes": null,
-      "similarity": 0.6516229821211595,
+      "similarity": null,
       "tokens": 6086
     },
     "pymupdf": {
@@ -115,13 +115,13 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-28T23:39:52.867468Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-02T15:36:13.789874Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d join=1",
       "status": "ok",
       "seconds": 3118.143,
       "pages": 18,
       "chars": 30035,
-      "sha256": "d49752f3a45ffe3f8f95d493d3f631b77d1456eb2867adfdc9d4cb80d006a93b",
+      "sha256": "90b28c8f5054832cec5d55a91a1d3ec78bfe3f20ce6e2b90e767fdecb4cb53ce",
       "notes": null,
       "similarity": 1.0,
       "tokens": 5111

@@ -14,7 +14,7 @@ Received March 31, 2020
 
 The study of power series solutions to linear differential equations with coefficients in $\overline{\mathbb{Q}}[z]$ provides a deep interplay between various fields of mathematics and physics, including combinatorics and number theory. For instance, the study of generating series in enumerative combinatorics benefits from the useful dictionary between asymptotics of coefficients of $D$-finite power series and the type of singularities of the corresponding differential equation (see [27]). More surprisingly, prescribing some kind of arithmetic behavior for coefficients gives rise to powerful number-theoretical consequences, as first perceived by Siegel [44] when introducing $E$- and $G$-functions, and pursued more recently by André [11, 12] in his study of arithmetic Gevrey series.
 
-This paper deals with the arithmetic behavior of coefficients of *Mahler functions*, or *$M$-functions*, which are power series of a very different kind. Unless it is rational,
+This paper deals with the arithmetic behavior of coefficients of *Mahler functions*, or *$M$-functions*, which are power series of a very different kind. Unless it is rational, an \(M\)-function never satisfies a linear or even an algebraic differential equation [3]. Instead, \(M\)-functions are solutions to linear difference equations with coefficients in \(\overline{\mathbb{Q}}[z]\) associated with the Mahler operator \(z \mapsto z^k\), where \(k \geq 2\) is a natural number. Precisely, a power series \(f(z) \in \overline{\mathbb{Q}}[[z]]\) is a \(k\)-Mahler function, or for short is \(k\)-Mahler, if it satisfies an equation of the form
 
 ---
 
@@ -25,8 +25,6 @@ Jason Bell (corresponding author): Department of Pure Mathematics, University of
 Daniel Smertnig: Institute for Mathematics and Scientific Computing, University of Graz, NAWI Graz, Heinrichstrasse 36, 8010 Graz, Austria; daniel.smertnig@uni-graz.at
 
 *Mathematics Subject Classification (2020):* Primary 11J81; Secondary 39A06, 11B85, 11G50
-
-an \(M\)-function never satisfies a linear or even an algebraic differential equation [3]. Instead, \(M\)-functions are solutions to linear difference equations with coefficients in \(\overline{\mathbb{Q}}[z]\) associated with the Mahler operator \(z \mapsto z^k\), where \(k \geq 2\) is a natural number. Precisely, a power series \(f(z) \in \overline{\mathbb{Q}}[[z]]\) is a \(k\)-Mahler function, or for short is \(k\)-Mahler, if it satisfies an equation of the form
 
 $$
 p_0(z)f(z) + \cdots + p_d(z)f(z^{k^d}) = 0 \tag{1.1}

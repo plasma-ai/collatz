@@ -38,13 +38,11 @@ $$
 
 In fact $T$ is metrically conjugate to $S$: one map $\Phi$ satisfying (1.3) preserves the 2-adic measure. Thus $T$ is Bernoulli.
 
-The map $\Phi$ is determined by (1.3) up to multiplication on the right by an automorphism of the shift $S$. It is known that the automorphism group of $S$ is
+The map $\Phi$ is determined by (1.3) up to multiplication on the right by an automorphism of the shift $S$. It is known that the automorphism group of $S$ is isomorphic to $\mathbf{Z}/2\mathbf{Z}$, with nontrivial element $V(x)=-1-x$. (See [6, Theorem 6.9] and the introduction to [3].) We obtain a unique function $\Phi$ by adding to (1.3) the side condition $\Phi(0)=0$. We call $\Phi$ the $3x+1$ **conjugacy map**. This function has been constructed several times, apparently first in [8], where $\Phi^{-1}$ is denoted $Q_\infty$, and also in [1], [2].
 
 ---
 
 1991 Mathematics Subject Classification. Primary 11B75.
-
-isomorphic to $\mathbf{Z}/2\mathbf{Z}$, with nontrivial element $V(x)=-1-x$. (See [6, Theorem 6.9] and the introduction to [3].) We obtain a unique function $\Phi$ by adding to (1.3) the side condition $\Phi(0)=0$. We call $\Phi$ the $3x+1$ **conjugacy map**. This function has been constructed several times, apparently first in [8], where $\Phi^{-1}$ is denoted $Q_\infty$, and also in [1], [2].
 
 An important property of $\Phi$ is that it is solenoidal. Here we say that a function $f$ on $\mathbf{Z}_2$ is **solenoidal** if, for every $n$, it induces a function mod $2^n$, i.e.,
 

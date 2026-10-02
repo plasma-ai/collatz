@@ -253,11 +253,9 @@ $$
 \phi_j^n(y)\geq a(\varepsilon)c_j^n\left(\lambda^*(\mathcal{L}_0)\right)^{(1-\varepsilon)y},\quad\text{all }y>0.
 $$
 
-To solve the system (N) for a given $\mathcal{L}_0$, we treat it for each fixed value of $\lambda$ as a linear programming program $(L_\lambda)$ and see if the optimal solution[^3] has $c_1^2>0$. Now we numerically locate an approximation $\hat{\lambda}^*(\mathcal{L}_0)$ to the maximal value
+To solve the system (N) for a given $\mathcal{L}_0$, we treat it for each fixed value of $\lambda$ as a linear programming program $(L_\lambda)$ and see if the optimal solution[^3] has $c_1^2>0$. Now we numerically locate an approximation $\hat{\lambda}^*(\mathcal{L}_0)$ to the maximal value $\lambda^*(\mathcal{L}_0)$ by a bisection search, starting from the a priori bounds $1 \leq \lambda^* \leq 2$, such that
 
 [^3]: Since all the constraints in $(L_\lambda)$ are homogeneous except the last constraint $c_1^2\leq1$, and since taking all $c_i^j=0$ is always a feasible solution, the optimal solution has either $c_1^2=0$ or $c_1^2=1$.
-
-$\lambda^*(\mathcal{L}_0)$ by a bisection search, starting from the a priori bounds $1 \leq \lambda^* \leq 2$, such that
 
 $$
 \hat{\lambda}^*(\mathcal{L}_0) \leq \lambda^*(\mathcal{L}_0) \leq \hat{\lambda}^*(\mathcal{L}_0) + 10^{-6}. \tag{2.11}

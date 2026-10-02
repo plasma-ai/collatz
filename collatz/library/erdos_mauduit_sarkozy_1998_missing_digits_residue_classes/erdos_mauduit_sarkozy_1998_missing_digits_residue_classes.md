@@ -35,14 +35,12 @@ $\mathbb{R}$, $\mathbb{Z}$, and $\mathbb{N}$ the sets of the real numbers, integ
 write $l_1(N) = \log N$, $l_2(N) = \log \log N$, $l_3(N) = \log \log \log N$. If $F(N) = O(G(N))$,  
 then we write $F(N) \ll G(N)$; if the implied constant depends on certain  
 parameters $\alpha, \beta, \ldots$ (but on no other parameters), then we write $F(N) =$  
-$O_{\alpha, \beta, \ldots}(G(N))$ and $F(N) \ll_{\alpha, \beta, \ldots} G(N)$. We denote by $\omega(n)$ the number of
+$O_{\alpha, \beta, \ldots}(G(N))$ and $F(N) \ll_{\alpha, \beta, \ldots} G(N)$. We denote by $\omega(n)$ the number of distinct prime factors of $n$ and by $\Omega(n)$ the number of prime factors of $n$ counted with multiplicity. The greatest prime factor of the integers $n$ will be denoted by $P(n)$ and $\varphi(n)$ is Euler’s function. If $\alpha$ is a real number, we write $e(\alpha)=e^{2i\pi\alpha}$ and $\|\alpha\|=d(\alpha,\mathbb{Z})$ the distance of $\alpha$ to the closest integer.
 
 \* Research partially supported by Hungarian National Foundation for Scientific Research,  
 Grant 1901 and CEE fund CIPA-CT92-4022. This paper was written when the first and the  
 third authors were visiting the Laboratoire de Mathématiques Discrètes (UPR 9016 CNRS),  
 Marseille.
-
-distinct prime factors of $n$ and by $\Omega(n)$ the number of prime factors of $n$ counted with multiplicity. The greatest prime factor of the integers $n$ will be denoted by $P(n)$ and $\varphi(n)$ is Euler’s function. If $\alpha$ is a real number, we write $e(\alpha)=e^{2i\pi\alpha}$ and $\|\alpha\|=d(\alpha,\mathbb{Z})$ the distance of $\alpha$ to the closest integer.
 
 Let $g \in \mathbb{N}$ be fixed with
 

@@ -11,7 +11,7 @@ The present exposition shows various aspects of amenability and non-amenability.
 
 For this, we recall in Chapter II the formalism of set-theoretical pseudogroups which is well adapted to showing the many aspects of amenability: existence of *invariant finitely additive measures*, absence of *paradoxical decompositions*, existence of *Følner sets* and *isoperimetric estimates*. We also state one version of the basic *Tarski alternative*: a pseudogroup is either amenable or paradoxical.
 
-In Chapter III, we specialize the discussion to metric spaces and pseudogroups of bounded perturbations of the identity; metric spaces, there, are locally finite (except at the very end of the chapter). On one hand, this is an interesting class, with many examples given by
+In Chapter III, we specialize the discussion to metric spaces and pseudogroups of bounded perturbations of the identity; metric spaces, there, are locally finite (except at the very end of the chapter). On one hand, this is an interesting class, with many examples given by finitely generated groups. On the other hand, it provides a convenient setting for proving Følner characterization as stated in Chapter II. We discuss also the *Kesten characterization in terms of simple random walks*.
 
 ---
 
@@ -19,8 +19,6 @@ In Chapter III, we specialize the discussion to metric spaces and pseudogroups o
 *2000 Mathematics Subject Classification.* 43A07, 22F05, 54E40, 05C63.  
 *Key words and phrases.* amenability, paradoxical decomposition, pseudogroup, metric space.  
 The authors acknowledge support from the Fonds National Suisse de la Recherche Scientifique.
-
-finitely generated groups. On the other hand, it provides a convenient setting for proving Følner characterization as stated in Chapter II. We discuss also the *Kesten characterization in terms of simple random walks*.
 
 For a group $G$ which is not amenable, we estimate in Chapter IV the *Tarski number* $\mathcal{T}(G)\in\{4,5,\ldots,\infty\}$, which indicates the minimal number of pieces involved in a paradoxical decomposition of $G$. It is known that $\mathcal{T}(G)=4$ if and only if $G$ has a subgroup which is free non abelian. We show that one has $5\leq\mathcal{T}(G)\leq34$ [respectively $6\leq\mathcal{T}(G)\leq34$] for some torsion-free groups [resp. for some torsion groups] constructed by Ol’shanskii [Ol1], and $6\leq\mathcal{T}\big(B(m,n)\big)\leq14$ for $B(m,n)$ a *Burnside group* on $m\geq2$ generators of odd exponent $n\geq665$ [Ady2].
 
@@ -854,11 +852,9 @@ for all $x_1,x_2\in X$. (See also Item 0.2.C in [Gro3].)
 
 **42. Remark.** Let $(\Omega,d_\Omega)$ be a metric space. A subset $X$ of $\Omega$ is a *separated net* if there exists a constant $r>0$ for which the two following properties hold: (i) $d_\Omega(x,y)\geq r$ for all $x,y\in X$, $x\neq y$, and (ii) $X$ is a maximal subset of $\Omega$ for this property (this implies $d_\Omega(\omega,X)\leq 2r$ for all $\omega\in\Omega$). Such nets exist by Zorn’s Lemma.
 
-If the metric space $\Omega$ is “slim and well-behaved” in the sense of [MaMT], for example if $\Omega$ is a Riemannian manifold with Ricci curvature bounded from below and the injectivity radius of the exponential map positive, then two nets in $\Omega$ are quasi-isometric to each other. (See Theorems 3.3 and 3.4 in [MaMT], as well as [Kan1], [Kan2] and [Nek1], [Nek2].) For such slim and well-behaved spaces, there are natural notions of amenability and paradoxes,
+If the metric space $\Omega$ is “slim and well-behaved” in the sense of [MaMT], for example if $\Omega$ is a Riemannian manifold with Ricci curvature bounded from below and the injectivity radius of the exponential map positive, then two nets in $\Omega$ are quasi-isometric to each other. (See Theorems 3.3 and 3.4 in [MaMT], as well as [Kan1], [Kan2] and [Nek1], [Nek2].) For such slim and well-behaved spaces, there are natural notions of amenability and paradoxes, defined via their nets; this has appeared in several places, including [BlW1]. Proposition 38 carries over to these spaces, by definition.
 
 [^4]: We are grateful to Volker Diekert for having pointed out to us the omission of uniform local finiteness in the hypotheses in our previous version.
-
-defined via their nets; this has appeared in several places, including [BlW1]. Proposition 38 carries over to these spaces, by definition.
 
 **43. Examples.** There are uncountably many Riemann surfaces of constant curvature $-1$ which are amenable as metric spaces, and which are pairwise *not* quasi-isometric [Gri5].
 

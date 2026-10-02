@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-29T02:42:24.684248Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-02T15:36:13.943114Z",
+  "run": "2026-10-02T15:36:12.272914Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "7231b6e0fe37840ec2b2b25d6f337f691dbd594a0c371dfad7a8f4b21157d0dc",
+  "seed_sha256": "6a87eda504c5e4b0cd8e4ba73ce47f1f7e6a15a4ae749decf95a91d0598b1419",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -51,7 +51,7 @@
       "chars": 138484,
       "sha256": "6b8e04e3e3f3f5892b173b1829f71f9f769fbf64b4b1fd7164f80500a369a4b0",
       "notes": null,
-      "similarity": 0.6867050898567642,
+      "similarity": null,
       "tokens": 22970
     },
     "markitdown": {
@@ -87,7 +87,7 @@
       "chars": 151731,
       "sha256": "a169ce4536d73f1d95bde8ddb9615f7801fc5fbff178ec64f0c6643e4b73ab8a",
       "notes": null,
-      "similarity": 0.817968772058616,
+      "similarity": null,
       "tokens": 18087
     },
     "pandoc-tex": {
@@ -99,7 +99,7 @@
       "chars": 147907,
       "sha256": "7f85fd009d071a13a4e90d82eccccfc0eb1b82fa71542fde5700d60e7b4dc463",
       "notes": null,
-      "similarity": 0.6792033259209127,
+      "similarity": null,
       "tokens": 23773
     },
     "pymupdf": {
@@ -115,13 +115,13 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-09-29T02:42:24.548718Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-02T15:36:13.937699Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d join=1",
       "status": "ok",
       "seconds": 10466.897,
       "pages": 58,
       "chars": 143870,
-      "sha256": "7231b6e0fe37840ec2b2b25d6f337f691dbd594a0c371dfad7a8f4b21157d0dc",
+      "sha256": "6a87eda504c5e4b0cd8e4ba73ce47f1f7e6a15a4ae749decf95a91d0598b1419",
       "notes": null,
       "similarity": 1.0,
       "tokens": 18426

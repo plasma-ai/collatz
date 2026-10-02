@@ -214,11 +214,9 @@ If $d$ is a natural number and $D$ is any odd number larger than $d$, then we se
 
 ### 1.1 Notation
 
-We adopt the usual asymptotic notation of $X\ll Y$, $Y\gg X$, or $X=O(Y)$ to denote the assertion that $|X|\leq CY$ for some constant $C$. If we need $C$ to depend on an additional parameter we will denote this
+We adopt the usual asymptotic notation of $X\ll Y$, $Y\gg X$, or $X=O(Y)$ to denote the assertion that $|X|\leq CY$ for some constant $C$. If we need $C$ to depend on an additional parameter we will denote this by subscripts, e.g. $X=O_{\varepsilon}(Y)$ denotes the bound $|X|\leq C_{\varepsilon}Y$ for some $C_{\varepsilon}$ depending on $\varepsilon$. For any real number $\alpha$, we write $e(\alpha):=e^{2\pi i\alpha}$.
 
 [^2]: OEIS A262725
-
-by subscripts, e.g. $X=O_{\varepsilon}(Y)$ denotes the bound $|X|\leq C_{\varepsilon}Y$ for some $C_{\varepsilon}$ depending on $\varepsilon$. For any real number $\alpha$, we write $e(\alpha):=e^{2\pi i\alpha}$.
 
 All sums and products will be over the natural numbers $\mathbb{N}=\{1,2,\dots\}$ unless otherwise specified, with the exception of sums and products over $p$ which is always understood to be prime.
 
@@ -254,11 +252,9 @@ $$
 \left\|\sum_{j=1}^{n}f(jd)\right\|_{H}\leq C \tag{2.1}
 $$
 
-for all homogeneous arithmetic progressions $d,2d,\dots,nd$. By complexifying $H$ if necessary, we may take $H$ to be a complex Hilbert space. To obtain the required conclusion, it will suffice to construct a
+for all homogeneous arithmetic progressions $d,2d,\dots,nd$. By complexifying $H$ if necessary, we may take $H$ to be a complex Hilbert space. To obtain the required conclusion, it will suffice to construct a random completely multiplicative function $\mathbf{g}$ taking values in $S^1$, such that
 
 [^3]: michaelnielsen.org/polymath1/index.php?title=Fourier_reduction
-
-random completely multiplicative function $\mathbf{g}$ taking values in $S^1$, such that
 
 $$
 \mathbb{E}\left|\sum_{j=1}^{n}\mathbf{g}(j)\right|^2\ll_C 1
@@ -644,11 +640,9 @@ $$
 \end{aligned}
 $$
 
-Now we claim that for $n$ in a given good residue class $a\ (\mathbf{q}^k)$, the quantity $\tilde{\boldsymbol{\chi}}(n+m)$ does not depend on $n$. Indeed, by hypothesis, $(n+m,\mathbf{q}^k)=(a+m,\mathbf{q}^k)$ is not divisible by $p^k$ for any $p\mid\mathbf{q}$ and is thus a factor of
+Now we claim that for $n$ in a given good residue class $a\ (\mathbf{q}^k)$, the quantity $\tilde{\boldsymbol{\chi}}(n+m)$ does not depend on $n$. Indeed, by hypothesis, $(n+m,\mathbf{q}^k)=(a+m,\mathbf{q}^k)$ is not divisible by $p^k$ for any $p\mid\mathbf{q}$ and is thus a factor of $\mathbf{q}^{k-1}$, and, $\frac{n+m}{(n+m,\mathbf{q}^k)}=\frac{n+m}{(a+m,\mathbf{q}^k)}$ is coprime to $\mathbf{q}$. We then factor
 
 [^9]: The argument here was loosely inspired by the Maier matrix method [13].
-
-$\mathbf{q}^{k-1}$, and, $\frac{n+m}{(n+m,\mathbf{q}^k)}=\frac{n+m}{(a+m,\mathbf{q}^k)}$ is coprime to $\mathbf{q}$. We then factor
 
 $$
 \begin{aligned}
@@ -832,11 +826,9 @@ $$
 \sum_{a\in[1,\mathbf{q}^k]:d_1\mid a+m_1;d_2\mid a+m_2}\boldsymbol{\chi}\left(\frac{a+m_1}{d_1}\right)\overline{\boldsymbol{\chi}}\left(\frac{a+m_2}{d_2}\right)=0. \tag{4.11}
 $$
 
-Thus we only need to consider the diagonal contribution $d_1=d_2$ to (4.10). For these diagonal terms we do not perform a Fourier expansion of the character $\boldsymbol{\chi}$. The $\tilde{\boldsymbol{\chi}}(d_1)\overline{\tilde{\boldsymbol{\chi}}}(d_2)$ terms helpfully cancel, and we
+Thus we only need to consider the diagonal contribution $d_1=d_2$ to (4.10). For these diagonal terms we do not perform a Fourier expansion of the character $\boldsymbol{\chi}$. The $\tilde{\boldsymbol{\chi}}(d_1)\overline{\tilde{\boldsymbol{\chi}}}(d_2)$ terms helpfully cancel, and we obtain the bound
 
 [^11]: We thank Andrew Granville for observing this perfect cancellation, which allowed for some simplifications to this part of the argument.
-
-obtain the bound
 
 $$
 \sum_{d\mid\mathbf{q}^{k-1}}\frac{1}{H}\sum_{H<H'\leq 2H}\sum_{m_1,m_2\in[1,H']}\sum_{a\in[1,\mathbf{q}^k]:d\mid a+m_1,a+m_2}

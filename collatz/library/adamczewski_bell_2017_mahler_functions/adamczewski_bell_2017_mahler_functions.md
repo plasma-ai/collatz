@@ -52,13 +52,11 @@ $$
 
 where $A(z)$ is an $n \times n$ matrix and $B(z)$ is an $n$-dimensional vector, both having entries that are rational functions with algebraic coefficients. Though Cobham’s conjecture is proved in [1] by means of a completely different approach, it still remained a challenging problem to complete the proof he envisaged. In this direction, a great deal of work has been done by Loxton and van der Poorten [25,26] and a particular attention was then paid to systems of functional equations as in (1.2) (see for instance [9,32,33,35,38]). Very recently, another proof of Cobham’s conjecture using Mahler’s method is finally obtained in [4,38], thus solving a long-standing problem in Mahler’s method.
 
-Let $K$ be a field. We observe that a power series $F(z) \in K[[z]]$ is a component of a vector satisfying a system of functional equations of the form (1.2)[^2] if and only
+Let $K$ be a field. We observe that a power series $F(z) \in K[[z]]$ is a component of a vector satisfying a system of functional equations of the form (1.2)[^2] if and only if the family
 
 [^1]: A remarkable discovery of Denis (see [13]), which deserves to be better understood, is that Mahler’s method can be also applied to prove transcendence and algebraic independence results involving periods of $t$-modules which are variants of the more classical periods of abelian varieties, in the framework of the arithmetic of function fields of positive characteristic. For a detailed discussion on this topic, we refer the reader to the recent survey by Pellarin [37], see also [36].
 
 [^2]: We assume here that the entries of $A(z)$ and $B(z)$ are in $K(z)$.
-
-if the family
 
 $$
 1,\ F(z),\ F(z^k),\ F(z^{k^2}),\ \ldots
@@ -241,13 +239,11 @@ One motivation for proving Theorem 1.3 is that it provides a far-reaching genera
 
 Let $k \geq 2$ be a natural number. A set $\mathcal{N} \subset \mathbb{N}$ is said to be $k$-automatic if there is a finite automaton (more formally a $k$-deterministic finite automaton) that accepts as input the expansion of $n$ in base $k$ and outputs 1 if $n \in \mathcal{N}$ and 0 otherwise. For example, the set of Thue-Morse integers 1, 2, 4, 7, 8, 11, 13, $\ldots$, formed by the integers whose sum of binary digits is odd, is 2-automatic. The associated automaton is given in Figure 1 below. It has two states. This automaton successively reads the binary digits of $n$ (starting, say, from the most significant digit and the initial state $q_0$) and thus ends the reading either in state $q_0$ or in state $q_1$. The initial state $q_0$ gives the output 0, while $q_1$ gives the output 1.
 
-Another typical 2-automatic set of integers is given by the powers of 2: 1, 2, 4, 8, 16, $\ldots$ Though these integers have very simple expansions in base 2, one can observe that this is not the case when writing them in base 3. One of the most important results in the theory of automatic sets formalizes this idea. It says
+Another typical 2-automatic set of integers is given by the powers of 2: 1, 2, 4, 8, 16, $\ldots$ Though these integers have very simple expansions in base 2, one can observe that this is not the case when writing them in base 3. One of the most important results in the theory of automatic sets formalizes this idea. It says that only very well-behaved sets of integers can be automatic with respect to two multiplicatively independent numbers. Indeed, in 1969 Cobham [12] proved the following result.
 
 **Figure 2.1.** The finite-state automaton recognizing the set of Thue-Morse integers.
 
 [[figure: two-state finite-state automaton with states q_0/0 and q_1/1, 0-labeled loops, 1-labeled transitions in both directions, and an initial arrow into q_0/0]]
-
-that only very well-behaved sets of integers can be automatic with respect to two multiplicatively independent numbers. Indeed, in 1969 Cobham [12] proved the following result.
 
 **Theorem 2.1 (Cobham).** *Let $k$ and $\ell$ be two multiplicatively independent integers. Then a set $\mathcal{N} \subseteq \mathbb{N}$ is both $k$- and $\ell$-automatic if and only if it is the union of a finite set and a finite number of arithmetic progressions.*
 
@@ -490,11 +486,9 @@ Then by Lemma 5.2, there is a finitely generated $\mathbb{Z}$-algebra $R \subset
 
 Let $\mathcal{M} \subseteq \operatorname{Spec}(R)$ denote the collection of maximal ideals of $R$. Since $R$ is a finitely generated $\mathbb{Q}$-algebra, $R$ is a Jacobson ring and $R/I$ is a finite extension of $\mathbb{Q}$ for every $I \in \mathcal{M}$ (see [18, Theorem 4.19, page 132]). Thus, for each maximal ideal $I$ of $R$, the quotient field $R/I$ is a number field. If we assume that the conclusion of Theorem 1.3 holds when the base field is a number field, then we get that $F(x) \bmod I$ is a rational function in $(R/I)[[x]]$ for it is clearly both $k$- and $\ell$-Mahler[^7]. Since $R$ is a Jacobson ring that is also a domain, we have that $\bigcap_{I \in \mathcal{M}} I = \{0\}$ (cf. [18, page 132]). Then Lemma 5.4 implies that $F(x)$ is a rational function in $R[[x]]$. This shows it is sufficient to prove Theorem 1.3 in the case that $K$ is a number field.
 
-We can thus assume that $F(x) \in K[[x]]$ where $K$ is a number field. Now, if we apply again Lemma 5.2, we see that there is a finitely generated $\mathbb{Z}$-algebra $R \subseteq K$ such that $F(x) \in R[[x]]$. Furthermore, every finitely generated $\mathbb{Z}$-subalgebra of a number field $K$ has a generating set of the form $\{a_1/b, \ldots, a_t/b\}$, where $b$ is a nonzero (rational) integer and $a_1, \ldots, a_t$ are algebraic integers in $K$. Thus $R$ is a subalgebra of a localization of the ring of integers of a number field formed by inverting a single nonzero integer, that is $R \subseteq \mathcal{O}_K[1/b]$, where $\mathcal{O}_K$ denotes the ring of algebraic integers in $K$. Thus to establish Theorem 1.3 it is sufficient to prove the following result: let $k$ and $\ell$ be two multiplicatively independent natural numbers,
+We can thus assume that $F(x) \in K[[x]]$ where $K$ is a number field. Now, if we apply again Lemma 5.2, we see that there is a finitely generated $\mathbb{Z}$-algebra $R \subseteq K$ such that $F(x) \in R[[x]]$. Furthermore, every finitely generated $\mathbb{Z}$-subalgebra of a number field $K$ has a generating set of the form $\{a_1/b, \ldots, a_t/b\}$, where $b$ is a nonzero (rational) integer and $a_1, \ldots, a_t$ are algebraic integers in $K$. Thus $R$ is a subalgebra of a localization of the ring of integers of a number field formed by inverting a single nonzero integer, that is $R \subseteq \mathcal{O}_K[1/b]$, where $\mathcal{O}_K$ denotes the ring of algebraic integers in $K$. Thus to establish Theorem 1.3 it is sufficient to prove the following result: let $k$ and $\ell$ be two multiplicatively independent natural numbers, let $R$ be of the form $\mathcal{O}_K[1/b]$ where $K$ is a number field, and let $F(x) \in R[[x]]$, then if $F(x)$ is both $k$- and $\ell$-Mahler it is a rational function. This concludes the proof. $\square$
 
 [^7]: Note that since $P_0(0)Q_0(0) \neq 0$, we may assume that $P_0(0) = Q_0(0) = 1$ by multiplying the left side of (5.2) by $1/P_0(0)$ and the right side of (5.2) by $1/Q_0(0)$. This ensures that, for each functional equation, not all the coefficients vanish when reduced modulo a maximal ideal $I$ of $R$. Hence $F(x) \bmod I$ is both $k$- and $\ell$-Mahler.
-
-let $R$ be of the form $\mathcal{O}_K[1/b]$ where $K$ is a number field, and let $F(x) \in R[[x]]$, then if $F(x)$ is both $k$- and $\ell$-Mahler it is a rational function. This concludes the proof. $\square$
 
 ## 6. Further reductions for the form of Mahler equations
 

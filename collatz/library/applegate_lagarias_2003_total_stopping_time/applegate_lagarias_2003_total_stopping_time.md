@@ -108,21 +108,17 @@ $$
 
 Figure 1 presents some examples of $\mathcal{T}_k(a)$ and $\mathcal{T}_k^*(a)$. (Nodes $n\equiv 5\pmod{9}$ are circled to indicate that they have some preimage $T^{-1}(n)\equiv 0\pmod{3}$, and nodes $n\equiv 0\pmod{3}$ are indicated with a square.)
 
-We assign to each edge of a $3x+1$ tree between depth $d$ and $d-1$ an edge label 0 or 1, which is the value $n~(\bmod~2)$ of the endpoint node at depth $d$. Traversing a path from a leaf node labelled $n$ in $\mathcal{T}_k^*(a)$ at depth $d$ to the root node $a$, the successive edge labels encode the initial part of the parity vector $\mathbf{v}(n)$ of $n$, and the zero-one weight vector $\mathbf{w}(n;a)$ is the reversal of the vector $\mathbf{v}(n)$ to the root and gives the sequence of edge labels from the root node to the node $n$. The weight $w$ of such a path is the sum of the edge labels on the path, and we sometimes say that the node $n$ has weight $w(n)$. Note that $\frac{w(n)}{d}$ is the ones-ratio of this vector along
+We assign to each edge of a $3x+1$ tree between depth $d$ and $d-1$ an edge label 0 or 1, which is the value $n~(\bmod~2)$ of the endpoint node at depth $d$. Traversing a path from a leaf node labelled $n$ in $\mathcal{T}_k^*(a)$ at depth $d$ to the root node $a$, the successive edge labels encode the initial part of the parity vector $\mathbf{v}(n)$ of $n$, and the zero-one weight vector $\mathbf{w}(n;a)$ is the reversal of the vector $\mathbf{v}(n)$ to the root and gives the sequence of edge labels from the root node to the node $n$. The weight $w$ of such a path is the sum of the edge labels on the path, and we sometimes say that the node $n$ has weight $w(n)$. Note that $\frac{w(n)}{d}$ is the ones-ratio of this vector along the path. The *max-weight* $w_{max}(a)$ of a tree $\mathcal{T}_k^*(a)$ is the largest weight among all paths from a leaf node to the root node. Thus $\frac{w_{max}(a)}{k}$ is the maximal ones-ratio among any path in the tree $\mathcal{T}_k^*(a)$ from a depth $k$ node to the root.
 
 [^1]: We adopt a convention of “unrolling” any cycles under $T$, so that the same node label may appear at different levels of the tree if a cycle is present, cf. Figure 1.
 
-the path. The *max-weight* $w_{max}(a)$ of a tree $\mathcal{T}_k^*(a)$ is the largest weight among all paths from a leaf node to the root node. Thus $\frac{w_{max}(a)}{k}$ is the maximal ones-ratio among any path in the tree $\mathcal{T}_k^*(a)$ from a depth $k$ node to the root.
-
 The *structure* of a pruned $3x+1$ tree $\mathcal{T}_k^*(a)$ of depth $k$ is its isomorphism class as a rooted, edge-labelled tree. That is, we say that two pruned $3x+1$ trees $\mathcal{T}_k^*(a)$ and $\mathcal{T}_k^*(b)$ have the same *structure* if they are isomorphic as rooted trees by an isomorphism that preserves edge labels. The *structure* of a “pruned” $3x+1$ tree $\mathcal{T}_k^*(a)$ is completely determined by knowledge of $a \;(\bmod\;3^{l+2})$, where $l = w_{max}(a)$. To demonstrate this, we grow the tree from the root, labelling each new node $n \;(\bmod\;3^m)$, where $m$ is determined recursively, as follows. The root node is assigned $m = w_{max}(a) + 2$. For each node $n \;(\bmod\;3^m)$ at level $d$, we assert $m \geq 2$, and if $n \equiv 1,4,5 \text{ or } 7 \;(\bmod\;9)$ there is a single edge labelled $0$ to a node at level $d+1$ labelled $2n \;(\bmod\;3^m)$. If $n \equiv 2 \text{ or } 8 \;(\bmod\;9)$, there is one node at depth $d+1$ as above plus a second edge labelled $1$ to a node at depth $d+1$ labelled $(2n-1)/3 \;(\bmod\;3^{m-1})$. Since we started with $m = w_{max}(a) + 2$ at the root node, and since no path has more than $w_{max}(a)$ edge labels of $1$, the value of the exponents $m$ stays at least $2$ all the way to, and including, the leaves at level $k$.
 
-We can improve on this bound, in one circumstance. We say that a tree $\mathcal{T}_k^*(a)$ is *critical* at max-weight (or max-level) $l$ if it has max-weight $w_{max}(a) = l$ and if
+We can improve on this bound, in one circumstance. We say that a tree $\mathcal{T}_k^*(a)$ is *critical* at max-weight (or max-level) $l$ if it has max-weight $w_{max}(a) = l$ and if all nodes at depth $k-1$ have weights $w_{max}(a)-1$ or less in their path to the root.
 
 **Figure 1.** $3x+1$ trees $\mathcal{T}_k(a)$ and “pruned” $3x+1$ tree $\mathcal{T}_k^*(a)$
 
 [[figure: Three labelled rooted tree diagrams showing (i) $\mathcal{T}_5(1)$, (ii) $\mathcal{T}_5(4)$, and (iii) $\mathcal{T}_5^*(4)$; some nodes are circled or squared.]]
-
-all nodes at depth $k-1$ have weights $w_{max}(a)-1$ or less in their path to the root.
 
 The structure of a critical tree is completely determined by $a\;(\bmod\;3^{l+1})$ where $l=w_{max}(a)$, rather than $a\;(\bmod\;3^{l+2})$. The proof is the same as before, noting that the exponent $m\geq 2$ on every node up to and including depth $k-1$, but $m=1$ may occur on some leaf nodes, on paths of weight exactly $w_{max}(a)$.
 
@@ -146,13 +142,11 @@ where $k$ is the depth of the tree, and $l$ is its criticality level.
 
 ## 3. Lower Bound Certificates
 
-We describe a finite set of information (“certificates”) that are sufficient to yield proof that there are infinitely many $n\geq 1$ having a finite total stopping time whose
+We describe a finite set of information (“certificates”) that are sufficient to yield proof that there are infinitely many $n\geq 1$ having a finite total stopping time whose ones-ratio satisfies the lower bound
 
 **Figure 2.** “Pruned” $3x+1$ tree $\mathcal{T}_{[k]}^{*}(\mathbf{c})$ with $\mathbf{c}=110$, for $a=(011)_3$.
 
 [[figure: Two side-by-side pruned $3x+1$ tree diagrams labeled (i) $\mathcal{T}_6^*(4)$ and (ii) $\mathcal{T}_{[3]}^*(011)$, with vertical chains and diagonal branches.]]
-
-ones-ratio satisfies the lower bound
 
 $$
 \rho(n) \geq \alpha .
@@ -187,7 +181,7 @@ $$
 
 such that $\mathbf{w}(a)$ has weight at most $l$, and if it has weight exactly $l$, then a one
 
-occurs in its last coordinate, and $\mathbf{w}(a)=\mathbf{w}(n;a)$ for some leaf node of this
+occurs in its last coordinate, and $\mathbf{w}(a)=\mathbf{w}(n;a)$ for some leaf node of this $3x+1$ tree, i.e. $\mathbf{w}(a)$ is a labelled path in the $(3x+1)$ tree of $a\;(\bmod\;3^{l+1})$, from the root node to some node at depth $k$.
 
 | $a\;(\bmod\;3^{l+1})$ | $l$ | $k$ | critical path |
 |---|---:|---:|---|
@@ -205,8 +199,6 @@ occurs in its last coordinate, and $\mathbf{w}(a)=\mathbf{w}(n;a)$ for some leaf
 | 22 | 1 | 1 | 1 |
 
 **Table 1.** Certificate for $\rho=\frac{1}{3}$.
-
-$3x+1$ tree, i.e. $\mathbf{w}(a)$ is a labelled path in the $(3x+1)$ tree of $a\;(\bmod\;3^{l+1})$, from the root node to some node at depth $k$.
 
 The certificate vector certifies that the associated critical tree $\mathcal{T}_{[l]}^{*}(\mathbf{c}(a))$ with max-level $l$ has depth[^2] $k'$ with $k'\leq k$ and has ones-ratio $l/k'\geq\alpha$.
 
@@ -256,7 +248,7 @@ $$
 \mathbf{c}(a)=(c_0,c_1,c_2,c_3,\ldots)\in\{0,1,2\}^{\mathbb{N}_0}\,;
 $$
 
-in which $c_0\neq 0$ and $c_j=0$ for all sufficiently large $j$. Then $\mathbf{c}(a)$ has a prefix in the certificate $\mathcal{C}$, of length $l+1$, say. By property (ii) of the certificate, there exists a
+in which $c_0\neq 0$ and $c_j=0$ for all sufficiently large $j$. Then $\mathbf{c}(a)$ has a prefix in the certificate $\mathcal{C}$, of length $l+1$, say. By property (ii) of the certificate, there exists a path in the associated tree $\mathcal{T}^{*}_{[l_1]}({\bf c}(a))$ from leaf node $n$ to $a$ with
 
 | $a\;(\bmod\;3^{l+1})$ | $l$ | $k_1$ | critical path 1 | $k_2$ | critical path 2 |
 |---|---:|---:|---|---:|---|
@@ -298,8 +290,6 @@ in which $c_0\neq 0$ and $c_j=0$ for all sufficiently large $j$. Then $\mathbf{c
 | 222 | 2 | 2 | 11 | 6 | 100001 |
 
 **Table 2.** Strong certificate for $\rho=\frac{1}{3}$
-
-path in the associated tree $\mathcal{T}^{*}_{[l_1]}({\bf c}(a))$ from leaf node $n$ to $a$ with
 
 $$
 T^{(k_1)}(n_1)=a
@@ -439,7 +429,7 @@ $$
 
 as required. \hfill $\square$
 
-The corresponding results for strong certificates are given in Table 4, giving the maximal value of $\alpha$ for which a strong certificate exists having trees with all critical paths having at most $l$ ones. This table is slightly less extensive because
+The corresponding results for strong certificates are given in Table 4, giving the maximal value of $\alpha$ for which a strong certificate exists having trees with all critical paths having at most $l$ ones. This table is slightly less extensive because larger searches were required. The breakpoint values of $\alpha$ are not the same as for certificates. In many cases they do not involve a larger depth for the largest tree, but sometimes do.
 
 | ones-ratio $\alpha$ | size $\lvert\mathcal{C}\rvert$ | max-weight $l$ | max-depth $k$ |
 |---|---:|---:|---:|
@@ -473,8 +463,6 @@ The corresponding results for strong certificates are given in Table 4, giving t
 | $28/59\approx 0.475$ | 72183824 | 28 | 59 |
 
 **Table 4.** Size and depth of strong certificates
-
-larger searches were required. The breakpoint values of $\alpha$ are not the same as for certificates. In many cases they do not involve a larger depth for the largest tree, but sometimes do.
 
 Let $\pi_{\alpha}(x)$ count the number of $n$ with $1<n\leq x$ which have finite total stopping time and ones-ratio $\rho(n)\geq\alpha$.
 
@@ -515,11 +503,9 @@ $$
 \gamma_0 \geq \frac{2}{\log 4/3} \approx 6.95212,
 $$
 
-a bound which is believed to apply to the vast majority of initial values $n$. The statistical evidence provided by the cutoff values for increasing values of the ones ratio from 0.41 through 0.48, when extrapolated, seem to indicate that a search to
+a bound which is believed to apply to the vast majority of initial values $n$. The statistical evidence provided by the cutoff values for increasing values of the ones ratio from 0.41 through 0.48, when extrapolated, seem to indicate that a search to max-weight $l$ of at least 38, which corresponds to trees of depth 76, will be needed.
 
 [^3]: We actually require only that each such tree contain some subtree containing the root vertex, of possibly smaller depth, having a path which achieves the given bound $\gamma \geq \gamma_0$
-
-max-weight $l$ of at least 38, which corresponds to trees of depth 76, will be needed.
 
 We experimented on growing a few trees starting from the certificate with ones-ratio 0.48 to see how deep they had to become before a path with ones ratio of 0.50 or greater appeared; these seemed to require depth around 68. If this represents the “knee” of the curve for 0.50 in Figure 3, then perhaps the depth necessary for a certificate might be smaller, say 72. In any case this would require a very large computation.
 

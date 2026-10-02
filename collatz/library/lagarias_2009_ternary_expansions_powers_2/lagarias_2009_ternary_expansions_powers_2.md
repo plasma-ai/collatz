@@ -24,11 +24,9 @@ $$N_1(X):=\#\{n\leq X:\text{the ternary expansion }(2^n)_3\text{ omits the digit
 
 has $N_1(X)\leq 1.62X^{\alpha_0}$ with $\alpha_0=\log_3 2\approx 0.63092$. The Erdős question remains open and has appeared in several problem lists, e.g. Erdős and Graham [5] and Guy [13, Problem B33]. In this paper we call the ”Conjecture of Erdős” the weaker assertion that there are only finitely many exponents $n$ such that the ternary expansion $(2^n)_3$ of $2^n$ omits the digit 2.
 
-This paper considers analogues of the conjecture of Erdős for iterates of two discrete dynamical systems, one acting on the real numbers and the other acting on the $3$-adic integers, with an additional degree of freedom given by a parameter $\lambda$ specifying the initial condition. In
+This paper considers analogues of the conjecture of Erdős for iterates of two discrete dynamical systems, one acting on the real numbers and the other acting on the $3$-adic integers, with an additional degree of freedom given by a parameter $\lambda$ specifying the initial condition. In both dynamical systems the parameter value $\lambda = 1$ recovers the original sequence $\{2^n : n \geq 0\}$ of Erdős as a forward orbit of the dynamics.
 
 $^{1}$MSC Classification (2000): 11A63 (Primary), 11K16, 11K41, 26A18, 37A45 (Secondary)
-
-both dynamical systems the parameter value $\lambda = 1$ recovers the original sequence $\{2^n : n \geq 0\}$ of Erdős as a forward orbit of the dynamics.
 
 The first dynamical system is $y \mapsto 2y$ acting on the real numbers, which is a homeomorphism of $\mathbb{R}$ that is an expanding map. It produces a sequence of iterates $y_n = 2^n y_0$ starting from $y_0 = \lambda$. The real dynamical system concerns the iterates $y_n$. We also consider an associated dynamical system which gives integers, by applying the floor operator, obtaining the sequence $x_n = \lfloor y_n\rfloor$; that is,
 

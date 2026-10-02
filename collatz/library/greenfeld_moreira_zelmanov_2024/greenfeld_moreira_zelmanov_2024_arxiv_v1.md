@@ -129,13 +129,11 @@ from which we conclude that the average of the discrete derivative $G^{\prime}$ 
 
 ## 3. Construction
 
-Let $f\colon\mathbb{N}\rightarrow\mathbb{N}$ be as in the assumption of Theorem 1.1. Since $f(n)\geq n+1$ then $f(Cn)\geq Cn+1$ and so, up to equivalence, we may assume that $f(n)\geq 8n$ (notice that the submultiplicativity condition is also stable under equivalence). We may further assume that $f(0)=1$. Let $b=f(1)$, which we may assume to be $\geq 4$. Let $\Sigma=\{0,1,\ldots,\lfloor\frac{b}{2}\rfloor\}$ be our alphabet. Define two sequences of positive integers, $(n_k)_{k=1}^{\infty}$ and $(s_k)_{k=1}^{\infty}$. For each $k\geq 1$ we will define $X_k\subseteq\Sigma^{n_k}\setminus(0\Sigma^*\cup\Sigma^*0)$, namely, a set of length-$n_k$ words over the alphabet $\Sigma$ not
+Let $f\colon\mathbb{N}\rightarrow\mathbb{N}$ be as in the assumption of Theorem 1.1. Since $f(n)\geq n+1$ then $f(Cn)\geq Cn+1$ and so, up to equivalence, we may assume that $f(n)\geq 8n$ (notice that the submultiplicativity condition is also stable under equivalence). We may further assume that $f(0)=1$. Let $b=f(1)$, which we may assume to be $\geq 4$. Let $\Sigma=\{0,1,\ldots,\lfloor\frac{b}{2}\rfloor\}$ be our alphabet. Define two sequences of positive integers, $(n_k)_{k=1}^{\infty}$ and $(s_k)_{k=1}^{\infty}$. For each $k\geq 1$ we will define $X_k\subseteq\Sigma^{n_k}\setminus(0\Sigma^*\cup\Sigma^*0)$, namely, a set of length-$n_k$ words over the alphabet $\Sigma$ not starting or ending with 0, of cardinality $|X_k|=s_k$. We think of each $X_k$ as an ordered set. Furthermore, for every $k\geq 1$ we will have $2n_k<n_{k+1}\leq 8n_k$. Eventually, we will take $L$ to be the set of all finite factors of $\bigcup_{k=1}^{\infty}X_k$, namely, its hereditary closure. Then, it will be shown that $L$ coincides with the set of finite factors of a certain infinite recurrent word, whose shift orbit closure is the desired subshift $\mathcal{X}$. To start, we let $n_1=1$, $s_1=\lfloor\frac{b}{2}\rfloor$ and $X_1=\{1,2,\ldots,\lfloor\frac{b}{2}\rfloor\}$. We proceed by induction, assuming $n_1,\ldots,n_k,s_1,\ldots,s_k,X_1,\ldots,X_k$ have been defined.
 
 **Figure 1.** A flow diagram of the different cases and routines used in the proof of Theorem 1.1.
 
 [[figure: Flow diagram connecting Case I: One step, Case II, Case III, Preparation step, Sub-Case (1), and Sub-Case (2), with arrows and self-loops.]]
-
-starting or ending with 0, of cardinality $|X_k|=s_k$. We think of each $X_k$ as an ordered set. Furthermore, for every $k\geq 1$ we will have $2n_k<n_{k+1}\leq 8n_k$. Eventually, we will take $L$ to be the set of all finite factors of $\bigcup_{k=1}^{\infty}X_k$, namely, its hereditary closure. Then, it will be shown that $L$ coincides with the set of finite factors of a certain infinite recurrent word, whose shift orbit closure is the desired subshift $\mathcal{X}$. To start, we let $n_1=1$, $s_1=\lfloor\frac{b}{2}\rfloor$ and $X_1=\{1,2,\ldots,\lfloor\frac{b}{2}\rfloor\}$. We proceed by induction, assuming $n_1,\ldots,n_k,s_1,\ldots,s_k,X_1,\ldots,X_k$ have been defined.
 
 **Definition 3.1.** We say that $k$ is balanced if:
 
@@ -402,11 +400,9 @@ $$p_{\mathcal{X}}(2n_k)\geq n_ks_k\geq \frac{1}{6}f\left(\left\lfloor\frac{n_k}{
 
 where the last inequality follows since $k$ is balanced.
 
-Now consider an arbitrary length-$n_k$ factor $\alpha$ of $\mathcal{X}$, or equivalently, of $\omega$. By Lemma 4.2, we know that $\alpha$ takes the form $0^j\alpha'$ for some $0\leq j\leq n_k$ and $\alpha'$ a
+Now consider an arbitrary length-$n_k$ factor $\alpha$ of $\mathcal{X}$, or equivalently, of $\omega$. By Lemma 4.2, we know that $\alpha$ takes the form $0^j\alpha'$ for some $0\leq j\leq n_k$ and $\alpha'$ a length-$n_k-j$ prefix of a word from $X_k$, or $\alpha''0^j$ for some $0\leq j\leq n_k$ and $\alpha''$ a suffix of a word from $X_k$. Altogether, we have at most $(2n_k+1)s_k$ options for $\alpha$, so:
 
 [^2]: In fact, $m=l+1+\lceil\log_2 s_{l+1}\rceil$ suffices.
-
-length-$n_k-j$ prefix of a word from $X_k$, or $\alpha''0^j$ for some $0\leq j\leq n_k$ and $\alpha''$ a suffix of a word from $X_k$. Altogether, we have at most $(2n_k+1)s_k$ options for $\alpha$, so:
 
 $$
 p_{\mathcal X}(n_k)\leq(2n_k+1)s_k\leq 3n_ks_k\leq\frac{3}{2}f(n_k)

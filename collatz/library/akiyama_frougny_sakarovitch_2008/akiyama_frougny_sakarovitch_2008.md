@@ -64,11 +64,9 @@ By construction, the set $L_{\frac{p}{q}}$ is prefix-closed and any element can 
 
 **THEOREM 2:** *Every real in $[0,\omega_{\frac{p}{q}}]$ has exactly one $\frac{p}{q}$-expansion, but for an infinite countable subset of reals which have more than one such expansion.*
 
-If $p \geq 2q - 1$ then no real has more than two $\frac{p}{q}$-expansions. It is noteworthy as well that no $\frac{p}{q}$-expansion is eventually periodic and thus in particular — and in contrast with the expansion of reals in an integer base — no $\frac{p}{q}$-expansion ends with $0^\omega$ or, which is the same, is finite. This is a very remarkable feature
+If $p \geq 2q - 1$ then no real has more than two $\frac{p}{q}$-expansions. It is noteworthy as well that no $\frac{p}{q}$-expansion is eventually periodic and thus in particular — and in contrast with the expansion of reals in an integer base — no $\frac{p}{q}$-expansion ends with $0^\omega$ or, which is the same, is finite. This is a very remarkable feature of the $\frac{p}{q}$ number system for reals and we explain how the $\frac{p}{q}$-expansion of a real number can be computed (in fact, approximated).
 
 [^1]: An algebraic integer $> 1$ whose Galois conjugates are all less than 1 in modulus.
-
-of the $\frac{p}{q}$ number system for reals and we explain how the $\frac{p}{q}$-expansion of a real number can be computed (in fact, approximated).
 
 We shall give here two examples of the relations of the $\frac{p}{q}$-expansions of reals with other problems in combinatorics and number theory. The first one is the so-called “Josephus problem” in which a certain constant $K(p)$ is defined (cf. [17, 11, 24]) which is a special case of our constant $\omega_{\frac{p}{q}}$ (with $q=p-1$) and this definition yields a new method for computing $K(p)$.
 
@@ -128,11 +126,9 @@ The **length** of a word $w$ is equal to the length of the **sequence** $w$ and 
 
 Let us suppose that $A$ is ordered by a **total order** written $\leq$, which is rather natural as our alphabets are subsets of $\mathbb{N}$ or $\mathbb{Z}$. The set $A^*$ is totally ordered by the **radix order** $\preceq$ defined as follows[^3]: $v \prec w$ if $|v| < |w|$, or $|v| = |w|$ and there exist letters $a < b$ such that $v = uav'$ and $w = ubw'$. The set $A^*$ is also totally ordered by the **lexicographic order** $\sqsubseteq$ defined as follows: $v \sqsubseteq w$ if $v$ is a prefix of $w$, or there exist letters $a < b$ such that $v = uav'$ and $w = ubw'$. The radix order is a well order whereas the lexicographic order is not (if $A$ has more than one letter). Both orders coincide for pair of words of equal length.
 
-An **infinite word** over $A$ is an infinite sequence of elements of $A$. In this work, infinite words can be indexed by positive, or negative, integers, depending on the context; in both cases, we denote by $A^{\mathbb{N}}$ the set of infinite words on $A
+An **infinite word** over $A$ is an infinite sequence of elements of $A$. In this work, infinite words can be indexed by positive, or negative, integers, depending on the context; in both cases, we denote by $A^{\mathbb{N}}$ the set of infinite words on $A and whenever it is possible we denote infinite words by bold letters. The prefix of length $n$ of $\mathbf{a}$ is denoted $\mathbf{a}_{[n]}$, but its $n$-th letter is more lightly written $a_n$.
 
 [^3]: It is easier to describe the nonreflexive part of the order.
-
-and whenever it is possible we denote infinite words by bold letters. The prefix of length $n$ of $\mathbf{a}$ is denoted $\mathbf{a}_{[n]}$, but its $n$-th letter is more lightly written $a_n$.
 
 The **lexicographic order** is defined on $A^{\mathbb{N}}$ as follows: $\mathbf{a} \sqsubset \mathbf{b}$ if there exist letters $a < b$ such that $\mathbf{a} = u a a'$ and $\mathbf{b} = u b b'$. An infinite word is said to be **eventually periodic** if it is of the form $u v^\omega = u v v v v v \cdots$ where $u$ and $v$ belong to $A^*$.
 
@@ -350,11 +346,9 @@ The main feature of the “Pascaline”, the famous adding machine invented by y
 
 Think of the Pascal machine as a series — virtually extending infinitely to the left — of wheels with a dial in front of each wheel and every dial is marked with $p$ digits. The original Pascaline used 10 digits, from 0 to 9, since young Pascal was counting in base 10, but any $p$ will be as good. Let us take $p = 3$ as in our running example for the remaining of this description: the digits are 0, 1 and 2. There is an arm, attached to the wheel and moving in front of the corresponding dial.
 
-And let us consider the machine as Pascal designed it, but somewhat turned into a clock. In the beginning, every arm is vertical and points to 0. Imagine that at every second the rightmost wheel moves by one unit: the arm passes in front of 1, 2, 0 again, 1, 2, etc. When that arm comes to 0 again, the arm of the second wheel goes to 1, and so on. After $n$ seconds, one reads on the machine a
+And let us consider the machine as Pascal designed it, but somewhat turned into a clock. In the beginning, every arm is vertical and points to 0. Imagine that at every second the rightmost wheel moves by one unit: the arm passes in front of 1, 2, 0 again, 1, 2, etc. When that arm comes to 0 again, the arm of the second wheel goes to 1, and so on. After $n$ seconds, one reads on the machine a certain word written on the alphabet $A = \{0,1,2\}$ which is exactly the writing of $n$ in base $3$ — if we forget all the $0$’s on the left — and conversely every word $w$ of $A^*$ appears exactly once, at time $\pi(w)$, where $\pi(w)$ is the number whose writing in base $3$ is $w$.
 
 [^4]: If $n$ is large enough, this amounts to the first $k$ steps of the MD algorithm. Otherwise, $n_i = 0$ and $a_i = 0$ for $i$ greater than a certain $j$ and this is not, strictly speaking, the MD algorithm.
-
-certain word written on the alphabet $A = \{0,1,2\}$ which is exactly the writing of $n$ in base $3$ — if we forget all the $0$’s on the left — and conversely every word $w$ of $A^*$ appears exactly once, at time $\pi(w)$, where $\pi(w)$ is the number whose writing in base $3$ is $w$.
 
 Imagine now that the machine is so to speak “boosted” and that every quantum of rotation of the wheels is $2$ units instead of $1$: the rightmost wheel goes every second from $0$ to $2$, from $2$ to $1$, from $1$ to $0$, etc., and every time the arm of one wheel passes in front of $0$ of its dial — whether it stops there or not — it sends an impulse to the next wheel to the left that makes it moving by $2$ units.
 
@@ -699,13 +693,11 @@ Remark 32: Still in the case where \(p\geq2q-1\), then for every \(k\geq1\), the
 
 The definition of the sequence \(G_k\) and the computation of \(\gamma_{\frac{p}{q}}\) have been developed not only because they are important for the description of \(T_{\frac{p}{q}}\) but also as they relate to a classical problem in combinatorics.
 
-Inspired by the so-called “Josephus problem”, Odlyzko and Wilf consider, for a real \(\alpha>1\), the iterates of the function \(f(x)=\lceil\alpha x\rceil\): \(f_0=1\) and \(f_{n+1}=\lceil\alpha f_n\rceil\) for \(n\geq0\). They show (in [17]) that in the cases where \(\alpha\geq2\), or \(\alpha=2-\frac{1}{q}\) for
+Inspired by the so-called “Josephus problem”, Odlyzko and Wilf consider, for a real \(\alpha>1\), the iterates of the function \(f(x)=\lceil\alpha x\rceil\): \(f_0=1\) and \(f_{n+1}=\lceil\alpha f_n\rceil\) for \(n\geq0\). They show (in [17]) that in the cases where \(\alpha\geq2\), or \(\alpha=2-\frac{1}{q}\) for some integer $q \geq 2$, then there exists a constant $H(\alpha)$ such that $f_n = \lfloor H(\alpha)\alpha^n \rfloor$ for all $n \geq 0$.
 
 Figure 6. Another view on $T_{\frac{3}{2}}$ (with four more levels)
 
 [[figure: a tree diagram of $T_{\frac{3}{2}}$ with four more levels]]
-
-some integer $q \geq 2$, then there exists a constant $H(\alpha)$ such that $f_n = \lfloor H(\alpha)\alpha^n \rfloor$ for all $n \geq 0$.
 
 Thus, we obtain the same result as in [17] for any rational $\alpha = \frac{p}{q}$, with $p \geq 2q - 1$, and we find $H(\frac{p}{q}) = \frac{p}{q} \gamma_{\frac{p}{q}} = \omega_{\frac{p}{q}}$. Our method does not yield an “independent” way of computing this constant, as was called for in [17], but the $\frac{p}{q}$-expansion of $\omega_{\frac{p}{q}}$ gives at least an easy algorithm.
 

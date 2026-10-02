@@ -34,11 +34,9 @@ The question about the expanding properties of mod $q$ quotients was first studi
 
 Lubotzky was the first person who asked this question for a “thin” group in his famous 1-2-3 conjecture (see [47]).[^1] Shalom [57], [58] obtained the first results which establish the expander property for quotients of certain non-lattices. A few years later Gamburd [27] showed that quotients of $\Gamma < \mathrm{SL}_2(\mathbb{Z})$ are expanders if the Hausdorff dimension of the limit set of $\Gamma$ is larger than $5/6$. The first paper which achieved a result which depend merely on the Zariski-closure of $\Gamma$ was obtained by Bourgain and Gamburd [7]. Their assumptions were that the Zariski-closure of $\Gamma$ is $\mathbb{SL}_2$, and the modulus $q$ is prime. In the past four years, several articles appeared which extended that result, see [7]–[11], and [61]. However, there are still interesting questions to explore. For instance,
 
-**Question 2.** Does the family of Cayley graphs $\mathcal{G}(\pi_q(\Gamma),\pi_q(S))$ form expanders as $q$ runs through *any* positive integer with large prime factors if the connected
+**Question 2.** Does the family of Cayley graphs $\mathcal{G}(\pi_q(\Gamma),\pi_q(S))$ form expanders as $q$ runs through *any* positive integer with large prime factors if the connected component of the Zariski-closure of $\Gamma$ is perfect?
 
 [^1]: He asked this question for $S = \left\{\begin{bmatrix}1 & \pm 3\\0 & 1\end{bmatrix},\begin{bmatrix}1 & 0\\\pm 3 & 1\end{bmatrix}\right\}$.
-
-component of the Zariski-closure of $\Gamma$ is perfect?
 
 Bourgain and the second author [13] give an affirmative answer to this question when the Zariski-closure of $\Gamma$ is $\mathbb{SL}_{d}$.
 

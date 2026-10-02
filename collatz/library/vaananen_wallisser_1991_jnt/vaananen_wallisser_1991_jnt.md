@@ -37,12 +37,10 @@ where $q, 0 < |q| < 1$, is a rational number satisfying certain conditions. In
 the case $q^{-1} \in \mathbb{Z}$ these results were generalized by Skolem [7] to give the  
 linear independence of the values of the derivatives of $f$. He used a method  
 following closely certain transcendence proofs of $e$, see, e.g., Perron [6].  
-More recently the arithmetic properties of the values of $f$ have been studied
+More recently the arithmetic properties of the values of $f$ have been studied by several authors; in particular the recent work of Bezivin [2] contains as a special case the above results. Further, quantitative irrationality measures for certain sets of values of $f$ have been obtained by Bundschuh and Shiokawa [3] and Stihl [8]. In [11] we showed that Skolem’s method can be refined to obtain irrationality measures for sets containing values of the derivatives of $f$.
 
 \* This work was carried out while the first of the authors was a research fellow of the  
 Alexander von Humboldt Foundation.
-
-by several authors; in particular the recent work of Bezivin [2] contains as a special case the above results. Further, quantitative irrationality measures for certain sets of values of $f$ have been obtained by Bundschuh and Shiokawa [3] and Stihl [8]. In [11] we showed that Skolem’s method can be refined to obtain irrationality measures for sets containing values of the derivatives of $f$.
 
 The first studies on arithmetic properties of the $p$-adic function (1) in the case $q=p^m$, $m\in\mathbb{N}$, were made by Icen [4], who proved that this function cannot have algebraic values at too many algebraic points. The linear independence of certain values of this same $p$-adic function and its derivatives was obtained by Bezivin [2]. In [11] it was shown that Skolem’s method can be used to obtain quantitative estimates also in the $p$-adic case if $q$, $0<|q|_p<1$, satisfies certain conditions. However, it seems that, e.g., the case $q=p$ cannot be handled by this method. In the present paper our purpose is to obtain a linear independence measure for the values of the $p$-adic function (1) by using the Padé approximation polynomials of Stihl [8]. In this paper we give a $p$-adic analogue of the main result of Bundschuh and Shiokawa [3] and of certain results of Stihl [8].
 

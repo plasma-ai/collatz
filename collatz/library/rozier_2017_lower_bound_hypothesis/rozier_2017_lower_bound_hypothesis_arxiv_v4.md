@@ -619,11 +619,9 @@ $$
 
 One may verify (e.g., by developing the Stirling series to the next order) that the latter approximation is still valid when summing on $q$.
 
-We infer that $S(C)<\infty$ if and only if $C>3/2$, by considering the conditional convergence of the Riemann Zeta function on the real line. Thus,
+We infer that $S(C)<\infty$ if and only if $C>3/2$, by considering the conditional convergence of the Riemann Zeta function on the real line. Thus, almost surely, inequality (30) occurs at most finitely many times when $C > 3/2$, as a consequence of the Borel-Cantelli lemma.
 
 [^3]: This model is more simple than the random walk model [9]. We point out that, in our model, the random representation of $I_0(j,q)$ has exactly $\binom{j}{q}$ elements, whereas, in the random walk model, the number of sequences of length $j$, starting from $\log n$ with $n\leq 2^j$, and having $q$ terms considered as “odd” is a Gaussian random variable with mean $\binom{j}{q}$. Yet we expect that those models lead to similar predictions regarding LBH.
-
-almost surely, inequality (30) occurs at most finitely many times when $C > 3/2$, as a consequence of the Borel-Cantelli lemma.
 
 This simple model suggests that LBH is likely to be true for any $C > 3/2$ and all $j$ sufficiently large. Nevertheless, there is no randomness in the sets $I_0(j,q)$, and the previous estimation of the plausible values of $C$ may be flawed for various reasons[^4]:
 

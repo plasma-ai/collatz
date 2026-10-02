@@ -8,15 +8,13 @@ MICHEL LAURENT (Marseille)
 
 **1. Introduction and results.** We improve our previous results [4, 5] on linear forms in two logarithms of complex algebraic numbers by introducing a new ingredient in the theory. Since the underlying idea has a wider scope than its present application, let us start with some comments on the techniques employed in effective diophantine approximation for bounding from below the absolute value of some non-vanishing quantity, say $\Lambda$. When using the method of auxiliary functions, one needs to require that $|\Lambda|$, which has to be viewed as an error term, should be much smaller than the absolute value of all non-zero values of the auxiliary function which occur in the proof. More flexibility is permitted when we use the method of interpolation determinants. Larger values of $|\Lambda|$ may then be admissible. We introduce an additional positive parameter $\mu$ which takes into account the relative magnitude of $|\Lambda|$ compared with the various interpolation determinants occurring in the proof. Our previous work [4], as well as the subsequent papers [5, 6], correspond to the case $\mu = 1$. However, values $\mu < 1$ are possible. The goal of the paper is to employ this idea in the context of [4], which leads to a significant reduction of the numerical constants obtained. The same plan could as well be applied to closely related topics, such as linear forms in one logarithm [7, 8], or more generally the theory of linear forms in any number of logarithms [9], and could also be adapted to the $p$-adic theory [2, 1].
 
-We have kept the framework of the papers [4, 5, 6]. We first give a rather general statement involving all parameters of the construction (Theorem 1). Next, we specialize these parameters (Theorem 2) to obtain totally explicit results. The application of Theorem 2 finally produces lower bounds for $|\Lambda|$,
+We have kept the framework of the papers [4, 5, 6]. We first give a rather general statement involving all parameters of the construction (Theorem 1). Next, we specialize these parameters (Theorem 2) to obtain totally explicit results. The application of Theorem 2 finally produces lower bounds for $|\Lambda|$, which are formulated in the usual style of the theory of linear forms in logarithms. We have preserved the notations of the corresponding statements in [5, 6], referring mainly to [5] for the points which remain unchanged.
 
 ---
 
 2000 *Mathematics Subject Classification*: Primary 11J86.
 
 *Key words and phrases*: linear forms in two logarithms, interpolation determinants.
-
-which are formulated in the usual style of the theory of linear forms in logarithms. We have preserved the notations of the corresponding statements in [5, 6], referring mainly to [5] for the points which remain unchanged.
 
 For any algebraic number $\alpha$ of degree $d$ over $\mathbb{Q}$, we define as usual the *absolute logarithmic height* of $\alpha$ by the formula
 

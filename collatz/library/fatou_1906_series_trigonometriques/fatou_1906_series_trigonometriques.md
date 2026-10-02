@@ -113,11 +113,9 @@ le point $u_0$, l’autre relative à l’arc complémentaire $S$ de la circonf�
 la deuxième intégrale partielle tend vers zéro quand le point $M(r,\theta)$ tend  
 vers le point $(1,u_0)$, car le dénominateur: $1-2r\cos(\theta-u)+r^2$, qui  
 représente le carré de la distance d’un point de l’arc $S$ au point $M$ finit  
-par devenir supérieur à un nombre positif fixe et comme par hypothèse
+par devenir supérieur à un nombre positif fixe et comme par hypothèse $\int_s |f(u)|du$ a une valeur finie, il en résulte que notre intégrale tend vers zéro comme $1-r^2$, de telle sorte que les valeurs de $f(u)$ à l'extérieur de $(a,b)$ n'ont aucune influence sur les valeurs limites de la fonction harmonique.
 
 [^1]: V. p. ex.: PICARD, *Traité d’analyse*, tome I.
-
-$\int_s |f(u)|du$ a une valeur finie, il en résulte que notre intégrale tend vers zéro comme $1-r^2$, de telle sorte que les valeurs de $f(u)$ à l'extérieur de $(a,b)$ n'ont aucune influence sur les valeurs limites de la fonction harmonique.
 
 2. Supposons maintenant qu'au point $u=u_0$, la fonction $f(u)$ devienne infinie en restant positive, de telle sorte qu'elle soit continue pour $u=u_0$, à condition de lui attribuer en ce point la valeur $+\infty$. Il est facile de montrer dans ce cas que $F(r,\theta)$ tend vers $+\infty$ quand le point $M(r,\theta)$ vient à se confondre avec le point $M_0(1,u_0)$. En effet la fonction $f(u)$ sera positive dans un intervalle fini $CD$ entourant le point $M_0$.
 
@@ -1037,11 +1035,9 @@ reste bornée quels que soient $\varepsilon$ et $\theta$. La fonction $f$ ne peu
 
 En résumé, nous avons pu, grâce, surtout à l'extension si importante de la notion d'intégrale due à M. LEBESGUE, faire l'étude de l'intégrale de POISSON dans des cas bien plus étendus que ceux qui avaient été examinés jusqu'ici.
 
-Des différents résultats acquis dans ce chapitre, nous retiendrons particulièrement le suivant: *l'intégrale de Poisson, correspondant à une fonction périodique, bornée et sommable, représente une fonction harmonique qui, en tous les points de la circonférence, (sauf peut-être aux points d'un ensemble*
+Des différents résultats acquis dans ce chapitre, nous retiendrons particulièrement le suivant: *l'intégrale de Poisson, correspondant à une fonction périodique, bornée et sommable, représente une fonction harmonique qui, en tous les points de la circonférence, (sauf peut-être aux points d'un ensemble* *de mesure nulle* prend une valeur bien déterminée lorsqu’on tend vers l’un de ces points en suivant un chemin non tangent à la circonférence.
 
 [^1]: La série est alors uniformément convergente sur son cercle de convergence, comme il résulte de l'étude des séries de FOURIER.
-
-*de mesure nulle* prend une valeur bien déterminée lorsqu’on tend vers l’un de ces points en suivant un chemin non tangent à la circonférence.
 
 Le fait serait d’ailleurs évident si la fonction $f(u)$ était intégrable au sens de RIEMANN, car ses points de discontinuité formeraient alors un ensemble de mesure nulle; mais nous verrons combien il est nécessaire de se placer au point de vue tout à fait général que nous avons adopté.
 
@@ -1237,17 +1233,15 @@ $$
 $F$ sera nécessairement à coefficients entiers. Soit $P(\mathfrak{z})$ le coefficient de la  
 plus haute puissance de $y$ dans $F$; la fonction algébrique $u=y\cdot P(\mathfrak{z})$  
 n’aura pas de pôle à distance finie; donc en multipliant le polynôme à  
-coefficients entiers $P(\mathfrak{z})$ par la série à coefficients entiers $f(\mathfrak{z})$, on obtient
-
-[^1]: Comptes Rendus, février 1904.
-
-une série de TAYLOR $\varphi(\mathfrak{z})$, de rayon de convergence égal à un et qui doit  
+coefficients entiers $P(\mathfrak{z})$ par la série à coefficients entiers $f(\mathfrak{z})$, on obtient une série de TAYLOR $\varphi(\mathfrak{z})$, de rayon de convergence égal à un et qui doit  
 rester bornée à l'intérieur de son cercle de convergence; il faut pour cela  
 que les coefficients de $\varphi(\mathfrak{z})$ tendent vers zéro quand leur rang augmente  
 indéfiniment et comme ces coefficients sont des entiers, cela ne peut se  
 produire que s'ils sont constamment nuls à partir d'un certain rang, et $\varphi(\mathfrak{z})$  
 se réduisant à un polynôme, on voit que $f(\mathfrak{z})$ est égale à une fraction ra-  
 tionnelle.
+
+[^1]: Comptes Rendus, février 1904.
 
 Proposons nous maintenant de déterminer toutes les fractions ration-  
 nelles
@@ -1364,13 +1358,11 @@ On voit en particulier que $f(z)$ ne peut pas être algébroïde dans un cercle 
 
 Nous avons, dans ce qui précède, quelques exemples des liaisons qui existent entre la nature arithmétique des coefficients d’une série de TAYLOR et la nature analytique de la fonction qu’elle représente.
 
-Donnons maintenant quelques extensions de la proposition énoncée au début de ce chapitre. Soit $D$ un domaine limité par un contour simple $C$ et dont on puisse faire la représentation conforme sur le cercle (ce qui aura lieu par exemple si $C$ est formé d’arcs réguliers de courbes analytiques) et $f(z)$ une fonction analytique régulière et bornée dans $D$. En
-
-[^1]: Relativement aux séries entières à coefficients entiers, je rappelle que M. BOREL a obtenu un résultat très intéressant (v. p. exemple, ses leçons sur les fonctions méromorphes, Paris, Gauthier-Villars, 1903).
-
-tous les points de $C$, sauf aux points d’un ensemble de mesure nulle,  
+Donnons maintenant quelques extensions de la proposition énoncée au début de ce chapitre. Soit $D$ un domaine limité par un contour simple $C$ et dont on puisse faire la représentation conforme sur le cercle (ce qui aura lieu par exemple si $C$ est formé d’arcs réguliers de courbes analytiques) et $f(z)$ une fonction analytique régulière et bornée dans $D$. En tous les points de $C$, sauf aux points d’un ensemble de mesure nulle,  
 $f(z)$ prend une valeur déterminée suivant les chemins non tangents à $C$  
 et l’on pourra par suite appliquer la formule de CAUCHY :
+
+[^1]: Relativement aux séries entières à coefficients entiers, je rappelle que M. BOREL a obtenu un résultat très intéressant (v. p. exemple, ses leçons sur les fonctions méromorphes, Paris, Gauthier-Villars, 1903).
 
 $$f(z)=\frac{1}{2i\pi}\int_C\frac{f(u)}{u-z}\,du.$$
 
@@ -1400,15 +1392,13 @@ positif. Si l’on pose $z-a_n=\rho_n e^{i\omega_n}$, la partie imaginaire de $\
 $$+i\sum-\frac{A_n}{\rho_n}\sin\omega_n$$
 
 et comme on a $0<\omega_n<\pi$, le coefficient de $i$ est négatif; donc lorsqu’on  
-reste, par exemple, dans le demi-plan supérieur $\varphi(z)$ reste bornée *projective-*
-
-[^1]: E. BOREL, *Sur quelques points de la théorie des fonctions, première partie* (An-  
-nales de l’Ecole normale, 1895) et *Leçons sur la théorie des fonctions*.
-
-ment. On en conclut que tous les points du segment $0-1$, sauf ceux  
+reste, par exemple, dans le demi-plan supérieur $\varphi(z)$ reste bornée *projective-* ment. On en conclut que tous les points du segment $0-1$, sauf ceux  
 d’un ensemble de mesure nulle, sont des points où $\varphi(\mathfrak{z})$ prend, au sens  
 déjà souvent expliqué, une valeur déterminée, ce qui concorde avec les ré-  
 sultats de M. BOREL.
+
+[^1]: E. BOREL, *Sur quelques points de la théorie des fonctions, première partie* (An-  
+nales de l’Ecole normale, 1895) et *Leçons sur la théorie des fonctions*.
 
 Au contraire, la première des fonctions uniformes affectées de coupure  
 qui se soit présentée en analyse, la fonction modulaire, présente une in-  
@@ -1486,11 +1476,9 @@ montrerait par un raisonnement analogue à celui qu'emploie M. LEBESGUE,[^1]
 que l'intégrale qui précède devrait croître indéfiniment.
 
 Mais d'autre part, $P(r,\theta)$ étant constamment positive, la fonction
-analytique $\frac{1}{\varphi(\mathfrak{z})+1}=\frac{1}{P+iQ+1}$ est bornée dans $C$; on en déduit comme
+analytique $\frac{1}{\varphi(\mathfrak{z})+1}=\frac{1}{P+iQ+1}$ est bornée dans $C$; on en déduit comme on vient de le voir que, $\varphi(\mathfrak{z})$ a, en général,[^1] une valeur limite déterminée suivant les rayons et comme cette valeur est en général finie, on voit bien que $P(r,\theta)$, $Q(r,\theta)$ ont, sauf pour un ensemble de mesure nulle de valeurs de $\theta$ une valeur limite bien déterminée pour $r=1$.[^2]
 
 [^1]: *Leçons sur l'intégration et la recherche des fonctions primitives*, page 114.
-
-on vient de le voir que, $\varphi(\mathfrak{z})$ a, en général,[^1] une valeur limite déterminée suivant les rayons et comme cette valeur est en général finie, on voit bien que $P(r,\theta)$, $Q(r,\theta)$ ont, sauf pour un ensemble de mesure nulle de valeurs de $\theta$ une valeur limite bien déterminée pour $r=1$.[^2]
 
 Posons
 
@@ -1841,11 +1829,9 @@ $$
 \int_\alpha^\theta f(\theta)\,d\theta=a_0\theta+C+\sum \frac{1}{n}(a_n\sin n\theta-b_n\cos n\theta);
 $$
 
-par suite la série $\sum \frac{1}{n}(a_n\sin n\theta-b_n\cos n\theta)$ est toujours convergente, et
+par suite la série $\sum \frac{1}{n}(a_n\sin n\theta-b_n\cos n\theta)$ est toujours convergente, et c'est à une constante près, la série de FOURIER de la fonction continue, périodique, à variation bornée:
 
 [^1]: Voir aussi l'article déjà cité de M. A. HURWITZ.
-
-c'est à une constante près, la série de FOURIER de la fonction continue, périodique, à variation bornée:
 
 $$
 \varphi(\theta)=\int_a^\theta [f(\theta)-a_0]\,d\theta
@@ -2161,16 +2147,14 @@ $$\sum_{1}^{\infty}\frac{\mu(n)}{n^s}=\frac{1}{\zeta(s)}$$
 
 serait uniformément convergente pour les valeurs de $s$ dont la partie réelle serait supérieure à un nombre positif quelconque, on en déduirait que la fonction $\zeta(s)$ n’a pas de zéro imaginaire; or elle en a une infinité.
 
-Il est inutile de multiplier ces exemples: tant qu’il ne s’agit que de démontrer la divergence *en un point*, c’est à dire la divergence d’une série
-
-[^1]: *Essai sur les fonctions données par leur développement de Taylor* (Journal de mathématiques pures et appliquées, $4^{e}$ série, tome 8, p. 163).
-
-purement numérique, il n’y a aucune règle générale à donner. Ce qui est  
+Il est inutile de multiplier ces exemples: tant qu’il ne s’agit que de démontrer la divergence *en un point*, c’est à dire la divergence d’une série purement numérique, il n’y a aucune règle générale à donner. Ce qui est  
 plus intéressant c’est de donner des exemples de séries trigonométriques,  
 dont les coefficients tendent vers zéro et qui aient des points de divergence  
 dans tout intervalle: on aura, en même temps, une série de TAYLOR ad-  
 mettant son cercle de convergence comme coupure. Nous parlerons un peu  
 de cette question à la fin de ce mémoire.
+
+[^1]: *Essai sur les fonctions données par leur développement de Taylor* (Journal de mathématiques pures et appliquées, $4^{e}$ série, tome 8, p. 163).
 
 8. Pour terminer cette deuxième partie, nous allons montrer que *l’on  
 peut trouver des fonctions analytiques uniformes ayant pour singularité unique  
@@ -2197,13 +2181,11 @@ une coupure; il suffira d’appliquer à l’exemple précédent le principe de
 condensation des singularités; considérons une infinité dénombrable d’en-  
 sembles analogues à $E$: $E_1, E_2, \ldots, E_n, \ldots$, de telle sorte que l’ensemble  
 $E_1+E_2+\ldots+E_n+\ldots$ soit partout dense et construisons les fonc-  
-tions harmoniques positives $P_1,P_2,\ldots,P_n,\ldots$ correspondantes; choisissons
+tions harmoniques positives $P_1,P_2,\ldots,P_n,\ldots$ correspondantes; choisissons ensuite les constantes positives $c_0$, $c_1$, $c_2$, $\dots$ de telle sorte que la série $c_0P_0+c_1P_1+\dots+c_nP_n+\dots$ soit convergente pour le centre du cercle; elle représentera alors une fonction harmonique régulière dans $C$ et devenant infinie en tous les points de l'ensemble $(E_1+E_2+\dots+E_n+\dots)$. En raisonnant comme plus haut, on obtiendra une fonction uniforme définie dans $C$ et prenant la valeur zéro en tous les points de l'ensemble considéré.
 
 [^1]: On trouvera d’intéressantes remarques au sujet de cette question dans la thèse  
 de $M^r$ ZORETTI: *Sur les fonctions analytiques uniformes etc.,* (Journal de mathéma-  
 tiques, 1900).
-
-ensuite les constantes positives $c_0$, $c_1$, $c_2$, $\dots$ de telle sorte que la série $c_0P_0+c_1P_1+\dots+c_nP_n+\dots$ soit convergente pour le centre du cercle; elle représentera alors une fonction harmonique régulière dans $C$ et devenant infinie en tous les points de l'ensemble $(E_1+E_2+\dots+E_n+\dots)$. En raisonnant comme plus haut, on obtiendra une fonction uniforme définie dans $C$ et prenant la valeur zéro en tous les points de l'ensemble considéré.
 
 La forme de la coupure ne joue ici aucun rôle essentiel. Les intégrales définies étudiées par HERMITE et STIELTJES, par exemple la suivante:
 
