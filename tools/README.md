@@ -143,8 +143,8 @@ is not installed. It permits clean main and contribution branches.
 the directory where the Fractal harness keeps the per-node Git worktrees it
 checks out, hidden from the index by the harness-managed `info/exclude` rather
 than by `.gitignore`. Under `.fractal/` the guard mirrors Fractal's own
-publication law, read from the Fractal package at `d121b37`, so a tracked node
-seed publishes while runtime state cannot:
+publication law, read from the Fractal 1.3.0 package, so a tracked node seed
+publishes while runtime state cannot:
 
 - **Rejected anywhere under `.fractal/`**: every name Fractal's exclude template
   hides (`fractal/_assets/git/exclude`, kept in lockstep with the loop marker

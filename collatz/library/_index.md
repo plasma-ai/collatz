@@ -1236,7 +1236,8 @@ page-image conversions are regenerated from the canonical PDF. The card's
 provenance line says what the held file is (a publisher PDF, an author
 preprint, a scan, an archive), with the URL it was fetched from and the
 retrieval date where known; the file's size and SHA-256 are the Git LFS
-pointer's, not the card's, and result pages and consumers link the card rather
+pointer's, not the card's, a held file outside Git LFS (a non-PDF under 1 MB) is
+identified by its path, and result pages and consumers link the card rather
 than repeat it. When the held edition differs from the one a claim card or a
 research page cites, the card says so and result pages cite the held edition's
 pages. Each card records the access or license terms it observed (the usage

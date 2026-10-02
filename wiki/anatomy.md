@@ -459,8 +459,8 @@ shared text above; a sentence that differs from the shared text says that it
 governs here.
 
 The mathematical areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
-`models_computation`, and `spine_potential`. Before commit 44fe37a5 the same
-areas lived under `math/<area>/`, theory and research together; a retained
-report or leg cites paths as they stood at the revision it names, so its `math/`
-paths resolve at that revision (`git show <rev>:<path>`), not in the current
-tree.
+`models_computation`, and `spine_potential`. Before 2026-09-05 the same areas
+lived under `math/<area>/`, theory and research together; a record dated before
+then names `math/<area>/` paths, which resolve today under `theory/<area>/` or
+`research/<area>/`, and this sentence stands as the record of that move for
+every page that names such a path.

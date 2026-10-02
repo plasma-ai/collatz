@@ -555,29 +555,165 @@ governs here.
 **Gold pins.** The byte hashes this repository keeps, each with its reason on
 the page that holds it:
 
-- L369 symbolic certificates: `metadata_sha256` and `witnesses_sha256` bind a
-  certificate to the finite input it certifies.
-- L238: the census identity of a 7 MB object the repository does not hold.
-- L3 `lean_fidelity`: four groups of files kept byte-identical as the reviewed
-  and grading subject — the reviewer's sealed keeper leg with its subject packet
-  (a keeper leg is the reviewer's independent runnable check, retained under
-  `evidence/verify/`; here the ten files under `assets/examiner/keeper/`, six of
-  them the subject under `assets/examiner/keeper/subject/`), the reviewer's
-  sealed original report `assets/examiner/REPORT_ORIGINAL.md` and structured
-  report `assets/examiner/REPORT.json`, the grader's
-  `assets/grader/GRADING.json`, and the nine grading inputs under
-  `assets/grading_inputs/`. The two sealed reports and `GRADING.json` keep the
-  seat, session and harness names the reviewer and grader wrote: the grade
-  applies to the exact bytes of the two reports, and `GRADING.json` is kept as
-  the grader wrote it.
-- Library cards whose only identity of the edition read is a digest: the unheld
-  inspected editions on the `mazur_2026_positive_density_log_time` and
-  `vaananen_wallisser_1989_tschakaloff_independence` cards, and the unheld
-  upstream containers the held files were cut or converted from on the
-  `lothaire_2002_algebraic_combinatorics_words`,
-  `morse_hedlund_1938_symbolic_dynamics` and
-  `morse_hedlund_1940_sturmian_trajectories` cards.
-- `lean/Audit/Sha256.lean`: the algorithm's self-test vectors.
+- The finite inputs of the L369 symbolic certificates, which the
+  `metadata_sha256` and `witnesses_sha256` fields of each certificate's
+  `input_binding` bind to the exact input it certifies, as their
+  [page](../collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index.md)
+  states.
+
+Here the identity binding convention that names this gold set is `AGENTS.md`
+convention 9 (Paths and dates, not hashes).
+
+**Computed-result digests.** The expected digests of recomputed objects this
+repository keeps, each with the program that recomputes the object and what the
+digest covers:
+
+- L238 wedge census pin: the regenerated census artifact of record, a 7 MB
+  `route4_census.json` the repository does not hold.
+  `collatz/theory/g0_cycles/L238_wedge_census_pin/evidence/main.py` re-runs
+  `collatz/theory/g0_cycles/L238_wedge_census_pin/evidence/util/route4_exact.py`
+  in a staged output tree and requires the regenerated file's SHA-256 to equal
+  `CENSUS_SHA` before the independent census leg runs; the expected digest is
+  that constant.
+- L247 shallow chain kill: the r = 12 and r = 16 chain-start integers of the
+  deterministic constructor, each digested as big-endian bytes.
+  `collatz/theory/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/main.py`
+  rebuilds the chains in full mode and compares `DIGEST_R12` and `DIGEST_R16`
+  with the digests of the rebuilt starts;
+  `collatz/theory/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/verify/l247_fixtures.py`
+  repeats the check from its own chain builder. The same two constants stand in
+  the two frozen plain-text copies of the program kept under
+  `collatz/theory/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/assets/`,
+  whose `provenance.json` files state what they digest. The integers (28,836
+  bits at r = 16) are not committed.
+- L249 affine collapse: the six (q, c) joint (n_0 mod 3, word) census row sets
+  at N = 14, depth 5, each digested as the `repr` of its sorted (class, word,
+  count) rows.
+  `collatz/theory/wall/wallb/d4_d5/L249_affine_collapse/evidence/main.py`
+  computes the six digests, requires them to be one value, and writes the table
+  to ignored `output/`;
+  `collatz/theory/wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/leg_a_wordside.py`
+  rebuilds every census word-side and compares its digests with the `sha256`
+  column of the fixture
+  `collatz/theory/wall/wallb/d4_d5/L249_affine_collapse/evidence/assets/joint_census.md`,
+  which holds the expected value (one digest in six rows). The census row sets
+  are not committed.
+- L573 m = 92 sparse comb conductor sieve: the 337,650-row class table
+  `classes.tsv` (header plus rows, 337,651 lines) that the evidence regenerates
+  into ignored `output/` and never commits.
+  `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/main.py`
+  regenerates the table and makes its SHA-256 (`EXPECTED_CLASSES_SHA256`), row
+  count and header an exit gate;
+  `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py`
+  (`EXPECTED_TABLE_DIGEST`) and
+  `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/author_reproduction.py`
+  (`EXPECTED_DIGEST`) regenerate the same table and compare against the same
+  value.
+- L526 route `small_order_strata_sieve`, corner G_d sequence: the rows `d:G_d`
+  for d = 1..20000 joined by newlines, with G_d = gcd(Delta, 2^d - 1, 3^d - 1)
+  at the corner cell.
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/succinct_identity/succinct_gcd_identity.py`
+  computes the sequence and records its digest as `corner_G_sequence_sha256` in
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/succinct_identity/succinct_gcd_identity_output_20000.json`;
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/probe.py`
+  recomputes the sequence, asserts the digest (`PREFIX_DIGEST`) at d = 20000
+  before extending the scan to d = 100000, and records the expected and
+  reproduced values in
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/assets/gcd_mass_bounds.json`;
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip/probe.py`
+  copies the value from the scan output given on its command line into
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip/assets/bilinear_gcd_census.json`
+  as `scan_sha256`; and the filed verification report
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report.md`
+  cites it in its Subject 4 verdict table. The sequence is not committed.
+- L526 route `small_order_strata_sieve`, product of H_d: the 2,084,082-bit
+  product of all nontrivial H_d = gcd(2^d - 1, 3^d - 1) for d \<= 100000,
+  digested as big-endian bytes.
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/aggregate_audit.py`
+  computes the product, takes one gcd against the corner Delta, and records the
+  digest as `product_H_sha256_big_endian` in
+  `collatz/research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/assets/aggregate_mass_bounds.json`;
+  no program compares against the recorded value. The product is not committed.
+- L527 door `break_ledger_rate`: the positive differences 3^(qd) - 2^(q(k+1)-p)
+  at each strict step of the three staircase witnesses (delta = 1/2, 1/4, 1/10;
+  14, 7 and 4 steps), each digested as big-endian bytes.
+  `collatz/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/staircase_counterexample.py`
+  computes each difference and records its bit length, leading and trailing hex
+  bytes and SHA-256 as `positive_difference_certificate` in
+  `collatz/research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/evidence/staircase_counterexamples.json`
+  (25 digests) in place of the integer; no program compares against the recorded
+  values.
+- L527 lead `compactified_sag_gauge`: the integers m, m' and x0 of each of the
+  16 top candidates of the depth-512 search, each digested as its decimal
+  string.
+  `collatz/research/spine_potential/g1_tower_kill_l527/leads/compactified_sag_gauge/evidence/util/search_sag.py`
+  computes them and records `m_sha`, `m_prime_sha` and `x0_sha` (48 digests)
+  beside the bit lengths in
+  `collatz/research/spine_potential/g1_tower_kill_l527/leads/compactified_sag_gauge/evidence/assets/bounded512.json`,
+  which the evidence page keeps as finite mathematical data; no program compares
+  against the recorded values.
+- L527 lead `digit_forcing_alignment_bridge`: the computed word w\* through the
+  last reported block (its first 40,302 letters), as bytes.
+  `collatz/research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/bridge_driver.py`
+  builds w\*, measures the battery on it, and records the prefix digest as
+  `wstar_word_prefix_sha256` in
+  `collatz/research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/bridge_report.json`;
+  no program compares against the recorded value. The word is not committed.
+- L528 lead `ifs_finiteness_reformulation`: the uncompressed JSONL certificate
+  stream of the congruence-cylinder certificate over [4, 2^60] (324,156 leaves),
+  which
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/util/probe.py`
+  emits into git-excluded `output/`.
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/main.py`
+  holds the expected value (`FULL_SHA`) and passes it to
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/util/audit.py`,
+  which rebuilds every residue from the deposit ledger, digests the stream and
+  asserts equality.
+- L528 route `ess_sunit_window_kill`, conductor monotonicity: the 648 computed
+  spine transition rows (previous and next (A, K) with the deciding mode),
+  digested as compact JSON.
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/evidence/conductor_monotonicity/crosscheck.py`
+  rebuilds the spine from a different series for log 3 and compares the digest
+  with `EXPECTED_DIGEST`; the lemma page
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/conductor_monotonicity_lemma.md`
+  restates the value. The rows are written to ignored `output/`.
+- L528 route `parity_quota_extinction`: the cycle transition rows of the (2, 2,
+  2, 1) abstract cycle at each K = 8..16, one line per transition (t, i, b_mod,
+  phase, d_prev, d_next, b_lift, j, child_b_mod, fuel).
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/util/bulk_cycle_kill.py`
+  walks each cycle and records `cycle_certificate_sha256` per K row (9 digests)
+  with the first eight states in
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction/evidence/util/bulk_cycle_exhibit.json`;
+  no program compares against the recorded values.
+- L528 route `theta_bracket_halfrow_kill`, critical width: the unique
+  lambda-corridor word of each (theta, j0) row.
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/util/corridor_critical_width.py`
+  computes the word and records `unique_word_sha256` per row (4 digests) in
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/util/corridor_critical_width.json`;
+  no program compares against the recorded values.
+- L528 route `theta_bracket_halfrow_kill`, theta25 collisions: the computed
+  60,000-symbol word, and the pair-crossing certificate rows for each q in 8,
+  16, ..., 1024, one line per certified pair (q, i, k, floor_start, floor_end,
+  crossings).
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/util/theta25_collision_probe.py`
+  computes both and records `word.sha256` and the eight `pair_digests` in
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/util/theta25_certification_log.json`,
+  and the same eight values as `pair_certificate_sha256` per row in
+  `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/evidence/util/theta25_collision_table.json`;
+  no program compares against the recorded values.
+- L568 lead `mandatory_visit_supply_obstruction`: the complete joint (class,
+  sheet, dip endpoints, read endpoints) tables of the keyhole census at the
+  rungs (19, 12), (13, 8) and (12, 7), each digested as the canonical JSON of
+  its neutral-encoded rows.
+  `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/mandatory_visit_census.py`
+  recomputes each table and compares its digest with `pattern_digest` in
+  `EXPECTED_META` (3 digests); the run writes to an explicit output directory
+  and nothing is committed.
+- The three test messages the audit's SHA-256 routine recomputes at compile
+  time: `lean/Audit/Sha256.lean` checks its digest routine against the FIPS
+  180-4 vectors for the empty string, `abc` and the two-block message, so that
+  the fingerprints in `lean/Manifest.json` rest on a routine that is itself
+  checked; the vectors are code and are never swept.
 
 **Audit checklist.** The canonical failure modes include one more here, demotion
 on sight like the rest and taking its own verdict under report part (b):
