@@ -10,21 +10,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:15:00Z
-updated: 2026-10-02T18:22:21Z
+updated: 2026-10-02T20:49:07Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/leads
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/_index|..]]
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Closed (superseded by L416's copy): the up-window tail read in the volume
-register -- level-j window classes are Haar tubes of measure
-2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
-per-level window caps 2^(theta j), theta < 1, are exactly
-sub-duplication-rate statements for the inverse branching; the
-published engine of this shape is the Krasikov-Lagarias
-difference-inequality method. Tier-0 lead material, not probed;
-the sharpened copy under L416 is the one to consume.
+[[research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail/_index|ks_mass_duplication_tail/]]: Closed (superseded): by L416's copy; the up-window tail read in the volume
+register -- level-j window classes are Haar tubes of measure 2^(-j), the
+KS-mass sum is dwell-charge times tube-volume, and per-level window caps
+2^(theta j), theta < 1, are exactly sub-duplication-rate statements for the
+inverse branching; the published engine of this shape is the
+Krasikov-Lagarias difference-inequality method. Tier-0 lead material, not
+probed; the sharpened copy under L416 is the one to consume.
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict/]]: Lead (verdict-shaped): the Lemma-ST statement import fails as posed —
 no reachable statement exists in-repo, in git history, or in the

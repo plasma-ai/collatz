@@ -1,13 +1,13 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/esteady_coset_minimum
 desc: |
-  Closed (refuted) (recorded against re-derivation): transposing the windowed
-  coset-minimum geometry of the center gate to the E-steady anchors
-  dies at the one-coset collapse — the <2>-coset space mod 3^D is a
-  SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
-  for every k. Consistent with L557(c) (tier 0). Reopens only on a
-  genuinely different conductor family (a modulus at which <2> has
-  index > 1 and the anchor stream actually cuts cosets).
+  Closed (refuted): recorded against re-derivation; transposing the windowed
+  coset-minimum geometry of the center gate to the E-steady anchors dies at the
+  one-coset collapse — the <2>-coset space mod 3^D is a SINGLE coset with
+  minimum 1, because 2 is a primitive root mod 3^k for every k. Consistent with
+  L557(c) (tier 0). Reopens only on a genuinely different conductor family (a
+  modulus at which <2> has index > 1 and the anchor stream actually cuts
+  cosets).
 tags: []
 sources: []
 research_state: closed

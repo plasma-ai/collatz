@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T20:48:14Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads
@@ -125,14 +125,12 @@ demanded five properties fencing all recorded kills; the property
 list is not carried here and must be reconstructed from the lane's
 recorded kills before the pose can be relied on.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Closed lane (refuted), recorded so it is never re-walked: the demand rate law
-is unreachable from schedule-level data. A witness schedule
-satisfies every schedule-expressible constraint of the held price
-rows while realizing the tower horn; financing words are dense;
-every finite growing-spike staircase is genuinely realized and
-completes to a CONVERGENT orbit. The remaining content is the
-(d, m) coupling, input site isolated; carries the executable kill
-test.
+[[research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency/_index|schedule_level_insufficiency/]]: Closed (refuted): a lane recorded so it is never re-walked; the demand rate law
+is unreachable from schedule-level data. A witness schedule satisfies every
+schedule-expressible constraint of the held price rows while realizing the
+tower horn; financing words are dense; every finite growing-spike staircase is
+genuinely realized and completes to a CONVERGENT orbit. The remaining content
+is the (d, m) coupling, input site isolated; carries the executable kill test.
 
 [[research/g1_tower/shared_break_ledger_l428/leads/seam_refill_depth_production/_index|seam_refill_depth_production/]]: Open lead: refill events and depth-production events are one
 coincidence species read at two loci (2-power moduli),
@@ -159,13 +157,12 @@ demanded target. One proper-segment floor mod 3^n transports into
 a self-tuning rate constraint, paying the demand_rate_law door and
 the kernel-pointwise program at once.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law/_index|uniform_flat_run_law/]]: Closed (refuted), killed constructively: no uniform bound on consecutive
+[[research/g1_tower/shared_break_ledger_l428/leads/uniform_flat_run_law/_index|uniform_flat_run_law/]]: Closed (refuted): killed constructively; no uniform bound on consecutive
 flat record decrements holds -- an exact seed realizes three zero
-decrements at its first pd anchors, and a schedule construction
-completed by a power-of-two tail realizes arbitrarily long flat
-anchor runs on convergent orbits. The surviving quarry is a
-state-dependent decrement law reading (d, m), never the schedule
-alone.
+decrements at its first pd anchors, and a schedule construction completed
+by a power-of-two tail realizes arbitrarily long flat anchor runs on
+convergent orbits. The surviving quarry is a state-dependent decrement law
+reading (d, m), never the schedule alone.
 
 ***
 

@@ -1,14 +1,13 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/h2_flat_spike_split
 desc: |
-  Closed (refuted) (probe-design tautology): the flat/spike split of H2
-  events has no measurable arithmetic content beyond its definition
-  -- flat is P and spike is NOT-P, so the split's XOR is exhaustive
-  under EVERY threshold and the required non-tunability control
-  cannot fire; even the strengthened interior cap did not fail
-  (58,214 pairs, max ratio 3/6). Reopens on: independent arithmetic
-  characterizations of flat and spike whose equivalence to the
-  P/NOT-P split is a theorem.
+  Closed (refuted): probe-design tautology; the flat/spike split of H2
+  events has no measurable arithmetic content beyond its definition --
+  flat is P and spike is NOT-P, so the split's XOR is exhaustive under
+  EVERY threshold and the required non-tunability control cannot fire;
+  even the strengthened interior cap did not fail (58,214 pairs, max
+  ratio 3/6). Reopens on: independent arithmetic characterizations of
+  flat and spike whose equivalence to the P/NOT-P split is a theorem.
 tags: []
 sources: []
 research_state: closed

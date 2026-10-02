@@ -1,13 +1,12 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity
 desc: |
-  Closed (refuted) reformulation lead as recorded, under every convention its text
-  offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and
-  the path is constant; any S containing 2 erases the unipotent (+1)
-  coordinate from the left quotient; in the one reading with content
-  the orbit's own integrality vector certifies exponential escape —
-  total escape of mass, nothing to classify. Reopen only on the
-  six-part asymmetric-receiver condition. Tier 0.
+  Closed (refuted): reformulation lead as recorded, under every convention its text
+  offers: with 3 in S every Borel prefix matrix lies in GL2(Z[1/6]) and the path is
+  constant; any S containing 2 erases the unipotent (+1) coordinate from the left
+  quotient; in the one reading with content the orbit's own integrality vector
+  certifies exponential escape — total escape of mass, nothing to classify. Reopen
+  only on the six-part asymmetric-receiver condition. Tier 0.
 tags: []
 sources: []
 research_state: closed

@@ -1,14 +1,14 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion
 desc: |
-  Closed (refuted) (survey negative of record): the published spacing
-  shelf is EMPTY at the displacement demand. Every surveyed genre —
-  the three-distance family, its lacunary replacements, powers-mod-N,
-  the Ostrowski staircase — came back wall-shaped, paying in a
-  currency an existing fence has already annihilated (the
-  four_currency precedent again). Reopen: a published
-  specified-element gap theorem for any exponential-image multiset,
-  or a failure of the spectrum's doubling law at depth. Tier 0.
+  Closed (refuted): survey negative of record; the published spacing
+  shelf is EMPTY at the displacement demand. Every surveyed genre — the
+  three-distance family, its lacunary replacements, powers-mod-N, the
+  Ostrowski staircase — came back wall-shaped, paying in a currency an
+  existing fence has already annihilated (the four_currency precedent
+  again). Reopen: a published specified-element gap theorem for any
+  exponential-image multiset, or a failure of the spectrum's doubling
+  law at depth. Tier 0.
 tags: []
 sources: []
 research_state: closed

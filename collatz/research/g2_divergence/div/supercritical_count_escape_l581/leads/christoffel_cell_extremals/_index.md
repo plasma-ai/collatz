@@ -1,13 +1,13 @@
 ---
 name: research/g2_divergence/div/supercritical_count_escape_l581/leads/christoffel_cell_extremals
 desc: |
-  Closed (refuted) (crude formulation): Cell(V,W,N) was UNDEFINED as posed
-  -- three defensible finite models disagree on the extremum in 144
-  cells over all 33,554,430 words of length <= 24, and the primary
-  model has non-mechanical extrema in 112 cells including all six
-  (V,W) cells at N = 24 (unique, non-Christoffel). Neither payoff
-  collectable; the infinite-width question NOT decided. Reopening: a
-  canonical cell from L581's actual quantifiers plus a swap lemma.
+  Closed (refuted): crude formulation; Cell(V,W,N) was UNDEFINED as posed --
+  three defensible finite models disagree on the extremum in 144 cells over
+  all 33,554,430 words of length <= 24, and the primary model has
+  non-mechanical extrema in 112 cells including all six (V,W) cells at N =
+  24 (unique, non-Christoffel). Neither payoff collectable; the
+  infinite-width question NOT decided. Reopening: a canonical cell from
+  L581's actual quantifiers plus a swap lemma.
 tags: []
 sources: []
 research_state: closed

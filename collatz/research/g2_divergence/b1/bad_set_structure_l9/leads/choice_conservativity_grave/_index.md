@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave
 desc: |
-  Closed (refuted), no reopening condition for the literal form:
+  Closed (refuted): no reopening condition for the literal form;
   choice/forcing/diagonalization cannot construct a divergent
   integer -- forcing adds no naturals (Shoenfield absoluteness
   covers even the instrument layer), ZFC is conservative over ZF

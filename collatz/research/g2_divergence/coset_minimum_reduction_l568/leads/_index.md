@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-02T20:48:14Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -56,14 +56,14 @@ alone. Exactly the genre of the dlog-avoidance lead's missing
 pointwise clause and L561's asked-for positional statement.
 Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/_index|defect_word_supply_classification/]]: Closed (refuted) (dead at creation, obstruction on its face): the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification/_index|defect_word_supply_classification/]]: Closed (refuted): dead at creation, obstruction on its face; the
 bounded-defect word supply was to be the "supply classification
 predicting the unplanted minima" the dead planted route's reopening
-condition asks for. It is not: the coverage predicate is vacuous
-— the pooled depth-<=3 formal supply is <2>-surjective at all 27
-witness conductors of the A,K <= 12 grid and at every rung of
-L568's own nine-rung ladder. Filed so the next reader of the
-reopening clause does not rebuild it.
+condition asks for. It is not: the coverage predicate is vacuous —
+the pooled depth-<=3 formal supply is <2>-surjective at all 27
+witness conductors of the A,K <= 12 grid and at every rung of L568's
+own nine-rung ladder. Filed so the next reader of the reopening
+clause does not rebuild it.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fiber_count_estimate/_index|digit_fiber_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
 CONSTANT-FACTOR upper bound on a digit-restricted fiber count,
@@ -334,15 +334,14 @@ so pricing and dead ground transport; the conditioning is vacuous
 at the smooth-index rung (84,53), live only where d > 1. One
 mechanism pays both. Tier-0 lead material.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/_index|succinct_witness_form/]]: Closed (refuted, dead by shape): once an exact polynomial-time L568
-window/floor family is pinned, a violating offset is
-NP-verifiable without walking and its count is #P, while the
-bound is emptiness of that counterexample language.
-Primary brick: the shape barrier on the L566 compass lead -- the
-typing is shape-determined and transfers nothing. Secondary
-bricks: the live MISSING object pins no family/floor predicate,
-and the proposed maximal-run counting collapse is false at
-D = 5, 13, 7153.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/succinct_witness_form/_index|succinct_witness_form/]]: Closed (refuted): dead by shape; once an exact polynomial-time L568
+window/floor family is pinned, a violating offset is NP-verifiable
+without walking and its count is #P, while the bound is emptiness of
+that counterexample language. Primary brick: the shape barrier on the
+L566 compass lead -- the typing is shape-determined and transfers
+nothing. Secondary bricks: the live MISSING object pins no
+family/floor predicate, and the proposed maximal-run counting
+collapse is false at D = 5, 13, 7153.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/three_tau_floors/_index|three_tau_floors/]]: Open lead, two floors on the 3^tau minima: (a) a rate-free
 fixed-window divergence of the minima, a two-line mint whose

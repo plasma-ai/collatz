@@ -1,14 +1,14 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/defect_word_supply_classification
 desc: |
-  Closed (refuted) (dead at creation, obstruction on its face): the
+  Closed (refuted): dead at creation, obstruction on its face; the
   bounded-defect word supply was to be the "supply classification
   predicting the unplanted minima" the dead planted route's reopening
-  condition asks for. It is not: the coverage predicate is vacuous
-  — the pooled depth-<=3 formal supply is <2>-surjective at all 27
-  witness conductors of the A,K <= 12 grid and at every rung of
-  L568's own nine-rung ladder. Filed so the next reader of the
-  reopening clause does not rebuild it.
+  condition asks for. It is not: the coverage predicate is vacuous —
+  the pooled depth-<=3 formal supply is <2>-surjective at all 27
+  witness conductors of the A,K <= 12 grid and at every rung of L568's
+  own nine-rung ladder. Filed so the next reader of the reopening
+  clause does not rebuild it.
 tags: []
 sources: []
 research_state: closed

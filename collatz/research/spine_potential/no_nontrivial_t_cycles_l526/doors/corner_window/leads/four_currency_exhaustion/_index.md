@@ -1,14 +1,13 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion
 desc: |
-  Closed (refuted) (survey negative of record): the published shelf at the
-  corner's distinguished point is EMPTY. Every published technology
-  there runs on one of four currencies, each fenced: named places
-  with computable valuation (Delta's unknown factorization), bounded
-  multiplicative order (ord > 20000), fewness of terms (the forced
-  m >= 92), and Archimedean size. A declared survey judgment,
-  not a theorem; survivors: the global oriented comparison and the
-  small-order trichotomy repair. Tier 0.
+  Closed (refuted): survey negative of record; the published shelf at the
+  corner's distinguished point is EMPTY. Every published technology there
+  runs on one of four currencies, each fenced: named places with computable
+  valuation (Delta's unknown factorization), bounded multiplicative order
+  (ord > 20000), fewness of terms (the forced m >= 92), and Archimedean
+  size. A declared survey judgment, not a theorem; survivors: the global
+  oriented comparison and the small-order trichotomy repair. Tier 0.
 tags: []
 sources: []
 research_state: closed

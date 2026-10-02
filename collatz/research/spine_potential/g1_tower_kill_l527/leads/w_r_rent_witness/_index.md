@@ -1,12 +1,11 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness
 desc: |
-  Closed (refuted). The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
-  g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
-  THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
-  archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
-  killing the reading that positive H1 structural laws composed
-  against size-rent bookkeeping contradict. Rent constant exactly 8.
+  Closed (refuted): the witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
+  g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*, THEOREM E at every
+  audited zero, ones-density 0.769 > log_3 2, AND archimedean size-rent v(n) <= log2
+  H_w(n) + 8 simultaneously — killing the reading that positive H1 structural laws
+  composed against size-rent bookkeeping contradict. Rent constant exactly 8.
   Valuation-exact/bit-level compositions are explicitly NOT killed.
 tags: []
 sources: []

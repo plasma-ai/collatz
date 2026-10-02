@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-10-02T18:22:21Z
+updated: 2026-10-02T20:48:14Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -158,14 +158,14 @@ together — so a projectively-scaled Frobenius family threading one
 word's alignment set would falsify it and name G1's compulsory
 char-0 consumption. A proposed filter run, genuinely open both ways.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Closed (refuted), kept for its obstruction: no gap-financed H1 word sits
+[[research/spine_potential/g1_tower_kill_l527/leads/gap_financed_subkappa_exclusion/_index|gap_financed_subkappa_exclusion/]]: Closed (refuted): kept for its obstruction; no gap-financed H1 word sits
 below the kappa complexity slope -- unbounded zero-gaps beside H1's
 unbounded one-runs force p_w(K) >= 2K exactly (two-sided boundary
 factors), so the would-be sub-kappa witness class of long-gap
-constructions is empty and the unbounded-gap face of the multi-zero
-floor question resolves at floor 2, above the 19/10 single-zero
-floor. Reopens only for bounded-gap multi-zero shapes, which are a
-different idea. Tier 0.
+constructions is empty and the unbounded-gap face of the multi-zero floor
+question resolves at floor 2, above the 19/10 single-zero floor. Reopens
+only for bounded-gap multi-zero shapes, which are a different idea. Tier
+0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window/]]: The G2-prime steady-drift conserved-offset machinery (that lead's
 Lemmas S/T/T-prime, Theorem W) extends, as a proposed derivation, to
@@ -375,13 +375,12 @@ H1 and DIV*, lock vacuous, so lock-based exclusion is family-bound
 forcing. Least realizers sit at nearly full cylinder scale: the
 remaining gap. Nothing closes L527.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free/_index|record_drop_is_free/]]: Closed (refuted) walled route: "exclude sustained record DROP on a divergent H1
-orbit" is dead — the suffix-record score S = 3δ − 2p drops at
-linear rate c = 5 − 3·log2 3 on EVERY divergent orbit, by the
-Archimedean growth cap and the LOCK alone, no H1 input. DROP is
-universal, not one horn of a fork; any candidate that spends the
-record-drop account is spending an account the Archimedean cap
-already guarantees is unbounded.
+[[research/spine_potential/g1_tower_kill_l527/leads/record_drop_is_free/_index|record_drop_is_free/]]: Closed (refuted): walled route; "exclude sustained record DROP on a divergent H1
+orbit" is dead — the suffix-record score S = 3δ − 2p drops at linear rate c = 5 −
+3·log2 3 on EVERY divergent orbit, by the Archimedean growth cap and the LOCK
+alone, no H1 input. DROP is universal, not one horn of a fork; any candidate that
+spends the record-drop account is spending an account the Archimedean cap already
+guarantees is unbounded.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/reformulation_quarry_census/_index|reformulation_quarry_census/]]: A census, with verdicts, of foreign reformulation candidates for the
 tower kill: what each printed family offers, why it transports or
@@ -607,12 +606,11 @@ record with a free rate upgrade on H1^DIV* (N1(2)'s beta floor) and a
 channel relabeling: the LOCK is natively exact-delta; delta-hat is only
 its slope. Tier-0 composition; nothing closes L527.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: Closed (refuted). The witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
-g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*,
-THEOREM E at every audited zero, ones-density 0.769 > log_3 2, AND
-archimedean size-rent v(n) <= log2 H_w(n) + 8 simultaneously —
-killing the reading that positive H1 structural laws composed
-against size-rent bookkeeping contradict. Rent constant exactly 8.
+[[research/spine_potential/g1_tower_kill_l527/leads/w_r_rent_witness/_index|w_r_rent_witness/]]: Closed (refuted): the witness word w_R (runs d_1 = 8, d_{i+1} = ceil(6 d_i/5), gaps
+g_i = ceil(3 d_i/10)) satisfies H1 (tending, non-vacuous), DIV*, THEOREM E at every
+audited zero, ones-density 0.769 > log_3 2, AND archimedean size-rent v(n) <= log2
+H_w(n) + 8 simultaneously — killing the reading that positive H1 structural laws
+composed against size-rent bookkeeping contradict. Rent constant exactly 8.
 Valuation-exact/bit-level compositions are explicitly NOT killed.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/wedge_interior_height_kill/_index|wedge_interior_height_kill/]]: The block-height CRITERION's H-convergence form, read through

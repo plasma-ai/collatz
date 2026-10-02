@@ -1,14 +1,13 @@
 ---
 name: research/g2_divergence/ks_mass_closing_composite_l565/leads/ks_mass_duplication_tail
 desc: |
-  Closed (superseded by L416's copy): the up-window tail read in the volume
-  register -- level-j window classes are Haar tubes of measure
-  2^(-j), the KS-mass sum is dwell-charge times tube-volume, and
-  per-level window caps 2^(theta j), theta < 1, are exactly
-  sub-duplication-rate statements for the inverse branching; the
-  published engine of this shape is the Krasikov-Lagarias
-  difference-inequality method. Tier-0 lead material, not probed;
-  the sharpened copy under L416 is the one to consume.
+  Closed (superseded): by L416's copy; the up-window tail read in the volume
+  register -- level-j window classes are Haar tubes of measure 2^(-j), the
+  KS-mass sum is dwell-charge times tube-volume, and per-level window caps
+  2^(theta j), theta < 1, are exactly sub-duplication-rate statements for the
+  inverse branching; the published engine of this shape is the
+  Krasikov-Lagarias difference-inequality method. Tier-0 lead material, not
+  probed; the sharpened copy under L416 is the one to consume.
 tags: []
 sources: []
 research_state: closed

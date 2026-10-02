@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T20:48:14Z
 ---
 
 # research/g2_divergence/b1/bad_set_structure_l9/leads
@@ -28,7 +28,7 @@ majorant-Chernoff bounds on heavy-weight leaves count exactly
 the small-value descendants the door's within-window re-aim
 piece asks to bound. The S3 excursion wall is untouched.
 
-[[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave/]]: Closed (refuted), no reopening condition for the literal form:
+[[research/g2_divergence/b1/bad_set_structure_l9/leads/choice_conservativity_grave/_index|choice_conservativity_grave/]]: Closed (refuted): no reopening condition for the literal form;
 choice/forcing/diagonalization cannot construct a divergent
 integer -- forcing adds no naturals (Shoenfield absoluteness
 covers even the instrument layer), ZFC is conservative over ZF

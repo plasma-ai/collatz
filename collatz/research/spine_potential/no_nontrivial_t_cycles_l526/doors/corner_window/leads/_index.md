@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T20:48:14Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads
@@ -22,14 +22,13 @@ meet-in-the-middle, still exponential at rate A/2; F4 walls the
 quotient-blind kernel-phase compression class (Delta-periodic
 queries cannot answer integer successors). Tier 0, author-recorded.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion/]]: Closed (refuted) (survey negative of record): the published shelf at the
-corner's distinguished point is EMPTY. Every published technology
-there runs on one of four currencies, each fenced: named places
-with computable valuation (Delta's unknown factorization), bounded
-multiplicative order (ord > 20000), fewness of terms (the forced
-m >= 92), and Archimedean size. A declared survey judgment,
-not a theorem; survivors: the global oriented comparison and the
-small-order trichotomy repair. Tier 0.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/four_currency_exhaustion/_index|four_currency_exhaustion/]]: Closed (refuted): survey negative of record; the published shelf at the
+corner's distinguished point is EMPTY. Every published technology there
+runs on one of four currencies, each fenced: named places with computable
+valuation (Delta's unknown factorization), bounded multiplicative order
+(ord > 20000), fewness of terms (the forced m >= 92), and Archimedean
+size. A declared survey judgment, not a theorem; survivors: the global
+oriented comparison and the small-order trichotomy repair. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full_modulus_exponential_congruence/]]: Open lead: the corner closure demand restated as an m-term
 two-parameter exponential congruence in (Z/Delta)^*, with the cell
@@ -58,14 +57,14 @@ emptiness (the 5n+1 rigs are inhabited). An escape must consume
 character additivity at the literal Delta; the survivor spends the
 margin binom(A,K) < 2^(A-74) < Delta.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion/]]: Closed (refuted) (survey negative of record): the published spacing
-shelf is EMPTY at the displacement demand. Every surveyed genre —
-the three-distance family, its lacunary replacements, powers-mod-N,
-the Ostrowski staircase — came back wall-shaped, paying in a
-currency an existing fence has already annihilated (the
-four_currency precedent again). Reopen: a published
-specified-element gap theorem for any exponential-image multiset,
-or a failure of the spectrum's doubling law at depth. Tier 0.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/spacing_shelf_exhaustion/_index|spacing_shelf_exhaustion/]]: Closed (refuted): survey negative of record; the published spacing
+shelf is EMPTY at the displacement demand. Every surveyed genre — the
+three-distance family, its lacunary replacements, powers-mod-N, the
+Ostrowski staircase — came back wall-shaped, paying in a currency an
+existing fence has already annihilated (the four_currency precedent
+again). Reopen: a published specified-element gap theorem for any
+exponential-image multiset, or a failure of the spectrum's doubling
+law at depth. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/theta_phase_certificate/_index|theta_phase_certificate/]]: Closed (refuted): the discrete-Gaussian theta phase
 certificate at the (7,5) exemplar — the genre has no reductive

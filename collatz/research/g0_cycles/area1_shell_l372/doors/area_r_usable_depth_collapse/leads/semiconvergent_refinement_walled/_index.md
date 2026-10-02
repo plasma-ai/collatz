@@ -2,14 +2,14 @@
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/semiconvergent_refinement_walled
 title: "Walled: consecutive semiconvergent refinement shrinks no demand"
 desc: |
-  Closed (refuted). The consecutive-refinement variant — insert
+  Closed (refuted): the consecutive-refinement variant — insert
   intermediate-fraction depths inside a {1,2}-run — adds no W1-active
   depth (both refined budgets negative symbolically), and the
   sign-uniform outer extension to semiconvergent cells is FALSE: the
   Delta-negative (11,7) cell carries the realized 3n-1 seven-cycle of
-  17. Walling brick: prose judgment plus the twin witness. Reopening:
-  a Delta>0-scoped or exception-classifying semiconvergent program,
-  never a DE(b) demand shrink.
+  17. Walling brick: prose judgment plus the twin witness. Reopening: a
+  Delta>0-scoped or exception-classifying semiconvergent program, never
+  a DE(b) demand shrink.
 tags: []
 sources: []
 research_state: closed

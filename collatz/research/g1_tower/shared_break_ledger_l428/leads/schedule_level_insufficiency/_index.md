@@ -1,14 +1,12 @@
 ---
 name: research/g1_tower/shared_break_ledger_l428/leads/schedule_level_insufficiency
 desc: |
-  Closed lane (refuted), recorded so it is never re-walked: the demand rate law
-  is unreachable from schedule-level data. A witness schedule
-  satisfies every schedule-expressible constraint of the held price
-  rows while realizing the tower horn; financing words are dense;
-  every finite growing-spike staircase is genuinely realized and
-  completes to a CONVERGENT orbit. The remaining content is the
-  (d, m) coupling, input site isolated; carries the executable kill
-  test.
+  Closed (refuted): a lane recorded so it is never re-walked; the demand rate law
+  is unreachable from schedule-level data. A witness schedule satisfies every
+  schedule-expressible constraint of the held price rows while realizing the
+  tower horn; financing words are dense; every finite growing-spike staircase is
+  genuinely realized and completes to a CONVERGENT orbit. The remaining content
+  is the (d, m) coupling, input site isolated; carries the executable kill test.
 tags: []
 sources: []
 research_state: closed
