@@ -28,8 +28,6 @@ import pathlib
 import re
 from typing import Any, Optional
 
-import packaging.licenses
-
 import tools.core.files
 from tools.constants import (
     LEAD_FORBIDDEN_KEYS,
@@ -445,6 +443,8 @@ def _valid_term(term: Any) -> bool:
     Commons license named without a version, one of ``LICENSE_REFS`` and no
     other ``LicenseRef-`` term; ``reserved``; or ``unstated``.
     """
+    import packaging.licenses
+
     if not isinstance(term, str):
         return False
     if term in (_RESERVED, _UNSTATED) or term in LICENSE_REFS:
