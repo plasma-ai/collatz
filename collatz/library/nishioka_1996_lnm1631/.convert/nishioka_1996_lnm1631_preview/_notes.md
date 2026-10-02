@@ -1,7 +1,5 @@
 ## 2026-09-23T12:56:04Z repair by the repair pass: full read of both pages (book pp. 150-151), spacing, one split display, defined-term italics, one restored printed word
 
-canonical after: sha256 9d433037b139262c5fcd1539c7bf9d3e7132c9863bd9a250ad28ee44ba2cfde3
-
 - Scope: the whole 2-page preview (LNM 1631 pp. 150-151, chapter 5 opening through the start of the proof of Theorem 5.1.1, (iii) => (iv)). Both pages were read from 150 dpi renderings; the PDF text layer is a poor scan OCR (e.g. "OS; a < q"," for "0 <= a < q^e") and was used only as a cross-check. The seed (marker2-ocr, byte-identical to the canonical before this pass) had every sentence, every display and the theorem statement right; the marker sibling loses most inline math on page 1 and misreads "n >= 0" as "n > 0" in the display after "one has", so the seed stayed the base.
 - Merged the split display at the page break (p. 150 bottom / p. 151 top): the seed emitted the two aligned lines for tau_{a_{e-1}} o ... o tau_{a_0} s(n) as one aligned block and the third line "= s(q^e n + a)" as a separate stray "$$= s(q^e n + a)$$"; the page shows one three-line aligned display, now written as one aligned block.
 - Restored the italics the book puts on the two defined terms, "q-kernel" in the first Definition and "q-regular" in the second (p. 150); the seed had them upright.
@@ -13,8 +11,6 @@ canonical after: sha256 9d433037b139262c5fcd1539c7bf9d3e7132c9863bd9a250ad28ee44
 - Open: nothing unreviewed; every line of both pages was compared against the page image. The preview ends mid-proof (after "(iii) => (iv): If" and its display), so the canonical ends there too; the rest of the proof is not in this PDF.
 
 ## 2026-09-29T06:05Z passage check after the repair: seven items checked against both pages, four survived, three re-applied (title heading, second-Definition italics, "integter"), no other defects
-
-canonical after: sha256 0a0dc1702546560de932c0d16936783044702501a7647fa25bbf6d20312ab5a6
 
 - Scope: every item of the 2026-09-23 entry was located in the repaired canonical and in the pre-repair canonical and compared with the page image (both pages re-read at 400 dpi, zoomed crops for the three doubtful spots; the text layer used only as a cross-check). The repaired text stands wherever it matches the page; a hand reading was re-applied only where the repaired text misreads the page.
 - Merged display at the page break (p. 150 bottom / p. 151 top): survived. The repair writes the three lines tau_{a_{e-1}} o ... o tau_{a_0} s(n) = ... = s(q^e n + a) as one aligned block with no trailing punctuation, as on the page.

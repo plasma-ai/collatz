@@ -1,7 +1,5 @@
 ## 2026-09-23T12:58:51Z repair by the repair pass: full rewrite of the marker seed into faithful Markdown (all 8 pages)
 
-canonical after: sha256 a3c4a02e67543fc1792f3577704b6d8859d923ef016fbb9a12f2c8af66b84706
-
 - Removed the manuscript cover line "The Journal of Supercomputing manuscript No. (will be inserted by the editor)" (page 1), which the seed carried as an H3 heading; kept "Received: date / Accepted: date" as it is body text of the manuscript.
 - Moved the author affiliation block (page 1 footer: Centre of Excellence IT4Innovations ... E-mail) from the middle of the Introduction to directly under the author line.
 - Normalised heading levels: H1 title; H2 for sections 1-6, Acknowledgement and References (the seed mixed H2 and H4).
@@ -20,8 +18,6 @@ canonical after: sha256 a3c4a02e67543fc1792f3577704b6d8859d923ef016fbb9a12f2c8af
 - Open: nothing unreviewed. All 8 pages were read; pages 3, 4, 5, 7 and 8 were also checked against 150 dpi page images for the equations, algorithm superscripts, Table 1 and reference diacritics. The placement of Table 1 and of the affiliation block is a layout choice recorded here, not a text change.
 
 ## 2026-09-29T06:09Z passage check after the repair: three page-turn splits, Table 1 and the roman "3x+1" of three references re-applied; three line-end hyphens rejoined
-
-canonical after: sha256 a9449fd2ac0ee3d036095271356bc1a2e52340b78c065fdfa331e741053a7c0d
 
 - Cover line (page 1): survived. The repair also drops "The Journal of
   Supercomputing manuscript No. (will be inserted by the editor)" and keeps

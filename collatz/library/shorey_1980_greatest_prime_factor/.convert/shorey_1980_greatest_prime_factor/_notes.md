@@ -1,5 +1,4 @@
 ## 2026-09-23T12:58:04Z repair by the repair pass: full rewrite of the marker2-ocr seed against the scan (3 scan pages = journal pp. 21-25)
-canonical after: sha256 ec3898889c61c0dfd44e1bbbf7048ade5988cd4372d1ed2ffdacd593dbf164cd
 - Scan pages are landscape double-page spreads with no text layer; every half-page was rendered to PNG and read. The only sibling rendering is marker2-ocr.md, identical to the seed; marker was skipped (scan).
 - Removed the tail of the preceding paper (Knight and Webb, journal p. 20: references [6]-[7], "WASHINGTON STATE UNIVERSITY", received lines "(884)") that the seed opened with, and the journal masthead "ACTA ARITHMETICA XXXVI (1980)". Title promoted to a level-1 heading; References kept as level 2. Section numerals "1." and "2." set in bold as in the paper so they do not render as a list; THEOREM, COROLLARY, "Proof of the theorem" and "Remarks" labels set in bold.
 - Restored two dropped lines: "Set r = r_1 + r_2 - 1. We can choose r independent units eta_1, ..., eta_r such" (p. 22 last line, before "that (2)") and "It follows from (11) and (12) that max(|beta_1'|, |beta_2'|) > exp(3/2 m^{2cc_17}). Hence" (p. 24 last line, before "by (7)").
@@ -12,7 +11,6 @@ canonical after: sha256 ec3898889c61c0dfd44e1bbbf7048ade5988cd4372d1ed2ffdacd593
 - Open: nothing left unread; the one uncertain glyph is the exponent in "N <= n^n" (p. 22), read at 1200 dpi from a ~3 px/pt scan where n and q differ only by a descender.
 
 ## 2026-09-23T13:07:29Z repair by the repair pass: fix round 1, corollary hypothesis e^e, upright prime ideals, bold Q on p. 22
-canonical after: sha256 a2b62c969612a151208398b52d002a7188172b561aff5c57dfa154de5b28b1b1
 - All five printed pages (journal pp. 21-25 on the three landscape scan pages) were re-read against the previous canonical at 300 dpi; the four verifier items were checked at 600-1600 dpi. No sibling rendering other than marker2-ocr.md exists; the scan has no text layer.
 - Corollary (p. 22, line 2 of the statement): "m > e^c" corrected to "m > e^e". At 1200 dpi the superscript is a closed loop with a crossbar, the same shape as the italic base e; the italic c glyphs in "constants c, c_1" (p. 21, Theorem) are open crescents. The error came from the OCR seed and was carried through the first repair unrecorded; log log m > 1 also needs e^e.
 - Prime ideals (pp. 23-24): the nine \mathfrak{p} occurrences (p_1, ..., p_t; [pi_k] = p_k^h; "Let p be any prime ideal"; the four p-adic absolute-value subscripts in the two displays after it) set as \mathrm{p}, the upright roman p the page prints; the italic rational prime p in "a rational prime p <= B" and "p-adic" is unchanged.
@@ -21,8 +19,6 @@ canonical after: sha256 a2b62c969612a151208398b52d002a7188172b561aff5c57dfa154de
 - Open: the exponent in "N <= n^n" (p. 22) is still read as n; at 1600 dpi the superscript shows no descender, so n^q cannot be confirmed from the scan. Both bounds hold mathematically. No page was left unread.
 
 ## 2026-09-29T06:08Z passage check after the repair: house bars, prime-ideal subscripts, bold Q and Z, page-turn duplicate, "(903)" restored
-
-canonical after: sha256 4f62eb9774d95c8026e31433e26eb2f1eba6e4bc74e2c8085da7c2a4ed4ee670
 
 - Front matter and labels (pp. 20-21): survived. The preceding paper's tail and
   the journal masthead are absent; the title is the level-1 heading, References

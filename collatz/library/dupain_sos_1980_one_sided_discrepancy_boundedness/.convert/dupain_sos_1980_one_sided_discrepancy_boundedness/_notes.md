@@ -1,7 +1,5 @@
 ## 2026-09-29T06:23Z dropped-block check after the repair: page 364 restored (Dupain's results 1-3, the range paragraph, Theorems A and B with (1)-(6), the Corollaries lead-in, footnote (1)); two false alarms at the tail
 
-canonical after: sha256 7b4846b6384080b23fd02deb6a05fbf984d80a509da778650cafdfa8128bf8ae
-
 - p. 364, Dupain's result 1: the sentence "Suppose the partial quotients (a_n) of the irrational α satisfy:", the display a_{2n-1} = 2 for n ∈ N and Σ 1/a_{2n} < ∞, and "Then Δ_N([0, 1/2); α) is bounded from below." Restored from the pre-repair text, corrected against the page: the item number is "1." (the pre-repair text read "I."), the irrational is α (read as a), and the interval is the half-open [0, 1/2) (read as [0, 1/2]). In this and every block below the pre-repair padding spaces around inline math were dropped, as the repair does elsewhere in the file; nothing else was reflowed.
 - p. 364, result 2 (α with unbounded partial quotients, some β ∉ R(α) with Δ_N([0, β)) one-sidedly bounded). Restored; corrected α (read as a).
 - p. 364, result 3 (α = (√5 - 1)/2, no β ∉ R(α) with Δ_N([0, β)) bounded from above). Restored; corrected α (read as a).

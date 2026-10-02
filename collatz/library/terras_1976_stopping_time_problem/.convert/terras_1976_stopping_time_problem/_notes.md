@@ -1,7 +1,5 @@
 ## 2026-09-23T13:01:06Z repair by the repair pass: whole paper, printed pp. 241-252, rewritten from the scan
 
-canonical after: sha256 02ee1b1673cfae806300e768cd767554db96fe92c963b8c18d26b0c6ab6c27d8
-
 - Evidence: the marker2-ocr seed (the only rendering; marker was skipped as a scan) and all seven landscape PDF sheets, each rendered to PNG at 220 dpi as left and right halves, with 300-400 dpi crops for (13), (14), (17), (23), the set A definition on p. 243, the n(a, k) line on p. 246, and Tables A, B, C. No text layer exists.
 - Removed the halves of sheets 1 and 7 that belong to neighbouring articles: the tail of Conway and Jones (printed p. 240, its references and address block) and the head of Cohn, The diophantine equations ... (printed p. 253). Also dropped the journal header "ACTA ARITHMETICA XXX (1976)", the p. 245 signature footer "3 - Acta Arithmetica XXX.3", and the typesetting number "(631)". Kept "Received on 24. 10. 1974".
 - Author line: "RINO TERKAS" corrected to "RIHO TERRAS" (p. 241).
@@ -19,8 +17,6 @@ canonical after: sha256 02ee1b1673cfae806300e768cd767554db96fe92c963b8c18d26b0c6
 - Open: nothing unread; all twelve printed pages were compared line by line. Table B is rendered as a Markdown table with an empty header row because the print has no header; Table C's m(k) column was read from the scan and not recomputed.
 
 ## 2026-09-29T06:10Z passage check after the repair: printed p. 242 restored, Tn and T^k n as printed, parentheses on p. 244, "monotonly"
-
-canonical after: sha256 85f2e38167a4f1187826fd70bcf288ba5edc493f266baf9c1ecb261b628c2367
 
 - Neighbouring articles, journal header, signature footer and "(631)" (pp. 241,
   245, 252): survived. The canonical opens at the title and closes at "Received
