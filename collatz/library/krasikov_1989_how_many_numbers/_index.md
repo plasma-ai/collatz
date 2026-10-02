@@ -10,6 +10,7 @@ desc: |
   Wirsching (1996) card and L563's published re-base route.
 tags: []
 sources: []
+license: CC-BY-3.0
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -33,14 +34,20 @@ https://onlinelibrary.wiley.com/doi/10.1155/S0161171289000979, Wiley Online
 Library on [21/09/2026]. See the Terms and Conditions
 (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online
 Library for rules of use; OA articles are governed by the applicable
-Creative Commons License"; page 791 carries no stamp. The file names no
-specific Creative Commons license, and this card claims no redistribution
-right the notice does not establish. It has 6 PDF pages carrying the
-printed pages 791–796, with a text layer; the first page records "Received
-March 25, 1988 and in revised form December 12, 1988". Held as
+Creative Commons License"; page 791 carries no stamp. It has 6 PDF pages
+carrying the printed pages 791–796, with a text layer; the first page
+records "Received March 25, 1988 and in revised form December 12, 1988".
+Held as
 [krasikov_1989_how_many_numbers.pdf](krasikov_1989_how_many_numbers.pdf):
 266,308 bytes, SHA-256
-`57d42bfa3ab1cbd6072f0f609d8b4e292d5e34f3e76fbe19bcd5e70743f12fdf`.
+`57d42bfa3ab1cbd6072f0f609d8b4e292d5e34f3e76fbe19bcd5e70743f12fdf`. The
+stamp names no specific Creative Commons license, and at the card's first
+filing no redistribution grant had been verified; the publisher's Crossref
+record for the version of record, read on 2026-10-02, names the Creative
+Commons Attribution 3.0 license
+(http://creativecommons.org/licenses/by/3.0/;
+https://api.crossref.org/works/10.1155/S0161171289000979), and that record
+decides the term.
 
 ## Digest and reading status
 

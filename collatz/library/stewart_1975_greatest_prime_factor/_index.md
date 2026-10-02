@@ -4,6 +4,7 @@ desc: |
   Stewart: large prime factors of cyclotomic values at prime and twice-prime indices.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -23,7 +24,7 @@ cyclotomic indices for fixed coprime positive bases.
 
 C. L. Stewart, *The greatest prime factor of aⁿ − bⁿ*, Acta Arithmetica 26(4) (1975), 427–433.
 
-[Public bibliographic record](https://doi.org/10.4064/aa-26-4-427-433). Journal scan in facing-page spreads; journal year verified on the printed title page. Held as [stewart_1975_greatest_prime_factor.pdf](stewart_1975_greatest_prime_factor.pdf): 266,683 bytes, SHA-256 `5414804cc4594aa0dec7426c90a1f04cd432fe663b4239ee685c36ad7ef86814`. The inspected PDF is retained unchanged. Page references use printed journal pagination.
+[Public bibliographic record](https://doi.org/10.4064/aa-26-4-427-433). Journal scan in facing-page spreads; journal year verified on the printed title page. Held as [stewart_1975_greatest_prime_factor.pdf](stewart_1975_greatest_prime_factor.pdf): 266,683 bytes, SHA-256 `5414804cc4594aa0dec7426c90a1f04cd432fe663b4239ee685c36ad7ef86814`. IMPAN's article page offers the PDF "Free download under CC-BY license", no version named (https://doi.org/10.4064/aa-26-4-427-433, read 2026-10-02). The inspected PDF is retained unchanged. Page references use printed journal pagination.
 
 ## Digest and reading status
 

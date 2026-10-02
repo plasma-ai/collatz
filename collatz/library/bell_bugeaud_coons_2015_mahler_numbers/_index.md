@@ -4,6 +4,7 @@ desc: |
   Archimedean approximation bounds for reciprocal-integer Mahler values.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -25,7 +26,9 @@ identical pagination of the journal text. No explicit redistribution license
 was established. Held as
 [bell_bugeaud_coons_2015_mahler_numbers.pdf](bell_bugeaud_coons_2015_mahler_numbers.pdf):
 534,982 bytes, SHA-256
-`36eae2509aa231a93d90457c13a21ac20f047ba07f641b61b28e8e6cac8f46e5`.
+`36eae2509aa231a93d90457c13a21ac20f047ba07f641b61b28e8e6cac8f46e5`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1307.4123),
+every other right reserved.
 
 Read status: **claims checked** for the introductory definition of a Mahler
 number and Theorem 1.1 on manuscript pp. 1–2; proofs not verified. In this

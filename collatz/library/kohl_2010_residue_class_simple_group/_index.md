@@ -11,6 +11,7 @@ desc: |
   Read in the author's own file; the journal file was not inspected.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T18:06:13Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -51,7 +52,8 @@ as
 Mathematics Subject Classification footnote (primary 20E32). The version
 of record (12 printed pages) was not inspected, so page numbers below are
 the author copy's and the printed pagination is not verified. It prints no
-usage notice.
+usage notice, and the author's page states no terms
+(https://stefan-kohl.github.io/, read 2026-10-02); the term is unstated.
 
 Kohl's companion paper on lattices in Z^d (J. Group Theory 16 (2013),
 81–86), his

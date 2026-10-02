@@ -10,6 +10,7 @@ desc: |
   from a simplified W. Theorem 2 and its Corollary are not consumed.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-09T20:24:11Z
 updated: 2026-09-09T20:24:11Z
 ---
@@ -52,7 +53,10 @@ fasciculi 2") and page 107; PDF page k ≥ 2 carries pages 2k + 104 and
 2k + 105, so Theorem 1 (pages 109–110) sits on PDF pages 2 and 3.
 Everything below was read on the page images. The contents page prints
 "© Copyright by Państwowe Wydawnictwo Naukowe, Warszawa 1989"; nothing
-is inferred from it.
+is inferred from it. IMPAN's article page offers the PDF "Free download
+under CC-BY license", no version named
+(https://doi.org/10.4064/aa-53-2-107-186, read 2026-10-02); the page grant
+decides over the printed copyright line.
 
 The print and the Bonn report. The print's bibliography lists as [37]
 "— Linear forms in the p-adic logarithms, Max-Planck-Institut für

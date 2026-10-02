@@ -11,6 +11,9 @@ desc: |
   L328's source ledger. Both versions held; statements checked.
 tags: []
 sources: []
+license:
+  zudilin_2004_arxiv_rhin_arxiv_v1.pdf: reserved
+  zudilin_2004_arxiv_rhin_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:43:25Z
 updated: 2026-09-09T20:43:25Z
 ---
@@ -56,7 +59,11 @@ both are held; the arXiv record carries no journal reference.
   Held as
   [zudilin_2004_arxiv_rhin_arxiv_v2.pdf](zudilin_2004_arxiv_rhin_arxiv_v2.pdf):
   167,684 bytes, SHA-256
-  `48f58b01e77eebd9b6cc6f2b0b86e9d5c9b7d588861020316fb6975bd1b8ba0d`.
+  `48f58b01e77eebd9b6cc6f2b0b86e9d5c9b7d588861020316fb6975bd1b8ba0d`. The
+  arXiv abstract pages of both versions read "assumed 1991-2003 license"
+  (https://arxiv.org/abs/math/0404523v1 and
+  https://arxiv.org/abs/math/0404523v2, read 2026-10-02): arXiv's assumed
+  license, every other right reserved.
 
 Both files are arXiv's dvips/Ghostscript renderings of the author's TeX
 with a reliable text layer; the consumed display and theorem were read on

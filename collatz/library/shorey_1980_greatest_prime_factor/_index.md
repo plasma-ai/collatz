@@ -11,6 +11,7 @@ desc: |
   claims checked, proof not read.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -34,12 +35,11 @@ Tata Institute of Fundamental Research, Bombay, and the last page records
 the scan in the Polish digital mathematics library,
 `https://matwbn.icm.edu.pl/ksiazki/aa/aa36/aa3613.pdf`, fetched 2026-09-21;
 the publisher's article page for the DOI offers the article as an open-access
-download under a CC-BY license. It has 3 landscape PDF pages with two printed
-pages each: PDF
-page 1 carries page 20 (the end of the preceding article) and page 21, PDF
-page 2 carries pages 22–23, and PDF page 3 carries pages 24–25, so the
-article is complete. The scan has no text layer, so everything must be read
-on the page images. Held as
+download under a CC-BY license, no version named (read 2026-10-02). It has 3
+landscape PDF pages with two printed pages each: PDF page 1 carries page 20
+(the end of the preceding article) and page 21, PDF page 2 carries pages 22–23,
+and PDF page 3 carries pages 24–25, so the article is complete. The scan has no
+text layer, so everything must be read on the page images. Held as
 [shorey_1980_greatest_prime_factor.pdf](shorey_1980_greatest_prime_factor.pdf):
 231,254 bytes, SHA-256
 `241f281ae0d746c6601ac8bdee87e555a7ad499dc1521b37303a9e58e047770c`.

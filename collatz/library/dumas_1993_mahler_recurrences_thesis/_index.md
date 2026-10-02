@@ -8,6 +8,7 @@ desc: |
   restate as their Theorem 3. Unread.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-17T04:49:53Z
 updated: 2026-09-17T04:55:48Z
 ---
@@ -29,8 +30,8 @@ held file is the author-posted third edition of 2017
 (`https://specfun.inria.fr/dumas/Publications/Dumas93.pdf`, listed on the
 [author's publications page](https://specfun.inria.fr/dumas/Publications/index.html)):
 234 PDF pages, pdfTeX dated 22 June 2017, title page printing "Troisième
-édition 2017". No redistribution license is printed in the file or inferred.
-Held as
+édition 2017". No redistribution license is printed in the file or inferred;
+the term is unstated. Held as
 [dumas_1993_mahler_recurrences_thesis.pdf](dumas_1993_mahler_recurrences_thesis.pdf):
 3,214,024 bytes, SHA-256
 `aecf1a01b98b48d8e2c4663994a5faa73c55002c264eb08e9f7f2615129c5188`.

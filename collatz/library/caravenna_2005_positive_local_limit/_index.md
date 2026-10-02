@@ -7,6 +7,7 @@ desc: |
   uniform endpoint estimate proved in the survival toolkit.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-15T08:47:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -29,7 +30,10 @@ to stay positive*, [arXiv:math/0406182v2](https://arxiv.org/abs/math/0406182v2),
 [primary PDF](https://arxiv.org/pdf/math/0406182v2). Held as
 [caravenna_2005_positive_local_limit.pdf](caravenna_2005_positive_local_limit.pdf):
 285,803 bytes, SHA-256
-`9ce23a5eb1b9328a2d96309acd1c4c34e3d3806e93950450d9593a112d7e7b6d`.
+`9ce23a5eb1b9328a2d96309acd1c4c34e3d3806e93950450d9593a112d7e7b6d`. The
+arXiv abstract page reads "assumed 1991-2003 license"
+(https://arxiv.org/abs/math/0406182v2, read 2026-10-02): arXiv's assumed
+license, every other right reserved.
 
 **Read status: claims checked, selected scope.** Printed pages 1--2 were
 inspected as page images: hypothesis (1.1), the strict conditioning event,

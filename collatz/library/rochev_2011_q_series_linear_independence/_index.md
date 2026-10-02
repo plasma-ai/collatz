@@ -9,6 +9,9 @@ desc: |
   this paper, is a distinct paper carded apart.
 tags: []
 sources: []
+license:
+  rochev_2011_q_series_linear_independence_english.pdf: reserved
+  rochev_2011_q_series_linear_independence_russian.pdf: reserved
 created: 2026-09-09T15:29:19Z
 updated: 2026-09-09T19:29:37Z
 ---

@@ -5,6 +5,7 @@ desc: |
   (fractional iterates) of real and complex functions.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -27,6 +28,7 @@ were not recorded. Held as
 [jarczyk_2014_iterative_roots.pdf](jarczyk_2014_iterative_roots.pdf):
 491,261 bytes, SHA-256
 `81b7d2baedc0d7531d41c5af61417fa25bbce06a5b093a25e9c54f1620198faf`.
+Page 1 prints "© EDP Sciences, SMAI 2014"; no license is stated.
 
 ## Digest and reading status
 

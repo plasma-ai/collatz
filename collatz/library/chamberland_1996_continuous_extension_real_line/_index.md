@@ -6,6 +6,7 @@ desc: |
   family's central object.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T08:19:15Z
 ---
@@ -33,15 +34,17 @@ independently checked by the scoped review below. The copy's URL and retrieval
 date were not recorded. Held as
 [chamberland_1996_continuous_extension_real_line.pdf](chamberland_1996_continuous_extension_real_line.pdf):
 162,368 bytes, SHA-256
-`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.
-Its first page identifies Marc Chamberland and the title below. The definition
-is an unnumbered display in Section 1 on printed page 2, PDF page 2
-(zero-based index 1). The abstract and initial map convention are on printed
-page 1, PDF page 1 (index 0). These held-copy page numbers are distinct from
-the journal pagination in the bibliographic citation; their correspondence
-has not been established. The author-hosted provenance and journal citation
-below are inherited catalog information, not publication details confirmed by
-the two inspected page images.
+`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`. The author
+preprint prints no notice, and the journal edition is not the held file, so no
+publisher page applies; the term is unstated. Its first page identifies Marc
+Chamberland and the title below. The definition is an unnumbered display in
+Section 1 on printed page 2, PDF page 2 (zero-based index 1). The abstract and
+initial map convention are on printed page 1, PDF page 1 (index 0). These
+held-copy page numbers are distinct from the journal pagination in the
+bibliographic citation; their correspondence has not been established. The
+author-hosted provenance and journal citation below are inherited catalog
+information, not publication details confirmed by the two inspected page
+images.
 
 ## Digest and reading status
 

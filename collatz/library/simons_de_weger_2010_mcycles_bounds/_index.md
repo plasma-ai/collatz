@@ -6,6 +6,7 @@ desc: |
   with the height-over-(u1, u2) convention.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -25,7 +26,9 @@ updated: 2026-09-05T00:54:50Z
 The copy's URL and retrieval date were not recorded. Held as
 [simons_de_weger_2010_mcycles_bounds.pdf](simons_de_weger_2010_mcycles_bounds.pdf):
 266,827 bytes, SHA-256
-`974d861520e524c550e719fde5ebf5cb73234ed9fc4f5002befeee88256e99dd`.
+`974d861520e524c550e719fde5ebf5cb73234ed9fc4f5002befeee88256e99dd`. The file
+is the authors' version 1.44 of 2010, which prints no copyright or license
+statement, and no publisher page applies to it; the term is unstated.
 
 ## Digest and reading status
 

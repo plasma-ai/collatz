@@ -11,6 +11,9 @@ desc: |
   PTRF print is not held.
 tags: []
 sources: []
+license:
+  champagnat_villemonais_2016_arxiv_v1.pdf: reserved
+  champagnat_villemonais_2016_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
 updated: 2026-09-09T20:49:41Z
 ---
@@ -59,8 +62,10 @@ compared at the consumed statements only. Held as
 `eefa90422eb9215b652dac619f27a7fa8f7217d72cd439eac2e4dcaf48dd7366`. Held
 as [champagnat_villemonais_2016_arxiv_v1.pdf](champagnat_villemonais_2016_arxiv_v1.pdf):
 501,101 bytes, SHA-256
-`220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e`. Page
-numbers below are v2's. The arXiv copies carry no printed usage notice.
+`220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e`. The
+arXiv record names arXiv's non-exclusive distribution license for both
+versions (arXiv:1404.1349), every other right reserved. Page numbers below
+are v2's. The arXiv copies carry no printed usage notice.
 
 ## Digest and reading status
 

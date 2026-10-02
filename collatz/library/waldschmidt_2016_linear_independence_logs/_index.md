@@ -6,6 +6,7 @@ desc: |
   log 3| >= B^(-13.3) for B >= 2.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -25,7 +26,9 @@ updated: 2026-09-05T00:54:50Z
 The copy's URL and retrieval date were not recorded. Held as
 [waldschmidt_2016_linear_independence_logs.pdf](waldschmidt_2016_linear_independence_logs.pdf):
 810,543 bytes, SHA-256
-`c34ac8102e56a5e4cee3a482db59c62dbdd1d3a5b0d67d87c20a72636b46f1d6`.
+`c34ac8102e56a5e4cee3a482db59c62dbdd1d3a5b0d67d87c20a72636b46f1d6`. The file
+is a set of lecture notes dated 29 August 2016 that prints no copyright or
+license statement; the term is unstated.
 
 ## Digest and reading status
 

@@ -4,6 +4,7 @@ desc: |
   Eigenvalue and finite Hankel-rank tests after an exact Mahler equation is known.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -26,7 +27,9 @@ and identity with the published text have not been checked. No explicit
 redistribution license was established. Held as
 [bell_coons_2017_transcendence_tests.pdf](bell_coons_2017_transcendence_tests.pdf):
 165,145 bytes, SHA-256
-`80829e1a53d2f3cb8d58ecd0bc186f51032c631b2f0f5bdd69840d679341d78f`.
+`80829e1a53d2f3cb8d58ecd0bc186f51032c631b2f0f5bdd69840d679341d78f`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1511.07530),
+every other right reserved.
 
 Read status: **unread** at theorem-consumption depth. The abstract, setup, and
 Figures 1–2 on manuscript pp. 1–2 were inspected for orientation. No test is

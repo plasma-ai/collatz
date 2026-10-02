@@ -10,6 +10,7 @@ desc: |
   primitive root" and Lagarias's "modulo p" differ from the print.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T14:08:18Z
 updated: 2026-09-22T21:30:44Z
 ---
@@ -49,7 +50,11 @@ note's title, byline and definitions; page 772 carries the Theorem, its
 proof, the Remark and the two references. Held as
 [korec_znam_1987_note_3x1.pdf](korec_znam_1987_note_3x1.pdf): 277,149
 bytes, SHA-256
-`70abade3dddfd99522687ccee646fa800e88a0a7d90619d2a2f39de9bbfcf73e`.
+`70abade3dddfd99522687ccee646fa800e88a0a7d90619d2a2f39de9bbfcf73e`. The
+article pages print no notice (the cover sheet's terms are JSTOR's platform
+terms), the Crossref record carries no license field, and the publisher's
+page could not be read on 2026-10-02 (DOI 10.1080/00029890.1987.12000716);
+the term is unstated.
 
 ## Digest and reading status
 

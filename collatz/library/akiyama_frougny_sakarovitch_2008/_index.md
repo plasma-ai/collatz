@@ -11,6 +11,7 @@ desc: |
   Z-number passage digested. Author copy of the Israel J. Math. print.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:37:38Z
 updated: 2026-09-09T20:37:38Z
 ---
@@ -64,11 +65,15 @@ Frougny's publication list at IRIF
 (`https://www.irif.fr/~cf/publications/IJM.pdf`). Held as
 [akiyama_frougny_sakarovitch_2008.pdf](akiyama_frougny_sakarovitch_2008.pdf):
 332,237 bytes, SHA-256
-`be565d942d178a512d46fdd499db427737b951082bb218a97ad1970e963329a7`. It has
-39 pages carrying the journal's running heads and printed page numbers
-53–91 (PDF page n is printed page n + 52), dvips/Ghostscript output with a
-reliable text layer. The publisher's file was not inspected. The copy
-carries no printed usage notice on the pages read.
+`be565d942d178a512d46fdd499db427737b951082bb218a97ad1970e963329a7`. The
+publisher's article page shows "© Hebrew University Magnes Press 2008" and
+names no license
+(https://link.springer.com/article/10.1007/s11856-008-1056-4, read
+2026-10-02). It has 39 pages carrying the journal's running heads and
+printed page numbers 53–91 (PDF page n is printed page n + 52),
+dvips/Ghostscript output with a reliable text layer. The publisher's file
+was not inspected. The copy carries no printed usage notice on the pages
+read.
 
 ## Digest and reading status
 

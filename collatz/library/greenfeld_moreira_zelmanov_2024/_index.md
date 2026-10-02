@@ -12,6 +12,9 @@ desc: |
   Read in both arXiv versions; the journal version is not held.
 tags: []
 sources: []
+license:
+  greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf: reserved
+  greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf: reserved
 created: 2026-09-09T20:49:41Z
 updated: 2026-09-09T20:49:41Z
 ---
@@ -59,7 +62,9 @@ as
 [greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf):
 260,535 bytes, SHA-256
 `4b285e9e5b15345d8d6047ad29b8435cdb65235bcc1ddbcf8c59922e48c4108e`. The arXiv
-copies carry no printed usage notice.
+record names arXiv's non-exclusive distribution license for both versions
+(arXiv:2408.03403), every other right reserved. The arXiv copies carry no
+printed usage notice.
 
 ## Digest and reading status
 

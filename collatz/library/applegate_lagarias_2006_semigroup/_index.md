@@ -5,6 +5,7 @@ desc: |
   Exact rational semigroup characterization; a proved weakening of the orbit problem.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -25,8 +26,10 @@ Theory **117**(1) (2006), 146–159,
 The inspected [primary full text](https://arxiv.org/pdf/math/0411140v2) is
 [arXiv:math/0411140v2](https://arxiv.org/abs/math/0411140v2), deposited May 4,
 2005 and internally dated April 20. Pages and labels here refer to that
-prepublication version. A general redistribution grant was not verified
-under its legacy arXiv license. Held as
+prepublication version. A general redistribution grant was not verified under
+its legacy arXiv license: the abstract page reads "assumed 1991-2003 license"
+(https://arxiv.org/abs/math/0411140v2, read 2026-10-02), every other right
+reserved. Held as
 [applegate_lagarias_2006_semigroup.pdf](applegate_lagarias_2006_semigroup.pdf):
 183,248 bytes, SHA-256
 `284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3`.

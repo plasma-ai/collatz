@@ -6,6 +6,7 @@ desc: |
   analytic-continuation no-go.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-14T20:41:40Z
 ---
@@ -29,7 +30,9 @@ bridge to a forward value-set indicator.
 Held as
 [bell_lagarias_2014_genfun_natural_boundaries.pdf](bell_lagarias_2014_genfun_natural_boundaries.pdf):
 179,593 bytes, SHA-256
-`f65785666dc864a73594377a52bd52ecc4bc107450e4e2496b9386e2411a815a`.
+`f65785666dc864a73594377a52bd52ecc4bc107450e4e2496b9386e2411a815a`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1408.6884), every
+other right reserved.
 
 The held edition is [arXiv:1408.6884v1](https://arxiv.org/abs/1408.6884v1).
 The first file page identifies Jason P. Bell and Jeffrey C. Lagarias and bears

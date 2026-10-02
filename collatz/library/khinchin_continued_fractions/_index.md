@@ -12,6 +12,7 @@ desc: |
   verified.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:42:29Z
 updated: 2026-09-09T20:42:29Z
 ---

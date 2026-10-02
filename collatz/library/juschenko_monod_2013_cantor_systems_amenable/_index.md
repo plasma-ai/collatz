@@ -11,6 +11,7 @@ desc: |
   by no claim.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T17:51:03Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -39,11 +40,12 @@ copy is the third and last arXiv version (`https://arxiv.org/pdf/1204.2132v3`,
 stamped "arXiv:1204.2132v3 [math.GR] 29 Apr 2012"). Held as
 [juschenko_monod_2013_cantor_systems_amenable.pdf](juschenko_monod_2013_cantor_systems_amenable.pdf):
 171,803 bytes, SHA-256
-`031fb3d1fa32a9dc07f55a88ee3f472dafa2547298ccfa30e7b6924519ae572e`. It has
-10 pages with a reliable text layer; the statements below were nevertheless
-read on the page images, and page numbers are the arXiv copy's. The Annals
-version of record (13 journal pages) was not inspected. The pages read carry no
-printed usage notice.
+`031fb3d1fa32a9dc07f55a88ee3f472dafa2547298ccfa30e7b6924519ae572e`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1204.2132),
+every other right reserved. It has 10 pages with a reliable text layer; the
+statements below were nevertheless read on the page images, and page numbers
+are the arXiv copy's. The Annals version of record (13 journal pages) was not
+inspected. The pages read carry no printed usage notice.
 
 ## Digest and reading status
 

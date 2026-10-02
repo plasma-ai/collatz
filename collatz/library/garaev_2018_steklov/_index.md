@@ -11,6 +11,7 @@ desc: |
   p^{1/3 - 1/390 + o(1)}. Statements checked; proofs not read.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:44:20Z
 updated: 2026-09-09T20:44:20Z
 ---

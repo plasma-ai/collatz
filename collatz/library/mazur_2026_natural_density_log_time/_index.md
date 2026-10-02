@@ -11,6 +11,9 @@ desc: |
   package is published externally and is not audited here.
 tags: []
 sources: []
+license:
+  mazur_2026_natural_density_log_time.pdf: unstated
+  proofatlas_checked_source_ca3dd0d63920.tar.gz: Apache-2.0
 created: 2026-09-09T23:13:06Z
 updated: 2026-09-11T01:37:03Z
 ---
@@ -97,11 +100,13 @@ deterministic corpus packaging of the extracted release, not the original
 publisher ZIP. Held as
 [proofatlas_checked_source_ca3dd0d63920.tar.gz](proofatlas_checked_source_ca3dd0d63920.tar.gz):
 1,550,748 bytes, SHA-256
-`b791776bfcc55363f0e12290b78425735a12fea8bf9babbcba19fece45eb025f`.
-[source_provenance.json](source_provenance.json) records its packaging and
-the static boundary for native adaptation. The formalization page gives the
-remaining build and adaptation limits; retaining these bytes does not
-constitute kernel replay or proof verification.
+`b791776bfcc55363f0e12290b78425735a12fea8bf9babbcba19fece45eb025f`. The
+archive's LICENSE file and the provenance record state Apache-2.0 for the
+distribution; the paper itself prints no terms, so its term is unstated.
+[source_provenance.json](source_provenance.json) records its packaging and the
+static boundary for native adaptation. The formalization page gives the
+remaining build and adaptation limits; retaining these bytes does not constitute
+kernel replay or proof verification.
 
 This is a different paper from the same author's
 [[library/mazur_2026_positive_density_log_time/_index|positive-density convergence paper]]

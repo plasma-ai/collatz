@@ -6,6 +6,7 @@ desc: |
   spectral radii.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-14T20:23:09Z
 ---
@@ -68,9 +69,10 @@ file pages. The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1109.4615v1`);
 the copy's retrieval date was not recorded. Held as
 [morris_2011_mather_sets_jsr.pdf](morris_2011_mather_sets_jsr.pdf): 432,947
 bytes, SHA-256
-`a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5`.
-The bibliographic 2013 publication recorded above is a separate edition whose
-equality with this held v1 has not been checked.
+`a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1109.4615),
+every other right reserved. The bibliographic 2013 publication recorded above
+is a separate edition whose equality with this held v1 has not been checked.
 
 Printed and physical file page numbers agree on inspected pages 1–6. The
 selected interface consists of the growth and norm conventions on pages 1–2,

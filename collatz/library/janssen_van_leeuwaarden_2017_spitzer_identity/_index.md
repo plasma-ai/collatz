@@ -6,6 +6,7 @@ desc: |
   specialization is proved separately by a minimum factorization.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-15T06:53:01Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -27,7 +28,9 @@ inspected copy is the
 Held as
 [janssen_van_leeuwaarden_2017_spitzer_identity.pdf](janssen_van_leeuwaarden_2017_spitzer_identity.pdf):
 116,447 bytes, SHA-256
-`70f0ca21f0458e9bf2677c9c9b26a3664c58ea183f716bfeaa6bbc6f15a6ec2a`.
+`70f0ca21f0458e9bf2677c9c9b26a3664c58ea183f716bfeaa6bbc6f15a6ec2a`. The
+manuscript prints no notice, and no publisher page applies to it; the term
+is unstated.
 
 **Read status: claims checked, selected scope.** Theorem 1, equation (1.2),
 on printed page 2 and Proposition 2, equation (1.4), on page 3 were compared

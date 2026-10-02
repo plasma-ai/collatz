@@ -11,6 +11,7 @@ desc: |
   within-component normal form. Nothing else in the book is carded.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T17:54:16Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -52,13 +53,13 @@ this document for one's own purpose or even distribute it freely, but not
 commercially, provided it is distributed in its entirety and without
 modifications, including this preface and copyright statement. Any use of the
 contents should be acknowledged according to the standard scientific practice."
-The card records the notice as printed. The preface warns that the corrections
-of this edition "may result in a different pagination with respect to the
-original paper version of the book" while "there are, however, no changes in the
-numbering of equations, theorems, remarks, etc."; so the theorem numbers below
-hold for the 1992 print, the page numbers are the web edition's (printed page n
-is PDF page n + 16), and the print was not inspected. The statements were read
-on the page images.
+The card records the notice as printed; it names no license, so the copyright
+stands. The preface warns that the corrections of this edition "may result in a
+different pagination with respect to the original paper version of the book"
+while "there are, however, no changes in the numbering of equations, theorems,
+remarks, etc."; so the theorem numbers below hold for the 1992 print, the page
+numbers are the web edition's (printed page n is PDF page n + 16), and the print
+was not inspected. The statements were read on the page images.
 
 ## Digest and reading status
 

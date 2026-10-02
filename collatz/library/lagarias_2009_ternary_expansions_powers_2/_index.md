@@ -4,6 +4,7 @@ desc: |
   Uniform digit-omission bounds for 3-adic doubling; finite-hit and infinite-hit sets distinguished.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -28,7 +29,9 @@ Statements inspected in [arXiv:math/0512006v4](https://arxiv.org/abs/math/051200
 The inspected version is retained unchanged. Held as
 [lagarias_2009_ternary_expansions_powers_2.pdf](lagarias_2009_ternary_expansions_powers_2.pdf):
 282,733 bytes, SHA-256
-`565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c`.
+`565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:math/0512006),
+every other right reserved.
 
 ## Digest and reading status
 

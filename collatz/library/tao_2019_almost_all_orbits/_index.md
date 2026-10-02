@@ -6,6 +6,7 @@ desc: |
   variables mod 3^n.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T05:36:04Z
 ---
@@ -41,12 +42,13 @@ The held object is the 58-page arXiv:1909.03562v7 PDF, whose first
 page is stamped **16 July 2026**. Its filename is preserved. Held as
 [tao_2019_almost_all_orbits.pdf](tao_2019_almost_all_orbits.pdf): 1,774,306
 bytes, SHA-256
-`62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`.
-The version-specific primary reference is
-[arXiv:1909.03562v7](https://arxiv.org/abs/1909.03562v7).
-The publication citation below is bibliographic context: the held object is
-the arXiv version, and agreement with the 2022 publisher edition has not
-been checked. The folder's 2019 date does not date this version.
+`62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1909.03562),
+every other right reserved. The version-specific primary reference is
+[arXiv:1909.03562v7](https://arxiv.org/abs/1909.03562v7). The publication
+citation below is bibliographic context: the held object is the arXiv version,
+and agreement with the 2022 publisher edition has not been checked. The folder's
+2019 date does not date this version.
 
 The selected statement-and-definition pages are printed pages 1–6 and 9–14,
 which are also file pages 1–6 and 9–14 (one-based). Their page images support

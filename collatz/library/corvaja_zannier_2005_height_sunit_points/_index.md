@@ -5,6 +5,7 @@ desc: |
   points -- the general moving-target form of the gcd bound.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:26:23Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -62,7 +63,9 @@ publication citation above. No comparison with the journal edition is recorded
 here. Held as
 [corvaja_zannier_2005_height_sunit_points.pdf](corvaja_zannier_2005_height_sunit_points.pdf):
 191,501 bytes, SHA-256
-`bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83`.
+`bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83`. The arXiv
+record for arXiv:math/0311030, a 2003 submission, carries no license field
+(arXiv's assumed 1991-2003 license applies); every right stays reserved.
 
 The bounded primary reading covers the introduction's paragraph introducing
 Gamma and multiplicative dependence, and only the opening Gamma antecedent of

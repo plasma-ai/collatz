@@ -10,6 +10,7 @@ desc: |
   consumes nothing; distinct from the authors' 2009 and 2012 papers.
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-09-09T18:01:13Z
 updated: 2026-09-09T19:05:06Z
 ---

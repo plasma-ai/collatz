@@ -4,6 +4,7 @@ desc: |
   D-finite Mahler functions are rational; function transcendence needs a value bridge.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -29,11 +30,14 @@ The Corollary 8 reading below uses the
 asserted. No explicit redistribution license was established. Held as
 [bell_coons_rowland_2013_mahler_dichotomy.pdf](bell_coons_rowland_2013_mahler_dichotomy.pdf):
 162,623 bytes, SHA-256
-`30f18ea08b996f607243206d29497ba98d4d9522eed392a098f122af10ca56cb`. The
-arXiv v2 file (10 pages) and the
-[author-hosted preprint](https://ericrowland.github.io/papers/The_rational--transcendental_dichotomy_of_Mahler_functions.pdf)
-(10 pages, paginated differently from the journal) are earlier forms of the
-same paper; neither is held.
+`30f18ea08b996f607243206d29497ba98d4d9522eed392a098f122af10ca56cb`. The journal
+file prints no notice; the journal's home page states "Authors retain the
+copyright of their submitted papers." and grants no reuse
+(https://cs.uwaterloo.ca/journals/JIS/, read 2026-10-02). The arXiv v2 file (10
+pages) and the [author-hosted
+preprint](https://ericrowland.github.io/papers/The_rational--transcendental_dichotomy_of_Mahler_functions.pdf)
+(10 pages, paginated differently from the journal) are earlier forms of the same
+paper; neither is held.
 
 Read status: **claims checked** for the Mahler definition (equation (2)),
 D-finiteness, and Theorem 1 on manuscript pp. 2–3, and for Corollary 8 of the

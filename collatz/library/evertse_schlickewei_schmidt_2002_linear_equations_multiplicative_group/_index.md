@@ -6,6 +6,7 @@ desc: |
   multiplicative group of finite rank.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-25T02:26:23Z
 updated: 2026-09-05T01:00:21Z
 ---
@@ -30,7 +31,9 @@ locations is asserted.
 The copy's URL and retrieval date were not recorded. Held as
 [evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf](evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf):
 260,884 bytes, SHA-256
-`6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308`.
+`6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308`. The file is
+the authors' preprint with no journal header or notice, and no publisher page
+applies to it; the term is unstated.
 
 ## Digest and reading status
 

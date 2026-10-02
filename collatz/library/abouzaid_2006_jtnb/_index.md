@@ -10,6 +10,7 @@ desc: |
   numbered 1.4 and cites the n > 30 result from Bilu–Hanrot–Voutier.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:24:11Z
 updated: 2026-09-09T20:24:11Z
 ---

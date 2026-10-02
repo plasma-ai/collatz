@@ -11,6 +11,7 @@ desc: |
   author's preprint; journal numbering not verified.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T18:08:05Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -70,7 +71,8 @@ bytes, SHA-256
 Mathematics Subject Classification footnote (20B22, 11B99). The journal
 version (6 printed pages) was not inspected; its statement numbering and
 pagination are not verified against the preprint, whose page numbers are
-used below. It prints no usage notice. The paper's reference [5] is
+used below. It prints no usage notice, and as an author copy it has no
+publisher page; the term is unstated. The paper's reference [5] is
 [[library/kohl_2010_residue_class_simple_group/_index|Kohl's Math. Z. 264
 (2010) paper]], carded separately.
 

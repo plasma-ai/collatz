@@ -5,6 +5,7 @@ desc: |
   Subspace-theorem restrictions on actual Hensel digit sequences, distinct from Collatz parity words.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -27,7 +28,10 @@ with journal pagination, rather than arXiv:math/0511674v1. No explicit
 redistribution license was established for this copy. Held as
 [adamczewski_bugeaud_2007_digit_complexity.pdf](adamczewski_bugeaud_2007_digit_complexity.pdf):
 374,668 bytes, SHA-256
-`42a33c6188f935cf0f9fe4f1f36ba08ffe68b9c3874a1f6196026557ae8a4b65`.
+`42a33c6188f935cf0f9fe4f1f36ba08ffe68b9c3874a1f6196026557ae8a4b65`. No
+notice is printed; the journal's article page shows only the footer
+"Copyright © 2026 Annals of Mathematics" and names no license
+(https://annals.math.princeton.edu/2007/165-2/p04, read 2026-10-02).
 
 **Read status: claims checked** for Theorem 1B, printed p. 561, and the
 block-complexity definition in the introduction. Theorem 6's statement and

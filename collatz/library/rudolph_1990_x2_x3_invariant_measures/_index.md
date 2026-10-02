@@ -6,6 +6,7 @@ desc: |
   generator forces Lebesgue measure.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-17T00:52:45Z
 ---
@@ -42,9 +43,12 @@ The canonical holding is
 12 PDF pages. Held as
 [rudolph_1990_x2_x3_invariant_measures.pdf](rudolph_1990_x2_x3_invariant_measures.pdf):
 463,520 bytes, SHA-256
-`9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`.
-The file is readable and unencrypted. This account uses these held bytes;
-it does not combine another edition, erratum, or later generalization.
+`9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`. The file
+carries only the publisher's download stamp and no copyright line; the
+publisher's article page shows "Copyright © Cambridge University Press 1990"
+and names no license (https://doi.org/10.1017/S0143385700005629, read
+2026-10-02). The file is readable and unencrypted. This account uses these held
+bytes; it does not combine another edition, erratum, or later generalization.
 
 ## Reading coverage
 

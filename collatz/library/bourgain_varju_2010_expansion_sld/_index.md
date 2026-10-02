@@ -5,6 +5,7 @@ desc: |
   spectral gap uniform in the level.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -26,7 +27,9 @@ the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1006.3365v1`); the copy's
 retrieval date was not recorded. Held as
 [bourgain_varju_2010_expansion_sld.pdf](bourgain_varju_2010_expansion_sld.pdf):
 210,796 bytes, SHA-256
-`4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356`.
+`4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1006.3365), every
+other right reserved.
 
 ## Digest and reading status
 

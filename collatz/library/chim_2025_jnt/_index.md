@@ -12,6 +12,7 @@ desc: |
   route's log A log K. Proofs unread.
 tags: []
 sources: []
+license: CC-BY-NC-ND-4.0
 created: 2026-09-09T20:24:11Z
 updated: 2026-09-22T09:30:58Z
 ---
@@ -48,8 +49,9 @@ University of Technology, the dates "Received 18 September 2019, Received
 in revised form 30 June 2024, Accepted 30 July 2024, Available online 21
 August 2024", "Communicated by L. Smajlovic", and "© 2024 The Author.
 Published by Elsevier Inc. This is an open access article under the CC
-BY-NC-ND license". Held as [chim_2025_jnt.pdf](chim_2025_jnt.pdf):
-973,560 bytes, SHA-256
+BY-NC-ND license", the printed link
+http://creativecommons.org/licenses/by-nc-nd/4.0/ naming the version. Held
+as [chim_2025_jnt.pdf](chim_2025_jnt.pdf): 973,560 bytes, SHA-256
 `0758cd477b184493b94d33d6b3db2012a4fb4c703957c35187d59377bbe81188`.
 
 ## Digest and reading status

@@ -10,6 +10,7 @@ desc: |
   large gcds of terms of two simple recurrences classified. Claims checked.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:26:23Z
 updated: 2026-09-22T19:22:22Z
 ---

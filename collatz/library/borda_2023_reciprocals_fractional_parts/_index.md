@@ -10,6 +10,7 @@ desc: |
   ||n alpha|| < 1/(2n) with q_k <= n < q_{k+1} (page 6).
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-09-09T18:12:46Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -47,9 +48,11 @@ inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
 `https://arxiv.org/pdf/2305.07394v1`. Held as
 [borda_2023_reciprocals_fractional_parts.pdf](borda_2023_reciprocals_fractional_parts.pdf):
 193,288 bytes, SHA-256
-`b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`. Its
-stamp reads "arXiv:2305.07394v1 [math.NT] 12 May 2023". The copy carries no
-printed usage notice.
+`b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`. The arXiv
+record for v1 states the Creative Commons Attribution 4.0 license
+(https://creativecommons.org/licenses/by/4.0/). Its stamp reads
+"arXiv:2305.07394v1 [math.NT] 12 May 2023". The copy carries no printed usage
+notice.
 
 ## Digest and reading status
 

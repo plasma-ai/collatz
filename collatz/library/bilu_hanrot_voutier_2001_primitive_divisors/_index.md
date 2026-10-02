@@ -7,6 +7,7 @@ desc: |
   the citable backbone of L75's Zsigmondy input.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T15:23:06Z
 updated: 2026-09-09T19:02:04Z
 ---

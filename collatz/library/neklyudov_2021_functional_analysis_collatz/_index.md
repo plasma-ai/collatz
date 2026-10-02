@@ -6,6 +6,7 @@ desc: |
   bound on the number of cycles.
 tags: []
 sources: []
+license: CC-BY-NC-SA-4.0
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -27,7 +28,9 @@ the file is arXiv's PDF of v9 (`https://arxiv.org/pdf/2106.11859v9`); the copy's
 retrieval date was not recorded. Held as
 [neklyudov_2021_functional_analysis_collatz.pdf](neklyudov_2021_functional_analysis_collatz.pdf):
 224,601 bytes, SHA-256
-`c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3`.
+`c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3`. The arXiv
+record for v9 states the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 license (https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ## Digest and reading status
 

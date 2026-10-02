@@ -10,6 +10,7 @@ desc: |
   are the carrier's, not the print's; proofs unread.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-22T21:55:14Z
 ---
@@ -37,7 +38,8 @@ translation, with a text layer, the first page also giving the Russian
 original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
 [matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302
 bytes, SHA-256
-`e395e4698837950b683362558441e1e75298ad28cb0cc8cf260a556c93093574`.
+`e395e4698837950b683362558441e1e75298ad28cb0cc8cf260a556c93093574`. Page 1
+prints "© 2000 RAS(DoM) and LMS"; no license is stated.
 
 ## Digest and reading status
 

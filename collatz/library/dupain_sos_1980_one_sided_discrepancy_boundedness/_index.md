@@ -12,6 +12,7 @@ desc: |
   checked, no proof read.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-22T06:37:18Z
 updated: 2026-09-22T06:39:09Z
 ---
@@ -41,12 +42,15 @@ Polish digital mathematics library,
 alone, PDF pages 2–6 carry pages 364–373 two to a page, and PDF page 7
 carries page 374 beside page 375, the first page of the following
 article, so the article is complete. The scan is image-only: no page has
-a text layer, so everything must be read on the page images; no page
-prints a copyright, usage or license notice, and this card claims no
-redistribution right. Held as
+a text layer, so everything must be read on the page images; no page prints a
+copyright, usage or license notice, and at the card's first filing no
+redistribution grant had been verified. Held as
 [dupain_sos_1980_one_sided_discrepancy_boundedness.pdf](dupain_sos_1980_one_sided_discrepancy_boundedness.pdf):
 403,007 bytes, SHA-256
-`afc3a6fc0ca1c250ae75621c4130c866e16159f39f6fbc3bb26cab02c400c5b1`.
+`afc3a6fc0ca1c250ae75621c4130c866e16159f39f6fbc3bb26cab02c400c5b1`. IMPAN's
+article page, read on 2026-10-02, offers the PDF "Free download under CC-BY
+license", no version named (https://doi.org/10.4064/aa-37-1-363-374), and that
+page grant decides the term.
 
 ## Digest and reading status
 

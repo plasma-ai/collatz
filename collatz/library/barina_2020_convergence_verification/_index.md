@@ -5,6 +5,7 @@ desc: |
   with source maps, descent semantics and an inclusive-endpoint limitation.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -44,7 +45,9 @@ The PDF has eight file pages. The copy's URL and retrieval date were not
 recorded. Held as
 [barina_2020_convergence_verification.pdf](barina_2020_convergence_verification.pdf):
 205,829 bytes, SHA-256
-`6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`.
+`6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`. The author
+manuscript prints no copyright or license statement, and no publisher page
+applies to it; the term is unstated.
 
 ## Historical result and reading status
 

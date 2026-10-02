@@ -5,6 +5,7 @@ desc: |
   Avoidance for lacunary real frequencies with a chosen multiplier and a fixed shift.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -28,7 +29,11 @@ identified arXiv version.
 The inspected version is retained unchanged. Held as
 [dubickas_2006_fractional_parts_lacunary.pdf](dubickas_2006_fractional_parts_lacunary.pdf):
 103,976 bytes, SHA-256
-`67e47ec0b0a0283bc202b9ef213194337e85408b63ea2cedee23fa4fa1cf5d8c`.
+`67e47ec0b0a0283bc202b9ef213194337e85408b63ea2cedee23fa4fa1cf5d8c`. No notice
+is printed, and the journal's article page states no copyright or license
+term, nor does the Crossref record
+(https://journals.msp.org/mscand/article/view/693, read 2026-10-02); the term
+is unstated.
 
 **Read status: claims checked for Theorem 1, p. 136**, together with the
 positive-real-frequency and fractional-part conventions on that page. The

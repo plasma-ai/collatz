@@ -6,6 +6,7 @@ desc: |
   decidability theory.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -32,7 +33,9 @@ copy's URL and retrieval date were not recorded. The file prints no
 download stamp. Held as
 [allouche_shallit_2003_automatic_sequences.pdf](allouche_shallit_2003_automatic_sequences.pdf):
 3,037,170 bytes, SHA-256
-`37c0d6512b86578450da9a7d46a1a0ef323c3a2c271d33a02cdab357ed50d1fc`.
+`37c0d6512b86578450da9a7d46a1a0ef323c3a2c271d33a02cdab357ed50d1fc`. The
+copyright page prints "© Jean-Paul Allouche & Jeffrey Shallit 2003" and
+"This book is in copyright"; no license is stated.
 
 ## Digest and reading status
 

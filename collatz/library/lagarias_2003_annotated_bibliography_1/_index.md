@@ -5,6 +5,7 @@ desc: |
   work.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---

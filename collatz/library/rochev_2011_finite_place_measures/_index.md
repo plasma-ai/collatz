@@ -10,6 +10,7 @@ desc: |
   Rochev paper, distinct from the Izvestiya paper and the 2010 note.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T18:09:37Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -40,7 +41,9 @@ support by RFBR grant 09-01-00371a. Inspected copy: the arXiv PDF
 [rochev_2011_finite_place_measures.pdf](rochev_2011_finite_place_measures.pdf):
 154,040 bytes, SHA-256
 `32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f`. The
-copy carries no printed usage notice.
+arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1102.2014), every other right reserved. The copy carries no printed
+usage notice.
 
 **A third Rochev paper.** The arXiv record's DOI field carries
 10.1070/IM2011v075n01ABEH002531, the DOI of the English translation of

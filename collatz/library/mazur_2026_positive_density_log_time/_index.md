@@ -9,6 +9,7 @@ tags: []
 sources:
 - Lech Mazur, Explicit Positive-Density Collatz Convergence in Logarithmic Time,
   version 2, September 5, 2026, ProofAtlas, 13 pages.
+license: reserved
 created: 2026-09-06T22:00:00Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -63,19 +64,25 @@ a later revision, whose first page prints "Date: September 6, 2026; version
 523/50 time constant. It is held as
 [mazur_2026_positive_density_log_time_v2_1.pdf](mazur_2026_positive_density_log_time_v2_1.pdf):
 186,494 bytes, SHA-256
-`a7e8a0ad049bc1de16d67be5cb5c3b5890f85ee231bb079f4289c657753fb64a`. The
-version 2 bytes that were read are not held; the extracted statements below
-were re-read against version 2.1 on 2026-09-22 (the "Version 2.1 read"
-paragraph below). The accompanying
-[formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
-and [version 2 artifact page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
+`a7e8a0ad049bc1de16d67be5cb5c3b5890f85ee231bb079f4289c657753fb64a`. No notice is
+printed; the publisher's formalization page states that the paper has hosting
+permission with no general open-content license
+(https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/,
+read 2026-10-02), so every other right is reserved; the Apache-2.0 term there
+covers the Lean source only, which this card does not hold. The version 2 bytes
+that were read are not held; the extracted statements below were re-read against
+version 2.1 on 2026-09-22 (the "Version 2.1 read" paragraph below). The
+accompanying [formalization
+page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
+and [version 2 artifact
+page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
 identify the formal source and its supplied evidence: the public source is
 release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, whose public module
 `CollatzPositiveDensity.lean` is the inspected upstream statement file. This
 paper is different from the same author's
-[[library/mazur_2026_natural_density_log_time/_index|natural-density almost-bounded orbits in logarithmic time]]
-(27 pages, version 2 of July 21, 2026), which concerns descent below a growing
-threshold rather than arrival at 1.
+[[library/mazur_2026_natural_density_log_time/_index|natural-density
+almost-bounded orbits in logarithmic time]] (27 pages, version 2 of July 21,
+2026), which concerns descent below a growing threshold rather than arrival at 1.
 
 **Read status: claims checked.** The extracted statements of Theorem 1.1,
 Corollary 1.2, Proposition 4.2, Proposition 5.3, Lemma 6.1, and Lemma 7.3,

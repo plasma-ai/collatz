@@ -7,6 +7,9 @@ desc: |
   real-pair bound read at (2, 3) by L413's two-log lead.
 tags: []
 sources: []
+license:
+  gouillon_2006_two_logarithms_cedram.pdf: reserved
+  gouillon_2006_two_logarithms_numdam.pdf: reserved
 created: 2026-09-09T15:23:06Z
 updated: 2026-09-09T19:02:04Z
 ---

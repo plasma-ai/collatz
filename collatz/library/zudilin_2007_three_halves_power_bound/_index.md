@@ -5,6 +5,7 @@ desc: |
   of powers of 3/2 to integers, used as a historical published specimen.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T08:07:52Z
 ---
@@ -36,11 +37,14 @@ the retained review does not establish that count or assert it false.
 Held as
 [zudilin_2007_three_halves_power_bound.pdf](zudilin_2007_three_halves_power_bound.pdf):
 539,502 bytes, SHA-256
-`ca339565d774cc74a5a22d46957bba4eda4ab05539cf2761a48cb2d12803820a`.
-PDF page 1 (index 0) is an unnumbered cover. PDF page 2 (index 1) is the
-article opening: its journal header prints the range 311–323, rather than a
-standalone 311 folio. PDF pages 3 and 4 (indices 2 and 3) visibly carry
-printed labels 312 and 313. No alternate edition or erratum was inspected.
+`ca339565d774cc74a5a22d46957bba4eda4ab05539cf2761a48cb2d12803820a`. PDF page 1,
+the CEDRAM cover, prints "© Université Bordeaux 1, 2007, tous droits réservés."
+and the journal's usage notice, which requires every copy to carry that
+copyright line, quoted as printed; the card infers no license from them. PDF
+page 1 (index 0) is an unnumbered cover. PDF page 2 (index 1) is the article
+opening: its journal header prints the range 311–323, rather than a standalone
+311 folio. PDF pages 3 and 4 (indices 2 and 3) visibly carry printed labels 312
+and 313. No alternate edition or erratum was inspected.
 
 ## Digest and reading status
 

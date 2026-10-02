@@ -4,6 +4,9 @@ desc: |
   Regular-point transcendence-degree transfer and homogeneous relation lifting.
 tags: []
 sources: []
+license:
+  adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf: CC-BY-4.0
+  adamczewski_faverjon_2023_nishioka_journal.pdf: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -37,7 +40,9 @@ preserved here and in the file. The earlier [arXiv:2210.14528v1](https://arxiv.o
 published Theorems 1 and 2. Held as
 [adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf](adamczewski_faverjon_2023_nishioka_arxiv_v1.pdf):
 360,988 bytes, SHA-256
-`614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f`.
+`614c1da0d61513059969805d330877f6349ccf37b65bbbe4c1dc0b5efaa38a8f`. The arXiv
+record for v1 states the Creative Commons Attribution 4.0 license
+(https://creativecommons.org/licenses/by/4.0/).
 
 Read status: **claims checked** for the system setup, regularity definition,
 and published Theorems 1–2, pp. 1011–1012, also compared with preprint pp. 1–2;

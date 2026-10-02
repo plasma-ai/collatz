@@ -11,6 +11,7 @@ desc: |
   PDF held; main statements claims checked, proofs unread.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -33,8 +34,8 @@ affiliations (Debrecen and Hong Kong). The held file is the publisher's PDF,
 fetched 2026-09-21 from
 `https://www.impan.pl/shop/en/publication/transaction/download/product/83173`,
 which the publisher's article page offers as an open-access download under
-a CC-BY license: 33 PDF pages carrying the printed pages 9–41, with a text
-layer.
+a CC-BY license, no version named (https://doi.org/10.4064/aa123-1-2, read
+2026-10-02): 33 PDF pages carrying the printed pages 9–41, with a text layer.
 Held as
 [gyory_yu_2006_s_unit_decomposable_form_bounds.pdf](gyory_yu_2006_s_unit_decomposable_form_bounds.pdf):
 310,652 bytes, SHA-256

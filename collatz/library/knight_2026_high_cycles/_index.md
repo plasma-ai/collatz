@@ -5,6 +5,7 @@ desc: |
   definitions, and unresolved boundary.
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-11T09:57:33Z
 ---
@@ -27,7 +28,10 @@ and odd-term-count definitions, and unresolved boundary qualifications.
 The copy's retrieval date was not recorded. Held as
 [knight_2026_high_cycles.pdf](knight_2026_high_cycles.pdf): 452,798
 bytes, SHA-256
-`2b36991f7be84b258fb021dbb93685775eedc545831178a71a9d610248e311a3`.
+`2b36991f7be84b258fb021dbb93685775eedc545831178a71a9d610248e311a3`. Page 1, the
+HAL cover sheet, prints "Distributed under a Creative Commons CC BY 4.0 -
+Attribution", quoted as printed: the Creative Commons Attribution 4.0 license
+(https://creativecommons.org/licenses/by/4.0/).
 
 ## Digest and reading status
 

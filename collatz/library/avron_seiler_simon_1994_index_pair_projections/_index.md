@@ -11,6 +11,7 @@ desc: |
   text layer; pair index and Theorem 4.1 claims checked, proofs not read.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-22T11:41:29Z
 updated: 2026-09-22T11:41:29Z
 ---

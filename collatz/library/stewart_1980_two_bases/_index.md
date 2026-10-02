@@ -8,6 +8,7 @@ desc: |
   Senge–Straus's bounded-digit-sum finiteness follows.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T14:08:18Z
 updated: 2026-09-09T19:02:04Z
 ---
@@ -39,8 +40,9 @@ served by the
 access is not a redistribution license. Held as
 [stewart_1980_two_bases.pdf](stewart_1980_two_bases.pdf): 567,539 bytes,
 SHA-256
-`d536f1760a9064e3f42e90367c5114b61fd967413ca1ba68c0c68670482f1df7`.
-Distinct from the held
+`d536f1760a9064e3f42e90367c5114b61fd967413ca1ba68c0c68670482f1df7`. Page 1
+prints "Copyright by Walter de Gruyter & Co." with the journal's fee code;
+no license is stated. Distinct from the held
 [[library/stewart_1975_greatest_prime_factor/_index|Stewart (1975)]] and
 [[library/stewart_2013_divisors_lucas_lehmer/_index|Stewart (2013)]] cards.
 

@@ -12,6 +12,7 @@ desc: |
   consumes the paper.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T17:55:27Z
 updated: 2026-09-22T19:22:22Z
 ---

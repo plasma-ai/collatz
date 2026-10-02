@@ -5,6 +5,7 @@ desc: |
   contained in Phi((1/3)Z), via the 2-adic permutation Phi.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -24,7 +25,9 @@ updated: 2026-09-05T00:54:50Z
 The copy's URL and retrieval date were not recorded. Held as
 [bernstein_1994_noniterative_2adic.pdf](bernstein_1994_noniterative_2adic.pdf):
 137,610 bytes, SHA-256
-`c0b063872fc36411218831742adedecdec0b6e84a047dc083abf0ff68ae6c2f8`.
+`c0b063872fc36411218831742adedecdec0b6e84a047dc083abf0ff68ae6c2f8`. The file is
+the author's preprint, printing only a journal header line and no copyright or
+license statement; the term is unstated.
 
 ## Digest and reading status
 

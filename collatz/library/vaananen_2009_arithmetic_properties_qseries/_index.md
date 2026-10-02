@@ -11,6 +11,7 @@ desc: |
   needed, unread.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-17T15:02:42Z
 updated: 2026-09-17T16:43:23Z
 ---
@@ -37,9 +38,12 @@ some reference labels, wrapped by dvipdfm with metadata dated February
 [vaananen_2009_arithmetic_properties_qseries.pdf](vaananen_2009_arithmetic_properties_qseries.pdf):
 1,117,661 bytes, SHA-256
 `fc5045b5207441a7d2091b20e99688961be096cd506d3f5b5929a663cc4804f2`. The
-copy carries no printed usage notice, and no redistribution license has
-been verified; a text extraction is regenerable from the held PDF and is
-not held separately.
+repository record gives only the access right "open access" and no license or
+copyright field (https://hdl.handle.net/2433/141054, read 2026-10-02), and
+the volume's contents pages state no terms; the term is unstated. The copy
+carries no printed usage notice, and no redistribution license has been
+verified; a text extraction is regenerable from the held PDF and is not held
+separately.
 
 ## Digest and reading status
 

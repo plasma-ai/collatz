@@ -12,6 +12,7 @@ desc: |
   checked, no proof read.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-22T06:37:01Z
 updated: 2026-09-22T06:39:09Z
 ---
@@ -41,7 +42,9 @@ prose but garbles the mathematics, so displays and symbols must be read
 on the page images. No usage notice is printed on the pages. Held as
 [nishioka_1996_algebraic_independence_mahler_values.pdf](nishioka_1996_algebraic_independence_mahler_values.pdf):
 1,210,842 bytes, SHA-256
-`f6bf2a3936dbc6c1853fd0f02fc079a0e6b18c39b5274497e9ad644fab82e386`.
+`f6bf2a3936dbc6c1853fd0f02fc079a0e6b18c39b5274497e9ad644fab82e386`. The
+Crossref record carries no license field, and the publisher's page could not be
+read on 2026-10-02 (DOI 10.2748/tmj/1178225412); the term is unstated.
 
 ## Digest and reading status
 

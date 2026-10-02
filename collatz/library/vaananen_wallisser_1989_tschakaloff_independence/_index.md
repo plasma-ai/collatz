@@ -7,6 +7,9 @@ desc: |
   f(qx) = xf(x) + 1 at rational points; the SATZ on pages 200-201.
 tags: []
 sources: []
+license:
+  vaananen_wallisser_1989_tschakaloff_independence.pdf: reserved
+  vaananen_wallisser_1989_tschakaloff_independence_preview.pdf: reserved
 created: 2026-09-09T15:29:19Z
 updated: 2026-09-22T18:08:10Z
 ---
@@ -66,7 +69,8 @@ mathematics; the reading of pages 199–200 below is from its images, and
 the reading of page 201 from the full scan's page image. Held as
 [vaananen_wallisser_1989_tschakaloff_independence_preview.pdf](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf):
 94,149 bytes, SHA-256
-`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`.
+`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`. Its page 199
+prints the "© Springer-Verlag 1989" line quoted above; no license is stated.
 Springer's own article PDF is subscription content and is not held.
 
 ## Digest and reading status

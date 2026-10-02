@@ -5,6 +5,7 @@ desc: |
   Infinitely many long convergent trajectories; preprint Theorem 1.1 checked.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---

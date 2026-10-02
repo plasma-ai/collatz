@@ -5,6 +5,7 @@ desc: |
   code, for explicit lower bounds on linear forms in three logarithms.
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-13T19:28:50Z
 ---
@@ -35,7 +36,9 @@ page numbers 1–5. The `2022` in this source's directory and filename is a
 bibliographic home name, not the held edition's date. Held as
 [mignotte_voutier_2022_three_logs_kit.pdf](mignotte_voutier_2022_three_logs_kit.pdf):
 530,726 bytes, SHA-256
-`b33893efa658c0e2f6ca967b0e188d27ab37eae04f140a402570009ba1e5321c`.
+`b33893efa658c0e2f6ca967b0e188d27ab37eae04f140a402570009ba1e5321c`. The arXiv
+record for v3 states the Creative Commons Attribution 4.0 license
+(https://creativecommons.org/licenses/by/4.0/).
 
 ## Digest and reading status
 

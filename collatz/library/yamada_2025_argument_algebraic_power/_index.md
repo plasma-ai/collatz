@@ -5,6 +5,7 @@ desc: |
   of an algebraic power -- the two-variable shape of log 2 / log 3 questions.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -26,7 +27,9 @@ the file is arXiv's PDF of v5 (`https://arxiv.org/pdf/1906.00419v5`); the copy's
 retrieval date was not recorded. Held as
 [yamada_2025_argument_algebraic_power.pdf](yamada_2025_argument_algebraic_power.pdf):
 321,452 bytes, SHA-256
-`3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9`.
+`3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1906.00419),
+every other right reserved.
 
 ## Digest and reading status
 

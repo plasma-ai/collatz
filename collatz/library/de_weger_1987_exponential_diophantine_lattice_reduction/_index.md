@@ -12,6 +12,7 @@ desc: |
   proof read.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-22T09:30:58Z
 updated: 2026-09-22T09:30:58Z
 ---

@@ -11,6 +11,7 @@ desc: |
   version is unread; no claim consumes the paper.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T17:55:09Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -48,10 +49,12 @@ Valérie Berthé's page, the file the corpus's two verification reports link
 442,157 bytes, SHA-256
 `4163ecbc1362239e667042dece68fae579e1205738bb7163f732591aee1edd7e`. It has
 13 pages numbered 1–13 by the authors, pdfTeX, created 12 June 2015, with no
-LNCS header, copyright line or printed usage notice; the statements below were
-read on its page images, and page numbers are the author copy's (Proposition 2
-is on page 3). The LNCS version of record, with its pagination 116–128, and the
-HAL deposit hal-01199096 were not inspected. The paper belongs beside
+LNCS header, copyright line or printed usage notice, and the author's page
+states no terms (https://www.irif.fr/~berthe/, read 2026-10-02), so its term is
+unstated; the statements below were read on its page images, and page numbers
+are the author copy's (Proposition 2 is on page 3). The LNCS version of record,
+with its pagination 116–128, and the HAL deposit hal-01199096 were not
+inspected. The paper belongs beside
 [[library/berthe_holton_zamboni_2006_initial_powers/_index|Berthé–Holton–Zamboni
 (2006)]], the Berthé card the same reports consume for the initial-power side of
 the L583 and L584 plateau statements.

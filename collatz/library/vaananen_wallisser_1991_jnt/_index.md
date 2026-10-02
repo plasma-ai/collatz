@@ -12,6 +12,7 @@ desc: |
   proof unread.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T18:08:31Z
 updated: 2026-09-22T22:05:19Z
 ---

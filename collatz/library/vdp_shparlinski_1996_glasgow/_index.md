@@ -11,6 +11,7 @@ desc: |
   read on page images; the paper has no "Theorem 1.2".
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:35:47Z
 updated: 2026-09-09T20:35:47Z
 ---

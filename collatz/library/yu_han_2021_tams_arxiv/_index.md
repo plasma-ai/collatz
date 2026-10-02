@@ -10,6 +10,9 @@ desc: |
   arXiv v3 read (v2 has identical text); the TAMS print is unverified.
 tags: []
 sources: []
+license:
+  yu_han_2021_tams_arxiv_v1.pdf: reserved
+  yu_han_2021_tams_arxiv_v3.pdf: reserved
 created: 2026-09-09T20:40:36Z
 updated: 2026-09-09T20:40:36Z
 ---
@@ -65,8 +68,10 @@ Theorem 1.5 is Theorem 8.1 (page 24), with the same hypothesis s < 1/2 and the
 same conclusion #W(|l − l|) ∩ [a + 1, a + N] = O(N^{27s}) uniform in a ∈ N, and
 no "Theorem 1.5" exists (Section 1 of v1 ends with Corollary 1.2). Held as
 [yu_han_2021_tams_arxiv_v1.pdf](yu_han_2021_tams_arxiv_v1.pdf): 882,489 bytes,
-SHA-256 `a26107cf7d8b83cc442f3e85efb6a21a6e38a26bc44ac359ec805cb180b8acd4`.
-Neither copy carries a printed usage notice on the pages read.
+SHA-256 `a26107cf7d8b83cc442f3e85efb6a21a6e38a26bc44ac359ec805cb180b8acd4`. The
+arXiv record names arXiv's non-exclusive distribution license for both versions
+(arXiv:1811.11073), every other right reserved. Neither copy carries a printed
+usage notice on the pages read.
 
 ## Digest and reading status
 

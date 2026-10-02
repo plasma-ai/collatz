@@ -6,6 +6,7 @@ desc: |
   exponents exist as genuine uniform limits.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-14T10:55:37Z
 ---
@@ -36,7 +37,10 @@ locations 1, 2, 3, 18, 19 and 20. Its stable version reference is
 Held as
 [damanik_lenz_2004_uniform_ergodic_theorem.pdf](damanik_lenz_2004_uniform_ergodic_theorem.pdf):
 453,541 bytes, SHA-256
-`907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289`.
+`907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289`. The arXiv
+abstract page reads "assumed 1991-2003 license"
+(https://arxiv.org/abs/math/0403190v1, read 2026-10-02): arXiv's assumed
+license, every other right reserved.
 
 The existing bibliographic record also gives Duke Math. J. 133 (2006),
 95–123. That journal edition has not been inspected or compared with the held

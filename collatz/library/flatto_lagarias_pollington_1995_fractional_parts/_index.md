@@ -8,6 +8,7 @@ desc: |
   lim sup − lim inf {ξ(p/q)^n} ≥ 1/p for every real ξ > 0.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-09T15:13:08Z
 updated: 2026-09-09T19:29:37Z
 ---
@@ -50,8 +51,12 @@ pages; header "ACTA ARITHMETICA LXX.2 (1995)" and journal pagination
 [flatto_lagarias_pollington_1995_fractional_parts.pdf](flatto_lagarias_pollington_1995_fractional_parts.pdf):
 271,356 bytes, SHA-256
 `f6f16cc1ac35c139a6dc68d4da5a8bf58469924b3d5ec44a029eb7d459ac8aeb`; this
-is the corpus's only copy. The copy carries no printed usage notice, and
-no redistribution license has been verified.
+is the corpus's only copy. The copy carries no printed usage notice. At
+the card's first filing no redistribution grant had been verified; IMPAN's
+article page, read on 2026-10-02, offers the PDF "Free download under
+CC-BY license", no version named
+(https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/70),
+and that page grant decides the term.
 
 ## Digest and reading status
 

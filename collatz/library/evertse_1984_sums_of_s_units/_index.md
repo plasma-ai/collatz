@@ -8,6 +8,7 @@ desc: |
   exclusions, with the scaling pinned by the consumer.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T15:11:17Z
 updated: 2026-09-09T19:02:04Z
 ---

@@ -10,6 +10,9 @@ desc: |
   labels 2.2, 3.2 and 2.6.
 tags: []
 sources: []
+license:
+  eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf: CC-BY-4.0
+  eliahou_verger_gaugry_2025_cras_vor.pdf: CC-BY-4.0
 created: 2026-09-09T18:11:02Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -68,7 +71,9 @@ both are held here.
   notice. Held as
   [eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf](eliahou_verger_gaugry_2025_cras_arxiv_v1.pdf):
   170,744 bytes, SHA-256
-  `578449b0619900cbb2f2cac97191811da848024f104f938ae258fff9ebc40a84`.
+  `578449b0619900cbb2f2cac97191811da848024f104f938ae258fff9ebc40a84`. The
+  arXiv record for v1 states the Creative Commons Attribution 4.0 license
+  (https://creativecommons.org/licenses/by/4.0/).
 
 **Two numberings.** The version of record numbers its statements in one
 sequence (Definition 1, Propositions 2–3, Conjectures 4–5, Proposition

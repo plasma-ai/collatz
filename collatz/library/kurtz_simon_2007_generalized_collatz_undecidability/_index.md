@@ -11,6 +11,7 @@ desc: |
   come without proof); claims checked; LNCS print not held.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-22T05:58:28Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -36,7 +37,8 @@ The held file is the authors' copy from the second author's university page,
 first page, giving both authors' affiliation as the Department of Computer
 Science, The University of Chicago, and carrying neither the LNCS pagination
 nor the volume's front matter; the published chapter's text and numbering
-were not compared with it. No license notice is printed. Held as
+were not compared with it. No license notice is printed, and no publisher page
+applies to the authors' copy; the term is unstated. Held as
 [kurtz_simon_2007_generalized_collatz_undecidability.pdf](kurtz_simon_2007_generalized_collatz_undecidability.pdf):
 69,284 bytes, SHA-256
 `f50740be0eabb454b378e5020b28c71b2ba9c39e957f47708005f125de040473`.

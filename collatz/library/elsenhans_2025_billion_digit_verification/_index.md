@@ -5,6 +5,7 @@ desc: |
   Fast affine block composition for huge random starting integers; no exhaustive interval claim.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---

@@ -11,6 +11,9 @@ desc: |
   (LBH bounds stopping times) and the discrete-log display (36).
 tags: []
 sources: []
+license:
+  rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf: reserved
+  rozier_2017_lower_bound_hypothesis_journal.pdf: reserved
 created: 2026-09-09T18:03:29Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -76,10 +79,14 @@ November 2016, "to appear in Functiones et Approximatio") was also fetched
 "arXiv:1510.01610v4 [math.NT] 17 Nov 2016". Held as
 [rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf](rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf):
 211,826 bytes, SHA-256
-`8b400006c18041421f78aaf11f296d44b64a00d67f9814e76975d40a2eb3996a`. The
-statements consumed below carry the same numbers and wording in both versions,
-except that the proof of Lemma 2.4 says "any integer m" in v4 and "any odd
-integer m" in print. Neither file prints a usage notice.
+`8b400006c18041421f78aaf11f296d44b64a00d67f9814e76975d40a2eb3996a`. For the
+journal file, Project Euclid's article page shows "Rights: Copyright © 2017 Adam
+Mickiewicz University" and names no license (https://doi.org/10.7169/facm/1583,
+read 2026-10-02); for the arXiv file, the arXiv record names arXiv's
+non-exclusive distribution license (arXiv:1510.01610); every other right is
+reserved for both. The statements consumed below carry the same numbers and
+wording in both versions, except that the proof of Lemma 2.4 says "any integer
+m" in v4 and "any odd integer m" in print. Neither file prints a usage notice.
 
 Rozier's other items cited in the corpus are different sources: the
 parity-sequences paper (Integers 19 (2019), A8; arXiv:1805.00133) is not

@@ -7,6 +7,7 @@ desc: |
   a denominator with constant term 1, the normalization L172 cites.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T15:23:06Z
 updated: 2026-09-09T19:02:04Z
 ---
@@ -43,8 +44,10 @@ PDF page n − 334). Page 335 carries the imprint "Acta mathematica. 30.
 Imprimé le 23 novembre 1906" and page 369 "Imprimé le 4 décembre 1906".
 The OCR text layer is unreliable for formulas and accents, so the passage
 below was read on the page images. The pages carry no usage notice and no
-license is inferred. Springer's copy of the same DOI was not reachable by the
-fetch used here.
+license is inferred. The Crossref record carries no license field, and the
+publisher's page could not be read on 2026-10-02 (DOI 10.1007/BF02418579);
+the term is unstated. Springer's copy of the same DOI was not reachable by
+the fetch used here.
 
 ## Digest and reading status
 

@@ -12,6 +12,7 @@ desc: |
   claims checked, no proof checked.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-22T11:41:29Z
 updated: 2026-09-22T11:41:29Z
 ---

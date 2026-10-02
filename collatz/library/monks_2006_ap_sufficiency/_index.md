@@ -6,6 +6,7 @@ desc: |
   for the 3x+1, divergent-orbit and nontrivial-cycle conjectures.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T14:08:18Z
 updated: 2026-09-09T19:02:04Z
 ---
@@ -29,8 +30,10 @@ Inspected version: the
 (11 pages, PDF dated 11 August 2005; page numbers below refer to it). Held as
 [monks_2006_ap_sufficiency.pdf](monks_2006_ap_sufficiency.pdf): 226,333 bytes,
 SHA-256 `08b71214f38860e8d9f20b721b79746a4c713c5e02be41d7b3c492825a94ec3c`.
-The version of record was not inspected. No redistribution license has been
-verified.
+The file prints no notice; the hosting site's only rights statement is its
+footer "Copyright © Kenneth G. Monks", with no grant
+(https://monks.scranton.edu/, read 2026-10-02). The version of record was not
+inspected. No redistribution license has been verified.
 
 ## Digest and reading status
 

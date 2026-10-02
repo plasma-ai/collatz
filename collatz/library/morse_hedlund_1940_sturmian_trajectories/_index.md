@@ -11,6 +11,7 @@ desc: |
   complexity theorem is cited to the 1938 paper, not printed here.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T20:49:41Z
 updated: 2026-09-09T20:49:41Z
 ---
@@ -80,7 +81,9 @@ SHA-256
 `031b351c93be7a785209335c15adfe703597b924798906436de398e416a5d15b`, the
 only identity of the edition read. The scan carries an OCR text layer that
 garbles formulas and Greek letters; every statement below was read on the page
-images. The pages read carry no printed usage notice.
+images. The pages read carry no printed usage notice. The Crossref record
+carries no license field, and the publisher's page could not be read on
+2026-10-02 (DOI 10.2307/2371431); the term is unstated.
 
 Distinct from the companion paper
 [[library/morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938), Symbolic Dynamics]],

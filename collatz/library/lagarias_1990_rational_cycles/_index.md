@@ -5,6 +5,7 @@ desc: |
   Periodic parity words determine rational cycles; integrality remains a separate divisibility constraint.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -29,4 +30,12 @@ The introduction explains how clearing a cycle's common denominator connects rat
 
 For integer-cycle research, the useful boundary is between constructing a rational periodic point and proving it integral and positive. The first is guaranteed by the parity-word theorem; the latter conditions still require arithmetic restrictions. Rational cycles alone do not refute or settle the positive-integer conjecture.
 
-The exact [primary PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf) is the journal scan, 11 PDF pages. No redistribution grant was verified. Held as [lagarias_1990_rational_cycles.pdf](lagarias_1990_rational_cycles.pdf): 2,559,375 bytes, SHA-256 `7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005`.
+The exact [primary PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf) is
+the journal scan, 11 PDF pages. Held as
+[lagarias_1990_rational_cycles.pdf](lagarias_1990_rational_cycles.pdf):
+2,559,375 bytes, SHA-256
+`7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005`. At the
+card's first filing no redistribution grant had been verified; IMPAN's
+article page, read on 2026-10-02, offers the PDF "Free download under CC-BY
+license", no version named (https://doi.org/10.4064/aa-56-1-33-53), and that
+page grant decides the term.

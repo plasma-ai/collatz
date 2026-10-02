@@ -397,7 +397,10 @@ labels in their filenames and headings. The source digest links its result
 pages; a result has one canonical statement and proof discussion, linked from
 its consumers rather than duplicated. A held source file — a downloaded paper or
 an upstream archive — is described on its source card (`_index.md`) by what it
-is, the URL it was fetched from and the retrieval date where known. The card
+is, the URL it was fetched from, the retrieval date where known, and the license
+or usage terms observed for it: a `license` frontmatter term per held file, with
+the place the term was read stated in the card's text
+(`collatz/library/_index.md` "Holding policy" gives the vocabulary). The card
 carries no SHA-256 line: Git LFS records the size and SHA-256 of every held PDF
 and every file over 1 MB in its pointer, a smaller held file is identified by
 its path, and result pages and consumers link the source card instead of

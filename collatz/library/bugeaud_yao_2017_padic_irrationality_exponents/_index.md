@@ -7,6 +7,7 @@ desc: |
   included.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -26,7 +27,9 @@ updated: 2026-09-05T00:54:50Z
 The copy's URL and retrieval date were not recorded. Held as
 [bugeaud_yao_2017_padic_irrationality_exponents.pdf](bugeaud_yao_2017_padic_irrationality_exponents.pdf):
 363,465 bytes, SHA-256
-`e8f906e6fc16fa33e497792e3e6a42e44aff865cbb18bf7be2ffa51ba7c85143`.
+`e8f906e6fc16fa33e497792e3e6a42e44aff865cbb18bf7be2ffa51ba7c85143`. The file is
+a preprint typescript that prints no copyright or license statement, and no
+publisher edition is held; the term is unstated.
 
 ## Digest and reading status
 

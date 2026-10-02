@@ -4,6 +4,7 @@ desc: |
   Simultaneous Mahler equations in independent bases force rationality.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -27,7 +28,10 @@ The earlier [arXiv:1303.2019v1](https://arxiv.org/abs/1303.2019v1) has the title
 No redistribution license was established. Held as
 [adamczewski_bell_2017_mahler_functions.pdf](adamczewski_bell_2017_mahler_functions.pdf):
 1,196,448 bytes, SHA-256
-`88085d79ade16fc9ac9de098a2f3101b6d2fc4e21f15d1f25b6b2b4f24b84ff8`.
+`88085d79ade16fc9ac9de098a2f3101b6d2fc4e21f15d1f25b6b2b4f24b84ff8`. No notice is
+printed in the file, and the journal's article page states no copyright or
+license term (https://journals.sns.it/index.php/annaliscienze/article/view/574,
+read 2026-10-02); the term is unstated.
 
 Read status: **claims checked** for Definition 1.1, the independence convention,
 and Theorem 1.3 (published pp. 1303 and 1306); proofs not verified. The

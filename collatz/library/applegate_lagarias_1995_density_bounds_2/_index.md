@@ -5,6 +5,7 @@ desc: |
   Table 4.1's numerical values through congruence level 9.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-17T00:52:45Z
 ---
@@ -36,8 +37,9 @@ PDF page 1 (zero-based index 0). The copy's URL and retrieval date were not
 recorded. Held as
 [applegate_lagarias_1995_density_bounds_2.pdf](applegate_lagarias_1995_density_bounds_2.pdf):
 1,050,578 bytes, SHA-256
-`2ab512965be88413a1df8a00e94dcef738e152279610c72363066ecfee0eef81`.
-No alternate edition or external erratum check is recorded.
+`2ab512965be88413a1df8a00e94dcef738e152279610c72363066ecfee0eef81`. Page 1
+prints "©1995 American Mathematical Society"; no license is stated. No alternate
+edition or external erratum check is recorded.
 
 ## Extracted historical table
 

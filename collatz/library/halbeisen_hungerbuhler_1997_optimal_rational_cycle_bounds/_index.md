@@ -5,6 +5,7 @@ desc: |
   rational Collatz cycle in terms of its minimum.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-11T06:30:10Z
 ---
@@ -34,10 +35,11 @@ Halbeisen and Norbert Hungerbühler. The copy's URL and retrieval date were not
 recorded. Held as
 [halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf](halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf):
 216,615 bytes, SHA-256
-`73b79d1fb89c6a766807dbefca40964757d8f06e0e068831fb6499eceb67e553`.
-The bibliographic journal range below is distinct from the
-pagination visible in this copy: the inspected pages are numbered 1, 2 and 3.
-An exact correspondence to individual journal pages has not been verified.
+`73b79d1fb89c6a766807dbefca40964757d8f06e0e068831fb6499eceb67e553`. The file is
+a preprint rendering that prints no notice, and no publisher edition is held;
+the term is unstated. The bibliographic journal range below is distinct from the
+pagination visible in this copy: the inspected pages are numbered 1, 2 and 3. An
+exact correspondence to individual journal pages has not been verified.
 
 The counting-function recursion is display **(2)** on printed author-copy
 page 2 (PDF page 2, zero-based index 1), in Section 2, “Auxiliary results.”

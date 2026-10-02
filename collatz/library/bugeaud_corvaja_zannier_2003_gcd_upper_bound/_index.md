@@ -5,6 +5,7 @@ desc: |
   b^n-1) < exp(epsilon n) via the Schmidt subspace theorem.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-25T02:26:23Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -27,7 +28,9 @@ updated: 2026-09-17T09:26:49Z
 The copy's URL and retrieval date were not recorded. Held as
 [bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf](bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf):
 108,570 bytes, SHA-256
-`e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`.
+`e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`. The file is
+the authors' four-page preprint, not the journal edition, and prints no notice;
+no publisher page applies, and the term is unstated.
 
 ## Digest and reading status
 

@@ -5,6 +5,7 @@ desc: |
   signed predecessor bound; its statement and counting conventions are extracted.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T11:20:34Z
 ---
@@ -39,8 +40,10 @@ The canonical PDF is the held journal version, with 16 file pages. The copy's
 URL and retrieval date were not recorded. Held as
 [applegate_lagarias_1995_density_bounds_1.pdf](applegate_lagarias_1995_density_bounds_1.pdf):
 1,344,584 bytes, SHA-256
-`9bc0d367b297607f8f080faf0dd43a9edf7b6f6cd7650a4afb0ce3eae0f3ebd6`.
-No alternate edition or erratum comparison is recorded.
+`9bc0d367b297607f8f080faf0dd43a9edf7b6f6cd7650a4afb0ce3eae0f3ebd6`. Page 1
+prints "©1995 American Mathematical Society", quoted as printed; the card
+infers no license from it. No alternate edition or erratum comparison is
+recorded.
 
 ## Extracted result and use
 

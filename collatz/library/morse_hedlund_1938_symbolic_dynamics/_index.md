@@ -11,6 +11,7 @@ desc: |
   two-sided trajectories.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T20:49:41Z
 updated: 2026-09-09T20:49:41Z
 ---
@@ -52,7 +53,9 @@ SHA-256
 `3ea0c0d775c4d4ed9bbd3e02add7217186d4396d47bca4be81a3d71b1e31aa9d`, the
 only identity of the edition read. The scan's OCR text layer garbles formulas;
 the statements below were read on the page images. The pages read carry no
-printed usage notice.
+printed usage notice. The Crossref record carries no license field, and the
+publisher's page could not be read on 2026-10-02 (DOI 10.2307/2371264); the term
+is unstated.
 
 This card exists because the sequel
 [[library/morse_hedlund_1940_sturmian_trajectories/_index|Morse–Hedlund (1940)]]

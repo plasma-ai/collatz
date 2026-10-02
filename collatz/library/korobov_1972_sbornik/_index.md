@@ -12,6 +12,9 @@ desc: |
   located in both.
 tags: []
 sources: []
+license:
+  korobov_1972_sbornik_english.pdf: reserved
+  korobov_1972_sbornik_russian.pdf: reserved
 created: 2026-09-09T20:39:32Z
 updated: 2026-09-09T20:39:32Z
 ---
@@ -69,6 +72,10 @@ copies are the Math-Net.Ru full texts:
   [korobov_1972_sbornik_russian.pdf](korobov_1972_sbornik_russian.pdf):
   1,170,854 bytes, SHA-256
   `f8d0864657963a0cb862756415d3a92b25c102867ff963044e92db15075b9987`.
+  Math-Net.Ru's terms page states that its materials are "fully copyrighted"
+  and that reproduction requires written permission, naming no license
+  (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
+  2026-10-02).
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=3253&what=fullteng&option_lang=eng`),
   18 page images (printed 659–676; PDF page n is printed page n + 658), OCR

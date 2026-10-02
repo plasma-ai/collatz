@@ -5,6 +5,7 @@ desc: |
   Abel/Schroder functional equations that decision requires.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -26,7 +27,8 @@ The first page prints the DOI `10.1051/proc/201446008`
 were not recorded. Held as
 [zdun_2014_embedding_problem_iteration.pdf](zdun_2014_embedding_problem_iteration.pdf):
 411,333 bytes, SHA-256
-`0ab9d453b3d71bbf04e07ba51cd6459ffaa5064a54a949994e6b1ebe7122988d`.
+`0ab9d453b3d71bbf04e07ba51cd6459ffaa5064a54a949994e6b1ebe7122988d`. Page 1
+prints "© EDP Sciences, SMAI 2014"; no license is stated.
 
 ## Digest and reading status
 

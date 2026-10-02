@@ -5,6 +5,7 @@ desc: |
   1, for every theta > log 3 / log 4.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T06:52:17Z
 ---
@@ -35,11 +36,14 @@ were inspected on the primary page images.
 
 Held as [korec_1994_density_estimate.pdf](korec_1994_density_estimate.pdf):
 383,521 bytes, SHA-256
-`3111bcc638a563fa4395d8a090a4b563116f1ffe30aee136f6e24a76d4d97c77`.
-Theorem 1, display (2), is on journal page 85 (PDF page 2, index 1), together
-with the map, iteration, domain and asymptotic-density definitions needed to
-state it. Its proof begins on page 87 and ends on page 88 (PDF pages 4–5,
-indices 3–4). These are location checks; they do not verify the proof.
+`3111bcc638a563fa4395d8a090a4b563116f1ffe30aee136f6e24a76d4d97c77`. The
+repository cover (PDF page 1) prints "© Mathematical Institute of the Slovak
+Academy of Sciences, 1994" and journal page 85 (PDF page 2) prints "©1994",
+quoted as printed; the card infers no license from them. Theorem 1, display
+(2), is on journal page 85 (PDF page 2, index 1), together with the map,
+iteration, domain and asymptotic-density definitions needed to state it. Its
+proof begins on page 87 and ends on page 88 (PDF pages 4–5, indices 3–4). These
+are location checks; they do not verify the proof.
 
 ## Digest and reading status
 

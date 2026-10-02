@@ -11,6 +11,7 @@ desc: |
   set of Hausdorff dimension in (0, 1) (Theorem 1.3).
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T18:13:31Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -44,8 +45,9 @@ inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
 16 Oct 2022". Held as
 [ying_zheng_2022_bounded_remainder.pdf](ying_zheng_2022_bounded_remainder.pdf):
 234,405 bytes, SHA-256
-`d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44`. The
-copy carries no printed usage notice.
+`d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:2210.08441),
+every other right reserved. The copy carries no printed usage notice.
 
 ## Digest and reading status
 

@@ -5,6 +5,7 @@ desc: |
   frontier of the Diophantine exclusion ladder.
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -26,7 +27,9 @@ the file is arXiv's PDF of v3 (`https://arxiv.org/pdf/2201.00406v3`); the copy's
 retrieval date was not recorded. Held as
 [hercher_2023_no_mcycles_91.pdf](hercher_2023_no_mcycles_91.pdf):
 236,361 bytes, SHA-256
-`fe86c84a776dc7b9362e94c55c0f99914507b0909aa5f0a91fe07cf33da628f4`.
+`fe86c84a776dc7b9362e94c55c0f99914507b0909aa5f0a91fe07cf33da628f4`. The
+arXiv record for v3 states the Creative Commons Attribution 4.0 license
+(https://creativecommons.org/licenses/by/4.0/).
 
 ## Digest and reading status
 

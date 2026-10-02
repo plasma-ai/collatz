@@ -9,6 +9,7 @@ desc: |
   applications remain unchecked.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -34,20 +35,23 @@ and its exact examined inputs.
 The holding is recorded as a 24-page publisher-supplied copy. Held as
 [laurent_2008_two_logs_interpolation_ii.pdf](laurent_2008_two_logs_interpolation_ii.pdf):
 255,863 bytes, SHA-256
-`c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1`.
-The title-page header identifies Michel Laurent, the exact title, and
-Acta Arithmetica 133.4 (2008). The retained independent review covered
-only PDF pages 1-4 (printed 325-328). The full 24-page extent, ending page
-348, DOI and publisher/download/license assertions are inherited holding
-metadata; that review did not independently verify them.
+`c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1`. Page 1
+prints "© Instytut Matematyczny PAN, 2008"; the publisher's page grant recorded
+below decides over that printed line. The title-page header identifies Michel
+Laurent, the exact title, and Acta Arithmetica 133.4 (2008). The retained
+independent review covered only PDF pages 1-4 (printed 325-328). The full
+24-page extent, ending page 348, DOI and publisher/download/license assertions
+are inherited holding metadata; that review did not independently verify them.
 
 [Publisher article record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/133/4/82485/linear-forms-in-two-logarithms-and-interpolation-determinants-ii)
 and [DOI 10.4064/aa133-4-3](https://doi.org/10.4064/aa133-4-3).
 The acquisition record quotes the publisher's [download link](https://www.impan.pl/shop/en/publication/transaction/download/product/82485)
-as labeled "Free download under CC-BY license". That observed article-page label
-does not specify a license version; complete license terms and public
-redistribution clearance are not inferred from it. This is a research holding
-under the library's source policy. The source bytes are unchanged.
+as labeled "Free download under CC-BY license". At the card's first filing that
+label, which names no license version, was not read as a redistribution grant;
+the publisher's article page, read on 2026-10-02, grants the same "Free download
+under CC-BY license", no version named, and the page grant decides over the
+printed copyright line. This is a research holding under the library's source
+policy. The source bytes are unchanged.
 
 ## Digest and reading status
 

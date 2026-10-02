@@ -8,6 +8,7 @@ desc: |
   repeated to length exactly q_{k+1} + q_k − 2.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T15:13:08Z
 updated: 2026-09-09T19:02:04Z
 ---
@@ -53,8 +54,9 @@ the preprint. Held as
 [berthe_holton_zamboni_2006_initial_powers.pdf](berthe_holton_zamboni_2006_initial_powers.pdf):
 318,900 bytes, SHA-256
 `1884429470f3349cda18aee0fa485eac4f0c15ae221209ad322f8e964f8b2993`. The
-copy carries no printed usage notice, and no redistribution license has
-been verified.
+copy carries no printed usage notice, and no redistribution license has been
+verified; as an author preprint it has no publisher page, and its term is
+unstated.
 
 ## Digest and reading status
 

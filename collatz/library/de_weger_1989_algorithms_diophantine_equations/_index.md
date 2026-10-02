@@ -7,6 +7,7 @@ desc: |
   S-unit inequality chapter that quotes Tijdeman's gap theorem.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T15:23:06Z
 updated: 2026-09-23T04:54:45Z
 ---

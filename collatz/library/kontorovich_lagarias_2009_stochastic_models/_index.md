@@ -6,6 +6,7 @@ desc: |
   predict from what they prove.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-17T16:43:23Z
 ---

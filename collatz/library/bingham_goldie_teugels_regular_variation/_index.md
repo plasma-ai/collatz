@@ -11,6 +11,7 @@ desc: |
   read on the page images; the rest of the book is not held.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:49:41Z
 updated: 2026-09-09T20:49:41Z
 ---

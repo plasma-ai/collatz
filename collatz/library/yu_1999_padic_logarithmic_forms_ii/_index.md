@@ -11,6 +11,7 @@ desc: |
   member. Journal PDF held; claims checked, no proof read.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -33,10 +34,9 @@ the author's affiliation (Hong Kong). The held file is the journal's PDF in
 the Polish digital mathematics library,
 `https://matwbn.icm.edu.pl/ksiazki/aa/aa89/aa8944.pdf`, fetched 2026-09-21;
 the publisher's article page for the DOI offers the article as an open-access
-download under a CC-BY license. It has 42 PDF pages carrying the printed
-pages 337–378, with a
-text layer (a dvipdfm rendering of the typeset text, not a bitmap scan). Held
-as
+download under a CC-BY license, no version named (read 2026-10-02). It has 42
+PDF pages carrying the printed pages 337–378, with a text layer (a dvipdfm
+rendering of the typeset text, not a bitmap scan). Held as
 [yu_1999_padic_logarithmic_forms_ii.pdf](yu_1999_padic_logarithmic_forms_ii.pdf):
 400,952 bytes, SHA-256
 `5caa9d90742661045332e15ac4b38f03eeff82c41b341f6b01ea5f90648c068d`.

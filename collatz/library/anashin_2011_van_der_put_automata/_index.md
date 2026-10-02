@@ -6,6 +6,7 @@ desc: |
   finite-state.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:26:23Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -39,11 +40,13 @@ mentioned below has not been inspected; its pagination is not used here.
 Held as
 [anashin_2011_van_der_put_automata.pdf](anashin_2011_van_der_put_automata.pdf):
 192,921 bytes, SHA-256
-`5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219`.
-The finiteness criterion is **Theorem 4.2 (Automata finiteness criterion)**,
-manuscript page 7, PDF page 7 (index 6). The
-[[library/anashin_2011_van_der_put_automata/theorem_4_2|canonical extraction records
-both directions, the coefficient conditions and the source conventions]].
+`5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1112.5089), every
+other right reserved. The finiteness criterion is **Theorem 4.2 (Automata
+finiteness criterion)**, manuscript page 7, PDF page 7 (index 6). The
+[[library/anashin_2011_van_der_put_automata/theorem_4_2|canonical extraction
+records both directions, the coefficient conditions and the source
+conventions]].
 
 ## Digest and reading status
 

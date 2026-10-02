@@ -5,6 +5,7 @@ desc: |
   Higher-rank measure rigidity and the distinction between small exceptional sets and no exceptional points.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -28,7 +29,10 @@ December 22, 2006, with journal pagination. The
 The inspected version is retained unchanged. Held as
 [einsiedler_katok_lindenstrauss_2006_littlewood.pdf](einsiedler_katok_lindenstrauss_2006_littlewood.pdf):
 441,125 bytes, SHA-256
-`8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36`.
+`8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36`. The arXiv
+abstract page reads "assumed 1991-2003 license"
+(https://arxiv.org/abs/math/0612721v1, read 2026-10-02): arXiv's assumed
+license, every other right reserved.
 
 **Read status: claims checked for Theorem 1.3 and Corollary 1.4, p. 515,
 and Theorem 1.5, p. 516**, with the definitions in Section 1.2. Their proofs

@@ -10,6 +10,7 @@ desc: |
   checked on the page images; proofs not verified.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-22T09:30:58Z
 ---

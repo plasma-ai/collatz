@@ -4,6 +4,7 @@ desc: |
   Finite automata and Perron eigenvalues for intersections of multiplicative 3-adic Cantor translates.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -27,7 +28,9 @@ translates of 3-adic Cantor sets*, Journal of Fractal Geometry 1 (2014),
 The inspected version is retained unchanged. Held as
 [abram_lagarias_2014_3adic_cantor_intersections.pdf](abram_lagarias_2014_3adic_cantor_intersections.pdf):
 372,071 bytes, SHA-256
-`9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a`.
+`9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1308.3133),
+every other right reserved.
 
 ## Digest and reading status
 

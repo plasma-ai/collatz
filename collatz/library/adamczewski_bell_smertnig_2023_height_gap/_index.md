@@ -4,6 +4,7 @@ desc: |
   Five coefficient-height classes and the regularity threshold for Mahler series.
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---

@@ -12,6 +12,7 @@ desc: |
   PDF held; Theorems 1–5 claims checked.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-22T11:41:29Z
 updated: 2026-09-22T11:41:29Z
 ---

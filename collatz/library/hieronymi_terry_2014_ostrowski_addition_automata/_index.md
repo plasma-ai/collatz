@@ -5,6 +5,7 @@ desc: |
   is recognizable by a finite automaton.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-13T19:28:50Z
 ---
@@ -33,7 +34,9 @@ cited below is a separate, unexamined edition; identical text or pagination is
 not asserted. The held file has 17 file pages. Held as
 [hieronymi_terry_2014_ostrowski_addition_automata.pdf](hieronymi_terry_2014_ostrowski_addition_automata.pdf):
 156,617 bytes, SHA-256
-`443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb`.
+`443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1407.7000), every
+other right reserved.
 
 ## Digest and reading status
 

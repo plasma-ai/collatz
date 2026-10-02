@@ -5,6 +5,7 @@ desc: |
   Rational preservation by the Collatz autoconjugacy as an exact periodicity interface.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -28,7 +29,10 @@ pagination. No explicit redistribution license was established for this copy.
 Held as
 [monks_yazinski_2004_autoconjugacy.pdf](monks_yazinski_2004_autoconjugacy.pdf):
 172,339 bytes, SHA-256
-`3fcf49c2e0a24a65c6ed11cd25d34964e4949e26e6a381181c5e6d6ae31ed7e1`.
+`3fcf49c2e0a24a65c6ed11cd25d34964e4949e26e6a381181c5e6d6ae31ed7e1`. The file
+prints no notice; the hosting site's only rights statement is its footer
+"Copyright © Kenneth G. Monks", with no grant (https://monks.scranton.edu/,
+read 2026-10-02).
 
 **Read status: claims checked** for Theorem 2.1, including its final
 positive-integer clause, with the definitions in Sections 1–2 read. The proof

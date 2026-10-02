@@ -6,6 +6,7 @@ desc: |
   constraints.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T09:58:25Z
 ---
@@ -33,8 +34,9 @@ The PDF has 30 file pages; the inspected printed page numbers agree with
 the one-based file pages. Held as
 [palojarvi_seppala_2022_padic_linear_form.pdf](palojarvi_seppala_2022_padic_linear_form.pdf):
 344,457 bytes, SHA-256
-`af85e0636d4e569a75808276d9b068c0e252a3d3796203cc68d5309cdd0a50e2`.
-No other edition or erratum has been inspected.
+`af85e0636d4e569a75808276d9b068c0e252a3d3796203cc68d5309cdd0a50e2`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:2107.00971),
+every other right reserved. No other edition or erratum has been inspected.
 
 ## Digest and reading status
 

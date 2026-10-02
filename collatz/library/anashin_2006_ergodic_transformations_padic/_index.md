@@ -5,6 +5,7 @@ desc: |
   1-Lipschitz transformations of Z_p, in Mahler and van der Put coordinates.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:26:23Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -26,7 +27,10 @@ so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/math/0602083v1`); the
 copy's retrieval date was not recorded. Held as
 [anashin_2006_ergodic_transformations_padic.pdf](anashin_2006_ergodic_transformations_padic.pdf):
 309,941 bytes, SHA-256
-`df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4`.
+`df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4`. The arXiv
+abstract page reads "assumed 1991-2003 license"
+(https://arxiv.org/abs/math/0602083v1, read 2026-10-02): arXiv's assumed
+license, every other right reserved.
 
 ## Digest and reading status
 

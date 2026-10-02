@@ -4,6 +4,10 @@ desc: |
   Multivariate Mahler methods with an explicit main-paper/addendum version seam.
 tags: []
 sources: []
+license:
+  adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf: unstated
+  adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf: CC-BY-4.0
+  adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf: unstated
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -40,14 +44,18 @@ established. The final main text has 68 pages and is internally dated
 addendum has 7 pages. Held as
 [adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf](adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf):
 404,374 bytes, SHA-256
-`0ae48e8bf96f84b18f573788a9a6867775510e8bb18d23a67dc47df2d3919526`. The
-historical [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1),
-15 December 2020, is retained unchanged under its
-[CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/). Held as
+`0ae48e8bf96f84b18f573788a9a6867775510e8bb18d23a67dc47df2d3919526`. Neither the
+final main text nor the addendum prints a copyright or license statement, and
+the author's page states no terms
+(https://boris-adamczewski.perso.math.cnrs.fr/?page_id=45, read 2026-10-02); as
+author copies, not the journal edition, their terms are unstated. The
+historical [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1), 15
+December 2020, is retained unchanged under its [CC BY 4.0
+license](https://creativecommons.org/licenses/by/4.0/). Held as
 [adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf):
 658,301 bytes, SHA-256
-`36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e`.
-**That preprint is not the final main article or the addendum.**
+`36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e`. **That
+preprint is not the final main article or the addendum.**
 
 Read status: **unread** for main theorem consumption. The final abstract,
 contents, and addendum opening page were inspected; no multivariate theorem

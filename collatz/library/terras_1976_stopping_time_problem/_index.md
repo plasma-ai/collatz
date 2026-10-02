@@ -5,6 +5,7 @@ desc: |
   0 -- almost every n stops; the parity-vector engine's founding paper.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-11T01:52:43Z
 ---
@@ -39,7 +40,9 @@ of the first and last sheets belong to neighboring articles. The copy's URL and
 retrieval date were not recorded. Held as
 [terras_1976_stopping_time_problem.pdf](terras_1976_stopping_time_problem.pdf):
 646,395 bytes, SHA-256
-`2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89`.
+`2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89`. IMPAN's
+article page offers the PDF "Free download under CC-BY license", no version
+named (https://doi.org/10.4064/aa-30-3-241-252, read 2026-10-02).
 
 ## Digest and reading status
 

@@ -11,6 +11,7 @@ desc: |
   imported into a claim.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T17:55:36Z
 updated: 2026-09-09T19:05:06Z
 ---

@@ -9,6 +9,7 @@ desc: |
   read.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T14:08:18Z
 updated: 2026-09-22T19:22:22Z
 ---

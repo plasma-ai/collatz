@@ -12,6 +12,9 @@ desc: |
   no recurrence function here.
 tags: []
 sources: []
+license:
+  lothaire_2002_algebraic_combinatorics_words.pdf: reserved
+  lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf: unstated
 created: 2026-09-09T20:49:41Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -83,15 +86,19 @@ same page, fetched 2026-09-21 and converted to PDF with Ghostscript 10.07.1;
 the PostScript container is not held. Held as
 [lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf](lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf):
 345,051 bytes, SHA-256
-`5602f46d75d51f4b4c2d731eb25fadf5502c76db285463e6c0d5c560bfe4c782`. The PDF
-has 39 pages, paginated 1–39, with the same defective text layer as the
-chapter 2 file (the letter "c" and the fi and fl ligatures are dropped, the
-fonts being dvips bitmaps), so it must be read on the page images. Theorem
-1.3.13 and Proposition 1.3.14 sit on chapter file page 19, and the notes on
-page 38 attribute Theorem 1.3.13 to Coven and Hedlund (1973); these locators
-were found in the text layer when the file was filed, and nothing of the
-chapter has been read: chapter 1 is unread. No other chapter of the book is
-held.
+`5602f46d75d51f4b4c2d731eb25fadf5502c76db285463e6c0d5c560bfe4c782`. For the
+chapter 2 file, the publisher's book page shows "© Cambridge University Press
+2002" and names no license (https://doi.org/10.1017/CBO9781107326019, read
+2026-10-02), so its term is reserved; the chapter 1 file is a pre-publication
+rendering with no title or copyright page, and the hosting page states no terms
+(http://www-igm.univ-mlv.fr/~berstel/Lothaire/, read 2026-10-02), so its term is
+unstated. The PDF has 39 pages, paginated 1–39, with the same defective text
+layer as the chapter 2 file (the letter "c" and the fi and fl ligatures are
+dropped, the fonts being dvips bitmaps), so it must be read on the page images.
+Theorem 1.3.13 and Proposition 1.3.14 sit on chapter file page 19, and the notes
+on page 38 attribute Theorem 1.3.13 to Coven and Hedlund (1973); these locators
+were found in the text layer when the file was filed, and nothing of the chapter
+has been read: chapter 1 is unread. No other chapter of the book is held.
 
 ## Digest and reading status
 

@@ -6,6 +6,7 @@ desc: |
   the effective test for integer cycles of a given length.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T14:08:18Z
 updated: 2026-09-09T19:02:04Z
 ---
@@ -48,7 +49,9 @@ Tutte le copie di questo documento devono riportare questo avvertimento."
 (Use and printing of this digital document are freely permitted for
 purposes of research and study. Its use for commercial purposes is not
 permitted. All copies of this document must carry this notice.) The card
-records the notice as printed and infers no license from it.
+records the notice as printed and infers no license from it. The article pages
+print no copyright line, and the publisher's page was not found; the term is
+unstated.
 
 ## Digest and reading status
 

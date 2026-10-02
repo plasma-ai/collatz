@@ -5,6 +5,7 @@ desc: |
   functional-equation structure behind the contracts-on-average heuristic.
 tags: []
 sources: []
+license: unstated
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -24,7 +25,9 @@ updated: 2026-09-05T00:54:50Z
 The copy's URL and retrieval date were not recorded. Held as
 [chamberland_2015_averaging_structure.pdf](chamberland_2015_averaging_structure.pdf):
 133,022 bytes, SHA-256
-`9af4ec6034c169773f3b021a7e64a8b53ab0744691f90ec1b325c8f6123d5e3e`.
+`9af4ec6034c169773f3b021a7e64a8b53ab0744691f90ec1b325c8f6123d5e3e`. The file
+is the author's 2014 manuscript from his own site, not the journal edition,
+and prints no notice; no publisher page applies, and the term is unstated.
 
 ## Digest and reading status
 

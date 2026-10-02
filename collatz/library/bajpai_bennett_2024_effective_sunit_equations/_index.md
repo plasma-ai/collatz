@@ -4,6 +4,7 @@ desc: |
   Effective projective height bounds for nondegenerate five-term S-unit equations with at most three places.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -29,7 +30,9 @@ the theorem numbering used here.
 The inspected version is retained unchanged. Held as
 [bajpai_bennett_2024_effective_sunit_equations.pdf](bajpai_bennett_2024_effective_sunit_equations.pdf):
 374,531 bytes, SHA-256
-`be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be`.
+`be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:2308.05162),
+every other right reserved.
 
 ## Digest and reading status
 

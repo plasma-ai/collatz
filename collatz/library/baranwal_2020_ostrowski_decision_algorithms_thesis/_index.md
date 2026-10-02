@@ -12,6 +12,7 @@ desc: |
   Theorem 1.3 and Chapter 2 claims checked.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-22T07:21:13Z
 updated: 2026-09-22T07:21:13Z
 ---

@@ -5,6 +5,7 @@ desc: |
   Lagarias 2010 overview, deposited in 2021; map conventions and historical orientation.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -26,7 +27,9 @@ The inspected [primary full text](https://arxiv.org/pdf/2111.02635v1) is
 is not evidence of an updated 2021 survey.
 The inspected version is retained unchanged. Held as
 [lagarias_2010_overview.pdf](lagarias_2010_overview.pdf): 548,762 bytes, SHA-256
-`e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b`.
+`e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:2111.02635),
+every other right reserved.
 
 **Read status: claims checked only for the elementary map conventions in
 Section 1 (PDF p. 1).** The introductory framing was read; other theorems and

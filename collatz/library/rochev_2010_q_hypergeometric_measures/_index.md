@@ -8,6 +8,7 @@ desc: |
   mu = (M - 1)/(1 - M gamma); the integer-forms endgame of sections 4-5.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T15:42:08Z
 updated: 2026-09-09T19:29:37Z
 ---
@@ -39,9 +40,10 @@ asserted. The footnote on page 1 records support by RFBR grant
 28 Jun 2010"); page numbers below refer to it. Held as
 [rochev_2010_q_hypergeometric_measures.pdf](rochev_2010_q_hypergeometric_measures.pdf):
 131,037 bytes, SHA-256
-`1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843`. No
-redistribution license is verified, and the copy carries no printed usage
-notice.
+`1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843`. The
+arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1006.5413), every other right reserved. No redistribution license
+is verified, and the copy carries no printed usage notice.
 
 **Not the arXiv version of the Izvestiya paper.** This note and
 I. P. Rochev, *On linear independence of values of certain q-series*,

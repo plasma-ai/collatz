@@ -6,6 +6,7 @@ desc: |
   the |Lambda| >= H^(-13.3) measure.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -25,7 +26,12 @@ updated: 2026-09-05T00:54:50Z
 The copy's URL and retrieval date were not recorded. Held as
 [wu_2000_linear_independence_thesis.pdf](wu_2000_linear_independence_thesis.pdf):
 2,634,997 bytes, SHA-256
-`b4d6d392f9a71a33053c29aed57d884b41639ee9779d12279eb3268479f8f2c4`.
+`b4d6d392f9a71a33053c29aed57d884b41639ee9779d12279eb3268479f8f2c4`. Page 1
+prints the repository's notice "Il est soumis à la propriété intellectuelle de
+l'auteur. Ceci implique une obligation de citation et de référencement lors de
+l'utilisation de ce document.", quoted as printed (the work is the author's
+intellectual property, to be cited and referenced when used); no license is
+stated.
 
 ## Digest and reading status
 

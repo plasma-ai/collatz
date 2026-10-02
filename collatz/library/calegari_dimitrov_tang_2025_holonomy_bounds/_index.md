@@ -6,6 +6,7 @@ desc: |
   log 2 / log 3 irrationality measures.
 tags: []
 sources: []
+license: CC-BY-4.0
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -27,7 +28,10 @@ the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/2510.04156v1`); the copy's
 retrieval date was not recorded. Held as
 [calegari_dimitrov_tang_2025_holonomy_bounds.pdf](calegari_dimitrov_tang_2025_holonomy_bounds.pdf):
 751,610 bytes, SHA-256
-`5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1`.
+`5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1`. The arXiv
+record for v1 states the Creative Commons Attribution 4.0 license
+(https://creativecommons.org/licenses/by/4.0/); the pages also print
+"Copyright © 2026 by SIAM", recorded here beside it.
 
 ## Digest and reading status
 

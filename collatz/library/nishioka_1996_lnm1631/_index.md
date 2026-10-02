@@ -11,6 +11,7 @@ desc: |
   150-151) is held; Theorem 5.1.7 was not read, so the card is unread.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:45:04Z
 updated: 2026-09-09T22:04:03Z
 ---
@@ -58,8 +59,9 @@ section 5.1 "Regular sequences", the definitions of the q-kernel and of
 q-regular sequences over a commutative Noetherian ring R, the operators
 τ_a s(n) = s(qn + a), and Theorem 5.1.1 (four equivalent forms of
 q-regularity) with the start of its proof. The preview carries no
-printed usage notice. Theorem 5.1.7 lies beyond the preview and was not
-read.
+printed usage notice. The publisher's book page shows that copyright line
+and names no license (https://doi.org/10.1007/BFb0093672, read 2026-10-02).
+Theorem 5.1.7 lies beyond the preview and was not read.
 
 ## Digest and reading status
 

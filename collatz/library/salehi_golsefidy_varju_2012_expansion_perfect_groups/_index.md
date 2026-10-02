@@ -5,6 +5,7 @@ desc: |
   super-approximation theorem for square-free moduli.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-11T09:58:25Z
 ---
@@ -33,7 +34,9 @@ holding; their cause is not established here. The PDF contains 62 pages.
 Held as
 [salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf](salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf):
 654,686 bytes, SHA-256
-`3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68`.
+`3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1108.4900), every
+other right reserved.
 
 The inherited journal citation is *Geom. Funct. Anal.* **22** (2012),
 1832–1891. That publication information has not been independently checked

@@ -9,6 +9,7 @@ desc: |
   8N(log q_K + 1) + 4q_{K+1}(log(N/q_K) + 2) for q_K <= N < q_{K+1}.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T18:11:45Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -38,9 +39,10 @@ record, so no journal version is asserted here. Inspected copy: the arXiv PDF
 (`https://arxiv.org/pdf/1712.03758v1`). Held as
 [beresnevich_leong_2017_inhomogeneous_shifted.pdf](beresnevich_leong_2017_inhomogeneous_shifted.pdf):
 192,982 bytes, SHA-256
-`471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`. Its
-stamp reads "arXiv:1712.03758v1 [math.NT] 11 Dec 2017"; page numbers below
-refer to it. The copy carries no printed usage notice.
+`471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1712.03758),
+every other right reserved. Its stamp reads "arXiv:1712.03758v1 [math.NT] 11 Dec
+2017"; page numbers below refer to it. The copy carries no printed usage notice.
 
 ## Digest and reading status
 

@@ -11,6 +11,7 @@ desc: |
   Theorem 3.9.1. PDF held; expansion and digit bound claims checked.
 tags: []
 sources: []
+license: unstated
 created: 2026-09-09T20:48:36Z
 updated: 2026-09-22T22:14:07Z
 ---
@@ -68,18 +69,20 @@ Universität"; no running head names the journal or the year, and no
 download stamp or license notice is printed. Held as
 [ostrowski_1922_hamburg.pdf](ostrowski_1922_hamburg.pdf): 798,583
 bytes, SHA-256
-`0ae331f562c0183ee5ea2fc2d48690426effe671683bda047b4afd4825653b6b`. The
-note and the reprint are not held. The consumed statement is read in
-its carrier, section 3.9 of the held
+`0ae331f562c0183ee5ea2fc2d48690426effe671683bda047b4afd4825653b6b`. The scan
+prints no notice, and the publisher's page for the article, read on
+2026-10-02, shows no copyright line or license
+(https://link.springer.com/article/10.1007/BF02940581); the term is unstated.
+The note and the reprint are not held. The consumed statement is read in its
+carrier, section 3.9 of the held
 [[library/allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 (2003)]] (Theorem 3.9.1 on page 106 with its proof on pages 106–107, the
-notes on page 126 and the bibliography entry on page 536 of that book),
-which attributes the theorem to this paper; the paper's own form of the
-expansion is located below. The other carriers the
-consumers name, Rockett and Szüsz, *Continued Fractions* (World
-Scientific, 1992), and V. Berthé, *Autour du système de numération
-d'Ostrowski* (Bull. Belg. Math. Soc., 2001), both listed in
-Allouche–Shallit's bibliography, are neither held nor carded.
+notes on page 126 and the bibliography entry on page 536 of that book), which
+attributes the theorem to this paper; the paper's own form of the expansion
+is located below. The other carriers the consumers name, Rockett and Szüsz,
+*Continued Fractions* (World Scientific, 1992), and V. Berthé, *Autour du
+système de numération d'Ostrowski* (Bull. Belg. Math. Soc., 2001), both
+listed in Allouche–Shallit's bibliography, are neither held nor carded.
 
 ## Digest and reading status
 

@@ -6,6 +6,7 @@ desc: |
   power savings.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-25T02:24:57Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -34,10 +35,12 @@ The folder's 2016 identifier does not date this held revision. The earlier
 holding record reports 70 PDF pages. Held as
 [maynard_2016_primes_restricted_digits.pdf](maynard_2016_primes_restricted_digits.pdf):
 693,499 bytes, SHA-256
-`d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a`.
-The earlier record also reports preservation of its original filename and bytes.
-That history, the total page count, publication and provenance metadata, and
-redistribution terms were not verified by the scoped examination below.
+`d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1604.01041),
+every other right reserved. The earlier record also reports preservation of its
+original filename and bytes. That history, the total page count, publication and
+provenance metadata, and redistribution terms were not verified by the scoped
+examination below.
 
 Lemma 10.1 is on printed page 33 (PDF index 32, counting from zero).
 Its immediate notation and definition locations are printed pages 1, 5 and 6

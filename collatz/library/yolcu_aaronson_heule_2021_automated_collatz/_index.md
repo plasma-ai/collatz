@@ -11,6 +11,9 @@ desc: |
   4.10 = CADE Theorem 6); the publisher files were not inspected.
 tags: []
 sources: []
+license:
+  yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf: CC-BY-4.0
+  yolcu_aaronson_heule_2021_automated_collatz_cade.pdf: CC-BY-4.0
 created: 2026-09-09T17:59:59Z
 updated: 2026-09-09T19:05:06Z
 ---
@@ -49,8 +52,11 @@ to the Collatz Conjecture*. Two published versions:
 - Conference version: *Automated Deduction – CADE 28*, Lecture Notes in
   Computer Science **12699**, Springer (2021), 468–484, DOI
   [10.1007/978-3-030-79876-5_27](https://doi.org/10.1007/978-3-030-79876-5_27)
-  (Crossref: published online 5 July 2021; a CC BY 4.0 license is
-  recorded there).
+  (Crossref: published online 5 July 2021; a CC BY 4.0 license is recorded
+  there, and the publisher's chapter page states "Open Access This chapter is
+  licensed under the terms of the Creative Commons Attribution 4.0 International
+  License", https://link.springer.com/chapter/10.1007/978-3-030-79876-5_27, read
+  2026-10-02).
 - Journal version: *Journal of Automated Reasoning* **67** (2023), no. 2,
   article 15, DOI
   [10.1007/s10817-022-09658-8](https://doi.org/10.1007/s10817-022-09658-8)
@@ -78,10 +84,12 @@ notice.
   Held as
   [yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf](yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf):
   997,800 bytes, SHA-256
-  `93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`. This
-  is the long version of which the JAR article is the journal form; the JAR file
-  was not inspected, so its pagination and statement numbering are not verified.
-  Locators read "arXiv page n" and use the arXiv v3 numbering.
+  `93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`. The arXiv
+  record for v3 states the Creative Commons Attribution 4.0 license
+  (https://creativecommons.org/licenses/by/4.0/). This is the long version of
+  which the JAR article is the journal form; the JAR file was not inspected, so
+  its pagination and statement numbering are not verified. Locators read "arXiv
+  page n" and use the arXiv v3 numbering.
 
 The versions number their statements differently (CADE Theorems 1–7;
 arXiv v3 Theorems 2.6–4.10), and the long version contains results the

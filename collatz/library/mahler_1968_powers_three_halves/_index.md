@@ -5,6 +5,7 @@ desc: |
   and the paired integer/fractional-part recurrence (2) under confinement.
 tags: []
 sources: []
+license: reserved
 created: 2026-07-23T19:53:05Z
 updated: 2026-09-17T00:52:45Z
 ---
@@ -39,7 +40,10 @@ edition or erratum has been compared. The copy's URL and retrieval date were not
 recorded. Held as
 [mahler_1968_powers_three_halves.pdf](mahler_1968_powers_three_halves.pdf):
 728,960 bytes, SHA-256
-`a91dd636d2d2c7337cc0aa7056126e369fdde87f5a7b81017e4d866349f7883d`.
+`a91dd636d2d2c7337cc0aa7056126e369fdde87f5a7b81017e4d866349f7883d`. No notice is
+printed on the pages read; the publisher's article page shows "Copyright ©
+Australian Mathematical Society 1968" and names no license
+(https://doi.org/10.1017/S1446788700005371, read 2026-10-02).
 
 The canonical [[library/mahler_1968_powers_three_halves/statement_24|extraction of numbered result (24)]]
 retains the count's domain and eventual qualifier, together with definition

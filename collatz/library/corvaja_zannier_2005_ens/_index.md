@@ -11,6 +11,7 @@ desc: |
   from the Monatshefte height paper.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:24:11Z
 updated: 2026-09-09T20:24:11Z
 ---

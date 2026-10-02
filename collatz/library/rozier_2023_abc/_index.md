@@ -5,6 +5,7 @@ desc: |
   Conditional lower bounds for finite parity patterns with exactly one even term.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---

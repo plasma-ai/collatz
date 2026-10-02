@@ -11,6 +11,9 @@ desc: |
   orbit class. Read in arXiv v2; journal numbering unverified.
 tags: []
 sources: []
+license:
+  mori_2025_collatz_operators_arxiv_v1.pdf: CC-BY-4.0
+  mori_2025_collatz_operators_arxiv_v2.pdf: CC-BY-4.0
 created: 2026-09-09T20:34:51Z
 updated: 2026-09-09T20:34:51Z
 ---
@@ -73,15 +76,16 @@ first version (`https://arxiv.org/pdf/2411.08084v1`): 27 pages, stamp
 "arXiv:2411.08084v1 [math.OA] 12 Nov 2024". Held as
 [mori_2025_collatz_operators_arxiv_v1.pdf](mori_2025_collatz_operators_arxiv_v1.pdf):
 258,401 bytes, SHA-256
-`7f92b4237cf88bec29f686bdf01bba4ef13db60341d5954904729cfe4b3e8829`. The two text
-layers carry the same result labels in the same order through Sections
-2–5, so Corollary 4.1.3, Lemma 4.2.2, Theorem 4.2.7 and Theorem 4.3.10
-name the same statements in both versions. The versions differ at least
-in the abstract (v1's says each operator-theoretic statement "is
-equivalent to the conjecture"; v2's separates the single-operator
-sufficiency from the two equivalences), in the wording of Definitions
-2.3.1 and 3.1.4 and Proposition 3.4.5, and in the bibliography numbers of
-the two Conway textbooks, which are swapped. Neither copy carries a
+`7f92b4237cf88bec29f686bdf01bba4ef13db60341d5954904729cfe4b3e8829`. The arXiv
+record states the Creative Commons Attribution 4.0 license for both versions
+(https://creativecommons.org/licenses/by/4.0/). The two text layers carry the
+same result labels in the same order through Sections 2–5, so Corollary 4.1.3,
+Lemma 4.2.2, Theorem 4.2.7 and Theorem 4.3.10 name the same statements in both
+versions. The versions differ at least in the abstract (v1's says each
+operator-theoretic statement "is equivalent to the conjecture"; v2's separates
+the single-operator sufficiency from the two equivalences), in the wording of
+Definitions 2.3.1 and 3.1.4 and Proposition 3.4.5, and in the bibliography
+numbers of the two Conway textbooks, which are swapped. Neither copy carries a
 printed usage notice on the pages read.
 
 ## Digest and reading status

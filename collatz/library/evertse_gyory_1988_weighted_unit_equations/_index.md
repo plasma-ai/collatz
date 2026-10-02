@@ -8,6 +8,7 @@ desc: |
   (Theorem 1) -- not explicit for n > 2.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T15:15:07Z
 updated: 2026-09-09T19:02:04Z
 ---

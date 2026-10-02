@@ -11,6 +11,7 @@ desc: |
   numbering is unverified.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-09T20:24:11Z
 updated: 2026-09-09T20:24:11Z
 ---
@@ -48,13 +49,14 @@ on arXiv. The inspected copy is the preprint's arXiv file
 (`https://arxiv.org/pdf/1604.04720v1`). Held as
 [pink_ziegler_2018_monatsh.pdf](pink_ziegler_2018_monatsh.pdf): 327,074
 bytes, SHA-256
-`ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723`. It has
-25 pages stamped "arXiv:1604.04720v1 [math.NT] 16 Apr 2016" on page 1, a
-LaTeX file with a reliable text layer; the statements below were read on
-the page image of preprint page 8. The journal version was not inspected:
-every page, section, display and theorem number on this card is the
-preprint's, and the corpus's "eq. (8)" is matched against the preprint
-only. The pages read print no usage notice.
+`ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723`. The arXiv
+record names arXiv's non-exclusive distribution license (arXiv:1604.04720),
+every other right reserved. It has 25 pages stamped "arXiv:1604.04720v1
+[math.NT] 16 Apr 2016" on page 1, a LaTeX file with a reliable text layer; the
+statements below were read on the page image of preprint page 8. The journal
+version was not inspected: every page, section, display and theorem number on
+this card is the preprint's, and the corpus's "eq. (8)" is matched against the
+preprint only. The pages read print no usage notice.
 
 ## Digest and reading status
 

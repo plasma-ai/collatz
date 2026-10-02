@@ -5,6 +5,7 @@ desc: |
   Inverse-tree statistics and branching models; Theorem 6.1 checked in the journal edition.
 tags: []
 sources: []
+license: reserved
 created: 2026-09-05T00:00:00Z
 updated: 2026-09-17T09:26:49Z
 ---
@@ -29,7 +30,9 @@ use the journal edition. No explicit redistribution grant has been verified.
 Held as
 [applegate_lagarias_1995_tree_distribution.pdf](applegate_lagarias_1995_tree_distribution.pdf):
 316,651 bytes, SHA-256
-`cc3df1accda2bf5aa335f31c08215283f3354b4b490c1bfca19baeb98be02390`.
+`cc3df1accda2bf5aa335f31c08215283f3354b4b490c1bfca19baeb98be02390`. Page 1
+prints "© A K Peters, Ltd." with the journal's per-page fee code; no license is
+stated.
 
 **Read status: claims checked for Theorem 6.1 and its defining average in
 Section 6, p. 204**, with the inverse-map and pruning definitions in Sections

@@ -12,6 +12,7 @@ desc: |
   proofs unread.
 tags: []
 sources: []
+license: LicenseRef-CC-BY
 created: 2026-09-22T05:58:28Z
 updated: 2026-09-22T05:58:46Z
 ---
@@ -37,7 +38,9 @@ for his 60th birthday. The held file is the publisher's PDF, fetched
 which the publisher's article page offers as an open-access download under
 a CC-BY license: 27 PDF pages carrying the printed pages 309–335, with a
 text layer. The first page prints "© Instytut Matematyczny PAN, 2007" at
-its foot, and the file carries no other notice. Held as
+its foot, and the file carries no other notice. The page grant, no version
+named (read 2026-10-02), decides over the printed copyright line, recorded here
+beside it. Held as
 [amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf](amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf):
 265,858 bytes, SHA-256
 `71b1f76747dcca9a10f334d25416766936c58d1a767690b62d5abf0a7130207a`.
