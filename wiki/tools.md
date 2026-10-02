@@ -222,8 +222,11 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    must appear in that claim page's `depends_on` — a kernel proof never rides an
    undisclosed input. Compiler assumption: a manifest claim row whose `compiler`
    list is nonempty requires `assumes: compiler` on the card, and the key
-   requires a nonempty list; a row without `compiler` reads as empty, as a row
-   without `depends` does. Backward: every claim-surface declaration there
+   requires a nonempty list. The manifest's shape is checked before the join: a
+   claim row whose `compiler` or `depends` is missing or malformed, a manifest
+   without the `claims` array, or a surfaced declaration without its row is a
+   malformed-manifest finding, and a missing `compiler` is never read as an
+   empty list. Backward: every claim-surface declaration there
    (`Collatz.L<id>.statement|claim|refutation`) belongs to an existing claim
    whose `lean:` pin names one of its own surfaced declarations, and the surface
    must match the claim's status -- the `statement` declaration anchors every

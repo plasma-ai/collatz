@@ -369,15 +369,17 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
     # a lean corpus without its manifest is a finding
     report = lint_references(repo)
     assert any('missing manifest' in issue for issue in report.issues)
-    # a matched manifest (object form) lints clean, with no skip note
+    # a matched manifest lints clean, with no skip note
     manifest = repo / 'lean' / 'Manifest.json'
+    row = {'id': 'L1', 'compiler': [], 'depends': []}
     manifest.write_text(
         json.dumps(
             {
                 'declarations': [
                     {'name': 'Collatz.L1.statement'},
                     {'name': 'Collatz.L1.claim'},
-                ]
+                ],
+                'claims': [row],
             }
         ),
         encoding='utf-8',
@@ -385,8 +387,18 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
     report = lint_references(repo)
     assert report.clean is True, report.issues
     assert [n for n in report.notes if 'machine-local' not in n] == []
-    # a tier-2 claim missing from the manifest is a finding (array form)
-    manifest.write_text(json.dumps(['Collatz.L1.statement']), encoding='utf-8')
+    # a manifest without the claims array is malformed
+    manifest.write_text(
+        json.dumps({'declarations': ['Collatz.L1.statement', 'Collatz.L1.claim']}),
+        encoding='utf-8',
+    )
+    report = lint_references(repo)
+    assert any('claims must be a list' in issue for issue in report.issues)
+    # a tier-2 claim missing from the manifest is a finding
+    manifest.write_text(
+        json.dumps({'declarations': ['Collatz.L1.statement'], 'claims': [row]}),
+        encoding='utf-8',
+    )
     report = lint_references(repo)
     assert any(
         "'Collatz.L1.claim' not in lean/Manifest.json" in issue
@@ -394,24 +406,40 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
     ), report.issues
     # a claim-surface declaration without any claim is a finding;
     # non-surface declarations never require one
+    declared = [
+        'Collatz.L1.statement',
+        'Collatz.L1.claim',
+        'Collatz.L9.statement',
+        'Collatz.Core.aux',
+    ]
     manifest.write_text(
         json.dumps(
-            [
-                'Collatz.L1.statement',
-                'Collatz.L1.claim',
-                'Collatz.L9.statement',
-                'Collatz.Core.aux',
-            ]
+            {
+                'declarations': declared,
+                'claims': [row, {'id': 'L9', 'compiler': [], 'depends': []}],
+            }
         ),
         encoding='utf-8',
     )
     report = lint_references(repo)
     assert any('has no claim L9' in issue for issue in report.issues), report.issues
     assert not any('Collatz.Core.aux' in issue for issue in report.issues)
-    # a malformed manifest is a finding, not a crash
+    # a surfaced declaration without its claim row is malformed
+    manifest.write_text(
+        json.dumps({'declarations': declared, 'claims': [row]}), encoding='utf-8'
+    )
+    report = lint_references(repo)
+    assert any(
+        "'Collatz.L9.statement' has no claim row" in issue for issue in report.issues
+    ), report.issues
+    # the plain declaration array and a malformed object are findings, not
+    # crashes
+    manifest.write_text(json.dumps(['Collatz.L1.statement']), encoding='utf-8')
+    report = lint_references(repo)
+    assert any('expected a JSON object' in issue for issue in report.issues)
     manifest.write_text('{"declarations": 3}', encoding='utf-8')
     report = lint_references(repo)
-    assert any('expected a JSON array' in issue for issue in report.issues)
+    assert any('expected a JSON object' in issue for issue in report.issues)
 
 
 @pytest.mark.parametrize(
@@ -467,8 +495,8 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
                     for leaf in ('statement', 'claim')
                 ],
                 'claims': [
-                    {'id': 'L1', 'depends': []},
-                    {'id': 'L2', 'depends': manifest_deps},
+                    {'id': 'L1', 'compiler': [], 'depends': []},
+                    {'id': 'L2', 'compiler': [], 'depends': manifest_deps},
                 ],
             }
         ),
@@ -569,8 +597,9 @@ def test_manifest_surface_joins_coherently_with_claim_status(
     write_views(tmp_path / 'collatz')
     (tmp_path / 'lean').mkdir()
     names = [f'Collatz.L1.{leaf}' for leaf in declared]
+    row = {'id': 'L1', 'compiler': [], 'depends': []}
     (tmp_path / 'lean' / 'Manifest.json').write_text(
-        json.dumps(names), encoding='utf-8'
+        json.dumps({'declarations': names, 'claims': [row]}), encoding='utf-8'
     )
     # coherent surfaces lint clean; incoherent ones name the offense
     report = lint_references(tmp_path)
@@ -596,26 +625,39 @@ def test_manifest_surface_joins_coherently_with_claim_status(
             'manifest records compiler axioms for L1 but the card lacks assumes:'
             ' compiler',
         ),
-        # the key requires the row's compiler axioms: an empty list, an
-        # absent field, and an absent row are the same finding
+        # the key requires the row's compiler axioms: an empty list is the
+        # finding on the card
         (
             'compiler',
             {'compiler': []},
             'assumes: compiler but lean/Manifest.json records no compiler axiom for L1',
         ),
+        # an absent field and an absent row are malformed-manifest findings,
+        # never an empty list
         (
             'compiler',
             {},
-            'assumes: compiler but lean/Manifest.json records no compiler axiom for L1',
+            'lean/Manifest.json:1: claim row L1: compiler must be a list of axiom'
+            ' records',
         ),
         (
             'compiler',
             None,
-            'assumes: compiler but lean/Manifest.json records no compiler axiom for L1',
+            (
+                "lean/Manifest.json:1: declaration 'Collatz.L1.claim' has no claim row",
+                "lean/Manifest.json:1: declaration 'Collatz.L1.statement' has no"
+                ' claim row',
+            ),
         ),
-        # a kernel-only corpus lints clean with an empty list or no field
+        # a kernel-only corpus lints clean with an empty list; no field is
+        # malformed
         (None, {'compiler': []}, None),
-        (None, {}, None),
+        (
+            None,
+            {},
+            'lean/Manifest.json:1: claim row L1: compiler must be a list of axiom'
+            ' records',
+        ),
         # a present value of another shape is a manifest finding, whatever
         # the card says
         (
@@ -647,7 +689,7 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
     tmp_path: pathlib.Path,
     assumes: str | None,
     row: dict[str, object] | None,
-    issue: str | None,
+    issue: str | tuple[str, ...] | None,
 ) -> None:
     """Test the two-way join between a row's compiler list and assumes: compiler."""
     # one proved tier-2 claim pinned to its manifested claim declaration
@@ -662,12 +704,14 @@ def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
         lean='Collatz.L1.claim',
     )
     write_views(tmp_path / 'collatz')
-    rows = [] if row is None else [{'id': 'L1', **row}]
+    rows = [] if row is None else [{'id': 'L1', 'depends': [], **row}]
     write_manifest(tmp_path, ['Collatz.L1.statement', 'Collatz.L1.claim'], *rows)
-    # the card and the row agree, or one finding names the card or the row
+    # the card and the row agree, or the findings name the card or the manifest
     report = lint_references(tmp_path)
     if issue is None:
         assert report.clean is True, report.issues
+    elif isinstance(issue, tuple):
+        assert report.issues == issue
     elif issue.startswith('lean/'):
         assert report.issues == (issue,)
     else:
@@ -709,7 +753,7 @@ def test_compiler_assumption_is_independent_of_tier_and_status(
     write_manifest(
         tmp_path,
         ['Collatz.L1.statement', f'Collatz.L1.{role}'],
-        {'id': 'L1', 'compiler': [compiler_axiom(1, role)]},
+        {'id': 'L1', 'compiler': [compiler_axiom(1, role)], 'depends': []},
     )
     # clean at every tier; only the Lean-ahead intermediate adds its note
     report = lint_references(tmp_path)

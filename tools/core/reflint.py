@@ -287,9 +287,12 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
     ``native_decide`` minted in the proof, re-evaluated by the audit)
     requires ``assumes: compiler`` on the card, and every card carrying
     the key requires a nonempty list in its row -- a keyed card with no
-    row is the same finding. A row without ``compiler`` reads as empty,
-    as a row without ``depends`` does; a present value of another shape
-    is a manifest finding. While ``lean/`` is absent the check is
+    row is the same finding. The manifest's shape is checked before the
+    join: a claim row whose ``compiler`` or ``depends`` is missing or
+    malformed, a manifest without the ``claims`` array, or a surfaced
+    declaration without its row is a malformed-manifest finding, and a
+    missing ``compiler`` is never read as an empty list. While ``lean/``
+    is absent the check is
     skipped with a note -- the linter degrades gracefully on trees
     without a lean project.
     """
@@ -308,7 +311,7 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
         declarations = _manifest_declarations(manifest_path)
     except ValueError as e:
         return [f'{LEAN_MANIFEST}:1: {e}'], []
-    compiler, malformed = _manifest_compiler(manifest_path)
+    compiler, depends_by_id, malformed = _manifest_rows(manifest_path, declarations)
     if malformed:
         return malformed, []
     # scan the claims (scan failures already surface via the ledger check)
@@ -410,7 +413,7 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
                 f' open (wiki promotion pending)'
             )
     # kernel dependency disclosure: every manifest depends id is on the page
-    for claim_id, depends in sorted(_manifest_depends(manifest_path).items()):
+    for claim_id, depends in sorted(depends_by_id.items()):
         claim = by_id.get(claim_id)
         if claim is None:
             continue  # the backward check already flags the orphan surface
@@ -520,35 +523,38 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     return issues, notes
 
 
-def _manifest_compiler(
-    path: pathlib.Path,
-) -> tuple[dict[int, tuple[str, ...]], list[str]]:
-    """Read per-claim compiler axioms from ``lean/Manifest.json``.
+def _manifest_rows(
+    path: pathlib.Path, declarations: set[str]
+) -> tuple[dict[int, tuple[str, ...]], dict[int, tuple[str, ...]], list[str]]:
+    """Read the claim rows of ``lean/Manifest.json`` under the strict shape.
 
     Returns a map from claim id to the axiom names in the row's
     ``compiler`` list (one record per admitted axiom, with string
-    ``axiom``, ``declaration``, and ``module`` fields) and the findings
-    for rows whose ``compiler`` value has another shape. Manifests
-    without per-claim rows (the plain declaration array) and rows
-    without a ``compiler`` field read as empty, as ``depends`` does --
-    the caller checks only what the manifest records -- while a present
-    value that is not a list of axiom records is a finding, never a
-    silently empty list.
+    ``axiom``, ``declaration``, and ``module`` fields), a map from claim
+    id to the row's ``depends`` ids (``L<n>`` strings), and the
+    malformed-manifest findings: a manifest without the ``claims``
+    array, a row whose ``compiler`` or ``depends`` is missing or of
+    another shape, and a surfaced declaration without its row. A missing
+    ``compiler`` is never read as an empty list.
     """
-    # parse the JSON (the declarations reader has already vetted it)
+    # parse the JSON (the declarations reader has already vetted the object)
     data = json.loads(path.read_text(encoding='utf-8'))
-    if not isinstance(data, dict):
-        return {}, []
-    # collect each claim row's compiler axioms, flagging malformed lists
-    result = {}
+    rows = data.get('claims')
+    if not isinstance(rows, list):
+        return {}, {}, [f'{LEAN_MANIFEST}:1: claims must be a list of claim rows']
+    # read each row's compiler axioms and depends ids under the strict shape;
+    # a malformed row is one finding, not also a missing row
+    compiler = {}
+    depends_by_id = {}
+    rowed = set()
     issues = []
-    for entry in data.get('claims') or []:
-        if not isinstance(entry, dict):
-            continue
-        claim_id = entry.get('id')
+    for entry in rows:
+        claim_id = entry.get('id') if isinstance(entry, dict) else None
         if not (isinstance(claim_id, str) and re.fullmatch(r'L\d+', claim_id)):
+            issues.append(f'{LEAN_MANIFEST}:1: claim row without a claim id')
             continue
-        records = entry.get('compiler', [])
+        rowed.add(int(claim_id[1:]))
+        records = entry.get('compiler')
         if not (
             isinstance(records, list)
             and all(
@@ -562,19 +568,37 @@ def _manifest_compiler(
                 f' list of axiom records'
             )
             continue
-        result[int(claim_id[1:])] = tuple(record['axiom'] for record in records)
-    return result, issues
+        depends = entry.get('depends')
+        if not (
+            isinstance(depends, list)
+            and all(
+                isinstance(dep, str) and re.fullmatch(r'L\d+', dep) for dep in depends
+            )
+        ):
+            issues.append(
+                f'{LEAN_MANIFEST}:1: claim row {claim_id}: depends must be a list'
+                f' of claim ids'
+            )
+            continue
+        compiler[int(claim_id[1:])] = tuple(record['axiom'] for record in records)
+        depends_by_id[int(claim_id[1:])] = tuple(depends)
+    # every surfaced declaration has its row
+    for name in sorted(declarations):
+        match = _SURFACE_PATTERN.match(name)
+        if match and int(match.group(1)) not in rowed:
+            issues.append(f'{LEAN_MANIFEST}:1: declaration {name!r} has no claim row')
+    return compiler, depends_by_id, issues
 
 
 def _manifest_declarations(path: pathlib.Path) -> set[str]:
     """Read the set of declaration names from ``lean/Manifest.json``.
 
-    Accepts the manifest as either a JSON array of fully qualified
-    declaration-name strings or an object whose ``declarations`` array
-    holds strings or objects carrying a ``name``.
+    Accepts the manifest in its object form only: an object whose
+    ``declarations`` array holds fully qualified declaration-name
+    strings or objects carrying a ``name``.
 
     Raises:
-        ValueError: If the JSON is malformed or matches neither shape.
+        ValueError: If the JSON is malformed or not of that shape.
 
     """
     # parse the JSON
@@ -582,14 +606,10 @@ def _manifest_declarations(path: pathlib.Path) -> set[str]:
         data = json.loads(path.read_text(encoding='utf-8'))
     except json.JSONDecodeError as e:
         raise ValueError(f'malformed JSON ({e})') from e
-    # unwrap the declarations array
-    if isinstance(data, dict):
-        data = data.get('declarations')
+    # unwrap the declarations array of the object form
+    data = data.get('declarations') if isinstance(data, dict) else None
     if not isinstance(data, list):
-        raise ValueError(
-            'expected a JSON array of declaration names or an object'
-            ' with a "declarations" array'
-        )
+        raise ValueError('expected a JSON object with a "declarations" array')
     # collect names from string or object entries
     result = set()
     for entry in data:
@@ -599,32 +619,6 @@ def _manifest_declarations(path: pathlib.Path) -> set[str]:
             result.add(entry['name'])
         else:
             raise ValueError(f'unreadable declaration entry {entry!r}')
-    return result
-
-
-def _manifest_depends(path: pathlib.Path) -> dict[int, tuple[str, ...]]:
-    """Read per-claim kernel dependencies from ``lean/Manifest.json``.
-
-    Returns a map from claim id to the row's ``depends`` ids (``L<n>``
-    strings). Manifests without per-claim rows (the plain declaration
-    array) or without ``depends`` fields read as empty -- the caller
-    checks only what the manifest records.
-    """
-    # parse the JSON (the declarations reader has already vetted it)
-    data = json.loads(path.read_text(encoding='utf-8'))
-    if not isinstance(data, dict):
-        return {}
-    # collect each claim row's depends ids
-    result = {}
-    for entry in data.get('claims') or []:
-        if not isinstance(entry, dict):
-            continue
-        claim_id = entry.get('id')
-        depends = entry.get('depends')
-        if not (isinstance(claim_id, str) and re.fullmatch(r'L\d+', claim_id)):
-            continue
-        if isinstance(depends, list) and all(isinstance(dep, str) for dep in depends):
-            result[int(claim_id[1:])] = tuple(depends)
     return result
 
 

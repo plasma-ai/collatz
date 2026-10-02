@@ -192,10 +192,11 @@ proof role, a nonempty row `compiler` requires `assumes: compiler`
 and `assumes: compiler` requires a nonempty row `compiler`
 (`<card>:1: assumes: compiler but lean/Manifest.json records no compiler axiom for L<n>`);
 the key-side check runs over every card carrying the key, so a keyed card with
-no manifest row is the second finding. A present `compiler` value that is not a
-list of axiom records is malformed
-(`lean/Manifest.json:1: claim row L<n>: compiler must be a list of axiom records`);
-a row without `compiler` reads as empty, as a row without `depends` does.
+no manifest row is the second finding. `collatz reflint` checks the manifest's
+shape before the join: a claim row whose `compiler` or `depends` is missing or
+malformed, a manifest without the `claims` array, or a surfaced declaration
+without its row is a malformed-manifest finding, and a missing `compiler` is
+never read as an empty list.
 
 Consumers inherit automatically in Lean: a claim whose proof consumes a
 compiler-assumed claim reaches the same axioms, its row lists them, and the join
