@@ -34,12 +34,13 @@ conjunction. The [examiner report](assets/examiner/REPORT.md), its
 [exact structured grade](assets/grader/GRADING.json) retain the reasoning,
 scope and qualifications.
 
-**L3 is filed at tier 2** under
-[the non-author decider's eligible decision](promotion/DECISION.json),
-which applies the retained whole-statement fidelity finding and accepted
-distinct grade after confirming the grader's filing conditions at
-`dcf6bc8f01071fde76845f9088e3c036245c3a62`. Root files that decision
-mechanically; this filing adds no examination or verification run.
+**L3 is filed at tier 0.**
+[The non-author decider's decision](promotion/DECISION.json) applied the
+retained whole-statement fidelity finding and accepted distinct grade after
+confirming the grader's filing conditions, and warranted tier 2 while the
+Lean subtree it named stood unchanged; the subtree has changed since, so tier
+2 waits on a fresh non-author clean-checkout gate and a fresh decision. This
+filing adds no examination or verification run.
 
 ## Clean gate and promotion
 

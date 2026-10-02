@@ -25,7 +25,7 @@ statement: |
   all x_j <= -1, every factor lies in (0, 1), so 2^n < 3^k, and the
   positivity consequences (ii)-(iv) do not transfer. [map: shortcut T]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L3.claim
 depends_on:
   - L1
@@ -123,15 +123,16 @@ repository build or the claim axiom audit; the original fixture entrypoint
 above remains separate.
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md)
-(Legendre's criterion cited classically). Tier 2 is warranted by the
-[eligible promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
-of the non-author decider (Claude Fable 5.1) for
-`Collatz.L3.claim : Collatz.L3.statement` at revision
-`dcf6bc8f01071fde76845f9088e3c036245c3a62`, with the retained
-whole-statement fidelity examination and distinct accepted grade, and the
-[completed non-author clean gate](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md).
-This page files that decision; the statement, Lean field, dependencies,
-Lean subtree and existing evidence assets are unchanged.
+(Legendre's criterion cited classically). Kernel-checked and recorded by its
+author (tier 0): the Lean subtree has changed since the non-author
+[promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
+was issued, so by that decision's own terms tier 2 needs a fresh non-author
+clean-checkout gate and a fresh decision, and the earlier refutation review
+this card describes confers no tier because its report, grade and exact
+reviewed inputs are not retained. The retained whole-statement fidelity
+examination and accepted distinct grade, the
+[completed non-author clean gate](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md)
+of that time and the decision stay filed with their historical wording.
 
 An earlier independent fresh-context refutation review failed to refute
 the claim: a 5n+1 stress on its three genuine cycles with independent rational
@@ -174,16 +175,18 @@ accompany the record. The older review summary in Standing still lacks its
 primary historical report and exact reviewed inputs. This new fidelity finding
 is separate from that historical limitation.
 The [non-author clean gate record](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_RECORD.json)
-records the successful build and axiom audit at `dcf6bc8f`, with Lean subtree
-`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. The non-author decider's
+records the successful build and axiom audit on the Lean subtree of its
+time, and the non-author decider's
 [separate promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
-finds the grader's filing conditions met and warrants tier 2 while that Lean
-subtree, the statement and Lean field, and the retained evidence as filed at
-that revision remain unchanged. The exact decision preserves the disclosed
-independence, role and interpretation limits. The decider was also the
-lifecycle operator, distinct from the examiner, grader and author; the
-decision discloses the shared model family with the grader. The gate
-checked refusal-stamp freshness and did not rerun the full refusal suite.
+found the grader's filing conditions met and warranted tier 2 while that
+Lean subtree, the statement and Lean field, and the retained evidence as
+filed remained unchanged; the subtree has changed since, so the warrant has
+lapsed and tier 2 waits on a fresh non-author clean-checkout gate and a
+fresh decision. The exact decision preserves the disclosed independence,
+role and interpretation limits. The decider was also the lifecycle
+operator, distinct from the examiner, grader and author; the decision
+discloses the shared model family with the grader. The gate checked
+refusal-stamp freshness and did not rerun the full refusal suite.
 
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds
@@ -201,12 +204,15 @@ through which every verification floor constrains cycle shape]].
 The mathematical claim is closed: the hinge identity is proved and calibrated,
 and the frontier beyond its convergent window (iv) belongs to the
 Hercher-style block arguments, not to this card. The retained whole-statement
-fidelity finding, completed non-author clean gate and eligible non-author
-promotion decision warrant the filed tier 2 at the exact subject above.
+fidelity finding, completed non-author clean gate and non-author promotion
+decision are filed; the tier they warranted lapsed with the Lean subtree they
+named, and the card stands at tier 0 until a fresh non-author clean-checkout
+gate and a fresh decision.
 
-- [x] Proved at tier 2: the whole-statement fidelity examination and accepted
-  distinct grade, non-author clean gate and separate promotion decision are
-  retained with their exact subject and disclosed limits.
+- [ ] Tier 2 restored: a fresh non-author clean-checkout gate and a fresh
+  decision on the current Lean subtree (or a fresh retained refutation review
+  for tier 1); the whole-statement fidelity examination and accepted distinct
+  grade are retained with their exact subject and disclosed limits.
 - [x] Evidence green: the exact product identity on all four known
   cycles, certified-enclosure approximation and convergent checks, the
   negative sign flips.

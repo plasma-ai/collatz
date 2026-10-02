@@ -22,11 +22,14 @@ declarations live in plain `namespace Collatz` and are assembled as
 The [retained independent fidelity examination and accepted distinct grade](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
 cover the complete frozen five-clause proposition and its prose. This
 author-written correspondence account and the author checks confer no
-independent verification tier. L3 stands at tier 2 under the filed
+independent verification tier. L3 stands at tier 0, kernel-checked and
+author-recorded: the filed
 [non-author promotion decision](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/DECISION.json)
-at commit `dcf6bc8f`, which applies that examination and grade together with
-the completed non-author clean-checkout gate; the older examination summary's
-missing primary report remains a distinct historical limitation.
+applied that examination and grade together with the completed non-author
+clean-checkout gate on the Lean subtree of its time, which has changed since,
+so tier 2 waits on a fresh non-author clean-checkout gate and a fresh
+decision; the older examination summary's missing primary report remains a
+distinct historical limitation.
 
 ## Registration and semantic definitions
 
@@ -350,7 +353,8 @@ and runs the unchanged finite Python keeper and standalone Lean surface and
 keeper. These checks do not substitute for the adopted revision's non-author
 clean-checkout gate, which the
 [promotion filing](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index.md)
-records together with the decision that warrants tier 2. The correspondence
+records together with the decision that warranted tier 2 at the time. The
+correspondence
 account above remains author-written; the independent fidelity finding does
 not supply the primary report that the earlier verification lacks.
 

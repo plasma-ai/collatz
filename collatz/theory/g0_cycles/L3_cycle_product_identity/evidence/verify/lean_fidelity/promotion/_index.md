@@ -27,17 +27,17 @@ gated commit, trees, toolchain and package revisions.
 
 ***
 
-The non-author decider's [decision](DECISION.json) warrants tier 2 for
-`Collatz.L3.claim : Collatz.L3.statement` at commit
-`dcf6bc8f01071fde76845f9088e3c036245c3a62`, tree
-`626c2f03e251a1e01eb23d6e57b884d2eb178800`, with Lean subtree
-`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. It applies the accepted
-whole-statement fidelity finding and completed non-author clean gate, and
-finds the grader's three filing conditions met. The integrator files the
-decision mechanically. The decision's validity predicate requires the pinned Lean
-subtree, the statement and Lean field, and the retained evidence as filed at
-that commit to remain unchanged; the integrator's records may carry later
-editions only when their own transformation lists disclose every change.
+The non-author decider's [decision](DECISION.json) warranted tier 2 for
+`Collatz.L3.claim : Collatz.L3.statement` on the Lean subtree of its time. It
+applied the accepted whole-statement fidelity finding and completed non-author
+clean gate, and found the grader's three filing conditions met; the integrator
+filed the decision mechanically. The decision's validity predicate requires
+that Lean subtree, the statement and Lean field, and the retained evidence as
+filed to remain unchanged, the integrator's records carrying later editions
+only when their own transformation lists disclose every change. The Lean
+subtree has changed since, so the decision no longer warrants the tier and L3
+stands at tier 0 until a fresh non-author clean-checkout gate and a fresh
+decision.
 
 The [gate summary](CLEAN_GATE_SUMMARY.md) is the receipt of the validator's
 gate run of 2026-09-14, citing the gated commit, its paths and the toolchain

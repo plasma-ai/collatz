@@ -23,8 +23,9 @@ tier-2 promotion decision are retained with their disclosed limits.
 The
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|whole-statement Lean fidelity record]]
 retains the independent examination, accepted distinct grade, exact subject
-and rerunnable keepers. L3 remains at tier 1 pending the separate destination
-gate and eligible promotion decision.
+and rerunnable keepers. L3 stands at tier 0, kernel-checked and
+author-recorded, until a fresh non-author clean-checkout gate and a fresh
+decision restore tier 2.
 
 The older adversarial-review summary on L3's claim page still does not link
 its primary historical report or exact reviewed inputs. The new fidelity

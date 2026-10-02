@@ -285,6 +285,14 @@ candidacy is not an open literature target.
 | L393(a)+(b) | Tier-1 fragment and plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
 | L601 | Whole row tier 0; repaired Lean rendering and vacuity disclosures | Whole-statement and boundary-convention fidelity as specified above |
 
+## Re-verification queue
+
+| Claim | Existing standing | Owed |
+| --- | --- | --- |
+| L3 | Whole row tier 0, kernel-checked: the whole-statement fidelity examination and accepted grade are retained, the promotion decision's tier-2 warrant lapsed when the Lean subtree changed, and the earlier refutation review is unretained | Either route back up: a fresh retained refutation review for tier 1, or a fresh non-author clean-checkout gate with a fresh decision for tier 2 |
+| L302 | Whole row tier 0, `proved (stale)`: its supply was repointed onto L571 and whole-row re-verification is owed; no Lean surface | Independent re-verification of the whole row against the reconstruction it binds to |
+| L303 | Whole row tier 0, `proved (stale)`: a fragment-survival dependent of refuted L204 under the marking rule; no Lean surface | Independent re-verification of the dependent whole, which alone lifts the stale mark |
+
 L325's correspondence materials are in
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|its verification home]].
 The kernel source directories are under `lean/Collatz/` by claim name.

@@ -145,8 +145,8 @@ record or establish the `2^60` exclusion.
 
 ## The product identity and the additive equation
 
-[[theory/g0_cycles/L3_cycle_product_identity/_index|L3(i), the tier-2 product
-identity]], is about a nonzero-integer shortcut traversal
+[[theory/g0_cycles/L3_cycle_product_identity/_index|L3(i), the kernel-checked
+product identity]], is about a nonzero-integer shortcut traversal
 `x_0,...,x_n=x_0`, not necessarily a primitive cycle. Nonzero inputs remain
 nonzero under T: an even nonzero integer has nonzero half, and `3x+1=0`
 has no integer solution. Thus every denominator in the telescoping product

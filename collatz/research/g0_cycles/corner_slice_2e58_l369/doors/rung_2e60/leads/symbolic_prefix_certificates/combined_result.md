@@ -56,7 +56,7 @@ The [[theory/g0_cycles/L3_cycle_product_identity/_index|L3 cycle-approximation f
 Its additional Lean constructions cover the positive and negative product
 bounds, the stated approximation implications and convergent obligations.
 They preserve the actual odd-count, proper-prefix and reduced-fraction
-hypotheses. L3's ledger tier (tier 2) is unchanged by them: no new statement
+hypotheses. L3's ledger tier (tier 0) is unchanged by them: no new statement
 registration or whole-statement fidelity audit accompanies these constructions.
 
 ## Attained finite representation bounds

@@ -878,15 +878,20 @@ the band-scale verification gaps above m = 92 (odd-index champion
 checks and witness floor-provenance), checkable computations rather
 than conceptual doors; and the wild primes p >= 5, where the word
 map is a p-adic isometry and no handle is known. The kernel phase is
-no longer among the remains: the area's three `lean:` declarations —
+no longer among the remains: the area's four `lean:` declarations —
 the cycle bijection and cycle equation
 ([[theory/g0_cycles/L1_cycle_bijection/_index|L1]],
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]) and the C1
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]), the
+cycle product identity
+([[theory/g0_cycles/L3_cycle_product_identity/_index|L3]]) and the C1
 packages ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) — pass the
 axiom audit in the corpus's Lean tree; L1 and L2 stand at tier 1 on
-the refutation reviews filed under their `evidence/verify/` and L375
-is author-recorded (tier 0); tier 2 stays open for all three until an
-independent whole-statement fidelity audit of each is retained.
+the refutation reviews filed under their `evidence/verify/`, and L3 and
+L375 are author-recorded (tier 0), L3 with a retained whole-statement
+fidelity examination whose promotion decision lapsed when the Lean
+subtree changed; tier 2 stays open for all four until an independent
+whole-statement fidelity audit of each is retained and, for L3, a fresh
+non-author clean-checkout gate and decision are filed.
 
 **Results carried without a claim folder of their own.** Several
 author-recorded results that once framed this area have no claim

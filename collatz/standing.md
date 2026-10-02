@@ -18,7 +18,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | --- | --- | --- | --- | --- | --- |
 | L1 | [cycle bijection](theory/g0_cycles/L1_cycle_bijection/_index.md) | g0_cycles | proved | 1 | `Collatz.L1.claim` |
 | L2 | [cycle equation admissibility](theory/g0_cycles/L2_cycle_equation_admissibility/_index.md) | g0_cycles | proved | 1 | `Collatz.L2.claim` |
-| L3 | [cycle product identity](theory/g0_cycles/L3_cycle_product_identity/_index.md) | g0_cycles | proved | 2 | `Collatz.L3.claim` |
+| L3 | [cycle product identity](theory/g0_cycles/L3_cycle_product_identity/_index.md) | g0_cycles | proved | 0 | `Collatz.L3.claim` |
 | L4 | [conditional cycle length floor](theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md) | g0_cycles | proved | 0 |  |
 | L5 | [real relaxation barrier](theory/g0_cycles/L5_real_relaxation_barrier/_index.md) | g0_cycles | proved | 0 |  |
 | L6 | [cycle algebra package](theory/g0_cycles/L6_cycle_algebra_package/_index.md) | g0_cycles | proved | 0 |  |
