@@ -293,9 +293,9 @@ re-run green in both modes, not independently reimplemented; the three legs
 above plus full statement-and-proof re-derivation ground the review's verdict.
 No record of that review (revision, scope, verdict, grade) is retained; the
 second and third legs survive only in this description, and the harness page
-names no audited revision. The statement text was reworded to remove
-predecessor identifiers and stale standing glosses; its mathematical content
-is unchanged (see the rewording note on the
+names no audited revision. On 2026-09-17 the statement text was reworded to
+remove predecessor identifiers and stale standing glosses; its mathematical
+content is unchanged (see the rewording note on the
 [[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|evidence/verify/]]
 page). Door:
 [[research/wall/sign_datum/signed_term_stress_test_l154/doors/open_input_families/_index|open_input_families]]

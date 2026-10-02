@@ -32,7 +32,13 @@ L290(4c)'s own quantifier.
 
 ***
 
-**Status: open.**
+**Status: open.** On 2026-09-09 the Schreier-partition paragraph below
+gained a transcription note for Mori's Lemma 4.2.2: the print gives each
+orbit-class span as a reducing subspace but does not print that every
+reducing subspace is a sum of class spans, and the lemma is stated for
+the Collatz map, the 3n-1 transfer resting on Lemma 5.1.7; the L586
+records of 2026-07-29 and 2026-07-30 under its `evidence/verify/` read
+this page as definitional context before that note existed.
 
 **The approach.** The D1-D3 cell of
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/one_object_reduction/_index|the

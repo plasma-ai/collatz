@@ -217,10 +217,19 @@ measure in its clause (b), and its own graded acceptance (under
 `L376_no_u1_return_pw/evidence/verify/refutation_review/`)
 takes effect once this claim stands at tier 1, with no new review of
 L376. The reviewed text is the current mathematical text: the
-statement field, `_proof.md`, `sources_and_sharpening.md` and
-`evidence/main.py` are unchanged since a9fa24a6a; this filing changed
-this card's body, `evidence/_index.md` and the `evidence/verify/`
-pages only. Promotion to tier 2 would run only through the kernel.
+statement field, `_proof.md` and `evidence/main.py` are unchanged
+since the review's subject revision of 2026-09-17, and the filing of
+2026-09-18 changed this card's body, `evidence/_index.md` and the
+`evidence/verify/` pages only. Two companion pages the review read
+changed afterwards, outside the statement, the proof and
+`evidence/main.py`: on 2026-09-22 the Rhin proposition page's
+asymptotic companion (8) was corrected to the print's `H >= H_0` (the
+bound (7) this claim imports is unchanged, and the record's attack A1
+says the proof never uses (8)), and on 2026-09-23 the
+excluded-families entry of `sources_and_sharpening.md` was corrected
+to read Matveev's Corollary 2.3 (display (2.6), p. 1219) as a
+polynomial measure excluded by constants, not shape. Promotion to
+tier 2 would run only through the kernel.
 The known sharpening (an asymptotic exponent 7.6155 with no printed
 validity threshold, expected kill gain to roughly 2^173 if a
 threshold were ever computed) is a bench note, not a defect:

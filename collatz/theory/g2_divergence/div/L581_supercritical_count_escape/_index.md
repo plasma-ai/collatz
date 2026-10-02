@@ -136,7 +136,13 @@ statement-correspondence records
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/kernel_correspondence|kernel_correspondence]]
 and
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/l326_global_cap_correspondence|l326_global_cap_correspondence]]
-under `evidence/verify/` await their non-author fidelity audit.
+under `evidence/verify/` await their non-author fidelity audit. A
+dependency card the batch report retained there read for this claim, L325,
+changed after it: on 2026-09-05 the Significance and 'Scope and later
+progress' paragraphs of its card body were rewritten to record that L683
+supplies the reciprocal-sum floor and that L325(e) composes with it to
+exclude the tame face; L325's statement, proof, evidence and tier were
+unchanged by that rewrite, and that report read the earlier text.
 
 ## Roadmap
 

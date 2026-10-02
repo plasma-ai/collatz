@@ -205,7 +205,12 @@ four residue cases in the report; (3) the convention sentences before
 closed chains are exactly the cycles of f_eps -- are not rendered. Adding
 them as conjuncts would be a new subject. The statement text is unchanged
 since the reviewed revision; the lowering commit 5155ab64 changed only
-standing prose. Dependency reading at filing: L25, whose reaching-one
+standing prose. On 2026-09-19 the axiom audit program
+(`lean/Audit/Main.lean`) began admitting compiler axioms of the
+`native_decide` shape under the rule of `wiki/compiler_trust.md`, recording
+them in `lean/Manifest.json`; this declaration reaches the kernel through
+the three classical axioms only, so the audit's result for it is unchanged.
+Dependency reading at filing: L25, whose reaching-one
 bridges the kernel proof closure consumes
 ([[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]],
 `L25.syracuse_odd` imported by `Proof.lean`, not by the Lean statement),

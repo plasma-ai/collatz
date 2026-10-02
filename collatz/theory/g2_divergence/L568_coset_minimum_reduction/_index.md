@@ -211,7 +211,7 @@ statement, each with the audit's finding:
 
 | Defect | Audit finding |
 |---|---|
-| Central REDUCTION | No bidirectional map sends every hover/corner/locked-theory/wall/kernel/twin event to an anchored L568 window. |
+| Central REDUCTION | No bidirectional map sends every hover/corner/locked-wall/kernel/twin event to an anchored L568 window. |
 | Full-period to offset | The connecting corollary is admittedly unwritten; the rung_transfer_break lead shows it loses an integer lift and an anchor. |
 | Recursive domain | Eight transitions and nine rungs are finite data; no all-rung inventory/recurrence theorem is in the target evidence. |
 | BOTH PRIMES | The "one rational" joint 2/3-side ledger is source-only and absent from the evidence. |

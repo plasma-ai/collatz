@@ -71,6 +71,20 @@ table for the literal basin form (finite K and K = infinity) from OPEN to
 WITNESS via the author-recorded L716 under its L715 premise, and reworded
 its Parts (a), (b) and 5 to cite L716; that report read the earlier text.
 
+The same day, 2026-09-07, this page's own section 2c and the roadmap's
+next-increment item were rewritten to record that L101(b)'s literal
+routing question has an author-recorded affirmative witness in L716 under
+L715's counting premise, where the earlier text recorded the routing
+problem as the open cell; that text postdates the reviews of 2026-07-31
+and inherits no verdict.
+
+On 2026-10-02 the evidence index's description of its live-row fidelity
+leg changed from fifteen tier-pinned carrying rows to fifteen carrying and
+ten quoted rows asserted present and proved, and kill test 7 in section 6
+no longer fails the evidence leg when a carrying row's tier moves, only
+when a cited row is refuted or disappears; both changes postdate the
+reviews of 2026-07-31 and inherit no verdict.
+
 **Dependency fence.** L568 and L580 are condition-setting rows only. The core
 direction-law correction, five-row classification, and Type-M derivation do
 not consume L580. Any reading that makes L580's boundary instrument

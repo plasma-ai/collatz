@@ -265,8 +265,13 @@ L683 and L63 as none of them load-bearing), so no premise's later standing
 can make this acceptance stale. The filed acceptance of
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]],
 written conditional on six premises standing at tier at least 1, names this
-claim among them and reads this record; the order is L325, then L647,
-recorded on both cards.
+claim among them and reads this record; the order is L325, then L647, recorded
+on both cards. On 2026-09-05 the Significance and 'Scope and later progress'
+paragraphs of this card's body were rewritten to record that L683 supplies the
+reciprocal-sum floor and that clause (e) composes with it to exclude the tame
+face; the statement field with its Conventions and Scope paragraphs, the proof
+and the evidence were unchanged by that rewrite, which the review of
+2026-09-18 postdates.
 
 History by revision: the row read tier 1 at 6c1c2eefb and was lowered to
 tier 0 at a9fa24a6a for want of a retained report or grade; it returns to

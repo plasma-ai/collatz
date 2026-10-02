@@ -195,7 +195,9 @@ falling). A companion antipode-law generalization (every conductor m |
 credited by this claim and is recorded here only as lineage.
 Author-recorded (tier 0): no independent verification record (revision,
 scope, verdict) is retained under `evidence/verify/`; the standing rests
-on the proof and evidence named here.
+on the proof and evidence named here. On 2026-09-17 the proof's section
+8 was reworded to strike a predecessor identifier from its reference to
+the earlier deficit ledger; the mathematics is unchanged.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled

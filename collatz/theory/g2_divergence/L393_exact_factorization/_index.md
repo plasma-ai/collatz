@@ -181,6 +181,21 @@ them to integers. The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is
 unchanged (see the verification record).
 
+Two later changes are disclosed here. On 2026-09-05 the Significance
+and 'Scope and later progress' paragraphs of L325's card body, which
+both records under `evidence/verify/` read as the sole substantive
+premise of (a)+(b), were rewritten to record that L683 supplies the
+reciprocal-sum floor and that L325(e) composes with it to exclude the
+tame face; L325's statement, proof, evidence and tier were unchanged by
+that rewrite. On 2026-09-17 this card's Current standing paragraph was
+rewritten to record the tier-1 fragment warrant of clauses (a)+(b) and
+that clauses (c)+(d) hold the row at tier 0, the Significance paragraph
+to read clause (d) as a second route to the floor beside L683, and the
+post-L683 reading and the scope paragraph to record that L683 with
+L325(e) and clause (a) empties both factorization cells, a contextual
+consequence that takes no tier from this row; none of those edits
+touched the statement or the proof.
+
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
 (tier 0, kernel-checked) gives the reciprocal-sum floor on every
 divergent positive orbit. Combining that theorem with

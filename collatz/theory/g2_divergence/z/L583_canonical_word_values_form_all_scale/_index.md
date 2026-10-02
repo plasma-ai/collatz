@@ -246,7 +246,13 @@ kernel proof, L362 and L363 for want of a retained record of their own)
 and are consumed at the standing on their own cards. The retained
 report's dependency clause (e) read L261 at tier 2 and L362, L363 and
 L441 at tier 1 in the ledger it names; the report is kept as filed, and
-all four rows read tier 0 in the live ledger.
+all four rows read tier 0 in the live ledger. On 2026-09-09 the source
+reading in the adjudication record below recorded that the statement's
+phrase "linearly recurrent" overstates Morse-Hedlund 1940 (R(n, alpha)/n is
+bounded only for bounded partial quotients), while the exact recurrence
+window the proof consumes holds for every irrational alpha; the statement
+field is left as it stands, and the repair of that phrase is an open
+statement repair.
 
 Consumers and consequences of record:
 

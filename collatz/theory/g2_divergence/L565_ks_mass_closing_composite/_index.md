@@ -130,7 +130,12 @@ no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,
 the caps as named hypotheses) and the independent verification leg both support
 the surviving arithmetic; that leg additionally supplies logical
 countermodels proving that finite certification plus quoted slopes does not
-entail the universal orbit assertion.
+entail the universal orbit assertion. A dependency card that report read for
+this subject, L325, changed after it: on 2026-09-05 the Significance and 'Scope
+and later progress' paragraphs of its card body were rewritten to record that
+L683 supplies the reciprocal-sum floor and that L325(e) composes with it to
+exclude the tame face; L325's statement, proof, evidence and tier were
+unchanged by that rewrite, and that report read the earlier text.
 
 **Three-way clause-(2) adjudication (candidate proof, tier 0).** Give the
 Lemma-ST class priority, and partition its complement by the exact integer

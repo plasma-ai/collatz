@@ -111,7 +111,17 @@ D's depth-91 absorbing-tail error bound is recorded as refuted-as-stated,
 the N_occ >= 2^70.02 and >= 2^68.09 figures as conditional on a finite-net
 transfer, and the parity-cylinder floor as not held; the verification
 recorded under `evidence/verify/` (report of 2026-07-31) read the earlier
-text, which called N_occ >= 2^70.02 proved.
+text, which called N_occ >= 2^70.02 proved. On 2026-09-17 the standing
+sentence of the relative_phase_wall item above stopped asserting tier 1 on
+the parent countersign and now says the item was reviewed whole under the
+refutation charge with refutation failed, that the grader's record is not
+retained, and that no claim tier applies. On 2026-09-22 the
+mixed_exponent_prime_frontier route, which that verification read among
+its Subject 3 comparison inputs, gained a paragraph recording that the
+Shorey (1980) primary is held and that its Corollary (page 22), read on
+the page image, gives the sqrt((log m) log log m) bound, while the row's
+log m power is Bugeaud's 1998 improvement, recorded from that note's
+abstract and not held.
 
 **The way in.** The corner window is where the cycle front's
 next exclusions have a measured computational cost rather than

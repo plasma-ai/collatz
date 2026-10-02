@@ -265,13 +265,19 @@ as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
 own revision, graded by a separate grader, with the clean-checkout Lean
 gate run by a non-author at promotion. The statement text is unchanged
 since the reviewed revision; the lowering commit 5155ab64 changed only
-standing prose. This page's own evidence is the fresh integer harness
-below. Four disclosed delivery nuances, all fidelity-preserving: (i) the
-packaged floor is the unreduced primary form 2^l <= (q^k - 2^p) x + c_w;
-the lowest-terms d x + a form is the swept companion `defect_floor_reduced`
-with explicit odd-gcd hypotheses (identical at the (1,1,0)^inf tight case);
-(ii) rigidity is packaged at s = 0, the eventual form being its instance at
-x_s; (iii) T1's 2-adic uniqueness is delivered in residue-tower form with
+standing prose. On 2026-09-19 the axiom audit program
+(`lean/Audit/Main.lean`) began admitting compiler axioms of the
+`native_decide` shape under the rule of `wiki/compiler_trust.md`, recording
+them in `lean/Manifest.json`; the 23 conjuncts the Lean statement renders
+reach the kernel through the three classical axioms only, so the audit's
+result for them is unchanged. This page's own evidence is the fresh integer
+harness below. Four disclosed delivery nuances, all fidelity-preserving:
+(i) the packaged floor is the unreduced primary form 2^l <= (q^k - 2^p) x +
+c_w; the lowest-terms d x + a form is the swept companion
+`defect_floor_reduced` with explicit odd-gcd hypotheses (identical at the
+(1,1,0)^inf tight case); (ii) rigidity is packaged at s = 0, the eventual
+form being its instance at x_s; (iii) T1's 2-adic uniqueness is delivered
+in residue-tower form with
 NO Z_2-completion declaration — the tower is the inverse-limit content;
 (iv) T2, the kill, and the floor are stated q-uniformly, a strengthening
 over the q = 3 committed domain, and the kernel tight family covers ALL l

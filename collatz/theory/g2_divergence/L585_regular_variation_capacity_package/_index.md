@@ -132,13 +132,18 @@ Standing stale since 2026-10-02.  The source paragraph above, added on
 the integer weight w(x) = x^{-rho} L(x) (interpolation, or the sequence
 theory of § 1.9, not held) is not stated on this page or its reports;
 the review of 2026-07-29 predates that paragraph and cannot have checked
-a step the page did not state.  Under `standing: stale`
-(`wiki/anatomy.md`, Claims) the row no longer warrants its prior
-verified standing, though qualified provisional use remains available;
-the `tier:` field keeps the tier the record established, qualified by
-the stale mark, until the step is stated on the page and an independent
-re-verification of the whole rechecks it.  Stale does not assert that
-any clause is false.
+a step the page did not state. The lead page that review derived its
+clause block from, the ks_mass_duplication_tail lead it read as its
+Subject 2 claim and proof page, records since the same day, 2026-09-09,
+that the lower direction of Theorem 1.5.6(i) used in clause 2a is a
+consequence of the printed two-sided bound, not a printed clause; the
+stale mark covers that caveat together with the integer-weight step.
+Under `standing: stale` (`wiki/anatomy.md`, Claims) the row no longer
+warrants its prior verified standing, though qualified provisional use
+remains available; the `tier:` field keeps the tier the record
+established, qualified by the stale mark, until the step is stated on
+the page and an independent re-verification of the whole rechecks it.
+Stale does not assert that any clause is false.
 
 On 2026-10-02 the card's statement (the map convention and clauses 2a to
 2d) was compared with the clause block the review of 2026-07-29

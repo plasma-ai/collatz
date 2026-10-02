@@ -219,7 +219,10 @@ L411 in `depends_on`; the chapter index row (generated from this
 card's `desc`, changed at this landing), `theory/wall/_index.md`
 and the Halbeisen-Hungerbuhler 1997, Knight 2026 and Rhin 1987
 library cards mention TP and consume nothing from it (the grade's
-condition 4 on their wording is on the Roadmap); the grade also
+condition 4 on their wording was met on 2026-09-18, the day this
+record was filed: `theory/wall/_index.md` and the
+Halbeisen-Hungerbuhler 1997 card describe TP as an open claim with
+no proof recorded, and the Roadmap item is checked); the grade also
 finds the statement notes' sentence about the source row's external
 verification unsupported by any frozen report in this tree, and this
 standing does not lean on it. Recorded by the filing author; never

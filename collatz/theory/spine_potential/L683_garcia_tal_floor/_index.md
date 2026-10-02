@@ -76,11 +76,15 @@ stale-locator/historical-rerun genre on the kernel lane's staging
 records, not on the frozen theorem type. No separate fresh-context grader
 graded the audit, no non-author clean-checkout gate is recorded, and no
 grader or decider asserted the tier; the tier law has required all three
-since 2026-09-17, so the record warrants no tier 2. The statement text
-was reworded after the audit to remove predecessor identifiers and stale
-standing glosses; its mathematical content is unchanged (see the
-verification record), and a fresh audit should cover the current
-statement.
+since 2026-09-17, so the record warrants no tier 2. On 2026-09-17, after
+the audit, the statement text was reworded to remove predecessor
+identifiers and stale standing glosses and its parenthetical on L393(a)'s
+standing was restated from the row-level reading to the clause-level one,
+and the Scope section below was expanded to record L393(a)+(b)'s tier-1
+fragment warrant; the mathematical content is unchanged (see the
+verification record), the fidelity record of 2026-07-31 audited the
+earlier text, and any raise of this claim's tier audits the current
+statement text.
 (iii) The adversarial history beneath it: an independent, sealed,
 fresh-context six-rung verification (verdict refutation-failed,
 sixteen-item checklist closed) on a custody-frozen dossier, followed by
