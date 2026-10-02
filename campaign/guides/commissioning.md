@@ -120,15 +120,18 @@ the evidence tree without `evidence/verify/` and without any evidence-index
 sentence that recounts an earlier review; each premise's `statement:` field and
 its row from `collatz/standing.md` at the pin. Leave out the card's Standing,
 Status, History and Roadmap text, its front-matter `status:` and `tier:`, and
-every other page. For a second cycle add the prior cycle's attack routes, which
-assignment item 7 names, and nothing else from the prior report. Mark every
-omission with one uniform marker (for example `[cut]`) that names neither the
-removed words nor their subject; a marker that names what it removed is a leak.
-Record the pin, the paths and the marker in a manifest beside the extraction.
-The reviewer's prompt names only the extraction and the allowed sources; it
-never names a rulings file, the card or the page. Have a second context check
-the extraction against the cut before launch; the checker reads the manifest,
-not the card.
+every other page. For a lead page, copy its body and its evidence tree without
+`evidence/verify/`, and leave out its front-matter `status:` or lead metadata
+(`research_state`, `review_status`, `last_reviewed`), its Current assessment or
+Current review section, and its standing and review-report sentences. For a
+second cycle add the prior cycle's attack routes, which assignment item 7 names,
+and nothing else from the prior report. Mark every omission with one uniform
+marker (for example `[cut]`) that names neither the removed words nor their
+subject; a marker that names what it removed is a leak. Record the pin, the
+paths and the marker in a manifest beside the extraction. The reviewer's prompt
+names only the extraction and the allowed sources; it never names a rulings
+file, the card or the page. Have a second context check the extraction against
+the cut before launch; the checker reads the manifest, not the card.
 
 ## Compose the chain
 

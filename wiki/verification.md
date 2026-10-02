@@ -120,9 +120,13 @@ For a review seeking tier 1, the assignment contains:
    page or a source card: its statement, formulation and mathematical sections
    (proof and result pages, evidence excluding `evidence/verify/`) travel; its
    status field, Current assessment, standing, acceptance and review-report
-   sentences do not. A preserved snapshot may replace a historical revision that
-   is no longer available, provided its exact contents and relation to the
-   original reviewed subject remain explicit.
+   sentences do not. A lead page joins the same cut: its body and its evidence
+   excluding `evidence/verify/` travel; its status field or lead metadata
+   (`research_state`, `review_status`, `last_reviewed`), its Current assessment
+   or Current review section, and its standing and review-report sentences do
+   not. A preserved snapshot may replace a historical revision that is no longer
+   available, provided its exact contents and relation to the original reviewed
+   subject remain explicit.
 4. The complete audit checklist and report contract on this page, without a
    shortened substitute.
 5. The claim's durable verification home, normally `evidence/verify/`, and

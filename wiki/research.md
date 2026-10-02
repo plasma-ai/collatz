@@ -163,6 +163,35 @@ its review labels. Regenerate affected generated views and run every wiki root
 when changing shared guidance. Structural checks do not establish mathematical
 truth.
 
+## Lead pages
+
+A lead page is the `_index.md` of a folder directly under a `leads/` folder,
+never the `leads/` folder's own index. It records one route and carries the lead
+metadata below in its frontmatter, with the ordinary frontmatter under
+[[anatomy]]. Whether a lead page also carries a target field, and which, is
+stated in the repository-specific section at the end of this page.
+
+- `research_state`: `candidate`, `ready`, `blocked`, `deferred`, or `closed`. A
+  candidate needs assessment; ready means a bounded next investigation has its
+  necessary inputs; blocked means a stated prerequisite is missing; deferred
+  means a known next investigation is reserved for later work, and the page
+  records the reason, which one run's choice is not; closed names its outcome:
+  resolved, refuted, superseded, or no longer applicable. A dead lead with an
+  obstruction record and a reopening condition counts as refuted. Current
+  activity on a lead is operational state and belongs in local working storage.
+- `review_status`: `unreviewed`, `reviewed`, or `needs_update`. It describes the
+  route the folder records. Reviewed means a retained independent review covered
+  that route as the page states it; a review of a component result only leaves
+  the page unreviewed, and the body names those reviews. `needs_update` means a
+  record or grade asks for a change, or the reviewed text or a premise it relied
+  on has changed since.
+- `last_reviewed`: optional. A retained date is provenance, not a substitute for
+  current review scope. Do not add dated activity entries after each review.
+
+A strong route that lives on a route or door page gets a lead page in its
+collection's `leads/` folder, linking the route page. A run's ranking of leads
+stays a private file outside the repository.
+
 ## Collatz-specific
 
 The rules below are specific to this repository and hold in addition to the
@@ -177,9 +206,14 @@ no separate method or obstacle folders. Existing `leads/`, `routes/`, and
 `doors/` folders under research topics may be retained for navigation under
 [[anatomy]].
 
-An optional `status:` word (`open`, `dormant`, `walled`, `dead`, or `complete`)
-may remain on a research page as a compact description under [[anatomy]]; no
-research page needs one.
+### Lead metadata
+
+A lead page carries no target field: its targets are the claim IDs its body
+names and links. The optional `status:` word (`open`, `dormant`, `walled`,
+`dead`, or `complete`) remains only on a research page that carries no lead
+metadata, a route or door page, as a compact description under [[anatomy]]; a
+lead page carries `research_state` and `review_status` in its place, and no
+research page needs a `status:` word.
 
 Changing shared guidance affects the wiki index rows, which `wiki update`
 rewrites on each of the three wiki roots (`collatz/`, `wiki/`, and
