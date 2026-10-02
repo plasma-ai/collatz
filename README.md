@@ -23,99 +23,83 @@ substantial wasted effort. See the [research conventions](wiki/anatomy.md).
 
 ## Reading the corpus
 
-Start with the [mathematics index](collatz/_index.md) and the
-[research frontiers](collatz/research/frontiers.md). The generated
-[claim ledger](collatz/lemmas.md) links each claim's precise statement, status,
-and verification tier. The [repository wiki](wiki/_index.md) explains how to
-read, contribute to, and verify the corpus.
-
-For literature, use the [reading routes](collatz/library/reading_routes.md) to
-find relevant papers, books, and extracted results for a mathematical question.
-Source cards distinguish inspected statements from proposed applications.
-
-Some central results and targets:
-
-- **The reduction.** L315 states the equivalence between the conjecture for the
-  original map C(x) = x/2 (x even), 3x + 1 (x odd), which L1 calls the charter
-  map, and the conjunction of the no-nontrivial-cycles target L526, the tower
-  target L527, and the top-density target L528. See
-  [L315](collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md).
-- **The wall.** Separator results describe the information a decisive method
-  must consume, including sign data at unbounded germ scales and the aperiodic
-  bulk outside periodic cores. See the
-  [wall chapter](collatz/theory/wall/_index.md).
-- **Divergence research.** The summability reduction L565, CARRY four-gap
-  reduction L566, and coset-minimum reduction L568 organize several remaining
-  research directions. Their claim pages distinguish established reductions from
-  the open steps needed to resolve the conjecture.
+Start with [the corpus anatomy](wiki/anatomy.md), the conventions every page
+follows, and the [mathematics index](collatz/_index.md). The
+[research frontiers](collatz/research/frontiers.md) map the three open targets
+of the Lean-proved reduction, the held reductions and obstructions, and the
+routes toward them. The [library](collatz/library/_index.md) files the sources,
+each with its PDF, digest, and extracted results, and its
+[reading routes](collatz/library/reading_routes.md) lead from a mathematical
+question to the relevant papers; [research](collatz/research/_index.md) holds
+free-form working notes, and [theory](collatz/theory/_index.md) holds precise
+claims at every status with their arguments and local evidence. The generated
+[claim ledger](collatz/lemmas.md) lists every claim's exact statement, status,
+and tier, and the [standing table](collatz/standing.md) repeats the rows with a
+readable name in place of the statement. The [repository wiki](wiki/_index.md)
+explains how to read, contribute to, and verify the corpus.
 
 ## Layout
 
-| Directory           | Contents                                                                                                                                       |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| `collatz/library/`  | Source documents, digests, and individually addressable source results.                                                                        |
-| `collatz/research/` | Approaches, experiments, obstructions, and useful continuations.                                                                               |
-| `collatz/theory/`   | Precise claims at every status, with proofs, refutations, and evidence.                                                                        |
-| `wiki/`             | Repository conventions and context, extending `AGENTS.md`; start with [the corpus anatomy](wiki/anatomy.md).                                   |
-| `lean/`             | The Lean project and its universal axiom audit.                                                                                                |
-| `tools/`            | The shared Python package (`import tools`), mathematical code, evidence harness, and repository checks, exposed through the `collatz` command. |
-| `tests/`            | All Python tooling and repository tests, outside the mathematical corpus.                                                                      |
-| `campaign/`         | Optional templates and the reference wiki in `campaign/guides/`; start with [campaign/README.md](campaign/README.md).                          |
+- `collatz/` — the corpus, a [plasma-wiki](https://github.com/plasma-ai/wiki)
+  named `collatz`
+  - `library/` — source documents, digests, and individually addressable source
+    results, one folder per source
+  - `research/` — approaches, experiments, obstructions, and useful
+    continuations
+  - `theory/` — precise claims at every status, with their proofs, refutations,
+    and evidence
+- `wiki/` — repository rules and conventions, extending `AGENTS.md`; start with
+  [the corpus anatomy](wiki/anatomy.md)
+- `lean/` — the Lean project and its universal axiom audit; start with
+  [lean/README.md](lean/README.md)
+- `tools/` — the shared Python package (`import tools`), mathematical code,
+  evidence harness, and repository checks behind the `collatz` command; start
+  with [tools/README.md](tools/README.md)
+- `tests/` — all Python tooling and repository tests, outside the mathematical
+  corpus
+- `campaign/` — optional templates and the reference wiki in `campaign/guides/`;
+  start with [campaign/README.md](campaign/README.md)
+- `pyproject.toml` and `uv.lock` — the single Python project configuration and
+  retained dependency lockfile
 
-The mathematics is one wiki with three subject directories. An open or refuted
-claim still belongs in `theory/`; exploratory work belongs in `research/` and
-links to its target claims. Operational logs, assignments, and live budgets
-belong in ignored local storage. A fresh clone contains the knowledge needed to
-continue the research without cleaning up a previous run.
+## Development
 
-PDF attachments and data assets over 1 MB use Git LFS. Install Git LFS and run
-`git lfs install` before cloning; in an existing clone whose files contain LFS
-pointer text instead of their bytes, run `git lfs install` inside the clone,
-then `git lfs pull`. Run `collatz install-hooks` afterwards: it replaces Git
-LFS's own pre-push hook with the repository's, which performs the LFS upload
-itself (see [AGENTS.md](AGENTS.md)). The tracked `.gitattributes` defines this
-storage policy.
+Reading the corpus requires no build. PDF attachments and data assets over 1 MB
+use Git LFS. Install Git LFS and run `git lfs install` before cloning; in an
+existing clone whose files contain LFS pointer text instead of their bytes, run
+`git lfs install` inside the clone, then `git lfs pull`. Run
+`collatz install-hooks` afterwards: it replaces Git LFS's own pre-push hook with
+the repository's, which performs the LFS upload itself (see
+[AGENTS.md](AGENTS.md)). The tracked `.gitattributes` defines this storage
+policy.
 
-## Verification
-
-The root `pyproject.toml` owns the `collatz-tools` distribution (import `tools`,
-CLI `collatz`), dependencies, and Python check configuration. The tracked root
-`uv.lock` pins the environment. From the repository root, install the
-development groups into `.venv/`:
+From the repository root, set up the repository-local Python environment and the
+wiki merge drivers, then run the repository gate:
 
 ```sh
 uv sync --group test --group lint --group type
+uv run --no-sync pre-commit install
+uv run --no-sync wiki config --path collatz
+uv run --no-sync wiki config --path wiki
+uv run --no-sync wiki config --path campaign/guides
+uv run --no-sync collatz gate
 ```
 
-See [AGENTS.md](AGENTS.md) for the Lean toolchain and wiki tooling setup.
-
-```sh
-# Fetch the mathlib cache, then run the Lean gate: build, axiom audit, and
-# self-test stamp validation.
-(cd lean && lake exe cache get && scripts/gate.sh)
-
-# From the repository root, run a particular claim's evidence.
-uv run --no-sync python collatz/theory/<area>/<claim>/evidence/main.py --quick
-
-# Check the full repository, including Lean.
-uv run --no-sync collatz gate --lean
-```
-
-Some evidence programs offer `--quick`; their documentation defines its scope
-and the cost of the full check. The repository gate does not run every claim's
-mathematical computation. Cached success output carries no evidentiary weight.
-The root pytest suite collects only `tests/` and package doctests in `tools/`.
-The optional campaign station deployment validator runs separately, not through
-pytest or the repository gate.
+The gate checks the repository and never runs mathematical evidence. Verify a
+claim by running its `evidence/main.py`; cached success output warrants nothing.
+[Evidence](wiki/evidence.md) "Local executable evidence" states the contract
+that evidence follows.
 
 Verification tiers describe the scrutiny the retained record supports:
 
-- **2:** a Lean proof passing the axiom audit, with any compiler assumption
-  recorded on the card, and independent audit of whole-statement fidelity.
+- **2:** a Lean proof passing the axiom audit, any compiler axioms recorded on
+  the card as `assumes: compiler`, plus an independent whole-statement fidelity
+  audit.
 - **1:** independent, fresh-context adversarial verification.
-- **0:** author-recorded work.
+- **0:** author-recorded.
 
-The [corpus law](wiki/anatomy.md) states the complete warrant for each tier; the
-[verification standard](wiki/verification.md) explains the review requirements.
-Useful witnesses, exact inputs, and independent mathematical assessments remain
-part of the corpus so readers can inspect and rerun the work.
+[The corpus anatomy](wiki/anatomy.md) "Tiers" states the complete warrant for
+each tier and [verification](wiki/verification.md) defines independent
+verification. [AGENTS.md](AGENTS.md) states the binding conventions, the Python
+tooling and the full check sequence, including the opt-in Lean legs, and
+[tools](wiki/tools.md) "Gate battery contract" states the gate's rules.

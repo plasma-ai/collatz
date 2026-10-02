@@ -42,10 +42,16 @@ floats anywhere.
 
 ## Installation
 
-Run from the repository root:
+The single Python project is configured at the repository root, not inside this
+directory. From the repository root:
 
-```shell
+```sh
 uv sync --group test --group lint --group type
+uv run --no-sync pre-commit install
+uv run --no-sync wiki config --path collatz
+uv run --no-sync wiki config --path wiki
+uv run --no-sync wiki config --path campaign/guides
+uv run --no-sync collatz gate
 ```
 
 The root `pyproject.toml` owns the `collatz-tools` distribution, dependencies,
