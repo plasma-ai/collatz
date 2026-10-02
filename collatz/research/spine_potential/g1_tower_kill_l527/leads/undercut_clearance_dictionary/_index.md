@@ -92,7 +92,7 @@ undercut, `Λ(p') − Λ(k*) < b(x_{p'}) − b(x_{k*})`, hence
 Σ_{undercuts} [Λ(p') − Λ(k*)]_+  ≤  C_FLOOR := (24/ln 2) Σ_k 1/x_k  <  ∞
 ```
 
-by L683 (tier 2). This replaces L336(UC-4)'s independent
+by L683 (tier 0). This replaces L336(UC-4)'s independent
 three-bits-per-event allowance by ONE finite orbit-dependent total — a
 globally additive fragment.
 
@@ -241,7 +241,7 @@ the fence and the eventually-always quantifier verbatim.
 | `τ ≥ 1` | exit is even, next anchor strictly later |
 | exact `3/2` and `(1/2)(1+1/y)` step laws | DL-2 (L334, tier 0) / THEOREM U's sign-site `y = x+1` |
 | `s ∈ [0,4]`, `J ≥ 0` | ceiling arithmetic + pd at `r` (`5D ≥ Q`) |
-| `Σκ < ∞` on divergent orbits | L683 (tier 2) via `κ ≤ (1/ln2)Σ1/y ≤ (1/ln2)Σ1/x`, gaps disjoint |
+| `Σκ < ∞` on divergent orbits | L683 (tier 0) via `κ ≤ (1/ln2)Σ1/y ≤ (1/ln2)Σ1/x`, gaps disjoint |
 | eventually-always reading | L577's initial-segment fence + TENDING quantifier discipline (L577 fence 2) |
 
 ## Dependencies and exposure honesty
@@ -254,7 +254,7 @@ the fence and the eventually-always quantifier verbatim.
   forcing.
 - L379 (tier 1): THEOREM U's per-hop identity `m_{u+1}2^{D_{u+1}+g_u} =
   3^{D_u}m_u + (2^{g_u}−1)` and the run law `v_2(T(x)+1) = v_2(x+1) − 1`.
-- L683 (tier 2): full actual-orbit reciprocal-sum convergence on
+- L683 (tier 0): full actual-orbit reciprocal-sum convergence on
   divergent orbits. Used only in (C) and in the telescope (v)'s
   `Σκ < ∞`.
 - L577 (tier 1): clauses (A), (B), (C), (E), (F). The row survived an

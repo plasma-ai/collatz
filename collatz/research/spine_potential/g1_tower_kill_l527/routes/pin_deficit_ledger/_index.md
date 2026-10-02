@@ -250,7 +250,7 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    positivity alone forces attained records: the pd record structure is
    archimedean data, available to no word); `ρ ∈ [L3, 5/3]` — killed
    by the telescope + `m ≥ 1` +
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2): the
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0): the
    bank falls, so each rigid word carries a per-word non-integrality
    certificate chain (the saturated word at 14 hops forces
    `m_0 ≥ 2^864`); `ρ < L3` — the corridor: banks rise above every

@@ -77,7 +77,7 @@ L609's shortcut clock `T_i = a_i`.
    `x_N = 2^(theta_N) m_N` with
    `m_N = n Prod_{odd k<N}(1 + 1/(3 x_k)) in [n, n P_inf]`, and
    `P_inf` is finite on divergent orbits by
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2).
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0).
    Hence `x_(a_i) < n P_inf 2^(delta_i + 1)`.
 3. **Block peaks.** Within a block the peak sits immediately after
    the odd step, a factor `< 2` (`(3x+1)/2 < 2x`); halvings only
@@ -165,7 +165,7 @@ at recorded rung: L609, tier 0, author-recorded (depends on
 L607/L608, both tier 0; the tier-1 gates are open, so the whole AFS
 package's verification debt applies to everything filed here); the
 annex's drifted-class correction, tier 0; the score dictionary,
-tier-0 lead material riding L683 (tier 2); the precedent
+tier-0 lead material riding L683 (tier 0); the precedent
 RATE-OCC/SLOW-KILL, tier 0. Provisional standing propagates:
 everything here inherits L609's tier-0 foundation until its verify
 channel lands.

@@ -6,7 +6,7 @@ desc: |
   threads are keyhole-admissible, 92 have zero reads at the three
   designated states, 83 at EVERY visit of their actual orbits, with
   terminating read-free witnesses — so a positive supply theorem
-  cannot be finite-local: L582 (tier 2) realizes every finite
+  cannot be finite-local: L582 (tier 0) realizes every finite
   parity word by a convergent orbit, hence no finite parity/residue
   proxy implies divergent residual membership.  Tier 0.
 tags: []
@@ -84,7 +84,7 @@ divergence assumption.
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/zero_read_depth_persistence/_index|zero_read_depth_persistence]]
    proves — the same object, not an independent finding.
 
-**Nonlocality obstruction.**  L582 (live ledger: proved, tier 2) realizes
+**Nonlocality obstruction.**  L582 (live ledger: proved, tier 0) realizes
 every finite nonzero parity word by a convergent positive orbit.  Hence
 membership in any fixed finite parity proxy cannot imply membership in a
 divergent residual class: the realization is a member of the proxy's set

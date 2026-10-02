@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-10-02T18:22:21Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -176,7 +176,7 @@ implications close propositionally; the next step is to mint the
 equivalence and run a bounded-length realizer census, which awaits
 a finite-word pd cylinder convention.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR (L683, tier 2) — every
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR (L683, tier 0) — every
 divergent positive shortcut orbit has convergent odd-point
 reciprocal sum, via collision-free transversal embedding, the
 window-uniform bound GT(6), and exact dyadic summation. Survived a
@@ -246,7 +246,7 @@ windowed band-count, gated by the profiles' dimension sum.
 from exponent 1 to a power saving, sum (2^{N_j}/3^{D_j})^s < infinity
 for every s > 138/139 (sharp Chernoff exponent) on every divergent
 positive T-orbit, carried by MASTER (L10 and L115, tier 1) and FLOOR
-(tier 2) only, no L647 bank consumed; no band-lock at any
+(tier 0) only, no L647 bank consumed; no band-lock at any
 c < 139/138. Consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely,
 L565's CONCLUSION with no L565 hypothesis. Tier 0; c = 2 survives,
 no kill language.
@@ -329,7 +329,7 @@ post-FLOOR laws are word properties, PF-H2-minus of the
 bijection; the depth-1 cocycle is FLOOR-ledger subsumed.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual/]]: PF-H2-minus, post-FLOOR residual — no n, V with Div and H2_V
-and NT and (F) — equivalent to L528 on L683 (tier 2) and L325(e). The
+and NT and (F) — equivalent to L528 on L683 (tier 0) and L325(e). The
 forced package stays OUT of the statement; the out-(i) domination
 fence is one-way; the mantissa/clock bound ties bounded-depth
 ratios to the tame clock, Archimedean stabilization the

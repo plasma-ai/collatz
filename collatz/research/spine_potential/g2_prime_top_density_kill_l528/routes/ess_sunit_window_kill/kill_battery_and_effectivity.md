@@ -137,7 +137,7 @@ and it is conditional on the missing map.
 
 The established FLOOR path has a different, precise consequence and
 does not literally furnish a one-use audit.
-L683 (tier 2) says every divergent positive \(T\)-orbit has convergent
+L683 (tier 0) says every divergent positive \(T\)-orbit has convergent
 reciprocal sum.  L325(e) (tier 1) converts that floor into: for every
 fixed \(W\), a divergent orbit has only finitely many \(W\)-tame
 times.  In the composition, the same fixed divergent orbit is selected

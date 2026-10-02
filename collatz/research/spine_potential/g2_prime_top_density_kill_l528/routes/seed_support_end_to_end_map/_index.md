@@ -81,7 +81,7 @@ no importable engine below the kill's strength).
    decomposition — with L527's shell it assembles L529, with L526 the
    charter conjecture.
 
-2. **HELD — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) +
+2. **HELD — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
    (tier 1 read live; at 6c1c2eefb it read tier 1 and at 01e88d5a0 tier 0),
    normalized as PF-H2-minus on
@@ -93,7 +93,7 @@ no importable engine below the kill's strength).
    (PACKAGE) filing rule — the forced package stays OUT of the statement;
    links consuming it yield L528 modulo tier-0 composition and say so
    (links 4–6 do). **The composed warrant of the held prefix ends here at
-   tier 1** (minimum over L315 t2, L683 t2, L325(e) t1).
+   tier 0** (minimum over L315 t2, L683 t0, L325(e) t1).
 
 3. **HELD — [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]], the
    tape face (tier 0; the equivalence itself is kernel-held,
@@ -113,7 +113,7 @@ no importable engine below the kill's strength).
 4. **HELD — the corner filter (tier-0 composition; carriers:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
    and [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-   FORCED PACKAGE riding L683 tier 2, L325(c)(e) tier 1 (at 6c1c2eefb it
+   FORCED PACKAGE riding L683 tier 0, L325(c)(e) tier 1 (at 6c1c2eefb it
    read tier 1 and at 01e88d5a0 tier 0),
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L577(C)(D)
    tier 1; depth reading definitional,
@@ -123,7 +123,7 @@ no importable engine below the kill's strength).
    `ν(w) ∈ Z_{≥0}` (L601's in-statement fact (0.1)); DIV* forces infinitely
    many ones, so `ν ≥ 1`; cylinder uniqueness makes `ν` realize `w`; DIV* is
    equivalent to divergence for every seed (L601, in-statement), so `ν`'s
-   orbit diverges; post-FLOOR that orbit carries (F) (L683 t2) and NT
+   orbit diverges; post-FLOOR that orbit carries (F) (L683 t0) and NT
    (L325(e) t1), whose word-level forms — NT (`ρ_j → ∞`) and the convergent
    ledger — are the tier-0 forced package; an all-ones tail is impossible
    for an integer realizer (`v2(x+1)` finite forces the next even step), so
@@ -266,7 +266,7 @@ no importable engine below the kill's strength).
    rich self-aligned class in Z_2); must couple unbounded rungs along ONE
    FIXED seed (the P-HIT no-go: every finite cylinder reading is reproduced
    by the least cylinder realizer); no finite transcript closes it (L582
-   tier 2 + I.3's one-cylinder pre-kill); density heuristics on deposit bits
+   tier 0 + I.3's one-cylinder pre-kill); density heuristics on deposit bits
    are dead (the recorded 66/62 refutation; the repaired object is the exact
    criterion (C.1)–(C.4)). The gap remains ONE statement wearing three filed
    coordinates: the (C.4)/forecast coordinate; the two-window disjunction of
@@ -341,8 +341,8 @@ no importable engine below the kill's strength).
     repaired core, the stratum re-opens as a fifth gap with the same
     seed-support coordinate available (link 3 is audit-independent).
 
-**Composed warrant.** Held prefix: links 1–2 at tier 1 (minimum over L315
-tier 2, L683 tier 2, L325(e) tier 1; at 6c1c2eefb L325 read tier 1 and at
+**Composed warrant.** Held prefix: links 1–2 at tier 0 (minimum over L315
+tier 2, L683 tier 0, L325(e) tier 1; at 6c1c2eefb L325 read tier 1 and at
 01e88d5a0 tier 0). Links 3–6 are tier-0 links (link 3's equivalence
 kernel-held; links 4–6 compositions at their card-recorded states); link
 5's stratum-(iii) clause additionally qualified by g4. The ordered gap list

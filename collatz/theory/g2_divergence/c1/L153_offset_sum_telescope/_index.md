@@ -58,7 +58,7 @@ statement: |
   exist on both signs and carry no sign contrast.
   [map: C backward chains; 2-3 lattice]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L153.claim
 depends_on: [L152, L133, L25]
 created: 2026-07-23T21:30:00Z
@@ -163,11 +163,13 @@ tail]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), machine-checked on enumerated chains by the
-evidence, and holding at tier 2: the declaration named in the `lean:`
-field, `Collatz.L153.claim`, is kernel-proved and passes the axiom audit
-(propext, Classical.choice, Quot.sound; no sorry, no native_decide), and
-its independent whole-statement fidelity audit is retained under
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity_bfff36c3/_index|evidence/verify/statement_fidelity_bfff36c3/]].
+evidence, and kernel-checked and author-recorded (tier 0): the declaration
+named in the `lean:` field, `Collatz.L153.claim`, is kernel-proved and
+passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
+native_decide), and its independent whole-statement fidelity audit is
+retained under
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity_bfff36c3/_index|evidence/verify/statement_fidelity_bfff36c3/]],
+but the grade's tier-2 acceptance is out of force.
 At subject revision bfff36c3 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) audited `Collatz.L153.statement` against this
 statement field with its in-statement conventions and returned
@@ -178,10 +180,20 @@ equivalence against the core map, and the closing both-signs tails
 sentence, with matching conventions and no strengthened hypothesis or
 weakened conclusion; the grader (separately spawned fresh-context session,
 Claude Fable 5.1; `grade.md`) graded the report **PASS** and asserted tier
-2 for L153 at that revision, conditional on the non-author clean-checkout
-Lean gate, which ran at filing (`bash scripts/gate.sh --clean 5155ab64`,
-exit 0, `lean/` subtree identical to bfff36c3's). Three sentences of the
-statement field are not conjuncts of the named declaration, disclosed as
+2 for L153 at that revision on conditions that included the non-author
+clean-checkout Lean gate, which ran at filing on 2026-09-17
+(`bash scripts/gate.sh --clean 5155ab64`, exit 0, `lean/` subtree identical
+to bfff36c3's), and L25 reading proved, tier 2, with no stale mark, when
+the record was filed. L25 read tier 0 at filing and reads tier 1 now, so
+under the contract the acceptance is out of force: a grade written
+conditional on a premise's tier is governed by its condition, only a
+grader can waive a grader's condition, and the decision filed with the
+record that the condition does not bind it applies no grader's accepted
+judgment and is neither a grader's nor a decider's assertion. Tier 2 waits
+on L25 reaching tier 2, or a fresh grade of the retained report that
+resolves the L25 condition, together with a fresh non-author clean gate of
+the then-current tree. Three sentences of the statement field are not
+conjuncts of the named declaration, disclosed as
 the grade requires: (1) the (b) annotation "(necessarily a = v3(u_{L+1}))"
 is delivered by the sibling kernel theorem
 `Collatz.IsBackwardChain.tail_exponent_eq_padicValNat` with
@@ -201,8 +213,9 @@ read proved, tier 0 at filing (lowered at 5155ab64 for want of its own
 retained fidelity record, where the grade's recheck condition expected
 tier 2) and reads proved, tier 1 in the live ledger on its filed
 refutation review, its own fidelity record still owed; the same gate
-kernel-checks that declaration, and the tier-2 tree rests on the kernel
-proof and the fidelity audit, not on L25's card tier. L133 and L152 read
+kernel-checks that declaration, and the kernel proof and the fidelity
+audit stand, but the grade's condition on L25's card tier governs the
+acceptance. L133 and L152 read
 proved, tier 1, at filing and scope the reading only; both read tier 0 in
 the live ledger (lowered for want of a retained record of their own; at
 6c1c2eefb they read tier 1), consumed at the standing on their own cards
@@ -238,10 +251,12 @@ Nothing mathematical is open; (d)'s existence side is the
 nontrivial-3n+1-cycle conjecture itself, deliberately outside this
 page's claim.
 
-- [x] Tier 2: beside the kernel proof `Collatz.L153.claim`, the
+- [ ] Tier 2: L25 at tier 2, or a fresh grade of the retained report that
+  resolves the L25 condition, with a non-author clean gate of the
+  then-current tree. Beside the kernel proof `Collatz.L153.claim`, the
   independent whole-statement fidelity audit at subject revision
   bfff36c3 -- the reviewer's report (refutation-failed), the separate
-  grader's grade (PASS, tier 2 asserted) and the non-author
+  grader's grade (PASS, tier 2 asserted on conditions) and the non-author
   clean-checkout Lean gate at filing -- is retained under
   `evidence/verify/statement_fidelity_bfff36c3/`; the earlier reviewer
   harness under `evidence/verify/` remains a leg, not a report.

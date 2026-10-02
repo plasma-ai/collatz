@@ -154,7 +154,7 @@ S-unit scaling with the path staying in or returning to the thick part — is
 false in the only convention that has content, with the design's own
 integrality vector as the certificate.
 
-## Corollary D (total escape of mass; depends on L683, tier 2)
+## Corollary D (total escape of mass; depends on L683, tier 0)
 
 Let `s_k = ρ_k/3^{a_k}` (the divergence shadow). Then `x_k = 3^{a_k}(n+s_k)/2^k`
 and, by Theorem C and `a_k ≤ k`,

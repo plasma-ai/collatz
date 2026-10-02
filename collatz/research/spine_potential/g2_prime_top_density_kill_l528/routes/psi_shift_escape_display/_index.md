@@ -39,7 +39,7 @@ The three ingredients live on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 (the DICT dictionary at its e4 evidence leg, the H2_V clause, D3) and
 compose here for the first time; the bounded-depth equivalence rides
-L647 (tier 1 — ledger row).
+L647 (tier 0 — ledger row).
 
 **The functional.** `Ψ2(w) := limsup_{j∈H} log2 Z_j`, firing
 certificate `t_j ≠ 0` at `j ∈ H` (the H2_V index skeleton); kill form
@@ -60,7 +60,7 @@ every depth: a realizer has `2^{d_{j+1}} | x_j + 1` at every index, so
 `t_j = 0` on the stabilized tail and `Z_j ≤ (n+1)P_∞/2` — firing
 infinitely often on H and realization are germ-scale mutually
 exclusive. Non-finitarity: the condition is a tail event; L582
-(tier 2 — ledger row) convergent-realizes every finite prefix, so no
+(tier 0 — ledger row) convergent-realizes every finite prefix, so no
 initial segment decides it — entry 3's clause (i) exactly.
 
 **The honest open middle.** Upward forcing under

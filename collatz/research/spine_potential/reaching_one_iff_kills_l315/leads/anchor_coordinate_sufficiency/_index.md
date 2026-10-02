@@ -144,7 +144,7 @@ opening does not change divergence. Its anchor stream is infinite: a finite
 positive value permits only finitely many consecutive odd steps
 (\(v_2(x+1)<\infty\)), while a positive integer orbit cannot remain even
 forever. [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a), tier 1, gives pairwise distinct
-odd points. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2, gives convergence both of the reciprocal sum over
+odd points. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 0, gives convergence both of the reciprocal sum over
 odd points and of the full actual-orbit reciprocal sum. L325(c), tier 1, then
 gives convergence of \(\sum_{p\ge0}(R_p^{\rm odd})^{-1}\), where
 \(R_p^{\rm odd}=3^p/2^{e_p}\) is its Syracuse scale.
@@ -249,10 +249,10 @@ CERT-E therefore give the author-recorded candidate proof
 \tag{5}
 \]
 
-The load-bearing proved rows are L315 and L683 (tier 2), L325 (tier 1), L260
+The load-bearing proved rows are L315 (tier 2), L325 (tier 1), L683 and L260
 (tier 0), and L647's MASTER identity (L10 and L115 both read tier 1).
 The forced package and B1 composition are reproved in Section 3 at this page's
-own tier-0 candidate standing rather than imported from L647's bank (tier 1
+own tier-0 candidate standing rather than imported from L647's bank (tier 0
 with L647's row). L379 and L577 are context but are not load-bearing. L419 is
 refuted as stated and is not used; no anchored Stewart/Yu/Bugeaud-type
 effective engine is imported.
@@ -267,7 +267,7 @@ besides NT and the convergent ledger, for some fixed \(V\ge0\) it required
 \tag{H2V}
 \]
 
-L647 (tier 1) proves that forbidding bounded \(\Phi\) on this class kills the
+L647 (tier 0) proves that forbidding bounded \(\Phi\) on this class kills the
 moved-corner set carrying \(H2_V\). It does **not** say that every divergent
 orbit satisfies an \(H2_V\) condition. Indeed L315 separates exactly the other
 possibility as L527: pd checkpoint depths tending to infinity. Thus the
@@ -531,7 +531,7 @@ contrapositively turns that into \(K_A\). \(\square\)
    normalization contributes a bounded remainder. That is the sharp form of the
    coordinate, and it is what an attack on either clause has to move.
 
-**Priority.** The mechanism in Lemma G is L647's mechanism (a) (tier 1), which
+**Priority.** The mechanism in Lemma G is L647's mechanism (a) (tier 0), which
 states for any word that \(\Phi_j\le B\) infinitely often forces one positive
 integer to realize the whole word; L647 runs it on the \(H2_V\)-restricted
 corner class. What is recorded here is its pairing with the \(H2_V\)-free
@@ -569,7 +569,7 @@ the card stays **tier 0**.
 **Facts of record.**
 
 1. **The equivalence stands at candidate standing dependent on its proved
-   inputs, never above it:** L325 (tier 1) and L647's MASTER (tier 1) are
+   inputs, never above it:** L325 (tier 1) and L647's MASTER (tier 0) are
    load-bearing
    through Lemmas F and B1.  Kernel routing therefore internalizes L325's
    inverse-scale identity and L647's MASTER ingredients before kernel use;
@@ -580,7 +580,7 @@ the card stays **tier 0**.
    archimedean divergence statement into an integer ladder, discharging an
    analytic hypothesis by integrality/pigeonhole with no equidistribution
    and no anchored engine.  Its mechanism is L647's mechanism (a)
-   (tier 1); the novelty is the pairing with the \(H2_V\)-free forced
+   (tier 0); the novelty is the pairing with the \(H2_V\)-free forced
    package — a composition, filed as one.
 3. **The \(H2_V\)-only route is a failed approach with an explained gap:**
    [[research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_horn_split/_index|anchor_horn_split]]

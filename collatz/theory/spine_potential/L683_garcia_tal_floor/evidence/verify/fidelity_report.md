@@ -2,10 +2,10 @@
 name: theory/spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report
 title: L683 whole-statement fidelity audit
 desc: |
-  The non-author reviewer's whole-statement fidelity audit closing
-  L683's tier-2 gate: the pinned ledger row restated with its scope
-  fences, the type of Collatz.L683.claim checked against it across
-  the eight kernel modules and connector surfaces at the frozen
+  The non-author reviewer's whole-statement fidelity audit of L683,
+  ungraded and warranting no tier: the pinned ledger row restated with
+  its scope fences, the type of Collatz.L683.claim checked against it
+  across the eight kernel modules and connector surfaces at the frozen
   commit, the staged author record audited rather than trusted, and
   the verdict fidelity-confirmed. Mathematical correctness is outside
   the commission; the sole question is statement fidelity.

@@ -135,8 +135,8 @@ the factorization
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]](d) the same
 two-band closure would have paid the kill(FD) cell as well. The floor
 itself is held by
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2), and
-the qualified successor of this refuted row is L565.
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
+kernel-checked), and the qualified successor of this refuted row is L565.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter keeps
 L416 on the ledger as one of the four refuted-as-written rows L416--L419, each

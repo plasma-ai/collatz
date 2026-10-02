@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -86,7 +86,7 @@ firing-condition card.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze held at tier 0 with its clearance
-contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
+contingency named; entry 3 EMPTY BY CITATION on L683 (tier 0) +
 L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
 one gap: entry 4, the CARRY face, owned by this front, is the
 whole remaining obligation and equals the unsplit
@@ -317,7 +317,7 @@ form — almost every {P,Q} residual word has finite reach via the
 010-junction decoder transport — is a named proof obligation, not
 established here.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the L683 dossier (tier 2)
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the L683 dossier (tier 0)
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
 N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
 sharp in-tree exponent delta2 = 138/139. Composed with the

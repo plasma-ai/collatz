@@ -4,7 +4,7 @@ desc: |
   Lead (reformulation): "every divergent trajectory of T has O(log X)
   odd points below X" -- the full occupancy ceiling stated as a
   foreign-readable strengthening of Garcia-Tal's reciprocal-sum
-  theorem (L683, tier 2), from summability to point counting.
+  theorem (L683, tier 0), from summability to point counting.
   Equivalent to "the sub-linear band is seedless" modulo the score
   dichotomy; no partial result exists in print. Bridge obligation:
   exactly the dichotomy's mint. Tier 0.
@@ -39,7 +39,7 @@ speaks.
 the score dichotomy (tier 0; its held inputs at their ledger tiers, read live on
 [[research/spine_potential/no_divergent_orbit_l529/leads/realized_score_dichotomy/_index|realized_score_dichotomy]]).
 As a foreign statement it strengthens Garcia-Tal -- the corpus's FLOOR,
-L683 (tier 2, read live): Sigma_p 1/x_p < infinity over a divergent
+L683 (tier 0, read live): Sigma_p 1/x_p < infinity over a divergent
 orbit's odd points -- from reciprocal summability to point counting at
 the ghost's own profile (L34, tier 1: the ghost ray has O(log N)
 points below N, so the ceiling is exactly the statement that genuine
@@ -67,7 +67,7 @@ named stratum kill in the band.
 ## Lens
 
 Sign-site: inherited from the ceiling route -- rho-positivity orients
-the returns and the dichotomy's helds spend L683 (tier 2) and L147(c)
+the returns and the dichotomy's helds spend L683 (tier 0) and L147(c)
 (tier 0); the counting statement itself is sign-blind, and its
 consumption lives entirely in the bridge (which is why the bridge is
 the obligation). Ghost: the ceiling equals the ghost's profile, so the

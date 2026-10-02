@@ -40,7 +40,7 @@ feeding the FLOOR branch of
 surviving shape (f) are sterile at their stated scopes — together with what
 survives, and with the general route's reopening witnessed in §5. No claim id
 is minted here. [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (FLOOR) is
-cited at **tier 2**; [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at
+cited at **tier 0**; [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at
 **tier 0** and [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
 at **tier 1**, read live. Clause (VI) is conditional on L601's tier-0
 positionality/equivalence statement; no unconditional theorem is inferred.
@@ -127,7 +127,7 @@ something sharper than "two limits of one series":
 > the bounded factor `1 + B_R(w)/n`.
 
 > **(III) Effective form (candidate; tier 0).** With `F = Σ_p 1/x_p` over the
-> odd points — finite on every divergent positive orbit by **L683 (tier 2)** —
+> odd points — finite on every divergent positive orbit by **L683 (tier 0)** —
 > the cylinder identity gives the exact per-term relation
 > `1/x_{e_p} = 3b_p/(n + B_{p−1})` (`b_p` the `p`-th term of `B_R`,
 > `B_p = Σ_{q≤p}b_q`), and the Riemann-sum bound gives
@@ -232,7 +232,7 @@ infinitely many nonzero binary digits in `ν(w)`.*
 
 > **(VI) The price (conditional; tier 0).** Conditional on L601's positionality
 > inventory and its corollary `L527 ⟺ TIF*` (tier 0, read live), and on L683
-> (tier 2) through (III): `(F-TIF)` is **equivalent to L527**. This is a
+> (tier 0) through (III): `(F-TIF)` is **equivalent to L527**. This is a
 > condition on L601, not an unconditional theorem consuming a tier-0
 > premise. Forward: real
 > convergence implies `DIV*` by (I), so TIF\* covers the class. Backward: every

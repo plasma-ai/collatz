@@ -38,7 +38,7 @@ different last DIV objects: `div_face_direct_kill` is the map of record, on
 hypothesis economy — its DIV side never needed FLOOR — and this map is the
 value-side supply chain. Post-FLOOR the discriminating fact is moot in
 substance: FLOOR is minted
-([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2), this map's
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 0), this map's
 DIV half is already held through it, and BOTH maps converge on the same
 single residual — the CARRY face, PF-H2-minus on the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
@@ -133,7 +133,7 @@ entry 1.
    the earlier record's standing — scope carried.
    L683 SUPERSESSION (entries 4–6, reconciled): FLOOR itself is minted and
    kernel-certified ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]],
-   tier 2, `Collatz.L683.claim`) — the financing chain's payoff becomes
+   tier 0, `Collatz.L683.claim`) — the financing chain's payoff becomes
    the level-resolved KS ledger (the clause-(iii) count itself), never
    the floor; entries 4–6 are consumed at that revised target, and any
    reading of the L565 financing as "yielding FLOOR" is superseded.

@@ -73,7 +73,7 @@ The shelf folder is
 - [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_gating_protocol/_index|banach_tarski_gating_protocol]]:
   Open lead: six recorded links order the Banach-Tarski entries into one gated
   protocol -- L269's certified atom counts as D1's acceptance test, L153(d) as
-  D3's tier-2 anchored target, the Schreier spectral measure as the first
+  D3's tier-0 anchored target, the Schreier spectral measure as the first
   fence-evading construction, the Tarski side as an advance admissibility
   filter, the sandwich/quasimorphism split as one design law, L333's battery as
   the vetting gate -- sharing one calibration set: the three negative cycle
@@ -721,7 +721,7 @@ its shelf folder is
   it is eventually periodic iff shallow-pd recurrence is cofinal at bounded
   depth ...
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]:
-  Lead: the Garcia-Tal import lands FLOOR (L683, tier 2) — every divergent
+  Lead: the Garcia-Tal import lands FLOOR (L683, tier 0) — every divergent
   positive shortcut orbit has convergent odd-point reciprocal sum, via
   collision-free transversal embedding, the window-uniform bound GT(6), and
   exact dyadic summation.
@@ -754,7 +754,7 @@ its shelf folder is
   Lead: the per-window census upgrades the FORCED convergent ledger from
   exponent 1 to a power saving, sum (2^{N_j}/3^{D_j})^s < infinity for every s >
   138/139 (sharp Chernoff exponent) on every divergent positive T-orbit, carried
-  by MASTER (L10 and L115, tier 1) and FLOOR (tier 2) only, no L647 bank
+  by MASTER (L10 and L115, tier 1) and FLOOR (tier 0) only, no L647 bank
   consumed; no band-lock at any c < 139/138.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/mahler_holonomic_pincer/_index|mahler_holonomic_pincer]]:
   Statement-work lead: one rigidity jaw held (divergent orbits have irrational
@@ -788,7 +788,7 @@ its shelf folder is
   times.
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]:
   PF-H2-minus, post-FLOOR residual — no n, V with Div and H2_V and NT and (F) —
-  equivalent to L528 on L683 (tier 2) and L325(e).
+  equivalent to L528 on L683 (tier 0) and L325(e).
 - [[research/spine_potential/g2_prime_top_density_kill_l528/leads/published_frontier_baseline/_index|published_frontier_baseline]]:
   Baseline lead: six published-frontier facts divergence-side leads are read
   against.
@@ -919,7 +919,7 @@ its shelf folder is
 - [[research/spine_potential/no_divergent_orbit_l529/leads/strengthened_gt_ceiling/_index|strengthened_gt_ceiling]]:
   Lead (reformulation): "every divergent trajectory of T has O(log X) odd points
   below X" -- the full occupancy ceiling stated as a foreign-readable
-  strengthening of Garcia-Tal's reciprocal-sum theorem (L683, tier 2), from
+  strengthening of Garcia-Tal's reciprocal-sum theorem (L683, tier 0), from
   summability to point counting.
 - [[research/spine_potential/no_divergent_orbit_l529/leads/three_shell_no_go_convergence/_index|three_shell_no_go_convergence]]:
   Comparison of scoped obstructions on the L527 and L529 routes: the two weld
@@ -1843,7 +1843,7 @@ its shelf folder is
   exhaustive 2048-thread descending family, 100 threads are keyhole-admissible,
   92 have zero reads at the three designated states, 83 at EVERY visit of their
   actual orbits, with terminating read-free witnesses — so a positive supply
-  theorem cannot be finite-local: L582 (tier 2) realizes every finite parity
+  theorem cannot be finite-local: L582 (tier 0) realizes every finite parity
   word by a convergent orbit, hence no finite parity/residue proxy implies
   divergent residual membership.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/mechanical_pad_z_exposure/_index|mechanical_pad_z_exposure]]:

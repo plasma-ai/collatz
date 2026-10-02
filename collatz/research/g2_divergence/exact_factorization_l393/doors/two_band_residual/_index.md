@@ -4,7 +4,7 @@ desc: |
   Open door: close the two-band residual (corridor middle band +
   far band at the 2^j/j^{2+eps} count shape) that clause (d)
   reduces kill(FD) to -- the same bands the KS-mass composite L565
-  finances for kill(S). The floor is held by L683 (tier 2); a
+  finances for kill(S). The floor is held by L683 (tier 0); a
   closure would still buy, on the tier-0 L535 weld, kill(S) and a
   second route to the floor through the unverified clause (d).
   Carries the obstruction inventory O0-O4, led by the
@@ -33,7 +33,7 @@ the 2^j/j^{2+eps} count shape and FLOOR follows through
 These are the same two bands the kill(S) composite
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
 finances. FLOOR itself is already held by
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2).
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0).
 What a band closure still buys, both purchases riding the tier-0
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] weld
 that reduces kill(S) to these bands: kill(S), whose recorded closing

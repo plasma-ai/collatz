@@ -95,7 +95,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
 
 1. HELD —
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved,
-   tier 2 read live), FLOOR: convergent reciprocal sum over the odd
+   tier 0 read live), FLOOR: convergent reciprocal sum over the odd
    points of every divergent positive T-orbit. Buys: the corner's value
    calibration exists at all.
 2. HELD (tier-0 compositions riding proved rows) —
@@ -479,7 +479,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    bounded depth `Phi_j -> infinity` IFF `Z_j -> infinity`: this
    item's `Z`-obligation IS
    [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-   `Phi`-law (tier 1, read live) in other
+   `Phi`-law (tier 0, read live) in other
    coordinates — one lever, not two. The defect outside bounded
    depth is one-sided and exact: `Z_j <= B` gives only
    `n_min^+(j) < 2^{d_{j+1}} B`, which need not squeeze the plain
@@ -744,7 +744,7 @@ Mint, hold, and intake decisions on this page's audited material
 
 ## Fences
 
-- **L582** (proved, tier 2 read live) consumed, not violated: every
+- **L582** (proved, tier 0 read live) consumed, not violated: every
   finite prefix has convergent realizers, so the word law is a germ
   statement — only the infinitely-often form over the infinite word
   stands, and that is what the all-`j` pinch contradicts. The

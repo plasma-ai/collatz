@@ -157,7 +157,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L150 | [faces only pessimal exponent](theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_index.md) | g2_divergence | proved | 0 |  |
 | L151 | [missing ingredient characterization](theory/g2_divergence/c2/L151_missing_ingredient_characterization/_index.md) | g2_divergence | proved | 0 |  |
 | L152 | [straggler nonemptiness](theory/g2_divergence/c1/L152_straggler_nonemptiness/_index.md) | g2_divergence | proved | 0 |  |
-| L153 | [offset sum telescope](theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md) | g2_divergence | proved | 2 | `Collatz.L153.claim` |
+| L153 | [offset sum telescope](theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md) | g2_divergence | proved | 0 | `Collatz.L153.claim` |
 | L154 | [signed term stress test](theory/wall/sign_datum/L154_signed_term_stress_test/_index.md) | wall | proved | 0 |  |
 | L155 | [bounded inventory collapse](theory/wall/foundations/L155_bounded_inventory_collapse/_index.md) | wall | proved | 0 |  |
 | L156 | [wsat engine witness](theory/g2_divergence/bx/L156_wsat_engine_witness/_index.md) | g2_divergence | proved | 0 |  |
@@ -434,7 +434,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L579 | [bounded recycling exclusion](theory/g1_tower/L579_bounded_recycling_exclusion/_index.md) | g1_tower | proved | 1 |  |
 | L580 | [bounded bank sunit exclusion](theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md) | g1_tower | proved | 0 |  |
 | L581 | [supercritical count escape](theory/g2_divergence/div/L581_supercritical_count_escape/_index.md) | g2_divergence | proved | 0 |  |
-| L582 | [finite word convergent completion](theory/g2_divergence/div/L582_finite_word_convergent_completion/_index.md) | g2_divergence | proved | 2 | `Collatz.L582.claim` |
+| L582 | [finite word convergent completion](theory/g2_divergence/div/L582_finite_word_convergent_completion/_index.md) | g2_divergence | proved | 0 | `Collatz.L582.claim` |
 | L583 | [canonical word values form all scale](theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index.md) | g2_divergence | proved | 0 |  |
 | L584 | [canonical word values form all scale](theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md) | g2_divergence | refuted | 0 |  |
 | L585 | [regular variation capacity package](theory/g2_divergence/L585_regular_variation_capacity_package/_index.md) | g2_divergence | proved | 1 |  |
@@ -472,9 +472,9 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L644 | [drift carry identity and p1](theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index.md) | wall | proved | 0 |  |
 | L645 | [drift threshold](theory/wall/wallb/d2_d3/L645_drift_threshold/_index.md) | wall | proved | 0 |  |
 | L646 | [spine window family](theory/wall/wallb/d2_d3/L646_spine_window_family/_index.md) | wall | proved | 0 |  |
-| L647 | [anchor coordinate boundedness equivalence](theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md) | g2_divergence | proved | 1 |  |
+| L647 | [anchor coordinate boundedness equivalence](theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md) | g2_divergence | proved | 0 |  |
 | L651 | [ks ledger power saving](theory/g2_divergence/div/L651_ks_ledger_power_saving/_index.md) | g2_divergence | proved | 0 |  |
-| L683 | [garcia tal floor](theory/spine_potential/L683_garcia_tal_floor/_index.md) | spine_potential | proved | 2 | `Collatz.L683.claim` |
+| L683 | [garcia tal floor](theory/spine_potential/L683_garcia_tal_floor/_index.md) | spine_potential | proved | 0 | `Collatz.L683.claim` |
 | L684 | [tape form cycle shell](theory/spine_potential/L684_tape_form_cycle_shell/_index.md) | spine_potential | proved | 0 |  |
 | L685 | [tape form divergence shell](theory/spine_potential/L685_tape_form_divergence_shell/_index.md) | spine_potential | proved | 0 |  |
 | L686 | [tape form g2p horn](theory/spine_potential/L686_tape_form_g2p_horn/_index.md) | spine_potential | proved | 0 |  |

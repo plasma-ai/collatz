@@ -35,7 +35,7 @@ reduction — four mutations firing.
 **Status: open; tier 0 throughout.** Nothing here asserts a tier the tree can
 warrant beyond author-recorded standing. No claim id is minted.
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](i)–(ii)
-(tier 2) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
+(tier 0) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0) are cited at their filed tiers;
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 1,
@@ -78,7 +78,7 @@ odd, so `e_N ≤ 2A_N − 1` and `a_{N+1} = (3e_N+1)/2 ≤ 3A_N − 1 < 3A_N =
 A_{N+1}`. The second display is the first divided by `A_N` against the
 interface identity. For the canonical form, reduce `Q_N a_N = A_N R_N + C_N`
 mod `A_N`: `a_N ≡ C_N Q_N^{−1}`, and `0 ≤ a_N < A_N` makes it the least
-residue; `3 ∤ C_N` by **L582(i)** (tier 2) makes it nonzero once `O_N ≥ 1`. ∎
+residue; `3 ∤ C_N` by **L582(i)** (tier 0) makes it nonzero once `O_N ≥ 1`. ∎
 
 The bound is attained: the all-ones word has `R_N = 2^N − 1` and
 `a_N = 3^N − 1 = A_N − 1` at every `N`, so no better constant is available.
@@ -165,7 +165,7 @@ computation `C_{s+d} = 3^d C_s + 2^s(3^d − 2^d)`,
 length `g_{N−1}` backwards by (i) gives
 `a_{end of run N−1} ≡ −2^{g_{N−1}} (mod 3^{D_N})`; reducing modulo
 `3^{d_{N−1}}` against (ii) gives `2^{g_{N−1}} ≡ 1 (mod 3^{d_{N−1}})`.
-**L582(ii)** (tier 2: `2` is a primitive root mod `3^k`) makes the order
+**L582(ii)** (tier 0: `2` is a primitive root mod `3^k`) makes the order
 `2·3^{d_{N−1}−1}`, which is even. ∎
 
 *The converse is false (computational evidence).* The divisibility does not

@@ -5,10 +5,9 @@ desc: |
   orbit has convergent reciprocal sum over its odd points, and in
   fact the full actual-orbit reciprocal sum converges. Imported
   composition on Garcia-Tal (1999); survived a sealed independent
-  six-rung verification; kernel triple Collatz.L683.claim plus
-  non-author whole-statement fidelity audit fidelity-confirmed
-  (tier 2). No downstream kill sentence is part of the claim.
-  Proved; map: T.
+  six-rung verification; kernel triple Collatz.L683.claim plus an
+  ungraded non-author fidelity audit; author-recorded (tier 0). No
+  downstream kill sentence is part of the claim. Proved; map: T.
 tags: []
 sources: []
 id: L683
@@ -27,7 +26,7 @@ statement: |
   twin control in evidence is a finite computational control on the
   method's machinery, not a proved twin statement. [map: T]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L683.claim
 created: 2026-07-30T08:29:27Z
 updated: 2026-09-05T00:54:50Z
@@ -59,33 +58,39 @@ on the library card), verification record, and dual reading live on the
 import record:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]].
 
-**Tier 2.** All three legs of the tier-2 warrant stand on this tree.
+**Standing.** Kernel-checked and author-recorded (tier 0).
 (i) The named kernel declaration `Collatz.L683.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide) —
 the eight modules under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`.
-(ii) Whole-statement fidelity is confirmed by a non-author statement
-audit: an isolated fresh-context fidelity reviewer,
-auditing at pinned commit `7840f2ce30cbd07cdf88029c005e29590e612c18`,
-returned **fidelity-confirmed** — the declaration's type renders the
-complete ledger statement whole (positive universal domain, exact
+(ii) An isolated fresh-context non-author fidelity reviewer, auditing at
+pinned commit `7840f2ce30cbd07cdf88029c005e29590e612c18` (the 2026-07-31
+subject), returned **fidelity-confirmed** — the declaration's type renders
+the complete ledger statement whole (positive universal domain, exact
 shortcut map, actual-clock divergence, both reciprocal-series
 conclusions, quantifier order and constants), with no material
 omission, weakening, strengthening, undisclosed convention, or hidden
 definitional vacuity; the full audit report is adopted at
-`evidence/verify/fidelity_report.md`. The four author-record defects
-that report names are stale-locator/historical-rerun genre on the
-kernel lane's staging records, not on the frozen theorem type. The
-statement text was reworded to remove predecessor identifiers and
-stale standing glosses; its mathematical content is unchanged (see the
-verification record).
+`evidence/verify/fidelity_report.md`, and the report itself says it
+changes no tier. The four author-record defects that report names are
+stale-locator/historical-rerun genre on the kernel lane's staging
+records, not on the frozen theorem type. No separate fresh-context grader
+graded the audit, no non-author clean-checkout gate is recorded, and no
+grader or decider asserted the tier; the tier law has required all three
+since 2026-09-17, so the record warrants no tier 2. The statement text
+was reworded after the audit to remove predecessor identifiers and stale
+standing glosses; its mathematical content is unchanged (see the
+verification record), and a fresh audit should cover the current
+statement.
 (iii) The adversarial history beneath it: an independent, sealed,
 fresh-context six-rung verification (verdict refutation-failed,
 sixteen-item checklist closed) on a custody-frozen dossier, followed by
 a non-author commissioning grading that re-ran the structurally
 disjoint reproduction leg and the dyadic-summation leg fresh with
 byte-matching verdict lines and confirmed the reviewer's independence
-record. The warrant is the independent reviewers' verification, never
-self-promotion.
+record. Neither that review's report nor its grade is retained — the
+import record keeps four of its legs without a report or grade — so they
+warrant no tier, and there is no tier 1 either. The card asserts no tier
+of its own.
 
 ## Scope, stated loud
 
@@ -102,7 +107,7 @@ verification, and no whole-row promotion follows. The parenthetical in the
 statement records exactly this standing; it was updated from the row-level
 reading (tier 0, no whole-row independent verification) to the clause-level
 one with the mathematical content unchanged, and the `statement:` field
-remains the audited object of this claim's tier-2 fidelity record (see the
+remains the audited object of this claim's fidelity record (see the
 verification record). The consequence sentence itself remains outside this
 claim and is no
 claim card's statement: the DIV-face composition it names has no claim card

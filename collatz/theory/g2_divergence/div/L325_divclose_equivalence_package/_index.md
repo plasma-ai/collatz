@@ -72,12 +72,12 @@ ledger. Exact integer/Fraction arithmetic; exit 0 = green.
 **Significance.** This is the setup claim of the reciprocal-sum floor
 program (DIV-CLOSE): every divergent positive T-orbit has *finite*
 reciprocal sum over its odd points. That floor is now proved separately
-by [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2).
-The five-way equivalence (c) expresses it in five interchangeable
-currencies -- product growth, renormalized value, clock ratios, and
-dyadic occupancy -- and every later claim of the lane prices the floor
-in whichever currency its mechanism reads. The dyadic form (5) is the
-one the occupancy criterion
+by [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
+kernel-checked). The five-way equivalence (c) expresses it in five
+interchangeable currencies -- product growth, renormalized value, clock
+ratios, and dyadic occupancy -- and every later claim of the lane prices
+the floor in whichever currency its mechanism reads. The dyadic form (5)
+is the one the occupancy criterion
 [[theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index|L327]]
 localizes (consuming (1)<=>(5) and the capacity count), and the
 run-mass reformulation
@@ -94,8 +94,8 @@ L330(d).
 hypothesis, so the forward composition gives the tame-face exclusion;
 the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
-spells out this use of L683 (tier 2) and L325(e) (tier 1 on the record
-below; it read tier 0 at 01e88d5a0).
+spells out this use of L683 (tier 0, kernel-checked) and L325(e) (tier 1
+on the record below; it read tier 0 at 01e88d5a0).
 The CONVERSE remains unproved by this claim: the recorded dip-profile
 caveat concerns an infinite reciprocal sum through dips of size
 ~ p log p at odd-step time p while never being W-tame. That hypothetical
@@ -235,13 +235,15 @@ reading consistent with the bound x_{s_0} 2^W P_inf (Finding 3); "exact
 two-sided constants" means explicit, not sharp (Finding 4); the Scope
 paragraph's composition sentence with L683 depends on L683's statement,
 outside the reviewer's read set, and the grader resolved it (L683's frozen
-statement is precisely the floor hypothesis of (e), proved, tier 2)
-(Finding 5); the bare rerun line in `evidence/_index.md` presupposes an
-interpreter with `tools` importable (Finding 6). The grade's PASS is the
-tier-1 acceptance: this card cites the grade (`grade.md`) and the report
-(`report.md`) and asserts no tier of its own. It applies to the statement
-field with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
-`evidence/_index.md` and `evidence/main.py` as they stand at `01e88d5a0`. The
+statement is precisely the floor hypothesis of (e), proved, tier 2 as the
+ledger read at the grading of 2026-09-18; L683 reads tier 0 now, for want
+of a graded record of its own) (Finding 5); the bare rerun line in
+`evidence/_index.md` presupposes an interpreter with `tools` importable
+(Finding 6). The grade's PASS is the tier-1 acceptance: this card cites the
+grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
+own. It applies to the statement field with its Conventions and Scope
+paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
+`evidence/main.py` as they stand at `01e88d5a0`. The
 current text differs from the reviewed text in three places, none
 mathematical: the Scope paragraph's tier remark on L325(e) and the
 Conventions paragraph's tier remark on L63, two of the three tier remarks

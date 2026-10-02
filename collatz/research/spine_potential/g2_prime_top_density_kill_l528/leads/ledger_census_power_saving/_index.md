@@ -5,7 +5,7 @@ desc: |
   from exponent 1 to a power saving, sum (2^{N_j}/3^{D_j})^s < infinity
   for every s > 138/139 (sharp Chernoff exponent) on every divergent
   positive T-orbit, carried by MASTER (L10 and L115, tier 1) and FLOOR
-  (tier 2) only, no L647 bank consumed; no band-lock at any
+  (tier 0) only, no L647 bank consumed; no band-lock at any
   c < 139/138. Consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely,
   L565's CONCLUSION with no L565 hypothesis. Tier 0; c = 2 survives,
   no kill language.
@@ -76,7 +76,7 @@ The chain consumes only proved ledger rows plus the dossier instantiation:
   both tier 1;
 - the **deposit recursion** `c_{j+1} = 3^{d_{j+1}}c_j + 2^{N_j}(3^{d_{j+1}}−2^{d_{j+1}})`
   — L647's CONVENTIONS, definitional;
-- **FLOOR** — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2;
+- **FLOOR** — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 0;
 - the **per-window census** inside L683's dossier legs (b1's own
   instantiation), as re-verified on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill]].

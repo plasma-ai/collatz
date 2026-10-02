@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual
 desc: |
   PF-H2-minus, post-FLOOR residual — no n, V with Div and H2_V
-  and NT and (F) — equivalent to L528 on L683 (tier 2) and L325(e). The
+  and NT and (F) — equivalent to L528 on L683 (tier 0) and L325(e). The
   forced package stays OUT of the statement; the out-(i) domination
   fence is one-way; the mantissa/clock bound ties bounded-depth
   ratios to the tame clock, Archimedean stabilization the
@@ -33,7 +33,7 @@ Alignment/separation only; proves nothing about divergent orbits.
 ***
 
 **Lead, tier 0 (author-recorded page).** The equivalence below is
-elementary logic over two rows read live — L683 at tier 2 and L325,
+elementary logic over two rows read live — L683 at tier 0 and L325,
 which reads tier 0 in the live ledger (lowered for want of a retained
 record of its own; at 6c1c2eefb it read tier 1); the statement itself
 is an OPEN obligation, not a result. This page is the DIV-face
@@ -60,7 +60,7 @@ x_k = T^k(n), d_k = v_2(x_k + 1); pd_n(k) is
 **PF-H2-minus is equivalent to L528 on L683 and L325(e) alone.** (⇐) L528
 says no n, V has Div(n) and H2_V(n), a superset of this configuration,
 so it implies PF-H2-minus. (⇒) Conversely
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2, read live) gives
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read live) gives
 Div ⟹ (F), and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 0 read live; lowered for want of a retained record of its own; at
@@ -162,7 +162,7 @@ segment satisfy exactly
 the depth factor lies in [2^{−V}, 2^V]; (x+1)/x ∈ [1,2]; L325's ledger
 gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
 P ≤ P_∞ < ∞
-([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] tier 2 through
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] tier 0 through
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c),
 tier 0 read live), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
 bounded mantissa ratios against k_0 and the clock agree up to the

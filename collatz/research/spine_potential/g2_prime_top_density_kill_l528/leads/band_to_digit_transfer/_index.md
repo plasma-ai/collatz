@@ -185,7 +185,7 @@ not an operative kill mechanism on the corner.
 carries an exact anchor↔tape dictionary confining this page's
 high-lift branch to the boundary `a_N = P_N`, and
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](ii)
-(tier 2) empties that boundary inside that lead's own scope fence —
+(tier 0) empties that boundary inside that lead's own scope fence —
 **necessary, never sufficient**, and the scope fence rides the
 cross-cite: the confinement is a structural increment on the (C)
 dichotomy's exhaustiveness leg, not an operative kill on the corner.
@@ -225,7 +225,7 @@ is the anchored-form sharpening of the filed
 "import a Stewart/Yu/Bugeaud engine" leg by theorem. The unanchored
 full-coset variant is separately dead:
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](ii)
-(tier 2) makes `2` primitive modulo every `3^{D_N}`, so the full-coset
+(tier 0) makes `2` primitive modulo every `3^{D_N}`, so the full-coset
 minimum is identically `1`.
 
 *Adaptive rider (computational evidence):* an adaptive
@@ -392,7 +392,7 @@ Caveats that travel with it:
   law on this page is sign-blind.
 - **Divergence** is consumed exactly once, upstream (the corner class
   encodes NT through
-  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) +
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
   (tier 1)), and never invoked again here.
 
@@ -406,7 +406,7 @@ Caveats that travel with it:
    noncanonical lifted state can change the digit; the integer lift is
    load-bearing. Brick: a theorem, 3,700/5,550 explicit witnesses.
 3. **The full-coset floor at these conductors** — dead:
-   L582(ii) (tier 2) makes the minimum identically 1.
+   L582(ii) (tier 0) makes the minimum identically 1.
 4. **Fixed pure-power perturbation** (`C_N = P_N − k Q_N`, fixed `k`)
    — collapses: the carry law forces `k(3^{d_N} − 2^{1+d_{N+1}}) = 1`,
    whose only positive solution is `k = 1, d ≡ 2` — the constant word,

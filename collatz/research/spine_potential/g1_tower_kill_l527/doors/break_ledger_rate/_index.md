@@ -1437,7 +1437,7 @@ and therefore, summing over ALL infinitely many events at once,
 `Φ(x_{p'}) < Φ(x_{k*})` STRICTLY (suffix-minimum argument, from the
 definition); the targets of distinct windows are distinct indices;
 `b(x) ≤ (24/ln 2)/x`;
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) gives
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) gives
 convergence of the full actual-orbit reciprocal sum on a divergent
 orbit.
 

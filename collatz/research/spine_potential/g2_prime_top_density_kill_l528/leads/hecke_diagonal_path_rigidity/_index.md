@@ -43,7 +43,7 @@ zero-entropy or non-recurrent enemies.
 verifier report commit `61bdc604`).** Two surfaces are distinguished.
 The frozen DICHOTOMY package was **refuted-as-stated** because its route face
 used `g_k·Z[1/6]²` for the `S_2`-right object, although that module is constant.
-The principal Theorems A–C, Corollary D under live tier-2 L683, the pointwise
+The principal Theorems A–C, Corollary D under live tier-0 L683, the pointwise
 thick-phase statement, and the reopening consequences at the `Z[1/2]`
 convention were **refutation-failed** under the disjoint pass. The module
 declaration below is an author repair. Later bytes inherit neither candidate
@@ -117,7 +117,7 @@ face would erase the only contentful convention.
   `m^R(g_k) ≤ (n+s_k)·2^{-k(1 - (a_k/k)·log₂3/2)} ≤ (n+s_k)·2^{-0.2075k}`.
   On a divergent orbit `s_k` is bounded: its increment at each odd step
   is exactly `(n+s_k)/(3x_k)`, the reciprocal sum converges by
-  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2), and a
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0), and a
   discrete Gronwall bound gives `s_k ≤ (n/3)·A·e^{A/3}` with
   `A = Σ 1/x_k`. Hence `m^R(g_k) → 0` at least exponentially,
   `{k : m^R(g_k) ≥ ε}` is finite for every `ε`, and every weak-* limit

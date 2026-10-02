@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -160,7 +160,7 @@ exactly: in the exhaustive 2048-thread descending family, 100
 threads are keyhole-admissible, 92 have zero reads at the three
 designated states, 83 at EVERY visit of their actual orbits, with
 terminating read-free witnesses — so a positive supply theorem
-cannot be finite-local: L582 (tier 2) realizes every finite
+cannot be finite-local: L582 (tier 0) realizes every finite
 parity word by a convergent orbit, hence no finite parity/residue
 proxy implies divergent residual membership.  Tier 0.
 

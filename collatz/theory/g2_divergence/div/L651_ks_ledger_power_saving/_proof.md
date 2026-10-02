@@ -32,8 +32,8 @@ from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]
 lead on [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s
 ladder, at that lead's own recorded standing (tier 0, author-recorded),
-riding [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2)
-through its dossier instantiation.
+riding [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
+kernel-checked) through its dossier instantiation.
 
 **(1) Run injection.** A j-run is a maximal set of consecutive odd
 points lying in `B_j` (L329's setting fixes the convention). Maximality

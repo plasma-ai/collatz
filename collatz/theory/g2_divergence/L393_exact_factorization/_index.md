@@ -124,8 +124,8 @@ second cell to terrain already under attack: kill(FD)'s run mass
 rides the same two bands the (S)-leg composite
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
 finances for kill(S). The floor itself is held by
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2);
-a two-band closure would still buy, on the tier-0
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0,
+kernel-checked); a two-band closure would still buy, on the tier-0
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] weld that
 reduces kill(S) to these bands, kill(S) and, through (d), a second
 route to the floor beside L683.
@@ -182,19 +182,19 @@ identifiers and stale standing glosses; its mathematical content is
 unchanged (see the verification record).
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
-(tier 2) gives the reciprocal-sum floor on every divergent positive
-orbit. Combining that theorem with
+(tier 0, kernel-checked) gives the reciprocal-sum floor on every
+divergent positive orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1 in the live ledger on the refutation review filed under its
 `evidence/verify/`; it read tier 1 until a9fa24a6a lowered it) empties
 the whole cofinally-tame side. Hence both the narrow cell reading of
 kill(DIV) used in (a) and the whole-side reading identified by (b) hold
-on that chain of one tier-2 row and one tier-1 row. L683
+on that chain of one kernel-checked tier-0 row and one tier-1 row. L683
 read through the factorization (a) also yields kill(FD): the
 (R_p -> infinity, divergent-sum) cell is empty. That reading rests on
-L683 (tier 2) and clause (a)'s fragment warrant (see the verification
-record); it takes no tier from this row and, like the DIV-face
-composition recorded on the research side
+L683 (tier 0, kernel-checked) and clause (a)'s fragment warrant (see the
+verification record); it takes no tier from this row and, like the
+DIV-face composition recorded on the research side
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]),
 has no claim card of its own. These contextual consequences do not
 alter L393's own tier-0 warrant; whole-row verification of this
@@ -242,8 +242,8 @@ awaits its non-author fidelity audit.
 
 **What this claim does NOT assert.** It does not close either kill: the
 factorization names the two cells, and their emptiness comes from the post-L683
-reading above (L683 at tier 2 with L325(e) at tier 1, and with (a)), not from
-this row's own warrant. It does not assert the two-band
+reading above (L683 at tier 0, kernel-checked, with L325(e) at tier 1, and
+with (a)), not from this row's own warrant. It does not assert the two-band
 closure (that is [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
 target), only the reduction TO it. The obstruction inventory for the two-band
 route to kill(FD) lives on the
@@ -280,7 +280,7 @@ door.
 
 1. two_band_residual -- the same bands L565 finances for kill(S);
    one closure would give the floor a second route beside L683
-   (tier 2), screened first against the Proposition-U law.
+   (tier 0, kernel-checked), screened first against the Proposition-U law.
 2. Adversarial verification of L535 and clause (d)'s composition.
 3. Adversarial verification of clause (c) -- (a)+(b) already hold
    their fragment warrant (see the verification record); (c) and

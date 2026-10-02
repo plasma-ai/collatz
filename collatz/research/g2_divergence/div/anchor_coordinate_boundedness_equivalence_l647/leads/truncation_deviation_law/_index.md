@@ -35,7 +35,7 @@ twin's exact bounded analog 5(8/9)^j.
 **Status: open.  Tier 0 (author-recorded).**  A letter-scale exact law
 with a designed successor on
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-ladder (row read live at tier 1), in the coordinates of
+ladder (row read live at tier 0), in the coordinates of
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0, read
 live).  Everything below is candidate structure or exact finite
 census; nothing has a non-author audit.

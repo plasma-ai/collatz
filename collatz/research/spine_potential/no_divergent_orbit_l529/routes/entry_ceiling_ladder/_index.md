@@ -58,7 +58,7 @@ return counts R_j >~ j^{1/beta - 2}.
   and exactly the ghost's own count (L34, tier 1: the ray has O(log N)
   points below N).
 
-**The honest price.** FLOOR (L683, tier 2, read live) gives
+**The honest price.** FLOOR (L683, tier 0, read live) gives
 Sigma V_j 2^{-j} < infinity; the ceiling demands an EXPONENTIAL
 strengthening of the only global occupancy theorem the corpus holds.
 This is not an estimate to sharpen but a mechanism to find, and L327's
@@ -100,7 +100,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
 
 1. HELD -- L315 (tier 2, read live): L529 read on words through the
    three-kill decomposition.
-2. HELD -- L683 (tier 2, read live): FLOOR on every divergent positive
+2. HELD -- L683 (tier 0, read live): FLOOR on every divergent positive
    T-orbit.
 3. HELD -- L146(P3)/L147(c) (tier 0, read live): the affine channel and
    the side law.
@@ -145,7 +145,7 @@ Completion pair: one rational series read at two completions -- the
 band-D form's Z_2 sum against its R-side convergence, the grade being
 the R-side profile. Sign-site: rho-positivity orients the returns (the
 return law's rho > 0, L146(P3) tier 0), and the fence arithmetic
-spends L683 (tier 2) and L147(c) (tier 0). Ghost: the ladder's
+spends L683 (tier 0) and L147(c) (tier 0). Ghost: the ladder's
 statements count DISTINCT INTEGERS in dyadic blocks and consume the
 exact return identity -- block capacity over actual integers is the
 input the ghost ray's abstract points lack (L34, tier 1); the

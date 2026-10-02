@@ -242,7 +242,10 @@ tier 1 on the regrade of its filed record
 (`evidence/verify/refutation_review_a9fa24a6a/`), promoted in this landing
 once L328 and L376 stood at tier 1 (both from `44a692135`), in the order
 L328, L376, L379;
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] reads tier 2;
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] read tier 2 at
+the landing of 2026-09-18 and reads tier 0 now, kernel-checked and
+author-recorded for want of a graded record of its own, which leaves the
+acceptance in force because the grade's condition names only L379 and L29;
 none carries a stale mark; and `git diff 0633fa431` over the four subject
 paths is empty. The order is L29, L379, then L579, recorded here and on
 the record's filing page; this card cites the grade and asserts no tier of
@@ -339,10 +342,11 @@ carries the Pillai-equation check alongside the standing flags on
 
 - [x] (i)–(vi) proved and machine-checked fence-free; the fragment is cited
   on L428's repaired card and on the rank-1 door's fragment ledger.
-- [x] (vi)'s FLOOR sharpening filed: with L683 (read live, tier 2) the
-  telescope error on divergent orbits is an orbit constant
-  (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so deficit certificates are N-free there;
-  the log-in-count display remains the general-tail claim.
+- [x] (vi)'s FLOOR sharpening filed: with L683 (read tier 2 at filing; it
+  reads tier 0 now for want of a graded record) the telescope error on
+  divergent orbits is an orbit constant (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so
+  deficit certificates are N-free there; the log-in-count display remains
+  the general-tail claim.
 - [x] The batch pass's evidence/consequence repairs: N3 control polarity
   (fires, exit-determining, witness named), keeper snapshot byte-match
   restored, (v)'s exact B >= 2·⌈B/2⌉ − 1 unit carried.

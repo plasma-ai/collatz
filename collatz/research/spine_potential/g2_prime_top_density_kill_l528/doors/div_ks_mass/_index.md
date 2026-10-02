@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass
 desc: |
   Dormant door (DIV face): superseded by the recorded tame-face
-  exclusion from L683 (tier 2) with L325(e) (tier 1). L565's
+  exclusion from L683 (tier 0) with L325(e) (tier 1). L565's
   conditional KS-mass route retains separate non-ledger obligations;
   its L651-based financing retirement remains tier-0 working advice.
 tags: []
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: dormant (superseded for the DIV face).**
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683's reciprocal-sum floor]]
-(tier 2) with
+(tier 0) with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325(e)'s forward tame-face exclusion]]
 (tier 1 in the live ledger; the row read tier 1 until a9fa24a6a lowered
 it and tier 0 at 01e88d5a0) rules out divergent orbits with cofinally

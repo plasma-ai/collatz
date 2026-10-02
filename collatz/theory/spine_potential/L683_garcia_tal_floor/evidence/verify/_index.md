@@ -1,18 +1,17 @@
 ---
 name: theory/spine_potential/L683_garcia_tal_floor/evidence/verify
 desc: |
-  The corpus-local adoption bundle for L683's tier-2 verification
-  record: the non-author whole-statement fidelity audit
-  (fidelity_report.md) by the fresh-context reviewer at the frozen
-  commit, verdict fidelity-confirmed — the type of Collatz.L683.claim
-  renders the complete ledger statement whole, with no material
-  omission, weakening, undisclosed convention, or hidden vacuity. The
-  four author-record defects it names are stale-locator genre on
-  staging records, not on the frozen theorem type.
+  L683's ungraded non-author fidelity audit (fidelity_report.md): a
+  fresh-context reviewer at the frozen 2026-07-31 subject returned
+  fidelity-confirmed, the type of Collatz.L683.claim rendering the complete
+  ledger statement whole with no material omission, weakening, undisclosed
+  convention or hidden vacuity; its four author-record defects are
+  stale-locator genre on staging records. No grade, non-author clean gate or
+  tier assertion is retained, so the audit warrants no tier.
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor/evidence/verify
@@ -33,10 +32,10 @@ record; refutes nothing; L683's tier cell is untouched.
 
 [[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/docket_check.py|docket_check.py]]: ...
 
-[[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: The non-author reviewer's whole-statement fidelity audit closing
-L683's tier-2 gate: the pinned ledger row restated with its scope
-fences, the type of Collatz.L683.claim checked against it across
-the eight kernel modules and connector surfaces at the frozen
+[[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: The non-author reviewer's whole-statement fidelity audit of L683,
+ungraded and warranting no tier: the pinned ledger row restated with
+its scope fences, the type of Collatz.L683.claim checked against it
+across the eight kernel modules and connector surfaces at the frozen
 commit, the staged author record audited rather than trusted, and
 the verdict fidelity-confirmed. Mathematical correctness is outside
 the commission; the sole question is statement fidelity.
@@ -48,7 +47,7 @@ review probe, and the statement-correspondence note.
 
 ***
 
-The whole-statement fidelity audit that closes L683's tier-2 gate:
+The ungraded non-author fidelity audit of L683's whole statement:
 `fidelity_report.md`, written by an independent, fresh-context non-author,
 audits the eight kernel modules under
 `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` and the connector
@@ -57,7 +56,10 @@ surfaces against the pinned L683 ledger row at frozen commit
 **fidelity-confirmed**, written in full in the report's final section.
 The report retains the admitted subject, independence assessment, exact
 statement correspondence, mathematical findings, and verdict as the durable
-corpus-local record.
+corpus-local record. No separate fresh-context grader graded it, no
+non-author clean-checkout gate is recorded and no grader or decider
+asserted a tier, so it warrants no tier under the tier law; the card is
+author-recorded (tier 0).
 
 **Statement rewording after the audit.** The claim's `statement:` field was
 reworded once after this audit: the standing parenthetical on L393(a) now

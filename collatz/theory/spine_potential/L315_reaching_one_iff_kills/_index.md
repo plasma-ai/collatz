@@ -102,8 +102,14 @@ state", and "Neither fragment carries a verdict, a review, or content the
 report relies on"; the record's filing page states the ruling. The
 non-author clean-checkout Lean gate ran at filing
 (`bash scripts/gate.sh --clean 5155ab64`, exit 0, `lean/` subtree identical
-to bfff36c3's). The statement text is unchanged since the reviewed
-revision; the lowering commit 5155ab64 changed only standing prose.
+to bfff36c3's). The warrant covers only the Lean tree that gate checked on
+2026-09-17. From 2026-09-19 to 2026-10-01 `lean/` changed only in the audit
+program, the gate and self-test scripts, the refusal fixtures and stamp, the
+manifest's compiler fields and one README under `lean/Collatz/G0Cycles`,
+none of them this claim's statement surface or import closure; no fresh
+non-author clean gate has checked the current tree. The statement text is
+unchanged since the reviewed revision; the lowering commit 5155ab64 changed
+only standing prose.
 Dependency reading at filing: L25, consumed only through its kernel
 declaration `Collatz.L25.claim` in the proof, read proved, tier 0 at
 filing (lowered at 5155ab64 for want of its own retained fidelity record)
@@ -129,6 +135,8 @@ chapter's three kill shells, which stay open by design]].
   report (refutation-failed), the separate grader's grade (PASS, tier 2
   asserted) and the non-author clean-checkout Lean gate at filing -- is
   filed under `evidence/verify/statement_fidelity_bfff36c3/`.
+- [ ] A fresh non-author clean gate of the current Lean tree, cited by a
+  decision that applies the filed grade, so the warrant covers it.
 - [x] The assembly is anchor-free: the
   [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] bridges
   forward, the orbit pigeonhole plus the kernel-proved horn partition

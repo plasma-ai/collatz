@@ -118,7 +118,7 @@ free for FULL cosets only — the fixed anchored windows see disjoint
 stretches (minima 10214057 ≠ 19344295 at D = 1738366812781), so windowed
 twin data require transporting the anchor.
 
-**Post-FLOOR clause statuses.** With L683 (tier 2) + L325(e) (tier 1) every
+**Post-FLOOR clause statuses.** With L683 (tier 0) + L325(e) (tier 1) every
 divergent orbit has finite tame sets at every base and width, so the program
 record's clause (ii) is VACUOUS on divergent orbits and clause (iii)
 closes ONLY in its instantiated SC_HIRC scope (the escaping-germ

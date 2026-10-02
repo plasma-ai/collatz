@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # theory/spine_potential
@@ -171,10 +171,9 @@ Proved; map: Syr.
 orbit has convergent reciprocal sum over its odd points, and in
 fact the full actual-orbit reciprocal sum converges. Imported
 composition on Garcia-Tal (1999); survived a sealed independent
-six-rung verification; kernel triple Collatz.L683.claim plus
-non-author whole-statement fidelity audit fidelity-confirmed
-(tier 2). No downstream kill sentence is part of the claim.
-Proved; map: T.
+six-rung verification; kernel triple Collatz.L683.claim plus an
+ungraded non-author fidelity audit; author-recorded (tier 0). No
+downstream kill sentence is part of the claim. Proved; map: T.
 
 [[theory/spine_potential/L684_tape_form_cycle_shell/_index|L684_tape_form_cycle_shell/]]: L684: the G0 cycle shell in tape coordinates. The orbit statement L526 is
 equivalent to saying that every periodic parity word with a positive

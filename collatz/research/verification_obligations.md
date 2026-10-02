@@ -323,8 +323,10 @@ committed inputs before any history reset.
   records the T3/T6 adjudications and counterexample driver. Those
   refuted-as-stated evidence/scope verdicts do not refute every retained core
   identity or verify later repairs.
-- L582 and L683 retain their non-author fidelity reports with the claims;
-  those records, together with the kernel checks, warrant their tier-2 cells.
+- L582 and L683 retain ungraded non-author fidelity reports and no
+  non-author clean gate; under the tier law they warrant no tier 2, and
+  each needs a graded fresh-context fidelity review of its current
+  statement and a non-author clean gate.
 
 In particular, an independent verdict on a frozen earlier statement must not be
 rewritten to imply that the verifier read a later repair. Continuing the

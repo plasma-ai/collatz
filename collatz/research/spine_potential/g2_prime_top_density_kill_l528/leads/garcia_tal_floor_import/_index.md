@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
 desc: |
-  Lead: the Garcia-Tal import lands FLOOR (L683, tier 2) — every
+  Lead: the Garcia-Tal import lands FLOOR (L683, tier 0) — every
   divergent positive shortcut orbit has convergent odd-point
   reciprocal sum, via collision-free transversal embedding, the
   window-uniform bound GT(6), and exact dyadic summation. Survived a
@@ -30,9 +30,9 @@ only; each leg documents a failing input.
 ***
 
 **Standing.** The import row is minted
-([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 2 on
-the live ledger — kernel-held with non-author fidelity) and is consumed by the
-primary sketch (the
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], proved, tier 0 on
+the live ledger — kernel-held, author-recorded, its non-author fidelity
+audit ungraded) and is consumed by the primary sketch (the
 div_face_direct_kill entry-3 closure) and the post_floor_residual lead;
 the kill(DIV)/kill(FD) consequence sentence stays dependency-held at
 L393(a) exactly as this page fences it (L393's (a)+(b) verdict, in-place
@@ -92,16 +92,17 @@ closed with no hit and no silence, and the verdict was refutation-failed with
 no self-promotion. A non-author grader then re-ran the structurally
 disjoint reproduction leg and the dyadic-summation leg fresh (byte-matching
 verdict lines), confirmed the pass's independence record from its command
-output, and recorded the grade. The independent pass and the non-author
-grade together warrant tier 1 for the boxed statement. The ledger row (L683)
-stands at tier 2 on the further warrant its card records — the kernel
-declaration `Collatz.L683.claim` plus a non-author whole-statement fidelity
-audit — and the tier is asserted there, as the ledger records it.
+output, and recorded the grade. Neither the pass's report nor its grade is
+retained, so they warrant no tier for the boxed statement. The ledger row
+(L683) is kernel-checked and author-recorded (tier 0): its card records the
+kernel declaration `Collatz.L683.claim` plus an ungraded non-author
+whole-statement fidelity audit, which does not meet the tier-2 law, and the
+ledger records that tier.
 
 ## The two consequences (cofinally-tame side; kill(FD) through L393(a))
 
 - **Cofinally-tame side, no L393 clause consumed:**
-  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) with
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) with
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
   (tier 1 in the live ledger; it read tier 1 until a9fa24a6a lowered it
   and tier 0 at 01e88d5a0) gives that no divergent positive orbit is
@@ -117,7 +118,7 @@ audit — and the tier is asserted there, as the ledger records it.
   Clauses (a)+(b) of L393 carry a tier-1 fragment warrant, the owner's grade
   on two independent fresh-context cycles cited by revision on L393's card;
   the L393 row stays tier 0 because clauses (c)+(d) have no independent
-  verification. The kill(FD) reading rests on L683 (tier 2) and clause (a)'s
+  verification. The kill(FD) reading rests on L683 (tier 0) and clause (a)'s
   fragment warrant, inherits that standing, and takes no tier from the L393
   row; the sentence "hence kill(DIV) and kill(FD)" in L393(a)'s cell
   vocabulary stays dependency-held there and must not be cited as a
@@ -153,7 +154,7 @@ mean, not in GT(6).
 - **L325(e) discharges immediately, and it costs no L393 clause.** That
   clause is filed as a conditional whose hypothesis is this import's boxed
   statement verbatim; discharging it gives, at the live standing of the two
-  rows it composes (L683 tier 2, L325(e) tier 1), that
+  rows it composes (L683 tier 0, L325(e) tier 1), that
   **no divergent positive orbit is cofinally tame** — for every fixed `W`
   only finitely many `W`-tame times, equivalently `R_p -> infinity` on every
   divergent positive orbit. In the two-by-two classification this empties the

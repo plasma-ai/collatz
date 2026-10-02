@@ -313,7 +313,7 @@ uncapped). The census (C4) rides
 list for m = 92..105 is the filed statement, conditional on the
 wedge's graded inputs consumed as printed — the rider travels).
 The closed-relation vocabulary of (G3) rides
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]] (tier 2,
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]] (tier 0,
 kernel-backed: telescoping and the fertile-endpoint lattice
 dichotomy are its clauses (a) and (b)). For all of these the
 citation is re-priceable in this tree: the warrant lives on the cited

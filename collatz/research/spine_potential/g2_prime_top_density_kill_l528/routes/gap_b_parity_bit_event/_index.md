@@ -946,7 +946,7 @@ gains a factor 4 — immaterial to the corner constants below.
    `sum_{i<j} log2 L(d_i,g_i) = lambda D_j - N_j = rho_j`. Since `b_i < 2`
    and `U_{i+1} - 2 = 2x_{i+1}`,
    `etahat_i <= log2(1 + 2/(U_{i+1}-2)) <= 1/(x_{i+1} ln 2)`, and
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 2,
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved, tier 0,
    read live: every divergent positive T-orbit has
    `sum_p 1/x_p < infinity`) makes `Ehat` finite. So
    `log2 U_j <= log2 U_0 + rho_j + Ehat`.
@@ -1154,7 +1154,7 @@ binary-depth gap-one word (realizer 1, NT and the ledger both false)
 composition on the bare word class.
 
 **(D3v) DEAD — "divergence forces `Phi_j -> infinity`" as an insertable
-lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 1)
+lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 0)
 states outright that, on its package, bounded `Phi` is equivalent to one
 positive divergent realizer — so the proposed monotonicity lemma IS the
 corner nonexistence target in disguise, and (per BUD above) the budget
@@ -1282,7 +1282,7 @@ with `3h - Delta_j` unbounded above.
 > with `Y_i = (3X_i - 1)/2 = 2^{2a_i-1} z_i`, `E* = sum_i eta_i < infinity`
 > the summable correction of `Y_{i+1} = Lambda(a_i) Y_i + 1`
 > (`Lambda(a) = 3^a/2^{2a-1}`), finite by
-> [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2, read
+> [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read
 > live) since `eta_i <= C/X_i` on a divergent orbit.
 >
 > *Proof.* Telescoping gives

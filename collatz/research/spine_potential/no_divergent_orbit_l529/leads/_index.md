@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-02T18:19:00Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -179,7 +179,7 @@ the full conjecture is termination.
 [[research/spine_potential/no_divergent_orbit_l529/leads/strengthened_gt_ceiling/_index|strengthened_gt_ceiling/]]: Lead (reformulation): "every divergent trajectory of T has O(log X)
 odd points below X" -- the full occupancy ceiling stated as a
 foreign-readable strengthening of Garcia-Tal's reciprocal-sum
-theorem (L683, tier 2), from summability to point counting.
+theorem (L683, tier 0), from summability to point counting.
 Equivalent to "the sub-linear band is seedless" modulo the score
 dichotomy; no partial result exists in print. Bridge obligation:
 exactly the dichotomy's mint. Tier 0.

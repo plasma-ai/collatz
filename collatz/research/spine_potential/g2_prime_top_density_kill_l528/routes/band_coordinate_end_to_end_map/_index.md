@@ -53,7 +53,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    below lands one of the three conjuncts.
 
 2. **HELD —
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) +
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
    (tier 1 in the live ledger; it read tier 1 until a9fa24a6a lowered it
    and tier 0 at 01e88d5a0), normalized as PF-H2-minus on
@@ -69,7 +69,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    height dictionary (tier-0 compositions; carriers:
    floor_forced_word_law's forced package and
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]'s
-   factorization, resting on L683 tier 2,
+   factorization, resting on L683 tier 0,
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L325(c)
    tier 1; the chart itself
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
@@ -92,7 +92,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    growth through exponential height). Exhaustive by construction.
 
 5. **HELD at card-recorded state — cell A dies, grammar-universal (tier-0
-   composition on floor_forced_word_law, resting on L683 tier 2 + L379
+   composition on floor_forced_word_law, resting on L683 tier 0 + L379
    tier 1 through link 3).** A divergent positive realization forces the
    ledger series to converge, so every ledger-divergent word is the tail
    word of no divergent positive orbit: FLOOR takes `c ≤ 1`, with NO grammar
@@ -356,7 +356,7 @@ residual there and this map's gap g2 is one instrument menu for it.
     `(d_j,g_j)=(2+epsilon_j,1)`: its rho increments are at least
     `log2(9/8)`, so its height coordinate is exponential, while its maximum
     depth is three.  On this full binary family the restricted kill is
-    exactly `forall epsilon, Phi_j(W_epsilon) -> infinity` at L647's tier-1
+    exactly `forall epsilon, Phi_j(W_epsilon) -> infinity` at L647's tier-0
     A1/mechanism-(a)/(b) standing.  The adaptive-congruence instrument
     space on this cell is resolved on both named branches on
     [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
@@ -442,8 +442,8 @@ residual there and this map's gap g2 is one instrument menu for it.
     and no filed cap or floor reaches it; instruments aimed at
     cell E must say which side of that face they address.
 
-**Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
-tier 2, L683 tier 2, and L325(e) tier 1 in the live ledger; the prefix read
+**Composed warrant.** Held prefix: links 1–2, tier 0 (minimum over L315
+tier 2, L683 tier 0, and L325(e) tier 1 in the live ledger; the prefix read
 tier 1 until a9fa24a6a lowered L325 and tier 0 at 01e88d5a0). Links 3–6
 are tier-0 compositions at their card-recorded states; link 6 additionally
 conditional on gap g1. The

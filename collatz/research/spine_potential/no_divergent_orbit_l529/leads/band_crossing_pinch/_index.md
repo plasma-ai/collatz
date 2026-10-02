@@ -85,7 +85,7 @@ and dock the effective-family question at
 
 ## Lens
 
-The counted currency IS the deposit stream, spent through L683 (tier 2,
+The counted currency IS the deposit stream, spent through L683 (tier 0,
 read live). Twin: the identity transports; the pinch dies at the
 missing twin floor plus the reversed m-drift, with the 1, 5, 17 receipt
 above. Ghost: the law excludes nothing alone — consumption is named at

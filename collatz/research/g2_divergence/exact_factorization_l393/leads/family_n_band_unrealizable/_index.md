@@ -32,7 +32,7 @@ proves a divergent ledger series `Σ_j 2^{−ρ_j}` for every `n` — is
 orbit-unrealizable by a divergent positive orbit.
 
 **Warrant chain.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
-(tier 2) forces `Σ_j 2^{−ρ_j} < ∞` on every divergent positive orbit
+(tier 0) forces `Σ_j 2^{−ρ_j} < ∞` on every divergent positive orbit
 (the forced package on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]);
 a word whose ledger series provably diverges is therefore realized by

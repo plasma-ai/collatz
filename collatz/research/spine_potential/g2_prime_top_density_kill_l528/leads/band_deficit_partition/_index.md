@@ -42,7 +42,7 @@ verification tier and none is promoted by its author.
 **Dependency disclosure, stated at the standing actually consumed.** The kill
 half of the TRANSFER consumes bridge `digit_forcing_alignment_bridge`'s
 N1(1)(2)(3), N1′ and R2 at their live **tier-0** standing. [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s row is ledger
-tier 1, but the sub-objects used — the storage identity A1
+tier 0, but the sub-objects used — the storage identity A1
 (`Phi_j = n_min(j) + Gamma_j`) and the nesting mechanisms (a)/(b) — are labeled
 **tier-0 candidate inside that row's own hypotheses bank**, and are consumed at
 that standing, not at the row's. [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]/[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] are used only for their statements as

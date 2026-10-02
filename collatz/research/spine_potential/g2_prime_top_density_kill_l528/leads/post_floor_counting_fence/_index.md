@@ -68,7 +68,7 @@ local x+1 residue at every displayed cell + compatible exact
 finite-cylinder realizers", because the residues are functions of the
 word (the realizer arithmetic is
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](iii)–(iv),
-tier 2, already one of the barrier's three sides below). Executable
+tier 0, already one of the barrier's three sides below). Executable
 bar: any candidate bridge to the residual using only words and the
 residues x ≡ 2^d − 1 (mod 2^{d+1}) is rejected by this page without
 further argument.
@@ -149,7 +149,7 @@ zeros then a run of length s_i between them. Then, exactly:
   the accumulated per-cell plus-carry correction is EXACTLY determined
   by {m_0, m_q, P_{0,q}}.
 - **(d)** On a divergent positive orbit P_{0,q} ≤ P_∞ < ∞ by
-  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2)
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0)
   through
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
   (tier 1: sum 1/x_j < ∞ iff P_∞ < ∞, exact two-sided constants), so

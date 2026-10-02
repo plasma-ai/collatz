@@ -46,5 +46,7 @@ accepted and ignored).
 **Fidelity record.** `statement_fidelity_bfff36c3/` is the record of the
 independent whole-statement fidelity audit of `Collatz.L153.claim` that,
 with the kernel proof and the non-author clean-checkout gate run at
-filing, warrants the card's tier 2; `main.py` here is a reviewer leg
-without a report or grade and confers no tier.
+filing, warrants tier 2 only once the grade's L25 condition holds; the
+acceptance is out of force while it does not, and the card is
+author-recorded (tier 0). `main.py` here is a reviewer leg without a
+report or grade and confers no tier.

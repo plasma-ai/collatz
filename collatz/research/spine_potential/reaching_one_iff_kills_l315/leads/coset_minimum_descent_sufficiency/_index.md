@@ -387,7 +387,7 @@ truncation \(1.584\) gives \(53(1.584)<84\), the wrong sign.
 
 ## 6. Finite-locality fence
 
-L582 (proved, tier 2) says every fixed finite nonzero parity word occurs on a
+L582 (proved, tier 0) says every fixed finite nonzero parity word occurs on a
 convergent positive orbit.  The
 `mandatory_visit_supply_obstruction` and `zero_read_depth_persistence` leads
 under L568 sharpen the same warning: a fixed finite mandatory read cannot

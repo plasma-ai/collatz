@@ -74,7 +74,7 @@ The implication direction is **weaker-but-informative**.  A closed coupling
 would show that the values on a bounded-depth pd subsequence of a divergent
 orbit have infinitely many prime divisors.  That does not kill L528's horn.
 The old FLOOR payoff is superseded: [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
-(tier 2) already proves FLOOR.  Live value remains arithmetic information of
+(tier 0) already proves FLOOR.  Live value remains arithmetic information of
 the L528 shape and a possible input to the dyadic count-shape consumers.
 
 ## Candidate classical-wave theorem, with the object bridge stated
@@ -267,7 +267,7 @@ depth-zero pd positions: at an offset `L+s` in the one-run,
 `j>=1` is defeated by `3r-2(L-j)>0`.  The interval has exactly `r` odd steps.
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]
-(tier 2) completes every such word to a convergent positive-integer orbit while
+(tier 0) completes every such word to a convergent positive-integer orbit while
 preserving the displayed pd certificates.  Explicitly, its carry is
 `c_r=2^L(3^r-2^r)`, and the primitive-root congruence in L582 gives a completion
 exponent

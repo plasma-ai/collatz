@@ -4,7 +4,7 @@ desc: |
   End-to-end map (open): L528 through the face split at the
   cofinal-tameness clock. Post-FLOOR state: three held links
   (L315 tier 2; the freeze held at tier 0 with its clearance
-  contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
+  contingency named; entry 3 EMPTY BY CITATION on L683 (tier 0) +
   L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
   one gap: entry 4, the CARRY face, owned by this front, is the
   whole remaining obligation and equals the unsplit
@@ -64,7 +64,7 @@ that datum or it is wall-blind.
    prosecution -- it buys only the vocabulary in which the closure of one
    side is stated. The live obligation is the **unsplit** {Div and H2} = empty.
 
-3. HELD (empty by citation -- L683 (tier 2) + L325(e) (tier 1); the literal
+3. HELD (empty by citation -- L683 (tier 0) + L325(e) (tier 1); the literal
    WITHOUT-FLOOR program survives as insurance only) -- the DIV face:
    {Div and CT and H2} = empty, historically posed WITHOUT FLOOR
    (owner: this program; the door program's bar object). What must
@@ -129,7 +129,7 @@ that datum or it is wall-blind.
    alone cannot close it: the next input is value-side (the center gate's
    coset minima or the entropic bulk's rate pricing).
    **STATUS, post-FLOOR: this face is EMPTY BY CITATION.** With
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) -- every
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) -- every
    divergent positive T-orbit has convergent odd-point reciprocal sum -- the
    hypothesis of
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)

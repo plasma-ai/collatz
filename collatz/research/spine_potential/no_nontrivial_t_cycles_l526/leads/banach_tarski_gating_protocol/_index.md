@@ -3,7 +3,7 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/leads/banach_tarski_g
 desc: |-
   Open lead: six recorded links order the Banach-Tarski entries into
   one gated protocol -- L269's certified atom counts as D1's
-  acceptance test, L153(d) as D3's tier-2 anchored target, the
+  acceptance test, L153(d) as D3's tier-0 anchored target, the
   Schreier spectral measure as the first fence-evading construction,
   the Tarski side as an advance admissibility filter, the
   sandwich/quasimorphism split as one design law, L333's battery as
@@ -63,14 +63,14 @@ fence rides along from the atom-count reference lead -- B_c's states
 presuppose the realized census, so a probe fed the census decides
 nothing.
 
-**(2) D3's closing clause has a tier-2 anchored target.** The clause
-"implies the positive cycle kill" is the hardest of D3's four, and on
+**(2) D3's closing clause has a kernel-checked, tier-0 anchored target.** The
+clause "implies the positive cycle kill" is the hardest of D3's four, and on
 the record it routed only through the unreduced transitivity
 reformulation.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/germ_groupoid_isotropy/_index|The
 germ groupoid isotropy lead]] re-poses it on
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153 -- proved,
-held at tier 2 on its live card -- whose clause (d) proves a non-root
+held at tier 0 on its live card -- whose clause (d) proves a non-root
 closed +1 backward-chain relation EQUIVALENT to a nontrivial 3n + 1
 cycle]]: reading backward chains as domain-retaining germ words --
 that lead's own identification, L153 speaking of backward chains and
@@ -202,8 +202,8 @@ tested against the same three cycles -- with two per-carrier controls
 already fixed beside them, the sign-blind M_5 on the Schreier side and
 the at-least-3 count on the operator side.
 
-**What it rests on.** Standing as the live cards print it: L153 proved
-at tier 2; L269, L333, L66, L211 and L337 proved at tier 0.
+**What it rests on.** Standing as the live cards print it: L153 proved at
+tier 0 (kernel-checked); L269, L333, L66, L211 and L337 proved at tier 0.
 Everything else composed here is ladder material -- leads and dormant
 doors, author-recorded, tier-0 by construction, including
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|the

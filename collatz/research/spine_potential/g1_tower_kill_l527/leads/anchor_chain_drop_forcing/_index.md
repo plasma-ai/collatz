@@ -54,7 +54,7 @@ a late deep anchor `p_a`,
 
 ```
 (3/2)·((5/3)^m − 1)·(h_a − 1)  ≤  24 H_a + 30 m + C_FLOOR ,
-C_FLOOR = (24/ln 2) Σ_k 1/x_k  <  ∞   (L683, tier 2).
+C_FLOOR = (24/ln 2) Σ_k 1/x_k  <  ∞   (L683, tier 0).
 ```
 
 Hence `m = O(log(H_a + C_FLOOR))`: non-dropping runs are FINITE, and

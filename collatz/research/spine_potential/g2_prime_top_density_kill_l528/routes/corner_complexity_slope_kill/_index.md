@@ -73,7 +73,7 @@ the eventually periodic slate, roughly a tenfold widening of the
 2. Corner in-block peak (exact arithmetic): every value in return
    block k is ≤ (9 X_k + 5)/4; depth-1 runs descend. Machine-checked on
    all blocks of a realized chain (evidence leg).
-3. Corner height law (riding Theorem D′/L683, tier 2 — ledger row):
+3. Corner height law (riding Theorem D′/L683, tier 0 — ledger row):
    `z_k = 2^{Δ_k}(z_0 + S_k) ≤ (z_0 + S_∞) 2^{αk}` exactly; return k
    sits at parity position N_k ≥ 3k, so the running envelope obeys
    `Φ(n) ≤ (3/2)(z_0 + S_∞) 2^{(α/3)n} + 4` (machine-checked along the

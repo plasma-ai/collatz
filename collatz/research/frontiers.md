@@ -324,10 +324,10 @@ The missing theorem must control the cofinal family, not isolated packets.
 
 ## G2 prime: no bounded-depth horn
 
-L683 and L582 are tier 2; L647's anchor-coordinate boundedness equivalence
-is tier 1. L581 is tier 0 as a whole, despite its unconditional kernel
-fragment L581-PI. The DIV/CARRY reduction claims L565, L566, and L568 are
-tier 0. The chain
+L683 and L582 are author-recorded (tier 0); L647's equivalence is tier 0
+while L683 reads below tier 1. L581 is tier 0 as a whole, despite its
+unconditional kernel fragment L581-PI. The DIV/CARRY reduction claims L565,
+L566, and L568 are tier 0. The chain
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band-deficit partition]],
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement digit ledger]],
 and
@@ -355,7 +355,7 @@ Their owning pages distinguish complete chains from gaps and hypotheses.
 
 The DIV face is closed by the recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor composition]]:
-L683 (tier 2) with L325(e) (tier 1) gives that every divergent orbit is
+L683 (tier 0) with L325(e) (tier 1) gives that every divergent orbit is
 never-cofinally-tame. This composition still lacks its own claim card. Its
 mathematics supersedes the KS-mass approach as a way to close that face while
 preserving the latter's results. L393(a)+(b) already carry a tier-1 fragment

@@ -44,7 +44,7 @@ import-lane program, ranked below the map of record.
 1. **Link 1 carries a wording defect.** As written ("on every
    divergent orbit the selected odd tail points are pairwise distinct
    with divergent reciprocal sum") it contradicts
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2: the
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0: the
    reciprocal sum over odd points CONVERGES on every divergent orbit).
    What L325(e) actually supplies is its CONTRAPOSITIVE with the
    cofinally-tame antecedent: a divergent orbit **with infinitely many

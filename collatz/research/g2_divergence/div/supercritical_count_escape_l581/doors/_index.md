@@ -4,7 +4,7 @@ desc: 'L581''s door shelf, one card: h2_cap_div, the H2-cap divergence door, ret
 tags: []
 sources: []
 created: 2026-07-29T21:59:08Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/doors
@@ -13,7 +13,7 @@ updated: 2026-09-18T12:01:23Z
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div/]]: Door RETIRED TO INSURANCE post-FLOOR: SC_HIRC's object family
 (escaping germs with cofinal W-tameness) is EMPTY on divergent
-orbits by L683 (tier 2) + L325(e) (tier 1), so the WITHOUT-FLOOR
+orbits by L683 (tier 0) + L325(e) (tier 1), so the WITHOUT-FLOOR
 program survives only as insurance against L683's loss. The
 door's L581/SC_HIRC structure and dead-list bricks are
 FLOOR-independent (audited row by row); reopening condition:

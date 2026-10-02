@@ -101,11 +101,19 @@ proof audit and no successful constant bridge or mutation certificate is
 claimed.
 
 The [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_graded|independently graded whole-statement fidelity assessment]]
-records a pass, and this card adopts it. Its constant comparison is an
-independent symbolic derivation; the retained Lean statement checks keep the
-two constant-equality hypotheses explicit. The assessment and its exact inputs
-are retained, together with the record of the non-author clean-checkout gate
-run on the repository revision that landed the native fidelity files.
+records a pass, and its grader recommends tier 2 together with the successful
+non-author clean-checkout kernel gate; once a non-author ran that gate on the
+repository revision that landed the native fidelity files, this card applied
+the grader's recommendation as the tier assertion it cites. Its constant
+comparison is an independent symbolic derivation; the retained Lean statement
+checks keep the two constant-equality hypotheses explicit. The assessment and
+its exact inputs are retained, together with the record of that gate. That
+gate ran on 2026-09-07 and the warrant covers only the Lean tree it checked.
+From 2026-09-08 to 2026-10-01 `lean/` changed in comments of 36 of this
+claim's modules (`FidelitySpec.lean` among them) and, outside the claim, in
+tooling and other claims; the statement, constants, `Fidelity.lean`,
+`Proof.lean`, the seven definition sources and the three toolchain pins are
+unchanged, and no fresh non-author clean gate has checked the current tree.
 
 The paper's version 2.1 (September 6, 2026), now the file held on the source
 card, was read against every statement this card and the fidelity record
@@ -131,3 +139,6 @@ The [[research/frontiers|positive-density frontier]] records a separate research
 question: whether favorable inverse histories admit an arithmetic transport or
 covering argument reaching prescribed starts. L715 supplies a positive-density
 set of convergent starts; that additional bridge remains unproved.
+
+- [ ] The keeper comparison and a fresh non-author clean gate of the current
+  Lean tree, cited by a decision that applies the graded account.

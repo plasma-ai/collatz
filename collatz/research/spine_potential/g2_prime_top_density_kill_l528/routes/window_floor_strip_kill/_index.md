@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill
 desc: |
-  One step before its dyadic summation, the L683 dossier (tier 2)
+  One step before its dyadic summation, the L683 dossier (tier 0)
   contains a strictly stronger per-window theorem — WINDOW-FLOOR:
   N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
   sharp in-tree exponent delta2 = 138/139. Composed with the
@@ -30,7 +30,7 @@ empty.**
 
 ## WINDOW-FLOOR (the unminted theorem inside L683)
 
-The L683 dossier (tier 2; row read live in `collatz/lemmas.md`) proves its
+The L683 dossier (tier 0; row read live in `collatz/lemmas.md`) proves its
 reciprocal-sum bound by a dyadic summation. EXACTLY ONE STEP before
 that summation, its own legs already establish the strictly stronger
 per-window statement: for every divergent shortcut-T orbit and every

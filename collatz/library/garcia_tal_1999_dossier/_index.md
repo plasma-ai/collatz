@@ -43,7 +43,7 @@ power-saving bound GT(6). At `(M, d) = (3, 2)` the map is exactly the shortcut
 which composes GT(6) with the collision-freedom embedding (an infinite orbit's
 values are pairwise non-equivalent, so the orbit embeds whole in a complete
 transversal) and exact dyadic summation into FLOOR — the statement of
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2): every
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0): every
 divergent positive shortcut orbit has convergent reciprocal sum. The paper's
 imported census input (Proposition 1, Heppner's exceptional drop census, DOI
 10.1007/BF01226454) is not load-bearing as an unread constant: the import

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-17T08:16:47Z
+updated: 2026-10-02T19:31:11Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/doors
@@ -17,7 +17,7 @@ updated: 2026-09-17T08:16:47Z
 [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual/]]: Open door: close the two-band residual (corridor middle band +
 far band at the 2^j/j^{2+eps} count shape) that clause (d)
 reduces kill(FD) to -- the same bands the KS-mass composite L565
-finances for kill(S). The floor is held by L683 (tier 2); a
+finances for kill(S). The floor is held by L683 (tier 0); a
 closure would still buy, on the tier-0 L535 weld, kill(S) and a
 second route to the floor through the unverified clause (d).
 Carries the obstruction inventory O0-O4, led by the

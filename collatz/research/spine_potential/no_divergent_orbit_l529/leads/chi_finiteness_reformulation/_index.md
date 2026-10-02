@@ -43,7 +43,7 @@ among the first `j`; both rows tier 0, read live).
 ## The bridge (owed, reconstruction-owing)
 
 The bridges named at grading:
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2, read
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read
 live) plus the extraction side through
 [[theory/wall/sign_datum/L147_sign_consumption_witnesses/_index|L147]](c)
 (tier 1, read live). The row exhibits neither direction's derivation —

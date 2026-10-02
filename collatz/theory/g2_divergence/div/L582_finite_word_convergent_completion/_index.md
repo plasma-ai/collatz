@@ -35,7 +35,7 @@ statement: |
   u is 3 - 2k < 0. [map: T, shortcut clock; parity-cylinder
   coordinates; the bijection step cites L260(T1)]
 status: proved
-tier: 2
+tier: 0
 lean: Collatz.L582.claim
 depends_on:
   - L260
@@ -98,20 +98,26 @@ to drop the stale tier gloss on that citation ("L260(T1), tier 2" became
 "L260(T1)"); the statement's mathematical content is unchanged, the audited
 text is the statement at revision `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`,
 which precedes the rewording, and `Collatz.L582.claim` is untouched. This
-card's own tier rests on its own retained record: the kernel triple and the
-adopted fidelity audit under `evidence/verify/`.
+card is author-recorded; its retained record (the kernel triple and an
+ungraded fidelity audit) does not meet the tier-2 law.
 
-**Tier 2.** All three legs of the tier-2 warrant stand on this tree.
+**Standing.** Kernel-checked and author-recorded (tier 0).
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide).
-(ii) Whole-statement fidelity is confirmed by a non-author statement
-audit: an isolated fresh-context fidelity reviewer,
-auditing at pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
-returned **fidelity-confirmed** — the declaration renders the ledger
-statement's four clauses without a dropped quantifier, hypothesis,
+(ii) An isolated fresh-context non-author fidelity reviewer, auditing at
+pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603` (the 2026-07-31
+subject), returned **fidelity-confirmed** — the declaration renders the
+ledger statement's four clauses without a dropped quantifier, hypothesis,
 fence, map convention, or certificate clause, with every total
 definition fenced before it contributes to the conjunction; the full
-audit report is adopted at `evidence/verify/fidelity_report.md`.
+audit report is adopted at `evidence/verify/fidelity_report.md`, and the
+report itself says it is only the whole-statement correspondence half
+and does not move the ledger tier. No separate fresh-context grader
+graded it, no non-author clean-checkout gate is recorded, and no grader
+or decider asserted the tier; the tier law has required all three since
+2026-09-17, so the record warrants no tier 2. The statement was reworded
+once after the audit (see the dependency roles above), so a fresh audit
+should cover the current statement.
 (iii) The adversarial history beneath it: the whole statement survived
 the independent batch fresh-context adversarial verification charged to
 refute the row frozen at pin
@@ -128,20 +134,19 @@ the adjudication was recorded only by a role phrase naming no grader —
 the second grader is unnamed, and no durable pass/void grading record
 accompanies that move (found by a later fresh-context verification,
 reporting at 2ea1eea7; annotated here, not repaired by invention — see
-the verification record below). The tier-2 warrant does not lean on that
-grading: it stands on the kernel triple and the fidelity audit. The
-warrant is the independent reviewers' verification, never
-self-promotion.
+the verification record below). With no retained grade, that review
+warrants no tier 1 either. The card asserts no tier of its own.
 
 ## Roadmap
 
 - [x] **Verify leg:** independent fresh-context adversarial pass
   complete — the whole statement survived the batch verification's disjoint
   harness (refutation-failed).
-- [x] **Tier-2 gate:** kernel triple (`Collatz.L582.claim`) plus the
-  non-author whole-statement fidelity audit (fidelity-confirmed;
-  `evidence/verify/fidelity_report.md`) — tier 2 is the standing this
-  tree warrants.
+- [ ] **Tier-2 gate:** a graded fresh-context fidelity review of the
+  current statement, a non-author clean gate and an asserting grade or
+  decision; the kernel triple (`Collatz.L582.claim`) and the ungraded
+  non-author fidelity audit (fidelity-confirmed;
+  `evidence/verify/fidelity_report.md`) are retained.
 - [ ] **Survey debt:** the parity-vector completion literature
   (Terras 1976, Everett 1977 — "Iteration of the number theoretic
   function f(2n) = n, f(2n+1) = 3n+2", Adv. Math. 25 (1977) 42–45 —
@@ -189,14 +194,13 @@ still named no second grader and carried no durable verdict-bearing
 commissioning/grading record. The underlying all-word completion theorem and
 its executable mathematics survived that audit.
 
-That defect is recorded, not erased, but it is mooted for the standing tier by
-the later mainline adoption commit
-`009a3af42b189bd38eb6cf0a99a102c5c69b9313`. That commit adopted the
-652-line non-author `evidence/verify/fidelity_report.md`, whose overall verdict
-is `fidelity-confirmed` for the whole statement frozen at
+That defect is recorded, not erased. The later mainline adoption commit
+`009a3af42b189bd38eb6cf0a99a102c5c69b9313` adopted the 652-line non-author
+`evidence/verify/fidelity_report.md`, whose overall verdict is
+`fidelity-confirmed` for the whole statement frozen at
 `5b452fa9fb5e61463189df82519fdd0ab2ec0603`, and paired it with the existing
 kernel triple `Collatz.L582.statement` / `.claim` / `.refutation` on the
-standard axiom trio. Thus the current tier-2 warrant does not rely on the
-defective grading phrase that verification attacked: it relies on the kernel
-triple plus the later adopted, named non-author whole-statement fidelity audit.
-No statement repair or tier change is owed by that verdict.
+standard axiom trio. That audit is ungraded, with no non-author clean gate
+and no asserting grade or decision, so the card is author-recorded (tier 0)
+under the tier law, as the standing paragraph records. No statement repair
+is owed by that verdict.

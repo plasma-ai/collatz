@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-18T12:03:50Z
+updated: 2026-10-02T19:35:12Z
 ---
 
 # theory/g2_divergence/div
@@ -215,15 +215,14 @@ transcript occurs on convergent orbits. Upgrades the door's
 19/19 realizability probe to an all-words theorem; the brick
 under the transport-depletion verdict. Map: T, shortcut clock.
 
-[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647_anchor_coordinate_boundedness_equivalence/]]: L647 (anchor-coordinate boundedness equivalence): the
-moved-corner kill {Div and NT and H2 and convergent ledger} =
-empty is EQUIVALENT to the computable word law "no corner word
-keeps the anchor coordinate Phi_j bounded along a subsequence" --
-Phi_j <= B infinitely often stabilizes the cylinder-minimum
-ladder to one positive realizer, which NT drives divergent;
-conversely B1 pins Phi_j on every realized divergent orbit.
-Coherence-lemma-free; no i.o./all slack. Proved; tier 1 (graded
-review).
+[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647_anchor_coordinate_boundedness_equivalence/]]: L647 (anchor-coordinate boundedness equivalence): the moved-corner kill
+{Div and NT and H2 and convergent ledger} = empty is EQUIVALENT to the
+computable word law "no corner word keeps the anchor coordinate Phi_j
+bounded along a subsequence": Phi_j <= B infinitely often stabilizes the
+cylinder-minimum ladder to one positive realizer, which NT drives
+divergent; conversely B1 pins Phi_j on every realized divergent orbit.
+Proved; tier 0: the graded acceptance is out of force while L683 reads
+tier 0.
 
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651_ks_ledger_power_saving/]]: L651 (KS-ledger power saving): on every divergent positive
 T-orbit the level-resolved run ledger is absolutely bounded --
@@ -249,7 +248,7 @@ studied at the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 door. It is no longer an obstruction to obtaining the reciprocal-sum floor:
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] supplies that floor
-at tier 2, and
+at tier 0, kernel-checked and author-recorded, and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e),
 at tier 1 on its filed record, gives the finite-tame-set consequence NT. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor residual]]

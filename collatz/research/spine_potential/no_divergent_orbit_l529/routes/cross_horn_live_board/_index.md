@@ -134,7 +134,7 @@ statement shells; no tier rides any of them.
    and run-mass frame (L325 and L330 at tier 1, L343 at tier 0; L343 read
    tier 1 at a9fa24a6a; on distinct-values positive \(T\)-orbits), with the
    floor itself held:
-   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) proves
+   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) proves
    it, and L325(e) (tier 1) carries it one way to the face.**  L325 gives the
    exact equivalent currencies for the reciprocal-sum floor, L330 converts the
    relevant currency to run mass, and L343 closes the hover residual by the
@@ -178,12 +178,12 @@ statement shells; no tier rides any of them.
    unsplit \(\{Div\wedge H2\}=\emptyset\) (owner:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
    on L528's ladder; the L683-with-L325(e) composition still owes its own
-   claim card).**  L683 (tier 2) with L325(e) (tier 1) gives that every
+   claim card).**  L683 (tier 0) with L325(e) (tier 1) gives that every
    divergent orbit is never cofinally tame, so the cofinally-tame DIV face
    \(\{Div\wedge CT\wedge H2\}=\emptyset\) is closed and the floor is held.
    What remains open on this side is PF-H2-minus -- no \(n, V\) with Div,
    \(H2_V\), NT and reciprocal summability -- which is equivalent to L528
-   itself on the held ground (L683 at tier 2, L325(e) at tier 1), so closing
+   itself on the held ground (L683 at tier 0, L325(e) at tier 1), so closing
    it closes the horn; the residual page carries what any proof must do, and
    entries 7--9 prosecute the same remaining configuration on the CARRY face,
    since the floor puts every divergent orbit on the not-tame side.  The four
@@ -355,7 +355,7 @@ has narrowed from the widest logical seam to a reading-choice-plus-residuals
 gap: the face theorem exists at tier 0 under the global freeze, and completed
 DIV and CARRY programs would constitute L528 once that freeze is taken as the
 face definition -- with the caveat that the DIV lane as it stands buys more
-than FaceDIV needs, at FLOOR's price, a price L683 (tier 2) has now paid.
+than FaceDIV needs, at FLOOR's price, a price L683 (tier 0) has now paid.
 
 ## Composed warrant and adjacent-seam audit
 
