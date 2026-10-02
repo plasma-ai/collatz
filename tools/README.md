@@ -181,13 +181,14 @@ integration procedures belong to the optional
 `collatz gate` checks the current working files without requiring staging. Its
 pre-commit leg includes non-ignored new files as well as tracked files,
 excluding symlinks and paths below symlinked directories, and hands over every
-path the pre-commit configuration covers: `collatz/` is excluded whole and
-`lean/` apart from the shell scripts under `lean/scripts/` (`audit_selftest.sh`,
-`gate.sh`, `selftest_digest.sh`, checked by shfmt and shellcheck). Failed Git
-enumeration fails this mutating leg, even without `--strict`; it never
-substitutes a filesystem walk. Read-only reference/display inspection retains an
-explicit non-Git fallback and does not establish complete Git publication
-coverage.
+path the pre-commit configuration's own top-level `files` and `exclude` patterns
+cover, read from `.pre-commit-config.yaml` and applied as pre-commit applies
+them, so the converter's sidecars and canonicals, the evidence records and the
+Lean project apart from its README and gate scripts stay out of the hooks by the
+one rule the hooks follow. Failed Git enumeration fails this mutating leg, even
+without `--strict`; it never substitutes a filesystem walk. Read-only
+reference/display inspection retains an explicit non-Git fallback and does not
+establish complete Git publication coverage.
 
 Lean's build, universal audit, and self-test stamp validation run through
 `lean/scripts/gate.sh` with `collatz gate --lean`; otherwise they are visibly

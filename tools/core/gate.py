@@ -178,7 +178,9 @@ def _precommit_leg(root: pathlib.Path, *, enabled: bool) -> LegResult:
         return LegResult('pre-commit', 'SKIPPED', 'disabled by --no-precommit')
     if not (root / '.pre-commit-config.yaml').is_file():
         return LegResult('pre-commit', 'FAIL', 'missing .pre-commit-config.yaml')
-    # enumerate authoritative working-file coverage
+    # enumerate authoritative working-file coverage under the configuration's
+    # own top-level filters
+    covers = tools.core.files.precommit_coverage(root)
     try:
         covered = [
             name
@@ -186,8 +188,7 @@ def _precommit_leg(root: pathlib.Path, *, enabled: bool) -> LegResult:
                 path.relative_to(root).as_posix()
                 for path in tools.core.files.repository_files(root)
             )
-            # the paths the configuration excludes whole never reach a hook
-            if tools.core.files.reaches_precommit(name)
+            if covers(name)
         ]
     except RuntimeError as e:
         return LegResult('pre-commit', 'FAIL', f'working-file enumeration: {e}')

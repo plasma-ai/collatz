@@ -28,7 +28,7 @@ _FIXTURE_CONTENT = {
     'tests/test_root.py': 'def test_root():\n    assert 2 + 2 == 4\n',
     'tools/__init__.py': '"""Fixture package."""\n',
     'tools/probe.py': '"""A checked example.\n\n>>> 2 + 2\n4\n"""\n',
-    '.pre-commit-config.yaml': 'repos: []\n',
+    '.pre-commit-config.yaml': 'exclude: ^collatz/\nrepos: []\n',
 }
 
 

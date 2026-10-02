@@ -324,6 +324,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "plasma-wiki" },
+    { name = "pyyaml" },
     { name = "typer" },
 ]
 
@@ -353,6 +354,7 @@ type = [
 [package.metadata]
 requires-dist = [
     { name = "plasma-wiki", specifier = ">=1.5,<2" },
+    { name = "pyyaml", specifier = ">=6,<7" },
     { name = "typer", specifier = ">=0.24,<1" },
 ]
 

@@ -513,7 +513,11 @@ def test_precommit_covers_all_existing_working_files(
 ) -> None:
     """Test untracked coverage, ignored/deleted omissions, and complete batches."""
     subprocess.run(['git', 'init', '-q', str(tmp_path)], check=True)
-    write_page(tmp_path / '.pre-commit-config.yaml', 'repos: []')
+    write_page(
+        tmp_path / '.pre-commit-config.yaml',
+        'exclude: ^collatz/|^lean/(?!scripts/.*\\.sh$)',
+        'repos: []',
+    )
     write_page(tmp_path / '.gitignore', 'ignored.py')
     write_page(tmp_path / 'existing.py', 'pass')
     write_page(tmp_path / 'deleted.py', 'pass')
@@ -521,8 +525,8 @@ def test_precommit_covers_all_existing_working_files(
     (tmp_path / 'deleted.py').unlink()
     write_page(tmp_path / 'ignored.py', 'pass')
     expected = {'.pre-commit-config.yaml', '.gitignore', 'existing.py'}
-    # the configuration excludes collatz/ whole and lean/ apart from its
-    # scripts/ shell scripts, so only those reach the hooks
+    # the configuration's top-level exclude keeps collatz/ and lean/ apart
+    # from its scripts/ shell scripts away from the hooks
     write_page(tmp_path / 'collatz' / 'theory' / 'note.md', '# note')
     write_page(tmp_path / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')
     write_page(tmp_path / 'lean' / 'scripts' / 'README.md', '# scripts')

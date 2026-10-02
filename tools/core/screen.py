@@ -444,19 +444,23 @@ def run_screen(
                 ' and entry-point validation required; pytest uses the invoking environment'
             )
         outside = []
-        try:
-            files = set(tools.core.files.repository_files(wt))
-        except RuntimeError as e:
-            detail = ' '.join(str(e)[-_FAILURE_DETAIL_LIMIT:].split())
-            c6_fail.append(f'pre-commit working-file enumeration: {detail}')
+        if not (wt / '.pre-commit-config.yaml').is_file():
+            c6_fail.append('pre-commit: missing .pre-commit-config.yaml')
         else:
-            outside = [
-                p
-                for status, p in changed
-                if status != 'D'
-                and wt / p in files
-                and tools.core.files.reaches_precommit(p)
-            ]
+            try:
+                files = set(tools.core.files.repository_files(wt))
+            except RuntimeError as e:
+                detail = ' '.join(str(e)[-_FAILURE_DETAIL_LIMIT:].split())
+                c6_fail.append(f'pre-commit working-file enumeration: {detail}')
+            else:
+                # the configuration's own top-level filters decide what reaches
+                # a hook
+                covers = tools.core.files.precommit_coverage(wt)
+                outside = [
+                    p
+                    for status, p in changed
+                    if status != 'D' and wt / p in files and covers(p)
+                ]
         for start in range(0, len(outside), _PRECOMMIT_BATCH_SIZE):
             r5 = _run_tool(
                 'pre-commit',

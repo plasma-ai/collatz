@@ -307,15 +307,21 @@ runs the whole binding convention-6 battery as one command, printing and exiting
 under the gate output contract above: both generated views current,
 `wiki update --check` + `wiki lint` clean per wiki root, the reference linter
 clean, the display gate clean, the root Python test suite green, and pre-commit
-clean on every working file the configuration covers: `collatz/` is excluded
-whole and `lean/` apart from the shell scripts under `lean/scripts/`
+clean on every working file the configuration covers. The gate reads the
+top-level `files` and `exclude` patterns of `.pre-commit-config.yaml` and
+applies them as pre-commit does, so the two agree without a hand-kept mirror:
+the hooks stay off the deployed node seeds, the converter's sidecars and
+canonical conversions, the evidence records (an `evidence/` folder's `assets/`,
+and its `verify/` apart from the Markdown report pages) and the Lean project
+apart from `lean/README.md` and the three gate scripts under `lean/scripts/`
 (`audit_selftest.sh`, `gate.sh`, `selftest_digest.sh`, checked by shfmt and
-shellcheck). Mutating hook coverage uses Git's file list and fails on Git
-errors, excluding symlinks and paths below symlinked directories. It does not
-use the explicit non-Git fallback available to read-only reference/display
-inspection. The native gate covers the accepted native closure, compiler-assumed
-proofs included: the audit re-evaluates every compiler axiom on each run under
-[[compiler_trust]].
+shellcheck); the Markdown formatter also stays off the library, research and
+theory pages, whose LaTeX it would escape, and off the generated claim views.
+Mutating hook coverage uses Git's file list and fails on Git errors, excluding
+symlinks and paths below symlinked directories. It does not use the explicit
+non-Git fallback available to read-only reference/display inspection. The native
+gate covers the accepted native closure, compiler-assumed proofs included: the
+audit re-evaluates every compiler axiom on each run under [[compiler_trust]].
 
 The three wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics
@@ -340,13 +346,13 @@ BLOCK and the baseline holds (2 on a failed baseline). C6 runs the binding gates
 on the rehearsed tree: wiki lint per touched root, the reference linter, the
 display gate, plus the conditional legs — pytest when `tools/`, `tests/`, root
 `pyproject.toml`, or root `uv.lock` is touched, pre-commit on the touched paths
-the configuration covers (outside `collatz/`, and under `lean/` only the
-`lean/scripts/` shell scripts); a `lean/` touch is FLAGGED (build, audit, and
-self-test stamp validation owed, never silently certified). A recorded waiver —
-`--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
-`[WAIVED]` verdict line carrying the warrant, so the screen's output is the
-complete decision record: re-running with the recorded waivers reproduces the
-decision, not just the blocks. Unused admissions are disclosed as notes.
+the configuration's top-level `files` and `exclude` patterns cover, read from
+`.pre-commit-config.yaml` as the gate reads them; a `lean/` touch is FLAGGED
+(build, audit, and self-test stamp validation owed, never silently certified). A
+recorded waiver — `--admit CHECK:path` paired in order with `--warrant '<text>'`
+— prints a `[WAIVED]` verdict line carrying the warrant, so the screen's output
+is the complete decision record: re-running with the recorded waivers reproduces
+the decision, not just the blocks. Unused admissions are disclosed as notes.
 
 The CLI rejects malformed allocation blocks, empty docket/custody components,
 and unpaired admissions before inspecting the repository. Malformed candidate

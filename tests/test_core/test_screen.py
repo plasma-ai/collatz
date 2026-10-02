@@ -68,6 +68,11 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
     """
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     write_page(tmp_path / 'wiki' / 'anatomy.md', '# anatomy')
+    write_page(
+        tmp_path / '.pre-commit-config.yaml',
+        'exclude: ^collatz/|^lean/(?!scripts/.*\\.sh$)',
+        'repos: []',
+    )
     write_views(tmp_path / 'collatz')
     git(tmp_path, 'init', '-q', '-b', 'main')
     git(tmp_path, 'add', '-A')

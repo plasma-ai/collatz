@@ -12,6 +12,7 @@ maintainers = [
 ]
 dependencies = [
     "plasma-wiki>=1.5,<2",
+    "PyYAML>=6,<7",
     "typer>=0.24,<1",
 ]
 

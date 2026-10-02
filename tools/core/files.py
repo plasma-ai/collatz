@@ -8,26 +8,25 @@ from __future__ import annotations
 
 import os
 import pathlib
+import re
 import shutil
 import subprocess
 import tempfile
+from collections.abc import Callable
 from typing import Optional
+
+import yaml
 
 __all__ = [
     'repository_files',
     'readable_files',
-    'reaches_precommit',
+    'precommit_coverage',
     'is_library_canonical',
     'prospective_tree',
 ]
 
-#: the mathematics wiki, excluded whole by the pre-commit configuration
-_PRECOMMIT_EXCLUDED_ROOT = 'collatz/'
-
-#: the Lean project, excluded by the pre-commit configuration apart from the
-#: shell scripts under this prefix
-_PRECOMMIT_LEAN_ROOT = 'lean/'
-_PRECOMMIT_LEAN_SCRIPTS = 'lean/scripts/'
+#: the pre-commit configuration whose top-level filters decide hook coverage
+_PRECOMMIT_CONFIG = '.pre-commit-config.yaml'
 
 #: the mathematics wiki's library of held sources, one folder per source
 _LIBRARY_ROOT = pathlib.Path('collatz/library')
@@ -103,23 +102,26 @@ def readable_files(root: pathlib.Path) -> list[pathlib.Path]:
     return sorted(result)
 
 
-def reaches_precommit(name: str) -> bool:
-    """Return whether a root-relative path can reach the pre-commit hooks.
+def precommit_coverage(root: pathlib.Path) -> Callable[[str], bool]:
+    """Return the test the pre-commit configuration applies to a path.
 
-    Mirrors the ``collatz/`` and ``lean/`` parts of the top-level exclude
-    of ``.pre-commit-config.yaml`` so a mutating leg hands every covered
-    working file to ``pre-commit run --files``: the mathematics wiki is
-    excluded entirely, and under ``lean/`` only the shell scripts in
-    ``lean/scripts/`` are checked (shfmt and shellcheck). The
-    configuration applies its own per-hook filters to what is handed over.
+    pre-commit hands a working file to its hooks when the top-level
+    ``files`` pattern of ``.pre-commit-config.yaml`` matches the
+    root-relative path and the top-level ``exclude`` pattern does not,
+    both searched anywhere in the path as pre-commit searches them; the
+    defaults match every file and exclude none. Each hook's own filters
+    apply afterwards, inside pre-commit. Reading the configuration keeps a
+    mutating leg on the hooks' own coverage without a hand-kept mirror.
     """
-    # the mathematics wiki never reaches a hook
-    if name.startswith(_PRECOMMIT_EXCLUDED_ROOT):
-        return False
-    # under lean/ only the scripts/ shell scripts do
-    if name.startswith(_PRECOMMIT_LEAN_ROOT):
-        return name.startswith(_PRECOMMIT_LEAN_SCRIPTS) and name.endswith('.sh')
-    return True
+    text = (root / _PRECOMMIT_CONFIG).read_text(encoding='utf-8')
+    config = yaml.safe_load(text) or {}
+    files = re.compile(config.get('files', ''))
+    exclude = re.compile(config.get('exclude', '^$'))
+
+    def covers(name: str) -> bool:
+        return bool(files.search(name)) and not exclude.search(name)
+
+    return covers
 
 
 def is_library_canonical(root: pathlib.Path, path: pathlib.Path) -> bool:
