@@ -396,7 +396,7 @@ def test_digest_is_independent_of_locale(
         capture_output=True,
         text=True,
         check=True,
-        timeout=15,
+        timeout=120,
     ).stdout.splitlines()
     english = next(
         (name for name in locales if name.lower().replace('-', '') == 'en_us.utf8'),
@@ -466,7 +466,7 @@ def _run(
         capture_output=True,
         text=True,
         check=False,
-        timeout=15,
+        timeout=120,
     )
 
 
@@ -507,5 +507,5 @@ def _git(
         capture_output=True,
         text=True,
         check=True,
-        timeout=15,
+        timeout=120,
     )

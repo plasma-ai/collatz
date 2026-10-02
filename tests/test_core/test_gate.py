@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import pathlib
@@ -885,12 +886,13 @@ def test_lean_failures_and_shifting_inputs_write_no_receipt(
             )
 
         monkeypatch.setattr(tools.core.gate, '_run_binary', unavailable)
+    before = _lean_bytes(lean_repo)
     for strict in (False, True):
         legs = run_gate(lean_repo, lean_if_changed=True, strict=strict)
         leg = _lean(legs)
         assert leg.state == 'FAIL'
         if scenario == 'inputs change during validation':
-            assert leg.detail == _CHANGED_INPUTS
+            assert leg.detail == _CHANGED_INPUTS, _stamp_report(lean_repo, before)
         elif scenario == 'launcher unavailable':
             assert leg.detail == 'bash unavailable'
             assert leg.unavailable is True
@@ -956,3 +958,41 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
 def _lean(legs: list[tools.core.gate.LegResult]) -> tools.core.gate.LegResult:
     """Return the Lean leg of a battery run."""
     return next(leg for leg in legs if leg.name == _LEAN_LEG)
+
+
+def _lean_bytes(root: pathlib.Path) -> dict[str, str]:
+    """Return the SHA-256 of every file under ``lean/``, the Lake cache left out."""
+    lean = root / 'lean'
+    return {
+        path.relative_to(lean).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+        for path in sorted(lean.rglob('*'))
+        if path.is_file() and '.lake' not in path.relative_to(lean).parts
+    }
+
+
+def _stamp_report(root: pathlib.Path, before: dict[str, str]) -> str:
+    """Return the stamp, the recomputed digest and the files moved since ``before``.
+
+    A failure message for the shifting-inputs scenario: when the launcher
+    reports a stale stamp although the scenario changes no digest input,
+    the message names the files under ``lean/`` whose bytes differ from the
+    fixture's instead of the launcher's tail line.
+    """
+    lean = root / 'lean'
+    after = _lean_bytes(root)
+    moved = sorted(
+        path
+        for path in before.keys() | after.keys()
+        if before.get(path) != after.get(path)
+    )
+    stamp = (lean / 'scripts' / 'selftest.stamp').read_text(encoding='utf-8').strip()
+    digest = subprocess.run(
+        ['bash', 'scripts/selftest_digest.sh'],
+        cwd=lean,
+        capture_output=True,
+        text=True,
+    )
+    return (
+        f'stamp {stamp}; recomputed {digest.stdout.strip()}{digest.stderr.strip()};'
+        f' moved since the fixture: {moved}'
+    )

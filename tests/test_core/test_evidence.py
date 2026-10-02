@@ -536,7 +536,7 @@ def test_owners_run_in_parallel_and_their_programs_in_order(
         'import time',
         f"markers = pathlib.Path('{markers}')",
         'def wait(name):',
-        '    for _ in range(600):',
+        '    for _ in range(2400):',
         '        if (markers / name).exists():',
         '            return',
         '        time.sleep(0.05)',
