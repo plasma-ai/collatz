@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: args --repo-root . --out-dir {output}
 """Independent adversarial harness for frozen claim L574.
 
 The independent numerical route uses Python Decimal's correctly-rounded

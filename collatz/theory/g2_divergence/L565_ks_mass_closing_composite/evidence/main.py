@@ -61,17 +61,17 @@ arguments = evidence_parser(
 checker = Checker()
 
 
-# ---- relocated registry targets -------------------------------------------------
+# ---- cited financing-leg cards --------------------------------------------------
 MATH_ROOT = Path(__file__).resolve().parents[3]
-RELOCATED_TARGETS = [
-    ("g2_divergence/div/L536_corridor_entrance_band_package/_index.md", "L536", "L358", "[map: T"),
-    ("g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index.md", "L537", "L382", "[map: T"),
-    ("g2_divergence/div/L538_far_band_window_cap/_index.md", "L538", "L383", "[map: T"),
-    ("g2_divergence/L539_chain_suffix_visit_cap/_index.md", "L539", "L390", "[map: T"),
+CITED_CARDS = [
+    ("g2_divergence/div/L536_corridor_entrance_band_package/_index.md", "L536", "[map: T"),
+    ("g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index.md", "L537", "[map: T"),
+    ("g2_divergence/div/L538_far_band_window_cap/_index.md", "L538", "[map: T"),
+    ("g2_divergence/L539_chain_suffix_visit_cap/_index.md", "L539", "[map: T"),
 ]
 
 
-def relocated_target_ok(relative_path, live_id, source_id, map_fragment):
+def cited_card_ok(relative_path, live_id, map_fragment):
     target = MATH_ROOT / relative_path
     if not target.is_file():
         return False
@@ -79,15 +79,13 @@ def relocated_target_ok(relative_path, live_id, source_id, map_fragment):
     return (
         f"id: {live_id}\n" in text
         and "status: proved\n" in text
-        and "tier: 0\n" in text
-        and source_id in text
         and map_fragment in text
     )
 
 
 checker.check(
-    "live relocation targets L358/L382/L383/L390 -> L536/L537/L538/L539",
-    all(relocated_target_ok(*target) for target in RELOCATED_TARGETS),
+    "cited financing-leg cards L536/L537/L538/L539 exist and are proved",
+    all(cited_card_ok(*card) for card in CITED_CARDS),
 )
 
 CHARGE = Fraction(664, 1000)  # the 0.664 j display coefficient

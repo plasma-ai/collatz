@@ -1,3 +1,4 @@
+# evidence: full
 """Evidence battery for L583 (canonical-word values-form kill, all scales).
 
 Four legs, run in order; any failure exits nonzero. Standard library only,

@@ -422,7 +422,7 @@ check(
 
 # ------------------------------------------------------------------- report
 
-out = Path(sys.argv[1] if len(sys.argv) > 1 else "trichotomy_out")
+out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().with_name("output")
 out.mkdir(parents=True, exist_ok=True)
 failures = [c["name"] for c in CHECKS if not c["pass"]]
 report = {

@@ -47,7 +47,7 @@ also an adversarial consistency test of the tier-0 row L381.
 
 Exit 0 iff phase-1 failures are all zero AND phase 2 finds no OFF-fiber
 pair. A positional output path is accepted and defaults to
-``results.json`` beside this script.
+``output/results.json`` beside this script.
 """
 
 from __future__ import annotations
@@ -217,7 +217,8 @@ def main() -> int:
     print(f"mutation(inflated constant) escapes={mut_inflated_escape} "
           f"vs real escapes={work['escape']} -> meaningful={controls_ok}")
     dest = Path(sys.argv[1]) if len(sys.argv) > 1 \
-        else Path(__file__).parent / "results.json"
+        else Path(__file__).parent / "output" / "results.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     print(f"wrote {dest}")
     return 0 if ok else 1

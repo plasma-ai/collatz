@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: manual
 """Structurally disjoint exact-arithmetic attack harness for L580.
 
 Valid anchor chains are generated backwards from endpoint data and an exponent

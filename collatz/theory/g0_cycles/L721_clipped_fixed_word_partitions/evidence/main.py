@@ -1,3 +1,4 @@
+# evidence: full
 """Run L721's existing complete evidence from its durable home.
 
 All options are forwarded. This entry contains no duplicated witness.

@@ -20,8 +20,9 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MATH = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
-DOOR = os.path.join(MATH, "spine_potential", "L527_g1_tower_kill",
-                    "doors", "break_ledger_rate", "evidence")
+DOOR = os.path.join(os.path.dirname(MATH), "research", "spine_potential",
+                    "g1_tower_kill_l527", "doors", "break_ledger_rate",
+                    "evidence")
 OUT = os.path.join(HERE, "output")
 os.makedirs(OUT, exist_ok=True)
 

@@ -35,3 +35,6 @@ update with the frozen elementary and table legs. It also prints the
 exact filter exhibits (window, chain-head, dedup, index, prime family)
 that ground the record's silently-needed-filter finding. The README
 states the self-contained rerun invocation; exit 0 = green.
+The evidence runner lists this leg as a supervised run and never starts
+it: the invocation needs that extraction of the pin first, which the
+runner cannot supply.

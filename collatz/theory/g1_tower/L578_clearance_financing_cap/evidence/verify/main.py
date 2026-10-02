@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: args --seed-limit 3000 --hop-cap 20000 --output {output}/L578_verify_results.json
 """Structurally disjoint exact-arithmetic attack harness for L578.
 
 The frozen author program advances the shortcut-T orbit one step at a time and

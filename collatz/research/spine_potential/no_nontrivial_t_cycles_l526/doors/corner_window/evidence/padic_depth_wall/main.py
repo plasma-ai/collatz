@@ -125,7 +125,7 @@ def orbit_odd_times(x: int, n: int) -> tuple[int, ...]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("output_dir", nargs="?", type=Path,
-                        default=Path(__file__).resolve().with_name("converge_out"))
+                        default=Path(__file__).resolve().with_name("output"))
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 

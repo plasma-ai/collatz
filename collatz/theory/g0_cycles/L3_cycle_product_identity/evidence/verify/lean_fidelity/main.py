@@ -1,3 +1,4 @@
+# evidence: lean
 """Bind the retained L3 fidelity subject and rerun its unchanged keepers.
 
 This is an integrator-written evidence driver, not a new fidelity examination.

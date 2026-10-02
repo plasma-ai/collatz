@@ -471,7 +471,9 @@ def repair_controls_leg() -> dict[str, int | str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=Path(__file__).with_suffix(".out"))
+    parser.add_argument(
+        "--output", type=Path, default=Path(__file__).parent / "output" / "main.out"
+    )
     parser.add_argument("--max-seed", type=int, default=120)
     parser.add_argument("--max-steps", type=int, default=200)
     parser.add_argument("--max-n", type=int, default=14)

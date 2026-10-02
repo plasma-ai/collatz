@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: full
 """Multi-probe aggregator for the ESS-window route evidence.
 
 Runs every probe leg and fails if any fails (multi-probe shape per the

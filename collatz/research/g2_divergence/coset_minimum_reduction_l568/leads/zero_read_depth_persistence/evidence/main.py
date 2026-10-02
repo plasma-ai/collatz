@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: full
 """Evidence entry point: the zero-read depth persistence batteries.
 
 Runs, in order, with real exit codes:

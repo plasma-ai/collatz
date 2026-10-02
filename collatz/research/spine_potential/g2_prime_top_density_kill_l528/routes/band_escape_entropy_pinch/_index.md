@@ -277,6 +277,12 @@ the enclosure of `c_*` is independently reproduced in the same pass.
 The evidence driver (`evidence/main.py`, exit 0 = green, ~15 s)
 re-certifies every finite leg from this directory.
 
+**2026-10-02.** The driver currently fails at the band probe: the survey
+fixture that `band_probe.py` recomputes gives anchor counts 213, 654 and
+1623 at 32, 64 and 128 against the recorded 215, 688 and 1832 (the counts
+at 8 and 16 agree). The leg fails until the route's owner resolves the
+discrepancy, which is open; the program is unchanged.
+
 ## Present standing
 
 This route sits on the ladder at the pincer's flank: candidate proofs

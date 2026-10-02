@@ -55,3 +55,7 @@ PASS L580 reductions and primary-theorem hypothesis shape; FINDING promised froz
 ```
 
 with exit code 0.
+
+The evidence runner lists this harness as a supervised run and never
+starts it: the invocation needs the frozen pre-repair root extracted
+first, as above, which the runner cannot supply.

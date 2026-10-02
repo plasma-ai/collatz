@@ -32,7 +32,7 @@ import sys
 
 PARSER = argparse.ArgumentParser()
 PARSER.add_argument("output_dir", nargs="?", type=Path,
-                    default=Path(__file__).with_name("evidence_output"))
+                    default=Path(__file__).with_name("output"))
 ARGS = PARSER.parse_args()
 ARGS.output_dir.mkdir(parents=True, exist_ok=True)
 

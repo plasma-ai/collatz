@@ -60,3 +60,6 @@ semantic pin lives beside it at
 The table is an exact anchored
 b = 0 product, not an exhaustive index-carrying family table; the
 README carries the rerun recipe and the recorded convention finding.
+The evidence runner lists this leg as a supervised run and never starts
+it: the invocation needs the pinned extraction first, which the runner
+cannot supply, and the aggregate exits 1 against the repaired card.

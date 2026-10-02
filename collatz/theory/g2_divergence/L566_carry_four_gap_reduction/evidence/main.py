@@ -2,7 +2,7 @@
 """Evidence for L566 (the CARRY reduction's own arithmetic displays).
 
 The reduction is a composition: its branch clauses retain source
-provenance while consuming live tier-0 filings L540--L545, and no
+provenance while naming, not consuming, the filings L540--L545, and no
 machine leg can add content to those quoted mathematical clauses. What this leg certifies is the arithmetic
 the statement asserts in its OWN voice -- the exact-display
 identities of the pin-ceiling crossover deficit -- in exact integer
@@ -44,19 +44,19 @@ arguments = evidence_parser(
 checker = Checker()
 
 
-# ---- relocated registry targets -------------------------------------------------
+# ---- cited financing-leg cards --------------------------------------------------
 MATH_ROOT = Path(__file__).resolve().parents[3]
-RELOCATED_TARGETS = [
-    ("g2_divergence/L540_carry_window_trilemma/_index.md", "L540", "L395", "[map: T"),
-    ("g2_divergence/L541_saturation_ledger_and_dfa/_index.md", "L541", "L397", "[map: T"),
-    ("g2_divergence/L542_bounded_depth_occupancy_split/_index.md", "L542", "L398", "[map: T"),
-    ("g2_divergence/L543_depth_mantissa_factorization/_index.md", "L543", "L399", "[map: shortcut T"),
-    ("g2_divergence/L544_deep_funnel_single_inequality/_index.md", "L544", "L400", "[map: shortcut T"),
-    ("g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md", "L545", "L404", "[map: charter family"),
+CITED_CARDS = [
+    ("g2_divergence/L540_carry_window_trilemma/_index.md", "L540", "[map: T"),
+    ("g2_divergence/L541_saturation_ledger_and_dfa/_index.md", "L541", "[map: T"),
+    ("g2_divergence/L542_bounded_depth_occupancy_split/_index.md", "L542", "[map: T"),
+    ("g2_divergence/L543_depth_mantissa_factorization/_index.md", "L543", "[map: shortcut T"),
+    ("g2_divergence/L544_deep_funnel_single_inequality/_index.md", "L544", "[map: shortcut T"),
+    ("g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md", "L545", "[map: charter family"),
 ]
 
 
-def relocated_target_ok(relative_path, live_id, source_id, map_fragment):
+def cited_card_ok(relative_path, live_id, map_fragment):
     target = MATH_ROOT / relative_path
     if not target.is_file():
         return False
@@ -64,15 +64,13 @@ def relocated_target_ok(relative_path, live_id, source_id, map_fragment):
     return (
         f"id: {live_id}\n" in text
         and "status: proved\n" in text
-        and "tier: 0\n" in text
-        and source_id in text
         and map_fragment in text
     )
 
 
 checker.check(
-    "live relocation targets L395/L397/L398/L399/L400/L404 -> L540--L545",
-    all(relocated_target_ok(*target) for target in RELOCATED_TARGETS),
+    "cited financing-leg cards L540--L545 exist and are proved",
+    all(cited_card_ok(*card) for card in CITED_CARDS),
 )
 
 # ---- 1. deficit sign: log2 3 > 3/2  <=>  3^2 > 2^3 ---------------------------

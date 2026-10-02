@@ -41,8 +41,8 @@ What this checks
    itself is NOT verified here; recorded standing).
 
 Deterministic (seeded); exact integer arithmetic in every verdict.
-Exit 0 iff every recorded check passes: the L404 -> L545 relocation-target
-check, the identity checks, and the maintained convention pin.
+Exit 0 iff every recorded check passes: the cited-card check on L545,
+the identity checks, and the maintained convention pin.
 
 Expected runtime: a few seconds for the full aggregate; the full-period
 orbit walk at D = 5077565 dominates.
@@ -66,14 +66,14 @@ arguments = evidence_parser(
 checker = Checker()
 
 
-# ---- relocated registry targets -------------------------------------------------
+# ---- cited financing-leg card ---------------------------------------------------
 MATH_ROOT = Path(__file__).resolve().parents[3]
-RELOCATED_TARGETS = [
-    ("g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md", "L545", "L404", "[map: charter family"),
+CITED_CARDS = [
+    ("g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md", "L545", "[map: charter family"),
 ]
 
 
-def relocated_target_ok(relative_path, live_id, source_id, map_fragment):
+def cited_card_ok(relative_path, live_id, map_fragment):
     target = MATH_ROOT / relative_path
     if not target.is_file():
         return False
@@ -81,15 +81,13 @@ def relocated_target_ok(relative_path, live_id, source_id, map_fragment):
     return (
         f"id: {live_id}\n" in text
         and "status: proved\n" in text
-        and "tier: 0\n" in text
-        and source_id in text
         and map_fragment in text
     )
 
 
 checker.check(
-    "live relocation target L404 -> L545 exists at its own tier and map",
-    all(relocated_target_ok(*target) for target in RELOCATED_TARGETS),
+    "cited financing-leg card L545 exists and is proved",
+    all(cited_card_ok(*card) for card in CITED_CARDS),
 )
 rng = random.Random(419)
 

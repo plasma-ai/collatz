@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: args --seed-limit 1500 --hop-cap 20000 --max-threshold 64 --output {output}/L577_verify_results.json
 """Independent exact-arithmetic attack harness for L577.
 
 The author's program advances the shortcut orbit one T-step at a time, truncates

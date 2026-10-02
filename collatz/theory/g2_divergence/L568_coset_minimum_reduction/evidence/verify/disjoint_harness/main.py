@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: manual
 """Independent exact-integer adversarial reproduction for frozen L568.
 
 This verifier does not import any claim code.  The elementary dictionary is

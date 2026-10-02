@@ -48,6 +48,7 @@ import argparse
 import json
 import sys
 from itertools import product
+from pathlib import Path
 
 
 def t_step(x):
@@ -112,7 +113,8 @@ def main():
     ap.add_argument("--max-stages", type=int, default=3)
     ap.add_argument("--max-d", type=int, default=3)
     ap.add_argument("--max-g", type=int, default=6)
-    ap.add_argument("--output", default="results.json")
+    ap.add_argument("--output", type=Path,
+                    default=Path(__file__).resolve().with_name("output") / "results.json")
     args = ap.parse_args()
 
     checks = failures = 0
@@ -251,6 +253,7 @@ def main():
                         "words": words, "stage_cases": cases,
                         "boundary_cases": len(boundary),
                         "converse_not_boundary": div_not_boundary}}
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     with open(args.output, "w") as fh:
         json.dump(result, fh, indent=1, default=str)
     print(f"\nchecks={checks} failures={failures} words={words} "

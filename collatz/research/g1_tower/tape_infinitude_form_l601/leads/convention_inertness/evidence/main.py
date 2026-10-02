@@ -190,7 +190,10 @@ def check(args: argparse.Namespace) -> tuple[bool, list[str]]:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "output", nargs="?", type=Path, default=Path(__file__).with_suffix(".out")
+        "output",
+        nargs="?",
+        type=Path,
+        default=Path(__file__).parent / "output" / "main.out",
     )
     parser.add_argument("--seeds", type=int, nargs="+", default=[7, 27, 97, 703, 27000])
     parser.add_argument("--steps", type=int, default=600)

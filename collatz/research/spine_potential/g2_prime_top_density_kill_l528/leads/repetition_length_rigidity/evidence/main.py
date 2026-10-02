@@ -29,7 +29,7 @@ LEGS = ("repetition_law.py", "enemy_refutation.py", "sharpened.py",
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("output_dir", nargs="?", type=Path,
-                        default=HERE / "evidence_output")
+                        default=HERE / "output")
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     failures = []

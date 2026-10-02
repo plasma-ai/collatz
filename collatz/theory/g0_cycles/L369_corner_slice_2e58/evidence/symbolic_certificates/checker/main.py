@@ -1,3 +1,4 @@
+# evidence: full
 """Replay the complete author-control suite, including the production CLI."""
 
 import sys

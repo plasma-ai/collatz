@@ -408,7 +408,7 @@ def family_h(depths: list[int], max_n: int) -> dict[str, Any]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("output_dir", nargs="?", type=Path,
-                    default=Path(__file__).with_name("evidence_output"))
+                    default=Path(__file__).with_name("output"))
     ap.add_argument("--max-n", type=int, default=600,
                     help="CARRY depth; the filed measurements use 6000")
     args = ap.parse_args()

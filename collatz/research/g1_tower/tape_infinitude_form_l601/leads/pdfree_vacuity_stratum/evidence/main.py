@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Exact finite gate for L601's pd-free vacuity stratum.
 
-The output path is positional and defaults beside this script.  Exit 0 means
-all named checks passed.  ``--growth-base 1`` is the required firing mutation:
-it destroys the run-separation inequality and must exit nonzero.
+The output path is positional and defaults under output/ beside this script.
+Exit 0 means all named checks passed.  ``--growth-base 1`` is the required
+firing mutation: it destroys the run-separation inequality and must exit
+nonzero.
 
 Scope: finite exact-integer checks only.  The quantified construction is proved
 in the lead text and Lean module, not by this enumeration.
@@ -139,8 +140,8 @@ def parse_args() -> argparse.Namespace:
         "output",
         nargs="?",
         type=Path,
-        default=Path(__file__).with_suffix(".out"),
-        help="report destination (default: beside this script)",
+        default=Path(__file__).parent / "output" / "main.out",
+        help="report destination (default: output/ beside this script)",
     )
     parser.add_argument("--growth-base", type=int, default=4)
     parser.add_argument("--blocks", type=int, default=40)

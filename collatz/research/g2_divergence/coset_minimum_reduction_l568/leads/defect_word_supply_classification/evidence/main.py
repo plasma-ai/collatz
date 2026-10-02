@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: full
 """Evidence for the defect_word_supply_classification obstruction (dead lead).
 
 Runs the four certification legs (util/), each deterministic and

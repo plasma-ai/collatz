@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: args --blocks 160 --saturation-hops 8 --output {output}/L428_verify_results.json
 """Independent exact-arithmetic attack harness for the L428 statement repair.
 
 The frozen author evidence expands artificial depth schedules time by time and

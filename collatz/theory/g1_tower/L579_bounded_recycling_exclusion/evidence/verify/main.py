@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: args --seed-limit 1500 --hop-cap 20000 --a-max 60 --b-max 60 --odd-max 15 --carry-max 15 --threshold-search-cap 1000 --output {output}/L579_verify_results.json
 """Independent exact-arithmetic attack harness for L579.
 
 The frozen author evidence obtains anchor data by raw shortcut-T stepping and
