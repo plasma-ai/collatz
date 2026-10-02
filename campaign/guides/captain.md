@@ -51,9 +51,9 @@ interpreter, writing the receipts outside the tracked tree:
 
 ```sh
 /path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
-  --repo . --check-source --receipt <plan folder>/receipts/source_check.json
+  --repo . --check-source --receipt <campaign folder>/receipts/source_check.json
 /path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
-  --repo . --output <plan folder>/receipts/deploy --runtime-root <plan folder>/runtime
+  --repo . --output <campaign folder>/receipts/deploy --runtime-root <campaign folder>/runtime
 ```
 
 [[readiness]] "Deployment and runtime checks" states the passing result. The
@@ -187,8 +187,8 @@ MANAGE and writes its commission from the general instructions in `campaign/`
 and the problem-specific leads on the research pages; the mathematics of a route
 lives on its lead page, never in `campaign/`. The captain writes one commission,
 the top admiral's, in the form [[commissioning]] "Write the commission" gives,
-in a private TOML under `<plan folder>/commissions/` passed by absolute path to
-`--values`. Beyond the guide's contents it states the four things the top
+in a private TOML under `<campaign folder>/commissions/` passed by absolute path
+to `--values`. Beyond the guide's contents it states the four things the top
 admiral owns across the branches, the Lean bar below, the claim-ID range
 granted, the rule that each child's clarification ask is worded so a
 continuation does not repeat it, and the rule that a private-only child's scope
@@ -347,14 +347,14 @@ started.
   that no retained step returns ([[children]]). Spend on verification, the
   CHALLENGE and RESOLVE pair, a Surveyor or a shipwright, follows a named need
   on a load-bearing result, never a quota.
-- **The private ledger from the first probe.** `<plan folder>/ledger/LEDGER.md`
-  and `ledger.jsonl` beside it, one row per probe and per run, written by
-  `ledger_row.py` before the paid command and completed afterwards
-  ([[operations]] "Observation and resources"). The cells: UTC, node, tree-wide
-  run id, armed cap and reserve, spent at run end, overshoot, startup preflight,
-  cumulative total, headroom against the cap, notes. A child's spend counts
-  inside its parent's run total and is never added twice; the cost breakdown is
-  recorded for a node with children.
+- **The private ledger from the first probe.**
+  `<campaign folder>/ledger/LEDGER.md` and `ledger.jsonl` beside it, one row per
+  probe and per run, written by `ledger_row.py` before the paid command and
+  completed afterwards ([[operations]] "Observation and resources"). The cells:
+  UTC, node, tree-wide run id, armed cap and reserve, spent at run end,
+  overshoot, startup preflight, cumulative total, headroom against the cap,
+  notes. A child's spend counts inside its parent's run total and is never added
+  twice; the cost breakdown is recorded for a node with children.
 - **Per-run caps.** Fractal's cap is per run. A continuation re-arms with an
   explicit `--max-cost` entered in the ledger first; afterwards inspect the
   printed reserve line and the committed configuration change, because a reserve
@@ -570,11 +570,11 @@ approaches the crash region. Every wait or stop is a checkpoint report.
 
 **Locations.** Everything the run writes about itself is private and stays
 outside the tracked tree ([[runtime]] "Private state and durable work"): outside
-the clone, in one plan folder holding `ledger/`, `commissions/` (the top
+the clone, in one campaign folder holding `ledger/`, `commissions/` (the top
 admiral's only) and `receipts/`, with one receipt per node and its capture
 folder, one per merge and push, and a closeout. Node runtime stays in the
 clone's `.fractal/` and on the local node branches. Nothing cites a session
-scratch location. The plan folder never sits under the clone, because
+scratch location. The campaign folder never sits under the clone, because
 `remove_clone.sh` removes the clone whole and the records outlive it; only node
 runtime lives inside the clone.
 
@@ -590,14 +590,15 @@ verdict per behavior; and the retained files. The first occurrence of any
 behavior the readiness acceptance did not establish is recorded verbatim.
 
 **Hygiene.** Hand-captured logs pass through `filter_log.py` before they are
-kept: the clone path becomes `<clone>`, the plan folder `<plan>`, any other
-checkout beside the clone `<other worktree>`, the home directory `~`, and the
-committer address and the login account name their placeholders, every pattern
-derived from the arguments and the environment; tool-written JSON is kept as
-written. People appear by role and model only. Subjects are identified by commit
-and path, never by byte hash, as the root `AGENTS.md` binding conventions
-require. A recursive search for the account name, the home path and the
-committer address over the plan folder is the closing check of every receipt.
+kept: the clone path becomes `<clone>`, the campaign folder `<campaign folder>`,
+any other checkout beside the clone `<other worktree>`, the home directory `~`,
+and the committer address and the login account name their placeholders, every
+pattern derived from the arguments and the environment; tool-written JSON is
+kept as written. People appear by role and model only. Subjects are identified
+by commit and path, never by byte hash, as the root `AGENTS.md` binding
+conventions require. A recursive search for the account name, the home path and
+the committer address over the campaign folder is the closing check of every
+receipt.
 
 **Closeout and post-run intake.** The captain is the closeout and post-run
 intake owner for the root node and for returns that arrive after a parent's last
@@ -616,8 +617,8 @@ complete. Before the captain leaves, the idle list prints `[]` and the
 classifier shows no live row.
 
 **Where things go.** Mathematics, evidence, source records and their generated
-views reach the repository through validated merges, never by hand from the plan
-folder. Reusable operating guidance discovered by the run goes to
+views reach the repository through validated merges, never by hand from the
+campaign folder. Reusable operating guidance discovered by the run goes to
 `campaign/guides/` or a station as a proposed change through an ordinary lane,
 mirrored where the surface is shared; wiki conventions go to `wiki/` by the same
 route.

@@ -8,8 +8,8 @@
 # not zero" cell, and the node's private products. Writes into the receipt
 # folder; hand-captured logs are filtered.
 #
-# The plan folder for the log filter is RUN_PLAN from the environment or, when
-# the receipt dir sits under a `receipts/` folder, the folder above it.
+# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
 # Usage: end_records.sh <node name> <clone path> <receipt dir> <tree-wide run id>
 NODE=${1:?node name}
@@ -17,8 +17,8 @@ CLONE=${2:?clone path}
 OUT=${3:?receipt dir}
 RUN=${4:?tree-wide run id}
 OPS=$(cd "$(dirname "$0")" && pwd)
-PLAN=${RUN_PLAN:-}
-case "$OUT" in */receipts/*) PLAN=${PLAN:-${OUT%%/receipts/*}} ;; esac
+CAMPAIGN=${RUN_CAMPAIGN:-}
+case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
 WT=$CLONE/.worktrees/$NODE
 ND=$WT/.fractal/$NODE
 mkdir -p "$OUT/products"
@@ -110,5 +110,5 @@ PY
     vm_stat | sed -n '1,4p'
     echo "== end $(date -u)"
 } >"$OUT/end_records.log" 2>&1
-python3 "$OPS/filter_log.py" --clone "$CLONE" --plan "$PLAN" "$OUT/end_records.log" "$OUT/headless.log" "$OUT/codex_config_after.toml" "$OUT/products/frontier.md" "$OUT"/products/tmp/*
+python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$OUT/end_records.log" "$OUT/headless.log" "$OUT/codex_config_after.toml" "$OUT/products/frontier.md" "$OUT"/products/tmp/*
 cat "$OUT/end_records.log"

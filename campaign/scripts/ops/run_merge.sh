@@ -21,8 +21,8 @@
 # run, so the script exits 6 on a mismatch and nothing forks until validate.sh
 # has been rerun on the clone.
 #
-# The plan folder for the log filter is RUN_PLAN from the environment or, when
-# the receipt dir sits under a `receipts/` folder, the folder above it.
+# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
 # Exit status: 2 no clone; 3 not on main; 4 the host reading, which includes
 # another lean or lake process already running; 5 the active-node read itself
@@ -35,8 +35,8 @@ CLONE=${2:?clone path}
 OUT=${3:?receipt dir}
 STATION=${4:-crew}
 OPS=$(cd "$(dirname "$0")" && pwd)
-PLAN=${RUN_PLAN:-}
-case "$OUT" in */receipts/*) PLAN=${PLAN:-${OUT%%/receipts/*}} ;; esac
+CAMPAIGN=${RUN_CAMPAIGN:-}
+case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
 VALIDATE=campaign/stations/$STATION/scripts/validate.sh
 mkdir -p "$OUT"
 cd "$CLONE" || exit 2
@@ -110,7 +110,7 @@ fi
     echo "classifier exit $?"
     echo "== end $(date -u)"
 } >"$OUT/squash_inspection.log" 2>&1
-python3 "$OPS/filter_log.py" --clone "$CLONE" --plan "$PLAN" "$OUT/merge.log" "$OUT/squash_inspection.log" "$OUT/host_reading.log"
+python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$OUT/merge.log" "$OUT/squash_inspection.log" "$OUT/host_reading.log"
 if [ "$MERGE_EXIT" != "0" ]; then
     echo "merge FAILED (exit $MERGE_EXIT) $(date -u); follow the command's diagnosis (runtime.md, Integrate a durable contribution, item 4); nothing to amend"
     exit "$MERGE_EXIT"

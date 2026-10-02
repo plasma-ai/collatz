@@ -6,8 +6,8 @@
 # explicit refspec (the clone's push.default is `nothing`, so only this form
 # pushes). Prints the hand step for the working checkout and never runs it.
 #
-# The plan folder for the log filter is RUN_PLAN from the environment or, when
-# the receipt dir sits under a `receipts/` folder, the folder above it.
+# The campaign folder for the log filter is RUN_CAMPAIGN from the environment
+# or, when the receipt dir sits under a `receipts/` folder, the folder above it.
 #
 # Exit status: the logged block's own (0 pushed or nothing to push; 3 not on
 # main; 4 dirty tree; 5 origin/main moved, reconcile by the transfer of
@@ -19,8 +19,8 @@
 CLONE=${1:?clone path}
 OUT=${2:?receipt dir}
 OPS=$(cd "$(dirname "$0")" && pwd)
-PLAN=${RUN_PLAN:-}
-case "$OUT" in */receipts/*) PLAN=${PLAN:-${OUT%%/receipts/*}} ;; esac
+CAMPAIGN=${RUN_CAMPAIGN:-}
+case "$OUT" in */receipts/*) CAMPAIGN=${CAMPAIGN:-${OUT%%/receipts/*}} ;; esac
 mkdir -p "$OUT"
 cd "$CLONE" || exit 2
 LOG=$OUT/push.log
@@ -71,6 +71,6 @@ LOG=$OUT/push.log
     exit "$PUSH_EXIT"
 } 2>&1 | tee -a "$LOG"
 STATUS=${PIPESTATUS[0]}
-python3 "$OPS/filter_log.py" --clone "$CLONE" --plan "$PLAN" "$LOG"
+python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$LOG"
 echo "push_landing exit $STATUS (0 pushed or nothing to push; 3, 4, 5 refused; otherwise the push's own exit)"
 exit "$STATUS"
