@@ -74,7 +74,7 @@ decides any verdict; machine tables land under `output/`.
   non-anchor-origin i = 1 witnesses.  Regenerate-on-demand; not run by
   main.py.
 - `util/q2_probes/` -- the coverage/attribution probe pair (standalone,
-  regenerate-on-demand, minutes to tens of minutes): 
+  regenerate-on-demand, minutes to tens of minutes):
   `coverage_diameter_probe.py` (+ its independent
   `coverage_diameter_verify.py` and the byte-copied certified
   `quotient_engine.py`) computes the anchored-coset coverage profile

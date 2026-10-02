@@ -64,4 +64,3 @@ This boundary does not negate the arithmetic faithfulness result.  It
 identifies the exact missing stage: mixed-base auxiliary-rule
 faithfulness plus an explicit quota-counter interface, before any SAT
 search is meaningful.
-

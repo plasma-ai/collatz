@@ -178,4 +178,3 @@ Level slices are antichains, proving conservation of difficulty.  The three
 finite strictness and separation claims are exact finite calculations
 reproduced by `evidence/main.py`; they are not used to prove the universal
 equivalence.  This proves 2d.
-

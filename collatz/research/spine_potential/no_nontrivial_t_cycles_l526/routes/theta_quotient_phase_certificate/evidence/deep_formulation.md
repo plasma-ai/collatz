@@ -30,4 +30,3 @@ far witness.  Very small phase gaps for every short class obstruct that crude
 uniform witness but do not kill multi-frequency Aharonov–Regev certificates.
 The finite `j` horizon is explicit and cannot establish a global shortest
 dual vector.
-

@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Verifier:** an independent, fresh-context non-author.\
-**Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`  
+**Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
 **Assignment order:** universal ladder; 2-adic depth wall; theta-phase
 certificate; L620 survival-density law.  This filing adjudicates Subjects 1--4.
 Subject 1 remains a tier-0 candidate pending independent acceptance of this report;

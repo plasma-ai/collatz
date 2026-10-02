@@ -37,12 +37,12 @@ The exact quantization assertion is:
    target in (mathbb Z/Nmathbb Z) has a (Gamma)-orbit longer than (D).
 2. For any (r\ge1) and fixed signs
    (epsilon_i\in\{+1,-1\}), let
-   
+
    \[
    F(t)=\#\{(z_1,\ldots,z_r)\in\Gamma^r:
               \sum_i\epsilon_i z_i=t\pmod N\}.
    \]
-   
+
    Then (F(ht)=F(t)) for every (h\in\Gamma), and the diagonal
    (Gamma)-action on the solutions at (t=0) is free.  Hence
    (|\Gamma|\mid F(0)), so (F(0)=0) or (F(0)\ge|\Gamma|>D).
@@ -61,4 +61,3 @@ What it would yield at the corner (using the already recorded (D=20000)
 scan) is the exact free dichotomy (F(0)=0) or (F(0)>20000), and the
 admissible dichotomy (|W_0|=0) or (|W_0|\ge A).  It does not itself decide
 which branch holds.
-

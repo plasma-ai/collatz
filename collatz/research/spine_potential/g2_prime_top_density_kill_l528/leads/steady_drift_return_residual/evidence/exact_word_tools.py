@@ -162,4 +162,3 @@ def shortcut_T(x: int) -> int:
     if x <= 0:
         raise ValueError("positive shortcut only")
     return (3 * x + 1) // 2 if x & 1 else x // 2
-

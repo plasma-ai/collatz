@@ -69,4 +69,3 @@ FAILURES (1 of 18 checks): (1,1,0) counts within 51 N^(1/2) + 3 and the (60, 60)
 >     u110 = (1, 0, 0)
 exit: 1
 ray_count_le: block start failed to increase -- corrupted step rule
-

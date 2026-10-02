@@ -14,16 +14,16 @@ cbit_status=$?
 ratio_status=$?
 
 if [ "$base_status" -ne 0 ]; then
-  echo "FAIL baseline exited $base_status"
-  exit 1
+    echo "FAIL baseline exited $base_status"
+    exit 1
 fi
 if [ "$cbit_status" -eq 0 ]; then
-  echo "FAIL planted C_bit violation did not flip exit status"
-  exit 1
+    echo "FAIL planted C_bit violation did not flip exit status"
+    exit 1
 fi
 if [ "$ratio_status" -eq 0 ]; then
-  echo "FAIL planted ratio violation did not flip exit status"
-  exit 1
+    echo "FAIL planted ratio violation did not flip exit status"
+    exit 1
 fi
 
 "$PYTHON" - "$OUT" "$SCRIPT" <<'PY'

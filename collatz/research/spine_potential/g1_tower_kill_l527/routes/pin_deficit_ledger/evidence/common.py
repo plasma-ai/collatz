@@ -180,4 +180,3 @@ def r_v(V: int) -> int:
     while not (2 * 3 ** (r - 1) - 2 ** (r - 1) > V * 2**r):
         r += 1
     return r
-

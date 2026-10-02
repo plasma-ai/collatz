@@ -44,4 +44,3 @@ Negative/control sharpening: compare total positive refill with record-only
 reserve growth. The latter telescopes below the maximum observed \(\Phi\);
 the former need not. Conflating them would manufacture the proposed
 logarithmic law.
-

@@ -55,4 +55,3 @@ The integer inequalities
 \]
 
 are the certified comparison.
-

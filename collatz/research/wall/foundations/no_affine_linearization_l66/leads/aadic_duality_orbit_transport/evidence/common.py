@@ -81,4 +81,3 @@ def orbit(n: int, c: int, length: int) -> tuple[int, ...]:
         out.append(x)
         x = step(x, c)
     return tuple(out)
-

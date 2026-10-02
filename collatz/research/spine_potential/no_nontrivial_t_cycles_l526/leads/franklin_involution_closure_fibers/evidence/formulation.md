@@ -25,11 +25,11 @@ updated: 2026-07-31T15:11:55Z
 
 > The configuration space is the set of binary cycle words (w\in\{0,1\}^A)
 > of weight (K) whose carry
-> 
+>
 > \[
 > \rho(w)=\sum_{i=1}^K3^{K-i}2^{q_i}
 > \]
-> 
+>
 > is (0\pmod{|2^A-3^K|}).  The proposed involution is *necklace-local*:
 > it preserves every orbit of cyclic rotation and pairs members of that orbit
 > without fixed points.  Thus rotation necklaces themselves supply the
@@ -50,4 +50,3 @@ fixed-point-free pairing cannot rule out a hypothetical corner hit: it has a
 fixed point on every nonempty orbit before any Collatz-specific information is
 used.  The exhaustive toy computation checks the carry convention, closure
 preservation, and this obstruction on the live twin fixtures from L371(iii).
-

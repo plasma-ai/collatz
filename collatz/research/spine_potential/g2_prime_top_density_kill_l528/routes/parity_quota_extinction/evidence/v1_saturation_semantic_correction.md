@@ -33,4 +33,3 @@ only five hops to leave `phi>=16`.  The registered bound is 8.705.
 The v1 outputs are not retained; the corrected code supersedes them.  It
 separately checks the full-ride formula and the saturation-exit formula,
 applying the registered bound only to the latter.
-

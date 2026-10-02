@@ -131,4 +131,3 @@ def exhaustive_small_words(max_depth: int = 3, max_gap: int = 3, hops: int = 3):
     for depths in product(range(1, max_depth + 1), repeat=hops + 1):
         for gaps in product(range(1, max_gap + 1), repeat=hops):
             yield list(depths), list(gaps)
-

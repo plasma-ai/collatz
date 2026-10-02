@@ -108,4 +108,3 @@ the 1991 nor the 2006 primary was hypothesis-checked here (the 1991
 print is held on its card, claims checked there for Theorem 1; the 2006
 primary is not held).
 Novelty is unresolved.
-

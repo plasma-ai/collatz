@@ -246,4 +246,3 @@ class Clocks:
                 raise ArithmeticError("backward contraction stalled")
         return ((m * interval.LOG32 + log_iv(U) + self.TAIL1)
                 / interval.LOG32)
-

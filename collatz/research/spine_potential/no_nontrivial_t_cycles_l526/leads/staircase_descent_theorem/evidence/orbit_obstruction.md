@@ -47,4 +47,3 @@ cosets; merely iterating `2^A <-> 3^K` cannot shrink the normal family.
 `orbit_audit.py` checks the invariant, cancellation, distinct-coset count, and
 irreducibility on all 18 closing lifts in the filed census. This finite check is
 illustrative; the paragraph above is the general proof.
-

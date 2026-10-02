@@ -48,4 +48,3 @@ an iteration through a separately proved reset recurrence.  Those statements
 may remain useful as pricing information, but they are not load-bearing for
 the localization implication.  The surviving obligation is exactly the
 spike ban on divergent positive orbits.
-

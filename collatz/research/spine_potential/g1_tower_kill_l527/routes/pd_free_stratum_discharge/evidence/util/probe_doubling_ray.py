@@ -103,4 +103,3 @@ payload = {
     },
 }
 print(json.dumps(payload, sort_keys=True, indent=2))
-

@@ -170,7 +170,7 @@ own Terras bijection with CRT lifting, prefix identity and rho
 recursion, two-ones closed form and stratum identity to j <= 13,
 thresholds by exact inequality) and ran its own bucket search over
 two-ones dip words with exact affine-fit infeasibility over Q —
-left-nullspace certificates verified by a standalone checker — 
+left-nullspace certificates verified by a standalone checker —
 finding an infeasible signature class for BOTH s and N at every
 modulus in {2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 16, 24, 30, 32} (three
 beyond the committed grid) across eight rigs including (7, -1) and

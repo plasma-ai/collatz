@@ -52,4 +52,3 @@ DP nodes.
 The independent direct engine iterates each input and applies the same
 individual path-joining predicate at every prefix.  Agreement of its
 bitvector with the class recursion is the implementation cross-check.
-

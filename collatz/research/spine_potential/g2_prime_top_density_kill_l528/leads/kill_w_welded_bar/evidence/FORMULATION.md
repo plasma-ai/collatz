@@ -45,4 +45,3 @@ This does **not** test KILL-W's quantified assertion on
 `Div + CT + H2`: no divergent integer orbit is available, and every finite
 realizer is compatible with eventual convergence. It tests the exact
 currency conversion and the advertised no-false-fire battery only.
-

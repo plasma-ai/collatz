@@ -26,4 +26,3 @@ reflection `rotation^j o reversal`.
 condition.  A failure is a structural counterexample to the dihedral upgrade,
 not a counterexample to cyclic quantization or to an enrichment with new
 states.
-

@@ -97,4 +97,3 @@ archimedean near-collision/moment formulation, and does not rule out a
 renormalized depth estimate whose benchmark incorporates the fixed-weight
 code law. REVIEW must audit the clipped-code converse, rotation multiplicity,
 and the two binomial type bounds before filing.
-

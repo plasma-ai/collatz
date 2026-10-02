@@ -185,4 +185,3 @@ def macro_instance(X: int) -> tuple[ReturnRecord, ReturnRecord] | None:
 
 def fraction_pair(q: Fraction) -> tuple[int, int]:
     return q.numerator, q.denominator
-

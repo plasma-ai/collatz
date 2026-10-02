@@ -23,4 +23,3 @@ bounds is only survival of the stated beam/range, never a theorem.
 
 Expected-exit convention: the driver exits 0 on completed exact arithmetic;
 read `beam_verdict.json` for the mathematical outcome.
-

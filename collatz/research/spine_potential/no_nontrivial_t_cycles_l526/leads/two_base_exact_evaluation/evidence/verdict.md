@@ -34,4 +34,3 @@ concatenation identity), and a nonlocal or corner-specific reduction could
 still exist.  Re-entry should require a proved mechanism that eliminates or
 controls the `l mod ord_m(3)` channel dependence, rather than another toy
 period fit.
-

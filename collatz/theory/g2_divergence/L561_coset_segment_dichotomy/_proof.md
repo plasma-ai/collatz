@@ -239,4 +239,3 @@ minimum on a proper or short segment, and they contain no orbit argument from
 which Collatz divergence could follow.  The evidence program checks declared
 finite grids only; it is a reproducible audit of the proof's seams, not the
 source of the universal quantifiers.
-

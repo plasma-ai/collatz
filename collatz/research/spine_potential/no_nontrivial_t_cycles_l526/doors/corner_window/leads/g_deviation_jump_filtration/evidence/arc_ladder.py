@@ -511,7 +511,7 @@ check("control: corrupting f0 by 2^(1/K) breaks the weighted factorization",
 outdir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output")
 outdir.mkdir(parents=True, exist_ok=True)
 report = {
-    
+
     "corner": {"A": A, "K": K, "t0": T0, "Xstar": XSTAR, "Ybot": YBOT,
                "nu": str(nu), "ceiling": str(CEIL),
                "floors": {c: str(f) for c, f in floors.items()},

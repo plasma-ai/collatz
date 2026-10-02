@@ -28,4 +28,3 @@ product bit length also gives a one-bit-wide certified enclosure for
 (\sum\log_2H_d), improving the primary loose sum-of-bitlength enclosure.
 The script includes a planted-conductor control whose gcd is the whole
 product.
-

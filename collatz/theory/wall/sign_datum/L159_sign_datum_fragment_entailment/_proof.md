@@ -32,7 +32,7 @@ A1 (exponent quantifier + exponent-inventory induction).
 3^N mod 8 the value 3^{N+2} == 9 * 3^N == 3^N (mod 8), so by
 induction over the exponent inventory 3^N mod 8 cycles with the
 parity of N: 3 for N odd, 1 for N even. In particular 7 (== -1
-mod 8) is never attained, and since v2(3^{2^k} - 1) = 2 + k -> 
+mod 8) is never attained, and since v2(3^{2^k} - 1) = 2 + k ->
 infinity by (ii), the closure reading follows: +1 is a 2-adic
 limit of <3>, -1 is separated from <3> at modulus 8.
 

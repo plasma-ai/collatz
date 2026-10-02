@@ -96,4 +96,3 @@ shape.
 The runnable companion `probe_cylinder_obstruction.py` exhausts every
 rotation in the filed period-\(\le8\) rail census and \(K=9,\ldots,16\),
 checking the positive-lift construction edge by edge with exact integers.
-

@@ -1,185 +1,163 @@
 # The Lean kernel corpus
 
-This directory is one lake project holding every machine-checked
-statement and proof in the corpus. Its law is `wiki/anatomy.md`; this
-file records the warrant model and the operating instructions.
+This directory is one lake project holding every machine-checked statement and
+proof in the corpus. Its law is `wiki/anatomy.md`; this file records the warrant
+model and the operating instructions.
 
 ## Warrant model
 
 **What a green gate certifies.** The gate has three parts:
 
-1. `lake build` — the Lean kernel checks every proof in the corpus.
-   The lakefile builds `Collatz/` by glob (`Collatz.+`): every module
-   under `Collatz/` compiles unconditionally, so an unimported orphan
-   module is impossible at the lake level. Fidelity examples and
-   `#guard` pins are kernel-checked by the same build.
-2. `lake exe audit --check` — the audit walks **every constant
-   originating in a `Collatz.*` module** (no roster, no opt-out, no
-   silence) and fails unless each reaches the kernel through at most
-   the three axioms of classical mathlib, plus the compiler axioms it
-   admits under the rule below:
+1. `lake build` — the Lean kernel checks every proof in the corpus. The lakefile
+   builds `Collatz/` by glob (`Collatz.+`): every module under `Collatz/`
+   compiles unconditionally, so an unimported orphan module is impossible at the
+   lake level. Fidelity examples and `#guard` pins are kernel-checked by the
+   same build.
+
+2. `lake exe audit --check` — the audit walks **every constant originating in a
+   `Collatz.*` module** (no roster, no opt-out, no silence) and fails unless
+   each reaches the kernel through at most the three axioms of classical
+   mathlib, plus the compiler axioms it admits under the rule below:
 
    - `propext` (propositional extensionality)
    - `Classical.choice` (the axiom of choice)
    - `Quot.sound` (quotient soundness)
 
-   `sorryAx` (an unfinished proof) and any custom `axiom` fail the
-   gate anywhere in the accepted closure `Collatz/`. The axioms
-   `native_decide` mints are admitted as compiler axioms under one
-   rule: the axiom originates in a `Collatz.*` module, its type is
-   `e = true` for a `Bool` term `e`, and the audit's own compiled
-   evaluation of `e` returns `true`; names and declaration ranges are
-   observations, never the test, and the audit re-evaluates every
-   such axiom on every run. Each declaration whose proof term uses
-   admitted axioms prints one line before any failures,
+   `sorryAx` (an unfinished proof) and any custom `axiom` fail the gate anywhere
+   in the accepted closure `Collatz/`. The axioms `native_decide` mints are
+   admitted as compiler axioms under one rule: the axiom originates in a
+   `Collatz.*` module, its type is `e = true` for a `Bool` term `e`, and the
+   audit's own compiled evaluation of `e` returns `true`; names and declaration
+   ranges are observations, never the test, and the audit re-evaluates every
+   such axiom on every run. Each declaration whose proof term uses admitted
+   axioms prints one line before any failures,
    `NOTE <declaration> (<module>): <k> compiler axiom(s) evaluated true in <t>s`
-   where `<k>` counts the axioms (`1 compiler axiom`,
-   `3 compiler axioms`) and `<t>` is the wall-clock seconds of that
-   declaration's evaluations, and the summary line counts the
-   admitted axioms after the claim count
-   (`K claims, C compiler axioms: AUDIT PASS`). An axiom of that
-   shape whose `e` evaluates to `false` fails with
-   `compiler axiom evaluates to false`; one whose `e` does not
-   compile fails with `compiler axiom does not compile: <message>`;
-   a `@[csimp]` attribute on a corpus constant fails with
-   `has @[csimp]` (a `csimp` rewrite changes what compiled code
-   computes without appearing in the kernel's dependency graph, so it
-   could make a compiler axiom's re-evaluation circular);
-   `Lean.ofReduceBool` and `Lean.trustCompiler` originate in Init and
-   stay refused. The claim card of a proof with compiler axioms
-   records `assumes: compiler` under `wiki/compiler_trust.md`. Read
-   the summary line: `AUDIT PASS` with a nonzero compiler-axiom count
-   is a pass with a recorded assumption, and each audit run re-runs
-   every compiled evaluation, so a large census adds its evaluation
-   time to every gate and commit hook. The audit also rejects foreign
-   primitives in our modules — `axiom` declarations other than
-   admitted compiler axioms, `unsafe` constants, `opaque` constants,
-   `partial def`s, `@[implemented_by]`, `@[extern]`, `@[csimp]`, and
-   any reference to the `Lean.*` compiler API (metaprogramming) — and
-   checks the claim surface (below), and verifies the committed
-   `Manifest.json` is fresh.
+   where `<k>` counts the axioms (`1 compiler axiom`, `3 compiler axioms`) and
+   `<t>` is the wall-clock seconds of that declaration's evaluations, and the
+   summary line counts the admitted axioms after the claim count
+   (`K claims, C compiler axioms: AUDIT PASS`). An axiom of that shape whose `e`
+   evaluates to `false` fails with `compiler axiom evaluates to false`; one
+   whose `e` does not compile fails with
+   `compiler axiom does not compile: <message>`; a `@[csimp]` attribute on a
+   corpus constant fails with `has @[csimp]` (a `csimp` rewrite changes what
+   compiled code computes without appearing in the kernel's dependency graph, so
+   it could make a compiler axiom's re-evaluation circular); `Lean.ofReduceBool`
+   and `Lean.trustCompiler` originate in Init and stay refused. The claim card
+   of a proof with compiler axioms records `assumes: compiler` under
+   `wiki/compiler_trust.md`. Read the summary line: `AUDIT PASS` with a nonzero
+   compiler-axiom count is a pass with a recorded assumption, and each audit run
+   re-runs every compiled evaluation, so a large census adds its evaluation time
+   to every gate and commit hook. The audit also rejects foreign primitives in
+   our modules — `axiom` declarations other than admitted compiler axioms,
+   `unsafe` constants, `opaque` constants, `partial def`s, `@[implemented_by]`,
+   `@[extern]`, `@[csimp]`, and any reference to the `Lean.*` compiler API
+   (metaprogramming) — and checks the claim surface (below), and verifies the
+   committed `Manifest.json` is fresh.
+
 3. The self-test stamp matches the audit source, toolchain and dependency pins,
-   self-test harness, and refusal fixtures. A changed bound input
-   requires the full refusal suite again.
+   self-test harness, and refusal fixtures. A changed bound input requires the
+   full refusal suite again.
 
-**What the gate does not certify.** A statement-shell `def` passing
-the audit certifies only that the *definition* is axiom-clean, never
-that the statement holds: only the presence of `claim` (a kernel-
-checked proof of `statement`) warrants `proved`. And no machine check
-certifies that a Lean statement means what its wiki prose says — that
-is the statement-fidelity audit, an independent mathematical
-assessment, made bounded by the structure below.
+**What the gate does not certify.** A statement-shell `def` passing the audit
+certifies only that the *definition* is axiom-clean, never that the statement
+holds: only the presence of `claim` (a kernel- checked proof of `statement`)
+warrants `proved`. And no machine check certifies that a Lean statement means
+what its wiki prose says — that is the statement-fidelity audit, an independent
+mathematical assessment, made bounded by the structure below.
 
-**The assumed surface.** For a kernel-only proof the only code taken
-as given is this project's one small, reviewed executable (`Audit/`,
-lib `CollatzAudit`), which sits atop the compiler's own
-`collectAxioms`; the kernel guarantee itself comes from `lake build`.
-A compiler-assumed proof also takes as given the Lean compiler,
-interpreter and runtime that evaluated each admitted `e`, and the
-toolchain and Mathlib binaries as distributed; `wiki/compiler_trust.md`
-lists them. The math library (`Collatz/`) contains zero
-metaprogramming.
+**The assumed surface.** For a kernel-only proof the only code taken as given is
+this project's one small, reviewed executable (`Audit/`, lib `CollatzAudit`),
+which sits atop the compiler's own `collectAxioms`; the kernel guarantee itself
+comes from `lake build`. A compiler-assumed proof also takes as given the Lean
+compiler, interpreter and runtime that evaluated each admitted `e`, and the
+toolchain and Mathlib binaries as distributed; `wiki/compiler_trust.md` lists
+them. The math library (`Collatz/`) contains zero metaprogramming.
 
 ## The claim surface
 
 Every claim with a Lean claim surface carries a rigid triple in
-`namespace Collatz.L<id>` (id-keyed and area-free — the id is the
-identity; the folder is a view). One disclosed exception: fragment
-landings — proved cards whose kernel scope is narrower than their
-statements land their disclosed fragments outside any claim
-namespace, with no triple, no manifest claim surface, and an empty
-`lean:` cell on the card, whose standing prose names the fragment
-(the `lean:` rule in `wiki/anatomy.md`). The tree holds four: L224
-in the Wall area (plain `namespace Collatz`; see
-`wiki/lean_wall_layout.md`), the L393 and L581 landings in
-G2Divergence (plain `namespace Collatz`; the L393 card describes the
-shape, and each module but `SharpHeadroom.lean` opens with a header
-stating its covered scope), and L690's
-`KeyholeRigidityCore.lean` in SpinePotential
-(`namespace Collatz.KeyholeRigidity`; described on the L690 card).
-The triple:
+`namespace Collatz.L<id>` (id-keyed and area-free — the id is the identity; the
+folder is a view). One disclosed exception: fragment landings — proved cards
+whose kernel scope is narrower than their statements land their disclosed
+fragments outside any claim namespace, with no triple, no manifest claim
+surface, and an empty `lean:` cell on the card, whose standing prose names the
+fragment (the `lean:` rule in `wiki/anatomy.md`). The tree holds four: L224 in
+the Wall area (plain `namespace Collatz`; see `wiki/lean_wall_layout.md`), the
+L393 and L581 landings in G2Divergence (plain `namespace Collatz`; the L393 card
+describes the shape, and each module but `SharpHeadroom.lean` opens with a
+header stating its covered scope), and L690's `KeyholeRigidityCore.lean` in
+SpinePotential (`namespace Collatz.KeyholeRigidity`; described on the L690
+card). The triple:
 
-- `def Collatz.L<id>.statement : Prop` — always present; the one
-  semantic anchor. Multi-part statements are conjunctions of *named*
-  part defs, never anonymous nests.
-- `theorem Collatz.L<id>.claim : L<id>.statement` — present iff
-  proved. Its type must be *syntactically* the constant
-  `L<id>.statement`, so statement drift is a type error.
-- `theorem Collatz.L<id>.refutation : ¬ L<id>.statement` — present
-  iff refuted.
+- `def Collatz.L<id>.statement : Prop` — always present; the one semantic
+  anchor. Multi-part statements are conjunctions of *named* part defs, never
+  anonymous nests.
+- `theorem Collatz.L<id>.claim : L<id>.statement` — present iff proved. Its type
+  must be *syntactically* the constant `L<id>.statement`, so statement drift is
+  a type error.
+- `theorem Collatz.L<id>.refutation : ¬ L<id>.statement` — present iff refuted.
 
-An independent reviewer auditing a claim statement reads
-`Collatz/Core.lean` (and its `Core/` leaves), the claim's
-`Statement.lean`, its `Fidelity.lean` pins when present, and the
-manifest pretty-print — never a proof file.
+An independent reviewer auditing a claim statement reads `Collatz/Core.lean`
+(and its `Core/` leaves), the claim's `Statement.lean`, its `Fidelity.lean` pins
+when present, and the manifest pretty-print — never a proof file.
 
 Layout: one area directory per `collatz/theory/` area (CamelCase of the stem),
 one claim folder per lean-bearing wiki claim
-(`Collatz/<Area>/L<id>_<CamelSlug>/` with `Statement.lean`,
-`Proof.lean` when proved, `Fidelity.lean` when the claim carries
-statement-correspondence pins — kernel-checked pins of the
-correspondence between the Lean statement and the card's prose,
-which the statement-fidelity audit reads; the audit's own product is
-the record under the card's `evidence/verify/`, and the file's
-presence warrants neither an audit nor a tier (statement-only shells
-and fragment landings may never carry one) — extra leaves free).
-Two disclosed exceptions to that layout: `Wall/L261_CfLadderFloors/`
-is the one claim folder whose name is not the CamelCase of its card
-slug (`theory/wall/wallb/d1/L261_cf_ladder`); the card's standing
-prose and `wiki/lean_wall_layout.md` name the folder.
-`SpinePotential/L527_G1TowerKill/Proof.lean` holds auxiliary
-kernel-proved content for the open claim L527 — no `claim`, as its
-header says — and is imported by L315's `Proof.lean` and L601's
-`Minimal.lean`; as everywhere, the presence of `claim`, not a file
-name, warrants `proved`.
-Shared vocabulary lives in plain `namespace Collatz` with mathlib
-naming conventions: `Collatz/Core/` corpus-wide (frozen; extending it
-is a corpus-level decision), area `Common.lean` when a third claim in
-the area needs it, and area-level interface modules in plain
-`namespace Collatz` that connect landed fragments to the filed
+(`Collatz/<Area>/L<id>_<CamelSlug>/` with `Statement.lean`, `Proof.lean` when
+proved, `Fidelity.lean` when the claim carries statement-correspondence pins —
+kernel-checked pins of the correspondence between the Lean statement and the
+card's prose, which the statement-fidelity audit reads; the audit's own product
+is the record under the card's `evidence/verify/`, and the file's presence
+warrants neither an audit nor a tier (statement-only shells and fragment
+landings may never carry one) — extra leaves free). Two disclosed exceptions to
+that layout: `Wall/L261_CfLadderFloors/` is the one claim folder whose name is
+not the CamelCase of its card slug (`theory/wall/wallb/d1/L261_cf_ladder`); the
+card's standing prose and `wiki/lean_wall_layout.md` name the folder.
+`SpinePotential/L527_G1TowerKill/Proof.lean` holds auxiliary kernel-proved
+content for the open claim L527 — no `claim`, as its header says — and is
+imported by L315's `Proof.lean` and L601's `Minimal.lean`; as everywhere, the
+presence of `claim`, not a file name, warrants `proved`. Shared vocabulary lives
+in plain `namespace Collatz` with mathlib naming conventions: `Collatz/Core/`
+corpus-wide (frozen; extending it is a corpus-level decision), area
+`Common.lean` when a third claim in the area needs it, and area-level interface
+modules in plain `namespace Collatz` that connect landed fragments to the filed
 vocabulary without adding a claim surface — in `G2Divergence/`,
 `OddPointExtraction`, `OddPointFullOrbit`, `OrbitDivergence` and
-`L581OrbitInstance` serve the L393 and L581 fragments, the L325
-package and the L683 triple, and each module's header states what it
-bridges and what it does not prove.
+`L581OrbitInstance` serve the L393 and L581 fragments, the L325 package and the
+L683 triple, and each module's header states what it bridges and what it does
+not prove.
 
-A `Fidelity.lean` may include conditional checks whose hypotheses name
-a correspondence the pins do not prove. Such a theorem establishes only
-its stated implication: it neither discharges its hypotheses nor
-certifies whole-statement fidelity, and the claim's verification record
-names which checks are conditional and what evidence supports the
-correspondence.
+A `Fidelity.lean` may include conditional checks whose hypotheses name a
+correspondence the pins do not prove. Such a theorem establishes only its stated
+implication: it neither discharges its hypotheses nor certifies whole-statement
+fidelity, and the claim's verification record names which checks are conditional
+and what evidence supports the correspondence.
 
 ## The manifest
 
-`Manifest.json` is generated by `lake exe audit --emit`, committed,
-and freshness-checked by `--check` (any diff fails). Per claim it
-records the triple declarations present with roles, the axiom set,
-the compiler axioms (`compiler`: one record per admitted axiom the
-triple's closure reaches, with the declaration whose proof term uses
-it and that declaration's module; the `axioms` set stays complete,
-minted names included), the source module, the direct kernel
-dependency ids (`depends`), and the statement's pretty-print under
-the pinned pp options recorded in the manifest itself, with two
-SHA-256 digests of that rendering: `sha256` digests the `statement`
-body as printed, so for a named-parts statement it renders only the
-part names and does not move under an edit inside a part;
-`sha256Unfolded` first delta-unfolds every constant in the claim's
-own `Collatz.L<id>` namespace and so is the one that reflects an
-edit inside a named part. A statement is still identified by commit
-and path, never by either digest (`wiki/anatomy.md`), and neither
-digest tracks constants in the shared `Collatz` namespace.
-Pretty-print churn at toolchain bumps is accepted: visible,
-diffable, reviewable. The top-level `compiler` array lists every
-admitted axiom in the corpus the same way, so a result without a
-claim row is still visible; a kernel-only corpus writes
-`"compiler": []` in every row and at top level. The `declarations`
-array is the cross-check surface the repo-level reference linter
-(`collatz reflint`) joins against claim frontmatter (`lean:` fields,
-tiers) in `collatz/theory/`; reflint also gates each row's `depends`
-against the claim page's `depends_on` disclosure and joins each
-row's `compiler` list to the card's `assumes: compiler` in both
-directions.
+`Manifest.json` is generated by `lake exe audit --emit`, committed, and
+freshness-checked by `--check` (any diff fails). Per claim it records the triple
+declarations present with roles, the axiom set, the compiler axioms (`compiler`:
+one record per admitted axiom the triple's closure reaches, with the declaration
+whose proof term uses it and that declaration's module; the `axioms` set stays
+complete, minted names included), the source module, the direct kernel
+dependency ids (`depends`), and the statement's pretty-print under the pinned pp
+options recorded in the manifest itself, with two SHA-256 digests of that
+rendering: `sha256` digests the `statement` body as printed, so for a
+named-parts statement it renders only the part names and does not move under an
+edit inside a part; `sha256Unfolded` first delta-unfolds every constant in the
+claim's own `Collatz.L<id>` namespace and so is the one that reflects an edit
+inside a named part. A statement is still identified by commit and path, never
+by either digest (`wiki/anatomy.md`), and neither digest tracks constants in the
+shared `Collatz` namespace. Pretty-print churn at toolchain bumps is accepted:
+visible, diffable, reviewable. The top-level `compiler` array lists every
+admitted axiom in the corpus the same way, so a result without a claim row is
+still visible; a kernel-only corpus writes `"compiler": []` in every row and at
+top level. The `declarations` array is the cross-check surface the repo-level
+reference linter (`collatz reflint`) joins against claim frontmatter (`lean:`
+fields, tiers) in `collatz/theory/`; reflint also gates each row's `depends`
+against the claim page's `depends_on` disclosure and joins each row's `compiler`
+list to the card's `assumes: compiler` in both directions.
 
 ## Building
 
@@ -192,18 +170,17 @@ LEAN_NUM_THREADS=4 lake exe audit --check
 
 Lake compiles one module per worker thread of its Lean runtime, and
 `LEAN_NUM_THREADS` sizes that pool. At the default of one thread per CPU a full
-build takes most of a shared host's memory (about 75 GiB at 18 threads on a
-128 GiB host; 15 GiB at 4). `scripts/gate.sh` and `scripts/audit_selftest.sh`
-export the variable with default 4 before any Lake command; a manual build sets
-it the same way. Before any Lean build, read the host and stop if a reading
-fails: at least 40 GiB free (`vm_stat`, the free pages times the page size), no
-swap in use (`sysctl vm.swapusage`), no `lean` or `lake` process
-(`pgrep -x lean`, `pgrep -x lake`; `pgrep -x` matches the executable name, and
-this `pgrep` has no `-c`, so count with `wc -l`), and fewer than 1,000 processes
-in all (`ps -e | wc -l`). Two Lean builds never run at once on the host, and no
-Lean build outside a paid node starts while that node runs, except a merge
-validation under the one-compile rule of `campaign/guides/captain.md` "Lean and
-memory".
+build takes most of a shared host's memory (about 75 GiB at 18 threads on a 128
+GiB host; 15 GiB at 4). `scripts/gate.sh` and `scripts/audit_selftest.sh` export
+the variable with default 4 before any Lake command; a manual build sets it the
+same way. Before any Lean build, read the host and stop if a reading fails: at
+least 40 GiB free (`vm_stat`, the free pages times the page size), no swap in
+use (`sysctl vm.swapusage`), no `lean` or `lake` process (`pgrep -x lean`,
+`pgrep -x lake`; `pgrep -x` matches the executable name, and this `pgrep` has no
+`-c`, so count with `wc -l`), and fewer than 1,000 processes in all
+(`ps -e | wc -l`). Two Lean builds never run at once on the host, and no Lean
+build outside a paid node starts while that node runs, except a merge validation
+under the one-compile rule of `campaign/guides/captain.md` "Lean and memory".
 
 `scripts/gate.sh` runs the build and audit in place and additionally checks that
 the audit self-test stamp matches the audited surface. The root
@@ -224,12 +201,12 @@ tree's own audit and stamp:
 scripts/gate.sh --clean [rev]   # default rev: HEAD
 ```
 
-Unknown flags and extra arguments fail before any build. Uncommitted changes
-are not part of a clean revision check.
+Unknown flags and extra arguments fail before any build. Uncommitted changes are
+not part of a clean revision check.
 
 Toolchain and mathlib pins (`lean-toolchain`, `lakefile.toml`,
-`lake-manifest.json`) move only by explicit corpus-level decision,
-never as a side effect of other work.
+`lake-manifest.json`) move only by explicit corpus-level decision, never as a
+side effect of other work.
 
 ### Expected build profile
 
@@ -240,38 +217,35 @@ seconds, and the `L260` census leaf seconds. The `L715` positive-density proof
 adds a large analytic development of roughly 390 modules; with the mathlib cache
 in place it compiles in minutes and rebuilds no mathlib targets.
 
-These timings give scale, not a universal bound: hardware, parallelism and
-cache state affect the total. Incremental builds reuse unaffected modules,
-so ordinary edits rarely pay for the whole corpus. Fetch mathlib binaries
-before building, and use a warm copy of the complete `lean/.lake` tree for
-new worktrees when available, with matching toolchain and dependency pins. The
-thread cap trades wall-clock for memory: an incremental gate compiles nothing
-and is unaffected (about 80 s on record), while a fresh full build at 4 threads
-takes roughly two to four times the 18-thread figure of about 7 minutes.
+These timings give scale, not a universal bound: hardware, parallelism and cache
+state affect the total. Incremental builds reuse unaffected modules, so ordinary
+edits rarely pay for the whole corpus. Fetch mathlib binaries before building,
+and use a warm copy of the complete `lean/.lake` tree for new worktrees when
+available, with matching toolchain and dependency pins. The thread cap trades
+wall-clock for memory: an incremental gate compiles nothing and is unaffected
+(about 80 s on record), while a fresh full build at 4 threads takes roughly two
+to four times the 18-thread figure of about 7 minutes.
 
 ## The audit self-test
 
-The audit's value is its refusals, so those refusals are themselves
-tested. `scripts/audit_selftest.sh` injects one probe module per
-fixture (`scripts/selftest/`): sixteen refusals — sorried proof,
-custom axiom, a compiler-shaped axiom evaluating to false, a
-compiler-shaped axiom that does not compile, `@[csimp]`, unsafe
-constant, opaque constant, partial def, `@[implemented_by]`,
-`@[extern]`, metaprogramming, four malformed claim triples, stale
-manifest — each of which the audit must fail with its expected
-message; one admit fixture (`-- MODE: admit`, a `native_decide`
-proof) that the audit must pass with its expected NOTE line
-(`... 1 compiler axiom evaluated true`); then the unmodified corpus
-must pass. Run it after any change to `Audit/`, the self-test
-harness, a fixture, and at every toolchain or mathlib bump — a bump
-that silently disarms a check is exactly what it exists to catch. It
-refuses a cold compiled cache or an existing probe path, including a
-symlink, before injecting source. It rebuilds and re-imports the
-corpus once per fixture (minutes, not seconds), removes the injected
-probe on exit, and rewrites the stamp only after every refusal, the
-admit fixture and the control pass. Ignored build state may change on
-any run.
+The audit's value is its refusals, so those refusals are themselves tested.
+`scripts/audit_selftest.sh` injects one probe module per fixture
+(`scripts/selftest/`): sixteen refusals — sorried proof, custom axiom, a
+compiler-shaped axiom evaluating to false, a compiler-shaped axiom that does not
+compile, `@[csimp]`, unsafe constant, opaque constant, partial def,
+`@[implemented_by]`, `@[extern]`, metaprogramming, four malformed claim triples,
+stale manifest — each of which the audit must fail with its expected message;
+one admit fixture (`-- MODE: admit`, a `native_decide` proof) that the audit
+must pass with its expected NOTE line (`... 1 compiler axiom evaluated true`);
+then the unmodified corpus must pass. Run it after any change to `Audit/`, the
+self-test harness, a fixture, and at every toolchain or mathlib bump — a bump
+that silently disarms a check is exactly what it exists to catch. It refuses a
+cold compiled cache or an existing probe path, including a symlink, before
+injecting source. It rebuilds and re-imports the corpus once per fixture
+(minutes, not seconds), removes the injected probe on exit, and rewrites the
+stamp only after every refusal, the admit fixture and the control pass. Ignored
+build state may change on any run.
 
-The stamp records the refusal-tested surface, not a test of the gate launcher
-or digest helper. Root Python tests cover those shell workflow contracts;
-changes to either helper still require their relevant checks and a full gate.
+The stamp records the refusal-tested surface, not a test of the gate launcher or
+digest helper. Root Python tests cover those shell workflow contracts; changes
+to either helper still require their relevant checks and a full gate.

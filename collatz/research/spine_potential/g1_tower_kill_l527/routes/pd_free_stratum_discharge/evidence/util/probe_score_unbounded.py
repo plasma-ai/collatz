@@ -98,4 +98,3 @@ payload = {
     "doubling_families": families,
 }
 print(json.dumps(payload, sort_keys=True, indent=2))
-

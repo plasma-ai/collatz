@@ -40,4 +40,3 @@ Failure of the scalar law plus absence of nontrivial stabilizers falsifies
 this crude visible-law instantiation only.  It cannot rule out a channelized,
 nonlocal, or corner-specific congruence law; re-entry requires such a law to
 be stated and proved rather than fitted.
-

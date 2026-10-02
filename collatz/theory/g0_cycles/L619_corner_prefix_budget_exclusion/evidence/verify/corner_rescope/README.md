@@ -42,4 +42,3 @@ The disjoint routes are:
   independent replay of every positive integral closure through length 14.
 - `leg5_author_run.py`: frozen-byte extraction and reproducibility grading of
   the author's separate evidence program.
-

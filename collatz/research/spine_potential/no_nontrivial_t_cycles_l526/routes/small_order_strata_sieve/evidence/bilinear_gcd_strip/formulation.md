@@ -36,4 +36,3 @@ pre-registered row and (ii) read the committed `d<=20000` scan output afresh
 and regenerate the common determinant strip: the minus identity uses `G_d=1`
 through `d=10000`, while the plus identity uses `G_(2d)=G_d=1` through
 `d=10000` (therefore consumes the scan through index 20000).
-

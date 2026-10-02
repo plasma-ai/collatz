@@ -346,7 +346,7 @@ y\leq B,\qquad 3^b2^t\leq2^cBD
 \]
 is false.  The exact event
 \[
-(A',K')=(5,3),\ (A,K)=(8,5),\ B=2,\ c=2,\ 
+(A',K')=(5,3),\ (A,K)=(8,5),\ B=2,\ c=2,~
 \sigma=1,\ b=1,\ t=5,\ y=1
 \]
 has \(D'=5,D=13\), \(3^b2^t=96\leq104=2^cBD\), but

@@ -55,7 +55,7 @@ Set s := c*a throughout.
 
 **(i) Negation intertwines with the same letter.** For odd nonzero
 v, nu_2(-(q v + c)) = nu_2(q v + c) since nu_2(-x) = nu_2(x); and
--(q v + c) = q(-v) + (-c). Hence with e = nu_2(q v + c) = 
+-(q v + c) = q(-v) + (-c). Hence with e = nu_2(q v + c) =
 nu_2(q(-v) - c),
 
 N(M_{q,c}(v)) = -(q v + c)/2^e = (q(-v) + (-c))/2^e

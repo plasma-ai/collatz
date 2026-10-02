@@ -37,4 +37,3 @@ Failure would falsify the proposed pattern classifier.  Survival corroborates
 only that layer: it says nothing about characteristic-0 lifting of the
 route's modular relation, its absent support-5/6 word census, or the claimed
 handoff from polygon pieces to two-term-reducible cycle strata.
-

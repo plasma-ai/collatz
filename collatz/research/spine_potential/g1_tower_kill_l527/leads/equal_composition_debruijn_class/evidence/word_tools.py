@@ -254,4 +254,3 @@ def ratio_interval(excess: Excess, multiplier: int, denominator: int) -> list[st
     dlo = Decimal(lo.numerator) / Decimal(lo.denominator)
     dhi = Decimal(hi.numerator) / Decimal(hi.denominator)
     return [str(dlo), str(dhi)]
-

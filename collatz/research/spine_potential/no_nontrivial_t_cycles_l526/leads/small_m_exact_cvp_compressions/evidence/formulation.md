@@ -58,4 +58,3 @@ piecewise continued-fraction formulae or exact two-dimensional CVP as an
 algorithm.  The script also computes the complete exact
 (\ell_\infty)-CVP distance table for every resulting coset class; that
 check verifies that the distinguished coset is retained rather than erased.
-

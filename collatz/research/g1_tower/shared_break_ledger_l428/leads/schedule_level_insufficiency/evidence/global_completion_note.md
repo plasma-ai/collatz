@@ -57,4 +57,3 @@ Therefore no bounded-window or finite-prefix consequence of the autonomous
 \((d,m)\)-coupling can prove the divergent-orbit spike ban.  The unresolved
 step is necessarily global and divergence-discriminating; this construction
 does not give one positive divergent orbit or falsify the ban itself.
-

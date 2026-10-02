@@ -27,4 +27,3 @@ and use `rho_s(Lambda)>=1`.  An upper interval below 1 is a rigorous finite
 avoidance certificate modulo the stated decimal pi enclosure.  It remains a
 toy/exemplar certificate because obtaining `S` used the existing exhaustive
 32,444-configuration census.
-

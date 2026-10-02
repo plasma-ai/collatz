@@ -202,8 +202,8 @@ For an algebraically closed characteristic-zero field \(K\), an integer
 \(\Gamma\leq(K^\times)^n\), and nonzero coefficients \(a_i\), L611 imports
 the Evertse--Schlickewei--Schmidt estimate
 \[
- \#\left\{x\in\Gamma:\sum_{i=1}^n a_i x_i=1,\ 
-   \sum_{i\in I}a_i x_i\ne0\ 
+ \#\left\{x\in\Gamma:\sum_{i=1}^n a_i x_i=1,~
+   \sum_{i\in I}a_i x_i\ne0~
    (\varnothing\ne I\subseteq\{1,\ldots,n\})\right\}
  \leq \exp\!\left((6n)^{3n}(r+1)\right).
 \]

@@ -33,4 +33,3 @@ lifts to characteristic zero, does not enumerate support-5/6 route witnesses,
 and does not establish that prime-polygon components hand off to the claimed
 cycle strata.  It only corroborates the proposed finite pattern classifier at
 the exact orders on record.
-

@@ -316,4 +316,3 @@ def trajectory(seed: int, cap: int = 1_000_000) -> tuple[int, ...]:
 
 def height_visits(values: Iterable[int], A: int) -> tuple[int, ...]:
     return tuple(n for n in values if n.bit_length() - 1 == A)
-
