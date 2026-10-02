@@ -229,6 +229,43 @@ going.
   points and gaps under a repository-relative path prefix, whole components at a
   time; a prefix matching neither is a usage error.
 
+## One-off audits
+
+A one-off audit is a report-only command that checks one slice of the corpus's
+metadata against its documented vocabulary. It writes nothing, and it is not a
+gate leg: no gate leg, pre-commit hook, station script or merge step runs it.
+The license audit joins this section when it lands.
+
+### Lead audit contract
+
+`collatz lead-audit [--path <repo root>]` audits the lead pages' frontmatter
+keys and vocabulary under [[research]] "Lead pages".
+
+- **Lead pages.** The `_index.md` of a folder directly under a folder named
+  `leads`, anywhere under the mathematics root outside dot-folders, among the
+  tracked and non-ignored untracked files. The `leads/` folder's own `_index.md`
+  is never one, and a deeper `leads/x/y/_index.md` is not one.
+- **Findings.** One per defect, each naming its page: `research_state` missing
+  or not one of `candidate`, `ready`, `blocked`, `deferred`, `closed`;
+  `review_status` missing or not one of `unreviewed`, `reviewed`,
+  `needs_update`; a `desc` that does not begin with `Closed (<outcome>): ` (the
+  outcome `resolved`, `refuted`, `superseded` or `no longer applicable`) while
+  `research_state` is `closed`, or that begins with it while `research_state` is
+  not `closed`, the `desc` read as its loaded value so a block scalar counts;
+  `last_reviewed` present but not a calendar date `YYYY-MM-DD`; a target field
+  (`LEAD_TARGET_FIELDS` in `tools/constants.py`) missing or not a nonempty list
+  of distinct positive integers, booleans rejected; a forbidden key
+  (`LEAD_FORBIDDEN_KEYS` there) present; frontmatter missing or invalid, a
+  duplicate key included, which ends that page's checks. The audit checks keys
+  and vocabulary only: a closed page's outcome is read from its `desc` prefix,
+  and the prose rules (a deferred page records its reason) are not checked.
+- **Output.** Streams follow the convention above. Each finding prints on its
+  own line as `<path>: <message>`, then the summary
+  `lead audit: N lead page(s), F finding(s)` (stderr when there are no findings,
+  stdout otherwise), then `Lead audit passed.` on stdout with exit 0 when there
+  are no findings. Findings exit 1. A command or usage error exits 2: no
+  checkout at the root, or no mathematics root under it.
+
 ## Collatz-specific
 
 The rules below are specific to this repository and hold in addition to the

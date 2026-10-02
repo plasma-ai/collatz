@@ -1,5 +1,6 @@
 """Core functions for ``tools``."""
 
+from .audits import *
 from .display_extinction import *
 from .dyadic import *
 from .evidence import *

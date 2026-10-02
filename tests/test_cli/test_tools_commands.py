@@ -31,6 +31,8 @@ __all__ = [
     'test_evidence_lists_entry_points_declarations_and_gaps',
     'test_evidence_reports_outcomes_with_exit_codes',
     'test_evidence_forwards_flags_to_the_runner',
+    'test_lead_audit_reports_findings_with_exit_codes',
+    'test_lead_audit_reports_unusable_roots_as_command_errors',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_hits_and_findings_with_exit_codes',
     'test_screen_exclusions_are_optional_and_repeatable',
@@ -384,6 +386,59 @@ def test_evidence_forwards_flags_to_the_runner(
         'lean': True,
     }
     assert result.stdout == 'Evidence run passed.\n'
+
+
+def test_lead_audit_reports_findings_with_exit_codes(tmp_path: pathlib.Path) -> None:
+    """Test the stream split, the summary, the final line and the exit codes."""
+    root = _lead_repository(tmp_path)
+    # a clean tree passes, with the summary as a disclosure on stderr
+    result = run_collatz(root, 'lead-audit')
+    assert result.returncode == 0, (result.stdout, result.stderr)
+    assert result.stdout == 'Lead audit passed.\n'
+    assert result.stderr == 'lead audit: 1 lead page(s), 0 finding(s)\n'
+    # a defective page puts its findings and the summary on stdout and exits 1
+    write_page(
+        root / 'collatz' / 'research' / 'leads' / 'second' / '_index.md',
+        '---',
+        'status: open',
+        'problems: [7]',
+        '---',
+    )
+    result = run_collatz(tmp_path, 'lead-audit', '--path', f'{root}')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout == (
+        'collatz/research/leads/second/_index.md: missing research_state'
+        ' (one of candidate, ready, blocked, deferred, closed)\n'
+        'collatz/research/leads/second/_index.md: missing review_status'
+        ' (one of unreviewed, reviewed, needs_update)\n'
+        "collatz/research/leads/second/_index.md: forbidden key 'status'\n"
+        'lead audit: 2 lead page(s), 3 finding(s)\n'
+    )
+    assert result.stderr == ''
+
+
+@pytest.mark.parametrize(
+    argnames=('root', 'message'),
+    argvalues=[
+        ('missing', 'Error: No repository at '),
+        ('not a checkout', 'not a git repository'),
+    ],
+    ids=['missing', 'not a checkout'],
+)
+def test_lead_audit_reports_unusable_roots_as_command_errors(
+    tmp_path: pathlib.Path,
+    root: str,
+    message: str,
+) -> None:
+    """Test that a missing root or one outside a checkout exits 2 on stderr."""
+    path = tmp_path / 'repo'
+    if root == 'not a checkout':
+        write_page(path / 'collatz' / '_index.md', '# collatz')
+    result = run_collatz(tmp_path, 'lead-audit', '--path', f'{path}')
+    assert result.returncode == 2, (result.stdout, result.stderr)
+    assert result.stdout == ''
+    assert message in result.stderr
+    assert 'Traceback' not in result.stderr
 
 
 def test_reflint_command_reports_findings_with_exit_codes(
@@ -919,6 +974,24 @@ def _evidence_repository(tmp_path: pathlib.Path) -> pathlib.Path:
         root / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'evidence' / 'main.py',
         'import sys',
         'sys.exit(0)',
+    )
+    run_git(root, 'init', '-q', '-b', 'main')
+    run_git(root, 'add', '-A')
+    run_git(root, 'commit', '-qm', 'seed')
+    return root
+
+
+def _lead_repository(tmp_path: pathlib.Path) -> pathlib.Path:
+    """Build a committed checkout with one valid lead page."""
+    root = tmp_path / 'repo'
+    write_page(root / 'collatz' / '_index.md', '# collatz')
+    write_page(
+        root / 'collatz' / 'research' / 'leads' / 'first' / '_index.md',
+        '---',
+        'research_state: candidate',
+        'review_status: unreviewed',
+        'problems: [158]',
+        '---',
     )
     run_git(root, 'init', '-q', '-b', 'main')
     run_git(root, 'add', '-A')

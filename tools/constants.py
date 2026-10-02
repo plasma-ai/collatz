@@ -23,6 +23,12 @@ THEORY_DIR = 'theory'
 WIKI_ROOTS = (MATH_DIR, 'wiki', 'campaign/guides')
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
+
+#: the lead page's required target fields (none here: a Collatz lead names no
+#: problem number, so the route it records is its only target)
+LEAD_TARGET_FIELDS: tuple[str, ...] = ()
+#: the keys a lead page must not carry (the lead metadata replaces the status word)
+LEAD_FORBIDDEN_KEYS = ('status',)
 #: claim index filename inside every claim folder
 CLAIM_INDEX = '_index.md'
 #: claim folder name pattern (``L<id>_<slug>``)

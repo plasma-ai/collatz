@@ -8,6 +8,7 @@ from typing import Optional
 import typer
 
 import tools
+import tools.core.audits
 import tools.core.display_extinction
 import tools.core.evidence
 import tools.core.gate
@@ -26,6 +27,7 @@ __all__ = [
     'display_gate',
     'gate',
     'evidence',
+    'lead_audit',
     'screen',
     'install_hooks',
 ]
@@ -456,6 +458,48 @@ def evidence(app: typer.Typer) -> typer.Typer:
             return
         typer.echo(f'Evidence run incomplete: {stopped} stopped, {skipped} skipped')
         raise SystemExit(1)
+
+    return app
+
+
+def lead_audit(app: typer.Typer) -> typer.Typer:
+    """Register the ``lead-audit`` command."""
+    # repository root option
+    path_help = 'Repository root holding the lead pages (default: the cwd).'
+    path = typer.Option(None, '--path', help=path_help)
+
+    @command(app, 'lead-audit')
+    def _lead_audit(
+        path: Optional[str] = path,
+    ) -> None:
+        """Audit the lead pages' metadata keys and vocabulary, gating nothing.
+
+        Finds every lead page -- the `_index.md` of a folder directly
+        under a `leads/` folder of the mathematics root, among the
+        tracked and non-ignored untracked files -- and prints one line
+        per defect: a missing or unknown `research_state` or
+        `review_status`, a closed lead whose `desc` does not begin with
+        `Closed (<outcome>): ` or an unclosed lead whose `desc` does, a
+        `last_reviewed` that is not a calendar date `YYYY-MM-DD`, a target
+        field missing or not a nonempty list of distinct positive
+        integers, a forbidden key, or frontmatter that is missing or
+        invalid. The prose rules are not checked, and nothing is written.
+
+        No gate leg, hook or merge step runs this command. Scripts should
+        branch on the exit code rather than parse the lines (0 no
+        findings, 1 findings, 2 a command or usage error).
+        """
+        # resolve the repository root and audit its lead pages
+        root = resolve_root(path)
+        findings, notes = tools.core.audits.audit_lead_pages(root)
+        # report the findings, then the summary, and gate the exit code
+        for finding in findings:
+            typer.echo(finding)
+        for note in notes:
+            typer.echo(note, err=not findings)
+        if findings:
+            raise SystemExit(1)
+        typer.echo('Lead audit passed.')
 
     return app
 

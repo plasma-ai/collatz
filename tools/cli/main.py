@@ -24,6 +24,7 @@ def cli(**kwargs: Any) -> None:
     cmd.display_gate(app)
     cmd.gate(app)
     cmd.evidence(app)
+    cmd.lead_audit(app)
     cmd.screen(app)
     # repository commands
     cmd.install_hooks(app)

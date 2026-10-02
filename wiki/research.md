@@ -191,6 +191,12 @@ stated in the repository-specific section at the end of this page.
 - `last_reviewed`: optional. A retained date is provenance, not a substitute for
   current review scope. Do not add dated activity entries after each review.
 
+The one-off audit `collatz lead-audit` ([[tools]] "One-off audits") checks these
+keys and their vocabulary, reading `last_reviewed` as a calendar date
+`YYYY-MM-DD`, a target field as a nonempty list of distinct positive integers,
+and a closed lead's `desc` as beginning with `Closed (<outcome>): ` (the outcome
+one of the four named above), a prefix no unclosed lead's `desc` carries.
+
 A strong route that lives on a route or door page gets a lead page in its
 collection's `leads/` folder, linking the route page. A run's ranking of leads
 stays a private file outside the repository.

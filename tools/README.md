@@ -231,6 +231,25 @@ third-party packages the evidence programs import live in the `evidence`
 dependency group, a default group the sync above installs. No gate leg or hook
 runs the command; `wiki/tools.md` "Evidence command contract" states its rules.
 
+Audit the lead pages' metadata and report, gating nothing:
+
+```shell
+uv run --no-sync collatz lead-audit
+```
+
+`collatz lead-audit` finds every lead page -- the `_index.md` of a folder
+directly under a `leads/` folder of `collatz/`, among the tracked and
+non-ignored untracked files -- and prints one line per defect in its
+frontmatter: a missing or unknown `research_state` or `review_status`, a closed
+lead whose `desc` does not begin with `Closed (<outcome>): ` or an unclosed lead
+whose `desc` does, a `last_reviewed` that is not a calendar date `YYYY-MM-DD`, a
+target field (`LEAD_TARGET_FIELDS` in `tools/constants.py`, empty here) missing
+or not a nonempty list of distinct positive integers, a forbidden key
+(`LEAD_FORBIDDEN_KEYS` there), or frontmatter that does not parse. It checks
+keys and vocabulary only, never the prose, and writes nothing. Exit 0 means no
+findings; 1 findings; 2 a command or usage error. No gate leg or hook runs the
+command; `wiki/tools.md` "One-off audits" states its rules.
+
 `collatz screen` rehearses a candidate merge using ordinary Git and the corpus
 checks. It checks the entire contribution by default. An integration that
 separately removes runtime paths may explicitly pass `--exclude-prefix`; the
