@@ -147,8 +147,8 @@ rendering: `sha256` digests the `statement` body as printed, so for a
 named-parts statement it renders only the part names and does not move under an
 edit inside a part; `sha256Unfolded` first delta-unfolds every constant in the
 claim's own `Collatz.L<id>` namespace and so is the one that reflects an edit
-inside a named part. A statement is still identified by commit and path, never
-by either digest (`wiki/anatomy.md`), and neither digest tracks constants in the
+inside a named part. A statement is still identified by path and date, never by
+either digest (`wiki/anatomy.md`), and neither digest tracks constants in the
 shared `Collatz` namespace. Pretty-print churn at toolchain bumps is accepted:
 visible, diffable, reviewable. The top-level `compiler` array lists every
 admitted axiom in the corpus the same way, so a result without a claim row is
@@ -174,13 +174,18 @@ build takes most of a shared host's memory (about 75 GiB at 18 threads on a 128
 GiB host; 15 GiB at 4). `scripts/gate.sh` and `scripts/audit_selftest.sh` export
 the variable with default 4 before any Lake command; a manual build sets it the
 same way. Before any Lean build, read the host and stop if a reading fails: at
-least 40 GiB free (`vm_stat`, the free pages times the page size), no swap in
-use (`sysctl vm.swapusage`), no `lean` or `lake` process (`pgrep -x lean`,
-`pgrep -x lake`; `pgrep -x` matches the executable name, and this `pgrep` has no
-`-c`, so count with `wc -l`), and fewer than 1,000 processes in all
-(`ps -e | wc -l`). Two Lean builds never run at once on the host, and no Lean
-build outside a paid node starts while that node runs, except a merge validation
-under the one-compile rule of `campaign/guides/captain.md` "Lean and memory".
+least 40 GiB of memory available (`hw.memsize` minus the memory programs use, as
+Activity Monitor counts Memory Used: `vm_stat`'s anonymous pages minus the
+purgeable ones, plus the wired pages, plus the pages occupied by the compressor,
+times the page size; the file cache counts as available), no swap-outs during
+the reading's 30-second window and at most 1 GiB of swap in use (`vm_stat`
+Swapouts sampled at both ends of the window, `sysctl vm.swapusage`), no `lean`
+or `lake` process (`pgrep -x lean`, `pgrep -x lake`; `pgrep -x` matches the
+executable name, and this `pgrep` has no `-c`, so count with `wc -l`), and fewer
+than 1,000 processes in all (`ps -e | wc -l`). Two Lean builds never run at once
+on the host, and no Lean build outside a paid node starts while that node runs,
+except a merge validation under the one-compile rule of
+`campaign/guides/captain.md` "Lean and memory".
 
 `scripts/gate.sh` runs the build and audit in place and additionally checks that
 the audit self-test stamp matches the audited surface. The root
@@ -202,7 +207,13 @@ scripts/gate.sh --clean [rev]   # default rev: HEAD
 ```
 
 Unknown flags and extra arguments fail before any build. Uncommitted changes are
-not part of a clean revision check.
+not part of a clean revision check. The validated-tree receipt that the root
+gate's `--lean-if-changed` reads is a gate convenience and never an acceptance
+record; a tier-2 warrant stays bound to the Lean tree that its dated non-author
+clean gate checked, keyed to the Lean build inputs, until a fresh non-author
+clean gate; a change touching only Markdown, license texts or attribution
+records under `lean/` leaves it in force (`wiki/verification.md`). See
+[wiki/tools.md](../wiki/tools.md) for the receipt contract.
 
 Toolchain and mathlib pins (`lean-toolchain`, `lakefile.toml`,
 `lake-manifest.json`) move only by explicit corpus-level decision, never as a
