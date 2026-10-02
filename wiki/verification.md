@@ -104,29 +104,30 @@ For a review seeking tier 1, the assignment contains:
    bytes, including consequence and schedule sentences; an author's summary is
    insufficient. An omitted consumed row is an assignment defect that the
    reviewer must disclose and the grader must resolve.
-3. The exact subject: immutable source revision and repository-relative paths
-   for the claim, proof, code, and required inputs. Read a frozen extraction,
-   not an author's changing working tree. For a claim card the extraction
-   carries the `statement:` field with its Conventions and Scope paragraphs, the
-   proof, the evidence excluding `evidence/verify/` and any evidence-index
-   sentence recounting an earlier review, the premise statement fields and the
-   premises' standing rows, and nothing else beyond the second-cycle material
-   item 7 names; the card's own Standing, Status, History and Roadmap text and
-   its front-matter tier are outside the reviewer's subject. The commissioner,
-   or a preparer distinct from the reviewer, builds the extraction to this cut
-   and names its path in the assignment; the reviewer reads the supplied
-   extraction and does not archive card paths itself, since a card file carries
-   its own standing and tier. The same cut applies when the subject is a problem
-   page or a source card: its statement, formulation and mathematical sections
-   (proof and result pages, evidence excluding `evidence/verify/`) travel; its
-   status field, Current assessment, standing, acceptance and review-report
-   sentences do not. A lead page joins the same cut: its body and its evidence
-   excluding `evidence/verify/` travel; its status field or lead metadata
+3. The exact subject: the repository-relative paths of the claim, proof, code,
+   and required inputs, and the date they were frozen; a private commission also
+   names the pinned revision. Read a frozen extraction, not an author's changing
+   working tree. For a claim card the extraction carries the `statement:` field
+   with its Conventions and Scope paragraphs, the proof, the evidence excluding
+   `evidence/verify/` and any evidence-index sentence recounting an earlier
+   review, the premise statement fields and the premises' standing rows, and
+   nothing else beyond the second-cycle material item 7 names; the card's own
+   Standing, Status, History and Roadmap text and its front-matter tier are
+   outside the reviewer's subject. The commissioner, or a preparer distinct from
+   the reviewer, builds the extraction to this cut and names its path in the
+   assignment; the reviewer reads the supplied extraction and does not archive
+   card paths itself, since a card file carries its own standing and tier. The
+   same cut applies when the subject is a problem page or a source card: its
+   statement, formulation and mathematical sections (proof and result pages,
+   evidence excluding `evidence/verify/`) travel; its status field, Current
+   assessment, standing, acceptance and review-report sentences do not. A lead
+   page joins the same cut: its body and its evidence excluding
+   `evidence/verify/` travel; its status field or lead metadata
    (`research_state`, `review_status`, `last_reviewed`), its Current assessment
    or Current review section, and its standing and review-report sentences do
-   not. A preserved snapshot may replace a historical revision that is no longer
-   available, provided its exact contents and relation to the original reviewed
-   subject remain explicit.
+   not. A preserved snapshot under `evidence/assets/`, named by its path, may
+   stand for frozen text the tree no longer holds, provided its relation to the
+   reviewed subject is explicit.
 4. The complete audit checklist and report contract on this page, without a
    shortened substitute.
 5. The claim's durable verification home, normally `evidence/verify/`, and
@@ -168,30 +169,102 @@ reviewer has ruled.
 ## Exact subjects and durable evidence
 
 The report identifies who reviewed what: the exact statement or section,
-convention, proof and code paths, required inputs, and frozen source revision or
-preserved snapshot. Every reference needed to reconstruct the assessed subject
-must resolve from an ordinary clone. Private branches and temporary files are
-not the evidence citation.
+convention, proof and code paths, required inputs, and the UTC date of the
+examination, or the path of a preserved snapshot. Every path a record names
+resolves in an ordinary clone, unless the owning page records when it was
+removed. Private branches and temporary files are not the evidence citation.
 
-A record lists no per-file hashes. The repository does not byte-hash its own
-files unless they are gold, never to be changed; a record names the commit it
-reviewed and the paths, and a reader checks the present against it with
-`git diff <commit> HEAD -- <paths>`. The exceptions are one provenance line
-(size and SHA-256 as obtained) for bytes the repository does not own,
-fingerprints that tooling regenerates, a digest of a computed mathematical
-object recorded as a result, a program's own record of what it ran with, and the
-gold set the git-identity binding convention names, whose pages say why they are
-gold. For a Lean subject name the commit, its `lean/` subtree object, the
-modules read, the toolchain files at that commit, and the declaration names in
-`lean/Manifest.json`. Filed records may be edited in place, keeping their
-subject revision, paths, scope, dates and verdict, and removing names of people,
-seats, sessions and tool harnesses; the owning page's standing line says whether
-the current text is the reviewed text; when the reviewed bytes were never
-committed, a snapshot under `evidence/assets` is named by path.
+A record names its subject by repository-relative path and the UTC date of the
+examination, with no commit, tree or blob id and no per-file hash, and its files
+and folders are not named after a commit. It covers the named files as they
+stood on that date; when a named file also changed that day, the record adds the
+UTC time. For a Lean subject name the modules read, the toolchain files
+(`lean/lean-toolchain`, `lean/lakefile.toml`, `lean/lake-manifest.json`) and the
+declaration names in `lean/Manifest.json`. A grade names the report it graded by
+path; an acceptance or decision record names the grade, any clean-gate record
+and the subject by path; a clean-gate record names the Lean tree and the
+declarations it checked, with the date and UTC time of its run on the default
+branch after the artifacts landed; each carries its own date. When the reviewed
+text was never on the default branch, a snapshot under `evidence/assets` is
+named by path. Filed records, preserved snapshots included, may be edited in
+place to remove names of people, seats, sessions and tool harnesses and any
+commit id or hash this page does not allow, replacing a removed commit with its
+UTC date where a sentence needs one and keeping their paths, scope, dates and
+verdict; the record's index page lists each such edit with its date.
+
+A later change to examined text in a named file is disclosed in the same change
+on the owning page's standing, with its date and whether it touches the examined
+statement, proof, code or inputs; the standing thus says whether the current
+text is the examined text. Mechanical maintenance (a path move, a separator or
+whitespace change, or an identity edit convention 9 allows) needs no standing
+note and leaves the record in force; it does not stretch a tier-2 warrant over a
+changed Lean tree. A substantive change is read under "Grading and claim
+standing" below, which says when a correction leaves an acceptance in force. A
+tier-2 warrant stays bound to the Lean tree that its dated non-author clean gate
+checked: after a later change under `lean/`, the warrant covers only the earlier
+tree until a fresh non-author clean gate checks the new one. While the history
+exists, the later changes are listed from the default branch's first-parent
+history with an explicit UTC bound, the record's UTC time when it carries one
+and otherwise `<date>T00:00:00Z`:
+`git log --first-parent --since='<bound>' main -- <paths>`, or
+`git diff "$(git rev-list -1 --first-parent --before='<bound>' main)" main -- <paths>`.
+Never use a bare date or omit `--first-parent`: without it, `git log` misses
+merges whose branch commits are older than the date. The standing is checked
+against that list. Before any history reset, a binding audit covers every filed
+record, by date, and discloses on the owning page any change the standing does
+not yet carry; after the reset the dates and the standing are the record, and
+the reset commit counts as no change only when the squashed tree equals the
+default branch's tree before it.
+
+Records filed before the identity rule of 2026-10-02 named commit, tree and blob
+identities; the identity sweep restates each as its UTC date, removes own-file
+digests and renames commit-named files and folders, with verdicts, scope and
+line ranges unchanged and paths unchanged apart from those renames, and adds no
+per-record note except where a record's own text would otherwise become false.
+Later in-place edits are listed on the record's index page.
+
+A checksum or a commit id appears in tracked content only where it is absolutely
+necessary, in these four cases:
+
+- Tool data: hashes and revisions in files that a tool reads to fetch or verify
+  exact bytes. These are the Git LFS pointers; `uv.lock`,
+  `lean/lake-manifest.json`, `lean/lakefile.toml`, `lean/lean-toolchain` and
+  `.pre-commit-config.yaml`; the regenerated fingerprints in
+  `lean/Manifest.json`, `lean/scripts/selftest.stamp` and generated Lean module
+  headers; the converter's records under `.convert/`, including its digest-named
+  repair pages; and the arXiv records under `.arxiv/`. A record cites these by
+  name and never copies a value, apart from the Lean and Mathlib versions under
+  the external-version case.
+- Gold data: files whose exact bytes are the object a result is about, because a
+  crucial result is generated from them or a certificate certifies exactly them,
+  so that a changed byte changes the result. Each is named under "Gold pins" in
+  the repository-specific section at the end of this page, with its reason on
+  the page that holds it; a new entry joins that list in the change that lands
+  it, and the campaign's closeout report names it for the owner. Only a program
+  that checks gold data refuses to run because a hash changed.
+- A computed result: the expected digest of an object that a program recomputes
+  and the repository does not hold, kept with the program and its page, which
+  say what it digests. Every kept digest is listed under "Computed-result
+  digests" beside "Gold pins", with the program path and what it digests; an
+  unlisted digest is removed.
+- An external version: an external repository's commit, cited only where a
+  record relies on that exact external content, such as a formal proof it
+  reviewed, code or data it reuses, or the Lean and Mathlib versions a review
+  checked with. A release, DOI or arXiv version is preferred where one exists; a
+  page that only points at a project uses the project URL; a pin that duplicates
+  a retained lock-file copy names that copy by path.
+
+No other checksum or commit id is kept. A held source file carries no SHA-256
+line on its source card: Git LFS records the size and SHA-256 of every held PDF
+and every file over 1 MB in its pointer, and a smaller held file is identified
+by its path. An edition the repository does not hold is named by its
+bibliographic identifier, version, URL and retrieval date. Private run state
+that never reaches the default branch (node memory and notes, receipts, and the
+campaign folder outside the clone) may name commits.
 
 A record cites the root `AGENTS.md` by a section heading in quotes or by a
 binding convention's number with its short name (`AGENTS.md` section "Checks";
-convention 9 (Git identity, not byte hashes)), never by line. Convention numbers
+convention 9 (Paths and dates, not hashes)), never by line. Convention numbers
 are immutable and never reused: a new convention appends, and a retired one
 keeps its number as a pointer to the page that carries its rule.
 
@@ -199,9 +272,10 @@ A report remains about the subject it actually assessed. A later correction can
 be supported by a new assessment; editing an old report to imply that it
 reviewed the correction is not allowed. Mechanical path maintenance may make a
 retained report or leg runnable after reorganization, provided the mathematical
-checks and subject remain unchanged and the transformation is visible in version
-control. Preserve exact historical inputs before a history reset removes their
-source revisions. A commit hash whose object is unavailable is insufficient.
+checks and subject remain unchanged and the record's index page lists the
+transformation with its date. Every input a retained check needs to rerun stays
+in the tree, or the check is marked historical, naming the date of the text it
+read.
 
 The durable record contains the mathematical reasoning, verdict, dependency
 check and explicit assumptions, the reviewer's and any grader's role
@@ -223,16 +297,15 @@ fidelity audit; a compiler-assumed proof records `assumes: compiler` under
 [[compiler_trust]].
 
 A report opens with a **subject** block containing the reviewer's role and
-independence facts, the frozen subject as the commit reviewed and its
-repository-relative paths, the exact claim scope and convention, and the
-independent reasoning and, when computational, code location and rerun
-instructions. Its **independence** section records how the reviewer was
-separated from authorship, which material was allowed and actually read, whether
-the frozen subject stayed unchanged (the commit still resolves and its paths are
-what was read), and whether any excluded communication or search exposure
-occurred. It records relevant facts and their basis, not a runtime transcript. A
-reader must be able to resolve what was assessed and why the review qualifies as
-independent.
+independence facts, the frozen subject as its repository-relative paths and the
+date it was frozen, the exact claim scope and convention, and the independent
+reasoning and, when computational, code location and rerun instructions. Its
+**independence** section records how the reviewer was separated from authorship,
+which material was allowed and actually read, whether the frozen subject stayed
+unchanged (what was read is the frozen text of those paths), and whether any
+excluded communication or search exposure occurred. It records relevant facts
+and their basis, not a runtime transcript. A reader must be able to resolve what
+was assessed and why the review qualifies as independent.
 
 Use identifiable sections for every contract part below; in a batch, file
 (a)–(e) for each claim. Equivalent descriptive headings are acceptable when the
@@ -436,11 +509,11 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   line verbatim from committed bytes and refute mismatches exactly like
   mathematical statements.
 - **Verifier quotations are claims**: a card sentence characterizing a
-  verifier's ruling is checked against the frozen report and independent legs at
-  the pinned commit; an absent or reversed ruling is refuted exactly like a
-  mathematical statement; see [[approach_vetting]] for source fidelity. The
-  grader or integrator, who are not blind, make this check; the reviewer's
-  subject excludes the card's standing text.
+  verifier's ruling is checked against the filed report and independent legs; an
+  absent or reversed ruling is refuted exactly like a mathematical statement;
+  see [[approach_vetting]] for source fidelity. The grader or integrator, who
+  are not blind, make this check; the reviewer's subject excludes the card's
+  standing text.
 - **Verdict words spelled in full**: refutation-failed (the claim survived
   attack) and refuted-as-stated (the pinned statement fell) compress to the same
   abbreviation and are opposites — write the verdict words in full, every time,

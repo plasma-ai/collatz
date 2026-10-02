@@ -76,8 +76,9 @@ disjoint from the first. A purely mathematical examination need not manufacture
 code.
 
 Read dependency standing only through the narrow channel the commission names,
-at verdict filing, and record the resolved revision. When a dependency's grade
-is pending, hold the verdict or report both readings for the grader.
+at verdict filing, and record the date of that reading in the report. When a
+dependency's grade is pending, hold the verdict or report both readings for the
+grader.
 
 ## Rules
 

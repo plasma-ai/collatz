@@ -76,8 +76,9 @@ computational claims; no fixed decomposition is an entrance requirement.
 A bounded commission identifies the target or exact variant, reachable inputs,
 allowed reading and authored surfaces, expected consumer, resources, and useful
 completion condition. Keep those operational terms outside the mathematical
-page. For independent review, identify the mathematical subject by its commit
-and paths and separately name the permitted operating instructions and narrow
+page. For independent review, identify the mathematical subject by its frozen
+paths and the date they were frozen (a private commission also names the pinned
+revision), and separately name the permitted operating instructions and narrow
 dependency-standing reads under [[verification]]. General reading links do not
 enlarge a frozen review set.
 
@@ -180,11 +181,13 @@ stated in the repository-specific section at the end of this page.
   obstruction record and a reopening condition counts as refuted. Current
   activity on a lead is operational state and belongs in local working storage.
 - `review_status`: `unreviewed`, `reviewed`, or `needs_update`. It describes the
-  route the folder records. Reviewed means a retained independent review covered
-  that route as the page states it; a review of a component result only leaves
-  the page unreviewed, and the body names those reviews. `needs_update` means a
-  record or grade asks for a change, or the reviewed text or a premise it relied
-  on has changed since.
+  route the folder records. Reviewed means a retained independent review, named
+  in the body by path, covered that route as the page stated it on the review's
+  date; a review of a component result only leaves the page unreviewed, and the
+  body names those reviews. `needs_update` means a record or grade asks for a
+  change, or the reviewed text or a premise it relied on has changed since; a
+  mechanical edit that convention 9 or [[evidence]] allows (a path move, or
+  removing a commit id, hash or name) does not change the reviewed text.
 - `last_reviewed`: optional. A retained date is provenance, not a substitute for
   current review scope. Do not add dated activity entries after each review.
 

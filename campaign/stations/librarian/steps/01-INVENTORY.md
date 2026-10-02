@@ -25,14 +25,14 @@ After authorized acquisition, verify the object identity and inspect the actual
 source bytes before relying on them.
 
 Within the commissioned acquisition authority, inspect the held primary text
-first and obtain missing text through permitted publisher, repository, or
-author sources. Confirm the downloaded object is the intended complete source,
-not a landing page, abstract, broken file, or unannounced different version.
-Record citation, stable public reference, edition/version, source identity or
-digest, local holding if allowed, and usable page numbering. Reconcile errata,
-addenda, and alternate versions explicitly rather than combining their claims.
-For a new tracked full text, preserve the source bytes and record attribution
-and edition or version under the library holding policy.
+first and obtain missing text through permitted publisher, repository, or author
+sources. Confirm the downloaded object is the intended complete source, not a
+landing page, abstract, broken file, or unannounced different version. Record
+citation, stable public reference, edition/version, the URL and retrieval date
+of the file obtained, local holding if allowed, and usable page numbering.
+Reconcile errata, addenda, and alternate versions explicitly rather than
+combining their claims. For a new tracked full text, preserve the source bytes
+and record attribution and edition or version under the library holding policy.
 
 When access is unavailable, record the reachable bibliographic reference, what
 was actually inspected, the access limitation, and the affected extraction or

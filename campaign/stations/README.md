@@ -222,11 +222,12 @@ runs `uv run --no-sync collatz gate --path . --lean --strict`, the full battery,
 for the parent's `merge --validate` and manual upstream intake; the seven copies
 are identical. These gates never synchronize the Python environment or fetch a
 missing cache in place. Their Lean leg checks the full build, axiom audit, and
-self-test stamp freshness. The validated-tree receipt is a gate
-convenience and never an acceptance record; a tier-2 warrant stays bound to its
-checked commit until a fresh non-author clean gate. Regenerate affected views
-with the target's `uv run --no-sync wiki` and run relevant claim evidence
-before an authorized commit; the hook does not run claim evidence.
+self-test stamp freshness. The validated-tree receipt is a gate convenience and
+never an acceptance record; a tier-2 warrant stays bound to the Lean tree that
+its dated non-author clean gate checked, until a fresh non-author clean gate.
+Regenerate affected views with the target's `uv run --no-sync wiki` and run
+relevant claim evidence before an authorized commit; the hook does not run claim
+evidence.
 
 The pre-commit formatter excludes this template tree to preserve deployed
 prompt formatting, and it excludes a node's deployed seed surfaces under

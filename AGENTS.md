@@ -164,7 +164,7 @@ evidence" states the numbering and citation guarantee.
 4. **Re-runnable evidence.** Verify a claim by running its `evidence/main.py`.
    Cached success output warrants nothing. Preserve necessary witnesses, exact
    inputs, and independent verification records with the mathematical claim. A
-   verification record identifies its subject by git identity (see convention
+   verification record identifies its subject by path and date (see convention
    9). A path change must not change a check or the statement it audited. See
    `wiki/evidence.md` "Local executable evidence".
 5. **Generated views.** Never hand-edit `collatz/lemmas.md`,
@@ -183,26 +183,28 @@ evidence" states the numbering and citation guarantee.
 8. **Self-contained corpus.** Committed content must not depend on machine-local
    paths, private session artifacts, or prior campaign archives. Mathematical
    references and their required evidence must remain accessible to a reader of
-   the repository. Committed files are identified by commit and path, not by
-   byte hash (see convention 9). `wiki/anatomy.md` "Naming" and
+   the repository. Committed files are identified by path and date, not by
+   commit or byte hash (see convention 9). `wiki/anatomy.md` "Naming" and
    `wiki/evidence.md` state the rule.
-9. **Git identity, not byte hashes.** A verification, review or acceptance
-   record identifies what it examined by git identity: the commit and the
-   repository-relative paths (line ranges and reading depth where it has them),
-   and nothing else. The owner ruled that a live open-source repository does not
-   byte-hash its own files unless they are gold, never to be changed; here the
-   gold set is the short list under 'Gold pins' in `wiki/verification.md`, each
-   with its reason on its own page. A SHA-256 otherwise appears only as a
-   provenance line for bytes the repository does not own (downloaded source
-   PDFs, upstream archives, web captures), in fingerprints that tooling
-   regenerates (`lean/Manifest.json` declaration hashes,
-   `lean/scripts/selftest.stamp`, generated Lean module headers and other
-   generated views), in a digest of a computed mathematical object recorded as a
-   result, and in a program's own record of what it ran with. No program refuses
-   to run because another program's or page's hash changed; the gate and the
-   tests exercise the programs. Filed records may be edited in place, keeping
-   their subject revision, paths, scope, dates and verdict and removing names of
-   people, seats, sessions and tool harnesses; see `wiki/verification.md`.
+9. **Paths and dates, not hashes.** A verification, review, grading or
+   acceptance record names what it examined by its repository-relative paths
+   (with line ranges, sections and reading depth where it has them) and the UTC
+   date of the examination. Tracked content carries no commit, tree or blob id,
+   no file or folder named after a commit, and no per-file hash: the history may
+   be squashed, and a record must stand without it, even though the exact text
+   it examined may then be lost. A later substantive change to examined text is
+   disclosed on the owning page. A retained check reads its inputs from the tree
+   by path, never from a commit. A checksum or commit id appears only where it
+   is absolutely necessary, on the closed lists in `wiki/verification.md` "Exact
+   subjects and durable evidence": tool data, the gold data under "Gold pins",
+   the listed computed-result digests, and an external source's commit where a
+   record relies on that exact content. No program refuses to run because a
+   file's hash changed, unless the file is gold data. Filed records may be
+   edited in place to remove any other commit id or hash, replacing a removed
+   commit with its UTC date where a sentence needs one, and to remove the names
+   of people, seats, sessions and tool harnesses, keeping their paths, scope,
+   dates and verdict. Private run state that never reaches the default branch
+   may name commits.
 
 ## Collatz-specific
 

@@ -128,7 +128,9 @@ second cycle add the prior cycle's attack routes, which assignment item 7 names,
 and nothing else from the prior report. Mark every omission with one uniform
 marker (for example `[cut]`) that names neither the removed words nor their
 subject; a marker that names what it removed is a leak. Record the pin, the
-paths and the marker in a manifest beside the extraction. The reviewer's prompt
+paths and the marker in a manifest beside the extraction. The pin is private run
+state: an extraction filed with the record keeps a manifest naming only the
+paths, the date the subject was frozen and the marker. The reviewer's prompt
 names only the extraction and the allowed sources; it never names a rulings
 file, the card or the page. Have a second context check the extraction against
 the cut before launch; the checker reads the manifest, not the card.
@@ -397,8 +399,8 @@ source-only dependency checkout. The Lean leg runs the full build, axiom audit,
 and self-test stamp check. A matching validated-tree receipt permits the node's
 conditional Lean skip; parent validation always runs the full leg. The
 validated-tree receipt is a gate convenience and never an acceptance record; a
-tier-2 warrant stays bound to its checked commit until a fresh non-author clean
-gate.
+tier-2 warrant stays bound to the Lean tree that its dated non-author clean gate
+checked, until a fresh non-author clean gate.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns WORK, MANAGE, INTEGRATE, and

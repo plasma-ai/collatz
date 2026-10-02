@@ -71,11 +71,12 @@ disproof as a solution of the target problem. These rules do not strengthen
 existing verdicts or erase literature review obligations. [[verification]]
 defines review scope, independence, exact subjects, and claim tiers.
 
-Record the commit and paths of the reviewed artifacts so later edits can be
-distinguished from the checked text. A revision identifies the artifact; it does
-not establish mathematical truth. Formatting, link validation, and executable
-checks serve different purposes from proof review. A finite experiment also
-needs a stated logical connection to any claimed infinite or asymptotic theorem.
+Record the paths of the reviewed artifacts and the review date, and disclose
+later substantive edits on the owning page, so they can be distinguished from
+the checked text. A path and a date identify the artifact; they do not establish
+mathematical truth. Formatting, link validation, and executable checks serve
+different purposes from proof review. A finite experiment also needs a stated
+logical connection to any claimed infinite or asymptotic theorem.
 
 Keep operational review records in the working storage used by the repository.
 Put mathematical corrections, source qualifications, and limitations needed to
@@ -95,11 +96,11 @@ Do not append dated agent activity logs to the corpus. The current account is
 distinct from an assessment of an exact historical subject. Keep independent
 mathematical reports, their exact subjects, reasoning, witnesses, and necessary
 code with the result so their warrant is accessible from an ordinary clone. The
-recorded revision and paths, or a retained snapshot, identify the version
-actually reviewed; they do not extend that review to revised mathematics. Keep
-operational history in private receipts and Git. Factual source versions,
-publication dates and actual literature-search dates remain necessary
-provenance. [[verification]] governs report maintenance.
+recorded paths and date, or a retained snapshot named by path, identify the
+version actually reviewed; they do not extend that review to revised
+mathematics. Keep operational history in private receipts and Git. Factual
+source versions, publication dates and actual literature-search dates remain
+necessary provenance. [[verification]] governs report maintenance.
 
 A substantive change to a statement, argument or relied-on dependency
 invalidates the affected review until rechecked. Explain its current state
@@ -180,11 +181,12 @@ for noncomputational reasoning or short exposed exact arithmetic.
 Retain required witnesses and their provenance even when an earlier search
 generated them. A checked witness can replace replaying its discovery search; a
 manifest or success summary cannot replace the witness. Validate the required
-input by path, domain and coverage; record the digest of the input actually read
-in the result. Only a declared gold input, or bytes the repository does not own
-that the program itself certifies (a source PDF), is refused by identity. If
-several probes are necessary, give each its own evidence subdirectory and make
-the owning `main.py` run every required probe and propagate failure.
+input by path, domain and coverage. Only a declared gold input is refused by
+identity; a program that recomputes a large object it does not keep may compare
+the object's digest with an expected value kept beside it and listed under
+"Computed-result digests" in [[verification]]. If several probes are necessary,
+give each its own evidence subdirectory and make the owning `main.py` run every
+required probe and propagate failure.
 
 Write disposable products only to ignored `output/` or explicit working storage.
 Retain useful observations in the mathematical account, but never use cached

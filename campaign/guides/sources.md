@@ -104,14 +104,12 @@ evidence, the PDF is the arbiter. No paraphrase, no summary, no invented text; a
 passage that cannot be read is left as it stands and noted. Then append an entry
 to `.convert/<stem>/_notes.md`, creating the file when it is absent and never
 editing an earlier entry: one `##` heading with the UTC time, the role and the
-scope; a `canonical after: sha256 <hex>` line, from `shasum -a 256` of the
-canonical as left; bullets of what changed and why, each with its page number;
-and an `Open:` bullet for what was not reviewed.
+scope; bullets of what changed and why, each with its page number; and an
+`Open:` bullet for what was not reviewed. The one exception is the one-time
+removal of the `canonical after` digest lines that earlier entries carried.
 
 ```markdown
 ## <UTC time> <role>: <scope>
-
-canonical after: sha256 <hex>
 
 - Page <n>, <label>: <what changed and why, naming the rendering or the PDF>.
 - Open: <what was not reviewed>.

@@ -68,8 +68,8 @@ grading an independent audit.
    commit hooks skip the Lean legs only when a valid receipt covers the
    prospective `lean/` tree), and observe actual completion. The validated-tree
    receipt is a gate convenience and never an acceptance record; a tier-2
-   warrant stays bound to its checked commit until a fresh non-author clean
-   gate. The parent/operator checks late returns and remaining obligations after
-   the loop exits; a runtime status or force-save does not prove checked
-   delivery. Preserve useful partial work at its honest standing; a fresh
-   contributor must not inherit run cleanup.
+   warrant stays bound to the Lean tree that its dated non-author clean gate
+   checked, until a fresh non-author clean gate. The parent/operator checks late
+   returns and remaining obligations after the loop exits; a runtime status or
+   force-save does not prove checked delivery. Preserve useful partial work at
+   its honest standing; a fresh contributor must not inherit run cleanup.

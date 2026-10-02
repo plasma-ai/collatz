@@ -40,8 +40,9 @@ the prepared extraction and its path, allowed supporting reads, and commissioned
 delivery surface. For a tier audit, also name the eventual durable verification
 home. Derive dependencies from the frozen bytes, including consequence
 sentences. If a statement is a section of a shared page, freeze the entire page
-and identify that section. The frozen revision is the subject's identity: list
-paths at that revision and no per-file hashes.
+and identify that section. Within the run the frozen revision fixes the subject;
+the filed record names its paths and the date it was frozen, with no revision
+and no per-file hashes.
 
 Charge the reviewer to find a real defect, counterexample, unproved step, or
 canonical failure mode. For a tier audit, link the complete neutral checklist
@@ -165,10 +166,11 @@ verdict is accepted. Explicitly allow that narrow read in the commission:
 identify the commissioning branch, resolve its current revision, and read the
 relevant claim metadata, statements, proof interfaces, and generated ledger at
 that revision, for example `git show LEDGER_REV:collatz/lemmas.md`. Record the
-resolved revision and dependency finding in the mathematical report. The ledger
-is a view, not the complete premise interface; name the exact supporting paths
-in the commission. Do not use the old fork's ledger as though it were current or
-merge the whole parent to obtain a few tiers.
+date of that reading and the dependency finding in the mathematical report; the
+revision read stays in the private continuation. The ledger is a view, not the
+complete premise interface; name the exact supporting paths in the commission.
+Do not use the old fork's ledger as though it were current or merge the whole
+parent to obtain a few tiers.
 
 If a necessary dependency's grade is pending, hold the verdict or record the
 current and prospective readings for the grader to resolve under the neutral
@@ -181,11 +183,11 @@ audit can continue with its qualifications.
 ## Deliver, grade, and reconcile
 
 Deliver the completed report and any independent keeper code at the commissioned
-delivery surface, naming the subject revision and paths. Retain exact inputs and
-rerun instructions for computational checks; a purely mathematical examination
-retains its derivation and attacks. The default is a private handoff that the
-parent files in the claim's durable verification home, normally
-`evidence/verify/`; once filed, the record is maintained under
+delivery surface, naming the subject paths and the examination date. Retain
+exact inputs and rerun instructions for computational checks; a purely
+mathematical examination retains its derivation and attacks. The default is a
+private handoff that the parent files in the claim's durable verification home,
+normally `evidence/verify/`; once filed, the record is maintained under
 [verification](../../wiki/verification.md) (assessment kept, names removed). The
 reviewer need not expand its read set to run repository-wide gates or perform
 public filing. The report records the subject, independent reasoning, actual
@@ -267,36 +269,35 @@ Cached output alone is never a check.
 reviewer report and the graded account as pages under `evidence/verify/`, edited
 for publication as the standard allows: mathematical findings and necessary
 independence facts preserved, editorial changes enumerated in the page, the
-exact submitted bytes preserved under `evidence/assets/` and cited by their path
-at the filing commit, and the graded account controlling the accepted weight of
-the report's historical claims. Preserve under `evidence/assets/` the assessed
-subject and inputs needed to rerun checks supporting the accepted warrant. The
-filing commit is the identity check for the assessed subject; a per-file hash
-inventory is not preserved. The gold set named in the binding conventions is the
-only exception. Retain useful failed probes with their limits explicit; runtime
-inventories stay private.
+submitted bytes preserved under `evidence/assets/` with only the edits
+convention 9 allows and cited by their path, and the graded account controlling
+the accepted weight of the report's historical claims. Preserve under
+`evidence/assets/` the assessed subject and inputs needed to rerun checks
+supporting the accepted warrant. The record names the assessed subject by its
+paths and the examination date; it keeps no commit and no per-file hash
+inventory, and only the digests convention 9 allows (gold pins and listed
+computed results) stay. Retain useful failed probes with their limits explicit;
+runtime inventories stay private.
 
 **Native keepers.** Successful fidelity keepers land in the claim's
 `Fidelity.lean` and supporting modules. Keep the exact submitted bytes under
-assets, disclose every mechanical change to the landed copy, and cite the filing
-commit that holds both copies; a comment-only correction is one instance,
-permitted path or import maintenance another. Failed source never enters the
-accepted module closure. A kernel-checked lemma that began as a grader
-diagnostic may be retained on its merits. Conditional theorems keep their
-hypotheses explicit, and the record states the evidence for any correspondence
-they assume.
+assets, disclose every mechanical change to the landed copy, and name both
+copies by path; a comment-only correction is one instance, permitted path or
+import maintenance another. Failed source never enters the accepted module
+closure. A kernel-checked lemma that began as a grader diagnostic may be
+retained on its merits. Conditional theorems keep their hypotheses explicit, and
+the record states the evidence for any correspondence they assume.
 
-**Clone-relative reruns.** External validation revisions are provenance, not
-prerequisites. Instructions diff the checkout's native sources against the
-submitted copies under assets at the filing commit, then run the clean gate at
-the checked-out revision.
+**Clone-relative reruns.** Instructions diff the checkout's native sources
+against the submitted copies under assets, then run the clean gate on the
+checkout.
 
 **Gate and adoption.** Cite a clean-checkout gate covering the exact adopted
 Lean tree, run by someone who neither authored nor substantively collaborated on
 the audited statement or proof; authoring independent keeper checks does not
 disqualify the executor, and running the gate confers no grading eligibility.
-When new Lean artifacts land, a filing commit followed by a separate reviewed
-adoption commit keeps the gate's revision citable; when the gate already covers
-the retained artifacts, no duplicate build or intermediate commit is needed.
-Record the revision and result in the verification record and fold the fact into
-standing prose rather than a roadmap item.
+When new Lean artifacts land, run the gate after they land on the default
+branch, so that it checks the adopted tree; when the gate already covers the
+retained artifacts, no duplicate build is needed. Record the gate's date and UTC
+time, the declarations it covered and its result in the verification record, and
+fold the fact into standing prose rather than a roadmap item.

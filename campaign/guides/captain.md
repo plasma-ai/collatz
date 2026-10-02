@@ -594,11 +594,11 @@ kept: the clone path becomes `<clone>`, the campaign folder `<campaign folder>`,
 any other checkout beside the clone `<other worktree>`, the home directory `~`,
 and the committer address and the login account name their placeholders, every
 pattern derived from the arguments and the environment; tool-written JSON is
-kept as written. People appear by role and model only. Subjects are identified
-by commit and path, never by byte hash, as the root `AGENTS.md` binding
-conventions require. A recursive search for the account name, the home path and
-the committer address over the campaign folder is the closing check of every
-receipt.
+kept as written. People appear by role and model only. A receipt is private run
+state, so it may name a subject by its commit; anything that enters the tracked
+tree names it by path and date under the root `AGENTS.md` binding conventions. A
+recursive search for the account name, the home path and the committer address
+over the campaign folder is the closing check of every receipt.
 
 **Closeout and post-run intake.** The captain is the closeout and post-run
 intake owner for the root node and for returns that arrive after a parent's last
