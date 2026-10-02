@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-10-02T23:05:31Z
+updated: 2026-10-02T23:11:24Z
 ---
 
 # theory/wall/wallb/d2_d3
@@ -51,8 +51,7 @@ response = C1 base + LTE reads — survival satisfiable inside the
 forced alpha = 0 cone. c = 2: overshoot, no coupled instantiation
 exists. Proved; map: T, q = 3.
 
-[[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: TIER 0 — author-recorded: statement field reworded on 2026-09-17,
-after the acceptance of 2026-07-27. L199 (depth-budget law):
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199_depth_budget_law/]]: L199 (depth-budget law):
 for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
 T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
 word plus endpoint congruence mod 2^d meets every block iff

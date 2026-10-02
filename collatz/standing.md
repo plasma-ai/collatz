@@ -202,7 +202,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L196 | [four family farkas](theory/wall/wallb/d2_d3/L196_four_family_farkas/_index.md) | wall | proved | 0 |  |
 | L197 | [entry blindness](theory/wall/wallb/d2_d3/L197_entry_blindness/_index.md) | wall | proved | 0 |  |
 | L198 | [coupled perk sweep](theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index.md) | wall | proved | 0 |  |
-| L199 | [depth budget law](theory/wall/wallb/d2_d3/L199_depth_budget_law/_index.md) | wall | proved | 0 |  |
+| L199 | [depth budget law](theory/wall/wallb/d2_d3/L199_depth_budget_law/_index.md) | wall | proved | 1 |  |
 | L200 | [beyond horizon](theory/wall/wallb/d2_d3/L200_beyond_horizon/_index.md) | wall | proved | 0 |  |
 | L201 | [threshold table](theory/wall/wallb/d2_d3/L201_threshold_table/_index.md) | wall | proved | 0 |  |
 | L202 | [schedule uniform kill](theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index.md) | wall | proved | 0 |  |

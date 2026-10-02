@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T23:11:24Z
 ---
 
 # theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify
@@ -37,6 +37,11 @@ updated: 2026-09-05T00:54:50Z
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/report.txt|report.txt]]: ...
 
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/run_all.sh|run_all.sh]]: ...
+
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/statement_comparison/_index|statement_comparison/]]: The narrow blind review that restores L199's tier after the statement
+field's rewording of 2026-09-17: a fresh-context comparer's report
+(verdict identical in meaning) and a distinct grader's grade (PASS), both
+of 2026-10-02, filed by path and date.
 
 ***
 
@@ -92,15 +97,16 @@ its proof)", the repointing that finding asked for. The audited text is
 the statement at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
 (preserved as `../assets/frozen_subject/_index.md.txt`, identical to the
 statement at revision `e5da114b8a51fbf58695844b79608aa523b9191e`, the
-last before the rewording). The rewording landed on 2026-09-17. Under
-the frozen-statement rule (`wiki/verification.md`, Grading and claim
-standing) the reworded field is a new frozen subject that this record
-does not warrant at any tier: the card is author-recorded at tier 0 from
-that date, and the tier returns on a blind fresh-context comparison of
-the preserved statement with the current one, graded by a grader
-distinct from the comparer. That no hypothesis, conclusion, quantifier,
-convention or constant changed is the author's reading, for that
-comparison to check, not a finding of this record.
+last before the rewording). The rewording landed on 2026-09-17. Under the frozen-statement rule (`wiki/verification.md`, Grading and
+claim standing) the reworded field was a new frozen subject that this
+record alone did not warrant, and the card was author-recorded at tier 0
+from that date until 2026-10-02, when a blind fresh-context comparison
+of the preserved statement with the current one, graded PASS by a grader
+distinct from the comparer, found the two identical in meaning; that
+comparison and its grade are filed under `statement_comparison/`, and
+together with this record they warrant the current field at tier 1. That
+no hypothesis, conclusion, quantifier, convention or constant changed is
+the comparison's finding, not this record's.
 
 **Running it.** `bash run_all.sh` (exit 0 = all legs pass; exact integer
 arithmetic in every leg; per-leg rerun instructions in each header).

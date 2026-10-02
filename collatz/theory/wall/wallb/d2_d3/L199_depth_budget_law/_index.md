@@ -1,8 +1,7 @@
 ---
 name: theory/wall/wallb/d2_d3/L199_depth_budget_law
 desc: |
-  TIER 0 — author-recorded: statement field reworded on 2026-09-17,
-  after the acceptance of 2026-07-27. L199 (depth-budget law):
+  L199 (depth-budget law):
   for every k, d >= 0, x mod 2^(k+d) |-> (k-window parity word,
   T^k(x) mod 2^d) is a bijection, so a class guaranteeing a length-k
   word plus endpoint congruence mod 2^d meets every block iff
@@ -58,7 +57,7 @@ statement: |
   at c > 1 (L200's vacuity), and the census is exhaustive at three
   scales only [map: T, q = 3]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L195]
 created: 2026-07-24T03:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -167,14 +166,18 @@ field was reworded on 2026-09-17: the realization hypothesis that the
 horizon corollary says fails is named by its source, L167's recession
 reduction (P7 of its proof), in place of the bare identifier that the
 graded report's finding F2 found undefined; the rest of the field is
-unchanged in words. Under the frozen-statement rule
-(`wiki/verification.md`, Grading and claim standing) the reworded
-statement is a new frozen subject, so the acceptance of 2026-07-27
-warrants no tier for it: the card is author-recorded at tier 0, the
-reviewed statement is preserved under `evidence/assets/frozen_subject/`,
-and a blind fresh-context comparison of the reviewed statement with
-the current one, graded by a grader distinct from the comparer,
-restores the tier.
+unchanged in words. Under the frozen-statement rule (`wiki/verification.md`, Grading and
+claim standing) the reworded statement was a new frozen subject,
+author-recorded at tier 0, until a blind fresh-context comparison of the
+reviewed statement (preserved under `evidence/assets/frozen_subject/`)
+with the current one, made on 2026-10-02 and charged to find any
+difference in meaning, found the two identical in meaning (the bare
+label and the named hypothesis denote the same lemma, L167's P7, whose
+text is unchanged) and a grader distinct from the comparer graded the
+comparison PASS the same day; the record is filed at
+[[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/statement_comparison/_index|evidence/verify/statement_comparison]],
+the acceptance of 2026-07-27 warrants the current statement, and the
+card is at tier 1.
 
 **The acceptance of 2026-07-27.** The commissioning grader graded the
 contract-complete report of an isolated fresh-context reviewer
@@ -193,9 +196,9 @@ import is definitional with the definition displayed inline. The
 commissioner's verdict is refutation-failed / contract met. The
 adopted keeper legs and the graded report live at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|evidence/verify]].
-The acceptance is read at its filing and covers the statement as
-frozen there; it does not reach the field as reworded on 2026-09-17
-(see Standing).
+The acceptance is read at its filing and covers the statement as frozen
+there; the graded statement comparison of 2026-10-02 (see Standing)
+carries it to the field as reworded on 2026-09-17.
 
 ## Roadmap
 
@@ -214,17 +217,18 @@ frozen there; it does not reach the field as reworded on 2026-09-17
   sporadic census at n in {16, 18, 20}; full 0.8 s.
 - [x] Survived the batch independent fresh-context adversarial
   verification (the boundary restatement is a recorded correction it
-  confirmed) — the warrant for the tier 1 the card carried until the
-  statement field was reworded on 2026-09-17.
+  confirmed) — the warrant for the card's tier 1, carried over the rewording of the
+  statement field on 2026-09-17 by the graded statement comparison of
+  2026-10-02.
 - [ ]
   [[research/wall/wallb/d2_d3/depth_budget_law_l199/doors/sporadic_deep_enders/_index|sporadic_deep_enders]]
   — existence of deep-ending horizon windows at unbounded scale, open in both
   directions; a proof would re-arm the jump directions sporadically against
   c = 1.
-- [ ] A blind fresh-context comparison of the reviewed statement
+- [x] A blind fresh-context comparison of the reviewed statement
   (`evidence/assets/frozen_subject/_index.md.txt`) with the current
-  statement field, graded by a grader distinct from the comparer,
-  restores tier 1; the card stands at tier 0 until then.
+  statement field, graded PASS by a grader distinct from the comparer on
+  2026-10-02, restored tier 1.
 - [ ] Whole-statement fidelity audit toward tier 2, after the tier is
   restored.
 
