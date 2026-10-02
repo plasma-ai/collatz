@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "timestamp": "2026-09-28T15:18:32.742766Z",
-  "run": "2026-09-28T11:29:26.109449Z",
+  "timestamp": "2026-10-02T15:48:46.274566Z",
+  "run": "2026-10-02T15:48:38.443616Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
   "seed_sha256": "b767415136e2a0b5abd8fb726989b1bbdb7d0671f6f50561b719bd3797c8742f",
@@ -118,8 +118,8 @@
       "tokens": 7099
     },
     "repair": {
-      "timestamp": "2026-09-28T15:18:32.711574Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d",
+      "timestamp": "2026-10-02T15:48:46.274566Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d join=1",
       "status": "ok",
       "seconds": 3338.372,
       "pages": 11,

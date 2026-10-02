@@ -587,13 +587,11 @@ The rule is not the whole story. The subshift of finite type it defines has 75 w
 
 Agreement is exact for $1\leq k\leq 6$. At $k=7$ and $k=8$ the prefix falls short by 1 and by 33, which is the expected effect of rarity rather than evidence against the formula: the letter frequencies are far from uniform, so a factor built from extreme letters has probability about $12^{-k}$ per position — at $k=7$, some three hundredths of an occurrence in $10^6$ positions. Figure 2 exhibits the effect: for each $N$ the ratio $p_T^{(N)}(k)/(3^{k+1}-2^{k+1})$ sits at exactly 1 up to a threshold that moves right as $N$ grows, and collapses beyond it.
 
-Three things would follow from Conjecture B.2. The topological entropy of the steering subshift would be exactly $\log 3$, so the base of Kopra’s ceiling
+Three things would follow from Conjecture B.2. The topological entropy of the steering subshift would be exactly $\log 3$, so the base of Kopra’s ceiling is sharp and only its constant (4 against 3) is not; this would settle Problem 6.4 in both its parts, with $h(T)=\log 3>0$. The complexity would exceed by the exponential factor $2^k$ the bound $\lceil(3/2)^k\rceil-1$ that density forces through Corollary 1.3; the $(3/2)^k$ there counts the $\varepsilon$-coordinate alone, and the missing $2^k$ is exactly the parity coordinate $m_a\bmod 2^k$, their product $3^k$ being one more reason to regard $[-\frac{1}{2},\frac{1}{2})\times\mathbb{Z}_2$ as the right phase space (Section 6). And the distance to what is proved is stark: at $k=8$ the certified floor of Theorem 2.10 reads 10.7 against a measured 19138.
 
 **Figure 2.** $p_T^{(N)}(k)$ normalized by the conjectured value, for four prefix lengths. The plateau at 1 lengthens with $N$; the collapse to its right is under-sampling, not a failure of the formula.
 
 [[figure: four line plots of the normalized value versus $k$ for $N=10^3$, $10^4$, $10^5$, and $10^6$, with rightward-shifting collapses]]
-
-is sharp and only its constant (4 against 3) is not; this would settle Problem 6.4 in both its parts, with $h(T)=\log 3>0$. The complexity would exceed by the exponential factor $2^k$ the bound $\lceil(3/2)^k\rceil-1$ that density forces through Corollary 1.3; the $(3/2)^k$ there counts the $\varepsilon$-coordinate alone, and the missing $2^k$ is exactly the parity coordinate $m_a\bmod 2^k$, their product $3^k$ being one more reason to regard $[-\frac{1}{2},\frac{1}{2})\times\mathbb{Z}_2$ as the right phase space (Section 6). And the distance to what is proved is stark: at $k=8$ the certified floor of Theorem 2.10 reads 10.7 against a measured 19138.
 
 **Repetitions.** Proposition 2.5 bounds repetition lengths linearly in the position: inside a prefix of length $N$ it permits repeated factors of length up to $0.585\,(N+1)$, that is 585 000 at $N=10^6$. The longest repeated factor actually present there has length 24. What the measurements track instead is
 
@@ -603,13 +601,11 @@ $$
 
 the length at which, for a word of complexity $3^{k+1}$, the expected number of coinciding pairs among $N$ windows falls below one; the fit is within one letter over three decades. This tests Conjecture B.2 at $k\approx24$, far outside the range in which $p_T(k)$ can be counted directly — though it tests the exponential base only, since replacing $3^{k+1}$ by Kopra’s $4\cdot 3^k$ would move the prediction by $\log_3(4/3)\approx0.26$, well below the resolution of the data.
 
-The four orders of magnitude between the two curves of Figure 3 are the visual form of the gap that Sections 3–5 do not close. The mechanism
+The four orders of magnitude between the two curves of Figure 3 are the visual form of the gap that Sections 3–5 do not close. The mechanism of Section 2 forbids only very long repetitions, whereas in the word itself repetitions die out logarithmically; an argument that saw the true decay rate would deliver an exponential complexity bound, and the Diophantine input used here sees only the linear ceiling.
 
 **Figure 3.** Longest repeated factor in a prefix of length $N$, against the ceiling certified by Proposition 2.5 and against the birthday prediction of Conjecture B.2. The certified ceiling is linear in $N$; the repetitions actually present die out logarithmically.
 
 [[figure: plot of longest repeated factor versus prefix length $N$, showing a red dashed certified ceiling, a green logarithmic prediction, and blue measured values]]
-
-of Section 2 forbids only very long repetitions, whereas in the word itself repetitions die out logarithmically; an argument that saw the true decay rate would deliver an exponential complexity bound, and the Diophantine input used here sees only the linear ceiling.
 
 ## References
 

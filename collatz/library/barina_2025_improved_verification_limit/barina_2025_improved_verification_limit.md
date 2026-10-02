@@ -148,7 +148,7 @@ $$
 
 Notice that $3n+2>2n+1$, and the algorithm tests the numbers in ascending order. This step tells us that there is no need to test numbers of the form $3n+2$ because it was already tested in the $2n+1$ test. This will allow us to reduce the number of tested values by 33.33 %. We call this optimization modulo 3 sieving. The same procedure can be used for the initial numbers of the general form $3^k n+m$. For example, using $3^2$ sieve, the percentage of eliminated initial numbers is 44.44 %. However, higher $3^k$ sieves bring almost no acceleration (for $3^6=729$ the percentage is only 45.95 %). Table 1 summarizes the percentage of sieves up to $3^6$. Note that there is no improvement between $3^2$ and $3^3$ sieves.
 
-Using a $3^k$ sieve is a time-critical operation. Therefore, much optimization was devoted to it. For example, the following piece of code tests whether an initial number passes the $3^2$ sieving. It is based on the identity $2^{60}\equiv 1 \pmod{9}$. The problem is how to calculate modulo 9 from the 128-bit data type using only the 64-bit type. Since we know that $2^{60}\equiv 1 \pmod{9}$, we can shift the number 60 bits to
+Using a $3^k$ sieve is a time-critical operation. Therefore, much optimization was devoted to it. For example, the following piece of code tests whether an initial number passes the $3^2$ sieving. It is based on the identity $2^{60}\equiv 1 \pmod{9}$. The problem is how to calculate modulo 9 from the 128-bit data type using only the 64-bit type. Since we know that $2^{60}\equiv 1 \pmod{9}$, we can shift the number 60 bits to the right (from position $2^{60}$ to position 1). This is how we break a 128-bit data type into several 64-bit ones. We then simply call the modulo operation on a 64-bit data type.
 
 **Table 1** Residues modulo $3^k$ and percentage of initial values eliminated by this sieve
 
@@ -160,8 +160,6 @@ Using a $3^k$ sieve is a time-critical operation. Therefore, much optimization w
 | $3^4$ | — | 45.6790 |
 | $3^5$ | — | 45.6790 |
 | $3^6$ | — | 45.9533 |
-
-the right (from position $2^{60}$ to position 1). This is how we break a 128-bit data type into several 64-bit ones. We then simply call the modulo operation on a 64-bit data type.
 
     static int is_live_in_sieve9 (uint128_t n)
     {
@@ -215,7 +213,7 @@ The server and clients run on different computers. They communicate with each ot
 
 Conversely, the client and workers run on the same computer. They communicate with each other via the worker’s standard output (stdout). For these purposes, we have developed an extensive text protocol. Messages in this log include the time elapsed while solving the work unit, checksum, the initial value for the maximum value reached during the solution of the work unit, the sequence number of the work unit (task id), and others.
 
-This whole system can serve thousands of workers working simultaneously. It uses various supercomputers for this. MetaCentrum operates and manages distributed computing infrastructure consisting of computing resources owned by CESNET (an association of universities of the Czech Republic and the Czech Academy of Sciences) in the Czech Republic. IT4Innovations National Supercomputing Center operates the most powerful supercomputing systems in the Czech Republic. At present, IT4Innovations runs three supercomputers, including the Czech most powerful supercomputer, Karolina. The LUMI supercomputer is the most powerful supercomputing system in Europe (and, at the time we were solving our project, third most powerful in the world). A few examples of how powerful the system can be are shown in Table 3. MetaCentrum supercomputer provides up to 2 000 CPUs cores,
+This whole system can serve thousands of workers working simultaneously. It uses various supercomputers for this. MetaCentrum operates and manages distributed computing infrastructure consisting of computing resources owned by CESNET (an association of universities of the Czech Republic and the Czech Academy of Sciences) in the Czech Republic. IT4Innovations National Supercomputing Center operates the most powerful supercomputing systems in the Czech Republic. At present, IT4Innovations runs three supercomputers, including the Czech most powerful supercomputer, Karolina. The LUMI supercomputer is the most powerful supercomputing system in Europe (and, at the time we were solving our project, third most powerful in the world). A few examples of how powerful the system can be are shown in Table 3. MetaCentrum supercomputer provides up to 2 000 CPUs cores, whereas Karolina provides 128 cores per node (AMD Zen 2 EPYC 7H12), and finally LUMI supercomputer provides eight AMD MI250X GPUs per node.
 
 **Fig. 1** An architecture of the distributed computing project. The numbers indicate the multiplicity of individual boxes. The server always runs in a single instance
 
@@ -232,8 +230,6 @@ This whole system can serve thousands of workers working simultaneously. It uses
 | MetaCentrum, LUMI (24 nodes) | 1 944 | 192 | 43.4859 |
 | MetaCentrum, LUMI (52 nodes) | 1 445 | 416 | 66.0541 |
 
-whereas Karolina provides 128 cores per node (AMD Zen 2 EPYC 7H12), and finally LUMI supercomputer provides eight AMD MI250X GPUs per node.
-
 Notice in Table 3 that the resulting performance is massively higher when GPUs are included compared to the CPU-only situation. During our verification, we consumed 12 395 CPU-years (average time per solving a single work unit is 6 min and 25 s) and 159 GPU-years (average time is 7 s). This includes even very slow machines. The typical average duration at the time of writing is much lower.
 
 Someone might be interested in how individual assignments are distributed to workers. Each client asks the server to allocate a range to search. The server allocates the smallest unassigned range and sends it to the client. The client then passes the range to the worker (workers can occupy one CPU core or one GPU). Since multiple workers can run in parallel (multiple threads, or multiple GPUs) on a single computing node, each client actually requests several ranges and distributes them to multiple workers.
@@ -242,7 +238,7 @@ Someone might be interested in how individual assignments are distributed to wor
 
 This section provides a performance evaluation of the algorithms from Sect. 3. The comparison is performed on AMD Ryzen Threadripper 2990WX and NVIDIA GeForce RTX 2080 Ti. The evaluation starts with comparing $2^k$ sieve sizes and $2^k$ sieve compression. Then, we evaluate the benefit of $3^k$ sieves. Finally, we deal with processing congruence classes concurrently. In all cases, we use a work unit of the size of $2^{40}$ (the time is given per $2^{40}$ numbers). The only evaluation metric is time given in seconds. At the end of the section, we also mention the speed-up factor. The paper evaluates these techniques: using a $2^k$ sieve, solving congruence classes concurrently, and using a $3^k$ sieve.
 
-We experimented with many sieve sizes and concluded that the sieve size $2^{34}$ is optimal for the CPU implementation, while the size $2^{24}$ is optimal for GPUs. See Table 4a and b. Note that $2^{34}$ bits equals 2 gigabytes. So, the consequence is a huge memory footprint. However, we have found that these sieves are formed by several constantly repeated bit patterns. More precisely, such sieves are formed by only fifty constantly repeated 64-bit patterns (which can be stored using
+We experimented with many sieve sizes and concluded that the sieve size $2^{34}$ is optimal for the CPU implementation, while the size $2^{24}$ is optimal for GPUs. See Table 4a and b. Note that $2^{34}$ bits equals 2 gigabytes. So, the consequence is a huge memory footprint. However, we have found that these sieves are formed by several constantly repeated bit patterns. More precisely, such sieves are formed by only fifty constantly repeated 64-bit patterns (which can be stored using indices in a small look-up table). In our project, we use 8-bit indices. However, the compression ratio can reach the value of around 1:10 if 64-bit patterns are represented by a 6-bit index.
 
 **Table 4** Comparison of sieve sizes. The best result is in bold
 
@@ -258,8 +254,6 @@ We experimented with many sieve sizes and concluded that the sieve size $2^{34}$
 | $2^{16}$ | 6.0532 |
 | $2^{24}$ | **5.0139** |
 | $2^{32}$ | 5.2693 |
-
-indices in a small look-up table). In our project, we use 8-bit indices. However, the compression ratio can reach the value of around 1:10 if 64-bit patterns are represented by a 6-bit index.
 
 Now, we compare the benefits of the $2^k$ sieve compression using a look-up table. The comparison is shown in Table 5a and b. On the CPU, we can see that as the sieve size increases, the compression becomes less and less effective. In the case of $2^{24}$ sieve, the speedup is about 3 %, whereas in the case of $2^{34}$ sieve the speedup is zero. However, we must realize that compression also saves disk space (1:8 ratio) and allows files to be copied to computing nodes faster. Without compression, large sieves could not be distributed to computing nodes. On the GPU, the compression provides speedup using $2^{32}$ sieve. However, $2^{24}$ sieve is faster; compression does not help here.
 

@@ -468,13 +468,11 @@ The nodes in the network can perform certain activities; each node has its own k
 - $x_i(k)$ is the earliest epoch at which node $i$ becomes active for the $k$-th time;
 - $A_{ij}$ is the sum of the activity time of node $j$ and the traveling time from node $j$ to node $i$ (the rather neutral expression ‘traveling time’ is used instead of, for instance, ‘transportation time’ or ‘communication time’).
 
-The fact that we write $A_{ij}$ rather than $A_{ji}$ for a quantity connected to the arc from node $j$ to node $i$ has to do with matrix equations which will be written in the classical
+The fact that we write $A_{ij}$ rather than $A_{ji}$ for a quantity connected to the arc from node $j$ to node $i$ has to do with matrix equations which will be written in the classical way with column vectors, as will be seen later on. For the example given above, the network has two nodes and four arcs, as given in Figure 1.1. The interpretation of the number 3 in this figure is that if node 1 has started an activity, the next activity cannot start within the next 3 time units. Similarly, the time between two subsequent activities of node 2 is at least 4 time units. Node 1 sends its results to node 2 and once an activity starts in node 1, it takes 2 time units before the result of this activity reaches node 2. Similarly it takes 7 time units after the initiation of an activity of node 2 for the result of that activity to reach node 1. Suppose that an activity refers to some production. The production time of node 1 could for instance be 1 time unit; after that, node 1 needs 2 time units for recovery (lubrication say) and the traveling time of the result (the final product) from node 1 to node 2 is 1 time unit. Thus the number $A_{11}=3$ is made up of a production time 1 and a recovery time 2 and the number $A_{21}=2$ is made up of the same production time 1 and a traveling time 1. Similarly, if the production time at node 2 is 4, then this node does not need any time for recovery (because $A_{22}=4$), and the traveling time from node 2 to node 1 is 3 (because $A_{12}=7=4+3$).
 
 Figure 1.1: Network corresponding to Equation (1.5)
 
 [[figure: A directed network with two nodes, self-loops labeled 3 and 4, an arc from node 2 to node 1 labeled 7, and an arc from node 1 to node 2 labeled 2.]]
-
-way with column vectors, as will be seen later on. For the example given above, the network has two nodes and four arcs, as given in Figure 1.1. The interpretation of the number 3 in this figure is that if node 1 has started an activity, the next activity cannot start within the next 3 time units. Similarly, the time between two subsequent activities of node 2 is at least 4 time units. Node 1 sends its results to node 2 and once an activity starts in node 1, it takes 2 time units before the result of this activity reaches node 2. Similarly it takes 7 time units after the initiation of an activity of node 2 for the result of that activity to reach node 1. Suppose that an activity refers to some production. The production time of node 1 could for instance be 1 time unit; after that, node 1 needs 2 time units for recovery (lubrication say) and the traveling time of the result (the final product) from node 1 to node 2 is 1 time unit. Thus the number $A_{11}=3$ is made up of a production time 1 and a recovery time 2 and the number $A_{21}=2$ is made up of the same production time 1 and a traveling time 1. Similarly, if the production time at node 2 is 4, then this node does not need any time for recovery (because $A_{22}=4$), and the traveling time from node 2 to node 1 is 3 (because $A_{12}=7=4+3$).
 
 If we now look at the sequence (1.7) again, the interpretation of the vectors $x(k)$ is different from the initial one. The argument $k$ is no longer a time instant but a counter which states how many times the various nodes have been active. At time 14, node 1 has been active twice (more precisely, node 1 has started two activities, respectively at times 7 and 11). At the same time 14, node 2 has been active three times (it started activities at times 4, 9 and 13). The counting of the activities is such that it coincides with the argument of the $x$ vector. The initial condition is henceforth considered to be the zeroth activity.
 
@@ -1103,13 +1101,11 @@ Figure 1.8: The network which multiplies two matrices
 
 [[figure: A four-node 2-by-2 directed grid labeled 1, 2, 3, and 4, with inputs from the left and above, outputs to the right and below, and a loop labeled 0 at each node]]
 
-Consider the network shown in Figure 1.8. In this network four nodes are connected. Each of these nodes has an input/output behavior as given in Figure 1.9. The purpose of this network is to multiply two matrices $A$ and $B$; $A$ has size $2 \times n$ and $B$ has size $n \times 2$. The number $n$ is large $(\gg 2)$, but otherwise arbitrary. The entries of the rows of $A$ are fed into the network as indicated in Figure 1.8; they enter the two nodes on the left. Similarly, the entries of $B$ enter the two top nodes. Each node will start its activity as soon as each of the input channels contains a data item, provided it has
+Consider the network shown in Figure 1.8. In this network four nodes are connected. Each of these nodes has an input/output behavior as given in Figure 1.9. The purpose of this network is to multiply two matrices $A$ and $B$; $A$ has size $2 \times n$ and $B$ has size $n \times 2$. The number $n$ is large $(\gg 2)$, but otherwise arbitrary. The entries of the rows of $A$ are fed into the network as indicated in Figure 1.8; they enter the two nodes on the left. Similarly, the entries of $B$ enter the two top nodes. Each node will start its activity as soon as each of the input channels contains a data item, provided it has finished its previous activity and sent the output of that previous activity downstream. Note that in the initial situation—see Figure 1.8—not all channels contain data. Only node 1 can start its activity immediately. Also note that initially all loops contain the number zero.
 
 Figure 1.9: Input and output of individual node, before and after one activity
 
 [[figure: two side-by-side diagrams of an individual node showing horizontal and vertical channels before and after one activity]]
-
-finished its previous activity and sent the output of that previous activity downstream. Note that in the initial situation—see Figure 1.8—not all channels contain data. Only node 1 can start its activity immediately. Also note that initially all loops contain the number zero.
 
 The activities will stop when all entries of $A$ and $B$ have been processed. Then each of the four nodes contains an entry of the product $AB$. Thus for instance, node 2 contains $(AB)_{12}$. It is assumed that each node has a local memory at each of its input channels which functions as a buffer and in which at most one data item can be stored if necessary. Such a necessity arises when the upstream node has finished an activity and wants to send the result downstream while the downstream node is still busy with an activity. If the buffer is empty, the output of the upstream node can temporarily be stored in this buffer and the upstream node can start a new activity (provided the input channels contain data). If the upstream node cannot send out its data because one or more of the downstream buffers are full, then it cannot start a new activity (it is ‘blocked’).
 
@@ -1167,13 +1163,11 @@ The correlation in time of the coefficients $\alpha_i$ has disappeared at the ex
 
 In a metropolitan area there are three railway stations, $S_1$, $S_2$, and $S_3$, which are connected by a railway system as indicated in Figure 1.10. The railway system consists of two inner circles, along which the trains run in opposite direction, and of three outer circles. The trains on these outer circles deliver and pick up passengers at local stations. These local stations have not been indicated in Figure 1.10 since they do not play any role in the problem to be formulated.
 
-There are nine railway tracks. Track $S_i S_j$ denotes the direct railway connection from station $S_i$ to station $S_j$; track $S_i S_i$ denotes the outer circle connected to station $S_i$. Initially, a train runs along each of these nine tracks. At each station the trains must wait for the trains arriving from the other directions (except for the trains coming from the direction the current train is heading for) in order to allow for transfers. Another assumption to be satisfied is that trains on the same circle cannot bypass one another. If $x_i(k)$ denotes the $k$-th departure time of the train in direction $i$ (see Figure 1.10) then these departure times are described by $x(k+1) = A_1 \otimes x(k)$, where $A_1$ is the $9 \times 9
+There are nine railway tracks. Track $S_i S_j$ denotes the direct railway connection from station $S_i$ to station $S_j$; track $S_i S_i$ denotes the outer circle connected to station $S_i$. Initially, a train runs along each of these nine tracks. At each station the trains must wait for the trains arriving from the other directions (except for the trains coming from the direction the current train is heading for) in order to allow for transfers. Another assumption to be satisfied is that trains on the same circle cannot bypass one another. If $x_i(k)$ denotes the $k$-th departure time of the train in direction $i$ (see Figure 1.10) then these departure times are described by $x(k+1) = A_1 \otimes x(k)$, where $A_1$ is the $9 \times 9 matrix
 
 Figure 1.10: The railway system, routing no. 1
 
 [[figure: a directed railway diagram with stations $S_1$, $S_2$, and $S_3$, two inner circles, three outer loops, and track labels 1 through 9]]
-
-matrix
 
 $$
 A_1 =
@@ -2099,7 +2093,7 @@ This graph will, in general, contain multiple arcs, since $\rho$ may traverse th
 
 Let $\rho$ be the path connecting the nodes $i_0, i_1, \ldots, i_q$, in this order. There is a smallest integer $v \geq 0$ such that either $i_u = i_v$ for some $u < v$, or $i_v \in \operatorname{dom}(\varsigma)$. If such a $v$ did not exist, then $\rho$ must have $|\rho|_1 + 1$ distinct nodes (because there are no $u$ and $v$ with $i_v = i_u$). But then there are at least $|\varsigma|_1 + |\rho|_1 + 1 = n + 1$ distinct nodes (because $\varsigma$ and $\rho$ do not have any node in common), which is a contradiction. Furthermore, it is easily seen that this smallest integer $v$ cannot have both properties. Hence either $i_u = i_v$ for some $u < v$ or $i_v \in \operatorname{dom}(\varsigma)$. An example of the first property is given in Figure 2.8 and an example of the second property is given in Figure 2.9. The dashed arcs refer to the set $\mathcal{E}_{\varsigma}$ and the solid arcs refer to the set $\mathcal{E}_{\rho}$. In Figure 2.8, $v$ equals 3, and in Figure 2.9, $v$ equals 1 (i.e. $i_1 = 2$).
 
-Consider the situation with the first property such as pictured in Figure 2.8. We have $i_u = i_v$ for some $u$ and $v$. The circuit passing through $i_u$ is removed from $\rho$ and adjoined as a new circuit to $\varsigma$. The new path from $i_0$ to $i_q$ is denoted $\rho'$ and the new, longer, partial permutation is denoted $\varsigma'$. The mapping $\eta_{ji}$ is defined as $\eta_{ji}(\varsigma, \rho) =$
+Consider the situation with the first property such as pictured in Figure 2.8. We have $i_u = i_v$ for some $u$ and $v$. The circuit passing through $i_u$ is removed from $\rho$ and adjoined as a new circuit to $\varsigma$. The new path from $i_0$ to $i_q$ is denoted $\rho'$ and the new, longer, partial permutation is denoted $\varsigma'$. The mapping $\eta_{ji}$ is defined as $\eta_{ji}(\varsigma, \rho) =$ $(\varsigma',\rho')$. Application of the mapping $\eta_{31}$ to Figure 2.8 is given in Figure 2.10. Since the number of circuits of $\varsigma'$ and of $\varsigma$ differ by one, we have $\operatorname{sgn}^{*}(\varsigma')=-\operatorname{sgn}^{*}(\varsigma)$ and therefore $\eta_{ji}$ maps $T_{ji}^{+}$ into $T_{ji}^{-}$ and vice versa.
 
 Figure 2.8: Example of a graph with the first property
 
@@ -2116,8 +2110,6 @@ Figure 2.10: $\eta_{31}$ applied to Figure 2.8
 Figure 2.11: $\eta_{31}$ applied to Figure 2.9
 
 [[figure: directed graph on nodes 1–6 with solid path $1\to2\to4\to5\to2\to3$ and dashed self-loop at 6]]
-
-$(\varsigma',\rho')$. Application of the mapping $\eta_{31}$ to Figure 2.8 is given in Figure 2.10. Since the number of circuits of $\varsigma'$ and of $\varsigma$ differ by one, we have $\operatorname{sgn}^{*}(\varsigma')=-\operatorname{sgn}^{*}(\varsigma)$ and therefore $\eta_{ji}$ maps $T_{ji}^{+}$ into $T_{ji}^{-}$ and vice versa.
 
 Consider next the situation with the second property such as pictured in Figure 2.9. The mapping $\eta_{ji}(\varsigma,\rho)=(\varsigma',\rho')$ is obtained by removing the circuit containing $i_v$ from $\varsigma$ and adjoining it to $\rho$. Application of $\eta_{31}$ to Figure 2.9 is given in Figure 2.11. Also in this situation, the numbers of circuits of $\varsigma'$ and of $\varsigma$ differ by one, and again we have $\operatorname{sgn}^{*}(\varsigma')=-\operatorname{sgn}^{*}(\varsigma)$ which results in the fact that $\eta_{ji}$ maps $T_{ji}^{+}$ into $T_{ji}^{-}$ and vice versa. In both situations $|\varsigma|_w\otimes|\rho|_w=|\varsigma'|_w\otimes|\rho'|_w$, since nothing has changed in the graph of $(\varsigma,\rho)$. It is in the derivation of this equality that the associativity and commutativity of multiplication, and the existence of an identity element, have been used. What remains to be shown is that the mapping $\eta_{ji}$ is surjective. For this reason consider the iteration $\eta_{ji}\circ\eta_{ji}$. It easily follows that this mapping is the identity on $T_{ji}^{+}\cup T_{ji}^{-}$, which is only possible if $\eta_{ji}$ is surjective. $\blacksquare$
 
@@ -2489,13 +2481,11 @@ In the rest of this chapter, unless otherwise specified, $\oplus$ will be maximi
 
 ### 2.5.1 Simple Examples
 
-The global aim of the present section is to derive evolution equations for the variables $x_i(k)$, $i = 1, \ldots, |\mathcal{Q}|$, $k \geq 0$, not counting the sources and sinks, and where $x_i(k)$ is defined as the epoch at which transition $q_i$ starts firing for the $k$-th time. Both constant
+The global aim of the present section is to derive evolution equations for the variables $x_i(k)$, $i = 1, \ldots, |\mathcal{Q}|$, $k \geq 0$, not counting the sources and sinks, and where $x_i(k)$ is defined as the epoch at which transition $q_i$ starts firing for the $k$-th time. Both constant and variable timings will be considered. For general Petri nets, such equations are difficult to derive. This problem will only be addressed in Chapter 9. For the moment, we shall confine ourselves to event graphs. We start with some simple examples with constant timing before addressing the general case. The issue of the initial condition will not be addressed in these simple examples either (see §2.5.2.1). The general rule (to which we will return in the next subsection) is that transitions start firing as soon as they are enabled.
 
 Figure 2.21: Recycling of a transition
 
 [[figure: Petri-net diagrams showing a transition with and without a recycling loop, including places $p_1$, $p_2$ and transition $q_1$.]]
-
-and variable timings will be considered. For general Petri nets, such equations are difficult to derive. This problem will only be addressed in Chapter 9. For the moment, we shall confine ourselves to event graphs. We start with some simple examples with constant timing before addressing the general case. The issue of the initial condition will not be addressed in these simple examples either (see §2.5.2.1). The general rule (to which we will return in the next subsection) is that transitions start firing as soon as they are enabled.
 
 **Example 2.45 (An autonomous timed event graph)** The first example deals with the manufacturing system of §1.2.3, as depicted in Figure 1.5. The related Petri net, given in Figure 2.13, is the starting point for discussing the way the evolution equations are derived. The timing under consideration is limited to constant holding times on places, which are indicated in the figure. The firing times are all assumed to be 0. We have the following evolution equations:
 
@@ -2580,13 +2570,11 @@ $$
 
 where $A$ is defined above, and where $CA$ equals $MC$. $\blacksquare$
 
-Conversely, it is easy to derive a Petri net from (2.11); such a net has 7 transitions (the dimension of the state vector) and 22 places (the number of entries in $A$ which are not equal to $\varepsilon$). Each of these places has a token in the initial marking. The holding time associated with the place connecting transition $j$ to transition $i$ is given by the
+Conversely, it is easy to derive a Petri net from (2.11); such a net has 7 transitions (the dimension of the state vector) and 22 places (the number of entries in $A$ which are not equal to $\varepsilon$). Each of these places has a token in the initial marking. The holding time associated with the place connecting transition $j$ to transition $i$ is given by the appropriate $A_{ij}$ entry. Thus at least two different Petri nets exist which both yield the same set of evolution equations. In this sense these Petri nets are equivalent.
 
 Figure 2.22: Petri net of Example 2.47
 
 [[figure: Petri net diagram with transitions $u_1$, $u_2$, $x_1$, $x_2$, $x_3$, and $y$, connected by marked places labeled with holding times]]
-
-appropriate $A_{ij}$ entry. Thus at least two different Petri nets exist which both yield the same set of evolution equations. In this sense these Petri nets are equivalent.
 
 **Example 2.47 (A nonautonomous timed event graph)** The starting point for the next example is Figure 2.22, which coincides with Figure 2.12 with an initial marking added. The timing is again limited to places. The evolution equations are given by
 
@@ -2730,13 +2718,11 @@ $$
 
 are identical in the sense that their $\gamma$-transforms (see Chapter 1) are identical. This is left as an exercise to the reader. The latter equation does have the standard form, though there is a direct throughput term (the input $u(k)$ has a direct influence on the output $y(k)$). $\blacksquare$
 
-**Example 2.48 (Discrete analogue of the system of §1.2.7)** The purpose of this example is to play again with the ‘counter’ description already alluded to in Chapter 1, and to show that discrete event systems may obey similar equations as some continuous systems, up to the problem of ‘quantization’. Figure 2.23 (left-hand side) represents a simple event graph: the three transitions are labelled $u$, $x$ and $y$, and holding times of places are indicated by numbers (firing times are all zero) and an initial marking is shown. With each transition, e.g. $x$, is associated a function of time $t$ having the same name, e.g. $t \mapsto x(t)$, with the following meaning: $x(t)$ represents the number of firings
+**Example 2.48 (Discrete analogue of the system of §1.2.7)** The purpose of this example is to play again with the ‘counter’ description already alluded to in Chapter 1, and to show that discrete event systems may obey similar equations as some continuous systems, up to the problem of ‘quantization’. Figure 2.23 (left-hand side) represents a simple event graph: the three transitions are labelled $u$, $x$ and $y$, and holding times of places are indicated by numbers (firing times are all zero) and an initial marking is shown. With each transition, e.g. $x$, is associated a function of time $t$ having the same name, e.g. $t \mapsto x(t)$, with the following meaning: $x(t)$ represents the number of firings of transition $x$ up to time $t$, and it is assumed that $x(t) = e$ for $t < 0$. The following equations are obtained *in the min-plus algebra*:
 
 Figure 2.23: An event graph and its continuous analogue
 
 [[figure: an event graph on the left and its continuous analogue on the right]]
-
-of transition $x$ up to time $t$, and it is assumed that $x(t) = e$ for $t < 0$. The following equations are obtained *in the min-plus algebra*:
 
 $$
 x(t) = 1x(t - 2) \oplus u(t - 2)\ ; \qquad y(t) = 3x(t)\ ,
@@ -3710,13 +3696,11 @@ As already indicated, during the evolution of the system the present stage of ea
 
 Epochs at which resources move from one stage to the next one will be given by the dater attached to the transition in between. We now define a canonical initial condition. For reusable resources, it corresponds to all tokens put at the corresponding recycling stages. As discussed earlier, these recycling stages are supposed to involve a single type of resource each, and a holding time equal to 0 (therefore, it is irrelevant to know when the tokens had been put there). For any nonreusable resource, since it passes through the system, we first complete its path by adding an inlet transition (upstream from the first place) and an outlet transition (downstream from the last place) so as to attach the epochs of inputs and outputs to these transitions (unless one of these transitions is already represented because the resource participates in an assembly operation, or because it is issued from a disassembly operation). The canonical initial condition for nonreusable resources corresponds to their paths being *empty*: all tokens must be introduced at the inlet transitions *after* the origin of time. Observe that the canonical initial condition is compatible in the sense of Definition 2.61.
 
-From this given canonical initial condition, and given a sequence of epochs at all input transitions at which tokens are introduced into the system (see Definition 2.78), tokens will evolve within the system (whereas other tokens will leave) according to the general rules of timed event graphs, and they will reach some positions at some other given epoch. Obviously, all situations thus obtained, which we may call ‘reachable conditions’, are also acceptable ‘initial conditions’ by changing the origin of time to the present time. Such a candidate to play the role of an initial condition obviously fulfills some constraints (see hereafter), and it is not defined only by the positions of
+From this given canonical initial condition, and given a sequence of epochs at all input transitions at which tokens are introduced into the system (see Definition 2.78), tokens will evolve within the system (whereas other tokens will leave) according to the general rules of timed event graphs, and they will reach some positions at some other given epoch. Obviously, all situations thus obtained, which we may call ‘reachable conditions’, are also acceptable ‘initial conditions’ by changing the origin of time to the present time. Such a candidate to play the role of an initial condition obviously fulfills some constraints (see hereafter), and it is not defined only by the positions of tokens (called the ‘initial marking’): the time already spent by each token of the initial marking in this position before the (new) origin of time is also part of the definition of the ‘initial condition’ (at least for places where the holding time is nonzero). Alternatively, the first epoch at which each token of the initial marking may be consumed must be given: this corresponds to the notion of lag time introduced in Definition 2.49. Necessary, but maybe not sufficient, requirements of reachability from the canonical initial condition can be stated for all places included between any pair of synchronized (Figure 2.33) or merged (Figure 2.34) transitions. Say there are $n$ such places, then the same number of tokens must mark all these places, say $p$ tokens per place, and there must exist $p$ $n$-tuples of tokens (with one token per place) with the same difference between their holding times and their lag times. This assumption that there must exist exactly the same number $p$ of tokens in each of the $n$ places makes this notion of an ‘initial condition reachable from the canonical initial condition’ even more restrictive than the notion of a ‘compatible initial condition’ of Definition 2.61.
 
 Figure 2.36: Two plus one resources
 
 [[figure: Two diagrams labeled (a) and (b), each showing four circular places connected by arrows between upper and lower transitions; (a) has tokens in the first three places, while (b) has tokens in the first, second, and fourth places.]]
-
-tokens (called the ‘initial marking’): the time already spent by each token of the initial marking in this position before the (new) origin of time is also part of the definition of the ‘initial condition’ (at least for places where the holding time is nonzero). Alternatively, the first epoch at which each token of the initial marking may be consumed must be given: this corresponds to the notion of lag time introduced in Definition 2.49. Necessary, but maybe not sufficient, requirements of reachability from the canonical initial condition can be stated for all places included between any pair of synchronized (Figure 2.33) or merged (Figure 2.34) transitions. Say there are $n$ such places, then the same number of tokens must mark all these places, say $p$ tokens per place, and there must exist $p$ $n$-tuples of tokens (with one token per place) with the same difference between their holding times and their lag times. This assumption that there must exist exactly the same number $p$ of tokens in each of the $n$ places makes this notion of an ‘initial condition reachable from the canonical initial condition’ even more restrictive than the notion of a ‘compatible initial condition’ of Definition 2.61.
 
 For example, if we return to the graph of Figure 2.32, with the interpretation of two reusable resources, position (a) corresponds to the canonical initial condition, position (b) is another acceptable initial marking. Suppose now that we add an additional exemplary of the resource represented by the left-hand circuit. Figure 2.36a represents an initial marking which we can interpret, but Figure 2.36b does not, although it is perfectly correct from the abstract point of view of event graphs. Moreover, it may be noted that the graph of Figure 2.36b is not reducible to something similar to Figure 2.31.
 
@@ -3724,7 +3708,7 @@ For example, if we return to the graph of Figure 2.32, with the interpretation o
 
 We consider two types of parts, say $\spadesuit$ and $\heartsuit$, which can wait in separate buffers of large capacities before being heated individually by a furnace. The furnace deals with parts $\spadesuit$ and $\heartsuit$ alternately. The parts can then wait in a stove having the room for three parts, each one of either type, the purpose being to maintain the temperature of the parts until they are assembled in pairs $(\spadesuit,\heartsuit)$ by a machine. Finally, parts leave the workshop. A part must stay in the furnace if it cannot enter the stove. In the same way, parts can leave the stove in pairs $(\spadesuit,\heartsuit)$ only when the assembly machine can handle them.
 
-Figure 2.37 represents the stage sequences of parts $\spadesuit$ and $\heartsuit$ as vertical paths on
+Figure 2.37 represents the stage sequences of parts $\spadesuit$ and $\heartsuit$ as vertical paths on the left-hand and right-hand sides, respectively. In the middle, from top to bottom, the three circuits represent the stage sequences of the furnace, of the stove and of the machine. Each stage is labeled by a letter and Table 2.1 gives the interpretation of these stages together with their holding times.
 
 Table 2.1: An example: stage interpretation
 
@@ -3749,24 +3733,20 @@ Table 2.1: An example: stage interpretation
 | Q | Machine assembles a pair ($\spadesuit$, $\heartsuit$) | $\alpha_2$ |
 | R | Machine waits for a pair ($\spadesuit$, $\heartsuit$) | 0 |
 
-the left-hand and right-hand sides, respectively. In the middle, from top to bottom, the three circuits represent the stage sequences of the furnace, of the stove and of the machine. Each stage is labeled by a letter and Table 2.1 gives the interpretation of these stages together with their holding times.
-
 The transitions which are synchronized are connected by a dotted line. The initial marking assumes that the furnace starts with a part $\spadesuit$ and that two positions out of the three in the stove accept a part $\spadesuit$ first.
 
 Figure 2.38 shows the reduced event graph obtained by merging the synchronized transitions and the stages representing the same operation. However, we keep multiple labels when appropriate so that the order of multiplicity of places between synchronized transitions is still apparent. Single labels on places in circuits indicate possible recycling stages. Observe that, for any transition, the total number of labels of places upstream balances the total number of labels of places downstream. Indeed, the Petri net of Figure 2.37 (with transitions connected by dotted lines merged together) is strictly conservative (Definition 2.35) whereas that of Figure 2.38 is conservative (Definition 2.36) with weights (used in that definition) indicated by the number of labels.
 
 ## 2.7 Notes
 
-Graph theory is a standard course in many mathematical curricula. The terminology varies, however. Here we followed the terminology as used in [67] as much as possible. Karp’s algorithm,
+Graph theory is a standard course in many mathematical curricula. The terminology varies, however. Here we followed the terminology as used in [67] as much as possible. Karp’s algorithm, the subject of §2.3.2, was first published in [73]. The proof of the Cayley-Hamilton theorem in §2.3.3 is due to Straubing [124]. Since the 1970s, a lot of attention has been paid to the theory of Petri nets. This theory has the potential of being suitable as an excellent modeling aid in many fields of application. Its modeling power is larger than the one of automata. If one were to allow inhibitor arcs, see [1], then the modeling power is the same as that of Turing machines. A ‘system theory’ including maximization, addition as well as negation (which is what an inhibitor arc represents), has not yet been developed. An excellent overview of the theory of Petri nets is given in [96], where also many other references can be found. The section on timed Petri nets, however, is rather brief in [96]. Some material on cycle times can be found in [47] and [115], which is also discussed in Chapter 9. A good, though somewhat dated, introduction to Petri nets is [108]. Other sources which contain a lot of material on Petri nets are [30] and [29]. For a recent discussion on modeling power related to Petri nets, see [82]. Section 2.5 on equations for timed Petri nets is mainly based on [39] for the constant timing case and on [11] for the general case. Equivalence of systems represented by different graphs is also discussed in [84]. This ref-  
+erence, however, deals with systolic systems, in which there is a fixed clock frequency. Some of the results obtained there also seem plausible within the timed event graph setting. Relationships between graphs and binary dynamic systems are described in [25].
 
 Figure 2.37: Expanded model  
 [[figure: Expanded model diagram showing labeled nodes A–R, vertical chains, curved arrows, and dotted horizontal lines.]]
 
 Figure 2.38: Reduced model  
 [[figure: Reduced model diagram showing labeled nodes and curved arrows.]]
-
-the subject of §2.3.2, was first published in [73]. The proof of the Cayley-Hamilton theorem in §2.3.3 is due to Straubing [124]. Since the 1970s, a lot of attention has been paid to the theory of Petri nets. This theory has the potential of being suitable as an excellent modeling aid in many fields of application. Its modeling power is larger than the one of automata. If one were to allow inhibitor arcs, see [1], then the modeling power is the same as that of Turing machines. A ‘system theory’ including maximization, addition as well as negation (which is what an inhibitor arc represents), has not yet been developed. An excellent overview of the theory of Petri nets is given in [96], where also many other references can be found. The section on timed Petri nets, however, is rather brief in [96]. Some material on cycle times can be found in [47] and [115], which is also discussed in Chapter 9. A good, though somewhat dated, introduction to Petri nets is [108]. Other sources which contain a lot of material on Petri nets are [30] and [29]. For a recent discussion on modeling power related to Petri nets, see [82]. Section 2.5 on equations for timed Petri nets is mainly based on [39] for the constant timing case and on [11] for the general case. Equivalence of systems represented by different graphs is also discussed in [84]. This ref-  
-erence, however, deals with systolic systems, in which there is a fixed clock frequency. Some of the results obtained there also seem plausible within the timed event graph setting. Relationships between graphs and binary dynamic systems are described in [25].
 
 In [92] a novel scheme, called *kanban*, is described and analyzed for the coordination of tokens in an event graph. The essence is that the introduction of a new circuit with enough tokens regulates the ‘speed’ of the original event graph and it controls the number of tokens in various places.
 
@@ -5260,13 +5240,11 @@ We have built the linear closure $\mathbb{S}$ of $\mathbb{R}_{\max}$. Therefore 
 
 We can generalize the notions of formal polynomials and of polynomial functions to the set $\mathbb{S}$. We restrict our study to polynomial functions in $\mathcal{P}(\mathbb{S}^{\vee}) \stackrel{\mathrm{def}}{=} \mathcal{F}(\mathbb{S}^{\vee}[\gamma])$, where $\mathbb{S}^{\vee}[\gamma]$ denotes the class of formal polynomials with coefficients in $\mathbb{S}^{\vee}$ and $\mathcal{F}$ is the straightforward extension of the evaluation homomorphism introduced in Lemma 3.35. We will see that such functions assume values in $\mathbb{S}^{\vee}$ when their argument ranges in $\mathbb{S}^{\vee}$, except perhaps at a finite number of points. For the more general class of polynomial functions with coefficients in $\mathbb{S}$, denoted $\mathcal{P}(\mathbb{S})$, it may happen that the function takes a balanced value on a continuous set of points of $\mathbb{S}^{\vee}$ (in which case we say that we have a balanced facet). Because we are mainly interested in the analogy with conventional polynomials, we do not deal with this latter situation.
 
-To get a better understanding of polynomial functions on $\mathbb{S}$ we study some particular cases. Let us start by plotting the graphs of polynomial functions of degree one, two and three (see Figure 3.15). We must study the graphs over each of the three components $\mathbb{S}^{\oplus}$, $\mathbb{S}^{\ominus}$ and $\mathbb{S}^{\bullet}$. The value of the function itself, however, is an element of $\mathbb{S}$ which also belongs to one of these components. Therefore the plot is quite complicated. In order to simplify the study, only the plot over $\mathbb{S}^{\vee}$ is considered. Moreover we will use the exponential system of coordinates that we have discussed in the previous section. Figure 3.15 shows the points of discontinuity of the three component functions. These discontinuities always appear at abscissæ which are symmetric with respect to corner abscissæ. At these discontinuities the polynomial functions take balanced values (in the graph, we see sign changes). They correspond to what we call ‘roots’ of polyno-
+To get a better understanding of polynomial functions on $\mathbb{S}$ we study some particular cases. Let us start by plotting the graphs of polynomial functions of degree one, two and three (see Figure 3.15). We must study the graphs over each of the three components $\mathbb{S}^{\oplus}$, $\mathbb{S}^{\ominus}$ and $\mathbb{S}^{\bullet}$. The value of the function itself, however, is an element of $\mathbb{S}$ which also belongs to one of these components. Therefore the plot is quite complicated. In order to simplify the study, only the plot over $\mathbb{S}^{\vee}$ is considered. Moreover we will use the exponential system of coordinates that we have discussed in the previous section. Figure 3.15 shows the points of discontinuity of the three component functions. These discontinuities always appear at abscissæ which are symmetric with respect to corner abscissæ. At these discontinuities the polynomial functions take balanced values (in the graph, we see sign changes). They correspond to what we call ‘roots’ of polynomial functions. If a polynomial is of degree $n$, it has in general $n$ corners and $n$ points in $\mathbb{S}^{\vee}$ where the polynomial function takes balanced values.
 
 Figure 3.15: Polynomial functions of degree one, two and three
 
 [[figure: three side-by-side graphs of degree-one, degree-two, and degree-three polynomial functions]]
-
-mial functions. If a polynomial is of degree $n$, it has in general $n$ corners and $n$ points in $\mathbb{S}^{\vee}$ where the polynomial function takes balanced values.
 
 Let us study the polynomial functions of degree two in more detail. We consider
 
@@ -6959,7 +6937,7 @@ b\frac{x}{a} \leq \frac{bx}{a}
 \end{array}
 $$
 
-For Table 4.1, we only prove the left-hand side versions of the formulæ. Formulæ (f.1) and (f.2) are consequences of the fact that $L_a^\sharp$ is u.s.c. and isotone. Dually, For-mulæ (f.14) and (f.15) result from $T_a^\flat$ being l.s.c. and isotone. Inequalities (4.19)–(4.20) imply (f.5)–(f.6). However, if multiplication is cancellative, then $L_a$ is injective and (see (4.27)) $a\backslash(ax)=x$ and $x\mapsto a\backslash x$ is surjective. If $a$ is invertible, then
+For Table 4.1, we only prove the left-hand side versions of the formulæ. Formulæ (f.1) and (f.2) are consequences of the fact that $L_a^\sharp$ is u.s.c. and isotone. Dually, For-mulæ (f.14) and (f.15) result from $T_a^\flat$ being l.s.c. and isotone. Inequalities (4.19)–(4.20) imply (f.5)–(f.6). However, if multiplication is cancellative, then $L_a$ is injective and (see (4.27)) $a\backslash(ax)=x$ and $x\mapsto a\backslash x$ is surjective. If $a$ is invertible, then $a\backslash x = a^{-1}x$. Dually, (4.23)–(4.24) yields
 
 Table 4.2: Formulae involving subtraction
 
@@ -6973,8 +6951,6 @@ Table 4.2: Formulae involving subtraction
 | $x \ominus (a \wedge b) = (x \ominus a) \oplus (x \ominus b)$ | (f.19) |
 | $ax \ominus ab \leq a(x \ominus b)$ | (f.20) |
 | $x = (x \wedge y) \oplus (x \ominus y)$ | (f.21) |
-
-$a\backslash x = a^{-1}x$. Dually, (4.23)–(4.24) yields
 
 $$
 (x \ominus a) \oplus a \leq x \quad \text{and} \quad (x \oplus a) \ominus a \leq x .
@@ -8720,13 +8696,11 @@ From an algebraic point of view, $\mathbb{B}[[\gamma, \delta]]$ is also isomorph
 
 **Lemma 5.15** *The dioids $(\delta^{-1})^*\mathbb{B}[[\gamma, \delta]]$ and $\overline{\mathbb{Z}}_{\max}[[\gamma]]$ are isomorphic.*
 
-Geometrically, if one starts from a collection of points in $\mathbb{Z}^2$ (coded by an element of $\mathbb{B}[[\gamma, \delta]]$ as indicated by (5.24)), the quotient by (5.22) corresponds to ‘hanging a vertical half line’ (extending downwards) at each point as shown in Figure 5.6. This operation is the counterpart of the isomorphism described in §5.4.1 which associates a half line extending to the left with each number of $\overline{\mathbb{Z}}_{\max}$ (but now $\overline{\mathbb{Z}}_{\max}$ is disposed vertically along the $y$-axis). All the subsets of $\mathbb{Z}^2$ yielding the same collection of points under this transformation are equivalent. We obtain the geometric representation of an element of $((\delta^{-1})^*\mathbb{B}[[\delta]])[[\gamma]]$ (in fact, a maximum representative of an equivalence
+Geometrically, if one starts from a collection of points in $\mathbb{Z}^2$ (coded by an element of $\mathbb{B}[[\gamma, \delta]]$ as indicated by (5.24)), the quotient by (5.22) corresponds to ‘hanging a vertical half line’ (extending downwards) at each point as shown in Figure 5.6. This operation is the counterpart of the isomorphism described in §5.4.1 which associates a half line extending to the left with each number of $\overline{\mathbb{Z}}_{\max}$ (but now $\overline{\mathbb{Z}}_{\max}$ is disposed vertically along the $y$-axis). All the subsets of $\mathbb{Z}^2$ yielding the same collection of points under this transformation are equivalent. We obtain the geometric representation of an element of $((\delta^{-1})^*\mathbb{B}[[\delta]])[[\gamma]]$ (in fact, a maximum representative of an equivalence class). Since $((\delta^{-1})^*\mathbb{B}[[\delta]])[[\gamma]]$ is isomorphic to $\overline{\mathbb{Z}}_{\max}[[\gamma]]$, this geometric figure is in turn in one-to-one correspondence with the $\gamma$-transform of some function $k \mapsto f(k)$ of which it is the ‘hypograph’ (see Definition 3.37). This function is determined by
 
 Figure 5.6: Hypograph
 
 [[figure: a dashed lattice grid with black points and vertical lines extending downward]]
-
-class). Since $((\delta^{-1})^*\mathbb{B}[[\delta]])[[\gamma]]$ is isomorphic to $\overline{\mathbb{Z}}_{\max}[[\gamma]]$, this geometric figure is in turn in one-to-one correspondence with the $\gamma$-transform of some function $k \mapsto f(k)$ of which it is the ‘hypograph’ (see Definition 3.37). This function is determined by
 
 $$
 f : k \mapsto f(k) = \sup_{(k,t)\in J_F} t . \tag{5.25}
@@ -8993,13 +8967,11 @@ Figure 5.10: An equivalent simpler event graph
 
 (i.e. input-output) point of view: this illustrates the dramatic simplifications provided by algebraic manipulations. As in conventional system theory, the internal structure is not uniquely determined by the transfer function, and several more or less complex realizations of the same transfer function can be given.
 
-Of course, this equivalence of internal realizations assumes our convention that tokens of the initial marking are available since $-\infty$. To handle different lag times, one must first appeal to the transformation described above, then compute the transfer function, and finally find a reduced representation of this transfer function taking lag times (that is, additional inputs) into account. As an example, the left-hand side of Figure 5.11 displays the event graph of Figure 5.1 for which additional inputs allow the choice of lag times for all tokens of the initial marking. For this new event graph,
+Of course, this equivalence of internal realizations assumes our convention that tokens of the initial marking are available since $-\infty$. To handle different lag times, one must first appeal to the transformation described above, then compute the transfer function, and finally find a reduced representation of this transfer function taking lag times (that is, additional inputs) into account. As an example, the left-hand side of Figure 5.11 displays the event graph of Figure 5.1 for which additional inputs allow the choice of lag times for all tokens of the initial marking. For this new event graph, the input-output relation turns out to be $y = (\gamma\delta)^*(\delta^2u \oplus w_1 \oplus w_2 \oplus w_3)$: another simpler event graph which has the same transfer function.
 
 Figure 5.11: Event graph with lag times and its reduced representation
 
 [[figure: detailed event graph with lag times on the left and its reduced representation on the right]]
-
-the input-output relation turns out to be $y = (\gamma\delta)^*(\delta^2u \oplus w_1 \oplus w_2 \oplus w_3)$: another simpler event graph which has the same transfer function.
 
 **Remark 5.25 (Multiple-Input Multiple-Output—MIMO—systems)** All the notions presented in this section extend without difficulty to the case when the input $u$ and the output $y$ are (column) vectors of respective dimension $m$ and $p$. In particular, $CA^*B$ (see (5.36)) is then a $p \times m$ matrix (called the transfer matrix), the entries of which are polynomial elements of $\mathcal{M}_{\mathrm{in}}^{\mathrm{ax}}[[\gamma, \delta]]$. ■
 
@@ -12096,13 +12068,11 @@ Therefore, $a_{(\leq n)} \geq a_{(<n)}$, and $a_{(\leq n)} > a_{(<n)}$ implies $
 
 **Example 7.37 (Acyclic fork-join networks of queues)** Consider the stochastic event graph of Figure 7.2. This example features an acyclic fork-join queuing network which is characterized by an acyclic graph $\widehat{\mathcal{G}} = (\widehat{\mathcal{V}}, \widehat{\mathcal{E}})$, with nodes $\{0, 1, \ldots, n\}$. In this graph, $\widehat{\pi}(j)$ will denote the set of predecessors of node $j$ and $\widehat{\sigma}(j)$ the set of its successors. This graph has a single source node denoted 0.
 
-With this graph, we associate a FIFO stochastic event graph, for which we use the conventional notation. The set of transitions is $\{q_0, q_1, \ldots, q_n\}$; each transition $q_j$ is recycled, with associated place $p_{jj}$, $0 \leq j \leq n$; in addition, a place $p_{ji}$ is associated with each pair of nodes $0 \leq i,j \leq n$ such that $i \in \widehat{\pi}(j)$. Transition $q_0$,
+With this graph, we associate a FIFO stochastic event graph, for which we use the conventional notation. The set of transitions is $\{q_0, q_1, \ldots, q_n\}$; each transition $q_j$ is recycled, with associated place $p_{jj}$, $0 \leq j \leq n$; in addition, a place $p_{ji}$ is associated with each pair of nodes $0 \leq i,j \leq n$ such that $i \in \widehat{\pi}(j)$. Transition $q_0$, which generates the input to the queuing network, is a recycled transition such that $\sigma(q_0) = \{p_{00}, p_{i0}\}_{i \in \hat{\sigma}(0)}$, and $\pi(q_0) = \{p_0\}$. Transition $q_j$, which represents queue $j$ of the queuing network, admits the set $\{p_{jj}, p_{ji}\}_{i \in \hat{\pi}(j)}$ as a predecessor set and the set $\{p_{jj}, p_{ij}\}_{i \in \hat{\sigma}(j)}$ as a successor set.
 
 Figure 7.2: An acyclic fork-join network of queues
 
 [[figure: directed acyclic fork-join network diagram with transitions $q_0$ through $q_6$ and labeled places]]
-
-which generates the input to the queuing network, is a recycled transition such that $\sigma(q_0) = \{p_{00}, p_{i0}\}_{i \in \hat{\sigma}(0)}$, and $\pi(q_0) = \{p_0\}$. Transition $q_j$, which represents queue $j$ of the queuing network, admits the set $\{p_{jj}, p_{ji}\}_{i \in \hat{\pi}(j)}$ as a predecessor set and the set $\{p_{jj}, p_{ij}\}_{i \in \hat{\sigma}(j)}$ as a successor set.
 
 If $\hat{\sigma}(j)$ has two or more elements, one says that there is a ‘fork’ from queue $j$ to the queues of $\hat{\sigma}(j)$. As a result of this fork, when a departure takes place from queue $j$, this creates simultaneous arrivals into successor queues. Similarly, when $\hat{\pi}(j)$ has two or more elements, one says that there is a ‘join’. Clearly, the effect of a join in queue $j$ is to synchronize the outputs of the queues of $\hat{\pi}(j)$.
 
@@ -12876,13 +12846,11 @@ where $\delta_-(k)$ is the matrix with entries $(\delta_-(k))_{ij}=e\phi\delta_{
 
 **Example 7.65 (Blocking after service)** Consider a network of $n$ machines in series. The first machine has an infinite input buffer and is fed by an external arrival stream of items. There are no intermediate buffers between machine $j$ and machine $j+1$, $1 \leq j \leq n-1$, and an item having completed its service in machine $j$ is blocked there as long as machine $j+1$ is not empty.
 
-It is easily checked that this mechanism is adequately described by the timed event graph of Figure 7.3. The input transition $q_0$ is associated with the input function $u(k)$,
+It is easily checked that this mechanism is adequately described by the timed event graph of Figure 7.3. The input transition $q_0$ is associated with the input function $u(k)$, with inter-input times $U(k)$: transitions $q_{j1}$ and $q_{j2}$ are associated with the behavior of machine $j$, with $j=1,\ldots,n$. Place $p_{j0}$, which precedes $q_{j1}$, represents the device for transporting items from machine $j-1$ to machine $j$. The holding times associated with these places (namely the transportation times) will be assumed to be identically equal to $e$. Transition $q_{j1}$ represents the admittance to machine $j$, and $q_{j2}$ the exit out of machine $j$. The holding times in $p_{j1}$ will be denoted $\alpha_j(k)$ and represent the processing time of the $k$-th item to enter machine $j$. Finally, the feedback arc which contains $p_{j+1,3}$ forbids one to send an item from machine $j$ to machine $j+1$ if the latter still has an item (this is the blocking mechanism). Similarly, the feedback arc which contains $p_{j2}$ prevents an item from entering machine $j$ if this one contains another item. The two places $p_{j2}$ and $p_{j3}$ are assumed to have zero holding times.
 
 Figure 7.3: Blocking after service
 
 [[figure: timed event graph for blocking after service, showing a chain of machine transitions, transport places, feedback arcs, and token-marked places]]
-
-with inter-input times $U(k)$: transitions $q_{j1}$ and $q_{j2}$ are associated with the behavior of machine $j$, with $j=1,\ldots,n$. Place $p_{j0}$, which precedes $q_{j1}$, represents the device for transporting items from machine $j-1$ to machine $j$. The holding times associated with these places (namely the transportation times) will be assumed to be identically equal to $e$. Transition $q_{j1}$ represents the admittance to machine $j$, and $q_{j2}$ the exit out of machine $j$. The holding times in $p_{j1}$ will be denoted $\alpha_j(k)$ and represent the processing time of the $k$-th item to enter machine $j$. Finally, the feedback arc which contains $p_{j+1,3}$ forbids one to send an item from machine $j$ to machine $j+1$ if the latter still has an item (this is the blocking mechanism). Similarly, the feedback arc which contains $p_{j2}$ prevents an item from entering machine $j$ if this one contains another item. The two places $p_{j2}$ and $p_{j3}$ are assumed to have zero holding times.
 
 All these variables are defined on the probability space $(\Omega,\mathbb{F},\mathbb{P},\theta)$, as well as the compatible initial lag times $v_j \in \mathbb{R}$, where $v_j$ is both the initial lag time of the token in $p_{j2}$, and the one of the token in $p_{j3}$.
 
@@ -13858,13 +13826,11 @@ Consider first the case when the reduced graph has a single source, namely $N_0=
 
 Consider now the case when the reduced graph has several sources, namely $N_0>1$. If the sources have different cycle times, it is clear that some of the ratios of the processes $x_j(k)$, $j\in\mathcal{V}_n$, $n=1,\ldots,N_0$, can neither be made stationary nor couple with a stationary sequence. Even if all these m.s.c.s.'s have the Lyapunov exponents, nothing general can be said about the stationarity of the variables $\delta_{ij}(k)$ for $j\in\mathcal{V}_n$, $i\in\mathcal{V}_m$, $m,n=1,\ldots,N_0$, $m\ne n$, as exemplified in the following simple situation.
 
-**Example 7.98** Consider a timed event graph with three recycled transitions $q_1$, $q_2$ and $t$ and five places $p_1$, $p_2$, $p'_1$, $p'_2$ and $r$. Place $p_i$ (respectively $r$) is the place associated with the recycling of $q_i$, $i=1,2$ (respectively $t$) and $p'_i$ is the place connecting $q_i$ to $t$ (see Figure 7.5). Within the terminology of Example 7.37, this system is a join queue with one server (transition $t$) and with two sources (transitions $q_1$ and $q_2$). This example can be seen as the simplest assembly problem in manufacturing: engines are produced by $q_1$ and car bodies by $q_2$, whereas $t$ is the assembly machine. With our terminology, we have two source m.s.c.s.'s $\mathcal{G}_i$, with $\mathcal{V}_i=\{q_i\}$ and $\mathcal{E}_i=(q_i,q_i)$, $i=1,2$, and one nonsource subgraph $\mathcal{G}_3$, with $\mathcal{V}_3=\{t\}$ and $\mathcal{E}_3=(t,t)$. Assume the holding times in $r$, $p'_1$ and $p'_2$ are zero and that the holding times in $p_1$ and $p_2$ are mutually independent i.i.d. sequences $\{\alpha_1(k)\}$ and $\{\alpha_2(k)\}$ with common mean $\lambda$. If the variables $\alpha_1(k)$ and $\alpha_2(k)$ are deterministic, the ratios $x_1(k+1)\phi x_2(k)$ (with obvious notation) are stationary
+**Example 7.98** Consider a timed event graph with three recycled transitions $q_1$, $q_2$ and $t$ and five places $p_1$, $p_2$, $p'_1$, $p'_2$ and $r$. Place $p_i$ (respectively $r$) is the place associated with the recycling of $q_i$, $i=1,2$ (respectively $t$) and $p'_i$ is the place connecting $q_i$ to $t$ (see Figure 7.5). Within the terminology of Example 7.37, this system is a join queue with one server (transition $t$) and with two sources (transitions $q_1$ and $q_2$). This example can be seen as the simplest assembly problem in manufacturing: engines are produced by $q_1$ and car bodies by $q_2$, whereas $t$ is the assembly machine. With our terminology, we have two source m.s.c.s.'s $\mathcal{G}_i$, with $\mathcal{V}_i=\{q_i\}$ and $\mathcal{E}_i=(q_i,q_i)$, $i=1,2$, and one nonsource subgraph $\mathcal{G}_3$, with $\mathcal{V}_3=\{t\}$ and $\mathcal{E}_3=(t,t)$. Assume the holding times in $r$, $p'_1$ and $p'_2$ are zero and that the holding times in $p_1$ and $p_2$ are mutually independent i.i.d. sequences $\{\alpha_1(k)\}$ and $\{\alpha_2(k)\}$ with common mean $\lambda$. If the variables $\alpha_1(k)$ and $\alpha_2(k)$ are deterministic, the ratios $x_1(k+1)\phi x_2(k)$ (with obvious notation) are stationary and finite whatever the initial condition. However, if the two sequences are made of exponentially distributed random variables with parameter $\lambda$, these ratios form a null recurrent Markov chain on $\mathbb{R}$ which admits no invariant measure with finite mass, so that they cannot be made stationary.
 
 Figure 7.5: Counterexample
 
 [[figure: timed event graph with recycled transitions $q_1$, $q_2$, and $t$, and places $p_1$, $p_2$, $p'_1$, $p'_2$, and $r$]]
-
-and finite whatever the initial condition. However, if the two sequences are made of exponentially distributed random variables with parameter $\lambda$, these ratios form a null recurrent Markov chain on $\mathbb{R}$ which admits no invariant measure with finite mass, so that they cannot be made stationary.
 
 This example can also be formulated as a nonautonomous system with a two-dimensional input vector $(u_1(k), u_2(k))$ whenever we remove the recycling place $p_i$ associated with transitions $q_i$, and replace it by an input function $u_i(k)$, $i=1,2$. In this formulation we see that in the exponential case (i.e. $u_1(k)$ and $u_2(k)$ are the epochs of two *independent* Poisson processes with the same intensity), the matrices $U_+(k)$ and $U_-(k)$ do not satisfy the assumptions of §7.4.4.1 (although the diagonal terms of these matrices are stationary and integrable, the nondiagonal terms do not couple with finite stationary processes). We see that in this case, our second-order theorems do not apply. ■
 
@@ -14853,13 +14819,11 @@ In fact, we proved the following and more general result.
 
 **Corollary 8.36** *If $\log(C_j(k))=Ck+o(k)$, then $\alpha\leq\inf\{c\mid M(c)+C<0\}$.*
 
-**Example 8.37 (Blocking queues in tandem)** Consider the example of Figure 8.2, which represents a line of processors with blocking before service, also called communication blocking in the exponential case. Let $n$ denote the number of processors, each of which is represented by a transition. In Figure 8.2, $n$ equals 4. The first processor (on the left of the figure) has an infinite buffer of items to serve. Between two successive processors, the buffer is of capacity one (which is captured by the fact that there are two tokens in any of the upper circuits originating from a processor). The processors are single servers with a FIFO discipline (which is captured by the lower
+**Example 8.37 (Blocking queues in tandem)** Consider the example of Figure 8.2, which represents a line of processors with blocking before service, also called communication blocking in the exponential case. Let $n$ denote the number of processors, each of which is represented by a transition. In Figure 8.2, $n$ equals 4. The first processor (on the left of the figure) has an infinite buffer of items to serve. Between two successive processors, the buffer is of capacity one (which is captured by the fact that there are two tokens in any of the upper circuits originating from a processor). The processors are single servers with a FIFO discipline (which is captured by the lower circuit associated with each transition). It is assumed that all transitions have exponentially distributed firing times with parameter 1. In this example, we have $N = 3$, $b(z) = (1-z)^{-1}$. The Cramer-Legendre transform of $b(z)$ is given by
 
 Figure 8.2: Communication blocking: 4 nodes, 1 buffer
 
 [[figure: communication-blocking event graph with four nodes and one buffer]]
-
-circuit associated with each transition). It is assumed that all transitions have exponentially distributed firing times with parameter 1. In this example, we have $N = 3$, $b(z) = (1-z)^{-1}$. The Cramer-Legendre transform of $b(z)$ is given by
 
 $$
 M(x) = \inf_{z\in[0,1)}(-zx-\log(1-z)).
@@ -15518,7 +15482,7 @@ from which the stationary distribution can be calculated: it is $(5/7\quad 1/7\q
 
 $$(0.8 \times 1 + 0.2 \times 1) \times 5/7 + (0.8 \times 1 + 0.2 \times 1)/7 + (0.8 \times 2 + 0.2 \times 2)/7 = 8/7.$$
 
-The results for varying $p$ are given in Figure 8.4 for all four routing schemes. Note
+The results for varying $p$ are given in Figure 8.4 for all four routing schemes. Note that the cycle times of routings one and three completely coincide. If one could choose among the routings, then routing 4 would be preferred since it has the least cycle time for any $p$-value. ■
 
 Table 8.4: Markov chain of the fourth routing scheme
 
@@ -15559,8 +15523,6 @@ Table 8.4: Markov chain of the fourth routing scheme
 Figure 8.4: Cycle times of the four routings
 
 [[figure: Line graph of cycle time versus $p$, with curves labeled routing 2, routings 1 and 3, and routing 4; routing 2 is highest, routings 1 and 3 coincide in the middle, and routing 4 is lowest.]]
-
-that the cycle times of routings one and three completely coincide. If one could choose among the routings, then routing 4 would be preferred since it has the least cycle time for any $p$-value. ■
 
 **Example 8.54 (Example of Parallel Computation Revisited)** The starting point for this subsection is Equation (1.33). This is a nonlinear equation which describes the evolution of the speed of a simple matrix multiplication on a wavefront array processor. Suppose that $\alpha_i, i = 1, 2$, are either 1 (ordinary multiplication) or 0 (multiplication by a 0 or a 1). Let $z(k)$ be defined as in Theorem 8.44. Using the same type of arguments as in the proof of this theorem, one shows that $z(k)$ is a Markov chain, provided that the random variables $\alpha_i(k)$ are independent.
 
@@ -17960,7 +17922,41 @@ $\leq_{icx}$ increasing convex ordering
 
 $[\leftarrow, x]$ closed lower set generated by $x$
 
-$[x, \rightarrow]$ closed upper set generated by $x$
+$[x, \rightarrow]$ closed upper set generated by $x$ $\operatorname{cof}_{ij}(A)$ cofactor of matrix $A$ associated with entry $(i, j)$  
+$A^\natural$ transpose of the matrix of cofactors of $A$  
+$\mathcal{P}$ in a Petri net, set of places  
+$\mathcal{Q}$ in a Petri net, set of transitions  
+$\mathcal{I}$ in a Petri net, set of input transitions  
+$\mu$ vector such that $\mu_i$ equals the number of tokens in place $i$ in the initial marking of a Petri net  
+$\alpha$ vector such that $\alpha_i$ is the holding time of place $i$ of a (timed) Petri net  
+$\beta$ vector such that $\beta_i$ is the firing time of transition $i$ of a (timed) Petri net  
+$w_i(j)$ lag times of the $j$-th initial token in place $p_i$  
+$v_j(k)$ see Equation (2.16)  
+$z_j(k)$ see Definition 2.61  
+$\mathcal{H}$ algebra of impulse responses  
+$\mathcal{S}$ algebra of shift-invariant impulse responses  
+$\hat{\mathcal{S}}$ algebra of nondecreasing shift-invariant impulse responses  
+$\mathcal{S}_{\mathrm{cx}}$ subset of convex elements of $\mathcal{S}$  
+$\mathcal{S}_{\mathrm{cv}}$ subset of concave elements of $\mathcal{S}$  
+$\mathcal{C}_{\mathrm{cx}}$ dioid of closed convex functions from $\mathbb{R}_{\max}$ into $\overline{\mathbb{R}}_{\max}$  
+$\mathcal{D}^{n \times n}$ dioid of $n \times n$ matrices with entries in $\mathcal{D}$  
+$\mathcal{D}^{\diamond}$ dioid closure of $\mathcal{D}$  
+$\mathcal{D}^{\star}$ rational closure of $\mathcal{D}$  
+$\mathcal{D}[\alpha]$ dioid of formal polynomials in $\alpha$ with coefficients in $\mathcal{D}$  
+$\mathcal{P}(\mathcal{D})$ dioid of polynomial functions over $\mathcal{D}$  
+$\mathcal{D}[[\alpha]]$ dioid of formal power series in $\alpha$ with coefficients in $\mathcal{D}$  
+$\mathcal{D}(\alpha)$ rational closure of $\mathcal{D} \cup \alpha$  
+$\mathcal{D}\{\alpha\}$ algebraic closure of $\mathcal{D} \cup \alpha$  
+$\mathcal{D}\{\alpha\}$ topological closure of $\mathcal{D} \cup \alpha$  
+$\mathcal{M}_{\min}^{\max}[[\gamma, \delta]]$ (pronounced ‘min max gamma delta’) the quotient of $\mathbb{B}[[\gamma, \delta]]$ by the equivalence relation $x \equiv y \Leftrightarrow \gamma^*(\delta^{-1})^*x = \gamma^*(\delta^{-1})^*y$  
+$(\Omega, \mathbb{F}, \mathbb{P})$ probability space  
+$\mathbb{F}$ $\sigma$-algebra in a probability space  
+$\mathbb{P}$ probability  
+$\mathbb{E}$ mathematical expectation  
+$\mathbb{M}_W$ see Equation (9.16)  
+$1_{\mathcal{A}}$ indicator function of subset (or event) $\mathcal{A}$  
+$Q_{m,\sigma}(x)$ quadratic form such that $\dot{Q}_{m,\sigma}(m) = 0$ and $\ddot{Q}_{m,\sigma}(x) = \sigma^{-1}$  
+$\mathcal{N}(m, \sigma)$ Gaussian law with mean $m$ and standard deviation $\sigma$
 
 | $\mathcal{D}_{\Pi}^{\natural}$ | $\mathcal{D}_{\Pi}^{\natural} = \{x \mid \Pi(x) = x\}$ |
 |---|---|
@@ -17998,42 +17994,6 @@ $[x, \rightarrow]$ closed upper set generated by $x$
 | $A'$ | transpose of matrix $A$ |
 | $A^*$ | if $A$ is a square matrix, $A^* = e \oplus A \oplus A^2 \oplus \cdots$ |
 | $A^+$ | if $A$ is a square matrix, $A^+ = AA^* = A \oplus A^2 \oplus \cdots$ |
-
-$\operatorname{cof}_{ij}(A)$ cofactor of matrix $A$ associated with entry $(i, j)$  
-$A^\natural$ transpose of the matrix of cofactors of $A$  
-$\mathcal{P}$ in a Petri net, set of places  
-$\mathcal{Q}$ in a Petri net, set of transitions  
-$\mathcal{I}$ in a Petri net, set of input transitions  
-$\mu$ vector such that $\mu_i$ equals the number of tokens in place $i$ in the initial marking of a Petri net  
-$\alpha$ vector such that $\alpha_i$ is the holding time of place $i$ of a (timed) Petri net  
-$\beta$ vector such that $\beta_i$ is the firing time of transition $i$ of a (timed) Petri net  
-$w_i(j)$ lag times of the $j$-th initial token in place $p_i$  
-$v_j(k)$ see Equation (2.16)  
-$z_j(k)$ see Definition 2.61  
-$\mathcal{H}$ algebra of impulse responses  
-$\mathcal{S}$ algebra of shift-invariant impulse responses  
-$\hat{\mathcal{S}}$ algebra of nondecreasing shift-invariant impulse responses  
-$\mathcal{S}_{\mathrm{cx}}$ subset of convex elements of $\mathcal{S}$  
-$\mathcal{S}_{\mathrm{cv}}$ subset of concave elements of $\mathcal{S}$  
-$\mathcal{C}_{\mathrm{cx}}$ dioid of closed convex functions from $\mathbb{R}_{\max}$ into $\overline{\mathbb{R}}_{\max}$  
-$\mathcal{D}^{n \times n}$ dioid of $n \times n$ matrices with entries in $\mathcal{D}$  
-$\mathcal{D}^{\diamond}$ dioid closure of $\mathcal{D}$  
-$\mathcal{D}^{\star}$ rational closure of $\mathcal{D}$  
-$\mathcal{D}[\alpha]$ dioid of formal polynomials in $\alpha$ with coefficients in $\mathcal{D}$  
-$\mathcal{P}(\mathcal{D})$ dioid of polynomial functions over $\mathcal{D}$  
-$\mathcal{D}[[\alpha]]$ dioid of formal power series in $\alpha$ with coefficients in $\mathcal{D}$  
-$\mathcal{D}(\alpha)$ rational closure of $\mathcal{D} \cup \alpha$  
-$\mathcal{D}\{\alpha\}$ algebraic closure of $\mathcal{D} \cup \alpha$  
-$\mathcal{D}\{\alpha\}$ topological closure of $\mathcal{D} \cup \alpha$  
-$\mathcal{M}_{\min}^{\max}[[\gamma, \delta]]$ (pronounced ‘min max gamma delta’) the quotient of $\mathbb{B}[[\gamma, \delta]]$ by the equivalence relation $x \equiv y \Leftrightarrow \gamma^*(\delta^{-1})^*x = \gamma^*(\delta^{-1})^*y$  
-$(\Omega, \mathbb{F}, \mathbb{P})$ probability space  
-$\mathbb{F}$ $\sigma$-algebra in a probability space  
-$\mathbb{P}$ probability  
-$\mathbb{E}$ mathematical expectation  
-$\mathbb{M}_W$ see Equation (9.16)  
-$1_{\mathcal{A}}$ indicator function of subset (or event) $\mathcal{A}$  
-$Q_{m,\sigma}(x)$ quadratic form such that $\dot{Q}_{m,\sigma}(m) = 0$ and $\ddot{Q}_{m,\sigma}(x) = \sigma^{-1}$  
-$\mathcal{N}(m, \sigma)$ Gaussian law with mean $m$ and standard deviation $\sigma$
 
 # Index
 

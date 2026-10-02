@@ -445,7 +445,7 @@ mw_{k-1}(2a), & \text{if } a \equiv 1, 4, 5, \text{ or } 7 \pmod{9},\\
 \end{cases}
 $$
 
-all clones of depth $k$ can be identified. In addition, $w_k^*(\cdot)$ and $mw_k(\cdot)$ are computed in $O(kR(k))$ operations from a hash table containing $w_{k-1}^*(\cdot)$ and
+all clones of depth $k$ can be identified. In addition, $w_k^*(\cdot)$ and $mw_k(\cdot)$ are computed in $O(kR(k))$ operations from a hash table containing $w_{k-1}^*(\cdot)$ and $mw_k(\cdot)$ for all clones of depth $k - 1$. In the actual computation, memory was exhausted by the hash table at $k = 21$, so $w_l^*(\cdot)$ and $mw_l(\cdot)$ for clones of depth $l \geq 21$ were recomputed as needed.
 
 TABLE 2.4. $R_l^k$-values
 
@@ -474,8 +474,6 @@ TABLE 2.4. $R_l^k$-values
 | 21 | 936690 | 1.924694 | 0 0 0 0 0 0 0 0 48 3484 31803 119644 218068 234608<br>174174 96573 41087 13352 3232 552 62 3 |
 | 22 | 1778360 | 1.923498 | 0 0 0 0 0 0 0 0 0 968 19569 115251 310107 442990<br>406347 270156 137515 54417 16579 3782 611 65 3 |
 | 23 | 3379372 | 1.922483 | 0 0 0 0 0 0 0 0 0 90 8687 86967 358136 717450 838789<br>673955 407052 191781 70974 20356 4391 673 68 3 |
-
-$mw_k(\cdot)$ for all clones of depth $k - 1$. In the actual computation, memory was exhausted by the hash table at $k = 21$, so $w_l^*(\cdot)$ and $mw_l(\cdot)$ for clones of depth $l \geq 21$ were recomputed as needed.
 
 The quantity $R(k)$ grows at a somewhat slower exponential growth rate than $2 \cdot 3^k$, which makes the computation feasible up to $k = 30$. By analogy with a branching process model in Lagarias and Weiss [7] one expects that there is a constant $\theta$ such that $R(k) = \theta^{k(1+o(1))}$ as $k \to \infty$, and empirically we estimate $1.87 < \theta < 1.92$. Here, the lower bound 1.87 comes from $R(k)^{1/(k+1)}$, which is monotonically increasing for $8 \leq k \leq 28$. Observe also that $R_l^k = 0$ for small values of $l$, which occurs because branching of the tree is unavoidable. By analogy with branching process models, one expects that there exists a positive constant $\phi$ such that $R_l^k = 0$ for $l < (\phi + o(1))k$ and $R_l^k > 0$ for $(\phi + o(1))k \leq l \leq k$, as $k \to \infty$.
 

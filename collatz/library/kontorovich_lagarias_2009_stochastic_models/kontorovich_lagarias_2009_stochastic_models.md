@@ -951,13 +951,11 @@ It asserts that extremal large deviation trajectories should approximate two lin
 
 ### 4.4. $3x+1$ RRW Model: Critique
 
-The $3x+1$ repeated random walk model has the feature that random walks for different $n$ are independent. However the actual $3x+1$ map certainly has a great deal of dependency built in, due to the fact that trajectories coalesce under forward iteration. For example, trajectories of numbers $8n+4$ and $8n+5$ always coalesce after $3$ iterations of $T$. After coalescence, the trajectories are completely correlated. In fact, the $3x+1$ Conjecture predicts that all trajectories of positive integers $n$ reach the orbit $\{1,2\}$ and then cycle, whence they all should coalesce into
+The $3x+1$ repeated random walk model has the feature that random walks for different $n$ are independent. However the actual $3x+1$ map certainly has a great deal of dependency built in, due to the fact that trajectories coalesce under forward iteration. For example, trajectories of numbers $8n+4$ and $8n+5$ always coalesce after $3$ iterations of $T$. After coalescence, the trajectories are completely correlated. In fact, the $3x+1$ Conjecture predicts that all trajectories of positive integers $n$ reach the orbit $\{1,2\}$ and then cycle, whence they all should coalesce into exactly two classes, namely those that reach $1$ in an odd number of iterations of $T$, and those that reach this orbit under an even number of iterations.
 
 Figure 4.4: Scaled trajectories of seeds $n$ from Table 3, plotted against the predicted trajectory. The trajectory of $n=27$ is thin, while the others are thick.
 
 [[figure: several thick colored jagged trajectories and one thin pale trajectory plotted against a dashed black predicted trajectory]]
-
-exactly two classes, namely those that reach $1$ in an odd number of iterations of $T$, and those that reach this orbit under an even number of iterations.
 
 For this reason, it is not apparent a priori whether the prediction in Conjecture 4.1 above of the constant $\gamma=\gamma_{RRW}$ is reasonable. Our faith in Conjecture 4.1 relies on the fact that first, the same prediction is made using a branching random walk model that incorporates dependency in the model, see Theorem 6.4 in §6, and second, on comparison with empirical data in Table 1.
 

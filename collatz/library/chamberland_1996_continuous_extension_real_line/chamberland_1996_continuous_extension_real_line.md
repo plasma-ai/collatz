@@ -39,13 +39,11 @@ The non-negative real axis $\mathbb{R}^+ = [0,\infty)$ is an invariant set for $
 
 By studying the map $f$, we shall determine not only some aspects of the asymptotic behaviour on $\mathbb{R}^+$, but also on $\mathbf{Z}^+$. Other work has been done in extending the map $T$ to the rationals with odd denominators and to the 2-adic integers (see for example [1], [13], [14], [15]), but these extensions are not compatible with the function $f$.
 
-One reason which seems to make the $3x+1$ problem so hard is the apparent randomness in the iterates for “large” initial values; whether an iterate bounces up or down seems difficult to determine. If this randomness was true, it would
+One reason which seems to make the $3x+1$ problem so hard is the apparent randomness in the iterates for “large” initial values; whether an iterate bounces up or down seems difficult to determine. If this randomness was true, it would support the conjecture, for then on average, one goes down by a factor of
 
 Figure 1: The function $f(x)$.
 
 [[figure: Graph of the function $f(x)$ together with a straight reference line.]]
-
-support the conjecture, for then on average, one goes down by a factor of
 
 $$
 \left(\frac{3}{2}\right)^{1/2}

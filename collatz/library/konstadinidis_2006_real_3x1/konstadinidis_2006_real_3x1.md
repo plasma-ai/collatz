@@ -190,9 +190,7 @@ n<l\log_{3}2.
 \tag{15}
 $$
 
-Since $\widetilde{\Omega}(x_0)=(x_0,x_1,\ldots,x_l=x_0)$ is both a $\widetilde{U}$-cycle and a rational Collatz cycle (of length $l$), it follows, for $i=0,1,\ldots,l$, that $q_i=\lfloor x_i\rfloor$ is even (odd) if, and only if, $c_i$ is odd (even). Thus, all $r_i=c_i-dq_i$ are odd, i.e., all $d-r_i$ are even. Now, think of $d-r_0,d-r_1,\ldots,d-r_l=d-r_0$ as being arranged
-
-(in this order) in a circular fashion and note that, for $i=0,1,\ldots,l$,
+Since $\widetilde{\Omega}(x_0)=(x_0,x_1,\ldots,x_l=x_0)$ is both a $\widetilde{U}$-cycle and a rational Collatz cycle (of length $l$), it follows, for $i=0,1,\ldots,l$, that $q_i=\lfloor x_i\rfloor$ is even (odd) if, and only if, $c_i$ is odd (even). Thus, all $r_i=c_i-dq_i$ are odd, i.e., all $d-r_i$ are even. Now, think of $d-r_0,d-r_1,\ldots,d-r_l=d-r_0$ as being arranged (in this order) in a circular fashion and note that, for $i=0,1,\ldots,l$,
 
 $$
 d-r_i=

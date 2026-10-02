@@ -281,15 +281,13 @@ In view of Figure 2, it appears that $\mathcal{H}_{\mu}$ contains an increasingl
 
 Table 1: List of the five smallest $\mu$-hits $(a,b,c)$, number of digits of $c$, quality $q$ and gain $g$.
 
-Table 1 gives the list of the five smallest $\mu$-hits, where the second one is the $abc$-hit with the highest known quality discovered by E. Reyssat [1, 3]. Much like the quality for
+Table 1 gives the list of the five smallest $\mu$-hits, where the second one is the $abc$-hit with the highest known quality discovered by E. Reyssat [1, 3]. Much like the quality for $abc$-hits, it may be relevant to define a specific metric for $\mu$-hits. We propose to use
 
 [^2]: The list of $\mu$-hits below $10^{18}$ is available at `https://www.ipgp.fr/~rozier/abc/mu_hits_1018.txt`.
 
 Figure 2: Log-log plot of the number $N$ of $\mu$-hits (blue), $abc$-hits (red) and good $abc$ triples (green) below $x$. The dashed line corresponds to the power law $N=(x/x_0)^\alpha$ with $\alpha=2/11$ and $x_0=1\,000$.
 
 [[figure: log-log plot with blue $\mu$-hits, red $abc$-hits, green good $abc$ triples, and a dashed power-law line]]
-
-$abc$-hits, it may be relevant to define a specific metric for $\mu$-hits. We propose to use
 
 $$g(a,b,c)=\log c-\mu(abc)$$
 
@@ -382,7 +380,7 @@ To conclude that statement 1 holds true, observe that $k(j-k)\leq\left(\frac{j}{
 
 Let us point out that Theorem 4.1 is of interest for two reasons. On the one hand, the effective bound (13) in statement 1 fully agrees with the expected bound (5) derived from Hypothesis 1.2 (LBH) when setting $C=1$. One may further verify that (13) is slightly stronger than (5) for $C=1$. On the other hand, Theorem 4.1 also provides a method based on the Collatz function for finding large $\mu$-hits.
 
-In Theorem 4.1, statement 2 seems unlikely to occur, except maybe on rare occasions in view of the low density expectations regarding $\mathcal{H}_{\mu}$, so that statement 1 should hold true in most cases. This prediction is straightforward to verify for Collatz sequences of various lengths $j$ by computing the $j$ elements of $\mathcal{N}(j)$. In practice, we conducted a
+In Theorem 4.1, statement 2 seems unlikely to occur, except maybe on rare occasions in view of the low density expectations regarding $\mathcal{H}_{\mu}$, so that statement 1 should hold true in most cases. This prediction is straightforward to verify for Collatz sequences of various lengths $j$ by computing the $j$ elements of $\mathcal{N}(j)$. In practice, we conducted a systematic search for all $j\leq 5\,000$. Due to the large size of the numbers considered, we used trial division to obtain a partial factorization with a size limit of $10^6$ on prime factors. Therefore, we possibly missed $\mu$-hits involving powers of large primes, although the probability is low. For all $5\,000<j\leq 30\,000$, we restricted the search to sequences for which equality holds in LBH with $C\geq 0$ (see Figure 1). Such a restriction should not affect the verification of statement 1, but we probably missed many $\mu$-hits for which equality holds in LBH with $C<0$.
 
 | $j$ | $k$ | digits | pow($A$) | pow($B$) | $q$ | $g$ | $C$ |
 |---|---|---|---|---|---|---|---|
@@ -413,8 +411,6 @@ In Theorem 4.1, statement 2 seems unlikely to occur, except maybe on rare occasi
 | $28\,107$ | $27\,795$ | $13\,351$ | $7^4$ | $5^3$ | $1.001$ | $0.721$ | $0.066$ |
 
 **Table 2:** For $\mu$-hits of the form $(1,3^kA,2^{j-k}B)$ related to Collatz, length $j$ of the corresponding sequence and index $k$ of its unique even term, number of digits of $2^{j-k}B$, prime powers in the factorization of $A$ and $B$, quality $q$ and gain $g$ of the triple, value of $C$ for which the equality holds in LBH on $j$ iterations.
-
-systematic search for all $j\leq 5\,000$. Due to the large size of the numbers considered, we used trial division to obtain a partial factorization with a size limit of $10^6$ on prime factors. Therefore, we possibly missed $\mu$-hits involving powers of large primes, although the probability is low. For all $5\,000<j\leq 30\,000$, we restricted the search to sequences for which equality holds in LBH with $C\geq 0$ (see Figure 1). Such a restriction should not affect the verification of statement 1, but we probably missed many $\mu$-hits for which equality holds in LBH with $C<0$.
 
 According to the computation results, inequality (13) is always satisfied in this range. Unexpectedly, we found a number of cases where statements 1 and 2 hold together. These cases are linked to a number of $\mu$-hits detailed in Table 2. Remarkably, the smallest triple referenced in this table is $\left(1,3^{16}\cdot 7,2^3\cdot 11\cdot 23\cdot 53^3\right)$, which is one of the $abc$-hit with the highest known quality (rank 22 by quality to date) discovered by A. Nitaj [1, 3, 12]. Moreover, bound (13) is very sharp (by less than 1%) for the second $\mu$-hit in Table 2.
 

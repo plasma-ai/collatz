@@ -907,9 +907,7 @@ L(P)&=\sum_{\sigma}\left|\prod_{i=1}^N\frac{(b_2r_{\sigma(i)}+b_1s_{\sigma(i)}-q
 \tag{5.7}
 $$
 
-Due to the definition of $g$ in (2.3), the integers $m_1,m_2$ and $g$ are coprime. We use (5.5) from Lemma 5.8 to estimate both $\sum_{i=1}^N l_i r_{\sigma(i)}$ and $\sum_{i=1}^N l_i s_{\sigma(i)}$ in (5.6). Denote by $V_1$
-
-(resp. $V_2$) the integral part of $M_1+G_1$ (resp. $M_2+G_2$), and by $U_1$ (resp. $U_2$) the smallest integer $\geq M_1-G_1$ (resp. $M_2-G_2$). Then
+Due to the definition of $g$ in (2.3), the integers $m_1,m_2$ and $g$ are coprime. We use (5.5) from Lemma 5.8 to estimate both $\sum_{i=1}^N l_i r_{\sigma(i)}$ and $\sum_{i=1}^N l_i s_{\sigma(i)}$ in (5.6). Denote by $V_1$ (resp. $V_2$) the integral part of $M_1+G_1$ (resp. $M_2+G_2$), and by $U_1$ (resp. $U_2$) the smallest integer $\geq M_1-G_1$ (resp. $M_2-G_2$). Then
 
 $$
 \gamma=P\left(\alpha_1^{p^\kappa},\alpha_2^{p^\kappa}\right)=\alpha_1^{p^\kappa V_1}\alpha_2^{p^\kappa V_2}\widetilde{P}\left(\frac{1}{\alpha_1^{p^\kappa}},\frac{1}{\alpha_2^{p^\kappa}}\right),

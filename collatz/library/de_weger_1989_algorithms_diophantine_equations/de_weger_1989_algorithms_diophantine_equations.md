@@ -1585,13 +1585,11 @@ $$
 
 We can now rewrite the algorithm in terms of $\underline{c}_i, d_i, \lambda_{i,j}$ in stead of $\underline{b}_i^*, B_i, \mu_{i,j}$, thus eliminating all non-integral rationals. We give this variant of the $L^3$-algorithm in Fig. 1. All the lines in this variant are evident from applying (3.13) and (3.14) to the corresponding lines in the original algorithm, except the lines (A), (B) and (C), which will be explained below.
 
-We added a few lines to the algorithm, in order to compute the matrix of the transformation from the initial to the reduced basis. Let $\mathcal{B}$ be the matrix with column vectors $\underline{b}_1, \ldots, \underline{b}_n$, the initial basis of the lattice $\Gamma$, which is the input for the algorithm. We say: $\mathcal{B}$ is the matrix associated to the basis $\underline{b}_1, \ldots, \underline{b}_n$. Let $\mathcal{C}$ be the matrix associated to the reduced
+We added a few lines to the algorithm, in order to compute the matrix of the transformation from the initial to the reduced basis. Let $\mathcal{B}$ be the matrix with column vectors $\underline{b}_1, \ldots, \underline{b}_n$, the initial basis of the lattice $\Gamma$, which is the input for the algorithm. We say: $\mathcal{B}$ is the matrix associated to the basis $\underline{b}_1, \ldots, \underline{b}_n$. Let $\mathcal{C}$ be the matrix associated to the reduced basis $\underline{c}_1, \dots, \underline{c}_n$, which the algorithm delivers as output. Then we define this transformation matrix $V$ by
 
 Figure 1. Variant of the $L^3$-algorithm.
 
 [[figure: boxed pseudocode listing for a variant of the $L^3$-algorithm.]]
-
-basis $\underline{c}_1, \dots, \underline{c}_n$, which the algorithm delivers as output. Then we define this transformation matrix $V$ by
 
 $$
 \mathcal{C} = \mathcal{B}\cdot V .
@@ -3234,7 +3232,9 @@ $$
 
 Figure 6. ALGORITHM P. (reduces given upper bounds for (4.1) if $\Delta > 0$).
 
-[[figure: boxed pseudocode for Algorithm P with input, output, initialization, and steps (i)–(vi)]] which contradicts our assumption. Thus, $m_i \leq g_i+s_{i,j}$ for $i=1,\ldots,s$.
+[[figure: boxed pseudocode for Algorithm P with input, output, initialization, and steps (i)–(vi)]]
+
+which contradicts our assumption. Thus, $m_i \leq g_i+s_{i,j}$ for $i=1,\ldots,s$.
 Then from Corollary 4.3 it follows that
 
 $$

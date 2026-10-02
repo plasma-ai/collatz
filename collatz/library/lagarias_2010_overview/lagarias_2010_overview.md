@@ -114,13 +114,11 @@ By the trajectory of $x$ under a function $T$, we mean the forward orbit of $x$,
 
 [[figure: line plot of the trajectory of n=649 on a standard vertical scale, with black points connected by a blue line]]
 
-To gain insight into a problem it helps to choose an appropriate scale for picturing it. Here it is useful to view long trajectories on a logarithmic scale, i.e., to plot $\log T^{(k)}(n)$ versus $k$. Figure 3.2 displays the iterates of $n_0=100\lfloor\pi 10^{35}\rfloor$ on such a scale. Using this scale we see a decrease at a certain geometric rate to the value of $1$, indicated by the trajectory having roughly a constant slope. This is characteristic of most long trajectories. As explained in §3.3 a probabilistic model predicts that most trajectories plotted on a logarithmic scale will stay close to a line of constant slope $-\frac{1}{2}\log\frac{3}{4}\sim -0.14384$, thus taking about $6.95212\log n$ steps to reach $1$. This
+To gain insight into a problem it helps to choose an appropriate scale for picturing it. Here it is useful to view long trajectories on a logarithmic scale, i.e., to plot $\log T^{(k)}(n)$ versus $k$. Figure 3.2 displays the iterates of $n_0=100\lfloor\pi 10^{35}\rfloor$ on such a scale. Using this scale we see a decrease at a certain geometric rate to the value of $1$, indicated by the trajectory having roughly a constant slope. This is characteristic of most long trajectories. As explained in §3.3 a probabilistic model predicts that most trajectories plotted on a logarithmic scale will stay close to a line of constant slope $-\frac{1}{2}\log\frac{3}{4}\sim -0.14384$, thus taking about $6.95212\log n$ steps to reach $1$. This line is pictured as the dotted line in Figure 3.2. This trajectory takes 529 steps to reach $n=1$, while the probabilistic model predicts about 600 steps will be taken.
 
 **Figure 3.2.** Trajectory of $n_0=100\lfloor\pi\cdot 10^{35}\rfloor$ plotted on a logarithmic vertical scale $y=\log T^{(x)}(n_0)$ (natural logarithm), $x$ an integer. The dotted line is a probability model prediction for a “random” trajectory for this size $N$.
 
 [[figure: A jagged blue trajectory descending toward zero, with a black dotted descending line.]]
-
-line is pictured as the dotted line in Figure 3.2. This trajectory takes 529 steps to reach $n=1$, while the probabilistic model predicts about 600 steps will be taken.
 
 On the other hand, plots of trajectories suggest that iterations of the $3x+1$ function also seem to exhibit pseudo-random features, i.e. the successive iterates of a random starting value seem to increase or decrease in an unpredictable manner. From this perspective there are some regularities of the iteration that appear (only) describable as statistical in nature: they are assertions about the majority of trajectories in ensembles of trajectories rather than about individual trajectories.
 

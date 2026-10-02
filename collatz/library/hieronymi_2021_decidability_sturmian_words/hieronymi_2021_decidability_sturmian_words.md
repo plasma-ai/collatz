@@ -109,9 +109,7 @@ We will also need to apply $\prec_{\text{lex}}$ and $\prec_{\text{colex}}$ to fi
 
 Let $\mathcal{A} = (Q, \Sigma, \Delta, I, F)$ be a Büchi automaton. Let $\sigma \in \Sigma^\omega$. A **run of $\sigma$ from $p$** is an infinite sequence $s$ of states in $Q$ such that $s_0 = p$, $(s_n, \sigma_n, s_{n+1}) \in \Delta$ for all $n < |\sigma|$. If $p \in I$, we say $s$ is a **run of $\sigma$**. Then $\sigma$ is **accepted by $\mathcal{A}$** if there is a run $s_0s_1 \cdots$ of $\sigma$ such that $\{n : s_n \in F\}$ is infinite. We call this run an **accepting run**. We let $L(\mathcal{A})$ be the set of words accepted by $\mathcal{A}$.
 
-If for every state $s$ in $\mathcal{A}$ there is a run of some string from an initial state through $s$ to an accept state, where $s$ is not the last state in the run, then we say $\mathcal{A}$ is **trim**. Every Büchi automaton has an equivalent trim automaton, which may be obtained simply by removing
-
-(possibly iteratively) every state failing this condition. There are other types of $\omega$-automata with different acceptance conditions, but in this paper we only consider Büchi automata.
+If for every state $s$ in $\mathcal{A}$ there is a run of some string from an initial state through $s$ to an accept state, where $s$ is not the last state in the run, then we say $\mathcal{A}$ is **trim**. Every Büchi automaton has an equivalent trim automaton, which may be obtained simply by removing (possibly iteratively) every state failing this condition. There are other types of $\omega$-automata with different acceptance conditions, but in this paper we only consider Büchi automata.
 
 Let $\Sigma$ be a finite alphabet. We say a subset $X \subseteq \Sigma^\omega$ is **$\omega$-regular** if it is recognized by some Büchi automaton. Let $u_1,\ldots,u_n \in \Sigma^\omega$. We define the **convolution** $c(u_1,\ldots,u_n)$ of $u_1,\ldots,u_n$ as the element of $(\Sigma^n)^\omega$ whose value at position $i$ is the $n$-tuple consisting of the values of $u_1,\ldots,u_n$ at position $i$. We say that $X \subseteq (\Sigma^\omega)^n$ is $\omega$-regular if $c(X)$ is $\omega$-regular.
 

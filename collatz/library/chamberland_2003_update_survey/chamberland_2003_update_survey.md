@@ -379,13 +379,11 @@ to find subsets $S \subset \mathbf{Z}^+$ such that proving the conjecture on $S$
 on $\mathbf{Z}^+$. It is obvious this holds if $S = \{x : x \equiv 3 \mod 4\}$ since numbers in  
 the other residue classes decrease after one or two iterations. Puddu[63](1986)  
 and Cadogan[19](1984) showed that this works if $S = \{x : x \equiv 1 \mod 4\}$.  
-The work of Böhm and Sontacchi[14](1978) implies that $m$ odd $T$-iterates of $x
+The work of Böhm and Sontacchi[14](1978) implies that $m$ odd $T$-iterates of $x equals $(3/2)^m(x + 1) - 1$, hence odds must eventually become even. Coupling this with the dynamics of integers in $\mathbf{Z}_4$ (see Figure 3b) implies both $S = \{x : x \equiv 1 \pmod{4}\}$ and $S = \{x : x \equiv 2 \pmod{4}\}$ are sufficient. Similarly, Figure 3a indicates $S = \{x : x \equiv 1 \pmod{3}\}$ or $S = \{x : x \equiv 2 \pmod{3}\}$ suffice. Andaloro[3](2000) has improved these to $S = \{x : x \equiv 1 \pmod{16}\}$. All of these sets have an easily computed positive density, the lowest being Andaloro’s set $S$ at $1/16$. Korec and Znam[40](1987) significantly improve this by showing the sufficiency of the set $S = \{x : x \equiv a \pmod{p^n}\}$ where $p$ is an odd prime, $a$ is a primitive root mod $p^2$, $p \nmid a$, and $n \in \mathbf{Z}^+$. This set has density $p^{-n}$ which can be made arbitrarily small. In a similar vein, Yang[88](1998) proved the sufficiency of the set
 
 Figure 3: Dynamics of Integers (a) mod 3 and (b) mod 4.
 
 [[figure: two directed graphs showing the dynamics of residue classes modulo 3 and modulo 4]]
-
-equals $(3/2)^m(x + 1) - 1$, hence odds must eventually become even. Coupling this with the dynamics of integers in $\mathbf{Z}_4$ (see Figure 3b) implies both $S = \{x : x \equiv 1 \pmod{4}\}$ and $S = \{x : x \equiv 2 \pmod{4}\}$ are sufficient. Similarly, Figure 3a indicates $S = \{x : x \equiv 1 \pmod{3}\}$ or $S = \{x : x \equiv 2 \pmod{3}\}$ suffice. Andaloro[3](2000) has improved these to $S = \{x : x \equiv 1 \pmod{16}\}$. All of these sets have an easily computed positive density, the lowest being Andaloro’s set $S$ at $1/16$. Korec and Znam[40](1987) significantly improve this by showing the sufficiency of the set $S = \{x : x \equiv a \pmod{p^n}\}$ where $p$ is an odd prime, $a$ is a primitive root mod $p^2$, $p \nmid a$, and $n \in \mathbf{Z}^+$. This set has density $p^{-n}$ which can be made arbitrarily small. In a similar vein, Yang[88](1998) proved the sufficiency of the set
 
 $$
 \left\{ n : n \equiv 3 + \frac{10}{3}(4^k - 1) \pmod{2^{2k+2}} \right\}
@@ -637,13 +635,11 @@ $$
 A_1 := \{1,2\}, \quad A_2 := \{1.192531907\ldots, 2.138656335\ldots\}.
 $$
 
-Chamberland conjectures that these are the only two attractive cycles of $f$ on $\mathbb{R}^+$. This is equivalent to the $3x+1$ problem. It is also shown that a monotonically increasing divergent orbit exists. Chamberland compactifies the map via the homeomorphism $\sigma(x) = 1/x$ on $[\mu_1,\infty)$ ($\mu_1$ is the first positive
+Chamberland conjectures that these are the only two attractive cycles of $f$ on $\mathbb{R}^+$. This is equivalent to the $3x+1$ problem. It is also shown that a monotonically increasing divergent orbit exists. Chamberland compactifies the map via the homeomorphism $\sigma(x) = 1/x$ on $[\mu_1,\infty)$ ($\mu_1$ is the first positive fixed point of the map $f$), yielding a dynamically equivalent map $h$ defined on $[0,\mu_1]$ as
 
 Figure 4: Julia set of Chamberland’s map extended to the complex plane
 
 [[figure: colored Julia set plot with black fractal structures and coordinate axes]]
-
-fixed point of the map $f$), yielding a dynamically equivalent map $h$ defined on $[0,\mu_1]$ as
 
 $$
 h(x) =

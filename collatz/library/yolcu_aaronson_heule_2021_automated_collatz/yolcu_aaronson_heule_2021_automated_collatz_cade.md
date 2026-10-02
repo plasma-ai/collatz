@@ -444,7 +444,7 @@ $$
 \end{aligned}
 $$
 
-Table 1 shows the parameters for the proofs that we found for the termination of each subsystem. For each rule $\ell \to r$ that is left out, we searched for a stepwise proof to show that $\mathcal{B}\setminus\{\ell \to r\}$ is terminating relative to $\mathcal{T}\setminus\{\ell \to r\}$ (freely utilizing weakly monotone
+Table 1 shows the parameters for the proofs that we found for the termination of each subsystem. For each rule $\ell \to r$ that is left out, we searched for a stepwise proof to show that $\mathcal{B}\setminus\{\ell \to r\}$ is terminating relative to $\mathcal{T}\setminus\{\ell \to r\}$ (freely utilizing weakly monotone algebras due to Lemma 4). Such a proof requires at most three steps since there are at most three rules in $\mathcal{B} \setminus \{\ell \rightarrow r\}$. On the table, we report the smallest parameters (in terms of matrix dimension) that work for all of these steps. As we already know that $\mathrm{SN}(\mathcal{T} \setminus \mathcal{B})$ holds (by Lemma 3), the interpretations found allow us to conclude the termination of each subsystem. This is not the only way to prove the terminations of the subsystems, however, we chose this uniform strategy for the sake of comparison.
 
 **Table 1.** Smallest proofs found for terminations of subsystems of $\mathcal{T}$ in under 120 seconds. The columns show the matrix dimension $d$ and the maximum number $v$ of distinct coefficients that appear in the matrices, along with the median time to find an entire termination proof across 10 repetitions for the fixed $d$ and $v$.
 
@@ -457,8 +457,6 @@ Table 1 shows the parameters for the proofs that we found for the termination of
 | $\triangleleft 1 \rightarrow \triangleleft ff$ | 3 | 3 | 1s | 3 | 4 | 1s | $t0 \rightarrow 1t$ | 4 | 3 | 2s | 3 | 4 | 1s |
 | $\triangleleft 2 \rightarrow \triangleleft ft$ | 4 | 4 | 8s | 4 | 3 | 4s | $t1 \rightarrow 2f$ | 5 | 2 | 1s | 4 | 3 | 1s |
 |  |  |  |  |  |  |  | $t2 \rightarrow 2t$ | 4 | 4 | 28s | 2 | 5 | 1s |
-
-algebras due to Lemma 4). Such a proof requires at most three steps since there are at most three rules in $\mathcal{B} \setminus \{\ell \rightarrow r\}$. On the table, we report the smallest parameters (in terms of matrix dimension) that work for all of these steps. As we already know that $\mathrm{SN}(\mathcal{T} \setminus \mathcal{B})$ holds (by Lemma 3), the interpretations found allow us to conclude the termination of each subsystem. This is not the only way to prove the terminations of the subsystems, however, we chose this uniform strategy for the sake of comparison.
 
 #### 4.4 Odd Trajectories
 
@@ -475,13 +473,11 @@ S(n) =
 \end{cases}
 $$
 
-$S$ is convergent if and only if $C$ (or $T$) is convergent, and the number of steps that $S$ takes to converge is between that of $T$ and $\operatorname{Syr}$. In a manner similar to before, we
+$S$ is convergent if and only if $C$ (or $T$) is convergent, and the number of steps that $S$ takes to converge is between that of $T$ and $\operatorname{Syr}$. In a manner similar to before, we can translate $S$ into a rewriting system $\mathcal{S} = \{ff\bullet \to 0\bullet, tf\bullet \to \bullet, t\bullet \to 2\bullet\} \cup \mathcal{X}$. Since we are working with odd numbers we used a new symbol $\bullet$ to mark the end of a string, viewed functionally as $\bullet(x) = 2x + 1$. Termination of the rewriting system $\mathcal{S}$ is equivalent to the convergence of $S$. Similar to $\mathcal{T}$, proving the termination of $\mathcal{S}$ is currently beyond our reach, although it may potentially be an easier path to the Collatz conjecture (compared to proving $SN(\mathcal{T})$). Failing to prove the termination of $\mathcal{S}$ itself, we considered the subsystems of $\mathcal{S}$ as we did for $\mathcal{T}$ in Section 4.3. With matrix/arctic interpretations, the terminations of all but two of the 11-rule subsystems of $\mathcal{S}$ were automatically proved. Despite devoting thousands of CPU hours, we were not able to find interpretations to prove that $\mathcal{S}_1 = \mathcal{S} \setminus \{ff\bullet \to 0\bullet\}$ or $\mathcal{S}_2 = \mathcal{S} \setminus \{tf\bullet \to \bullet\}$ is terminating, so we leave them as challenges for automated termination proving.
 
 **Fig. 1.** Transition graphs of the iterates in the Collatz trajectories across residue classes modulo 8 for the functions $C$ (left), $T$ (middle), $S$ (right). For each function $f$, the edge $u \to v$ is part of its transition graph if and only if there exists some $n \equiv u \pmod{8}$ such that $f(n) \equiv v \pmod{8}$. Bold edges indicate transitions where $f(n) > n$.
 
 [[figure: three transition graphs for the functions C, T, and S across residue classes modulo 8]]
-
-can translate $S$ into a rewriting system $\mathcal{S} = \{ff\bullet \to 0\bullet, tf\bullet \to \bullet, t\bullet \to 2\bullet\} \cup \mathcal{X}$. Since we are working with odd numbers we used a new symbol $\bullet$ to mark the end of a string, viewed functionally as $\bullet(x) = 2x + 1$. Termination of the rewriting system $\mathcal{S}$ is equivalent to the convergence of $S$. Similar to $\mathcal{T}$, proving the termination of $\mathcal{S}$ is currently beyond our reach, although it may potentially be an easier path to the Collatz conjecture (compared to proving $SN(\mathcal{T})$). Failing to prove the termination of $\mathcal{S}$ itself, we considered the subsystems of $\mathcal{S}$ as we did for $\mathcal{T}$ in Section 4.3. With matrix/arctic interpretations, the terminations of all but two of the 11-rule subsystems of $\mathcal{S}$ were automatically proved. Despite devoting thousands of CPU hours, we were not able to find interpretations to prove that $\mathcal{S}_1 = \mathcal{S} \setminus \{ff\bullet \to 0\bullet\}$ or $\mathcal{S}_2 = \mathcal{S} \setminus \{tf\bullet \to \bullet\}$ is terminating, so we leave them as challenges for automated termination proving.
 
 #### 4.5 Collatz Trajectories Modulo 8
 

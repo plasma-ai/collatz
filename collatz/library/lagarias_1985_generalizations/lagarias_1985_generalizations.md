@@ -94,13 +94,11 @@ We call the sequence of iterates $(n, T(n), T^{(2)}(n), T^{(3)}(n), \ldots)$ the
 
 (iii) *Divergent trajectory.* $\lim_{k \to \infty} T^{(k)}(n) = \infty$.
 
-The $3x + 1$ Conjecture asserts that all trajectories of positive $n$ are convergent. It is certainly true for $n > 1$ that $T^{(k)}(n) = 1$ cannot occur without some $T^{(k)}(n) < n$ occurring. Call the least
+The $3x + 1$ Conjecture asserts that all trajectories of positive $n$ are convergent. It is certainly true for $n > 1$ that $T^{(k)}(n) = 1$ cannot occur without some $T^{(k)}(n) < n$ occurring. Call the least positive $k$ for which $T^{(k)}(n) < n$ the *stopping time* $\sigma(n)$ of $n$, and set $\sigma(n) = \infty$ if no $k$ occurs with $T^{(k)}(n) < n$. Also call the least positive $k$ for which $T^{(k)}(n) = 1$ the *total stopping time* $\sigma_\infty(n)$ of $n$, and set $\sigma_\infty(n) = \infty$ if no such $k$ occurs. We may restate the $3x + 1$ Conjecture in terms of the stopping time as follows.
 
 FIG. 1. A portion of the Collatz graph of iterates of the function $T(n)$.
 
 [[figure: Directed Collatz graph with numbered vertices and arrows, showing branches merging into the cycle $1 \to 2 \to 1$.]]
-
-positive $k$ for which $T^{(k)}(n) < n$ the *stopping time* $\sigma(n)$ of $n$, and set $\sigma(n) = \infty$ if no $k$ occurs with $T^{(k)}(n) < n$. Also call the least positive $k$ for which $T^{(k)}(n) = 1$ the *total stopping time* $\sigma_\infty(n)$ of $n$, and set $\sigma_\infty(n) = \infty$ if no such $k$ occurs. We may restate the $3x + 1$ Conjecture in terms of the stopping time as follows.
 
 $3x + 1$ CONJECTURE (Second form). *Every integer $n \geq 2$ has a finite stopping time.*
 

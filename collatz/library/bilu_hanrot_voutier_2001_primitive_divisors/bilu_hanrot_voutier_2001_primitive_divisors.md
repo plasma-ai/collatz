@@ -185,7 +185,7 @@ In these terms, the previously mentioned results can be formulated as follows[^1
 
 **Theorem A (Carmichael, Ward)** *For $n>12$ there are no $n$-defective real Lucas and Lehmer pairs.*
 
-The situation is much more complicated for non-real Lucas and Lehmer pairs. “Nothing appears to be known about the intrinsic divisors of Lucas and Lehmer numbers when $\alpha$ and $\beta$ are complex,”— wrote Ward [42], p. 230, in 1955. Only in 1974 did Schinzel [34] prove the non-existence of $n$-defective Lucas and Lehmer pairs for $n$ exceeding an effectively computable absolute constant $n_0$. (Previously, Postnikova and Schinzel [31] did
+The situation is much more complicated for non-real Lucas and Lehmer pairs. “Nothing appears to be known about the intrinsic divisors of Lucas and Lehmer numbers when $\alpha$ and $\beta$ are complex,”— wrote Ward [42], p. 230, in 1955. Only in 1974 did Schinzel [34] prove the non-existence of $n$-defective Lucas and Lehmer pairs for $n$ exceeding an effectively computable absolute constant $n_0$. (Previously, Postnikova and Schinzel [31] did it with $n_0$ depending on $\alpha$ and $\beta$.) While Carmichael and Ward used skillful but, in principle, elementary arguments, Schinzel's proof relied upon deep tools of transcendence theory (Gelfond-Baker inequality).
 
 [^1]: In the introduction we number with letters (Theorem A, etc.) results that are only quoted but not proved in the present paper.
 
@@ -201,8 +201,6 @@ Table 1:
 | $13$ | $(1,-7)$ |
 | $18$ | $(1,-7)$ |
 | $30$ | $(1,-7)$ |
-
-it with $n_0$ depending on $\alpha$ and $\beta$.) While Carmichael and Ward used skillful but, in principle, elementary arguments, Schinzel's proof relied upon deep tools of transcendence theory (Gelfond-Baker inequality).
 
 Stewart [35] made Schinzel's result explicit by showing that $n_0=e^{452}4^{67}$ would do. This was improved to $n_0=2\cdot10^{10}$ in [39] and to $n_0=30030$ in [40]:
 
