@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity/grade
 title: "Grade: whole-statement fidelity audit of `Collatz.L315.claim` (claim L315)"
-desc: "Grade of the L315 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract and independence checks and the grader's own re-mapping and elaboration check; grade PASS, tier 2 asserted for L315 at bfff36c3 on the clean-gate and filing conditions it lists."
+desc: "Grade of the L315 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract and independence checks and the grader's own re-mapping and elaboration check; grade PASS, tier 2 asserted for L315 as of 2026-09-17T18:18:48Z on the clean-gate and filing conditions it lists."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -18,13 +18,12 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1.
   `collatz/theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   refutation-failed).
-- Subject: revision `bfff36c3` (`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`),
-  read at a clean read-only worktree of that revision. `lean/` subtree object
-  `d700c72a23bd29d940896ca10852f6a16a55ec95`; folder
-  `lean/Collatz/SpinePotential/L315_ReachingOneIffKills` tree object
-  `ec1e06f7d90ea3f3d4ded5fe8239ec02cc01f9f7`; toolchain
-  `leanprover/lean4:v4.32.0-rc1`; Mathlib pin
-  `79aee35d9696d759b73eed71d7dde666750bc35e`. All three identities the report
+- Subject: the paths named in the report as of 2026-09-17T18:18:48Z, read at a
+  clean read-only worktree of the repository as it stood at that time. Lean
+  identity confirmed: the `lean/` subtree and the folder
+  `lean/Collatz/SpinePotential/L315_ReachingOneIffKills` as they stood at that
+  time; toolchain `leanprover/lean4:v4.32.0-rc1`; Mathlib pin
+  `79aee35d9696d759b73eed71d7dde666750bc35e`. The Lean identities the report
   cites were recomputed and agree.
 
 ## Grade
@@ -149,33 +148,33 @@ card from the frozen source myself, not from the report's table.
   source change (report Finding 4; `lake build --no-build` reports
   `L527_G1TowerKill.Statement` out of date, and the Sep 17 changes to that
   file are header-comment only while `L527/Proof.lean` bodies changed), I
-  extracted `lean/` at `bfff36c3` with `git archive` into scratch, pointed it
-  at the already-built packages, and built
+  extracted `lean/` as it stood on 2026-09-17T18:18:48Z with `git archive`
+  into scratch, pointed it at the already-built packages, and built
   `Collatz.SpinePotential.L315_ReachingOneIffKills.Proof` and its chain from
   the frozen bytes (16 Collatz modules, build completed successfully). The
   same check against that fresh build produced byte-identical output. Finding
   4 is therefore closed for the L315 chain; the report's mitigation was sound.
-- Dependency reading at grading: the live ledger (main checkout HEAD =
-  `bfff36c3`) agrees with the frozen ledger: L25 proved, tier 2, no
-  `standing:` mark; L526, L527, L528, L529 open. The report's (e) reading is
-  correct: L526, L527, L528 enter as the named components of an equivalence and
-  L529 as definitional material, none as a premise; the only premise consumed
-  by the proof's validity is L25 at tier 2, and the kernel proof carries no
-  tier-0 load-bearing citation. The card and the Lean type expose that all
-  four component targets remain open.
+- Dependency reading at grading: the live ledger (the main checkout at the
+  same state, that of 2026-09-17T18:18:48Z) agrees with the frozen ledger: L25
+  proved, tier 2, no `standing:` mark; L526, L527, L528, L529 open. The
+  report's (e) reading is correct: L526, L527, L528 enter as the named
+  components of an equivalence and L529 as definitional material, none as a
+  premise; the only premise consumed by the proof's validity is L25 at tier 2,
+  and the kernel proof carries no tier-0 load-bearing citation. The card and
+  the Lean type expose that all four component targets remain open.
 
 ## Tier assertion and conditions
 
 Under the tier law (`wiki/anatomy.md`, Tiers), the kernel proof
 `Collatz.L315.claim` (allowed axiom set, no `sorry`, no `native_decide`) plus
 this graded independent whole-statement fidelity audit warrant **tier 2** for
-L315 at revision `bfff36c3`, on the following conditions:
+L315 as of 2026-09-17T18:18:48Z, on the following conditions:
 
 1. The clean-checkout Lean gate (`lake exe cache get && lake build && lake exe
-   audit --check` from a clean checkout of `bfff36c3`) is run by a non-author
-   at filing and passes. My targeted frozen-source build covers only the L315
-   chain, not the whole corpus or the manifest audit; it does not replace the
-   gate.
+   audit --check` from a clean checkout of the tree as it stood on
+   2026-09-17T18:18:48Z) is run by a non-author at filing and passes. My
+   targeted frozen-source build covers only the L315 chain, not the whole
+   corpus or the manifest audit; it does not replace the gate.
 2. The card's verification record cites this report and this grade by role
    and model (reviewer: fresh-context session, Claude Fable 5.1; grader:
    separately spawned fresh-context session, Claude Fable 5.1), the frozen
@@ -202,6 +201,6 @@ L527, L528, L529; `Proof.lean` of L315 (header, declaration-name listing, and
 the `claim` declaration); `lean/Manifest.json` claim entries; `lean-toolchain`,
 `lakefile.toml`, `lake-manifest.json`; Lake trace files under the worktree's
 ignored `.lake/build`; git history of the audited Lean sources up to
-`bfff36c3`. Nothing under the review worktree or the main checkout was
-created, edited or deleted; all scratch work lives under the grading
+2026-09-17T18:18:48Z. Nothing under the review worktree or the main checkout
+was created, edited or deleted; all scratch work lives under the grading
 scratchpad.

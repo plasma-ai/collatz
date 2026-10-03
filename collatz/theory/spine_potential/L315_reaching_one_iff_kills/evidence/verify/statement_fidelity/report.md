@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity/report
 title: "Whole-statement fidelity audit: `Collatz.L315.claim` against claim L315"
-desc: "Whole-statement fidelity audit of `Collatz.L315.claim` against the L315 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping in both directions, strengthening and weakening attacks, the axiom set and declaration type, shared-definition narrowing; verdict refutation-failed."
+desc: "Whole-statement fidelity audit of `Collatz.L315.claim` against the L315 statement field as of 2026-09-17T18:18:48Z, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping in both directions, strengthening and weakening attacks, the axiom set and declaration type, shared-definition narrowing; verdict refutation-failed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -21,16 +21,15 @@ section). The Lean statement renders the whole card statement faithfully.
   context; not the author of L315 or of any file read; read only the allowed set
   listed below (with the disclosed exceptions); no messages received or sent;
   no delegation.
-- Frozen subject revision: `bfff36c3` (full
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), checked out read-only at a
-  worktree whose `git status` was clean before and after the audit. The commit
-  resolves; every path below was read at that checkout.
-- Lean subject identity: `lean/` subtree object
-  `d700c72a23bd29d940896ca10852f6a16a55ec95`; folder
-  `lean/Collatz/SpinePotential/L315_ReachingOneIffKills` tree object
-  `ec1e06f7d90ea3f3d4ded5fe8239ec02cc01f9f7`; toolchain
-  `lean/lean-toolchain` = `leanprover/lean4:v4.32.0-rc1`; Mathlib pin in
-  `lean/lake-manifest.json` = `79aee35d9696d759b73eed71d7dde666750bc35e`.
+- Frozen subject: the paths named below as of 2026-09-17T18:18:48Z, checked
+  out read-only at a worktree of the repository as it stood at that time,
+  whose `git status` was clean before and after the audit. Every path below
+  was read at that checkout.
+- Lean subject identity at that time: the `lean/` subtree and the folder
+  `lean/Collatz/SpinePotential/L315_ReachingOneIffKills` as they stood on
+  2026-09-17T18:18:48Z; toolchain `lean/lean-toolchain` =
+  `leanprover/lean4:v4.32.0-rc1`; Mathlib pin in `lean/lake-manifest.json` =
+  `79aee35d9696d759b73eed71d7dde666750bc35e`.
   Declaration names in `lean/Manifest.json`: `Collatz.L315.statement` (role
   statement), `Collatz.L315.claim` (role claim); components
   `Collatz.L526.statement`, `Collatz.L527.statement`,
@@ -321,8 +320,8 @@ Outcome: nothing narrows the statement.
    `#print` run may have read an earlier build. Severity: informational. Not
    load-bearing: every printed body was compared with the frozen source and
    matched, and the frozen `lean/Manifest.json` independently records the same
-   statement and axioms at `bfff36c3`. I did not rebuild, because a build
-   writes under the read-only worktree.
+   statement and axioms as of 2026-09-17T18:18:48Z. I did not rebuild, because
+   a build writes under the read-only worktree.
 
 ## (b) Checklist verdicts
 
@@ -426,7 +425,7 @@ argmax of D3(x) is a pd time and the argument repeats from the next point, so
 every orbit has infinitely many pd times. A fidelity defect would have needed
 the Lean to quantify differently from the card, and it does not.
 
-## (e) Dependencies -- standing reading at `bfff36c3`
+## (e) Dependencies -- standing reading as of 2026-09-17T18:18:48Z
 
 From `collatz/standing.md` (and the matching `collatz/lemmas.md` rows):
 
@@ -469,9 +468,9 @@ off-by-one was found.
   read-only worktree. Every printed body matched the frozen source, and the
   frozen manifest agrees.
 - The scratch Lean file is not a durable evidence leg; its contents are
-  reproduced in Attack 3 so the check can be rerun from `lean/` at
-  `bfff36c3` with `lake env lean <file>` after `lake exe cache get && lake
-  build`.
+  reproduced in Attack 3 so the check can be rerun from `lean/` as it stood on
+  2026-09-17T18:18:48Z with `lake env lean <file>` after `lake exe cache get
+  && lake build`.
 - The card's Standing prose, Roadmap and Research were excluded and not
   checked; "verifier quotations" on the card are therefore outside this
   report.
@@ -487,6 +486,6 @@ Fresh context; role and model only (fresh-context session, Claude Fable 5.1);
 read only the allowed set, with the two disclosed expansions under
 Independence (the L529 `statement:` field; one-line grep fragments of card
 bodies); no messages exchanged with any agent or person; no delegation; the
-frozen subject at `bfff36c3` was unchanged throughout (clean `git status`
-before and after); nothing under the review worktree or the main checkout was
-created, edited or deleted.
+frozen subject of 2026-09-17T18:18:48Z was unchanged throughout (clean `git
+status` before and after); nothing under the review worktree or the main
+checkout was created, edited or deleted.

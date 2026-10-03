@@ -80,43 +80,43 @@ L528.statement)`: the equivalence between the charter conjecture and the
 conjunction of the L526, L527 and L528 statement shells. The independent
 whole-statement fidelity audit of that declaration is retained under
 [[theory/spine_potential/L315_reaching_one_iff_kills/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
-at subject revision bfff36c3 the reviewer (fresh-context session, Claude
-Fable 5.1; `report.md`) audited the declaration's type against this
-statement field with its `[map: C/T]` convention and the L526, L527 and
-L528 statement fields it names, and returned **refutation-failed** --
-"each of those four Lean statements renders its card statement faithfully
-under the `[map: C/T]` and `[map: T]` conventions with the corpus's C and
-T"; the grader (separately spawned fresh-context session, Claude Fable 5.1;
-`grade.md`) graded the report **PASS** and asserted tier 2 for L315 at
-that revision. The audit covered declaration types only; proof bodies rest
-on the kernel and the axiom audit. The reviewer read this card's front
-matter (then `tier: 2`) and the L315 ledger rows as commissioned, not the
-card body, and disclosed two read-set expansions — the L529 `statement:`
-field, and one-line grep fragments of card bodies, one of them the opener
-of this Standing paragraph as it then read, "Proved, holding at tier 2: the
-declaration named in the", the other a half-sentence of the L527 body; the
-grader weighed both as "Not a contamination": the L529 text "also appears
-in the L529 ledger row already in the set, so it added nothing", the
-Standing opener names "tier 2, which the front matter and ledger already
-state", and "Neither fragment carries a verdict, a review, or content the
-report relies on"; the record's filing page states the ruling. The
-non-author clean-checkout Lean gate ran at filing
-(`bash scripts/gate.sh --clean 5155ab64`, exit 0, `lean/` subtree identical
-to bfff36c3's). The warrant covers only the Lean tree that gate checked on
-2026-09-17. From 2026-09-19 to 2026-10-01 `lean/` changed only in the audit
-program, the gate and self-test scripts, the refusal fixtures and stamp, the
-manifest's compiler fields and one README under `lean/Collatz/G0Cycles`,
-none of them this claim's statement surface or import closure; no fresh
-non-author clean gate has checked the current tree. The statement text is
-unchanged since the reviewed revision; the lowering commit 5155ab64 changed
-only standing prose.
+as of 2026-09-17T18:18:48Z the reviewer (fresh-context session, Claude Fable
+5.1; `report.md`) audited the declaration's type against this statement field
+with its `[map: C/T]` convention and the L526, L527 and L528 statement fields
+it names, and returned **refutation-failed** -- "each of those four Lean
+statements renders its card statement faithfully under the `[map: C/T]` and
+`[map: T]` conventions with the corpus's C and T"; the grader (separately
+spawned fresh-context session, Claude Fable 5.1; `grade.md`) graded the
+report **PASS** and asserted tier 2 for L315 at that revision. The audit
+covered declaration types only; proof bodies rest on the kernel and the axiom
+audit. The reviewer read this card's front matter (then `tier: 2`) and the
+L315 ledger rows as commissioned, not the card body, and disclosed two
+read-set expansions — the L529 `statement:` field, and one-line grep
+fragments of card bodies, one of them the opener of this Standing paragraph
+as it then read, "Proved, holding at tier 2: the declaration named in the",
+the other a half-sentence of the L527 body; the grader weighed both as "Not a
+contamination": the L529 text "also appears in the L529 ledger row already in
+the set, so it added nothing", the Standing opener names "tier 2, which the
+front matter and ledger already state", and "Neither fragment carries a
+verdict, a review, or content the report relies on"; the record's filing page
+states the ruling. The non-author clean-checkout Lean gate ran at filing
+(`bash scripts/gate.sh --clean` on the filing tree of 2026-09-17T20:31:07Z,
+exit 0, its `lean/` subtree identical to that of 2026-09-17T18:18:48Z). The
+warrant binds to the clean gate over the default branch's Lean tree as it
+stood on 2026-09-17T20:31:07Z and covers only that tree. From 2026-09-19 to
+2026-10-01 `lean/` changed only in the audit program, the gate and self-test
+scripts, the refusal fixtures and stamp, the manifest's compiler fields and
+one README under `lean/Collatz/G0Cycles`, none of them this claim's statement
+surface or import closure; no fresh non-author clean gate has checked the
+current tree. The statement text is unchanged since the reviewed revision;
+the lowering change of 2026-09-17T20:31:07Z changed only standing prose.
 Dependency reading at filing: L25, consumed only through its kernel
 declaration `Collatz.L25.claim` in the proof, read proved, tier 0 at
-filing (lowered at 5155ab64 for want of its own retained fidelity record)
-and reads proved, tier 1 in the live ledger on its filed refutation
-review, its own fidelity record still owed; the same gate kernel-checks
-that declaration, and the tier-2 tree rests on the kernel proof and the
-fidelity audit, not on L25's card tier.
+filing (lowered on 2026-09-17T20:31:07Z for want of its own retained fidelity
+record) and reads proved, tier 1 in the live ledger on its filed refutation
+review, its own fidelity record still owed; the same gate kernel-checks that
+declaration, and the tier-2 tree rests on the kernel proof and the fidelity
+audit, not on L25's card tier.
 The four component targets it relates -- the charter conjecture and the
 three kills -- all remain open; the tier is the equivalence's, never
 theirs.
@@ -131,7 +131,7 @@ chapter's three kill shells, which stay open by design]].
 - [x] The equivalence proved: `Collatz.L315.claim` is kernel-proved and
   passes the axiom audit.
 - [x] Tier 2: the independent whole-statement fidelity audit of
-  `Collatz.L315.claim` at subject revision bfff36c3 -- the reviewer's
+  `Collatz.L315.claim` as of 2026-09-17T18:18:48Z -- the reviewer's
   report (refutation-failed), the separate grader's grade (PASS, tier 2
   asserted) and the non-author clean-checkout Lean gate at filing -- is
   filed under `evidence/verify/statement_fidelity/`.

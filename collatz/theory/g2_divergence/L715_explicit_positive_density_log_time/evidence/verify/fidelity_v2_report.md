@@ -40,24 +40,23 @@ The publication edits are limited to:
 - Distinguishing private historical log references from retained source evidence, linking the
   reconstructed earlier source, and pointing historical rerun instructions to the controlling
   retained reproduction procedure.
-- Identifying the frozen subject, the submitted report and the examined inputs by revision and
-  repository path in place of the file digests the submitted report carried; the retained assets
-  under `../assets/fidelity_v2/` are the preserved reviewed bytes. In the same edition the
-  inventory `subject.json` and the assets `native/manifest-L715.json`, `paper-identity.json` and
+- Identifying the frozen subject, the submitted report and the examined inputs by repository path
+  and date in place of the file digests the submitted report carried; the retained assets under
+  `../assets/fidelity_v2/` are the preserved reviewed bytes. In the same edition the inventory
+  `subject.json` and the assets `native/manifest-L715.json`, `paper-identity.json` and
   `source/excerpt-index.json` were edited to remove digest members, and the reproduction helpers
   `independent/source-manifest.json`, `independent/README.md` and `independent/reproduce.py` were
-  edited to drop their per-file digests and the digest check that read them; every other
-  preserved asset is byte-identical to the filed file, except that the nine governing-policy
-  pages, byte-identical to the committed files at the native source revision, are cited by
-  revision and path in `subject.json` instead of being kept as copies, and two comment spellings
-  in `independent/Fidelity.lean` and `independent/FidelitySpec.lean` are written in American
-  English under convention 9 with no declaration changed; the mathematical fields of the four
-  edited subject files (byte ranges, statement digests, identity fields) are unchanged.
+  edited to drop their per-file digests and the digest check that read them; every other preserved
+  asset is byte-identical to the filed file, except that the nine governing-policy pages,
+  byte-identical to the committed files as they stood on 2026-09-07T12:32:13Z, are cited by path and
+  date in `subject.json` instead of being kept as copies, and two comment spellings in
+  `independent/Fidelity.lean` and `independent/FidelitySpec.lean` are written in American English
+  under convention 9 with no declaration changed; the mathematical fields of the four edited subject
+  files (byte ranges, statement digests, identity fields) are unchanged.
   `native/manifest-L715.json` is the L715 row of `lean/Manifest.json` as `lake exe audit --emit`
-  wrote it at the native source revision
-  `f5da34aad648e87bf63875d61a35beeaa56bf428`; its `statement.sha256` and
-  `statement.sha256Unfolded` fingerprints are that tool's own output for the audited statement
-  and are kept as part of the reviewed subject.
+  wrote it at the native source state of 2026-09-07T12:32:13Z; its `statement.sha256` and
+  `statement.sha256Unfolded` fingerprints are that tool's own output for the audited statement and
+  are kept as part of the reviewed subject.
 
 The mathematical restatement, checklist findings, correspondence calculations, attacks,
 consequence analysis, verdict, keeper-check descriptions, and limitations are retained.
@@ -76,14 +75,13 @@ are interpreted through the publication notes and do not promise absent files in
   (commission "L715 independent fidelity commission"). Not a tier-1 proof audit; not a focused
   decision review; no tier is asserted here and this report is not self-graded.
 - **Frozen subject.** Review revision `f1f9195dffcd7b88641c4eb84eb7f0cfb2247aa6` (external
-  validation commit), parent = native source revision `f5da34aad648e87bf63875d61a35beeaa56bf428`,
-  source tree `6ecaf96bddf8da2efa1067fbdeaaf3a63e29087b` (identities confirmed by the reviewer).
+  validation commit), parent = the native source as it stood on 2026-09-07T12:32:13Z (identities
+  confirmed by the reviewer).
   The review revision is not in this repository's history; the native source revision is. The
   exact reviewed pages are preserved as plain files under `../assets/fidelity_v2/`, listed by
   asset path and original path in the [subject inventory](../assets/fidelity_v2/subject.json);
-  the governing-policy pages it lists are the committed files at the native source revision,
-  cited by revision and path. The four digest-member edits are disclosed in the publication
-  notes above.
+  the governing-policy pages it lists are the committed files as they stood on 2026-09-07T12:32:13Z,
+  cited by path and date. The four digest-member edits are disclosed in the publication notes above.
   The reviewer reported extracting 32 explicit paths from that revision; every one of the 31
   allowed inventory entries was byte-identical to the frozen asset. The excluded `record/`
   entry was absent from the reviewer's extraction, and the supplied mathematical inputs were
@@ -118,7 +116,7 @@ are interpreted through the publication notes and do not promise absent files in
 - **Communication and reading isolation.** The reviewer reported an initially empty subscription
   list and no inbound message, ruling, or steering. No web access, other worktree, sibling verdict,
   author plan, or author narrative was read.
-- **Allowed material actually read.** Governing policy pages at revision `f5da34aa`:
+- **Allowed material actually read.** Governing policy pages as they stood on 2026-09-07T12:32:13Z:
   `README.md`, `campaign/AGENTS.md`, `wiki/verification.md` (full), `wiki/anatomy.md` (full),
   `campaign/guides/verification.md` (full), `lean/README.md` (full), `wiki/lean_authoring.md`
   section "Statement fidelity and data discipline" only (plus its heading list),

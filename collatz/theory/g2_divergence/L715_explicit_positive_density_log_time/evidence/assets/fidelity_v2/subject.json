@@ -2,7 +2,7 @@
   "schema": "collatz.fidelity.subject.v1",
   "claim_id": "L715",
   "scope": "Whole-statement native/prose/source-expression fidelity, including fixed constants and same-constant weaker public clock; not an independent analytic proof audit.",
-  "source_commit": "f5da34aad648e87bf63875d61a35beeaa56bf428",
+  "source_date": "2026-09-07T12:32:13Z",
   "native_claim_declaration": "Collatz.L715.claim",
   "native_statement_declaration": "Collatz.L715.statement",
   "manifest_dependencies": [],
@@ -125,55 +125,55 @@
     },
     {
       "original_path": "AGENTS.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:AGENTS.md",
+      "cited_at": "AGENTS.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "README.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:README.md",
+      "cited_at": "README.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "campaign/AGENTS.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:campaign/AGENTS.md",
+      "cited_at": "campaign/AGENTS.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "campaign/guides/verification.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:campaign/guides/verification.md",
+      "cited_at": "campaign/guides/verification.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "lean/README.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:lean/README.md",
+      "cited_at": "lean/README.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "wiki/anatomy.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/anatomy.md",
+      "cited_at": "wiki/anatomy.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "wiki/approach_vetting.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/approach_vetting.md",
+      "cited_at": "wiki/approach_vetting.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "wiki/lean_authoring.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/lean_authoring.md",
+      "cited_at": "wiki/lean_authoring.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
     {
       "original_path": "wiki/verification.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:wiki/verification.md",
+      "cited_at": "wiki/verification.md as it stood on 2026-09-07T12:32:13Z",
       "kind": "governing-policy",
       "reviewer_allowed": true
     },
@@ -242,9 +242,8 @@
     {
       "original_path": "CLAUDE.md",
       "target_path": "AGENTS.md",
-      "cited_at": "git show f5da34aad648e87bf63875d61a35beeaa56bf428:AGENTS.md"
+      "cited_at": "AGENTS.md as it stood on 2026-09-07T12:32:13Z"
     }
   ],
-  "governing_policy_note": "The nine governing-policy pages the reviewer read are byte-identical to the committed files at source_commit, which is in this repository's history, so they are cited by revision and path (cited_at) and no snapshot is kept; snapshots are reserved for reviewed bytes that were never committed.",
-  "source_tree": "6ecaf96bddf8da2efa1067fbdeaaf3a63e29087b"
+  "governing_policy_note": "The nine governing-policy pages the reviewer read are byte-identical to the committed files as they stood at source_date, which is in this repository's history, so they are cited by path and date (cited_at) and no snapshot is kept; snapshots are reserved for reviewed bytes that were never committed."
 }

@@ -102,13 +102,17 @@ claimed.
 
 The [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/fidelity_v2_graded|independently graded whole-statement fidelity assessment]]
 records a pass, and its grader recommends tier 2 together with the successful
-non-author clean-checkout kernel gate; once a non-author ran that gate on the
-repository revision that landed the native fidelity files, this card applied
-the grader's recommendation as the tier assertion it cites. Its constant
-comparison is an independent symbolic derivation; the retained Lean statement
-checks keep the two constant-equality hypotheses explicit. The assessment and
-its exact inputs are retained, together with the record of that gate. That
-gate ran on 2026-09-07 and the warrant covers only the Lean tree it checked.
+non-author clean-checkout kernel gate; once a non-author ran that gate over
+the default branch's Lean tree as it stood on 2026-09-07T16:43:09Z, the tree
+that landed the native fidelity files, this card applied the grader's
+recommendation as the tier assertion it cites. Its constant comparison is an
+independent symbolic derivation; the retained Lean statement checks keep the
+two constant-equality hypotheses explicit. The assessment and its exact inputs
+are retained, together with the record of that gate. The warrant binds to that
+filing gate over the default branch's Lean tree as it stood on
+2026-09-07T16:43:09Z and covers only that tree; the grader's earlier clean
+gate, over the Lean tree as it stood on 2026-09-07T12:32:13Z, is supporting
+history.
 From 2026-09-08 to 2026-10-01 `lean/` changed in comments of 36 of this
 claim's modules (`FidelitySpec.lean` among them) and, outside the claim, in
 tooling and other claims; the statement, constants, `Fidelity.lean`,
