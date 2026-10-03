@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/report
 title: Refutation-charge whole-claim review of L329 (in-block dwell rigidity)
 desc: |
-  Refutation-charge whole-claim review of L329 at revision 01e88d5a0 by a
+  Refutation-charge whole-claim review of L329 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): twelve attacks with runnable
   exact-arithmetic legs (block-exhaustive pinning, Lemma T by inverse
   construction, the constants to j = 3000, the orbit-level law on every odd
@@ -25,9 +25,9 @@ updated: 2026-09-18T11:30:00Z
   context; not the author; no collaborator role; read only the frozen
   extraction, the shared package `tools/`, and the two law pages named in the
   assignment; received no messages; delegated nothing.
-- Frozen subject revision: `01e88d5a0` (a read-only worktree at that revision
-  resolves to `01e88d5a0095d98557da460abc3b43cf79eda510`; its working tree
-  was clean).
+- Frozen subject: the paths named below as of 2026-09-18 (a read-only
+  worktree of the repository as it stood on that date; its working tree was
+  clean).
 - Extraction folder read: a frozen extraction folder in scratch, not filed,
   containing `PREPARER_NOTE.md`, `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `premises/L325_statement.md`,
@@ -47,9 +47,9 @@ updated: 2026-09-18T11:30:00Z
   - `collatz/standing.md` rows for L325 and L329 (as `standing_rows.md`);
   - `tools/__init__.py`, `tools/core/harness.py` (`Checker`,
     `evidence_parser`), `tools/core/maps.py` (`syr_step`),
-    `tools/core/dyadic.py` (`v2`), all at `01e88d5a0`.
+    `tools/core/dyadic.py` (`v2`), all as of 2026-09-18.
 - Law pages read: `wiki/verification.md` (whole page) and the `## Tiers`
-  section of `wiki/anatomy.md`, both at `01e88d5a0`.
+  section of `wiki/anatomy.md`, both as of 2026-09-18.
 - Not read: the L329 card file itself, any other card, any research page
   (including the door page the proof links), any `evidence/verify/` folder,
   any review or grade, L320, and nothing was searched for in the tree beyond
@@ -388,7 +388,7 @@ margin rather than a hidden deficit.
 
 ## (e) Dependencies
 
-Cited premises and their standing at 01e88d5a0 from `standing_rows.md`:
+Cited premises and their standing as of 2026-09-18 from `standing_rows.md`:
 
 - L325 (divclose equivalence package): status proved, tier 0, Lean
   declaration `Collatz.L325.claim` listed. Cited by the proof as "ambient
@@ -462,13 +462,14 @@ before the tier is asserted; the mathematics of the statement stands.
 - Read only: the extraction folder listed above, `tools/__init__.py`,
   `tools/core/harness.py`, `tools/core/maps.py`, `tools/core/dyadic.py`,
   `wiki/verification.md`, and the `## Tiers` section of `wiki/anatomy.md`,
-  all in the read-only worktree at `01e88d5a0`. No card, research page,
-  `evidence/verify/` folder, review or grade was opened; the only tree
-  search was `grep` for the three imported definition names inside `tools/`.
-- The frozen subject stayed unchanged: the worktree HEAD resolves to
-  `01e88d5a0095d98557da460abc3b43cf79eda510` with a clean status, and the
-  preparer note states the extraction bytes match `git show 01e88d5a0:<path>`
-  except for the one omitted `evidence/verify/` paragraph.
+  all in the read-only worktree of the repository as it stood on 2026-09-18.
+  No card, research page, `evidence/verify/` folder, review or grade was
+  opened; the only tree search was `grep` for the three imported definition
+  names inside `tools/`.
+- The frozen subject stayed unchanged: the worktree held the repository as it
+  stood on 2026-09-18 with a clean status, and the preparer note states the
+  extraction bytes match the frozen paths of that date except for the one
+  omitted `evidence/verify/` paragraph.
 - No messages were received or sent; no delegation; no excluded
   communication or search exposure occurred.
 - Nothing under the read-only worktree or the main checkout was edited,

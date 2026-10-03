@@ -1,21 +1,18 @@
 {
-  "description": "Exact historical pages of the L341 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
-  "source_revision": "ad19553d879e3e6fa09c922a75dd2da959ef9a69",
+  "description": "Exact historical pages of the L341 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source text of 2026-07-27 is not in the repository's history; these plain-file copies preserve the reviewed claim card, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_date": "2026-07-27",
   "files": [
     {
       "asset": "_index.md.txt",
-      "source_path": "math/g2_divergence/div/L341_spray_window_census/_index.md",
-      "git_blob": "d9d5133b67b5922cd73cf3511391f7b64b208b3c"
+      "source_path": "math/g2_divergence/div/L341_spray_window_census/_index.md"
     },
     {
       "asset": "evidence__index.md.txt",
-      "source_path": "math/g2_divergence/div/L341_spray_window_census/evidence/_index.md",
-      "git_blob": "2294417c61e14468dbaa7d280107a6d26f55c9f0"
+      "source_path": "math/g2_divergence/div/L341_spray_window_census/evidence/_index.md"
     },
     {
       "asset": "evidence_main.py.txt",
-      "source_path": "math/g2_divergence/div/L341_spray_window_census/evidence/main.py",
-      "git_blob": "5dd57ad3488132c9833d186013c1ae775ad75900"
+      "source_path": "math/g2_divergence/div/L341_spray_window_census/evidence/main.py"
     }
   ]
 }

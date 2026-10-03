@@ -95,7 +95,7 @@ hypothesis, so the forward composition gives the tame-face exclusion;
 the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
 spells out this use of L683 (tier 0, kernel-checked) and L325(e) (tier 1
-on the record below; it read tier 0 at 01e88d5a0).
+on the record below; it read tier 0 as of 2026-09-18T09:03:29Z).
 The CONVERSE remains unproved by this claim: the recorded dip-profile
 caveat concerns an infinite reciprocal sum through dips of size
 ~ p log p at odd-step time p while never being W-tame. That hypothetical
@@ -191,12 +191,12 @@ and `OddPointFullOrbit.lean` (the full-orbit reciprocal mass reduces to the
 odd-point mass).
 
 The whole statement survived an independent fresh-context refutation-charge
-review at revision `01e88d5a0` (reviewer: fresh-context session, Claude
+review as of 2026-09-18T09:03:29Z (reviewer: fresh-context session, Claude
 Fable 5.1; verdict **refutation-failed**), graded **PASS** by a separately
 spawned fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths (the statement field
+whose filing page names the subject by date and paths (the statement field
 with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py`, this claim's row of
 `collatz/standing.md` and `tools/` at that revision), the reviewer and the
@@ -243,26 +243,26 @@ of a graded record of its own) (Finding 5); the bare rerun line in
 grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field with its Conventions and Scope
 paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stand at `01e88d5a0`. The
+`evidence/main.py` as they stood on 2026-09-18T09:03:29Z. The
 current text differs from the reviewed text in four places, none
 mathematical: the Scope paragraph's tier remark on L325(e) and the
 Conventions paragraph's tier remark on L63, two of the three tier remarks
 the commissioning extraction redacted from the reviewer's subject, now read
 tier 1 (the L63 remark since L63's own acceptance was filed under its
 `evidence/verify/`), and [_proof.md](_proof.md) carries the gloss just
-described, appended at `c4f6a0b77`, the commit that filed this record; the
-statement field and `evidence/main.py` are byte-identical to `01e88d5a0`,
-and every reviewed sentence of `evidence/_index.md` is unchanged (its
-`evidence/verify/` link row, which the extraction omitted, is regenerated).
-The fourth place, since 2026-10-02: the Scope paragraph's gloss of L683's
-tier reads tier 0, kernel-checked, where the reviewed text read tier 2,
-recording the live standing of the floor premise that sentence composes
-with; the gloss is not examined mathematics, and the grade is not
-conditional on it.
-The proof consumes no claim as a premise (`depends_on: []`, confirmed by the
-review's dependency reading, which classified the mentions of L92, L326,
-L683 and L63 as none of them load-bearing), so no premise's later standing
-can make this acceptance stale. The filed acceptance of
+described, appended on 2026-09-18T12:20:51Z, when this record was filed; the
+statement field and `evidence/main.py` are byte-identical to their text of
+2026-09-18T09:03:29Z (still so on 2026-10-02), and every reviewed sentence of
+`evidence/_index.md` is unchanged (its `evidence/verify/` link row, which the
+extraction omitted, is regenerated). The fourth place, since 2026-10-02: the
+Scope paragraph's gloss of L683's tier reads tier 0, kernel-checked, where the
+reviewed text read tier 2, recording the live standing of the floor premise
+that sentence composes with; the gloss is not examined mathematics, and the
+grade is not conditional on it. The proof consumes no claim as a premise
+(`depends_on: []`, confirmed by the review's dependency reading, which
+classified the mentions of L92, L326, L683 and L63 as none of them
+load-bearing), so no premise's later standing can make this acceptance stale.
+The filed acceptance of
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]],
 written conditional on six premises standing at tier at least 1, names this
 claim among them and reads this record; the order is L325, then L647, recorded
@@ -273,8 +273,8 @@ face; the statement field with its Conventions and Scope paragraphs, the proof
 and the evidence were unchanged by that rewrite, which the review of
 2026-09-18 postdates.
 
-History by revision: the row read tier 1 at 6c1c2eefb and was lowered to
-tier 0 at a9fa24a6a for want of a retained report or grade; it returns to
+History by date: the row read tier 1 on 2026-09-17 and was lowered to tier 0
+on 2026-09-18T00:26:09Z for want of a retained report or grade; it returns to
 tier 1 on the record above. An earlier fresh-context refutation review, of
 which only the harness is retained, is described here as having matched the
 statement clause-for-clause to the row of record (the deliberate (d) skip
@@ -305,8 +305,8 @@ the author-recorded statement-correspondence note
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/kernel_correspondence|kernel_correspondence]]
 prepares the whole-statement fidelity audit and asserts no tier (its remark
 that the ledger row stays `proved | 1 | Collatz.L325.claim` records the row
-as it stood when the note was filed; at 6c1c2eefb the row read tier 1, and
-its `math/lemmas.md` path is the ledger's former location, now
+as it stood when the note was filed; as of 2026-09-17 the row read tier 1,
+and its `math/lemmas.md` path is the ledger's former location, now
 `collatz/lemmas.md`). No independent whole-statement fidelity audit of that
 rendering is retained, so the kernel proof does not lift the card above
 tier 1; the grade declines tier 2 on that ground and names the non-author
@@ -333,8 +333,8 @@ refinements; they are not needed to establish the floor or tame-face result.
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].
   L325 itself still supplies only the forward implication, with no converse
   proof here.
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the
-  subject revision and paths, the fresh-context reviewer's report with its
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the subject by
+  date and paths, the fresh-context reviewer's report with its
   restatement, twelve attacks and verdict refutation-failed, the reviewer's
   two legs and eight planted controls, the grader's spot-check, and the grade
   PASS by a grader distinct from author and reviewer; the claim consumes no
@@ -342,7 +342,7 @@ refinements; they are not needed to establish the floor or tame-face result.
   then L647.
 - [ ] Tier 2 needs, beside the kernel proof `Collatz.L325.claim`, a retained
   record under `evidence/verify/` of an independent whole-statement fidelity
-  audit (subject revision, paths, verdict) graded by a separate grader, and
+  audit (subject date, paths, verdict) graded by a separate grader, and
   the non-author clean-checkout Lean gate run at that promotion; the filed
   grade declines tier 2 on this ground.
 - [ ] The review's non-blocking repairs, each an edit to a reviewed byte to be

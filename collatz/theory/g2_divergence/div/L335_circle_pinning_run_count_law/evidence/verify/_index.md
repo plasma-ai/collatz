@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T05:10:00Z
-updated: 2026-09-19T02:29:57Z
+updated: 2026-10-03T01:54:30Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify
@@ -21,37 +21,38 @@ updated: 2026-09-19T02:29:57Z
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L335 at 4b32b39b7:
-the reviewer's report (verdict refuted-as-stated, narrowly, on the
-closing sentence of clause (f), whose exponent j^{1+eps} is false as
-worded; seven findings) with its checks and seven planted controls, and
-the separate grader's grade (PASS; no tier asserted) with its spot-check,
-both by fresh-context sessions; after the (f) repair at that filing the
-card stayed author-recorded until the review at 715492558.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L335 as of
+2026-09-18: the reviewer's report (verdict refuted-as-stated, narrowly,
+on the closing sentence of clause (f), whose exponent j^{1+eps} is false
+as worded; seven findings) with its checks and seven planted controls,
+and the separate grader's grade (PASS; no tier asserted) with its
+spot-check, both by fresh-context sessions; after the (f) repair at that
+filing the card stayed author-recorded until the `refutation_review_2/`
+review.
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L335 at 715492558,
-the statement as repaired: the reviewer's report (verdict
-refutation-failed; eight findings, none load-bearing) with two legs and
-five planted controls, and the separate grader's grade (PASS; tier 1
-asserted, the acceptance L335's tier 1 cites, covering (a)-(f), the
-GUARD and the FENCES, clause (g) uncertified); both by fresh-context
-sessions named by role and model; the disclosed exposure ruled
-immaterial.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L335 as of
+2026-09-18T23:06:10Z, the statement as repaired: the reviewer's report
+(verdict refutation-failed; eight findings, none load-bearing) with two
+legs and five planted controls, and the separate grader's grade (PASS;
+tier 1 asserted, the acceptance L335's tier 1 cites, covering (a)-(f),
+the GUARD and the FENCES, clause (g) uncertified); both by
+fresh-context sessions named by role and model; the disclosed exposure
+ruled immaterial.
 
 ***
 
 **Standing of this folder.** `refutation_review_2/` is the record of
 standing: the graded fresh-context refutation-charge review of the whole
 statement as repaired (its statement field with the scope paragraph), the
-proof and the author evidence as they stood at `715492558`, which are the
-current bytes -- the reviewer's report (verdict refutation-failed; eight
+proof and the author evidence as they stood on 2026-09-18T23:06:10Z, which are
+the current bytes -- the reviewer's report (verdict refutation-failed; eight
 findings, none load-bearing), the separate grader's grade (PASS; under the
 tier law the tier-1 acceptance of L335 as frozen at that revision, certifying
 clauses (a)-(f), the GUARD and the FENCES, with clause (g) carried under its
 EXPLORATORY label and not certified), the reviewer's two legs with their
 recorded outputs, five planted controls filed as diffs with their outputs, and
 the grader's spot-check program with its output. Its filing page names the
-subject revision and paths, quotes the verdict and the grade with its five
+subject by date and paths, quotes the verdict and the grade with its five
 conditions, identifies the reviewer and the grader by role and model, records
 the dependency rows as read and as live, gives the rerun line and exit code of
 each leg, states the reviewer's disclosed exposure with the grader's ruling,

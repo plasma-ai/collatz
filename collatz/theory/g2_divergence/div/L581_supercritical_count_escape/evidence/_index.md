@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:20:00Z
-updated: 2026-09-09T05:27:28Z
+updated: 2026-10-03T01:54:30Z
 ---
 
 # theory/g2_divergence/div/L581_supercritical_count_escape/evidence
@@ -24,8 +24,8 @@ updated: 2026-09-09T05:27:28Z
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/_index|verify/]]: Verification lane for L581: report.md retains subject 3 of the batch
-fresh-context verification at pin bfee10d3 (refuted-as-stated on the
-row whole, the main escape theorem surviving), and the
+fresh-context verification of 2026-07-30 (refuted-as-stated on the row
+whole, the main escape theorem surviving), and the
 statement-correspondence records the fragment's open non-author
 fidelity audit reads — the L581-PI
 kernel-content correspondence (component map, disclosed proof-route

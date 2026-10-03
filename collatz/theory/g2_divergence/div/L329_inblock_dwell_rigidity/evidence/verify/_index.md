@@ -4,14 +4,14 @@ desc: |
   Independent verification records for L329: main.py, the harness of an
   earlier fresh-context adversarial review, kept as a leg without a
   report (it confers no tier), and refutation_review/, the
-  graded refutation-charge whole-claim review at subject revision
-  01e88d5a0 (verdict refutation-failed; grade PASS, tier 1) with the
-  reviewer's legs, six planted controls and the grader's spot-check; the
-  record the claim's tier 1 cites.
+  graded refutation-charge whole-claim review as of 2026-09-18 (verdict
+  refutation-failed; grade PASS, tier 1) with the reviewer's legs, six
+  planted controls and the grader's spot-check; the record the claim's
+  tier 1 cites.
 tags: []
 sources: []
 created: 2026-07-24T04:45:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify
@@ -20,8 +20,8 @@ updated: 2026-09-18T11:30:00Z
 
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L329 at subject
-revision 01e88d5a0: the reviewer's report (verdict refutation-failed;
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L329 as of
+2026-09-18: the reviewer's report (verdict refutation-failed;
 six findings, one a defect in the written (f) proof with its corrected
 argument, none a disproof) with its legs and six planted controls, and
 the separate grader's grade (PASS, tier 1 for L329 as frozen, with
@@ -32,12 +32,12 @@ identified by role and model; the record of L329's tier-1 standing.
 
 **Standing of this folder.** `refutation_review/` is the
 record of the graded fresh-context refutation-charge review of the
-whole statement, proof and author evidence as they stood at
-`01e88d5a0`: the reviewer's report (verdict refutation-failed, six
+whole statement, proof and author evidence as they stood on
+2026-09-18: the reviewer's report (verdict refutation-failed, six
 findings, none a disproof), the separate grader's grade (PASS, tier 1
 asserted for L329 as frozen at that revision), the reviewer's runnable
 legs, six planted controls and the grader's spot-check. Its filing
-page names the subject revision and paths, quotes the verdict and the
+page names the subject by date and paths, quotes the verdict and the
 grade with its conditions, identifies the reviewer and the grader by
 role and model, records the dependency rows as read and as live,
 gives the rerun line and exit code of each leg, states the one

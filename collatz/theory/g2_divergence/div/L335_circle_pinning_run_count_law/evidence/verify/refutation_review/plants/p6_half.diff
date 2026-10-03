@@ -1,4 +1,4 @@
---- evidence/main.py@4b32b39b7
+--- evidence/main.py as of 2026-09-18
 +++ plants/p6_half.py
 @@ -295,7 +295,7 @@
      top = max(dwells)

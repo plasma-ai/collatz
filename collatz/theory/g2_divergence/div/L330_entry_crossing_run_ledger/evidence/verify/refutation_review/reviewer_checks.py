@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent checks for L330 (fresh-context review, c4f6a0b77).
+"""Reviewer's independent checks for L330 (fresh-context review, 2026-09-18).
 
 Routes deliberately differ from the author's evidence/main.py:
   * (a) bracket: regroup by block counts V_j (not by runs) and check the

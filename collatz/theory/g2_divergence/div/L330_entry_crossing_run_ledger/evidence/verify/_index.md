@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T05:10:00Z
-updated: 2026-10-02T22:18:14Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify
@@ -20,8 +20,8 @@ updated: 2026-10-02T22:18:14Z
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L330 at subject
-revision c4f6a0b77: the reviewer's report (verdict refutation-failed; six
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L330 as of
+2026-09-18: the reviewer's report (verdict refutation-failed; six
 findings, none a disproof, one a precision defect in the (e) display)
 with its checks and seven planted controls, and the separate grader's
 grade (PASS; tier 1 for L330 as frozen, conditional on the display
@@ -29,8 +29,8 @@ repair, made at that filing) with its spot-check, both by fresh-context
 sessions; the repaired statement's own review is
 refutation_review_2/.
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L330 at subject
-revision 4b32b39b7, the statement as repaired: the reviewer's report
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L330 as of
+2026-09-18T14:25:53Z, the statement as repaired: the reviewer's report
 (verdict refutation-failed; seven findings, none load-bearing) with its
 legs, six planted controls and two probes, and the separate grader's
 grade (PASS; the tier-1 acceptance the card's tier 1 cites) with its
@@ -41,13 +41,13 @@ model; the disclosed exposure ruled immaterial.
 
 **Standing of this folder.** `refutation_review_2/` is the record of
 standing: the graded fresh-context refutation-charge review of the whole
-statement as repaired, the proof and the author evidence as they stood at
-`4b32b39b7` -- the reviewer's report (verdict refutation-failed; seven
-findings, none load-bearing), the separate grader's grade (PASS; under the
-tier law the tier-1 acceptance of L330 as frozen at that revision), the
+statement as repaired, the proof and the author evidence as they stood on
+2026-09-18T14:25:53Z -- the reviewer's report (verdict refutation-failed;
+seven findings, none load-bearing), the separate grader's grade (PASS; under
+the tier law the tier-1 acceptance of L330 as frozen at that revision), the
 reviewer's legs, planted-control driver and probe with the copies they ran,
-and the grader's third-route check. Its filing page names the subject
-revision and paths, quotes the verdict and the grade with its five
+and the grader's third-route check. Its filing page names the subject by date
+and paths, quotes the verdict and the grade with its five
 conditions, identifies the reviewer and the grader by role and model,
 records the dependency rows as read and as live, gives the rerun line and
 exit code of each leg, states the reviewer's disclosed exposure with the

@@ -41,8 +41,7 @@ committed bytes — `tmp/` paths are git-excluded scratch outputs.
 
 **Leg 1 — `verify_l582.py` (the batch verification harness).**
 Author: the batch fresh-context verification's independent verifier,
-charged to refute L582 frozen at
-pin `dc7eab8c759a9aad567565a1301e03056373abae`; verdict
+charged to refute L582 frozen on 2026-07-29; verdict
 **refutation-failed** on the whole statement. Structurally disjoint
 from `evidence/main.py`: it composes the affine branches for the
 carry, enumerates residues mod 2^N to rebuild the parity cylinders
@@ -56,7 +55,7 @@ against a reconstruction of its original pin, from the repo root:
 
 ```sh
 mkdir -p tmp/l582_frozen
-git archive dc7eab8c759a9aad567565a1301e03056373abae | tar -xf - -C tmp/l582_frozen
+git archive <the tree as it stood on 2026-07-29> | tar -xf - -C tmp/l582_frozen
 python3 collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/verify_l582.py \
   --root tmp/l582_frozen \
   --max-length 10 \
@@ -75,10 +74,9 @@ post-cutoff score.
 
 **Leg 2 — `audit_record.py` (the record audit).** Author: the
 independent verifier of a later batch fresh-context verification,
-charged against the L582 verification RECORD frozen at pin
-`97dee8c3ceefca73a2079e4a4250a6d240d02449` — not against the row's
-mathematics. That verification's report of record, filed at commit
-`2ea1eea7`, is retained as a readable copy,
+charged against the L582 verification RECORD frozen on 2026-07-30T15:35:37Z —
+not against the row's mathematics. That verification's report of record, filed
+on 2026-07-30T18:52:59Z, is retained as a readable copy,
 `theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report.md`,
 under
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|L393's
@@ -105,11 +103,11 @@ the repo root:
 
 ```sh
 mkdir -p tmp/l582_record_frozen
-git archive 97dee8c3ceefca73a2079e4a4250a6d240d02449 | tar -xf - -C tmp/l582_record_frozen
+git archive <the tree as it stood on 2026-07-30T15:35:37Z> | tar -xf - -C tmp/l582_record_frozen
 python3 collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_record.py \
   --repo-root . \
   --root tmp/l582_record_frozen \
-  --commit 97dee8c3ceefca73a2079e4a4250a6d240d02449
+  --commit <the commit of 2026-07-30T15:35:37Z>
 ```
 
 Green = 2,036/2,036 certificates, exactly the three frozen-record
@@ -130,11 +128,10 @@ findings and verdict are unchanged.
 **Statement rewording after the audit.** The claim's `statement:` field
 was reworded once after the fidelity audit: the map bracket's citation
 gloss "L260(T1), tier 2" now reads "L260(T1)", dropping the cited
-premise's stale tier. The audited text is the statement at the fidelity
-report's pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
-identical to the statement at revision
-`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`, the last before the
-rewording; the reworded statement is mathematically identical to it —
+premise's stale tier. The audited text is the statement as it stood on
+2026-07-31, the fidelity report's pinned date, identical to the
+statement as it stood on 2026-09-17, the last before the rewording; the
+reworded statement is mathematically identical to it —
 no hypothesis, conclusion, quantifier, convention or constant changed —
 so the audit's object is unchanged, and the Lean statement
 `Collatz.L582.claim` is untouched.

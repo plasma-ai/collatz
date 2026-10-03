@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L329 at subject
-  revision 01e88d5a0: the reviewer's report (verdict refutation-failed;
+  Independent refutation-charge whole-claim review of L329 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed;
   six findings, one a defect in the written (f) proof with its corrected
   argument, none a disproof) with its legs and six planted controls, and
   the separate grader's grade (PASS, tier 1 for L329 as frozen, with
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review
@@ -24,20 +24,21 @@ checks (extraction verified against the frozen bytes; no exposure),
 reruns of the author evidence, the reviewer's legs and the planted
 copies, the grader's own third-route spot-check and re-derivation of
 clauses (a) to (f) with the (f) witness and corrected argument; grade
-PASS, tier 1 for L329 as frozen at 01e88d5a0, with filing conditions.
+PASS, tier 1 for L329 as frozen on 2026-09-18, with filing
+conditions.
 
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/grader_spot.py|grader_spot.py]]: ...
 
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/legs.py|legs.py]]: ...
 
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/planted/_index|planted/]]: The six planted controls of the L329 review: one-line-mutated copies of
-the frozen evidence/main.py at 01e88d5a0 with the reviewer's recorded
-quick-mode outputs -- b_j shifted by one, the W dynamic program's seed
-corrupted, the certificate loosened to 2^80 < 3^50, E_min raised by one,
-the no-222 bound tightened to 2^{j+5}, and the delta(20) bound tightened
-to 1/20000 -- each failing the harness with exit 1.
+the frozen evidence/main.py as of 2026-09-18 with the reviewer's
+recorded quick-mode outputs -- b_j shifted by one, the W dynamic
+program's seed corrupted, the certificate loosened to 2^80 < 3^50, E_min
+raised by one, the no-222 bound tightened to 2^{j+5}, and the delta(20)
+bound tightened to 1/20000 -- each failing the harness with exit 1.
 
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L329 at revision 01e88d5a0 by a
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L329 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): twelve attacks with runnable
 exact-arithmetic legs (block-exhaustive pinning, Lemma T by inverse
 construction, the constants to j = 3000, the orbit-level law on every odd
@@ -47,8 +48,7 @@ proof with its corrected argument, none a disproof.
 
 ***
 
-**Subject.** L329 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L329 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md`
 (clauses (a) to (f) and the GUARD sentence, carrying its own convention; the
@@ -58,14 +58,15 @@ the preparer) and `evidence/main.py`; the `statement:` field of
 `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md`;
 the L325 and L329 rows of `collatz/standing.md`; `tools/__init__.py`,
 `tools/core/harness.py`, `tools/core/maps.py` and `tools/core/dyadic.py`, all
-at `01e88d5a0`; `wiki/verification.md` and the Tiers section of
+as of 2026-09-18; `wiki/verification.md` and the Tiers section of
 `wiki/anatomy.md`. The grader read the report and the reviewer's legs, the
-same subject from a read-only worktree at `01e88d5a0` (clean before and after
-every rerun) and the two law pages, and byte-compared the extraction with the
-frozen paths: `_proof.md` and `evidence/main.py` identical to
-`git show 01e88d5a0:<path>`, `evidence/_index.md` differing only by the
-omitted `evidence/verify/` paragraph, the two statement fields equal to the
-frozen front matter, the standing rows equal to the frozen table.
+same subject from a read-only worktree of the repository as it stood on
+2026-09-18 (clean before and after every rerun) and the two law pages, and
+byte-compared the extraction with the frozen paths: `_proof.md` and
+`evidence/main.py` identical to the files as they stood on 2026-09-18,
+`evidence/_index.md` differing only by the omitted `evidence/verify/`
+paragraph, the two statement fields equal to the frozen front matter, the
+standing rows equal to the frozen table.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran twelve attacks and returned **refutation-failed**: "No
@@ -96,7 +97,7 @@ and (a), (b), (d) and (e) besides, with its own third-route spot-check
 therefore resolved, not unresolved, and no clause was refuted.
 refutation-failed is warranted for the frozen statement, with the proof-text
 defect recorded as a finding and repaired at filing (condition 1)." The
-grade asserts **tier 1** for L329 as frozen at `01e88d5a0`, "the tier-1
+grade asserts **tier 1** for L329 as frozen on 2026-09-18, "the tier-1
 acceptance under `wiki/verification.md`", subject to its filing conditions
 (below). Tier 2 is not in question: L329 has no Lean declaration.
 
@@ -144,8 +145,8 @@ the `evidence/verify/` link paragraph of `evidence/_index.md`, which
 describes the earlier retained harness, was removed; nothing else was cut,
 and the grader verified the cut against the frozen bytes. No excluded
 material reached the reviewer, and the grade records no exposure to rule on.
-The grader applied the content test regardless: the card body at
-`01e88d5a0` describes an earlier unreported review with a Lemma T inverse at
+The grader applied the content test regardless: the card body as of
+2026-09-18 describes an earlier unreported review with a Lemma T inverse at
 N = 25 and a 300-letter (f) run at j = 12 and j = 20, and names L343, L335,
 L330 and L93 as context; the report mentions none of those claims or
 parameters, and its central finding is absent from that description and
@@ -156,7 +157,7 @@ pending), and L325 is not load-bearing. The grader was distinct from the
 author and the reviewer, was given only the grading assignment, received no
 messages and delegated nothing.
 
-**Dependency rows.** As read at `01e88d5a0`: L325 proved, tier 0, Lean
+**Dependency rows.** As read on 2026-09-18: L325 proved, tier 0, Lean
 declaration `Collatz.L325.claim`; L329 proved, tier 0; no stale mark. The
 report derived the consumed rows from the frozen bytes: L325 is cited once
 in the proof's setting and once in its consumption ledger as ambient
@@ -174,25 +175,23 @@ filed first in the landing's order; L329's acceptance does not read that
 standing. `depends_on: [L325]` is kept as ambient context.
 
 **Reviewed bytes and the (f) correction.** The L329 folder was
-byte-identical to `01e88d5a0` before this filing
-(`git diff 01e88d5a0 HEAD -- collatz/theory/g2_divergence/div/L329_inblock_dwell_rigidity`
-was empty). The grade's first condition offers two dispositions and
-recommends the first, which this filing takes: in `_proof.md` section (f)
-the split at b_j is replaced by the real threshold c_j = (2^{j+2}-1)/3 (with
-the note c_j = b_j + 1 for even j and b_j + 1/3 for odd j), and the appeal to
-"the real-interval content of (a)" is replaced by the explicit real
-inequalities f_1[2^j, c_j) into [(3 2^j+1)/2, 2^{j+1}) and
-f_2[c_j, 2^{j+1}) into [2^j, 3 2^{j-1} + 1/4), both inside [2^j, 2^{j+1})
-for j >= 1. The current (f) text therefore differs from the reviewed text at
-`01e88d5a0` by exactly this correction, which the report specified and
-verified (Finding 1, Legs E1-E5) and the grade re-derived; the card's
-Standing paragraph says so. No other reviewed byte changed: the statement
-field, `evidence/_index.md`, `evidence/main.py` and every other section of
-`_proof.md` are as reviewed. The grade's recommended, not required, repairs
-(Findings 2, 3, 5 and 6) are not applied; each would be a further edit to a
-reviewed byte, to be disclosed on the card if made. This filing also changes
-the card's `tier:` line, its Standing paragraph and its Roadmap, and
-`evidence/verify/_index.md`, and adds this folder.
+byte-identical to its text of 2026-09-18 before this filing. The grade's
+first condition offers two dispositions and recommends the first, which this
+filing takes: in `_proof.md` section (f) the split at b_j is replaced by the
+real threshold c_j = (2^{j+2}-1)/3 (with the note c_j = b_j + 1 for even j
+and b_j + 1/3 for odd j), and the appeal to "the real-interval content of
+(a)" is replaced by the explicit real inequalities f_1[2^j, c_j) into [(3
+2^j+1)/2, 2^{j+1}) and f_2[c_j, 2^{j+1}) into [2^j, 3 2^{j-1} + 1/4), both
+inside [2^j, 2^{j+1}) for j >= 1. The current (f) text therefore differs from
+the reviewed text as of 2026-09-18 by exactly this correction, which the
+report specified and verified (Finding 1, Legs E1-E5) and the grade
+re-derived; the card's Standing paragraph says so. No other reviewed byte
+changed: the statement field, `evidence/_index.md`, `evidence/main.py` and
+every other section of `_proof.md` are as reviewed. The grade's recommended,
+not required, repairs (Findings 2, 3, 5 and 6) are not applied; each would be
+a further edit to a reviewed byte, to be disclosed on the card if made. This
+filing also changes the card's `tier:` line, its Standing paragraph and its
+Roadmap, and `evidence/verify/_index.md`, and adds this folder.
 
 **Legs.** `legs.py` is the reviewer's independent check, filed unchanged
 (standard library only; exact integers and Fractions in every verdict): Leg
@@ -232,7 +231,7 @@ filing both ran from the repository root under Python 3.13 and exited 0
 (max in-block dwell 8, 8, 9, 10, 11 for j = 12..16; L*(12..16) = 10, 11, 11,
 12, 13; the j = 2 witness). The author evidence, run from the repository
 root with `PYTHONPATH=.`, exited 0 in both modes at this filing (`--quick`:
-21 checks; full: 22 checks), as at `01e88d5a0`. The six planted controls are
+21 checks; full: 22 checks), as on 2026-09-18. The six planted controls are
 filed as the one-line-mutated copies of the frozen `evidence/main.py` the
 reviewer ran, with their recorded quick-mode outputs, described on
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/planted/_index|the
@@ -242,15 +241,15 @@ to its filed `.out`. The earlier harness in the parent folder
 this record.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `01e88d5a0` under the
-full report contract: restatement, a checklist with every mode and pattern
-given a verdict, three re-derived weakest steps, the strongest attack (the
-(f) induction, which succeeded against the written proof and failed against
-the statement), the dependency reading under the frozen and the prospective
-standing of L325, and twelve attacks with runnable legs and planted
-controls. The grade's PASS on a verdict of refutation-failed is the tier-1
-acceptance of the whole statement field, clauses (a) to (f) and the GUARD
-sentence, under its own convention. It does not check the GUARD's
+review of the statement, proof and author evidence as of 2026-09-18 under
+the full report contract: restatement, a checklist with every mode and
+pattern given a verdict, three re-derived weakest steps, the strongest
+attack (the (f) induction, which succeeded against the written proof and
+failed against the statement), the dependency reading under the frozen and
+the prospective standing of L325, and twelve attacks with runnable legs and
+planted controls. The grade's PASS on a verdict of refutation-failed is the
+tier-1 acceptance of the whole statement field, clauses (a) to (f) and the
+GUARD sentence, under its own convention. It does not check the GUARD's
 characterization of the L320 lane (outside the extraction; what was checked
 is that the proof consumes nothing from it); it does not review L325; its
 computational horizons are as the report's Limitations state, the all-j
@@ -274,6 +273,6 @@ its review folder, and the section 3 spot-check parenthetical names
 `grader_spot.py` here in place of its scratch path. No mathematical
 sentence, count, finding, verdict or condition changed. `legs.py`, the
 planted copies and their outputs, and `grader_spot.py` are filed unchanged.
-Not retained: the extraction folder (the subject is
-`git show 01e88d5a0:<path>`). Reviewer and grader are identified by role and
-model only.
+Not retained: the extraction folder (the subject is the named paths as they
+stood on 2026-09-18; no copy of that date is retained). Reviewer and grader
+are identified by role and model only.

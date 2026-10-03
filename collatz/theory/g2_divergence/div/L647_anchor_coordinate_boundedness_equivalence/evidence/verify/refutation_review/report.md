@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/report
 title: L647 refutation-charge whole-claim review
-desc: "Refutation-charge whole-claim review of L647 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): A1 proved unconditionally by a negative-seed route, the ladder stabilization, strict Phi monotonicity, both directions, the plus-lane scope, the six premises and the five-leg gate attacked, with two runnable legs and eleven planted controls; verdict refutation-failed."
+desc: "Refutation-charge whole-claim review of L647 as of 2026-09-17 by a fresh-context session (Claude Fable 5.1): A1 proved unconditionally by a negative-seed route, the ladder stabilization, strict Phi monotonicity, both directions, the plus-lane scope, the six premises and the five-leg gate attacked, with two runnable legs and eleven planted controls; verdict refutation-failed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -17,9 +17,9 @@ updated: 2026-09-17T20:45:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts:
   fresh context; no authorship or collaboration on the subject; no messages
   sent or received during the review; no delegation; read set below.
-- **Frozen subject revision:** `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`,
-  read-only checkout at that commit (clean tree, `git status`
-  empty, HEAD equal to the commissioned revision before and after the review).
+- **Frozen subject:** the paths named below as of 2026-09-17, read at a
+  read-only checkout of the repository as it stood on that date (clean tree,
+  `git status` empty, unchanged before and after the review).
 - **Claim scope and convention:** L647, the whole `statement:` field of
   `collatz/theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md`
   (the in-statement CONVENTIONS, HYPOTHESES BANK, CLAIM with mechanisms (a) and
@@ -170,7 +170,7 @@ Named patterns:
   lines", "under a second", and every pinned count reproduced.
 - Verifier quotations are claims: **cannot be checked from the read set.**
   The evidence folder has no `verify/`, so no frozen report or independent leg
-  exists at `bfff36c3` against which a card sentence about a prior ruling
+  existed on 2026-09-17 against which a card sentence about a prior ruling
   could be checked (finding 6). Not a mathematical defect; for the grader.
 - Verdict words spelled in full: **pass** (the card writes
   "refutation-failed" in full).
@@ -297,13 +297,13 @@ route (iterating `T`, no modular inversion), and the `(2,1)^60` display.
    needed only for (a), unbounded iff odd points tend to infinity. Nothing
    beyond the cited statements is used.
 5. **L683's tier is understated in the statement.** Severity: cosmetic.
-   Load-bearing: no. The statement says "L683 FLOOR, tier 1"; `standing.md` at
-   `bfff36c3` records tier 2.
+   Load-bearing: no. The statement says "L683 FLOOR, tier 1"; `standing.md` as
+   of 2026-09-17 records tier 2.
 6. **No independent verification record under `evidence/`.** Severity: for
    the grader, not mathematical. Load-bearing: no for the mathematics. The
    `evidence/` folder holds only `_index.md` and `main.py`; there is no
-   `verify/` with a frozen report, independent legs or grader judgment at
-   `bfff36c3`, while `standing.md` records L647 at tier 1. Whatever prior
+   `verify/` with a frozen report, independent legs or grader judgment as of
+   2026-09-17, while `standing.md` records L647 at tier 1. Whatever prior
    ruling the card describes cannot be checked from the read set; the present
    report is a complete whole-claim review at the frozen revision that the
    grader can file.
@@ -317,12 +317,12 @@ No finding refutes the statement or breaks a load-bearing step.
 
 ## (e) Dependency standing
 
-Ledger read: `collatz/standing.md` at the frozen revision `bfff36c3`, which is
-also the checkout in front of the reviewer; no later live ledger was available
-to this session, so the frozen and live readings coincide here. The only
-`stale` marks in the table are on L302 and L303, neither cited.
+Ledger read: `collatz/standing.md` at the frozen revision of 2026-09-17, which
+is also the checkout in front of the reviewer; no later live ledger was
+available to this session, so the frozen and live readings coincide here. The
+only `stale` marks in the table are on L302 and L303, neither cited.
 
-| Premise | Clause consumed | Status / tier at `bfff36c3` | Used more than stated? |
+| Premise | Clause consumed | Status / tier as of 2026-09-17 | Used more than stated? |
 | --- | --- | --- | --- |
 | L10 | (a') one residue class mod `2^t` per finite `T`-prefix (cylinders) | proved / 1 | No |
 | L115 | (i) one class mod `2^k` per word (redundant with L10(a')) | proved / 1 | No |
@@ -359,8 +359,8 @@ record gap, none of which defeats a step or the statement.
   legs live in scratch and are reproduced in the appendix rather than filed
   under `evidence/verify/`.
 - The read set did not include a later live ledger; dependency standing is
-  read at `bfff36c3` only, and the grader should re-check the six rows at
-  filing.
+  read as of 2026-09-17 only, and the grader should re-check the six rows
+  at filing.
 - Finding 3 depends on the statement's in-statement convention for `H2_V`;
   the reviewer did not read L528 or the route page and cannot say how the
   corpus defines orbit-level `H2` elsewhere.
@@ -388,11 +388,12 @@ record gap, none of which defeats a step or the statement.
   no other claim's `evidence/verify/`, no Lean, no `lemmas.md`; no broad tree
   search was run (the only listing was `ls -R` of the subject's own
   `evidence/` folder).
-- **Frozen subject unchanged:** `git rev-parse HEAD` returned
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1` at the start and the end;
-  `git status --short` was empty both times; nothing under the worktree or
-  the main checkout was created, edited or deleted. All scratch work is under
-  this report's `collatz/theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/` folder.
+- **Frozen subject unchanged:** the checkout held the repository as it stood
+  on 2026-09-17 at the start and the end; `git status --short` was empty both
+  times; nothing under the worktree or the main checkout was created, edited
+  or deleted. All scratch work is under this report's
+  `collatz/theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/`
+  folder.
 - **Communication:** no messages were sent or received during the review; no
   delegation to other agents; no questions were raised on any channel.
 

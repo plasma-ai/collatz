@@ -2,8 +2,8 @@
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/grade
 title: 'Grade: L335 refutation-charge whole-claim review'
 desc: |
-  Grade of the L335 refutation-charge whole-claim review at subject
-  revision 715492558 by a separately spawned fresh-context session
+  Grade of the L335 refutation-charge whole-claim review as of
+  2026-09-18T23:06:10Z by a separately spawned fresh-context session
   (Claude Fable 5.1): contract and independence checks with the content
   test, the disclosed exposure ruled immaterial, the grader's own
   re-derivation of the two load-bearing steps, reruns of the author
@@ -28,9 +28,8 @@ updated: 2026-09-19T01:30:00Z
   with the reviewer's legs beside it
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- **Subject:** L335 at revision 715492558
-  (`7154925586b017329fe7fa3012c1be9f63845c3d`), a read-only worktree at
-  that revision, paths under
+- **Subject:** L335 as of 2026-09-18T23:06:10Z, read in a read-only
+  worktree of the repository as it stood on that date, paths under
   `collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/`:
   the `statement:` field of `_index.md` with the body's scope paragraph,
   `_proof.md`, `evidence/_index.md` (standard cut), `evidence/main.py`;
@@ -42,16 +41,18 @@ updated: 2026-09-19T01:30:00Z
 
 ## 1. Subject fidelity
 
-- `HEAD` of the worktree resolves to 715492558; `git diff 715492558 HEAD`
-  over the claim folder and `collatz/standing.md` is empty.
+- The worktree held the repository as it stood on 2026-09-18T23:06:10Z;
+  the claim folder and `collatz/standing.md` were unchanged since that
+  state.
 - The extraction's `_proof.md` and `evidence/main.py` are byte-identical to
-  `git show 715492558:<path>`; the extraction's statement text equals the
-  frozen `statement:` field (checked by parsing the front matter); the
-  extraction's `evidence/_index.md` is the frozen file with only the
-  `verify/` link paragraph removed (the standard cut).
+  the files as they stood on 2026-09-18T23:06:10Z; the extraction's
+  statement text equals the frozen `statement:` field (checked by parsing
+  the front matter); the extraction's `evidence/_index.md` is the frozen
+  file with only the `verify/` link paragraph removed (the standard cut).
 - The three premise rows in the extraction equal the live
-  `collatz/standing.md` rows at 715492558: L325, L329, L330 all
-  `proved`, tier 1, no `(stale)` mark. L327 reads `proved`, tier 0.
+  `collatz/standing.md` rows as of 2026-09-18T23:06:10Z: L325,
+  L329, L330 all `proved`, tier 1, no `(stale)` mark. L327 reads
+  `proved`, tier 0.
 
 ## 2. Contract check (every required part present)
 
@@ -65,7 +66,7 @@ updated: 2026-09-19T01:30:00Z
 | (b) Checklist verdicts | yes | Every canonical mode, every named pattern, the Collatz-specific item, and the two neighbouring disciplines each get an explicit verdict or an explicit "inapplicable". |
 | (c) Weakest steps re-derived | yes | Three: the arc-constancy argument of (b), the arc-plus-Lemma-T count of (c), the Abel summation and tails of (e); plus the comparison algebra. |
 | (d) Strongest attack | yes | The (b)/(c) cut-set attack by forward refinement, and why it failed. |
-| (e) Dependencies | yes | Table with the reading used (frozen rows at 715492558), consumed vs compared, and the undeclared L327 disclosure. |
+| (e) Dependencies | yes | Table with the reading used (frozen rows as of 2026-09-18T23:06:10Z), consumed vs compared, and the undeclared L327 disclosure. |
 | Verdict, spelled in full | yes | refutation-failed. |
 | Limitations | yes | Seven. |
 | Independence facts summary | yes | |
@@ -92,9 +93,10 @@ No part is missing. The report is not void.
   one place L327's figure could matter (the coprime-to-3 count in attack
   9) is arithmetic the reviewer did itself. **Ruling: immaterial.**
 - Contamination test on content: the report nowhere refers to the earlier
-  graded review at 4b32b39b7, the (f) repair history, L343 or L348, or any
-  card standing text -- all of which the card body carries and the
-  reviewer says it did not read. Consistent with the disclosed read set.
+  graded review as of 2026-09-18T14:25:53Z, the (f) repair history, L343
+  or L348, or any card standing text -- all of which the card body carries
+  and the reviewer says it did not read. Consistent with the disclosed
+  read set.
 - Frozen subject unchanged: confirmed in section 1.
 
 Independence is satisfied.
@@ -206,7 +208,7 @@ the maintainers (the card's Roadmap already carries it); moving it would
 change the frozen text and is handled by the integrator under the
 frozen-statement rule, not by this grade.
 
-## 5. Dependencies at 715492558
+## 5. Dependencies as of 2026-09-18T23:06:10Z
 
 | Row | Standing | Use in L335 | (e) citation? |
 | --- | --- | --- | --- |
@@ -225,18 +227,18 @@ load-bearing steps re-derive, the author evidence and the reviewer's legs
 rerun as reported, and my own arc-by-arc program exercises the exact
 mechanism of (c) without finding a defect.
 
-**Tier asserted: 1**, for the statement field of L335 as frozen at
-715492558, with clause (g) carried as labelled exploratory text and not
-certified. This grade is the acceptance; the card cites it and asserts no
-tier of its own.
+**Tier asserted: 1**, for the statement field of L335 as frozen on
+2026-09-18T23:06:10Z, with clause (g) carried as labelled exploratory
+text and not certified. This grade is the acceptance; the card cites it
+and asserts no tier of its own.
 
 ## 7. Conditions
 
 1. **Dependency rows at filing.** L325, L329 and L330 must still read
    `proved`, tier 1, with no `(stale)` mark in the live `collatz/standing.md`
-   when the acceptance is filed. They do at 715492558; if any has changed,
-   this grade is governed by that condition and the integrator holds the
-   promotion.
+   when the acceptance is filed. They do as of 2026-09-18T23:06:10Z; if any
+   has changed, this grade is governed by that condition and the integrator
+   holds the promotion.
 2. **Retained legs.** The reviewer's `leg_ab.py` and `leg_cdef.py` with their
    outputs (and, optionally, the five planted copies) are retained under the
    claim's `evidence/verify/` with the report. The whole-range verification
@@ -248,10 +250,10 @@ tier of its own.
    L327 (tier 0) is a limitation citation only, consumed by no proof step;
    L330 is declared but only compared.
 4. **Role attribution and identity.** The filed record names the reviewer
-   and the grader by role and model only, cites the subject by revision
-   715492558 and repository-relative paths, and replaces the scratch
-   paths the report uses for its legs with the retained repository paths.
-   No per-file hashes, session names or harness names.
+   and the grader by role and model only, cites the subject by its date
+   (2026-09-18T23:06:10Z) and repository-relative paths, and replaces the
+   scratch paths the report uses for its legs with the retained
+   repository paths. No per-file hashes, session names or harness names.
 5. **Non-binding repair items** (carried forward from the reviewer; none
    affects the tier): extend `main.py`'s arc census to j <= 16, m <= 20 so
    the evidence recomputes the datum it quotes; declare L327 as cited

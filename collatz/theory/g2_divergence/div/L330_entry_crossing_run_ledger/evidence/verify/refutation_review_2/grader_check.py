@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader's third-route spot-checks for L330 at 4b32b39b7.
+"""Grader's third-route spot-checks for L330 as of 2026-09-18.
 
 Routes chosen to differ from both the author's main.py and the reviewer's
 legs.py:

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Structurally independent exact-arithmetic verification harness for L533.
 
-Verify vehicle `verify_l533`, attacking the frozen row at pin
-ad19553d879e3e6fa09c922a75dd2da959ef9a69.  Pure standard library: no `tools`
+Verify vehicle `verify_l533`, attacking the frozen row as of
+2026-07-27.  Pure standard library: no `tools`
 import, no code shared with the author's `evidence/main.py`.  All arithmetic
 is exact (`int` / `fractions.Fraction`); every leg exits nonzero through the
 process exit code when a falsifying input is found.

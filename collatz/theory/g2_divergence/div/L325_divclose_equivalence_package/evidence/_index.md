@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence
@@ -19,8 +19,8 @@ updated: 2026-09-18T12:01:23Z
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify/]]: Independent verification records for L325: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed)
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed)
 with two legs and eight planted controls, and the separate grader's grade
 (PASS; the tier-1 acceptance) with its spot-check -- the record the
 card's tier 1 cites; beside it, the earlier log-bracket leg main.py and

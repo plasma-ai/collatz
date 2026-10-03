@@ -192,16 +192,15 @@ cited, and no priority is claimed for it.
 
 **Independent grading record (report pass; promotion blocked).**  The
 commissioning manager graded the contract-complete report of the isolated
-fresh-context verifier (label `verify_l546`) against the whole row frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier attacked every
-identity and inequality, all \(D\ge2\) conditionals, the no-known-witness
-disclosure, and the finite-census boundary.  Its strongest attack
-independently recounted all 1,134,923 returned down-windows through level 23
-by raw map walking and a second word-first route, reproduced the exact
-maximum excess and every stated floor difference, and found no
-counterexample or proof gap.  The report verdict is
-**refutation-failed**, and the commissioner grades the report **pass**.
-The adopted independent harness is preserved at
+fresh-context verifier (label `verify_l546`) against the whole row frozen on
+2026-07-27.  The verifier attacked every identity and inequality, all \(D\ge2\)
+conditionals, the no-known-witness disclosure, and the finite-census
+boundary.  Its strongest attack independently recounted all 1,134,923 returned
+down-windows through level 23 by raw map walking and a second word-first route,
+reproduced the exact maximum excess and every stated floor difference, and found
+no counterexample or proof gap.  The report verdict is **refutation-failed**,
+and the commissioner grades the report **pass**. The adopted independent harness
+is preserved at
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/evidence/verify/_index|evidence/verify]].
 The claim remains at tier 0: clause (c) explicitly invokes L341(iv)'s
 \(E\)-confinement and L341(vi)'s entrance-scale conclusion, not merely their

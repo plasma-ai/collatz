@@ -154,7 +154,7 @@ as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] is
 consumed at the standing on its own card: it reads tier 0 (lowered for want of
-a retained record of its own; at 6c1c2eefb it read tier 1).
+a retained record of its own; as of 2026-09-17 it read tier 1).
 
 ## Roadmap
 
@@ -163,7 +163,7 @@ Nothing mathematical is open on this card itself: the surviving frontier
 carried on L325's program doors, not here. Open:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (subject date, paths,
   verdict) graded by a separate grader; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
 

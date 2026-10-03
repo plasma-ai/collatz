@@ -1,26 +1,22 @@
 {
-  "description": "Exact historical pages of the L343 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
-  "source_revision": "ad19553d879e3e6fa09c922a75dd2da959ef9a69",
+  "description": "Exact historical pages of the L343 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source text of 2026-07-27 is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_date": "2026-07-27",
   "files": [
     {
       "asset": "_index.md.txt",
-      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/_index.md",
-      "git_blob": "730f3f30b6e6d336febd94bca0128bbc33b2a13e"
+      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/_index.md"
     },
     {
       "asset": "_proof.md.txt",
-      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/_proof.md",
-      "git_blob": "d893cb77a0b62c947ac14634a5fcd852da1110d4"
+      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/_proof.md"
     },
     {
       "asset": "evidence__index.md.txt",
-      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/evidence/_index.md",
-      "git_blob": "f15bd497f0c7fc8367f8b81375e9b6cee9f21fd5"
+      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/evidence/_index.md"
     },
     {
       "asset": "evidence_main.py.txt",
-      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py",
-      "git_blob": "0bcf79227345456e62a6ddb68a2f3e539c72a366"
+      "source_path": "math/g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py"
     }
   ]
 }

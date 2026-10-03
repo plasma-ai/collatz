@@ -1,4 +1,4 @@
---- evidence/main.py@c4f6a0b77
+--- evidence/main.py as of 2026-09-18
 +++ planted/p2_bottom_band.py
 @@ -99,7 +99,7 @@
              up_entry_ok &= not crosses

@@ -1,26 +1,26 @@
 ---
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2
 desc: |
-  Independent refutation-charge whole-claim review of L335 at 715492558,
-  the statement as repaired: the reviewer's report (verdict
-  refutation-failed; eight findings, none load-bearing) with two legs and
-  five planted controls, and the separate grader's grade (PASS; tier 1
-  asserted, the acceptance L335's tier 1 cites, covering (a)-(f), the
-  GUARD and the FENCES, clause (g) uncertified); both by fresh-context
-  sessions named by role and model; the disclosed exposure ruled
-  immaterial.
+  Independent refutation-charge whole-claim review of L335 as of
+  2026-09-18T23:06:10Z, the statement as repaired: the reviewer's report
+  (verdict refutation-failed; eight findings, none load-bearing) with two
+  legs and five planted controls, and the separate grader's grade (PASS;
+  tier 1 asserted, the acceptance L335's tier 1 cites, covering (a)-(f),
+  the GUARD and the FENCES, clause (g) uncertified); both by
+  fresh-context sessions named by role and model; the disclosed exposure
+  ruled immaterial.
 tags: []
 sources: []
 created: 2026-09-19T01:30:00Z
-updated: 2026-09-19T01:30:00Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L335 refutation-charge whole-claim review at subject
-revision 715492558 by a separately spawned fresh-context session
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L335 refutation-charge whole-claim review as of
+2026-09-18T23:06:10Z by a separately spawned fresh-context session
 (Claude Fable 5.1): contract and independence checks with the content
 test, the disclosed exposure ruled immaterial, the grader's own
 re-derivation of the two load-bearing steps, reruns of the author
@@ -40,15 +40,15 @@ conditions.
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/leg_cdef.py|leg_cdef.py]]: ...
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/planted/_index|planted/]]: The five planted controls of the L335 review at 715492558: unified diffs
-against the frozen evidence/main.py, each changing one line -- the (c)
-census law's additive L dropped, the cut-set bound tightened to m, a
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/planted/_index|planted/]]: The five planted controls of the L335 review as of 2026-09-18: unified
+diffs against the frozen evidence/main.py, each changing one line -- the
+(c) census law's additive L dropped, the cut-set bound tightened to m, a
 wrong gamma_j, the hover bound driven negative, the even-L_0 tail
 doubled -- with the reviewer's recorded quick-mode output of each: the
 first passes (Finding 6), three fail their legs (exit 1) and the wrong
 gamma_j crashes the program before any verdict (exit 1).
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L335 at revision 715492558 by a
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L335 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): thirteen attacks with exact
 arithmetic (the itinerary count by forward refinement on the whole
 stated census range, an exhaustive dwell census to j = 20 for (c), (d)
@@ -58,10 +58,9 @@ load-bearing; verdict refutation-failed.
 
 ***
 
-**Subject.** L335 at revision `715492558`
-(`7154925586b017329fe7fa3012c1be9f63845c3d`), the statement as repaired at
-the `4b32b39b7` landing (the (f) closing sentence), read from a frozen
-extraction of these paths, so that the card body was not read: the
+**Subject.** L335 as of 2026-09-18T23:06:10Z, the statement as repaired at
+the landing of 2026-09-18T14:25:53Z (the (f) closing sentence), read from a
+frozen extraction of these paths, so that the card body was not read: the
 `statement:` field of
 `collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md`
 together with the body's "What this claim does NOT assert" scope paragraph
@@ -96,15 +95,16 @@ and the comparison against L329(c), the hover linearization (d), the
 suppression sharpening (e) with its four displays, the widened hover-kill
 criterion (f) with its two displays, the route ledger (g) under its own
 EXPLORATORY label, and the GUARD and FENCES. The grader read the same subject
-paths from a read-only worktree at `715492558` (`git diff 715492558 HEAD`
-over the claim folder and `collatz/standing.md` empty), confirmed `_proof.md`
-and `evidence/main.py` byte-identical to `git show 715492558:<path>`, the
-extraction's statement text equal to the frozen `statement:` field, the
-extraction's `evidence/_index.md` the frozen file with only the `verify/`
-link paragraph removed, and the three premise rows equal to the
-`collatz/standing.md` rows at `715492558`, and read the report and the
-reviewer's legs and planted copies. The extraction is not retained, the
-subject being `git show 715492558:<path>`.
+paths from a read-only worktree of the repository as it stood on
+2026-09-18T23:06:10Z (the claim folder and `collatz/standing.md` unchanged
+since that state), confirmed `_proof.md` and `evidence/main.py` byte-identical
+to the files as they stood on that date, the extraction's statement text equal
+to the frozen `statement:` field, the extraction's `evidence/_index.md` the
+frozen file with only the `verify/` link paragraph removed, and the three
+premise rows equal to the `collatz/standing.md` rows as of
+2026-09-18T23:06:10Z, and read the report and the reviewer's legs and planted
+copies. The extraction is not retained, the subject being the named paths as
+they stood on 2026-09-18T23:06:10Z (no copy of that date is retained).
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran thirteen attacks and returned **refutation-failed**:
@@ -176,9 +176,9 @@ load-bearing steps re-derive, the author evidence and the reviewer's legs
 rerun as reported, and my own arc-by-arc program exercises the exact
 mechanism of (c) without finding a defect." Tier asserted: 1; in the
 grader's words, "Tier asserted: 1, for the statement field of L335 as frozen
-at 715492558, with clause (g) carried as labelled exploratory text and not
-certified. This grade is the acceptance; the card cites it and asserts no
-tier of its own." Tier 2 is not in question: L335 has no Lean declaration.
+on 2026-09-18T23:06:10Z, with clause (g) carried as labelled exploratory text
+and not certified. This grade is the acceptance; the card cites it and asserts
+no tier of its own." Tier 2 is not in question: L335 has no Lean declaration.
 
 **Findings.** Eight, as the report numbers them; the grade concurs with all
 eight and their severities, none a defect in a load-bearing step of (a)-(f),
@@ -246,32 +246,33 @@ other card, research page, `evidence/verify/` folder, review or grade,
 `collatz/lemmas.md` or the live `collatz/standing.md`; no tree search outside
 `tools/`; no messages received; no delegation; no interactive commands;
 nothing written outside the review folder and scratch; the frozen subject
-stayed unchanged (the worktree `HEAD` resolved to `715492558` and the
-extraction's file headers name that revision). The reviewer disclosed one
-exposure: "The assignment note, supplied by the commissioning script, quoted
-the statement fields of L327 and L93 marked as undeclared citations; I record
-that as received text. Nothing in this report depends on those quotations
-beyond noting that L327 is cited and undeclared (Finding 4), which is visible
-from the frozen statement and proof alone." The grader ruled it
-**immaterial**, in the grade's words: "The assignment note quoted the
-statement fields of L327 and L93, marked as undeclared citations. Both claims
-are cited in the frozen statement itself (L327 in FENCES and the scope
-paragraph, L93 in the scope paragraph), so their existence and role were
-visible from allowed material. Content test: nothing in the report could only
-have come from those quotations; Finding 4 and the (e) row for L327 rest on
-the frozen statement and proof text; no attack direction follows from them.
-The reviewer's own stronger check on the one place L327's figure could matter
-(the coprime-to-3 count in attack 9) is arithmetic the reviewer did itself.
-Ruling: immaterial." The grader's contamination test on content found that
-the report nowhere refers to the earlier graded review at `4b32b39b7`, the
-(f) repair history, L343 or L348, or any card standing text, consistent with
-the disclosed read set. The grader was distinct from the author and the
-reviewer, was given only the grading assignment, and records independence
-satisfied. Interpreters: the reviewer and the grader ran the author evidence
-under Python 3.13.12 with `typer` 0.27.0 importable and `PYTHONPATH` naming
-the read-only worktree, so `tools` resolved to the frozen copy (the
-worktree's own `.venv` lacked `typer`, Finding 8); the two legs and the
-grader's program import nothing outside the standard library.
+stayed unchanged (the worktree held the repository as it stood on
+2026-09-18T23:06:10Z and the extraction's file headers name that state). The
+reviewer disclosed one exposure: "The assignment note, supplied by the
+commissioning script, quoted the statement fields of L327 and L93 marked as
+undeclared citations; I record that as received text. Nothing in this report
+depends on those quotations beyond noting that L327 is cited and undeclared
+(Finding 4), which is visible from the frozen statement and proof alone." The
+grader ruled it **immaterial**, in the grade's words: "The assignment note
+quoted the statement fields of L327 and L93, marked as undeclared citations.
+Both claims are cited in the frozen statement itself (L327 in FENCES and the
+scope paragraph, L93 in the scope paragraph), so their existence and role
+were visible from allowed material. Content test: nothing in the report could
+only have come from those quotations; Finding 4 and the (e) row for L327 rest
+on the frozen statement and proof text; no attack direction follows from
+them. The reviewer's own stronger check on the one place L327's figure could
+matter (the coprime-to-3 count in attack 9) is arithmetic the reviewer did
+itself. Ruling: immaterial." The grader's contamination test on content found
+that the report nowhere refers to the earlier graded review as of
+2026-09-18T14:25:53Z, the (f) repair history, L343 or L348, or any card
+standing text, consistent with the disclosed read set. The grader was
+distinct from the author and the reviewer, was given only the grading
+assignment, and records independence satisfied. Interpreters: the reviewer
+and the grader ran the author evidence under Python 3.13.12 with `typer`
+0.27.0 importable and `PYTHONPATH` naming the read-only worktree, so `tools`
+resolved to the frozen copy (the worktree's own `.venv` lacked `typer`,
+Finding 8); the two legs and the grader's program import nothing outside the
+standard library.
 
 **Dependency rows.** `depends_on: [L325, L329, L330]`. The report derived the
 consumed rows from the frozen bytes, and the grade confirmed them. L329
@@ -300,14 +301,15 @@ harmless"). L327, not declared and not supplied, is limitation and comparison
 text only (Finding 4), an input to no proved inequality, so not an (e)
 citation, and its tier 0 does not fail the audit (the grade). L93 is context
 only, in the scope paragraph. No batch-internal citation; no tier-0
-load-bearing citation. As read by the reviewer (`standing_rows.md` at
-`715492558`): L325 proved, tier 1, Lean `Collatz.L325.claim`; L329 proved,
-tier 1; L330 proved, tier 1; no stale mark on any. As read by the grader in
-the read-only worktree at `715492558`: the same three rows, equal to the
-extraction's, with L327 proved, tier 0. As live at this filing,
-`collatz/standing.md` at `800657389`, the tip this filing builds on, and in
-the ledger regenerated at this landing: L325 proved, tier 1,
-`Collatz.L325.claim`, its record retained at
+load-bearing citation. As read by the reviewer (`standing_rows.md` as of
+2026-09-18T23:06:10Z): L325 proved, tier 1, Lean `Collatz.L325.claim`; L329
+proved, tier 1; L330 proved, tier 1; no stale mark on any. As read by the
+grader in the read-only worktree of the repository as it stood on
+2026-09-18T23:06:10Z: the same three rows, equal to the extraction's, with
+L327 proved, tier 0. As live at this filing, `collatz/standing.md` as of
+2026-09-19, the tip this filing builds on, and in the ledger regenerated at
+this landing: L325 proved, tier 1, `Collatz.L325.claim`, its record retained
+at
 `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`;
 L329 proved, tier 1, its record retained at
 `collatz/theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/`;
@@ -316,10 +318,10 @@ L330 proved, tier 1, its records retained at
 (the tier-1 acceptance) and
 `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/`;
 L327 proved, tier 0; no stale mark on any; and the three premise statement
-fields are byte-identical to `715492558`. The grade's condition 1 -- L325,
-L329 and L330 at proved, tier 1, no stale mark when the acceptance is
-filed -- is met, and a single reading applies. This filing sets L335's row to
-tier 1 on this record.
+fields are byte-identical to their text of 2026-09-18T23:06:10Z. The grade's
+condition 1 -- L325, L329 and L330 at proved, tier 1, no stale mark when the
+acceptance is filed -- is met, and a single reading applies. This filing sets
+L335's row to tier 1 on this record.
 
 **Standing.** The grade's acceptance is in force from this landing: L335
 stands at tier 1 citing `grade.md` and `report.md`; the card asserts no tier
@@ -347,8 +349,8 @@ compared, and L327 (tier 0) is a limitation citation only, consumed by no
 proof step. The acceptance is recorded here at filing by the integrator,
 distinct from the author, the reviewer and the grader, against the ledger
 regenerated at this landing; the author records nothing. The subject is the
-statement as repaired at the `4b32b39b7` landing on the grade of the earlier
-review under
+statement as repaired at the landing of 2026-09-18T14:25:53Z on the grade of
+the earlier review under
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/_index|refutation_review/]]
 (verdict refuted-as-stated, narrowly, on the (f) closing sentence; grade
 PASS, no tier), which under the frozen-statement rule
@@ -358,7 +360,7 @@ this record is that review, owed by the card's Standing and its first
 Roadmap item, and the earlier record stays as the graded review of the text
 before the repair. The grade's five conditions are met as follows: the live
 rows of L325, L329 and L330 read proved, tier 1, no stale mark at this
-filing, the ledger at `800657389` and as regenerated at this landing
+filing, the ledger as of 2026-09-19 and as regenerated at this landing
 (condition 1); `leg_ab.py` and `leg_cdef.py` are filed here with their
 recorded outputs, beside the report, and the five planted copies as unified
 diffs with their outputs (condition 2); the card's Standing records that the
@@ -366,35 +368,38 @@ acceptance covers (a)-(f), the GUARD and the FENCES, that clause (g) is
 exploratory and uncertified, that L327 (tier 0) is a limitation citation
 only, consumed by no proof step, and that L330 is declared but only compared
 (condition 3); this record names the reviewer and the grader by role and
-model only, cites the subject by revision `715492558` and repository-relative
-paths, carries no per-file hash and no name of a session or harness, and the
-report's leg paths are this folder's, the path maintenance the Filing edits
-paragraph discloses -- the condition's sentence that the record "replaces the
-scratch paths the report uses for its legs with the retained repository
-paths" describes the record before filing and is met as this page describes
-(condition 4); the non-binding repair items are recorded on the card's
-Roadmap and none is applied (condition 5).
+model only, cites the subject by its date (2026-09-18T23:06:10Z) and
+repository-relative paths, carries no per-file hash and no name of a session
+or harness, and the report's leg paths are this folder's, the path
+maintenance the Filing edits paragraph discloses -- the condition's sentence
+that the record "replaces the scratch paths the report uses for its legs with
+the retained repository paths" describes the record before filing and is met
+as this page describes (condition 4); the non-binding repair items are
+recorded on the card's Roadmap and none is applied (condition 5).
 
 **Reviewed bytes.** The `statement:` field with the scope paragraph,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` are the reviewed
-bytes:
-`git diff 715492558 800657389 -- collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law`
-was empty before this filing. This filing changes the card's `tier:` line,
-`updated:` stamp and body (the Standing, the Roadmap, and, in one paragraph
-about later claims outside the reviewed statement field and scope paragraph,
-its retitled heading and one phrase), the description and standing prose of
-`evidence/verify/_index.md`, the earlier record page's description and
-`updated:` stamp, one sentence there naming the frozen-statement rule's home
-and one added sentence pointing to this record, the generated `verify/` link
-row and `updated:` stamp of `evidence/_index.md`, and adds this folder; no
-mathematical text changed, and the statement field, the scope paragraph,
-`_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
-`evidence/main.py` are byte-identical to `715492558`. The findings' wording
-and evidence repairs are not made; each is an edit to a reviewed byte and,
-when made, is disclosed on the card's Standing and, for the evidence, in
-`evidence/_index.md`; any change to the statement field, the placement of
-clause (g) included, makes the repaired statement a new frozen subject under
-`wiki/verification.md`, Grading and claim standing, needing its own review.
+bytes: the L335 folder was unchanged between the trees as they stood on
+2026-09-18T23:06:10Z and on 2026-09-19, before this filing. This filing
+changes the card's `tier:` line, `updated:` stamp and body (the Standing,
+the Roadmap, and, in one paragraph about later claims outside the reviewed
+statement field and scope paragraph, its retitled heading and one phrase),
+the description and standing prose of `evidence/verify/_index.md`, the
+earlier record page's description and `updated:` stamp, one sentence there
+naming the frozen-statement rule's home and one added sentence pointing to
+this record, the generated `verify/` link row and `updated:` stamp of
+`evidence/_index.md`, and adds this folder; no mathematical text changed,
+and the statement field, the scope paragraph, `_proof.md`,
+`evidence/_index.md` (outside its `verify/` row) and `evidence/main.py` are
+byte-identical to their text of 2026-09-18T23:06:10Z (on 2026-10-02 the
+statement field, the scope paragraph and `evidence/main.py` still were, and
+`_proof.md` differed from that text only by the leaf-page delimiter carried
+into it on 2026-10-01). The findings' wording and evidence repairs are not
+made; each is an edit to a reviewed byte and, when made, is disclosed on the
+card's Standing and, for the evidence, in `evidence/_index.md`; any change
+to the statement field, the placement of clause (g) included, makes the
+repaired statement a new frozen subject under `wiki/verification.md`,
+Grading and claim standing, needing its own review.
 
 **Legs.** `leg_ab.py` is the reviewer's leg for (a) and (b) (standard library
 only; exact `Fraction` arithmetic; it reads no file and needs no
@@ -467,32 +472,34 @@ nothing of the grader's is retained beyond `grade.md` and
 **Planted controls.** The five controls of attack 11 are filed on
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/planted/_index|the
 planted/ page]] as unified diffs `p1.patch` to `p5.patch` against the frozen
-`evidence/main.py` at `715492558`, each changing one line, beside the
-reviewer's recorded quick-mode output of each (`p<n>.out`): p1 drops the
-additive `+ L` from the (c) census law (line 298) and passes all 20 checks,
-Finding 6; p2 tightens the cut-set bound to `size <= m` (line 225) and fails
-the complexity (b) leg; p3 makes `gamma_of` return (2^{j+2} - 2)/3 (line 89)
-and crashes with a `ValueError` from `syr_step` on an even argument before
-any verdict; p4 drives the hover bound to `star - 1000` (line 301) and fails
-the hover linearization (d) leg; p5 doubles the even-L_0 tail closed form
-(line 374) and fails the tail recurrence and delta' display legs. A copy is
-reconstructed by `git show 715492558:$E/main.py` into a scratch file and
-`patch` with the diff, as that page shows, and run with `--quick` under the
-repository `.venv`. At this filing every patch applied cleanly and changed
-exactly the line named (the preparer verified at staging that each
-reconstructs the reviewer's copy byte for byte), and every copy reran from
-the repository root with the exit codes the report states (p1 exit 0; p2,
-p3, p4 and p5 exit 1) and output identical to its filed `.out`, except that
-`p3.out`'s traceback names its two files by the paths they ran from --
-written `<scratch>/p3.py` and `tools/core/maps.py` in the filed transcript
--- and draws its caret line as Python 3.13, the reviewer's interpreter,
-draws it, where Python 3.12 draws it differently.
+`evidence/main.py` as of 2026-09-18T23:06:10Z, each changing one line,
+beside the reviewer's recorded quick-mode output of each (`p<n>.out`): p1
+drops the additive `+ L` from the (c) census law (line 298) and passes all
+20 checks, Finding 6; p2 tightens the cut-set bound to `size <= m` (line
+225) and fails the complexity (b) leg; p3 makes `gamma_of` return (2^{j+2} -
+2)/3 (line 89) and crashes with a `ValueError` from `syr_step` on an even
+argument before any verdict; p4 drives the hover bound to `star - 1000`
+(line 301) and fails the hover linearization (d) leg; p5 doubles the
+even-L_0 tail closed form (line 374) and fails the tail recurrence and
+delta' display legs. A copy is reconstructed by copying `$E/main.py` as it
+stood on 2026-09-18T23:06:10Z (byte-identical to the working-tree copy on
+2026-10-02) into a scratch file and applying `patch` with the diff, as that
+page shows, and run with `--quick` under the repository `.venv`. At this
+filing every patch applied cleanly and changed exactly the line named (the
+preparer verified at staging that each reconstructs the reviewer's copy byte
+for byte), and every copy reran from the repository root with the exit codes
+the report states (p1 exit 0; p2, p3, p4 and p5 exit 1) and output identical
+to its filed `.out`, except that `p3.out`'s traceback names its two files by
+the paths they ran from -- written `<scratch>/p3.py` and
+`tools/core/maps.py` in the filed transcript -- and draws its caret line as
+Python 3.13, the reviewer's interpreter, draws it, where Python 3.12 draws
+it differently.
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement field with its scope paragraph, the proof and the
-author evidence at `715492558` under the full contract, on a read set that
-excluded the card body, every research page, every prior report and grade
-and every `evidence/verify/` folder (this card's earlier record and its
+author evidence as of 2026-09-18T23:06:10Z under the full contract, on a read
+set that excluded the card body, every research page, every prior report and
+grade and every `evidence/verify/` folder (this card's earlier record and its
 harness leg included): restatement, thirteen attacks, a checklist with every
 mode and pattern given a verdict, three re-derived weakest steps with the
 comparison algebra, the strongest attack ((b) and its consumer (c) by forward
@@ -500,25 +507,25 @@ refinement, which failed), the dependency reading and eight findings. The
 grade's PASS on a verdict of refutation-failed is the tier-1 acceptance of
 the statement field (clauses (a)-(f), the GUARD and the FENCES; clause (g)
 carried under its label, uncertified), `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as they stand at `715492558`, which are the current
-bytes. L335 has no Lean declaration; no fidelity judgment exists and tier 2
-is not asserted. The computations are finite (the author evidence's arc
-census to j = 12, m <= 12 and dwell census to j = 12 in full mode; the legs'
-census to j = 20, forward-refinement count to j = 16, m <= 20, periodicity
-scan to j = 60, L*(j) to 10^5 and grid to 400; the grader's arcs to j = 14);
-the all-j clauses rest on the re-derived proofs, not on these ranges, and the
-SHARPNESS sentence is a measured-range datum verified on exactly its quoted
-range and, as the statement says, never a for-all-m claim (p_3(m) < m + 1
-from m = 50 and p_5(m) < m + 1 from m = 46). The record does not review
-L325, L329, L330 or L327; it does not settle whether a T-cycle inside one
-block exists (Finding 5), which the clauses do not need; and it did not
-compare its attacks with the earlier review's, which independence kept from
-the reviewer: the (b) route is certified structurally different from the
-author's, and the tier-1 acceptance stands on this graded review alone, with
-no claim of two independent cycles on any clause. The findings and the
-grade's non-binding repair items are recorded on the card's Roadmap and not
-applied; any edit to the statement field moves the bytes off this reviewed
-subject and is a new subject needing its own review.
+`evidence/main.py` as they stood on 2026-09-18T23:06:10Z, which are the
+current bytes. L335 has no Lean declaration; no fidelity judgment exists and
+tier 2 is not asserted. The computations are finite (the author evidence's
+arc census to j = 12, m <= 12 and dwell census to j = 12 in full mode; the
+legs' census to j = 20, forward-refinement count to j = 16, m <= 20,
+periodicity scan to j = 60, L*(j) to 10^5 and grid to 400; the grader's arcs
+to j = 14); the all-j clauses rest on the re-derived proofs, not on these
+ranges, and the SHARPNESS sentence is a measured-range datum verified on
+exactly its quoted range and, as the statement says, never a for-all-m claim
+(p_3(m) < m + 1 from m = 50 and p_5(m) < m + 1 from m = 46). The record does
+not review L325, L329, L330 or L327; it does not settle whether a T-cycle
+inside one block exists (Finding 5), which the clauses do not need; and it
+did not compare its attacks with the earlier review's, which independence
+kept from the reviewer: the (b) route is certified structurally different
+from the author's, and the tier-1 acceptance stands on this graded review
+alone, with no claim of two independent cycles on any clause. The findings
+and the grade's non-binding repair items are recorded on the card's Roadmap
+and not applied; any edit to the statement field moves the bytes off this
+reviewed subject and is a new subject needing its own review.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own
@@ -563,7 +570,8 @@ reconstruct them, with the reviewer's recorded outputs byte-identical except
 that `p3.out`'s two traceback paths are written `<scratch>/p3.py` and
 `tools/core/maps.py`; `grader_checks.out` is the capture at this filing, as
 the Legs paragraph says. Not retained: the extraction folder (the subject is
-`git show 715492558:<path>`), the reviewer's full planted copies and base
+the named paths as they stood on 2026-09-18T23:06:10Z; no copy of that date
+is retained), the reviewer's full planted copies and base
 copy (reconstructed by the patches), and the grader's rerun logs of the two
 reviewer legs (described under Legs). The path maintenance was made after the
 grade was written by a preparer who is neither the reviewer nor the grader,

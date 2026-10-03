@@ -1,4 +1,4 @@
-"""Grader spot-check for L335 at 715492558: exercise the (b)->(c) mechanism
+"""Grader spot-check for L335 as of 2026-09-18: exercise the (b)->(c) mechanism
 arc by arc (own implementation, exact rationals), a third route to p_j(m)
 (sampled itineraries), the pointwise no-11 fact, and the (e)/(f) constants."""
 from fractions import Fraction as F

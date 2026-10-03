@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent checks for L325 (fresh-context review at 01e88d5a0).
+"""Reviewer's independent checks for L325 (fresh-context review as of 2026-09-18).
 
 Structurally different from the author evidence: no import of the in-repo
 ``tools`` package; the Syracuse step is re-implemented with ``(n & -n)``-free

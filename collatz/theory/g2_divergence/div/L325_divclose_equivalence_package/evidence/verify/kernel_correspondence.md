@@ -50,12 +50,11 @@ content modules).
 ## Fingerprint reproduction
 
 The manifest's `statement.sha256Unfolded` for L325 — the generated
-fingerprint of the unfolded statement that `lean/Manifest.json` carries at
-the landing commit `b930d450cafa964df7414b1d779700c871c6ee2a` — was
-reproduced in three independent clean-clone gates plus a sixteen-probe
-hand-transcription run of the row read live from the card's statement block,
-every probe discharged through explicit term-mode projections of
-`Collatz.L325.claim`, never `simp`.
+fingerprint of the unfolded statement that `lean/Manifest.json` carried at
+the landing of 2026-08-01 — was reproduced in three independent clean-clone
+gates plus a sixteen-probe hand-transcription run of the row read live from
+the card's statement block, every probe discharged through explicit
+term-mode projections of `Collatz.L325.claim`, never `simp`.
 
 ## Disclosure addendum (binding readings for the auditor)
 

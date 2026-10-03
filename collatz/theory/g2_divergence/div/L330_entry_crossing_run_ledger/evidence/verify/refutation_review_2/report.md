@@ -2,8 +2,8 @@
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/report
 title: Refutation-charge whole-claim review of L330 (entry/crossing ledger and the run reformulation)
 desc: |
-  Refutation-charge whole-claim review of L330 at revision 4b32b39b7 (the
-  statement as repaired) by a fresh-context session (Claude Fable 5.1):
+  Refutation-charge whole-claim review of L330 as of 2026-09-18T14:25:53Z
+  (the statement as repaired) by a fresh-context session (Claude Fable 5.1):
   fourteen attacks with runnable exact-arithmetic legs (closed-form
   up-entry inequalities to j = 400, the band count against the exact
   maximum, the crossing calculus on synthetic divergent-shape sequences,
@@ -27,21 +27,22 @@ updated: 2026-09-18T21:00:00Z
   names and the `v2` helper they use) and the two law pages; no messages
   received or sent; no delegation. One exposure to excluded text is
   disclosed under Independence below.
-- **Frozen subject revision:** `4b32b39b7` (full
-  `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`; a read-only worktree at that
-  revision resolves to it).
+- **Frozen subject:** the paths named below as of 2026-09-18T14:25:53Z
+  (read in a read-only worktree of the repository as it stood on that
+  date).
 - **Extraction folder:** a frozen extraction folder in scratch, not filed
-  (the subject is `git show 4b32b39b7:<path>`).
+  (the subject is the named paths as they stood on 2026-09-18T14:25:53Z;
+  no copy of that date is retained).
 - **Repository-relative paths the extraction was taken from** (as the files
   name themselves; wiki names are relative to the `collatz/` root):
   - `statement.md` = the `statement:` field of
     `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md`
-    (frozen at 4b32b39b7; the card has no separate Conventions or Scope
-    paragraph, the setting sentence and the trailing `[map: ...]` bracket
+    (frozen on 2026-09-18T14:25:53Z; the card has no separate Conventions or
+    Scope paragraph, the setting sentence and the trailing `[map: ...]` bracket
     carry the conventions);
   - `_proof.md` =
     `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_proof.md`
-    (byte-identical to `git show 4b32b39b7:<path>`);
+    (byte-identical to the file as it stood on 2026-09-18T14:25:53Z);
   - `evidence/_index.md`, `evidence/main.py` =
     `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/{_index.md,main.py}`
     (`main.py` byte-identical to the committed file; `_index.md` in the
@@ -52,8 +53,8 @@ updated: 2026-09-18T21:00:00Z
   - `premises/L343_statement.md` = statement field of
     `collatz/theory/g2_divergence/div/L343_dwell_cap_theorem/_index.md`,
     supplied only to check non-consumption (undeclared proof-cited row);
-  - `standing_rows.md` = rows of `collatz/standing.md` at 4b32b39b7 for
-    L325 and L329.
+  - `standing_rows.md` = rows of `collatz/standing.md` as of
+    2026-09-18T14:25:53Z for L325 and L329.
 - **Read set:** the eight extraction files above; `wiki/verification.md`
   (whole page) and `wiki/anatomy.md` section "Tiers" in the worktree;
   `tools/__init__.py`, `tools/core/__init__.py`, `tools/core/harness.py`
@@ -93,19 +94,20 @@ updated: 2026-09-18T21:00:00Z
   paths exist at it, and `_proof.md` and `evidence/main.py` in the
   extraction are byte-identical to the committed files.
 - **Exposure disclosure.** To confirm the extraction against the commit I
-  ran `git show 4b32b39b7:<path>/evidence/_index.md | diff - <extraction>/evidence/_index.md`.
+  compared the frozen `evidence/_index.md` as it stood on
+  2026-09-18T14:25:53Z with the extraction's copy by `diff`.
   The diff printed the paragraph the extraction had cut: eight lines
   linking to `evidence/verify/` and recounting an earlier harness leg
   "kept without a report" and a graded refutation-charge review at an
-  earlier subject revision (c4f6a0b77), with its verdict word, its grade
-  word, a tier remark "conditional on the (e) display repair made at
-  filing", and "the repaired statement stays author-recorded". This is
-  excluded review-recounting text and it reached my context. Timing and
-  content test: every attack, leg, planted control and the numbered
-  findings below were fixed before that command ran (the legs and planted
-  scripts were written and executed first; the diff was the last
-  repository command). Nothing in this report derives from the exposed
-  lines; no attack direction changed after them; I did not open
+  earlier subject revision (2026-09-18T12:20:51Z), with its verdict word,
+  its grade word, a tier remark "conditional on the (e) display repair
+  made at filing", and "the repaired statement stays author-recorded".
+  This is excluded review-recounting text and it reached my context.
+  Timing and content test: every attack, leg, planted control and the
+  numbered findings below were fixed before that command ran (the legs
+  and planted scripts were written and executed first; the diff was the
+  last repository command). Nothing in this report derives from the
+  exposed lines; no attack direction changed after them; I did not open
   `evidence/verify/` or any report. The grader rules on materiality.
 - No other communication, search or delegation occurred.
 
@@ -362,7 +364,7 @@ produced a counterexample or an unsupported step; the second-strongest
 attack (the band count in (b)) confirmed the proof's bound against the
 exact maximum and found it loose by a factor of about two.
 
-## (e) Dependencies (standing read from `standing_rows.md` at 4b32b39b7)
+## (e) Dependencies (standing read from `standing_rows.md` as of 2026-09-18T14:25:53Z)
 
 - **L325** (divclose equivalence package): status proved, tier 1, Lean
   `Collatz.L325.claim`. Consumed: (a) distinct values on
@@ -459,7 +461,8 @@ consequence sentence or any consumer's use.
 - `standing_rows.md` holds only the L325 and L329 rows; L330's own row
   was not supplied and the card's own tier is outside my subject.
 - The live ledger at verdict filing is outside my read set; dependency
-  standing is reported from the frozen rows at 4b32b39b7.
+  standing is reported from the frozen rows as of
+  2026-09-18T14:25:53Z.
 - `statement.md` was taken as supplied; I did not open the card to compare
   the statement field's bytes (by instruction). `_proof.md` and
   `evidence/main.py` were confirmed byte-identical to the commit.

@@ -175,7 +175,7 @@ as a reviewer leg, without a report or grade, so it confers no tier. The
 premise
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](b)
 is consumed at the standing on its own card: it reads tier 0 (lowered for want
-of a retained record of its own; at 6c1c2eefb it read tier 1).
+of a retained record of its own; as of 2026-09-17 it read tier 1).
 
 **Sharp-constant note (tier 0, kernel-anchored).** The filed GLOBAL CAP
 constant (10/9) e^{1/3} = 1.550680... is provably not sharp: the sharper
@@ -192,7 +192,7 @@ certification.
 ## Roadmap
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/` of an
-  independent fresh-context refutation review (subject revision, paths,
+  independent fresh-context refutation review (subject date, paths,
   verdict) graded by a separate grader; the retained reviewer harness under
   `evidence/verify/` is a leg, not a report.
 - [ ]

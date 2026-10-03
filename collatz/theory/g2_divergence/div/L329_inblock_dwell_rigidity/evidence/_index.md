@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence
@@ -21,10 +21,10 @@ updated: 2026-09-18T12:01:23Z
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|verify/]]: Independent verification records for L329: main.py, the harness of an
 earlier fresh-context adversarial review, kept as a leg without a
 report (it confers no tier), and refutation_review/, the
-graded refutation-charge whole-claim review at subject revision
-01e88d5a0 (verdict refutation-failed; grade PASS, tier 1) with the
-reviewer's legs, six planted controls and the grader's spot-check; the
-record the claim's tier 1 cites.
+graded refutation-charge whole-claim review as of 2026-09-18 (verdict
+refutation-failed; grade PASS, tier 1) with the reviewer's legs, six
+planted controls and the grader's spot-check; the record the claim's
+tier 1 cites.
 
 ***
 

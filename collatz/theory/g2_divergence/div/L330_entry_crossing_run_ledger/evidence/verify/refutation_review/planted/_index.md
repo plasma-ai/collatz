@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/planted
 desc: |
   The seven planted controls of the L330 review: unified diffs against the
-  frozen evidence/main.py at c4f6a0b77, each changing one line -- the
+  frozen evidence/main.py as of 2026-09-18, each changing one line -- the
   source-band floor raised by 4, the bottom band narrowed, the supply
   constant 4 lowered to 1, never-skip tightened to a false bound, the
   certificate's 79 changed to 78, the parity residue 1 changed to 2, and
@@ -49,14 +49,16 @@ updated: 2026-09-18T13:45:00Z
 ***
 
 Each `p<n>_<leg>.diff` is a unified diff against the frozen `evidence/main.py`
-at `c4f6a0b77` changing one line, and `p<n>_<leg>.out` is the recorded output
-of the reconstructed copy run with `--quick`. The copies carry the frozen
-program's own docstring, which describes the unmutated checks. Reconstruct
-and run a copy from the repository root, writing the copy to a scratch
-location outside the tree:
+as of 2026-09-18 changing one line, and `p<n>_<leg>.out` is the recorded
+output of the reconstructed copy run with `--quick`. The copies carry the
+frozen program's own docstring, which describes the unmutated checks.
+Reconstruct and run a copy from the repository root, writing the copy to a
+scratch location outside the tree (the frozen `evidence/main.py` is
+byte-identical to the working-tree copy, checked on 2026-10-02, so the copy is
+taken from the tree):
 
 ```sh
-git show c4f6a0b77:collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py > <scratch>/p1_source_band.py
+cp collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py <scratch>/p1_source_band.py
 patch <scratch>/p1_source_band.py collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/planted/p1_source_band.diff
 PYTHONPATH=. python3 <scratch>/p1_source_band.py --quick
 ```

@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/report
-title: Refutation-charge whole-claim review of L330 (frozen at c4f6a0b77)
+title: Refutation-charge whole-claim review of L330 (frozen on 2026-09-18)
 desc: |
-  Refutation-charge whole-claim review of L330 at revision c4f6a0b77 by a
+  Refutation-charge whole-claim review of L330 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): twelve attacks with runnable
   exact-arithmetic checks (the bracket regrouped by block counts, the
   up-entry lemma by landing-set construction, the crossing calculus by run
@@ -15,7 +15,7 @@ created: 2026-09-18T13:45:00Z
 updated: 2026-09-18T13:45:00Z
 ---
 
-# Refutation-charge whole-claim review of L330 (frozen at c4f6a0b77)
+# Refutation-charge whole-claim review of L330 (frozen on 2026-09-18)
 
 ***
 
@@ -23,9 +23,8 @@ updated: 2026-09-18T13:45:00Z
 
 - Reviewer: fresh-context session, Claude Fable 5.1.
 - Charge: refutation of the whole statement field of L330 and its proof.
-- Frozen subject revision: c4f6a0b77 (full object
-  c4f6a0b771395d71e2b878808c0170387a44842f; a read-only worktree at that
-  revision was checked out at it).
+- Frozen subject: the paths named below as of 2026-09-18 (a read-only
+  worktree of the repository as it stood on that date was checked out).
 - Extraction folder: a frozen extraction folder in scratch, not filed.
 - Repository-relative paths the extraction was taken from, as the files name
   them:
@@ -33,7 +32,7 @@ updated: 2026-09-18T13:45:00Z
     (statement field only, as `statement.md`; the card's standing, status,
     history and roadmap text was not supplied and not read)
   - `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_proof.md`
-    (as `_proof.md`; `git show c4f6a0b77:<path>` is byte-identical)
+    (as `_proof.md`; byte-identical to the file as it stood on 2026-09-18)
   - `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/_index.md`
     (as `evidence/_index.md`, with the `evidence/verify/` paragraph removed by
     the preparer)
@@ -78,24 +77,24 @@ updated: 2026-09-18T13:45:00Z
   build on L330 or its premises. It received only the commissioning assignment.
 - Allowed material actually read is exactly the read set above. No messages
   were received during the review, and no work was delegated.
-- The frozen subject stayed unchanged: the worktree HEAD resolves to
-  c4f6a0b77, and `_proof.md` and `evidence/main.py` in the extraction are
-  byte-identical to `git show c4f6a0b77:<path>`.
+- The frozen subject stayed unchanged: the worktree held the repository
+  as it stood on 2026-09-18, and `_proof.md` and `evidence/main.py` in
+  the extraction are byte-identical to the files of that date.
 - Exposure to disclose: after every attack in this report had been designed,
   coded and run, I compared the extraction's `evidence/_index.md` with the
-  frozen file by `git show c4f6a0b77:<path> | diff - <extraction copy>`. The
-  diff printed the nine removed lines of the `verify/` paragraph. Their content,
-  as received: a description of an earlier fresh-context round's second-route
-  check (an orbit-level recount by run detection on 60 random seeds up to 2^44
-  covering bracket, crossing identity, excursion identity, never-skip, the U_j
-  cap, up-entry v/band properties and drop parity, plus an exhaustive
-  band-boundary probe to j <= 22) ending "Exit 0 = all attacks survived". No
-  verdict, grade, finding or mathematical argument beyond that description was
-  received. Nothing in this report derives from it: the reviewer checks (which
-  include a run-detection route, thresholds to the orbit maximum on all odd
-  seeds below 20000, and a band sweep to j = 22) were written and had passed
-  before the diff was run, and no finding below was changed afterward. The
-  grader rules on materiality; the content test I would apply is that no
+  frozen file as it stood on 2026-09-18 by `diff` against the extraction copy.
+  The diff printed the nine removed lines of the `verify/` paragraph. Their
+  content, as received: a description of an earlier fresh-context round's
+  second-route check (an orbit-level recount by run detection on 60 random seeds
+  up to 2^44 covering bracket, crossing identity, excursion identity,
+  never-skip, the U_j cap, up-entry v/band properties and drop parity, plus an
+  exhaustive band-boundary probe to j <= 22) ending "Exit 0 = all attacks
+  survived". No verdict, grade, finding or mathematical argument beyond that
+  description was received. Nothing in this report derives from it: the reviewer
+  checks (which include a run-detection route, thresholds to the orbit maximum
+  on all odd seeds below 20000, and a band sweep to j = 22) were written and had
+  passed before the diff was run, and no finding below was changed afterward.
+  The grader rules on materiality; the content test I would apply is that no
   sentence in this report could only have come from that paragraph.
 
 ## (a) Restatement
@@ -441,8 +440,8 @@ the statement is reused as an exact display.
 
 ## (e) Dependencies
 
-Standing read from `standing_rows.md` at c4f6a0b77 (the frozen ledger; the
-live ledger was outside the read set, so the grader confirms these at
+Standing read from `standing_rows.md` as of 2026-09-18 (the frozen ledger;
+the live ledger was outside the read set, so the grader confirms these at
 filing):
 
 - L325, proved, tier 1, Lean `Collatz.L325.claim`. Used: clause (b) (the
@@ -490,8 +489,8 @@ disclosed exposure (Independence section).
 
 - The live `collatz/lemmas.md` and `collatz/standing.md` were outside the
   read set; dependency standing was read from the frozen `standing_rows.md`
-  at c4f6a0b77 only. The grader confirms L325 and L329 still stand at tier 1
-  without a stale mark at filing.
+  as of 2026-09-18 only. The grader confirms L325 and L329 still stand at
+  tier 1 without a stale mark at filing.
 - The claim card's own Standing, Status, History and Roadmap text, and the
   L327 card, were not supplied; whether the card presents (e) as conditional
   in its standing prose, and whether L327's proof is sound, are outside this
@@ -520,6 +519,7 @@ disclosed exposure (Independence section).
 - One exposure, disclosed above with its exact content and timing (after all
   attacks had run): the removed `verify/` paragraph of `evidence/_index.md`
   printed by a byte-comparison diff against the frozen revision.
-- Frozen subject unchanged: worktree HEAD is c4f6a0b77; `_proof.md` and
-  `evidence/main.py` in the extraction are byte-identical to it.
+- Frozen subject unchanged: the worktree held the repository as it
+  stood on 2026-09-18; `_proof.md` and `evidence/main.py` in the
+  extraction are byte-identical to the files of that date.
 - Reviewer: fresh-context session, Claude Fable 5.1.

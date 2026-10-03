@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/grade
 title: "L647 grade: refutation-charge whole-claim review"
-desc: "Grade of the L647 refutation-charge review by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence, the grader's own re-derivation and a third-route check of A1; grade PASS, tier 1 asserted for L647 at bfff36c3 while its six premises stand at tier at least 1, with filing conditions."
+desc: "Grade of the L647 refutation-charge review by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence, the grader's own re-derivation and a third-route check of A1; grade PASS, tier 1 asserted for L647 as of 2026-09-17 while its six premises stand at tier at least 1, with filing conditions."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -17,20 +17,20 @@ updated: 2026-09-17T20:45:00Z
   assignment; delegated nothing; sent and received no messages during the
   grading; edited nothing under the frozen worktree or the main checkout
   (`git status --short` empty in the read-only worktree before and after;
-  HEAD `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1` throughout).
+  the repository as it stood on 2026-09-17 throughout).
 - **Report graded:**
   `collatz/theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**). At filing the citation becomes the repository path
   under the claim's `evidence/verify/`.
-- **Subject:** L647, revision `bfff36c3`, paths
+- **Subject:** L647 as of 2026-09-17, paths
   `collatz/theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/{_index.md,_proof.md,evidence/_index.md,evidence/main.py}`,
   whole `statement:` field (CONVENTIONS, HYPOTHESES BANK, CLAIM with
   mechanisms (a) and (b), SCOPE); premises L10, L115, L325, L379, L577,
   L683 read as `statement:` fields; `collatz/standing.md` rows.
 - **Review kind:** refutation-charge whole-claim review. L647 has no Lean
-  declaration at `bfff36c3` (empty `lean` column in `standing.md`), so this is
-  not a fidelity audit and tier 2 is not in question.
+  declaration as of 2026-09-17 (empty `lean` column in `standing.md`), so this
+  is not a fidelity audit and tier 2 is not in question.
 
 ## Grade
 
@@ -43,7 +43,7 @@ re-derived and reran (sections 3 and 4 below).
 **Tier 1.** Under `wiki/verification.md` (Independence and the assignment), a
 PASS grade on a refutation-charge whole-claim review whose verdict is
 refutation-failed is the tier-1 acceptance. This grade is that acceptance for
-L647 at revision `bfff36c3`. The card records the tier citing this grade and
+L647 as of 2026-09-17. The card records the tier citing this grade and
 asserts none of its own. Tier 2 is declined: no kernel proof of L647 exists,
 so the clean-checkout Lean gate condition does not arise.
 
@@ -54,14 +54,14 @@ Every required part is present and identifiable; nothing is void.
 | Part | Where | Present |
 | --- | --- | --- |
 | Subject block: reviewer role and independence facts | Subject, first bullet | yes |
-| Subject block: frozen commit and repository-relative paths | Subject, bullets 2 and 4 | yes (`bfff36c3bffca05...`, clean read-only checkout, full read set listed, not-read list given) |
+| Subject block: frozen commit and repository-relative paths | Subject, bullets 2 and 4 | yes (the state of 2026-09-17, clean read-only checkout, full read set listed, not-read list given) |
 | Subject block: exact claim scope and convention | Subject, bullet 3 | yes (whole `statement:` field; map `T`, plus lane, `rep` least positive, `V >= 0` fixed) |
 | Subject block: independent reasoning; code location and rerun instructions | Subject, last bullet; appendix | yes (two legs with source reproduced in full; `python3 leg_negative_seed.py`, `python3 leg_boundary_word.py`) |
 | (a) Restatement in own words preserving quantifiers, scope, convention | (a) | yes (i.o. versus eventually kept; `V` fixed; plus lane; `rep` convention; mechanisms named as part of the claim; explicit "nothing about `Phi_j -> infinity` is asserted") |
 | (b) Item-by-item checklist verdicts | (b) | yes: all 7 canonical failure modes, all 12 named patterns, the Collatz-specific 2-adic item, and the two neighbouring disciplines each carry an explicit verdict or an explicit "not applicable" |
 | (c) Weakest steps re-derived, up to three | (c) | yes (A1 by the negative seed; the forced package; step (1)) |
 | (d) Strongest attack and why it failed | (d) | yes (A1 wrap, reduced to an impossible arithmetic condition) |
-| (e) Dependency standing with ledger reading recorded | (e) | yes (six rows, clause consumed, tier at `bfff36c3`, "used more than stated?" column, frozen and live readings stated to coincide) |
+| (e) Dependency standing with ledger reading recorded | (e) | yes (six rows, clause consumed, tier as of 2026-09-17, "used more than stated?" column, frozen and live readings stated to coincide) |
 | Attacks exhibited | Attacks run, A1-A10 plus 11 planted controls | yes |
 | Numbered findings with severity and load-bearing status | Findings 1-7 | yes |
 | Verdict word in full | Verdict | yes ("refutation-failed") |
@@ -100,8 +100,8 @@ assignment defect to resolve.
   committed card text, not the author's private plans, motivating narrative
   or sibling verdicts. (iv) The exposure was disclosed immediately in the
   report rather than discovered. The grader weighs it as immaterial.
-- **Frozen subject unchanged.** Confirmed by this grader: HEAD
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`, clean tree, and the read paths
+- **Frozen subject unchanged.** Confirmed by this grader: the repository as
+  it stood on 2026-09-17, clean tree, and the read paths
   exist with the content the report describes (the `evidence/` folder holds
   only `_index.md` and `main.py`; there is no `evidence/verify/`).
 
@@ -201,18 +201,19 @@ rendering note fixes the word reading, under which the equivalence is
 correct; the grader, like the reviewer, did not read the corpus's orbit-level
 `H2` and makes no statement about it. Finding 5 confirmed: `standing.md`
 records L683 at tier 2 while the statement says "tier 1". Finding 6
-confirmed: no `evidence/verify/` exists at `bfff36c3`, so the card's present
-tier-1 prose (pin 9b36b5b9) rests on no filed record; this grade replaces
-that basis.
+confirmed: no `evidence/verify/` existed on 2026-09-17, so the card's present
+tier-1 prose (pinned on 2026-07-31) rests on no filed record; this grade
+replaces that basis.
 
 ## 4. Dependency reading at grading
 
-Read in both the frozen ledger (the read-only worktree, `bfff36c3`) and
-the live ledger (main checkout, also at `bfff36c3` when this grade was
-written): L10 proved / 1; L115 proved / 1; L325 proved / 1; L379 proved / 1;
-L577 proved / 1; L683 proved / 2. The only `stale` marks in the table are
-L302 and L303, neither cited. Every load-bearing premise stands at tier at
-least 1 with no stale mark. No dependency is pending.
+Read in both the frozen ledger (the read-only worktree of the repository as
+it stood on 2026-09-17) and the live ledger (main checkout, at the same
+state when this grade was written): L10 proved / 1; L115 proved / 1; L325
+proved / 1; L379 proved / 1; L577 proved / 1; L683 proved / 2. The only
+`stale` marks in the table are L302 and L303, neither cited. Every
+load-bearing premise stands at tier at least 1 with no stale mark. No
+dependency is pending.
 
 ## 5. Conditions
 
@@ -225,16 +226,16 @@ least 1 with no stale mark. No dependency is pending.
    implementation does not satisfy the recomputation requirement; the filed
    copies do.
 2. **Re-check the six rows at filing.** If the live ledger has moved past
-   `bfff36c3` by filing time, re-read L10, L115, L325, L379, L577, L683 in
+   2026-09-17 by filing time, re-read L10, L115, L325, L379, L577, L683 in
    `collatz/standing.md`; the tier-1 acceptance holds only while every row
    stands at tier at least 1 with no stale mark.
 3. **Reconcile the card.** The standing prose must cite this report and grade
    by repository path and by role (reviewer: fresh-context session, Claude
    Fable 5.1; grader: separately spawned fresh-context session, Claude Fable
-   5.1), and must no longer rest the tier on the unfiled pin 9b36b5b9 prose
-   (keep it, if at all, as history explicitly marked as unfiled). The
-   roadmap item claiming tier 1 from the earlier cycle is reconciled in the
-   same change.
+   5.1), and must no longer rest the tier on the unfiled prose of the
+   2026-07-31 pin (keep it, if at all, as history explicitly marked as
+   unfiled). The roadmap item claiming tier 1 from the earlier cycle is
+   reconciled in the same change.
 4. **Reviewed bytes.** Repairs recommended by the findings (moving the
    negative-seed proof of A1 into `_proof.md`; dropping the "tier-0
    candidate" labels; "L683 ... tier 1" to tier 2; stating that `H2_V` on an
@@ -243,7 +244,7 @@ least 1 with no stale mark. No dependency is pending.
    `_proof.md` means the current text is no longer the reviewed text; the
    card's standing line must then say so and name the difference, per
    `wiki/verification.md` (Exact subjects and durable evidence). The
-   mathematics warranted by this grade is that of revision `bfff36c3`.
+   mathematics warranted by this grade is that of the revision of 2026-09-17.
 5. **No names.** The filed report and grade identify reviewer and grader by
    role and model only; the report already complies.
 

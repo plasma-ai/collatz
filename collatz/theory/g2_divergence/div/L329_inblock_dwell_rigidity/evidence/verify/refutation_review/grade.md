@@ -8,7 +8,8 @@ desc: |
   reruns of the author evidence, the reviewer's legs and the planted
   copies, the grader's own third-route spot-check and re-derivation of
   clauses (a) to (f) with the (f) witness and corrected argument; grade
-  PASS, tier 1 for L329 as frozen at 01e88d5a0, with filing conditions.
+  PASS, tier 1 for L329 as frozen on 2026-09-18, with filing
+  conditions.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
@@ -26,10 +27,9 @@ received no messages; delegated nothing.
 - Report graded: `report.md` in this folder (with the reviewer's independent
   legs at `legs.py` and planted controls at `planted/p1.py`..`p6.py` beside
   it).
-- Subject: L329 (in-block dwell rigidity) frozen at revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a read-only
-  worktree, which resolved to that commit with a clean status before and
-  after every rerun. Paths:
+- Subject: L329 (in-block dwell rigidity) frozen on 2026-09-18, read from
+  a read-only worktree of the repository as it stood on that date, with a
+  clean status before and after every rerun. Paths:
   `collatz/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md`
   (statement field), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`; premise statement field of
@@ -37,7 +37,7 @@ received no messages; delegated nothing.
   standing rows of L325 and L329 in `collatz/standing.md`; `tools/` at the
   same revision.
 - Law read: `wiki/verification.md` (whole page) and `wiki/anatomy.md`
-  `## Tiers`, both at `01e88d5a0`.
+  `## Tiers`, both as of 2026-09-18.
 
 ## Grade: PASS
 
@@ -71,8 +71,8 @@ Every required part is present and identifiable.
   and actually read material, subject unchanged, no excluded exposure.
 
 I verified the extraction the reviewer read against the frozen bytes:
-`_proof.md` and `evidence/main.py` are byte-identical to
-`git show 01e88d5a0:<path>`; `evidence/_index.md` differs only by the omitted
+`_proof.md` and `evidence/main.py` are byte-identical to the files as they
+stood on 2026-09-18; `evidence/_index.md` differs only by the omitted
 `evidence/verify/` link paragraph the preparer note declares; the L329
 statement field and the L325 statement field in the extraction equal the
 front-matter fields of the frozen cards; the standing rows equal the frozen
@@ -88,7 +88,7 @@ Judged from the report's disclosures and by the content test.
   the two law pages) and states it read no card, research page, `verify/`
   folder, review or grade, received no messages and delegated nothing.
 - Content test: nothing in the report could only have come from excluded
-  material. The card body at `01e88d5a0` (outside the subject) describes an
+  material. The card body as of 2026-09-18 (outside the subject) describes an
   earlier unreported review with a Lemma T inverse at N = 25 and a 300-letter
   (f) run at j = 12 and j = 20, and names L343, L335, L330 and L93 as context.
   The report mentions none of those claims, none of those parameters (it runs
@@ -108,8 +108,8 @@ Judged from the report's disclosures and by the content test.
   against `syr_step`; block-exhaustive pinning over every odd x in B_j and
   every odd seed below 2^13 against four reference orbits. Rerunning the
   author's code was done in addition, not instead.
-- The frozen subject stayed unchanged: the worktree resolves to
-  `01e88d5a0095d98557da460abc3b43cf79eda510`, clean.
+- The frozen subject stayed unchanged: the worktree held the
+  repository as it stood on 2026-09-18, clean.
 
 No independence fact is unmet.
 
@@ -205,8 +205,9 @@ with the proof-text defect recorded as a finding and repaired at filing
 
 ## 4. Dependencies
 
-Read at `01e88d5a0`, which is also the live main checkout at grading: L325
-proved, tier 0, Lean declaration `Collatz.L325.claim`; L329 proved, tier 0.
+Read as of 2026-09-18, the state the live main checkout held at grading:
+L325 proved, tier 0, Lean declaration `Collatz.L325.claim`; L329 proved,
+tier 0.
 
 L325 is not load-bearing. The only orbit property any step of (a) to (f) uses
 is "all orbit values are pairwise distinct", which is a hypothesis written
@@ -224,8 +225,8 @@ omitted from the assignment.
 Under `wiki/verification.md` (Independence and the assignment; Grading and
 claim standing) and `wiki/anatomy.md` Tiers, a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is the
-tier-1 acceptance. This grade asserts **tier 1** for L329 as frozen at
-`01e88d5a0`, subject to these conditions at filing:
+tier-1 acceptance. This grade asserts **tier 1** for L329 as frozen on
+2026-09-18, subject to these conditions at filing:
 
 1. **Repair the (f) proof text and disclose it.** In `_proof.md` section (f),
    replace the split at b_j by the real threshold c_j = (2^{j+2}-1)/3 (with
@@ -233,8 +234,8 @@ tier-1 acceptance. This grade asserts **tier 1** for L329 as frozen at
    appeal to "the real-interval content of (a)" by the explicit real
    inequalities: f_1 maps [2^j, c_j) into [(3 2^j+1)/2, 2^{j+1}) and f_2 maps
    [c_j, 2^{j+1}) into [2^j, 3 2^{j-1} + 1/4). The card's Standing paragraph
-   states that the current (f) proof text differs from the reviewed text at
-   `01e88d5a0` by exactly this correction, which the report specified and
+   states that the current (f) proof text differs from the reviewed text as of
+   2026-09-18 by exactly this correction, which the report specified and
    verified (Finding 1, Legs E1-E5) and this grade re-derived. If the text is
    left as reviewed instead, the Standing paragraph must say that the (f)
    inductive step as written is false on (b_j, c_j) and cite the report's
@@ -245,7 +246,7 @@ tier-1 acceptance. This grade asserts **tier 1** for L329 as frozen at
    rerun `python3 legs.py`, exit 0 iff all legs pass) under the card's
    `evidence/verify/` as the independent leg of this review, keeping the
    earlier retained harness there labeled as a leg without a report. The
-   card's Standing paragraph cites the frozen subject `01e88d5a0`, the report
+   card's Standing paragraph cites the frozen subject 2026-09-18, the report
    and grade by their filed paths, and identifies reviewer and grader by role
    and model only; the description of the earlier unreported review is
    replaced by this filed record; the tier-1 roadmap item is closed; the

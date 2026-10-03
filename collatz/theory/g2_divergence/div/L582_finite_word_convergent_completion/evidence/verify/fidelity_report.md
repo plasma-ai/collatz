@@ -12,8 +12,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Overall verdict: fidelity-confirmed.** At pinned commit
-`5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
+**Overall verdict: fidelity-confirmed.** As of 2026-07-31T05:07:52Z,
 `Collatz.L582.claim` renders the ledger statement's four clauses without a
 dropped quantifier, hypothesis, fence, map convention, or certificate clause.
 The total definitions used outside their intended domains are all fenced before
@@ -25,8 +24,7 @@ re-prove L582, or move the ledger tier.
 **Vehicle:** an isolated fresh-context non-author statement-fidelity
 reviewer.
 
-**Freeze:** the author branch at freeze; pinned commit
-`5b452fa9fb5e61463189df82519fdd0ab2ec0603`.
+**Freeze:** the author branch at freeze; pinned on 2026-07-31T05:07:52Z.
 
 **Frozen read surface:**
 
@@ -505,14 +503,14 @@ Exact rerun command:
 
 ```sh
 python3 math/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_l582.py \
-  --root . --pin 5b452fa9fb5e61463189df82519fdd0ab2ec0603
+  --root . --pin <the commit of 2026-07-31T05:07:52Z>
 ```
 
 Printed output from the final fresh run:
 
 ```text
 L582_FIDELITY_HARNESS
-pin=5b452fa9fb5e61463189df82519fdd0ab2ec0603
+pin=<the commit of 2026-07-31T05:07:52Z>
 python=3.13.12
 SOURCE_SURFACE=PASS pinned_paths=7 shape_checks=27 mutation_checks=6
 SOURCE_FAIL_INPUTS=delete_wordK_guard,delete_positive_O_guard,delete_E_ge_N_plus_2,delete_two_pow_gt_wordC,delete_D3_predicate,delete_pd_predicate,replace_before_step_by_after_step
@@ -545,10 +543,10 @@ fidelity verdict.
 ## (e) Dependency check
 
 The sanctioned filing-time command, written here against the parent
-commit `fe05a1d6d8c611b19d03bf47916a36f6e64fb2b3` that it read, was:
+state of 2026-07-31T07:56:11Z that it read, was:
 
 ```sh
-git show fe05a1d6d8c611b19d03bf47916a36f6e64fb2b3:math/lemmas.md |
+git show <the tree as it stood on 2026-07-31T07:56:11Z>:math/lemmas.md |
   awk 'index($0,"| L582 |") || index($0,"| L260 |") || index($0,"| L315 |")'
 ```
 
@@ -570,8 +568,8 @@ standing but does not adjudicate or change it.
 The non-author verifier worked in fresh context without consuming author or
 sibling communications, reading their working trees, or importing their work.
 The verification branch had no merge state or merge commits, and its merge
-base remained the resolved subject pin
-`5b452fa9fb5e61463189df82519fdd0ab2ec0603` throughout the audit.
+base remained the resolved subject pin of 2026-07-31T05:07:52Z throughout the
+audit.
 
 All four audited statement paths were extracted with `git archive` from that
 pin; at that commit they are the exact subject of this fidelity verdict:

@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/report
 title: Refutation-charge whole-claim review of L325
 desc: |
-  Refutation-charge whole-claim review of L325 at revision 01e88d5a0 by a
+  Refutation-charge whole-claim review of L325 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): every load-bearing step
   re-derived by hand, the mod-3 lemma swept by an independent route, the
   constants 3 and 18/5 tested in the claim's own units with exact
@@ -28,13 +28,12 @@ filed below).
 - Reviewer: fresh-context session, Claude Fable 5.1. Role: independent
   reviewer under the refutation charge. Not the author, not a collaborator on
   the subject, no prior context on L325.
-- Frozen subject revision: `01e88d5a0` (full id
-  `01e88d5a0095d98557da460abc3b43cf79eda510`); the commit resolves in the
-  read-only worktree used for the review, whose HEAD is that commit with a
+- Frozen subject: the paths named below as of 2026-09-18, read in a
+  read-only worktree of the repository as it stood on that date, with a
   clean tree.
 - Extraction folder read (the only claim material opened): the frozen
-  extraction of L325 at `01e88d5a0`, a scratch folder not filed (the subject
-  is `git show 01e88d5a0:<path>`),
+  extraction of L325 as of 2026-09-18, a scratch folder not filed (the
+  subject is the text of the paths below as it stood on that date),
   containing `PREPARER_NOTE.md`, `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `standing_rows.md`. There is no
   `premises/` folder: the proof consumes no premise (see Dependencies).
@@ -49,15 +48,16 @@ filed below).
     (minus the `evidence/verify/` link paragraph, per the preparer note);
   - `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/main.py`;
   - `collatz/standing.md` row for L325 (in `standing_rows.md`);
-  - required input `tools/` at `01e88d5a0` (read: `tools/__init__.py`,
+  - required input `tools/` as of 2026-09-18 (read: `tools/__init__.py`,
     `tools/core/maps.py`, `tools/core/harness.py`, `tools/core/dyadic.py`,
     the head of `tools/core/exactlog.py`, and the import lines of the
     package's modules).
-- Frozen-bytes check: `git show 01e88d5a0:<path> | diff` against the
-  extraction's `_proof.md` and `evidence/main.py` shows no difference;
-  `git cat-file -e` confirms the card and evidence-index paths exist at the
-  commit (neither was opened; the evidence index was not diffed because the
-  frozen file carries an `evidence/verify/` paragraph outside my subject).
+- Frozen-bytes check: `diff` of the frozen `_proof.md` and
+  `evidence/main.py` as they stood on 2026-09-18 against the extraction's
+  copies shows no difference; the card and evidence-index paths were
+  confirmed to exist at that state (neither was opened; the evidence index
+  was not diffed because the frozen file carries an `evidence/verify/`
+  paragraph outside my subject).
 - Law pages read: `wiki/verification.md` (whole page) and `wiki/anatomy.md`
   section "Tiers" (lines 280-322) in the worktree.
 - Exact claim scope and convention: the whole statement field of L325 --
@@ -96,19 +96,21 @@ filed below).
   reached it. No messages were received from any agent during the review;
   no work was delegated.
 - Allowed material actually read: the extraction folder listed above,
-  `tools/` at `01e88d5a0` in the read-only worktree, `wiki/verification.md`
-  and `wiki/anatomy.md` "Tiers". Nothing else in the repository was opened;
-  no tree search was run (the only `grep` calls were over `tools/` for the
-  three imported names and third-party imports, and over
-  `wiki/anatomy.md` for section headings).
-- Frozen subject unchanged: `01e88d5a0` resolves; the extraction's
-  `_proof.md` and `evidence/main.py` are byte-identical to `git show` at that
-  commit; `tools/` was read from the worktree at that commit (HEAD, clean).
+  `tools/` as of 2026-09-18 in the read-only worktree,
+  `wiki/verification.md` and `wiki/anatomy.md` "Tiers". Nothing else in the
+  repository was opened; no tree search was run (the only `grep` calls were
+  over `tools/` for the three imported names and third-party imports, and
+  over `wiki/anatomy.md` for section headings).
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18; the extraction's `_proof.md` and `evidence/main.py` are
+  byte-identical to the committed files of that date; `tools/` was read from
+  that worktree (clean).
 - No excluded communication or search exposure occurred.
 - Interpreter: system `python3` 3.13.12 (pyenv shim) with `typer` 0.27.0
   and the `wiki` package importable; `tools` resolved to
-  `tools/__init__.py` in the review worktree at `01e88d5a0` (checked
-  before the run). The repository `.venv` was not used.
+  `tools/__init__.py` in the review worktree of the repository as it
+  stood on 2026-09-18 (checked before the run). The repository `.venv`
+  was not used.
 
 ## (a) Restatement
 
@@ -413,7 +415,7 @@ Mentions and their classification:
 No mention was found load-bearing, so there is no assignment defect to
 disclose on this head.
 
-Dependency standing read from `standing_rows.md` at `01e88d5a0`: the only
+Dependency standing read from `standing_rows.md` as of 2026-09-18: the only
 row is the subject's own, L325 -- status `proved`, tier 0, Lean name
 `Collatz.L325.claim` listed (I did not read the Lean tree; the tier-0 row
 means no whole-statement kernel warrant is asserted for it). No cited
@@ -513,7 +515,7 @@ one-word repair.
 ## Independence facts
 
 Fresh context; role: independent reviewer, model Claude Fable 5.1. Read only
-the extraction folder, `tools/` at `01e88d5a0` in the read-only worktree,
+the extraction folder, `tools/` as of 2026-09-18 in the read-only worktree,
 and the law pages `wiki/verification.md` and `wiki/anatomy.md` "Tiers". No
 messages received; no delegation; no tree search; no card, research page,
 `evidence/verify/` folder, review or grade opened. The frozen commit

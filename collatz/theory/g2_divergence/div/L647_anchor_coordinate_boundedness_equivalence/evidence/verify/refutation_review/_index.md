@@ -1,23 +1,24 @@
 ---
 name: theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L647 at subject
-  revision bfff36c3: the reviewer's report (verdict refutation-failed)
-  with its two runnable legs, the separate grader's grade (PASS, tier 1
-  asserted while every premise stands at tier at least 1) with the
-  grader's third-route check, all by fresh-context sessions identified
-  by role and model, and the dependency rows read at filing.
+  Independent refutation-charge whole-claim review of L647 as of
+  2026-09-17T18:18:48Z: the reviewer's report (verdict
+  refutation-failed) with its two runnable legs, the separate grader's
+  grade (PASS, tier 1 asserted while every premise stands at tier at
+  least 1) with the grader's third-route check, all by fresh-context
+  sessions identified by role and model, and the dependency rows read
+  at filing.
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-09-17T21:21:26Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review
 
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/grade|grade]]: Grade of the L647 refutation-charge review by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence, the grader's own re-derivation and a third-route check of A1; grade PASS, tier 1 asserted for L647 at bfff36c3 while its six premises stand at tier at least 1, with filing conditions.
+[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/grade|grade]]: Grade of the L647 refutation-charge review by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence, the grader's own re-derivation and a third-route check of A1; grade PASS, tier 1 asserted for L647 as of 2026-09-17 while its six premises stand at tier at least 1, with filing conditions.
 
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/grader/_index|grader/]]: The grader's third-route check of L647's A1 from the grade's appendix,
 filed unchanged: bruteforce_a1.py finds n_min by scanning seeds,
@@ -26,19 +27,19 @@ inversion and no MASTER identity, on 161 small block words (370
 prefixes). Standard library only; exit 0 = green.
 
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/legs/_index|legs/]]: The reviewer's two runnable legs from the L647 refutation-charge
-review at subject revision bfff36c3, filed unchanged from the report's
+review as of 2026-09-17, filed unchanged from the report's
 appendix: leg_negative_seed.py proves A1 by the negative seed of the
 cylinder over 1,138,480 block words; leg_boundary_word.py checks the
 boundary word (2,1)^inf and the margin law on the 3x-1 cycle members.
 Standard library only; exit 0 = green.
 
-[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L647 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): A1 proved unconditionally by a negative-seed route, the ladder stabilization, strict Phi monotonicity, both directions, the plus-lane scope, the six premises and the five-leg gate attacked, with two runnable legs and eleven planted controls; verdict refutation-failed.
+[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L647 as of 2026-09-17 by a fresh-context session (Claude Fable 5.1): A1 proved unconditionally by a negative-seed route, the ladder stabilization, strict Phi monotonicity, both directions, the plus-lane scope, the six premises and the five-leg gate attacked, with two runnable legs and eleven planted controls; verdict refutation-failed.
 
 ***
 
-**Subject.** L647 at revision `bfff36c3`
-(`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read at a clean read-only
-checkout of that revision. Paths reviewed: the whole `statement:` field of
+**Subject.** L647 as of 2026-09-17T18:18:48Z, read at a clean read-only
+checkout of the repository as it stood on that date. Paths reviewed: the
+whole `statement:` field of
 `collatz/theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md`
 (CONVENTIONS, HYPOTHESES BANK, CLAIM with mechanisms (a) and (b), SCOPE),
 `_proof.md`, `evidence/_index.md` and `evidence/main.py`; the `statement:`
@@ -52,18 +53,19 @@ frozen bytes defer elsewhere (A1) is proved unconditionally in this report;
 the remaining findings are convention clarity, citation precision, a tier
 label, and a record gap, none of which defeats a step or the statement."
 The grader (separately spawned fresh-context session, Claude Fable 5.1)
-graded the report **PASS** and asserted **tier 1** for L647 at `bfff36c3`,
-holding "only while every row stands at tier at least 1 with no stale mark"
-(its condition 2), with the legs filed and rerun green (condition 1), the
-card reconciled (condition 3), the reviewed bytes named (condition 4) and
-roles by model only (condition 5).
+graded the report **PASS** and asserted **tier 1** for L647 as of
+2026-09-17T18:18:48Z, holding "only while every row stands at tier at least 1
+with no stale mark" (its condition 2), with the legs filed and rerun green
+(condition 1), the card reconciled (condition 3), the reviewed bytes named
+(condition 4) and roles by model only (condition 5).
 
-**Dependency rows at filing** (`collatz/standing.md` at `5155ab64`, the
-grade's condition 2). L10 proved, tier 0; L115 proved, tier 0; L325 proved,
-tier 1; L379 proved, tier 0; L577 proved, tier 1; L683 proved, tier 2. No
-stale mark on any of them (the table's stale rows are L302 and L303). At
-`bfff36c3` all six read tier at least 1; `5155ab64` lowered L10, L115 and
-L379 to tier 0 because no retained record warrants their earlier tier. The
+**Dependency rows at filing** (`collatz/standing.md` as of
+2026-09-17T20:31:07Z, the grade's condition 2). L10 proved, tier 0; L115
+proved, tier 0; L325 proved, tier 1; L379 proved, tier 0; L577 proved, tier
+1; L683 proved, tier 2. No stale mark on any of them (the table's stale
+rows are L302 and L303). As of 2026-09-17T18:18:48Z all six read tier at
+least 1; the lowering of 2026-09-17T20:31:07Z set L10, L115 and L379 to
+tier 0 because no retained record warrants their earlier tier. The
 report's (e) table consumes L10(a') and L115(i) for the prefix cylinders
 and L379's per-hop factor for the forced package, so three load-bearing
 premises read tier 0 in the live ledger and the tier-1 acceptance was not
@@ -71,9 +73,10 @@ in force at that filing: the card's `tier:` stayed 0 and its Standing said
 so. Nothing in the record changes; the acceptance applies once those rows
 again stand at tier at least 1 without a stale mark, or a separate decision
 record rules otherwise. L10, L115 and L379 returned to tier 1 on records
-filed under their own cards; L325, lowered to tier 0 by `a9fa24a6a` after
-this filing on the same ground, returned to tier 1 at the landing that
-filed its graded review at subject revision `01e88d5a0` under its card
+filed under their own cards; L325, lowered to tier 0 on
+2026-09-18T00:26:09Z after this filing on the same ground, returned to tier
+1 at the landing that filed its graded review as of 2026-09-18T09:03:29Z
+under its card
 (`collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`).
 That condition was met at that landing, every one of the six rows at tier
 at least 1 with no stale mark, and the card records tier 1 citing this
@@ -82,10 +85,11 @@ grade, in the order L10, L115, L325, L379, L577, L683, then L647.
 **Reviewed bytes.** The statement field is byte-identical to the reviewed
 text. `_proof.md` differs from the reviewed text in one gloss: its
 dependency paragraph now reads L10(a')/L115(i) as author-recorded (tier 0)
-where the reviewed text read them as tier 1 (changed by `5155ab64`); no
-mathematical step changed. The statement's glosses "tier 1 read live" on
-L10(a')/L115(i) and "L683 FLOOR, tier 1" record the ledger as it stood when
-the statement was filed (L683 is tier 2); they are not edited.
+where the reviewed text read them as tier 1 (changed on
+2026-09-17T20:31:07Z); no mathematical step changed. The statement's
+glosses "tier 1 read live" on L10(a')/L115(i) and "L683 FLOOR, tier 1"
+record the ledger as it stood when the statement was filed (L683 is tier
+2); they are not edited.
 
 **Legs.** Two reviewer legs, filed unchanged from the report's appendix
 (standard library only, exact integers and `Fraction`), run from the

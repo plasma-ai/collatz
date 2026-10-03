@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact-arithmetic verification harness for the L547 row
-(verify vehicle verify_l547; frozen pin
-ad19553d879e3e6fa09c922a75dd2da959ef9a69; see the report header for the
+(verify vehicle verify_l547; frozen tree of
+2026-07-27; see the report header for the
 authoritative freeze block; this harness re-derives, it does not read
 the artifact).
 

@@ -113,7 +113,7 @@ only; exit 0 = green.
 on its premises' tiers, is out of force while L683 reads tier 0; the card
 cites the grade and asserts no tier of its own. The record is retained under
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-at subject revision bfff36c3 the reviewer (fresh-context session, Claude
+as of 2026-09-17T18:18:48Z the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) attacked the whole statement and proof -- A1's
 storage identity, proved unconditionally by a negative-seed route; the
 nested-cylinder stabilization; strict Phi monotonicity; both directions;
@@ -125,20 +125,21 @@ session, Claude Fable 5.1; `grade.md`) graded the report **PASS** and
 asserted tier 1 for L647 at that revision, holding "only while every row
 stands at tier at least 1 with no stale mark" for the six premises L10,
 L115, L325, L379, L577 and L683. At filing the live ledger read L10, L115
-and L379 at tier 0 (lowered by 5155ab64 for want of retained records of
-their own; at bfff36c3 all six read tier at least 1), and the report
-consumes L10(a')/L115(i) for the prefix cylinders and L379's per-hop factor
-for the forced package. The grade was written conditional on those tiers,
-so the condition governed: the acceptance stayed out of force while any
-named premise read tier 0, and the card stayed author-recorded through
-01e88d5a0; the filing page records the six rows read. L10, L115 and L379
-returned to tier 1, each with its own record filed under its
-`evidence/verify/` (L115 on the review at subject revision c031baa02, filed
-under its card as `evidence/verify/refutation_review_3/`, its tier
-moving in the order L47, L48, L498, L497, then L115). L325, lowered to tier
-0 by a9fa24a6a on the same ground (at 6c1c2eefb it read tier 1), returned to
+and L379 at tier 0 (lowered on 2026-09-17T20:31:07Z for want of retained
+records of their own; as of 2026-09-17T18:18:48Z all six read tier at least
+1), and the report consumes L10(a')/L115(i) for the prefix cylinders and
+L379's per-hop factor for the forced package. The grade was written
+conditional on those tiers, so the condition governed: the acceptance stayed
+out of force while any named premise read tier 0, and the card stayed
+author-recorded through 2026-09-18T09:03:29Z; the filing page records the
+six rows read. L10, L115 and L379 returned to tier 1, each with its own
+record filed under its `evidence/verify/` (L115 on the review as of
+2026-09-18T04:19:12Z, filed under its card as
+`evidence/verify/refutation_review_3/`, its tier moving in the order L47,
+L48, L498, L497, then L115). L325, lowered to tier 0 on 2026-09-18T00:26:09Z
+on the same ground (as of 2026-09-17T23:05:53Z it read tier 1), returned to
 tier 1 at the landing of 2026-09-18 on the graded fresh-context
-refutation-charge review at subject revision 01e88d5a0 (verdict
+refutation-charge review as of 2026-09-18T09:03:29Z (verdict
 refutation-failed; grade PASS asserting tier 1) filed under its card at
 `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`.
 Checked against the live table at that landing (2026-09-18), the grade's
@@ -158,50 +159,51 @@ six-rung review and grade its card describes are not retained. The same
 condition therefore takes the acceptance out of force, and this row stands
 at tier 0, asserting nothing of its own, until L683 reads tier at least 1
 again with no stale mark.
-The statement text is unchanged since the reviewed revision (the lowering
-commit 5155ab64 changed only standing prose); `_proof.md` differs from the
-reviewed text only in its dependency paragraph's tier gloss on
-L10(a')/L115(i), which 5155ab64 changed to tier 0 (both rows have since
+The statement text is unchanged since the reviewed revision (the lowering of
+2026-09-17T20:31:07Z changed only standing prose); `_proof.md` differs from
+the reviewed text only in its dependency paragraph's tier gloss on
+L10(a')/L115(i), which that lowering changed to tier 0 (both rows have since
 returned to tier 1; the gloss is not edited). MASTER and the prefix
 cylinders consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
 (the statement's glosses "tier 1 read live" on L10(a')/L115(i) and on L379
-record the standing at bfff36c3, the reviewed revision; all three read
-tier 0 from 5155ab64 until the records that lift their tiers were filed,
-and all three are consumed at the standing on their own cards); the
-finite-bank/anchor package consumes
+record the standing as of 2026-09-17T18:18:48Z, the reviewed date; all three
+read tier 0 from 2026-09-17T20:31:07Z until the records that lift their
+tiers were filed, and all three are consumed at the standing on their own
+cards); the finite-bank/anchor package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the
 standings recorded in the live ledger; the statement's gloss "L683 FLOOR,
 tier 1" is stale (L683 reads tier 0) and is not edited, and its gloss
-"L325, both tier 1 read live" records the standing at bfff36c3 and reads so
-again (L325 read tier 0 from a9fa24a6a, lowered for want of a retained
-record of its own, until the landing of 2026-09-18). A1 and B1 are local
-mechanisms re-derived in the filed report rather than unverified external
-premises.
+"L325, both tier 1 read live" records the standing as of
+2026-09-17T18:18:48Z and reads so again (L325 read tier 0 from
+2026-09-18T00:26:09Z, lowered for want of a retained record of its own,
+until the landing of 2026-09-18). A1 and B1 are local mechanisms re-derived
+in the filed report rather than unverified external premises.
 
-An earlier fresh-context verification of this claim at subject revision
-9b36b5b9 attacked A1's wrap condition, the nested-cylinder stabilization
-limit, strict Phi monotonicity, both directions, the plus-lane scope, all
-five evidence legs, and every dependency, and returned refutation-failed;
-its report survives only in git history (the verifier's tracked `report.md`
-at commit 6a6cf3af6, the sections headed L647, removed from the tree at
-c38df5acb), no grade was filed, and it is history, not the warrant for any
-standing. Its verdict section read: “refutation-failed — A1's wrap
-condition, the nesting/stabilization limit, strict Phi monotonicity, both
-implications, the plus-lane scope, the five-leg gate, and every load-bearing
-dependency survived the attacks.” The reviewer of the bfff36c3 record
-disclosed reading this whole card, including the standing prose that then
-named that earlier cycle's attack surfaces and quoted its ruling, the
-significance paragraph and the roadmap; the grader weighed the exposure as
-immaterial -- "this does not defeat independence": the standing prose "is
-what checklist item 'Verifier quotations are claims' requires the reviewer
-to check, and the reviewer did check it (finding 6)"; "The fact that L647
-already stood at tier 1 was in allowed material regardless: the frontmatter
-`desc` ('Independently survived; tier 1'), `tier: 1`, `status: proved`, and
-the allowed `standing.md` row"; and "Nothing in the report could only have
+An earlier fresh-context verification of this claim as of
+2026-07-31T10:06:08Z attacked A1's wrap condition, the nested-cylinder
+stabilization limit, strict Phi monotonicity, both directions, the plus-lane
+scope, all five evidence legs, and every dependency, and returned
+refutation-failed; its report is not retained (the verifier's tracked
+`report.md` as it stood on 2026-07-31T15:08:23Z, the sections headed L647,
+was removed from the tree on 2026-09-05), no grade was filed, and it is
+history, not the warrant for any standing. Its verdict section read:
+“refutation-failed — A1's wrap condition, the nesting/stabilization limit,
+strict Phi monotonicity, both implications, the plus-lane scope, the
+five-leg gate, and every load-bearing dependency survived the attacks.” The
+reviewer of the `refutation_review/` record disclosed reading this whole
+card, including the standing prose that then named that earlier cycle's
+attack surfaces and quoted its ruling, the significance paragraph and the
+roadmap; the grader weighed the exposure as immaterial -- "this does not
+defeat independence": the standing prose "is what checklist item 'Verifier
+quotations are claims' requires the reviewer to check, and the reviewer did
+check it (finding 6)"; "The fact that L647 already stood at tier 1 was in
+allowed material regardless: the frontmatter `desc` ('Independently
+survived; tier 1'), `tier: 1`, `status: proved`, and the allowed
+`standing.md` row"; and "Nothing in the report could only have
 come from excluded material" -- and the record's filing page states the
 ruling.
 
@@ -231,8 +233,8 @@ exact plus integrality at every hop.
 
 - [x] Minted from the moved_corner_residue_pincer route page's audited
   equivalence paragraph; the cited audit is the batch
-  identity audit (commit 1e7a8618), carried on the route page. Tier 0;
-  machine gate green.
+  identity audit (of 2026-07-31T03:21:52Z), carried on the route page.
+  Tier 0; machine gate green.
 - [x] Composition recorded on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]:
   that route's item-5 DICT dictionary (tier 0, candidate proof)
@@ -241,28 +243,29 @@ exact plus integrality at every hop.
   the exact caution that the route's augmented minimum n_min^+(j)
   differs from this claim's plain n_min(j) by exactly t_j 2^{N_j}.
   The composition did not itself discharge the verify debt, and the
-  earlier fresh-context verification at pin 9b36b5b9 described in
-  Standing has no retained record; the review at bfff36c3 does.
+  earlier fresh-context verification as of 2026-07-31T10:06:08Z
+  described in Standing has no retained record; the review as of
+  2026-09-17T18:18:48Z does.
 - [x] Independent review filed: the fresh-context refutation-charge review
-  at subject revision bfff36c3 (verdict refutation-failed) and its PASS
+  as of 2026-09-17T18:18:48Z (verdict refutation-failed) and its PASS
   grade asserting tier 1 are retained under
   `evidence/verify/refutation_review/` with the reviewer's two
-  legs. The report at commit 6a6cf3af6 (verdict refutation-failed at
-  subject revision 9b36b5b9) is history-only and ungraded.
+  legs. The report of 2026-07-31T15:08:23Z (verdict refutation-failed as
+  of 2026-07-31T10:06:08Z) is not retained and ungraded.
 - [ ] Tier 1 in force: the grade was written conditional on L10, L115,
   L325, L379, L577 and L683 all standing at tier at least 1 with no stale
   mark, so the condition governs; L10, L115 and L379 read tier 0 in the live
   ledger at filing and returned to tier 1, each with its own record filed
   (L115 last in the order L47, L48, L498, L497, then L115), and L325 read
-  tier 0 from a9fa24a6a (at 6c1c2eefb it read tier 1) until its graded
-  review at subject revision 01e88d5a0 was filed under its card; all six
-  read tier at least 1 with no stale mark at the landing of 2026-09-18, and
-  the row stood at tier 1 citing the grade, in the order L10, L115, L325,
-  L379, L577, L683, then L647. L683 now reads tier 0 for want of a graded
-  record of its own, so the acceptance is out of force and the row is
-  author-recorded until L683 reads tier at least 1 again with no stale
-  mark. The open mathematical gap remains repulsion/unboundedness of Phi on
-  every corner word, not verification of this equivalence.
+  tier 0 from 2026-09-18T00:26:09Z (as of 2026-09-17T23:05:53Z it read tier
+  1) until its graded review as of 2026-09-18T09:03:29Z was filed under its
+  card; all six read tier at least 1 with no stale mark at the landing of
+  2026-09-18, and the row stood at tier 1 citing the grade, in the order
+  L10, L115, L325, L379, L577, L683, then L647. L683 now reads tier 0 for
+  want of a graded record of its own, so the acceptance is out of force and
+  the row is author-recorded until L683 reads tier at least 1 again with no
+  stale mark. The open mathematical gap remains repulsion/unboundedness of
+  Phi on every corner word, not verification of this equivalence.
 
 ## Research
 

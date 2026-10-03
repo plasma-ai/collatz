@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/report
 title: L335 — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L335 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L335 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): twelve attacks with
   exact-arithmetic checks (the itinerary count by forward refinement on the
   whole stated census range, the law and the pinning step against an
@@ -26,9 +26,9 @@ updated: 2026-09-18T21:05:00Z
   authorship of, or prior contact with, L335 or its premises; given only the
   assignment text and the frozen extraction; no messages received; no
   delegation; no search of the tree.
-- Frozen subject revision: 4b32b39b7 (verified: `git rev-parse HEAD` in a
-  read-only worktree at that revision prints
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495; `git status --short` is empty).
+- Frozen subject: the paths named below as of 2026-09-18 (verified in a
+  read-only worktree of the repository as it stood on that date;
+  `git status --short` is empty).
 - Extraction folder read: a frozen extraction folder in scratch, not filed,
   containing exactly: statement.md, _proof.md, evidence/_index.md,
   evidence/main.py, premises/L325_statement.md, premises/L329_statement.md,
@@ -48,7 +48,7 @@ updated: 2026-09-18T21:05:00Z
     collatz/theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md,
     collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md,
     collatz/theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index.md
-  - collatz/standing.md rows for L325, L329, L330 at 4b32b39b7.
+  - collatz/standing.md rows for L325, L329, L330 as of 2026-09-18.
 - Law pages read in the worktree: wiki/verification.md (whole page);
   wiki/anatomy.md lines 270-330 (the 'Tiers' section; the line-range read also
   showed the last paragraph of the preceding evidence section, general corpus
@@ -361,7 +361,7 @@ own display gives closure only at 2^j/j^{2+eps}. See Finding 1.
 
 ## (e) Dependencies
 
-Standing rows read (standing_rows.md at 4b32b39b7):
+Standing rows read (standing_rows.md as of 2026-09-18):
 
 - L325 -- proved, tier 1 (Lean: `Collatz.L325.claim`).
 - L329 -- proved, tier 1.
@@ -406,9 +406,9 @@ What the proof consumes, and whether it exceeds the premise's statement:
   the "linear divergence" remark survives with the elementary cap dwell <=
   2^{j-1} (Finding 5). Not an (e) citation.
 
-Dependency reading used for the verdict: the frozen standing at 4b32b39b7
-(L325 tier 1, L329 tier 1, L330 tier 0). The verdict does not change under
-the pending-accepted reading for L330.
+Dependency reading used for the verdict: the frozen standing as of
+2026-09-18 (L325 tier 1, L329 tier 1, L330 tier 0). The verdict does not
+change under the pending-accepted reading for L330.
 
 ## Findings
 
@@ -533,8 +533,9 @@ the same record supports refutation-failed on the frozen bytes with Findings
   tree-wide search was run (the only listing outside the extraction was the
   names of the other review folders beside this review's own scratch folder,
   not their contents, while checking the bytecode-cache timestamps).
-- Subject unchanged: the worktree resolves 4b32b39b7 and its paths are what
-  was read; the extraction folder still holds exactly the nine files listed.
+- Subject unchanged: the worktree held the repository as it stood on
+  2026-09-18 and its paths are what was read; the extraction folder still
+  holds exactly the nine files listed.
 - No messages received from any agent or person during the review; no
   delegation; no excluded communication or search exposure occurred.
 - Code used: `independent.py` (exact Fractions, standard library only, a

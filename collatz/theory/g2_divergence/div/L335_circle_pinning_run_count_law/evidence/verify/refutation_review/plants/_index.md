@@ -2,12 +2,13 @@
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/plants
 desc: |
   The seven planted controls of the L335 review: unified diffs against the
-  frozen evidence/main.py at 4b32b39b7, each changing one line -- the (c)
-  census law weakened by 1, its additive L dropped, gamma_j's numerator
-  sign flipped, the tail constant 12/7 made 11/7, E_min off by one, the
-  census law's main term halved, and the 13/12 certificate tightened to
-  1/3 -- with each recorded quick-mode output: four fail their legs
-  (exit 1) and the three census-law weakenings pass (Finding 6).
+  frozen evidence/main.py as of 2026-09-18, each changing one line -- the
+  (c) census law weakened by 1, its additive L dropped, gamma_j's
+  numerator sign flipped, the tail constant 12/7 made 11/7, E_min off by
+  one, the census law's main term halved, and the 13/12 certificate
+  tightened to 1/3 -- with each recorded quick-mode output: four fail
+  their legs (exit 1) and the three census-law weakenings pass (Finding
+  6).
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
@@ -49,15 +50,17 @@ updated: 2026-09-18T21:05:00Z
 ***
 
 Each `p<n>_<leg>.diff` is a unified diff against the frozen `evidence/main.py`
-at `4b32b39b7` changing one line, and `p<n>_<leg>.log` is the reviewer's
+as of 2026-09-18 changing one line, and `p<n>_<leg>.log` is the reviewer's
 recorded output of the copy run with `--quick`. The copies carry the frozen
 program's own docstring, which describes the unmutated checks. Reconstruct
 and run a copy from the repository root, writing the copy to a scratch
 location outside the tree (the program imports the repository's `tools`
-package, so it runs under the repository `.venv`):
+package, so it runs under the repository `.venv`; the frozen
+`evidence/main.py` is byte-identical to the working-tree copy, checked on
+2026-10-02, so the copy is taken from the tree):
 
 ```sh
-git show 4b32b39b7:collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py > <scratch>/p1_law_minus1.py
+cp collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py <scratch>/p1_law_minus1.py
 patch <scratch>/p1_law_minus1.py collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/plants/p1_law_minus1.diff
 PYTHONPATH=. uv run --no-sync python <scratch>/p1_law_minus1.py --quick
 ```

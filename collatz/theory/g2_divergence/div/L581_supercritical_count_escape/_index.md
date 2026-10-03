@@ -147,7 +147,7 @@ unchanged by that rewrite, and that report read the earlier text.
 ## Roadmap
 
 - [x] Independent fresh-context adversarial verification ran (the
-  batch fresh-context verification reporting at commit 50226448, its report
+  batch fresh-context verification reporting on 2026-07-30, its report
   retained as
   [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|the
   retained verification report under evidence/verify/]]):

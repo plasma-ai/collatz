@@ -2,11 +2,12 @@
 name: theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report
 desc: |
   The retained subject-3 record of the batch fresh-context verification of
-  L581 at pin bfee10d3: restatement, checklist, weakest steps, strongest
-  attack, dependency check and verdict (refuted-as-stated on the row
-  whole, the main escape theorem surviving) reproduced verbatim from the
-  report at commit 50226448, with source, shared-section pointers,
-  historical-path note and attribution exactly as the report records it.
+  L581 as of 2026-07-30T08:55:26Z: restatement, checklist, weakest steps,
+  strongest attack, dependency check and verdict (refuted-as-stated on the
+  row whole, the main escape theorem surviving) reproduced verbatim from
+  the report filed on 2026-07-30T15:04:16Z, with source, shared-section
+  pointers, historical-path note and attribution exactly as the report
+  records it.
 tags: []
 sources: []
 created: 2026-09-09T05:26:58Z
@@ -18,7 +19,7 @@ updated: 2026-09-09T05:26:58Z
 ***
 
 Retained subject 3 of the four-claim batch fresh-context verification report
-of the independent verifier, filed at commit 50226448 — the
+of the independent verifier, filed on 2026-07-30T15:04:16Z — the
 report the card's roadmap cites, charged to refute L581 frozen at the pin
 below. The subject's own sections — restatement, checklist, weakest steps,
 strongest attack, dependency check, verdict — are reproduced below with
@@ -28,13 +29,11 @@ batch position word is written `subject`. The in-place
 repairs the card records answer this subject's defects; the repaired
 statement's own independent re-verification has not run.
 
-**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
-the report of record `REPORT.md` in the verification vehicle's runtime
-directory at that commit. Commit
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
-directory from the tree and ignored it, and the report never had a home in
-the corpus proper (theory, research, library), which is why it is filed here.
-The original is 1291 lines. Its readable copy,
+**Source.** The report of record `REPORT.md` in the verification vehicle's
+runtime directory as it stood on 2026-07-30T15:04:16Z. A later change, on
+2026-09-05, removed that directory from the tree and ignored it, and the
+report never had a home in the corpus proper (theory, research, library),
+which is why it is filed here. The original is 1291 lines. Its readable copy,
 `evidence/verify/assets/original_report.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first subject's claim, whose index records the source
@@ -42,9 +41,9 @@ path and revision and lists the copy's substitutions]]. The subject sections
 below are lines 781–1035 of the original, with two substitutions: the
 dependency check's ledger read command, which the original wrote against
 the parent branch, is written here against that branch's tip at filing
-time, `409cdd53` (the readable copy writes the same commit in full); and
-the original's batch vocabulary is written in the corpus's terms — a lot
-is a subject, in the section headings and the running text.
+time, as it stood on 2026-07-30T12:13:25Z (the readable copy names the same
+state); and the original's batch vocabulary is written in the corpus's terms
+— a lot is a subject, in the section headings and the running text.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-subject frozen read sets), its `## Independence` section (lines
@@ -55,9 +54,9 @@ with its rerun command and printed result) are shared by all four subjects and
 apply to this subject. They are retained in the preserved original and are not
 repeated here. Harness items 8–11 are this subject's baseline and three
 independent legs; they were not adopted into this tree and exist only beside
-the report at commit 50226448.
+the report filed on 2026-07-30T15:04:16Z.
 
-**Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
+**Frozen subject.** The tree as it stood on 2026-07-30T08:55:26Z;
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
 The Independence section records that all 16 target files of this subject
 (the card, proof, main evidence and capped-stream leg among them)
@@ -80,10 +79,11 @@ block:
 **Historical paths.** Paths inside the report are kept verbatim and refer to
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
-leads; `harness/…` and `tmp/execute/…` name files beside the report at
-commit 50226448; `409cdd53:math/lemmas.md` is the parent branch's ledger as
-read at filing time, the one line written against a revision rather than
-kept verbatim. The audited subject is unchanged.
+leads; `harness/…` and `tmp/execute/…` name files beside the report filed on
+2026-07-30T15:04:16Z; `math/lemmas.md` as it stood on 2026-07-30T12:13:25Z
+is the parent branch's ledger as read at filing time, the one line written
+against a revision rather than kept verbatim. The audited subject is
+unchanged.
 
 **Attribution, as the report records it.** The report identifies the
 reviewer only by the verification vehicle's branch name (written
@@ -295,11 +295,11 @@ exact-arithmetic reproductions.
 
 ## Subject 3 (L581) — dependency check
 
-Immediately before filing, the parent tip was
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`. The sanctioned read
+Immediately before filing, the parent tip was the tree as it
+stood on 2026-07-30T12:13:25Z. The sanctioned read
 
 ```sh
-git show 409cdd53:math/lemmas.md
+git show <the tree as it stood on 2026-07-30T12:13:25Z>:math/lemmas.md
 ```
 
 gave:

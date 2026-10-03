@@ -144,16 +144,16 @@ tree.  This filing does not spend that external warrant:
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
 L325, L329, L330 and L335 read tier 1 in the live ledger on the refutation
 reviews filed under their `evidence/verify/` (L335 on
-`refutation_review_2/`, after reading tier 0 from a9fa24a6a for want
-of a retained record of its own; at 6c1c2eefb all four read tier 1); the four
-are consumed at the standing on their own cards; so does the directly
+`refutation_review_2/`, after reading tier 0 from 2026-09-18 for want
+of a retained record of its own; as of 2026-09-17 all four read tier 1); the
+four are consumed at the standing on their own cards; so does the directly
 consumed re-proof of the universal law in L343 (lowered with this row for
-want of a retained report and distinct grade; at 6c1c2eefb it read tier 1).
+want of a retained report and distinct grade; as of 2026-09-17 it read tier
+1).
 
 **Standing addendum (verification pass).**  The commissioning manager graded
 the contract-complete report of the isolated fresh-context verifier (label
-`verify_l533`) against the whole displayed row frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
+`verify_l533`) against the whole displayed row frozen on 2026-07-27.
 The verifier was charged to refute clauses (a)--(c), every constant, the hover
 discharge, and every fixed-slope and uniformity fence.  Its strongest attack
 exhaustively tested every admissible band floor through block \(j=17\),
@@ -174,7 +174,7 @@ not retained, and the grader is named only by the commissioning role while
 the reviewed card reads "Recorded by the filing author", so no grade distinct
 from the author is shown; the description therefore confers no tier, and the
 row is author-recorded at tier 0.  L343 now reads tier 0 in the live ledger
-(at 6c1c2eefb it read tier 1) and is consumed at the standing on its own
+(as of 2026-09-17 it read tier 1) and is consumed at the standing on its own
 card.
 
 ## Roadmap
@@ -185,7 +185,7 @@ card.
   whole row, which survived it; the paragraph above describes it, and
   `evidence/verify/` holds its disposition note and adopted harness.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, scope,
+  verification contract, with its report (subject date, paths, scope,
   verdict, independence section, parts (a)-(e)) and a distinct grader's
   grade retained under `evidence/verify/`; the described pass left neither
   its report nor a grade shown distinct from the author, and the consumed

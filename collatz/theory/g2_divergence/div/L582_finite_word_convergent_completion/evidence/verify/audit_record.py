@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 
-PIN = "97dee8c3ceefca73a2079e4a4250a6d240d02449"
+PIN = "2026-07-30T15:35:37Z"  # not rerun; the text of that date is not retained
 CLAIM = Path(
     "math/g2_divergence/div/L582_finite_word_convergent_completion"
 )

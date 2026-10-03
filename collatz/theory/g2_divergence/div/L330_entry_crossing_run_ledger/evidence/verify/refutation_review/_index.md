@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L330 at subject
-  revision c4f6a0b77: the reviewer's report (verdict refutation-failed; six
+  Independent refutation-charge whole-claim review of L330 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed; six
   findings, none a disproof, one a precision defect in the (e) display)
   with its checks and seven planted controls, and the separate grader's
   grade (PASS; tier 1 for L330 as frozen, conditional on the display
@@ -12,32 +12,33 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/grade|grade]]: Grade of the L330 refutation-charge review at c4f6a0b77 by a separately
-spawned fresh-context session (Claude Fable 5.1): contract and
-independence checks, the disclosed exposure ruled immaterial, reruns of
-the author evidence, the reviewer's checks and seven planted controls, a
-third-route re-derivation of clauses (a) to (e), an exact sizing of the
-(e) display defect, the ruling on the undeclared L327 citation; grade
-PASS, tier 1 on the filing conditions in the last section.
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/grade|grade]]: Grade of the L330 refutation-charge review as of 2026-09-18T12:20:51Z by
+a separately spawned fresh-context session (Claude Fable 5.1): contract
+and independence checks, the disclosed exposure ruled immaterial, reruns
+of the author evidence, the reviewer's checks and seven planted
+controls, a third-route re-derivation of clauses (a) to (e), an exact
+sizing of the (e) display defect, the ruling on the undeclared L327
+citation; grade PASS, tier 1 on the filing conditions in the last
+section.
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/grader_check.py|grader_check.py]]: ...
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/planted/_index|planted/]]: The seven planted controls of the L330 review: unified diffs against the
-frozen evidence/main.py at c4f6a0b77, each changing one line -- the
+frozen evidence/main.py as of 2026-09-18, each changing one line -- the
 source-band floor raised by 4, the bottom band narrowed, the supply
 constant 4 lowered to 1, never-skip tightened to a false bound, the
 certificate's 79 changed to 78, the parity residue 1 changed to 2, and
 the right bracket scaled by 3/4 -- with the recorded quick-mode output of
 each reconstructed copy, every one failing exactly its leg with exit 1.
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L330 at revision c4f6a0b77 by a
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L330 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): twelve attacks with runnable
 exact-arithmetic checks (the bracket regrouped by block counts, the
 up-entry lemma by landing-set construction, the crossing calculus by run
@@ -49,8 +50,7 @@ refutation-failed, six findings, none a disproof.
 
 ***
 
-**Subject.** L330 at revision `c4f6a0b77`
-(`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a frozen extraction
+**Subject.** L330 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md`
 (clauses (a) to (e) with the bracketed map convention; the card body, its
@@ -61,14 +61,14 @@ link paragraph omitted by the preparer) and `evidence/main.py`; the
 (proof-cited, not declared; supplied by the preparer as a supplement to the
 assignment's premise list); the L325, L329, L330 and L327 rows of
 `collatz/standing.md`; `tools/__init__.py`, `tools/core/harness.py`,
-`tools/core/maps.py` and `tools/core/dyadic.py`, all at `c4f6a0b77`;
+`tools/core/maps.py` and `tools/core/dyadic.py`, all as of 2026-09-18;
 `wiki/verification.md` and the Tiers section of `wiki/anatomy.md`. The grader
 read the report, the reviewer's checks and planted controls, the same subject
-from a read-only worktree at `c4f6a0b77` (clean before and after every
-rerun), the two law pages, and the card body only for the
-verifier-quotation check, and byte-compared the extraction with the frozen
-paths: `_proof.md` and `evidence/main.py` identical to
-`git show c4f6a0b77:<path>`, `evidence/_index.md` differing only by the
+from a read-only worktree of the repository as it stood on 2026-09-18 (clean
+before and after every rerun), the two law pages, and the card body only for
+the verifier-quotation check, and byte-compared the extraction with the
+frozen paths: `_proof.md` and `evidence/main.py` identical to the files as
+they stood on 2026-09-18, `evidence/_index.md` differing only by the
 omitted nine-line `evidence/verify/` paragraph, the statement field equal to
 the card's field (whitespace-normalized), the standing rows equal to the
 frozen table, the premise files carrying the three statement fields.
@@ -102,7 +102,7 @@ cannot be refuted and whose correct form is the reviewed proof's display.
 That is a statement-precision defect recorded as a finding and repaired at
 filing, not 'proof defective; statement unresolved' for the claim.
 refutation-failed is warranted." The grade asserts **tier 1** "for L330 as
-frozen at `c4f6a0b77`, with the (e) display read in the reviewed proof's
+frozen on 2026-09-18, with the (e) display read in the reviewed proof's
 form", effective at filing on its condition 1 (the display repaired in place
 and disclosed, or else the record filed without the tier-1 mark) and its
 condition 6 (L325 and L329 at tier at least 1 with no stale mark in the live
@@ -120,7 +120,7 @@ which asserts no tier and owes a fresh blind refutation-charge review of the
 repaired statement, its Roadmap's first item. The grade's condition 6 is met
 in fact: the live `collatz/standing.md` at this filing reads L325 proved,
 tier 1, Lean `Collatz.L325.claim`, and L329 proved, tier 1, neither with a
-stale mark, as at `c4f6a0b77`.
+stale mark, as on 2026-09-18.
 
 **Findings.** Six, as the report numbers them. (1) Low, statement
 convention, not load-bearing: (a)'s strict left inequality read in the
@@ -195,7 +195,7 @@ refutation charge followed the exposed text." The grader was distinct from
 the author and the reviewer, was given only the grading assignment, received
 no messages, delegated nothing and edited nothing.
 
-**Dependency rows.** As read at `c4f6a0b77`: L325 proved, tier 1, Lean
+**Dependency rows.** As read on 2026-09-18: L325 proved, tier 1, Lean
 `Collatz.L325.claim`; L329 proved, tier 1; L327 proved, tier 0; L343 proved,
 tier 0; no stale mark on any. The report derived the consumed rows from the
 frozen bytes: L325 is load-bearing through clause (b) (at most one odd point
@@ -213,40 +213,38 @@ j = 2..22), following the corpus's treatment of a cited elementary fact
 discharged by the reviewer's own proof; the grade is not conditional on
 L327's tier, and at this filing the count is derived inline in `_proof.md`
 (b) and the citation dropped, so L327 is not declared. L343 is named only as
-consumed nowhere. As live at this filing: L325 and L329 read as at
-`c4f6a0b77` (tier 1, no stale mark), meeting the grade's condition 6;
+consumed nowhere. As live at this filing: L325 and L329 read as on
+2026-09-18 (tier 1, no stale mark), meeting the grade's condition 6;
 `depends_on` stays `[L325, L329]`.
 
-**Reviewed bytes and the repairs.** The L330 folder was byte-identical to
-`c4f6a0b77` before this filing
-(`git diff c4f6a0b77 HEAD -- collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger`
-was empty). At this filing the `statement:` field differs from the reviewed
-text by exactly one edit, the grade's condition 1: clause (e)'s display,
-which read "the total hover mass sum_{hover runs} dwell 2^{-j} <= sum_j
-6 2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity", now states that the hover
-mass of the blocks j >= j_1 is at most
-sum_{j >= j_1} 6 2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity, that the
-finitely many blocks j < j_1 contribute finitely, and so that the total
-hover mass is finite, the form the reviewed proof proves and the report
-(Finding 6, part (c) item 3) and the grade verified; the exponent
-parenthetical and the fence sentence are unchanged. `_proof.md` differs from
-the reviewed text by exactly the corrections the grade names in its
-conditions 4 and 5, all in section (b)'s corollary: the band count
-"(2^j + 1)/2 integers" reads "2^{j-1} + 1 integers" (Finding 2); the citation
-of L327(b) for the block's coprime-3 odd capacity is replaced by the inline
-derivation (B_j has 2^{j-1} odd integers, every third a multiple of 3, so its
-odd integers coprime to 3 number within 2/3 of 2^j/3) and dropped (Finding 4,
-condition 4's recommended disposition); and the comparison sentence states
-both fractions against the block's 2^j integers (Finding 3). The reviewed
-mathematics is unchanged; the intermediate bound (2^j + 1)/6 + 2 and the
-final bound are as reviewed. The statement repairs the grade allows but does
-not require (Findings 1 and 5) are not applied; the `main.py` docstring
-runtime line the grade's condition 5 would soften is as reviewed; the
-optional card note on U_j <= 2^j/12 + 1 is not added (unclaimed).
-`evidence/_index.md` and `evidence/main.py` are the reviewed bytes. This
-filing also changes the card's Standing paragraph, its statement notes (a
-third declared repair) and its Roadmap, and `evidence/verify/_index.md`, and
-adds this folder; the card's `tier:` line stays 0.
+**Reviewed bytes and the repairs.** The L330 folder was byte-identical to its
+text of 2026-09-18 before this filing. At this filing the `statement:` field
+differs from the reviewed text by exactly one edit, the grade's condition 1:
+clause (e)'s display, which read "the total hover mass sum_{hover runs} dwell
+2^{-j} <= sum_j 6 2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity", now states
+that the hover mass of the blocks j >= j_1 is at most sum_{j >= j_1} 6
+2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity, that the finitely many blocks j
+< j_1 contribute finitely, and so that the total hover mass is finite, the
+form the reviewed proof proves and the report (Finding 6, part (c) item 3)
+and the grade verified; the exponent parenthetical and the fence sentence are
+unchanged. `_proof.md` differs from the reviewed text by exactly the
+corrections the grade names in its conditions 4 and 5, all in section (b)'s
+corollary: the band count "(2^j + 1)/2 integers" reads "2^{j-1} + 1 integers"
+(Finding 2); the citation of L327(b) for the block's coprime-3 odd capacity
+is replaced by the inline derivation (B_j has 2^{j-1} odd integers, every
+third a multiple of 3, so its odd integers coprime to 3 number within 2/3 of
+2^j/3) and dropped (Finding 4, condition 4's recommended disposition); and
+the comparison sentence states both fractions against the block's 2^j
+integers (Finding 3). The reviewed mathematics is unchanged; the intermediate
+bound (2^j + 1)/6 + 2 and the final bound are as reviewed. The statement
+repairs the grade allows but does not require (Findings 1 and 5) are not
+applied; the `main.py` docstring runtime line the grade's condition 5 would
+soften is as reviewed; the optional card note on U_j <= 2^j/12 + 1 is not
+added (unclaimed). `evidence/_index.md` and `evidence/main.py` are the
+reviewed bytes. This filing also changes the card's Standing paragraph, its
+statement notes (a third declared repair) and its Roadmap, and
+`evidence/verify/_index.md`, and adds this folder; the card's `tier:` line
+stays 0.
 
 **Legs.** `reviewer_checks.py` is the reviewer's independent check, filed
 unchanged (standard library only; exact integers and Fractions in every
@@ -288,13 +286,14 @@ figures the report and the grade quote (worst corollary slack 8/3 at j = 2;
 displayed (e) term first below 1/2 at j = 194 and below 1/3 at j = 223; the
 all-j display implied for every j_1 < 1032; the all-j right side at most
 514.7). The author evidence, run from the repository root with
-`PYTHONPATH=.`, exited 0 in both modes at this filing (9 checks each), as at
-`c4f6a0b77`. The seven planted controls are filed under
+`PYTHONPATH=.`, exited 0 in both modes at this filing (9 checks each), as on
+2026-09-18. The seven planted controls are filed under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/planted/_index|planted/]]
 as unified diffs against the frozen `evidence/main.py` with the recorded
 quick-mode output of each reconstructed copy; a copy is reconstructed by
-`git show c4f6a0b77:<path of evidence/main.py>` into a scratch file and
-`patch` with the diff, as that page shows; at this filing every
+copying `evidence/main.py` as it stood on 2026-09-18 (byte-identical to the
+working-tree copy on 2026-10-02) into a scratch file and applying `patch`
+with the diff, as that page shows; at this filing every
 reconstructed copy was byte-identical to the copy the reviewer ran and reran
 to exit 1 with output identical to its filed `.out`. The earlier harness in
 the parent folder (`evidence/verify/main.py`) is a leg without a report and
@@ -302,18 +301,19 @@ is not part of this record; at this filing it ran to exit 0
 (`seeds=60, fails=0`).
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `c4f6a0b77` under the
-full report contract: restatement, a checklist with every mode and pattern
-given a verdict, three re-derived weakest steps, the strongest attack (the
-(e) all-j display, which established a statement-precision defect and not a
-disproof), the dependency reading, and twelve attacks with runnable checks
-and planted controls. The grade's PASS on a verdict of refutation-failed is
-the tier-1 acceptance of the statement field as reviewed, clauses (a) to (e)
-with the bracketed map convention, read with the (e) display in the proof's
-form; the card does not take that tier for the repaired statement (Standing
-at this filing, above). It does not review L325, L329 or L327; its
-computational horizons are as the report's Limitations state, the all-j
-content resting on the re-derived proofs; and it asserts no tier 2.
+review of the statement, proof and author evidence as of 2026-09-18 under
+the full report contract: restatement, a checklist with every mode and
+pattern given a verdict, three re-derived weakest steps, the strongest
+attack (the (e) all-j display, which established a statement-precision
+defect and not a disproof), the dependency reading, and twelve attacks with
+runnable checks and planted controls. The grade's PASS on a verdict of
+refutation-failed is the tier-1 acceptance of the statement field as
+reviewed, clauses (a) to (e) with the bracketed map convention, read with
+the (e) display in the proof's form; the card does not take that tier for
+the repaired statement (Standing at this filing, above). It does not review
+L325, L329 or L327; its computational horizons are as the report's
+Limitations state, the all-j content resting on the re-derived proofs; and
+it asserts no tier 2.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended (the grade already carried its
@@ -339,6 +339,6 @@ item names the review worktree neutrally, and the grader's code item names
 sentence, count, finding, verdict or condition changed. `reviewer_checks.py`
 and `grader_check.py` are filed unchanged; the planted copies the reviewer ran
 are filed as the unified diffs that reconstruct them, with their outputs. Not
-retained: the extraction folder (the subject is `git show c4f6a0b77:<path>`)
-and the full planted copies. Reviewer and grader are identified by role and
-model only.
+retained: the extraction folder (the subject is the named paths as they stood
+on 2026-09-18; no copy of that date is retained) and the full planted copies.
+Reviewer and grader are identified by role and model only.

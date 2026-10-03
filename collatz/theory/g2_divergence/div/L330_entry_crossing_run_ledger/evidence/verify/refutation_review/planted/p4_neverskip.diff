@@ -1,4 +1,4 @@
---- evidence/main.py@c4f6a0b77
+--- evidence/main.py as of 2026-09-18
 +++ planted/p4_neverskip.py
 @@ -139,7 +139,7 @@
          for prev, nxt in zip(points, points[1:]):

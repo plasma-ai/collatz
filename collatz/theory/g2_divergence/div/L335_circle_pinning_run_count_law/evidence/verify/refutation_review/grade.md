@@ -2,10 +2,10 @@
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review/grade
 title: L335 — grade of the refutation-charge whole-claim review
 desc: |
-  Grade of the L335 refutation-charge review at 4b32b39b7 by a separately
-  spawned fresh-context session (Claude Fable 5.1): contract and
-  independence checks, two disclosed exposures ruled immaterial, reruns of
-  the author evidence and the reviewer's checks, the grader's own
+  Grade of the L335 refutation-charge review as of 2026-09-18T14:25:53Z by
+  a separately spawned fresh-context session (Claude Fable 5.1): contract
+  and independence checks, two disclosed exposures ruled immaterial, reruns
+  of the author evidence and the reviewer's checks, the grader's own
   re-derivation of the (f) exponent defect and of the surviving (b)-to-(c)
   core with its spot-check; grade PASS on the verdict refuted-as-stated; no
   tier asserted; five conditions for integration.
@@ -27,9 +27,8 @@ assignment. No messages received from any agent; nothing delegated.
   filing front matter; the reviewer's code beside it: `independent.py`,
   `chain_death.py` and the planted controls under `plants/`, filed as unified
   diffs against the frozen `evidence/main.py` with their logs).
-- Subject: revision 4b32b39b7 (`git rev-parse HEAD` in a read-only worktree
-  at that revision prints
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495; `git status --short` empty; the
+- Subject: the paths below as of 2026-09-18T14:25:53Z (a read-only worktree of
+  the repository as it stood on that date; `git status --short` empty; the
   L335 folder has no diff against HEAD). Repository-relative paths:
   collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md
   (statement field), `_proof.md`, `evidence/_index.md` (minus the verify/ row),
@@ -103,10 +102,10 @@ Two disclosed exposures, ruled on here by the content test:
 
 The preparer's record (a preparer note in scratch, not part of the reviewer's
 subject and not filed) confirms the extraction: proof and main.py
-byte-identical to `git show 4b32b39b7:<path>`; the evidence index minus the
-verify/ paragraph; the card's own status/tier and standing row removed; L327
-supplied as an undeclared proof-cited row. My own diff of the extraction
-against the worktree agrees.
+byte-identical to the files as they stood on 2026-09-18T14:25:53Z; the
+evidence index minus the verify/ paragraph; the card's own status/tier and
+standing row removed; L327 supplied as an undeclared proof-cited row. My own
+diff of the extraction against the worktree agrees.
 
 ## (3) Mathematical core — grader's own checks
 
@@ -176,31 +175,33 @@ the whole range by the reviewer's forward-refinement route (I reran
 `independent.py`: all reviewer checks pass, 12.7 s CPU).
 
 **Evidence rerun.** From a scratch copy of the frozen `main.py` with
-`PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree at 4b32b39b7>`: `--quick` ->
-`ALL CHECKS PASS (20 checks)`, exit 0, 0.30 s user; full -> `ALL CHECKS PASS
-(20 checks)`, exit 0, 0.34 s user (Python 3.13.12 with typer present; the
-undeclared typer dependency of `import tools` is as the reviewer and the
-preparer report). The worktree's tracked files were not touched.
+`PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree of the repository as it
+stood on 2026-09-18T14:25:53Z>`: `--quick` -> `ALL CHECKS PASS (20 checks)`,
+exit 0, 0.30 s user; full -> `ALL CHECKS PASS (20 checks)`, exit 0, 0.34 s
+user (Python 3.13.12 with typer present; the undeclared typer dependency of
+`import tools` is as the reviewer and the preparer report). The worktree's
+tracked files were not touched.
 
 ## (e) Dependency standing at grading
 
-Frozen (4b32b39b7) and live (main checkout at 13fd3be16) ledgers agree:
-L325 proved tier 1 (`Collatz.L325.claim`), L329 proved tier 1, L330 proved
-tier 0, L327 proved tier 0; no `standing: stale` mark on any of them. The
-load-bearing premises of the surviving clauses are L329(a), (b), (c) and
-L325(a), all tier 1. L330(e) is consumed by no proof step (the "remains
-true" and "widening" sentences hold from L329(e) and from Display 2), and
-L327(b)'s figure appears only in the very remark refuted by Finding 1, whose
-elementary replacement (dwell <= 2^{j-1}) needs no L327. Both readings of
-L330 give the same verdict. With a refuted-as-stated verdict no tier turns on
+Frozen (2026-09-18T14:25:53Z) and live (main checkout of the repository as it
+stood on 2026-09-18T19:46:23Z) ledgers agree: L325 proved tier 1
+(`Collatz.L325.claim`), L329 proved tier 1, L330 proved tier 0, L327 proved
+tier 0; no `standing: stale` mark on any of them. The load-bearing premises
+of the surviving clauses are L329(a), (b), (c) and L325(a), all tier 1.
+L330(e) is consumed by no proof step (the "remains true" and "widening"
+sentences hold from L329(e) and from Display 2), and L327(b)'s figure appears
+only in the very remark refuted by Finding 1, whose elementary replacement
+(dwell <= 2^{j-1}) needs no L327. Both readings of L330 give the same
+verdict. With a refuted-as-stated verdict no tier turns on
 this reading; it is recorded for the repaired claim's future review.
 
 ## (4) Verdict warranted; (5) tier
 
 - Verdict accepted: **refuted-as-stated**, narrowly — the frozen statement
-  of L335 at 4b32b39b7 contains a false consequence sentence in clause (f);
-  every other clause, display, fence and the GUARD survived the commissioned
-  attacks under the full contract.
+  of L335 as of 2026-09-18T14:25:53Z contains a false consequence sentence
+  in clause (f); every other clause, display, fence and the GUARD survived
+  the commissioned attacks under the full contract.
 - Tier: **declined**. A refuted-as-stated verdict warrants no tier 1; L335
   stays at tier 0. This grade is not a tier-1 acceptance of any repaired
   statement: a report remains about the bytes it assessed, and repaired bytes
@@ -231,10 +232,10 @@ this reading; it is recorded for the repaired claim's future review.
 4. File this report and grade under
    `collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/`
    with the reviewer's `independent.py` as a retained leg, identifying the
-   subject by revision 4b32b39b7 and repository-relative paths, with names of
-   seats, sessions and harnesses removed and the verdict words spelled in
-   full. Note the two immaterial exposure rulings above in the record's index
-   and the card's Standing paragraph.
-5. The card's existing Standing paragraph at 4b32b39b7 describes an earlier
-   unretained review with "zero precision findings"; reconcile that prose
-   with Finding 1 in the same change.
+   subject by its date (2026-09-18T14:25:53Z) and repository-relative paths,
+   with names of seats, sessions and harnesses removed and the verdict words
+   spelled in full. Note the two immaterial exposure rulings above in the
+   record's index and the card's Standing paragraph.
+5. The card's existing Standing paragraph as of 2026-09-18T14:25:53Z
+   describes an earlier unretained review with "zero precision findings";
+   reconcile that prose with Finding 1 in the same change.

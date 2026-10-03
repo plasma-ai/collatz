@@ -35,8 +35,7 @@ statement walk is the companion record
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/l326_global_cap_correspondence|l326_global_cap_correspondence]],
 beside this note.
 
-The three core modules, as landed at commit
-`ebbfe5d072533abac3dc31edf687541dbdc5a3d8`:
+The three core modules, as landed on 2026-07-31:
 
 - `Content.lean`
   — the PI core: tail-window definitions `w, O, A, T_W, ν, S, Ψ`, the

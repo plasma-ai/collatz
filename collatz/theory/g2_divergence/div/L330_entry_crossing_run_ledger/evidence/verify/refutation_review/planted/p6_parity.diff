@@ -1,4 +1,4 @@
---- evidence/main.py@c4f6a0b77
+--- evidence/main.py as of 2026-09-18
 +++ planted/p6_parity.py
 @@ -160,7 +160,7 @@
          for v in range(2, 11):

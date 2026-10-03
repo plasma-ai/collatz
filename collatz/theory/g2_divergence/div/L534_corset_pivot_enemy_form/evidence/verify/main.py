@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact-arithmetic verification harness for the L534 row.
 
-Verify vehicle `verify_l534`, frozen pin ad19553d879e3e6fa09c922a75dd2da959ef9a69.
+Verify vehicle `verify_l534`, frozen tree of 2026-07-27.
 Standard library only (integers and fractions.Fraction) -- no `tools` import,
 no code or algorithmic primitive shared with the author's evidence leg
 (`evidence/main.py` at the pin): ceilings here go through divmod, L*(j) is

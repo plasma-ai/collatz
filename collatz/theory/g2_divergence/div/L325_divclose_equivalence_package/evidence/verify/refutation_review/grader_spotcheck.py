@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader spot-checks for L325 at 01e88d5a0 (independent of author and reviewer code)."""
+"""Grader spot-checks for L325 as of 2026-09-18 (independent of author and reviewer code)."""
 from fractions import Fraction
 from decimal import Decimal, getcontext
 getcontext().prec = 50

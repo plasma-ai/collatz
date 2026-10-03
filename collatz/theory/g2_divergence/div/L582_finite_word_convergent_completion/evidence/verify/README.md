@@ -27,8 +27,8 @@ on the command line; the universal result still rests on the proof's algebra
 and L260(T1), not extrapolation from the finite fence.
 
 From the repository root, rerun with `<scratch>` replaced by a fresh
-`git archive` extraction of commit
-`dc7eab8c759a9aad567565a1301e03056373abae`. Include `math/g2_divergence` and
+extraction of the tree as it stood on 2026-07-29 (taken with `git archive`
+while the history holds that state). Include `math/g2_divergence` and
 `math/wall/wallb/d1/L260_schedule_rigidity` at their frozen paths:
 
 ```sh

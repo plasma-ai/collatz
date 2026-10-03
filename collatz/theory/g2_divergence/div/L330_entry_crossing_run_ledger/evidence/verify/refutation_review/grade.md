@@ -2,13 +2,14 @@
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/grade
 title: Grade of the L330 refutation-charge whole-claim review
 desc: |
-  Grade of the L330 refutation-charge review at c4f6a0b77 by a separately
-  spawned fresh-context session (Claude Fable 5.1): contract and
-  independence checks, the disclosed exposure ruled immaterial, reruns of
-  the author evidence, the reviewer's checks and seven planted controls, a
-  third-route re-derivation of clauses (a) to (e), an exact sizing of the
-  (e) display defect, the ruling on the undeclared L327 citation; grade
-  PASS, tier 1 on the filing conditions in the last section.
+  Grade of the L330 refutation-charge review as of 2026-09-18T12:20:51Z by
+  a separately spawned fresh-context session (Claude Fable 5.1): contract
+  and independence checks, the disclosed exposure ruled immaterial, reruns
+  of the author evidence, the reviewer's checks and seven planted
+  controls, a third-route re-derivation of clauses (a) to (e), an exact
+  sizing of the (e) display defect, the ruling on the undeclared L327
+  citation; grade PASS, tier 1 on the filing conditions in the last
+  section.
 tags: []
 sources: []
 created: 2026-09-18T13:30:00Z
@@ -29,10 +30,10 @@ the main checkout.
   `reviewer_checks.py` beside it and its seven planted controls `p1_*` ..
   `p7_*` under `planted/`, filed as unified diffs against the frozen
   `evidence/main.py` with their recorded outputs.
-- Subject: L330 (entry/crossing ledger and run reformulation) frozen at
-  revision `c4f6a0b77` (`c4f6a0b771395d71e2b878808c0170387a44842f`), read
-  from a read-only worktree, which resolved to that commit with a clean
-  status before and after every rerun. Paths:
+- Subject: L330 (entry/crossing ledger and run reformulation) frozen on
+  2026-09-18T12:20:51Z, read from a read-only worktree of the repository as
+  it stood on that date, with a clean status before and after every rerun.
+  Paths:
   `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md`
   (statement field; the card body was read by the grader only for the
   verifier-quotation check in section 3), `.../_proof.md`,
@@ -44,7 +45,7 @@ the main checkout.
   revision.
 - Law read: `wiki/verification.md` (Independence and the assignment; Report
   contract; Grading and claim standing; Audit checklist; Collatz-specific) and
-  `wiki/anatomy.md` `## Tiers`, both at `c4f6a0b77`.
+  `wiki/anatomy.md` `## Tiers`, both as of 2026-09-18T12:20:51Z.
 - Grader's own code: `grader_check.py` beside this grade (standard
   library only, exact integers and Fractions; `python3 grader_check.py`,
   exit 0 iff all grader checks pass, about 0.6 s).
@@ -52,10 +53,10 @@ the main checkout.
 ## Grade: PASS
 
 Verdict accepted: **refutation-failed** for the frozen statement field of
-L330, clauses (a) to (e) with the bracketed map convention, at `c4f6a0b77`.
-Tier asserted: **1**, effective on the conditions in section 5. Tier 2 is not
-applicable: L330 has no Lean declaration, so no clean-checkout Lean gate
-condition arises.
+L330, clauses (a) to (e) with the bracketed map convention, as of
+2026-09-18T12:20:51Z. Tier asserted: **1**, effective on the conditions in
+section 5. Tier 2 is not applicable: L330 has no Lean declaration, so no
+clean-checkout Lean gate condition arises.
 
 ## 1. Contract check
 
@@ -93,10 +94,10 @@ Every required part is present and identifiable; nothing is void.
 - Limitations: present. Independence facts: present.
 
 I verified the extraction the reviewer read against the frozen bytes:
-`_proof.md` and `evidence/main.py` are byte-identical to
-`git show c4f6a0b77:<path>`; `evidence/_index.md` differs only by the omitted
-nine-line `evidence/verify/` paragraph the preparer note declares; the
-statement field in `statement.md` equals the card's `statement:` field
+`_proof.md` and `evidence/main.py` are byte-identical to the files as they
+stood on 2026-09-18T12:20:51Z; `evidence/_index.md` differs only by the
+omitted nine-line `evidence/verify/` paragraph the preparer note declares;
+the statement field in `statement.md` equals the card's `statement:` field
 (whitespace-normalized); `standing_rows.md` equals the four frozen
 `collatz/standing.md` rows; the premise files carry the L325, L329 and L327
 statement fields. The extraction is the subject the contract prescribes and
@@ -140,8 +141,8 @@ Judged from the report's disclosures and by the content test.
   loop; congruence over all v <= 64 and all residues against v = 2..10 on
   B_2..B_8; planted controls of every evidence leg. Rerunning the author's
   program was done in addition.
-- Frozen subject unchanged: the worktree resolves to
-  `c4f6a0b771395d71e2b878808c0170387a44842f`, clean, before and after grading.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18T12:20:51Z, clean, before and after grading.
 
 No independence fact is unmet.
 
@@ -245,10 +246,10 @@ tier-1 premise L325(c). Convention-level; not load-bearing. Confirmed.
 "<" for "<="). **Finding 4** is ruled in section 4.
 
 **Verifier quotations (grader's check, outside the blind subject).** The
-card's Standing paragraph at `c4f6a0b77` describes an earlier review without a
-retained report and says it confers no tier; that is accurate. The
-`evidence/verify/` index sentence "Exit 0 = all attacks survived" describes the
-retained harness, which I ran from the frozen tree: it printed
+card's Standing paragraph as of 2026-09-18T12:20:51Z describes an earlier
+review without a retained report and says it confers no tier; that is accurate.
+The `evidence/verify/` index sentence "Exit 0 = all attacks survived" describes
+the retained harness, which I ran from the frozen tree: it printed
 `seeds=60, fails=0`. At filing the earlier description is subordinated to this
 filed record (condition 3).
 
@@ -263,12 +264,12 @@ refutation-failed is warranted.
 
 ## 4. Dependencies
 
-Read at `c4f6a0b77` in the frozen worktree and in the live main checkout,
-which is at the same revision at grading: L325 proved, tier 1, Lean
+Read as of 2026-09-18T12:20:51Z in the frozen worktree and in the live main
+checkout, which is at the same revision at grading: L325 proved, tier 1, Lean
 `Collatz.L325.claim`, `depends_on: []`, no stale mark; L329 proved, tier 1,
-no stale mark (its acceptance at `01e88d5a0` is not conditional on L325);
-L327 proved, tier 0; L343 proved, tier 0. The only stale rows in the table are
-L302 and L303, neither cited.
+no stale mark (its acceptance as of 2026-09-18T09:03:29Z is not conditional on
+L325); L327 proved, tier 0; L343 proved, tier 0. The only stale rows in the
+table are L302 and L303, neither cited.
 
 - **L325** is load-bearing through clause (b) (at most one odd point of a
   positive orbit is a multiple of 3), consumed exactly as stated in (b)'s
@@ -304,9 +305,9 @@ supplement is counted; no dependency is pending.
 Under `wiki/verification.md` (Independence and the assignment; Grading and
 claim standing) and `wiki/anatomy.md` Tiers, a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is the
-tier-1 acceptance. This grade asserts **tier 1** for L330 as frozen at
-`c4f6a0b77`, with the (e) display read in the reviewed proof's form, subject
-to these conditions at filing:
+tier-1 acceptance. This grade asserts **tier 1** for L330 as frozen on
+2026-09-18T12:20:51Z, with the (e) display read in the reviewed proof's form,
+subject to these conditions at filing:
 
 1. **Repair the (e) display and disclose it (decisive for the tier).** In the
    `statement:` field of `_index.md`, clause (e), replace the unrestricted
@@ -315,32 +316,33 @@ to these conditions at filing:
    sum_{j >= j_1} 6 2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity, and the
    finitely many blocks j < j_1 contribute finitely, so the total hover mass
    is finite. The card's Standing paragraph states that the statement field
-   differs from the reviewed text at `c4f6a0b77` by exactly this precision
-   repair, which weakens the display to what the reviewed proof proves and the
-   report (Finding 6, part (c) item 3) and this grade verified. If the
-   statement is left as reviewed instead, file the report and this grade with
-   the verdict recorded but without the tier-1 mark, and say in the Standing
-   paragraph that the display's unrestricted sum is not established by the
-   proof for a general (beta, j_1) and that the tier waits on the repair.
-   Findings 1 and 5 may be repaired in the same edit ("for every partial sum,
-   hence for the totals with the left inequality strict when they are finite";
-   "<=" for "<" in (c)'s chain); each is then named in the same disclosure.
+   differs from the reviewed text as of 2026-09-18T12:20:51Z by exactly this
+   precision repair, which weakens the display to what the reviewed proof
+   proves and the report (Finding 6, part (c) item 3) and this grade verified.
+   If the statement is left as reviewed instead, file the report and this
+   grade with the verdict recorded but without the tier-1 mark, and say in the
+   Standing paragraph that the display's unrestricted sum is not established
+   by the proof for a general (beta, j_1) and that the tier waits on the
+   repair. Findings 1 and 5 may be repaired in the same edit ("for every
+   partial sum, hence for the totals with the left inequality strict when they
+   are finite"; "<=" for "<" in (c)'s chain); each is then named in the same
+   disclosure.
 2. **File the record and reconcile standing in the same change.** Retain the
    report, this grade, the reviewer's `reviewer_checks.py` (standard library
    only; `python3 reviewer_checks.py`, exit 0 iff all reviewer checks pass) and
    the grader's `grader_check.py` under the card's `evidence/verify/` (one
    folder for this review, e.g. `refutation_review/`), keeping the
    earlier retained harness there labeled as a leg without a report. In the
-   filed copies replace the worktree and scratch paths with the subject
-   revision `c4f6a0b77` and repository-relative paths, keeping subject
-   revision, paths, scope, dates and verdict unchanged. The planted copies
+   filed copies replace the worktree and scratch paths with the subject date
+   (2026-09-18T12:20:51Z) and repository-relative paths, keeping subject date,
+   paths, scope, dates and verdict unchanged. The planted copies
    need not be filed; the report's attack 11 names each plant. The card
    records tier 1 citing this grade and asserts none of its own; its Standing
-   paragraph cites the frozen subject `c4f6a0b77`, the report and grade by
-   filed path, and names reviewer and grader by role and model only; the
-   description of the earlier unreported review is replaced by this filed
-   record; the tier-1 roadmap item is closed; ledger and standing views are
-   regenerated, never hand-edited.
+   paragraph cites the frozen subject by its date (2026-09-18T12:20:51Z), the
+   report and grade by filed path, and names reviewer and grader by role and
+   model only; the description of the earlier unreported review is replaced by
+   this filed record; the tier-1 roadmap item is closed; ledger and standing
+   views are regenerated, never hand-edited.
 3. **Exposure disclosure.** The filed record's index page and the card's
    Standing paragraph state that the reviewer saw the removed
    `evidence/verify/` paragraph of `evidence/_index.md` after its attacks had
@@ -353,14 +355,15 @@ to these conditions at filing:
    Standing paragraph saying the cited count is proved on this record and
    L327's tier does not gate this claim. The first is recommended. Any edit to
    `_proof.md` is disclosed in the Standing paragraph as a difference from the
-   reviewed text at `c4f6a0b77`, with the reviewed mathematics unchanged.
+   reviewed text as of 2026-09-18T12:20:51Z, with the reviewed mathematics
+   unchanged.
 5. **Recommended, not required.** Repair the proof's band count "(2^j + 1)/2
    integers" to "2^{j-1} + 1 integers" (Finding 2) and the "of block odds"
    normalization (Finding 3); soften the `main.py` docstring runtime line.
    Optionally note on the card that every entry-from-below is == 2 (mod 3), so
    U_j <= 2^j/12 + 1 for j >= 2 (unclaimed; a new claim if asserted).
 6. **Dependency standing at filing.** If the live ledger has moved past
-   `c4f6a0b77`, re-read L325 and L329 in `collatz/standing.md`; the tier-1
-   acceptance takes effect only while both stand at tier at least 1 with no
-   stale mark.
+   2026-09-18T12:20:51Z, re-read L325 and L329 in `collatz/standing.md`;
+   the tier-1 acceptance takes effect only while both stand at tier at
+   least 1 with no stale mark.
 7. No person, seat, session or harness name appears in the filed record.

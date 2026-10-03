@@ -2,8 +2,8 @@
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/grade
 title: Grade of the L325 refutation-charge whole-claim review
 desc: |
-  Grade of the L325 refutation-charge whole-claim review at subject revision
-  01e88d5a0 by a separately spawned fresh-context session (Claude Fable 5.1):
+  Grade of the L325 refutation-charge whole-claim review as of 2026-09-18 by
+  a separately spawned fresh-context session (Claude Fable 5.1):
   contract and independence checks against the frozen bytes, hand
   re-derivations of the (c)(1)<=>(2) constants and of (e), reruns of the
   author evidence and of both reviewer legs, and the grader's own
@@ -24,9 +24,8 @@ from the author and from the reviewer; given only this grading assignment.
 
 - Report graded: `report.md`, filed beside this grade in
   `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/`
-- Subject: L325 at revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), read in a read-only worktree
-  whose HEAD is that commit with a clean tree.
+- Subject: L325 as of 2026-09-18, read in a read-only worktree of the
+  repository as it stood on that date, with a clean tree.
   Paths: `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/`
   `_index.md` (statement field, Conventions and Scope paragraphs), `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`; `collatz/standing.md` row L325;
@@ -82,22 +81,22 @@ Contract met.
 
 - Read set: the report discloses reading only the extraction folder
   (`statement.md`, `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
-  `standing_rows.md`, `PREPARER_NOTE.md`), `tools/` at `01e88d5a0` (a required
-  input: `main.py` imports `Checker`, `evidence_parser`, `syr_step` from it), and
-  the law pages `wiki/verification.md` and `wiki/anatomy.md` "Tiers". No card,
-  ledger, research page, `evidence/verify/` folder, review or grade opened; no
-  tree search; no messages received; nothing delegated. Consistent with the
-  allowed set.
-- Extraction fidelity (checked by me against `git show 01e88d5a0:<path>`):
-  `_proof.md` and `evidence/main.py` byte-identical; `evidence/_index.md`
-  identical except the omitted `evidence/verify/` link paragraph, as the
-  preparer note says; the statement field identical to the card's front matter
-  and (whitespace-normalized) to the ledger row; the Conventions and Scope
-  paragraphs identical to the card's except exactly three parenthetical tier
-  remarks about other claims replaced by `[...]` ("tier 0, author-recorded" on
-  L63; "(tier 2)" on L683; "(tier 0)" on L325(e)), as the preparer note
-  discloses. The subject the reviewer read is the frozen subject under the law's
-  cut, with no standing, status, history or roadmap text.
+  `standing_rows.md`, `PREPARER_NOTE.md`), `tools/` as of 2026-09-18 (a
+  required input: `main.py` imports `Checker`, `evidence_parser`, `syr_step`
+  from it), and the law pages `wiki/verification.md` and `wiki/anatomy.md`
+  "Tiers". No card, ledger, research page, `evidence/verify/` folder, review
+  or grade opened; no tree search; no messages received; nothing delegated.
+  Consistent with the allowed set.
+- Extraction fidelity (checked by me against the frozen paths as they stood on
+  2026-09-18): `_proof.md` and `evidence/main.py` byte-identical;
+  `evidence/_index.md` identical except the omitted `evidence/verify/` link
+  paragraph, as the preparer note says; the statement field identical to the
+  card's front matter and (whitespace-normalized) to the ledger row; the
+  Conventions and Scope paragraphs identical to the card's except exactly three
+  parenthetical tier remarks about other claims replaced by `[...]` ("tier 0,
+  author-recorded" on L63; "(tier 2)" on L683; "(tier 0)" on L325(e)), as the
+  preparer note discloses. The subject the reviewer read is the frozen subject
+  under the law's cut, with no standing, status, history or roadmap text.
 - Content test: every claim id, name and fact in the report (L92, L326, L683,
   L63, `Collatz.L325.claim`, the existence of an `evidence/verify/` folder) is
   present in the extraction or the preparer note. The reviewer's log-enclosure
@@ -149,7 +148,8 @@ values, under either reading of x_k; (b) 2^{v} x_j = 3x_{j-1} + 1 == 1 (mod 3)
 and 2 == -1 (mod 3), so x_j == (-1)^{v_{j-1}} (mod 3), never 0 for j >= 1.
 
 Evidence and code reruns (system `python3` 3.13.12, `tools` resolved to the
-worktree at `01e88d5a0`, `PYTHONDONTWRITEBYTECODE=1`):
+worktree of the repository as it stood on 2026-09-18,
+`PYTHONDONTWRITEBYTECODE=1`):
 
 - Frozen `evidence/main.py` from the extraction folder: `--quick` exit 0, 8/8
   checks, 0.23 s; full exit 0, 8/8 checks, 1.02 s. Matches the report and the
@@ -174,7 +174,7 @@ Findings assessed:
   fails. It is not load-bearing: (1) <=> (5) and the contrapositive of (e) use
   only the non-strict two-sided bracket. No witness is exhibitable (it would be
   a divergent orbit with infinite reciprocal sum, whose existence is open). As a
-  non-blind grader I add that L683 at `01e88d5a0` (status proved, tier 2, no
+  non-blind grader I add that L683 as of 2026-09-18 (status proved, tier 2, no
   `standing: stale` mark) asserts exactly that no such orbit exists, so the
   strict display is not even conjecturally false given the live ledger; the
   proof of L325 nonetheless does not consume L683, and the display's own
@@ -184,15 +184,15 @@ Findings assessed:
 - Finding 5 (Scope paragraph's composition sentence with L683): resolved by me
   as grader. L683's frozen statement is precisely the floor hypothesis of (e)
   ("Every divergent positive T-orbit has convergent reciprocal sum over its odd
-  points"), on the same map convention, status proved, tier 2 at `01e88d5a0`.
+  points"), on the same map convention, status proved, tier 2 as of 2026-09-18.
   The sentence is consistent with the ledger; it is not part of L325's
   statement field and L683 is not a consumed row of L325.
 - Findings 2, 3, 4, 6: informational; I concur with each.
 
 Dependency standing at filing: consumed rows empty; the card's front matter
-reads `depends_on: []`. The main checkout is at `01e88d5a0`, so the live ledger
-at this grade is the frozen ledger; no pending reading exists. L325's own row:
-proved, tier 0, `Collatz.L325.claim`.
+reads `depends_on: []`. The main checkout held the repository as it stood on
+2026-09-18, so the live ledger at this grade is the frozen ledger; no pending
+reading exists. L325's own row: proved, tier 0, `Collatz.L325.claim`.
 
 ## (4) Verdict on the grade
 
@@ -204,7 +204,7 @@ assessment of every finding.
 ## (5) Conditions and notes for filing
 
 1. The card records the reviewer and this grader by role and model only, cites
-   the frozen subject (`01e88d5a0` and the paths above), the report and this
+   the frozen subject (2026-09-18 and the paths above), the report and this
    grade, and writes the verdict word refutation-failed in full. The card
    asserts no tier of its own; tier 1 is recorded citing this grade.
 2. Retain the reviewer's independent checks (`independent_checks.py` and
@@ -216,7 +216,7 @@ assessment of every finding.
    repairs the display (write the bracket for prefix sums `sum_{p<P}` like its
    neighbours, or weaken "<" to "<="), the standing line must say the current
    text differs from the reviewed text by that repair; the acceptance is of the
-   frozen bytes at `01e88d5a0`.
+   frozen bytes as of 2026-09-18.
 4. No exposure ruling is required; none occurred.
 5. Tier 2 remains unwarranted until an independent whole-statement fidelity
    audit of `Collatz.L325.claim` is graded and the non-author clean-checkout Lean

@@ -1,9 +1,9 @@
 ---
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/planted
 desc: |
-  The five planted controls of the L335 review at 715492558: unified diffs
-  against the frozen evidence/main.py, each changing one line -- the (c)
-  census law's additive L dropped, the cut-set bound tightened to m, a
+  The five planted controls of the L335 review as of 2026-09-18: unified
+  diffs against the frozen evidence/main.py, each changing one line -- the
+  (c) census law's additive L dropped, the cut-set bound tightened to m, a
   wrong gamma_j, the hover bound driven negative, the even-L_0 tail
   doubled -- with the reviewer's recorded quick-mode output of each: the
   first passes (Finding 6), three fail their legs (exit 1) and the wrong
@@ -40,20 +40,22 @@ updated: 2026-09-19T01:30:00Z
 
 ***
 
-Each `p<n>.patch` is a unified diff against the frozen `evidence/main.py` at
-`715492558` changing one line (git-style `a/` and `b/` headers on the file's
-repository path, no timestamps), and `p<n>.out` is the reviewer's recorded
-output of the copy run with `--quick`. The logs carry no exit codes; the
-report gives them as nonzero for every failing copy, p3 included. The copies
-carry the frozen program's own docstring, which describes the unmutated
-checks. Reconstruct and run a copy from the repository root, writing the copy
-to a scratch location outside the tree (the program imports the repository's
-`tools` package, so it runs under the repository `.venv`):
+Each `p<n>.patch` is a unified diff against the frozen `evidence/main.py` as
+of 2026-09-18 changing one line (git-style `a/` and `b/` headers on the
+file's repository path, no timestamps), and `p<n>.out` is the reviewer's
+recorded output of the copy run with `--quick`. The logs carry no exit codes;
+the report gives them as nonzero for every failing copy, p3 included. The
+copies carry the frozen program's own docstring, which describes the
+unmutated checks. Reconstruct and run a copy from the repository root,
+writing the copy to a scratch location outside the tree (the program imports
+the repository's `tools` package, so it runs under the repository `.venv`;
+the frozen `evidence/main.py` is byte-identical to the working-tree copy,
+checked on 2026-10-02, so the copy is taken from the tree):
 
 ```sh
 E=collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence
 W=$E/verify/refutation_review_2
-git show 715492558:$E/main.py > <scratch>/p1.py
+cp $E/main.py <scratch>/p1.py
 patch <scratch>/p1.py $W/planted/p1.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. uv run --no-sync python <scratch>/p1.py --quick
 ```
@@ -77,13 +79,13 @@ program, and its recorded outcome:
 - `p5.patch`, line 374: the even-`L_0` tail closed form is doubled; the tail
   recurrence leg and the delta' display leg fail (2 of 20 checks; exit 1).
 
-At this filing every patch applied cleanly to `git show 715492558:$E/main.py`
-and changed exactly the line named; the preparer verified at staging that each
-reconstructed copy is byte-identical to the copy the reviewer ran. Each copy
-reran from the repository root under the repository `.venv` (Python 3.12) with
-the exit code above and output identical to its filed `.out`, except that
-`p3.out`'s traceback names the copy and `tools/core/maps.py` by the paths they
-ran from -- written `<scratch>/p3.py` and `tools/core/maps.py` in the filed
-transcript -- and draws the caret line under the failing expression as Python
-3.13, the reviewer's interpreter, draws it, where Python 3.12 draws it
-differently.
+At this filing every patch applied cleanly to `$E/main.py` as it stood on
+2026-09-18 and changed exactly the line named; the preparer verified at
+staging that each reconstructed copy is byte-identical to the copy the
+reviewer ran. Each copy reran from the repository root under the repository
+`.venv` (Python 3.12) with the exit code above and output identical to its
+filed `.out`, except that `p3.out`'s traceback names the copy and
+`tools/core/maps.py` by the paths they ran from -- written `<scratch>/p3.py`
+and `tools/core/maps.py` in the filed transcript -- and draws the caret line
+under the failing expression as Python 3.13, the reviewer's interpreter, draws
+it, where Python 3.12 draws it differently.

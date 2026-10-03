@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent reviewer legs for L329 (fresh-context review, frozen 01e88d5a0).
+"""Independent reviewer legs for L329 (fresh-context review, frozen 2026-09-18).
 
 Standard library only; exact integer / Fraction arithmetic in every verdict.
 Structurally distinct from the author's evidence:

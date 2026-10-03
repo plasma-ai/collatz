@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/planted
 desc: |
   The eight planted controls of the L325 review as the reviewer ran them:
-  copies of the frozen evidence/main.py at 01e88d5a0, each with one
+  copies of the frozen evidence/main.py as of 2026-09-18, each with one
   deliberate error (swapped mod-3 parity, 3^{p+1} in (I1), /2 in (I2), the
   constant 6/7 in the pointwise inequality, an un-halved bracket lower
   bound, 2^{N+1} in the ledger, a halved tame bound, a tame definition
@@ -38,7 +38,7 @@ updated: 2026-09-18T11:30:00Z
 
 The eight planted controls of the report's attack 11, filed as the mutated
 copies the reviewer ran. `planted_control.py` in the folder above wrote each
-from the frozen `evidence/main.py` at `01e88d5a0` by replacing every
+from the frozen `evidence/main.py` as of 2026-09-18 by replacing every
 occurrence of one source line with a wrong one, then ran it in `--quick`
 mode with the repository root on `PYTHONPATH`; the files here are those
 copies, each differing from the frozen evidence at the planted line only

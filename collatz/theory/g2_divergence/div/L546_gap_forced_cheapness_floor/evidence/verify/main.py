@@ -2,8 +2,8 @@
 """Independent exact-arithmetic verification harness for the pinned L546 row.
 
 Verifier: verify_l546.  Target: the whole displayed row of
-math/g2_divergence/div/L546_gap_forced_cheapness_floor/_index.md at commit
-ad19553d879e3e6fa09c922a75dd2da959ef9a69.  Every check below was implemented
+math/g2_divergence/div/L546_gap_forced_cheapness_floor/_index.md as it
+stood on 2026-07-27.  Every check below was implemented
 from the STATEMENT text alone; no code or algorithmic primitive is shared
 with the author's evidence leg (disjointness notes at each leg).
 

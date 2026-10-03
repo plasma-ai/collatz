@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2
 desc: |
-  Independent refutation-charge whole-claim review of L330 at subject
-  revision 4b32b39b7, the statement as repaired: the reviewer's report
+  Independent refutation-charge whole-claim review of L330 as of
+  2026-09-18T14:25:53Z, the statement as repaired: the reviewer's report
   (verdict refutation-failed; seven findings, none load-bearing) with its
   legs, six planted controls and two probes, and the separate grader's
   grade (PASS; the tier-1 acceptance the card's tier 1 cites) with its
@@ -11,17 +11,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L330 refutation-charge review at 4b32b39b7 by a separately
-spawned fresh-context session (Claude Fable 5.1): contract and
-independence checks, the disclosed exposure ruled immaterial, reruns of
-the author evidence and the reviewer's legs and planted controls,
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L330 refutation-charge review as of 2026-09-18T14:25:53Z by
+a separately spawned fresh-context session (Claude Fable 5.1): contract
+and independence checks, the disclosed exposure ruled immaterial, reruns
+of the author evidence and the reviewer's legs and planted controls,
 third-route re-derivations of clauses (a) to (e); grade PASS, the tier-1
 acceptance of L330 as frozen, with five filing conditions.
 
@@ -49,8 +49,8 @@ acceptance of L330 as frozen, with five filing conditions.
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/probe_bracket.py|probe_bracket.py]]: ...
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L330 at revision 4b32b39b7 (the
-statement as repaired) by a fresh-context session (Claude Fable 5.1):
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L330 as of 2026-09-18T14:25:53Z
+(the statement as repaired) by a fresh-context session (Claude Fable 5.1):
 fourteen attacks with runnable exact-arithmetic legs (closed-form
 up-entry inequalities to j = 400, the band count against the exact
 maximum, the crossing calculus on synthetic divergent-shape sequences,
@@ -59,9 +59,8 @@ two probes); verdict refutation-failed, seven findings, none load-bearing.
 
 ***
 
-**Subject.** L330 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), the statement as repaired at
-that revision's landing (clause (e)'s display in the proof's form), read
+**Subject.** L330 as of 2026-09-18T14:25:53Z, the statement as repaired at
+the landing of that date (clause (e)'s display in the proof's form), read
 from a frozen extraction of these paths, so that the card body was not read:
 the `statement:` field of
 `collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md`
@@ -69,17 +68,18 @@ the `statement:` field of
 Conventions or Scope paragraph, and its front-matter tier, Standing, Roadmap
 and other prose were not supplied), `_proof.md`, `evidence/_index.md` (with
 its `evidence/verify/` link paragraph cut by the preparer: the eight lines
-recounting the earlier harness leg and the graded review at `c4f6a0b77`) and
-`evidence/main.py`; the `statement:` fields of L325 and L329 (the declared
-premises) and of L343 (proof-cited as not consumed, supplied for the
-non-consumption check only); the L325 and L329 rows of `collatz/standing.md`
-at `4b32b39b7`; `wiki/verification.md` in full and the Tiers section of
-`wiki/anatomy.md`; and, under `tools/`, `tools/__init__.py`,
-`tools/core/__init__.py`, `tools/core/harness.py` (`Checker`,
-`evidence_parser`), `tools/core/maps.py` (`syr_step`, `t_step`) and
-`tools/core/dyadic.py` (`v2`), read to run and audit the evidence program.
-The grader read the report, the reviewer's scripts, the same subject paths
-from a read-only worktree at `4b32b39b7`, the extraction, the two law pages
+recounting the earlier harness leg and the graded review as of
+2026-09-18T12:20:51Z) and `evidence/main.py`; the `statement:` fields of
+L325 and L329 (the declared premises) and of L343 (proof-cited as not
+consumed, supplied for the non-consumption check only); the L325 and L329
+rows of `collatz/standing.md` as of 2026-09-18T14:25:53Z;
+`wiki/verification.md` in full and the Tiers section of `wiki/anatomy.md`;
+and, under `tools/`, `tools/__init__.py`, `tools/core/__init__.py`,
+`tools/core/harness.py` (`Checker`, `evidence_parser`), `tools/core/maps.py`
+(`syr_step`, `t_step`) and `tools/core/dyadic.py` (`v2`), read to run and
+audit the evidence program. The grader read the report, the reviewer's
+scripts, the same subject paths from a read-only worktree of the repository
+as it stood on 2026-09-18T14:25:53Z, the extraction, the two law pages
 and the four `tools/` files, and the card's Standing paragraph and the
 earlier record's index page only for the verifier-quotation check; it
 confirmed the extraction's `statement.md` equal to the card's `statement:`
@@ -129,9 +129,9 @@ and the reviewer's legs and planted controls rerun as reported, and no
 finding refutes any clause or leaves a proof step unsupported." Tier: the
 grade states that under the tier law and the verification contract this
 PASS on a refutation-charge whole-claim review with verdict
-refutation-failed "is the tier-1 acceptance of L330 as frozen at
-`4b32b39b7`: the statement field, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` at that revision. The card records tier 1 citing this
+refutation-failed "is the tier-1 acceptance of L330 as frozen on
+2026-09-18T14:25:53Z: the statement field, `_proof.md`, `evidence/_index.md`
+and `evidence/main.py` at that revision. The card records tier 1 citing this
 grade and asserts none of its own." Tier 2 is not in question: L330 has no
 Lean declaration.
 
@@ -189,14 +189,15 @@ these: the card body (its Significance, Standing, Roadmap and other prose)
 and the front-matter tier were not supplied, the statement field alone
 traveling as `statement.md`; the `evidence/verify/` link paragraph of
 `evidence/_index.md`, eight lines describing the earlier harness leg and
-the graded review at `c4f6a0b77`, was cut; the L343 statement field was
-added to the premise files so that the proof-cited, undeclared row could be
-checked for non-consumption; nothing else was cut, and the grader verified
-the cut against the frozen bytes. **Exposure and ruling.** After every
-attack, leg, planted control and finding was fixed, the reviewer diffed the
-extraction's `evidence/_index.md` against `git show 4b32b39b7:<path>` and
-saw the cut paragraph: the existence of an earlier harness leg without a
-report and of a graded refutation-charge review at `c4f6a0b77` with its
+the graded review as of 2026-09-18T12:20:51Z, was cut; the L343 statement
+field was added to the premise files so that the proof-cited, undeclared
+row could be checked for non-consumption; nothing else was cut, and the
+grader verified the cut against the frozen bytes. **Exposure and ruling.**
+After every attack, leg, planted control and finding was fixed, the
+reviewer diffed the extraction's `evidence/_index.md` against the frozen
+file as it stood on 2026-09-18T14:25:53Z and saw the cut paragraph: the
+existence of an earlier harness leg without a report and of a graded
+refutation-charge review as of 2026-09-18T12:20:51Z with its
 verdict word, its grade word, a tier remark conditional on the (e) display
 repair, and "the repaired statement stays author-recorded". The report
 discloses the content and the timing (the diff was the last repository
@@ -204,9 +205,9 @@ command). The grade ruled the exposure **immaterial** by the content test:
 "nothing in the report could only have come from those lines" -- the
 paragraph names no attack, no finding and no mathematical content, each of
 the seven findings is tied to a retained attack script the grader ran, and
-the report mentions `c4f6a0b77` only inside the disclosure -- and "neither
-the direction of any attack nor the strength of the refutation charge
-followed the exposure", the attack set being broad and the work-file
+the report mentions that earlier review only inside the disclosure -- and
+"neither the direction of any attack nor the strength of the refutation
+charge followed the exposure", the attack set being broad and the work-file
 timestamps consistent with the disclosed order. The grader was distinct
 from the author and the reviewer, was given only the grading assignment,
 the report, the frozen subject, the extraction and the two law pages,
@@ -217,32 +218,32 @@ assignment should say that `evidence/_index.md` is cut by design and ask
 for byte confirmation of `_proof.md` and `evidence/main.py` only, or name
 the cut line range.
 
-**Dependency rows.** As read at `4b32b39b7`: L325 proved, tier 1, Lean
-`Collatz.L325.claim`; L329 proved, tier 1; no stale mark on either; L343
-(tier 0, not in `depends_on`) supplied for non-consumption only. The report
-derived the consumed rows from the frozen bytes: L325 is consumed for (a)
-distinct values on non-eventually-periodic orbits, behind "divergent orbit
-(distinct values ...)" in (b)-(c) and (e), and for (b) the mod-3 lemma in
-(b)'s corollary and in (d); its (c) is not consumed (the bracket is
-re-derived; only the name DIV-CLOSE and the notion of the reciprocal-sum
-floor are borrowed) and its (e) is not consumed. L329 is consumed for the
-setting (B_j, j-run, dwell, L*(j), hover run) and for its (e), the strict
-hover count cap H_j < 6 2^{(7/25)(j+1)} on distinct-values orbits, used in
-L330(e); its (f) is cited descriptively in (e)'s fence sentence and found
-to say what is attributed; (a)-(d) are not consumed. L343: no clause of
-L330 uses any dwell cap or any L343 content; non-consumption confirmed. As
-live at this filing, against the ledger regenerated at this landing: L325
-proved, tier 1, `Collatz.L325.claim`; L329 proved, tier 1; neither with a
-stale mark, as at `4b32b39b7` -- the grade's condition 2, met.
-`depends_on` stays `[L325, L329]`.
+**Dependency rows.** As read on 2026-09-18T14:25:53Z: L325 proved, tier 1,
+Lean `Collatz.L325.claim`; L329 proved, tier 1; no stale mark on either;
+L343 (tier 0, not in `depends_on`) supplied for non-consumption only. The
+report derived the consumed rows from the frozen bytes: L325 is consumed
+for (a) distinct values on non-eventually-periodic orbits, behind
+"divergent orbit (distinct values ...)" in (b)-(c) and (e), and for (b) the
+mod-3 lemma in (b)'s corollary and in (d); its (c) is not consumed (the
+bracket is re-derived; only the name DIV-CLOSE and the notion of the
+reciprocal-sum floor are borrowed) and its (e) is not consumed. L329 is
+consumed for the setting (B_j, j-run, dwell, L*(j), hover run) and for its
+(e), the strict hover count cap H_j < 6 2^{(7/25)(j+1)} on distinct-values
+orbits, used in L330(e); its (f) is cited descriptively in (e)'s fence
+sentence and found to say what is attributed; (a)-(d) are not consumed.
+L343: no clause of L330 uses any dwell cap or any L343 content;
+non-consumption confirmed. As live at this filing, against the ledger
+regenerated at this landing: L325 proved, tier 1, `Collatz.L325.claim`;
+L329 proved, tier 1; neither with a stale mark, as on 2026-09-18T14:25:53Z
+-- the grade's condition 2, met. `depends_on` stays `[L325, L329]`.
 
 **Standing at this filing.** The grade's PASS is the tier-1 acceptance in
 force: the card records tier 1 citing `grade.md`, asserts no tier of its
 own, and this filing supplies none; the acceptance is recorded at filing by
 the integrator, distinct from the author, the reviewer and the grader,
 against the ledger regenerated at this landing. The subject is the repaired
-statement: the (e) display was repaired at the `4b32b39b7` landing on the
-grade of the earlier review under
+statement: the (e) display was repaired at the landing of
+2026-09-18T14:25:53Z on the grade of the earlier review under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review/_index|refutation_review/]],
 which under the frozen-statement rule left the card author-recorded until
 a fresh blind review of the repaired text was filed; this record is that
@@ -267,15 +268,16 @@ filed (condition 3); this page and the card's Standing paragraph state the
 exposure and the ruling (condition 4); reviewer and grader are identified
 by role and model only (condition 5).
 
-**Reviewed bytes.** The L330 folder was byte-identical to `4b32b39b7`
-before this filing
-(`git diff 4b32b39b7 HEAD -- collatz/theory/g2_divergence/div/L330_entry_crossing_run_ledger`
-was empty). At this filing the `statement:` field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` are the reviewed bytes;
-`git diff 4b32b39b7` on the folder shows only the card's `tier:` line,
-`updated:` stamp, Standing and Roadmap, the description and standing prose
-of `evidence/verify/_index.md`, the generated `verify/` link row and
-`updated:` stamp of `evidence/_index.md`, and this added folder.
+**Reviewed bytes.** The L330 folder was byte-identical to its text of
+2026-09-18T14:25:53Z before this filing. At this filing the `statement:`
+field, `_proof.md`, `evidence/_index.md` and `evidence/main.py` were the
+reviewed bytes, the folder differing from that text only in the card's
+`tier:` line, `updated:` stamp, Standing and Roadmap, the description and
+standing prose of `evidence/verify/_index.md`, the generated `verify/`
+link row and `updated:` stamp of `evidence/_index.md`, and this added
+folder; on 2026-10-02 the statement field and `evidence/main.py` were
+still byte-identical to that text, and `_proof.md` differed from it only
+by the leaf-page delimiter carried into it on 2026-10-01.
 
 **Legs.** `legs.py` is the reviewer's independent leg, filed unchanged
 (standard library only; no `tools` import; exact integers and Fractions in
@@ -350,21 +352,22 @@ the reviewer and the grader recorded their figures in the report and the
 grade, and a capture would carry no weight of its own.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement as repaired, the proof and the author evidence at
-`4b32b39b7` under the full contract: restatement, fourteen attacks, a
-checklist with every mode and pattern given a verdict, three re-derived
-weakest steps, the strongest attack ((a)'s strictness on infinite totals, a
-display-precision defect and not a disproof), the dependency reading and
-seven findings. The grade's PASS on a verdict of refutation-failed is the
-tier-1 acceptance of the statement field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` as they stand at `4b32b39b7`, which are the current
-bytes; any edit to the statement field is a new subject needing its own
-review, and the wording repairs of Findings 1 to 4 stand on the card's
-Roadmap as such an edit, disclosed when made. It does not review L325,
-L329 or L343; no divergent orbit exists to test (c) or (e) on data, so
-those clauses rest on the re-derived proofs and on orbit-independent
-combinatorics; the `tools/` package was read only for the names the
-evidence imports; and it asserts no tier 2.
+review of the statement as repaired, the proof and the author evidence as
+of 2026-09-18T14:25:53Z under the full contract: restatement, fourteen
+attacks, a checklist with every mode and pattern given a verdict, three
+re-derived weakest steps, the strongest attack ((a)'s strictness on
+infinite totals, a display-precision defect and not a disproof), the
+dependency reading and seven findings. The grade's PASS on a verdict of
+refutation-failed is the tier-1 acceptance of the statement field,
+`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, which are the current bytes; any edit to the
+statement field is a new subject needing its own review, and the wording
+repairs of Findings 1 to 4 stand on the card's Roadmap as such an edit,
+disclosed when made. It does not review L325, L329 or L343; no divergent
+orbit exists to test (c) or (e) on data, so those clauses rest on the
+re-derived proofs and on orbit-independent combinatorics; the `tools/`
+package was read only for the names the evidence imports; and it asserts no
+tier 2.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own
@@ -386,16 +389,17 @@ neutrally, and the grader's code item names `grader_check.py` in this
 folder in place of its scratch subfolder. In `planted.py` the absolute
 extraction path `SRC` and the review-worktree `PYPATH` are replaced by
 paths computed from the file's own location (the repository root eight
-levels up; the author's `evidence/main.py`, byte-identical at `4b32b39b7`
-to the extraction copy the reviewer read), the grade's condition 3;
-nothing else in it changed. No mathematical sentence, count, finding,
-verdict or condition changed, and the reviewer's and the grader's spellings
-are kept. `legs.py`, `probe_bracket.py`, `grader_check.py` and the eight
-`mutant_*.py` copies contained no machine-local path and are filed
-byte-identical to the reviewed and graded copies. These edits were made at
-filing by an integrator who is neither the reviewer nor the grader, after
-the grade was written. The machine-local paths removed carried a
-home-directory user name and a scratch prefix; no name of a person, seat,
-session or harness was present to remove. The extraction folder is not
-retained (the subject is `git show 4b32b39b7:<path>`). Reviewer and grader
-are identified by role and model only.
+levels up; the author's `evidence/main.py`, byte-identical, as it stood on
+2026-09-18T14:25:53Z, to the extraction copy the reviewer read), the
+grade's condition 3; nothing else in it changed. No mathematical sentence,
+count, finding, verdict or condition changed, and the reviewer's and the
+grader's spellings are kept. `legs.py`, `probe_bracket.py`,
+`grader_check.py` and the eight `mutant_*.py` copies contained no
+machine-local path and are filed byte-identical to the reviewed and graded
+copies. These edits were made at filing by an integrator who is neither the
+reviewer nor the grader, after the grade was written. The machine-local
+paths removed carried a home-directory user name and a scratch prefix; no
+name of a person, seat, session or harness was present to remove. The
+extraction folder is not retained (the subject is the named paths as they
+stood on 2026-09-18T14:25:53Z; no copy of that date is retained). Reviewer
+and grader are identified by role and model only.

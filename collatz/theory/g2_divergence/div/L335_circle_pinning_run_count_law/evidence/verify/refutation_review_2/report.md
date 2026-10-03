@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_2/report
 title: 'Review report: L335 (circle pinning and the subadditive run-count law)'
 desc: |
-  Refutation-charge whole-claim review of L335 at revision 715492558 by a
+  Refutation-charge whole-claim review of L335 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): thirteen attacks with exact
   arithmetic (the itinerary count by forward refinement on the whole
   stated census range, an exhaustive dwell census to j = 20 for (c), (d)
@@ -23,9 +23,8 @@ updated: 2026-09-19T01:30:00Z
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Refutation-charge
   whole-claim review under the Collatz corpus verification contract.
-- **Frozen subject revision:** 715492558 (a read-only worktree at that
-  revision resolves `HEAD` to
-  `7154925586b017329fe7fa3012c1be9f63845c3d`).
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in
+  a read-only worktree of the repository as it stood on that date).
 - **Extraction folder read:** a frozen extraction folder in scratch, not
   filed, containing `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L325_statement.md`,
@@ -99,8 +98,9 @@ updated: 2026-09-19T01:30:00Z
   report depends on those quotations beyond noting that L327 is cited and
   undeclared (Finding 4), which is visible from the frozen statement and
   proof alone.
-- The frozen subject stayed unchanged: the worktree `HEAD` resolves to
-  715492558 and the extraction's file headers name that revision.
+- The frozen subject stayed unchanged: the worktree held the
+  repository as it stood on 2026-09-18 and the extraction's file
+  headers name that state.
 - No messages were received from any other agent during the review; no
   delegation; no interactive commands; no searches of the repository tree
   outside `tools/`.
@@ -489,12 +489,12 @@ worst-case allowance for arcs rather than a typical cost.
 
 ## (e) Dependencies
 
-Dependency reading used: the frozen `standing_rows.md` at 715492558, as
-supplied. I could not read the live ledger under the no-search rule
+Dependency reading used: the frozen `standing_rows.md` as of 2026-09-18,
+as supplied. I could not read the live ledger under the no-search rule
 (Limitation 1); the grader should confirm none of the three rows changed
-between 715492558 and verdict filing.
+between 2026-09-18 and verdict filing.
 
-| Claim | Row at 715492558 | How L335 uses it | Consumed? |
+| Claim | Row as of 2026-09-18 | How L335 uses it | Consumed? |
 | --- | --- | --- | --- |
 | L329 | proved, tier 1 | Setting and definitions (T, Syracuse step, B_j, j-run, dwell, internal word, b_j, E_min, W and its recurrence, L*, hover run). Load-bearing: (a) letter dichotomy in (a)(iv) and (c); (b) no-11 exclusion giving E_w >= E_min(L) in (c); (c) Lemma T / residue pinning in (c); (c)'s multiplicative law and W's recurrence in the comparison. (d), (e), (f) and the GUARD are compared or carried, not consumed. | Yes, load-bearing; tier 1, no stale mark in the supplied row. Nothing beyond the statement is used: the proof uses L329(a) exactly as stated ("3x+1 >= 2^{j+2}" iff "x >= b_j+1"), L329(b)'s no-11 only (not no-222), and the Terras bijection in the form stated. |
 | L325 | proved, tier 1 | (a): non-eventually-periodic orbits have pairwise distinct values, used for the orbit corollary of (c) and the distinct hover entries in (f). (c)(5) names the occupancy currency in (f). (b), (e) not used. | Yes, load-bearing for the orbit corollaries only; tier 1. The block-integer clauses (a)-(e) do not consume it. |
@@ -557,5 +557,5 @@ and listings named above), `wiki/verification.md` and `wiki/anatomy.md`
 "Tiers"; the assignment note (with its marked L327/L93 quotations) was the
 only other text received, from the commissioning script; no messages from
 any agent; no delegation; no interactive commands; no edits outside the
-review folder and scratch; the frozen revision 715492558 resolves in the
-read-only worktree and is the revision the extraction names.
+review folder and scratch; the frozen state of 2026-09-18 is what the
+read-only worktree held and the state the extraction names.

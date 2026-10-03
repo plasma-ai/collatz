@@ -2,8 +2,8 @@
 """Independent whole-row check for L341 (spray window census) -- verify_l341.
 
 Structurally independent of the author's evidence leg
-(math/g2_divergence/div/L341_spray_window_census/evidence/main.py at pin
-ad19553d879e3e6fa09c922a75dd2da959ef9a69): the primary census here is
+(math/g2_divergence/div/L341_spray_window_census/evidence/main.py as of
+2026-07-27): the primary census here is
 BACKWARD -- every window is rebuilt from its return point by 3-adic
 preimage arithmetic (x = (u*2^v - 1)/3, valuation parity selected by
 u mod 3), enumerating return -> exit, where the author enumerates

@@ -2,11 +2,11 @@
 name: theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/planted
 desc: |
   The six planted controls of the L329 review: one-line-mutated copies of
-  the frozen evidence/main.py at 01e88d5a0 with the reviewer's recorded
-  quick-mode outputs -- b_j shifted by one, the W dynamic program's seed
-  corrupted, the certificate loosened to 2^80 < 3^50, E_min raised by one,
-  the no-222 bound tightened to 2^{j+5}, and the delta(20) bound tightened
-  to 1/20000 -- each failing the harness with exit 1.
+  the frozen evidence/main.py as of 2026-09-18 with the reviewer's
+  recorded quick-mode outputs -- b_j shifted by one, the W dynamic
+  program's seed corrupted, the certificate loosened to 2^80 < 3^50, E_min
+  raised by one, the no-222 bound tightened to 2^{j+5}, and the delta(20)
+  bound tightened to 1/20000 -- each failing the harness with exit 1.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
@@ -43,8 +43,8 @@ updated: 2026-09-18T11:30:00Z
 
 ***
 
-Each `p<n>.py` is the frozen `evidence/main.py` at `01e88d5a0` with one line
-changed, and `p<n>.out` is the reviewer's recorded output of
+Each `p<n>.py` is the frozen `evidence/main.py` as of 2026-09-18 with one
+line changed, and `p<n>.out` is the reviewer's recorded output of
 `python3 p<n>.py --quick`. The copies carry the frozen program's own
 docstring, which describes the unmutated checks. The mutation in each, by the
 line of the copy:
@@ -74,4 +74,4 @@ PYTHONPATH=. python3 collatz/theory/g2_divergence/div/L329_inblock_dwell_rigidit
 and likewise `p2.py` to `p6.py`. Each exits 1 and ends with a `FAILURES (k of
 21 checks): ...` line naming the checks above, as its `.out` records; at this
 filing all six reran with output identical to the filed files. The frozen
-`evidence/main.py` they mutate is unchanged since `01e88d5a0`.
+`evidence/main.py` they mutate is unchanged since 2026-09-18.

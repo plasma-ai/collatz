@@ -2,8 +2,8 @@
 """Independent verification harness for the pinned L343 row (verify_l343).
 
 Structurally independent of the author's evidence leg
-(math/g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py at pin
-ad19553d879e3e6fa09c922a75dd2da959ef9a69): no shared code, no repo
+(math/g2_divergence/div/L343_dwell_cap_theorem/evidence/main.py as of
+2026-07-27): no shared code, no repo
 imports (pure stdlib), and different algorithmic primitives per leg --
 see the leg banners below and the report's Harness section.
 

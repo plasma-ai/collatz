@@ -193,7 +193,7 @@ kept-as-stated per-class count) named in the statement notes. Tier 1,
 citing the grade of the independent refutation-charge whole-claim
 review retained under
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-at subject revision 01e88d5a0 (the statement field, `_proof.md`,
+as of 2026-09-18 (the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py`, with L325's statement
 field and the L325 and L329 standing rows) the reviewer
 (fresh-context session, Claude Fable 5.1; `report.md`) ran twelve
@@ -211,7 +211,7 @@ Claude Fable 5.1; `grade.md`) verified the extraction against the
 frozen bytes, reran both evidence modes and the reviewer's legs,
 re-derived clauses (a) to (f) with its own third-route spot-check
 (`grader_spot.py`), graded the report **PASS** and asserted tier 1
-for L329 as frozen at 01e88d5a0. No excluded material reached the
+for L329 as frozen on 2026-09-18. No excluded material reached the
 reviewer; the grade records no exposure. This card records that tier
 citing the grade and asserts none of its own. The strongest attack
 succeeded against the written proof, not the statement: the (f)
@@ -223,8 +223,8 @@ real interval inside (b_j, c_j) maps below 2^j (witness j = 2:
 argument (split at c_j; f_1[2^j, c_j) and f_2[c_j, 2^{j+1}) both land
 in [2^j, 2^{j+1})), verified it exactly (Legs E1-E5), and the grade
 re-derived it. Per the grade's first condition the current (f) text
-of `_proof.md` differs from the reviewed text at 01e88d5a0 by exactly
-this correction, and by nothing else; the statement field,
+of `_proof.md` differs from the reviewed text as of 2026-09-18 by
+exactly this correction, and by nothing else; the statement field,
 `evidence/_index.md`, `evidence/main.py` and the rest of `_proof.md`
 are the reviewed bytes. The wording repairs the grade recommends but
 does not require (Lemma T's omitted injectivity case, Finding 2; the
@@ -243,9 +243,9 @@ standing rests on the proof, the evidence, and the filed record.
 
 ## Roadmap
 
-- [x] Tier 1: the independent fresh-context refutation-charge review at
-  subject revision 01e88d5a0, with its report (subject revision, paths,
-  scope, verdict, independence section, parts (a)-(e)) and the distinct
+- [x] Tier 1: the independent fresh-context refutation-charge review as of
+  2026-09-18, with its report (subject date, paths, scope, verdict,
+  independence section, parts (a)-(e)) and the distinct
   grader's grade (PASS, tier 1), is retained under
   `evidence/verify/refutation_review/` with the reviewer's legs,
   six planted controls and the grader's spot-check; the earlier reviewer

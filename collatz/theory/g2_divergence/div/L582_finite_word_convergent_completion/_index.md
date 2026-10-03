@@ -92,22 +92,22 @@ recorded probe.
 bijection step, as the statement's map bracket records]]. L260 is
 author-recorded (tier 0): its kernel declaration `Collatz.L260.claim` and a
 reproduction leg under its `evidence/verify/` are retained, with an
-independent whole-statement fidelity audit on file at subject revision
-bfff36c3 that asserts no tier, and no graded refutation review. The map bracket was reworded once
-to drop the stale tier gloss on that citation ("L260(T1), tier 2" became
-"L260(T1)"); the statement's mathematical content is unchanged, the audited
-text is the statement at revision `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`,
-which precedes the rewording, and `Collatz.L582.claim` is untouched. This
-card is author-recorded; its retained record (the kernel triple and an
-ungraded fidelity audit) does not meet the tier-2 law.
+independent whole-statement fidelity audit on file as of 2026-09-17 that
+asserts no tier, and no graded refutation review. The map bracket was
+reworded once to drop the stale tier gloss on that citation ("L260(T1), tier
+2" became "L260(T1)"); the statement's mathematical content is unchanged, the
+audited text is the statement as of 2026-09-17, which precedes the rewording,
+and `Collatz.L582.claim` is untouched. This card is author-recorded; its
+retained record (the kernel triple and an ungraded fidelity audit) does not
+meet the tier-2 law.
 
 **Standing.** Kernel-checked and author-recorded (tier 0).
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide).
-(ii) An isolated fresh-context non-author fidelity reviewer, auditing at
-pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603` (the 2026-07-31
-subject), returned **fidelity-confirmed** — the declaration renders the
-ledger statement's four clauses without a dropped quantifier, hypothesis,
+(ii) An isolated fresh-context non-author fidelity reviewer, auditing the
+subject as it stood on 2026-07-31T05:07:52Z, returned
+**fidelity-confirmed** — the declaration renders the ledger statement's
+four clauses without a dropped quantifier, hypothesis,
 fence, map convention, or certificate clause, with every total
 definition fenced before it contributes to the conjunction; the full
 audit report is adopted at `evidence/verify/fidelity_report.md`, and the
@@ -120,8 +120,7 @@ once after the audit (see the dependency roles above), so a fresh audit
 should cover the current statement.
 (iii) The adversarial history beneath it: the whole statement survived
 the independent batch fresh-context adversarial verification charged to
-refute the row frozen at pin
-`dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
+refute the row frozen on 2026-07-29; its verdict is
 **refutation-failed** on a structurally disjoint harness — residue-first
 parity-cylinder enumeration, baby-step/giant-step discrete logarithms, and
 a closed-form evaluation of the infinite D3 tail — covering all 2,036
@@ -133,7 +132,7 @@ batch verification's grading record remains incomplete as annotated:
 the adjudication was recorded only by a role phrase naming no grader —
 the second grader is unnamed, and no durable pass/void grading record
 accompanies that move (found by a later fresh-context verification,
-reporting at 2ea1eea7; annotated here, not repaired by invention — see
+reporting on 2026-07-30; annotated here, not repaired by invention — see
 the verification record below). With no retained grade, that review
 warrants no tier 1 either. The card asserts no tier of its own.
 
@@ -158,7 +157,7 @@ warrants no tier 1 either. The card asserts no tier of its own.
 The L582 verification RECORD — this card's tier paragraph, the
 evidence page's verify-leg entry, and the cited batch report/harness
 — was adjudicated **refuted-as-stated** in the report of the later
-fresh-context verification, filed at commit 2ea1eea7 and retained as a
+fresh-context verification, filed on 2026-07-30 and retained as a
 readable copy at
 `theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report.md`.
 Record defects only: the row's mathematics and its ledger standing
@@ -187,19 +186,19 @@ mathematical ones.
 
 ## Later record reconciliation
 
-A later fresh-context verification froze the L582 record at pin
-`9b36b5b9bea603d9a4b19902368e6f029dd66905` and returned
-**refuted-as-stated** on the record only: at that freeze, the adopted bundle
-still named no second grader and carried no durable verdict-bearing
-commissioning/grading record. The underlying all-word completion theorem and
-its executable mathematics survived that audit.
+A later fresh-context verification froze the L582 record as of
+2026-07-31T10:06:08Z and returned **refuted-as-stated** on the record only:
+at that freeze, the adopted bundle still named no second grader and carried
+no durable verdict-bearing commissioning/grading record. The underlying
+all-word completion theorem and its executable mathematics survived that
+audit.
 
-That defect is recorded, not erased. The later mainline adoption commit
-`009a3af42b189bd38eb6cf0a99a102c5c69b9313` adopted the 652-line non-author
+That defect is recorded, not erased. The later mainline adoption of
+2026-07-31T14:08:07Z adopted the 652-line non-author
 `evidence/verify/fidelity_report.md`, whose overall verdict is
-`fidelity-confirmed` for the whole statement frozen at
-`5b452fa9fb5e61463189df82519fdd0ab2ec0603`, and paired it with the existing
-kernel triple `Collatz.L582.statement` / `.claim` / `.refutation` on the
+`fidelity-confirmed` for the whole statement frozen on
+2026-07-31T05:07:52Z, and paired it with the existing kernel triple
+`Collatz.L582.statement` / `.claim` / `.refutation` on the
 standard axiom trio. That audit is ungraded, with no non-author clean gate
 and no asserting grade or decision, so the card is author-recorded (tier 0)
 under the tier law, as the standing paragraph records. No statement repair

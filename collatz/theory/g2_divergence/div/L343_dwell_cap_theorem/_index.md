@@ -191,8 +191,7 @@ manager graded the contract-complete report of the isolated
 fresh-context verifier (label `verify_l343`) against the whole
 displayed row -- the self-contained counting-law re-proof,
 clauses (a)--(d), every constant, fence, consequence sentence,
-and the reproducibility note -- frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier's
+and the reproducibility note -- frozen on 2026-07-27.  The verifier's
 strongest attack went at the definition everything composes
 through, reading "before first leaving it" over the full T-orbit
 rather than over its odd points: on that reading dwell_j would
@@ -220,10 +219,10 @@ description therefore confers no tier, and the row is
 author-recorded at tier 0.  L325, L329, L330 and L335 read tier 1 in
 the live ledger on the refutation reviews filed under their
 `evidence/verify/` (L335 on `refutation_review_2/`, after
-reading tier 0 from a9fa24a6a for want of a retained record of its
-own; at 6c1c2eefb all four read tier 1); the four are consumed at the
-standing on their own cards.
-Two proof-page overstatements the verifier isolated are repaired in
+reading tier 0 from 2026-09-18 for want of a retained record of its
+own; as of 2026-09-17 all four read tier 1); the four are consumed at
+the standing on their own cards. Two proof-page overstatements the
+verifier isolated are repaired in
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather
 than carried: the infinite-branch equivalence is stated in the
 direction the argument proves, and letter-word realization carries
@@ -237,8 +236,8 @@ clause.
   it, and `evidence/verify/` holds its disposition note and adopted
   harness.
 - [ ] Tier 1: an independent fresh-context refutation review under
-  the verification contract, with its report (subject revision,
-  paths, scope, verdict, independence section, parts (a)-(e)) and a
+  the verification contract, with its report (subject date, paths,
+  scope, verdict, independence section, parts (a)-(e)) and a
   distinct grader's grade retained under `evidence/verify/`; the
   described pass left neither its report nor a grade shown distinct
   from the author.
@@ -248,10 +247,10 @@ clause.
 1. Seven in-tree consumers stand proved at tier 0 -- L341, L393, L413,
    L535, L540, L565, L566 cite this row -- and each still carries its
    own verification burden; a dependency audit of this row in any of
-   them now reads it at tier 0 (at 6c1c2eefb it read tier 1). The
+   them now reads it at tier 0 (as of 2026-09-17 it read tier 1). The
    remaining citing rows either read tier 0 as well on described
    fresh-context passes whose reports are not retained (L533, L534,
-   L547, the corset chain; at 6c1c2eefb they read tier 1), or are
+   L547, the corset chain; as of 2026-09-17 they read tier 1), or are
    refuted (L416, L417) with no burden left to carry.
 2. Attack the spray residual where it lives: the
    [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]

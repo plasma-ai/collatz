@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L325 at subject
-  revision 01e88d5a0: the reviewer's report (verdict refutation-failed on
+  Independent refutation-charge whole-claim review of L325 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed on
   the whole statement; six findings, none load-bearing) and the separate
   grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
   fresh-context sessions identified by role and model, with the reviewer's
@@ -11,15 +11,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T01:52:11Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/grade|grade]]: Grade of the L325 refutation-charge whole-claim review at subject revision
-01e88d5a0 by a separately spawned fresh-context session (Claude Fable 5.1):
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/grade|grade]]: Grade of the L325 refutation-charge whole-claim review as of 2026-09-18 by
+a separately spawned fresh-context session (Claude Fable 5.1):
 contract and independence checks against the frozen bytes, hand
 re-derivations of the (c)(1)<=>(2) constants and of (e), reruns of the
 author evidence and of both reviewer legs, and the grader's own
@@ -35,7 +35,7 @@ accepted with filing conditions, tier 2 declined.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/independent_checks.py|independent_checks.py]]: ...
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/planted/_index|planted/]]: The eight planted controls of the L325 review as the reviewer ran them:
-copies of the frozen evidence/main.py at 01e88d5a0, each with one
+copies of the frozen evidence/main.py as of 2026-09-18, each with one
 deliberate error (swapped mod-3 parity, 3^{p+1} in (I1), /2 in (I2), the
 constant 6/7 in the pointwise inequality, an un-halved bracket lower
 bound, 2^{N+1} in the ledger, a halved tame bound, a tame definition
@@ -46,7 +46,7 @@ exit 1, at review and at filing.
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/planted_control.py|planted_control.py]]: ...
 
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L325 at revision 01e88d5a0 by a
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L325 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): every load-bearing step
 re-derived by hand, the mod-3 lemma swept by an independent route, the
 constants 3 and 18/5 tested in the claim's own units with exact
@@ -56,8 +56,7 @@ findings, one a minor strict-inequality overstatement, none load-bearing.
 
 ***
 
-**Subject.** L325 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L325 as of 2026-09-18, read from a frozen extraction
 taken from a read-only worktree of that revision. Paths:
 `collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md`
 (the `statement:` field with the card's Conventions paragraph and its Scope
@@ -70,14 +69,14 @@ revision (the reviewer read `tools/__init__.py`, `tools/core/maps.py`,
 `tools/core/exactlog.py` and the import lines of the package's modules);
 `wiki/verification.md` and the Tiers section of `wiki/anatomy.md`. The
 reviewer checked the extraction's `_proof.md` and `evidence/main.py`
-byte-identical to `git show 01e88d5a0:<path>`; the grader checked every
-extracted file against the frozen paths: `_proof.md` and `evidence/main.py`
-byte-identical, `evidence/_index.md` identical except the omitted link
-paragraph, the statement field identical to the card's front matter and,
-whitespace-normalized, to the ledger row, and the Conventions and Scope
-paragraphs identical to the card's except three redacted tier remarks
-(below). The extraction is not retained; the subject is
-`git show 01e88d5a0:<path>`.
+byte-identical to those paths as they stood on 2026-09-18; the grader checked
+every extracted file against the frozen paths: `_proof.md` and
+`evidence/main.py` byte-identical, `evidence/_index.md` identical except the
+omitted link paragraph, the statement field identical to the card's front
+matter and, whitespace-normalized, to the ledger row, and the Conventions and
+Scope paragraphs identical to the card's except three redacted tier remarks
+(below). The extraction is not retained; the subject is the named paths as
+they stood on 2026-09-18 (no copy of that date is retained).
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran twelve attacks (attack 11 being eight planted controls) and
@@ -134,14 +133,14 @@ T-trajectories at 11,418 tame instances for W in {-2, 0, 3}, the prefix
 bracket), assessed every finding (Finding 1 real, minor, not load-bearing,
 no witness exhibitable; Finding 5 resolved as grader: L683's frozen statement
 is precisely the floor hypothesis of (e), on the same map convention, proved,
-tier 2 at `01e88d5a0`, and L683 is not a consumed row of L325), and graded
+tier 2 as of 2026-09-18, and L683 is not a consumed row of L325), and graded
 the report **PASS**, verdict **refutation-failed** confirmed: the tier-1
-acceptance of L325 at `01e88d5a0`. Tier 2 is declined: the review is not a
+acceptance of L325 as of 2026-09-18. Tier 2 is declined: the review is not a
 whole-statement fidelity audit of `Collatz.L325.claim`, and the reviewer did
 not read the Lean tree.
 
 **Independence.** Fresh context on both sides: the reviewer read only the
-extraction folder, `tools/` at `01e88d5a0` and the two law pages, opened no
+extraction folder, `tools/` as of 2026-09-18 and the two law pages, opened no
 card, ledger, research page, `evidence/verify/` folder, review or grade, ran
 no tree search, received no messages and delegated nothing; the grader was
 given only its grading assignment. No excluded communication or search
@@ -168,8 +167,8 @@ definition of T. The mentions were classified: L92 (frame agreement for
 explicit hypothesis of (e) is assumed, not certified) and L63 (the omitted
 growth-cap context) are none of them load-bearing, so part (e) is satisfied
 vacuously and no assignment defect was found. The report read
-`standing_rows.md` at `01e88d5a0`, which carried only the subject's row: L325
-proved, tier 0, Lean name `Collatz.L325.claim`; the grader read the live
+`standing_rows.md` as of 2026-09-18, which carried only the subject's row:
+L325 proved, tier 0, Lean name `Collatz.L325.claim`; the grader read the live
 ledger at the same revision, so the frozen and live readings coincided at
 grading. This filing sets L325's row to tier 1 on this record.
 
@@ -188,9 +187,8 @@ clean-checkout Lean gate is run at that promotion.
 **Reviewed bytes.** The `statement:` field with its Conventions and Scope
 paragraphs, `_proof.md`, `evidence/_index.md` (without its
 `evidence/verify/` link paragraph) and `evidence/main.py` are the reviewed
-bytes, and HEAD was `01e88d5a0` at this filing, so
-`git diff 01e88d5a0 HEAD -- collatz/theory/g2_divergence/div/L325_divclose_equivalence_package`
-was empty before it. This filing changes the card's `tier:` line, `updated:`
+bytes, and the L325 folder was byte-identical to its text of 2026-09-18 when
+this filing began. This filing changes the card's `tier:` line, `updated:`
 stamp and body (the Standing and Roadmap text, and the Scope paragraph's tier
 remark on L325(e), which read tier 0 and now reads tier 1: one of the three
 remarks redacted from the reviewer's subject), appends a gloss to `_proof.md`
@@ -199,11 +197,12 @@ stating Finding 1, changes the description and body of the `evidence/verify/`
 page, and adds this folder; `evidence/_index.md` changes only in its
 `evidence/verify/` link row (regenerated from that page's description) and
 its `updated:` stamp, the paragraph the extraction omitted. The statement
-field and `evidence/main.py` are byte-identical to `01e88d5a0`; the
-statement's dyadic display (Finding 1) is not repaired here, the repair the
-report suggests (prefix sums `sum_{p<P}` like its three neighbors, or `<=`)
-being an edit to a reviewed byte that, when made, the card's standing line
-discloses. Findings 2 to 4 and 6 are informational and not acted on.
+field and `evidence/main.py` are byte-identical to their text of 2026-09-18
+(still so on 2026-10-02); the statement's dyadic display (Finding 1) is not
+repaired here, the repair the report suggests (prefix sums `sum_{p<P}` like
+its three neighbors, or `<=`) being an edit to a reviewed byte that, when
+made, the card's standing line discloses. Findings 2 to 4 and 6 are
+informational and not acted on.
 
 **Legs.** `independent_checks.py` is the reviewer's leg (standard library
 only; the Syracuse step re-implemented, no `tools` import): twelve checks
@@ -253,8 +252,8 @@ record about 3 s for the reviewer's leg and about 0.2 s and 1 s for the
 author evidence under Python 3.13.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`01e88d5a0`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence as written on 2026-09-18,
+under the full report contract: restatement, a checklist with
 every canonical mode, named pattern and the Collatz-specific item given a
 verdict, three re-derived weakest steps, the strongest attack (the strict
 dyadic bracket at +infinity, which fails to refute for want of a witness and
@@ -298,6 +297,7 @@ worktree's tools/" now reads "the repository root"), and the rest of the
 docstring is the reviewer's. `independent_checks.py`, `grader_spotcheck.py`
 and the eight files under `planted/` are byte-identical to the reviewed and
 graded copies, checked at this filing against the reviewer's and the
-grader's copies. Not retained: the extraction folder (the subject is
-`git show 01e88d5a0:<path>`); no run captures existed to retain. Reviewer
-and grader are identified by role and model only.
+grader's copies. Not retained: the extraction folder (the subject is the
+named paths as they stood on 2026-09-18; no copy of that date is retained);
+no run captures existed to retain. Reviewer and grader are identified by
+role and model only.

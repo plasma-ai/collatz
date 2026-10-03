@@ -145,8 +145,8 @@ this corpus author-recorded at tier 0; its finite-hover-mass antecedent is
 unconditionally satisfied on distinct-values orbits by
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b), also
 author-recorded at tier 0. The statement's gloss "at their tier-0 standing"
-on L533 and L534 records the standing at 9f9c5f8c; both read tier 1 from
-fb87dd6b through 6c1c2eefb, read tier 0 again in the live ledger (lowered,
+on L533 and L534 records the standing as of 2026-07-26; both read tier 1 from
+2026-07-28 through 2026-09-17, read tier 0 again in the live ledger (lowered,
 with L343, for want of a retained report and distinct grade), and are
 consumed at the standing on their own cards. What the tree cannot warrant
 has narrowed to this claim's own analytic clauses (v)-(vii), which remain
@@ -178,8 +178,7 @@ own source-recorded clauses (v)-(vii).
 **Independent grading record (report pass; promotion blocked).**
 The commissioning manager graded the contract-complete report of
 the isolated fresh-context verifier (label `verify_l341`) against
-the whole displayed row frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The census core came
+the whole displayed row frozen on 2026-07-27.  The census core came
 through a structurally disjoint recount: a backward 3-adic preimage
 census reproduced the forward census exactly on j in [8, 14] over
 2,261 windows, matching the recorded counts 103, 251 and 1,088 at
@@ -221,8 +220,8 @@ splitting them off, are what a promotion of this row needs.
   prerequisites for a promotion.
 - [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534,
   and the finite-hover-mass antecedent is discharged by L343(a)-(b);
-  all three read tier 0 in the live ledger (author-recorded; at
-  6c1c2eefb they read tier 1), so the reading of (viii) carries
+  all three read tier 0 in the live ledger (author-recorded; as of
+  2026-09-17 they read tier 1), so the reading of (viii) carries
   their tier-0 standing, and what remains open above is this page's
   own argument, not location.
 
