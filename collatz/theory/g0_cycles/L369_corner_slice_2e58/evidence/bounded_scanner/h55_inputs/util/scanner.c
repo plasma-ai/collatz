@@ -1,5 +1,5 @@
 /* Exact h55 band scanner with GMP integer orbits.
- * Adapted from bounded_scanner/util/scanner.c at baseline 345444af.
+ * Adapted from bounded_scanner/util/scanner.c at the baseline of 2026-09-12.
  * The unchanged old scanner remains a reference fixture, not a dependency.
  * Invocation: scanner 55 CAP INPUT CERTIFICATES ACCOUNTING RECORD_LIMIT
  * RECORD_LIMIT=0 requests the whole census; a nonzero limit is a pilot.

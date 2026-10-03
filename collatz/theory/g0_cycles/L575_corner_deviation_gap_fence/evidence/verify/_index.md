@@ -43,6 +43,10 @@ verdicts, naming each verifier by role, writing the batch vocabulary
 in the corpus's terms (subject, batch) and writing the scratch directories
 in the rerun commands as neutral ignored `tmp/` paths.
 
+`main.py`'s author-rerun leg runs the frozen entry point from
+`../assets/frozen_subject_2026-07-30/`, the copy of the text of 2026-07-30
+retained on 2026-10-03, not from the history.
+
 `statement_strength_attack.py` exhibits the vacuity sentence of
 `evidence/util/gap_bound.py` as it stood on 2026-07-30, since removed; it is
 declared historical and is not rerun.

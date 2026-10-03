@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""V3 independent keeper for L620 (repaired statement), frozen subject pin
-345444af43d907a6f5046a83cb12d469b1a6ff90.
+"""V3 independent keeper for L620 (repaired statement), frozen subject as of
+2026-09-12.
 
 Reviewer-written, stdlib only, deterministic. Exit 0 iff every leg passes.
 Route differences from the author's three programs (main.py, sigma3_exact.py,

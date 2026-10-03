@@ -2,7 +2,8 @@
 # evidence: entry historical 2026-07-31
 set -euo pipefail
 
-PIN=5204a79cc259b282121763f233f2bc7486dde708
+# Not rerun; the text of that date is not retained.
+PIN=2026-07-31T06:43:51Z
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 WORKTREE="$(git -C "$HERE" rev-parse --show-toplevel)"
 PYTHON=python3

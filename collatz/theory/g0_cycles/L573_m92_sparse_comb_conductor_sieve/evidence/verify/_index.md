@@ -45,6 +45,10 @@ batch), the scratch directories in the rerun commands are written as
 neutral ignored `tmp/` paths, and each subject revision, path, date and
 verdict is unchanged.
 
+`main.py`'s author-rerun leg reads the frozen claim folder from
+`../assets/frozen_subject_2026-07-30/`, the copy of the text of 2026-07-30
+retained on 2026-10-03, not from the history.
+
 `statement_surface_attack.py` exhibits the proof's method sentence as it
 stood on 2026-07-30, since repaired; it is declared historical and is not
 rerun.

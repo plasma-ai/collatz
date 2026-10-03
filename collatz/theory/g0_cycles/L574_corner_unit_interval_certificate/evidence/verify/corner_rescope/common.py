@@ -11,7 +11,8 @@ import tarfile
 from pathlib import Path, PurePosixPath
 
 
-PIN = "42d65f4366d45736499f7c469a453643ab532b87"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-30T13:18:49Z"
 CLAIM_PATH = "math/g0_cycles/L574_corner_unit_interval_certificate"
 
 

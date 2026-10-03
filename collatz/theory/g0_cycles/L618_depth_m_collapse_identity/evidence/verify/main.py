@@ -9,8 +9,9 @@ left-to-right Horner loop.  Continuants and their full S-unit expansions are
 generated from recursive path matchings.  Gcds use a local capped Stein
 implementation rather than ``math.gcd``.
 
-The optional author-evidence leg is reproduction only: it extracts the frozen
-program into a temporary directory and executes it without importing it.
+The optional author-evidence leg is reproduction only: it copies the frozen
+program from the retained copy into a temporary directory and executes it
+without importing it.
 Every domain is finite: 15 CF digits, 91 pairs through j=13, paths of at most
 12 vertices, and one j=14 bit-count construction.
 """
@@ -20,20 +21,26 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 from fractions import Fraction
-import io
 from itertools import product
 import json
-from pathlib import Path, PurePosixPath
+from pathlib import Path
+import shutil
 import subprocess
 import sys
-import tarfile
 import tempfile
 from typing import Iterator
 
 
-FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
-# Exact verdict-time parent ledger recorded in report.md, not a later repair.
-PARENT_COMMIT = "60088d0498436095d52b8cc1d1f74a6635444441"
+ASSETS = (
+    "collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/assets"
+)
+# The claim folder as it stood on 2026-07-30T03:05:19Z, retained at its paths
+# of that day; the retained pages carry a .txt suffix so that they are not
+# read as live wiki pages.
+FROZEN_SUBJECT = f"{ASSETS}/frozen_subject_2026-07-30"
+# Exact verdict-time parent ledger recorded in report.md, not a later repair:
+# math/lemmas.md as it stood on 2026-07-30T06:42:13Z.
+PARENT_LEDGER = f"{ASSETS}/parent_ledger_2026-07-30/math/lemmas.md.txt"
 CLAIM_PATH = "math/g0_cycles/L618_depth_m_collapse_identity"
 
 # a_0,...,a_14.  The frozen author's program stops at a_13; a_14 is needed
@@ -298,27 +305,6 @@ def stein_gcd(left: int, right: int) -> int:
     return left << common_shift
 
 
-def safe_extract_archive(data: bytes, destination: Path) -> None:
-    with tarfile.open(fileobj=io.BytesIO(data), mode="r:") as archive:
-        for member in archive.getmembers():
-            path = PurePosixPath(member.name)
-            if path.is_absolute() or ".." in path.parts:
-                raise RuntimeError(f"unsafe archive member: {member.name}")
-        archive.extractall(destination, filter="data")
-
-
-def git_bytes(repo_root: Path, revision: str, path: str) -> bytes:
-    result = subprocess.run(
-        ["git", "-C", str(repo_root), "show", f"{revision}:{path}"],
-        check=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        # Hang guard on the git helper, not on the mathematics.
-        timeout=60,
-    )
-    return result.stdout
-
-
 def parse_ledger_row(ledger: str, claim_id: str) -> tuple[str, str]:
     prefix = f"| {claim_id} |"
     rows = [line for line in ledger.splitlines() if line.startswith(prefix)]
@@ -333,16 +319,10 @@ def parse_ledger_row(ledger: str, claim_id: str) -> tuple[str, str]:
 
 
 def surface_attack(repo_root: Path, audit: Audit) -> dict[str, object]:
-    index_text = git_bytes(
-        repo_root, FROZEN_COMMIT, f"{CLAIM_PATH}/_index.md"
-    ).decode()
-    proof_text = git_bytes(
-        repo_root, FROZEN_COMMIT, f"{CLAIM_PATH}/_proof.md"
-    ).decode()
-    live_ledger_bytes = git_bytes(
-        repo_root, PARENT_COMMIT, "math/lemmas.md"
-    )
-    live_ledger = live_ledger_bytes.decode()
+    frozen_claim = repo_root / FROZEN_SUBJECT / CLAIM_PATH
+    index_text = (frozen_claim / "_index.md.txt").read_bytes().decode()
+    proof_text = (frozen_claim / "_proof.md.txt").read_bytes().decode()
+    live_ledger = (repo_root / PARENT_LEDGER).read_bytes().decode()
     l337_status, l337_tier = parse_ledger_row(live_ledger, "L337")
     l372_status, l372_tier = parse_ledger_row(live_ledger, "L372")
     l375_status, l375_tier = parse_ledger_row(live_ledger, "L375")
@@ -380,7 +360,7 @@ def surface_attack(repo_root: Path, audit: Audit) -> dict[str, object]:
         "the statement also consumes L372(iii) while depends_on omits L372."
     )
     return {
-        "parent_commit": PARENT_COMMIT,
+        "parent_ledger": PARENT_LEDGER,
         "L337": [l337_status, l337_tier],
         "L372": [l372_status, l372_tier],
         "L375": [l375_status, l375_tier],
@@ -391,17 +371,11 @@ def surface_attack(repo_root: Path, audit: Audit) -> dict[str, object]:
 def run_author_evidence(
     repo_root: Path, out_dir: Path, audit: Audit
 ) -> dict[str, object]:
-    archive = subprocess.run(
-        ["git", "-C", str(repo_root), "archive", FROZEN_COMMIT, CLAIM_PATH],
-        check=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        # Hang guard on the git helper, not on the mathematics.
-        timeout=60,
-    ).stdout
     with tempfile.TemporaryDirectory(prefix="l618-author-") as temporary:
         extract_root = Path(temporary)
-        safe_extract_archive(archive, extract_root)
+        shutil.copytree(
+            repo_root / FROZEN_SUBJECT / CLAIM_PATH, extract_root / CLAIM_PATH
+        )
         evidence = extract_root / CLAIM_PATH / "evidence"
         committed_report = (evidence / "output" / "report.json").read_bytes()
         result = subprocess.run(
@@ -554,7 +528,7 @@ def run(args: argparse.Namespace) -> int:
         else Path(tempfile.mkdtemp(prefix="l618-independent-"))
     )
     out_dir.mkdir(parents=True, exist_ok=True)
-    print(f"L618 independent harness; frozen={FROZEN_COMMIT}")
+    print(f"L618 independent harness; frozen={FROZEN_SUBJECT}")
     print(f"independent_output={out_dir}")
     audit = Audit()
 
@@ -849,7 +823,7 @@ def run(args: argparse.Namespace) -> int:
         run_controls(core, author)
 
     report = {
-        "frozen_commit": FROZEN_COMMIT,
+        "frozen_subject": FROZEN_SUBJECT,
         "cf_digits": list(CF),
         "p14": p[14],
         "q14": q[14],

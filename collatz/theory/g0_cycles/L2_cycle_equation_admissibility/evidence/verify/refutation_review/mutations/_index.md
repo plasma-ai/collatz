@@ -59,14 +59,14 @@ copy. Each `.out` is the transcript of the reconstructed control's rerun at
 this filing in full mode (the reviewer's transcripts were not supplied with
 the record; the report and the grade record the same exit codes and failing
 checks). The frozen `evidence/main.py` is unchanged at this filing
-(byte-identical to its text of 2026-09-18, and still so on 2026-10-02), so
-a patch applies to the current file as well. To reconstruct and run one
-control, from a scratch directory with the repository root as `$ROOT` (the
-harness imports the shared `tools` package, which the repository's
-environment supplies):
+(byte-identical to its text of 2026-09-18, and still so on 2026-10-03), so
+the recipe copies the tree's file and a patch applies to it. To reconstruct
+and run one control, from a scratch directory with the repository root as
+`$ROOT` (the harness imports the shared `tools` package, which the
+repository's environment supplies):
 
 ```sh
-git -C "$ROOT" show 01e88d5a0:collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py > main.py
+cp "$ROOT"/collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py main.py
 patch main.py < "$ROOT"/collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/mutations/m1_rho_one_indexed.patch
 uv run --no-sync --project "$ROOT" python main.py
 ```

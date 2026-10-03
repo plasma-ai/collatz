@@ -9,8 +9,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-BASE = "f5846e4a723a0204af3de740b1ea7deb75f726ec"
-PIN = "5204a79cc259b282121763f233f2bc7486dde708"
+# Not rerun; the text of that date is not retained.
+BASE = "2026-07-30T21:38:29Z"
+PIN = "2026-07-31T06:43:51Z"
 SUBJECT = "math/g0_cycles/L587_single_seam_shell_all_magnitudes"
 ALLOWED = {
     f"{SUBJECT}/_index.md",

@@ -17,7 +17,8 @@ import tarfile
 from pathlib import Path
 
 
-PIN = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-30T03:05:19Z"
 CLAIM_PATH = "math/g0_cycles/L575_corner_deviation_gap_fence"
 TARGET = f"{CLAIM_PATH}/evidence/util/gap_bound.py"
 FALSE_SENTENCE = (

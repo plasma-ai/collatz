@@ -1,4 +1,4 @@
-"""Grader spot-check for L2 at 01e88d5a0. Independent of both author and
+"""Grader spot-check for L2 as of 2026-09-18. Independent of both author and
 reviewer code: the affine composite is represented as an explicit 2x2
 integer matrix product (numerator/denominator pair), not iterated on a
 Fraction; (c) is checked by an adjacent-swap exchange argument rather than

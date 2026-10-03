@@ -26,7 +26,8 @@ from common import (
 )
 
 
-PARENT = "88a7966938475d1a5adb3c57bcbbafb88436a75a"
+# Not rerun; the text of that date is not retained.
+PARENT = "2026-07-30T13:44:31Z"
 LEDGER = "math/lemmas.md"
 L372_INDEX = "math/g0_cycles/L372_area1_shell/_index.md"
 L372_PROOF = "math/g0_cycles/L372_area1_shell/_proof.md"

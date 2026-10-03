@@ -26,7 +26,8 @@ from pathlib import Path, PurePosixPath
 from typing import Callable
 
 
-PIN = "42d65f4366d45736499f7c469a453643ab532b87"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-30T13:18:49Z"
 CLAIM_PATH = "math/g0_cycles/L575_corner_deviation_gap_fence"
 
 FLOOR_T = 11_235_001_691_093_021_257_301

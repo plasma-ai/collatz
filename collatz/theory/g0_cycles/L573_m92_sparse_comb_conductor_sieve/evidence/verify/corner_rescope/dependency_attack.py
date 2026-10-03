@@ -12,7 +12,8 @@ import subprocess
 
 EXTERNAL = ("L2", "L119", "L183", "L229", "L370")
 # Exact verdict-time parent ledger recorded in corner_rescope_report.md.
-PARENT_COMMIT = "88a7966938475d1a5adb3c57bcbbafb88436a75a"
+# Not rerun; the text of that date is not retained.
+PARENT_COMMIT = "2026-07-30T13:44:31Z"
 
 
 def ledger_rows(markdown: str) -> dict[str, tuple[str, int]]:

@@ -18,12 +18,14 @@ from decimal import Decimal, localcontext
 from fractions import Fraction
 from math import comb, factorial
 from pathlib import Path
-import subprocess
 
 
-FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
-CLAIM_PATH = "math/g0_cycles/L574_corner_unit_interval_certificate"
-AUTHOR_TABLE_PATH = f"{CLAIM_PATH}/evidence/output/depth2.tsv"
+# The author's depth-2 table as it stood on 2026-07-30: the retained copy is
+# byte-identical to the evidence/output/depth2.tsv of that day.
+AUTHOR_TABLE_PATH = (
+    "collatz/theory/g0_cycles/L574_corner_unit_interval_certificate"
+    "/evidence/assets/depth2.tsv"
+)
 
 K = 205_632_218_873_398_596_256
 A = 325_919_355_854_421_968_365
@@ -166,18 +168,6 @@ def t_bracket(
     )
 
 
-def git_show(repo_root: Path, path: str) -> bytes:
-    result = subprocess.run(
-        ["git", "-C", str(repo_root), "show", f"{FROZEN_COMMIT}:{path}"],
-        check=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        # Hang guard on the git helper, not on the mathematics.
-        timeout=60,
-    )
-    return result.stdout
-
-
 def leg_a_decimal_bracket(audit: Audit) -> dict[str, object]:
     lower170, upper170, _, _ = t_bracket(170)
     lower220, upper220, lambda_lower, lambda_upper = t_bracket(220)
@@ -270,7 +260,7 @@ def leg_c_depth_two(
     if not isinstance(t_lower, Fraction) or not isinstance(t_upper, Fraction):
         raise TypeError("T endpoints must be fractions")
 
-    author_bytes = git_show(repo_root, AUTHOR_TABLE_PATH)
+    author_bytes = (repo_root / AUTHOR_TABLE_PATH).read_bytes()
     author_rows = parse_author_table(author_bytes)
     q_powers = {exponent: Q**exponent for exponent in range(2, 401)}
 

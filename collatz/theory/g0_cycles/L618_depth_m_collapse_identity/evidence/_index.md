@@ -39,3 +39,11 @@ audit harness of the size-law addendum.
 Run: `python3 main.py` (from this directory; ~10 s; writes
 `output/report.json` and `output/python_version.txt`). Exit 0 and the
 printed `ALL 16 CHECKS PASSED` line are the pass condition.
+
+`assets/frozen_subject_2026-07-30/` retains the claim folder as it stood on
+2026-07-30T03:05:19Z, at its paths of that day under `math/`, and
+`assets/parent_ledger_2026-07-30/math/lemmas.md.txt` the ledger as it stood
+on 2026-07-30T06:42:13Z, both taken from the history on 2026-10-03 while it
+held those bytes (the pages with a `.txt` suffix, so that they are not read
+as live wiki pages); `verify/main.py`'s surface attack and author-rerun leg
+read them from these copies.

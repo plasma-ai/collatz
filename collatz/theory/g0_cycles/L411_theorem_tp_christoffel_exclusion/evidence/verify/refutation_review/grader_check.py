@@ -1,4 +1,4 @@
-"""Grader spot-checks for the L411 review (subject frozen at 4b32b39b7).
+"""Grader spot-checks for the L411 review (subject frozen on 2026-09-18T14:25:53Z).
 
 Independent of the reviewer's code.  Primitives used here:
   * periodic points come from composing the affine branch maps with exact

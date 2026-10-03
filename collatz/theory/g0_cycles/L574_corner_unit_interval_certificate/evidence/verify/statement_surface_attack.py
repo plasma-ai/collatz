@@ -19,7 +19,8 @@ from pathlib import Path
 import subprocess
 
 
-COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
+# Not rerun; the text of that date is not retained.
+COMMIT = "2026-07-30T03:05:19Z"
 PATH = (
     "math/g0_cycles/L574_corner_unit_interval_certificate/_refutation.md"
 )

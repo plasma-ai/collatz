@@ -36,3 +36,7 @@ census mismatch; its output table records the exact tested predicate
 for every outer-box pair. `assets/depth2_bounds.json` retains the finite
 bounds; the 10396-line `depth2.tsv` is
 regenerate-on-demand and need not be committed.
+
+`verify/main.py`'s depth-two leg reads the author table from
+`assets/depth2.tsv`, which is byte-identical to `evidence/output/depth2.tsv`
+as it stood on 2026-07-30 (checked on 2026-10-03), not from the history.

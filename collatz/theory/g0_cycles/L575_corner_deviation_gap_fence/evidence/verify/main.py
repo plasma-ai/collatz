@@ -3,8 +3,8 @@
 
 The four mathematical legs below use only Python integers and independently
 implemented odd-Syracuse simulation.  They do not import or call either author
-utility.  The fifth, explicitly separate leg extracts and reruns the author's
-evidence from the pinned Git commit as a reproducibility check.
+utility.  The fifth, explicitly separate leg reruns the author's evidence from
+the retained frozen copy as a reproducibility check.
 
 Run from the repository root:
 
@@ -19,18 +19,22 @@ printed as ``CONTROL FLIPPED`` and is success for control mode.
 from __future__ import annotations
 
 import argparse
-import io
 import random
+import shutil
 import subprocess
 import sys
-import tarfile
 import tempfile
 from dataclasses import dataclass
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 from typing import Callable
 
 
-PIN = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
+# The claim folder as it stood on 2026-07-30, retained at its paths of that
+# day.
+FROZEN_SUBJECT = (
+    "collatz/theory/g0_cycles/L575_corner_deviation_gap_fence"
+    "/evidence/assets/frozen_subject_2026-07-30"
+)
 CLAIM_PATH = "math/g0_cycles/L575_corner_deviation_gap_fence"
 
 CORNER_K = 205_632_218_873_398_596_256
@@ -381,38 +385,14 @@ def leg_tail_threshold(with_control: bool) -> str:
     return "exact integers: r=144 false, r=145 true; monotone through r=512"
 
 
-def safe_archive_members(archive: tarfile.TarFile) -> list[tarfile.TarInfo]:
-    members = archive.getmembers()
-    root = PurePosixPath(CLAIM_PATH)
-    for member in members:
-        path = PurePosixPath(member.name)
-        require(
-            not path.is_absolute() and ".." not in path.parts,
-            f"unsafe archive member: {member.name}",
-        )
-        require(
-            path == root or root in path.parents or path in root.parents,
-            f"archive member outside claim tree: {member.name}",
-        )
-    return members
-
-
-def author_rerun(repo_root: Path, pin: str) -> tuple[bool, str]:
-    archived = subprocess.run(
-        ["git", "archive", "--format=tar", pin, CLAIM_PATH],
-        cwd=repo_root,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        check=False,
-    )
-    if archived.returncode != 0:
-        return False, archived.stderr.decode("utf-8", errors="replace").strip()
+def author_rerun(repo_root: Path, subject: str) -> tuple[bool, str]:
+    claim = repo_root / subject / CLAIM_PATH
+    if not (claim / "evidence" / "main.py").is_file():
+        return False, f"no frozen claim folder at {claim}"
 
     with tempfile.TemporaryDirectory(prefix="l575_author_") as temporary:
         extraction = Path(temporary)
-        with tarfile.open(fileobj=io.BytesIO(archived.stdout), mode="r:") as archive:
-            members = safe_archive_members(archive)
-            archive.extractall(extraction, members=members, filter="data")
+        shutil.copytree(claim, extraction / CLAIM_PATH)
         evidence = extraction / CLAIM_PATH / "evidence"
         completed = subprocess.run(
             [sys.executable, "main.py"],
@@ -426,7 +406,7 @@ def author_rerun(repo_root: Path, pin: str) -> tuple[bool, str]:
 
 
 def leg_author_rerun(repo_root: Path, with_control: bool) -> str:
-    passed, output = author_rerun(repo_root, PIN)
+    passed, output = author_rerun(repo_root, FROZEN_SUBJECT)
     require(passed, f"frozen author evidence failed:\n{output}")
     require(
         "L575 EVIDENCE: ALL LEGS PASS" in output,
@@ -440,14 +420,14 @@ def leg_author_rerun(repo_root: Path, with_control: bool) -> str:
     print("AUTHOR EVIDENCE OUTPUT END")
 
     if with_control:
-        invalid_pin = "0" * 40
-        bad_passed, bad_output = author_rerun(repo_root, invalid_pin)
-        require(not bad_passed, "author-rerun negative control accepted invalid pin")
+        missing_subject = FROZEN_SUBJECT + "_missing"
+        bad_passed, bad_output = author_rerun(repo_root, missing_subject)
+        require(not bad_passed, "author-rerun negative control accepted a missing copy")
         print(
-            "CONTROL FLIPPED leg_author_rerun: an all-zero frozen pin is "
-            f"rejected by git archive ({bad_output.splitlines()[0]})"
+            "CONTROL FLIPPED leg_author_rerun: a missing frozen copy is "
+            f"rejected ({bad_output.splitlines()[0]})"
         )
-    return f"pinned author evidence reran with exactly {pass_rows} PASS rows"
+    return f"frozen author evidence reran with exactly {pass_rows} PASS rows"
 
 
 def run_leg(name: str, action: Callable[[], str]) -> bool:
@@ -471,7 +451,7 @@ def parse_args() -> argparse.Namespace:
         "--repo-root",
         type=Path,
         default=Path("."),
-        help="repository containing the pinned commit (default: current directory)",
+        help="repository holding the retained frozen copy (default: current directory)",
     )
     return parser.parse_args()
 
@@ -479,7 +459,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     repo_root = args.repo_root.resolve()
-    print(f"L575 HARNESS: pin={PIN}")
+    print(f"L575 HARNESS: frozen={FROZEN_SUBJECT}")
     print("ARITHMETIC: Python exact integers only; no floating-point comparisons")
     print(f"REPOSITORY: {repo_root}")
 

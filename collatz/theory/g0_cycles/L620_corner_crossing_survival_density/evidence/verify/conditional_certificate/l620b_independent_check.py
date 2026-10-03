@@ -3,8 +3,8 @@
 conditional crossing certificate, as applied to actual first-order
 candidates read from their own odd orbits.
 
-Reviewer keeper leg for the focused review of L620 part (B) at frozen
-revision ff6c9f2dc4fef9b086b544c458139bb2a8865095. Standard library only;
+Reviewer keeper leg for the focused review of L620 part (B) at the frozen
+revision of 2026-09-12T01:20:11Z. Standard library only;
 every decision is exact integer or Fraction arithmetic.
 
 Conventions (L2, L369, L620 at the pin). Shortcut map T; on odd x the odd

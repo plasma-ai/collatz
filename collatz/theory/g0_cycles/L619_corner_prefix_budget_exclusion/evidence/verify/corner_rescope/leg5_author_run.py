@@ -14,7 +14,8 @@ import subprocess
 import sys
 import tarfile
 
-PIN = "42d65f4366d45736499f7c469a453643ab532b87"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-30T13:18:49Z"
 CLAIM = "math/g0_cycles/L619_corner_prefix_budget_exclusion"
 
 

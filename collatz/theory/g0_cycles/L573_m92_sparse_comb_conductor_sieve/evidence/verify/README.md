@@ -35,8 +35,8 @@ python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/v
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py --repo-root . --controls
 ```
 
-Run the independent legs, then extract and rerun the frozen author's evidence
-from committed bytes into a separate directory:
+Run the independent legs, then rerun the frozen author's evidence from the
+retained copy `../assets/frozen_subject_2026-07-30/` into a separate directory:
 
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py --repo-root . \

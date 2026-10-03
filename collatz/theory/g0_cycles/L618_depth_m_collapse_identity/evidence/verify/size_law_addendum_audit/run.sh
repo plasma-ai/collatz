@@ -2,8 +2,9 @@
 # evidence: entry historical 2026-07-31
 set -euo pipefail
 
-PIN=5204a79cc259b282121763f233f2bc7486dde708
-VERDICT_LEDGER_REV=39937d817239b675d1ca8ba9167f4c4d9bf1d80b
+# Not rerun; the text of that date is not retained.
+PIN=2026-07-31T06:43:51Z
+VERDICT_LEDGER_REV=2026-07-31T10:19:04Z
 REL=math/g0_cycles/L618_depth_m_collapse_identity
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 WORKTREE="$(git -C "$HERE" rev-parse --show-toplevel)"

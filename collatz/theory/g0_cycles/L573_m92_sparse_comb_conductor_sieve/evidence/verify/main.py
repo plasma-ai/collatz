@@ -5,8 +5,8 @@ The independent route does not import the frozen author's program.  Its main
 exception-class engine is one exhaustive forward orbit of z (a discrete-log
 table for every nonzero residue), followed by table lookup; D_h is evaluated
 from a closed geometric formula.  The optional ``--author-evidence`` leg
-separately extracts and runs the author's committed program for reproduction
-only.
+separately runs the author's program from the retained frozen copy for
+reproduction only.
 
 All arithmetic used for claim decisions is integer, Fraction, or a rigorously
 widened Decimal correctly-rounded enclosure.  Typical runtime is under a
@@ -21,16 +21,20 @@ from decimal import Decimal, localcontext
 from fractions import Fraction
 from hashlib import sha256
 import heapq
-import io
 from itertools import combinations
-from pathlib import Path, PurePosixPath
+from pathlib import Path
+import shutil
 import subprocess
 import sys
-import tarfile
 import tempfile
 
 
-FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
+# The claim folder as it stood on 2026-07-30, retained at its paths of that
+# day without the regenerated 33.8 MB classes.tsv, which Leg F regenerates.
+FROZEN_SUBJECT = (
+    "collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve"
+    "/evidence/assets/frozen_subject_2026-07-30"
+)
 CLAIM_PATH = "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve"
 # Digest of the regenerated 337,650-row class table: the expected value
 # of a deterministic computation shared with the author evidence, not a
@@ -805,26 +809,12 @@ def run_controls(
     print("ALL PLANTED CONTROLS FLIPPED")
 
 
-def safe_extract_archive(data: bytes, destination: Path) -> None:
-    with tarfile.open(fileobj=io.BytesIO(data), mode="r:") as archive:
-        for member in archive.getmembers():
-            path = PurePosixPath(member.name)
-            if path.is_absolute() or ".." in path.parts:
-                raise RuntimeError(f"unsafe archive member: {member.name}")
-        archive.extractall(destination, filter="data")
-
-
 def run_author_evidence(repo_root: Path, out_dir: Path, audit: Audit) -> None:
-    archive = subprocess.run(
-        ["git", "-C", str(repo_root), "archive", FROZEN_COMMIT, CLAIM_PATH],
-        check=True,
-        stdout=subprocess.PIPE,
-        # Hang guard on the git helper, not on the mathematics.
-        timeout=60,
-    ).stdout
     with tempfile.TemporaryDirectory(prefix="l573-frozen-") as temporary:
         extract_root = Path(temporary)
-        safe_extract_archive(archive, extract_root)
+        shutil.copytree(
+            repo_root / FROZEN_SUBJECT / CLAIM_PATH, extract_root / CLAIM_PATH
+        )
         script = extract_root / CLAIM_PATH / "evidence" / "main.py"
         result = subprocess.run(
             [sys.executable, str(script), "--out-dir", str(out_dir)],
@@ -874,7 +864,7 @@ def run(args: argparse.Namespace) -> int:
     else:
         out_dir = args.out_dir.resolve()
         out_dir.mkdir(parents=True, exist_ok=True)
-    print(f"L573 independent harness; frozen={FROZEN_COMMIT}")
+    print(f"L573 independent harness; frozen={FROZEN_SUBJECT}")
     print(f"independent_output={out_dir}")
     audit = Audit()
     logs = build_forward_logs(audit)

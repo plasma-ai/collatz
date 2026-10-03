@@ -25,8 +25,9 @@ Both commands use only the Python standard library. The mathematical legs use
 exact integer arithmetic, never floating point. They independently simulate the
 odd Syracuse map, enumerate cell translations, and recompute the corner floors;
 they do not import or invoke either author utility. The author-evidence leg is
-deliberately separate: it extracts the claim tree from the pinned Git object and
-runs its entry point solely to check reproducibility.
+deliberately separate: it runs the entry point of the retained claim tree
+(`../assets/frozen_subject_2026-07-30/`, the text of 2026-07-30) solely to
+check reproducibility.
 
 Control mode runs the real checks and then supplies a distinct corrupt input to
 every leg. Each expected rejection prints `CONTROL FLIPPED`; the command exits

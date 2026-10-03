@@ -49,8 +49,9 @@ context named in the report's independence section, not part of the
 mathematical subject, and the filing keeps no separate copies of them.
 
 The [keeper](keepers/v3_keeper.py) is the examiner's program, unchanged. The
-[filing replay](main.py) extracts the nine mathematical inputs from the
-pinned revision with `git archive`, then actually executes the frozen
+[filing replay](main.py) reads the nine mathematical inputs from
+`../../assets/frozen_subject_2026-09-12/`, the copy of the text of 2026-09-12
+retained on 2026-10-03, then actually executes the frozen
 programs. It runs the full keeper and its seven mutations, then all three
 author programs and their three declared controls. Expected control failures
 are checked by their nonzero exits and diagnostic markers. No captured
@@ -73,7 +74,7 @@ The report is filed as the examiner delivered it, with these editorial
 changes: its subject block cites the reviewed revision and repository paths
 in place of a per-file byte list; references to the examiner's delivery
 package, its inventory and its captured outputs are dropped, since the filing
-retains the subject by revision and re-executes every program; and the
+retains the subject as a dated copy and re-executes every program; and the
 runtime branch and context names are replaced by the revision they resolved
 to. The examiner's delivery note recorded that the keeper reached its
 delivered form after two reviewer-side corrections that never concerned the

@@ -35,3 +35,9 @@ Both engines run standalone from the repo root on a stock Python 3
 lines. The two engines share no code; their printed `shat_1 = p/q` and
 `shat_2 = p/q` rationals must agree exactly — that agreement is the
 in-tree cross-implementation check.
+
+`assets/frozen_subject_2026-09-12/` retains the nine files of the
+repaired-statement examination's subject as they stood on 2026-09-12, at
+their repository paths (the pages with a `.txt` suffix, so that they are not
+read as live wiki pages), taken from the history on 2026-10-03 while it held
+those bytes; `verify/repaired_statement/main.py` reads them from this copy.

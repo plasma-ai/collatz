@@ -2,8 +2,9 @@
 # evidence: entry historical 2026-07-31
 set -euo pipefail
 
-PIN=5204a79cc259b282121763f233f2bc7486dde708
-BASE=f5846e4a723a0204af3de740b1ea7deb75f726ec
+# Not rerun; the text of that date is not retained.
+PIN=2026-07-31T06:43:51Z
+BASE=2026-07-30T21:38:29Z
 SUBJECT_REL=math/g0_cycles/L588_corner_window_word_faithfulness
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 WORKTREE="$(git -C "$HERE" rev-parse --show-toplevel)"

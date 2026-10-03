@@ -21,7 +21,8 @@ import tarfile
 import tempfile
 
 
-COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
+# Not rerun; the text of that date is not retained.
+COMMIT = "2026-07-30T03:05:19Z"
 ROOT = "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve"
 FALSE_PHRASE = (
     "the evidence certifies primitivity by the exhaustive log\n"
