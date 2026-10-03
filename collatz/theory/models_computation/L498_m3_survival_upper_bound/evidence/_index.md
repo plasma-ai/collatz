@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:31:07Z
-updated: 2026-09-18T07:48:21Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound/evidence
@@ -21,9 +21,10 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/_index|verify/]]: Independent verification records for L498: refutation_review/
 holds the fresh-context refutation-charge review of the whole statement,
-proof and evidence at c031baa02 (verdict refutation-failed; grade PASS with
-tier 1 asserted once L47 stands at tier at least 1, met at this landing in
-the order L47, L48, L498, L497), the record the card's tier 1 cites.
+proof and evidence as of 2026-09-18 (verdict refutation-failed; grade PASS
+with tier 1 asserted once L47 stands at tier at least 1, met at this
+landing in the order L47, L48, L498, L497), the record the card's tier 1
+cites.
 
 ***
 

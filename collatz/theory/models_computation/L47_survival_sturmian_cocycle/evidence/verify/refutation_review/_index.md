@@ -1,17 +1,17 @@
 ---
 name: theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L47 at subject
-  revision c031baa02: the reviewer's report (verdict refutation-failed on
-  the whole statement) and the separate grader's grade (PASS; the tier-1
-  acceptance, first in the order L47, L48, L498, L497, L115), both by
-  fresh-context sessions identified by role and model, with the reviewer's
-  three legs and planted-control harness, the grader's check and the
-  recorded outputs; the record L47's tier 1 cites.
+  Independent refutation-charge whole-claim review of L47 as of
+  2026-09-18T04:19:12Z: the reviewer's report (verdict refutation-failed
+  on the whole statement) and the separate grader's grade (PASS; the
+  tier-1 acceptance, first in the order L47, L48, L498, L497, L115), both
+  by fresh-context sessions identified by role and model, with the
+  reviewer's three legs and planted-control harness, the grader's check
+  and the recorded outputs; the record L47's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review
@@ -42,8 +42,8 @@ updated: 2026-09-18T07:10:00Z
 
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/g_7.txt|g_7.txt]]: ...
 
-[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/grade|grade]]: Grade of the L47 refutation-charge whole-claim review at subject revision
-c031baa02 by a separately spawned fresh-context session (Claude Fable 5.1):
+[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/grade|grade]]: Grade of the L47 refutation-charge whole-claim review as of 2026-09-18 by a
+separately spawned fresh-context session (Claude Fable 5.1):
 contract and independence checks, hand re-derivations of the encoding
 bridge and of the M_0/M_1 case analysis, reruns of the author evidence and
 of the reviewer's four legs, and the grader's own from-definitions checks
@@ -58,7 +58,7 @@ filing conditions.
 
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/mutants.log|mutants.log]]: ...
 
-[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L47 at revision c031baa02 by a
+[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L47 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the encoding bridge and the jump
 characterization re-derived by hand, nu_m and the Sturmian word recomputed
 for every odd m <= 101, the cocycle recomputed by three routes, a
@@ -68,9 +68,8 @@ findings, none a counterexample or an unproved step.
 
 ***
 
-**Subject.** L47 at revision `c031baa02`
-(`c031baa02d081bfea059f8ada763a69f98a3db02`), read from a read-only worktree
-of that revision. Paths read:
+**Subject.** L47 as of 2026-09-18T04:19:12Z, read from a read-only worktree
+of the repository as it stood on that date. Paths read:
 `collatz/theory/models_computation/L47_survival_sturmian_cocycle/_index.md`
 (the `statement:` field, lines 15-46, is the subject; the card has no
 Conventions paragraph, the statement carrying its own conventions; the
@@ -82,15 +81,16 @@ grep over the header lines for `status`, `tier`, `depends_on`, `lean` and
 both modes); the `statement:` field of
 `collatz/theory/models_computation/L21_fixed_level_obstruction/_index.md`;
 the header and the L47 and L21 rows of `collatz/lemmas.md` and
-`collatz/standing.md` at `c031baa02`; `wiki/verification.md`, the Tiers
-section of `wiki/anatomy.md`, and the `tools` modules `main.py` imports
-(`tools/__init__.py`, `tools/core/__init__.py`, `tools/core/harness.py`,
-`tools/core/maps.py`). The reviewer read the subject through a frozen
-extraction of those files, checked byte-identical (`_proof.md`,
-`evidence/_index.md`, `evidence/main.py`) or whitespace-identical (the
-statement field) to `git show c031baa02:<path>` by the reviewer and again by
-the grader; the extraction is not retained, the subject being
-`git show c031baa02:<path>`.
+`collatz/standing.md` as of 2026-09-18T04:19:12Z; `wiki/verification.md`,
+the Tiers section of `wiki/anatomy.md`, and the `tools` modules `main.py`
+imports (`tools/__init__.py`, `tools/core/__init__.py`,
+`tools/core/harness.py`, `tools/core/maps.py`). The reviewer read the
+subject through a frozen extraction of those files, checked byte-identical
+(`_proof.md`, `evidence/_index.md`, `evidence/main.py`) or
+whitespace-identical (the statement field) to those paths as they stood on
+2026-09-18T04:19:12Z by the reviewer and again by the grader; the extraction
+is not retained, the subject being the named paths as they stood on
+2026-09-18T04:19:12Z (no copy of that date is retained).
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran thirteen attacks (attack 12 being twelve planted controls)
@@ -145,28 +145,28 @@ j <= 13; clause (iii) on Z in four rigs the reviewer did not run, (7, -5),
 (13, +1), (3, +5), (15, -7), at k = 12; clause (i) at m = 3 and m = 1001 to
 j <= 400), ruled L21 terminology (section 4), and graded the report
 **PASS**, verdict **refutation-failed** confirmed: the tier-1 acceptance of
-L47, applying to the statement field, `_proof.md` and `evidence/main.py` as
-they stand at `c031baa02`. The grade discloses a false alarm in the grader's
+L47, applying to the statement field, `_proof.md` and `evidence/main.py` as they
+stood on 2026-09-18T04:19:12Z. The grade discloses a false alarm in the grader's
 first run of its check 3, a grader-side comparison error corrected before
 the recorded run.
 
 **Dependency rows.** The report read `collatz/lemmas.md` and
-`collatz/standing.md` at `c031baa02`, the commissioning revision and the
-review worktree's HEAD: L47 proved, tier 0; L21 proved, tier 0; no stale
-mark on either. L21 is the sole `depends_on` entry and the sole claim the
-proof cites as a source (L48 is named in Step 4 as the theorem that sharpens
-the b-independence observation, a consumer, not a premise); the proof uses
-L21 once, in Step 4, as the source of the term never-dipped, which the
-statement defines inline and which the reviewer confirmed is L21's own
+`collatz/standing.md` as of 2026-09-18T04:19:12Z, the commissioning state,
+which the review worktree held: L47 proved, tier 0; L21 proved, tier 0; no
+stale mark on either. L21 is the sole `depends_on` entry and the sole claim
+the proof cites as a source (L48 is named in Step 4 as the theorem that
+sharpens the b-independence observation, a consumer, not a premise); the
+proof uses L21 once, in Step 4, as the source of the term never-dipped, which
+the statement defines inline and which the reviewer confirmed is L21's own
 definition specialized to (3, +1); no theorem clause of L21 is consumed, the
 nonemptiness, all-ones and first-dip facts being re-proved inside L47 for
 general m. The grader ruled L21 terminology and definitional material, not a
 part (e) citation, so part (e) passes whatever L21's tier. At this filing
-(`ed04172cd`) the live ledger read L21 proved, tier 0, no stale mark, its
-card unchanged since `c031baa02`; the `depends_on: [L21]` declaration is kept
-as a lineage declaration, and the card's Standing says L21 is cited as
-terminology only.
-This filing sets L47's row to tier 1 on this record.
+(2026-09-18T08:06:37Z) the live ledger read L21 proved, tier 0, no stale
+mark, its card unchanged since 2026-09-18T04:19:12Z; the `depends_on: [L21]`
+declaration is kept as a lineage declaration, and the card's Standing says
+L21 is cited as terminology only. This filing sets L47's row to tier 1 on
+this record.
 
 **Standing.** The grade's acceptance is in force from this landing: L47
 stands at tier 1 citing `grade.md` and `report.md`, first in the order L47,
@@ -177,14 +177,14 @@ consumes no claim as a premise, so no premise's later standing can make
 this acceptance stale under the standing rules.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes:
-`git diff c031baa02 HEAD -- collatz/theory/models_computation/L47_survival_sturmian_cocycle`
-was empty before this filing. This filing changes the card's `tier:` line,
-`updated:` stamp and body, adds the `evidence/verify/` pages and this
-folder, and adds the `verify/` index row and a new `updated:` stamp to
-`evidence/_index.md`; no mathematical text changed, and the statement
-field, `_proof.md` and `evidence/main.py` are byte-identical to
-`c031baa02`. The wording repairs the review recommends (Findings 1, 2, 3, 5
+and `evidence/main.py` are the reviewed bytes: the L47 folder was
+byte-identical to its text of 2026-09-18T04:19:12Z before this filing. This
+filing changes the card's `tier:` line, `updated:` stamp and body, adds the
+`evidence/verify/` pages and this folder, and adds the `verify/` index row
+and a new `updated:` stamp to `evidence/_index.md`; no mathematical text
+changed, and the statement field, `_proof.md` and `evidence/main.py` are
+byte-identical to their text of 2026-09-18T04:19:12Z (still so on
+2026-10-03). The wording repairs the review recommends (Findings 1, 2, 3, 5
 and 6) and the `per L21` wording of Step 4 (Finding 4) are not made here;
 each is an edit to a reviewed byte and, when made, is disclosed on the
 card's standing line.
@@ -241,18 +241,18 @@ ran from the repository root in both modes and ended
 `ALL CHECKS PASS (20 checks)`, exit 0.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`c031baa02`, under the full report contract: restatement, a checklist with
-every mode and pattern given a verdict, three re-derived weakest steps, the
-strongest attack (the Z-scope of clause (iii), where the author evidence
-has no coverage, attacked by hand and by the from-definitions sweep with
-negative and random lifts), the dependency reading, and thirteen attacks
-with runnable legs. The grade's PASS is the tier-1 acceptance of the whole
-statement. It does not review L21, of which it consumes nothing; it reads
-no research or door page. All machine legs are finite (the ranges above);
-the all-m, all-b, all-k content rests on the proof, re-derived by hand in
-the report's part (c) and the grade's section 3.2. Tier 2 is not in reach:
-no Lean declaration exists for L47.
+review of the statement, proof and author evidence as written on
+2026-09-18T04:19:12Z, under the full report contract: restatement, a
+checklist with every mode and pattern given a verdict, three re-derived
+weakest steps, the strongest attack (the Z-scope of clause (iii), where the
+author evidence has no coverage, attacked by hand and by the
+from-definitions sweep with negative and random lifts), the dependency
+reading, and thirteen attacks with runnable legs. The grade's PASS is the
+tier-1 acceptance of the whole statement. It does not review L21, of which
+it consumes nothing; it reads no research or door page. All machine legs
+are finite (the ranges above); the all-m, all-b, all-k content rests on the
+proof, re-derived by hand in the report's part (c) and the grade's section
+3.2. Tier 2 is not in reach: no Lean declaration exists for L47.
 
 **Filing edits.** `report.md` is the reviewer's text with wiki front matter
 prepended; `grade.md` carries the front matter the grader wrote, whose

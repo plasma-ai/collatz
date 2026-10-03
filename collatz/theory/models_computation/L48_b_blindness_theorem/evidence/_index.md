@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:43:53Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L48_b_blindness_theorem/evidence
@@ -20,8 +20,8 @@ updated: 2026-09-18T07:10:00Z
 [[theory/models_computation/L48_b_blindness_theorem/evidence/main.py|main.py]]: ...
 
 [[theory/models_computation/L48_b_blindness_theorem/evidence/verify/_index|verify/]]: Independent verification records for L48: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at
-c031baa02 (verdict refutation-failed; grade PASS, tier 1 under the
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 (verdict refutation-failed; grade PASS, tier 1 under the
 accepted-together ordering rule, effective once L47 stood at tier 1,
 which this landing met in the order L47, L48); the record L48's tier 1
 cites.

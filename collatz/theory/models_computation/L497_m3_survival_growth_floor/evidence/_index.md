@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:47:33Z
-updated: 2026-09-18T07:48:21Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L497_m3_survival_growth_floor/evidence
@@ -23,11 +23,11 @@ updated: 2026-09-18T07:48:21Z
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|verify/]]: Independent verification records for L497: refutation_review/
 holds the graded fresh-context refutation-charge review of the whole
-claim at c031baa02 (verdict refutation-failed; grade PASS, tier 1 in
-force in the order L47, L48, L498, L497), the record L497's tier 1
-cites; beside it, the earlier second-route checker iv_l437.py with
-iv_survival.py and N_counts.json, a leg without a report or grade
-(run.py; exit 0 = all legs pass, ~5 s).
+claim as of 2026-09-18 (verdict refutation-failed; grade PASS, tier
+1 in force in the order L47, L48, L498, L497), the record L497's
+tier 1 cites; beside it, the earlier second-route checker iv_l437.py
+with iv_survival.py and N_counts.json, a leg without a report or
+grade (run.py; exit 0 = all legs pass, ~5 s).
 
 ***
 

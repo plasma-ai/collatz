@@ -1,8 +1,8 @@
 ---
 name: theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L497 at c031baa02
-  from a frozen extraction: the reviewer's report (verdict
+  Independent refutation-charge whole-claim review of L497 as of
+  2026-09-18 from a frozen extraction: the reviewer's report (verdict
   refutation-failed; five findings, none a counterexample or an unproved
   load-bearing step) with eight scripts, a planted-controls runner and
   eighteen mutants (fifteen trip the author evidence, three equivalent
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review
@@ -31,7 +31,7 @@ checks (the disclosed exposure to card-body prose ruled no breach),
 the grader's own re-derivation of the partition coverage and the
 chaining step with a third-route check, reruns of the author evidence,
 the reviewer's legs and the planted controls; grade PASS, tier 1
-asserted for L497 at c031baa02 once L47 and L498 stand at tier 1.
+asserted for L497 as of 2026-09-18 once L47 and L498 stand at tier 1.
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/grader_check.py|grader_check.py]]: ...
 
@@ -45,8 +45,8 @@ asserted for L497 at c031baa02 once L47 and L498 stand at tier 1.
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/mutant_probe.py|mutant_probe.py]]: ...
 
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/mutants/_index|mutants/]]: The eighteen planted controls of the L497 refutation-charge review at
-c031baa02, filed as unified diffs against the frozen evidence/main.py:
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/mutants/_index|mutants/]]: The eighteen planted controls of the L497 refutation-charge review as of
+2026-09-18, filed as unified diffs against the frozen evidence/main.py:
 fifteen one-edit mutants that each trip at least one leg of the author
 evidence in quick mode, and three equivalent edits (right_endpoint_rule,
 ge_rule, probe_ge) that stay green by design; each is reconstructed with
@@ -54,7 +54,7 @@ patch and run with --quick.
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/planted_controls.sh|planted_controls.sh]]: ...
 
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L497 at revision c031baa02 by a
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L497 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the breakpoint partition, the
 block rule, shift monotonicity, the chaining step and the exponent
 algebra re-derived; blocks, certificate constants and floors to k = 720
@@ -66,9 +66,8 @@ unproved load-bearing step.
 
 ***
 
-**Subject.** L497 at revision `c031baa02`
-(`c031baa02d081bfea059f8ada763a69f98a3db02`), read from a frozen
-extraction of these paths, so that the card file was not opened: the
+**Subject.** L497 as of 2026-09-18, read from a frozen extraction of these
+paths, so that the card file was not opened: the
 `statement:` field of
 `collatz/theory/models_computation/L497_m3_survival_growth_floor/_index.md`
 (card lines 14 to 44; status proved, tier 0,
@@ -85,11 +84,11 @@ and the word and map helpers (`class_word`, `t_step`) used in one probe
 of the class reading. Excluded from the read set and not opened:
 `evidence/verify/` (the earlier second-route checker filed beside this
 record), every other card, research pages, reviews and grades, and the
-live ledger. The grader read the same subject from a read-only worktree
-at `c031baa02`, the reviewer's scripts, the frozen extraction, the grade
-and tier lines and the dependency-reading and conditions sections of the
-sibling grades for L47, L48 and L498, and the live ledger rows at the
-main checkout.
+live ledger. The grader read the same subject from a read-only worktree of
+the repository as it stood on 2026-09-18, the reviewer's scripts, the frozen
+extraction, the grade and tier lines and the dependency-reading and
+conditions sections of the sibling grades for L47, L48 and L498, and the
+live ledger rows at the main checkout.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) returned **refutation-failed** on the whole statement:
@@ -128,7 +127,7 @@ the same right-continuity (Finding 2); `word_prefix` in
 an index no check consumes (Finding 3); the Scope paragraph's display
 "~1.907" for B(3,512)^(1/512) should read ~1.905, the root lying in
 [2^(476/512), 2^(477/512)) (Finding 4); and L47 (ii),(iii) and L498
-(b),(c) are consumed outright while reading tier 0 at `c031baa02`, L48
+(b),(c) are consumed outright while reading tier 0 as of 2026-09-18, L48
 being a scope remark covered by L47 (iii) (Finding 5), so part (e) failed
 under the frozen ledger and passes under the prospective one. The grader
 (separately spawned fresh-context session, Claude Fable 5.1; `grade.md`)
@@ -139,7 +138,7 @@ chaining step, recomputed the blocks, column sums, certificate constants,
 thresholds and floors by a third route (`grader_check.py`), reran every
 reviewer leg and all eighteen mutants with exactly the counts the report
 lists, confirmed all five findings, and graded the report **PASS**, with
-**tier 1 asserted for L497 at `c031baa02`, effective if and only if L47
+**tier 1 asserted for L497 as of 2026-09-18, effective if and only if L47
 and L498 stand at tier at least 1 with no stale mark in the live ledger
 at filing, promoted first**; under the live ledger at grading (all three
 consumed rows at tier 0) no tier was conferred.
@@ -165,24 +164,25 @@ commissioning extraction, which carried more of the card body than the
 statement field and the Conventions paragraph; the extraction has since
 been repaired and now ends at the Conventions paragraph. Nothing was
 delegated, sent or received; the frozen subject stayed unchanged (the
-commit resolves; the extraction's `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` are byte-identical to `git show c031baa02:<path>`, and
+extraction's `_proof.md`, `evidence/_index.md` and `evidence/main.py` are
+byte-identical to the files as they stood on 2026-09-18, and
 its statement body equals card lines 14 to 44 after whitespace
 normalization), as both the report and the grade recomputed.
 
-**Dependency rows.** The report read `collatz/standing.md` at
-`c031baa02`: L47 proved, tier 0; L48 proved, tier 0; L498 proved, tier 0;
+**Dependency rows.** The report read `collatz/standing.md` as of
+2026-09-18: L47 proved, tier 0; L48 proved, tier 0; L498 proved, tier 0;
 L497 proved, tier 0; no stale mark on any row. The grader read the live
-ledger at grading, the main checkout then at `c031baa02`, and found the
-same rows. Consumption, from the frozen bytes: L47 (ii), the transfer
-matrices and the base vector, and L47 (iii), the class reading in the
-statement field, are load-bearing; L498 (b),(c) is load-bearing for
-clause (iv) alone; L48 is the cited home of b-blindness, classified by
-the reviewer and the grader as a scope remark whose content L47 (iii)
-already carries (every object in the statement is defined without b), so
-its tier does not gate L497. At this filing the three rows move on filed
-graded refutation-charge records at the same subject revision, promoted
-in the order L47, L48, L498, then L497: L47 on
+ledger at grading, the main checkout then holding the repository as it
+stood on 2026-09-18, and found the same rows. Consumption, from the
+frozen bytes: L47 (ii), the transfer matrices and the base vector, and
+L47 (iii), the class reading in the statement field, are load-bearing;
+L498 (b),(c) is load-bearing for clause (iv) alone; L48 is the cited home
+of b-blindness, classified by the reviewer and the grader as a scope
+remark whose content L47 (iii) already carries (every object in the
+statement is defined without b), so its tier does not gate L497. At this
+filing the three rows move on filed graded refutation-charge records at
+the same subject revision, promoted in the order L47, L48, L498, then
+L497: L47 on
 `collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`
 (grade PASS, tier 1 outright); L48 on
 `collatz/theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/`
@@ -195,8 +195,8 @@ regenerated at this landing reads all four rows at tier 1.
 landing and governs (`wiki/verification.md`: a grade written conditional
 on a premise's tier is governed by its condition, and separate reports
 accepted together promote the cited claim first and record the order on
-both cards). `git diff c031baa02 HEAD -- collatz/theory/models_computation/L497_m3_survival_growth_floor`
-was empty before this filing, so the statement field, `_proof.md`,
+both cards). The L497 folder was byte-identical to its text of 2026-09-18
+before this filing, so the statement field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` are the reviewed bytes, and
 the report's mathematical content is unchanged (its filing edits are
 disclosed below). The conversion is recorded here at filing by the
@@ -216,12 +216,12 @@ Scope paragraph the tier sentence and the display),
 `evidence/verify/_index.md` (desc and body), adds this folder, and lets
 the wiki regenerate the `verify/` row of `evidence/_index.md` from the
 verify page's desc; the statement field, `_proof.md` and
-`evidence/main.py` are byte-identical to `c031baa02`. Of the grade's
-fifth condition only the Scope display is repaired ("~1.907" to
-"~1.905", the root placed between 2^(476/512) and 2^(477/512);
-Finding 4), a card-body sentence outside the reviewed bytes.
-The proof's k < L case split and j = 0 remark (Findings 1 and 2) and
-`word_prefix`'s first letter (Finding 3) are recorded on the card's
+`evidence/main.py` are byte-identical to their text of 2026-09-18 (still
+so on 2026-10-03). Of the grade's fifth condition only the Scope display
+is repaired ("~1.907" to "~1.905", the root placed between 2^(476/512)
+and 2^(477/512); Finding 4), a card-body sentence outside the reviewed
+bytes. The proof's k < L case split and j = 0 remark (Findings 1 and 2)
+and `word_prefix`'s first letter (Finding 3) are recorded on the card's
 standing line and not made, so the proof and evidence bytes stay the
 reviewed ones; any later edit to them is disclosed on the card's standing
 line.
@@ -307,12 +307,12 @@ grader's recorded output of leg 1, ending in an `exit=0` line that the
 capture appended and the script does not print.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `c031baa02` under
-the full contract, on a read set that excluded the card body, research
-pages, every prior report and grade and `evidence/verify/`: the earlier
-second-route checker `iv_l437.py` filed beside this record was not
-opened, so the card's description of it and the Conventions sentence "No
-floats appear anywhere in this folder" were checked only as far as
+review of the statement, proof and author evidence as of 2026-09-18
+under the full contract, on a read set that excluded the card body,
+research pages, every prior report and grade and `evidence/verify/`: the
+earlier second-route checker `iv_l437.py` filed beside this record was
+not opened, so the card's description of it and the Conventions sentence
+"No floats appear anywhere in this folder" were checked only as far as
 `main.py`. It does not review L47's, L48's or L498's proofs: L47 (ii)
 was re-derived from the survival definition and L47 (iii) checked to
 k = 12 by the reviewer's own parity words, L498's r3 interval was
@@ -324,24 +324,25 @@ in reach: no Lean declaration exists for L497.
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended. Inside the report, the
 review worktree and the extraction folder are named neutrally ("a
-read-only worktree of that revision", "the frozen extraction of L497 at
-`c031baa02`"), the code-location bullet names this folder in place of
-the scratch work folder it named at review time (its sentences calling
-the code scratch to be preserved describe that time), the rerun bullet
-gives the filed rerun form in place of the scratch one (re-wrapped,
-whitespace only beyond that), and the independence section names the
-main checkout in place of its path. Inside the grade, the subject line's
-worktree placeholder is reworded, the read set names the reviewer's
-scripts beside the report and the frozen extraction in place of scratch
-folders, and the grader's script and the mutants are named without their
-staging-folder prefixes. No mathematical sentence, count, finding or
-verdict changed. In the seven scripts that import the author's program
-(all but `indep_counts.py` and `terras_check.py`), the `sys.path` insert
-that named the extraction or a review checkout now resolves `evidence/`
-from the script's own location (the repository root as `parents[7]`) and
-imports `Path`; `mutant_probe.py` takes the mutant's path as its
-argument in place of a path relative to the working directory, its
-default being `mutants/right_endpoint_rule.py` beside it, which exists
+read-only worktree of the repository as it stood on that date", "the
+frozen extraction of L497 as of 2026-09-18"), the code-location bullet
+names this folder in place of the scratch work folder it named at review
+time (its sentences calling the code scratch to be preserved describe
+that time), the rerun bullet gives the filed rerun form in place of the
+scratch one (re-wrapped, whitespace only beyond that), and the
+independence section names the main checkout in place of its path.
+Inside the grade, the subject line's worktree placeholder is reworded,
+the read set names the reviewer's scripts beside the report and the
+frozen extraction in place of scratch folders, and the grader's script
+and the mutants are named without their staging-folder prefixes. No
+mathematical sentence, count, finding or verdict changed. In the seven
+scripts that import the author's program (all but `indep_counts.py` and
+`terras_check.py`), the `sys.path` insert that named the extraction or a
+review checkout now resolves `evidence/` from the script's own location
+(the repository root as `parents[7]`) and imports `Path`;
+`mutant_probe.py` takes the mutant's path as its argument in place of a
+path relative to the working directory, its default being
+`mutants/right_endpoint_rule.py` beside it, which exists
 only once the copy is reconstructed there; `planted_controls.sh` takes
 the frozen program from `../../main.py`, writes its copies to a
 temporary directory and puts the repository root on `PYTHONPATH`, all

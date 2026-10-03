@@ -8,7 +8,7 @@ desc: |
   the grader's own re-derivation of the partition coverage and the
   chaining step with a third-route check, reruns of the author evidence,
   the reviewer's legs and the planted controls; grade PASS, tier 1
-  asserted for L497 at c031baa02 once L47 and L498 stand at tier 1.
+  asserted for L497 as of 2026-09-18 once L47 and L498 stand at tier 1.
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
@@ -26,10 +26,9 @@ updated: 2026-09-18T07:10:00Z
   `collatz/theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**, written in full).
-- **Subject:** revision `c031baa02`
-  (`c031baa02d081bfea059f8ada763a69f98a3db02`), read from a read-only
-  worktree of that revision, whose HEAD I confirmed equals that commit
-  with a clean tree. Paths:
+- **Subject:** the paths named below as of 2026-09-18, read from a
+  read-only worktree of the repository as it stood on that date, which I
+  confirmed held that state with a clean tree. Paths:
   `collatz/theory/models_computation/L497_m3_survival_growth_floor/_index.md`
   (statement field, card lines 14-44, and the card body),
   `.../L497_m3_survival_growth_floor/_proof.md`,
@@ -42,7 +41,7 @@ updated: 2026-09-18T07:10:00Z
   Report contract; Independent routes; Grading and claim standing; Audit
   checklist; Collatz-specific) and `wiki/anatomy.md` (Tiers); the
   reviewer's scripts, beside the report at grading time; the frozen
-  extraction of L497 at `c031baa02`; the grade and tier lines and the
+  extraction of L497 as of 2026-09-18; the grade and tier lines and the
   dependency-reading and conditions sections of the sibling grades for
   L47, L48 and L498 in the same batch (for part (e) only); the live
   ledger rows at the main checkout. No research page, review or grade of
@@ -79,8 +78,8 @@ updated: 2026-09-18T07:10:00Z
 - **(d) Strongest attack:** the wrap cell and the block rule, attacked
   three ways with the reason each failed, plus the runner-up.
 - **(e) Dependencies:** consumption derived from the frozen bytes for
-  L47, L48 and L498, with the standing rows read at `c031baa02` and both
-  the current and the prospective reading recorded, as the contract
+  L47, L48 and L498, with the standing rows read as of 2026-09-18 and
+  both the current and the prospective reading recorded, as the contract
   requires when a dependency's grade is pending.
 - **Attacks run:** numbered 1.1-1.12, 2, 3.1-3.8, 4.1-4.3, each with its
   route and outcome, plus the structurally different reproduction leg
@@ -119,7 +118,7 @@ Nothing is missing; the report is not void on the contract.
   and its "nothing refuted" outcome. The assignment nominally excluded
   the card file, so this is an assignment inconsistency the reviewer
   disclosed and I must resolve. Ruling: this prose is committed content
-  of the frozen subject (the claim card at `c031baa02`), not private
+  of the frozen subject (the claim card as of 2026-09-18), not private
   plans, motivating narrative, a sibling verdict, or unrelated approach
   information under the contract's Exclusions; the checklist item
   "Verifier quotations are claims" requires a whole-claim reviewer to
@@ -130,11 +129,11 @@ Nothing is missing; the report is not void on the contract.
   beyond the claim page. **Independence stands.**
 - **Frozen subject unchanged.** I recomputed: `_proof.md`,
   `evidence/_index.md` and `evidence/main.py` in the extraction are
-  byte-identical to `git show c031baa02:<path>`; the extraction's
-  statement body equals card lines 14-44 after whitespace normalization
-  (card line 45 is `status: proved`); the three premise files equal the
-  frozen L47, L48 and L498 statement fields; the standing rows equal
-  `collatz/standing.md` at `c031baa02`.
+  byte-identical to the files as they stood on 2026-09-18; the
+  extraction's statement body equals card lines 14-44 after whitespace
+  normalization (card line 45 is `status: proved`); the three premise
+  files equal the frozen L47, L48 and L498 statement fields; the
+  standing rows equal `collatz/standing.md` as of 2026-09-18.
 
 ## 3. Mathematical check — the verdict was not taken on trust
 
@@ -253,10 +252,10 @@ the verdict refutation-failed is warranted.
 
 ## 4. Dependency reading (part (e))
 
-- **Live ledger at grading.** The main checkout's HEAD is `c031baa02`,
-  the frozen revision; `collatz/standing.md` reads L47 proved / 0, L48
-  proved / 0, L498 proved / 0, L497 proved / 0; no `standing: stale`
-  mark on any of them.
+- **Live ledger at grading.** The main checkout held the repository as
+  it stood on 2026-09-18, the frozen state; `collatz/standing.md`
+  reads L47 proved / 0, L48 proved / 0, L498 proved / 0, L497 proved /
+  0; no `standing: stale` mark on any of them.
 - **L47 (ii),(iii)** and **L498 (b),(c)** are consumed outright (the
   transfer structure and base vector; the class reading in the statement
   field; the upper half of clause (iv)). Under the **current** reading
@@ -294,7 +293,7 @@ statement.
 
 **Tier 1 asserted, effective on condition 1 below.** This PASS on a
 refutation-charge whole-claim review with verdict refutation-failed is
-the tier-1 acceptance for L497 at revision `c031baa02` under
+the tier-1 acceptance for L497 as of 2026-09-18 under
 `wiki/verification.md` (Independence and the assignment; Grading and
 claim standing) and `wiki/anatomy.md` (Tiers), if and only if at filing
 L47 and L498 stand at tier >= 1 with no stale mark in the live ledger,
@@ -302,8 +301,8 @@ having been promoted first. Under the current live ledger (both at tier
 0) no tier is conferred: L497 stays at tier 0 with this PASS-graded
 record filed. The card records the tier citing this grade and asserts
 none of its own. No tier 2 is asserted: no Lean declaration exists for
-L497 at `c031baa02`, and no clean-checkout Lean gate condition applies to
-a refutation review.
+L497 as of 2026-09-18, and no clean-checkout Lean gate condition applies
+to a refutation review.
 
 ## 6. Conditions at filing
 
@@ -331,16 +330,16 @@ a refutation review.
    control. Regenerate index rows; do not hand-edit them.
 3. **Scrub machine-local paths; role-and-model attribution only.** In
    the filed copies of the report and this grade, replace the worktree
-   and scratchpad paths with the subject revision `c031baa02` and
-   repository-relative paths; keep the subject revision, paths, scope,
+   and scratchpad paths with the subject date (2026-09-18) and
+   repository-relative paths; keep the subject date, paths, scope,
    dates and verdict unchanged.
 4. **Reconcile the card.** Set `tier: 1` citing this grade only under
    condition 1; name the reviewer and the grader by role and model;
    rewrite the Standing paragraph (the description of the earlier
    unretained review and the sentence "a tier-1 acceptance would not be
    in force today") and the Roadmap tier-1 item; state that the tier
-   applies to the statement, proof and evidence as they stand at
-   `c031baa02`. Then `collatz ledger`, wiki update and lint on all three
+   applies to the statement, proof and evidence as they stood on
+   2026-09-18. Then `collatz ledger`, wiki update and lint on all three
    roots, and the repository gate.
 5. **Textual repairs (findings 1-4), not required for the tier.** The
    proof's k < L case split, the one-sentence j = 0 remark, the
@@ -348,11 +347,10 @@ a refutation review.
    "~1.907" -> "~1.905" may be repaired in place; the statement field is
    unchanged by all four. If `_proof.md` or `evidence/main.py` is
    edited, the standing line must say that the current text differs
-   from the reviewed text at `c031baa02` and how; otherwise record the
+   from the reviewed text of 2026-09-18 and how; otherwise record the
    findings in the standing prose and leave the reviewed bytes.
 6. **Scope of the acceptance.** It covers the statement field,
-   `_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stand
-   at `c031baa02`; a reader checks with
-   `git diff c031baa02 HEAD -- collatz/theory/models_computation/L497_m3_survival_growth_floor`.
+   `_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood
+   on 2026-09-18; a reader compares the current files with that text.
    Any later change to those bytes beyond mechanical path maintenance or
    the repairs recorded under condition 5 is outside this acceptance.

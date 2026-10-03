@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:55:59Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L496_first_dip_automata/evidence
@@ -19,8 +19,8 @@ updated: 2026-09-18T22:10:39Z
 [[theory/models_computation/L496_first_dip_automata/evidence/main.py|main.py]]: ...
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|verify/]]: Independent verification records for L496: refutation_review/,
-the record of the graded fresh-context refutation-charge review at
-4b32b39b7 (verdict refutation-failed; grade PASS, tier 1 in force),
+the record of the graded fresh-context refutation-charge review as of
+2026-09-18 (verdict refutation-failed; grade PASS, tier 1 in force),
 which the claim's tier 1 cites; and the second-route checker of an
 earlier fresh-context pass (aut.py, l436.py, run.py, with its provenance
 below), a leg without a report or grade, outside the graded subject,

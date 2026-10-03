@@ -119,7 +119,7 @@ by the finite sweep; see [_proof.md](_proof.md).
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is
 five steps of explicit rational arithmetic around the two integer
 inequalities. Machine evidence green in quick and full modes.
-Proved at tier 1. The whole statement at revision `c031baa02` survived an
+Proved at tier 1. The whole statement as of 2026-09-18T04:19:12Z survived an
 independent fresh-context refutation-charge review (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed** -- every
 load-bearing step of the five-step proof re-derived from the statement text
@@ -139,16 +139,16 @@ order recorded on both cards. The record -- report, grade, the reviewer's
 runnable leg with its transcript, and the six planted controls as diffs
 with their transcript -- is retained under
 [[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, the dependency rows read, and the
 reconstruction of the controls. Through a defect in the commissioning
 extraction, since repaired (the extraction now ends at the Conventions
 paragraph), the reviewer's frozen extraction also carried this card's
 Scope, Area frame, How to verify, Standing, Roadmap and Research text as it
-stood at `c031baa02`, including the then-Standing paragraph's account of an
-earlier, unretained review; the grader ruled that exposure not a breach on
-a content test recorded in the grade, and the acceptance stands. The
-condition is met at this landing: L47 stands at tier 1 on its own filed
+stood on 2026-09-18T04:19:12Z, including the then-Standing paragraph's
+account of an earlier, unretained review; the grader ruled that exposure not
+a breach on a content test recorded in the grade, and the acceptance stands.
+The condition is met at this landing: L47 stands at tier 1 on its own filed
 record of the same subject revision
 (`collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`,
 grade PASS, tier 1 accepted), promoted first;
@@ -170,12 +170,13 @@ L47 later fall to tier 0 only for want of a retained record, the acceptance
 stays in force and this card discloses the premise's live standing.
 
 The reviewed text is the current text except for one paragraph: the
-`statement:` field and `evidence/main.py` are byte-identical to
-`c031baa02`, `evidence/_index.md` differs only by the generated link row
-for `verify/` and its `updated:` stamp, and [_proof.md](_proof.md) differs
-only by the gloss appended at this filing after "Where the slack lives",
-which the grade's fourth condition asks for: the review showed (Finding 1)
-that the commentary sentence "any strict improvement of the rate bound must
+`statement:` field and `evidence/main.py` are byte-identical to their text
+of 2026-09-18T04:19:12Z (still so on 2026-10-03), `evidence/_index.md`
+differs only by the generated link row for `verify/` and its `updated:`
+stamp, and [_proof.md](_proof.md) differs only by the gloss appended at
+this filing after "Where the slack lives", which the grade's fourth
+condition asks for: the review showed (Finding 1) that the commentary
+sentence "any strict improvement of the rate bound must
 re-consume prefix structure" is false as literally written -- the same five
 steps with the finer convergent 306/485 of log_3 2 give
 N3(k)^485 <= R'^k for every k >= 1 with R'^(1/485) < r3 -- while the
@@ -188,25 +189,25 @@ density-ratio check compares 966/1000 with itself, and F3 repeats the
 lower-endpoint predicate), and leg E's rebuilt survivor count is anchored
 only by its 14-term prefix, so a planted factor-2 miscount past k = 14
 passes all 13 checks (Finding 3); each repair would move `evidence/main.py`
-off the reviewed subject, and the record keeps `c031baa02` as the reviewed
-revision if they are made later. No Lean declaration exists for this claim
-in this tree.
+off the reviewed subject, and the record keeps the text of
+2026-09-18T04:19:12Z as the reviewed subject if they are made later. No
+Lean declaration exists for this claim in this tree.
 
 History, kept for the record and not the warrant. This row read tier 1
-through `bfff36c3b` on an earlier fresh-context review (an analytic
-re-derivation of the chain from the statement text and an exact check of
-the bound through k = 600) that left no report, grade or record in this
-repository; it was lowered to tier 0 at `5155ab64f` for that reason and
-read tier 0 through `f75ee811c`. That review confers nothing; the review
-of record is the one filed above.
+through 2026-09-17T18:18:48Z on an earlier fresh-context review (an
+analytic re-derivation of the chain from the statement text and an exact
+check of the bound through k = 600) that left no report, grade or record
+in this repository; it was lowered to tier 0 on 2026-09-17T20:31:07Z for
+that reason and read tier 0 through 2026-09-18T06:56:03Z. That review
+confers nothing; the review of record is the one filed above.
 
 ## Roadmap
 
 - [x] Proved: N3(k)^65 <= R^k for every k >= 1, with r3 = R^(1/65)
   isolated in (19319/10000, 1932/1000); the never-dip class density
   decays geometrically at an exact rational ratio bound.
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the
-  subject revision and paths, the fresh-context reviewer's report with its
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` -- the subject
+  by date and paths, the fresh-context reviewer's report with its
   restatement, twelve attacks and verdict refutation-failed, the runnable
   leg with its transcript and the six planted controls as diffs, and the
   grade by a grader distinct from author and reviewer, PASS with tier 1

@@ -2,8 +2,8 @@
 name: theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/grade
 title: Grade of the L47 refutation-charge whole-claim review
 desc: |
-  Grade of the L47 refutation-charge whole-claim review at subject revision
-  c031baa02 by a separately spawned fresh-context session (Claude Fable 5.1):
+  Grade of the L47 refutation-charge whole-claim review as of 2026-09-18 by a
+  separately spawned fresh-context session (Claude Fable 5.1):
   contract and independence checks, hand re-derivations of the encoding
   bridge and of the M_0/M_1 case analysis, reruns of the author evidence and
   of the reviewer's four legs, and the grader's own from-definitions checks
@@ -27,9 +27,9 @@ updated: 2026-09-18T05:16:00Z
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**). At filing this citation becomes the
   repository-relative path of the filed copy (condition 2).
-- **Subject:** L47 (survival Sturmian cocycle) frozen at revision
-  `c031baa02` (`c031baa02d081bfea059f8ada763a69f98a3db02`), read from a
-  read-only worktree whose HEAD is that commit with a clean status; paths
+- **Subject:** L47 (survival Sturmian cocycle) frozen on 2026-09-18, read
+  from a read-only worktree of the repository as it stood on that date, with
+  a clean status; paths
   `collatz/theory/models_computation/L47_survival_sturmian_cocycle/_index.md`
   (statement field lines 15-46; frontmatter `status`, `tier`, `depends_on`
   at lines 47-49; the card body was read by the grader only, not by the
@@ -45,7 +45,7 @@ updated: 2026-09-18T05:16:00Z
   verdict is refutation-failed is the tier-1 acceptance; the card records
   the tier citing this grade and asserts none of its own. The acceptance
   applies to the statement field, `_proof.md` and `evidence/main.py` as
-  they stand at `c031baa02`, subject to the filing conditions in section 7.
+  they stood on 2026-09-18, subject to the filing conditions in section 7.
 - **Law read first:** `wiki/verification.md` (Independence and the
   assignment; Exact subjects and durable evidence; Report contract; Grading
   and claim standing; Audit checklist; Collatz-specific) and
@@ -61,7 +61,7 @@ updated: 2026-09-18T05:16:00Z
 | (b) Item-by-item checklist verdicts, inapplicable modes marked | yes | all seven canonical modes, all twelve named patterns, the Collatz-specific 2-adic item, and the two neighboring disciplines each carry a verdict |
 | (c) Weakest steps re-derived, up to three | yes | exact-remainder lift; injectivity by level; jump characterization with the Sturmian identification |
 | (d) Strongest attack and why it failed | yes | the Z-scope of (iii) attacked by hand and by a from-definitions sweep with negative and random lifts; a second attack on leg D of the author harness |
-| (e) Dependencies with the ledger reading used | yes | `lemmas.md` and `standing.md` at `c031baa02`: L47 proved / 0, L21 proved / 0, no stale marks; L21 classified as terminology with the reasoning shown |
+| (e) Dependencies with the ledger reading used | yes | `lemmas.md` and `standing.md` as of 2026-09-18: L47 proved / 0, L21 proved / 0, no stale marks; L21 classified as terminology with the reasoning shown |
 | Attacks, named with outcomes | yes | thirteen attacks including twelve planted controls |
 | Numbered findings with severity and load-bearing status | yes | Findings 1-6 |
 | Verdict spelled in full | yes | **refutation-failed** throughout |
@@ -97,8 +97,8 @@ No part is missing, so the report is not void on form.
   assignment fact, not a reading of the card. Nothing in the report could
   only have come from excluded material.
 - No delegation, no messages, no search exposure, frozen subject unchanged:
-  all disclosed and consistent with the worktree state I observed (HEAD
-  `c031baa02`, clean).
+  all disclosed and consistent with the worktree state I observed (the
+  repository as it stood on 2026-09-18, clean).
 - Reviewer distinct from author (fresh context, no authorship); grader
   distinct from both. The independence record qualifies the review.
 
@@ -255,16 +255,16 @@ statement in any case. **Ruling: L21 is terminology and definitional
 material, not an (e) citation; part (e) passes.** The `depends_on: [L21]`
 declaration over-declares relative to what the proof consumes; it is a card
 metadata matter handled at filing (condition 4), not a mathematical or
-review defect. The live ledger at `c031baa02` reads L47 proved / 0 and L21
-proved / 0 with no stale marks, as the report recorded.
+review defect. The live ledger as of 2026-09-18 reads L47 proved / 0 and
+L21 proved / 0 with no stale marks, as the report recorded.
 
 ## 5. Grader's additional observations (not defects in the review)
 
 - The card body's Standing paragraph, which the reviewer did not read,
   describes an earlier fresh-context review and says in full that no
   report, grade or record of it is retained and that it warrants no tier.
-  That sentence is honest at `c031baa02`; once this record is filed it is
-  superseded and must be rewritten (condition 3).
+  That sentence is honest as of 2026-09-18; once this record is filed it
+  is superseded and must be rewritten (condition 3).
 - The report and this grade cite machine-local absolute paths (a worktree
   and a scratchpad). Under the self-containment convention these are
   scrubbed at filing in favor of the subject revision and
@@ -305,16 +305,16 @@ grade.**
    edit them.
 2. **Scrub machine-local paths and keep role-and-model attribution only.**
    Replace the worktree and scratchpad paths in the filed copies of the
-   report and of this grade with the subject revision `c031baa02` and
-   repository-relative paths; keep the subject revision, paths, scope,
-   dates and verdict unchanged. Update the `name` field of this file to
+   report and of this grade with the subject date (2026-09-18) and
+   repository-relative paths; keep the subject date, paths, scope, dates
+   and verdict unchanged. Update the `name` field of this file to
    its filed path.
 3. **Reconcile the card.** Set `tier: 1` citing this grade (the card
    asserts no tier of its own); name the reviewer and the grader by role
    and model; rewrite the Standing paragraph describing the earlier
    unretained review and the Roadmap tier-1 item; state that the tier
-   applies to the statement, proof and evidence as they stand at
-   `c031baa02`. Then `collatz ledger`, wiki update and lint on all three
+   applies to the statement, proof and evidence as they stood on
+   2026-09-18. Then `collatz ledger`, wiki update and lint on all three
    roots, and the repository gate.
 4. **Part (e) at filing.** Re-read the live L21 and L47 rows and record
    the reading on the filing page. The acceptance holds under the ruling
@@ -330,8 +330,8 @@ grade.**
 5. **Scope of the acceptance.** Any later change to the statement field,
    `_proof.md` or `evidence/main.py` beyond mechanical path maintenance is
    an unreviewed change for its own scope and returns that surface to
-   author standing until re-verified; the filed record stays about
-   `c031baa02`.
+   author standing until re-verified; the filed record stays about the
+   subject as it stood on 2026-09-18.
 
 This grade applies to the report bytes at the path named above and to the
-subject at revision `c031baa02` as read on 2026-09-18 (UTC).
+subject as it stood on 2026-09-18 (UTC), the date it was read.

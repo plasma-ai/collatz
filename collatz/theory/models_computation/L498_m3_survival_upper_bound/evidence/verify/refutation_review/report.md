@@ -2,7 +2,7 @@
 name: theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review/report
 title: L498 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L498 at revision c031baa02 by a
+  Refutation-charge whole-claim review of L498 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the five-step proof re-derived from
   the statement text, twelve attacks with a structurally different survivor
   count to k = 600, the author evidence rerun and six planted controls; six
@@ -23,16 +23,16 @@ updated: 2026-09-18T07:05:00Z
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Not the author, not a
   collaborator on the subject, no prior context on L498.
-- **Frozen subject revision:** c031baa02 (full object
-  c031baa02d081bfea059f8ada763a69f98a3db02; a read-only worktree of that
-  revision resolved to it with a clean status).
-- **Extraction folder:** a frozen extraction of the subject at c031baa02,
-  in scratch outside the repository at review time; its files and their
-  sources are listed next.
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, with a
+  clean status).
+- **Extraction folder:** a frozen extraction of the subject as of
+  2026-09-18, in scratch outside the repository at review time; its files
+  and their sources are listed next.
 - **Repository-relative paths the extraction was taken from** (as the files
   name themselves):
   - `collatz/theory/models_computation/L498_m3_survival_upper_bound/_index.md`
-    -- statement field (lines 16-40 at c031baa02), Conventions and Scope
+    -- statement field (lines 16-40 as of 2026-09-18), Conventions and Scope
     paragraphs (lines 82-104), plus the Area frame, How to verify, Standing,
     Roadmap and Research paragraphs that `statement.md` carried
     (`statement.md`).
@@ -79,15 +79,15 @@ updated: 2026-09-18T07:05:00Z
 Fresh context: this session received only the assignment text, the extraction
 folder, the two law pages and `tools/`. No message from any other agent or
 person was received or sent during the review; nothing was delegated. The
-frozen subject stayed unchanged: the worktree resolves to c031baa02 with a
-clean status, and the paths above are what was read. No excluded material
-(card body beyond the extraction, sibling reviews, research pages, verify
-folders, grades) was opened. The extraction's `statement.md` carried the card's
-Standing paragraph, which describes an earlier unretained review in general
-terms; it names no attacks or findings I could have adopted, and I built my
-attack list from the statement and proof before reading that paragraph closely.
-I record it here as the one place where the extraction went beyond the
-statement and conventions fields.
+frozen subject stayed unchanged: the worktree held the repository as it
+stood on 2026-09-18 with a clean status, and the paths above are what was
+read. No excluded material (card body beyond the extraction, sibling reviews,
+research pages, verify folders, grades) was opened. The extraction's
+`statement.md` carried the card's Standing paragraph, which describes an
+earlier unretained review in general terms; it names no attacks or findings I
+could have adopted, and I built my attack list from the statement and proof
+before reading that paragraph closely. I record it here as the one place where
+the extraction went beyond the statement and conventions fields.
 
 ## (a) Restatement
 
@@ -343,7 +343,7 @@ on both sides.
 
 ## (e) Dependencies
 
-Standing rows read from `standing_rows.md` at c031baa02:
+Standing rows read from `standing_rows.md` as of 2026-09-18:
 
 | Claim | Status | Tier | Standing mark |
 |---|---|---|---|
@@ -502,8 +502,8 @@ tier 1; L48 is a scope citation the grader may waive.
 Fresh context; read only the extraction folder, `tools/` (the harness the
 evidence imports, plus package listings), and the two law pages
 `wiki/verification.md` and `wiki/anatomy.md` (Tiers); no messages received or
-sent; no delegation; the subject stayed at c031baa02 throughout; nothing under
-the worktree or the repository was edited, created or deleted; all reviewer
-output lives under
+sent; no delegation; the subject stayed at its state of 2026-09-18
+throughout; nothing under the worktree or the repository was edited, created
+or deleted; all reviewer output lives under
 `collatz/theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review/`.
 Reviewer: fresh-context session, Claude Fable 5.1.

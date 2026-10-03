@@ -2,7 +2,7 @@
 name: theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/planted
 desc: |
   The seven planted controls of the L496 review as unified diffs against the
-  frozen evidence util/first_dip.py at 4b32b39b7, each with its recorded
+  frozen evidence util/first_dip.py as of 2026-09-18, each with its recorded
   full-mode output and liveness comparison: one-place edits to the ray
   threshold, the high-part lower bound, the piece bound, the merge-to-all
   test, the "v' must be 0" state and two level-18 ray thresholds -- three
@@ -62,7 +62,7 @@ updated: 2026-09-18T21:05:00Z
 ***
 
 The seven planted controls of the report's attack 9, filed as unified diffs
-against the frozen author evidence at `4b32b39b7` rather than as the mutated
+against the frozen author evidence as of 2026-09-18 rather than as the mutated
 copies the reviewer ran. Each `<name>.patch` changes one place in
 `util/first_dip.py` (`util/dfa.py` and `main.py` are untouched by every
 control); `<name>.log` is the full-mode output of the copy reconstructed from
@@ -70,14 +70,16 @@ that patch, and `<name>.compare.log` the output of `compare_mutant.py` on that
 copy for the three rigs, both recorded at this filing (the reviewer's and the
 grader's own runs were not captured to files; the report's attack 9 and the
 grade's section 3 state each outcome, and every recorded output matches them).
-To reconstruct a control, in an empty folder inside a clone:
+To reconstruct a control, in an empty folder inside a clone (the frozen
+`main.py`, `util/dfa.py` and `util/first_dip.py` are byte-identical to the
+tree copies, checked on 2026-10-03, so the copies are taken from the tree):
 
 ```sh
 E=collatz/theory/models_computation/L496_first_dip_automata/evidence
 mkdir -p util
-git show 4b32b39b7:$E/main.py > main.py
-git show 4b32b39b7:$E/util/dfa.py > util/dfa.py
-git show 4b32b39b7:$E/util/first_dip.py > util/first_dip.py
+cp $E/main.py main.py
+cp $E/util/dfa.py util/dfa.py
+cp $E/util/first_dip.py util/first_dip.py
 patch -p1 < <record folder>/planted/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 PYTHONDONTWRITEBYTECODE=1 python3 <record folder>/compare_mutant.py . 3 1 18

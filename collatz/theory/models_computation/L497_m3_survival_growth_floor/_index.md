@@ -145,7 +145,7 @@ circle-partition argument plus an injective path-shifting lemma and
 a chaining step, with all arithmetic reduced to integer power
 comparisons. Machine evidence green in quick and full modes. Tier 1 on
 the graded fresh-context refutation-charge review of the whole
-statement, proof and evidence as they stood at `c031baa02`, filed under
+statement, proof and evidence as they stood on 2026-09-18, filed under
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review]]:
 the reviewer (fresh-context session, Claude Fable 5.1) returned
 refutation-failed after re-deriving the block rule, the partition
@@ -159,19 +159,20 @@ met at this landing: L47, L48 and L498 moved to tier 1 on their own
 graded records at the same subject revision, promoted in the order L47,
 L48, L498, then L497, recorded here and on the record; the card asserts
 no tier of its own. The tier covers the statement field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` as they stand at
-`c031baa02`; a reader checks with
-`git diff c031baa02 HEAD -- collatz/theory/models_computation/L497_m3_survival_growth_floor`.
-L48 stands in `depends_on` as the cited home of b-blindness (the
-statement's b = -1 remark); the review classified it as a scope remark
-whose content L47 (iii) already carries, so its tier does not gate this
-row, and it was promoted before this row regardless. The review's
-findings, none a counterexample or an unproved load-bearing step, are
-recorded here and not applied to the reviewed bytes: the proof's display
-conversion in (iii) is written for k >= L, the k < L case closing by
-N_m(k) >= 1; the proof's interiority argument covers the windows at
-j >= 1, the j = 0 window being the block of cell 0 by the same
-right-continuity; `word_prefix` in `evidence/main.py` returns first
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18; on 2026-10-03 the statement field, `_proof.md` and
+`evidence/main.py` were still byte-identical to that text, and
+`evidence/_index.md` differed from it only by its generated `verify/`
+row and `updated:` stamp. L48 stands in `depends_on` as the cited home
+of b-blindness (the statement's b = -1 remark); the review classified it
+as a scope remark whose content L47 (iii) already carries, so its tier
+does not gate this row, and it was promoted before this row regardless.
+The review's findings, none a counterexample or an unproved load-bearing
+step, are recorded here and not applied to the reviewed bytes: the
+proof's display conversion in (iii) is written for k >= L, the k < L
+case closing by N_m(k) >= 1; the proof's interiority argument covers the
+windows at j >= 1, the j = 0 window being the block of cell 0 by the
+same right-continuity; `word_prefix` in `evidence/main.py` returns first
 letter 1 where the statement's s_1 = 0, an index no check consumes; and
 the Scope paragraph's display for B(3, 512)^(1/512) read ~1.907 and was
 repaired at this filing to ~1.905 (exactly
@@ -220,7 +221,7 @@ this claim in this tree.
   the floors against its own DP counts -- nothing refuted; its checker is
   retained runnable under `evidence/verify/`, without a report or grade.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report
+  the subject by date and paths, the fresh-context reviewer's report
   with its restatement, its attacks and verdict refutation-failed, its
   runnable legs, fifteen planted controls and three equivalent-edit
   probes, and the grade by a grader distinct from author and reviewer,

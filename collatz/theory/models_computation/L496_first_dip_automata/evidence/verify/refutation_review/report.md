@@ -2,13 +2,13 @@
 name: theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/report
 title: L496 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L496 at 4b32b39b7 by a fresh-context
-  session (Claude Fable 5.1): eleven attacks, five runnable exact-arithmetic
-  legs (survivor tables from L497's definition, an independent construction
-  of all 48 minimal automata, the route-2 comparison, C11's integer-level
-  content, a liveness test for planted controls) and seven planted controls;
-  verdict refutation-failed, seven low-severity findings, none load-bearing;
-  premises L21, L497 and L498 tier 1 at 4b32b39b7.
+  Refutation-charge whole-claim review of L496 as of 2026-09-18 by a
+  fresh-context session (Claude Fable 5.1): eleven attacks, five runnable
+  exact-arithmetic legs (survivor tables from L497's definition, an
+  independent construction of all 48 minimal automata, the route-2 comparison,
+  C11's integer-level content, a liveness test for planted controls) and seven
+  planted controls; verdict refutation-failed, seven low-severity findings,
+  none load-bearing; premises L21, L497 and L498 then at tier 1.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
@@ -23,8 +23,8 @@ updated: 2026-09-18T21:05:00Z
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Refutation charge:
   find a real defect in L496's statement field, proof, or evidence.
-- **Frozen subject revision:** 4b32b39b7 (the read-only worktree of that
-  revision resolves to `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`, clean
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, clean
   working tree).
 - **Extraction folder read:** a frozen extraction folder in scratch, not
   filed, containing `statement.md`, `_proof.md`, `evidence/_index.md`,
@@ -498,7 +498,7 @@ excludes the vacuous bound n <= 0 (finding 4).
 
 ## (e) Dependencies
 
-Standing rows read from `standing_rows.md` at 4b32b39b7:
+Standing rows read from `standing_rows.md` as of 2026-09-18:
 
 - L21 fixed level obstruction -- proved, tier 1, no stale mark. Consumed as
   attribution of the class-level Beatty mechanism only ("cited, not
@@ -538,8 +538,8 @@ so under a reading the Conventions paragraph does not support.
 - I did not diff the extraction against the worktree's copies of the
   subject files (that would have meant opening card paths outside the
   allowed folder); I rely on the preparer's statement that the extraction
-  was taken from 4b32b39b7 and confirmed only that the worktree is at that
-  commit and clean.
+  was taken from the tree as it stood on 2026-09-18 and confirmed only
+  that the worktree held that state and was clean.
 - My exhaustive oracle ran to n < 65,536 for m = 3 and n < 4,096 for
   m = 5 (the author's own leg reaches 16,384 there); large-integer coverage
   comes from the targeted boundary probes, which sample 2,000 classes per
@@ -561,7 +561,8 @@ so under a reading the Conventions paragraph does not support.
   no tree search was run; the only worktree commands outside reading those
   files were `git rev-parse HEAD` and `git status --short` (clean).
 - The frozen subject stayed unchanged for this review: the worktree
-  resolves to 4b32b39b7 and the extraction files were read as supplied.
+  held the repository as it stood on 2026-09-18 and the extraction
+  files were read as supplied.
 - No messages were exchanged with any agent or person during the review;
   no delegation; no excluded communication or search exposure occurred.
 - The reviewer is not the author of any subject file and had no prior

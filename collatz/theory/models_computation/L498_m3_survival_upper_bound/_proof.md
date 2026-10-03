@@ -108,4 +108,4 @@ to Steps 2 and 3 is the rational approximation 41/65 < log_3 2;
 the rate the endpoint mechanism cannot pass is the entropy floor
 2^{H(log_3 2)}, the form the card's Roadmap states. Steps 1-5 and
 the statement are unchanged; the review examined this page as it
-stood at c031baa02, before this paragraph.
+stood on 2026-09-18, before this paragraph.

@@ -1,8 +1,8 @@
 ---
 name: theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/mutants
 desc: |
-  The eighteen planted controls of the L497 refutation-charge review at
-  c031baa02, filed as unified diffs against the frozen evidence/main.py:
+  The eighteen planted controls of the L497 refutation-charge review as of
+  2026-09-18, filed as unified diffs against the frozen evidence/main.py:
   fifteen one-edit mutants that each trip at least one leg of the author
   evidence in quick mode, and three equivalent edits (right_endpoint_rule,
   ge_rule, probe_ge) that stay green by design; each is reconstructed with
@@ -56,8 +56,9 @@ updated: 2026-09-18T07:10:00Z
 ***
 
 **What these are.** Each file is the unified diff of one planted control
-against the frozen `evidence/main.py` at `c031baa02` (byte-identical to
-the committed file at this filing). The review's attack 4.3 made the
+against the frozen `evidence/main.py` as it stood on 2026-09-18
+(byte-identical to the committed file at this filing and still so on
+2026-10-03). The review's attack 4.3 made the
 controls as one-edit copies of the author's program and ran each in
 `--quick` mode; the report names the edits and the grade reruns them,
 recording the number of failing checks each one trips. Twelve of the

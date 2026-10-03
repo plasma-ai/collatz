@@ -2,7 +2,7 @@
 name: theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/report
 title: L48 (b-blindness theorem) — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L48 at c031baa02 by a
+  Refutation-charge whole-claim review of L48 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): fourteen attacks on the
   conjugation identity, the negation involution on a grid the author
   evidence does not cover, the m = 3 disjointness, the T_{3,-1} cycle and
@@ -26,16 +26,15 @@ updated: 2026-09-18T07:10:00Z
   person, seat or session identifier.
 - **Charge:** refutation-charge whole-claim review of L48 — statement
   field, proof, author evidence.
-- **Frozen subject revision:** `c031baa02` (full object
-  `c031baa02d081bfea059f8ada763a69f98a3db02`; a read-only worktree of
-  that revision was at this commit, `git status --porcelain` empty
-  before and after the review).
-- **Extraction folder read:** the frozen extraction of L48 at
-  `c031baa02`, containing exactly `statement.md`, `_proof.md`,
+- **Frozen subject:** the paths named below as of 2026-09-18 (a
+  read-only worktree of the repository as it stood on that date,
+  `git status --porcelain` empty before and after the review).
+- **Extraction folder read:** the frozen extraction of L48 as of
+  2026-09-18, containing exactly `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `premises/L47_statement.md`,
   `standing_rows.md`.
 - **Repository-relative paths the extraction names as its sources
-  (all at `c031baa02`):**
+  (all as of 2026-09-18):**
   - `collatz/theory/models_computation/L48_b_blindness_theorem/_index.md`
     statement field (status `proved`, tier 0, `depends_on: ['L47']`);
     `statement.md` reports no separate conventions paragraph — the
@@ -98,10 +97,11 @@ updated: 2026-09-18T07:10:00Z
   in the extraction and was not looked up.
 - No messages received or sent to any other agent or person during the
   review; no delegation; no subagents.
-- Frozen subject unchanged: the worktree resolves `c031baa02` and its
-  tree was clean before and after; nothing was created, edited or
-  deleted under the worktree or under the main checkout. All writes
-  went to a scratch folder outside the repository.
+- Frozen subject unchanged: the worktree held the repository as it
+  stood on 2026-09-18 and its tree was clean before and after;
+  nothing was created, edited or deleted under the worktree or under
+  the main checkout. All writes went to a scratch folder outside the
+  repository.
 - No excluded communication or search exposure occurred.
 
 ## (a) Restatement
@@ -269,7 +269,7 @@ Named patterns:
   Finding 5.** "Dip forces descent" uses `n >= 1`; the proof states it,
   the statement leaves it implicit.
 - A composition inherits its unproved premises: **see (e).** L47 is at
-  tier 0 at `c031baa02`; L48 consumes L47's definitions, L47(iii)'s
+  tier 0 as of 2026-09-18; L48 consumes L47's definitions, L47(iii)'s
   class-function/bijection fact (re-derived here), and, for the count
   sentence of (i), L47(iii)'s bridge. L48 does not consume more than L47
   states (attack 11).
@@ -373,11 +373,11 @@ of anything (Finding 1).
 ## (e) Dependencies
 
 Ledger reading used: `standing_rows.md` of the extraction, i.e.
-`collatz/standing.md` at `c031baa02`. I did not read the live ledger
+`collatz/standing.md` as of 2026-09-18. I did not read the live ledger
 (outside the read set); the grader should apply the reading current at
 filing.
 
-| Cited | Where used | Standing read (c031baa02) | Classification |
+| Cited | Where used | Standing read (2026-09-18) | Classification |
 |---|---|---|---|
 | L47 | (i): the objects inspected are L47's definitions; the "counts `N_m(k)`" sentence uses L47(iii)'s bridge (class count = `sum_e g_k(e)`, same for every odd `b`). (ii): "parity words are class functions" and the class -> word bijection, cited as L47 step 4. | `proved`, tier **0**, no stale mark | **Load-bearing** as the assignment classifies it; see the two readings below. |
 | L20 | (iii), parenthetical: "the descent thresholds built from it (L20)"; the proof adds "the threshold formulation of this dip test is L20's ... the one-line vacuity argument above is self-contained". Not in `depends_on`. | **not in the extraction's standing rows**; statement not supplied | **Terminology**, not load-bearing: the proof consumes no content of L20; the vacuity argument is given in full and I re-derived it (part (c) item 3, attack 9). |
@@ -416,8 +416,8 @@ rests on the proof"). L48(ii) uses less than it cites (Finding 4).
    structure alone" is undefined, so the sentence is not refutable or
    provable as stated; (b) "decide" (prove or disprove) is not
    supported — the transfer argument blocks a survival-only proof of
-   convergence to 1, not a survival-only disproof (see (d)). At
-   `c031baa02` the extracted statement field carries no marker
+   convergence to 1, not a survival-only disproof (see (d)). As of
+   2026-09-18 the extracted statement field carries no marker
    presenting this sentence as a reading rather than a claim (the
    assignment mentions such a marking "after the surface pass"; it is
    not in the frozen bytes I read). Repair, not disproof: state the
@@ -487,10 +487,10 @@ reads it, with the mitigating facts recorded there.
   classification of L20 as terminology rests on the proof's
   self-contained argument, which I re-derived, not on L20's text.
 - I did not read the live `collatz/standing.md` or `collatz/lemmas.md`;
-  the dependency reading is the frozen `c031baa02` rows only.
+  the dependency reading is the frozen 2026-09-18 rows only.
 - The assignment's remark that the (iii) consequence sentence is "marked
   as a reading after the surface pass" could not be confirmed: the
-  extracted statement field at `c031baa02` carries no such marker; any
+  extracted statement field as of 2026-09-18 carries no such marker; any
   marker outside the statement field (elsewhere on the card) was outside
   my read set.
 - The card's Standing section, prose citations of L143 and L571, and any

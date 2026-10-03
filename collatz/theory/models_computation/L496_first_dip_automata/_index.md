@@ -134,13 +134,13 @@ gives the construction and the reasons the checks certify the
 statement.
 
 **Scope and standing.** Tier 1: the whole statement survived an independent
-fresh-context refutation-charge review at revision `4b32b39b7` (reviewer:
+fresh-context refutation-charge review as of 2026-09-18 (reviewer:
 fresh-context session, Claude Fable 5.1; verdict **refutation-failed**), graded
 **PASS** by a separately spawned fresh-context grader (Claude Fable 5.1),
 distinct from author and reviewer, whose grade asserts tier 1 for L496 at that
 revision; the record is retained under
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and exit codes, the
 planted controls with their reconstruction line, and the dependency reading.
 This card cites the grade (`grade.md`) and the report (`report.md`) and asserts
@@ -194,13 +194,13 @@ the Conventions paragraph, the scope sentences below in this paragraph,
 `_proof.md`, `evidence/_index.md` less its generated `verify/` row and
 `updated:` stamp, `evidence/main.py`, `evidence/util/dfa.py` and
 `evidence/util/first_dip.py` are the reviewed bytes, unchanged at this filing
-(`git diff 4b32b39b7 HEAD -- <this folder>` shows this card's tier line,
+(since 2026-09-18 this folder has changed only in this card's tier line,
 `updated:` stamp and body, the `verify/` pages, the `verify/` row and
-`updated:` stamp of `evidence/_index.md`, and the added record). Dependency
-reading: `depends_on: [L21, L497, L498]`; all three read proved, tier 1, no
-stale mark at `4b32b39b7` and read the same in the live ledger at this filing,
-each having reached tier 1 on its own record before this filing (L497 and
-L498 at `refutation_review/`, L21 at
+`updated:` stamp of `evidence/_index.md`, and the added record; still so on
+2026-10-03). Dependency reading: `depends_on: [L21, L497, L498]`; all three
+read proved, tier 1, no stale mark as of 2026-09-18 and read the same in the
+live ledger at this filing, each having reached tier 1 on its own record before
+this filing (L497 and L498 at `refutation_review/`, L21 at
 `refutation_review/`), so no acceptance filed together with this one
 is behind them; L21 is consumed as attribution of the class-level Beatty
 mechanism only, L497 and L498 as the definition of N_m, well-defined without
@@ -244,7 +244,7 @@ precedent). No Lean formalization is planned for this claim.
   certificates; its second route is retained runnable under
   `evidence/verify/`, without a report or grade.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report
+  the subject by date and paths, the fresh-context reviewer's report
   with its restatement, eleven attacks and verdict refutation-failed, the
   reviewer's five legs and seven planted controls with recorded outputs,
   and the grade PASS by a grader distinct from author and reviewer, with

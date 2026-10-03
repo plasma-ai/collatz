@@ -27,9 +27,8 @@ updated: 2026-09-18T05:20:00Z
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**; part (e) reported under two readings). Its
   independent code and transcripts are filed beside it in this folder.
-- **Subject:** L48 (b-blindness theorem) frozen at revision `c031baa02`
-  (`c031baa02d081bfea059f8ada763a69f98a3db02`), read from a read-only
-  worktree of that revision; paths
+- **Subject:** L48 (b-blindness theorem) frozen on 2026-09-18, read from a
+  read-only worktree of the repository as it stood on that date; paths
   `collatz/theory/models_computation/L48_b_blindness_theorem/_index.md`
   (statement field, frontmatter, and the card body including its Standing
   prose), `.../_proof.md`, `.../evidence/_index.md`, `.../evidence/main.py`;
@@ -65,7 +64,7 @@ updated: 2026-09-18T05:20:00Z
 | (b) Item-by-item checklist verdicts | yes | all seven canonical modes, the Collatz-specific 2-adic item, all twelve named patterns, and the two neighboring disciplines each carry an explicit verdict; inapplicable modes are marked |
 | (c) Weakest steps re-derived (up to three) | yes | class-function and bijection; m = 3 mod-4 disjointness; b = -1 dip forces descent |
 | (d) Strongest attack and why it failed | yes | the widest quantifier of (ii) attacked on a grid by two structurally different constructions; the (iii) consequence surface attacked as a claim (Finding 1) |
-| (e) Dependencies with the reading used | yes | `standing.md` at c031baa02; L47 `proved / 0`, no stale mark; L20 classified as terminology; both current and prospective readings reported as the contract requires for a pending dependency |
+| (e) Dependencies with the reading used | yes | `standing.md` as of 2026-09-18; L47 `proved / 0`, no stale mark; L20 classified as terminology; both current and prospective readings reported as the contract requires for a pending dependency |
 | Attacks (serious, named, with outcomes) | yes | 14 attacks including a structurally disjoint reproduction (word-first inverse; negative representatives) and five planted controls |
 | Numbered findings with severity and load-bearing status | yes | Findings 1-6 |
 | Verdict spelled in full | yes | **refutation-failed** |
@@ -229,8 +228,8 @@ or an unproved load-bearing step.
 
 ## 4. Dependency reading at grading
 
-`collatz/standing.md` at c031baa02 and the live ledger at the main
-checkout's HEAD (the same commit) both read: L47 `proved | 0`, L48
+`collatz/standing.md` as of 2026-09-18 and the live ledger at the main
+checkout (which held the same state) both read: L47 `proved | 0`, L48
 `proved | 0`, L20 `proved | 0`; no stale marks. The card's `depends_on` is
 `[L47]`.
 
@@ -250,9 +249,9 @@ checkout's HEAD (the same commit) both read: L47 `proved | 0`, L48
 - **L20.** Not a consumed row. The statement names L20 as the home of the
   descent-threshold formulation; the proof's vacuity argument is
   self-contained and stands on its own (section 3, item 3). L20's statement
-  at c031baa02 (shortcut map on Z_{>=1}, step data (3,+1) only, D_k regular)
-  contributes no premise. The missing extraction (Finding 3) cost no
-  coverage. Its tier is immaterial to (e).
+  as of 2026-09-18 (shortcut map on Z_{>=1}, step data (3,+1) only, D_k
+  regular) contributes no premise. The missing extraction (Finding 3) cost
+  no coverage. Its tier is immaterial to (e).
 
 **Applicable reading.** L47's own refutation-charge review is in the same
 batch (its report exists with verdict refutation-failed; its grade is not
@@ -273,24 +272,23 @@ rerun and the planted controls. No defect in the claim's mathematics and no
 gap in the review's coverage was found.
 
 **Tier asserted: tier 1, effective only under the accepted-together ordering
-rule.** This PASS is the tier-1 acceptance for L48 at revision c031baa02 if
+rule.** This PASS is the tier-1 acceptance for L48 as of 2026-09-18 if
 and only if, at integration, L47's review is graded PASS and L47 stands at
 tier >= 1 with no stale mark in the live ledger, having been promoted first,
-and the L48 paths named above are byte-identical to c031baa02
-(`git diff c031baa02 HEAD -- collatz/theory/models_computation/L48_b_blindness_theorem`
-empty). Under the current reading (L47 at tier 0), **no tier is conferred**:
-L48 stays at tier 0 with this record retained (verdict refutation-failed on
-the mathematics; part (e) unsatisfied by a tier-0 load-bearing citation).
-This grade does not grant the prospective reading; it names the fact that
-selects the reading and the outcome under each.
+and the L48 paths named above are byte-identical to their text of
+2026-09-18. Under the current reading (L47 at tier 0), **no tier is
+conferred**: L48 stays at tier 0 with this record retained (verdict
+refutation-failed on the mathematics; part (e) unsatisfied by a tier-0
+load-bearing citation). This grade does not grant the prospective reading;
+it names the fact that selects the reading and the outcome under each.
 
 ## 6. Conditions
 
 1. **Ordering (decisive for the tier).** File and promote L47 first; then
    record on the L48 card the tier-1 standing citing this grade, the report
-   and revision c031baa02, and record the L47 -> L48 order on both cards.
-   If L47's grade is not PASS, record this review and grade on the L48 card
-   with no tier (tier 0, author-recorded), as in section 5.
+   and the subject as of 2026-09-18, and record the L47 -> L48 order on
+   both cards. If L47's grade is not PASS, record this review and grade on
+   the L48 card with no tier (tier 0, author-recorded), as in section 5.
 2. **Consequence-surface qualification (Finding 1), required at filing
    whichever branch of condition 1 applies.** Keep the frozen statement
    bytes; in the card's standing prose, next to the tier record, state the

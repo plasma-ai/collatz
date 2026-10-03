@@ -1,4 +1,4 @@
-"""Grader spot-check for L47 at c031baa02. Exact integers only.
+"""Grader spot-check for L47 as of 2026-09-18. Exact integers only.
 
 (1) The exact-remainder lift identity T^j(n + 2^j t) = T^j(n) + m^{a_j} t
     checked DIRECTLY on random n in Z (both signs, |n| up to 10^30), random

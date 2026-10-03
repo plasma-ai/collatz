@@ -2,8 +2,8 @@
 name: theory/models_computation/L496_first_dip_automata/evidence/verify
 desc: |
   Independent verification records for L496: refutation_review/,
-  the record of the graded fresh-context refutation-charge review at
-  4b32b39b7 (verdict refutation-failed; grade PASS, tier 1 in force),
+  the record of the graded fresh-context refutation-charge review as of
+  2026-09-18 (verdict refutation-failed; grade PASS, tier 1 in force),
   which the claim's tier 1 cites; and the second-route checker of an
   earlier fresh-context pass (aut.py, l436.py, run.py, with its provenance
   below), a leg without a report or grade, outside the graded subject,
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:35:47Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L496_first_dip_automata/evidence/verify
@@ -22,13 +22,13 @@ updated: 2026-09-18T21:05:00Z
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/l436.py|l436.py]]: ...
 
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L496 at 4b32b39b7: the reviewer's
-report (verdict refutation-failed; seven low-severity findings, none
-load-bearing) with five runnable legs and seven planted controls, and the
-separate grader's grade (PASS; the tier-1 acceptance, conditional on L21,
-L497 and L498 standing at tier 1 at filing) with the grader's own
-derivations, both by fresh-context sessions identified by role and model;
-the record L496's tier 1 cites.
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L496 as of 2026-09-18T14:25:53Z:
+the reviewer's report (verdict refutation-failed; seven low-severity
+findings, none load-bearing) with five runnable legs and seven planted
+controls, and the separate grader's grade (PASS; the tier-1 acceptance,
+conditional on L21, L497 and L498 standing at tier 1 at filing) with the
+grader's own derivations, both by fresh-context sessions identified by
+role and model; the record L496's tier 1 cites.
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/run.py|run.py]]: ...
 
@@ -36,13 +36,13 @@ the record L496's tier 1 cites.
 
 **Standing of this folder.** `refutation_review/` is the record of
 the graded fresh-context refutation-charge review of the whole statement,
-proof and author evidence as they stood at `4b32b39b7`: the reviewer's report
+proof and author evidence as they stood on 2026-09-18: the reviewer's report
 (verdict refutation-failed; seven low-severity findings, none load-bearing),
 the separate grader's grade (PASS; tier 1 asserted for L496 at that revision,
 conditional on L21, L497 and L498 standing at tier 1 without a stale mark at
 filing, which they do), the reviewer's five runnable legs with their outputs,
 and seven planted controls filed as diffs with their outputs. Its filing page
-names the subject revision and paths, quotes the verdict and the grade with
+names the subject by date and paths, quotes the verdict and the grade with
 its conditions, identifies the reviewer and the grader by role and model,
 records the dependency rows as read and as live, gives the rerun line and exit
 code of each leg and the controls' reconstruction line, and states the filing

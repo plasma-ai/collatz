@@ -135,13 +135,13 @@ one case analysis). Machine evidence green in quick and full modes. Coverage
 honesty: the semantic class sweep exhausts levels k <= 18 in full mode
 (k <= 12 quick); higher levels rest on the proved recursion plus the exact
 agreement of two structurally different DPs through k = 40. The whole
-statement survived an independent fresh-context refutation-charge review at
-revision `c031baa02` (reviewer: fresh-context session, Claude Fable 5.1;
+statement survived an independent fresh-context refutation-charge review as of
+2026-09-18T04:19:12Z (reviewer: fresh-context session, Claude Fable 5.1;
 verdict **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency rows read. The review
 re-derived the exact-remainder lift, the level-by-level injectivity and the
 jump characterization by hand, recomputed nu_m and the driving word for
@@ -164,26 +164,26 @@ hypothesis is implicit; the statement does not say which word a class
 carries. The grade's PASS is the tier-1 acceptance: this card cites the
 grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
 own. It applies to the statement field, [_proof.md](_proof.md) and
-`evidence/main.py` as they stand at `c031baa02`, which are the current
-text: `git diff c031baa02` on this folder shows only this card's tier line,
-`updated:` stamp and body, the `verify/` row and `updated:` stamp in
-`evidence/_index.md` and the added `evidence/verify/` record; the wording
-repairs the review recommends are open Roadmap items, each an edit to a
-reviewed byte disclosed here when made. This claim is promoted first in the
-order L47, L48, L498, L497, L115: the acceptances of the four claims that
-consume it are conditioned on this claim standing at tier 1, are filed after
-it in the same landing, and each of their cards records its place. Dependency
-reading: `depends_on: [L21]` is kept as a lineage declaration; the proof
-cites L21 once, in Step 4, as the source of the term never-dipped, which the
-statement defines inline, and the grader ruled L21 terminology and
-definitional material, not a load-bearing premise, so the acceptance holds
-whatever L21's tier; L21 read proved, tier 0, no stale mark, in the live
-ledger at `c031baa02` and at `ed04172cd`, where the record was filed, and
-reads tier 1 on the refutation review filed under its `evidence/verify/`. A
-preserved checker under L497's `evidence/verify/` re-derives clauses (i),
-(ii) and (iv) as inputs to that claim's second-route leg; it names L497 as
-its subject, covers no part of clause (iii), and is not a record for this
-claim. The
+`evidence/main.py` as they stood on 2026-09-18T04:19:12Z, which are the
+current text: since that date this folder has changed only in this card's tier
+line, `updated:` stamp and body, the `verify/` row and `updated:` stamp in
+`evidence/_index.md` and the added `evidence/verify/` record (checked on
+2026-10-03); the wording repairs the review recommends are open Roadmap items,
+each an edit to a reviewed byte disclosed here when made. This claim is
+promoted first in the order L47, L48, L498, L497, L115: the acceptances of the
+four claims that consume it are conditioned on this claim standing at tier 1,
+are filed after it in the same landing, and each of their cards records its
+place. Dependency reading: `depends_on: [L21]` is kept as a lineage
+declaration; the proof cites L21 once, in Step 4, as the source of the term
+never-dipped, which the statement defines inline, and the grader ruled L21
+terminology and definitional material, not a load-bearing premise, so the
+acceptance holds whatever L21's tier; L21 read proved, tier 0, no stale mark,
+in the live ledger as of 2026-09-18T04:19:12Z and as of 2026-09-18T08:06:37Z,
+when the record was filed, and reads tier 1 on the refutation review filed
+under its `evidence/verify/`. A preserved checker under L497's
+`evidence/verify/` re-derives clauses (i), (ii) and (iv) as inputs to that
+claim's second-route leg; it names L497 as its subject, covers no part of
+clause (iii), and is not a record for this claim. The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/semantic_depth/_index|semantic_depth]]
 door holds the deeper verification designs; the filed review ran its
 third-implementation design (a no-nu DP to k = 40), its off-by-one hunt (nu_m
@@ -206,7 +206,7 @@ for this claim in this tree.
   the M_0/M_1 recursion, the encoding bridge over Z (all odd b), and
   the exact per-level corollaries.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report with
+  the subject by date and paths, the fresh-context reviewer's report with
   its restatement, attacks and verdict refutation-failed, the reviewer's
   legs and planted-control harness with recorded outputs, and the grade
   PASS by a grader distinct from author and reviewer; first in the order

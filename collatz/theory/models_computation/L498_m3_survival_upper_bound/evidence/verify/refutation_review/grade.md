@@ -26,9 +26,9 @@ from the author and from the reviewer; given only this grading assignment.
   `collatz/theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- **Subject:** revision c031baa02 (full object
-  c031baa02d081bfea059f8ada763a69f98a3db02), read at a read-only worktree
-  of that revision (clean status, HEAD resolves to c031baa02). Paths:
+- **Subject:** the paths named below as of 2026-09-18, read at a read-only
+  worktree of the repository as it stood on that date (clean status).
+  Paths:
   `collatz/theory/models_computation/L498_m3_survival_upper_bound/_index.md`
   (statement field lines 16-40; Conventions 82-92; Scope 94-103),
   `.../L498_m3_survival_upper_bound/_proof.md` (95 lines),
@@ -39,7 +39,7 @@ from the author and from the reviewer; given only this grading assignment.
   `collatz/theory/models_computation/L48_b_blindness_theorem/_index.md`
   (statement field), `collatz/standing.md` rows L47, L48, L498.
 - **Law read:** `wiki/verification.md` (whole page) and `wiki/anatomy.md`
-  section "Tiers" (lines 280-322 at c031baa02).
+  section "Tiers" (lines 280-322 as of 2026-09-18).
 
 ## Grade
 
@@ -123,17 +123,18 @@ consumed row; no assignment defect on that count.
   card's Standing paragraph, which describes an earlier, unretained review
   ("re-derived the whole chain ... through k = 600 ... nothing refuted"). The
   reviewer disclosed this. Ruling: the paragraph is committed text of the
-  subject card at c031baa02, and the checklist item "Verifier quotations are
-  claims" obliges the reviewer to audit it (Finding 4 does). It is the same
-  claim's own card, not a sibling verdict, not private author narrative, and
-  it asserts no tier. I note that the reviewer's sweep bound k <= 600 matches
-  the paragraph's figure; whether chosen to test the paragraph's "12.5x"
-  sentence or by influence, the report's attack coverage is demonstrably its
-  own: the floor-equality lever at k = 19 and 84, the six planted defects,
-  the decorative-leg audit, the t < 1 direction control and the 306/485
-  probe appear nowhere in that paragraph. Independence stands.
+  subject card as of 2026-09-18, and the checklist item "Verifier quotations
+  are claims" obliges the reviewer to audit it (Finding 4 does). It is the
+  same claim's own card, not a sibling verdict, not private author narrative,
+  and it asserts no tier. I note that the reviewer's sweep bound k <= 600
+  matches the paragraph's figure; whether chosen to test the paragraph's
+  "12.5x" sentence or by influence, the report's attack coverage is
+  demonstrably its own: the floor-equality lever at k = 19 and 84, the six
+  planted defects, the decorative-leg audit, the t < 1 direction control and
+  the 306/485 probe appear nowhere in that paragraph. Independence stands.
 - **No delegation, no messages, subject unchanged:** as disclosed; the
-  worktree still resolves to c031baa02 with a clean status at grading time.
+  worktree still held the repository as it stood on 2026-09-18, with a
+  clean status, at grading time.
 
 ## Mathematical check (my own, not taken on trust)
 
@@ -192,8 +193,8 @@ Nothing false was found in the statement field, the proof, or the report.
 
 ## Dependency reading identified
 
-- **Live ledger at grading time** (the main checkout at HEAD c031baa02,
-  identical to the frozen revision): L47 proved, tier 0; L48
+- **Live ledger at grading time** (the main checkout holding the repository
+  as it stood on 2026-09-18, the frozen state): L47 proved, tier 0; L48
   proved, tier 0; L498 proved, tier 0; no `standing: stale` mark on any of
   the three cards. Sibling review reports for L47 and L48 exist in the same
   scratch batch but carry no filed grade yet.
@@ -224,7 +225,8 @@ refutation-charge whole-claim review with verdict refutation-failed is the
 tier-1 acceptance under `wiki/verification.md` (Independence and the
 assignment; Grading and claim standing) and `wiki/anatomy.md` (Tiers). The
 card records the tier citing this grade and asserts none of its own. The
-grader asserts no tier 2: no Lean declaration exists for L498 at c031baa02.
+grader asserts no tier 2: no Lean declaration exists for L498 as of
+2026-09-18.
 
 ## Conditions at filing
 
@@ -241,19 +243,19 @@ grader asserts no tier 2: no Lean declaration exists for L498 at c031baa02.
    `m2_dp_doubled_past_prefix.py`, the witness for Finding 3) with their
    transcript. The reviewer's reproduction leg is scratch until filed; a
    scratch-only implementation does not satisfy the recomputation
-   requirement. The record identifies its subject by revision c031baa02 and
-   the paths above, with no per-file hashes, and names reviewer and grader by
-   role and model only.
+   requirement. The record identifies its subject by its date, 2026-09-18,
+   and the paths above, with no per-file hashes, and names reviewer and
+   grader by role and model only.
 3. **Standing paragraph.** Replace the card's description of the earlier,
    unretained review with the retained record (Finding 4), citing the report
-   and grade by path and the subject by revision; update the Roadmap's tier-1
+   and grade by path and the subject by date; update the Roadmap's tier-1
    item in the same change.
 4. **Proof-page commentary.** Correct or qualify the sentence "So any strict
    improvement of the rate bound must re-consume prefix structure" in
    `_proof.md` (Finding 1), for example to the Roadmap's entropy-floor form.
-   The record states that the review examined the c031baa02 text; the
+   The record states that the review examined the text of 2026-09-18; the
    statement field and proof steps are unchanged by this repair.
 5. **Flagged, not required for the tier.** The two decorative evidence legs
    (Finding 2) and leg E's prefix-only anchoring (Finding 3) may be repaired
-   in a later change; if they are, the record keeps c031baa02 as the reviewed
-   revision.
+   in a later change; if they are, the record keeps the text of 2026-09-18 as
+   the reviewed subject.

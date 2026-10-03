@@ -92,9 +92,8 @@ clauses (1)-(2) author-recorded machine data whose harness is not
 held here. Recorded by the filing author (tier 0). The statement
 text was reworded to remove predecessor identifiers and stale
 standing glosses; its mathematical content is unchanged (the text
-before rewording is at revision
-`e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
-Consumer: L234's calibration face.
+before rewording is the one this path held on 2026-09-17; that
+text is not retained). Consumer: L234's calibration face.
 
 ## Roadmap
 

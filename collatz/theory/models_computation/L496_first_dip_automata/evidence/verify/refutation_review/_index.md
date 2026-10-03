@@ -1,17 +1,17 @@
 ---
 name: theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L496 at 4b32b39b7: the reviewer's
-  report (verdict refutation-failed; seven low-severity findings, none
-  load-bearing) with five runnable legs and seven planted controls, and the
-  separate grader's grade (PASS; the tier-1 acceptance, conditional on L21,
-  L497 and L498 standing at tier 1 at filing) with the grader's own
-  derivations, both by fresh-context sessions identified by role and model;
-  the record L496's tier 1 cites.
+  Refutation-charge whole-claim review of L496 as of 2026-09-18T14:25:53Z:
+  the reviewer's report (verdict refutation-failed; seven low-severity
+  findings, none load-bearing) with five runnable legs and seven planted
+  controls, and the separate grader's grade (PASS; the tier-1 acceptance,
+  conditional on L21, L497 and L498 standing at tier 1 at filing) with the
+  grader's own derivations, both by fresh-context sessions identified by
+  role and model; the record L496's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review
@@ -37,27 +37,27 @@ fresh-context session (Claude Fable 5.1): contract and independence checks,
 reruns of the author evidence, the reviewer's legs and the M10b and M1
 controls, and the grader's own derivations and code (the threshold algebra,
 the C13 identity and N_m from L497's definition, Myhill-Nerode lower bounds
-for the size tables); grade PASS, tier 1 for L496 at 4b32b39b7 under five
-conditions, none on the statement's truth; no tier 2.
+for the size tables); grade PASS, tier 1 for L496 as of 2026-09-18 under
+five conditions, none on the statement's truth; no tier 2.
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/indep_dfa.log|indep_dfa.log]]: ...
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/indep_dfa.py|indep_dfa.py]]: ...
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/planted/_index|planted/]]: The seven planted controls of the L496 review as unified diffs against the
-frozen evidence util/first_dip.py at 4b32b39b7, each with its recorded
+frozen evidence util/first_dip.py as of 2026-09-18, each with its recorded
 full-mode output and liveness comparison: one-place edits to the ray
 threshold, the high-part lower bound, the piece bound, the merge-to-all
 test, the "v' must be 0" state and two level-18 ray thresholds -- three
 caught (exit 1), four uncaught (exit 0) and dead in range.
 
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L496 at 4b32b39b7 by a fresh-context
-session (Claude Fable 5.1): eleven attacks, five runnable exact-arithmetic
-legs (survivor tables from L497's definition, an independent construction
-of all 48 minimal automata, the route-2 comparison, C11's integer-level
-content, a liveness test for planted controls) and seven planted controls;
-verdict refutation-failed, seven low-severity findings, none load-bearing;
-premises L21, L497 and L498 tier 1 at 4b32b39b7.
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L496 as of 2026-09-18 by a
+fresh-context session (Claude Fable 5.1): eleven attacks, five runnable
+exact-arithmetic legs (survivor tables from L497's definition, an
+independent construction of all 48 minimal automata, the route-2 comparison,
+C11's integer-level content, a liveness test for planted controls) and seven
+planted controls; verdict refutation-failed, seven low-severity findings,
+none load-bearing; premises L21, L497 and L498 then at tier 1.
 
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/survivors.log|survivors.log]]: ...
 
@@ -65,9 +65,8 @@ premises L21, L497 and L498 tier 1 at 4b32b39b7.
 
 ***
 
-**Subject.** L496 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
-of these paths: the `statement:` field of
+**Subject.** L496 as of 2026-09-18T14:25:53Z, read from a frozen extraction of
+these paths: the `statement:` field of
 `collatz/theory/models_computation/L496_first_dip_automata/_index.md` with
 the card's Conventions paragraph and scope sentences (`statement.md`; the card
 itself was not opened); `_proof.md`; `evidence/_index.md`; `evidence/main.py`;
@@ -77,16 +76,17 @@ of `collatz/theory/models_computation/L21_fixed_level_obstruction/_index.md`,
 and `collatz/theory/models_computation/L498_m3_survival_upper_bound/_index.md`,
 the three declared premises (`premises/L21_statement.md`,
 `premises/L497_statement.md`, `premises/L498_statement.md`); and the L21, L497
-and L498 rows of `collatz/standing.md` at `4b32b39b7` (`standing_rows.md`);
-with, as required input, `tools/__init__.py` and `tools/core/harness.py` at
-the same revision (`Checker` and `evidence_parser`, the definitions the
-evidence imports) and `wiki/verification.md` and the Tiers section of
-`wiki/anatomy.md` as the contract. The grader confirmed the extraction's
-`_proof.md`, `evidence/main.py`, `evidence/util/dfa.py` and
-`evidence/util/first_dip.py` byte-identical to the worktree copies at
-`4b32b39b7`, and its `evidence/_index.md` the worktree file with the `verify/`
-link row removed, the cut the contract requires. The extraction is not
-retained, the subject being `git show 4b32b39b7:<path>`; that removed row is
+and L498 rows of `collatz/standing.md` as of 2026-09-18T14:25:53Z
+(`standing_rows.md`); with, as required input, `tools/__init__.py` and
+`tools/core/harness.py` at the same revision (`Checker` and `evidence_parser`,
+the definitions the evidence imports) and `wiki/verification.md` and the Tiers
+section of `wiki/anatomy.md` as the contract. The grader confirmed the
+extraction's `_proof.md`, `evidence/main.py`, `evidence/util/dfa.py` and
+`evidence/util/first_dip.py` byte-identical to the worktree copies as of
+2026-09-18T14:25:53Z, and its `evidence/_index.md` the worktree file with the
+`verify/` link row removed, the cut the contract requires. The extraction is
+not retained, the subject being the named paths as they stood on
+2026-09-18T14:25:53Z (no copy of that date is retained); that removed row is
 the one redaction inside a supplied file, and neither the report nor the grade
 records a preparer note. `evidence/verify/` (the second-route checker of an
 earlier pass) and the card's Scope and standing, Roadmap, Next and Research
@@ -176,13 +176,14 @@ verified findings 1, 2, 4, 5 and 6 against the code and the premise
 statements, and reran the M10b and M1 controls (M10b also perturbs (3,-1),
 where the C12 oracle catches it, which does not change finding 1's point). It
 graded the report **PASS**: the verdict refutation-failed is warranted. The
-grade asserts **tier 1 for L496 at `4b32b39b7`** under five conditions, none
-concerning the truth of the statement (L21, L497 and L498 at tier 1 without a
-stale mark at filing, the tier assertion governed by that condition; the
-durable record with the import paths repointed and no machine-local paths or
-per-file hashes; the card's standing citing the grade and asserting no tier
-of its own; the seven findings disclosed as non-load-bearing, their suggested
-repairs separate changes; scope); no tier 2, L496 having no Lean declaration.
+grade asserts **tier 1 for L496 as of 2026-09-18T14:25:53Z** under five
+conditions, none concerning the truth of the statement (L21, L497 and L498 at
+tier 1 without a stale mark at filing, the tier assertion governed by that
+condition; the durable record with the import paths repointed and no
+machine-local paths or per-file hashes; the card's standing citing the grade
+and asserting no tier of its own; the seven findings disclosed as
+non-load-bearing, their suggested repairs separate changes; scope); no tier 2,
+L496 having no Lean declaration.
 
 **Rulings on the findings.** The grade classes findings 1, 2 and 6 as
 evidence coverage, 3 and 7 as exposition and 4 and 5 as wording precision;
@@ -204,36 +205,37 @@ with directory listings; is not the author of any subject file and had no
 prior context on L496; ran no tree search, received no messages, delegated
 nothing, and wrote nothing under the worktree (the author's evidence was
 mutated only in scratch copies). The grader was spawned separately with only
-its assignment; it read the report, the extraction, the worktree at
-`4b32b39b7` including the card's Scope and standing paragraph for the content
-test (the grader is not blind), the reviewer's scripts and mutated copies,
-and wrote only the grade; its own derivation code is not retained, the grade
-recording what it computed. The preparer's removals from the reviewer's
-subject are the card body beyond the statement field, its Conventions
-paragraph and scope sentences (Significance, Area frame, How to verify, the
-standing part of Scope and standing, Roadmap, Next and Research), the
-front-matter tier, the `verify/` link row of `evidence/_index.md`, and the
-`evidence/verify/` folder. Exposure: none disclosed, none found by the
-grader's content test -- the earlier pass's three construction routes,
-Myhill-Nerode certificates, horizon push to j = 20 and j = 14, 80-bit randoms
-and three planted mutations appear nowhere in the report, and the report's
-external facts (N3(20) = 27,328; L21's (3,+1) scope; L497/L498's definition
-of N_m) are all in the supplied premise statements. No materiality ruling
-was needed.
+its assignment; it read the report, the extraction, the worktree of the
+repository as it stood on 2026-09-18T14:25:53Z including the card's Scope and
+standing paragraph for the content test (the grader is not blind), the
+reviewer's scripts and mutated copies, and wrote only the grade; its own
+derivation code is not retained, the grade recording what it computed. The
+preparer's removals from the reviewer's subject are the card body beyond the
+statement field, its Conventions paragraph and scope sentences (Significance,
+Area frame, How to verify, the standing part of Scope and standing, Roadmap,
+Next and Research), the front-matter tier, the `verify/` link row of
+`evidence/_index.md`, and the `evidence/verify/` folder. Exposure: none
+disclosed, none found by the grader's content test -- the earlier pass's
+three construction routes, Myhill-Nerode certificates, horizon push to j = 20
+and j = 14, 80-bit randoms and three planted mutations appear nowhere in the
+report, and the report's external facts (N3(20) = 27,328; L21's (3,+1) scope;
+L497/L498's definition of N_m) are all in the supplied premise statements. No
+materiality ruling was needed.
 
 **Dependency rows.** `depends_on: [L21, L497, L498]`. As read: the report
-read `standing_rows.md` at `4b32b39b7`, where L21, L497 and L498 are
-`proved`, tier 1, with no `standing: stale` mark, and L496 `proved`, tier 0;
-the grader read the live ledger at `4b32b39b7` and at `13fd3be16`, which
-read the same. As live at this filing: `collatz/standing.md` at `33f4df229`,
-the tip this filing builds on, reads
+read `standing_rows.md` as of 2026-09-18T14:25:53Z, where L21, L497 and L498
+are `proved`, tier 1, with no `standing: stale` mark, and L496 `proved`, tier
+0; the grader read the live ledger as of 2026-09-18T14:25:53Z and as of
+2026-09-18T19:46:23Z, which read the same. As live at this filing:
+`collatz/standing.md` as of 2026-09-18T20:53:20Z, the tip this filing builds
+on, reads
 `| L21 | fixed level obstruction | models_computation | proved | 1 |  |`,
 `| L497 | m3 survival growth floor | models_computation | proved | 1 |  |` and
 `| L498 | m3 survival upper bound | models_computation | proved | 1 |  |`, so
 the grade's first condition is met. Order: each premise stood at tier 1
 before this filing -- L497 and L498 on their records at
 `evidence/verify/refutation_review/`, L21 on its record at
-`evidence/verify/refutation_review/` filed at `4b32b39b7` -- so no
+`evidence/verify/refutation_review/` filed on 2026-09-18T14:25:53Z -- so no
 acceptance filed together with this one is behind them. Classification: L21
 is consumed as attribution of the class-level Beatty mechanism only ("cited,
 not re-proved"; its (i) and (iii) not consumed; not load-bearing for any
@@ -256,10 +258,9 @@ and the tier the card records follows the grade's condition.
 **Reviewed bytes.** The acceptance covers the `statement:` field, the
 Conventions paragraph and the scope sentences of `_index.md`, `_proof.md`,
 `evidence/_index.md` (less its `verify/` row), `evidence/main.py`,
-`evidence/util/dfa.py` and `evidence/util/first_dip.py` of L496 exactly as at
-`4b32b39b7`:
-`git diff 4b32b39b7 HEAD -- collatz/theory/models_computation/L496_first_dip_automata`
-was empty before this filing. This filing changes no reviewed byte: it changes
+`evidence/util/dfa.py` and `evidence/util/first_dip.py` of L496 exactly as
+they stood on 2026-09-18T14:25:53Z: the L496 folder was byte-identical to that
+text before this filing. This filing changes no reviewed byte: it changes
 the card's `tier:` line, `updated:` stamp and body (the standing part of the
 Scope and standing paragraph and the Roadmap), rewrites the `verify/` page's
 description and adds its standing paragraph, and adds this folder (whose link
@@ -271,7 +272,7 @@ parenthetical; an exact description of the C10c pair set; a mutation leg that
 can fail; softer "whole pipeline" and "certify the semantics" wording in the
 proof) are not made; each is an edit to a reviewed byte, and when one is made
 the card's standing line must say that the current text differs from the
-reviewed text at `4b32b39b7` and by exactly what.
+reviewed text of 2026-09-18T14:25:53Z and by exactly what.
 
 **Legs.** `survivors.py` is the reviewer's recomputation of N_3(1..20) and
 N_5(1..18) from L497's survival definition by a parity-word DP, compared with
@@ -330,37 +331,37 @@ diffs on
 [[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review/planted/_index|the
 planted/ page]], each with its full-mode output and its liveness comparison
 on the three rigs recorded at this filing and the reconstruction line
-(`git show 4b32b39b7:<path>` for `main.py` and the two `util/` modules into
-an empty folder, `patch -p1`, then `PYTHONPATH=<repository root> python3
-main.py` and `compare_mutant.py` on the folder). At this filing every
-control, reconstructed by that line, was byte-identical to the reviewer's
-mutated copy and gave the outcome the report states: M1 and M3 caught (5 of
-26 checks each), M2, M5, M8 and M10 uncaught (26 checks pass) and dead in
-range on all three rigs, and M10b live at level 18 (F_18 at (3,+1) differs
-at n = 131,311 and its minimal size becomes 573) and caught by 3 of 26 checks
--- the (3,+1) size table, the `|B_18|min = 645` line, and the (3,-1) C12
-oracle the grade's section 3 names.
+(the frozen `main.py` and the two `util/` modules, as they stood on
+2026-09-18T14:25:53Z, copied into an empty folder, `patch -p1`, then
+`PYTHONPATH=<repository root> python3 main.py` and `compare_mutant.py` on the
+folder). At this filing every control, reconstructed by that line, was
+byte-identical to the reviewer's mutated copy and gave the outcome the report
+states: M1 and M3 caught (5 of 26 checks each), M2, M5, M8 and M10 uncaught
+(26 checks pass) and dead in range on all three rigs, and M10b live at level
+18 (F_18 at (3,+1) differs at n = 131,311 and its minimal size becomes 573)
+and caught by 3 of 26 checks -- the (3,+1) size table, the `|B_18|min = 645`
+line, and the (3,-1) C12 oracle the grade's section 3 names.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `4b32b39b7` under the
-full report contract: restatement, a checklist with every mode and pattern
-(the Collatz-specific 2-adic item included) given a verdict, three re-derived
-weakest steps (the threshold boundaries, the high-part comparator, the C13
-identity), the strongest attack (the full independent reconstruction of all
-48 automata combined with the M10b control), the dependency reading, and
-eleven attacks with runnable legs and planted controls. The grade's PASS is
-the tier-1 acceptance of the whole statement field at `4b32b39b7` under the
-listed paths, with the horizons K = 18/18/12 as the statement boundary and
-nothing uniform in j. Its finite checks stop where the report's Limitations
-say: the exhaustive oracle at 65,536 (m = 3) and 4,096 (m = 5), targeted
-probes over 2,000 sampled classes per level above level 12, the boundary
-audit over 8,000 sampled classes per level at levels 15-18; the recorded
-witness integers were not reviewed beyond the evidence's own bit-length and
-sigma checks (the scope sentence excludes them from the statement); L21
-(ii)'s truth was not re-examined (not load-bearing here). `evidence/verify/`
-and the earlier ungraded pass whose checker it retains were outside the
-subject and confer nothing. Timing figures are one machine's. It asserts no
-tier 2.
+review of the statement, proof and author evidence as of 2026-09-18T14:25:53Z
+under the full report contract: restatement, a checklist with every mode and
+pattern (the Collatz-specific 2-adic item included) given a verdict, three
+re-derived weakest steps (the threshold boundaries, the high-part comparator,
+the C13 identity), the strongest attack (the full independent reconstruction
+of all 48 automata combined with the M10b control), the dependency reading,
+and eleven attacks with runnable legs and planted controls. The grade's PASS
+is the tier-1 acceptance of the whole statement field as of
+2026-09-18T14:25:53Z under the listed paths, with the horizons K = 18/18/12
+as the statement boundary and nothing uniform in j. Its finite checks stop
+where the report's Limitations say: the exhaustive oracle at 65,536 (m = 3)
+and 4,096 (m = 5), targeted probes over 2,000 sampled classes per level above
+level 12, the boundary audit over 8,000 sampled classes per level at levels
+15-18; the recorded witness integers were not reviewed beyond the evidence's
+own bit-length and sigma checks (the scope sentence excludes them from the
+statement); L21 (ii)'s truth was not re-examined (not load-bearing here).
+`evidence/verify/` and the earlier ungraded pass whose checker it retains
+were outside the subject and confer nothing. Timing figures are one
+machine's. It asserts no tier 2.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended. Inside the report's Subject
@@ -383,8 +384,8 @@ staged for filing, each the extraction's `evidence/` folder without
 `main.py`: its cut `evidence/_index.md`, `util/dfa.py` unchanged and
 `util/first_dip.py` mutated -- are filed as the seven unified diffs of
 `util/first_dip.py` under `planted/`, each checked at this filing to
-reconstruct the copy byte for byte from `git show 4b32b39b7:<path>`; the
-copies are not retained. The logs beside the legs and the controls were
-recorded at this filing as described above. Not retained: the extraction
-folder, the mutated copies and the grader's derivation code. Reviewer and
-grader are identified by role and model only.
+reconstruct the copy byte for byte from the frozen files as they stood on
+2026-09-18T14:25:53Z; the copies are not retained. The logs beside the legs
+and the controls were recorded at this filing as described above. Not
+retained: the extraction folder, the mutated copies and the grader's
+derivation code. Reviewer and grader are identified by role and model only.

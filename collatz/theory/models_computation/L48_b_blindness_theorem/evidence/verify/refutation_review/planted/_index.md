@@ -2,7 +2,7 @@
 name: theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/planted
 desc: |
   The five planted controls of the L48 review (report attack 12), each a
-  one-line edit of the frozen evidence/main.py at c031baa02 filed as a
+  one-line edit of the frozen evidence/main.py as of 2026-09-18 filed as a
   unified diff with the reviewer's --quick transcript: identity in place of
   the negation involution, dip comparison flipped, cycle seed 3 in place of
   5, no sign flip of b in the conjugation leg, sign error in the b = -1 rho
@@ -41,17 +41,18 @@ updated: 2026-09-18T07:10:00Z
 
 The five planted controls are the reviewer's (report attack 12; grade
 section 3): one-line edits of the author evidence `evidence/main.py` as
-frozen at `c031baa02`, each run in `--quick` mode with the repository root
+frozen on 2026-09-18, each run in `--quick` mode with the repository root
 on `PYTHONPATH`. Each `.patch` is the unified diff of the reviewer's copy
 against the frozen file, so that the control is reconstructed rather than
 stored as a second copy of the harness; each `.out` is the reviewer's
-transcript of that run. The frozen `evidence/main.py` is unchanged at this
-filing (`git diff c031baa02 -- <path>` empty), so a patch applies to the
-current file as well. To reconstruct and run one control, from a scratch
-directory with the repository root as `$ROOT`:
+transcript of that run. The frozen `evidence/main.py` was unchanged at
+this filing and is still byte-identical to its text of 2026-09-18 on
+2026-10-03, so a patch applies to the current file as well. To reconstruct
+and run one control, from a scratch directory with the repository root as
+`$ROOT`:
 
 ```sh
-git -C "$ROOT" show c031baa02:collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py > main.py
+cp "$ROOT"/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py main.py
 patch main.py < "$ROOT"/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/planted/m1_identity.patch
 PYTHONPATH="$ROOT" python3 main.py --quick
 ```

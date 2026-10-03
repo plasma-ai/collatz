@@ -180,10 +180,10 @@ quick and full modes. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page; the
 premise L115 reads tier 1 in the live ledger on the refutation review
 filed under its `evidence/verify/refutation_review_3/` (it
-read tier 0 at f75ee811c), and L494 is consumed at the standing on
-its own card. L115's statement changed at 609646933 -- clause (ii)'s
-upper implication, refuted-as-stated over num/den > 2 by the review
-recorded under
+read tier 0 as of 2026-09-18T06:56:03Z), and L494 is consumed at the
+standing on its own card. L115's statement changed on
+2026-09-18T02:48:12Z -- clause (ii)'s upper implication,
+refuted-as-stated over num/den > 2 by the review recorded under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review/_index|L115's
 evidence/verify/refutation_review/]], is narrowed to
 1 < num/den <= 2 -- and the certified bracket rows this card carries
@@ -204,17 +204,17 @@ extensions (interpolating rungs E = 11..15 on both flagships and a
 two precision notes (bracket data carried on the statement surface;
 the quick-mode smoke rung) are folded in. The review's checker
 `l435.py` is preserved verbatim, with the engine `l434.py` it
-imports (its checks unedited; one comment banner reworded at
-e5da114b8), under
+imports (its checks unedited; one comment banner reworded on
+2026-09-17), under
 [[theory/models_computation/L495_truncated_spectral_ladder/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg covering clauses (i)-(v) and the two extensions,
 with the disclosed defect in its mutation phase; the placement-row
 re-check of clause (vi) is described here only. The leg carries no
 report, grade or subject revision, so it confers no tier: no
 verification record of an independent review of this claim is
-retained in this repository. At a9fa24a6a the card read tier 1 on
-that description alone. No Lean declaration exists for this claim
-in this tree.
+retained in this repository. As of 2026-09-18T00:26:09Z the card read
+tier 1 on that description alone. No Lean declaration exists for this
+claim in this tree.
 
 ## Roadmap
 

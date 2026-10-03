@@ -501,15 +501,16 @@ read tier 1 in the live ledger on refutation reviews filed under
 their `evidence/verify/` (L20, L21, L22, L47, L48, L68, L115, L496,
 L497 and L498; L68's is `refutation_review_2/`, the fresh
 blind review of its repaired statement) and thirty-two read tier 0.
-Forty held tier 1 until 5155ab64 lowered the cards whose retained
-evidence did not warrant it; eight more (L20, L68, L69, L114, L129,
-L137, L493 and L496) read tier 1 at 6c1c2eefb and were lowered at
-a9fa24a6a for want of a retained record of their own; the last three
+Forty held tier 1 until 2026-09-17T20:31:07Z, when the cards whose
+retained evidence did not warrant it were lowered; eight more (L20,
+L68, L69, L114, L129, L137, L493 and L496) read tier 1 as of
+2026-09-17T23:05:53Z and were lowered on 2026-09-18T00:26:09Z for want
+of a retained record of their own; the last three
 ([[theory/models_computation/L494_cf_spectral_family/_index|L494]],
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495]],
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]])
-read tier 1 at a9fa24a6a and were lowered for want of a retained
-record of their own, each keeping its reviewer's checker under
+read tier 1 as of 2026-09-18T00:26:09Z and were lowered for want of a
+retained record of their own, each keeping its reviewer's checker under
 `evidence/verify/` as a leg without a report or grade; L20, L68,
 L496 and L497 have since returned to tier 1 on filed reviews. Two of
 the tier-0 rows
@@ -532,8 +533,9 @@ claim's Standing describes that full ledger as card prose, not a
 retained record
 ([[theory/models_computation/L68_congruence_covering_partition/_index|L68]];
 the graded reviews that followed — the refutation of its (3, -1)
-piece-inventory clause at 4b32b39b7 and the acceptance of the
-repaired statement at 5d7790ed9 — are the retained records under its
+piece-inventory clause on 2026-09-18T14:25:53Z (`refutation_review/`)
+and the acceptance of the repaired statement on 2026-09-19
+(`refutation_review_2/`) — are the retained records under its
 `evidence/verify/`).
 Eleven claims additionally preserve their verifier's independent
 machinery under `evidence/verify/` — maintained, never re-derived,
@@ -541,7 +543,7 @@ per the corpus law — frozen harnesses, re-run at the ceremonies that
 touch their claim; a harness alone confers no tier. The other three
 of the forty were reviewed under a residue-verifier charge to refute
 — each review returned not refuted with zero findings — and read
-tier 0 since 5155ab64:
+tier 0 since 2026-09-17T20:31:07Z:
 [[theory/models_computation/L42_cousin_kill_rig/_index|L42]],
 [[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|L90]],
 and

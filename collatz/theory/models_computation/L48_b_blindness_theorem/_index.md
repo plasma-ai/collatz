@@ -144,7 +144,7 @@ threshold vacuity. Machine evidence green in quick and full modes.
 The consequence clause of (iii) is a meta-statement about what
 survival-derived proofs can establish, not an orbit statement; it is
 stated as such. Tier 1 on a filed record: the whole statement, proof
-and evidence at revision c031baa02 were reviewed by an independent
+and evidence as of 2026-09-18 were reviewed by an independent
 fresh-context refutation-charge review (reviewer: fresh-context
 session, Claude Fable 5.1), verdict **refutation-failed** -- every
 mathematical sentence of (i), (ii) and (iii) survived re-derivation
@@ -197,7 +197,7 @@ k = 2..13. No Lean declaration exists for this claim in this tree.
   disjointness, and the honest-consequence fence with the
   threshold-layer vacuity argument.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` --
-  the subject revision and paths, the fresh-context reviewer's report
+  the subject by date and paths, the fresh-context reviewer's report
   with its restatement, attacks and verdict refutation-failed, the
   reviewer's legs and planted controls with recorded outputs, the
   grader's spot-check, and the grade PASS by a grader distinct from

@@ -164,9 +164,9 @@ door. Its one precision note (the L48 b-blindness citation missing from
 depends_on) is folded in. No record of that pass (subject revision, scope,
 verdict, grade) is retained; both dependencies, L47 and L48, read tier 1 in the
 live ledger, each on the refutation review filed under its own
-`evidence/verify/refutation_review/` (both read tier 0 at f75ee811c).
-At a9fa24a6a the card read tier 1 on that description alone. No Lean
-declaration exists for this claim in this tree.
+`evidence/verify/refutation_review/` (both read tier 0 as of
+2026-09-18T06:56:03Z). As of 2026-09-18T00:26:09Z the card read tier 1 on that
+description alone. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 

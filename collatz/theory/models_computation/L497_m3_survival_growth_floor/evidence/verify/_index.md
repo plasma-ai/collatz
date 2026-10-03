@@ -3,15 +3,15 @@ name: theory/models_computation/L497_m3_survival_growth_floor/evidence/verify
 desc: |
   Independent verification records for L497: refutation_review/
   holds the graded fresh-context refutation-charge review of the whole
-  claim at c031baa02 (verdict refutation-failed; grade PASS, tier 1 in
-  force in the order L47, L48, L498, L497), the record L497's tier 1
-  cites; beside it, the earlier second-route checker iv_l437.py with
-  iv_survival.py and N_counts.json, a leg without a report or grade
-  (run.py; exit 0 = all legs pass, ~5 s).
+  claim as of 2026-09-18 (verdict refutation-failed; grade PASS, tier
+  1 in force in the order L47, L48, L498, L497), the record L497's
+  tier 1 cites; beside it, the earlier second-route checker iv_l437.py
+  with iv_survival.py and N_counts.json, a leg without a report or
+  grade (run.py; exit 0 = all legs pass, ~5 s).
 tags: []
 sources: []
 created: 2026-07-23T18:20:00Z
-updated: 2026-09-18T08:06:15Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L497_m3_survival_growth_floor/evidence/verify
@@ -24,8 +24,8 @@ updated: 2026-09-18T08:06:15Z
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/iv_survival.py|iv_survival.py]]: ...
 
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L497 at c031baa02
-from a frozen extraction: the reviewer's report (verdict
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L497 as of
+2026-09-18 from a frozen extraction: the reviewer's report (verdict
 refutation-failed; five findings, none a counterexample or an unproved
 load-bearing step) with eight scripts, a planted-controls runner and
 eighteen mutants (fifteen trip the author evidence, three equivalent
@@ -39,10 +39,10 @@ L498, L497).
 
 **Records.** `refutation_review/` is the record of the graded
 fresh-context refutation-charge review of the whole statement, proof and
-author evidence as they stood at `c031baa02`: verdict refutation-failed,
+author evidence as they stood on 2026-09-18: verdict refutation-failed,
 grade PASS with tier 1 asserted on the condition that L47 and L498 stand
 at tier 1 first, met at its landing in the order L47, L48, L498, L497.
-Its filing page names the subject revision and paths, quotes the verdict
+Its filing page names the subject by date and paths, quotes the verdict
 and the grade, identifies the reviewer and the grader by role and model,
 records the extraction's exposure of card-body sections and the grader's
 ruling that it was immaterial, the dependency rows as the report read

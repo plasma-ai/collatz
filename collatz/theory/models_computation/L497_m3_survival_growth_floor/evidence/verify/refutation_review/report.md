@@ -2,7 +2,7 @@
 name: theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/refutation_review/report
 title: L497 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L497 at revision c031baa02 by a
+  Refutation-charge whole-claim review of L497 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the breakpoint partition, the
   block rule, shift monotonicity, the chaining step and the exponent
   algebra re-derived; blocks, certificate constants and floors to k = 720
@@ -27,20 +27,18 @@ and passes under the prospective one; see (e).
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts
   are in the Independence section below.
-- Frozen subject revision: `c031baa02` (full id
-  `c031baa02d081bfea059f8ada763a69f98a3db02`), read from a read-only
-  worktree of that revision, checked out at exactly this commit; the
-  commit resolves.
-- Extraction folder read: the frozen extraction of L497 at `c031baa02`,
-  holding `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `premises/L47_statement.md`,
-  `premises/L48_statement.md`, `premises/L498_statement.md`,
-  `standing_rows.md`.
+- Frozen subject: the paths named below as of 2026-09-18, read from
+  a read-only worktree of the repository as it stood on that date.
+- Extraction folder read: the frozen extraction of L497 as of
+  2026-09-18, holding `statement.md`, `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`,
+  `premises/L47_statement.md`, `premises/L48_statement.md`,
+  `premises/L498_statement.md`, `standing_rows.md`.
 - Repository-relative paths the extraction was taken from, as the
   files name them:
   - `collatz/theory/models_computation/L497_m3_survival_growth_floor/_index.md`,
     statement field (card lines 14-44; `statement.md` says "L497
-    statement field (frozen at c031baa02)", status proved, tier 0,
+    statement field (frozen on 2026-09-18)", status proved, tier 0,
     depends_on L47, L48, L498) and the Conventions and Scope paragraphs
     (card lines 87-126). The extraction also carried the card's Area
     frame, How to verify, Standing, Roadmap and Research paragraphs.
@@ -50,14 +48,14 @@ and passes under the prospective one; see (e).
   - `collatz/theory/models_computation/L497_m3_survival_growth_floor/evidence/_index.md`
     and `.../evidence/main.py` (305 lines; imports `Checker` and
     `evidence_parser` from `tools`).
-  - Premise statement fields, frozen at `c031baa02`: L47
+  - Premise statement fields, frozen on 2026-09-18: L47
     (`theory/models_computation/L47_survival_sturmian_cocycle`), L48
     (`theory/models_computation/L48_b_blindness_theorem`), L498
     (`theory/models_computation/L498_m3_survival_upper_bound`).
-  - `collatz/standing.md` rows for L47, L48, L497, L498 at `c031baa02`.
+  - `collatz/standing.md` rows for L47, L48, L497, L498 as of 2026-09-18.
 - Frozen subject unchanged: `_proof.md`, `evidence/_index.md` and
-  `evidence/main.py` in the extraction are byte-identical to
-  `git show c031baa02:<path>` (compared by exit status only). The
+  `evidence/main.py` in the extraction are byte-identical to the files
+  as they stood on 2026-09-18 (compared by exit status only). The
   statement body in `statement.md` equals card lines 14-44 after
   whitespace normalization and removal of the 13-character YAML key
   that opens line 14; the Conventions and Scope block equals card lines
@@ -119,10 +117,10 @@ and passes under the prospective one; see (e).
   80-175) and `tools/core/maps.py` (lines 95-125) for the definitions
   `class_word` and `t_step` used in one probe, and a grep of the
   function names in `tools/core/words.py`, `exactlog.py`, `maps.py`.
-  Git commands used: `git rev-parse HEAD`, `git status`,
-  `git cat-file -e c031baa02`, `git ls-tree` of the evidence folder,
-  and `git show c031baa02:<path>` piped into equality tests whose only
-  output was identical/differ (the paths named above). No other file in
+  Git commands used: `git rev-parse HEAD`, `git status`, `git cat-file -e`
+  on the pin, `git ls-tree` of the evidence folder, and `git show` of the
+  paths named above as they stood on 2026-09-18, piped into equality
+  tests whose only output was identical/differ. No other file in
   the worktree or in the main checkout was opened; no tree search was
   run.
 - Exposure to disclose. (1) `statement.md` in the extraction contained,
@@ -242,9 +240,9 @@ Named patterns:
 - A composition inherits its unproved premises: the proof consumes
   L47 (ii) (transfer matrices and base vector), L47 (iii) (the class
   reading in the statement), and L498 (b),(c) in (iv), all at tier 0
-  at `c031baa02`. I checked that the proof uses nothing beyond what
-  those statements state. Reported under (e); not a mathematical
-  defect.
+  as of 2026-09-18. I checked that the proof uses nothing beyond
+  what those statements state. Reported under (e); not a
+  mathematical defect.
 - Reproducibility notes are claims: PASS. 29/29 in both modes; wall
   times 0.16 s and 6.4 s against "~0.10 s" and "~7.0 s"; "No floats
   appear anywhere in this folder" holds for `main.py` (no float
@@ -359,8 +357,8 @@ k = 1..720 at both rigs.
 
 ## (e) Dependencies
 
-Standing rows read (from `standing_rows.md`, `collatz/standing.md` at
-`c031baa02`): L47 proved, tier 0; L48 proved, tier 0; L498 proved,
+Standing rows read (from `standing_rows.md`, `collatz/standing.md` as
+of 2026-09-18): L47 proved, tier 0; L48 proved, tier 0; L498 proved,
 tier 0; L497 itself proved, tier 0. No `standing: stale` mark on any of
 them. I could not read the live ledger (outside the read set); the
 grader must re-read at filing.
@@ -395,7 +393,7 @@ Consumption, derived from the frozen bytes:
 
 Readings:
 
-- **Current reading (ledger at c031baa02):** L47 and L498 are
+- **Current reading (ledger as of 2026-09-18):** L47 and L498 are
   load-bearing citations at tier 0, so part (e) **fails** under the
   contract ("a tier-0 load-bearing citation fails the audit"). L48 is
   the same if counted.
@@ -574,7 +572,7 @@ windows cell by cell.
    unaffected (1.9 < 1.90525 < 1.91).
 5. **Dependency standing; load-bearing for the tier, not for the
    mathematics.** L47 (ii),(iii) and L498 (b),(c) are consumed
-   outright and read tier 0 at `c031baa02`; L48 is a scope remark
+   outright and read tier 0 as of 2026-09-18; L48 is a scope remark
    whose content is covered by L47 (iii) and the b-free definitions.
    Part (e) fails under the current reading and passes once their
    acceptances are in force (see (e)).
@@ -587,13 +585,13 @@ of the proof.
 **refutation-failed.** Clauses (i)-(iv) survived every attack above;
 the four textual findings are repairable in place without changing the
 statement. The (e) qualification stands as recorded: under the ledger
-at `c031baa02` this report does not by itself warrant tier 1 because
+as of 2026-09-18 this report does not by itself warrant tier 1 because
 L47 and L498 read tier 0; under the prospective reading it does.
 
 ## Limitations
 
 - The live ledger was outside my read set; dependency standing is
-  read from `standing_rows.md` at `c031baa02` only.
+  read from `standing_rows.md` as of 2026-09-18 only.
 - `evidence/verify/` was excluded; I cannot check the card's Standing
   description of the prior checker, nor the Conventions sentence "No
   floats appear anywhere in this folder" beyond `main.py`.

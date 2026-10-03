@@ -2,7 +2,7 @@
 name: theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/report
 title: L47 whole-claim review (refutation charge)
 desc: |
-  Refutation-charge whole-claim review of L47 at revision c031baa02 by a
+  Refutation-charge whole-claim review of L47 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the encoding bridge and the jump
   characterization re-derived by hand, nu_m and the Sturmian word recomputed
   for every odd m <= 101, the cocycle recomputed by three routes, a
@@ -25,21 +25,19 @@ Verdict: **refutation-failed** (written in full; the claim survived).
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts
   are in the final section.
-- Frozen subject revision: `c031baa02`
-  (`c031baa02d081bfea059f8ada763a69f98a3db02`), which resolves as a commit
-  in the read-only worktree used; the worktree HEAD is that commit and its
-  working tree is clean.
-- Frozen extraction folder: the frozen extraction of L47 at `c031baa02`.
+- Frozen subject: the paths named below as of 2026-09-18, read in a
+  read-only worktree of the repository as it stood on that date, with a
+  clean working tree.
+- Frozen extraction folder: the frozen extraction of L47 as of 2026-09-18.
   Its files and the repository-relative paths they were taken from, as the
   files name them:
   - `statement.md`: the statement field of
     `collatz/theory/models_computation/L47_survival_sturmian_cocycle/_index.md`
     (lines 15-46 at the pin; header reads status proved, tier 0,
     depends_on ['L21']; no conventions paragraph exists, the statement
-    carries its conventions). Checked against
-    `git show c031baa02:<path> | sed -n '15,46p'`: identical after
-    whitespace normalization; the only difference is the YAML key line
-    `statement: |` itself.
+    carries its conventions). Checked against lines 15-46 of the file as it
+    stood on 2026-09-18: identical after whitespace normalization; the only
+    difference is the YAML key line `statement: |` itself.
   - `_proof.md`:
     `collatz/theory/models_computation/L47_survival_sturmian_cocycle/_proof.md`
     (105 lines). Byte-identical to the pinned file.
@@ -57,15 +55,15 @@ Verdict: **refutation-failed** (written in full; the claim survived).
   counts length-j survivors with a_j = nu_m(j) + e; never-dipped classes
   are defined inline as those whose word survives through level k.
 - Read set: the six extraction files above; in a read-only worktree of
-  that revision at `c031baa02`:
-  `wiki/verification.md` (whole page), `wiki/anatomy.md` section
-  'Tiers' (plus its heading list), `tools/__init__.py`,
-  `tools/core/__init__.py`, `tools/core/harness.py`, `tools/core/maps.py`
-  (the modules `main.py` imports: `Checker`, `evidence_parser`, `t_step`),
-  a directory listing of `tools/` and `tools/core/`; and, by
-  `git show c031baa02:...`, the L47 and L21 rows and the header of
-  `collatz/lemmas.md` and `collatz/standing.md`, plus the three pinned
-  subject files only for the byte comparison above.
+  the repository as it stood on 2026-09-18: `wiki/verification.md` (whole
+  page), `wiki/anatomy.md` section 'Tiers' (plus its heading list),
+  `tools/__init__.py`, `tools/core/__init__.py`, `tools/core/harness.py`,
+  `tools/core/maps.py` (the modules `main.py` imports: `Checker`,
+  `evidence_parser`, `t_step`), a directory listing of `tools/` and
+  `tools/core/`; and, from the tree as it stood on 2026-09-18, the L47 and
+  L21 rows and the header of `collatz/lemmas.md` and
+  `collatz/standing.md`, plus the three pinned subject files only for the
+  byte comparison above.
 - Not read: the L47 card body (`_index.md` beyond the statement field;
   its Standing is known to describe an unretained review and was
   excluded), any other card, L21's card, proof or evidence, L48 or any
@@ -77,7 +75,8 @@ Verdict: **refutation-failed** (written in full; the claim survived).
   `collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`
   (exact integers only, no floats, no randomness except seeded random
   lift multipliers in leg 3). With `PY` a Python >= 3.12 and `ROOT` a
-  checkout of `c031baa02`, from that folder:
+  checkout of the repository as it stood on 2026-09-18, from that
+  folder:
 
       $PY attack_nu.py "$PWD"            # leg 1; writes N_m.txt, g_m.txt (m = 3, 5, 7)
       $PY attack_words.py "$PWD" 18      # leg 2 (reads leg 1's files)
@@ -392,9 +391,9 @@ bound on what the author evidence shows (Finding 2).
 
 ## (e) Dependencies
 
-Ledger reading used: `git show c031baa02:collatz/lemmas.md` and
-`collatz/standing.md`, revision `c031baa02` (the worktree HEAD is the same
-commit; there is no pending dependency, so a single reading suffices).
+Ledger reading used: `collatz/lemmas.md` and `collatz/standing.md` as they
+stood on 2026-09-18 (the state the worktree held; there is no pending
+dependency, so a single reading suffices).
 
 - **L47** itself: proved, tier 0, no stale mark, area models_computation.
 - **L21** (the sole `depends_on` entry and the sole claim cited in
@@ -514,8 +513,8 @@ wording remarks in Findings 1, 5 and 6.
 - I did not read L47's card body, so I cannot reconcile its Standing
   prose (known to describe an unretained review); the integrator must do
   that at filing.
-- The live ledger was read only at `c031baa02` (the commissioning
-  revision and the worktree HEAD). I did not read the ledger in the main
+- The live ledger was read only as of 2026-09-18 (the commissioning
+  state, which the worktree held). I did not read the ledger in the main
   checkout; if L21's or L47's standing has changed since, the (e) reading
   must be refreshed at filing.
 - Timing notes were measured on one machine with Python 3.12.13, not the
@@ -534,8 +533,8 @@ wording remarks in Findings 1, 5 and 6.
   `wiki/anatomy.md`; `tools/__init__.py`, `tools/core/__init__.py`,
   `tools/core/harness.py`, `tools/core/maps.py`; a listing of `tools/`
   and `tools/core/`; the L47 and L21 rows (and header) of
-  `collatz/lemmas.md` and `collatz/standing.md` at `c031baa02` via
-  `git show`; and the three pinned subject files only through `diff`
+  `collatz/lemmas.md` and `collatz/standing.md` as they stood on
+  2026-09-18; and the three pinned subject files only through `diff`
   against the extraction (identical, so nothing new was displayed) plus
   the statement lines 15-46 of the pinned `_index.md` through a
   whitespace-normalized `diff` (only the `statement: |` key line
@@ -543,8 +542,8 @@ wording remarks in Findings 1, 5 and 6.
   fields matched nothing and displayed nothing.
 - Not read: the L47 card body, any other card, any research page, any
   `evidence/verify/`, any review or grade. No tree search was run.
-- Frozen subject unchanged: `c031baa02` resolves as a commit; the
-  worktree HEAD is that commit with a clean status; the extraction files
+- Frozen subject unchanged: the worktree held the repository as it stood
+  on 2026-09-18 with a clean status; the extraction files
   are byte-identical (proof, evidence index, evidence program) or
   whitespace-identical (statement field) to the pinned paths.
 - No messages were exchanged with any author, grader or other agent; no

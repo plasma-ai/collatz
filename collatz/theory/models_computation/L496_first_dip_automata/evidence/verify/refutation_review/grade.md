@@ -7,8 +7,8 @@ desc: |
   reruns of the author evidence, the reviewer's legs and the M10b and M1
   controls, and the grader's own derivations and code (the threshold algebra,
   the C13 identity and N_m from L497's definition, Myhill-Nerode lower bounds
-  for the size tables); grade PASS, tier 1 for L496 at 4b32b39b7 under five
-  conditions, none on the statement's truth; no tier 2.
+  for the size tables); grade PASS, tier 1 for L496 as of 2026-09-18 under
+  five conditions, none on the statement's truth; no tier 2.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
@@ -24,19 +24,18 @@ from the author and from the reviewer; received only this grading assignment.
 
 - **Report graded:** `report.md` in this folder (refutation-charge
   whole-claim review, verdict **refutation-failed**).
-- **Subject:** revision 4b32b39b7
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), the read-only worktree of
-  that revision, clean. Paths (under the
-  `collatz/` wiki root): `theory/models_computation/L496_first_dip_automata/`
-  `_index.md` (statement field, Conventions paragraph, scope sentences),
-  `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
-  `evidence/util/dfa.py`, `evidence/util/first_dip.py`; premise statement
-  fields of L21, L497, L498; `collatz/standing.md` rows for L21, L497, L498.
-  `evidence/verify/` and the card's Standing, Status, History and Roadmap
-  text are outside the subject.
+- **Subject:** the paths named below as of 2026-09-18T14:25:53Z, read in a
+  read-only worktree of the repository as it stood on that date, clean.
+  Paths (under the `collatz/` wiki root):
+  `theory/models_computation/L496_first_dip_automata/` `_index.md` (statement
+  field, Conventions paragraph, scope sentences), `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`, `evidence/util/dfa.py`,
+  `evidence/util/first_dip.py`; premise statement fields of L21, L497, L498;
+  `collatz/standing.md` rows for L21, L497, L498. `evidence/verify/` and the
+  card's Standing, Status, History and Roadmap text are outside the subject.
 - **Law read:** `wiki/verification.md` (Independence and the assignment;
   Report contract; Grading and claim standing) and `wiki/anatomy.md`
-  "Tiers", at 4b32b39b7.
+  "Tiers", as of 2026-09-18T14:25:53Z.
 
 ## Grade: PASS
 
@@ -45,9 +44,10 @@ from the author and from the reviewer; received only this grading assignment.
 Under the tier law and the verification contract, a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is
 the tier-1 acceptance. This grade is that acceptance for the frozen L496
-statement field at 4b32b39b7. The card records tier 1 citing this grade and
-asserts none of its own. No tier-2 assertion is made or declined: the claim
-has no Lean declaration and this was not a fidelity audit.
+statement field as of 2026-09-18T14:25:53Z. The card records tier 1 citing
+this grade and asserts none of its own. No tier-2 assertion is made or
+declined: the claim has no Lean declaration and this was not a fidelity
+audit.
 
 ## 1. Contract check
 
@@ -85,7 +85,8 @@ extraction is not an assignment defect. Resolved.
 The report discloses its read set (extraction folder, the two law pages,
 `tools/__init__.py`, `tools/core/harness.py`, directory listings), states
 that no tree search was run, no messages were exchanged, nothing was
-delegated, and the worktree resolved to 4b32b39b7 throughout. I checked the
+delegated, and the worktree held the repository as it stood on
+2026-09-18T14:25:53Z throughout. I checked the
 content test: nothing in the report could only have come from excluded
 material. The card's Standing paragraph (excluded) describes an earlier
 pass by its three construction routes, Myhill-Nerode certificates, horizon
@@ -98,7 +99,7 @@ comparators on the full integer, no threshold folding, Hopcroft splitter
 minimization) and import the author's modules only for the cross-comparison.
 I also confirmed that the extraction's `_proof.md`, `evidence/main.py`,
 `evidence/util/dfa.py` and `evidence/util/first_dip.py` are byte-identical
-to the worktree copies at 4b32b39b7, and that the extraction's
+to the worktree copies as of 2026-09-18T14:25:53Z, and that the extraction's
 `evidence/_index.md` is the worktree file with the `verify/` link row
 removed, as the contract's cut requires. Independence: met.
 
@@ -196,10 +197,10 @@ refutation-failed is warranted by what I checked. Grade: PASS.
 
 1. **Dependency standing at filing.** L21, L497 and L498 must read status
    proved, tier at least 1, with no `standing: stale` mark in the live
-   ledger when the acceptance is filed. At 4b32b39b7 and at the main
-   checkout's current tip (13fd3be16) all three read proved, tier 1, no
-   stale mark. Recheck at filing; if any has changed, this grade's tier
-   assertion is governed by that condition.
+   ledger when the acceptance is filed. As of 2026-09-18T14:25:53Z and at
+   the main checkout's current tip (2026-09-18T19:46:23Z) all three read
+   proved, tier 1, no stale mark. Recheck at filing; if any has changed,
+   this grade's tier assertion is governed by that condition.
 2. **Durable record.** File the report and the reviewer's independent legs
    (`survivors.py`, `indep_dfa.py`, `indep_dfa.log`, `c9_route2.py`,
    `c11_mechanism.py`, `compare_mutant.py`, `planted/M1 ... M10b`) with
@@ -208,9 +209,9 @@ refutation-failed is warranted by what I checked. Grade: PASS.
    relative scratch extraction path; repoint them to
    the card's `evidence/` folder as mechanical path maintenance visible in
    version control, with no change to any check. Remove the machine-local
-   scratch paths from the filed copies; identify the subject by revision
-   4b32b39b7 and paths only, with no per-file hashes; keep the reviewer and
-   grader identified by role and model only.
+   scratch paths from the filed copies; identify the subject by date
+   (2026-09-18T14:25:53Z) and paths only, with no per-file hashes; keep the
+   reviewer and grader identified by role and model only.
 3. **Card standing.** The card records the reviewer and grader by role and
    model, cites the report and this grade, quotes the verdict
    refutation-failed in full, and asserts no tier of its own beyond citing
@@ -226,9 +227,9 @@ refutation-failed is warranted by what I checked. Grade: PASS.
    that can fail; softer wording for "whole pipeline" and "certify the
    semantics" in the proof) are separate changes. If the statement field or
    proof is edited after acceptance, the standing line must say that the
-   current text is not the reviewed text at 4b32b39b7.
+   current text is not the reviewed text of 2026-09-18T14:25:53Z.
 5. **Scope of this grade.** The acceptance covers the frozen statement
-   field at 4b32b39b7 under the listed paths, the horizons K = 18/18/12 as
-   the statement boundary, and nothing uniform in j. `evidence/verify/` and
-   the earlier ungraded pass described in the card's Standing paragraph are
-   outside the subject and confer nothing here.
+   field as of 2026-09-18T14:25:53Z under the listed paths, the horizons K
+   = 18/18/12 as the statement boundary, and nothing uniform in j.
+   `evidence/verify/` and the earlier ungraded pass described in the card's
+   Standing paragraph are outside the subject and confer nothing here.

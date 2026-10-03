@@ -1,8 +1,8 @@
 ---
 name: theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L48 at c031baa02
-  from a frozen extraction: the reviewer's report (verdict
+  Independent refutation-charge whole-claim review of L48 as of
+  2026-09-18 from a frozen extraction: the reviewer's report (verdict
   refutation-failed; six findings, none a counterexample or an unproved
   load-bearing step) with a disjoint reproduction leg and five planted
   controls, the grader's spot-check, and the separate grader's grade
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
-updated: 2026-09-18T08:06:15Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review
@@ -32,13 +32,13 @@ promoted first), no tier under the current reading.
 [[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/l47_recursion_crosscheck.py|l47_recursion_crosscheck.py]]: ...
 
 [[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/planted/_index|planted/]]: The five planted controls of the L48 review (report attack 12), each a
-one-line edit of the frozen evidence/main.py at c031baa02 filed as a
+one-line edit of the frozen evidence/main.py as of 2026-09-18 filed as a
 unified diff with the reviewer's --quick transcript: identity in place of
 the negation involution, dip comparison flipped, cycle seed 3 in place of
 5, no sign flip of b in the conjugation leg, sign error in the b = -1 rho
 recursion; each fails exactly the leg the report names and exits 1.
 
-[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L48 at c031baa02 by a
+[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L48 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): fourteen attacks on the
 conjugation identity, the negation involution on a grid the author
 evidence does not cover, the m = 3 disjointness, the T_{3,-1} cycle and
@@ -59,11 +59,9 @@ L47's tier.
 
 ***
 
-**Subject.** L48 at revision `c031baa02`
-(`c031baa02d081bfea059f8ada763a69f98a3db02`), read from a frozen
-extraction of these paths, so that the card body was not read: the
-`statement:` field of
-`collatz/theory/models_computation/L48_b_blindness_theorem/_index.md`
+**Subject.** L48 as of 2026-09-18T04:19:12Z, read from a frozen extraction
+of these paths, so that the card body was not read: the `statement:` field
+of `collatz/theory/models_computation/L48_b_blindness_theorem/_index.md`
 (status proved, tier 0, `depends_on: [L47]`), `_proof.md`,
 `evidence/_index.md` and `evidence/main.py`; the `statement:` field of
 the premise
@@ -132,11 +130,12 @@ the nesting, the b = -1 vacuity with the n = 0 and n = -1 boundary
 witnesses, the well-definedness of the L47 construction without L47's
 unproved assertions, and the L47 bridge; it recorded **PASS**. Tier
 asserted: tier 1, effective only under the accepted-together ordering rule:
-the PASS is the tier-1 acceptance for L48 at `c031baa02` if and only if
-L47's review is graded PASS and L47 stands at tier at least 1 with no stale
-mark in the live ledger, having been promoted first, and the L48 subject
-paths are unchanged from `c031baa02`; under L47 at tier 0 the grade confers
-no tier and L48 stays author-recorded with the record retained.
+the PASS is the tier-1 acceptance for L48 as of 2026-09-18T04:19:12Z if and
+only if L47's review is graded PASS and L47 stands at tier at least 1 with
+no stale mark in the live ledger, having been promoted first, and the L48
+subject paths are unchanged from their text of 2026-09-18T04:19:12Z; under
+L47 at tier 0 the grade confers no tier and L48 stays author-recorded with
+the record retained.
 
 **Independence.** The reviewer read the extraction, the two law pages and
 the shared tooling and nothing else: not the card body, any other card,
@@ -160,8 +159,8 @@ only), the note is recorded here, and at this filing the reviewer's legs
 ran under Python 3.13 and the reconstructed planted controls under the
 repository's Python 3.12.
 
-**Dependency rows.** At `c031baa02` (the reviewer's and the grader's
-reading; the main checkout's HEAD was the same commit at grading)
+**Dependency rows.** As of 2026-09-18T04:19:12Z (the reviewer's and the
+grader's reading; the main checkout held that state at grading)
 `collatz/standing.md` read L47 proved, tier 0; L48 proved, tier 0; L20
 proved, tier 0; no stale mark on any of them (the table's stale rows are
 L302 and L303). Load-bearing consumption, from the frozen proof: L47
@@ -173,8 +172,8 @@ reviewer and the grader each re-derived; and, for the count sentence of (i),
 L47(iii)'s bridge (attack 11). L20 is terminology, not a consumed row: the
 statement names it as the home of the descent-threshold formulation, the
 proof's vacuity argument is self-contained, and L20's statement contributes
-no premise. At this filing (`ed04172cd`) L47 has moved to tier 1 on its own
-filed and graded record at
+no premise. At this filing (2026-09-18T08:06:37Z) L47 has moved to tier 1 on
+its own filed and graded record at
 `collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`
 (grade PASS with tier 1 asserted), promoted in this landing before L48; L20
 reads tier 0; no row carries a stale mark. The ledger regenerated at this
@@ -186,12 +185,12 @@ together, grade and promote the cited claim first, then the consuming
 claim, and record that ordering on both cards). The order is L47, L48, then
 L498, L497 and L115: the L47 card records the first place and the L48 card
 the second; L498 and L497, which consume this claim, follow it.
-`git diff c031baa02 --` over
 `collatz/theory/models_computation/L48_b_blindness_theorem/_proof.md` and
-`evidence/main.py` is empty, and the card's `statement:` field is
-byte-identical to its text at `c031baa02` (the card's front matter differs
-in `tier:` and `updated:`, its body in the Standing paragraph and the
-Roadmap; `evidence/_index.md` differs only in its generated link row for
+`evidence/main.py` are byte-identical to their text of 2026-09-18T04:19:12Z
+(still so on 2026-10-03), and the card's `statement:` field is
+byte-identical to its text of 2026-09-18T04:19:12Z (the card's front matter
+differs in `tier:` and `updated:`, its body in the Standing paragraph and
+the Roadmap; `evidence/_index.md` differs only in its generated link row for
 `verify/` and its `updated:` stamp; the statement field is the subject, the
 body is not). The report's mathematical content is unchanged; its filing
 edits are the path maintenance disclosed below. The acceptance is recorded
@@ -257,37 +256,37 @@ filed under `planted/` as unified diffs against the frozen
 makes fail.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `c031baa02` under the
-full contract, on a read set that excluded the card body, every research
-page, every prior report and grade and every `evidence/verify/` folder
-(this card had none); the card's Standing description of an earlier
-unrecorded review, its citations of L143 and L571 and the statement of L20
-were outside the reviewer's read set (the grader read the card body and the
-L20 statement). L47 was consumed as its statement reads, its consumed
-content re-derived rather than reviewed; it is reviewed on its own record.
-The review's wording findings (1, 2 and 5) are recorded as qualifications
-on the card's Standing paragraph and not as statement edits; any such edit
-moves the bytes off this reviewed subject. The record asserts tier 1 only
-under the ordering rule stated above.
+review of the statement, proof and author evidence as of
+2026-09-18T04:19:12Z under the full contract, on a read set that excluded
+the card body, every research page, every prior report and grade and every
+`evidence/verify/` folder (this card had none); the card's Standing
+description of an earlier unrecorded review, its citations of L143 and L571
+and the statement of L20 were outside the reviewer's read set (the grader
+read the card body and the L20 statement). L47 was consumed as its
+statement reads, its consumed content re-derived rather than reviewed; it
+is reviewed on its own record. The review's wording findings (1, 2 and 5)
+are recorded as qualifications on the card's Standing paragraph and not as
+statement edits; any such edit moves the bytes off this reviewed subject.
+The record asserts tier 1 only under the ordering rule stated above.
 
 **Filing edits.** `report.md` has wiki front matter prepended; `grade.md`
 arrived with its own. Inside the report, only paths outside the repository
 change: the review worktree and the extraction folder are named neutrally
-("a read-only worktree of that revision"; "the frozen extraction of L48 at
-`c031baa02`"), the main checkout is named in place of its path, the
-code-location item names this folder in place of the scratch code folder,
-the scratch mutant folder is dropped from the code-location item and from
-attack 12, and the independence section and the last limitation say "a
-scratch folder outside the repository" in place of the scratch folder
-the review wrote to. Inside the grade, the same worktree, extraction,
-main-checkout and scratch-folder paths change (the report-graded item, the
-subject line, the read-set item, the contract table's subject row, the
-reruns paragraph, where `planted/` stands in place of the scratch mutant
-folder, and the spot-check heading), and the sibling L47 report is named
-without its scratch location; the grader's fourth condition still names
-the scratch layout it instructed the integrator to copy from, and is met
-as this page describes. No mathematical sentence, count, finding, verdict
-or condition changed.
+("a read-only worktree of the repository as it stood on that date"; "the
+frozen extraction of L48 as of 2026-09-18"), the main checkout is named in
+place of its path, the code-location item names this folder in place of
+the scratch code folder, the scratch mutant folder is dropped from the
+code-location item and from attack 12, and the independence section and
+the last limitation say "a scratch folder outside the repository" in place
+of the scratch folder the review wrote to. Inside the grade, the same
+worktree, extraction, main-checkout and scratch-folder paths change (the
+report-graded item, the subject line, the read-set item, the contract
+table's subject row, the reruns paragraph, where `planted/` stands in
+place of the scratch mutant folder, and the spot-check heading), and the
+sibling L47 report is named without its scratch location; the grader's
+fourth condition still names the scratch layout it instructed the
+integrator to copy from, and is met as this page describes. No
+mathematical sentence, count, finding, verdict or condition changed.
 `l47_recursion_crosscheck.py` now puts its own folder on `sys.path` with
 `pathlib` instead of the working directory, so it runs from anywhere; no
 check changed. `repro.py`, `repro_lib.py` and `spotcheck.py` contained no

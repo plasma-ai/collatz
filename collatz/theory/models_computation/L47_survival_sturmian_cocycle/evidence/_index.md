@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:33:05Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-03T02:19:59Z
 ---
 
 # theory/models_computation/L47_survival_sturmian_cocycle/evidence
@@ -19,8 +19,8 @@ updated: 2026-09-18T07:10:00Z
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/main.py|main.py]]: ...
 
 [[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/_index|verify/]]: Independent verification records for L47: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision c031baa02 -- the reviewer's report (verdict refutation-failed on
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and planted-control harness,
 and the grade (PASS; the tier-1 acceptance, first in the order L47, L48,
 L498, L497, L115) with the grader's check -- the record the card's tier 1
