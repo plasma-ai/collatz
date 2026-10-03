@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld
 desc: |
-  Cross-front weld, tier 0: K_C, the sufficiency ladder's shared cycle
+  Cross-front weld of two predicates: K_C, the sufficiency ladder's shared cycle
   clause (= K_0), restricted to a cell (p,k) IS the corner_window
   door's no-integral-closure demand there — x_w = c_w/Delta is the
   composed shortcut fixed point, verified exactly through p <= 12. So

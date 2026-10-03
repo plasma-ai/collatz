@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-10-03T05:59:15Z
+updated: 2026-10-03T06:36:49Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads
@@ -78,7 +78,7 @@ certificate K^s => K => Collatz. Repetition invariance attains a
 15/37 upper bound on any universal spread-floor constant; the
 universal floor and both strengthened prongs remain open.
 
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/_index|kc_corner_window_weld/]]: Cross-front weld, tier 0: K_C, the sufficiency ladder's shared cycle
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/_index|kc_corner_window_weld/]]: Cross-front weld of two predicates: K_C, the sufficiency ladder's shared cycle
 clause (= K_0), restricted to a cell (p,k) IS the corner_window
 door's no-integral-closure demand there — x_w = c_w/Delta is the
 composed shortcut fixed point, verified exactly through p <= 12. So
