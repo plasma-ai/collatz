@@ -7,7 +7,7 @@ desc: |
   invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
   and positive-CRT-slice leg, and a complete-period predicate census
   (a shared-primitive reproduction, not a disjoint route), each leg
-  pin-bound and exact; also the subject-1 report page and the preserved
+  exact; also the subject-1 report page and the preserved
   four-claim original (assets/).
 tags: []
 sources: []
@@ -41,8 +41,7 @@ record only, with no finding on L571’s mathematics and no tier move.
 ***
 
 The keeper home of the verification that the card's tier paragraph
-records: each leg binds the frozen pin
-`bfee10d38d829b5326df0e757213070aea9bde8d` before checking, decides
+records: each leg names its audited page before checking, decides
 everything in exact integer/Fraction arithmetic, and prints the
 concrete failing input of its mutations. Run commands and green lines
 are in the README; exit 0 on all three legs is the pass. The
@@ -52,16 +51,22 @@ shares the author's complete-period predicate-scan primitive — the
 route relation is stated leg by leg, never as a blanket disjointness
 claim.
 
-**Pin binding of the legs.** Each leg's `bind_frozen_artifact` resolves
-its audited page at the pin (`git rev-parse <pin>:<path>`) and prints the
-object it resolved to. As filed, each leg also compared that object id
-with a constant written into the leg and refused to run on a mismatch;
-under convention 9 no program refuses to run because another page's hash
-changed, so the comparison and its constant are removed from all three
-legs (`farkas_survival.py`, `predicate_census.py`,
-`reverse_word_affine.py`). The pin resolution, the printed line and every
-mathematical check are unchanged; all three legs rerun green (exit 0)
-after the edit.
+**Subject binding of the legs.** As filed, each leg's
+`bind_frozen_artifact` resolved its audited page at the pin
+(`git rev-parse <pin>:<path>`), printed the object it resolved to, compared
+that object id with a constant written into the leg and refused to run on
+a mismatch; under convention 9 no program refuses to run because another
+page's hash changed, so the comparison and its constant were removed from
+all three legs (`farkas_survival.py`, `predicate_census.py`,
+`reverse_word_affine.py`), every mathematical check unchanged, and all
+three reran green (exit 0). On 2026-10-02 `farkas_survival.py` and
+`reverse_word_affine.py` were converted to read their audited page from
+the tree by path (`bind_subject` prints the path and size it read); each
+exited 0 on that tree, and the conversion is not a rerun of the
+verification. The running check is the claim's
+`collatz/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/main.py`,
+which passes. `predicate_census.py` still resolves its audited program at
+the pin and prints the object id.
 
 **Preserved original report.** `assets/original_report.md` is the
 whole four-claim report of the independent verifier, recovered from commit

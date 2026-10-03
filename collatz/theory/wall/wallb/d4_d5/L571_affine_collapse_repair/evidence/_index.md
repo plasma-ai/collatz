@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T14:10:38Z
-updated: 2026-09-09T05:29:49Z
+updated: 2026-10-02T23:49:13Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence
@@ -27,7 +27,7 @@ solution of the branch equations with signed affine tests and
 invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
 and positive-CRT-slice leg, and a complete-period predicate census
 (a shared-primitive reproduction, not a disjoint route), each leg
-pin-bound and exact; also the subject-1 report page and the preserved
+exact; also the subject-1 report page and the preserved
 four-claim original (assets/).
 
 ***

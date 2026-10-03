@@ -33,3 +33,11 @@ census — importing no author code, each leg with a verdict-flipping
 planted control; dependency_attack.py, staircase_attack.py, and
 surface_attack.py probe the dependency, staircase, and proof surfaces;
 README carries the rerun contract.
+
+Every program here reproduces the claim as it stood on 2026-07-30:
+`verify.py` compares the regenerated depth-two table with the outputs
+recorded at that date, `dependency_attack.py` replays the verdict-time
+ledger, `staircase_attack.py` and `surface_attack.py` exhibit sentences
+since repaired (the corollary now carries its J = 91 fence; the util note is
+gone), and `common.py` is their archive helper. All five are declared
+historical and are not rerun.

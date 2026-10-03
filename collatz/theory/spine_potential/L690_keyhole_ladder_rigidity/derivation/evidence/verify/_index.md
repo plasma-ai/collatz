@@ -66,9 +66,13 @@ filename) dispatches the eight independent legs beside it with real exit
 codes; each is stdlib-only, exact-integer/Fraction, and implements its leg
 from the frozen card statements alone. Seven legs verify the mathematical
 content against the live definitions, so they run green on the working
-tree; `leg_evidence_coverage.py` attacks the frozen pin by `git archive`,
-so its two refutation exhibits stay reproducible after the author's
-repairs. The report and grading record are the record of the reviewer's
+tree; `leg_evidence_coverage.py` was converted on 2026-10-02 to read the
+lead's pages and drivers from the tree by path, and its two refutation
+exhibits still reproduce there (exit 0 on that date); the conversion is
+not a rerun of the review, and the running checks are the lead's
+`collatz/theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/main.py`
+and its `evidence/verify/main.py`, which dispatches this leg and passes.
+The report and grading record are the record of the reviewer's
 frozen-pin assignment (the pin is named in both), whose two refuted-as-stated
 components were adjudicated and repaired by the author on this
 ladder.

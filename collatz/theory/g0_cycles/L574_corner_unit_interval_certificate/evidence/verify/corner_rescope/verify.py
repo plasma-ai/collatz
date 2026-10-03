@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Disjoint, fail-loud audit battery for frozen L574.
 
 The author brackets ``T`` with fixed-point integer atanh series and enumerates

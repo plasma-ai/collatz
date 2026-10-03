@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Exhibit the false 2^30 numerical sentence in frozen L574.
 
 The predecessor-refutation page displays the full q-power upper bound

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Evaluate L574 report-contract part (e) from the sanctioned live ledger."""
 
 from __future__ import annotations

@@ -58,3 +58,7 @@ the review record that gives every statement of the route a verdict, and
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/rereview_grade|rereview_grade]],
 the grade that re-derives each verdict, rules on the corrections and states
 the outcome.
+
+`stepcl_component_presence.py` compares a supplied extraction with the
+lead's files as they stood on 2026-07-31; it is declared historical and is
+not rerun.

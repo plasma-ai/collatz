@@ -35,3 +35,15 @@ dossier's code (no lifted (r,V,B) coordinates, no T/H frames); leg 5
 replays the author battery; leg 6 attacks the per-site gate. run_all.py
 executes every real leg (must print REAL LEG PASS and exit 0) and every
 planted control (must flip to nonzero exit).
+
+On 2026-10-02 `leg5_author_battery.py` was converted to read the door's
+mixed_rung programs from the tree by path (it copies the door folder to
+scratch and replays them there); it exited 0 on that tree, and the
+conversion is not a rerun of the verification. The running check is the
+door's
+`collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/main.py`,
+which passes. `leg6_per_site_gate_attack.py` exhibits the missing exit gate
+of the per-site checker as it stood on 2026-07-30 (the current checker gates
+and exits 1 on the same mutation); it is declared historical and is not
+rerun, so `run_all.py`, which starts both legs, no longer passes as a whole
+on the current tree.

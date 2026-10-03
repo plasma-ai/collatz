@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Fresh exact-arithmetic adversarial harness for frozen L575.
 
 The first, second, fourth, and fifth legs are verifier-authored and import no

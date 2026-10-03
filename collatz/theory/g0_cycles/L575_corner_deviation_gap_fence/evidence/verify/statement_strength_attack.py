@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Reproduce the frozen L575 statement-strength refutation.
 
 This is an attack leg, so exit zero means that the advertised false sentence

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Reproduce frozen L618 author evidence from a fresh git archive."""
 
 from __future__ import annotations

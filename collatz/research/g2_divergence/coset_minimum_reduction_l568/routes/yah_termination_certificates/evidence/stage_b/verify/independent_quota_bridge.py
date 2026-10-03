@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Independent exact attacks on the quota certificate and bridge scope.
 
 This leg imports no frozen Python.  Unlike the author's whole-integer ``pow``

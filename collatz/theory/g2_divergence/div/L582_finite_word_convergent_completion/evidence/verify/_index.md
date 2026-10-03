@@ -138,3 +138,12 @@ rewording; the reworded statement is mathematically identical to it —
 no hypothesis, conclusion, quantifier, convention or constant changed —
 so the audit's object is unchanged, and the Lean statement
 `Collatz.L582.claim` is untouched.
+
+On 2026-10-02 `audit_l582.py`, the statement-surface audit, was converted to
+read the card, ledger, Lean statement files and manifest from the tree by
+path, and its `--pin` flag and commit check are gone; it exited 0 on that
+tree, and the conversion is not a rerun of the audit. The running check is
+the claim's
+`collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/main.py`,
+which passes. `audit_record.py` audits the record as it stood on 2026-07-30;
+it is declared historical and is not rerun.

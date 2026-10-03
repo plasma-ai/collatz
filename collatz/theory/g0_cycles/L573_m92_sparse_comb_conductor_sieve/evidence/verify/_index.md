@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-02T23:49:13Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/README|README]]: Rerun instructions for the independent L573 verifier -- the harness audits a frozen commit, imports no author code in its independent legs, runs the real legs plus every planted negative control, exhibits the statement-surface attack, and re-runs the frozen author evidence from committed bytes.
 
-[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/_index|corner_rescope/]]: Independent five-leg harness preserved for L573 -- verify.py checks the Pocklington certificate at p = 17218217, the carry/crossing identity, all 337,650 exceptional classes by CRT subgroup logs, the 25 base floors, and the tail/count arithmetic, structurally disjoint from the author's route; author_reproduction.py re-runs the frozen author evidence; dependency_attack.py and proof_surface_attack.py attack the dependency and proof surfaces.
+[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/_index|corner_rescope/]]: Independent five-leg harness preserved for L573 -- verify.py checks the Pocklington certificate at p = 17218217, the carry/crossing identity, all 337,650 exceptional classes by CRT subgroup logs, the 25 base floors, and the tail/count arithmetic, structurally disjoint from the author's route; author_reproduction.py re-runs the author evidence from the tree; dependency_attack.py and proof_surface_attack.py attack the dependency and proof surfaces.
 
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope_report|corner_rescope_report]]: Batch corner re-verification report; subject 2 carries the L573 verdict (refuted-as-stated on part (e) alone).
 
@@ -44,3 +44,7 @@ role, the batch vocabulary is written in the corpus's terms (subject,
 batch), the scratch directories in the rerun commands are written as
 neutral ignored `tmp/` paths, and each subject revision, path, date and
 verdict is unchanged.
+
+`statement_surface_attack.py` exhibits the proof's method sentence as it
+stood on 2026-07-30, since repaired; it is declared historical and is not
+rerun.

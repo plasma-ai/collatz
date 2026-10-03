@@ -26,3 +26,6 @@ declarations against its own disclaimers — all verdict arithmetic in
 integers and Fraction, exit 0 reproducing the under-support finding.
 The README states the frozen-extraction rebuild and the exact rerun
 invocation.
+
+`verify_l565.py` takes an extraction of the claim and its dependency cards
+as they stood on 2026-07-29; it is declared historical and is not rerun.

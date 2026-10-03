@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Dynamic failing-input attack on the frozen author's probe aggregator."""
 
 from __future__ import annotations

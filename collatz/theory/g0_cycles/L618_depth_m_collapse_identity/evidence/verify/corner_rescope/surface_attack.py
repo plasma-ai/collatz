@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Frozen-byte statement/dependency-surface attack for L618.
 
 This program has two logically separate duties:

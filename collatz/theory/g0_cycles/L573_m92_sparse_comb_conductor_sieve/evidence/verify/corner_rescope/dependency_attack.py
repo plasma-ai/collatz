@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Exhibit L573's strict report-contract part-(e) failure."""
 
 from __future__ import annotations

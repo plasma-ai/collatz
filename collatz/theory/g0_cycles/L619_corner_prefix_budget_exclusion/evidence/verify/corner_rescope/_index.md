@@ -33,3 +33,8 @@ adjacent-swap exact tail minimum, the cap chain, and the
 class-exclusion conclusion without author code; leg 5 re-runs the
 frozen author evidence. run_all.py executes every real leg and requires
 every planted control to flip; README carries the rerun contract.
+
+`leg5_author_run.py` reproduces the author evidence and ledger row as they
+stood on 2026-07-30 (its row pattern has no Lean column); it is declared
+historical and is not rerun, so `run_all.py`, which starts it, no longer
+passes as a whole on the current tree.

@@ -44,3 +44,7 @@ role, the batch vocabulary is written in the corpus's terms (subject,
 batch), the scratch directories in the rerun commands are written as
 neutral ignored `tmp/` paths, and each subject revision, path, date and
 verdict is unchanged.
+
+`statement_surface_attack.py` exhibits the refutation page's 2^30 sentence
+as it stood on 2026-07-30, since repaired to 2^58; it is declared historical
+and is not rerun.

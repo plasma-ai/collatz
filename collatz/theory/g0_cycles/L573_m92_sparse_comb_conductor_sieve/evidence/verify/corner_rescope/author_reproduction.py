@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Re-run, but never import, L573's frozen author evidence."""
+"""Re-run, but never import, L573's author evidence."""
 
 from __future__ import annotations
 
@@ -10,8 +10,9 @@ from pathlib import Path
 import subprocess
 import sys
 
-from common import PIN, frozen_claim
 
+# the claim folder, read from the tree below --repo-root
+CLAIM = Path("collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve")
 
 # Digest of the regenerated class table: the expected value of a
 # deterministic computation shared with the author evidence, not a pin of
@@ -72,23 +73,23 @@ def main() -> int:
     out_dir = args.out_dir.resolve()
     generated = out_dir / "generated"
     generated.mkdir(parents=True, exist_ok=True)
-    with frozen_claim(args.repo_root) as claim:
-        script = claim / "evidence" / "main.py"
-        source = script.read_text()
-        site_count = static_check_sites(source)
-        result = subprocess.run(
-            [
-                sys.executable,
-                str(script),
-                "--out-dir",
-                str(generated),
-            ],
-            cwd=script.parent,
-            text=True,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT,
-            check=False,
-        )
+    claim = args.repo_root.resolve() / CLAIM
+    script = claim / "evidence" / "main.py"
+    source = script.read_text()
+    site_count = static_check_sites(source)
+    result = subprocess.run(
+        [
+            sys.executable,
+            str(script),
+            "--out-dir",
+            str(generated),
+        ],
+        cwd=script.parent,
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        check=False,
+    )
     stdout_path = out_dir / "author_stdout.txt"
     stdout_path.write_text(result.stdout)
     table = generated / "classes.tsv"
@@ -113,7 +114,7 @@ def main() -> int:
     )
     if not accepted:
         print(
-            "FAIL  frozen author evidence mismatch: "
+            "FAIL  author evidence mismatch: "
             f"returncode={result.returncode}; sites={site_count}; "
             f"printed_PASS={pass_count}; digest={digest}; rows={rows}; "
             f"header={header!r}"
@@ -121,7 +122,7 @@ def main() -> int:
         print(f"stdout={stdout_path}")
         return 1
     print(
-        "PASS  frozen author evidence: "
+        "PASS  author evidence: "
         f"{pass_count} PASS rows from {site_count} static check sites; "
         "ALL CHECKS PASS"
     )
@@ -151,7 +152,6 @@ def main() -> int:
         print("CONTROL FLIPPED  planted 30-row inventory is rejected")
         print("CONTROL FLIPPED  corrupted final success marker is rejected")
         print("ALL PLANTED CONTROLS FLIPPED")
-    print(f"frozen pin={PIN}")
     return 0
 
 

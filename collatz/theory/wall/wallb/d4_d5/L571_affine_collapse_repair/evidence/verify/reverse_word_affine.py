@@ -11,12 +11,10 @@ from __future__ import annotations
 
 import argparse
 import itertools
-import subprocess
 import sys
 from pathlib import Path
 
-PIN = "bfee10d38d829b5326df0e757213070aea9bde8d"
-CARD = "math/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md"
+CARD = "collatz/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md"
 QC = tuple((q, c) for q in (3, 5, 9) for c in (-1, 1))
 ODD_MODULI = (3, 5, 7, 9, 15, 21)
 
@@ -28,15 +26,9 @@ def v2(n: int) -> int:
     return (n & -n).bit_length() - 1
 
 
-def bind_frozen_artifact(root: Path) -> None:
-    got = subprocess.run(
-        ["git", "rev-parse", f"{PIN}:{CARD}"],
-        cwd=root,
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout.strip()
-    print(f"frozen input: {PIN}:{CARD} -> {got}")
+def bind_subject(root: Path) -> None:
+    size = len((root / CARD).read_bytes())
+    print(f"subject input: {CARD} ({size} bytes)")
 
 
 def forward_word(x: int, length: int, q: int, c: int) -> tuple[int, ...]:
@@ -242,7 +234,7 @@ def main() -> int:
         raise SystemExit("--depth must lie in [1,64]")
     if not 1 <= args.max_k <= 12:
         raise SystemExit("--max-k must lie in [1,12]")
-    bind_frozen_artifact(args.root.resolve())
+    bind_subject(args.root.resolve())
     words = reverse_bijection_attack(args.max_s)
     affine_checks = affine_attack(args.depth)
     invariant_checks = invariant_label_attack(args.max_k)

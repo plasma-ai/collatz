@@ -35,3 +35,6 @@ package did not. `independence_attack.py` reads pinned bytes and takes a
 frozen extraction root — one declared path repair on adoption, disclosed in
 this directory's `README`; `independent_reverse_sample.py` is
 self-contained and byte-identical.
+
+`independence_attack.py` takes an extraction of the package as it stood on
+2026-07-31; it is declared historical and is not rerun.

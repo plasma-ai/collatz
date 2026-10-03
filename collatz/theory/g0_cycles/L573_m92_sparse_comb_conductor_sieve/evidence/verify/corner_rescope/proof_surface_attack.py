@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit L573's repaired proof-method sentence against the frozen AST."""
+"""Audit L573's repaired proof-method sentence against the evidence AST."""
 
 from __future__ import annotations
 
@@ -8,7 +8,9 @@ import ast
 from pathlib import Path
 import re
 
-from common import PIN, frozen_claim
+
+# the claim folder, read from the tree below --repo-root
+CLAIM = Path("collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve")
 
 
 def normalize(text: str) -> str:
@@ -82,15 +84,15 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    with frozen_claim(args.repo_root) as claim:
-        proof = (claim / "_proof.md").read_text()
-        source = (claim / "evidence" / "main.py").read_text()
+    claim = args.repo_root.resolve() / CLAIM
+    proof = (claim / "_proof.md").read_text()
+    source = (claim / "evidence" / "main.py").read_text()
     matches, detail = method_matches(proof, source)
     if not matches:
         print("REFUTATION EXHIBITED: repaired method sentence mismatches code")
         print(detail)
         return 1
-    print("PASS  repaired proof-method sentence matches the frozen AST")
+    print("PASS  repaired proof-method sentence matches the evidence AST")
     print(detail)
     if args.controls:
         stale = proof.replace(
@@ -106,7 +108,6 @@ def main() -> int:
             return 1
         print("CONTROL FLIPPED  stale exhaustive-log wording is rejected")
         print("ALL PLANTED CONTROLS FLIPPED")
-    print(f"frozen pin={PIN}")
     return 0
 
 

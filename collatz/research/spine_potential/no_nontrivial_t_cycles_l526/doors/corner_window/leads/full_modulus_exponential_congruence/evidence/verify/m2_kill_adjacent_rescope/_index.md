@@ -57,3 +57,6 @@ calculations survived; exact page witnesses reproduced)`, exit 0.
 Directory name. This harness directory is named for what it checks
 (`m2_kill_adjacent_rescope/`), and its scratch prefix and terminal line name the
 subject rather than the batch label it was frozen with; no check was edited.
+
+`run.sh` reproduces the state of 2026-07-31, the frozen pin it extracts; it
+is declared historical and is not rerun.

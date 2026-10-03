@@ -55,3 +55,9 @@ subject flag are written in the corpus's terms under convention 9; no check
 changed). The
 verdict this leg warrants is recorded at
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|the claim's verification record]].
+
+`run.sh` and `history_scope.py` reproduce the dossier as it stood on
+2026-07-31: the run hashes the fourteen output files recorded at that date
+and compares the census index with those bytes, and the scope check lists
+the paths changed since the base of 2026-07-30. Both are declared historical
+and are not rerun.

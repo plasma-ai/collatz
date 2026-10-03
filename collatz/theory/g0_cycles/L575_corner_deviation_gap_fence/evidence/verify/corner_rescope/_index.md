@@ -28,3 +28,9 @@ window-floor cap, and the core cap reproduction — each with a
 verdict-flipping planted control; reproducibility_attack.py and
 twin_consequence_attack.py attack the reproducibility and
 twin-consequence surfaces; README carries the rerun contract.
+
+`verify.py`, `reproducibility_attack.py` and `twin_consequence_attack.py`
+reproduce the claim as it stood on 2026-07-30: the author rerun leg expects
+the 28 PASS rows of that date, where the current evidence prints 32, and the
+two attack legs exhibit sentences since repaired. All three are declared
+historical and are not rerun.

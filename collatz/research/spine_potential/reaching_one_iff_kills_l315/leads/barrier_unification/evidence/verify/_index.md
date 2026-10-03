@@ -42,3 +42,7 @@ or verdict was edited.
 
 The current text is the reviewed text, edited in place under convention 9;
 subject revision, paths and verdict are unchanged.
+
+`barrier_component_presence.py` compares a supplied extraction with the
+lead's files as they stood on 2026-07-31; it is declared historical and is
+not rerun.

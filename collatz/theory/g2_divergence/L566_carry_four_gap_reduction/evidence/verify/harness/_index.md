@@ -23,3 +23,6 @@ against the claimed residual inventory, enclosing log2(3) by exact
 rational atanh series, and re-deriving the L544 density comparison in
 exact integers. Exit 0 reproduces the adverse warrant finding; the
 negative-control mode proves the checker has teeth.
+
+`verify_l566.py` takes an extraction of the claim and its dependency cards
+as they stood on 2026-07-29; it is declared historical and is not rerun.

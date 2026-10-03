@@ -1,6 +1,6 @@
 ---
 name: theory/g2_divergence/L393_exact_factorization/evidence/verify
-desc: 'Independent verify lane for L393: the adopted independent harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers; assets/ holds the readable copies of the two (a)+(b) reports of record.'
+desc: 'Independent verify lane for L393: the adopted independent harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a prose-bytes leg reading the claim card and proof page from the tree; assets/ holds the readable copies of the two (a)+(b) reports of record.'
 tags: []
 sources: []
 created: 2026-07-30T15:29:00Z
@@ -26,8 +26,8 @@ harness, structurally disjoint from the claim's own evidence — it
 attacks the factorization by exhaustive Boolean cell-model
 enumeration, builds orbit prefixes by raw one-step T iteration from
 its own seed set, and encloses every logarithm in exact rational
-arithmetic with a proved tail bound. It reads the frozen prose
-artifacts only through git show at its explicit pin. Beside it,
+arithmetic with a proved tail bound. It reads the claim card and
+proof page from the tree. Beside it,
 staged_record/ keeps the staged statement-correspondence package —
 the object of the fragment's open non-author re-audit.
 
@@ -47,7 +47,7 @@ self-contained; exit 0 = green):
 
 ```sh
 python3 collatz/theory/g2_divergence/L393_exact_factorization/evidence/verify/verify_l393_ab.py \
-  --root . --pin a4704788ed8a73ab7c6cef0aa2532ca27a86d24e \
+  --root . \
   --seed-count 48 --seed-max 1000001 --seed-state 20260730 \
   --anchor-seed 31 --odd-cap 96 --t-step-cap 8192 --w-max 12 \
   --log-sample-cap 256 --log-terms-cap 512 \
@@ -59,7 +59,7 @@ Expected terminal line: `ALL INSTRUMENT CHECKS PASS` (its trailing
 verdict-carrier sentence concerns the pre-repair pin and is historical
 provenance). Named failing inputs: `--mutation partition_overlap`,
 `--mutation wrong_kill_fd`, `--mutation assert_b_required`,
-`--dip-constant 100`, `--log-terms-cap 1`, or a wrong `--pin`.
+`--dip-constant 100`, or `--log-terms-cap 1`.
 
 **Preserved reports of record (`assets/`).** The two independent
 verifications of the repaired clauses (a)+(b) that the card's
@@ -138,3 +138,10 @@ to its facts. The verifier's disjoint harness, `harness/README.md` and
 `harness/verify_l393_repaired.py` beside the report at that commit, is
 not adopted here; it is read from that commit's tree at the same
 directory.
+
+On 2026-10-02 the harness was converted to read the two pages from the tree
+by path, and its `--pin` flag, which only named a commit, is gone; it exited
+0 on that tree with the invocation above, and the conversion is not a rerun
+of the verification. The running check is the claim's
+`collatz/theory/g2_divergence/L393_exact_factorization/evidence/main.py`,
+which passes.

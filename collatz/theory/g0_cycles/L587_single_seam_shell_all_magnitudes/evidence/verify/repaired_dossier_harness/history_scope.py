@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Check that the licensed repair diff stayed inside its licensed surfaces."""
 
 from __future__ import annotations

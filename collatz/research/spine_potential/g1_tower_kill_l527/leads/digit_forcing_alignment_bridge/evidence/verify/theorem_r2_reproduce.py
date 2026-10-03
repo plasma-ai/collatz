@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-08-01
 """Independent exact audit and scalar counterexample for THEOREM R2.
 
 Unlike the frozen linear-time suffix-maximum driver, the pd leg below compares

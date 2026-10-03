@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Independent exact attacks on the frozen bare-spine composition card.
 
 This is verifier code, not an import of the author's evidence.  The only

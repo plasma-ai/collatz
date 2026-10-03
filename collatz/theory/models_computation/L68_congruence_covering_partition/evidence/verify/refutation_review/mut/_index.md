@@ -60,9 +60,9 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 
 `main.py` imports `tools` from the repository root, which is what
 `PYTHONPATH` supplies; the repository's `.venv` has what `tools` needs.
-`run_mutations.py` here does the same for all nine probes: it fetches the
-three frozen files with `git show` into a temporary folder (or copies the
-evidence folder given as its first argument), applies each mutation from
+`run_mutations.py` here does the same for all nine probes: it copies the
+three files from the tree into a temporary folder (or the evidence folder
+given as its first argument), applies each mutation from
 its own list, runs full mode with the repository root on `PYTHONPATH`, and
 prints one line per probe with the exit code and the failing check lines:
 
@@ -104,3 +104,9 @@ traceback. The mutation in each, by the line of the frozen `util/ndk.py`:
   `j + 1 if j < k else j`, relabeling every first-dip level below k;
   uncaught, exit 0, all 39 checks pass -- the DC2 leg compares levels by
   inequality only and the k = 2 witness check reads level k (Finding 5).
+
+On 2026-10-02 `run_mutations.py` was converted to copy the three files from
+the tree by path; it exited 0 on that tree, and the conversion is not a
+rerun of the review. The running check is the claim's
+`collatz/theory/models_computation/L68_congruence_covering_partition/evidence/main.py`,
+which passes.

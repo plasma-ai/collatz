@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Independent exact-arithmetic audit of the frozen L582 verification record.
 
 This script audits the *adoption record*, not the truth of L582.  It combines

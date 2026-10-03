@@ -1,3 +1,4 @@
+# evidence: entry historical 2026-07-30
 """Shared, stdlib-only utilities for the frozen L618 audit harness."""
 
 from __future__ import annotations

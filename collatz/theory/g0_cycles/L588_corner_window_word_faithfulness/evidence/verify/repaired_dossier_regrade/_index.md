@@ -86,3 +86,6 @@ terminal line
 all six controls observed (`count_regression`,
 `readme_page_copy_repair`, `current_leg_added`, `caps_narrowed`,
 `history_core_change`, `word_modulus`).
+
+`run.sh` compares the dossier as it stood on 2026-07-31 with its base of
+2026-07-30; it is declared historical and is not rerun.

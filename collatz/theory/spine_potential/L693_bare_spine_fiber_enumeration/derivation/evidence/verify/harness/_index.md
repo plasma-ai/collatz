@@ -35,3 +35,7 @@ This harness collects independent exact checks of the L315 and L568 interfaces
 used by the bare-spine derivation, together with mutation probes and retained
 finite results. Its README describes the frozen input, finite coverage,
 negative controls, and invocation.
+
+`verify_l315.py` takes an extraction of the keyhole lead's driver as it
+stood on 2026-07-31 (`mutation_audit.py` drives it); it is declared
+historical and is not rerun.

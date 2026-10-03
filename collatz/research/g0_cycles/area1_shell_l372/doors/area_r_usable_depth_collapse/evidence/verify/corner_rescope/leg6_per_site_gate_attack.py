@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Mutation audit of the archived per-site checker's exit behavior."""
 
 from __future__ import annotations

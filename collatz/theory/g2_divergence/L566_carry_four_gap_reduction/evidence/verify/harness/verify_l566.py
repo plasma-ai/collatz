@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-29
 """Independent exact/structural attack harness for frozen claim L566.
 
 Author route (frozen ``L566/evidence/main.py``): check relocation metadata and

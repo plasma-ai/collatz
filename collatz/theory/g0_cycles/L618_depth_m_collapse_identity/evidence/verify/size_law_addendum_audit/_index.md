@@ -103,3 +103,7 @@ all six controls observed (`planted_exception_exit_1`,
 `matching_term_numerator`). The author probe's fresh `result.json`
 differed from the committed one only in `elapsed_seconds`, the
 byte-reproducibility surface the record names.
+
+`run.sh` reproduces the audit of the dossier as it stood on 2026-07-31, with
+the verdict-time ledger of that date; it is declared historical and is not
+rerun.

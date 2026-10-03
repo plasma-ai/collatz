@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-02T23:49:13Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g2_divergence/L393_exact_factorization/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|verify/]]: Independent verify lane for L393: the adopted independent harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers; assets/ holds the readable copies of the two (a)+(b) reports of record.
+[[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|verify/]]: Independent verify lane for L393: the adopted independent harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a prose-bytes leg reading the claim card and proof page from the tree; assets/ holds the readable copies of the two (a)+(b) reports of record.
 
 ***
 

@@ -45,3 +45,9 @@ re-verified by common.py, so their truth does not depend on the
 generator. The expected pass line reports 15 corroborations and 1
 reproduced refutation — the frozen author's false exit-gating claim,
 not a harness failure.
+
+`author_gate_attack.py` reproduces the accepted-corruption exit of the
+author's aggregator as it stood on 2026-07-30 (the current aggregator
+reports the corrupted probes FAIL and exits 1); it and `run_all.py`, which
+requires that reproduced refutation among its sixteen outputs, are declared
+historical and are not rerun.

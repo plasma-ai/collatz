@@ -62,3 +62,7 @@ depth 64 with largest certified lower bound `Q0>=188`, the arbitrary
 progressions `t = t_0 + s*2^(K-2)`, `NEGATIVE CONTROL: flipped q
 residue bit rejected at every depth`, and ends `L600 CLEARANCE
 REFUTATION PASS: ...` with exit code 0.
+
+`audit_surfaces.py` takes an extraction of the evidence as it stood on
+2026-08-01 (`mutation_matrix.py` drives it); it is declared historical and
+is not rerun.

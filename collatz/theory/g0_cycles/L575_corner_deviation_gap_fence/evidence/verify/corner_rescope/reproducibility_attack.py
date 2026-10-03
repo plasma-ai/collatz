@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Exhibit the frozen L575 reproducibility-note refutation.
 
 Exit zero means the attack hit: the frozen entry-point documentation advertises

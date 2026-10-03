@@ -1,37 +1,30 @@
-"""Definition-first W2S check plus frozen implementation-surface audit."""
+"""Definition-first W2S check plus implementation-surface audit."""
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
-import subprocess
 
 
-PIN = "2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa"
 CF = (1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1)
 IMPLEMENTATIONS = {
     "L576.uniform_check": (
-        "math/g0_cycles/L576_uniform_area2_exclusion/evidence/util/uniform_check.py",
+        "collatz/theory/g0_cycles/L576_uniform_area2_exclusion/evidence/util/uniform_check.py",
         ("self.rho * self.D2 - rj2 * self.D", "two ="),
     ),
     "L587.cover": (
-        "math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/main.py",
+        "collatz/theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/cover/main.py",
         ("lhs = r * L.D2 - r2 * L.D", "lhs == (-1) ** (j - 1)"),
     ),
     "L618.depth_m": (
-        "math/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py",
+        "collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py",
         ("clause_iv_w2s_anchor_at_aj1", "R[j] * D[j - 2] - R[j - 2] * D[j]"),
     ),
 }
 
 
-def git_show(root: Path, path: str) -> str:
-    return subprocess.run(
-        ["git", "-C", str(root), "show", f"{PIN}:{path}"],
-        check=True,
-        text=True,
-        stdout=subprocess.PIPE,
-    ).stdout
+def tree_text(root: Path, path: str) -> str:
+    return (root / path).read_text(encoding="utf-8")
 
 
 def ladder() -> tuple[list[int], list[int], list[tuple[int, ...]]]:
@@ -63,14 +56,7 @@ def main() -> int:
     args = parser.parse_args()
     failures = 0
 
-    root = Path(
-        subprocess.run(
-            ["git", "-C", str(args.repo), "rev-parse", "--show-toplevel"],
-            check=True,
-            text=True,
-            stdout=subprocess.PIPE,
-        ).stdout.strip()
-    )
+    root = args.repo.resolve()
 
     ps, qs, words = ladder()
     numerators = [rho(word) for word in words]
@@ -97,19 +83,19 @@ def main() -> int:
 
     carriers = []
     for name, (path, needles) in IMPLEMENTATIONS.items():
-        source = git_show(root, path)
+        source = tree_text(root, path)
         present = all(needle in source for needle in needles)
         failures += not present
         if present:
             carriers.append(name)
-        print(f"CHECK frozen_implementation_{name}={present} path={path}")
+        print(f"CHECK implementation_{name}={present} path={path}")
 
     at_least_three = len(carriers) >= 3
     failures += not at_least_three
-    print(f"FROZEN_IMPLEMENTATION_COUNT_AT_LEAST={len(carriers)}")
-    print("FROZEN_IMPLEMENTATION_CARRIERS=" + ",".join(carriers))
+    print(f"IMPLEMENTATION_COUNT_AT_LEAST={len(carriers)}")
+    print("IMPLEMENTATION_CARRIERS=" + ",".join(carriers))
     print(
-        "FINDING no-third-implementation premise is false at the pin="
+        "FINDING no-third-implementation premise is false in the tree="
         f"{at_least_three}"
     )
     print(f"IDENTITY_LEVELS_CHECKED={checked}")

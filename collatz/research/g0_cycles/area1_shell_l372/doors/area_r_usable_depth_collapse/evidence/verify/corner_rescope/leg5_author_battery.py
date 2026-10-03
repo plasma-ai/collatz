@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract and grade the M21-X author's four advertised programs."""
+"""Copy and grade the M21-X author's four advertised programs from the tree."""
 
 from __future__ import annotations
 
@@ -7,16 +7,18 @@ import argparse
 import json
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
-import tarfile
 import tempfile
 
 
-PIN = "42d65f4366d45736499f7c469a453643ab532b87"
-SHELL = "math/g0_cycles/L372_area1_shell"
 DOOR_REL = pathlib.Path(
-    "math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse"
+    "collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse"
+)
+# run products the author programs write beside themselves; never copied
+IGNORED = shutil.ignore_patterns(
+    "__pycache__", "output", "output_audit", "output_kill"
 )
 
 
@@ -54,21 +56,8 @@ def main() -> int:
 
     with tempfile.TemporaryDirectory(prefix="m21x_author_") as td:
         temp = pathlib.Path(td)
-        archive = temp / "frozen.tar"
-        with archive.open("wb") as out:
-            archived = subprocess.run(
-                ["git", "-C", str(repo), "archive", PIN, SHELL],
-                stdout=out,
-                stderr=subprocess.PIPE,
-                # Hang guard on the git helper, not on the mathematics.
-                timeout=60,
-            )
-        if archived.returncode:
-            print(archived.stderr.decode("utf-8", errors="replace"))
-            return 1
-        with tarfile.open(archive) as tf:
-            tf.extractall(temp / "frozen", filter="data")
-        door = temp / "frozen" / DOOR_REL
+        door = temp / "door"
+        shutil.copytree(repo / DOOR_REL, door, ignore=IGNORED)
         py = sys.executable
         census = run(
             [py, "evidence/mixed_rung/census.py", "evidence/mixed_rung/output"],
@@ -132,7 +121,7 @@ def main() -> int:
         )
         if ok:
             print(
-                "REAL LEG PASS: archived author battery reproduces "
+                "REAL LEG PASS: author battery reproduces "
                 "146008/145996, 64711 T + 81297 H, five base-only size "
                 "failures, zero valid hits, and all K1--K5 checks"
             )

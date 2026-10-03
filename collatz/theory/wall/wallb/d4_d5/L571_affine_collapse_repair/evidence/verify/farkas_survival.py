@@ -10,12 +10,10 @@ increment.  No numerical approximation of L is used.
 from __future__ import annotations
 
 import argparse
-import subprocess
 import sys
 from pathlib import Path
 
-PIN = "bfee10d38d829b5326df0e757213070aea9bde8d"
-PROOF = "math/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof.md"
+PROOF = "collatz/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof.md"
 
 # A polynomial is a tuple of integer coefficients in ascending powers of L.
 Poly = tuple[int, ...]
@@ -48,15 +46,9 @@ def scale_row(
         total[name] = add(total.get(name, (0,)), mul(weight, coefficient))
 
 
-def bind_frozen_artifact(root: Path) -> None:
-    got = subprocess.run(
-        ["git", "rev-parse", f"{PIN}:{PROOF}"],
-        cwd=root,
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout.strip()
-    print(f"frozen input: {PIN}:{PROOF} -> {got}")
+def bind_subject(root: Path) -> None:
+    size = len((root / PROOF).read_bytes())
+    print(f"subject input: {PROOF} ({size} bytes)")
 
 
 def standard_certificate(k: int) -> dict[str, Poly]:
@@ -175,7 +167,7 @@ def main() -> int:
         raise SystemExit("--max-k must lie in [2,12]")
     if not 3 <= args.max_odd_modulus <= 101:
         raise SystemExit("--max-odd-modulus must lie in [3,101]")
-    bind_frozen_artifact(args.root.resolve())
+    bind_subject(args.root.resolve())
 
     for k in range(2, args.max_k + 1):
         assert_certificate(standard_certificate(k), f"K={k}")

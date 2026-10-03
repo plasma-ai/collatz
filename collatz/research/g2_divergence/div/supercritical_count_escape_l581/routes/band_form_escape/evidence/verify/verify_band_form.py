@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-29
 """Independent exact attack on the frozen L581 band-form route.
 
 This is deliberately disjoint from the author probe.  The author enumerates

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Refute the unfenced 89-term depth-two staircase implication in L574."""
 
 from __future__ import annotations

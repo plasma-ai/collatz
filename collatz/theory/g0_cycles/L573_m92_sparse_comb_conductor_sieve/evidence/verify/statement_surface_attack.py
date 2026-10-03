@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Exhibit L573's frozen proof/evidence method mismatch.
 
 This is a claim-surface attack, not a mathematical counterexample.  The proof

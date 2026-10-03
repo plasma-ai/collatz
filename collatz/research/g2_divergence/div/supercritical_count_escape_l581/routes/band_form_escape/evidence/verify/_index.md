@@ -24,3 +24,7 @@ word enumeration, with all bounds explicit on the command line and a
 negative control that must print DETECTED. The finite search is
 counterexample search and local-algebra reproduction; the global
 proof lives in the README.
+
+`verify_band_form.py` takes an extraction of the route as it stood on
+2026-07-29 and compares its cards with that state; it is declared historical
+and is not rerun.

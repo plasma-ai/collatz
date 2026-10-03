@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Frozen-byte helpers shared by the independent L573 audit legs."""
 
 from __future__ import annotations

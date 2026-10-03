@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """STEPCL carrier and evidence-scope census on the frozen lead tree.
 
 The leg examines the complete six-file frozen lead tree, a ``git archive``

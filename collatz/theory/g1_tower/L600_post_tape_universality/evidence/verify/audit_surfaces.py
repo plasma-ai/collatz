@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-08-01
 """Mutation audit of the four repaired THETA2 evidence surfaces.
 
 The input is a fresh `git archive` extraction rooted at ``--frozen-root``.

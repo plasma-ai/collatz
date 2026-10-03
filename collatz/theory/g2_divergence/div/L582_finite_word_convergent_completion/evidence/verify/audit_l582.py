@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact-arithmetic attack harness for the L582 statement surface.
 
-This program reads only the commissioned pinned paths with ``git show``.  It
+This program reads only the commissioned paths, from the tree.  It
 does not open L582's proof page or Lean proof/fidelity files.  Its mathematical
 route is endpoint-first: after finding an exponent by direct cyclic
 enumeration, it reconstructs the realizer backwards from the power-of-two
@@ -17,17 +17,18 @@ import json
 import math
 import random
 import re
-import subprocess
 import sys
 from pathlib import Path
 from typing import Iterable, Sequence
 
 
-DEFAULT_PIN = "5b452fa9fb5e61463189df82519fdd0ab2ec0603"
 FIXED_RANDOM_SEED = 582_2026_0731
 
-CARD = "math/g2_divergence/div/L582_finite_word_convergent_completion/_index.md"
-LEDGER = "math/lemmas.md"
+CARD = (
+    "collatz/theory/g2_divergence/div/"
+    "L582_finite_word_convergent_completion/_index.md"
+)
+LEDGER = "collatz/lemmas.md"
 STATEMENT = (
     "lean/Collatz/G2Divergence/"
     "L582_FiniteWordConvergentCompletion/Statement.lean"
@@ -41,7 +42,7 @@ L260_STATEMENT = "lean/Collatz/Wall/L260_ScheduleRigidity/Statement.lean"
 L260_WORDS = "lean/Collatz/Wall/L260_ScheduleRigidity/Words.lean"
 CORE_MAPS = "lean/Collatz/Core/Maps.lean"
 
-PINNED_PATHS = (
+AUDITED_PATHS = (
     CARD,
     STATEMENT,
     CONTENT,
@@ -61,22 +62,10 @@ def require(condition: bool, message: str) -> None:
         raise AuditFailure(message)
 
 
-def git_bytes(root: Path, pin: str, path: str) -> bytes:
-    proc = subprocess.run(
-        ["git", "-C", str(root), "show", f"{pin}:{path}"],
-        check=False,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-    )
-    require(
-        proc.returncode == 0,
-        f"cannot read pinned path {path}: {proc.stderr.decode(errors='replace')}",
-    )
-    return proc.stdout
-
-
-def git_text(root: Path, pin: str, path: str) -> str:
-    return git_bytes(root, pin, path).decode("utf-8")
+def tree_bytes(root: Path, path: str) -> bytes:
+    target = root / path
+    require(target.is_file(), f"cannot read path {path}")
+    return target.read_bytes()
 
 
 def normalized(text: str) -> str:
@@ -213,9 +202,9 @@ def randomized_words(count: int) -> list[tuple[int, ...]]:
     return sorted(words, key=lambda word: (len(word), word))
 
 
-def source_audit(root: Path, pin: str) -> tuple[int, int]:
-    paths = (*PINNED_PATHS, LEDGER)
-    blobs = {path: git_bytes(root, pin, path) for path in paths}
+def source_audit(root: Path) -> tuple[int, int]:
+    paths = (*AUDITED_PATHS, LEDGER)
+    blobs = {path: tree_bytes(root, path) for path in paths}
 
     card = blobs[CARD].decode()
     statement = blobs[STATEMENT].decode()
@@ -415,7 +404,7 @@ def source_audit(root: Path, pin: str) -> tuple[int, int]:
         and "def realizerExists : Prop :=" in l260_statement,
     )
     shape(
-        "pinned ledger exact dependency disclosure",
+        "ledger exact dependency disclosure",
         any(
             line.startswith("| L582 |")
             and "`Collatz.L582.claim`" in line
@@ -467,7 +456,7 @@ def source_audit(root: Path, pin: str) -> tuple[int, int]:
 
     print(
         "SOURCE_SURFACE=PASS "
-        f"pinned_paths={len(PINNED_PATHS)} "
+        f"audited_paths={len(AUDITED_PATHS)} "
         f"shape_checks={len(shape_checks)} "
         f"mutation_checks={mutation_checks}"
     )
@@ -774,27 +763,16 @@ def main() -> int:
         "--root",
         required=True,
         type=Path,
-        help="repository root containing the pinned Git object",
+        help="repository root",
     )
-    parser.add_argument("--pin", default=DEFAULT_PIN)
     args = parser.parse_args()
 
     root = args.root.resolve()
     require((root / ".git").exists(), f"not an explicit Git worktree root: {root}")
-    resolved = subprocess.run(
-        ["git", "-C", str(root), "rev-parse", f"{args.pin}^{{commit}}"],
-        check=False,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
-    )
-    require(resolved.returncode == 0, f"pin does not resolve: {args.pin}")
-    require(resolved.stdout.strip() == args.pin, "pin resolved to another commit")
 
     print("L582_FIDELITY_HARNESS")
-    print(f"pin={args.pin}")
     print(f"python={sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}")
-    source_audit(root, args.pin)
+    source_audit(root)
     counts = mathematical_audit()
     print(
         "DEPENDENCY_AND_DISCLOSURE=PASS "

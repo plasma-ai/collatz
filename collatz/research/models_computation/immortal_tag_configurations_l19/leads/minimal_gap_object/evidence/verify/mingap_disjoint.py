@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Independent exact-arithmetic attacks on the pinned MINGAP package.
 
 The author's U_2 checker uses forward signature refinement and all-pairs

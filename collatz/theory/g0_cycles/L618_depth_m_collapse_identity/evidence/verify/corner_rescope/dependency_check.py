@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Verdict-time parent-ledger dependency check for frozen L618.
 
 The ledger read uses the exact parent revision recorded for Subject 4 in the

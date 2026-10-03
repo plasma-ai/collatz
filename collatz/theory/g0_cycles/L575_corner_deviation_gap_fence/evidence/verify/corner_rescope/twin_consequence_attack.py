@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Refute L575's claim that its plus-law holds verbatim on the 3x-1 twin.
 
 Exit zero means the frozen consequence sentence was found and the exact

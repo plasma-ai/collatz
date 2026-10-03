@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-29
 """Independent refutation harness for frozen claim L565.
 
 Rerun from the repository root, with ``<scratch>`` any writable directory

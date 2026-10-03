@@ -123,3 +123,6 @@ done
 `resolution_probe.py` is the bounded name-resolution probe of the
 pinned surfaces; `audit_author_gating.py` is the pinned-defect gating
 reproducer (it exits 0 exactly while the ungated channels reproduce).
+
+`theorem_r2_reproduce.py` checks the lead page's definition sentences as
+they stood on 2026-08-01; it is declared historical and is not rerun.

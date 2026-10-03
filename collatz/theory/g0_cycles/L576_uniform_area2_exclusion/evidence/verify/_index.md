@@ -35,3 +35,10 @@ verdict-flipping controls. It is the verifier's document, edited in
 place under convention 9, keeping its subject revision, paths, scope,
 dates and verdict and naming the verifier by role. Current standing
 belongs to the claim's verification record.
+
+On 2026-10-02 `w2s_surface.py` was converted to read the three
+implementation programs from the tree by path; it exited 0 on that tree, and
+the conversion is not a rerun of the verification. The running check is the
+claim's
+`collatz/theory/g0_cycles/L576_uniform_area2_exclusion/evidence/main.py`,
+which passes.

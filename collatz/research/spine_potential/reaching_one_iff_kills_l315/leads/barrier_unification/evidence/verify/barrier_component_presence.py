@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Reproduce the missing-Pi-0-2 finding on the exact frozen BARRIER tree.
 
 The artifact root is a ``git archive`` extraction of the reviewed commit REV.

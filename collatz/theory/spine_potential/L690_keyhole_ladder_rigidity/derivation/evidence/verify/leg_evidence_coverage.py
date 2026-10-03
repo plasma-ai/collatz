@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""C7: frozen-artifact evidence-wiring and coverage audit.
+"""C7: evidence-wiring and coverage audit.
 
-The leg extracts committed bytes from the pinned commit with ``git archive``
-into a temporary directory, then parses the two author drivers with Python's
-AST.  It passes only when it reproduces the report's refutation exhibit:
+The leg reads the lead's pages and drivers from the tree, then parses the two
+author drivers with Python's AST.  It passes only when it reproduces the
+report's refutation exhibit:
 ``question3_sharp.py`` calls a seven-rung object “the whole pinned transport
 spine” although ``main.py`` defines five further nondegenerate pinned rungs,
 and the advertised ``python3 evidence/main.py`` entry point never invokes the
@@ -15,18 +15,11 @@ from __future__ import annotations
 
 import argparse
 import ast
-import io
-import subprocess
-import tarfile
-import tempfile
 from pathlib import Path
 
 
-PIN = "a765a146c9ce460af63d4f3568339b40999d2188"
-REL = (
-    "math/spine_potential/L315_reaching_one_iff_kills/leads/"
-    "keyhole_ladder_rigidity"
-)
+# the lead folder, which holds this leg under evidence/verify/
+LEAD = Path(__file__).resolve().parents[2]
 
 
 def literal_assignment(tree: ast.AST, name: str, env: dict[str, int] | None = None):
@@ -69,36 +62,10 @@ def main() -> int:
     parser.add_argument("--negative-control", action="store_true")
     args = parser.parse_args()
 
-    root = subprocess.run(
-        ["git", "rev-parse", "--show-toplevel"],
-        check=True,
-        text=True,
-        stdout=subprocess.PIPE,
-        # Hang guard on the git helper, not on the mathematics.
-        timeout=10,
-    ).stdout.strip()
-    archive = subprocess.run(
-        ["git", "archive", PIN, REL],
-        cwd=root,
-        check=True,
-        stdout=subprocess.PIPE,
-        # Hang guard on the git helper, not on the mathematics.
-        timeout=30,
-    ).stdout
-    with tempfile.TemporaryDirectory(prefix="rigidity_pin_") as tmp:
-        with tarfile.open(fileobj=io.BytesIO(archive), mode="r:") as tar:
-            members = tar.getmembers()
-            assert all(
-                not Path(member.name).is_absolute()
-                and ".." not in Path(member.name).parts
-                for member in members
-            )
-            tar.extractall(tmp, members=members, filter="data")
-        base = Path(tmp) / REL
-        main_source = (base / "evidence/main.py").read_text()
-        sharp_source = (base / "evidence/question3_sharp.py").read_text()
-        card = (base / "_index.md").read_text()
-        evidence_card = (base / "evidence/_index.md").read_text()
+    main_source = (LEAD / "evidence/main.py").read_text()
+    sharp_source = (LEAD / "evidence/question3_sharp.py").read_text()
+    card = (LEAD / "_index.md").read_text()
+    evidence_card = (LEAD / "evidence/_index.md").read_text()
 
     main_tree = ast.parse(main_source)
     sharp_tree = ast.parse(sharp_source)

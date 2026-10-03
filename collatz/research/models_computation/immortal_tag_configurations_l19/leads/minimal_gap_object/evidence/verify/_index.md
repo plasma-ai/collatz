@@ -22,3 +22,7 @@ and exhibited failing inputs for the frozen package.
 Candidate independent verdict on the frozen package:
 **refuted-as-stated**.  This record is tier 0 until the corpus's grading channel
 adopts it; author repairs do not inherit the verifier's standing.
+
+`mingap_disjoint.py` reads the package as it stood on 2026-07-31 (its
+reproducibility-note exhibit names the line of the microcode check at that
+date); it is declared historical and is not rerun.

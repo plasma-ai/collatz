@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Extract and grade the frozen L619 author evidence reproducibly."""
 
 from __future__ import annotations

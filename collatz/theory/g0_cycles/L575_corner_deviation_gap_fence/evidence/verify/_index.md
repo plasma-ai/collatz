@@ -42,3 +42,7 @@ convention 9, keeping their subject revisions, paths, scope, dates and
 verdicts, naming each verifier by role, writing the batch vocabulary
 in the corpus's terms (subject, batch) and writing the scratch directories
 in the rerun commands as neutral ignored `tmp/` paths.
+
+`statement_strength_attack.py` exhibits the vacuity sentence of
+`evidence/util/gap_bound.py` as it stood on 2026-07-30, since removed; it is
+declared historical and is not rerun.

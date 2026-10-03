@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Static/data attack on the extended package's agreement claim.
 
 Adoption repair (paths only, never a check): the frozen extraction root the

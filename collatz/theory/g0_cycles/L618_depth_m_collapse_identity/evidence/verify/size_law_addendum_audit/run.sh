@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# evidence: entry historical 2026-07-31
 set -euo pipefail
 
 PIN=5204a79cc259b282121763f233f2bc7486dde708

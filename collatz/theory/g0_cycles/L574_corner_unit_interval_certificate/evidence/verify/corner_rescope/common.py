@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Shared frozen-byte and assertion utilities for the independent L574 audit."""
 
 from __future__ import annotations

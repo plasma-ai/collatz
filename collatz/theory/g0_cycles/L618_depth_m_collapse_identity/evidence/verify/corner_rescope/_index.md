@@ -32,3 +32,17 @@ frozen author evidence from committed bytes; dependency_check.py audits
 the imports against the sanctioned ledger; surface_attack.py probes the
 proof surface. Every leg pairs with verdict-flipping planted controls;
 README carries the rerun contract.
+
+On 2026-10-02 `mathematical_attack.py` was converted to read the claim card
+from the tree by path, its one input, read to confirm the claim id; it
+exited 0 on that tree, and the conversion is not a rerun of the
+verification. The running checks are the claim's
+`collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/main.py`
+and
+`collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/main.py`,
+which pass. `author_reproduce.py` compares against the report recorded on
+2026-07-30, which the tree does not hold, `dependency_check.py` replays the
+verdict-time ledger of that date, `surface_attack.py` checks the line
+inventory and file list of the claim tree at that date, and `common.py` is
+the git helper the three keep; all four are declared historical and are not
+rerun.

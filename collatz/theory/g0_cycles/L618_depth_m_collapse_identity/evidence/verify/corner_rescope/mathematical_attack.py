@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fifth-route, exact-arithmetic attack on frozen L618.
+"""Fifth-route, exact-arithmetic attack on L618.
 
 No author or prior-verifier module is imported.  The route differs from both:
 
@@ -26,8 +26,11 @@ import json
 from math import gcd
 from pathlib import Path
 
-from common import Audit, CLAIM, CheckFailure, PIN, git_text, require
+from common import Audit, CheckFailure, require
 
+
+# the claim card, read from the tree below --repo-root
+CARD = Path("collatz/theory/g0_cycles/L618_depth_m_collapse_identity/_index.md")
 
 CF = (1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4)
 RAW_JMAX = 13
@@ -253,10 +256,10 @@ def run(args: argparse.Namespace) -> int:
     out_dir = args.out_dir.resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # This read checks that the arithmetic target is the requested frozen row;
-    # no working-tree math byte and no author code is used.
-    statement = git_text(repo_root, PIN, f"{CLAIM}/_index.md")
-    require("id: L618" in statement, "frozen claim id mismatch")
+    # This read checks that the arithmetic target is the L618 card; no author
+    # code is used.
+    statement = (repo_root / CARD).read_text(encoding="utf-8")
+    require("id: L618" in statement, "claim id mismatch")
     audit = Audit()
 
     ln2 = log_interval(2)
@@ -594,7 +597,6 @@ def run(args: argparse.Namespace) -> int:
         controls.finish("L618 MATHEMATICAL ATTACK: ALL CONTROLS FLIPPED")
 
     summary = {
-        "pin": PIN,
         "cf_digits": list(derived_cf),
         "p16": p[16],
         "q16": q[16],

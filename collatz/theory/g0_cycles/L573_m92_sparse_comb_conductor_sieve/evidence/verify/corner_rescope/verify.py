@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Independent exact-arithmetic audit battery for frozen claim L573.
 
 The author obtains each exceptional exponent with baby-step/giant-step.

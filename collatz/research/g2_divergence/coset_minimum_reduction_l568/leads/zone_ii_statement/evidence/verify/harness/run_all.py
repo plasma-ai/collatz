@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-30
 """Run every independent Zone-II audit leg; exit nonzero on any mismatch."""
 
 from __future__ import annotations
