@@ -2,9 +2,9 @@
 name: research
 desc: |
   Develop editable arguments, preserve useful partial work and obstructions,
-  and connect research to precise targets, source results, and evidence, with
-  the Collatz-specific target identifiers, status words, and generated views in
-  their own section.
+  connect research to precise targets, source results, and evidence, and
+  state the lead page format, with the Collatz-specific target identifiers,
+  status words, and generated views in their own section.
 tags: []
 sources: []
 created: 2026-09-17T00:00:00Z

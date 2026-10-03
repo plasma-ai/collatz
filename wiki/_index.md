@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-10-02T16:59:34Z
+updated: 2026-10-03T03:36:20Z
 ---
 
 # wiki
@@ -64,9 +64,9 @@ Complements anatomy.md (the law); this page is the tooling how-to, with the
 Collatz-specific rules in their own section.
 
 [[research|research]]: Develop editable arguments, preserve useful partial work
-and obstructions, and connect research to precise targets, source results, and
-evidence, with the Collatz-specific target identifiers, status words, and
-generated views in their own section.
+and obstructions, connect research to precise targets, source results, and
+evidence, and state the lead page format, with the Collatz-specific target
+identifiers, status words, and generated views in their own section.
 
 [[tools|tools]]: The shared Python layer: the evidence harness, the ledger
 generator and gate battery contracts, how evidence code builds on them, and the

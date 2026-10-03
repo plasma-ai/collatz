@@ -215,7 +215,7 @@ Run the corpus's executable evidence and report, gating nothing:
 ```shell
 uv run --no-sync collatz evidence --list
 uv run --no-sync collatz evidence --quick --jobs 1
-uv run --no-sync collatz evidence --select collatz/theory/wall/L1_first
+uv run --no-sync collatz evidence --select collatz/theory/g0_cycles/L1_cycle_bijection
 ```
 
 `collatz evidence` finds every `main.py` under an `evidence/` folder of
