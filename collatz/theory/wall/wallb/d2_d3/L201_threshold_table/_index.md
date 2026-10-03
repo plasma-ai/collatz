@@ -231,19 +231,19 @@ close with no gap and the sliver is walled where it stands]].
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes. Author-recorded (tier 0): this card describes a second
 independent verification pass whose contract-complete report the
-commissioning grader graded against the frozen statement at pin
-`c4f63274ec2969223b6bda01b5f6321a74d6e370`, with the verdict
-`refutation-failed / contract met`. The verifier was charged to refute the
-row, mapped every statement clause, re-ran the frozen author evidence, and
-preserved structurally disjoint exact arithmetic attacks at the mathematical
-sign-site: the `x+1` anchor read and the endpoint correction
-`c_K = 3^K - 2^K`. The attacks found no substantive failure. The only
-load-bearing external premise, L167's MARF template and block genericity
-proviso, stood at tier 1 at verdict filing (L167 reads tier 0 in the live
-ledger since 5155ab64 lowered it). Neither that report nor its grade is
-retained: the report commit and the claim pin are not in this repository's
-history, and the verification home says so, so the verdict and grade exist
-only in this paragraph, which is not a record. What is retained under
+commissioning grader graded against the frozen statement at the pin of
+2026-07-26, with the verdict `refutation-failed / contract met`. The
+verifier was charged to refute the row, mapped every statement clause,
+re-ran the frozen author evidence, and preserved structurally disjoint exact
+arithmetic attacks at the mathematical sign-site: the `x+1` anchor read and
+the endpoint correction `c_K = 3^K - 2^K`. The attacks found no substantive
+failure. The only load-bearing external premise, L167's MARF template and
+block genericity proviso, stood at tier 1 at verdict filing (L167 reads tier
+0 in the live ledger since it was lowered on 2026-09-17). Neither that
+report nor its grade is retained: the report commit and the claim pin are
+not in this repository's history, and the verification home says so, so the
+verdict and grade exist only in this paragraph, which is not a record. What
+is retained under
 [[theory/wall/wallb/d2_d3/L201_threshold_table/evidence/verify/_index|evidence/verify/]]
 is custody only and asserts no tier and no refutation: the second pass's
 keeper legs `l201_anchor_leg.py` and `exactlog2.py`, the first pass's

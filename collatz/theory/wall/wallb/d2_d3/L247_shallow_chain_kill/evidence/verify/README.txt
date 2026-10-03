@@ -2,7 +2,7 @@
 
 Independent attack and verification harness for the whole-row
 verification of L247 (`math/wall/wallb/d2_d3/L247_shallow_chain_kill`)
-at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, run by the independent
+at the pin frozen for the review of 2026-07-27, run by the independent
 verifier. The report consuming these legs is
 `report.txt` beside the legs.
 

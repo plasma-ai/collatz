@@ -209,16 +209,15 @@ this row narrows; every other clause of L560 survived its independent
 verification, and the adopted refutation harness beside L560's evidence re-runs
 against this row's subject matter unchanged. The surviving fragments of both are
 restated here with proof rather than cited. The statement's two glosses "cited
-at tier 1" on L167 record the standing at bfff36c3; L167 reads tier 0 in the
-live ledger since 5155ab64 lowered it.
+at tier 1" on L167 record the standing as of 2026-09-17T18:18:48Z; L167 reads
+tier 0 in the live ledger since it was lowered on 2026-09-17T20:31:07Z.
 
 **Tier 1.** The whole statement survived the independent batch
-fresh-context adversarial verification (its L571 section of the report
-at commit `50226448`, retained as
+fresh-context adversarial verification (its L571 section of the report of
+2026-07-30T15:04:16Z, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 retained tier-1 verification report under evidence/verify/]]), charged to
-refute the row frozen at pin
-`bfee10d38d829b5326df0e757213070aea9bde8d`; its verdict is
+refute the row frozen at the pin of 2026-07-30T08:55:26Z; its verdict is
 **refutation-failed** on a three-leg harness, adopted whole as the keeper
 legs under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|evidence/verify/]]
@@ -241,7 +240,8 @@ verification, never self-promotion.
 
 This grading record was itself adjudicated **refuted-as-stated** — record
 only, no finding on the mathematics and no tier move — on the report of
-the later batch fresh-context verification (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|its report on this record, retained under evidence/verify/]]),
+the later batch fresh-context verification (the report of 2026-07-31;
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|its report on this record, retained under evidence/verify/]]),
 for two record defects, both repaired here: the relied-on keeper legs had
 no claim-local home (they are now adopted under `evidence/verify/`, re-run
 green from this tree), and the harness was described as unqualifiedly

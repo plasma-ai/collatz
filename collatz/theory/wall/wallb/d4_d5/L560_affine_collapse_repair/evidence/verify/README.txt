@@ -1,8 +1,8 @@
 # L560 verification harness
 
 Independent attack and verification harness for the whole-row verification
-of L560 (`math/wall/wallb/d4_d5/L560_affine_collapse_repair/` at pinned
-commit `1daf126307b33f8a11b2d1582d6b5690043c82c0`, the author branch at
+of L560 (`math/wall/wallb/d4_d5/L560_affine_collapse_repair/` at the pin
+frozen for the review of 2026-07-27, the author branch at
 freeze).
 
 ## Rerun

@@ -200,20 +200,19 @@ tree nor in its history, and the reviewed pin is not in this repository's
 history.
 
 **Standing addendum (verification pass).** This card describes a fresh-context
-refutation review of the whole displayed statement frozen at pin
-`01b669694c250c06132d1b711d38ec3e5dae0a18`. The isolated verifier was charged
-to refute, read committed bytes only, and returned **refutation-failed**; the
-commissioning grader graded the report contract complete. Its strongest attack
-rebuilt the seven chains as raw data, rechecked every hop with a one-shot
-affine-fold engine, recomputed the validity-point minima without the
-constructor, and separately built non-fixture shallow chains with a
-verifier-owned DFS. It also attacked the endpoint/validity-point quantifier and
-the sign-oriented shallow cancellation. `depends_on` is empty, so clause (e)
-passes. The disposition under `evidence/verify/` records the filing-time
-promotion to tier 1; that promotion is not in force, because the verdict and
-grade exist only in that disposition and in this paragraph, neither of which
-is a reviewer's report or a grade by a separate grader. No standing from L246,
-L247, or L301 is inherited.
+refutation review of the whole displayed statement frozen for the review of
+2026-07-27. The isolated verifier was charged to refute, read committed bytes
+only, and returned **refutation-failed**; the commissioning grader graded the
+report contract complete. Its strongest attack rebuilt the seven chains as raw
+data, rechecked every hop with a one-shot affine-fold engine, recomputed the
+validity-point minima without the constructor, and separately built non-fixture
+shallow chains with a verifier-owned DFS. It also attacked the
+endpoint/validity-point quantifier and the sign-oriented shallow cancellation.
+`depends_on` is empty, so clause (e) passes. The disposition under
+`evidence/verify/` records the filing-time promotion to tier 1; that promotion
+is not in force, because the verdict and grade exist only in that disposition
+and in this paragraph, neither of which is a reviewer's report or a grade by a
+separate grader. No standing from L246, L247, or L301 is inherited.
 
 **Scope decisions.** The proposition includes exactly the general telescope,
 the ledger conditional on \(\alpha=0\), shallow cancellation, the conditional

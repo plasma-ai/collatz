@@ -1,7 +1,6 @@
 {
   "purpose": "Exact historical inputs for the retained L199 author-route rerun; neither a new mathematical check nor an independent verification.",
-  "source_commit": "9c3fef71fe7d43a7af769ad3548a15c6e2575d9d",
-  "source_tree": "420d5c481274338010b62667f1b7a4b2a92cfee2",
+  "source_date": "2026-07-27",
   "reader": "collatz/theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_h_author_rerun.sh",
   "archive": "author_rerun.tar.gz",
   "archive_format": "USTAR, sorted original repository-relative paths, original modes, uid/gid 0, empty owner names, mtime 0; gzip filename empty and mtime 0",
@@ -9,7 +8,6 @@
     {
       "path": "math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/main.py",
       "git_mode": "100644",
-      "git_blob": "0e4f3471d16fb9ffe332117eef1152587a8dbf99",
       "role": "frozen author program"
     }
   ]

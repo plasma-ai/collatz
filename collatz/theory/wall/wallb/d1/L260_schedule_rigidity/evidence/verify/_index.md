@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T05:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-03T02:34:09Z
 ---
 
 # theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify
@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/main.py|main.py]]: ...
 
-[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent whole-statement fidelity audit of `Collatz.L260.claim` at
-subject revision bfff36c3: the reviewer's report (verdict
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent whole-statement fidelity audit of `Collatz.L260.claim` as
+of 2026-09-17T18:18:48Z: the reviewer's report (verdict
 refuted-as-stated for the whole-statement rendering; every rendered
 conjunct holds at equal or greater strength) and the separate
 grader's grade (PASS on the review, tier 2 declined, no tier

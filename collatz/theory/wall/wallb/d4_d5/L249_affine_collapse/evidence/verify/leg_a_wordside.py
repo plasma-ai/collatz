@@ -1,7 +1,7 @@
 """L249 verify leg A — affine collapse attacked word-side.
 
 Verifier-authored, written blind from the frozen claim statement and
-proof at commit c4f63274ec2969223b6bda01b5f6321a74d6e370. Exact
+proof as they stood on 2026-07-26. Exact
 arithmetic: Python integers only; no float feeds any verdict.
 
 DISJOINTNESS from the author's route (evidence/main.py at the pin),
@@ -84,8 +84,8 @@ Checks (failing input named per check):
       differs by >= 2 (fence false) or no cell differs (the
       restriction would be vacuous).
 
-The exact census source path and Git blob ID at the pin are recorded
-in ../assets/provenance.json. No historical Git objects are needed.
+The exact census source path at the pin is recorded in
+../assets/provenance.json. No historical Git objects are needed.
 
 Rerun: python3 leg_a_wordside.py       (~0.3 s, exit 0 = green)
 """
@@ -95,7 +95,7 @@ import sys
 import random
 from pathlib import Path
 
-PIN = "c4f63274ec2969223b6bda01b5f6321a74d6e370"
+SUBJECT_DATE = "2026-07-26"
 CENSUS_PATH = ("math/wall/wallb/d4_d5/L249_affine_collapse/"
                "evidence/output/joint_census.md")
 CENSUS_ASSET = Path(__file__).resolve().parent.parent / "assets" / "joint_census.md"
@@ -486,7 +486,7 @@ def main():
     if failures:
         print(f"\n{len(failures)} FAILURE(S): {failures}")
         return 1
-    print(f"\nall checks pass (pin {PIN})")
+    print(f"\nall checks pass (subject of {SUBJECT_DATE})")
     return 0
 
 

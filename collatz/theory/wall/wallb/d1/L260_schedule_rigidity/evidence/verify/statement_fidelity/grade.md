@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/grade
 title: "Grade: L260 whole-statement fidelity audit"
-desc: "Grade of the L260 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own re-map and recomputation; grade PASS on the review, tier 2 declined at bfff36c3 and no tier asserted, with the partial-kernel-warrant standing form and two routes to a future tier 2 prescribed."
+desc: "Grade of the L260 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own re-map and recomputation; grade PASS on the review, tier 2 declined as of 2026-09-17 and no tier asserted, with the partial-kernel-warrant standing form and two routes to a future tier 2 prescribed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -21,12 +21,10 @@ frozen subject.
   `collatz/theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/report.md`
   (on filing, re-cite the report and this grade by their repository
   paths under `evidence/verify/`; the scratch path is not the citation).
-- **Subject:** revision `bfff36c3` (full
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read from the read-only
-  checkout at that commit (`git rev-parse HEAD` confirmed;
-  `lean/` tree `d700c72a23bd29d940896ca10852f6a16a55ec95`; toolchain
-  `leanprover/lean4:v4.32.0-rc1`). Paths:
-  `collatz/theory/wall/wallb/d1/L260_schedule_rigidity/_index.md`
+- **Subject:** the paths below as of 2026-09-17, read from the read-only
+  checkout of the repository as it stood on that date (the `lean/`
+  subtree as it stood then; toolchain `leanprover/lean4:v4.32.0-rc1`).
+  Paths: `collatz/theory/wall/wallb/d1/L260_schedule_rigidity/_index.md`
   (`statement:` field), `lean/Collatz/Wall/L260_ScheduleRigidity/`
   `{Statement,Words,Tables,Fidelity,Proof}.lean`, `lean/Manifest.json`
   (L260 record), `collatz/standing.md` and `collatz/lemmas.md` L260 rows.
@@ -35,8 +33,8 @@ frozen subject.
   assertion "the declaration `Collatz.L260.claim` renders the card's
   whole statement faithfully". Not a refutation of any mathematical
   sentence: no Lean conjunct and no card sentence was shown false.
-- **Tier:** **tier 2 declined** at `bfff36c3`. No tier is asserted by
-  this grade (see Tier below).
+- **Tier:** **tier 2 declined** as of 2026-09-17. No tier is asserted
+  by this grade (see Tier below).
 
 ## 1. Contract check
 
@@ -50,7 +48,7 @@ Every required part is present and identifiable.
 | (b) Checklist verdicts, item by item | "(b) Checklist verdicts" | present: 7 canonical modes, the Collatz-specific 2-adic item, and all 12 named patterns each carry an explicit verdict or an explicit not-applicable |
 | (c) Weakest steps, up to three | "(c) Weakest steps" | present: three, each re-derived |
 | (d) Strongest attack | "(d) Strongest attack" | present, with exact witnesses (file, line range, card clause) |
-| (e) Dependencies and standing reading | "(e) Dependencies" | present: vacuous (`depends_on: []`, manifest `depends: []`, no claim id in the statement); standing row at `bfff36c3` quoted |
+| (e) Dependencies and standing reading | "(e) Dependencies" | present: vacuous (`depends_on: []`, manifest `depends: []`, no claim id in the statement); standing row as of 2026-09-17 quoted |
 | Attacks | "Attacks run" 1-5 | present |
 | Numbered findings | "Findings" 1-6 | present, each with severity, load-bearing status and witness |
 | Verdict spelled in full | "Verdict" | present |
@@ -198,7 +196,7 @@ required contract or independence fact is unmet.
 
 ## 5. Tier
 
-- **Tier 2 declined** for L260 at `bfff36c3`. The kernel proof plus
+- **Tier 2 declined** for L260 as of 2026-09-17. The kernel proof plus
   this audit do not warrant it: the audit's verdict is refuted-as-stated
   for whole-statement fidelity, so the tier-2 branch of the tree is not
   satisfied. The card's `tier: 2` and its standing sentence "rendering
@@ -210,8 +208,8 @@ required contract or independence fact is unmet.
   partial-kernel-warrant rule the claim keeps its evidence-earned tier
   with the covered scope named. The integrator determines that tier from
   the retained verification record under the contract. For the
-  integrator's information: at `bfff36c3`, `evidence/verify/` holds only
-  the blind reproduction leg (`main.py`) and its index; the card's
+  integrator's information: as of 2026-09-17, `evidence/verify/` holds
+  only the blind reproduction leg (`main.py`) and its index; the card's
   Standing describes earlier independent reviews but no report or grade
   record is retained, so a tier-1 assertion needs its own graded record.
 
@@ -228,13 +226,14 @@ required contract or independence fact is unmet.
    Regenerate `collatz/lemmas.md` and `collatz/standing.md` from the
    corrected source.
 2. Two routes to a future tier 2, each needing a fresh fidelity audit
-   at its own revision (this grade is about `bfff36c3` only): (a) add
-   the missing conjuncts, for which the sign sentences already exist as
-   theorems in `Proof.lean` and the per-window corollary would need the
-   block/segment composition and the exhibit formalized; or (b) move
-   the per-window corollary and exhibit out of the statement field into
-   their own claim or the proof page, leaving a statement the
-   declaration renders whole, and package the sign sentences.
+   at its own revision (this grade is about the text of 2026-09-17
+   only): (a) add the missing conjuncts, for which the sign sentences
+   already exist as theorems in `Proof.lean` and the per-window
+   corollary would need the block/segment composition and the exhibit
+   formalized; or (b) move the per-window corollary and exhibit out of
+   the statement field into their own claim or the proof page, leaving
+   a statement the declaration renders whole, and package the sign
+   sentences.
 3. The non-author clean-checkout Lean gate (`lake exe cache get`,
    `lake build`, `lake exe audit --check`) was run by neither reviewer
    nor grader (read-only checkout). It is the tier law's requirement at
@@ -243,12 +242,13 @@ required contract or independence fact is unmet.
 4. The reviewer's scratch Python leg carries no evidentiary weight; the
    grader's recomputation below is the retained spot-check and is a
    translation check, not claim evidence.
-5. Dependency reading used: (e) vacuous; `collatz/standing.md` at
-   `bfff36c3` row `| L260 | schedule rigidity | wall | proved | 2 |
-   Collatz.L260.claim |`; no other claim's standing was consumed.
+5. Dependency reading used: (e) vacuous; `collatz/standing.md` as
+   of 2026-09-17 row `| L260 | schedule rigidity | wall | proved |
+   2 | Collatz.L260.claim |`; no other claim's standing was
+   consumed.
 6. On filing, strip the scratch path from the report citation and cite
    the report and this grade by repository path and the subject by
-   revision `bfff36c3`, per the git-identity convention.
+   date (2026-09-17) and paths, per the identity convention.
 
 ## Appendix: grader recomputation script (Python 3, standard library)
 

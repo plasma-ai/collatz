@@ -252,7 +252,7 @@ shape toward exceptional-set structure rather than budget arithmetic.
   exhibit re-runnable from L560's evidence (the z-versus-member
   regression).
 - [x] Contract-complete verification outcome booked: refuted as
-  stated at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` by
+  stated at the pin frozen for the review of 2026-07-27 by
   the grade of the commissioning grader on an isolated
   fresh-context verifier's report (locus = the compound EVEN3X1
   parenthetical; every other displayed clause survived attack; the

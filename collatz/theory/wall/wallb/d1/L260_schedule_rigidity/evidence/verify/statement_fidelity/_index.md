@@ -1,8 +1,8 @@
 ---
 name: theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity
 desc: |
-  Independent whole-statement fidelity audit of `Collatz.L260.claim` at
-  subject revision bfff36c3: the reviewer's report (verdict
+  Independent whole-statement fidelity audit of `Collatz.L260.claim` as
+  of 2026-09-17T18:18:48Z: the reviewer's report (verdict
   refuted-as-stated for the whole-statement rendering; every rendered
   conjunct holds at equal or greater strength) and the separate
   grader's grade (PASS on the review, tier 2 declined, no tier
@@ -11,22 +11,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-09-17T20:45:00Z
+updated: 2026-10-03T02:34:09Z
 ---
 
 # theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity
 
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|..]]
 
-[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/grade|grade]]: Grade of the L260 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own re-map and recomputation; grade PASS on the review, tier 2 declined at bfff36c3 and no tier asserted, with the partial-kernel-warrant standing form and two routes to a future tier 2 prescribed.
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/grade|grade]]: Grade of the L260 whole-statement fidelity audit by a separately spawned fresh-context session (Claude Fable 5.1): contract, independence and the grader's own re-map and recomputation; grade PASS on the review, tier 2 declined as of 2026-09-17 and no tier asserted, with the partial-kernel-warrant standing form and two routes to a future tier 2 prescribed.
 
-[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/report|report]]: Whole-statement fidelity audit of `Collatz.L260.claim` against the L260 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1); verdict refuted-as-stated for the fidelity assertion: the 23 rendered conjuncts hold at equal or greater strength with conventions intact, but the per-window corollary, the window exhibit and the three rational-sign sentences are not conjuncts of the named declaration.
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/report|report]]: Whole-statement fidelity audit of `Collatz.L260.claim` against the L260 statement field as of 2026-09-17, by a fresh-context session (Claude Fable 5.1); verdict refuted-as-stated for the fidelity assertion: the 23 rendered conjuncts hold at equal or greater strength with conventions intact, but the per-window corollary, the window exhibit and the three rational-sign sentences are not conjuncts of the named declaration.
 
 ***
 
-**Subject.** L260 at revision `bfff36c3`
-(`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read at a clean read-only
-checkout of that revision. Paths audited: the `statement:` field of
+**Subject.** L260 as of 2026-09-17T18:18:48Z, read at a clean read-only
+checkout of the repository as it stood on that date. Paths audited: the
+`statement:` field of
 `collatz/theory/wall/wallb/d1/L260_schedule_rigidity/_index.md` (the map
 convention line through the closing `[map: T; q = 3 committed domain, sign
 law q-uniform]`) and the convention passages of `_proof.md`;
@@ -34,8 +34,8 @@ law q-uniform]`) and the convention passages of `_proof.md`;
 whole and `Proof.lean` at declaration-type depth; `lean/Collatz/Core.lean`,
 `Core/Maps.lean`, `Wall/Common.lean` (declaration names); the L260 record
 of `lean/Manifest.json`; `lean/lakefile.toml`, `lean/lean-toolchain`; the
-L260 row of `collatz/standing.md`. Lean identity at that commit: `lean/`
-subtree `d700c72a23bd29d940896ca10852f6a16a55ec95`, toolchain
+L260 row of `collatz/standing.md`. Lean identity on that date: the `lean/`
+subtree as it stood on 2026-09-17T18:18:48Z, toolchain
 `leanprover/lean4:v4.32.0-rc1`; declarations `Collatz.L260.statement` (the
 conjunction of 23 named part defs) and `Collatz.L260.claim`.
 
@@ -54,8 +54,8 @@ mathematics. The grader (separately spawned fresh-context session, Claude
 Fable 5.1) graded the review **PASS** -- the contract met, the disclosed
 read-set overreach ruled non-contaminating, the clause map and pinned
 numerics confirmed by the grader's own recomputation (the script is the
-grade's appendix) -- declined tier 2 at `bfff36c3`, and asserted no tier:
-this was a fidelity audit, so a PASS is not a tier-1 acceptance.
+grade's appendix) -- declined tier 2 as of 2026-09-17T18:18:48Z, and asserted
+no tier: this was a fidelity audit, so a PASS is not a tier-1 acceptance.
 
 **Standing this record warrants.** A partial kernel warrant under the tier
 law: the 23 conjuncts the Lean statement renders (T1 realizer, bijection
@@ -79,13 +79,14 @@ set. The reviewer's Python spot-check is scratch and carries no weight; the
 grader's recomputation script in the grade's appendix is a translation
 check, not claim evidence. The non-author clean-checkout gate that a future
 promotion requires was run at filing for the sibling tier-2 filings
-(`(cd lean && bash scripts/gate.sh --clean 5155ab64)`, exit 0, `lean/`
-subtree identical to `bfff36c3`'s); no tier motion for L260 follows from
-it.
+(`bash scripts/gate.sh --clean` on the filing tree of 2026-09-17T20:31:07Z,
+exit 0, its `lean/` subtree identical to that of 2026-09-17T18:18:48Z); no
+tier motion for L260 follows from it.
 
 **Dependency reading.** `depends_on: []`; (e) is vacuous. The statement
-field is byte-identical to the reviewed text; `5155ab64` changed only the
-card's `tier:` line and standing prose.
+field is byte-identical to the reviewed text (still so on 2026-10-03);
+the change of 2026-09-17T20:31:07Z changed only the card's `tier:` line
+and standing prose.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended; the edits inside the text

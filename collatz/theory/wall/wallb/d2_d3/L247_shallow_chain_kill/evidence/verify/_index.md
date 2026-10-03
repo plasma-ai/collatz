@@ -46,8 +46,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Written by an isolated fresh-context verifier
-commissioned to refute the whole displayed L247 statement at frozen pin
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, reading committed bytes only
+commissioned to refute the whole displayed L247 statement as frozen for the
+legs A-C review of 2026-07-27 (the subject preserved under
+`../assets/frozen_subject/`), reading committed bytes only
 (`git archive` from the pin, never a working tree). Adopted here
 verbatim by the commissioning manager, with one location-adaptation in
 `leg_a_author_rerun.sh`: the repo root is resolved via
@@ -63,9 +64,8 @@ facts) without the original's messaging command names, counts and step
 names, with their subject revision, paths, read scopes, checks,
 findings and verdict unchanged. The same role wording is applied to
 the `run_all.sh` header, `README.txt` and the docstring of
-`l247lib.py`. Revision
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
-history. The reviewed pages at it are preserved as plain files under
+`l247lib.py`. That revision is not in the repository's history. The
+reviewed pages at it are preserved as plain files under
 `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `doors__index.md.txt`, `doors_finite_u_extension__index.md.txt`,
 `doors_margin_events__index.md.txt`, `evidence__index.md.txt` and
@@ -90,19 +90,19 @@ this harness's own pin, where the dependency check FAILS: the statement
 text there cites L301 and L246, both refuted as stated, and the headline
 clause rides tier-0 L196/L200. These legs are a historical-pin audit,
 not the live row's verification — the live row rests on the Gate B
-whole-row report against the repaired bytes frozen at
-`516e138917a80a8d9eecd321dd40236f87efafa1`, whose adopted legs sit
-beside them here and for which this harness and `report.txt` were the
-warm start.
+whole-row report against the repaired bytes as frozen for the Gate B
+review of 2026-07-27 (preserved under `../assets/frozen_subject_2/`),
+whose adopted legs sit beside them here and for which this harness and
+`report.txt` were the warm start.
 
 **Gate B legs.** `l247_backward_algebra.py`, `l247_fixtures.py`,
 `l247_tc_fence.py`, `l247_gamma_sign.py`, `l247_disjoint_forward.py` and
 their shared core `l247lib.py` are adopted byte-for-byte from the
 isolated verify channel of the L247/L248 batch,
-commissioned to refute the whole displayed row frozen at pin
-`516e138917a80a8d9eecd321dd40236f87efafa1` and reading committed bytes
-only. Their disjoint route never executes a backward step: it enumerates
-forward hop trajectories from fresh deterministic 2-mod-4 starts and
+commissioned to refute the whole displayed row as frozen for the Gate B
+review of 2026-07-27 and reading committed bytes only. Their disjoint
+route never executes a backward step: it enumerates forward hop
+trajectories from fresh deterministic 2-mod-4 starts and
 evaluates every hop by a one-shot affine-window evaluation, where the
 author's exhibits come from a mod-9-steered backward constructor. The
 verdict is refutation-failed; the commissioning grade removed the
@@ -110,10 +110,9 @@ obsolete `standing: stale` marker and retained **tier 0**, because
 clause (e)'s current reading still fails on tier-0 L196, L200 and L558.
 These legs warrant no promotion. The author-evidence rerun leg of that
 channel is deliberately not adopted: `../main.py` already is that leg.
-Revision `516e138917a80a8d9eecd321dd40236f87efafa1` is not in the
-repository's history. The reviewed pages at it are preserved as plain
-files under `../assets/frozen_subject_2/`: `_index.md.txt`,
-`_proof.md.txt`, `doors__index.md.txt`,
+That revision is not in the repository's history. The reviewed pages at
+it are preserved as plain files under `../assets/frozen_subject_2/`:
+`_index.md.txt`, `_proof.md.txt`, `doors__index.md.txt`,
 `doors_finite_u_extension__index.md.txt`,
 `doors_margin_events__index.md.txt`, `evidence__index.md.txt`,
 `evidence_main.py.txt`, `leads__index.md.txt`,

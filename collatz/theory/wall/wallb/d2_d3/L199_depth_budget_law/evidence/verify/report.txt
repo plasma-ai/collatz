@@ -9,7 +9,9 @@
   commissioning manager.
 - **Branch**: the author branch at freeze (the verifier runs on its own
   branch off it).
-- **Pinned commit**: `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`.
+- **Pinned commit**: the author branch at freeze, reviewed on 2026-07-27 (not
+  in this repository's history; the reviewed pages are preserved under
+  `../assets/frozen_subject/`).
 - **Artifact read** (committed bytes only, via `git archive <pin>` into the
   verifier's scratch; never a working tree) — rooted paths:
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/_index.md`
@@ -315,12 +317,12 @@ under the concurrent wallb verification), L167 `proved`/tier 1, L196
      `git log --merges` from the author branch to HEAD → empty.
   2. Merge-base against the parent branch:
      `git merge-base` of HEAD and the author branch =
-     `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, equal to the pin,
-     recorded at the first check — unmoved through verdict filing.
-  3. Pin resolves: `git cat-file -e 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
-     → exit 0 (checked at the start and again before filing).
+     the pin itself, recorded at the first check — unmoved through
+     verdict filing.
+  3. Pin resolves: `git cat-file -e <pin>` → exit 0 (checked at the start and
+     again before filing).
   4. Artifact read from committed bytes:
-     `git archive 9c3fef7… math/wall/wallb/d2_d3/L199_depth_budget_law`
+     `git archive <pin> math/wall/wallb/d2_d3/L199_depth_budget_law`
      extracted into the verifier's scratch (`tmp/artifact/`, 6 files) — the
      only bytes of the claim this verification read; leg H re-extracts from
      the pin on every run.
@@ -363,8 +365,8 @@ under the concurrent wallb verification), L167 `proved`/tier 1, L196
 Every attack failed; the strongest (the horizon clause's quantifier, leg
 D) reduced to a proof-scope note (F1) with the clause itself surviving
 under the card's stated definitions, and every numeric claim survived a
-structurally disjoint recomputation. For L199 as displayed at
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`:
+structurally disjoint recomputation. For L199 as displayed at the pin
+(frozen for the review of 2026-07-27):
 
 **VERDICT: refutation-failed.**
 

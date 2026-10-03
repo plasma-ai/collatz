@@ -2,7 +2,7 @@
 chains with a one-shot affine hop primitive.
 
 Verifier-authored, written blind from the frozen claim statement and
-proof at commit c4f63274ec2969223b6bda01b5f6321a74d6e370. Exact
+proof as they stood on 2026-07-26. Exact
 arithmetic: Python integers and fractions.Fraction only; no float
 feeds any verdict.
 
@@ -70,7 +70,7 @@ import sys
 
 from fractions import Fraction
 
-PIN = "c4f63274ec2969223b6bda01b5f6321a74d6e370"
+SUBJECT_DATE = "2026-07-26"
 N0 = 1 << 60
 U_LABELS = ("x", "x+1", "x-1", "x+3", "3x+1")
 
@@ -333,7 +333,7 @@ def main():
     if failures:
         print(f"\n{len(failures)} FAILURE(S): {failures}")
         return 1
-    print(f"\nall checks pass (pin {PIN})")
+    print(f"\nall checks pass (subject of {SUBJECT_DATE})")
     return 0
 
 

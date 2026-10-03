@@ -1,36 +1,30 @@
 {
-  "description": "Exact historical pages of the L301 row frozen for the verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, door, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
-  "source_revision": "c4f63274ec2969223b6bda01b5f6321a74d6e370",
+  "description": "Exact historical pages of the L301 row frozen for the verification whose adopted legs sit in evidence/verify/. The source text of 2026-07-26 is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, door, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_date": "2026-07-26",
   "files": [
     {
       "asset": "_index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/_index.md",
-      "git_blob": "2213a88a7fc70c02264e5cefedefa666e8c7fcc5"
+      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/_index.md"
     },
     {
       "asset": "_proof.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/_proof.md",
-      "git_blob": "cec97c93bd7e5fb56b82dc97cffba1d5e38b8fd2"
+      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/_proof.md"
     },
     {
       "asset": "doors__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/doors/_index.md",
-      "git_blob": "31b92306518efd102a5d5d1ba0d05a5906805179"
+      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/doors/_index.md"
     },
     {
       "asset": "doors_sporadic_deep_enders__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/doors/sporadic_deep_enders/_index.md",
-      "git_blob": "59627679fa27cc1e22e0182488ab04af4020ce09"
+      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/doors/sporadic_deep_enders/_index.md"
     },
     {
       "asset": "evidence__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/evidence/_index.md",
-      "git_blob": "614ca7bcebc0861272b8106cb791ac6936cbba9d"
+      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/evidence/_index.md"
     },
     {
       "asset": "evidence_main.py.txt",
-      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/evidence/main.py",
-      "git_blob": "547cf57096af563e435ae723a426147ad7c359f5"
+      "source_path": "math/wall/wallb/d2_d3/L301_horizon_non_closure/evidence/main.py"
     }
   ]
 }

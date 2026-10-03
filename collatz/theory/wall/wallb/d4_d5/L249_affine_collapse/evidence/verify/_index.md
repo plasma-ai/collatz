@@ -39,21 +39,19 @@ claim's existing author evidence and adds no maintained independent primitive.
 
 **Second-pass keeper adoption.**  The commissioning manager copied
 `l249_affine_leg.py` byte-for-byte from the isolated second verification
-(its report commit `f7460d0`, frozen claim pin
-`c4f63274ec2969223b6bda01b5f6321a74d6e370`) after grading the report.
-Each adopted executable was run from this in-tree directory.  This adoption is
-a custody/provenance act only: it asserts no tier and no refutation.
-Those verdicts live on the claim card and derive from the whole report,
-not from possession of code.  Neither report commit `f7460d0` nor claim pin
-`c4f63274ec2969223b6bda01b5f6321a74d6e370` is in the repository's history.
-The reviewed pages at the claim pin are preserved as plain files under
-`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
-`evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its
-original path in `provenance.json` there; the committed census output at
-that pin is the fixture `../assets/joint_census.md`, whose `sha256` column
-holds the digest of each computed census row set, not of any file.  The
-vehicle's report is not preserved in this folder; its grade is recorded on
-the claim card.
+(its report of 2026-07-26, on the claim as frozen on 2026-07-26) after grading
+the report. Each adopted executable was run from this in-tree directory.  This
+adoption is a custody/provenance act only: it asserts no tier and no
+refutation. Those verdicts live on the claim card and derive from the whole
+report, not from possession of code.  Neither that report nor the claim text
+it froze is in the repository's history. The reviewed pages at the claim pin
+are preserved as plain files under `../assets/frozen_subject/`:
+`_index.md.txt`, `_proof.md.txt`, `evidence__index.md.txt` and
+`evidence_main.py.txt`, each mapped to its original path in `provenance.json`
+there; the committed census output at that pin is the fixture
+`../assets/joint_census.md`, whose `sha256` column holds the digest of each
+computed census row set, not of any file.  The vehicle's report is not
+preserved in this folder; its grade is recorded on the claim card.
 
 The vehicle's author-code rerun products are declined: they only rerun the
 claim's existing `evidence/main.py` and add no maintained independent

@@ -226,7 +226,7 @@ in-corpus, passing the axiom audit (propext, Classical.choice, Quot.sound;
 no sorry, no native_decide). Its independent whole-statement fidelity
 audit is retained under
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/_index|evidence/verify/statement_fidelity/]]:
-at subject revision bfff36c3 the reviewer (fresh-context session, Claude
+as of 2026-09-17T18:18:48Z the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) returned **refuted-as-stated** for the assertion
 that `Collatz.L260.claim` renders the whole statement -- "every clause the
 Lean does render is rendered at equal or greater strength with the card's
@@ -264,8 +264,8 @@ statement is author-recorded. A future tier 2 needs those clauses packaged
 as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
 own revision, graded by a separate grader, with the clean-checkout Lean
 gate run by a non-author at promotion. The statement text is unchanged
-since the reviewed revision; the lowering commit 5155ab64 changed only
-standing prose. On 2026-09-19 the axiom audit program
+since the reviewed revision; the lowering change of 2026-09-17T20:31:07Z
+changed only standing prose. On 2026-09-19 the axiom audit program
 (`lean/Audit/Main.lean`) began admitting compiler axioms of the
 `native_decide` shape under the rule of `wiki/compiler_trust.md`, recording
 them in `lean/Manifest.json`; the 23 conjuncts the Lean statement renders
@@ -329,7 +329,7 @@ the entropy class — is the open door below.
   passes the axiom audit, with all four delivery nuances disclosed as
   fidelity-preserving.
 - [ ] Tier 2: the independent whole-statement fidelity audit of
-  `Collatz.L260.claim` at subject revision bfff36c3 is retained under
+  `Collatz.L260.claim` as of 2026-09-17T18:18:48Z is retained under
   `evidence/verify/statement_fidelity/` (verdict
   refuted-as-stated for the whole-statement rendering; grade PASS, no
   tier asserted). Tier 2 needs the per-window corollary, the window

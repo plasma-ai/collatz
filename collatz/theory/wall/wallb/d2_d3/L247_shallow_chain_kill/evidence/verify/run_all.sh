@@ -1,7 +1,7 @@
 #!/bin/bash
 # L247 verification harness — runs every leg; exits 0 iff all pass.
-# Written by the independent verifier against revision
-# 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d (see _index.md).
+# Written by the independent verifier against the revision frozen for
+# the review of 2026-07-27 (see _index.md).
 # See README.txt for the legs, the disjointness statement, and the
 # exact-arithmetic discipline. Rerun: bash run_all.sh
 set -uo pipefail
@@ -22,7 +22,7 @@ echo "== leg C: adversarial lemma attacks =="
 "$PY" "$HERE/leg_c_lemma_attacks.py" || fail=1
 
 echo
-echo "== Gate B legs: whole-row re-verification at pin 516e1389 =="
+echo "== Gate B legs: whole-row re-verification (subject frozen_subject_2, reviewed 2026-07-27) =="
 for leg in l247_backward_algebra l247_fixtures l247_tc_fence l247_gamma_sign \
            l247_disjoint_forward; do
     "$PY" "$HERE/$leg.py" || fail=1

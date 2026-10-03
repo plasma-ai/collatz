@@ -4,7 +4,7 @@ desc: |
   The retained subject-1 record of the batch fresh-context verification that
   carries L571's tier: restatement, checklist, weakest steps, strongest
   attack, dependency check and verdict (refutation-failed) reproduced
-  verbatim from the report at commit 50226448, with its source,
+  verbatim from the report of 2026-07-30T15:04:16Z, with its source,
   shared-section pointers, historical-path note and the attribution
   exactly as the report records it.
 tags: []
@@ -18,20 +18,18 @@ updated: 2026-09-09T05:26:58Z
 ***
 
 Retained subject 1 of the four-claim batch fresh-context verification report of
-the independent verifier, recorded at commit 50226448 — the report
+the independent verifier, recorded on 2026-07-30T15:04:16Z — the report
 the card's Tier 1 paragraph cites, charged to refute L571 frozen at the pin
 below. The subject's own sections — restatement, checklist, weakest steps,
 strongest attack, dependency check, verdict — are reproduced below verbatim
 apart from two disclosed substitutions, recorded under Source.
 
-**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), the
-report of record `REPORT.md` in the verification vehicle's runtime directory
-at that commit. Commit
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the runtime
-records from the tree, and the report never had a home in the corpus proper
-(theory, research, library), which is why it is filed here. The original is
-1291 lines; the index beside this page records its source path and the
-command that reads it from the repository history. The readable copy
+**Source.** The report of record `REPORT.md` in the verification vehicle's
+runtime directory as it stood on 2026-07-30T15:04:16Z. The change of
+2026-09-05 removed the runtime records from the tree, and the report never
+had a home in the corpus proper (theory, research, library), which is why it is
+filed here. The original is 1291 lines; the index beside this page records its
+source path and date. The readable copy
 `evidence/verify/assets/original_report.md` differs from it by the
 disclosed substitutions its index records and sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
@@ -44,12 +42,13 @@ inside the hyphenated word at the end of original line 337
 (`upper-natural-` / `density-zero`) is removed, rejoining lines 337 and 338,
 because the wiki linter rejects a hyphenated word split across lines. In the
 dependency check's `git show` command (original line 474) the author branch
-name is replaced by the commit the branch stood at when the subject was filed,
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the report's Independence
-section records as the parent's most recent advance, so that the command
-replays from the repository history; it prints the same row. The readable
-copy carries the same resolution at that line, so the sections below differ
-from it only at the rejoined line break. No other character differs.
+name is replaced by the tree the branch stood at when the subject was filed,
+that of 2026-07-30T12:13:25Z, which the report's Independence section
+records as the parent's most recent advance, written as a dated placeholder;
+replayed from the repository history, the command printed the same row. The
+readable copy carries the same resolution at that line, so the sections
+below differ from it only at the rejoined line break. No other character
+differs.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-subject frozen read sets), its `## Independence` section (lines
@@ -63,7 +62,7 @@ beside this page as `predicate_census.py`, `reverse_word_affine.py` and
 `farkas_survival.py`, with their run commands and route relation to the
 author evidence in the README.
 
-**Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
+**Frozen subject.** The pin of 2026-07-30T08:55:26Z;
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
 The Independence section records that the 15 files of L571 and L167
 extracted from the pin all matched their Git blobs.
@@ -81,10 +80,11 @@ block:
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
 leads; `harness/…` and `tmp/execute/…` name files of the verification vehicle's
-own runtime directory at commit 50226448, written `<verifier>/` in the
-readable copy; the dependency check's ledger read is the author branch's
-`math/lemmas.md` as it stood at filing time, commit 409cdd53 (see Source). No
-path has been repointed, so the audited subject is unchanged.
+own runtime directory as it stood on 2026-07-30T15:04:16Z, written
+`<verifier>/` in the readable copy; the dependency check's ledger read is the
+author branch's `math/lemmas.md` as it stood at filing time,
+2026-07-30T12:13:25Z (see Source). No path has been repointed, so the audited
+subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
 reviewer only by the verification vehicle's branch name (written
@@ -262,7 +262,7 @@ derivations cover the remaining quantified cases.
 At filing time the sanctioned live read was:
 
 ```sh
-git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
+git show <the tree as it stood on 2026-07-30T12:13:25Z>:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
 ```
 
 It printed exactly:

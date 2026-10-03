@@ -5,10 +5,11 @@
 - **Vehicle:** the independent verifier — a fresh-context verification
   under the verify charter, commissioned by the author branch's
   commissioning manager; run on its own verification branch.
-- **Frozen artifact:** the author branch at freeze, pinned commit
-  `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. All artifact reads were
-  committed bytes via `git archive <pin>` into the verifier's scratch —
-  never any working tree.
+- **Frozen artifact:** the author branch at freeze, the pinned commit
+  reviewed on 2026-07-27 (not in this repository's history; the
+  reviewed pages are preserved under `../assets/frozen_subject/`). All
+  artifact reads were committed bytes via `git archive <pin>` into the
+  verifier's scratch — never any working tree.
 - **Rooted paths read at the pin (whole):**
   - `math/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index.md`
   - `math/wall/wallb/d2_d3/L198_coupled_perk_sweep/_proof.md`
@@ -353,15 +354,14 @@ described above.
      markers; `git log --merges` from the author branch to HEAD prints
      nothing — no merge commit on this branch.
   2. Merge-base against the parent: `git merge-base` of HEAD and the
-     author branch = `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, recorded
-     at the first check and unmoved (identical to the pin).
+     author branch = the pin, recorded at the first check and unmoved
+     (identical to the pin).
   3. The pinned commit resolves:
-     `git cat-file -e 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` — ok,
-     re-confirmed before filing.
+     `git cat-file -e <pin>` — ok, re-confirmed before filing.
   4. The artifact was read exclusively via
-     `git archive 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d ...` into
-     the verifier's scratch (`tmp/artifact/`), never any working tree; the
-     harness's leg 5 re-extracts evidence + tools the same way.
+     `git archive <pin> ...` into the verifier's scratch
+     (`tmp/artifact/`), never any working tree; the harness's leg 5
+     re-extracts evidence + tools the same way.
 
 ## Verdict
 

@@ -11,7 +11,7 @@
 # Rerun: bash leg_a_author_rerun.sh        Exit 0 = all checks pass.
 set -uo pipefail
 
-PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
+SOURCE_DATE=2026-07-27
 PY=${PLASMA_PY:-python3}
 HERE="$(cd "$(dirname "$0")" && pwd)"
 # Mechanical self-containment maintenance: the original pin's input bytes
@@ -25,9 +25,9 @@ fail=0
 import json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
 manifest = json.loads((snapshot / "manifest.json").read_text())
-if manifest["source_commit"] != sys.argv[2]:
-    raise SystemExit("frozen author inputs do not match their manifest/pin")
-' "$SNAPSHOT" "$PIN" || { echo "FAIL frozen input snapshot missing or pin mismatch"; exit 1; }
+if manifest["source_date"] != sys.argv[2]:
+    raise SystemExit("frozen author inputs do not match their manifest/source date")
+' "$SNAPSHOT" "$SOURCE_DATE" || { echo "FAIL frozen input snapshot missing or source-date mismatch"; exit 1; }
 tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK" || exit 1
 cd "$WORK"
 

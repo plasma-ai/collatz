@@ -167,9 +167,9 @@ in-statement. Status stays proved, tier stays 0; the row is ready for
 regrade against the current statement. After that pass the statement
 was reworded once more, to remove a bare predecessor claim identifier
 (the consequence clause now names the class-family kind by L167's
-recession reduction, P7 of its proof); the text before that rewording
-is at revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this
-path, and the reworded statement is mathematically identical to it --
+recession reduction, P7 of its proof); the text before that rewording,
+as this path stood on 2026-09-17, is not retained, and the reworded
+statement is mathematically identical to it --
 no hypothesis, conclusion, quantifier, convention or constant changed.
 
 ## Research

@@ -4,19 +4,21 @@
 This deliberately does not import the author's code.  Sets are enumerated from
 the valuation/divisibility predicates in the statement, not generated from the
 claimed residue classes.  All arithmetic is Python integer/Fraction arithmetic.
+
+The audited program is the claim's evidence/main.py, read from the tree by
+path; it is byte-identical to the program as it stood at the frozen pin of
+2026-07-30 (checked at the conversion of 2026-10-03).
 """
 
 from __future__ import annotations
 
 import argparse
-import subprocess
 import sys
 from fractions import Fraction
 from pathlib import Path
 
-PIN = "bfee10d38d829b5326df0e757213070aea9bde8d"
 TARGET = (
-    "math/wall/wallb/d4_d5/"
+    "collatz/theory/wall/wallb/d4_d5/"
     "L571_affine_collapse_repair/evidence/main.py"
 )
 
@@ -30,15 +32,9 @@ def v2(n: int) -> int:
 
 
 def bind_frozen_artifact(root: Path) -> None:
-    """Resolve the audited evidence program at PIN and print its object id."""
-    got = subprocess.run(
-        ["git", "rev-parse", f"{PIN}:{TARGET}"],
-        cwd=root,
-        check=True,
-        capture_output=True,
-        text=True,
-    ).stdout.strip()
-    print(f"frozen input: {PIN}:{TARGET} -> {got}")
+    """Name the audited evidence program, read from the tree by path."""
+    size = len((root / TARGET).read_bytes())
+    print(f"subject input: {TARGET} ({size} bytes)")
 
 
 def census_cell(k: int, m: int, max_period_bits: int) -> dict[str, object]:

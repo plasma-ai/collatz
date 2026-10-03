@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Adopted L558 keeper harness from verify_l558_l559 at pin 01b6696.
+# Adopted L558 keeper harness from verify_l558_l559 at the pin frozen for the review of 2026-07-27.
 # Exact arithmetic; exits nonzero if any named verifier leg fails.
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

@@ -243,16 +243,15 @@ loudly as the correction corridor instead of being papered over]].
 **Standing.** **GATE B RESOLVED; PROVED AT TIER 0.** After L247 was
 verified first in the same batch, the commissioning grader graded the
 contract-complete whole-row report of the isolated fresh-context
-verifier against these statement bytes frozen at
-`516e138917a80a8d9eecd321dd40236f87efafa1`. The mathematical verdict is
-**refutation-failed**. Reading A at \(c=1\) remains explicitly conditional on
-\(H_{\rm Fa}\); Reading A at
+verifier against these statement bytes frozen for the review of 2026-07-27.
+The mathematical verdict is **refutation-failed**. Reading A at \(c=1\)
+remains explicitly conditional on \(H_{\rm Fa}\); Reading A at
 \(c<1\) and Reading B survive in their displayed scopes. Clause (e) is filed
 under both readings for L200 and L558; their current tier-0 readings fail and
 therefore warrant no tier promotion. L196 is explicitly classified as
 attributive and non-load-bearing on this row; L559 read tier 1 at that grade
 and reads tier 0 on its live card (lowered for want of a retained record of
-its own; at a9fa24a6a it read tier 1), and L247 passes in-batch. The old
+its own; as of 2026-09-18 it read tier 1), and L247 passes in-batch. The old
 L301/L246 invalidation has been replaced by live L558/L559 and the in-batch
 L247 edge. The commissioning grade removes the obsolete `standing: stale`
 marker and retains tier 0.

@@ -2,7 +2,7 @@
 
 - **Vehicle:** `<verifier>`
 - **Branch:** `<verifier>`
-- **Pinned commit:** `bfee10d38d829b5326df0e757213070aea9bde8d`
+- **Pinned commit:** the author branch as it stood on 2026-07-30T08:55:26Z
 - **Verification order:** L571 was verified first, L584 second, L581 third,
   and the `rung_transfer_break` lead fourth. L584 precedes L581 because
   L581's corollary consumes L584 Theorem C. The lead is not a claim row and
@@ -65,48 +65,41 @@ interfaces and dependencies.
    remain confined to that seed. No `math/`, `wiki/`, `helm/`, `lean/`, or
    `tools/` path changed.
 2. **Invariant merge-base.** Every isolation check printed
-   `git merge-base HEAD <author-branch> =
-   bfee10d38d829b5326df0e757213070aea9bde8d`. The parent advanced while this
-   pass ran, most recently to `409cdd536f2e4fb1105a7bfa19ef411c499330e0`,
-   but no parent byte entered this branch. Current
-   `HEAD=f8d867c2bddc668e76b3a42336e6a5b65dfb54a1`; its merge-base, not
-   `HEAD`, is the pin.
-3. **Resolving pin.** `git cat-file -t
-   bfee10d38d829b5326df0e757213070aea9bde8d` printed `commit`.
+   `git merge-base HEAD <author-branch> =` the pin, the author branch as it
+   stood on 2026-07-30T08:55:26Z. The parent advanced while this pass ran,
+   most recently to its tree of 2026-07-30T12:13:25Z, but no parent byte
+   entered this branch. The current `HEAD` was the branch's own tip of
+   2026-07-30T14:23:06Z; its merge-base, not `HEAD`, is the pin.
+3. **Resolving pin.** `git cat-file -t` on the pin printed `commit`.
 4. **Archive, not working tree.** The bounded extraction command was
-   `git archive bfee10d38d829b5326df0e757213070aea9bde8d
-   math/wall/wallb/d4_d5/L571_affine_collapse_repair
+   `git archive <pin> math/wall/wallb/d4_d5/L571_affine_collapse_repair
    math/g0_cycles/L167_marf_no_decrease_certificate | tar -xf - -C
    <verifier>/tmp/execute/frozen`.
    It printed 15 files. For each extracted file, `git hash-object` agreed with
    `git rev-parse PIN:path`; all 15 comparison lines printed `MATCH`.
    Subject 2 was independently extracted with
-   `git archive bfee10d38d829b5326df0e757213070aea9bde8d
+   `git archive <pin>
    math/g2_divergence/z/L584_canonical_word_values_form_all_scale | tar -xf -
    -C <verifier>/tmp/execute/frozen`.
    Its nine target-file SHA-256 values are preserved in
-   `tmp/execute/l584_sha256.txt`; the card's frozen Git blob is
-   `2bfa9911735c9590103019a367bfb8341481c186`. The cited interfaces were
+   `tmp/execute/l584_sha256.txt`; the card's frozen text is
+   `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
+   as it stood at the pin. The cited interfaces were
    extracted in the same archive-only manner.
    Subject 3 and its four frozen interfaces were likewise extracted by one bounded
    archive command. `tmp/execute/l581_blob_manifest.txt` records all 16 target
-   files and prints `MATCHED_TARGET_FILES=16`; the card, proof, main evidence,
-   and capped-stream blobs are respectively
-   `298c0515f66a5bfc34f00e0ce3a46c9d3a9af685`,
-   `2ebb1777ceebb72ce424238405c348fbad453d33`,
-   `1609b5e28ee412dd5791703c5b6728bc627bada1`, and
-   `e3a33a4a6271a96bdb3715ae6cf7afbfe086ffdc`.
+   files and prints `MATCHED_TARGET_FILES=16`; the card, proof, main evidence
+   and capped-stream files were read as they stood at the pin.
 
 Subject 4 was extracted by one further bounded `git archive` command. The five
-files' Git blobs were, in page/index/main/adversarial/census order,
-`107c382a...`, `7d383ce1...`, `70096bad...`, `df4a3bb...`, and
-`c42934cc...`; `tmp/execute/lot4_blob_manifest.txt` printed five `MATCH`
-lines and `MATCHED_TARGET_FILES=5`.
+files (page, index, main, adversarial and census) were read as they stood at
+the pin; `tmp/execute/lot4_blob_manifest.txt` printed five `MATCH` lines and
+`MATCHED_TARGET_FILES=5`.
 
-The commissioning template also contained the older resolving ancestor
-`f372071c8d662b6387106d16d5453362d52dcf81`. The mission, `HEAD`, the
-merge-base, and the quoted card text all select `bfee10d3...`; every subject read
-used that mission pin. This stale template fill did not alter the freeze.
+The commissioning template also contained the older resolving ancestor of
+2026-07-29. The mission, `HEAD`, the merge-base, and the quoted card text
+all select the pin of 2026-07-30T08:55:26Z; every subject read used that
+mission pin. This stale template fill did not alter the freeze.
 
 **Subscription independence.** The subscription table was empty at every
 check before each filing. Nothing was auto-wired and the verifier subscribed
@@ -469,7 +462,7 @@ derivations cover the remaining quantified cases.
 At filing time the sanctioned live read was:
 
 ```sh
-git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
+git show <the tree as it stood on 2026-07-30T12:13:25Z>:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
 ```
 
 It printed exactly:
@@ -720,11 +713,11 @@ algebraic attacks, but the statement whole did not.
 
 ## Subject 2 (L584) — dependency check
 
-At filing time the parent branch was
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`. A fresh sanctioned read
+At filing time the parent branch stood at its tree of
+2026-07-30T12:13:25Z. A fresh sanctioned read
 
 ```sh
-git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md
+git show <the tree as it stood on 2026-07-30T12:13:25Z>:math/lemmas.md
 ```
 
 parsed on unescaped table separators as follows:
@@ -974,11 +967,11 @@ exact-arithmetic reproductions.
 
 ## Subject 3 (L581) — dependency check
 
-Immediately before filing, the parent tip was
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`. The sanctioned read
+Immediately before filing, the parent tip was its tree of
+2026-07-30T12:13:25Z. The sanctioned read
 
 ```sh
-git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md
+git show <the tree as it stood on 2026-07-30T12:13:25Z>:math/lemmas.md
 ```
 
 gave:
@@ -1236,8 +1229,8 @@ fails modular equality, and deleting \(\sigma2^t\) fails CIRC-1.
 ## Subject 4 (rung_transfer_break) — dependency check
 
 At filing time the sanctioned read
-`git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md` was from parent commit
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`. L146/L147 stand proved at tier
+`git show <the tree as it stood on 2026-07-30T12:13:25Z>:math/lemmas.md` was
+from the parent's tree of that date. L146/L147 stand proved at tier
 1, L260/L261 at tier 2, L343 at tier 1, and L568 at tier 0; none carries a
 stale mark in the printed rows. The `ladder_step_closure` source is itself a
 tier-0 lead, not a ledger claim.

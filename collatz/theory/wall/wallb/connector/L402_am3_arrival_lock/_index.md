@@ -131,9 +131,9 @@ clauses (ii)-(iv) author-recorded, their derivation not held here.
 Recorded by the filing author (tier 0); never promoted by its own
 filer. The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is
-unchanged (the text before rewording is at revision
-`e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
-Consumers: the v3_pre_repay_recurrence door cites this claim as the
+unchanged (the text before the rewording, as this path stood on
+2026-09-17, is not retained). Consumers: the
+v3_pre_repay_recurrence door cites this claim as the
 typing of its residual.
 
 ## Roadmap

@@ -1,61 +1,50 @@
 {
-  "description": "Exact historical pages of the repaired L247 row reviewed by the Gate B whole-row verification whose legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, doors, lead, evidence index and evidence program. The evidence/verify/ files at that revision are the earlier harness adopted in evidence/verify/ and are not repeated here. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict. The DIGEST_R12 and DIGEST_R16 constants in evidence_main.py.txt are sha256 digests of the computed r = 12, 16 chain-start integers, the expected values of the deterministic constructor, not digests of any file.",
-  "source_revision": "516e138917a80a8d9eecd321dd40236f87efafa1",
+  "description": "Exact historical pages of the repaired L247 row reviewed by the Gate B whole-row verification whose legs sit in evidence/verify/. The source text of 2026-07-27 is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, doors, lead, evidence index and evidence program. The evidence/verify/ files at that revision are the earlier harness adopted in evidence/verify/ and are not repeated here. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict. The DIGEST_R12 and DIGEST_R16 constants in evidence_main.py.txt are sha256 digests of the computed r = 12, 16 chain-start integers, the expected values of the deterministic constructor, not digests of any file.",
+  "source_date": "2026-07-27",
   "files": [
     {
       "asset": "_index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/_index.md",
-      "git_blob": "797a935d96c7c7ab68825d3ba0a9f6ac75aff8cd"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/_index.md"
     },
     {
       "asset": "_proof.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/_proof.md",
-      "git_blob": "66b551db856ad68cfebb1d0d5eeb377729464ecd"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/_proof.md"
     },
     {
       "asset": "doors__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/_index.md",
-      "git_blob": "461483c2fee88e9abbd204fc118cebe3bd30e1be"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/_index.md"
     },
     {
       "asset": "doors_finite_u_extension__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/finite_u_extension/_index.md",
-      "git_blob": "bd1ce343246eb124c5c502f2bdfb293c2d597ecc"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/finite_u_extension/_index.md"
     },
     {
       "asset": "doors_margin_events__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events/_index.md",
-      "git_blob": "949d6b75179796ac867ed971d3a8f8dd46d44bfe"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events/_index.md"
     },
     {
       "asset": "evidence__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/_index.md",
-      "git_blob": "8eb4267ac0b0fa8e167a08a0ac9e665e975c71dc"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/_index.md"
     },
     {
       "asset": "evidence_main.py.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/main.py",
-      "git_blob": "d11d887093d1a51aa939fccb895004e77386be3b"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/main.py"
     },
     {
       "asset": "leads__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/_index.md",
-      "git_blob": "d9e828bbd30d5f0307633c8dcfa3b5ab18dbf47d"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/_index.md"
     },
     {
       "asset": "leads_backstep_rotation_coding__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/_index.md",
-      "git_blob": "ef47652c3661867bce290a98ef66f2918686d307"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/_index.md"
     },
     {
       "asset": "leads_backstep_rotation_coding_evidence__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/_index.md",
-      "git_blob": "b40508b811c3260648647b3fc12e5052f9a203a4"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/_index.md"
     },
     {
       "asset": "leads_backstep_rotation_coding_evidence_main.py.txt",
-      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/main.py",
-      "git_blob": "c6c4bebdc4365654b3f28bfe13c3651014f901da"
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/leads/backstep_rotation_coding/evidence/main.py"
     }
   ]
 }

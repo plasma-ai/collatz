@@ -21,7 +21,7 @@ done
 # claim-local snapshot into a throwaway directory and reruns the author's
 # evidence verbatim (--quick, then full), requiring exit 0 from both.
 echo "=== leg5_verbatim_rerun ==="
-PIN=1daf126307b33f8a11b2d1582d6b5690043c82c0
+SOURCE_DATE=2026-07-27
 CLAIM=math/wall/wallb/d4_d5/L560_affine_collapse_repair
 SNAPSHOT="../assets/frozen_author_rerun"
 TMP="$(mktemp -d)"
@@ -30,9 +30,9 @@ if python3 -c '
 import json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
 manifest = json.loads((snapshot / "manifest.json").read_text())
-if manifest["source_commit"] != sys.argv[2]:
-    raise SystemExit("frozen author inputs do not match their manifest/pin")
-' "$SNAPSHOT" "$PIN" \
+if manifest["source_date"] != sys.argv[2]:
+    raise SystemExit("frozen author inputs do not match their manifest/source date")
+' "$SNAPSHOT" "$SOURCE_DATE" \
    && tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$TMP" \
    && (cd "$TMP/$CLAIM/evidence" && PYTHONPATH="$TMP/tools" python3 main.py --quick > /dev/null) \
    && (cd "$TMP/$CLAIM/evidence" && PYTHONPATH="$TMP/tools" python3 main.py > /dev/null); then

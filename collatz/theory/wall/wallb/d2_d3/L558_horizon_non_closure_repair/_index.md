@@ -184,7 +184,7 @@ absent from `depends_on`, and no sentence of this claim asserts its conclusion.
 **Standing and verification (dual; no tier motion).** Status remains `proved`,
 tier 0. The commissioning grader graded the contract-complete report of the
 isolated fresh-context verifier against the whole displayed statement
-frozen at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. That pin is not
+frozen for the review of 2026-07-27. That pin is not
 in this repository's history; the statement bytes it froze are preserved
 as plain files under `evidence/assets/frozen_subject/`. The
 verifier was charged to refute and returned **refutation-failed** after

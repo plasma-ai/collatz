@@ -10,7 +10,7 @@ set -u
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SNAPSHOT="$HERE/../assets/frozen_author_rerun"
-PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
+SOURCE_DATE=2026-07-27
 WORK="${TMPDIR:-/tmp}/l198_harness.$$"
 mkdir -p "$WORK"
 trap 'rm -rf "$WORK"' EXIT
@@ -55,9 +55,9 @@ if python3 -c '
 import json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
 manifest = json.loads((snapshot / "manifest.json").read_text())
-if manifest["source_commit"] != sys.argv[2]:
-    raise SystemExit("frozen author inputs do not match their manifest/pin")
-' "$SNAPSHOT" "$PIN" \
+if manifest["source_date"] != sys.argv[2]:
+    raise SystemExit("frozen author inputs do not match their manifest/source date")
+' "$SNAPSHOT" "$SOURCE_DATE" \
     && tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK"; then
   python3 -m venv "$WORK/venv"
   "$WORK/venv/bin/pip" -q install "$WORK/tools" || fail=1

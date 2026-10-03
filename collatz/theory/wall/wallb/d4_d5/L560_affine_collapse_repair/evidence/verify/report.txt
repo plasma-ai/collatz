@@ -8,11 +8,12 @@
   commissioned by
   the author. Single claim; no batch.
 - **Branch:** the author branch at freeze; **pinned commit:**
-  `1daf126307b33f8a11b2d1582d6b5690043c82c0`.
+  the one reviewed on 2026-07-27 (not in this repository's
+  history; the reviewed pages are preserved under
+  `../assets/frozen_subject/`).
 - **Frozen artifact read** (committed bytes only, extracted by
-  `git archive 1daf126307b33f8a11b2d1582d6b5690043c82c0
-  math/wall/wallb/d4_d5/L560_affine_collapse_repair` into the verifier's
-  scratch `tmp/frozen/`):
+  `git archive <pin> math/wall/wallb/d4_d5/L560_affine_collapse_repair`
+  into the verifier's scratch `tmp/frozen/`):
   - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/_index.md`
   - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/_proof.md`
   - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index.md`
@@ -305,15 +306,15 @@ The proof's validity rides on exactly one consumed premise: **L167**
 compound closure) — cited, never re-proved, per the seed's foundations
 block. At filing time L167 stands **proved, tier 1** in BOTH readings of
 the live ledger: this branch's `math/lemmas.md` (frozen at the pin) and the
-commissioning parent's current tip (the author branch at
-`96045482f66e…`, whose L167 row reads proved / tier 1). The dependency is
-not in flight; no dual reading is required. L204 appears only as a
-refutation/identification target (its false figures are quoted to be
-refused) and L249 only as refuted-predecessor context — neither is an (e)
-citation under the contract's exclusion for refutation targets; I confirmed
-the compound family and all consumed definitions are well-defined without
-any L204 assertion (they are re-derived from scratch in Lemma 5).
-No batch-internal dependencies (single-claim report).
+commissioning parent's current tip (the author branch at its tip of
+2026-07-27, not in this repository's history, whose L167 row reads proved /
+tier 1). The dependency is not in flight; no dual reading is required. L204
+appears only as a refutation/identification target (its false figures are
+quoted to be refused) and L249 only as refuted-predecessor context —
+neither is an (e) citation under the contract's exclusion for refutation
+targets; I confirmed the compound family and all consumed definitions are
+well-defined without any L204 assertion (they are re-derived from scratch
+in Lemma 5). No batch-internal dependencies (single-claim report).
 
 ## Independence section
 
@@ -328,12 +329,12 @@ No batch-internal dependencies (single-claim report).
      scaffold); no `MERGE_HEAD`,
      no conflict markers; `git log --merges` from the author branch to
      `HEAD` prints nothing — no merge commit on this branch.
-  2. Merge-base against the parent recorded at the first check as
-     `1daf126307b33f8a11b2d1582d6b5690043c82c0` and re-read at filing time:
-     unchanged (the parent tip advanced to `96045482f66e…` after the
-     freeze, but the base is unmoved — nothing upstream was integrated).
+  2. Merge-base against the parent recorded at the first check as the pin
+     and re-read at filing time: unchanged (the parent tip advanced after
+     the freeze, but the base is unmoved — nothing upstream was
+     integrated).
   3. The pinned commit still resolves at every check
-     (`git cat-file -e 1daf126307b33f8a11b2d1582d6b5690043c82c0` → OK).
+     (`git cat-file -e <pin>` → OK).
   4. The artifact was read exclusively from `git archive` of that pin into
      `tmp/frozen/` (never from any working tree); pin-context pages were
      read via `git show <pin>:<path>` at the same commit only.

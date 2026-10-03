@@ -1,7 +1,7 @@
 """L201 verify leg A — structurally disjoint reproduction + attack.
 
-Verifier-authored, written blind from the frozen claim statement at
-commit c4f63274ec2969223b6bda01b5f6321a74d6e370. Exact-arithmetic
+Verifier-authored, written blind from the frozen claim statement as it
+stood on 2026-07-26. Exact-arithmetic
 discipline: every certified comparison is between Python integers or
 `fractions.Fraction`s; no float ever feeds a verdict.
 
@@ -65,7 +65,7 @@ import sys
 
 from fractions import Fraction
 
-PIN = "c4f63274ec2969223b6bda01b5f6321a74d6e370"
+SUBJECT_DATE = "2026-07-26"
 
 # ---------------------------------------------------------- primitives
 
@@ -335,7 +335,7 @@ def a5_survival_sandwich():
 
 
 def main():
-    print(f"L201 leg A (disjoint reproduction) — pin {PIN}")
+    print(f"L201 leg A (disjoint reproduction) — subject of {SUBJECT_DATE}")
     report("A0 interval-log2 selftest vs integer power facts",
            selftest())
     a1_a2_structure()

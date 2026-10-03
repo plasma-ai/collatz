@@ -21,19 +21,18 @@ listed under Source, including the original restatements, checklist, weakest
 steps, strongest attack, dependency check and verdict. Their scope remains the
 historical frozen subject.
 
-**Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
-blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md`, the tracked
-runtime record of the independent reviewer at that commit, removed
-with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
-(2026-09-04). The original contains 1,258 lines and is read from the
-repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
-Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report.md) is held at the first subject’s
+**Source.** The report of 2026-07-31: `report/report.md`, the tracked
+runtime record of the independent reviewer as it stood on that date, removed
+with the runtime records on 2026-09-05. The original contains 1,258 lines and
+is not retained in the tree. Its
+[readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report.md)
+is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
 independent reviewer and the root branch by role where the original named them,
 drops the runtime-root prefix from the six harness commands, and omits the
 three SHA-256 values recorded in the Independence section; that verification
-home lists each difference from the original blob. Original lines 1096–1258
+home lists each difference from the original. Original lines 1096–1258
 are appended below without reflow and with one substitution: the six section
 headings name the subject as `Subject 6`, in the corpus's terms.
 
@@ -58,7 +57,7 @@ the author branch at freeze, the subject pin below. Those are the historical
 identities retained here. This archival transcription supplies no new
 reviewer or grader, no new mathematical audit, and no tier assertion.
 
-**Frozen subject.** Subject pin `8ee55f1541b24c237907c71b685b8a01ad9d845a`.
+**Frozen subject.** The subject pin of 2026-07-30.
 The source block names
 `math/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`, `_proof.md`,
 `evidence/main.py`, `evidence/output/nu2_census.md`, and the repoint-only

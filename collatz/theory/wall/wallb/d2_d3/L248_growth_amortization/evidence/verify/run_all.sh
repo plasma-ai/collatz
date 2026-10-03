@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Adopted L248 keeper harness from the batch verification at pin 516e1389.
+# Adopted L248 keeper harness from the batch verification at the pin frozen for the review of 2026-07-27.
 # Three verifier-written legs; exit 0 iff every leg passes.
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

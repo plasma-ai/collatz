@@ -20,13 +20,12 @@ under Source, including the original restatements, checklist, weakest steps,
 strongest attack, dependency check and verdict. Their scope remains the
 historical frozen subject.
 
-**Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
-blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md`, the tracked
-runtime record of the independent verifier at that commit, removed
-with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
-(2026-09-04). The original contains 1,258 lines and is read from the
-repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
-Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report.md) is held at the first subject’s
+**Source.** The report of 2026-07-31: `report/report.md`, the tracked
+runtime record of the independent verifier as it stood on that date, removed
+with the runtime records on 2026-09-05. The original contains 1,258 lines and
+is not retained in the tree. Its
+[readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report.md)
+is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
 verifier and the root branch by role where the original named them,
@@ -64,13 +63,14 @@ the author branch at freeze, the subject pin below. Those are the historical
 identities retained here. This archival transcription supplies no new
 reviewer or grader, no new mathematical audit, and no tier assertion.
 
-**Frozen subject.** The report’s subject pin is
-`8ee55f1541b24c237907c71b685b8a01ad9d845a`. Its subject-5 block names the
+**Frozen subject.** The report’s subject pin is that of
+2026-07-30T19:18:13Z. Its subject-5 block names the
 `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` pages and code at that
-pin and at judged-row pin `bfee10d38d829b5326df0e757213070aea9bde8d`.
+pin and at the judged-row pin of 2026-07-30T08:55:26Z.
 It also names `REPORT.md` and `harness/lot1_l571/` in the earlier verifier’s
-runtime directory at commit `50226448`. The shared source block retains
-those original references; that earlier four-claim report is retained as
+runtime directory as it stood on 2026-07-30T15:04:16Z. The shared source
+block retains those original references; that earlier four-claim report is
+retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the earlier L571 verification report]].
 
 **Historical verdict.** **refuted-as-stated**, limited to the frozen
@@ -87,20 +87,20 @@ asserts no rerun and no tier move.
 ## Subject 5 (L571-record) — restatement
 
 This subject adjudicates the **adoption record**, not L571's mathematics.  The
-record says that the whole L571 statement frozen at
-`bfee10d38d829b5326df0e757213070aea9bde8d` survived the independent four-claim
-vehicle's first, dependency-ordered subject.  It attributes a full
-refutation-failed result to a three-leg harness: complete-period valuation
-census including the exact \(13/512\) anchor, word-first reverse construction
-with affine/label tests, and formal-polynomial Farkas cancellation with
-positive CRT slices.  It further says that this harness is structurally
-disjoint, that the commissioning reviewer graded it, and that the warrant is
-limited to the statement's witnessed inventory without enlarging any reader,
-multiplier, density, or finite-window fence.
+record says that the whole L571 statement frozen on 2026-07-30T08:55:26Z
+survived the independent four-claim vehicle's first, dependency-ordered
+subject.  It attributes a full refutation-failed result to a three-leg
+harness: complete-period valuation census including the exact \(13/512\)
+anchor, word-first reverse construction with affine/label tests, and
+formal-polynomial Farkas cancellation with positive CRT slices.  It further
+says that this harness is structurally disjoint, that the commissioning
+reviewer graded it, and that the warrant is limited to the statement's
+witnessed inventory without enlarging any reader, multiplier, density, or
+finite-window fence.
 
 The adopted card at the assignment pin promotes the row prose/roadmap to tier 1,
 leaves the mathematical statement unchanged, and points to the four-claim report
-at commit `50226448`.  Under the verifier charter, that adoption also owes a
+of 2026-07-30T15:04:16Z.  Under the verifier charter, that adoption also owes a
 durable keeper leg in the claim's `evidence/verify/` home and an accurate
 description of which reproduction routes are structurally disjoint.
 
@@ -120,7 +120,7 @@ description of which reproduction routes are structurally disjoint.
 | Infinite-family uniformity from finite instances | Not triggered by the record; its verdict is expressly fenced to the quantified pinned statement. |
 | Consequence sentences as separate surfaces | **Triggered.**  The Tier-1 paragraph's consequence that a “structurally disjoint three-leg harness” warrants adoption is inaccurate as to Leg 1 and omits the required keeper-leg adoption. |
 | Sequence quantifier missing an inventory bound | Not triggered.  “Witnessed inventory” and the non-enlargement fence are explicit in both report and card. |
-| Reproducibility notes as claims | The three cited four-claim commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
+| Reproducibility notes as claims | The three cited four-claim commands were rerun verbatim from bytes matching the tree as it stood on 2026-07-30T15:04:16Z and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
 | Verdict words abbreviated | Not triggered.  The batch report and card spell the underlying result in full. |
 | Certified-bracket cap artifact | Not applicable.  No enclosure routine is used. |
 | Harness leg with no failing input | The substantive reverse, census, and Farkas legs can fail and print named mutations.  The defect is instead that one census leg shares the author's primitive and none of the relied-on legs was graduated into L571's legal keeper home. |
@@ -175,15 +175,15 @@ First,
 
 ```sh
 git ls-tree -r --name-only \
-  8ee55f1541b24c237907c71b685b8a01ad9d845a -- \
+  <the tree as it stood on 2026-07-30T19:18:13Z> -- \
   math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 ```
 
 printed nothing.  The three four-claim legs are relied on by the card but remain
 only under a verifier seed path.  This violates the adoption duty in
 `wiki/nodes/verify.md` (the review contract at that pin; its surviving law
-is `wiki/verification.md`); a pointer to commit `50226448` is not the
-mandated claim-local keeper adoption.
+is `wiki/verification.md`); a pointer to the report of 2026-07-30T15:04:16Z
+is not the mandated claim-local keeper adoption.
 
 Second, source comparison refuted the report's portrayal of the author as
 using only predicted-class construction.  Both the author and four-claim Leg 1
@@ -208,8 +208,8 @@ fidelity survive, but the adoption record as a whole does not.
 
 ## Subject 5 (L571-record) — dependency check
 
-At verdict filing, the sanctioned live ledger at parent commit
-`2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` reports:
+At verdict filing, the sanctioned live ledger at the parent's
+tree as it stood on 2026-07-30T22:56:32Z reports:
 
 ```text
 id=L167 area=g0_cycles status=proved tier=1

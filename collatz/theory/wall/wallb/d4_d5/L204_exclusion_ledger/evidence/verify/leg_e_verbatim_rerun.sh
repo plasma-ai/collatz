@@ -9,7 +9,7 @@
 # a regenerated summary differing from the committed snapshot.
 set -euo pipefail
 
-PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
+SOURCE_DATE=2026-07-27
 CLAIM=math/wall/wallb/d4_d5/L204_exclusion_ledger
 HERE="$(cd "$(dirname "$(realpath "$0")")" && pwd)"
 SNAPSHOT="$HERE/../assets/frozen_author_rerun"
@@ -21,9 +21,9 @@ python3 -c '
 import json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
 manifest = json.loads((snapshot / "manifest.json").read_text())
-if manifest["source_commit"] != sys.argv[2]:
-    raise SystemExit("frozen author inputs do not match their manifest/pin")
-' "$SNAPSHOT" "$PIN"
+if manifest["source_date"] != sys.argv[2]:
+    raise SystemExit("frozen author inputs do not match their manifest/source date")
+' "$SNAPSHOT" "$SOURCE_DATE"
 tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$TMP"
 
 cd "$TMP/$CLAIM/evidence"

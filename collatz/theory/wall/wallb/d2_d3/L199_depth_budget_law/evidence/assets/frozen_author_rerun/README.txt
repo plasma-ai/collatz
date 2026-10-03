@@ -1,7 +1,6 @@
 Frozen author-rerun inputs for L199
 
-Source revision: 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
-Source tree: 420d5c481274338010b62667f1b7a4b2a92cfee2
+Source date: 2026-07-27 (the author branch as frozen for that date's review)
 Reader: collatz/theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/leg_h_author_rerun.sh
 
 Run the reader from a clone of the current corpus, with its ordinary Python

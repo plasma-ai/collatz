@@ -158,8 +158,8 @@ parameter congruence `z == -inv(3) mod 2^(t+1)` and asserts no density for
 it, so nothing imported here carries the defective price; the affine identity
 and transport, the entire corrected price sheet, non-eating and survival, and
 the verdict are proved in `_proof.md`. The statement's two glosses "cited at
-tier 1" on L167 record the standing at bfff36c3; L167 reads tier 0 in the live
-ledger since 5155ab64 lowered it.
+tier 1" on L167 record the standing as of 2026-09-17T18:18:48Z; L167 reads
+tier 0 in the live ledger since it was lowered on 2026-09-17T20:31:07Z.
 
 **How to verify.** Read `_proof.md` in order: Lemma 4 (scaling) is the pivot —
 every price in Lemma 5 is one application of it, and the corrected compound row
@@ -179,8 +179,8 @@ formula `-c inv(q - 2) mod 2^s` sends the all-ones word to classes that differ
 already mod 4, so the sentence refutes itself. The evidence module's
 cross-`(q, c)` comparison was a dead branch that can never fire once
 bijectivity holds, so the suite ran green while the clause was false. Verdict from independent
-fresh-context whole-row verification at pin `1daf126307b33f8a11b2d1582d6b5690043c82c0`
-(charged to refute; report and keeper harness adopted at
+fresh-context whole-row verification at the pin frozen for the review of
+2026-07-27 (charged to refute; report and keeper harness adopted at
 [[theory/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/_index|evidence/verify/]]);
 clauses (i), (ii), (iii), (v) and the remainder of (iv) survived that attack.
 That pin is not in this repository's history; the pages it froze are
@@ -206,8 +206,9 @@ stated, permanently, like its predecessor L249.
       quantifier, at `q = 3` and its twin.
 - [x] Independent whole-statement verification: **refuted as stated** at
       statement (iv)'s bijection-identity sub-clause (fresh-context reviewer,
-      pin `1daf126`; report and keeper harness adopted at `evidence/verify/`).
-      Clauses (i), (ii), (iii), (v) and the remainder of (iv) survived.
+      reviewed on 2026-07-27; report and keeper harness adopted at
+      `evidence/verify/`). Clauses (i), (ii), (iii), (v) and the remainder of
+      (iv) survived.
 - [x] Terminal for this id: the one-clause narrowing is refiled as
       [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]]; a `q = 5, 9`
       decrease kill was never claimed and moves, if wanted, with the successor.

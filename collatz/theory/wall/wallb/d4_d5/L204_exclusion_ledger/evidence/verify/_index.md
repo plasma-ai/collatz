@@ -38,8 +38,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Written by an isolated fresh-context verifier
-commissioned to refute the whole displayed L204 statement at frozen pin
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, reading committed bytes only
+commissioned to refute the whole displayed L204 statement at the pin frozen
+for the review of 2026-07-27, reading committed bytes only
 (`git archive`/`git show` from the pin, never a working tree). Adopted
 here verbatim by the commissioning manager; the graded report is
 preserved beside the legs as `report.txt`. The report and `README.txt`
@@ -49,10 +49,9 @@ section is reduced to its facts (no incoming-message subscriptions, no message
 received, the isolation facts) without the original's messaging command
 names, counts and step names; the subject revision, paths, legs, findings
 and verdict are the reviewed text.
-Revision `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the
-repository's history. The reviewed pages at it are preserved as plain
-files under `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
-`doors__index.md.txt`, `doors_minimal_budget__index.md.txt`,
+That revision is not in the repository's history. The reviewed pages at it are
+preserved as plain files under `../assets/frozen_subject/`: `_index.md.txt`,
+`_proof.md.txt`, `doors__index.md.txt`, `doors_minimal_budget__index.md.txt`,
 `evidence__index.md.txt`, `evidence_main.py.txt` and
 `evidence_output_ledger_summary.md.txt`, each mapped to its original
 path in `provenance.json` there; the author program that leg E replays is the

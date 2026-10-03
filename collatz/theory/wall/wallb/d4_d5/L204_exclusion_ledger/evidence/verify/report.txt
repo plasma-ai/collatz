@@ -9,8 +9,9 @@
 - **Branch**: the verifier's own branch (this report and the
   harness live on this branch only; no edit to `math/`, `wiki/`, or
   `helm/` exists here).
-- **Pinned commit**: `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
-  (the author branch at freeze).
+- **Pinned commit**: the author branch at freeze, reviewed on
+  2026-07-27 (not in this repository's history; the reviewed
+  pages are preserved under `../assets/frozen_subject/`).
 - **Rooted paths read**, all from committed bytes at the pin via
   `git archive`/`git show`, never a working tree:
   - `math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md` (the claim
@@ -316,11 +317,10 @@ this row and were not examined.
 
 Read from the live `math/lemmas.md` at filing time — both from the
 verifier's isolated tree and, read-only via `git show` (no merge, rows
-only), from the commissioning parent's current tip (`7c5d0343…`, a
-merge commit on the author branch); the two readings AGREE on all three
-rows:
-L204 proved/tier 0; L167 proved/tier 1, not stale; L205 proved/tier 0,
-not stale.
+only), from the commissioning parent's current tip (of 2026-07-27, a
+merge commit on the author branch, not in this repository's history);
+the two readings AGREE on all three rows: L204 proved/tier 0; L167
+proved/tier 1, not stale; L205 proved/tier 0, not stale.
 
 - **L167** (consumed, load-bearing): the MARF class, the four families,
   (C1)–(C4), the P7 recession reduction, the Farkas weights and closure,
@@ -389,17 +389,16 @@ not stale.
      to commit); no `MERGE_HEAD`; `git log --merges` from the author
      branch to `HEAD` prints nothing — no merge commit on this branch.
   2. Merge-base against the parent:
-     `git merge-base` of `HEAD` and the author branch =
-     `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, identical to the
-     first recording — the base never moved. (The parent
-     branch itself has advanced to `7c5d0343…`; nothing from it was
-     merged; its ledger rows were read read-only for (e) as the seed
+     `git merge-base` of `HEAD` and the author branch = the pin,
+     identical to the first recording — the base never moved. (The
+     parent branch itself has advanced to a tip of 2026-07-27 not in
+     this repository's history; nothing from it was merged; its
+     ledger rows were read read-only for (e) as the seed
      directs.)
   3. The pinned commit resolves at every check
-     (`git cat-file -e 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`,
-     exit 0).
+     (`git cat-file -e <pin>`, exit 0).
   4. The artifact was read exclusively from committed bytes:
-     `git archive 9c3fef7… math/wall/wallb/d4_d5/L204_exclusion_ledger`
+     `git archive <pin> math/wall/wallb/d4_d5/L204_exclusion_ledger`
      (and `tools`) extracted under the verifier's scratch `tmp/`, plus
      `git show <pin>:<path>` for the L167 interface pages — never any
      working tree.

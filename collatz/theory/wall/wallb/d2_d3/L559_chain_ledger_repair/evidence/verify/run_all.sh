@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Adopted L559 keeper harness from verify_l558_l559 at pin 01b6696.
+# Adopted L559 keeper harness from verify_l558_l559 at the pin frozen for the review of 2026-07-27.
 # The dump is a labeled author-route data source; B/C are verifier legs.
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

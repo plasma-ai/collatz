@@ -266,7 +266,7 @@ Classical.choice, Quot.sound; no sorry, no native_decide). This card describes
 a non-author statement audit that found the declaration to render the whole
 statement faithfully; no record of that audit (revision, scope, verdict, grade)
 is retained in this repository, so the kernel proof does not lift the card
-above author-recorded (at 6c1c2eefb the card read tier 2 on its own
+above author-recorded (as of 2026-09-17 the card read tier 2 on its own
 assertion). This page's own evidence is the fresh integer harness below.
 Disclosed delivery
 scope, fidelity-preserving: the Lean Theorem-Z leg is the FULL 14-CELL kill

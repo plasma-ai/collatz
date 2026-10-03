@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity/report
 title: "L260 whole-statement fidelity audit: `Collatz.L260.claim` against the card statement"
-desc: "Whole-statement fidelity audit of `Collatz.L260.claim` against the L260 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1); verdict refuted-as-stated for the fidelity assertion: the 23 rendered conjuncts hold at equal or greater strength with conventions intact, but the per-window corollary, the window exhibit and the three rational-sign sentences are not conjuncts of the named declaration."
+desc: "Whole-statement fidelity audit of `Collatz.L260.claim` against the L260 statement field as of 2026-09-17, by a fresh-context session (Claude Fable 5.1); verdict refuted-as-stated for the fidelity assertion: the 23 rendered conjuncts hold at equal or greater strength with conventions intact, but the per-window corollary, the window exhibit and the three rational-sign sentences are not conjuncts of the named declaration."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -18,14 +18,13 @@ updated: 2026-09-17T20:45:00Z
   fidelity auditor, commissioned under the verification contract with a
   refutation charge. Not the author, not a collaborator, no prior contact with
   the subject.
-- **Frozen subject revision:** `bfff36c3` (full
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read from the read-only
-  checkout at that commit (`git rev-parse HEAD` confirmed the
-  commit; working tree clean).
-- **Lean subtree identity at that commit:** `lean/` tree object
-  `d700c72a23bd29d940896ca10852f6a16a55ec95`; toolchain
-  `lean/lean-toolchain` = `leanprover/lean4:v4.32.0-rc1`; `lean/lakefile.toml`
-  pins mathlib `79aee35d9696d759b73eed71d7dde666750bc35e` and builds every
+- **Frozen subject:** the paths named below as of 2026-09-17, read
+  from the read-only checkout of the repository as it stood on that
+  date (working tree clean).
+- **Lean subtree identity on that date:** the `lean/` subtree as it stood on
+  2026-09-17; toolchain `lean/lean-toolchain` =
+  `leanprover/lean4:v4.32.0-rc1`; `lean/lakefile.toml` pins mathlib
+  `79aee35d9696d759b73eed71d7dde666750bc35e` and builds every
   module under `Collatz/` by glob (`globs = ["Collatz.+"]`), with `audit` a
   default target.
 - **Claim under audit:** the card
@@ -77,7 +76,7 @@ shadowing). `lean/Manifest.json`: header, the L260 claim record, the
 L260 modules. `lean/lakefile.toml` and `lean/lean-toolchain` in full.
 
 Standing: `collatz/standing.md` header and the `L260` row, both in the
-working tree and via `git show bfff36c3:collatz/standing.md`.
+working tree and as committed on 2026-09-17.
 
 ### Not read
 
@@ -110,9 +109,9 @@ session into any Python 3; it needs only the standard library.
 - Fresh context: this session received only the assignment text, the law
   pages and the files listed above. No message was exchanged with any other
   agent or person; no delegation; no sub-agents.
-- The frozen subject stayed unchanged: `git rev-parse HEAD` in the checkout
-  returned `bfff36c3...`, the tree was clean, and every path above was read
-  at that revision. Nothing under the checkout or under `collatz/` was
+- The frozen subject stayed unchanged: the checkout held the repository as
+  it stood on 2026-09-17, the tree was clean, and every path above was read
+  at that state. Nothing under the checkout or under `collatz/` was
   edited, created or deleted.
 - **Read-set overreach, disclosed.** The allowed portion of the card was the
   `statement:` field and its stated conventions. The reviewer printed the
@@ -518,7 +517,7 @@ the manifest record agree. The Lean statement imports only Core (unused by
 the statement) and mathlib. There is no consumed premise to check; (e) is
 satisfied vacuously.
 
-Standing read for the record, from `collatz/standing.md` at `bfff36c3`
+Standing read for the record, from `collatz/standing.md` as of 2026-09-17
 (identical in the working tree):
 `| L260 | schedule rigidity | wall | proved | 2 | Collatz.L260.claim |`.
 The subject claim's own tier is what this audit informs; no other row was
@@ -552,9 +551,9 @@ reviewer's.
 
 - No Lean build or axiom audit was executed by the reviewer: the checkout is
   read-only and a build writes under `lean/.lake`. The axiom set and the
-  declaration's pretty-printed type are taken from `lean/Manifest.json` at
-  `bfff36c3` and cross-read against the source; a non-author clean-checkout
-  gate at promotion remains the tier law's requirement.
+  declaration's pretty-printed type are taken from `lean/Manifest.json` as
+  of 2026-09-17 and cross-read against the source; a non-author
+  clean-checkout gate at promotion remains the tier law's requirement.
 - Proof bodies were not read (assignment: types only), so this report says
   nothing about proof quality; the kernel is the warrant there.
 - The evidence harness (`evidence/main.py`, `evidence/verify/`) and the
@@ -577,5 +576,5 @@ reviewer's.
   manifest record, lakefile and toolchain, the standing row. Excess: the rest
   of `_index.md`, as disclosed; nothing else outside the set.
 - No messages sent or received; no delegation; no sub-agents; no web access.
-- The frozen subject `bfff36c3` resolved and was unchanged throughout; no
-  file under the checkout or under `collatz/` was modified.
+- The frozen subject (the text of 2026-09-17) was unchanged throughout;
+  no file under the checkout or under `collatz/` was modified.

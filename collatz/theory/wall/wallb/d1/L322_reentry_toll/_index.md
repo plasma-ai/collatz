@@ -269,7 +269,7 @@ paths, scope, verdict, independence section) and no grade by a
 separate grader is retained, and the page was repaired after the
 described pass, so the description confers no tier. The consumed
 premises L307, L298, L260 and L261 all read tier 0 in the live
-ledger (at 6c1c2eefb L261 read tier 2).
+ledger (as of 2026-09-17 L261 read tier 2).
 
 ## Roadmap
 

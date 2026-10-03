@@ -1,7 +1,7 @@
 """Shared exact-arithmetic core for the L248 attack legs.
 
 Fresh implementation written by the reviewer from the pinned claim
-statement and proof (pin 516e138917a80a8d9eecd321dd40236f87efafa1).
+statement and proof (the pin frozen for the review of 2026-07-27).
 Nothing here is copied from the author's evidence; the schedule
 primitive, the direct-iteration hop, the read vectors, and the L3 sign
 type are this reviewer's own routes.  Exact-arithmetic discipline: Python

@@ -2,7 +2,7 @@
 bijection (algebraic route), census reproduction.
 
 Verifier-authored, written blind from the frozen claim statement and
-proof at commit c4f63274ec2969223b6bda01b5f6321a74d6e370. Exact
+proof as they stood on 2026-07-26. Exact
 arithmetic: integers only; no float feeds any verdict.
 
 DISJOINTNESS from the author's route (evidence/main.py at the pin),
@@ -57,7 +57,7 @@ Rerun: python3 leg_a_families_and_budget.py   (~1 s; exit 0 = green)
 
 import sys
 
-PIN = "c4f63274ec2969223b6bda01b5f6321a74d6e370"
+SUBJECT_DATE = "2026-07-26"
 
 FAIL = []
 
@@ -253,7 +253,7 @@ def f1_census():
 
 
 def main():
-    print(f"L301 leg A — pin {PIN}")
+    print(f"L301 leg A — subject of {SUBJECT_DATE}")
     b1_lte()
     c1_families()
     c2_ladders()

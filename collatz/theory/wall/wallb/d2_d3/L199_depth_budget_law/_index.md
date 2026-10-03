@@ -181,8 +181,8 @@ card is at tier 1.
 
 **The acceptance of 2026-07-27.** The commissioning grader graded the
 contract-complete report of an isolated fresh-context reviewer
-(working on its own branch) against the frozen statement at
-pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. The verifier was
+(working on its own branch) against the statement at the pin frozen for
+the review of 2026-07-27. The verifier was
 charged to refute the whole displayed row; it restated every clause,
 attacked the horizon quantifier by exhaustive depth-forcing search
 over every modulus coarser than the scale at four scales, reproduced
@@ -191,9 +191,9 @@ every pinned census number by a structurally disjoint word-side DFS
 explicit inverse construction, re-ran the frozen author evidence from
 committed bytes, and filed a clean dependency check — the only
 consumed premise, L167, stood at tier 1 at verdict filing (L167 reads
-tier 0 in the live ledger since 5155ab64 lowered it); the SETTING
-import is definitional with the definition displayed inline. The
-commissioner's verdict is refutation-failed / contract met. The
+tier 0 in the live ledger since it was lowered on 2026-09-17); the
+SETTING import is definitional with the definition displayed inline.
+The commissioner's verdict is refutation-failed / contract met. The
 adopted keeper legs and the graded report live at
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/_index|evidence/verify]].
 The acceptance is read at its filing and covers the statement as frozen
@@ -203,7 +203,7 @@ carries it to the field as reworded on 2026-09-17.
 ## Roadmap
 
 - [x] Contract-complete verification outcome booked: refutation
-  failed at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`;
+  failed at the pin frozen for the review of 2026-07-27;
   tier 1 asserted by the commissioning grader for the statement as
   frozen there (record in Standing; keeper legs and graded report
   under `evidence/verify/`).

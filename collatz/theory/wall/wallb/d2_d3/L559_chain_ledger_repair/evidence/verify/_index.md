@@ -30,15 +30,14 @@ updated: 2026-09-05T00:54:50Z
 
 **Provenance.** The verifier legs and `common.py` are adopted byte-for-byte
 from the isolated fresh-context verification vehicle, which was commissioned to
-refute the whole displayed L559 row frozen at pin
-`01b669694c250c06132d1b711d38ec3e5dae0a18` and read committed bytes only.
-The labeled author-route dump has only its input path adapted from the frozen
-artifact tree to this claim's local `../main.py`; the runner is adapted to the
-corpus home and clears generated data before every run. Revision
-`01b669694c250c06132d1b711d38ec3e5dae0a18` is not in the repository's history.
-The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
-`evidence__index.md.txt`, `evidence_main.py.txt`, `leads__index.md.txt` and
+refute the whole displayed L559 row frozen for the review of 2026-07-27 and
+read committed bytes only. The labeled author-route dump has only its input
+path adapted from the frozen artifact tree to this claim's local `../main.py`;
+the runner is adapted to the corpus home and clears generated data before every
+run. That revision is not in the repository's history. The reviewed pages at it
+are preserved as plain files under `../assets/frozen_subject/`:
+`_index.md.txt`, `_proof.md.txt`, `evidence__index.md.txt`,
+`evidence_main.py.txt`, `leads__index.md.txt` and
 `leads_fixed_threshold_r_extension__index.md.txt`, each mapped to its original
 path in `provenance.json` there.
 

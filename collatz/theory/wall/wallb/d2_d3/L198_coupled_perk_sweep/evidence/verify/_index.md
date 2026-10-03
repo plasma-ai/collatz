@@ -36,8 +36,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Written by an isolated fresh-context verifier
-commissioned to refute the whole displayed L198 statement at frozen pin
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, reading committed bytes only
+commissioned to refute the whole displayed L198 statement at the pin frozen
+for the review of 2026-07-27, reading committed bytes only
 (`git archive` from the pin, never a working tree), without consuming
 author communications or other agents' output.
 Adopted here verbatim by the commissioning manager, with two
@@ -52,13 +52,12 @@ author branch and the verification vehicle by role and to reduce the
 report's independence section to its facts (no incoming-message subscriptions,
 no message received, the four isolation facts) without the original's
 messaging command names, counts and step names, with their subject
-revision, paths, read scopes, findings and verdict unchanged. Revision
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
-history. The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
-`evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its
-original path in `provenance.json` there; the author program that leg 5
-replays is the archive in `../assets/frozen_author_rerun/`.
+revision, paths, read scopes, findings and verdict unchanged. That revision is
+not in the repository's history. The reviewed pages at it are preserved as
+plain files under `../assets/frozen_subject/`: `_index.md.txt`,
+`_proof.md.txt`, `evidence__index.md.txt` and `evidence_main.py.txt`, each
+mapped to its original path in `provenance.json` there; the author program
+that leg 5 replays is the archive in `../assets/frozen_author_rerun/`.
 
 **What it re-establishes.** Exact traversal completeness at the fiber
 boundaries for all three s1 schedules (three independent routes agreeing

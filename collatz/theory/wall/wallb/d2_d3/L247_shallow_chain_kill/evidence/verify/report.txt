@@ -8,7 +8,9 @@
   branch's
   commissioning manager.
 - **Branch**: the author branch at freeze; **pinned commit**:
-  `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`.
+  the one reviewed on 2026-07-27 (not in this repository's
+  history; the reviewed pages are preserved under
+  `../assets/frozen_subject/`).
 - **Frozen artifact read** (committed bytes via `git archive <pin>`, extracted
   to the verifier's scratch, never a working tree) — the whole claim directory
   `math/wall/wallb/d2_d3/L247_shallow_chain_kill/`:
@@ -330,12 +332,10 @@ could inline it and drop the L246 import entirely; the L301 import
      attacks, report, scratch); no `MERGE_HEAD`;
      `git log --merges` from the author branch to HEAD prints nothing.
   2. Merge-base unmoved: `git merge-base` of HEAD and the author branch =
-     `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, identical to the
-     first baseline.
-  3. Pin resolves: `git cat-file -e 9c3fef71fe7d…` exits 0 (checked at
+     the pin, identical to the first baseline.
+  3. Pin resolves: `git cat-file -e <pin>` exits 0 (checked at
      every step).
-  4. Artifact from committed bytes: extracted with `git archive
-     9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
+  4. Artifact from committed bytes: extracted with `git archive <pin>
      math/wall/wallb/d2_d3/L247_shallow_chain_kill` into the verifier's
      scratch (`tmp/artifact/`, and leg A re-extracts fresh on every run
      into `tmp/leg_a_work/`); no working tree was read for the artifact.

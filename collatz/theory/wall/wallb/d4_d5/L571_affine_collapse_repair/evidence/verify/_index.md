@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:34:09Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|..]]
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the batch fresh-context verification's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the batch fresh-context verification's harness carrying L571's refutation-failed pass — exact-arithmetic, bound to their audited pages, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
 
@@ -28,7 +28,7 @@ updated: 2026-09-17T09:33:17Z
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|report]]: The retained subject-1 record of the batch fresh-context verification that
 carries L571's tier: restatement, checklist, weakest steps, strongest
 attack, dependency check and verdict (refutation-failed) reproduced
-verbatim from the report at commit 50226448, with its source,
+verbatim from the report of 2026-07-30T15:04:16Z, with its source,
 shared-section pointers, historical-path note and the attribution
 exactly as the report records it.
 
@@ -65,15 +65,16 @@ the tree by path (`bind_subject` prints the path and size it read); each
 exited 0 on that tree, and the conversion is not a rerun of the
 verification. The running check is the claim's
 `collatz/theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/main.py`,
-which passes. `predicate_census.py` still resolves its audited program at
-the pin and prints the object id.
+which passes. On 2026-10-03 `predicate_census.py` was converted the same way:
+it reads the claim's `evidence/main.py` from the tree by path (byte-identical
+to the program as it stood at the pin of 2026-07-30T08:55:26Z, checked that
+day), prints the path and size it read, and exited 0 on that tree.
 
 **Preserved original report.** `assets/original_report.md` is the
-whole four-claim report of the independent verifier, recovered from commit
-`50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was the
-verifier's tracked `REPORT.md`.
-Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the
-runtime records from the tree; the report never had a home in the corpus
+whole four-claim report of the independent verifier, recovered from the
+tree as it stood on 2026-07-30T15:04:16Z, where it was the verifier's
+tracked `REPORT.md`. The change of 2026-09-05 removed the runtime records
+from the tree; the report never had a home in the corpus
 proper (theory, research, library), which is why it is filed here. The
 original is 1291 lines. The readable copy differs from it in mechanical
 ways only. The verification vehicle's name is written `<verifier>`, the
@@ -85,10 +86,13 @@ no runtime path. The author branch's name is written `<author-branch>` in
 the two Independence facts that record the merge log and the merge-base
 against it (original lines 63 and 68). In the four dependency-check ledger
 reads (original lines 474, 729, 983 and 1241) the author branch's name is
-resolved to the commit the branch stood at when the subjects were filed,
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the Independence section
-records as the parent's most recent advance, so that each command replays
-from the repository history and prints the same rows. The Independence
+resolved to the tree the branch stood at when the subjects were filed, that
+of 2026-07-30T12:13:25Z, which the Independence section records as the
+parent's most recent advance, written as a dated placeholder in the
+`git show` command; replayed from the repository history, each command
+printed the same rows. The commit, `HEAD` and blob identities that the
+Independence section and the dependency checks quote are written as the
+dates they stand for or as the files they name. The Independence
 section's two communications paragraphs (original lines 111–118) are
 reduced to their facts — no incoming-message subscriptions at every check, no
 message received, nothing opened — without the original's messaging
@@ -102,9 +106,9 @@ subject revision, paths, scope, dates and verdict are otherwise the
 report as written. Subject 1 (L571) is extracted on
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 retained subject-1 report page beside this index]] (one wrapped line rejoined
-and one branch name resolved to its commit, both recorded on that page); the
-other subjects are extracted on their subjects' own verification pages, each
-recording its own substitutions —
+and one branch name resolved to the tree of its filing date, both recorded
+on that page); the other subjects are extracted on their subjects' own
+verification pages, each recording its own substitutions —
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|subject
 2, the L584 statement that L583 remints]],
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|subject
@@ -115,7 +119,6 @@ recording its own substitutions —
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|The separately retained subject-5 report of the later six-claim verification assesses the frozen grading/adoption record]].
 Its **refuted-as-stated** verdict is record-only, makes no finding on L571’s
 mathematics and moves no tier. The earlier four-claim report and its keeper legs
-remain distinct. The full six-claim original is read from the repository
-history at commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`; its readable
-copy is held at
+remain distinct. The full six-claim original (the report of 2026-07-31) is
+not retained here; its readable copy is held at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the first subject’s verification home]].

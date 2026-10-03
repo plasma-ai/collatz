@@ -1,56 +1,46 @@
 {
-  "description": "Exact historical pages of the L248 row reviewed by the Gate B whole-row verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, door, lead, evidence index and evidence program. The claim card and proof supply the original audited text fences consumed by evidence/verify/l248_corridor_text.py; evidence/main.py supplies its constant anchors and is read as text, never executed. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. These inputs retain the original audited subject and do not replace the current claim or add a verification verdict.",
-  "source_revision": "516e138917a80a8d9eecd321dd40236f87efafa1",
+  "description": "Exact historical pages of the L248 row reviewed by the Gate B whole-row verification whose adopted legs sit in evidence/verify/. The source text of 2026-07-27 is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, door, lead, evidence index and evidence program. The claim card and proof supply the original audited text fences consumed by evidence/verify/l248_corridor_text.py; evidence/main.py supplies its constant anchors and is read as text, never executed. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. These inputs retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_date": "2026-07-27",
   "files": [
     {
       "asset": "_index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/_index.md",
-      "git_blob": "8bee466f87572854a49889465b825a33a6006add"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/_index.md"
     },
     {
       "asset": "_proof.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/_proof.md",
-      "git_blob": "90d8268ef828186d80278fa8d5eba3c64b58b773"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/_proof.md"
     },
     {
       "asset": "evidence_main.py.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/evidence/main.py",
-      "git_blob": "f0ba34fcf51fbefc1c7abb375900ebf1a539363c"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/evidence/main.py"
     },
     {
       "asset": "doors__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/doors/_index.md",
-      "git_blob": "8f26d4f6843805d262453fc776f176a5eb14e4e8"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/doors/_index.md"
     },
     {
       "asset": "doors_correction_corridor__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/doors/correction_corridor/_index.md",
-      "git_blob": "400124530cac9cfc4f07ef616853c87aaee6fd84"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/doors/correction_corridor/_index.md"
     },
     {
       "asset": "evidence__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/evidence/_index.md",
-      "git_blob": "4603520ebf568145761cad0766799755239c5f09"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/evidence/_index.md"
     },
     {
       "asset": "leads__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/_index.md",
-      "git_blob": "1ada9a6eb5f0984e33449b32edfee1e27e155c1e"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/_index.md"
     },
     {
       "asset": "leads_chain_supply_entropy_budget__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/_index.md",
-      "git_blob": "55f4bdf74bba33e080dfa3d35aefbb436ebf4ad4"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/_index.md"
     },
     {
       "asset": "leads_chain_supply_entropy_budget_evidence__index.md.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/_index.md",
-      "git_blob": "35e8ee4403637bd70ca3b1b4824d2f644f1dcc41"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/_index.md"
     },
     {
       "asset": "leads_chain_supply_entropy_budget_evidence_main.py.txt",
-      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/main.py",
-      "git_blob": "678a953365a49aa037def5aabf4ce26bc2fc7732"
+      "source_path": "math/wall/wallb/d2_d3/L248_growth_amortization/leads/chain_supply_entropy_budget/evidence/main.py"
     }
   ]
 }

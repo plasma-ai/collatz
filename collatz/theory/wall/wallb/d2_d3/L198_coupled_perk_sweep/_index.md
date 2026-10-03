@@ -149,8 +149,8 @@ verification re-proved the LTE identities from
 scratch, re-checked cone satisfiability with the unconstrained
 beta_{x+3} free, and located the F-D2-1 ruling matching the adopted
 duty reading verbatim. The row's strongest scrutiny is the
-whole-row fresh-context verification charged to refute it at frozen
-pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` (a revision outside
+whole-row fresh-context verification charged to refute it at the pin
+frozen for the review of 2026-07-27 (a revision outside
 this repository's history; the reviewed pages are preserved as plain
 files under `evidence/assets/frozen_subject/` and the record states
 what was read): verdict refutation-failed on the mathematics, five
@@ -180,10 +180,10 @@ ceremonies belong to the area manager.
   re-checked, the F-D2-1 ruling located verbatim); tier 0 as filed —
   authored here.
 - [x] Whole-row fresh-context verification charged to refute:
-  refutation-failed at frozen pin
-  `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`; findings F-1..F-5
-  textual only, none felling; keeper harness and graded report
-  adopted under `evidence/verify/`; tier stays 0 through the L196
+  refutation-failed at the pin frozen for the review of
+  2026-07-27; findings F-1..F-5 textual only, none felling;
+  keeper harness and graded report adopted under
+  `evidence/verify/`; tier stays 0 through the L196
   tier-0 consumption edge under the audit's (e).
 - [ ] Area-manager verification ceremony against the batch report of
   record; tier stands 0 as filed until then.

@@ -192,7 +192,7 @@ across it. The supply is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
 which carries the package at tier 1 — the whole L571 statement survived
 independent fresh-context adversarial verification (the batch
-verification's L571 section of its report at commit `50226448`, retained as
+verification's L571 section of its report of 2026-07-30, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 tier-1 verification report kept under L571's evidence/verify/]];
 refutation-failed, fenced to the pinned statement's witnessed inventory)
@@ -216,14 +216,16 @@ truth, and the remaining chain is named.
 
 **Verification record.** The repointed whole row was adjudicated
 **refuted-as-stated** on the report of the later batch fresh-context
-verification (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained report]]) — the
-verdict binds to the frozen, self-contained M1–M5 reconstruction and
-its repointed supply, never to the cited external paper — and this
-record repairs the row's account to its surviving strength. Survives:
-M2's exact census (the one-odd-class identity, six identical tables),
-M5's conjugation identity, the geometric partial-sum identity
-`sum_{i<=K} i 2^-i = 2 - (K + 2) 2^-K`, and the multiplier-sign
-result `sign(L_q - 2) = sign(q - 4)`. Gaps, as the report names them:
+verification (the report of 2026-07-31;
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained report]])
+— the verdict binds to the frozen, self-contained M1–M5
+reconstruction and its repointed supply, never to the cited external
+paper — and this record repairs the row's account to its surviving
+strength. Survives: M2's exact census (the one-odd-class identity,
+six identical tables), M5's conjugation identity, the geometric
+partial-sum identity `sum_{i<=K} i 2^-i = 2 - (K + 2) 2^-K`, and the
+multiplier-sign result `sign(L_q - 2) = sign(q - 4)`. Gaps, as the
+report names them:
 
 - **M3.** The exact step identity is `log2(Syr(n)/n) = log2 q - a(n)
   + log2(1 + c/(q n))`; M2 fixes the distribution of `a(n)`, not the

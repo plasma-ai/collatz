@@ -20,7 +20,7 @@
 # Rerun: bash leg_h_author_rerun.sh
 set -uo pipefail
 
-PIN=9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
+SOURCE_DATE=2026-07-27
 CLAIM=math/wall/wallb/d2_d3/L199_depth_budget_law
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SNAPSHOT="$HERE/../assets/frozen_author_rerun"
@@ -35,9 +35,9 @@ python3 -c '
 import json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
 manifest = json.loads((snapshot / "manifest.json").read_text())
-if manifest["source_commit"] != sys.argv[2]:
-    raise SystemExit("frozen author inputs do not match their manifest/pin")
-' "$SNAPSHOT" "$PIN" || { echo "frozen input snapshot missing or pin mismatch"; exit 1; }
+if manifest["source_date"] != sys.argv[2]:
+    raise SystemExit("frozen author inputs do not match their manifest/source date")
+' "$SNAPSHOT" "$SOURCE_DATE" || { echo "frozen input snapshot missing or source-date mismatch"; exit 1; }
 tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK" || exit 1
 
 fail=0

@@ -33,14 +33,13 @@ updated: 2026-09-05T00:54:50Z
 
 **Provenance.** The legs and both shared cores are adopted byte-for-byte from
 the isolated fresh-context verify channel of the L247/L248 batch,
-commissioned to refute the whole displayed L248 row frozen at pin
-`516e138917a80a8d9eecd321dd40236f87efafa1`, reading committed bytes only
-(`git archive` from the pin, never a working tree). Only the runner is new: it
-names the three verifier legs at this corpus home. `l247lib.py` is the shared
-arithmetic core the L248 legs import; it carries no L248 check of its own.
-Revision `516e138917a80a8d9eecd321dd40236f87efafa1` is not in the repository's
-history. The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
+commissioned to refute the whole displayed L248 row frozen for the review of
+2026-07-27, reading committed bytes only (`git archive` from the pin, never a
+working tree). Only the runner is new: it names the three verifier legs at
+this corpus home. `l247lib.py` is the shared arithmetic core the L248 legs
+import; it carries no L248 check of its own. That revision is not in the
+repository's history. The reviewed pages at it are preserved as plain files
+under `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `doors__index.md.txt`, `doors_correction_corridor__index.md.txt`,
 `evidence__index.md.txt`, `evidence_main.py.txt`, `leads__index.md.txt`,
 `leads_chain_supply_entropy_budget__index.md.txt`,

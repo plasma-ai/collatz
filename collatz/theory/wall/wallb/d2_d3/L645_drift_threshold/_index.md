@@ -259,15 +259,14 @@ adversarial verification. The lemma is the fence instrument of
 diverge" into exact word conditions.
 
 INDEPENDENT ADJUDICATION. The former all-epoch T1 and strict two-sided
-T4 were refuted-as-stated by a batch fresh-context verification at
-pin 9b36b5b9: T1 omitted the unequal-drop
-normalization term on the first post-event row, and T3 supplied only
-a weak threshold on the negative-drift arm. The repaired T0–T6 above
-execute that verdict. The exact state-dependent correction is
-unavoidable: two realized first-event transitions share the complete
-proposed head-free input tuple but have different next drift. The
-equal-drop/pre-event fragment survives and remains the fragment
-consumed downstream.
+T4 were refuted-as-stated by a batch fresh-context verification at the
+pin of 2026-07-31: T1 omitted the unequal-drop normalization term on
+the first post-event row, and T3 supplied only a weak threshold on the
+negative-drift arm. The repaired T0–T6 above execute that verdict. The
+exact state-dependent correction is unavoidable: two realized
+first-event transitions share the complete proposed head-free input
+tuple but have different next drift. The equal-drop/pre-event fragment
+survives and remains the fragment consumed downstream.
 
 WHAT THE PAIR LAW BUYS, PRICED. T7-T9 close the coverage hole the
 independent verdict opened: the card now states what happens after a
