@@ -436,11 +436,12 @@ _MACHINE_LOCAL_PATTERNS = (
     ('machine-local temp path', re.compile(r'[/]private[/]tmp')),
     # A dotted name under the estate directory is one node's private tree
     # and a finding even when a revision anchors it (`<rev>:` right before
-    # it, the form `git show` takes): a retained copy is cited by the commit
-    # it was recovered from, never by the node path. A bracketed name under
-    # the estate directory is a placeholder whatever it holds and never
-    # matches; a retained copy that brackets a real node name records the
-    # substitution on its home page.
+    # it, the form `git show` takes, which retained text no longer carries
+    # under convention 9): a retained copy is cited by its path and the
+    # date it was recovered from, never by the node path. A bracketed name
+    # under the estate directory is a placeholder whatever it holds and
+    # never matches; a retained copy that brackets a real node name records
+    # the substitution on its home page.
     (
         'cross-world node path',
         re.compile(r'\.fractal[/][A-Za-z0-9_-]+\.[A-Za-z0-9_.-]*'),
@@ -470,8 +471,9 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     Convention 8: committed content never references other worlds — no
     absolute home paths, no private temp root, no cross-world node
     estate paths. A node estate path stays a finding when a revision
-    anchors it (``<rev>:`` right before it, as ``git show`` takes it): a
-    retained copy is cited by the commit it was recovered from. A
+    anchors it (``<rev>:`` right before it, as ``git show`` takes it; a
+    form retained text no longer carries under convention 9): a retained
+    copy is cited by its path and the date it was recovered from. A
     bracketed name under the estate directory is a placeholder whatever
     it holds and is not a finding. The sweep is unmasked (code spans and
     fences count, since code and recipes carry paths too) and covers ALL

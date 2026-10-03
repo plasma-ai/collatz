@@ -891,10 +891,10 @@ def test_revision_anchored_node_paths_are_still_findings(
         repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'report.md',
         '# report',
         '',
-        "Recovered from commit 50226448, where it was the verifier's tracked",
-        'REPORT.md; compare `git show 50226448:collatz/theory/wall/L1_first/report.md`.',
-        f'Recovered with `git show 50226448:{node}`;',
-        f'it lived at `{node}` at that commit.',
+        "Recovered from the tree as it stood on 2026-07-27, where it was the verifier's",
+        'tracked REPORT.md; compare `git show <the tree as it stood on 2026-07-27>:collatz/theory/wall/L1_first/report.md`.',
+        f'Recovered with `git show <the tree as it stood on 2026-07-27>:{node}`;',
+        f'it lived at `{node}` on that date.',
     )
     _init_git(repo)
     report = lint_references(repo)
