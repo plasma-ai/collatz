@@ -71,7 +71,11 @@ scratch paths. In the subject 5 section the earlier batch verification, its legs
 and its report are written by role where the original wrote a run name and the
 commissioning reviewer is written by role (original lines 953–954, 959, 964,
 985, 1009, 1021, 1024, 1044–1045, 1050, 1053 and 1081). No other subject section
-is changed. The copy is filed as `assets/original_report.md`.
+is changed. On 2026-10-03 the copy's fifteen commit ids (original lines 7, 16,
+18, 26, 37, 38, 47, 50, 52, 940, 952, 972, 1027, 1033 and 1060) were replaced
+by the UTC times the commits stand for, and a dated line at the top of the copy
+records that it equals the report as filed on 2026-07-31 apart from these edits
+and the substitutions above. The copy is filed as `assets/original_report.md`.
 
 The shared subject block (lines 1–28), Independence (29–79), and Harness
 index (80–136) remain in the full retained report. The subject pages reproduce

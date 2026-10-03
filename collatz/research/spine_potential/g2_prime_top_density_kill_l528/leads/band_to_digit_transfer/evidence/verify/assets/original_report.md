@@ -1,10 +1,15 @@
+*Readable copy of the verifier's report as filed on 2026-07-31, equal to it
+apart from the mechanical substitutions the verify index lists and the
+identity edits of 2026-10-03, which replaced its commit ids by the UTC times
+they stand for.*
+
 # Six-subject frozen-batch verification report
 
 **Outcome: Disproved.**
 
 - **Verify vehicle:** the independent fresh-context verifier
 - **Author branch under audit:** the author branch, frozen at the pinned commit
-- **Pinned commit:** `8ee55f1541b24c237907c71b685b8a01ad9d845a`
+- **Pinned commit:** the author branch as it stood on 2026-07-30T19:18:13Z
 - **Filing state:** all six subjects filed.
 - **Frozen lead page read for subjects 1–4:**
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index.md`
@@ -12,18 +17,17 @@
   `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/evidence/`
 - **Frozen L571 record pages/code read for subject 5:**
   `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` at the pinned commit,
-  the same tree at judged row pin
-  `bfee10d38d829b5326df0e757213070aea9bde8d`, and
+  the same tree at the judged row pin of 2026-07-30T08:55:26Z, and
   the earlier batch verification's report plus its `harness/lot1_l571/` tree
-  at its committed record `50226448`.
+  at its committed record of 2026-07-30T15:04:16Z.
 - **Frozen L302 pages/code read for subject 6:**
   `math/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`, `_proof.md`,
   `evidence/main.py`, `evidence/output/nu2_census.md`, and the repoint-only
   context
   `doors/sigma_variant_refinement/_index.md`.
 - **Live dependency ledger:** `math/lemmas.md` as committed on the author
-  branch; all filings read it at parent commit
-  `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`.
+  branch; all filings read it at the parent commit of
+  2026-07-30T22:56:32Z.
 
 ## Independence
 
@@ -33,9 +37,9 @@
   that range still printed no commit, and `git status --short` listed only the
   verifier's own report and harness artifacts and no `math/`, `wiki/`, or
   `helm/` path.  The second filing recheck printed the same no-merge state.
-- **Merge-base:** the initial merge-base was
-  `8ee55f1541b24c237907c71b685b8a01ad9d845a`, equal to the pin.  The filing
-  recheck printed `1ae4838ccfa078a325330a765e663cd1e7a69eb1`.  Cause probes
+- **Merge-base:** the initial merge-base was the pin
+  (2026-07-30T19:18:13Z).  The filing recheck printed a commit of
+  2026-07-30T22:37:37Z.  Cause probes
   identify that commit as exactly the verifier branch's own initial commit;
   `HEAD` did not move, and the parent acquired that commit through its outward
   merge of the root branch.  No other verifier-branch commit entered the
@@ -43,14 +47,12 @@
   so the standing pre-adjudication rule permits proceeding through this
   movement.  The rechecks for subjects 3–4 and for subjects 5–6 printed the same
   re-based hash and no merge commit, with no further movement.
-- **Pin resolution:** `git cat-file -e
-  8ee55f1541b24c237907c71b685b8a01ad9d845a^{commit}` printed `OK`; the second
-  filing's `git cat-file -t` printed `commit`.
-- **Archive-only artifact:** the subject was extracted with `git archive
-  8ee55f1541b24c237907c71b685b8a01ad9d845a` into the verifier's scratch.  The
-  extracted lead page and
-  `git show 8ee55f1541b24c237907c71b685b8a01ad9d845a:<lead-page>` independently
-  hashed to the same SHA-256.
+- **Pin resolution:** `git cat-file -e` on the pin (2026-07-30T19:18:13Z)
+  printed `OK`; the second filing's `git cat-file -t` printed `commit`.
+- **Archive-only artifact:** the subject was extracted with `git archive` at
+  the pin (2026-07-30T19:18:13Z) into the verifier's scratch.  The extracted
+  lead page and the lead page as it stood at the pin, read with `git show`,
+  independently hashed to the same SHA-256.
   The second filing repeated the two-hash comparison with the same result.  No
   target working tree was read.  Subject 5 and Subject 6 were independently
   re-extracted by bounded `git archive` commands.
@@ -936,8 +938,8 @@ scope-language issue does not weaken the commissioned one-way result.
 ## Subject 5 (L571-record) — restatement
 
 This subject adjudicates the **adoption record**, not L571's mathematics.  The
-record says that the whole L571 statement frozen at
-`bfee10d38d829b5326df0e757213070aea9bde8d` survived the earlier batch
+record says that the whole L571 statement frozen at the judged row pin
+(2026-07-30T08:55:26Z) survived the earlier batch
 verification's first, dependency-ordered subject.  It attributes a full
 refutation-failed result to a three-leg harness: complete-period valuation
 census including the exact \(13/512\) anchor, word-first reverse construction
@@ -949,7 +951,8 @@ multiplier, density, or finite-window fence.
 
 The adopted card at the pinned commit promotes the row prose/roadmap to tier 1,
 leaves the mathematical statement unchanged, and points to that report at
-commit `50226448`.  Under the verifier charter, that adoption also owes a
+its committed record of 2026-07-30T15:04:16Z.  Under the verifier charter,
+that adoption also owes a
 durable keeper leg in the claim's `evidence/verify/` home and an accurate
 description of which reproduction routes are structurally disjoint.
 
@@ -969,7 +972,7 @@ description of which reproduction routes are structurally disjoint.
 | Infinite-family uniformity from finite instances | Not triggered by the record; its verdict is expressly fenced to the quantified pinned statement. |
 | Consequence sentences as separate surfaces | **Triggered.**  The Tier-1 paragraph's consequence that a “structurally disjoint three-leg harness” warrants adoption is inaccurate as to Leg 1 and omits the required keeper-leg adoption. |
 | Sequence quantifier missing an inventory bound | Not triggered.  “Witnessed inventory” and the non-enlargement fence are explicit in both report and card. |
-| Reproducibility notes as claims | The three cited earlier-report commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
+| Reproducibility notes as claims | The three cited earlier-report commands were rerun verbatim from bytes matching the committed record of 2026-07-30T15:04:16Z and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
 | Verdict words abbreviated | Not triggered.  The pool report and card spell the underlying result in full. |
 | Certified-bracket cap artifact | Not applicable.  No enclosure routine is used. |
 | Harness leg with no failing input | The substantive reverse, census, and Farkas legs can fail and print named mutations.  The defect is instead that one census leg shares the author's primitive and none of the relied-on legs was graduated into L571's legal keeper home. |
@@ -1024,13 +1027,14 @@ First,
 
 ```sh
 git ls-tree -r --name-only \
-  8ee55f1541b24c237907c71b685b8a01ad9d845a -- \
+  <the author branch as it stood on 2026-07-30T19:18:13Z> -- \
   math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 ```
 
 printed nothing.  The three earlier legs are relied on by the card but remain
 only under that verifier's runtime path.  This violates the adoption duty in
-`wiki/nodes/verify.md`; a pointer to commit `50226448` is not the mandated
+`wiki/nodes/verify.md`; a pointer to the committed record of
+2026-07-30T15:04:16Z is not the mandated
 claim-local keeper adoption.
 
 Second, source comparison refuted the report's portrayal of the author as
@@ -1056,8 +1060,8 @@ fidelity survive, but the adoption record as a whole does not.
 
 ## Subject 5 (L571-record) — dependency check
 
-At verdict filing, the sanctioned live ledger at parent commit
-`2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` reports:
+At verdict filing, the sanctioned live ledger at the parent commit of
+2026-07-30T22:56:32Z reports:
 
 ```text
 id=L167 area=g0_cycles status=proved tier=1
