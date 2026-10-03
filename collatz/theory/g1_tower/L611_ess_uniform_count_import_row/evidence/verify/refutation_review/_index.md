@@ -222,17 +222,21 @@ reviewer's leg passes on the pinned card and on the card at this filing
 (below).
 
 **Legs.** `verify_l611_repair.py` is the reviewer's structurally disjoint
-leg: digest authentication of the three PDFs, a semantic read of
-independently extracted source text for the Annals/carrier index-set seam
+leg: a semantic read of independently extracted source text for the Annals/carrier index-set seam
 and the Evertse--Győry scope, the card's seam disclosure, the `W = 1`
 exponent by repeated multiplication, and the twelve standing boundary hops
 `2^N - 1`, `2^N - 3`, `2^N - 5` for `N` in {64, 257, 1024, 2000} by
 closed-form anchor jumps, against the author's direct power and forward
 orbit walk (`harness_readme.md`). It is filed unchanged apart from its
-provenance block and its default input paths, which resolve the repository
-root from the file's own location: the card and the three PDFs are read
-from the repository, and the `pdftotext -layout` extractions from this
-folder. The reviewer's own extractions were never committed;
+provenance block, its default input paths, which resolve the repository
+root from the file's own location (the card is read from the repository,
+and the `pdftotext -layout` extractions from this folder), and one
+removal: on 2026-10-03 the leg's digest comparison of the three PDFs (three
+`*_pdf_digest` checks against copied values of the held files' digests) was
+removed under convention 9 (Paths and dates, not hashes), since the library
+cards hold the PDFs by path and Git LFS guarantees their bytes; the six text
+and arithmetic checks are unchanged. The reviewer's own extractions were
+never committed;
 `ess_2002.txt`, `evertse_2004.txt` and `evertse_gyory_1988.txt` are
 regenerated at this filing from the held PDFs with `pdftotext -layout`
 (poppler 26.07.0), as the grader also reconstructed them, with one trailing
@@ -260,7 +264,13 @@ python3 collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verif
 
 At this filing these runs were made with Python 3.13 from the repository
 root and from this folder, and match the report's part (d) and the grade's
-rerun table. The keeper `evidence/verify/main.py` beside this folder is the
+rerun table. On 2026-10-03, after the digest removal described under Legs,
+the same runs from the repository root with Python 3.13 print `checks:
+6/6`, `RESULT PASS`, exit 0 for the green run on the card, and `5/6` with
+the same failing check for each mutation, exit 1. The three missing lines
+are the `*_pdf_digest` checks, so every count in the table above, in the
+report's L611 part (d) (`checks: 9/9`) and in the grade's rerun table
+(`9/9`, `8/9`) is three higher than the leg now prints. The keeper `evidence/verify/main.py` beside this folder is the
 pre-repair pass's leg, which the reviewer also reran at the pin with its
 advertised counts (`checks: 9/9`, its three mutations red); it is not this
 record's leg.

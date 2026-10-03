@@ -6,10 +6,12 @@
 # apart from this block
 # and the DEFAULTS table, which resolved the reviewer's runtime folder
 # relative to the current directory and now resolves the repository root
-# from this file's own location: the card and the three PDFs are read from
-# the repository (the library cards hold the PDFs, with the digests the
-# table below expects), and the `pdftotext -layout` extractions are read
-# from this folder, where they are filed. The checks are unchanged.
+# from this file's own location: the card is read from the repository and
+# the `pdftotext -layout` extractions of the three held PDFs are read from
+# this folder, where they are filed. On 2026-10-03 the digest comparison of
+# the three PDFs (three `*_pdf_digest` checks against copied values) was
+# removed: the library cards hold the PDFs by path and Git LFS guarantees
+# their bytes. The six text and arithmetic checks are unchanged.
 # Rerun from the repository root:
 #   python3 collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/verify_l611_repair.py
 # Green prints `checks: 9/9` and `RESULT PASS` with exit code 0;
@@ -30,7 +32,6 @@ of the three published theorems.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import re
 from fractions import Fraction
 from pathlib import Path
@@ -38,45 +39,15 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = Path(__file__).resolve().parents[7]
-LIBRARY = ROOT / "collatz/library"
 DEFAULTS = {
     "card": ROOT
     / "collatz/theory/g1_tower/L611_ess_uniform_count_import_row/_index.md",
-    "ess_pdf": LIBRARY
-    / (
-        "evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/"
-        "evertse_schlickewei_schmidt_2002_linear_equations_"
-        "multiplicative_group.pdf"
-    ),
-    "carrier_pdf": LIBRARY
-    / (
-        "evertse_2004_multiplicative_group_subspaces/"
-        "evertse_2004_multiplicative_group_subspaces.pdf"
-    ),
-    "eg_pdf": LIBRARY
-    / (
-        "evertse_gyory_1988_weighted_unit_equations/"
-        "evertse_gyory_1988_weighted_unit_equations.pdf"
-    ),
     "ess_text": HERE / "ess_2002.txt",
     "carrier_text": HERE / "evertse_2004.txt",
     "eg_text": HERE / "evertse_gyory_1988.txt",
 }
-EXPECTED_HASHES = {
-    "ess_pdf": "6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308",
-    "carrier_pdf": "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
-    "eg_pdf": "2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0",
-}
 BOUNDARY_EXPONENTS = (64, 257, 1024, 2000)
 BOUNDARY_OFFSETS = (1, 3, 5)
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as stream:
-        for block in iter(lambda: stream.read(1 << 20), b""):
-            digest.update(block)
-    return digest.hexdigest()
 
 
 def squash(text: str) -> str:
@@ -130,9 +101,6 @@ def run(args: argparse.Namespace) -> int:
         name: getattr(args, name)
         for name in (
             "card",
-            "ess_pdf",
-            "carrier_pdf",
-            "eg_pdf",
             "ess_text",
             "carrier_text",
             "eg_text",
@@ -148,14 +116,6 @@ def run(args: argparse.Namespace) -> int:
     def check(name: str, condition: bool, detail: str) -> None:
         checks.append((name, bool(condition), detail))
         print(f"{'PASS' if condition else 'FAIL'}  {name}  {detail}")
-
-    for name in ("ess_pdf", "carrier_pdf", "eg_pdf"):
-        actual = sha256(paths[name])
-        check(
-            f"{name}_digest",
-            actual == EXPECTED_HASHES[name],
-            actual,
-        )
 
     check(
         "annals_primary_uses_n_index_set",
