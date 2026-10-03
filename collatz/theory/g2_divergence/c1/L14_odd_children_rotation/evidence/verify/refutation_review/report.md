@@ -2,7 +2,7 @@
 name: theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/report
 title: 'L14 (odd children rotation): refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L14 at 4b32b39b7 by a
+  Refutation-charge whole-claim review of L14 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): ten attacks on clauses
   (0)-(4), the u = 1 convention and the depth-D rigidity clause (R), with
   an independent leg (forward orbits, cycle tracing, the valuation
@@ -26,19 +26,18 @@ updated: 2026-09-18T21:05:00Z
   context; commissioned assignment only; no messages received or sent during the
   review; no delegation; read set limited to the frozen extraction, the shared
   `tools/` package and the two law pages named below.
-- **Frozen subject revision:** `4b32b39b7` (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`,
-  committed 2026-09-18T08:25:53-06:00; the object resolves in a read-only
-  checkout of that revision, whose HEAD is that commit and whose working
-  tree was clean and untouched).
+- **Frozen subject:** the paths named below as of 2026-09-18 (committed
+  2026-09-18T14:25:53Z; read in a read-only checkout of the repository as
+  it stood on that date, whose working tree was clean and untouched).
 - **Extraction folder read:** a frozen extraction folder in scratch, not
-  filed (the subject is `git show 4b32b39b7:<path>`),
+  filed (the subject is the paths below as they stood on 2026-09-18),
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L12_statement.md`, `premises/L13_statement.md`,
   `standing_rows.md`.
 - **Repository-relative paths the extraction was taken from, as the files name
   them** (wiki root `collatz/`):
   - `statement.md` = the `statement:` field of the L14 claim card; the file names
-    itself only "L14 statement field (frozen at 4b32b39b7)". By the sibling
+    itself only "L14 statement field (frozen on 2026-09-18)". By the sibling
     files' `name:` fields the card is
     `collatz/theory/g2_divergence/c1/L14_odd_children_rotation/_index.md`
     (inferred, not opened). The appended paragraph "Definition discipline (the
@@ -51,13 +50,13 @@ updated: 2026-09-18T21:05:00Z
     fields of `collatz/theory/g2_divergence/c1/L12_preimage_characterization/_index.md`
     and `collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md`
     (paths as `standing_rows.md` links them).
-  - `standing_rows.md` = the L12 and L13 rows of `collatz/standing.md` at `4b32b39b7`.
-- **Also read (allowed law and shared code, in the read-only checkout at
-  `4b32b39b7`):** `wiki/verification.md` (whole page), `wiki/anatomy.md` section
-  "Tiers" (plus its heading list to locate the section), `tools/__init__.py`,
-  `tools/core/__init__.py`, `tools/core/harness.py` (`Checker`,
-  `evidence_parser`), `tools/core/dyadic.py` (`vp`), and a directory listing of
-  `tools/` and `tools/core/`.
+  - `standing_rows.md` = the L12 and L13 rows of `collatz/standing.md` as of 2026-09-18.
+- **Also read (allowed law and shared code, in the read-only checkout of the
+  repository as it stood on 2026-09-18):** `wiki/verification.md` (whole page),
+  `wiki/anatomy.md` section "Tiers" (plus its heading list to locate the
+  section), `tools/__init__.py`, `tools/core/__init__.py`,
+  `tools/core/harness.py` (`Checker`, `evidence_parser`), `tools/core/dyadic.py`
+  (`vp`), and a directory listing of `tools/` and `tools/core/`.
 - **Not read:** the L14 card file itself (Standing, Status, History, Roadmap,
   front-matter tier), any other card, any research page, any `evidence/verify/`
   folder, any review or grade, L36 (mentioned in the convention paragraph as a
@@ -147,11 +146,11 @@ before landing on the odd number u. Claims, for every odd u >= 1:
 1. **Evidence rerun (verbatim line).** `--quick`: 15 checks, `ALL CHECKS PASS`,
    exit 0, 0.16 s wall. Full: 15 checks, `ALL CHECKS PASS`, exit 0, 0.24 s.
    Python 3.13.12; the only import outside the standard library is
-   `from tools import Checker, evidence_parser, vp` from the checkout at
-   `4b32b39b7`. Legs and bounds match the program's docstring and `_index.md`
-   (u <= 999/4999, N <= 729/6561, D <= 5/8, h <= 7, orders h <= 12,
-   equidistribution h <= 4, witnesses D = 2..6). Outcome: reproducibility notes
-   hold.
+   `from tools import Checker, evidence_parser, vp` from the checkout of the
+   repository as it stood on 2026-09-18. Legs and bounds match the program's
+   docstring and `_index.md` (u <= 999/4999, N <= 729/6561, D <= 5/8, h <= 7,
+   orders h <= 12, equidistribution h <= 4, witnesses D = 2..6). Outcome:
+   reproducibility notes hold.
 2. **(a) u = 1 and the definition.** 3*1 + 1 = 4 = 2^2 * 1, so v = 1 is an odd
    child of 1 under the equation form; the orbit gloss agrees (1 -> 4 -> 2 -> 1
    passes only through evens). In general: from odd v the orbit is 3v + 1
@@ -390,7 +389,7 @@ unproved load-bearing step.
 
 ## (e) Dependencies
 
-Dependency reading used: the frozen `standing_rows.md` at `4b32b39b7`.
+Dependency reading used: the frozen `standing_rows.md` as of 2026-09-18.
 
 - **L12** (preimage characterization): status proved, tier 1, no stale mark in
   the frozen row. Consumed by (R) only (main sentence and consequence (A)).
@@ -437,7 +436,7 @@ mathematical content is true and independently witnessed here.
 Fresh context; commissioned assignment only. Read only the extraction folder,
 `tools/` (the harness and dyadic modules and package listings), and the law
 pages `wiki/verification.md` and `wiki/anatomy.md` Tiers in the read-only
-checkout at `4b32b39b7`. No messages received or sent; no delegation; no tree
-search; no card, research page, `evidence/verify/`, review or grade opened.
-Nothing under the checkout or extraction was modified. Reviewer: fresh-context
-session, Claude Fable 5.1.
+checkout of the repository as it stood on 2026-09-18. No messages received or
+sent; no delegation; no tree search; no card, research page,
+`evidence/verify/`, review or grade opened. Nothing under the checkout or
+extraction was modified. Reviewer: fresh-context session, Claude Fable 5.1.

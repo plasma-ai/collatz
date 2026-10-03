@@ -2,7 +2,7 @@
 name: theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/report
 title: L12 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L12 at revision 01e88d5a0 by a
+  Refutation-charge whole-claim review of L12 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the odd branch, exactness and
   Corollary B re-derived by hand, the preimage sets recomputed by backward
   inversion to m <= 2*10^5 and by brute filter to m <= 3000, a residue-class
@@ -25,17 +25,17 @@ updated: 2026-09-18T11:30:00Z
   fresh context; given only this assignment; read only the frozen extraction,
   the shared package `tools/` and the two law pages named below; no messages
   received or sent; no delegation.
-- **Frozen subject revision:** `01e88d5a0` (full
-  `01e88d5a0095d98557da460abc3b43cf79eda510`). A read-only worktree of that
-  revision has HEAD at that commit with a clean tree;
-  `git diff --quiet 01e88d5a0 HEAD -- tools/` is empty.
+- **Frozen subject:** the paths named below as of 2026-09-18. A read-only
+  worktree of the repository as it stood on that date had a clean tree,
+  with `tools/` unchanged against it.
 - **Extraction folder:** a frozen extraction folder in scratch, not filed,
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `standing_rows.md`. No `premises/` folder is present,
   consistent with an empty `depends_on`.
 - **Repository-relative paths the extraction was taken from** (as the files
-  name themselves; `statement.md` says "L12 statement field (frozen at
-  01e88d5a0)" and the proof and evidence frontmatter carry the wiki names):
+  name themselves; `statement.md` says "L12 statement field (frozen on
+  2026-09-18)" and the proof and evidence frontmatter carry the wiki
+  names):
   - claim card statement field:
     `collatz/theory/g2_divergence/c1/L12_preimage_characterization/_index.md`
     (statement field only; the card itself was not opened)
@@ -45,12 +45,12 @@ updated: 2026-09-18T11:30:00Z
   - evidence program:
     `collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/main.py`
   - standing row: `collatz/standing.md` (the L12 row, as `standing_rows.md`)
-- **Subject integrity check:** `git show 01e88d5a0:<path> | cmp -s - <extraction
-  file>` reports IDENTICAL for `_proof.md`, `evidence/main.py` and
-  `evidence/_index.md`. Nothing was printed from the repository copies; the
-  comparison only reported identical/different. `statement.md` is the
-  extractor's copy of the card's statement field and could not be compared
-  without opening the card (see Limitations).
+- **Subject integrity check:** `cmp -s` of each committed file of 2026-09-18
+  against its extraction file reports IDENTICAL for `_proof.md`,
+  `evidence/main.py` and `evidence/_index.md`. Nothing was printed from the
+  repository copies; the comparison only reported identical/different.
+  `statement.md` is the extractor's copy of the card's statement field and could
+  not be compared without opening the card (see Limitations).
 - **Exact claim scope and convention:** the whole statement field of L12
   quoted in `statement.md`: C is the charter map on Z_{>=1}, C(n) = n/2 (n
   even), 3n+1 (n odd); the preimage-set formula; the distinctness sentence;
@@ -89,10 +89,10 @@ updated: 2026-09-18T11:30:00Z
   its proof or its evidence and had no prior context on them.
 - Allowed material: the extraction folder, `tools/`, `wiki/verification.md`,
   `wiki/anatomy.md` "Tiers". Actually read: as listed in the read set above.
-- Frozen subject unchanged: commit `01e88d5a0` resolves in the worktree; the
-  worktree HEAD is that commit; the three subject files the extraction holds
-  are byte-identical to the commit's copies; `tools/` is identical to the
-  commit's copy.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18; the three subject files the extraction holds are
+  byte-identical to the committed copies of that date; `tools/` is identical
+  to its copy of that date.
 - Excluded communication or search exposure: none. No messages were received
   during the review. The only repository operations outside the extraction
   were the `cmp` comparisons above and `git cat-file -e` existence checks on
@@ -301,7 +301,7 @@ No finding is a defect of the frozen statement or of its proof.
 
 ## Dependency standing read
 
-From `standing_rows.md` at 01e88d5a0:
+From `standing_rows.md` as of 2026-09-18:
 
 | claim | standing | tier |
 | --- | --- | --- |
@@ -311,8 +311,8 @@ No premises are cited; there are no premise rows to read.
 
 ## Verdict
 
-**refutation-failed.** The statement field of L12 at 01e88d5a0 survives the
-attacks above: the preimage-set formula, the distinctness sentence,
+**refutation-failed.** The statement field of L12 as of 2026-09-18 survives
+the attacks above: the preimage-set formula, the distinctness sentence,
 consequence (A) and consequence (B) are each correct for every m in Z_{>=1},
 the supplied proof is complete (parity split, explicit inverse formulas,
 positivity handled at m = 1 and m = 4), and the author evidence re-executes
@@ -322,8 +322,9 @@ planted defect detected.
 ## Limitations
 
 - `statement.md` is the extractor's copy of the card's statement field. I
-  could not compare it with the card at 01e88d5a0 without opening the card,
-  which the assignment forbids; I reviewed the statement as extracted.
+  could not compare it with the card as of 2026-09-18 without opening the
+  card, which the assignment forbids; I reviewed the statement as
+  extracted.
 - The finite evidence covers m <= 10^6 only; the claim for all m rests on the
   algebraic proof, which I re-derived, and on my residue-class certificate.
 - L14's classification as mention-only is from the frozen proof bytes alone;
@@ -347,7 +348,7 @@ planted defect detected.
 - No messages sent or received; no delegation; no subagents.
 - No tree search; the only repository operations outside the read set were
   `git cat-file -e` existence checks of the L12 and L14 card paths and `cmp`
-  of the three subject files against `git show 01e88d5a0:<path>`, printing
-  only identical/different.
+  of the three subject files against the committed files of 2026-09-18,
+  printing only identical/different.
 - Nothing under the worktree or the main checkout was created, edited or
   deleted. All reviewer writes are under the review scratch folder.

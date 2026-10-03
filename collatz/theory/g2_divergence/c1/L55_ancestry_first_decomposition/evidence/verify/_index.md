@@ -2,8 +2,8 @@
 name: theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify
 desc: |
   Independent verification records for L55: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed)
+  holds the fresh-context refutation-charge whole-claim review as of
+  2026-09-18 -- the reviewer's report (verdict refutation-failed)
   with its attack leg and seven planted controls, and the grade (PASS; the
   tier-1 acceptance) with the grader's spot-check -- the record the card's
   tier 1 cites; beside it, the earlier second-route leg main.py, retained
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T01:45:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify
@@ -20,20 +20,20 @@ updated: 2026-09-18T21:00:00Z
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L55 at subject revision
-4b32b39b7: the reviewer's report (verdict refutation-failed; four findings,
-none load-bearing) and the separate grader's grade (PASS; the tier-1
-acceptance in force from its filing), both by fresh-context sessions named
-by role and model, with the reviewer's attack leg and its two logs, the
-seven planted controls with driver and log, and the grader's spot-check
-with its output; the record L55's tier 1 cites.
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L55 as of
+2026-09-18T14:25:53Z: the reviewer's report (verdict refutation-failed;
+four findings, none load-bearing) and the separate grader's grade (PASS;
+the tier-1 acceptance in force from its filing), both by fresh-context
+sessions named by role and model, with the reviewer's attack leg and its
+two logs, the seven planted controls with driver and log, and the grader's
+spot-check with its output; the record L55's tier 1 cites.
 
 ***
 
 The verification lane for L55. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement, proof and
-evidence as they stand at `4b32b39b7`; its filing page names the subject
-revision and paths, quotes the verdict and the grade, identifies the
+evidence as they stood on 2026-09-18; its filing page names the subject by
+date and paths, quotes the verdict and the grade, identifies the
 reviewer and the grader by role and model, records the dependency rows as
 the report read them and as the live ledger reads them at this filing,
 states the reviewer's disclosed exposures and the grader's rulings on them,

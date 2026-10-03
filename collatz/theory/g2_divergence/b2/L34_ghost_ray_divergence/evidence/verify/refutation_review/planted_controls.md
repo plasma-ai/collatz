@@ -2,8 +2,8 @@
 name: theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/planted_controls
 title: 'Planted-control mutations of the author''s evidence/main.py (copies; the extraction is untouched)'
 desc: |
-  The reviewer's planted-controls record for L34 at 4b32b39b7: for each
-  of the eight one-line mutations of a copy of the author's
+  The reviewer's planted-controls record for L34 as of 2026-09-18: for
+  each of the eight one-line mutations of a copy of the author's
   evidence/main.py (P1 to P8), the changed line before and after, the exit
   code and the failing checks; P5 exits 0 (Finding 3).
 tags: []

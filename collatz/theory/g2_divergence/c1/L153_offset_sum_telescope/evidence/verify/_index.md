@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:19:14Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify
@@ -19,8 +19,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent whole-statement fidelity audit of `Collatz.L153.claim` at
-subject revision bfff36c3: the reviewer's report (verdict
+[[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/_index|statement_fidelity/]]: Independent whole-statement fidelity audit of `Collatz.L153.claim` as
+of 2026-09-17T18:18:48Z: the reviewer's report (verdict
 refutation-failed, three non-conjunct sentences filed as findings)
 and the separate grader's grade (PASS, tier 2 asserted conditional
 on the clean gate), both by fresh-context sessions identified by

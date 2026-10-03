@@ -132,13 +132,13 @@ axioms every witness in the b2 lane poisons]].
 full C2 N^(1/2) slack to every heavy word to inflate the heavy-itinerary
 mass -- fails structurally and is preserved as a walled door with the
 proof's depth-restriction analysis as the brick. The whole statement
-survived an independent fresh-context refutation-charge review at revision
-`01e88d5a0` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+survived an independent fresh-context refutation-charge review as of
+2026-09-18 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
 [[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency row read. The review
 re-derived the heavy-word count bound as an exact combinatorial inequality
 valid for every k and confirmed it by a Pascal-row recursion against a
@@ -163,14 +163,15 @@ not the claim (Finding 3). The grade's PASS is the tier-1 acceptance: this
 card cites the grade (`grade.md`) and the report (`report.md`) and asserts
 no tier of its own. It applies to the statement field,
 [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
-stand at `01e88d5a0`, which are the current text: `git diff 01e88d5a0` on
-this folder shows only this card's tier line, `updated:` stamp and body,
-the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
-added `evidence/verify/` record; the evidence-index sentence Finding 1
+stood on 2026-09-18, which are the current text apart from a separator
+line added to `_proof.md`: since that date this folder has changed only in
+this card's tier line, `updated:` stamp and body, that separator line, the
+`verify/` row and `updated:` stamp in `evidence/_index.md` and the added
+`evidence/verify/` record; the evidence-index sentence Finding 1
 suggests is an open Roadmap item, an edit to a reviewed byte disclosed here
 when made. `depends_on` is empty and the proof cites no claim, so no
 premise's standing can make this acceptance stale. An earlier review
-described on this card through `01e88d5a0` left no retained record and
+described on this card through 2026-09-18 left no retained record and
 conferred no tier; the on-page discharge of the exponential-moment bound it
 described is part of the text this record reviewed. No Lean declaration
 exists for this claim in this tree.

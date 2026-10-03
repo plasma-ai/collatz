@@ -137,7 +137,7 @@ follow the proof's actual citations and deliberately diverge from the
 old registry row's dependency note, which named L14's window machinery:
 the counting identity here is elementary ray arithmetic and consumes no
 L14 content. Tier 1 on a filed record: the whole statement, proof and
-evidence at revision `4b32b39b7` survived an independent fresh-context
+evidence as of 2026-09-18 survived an independent fresh-context
 refutation-charge review (reviewer: fresh-context session, Claude Fable
 5.1; verdict **refutation-failed**), graded **PASS** with tier 1 asserted
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
@@ -146,7 +146,7 @@ attack leg with its two recorded logs, the seven planted controls with
 their driver and recorded log, and the grader's spot-check with its
 output -- is retained under
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency rows read; this card
 records the tier citing that grade (`grade.md`) and the report
 (`report.md`) and asserts none of its own. The review restated all five
@@ -189,13 +189,13 @@ below indicates no exposure (a natural cap for a quadratic leg; no
 figure, parameter or phrase shared); the record's filing page states
 these rulings. The acceptance applies to the statement field,
 [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as
-they stand at `4b32b39b7`, which are the current text:
-`git diff 4b32b39b7` on this folder shows only this card's tier line,
+they stood on 2026-09-18, which are the current text: since that date
+this folder has changed only in this card's tier line,
 `updated:` stamp and body, the `verify/` row and `updated:` stamp in
 `evidence/_index.md`, the record's row, lane paragraph, `desc:` field
 and `updated:` stamp in `evidence/verify/_index.md`, and the added
 record. Dependency reading: L12 and L13 proved, tier 1, no
-`standing: stale` mark in the live ledger at `4b32b39b7` and at this
+`standing: stale` mark in the live ledger as of 2026-09-18 and at this
 filing, the reading the grade's first condition requires, each on its
 own filed record (L12 at `refutation_review/`, L13 at
 `refutation_review/` under their cards' `evidence/verify/`);

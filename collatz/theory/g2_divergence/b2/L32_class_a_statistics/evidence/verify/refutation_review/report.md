@@ -2,7 +2,7 @@
 name: theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/report
 title: 'Review report: L32 (class-A statistics), refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L32 at revision 01e88d5a0 by a
+  Refutation-charge whole-claim review of L32 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the heavy-word count bound, the
   covering claim of part (i) and the part (ii) exponent bookkeeping
   re-derived by hand and confirmed by exact arithmetic to k = 1200, nine
@@ -25,11 +25,11 @@ updated: 2026-09-18T11:30:00Z
   context; the reviewer is not the author and had no prior contact with the claim;
   read only the frozen extraction, the shared package `tools/` and the two law pages
   named below; received no messages; delegated nothing.
-- **Frozen subject revision:** `01e88d5a0` (full id `01e88d5a0095d98557da460abc3b43cf79eda510`,
-  the HEAD of the read-only worktree, whose `tools/`, `wiki/verification.md` and
-  `wiki/anatomy.md` had no uncommitted changes).
+- **Frozen subject:** the paths named below as of 2026-09-18 (the read-only
+  worktree held the repository as it stood on that date; its `tools/`,
+  `wiki/verification.md` and `wiki/anatomy.md` had no uncommitted changes).
 - **Extraction folder read:** a frozen extraction folder in scratch (not
-  filed; the subject is `git show 01e88d5a0:<path>`),
+  filed; the subject is the paths below as they stood on 2026-09-18),
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `standing_rows.md`. No `premises/` folder was present (the
   claim's `depends_on` is empty and the proof cites no claim).
@@ -43,12 +43,12 @@ updated: 2026-09-18T11:30:00Z
     (front-matter name `theory/g2_divergence/b2/L32_class_a_statistics/_proof`);
   - evidence `collatz/theory/g2_divergence/b2/L32_class_a_statistics/evidence/_index.md`
     and `.../evidence/main.py`;
-  - standing rows: the `collatz/standing.md` row of L32 at `01e88d5a0`.
+  - standing rows: the `collatz/standing.md` row of L32 as of 2026-09-18.
   The extraction's `_proof.md`, `evidence/main.py` and `evidence/_index.md` are
-  byte-identical to the blobs at `01e88d5a0` under the paths above (checked with
-  `git show 01e88d5a0:<path> | diff -q`).
-- **Exact claim scope and convention:** the whole statement field of L32 at
-  `01e88d5a0`: the definition of a (2,3) parity system with constants
+  byte-identical to the committed files of 2026-09-18 under the paths above
+  (checked with `diff -q`).
+- **Exact claim scope and convention:** the whole statement field of L32 as of
+  2026-09-18: the definition of a (2,3) parity system with constants
   C0, C1, C2 >= 1 and axioms Ax1-Ax3, class A, sigma, upper density along
   `{s <= N}`, conclusions (i) and (ii) from Ax1-Ax3 alone, and the bracket that
   nothing is asserted about the charter map C. No separate conventions paragraph
@@ -70,9 +70,9 @@ updated: 2026-09-18T11:30:00Z
   `PYTHONPATH` set to the repository root.
 - **Author evidence rerun (verbatim line from the assignment):**
   `cd <extraction>/evidence && PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py`
-  (`<worktree>` the read-only worktree at `01e88d5a0`)
-  -> `ALL CHECKS PASS (17 checks)`, exit 0, 0.3 s; with `--quick` -> 17 checks,
-  exit 0. `tools` resolved to that worktree's `tools/__init__.py`
+  (`<worktree>` the read-only worktree of the repository as it stood on
+  2026-09-18) -> `ALL CHECKS PASS (17 checks)`, exit 0, 0.3 s; with `--quick`
+  -> 17 checks, exit 0. `tools` resolved to that worktree's `tools/__init__.py`
   (system python 3.13.12 with typer importable; the repository `.venv` was not used).
 
 ## Independence
@@ -276,8 +276,8 @@ probed.
 `depends_on` is empty and the proof cites no claim; the extraction has no
 `premises/` folder and `standing_rows.md` holds only L32's own row
 (`proved`, tier 0, no stale mark). Nothing is consumed as a premise; (e) is
-satisfied vacuously. The reading used is the frozen ledger at `01e88d5a0`; no
-live-ledger check was possible within the read set (see Limitations).
+satisfied vacuously. The reading used is the frozen ledger as of 2026-09-18;
+no live-ledger check was possible within the read set (see Limitations).
 
 ## Attacks run
 
@@ -357,9 +357,9 @@ No finding is a defect in the statement or in a load-bearing step of the proof.
 
 ## Dependency standing read
 
-From `standing_rows.md` at `01e88d5a0`: L32 itself, `proved`, tier 0, no stale
-mark. No premises are cited (`depends_on: []`; the proof cites no claim), so there
-is no premise tier to record.
+From `standing_rows.md` as of 2026-09-18: L32 itself, `proved`, tier 0, no
+stale mark. No premises are cited (`depends_on: []`; the proof cites no
+claim), so there is no premise tier to record.
 
 ## Verdict
 
@@ -373,12 +373,12 @@ uniform over the class. No real defect survives the attacks above.
 ## Limitations
 
 - The live claim ledger at verdict filing was not read (outside the commissioned
-  read set); dependency standing is reported from the frozen rows at
-  `01e88d5a0`. With no cited premises, no live standing could change part (e).
+  read set); dependency standing is reported from the frozen rows as of
+  2026-09-18. With no cited premises, no live standing could change part (e).
 - The repository-relative path of the claim card is inferred from the standing
   row's link and the proof's front-matter name, not read from a manifest; the
-  card exists at that path at `01e88d5a0`, but its statement field was read only
-  through `statement.md`.
+  card exists at that path as of 2026-09-18, but its statement field was read
+  only through `statement.md`.
 - The numerical probe (Attack 8) is a sanity check on one member with finite
   ranges; it is not part of the proof's warrant and was not needed for the
   verdict.
@@ -393,8 +393,8 @@ uniform over the class. No real defect survives the attacks above.
 
 Fresh context; the reviewer was given only the assignment text and the frozen
 extraction; read only the extraction, `tools/` and the two law pages
-(`wiki/verification.md`, `wiki/anatomy.md` "Tiers") in the read-only worktree at
-`01e88d5a0`; received no messages; delegated nothing; ran no tree search; did not
-open the claim card, any other card, research pages, `evidence/verify/`, or any
-review or grade. Identified by role and model only: Reviewer: fresh-context
-session, Claude Fable 5.1.
+(`wiki/verification.md`, `wiki/anatomy.md` "Tiers") in the read-only worktree of
+the repository as it stood on 2026-09-18; received no messages; delegated
+nothing; ran no tree search; did not open the claim card, any other card,
+research pages, `evidence/verify/`, or any review or grade. Identified by role
+and model only: Reviewer: fresh-context session, Claude Fable 5.1.

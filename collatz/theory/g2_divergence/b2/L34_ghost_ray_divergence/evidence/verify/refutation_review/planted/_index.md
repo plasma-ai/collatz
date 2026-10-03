@@ -1,11 +1,12 @@
 ---
 name: theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/planted
 desc: |
-  The reviewer's eight planted controls for L34 at 4b32b39b7: main_P1.py to
-  main_P8.py, each a full copy of the author's evidence/main.py with one
-  line changed, and out_P1.txt to out_P8.txt, their outputs with --quick;
-  seven fail as they should and P5 (part-(a) ghost budget lowered from
-  9 sqrt N to 1 sqrt N) still passes, the reviewer's Finding 3.
+  The reviewer's eight planted controls for L34 as of 2026-09-18:
+  main_P1.py to main_P8.py, each a full copy of the author's
+  evidence/main.py with one line changed, and out_P1.txt to out_P8.txt,
+  their outputs with --quick; seven fail as they should and P5 (part-(a)
+  ghost budget lowered from 9 sqrt N to 1 sqrt N) still passes, the
+  reviewer's Finding 3.
 tags: []
 sources: []
 created: 2026-09-18T21:15:24Z
@@ -51,9 +52,9 @@ updated: 2026-09-18T21:15:24Z
 ***
 
 The reviewer's eight planted controls, each a full copy of the author's
-`evidence/main.py` at `4b32b39b7` with one line changed, and their outputs
-with `--quick` as captured by the reviewer (the guard's message on P2, P6
-and P8 is written to standard error and included in the capture). The
-mutations, exit codes and failing checks are listed in the parent
+`evidence/main.py` as of 2026-09-18 with one line changed, and their
+outputs with `--quick` as captured by the reviewer (the guard's message on
+P2, P6 and P8 is written to standard error and included in the capture).
+The mutations, exit codes and failing checks are listed in the parent
 folder's `planted_controls.md` and on its filing page; `diff` against the
 committed `evidence/main.py` shows each mutation.

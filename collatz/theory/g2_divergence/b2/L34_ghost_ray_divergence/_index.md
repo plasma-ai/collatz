@@ -165,12 +165,12 @@ counterexample preserved). The no-go of part (c) is scoped honestly: it
 kills proofs from Terras/Korec-grade statistics, not proofs consuming
 Tao-grade or backward-tree inputs -- that boundary lives on the dormant
 door. The whole statement survived an independent fresh-context
-refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
+refutation-charge review as of 2026-09-18 (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, the grade's three conditions, and the
 dependency rows as read and as live. The review ran eleven attacks: the
 part-(a) budgets re-derived by the certificate route ((5/4)^9 >= e^2
@@ -218,11 +218,12 @@ are optimistic on current hosts (Finding 5). The grade's PASS is the
 tier-1 acceptance: this card cites the grade (`grade.md`) and the report
 (`report.md`) and asserts no tier of its own. It applies to the statement
 field, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stand at `4b32b39b7`, and the current text is
-the reviewed text: `git diff 4b32b39b7` on this folder shows this card's
-`tier:` line, `updated:` stamp, Standing and Roadmap, the `verify/` row
-and `updated:` stamp in `evidence/_index.md`, and the added
-`evidence/verify/` record, nothing else. Any repair from the findings is
+`evidence/main.py` as they stood on 2026-09-18, and the current text is
+the reviewed text apart from a separator line added to `_proof.md`: since
+that date this folder has changed only in this card's `tier:` line,
+`updated:` stamp, Standing and Roadmap, that separator line, the `verify/`
+row and `updated:` stamp in `evidence/_index.md`, and the added
+`evidence/verify/` record. Any repair from the findings is
 an edit to a reviewed byte, disclosed here when made or reviewed on its
 own. The grade's first condition: the two premises L32 (the class
 definition and its derived statistics, consumed in part (c)) and L33
@@ -234,7 +235,7 @@ this filing; if either later falls to tier 0 for want of a retained
 record rather than by refutation, this acceptance stays in force and this
 card discloses the premise's live standing. L35 is cited only in the
 proof's Honesty notes, is not a dependency and carries no step of
-(a)-(d). An earlier review described on this card through `4b32b39b7`
+(a)-(d). An earlier review described on this card through 2026-09-18
 (the statement audited clause for clause against the row of record, every
 load-bearing constant re-derived by hand, the depends_on edges checked
 for circularity, the negative control confirmed on the exact 3,689-point

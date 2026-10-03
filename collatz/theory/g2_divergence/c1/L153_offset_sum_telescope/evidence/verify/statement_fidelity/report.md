@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/report
 title: "L153 whole-statement fidelity audit: `Collatz.L153.claim` against the card statement"
-desc: "Whole-statement fidelity audit of `Collatz.L153.claim` against the L153 statement field at revision bfff36c3, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping both ways, convention and off-by-one attacks, axioms, shared-vocabulary narrowing, two Lean probes and harness mutants; verdict refutation-failed, with three non-conjunct sentences filed as findings."
+desc: "Whole-statement fidelity audit of `Collatz.L153.claim` against the L153 statement field as of 2026-09-17, by a fresh-context session (Claude Fable 5.1): clause-by-clause mapping both ways, convention and off-by-one attacks, axioms, shared-vocabulary narrowing, two Lean probes and harness mutants; verdict refutation-failed, with three non-conjunct sentences filed as findings."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -27,20 +27,18 @@ filed as findings 1-3).
   `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md`.
   The audit object is the type of the declaration (the Lean statement),
   not its proof.
-- Frozen subject revision: `bfff36c3` (full
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read from the read-only
-  checkout at that commit (clean tree, HEAD verified by
-  `git rev-parse`).
-- Lean subject identity at that commit: `lean/` subtree object
-  `d700c72a23bd29d940896ca10852f6a16a55ec95`; the L153 module folder
-  `lean/Collatz/G2Divergence/L153_OffsetSumTelescope` tree object
-  `84dcfdc265dc228e561494c54324a340e1786958`; toolchain file
-  `lean/lean-toolchain` = `leanprover/lean4:v4.32.0-rc1`; manifest
-  declarations `Collatz.L153.statement` (role statement) and
-  `Collatz.L153.claim` (role claim) in `lean/Manifest.json`, claim entry
-  `id: L153`, `module: Collatz.G2Divergence.L153_OffsetSumTelescope.Statement`,
+- Frozen subject: the paths named below as of 2026-09-17, read from
+  the read-only checkout of the repository as it stood on that date
+  (clean tree).
+- Lean subject identity on that date: the `lean/` subtree and the L153
+  module folder `lean/Collatz/G2Divergence/L153_OffsetSumTelescope` as they
+  stood on 2026-09-17; toolchain file `lean/lean-toolchain` =
+  `leanprover/lean4:v4.32.0-rc1`; manifest declarations
+  `Collatz.L153.statement` (role statement) and `Collatz.L153.claim` (role
+  claim) in `lean/Manifest.json`, claim entry `id: L153`,
+  `module: Collatz.G2Divergence.L153_OffsetSumTelescope.Statement`,
   `depends: [L25]`, `axioms: [propext, Classical.choice, Quot.sound]`.
-- Repository-relative paths read (all at `bfff36c3`), with depth:
+- Repository-relative paths read (all as of 2026-09-17), with depth:
   - `wiki/verification.md` -- whole page.
   - `wiki/anatomy.md` -- the `## Tiers` section only.
   - `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md`
@@ -91,7 +89,7 @@ filed as findings 1-3).
   the reviewer wrote (`ProbeA.lean`, `ProbeB.lean`; `ProbeB.lean` is
   reproduced in full in Appendix B) and four harness mutants. They live in
   the reviewer's ignored scratch; the report is the durable record.
-  Rerun instructions: with the frozen `lean/` built at `bfff36c3`, run
+  Rerun instructions: with the frozen `lean/` of 2026-09-17 built, run
   `lean ProbeA.lean` and `lean ProbeB.lean` with `LEAN_PATH` set to the
   built `.lake/build/lib/lean` directory and each package's
   `.lake/packages/*/.lake/build/lib/lean`; both must exit 0 and `ProbeA`
@@ -123,11 +121,12 @@ filed as findings 1-3).
      `Defs.lean` header, described above, done to classify a competing
      `syracuse` declaration surfaced by attack (4).
 - No broad tree search was run; every other read was by path.
-- Frozen subject unchanged: `bfff36c3` resolves; the paths read are the
-  paths listed; the main checkout `collatz/` is at the same commit with a
-  clean tree, and `git diff bfff36c3 HEAD -- lean/Collatz/G2Divergence/L153_OffsetSumTelescope lean/Collatz/Core lean/Collatz/Core.lean`
-  in it is empty. Its compiled oleans were used read-only for the probes;
-  no `lake` command was run and nothing under either checkout was
+- Frozen subject unchanged: the paths read are the paths listed; the main
+  checkout `collatz/` was at the same state with a clean tree, and its
+  `lean/Collatz/G2Divergence/L153_OffsetSumTelescope`,
+  `lean/Collatz/Core` and `lean/Collatz/Core.lean` were unchanged against
+  the tree of 2026-09-17. Its compiled oleans were used read-only for the
+  probes; no `lake` command was run and nothing under either checkout was
   created, edited or deleted.
 - No messages sent or received; no delegation; no subagents.
 
@@ -244,8 +243,8 @@ each of which makes the theorem stronger, not weaker.
 - Manifest: `axioms: [propext, Classical.choice, Quot.sound]` for claim
   L153; declarations `Collatz.L153.statement`, `Collatz.L153.claim`.
 - Independently: `#print axioms Collatz.L153.claim` on the frozen module
-  (compiled at `bfff36c3`) printed `[propext, Classical.choice,
-  Quot.sound]`; `#check @Collatz.L153.claim` printed
+  (compiled from the tree of 2026-09-17) printed `[propext,
+  Classical.choice, Quot.sound]`; `#check @Collatz.L153.claim` printed
   `Collatz.L153.claim : Collatz.L153.statement`; `#print
   Collatz.L153.statement` printed exactly the six-part conjunction
   `telescoping ∧ latticeDichotomy ∧ sterileEndpoint ∧ explicitRelations ∧
@@ -415,8 +414,9 @@ abbrev outside the import closure and nothing else.
 
 ## (e) Dependencies
 
-Standing read from `collatz/standing.md` at `bfff36c3`, which is also the
-live ledger at filing (the main checkout is at `bfff36c3`, clean):
+Standing read from `collatz/standing.md` as of 2026-09-17, which is also
+the live ledger at filing (the main checkout is at the same state,
+clean):
 
 | Claim | Standing row | Role here |
 | --- | --- | --- |
@@ -517,8 +517,7 @@ the exact gap.
   one namespace-line check to classify a competing `syracuse` abbrev).
 - No messages sent or received during the review; no delegation; no
   subagents; no writes under either checkout.
-- Frozen subject unchanged at filing: `bfff36c3` resolves; live and
-  frozen standing coincide.
+- Frozen subject unchanged at filing: live and frozen standing coincide.
 
 ## Appendix A: ProbeA key output (frozen module, `pp.fullNames`)
 

@@ -2,8 +2,8 @@
 name: theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/grade
 title: Grade of the L13 refutation-charge review
 desc: |
-  Grade of the L13 refutation-charge whole-claim review at subject revision
-  c4f6a0b77 by a separately spawned fresh-context session (Claude Fable 5.1):
+  Grade of the L13 refutation-charge whole-claim review as of 2026-09-18 by a
+  separately spawned fresh-context session (Claude Fable 5.1):
   contract and independence checks (exposures ruled immaterial, an
   attack-route overlap ruled no exposure), hand re-derivations of (a)-(d), a
   third route on the scanned preimage relation, reruns of the author evidence,
@@ -26,9 +26,8 @@ updated: 2026-09-18T13:40:00Z
   (`collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/report.md`;
   reviewer: fresh-context session, Claude Fable 5.1; charge: refutation;
   verdict **refutation-failed**).
-- **Subject:** L13 (ancestry graph structure) frozen at revision
-  `c4f6a0b77` (`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a
-  read-only worktree of that revision, whose `HEAD` resolves to that commit
+- **Subject:** L13 (ancestry graph structure) frozen on 2026-09-18, read
+  from a read-only worktree of the repository as it stood on that date,
   with a clean tree. Repository-relative paths (on disk, under the
   `collatz/` wiki root):
   - `collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md`
@@ -43,8 +42,8 @@ updated: 2026-09-18T13:40:00Z
 - **Tier asserted: 1.** This is a refutation-charge whole-claim review with
   verdict refutation-failed and grade PASS, so under `wiki/verification.md`
   ("Independence and the assignment", "Grading and claim standing") and
-  `wiki/anatomy.md` "Tiers", this PASS is the tier-1 acceptance of L13 at
-  `c4f6a0b77`. The card records tier 1 citing this grade and asserts none
+  `wiki/anatomy.md` "Tiers", this PASS is the tier-1 acceptance of L13 as
+  of 2026-09-18. The card records tier 1 citing this grade and asserts none
   of its own. No tier 2 is in question: L13 has no Lean declaration.
 
 ## 1. Contract check
@@ -118,9 +117,10 @@ Every required part is present and identifiable; nothing is void.
   n <= 20000 versus the card's "to 10^6"), and no phrase is shared.
 - **No delegation, nothing received.** Stated; no contrary evidence.
 - **Subject unchanged.** I diffed the extraction's `_proof.md`,
-  `evidence/_index.md` and `evidence/main.py` against the worktree at
-  `c4f6a0b77`: byte-identical. `statement.md` carries the card's statement
-  field verbatim and the two standing rows match `collatz/standing.md`.
+  `evidence/_index.md` and `evidence/main.py` against the worktree of the
+  repository as it stood on 2026-09-18: byte-identical. `statement.md`
+  carries the card's statement field verbatim and the two standing rows
+  match `collatz/standing.md`.
 
 ## 3. Mathematical check (not taken on trust)
 
@@ -154,7 +154,7 @@ Every required part is present and identifiable; nothing is void.
 
 **Reruns and third route.**
 
-- Author evidence at `c4f6a0b77`,
+- Author evidence as of 2026-09-18,
   `PYTHONPATH=<worktree> python3 main.py --quick` and without the flag:
   exit 0, `ALL CHECKS PASS (12 checks)` both; the full run took 0.15 s
   (the docstring's "~2 s" is an over-estimate, as Finding 4 says).
@@ -185,10 +185,11 @@ Every required part is present and identifiable; nothing is void.
   X, e.g. 3 * 2^17 = 393216 for m = 3; no non-ray ancestor and no missing
   ray node appeared even then. The restriction was the fix.)
 
-**Dependency reading at grading.** The main checkout is at `c4f6a0b77`, the
-frozen revision. Its `collatz/standing.md` and `collatz/lemmas.md` read L12
-`proved`, tier 1, empty standing column; the L12 card carries no
-`standing: stale` mark and its tier-1 record is retained at
+**Dependency reading at grading.** The main checkout held the repository as
+it stood on 2026-09-18, the frozen date. Its `collatz/standing.md` and
+`collatz/lemmas.md` read L12 `proved`, tier 1, empty standing column; the
+L12 card carries no `standing: stale` mark and its tier-1 record is
+retained at
 `collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/`
 (report, grade, grader check, legs, plants). The reviewer's (e) reading
 stands. The L13 proof consumes only L12's first sentence, and L12 consumes
@@ -217,14 +218,14 @@ own text, as the reviewer says.
 ## 5. Conditions
 
 1. The acceptance applies to the statement field, `_proof.md`,
-   `evidence/_index.md` and `evidence/main.py` of L13 as they stand at
-   `c4f6a0b77`. The card records tier 1 by citing this grade and the report
+   `evidence/_index.md` and `evidence/main.py` of L13 as they stood on
+   2026-09-18. The card records tier 1 by citing this grade and the report
    and asserts no tier of its own; the standing line names the reviewer and
    grader by role and model only.
 2. At filing, L12 must still read tier >= 1 with no `standing: stale` mark
-   in the live ledger. It does at `c4f6a0b77`; if the ledger moves before
-   filing, the integrator re-reads the row and does not rely on this
-   paragraph.
+   in the live ledger. It does as of 2026-09-18; if the ledger moves
+   before filing, the integrator re-reads the row and does not rely on
+   this paragraph.
 3. The retained record under
    `collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/`
    preserves `report.md`, this `grade.md`, the reviewer's

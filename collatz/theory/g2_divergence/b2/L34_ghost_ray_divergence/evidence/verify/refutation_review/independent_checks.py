@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent checks for L34 (fresh-context review at 4b32b39b7).
+"""Reviewer's independent checks for L34 (fresh-context review of 2026-09-18).
 
 Structurally different from the author's evidence/main.py:
   * ceilings via -((-m*e)//2) instead of (m*e+1)//2;

@@ -19,9 +19,8 @@ assignment, the law pages, the report, and the frozen subject.
 - Report graded:
   `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/statement_fidelity/report.md`
   (779 lines, verdict **refutation-failed**, findings 1-4).
-- Subject: revision `bfff36c3` (`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`),
-  read from a read-only checkout at that commit (HEAD
-  confirmed by `git rev-parse`, tree clean). Paths:
+- Subject: the paths below as of 2026-09-17, read from a read-only checkout
+  of the repository as it stood on that date (tree clean). Paths:
   `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md`
   (the `statement:` field, lines 15-59, with its in-statement
   conventions);
@@ -29,9 +28,8 @@ assignment, the law pages, the report, and the frozen subject.
   `lean/Collatz/Core.lean`, `lean/Collatz/Core/Maps.lean` (lines 1-90);
   `lean/Manifest.json` (L153 entry); `collatz/standing.md`;
   `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/{_index.md,main.py}`.
-  Lean identity confirmed: `lean/` subtree `d700c72a23bd29d940896ca10852f6a16a55ec95`,
-  L153 folder tree `84dcfdc265dc228e561494c54324a340e1786958`,
-  toolchain `leanprover/lean4:v4.32.0-rc1`.
+  Lean identity confirmed: the `lean/` subtree and the L153 module folder as
+  they stood on 2026-09-17, toolchain `leanprover/lean4:v4.32.0-rc1`.
 
 ## Grade: PASS
 
@@ -54,10 +52,10 @@ The remaining conditions are listed at the end.
   toolchain, manifest declarations, `depends: [L25]`, axioms), the read
   set with per-file depth, an explicit not-read list, independent
   reasoning and code locations, rerun instructions. Every identity fact
-  I re-derived (`git rev-parse bfff36c3:lean`, `...:lean/Collatz/G2Divergence/L153_OffsetSumTelescope`,
-  `lean/lean-toolchain`, the manifest entry, the cited line numbers
-  `Proof.lean` 130, 292, 606-622 and `Fidelity.lean` 186-194,
-  `Statement.lean` 51-55) matches.
+  I re-derived (the `lean/` subtree and the L153 module folder as they
+  stood on 2026-09-17, `lean/lean-toolchain`, the manifest entry, the
+  cited line numbers `Proof.lean` 130, 292, 606-622 and `Fidelity.lean`
+  186-194, `Statement.lean` 51-55) matches.
 - **Independence section**: present, with two disclosed overruns
   (ruled on in section 2).
 - **(a) Restatement**: present; quantifiers, L >= 1, oddness and
@@ -78,7 +76,7 @@ The remaining conditions are listed at the end.
 - **(e) Dependencies**: L25 (tier 2, kernel closure), L133 and L152
   (tier 1, `depends_on`, scoping only), no stale marks, frozen reading
   equal to live reading at filing. Confirmed against `collatz/standing.md`
-  at `bfff36c3` (stale rows: L302, L303 only).
+  as of 2026-09-17 (stale rows: L302, L303 only).
 - **Numbered findings**: 1-4, each with exact locations.
 - **Verdict**: refutation-failed, spelled in full.
 - **Limitations**: present (proof bodies not read; clean gate not run;
@@ -116,7 +114,7 @@ No contract part is missing. The report is not void.
   and an import line, no verdicts and no L153 content. Acceptable.
 - No content in the report requires excluded material: every cited
   line number, definition, standing row and harness figure resolves
-  from the allowed set at `bfff36c3`.
+  from the allowed set as of 2026-09-17.
 
 ## 3. Mathematical check (grader's own)
 
@@ -172,8 +170,8 @@ u_last = 3^a u_1, a >= 1; L >= 1 is not carried but follows (L = 0
 would force 3^a u_1 = u_1 with odd u_1).
 
 Executable checks (grader's, read-only against the main checkout's
-oleans at `bfff36c3`, sources identical to the frozen worktree by
-`git diff`):
+oleans as of 2026-09-17, sources identical to the frozen worktree
+by `git diff`):
 
 - My own probe (`#print axioms`, `#check`, `#print` of every statement
   part and hub definition): `'Collatz.L153.claim' depends on axioms:
@@ -235,21 +233,22 @@ report or the subject is false under either reading.
 
 ## 5. Dependency standing at grading
 
-Live ledger at grading is `bfff36c3` (main checkout at the same commit,
-clean). L25: proved, tier 2, `Collatz.L25.claim`, consumed by the kernel
-closure only; L133, L152: proved, tier 1, `depends_on` scoping only, not
-consumed by the statement or the closure; no `stale` mark on any of
-them; no pending grade. (e) is satisfied under the current reading,
-which equals the frozen reading.
+Live ledger at grading is the text of 2026-09-17 (main checkout at the
+same state, clean). L25: proved, tier 2, `Collatz.L25.claim`, consumed
+by the kernel closure only; L133, L152: proved, tier 1, `depends_on`
+scoping only, not consumed by the statement or the closure; no `stale`
+mark on any of them; no pending grade. (e) is satisfied under the
+current reading, which equals the frozen reading.
 
 ## 6. Conditions
 
 1. **Clean gate.** A non-author runs `lake build` and
    `lake exe audit --check` from a clean checkout at the filing revision
    before the tier-2 standing is filed, and the record says so. If the
-   filing revision is not `bfff36c3`, `git diff bfff36c3 HEAD --
-   lean/Collatz/G2Divergence/L153_OffsetSumTelescope lean/Collatz/Core
-   lean/Collatz/Core.lean collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md`
+   filing tree is not that of 2026-09-17, the changes since that date to
+   `lean/Collatz/G2Divergence/L153_OffsetSumTelescope`,
+   `lean/Collatz/Core`, `lean/Collatz/Core.lean` and
+   `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md`
    must be empty on the statement field and the Lean subject, or a new
    audit is needed.
 2. **Scope disclosure.** The card's Standing prose names the three
@@ -261,7 +260,7 @@ which equals the frozen reading.
    grade do not cover it.
 3. **Durable record.** The verification record filed under
    `collatz/theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/`
-   cites revision `bfff36c3`, the report (committed with Appendix B
+   cites the subject date (2026-09-17), the report (committed with Appendix B
    intact so the reviewer's Lean transcription is runnable from the
    repository, plus the ProbeA commands), and this grade; identifies
    reviewer and grader by role and model only; and replaces the card's

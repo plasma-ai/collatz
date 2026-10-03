@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:14:23Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L14_odd_children_rotation/evidence
@@ -19,8 +19,8 @@ updated: 2026-09-18T22:31:09Z
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/_index|verify/]]: Independent verification records for L14: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision 4b32b39b7 -- the reviewer's report with its runnable
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report with its runnable
 independent leg, a cross-check of the author's shape routine and twelve
 planted controls, and the grade (PASS; tier 1 asserted, the acceptance
 L14's tier 1 cites; no tier 2, L14 having no Lean declaration) -- the

@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L12 at subject
-  revision 01e88d5a0: the reviewer's report (verdict refutation-failed on
+  Independent refutation-charge whole-claim review of L12 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed on
   the whole statement; five findings, none a defect of the statement or
   its proof) and the separate grader's grade (PASS; the tier-1 acceptance
   in force from its filing), both by fresh-context sessions identified by
@@ -12,15 +12,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review
 
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/grade|grade]]: Grade of the L12 refutation-charge whole-claim review at subject revision
-01e88d5a0 by a separately spawned fresh-context session (Claude Fable
+[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/grade|grade]]: Grade of the L12 refutation-charge whole-claim review as of 2026-09-18 by
+a separately spawned fresh-context session (Claude Fable
 5.1): contract and independence checks (existence and identical/different
 exposures ruled immaterial), hand re-derivations of the odd branch and of
 Corollary B, a third-route brute enumeration, reruns of the author
@@ -34,7 +34,7 @@ refutation-failed confirmed, tier 1 accepted with filing conditions.
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/leg_out.txt|leg_out.txt]]: ...
 
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/plants/_index|plants/]]: The six planted controls of the L12 review: copies of the frozen
-evidence/main.py at 01e88d5a0, each with one line changed (a wrong
+evidence/main.py as of 2026-09-18, each with one line changed (a wrong
 branch residue, a swapped mod-18 table, a wrong map, a short scan, a
 shifted odd element, odd n dropped from the scan), each exiting 1 in
 quick mode; five are caught by the set-equality leg alone and one by the
@@ -42,7 +42,7 @@ table leg alone.
 
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/remark_3adic.py|remark_3adic.py]]: ...
 
-[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L12 at revision 01e88d5a0 by a
+[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L12 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the odd branch, exactness and
 Corollary B re-derived by hand, the preimage sets recomputed by backward
 inversion to m <= 2*10^5 and by brute filter to m <= 3000, a residue-class
@@ -52,8 +52,7 @@ findings, none a defect of the statement or its proof.
 
 ***
 
-**Subject.** L12 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L12 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g2_divergence/c1/L12_preimage_characterization/_index.md`
 (lines 12 to 23; the card has no Conventions or Scope paragraph, the
@@ -67,14 +66,15 @@ the evidence imports (`tools/__init__.py`, `tools/core/__init__.py`,
 `tools/core/maps.py` lines 1 to 140, `tools/core/harness.py`), and nothing
 of the card beyond the statement field. The reviewer compared the
 extraction's `_proof.md`, `evidence/_index.md` and `evidence/main.py` with
-`git show 01e88d5a0:<path>` (identical; only identical/different printed)
-and could not compare `statement.md` without opening the card; the grader
-made that comparison (byte-identical to the card's `statement:` field at
-`01e88d5a0`), confirmed the other three files and `standing_rows.md`
-against the frozen revision, and confirmed that no `evidence/verify/`
-folder existed under L12 at `01e88d5a0` and that the evidence index carried
-no sentence recounting an earlier review. The extraction is not retained,
-the subject being `git show 01e88d5a0:<path>`.
+the committed files of 2026-09-18 (identical; only identical/different
+printed) and could not compare `statement.md` without opening the card; the
+grader made that comparison (byte-identical to the card's `statement:`
+field as of 2026-09-18), confirmed the other three files and
+`standing_rows.md` against the frozen revision, and confirmed that no
+`evidence/verify/` folder existed under L12 as of 2026-09-18 and that the
+evidence index carried no sentence recounting an earlier review. The
+extraction is not retained; the subject is the named paths as they stood on
+2026-09-18.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran ten attacks and returned **refutation-failed** on the
@@ -136,7 +136,7 @@ failure pattern as reported), confirmed Finding 1 by reading the code and
 the L14 classification from the frozen proof bytes, and graded the report
 **PASS**, verdict **refutation-failed** confirmed: the tier-1 acceptance of
 L12, applying to the statement field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` as they stand at `01e88d5a0`. No tier 2: no Lean
+and `evidence/main.py` as they stood on 2026-09-18. No tier 2: no Lean
 declaration exists for L12.
 
 **Independence.** The reviewer disclosed three exposures outside the
@@ -164,7 +164,7 @@ the frozen copy, for reviewer and grader alike.
 the Claim, Corollary A or Corollary B arguments; the only `L<n>` reference
 in the frozen proof bytes is L14 in the Remark, a forward pointer to later
 bookkeeping that supports no proof step or statement sentence (Finding 4;
-the grader confirmed). The report read `standing_rows.md` at `01e88d5a0`:
+the grader confirmed). The report read `standing_rows.md` as of 2026-09-18:
 only L12's own row, proved, tier 0, no stale mark. No premise row exists to
 read at filing; nothing is pending, so a single reading applies. This
 filing sets L12's row to tier 1 on this record.
@@ -175,20 +175,21 @@ tier of its own. The proof consumes no claim as a premise, so no premise's
 later standing can make this acceptance stale under the standing rules.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` are the reviewed bytes:
-`git diff 01e88d5a0 HEAD -- collatz/theory/g2_divergence/c1/L12_preimage_characterization`
-was empty before this filing. This filing changes the card's `tier:` line,
+`evidence/_index.md` and `evidence/main.py` are the reviewed bytes: before
+this filing the folder
+`collatz/theory/g2_divergence/c1/L12_preimage_characterization` was
+unchanged since 2026-09-18. This filing changes the card's `tier:` line,
 `updated:` stamp and body, adds the `evidence/verify/` pages and this
 folder, and adds the `verify/` index row and a new `updated:` stamp to
 `evidence/_index.md`; no mathematical text changed, and the statement
-field, `_proof.md` and `evidence/main.py` are byte-identical to
-`01e88d5a0`. The tightening of the branching leg that Finding 1 suggests
-(testing `scanned[m]` rather than `expected`) and the wording the review
-notes under Findings 2 and 3 are not made here; each is an edit to a
-reviewed byte and, when made, is disclosed on the card's standing line
-and, for the evidence, in `evidence/_index.md`; the acceptance stays in
-force while the statement and proof are unchanged, as the grade's sixth
-condition says.
+field, `_proof.md` and `evidence/main.py` are byte-identical to their text
+of 2026-09-18, and still so on 2026-10-03. The tightening of the branching
+leg that Finding 1 suggests (testing `scanned[m]` rather than `expected`)
+and the wording the review notes under Findings 2 and 3 are not made here;
+each is an edit to a reviewed byte and, when made, is disclosed on the
+card's standing line and, for the evidence, in `evidence/_index.md`; the
+acceptance stays in force while the statement and proof are unchanged, as
+the grade's sixth condition says.
 
 **Legs.** `leg_inversion.py` is the reviewer's independent leg (standard
 library only, no `tools` import, C defined locally): leg 1, backward
@@ -231,8 +232,8 @@ root in both modes and ended `ALL CHECKS PASS (8 checks)`, exit 0, and
 with the failure pattern the report states.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`01e88d5a0`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence as written on
+2026-09-18, under the full report contract: restatement, a checklist with
 every mode and pattern given a verdict, three re-derived weakest steps,
 the strongest attack (the m == 1 (mod 6) trap, where (m-1)/3 is an integer
 but even, pressed by hand and on the inverted relation, with six planted
@@ -265,6 +266,6 @@ verdict or condition changed. `leg_inversion.py`, `remark_3adic.py`,
 the report's `work/` and the grade's `grader_work/` were scratch
 sub-folders at review and grading time, whose files sit flat in this
 folder, the plants under `plants/` as the reviewer kept them. Not
-retained: the extraction folder (the subject is
-`git show 01e88d5a0:<path>`). Reviewer and grader are identified by role
-and model only.
+retained: the extraction folder (the subject is the named paths as they
+stood on 2026-09-18). Reviewer and grader are identified by role and model
+only.

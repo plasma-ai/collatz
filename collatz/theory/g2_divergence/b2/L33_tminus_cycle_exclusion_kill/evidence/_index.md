@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:15:30Z
-updated: 2026-09-18T13:38:46Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence
@@ -20,8 +20,8 @@ updated: 2026-09-18T13:38:46Z
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/_index|verify/]]: Independent verification records for L33: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed on
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable leg and four planted controls, and
 the grade (PASS; the tier-1 acceptance, under four conditions) -- the
 record the card's tier 1 cites.

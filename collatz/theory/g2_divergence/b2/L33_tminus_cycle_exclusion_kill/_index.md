@@ -128,13 +128,13 @@ Lemma-M break at depths and levels beyond the machine-checked range --
 is preserved as a walled door: the induction is uniform in k and j, and
 the degenerate control shows the (Nd) hypothesis is exactly where the
 theorem would break if it could. The whole statement survived an
-independent fresh-context refutation-charge review at revision
-`c4f6a0b77` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+independent fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer
+whose filing page names the subject by date and paths, the reviewer
 and the grader by role and model, the grade's four conditions, and the
 dependency row as read and as live. The review ran fourteen attacks:
 Step 1's level-map identity and both injectivity cases of Step 2
@@ -164,42 +164,42 @@ since every cycle minimum has sigma = infinity (sigma(1) = sigma(5) =
 sigma(17) = infinity); only the non-minimal cycle elements have finite
 sigma, and the infinite family {5 2^m : m >= 1} has sigma = 1. Per the
 grade's second condition both sentences are corrected in place in this
-filing, so the current text differs from the reviewed text at
-`c4f6a0b77` by exactly those two corrections -- this card's Honesty and
+filing, so the current text differs from the reviewed text of 2026-09-18
+by exactly those two corrections -- this card's Honesty and
 scope paragraph (card body, not the statement field) and the consistency
 remark closing [_proof.md](_proof.md) (marked not needed for the proof)
--- and by nothing else: `git diff c4f6a0b77` on this folder shows those
-two edits, this card's `tier:` line, `updated:` stamp, Standing and
-Roadmap, the `updated:` stamp of `_proof.md`, the `verify/` row and
-`updated:` stamp in `evidence/_index.md`, and the added
-`evidence/verify/` record. The grade's PASS is the tier-1 acceptance:
-this card cites the grade (`grade.md`) and the report (`report.md`) and
-asserts no tier of its own. It applies to the statement field with its
-scope paragraph, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as they stand at `c4f6a0b77`; the statement field,
-the prose of `evidence/_index.md` and `evidence/main.py` are the
-reviewed bytes, and `_proof.md` is the reviewed text except for the
-disclosed remark. Findings 2-4 (low, not load-bearing, recommended and
-not applied: write T_b : Z_{>=1} -> Z_{>=1}; separate "B(T_minus) is
-infinite" from "three disjoint cycles" in (c); add one N not divisible
-by 2^(k+j) to evidence leg 4) and Finding 5 (nit: Step 2's "self-map"
-is a map between two sets of equal size) stand as findings on the
-record page and as open Roadmap items; each is an edit to a reviewed
-byte, disclosed here when made. The grade's first condition: L32, the
-only cited premise, is load-bearing only for the "in particular"
-sentence of (c) and stood at tier 1 with no stale mark in the live
-ledger at this filing; if L32 later falls to tier 0 for want of a
-retained record this acceptance stays in force and this card discloses
-L32's live standing; if L32 is refuted or its proof fails, L33 becomes
-stale. An earlier review described on this card through `c4f6a0b77`
-(the statement audited clause by clause against the row of record,
-every proof step re-derived, the evidence mutation-tested, and four
-original attacks: exhaustive T_minus orbit classification to 10^6 with
-stray-cycle detection, Lemma M at mixed j = 3 and j = 4 systems by a
-full-period counting method, a degenerate j = 3 control, and L32's
-finite-N counting display on T_minus at 10^6; its one precision
-finding, machine coverage of mixed systems stopping at j = 2, repaired
-in the evidence by the j = 3 sweep) left no retained record and
+-- and by nothing else: since that date this folder has changed only in
+those two edits, this card's `tier:` line, `updated:` stamp, Standing
+and Roadmap, the `updated:` stamp and a separator line of `_proof.md`,
+the `verify/` row and `updated:` stamp in `evidence/_index.md`, and the
+added `evidence/verify/` record. The grade's PASS is the tier-1
+acceptance: this card cites the grade (`grade.md`) and the report
+(`report.md`) and asserts no tier of its own. It applies to the
+statement field with its scope paragraph, `_proof.md`,
+`evidence/_index.md` and `evidence/main.py` as they stood on 2026-09-18;
+the statement field, the prose of `evidence/_index.md` and
+`evidence/main.py` are the reviewed bytes, and `_proof.md` is the
+reviewed text except for the disclosed remark. Findings 2-4 (low, not
+load-bearing, recommended and not applied: write T_b : Z_{>=1} ->
+Z_{>=1}; separate "B(T_minus) is infinite" from "three disjoint cycles"
+in (c); add one N not divisible by 2^(k+j) to evidence leg 4) and
+Finding 5 (nit: Step 2's "self-map" is a map between two sets of equal
+size) stand as findings on the record page and as open Roadmap items;
+each is an edit to a reviewed byte, disclosed here when made. The
+grade's first condition: L32, the only cited premise, is load-bearing
+only for the "in particular" sentence of (c) and stood at tier 1 with no
+stale mark in the live ledger at this filing; if L32 later falls to tier
+0 for want of a retained record this acceptance stays in force and this
+card discloses L32's live standing; if L32 is refuted or its proof
+fails, L33 becomes stale. An earlier review described on this card
+through 2026-09-18 (the statement audited clause by clause against the
+row of record, every proof step re-derived, the evidence
+mutation-tested, and four original attacks: exhaustive T_minus orbit
+classification to 10^6 with stray-cycle detection, Lemma M at mixed j =
+3 and j = 4 systems by a full-period counting method, a degenerate j = 3
+control, and L32's finite-N counting display on T_minus at 10^6; its one
+precision finding, machine coverage of mixed systems stopping at j = 2,
+repaired in the evidence by the j = 3 sweep) left no retained record and
 conferred no tier; the text it described is part of what this record
 reviewed. No Lean declaration exists for this claim in this tree.
 

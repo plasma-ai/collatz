@@ -5,7 +5,7 @@ direct C-inversion shape, and attack sufficiency with large random m.
 Imports the frozen author program read-only (PYTHONDONTWRITEBYTECODE=1).
 
 Filed copy: the author program is the repository's evidence/main.py two
-folders up (byte-identical to the frozen extraction at 4b32b39b7), `tools`
+folders up (byte-identical to the frozen extraction as of 2026-09-18), `tools`
 resolves from the repository root, and independent_leg.py sits beside this
 file; all three are located from this file's own path. Mechanical path
 maintenance at filing; the checks are unchanged."""

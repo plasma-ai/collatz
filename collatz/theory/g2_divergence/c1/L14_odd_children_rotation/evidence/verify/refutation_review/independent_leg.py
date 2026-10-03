@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent leg for L14 (fresh-context review at 4b32b39b7).
+"""Reviewer's independent leg for L14 (fresh-context review of 2026-09-18).
 
 Structurally different routes from the author's evidence/main.py:
 

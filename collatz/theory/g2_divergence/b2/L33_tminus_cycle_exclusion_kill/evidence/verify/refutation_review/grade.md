@@ -2,8 +2,8 @@
 name: theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/grade
 title: 'Grade: L33 (T-minus cycle-exclusion kill), refutation-charge whole-claim review'
 desc: |
-  Grade of the L33 refutation-charge whole-claim review at revision
-  c4f6a0b77 by a separately spawned fresh-context session (Claude Fable
+  Grade of the L33 refutation-charge whole-claim review as of 2026-09-18 by
+  a separately spawned fresh-context session (Claude Fable
   5.1): contract and independence checks with the content test,
   re-derivations of Steps 1-4, (b) and (c), reruns of the author evidence,
   the reviewer's checks and the planted controls, the grader's own
@@ -25,10 +25,9 @@ updated: 2026-09-18T13:38:46Z
   folder at grading time, its programs under `work/` beside it; filed flat
   here) (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- **Subject:** L33 frozen at revision c4f6a0b77
-  (c4f6a0b771395d71e2b878808c0170387a44842f), read in the read-only review
-  worktree (HEAD resolves to that commit, status clean). Repository-relative
-  paths:
+- **Subject:** L33 frozen on 2026-09-18, read in the read-only review
+  worktree, which held the repository as it stood on that date (status
+  clean). Repository-relative paths:
   `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md`
   (`statement:` field and the `**Honesty and scope.**` paragraph),
   `.../L33_tminus_cycle_exclusion_kill/_proof.md`,
@@ -50,10 +49,10 @@ Every required part of the report contract is present and identifiable:
 
 - Subject block: reviewer role and model, frozen revision (short and full),
   worktree, the extraction folder with each file mapped to its
-  repository-relative path at c4f6a0b77, the exact claim scope and convention
-  (clauses (a), (b), (c), the bracketed map convention, the scope paragraph),
-  the reviewer's code location with rerun instructions, and the author
-  evidence rerun line. Present.
+  repository-relative path as of 2026-09-18, the exact claim scope and
+  convention (clauses (a), (b), (c), the bracketed map convention, the scope
+  paragraph), the reviewer's code location with rerun instructions, and the
+  author evidence rerun line. Present.
 - Independence section. Present.
 - (a) Restatement in the reviewer's own words with quantifiers, scope
   conditions and the convention. Present; I checked it against the statement
@@ -75,7 +74,7 @@ Extraction cut: the extraction carries the statement field, the scope
 paragraph (allowed: the extraction rule sends Conventions and Scope paragraphs
 with the statement; the preparer's note discloses the append and I confirmed
 the paragraph is byte-identical to the card), the proof, the evidence index
-and program (no `evidence/verify/` exists for L33 at c4f6a0b77 and the
+and program (no `evidence/verify/` exists for L33 as of 2026-09-18 and the
 evidence index recounts no earlier review), the premise statement and the two
 standing rows. I diffed the extraction's `_proof.md`, `evidence/_index.md`
 and `evidence/main.py` against the worktree: identical. The consumed-row list
@@ -196,9 +195,10 @@ non-blocking.
 ## 4. Dependency standing, live reading
 
 The reviewer could not read the live ledger; I applied it. At grading the
-main checkout is at c4f6a0b77 with a clean status, so the live ledger is the
-frozen ledger: L32 is `proved`, tier 1, no `stale` mark in
-`collatz/standing.md` or on its card, and its retained record exists at
+main checkout held the repository as it stood on 2026-09-18 with a clean
+status, so the live ledger is the frozen ledger: L32 is `proved`, tier 1, no
+`stale` mark in `collatz/standing.md` or on its card, and its retained
+record exists at
 `collatz/theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/`
 (report, grade, independent checks, planted controls, captured outputs).
 L32 is used as definitional material for (a) (the definitions are
@@ -210,8 +210,8 @@ the live reading.
 ## 5. Conditions
 
 1. **Premise standing at filing.** L32 must stand at tier >= 1 with no
-   `stale` mark in the live ledger when the acceptance is filed (true at
-   c4f6a0b77). If L32 later falls to tier 0 for want of a retained record,
+   `stale` mark in the live ledger when the acceptance is filed (true as of
+   2026-09-18). If L32 later falls to tier 0 for want of a retained record,
    this acceptance stays in force and the card discloses L32's live
    standing; if L32 is refuted or its proof fails, L33 becomes stale, since
    the "in particular" sentence consumes L32's theorem.
@@ -221,8 +221,8 @@ the live reading.
    finite stopping time; the minima 1, 5, 17 have sigma = infinity; the
    infinite family {5 * 2^m : m >= 1} has sigma = 1). Either correction is an
    edit to reviewed bytes: the card's Standing paragraph must disclose it and
-   say that this acceptance applies to the bytes at c4f6a0b77, with
-   `git diff c4f6a0b77` on the folder showing only the disclosed edits. If
+   say that this acceptance applies to the bytes of 2026-09-18, with the
+   folder's changes since that date being only the disclosed edits. If
    the correction is not made in the filing change, Standing must state the
    false sentence and the Roadmap must carry the correction as an open item.
 3. **Durable record.** File under
@@ -230,7 +230,7 @@ the live reading.
    the report, the reviewer's `independent_checks.py` and the four planted
    controls with their outputs captured at filing, the author evidence rerun
    lines, and this grade; identify reviewer and grader by role and model
-   only; name the subject revision c4f6a0b77 and the paths above; quote the
+   only; name the subject date (2026-09-18) and the paths above; quote the
    verdict in full. `grader_work/grader_checks.py` may be retained as the
    grader's spot check; it is not one of the review's legs.
 4. **Non-blocking edits.** Findings 2-4 (write `T_b : Z_{>=1} -> Z_{>=1}`;
@@ -248,5 +248,5 @@ checks and planted controls, and ran my own integer-route checks on tables
 the reviewer did not use; nothing false was found in the statement field's
 clauses (a), (b), (c) or its map convention. The one true finding (Finding 1)
 lies in statement-adjacent scope text and a proof remark marked not needed;
-it is handled by Condition 2. This PASS is the tier-1 acceptance of L33 at
-revision c4f6a0b77 under the tier law.
+it is handled by Condition 2. This PASS is the tier-1 acceptance of L33 as of
+2026-09-18 under the tier law.

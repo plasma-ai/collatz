@@ -94,13 +94,13 @@ branching biconditional, and the odd-preimage residue facts as
 companion declarations); no such declaration exists in this tree yet,
 so the `lean:` field stays empty until it lands, and no tier is
 asserted on its account. The whole statement survived an independent
-fresh-context refutation-charge review at revision `01e88d5a0`
+fresh-context refutation-charge review as of 2026-09-18
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer
+whose filing page names the subject by date and paths, the reviewer
 and the grader by role and model, and the dependency row read. The
 review re-derived by hand the odd branch (an odd preimage exists iff
 m == 4 (mod 6), with the m == 1 (mod 6) trap, where (m-1)/3 is an
@@ -142,9 +142,9 @@ tier-1 acceptance: this card cites the grade
 (`collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/grade.md`)
 and the report (`report.md` beside it) and asserts no tier of its
 own. It applies to the statement field, [_proof.md](_proof.md),
-`evidence/_index.md` and `evidence/main.py` as they stand at
-`01e88d5a0`, which are the current text: `git diff 01e88d5a0` on this
-folder shows only this card's tier line, `updated:` stamp and body,
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18, which are the current text: since that date this folder has
+changed only in this card's tier line, `updated:` stamp and body,
 the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
 added `evidence/verify/` record. The evidence tightening the review
 suggests is an open Roadmap item, an edit to a reviewed byte disclosed

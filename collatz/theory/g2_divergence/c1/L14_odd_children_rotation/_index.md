@@ -162,17 +162,17 @@ O-preimage exists iff x == 4 (mod 6), is odd, and odd nodes never branch);
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]] is
 declared in `depends_on` and consumed by no statement sentence or proof
 step (its ray absorption is context in Significance above). Tier 1 on a
-filed record: the whole statement, proof and evidence at revision
-`4b32b39b7` survived an independent fresh-context refutation-charge
-review (reviewer: fresh-context session, Claude Fable 5.1; verdict
-**refutation-failed**), graded **PASS** with tier 1 asserted by a
-separately spawned fresh-context grader (Claude Fable 5.1), distinct from
-author and reviewer; the record -- report, grade, the reviewer's
+filed record: the whole statement, proof and evidence as of
+2026-09-18T14:25:53Z survived an independent fresh-context
+refutation-charge review (reviewer: fresh-context session, Claude Fable
+5.1; verdict **refutation-failed**), graded **PASS** with tier 1 asserted
+by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
+from author and reviewer; the record -- report, grade, the reviewer's
 independent leg and cross-check with their outputs captured at filing,
 and twelve planted controls with the reviewer's transcripts -- is retained
 under
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency rows read; this card
 records the tier citing that grade (`grade.md`) and the report
 (`report.md`) and asserts none of its own. The review re-derived (0)-(4)
@@ -210,25 +210,25 @@ assignment listed attack surfaces, named the premises and stated the
 expected rerun outcome; the grader ruled the exposure immaterial by the
 content test, and the record's filing page states the ruling. Dependency
 reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
-(R) only, in the frozen rows at `4b32b39b7` (the reviewer's reading), in
-the live ledger at `13fd3be16` (the grader's) and at this filing, the
-reading the grade's first condition requires; L12's tier rests on its
-record `evidence/verify/refutation_review/` and L13's on
+(R) only, in the frozen rows as of 2026-09-18T14:25:53Z (the reviewer's
+reading), in the live ledger as of 2026-09-18T19:46:23Z (the grader's) and
+at this filing, the reading the grade's first condition requires; L12's
+tier rests on its record `evidence/verify/refutation_review/` and L13's on
 `evidence/verify/refutation_review/`; L12 consumes nothing, so
 there is no cycle. Under the standing rules, if L12 later falls to tier 0
 for want of a retained record rather than by refutation, the acceptance
 stays in force and this card discloses L12's live standing, the grade
 being governed by its condition; a refutation of L12 would make L14
 stale. The acceptance covers the statement field, [_proof.md](_proof.md),
-`evidence/_index.md` and `evidence/main.py` as they stand at `4b32b39b7`,
-which are the current text: `git diff 4b32b39b7` on this folder shows only
-this card's `tier:` line, `updated:` stamp and body from Standing onward,
-the `verify/` row and `updated:` stamp in `evidence/_index.md`, and the
-added `evidence/verify/` record. Any edit to the statement field is a new
-subject needing its own review. An earlier review this paragraph described
-at `4b32b39b7` left no record and conferred no tier; the filed acceptance
-supersedes that description. No Lean declaration exists for L14; tier 2 is
-not asserted.
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, which are the current text: since that date this
+folder has changed only in this card's `tier:` line, `updated:` stamp and
+body from Standing onward, the `verify/` row and `updated:` stamp in
+`evidence/_index.md`, and the added `evidence/verify/` record. Any edit to
+the statement field is a new subject needing its own review. An earlier
+review this paragraph described as of 2026-09-18T14:25:53Z left no record
+and conferred no tier; the filed acceptance supersedes that description. No
+Lean declaration exists for L14; tier 2 is not asserted.
 
 ## Roadmap
 

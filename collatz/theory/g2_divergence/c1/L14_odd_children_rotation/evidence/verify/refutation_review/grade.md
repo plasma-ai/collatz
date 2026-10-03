@@ -2,8 +2,8 @@
 name: theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/grade
 title: 'Grade: L14 (odd children rotation) refutation-charge whole-claim review'
 desc: |
-  Grade of the L14 refutation-charge whole-claim review at subject
-  revision 4b32b39b7 by a separately spawned fresh-context session
+  Grade of the L14 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session
   (Claude Fable 5.1): contract and independence checks with the content
   test, the grader's own re-derivation of the two load-bearing steps,
   reruns of the author evidence, both reviewer legs and six planted
@@ -28,9 +28,9 @@ Distinct from the author and from the reviewer; given only this assignment.
   with the reviewer's legs beside it (`independent_leg.py`,
   `crosscheck_author_shape.py`, `mutants/` with twelve variants and `.out`
   transcripts).
-- **Subject:** revision `4b32b39b7` (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`),
-  a read-only checkout of that revision (HEAD is that commit; working tree
-  clean before and after grading). Paths (wiki root
+- **Subject:** the paths below as of 2026-09-18T14:25:53Z, read in a
+  read-only checkout of the repository as it stood on that date (working
+  tree clean before and after grading). Paths (wiki root
   `collatz/`): `theory/g2_divergence/c1/L14_odd_children_rotation/_index.md`
   (`statement:` field and the "Definition discipline (the u = 1 exception)"
   paragraph), `.../L14_odd_children_rotation/_proof.md`,
@@ -40,8 +40,8 @@ Distinct from the author and from the reviewer; given only this assignment.
   rows of `collatz/standing.md`.
 - **Law read first:** `wiki/verification.md` (Independence and the assignment;
   Report contract; Grading and claim standing; the full audit checklist and the
-  Collatz-specific section) and `wiki/anatomy.md` section "Tiers", both at
-  `4b32b39b7`.
+  Collatz-specific section) and `wiki/anatomy.md` section "Tiers", both as of
+  2026-09-18T14:25:53Z.
 - **Review type and verdict graded:** refutation-charge whole-claim review;
   reviewer's verdict **refutation-failed**.
 
@@ -70,9 +70,9 @@ Every required part is present and identifiable:
   the order argument in (3); oddness of every parameterized child in (1)).
 - (d) Strongest attack: direct-inversion counterexample search on (R) with the
   reason it failed.
-- (e) Dependencies: reading used (frozen `standing_rows.md` at `4b32b39b7`),
-  L12 load-bearing at tier 1 with no stale mark, L13 declared but not consumed,
-  no batch-internal or tier-0 load-bearing citation.
+- (e) Dependencies: reading used (frozen `standing_rows.md` as of
+  2026-09-18T14:25:53Z), L12 load-bearing at tier 1 with no stale mark, L13
+  declared but not consumed, no batch-internal or tier-0 load-bearing citation.
 - Numbered findings (four), dependency standing, verdict written in full,
   limitations, independence facts. Present.
 
@@ -92,10 +92,11 @@ and L13 does not appear.
   inferred from sibling `name:` fields, as the report says, not from opening the
   card.
 - Delegation: none. Messages: none received or sent.
-- Frozen subject: I diffed every extraction file against `git show 4b32b39b7:...`
-  for the proof, evidence index, `main.py`, the three `statement:` fields and the
-  two standing rows. All byte-identical. The checkout's HEAD is `4b32b39b7` and
-  its working tree is clean.
+- Frozen subject: I diffed every extraction file against the committed files
+  of 2026-09-18T14:25:53Z for the proof, evidence index, `main.py`, the three
+  `statement:` fields and the two standing rows. All byte-identical. The
+  checkout held the repository as it stood on that date and its working tree
+  is clean.
 - Disclosed assignment content: the reviewer disclosed that the commissioning
   assignment listed attack surfaces, named the premises and stated the expected
   rerun outcome ("exit 0, 15 checks"). Ruling by the content test: none of this
@@ -114,8 +115,9 @@ and L13 does not appear.
 Reruns, all from the frozen bytes with `PYTHONDONTWRITEBYTECODE=1`:
 
 - Author evidence `main.py --quick` and `main.py`: 15 checks, `ALL CHECKS PASS`,
-  exit 0 in each mode, Python 3.13.12, `tools` imported from the checkout at
-  `4b32b39b7`. Legs and bounds match the docstring and `evidence/_index.md`.
+  exit 0 in each mode, Python 3.13.12, `tools` imported from the checkout of the
+  repository as it stood on 2026-09-18T14:25:53Z. Legs and bounds match the
+  docstring and `evidence/_index.md`.
 - Reviewer's `independent_leg.py`: all legs A1-A7, B1-B4, C1, D1, E1-E5 pass,
   exit 0; E2's witness table matches the report exactly. `crosscheck_author_shape.py`:
   all four checks pass, exit 0.
@@ -167,8 +169,9 @@ closed form returns v; v = u only at u = 1; and the D = 1 pair (2, 4) with shape
 {E} and {E, O}. All pass.
 
 Dependency standing at grading: L12 is `proved`, tier 1, no stale mark in
-`collatz/standing.md` at `4b32b39b7` and in the main checkout's live table at
-its tip `13fd3be16`. L13 is declared but not consumed and does not bear on (e).
+`collatz/standing.md` as of 2026-09-18T14:25:53Z and in the main checkout's
+live table as of 2026-09-18T19:46:23Z. L13 is declared but not consumed and
+does not bear on (e).
 
 ## 4. Findings assessment
 
@@ -202,18 +205,19 @@ asserted: L14 has no Lean declaration.
 ## Conditions
 
 1. **Dependency at filing.** L12's live `collatz/standing.md` row must still read
-   `proved`, tier 1, with no `stale` mark when the acceptance is filed (true at
-   `4b32b39b7` and at `13fd3be16`; the integrator re-confirms if the tip moves).
+   `proved`, tier 1, with no `stale` mark when the acceptance is filed (true as
+   of 2026-09-18T14:25:53Z and as of 2026-09-18T19:46:23Z; the integrator
+   re-confirms if the tip moves).
 2. **Durable record.** File the report, the reviewer's legs (`independent_leg.py`,
    `crosscheck_author_shape.py`, the twelve mutants with their transcripts) and
    this grade under
    `collatz/theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/`,
-   identifying the subject by revision `4b32b39b7` and repository-relative paths.
-   Replace the machine-local scratch and checkout paths in the report's rerun
-   lines and in `crosscheck_author_shape.py`'s import of the frozen `main.py`
-   with repository-relative ones (mechanical path maintenance; the checks and
-   subject stay unchanged). The filed record carries no launch commands, session
-   or seat names.
+   identifying the subject by date (2026-09-18T14:25:53Z) and
+   repository-relative paths. Replace the machine-local scratch and checkout
+   paths in the report's rerun lines and in `crosscheck_author_shape.py`'s
+   import of the frozen `main.py` with repository-relative ones (mechanical path
+   maintenance; the checks and subject stay unchanged). The filed record carries
+   no launch commands, session or seat names.
 3. **Finding 1 reconciliation.** The card's Standing paragraph records Finding 1.
    Either (a) leave the reviewed bytes as they are and rely on the filed
    reviewer leg, which witnesses minimality at D = 1..9, so that

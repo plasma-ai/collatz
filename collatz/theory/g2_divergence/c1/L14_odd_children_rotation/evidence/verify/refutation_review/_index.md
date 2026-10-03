@@ -1,18 +1,18 @@
 ---
 name: theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L14 at 4b32b39b7
-  from a frozen extraction: the reviewer's report (verdict
-  refutation-failed; four findings, none load-bearing) with an independent
-  leg, a cross-check of the author's shape routine and twelve planted
-  controls, and the separate grader's grade (PASS; tier 1 asserted, the
-  acceptance L14's tier 1 cites; tier 2 not asserted); both by
-  fresh-context sessions named by role and model, the legs' outputs
+  Independent refutation-charge whole-claim review of L14 as of
+  2026-09-18T14:25:53Z from a frozen extraction: the reviewer's report
+  (verdict refutation-failed; four findings, none load-bearing) with an
+  independent leg, a cross-check of the author's shape routine and twelve
+  planted controls, and the separate grader's grade (PASS; tier 1
+  asserted, the acceptance L14's tier 1 cites; tier 2 not asserted); both
+  by fresh-context sessions named by role and model, the legs' outputs
   captured at filing.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review
@@ -23,8 +23,8 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/crosscheck_author_shape.py|crosscheck_author_shape.py]]: ...
 
-[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/grade|grade]]: Grade of the L14 refutation-charge whole-claim review at subject
-revision 4b32b39b7 by a separately spawned fresh-context session
+[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/grade|grade]]: Grade of the L14 refutation-charge whole-claim review as of
+2026-09-18T14:25:53Z by a separately spawned fresh-context session
 (Claude Fable 5.1): contract and independence checks with the content
 test, the grader's own re-derivation of the two load-bearing steps,
 reruns of the author evidence, both reviewer legs and six planted
@@ -36,16 +36,16 @@ conditions; tier 2 not asserted.
 
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/independent_leg.py|independent_leg.py]]: ...
 
-[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/mutants/_index|mutants/]]: L14's twelve planted controls: copies of the frozen evidence main.py at
-4b32b39b7, each with one line changed, with the reviewer's quick-mode
-transcript -- child formula shifted, exponent parity swapped, cycle
-multiplier 10 and 2, J(D) one level off each way, O-test residue 2,
-valuation identity off by one, rotation constant 3, equidistribution
+[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/mutants/_index|mutants/]]: L14's twelve planted controls: copies of the frozen evidence main.py as
+of 2026-09-18, each with one line changed, with the reviewer's
+quick-mode transcript -- child formula shifted, exponent parity swapped,
+cycle multiplier 10 and 2, J(D) one level off each way, O-test residue
+2, valuation identity off by one, rotation constant 3, equidistribution
 window doubled, conjugation sign flipped, even v accepted by brute
 force; ten caught (exit 1), two uncaught (exit 0) for reasons the report
 proves.
 
-[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L14 at 4b32b39b7 by a
+[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L14 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): ten attacks on clauses
 (0)-(4), the u = 1 convention and the depth-D rigidity clause (R), with
 an independent leg (forward orbits, cycle tracing, the valuation
@@ -56,8 +56,7 @@ refutation-failed.
 
 ***
 
-**Subject.** L14 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L14 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/g2_divergence/c1/L14_odd_children_rotation/_index.md`
 together with the card's "Definition discipline (the u = 1 exception)"
@@ -82,11 +81,12 @@ with its admissible exponents, the rotation sigma(x) = 4x + 1, the single
 u = 1 self-loop convention, and the depth-D rigidity clause (R) with its
 scoping sentence (sufficiency proved for all D; minimality in the 2*3^j
 scale not claimed in general and machine-witnessed for D <= 6). The grader
-read the same subject paths from a read-only checkout at `4b32b39b7`,
-diffed every extraction file against `git show 4b32b39b7:<path>` (all
-byte-identical), and read the same two law pages. No `evidence/verify/`
-folder existed under L14 at `4b32b39b7` (checked at this filing). The
-extraction is not retained, the subject being `git show 4b32b39b7:<path>`.
+read the same subject paths from a read-only checkout of the repository as
+it stood on 2026-09-18T14:25:53Z, diffed every extraction file against the
+committed files of that date (all byte-identical), and read the same two
+law pages. No `evidence/verify/` folder existed under L14 on that date
+(checked at this filing). The extraction is not retained; the subject is
+the named paths as they stood on 2026-09-18T14:25:53Z.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran ten attacks and returned **refutation-failed**:
@@ -134,13 +134,13 @@ contains the cycle 4 -> 1 -> 2 -> 4, and the proof and evidence define the
 shape as the set of typed path words, a tree for every m (Finding 3,
 informational); under a wrong J the author witness leg raises `TypeError`
 instead of printing FAIL, with a nonzero exit either way (Finding 4,
-informational). Part (e): `standing_rows.md` at `4b32b39b7` read L12 proved,
-tier 1, no stale mark, consumed in (R) only; L13 proved, tier 1, declared and
-not consumed; no batch-internal or tier-0 load-bearing citation. The grader
-(separately spawned fresh-context session, Claude Fable 5.1; `grade.md`)
-found every contract part present, confirmed the consumed-row list from the
-frozen proof (L12 the one row cited, for the O-edge admissibility rule in
-(R); L13 absent), ruled on the disclosed assignment text (below), reran the
+informational). Part (e): `standing_rows.md` as of 2026-09-18T14:25:53Z read
+L12 proved, tier 1, no stale mark, consumed in (R) only; L13 proved, tier 1,
+declared and not consumed; no batch-internal or tier-0 load-bearing citation.
+The grader (separately spawned fresh-context session, Claude Fable 5.1;
+`grade.md`) found every contract part present, confirmed the consumed-row list
+from the frozen proof (L12 the one row cited, for the O-edge admissibility rule
+in (R); L13 absent), ruled on the disclosed assignment text (below), reran the
 author evidence (15 checks, exit 0, both modes), `independent_leg.py` (all legs
 pass, exit 0, E2's witness table matching the report) and
 `crosscheck_author_shape.py` (four checks, exit 0), diffed six of the
@@ -188,10 +188,11 @@ branch), which is L12's main sentence and consequence (A); the report's
 "exactly one ledger row" and the grade's "cited once" count that row and that
 rule; clauses (0)-(4) cite nothing; no statement sentence or proof step
 consumes L13; the convention paragraph names L36 as a downstream consumer, not
-a premise. As read by the report (`standing_rows.md` at `4b32b39b7`): L12
-proved, tier 1, no stale mark; L13 proved, tier 1, no stale mark. As read by
-the grader in the live ledger at `13fd3be16`: L12 proved, tier 1, no stale
-mark. As read at this filing, the live ledger at `33f4df229`: L12 proved, tier
+a premise. As read by the report (`standing_rows.md` as of
+2026-09-18T14:25:53Z): L12 proved, tier 1, no stale mark; L13 proved, tier 1,
+no stale mark. As read by the grader in the live ledger as of
+2026-09-18T19:46:23Z: L12 proved, tier 1, no stale mark. As read at this
+filing, the live ledger as of 2026-09-18T20:53:20Z: L12 proved, tier
 1, no stale mark, its record retained at
 `collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/`;
 L13 proved, tier 1, no stale mark, its record retained at
@@ -213,30 +214,33 @@ bear on the acceptance. The acceptance is recorded here at filing by the
 integrator, distinct from the author, the reviewer and the grader, against
 the ledger regenerated at this landing; the author records nothing. The
 grade's five conditions are met as follows: L12's live row reads proved,
-tier 1, no stale mark at this filing, the ledger at `33f4df229` (condition
-1); the report, the grade, both reviewer legs and the twelve controls with
-their transcripts are filed here, identified by revision `4b32b39b7` and
-repository-relative paths, with the path maintenance the Filing edits
-paragraph discloses and no launch command or name of a session or seat
-(condition 2); Finding 1 is reconciled by option (a), the reviewed bytes
-kept, as the Reviewed bytes paragraph states (condition 3); the card's
-Standing and Roadmap are reconciled in the same change, the earlier
-unrecorded review's description superseded, the retained-record Roadmap
-item discharged, reviewer and grader named by role and model, and no tier
-asserted beyond citing the grade (condition 4); `collatz/lemmas.md` and
-`collatz/standing.md` are regenerated at this landing, never hand-edited
-(condition 5).
+tier 1, no stale mark at this filing, the ledger as of 2026-09-18T20:53:20Z
+(condition 1); the report, the grade, both reviewer legs and the twelve
+controls with their transcripts are filed here, identified by date
+(2026-09-18T14:25:53Z) and repository-relative paths, with the path
+maintenance the Filing edits paragraph discloses and no launch command or
+name of a session or seat (condition 2); Finding 1 is reconciled by option
+(a), the reviewed bytes kept, as the Reviewed bytes paragraph states
+(condition 3); the card's Standing and Roadmap are reconciled in the same
+change, the earlier unrecorded review's description superseded, the
+retained-record Roadmap item discharged, reviewer and grader named by role
+and model, and no tier asserted beyond citing the grade (condition 4);
+`collatz/lemmas.md` and `collatz/standing.md` are regenerated at this
+landing, never hand-edited (condition 5).
 
 **Reviewed bytes.** The `statement:` field with its convention paragraph,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` are the reviewed
-bytes:
-`git diff 4b32b39b7 -- collatz/theory/g2_divergence/c1/L14_odd_children_rotation`
-was empty before this filing. This filing changes the card's `tier:` line,
+bytes: before this filing the folder
+`collatz/theory/g2_divergence/c1/L14_odd_children_rotation` was unchanged
+since 2026-09-18T14:25:53Z. This filing changes the card's `tier:` line,
 `updated:` stamp and body (Standing and Roadmap), adds the `evidence/verify/`
 pages and this folder, and adds the `verify/` index row and a new `updated:`
 stamp to `evidence/_index.md`; no mathematical text changed, and the
 statement field, `_proof.md`, `evidence/_index.md` and `evidence/main.py`
-are byte-identical to `4b32b39b7`. Finding 1 is reconciled by the grade's
+are byte-identical to their text of 2026-09-18T14:25:53Z (on 2026-10-03 the
+statement field, `_proof.md` and `evidence/main.py` were still that text,
+and `evidence/_index.md` differed from it only by its `verify/` row and
+`updated:` stamp). Finding 1 is reconciled by the grade's
 third condition, option (a): the reviewed bytes are kept, and the statement's
 "machine-witnessed for D <= 6" is true of the card's retained evidence,
 `main.py`'s own witness loop covering D = 2..6 (as `evidence/_index.md` and
@@ -291,8 +295,8 @@ spot-check program is not filed; nothing of the grader's is retained beyond
 
 **Planted controls.** The twelve controls of attack 8 are filed on
 [[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/mutants/_index|the
-mutants/ page]] as full copies of the frozen `evidence/main.py` at
-`4b32b39b7`, each with one line changed
+mutants/ page]] as full copies of the frozen `evidence/main.py` as of
+2026-09-18T14:25:53Z, each with one line changed
 (`diff $E/main.py $W/mutants/<name>.py` shows the change), beside the
 reviewer's quick-mode transcript of each (`<name>.out`). Each takes
 `--quick` like the author evidence and imports `tools`:
@@ -312,12 +316,12 @@ the filed transcript writes that path as
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement, its u = 1 convention paragraph, the proof and the
-author evidence at `4b32b39b7` under the full contract, on a read set that
-excluded the card body, every research page, every prior report and grade
-and every `evidence/verify/` folder (this card had none). L14 has no Lean
-declaration; no fidelity judgment exists and tier 2 is not asserted. The
-computations are finite (the author evidence's sweeps to u <= 4999,
-N <= 6561, D <= 8, h <= 7; the leg's v <= 10^6, h <= 12 and 19,
+author evidence as of 2026-09-18T14:25:53Z under the full contract, on a
+read set that excluded the card body, every research page, every prior
+report and grade and every `evidence/verify/` folder (this card had none).
+L14 has no Lean declaration; no fidelity judgment exists and tier 2 is not
+asserted. The computations are finite (the author evidence's sweeps to u <=
+4999, N <= 6561, D <= 8, h <= 7; the leg's v <= 10^6, h <= 12 and 19,
 N <= 200000, D <= 9 exhaustive over 30 periods and D <= 10 random to
 10^12); the general clauses rest on the re-derived proofs, not on these
 ranges. Minimality of the modulus in (R) is not claimed in general and this
@@ -330,7 +334,7 @@ review.
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own heading.
 Inside the report, paths outside the repository change and nothing else: the
-frozen-revision item of the Subject block names the review checkout neutrally
+frozen-subject item of the Subject block names the review checkout neutrally
 ("a read-only checkout of that revision") in place of its path; the extraction
 item describes the extraction folder ("a frozen extraction folder in scratch,
 not filed") in place of its path; the code-location item names this folder in
@@ -369,5 +373,5 @@ written. The machine-local paths removed carried a home-directory user name,
 the name of the review checkout and a scratch prefix holding a temporary root
 and its folder identifier; no other name of a person, seat, session or harness
 was present to remove. The extraction folder is not retained (the subject is
-`git show 4b32b39b7:<path>`). Reviewer and grader are identified by role and
-model only.
+the named paths as they stood on 2026-09-18T14:25:53Z). Reviewer and grader
+are identified by role and model only.

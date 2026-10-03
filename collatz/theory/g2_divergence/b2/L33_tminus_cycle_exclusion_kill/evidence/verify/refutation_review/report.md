@@ -2,7 +2,7 @@
 name: theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/report
 title: 'Review report: L33 (T-minus cycle-exclusion kill), refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L33 at revision c4f6a0b77 by a
+  Refutation-charge whole-claim review of L33 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): Lemma M's level maps, both
   injectivity cases, the word-count induction and the strong all-depths Ax3
   re-derived and checked by direct integer iteration on 28 (Nd) tables, the
@@ -25,12 +25,12 @@ updated: 2026-09-18T13:38:46Z
 - **Charge:** refutation-charge whole-claim review of L33 under the
   verification contract (`wiki/verification.md`) and the tier law
   (`wiki/anatomy.md`, Tiers).
-- **Frozen subject revision:** c4f6a0b77 (full:
-  c4f6a0b771395d71e2b878808c0170387a44842f; the read-only review worktree
-  is checked out at this commit, clean).
+- **Frozen subject:** the paths named below as of 2026-09-18 (the
+  read-only review worktree held the repository as it stood on that date,
+  clean).
 - **Extraction folder read:** a frozen extraction folder in scratch (not
-  filed; the subject is `git show c4f6a0b77:<path>`), whose files name these
-  repository-relative paths at c4f6a0b77:
+  filed; the subject is the paths below as they stood on 2026-09-18), whose
+  files name these repository-relative paths as of 2026-09-18:
   - `statement.md`: the `statement:` field of
     `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md`
     (status proved, tier 0, depends_on [L32]) plus, appended by the preparer,
@@ -73,8 +73,8 @@ updated: 2026-09-18T13:38:46Z
   `PYTHONPATH=. python3 <file> --quick`).
 - **Author evidence rerun:**
   `cd <extraction>/evidence && PYTHONPATH=<worktree> python3 main.py --quick`
-  (`<worktree>` the read-only review worktree at c4f6a0b77; from the
-  repository root the same program is
+  (`<worktree>` the read-only review worktree of the repository as it stood
+  on 2026-09-18; from the repository root the same program is
   `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/main.py`)
   exit 0, 18 checks pass; without `--quick` exit 0, 18 checks pass. `main.py`
   imports only `sys` and `tools` (`Checker`, `evidence_parser`); its imports
@@ -86,11 +86,12 @@ Fresh context: this session received only the commissioning task text, the
 extraction folder, the two law pages, and `tools/`. No messages were exchanged
 with any other agent or person; nothing was delegated. The reviewer is not the
 author and had not seen L33, L32, or any Collatz-corpus research before this
-assignment. The frozen subject stayed unchanged: the worktree resolves
-c4f6a0b77 with a clean status, and the extraction files are the only claim
-material read. No excluded communication or search exposure occurred. The
-preparer's note discloses that the scope paragraph was appended to
-`statement.md`; that is allowed material under the extraction rule.
+assignment. The frozen subject stayed unchanged: the worktree held the
+repository as it stood on 2026-09-18 with a clean status, and the extraction
+files are the only claim material read. No excluded communication or search
+exposure occurred. The preparer's note discloses that the scope paragraph was
+appended to `statement.md`; that is allowed material under the extraction
+rule.
 
 ## (a) Restatement
 
@@ -337,8 +338,8 @@ marks the remark as not needed.
 
 ## (e) Dependencies
 
-Read from `standing_rows.md` at c4f6a0b77 (the frozen ledger; I could not
-read the live ledger at filing, see Limitations):
+Read from `standing_rows.md` as of 2026-09-18 (the frozen ledger; I could
+not read the live ledger at filing, see Limitations):
 
 | claim | status | tier | standing mark | role in L33 |
 |---|---|---|---|---|
@@ -420,9 +421,10 @@ flag it for the grader to weigh, but it does not refute the claim as stated.
   `tools/__init__.py`, and the two law pages. I did not read the L33 card, so
   I cannot say whether the card's Standing or History text already discloses
   anything in the findings.
-- Dependency standing is read from the frozen `standing_rows.md` at
-  c4f6a0b77; I could not consult the live ledger at filing. If L32's standing
-  changed after c4f6a0b77 the grader must apply the live reading to (e).
+- Dependency standing is read from the frozen `standing_rows.md` as of
+  2026-09-18; I could not consult the live ledger at filing. If L32's
+  standing changed after 2026-09-18 the grader must apply the live reading to
+  (e).
 - I did not audit L32's proof; L32 is taken at its recorded tier 1 for the one
   sentence that consumes it.
 - The corpus convention for N (Finding 2) is not in the extraction; I inferred
@@ -441,8 +443,8 @@ flag it for the grader to weigh, but it does not refute the claim as stated.
 - Material allowed and actually read: the extraction folder listed above, the
   worktree's `wiki/verification.md`, `wiki/anatomy.md` (Evidence, Tiers),
   `tools/__init__.py`, `tools/core/harness.py`.
-- Frozen subject unchanged: the worktree resolves c4f6a0b77 and is clean; the
-  extraction names the paths read.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18 and is clean; the extraction names the paths read.
 - No messages received or sent to any agent or person; no delegation; no tree
   search; no excluded material read. Nothing was written outside the
   reviewer's scratch folder.

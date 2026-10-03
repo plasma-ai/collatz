@@ -2,23 +2,23 @@
 name: theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify
 desc: |
   Independent verification records for L33: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed on
+  holds the fresh-context refutation-charge whole-claim review as of
+  2026-09-18 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable leg and four planted controls, and
   the grade (PASS; the tier-1 acceptance, under four conditions) -- the
   record the card's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T13:38:46Z
-updated: 2026-09-18T13:38:46Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify
 
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/_index|..]]
 
-[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L33 at subject
-revision c4f6a0b77: the reviewer's report (verdict refutation-failed;
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L33 as of
+2026-09-18: the reviewer's report (verdict refutation-failed;
 five findings, none load-bearing, one a false scope sentence corrected
 at filing) and the separate grader's grade (PASS; the tier-1 acceptance,
 under four conditions), both by fresh-context sessions identified by
@@ -29,8 +29,8 @@ outputs captured at filing; the record L33's tier 1 cites.
 
 The verification lane for L33. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement (with its scope
-paragraph), proof and evidence as they stood at `c4f6a0b77`; its filing
-page names the subject revision and paths, quotes the verdict and the grade
+paragraph), proof and evidence as they stood on 2026-09-18; its filing
+page names the subject by date and paths, quotes the verdict and the grade
 with its four conditions, identifies the reviewer and the grader by role
 and model, records the dependency row as the report read it and as the
 live ledger reads it at this filing, gives the rerun line of each leg with

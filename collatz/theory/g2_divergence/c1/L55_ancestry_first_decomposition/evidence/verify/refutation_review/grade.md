@@ -2,11 +2,11 @@
 name: theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/grade
 title: 'Grade: L55 ancestry first decomposition, refutation-charge whole-claim review'
 desc: |
-  Grade of the L55 refutation-charge whole-claim review at subject revision
-  4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-  5.1): contract and independence checks (extraction diffed against the
-  frozen bytes, content test against the excluded earlier leg), hand
-  re-derivations of (a)-(e) and the mirror, a third-route spot-check,
+  Grade of the L55 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session
+  (Claude Fable 5.1): contract and independence checks (extraction diffed
+  against the frozen bytes, content test against the excluded earlier leg),
+  hand re-derivations of (a)-(e) and the mirror, a third-route spot-check,
   reruns of the author evidence and the reviewer's leg; grade PASS, verdict
   refutation-failed confirmed, tier 1 asserted with four filing conditions.
 tags: []
@@ -26,9 +26,8 @@ from the author and from the reviewer; given only this grading assignment.
   (`collatz/theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/report.md`;
   reviewer legs `attacks.py`, `planted_controls.sh` and the logs, in the
   same folder).
-- Subject: L55 frozen at revision 4b32b39b7
-  (4b32b39b725ee42af9a3d2dfdacdfcc00bab1495), read in a read-only worktree
-  of that revision, whose HEAD is that commit and whose tree is clean.
+- Subject: L55 frozen on 2026-09-18T14:25:53Z, read in a read-only worktree
+  of the repository as it stood on that date, with a clean tree.
   Repository-relative paths (wiki root
   `collatz/`): `theory/g2_divergence/c1/L55_ancestry_first_decomposition/`
   `_index.md` (statement field, Conventions and Honesty paragraphs),
@@ -37,7 +36,7 @@ from the author and from the reviewer; given only this grading assignment.
   and `theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md`; the
   L12 and L13 rows of `collatz/standing.md`.
 - Law read: `wiki/verification.md` (whole page) and `wiki/anatomy.md` Tiers
-  section, both at 4b32b39b7.
+  section, both as of 2026-09-18T14:25:53Z.
 
 ## Grade
 
@@ -50,8 +49,9 @@ warranted by the checks below.
 **Tier 1.** Under `wiki/verification.md` ("Independence and the assignment"
 and "Grading and claim standing"), a PASS grade on a refutation-charge
 whole-claim review whose verdict is refutation-failed is the tier-1
-acceptance. This grade is that acceptance for L55 at 4b32b39b7. The card
-records the tier citing this grade and asserts none of its own.
+acceptance. This grade is that acceptance for L55 as of
+2026-09-18T14:25:53Z. The card records the tier citing this grade and
+asserts none of its own.
 
 ## 1. Contract check (every part present)
 
@@ -205,18 +205,19 @@ Grader-side checks outside the reviewer's subject:
   refers to (the (d) walk and `member`), but `is_cm_cycle` remains uncapped;
   a reader could infer every loop is bounded. Observation for the integrator,
   in line with reviewer Finding 3.
-- Dependency standing: at 4b32b39b7 and in the live ledger of the main
-  checkout at grading time (HEAD 13fd3be16), L12 and L13 stand proved,
-  tier 1, no stale mark. The frozen proof cites L12 and L13 and nothing
-  else; the statement field cites no claim; the Conventions paragraph cites
-  L12 and L13; `depends_on` is `[L12, L13]`. The consumed-row list is
-  complete.
+- Dependency standing: as of 2026-09-18T14:25:53Z and in the live ledger of
+  the main checkout at grading time (as of 2026-09-18T19:46:23Z), L12 and
+  L13 stand proved, tier 1, no stale mark. The frozen proof cites L12 and
+  L13 and nothing else; the statement field cites no claim; the Conventions
+  paragraph cites L12 and L13; `depends_on` is `[L12, L13]`. The
+  consumed-row list is complete.
 
 ## Conditions
 
 1. At filing, confirm in the live ledger that L12 and L13 remain proved at
-   tier >= 1 with no `standing: stale` mark (true at 4b32b39b7 and at main
-   13fd3be16 when this grade was written).
+   tier >= 1 with no `standing: stale` mark (true as of
+   2026-09-18T14:25:53Z and on main as of 2026-09-18T19:46:23Z when this
+   grade was written).
 2. Retain the report and the reviewer's independent legs (`attacks.py`,
    `planted_controls.sh`; the logs may accompany them) under the claim's
    durable verification home `evidence/verify/`, with the scratch paths
@@ -227,12 +228,13 @@ Grader-side checks outside the reviewer's subject:
 3. The card records the reviewer and grader by role and model (reviewer:
    fresh-context session, Claude Fable 5.1; grader: separately spawned
    fresh-context session, Claude Fable 5.1), cites this grade and the frozen
-   revision 4b32b39b7, and asserts no tier of its own. Reconcile the Standing
-   paragraph and close the Roadmap item in the same change; the earlier
-   retained leg keeps its "no report or grade" description.
-4. This acceptance applies to the frozen bytes at 4b32b39b7. If the
-   integrator applies Finding 1 (remove or implement docstring item 5) or
-   Finding 3 (cap `is_cm_cycle`), the card's standing line must say the
+   subject's date (2026-09-18T14:25:53Z), and asserts no tier of its own.
+   Reconcile the Standing paragraph and close the Roadmap item in the same
+   change; the earlier retained leg keeps its "no report or grade"
+   description.
+4. This acceptance applies to the frozen bytes of 2026-09-18T14:25:53Z. If
+   the integrator applies Finding 1 (remove or implement docstring item 5)
+   or Finding 3 (cap `is_cm_cycle`), the card's standing line must say the
    current evidence text differs from the reviewed text and that the change
    is a docstring or bound-only change with no mathematical check altered.
    Without such a note, leave `main.py` as reviewed.

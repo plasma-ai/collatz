@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L33 at subject
-  revision c4f6a0b77: the reviewer's report (verdict refutation-failed;
+  Independent refutation-charge whole-claim review of L33 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed;
   five findings, none load-bearing, one a false scope sentence corrected
   at filing) and the separate grader's grade (PASS; the tier-1 acceptance,
   under four conditions), both by fresh-context sessions identified by
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:38:46Z
-updated: 2026-09-18T13:38:46Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review
@@ -22,8 +22,8 @@ updated: 2026-09-18T13:38:46Z
 
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/author_quick.log|author_quick.log]]: ...
 
-[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/grade|grade]]: Grade of the L33 refutation-charge whole-claim review at revision
-c4f6a0b77 by a separately spawned fresh-context session (Claude Fable
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/grade|grade]]: Grade of the L33 refutation-charge whole-claim review as of 2026-09-18 by
+a separately spawned fresh-context session (Claude Fable
 5.1): contract and independence checks with the content test,
 re-derivations of Steps 1-4, (b) and (c), reruns of the author evidence,
 the reviewer's checks and the planted controls, the grader's own
@@ -48,7 +48,7 @@ refutation-failed warranted, tier 1 asserted with four conditions.
 
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/plants.log|plants.log]]: ...
 
-[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L33 at revision c4f6a0b77 by a
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L33 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): Lemma M's level maps, both
 injectivity cases, the word-count induction and the strong all-depths Ax3
 re-derived and checked by direct integer iteration on 28 (Nd) tables, the
@@ -58,8 +58,7 @@ none load-bearing, one a false sentence in scope text.
 
 ***
 
-**Subject.** L33 at revision `c4f6a0b77`
-(`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a frozen extraction
+**Subject.** L33 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md`
 together with the card's `**Honesty and scope.**` paragraph (a scope
@@ -69,18 +68,18 @@ preparer's note, and the grader confirmed it byte-identical to the card),
 `_proof.md`, `evidence/_index.md` and `evidence/main.py`; the premise
 statement field of
 `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md`; and the
-L32 and L33 rows of `collatz/standing.md` at `c4f6a0b77`. Also read, in a
+L32 and L33 rows of `collatz/standing.md` as of 2026-09-18. Also read, in a
 read-only worktree at that revision: `wiki/verification.md` (whole page),
 the Evidence and Tiers sections of `wiki/anatomy.md`, `tools/__init__.py`
 and `tools/core/harness.py` (the harness the evidence imports). The grader
 diffed the extraction's `_proof.md`, `evidence/_index.md` and
 `evidence/main.py` against the worktree (identical) and checked the scope
-paragraph against the card. The extraction is not retained, the subject
-being `git show c4f6a0b77:<path>`. No `evidence/verify/` existed at that
-revision and the evidence index recounted no earlier review. The reviewer
-did not read the card's Significance, separating-datum, How to verify,
-Standing and Roadmap text, any other card, any research page or the L32
-proof.
+paragraph against the card. The extraction is not retained; the subject is
+the named paths as they stood on 2026-09-18. No `evidence/verify/` existed
+on that date and the evidence index recounted no earlier review. The
+reviewer did not read the card's Significance, separating-datum, How to
+verify, Standing and Roadmap text, any other card, any research page or the
+L32 proof.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran fourteen attacks and returned **refutation-failed**
@@ -173,9 +172,9 @@ cycle elements (the grader's first hand-chosen j = 4 table failed (Nd) and
 was replaced by the searched one). The grader confirmed Finding 1 true and
 Findings 2-5 confirmed and non-blocking, and graded the report **PASS**, the
 verdict **refutation-failed** warranted: the tier-1 acceptance of the whole
-statement at `c4f6a0b77`, applying to the statement field with its scope
+statement as of 2026-09-18, applying to the statement field with its scope
 paragraph, `_proof.md`, `evidence/_index.md` and `evidence/main.py` as they
-stand at `c4f6a0b77`, under the four conditions below. No tier 2: L33 has
+stood on 2026-09-18, under the four conditions below. No tier 2: L33 has
 no Lean declaration and this was not a fidelity audit.
 
 **Conditions.** The grade's four conditions and their standing at this
@@ -194,14 +193,14 @@ filing:
    has finite stopping time; the minima 1, 5, 17 have sigma = infinity; the
    infinite family {5 2^m : m >= 1} has sigma = 1), the card's Standing
    disclosing the edit and saying that the acceptance applies to the bytes
-   at `c4f6a0b77`, with `git diff c4f6a0b77` on the folder showing only the
+   of 2026-09-18, with the folder's changes since that date being only the
    disclosed edits. Met in this filing: both sentences are corrected (see
    Reviewed bytes) and the card's Standing discloses them.
 3. Durable record: this folder, holding the report, the reviewer's
    `independent_checks.py` and four planted controls with their outputs
    captured at filing, the author evidence rerun lines and the grade;
-   reviewer and grader by role and model only; the subject revision
-   `c4f6a0b77` and paths named; the verdict quoted in full. Met.
+   reviewer and grader by role and model only; the subject date
+   (2026-09-18) and paths named; the verdict quoted in full. Met.
    `grader_checks.py` is retained as the grader's spot check; it is not one
    of the review's legs.
 4. Non-blocking edits: Findings 2-4 are recommended, not required. Not
@@ -210,17 +209,17 @@ filing:
    condition's mechanism when made.
 
 **Dependency rows.** As read: the report read the L32 and L33 rows of
-`collatz/standing.md` at `c4f6a0b77`, L32 proved, tier 1, no stale mark and
-L33 proved, tier 0, no stale mark. L32 is definitional for (a) (the (2,3)
-parity system, Ax1-Ax3, count, V_k, class A and sigma, all well-defined
-without L32's theorem) and load-bearing only for the "in particular"
-sentence of (c), which consumes L32(i)-(ii) as theorems; L32's `depends_on`
-is empty and its proof cites no claim, so there is no circularity, and no
-other claim is named in the statement or proof. As live: the reviewer could
-not read the live ledger and said so; the grader applied it at grading,
-when the main checkout stood at `c4f6a0b77` with a clean status, so the live
-ledger was the frozen ledger, L32 proved, tier 1, no stale mark, with its
-record at
+`collatz/standing.md` as of 2026-09-18, L32 proved, tier 1, no stale mark
+and L33 proved, tier 0, no stale mark. L32 is definitional for (a) (the
+(2,3) parity system, Ax1-Ax3, count, V_k, class A and sigma, all
+well-defined without L32's theorem) and load-bearing only for the "in
+particular" sentence of (c), which consumes L32(i)-(ii) as theorems; L32's
+`depends_on` is empty and its proof cites no claim, so there is no
+circularity, and no other claim is named in the statement or proof. As live:
+the reviewer could not read the live ledger and said so; the grader applied
+it at grading, when the main checkout held the repository as it stood on
+2026-09-18 with a clean status, so the live ledger was the frozen ledger,
+L32 proved, tier 1, no stale mark, with its record at
 `collatz/theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/`.
 The live ledger before this filing reads the same L32 row; this filing sets
 L33's row to tier 1 on this record.
@@ -233,9 +232,9 @@ says what its later standing does to this acceptance.
 
 **Reviewed bytes.** The `statement:` field with the `**Honesty and scope.**`
 paragraph, `_proof.md`, `evidence/_index.md` and `evidence/main.py` are the
-reviewed bytes:
-`git diff c4f6a0b77 HEAD -- collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill`
-was empty before this filing. This filing corrects the false sentence of
+reviewed bytes: before this filing the folder
+`collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill` was
+unchanged since 2026-09-18. This filing corrects the false sentence of
 Finding 1 in the two places the grade's second condition names: the card's
 `**Honesty and scope.**` paragraph (card body; the `statement:` field is
 unchanged) and the consistency remark that closes `_proof.md` (marked not
@@ -248,13 +247,16 @@ the `updated:` stamp of `_proof.md`, adds the `evidence/verify/` pages and
 this folder, and adds the `verify/` index row and a new `updated:` stamp to
 `evidence/_index.md`; the statement field, the rest of `_proof.md`, the
 prose of `evidence/_index.md` and `evidence/main.py` are byte-identical to
-`c4f6a0b77`. The acceptance applies to the bytes at `c4f6a0b77`, and the
-card's Standing discloses the two corrections. Findings 2-4 are not
-applied; each is an edit to a reviewed byte and, when made, is disclosed on
-the card's standing line. The leg-5 line of the `evidence/main.py`
-docstring repeats the corrected sentence in a parenthetical; the grade's
-condition does not name it and it is unchanged, listed on the card's
-Roadmap with the other open edits.
+their text of 2026-09-18 (on 2026-10-03 the statement field,
+`evidence/main.py` and the prose of `evidence/_index.md` were still that
+text, and `_proof.md` differed from it only by the disclosed remark, its
+`updated:` stamp and a separator line added later). The acceptance applies
+to the bytes of 2026-09-18, and the card's Standing discloses the two
+corrections. Findings 2-4 are not applied; each is an edit to a reviewed
+byte and, when made, is disclosed on the card's standing line. The leg-5
+line of the `evidence/main.py` docstring repeats the corrected sentence in a
+parenthetical; the grade's condition does not name it and it is unchanged,
+listed on the card's Roadmap with the other open edits.
 
 **Legs.** `independent_checks.py` is the reviewer's exact-arithmetic leg
 (standard library only; seeded), on a route different from the author's
@@ -273,7 +275,7 @@ and sigma on every element of the three cycles, ending in a deliberate test
 of the scope paragraph's sentence, which fails (Finding 1). It exits 0 only
 when every check passes, so it exits 1 by design. `plant1_cycle.py` to
 `plant4_level.py` are the four planted controls, each a copy of the
-author's `evidence/main.py` at `c4f6a0b77` with one line changed:
+author's `evidence/main.py` as of 2026-09-18 with one line changed:
 `plant1_cycle` writes 35 for 34 in the 11-cycle list (line 147),
 `plant2_nd` sets b(5) = 1 for 7 in the mixed j = 3 table, breaking (Nd)
 (line 47), `plant3_offset` sets the T_minus offset to -3 for -1 (line 45),
@@ -319,12 +321,12 @@ code) are the outputs captured at this filing from those runs; the reviewer
 and the grader recorded no output files, and the captures show what the
 legs print and carry no weight of their own. The reviewer's unmodified copy
 of `main.py`, against which the grader diffed the controls, is not filed:
-it is identical to the committed `evidence/main.py` at `c4f6a0b77` (checked
-again at filing).
+it is identical to the committed `evidence/main.py` as of 2026-09-18
+(checked again at filing).
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement with its scope paragraph, the proof and the author
-evidence as written at `c4f6a0b77`, under the full report contract:
+evidence as written on 2026-09-18, under the full report contract:
 restatement, a checklist with every mode and pattern given a verdict, three
 re-derived weakest steps (Step 2's (Nd) case, the strong Ax3 at arbitrary
 N, (c) as logic), the strongest attack (whether the tau_m-image reduced
@@ -345,7 +347,7 @@ grader's texts with wiki front matter prepended, each `title` its own
 heading (the reviewer's heading "Independent review of L33 (refutation
 charge, whole claim)" and the grader's "Grade of the L33 refutation-charge
 review" are replaced by the titles). Inside the report's Subject block, the
-frozen-revision item names the review worktree neutrally in place of its
+frozen-subject item names the review worktree neutrally in place of its
 path; the extraction folder is described ("a frozen extraction folder in
 scratch, not filed") instead of located; the code-location item names this
 folder in place of the reviewer's scratch `work/` folder and gives the

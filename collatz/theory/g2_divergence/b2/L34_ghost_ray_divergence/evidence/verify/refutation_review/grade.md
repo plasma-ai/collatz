@@ -2,14 +2,13 @@
 name: theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/grade
 title: 'Grade: L34 (ghost-ray divergence), refutation-charge whole-claim review'
 desc: |
-  Grade of the L34 refutation-charge whole-claim review at revision
-  4b32b39b7 by a separate fresh-context session (Claude Fable 5.1):
-  contract and independence checks, the part-(a) budgets at every N to
-  10^7 and the non-uniformity argument re-derived, reruns of the author
-  evidence and the reviewer's leg, the planted-control diffs verified and
-  P5 rerun, the grader's spot check and the live dependency reading; grade
-  PASS, verdict refutation-failed warranted, tier 1 asserted with three
-  conditions.
+  Grade of the L34 refutation-charge whole-claim review as of 2026-09-18
+  by a separate fresh-context session (Claude Fable 5.1): contract and
+  independence checks, the part-(a) budgets at every N to 10^7 and the
+  non-uniformity argument re-derived, reruns of the author evidence and
+  the reviewer's leg, the planted-control diffs verified and P5 rerun, the
+  grader's spot check and the live dependency reading; grade PASS, verdict
+  refutation-failed warranted, tier 1 asserted with three conditions.
 tags: []
 sources: []
 created: 2026-09-18T21:15:24Z
@@ -25,20 +24,21 @@ from the author and from the reviewer; given only this grading assignment.
 
 ## Subject and inputs
 
-- **Subject revision:** `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from the read-only
-  review worktree, whose HEAD resolves to that commit. Nothing under the
-  worktree or under the main checkout was edited.
+- **Subject:** the paths below as of 2026-09-18T14:25:53Z, read from the
+  read-only review worktree, which held the repository as it stood on
+  that date. Nothing under the worktree or under the main checkout was
+  edited.
 - **Subject paths (repository-relative):**
   `collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index.md`
   (the `statement:` field only), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`; premise statement fields of
   `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
   `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md`;
-  the rows of `collatz/standing.md` for L32 and L33 at `4b32b39b7`. The
-  report writes these paths in the `theory/...` form the files use to name
-  themselves (relative to the `collatz/` wiki root); the full paths are as
-  listed here. This is a spelling difference, not an identification defect.
+  the rows of `collatz/standing.md` for L32 and L33 as of
+  2026-09-18T14:25:53Z. The report writes these paths in the `theory/...` form
+  the files use to name themselves (relative to the `collatz/` wiki root); the
+  full paths are as listed here. This is a spelling difference, not an
+  identification defect.
 - **Report graded:** `report.md` in this folder (in the reviewer's scratch
   folder at grading time), with the reviewer's independent leg beside it
   (at grading time under `work/` there; filed here with `planted/` kept
@@ -46,26 +46,26 @@ from the author and from the reviewer; given only this grading assignment.
   `planted/`, `planted_controls.md`.
 - **Extraction checked:** the frozen extraction folder in scratch (not
   filed). I diffed its `_proof.md`, `evidence/_index.md` and
-  `evidence/main.py` against
-  `git show 4b32b39b7:<path>`: byte-identical. The statement body in
-  `statement.md` is identical to the card's `statement:` field after
-  removing the YAML indent. The `standing_rows.md` rows match
-  `collatz/standing.md` at `4b32b39b7`. The premise statement files match
-  the L32 and L33 `statement:` fields at `4b32b39b7`.
+  `evidence/main.py` against the committed files of 2026-09-18T14:25:53Z:
+  byte-identical. The statement body in `statement.md` is identical to
+  the card's `statement:` field after removing the YAML indent. The
+  `standing_rows.md` rows match `collatz/standing.md` as of
+  2026-09-18T14:25:53Z. The premise statement files match
+  the L32 and L33 `statement:` fields as of 2026-09-18T14:25:53Z.
 - **Law read:** `wiki/verification.md` (whole page, in particular
   "Independence and the assignment", "Report contract", "Grading and claim
   standing", the audit checklist and the Collatz-specific item) and
-  `wiki/anatomy.md` "Tiers", both at `4b32b39b7`.
+  `wiki/anatomy.md` "Tiers", both as of 2026-09-18T14:25:53Z.
 - **Grader's own code:** `grader_spotcheck.py` beside this grade (at grading
   time in a scratch `grader_run/` folder) with its output
   `grader_spotcheck.out` (standard library only, about 35 s wall; exit 0
   iff every check passes; rerun from the repository root with
   `python3 collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/grader_spotcheck.py`).
-  The author's program was rerun from
-  `git show 4b32b39b7:...evidence/main.py` copied to `grader_run/main.py`
-  with
+  The author's program was rerun from `evidence/main.py` as it stood on
+  2026-09-18T14:25:53Z, copied to `grader_run/main.py`, with
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py [--quick]`
-  (`<worktree>` the read-only review worktree at `4b32b39b7`).
+  (`<worktree>` the read-only review worktree of the repository as it stood
+  on 2026-09-18T14:25:53Z).
 
 ## Grade
 
@@ -111,7 +111,8 @@ Every required part is present and identifiable:
   mechanism, the witnesses and why it failed; two further serious attacks.
 - **(e) Dependencies**: a table of L32, L33 and the undeclared, proof-cited
   L35 with role, status, tier and stale mark; the reading used (frozen rows
-  at `4b32b39b7`) recorded, and the live check handed to the grader.
+  as of 2026-09-18T14:25:53Z) recorded, and the live check handed to the
+  grader.
 - **Numbered findings**: five, each classed by weight.
 - **Verdict**: `refutation-failed`, spelled in full.
 - **Limitations**: present and specific.
@@ -157,11 +158,13 @@ There is no omitted consumed row and no assignment defect to resolve.
   only have followed from them.
 - **Delegation and messages.** None, by the report's own record; no
   sub-agents; the only inbound text was the commissioning task.
-- **Frozen subject unchanged.** The worktree HEAD is `4b32b39b7`;
-  `git diff 4b32b39b7 HEAD -- collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence tools`
-  is empty; the extraction bytes are identical to the committed bytes (see
-  Subject). The subject paths are also unchanged between `4b32b39b7` and
-  the live main checkout at `13fd3be16`.
+- **Frozen subject unchanged.** The worktree held the repository as it
+  stood on 2026-09-18T14:25:53Z, with
+  `collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence` and `tools`
+  unchanged against it; the extraction bytes are identical to the
+  committed bytes (see Subject). The subject paths were also unchanged
+  between the trees as they stood on 2026-09-18T14:25:53Z and on
+  2026-09-18T19:46:23Z (the live main checkout).
 
 ## (3) Mathematical check
 
@@ -277,31 +280,33 @@ refutation-failed and grade PASS. Under `wiki/verification.md`
 ("Independence and the assignment": "For tier 1, a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is
 that acceptance") and `wiki/anatomy.md` "Tiers", **this PASS is the tier-1
-acceptance of L34 at revision `4b32b39b7`; I assert tier 1**, subject to
-the conditions below. The card records the tier citing this grade and
+acceptance of L34 as of 2026-09-18T14:25:53Z; I assert tier 1**, subject
+to the conditions below. The card records the tier citing this grade and
 asserts none of its own.
 
 **Dependency standing at grading.** Load-bearing premises L32 and L33
 stand at status proved, tier 1, with no stale mark, both in the frozen
-rows at `4b32b39b7` and in the live `collatz/lemmas.md` and
-`collatz/standing.md` of the main checkout at `13fd3be16` (checked
-read-only). L35 is not a dependency (see Contract check).
+rows as of 2026-09-18T14:25:53Z and in the live `collatz/lemmas.md`
+and `collatz/standing.md` of the main checkout as of
+2026-09-18T19:46:23Z (checked read-only). L35 is not a dependency (see
+Contract check).
 
 ## Conditions
 
 1. **Dependency standing at filing.** L32 and L33 must still stand at
    tier 1 with no `standing: stale` mark in the live ledger when this
-   acceptance is filed. True at `13fd3be16`; the integrator re-confirms at
-   filing. If either later falls to tier 0 for want of a retained record
-   rather than by refutation, this acceptance stays in force and the card
-   discloses the premise's live standing, per "Grading and claim standing".
+   acceptance is filed. True as of 2026-09-18T19:46:23Z; the integrator
+   re-confirms at filing. If either later falls to tier 0 for want of a
+   retained record rather than by refutation, this acceptance stays in
+   force and the card discloses the premise's live standing, per "Grading
+   and claim standing".
 2. **Durable record.** The acceptance is in force only once the record is
    filed under
    `collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/`:
    the report, the reviewer's independent leg (`independent_checks.py`,
    its output, and the planted-controls record) so that the computational
    verification is not scratch-only, and this grade. The record identifies
-   its subject by revision `4b32b39b7` and the paths above and lists no
+   its subject by date (2026-09-18T14:25:53Z) and the paths above and lists no
    per-file hashes. Machine-local scratch paths inside the filed copies
    are replaced by repository-relative ones (mechanical path maintenance;
    the checks and subject are unchanged). The report and this grade already
@@ -309,8 +314,8 @@ read-only). L35 is not a dependency (see Contract check).
 3. **Card reconciliation.** In the same change, the card's Standing
    paragraph and Roadmap are reconciled: the tier-1 line cites this grade
    and the reviewer's verdict by role; the existing paragraph describing an
-   earlier, unfiled review (accurate at `4b32b39b7`, where no
-   `evidence/verify/` folder exists) and the Roadmap item "Tier 1 needs a
+   earlier, unfiled review (accurate as of 2026-09-18T14:25:53Z, when no
+   `evidence/verify/` folder existed) and the Roadmap item "Tier 1 needs a
    retained record" are updated so that no verifier quotation on the card
    misstates the filed record. The integrator supplies no tier assertion of
    their own.

@@ -2,11 +2,11 @@
 name: theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/mut
 desc: |
   The seven planted controls of the L55 review: copies of the frozen
-  evidence/main.py at 4b32b39b7, each with one line changed (the charter
-  branch class, the ray sum's + 1, cycle-detected orbits classified as
-  members, the landing sign, the (a) leg's comparand, the cousin map's
-  sign, the step cap), written by planted_controls.sh in the parent folder
-  and each exiting 1 in quick mode.
+  evidence/main.py as of 2026-09-18, each with one line changed (the
+  charter branch class, the ray sum's + 1, cycle-detected orbits
+  classified as members, the landing sign, the (a) leg's comparand, the
+  cousin map's sign, the step cap), written by planted_controls.sh in the
+  parent folder and each exiting 1 in quick mode.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
@@ -35,10 +35,10 @@ updated: 2026-09-18T21:00:00Z
 
 The seven planted controls of the report's "Attacks run" section (M1 to
 M7), filed as the mutated copies the reviewer ran: each `m<k>.py` is the
-frozen `evidence/main.py` at `4b32b39b7` with one line changed by the
+frozen `evidence/main.py` as of 2026-09-18 with one line changed by the
 `sed` of `planted_controls.sh` in the parent folder, and `diff` against the
 committed `evidence/main.py` three folders up (unchanged since
-`4b32b39b7`) shows exactly that line. Each copy imports `tools` from the
+2026-09-18) shows exactly that line. Each copy imports `tools` from the
 repository root, as the evidence does. From this folder:
 
 ```sh

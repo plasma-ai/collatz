@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L13 at subject revision
-  c4f6a0b77: the reviewer's report (verdict refutation-failed; six findings,
+  Independent refutation-charge whole-claim review of L13 as of 2026-09-18:
+  the reviewer's report (verdict refutation-failed; six findings,
   none a defect of the statement or its proof) and the separate grader's grade
   (PASS; the tier-1 acceptance in force from its filing), both by
   fresh-context sessions named by role and model, with the reviewer's
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:40:00Z
-updated: 2026-09-18T13:40:00Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review
@@ -38,8 +38,8 @@ updated: 2026-09-18T13:40:00Z
 
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/ctrl4b_map_capped.py|ctrl4b_map_capped.py]]: ...
 
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/grade|grade]]: Grade of the L13 refutation-charge whole-claim review at subject revision
-c4f6a0b77 by a separately spawned fresh-context session (Claude Fable 5.1):
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/grade|grade]]: Grade of the L13 refutation-charge whole-claim review as of 2026-09-18 by a
+separately spawned fresh-context session (Claude Fable 5.1):
 contract and independence checks (exposures ruled immaterial, an
 attack-route overlap ruled no exposure), hand re-derivations of (a)-(d), a
 third route on the scanned preimage relation, reruns of the author evidence,
@@ -54,7 +54,7 @@ refutation-failed confirmed, tier 1 accepted with conditions.
 
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/independent.py|independent.py]]: ...
 
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13 at revision c4f6a0b77 by a
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L13 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): fourteen attacks on the cycle
 uniqueness, the tree decomposition and attachment at 4 via 8, the ray
 equality and count identity above 3-multiples and the orbit of 3, with a
@@ -65,8 +65,7 @@ proof.
 
 ***
 
-**Subject.** L13 at revision `c4f6a0b77`
-(`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a frozen extraction
+**Subject.** L13 as of 2026-09-18, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md`
 (clauses (a)-(d) under the convention `[map: C]`; status proved, tier 0,
@@ -81,12 +80,12 @@ section of `wiki/anatomy.md`, and the four `tools` modules the evidence
 imports (`tools/__init__.py`, `tools/core/maps.py`, `tools/core/orbits.py`,
 `tools/core/harness.py`), and nothing of the card beyond the statement
 field. The grader diffed the extraction's `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` against the worktree at `c4f6a0b77` (byte-identical)
-and confirmed that `statement.md` carries the card's statement field
-verbatim and that the two standing rows match `collatz/standing.md`; no
-`evidence/verify/` folder existed under L13 at `c4f6a0b77` (checked at this
-filing). The extraction is not retained, the subject being
-`git show c4f6a0b77:<path>`.
+and `evidence/main.py` against the worktree of the repository as it stood on
+2026-09-18 (byte-identical) and confirmed that `statement.md` carries the
+card's statement field verbatim and that the two standing rows match
+`collatz/standing.md`; no `evidence/verify/` folder existed under L13 as of
+2026-09-18 (checked at this filing). The extraction is not retained; the
+subject is the named paths as they stood on 2026-09-18.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran fourteen attacks and returned **refutation-failed** on
@@ -155,7 +154,7 @@ memoized entry analysis for every n <= 200000, and the orbit of 3; all pass,
 exit 0), read the live ledger for L12, and graded the report **PASS**,
 verdict **refutation-failed** confirmed: the tier-1 acceptance of L13,
 applying to the statement field, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as they stand at `c4f6a0b77`. No tier 2: L13 has no Lean
+`evidence/main.py` as they stood on 2026-09-18. No tier 2: L13 has no Lean
 declaration, so no clean-checkout Lean gate condition applies.
 
 **Independence.** The reviewer disclosed three operations outside the
@@ -191,13 +190,13 @@ analysis, (c) odd-preimage residue and the cousin paragraph) and consumes
 only L12's first sentence, the preimage-set formula; no other claim is cited
 in the statement, proof or evidence, and the reviewer confirmed the
 `depends_on` list against the frozen bytes. As read by the report
-(`standing_rows.md` at `c4f6a0b77`): L12 proved, tier 1, no
+(`standing_rows.md` as of 2026-09-18): L12 proved, tier 1, no
 `standing: stale` mark; L13 proved, tier 0. As read by the grader in the
-live ledger at `c4f6a0b77`: L12 proved, tier 1, empty standing column, its
+live ledger as of 2026-09-18: L12 proved, tier 1, empty standing column, its
 record retained at
 `collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/`;
 L12 consumes nothing (`depends_on: []`), so there is no cycle. As read at
-this filing, the live ledger still at `c4f6a0b77`: L12 proved, tier 1, no
+this filing, the live ledger still as of 2026-09-18: L12 proved, tier 1, no
 stale mark, so the grade's second condition is met and a single reading
 applies; nothing is pending. This filing sets L13's row to tier 1 on this
 record. The proof's cousin-mirror paragraph cites "L12's cousin mirror",
@@ -214,20 +213,20 @@ record the acceptance stays in force and the card discloses L12's live
 standing; a refutation of L12 would make L13 stale.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes:
-`git diff c4f6a0b77 HEAD -- collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure`
-was empty before this filing. This filing changes the card's `tier:` line,
+and `evidence/main.py` are the reviewed bytes: before this filing the folder
+`collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure` was unchanged
+since 2026-09-18. This filing changes the card's `tier:` line,
 `updated:` stamp and body (Standing and Roadmap), adds the `evidence/verify/`
 pages and this folder, and adds the `verify/` index row and a new `updated:`
 stamp to `evidence/_index.md`; no mathematical text changed, and the
 statement field, `_proof.md` and `evidence/main.py` are byte-identical to
-`c4f6a0b77`. The cap on the (d) loop that Finding 1 suggests (via
-`orbit_until` with exhaustion counted as failure, as the sweep leg already
-does) and the wording the review notes under Findings 2, 5 and 6 are not
-made here; each is an edit to a reviewed byte and, when made, is disclosed
-on the card's standing line and, for the evidence, in `evidence/_index.md`;
-the acceptance stays in force while the statement and proof are unchanged,
-as the grade's fourth condition says.
+their text of 2026-09-18, and still so on 2026-10-03. The cap on the (d)
+loop that Finding 1 suggests (via `orbit_until` with exhaustion counted as
+failure, as the sweep leg already does) and the wording the review notes
+under Findings 2, 5 and 6 are not made here; each is an edit to a reviewed
+byte and, when made, is disclosed on the card's standing line and, for the
+evidence, in `evidence/_index.md`; the acceptance stays in force while the
+statement and proof are unchanged, as the grade's fourth condition says.
 
 **Legs.** `independent.py` is the reviewer's independent leg (standard
 library only, no `tools` import, C defined locally): A1, the cycle census
@@ -240,9 +239,9 @@ m; A4, L12's first sentence by brute force for m <= 30000; A5, the floor-log
 convention probe for m < 200 and m <= x < 50 m. `ctrl1_count.py`,
 `ctrl2_residue.py`, `ctrl3_pred.py`, `ctrl4_map.py` and
 `ctrl4b_map_capped.py` are the reviewer's planted controls, each a copy of
-the frozen `evidence/main.py` at `c4f6a0b77` with the plant the report's
+the frozen `evidence/main.py` as of 2026-09-18 with the plant the report's
 Attack 12 names; `diff` against the committed `evidence/main.py` two folders
-up (unchanged since `c4f6a0b77`) shows exactly the count formula `+ 1`
+up (unchanged since 2026-09-18) shows exactly the count formula `+ 1`
 changed to `+ 2` (line 104), the branching residue `(3 + b) % 6` changed to
 `0` (line 44), the expected pred(2) `[4]` changed to `[1, 4]` (line 74), the
 imported `c_step` wrapped to shift the odd branch by +2 (line 35 and an
@@ -279,8 +278,8 @@ author evidence ran from the repository root in both modes and ended
 `ALL CHECKS PASS (12 checks)`, exit 0, the full run in 0.14 s.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`c4f6a0b77`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence as written on
+2026-09-18, under the full report contract: restatement, a checklist with
 every mode and pattern given a verdict, three re-derived weakest steps
 ((b)'s trees in an infinite functional graph, (c)'s backward induction,
 (a)'s uniqueness), the strongest attack ((c) by the forward-orbit route,
@@ -324,6 +323,6 @@ whose files sit flat in this folder, so the report's `work/<file>` references
 name the files beside it. `grader_route.py` is the grade's appended code
 block written out as a file; `grader_route.out` and `independent.out` were
 recorded at this filing. Not retained: the extraction folder (the subject is
-`git show c4f6a0b77:<path>`). Reviewer and grader are identified by role and
-model only; the texts carried no name of a person, seat, session or tool
-harness, so nothing else was removed.
+the named paths as they stood on 2026-09-18). Reviewer and grader are
+identified by role and model only; the texts carried no name of a person,
+seat, session or tool harness, so nothing else was removed.

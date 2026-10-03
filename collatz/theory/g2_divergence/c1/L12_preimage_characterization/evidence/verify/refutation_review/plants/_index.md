@@ -2,7 +2,7 @@
 name: theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/plants
 desc: |
   The six planted controls of the L12 review: copies of the frozen
-  evidence/main.py at 01e88d5a0, each with one line changed (a wrong
+  evidence/main.py as of 2026-09-18, each with one line changed (a wrong
   branch residue, a swapped mod-18 table, a wrong map, a short scan, a
   shifted odd element, odd n dropped from the scan), each exiting 1 in
   quick mode; five are caught by the set-equality leg alone and one by the
@@ -33,9 +33,9 @@ updated: 2026-09-18T11:30:00Z
 
 The six planted controls of the report's attack 8 (section (d)), filed as
 the mutated copies the reviewer ran: each `plant_<X>_<name>.py` is the
-frozen `evidence/main.py` at `01e88d5a0` with one line changed, and
+frozen `evidence/main.py` as of 2026-09-18 with one line changed, and
 `diff` against the committed `evidence/main.py` three folders up
-(unchanged since `01e88d5a0`) shows exactly that line. Each plant imports
+(unchanged since 2026-09-18) shows exactly that line. Each plant imports
 `tools` from the repository root, as the evidence does. From this folder:
 
 ```sh

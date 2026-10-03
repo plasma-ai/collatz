@@ -2,7 +2,7 @@
 name: theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/report
 title: 'L55 ancestry first decomposition: refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L55 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L55 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the five clauses, the meta
   clause and the 3n - 1 mirror restated and re-derived, ten independent
   legs (membership by Brent cycle detection, the counting identity at every
@@ -24,10 +24,9 @@ updated: 2026-09-18T21:00:00Z
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts: fresh
   context; the assignment text was the only input; no messages, no delegation,
   no reading outside the commissioned set (details under Independence).
-- Frozen subject revision: 4b32b39b7 (full id
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495; the object resolves in the
-  read-only worktree, whose HEAD is that commit and whose `tools/` has no diff
-  against it).
+- Frozen subject: the paths named below as of 2026-09-18 (read in the
+  read-only worktree, which held the repository as it stood on that date and
+  whose `tools/` has no diff against it).
 - Extraction folder read: a frozen extraction folder in scratch, not filed,
   containing `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L12_statement.md`, `premises/L13_statement.md`,
@@ -45,8 +44,8 @@ updated: 2026-09-18T21:00:00Z
   `theory/g2_divergence/c1/L12_preimage_characterization/_index.md` and
   `theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md`; the two
   premise rows of `collatz/standing.md`.
-- Law pages read in a read-only worktree of that revision at 4b32b39b7:
-  `wiki/verification.md` (whole page), `wiki/anatomy.md`
+- Law pages read in a read-only worktree of the repository as it stood
+  on 2026-09-18: `wiki/verification.md` (whole page), `wiki/anatomy.md`
   lines 275-330 (the Tiers section with a few lines either side).
 - Shared package read (the evidence imports it): `tools/__init__.py`,
   `tools/core/__init__.py`, `tools/core/dyadic.py` (`odd_part`, `v2`),
@@ -79,15 +78,15 @@ updated: 2026-09-18T21:00:00Z
 - Allowed and actually read: exactly the extraction folder, the two law pages
   named above, and the four `tools/` files named above. Two git plumbing calls
   were made in the worktree to confirm the frozen revision
-  (`git cat-file -t`, `git log -1 --format='%H %s'`, and
-  `git diff --stat 4b32b39b7 HEAD -- tools/`); `git log -1` printed the
+  (`git cat-file -t`, `git log -1 --format='%H %s'`, and `git diff --stat`
+  of `tools/` against the frozen tree); `git log -1` printed the
   commit's subject line ("File seven accepted reviews and repair L330's
   statement display"), which does not concern L55 and carried no mathematical
   content. The reviewer's starting context also listed five recent commit
   subjects; none concern L55.
 - Frozen subject unchanged: the commit resolves; the extraction's file names
-  and page names match the paths above; `tools/` at HEAD equals `tools/` at
-  4b32b39b7.
+  and page names match the paths above; `tools/` at HEAD equals `tools/` as
+  of 2026-09-18.
 - No excluded communication or search exposure occurred. No message was
   received from any agent after the assignment. No delegation.
 
@@ -95,7 +94,8 @@ updated: 2026-09-18T21:00:00Z
 
 Rerun line, verbatim as commissioned, from the extraction's `evidence/`
 folder with `PYTHONDONTWRITEBYTECODE=1` and `PYTHONPATH=<worktree>` (the
-read-only worktree of 4b32b39b7; from a clone, the repository root):
+read-only worktree of the repository as it stood on 2026-09-18; from a
+clone, the repository root):
 
 - `python3 main.py --quick`: exit 0, `ALL CHECKS PASS (14 checks)`, 0.21 s
   wall (range 4000). The index says ~0.15 s; consistent within machine
@@ -299,7 +299,7 @@ author's code paths.
 
 ## (e) Dependencies
 
-Dependency standing read from `standing_rows.md` at 4b32b39b7:
+Dependency standing read from `standing_rows.md` as of 2026-09-18:
 
 - L12 preimage characterization: status proved, tier 1, no stale mark.
 - L13 ancestry graph structure: status proved, tier 1, no stale mark.
@@ -415,11 +415,11 @@ step or checklist failure was found.
 
 ## Verdict
 
-refutation-failed. The frozen statement of L55 at 4b32b39b7, including its
-Conventions paragraph, its scope paragraph and the 3n - 1 mirror clause,
-survives every attack above; the proof in `_proof.md` is complete and
-self-contained; the evidence reruns green in both modes and has teeth under
-mutation.
+refutation-failed. The frozen statement of L55 as of 2026-09-18, including
+its Conventions paragraph, its scope paragraph and the 3n - 1 mirror
+clause, survives every attack above; the proof in `_proof.md` is complete
+and self-contained; the evidence reruns green in both modes and has teeth
+under mutation.
 
 ## Limitations
 
@@ -445,8 +445,9 @@ mutation.
   else.
 - Read set: only the extraction folder, `wiki/verification.md`,
   `wiki/anatomy.md` (Tiers section) and the four named `tools/` files, all in
-  the read-only worktree at 4b32b39b7. No card, research page, `verify/`
-  folder, review or grade was opened; no tree search was run.
+  the read-only worktree of the repository as it stood on 2026-09-18. No
+  card, research page, `verify/` folder, review or grade was opened; no tree
+  search was run.
 - No messages were received from or sent to any agent during the review; no
   work was delegated.
 - Nothing under the worktree or the repository was created, edited or

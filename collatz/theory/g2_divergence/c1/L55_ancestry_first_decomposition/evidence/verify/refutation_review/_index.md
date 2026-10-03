@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L55 at subject revision
-  4b32b39b7: the reviewer's report (verdict refutation-failed; four findings,
-  none load-bearing) and the separate grader's grade (PASS; the tier-1
-  acceptance in force from its filing), both by fresh-context sessions named
-  by role and model, with the reviewer's attack leg and its two logs, the
-  seven planted controls with driver and log, and the grader's spot-check
-  with its output; the record L55's tier 1 cites.
+  Independent refutation-charge whole-claim review of L55 as of
+  2026-09-18T14:25:53Z: the reviewer's report (verdict refutation-failed;
+  four findings, none load-bearing) and the separate grader's grade (PASS;
+  the tier-1 acceptance in force from its filing), both by fresh-context
+  sessions named by role and model, with the reviewer's attack leg and its
+  two logs, the seven planted controls with driver and log, and the grader's
+  spot-check with its output; the record L55's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review
@@ -24,26 +24,26 @@ updated: 2026-09-18T21:00:00Z
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/attacks_60000_fast.log|attacks_60000_fast.log]]: ...
 
-[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/grade|grade]]: Grade of the L55 refutation-charge whole-claim review at subject revision
-4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-5.1): contract and independence checks (extraction diffed against the
-frozen bytes, content test against the excluded earlier leg), hand
-re-derivations of (a)-(e) and the mirror, a third-route spot-check,
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/grade|grade]]: Grade of the L55 refutation-charge whole-claim review as of
+2026-09-18T14:25:53Z by a separately spawned fresh-context session
+(Claude Fable 5.1): contract and independence checks (extraction diffed
+against the frozen bytes, content test against the excluded earlier leg),
+hand re-derivations of (a)-(e) and the mirror, a third-route spot-check,
 reruns of the author evidence and the reviewer's leg; grade PASS, verdict
 refutation-failed confirmed, tier 1 asserted with four filing conditions.
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/mut/_index|mut/]]: The seven planted controls of the L55 review: copies of the frozen
-evidence/main.py at 4b32b39b7, each with one line changed (the charter
-branch class, the ray sum's + 1, cycle-detected orbits classified as
-members, the landing sign, the (a) leg's comparand, the cousin map's
-sign, the step cap), written by planted_controls.sh in the parent folder
-and each exiting 1 in quick mode.
+evidence/main.py as of 2026-09-18, each with one line changed (the
+charter branch class, the ray sum's + 1, cycle-detected orbits
+classified as members, the landing sign, the (a) leg's comparand, the
+cousin map's sign, the step cap), written by planted_controls.sh in the
+parent folder and each exiting 1 in quick mode.
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/planted_controls.log|planted_controls.log]]: ...
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/planted_controls.sh|planted_controls.sh]]: ...
 
-[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L55 at revision 4b32b39b7 by a
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L55 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the five clauses, the meta
 clause and the 3n - 1 mirror restated and re-derived, ten independent
 legs (membership by Brent cycle detection, the counting identity at every
@@ -57,8 +57,7 @@ refutation-failed, four findings, none load-bearing.
 
 ***
 
-**Subject.** L55 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L55 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/g2_divergence/c1/L55_ancestry_first_decomposition/_index.md`
 (clauses (a)-(e), the meta clause and the 3n - 1 mirror clause under the
@@ -79,12 +78,13 @@ located by listing the names under `tools` and `tools/core`; nothing of the
 card beyond the extracted paragraphs, no other card, no research page, no
 `evidence/verify/` folder (so not the earlier leg `main.py` beside this
 folder), no review or grade, no ledger, and no tree search. The grader
-diffed the extraction against the worktree at `4b32b39b7`: `_proof.md` and
-`evidence/main.py` byte-identical, `evidence/_index.md` differing only by
-the removed `verify/` paragraph, `statement.md` string-identical to the
-card's statement field, Conventions paragraph and Honesty paragraph with
-nothing else of the card leaked into it. The extraction is not retained,
-the subject being `git show 4b32b39b7:<path>`.
+diffed the extraction against the worktree of the repository as it stood on
+2026-09-18T14:25:53Z: `_proof.md` and `evidence/main.py` byte-identical,
+`evidence/_index.md` differing only by the removed `verify/` paragraph,
+`statement.md` string-identical to the card's statement field, Conventions
+paragraph and Honesty paragraph with nothing else of the card leaked into it.
+The extraction is not retained; the subject is the named paths as they stood on
+2026-09-18T14:25:53Z.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) restated the five clauses, the meta clause ("every clause
@@ -157,8 +157,8 @@ nonmembers <= 500000, the card's figure), read the live ledger for L12 and
 L13, and graded the report **PASS**, verdict **refutation-failed**
 confirmed, **Tier 1** asserted: the tier-1 acceptance of L55, applying to
 the statement field, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as they stand at `4b32b39b7`. No tier 2: L55 has no
-Lean declaration, so no clean-checkout Lean gate condition applies.
+`evidence/main.py` as they stood on 2026-09-18T14:25:53Z. No tier 2: L55
+has no Lean declaration, so no clean-checkout Lean gate condition applies.
 
 **Independence.** The reviewer disclosed its read set exactly: the
 extraction, the two law pages, the four `tools` modules (located by a name
@@ -203,13 +203,13 @@ iff m == 4 (mod 6); L13 (c)'s ray identity and count with
 floor(log_2(x/m)) + 1 for x >= m, equal to floor(log_2(floor(x/m))) + 1)
 and found the proof uses less than they state (L12 (B) and L13 (a), (b),
 (d) unused); the grader confirmed the consumed-row list complete against
-the frozen bytes. As read by the report (`standing_rows.md` at
-`4b32b39b7`): L12 proved, tier 1, no `standing: stale` mark; L13 proved,
-tier 1, no stale mark. As read by the grader in the live ledger at
-`4b32b39b7` and at the main checkout's `13fd3be16` when the grade was
-written: the same. As read at this filing, the live ledger at `33f4df229`:
-L12 proved, tier 1, and L13 proved, tier 1, both with an empty standing
-column, each on its own filed record,
+the frozen bytes. As read by the report (`standing_rows.md` as of
+2026-09-18T14:25:53Z): L12 proved, tier 1, no `standing: stale` mark; L13
+proved, tier 1, no stale mark. As read by the grader in the live ledger as
+of 2026-09-18T14:25:53Z and in the main checkout as of 2026-09-18T19:46:23Z
+when the grade was written: the same. As read at this filing, the live
+ledger as of 2026-09-18T20:53:20Z: L12 proved, tier 1, and L13 proved, tier
+1, both with an empty standing column, each on its own filed record,
 `collatz/theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/`
 and
 `collatz/theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/`;
@@ -226,15 +226,16 @@ discloses the premise's live standing; a refutation of either would make
 L55 stale.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes:
-`git diff 4b32b39b7 HEAD -- collatz/theory/g2_divergence/c1/L55_ancestry_first_decomposition`
-was empty before this filing. This filing changes the card's `tier:` line,
-`updated:` stamp and body (Standing and Roadmap), adds this folder, and
+and `evidence/main.py` are the reviewed bytes: before this filing the folder
+`collatz/theory/g2_divergence/c1/L55_ancestry_first_decomposition` was
+unchanged since 2026-09-18T14:25:53Z. This filing changes the card's `tier:`
+line, `updated:` stamp and body (Standing and Roadmap), adds this folder, and
 adds the record's row, a lane paragraph, a new `desc:` and a new `updated:`
 stamp to `evidence/verify/_index.md` and the `verify/` row's new text with
 a new `updated:` stamp to `evidence/_index.md`; no mathematical text
 changed, and the statement field, `_proof.md` and `evidence/main.py` are
-byte-identical to `4b32b39b7`. The repairs Findings 1 and 3 suggest (remove
+byte-identical to their text of 2026-09-18T14:25:53Z, and still so on
+2026-10-03. The repairs Findings 1 and 3 suggest (remove
 or implement docstring item 5; cap `is_cm_cycle`) are not made here; each
 is an edit to a reviewed byte and, when made, is disclosed on the card's
 standing line and in `evidence/_index.md` as a docstring- or bound-only
@@ -251,14 +252,14 @@ iff every attack fails to refute. `attacks_5000.log` and
 `attacks.py 5000` (every leg) and `attacks.py 60000 fast`.
 `planted_controls.sh` is the reviewer's planted-control driver: it writes
 the seven mutated copies `mut/m1.py` to `mut/m7.py` of the committed
-`evidence/main.py` two folders up (unchanged since `4b32b39b7`) with `sed`,
-runs each in `--quick` mode with `tools` from the repository root, and
-prints each exit code with its `FAIL` lines; `planted_controls.log` is its
-recorded output. Its check that a `sed` applied counts occurrences and for
-M3 expects two where the mutated file has three, so the line
-`M3 sed did not apply` is a false alarm (the grader diffed `mut/m3.py`:
-exactly line 77 changed); a rerun rewrites the seven copies from the
-committed evidence, byte-identical to the filed ones while
+`evidence/main.py` two folders up (unchanged since 2026-09-18T14:25:53Z)
+with `sed`, runs each in `--quick` mode with `tools` from the repository
+root, and prints each exit code with its `FAIL` lines;
+`planted_controls.log` is its recorded output. Its check that a `sed`
+applied counts occurrences and for M3 expects two where the mutated file
+has three, so the line `M3 sed did not apply` is a false alarm (the grader
+diffed `mut/m3.py`: exactly line 77 changed); a rerun rewrites the seven
+copies from the committed evidence, byte-identical to the filed ones while
 `evidence/main.py` is unchanged.
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review/mut/_index|The
 mut/ page]] lists each control's edit and its quick-mode result.
@@ -291,18 +292,18 @@ identical to its log, the seven rewritten copies identical to the filed
 ones, and `spotcheck.out` as recorded.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`4b32b39b7`, under the full report contract: restatement, a checklist with
-every mode and pattern given a verdict, three re-derived weakest steps (the
-floor step in (c), the one-step equivalence and residual description in
-(e), the never-returns half of (d)), the strongest attack ((c) at every x
-on the cousin map by a route disjoint from the author's on every
-primitive, and the backward-tree identity tested forward), the dependency
-reading, ten attack legs, seven planted controls and reading attacks on
-the statement, proof and mirror. The grade's PASS is the tier-1 acceptance
-of the whole statement. It reads no other card, no research page and no
-`evidence/verify/` folder; the machine legs are finite (the ranges above)
-and the all-n content rests on the proof, re-derived by hand in the
+review of the statement, proof and author evidence as written on
+2026-09-18T14:25:53Z, under the full report contract: restatement, a
+checklist with every mode and pattern given a verdict, three re-derived
+weakest steps (the floor step in (c), the one-step equivalence and residual
+description in (e), the never-returns half of (d)), the strongest attack
+((c) at every x on the cousin map by a route disjoint from the author's on
+every primitive, and the backward-tree identity tested forward), the
+dependency reading, ten attack legs, seven planted controls and reading
+attacks on the statement, proof and mirror. The grade's PASS is the tier-1
+acceptance of the whole statement. It reads no other card, no research page
+and no `evidence/verify/` folder; the machine legs are finite (the ranges
+above) and the all-n content rests on the proof, re-derived by hand in the
 report's section (c) and the grade's section 3. The earlier leg
 `evidence/verify/main.py` beside this folder is not part of this record:
 it has no report or grade and confers no tier. Tier 2 is not in reach: no
@@ -337,8 +338,8 @@ folders up; no `sed` pattern, mutant name or check changed. No mathematical
 sentence, count, finding, verdict or condition changed. `attacks.py`, the
 two attack logs, `planted_controls.log`, the seven copies under `mut/` and
 `spotcheck.py` are filed unchanged; `spotcheck.out` was recorded at this
-filing. Not retained: the extraction folder (the subject is
-`git show 4b32b39b7:<path>`). Reviewer and grader are identified by role
-and model only; the texts carried no name of a person, seat or session,
-their machine-local paths (scratch and home) were replaced as said, and
-the one mention of the tool harness was removed as said.
+filing. Not retained: the extraction folder (the subject is the named paths
+as they stood on 2026-09-18T14:25:53Z). Reviewer and grader are identified
+by role and model only; the texts carried no name of a person, seat or
+session, their machine-local paths (scratch and home) were replaced as
+said, and the one mention of the tool harness was removed as said.

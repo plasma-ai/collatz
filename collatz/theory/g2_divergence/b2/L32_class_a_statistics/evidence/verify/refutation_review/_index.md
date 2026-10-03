@@ -1,17 +1,16 @@
 ---
 name: theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L32 at subject
-  revision 01e88d5a0: the reviewer's report (verdict refutation-failed on
-  the whole statement; three findings, none load-bearing) and the separate
-  grader's grade (PASS; the tier-1 acceptance), both by fresh-context
-  sessions identified by role and model, with the reviewer's three programs
-  and six planted controls and the outputs captured at filing; the record
-  L32's tier 1 cites.
+  Independent refutation-charge whole-claim review of L32 as of 2026-09-18:
+  the reviewer's report (verdict refutation-failed on the whole statement;
+  three findings, none load-bearing) and the separate grader's grade (PASS;
+  the tier-1 acceptance), both by fresh-context sessions identified by role
+  and model, with the reviewer's three programs and six planted controls
+  and the outputs captured at filing; the record L32's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T01:58:43Z
 ---
 
 # theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review
@@ -22,8 +21,8 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/author_quick.log|author_quick.log]]: ...
 
-[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/grade|grade]]: Grade of the L32 refutation-charge whole-claim review at subject revision
-01e88d5a0 by a separately spawned fresh-context session (Claude Fable 5.1):
+[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/grade|grade]]: Grade of the L32 refutation-charge whole-claim review as of 2026-09-18 by a
+separately spawned fresh-context session (Claude Fable 5.1):
 contract and independence checks with the content test, re-derivations of
 the heavy-word count bound, the covering claim and the part (ii)
 bookkeeping by the grader's own exact arithmetic, reruns of the author
@@ -52,7 +51,7 @@ verdict refutation-failed warranted, tier 1 asserted with conditions.
 
 [[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/probe_genuine_t.py|probe_genuine_t.py]]: ...
 
-[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L32 at revision 01e88d5a0 by a
+[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L32 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the heavy-word count bound, the
 covering claim of part (i) and the part (ii) exponent bookkeeping
 re-derived by hand and confirmed by exact arithmetic to k = 1200, nine
@@ -66,26 +65,25 @@ verdict refutation-failed, three findings, none load-bearing.
 
 ***
 
-**Subject.** L32 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L32 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` (the card
 has no Conventions paragraph, the statement field carrying its conventions;
 the reviewer read nothing of the card beyond the statement field, and
 inferred the card's path from the standing row's link and the proof's
 front-matter `name`), `_proof.md`, `evidence/_index.md` and
-`evidence/main.py`; the L32 row of `collatz/standing.md` at `01e88d5a0`; no
-premise file, `depends_on` being empty and the proof citing no claim. Also
-read, in a read-only worktree at that revision: `wiki/verification.md`, the
-Tiers section of `wiki/anatomy.md`, and, of the shared package,
+`evidence/main.py`; the L32 row of `collatz/standing.md` as of 2026-09-18;
+no premise file, `depends_on` being empty and the proof citing no claim.
+Also read, in a read-only worktree at that revision: `wiki/verification.md`,
+the Tiers section of `wiki/anatomy.md`, and, of the shared package,
 `tools/__init__.py`, `tools/core/__init__.py`, `tools/core/maps.py`,
 `tools/core/harness.py` and `tools/core/words.py`. The reviewer checked the
 extraction's `_proof.md`, `evidence/main.py` and `evidence/_index.md`
-byte-identical to the blobs at `01e88d5a0`
-(`git show 01e88d5a0:<path> | diff -q`); the grader repeated the comparison
+byte-identical to the committed files of 2026-09-18 (checked with
+`diff -q`); the grader repeated the comparison
 and checked the extraction's statement text against the card's statement
-field. The extraction is not retained, the subject being
-`git show 01e88d5a0:<path>`. No `evidence/verify/` existed at that revision.
+field. The extraction is not retained; the subject is the named paths as
+they stood on 2026-09-18. No `evidence/verify/` existed on that date.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran nine attacks and returned **refutation-failed** on the
@@ -141,12 +139,12 @@ the extraction and from the committed path), the reviewer's
 and the six planted controls with the outcomes the report states, and
 graded the report **PASS**, the verdict **refutation-failed** warranted: the
 tier-1 acceptance of the whole statement, applying to the statement field,
-`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stand at
-`01e88d5a0`.
-No tier 2: L32 has no Lean declaration and this was not a fidelity audit.
+`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18. No tier 2: L32 has no Lean declaration and this was not a
+fidelity audit.
 
 **Dependency rows.** The report read the L32 row of `collatz/standing.md`
-at `01e88d5a0`: proved, tier 0, no stale mark. `depends_on` is empty and
+as of 2026-09-18: proved, tier 0, no stale mark. `depends_on` is empty and
 the proof cites no claim, so contract part (e) is satisfied vacuously; the
 grader confirmed that the proof cites no `L<n>` and consumes no claim. The
 live ledger before this filing read the same row; this filing sets L32's
@@ -159,18 +157,20 @@ as a premise, so no premise's later standing can make this acceptance stale
 under the standing rules.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes:
-`git diff 01e88d5a0 HEAD -- collatz/theory/g2_divergence/b2/L32_class_a_statistics`
-was empty before this filing. This filing changes the card's `tier:` line,
+and `evidence/main.py` are the reviewed bytes: before this filing the folder
+`collatz/theory/g2_divergence/b2/L32_class_a_statistics` was unchanged since
+2026-09-18. This filing changes the card's `tier:` line,
 `updated:` stamp and body (Standing and Roadmap), adds the
 `evidence/verify/` pages and this folder, and adds the `verify/` index row
 and a new `updated:` stamp to `evidence/_index.md`; no mathematical text
 changed, and the statement field, `_proof.md`, the prose of
-`evidence/_index.md` and `evidence/main.py` are byte-identical to
-`01e88d5a0`. The sentence Finding 1 suggests for the evidence index (that
-the k <= 400 sweep is not the warrant for the rate) is not written here; it
-is an edit to a reviewed byte and, when made, is disclosed on the card's
-standing line.
+`evidence/_index.md` and `evidence/main.py` are byte-identical to their text
+of 2026-09-18 (on 2026-10-03 the statement field, `evidence/main.py` and the
+prose of `evidence/_index.md` were still that text, and `_proof.md` differed
+from it only by a separator line added later). The sentence Finding 1
+suggests for the evidence index (that the k <= 400 sweep is not the warrant
+for the rate) is not written here; it is an edit to a reviewed byte and, when
+made, is disclosed on the card's standing line.
 
 **Legs.** `independent_checks.py` is the reviewer's exact-arithmetic leg
 (standard library only): 3^200 < 2^317 by bit length, the Fact 1 exponent
@@ -192,8 +192,8 @@ point; a sanity check, not part of the warrant): #{n <= 2^20 : sigma(n) > k}
 over N against e^(-k/200) and the covering bound #heavy(k)/2^k for
 k <= 60, and the count of n in (2^8, 2^16] not dipping below n^0.97 within
 5000 steps; exit 0 whatever it finds. `plant_a.py` to `plant_f.py` are the
-six planted controls, each a copy of the author's `evidence/main.py` at
-`01e88d5a0` with one line changed: `plant_a` asserts 3^200 < 2^316
+six planted controls, each a copy of the author's `evidence/main.py` as of
+2026-09-18 with one line changed: `plant_a` asserts 3^200 < 2^316
 (line 103), `plant_b` asserts 11 * 72 > 800 (line 135), `plant_c` plants
 rate 1/100 through X = 101005017 (line 125), `plant_d` plants rate 1/190
 through X = 100527785 (line 125), `plant_e` asserts the N2 instance at
@@ -243,8 +243,8 @@ inline and is not a file; nothing of the grader's is filed beyond
 `grade.md`.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`01e88d5a0`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence as written on
+2026-09-18, under the full report contract: restatement, a checklist with
 every mode and pattern given a verdict, three re-derived weakest steps, the
 strongest attack (Ax3's slack allocated to heavy words at the deepest
 allowed depth), the dependency reading (vacuous), and nine attacks with
@@ -265,19 +265,19 @@ this folder in place of the reviewer's scratch `work/` folder and runs the legs
 from the repository root with `PYTHONPATH` at the repository root in place of
 the review worktree's path; the author-evidence rerun item writes the review
 worktree as `<worktree>` in the rerun line, adds one line glossing `<worktree>`
-as the read-only worktree at `01e88d5a0`, keeps its label "verbatim line from
-the assignment" (the line differs from the assignment's only in that
-placeholder) and names the worktree neutrally in the `tools` resolution
-sentence; and the Limitations bullet that said the programs "remain under the
-scratch path named in the Subject block" says they remained in the reviewer's
-scratch folder for the integrator to preserve. Inside the grade, the Report
-graded line names `report.md` in this folder and places the `work/` location at
-grading time, the Subject line names the review worktree neutrally, and the
-Grader read set names the extraction folder neutrally. In the report's part (c)
-3, one line break that left a `+` at the start of a line (read by the wiki lint
-as a list marker) moved to the end of the line before it, whitespace only. The
-grade's contract check locates the report's parts by line numbers of the
-reviewer's text before filing; the front matter adds 17 lines and the
+as the read-only worktree of the repository as it stood on 2026-09-18, keeps its
+label "verbatim line from the assignment" (the line differs from the
+assignment's only in that placeholder) and names the worktree neutrally in the
+`tools` resolution sentence; and the Limitations bullet that said the programs
+"remain under the scratch path named in the Subject block" says they remained in
+the reviewer's scratch folder for the integrator to preserve. Inside the grade,
+the Report graded line names `report.md` in this folder and places the `work/`
+location at grading time, the Subject line names the review worktree neutrally,
+and the Grader read set names the extraction folder neutrally. In the report's
+part (c) 3, one line break that left a `+` at the start of a line (read by the
+wiki lint as a list marker) moved to the end of the line before it, whitespace
+only. The grade's contract check locates the report's parts by line numbers of
+the reviewer's text before filing; the front matter adds 17 lines and the
 `<worktree>` gloss one more, so add 17 to find the same text through the rerun
 line of the Subject block and 18 from the line after it on. Two decimal displays
 in the report were repaired for the display gate (`collatz display-gate`), which
@@ -296,6 +296,6 @@ files sit flat in this folder under the same names. The nine programs are
 byte-identical to the reviewed and graded copies. These edits were made at
 filing by an integrator who is neither the reviewer nor the grader, after the
 grade was written; no name of a person, seat, session or harness was present to
-remove. The extraction folder is not retained (the subject is
-`git show 01e88d5a0:<path>`). Reviewer and grader are identified by role and
-model only.
+remove. The extraction folder is not retained (the subject is the named
+paths as they stood on 2026-09-18). Reviewer and grader are identified by
+role and model only.

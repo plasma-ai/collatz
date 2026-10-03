@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader's spot-check of L34 at 4b32b39b7 (separately spawned fresh-context
+"""Grader's spot-check of L34 as of 2026-09-18 (separately spawned fresh-context
 session, Claude Fable 5.1). Routes chosen to differ from BOTH the author's
 main.py ((3e+1)//2 ceilings, dynamic 2^(p-a) N horizon, sweep of N) and the
 reviewer's independent_checks.py (-((-3e)//2) ceilings, fixed analytic

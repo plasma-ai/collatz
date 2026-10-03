@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent leg for L12 (fresh-context review, 01e88d5a0).
+"""Reviewer's independent leg for L12 (fresh-context review, 2026-09-18).
 
 Structurally different from the author's evidence, which rebuilds the
 preimage relation by a forward scan n <= 2N and compares sets.  Here:

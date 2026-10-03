@@ -2,7 +2,7 @@
 name: theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/report
 title: 'Review report: L34 (ghost-ray divergence), refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L34 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L34 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the part-(a) budgets by the
   certificate route and at every jump point to 10^40, Ax3 brute-forced from
   the integer orbits without Lemma M, part (d)'s count and non-uniformity
@@ -24,19 +24,18 @@ updated: 2026-09-18T21:15:24Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Role: independent
   reviewer under the corpus verification contract; not the author, not a
   collaborator on the subject, no prior context on L34.
-- **Frozen subject revision:** `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`). The read-only review
-  worktree resolves to that commit (`git rev-parse HEAD`), and its `tools/`
-  subtree is clean against it.
+- **Frozen subject:** the paths named below as of 2026-09-18. The read-only
+  review worktree held the repository as it stood on that date, and its
+  `tools/` subtree is clean against it.
 - **Extraction folder read:** a frozen extraction folder in scratch (not
-  filed; the subject is `git show 4b32b39b7:<path>`),
+  filed; the subject is the paths below as they stood on 2026-09-18),
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L32_statement.md`, `premises/L33_statement.md`,
   `premises/L35_statement.md`, `standing_rows.md`.
 - **Repository-relative paths the extraction was taken from** (as the files
   name themselves): the `statement` field of
   `theory/g2_divergence/b2/L34_ghost_ray_divergence/_index.md` (`statement.md`
-  is headed "L34 statement field (frozen at 4b32b39b7)" with
+  is headed "L34 statement field (frozen on 2026-09-18)" with
   `depends_on: ['L32', 'L33']`);
   `theory/g2_divergence/b2/L34_ghost_ray_divergence/_proof.md` (front-matter
   `name`); `theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/_index.md`
@@ -44,8 +43,8 @@ updated: 2026-09-18T21:15:24Z
   the statement fields of `theory/g2_divergence/b2/L32_class_a_statistics/_index.md`,
   `theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md` and
   `theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index.md` (paths as
-  printed in `standing_rows.md`); the rows of `collatz/standing.md` at
-  `4b32b39b7` for L32, L33 and (undeclared, proof-cited) L35.
+  printed in `standing_rows.md`); the rows of `collatz/standing.md` as of
+  2026-09-18 for L32, L33 and (undeclared, proof-cited) L35.
 - **Exact claim scope and convention:** the whole L34 statement field, parts
   (a)-(d), with its closing map bracket ("the N-part is the genuine shortcut
   map T(n) = n/2 (n even), (3n+1)/2 (n odd); the ghost part is abstract, not
@@ -71,8 +70,8 @@ updated: 2026-09-18T21:15:24Z
   (standard library only; about 6 s; exit 0 iff every check passes). The
   author's line, rerun verbatim in the extraction's `evidence/` folder:
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py --quick`
-  (`<worktree>` the read-only review worktree at `4b32b39b7`; the same
-  program is committed at
+  (`<worktree>` the read-only review worktree of the repository as it stood on
+  2026-09-18; the same program is committed at
   `collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/main.py`)
   gave exit 0, `ALL CHECKS PASS (18 checks)`; without `--quick`, exit 0,
   `ALL CHECKS PASS (19 checks)`.
@@ -85,9 +84,9 @@ updated: 2026-09-18T21:15:24Z
   above, `wiki/verification.md`, `wiki/anatomy.md` (Tiers), and
   `tools/__init__.py` plus `tools/core/harness.py`. No file under the main
   checkout was opened. No tree search was run.
-- The frozen subject stayed unchanged: the worktree still resolves to
-  `4b32b39b7`, `git diff --quiet HEAD -- tools` is clean, and the extraction
-  files are what was read and rerun.
+- The frozen subject stayed unchanged: the worktree still held the
+  repository as it stood on 2026-09-18, `git diff --quiet HEAD -- tools` is
+  clean, and the extraction files are what was read and rerun.
 - No messages were received from any agent during the review other than the
   commissioning task text; no delegation; no sub-agents; no interactive
   commands. Nothing was written outside the extraction folder (which was not
@@ -428,8 +427,8 @@ the ratio count/sqrt N is maximal; the suprema are 1.09 and 5.72. All held.
 ## (e) Dependencies
 
 Dependency reading used: `standing_rows.md` in the extraction, which
-reproduces the `collatz/standing.md` rows at `4b32b39b7`. The live ledger at
-verdict filing is outside the commissioned read set (see Limitations).
+reproduces the `collatz/standing.md` rows as of 2026-09-18. The live ledger
+at verdict filing is outside the commissioned read set (see Limitations).
 
 | Claim | Role in the proof | Status | Tier | Stale mark |
 |---|---|---|---|---|
@@ -492,8 +491,8 @@ frozen statement or the validity of the supplied proof.
 
 ## Verdict
 
-**refutation-failed.** Every clause of the L34 statement field at
-`4b32b39b7`, namely (a) membership at (10, 1, 12), (b) monotone divergence
+**refutation-failed.** Every clause of the L34 statement field as of
+2026-09-18, namely (a) membership at (10, 1, 12), (b) monotone divergence
 and constant itinerary of the ghost ray, (c) the model-theoretic no-go and
 its consequence sentences, and (d) the u-dependent robustness clause
 including the Theta_u(log N) count, the non-uniformity of constants and the
@@ -506,8 +505,8 @@ presentational or evidence-hygiene points and do not touch the mathematics.
 
 ## Limitations
 
-- Dependency standing was read from the frozen `standing_rows.md` at
-  `4b32b39b7`. The live `collatz/lemmas.md` / `collatz/standing.md` at
+- Dependency standing was read from the frozen `standing_rows.md` as of
+  2026-09-18. The live `collatz/lemmas.md` / `collatz/standing.md` at
   verdict filing are outside my commissioned read set; the grader or
   integrator should confirm that L32 and L33 still stand at tier 1 without a
   stale mark when this verdict is applied.

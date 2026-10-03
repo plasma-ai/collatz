@@ -2,8 +2,8 @@
 name: theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/refutation_review/grade
 title: Grade of the L12 whole-claim refutation-charge review
 desc: |
-  Grade of the L12 refutation-charge whole-claim review at subject revision
-  01e88d5a0 by a separately spawned fresh-context session (Claude Fable
+  Grade of the L12 refutation-charge whole-claim review as of 2026-09-18 by
+  a separately spawned fresh-context session (Claude Fable
   5.1): contract and independence checks (existence and identical/different
   exposures ruled immaterial), hand re-derivations of the odd branch and of
   Corollary B, a third-route brute enumeration, reruns of the author
@@ -25,7 +25,7 @@ assignment. Read for the grade: `wiki/verification.md` (Independence and
 the assignment; Exact subjects and durable evidence; Report contract;
 Independent routes and repeated review; Grading and claim standing; Audit
 checklist), `wiki/anatomy.md` "Tiers", the report, the extraction folder,
-the reviewer's work folder, and at revision `01e88d5a0` the L12 card, proof,
+the reviewer's work folder, and as of 2026-09-18 the L12 card, proof,
 evidence index and evidence program, `collatz/standing.md` (L12 row),
 `collatz/lemmas.md` (L12 row), `tools/core/harness.py` and
 `tools/core/maps.py`. The grader is not blind and may read the card.
@@ -35,8 +35,7 @@ evidence index and evidence program, `collatz/standing.md` (L12 row),
   reviewer: fresh-context session, Claude Fable 5.1). When filed, the
   record cites the report by its repository-relative path under the claim's
   `evidence/verify/`.
-- **Subject:** L12 at revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), paths
+- **Subject:** L12 as of 2026-09-18, paths
   `collatz/theory/g2_divergence/c1/L12_preimage_characterization/_index.md`
   (statement field), `_proof.md`, `evidence/_index.md`, `evidence/main.py`;
   standing row in `collatz/standing.md`. A read-only worktree at that
@@ -52,8 +51,8 @@ evidence index and evidence program, `collatz/standing.md` (L12 row),
 
 Under `wiki/verification.md` (Independence and the assignment) a PASS grade
 on a refutation-charge whole-claim review whose verdict is refutation-failed
-is the tier-1 acceptance. This grade is that acceptance for L12 at
-`01e88d5a0`. The card records tier 1 citing this grade and asserts none of
+is the tier-1 acceptance. This grade is that acceptance for L12 as of
+2026-09-18. The card records tier 1 citing this grade and asserts none of
 its own. Tier 2 is not asserted: no kernel proof exists, so the tier-2 law
 does not apply.
 
@@ -73,7 +72,7 @@ does not apply.
 | (e) Dependencies with the reading used | yes | none consumed; L14 classified mention-only from the frozen proof bytes; single reading, nothing pending |
 | Attacks | yes | "Attacks run", ten numbered |
 | Numbered findings | yes | five, each with severity and load-bearing status |
-| Dependency standing read | yes | table from `standing_rows.md` at 01e88d5a0 |
+| Dependency standing read | yes | table from `standing_rows.md` as of 2026-09-18 |
 | Verdict spelled in full | yes | "refutation-failed" |
 | Limitations | yes | six bullets |
 | Independence facts | yes | closing section |
@@ -81,16 +80,16 @@ does not apply.
 No part is missing. Headings are identifiable. The report is not void.
 
 Grader checks on the subject block's claims: the extracted `statement.md`
-is byte-identical to the card's `statement:` field at `01e88d5a0` (the
+is byte-identical to the card's `statement:` field as of 2026-09-18 (the
 reviewer could not make this comparison and disclosed it; it is resolved
 here). The card at that revision has no `**Conventions**` or `**Scope**`
 paragraph, so the extraction's "none found" note is correct. `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` in the extraction are identical
-to `git show 01e88d5a0:<path>`. `standing_rows.md` matches the L12 row of
-`collatz/standing.md` at that revision (proved, tier 0, no stale mark). No
-`evidence/verify/` folder exists under L12 at `01e88d5a0`, and the evidence
-index carries no sentence recounting an earlier review, so the extraction's
-cut is the one the law prescribes.
+to the committed files of 2026-09-18. `standing_rows.md` matches the L12
+row of `collatz/standing.md` at that revision (proved, tier 0, no stale
+mark). No `evidence/verify/` folder exists under L12 as of 2026-09-18, and
+the evidence index carries no sentence recounting an earlier review, so the
+extraction's cut is the one the law prescribes.
 
 ## (2) Independence check
 
@@ -113,9 +112,10 @@ cut is the one the law prescribes.
   Remark, the L14 mention) traces to the frozen proof page or evidence
   files, which are inside the extraction. No attack direction follows
   excluded material.
-- **Frozen subject unchanged.** Confirmed: the worktree HEAD is
-  `01e88d5a0`, `git status --short` is empty before and after grading, and
-  the three subject files match the commit.
+- **Frozen subject unchanged.** Confirmed: the worktree held the
+  repository as it stood on 2026-09-18, `git status --short` is empty
+  before and after grading, and the three subject files match the
+  committed ones.
 - **Interpreter.** The reviewer used `python3` 3.13.12 with `PYTHONPATH`
   set to the worktree so `tools` resolved to the frozen copy; the grader
   did the same and confirmed `tools.__file__` under the worktree.
@@ -185,7 +185,7 @@ Corollary B use only the definition of C and integer arithmetic.
 `depends_on: []` is correct. No premise row exists to read at filing;
 nothing is pending.
 
-**Verdict warranted.** The statement field of L12 at `01e88d5a0` is true
+**Verdict warranted.** The statement field of L12 as of 2026-09-18 is true
 for every m in Z_{>=1}, the supplied proof is complete, the evidence
 re-executes green from the frozen bytes, and the reviewer's attacks are
 serious (an independent route covering all m by residue certificate plus

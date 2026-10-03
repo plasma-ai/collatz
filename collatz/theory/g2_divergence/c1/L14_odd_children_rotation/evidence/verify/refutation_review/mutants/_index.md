@@ -1,11 +1,11 @@
 ---
 name: theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review/mutants
 desc: |
-  L14's twelve planted controls: copies of the frozen evidence main.py at
-  4b32b39b7, each with one line changed, with the reviewer's quick-mode
-  transcript -- child formula shifted, exponent parity swapped, cycle
-  multiplier 10 and 2, J(D) one level off each way, O-test residue 2,
-  valuation identity off by one, rotation constant 3, equidistribution
+  L14's twelve planted controls: copies of the frozen evidence main.py as
+  of 2026-09-18, each with one line changed, with the reviewer's
+  quick-mode transcript -- child formula shifted, exponent parity swapped,
+  cycle multiplier 10 and 2, J(D) one level off each way, O-test residue
+  2, valuation identity off by one, rotation constant 3, equidistribution
   window doubled, conjugation sign flipped, even v accepted by brute
   force; ten caught (exit 1), two uncaught (exit 0) for reasons the report
   proves.
@@ -71,7 +71,7 @@ updated: 2026-09-18T22:10:39Z
 
 The twelve planted controls of the report's attack 8, filed as the mutated
 copies the reviewer ran: each `<name>.py` is the frozen author evidence
-`main.py` at `4b32b39b7` with one line changed, and `<name>.out` is the
+`main.py` as of 2026-09-18 with one line changed, and `<name>.out` is the
 reviewer's quick-mode transcript of it. From the repository root, with `E`
 the evidence folder and `W` the record folder:
 
@@ -111,5 +111,5 @@ the repository root under Python 3.13: exit codes as tabled and transcripts
 byte-identical to the filed ones, except that `m5_J_minus_1.out`'s three
 traceback lines name the script by the path it ran from, written in the
 filed transcript as `<record folder>/mutants/m5_J_minus_1.py`. Each copy
-was diffed against `git show 4b32b39b7:<path>` of `main.py` and differs in
-the one line tabled.
+was diffed against `main.py` as it stood on 2026-09-18 and differs in the
+one line tabled.

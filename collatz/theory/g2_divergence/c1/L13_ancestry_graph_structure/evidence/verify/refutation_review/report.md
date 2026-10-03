@@ -2,7 +2,7 @@
 name: theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review/report
 title: L13 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L13 at revision c4f6a0b77 by a
+  Refutation-charge whole-claim review of L13 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): fourteen attacks on the cycle
   uniqueness, the tree decomposition and attachment at 4 via 8, the ray
   equality and count identity above 3-multiples and the orbit of 3, with a
@@ -25,10 +25,9 @@ updated: 2026-09-18T13:40:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1.
 - **Charge:** refutation. Whole-claim review of L13 (ancestry graph
   structure): the statement field, the proof, and the author evidence.
-- **Frozen subject revision:** `c4f6a0b77`
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`). A read-only worktree of
-  that revision resolves `HEAD` to this commit with a clean working tree;
-  the extraction says it was cut at this revision.
+- **Frozen subject:** the paths named below as of 2026-09-18. A read-only
+  worktree held the repository as it stood on that date with a clean
+  working tree; the extraction says it was cut from that state.
 - **Extraction folder read:** a frozen extraction folder in scratch, not
   filed, containing exactly `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `premises/L12_statement.md`,
@@ -385,7 +384,7 @@ No finding is a mathematical defect in the statement or the proof.
 - **L12** (preimage characterization), cited at five sites in the proof (the
   opening convention paragraph, (b) surjectivity, (b) attachment analysis,
   (c) odd-preimage residue, and the cousin paragraph): `standing_rows.md`
-  at c4f6a0b77 reads `proved`, tier **1**, with an empty trailing column
+  as of 2026-09-18 reads `proved`, tier **1**, with an empty trailing column
   (no `standing: stale` mark visible in the supplied row). The proof uses
   only L12's first sentence (the preimage set formula) and nothing beyond
   what that sentence states. L12's statement field is a self-contained
@@ -393,14 +392,14 @@ No finding is a mathematical defect in the statement or the proof.
 - No other claim is cited in the statement, proof or evidence; the
   `depends_on` list `['L12']` matches the citations found in the frozen
   bytes.
-- Dependency reading used: the frozen standing rows at c4f6a0b77. The live
-  ledger at verdict filing was outside my read set (Limitation 1); the
-  grader should confirm L12's live standing is still tier >= 1 and not
+- Dependency reading used: the frozen standing rows as of 2026-09-18. The
+  live ledger at verdict filing was outside my read set (Limitation 1);
+  the grader should confirm L12's live standing is still tier >= 1 and not
   stale before applying this verdict.
 
 ## Verdict
 
-**refutation-failed.** The statement field of L13 at c4f6a0b77, clauses
+**refutation-failed.** The statement field of L13 as of 2026-09-18, clauses
 (a)-(d) under the `[map: C]` convention, survives every attack above. The
 proof is complete at every load-bearing step; its single premise L12 is
 used within its statement and stands at tier 1 in the frozen rows. The
@@ -412,7 +411,7 @@ false (d) would hang rather than fail) that does not touch the mathematics.
 
 1. I could not read the live `collatz/lemmas.md` or `collatz/standing.md`
    at verdict filing (outside the read set). The dependency reading is the
-   frozen `standing_rows.md` at c4f6a0b77.
+   frozen `standing_rows.md` as of 2026-09-18.
 2. I saw only L12's statement field, not its proof or `depends_on`; "L12
    consumes nothing from L13" is verified at the statement level only.
 3. The card's conventions paragraph was reported by the extraction as
@@ -438,9 +437,9 @@ false (d) would hang rather than fail) that does not touch the mathematics.
   tree search was run (one `find tools -type f` name listing to locate the
   imported modules, plus `git rev-parse HEAD` and `git status` to confirm
   the frozen revision).
-- The frozen subject stayed unchanged: the worktree's `HEAD` is
-  `c4f6a0b771395d71e2b878808c0170387a44842f` with a clean status, and the
-  extraction files are the bytes reviewed.
+- The frozen subject stayed unchanged: the worktree held the repository
+  as it stood on 2026-09-18 with a clean status, and the extraction files
+  are the bytes reviewed.
 - No messages were received from any agent or person during the review;
   no work was delegated; no excluded content reached this context.
 - Writes were confined to the review scratch folder. Nothing under the

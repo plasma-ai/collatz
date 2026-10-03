@@ -1,31 +1,30 @@
 ---
 name: theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L34 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refutation-failed;
-  five findings, none load-bearing, none applied) and the separate
-  grader's grade (PASS; the tier-1 acceptance, under three conditions),
-  both by fresh-context sessions identified by role and model, with the
-  reviewer's program, eight planted controls and outputs, and the
-  grader's spot check; the record L34's tier 1 cites.
+  Independent refutation-charge whole-claim review of L34 as of
+  2026-09-18T14:25:53Z: the reviewer's report (verdict
+  refutation-failed; five findings, none load-bearing, none applied)
+  and the separate grader's grade (PASS; the tier-1 acceptance, under
+  three conditions), both by fresh-context sessions identified by role
+  and model, with the reviewer's program, eight planted controls and
+  outputs, and the grader's spot check; the record L34's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T21:15:24Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T01:59:45Z
 ---
 
 # theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review
 
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/grade|grade]]: Grade of the L34 refutation-charge whole-claim review at revision
-4b32b39b7 by a separate fresh-context session (Claude Fable 5.1):
-contract and independence checks, the part-(a) budgets at every N to
-10^7 and the non-uniformity argument re-derived, reruns of the author
-evidence and the reviewer's leg, the planted-control diffs verified and
-P5 rerun, the grader's spot check and the live dependency reading; grade
-PASS, verdict refutation-failed warranted, tier 1 asserted with three
-conditions.
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/grade|grade]]: Grade of the L34 refutation-charge whole-claim review as of 2026-09-18
+by a separate fresh-context session (Claude Fable 5.1): contract and
+independence checks, the part-(a) budgets at every N to 10^7 and the
+non-uniformity argument re-derived, reruns of the author evidence and
+the reviewer's leg, the planted-control diffs verified and P5 rerun, the
+grader's spot check and the live dependency reading; grade PASS, verdict
+refutation-failed warranted, tier 1 asserted with three conditions.
 
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/grader_spotcheck.out|grader_spotcheck.out]]: ...
 
@@ -35,18 +34,19 @@ conditions.
 
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/independent_checks.py|independent_checks.py]]: ...
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/planted/_index|planted/]]: The reviewer's eight planted controls for L34 at 4b32b39b7: main_P1.py to
-main_P8.py, each a full copy of the author's evidence/main.py with one
-line changed, and out_P1.txt to out_P8.txt, their outputs with --quick;
-seven fail as they should and P5 (part-(a) ghost budget lowered from
-9 sqrt N to 1 sqrt N) still passes, the reviewer's Finding 3.
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/planted/_index|planted/]]: The reviewer's eight planted controls for L34 as of 2026-09-18:
+main_P1.py to main_P8.py, each a full copy of the author's
+evidence/main.py with one line changed, and out_P1.txt to out_P8.txt,
+their outputs with --quick; seven fail as they should and P5 (part-(a)
+ghost budget lowered from 9 sqrt N to 1 sqrt N) still passes, the
+reviewer's Finding 3.
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/planted_controls|planted_controls]]: The reviewer's planted-controls record for L34 at 4b32b39b7: for each
-of the eight one-line mutations of a copy of the author's
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/planted_controls|planted_controls]]: The reviewer's planted-controls record for L34 as of 2026-09-18: for
+each of the eight one-line mutations of a copy of the author's
 evidence/main.py (P1 to P8), the changed line before and after, the exit
 code and the failing checks; P5 exits 0 (Finding 3).
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L34 at revision 4b32b39b7 by a
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L34 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the part-(a) budgets by the
 certificate route and at every jump point to 10^40, Ax3 brute-forced from
 the integer orbits without Lemma M, part (d)'s count and non-uniformity
@@ -56,8 +56,7 @@ verdict refutation-failed, five findings, none load-bearing.
 
 ***
 
-**Subject.** L34 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L34 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence/_index.md` (the
 card carries no Conventions or Scope paragraph), `_proof.md`,
@@ -66,19 +65,19 @@ of `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
 `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md`
 and, flagged as undeclared and proof-cited, of
 `collatz/theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index.md`;
-and the L32, L33 and L35 rows of `collatz/standing.md` at `4b32b39b7`.
-Also read, in a read-only worktree at that revision: `wiki/verification.md`
-(whole page), the Tiers section of `wiki/anatomy.md`, `tools/__init__.py`
-and `tools/core/harness.py` (the only `tools` symbols the evidence
-imports). The grader diffed the extraction's `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` against
-`git show 4b32b39b7:<path>` (byte-identical), the statement body against
+and the L32, L33 and L35 rows of `collatz/standing.md` as of
+2026-09-18T14:25:53Z. Also read, in a read-only worktree at that revision:
+`wiki/verification.md` (whole page), the Tiers section of `wiki/anatomy.md`,
+`tools/__init__.py` and `tools/core/harness.py` (the only `tools` symbols
+the evidence imports). The grader diffed the extraction's `_proof.md`,
+`evidence/_index.md` and `evidence/main.py` against the committed files of
+2026-09-18T14:25:53Z (byte-identical), the statement body against
 the card's `statement:` field and the standing rows against
-`collatz/standing.md` at that revision. The extraction is not retained,
-the subject being `git show 4b32b39b7:<path>`. No `evidence/verify/`
-existed at that revision and the evidence index recounted no earlier
-review. The reviewer did not read the card body (Significance, the
-witness and robustness paragraphs, How to verify, Standing, Roadmap, the
+`collatz/standing.md` as of that date. The extraction is not retained; the
+subject is the named paths as they stood on 2026-09-18T14:25:53Z. No
+`evidence/verify/` existed on that date and the evidence index recounted
+no earlier review. The reviewer did not read the card body (Significance,
+the witness and robustness paragraphs, How to verify, Standing, Roadmap, the
 front-matter tier), any other card, any research page, any review or
 grade, `collatz/lemmas.md` or the live ledger, and ran no tree search.
 
@@ -177,31 +176,31 @@ count). It reproduced 3,689 by a third route (an oversized fixed run of
 (1, 1, 0) budgets at every integer N in [1, 10^6], and agreed with the
 classification of all five findings. Grade **PASS**, the verdict
 **refutation-failed** warranted: the tier-1 acceptance of the whole
-statement at `4b32b39b7`, applying to the statement field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` as they stand at
-`4b32b39b7`, under the three conditions below. No tier 2: L34 has no Lean
-declaration and this was not a fidelity audit.
+statement as of 2026-09-18T14:25:53Z, applying to the statement field,
+`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, under the three conditions below. No tier 2: L34 has
+no Lean declaration and this was not a fidelity audit.
 
 **Conditions.** The grade's three conditions and their standing at this
 filing:
 
 1. Dependency standing at filing: L32 and L33 must still stand at tier 1
    with no `standing: stale` mark in the live ledger when the acceptance
-   is filed (true at the grader's live reading, `13fd3be16`). Met: the
-   live ledger at this filing reads L32 proved, tier 1, no stale mark and
-   L33 proved, tier 1, no stale mark (below). If either later falls to
-   tier 0 for want of a retained record rather than by refutation, this
-   acceptance stays in force and the card discloses the premise's live
-   standing.
+   is filed (true at the grader's live reading of 2026-09-18T19:46:23Z).
+   Met: the live ledger at this filing reads L32 proved, tier 1, no stale
+   mark and L33 proved, tier 1, no stale mark (below). If either later
+   falls to tier 0 for want of a retained record rather than by
+   refutation, this acceptance stays in force and the card discloses the
+   premise's live standing.
 2. Durable record: this folder, holding the report, the reviewer's
    independent leg (`independent_checks.py`, its output and the
    planted-controls record with the eight copies and their outputs) and
-   the grade, identifying the subject by revision `4b32b39b7` and
-   repository-relative paths, with no per-file hashes, machine-local
-   scratch paths replaced by repository-relative ones, and reviewer and
-   grader named by role and model only. Met; `grader_spotcheck.py` and
-   its output are retained beside the grade as the grader's spot check,
-   not one of the review's legs.
+   the grade, identifying the subject by date (2026-09-18T14:25:53Z)
+   and repository-relative paths, with no per-file hashes,
+   machine-local scratch paths replaced by repository-relative ones,
+   and reviewer and grader named by role and model only. Met;
+   `grader_spotcheck.py` and its output are retained beside the grade
+   as the grader's spot check, not one of the review's legs.
 3. Card reconciliation in the same change: the card's Standing records
    tier 1 citing this grade and the reviewer's verdict by role, the
    paragraph describing the earlier unfiled review and the Roadmap item
@@ -216,19 +215,20 @@ an edit to a reviewed byte to be disclosed on the card's standing line
 when made, or reviewed on its own.
 
 **Dependency rows.** As read: the report read the L32, L33 and L35 rows
-of `collatz/standing.md` at `4b32b39b7`, L32 proved, tier 1, no stale
-mark; L33 proved, tier 1, no stale mark; L35 proved, tier 0, no stale
-mark. L32 is definitional for the class A, Ax1-Ax3, count, V_k,
-count(w, N), sigma and the dip statistic (well-defined without L32's
-theorems) and load-bearing in part (c) for "(i)-(ii) hold in S*"; L33's
-Lemma M with j = 1, b = +1 is load-bearing in the Ax3 budgets of parts
-(a) and (d); L35 is cited only in the proof's Honesty notes, is not in
-`depends_on`, carries no step of (a)-(d), and would be circular if it
-did, its own `depends_on` listing L34. The `depends_on` list [L32, L33]
-matches the rows the frozen bytes consume. As live: the reviewer could
-not read the live ledger and said so; the grader read the main checkout
-at `13fd3be16`, L32 and L33 proved, tier 1, no stale mark. The live
-ledger at this filing reads the same rows, with the records at
+of `collatz/standing.md` as of 2026-09-18T14:25:53Z, L32 proved, tier
+1, no stale mark; L33 proved, tier 1, no stale mark; L35 proved, tier
+0, no stale mark. L32 is definitional for the class A, Ax1-Ax3, count,
+V_k, count(w, N), sigma and the dip statistic (well-defined without
+L32's theorems) and load-bearing in part (c) for "(i)-(ii) hold in S*";
+L33's Lemma M with j = 1, b = +1 is load-bearing in the Ax3 budgets of
+parts (a) and (d); L35 is cited only in the proof's Honesty notes, is
+not in `depends_on`, carries no step of (a)-(d), and would be circular
+if it did, its own `depends_on` listing L34. The `depends_on` list
+[L32, L33] matches the rows the frozen bytes consume. As live: the
+reviewer could not read the live ledger and said so; the grader read
+the main checkout as of 2026-09-18T19:46:23Z, L32 and L33 proved, tier
+1, no stale mark. The live ledger at this filing reads the same rows,
+with the records at
 `collatz/theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/`
 and
 `collatz/theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review/`,
@@ -243,9 +243,13 @@ says what their later standing does to this acceptance.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` are the reviewed bytes:
-`git diff 4b32b39b7 HEAD -- collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence`
-was empty before this filing, and this filing leaves every one of them
-byte-identical to `4b32b39b7`. It changes the card's `tier:` line,
+before this filing the folder
+`collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence` was unchanged
+since 2026-09-18T14:25:53Z, and this filing leaves every one of them
+byte-identical to their text of that date (on 2026-10-03 the statement
+field, `evidence/main.py` and the prose of `evidence/_index.md` were
+still that text, and `_proof.md` differed from it only by a separator
+line added later). It changes the card's `tier:` line,
 `updated:` stamp and body (Standing and Roadmap), adds the
 `evidence/verify/` pages and this folder, and adds the `verify/` index
 row and a new `updated:` stamp to `evidence/_index.md`; `_proof.md` is
@@ -267,7 +271,8 @@ words and the dip recurrence and drift on five zeros-first words; and
 non-uniformity exhibited at the proof's own N on 0^7 1^12, 0^31 1^53 and
 0^389 1^665. It exits 0 only when every check passes. `planted/` holds
 the eight planted controls `main_P1.py` to `main_P8.py`, each a full copy
-of the author's `evidence/main.py` at `4b32b39b7` with one line changed
+of the author's `evidence/main.py` as of 2026-09-18T14:25:53Z with one
+line changed
 (`diff collatz/theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/main.py $W/planted/main_P<n>.py`
 shows the mutation; `planted_controls.md` lists each changed line with
 its exit code and failing checks): P1 weakens the rational bound on e to
@@ -332,42 +337,42 @@ legs under `python3` (Python 3.13) and under the repository `.venv`
 captures and the exit codes above; the captures show what the legs print
 and carry no weight of their own. The reviewer's unmodified copy of
 `main.py`, against which the grader diffed the controls, is not filed: it
-is identical to the committed `evidence/main.py` at `4b32b39b7` (checked
-again at filing).
+is identical to the committed `evidence/main.py` as of 2026-09-18T14:25:53Z
+(checked again at filing).
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement (parts (a)-(d) with the map bracket), the proof
-and the author evidence as written at `4b32b39b7`, under the full report
-contract: restatement, a checklist with every mode and pattern given a
-verdict (including the Collatz-specific 2-adic item), three re-derived
-weakest steps (the Ax3 integer part, the non-uniformity argument, the
-logical form of (c)), the strongest attack (whether the actual ghost
-counts of zeros-first words with r near 1 stay within a fixed multiple of
-sqrt N; they do not, so the non-uniformity sentence stands), the
-dependency reading, and eleven attacks with a runnable leg and eight
-planted controls. The grade's PASS is the tier-1 acceptance of the whole
-statement. It reads no research or door page and does not audit L32's or
-L33's proofs or evidence, taken at their recorded tier 1 (the Terras
-bijection check confirms the one Lemma M consequence the proof uses, but
-is not a review of L33). All machine legs are finite (Ax3 brute force to
-N = 16,384 and k <= 7; jump points to 10^40 and 10^30; recurrences over
-200-1,000 blocks per word; the 0^389 1^665 breach over 1,200 blocks as a
-lower bound); the all-N content rests on the proof, re-derived in the
-report's parts (c) and (d) and the grade's section 3. The reviewer's
-informational figure "first breaching N = 8" for 0^7 1^12 was not
-rechecked by the grader. Tier 2 is not in reach: no Lean declaration
-exists for L34.
+and the author evidence as written on 2026-09-18T14:25:53Z, under the
+full report contract: restatement, a checklist with every mode and
+pattern given a verdict (including the Collatz-specific 2-adic item),
+three re-derived weakest steps (the Ax3 integer part, the non-uniformity
+argument, the logical form of (c)), the strongest attack (whether the
+actual ghost counts of zeros-first words with r near 1 stay within a
+fixed multiple of sqrt N; they do not, so the non-uniformity sentence
+stands), the dependency reading, and eleven attacks with a runnable leg
+and eight planted controls. The grade's PASS is the tier-1 acceptance of
+the whole statement. It reads no research or door page and does not audit
+L32's or L33's proofs or evidence, taken at their recorded tier 1 (the
+Terras bijection check confirms the one Lemma M consequence the proof
+uses, but is not a review of L33). All machine legs are finite (Ax3 brute
+force to N = 16,384 and k <= 7; jump points to 10^40 and 10^30;
+recurrences over 200-1,000 blocks per word; the 0^389 1^665 breach over
+1,200 blocks as a lower bound); the all-N content rests on the proof,
+re-derived in the report's parts (c) and (d) and the grade's section 3.
+The reviewer's informational figure "first breaching N = 8" for 0^7 1^12
+was not rechecked by the grader. Tier 2 is not in reach: no Lean
+declaration exists for L34.
 
 **Filing edits.** `report.md`, `grade.md` and `planted_controls.md` are
 the reviewer's and the grader's texts with wiki front matter prepended,
 each `title` its own heading. Inside the report's Subject block, the
-frozen-revision item names the review worktree neutrally ("the read-only
+frozen-subject item names the review worktree neutrally ("the read-only
 review worktree") in place of its path; the extraction item describes the
 extraction folder ("a frozen extraction folder in scratch (not filed; the
-subject is `git show 4b32b39b7:<path>`)") instead of locating it; the
-code-location item names this folder by repository path in place of the
-reviewer's scratch `work/` folder, gives the rerun line from the
-repository root, and writes the review worktree as `<worktree>` in the
+subject is the paths below as they stood on 2026-09-18)") instead of
+locating it; the code-location item names this folder by repository path in
+place of the reviewer's scratch `work/` folder, gives the rerun line from
+the repository root, and writes the review worktree as `<worktree>` in the
 author's rerun line, adding a parenthesis glossing it and naming the
 committed path of the same program; the second Independence item says
 "the main checkout" in place of its path; and the last Independence item

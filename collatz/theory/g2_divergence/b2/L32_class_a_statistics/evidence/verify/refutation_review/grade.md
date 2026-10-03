@@ -2,8 +2,8 @@
 name: theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review/grade
 title: 'Grade: L32 (class-A statistics), refutation-charge whole-claim review'
 desc: |
-  Grade of the L32 refutation-charge whole-claim review at subject revision
-  01e88d5a0 by a separately spawned fresh-context session (Claude Fable 5.1):
+  Grade of the L32 refutation-charge whole-claim review as of 2026-09-18 by a
+  separately spawned fresh-context session (Claude Fable 5.1):
   contract and independence checks with the content test, re-derivations of
   the heavy-word count bound, the covering claim and the part (ii)
   bookkeeping by the grader's own exact arithmetic, reruns of the author
@@ -27,9 +27,9 @@ updated: 2026-09-18T11:30:00Z
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**), with its programs beside it (under `work/` at
   grading time; filed flat in that folder).
-- **Subject:** revision `01e88d5a0` (`01e88d5a0095d98557da460abc3b43cf79eda510`),
-  read from a read-only worktree of that revision
-  (HEAD confirmed, working tree clean). Paths:
+- **Subject:** the paths below as of 2026-09-18, read from a
+  read-only worktree of the repository as it stood on that date
+  (working tree clean). Paths:
   `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md`
   (statement field), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`; L32's row of `collatz/standing.md`. No
@@ -104,7 +104,7 @@ rational upper bound on e^(1/200)).
   `evidence/verify/`, reviews or grades; no tree search; no messages; no
   delegation. Its identification is by role and model only.
 - Content test: I grepped the report for material that exists only in the
-  excluded card text at `01e88d5a0` (Hoeffding, L33/L34/L49, Lemma M, the
+  excluded card text as of 2026-09-18 (Hoeffding, L33/L34/L49, Lemma M, the
   unretained earlier review's depth-600 and 13625-counterexample figures, the
   door names, the (1, 1, 3) constants). None appears. Everything the report
   uses is in the frozen proof, the evidence, the extraction's standing row,
@@ -113,9 +113,9 @@ rational upper bound on e^(1/200)).
   count(w, N) is within 1 of N 2^(-k)); they differ from the card's (1, 1, 3)
   only by taking a tighter valid C2, and neither figure is a claim surface.
 - Subject integrity: I confirmed the extraction's `_proof.md`,
-  `evidence/main.py` and `evidence/_index.md` are byte-identical to the blobs
-  at `01e88d5a0` (`git show | diff -q`), and that the extraction's statement
-  text equals the card's statement field.
+  `evidence/main.py` and `evidence/_index.md` are byte-identical to the
+  committed files of 2026-09-18 (`diff -q`), and that the extraction's
+  statement text equals the card's statement field.
 - No exposure to rule on.
 
 ## (3) Mathematical check (not on trust)
@@ -187,7 +187,7 @@ every depth checked). **PASS.**
    the report, this grade, and the reviewer's programs from `work/`
    (`independent_checks.py`, `sweep_power.py`, `probe_genuine_t.py`,
    `plant_a.py` .. `plant_f.py`) with their rerun instructions. The record
-   identifies its subject by revision `01e88d5a0` and the repository-relative
+   identifies its subject by date (2026-09-18) and the repository-relative
    paths above, per convention 9. The report and this grade already carry no
    names of people, seats, sessions or harnesses.
 2. The card records tier 1 citing this grade and asserts no tier of its own;
