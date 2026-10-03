@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T22:36:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-03T05:59:15Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence
@@ -18,6 +18,11 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/_index|..]]
 
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/main.py|main.py]]: ...
+
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify/_index|verify/]]: Records of the lead's first blind review, dated 2026-10-03: the
+independent reviewer's record, which gives every statement of the
+route a verdict, and the distinct grader's grade, which re-derives
+each verdict, rules on the corrections and states the outcome.
 
 ***
 

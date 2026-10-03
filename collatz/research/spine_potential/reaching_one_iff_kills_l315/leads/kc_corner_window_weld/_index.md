@@ -6,13 +6,14 @@ desc: |
   door's no-integral-closure demand there — x_w = c_w/Delta is the
   composed shortcut fixed point, verified exactly through p <= 12. So
   G0's mechanism walls filter every universal K_C pose (the survivor
-  spec transfers verbatim), and partial K_C theorems land at the
-  one-defect novelty threshold: uniform in m, K unbounded.
-  Identification, not warrant.
+  spec transfers verbatim), and partial K_C theorems land beyond
+  Hercher's m <= 91, where uniform-in-m exclusions with K unbounded
+  are one shape. Identification, not warrant.
 tags: []
 sources: []
 research_state: ready
-review_status: unreviewed
+review_status: reviewed
+last_reviewed: 2026-10-03
 created: 2026-08-05T22:36:50Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -30,7 +31,7 @@ T-iteration; and the twin sign control at deposit -1 realizes
 
 ***
 
-**Status: open; tier 0.** The weld itself is definitional — a
+The weld itself is definitional — a
 coordinate identification, exact on its finite support (evidence
 below) — and everything it transfers is consumed at its recorded
 rung. No tier motion is implied for \(K_C\) itself in either
@@ -68,9 +69,14 @@ coupling-faithfulness proposition ties the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|full-modulus
 lead]]'s block congruence
 \(\sum_j 2^{F_j}u^{I_j-1}(u^{k_j}-1)\equiv0\pmod\Delta\) to
-\(-3^{-K}S(w)\bmod\Delta\) exactly. Hence **\(K_C\) at cell
-\((p,k)\) IS G0's "no integral closure at that cell"**, and the
-corner cell itself (\(A-K=120287136981023372109\),
+\(-3^{-K}S(w)\bmod\Delta\) exactly. Hence **\(K_C\) at a cell
+\((p,k)\) with \(p\ne2k\) IS G0's "no integral closure at that
+cell"**; at the cells \((2r,r)\) the door's closure set is exactly
+the two trivial rotations, with seeds 1 and 2 — the product identity
+\(\prod_i(1+1/(3x_i))=2^{2r}/3^r=(4/3)^r\) over the \(r\) odd
+elements of a closure forces every \(x_i=1\) — which \(K_C\)
+exempts, so there \(K_C\) reads "no nontrivial integral closure".
+The corner cell itself (\(A-K=120287136981023372109\),
 \(\log_2\Delta\approx3.26\times10^{20}\)) is one specific cell
 inside \(K_C\)'s quantifier domain — the cell where the corpus's
 recorded obstructions are densest.
@@ -90,13 +96,16 @@ both fronts spend).
 A universal \(K_C\) instrument must in particular decide the
 \(m=92\) corner cell. By modus tollens, every genre the corner
 door has proved information-free or collapsed at that cell is dead
-as a universal \(K_C\) pose. The mechanism walls transfer, each
-consumed at its recorded rung:
+as a universal \(K_C\) pose. Four mechanism walls transfer,
+each consumed at its recorded rung; the function-field fence
+transfers only to one pose shape:
 
 - **Phase-blind functionals** —
-  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative_phase_wall]],
-  tier 1: the carry set occupies \(<2^{A-74}<\Delta\) residues, so
-  hit and avoiding phases coexist with any phase-blind summary fixed.
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative_phase_wall]]
+  (a door page, carrying no claim tier; its filed record's verdict:
+  refutation-failed): the carry set occupies \(<2^{A-74}<\Delta\)
+  residues, so hit and avoiding phases coexist with any phase-blind
+  summary fixed.
 - **Local reads** —
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/padic_depth_wall|padic_depth_wall]]
   and the door's seventh amendment, tier 0: every invertible local
@@ -116,12 +125,16 @@ consumed at its recorded rung:
   collapses to combinations of \(\{2^{A(V)}z,3^{K(V)}y\}\) and
   carries no arithmetic about \(\Delta\).
 - **Ring-generic mechanisms** — the function-field fence on
-  [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path]],
-  tier 0: transcribe \(2\to t\), \(3\to1+t\); any argument valid
-  verbatim over \(\mathbb F_2[t]\) is pre-killed by the committed
-  witnesses at the cells \((K,A)=(2^k-1,\,2(2^k-1))\), so a pose must
-  name the archimedean, char-0 p-adic, or torsion-smallness place it
-  consumes.
+  [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|s_unit_ascent_path]]
+  pre-kills a \(K_C\) pose routed through link 8's gcd shape, a bound
+  \(\log\gcd(c_w,\Delta)\le\varepsilon A\): its committed witnesses at
+  the cells \((K,A)=(2^k-1,2(2^k-1))\) have
+  \(\deg\gcd(\rho_t,\Delta_t)\ge A/2\) and are not closures. The
+  transcribed \(K_C\) itself, \(\Delta_t\nmid\rho_t(w)\), holds at
+  every cell with \(A>K\), since \(\deg\rho_t(w)\le A-1<A=\deg\Delta_t\);
+  so the fence is not a filter on \(K_C\) poses in general, and any
+  \(K_C\) pose must name the archimedean near-cancellation
+  \(2^A\approx3^K\) it consumes, which \(\mathbb F_2[t]\) lacks.
 
 Behind the local walls stand the L526 tree's standing tier-0
 blindness rows, read live:
@@ -162,18 +175,22 @@ held on [[library/collatz_cycles|the collatz cycles shelf]]
 and consumed in-tree through the
 [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]]/[[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]
 chain (L119 tier 0). So \(K_C\) stands proved on every cell with
-\(k\le91\), and a bounded-\(k\) scan filed as a \(K_C\) partial is a
-false-novelty defect in exactly the sense defined by the
+\(k\le91\), and a bounded-\(k\) scan filed as a \(K_C\) partial is
+published ground, and filing it as new would be a novelty defect; the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/one_defect_uck_rung/_index|one_defect_uck_rung
-route]].
+route]] marks the same boundary when it says published exclusions
+cover every \(K\le91\) scan.
 
-That route's novelty threshold is exact — **uniform in \(m\) with
-\(K\) unbounded** — and it is precisely the shape of a genuinely new
-partial \(K_C\) theorem. The route's posed theorem is the named
-first instance: the bottom-band rung, the first uniform-in-m
-exclusion on a primitive word family, in the route's own words (the
-L372 Christoffel-necklace shell is a different object; the route's
-page distinguishes its cell-general comb family from that shell).
+A genuinely new partial \(K_C\) theorem must reach beyond published
+ground, that is, beyond Hercher's \(m\le91\) and the Simons–de Weger
+entry bound on \(K\). One shape is an exclusion uniform in \(m\) with
+\(K\) unbounded — the scope the route's theorem states for its
+one-defect family ("uniformly over all the displayed parameters, with
+K unbounded"; L717); another is a fixed-cell family exclusion such as
+L573's at the corner cell (\(m=92\), \(K\) fixed); the L372 area-1
+shell at convergent cells is a third, on a different word family and
+at convergent cells only. The route claims no novelty relative to the
+literature and no new comb exclusion.
 The registry runs both ways: a partial result on the sufficiency
 ladder's cycle clause has a named G0 landing site, and G0's
 uniform-in-\(m\) exclusions are partial \(K_C\) theorems on the
@@ -194,7 +211,8 @@ prevents provably dead poses, in both directions.
 
 **Rung, stated plainly.** The weld is definitional, exact on its
 committed finite support. Transferred fences at their recorded
-rungs: relative_phase_wall and L5/L118/L167 tier 0; the door
+rungs: L5/L118/L167 tier 0 and relative_phase_wall at its filed
+record's verdict, refutation-failed; the door
 amendments, carry_collapse's kill test, the full-modulus
 reformulation, and the function-field fence tier 0, author-recorded
 with runnable witnesses. Lemma H rides L260(T1)/(T2) (tier 0) at
@@ -213,12 +231,15 @@ stated classes, exact and stdlib. (ii) Transcribe \(K_C\) through
 the function-field fence (\(2\to t\), \(3\to1+t\): carry
 \(\rho_t\), conductor \(\Delta_t=t^A+(1+t)^K\)) and decide the
 analog at the \((2^k-1,\,2(2^k-1))\) witness cells in exact
-GF(2) arithmetic. Either outcome of (ii) is a binding filter line
-for this page: an analog failure extends the ring-generic
-pre-kill to \(K_C\) verbatim; an analog survival localizes which
-wall a \(K_C\) pose escapes and why. Both legs are exact stdlib
-computations at committed small cells — the fence's evidence
-already carries the cell family.
+GF(2) arithmetic. (ii) is decided without computation: at every
+cell with \(A>K\), \(\deg\rho_t(w)\le A-1<A=\deg\Delta_t\), so
+\(\Delta_t\nmid\rho_t(w)\) for every word — the analog of \(K_C\)
+survives, confirmed exhaustively at \((3,6)\) and \((7,14)\) and on
+the pinned \((15,30)\) witness. The fence therefore localizes the
+place a \(K_C\) pose must consume, the archimedean near-cancellation
+\(2^A\approx3^K\) absent over \(\mathbb F_2[t]\), rather than
+pre-killing \(K_C\) poses. Leg (i) remains an exact stdlib
+classification.
 
 ## Evidence
 
@@ -231,3 +252,48 @@ with realizer set \(\{1,2\}\), each closing under \(T\)-iteration
 along its own word; twin deposit \(-1\) realizing \(\{5,7,10\}\).
 Finite consistency support for a definitional identity — nothing
 here proves \(K_C\) or promotes a tier.
+
+## Current review
+
+The page as it stood on 2026-10-03 was reviewed blind, from an
+extraction of this page and its evidence index kept outside the
+repository, by an independent reviewer charged with refutation and
+then by a distinct grader; this is the lead's first review, and the
+records are
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify/review|review]]
+and
+[[research/spine_potential/reaching_one_iff_kills_l315/leads/kc_corner_window_weld/evidence/verify/review_grade|review_grade]],
+whose outcome is review status reviewed and research state ready.
+Refutation-failed: the identification of \(K_C\) at a cell with G0's
+closure demand there, at every cell \((p,k)\) with \(p\ne2k\); the
+finite support through \(p\le12\); Lemma H; the coupling unit; four
+of the five transferred walls (phase-blind functionals, local reads,
+normalized-kernel aggregates and \(S\)-degree \(\le1\) carry forms);
+the covering step \(m\le k\); the Hercher landing on every cell with
+\(k\le91\), conditional on Hercher's Theorem 23 as published; and the
+sentence that the registry runs both ways. Refuted-as-stated: the
+identification at the trivial cells \((2r,r)\), where the two trivial
+rotations close with seeds 1 and 2, which \(K_C\) exempts; the
+function-field fence's transfer as a filter on \(K_C\) poses, since
+the transcribed \(K_C\) holds at every cell with \(A>K\) by degree;
+and the characterization of the novelty threshold as uniform in \(m\)
+with \(K\) unbounded, by L573's fixed-cell exclusion at the corner
+cell. The posed first act's leg (ii) is decided by the degree
+argument, so its two-outcome presupposition fails; the attributions
+to the one_defect_uck_rung route do not match that route's pages; the
+rest of the page's sentences (the modus tollens scope, the surviving
+spec, what does not transfer, the rung and act (i)) are not
+mathematical claims or are descriptions that match the pages they
+cite. The five required corrections are landed above in the grade's
+exact text, and they are the places where the current text differs
+from the reviewed text: the bold identification sentence of section 1
+with the \((2r,r)\) qualification and the product identity; the lead
+sentence and the ring-generic bullet of section 2; the landing
+sentence and the novelty paragraph of section 3 with the `desc`
+clause; the relative_phase_wall standing words in sections 2 and 4,
+carrying its filed record's verdict; and the posed first act's leg
+(ii). The suggested corrections are not landed. No tier is assigned
+and no claim's status changes by this review; a lead carries no tier,
+and L714, the one theory page that links this lead, cites the
+identification, which survives with the qualification L714's own
+conclusion already builds in.

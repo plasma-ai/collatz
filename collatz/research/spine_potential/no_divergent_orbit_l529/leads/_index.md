@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-03T05:46:17Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -126,13 +126,14 @@ windowed coset-minimum bound, its three window regimes the three
 shells' filters. Bridge obligations stated. Tier 0.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/ghost_model_strength_ladder/_index|ghost_model_strength_ladder/]]: Open lead: semantic independence testing by the ghost-model
-method run UP the carrier ladder -- locate the first carrier
-(axioms, statistics, pd-depth laws, the coset dictionary, T=F)
-whose statement-shadow admits no divergent abstract model; below
-it a carrier provably cannot kill L529 alone, above it is where
-genuine wild-place input enters. First task: axiomatize the
-zero-run dictionary as an abstract depth-sequence law and attempt
-the ghost construction -- either outcome is informative.
+method run on each carrier -- test each carrier's abstract shadow
+(axioms, statistics, pd-depth laws, the coset dictionary, T=F) for
+a divergent model; a carrier whose shadow has one cannot kill L529
+alone (L34 (c)), while a shadow with no divergent model would
+itself prove L529, so the method yields negative information about
+carriers only. First task: axiomatize the zero-run dictionary as
+an abstract depth-sequence law and attempt the ghost construction
+-- the ghost outcome is the informative one.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/maxplus_bellman_form/_index|maxplus_bellman_form/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff V = max(id, V o T) has a pointwise-finite solution (minimal

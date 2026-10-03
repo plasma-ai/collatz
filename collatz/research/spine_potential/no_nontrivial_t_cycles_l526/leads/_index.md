@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T09:23:52Z
-updated: 2026-10-02T19:31:11Z
+updated: 2026-10-03T06:29:28Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads
@@ -368,14 +368,14 @@ X2 shift, audit pending. The shell's difficulty index is the seam
 count r (r + 1 collapse monomials), not the metric area.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/survivor_qsd_diffusive_repose/_index|survivor_qsd_diffusive_repose/]]: Survivor conditioning IS quasi-stationarity: the tilt centers the
-log-multiplier at exactly zero, the conditioned mod-p walk is
-diffusive (Theta((log p)^2)), and the uniform-spectral-gap demand
-is false-shaped and unnecessary. Open lemma re-posed as
-statement (R): cone-tilted equidistribution
-P_cone(p | N(U)) <= C/p on middle-lag blocks, uniform outside an
-unconditionally Mertens-thin set, plus the centered-multiplier
-block-Doeblin lemma — a named bridge obligation, never a citation.
-Tier 0.
+log-multiplier at exactly zero, the conditioned mod-p walk mixes
+within `O(log p)` crossings on every computed prime (`10^2` to
+`10^6`), and the uniform-spectral-gap question is open. Open lemma
+re-posed as statement (R): cone-tilted equidistribution
+P_cone(p | N(U)) <= C/p at lags above a fixed multiple of `log2 p`,
+uniform outside an unconditionally Mertens-thin set, plus the
+centered-multiplier block-Doeblin lemma — a named bridge obligation,
+never a citation. Tier 0.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/_index|tail_cap_discrepancy_reduction/]]: The moving-tail cap bridge (TC) — the localization the tier-1
 universal-prefix lemma needs on an MCLD residual cell — reduces via
