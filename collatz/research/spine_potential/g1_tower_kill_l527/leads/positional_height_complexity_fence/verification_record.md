@@ -21,8 +21,7 @@ updated: 2026-08-05T00:00:00Z
 An isolated fresh-context non-author verifier (the independent
 verifier for the demand-law cluster, in the fidelity pass of
 its review) audited the carrier-weld and strata surfaces that read this
-fence as their carrier, frozen at commit
-`879fe71bb18eb0f708ab72ddedf2da16f55613b9`, and returned
+fence as their carrier, frozen on 2026-07-31, and returned
 **refutation-failed**, verbatim: "The pinned carrier note and strata
 section preserve the narrow subsumption scope, withdraw rather than
 reassert the obsolete CAP consequence, transcribe the corrected firing

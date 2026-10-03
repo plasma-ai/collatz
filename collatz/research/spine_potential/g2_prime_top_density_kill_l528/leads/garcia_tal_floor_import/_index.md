@@ -104,12 +104,12 @@ ledger records that tier.
 - **Cofinally-tame side, no L393 clause consumed:**
   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) with
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-  (tier 1 in the live ledger; it read tier 1 until a9fa24a6a lowered it
-  and tier 0 at 01e88d5a0) gives that no divergent positive orbit is
-  cofinally tame, so the whole cofinally-tame side of the divergent-orbit
-  partition is empty on those two rows alone — the DIV face of
-  [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] closes
-  there. That composition is recorded at
+  (tier 1 in the live ledger; it read tier 1 until 2026-09-18T00:26:09Z, when
+  it was lowered, and tier 0 as of 2026-09-18T09:03:29Z) gives that no
+  divergent positive orbit is cofinally tame, so the whole cofinally-tame side
+  of the divergent-orbit partition is empty on those two rows alone — the DIV
+  face of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
+  closes there. That composition is recorded at
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
   and owes its own claim card.
 - **kill(FD) through L393(a):** read through the four-cell factorization of

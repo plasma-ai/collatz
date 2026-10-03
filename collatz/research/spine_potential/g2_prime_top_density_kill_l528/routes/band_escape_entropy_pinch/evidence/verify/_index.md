@@ -31,8 +31,7 @@ count mutation to the collapsed h0 interval.
 
 **The verdict of record.** An isolated fresh-context non-author pass (the
 independent verifier's first subject, graded by the root reviewer)
-audited this route frozen at pinned commit
-`363fde285d4b853069cfe1c820ea5d7b50278498` and returned
+audited this route frozen on 2026-07-30 and returned
 **REFUTED-AS-STATED** on three auditable claim surfaces:
 
 1. **The `c`-uniform `O_c(N)` ramp-window count is false**, by an exact

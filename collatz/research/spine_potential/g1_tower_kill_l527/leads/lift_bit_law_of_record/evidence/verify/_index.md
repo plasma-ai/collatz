@@ -24,8 +24,7 @@ updated: 2026-09-05T00:54:50Z
 ## Verdict of record (graded accepted)
 
 A batch isolated fresh-context verifier audited this lead's
-frozen evidence surface at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
+frozen evidence surface as of 2026-08-01 and filed
 **refuted-as-stated on the evidence gate alone**; the grade was
 accepted:
 

@@ -19,13 +19,11 @@ original subject sections are reproduced below verbatim, including the original
 restatements, checklist, weakest steps, strongest attack, dependency check and
 verdict. Their scope remains the historical frozen subject.
 
-**Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`
-(2026-07-30), blob `036eef2d02c2d85e74ba765bb658e0808158d589`; the six-claim
-batch report of the independent fresh-context verification. It was tracked at
-that commit and removed with the runtime records at
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04). The original contains
-1,258 lines. Its [readable copy](assets/original_report.md) is held at
-the first subject’s
+**Source.** The verifier's `REPORT.md` as it stood on 2026-07-31; the
+six-claim batch report of the independent fresh-context verification. It was
+tracked then and removed with the runtime records on 2026-09-05. The
+original contains 1,258 lines. Its [readable copy](assets/original_report.md) is
+held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification
 home, which records the copy’s substitutions]]. The readable copy names the
 verifier, the author branch, the earlier batch verification and the root branch
@@ -52,12 +50,11 @@ Current subject homes are provided for navigation; no original subject path or
 assessed subject is repointed.
 
 **Attribution, as the report records it.** The header identifies the verifier as
-the independent fresh-context verifier and the subject as the frozen source at
-commit `8ee55f1541b24c237907c71b685b8a01ad9d845a`. This archival
-transcription supplies no new reviewer or grader, no new mathematical audit, and
-no tier assertion.
+the independent fresh-context verifier and the subject as the frozen source as
+it stood on 2026-07-30. This archival transcription supplies no new reviewer or
+grader, no new mathematical audit, and no tier assertion.
 
-**Frozen subject.** Subject pin `8ee55f1541b24c237907c71b685b8a01ad9d845a`.
+**Frozen subject.** The paths named below as they stood on 2026-07-30.
 For subjects 1–4 the source block names
 `math/spine_potential/L528_g2_prime_top_density_kill/leads/band_to_digit_transfer/_index.md`
 and its `evidence/` tree. Their present subject home is

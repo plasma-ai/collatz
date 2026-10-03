@@ -80,8 +80,8 @@ finding only; it moves neither a tier nor the door’s bar.
 
 - Verify vehicle: the independent fresh-context verifier, on its own branch
   cut from the frozen source.
-- Frozen source, pinned commit:
-  `42d65f4366d45736499f7c469a453643ab532b87`.
+- Frozen source: the repository as it stood on
+  2026-07-30T13:18:49Z.
 - Frozen paths read from committed bytes:
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_proof.md`
@@ -199,7 +199,7 @@ finding only; it moves neither a tier nor the door’s bar.
 The fresh-context verifier was independent of the author and worked on its
 own branch. It started without tracked residue and accepted no
 upstream merge. Each of the six assessments used a fresh committed-byte
-extraction at `42d65f4366d45736499f7c469a453643ab532b87`, with the scope
+extraction as of 2026-07-30T13:18:49Z, with the scope
 recorded in the frozen inventory above. No author working-tree content was
 read, and scratch from another assessment was not adopted.
 
@@ -461,7 +461,7 @@ Its normal and control commands are the first two commands in
 ### (e) Dependency check
 
 The sanctioned verdict-time read was
-`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z, the
 parent ledger at verdict filing.
 
 | Row | Actual use | Live tier | `standing: stale` |
@@ -765,9 +765,9 @@ The strongest whole-row attack **succeeded** at the dependency boundary:
 
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
-  --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a
+  --repo-root . --parent-branch <the parent commit of 2026-07-30T13:44:31Z>
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
-  --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a --controls
+  --repo-root . --parent-branch <the parent commit of 2026-07-30T13:44:31Z> --controls
 ```
 
 The first printed `REFUTATION EXHIBITED`: L575 is tier 0 live and subject 1 is
@@ -778,7 +778,7 @@ The control substitutes a tier-1, `refutation-failed` L575 and prints
 ### (e) Dependency check
 
 The sole sanctioned live read was
-`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z, the
 parent ledger at verdict filing.  Every relevant status was plain `proved`,
 not `proved (stale)`.
 
@@ -1119,7 +1119,7 @@ after replacing L575 by an unstaled tier-1, batch-passed input.
 ### (e) Dependency check
 
 The sole sanctioned live read was
-`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z, the
 parent ledger at verdict filing.  Every listed status was plain `proved`,
 not `proved (stale)`.
 
@@ -1468,7 +1468,7 @@ respectively.  Full rerun notes are preserved in
 ### (e) Dependency check
 
 The sole sanctioned live-parent content read was
-`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z, the
 parent ledger at the read.
 
 | Row | Actual use in L618 | Live standing | Stale |
@@ -1820,7 +1820,7 @@ at the named surface.  Individual commands and control syntax are preserved in
 ### (e) Dependency check
 
 The sole sanctioned live-parent content read was
-`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z, the
 parent ledger at verdict filing.
 
 | Row | Actual use in the minted L619 theorem | Live standing | Stale |
@@ -2243,7 +2243,7 @@ nonzero.  The commands are also preserved in
 ### (e) Dependency check
 
 The sole live-parent content read was
-`git show 11dfffd078518e226be80963eaa61d2e5956c4ca:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T18:09:27Z, the
 parent ledger at verdict filing.  The frozen ledger is `math/lemmas.md` at
 the pinned commit.
 

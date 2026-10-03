@@ -11,8 +11,8 @@ from pathlib import Path
 
 HORIZON = 200_000
 QMAX = 8192
-# SHA-256 of the computed 200,000-symbol schedule word.
-EXPECTED_SHA = "72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e"
+# The tracked copy of the computed 200,000-symbol schedule word; the recomputed word must equal its bytes.
+TRACKED = Path(__file__).resolve().parent / "assets" / "schedule.bin"
 DISPLAY_Q = sorted(set([8, 16, 24, 32] + [1 << k for k in range(14)]))
 
 
@@ -125,8 +125,8 @@ def main() -> None:
 
     word, peaks, troughs = generate()
     digest = hashlib.sha256(word).hexdigest()
-    if digest != EXPECTED_SHA:
-        raise AssertionError(f"schedule SHA {digest} != {EXPECTED_SHA}")
+    if word != TRACKED.read_bytes():
+        raise AssertionError(f"word does not equal the tracked {TRACKED.name}")
     (args.output_dir / "schedule.bin").write_bytes(word)
 
     horizons = []
@@ -160,10 +160,11 @@ def main() -> None:
 
     result = {
         "arithmetic": "exact bytes, integers, and Fraction thresholds",
-        "schedule_sha256": digest,
+        "schedule_sha256_prefix": digest[:8],
         "digest_note": (
-            "schedule_sha256 is the digest of the computed 200,000-symbol "
-            "schedule word, not of a repository file"
+            "schedule_sha256_prefix is the first eight hex characters of the "
+            "SHA-256 of the computed 200,000-symbol schedule word, which equals "
+            "the tracked e4_res_composition/assets/schedule.bin"
         ),
         "horizon": HORIZON,
         "horizons": horizons,

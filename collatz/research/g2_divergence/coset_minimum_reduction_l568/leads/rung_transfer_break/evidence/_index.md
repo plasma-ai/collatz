@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T04:42:27Z
-updated: 2026-09-09T05:27:28Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence
@@ -23,10 +23,11 @@ updated: 2026-09-09T05:27:28Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/main.py|main.py]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/_index|verify/]]: The retained subject-4 record of the batch fresh-context verification of
-this lead at pin bfee10d3: subject-level verdict refuted-as-stated with the
-per-result survivals, both dependency readings and the strongest
-attack, reproduced verbatim from the report at commit 50226448. The two
-independent verifier legs it names are not retained here.
+this lead as of 2026-07-30T08:55:26Z: subject-level verdict
+refuted-as-stated with the per-result survivals, both dependency readings
+and the strongest attack, reproduced verbatim from the report of
+2026-07-30T15:04:16Z. The two independent verifier legs it names are not
+retained here.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/window_census.py|window_census.py]]: ...
 

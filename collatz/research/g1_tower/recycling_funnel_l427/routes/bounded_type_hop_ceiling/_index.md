@@ -353,12 +353,12 @@ rode the posed display.
 
 1. HELD — L379 THEOREM U + L577(D) (tiers read live): the hop identity
    and the anchor clock; everything below is stated in its coordinates.
-2. HELD — L579(i),(vi) (tier 1; tier 0 from d27d5376c through 44a692135;
-   at a9fa24a6a it read tier 1): type rigidity (LTE ladder) and the exact
-   bank telescope; yields the window form `Λ_W` and type-recurrence
-   sparsity on any distinct-value orbit.
-3. HELD — L580(a),(b) + the Evertse pass (tier 0; at a9fa24a6a it read
-   tier 1; ineffective, divergence consumed at L29(i) only): finitely
+2. HELD — L579(i),(vi) (tier 1; tier 0 from 2026-09-18T01:58:31Z through
+   2026-09-18T05:42:56Z; as of 2026-09-18T00:26:09Z it read tier 1): type
+   rigidity (LTE ladder) and the exact bank telescope; yields the window
+   form `Λ_W` and type-recurrence sparsity on any distinct-value orbit.
+3. HELD — L580(a),(b) + the Evertse pass (tier 0; as of 2026-09-18T00:26:09Z it
+   read tier 1; ineffective, divergence consumed at L29(i) only): finitely
    many low–low hops and low–low pairs per fixed distance; with the
    ESS/E–G count upgrade (import landed:
    [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]], tier read

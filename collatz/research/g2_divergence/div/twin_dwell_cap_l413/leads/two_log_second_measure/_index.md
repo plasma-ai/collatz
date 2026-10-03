@@ -126,7 +126,7 @@ beats.
 **What it chains toward.** The G2' dwell-cap chain: this claim is
 the twin transport of
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343, the
-plus-map dwell cap (tier 0 in the live ledger; at a9fa24a6a it read
+plus-map dwell cap (tier 0 in the live ledger; as of 2026-09-18 it read
 tier 1) whose clause (c) reduces the DIV floor to the spray residual
 through the run-mass identity]], and every sign-blind
 DIV instrument that consumes a dwell cap consumes the twin's price

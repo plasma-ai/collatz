@@ -43,7 +43,7 @@ an exactly rational all-heights envelope]], and
 that engine up the rung ladder with strict certificates -- strict
 envelope, strict rung monotonicity, per-rung gaps -- by exact integer
 and rational comparisons only]]; each is author-recorded at tier 0
-(at a9fa24a6a each read tier 1: the fresh-context verifier's
+(as of 2026-09-18 each read tier 1: the fresh-context verifier's
 second-route harness is retained on each card, its report and grade
 are not), and together they
 are exactly the two-sided bracket instrument class that clause (iii)'s
@@ -51,7 +51,7 @@ h_2..h_6 certificates require. On the enumeration side,
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348(c) proves
 the asserted complexity shape p_W(m) <= m+1 in integers only and
 window-uniformly -- word-convex realizer intervals plus a unique
-left-special word]], tier 0 (at 6c1c2eefb it read tier 1), and its
+left-special word]], tier 0 (as of 2026-09-17 it read tier 1), and its
 [[research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_complexity/_index|cross_block_complexity
 door is already aimed at the corridor convention this package rides]].
 
@@ -93,7 +93,8 @@ with named in-tree instruments.
 
 **Fences.** Navigation only: nothing here moves L536's tier -- its
 warrant stays outside the tree until the recomputation is run and
-audited. The L494/L495 standings (tier 0; at a9fa24a6a they read
-tier 1) cover those claims' own statements (slope-only Beatty-block
-products), never L536's corridor cocycle, and no inequality between
-the two matrix families is asserted. No probe has been run.
+audited. The L494/L495 standings (tier 0; as of 2026-09-18 they
+read tier 1) cover those claims' own statements (slope-only
+Beatty-block products), never L536's corridor cocycle, and no
+inequality between the two matrix families is asserted. No probe
+has been run.

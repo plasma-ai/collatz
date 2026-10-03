@@ -11,8 +11,8 @@ predecessor, the corner prefix-budget cut, and the mod-9 predecessor sieve.
 No floating-point value enters a pruning decision.
 
 The path-merging predicate and recurrence are attributed to Angeltveit,
-arXiv:2602.10466v1, Lemmas 2.3 and 2.7--2.8, and to the scout port at commit
-e3e0197.  The corner-budget predicate is the new object tested here.
+arXiv:2602.10466v1, Lemmas 2.3 and 2.7--2.8, and to the scout port of
+2026-07-30.  The corner-budget predicate is the new object tested here.
 """
 
 from __future__ import annotations
@@ -734,7 +734,7 @@ def main() -> None:
         "status": "completed exact bounded computation",
         "source_lineage": {
             "recurrence": "tracked shared_prefix_miniport; Angeltveit arXiv:2602.10466v1 Algorithm 2",
-            "pathmerge_engineering": "scout commit e3e0197; this probe supplies finite-band endpoint proof checks",
+            "pathmerge_engineering": "scout port of 2026-07-30; this probe supplies finite-band endpoint proof checks",
             "new_component": "corner +1 budget identity and strict rational cap",
         },
         "constants": {

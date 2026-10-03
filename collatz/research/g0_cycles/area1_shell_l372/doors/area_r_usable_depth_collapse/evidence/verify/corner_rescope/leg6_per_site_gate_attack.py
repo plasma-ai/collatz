@@ -13,7 +13,8 @@ import tarfile
 import tempfile
 
 
-PIN = "42d65f4366d45736499f7c469a453643ab532b87"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-30T13:18:49Z"
 MEMBER = (
     "math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/"
     "evidence/mixed_rung/per_site_certificate.py"

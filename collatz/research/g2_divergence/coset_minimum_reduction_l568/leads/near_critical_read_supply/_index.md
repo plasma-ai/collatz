@@ -205,7 +205,7 @@ since `|2^A - 3^K| = 1` has only its small classical solutions.  Convergent
 denominators are unbounded and convergents are in lowest terms, so the
 family is cofinal and coprime.  Only the elementary convergent theorem is
 consumed; no anchored effective-irrationality input (CV1 respected).  The
-CF ladder carried by L261 (tier 0; at 6c1c2eefb it read tier 2) supplies
+CF ladder carried by L261 (tier 0; as of 2026-09-17 it read tier 2) supplies
 standing context: its certified convergents include `84/53`, `485/306`,
 `1054/665`.  **`(233,147)` is a semiconvergent, not a convergent**
 (`233/147 = (2*84+65)/(2*53+41)`); it is

@@ -48,7 +48,7 @@ the H2 hypothesis must enter through a non-budget channel.
 **The map.**
 
 1. HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]
-   (tier 2 since 1e62188f): the spine iff; L528 is the top-density horn.
+   (tier 2 since 2026-09-17): the spine iff; L528 is the top-density horn.
    Identical to entry 1 of the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|map
    of record]].
@@ -65,7 +65,7 @@ the H2 hypothesis must enter through a non-budget channel.
 5. HELD — the floor program's reduction on distinct-value orbits:
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a) (tier 1) +
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (tier 0;
-   at a9fa24a6a it read tier 1) firing
+   as of 2026-09-18 it read tier 1) firing
    [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)
    (tier 1, on the acceptance record under its card's
    `evidence/verify/refutation_review_2/`): the hover channel is

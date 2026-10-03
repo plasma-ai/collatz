@@ -2,8 +2,8 @@
 name: research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/second_cycle_record
 title: Second independent verification record
 desc: |
-  Non-author adversarial disposition for the ALET lead package at pin
-  009a3af4 -- refuted-as-stated on Lemma 2's canonical-mantissa
+  Non-author adversarial disposition for the ALET lead package as of
+  2026-07-31 -- refuted-as-stated on Lemma 2's canonical-mantissa
   identification by the exact witness d=(1,2), g=(1), N=1, with
   Theorem 1, the residue/endpoint identities, Theorems 3-4,
   Corollary 5, and Theorem D surviving by name. The exact certificate
@@ -23,16 +23,15 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 An isolated fresh-context non-author pass (the batch second-cycle
-verifier, its Subject A section) audited the lead package at pin
-`009a3af42b189bd38eb6cf0a99a102c5c69b9313` and returned
-**refuted-as-stated** on the package. The displayed tape-residue and
-endpoint identities survive; what fails is Lemma 2's explicit
-identification of the canonical transported value with the seed's `N`-th
-anchor mantissa — the card's "i.e. `a^a_N` is that seed's mantissa at the
-`N`-th anchor" sentence and the proof step that silently replaces
-"realizes this finite one-prefix" by "realizes the exact anchor word
-through stage `N`". This is a verdict on the tier-0 lead package, not a
-refutation or proof of L529.
+verifier, its Subject A section) audited the lead package as of
+2026-07-31 and returned **refuted-as-stated** on the package. The
+displayed tape-residue and endpoint identities survive; what fails is
+Lemma 2's explicit identification of the canonical transported value with
+the seed's `N`-th anchor mantissa — the card's "i.e. `a^a_N` is that
+seed's mantissa at the `N`-th anchor" sentence and the proof step that
+silently replaces "realizes this finite one-prefix" by "realizes the
+exact anchor word through stage `N`". This is a verdict on the tier-0
+lead package, not a refutation or proof of L529.
 
 ## The exact counterexample
 

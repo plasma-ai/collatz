@@ -50,7 +50,8 @@ from fractions import Fraction
 from pathlib import Path
 
 
-REV = "dc7eab8c759a9aad567565a1301e03056373abae"
+# Not rerun; the text of that date is not retained.
+REV = "2026-07-29T22:11:45Z"
 FROZEN_CARDS = (
     "math/g2_divergence/div/L325_divclose_equivalence_package/_index.md",
     "math/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md",

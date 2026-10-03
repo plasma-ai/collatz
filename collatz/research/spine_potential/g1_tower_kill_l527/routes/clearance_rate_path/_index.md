@@ -381,15 +381,15 @@ The independent verification passes have landed and the repaired rows are
 on the ledger:
 L577 holds at tier 1 (whole repaired statement, refutation-failed at
 an isolated blind pass); L579 holds at tier 1 (whole statement,
-refutation-failed at a blind re-review of 0633fa431 whose report,
-grade and attack scripts are retained under its
-`evidence/verify/refutation_review/`; at 44a692135 it read
-tier 0 for want of a retained record, and at a9fa24a6a tier 1); L578
-and L580 read tier 0 (at a9fa24a6a they read tier 1 on the isolated
-blind passes their cards describe, but no report or grade of those
-passes is retained under their `evidence/verify/`); L428's repaired
-equivalence survived at its row, and the load-bearing fragments this
-map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
+refutation-failed at a blind re-review as of 2026-09-18T03:50:30Z whose
+report, grade and attack scripts are retained under its
+`evidence/verify/refutation_review/`; as of 2026-09-18T05:42:56Z it read
+tier 0 for want of a retained record, and as of 2026-09-18T00:26:09Z tier
+1); L578 and L580 read tier 0 (as of 2026-09-18T00:26:09Z they read tier
+1 on the isolated blind passes their cards describe, but no report or
+grade of those passes is retained under their `evidence/verify/`); L428's
+repaired equivalence survived at its row, and the load-bearing fragments
+this map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
 L579(i)–(iv)/(vi), L580's conditional reduction — are the repaired
 forms now on the ledger. The composed warrant through links 2–4 is
 the minimum over the held links; the held prefix warrants NAVIGATION

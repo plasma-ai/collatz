@@ -3,7 +3,7 @@
 """STEPCL carrier and evidence-scope census on the frozen lead tree.
 
 The leg examines the complete six-file frozen lead tree, a ``git archive``
-extraction of commit ``481aa091a36a0ab7c77f9bca3de595b024b3ff88`` passed as
+extraction of the tree as it stood on 2026-07-31 passed as
 ``--artifact-root``.  Run from the repository root: the page and driver are
 compared byte-for-byte against ``git show REV:<path>``.  It does not infer
 mathematics from an author's summary: it distinguishes a theorem carrier on the
@@ -22,7 +22,8 @@ from math import gcd
 from pathlib import Path
 
 
-REV = "481aa091a36a0ab7c77f9bca3de595b024b3ff88"
+# Not rerun; the text of that date is not retained.
+REV = "2026-07-31T15:42:37Z"
 REL = Path("math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure")
 EXPECTED = {
     "_index.md",
@@ -163,7 +164,7 @@ def main() -> int:
         and "for n in list(range(-3, 5))" in main_source
     )
 
-    print(f"PASS inventory={len(inventory)} frozen_commit={REV}")
+    print(f"PASS inventory={len(inventory)} subject_date={REV}")
     print(
         f"FACT transport_carrier_missing={carrier_missing} "
         f"sibling_evidence_reference={sibling_only}"

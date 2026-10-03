@@ -4,7 +4,7 @@ title: Independent verification record
 desc: |
   Two candidate verdicts on two pinned surfaces: refuted-as-stated on the
   original frozen package (inventory, exact rerun, failing inputs), and
-  refutation-failed on the repaired package at pin 078a0492.
+  refutation-failed on the repaired package as of 2026-07-31.
 tags: []
 sources: []
 created: 2026-07-31T06:06:58Z
@@ -45,20 +45,19 @@ commands above must exit nonzero at the named check.  The optional first
 positional argument is an output directory; it defaults to `output/` beside
 the verifier.
 
-## WELDMIN frozen verdict at pin 078a0492
+## WELDMIN frozen verdict of 2026-07-31
 
-At frozen commit `078a0492eb6911dc3263b4f392ff34aa1f0e526e`, the independent
-candidate verdict was **refutation-failed**. Exact reverse enumeration and
-greatest-bisimulation deletion reproduced MINGAP; direct modular arithmetic
-reproduced the WELD counterexample and no retained clause failed.
+As of 2026-07-31, the independent candidate verdict was
+**refutation-failed**. Exact reverse enumeration and greatest-bisimulation
+deletion reproduced MINGAP; direct modular arithmetic reproduced the WELD
+counterexample and no retained clause failed.
 
-`$ARTIFACT_ROOT` is a directory holding the `math/` tree of frozen commit
-`078a0492eb6911dc3263b4f392ff34aa1f0e526e` (the layout the leg reads); from the
-repository root:
+`$ARTIFACT_ROOT` is a directory holding the `math/` tree as it stood on
+2026-07-31 (the layout the leg reads); from the repository root:
 
 ```sh
 ARTIFACT_ROOT="$(mktemp -d)"
-git archive 078a0492eb6911dc3263b4f392ff34aa1f0e526e math | tar -x -C "$ARTIFACT_ROOT"
+git archive <the tree as it stood on 2026-07-31> math | tar -x -C "$ARTIFACT_ROOT"
 ```
 
 ```sh

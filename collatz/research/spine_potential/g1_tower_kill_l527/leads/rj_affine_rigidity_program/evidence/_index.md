@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T13:48:03Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence
@@ -19,8 +19,8 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/main.py|main.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/_index|verify/]]: Preserved exact verifier of the later independent cycle (report commit
-61bdc604) and frozen-surface candidate verdict for WSTAR.
+[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/_index|verify/]]: Preserved exact verifier of the later independent cycle (report of
+2026-08-01) and frozen-surface candidate verdict for WSTAR.
 
 ***
 

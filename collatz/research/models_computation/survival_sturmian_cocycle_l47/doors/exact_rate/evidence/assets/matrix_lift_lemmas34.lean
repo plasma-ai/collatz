@@ -6,7 +6,7 @@ import Mathlib.Tactic
 # Matrix-lift product and Euclidean norm identities
 
 Exploratory formalization of the Construction and Lemmas 3–4 of
-`mather_language_lift.md` at revision 37d5c2f5c2a4bf0437a24e46e1b029644ce34938.
+`mather_language_lift.md` as of 2026-09-15.
 Coordinates are vertex × matrix coordinate, with target rows and source columns.
 Lists are chronological: the newest factor multiplies on the left.
 This source is outside the accepted corpus import closure.

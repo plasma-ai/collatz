@@ -5,7 +5,7 @@ desc: |
   Verdict summary, grading and dependency-audit record, rerun
   commands, and provenance for the six adopted keeper legs of the
   bridge package's first completed independent verification cycle
-  (frozen pin 402c91c3, the durable reference).
+  (frozen on 2026-08-01).
 tags: []
 sources: []
 created: 2026-08-01T03:42:47Z
@@ -17,8 +17,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Source: the sealed fresh-context verifier's six-claim batch report on
-this package, frozen pin `402c91c3` (the post-repair bytes,
-byte-identical to the card here).
+this package, frozen on 2026-08-01 (the post-repair bytes; the card has
+changed since -- its move to this path on 2026-09-05, its shortened
+`desc:`, its lead metadata and later edits -- so the current card is
+not the reviewed text, as its `review_status: needs_update` records).
 Verdicts, in dependency order: subjects 1 (THEOREM A), 2 (Corollary B +
 the `M=1` witness), 4 (THEOREM N2), and 6 (package-head equivalence +
 forcing-additional) `refutation-failed`; subjects 3 (THEOREM N1 +
@@ -28,7 +30,7 @@ forcing, suffix inventory, strong H1, DIV*, aperiodicity, exact
 super-criticality) and the defect is the two-scalar interchange
 repaired on the page (`δ` vs `δ̂`) plus the whole-wedge overreach.
 This page and the adopted legs are the six-claim batch report's corpus
-record (the frozen pin `402c91c3` is the durable reference).
+record (the frozen text of 2026-08-01 is the reference).
 
 Grading: the verify vehicle asserts no tier; the record is graded
 ASSERTED by a non-author grader, with the decisive exhibits re-verified

@@ -141,11 +141,11 @@ concrete.
 **Fence.** Navigation and possibility only: nothing here moves standing,
 asserts a tier, or weakens any cited fence. L536's warrant stays outside the
 tree until its recomputation is run and audited; the L494/L495 standings
-(tier 0; at a9fa24a6a they read tier 1) cover those claims' own statements,
-never L536's corridor cocycle;
-multiblock_pinning's H_ub(D) gate and normalization guard bind any
-transported count as written; L328's provenance grade travels with any
-consumption of L413's cap at j >= 4500, where the claim rides L328's leg
-alone; the exact integer chain walk plus the j-uniform Diophantine table cover
-every block 3 <= j <= 4499 import-free. The standings that make the endpoints
-citable are recorded on the canonical claim pages and in the generated ledger.
+(tier 0; as of 2026-09-18 they read tier 1) cover those claims' own
+statements, never L536's corridor cocycle; multiblock_pinning's H_ub(D) gate
+and normalization guard bind any transported count as written; L328's
+provenance grade travels with any consumption of L413's cap at j >= 4500,
+where the claim rides L328's leg alone; the exact integer chain walk plus the
+j-uniform Diophantine table cover every block 3 <= j <= 4499 import-free. The
+standings that make the endpoints citable are recorded on the canonical claim
+pages and in the generated ledger.

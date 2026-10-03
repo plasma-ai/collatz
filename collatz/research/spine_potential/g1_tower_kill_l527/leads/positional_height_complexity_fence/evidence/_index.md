@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T20:28:07Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence
@@ -30,8 +30,8 @@ updated: 2026-09-17T13:24:44Z
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/vacuity_probe.py|vacuity_probe.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/verify/_index|verify/]]: Independent verification leg adopted from the post-repair verifier
-(its second subject, freeze 7840f2ce): the exact keeper computation behind
-the page's repaired EXTREMAL approach clause — exact LP vertices, a
+(its second subject, frozen on 2026-07-31): the exact keeper computation
+behind the page's repaired EXTREMAL approach clause — exact LP vertices, a
 17,583-state suffix automaton agreeing with the closed factor
 formula at K = 64..1024, the exact i = 58 counterexample to
 "approached from below," and the proved nonnegative increment

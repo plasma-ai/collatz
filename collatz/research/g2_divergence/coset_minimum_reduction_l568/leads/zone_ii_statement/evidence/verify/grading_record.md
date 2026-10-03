@@ -23,12 +23,12 @@ the frozen revision, not a tier move. The current repository standard is
 `wiki/verification.md`; promotion requires independent verification.
 
 Source report: `evidence/verify/report.md`, adopted from the independent
-verifier (report commit `d4b2054`). Frozen subject: the author
-branch at freeze, commit `8c826aa4b8410e5b7d226684be1f33d2228056a4` — this
+verifier (report of 2026-07-31). Frozen subject: the author
+branch as it stood at freeze on 2026-07-30 — this
 lead's statement card, its five-probe evidence tree, and the sibling
 `window_zone_localization` paragraph headed "Dlog-boundary resolution".
 Verifier harness rerun, from the repository root (the verifier's timed
-wrapper `bounded_run.py --seconds 1800` was removed at commit `ed130cb7`;
+wrapper `bounded_run.py --seconds 1800` was removed on 2026-09-17;
 `run_all.py` runs the same legs):
 
 ```sh

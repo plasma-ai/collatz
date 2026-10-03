@@ -16,11 +16,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Frozen commit:
-`db7d3fb5d358295e5e49e1f8e8e678aa54331423`.  The verifier extracted every
-target from that commit and did not read a working-tree target.  The preserved
-legs use exact integer or `fractions.Fraction` arithmetic and do not import an
-author module.
+Frozen subject: the tree as it stood on 2026-07-31T02:30:20Z.  The
+verifier extracted every target from that tree and did not read a
+working-tree target.  The preserved legs use exact integer or
+`fractions.Fraction` arithmetic and do not import an author module.
 
 ## FLOOR2 verdict (verbatim, the batch report's Subject C)
 
@@ -48,9 +47,9 @@ Each positive command must exit zero with its `*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
-## KAPPA frozen verdict at pin 078a0492
+## KAPPA frozen verdict of 2026-07-31T08:49:46Z
 
-Frozen commit: `078a0492eb6911dc3263b4f392ff34aa1f0e526e`.
+Frozen subject: the tree as it stood on 2026-07-31T08:49:46Z.
 Candidate verdict: **refuted-as-stated**. The plateau and cross-place
 mathematics survived, but three verdict predicates used binary floats and N5b
 was decorative: mutating its asserted delta set from `{1,2}` to `{7,8}` still
@@ -58,13 +57,12 @@ returned success. Separately, the page proved only the conditional `B=n =>`
 unbounded-carry statement and exhibited no critical-band `B=n` object.
 
 The preserved verifier targets the frozen bytes, not the later repairs.
-`$ARTIFACT_ROOT` is a directory holding the `math/` tree of frozen commit
-`078a0492eb6911dc3263b4f392ff34aa1f0e526e` (the layout the leg reads); from the
-repository root:
+`$ARTIFACT_ROOT` is a directory holding the `math/` tree as it stood on
+2026-07-31T08:49:46Z (the layout the leg reads); from the repository root:
 
 ```sh
 ARTIFACT_ROOT="$(mktemp -d)"
-git archive 078a0492eb6911dc3263b4f392ff34aa1f0e526e math | tar -x -C "$ARTIFACT_ROOT"
+git archive <the tree as it stood on 2026-07-31T08:49:46Z> math | tar -x -C "$ARTIFACT_ROOT"
 ```
 
 ```sh
@@ -75,9 +73,9 @@ python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor
 This candidate frozen-pin verdict makes no tier promotion; repaired author
 bytes do not inherit its standing.
 
-## KAPPA frozen verdict at pin 27137c35
+## KAPPA frozen verdict of 2026-07-31T20:32:28Z
 
-Frozen commit: `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`. Candidate package
+Frozen subject: the tree as it stood on 2026-07-31T20:32:28Z. Candidate package
 verdict: **refuted-as-stated**. The non-author grading record concurs with this
 frozen-surface verdict. The (I)–(V), (VII), sparse/periodization, (VIII), and
 scoped compression core was refutation-failed; (VI) remained explicitly
@@ -85,7 +83,7 @@ L601-conditional. The repaired bytes inherit neither candidate verdict and make
 no tier claim.
 
 The preserved structurally disjoint verifier was copied into the in-tree
-keeper as `verify_kappa.py` from verifier report commit `61bdc604`:
+keeper as `verify_kappa.py` from verifier report of 2026-08-01:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/verify_kappa.py --depth 12

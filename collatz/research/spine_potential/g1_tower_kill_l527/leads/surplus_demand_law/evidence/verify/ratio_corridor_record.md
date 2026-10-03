@@ -58,9 +58,9 @@ L527 itself; the artifact labels all of it a candidate proof, tier 0.
 Both cycles audited the same frozen bytes, re-read immediately before
 each verdict: the candidate proof `CANDIDATE_PROOF.md`, the author's
 `output.json`, and the author checker `gap_criterion_audit.py`, with the
-statement of record `ratio_corridor_tif_kill` as filed at commit
-`02a6bcdb` and the corpus context at
-`e6870cdc2986eeecde8f1314de3e7c2674313b85`. The candidate files and that
+statement of record `ratio_corridor_tif_kill` as filed on
+2026-07-31T04:33:36Z and the corpus context as it stood on
+2026-07-31T04:41:01Z. The candidate files and that
 statement are not retained as corpus files in this repository; the keeper
 legs below preserve the audited mathematics as runnable checks. The author
 checker's clean copied-byte rerun printed 34,903 checks and regenerated

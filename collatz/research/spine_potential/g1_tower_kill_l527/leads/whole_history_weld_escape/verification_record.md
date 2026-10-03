@@ -20,12 +20,11 @@ updated: 2026-08-05T00:00:00Z
 
 An isolated fresh-context non-author verifier (the independent
 verifier for the demand-law cluster, scoped to PROPOSITION Δ
-only) audited this lead's filed package frozen at commit
-`879fe71bb18eb0f708ab72ddedf2da16f55613b9` and returned
-**refuted-as-stated**, verbatim: "PROPOSITION Δ itself survived every
-direct attack, including all boundary and sample-space checks. Its
-filed proof, however, consumes the live author-only L600 dictionary
-row, so part (e) fails." The verdict stands as recorded.
+only) audited this lead's filed package frozen on 2026-07-31 and
+returned **refuted-as-stated**, verbatim: "PROPOSITION Δ itself
+survived every direct attack, including all boundary and sample-space
+checks. Its filed proof, however, consumes the live author-only L600
+dictionary row, so part (e) fails." The verdict stands as recorded.
 
 ## What survived
 

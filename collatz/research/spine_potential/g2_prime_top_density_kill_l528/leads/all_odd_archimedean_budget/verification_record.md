@@ -19,9 +19,9 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass (the independent verifier)
-audited this lead's (M1) and (M2) clauses frozen at pinned commit
-`2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`. Clause (H), the empirical
-ceilings, and the composite were outside its scope.
+audited this lead's (M1) and (M2) clauses frozen on 2026-07-30.
+Clause (H), the empirical ceilings, and the composite were outside
+its scope.
 
 **(M1), the carrier census: REFUTED-AS-STATED.** The finite results
 themselves survived whole: the mod-4 collapse, every table entry, mean

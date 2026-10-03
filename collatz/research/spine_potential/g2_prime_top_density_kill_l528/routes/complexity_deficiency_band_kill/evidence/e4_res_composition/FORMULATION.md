@@ -4,7 +4,7 @@ title: Recovered-(RES)-sawtooth composition leg
 desc: |
   Formulation of the composition leg: the recovered (RES) sawtooth is
   regenerated independently with exact thresholds to 200,000 symbols
-  against the expected SHA-256 of the computed word, a suffix automaton
+  and must equal the tracked copy of the computed word, a suffix automaton
   measures its exact factor complexity at three horizons, and a
   symbol-flip mutation must change the route-facing vector; the
   log-bounded-rho hypothesis itself is tested by composition_proof.md,
@@ -20,18 +20,17 @@ updated: 2026-07-31T03:37:04Z
 ***
 
 The recovered `(RES)` sawtooth is regenerated independently with exact
-`Fraction` thresholds to 200,000 parity symbols. The expected SHA-256 of
-the computed word (a digest of the regenerated symbols, not of any file) is
-
-`72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e`.
+`Fraction` thresholds to 200,000 parity symbols. The computed word must
+equal the tracked `assets/schedule.bin` byte for byte (SHA-256 prefix
+72335028).
 
 For horizons 50,000, 100,000, and 200,000, a suffix automaton computes
 the exact number `p_h(q)` of distinct binary factors for every
 `1 <= q <= 8192`. The route-facing lengths `q = 8, 16, 24, 32` and
 powers of two through 8192 are separately displayed.
 
-A SHA mismatch, a regeneration mismatch, or a suffix-automaton identity
-failure is exit-determining. The mutation control flips symbol 12,345
+A word not equal to the tracked `schedule.bin`, a regeneration mismatch, or
+a suffix-automaton identity failure is exit-determining. The mutation control flips symbol 12,345
 and requires that the exact route-facing complexity vector at horizon
 50,000 change.
 

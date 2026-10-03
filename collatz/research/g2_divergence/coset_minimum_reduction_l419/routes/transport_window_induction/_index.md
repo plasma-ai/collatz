@@ -37,41 +37,42 @@ bound.
 transport-recursion induction, general form) made concrete, with two
 independent derivations converging on the same mechanism.
 
-**Verification status (candidate; frozen pin `d6730a83`, verifier report
-commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**.
-The four transport clauses; minimal floor; redundancy; dossier
-reconciliation; anti-telescope; scalar brick; and guarded 0/7 obstruction all
-survived attack. The undefined 36-cell consequence and the claimed-but-absent
-phase-order check fell. The present evidence tree defines and exhausts the
-one-sided beta-reentry inventory (quoted cap-relative; only the beta = 0
-emptiness is cap-robust), while the sibling phase-order leg supplies
-complete conductor, primality, order-minimality, and phase certificates. This
-is author repair and asserts no verification tier.
+**Verification status (candidate; frozen on 2026-07-30T10:16:01Z, verifier
+report of 2026-07-30T14:46:14Z).** The fresh-context pass returned
+**refuted-as-stated**. The four transport clauses; minimal floor; redundancy;
+dossier reconciliation; anti-telescope; scalar brick; and guarded 0/7
+obstruction all survived attack. The undefined 36-cell consequence and the
+claimed-but-absent phase-order check fell. The present evidence tree defines
+and exhausts the one-sided beta-reentry inventory (quoted cap-relative; only
+the beta = 0 emptiness is cap-robust), while the sibling phase-order leg
+supplies complete conductor, primality, order-minimality, and phase
+certificates. This is author repair and asserts no verification tier.
 
-**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
-report commit `2d729e2a`).** The independent fresh-context pass returned
-**refuted-as-stated** on the advertised reproduction scope, the whole-family
-denominator ceiling, and the literal exact-exponent consequence — all three
-repaired on this page (the scoped exhaustive census and the two-sheet closed
-form below). The strengthened transport lemma, exact drift/asymmetric loss,
-reconciliation, redundancy, guarded anti-telescope, cap-32 beta census,
-structural degeneracies, and seven certificates survived that pass at their
-stated finite scopes. The scoped census and prose repairs are author repairs
-and assert no verification tier; re-verification is owed.
+**Postrepair verification status (candidate; frozen on 2026-07-30T18:29:08Z,
+verifier report of 2026-07-30T22:44:23Z).** The independent fresh-context
+pass returned **refuted-as-stated** on the advertised reproduction scope,
+the whole-family denominator ceiling, and the literal exact-exponent
+consequence — all three repaired on this page (the scoped exhaustive census
+and the two-sheet closed form below). The strengthened transport lemma,
+exact drift/asymmetric loss, reconciliation, redundancy, guarded
+anti-telescope, cap-32 beta census, structural degeneracies, and seven
+certificates survived that pass at their stated finite scopes. The scoped
+census and prose repairs are author repairs and assert no verification tier;
+re-verification is owed.
 
-**Postrepair verification status — drifted package (candidate; frozen pin
-`cfc37e3c`, verifier report commit `2d729e2a`).** The independent
-fresh-context pass returned **refuted-as-stated** on the separate displayed
-turn equality and its claimed checker coverage — both repaired on this page
-(the corrected turn display in the 3-power-twist paragraph, and
-`evidence/three_twist.py` extended to check the separate equality at every
-turn before the combined carry). The drifted-family identification,
-no-certificate drift, conditional actual-μ floors, corrected combined
-3-power low-window form, identification of L568's missing quantitative
-input, and the four exact obstruction records survived that pass at their
-stated scopes.
-The corrected separate equality and coverage check are author repairs and
-assert no verification tier; re-verification is owed.
+**Postrepair verification status — drifted package (candidate; frozen on
+2026-07-30T18:29:08Z, verifier report of 2026-07-30T22:44:23Z).** The
+independent fresh-context pass returned **refuted-as-stated** on the
+separate displayed turn equality and its claimed checker coverage — both
+repaired on this page (the corrected turn display in the 3-power-twist
+paragraph, and `evidence/three_twist.py` extended to check the separate
+equality at every turn before the combined carry). The drifted-family
+identification, no-certificate drift, conditional actual-μ floors,
+corrected combined 3-power low-window form, identification of L568's
+missing quantitative input, and the four exact obstruction records survived
+that pass at their stated scopes. The corrected separate equality and
+coverage check are author repairs and assert no verification tier;
+re-verification is owed.
 
 **Dependency fence.** L419 is refuted context, not a premise. L337 and L568
 name the coordinate/settings rows; the displayed algebra is re-derived here.

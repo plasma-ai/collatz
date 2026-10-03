@@ -2,8 +2,8 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/evidence/verify
 desc: |
   Independent verification leg adopted from the post-repair verifier
-  (its first subject, freeze 7840f2ce): a disjoint finite-state attack on the
-  schedule-family theorem — exhausts every nondecreasing five-block
+  (its first subject, frozen on 2026-07-31): a disjoint finite-state attack
+  on the schedule-family theorem — exhausts every nondecreasing five-block
   prefix with depths in {21..25}, constructs each greedy word by exact
   integer power tests, recovers the schedule backwards from maximal
   runs, and compares complete finite factor sets with the claimed
@@ -26,8 +26,7 @@ updated: 2026-09-05T00:54:50Z
 
 `disjoint_schedule_space.py` is the post-repair verifier's disjoint
 keeper leg for the schedule-family section (the independent post-repair
-verifier's first subject, judged at freeze
-`7840f2ce30cbd07cdf88029c005e29590e612c18`), adopted whole and
+verifier's first subject, judged as of 2026-07-31), adopted whole and
 preserved runnable; the checks are never edited (a check that needs
 changing gets a new leg). It imports no author evidence module and is
 structurally disjoint from the author legs: instead of sampling the

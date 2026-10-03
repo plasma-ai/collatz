@@ -22,11 +22,11 @@ candidate record at tier 0 and makes no promotion.
 
 ## Surface 1: frozen all-parts package
 
-At frozen commit `481aa091a36a0ab7c77f9bca3de595b024b3ff88`, the candidate
-verdict is **refuted-as-stated**. The commission included a `Pi^0_2` preamble
-absent from the authenticated four-file tree, and a separate mutation showed
-that the exact 2 M / 2 R / 5 C census was not exit-determining. These are
-verdicts on the frozen package, not on later repaired bytes.
+As of 2026-07-31, the candidate verdict is **refuted-as-stated**. The
+commission included a `Pi^0_2` preamble absent from the authenticated
+four-file tree, and a separate mutation showed that the exact 2 M / 2 R / 5 C
+census was not exit-determining. These are verdicts on the frozen package,
+not on later repaired bytes.
 
 ## Surface 2: mathematical core at the same pin
 
@@ -47,6 +47,6 @@ Representative reruns from the repository root:
 
 ```sh
 python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_scaling.py --steps 4096 --max-k 32
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_component_presence.py --artifact-root <extracted-481aa091>
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_coverage_mutation.py --artifact-root <extracted-481aa091> --scratch-dir <scratch> --ghost-steps 2000 --census-n 1000000
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_component_presence.py --artifact-root <the tree as it stood on 2026-07-31>
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_coverage_mutation.py --artifact-root <the tree as it stood on 2026-07-31> --scratch-dir <scratch> --ghost-steps 2000 --census-n 1000000
 ```

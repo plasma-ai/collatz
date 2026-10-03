@@ -55,8 +55,9 @@ residual there and this map's gap g2 is one instrument menu for it.
 2. **HELD —
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 1 in the live ledger; it read tier 1 until a9fa24a6a lowered it
-   and tier 0 at 01e88d5a0), normalized as PF-H2-minus on
+   (tier 1 in the live ledger; it read tier 1 until 2026-09-18T00:26:09Z, when
+   it was lowered, and tier 0 as of 2026-09-18T09:03:29Z), normalized as
+   PF-H2-minus on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].**
    L528 is equivalent to: no `n ≥ 1`, `V ≥ 0` with `Div(n)`, `H2_V(n)`,
    `NT(n)` and `(F)`. Every downstream link attacks a residual orbit
@@ -444,9 +445,9 @@ residual there and this map's gap g2 is one instrument menu for it.
 
 **Composed warrant.** Held prefix: links 1–2, tier 0 (minimum over L315
 tier 2, L683 tier 0, and L325(e) tier 1 in the live ledger; the prefix read
-tier 1 until a9fa24a6a lowered L325 and tier 0 at 01e88d5a0). Links 3–6
-are tier-0 compositions at their card-recorded states; link 6 additionally
-conditional on gap g1. The
+tier 1 until 2026-09-18T00:26:09Z, when L325 was lowered, and tier 0 as of
+2026-09-18T09:03:29Z). Links 3–6 are tier-0 compositions at their
+card-recorded states; link 6 additionally conditional on gap g1. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
 the posed sub-problem of record — the cheapest link to move, gating two
 cells at once.

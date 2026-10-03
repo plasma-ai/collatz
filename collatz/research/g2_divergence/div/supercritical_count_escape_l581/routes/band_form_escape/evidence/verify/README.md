@@ -160,7 +160,7 @@ integer widths used by the corpus.
 The verdict-time live ledger snapshot used for Subject 2 records L325 and L326
 as proved and without stale markers.  The verifier harness reads their frozen
 cards, the L581 card, and the route card from a `git archive` extraction of
-commit `dc7eab8c759a9aad567565a1301e03056373abae`, compares each with its
+the repository as it stood on 2026-07-29, compares each with its
 bytes at that commit through `git show`, and checks their load-bearing
 carrier sentences.  L325(a) and L326(iii) are the only imported mathematical
 results in the independent derivation; L325(c) supplies the named
@@ -175,7 +175,7 @@ integer \(W\in[-4,4]\).  Every load-bearing comparison uses Python
 integers or `fractions.Fraction`; there are no floats or random samples.
 
 From the repository root, use `<frozen-input-tree>` for a `git archive`
-extraction of commit `dc7eab8c759a9aad567565a1301e03056373abae` (the
+extraction of the repository as it stood on 2026-07-29 (the
 frozen cards sit under `math/` at that commit):
 
 ```sh

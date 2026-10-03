@@ -14,7 +14,8 @@ from pathlib import Path
 from common import format_result
 
 
-PIN = "8c826aa4b8410e5b7d226684be1f33d2228056a4"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-30T21:38:42Z"
 SUBJECT = (
     "math/g2_divergence/L568_coset_minimum_reduction/leads/"
     "zone_ii_statement/evidence"

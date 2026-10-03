@@ -20,12 +20,11 @@ updated: 2026-08-05T00:00:00Z
 
 An isolated fresh-context non-author verifier (the independent
 verifier for the demand-law cluster) audited this lead's
-package frozen at commit `879fe71bb18eb0f708ab72ddedf2da16f55613b9` and
-returned **refuted-as-stated**, verbatim: "The restricted theorem, its
-two lemmas, the block-support limitation, and the BANK note survived
-independent mathematical attacks and fresh evidence reruns. The package
-nevertheless fails mandatory dependency part (e) at L600/L601." The
-verdict was accepted.
+package frozen on 2026-07-31 and returned **refuted-as-stated**,
+verbatim: "The restricted theorem, its two lemmas, the block-support
+limitation, and the BANK note survived independent mathematical attacks
+and fresh evidence reruns. The package nevertheless fails mandatory
+dependency part (e) at L600/L601." The verdict was accepted.
 
 ## What survived
 

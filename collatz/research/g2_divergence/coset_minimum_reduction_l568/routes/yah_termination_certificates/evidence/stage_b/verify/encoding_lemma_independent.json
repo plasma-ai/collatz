@@ -28,7 +28,6 @@
     "result": "all expected canonical transitions licensed exactly",
     "wrong_carry_branches_checked": 2320
   },
-  "pin": "a03277ade1b38b89edc7461f06bce916bc1067aa",
   "reproducibility_findings": {
     "cited_generated_rule_files_present_at_pin": {
       "generated_rules.json": false,
@@ -53,5 +52,6 @@
     "ordered_rule_pair_internal_rhs_lhs_overlaps": 9,
     "static_errors": [],
     "unexpected_nondeterministic_lhs": {}
-  }
+  },
+  "subject_date": "2026-07-31T13:04:34Z"
 }

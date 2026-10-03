@@ -547,12 +547,12 @@ corpus-local content of the witness section is the exact construction on
 this surface and its fiber-mixing consequence. The prefix bijection is
 re-proved here by the elementary one-step inverse, and every load-bearing
 finite identity is checked in the local evidence. The certified convergent list and its alternating signs are
-read from L261 (tier 0; at 6c1c2eefb it read tier 2); L315 (tier 2) supplies
-only the north-star context.
-L568 and the tape-weld/Zone-II ladder entries inform the vocabulary but do not
-support the proof: the zero-run recurrence, coherence, sheet criterion, and
-anchor membership used here are all re-derived in this package. L601's tape
-notation and the eventually-periodic formula are likewise re-derived at the
+read from L261 (tier 0; as of 2026-09-17 it read tier 2); L315 (tier 2)
+supplies only the north-star context. L568 and the tape-weld/Zone-II ladder
+entries inform the vocabulary but do not support the proof: the zero-run
+recurrence, coherence, sheet criterion, and anchor membership used here are
+all re-derived in this package. L601's tape notation and the
+eventually-periodic formula are likewise re-derived at the
 one explicit finite-reading witness.
 
 ## How to verify

@@ -50,11 +50,11 @@ retains the threshold event, certified brackets, and safe width and remains
 proved at tier 0. Two examiner reports have read the repaired form without
 grading it. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
-at revision `ff6c9f2d` is refutation-failed for (B) under the stated L2 and
+as of 2026-09-12T01:20:11Z is refutation-failed for (B) under the stated L2 and
 L369 assumptions and does not examine (A), (C), (D), the Haar law, or the
 consumers. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
-at revision `345444af` is refutation-failed for (A)–(D), refuted-as-stated
+as of 2026-09-12T05:41:45Z is refutation-failed for (A)–(D), refuted-as-stated
 for the proof page's universal Scope gloss, and unverified for Lemma E's DP
 provenance. Neither carries an accepted grade; the open obligation is a
 whole-row standing decision that reconciles their scopes with the card.
@@ -143,12 +143,13 @@ recorded in the source inventory. Respect their dependency order:
    clause 2, and its three engines. A failure of corrected clause 2 or
    the section C criterion invalidates the consequences that consume it.
 
-The recorded target pin is `fd06746d09b23a3539dcaa5b9742426940a36ce5`.
-An audit of a later form must identify the actual statement it reads instead
-of treating the pin as a verdict. Each target needs exact surviving/refuted
-scope and a disjoint harness with planted controls. The moving-target
-interval-avoidance count itself remains an open mathematical task; changing
-it to a fiber-multiplicity count would answer a different question.
+The recorded target is the cluster's text as it stood on
+2026-08-01T06:02:37Z. An audit of a later form must identify the actual
+statement it reads instead of treating that date as a verdict. Each target
+needs exact surviving/refuted scope and a disjoint harness with planted
+controls. The moving-target interval-avoidance count itself remains an open
+mathematical task; changing it to a fiber-multiplicity count would answer a
+different question.
 
 **S-unit alignment bridge.** The
 [[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|bridge core]]
@@ -278,7 +279,7 @@ candidacy is not an open literature target.
 
 | Product | Existing standing | Missing statement check |
 | --- | --- | --- |
-| L325 | Whole row tier 1 on the refutation review filed under its `evidence/verify/` (it read tier 1 until a9fa24a6a lowered it for want of a retained record); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
+| L325 | Whole row tier 1 on the refutation review filed under its `evidence/verify/` (it read tier 1 until 2026-09-18, when it was lowered for want of a retained record); Lean triple and claim pin present | Non-author whole-statement comparison with the card and correspondence record |
 | L619 | Whole row tier 0; Lean triple and claim pin present | Non-author whole-statement comparison |
 | L581-PI | Kernel fragment, with no separate claim surface; L581 remains tier 0 | Audit the exact fragment and its scope, without promoting the enclosing row |
 | L393(a)+(b) | Tier-1 fragment and plain-namespace Lean modules; whole row tier 0 | Audit its statement-correspondence record; (c)+(d) are outside the kernel fragment |
@@ -301,24 +302,26 @@ committed inputs before any history reset.
 
 - G0 relative-phase wall: the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|corner verification home]]
-  contains the independent countersign and decisive harness for frozen pin
-  `fcd08fb40b8834aa267eda51b37269f495dc6fba`.
+  contains the independent countersign and decisive harness for the page
+  as it stood on 2026-07-31T11:57:37Z.
 - G0 carry/corner record: the
   [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|report]]
   and keeper legs identify the universal-ladder survivor, `p`-adic least-depth
-  correction, theta sign counterexample, and L620 scope failure at `d4dcc55e`.
+  correction, theta sign counterexample, and L620 scope failure as of
+  2026-07-31T23:52:51Z.
 - L585 and L586: their verification homes retain the independent countersign
-  and its six harness legs for `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
+  and its six harness legs for the tree as it stood on
+  2026-07-31T15:42:37Z.
 - Digit-forcing alignment bridge: its
   [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|verification README]]
   records the six legs, verdicts, dependency audit, rerun commands, and named
-  failing inputs for `402c91c37b7f9d86a5c41494dc53ab07a8dabaae`.
+  failing inputs for the bridge as it stood on 2026-08-01T00:37:47Z.
 - G2 prime record: the
   [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|financing report]]
-  at `a2bc488a` has eleven independent legs at their owning objects. L583's
-  canonical-word-values record distinguishes two defects, the surviving core,
-  and printed-but-not-gated evidence. Financing preserves the corrected census,
-  sliver, and horizon scopes and extended-levels record. The
+  as of 2026-07-31T20:36:28Z has eleven independent legs at their owning
+  objects. L583's canonical-word-values record distinguishes two defects, the
+  surviving core, and printed-but-not-gated evidence. Financing preserves the
+  corrected census, sliver, and horizon scopes and extended-levels record. The
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|parity-bit event]]
   records the T3/T6 adjudications and counterexample driver. Those
   refuted-as-stated evidence/scope verdicts do not refute every retained core

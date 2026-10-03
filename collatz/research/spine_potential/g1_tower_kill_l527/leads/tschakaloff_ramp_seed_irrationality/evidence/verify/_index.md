@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
-updated: 2026-10-02T20:23:37Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify
@@ -27,8 +27,8 @@ deliberately red negative control.
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/check_core.py|check_core.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record|first_cycle_record]]: First-cycle survival record: an independent, non-author,
-fresh-context verifier charged to refute the AP-ramp candidate at
-pinned commit 9aa42d28 returned refutation-failed — the collapse to
+fresh-context verifier charged to refute the AP-ramp candidate as of
+2026-07-30 returned refutation-failed — the collapse to
 a single Tschakaloff value, the specialized 2-adic Tschakaloff
 lemma, tail transport, and the family's DIV*-and-H1 membership all
 survived a pre-frozen attack list and a structurally disjoint keeper
@@ -59,14 +59,14 @@ claim.
 
 ## Second-cycle survival record (graded accepted)
 
-An isolated fresh-context verifier attacked the R1/R2 core at
-commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the pass was graded
-accepted and the core **survived — a second survived independent
-cycle** (the author-chain audit and the first independent cycle are
-recorded in `audit.md` and on the lead page). Verified exactly, by a
-structurally disjoint route (finite runs grouped as exact rationals,
-the finite telescope's terminal boundary term retained, exact
-`Fraction` coefficients — never the author's modular per-`1` sums):
+An isolated fresh-context verifier attacked the R1/R2 core as of
+2026-08-01; the pass was graded accepted and the core **survived — a
+second survived independent cycle** (the author-chain audit and the
+first independent cycle are recorded in `audit.md` and on the lead
+page). Verified exactly, by a structurally disjoint route (finite runs
+grouped as exact rationals, the finite telescope's terminal boundary
+term retained, exact `Fraction` coefficients — never the author's
+modular per-`1` sums):
 
 1. **The two-point regrouping identity**
    `nu(v) = −1 − rho·(f_q(rho) − 2^{−g0} f_q(rho·2^{−h}))`

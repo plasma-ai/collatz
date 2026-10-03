@@ -31,7 +31,7 @@ from fractions import Fraction
 from pathlib import Path
 
 
-PIN = "fcd08fb40b8834aa267eda51b37269f495dc6fba"
+SUBJECT_DATE = "2026-07-31T11:57:37Z"
 A = 325919355854421968365
 K = 205632218873398596256
 PAGE_PRIME = 44835377399
@@ -646,7 +646,7 @@ def main() -> int:
 
     report = {
         "schema": 1,
-        "frozen_pin": PIN,
+        "subject_date": SUBJECT_DATE,
         "control": args.control,
         "legs": legs,
         "failures": failed,

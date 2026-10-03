@@ -1,13 +1,13 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/six_claim_batch
 desc: |
-  The GAP-B route's two subjects of the sealed six-claim batch at pin
-  a2bc488a, adopted: subject (e)'s structurally disjoint reverse/high-bit
-  transfer attack — the 1,016-word, 6,152-row reverse enumeration
-  behind the route's survival statement, with the position-22-versus-21
-  discriminating witness — and subject (f)'s symbolic boundary and exact
-  ledger leg, which produced the counterexample to exact successor
-  capital.
+  The GAP-B route's two subjects of the sealed six-claim batch as of
+  2026-07-31, adopted: subject (e)'s structurally disjoint
+  reverse/high-bit transfer attack — the 1,016-word, 6,152-row reverse
+  enumeration behind the route's survival statement, with the
+  position-22-versus-21 discriminating witness — and subject (f)'s
+  symbolic boundary and exact ledger leg, which produced the
+  counterexample to exact successor capital.
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z

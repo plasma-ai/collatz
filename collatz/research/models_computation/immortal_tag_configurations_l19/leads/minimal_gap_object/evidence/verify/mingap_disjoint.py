@@ -27,7 +27,8 @@ from fractions import Fraction
 from pathlib import Path
 
 
-PIN = "225143173acd75c6a26938345b88c5fa1f6f7bd4"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-31T00:03:20Z"
 TABLE_PATH = (
     "math/models_computation/L19_immortal_tag_configurations/"
     "leads/minimal_gap_object/evidence/data/u2_machine.json"

@@ -131,8 +131,8 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], and
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], the reciprocal-sum
-   and run-mass frame (L325 and L330 at tier 1, L343 at tier 0; L343 read
-   tier 1 at a9fa24a6a; on distinct-values positive \(T\)-orbits), with the
+   and run-mass frame (L325 and L330 at tier 1, L343 at tier 0; L343 read tier
+   1 as of 2026-09-18; on distinct-values positive \(T\)-orbits), with the
    floor itself held:
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0) proves
    it, and L325(e) (tier 1) carries it one way to the face.**  L325 gives the
@@ -286,13 +286,13 @@ statement shells; no tier rides any of them.
    coset_coherence_inequality]]).**  The exact signed affine identities of
    [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] and
    [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]] (each
-   tier 0; at a9fa24a6a they read tier 1) stop at power-of-three
+   tier 0; as of 2026-09-18 they read tier 1) stop at power-of-three
    conductors; L557 proves those conductors are disjoint from the S-unit
    family except at \(3\).
-   [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]] (tier 0; at
-   a9fa24a6a it read tier 1) gives \(2^eM=1+3^nt\) on full periods, while
+   [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]] (tier 0; as
+   of 2026-09-18 it read tier 1) gives \(2^eM=1+3^nt\) on full periods, while
    [[theory/g2_divergence/L562_saturated_stretch_survival/_index|L562]] (tier 0;
-   at a9fa24a6a it read tier 1) supplies a local saturated-word law; neither
+   as of 2026-09-18 it read tier 1) supplies a local saturated-word law; neither
    lower-bounds a proper offset-window minimum or proves divergence
    impossible.  The missing bridge must transport from \(3^{2k_1}\), or
    descend from \(\langle8\rangle\) to \(\langle2\rangle\), into
@@ -478,7 +478,7 @@ The corset rows
 [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]],
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], and
 [[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547]] (each tier 0;
-at a9fa24a6a they read tier 1) sharpen the DIV enemy and prove
+as of 2026-09-18 they read tier 1) sharpen the DIV enemy and prove
 partial/logarithmic floors (the full floor is L683's, entry 4), but
 they do not bound entry counts or close L565's tail, so they are ammunition
 for the KS-mass program retained under entry 6 rather than an extra arrow.

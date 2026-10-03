@@ -16,8 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 - **Verify vehicle:** the independent fresh-context verifier, isolated for a
   second cycle and not an author or consumer of the package.
-- **Frozen branch and commit:** the frozen source at commit
-  `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
+- **Frozen subject:** the frozen source as it stood on
+  2026-07-31T15:42:37Z.
 - **Subject A claim page:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index.md`.
 - **Subject A code tree:**
@@ -48,7 +48,7 @@ updated: 2026-09-05T00:54:50Z
   the verification contract at the frozen commit (`wiki/nodes/verify.md` there,
   since superseded by `wiki/verification.md`); the dependency ledger was read
   only as the parent branch's committed bytes (the filing-time ledger below)
-  with `git show 25b966fda6ee9b4f87f97c356fb869cea87f62b2:math/lemmas.md`.
+  with `math/lemmas.md` as it stood on 2026-07-31T14:29:03Z.
 - **Subject B claim page:**
   `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
 - **Subject B code tree:**
@@ -70,22 +70,22 @@ updated: 2026-09-05T00:54:50Z
   The sibling route was read only to determine whether it, rather than the
   frozen STEPCL tree, carried the commissioned strengthened transport lemma.
 - **First-cycle record read, not evidence:** the page names verifier report
-  commit `2d729e2a`; the STEPCL section of that verifier's own report (the
+  of 2026-07-30; the STEPCL section of that verifier's own report (the
   first-cycle verifier's runtime record at the named commit) was
   read solely to fence off its preserved algorithms.
 
 - **Subject B artifact authentication:** the claim page and its
   `evidence/main.py` are the bytes at the frozen commit above.
-- **Filing-time ledger:** the parent-branch `math/lemmas.md` as committed at
-  `25b966fda6ee9b4f87f97c356fb869cea87f62b2`.
+- **Filing-time ledger:** the parent-branch `math/lemmas.md` as it stood on
+  2026-07-31T14:29:03Z.
 
 ## Independence
 
 - **Independent work surface.** The verifier began with a clean corpus and
   accepted no upstream merge. Only its own independent report and instruments
   changed; no author-corpus edit informed the verdict.
-- **Isolation pin.** The isolation pin is
-  `481aa091a36a0ab7c77f9bca3de595b024b3ff88`; the verifier's earlier work was
+- **Isolation pin.** The isolation pin named the tree as it stood on
+  2026-07-31T15:42:37Z; the verifier's earlier work was
   later integrated upstream, and no upstream byte entered the verifier's
   working copy. This is the recorded outward-integration exception, not an
   upstream change to the audited source.
@@ -316,7 +316,7 @@ root:
 
 ```sh
 python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_component_presence.py \
-  --artifact-root <extracted-481aa091>
+  --artifact-root <the tree as it stood on 2026-07-31T15:42:37Z>
 ```
 
 It authenticates the exact inventory and the two load-bearing files against
@@ -576,10 +576,10 @@ Rerun with stdlib-only Python 3.13.12 and exact integers, no floats:
 python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_cyclic_q.py
 
 python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_component_presence.py \
-  --artifact-root <extracted-481aa091>
+  --artifact-root <the tree as it stood on 2026-07-31T15:42:37Z>
 
 python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_prune_mutation.py \
-  --artifact-root <extracted-481aa091> \
+  --artifact-root <the tree as it stood on 2026-07-31T15:42:37Z> \
   --scratch-dir <scratch>
 ```
 

@@ -18,7 +18,8 @@ from pathlib import Path
 import subprocess
 
 
-PIN = "a03277ade1b38b89edc7461f06bce916bc1067aa"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-31T13:04:34Z"
 ROUTE = (
     "math/g2_divergence/L568_coset_minimum_reduction/routes/"
     "yah_termination_certificates"
@@ -242,7 +243,7 @@ def main() -> int:
         mutation_rejections[name] = failed
 
     record = {
-        "pin": PIN,
+        "subject_date": PIN,
         "arithmetic_model": (
             "base-10^4 bounded limbs; schoolbook repeated multiply; exact integer "
             "comparisons only; no float/log/pow/whole-integer bit shift"

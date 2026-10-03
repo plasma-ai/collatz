@@ -41,7 +41,7 @@ post-FLOOR hypothesis set by explicit witness).
 the obstruction it revealed**. No verification tier is asserted.
 
 **Verification record.** This fence survived an independent fresh-context
-refutation cycle run by an independent verifier at commit 026d9233: the
+refutation cycle run by an independent verifier as of 2026-07-30: the
 refutation failed, and the cycle's structurally disjoint keeper leg is preserved
 at `evidence/verify/`, its printed batch label named for the subject — it
 attacks the Families P/Z inventory statements with independent exact-integer

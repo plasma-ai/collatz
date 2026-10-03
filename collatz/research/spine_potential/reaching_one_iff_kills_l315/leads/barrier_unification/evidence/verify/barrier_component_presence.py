@@ -15,7 +15,8 @@ import subprocess
 from pathlib import Path
 
 
-REV = "481aa091a36a0ab7c77f9bca3de595b024b3ff88"
+# Not rerun; the text of that date is not retained.
+REV = "2026-07-31T15:42:37Z"
 
 
 SUBJECT_REL = Path(

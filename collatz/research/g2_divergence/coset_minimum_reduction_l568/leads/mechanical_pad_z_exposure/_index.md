@@ -187,8 +187,8 @@ refinement closes the face — are recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Honest limits.** Per-rung, per-window-family computation plus cited
-rows read at their live ledger tiers (L261 tier 0; at 6c1c2eefb it read
-tier 2); none of it touches (R-a) itself. The exclusion binds the
+rows read at their live ledger tiers (L261 tier 0; as of 2026-09-17 it
+read tier 2); none of it touches (R-a) itself. The exclusion binds the
 slow witness family (pads = prefixes/shifts of the canonical word at
 intercept 0). Nothing here advances SC_HIRC itself; it maps the
 countermodel space.

@@ -2,10 +2,10 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report
 desc: |
   The retained subject-4 record of the batch fresh-context verification of
-  this lead at pin bfee10d3: restatement, checklist, weakest steps,
-  strongest attack, dependency check and the subject-level verdict
+  this lead as of 2026-07-30T08:55:26Z: restatement, checklist, weakest
+  steps, strongest attack, dependency check and the subject-level verdict
   (refuted-as-stated, with the per-result survivals) reproduced verbatim
-  from the report at commit 50226448, with source, shared-section
+  from the report of 2026-07-30T15:04:16Z, with source, shared-section
   pointers, historical-path note and attribution exactly as the report
   records it. Tier-0 lead material; no tier movement.
 tags: []
@@ -19,8 +19,8 @@ updated: 2026-09-09T05:26:58Z
 ***
 
 Retained subject 4 of the four-claim batch fresh-context verification report
-of the independent fresh-context verifier, filed at commit 50226448 — the
-report the lead page's verification and repair record cites. The subject
+of the independent fresh-context verifier, filed on 2026-07-30T15:04:16Z —
+the report the lead page's verification and repair record cites. The subject
 is a tier-0 lead, not a claim row, and the report moves no tier. The
 subject's own sections — restatement, checklist, weakest steps, strongest
 attack, dependency check, verdict — are reproduced below verbatim, except
@@ -28,10 +28,9 @@ that the dependency check's ledger read command names the parent revision
 in place of the branch that held it. The in-place repairs the lead page
 records answer this subject's three defects.
 
-**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
-where the report was the verifier's tracked `REPORT.md` in its own runtime
-tree. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed
-that tree from the repository and ignored it, and the report never had a home
+**Source.** The report was the verifier's tracked `REPORT.md` in its own
+runtime tree as it stood on 2026-07-30T15:04:16Z. On 2026-09-05 that tree was
+removed from the repository and ignored, and the report never had a home
 in the corpus proper (theory, research, library), which is why it is filed
 here. The original is 1291 lines. A readable copy,
 `evidence/verify/assets/original_report.md`, sits under
@@ -40,8 +39,8 @@ verification home, the first subject's claim, whose index records the provenance
 and lists the copy's substitutions]]. The subject sections below are lines
 1037–1291 of the original, with one substitution: the dependency check's
 ledger read command, which the original wrote against the parent branch,
-is written here against that branch's tip at filing time, `409cdd53`; the
-readable copy writes the same commit in full.
+is written here against that branch's tip at filing time, as it stood on
+2026-07-30T12:13:25Z; the readable copy names the same state.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-subject frozen read sets), its `## Independence` section (lines
@@ -51,14 +50,14 @@ received) and its `## Harness index` (lines 120–310: every preserved leg
 with its rerun command and printed result) are shared by all four subjects and
 apply to this subject. They are retained in the preserved original and are not
 repeated here. Harness items 12–14 are this subject's baseline and two
-independent legs; they were not adopted into this tree and exist only beside
-the report at commit 50226448.
+independent legs; they were not adopted into this tree and existed only
+beside the report of 2026-07-30T15:04:16Z (they are not retained).
 
-**Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
-verification order L571, L584, L581, then the `rung_transfer_break` lead.
-The Independence section records that the five frozen files (page,
-evidence index, `main.py`, `adversarial.py`, `window_census.py`) all
-matched their Git blobs at the pin.
+**Frozen subject.** The paths named below as they stood on
+2026-07-30T08:55:26Z; verification order L571, L584, L581, then the
+`rung_transfer_break` lead. The Independence section records that the five
+frozen files (page, evidence index, `main.py`, `adversarial.py`,
+`window_census.py`) all matched their Git blobs at the pin.
 Frozen pages and code read for this subject, quoted verbatim from the subject
 block:
 
@@ -71,10 +70,11 @@ block:
 **Historical paths.** Paths inside the report are kept verbatim and refer to
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
-leads; `harness/…` and `tmp/execute/…` name files beside the report at
-commit 50226448; `409cdd53:math/lemmas.md` is the parent branch's ledger as
-read at filing time, the one line written against a revision rather than
-kept verbatim. The audited subject is unchanged.
+leads; `harness/…` and `tmp/execute/…` name files beside the report of
+2026-07-30T15:04:16Z; `math/lemmas.md` as it stood on 2026-07-30T12:13:25Z
+is the parent branch's ledger as read at filing time, the one line written
+against a dated state rather than kept verbatim. The audited subject is
+unchanged.
 
 **Attribution, as the report records it.** The report identifies the reviewer
 only as the independent verifier and its branch; its prose is first person and
@@ -290,12 +290,11 @@ fails modular equality, and deleting \(\sigma2^t\) fails CIRC-1.
 
 ## Subject 4 (rung_transfer_break) — dependency check
 
-At filing time the sanctioned read
-`git show 409cdd53:math/lemmas.md` was from parent commit
-`409cdd536f2e4fb1105a7bfa19ef411c499330e0`. L146/L147 stand proved at tier
-1, L260/L261 at tier 2, L343 at tier 1, and L568 at tier 0; none carries a
-stale mark in the printed rows. The `ladder_step_closure` source is itself a
-tier-0 lead, not a ledger claim.
+At filing time the sanctioned read was `math/lemmas.md` as it stood on
+2026-07-30T12:13:25Z (the parent branch's ledger). L146/L147 stand proved at
+tier 1, L260/L261 at tier 2, L343 at tier 1, and L568 at tier 0; none
+carries a stale mark in the printed rows. The `ladder_step_closure` source
+is itself a tier-0 lead, not a ledger claim.
 
 Two readings must be filed. On the **clause-local arithmetic reading**, no
 claim premise is consumed: every audited object and identity is defined on

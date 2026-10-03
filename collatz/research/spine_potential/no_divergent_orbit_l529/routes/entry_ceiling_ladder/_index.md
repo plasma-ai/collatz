@@ -36,8 +36,8 @@ completions: for every n >= 1 and strictly increasing (k_p) with the
 named profile, n + Sigma_p 2^{k_p} 3^{-p} != 0 in Z_2 while the series
 converges in R. The R-side term profile is the grade. The occupancy
 dictionary (read live: L327, L343 and L547 tier 0; L343 and L547 read
-tier 1 at a9fa24a6a): L327 (occupancy criterion and capacity), L343
-(dwell cap), L547 (logarithmic corset) convert the band's profile
+tier 1 as of 2026-09-18): L327 (occupancy criterion and capacity),
+L343 (dwell cap), L547 (logarithmic corset) convert the band's profile
 into cumulative dyadic occupancy Sigma_{j<=y} V_j of the blocks
 B_j = [2^j, 2^{j+1}): a band realizer at profile f(p) = p^beta forces
 return counts R_j >~ j^{1/beta - 2}.

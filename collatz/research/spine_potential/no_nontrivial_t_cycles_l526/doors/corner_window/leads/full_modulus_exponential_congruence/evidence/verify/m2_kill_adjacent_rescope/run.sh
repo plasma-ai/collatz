@@ -2,7 +2,8 @@
 # evidence: entry historical 2026-07-31
 set -euo pipefail
 
-PIN=5204a79cc259b282121763f233f2bc7486dde708
+# Not rerun; the text of that date is not retained.
+PIN=2026-07-31T06:43:51Z
 FM_REL=math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/full_modulus_exponential_congruence
 M2_REL=math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/full_modulus_m2
 ADJ_REL=math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport

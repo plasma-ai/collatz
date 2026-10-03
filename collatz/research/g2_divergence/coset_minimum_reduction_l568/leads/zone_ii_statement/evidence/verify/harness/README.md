@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/README
 title: Zone-II independent verifier harness
-desc: Runnable verifier-side harness for the Zone-II statement pinned at 8c826aa4, adopted whole from the verifier; exact rerun command, arithmetic discipline, disjoint-route rationale, and per-module falsifiers.
+desc: Runnable verifier-side harness for the Zone-II statement frozen on 2026-07-30, adopted whole from the verifier; exact rerun command, arithmetic discipline, disjoint-route rationale, and per-module falsifiers.
 tags: []
 sources: []
 created: 2026-07-31T01:05:04Z
@@ -12,9 +12,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This is the runnable verifier-side harness for the artifact pinned at
-`8c826aa4b8410e5b7d226684be1f33d2228056a4`. It was written from the frozen
-card's definitions, not copied from the author's probe code.
+This is the runnable verifier-side harness for the artifact frozen on
+2026-07-30. It was written from the frozen card's definitions, not copied
+from the author's probe code.
 
 ## Exact rerun
 

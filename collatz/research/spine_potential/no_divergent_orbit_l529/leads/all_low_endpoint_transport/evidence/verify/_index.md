@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify
@@ -21,8 +21,8 @@ mutation inputs for the preserved disjoint verification legs.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/repro_disjoint.py|repro_disjoint.py]]: ...
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/second_cycle_record|second_cycle_record]]: Non-author adversarial disposition for the ALET lead package at pin
-009a3af4 -- refuted-as-stated on Lemma 2's canonical-mantissa
+[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/second_cycle_record|second_cycle_record]]: Non-author adversarial disposition for the ALET lead package as of
+2026-07-31 -- refuted-as-stated on Lemma 2's canonical-mantissa
 identification by the exact witness d=(1,2), g=(1), N=1, with
 Theorem 1, the residue/endpoint identities, Theorems 3-4,
 Corollary 5, and Theorem D surviving by name. The exact certificate

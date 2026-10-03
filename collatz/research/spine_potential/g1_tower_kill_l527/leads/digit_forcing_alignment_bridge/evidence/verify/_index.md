@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify
@@ -22,7 +22,7 @@ updated: 2026-09-17T13:24:44Z
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|README]]: Verdict summary, grading and dependency-audit record, rerun
 commands, and provenance for the six adopted keeper legs of the
 bridge package's first completed independent verification cycle
-(frozen pin 402c91c3, the durable reference).
+(frozen on 2026-08-01).
 
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/audit_author_gating.py|audit_author_gating.py]]: ...
 
@@ -57,10 +57,9 @@ own standing, not part of that cycle's grade.
 ## Verifier-filed record (UNGRADED)
 
 **Standing: verifier-filed, UNGRADED.** An isolated fresh-context
-verifier filed this verdict at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
-on it, so it stands at verifier-filed standing only — never as an
-accepted grade.
+verifier filed this verdict on 2026-08-01T02:56:10Z; no grading
+iteration ran on it, so it stands at verifier-filed standing only —
+never as an accepted grade.
 
 **Mathematical refutation against displayed page content, since
 repaired.** The review found N1(5)'s claimed limit

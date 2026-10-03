@@ -27,7 +27,6 @@
       "termination_is_hypothesis": true
     }
   },
-  "pin": "a03277ade1b38b89edc7461f06bce916bc1067aa",
   "quota_certificate": {
     "comparison": "3^3419 < 2^5419",
     "difference_sha256": "b5e983ddec21c8942008149a0b9b903a1a911dff0fd42668a32af21d9108bfcc",
@@ -50,5 +49,6 @@
     "prefixes_checked": 8912898,
     "preload_mutation_rejected": true,
     "words_checked": 524286
-  }
+  },
+  "subject_date": "2026-07-31T13:04:34Z"
 }

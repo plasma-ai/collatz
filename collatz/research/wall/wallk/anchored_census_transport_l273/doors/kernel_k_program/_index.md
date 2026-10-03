@@ -5,7 +5,7 @@ desc: |
   standing: the mirror slack calculus (filed as L563), the exact aggregate
   (L545), the pointwise strata floors (refuted as worded; repaired narrowly
   as L548), and the census certificates (L564) -- all four at tier 0
-  (L548 read tier 1 at a9fa24a6a), importing no outside standing and
+  (L548 read tier 1 as of 2026-09-18), importing no outside standing and
   supplying no windowed coset-minimum lower bound. SBC and NK's
   departure-chain semantics stay uncarded leads; the pointwise gap is
   the residual.
@@ -36,7 +36,7 @@ aggregate and the pointwise strata floors now have the qualified filings
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
 (tier 0) and narrow
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
-(tier 0; it read tier 1 at a9fa24a6a), respectively. None of these
+(tier 0; it read tier 1 as of 2026-09-18), respectively. None of these
 filings supplies the missing pointwise floor; this door keeps the
 rest of that record at its honest standing so nobody re-derives it
 blind or relies on it beyond that standing.

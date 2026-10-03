@@ -37,11 +37,12 @@ obstruction with its kill tests, not a promotion.
 
 ## Independent verification record
 
-**Candidate verdict: refuted-as-stated on the frozen surface at pin
-`89da162e`.** The fresh-context ruling is recorded at report commit
-`1703e424`; the verifier's leg and its candidate record are
-preserved at `evidence/verify/`. The verifier worked in isolation from
-the author, with no shared channel, and read committed bytes only.
+**Candidate verdict: refuted-as-stated on the frozen surface as of
+2026-07-30T13:55:32Z.** The fresh-context ruling is recorded in the
+report of 2026-07-30T17:16:25Z; the verifier's leg and its candidate
+record are preserved at `evidence/verify/`. The verifier worked in
+isolation from the author, with no shared channel, and read committed
+bytes only.
 
 The report retained Lemma 0 on the classical-import reading, Lemma 1,
 clauses (a)--(d), the exact 249,944/524,288 census, the coherence identity
@@ -57,17 +58,17 @@ premise. Clause (g) is conditional on L601's named positionality inventory
 and does not treat that tier-0 row as independently warranted.
 
 Two post-report corrections are disclosed. The FLOOR obituary
-cross-reference inside clause (f) postdates the assessed surface at pin
-`89da162e` (the report never saw that sentence); its narrowed restatement
-below is author judgment, not report authority. And the report retained
-the band-run obstruction within its stated fence, but a later transport
-check found its two sheets interchanged — the import had skipped L568's
-twin clause — so the band-run section below carries the corrected
-attribution, with the zero-run sign lemma and the exhaustive `(19,12)`
-census as its warrant. This fold and the repairs below are author-side
-adjudication and assert no verification tier.
+cross-reference inside clause (f) postdates the assessed surface as of
+2026-07-30T13:55:32Z (the report never saw that sentence); its narrowed
+restatement below is author judgment, not report authority. And the
+report retained the band-run obstruction within its stated fence, but a
+later transport check found its two sheets interchanged — the import had
+skipped L568's twin clause — so the band-run section below carries the
+corrected attribution, with the zero-run sign lemma and the exhaustive
+`(19,12)` census as its warrant. This fold and the repairs below are
+author-side adjudication and assert no verification tier.
 
-**Second independent verification (candidate; frozen pin `22514317`).**
+**Second independent verification (candidate; frozen on 2026-07-31).**
 The disjoint verifier retained Lemmas 0--2 with their qualifiers, clauses
 (a)--(g), the `(19,12)` `249,944` and `0/182/74` inventories, lift freedom,
 the `H≥D` boundary, band vacuity, the integer-slice restatement, and the

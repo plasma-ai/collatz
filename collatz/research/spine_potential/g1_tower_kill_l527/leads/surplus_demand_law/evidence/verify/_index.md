@@ -35,8 +35,7 @@ adopted runnable beside this record. No tier is asserted.
 ## Verdict of record (graded accepted)
 
 A batch isolated fresh-context verifier audited this lead's
-frozen repaired evidence at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
+frozen repaired evidence as of 2026-08-01 and filed
 **refuted-as-stated** on three surfaces; the grade was accepted, and
 the corresponding repairs are live in this evidence directory:
 

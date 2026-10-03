@@ -198,7 +198,7 @@ evidence leg reproduces exactly those ten by the same comparison kind.
 ## Rungs consumed (tier honesty)
 
 Every object composed here but L328 (tier 1, read live) is tier 0,
-L261 included (at 6c1c2eefb it read tier 2; background cross-check
+L261 included (as of 2026-09-17 it read tier 2; background cross-check
 only): N20/N20.1/N20.2/N20.3 are candidate proofs on the derivation
 page (conditional where labeled); L608 is tier 0 with its tier-1 gate
 open; the reuse law is a tier-0 lemma proved in place on the

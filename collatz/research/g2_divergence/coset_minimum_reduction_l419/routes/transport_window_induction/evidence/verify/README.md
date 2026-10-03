@@ -16,11 +16,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Frozen commit:
-`db7d3fb5d358295e5e49e1f8e8e678aa54331423`.  The verifier extracted every
-target from that commit and did not read a working-tree target.  The preserved
-legs use exact integer or `fractions.Fraction` arithmetic and do not import an
-author module.
+Frozen subject: the tree as it stood on 2026-07-31T02:30:20Z.  The
+verifier extracted every target from that tree and did not read a
+working-tree target.  The preserved legs use exact integer or
+`fractions.Fraction` arithmetic and do not import an author module.
 
 ## Subject A / TRANSPORT2 verdict (verbatim)
 
@@ -58,20 +57,19 @@ Each positive command must exit zero with its `*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
-## FIFTH frozen verdict at pin 078a0492
+## FIFTH frozen verdict of 2026-07-31T08:49:46Z
 
-At frozen commit `078a0492eb6911dc3263b4f392ff34aa1f0e526e`, the independent
-candidate verdict was **refutation-failed**. Backwards generation of each
-global 3-smooth witness reproduced the repaired denominator/binder surfaces
-without sharing the author's per-offset enumeration order.
+As of 2026-07-31T08:49:46Z, the independent candidate verdict was
+**refutation-failed**. Backwards generation of each global 3-smooth witness
+reproduced the repaired denominator/binder surfaces without sharing the
+author's per-offset enumeration order.
 
-`$ARTIFACT_ROOT` is a directory holding the `math/` tree of frozen commit
-`078a0492eb6911dc3263b4f392ff34aa1f0e526e` (the layout the leg reads); from the
-repository root:
+`$ARTIFACT_ROOT` is a directory holding the `math/` tree as it stood on
+2026-07-31T08:49:46Z (the layout the leg reads); from the repository root:
 
 ```sh
 ARTIFACT_ROOT="$(mktemp -d)"
-git archive 078a0492eb6911dc3263b4f392ff34aa1f0e526e math | tar -x -C "$ARTIFACT_ROOT"
+git archive <the tree as it stood on 2026-07-31T08:49:46Z> math | tar -x -C "$ARTIFACT_ROOT"
 ```
 
 ```sh

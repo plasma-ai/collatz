@@ -20,11 +20,10 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author verifier (the independent
-verifier for the corridor packages) audited this lead frozen at
-commit `009a3af42b189bd38eb6cf0a99a102c5c69b9313` in two packages and
-returned **refuted-as-stated** on both — refutations of the
-artifact/claim surfaces, with the mathematics surviving whole and not
-promoted by the pass.
+verifier for the corridor packages) audited this lead frozen on
+2026-07-31 in two packages and returned **refuted-as-stated** on both
+— refutations of the artifact/claim surfaces, with the mathematics
+surviving whole and not promoted by the pass.
 
 ## First package — the `w_FE` floor
 

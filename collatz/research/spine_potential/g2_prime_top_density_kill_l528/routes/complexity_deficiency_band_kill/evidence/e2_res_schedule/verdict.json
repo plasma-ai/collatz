@@ -5,7 +5,7 @@
   },
   "clean_windows": 0,
   "completed_cycles": 23,
-  "digest_note": "schedule_sha256 is the digest of the computed 200,000-symbol schedule word, not of a repository file",
+  "digest_note": "schedule_sha256_prefix is the first eight hex characters of the SHA-256 of the computed 200,000-symbol schedule word, which equals the tracked e4_res_composition/assets/schedule.bin",
   "failures": [],
   "floor_p_to_one_ninth": 3,
   "horizon": 200000,
@@ -22,9 +22,10 @@
     "repaired_low16_196": true,
     "repaired_low4_82": true,
     "schedule_sha256_prefix_72335028": true,
-    "windows_checked_199966": true
+    "windows_checked_199966": true,
+    "word_equals_tracked_schedule_bin": true
   },
-  "schedule_sha256": "72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e",
+  "schedule_sha256_prefix": "72335028",
   "scope": "Word-level schedule only; no fixed integer realizer; (RES) is not settled.",
   "w2_completed_cycles": 23,
   "windows_checked": 199966

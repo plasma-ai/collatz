@@ -16,8 +16,8 @@ H = 200_000
 XR = 27
 W = 2
 L = 35
-# SHA-256 of the computed 200,000-symbol schedule word.
-EXPECTED_WORD = '72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e'
+# The tracked copy of the schedule word; the recomputed word must equal its bytes.
+TRACKED = HERE.parent / 'e4_res_composition' / 'assets' / 'schedule.bin'
 
 checks = {}
 def check(name, condition, detail):
@@ -61,7 +61,7 @@ word_hash = sha256(word_disk).hexdigest()
 check('schedule length', len(word_disk) == H, str(len(word_disk)))
 check('independent regeneration byte equality', word == word_disk,
       f'generated={len(word)} disk={len(word_disk)}')
-check('schedule hash', word_hash == EXPECTED_WORD, word_hash)
+check('word equals the tracked schedule.bin', word == TRACKED.read_bytes(), TRACKED.name)
 
 # W1 and completed-cycle census.
 completed_troughs = [(o,n) for o,n in troughs if n <= H]
@@ -166,8 +166,8 @@ all_ok = all(checks.values())
 result = {
     'arithmetic_model': 'exact Python integers and Fraction thresholds',
     'checks': checks,
-    'schedule_sha256': word_hash,
-    'digest_note': 'schedule_sha256 is the digest of the computed 200,000-symbol schedule word, not of a repository file',
+    'schedule_sha256_prefix': word_hash[:8],
+    'digest_note': 'schedule_sha256_prefix is the first eight hex characters of the SHA-256 of the computed 200,000-symbol schedule word, which equals the tracked e4_res_composition/assets/schedule.bin',
     'completed_cycles': len(completed_troughs),
     'windows_checked': windows,
     'repaired_counts': list(pre),

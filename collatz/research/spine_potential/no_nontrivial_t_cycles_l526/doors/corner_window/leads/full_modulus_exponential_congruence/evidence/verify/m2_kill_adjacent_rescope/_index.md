@@ -12,21 +12,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:47:35Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/README|README]]: Runbook for the Subject 4 harness: run.sh extracts frozen commit
-5204a79c itself and reruns all three author engines by an
-independent route that never imports a target script. The m=2
-calculations and the width-three table survive; the largest-start
-sentence does not (an even in-window counterexample — the maximum
-is the VALUATION 72, uniquely at odd cofactor 3), nor do two
-repaired-page surfaces. Six controls must return nonzero. Expected
-subject verdict: refuted-as-stated.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/README|README]]: Runbook for the Subject 4 harness (historical, not rerun): run.sh
+extracted the tree as it stood on 2026-07-31 and reran all three
+author engines by an independent route that imports no target
+script. The m=2 calculations and the width-three table survive;
+the largest-start sentence does not (an even in-window
+counterexample: the maximum is the VALUATION 72, uniquely at odd
+cofactor 3), nor do two repaired-page surfaces. Six controls must
+return nonzero. Expected verdict: refuted-as-stated.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/adjacent_audit.py|adjacent_audit.py]]: ...
 
@@ -36,9 +36,9 @@ subject verdict: refuted-as-stated.
 
 ***
 
-The independent verifier's preserved Subject 4 harness (frozen pin
-`5204a79cc259b282121763f233f2bc7486dde708`), adopted at this lead's verification
-home; it is also the executable carrier for the same subject's findings on
+The independent verifier's preserved Subject 4 harness (frozen on 2026-07-31),
+adopted at this lead's verification home; it is also the executable carrier for
+the same subject's findings on
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport]],
 whose verification record points here. The two Python legs are byte-identical to
 the verifier's; `run.sh` differs in its bootstrap lines (the verifier's scratch

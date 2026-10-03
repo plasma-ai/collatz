@@ -60,8 +60,8 @@ silently required a consecutive anchor tail, and its bank-slack sentence had the
 wrong implication direction. The present formulation narrows the obstruction to
 that consecutive-tail scope, records the cofinal countermodels, repairs the sign
 sentence and the depth-zero wording, and changes none of the surviving formulas
-— and it survived an independent fresh-context refutation cycle (recorded at
-commit 026d9233): the refutation failed, and the cycle's structurally disjoint
+— and it survived an independent fresh-context refutation cycle (recorded on
+2026-07-30): the refutation failed, and the cycle's structurally disjoint
 keeper leg is preserved at `evidence/verify/`, its printed batch label named for
 the subject — autonomous anchor hops generated backwards from `(d', g, m')`, the
 inclusive max-plus recursion exhausted over bounded integer boxes, block-level

@@ -2,14 +2,15 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify
 desc: |
   The retained subject-4 record of the batch fresh-context verification of
-  this lead at pin bfee10d3: subject-level verdict refuted-as-stated with the
-  per-result survivals, both dependency readings and the strongest
-  attack, reproduced verbatim from the report at commit 50226448. The two
-  independent verifier legs it names are not retained here.
+  this lead as of 2026-07-30T08:55:26Z: subject-level verdict
+  refuted-as-stated with the per-result survivals, both dependency readings
+  and the strongest attack, reproduced verbatim from the report of
+  2026-07-30T15:04:16Z. The two independent verifier legs it names are not
+  retained here.
 tags: []
 sources: []
 created: 2026-09-09T05:26:58Z
-updated: 2026-09-09T05:27:28Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify
@@ -17,10 +18,10 @@ updated: 2026-09-09T05:27:28Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|report]]: The retained subject-4 record of the batch fresh-context verification of
-this lead at pin bfee10d3: restatement, checklist, weakest steps,
-strongest attack, dependency check and the subject-level verdict
+this lead as of 2026-07-30T08:55:26Z: restatement, checklist, weakest
+steps, strongest attack, dependency check and the subject-level verdict
 (refuted-as-stated, with the per-result survivals) reproduced verbatim
-from the report at commit 50226448, with source, shared-section
+from the report of 2026-07-30T15:04:16Z, with source, shared-section
 pointers, historical-path note and attribution exactly as the report
 records it. Tier-0 lead material; no tier movement.
 

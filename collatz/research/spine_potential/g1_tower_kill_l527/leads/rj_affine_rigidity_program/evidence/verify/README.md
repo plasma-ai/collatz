@@ -16,10 +16,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-At frozen commit `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`, the candidate
-package verdict is **refutation-failed**. The non-author grading record concurs
-with that frozen-surface verdict. This is a tier-0 candidate record and makes no
-promotion.
+As of 2026-07-31, the candidate package verdict is **refutation-failed**. The
+non-author grading record concurs with that frozen-surface verdict. This is a
+tier-0 candidate record and makes no promotion.
 
 ## Surface 1: frozen package
 
@@ -32,7 +31,7 @@ The complete frozen package was refutation-failed; the integer-restricted succes
 attach to later author repairs.
 
 The preserved exact leg is `verify_wstar.py`, copied into this in-tree keeper
-from the verifier report commit `61bdc604`. Representative reruns from the
+from the verifier report of 2026-08-01. Representative reruns from the
 repository root:
 
 ```sh

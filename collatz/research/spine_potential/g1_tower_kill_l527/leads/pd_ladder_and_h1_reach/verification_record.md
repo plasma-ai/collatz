@@ -21,8 +21,7 @@ updated: 2026-08-05T00:00:00Z
 
 An isolated fresh-context non-author verifier (the independent
 post-repair verifier) audited the repaired schedule-family
-section of this lead frozen at commit
-`7840f2ce30cbd07cdf88029c005e29590e612c18` and returned
+section of this lead frozen on 2026-07-31 and returned
 **refutation-failed**, verbatim: "The repaired schedule-family surface
 survived every named mathematical, evidence, mutation, consequence, and
 dependency attack in this cycle." The grading record carries the

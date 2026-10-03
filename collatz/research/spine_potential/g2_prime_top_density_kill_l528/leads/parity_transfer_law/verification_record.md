@@ -19,8 +19,7 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass (the independent verifier)
-audited this lead frozen at pinned commit
-`2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` and returned
+audited this lead frozen on 2026-07-30 and returned
 **REFUTATION-FAILED**. Survived by name: the transfer identity
 (`b_{N+1} = (A + jP')/2^e`, `b_{N+1} mod 2 = (ĵ − j)/2^e`), the lift
 uniqueness, the 160-row compressed carrier, the exact one-hop state, the

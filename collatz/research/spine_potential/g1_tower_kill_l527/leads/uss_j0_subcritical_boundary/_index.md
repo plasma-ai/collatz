@@ -53,7 +53,7 @@ class entirely (the fence below).
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band_deficit_partition]]'s
 TRANSFER and the bridge's N1/N1′/R2 are tier 0 (candidate proofs, own
 chains); the bridge package's verification record is its first completed
-independent six-leg cycle (frozen pin 402c91c3,
+independent six-leg cycle (frozen on 2026-08-01,
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|the bridge's verify record]]):
 the THEOREM A, COROLLARY B, THEOREM N2 and package-head legs
 `refutation-failed`, the THEOREM N1 + COROLLARY N1′ and THEOREM R2 legs

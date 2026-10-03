@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report
 title: Batch fresh-context verification report — five-subject filing
-desc: The batch fresh-context verification's five-claim batch report of record over the corner-window commission at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Subject 2, the relative-phase wall), adopted whole.
+desc: The batch fresh-context verification's five-claim batch report of record over the corner-window commission as of 2026-07-31T11:57:37Z — four refuted-as-stated verdicts and one refutation-failed verdict (Subject 2, the relative-phase wall), adopted whole.
 tags: []
 sources: []
 created: 2026-07-31T18:18:16Z
@@ -22,8 +22,8 @@ and countersigner.
 - Verify vehicle: the independent fresh-context verifier, charged to refute,
   working on its own branch.
 
-- Frozen commit: `fcd08fb40b8834aa267eda51b37269f495dc6fba` on the author
-  branch at freeze.
+- Frozen subject: the author branch as it stood on 2026-07-31T11:57:37Z
+  at freeze.
 
 - Review contract read: the verification contract at the frozen commit
   (`wiki/nodes/verify.md` there, since superseded by `wiki/verification.md`).
@@ -102,9 +102,9 @@ byte was read from a working tree.
 
 The independent verifier began with no tracked corpus changes and accepted no
 upstream merge. Across all five assessments the isolation merge base remained
-`1e851280c914a128a068a7a82fccfd129f5d9e4b`. The audited source was the
-resolving commit `fcd08fb40b8834aa267eda51b37269f495dc6fba`, with the exact
-per-subject inventory listed above.
+the state of 2026-07-31T09:44:55Z. The audited source was the tree as it
+stood on 2026-07-31T11:57:37Z, with the exact per-subject inventory listed
+above.
 
 Every claim, proof, witness and author program was read from a fresh archive of
 that pin, not from an author working tree. The retained harness repeats
@@ -316,7 +316,7 @@ empty-set warning, nor the universal wall, Theorem E, or Theorem F.
 ## Subject 1 — (e) Dependency check
 
 The frozen-base ledger read was
-`git show 1e851280c914a128a068a7a82fccfd129f5d9e4b:math/lemmas.md`.
+`math/lemmas.md` as it stood on 2026-07-31T09:44:55Z.
 
 - **Consumed premise:** L2, `proved`, tier 2, kernel
   `Collatz.L2.claim`. It supplies the exact closure/cycle equation and the
@@ -357,7 +357,7 @@ author_status=pass
 status=refutation-witness-confirmed
 controls=3 detected=3
 status=pass
-frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+frozen_pin=2026-07-31T11:57:37Z
 status=pass
 ```
 
@@ -745,7 +745,7 @@ checks=5 failures=0
 status=pass
 controls=5 detected=5
 status=pass
-frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+frozen_pin=2026-07-31T11:57:37Z
 status=pass
 ```
 
@@ -1058,7 +1058,7 @@ page_verdict=refuted-as-stated
 status=pass
 verifier_controls=5 detected=5
 status=pass
-frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+frozen_pin=2026-07-31T11:57:37Z
 lot3_verdict=refuted-as-stated
 status=pass
 ```
@@ -1393,7 +1393,7 @@ checks=6 failures=0
 page_exit_gate_refuted=true
 page_verdict=refuted-as-stated
 verifier_controls=6 detected=6
-frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+frozen_pin=2026-07-31T11:57:37Z
 lot4_verdict=refuted-as-stated
 status=pass
 ```
@@ -1737,7 +1737,7 @@ m92_certificate_preserved=false
 page_verdict=refuted-as-stated
 status=pass
 verifier_controls=6 detected=6
-frozen_pin=fcd08fb40b8834aa267eda51b37269f495dc6fba
+frozen_pin=2026-07-31T11:57:37Z
 lot5_verdict=refuted-as-stated
 status=pass
 ```

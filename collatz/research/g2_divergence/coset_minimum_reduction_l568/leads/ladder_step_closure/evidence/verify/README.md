@@ -22,12 +22,11 @@ candidate record at tier 0 and makes no promotion.
 
 ## Surface 1: frozen all-parts package
 
-At frozen commit `481aa091a36a0ab7c77f9bca3de595b024b3ff88`, the candidate
-verdict is **refuted-as-stated**. The package counted an external sibling
-transport theorem as an internal component, stated a 10-turn/6-straight check
-whose sole carrier covered only 3+3, and accepted deletion of every deep PRUNE
-row with status zero. These are verdicts on the frozen package, not later
-repaired bytes.
+As of 2026-07-31, the candidate verdict is **refuted-as-stated**. The package
+counted an external sibling transport theorem as an internal component, stated
+a 10-turn/6-straight check whose sole carrier covered only 3+3, and accepted
+deletion of every deep PRUNE row with status zero. These are verdicts on the
+frozen package, not later repaired bytes.
 
 ## Surface 2: mathematical core at the same pin
 
@@ -41,12 +40,12 @@ The preserved exact legs are `stepcl_cyclic_q.py`,
 `stepcl_component_presence.py`, and
 `stepcl_prune_mutation.py`. The latter two target a `git archive` of the
 frozen pin; the carrier census also compares the lead page and its
-`evidence/main.py` byte-for-byte with `git show 481aa091:<path>`. They are the
-verifier's legs, filed under names that say what they check.
+`evidence/main.py` byte-for-byte with their bytes as they stood on 2026-07-31.
+They are the verifier's legs, filed under names that say what they check.
 Representative reruns from the repository root:
 
 ```sh
 python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_cyclic_q.py
-python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_component_presence.py --artifact-root <extracted-481aa091>
-python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_prune_mutation.py --artifact-root <extracted-481aa091> --scratch-dir <scratch>
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_component_presence.py --artifact-root <the tree as it stood on 2026-07-31>
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_prune_mutation.py --artifact-root <the tree as it stood on 2026-07-31> --scratch-dir <scratch>
 ```

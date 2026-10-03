@@ -16,11 +16,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Frozen commit:
-`db7d3fb5d358295e5e49e1f8e8e678aa54331423`.  The verifier extracted every
-target from that commit and did not read a working-tree target.  The preserved
-legs use exact integer or `fractions.Fraction` arithmetic and do not import an
-author module.
+Frozen subject: the tree as it stood on 2026-07-31.  The
+verifier extracted every target from that tree and did not read a
+working-tree target.  The preserved legs use exact integer or
+`fractions.Fraction` arithmetic and do not import an author module.
 
 ## Subject D / ALET verdict (verbatim)
 

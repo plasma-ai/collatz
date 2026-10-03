@@ -57,10 +57,10 @@ steps in the `x` clock and on the even steps in the `(x+1)` clock.
 
 **Why it might be worth acting on.** (b) is load-bearing wherever the DIV face
 is cashed out, and it currently sits at tier 0. A two-line derivation off one
-row (L325, tier 1; at 6c1c2eefb it read tier 1 and at 01e88d5a0 tier 0) plus
-one identity is a cheaper verification target than the dip-cost bound, and a
-plausible kernel-lift candidate. This lead records the shorter route; its
-independent verification remains open.
+row (L325, tier 1; as of 2026-09-17 it read tier 1 and as of 2026-09-18 tier
+0) plus one identity is a cheaper verification target than the dip-cost bound,
+and a plausible kernel-lift candidate. This lead records the shorter route;
+its independent verification remains open.
 
 **Sign-site.** Both forms are `+1`-exclusive: erase the `+1` and `P == 1` and
 `Q == 1`, the banks vanish, and the contradiction with divergence evaporates.

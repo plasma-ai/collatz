@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify
 desc: |
-  Preserved exact verifier of the later independent cycle (report commit
-  61bdc604) and frozen-surface candidate verdict for BUNDLE.
+  Preserved exact verifier of the later independent cycle (report of
+  2026-08-01) and frozen-surface candidate verdict for BUNDLE.
 tags: []
 sources: []
 created: 2026-08-01T02:30:00Z
@@ -20,5 +20,5 @@ two-surface boundary, and preserved exact reruns.
 
 ***
 
-The candidate verdict attaches only to frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`. Later author
-repairs inherit no verdict. Tier 0 throughout.
+The candidate verdict attaches only to the surface frozen on 2026-07-31.
+Later author repairs inherit no verdict. Tier 0 throughout.

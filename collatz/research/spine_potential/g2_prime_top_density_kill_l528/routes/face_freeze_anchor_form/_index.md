@@ -267,10 +267,10 @@ geometrically whenever the slope excess is linear — **on this route's own
 fence-witness stream** (`g_j = 1`; `d_j = 2` except `d_j = 1` at `j = 2^t`)
 the whole series is certified below 31, so any orbit realizing that word has
 a bounded bank; and the bank's divergence is EQUIVALENT to the word
-criterion `Σ_j 2^{−R_j} = ∞` (mechanism kin: L325(c), tier 1 read live; at
-6c1c2eefb it read tier 1 and at 01e88d5a0 tier 0), so the bank carries no
-non-ledger content in either direction. The fence therefore *absorbs*
-injection 2 rather than being escaped by it. Filed at
+criterion `Σ_j 2^{−R_j} = ∞` (mechanism kin: L325(c), tier 1 read live; as
+of 2026-09-17 it read tier 1 and as of 2026-09-18 tier 0), so the bank
+carries no non-ledger content in either direction. The fence therefore
+*absorbs* injection 2 rather than being escaped by it. Filed at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]],
 tier 0, exact-integer evidence green.
 

@@ -33,7 +33,7 @@ note disclaims ("no per-scale values-form kills, no finite windows, no
 effective floors"). The same stale sentence-level fence sits verbatim
 in L261's own Theorem Z fence text and in L441's (R-b) gloss ("all
 intercepts, hence all orbit tails"); both rows were tier-protected when
-the repair was recorded (at 6c1c2eefb L261 read tier 2 and L441 tier 1;
+the repair was recorded (as of 2026-09-17 L261 read tier 2 and L441 tier 1;
 both read tier 0 on their live cards, lowered for want of a retained
 record of their own), so the repair is recorded HERE; and since the
 fence sits inside both rows' `statement:` fields, which editorial passes

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:15:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify
@@ -28,7 +28,7 @@ plants named bad inputs that must be detected.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper.py|relative_phase_wall_epsilon_keeper.py]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report|report]]: The batch fresh-context verification's five-claim batch report of record over the corner-window commission at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Subject 2, the relative-phase wall), adopted whole.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report|report]]: The batch fresh-context verification's five-claim batch report of record over the corner-window commission as of 2026-07-31T11:57:37Z — four refuted-as-stated verdicts and one refutation-failed verdict (Subject 2, the relative-phase wall), adopted whole.
 
 ***
 

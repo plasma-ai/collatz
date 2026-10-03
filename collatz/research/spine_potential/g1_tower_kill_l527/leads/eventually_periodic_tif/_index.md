@@ -34,14 +34,13 @@ what is recorded here is its consequence for this corpus's tape route.
 
 ## Independent verifier ruling, folded in
 
-This repair folds the independent verifier ruling at frozen pin
-`89da162e0e860cd1f33198fa0d9eb0bb927b322a` (report commit `1703e424`);
-the retained verifier leg and its candidate record are preserved at
-`evidence/verify/`. The audit independently reconstructed the
-periodic formulas and the structured-weld consequence rather than trusting
-the package's evidence output; it ran isolated from the author, received
-no messages, and read committed-byte archives. It preserved
-(1)--(3), the eventual-periodic
+This repair folds the independent verifier ruling frozen on
+2026-07-30T13:55:32Z (report of 2026-07-30T17:16:25Z); the retained
+verifier leg and its candidate record are preserved at `evidence/verify/`.
+The audit independently reconstructed the periodic formulas and the
+structured-weld consequence rather than trusting the package's evidence
+output; it ran isolated from the author, received no messages, and read
+committed-byte archives. It preserved (1)--(3), the eventual-periodic
 TIF* theorem, and the aperiodicity of every TIF* counterexample. It refuted
 the advertised exact-rational disjointness: only eventual periodicity
 implies rationality here, while the reverse implication is the open

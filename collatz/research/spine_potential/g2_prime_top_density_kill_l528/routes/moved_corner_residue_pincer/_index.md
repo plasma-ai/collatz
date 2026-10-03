@@ -104,13 +104,13 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (L379 and L325 tier 1, read live; at 6c1c2eefb L325 read tier 1 and at
-   01e88d5a0 tier 0) and L577(C)(D) (tier 1 read live): on every divergent
-   orbit the forced package holds — finite bank `P_inf < infinity`, NT,
-   convergent ledger — and the exact anchor factorization
-   `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to `P_inf`.
-   Scope: plus lane only (no twin FLOOR). Buys: the pinch's upper jaw
-   and the corner's own hypotheses as free inputs.
+   (L379 and L325 tier 1, read live; as of 2026-09-17 L325 read tier 1 and as
+   of 2026-09-18T09:03:29Z tier 0) and L577(C)(D) (tier 1 read live): on
+   every divergent orbit the forced package holds — finite bank
+   `P_inf < infinity`, NT, convergent ledger — and the exact anchor
+   factorization `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to
+   `P_inf`. Scope: plus lane only (no twin FLOOR). Buys: the pinch's upper
+   jaw and the corner's own hypotheses as free inputs.
 3. HELD — L10(a') and L115(i) both tier 1 (proved, read live): (MASTER) and
    one-class-per-prefix disjointness. Buys: the identity both faces of
    the instrument reduce from.
@@ -755,15 +755,15 @@ Mint, hold, and intake decisions on this page's audited material
   CF-ladder family does not contain the enemy conductors `3^{D_j}`
   (kernel face) or the near-critical S-unit gaps
   `Delta_j = 3^{D_j} - 2^{N_j}` (at calibrated distance `rho_j`).
-  L557(c) (proved, tier 0 read live; at a9fa24a6a it read tier 1)
-  establishes only the exact conductor disjointness: among positive
-  powers of three the sole S-unit conductor is `3`, so the `3^q` faces
-  with `q >= 2` are outside the S-unit family; it explicitly supplies
-  no transport theorem, and it forbids an identification of the printed
-  conductor families, not every conceivable future transport. L596
-  stands repaired on the live ledger (proved, tier 0) and carries the
-  same L557(c) wall internally; this fence rests on L557(c) alone and
-  consumes nothing from L596.
+  L557(c) (proved, tier 0 read live; as of 2026-09-18T00:26:09Z it read
+  tier 1) establishes only the exact conductor disjointness: among
+  positive powers of three the sole S-unit conductor is `3`, so the
+  `3^q` faces with `q >= 2` are outside the S-unit family; it
+  explicitly supplies no transport theorem, and it forbids an
+  identification of the printed conductor families, not every
+  conceivable future transport. L596 stands repaired on the live ledger
+  (proved, tier 0) and carries the same L557(c) wall internally; this
+  fence rests on L557(c) alone and consumes nothing from L596.
   Reopening condition: construct a native
   transport into the enemy-anchored family with the deposit recursion
   preserved; a family resemblance or slot renaming does not suffice.

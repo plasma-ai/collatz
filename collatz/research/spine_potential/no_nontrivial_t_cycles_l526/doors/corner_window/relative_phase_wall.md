@@ -35,10 +35,10 @@ residues / zero in-window residue count directly modulo the quoted prime by a
 different algorithm, and confirmed the modulus-fidelity sensitivity leg). The
 reviewer noted the older W6f evidence leg is insufficient IN ISOLATION — the
 strengthened certificate, separately stated on this page, is the load-bearing
-leg. Durable attribution: the reviewed page state is frozen pin
-`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the reviewer's report is retained at
-`evidence/verify/report.md` (its sections on this page) and its decisive harness
-at `evidence/verify/relative_phase_wall/audit.py`. The report moves no tier, and
+leg. Durable attribution: the reviewed page state is the page as it stood on
+2026-07-31; the reviewer's report is retained at `evidence/verify/report.md`
+(its sections on this page) and its decisive harness at
+`evidence/verify/relative_phase_wall/audit.py`. The report moves no tier, and
 no grader's record is retained in this repository, so this page carries the
 verdict and no standing beyond it; a claim tier belongs to a claim page, and
 none has been minted for the wall's results. Evidence-coverage note: the

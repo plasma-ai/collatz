@@ -35,14 +35,12 @@ retained subjects 1–4 page preserves their full historical assessment]];
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|subject 6
 concerns L302’s frozen reconstruction and repointed supply]].
 
-**Preserved original.** The source is commit
-`048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30), blob
-`036eef2d02c2d85e74ba765bb658e0808158d589`, the six-claim batch report of the
-independent fresh-context verification. It was a tracked runtime record at that
-commit. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed
-the runtime records from the tree. The original contains 1,258 lines and is read
-from the repository history by its blob id with `git cat-file -p
-036eef2d02c2d85e74ba765bb658e0808158d589`.
+**Preserved original.** The source is the verifier's `REPORT.md` as it stood
+on 2026-07-31, the six-claim batch report of the independent fresh-context
+verification, then a tracked runtime record. On 2026-09-05 the runtime records
+were removed from the tree. The original contains 1,258 lines; the readable
+copy below is its retained form, and the original text is not otherwise
+retained.
 
 The [readable copy](assets/original_report.md) carries every subject
 section, finding and verdict as the verifier wrote them. It differs from the
@@ -54,17 +52,15 @@ Independence sentences that named the author branch and the root branch (lines
 26, 33–34 and 43) name them by role; and the Harness index commands (lines 89,
 97, 105, 113, 121 and 129) drop the runtime-root prefix, so each names its
 harness file relative to the verifier’s own root. The harness files were
-committed beside the report at commit
-`048ffdbd4cd8258dc8860dc482dab6ecab552be3`, in the `harness/` directory of the
-verifier’s runtime tree that commit `c38df5ac` removed with the other runtime
-records; `git ls-tree -r --name-only 048ffdbd` lists them under that directory,
-and they are not adopted here. The commands ran from the worktree root, so
-`--root .` is the repository root. The earlier batch verification’s report of
-record is the report committed at `50226448`, whose readable copy is
-`evidence/verify/assets/original_report.md` under
+committed beside the report on 2026-07-31, in the `harness/` directory of the
+verifier’s runtime tree that was removed on 2026-09-05 with the other
+runtime records; they are not retained and are not adopted here. The commands
+ran from the worktree root, so `--root .` is the repository root. The earlier
+batch verification’s report of record is the report of 2026-07-30, whose
+readable copy is `evidence/verify/assets/original_report.md` under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571’s
-verification home]], with its `harness/lot1_l571/` tree beside it at that
-commit. In the Independence section (original lines 29–79) the three SHA-256
+verification home]], with its `harness/lot1_l571/` tree beside it on that
+date. In the Independence section (original lines 29–79) the three SHA-256
 values and the scratch manifest path the verifier recorded for its frozen
 extractions are omitted, the sentence reporting that the lead page’s two
 extractions matched is kept, and the bullets are reduced to the independence

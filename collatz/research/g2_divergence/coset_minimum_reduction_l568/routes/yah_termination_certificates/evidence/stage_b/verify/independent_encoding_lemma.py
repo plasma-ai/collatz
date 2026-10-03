@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# evidence: entry historical 2026-07-31
 """Independent, exact hostile audit of the frozen 223-rule encoding surface."""
 
 from __future__ import annotations
@@ -12,7 +13,8 @@ import re
 import subprocess
 
 
-PIN = "a03277ade1b38b89edc7461f06bce916bc1067aa"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-31T13:04:34Z"
 BASE = (
     "math/g2_divergence/L568_coset_minimum_reduction/routes/"
     "yah_termination_certificates/evidence/stage_b"
@@ -393,7 +395,7 @@ def main() -> int:
         )
 
     result = {
-        "pin": PIN,
+        "subject_date": PIN,
         "exact_arithmetic": "Python arbitrary-precision integers only; no floats",
         "static_inventory": static,
         "opposite_direction_macro_leg": {

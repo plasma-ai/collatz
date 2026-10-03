@@ -45,15 +45,15 @@ cited at **tier 0**; [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] a
 at **tier 1**, read live. Clause (VI) is conditional on L601's tier-0
 positionality/equivalence statement; no unconditional theorem is inferred.
 
-**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
-report commit `2d729e2a`).** The independent fresh-context pass returned
-**refuted-as-stated** on the universal "zero Diophantine quality,"
-no-comparison, and FLOOR-branch-closure consequences — repaired on this page
-by the natural-partial-sum re-scope of (VII), the levelwise re-scope of
-(VII′), the scoped obituary, and the sparse `110/101` Liouville witness
-recorded in §5 as verification data. The classical Bernstein interface,
-Archimedean reading, L683-conditional Abel–Dini bound, critical pair,
-finite-change washout and exact conductor censuses, conditional F-TIF
+**Postrepair verification status (candidate; frozen on 2026-07-30T18:29:08Z,
+verifier report of 2026-07-30T22:44:23Z).** The independent fresh-context
+pass returned **refuted-as-stated** on the universal "zero Diophantine
+quality," no-comparison, and FLOOR-branch-closure consequences — repaired on
+this page by the natural-partial-sum re-scope of (VII), the levelwise
+re-scope of (VII′), the scoped obituary, and the sparse `110/101` Liouville
+witness recorded in §5 as verification data. The classical Bernstein
+interface, Archimedean reading, L683-conditional Abel–Dini bound, critical
+pair, finite-change washout and exact conductor censuses, conditional F-TIF
 equivalence, exact natural-partial-sum facts, and the inverse-cylinder
 bijection survived that pass at their stated scopes. The re-scopes and the
 witness are author repairs and assert no verification tier; re-verification
@@ -61,8 +61,8 @@ is owed. The assessment section below restates the retained obstruction
 statements against this record at the §5 scopes; the page's own
 obstruction statements are the scoped ones of §5.
 
-**Later verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
-verifier report commit `61bdc604`).** Two surfaces are distinguished.
+**Later verification status (candidate; frozen on 2026-07-31,
+verifier report of 2026-08-01).** Two surfaces are distinguished.
 The frozen KAPPA package was **refuted-as-stated**: (VII′) called `−ν(w)`,
 rather than `ν(w)`, the non-negative Collatz target; seed `1` gives `ν=1` and
 `−ν=−1`. The mathematical core — (I)–(V), (VII), the sparse and
@@ -139,8 +139,8 @@ something sharper than "two limits of one series":
 > identity; it does not route through
 > [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]'s
 > L325(c) composition, and so carries fewer tier-0 links than that route (the
-> composition is itself tier 0, and L325 reads tier 1; at 6c1c2eefb it read
-> tier 1 and at 01e88d5a0 tier 0).
+> composition is itself tier 0, and L325 reads tier 1; as of 2026-09-17 it
+> read tier 1 and as of 2026-09-18 tier 0).
 
 **Sign site.** The `+1` enters at exactly one place, the imported FLOOR itself.
 Everything downstream is sign-covariant: for the `3n−1` twin the cylinder carry

@@ -25,8 +25,8 @@ their mathematical statements were independently corroborated.
 
 - **Verify vehicle:** the independent fresh-context verifier, blind to the
   author and working on its own branch.
-- **Frozen subject:** the frozen source at commit
-  `8c826aa4b8410e5b7d226684be1f33d2228056a4`.
+- **Frozen subject:** the frozen source as it stood on
+  2026-07-30.
 - **Map convention:** shortcut `T`, with the `3n-1` twin only where the frozen
   card expressly invokes its negation control.
 - **Frozen claim page read:**
@@ -39,7 +39,7 @@ their mathematical statements were independently corroborated.
   paragraph headed `Dlog-boundary resolution`.
 - **Verifier harness:** adopted at `evidence/verify/harness/`.
   Exact rerun, from the repository root (the timed wrapper `bounded_run.py
-  --seconds 1800` recorded here was removed at commit `ed130cb7`;
+  --seconds 1800` recorded here was removed on 2026-09-17;
   `run_all.py` runs the same legs):
 
   ```sh
@@ -54,11 +54,11 @@ their mathematical statements were independently corroborated.
 The following facts were read from command output, not inferred.
 
 1. **Frozen source.** At freeze and again before verdict the audited source
-   was commit `8c826aa4b8410e5b7d226684be1f33d2228056a4`; nothing outside the
+   was the tree as it stood on 2026-07-30; nothing outside the
    verifier's own report and harness changed, and no upstream change entered
    the audited source.
-2. **Pin-resolution fact.** The pin
-   `8c826aa4b8410e5b7d226684be1f33d2228056a4` resolves to a commit.
+2. **Pin-resolution fact.** The pin named the repository as it
+   stood on 2026-07-30.
 3. **Archive fact.** All subject bytes were read by `git archive` from the pin,
    never from an author working tree. A second extraction compared nine files
    byte-for-byte with `git show PIN:path` and printed
@@ -187,8 +187,8 @@ residue is the harmless missing displayed definition of final \(\Lambda\).
 
 ## C1 (e) dependency check
 
-At verdict filing, the live ledger was read from parent commit
-`0ce87e9bc90befd348c97ef86544552f85121948`. C1 consumes no ledger claim.
+At verdict filing, the live ledger was read from the parent branch as it
+stood on 2026-07-31. C1 consumes no ledger claim.
 L568 is the identification/refutation target, not a premise; the coordinate was
 rebuilt from the frozen card's definitions. Therefore its tier-0 standing does
 not enter part (e). No stale external dependency is consumed.

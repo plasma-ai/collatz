@@ -2,8 +2,8 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record
 desc: |
   First-cycle survival record: an independent, non-author,
-  fresh-context verifier charged to refute the AP-ramp candidate at
-  pinned commit 9aa42d28 returned refutation-failed — the collapse to
+  fresh-context verifier charged to refute the AP-ramp candidate as of
+  2026-07-30 returned refutation-failed — the collapse to
   a single Tschakaloff value, the specialized 2-adic Tschakaloff
   lemma, tail transport, and the family's DIV*-and-H1 membership all
   survived a pre-frozen attack list and a structurally disjoint keeper
@@ -24,11 +24,10 @@ fresh-context, refutation-charged cycle on the AP-ramp candidate — the
 cycle the second-cycle record in this directory's `_index.md` counts
 beside itself. Vehicle: an independent fresh-context verifier,
 commissioned to refute; every mathematical read was a path-scoped
-archive extraction from the pinned commit
-`9aa42d28895e4c5b6217a0f5689aece0578e8624` (the lead card, derivation,
-author-chain audit, literature page, and evidence tree as then filed).
-The independent attack list was fixed and hashed **before** the pinned
-author-chain audit was opened.
+archive extraction from the tree as it stood on 2026-07-30 (the lead
+card, derivation, author-chain audit, literature page, and evidence
+tree as then filed). The independent attack list was fixed and hashed
+**before** the pinned author-chain audit was opened.
 
 **Verdict: refutation-failed.**
 

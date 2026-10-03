@@ -18,8 +18,7 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass (the independent verifier)
-audited this lead's sections 1–3 frozen at pinned commit
-`2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50` and returned
+audited this lead's sections 1–3 frozen on 2026-07-30 and returned
 **REFUTED-AS-STATED**, the defect confined to one display. Survived by
 name, against the exhibited attacks: the plus-lane shift coordinate
 (U0)–(U3) with its renewal law, the exact pure-depth-2 sustaining set

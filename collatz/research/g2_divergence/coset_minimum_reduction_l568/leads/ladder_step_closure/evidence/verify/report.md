@@ -16,8 +16,8 @@ updated: 2026-09-05T00:54:50Z
 
 - **Verify vehicle:** the independent fresh-context verifier, isolated for a
   second cycle and not an author or consumer of the package.
-- **Frozen subject:** the frozen source at commit
-  `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
+- **Frozen subject:** the frozen source as it stood on
+  2026-07-31T15:42:37Z.
 - **Subject A claim page:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index.md`.
 - **Subject A code tree:**
@@ -67,20 +67,18 @@ updated: 2026-09-05T00:54:50Z
   The sibling route was read only to determine whether it, rather than the
   frozen STEPCL tree, carried the commissioned strengthened transport lemma.
 - **First-cycle record read, not evidence:** the first-cycle verifier's
-  report at commit `2d729e2a` was read solely to exclude its STEPCL
+  report of 2026-07-30 was read solely to exclude its STEPCL
   algorithms from the independent route.
   Those algorithms are recorded in the separation assessment below.
 
 - **Filing-time ledger read:** the parent-branch ledger read at filing is
-  `math/lemmas.md` as committed at
-  `25b966fda6ee9b4f87f97c356fb869cea87f62b2`.
+  `math/lemmas.md` as it stood on 2026-07-31T14:29:03Z.
 
 ## Independence
 
-- **Independent work surface.** The verifier began from the frozen pin
-  `481aa091a36a0ab7c77f9bca3de595b024b3ff88` and accepted no upstream change to
-  the audited source; only its own assessment material changed, and no corpus
-  path was edited. The pin resolves to a commit.
+- **Independent work surface.** The verifier began from the frozen tree of
+  2026-07-31T15:42:37Z and accepted no upstream change to the audited source;
+  only its own assessment material changed, and no corpus path was edited.
 - **Archive read.** `git archive` at that pin produced the L315 context card and
   exactly four Subject A files in the first pass. A fresh, separate Subject B
   extraction produced exactly six STEPCL files plus the specified context cards;
@@ -102,8 +100,8 @@ updated: 2026-09-05T00:54:50Z
   pin contains no separate first-cycle harness. Those routes were treated as
   off-limits. This pass's reproduction uses a new scaling conjugacy across all
   moduli, described below, and its decisive artifact attack is a carrier census
-  of the complete tree extracted from commit 481aa091. Neither is a rerun or
-  paraphrase of either prior route.
+  of the complete tree extracted from the repository as it stood on
+  2026-07-31T15:42:37Z. Neither is a rerun or paraphrase of either prior route.
 - **Subject B second-cycle separation.** The first-cycle record's STEPCL harness
   used determinant-normal fan generation, breadth-first subgroup closure and
   cardinality ratios, exhaustive lane residues/CRT reconstruction, and
@@ -132,13 +130,13 @@ boundary only as a classification; carries a `Pi-0-2` preamble; and carries the
 five-part evidence package as filed.
 
 **Artifact-completeness finding.** The `Pi-0-2` component is absent. A scan of
-the complete four-file tree extracted from commit 481aa091 found neither a
-`Pi-0-2` / `Π^0_2` carrier nor an arithmetical-hierarchy preamble. The only two
-Greek `π` hits are the parity symbol in the Ax4/Ax5 construction. Page line 77
-instead disclaims any formal-complexity hardness theorem; a disclaimer is not
-the commissioned preamble. Because the commissioned statement defines one
-package claim with all parts included, this missing carrier refutes the package
-as stated even though
+the complete four-file tree extracted from the repository as it stood on
+2026-07-31T15:42:37Z found neither a `Pi-0-2` / `Π^0_2` carrier nor an
+arithmetical-hierarchy preamble. The only two Greek `π` hits are the parity
+symbol in the Ax4/Ax5 construction. Page line 77 instead disclaims any
+formal-complexity hardness theorem; a disclaimer is not the commissioned
+preamble. Because the commissioned statement defines one package claim with all
+parts included, this missing carrier refutes the package as stated even though
 the mathematical parts below survived.
 
 **(b) Audit-checklist verdicts, item by item.**
@@ -240,14 +238,14 @@ the mathematical parts below survived.
 
 **(d) Strongest attacks.** The strongest successful attack was the complete-tree
 carrier census: it found no `Pi-0-2` preamble, checked the exact inventory of
-the tree extracted from 481aa091 and compared both load-bearing files with their
-bytes at that commit, and has a negative control that exits nonzero after
-injecting a carrier. The strongest unsuccessful mathematical attack targeted the
-ray's look-ahead induction and the untested `k=1` boundary. It failed because
-the scaling invariant in (c)(3) gives an explicit all-`k` construction and the
-preserved exact harness verified 4,096 steps for every `k=1..32`. A separate
-attempt to overcount Type-C entries also failed: direct row-by-row
-classification returns exactly five.
+the tree extracted from the repository as it stood on 2026-07-31T15:42:37Z and
+compared both load-bearing files with their bytes at that commit, and has a
+negative control that exits nonzero after injecting a carrier. The strongest
+unsuccessful mathematical attack targeted the ray's look-ahead induction and the
+untested `k=1` boundary. It failed because the scaling invariant in (c)(3) gives
+an explicit all-`k` construction and the preserved exact harness verified 4,096
+steps for every `k=1..32`. A separate attempt to overcount Type-C entries also
+failed: direct row-by-row classification returns exactly five.
 
 **Pointed-discipline finding on evidence coverage (not a checklist line
 item).** The verify checklist points this issue to
@@ -311,15 +309,16 @@ root:
 
 ```sh
 python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_component_presence.py \
-  --artifact-root <extracted-481aa091>
+  --artifact-root <the tree as it stood on 2026-07-31T15:42:37Z>
 ```
 
-It checks the exact inventory of the tree extracted from 481aa091, and that
-the page and driver equal their bytes at that commit, before reporting the
-missing carrier. A repaired artifact containing the preamble makes it fail. The
-evidence-coverage mutation is separately reproducible with
-`barrier_coverage_mutation.py` at `--ghost-steps 2000 --census-n 1000000`, as
-documented in the adopted `README.md` beside these legs; it is an adversarial mutation audit,
+It checks the exact inventory of the tree extracted from the repository as it
+stood on 2026-07-31T15:42:37Z, and that the page and driver equal their bytes
+at that commit, before reporting the missing carrier. A repaired artifact
+containing the preamble makes it fail. The evidence-coverage mutation is
+separately reproducible with `barrier_coverage_mutation.py` at
+`--ghost-steps 2000 --census-n 1000000`, as documented in the adopted
+`README.md` beside these legs; it is an adversarial mutation audit,
 not the disjoint mathematical leg.
 
 ## Subject A — verdicts
@@ -514,10 +513,10 @@ not aggregate the other two runs.
    `s=A K^{-1} mod ord_D(2)`; `(1,2,7)` correctly kills the unpremised form.
 
 **(d) Strongest attacks.** The strongest successful attack was the
-complete-tree/source-coverage census on the tree extracted from 481aa091,
-followed by the PRUNE mutation. It distinguishes a theorem from a
-sibling-link/check, proves the 10+6/3+3 mismatch, and demonstrates a zero-exit
-seven-row mutant.
+complete-tree/source-coverage census on the tree extracted from the repository
+as it stood on 2026-07-31T15:42:37Z, followed by the PRUNE mutation. It
+distinguishes a theorem from a sibling-link/check, proves the 10+6/3+3
+mismatch, and demonstrates a zero-exit seven-row mutant.
 
 The strongest unsuccessful mathematical attack targeted the turn criterion,
 projection direction, negative straight coefficient, BETA nonnegativity, and
@@ -572,10 +571,10 @@ Rerun with stdlib-only Python 3.13.12 and exact integers, no floats:
 python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_cyclic_q.py
 
 python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_component_presence.py \
-  --artifact-root <extracted-481aa091>
+  --artifact-root <the tree as it stood on 2026-07-31T15:42:37Z>
 
 python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_prune_mutation.py \
-  --artifact-root <extracted-481aa091> \
+  --artifact-root <the tree as it stood on 2026-07-31T15:42:37Z> \
   --scratch-dir <scratch>
 ```
 

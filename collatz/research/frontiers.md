@@ -104,8 +104,8 @@ upper bounds and a proved recurrence bootstrap.
 These conclusions retain author standing; the inherited L47/L492/L497
 certificates confer no independent verification on them. L47 and L497 read
 tier 1 by the acceptance records under their cards'
-`evidence/verify/refutation_review/` (L497 also read tier 1 at
-a9fa24a6a); L492 is author-recorded at tier 0.
+`evidence/verify/refutation_review/` (L497 also read tier 1 as of
+2026-09-18); L492 is author-recorded at tier 0.
 
 The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine interface]]
@@ -227,11 +227,11 @@ mathematically required despite the genre's independent dead status.
 repaired threshold event and certified probability brackets at tier 0. Two
 examiner reports have read the repaired form without an accepted grade: the
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused L620(B) assessment]]
-at revision `ff6c9f2d` is refutation-failed for (B) under the stated L2 and
+as of 2026-09-12T01:20:11Z is refutation-failed for (B) under the stated L2 and
 L369 assumptions and does not examine (A), (C), (D), the Haar law or the
 consumers; the
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement examination]]
-at revision `345444af` is refutation-failed for (A)–(D), refuted-as-stated
+as of 2026-09-12T05:41:45Z is refutation-failed for (A)–(D), refuted-as-stated
 for the proof page's universal Scope gloss, and unverified for Lemma E's DP
 provenance. A whole-row standing decision still needs their scopes
 reconciled with the card.
@@ -254,8 +254,8 @@ distinction; none clears the band or the remaining corner window.
 L527 uses the *tending* H1 horn, not mere unboundedness. L577, the
 anchor-clearance equivalence, is tier 1; of L578–L580 (its financing cap,
 bounded-recycling exclusion, and bounded-bank S-unit exclusions), L579 is
-tier 1 on its filed review while L578 and L580 are tier 0; at a9fa24a6a all
-three read tier 1. The anchor-clearance reduction supplies
+tier 1 on its filed review while L578 and L580 are tier 0; as of 2026-09-18
+all three read tier 1. The anchor-clearance reduction supplies
 the common coordinate bridge for the approaches
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance rate]],
 [[research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape]],

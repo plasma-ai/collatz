@@ -2,14 +2,14 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/README
 title: m=2 kill plus adjacent-cluster re-scope (the batch report's Subject 4)
 desc: |
-  Runbook for the Subject 4 harness: run.sh extracts frozen commit
-  5204a79c itself and reruns all three author engines by an
-  independent route that never imports a target script. The m=2
-  calculations and the width-three table survive; the largest-start
-  sentence does not (an even in-window counterexample — the maximum
-  is the VALUATION 72, uniquely at odd cofactor 3), nor do two
-  repaired-page surfaces. Six controls must return nonzero. Expected
-  subject verdict: refuted-as-stated.
+  Runbook for the Subject 4 harness (historical, not rerun): run.sh
+  extracted the tree as it stood on 2026-07-31 and reran all three
+  author engines by an independent route that imports no target
+  script. The m=2 calculations and the width-three table survive;
+  the largest-start sentence does not (an even in-window
+  counterexample: the maximum is the VALUATION 72, uniquely at odd
+  cofactor 3), nor do two repaired-page surfaces. Six controls must
+  return nonzero. Expected verdict: refuted-as-stated.
 tags: []
 sources: []
 created: 2026-08-05T21:00:58Z
@@ -26,11 +26,11 @@ Run from anywhere inside the repository:
 bash collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/run.sh
 ```
 
-The runner extracts frozen commit
-`5204a79cc259b282121763f233f2bc7486dde708` itself and reruns all three author
-engines. Its independent route builds two-block carries by affine word
-composition and builds the adjacent standard words as phased rational
-mechanical words; it never imports a target script.
+The runner extracted the tree as it stood on 2026-07-31 (its `PIN`
+now names that date; the text of that date is not retained) and reran all
+three author engines. Its independent route builds two-block carries by
+affine word composition and builds the adjacent standard words as phased
+rational mechanical words; it never imports a target script.
 
 The exact m=2 complement, oddpart, exponent-envelope, small-cell, and twin
 calculations survive. The printed claim that

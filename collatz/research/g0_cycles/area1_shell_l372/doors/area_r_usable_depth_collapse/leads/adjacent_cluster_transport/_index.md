@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
@@ -24,7 +24,7 @@ updated: 2026-09-17T09:33:17Z
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: Evidence for the adjacent-cluster transport lead -- new_adjacent_cluster.py derives the cluster coalescence identity and runs the per-site exact certificate at j = 7,8; new_cluster_envelope.py closes j = 7..13 by widened T/H envelopes; both print their transcripts and no log is retained.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]]: Non-author adversarial disposition for this lead's re-scoped page
-(frozen pin 5204a79c) — refuted-as-stated on page
+(frozen on 2026-07-31) — refuted-as-stated on page
 surfaces and one strict dependency failure (a spliced wider-witness
 row, residual present-tense arbitrary-width transport prose, the
 ungraded mixed_rung delegation), with the expressly width-three

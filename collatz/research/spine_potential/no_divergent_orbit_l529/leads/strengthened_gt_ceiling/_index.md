@@ -61,8 +61,8 @@ sieve-free density arguments, second-moment methods on return counts,
 the induced-map bootstrap -- can be aimed at a one-sentence statement
 with no corpus vocabulary; any partial rung (O(X^epsilon), or O(log^K
 X)) transports back through the occupancy dictionary (L327, L343 and
-L547 tier 0, read live; at a9fa24a6a L343 and L547 read tier 1) as a
-named stratum kill in the band.
+L547 tier 0, read live; as of 2026-09-18 L343 and L547 read tier 1)
+as a named stratum kill in the band.
 
 ## Lens
 

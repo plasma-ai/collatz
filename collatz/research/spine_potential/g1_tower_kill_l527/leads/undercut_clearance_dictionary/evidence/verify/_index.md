@@ -28,8 +28,7 @@ updated: 2026-09-05T00:54:50Z
 ## Verifier-filed record (UNGRADED)
 
 **Standing: verifier-filed, UNGRADED.** An isolated fresh-context
-verifier filed this verdict at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
+verifier filed this verdict on 2026-08-01; no grading iteration ran
 on it, so it stands at verifier-filed standing only — never as an
 accepted grade.
 

@@ -64,7 +64,7 @@ false sign `delta = +K_0`, and must exit nonzero:
 temporary tree, doubles the computed boundary-pair increment, and runs
 the copied `main.py`. It exits 0 exactly while the ungated-count defect
 reproduces — i.e. against the pre-repair evidence extracted from the
-pin (`git archive aca633b3f2da7d2e677e98f97ccf10bf3372f157 -- <this
-route's evidence path> | tar -x`). Against the live, repaired evidence
+pin (a `git archive` of this route's evidence path as it stood on
+2026-08-01). Against the live, repaired evidence
 it goes red ("author driver rejected the mutation; defect repaired") —
 that red is the repair's firing control, not a harness failure.

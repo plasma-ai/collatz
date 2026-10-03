@@ -32,8 +32,7 @@ non-nesting witness.
 
 **The verdict of record.** An isolated fresh-context non-author pass (the
 independent verifier's second subject, graded by the root reviewer)
-audited this route frozen at pinned commit
-`363fde285d4b853069cfe1c820ea5d7b50278498` and returned
+audited this route frozen on 2026-07-30 and returned
 **REFUTED-AS-STATED**; the frozen whole falls in three independent ways:
 
 1. **The unqualified "and the rungs nest" two-prime sentence is false.**

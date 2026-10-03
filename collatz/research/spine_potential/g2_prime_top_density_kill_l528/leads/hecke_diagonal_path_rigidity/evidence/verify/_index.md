@@ -1,21 +1,22 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/verify
 desc: |
-  The extension from the cycle reported at 61bdc604 plus the preserved
-  disjoint verifier and candidate DICHOTOMY verdict from the cycle at pin
-  078a0492.
+  The extension from the cycle reported on 2026-08-01 plus the preserved
+  disjoint verifier and candidate DICHOTOMY verdict from the cycle of
+  2026-07-31T08:49:46Z.
 tags: []
 sources: []
 created: 2026-07-31T12:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/verify
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/verify/README|README]]: Frozen-pin candidate verdicts at pins 078a0492 and 27137c35,
-counterexamples, and the preserved disjoint verifiers.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/verify/README|README]]: Frozen-pin candidate verdicts of 2026-07-31T08:49:46Z and
+2026-07-31T20:32:28Z, counterexamples, and the preserved
+disjoint verifiers.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/verify/dichotomy_frozen_disjoint.py|dichotomy_frozen_disjoint.py]]: ...
 

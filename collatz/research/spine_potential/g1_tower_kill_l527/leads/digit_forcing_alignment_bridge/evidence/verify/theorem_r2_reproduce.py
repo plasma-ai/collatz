@@ -15,7 +15,8 @@ import subprocess
 from pathlib import Path
 
 
-PIN = "402c91c37b7f9d86a5c41494dc53ab07a8dabaae"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-08-01T00:37:47Z"
 PAGE = "math/spine_potential/L527_g1_tower_kill/leads/digit_forcing_alignment_bridge/_index.md"
 A = 64
 

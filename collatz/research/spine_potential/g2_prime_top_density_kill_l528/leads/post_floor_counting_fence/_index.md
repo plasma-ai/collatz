@@ -266,7 +266,7 @@ the positive-density upgrade killed.
 ## Verification record
 
 Adjudicated **refuted-as-stated** on the report of an independent
-fresh-context verifier (report at commit 2ea1eea7); this page is
+fresh-context verifier (report of 2026-07-30); this page is
 repaired to the surviving core. Defects found:
 
 - the family-wide occupancy certificate V_j ≤ 47 (N = 600) was false:

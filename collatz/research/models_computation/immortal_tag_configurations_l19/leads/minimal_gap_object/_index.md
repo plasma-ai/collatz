@@ -41,23 +41,22 @@ results of this tree. Nothing here beats Kaščák's modulus-396 record.
 
 ## Independent verification fold
 
-This repair folds the independent verifier ruling at frozen pin
-`89da162e0e860cd1f33198fa0d9eb0bb927b322a` (report commit `1703e424`);
-the verifier leg and its candidate record are preserved at
-`evidence/verify/`. The verifier independently reconstructed the
-arithmetic criterion, six-phase elimination, DEC invariant, five-class floor,
-and \(U_2\) quotient; it worked without author contact and read
-committed-byte archives. Fences 1 and 1′ survived; Fence 3 survived only under
-its displayed all-configuration, coupled-\(m=6Q\) discipline; both grade
-witnesses, \(b(P)\ge6\), \(b(U_2)=270\), and the qualified comparison
-\(1620>396\) survived. Fence 2's displayed modulus-1 identity was false by
-one omitted nonnegative term, and its total-positive `GCF(396)` endpoint was
-not entailed by the cited partial-OLOA construction. The corrected identity
-and the missing model-preserving totalization obligation are stated below.
-The lead is therefore refuted as originally stated; this page is a candidate
-repair, not a tier promotion. L19 supplies the setting and L315 context only;
-the proofs here are self-contained apart from the published literature
-imports named at their use sites.
+This repair folds the independent verifier ruling frozen on
+2026-07-30T13:55:32Z (report of 2026-07-30T17:16:25Z); the verifier leg and
+its candidate record are preserved at `evidence/verify/`. The verifier
+independently reconstructed the arithmetic criterion, six-phase elimination,
+DEC invariant, five-class floor, and \(U_2\) quotient; it worked without
+author contact and read committed-byte archives. Fences 1 and 1′ survived;
+Fence 3 survived only under its displayed all-configuration, coupled-\(m=6Q\)
+discipline; both grade witnesses, \(b(P)\ge6\), \(b(U_2)=270\), and the
+qualified comparison \(1620>396\) survived. Fence 2's displayed modulus-1
+identity was false by one omitted nonnegative term, and its total-positive
+`GCF(396)` endpoint was not entailed by the cited partial-OLOA construction.
+The corrected identity and the missing model-preserving totalization
+obligation are stated below. The lead is therefore refuted as originally
+stated; this page is a candidate repair, not a tier promotion. L19 supplies
+the setting and L315 context only; the proofs here are self-contained apart
+from the published literature imports named at their use sites.
 
 ## The object
 

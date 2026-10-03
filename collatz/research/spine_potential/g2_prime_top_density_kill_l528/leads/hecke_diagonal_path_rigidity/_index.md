@@ -38,8 +38,8 @@ even a repaired G1 plus G2 would touch only the
 empirically-positive-entropy recurrent subface of L528/L529, never
 zero-entropy or non-recurrent enemies.
 
-**Verification status (candidate; frozen pin `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`,
-verifier report commit `61bdc604`).** Two surfaces are distinguished.
+**Verification status (candidate; frozen on 2026-07-31,
+verifier report of 2026-08-01).** Two surfaces are distinguished.
 The frozen DICHOTOMY package was **refuted-as-stated** because its route face
 used `g_k·Z[1/6]²` for the `S_2`-right object, although that module is constant.
 The principal Theorems A–C, Corollary D under live tier-0 L683, the pointwise

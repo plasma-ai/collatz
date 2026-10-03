@@ -14,7 +14,7 @@ sources: []
 research_state: candidate
 review_status: needs_update
 created: 2026-07-31T00:38:52Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence
@@ -27,13 +27,12 @@ evidence/full_modulus_m2/; this tree holds the lead's verification
 legs under verify/.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record|verification_record]]: Non-author adversarial disposition for this lead's m = 2 kill
-(harness preserved at evidence/verify/m2_kill_adjacent_rescope/, frozen pin
-5204a79c) — refuted-as-stated on one
-prose surface (largest start vs largest valuation), with the exact
-m = 2 complement identity, oddpart reading, valuation cap, exponent
-envelope, small-cell census, and twin fence all surviving
-independent reconstruction; repair shape recorded, NOT executed
-here. No tier is asserted.
+(harness preserved at evidence/verify/m2_kill_adjacent_rescope/, frozen on
+2026-07-31) — refuted-as-stated on one prose surface (largest start vs
+largest valuation), with the exact m = 2 complement identity, oddpart
+reading, valuation cap, exponent envelope, small-cell census, and twin
+fence all surviving independent reconstruction; repair shape recorded, NOT
+executed here. No tier is asserted.
 
 ***
 

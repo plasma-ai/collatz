@@ -34,3 +34,6 @@ run.
 
 `independent_quota_bridge.py` reads the scope statements as they stood on
 2026-07-31; it is declared historical and is not rerun.
+`independent_encoding_lemma.py` reads the two rule files and the
+source-digest line as they stood on 2026-07-31; it is declared historical
+and is not rerun.

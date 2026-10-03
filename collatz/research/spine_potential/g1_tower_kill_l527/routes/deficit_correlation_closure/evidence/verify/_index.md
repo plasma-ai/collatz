@@ -33,9 +33,9 @@ reproducer.
 ## Verdict of record (graded accepted)
 
 An isolated fresh-context verifier audited the frozen pd-horizon
-package at commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
-**refuted-as-stated** on two surfaces; the grade was accepted, and both
-flags were repaired on the live route page and evidence:
+package as of 2026-08-01 and filed **refuted-as-stated** on two
+surfaces; the grade was accepted, and both flags were repaired on the
+live route page and evidence:
 
 1. **The pinned decimal equality `12.2394...` was FALSE.** Exact
    integer certificates

@@ -82,7 +82,10 @@ fails = []
 schedule_path = OUTDIR / "schedule.bin"
 schedule_path.write_bytes(word)
 schedule_sha256 = hashlib.sha256(word).hexdigest()
-print(f"schedule.bin sha256 {schedule_sha256}")
+print(f"schedule.bin sha256 prefix {schedule_sha256[:8]}")
+TRACKED = OUTDIR.parent / "e4_res_composition" / "assets" / "schedule.bin"
+word_equals_tracked = word == TRACKED.read_bytes()
+print(f"word equals the tracked {TRACKED.name}: {word_equals_tracked}")
 
 # --- W1 ------------------------------------------------------------------------
 tame = sum(1 for (Ot, Nt) in troughs if Nt <= p and 3 ** Ot <= 2 ** (Nt + W))
@@ -203,6 +206,7 @@ for (h, q, hp) in RUNGS:
 completed_cycles = inh
 pins = {
     "schedule_sha256_prefix_72335028": schedule_sha256.startswith("72335028"),
+    "word_equals_tracked_schedule_bin": word_equals_tracked,
     "completed_cycles_23": completed_cycles == 23 and ncyc == 23,
     "windows_checked_199966": windows_checked == 199_966,
     "clean_windows_zero": clean_windows == 0,
@@ -217,10 +221,11 @@ for name, passed in pins.items():
         fails.append(f"PIN:{name}")
 
 verdict = {
-    "schedule_sha256": schedule_sha256,
+    "schedule_sha256_prefix": schedule_sha256[:8],
     "digest_note": (
-        "schedule_sha256 is the digest of the computed 200,000-symbol "
-        "schedule word, not of a repository file"
+        "schedule_sha256_prefix is the first eight hex characters of the SHA-256 "
+        "of the computed 200,000-symbol schedule word, which equals the tracked "
+        "e4_res_composition/assets/schedule.bin"
     ),
     "horizon": p,
     "peaks_constructed": len(peaks),

@@ -37,26 +37,27 @@ modulus.
 **candidate proof awaiting adversarial audit**; the read-exemption boundary is
 a **classification against prose-stated fences**, not a theorem.
 
-**Verification status (candidate; frozen pin `d6730a83`, verifier report
-commit `ef68d776`).** The fresh-context pass returned **refuted-as-stated**:
-the typed nine-row factoring, the two free upgrades, the Type-M closure, and
-the finite-modulus survivor all survived attack; the old some-companion
-unqualified iff and the competing empty-codomain overcount fell. The
-present page uses the corrected universally quantified law, supplies a concrete
-countermodel to the old converse, and consistently records five Type-C entries,
-with L5/L118 retyped as inhabited Type-R domains. This is author repair and
-asserts no verification tier.
+**Verification status (candidate; frozen on 2026-07-30T10:16:01Z, verifier
+report of 2026-07-30T14:46:14Z).** The fresh-context pass returned
+**refuted-as-stated**: the typed nine-row factoring, the two free upgrades, the
+Type-M closure, and the finite-modulus survivor all survived attack; the old
+some-companion unqualified iff and the competing empty-codomain overcount fell.
+The present page uses the corrected universally quantified law, supplies a
+concrete countermodel to the old converse, and consistently records five Type-C
+entries, with L5/L118 retyped as inhabited Type-R domains. This is author
+repair and asserts no verification tier.
 
-**Postrepair verification status (candidate; frozen pin `cfc37e3c`, verifier
-report commit `2d729e2a`).** The independent fresh-context pass returned
-**refutation-failed** for the whole filed package: the typed portfolio and
-universal direction law; five Type-C rows and the L5/L118 Type-R correction;
-the balanced-branching Type-M ceiling, (Nd)-drop control, finite-modulus
-surviving ray, fixed-`C_1` discontinuous collapse; and the read-exemption
-boundary at its stated classification grade. This records one independent
-adversarial cycle. The lead remains tier 0; no promotion is asserted here.
+**Postrepair verification status (candidate; frozen on 2026-07-30T18:29:08Z,
+verifier report of 2026-07-30T22:44:23Z).** The independent fresh-context
+pass returned **refutation-failed** for the whole filed package: the typed
+portfolio and universal direction law; five Type-C rows and the L5/L118
+Type-R correction; the balanced-branching Type-M ceiling, (Nd)-drop control,
+finite-modulus surviving ray, fixed-`C_1` discontinuous collapse; and the
+read-exemption boundary at its stated classification grade. This records one
+independent adversarial cycle. The lead remains tier 0; no promotion is
+asserted here.
 
-**Second-cycle verification status (candidate; frozen pin `481aa091`, merged
+**Second-cycle verification status (candidate; frozen on 2026-07-31, merged
 report recorded at `evidence/verify/report.md`).** Two
 surfaces are distinguished. The frozen all-parts package was
 **refuted-as-stated**: the arithmetical-hierarchy preamble specified for it

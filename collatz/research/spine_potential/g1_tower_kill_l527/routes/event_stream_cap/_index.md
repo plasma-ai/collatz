@@ -41,10 +41,9 @@ Reopening requires an inter-event theorem that excludes the zero-supply H1
 tail by a mechanism not equivalent to the pin-deficit or tracking
 dictionary lane.**
 
-**Independent verification status (candidate; frozen pin
-`27137c35e2cb7dfd60c4ffee7f9b9add303ec276`, verifier report commit
-`61bdc604`).** Two surfaces are distinguished.
-The frozen BUNDLE package was **refuted-as-stated**: SUPPLY-ZERO's proof used a
+**Independent verification status (candidate; frozen on 2026-07-31, verifier
+report of 2026-08-01).** Two surfaces are distinguished. The frozen BUNDLE
+package was **refuted-as-stated**: SUPPLY-ZERO's proof used a
 false strict boundary attained by `(n,N)=(2,1)`, and the positive-realization
 equivalence omitted the eventual negative sign, admitting `1^∞` with seed
 `−1`. The five-row table, corrected absorption argument, IDENT/local/tail, and

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:45:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:46:41Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/evidence
@@ -24,8 +24,8 @@ updated: 2026-09-17T09:33:17Z
 [[research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/evidence/main.py|main.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/evidence/verify/_index|verify/]]: Independent verification leg adopted from the post-repair verifier
-(its first subject, freeze 7840f2ce): a disjoint finite-state attack on the
-schedule-family theorem — exhausts every nondecreasing five-block
+(its first subject, frozen on 2026-07-31): a disjoint finite-state attack
+on the schedule-family theorem — exhausts every nondecreasing five-block
 prefix with depths in {21..25}, constructs each greedy word by exact
 integer power tests, recovers the schedule backwards from maximal
 runs, and compares complete finite factor sets with the claimed

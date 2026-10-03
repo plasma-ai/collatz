@@ -35,8 +35,8 @@ Alignment/separation only; proves nothing about divergent orbits.
 **Lead, tier 0 (author-recorded page).** The equivalence below is
 elementary logic over two rows read live — L683 at tier 0 and L325,
 which reads tier 0 in the live ledger (lowered for want of a retained
-record of its own; at 6c1c2eefb it read tier 1); the statement itself
-is an OPEN obligation, not a result. This page is the DIV-face
+record of its own; as of 2026-09-17 it read tier 1); the statement
+itself is an OPEN obligation, not a result. This page is the DIV-face
 residual of record
 for the map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
@@ -63,8 +63,8 @@ so it implies PF-H2-minus. (⇒) Conversely
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 0, read live) gives
 Div ⟹ (F), and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-(tier 0 read live; lowered for want of a retained record of its own; at
-6c1c2eefb it read tier 1), whose hypothesis is exactly L683's statement,
+(tier 0 read live; lowered for want of a retained record of its own; as of
+2026-09-17 it read tier 1), whose hypothesis is exactly L683's statement,
 gives Div ⟹ NT; so any counterexample to L528 already satisfies the two
 extra conjuncts. The (⇐) direction consumes no row; the (⇒) direction
 rests on L683 and L325(e) at their live tiers.
@@ -227,7 +227,7 @@ owes the twin test at its own site.
 ## Verification record
 
 Adjudicated **refuted-as-stated** on the report of an independent
-fresh-context verifier (report at commit 2ea1eea7); this page is
+fresh-context verifier (report of 2026-07-30); this page is
 repaired to the surviving core. Defects found:
 
 - the instrument-shape theorem's equivalences were false — currency
