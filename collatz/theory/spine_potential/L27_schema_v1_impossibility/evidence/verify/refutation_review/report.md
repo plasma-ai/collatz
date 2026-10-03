@@ -2,7 +2,7 @@
 name: theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/refutation_review/report
 title: "L27 (schema v1 impossibility) -- refutation-charge whole-claim review"
 desc: |
-  Refutation-charge whole-claim review of L27 at 4b32b39b7 by a
+  Refutation-charge whole-claim review of L27 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): thirteen attacks including
   re-derivation of (D2)/(D3) and the part (ii) forcing chain, an
   exhaustive pointwise check of (i) at six rational alphas and five
@@ -24,11 +24,11 @@ updated: 2026-09-18T21:05:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Independence facts: no
   authorship of or prior contact with L27, L26, L25 or L28; given only this
   assignment; no messages received; no delegation.
-- **Frozen subject revision:** `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`; a read-only worktree of that
-  revision resolves to it, working tree clean).
-- **Extraction folder:** the frozen extraction of L27 at `4b32b39b7` (a
-  scratch folder outside the repository, not filed).
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, working
+  tree clean).
+- **Extraction folder:** the frozen extraction of L27 as of 2026-09-18
+  (a scratch folder outside the repository, not filed).
 - **Repository-relative paths the extraction was taken from** (as the files
   name themselves; the card path is inferred from the proof page's parent
   link and the standing-table link convention):
@@ -47,8 +47,8 @@ updated: 2026-09-18T21:05:00Z
     fields of `collatz/theory/spine_potential/L25_reaching_one_equivalence/_index.md`
     and `collatz/theory/spine_potential/L28_excursion_obstruction_105/_index.md`
     (undeclared proof-cited rows, supplied by the preparer)
-  - `standing_rows.md` -- rows of `collatz/standing.md` at `4b32b39b7` for
-    L26, L25, L28.
+  - `standing_rows.md` -- rows of `collatz/standing.md` as of 2026-09-18
+    for L26, L25, L28.
 - **Read set (everything read, nothing else):** the eight extraction files
   above; `wiki/verification.md` (whole page) and the `## Tiers` section of
   `wiki/anatomy.md` in the worktree; `tools/__init__.py`,
@@ -81,20 +81,21 @@ updated: 2026-09-18T21:05:00Z
   (`<worktree>` the read-only worktree of the revision)
   -- exit 0, `ALL CHECKS PASS (13 checks)`, 0.22 s wall. Without `--quick`:
   exit 0, 13 checks, 3.9 s wall (3.72 s user; the docstring's "~3.6 s" is
-  consistent). Python 3.13.12. Dependencies: the shared `tools` package at
-  `4b32b39b7` and the standard library `fractions`; no third-party packages.
+  consistent). Python 3.13.12. Dependencies: the shared `tools` package as
+  of 2026-09-18 and the standard library `fractions`; no third-party
+  packages.
 
 ## Independence
 
 Fresh context: I was separated from authorship by receiving only the frozen
 extraction, the two law pages and the `tools/` modules the evidence imports.
 I read exactly the read set above and nothing else. The frozen subject stayed
-unchanged: the worktree resolves to `4b32b39b7` with a clean status and the
-extraction files are what I read. No excluded communication reached me. One
-automated harness notification arrived (a background-task exit notice about
-my own killed control process); it carried no mathematical content. No search
-exposure: no `grep`/`find` was run outside the extraction folder. No
-delegation to other agents.
+unchanged: the worktree was the repository as it stood on 2026-09-18, with a
+clean status, and the extraction files are what I read. No excluded
+communication reached me. One automated harness notification arrived (a
+background-task exit notice about my own killed control process); it carried
+no mathematical content. No search exposure: no `grep`/`find` was run outside
+the extraction folder. No delegation to other agents.
 
 ## (a) Restatement
 
@@ -352,9 +353,9 @@ exact rational arithmetic with primitives different from the author's
 (t = v2(n+1), direct integer verification of the affine form, random rather
 than greedy partition generation).
 
-## (e) Dependencies -- standing read from `standing_rows.md` at `4b32b39b7`
+## (e) Dependencies -- standing read from `standing_rows.md` as of 2026-09-18
 
-| Row | Standing at 4b32b39b7 | Role in L27 | Load-bearing? |
+| Row | Standing as of 2026-09-18 | Role in L27 | Load-bearing? |
 | --- | --- | --- | --- |
 | L26 (schema v1 reduction) | proved, tier 1, `Collatz.L26.claim` | definitions (C1)-(C4) consumed by (ii); block algebra (B1)/(B2) from its proof page used in (D3) and (ii); (C5) and L26's conclusion not consumed | yes, for (ii); satisfies (e) at tier 1 |
 | L25 (reaching one equivalence) | proved, tier 1, `Collatz.L25.claim` | conventions C, T, Syr, v(n) only; undeclared | no (terminology) |
@@ -383,8 +384,8 @@ load-bearing.
   re-derived the block algebra independently and checked it numerically, but
   did not compare wording.
 - The live claim ledger at verdict filing is outside my read set; dependency
-  standing is reported from the frozen `standing_rows.md` at `4b32b39b7` with
-  a prospective reading.
+  standing is reported from the frozen `standing_rows.md` as of 2026-09-18
+  with a prospective reading.
 - Part (i) for irrational alpha is verified by reasoning (x^alpha > 1 for real
   x > 1, alpha > 0), not by machine; all machine checks are rational, as the
   proof page states.
@@ -402,7 +403,7 @@ load-bearing.
 Fresh context; role and model only (fresh-context session, Claude Fable 5.1).
 Allowed and actually read: the extraction folder (eight files), the shared
 `tools/` modules the evidence imports (five files), `wiki/verification.md`
-and the Tiers section of `wiki/anatomy.md`, all at `4b32b39b7` in the
+and the Tiers section of `wiki/anatomy.md`, all as of 2026-09-18 in the
 read-only worktree. Not read: the card, other cards, research pages,
 `evidence/verify/`, reviews, grades, L26's proof page, the live ledger. No
 messages from any party; one content-free automated notice about my own

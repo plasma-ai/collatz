@@ -18,8 +18,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This independent harness attacks the `keyhole_ladder_rigidity` lead card and evidence tree frozen
-at commit `a765a146c9ce460af63d4f3568339b40999d2188`.  It does not import or
+This independent harness attacks the `keyhole_ladder_rigidity` lead card and
+evidence tree frozen on 2026-07-31.  It does not import or
 execute author code.
 
 ## Exact rerun

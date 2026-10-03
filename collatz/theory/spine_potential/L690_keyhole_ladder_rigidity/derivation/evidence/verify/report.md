@@ -30,8 +30,8 @@ does not invoke that driver.
 ## Header block
 
 - **Verifier:** an independent, fresh-context non-author.
-- **Frozen pin:**
-  `a765a146c9ce460af63d4f3568339b40999d2188`.
+- **Frozen subject:** the paths named below as they stood on
+  2026-07-31T05:47:38Z.
 - **Map convention:** \(T(x)=(3x+1)/2\) for odd \(x\), and \(T(x)=x/2\)
   for even \(x\).
 - **Frozen claim page read in full:**
@@ -80,15 +80,14 @@ interval/lattice derivation.
 ## Independence
 
 The independent verifier used a fresh context and read the two named subject
-directories only from `git archive` at
-`a765a146c9ce460af63d4f3568339b40999d2188`. The starting revision matched
-that pin; no upstream changes entered the verification context. No author
-working tree, private reasoning, messages, or motivating narrative was read,
-and no sibling approach beyond the admitted subject was consulted.
+directories only from `git archive` of the tree as it stood on
+2026-07-31T05:47:38Z. The starting revision matched that pin; no upstream
+changes entered the verification context. No author working tree, private
+reasoning, messages, or motivating narrative was read, and no sibling
+approach beyond the admitted subject was consulted.
 
 The only additional corpus content was the committed dependency ledger,
-`math/lemmas.md`, assessed as committed at
-`4ff169c58c30fe570a11fc80fc45dfb36ee5e523`.
+`math/lemmas.md`, assessed as it stood on 2026-07-31T05:57:50Z.
 
 ## C1 (a) restatement
 

@@ -2,7 +2,7 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/report
 title: L93 whole-claim review (refutation charge)
 desc: |
-  Refutation-charge whole-claim review of L93 at 4b32b39b7 by a
+  Refutation-charge whole-claim review of L93 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): ten attacks over sixteen maps
   including negative a, negative b and singular maps, with a closed-form
   (V1) route, an all-members realizer replay and six planted controls;
@@ -26,10 +26,10 @@ updated: 2026-09-18T21:00:00Z
   `tools/` (not needed: the evidence imports nothing from it) and the law pages
   `wiki/verification.md` and `wiki/anatomy.md` (Tiers) in the read-only
   worktree; no messages received or sent; no delegation; no tree search.
-- **Frozen subject revision:** `4b32b39b7` (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`,
-  confirmed as HEAD of the read-only worktree).
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date).
 - **Extraction folder:** a frozen extraction folder in scratch, not filed
-  (the subject is `git show 4b32b39b7:<path>` for each path below).
+  (the subject is each path below as it stood on 2026-09-18).
 - **Repository-relative paths the extraction was cut from** (all under the
   `collatz/` wiki root, as the files name themselves):
   - `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md` --
@@ -346,8 +346,8 @@ clauses. Exact witnesses: `(-3,1)`, `V=(1,2)`, `x_W = +1` (sign remark);
 
 ## (e) Dependencies
 
-Reading used: the frozen `standing_rows.md` at `4b32b39b7`. The live ledger was
-not consulted (outside the read set); the grader should confirm no change.
+Reading used: the frozen `standing_rows.md` as of 2026-09-18. The live ledger
+was not consulted (outside the read set); the grader should confirm no change.
 
 - **L26** (declared, `depends_on`): proved, tier 1, Lean `Collatz.L26.claim`,
   no stale mark in the frozen rows. Consumed for the affine window forms only;
@@ -402,7 +402,7 @@ range; the load-bearing mathematics survived every attack.
 
 Fresh-context session; Claude Fable 5.1. Read only the extraction folder, the
 worktree's `tools/` directory (no import needed) and the two law pages; the
-frozen commit `4b32b39b7` resolves and is the worktree HEAD; the extraction
+worktree held the repository as it stood on 2026-09-18; the extraction
 files are what was read. No messages received or sent, no delegation, no tree
 search, no card/research/`evidence/verify/`/review/grade pages opened. No
 excluded content reached this context. Nothing under the worktree or the main

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader's spot-check for the L93 review at revision 149450573.
+"""Grader's spot-check for the L93 review as of 2026-09-19.
 
 Route (distinct from both the author's lifting constructor and the
 reviewer's closed-form congruence solver): (V1) is checked by a COMPLETE

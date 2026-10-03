@@ -65,7 +65,7 @@ graded independent review whose acceptance, written conditional on L24's
 tier, is in force from this landing; the card cites the grade and asserts no
 tier of its own. The record is retained under
 [[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-at subject revision 01e88d5a0 the reviewer (fresh-context session, Claude
+as of 2026-09-18 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`), reading the statement field, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` with L24's statement field and
 the two standing rows from a frozen extraction, re-derived the step-fusing
@@ -78,8 +78,8 @@ author evidence (`planted_controls.py`), and returned **refutation-failed**;
 the grader (separately spawned fresh-context session, Claude Fable 5.1;
 `grade.md`) re-derived the two load-bearing steps, reran the evidence and
 both legs with a spot-check of its own (`spot_check.py`), graded the report
-**PASS** and asserted tier 1 for the whole statement field of L25 at
-01e88d5a0, "in force only while L24 stands at tier >= 1 with no stale mark
+**PASS** and asserted tier 1 for the whole statement field of L25 as of
+2026-09-18, "in force only while L24 stands at tier >= 1 with no stale mark
 in the live ledger", L24's acceptance filed and its tier recorded first. That
 condition is met at this landing: L24 moves to tier 1 on its own graded
 refutation-charge review at the same subject revision, filed under its card
@@ -95,8 +95,7 @@ standing rules. L24 is load-bearing for the corollary alone -- the three
 equivalences cite no claim -- but the statement field is one claim and
 takes no partial tier. The reviewed text is the current text: the statement
 field, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
-are unchanged since 01e88d5a0 (a reader checks with
-`git diff 01e88d5a0 HEAD -- collatz/theory/spine_potential/L25_reaching_one_equivalence`);
+are unchanged since 2026-09-18 (still so on 2026-10-02);
 this filing changed the `tier:` line and the body from **Standing** onward
 and added the `evidence/verify/` pages, whose generated link row and
 `updated:` stamp are the only later change to `evidence/_index.md`. The
@@ -130,8 +129,8 @@ declaration.
   named instantiations; the kernel declaration `Collatz.L25.claim` passes
   the axiom audit.
 - [x] Tier 1: the fresh-context refutation-charge review of the whole
-  statement at 01e88d5a0 (verdict refutation-failed) and its PASS grade
-  asserting tier 1 behind L24 are retained under
+  statement as of 2026-09-18 (verdict refutation-failed) and its PASS
+  grade asserting tier 1 behind L24 are retained under
   `evidence/verify/refutation_review/` with the reviewer's two
   legs, their logs and the grader's spot-check; the grade's condition is
   met with L24 at tier 1, promoted first.

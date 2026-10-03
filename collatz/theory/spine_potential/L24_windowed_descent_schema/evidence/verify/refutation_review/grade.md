@@ -23,10 +23,9 @@ updated: 2026-09-18T11:30:00Z
 Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct
 from the author of L24 and from the reviewer; given only this assignment.
 
-- **Subject:** L24 (windowed descent schema) frozen at revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a read-only
-  worktree of that revision (HEAD confirmed, clean tree before and after this
-  grading). Repository-relative paths:
+- **Subject:** L24 (windowed descent schema) frozen on 2026-09-18, read from
+  a read-only worktree of the repository as it stood on that date (clean tree
+  before and after this grading). Repository-relative paths:
   `collatz/theory/spine_potential/L24_windowed_descent_schema/_index.md`
   (statement field), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`, and the L24 row of `collatz/standing.md`.
@@ -55,7 +54,7 @@ missing". Nothing is missing.
 | Part | Present | Notes |
 | --- | --- | --- |
 | Subject block: reviewer role and independence facts | yes | role and model only; fresh context, no authorship, no messages, no delegation |
-| Subject block: frozen commit and repository-relative paths | yes | `01e88d5a0` full hash; the five paths above; extraction folder identified |
+| Subject block: frozen subject and repository-relative paths | yes | the subject as of 2026-09-18; the five paths above; extraction folder identified |
 | Subject block: exact claim scope and convention | yes | whole statement field; `[map: abstract]`; no Conventions/Scope paragraph exists on the card (confirmed) |
 | Subject block: independent reasoning, code location, rerun instructions | yes | proof re-derivation plus `independent_search.py` (`python3 independent_search.py`, exit 0) and six planted controls |
 | Author evidence rerun (reproducibility notes are claims) | yes | verbatim rerun in both modes, counts and ranges recorded |
@@ -64,7 +63,7 @@ missing". Nothing is missing.
 | (b) Checklist verdicts, item by item | yes | all seven canonical modes, all twelve named patterns, the Collatz-specific 2-adic item, and both neighboring disciplines are given explicit verdicts; inapplicable items marked as such |
 | (c) Weakest steps (up to three) | yes | three steps re-derived in the reviewer's words, plus an independent direct proof by well-founded induction |
 | (d) Strongest attack | yes | the endpoint-sequence descent argument (mathematics) and P3b (evidence), each with why it failed or what it showed |
-| (e) Dependencies and dependency standing | yes | `depends_on: []`, derived from the frozen bytes by grep; no consumed rows; reading recorded (frozen rows at 01e88d5a0; no premise means no live-ledger change can alter it) |
+| (e) Dependencies and dependency standing | yes | `depends_on: []`, derived from the frozen bytes by grep; no consumed rows; reading recorded (frozen rows as of 2026-09-18; no premise means no live-ledger change can alter it) |
 | Numbered findings with severity and load-bearing status | yes | four findings, none load-bearing |
 | Verdict spelled in full | yes | **refutation-failed** |
 | Limitations | yes | six items |
@@ -88,13 +87,13 @@ filing condition (section 5), not a contract defect.
   `tools/cli/*.py`. Operational reads: `git rev-parse HEAD`,
   `git status --short`, and a grep of `pyproject.toml` for two dependency
   names.
-- **Extraction fidelity.** I diffed the extraction against the worktree at
-  `01e88d5a0`: `_proof.md`, `evidence/_index.md` and `evidence/main.py` are
-  byte-identical; `statement.md` reproduces the card's `statement:` field
-  exactly; `standing_rows.md` matches the L24 row of `collatz/standing.md`.
-  The worktree matches HEAD (`git diff --stat HEAD` empty on the card folder).
-  No `evidence/verify/` folder exists on the card, so nothing of that kind
-  could have leaked through the extraction.
+- **Extraction fidelity.** I diffed the extraction against the worktree of the
+  repository as it stood on 2026-09-18: `_proof.md`, `evidence/_index.md` and
+  `evidence/main.py` are byte-identical; `statement.md` reproduces the card's
+  `statement:` field exactly; `standing_rows.md` matches the L24 row of
+  `collatz/standing.md`. The worktree matches HEAD (`git diff --stat HEAD`
+  empty on the card folder). No `evidence/verify/` folder exists on the card,
+  so nothing of that kind could have leaked through the extraction.
 - **`tools/` reads.** The `tools/` package is shared infrastructure that
   `main.py` imports (`Checker`, `collatz_c`, `evidence_parser`,
   `hitting_time`); reading the four imported helpers is necessary to rerun
@@ -223,11 +222,11 @@ no bytecode was written into the worktree.
 
 ### 3.4 Verifier quotations (non-blind grader duty)
 
-The card's Standing paragraph at `01e88d5a0` says a prior fresh-context review
-"is described here as having failed to refute the claim; no report, grade or
-verification record of that review is retained in this repository, so it
-warrants no tier", and that `Collatz.L24.claim` passes the axiom audit "but no
-independent whole-statement fidelity audit of it is retained, so the kernel
+The card's Standing paragraph as of 2026-09-18 says a prior fresh-context
+review "is described here as having failed to refute the claim; no report,
+grade or verification record of that review is retained in this repository, so
+it warrants no tier", and that `Collatz.L24.claim` passes the axiom audit "but
+no independent whole-statement fidelity audit of it is retained, so the kernel
 proof does not raise the tier." Neither sentence asserts a warrant the record
 lacks; the card is honest at the frozen revision. The new Standing sentence
 written at integration must be checked against this report and this grade
@@ -252,7 +251,7 @@ load-bearing. **PASS.**
    Roadmap already says.
 2. **Durable record.** The integrator files this report and grade under
    `collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/verify/`
-   identified by revision `01e88d5a0` and the paths above, with role-only
+   identified by date (2026-09-18) and the paths above, with role-only
    attribution, and copies `work/independent_search.py` (standard library
    only; `python3 independent_search.py`, exit 0 = pass) there if the
    computational leg is retained. The planted-control copies may be retained

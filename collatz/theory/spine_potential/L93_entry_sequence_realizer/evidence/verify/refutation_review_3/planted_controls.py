@@ -4,8 +4,9 @@ mutation at a time, run it, and report whether the harness fails (exit != 0).
 The extraction is never modified.
 
 Filed copy: the author's main.py is the card's evidence/main.py two folders
-up from this file (the frozen bytes are `git show 149450573:<path>`; the
-six mutations are filed beside this file as unified diffs under mutants/),
+up from this file (the frozen bytes are its text of 2026-09-19, which the
+current file matches outside its docstring; the six mutations are filed
+beside this file as unified diffs under mutants/),
 and the mutated copies go to a temporary folder so a rerun writes nothing
 into the tree. Mechanical path maintenance at filing; the mutations and the
 run-and-report logic are unchanged."""

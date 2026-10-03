@@ -51,9 +51,8 @@ The ungraded non-author fidelity audit of L683's whole statement:
 `fidelity_report.md`, written by an independent, fresh-context non-author,
 audits the eight kernel modules under
 `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` and the connector
-surfaces against the pinned L683 ledger row at frozen commit
-`7840f2ce30cbd07cdf88029c005e29590e612c18`. The verdict is
-**fidelity-confirmed**, written in full in the report's final section.
+surfaces against the pinned L683 ledger row as of 2026-07-31. The verdict
+is **fidelity-confirmed**, written in full in the report's final section.
 The report retains the admitted subject, independence assessment, exact
 statement correspondence, mathematical findings, and verdict as the durable
 corpus-local record. No separate fresh-context grader graded it, no
@@ -66,13 +65,11 @@ reworded once after this audit: the standing parenthetical on L393(a) now
 reads "(the L393 row is tier 0; clauses (a)+(b) carry a tier-1 fragment
 warrant)" in place of "(tier 0, no independent verification)", the
 clause-level standing L393's card records. The audited text is the
-statement at the frozen commit `7840f2ce30cbd07cdf88029c005e29590e612c18`
-(identical to the statement at revision
-`e5da114b8a51fbf58695844b79608aa523b9191e`, the last before the rewording);
-the reworded statement is mathematically identical to it -- no hypothesis,
-conclusion, quantifier, convention or constant changed -- so the audit's
-object is unchanged, and the Lean statement `Collatz.L683.claim` is
-untouched.
+statement as it stood on 2026-07-31 (identical to the statement as of
+2026-09-17, the last before the rewording); the reworded statement is
+mathematically identical to it -- no hypothesis, conclusion, quantifier,
+convention or constant changed -- so the audit's object is unchanged, and
+the Lean statement `Collatz.L683.claim` is untouched.
 
 `docket_check.py`, the audit's static checker, reads a `git archive`
 extraction of the frozen commit and the corrected author record in
@@ -85,9 +82,8 @@ the shortcut-map line, the committed WHOLE-STATEMENT PIN inhabited by
 `claim`, the adopted review probe's transcription with its kernel `rfl`, and
 a rerun command naming only committed bytes. With `--self-test` it deletes
 the full-orbit conjunct in memory and requires its own rejection. The four
-locator defects the report exhibits belong to the original author record,
-recoverable from the frozen commit `7840f2ce`, where the four files were
-the author's tracked staging records;
-the corrected record cites the generated ledger by row rather than by line
-number, so the checker verifies that row citation and rejects any line
-locator into the ledger.
+locator defects the report exhibits belong to the original author record
+as it stood on 2026-07-31, where the four files were the author's tracked
+staging records; the corrected record cites the generated ledger by row
+rather than by line number, so the checker verifies that row citation and
+rejects any line locator into the ledger.

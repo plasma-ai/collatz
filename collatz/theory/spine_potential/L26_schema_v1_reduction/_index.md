@@ -103,7 +103,7 @@ stall guard, and proves the harness falsifiable by mutation.
 certificate, and none exists (below). The whole statement field survived an
 independent fresh-context refutation-charge review of the statement field,
 [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
-stood at revision `c4f6a0b77` (reviewer: fresh-context session, Claude
+stood on 2026-09-18 (reviewer: fresh-context session, Claude
 Fable 5.1; verdict **refutation-failed**: the statement is a conditional
 whose shape it exposes, the proof of the implication is correct at every
 load-bearing step, and the author evidence reruns green in both modes),
@@ -111,7 +111,7 @@ graded **PASS** by a separately spawned fresh-context grader (Claude Fable
 5.1), distinct from author and reviewer, who asserted tier 1 for the whole
 statement field; the record is retained under
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency reading. The reviewer
 read the frozen extraction (the statement field, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py`, the statement fields of L24 and
@@ -154,8 +154,8 @@ cites the grade (`grade.md`) and the report (`report.md`) and asserts no
 tier of its own. The acceptance is in force only while
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] and
 [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] stand at
-tier at least 1 with no stale mark in the live ledger; both do at
-`c4f6a0b77` and at this filing (L25's own acceptance is conditioned on
+tier at least 1 with no stale mark in the live ledger; both do as of
+2026-09-18 and at this filing (L25's own acceptance is conditioned on
 L24). Should either later read tier 0 or carry a stale mark for any
 reason, the same condition takes this acceptance out of force and this
 card says so; should either be refuted or return to open, this claim also
@@ -163,13 +163,12 @@ becomes stale under the standing rules. No read-set exposure is disclosed
 in the report or found by the grader's content test, so no materiality
 ruling was needed. The acceptance applies to the statement field,
 [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
-stand at `c4f6a0b77`, which are the current text:
-`git diff c4f6a0b77 HEAD -- collatz/theory/spine_potential/L26_schema_v1_reduction`
-shows only this card's `tier:` line, `updated:` stamp and body, the
-`verify/` row and `updated:` stamp in `evidence/_index.md` and the added
-`evidence/verify/` pages; the four non-blocking repairs the grade leaves
-to the author (Findings 2-5) are open Roadmap items, each an edit to a
-reviewed byte disclosed here when made, Finding 2's inline definition of
+stood on 2026-09-18, which are the current text: since that date this
+folder has changed only in this card's `tier:` line, `updated:` stamp and
+body, the `verify/` row and `updated:` stamp in `evidence/_index.md` and
+the added `evidence/verify/` pages; the four non-blocking repairs the grade
+leaves to the author (Findings 2-5) are open Roadmap items, each an edit to
+a reviewed byte disclosed here when made, Finding 2's inline definition of
 rho_c to reproduce (B2)'s exactly.
 
 **Kernel surface.** The Lean triple `Collatz.L26.statement` /

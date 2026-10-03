@@ -26,10 +26,10 @@ satisfied by no known `n`; nothing here bears on the conjecture itself.
    "independent routes" documentation in `Proof.lean` and `Fidelity.lean`.
    The author record identifies the correction as comment-only, with
    equality of the comment-stripped canonical and corrected byte sets.
-   The audited files are the eight modules as landed at commit `0c557eaa`,
-   unchanged at the fidelity audit's frozen commit `7840f2ce`; the
-   independent fidelity report records its cross-check of this author
-   account.
+   The audited files are the eight modules as landed on
+   2026-07-31T12:00:15Z, unchanged at the fidelity audit's frozen tree of
+   2026-07-31T18:05:36Z; the independent fidelity report records its
+   cross-check of this author account.
 2. **Declaration binding.** `lean: Collatz.L683.claim` identifies the
    kernel declaration and does not promote the claim by itself.
 3. **Independence-sentence correction.** `statement_correspondence.md`

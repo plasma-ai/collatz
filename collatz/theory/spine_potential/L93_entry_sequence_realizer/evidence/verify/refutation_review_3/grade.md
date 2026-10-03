@@ -1,9 +1,9 @@
 ---
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/grade
-title: 'Grade of the L93 refutation-charge whole-claim review at 149450573'
+title: 'Grade of the L93 refutation-charge whole-claim review as of 2026-09-19'
 desc: |
-  Grade of the L93 refutation-charge whole-claim review at subject
-  revision 149450573 by a separately spawned fresh-context session (Claude
+  Grade of the L93 refutation-charge whole-claim review as of 2026-09-19
+  by a separately spawned fresh-context session (Claude
   Fable 5.1): contract and independence checks with the content test, hand
   re-derivation of the (V1) step and (V3), reruns of the author evidence,
   the reviewer's leg and the six planted controls, and a complete
@@ -15,7 +15,7 @@ created: 2026-09-19T04:30:00Z
 updated: 2026-09-19T04:30:00Z
 ---
 
-# Grade of the L93 refutation-charge whole-claim review at 149450573
+# Grade of the L93 refutation-charge whole-claim review as of 2026-09-19
 
 ***
 
@@ -28,8 +28,8 @@ Distinct from the author and from the reviewer; given only this assignment.
   maintenance the filing page discloses)
   (reviewer: fresh-context session, Claude Fable 5.1; verdict as written
   **refutation-failed**).
-- **Subject:** L93 (entry sequence realizer, stage 1) frozen at revision
-  `149450573` (`1494505732f2ad072dd0a562aea861ce2a06fffc`), paths
+- **Subject:** L93 (entry sequence realizer, stage 1) frozen on 2026-09-19,
+  paths
   `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md`
   (the `statement:` field with `depends_on: [L26]`, and the body paragraphs
   Conventions, The infinite boundary, Scope honesty), `.../_proof.md`,
@@ -85,12 +85,13 @@ No part is missing; the report is not void.
   card beyond the extracted paragraphs, no `evidence/verify/`, no research
   page, no earlier review or grade, no tree search. No delegation, no
   messages received. Identification by role and model only.
-- Extraction fidelity (checked by me against the worktree at 149450573):
-  `_proof.md` and `evidence/main.py` are byte-identical to the extraction
-  copies; the statement field is identical to the card's front matter; the
-  Conventions, infinite-boundary and Scope-honesty paragraphs appear
-  verbatim; the extraction's `evidence/_index.md` omits exactly the
-  `verify/` link row and the sentence recounting the `715492558` review, as
+- Extraction fidelity (checked by me against the worktree of the repository
+  as it stood on 2026-09-19): `_proof.md` and `evidence/main.py` are
+  byte-identical to the extraction copies; the statement field is identical
+  to the card's front matter; the Conventions, infinite-boundary and
+  Scope-honesty paragraphs appear verbatim; the extraction's
+  `evidence/_index.md` omits exactly the `verify/` link row and the
+  sentence recounting the `refutation_review_2/` review, as
   the contract's cut requires. The frozen subject is what was read.
 - Content test: I compared the report against the excluded card Standing
   and Roadmap text. Every witness and finding in the report is derivable
@@ -144,7 +145,7 @@ congruence solver: a complete sweep of every odd residue mod 2^{e(u)+1},
 x_W recovered both as the card's rational and as the 2-adic limit of the
 nested V^m class residues, clauses measured on Fractions):
 
-- Author evidence rerun in place at 149450573: `python3 main.py --quick`
+- Author evidence rerun in place as of 2026-09-19: `python3 main.py --quick`
   and `python3 main.py` both exit 0, first lines `V1 class battery: PASS (16
   (3,1)-words + cousin words)` / `... (43 ...)`, last line `L93 evidence: ALL
   CHECKS PASS`; the worktree stayed clean.
@@ -212,9 +213,9 @@ proof's load-bearing steps are correct for all odd a, b. The verdict
 ## 4. Dependency standing
 
 L26 (`depends_on`, the only declared premise): proved, tier 1, Lean
-`Collatz.L26.claim`, no `standing: stale` mark, in `collatz/standing.md` at
-149450573 and in the live ledger of the main checkout, which at grading
-stands at the same revision `149450573`. Its statement field does not state
+`Collatz.L26.claim`, no `standing: stale` mark, in `collatz/standing.md` as
+of 2026-09-19 and in the live ledger of the main checkout, which at grading
+held that same text. Its statement field does not state
 the affine window form the proof attributes to "L26's (B2)"; the proof
 derives that form inline and completely, so L26 is attribution, not a
 load-bearing premise. L37 and L62 are terminology and context, cited without
@@ -230,8 +231,8 @@ declaration and consumed by no step. (e) is met.
    `grader_check.py` (at grading in the grader's scratch folder outside
    the repository; filed beside this grade), with the outputs
    captured at filing. Scratch-only code does not meet the recomputation
-   requirement. The filing page identifies the subject by revision
-   `149450573` and repository-relative paths, names the reviewer and the
+   requirement. The filing page identifies the subject by date (2026-09-19)
+   and repository-relative paths, names the reviewer and the
    grader by role and model only, and carries no session, seat or harness
    names (scratch paths in the report and in this grade are replaced by the
    filed paths).
@@ -258,9 +259,9 @@ declaration and consumed by no step. (e) is met.
    unchanged), since no word is expanding for |a| = 1. Disclose on the card's
    Standing likewise. Made exactly so, it leaves the acceptance in force.
 5. **No change to the `statement:` field.** The acceptance covers the frozen
-   statement bytes at 149450573. Any edit to the statement field, including
-   pinning the depths d_i to nonnegative values (finding 1), makes a new
-   frozen subject that this record does not warrant; leave it on the
+   statement bytes as of 2026-09-19. Any edit to the statement field,
+   including pinning the depths d_i to nonnegative values (finding 1), makes
+   a new frozen subject that this record does not warrant; leave it on the
    Roadmap with the other findings items (finding 2's g_1 < v_1 case may be
    added to the infinite-boundary paragraph as a non-statement correction if
    the integrator chooses, disclosed likewise; it is not required).

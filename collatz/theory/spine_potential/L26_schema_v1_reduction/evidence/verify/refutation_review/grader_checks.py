@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader's spot checks for the L26 review (subject c4f6a0b77).
+"""Grader's spot checks for the L26 review (subject 2026-09-18).
 
 G1. Reviewer's Finding 1 re-derived: for every d in 1..30 the residue
     r* = -3^{-1} mod 2^d is odd, has v2(3 r* + 1) >= d, and its two

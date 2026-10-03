@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L26 at c4f6a0b77: the
+  Refutation-charge whole-claim review of L26 as of 2026-09-18: the
   reviewer's report (verdict refutation-failed; five findings, none
   load-bearing, the first that (C1)+(C2) are jointly unsatisfiable) with
   its leg and seven planted controls filed as diffs, and the separate
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:40:00Z
-updated: 2026-09-18T13:40:00Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review
@@ -24,7 +24,7 @@ fresh-context session (Claude Fable 5.1): contract and independence
 checks, hand re-derivation of the descent step, the two-way threshold
 and Finding 1, reruns of the author evidence, the reviewer's leg and the
 planted controls, and the grader's own exact-arithmetic checks; grade
-PASS; tier 1 asserted at c4f6a0b77, in force only while L24 and L25
+PASS; tier 1 asserted as of 2026-09-18, in force only while L24 and L25
 stand at tier at least 1 with no stale mark; tier 2 declined.
 
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/grader_checks.py|grader_checks.py]]: ...
@@ -32,16 +32,17 @@ stand at tier at least 1 with no stale mark; tier 2 declined.
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/independent_checks.py|independent_checks.py]]: ...
 
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/planted/_index|planted/]]: The seven planted controls of the L26 review (report attack A15), each
-a one-line edit of the frozen evidence/main.py at c4f6a0b77 filed as a
-unified diff: the (B2) offset exponent off by one, the (B1) boundary
-moved, the +1 dropped from the stall-guard leg and from the checker's
-N** guard, floor for ceil in N_c, the (C3) endpoint check removed, and
-the coefficient sign flipped; five exit 1, the boundary mutation hangs,
-and the checker-guard mutation passes, the witness for Finding 3.
+a one-line edit of the frozen evidence/main.py as of 2026-09-18 filed
+as a unified diff: the (B2) offset exponent off by one, the (B1)
+boundary moved, the +1 dropped from the stall-guard leg and from the
+checker's N** guard, floor for ceil in N_c, the (C3) endpoint check
+removed, and the coefficient sign flipped; five exit 1, the boundary
+mutation hangs, and the checker-guard mutation passes, the witness for
+Finding 3.
 
 [[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/planted_controls.sh|planted_controls.sh]]: ...
 
-[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L26 at c4f6a0b77 by a
+[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L26 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): seventeen attacks including
 re-derivation of (B1)/(B2), the (C2) reading, the two-way (C4)
 threshold, the discretized descent with its stall guard and the L24 and
@@ -52,8 +53,7 @@ refutation-failed.
 
 ***
 
-**Subject.** L26 at revision `c4f6a0b77`
-(`c4f6a0b771395d71e2b878808c0170387a44842f`), read by the reviewer from a
+**Subject.** L26 as of 2026-09-18, read by the reviewer from a
 frozen extraction of these paths, so that the card file was not opened: the
 `statement:` field of
 `collatz/theory/spine_potential/L26_schema_v1_reduction/_index.md` (status
@@ -76,16 +76,16 @@ card including
 statement the reviewer did not have), every research page, every
 `evidence/verify/` folder (this card had none), every review and grade,
 the live ledger and every Lean file; no tree search was run. The grader
-read the same subject from a read-only worktree at `c4f6a0b77`, the card
-body included, together with the live ledger (`collatz/lemmas.md`,
-`collatz/standing.md`, the L24 and L25 cards), the report and the
-reviewer's code, and confirmed the extraction is the frozen subject:
-`_proof.md`, `evidence/_index.md` and `evidence/main.py` byte-identical to
-the worktree files, the extracted statement field equal to the card's
-`statement:` field, the premise statement fields equal to the L24 and L25
-cards', and the standing rows equal to `collatz/standing.md`; subject
-defect: none. The extraction is not retained, the subject being
-`git show c4f6a0b77:<path>`.
+read the same subject from a read-only worktree of the repository as it
+stood on 2026-09-18, the card body included, together with the live ledger
+(`collatz/lemmas.md`, `collatz/standing.md`, the L24 and L25 cards), the
+report and the reviewer's code, and confirmed the extraction is the frozen
+subject: `_proof.md`, `evidence/_index.md` and `evidence/main.py`
+byte-identical to the worktree files, the extracted statement field equal to
+the card's `statement:` field, the premise statement fields equal to the L24
+and L25 cards', and the standing rows equal to `collatz/standing.md`;
+subject defect: none. The extraction is not retained; the subject is the
+named paths as they stood on 2026-09-18.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) returned **refutation-failed**: "The statement is a
@@ -151,7 +151,7 @@ and constancy against (B1) for d <= 12; 1,206 random classes passing
 member in [N_c, N**) at or below gmax/gmin; 861 classes with inflated
 thresholds, all 1,025,094 members below N_c violating and the first at or
 above satisfying). Grade **PASS**. Tier asserted: **1** for the whole
-statement field of L26 at `c4f6a0b77`; the grade is the tier-1 acceptance
+statement field of L26 as of 2026-09-18; the grade is the tier-1 acceptance
 under `wiki/verification.md` (a PASS grade on a refutation-charge
 whole-claim review whose verdict is refutation-failed), and the card
 records the tier citing it and asserts none of its own. Tier 2 declined:
@@ -195,19 +195,19 @@ load-bearing for the passage from Syr-orbits to every C-orbit (its
 certificate-transfer corollary is quoted with the same triple), and L27,
 cited in Remarks 2 and 4 of `_proof.md`, is a pointer only, consumed by no
 step and correctly absent from `depends_on`. The report read the L24, L25
-and L26 rows of `collatz/standing.md` at `c4f6a0b77` from the extraction:
+and L26 rows of `collatz/standing.md` as of 2026-09-18 from the extraction:
 L24 proved, tier 1; L25 proved, tier 1; L26 proved, tier 0; no stale mark
 on any; neither premise's statement field mentions L26, so no circularity
 is visible from the frozen bytes (the premises' proof pages were outside the
-read set). The grader read the live ledger at `c4f6a0b77` (`collatz/lemmas.md`,
-`collatz/standing.md`, the L24 and L25 cards): L24 proved, tier 1,
-`depends_on` empty, acceptance in force; L25 proved, tier 1, its acceptance
-conditioned on L24 standing at tier at least 1 with no stale mark, which is
-met; no stale mark on either; L27 tier 0 and not load-bearing. At this
-filing the L24 and L25 rows read the same (this landing changes neither),
-so the grade's premise condition is met and part (e) is satisfied under the
-frozen and the live reading alike. This filing sets L26's row to tier 1 on
-this record; the ledger regenerated at this landing reads the row so.
+read set). The grader read the live ledger as of 2026-09-18
+(`collatz/lemmas.md`, `collatz/standing.md`, the L24 and L25 cards): L24
+proved, tier 1, `depends_on` empty, acceptance in force; L25 proved, tier 1,
+its acceptance conditioned on L24 standing at tier at least 1 with no stale
+mark, which is met; no stale mark on either; L27 tier 0 and not load-bearing.
+At this filing the L24 and L25 rows read the same (this landing changes
+neither), so the grade's premise condition is met and part (e) is satisfied
+under the frozen and the live reading alike. This filing sets L26's row to tier
+1 on this record; the ledger regenerated at this landing reads the row so.
 
 **Standing and condition.** The grade's acceptance is in force from this
 landing: L26 stands at tier 1 citing `grade.md` and `report.md` and asserts
@@ -237,25 +237,23 @@ declined).
 
 **Reviewed bytes and the findings.** The acceptance applies to the
 `statement:` field, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as they stand at `c4f6a0b77`, which are the current
-text:
-`git diff c4f6a0b77 HEAD -- collatz/theory/spine_potential/L26_schema_v1_reduction`
-was empty before this filing, and this filing changes the card's `tier:`
-line, `updated:` stamp and body (the Standing paragraph, the closing
-sentence of the Kernel surface paragraph and the Roadmap), adds
-`evidence/verify/_index.md` and this folder, and lets the wiki regenerate
-the `verify/` row and `updated:` stamp of `evidence/_index.md` from the
-verify page's desc; no reviewed byte changed, so the reviewed text is the
-current text. None of the findings is applied. Finding 1 is a disclosure
-and is stated on the card. Finding 2 invites naming rho_c inline in the
-statement field; that is an edit to a reviewed byte and, if made, must
-reproduce (B2)'s definition exactly and be disclosed on the card as an
-edit made after review. Findings 3 to 5 are non-blocking repairs left to
-the author (a leg for the accepted path of `check_certificate` and Remark
-1's description of it; Remark 4's probe and the wording of its summary; the
-docstring's mode line), each an edit to a reviewed byte to be disclosed on
-the card's standing line when made; they are open Roadmap items on the
-card.
+`evidence/main.py` as they stood on 2026-09-18, which are the current
+text: the folder was unchanged since that date before this filing, and this
+filing changes the card's `tier:` line, `updated:` stamp and body (the
+Standing paragraph, the closing sentence of the Kernel surface paragraph
+and the Roadmap), adds `evidence/verify/_index.md` and this folder, and
+lets the wiki regenerate the `verify/` row and `updated:` stamp of
+`evidence/_index.md` from the verify page's desc; no reviewed byte changed,
+so the reviewed text is the current text. None of the findings is applied.
+Finding 1 is a disclosure and is stated on the card. Finding 2 invites
+naming rho_c inline in the statement field; that is an edit to a reviewed
+byte and, if made, must reproduce (B2)'s definition exactly and be
+disclosed on the card as an edit made after review. Findings 3 to 5 are
+non-blocking repairs left to the author (a leg for the accepted path of
+`check_certificate` and Remark 1's description of it; Remark 4's probe and
+the wording of its summary; the docstring's mode line), each an edit to a
+reviewed byte to be disclosed on the card's standing line when made; they
+are open Roadmap items on the card.
 
 **Legs.** Filed unchanged, standard library only, exact integer and
 rational arithmetic, no file read or written. `independent_checks.py` is
@@ -298,36 +296,36 @@ python3 collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
 ```
 
 `planted_controls.sh` derives the repository root from its own location,
-takes the frozen source with `git show c4f6a0b77:<path>`, writes the copies
-to a temporary directory (or to `$W` when that variable is set) and needs
-BSD `sed`; its second control hangs by design, so run it under a timeout
-or use the per-control lines on the `planted/` page. At this filing
-`independent_checks.py` ran from this path with Python 3.13 and exited 0
-in about 3 s with the report's figures (459,041 partitions; 597 combos, 65
-with members below N_c; the wedge seen 6 times; maximum excess 0 on all
-three maps); `grader_checks.py` exited 0 in about 8 s with the grade's
-figures (1,206 classes, 36,096 descents; 861 classes, 1,025,094 members);
-the author evidence ran in both modes and ended `L26 evidence: PASS`, exit
-0, in under a tenth of a second each (34 and 225 combos, 3 mutations
-bitten); and each planted control, reconstructed from its diff, matched the
-reviewer's copy byte for byte and ran with the report's outcome (five exit
-1, `window_boundary` killed by a 20-second timeout, `checker_guard_no_plus1`
-`L26 evidence: PASS`, exit 0).
+copies the frozen source (the card's `evidence/main.py`, byte-identical to
+its text of 2026-09-18), writes the copies to a temporary directory (or to
+`$W` when that variable is set) and needs BSD `sed`; its second control
+hangs by design, so run it under a timeout or use the per-control lines on
+the `planted/` page. At this filing `independent_checks.py` ran from this
+path with Python 3.13 and exited 0 in about 3 s with the report's figures
+(459,041 partitions; 597 combos, 65 with members below N_c; the wedge seen 6
+times; maximum excess 0 on all three maps); `grader_checks.py` exited 0 in
+about 8 s with the grade's figures (1,206 classes, 36,096 descents; 861
+classes, 1,025,094 members); the author evidence ran in both modes and ended
+`L26 evidence: PASS`, exit 0, in under a tenth of a second each (34 and 225
+combos, 3 mutations bitten); and each planted control, reconstructed from
+its diff, matched the reviewer's copy byte for byte and ran with the
+report's outcome (five exit 1, `window_boundary` killed by a 20-second
+timeout, `checker_guard_no_plus1` `L26 evidence: PASS`, exit 0).
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `c4f6a0b77` under the
-full contract, on a read set that excluded the card body, L27, the premises'
-proof pages, research pages, every review and grade and `evidence/verify/`:
-restatement, a checklist with every canonical mode and named pattern given
-a verdict, three re-derived weakest steps, the strongest attack (an actual
-certificate driven through the pipeline, blocked structurally by Finding
-1, and the descent step attacked at its Psi = 0 boundary), the dependency
-reading, and seventeen attacks with a runnable independent leg. The grade's
-PASS is the tier-1 acceptance of the whole statement field: the
-implication, whose antecedent is an explicit hypothesis that the review
-proved unsatisfiable, so the theorem is vacuous and can never be
-activated; the standing value of the claim is the block algebra, the
-reduction template and the precise schema definition, as the card says.
+review of the statement, proof and author evidence as of 2026-09-18 under
+the full contract, on a read set that excluded the card body, L27, the
+premises' proof pages, research pages, every review and grade and
+`evidence/verify/`: restatement, a checklist with every canonical mode and
+named pattern given a verdict, three re-derived weakest steps, the strongest
+attack (an actual certificate driven through the pipeline, blocked
+structurally by Finding 1, and the descent step attacked at its Psi = 0
+boundary), the dependency reading, and seventeen attacks with a runnable
+independent leg. The grade's PASS is the tier-1 acceptance of the whole
+statement field: the implication, whose antecedent is an explicit hypothesis
+that the review proved unsatisfiable, so the theorem is vacuous and can
+never be activated; the standing value of the claim is the block algebra,
+the reduction template and the precise schema definition, as the card says.
 The record does not review L24's or L25's proofs (their tiers rest on their
 own records), does not check Remark 2's characterization of what L27 proves
 (L27 was outside the read set), and does not audit the Lean declaration
@@ -338,32 +336,34 @@ cross-checks of algebraic facts derived by hand, not the warrant for them.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended. Inside the report's
-Subject block, the frozen-revision item names the review worktree
-neutrally ("a read-only worktree of that revision") in place of its path,
-the extraction-folder item names the extraction neutrally ("a scratch
-folder outside the repository, not filed") in place of its path, and the
-reviewer-code item names `independent_checks.py` and `planted_controls.sh`
-beside the report in place of their scratch paths and says the mutated
-copies are filed under `planted/` as unified diffs; the Independence
-section's closing bullet says "a scratch folder outside the repository and
-the reviewer's own output file" in place of the scratch path. Inside the
-grade, the report-graded item names `report.md` beside the grade in place
-of its scratch path, the subject item names the worktree neutrally, the
-grader-code item names `grader_checks.py` beside the grade in place of its
-scratch path and says the frozen `main.py` copy the rerun used was scratch
-and is not filed, and section 2's closing sentence names the scratch folder
-neutrally. No mathematical sentence, count, finding, verdict or condition
+Subject block, the frozen-subject item names the review worktree
+neutrally ("a read-only worktree of the repository as it stood on that
+date") in place of its path, the extraction-folder item names the
+extraction neutrally ("a scratch folder outside the repository, not filed")
+in place of its path, and the reviewer-code item names
+`independent_checks.py` and `planted_controls.sh` beside the report in
+place of their scratch paths and says the mutated copies are filed under
+`planted/` as unified diffs; the Independence section's closing bullet says
+"a scratch folder outside the repository and the reviewer's own output
+file" in place of the scratch path. Inside the grade, the report-graded
+item names `report.md` beside the grade in place of its scratch path, the
+subject item names the worktree neutrally, the grader-code item names
+`grader_checks.py` beside the grade in place of its scratch path and says
+the frozen `main.py` copy the rerun used was scratch and is not filed, and
+section 2's closing sentence names the scratch folder neutrally. No
+mathematical sentence, count, finding, verdict or condition
 changed. In `planted_controls.sh` the header comment is extended and the
 two path assignments are replaced: the repository root is taken from the
-file's own location, the source is the frozen evidence at `c4f6a0b77` by
-`git show`, and the mutated copies go to a temporary directory unless
-`$W` is set, which is created if needed; the `run` function, the seven
-`sed` edits and their expectation lines are unchanged. The mutated copies
-the reviewer ran are filed as the unified diff of each against
-`git show c4f6a0b77:<path>`, produced at filing, each a one-line change,
-rather than as full copies of the harness; the report and the grade
-describe them as the reviewer ran them, as copies. `independent_checks.py`
-and `grader_checks.py` contained no machine-local path and are filed
-unchanged. Not retained: the extraction folder, the mutated copies and the
-grader's copy of the frozen `main.py`. Reviewer and grader are identified
-by role and model only.
+file's own location, the source is the frozen evidence of 2026-09-18 (read
+from the history at filing; since 2026-10-02 copied from the card's
+`evidence/main.py`, byte-identical to it), and the mutated copies go to a
+temporary directory unless `$W` is set, which is created if needed; the
+`run` function, the seven `sed` edits and their expectation lines are
+unchanged. The mutated copies the reviewer ran are filed as the unified
+diff of each against `evidence/main.py` as it stood on 2026-09-18, produced
+at filing, each a one-line change, rather than as full copies of the
+harness; the report and the grade describe them as the reviewer ran them,
+as copies. `independent_checks.py` and `grader_checks.py` contained no
+machine-local path and are filed unchanged. Not retained: the extraction
+folder, the mutated copies and the grader's copy of the frozen `main.py`.
+Reviewer and grader are identified by role and model only.

@@ -2,7 +2,7 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_2/report
 title: 'Review report: L93 (entry sequence realizer, stage 1)'
 desc: |
-  Refutation-charge whole-claim review of L93 at 715492558 by a
+  Refutation-charge whole-claim review of L93 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): eleven attacks over sixteen
   maps including a < 0 and |a| = 1, a closed-form (V1) route, a 5280-run
   all-members realizer battery and five planted controls; verdict as
@@ -28,13 +28,12 @@ contract (`wiki/verification.md`, report contract and audit checklist).
   fresh context; isolated assignment; no authorship or collaboration on the
   subject; no messages received or sent; no delegation; read only the frozen
   extraction, the two law pages named below, and one file under `tools/`.
-- **Frozen subject revision:** 715492558
-  (`7154925586b017329fe7fa3012c1be9f63845c3d`, confirmed with `git rev-parse
-  HEAD` in a read-only checkout of that revision;
-  the commit resolves and its paths are what the extraction names).
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only checkout of the repository as it stood on that date; its paths
+  are what the extraction names).
 - **Extraction folder (read in full):**
   a frozen extraction folder in scratch, not filed (the subject is
-  `git show 715492558:<path>`)
+  each path below as it stood on 2026-09-18)
   - `statement.md`: the `statement:` field of
     `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md`
     (depends_on `[L26]`), plus that card's `**Conventions.**` paragraph and its
@@ -47,7 +46,7 @@ contract (`wiki/verification.md`, report contract and audit checklist).
     with the standard extraction cut; program whole file).
   - `premises/L26_statement.md`: the `statement:` field of
     `collatz/theory/spine_potential/L26_schema_v1_reduction/_index.md`.
-  - `standing_rows.md`: L26's row of `collatz/standing.md` at 715492558.
+  - `standing_rows.md`: L26's row of `collatz/standing.md` as of 2026-09-18.
 - **Law pages read (worktree):** `wiki/verification.md` (whole file);
   `wiki/anatomy.md` section `## Tiers` (lines 280-322, located by grep for
   "tier").
@@ -462,17 +461,17 @@ explicitness clause and of the Conventions' "well-defined" sentence.
 
 ## (e) Dependencies and dependency standing
 
-- **L26** (`theory/spine_potential/L26_schema_v1_reduction`): standing row at
-  715492558 reads `proved`, tier **1**, Lean `Collatz.L26.claim`, no stale
-  mark. The proof cites L26 once, for the affine window form, which it
+- **L26** (`theory/spine_potential/L26_schema_v1_reduction`): standing row as
+  of 2026-09-18 reads `proved`, tier **1**, Lean `Collatz.L26.claim`, no
+  stale mark. The proof cites L26 once, for the affine window form, which it
   derives inline in full; the cited statement field contains no such form.
   Reading used: L26 is not consumed (attribution only); had it been consumed,
   tier 1 would satisfy (e). Either reading passes (e).
 - **L37, L62**: cited, undeclared, not consumed (Finding 3). Not (e)
   citations. Their standing rows were not supplied and were not needed.
 - No batch-internal citations. No pending dependency. Dependency reading is
-  the frozen ledger at 715492558 as supplied in `standing_rows.md`; I have no
-  access to a live ledger (Limitation 3).
+  the frozen ledger as of 2026-09-18 as supplied in `standing_rows.md`; I
+  have no access to a live ledger (Limitation 3).
 
 ## Verdict
 
@@ -528,10 +527,9 @@ explicitness clause as a refutation target in its own right, the witnesses in
   syracuse` (an attempted display of `tools/core/maps.py` failed before
   printing and was not retried). No other file, card, research page, review,
   grade or `evidence/verify/` folder was opened; no tree-wide search was run.
-- The frozen subject stayed unchanged: the worktree's HEAD is
-  `7154925586b017329fe7fa3012c1be9f63845c3d` and the extraction's own
-  headers name 715492558; the extraction files were read, not the working
-  tree's card.
+- The frozen subject stayed unchanged: the worktree held the repository
+  as it stood on 2026-09-18 and the extraction's own headers named that
+  revision; the extraction files were read, not the working tree's card.
 - No messages were received or sent; no delegation to any other agent; no
   excluded communication or search exposure occurred. The assignment note's
   quoted L37/L62 statement fields are the only text about undeclared claims

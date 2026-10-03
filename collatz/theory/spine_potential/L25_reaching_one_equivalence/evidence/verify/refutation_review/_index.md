@@ -1,8 +1,8 @@
 ---
 name: theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L25 at subject
-  revision 01e88d5a0: the reviewer's report (verdict refutation-failed;
+  Independent refutation-charge whole-claim review of L25 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed;
   six findings, none load-bearing) with its independent leg, planted
   controls and logs, and the separate grader's grade (PASS; tier 1 in
   force only while L24 stands at tier at least 1, L24 promoted first)
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review
@@ -24,7 +24,7 @@ fresh-context session (Claude Fable 5.1): contract and independence
 checks, the grader's own re-derivation of the micro-claim and the odd
 case of (i)=>(ii) with a symbolic 2-adic spot-check, reruns of the
 author evidence and both reviewer legs; grade PASS, tier 1 asserted for
-L25 at 01e88d5a0, in force only while L24 stands at tier at least 1
+L25 as of 2026-09-18, in force only while L24 stands at tier at least 1
 with no stale mark and L24's acceptance is filed first, with filing
 conditions.
 
@@ -36,7 +36,7 @@ conditions.
 
 [[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/planted_controls.py|planted_controls.py]]: ...
 
-[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L25 at revision 01e88d5a0 by a
+[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L25 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the step-fusing identities,
 both strong inductions and the micro-claim v(n) <= k re-derived, the
 corollary's two L24 instantiations attacked, a counterexample search to
@@ -48,8 +48,7 @@ load-bearing, part (e) under both readings of L24.
 
 ***
 
-**Subject.** L25 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read by the reviewer from a
+**Subject.** L25 as of 2026-09-18, read by the reviewer from a
 frozen extraction of these paths, so that the card file was not opened: the
 `statement:` field of
 `collatz/theory/spine_potential/L25_reaching_one_equivalence/_index.md`
@@ -64,13 +63,13 @@ revision. `tools/` was not opened, the evidence importing only `sys`.
 Excluded from the read set and not opened: this card's body, L24's card and
 proof, every other card, research page, `evidence/verify/` folder, review
 and grade, and the live ledger. The grader read the same subject from a
-read-only worktree at `01e88d5a0`, the report, the reviewer's two legs with
-their logs, the two law pages and the `Collatz.L25.claim` row of
-`lean/Manifest.json` at that revision. The reviewer confirmed that the
-extraction's three committed files match the commit's blobs, and the grader
-confirmed that its statement and premise cuts equal the two `statement:`
-fields verbatim and its standing rows equal the two rows of
-`collatz/standing.md` at `01e88d5a0`; subject defect: none.
+read-only worktree of the repository as it stood on 2026-09-18, the report, the
+reviewer's two legs with their logs, the two law pages and the
+`Collatz.L25.claim` row of `lean/Manifest.json` at that revision. The reviewer
+confirmed that the extraction's three committed files match the commit's blobs,
+and the grader confirmed that its statement and premise cuts equal the two
+`statement:` fields verbatim and its standing rows equal the two rows of
+`collatz/standing.md` as of 2026-09-18; subject defect: none.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) returned **refutation-failed** on the whole statement
@@ -116,8 +115,8 @@ the two load-bearing steps (the micro-claim in (ii)=>(iii) and the odd case
 of (i)=>(ii)) and the corollary's typing, reran the author evidence, both
 reviewer legs and a spot-check of its own (`spot_check.py`), confirmed
 Findings 2 to 5 as stated and not load-bearing, and graded the report
-**PASS**, asserting **tier 1 for the whole statement field of L25 at
-`01e88d5a0`, in force only while L24 stands at tier at least 1 with no
+**PASS**, asserting **tier 1 for the whole statement field of L25 as of
+2026-09-18, in force only while L24 stands at tier at least 1 with no
 stale mark in the live ledger, L24's acceptance filed and its tier recorded
 first**: "If L24 does not reach tier 1 (its grade is not PASS, or its
 acceptance is not filed first), the current reading governs: the
@@ -150,7 +149,7 @@ author and from the reviewer and was given only its grading assignment.
 **Independence stands.**
 
 **Dependency rows.** The report read the L24 and L25 rows of
-`collatz/standing.md` at `01e88d5a0`: L24 proved, tier 0, no stale mark
+`collatz/standing.md` as of 2026-09-18: L24 proved, tier 0, no stale mark
 shown; L25 proved, tier 0. `depends_on` is `[L24]` and the frozen proof
 cites no other claim. Consumption, from the frozen bytes: L24 is
 load-bearing for the certificate-transfer corollary alone; the three
@@ -160,8 +159,8 @@ hypothesis) is an explicit assumed hypothesis, and its derivation from
 L24's statement is complete. Under the frozen reading the corollary fails
 (e) as a tier-0 load-bearing citation; under the prospective reading (L24
 at tier at least 1, no stale mark) the whole statement field passes (e).
-The grader read the L24 row of the live ledger at grading, the ledger at
-`01e88d5a0`: proved, tier 0, no stale mark, L24's grade not yet filed.
+The grader read the L24 row of the live ledger at grading, the ledger as of
+2026-09-18: proved, tier 0, no stale mark, L24's grade not yet filed.
 Before this landing the live table read L24 proved, tier 0, with no stale
 mark (the table's stale rows are L302 and L303). At this landing L24 moves
 to tier 1 on its own graded refutation-charge review at the same subject
@@ -175,35 +174,34 @@ landing and governs (`wiki/verification.md`: an accepted review is read at
 its filing; a grade written conditional on a premise's tier is governed by
 its condition; separate reports accepted together promote the cited claim
 first, then the consuming claim, and record the order on both cards).
-`git diff 01e88d5a0 HEAD -- collatz/theory/spine_potential/L25_reaching_one_equivalence`
-was empty before this filing, so the statement field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` are the reviewed bytes, and the
-report's mathematical content is unchanged (its filing edits are disclosed
-below). The conversion is recorded here at filing by the integrator,
-distinct from the author, the reviewer and the grader, against the ledger
-regenerated at this landing; the author records nothing. The card records
-tier 1 citing `grade.md` under that condition, second in the order L24,
-L25, recorded on this page and on the card; the card asserts no tier of
-its own, and this filing supplies none. Should L24 later read tier 0 or
-carry a stale mark for any reason, the same condition takes the acceptance
-out of force and the card says so; should L24 be refuted or return to
-open, L25 also becomes stale under the standing rules.
+The L25 folder was unchanged since 2026-09-18 before this filing, so the
+statement field, `_proof.md`, `evidence/_index.md` and `evidence/main.py`
+are the reviewed bytes, and the report's mathematical content is unchanged
+(its filing edits are disclosed below). The conversion is recorded here at
+filing by the integrator, distinct from the author, the reviewer and the
+grader, against the ledger regenerated at this landing; the author records
+nothing. The card records tier 1 citing `grade.md` under that condition,
+second in the order L24, L25, recorded on this page and on the card; the
+card asserts no tier of its own, and this filing supplies none. Should L24
+later read tier 0 or carry a stale mark for any reason, the same condition
+takes the acceptance out of force and the card says so; should L24 be
+refuted or return to open, L25 also becomes stale under the standing rules.
 
 **Reviewed bytes and the findings.** This filing changes the card's `tier:`
 line and its body from **Standing** onward (Standing and Roadmap), adds
 `evidence/verify/_index.md` and this folder, and lets the wiki regenerate
 the `verify/` row and `updated:` stamp of `evidence/_index.md` from the
 verify page's desc; the statement field, `_proof.md`, the body of
-`evidence/_index.md` and `evidence/main.py` are byte-identical to
-`01e88d5a0`. None of the findings is applied: the suggested strengthening
-of `check_agreement` (Finding 2) is not made, so `evidence/main.py` stays
-the reviewed program; Remark 2's guard phrasing (Finding 3) and the
-corollary's parenthetical (Finding 4) are proof-page wording left as
-reviewed, any later edit being a new revision the card's Standing must
-disclose; the `...` on the `main.py` row (Finding 5) is a row the wiki tool
-generates for every non-page file and is to be fixed at that source,
-separately from this acceptance, as the grade's fourth item says.
-Finding 6 is resolved by the conversion above.
+`evidence/_index.md` and `evidence/main.py` are byte-identical to their
+text of 2026-09-18 (still so on 2026-10-02). None of the findings is
+applied: the suggested strengthening of `check_agreement` (Finding 2) is
+not made, so `evidence/main.py` stays the reviewed program; Remark 2's
+guard phrasing (Finding 3) and the corollary's parenthetical (Finding 4)
+are proof-page wording left as reviewed, any later edit being a new
+revision the card's Standing must disclose; the `...` on the `main.py` row
+(Finding 5) is a row the wiki tool generates for every non-page file and is
+to be fixed at that source, separately from this acceptance, as the grade's
+fourth item says. Finding 6 is resolved by the conversion above.
 
 **Legs.** Filed unchanged, standard library only, exact integer arithmetic.
 `independent_leg.py` is the reviewer's counterexample search by a route
@@ -262,8 +260,8 @@ author evidence ran from `evidence/` as `python3 main.py` and
 seconds and under half a second.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `01e88d5a0` under the
-full contract, on a read set that excluded the card body, L24's card and
+review of the statement, proof and author evidence as of 2026-09-18 under
+the full contract, on a read set that excluded the card body, L24's card and
 proof, research pages, every review and grade and `evidence/verify/`:
 restatement, the checklist with every canonical mode and named pattern
 carrying a verdict, three re-derived weakest steps, the strongest attack,
@@ -271,8 +269,8 @@ the dependency reading under both standings. It does not review L24's
 proof: the reviewer made a one-line sanity reading of its statement and
 nothing more, and L24's tier rests on its own record. It is not a
 whole-statement fidelity audit of `Collatz.L25.claim`; the grade confirmed
-the declaration and its four named parts in `lean/Manifest.json` at
-`01e88d5a0` and did not rerun the axiom audit, which a tier-1 grade does not
+the declaration and its four named parts in `lean/Manifest.json` as of
+2026-09-18 and did not rerun the axiom audit, which a tier-1 grade does not
 need, so tier 2 remains open on the card. The evidence-contract section of
 `wiki/anatomy.md` was outside the commissioned read set; coverage was
 judged from the verification page's text. The computations cover
@@ -283,20 +281,20 @@ coverage of all n >= 1 rests on the proof.
 grader's texts with wiki front matter prepended. Inside the report, the
 extraction folder is named neutrally (a frozen extraction in scratch
 outside the repository, not filed) in place of a scratch path, the review
-worktree is named neutrally (a read-only worktree of that revision) in
-place of a path outside the repository, the reviewer's code location names
-this folder in place of the scratch folder it named at review time (the
-Limitations sentence calling the code scratch describes that time and now
-names this folder), the author rerun line carries the placeholder
-`<repository root>` in place of the review worktree on `PYTHONPATH`, the
-`__pycache__` sentence names the extraction's `evidence/` without the
-scratch folder's name, and Finding 2 names `independent_leg.py` beside this
-report in place of its scratch name. Inside the grade, the report is cited
-by this folder in place of its scratch path, the same `PYTHONPATH`
-placeholder is used, and the two reviewer legs and the grader's spot-check
-are named by their filed names without their scratch-folder prefixes. No
-mathematical sentence, count, finding, verdict or date changed. The three
-Python legs and the two logs are filed as written: `independent_leg.py` and
-`spot_check.py` name no path, and `planted_controls.py` takes the author
-program's path as its argument. Reviewer and grader are identified by role
-and model only.
+worktree is named neutrally (a read-only worktree of the repository as it
+stood on that date) in place of a path outside the repository, the
+reviewer's code location names this folder in place of the scratch folder
+it named at review time (the Limitations sentence calling the code scratch
+describes that time and now names this folder), the author rerun line
+carries the placeholder `<repository root>` in place of the review worktree
+on `PYTHONPATH`, the `__pycache__` sentence names the extraction's
+`evidence/` without the scratch folder's name, and Finding 2 names
+`independent_leg.py` beside this report in place of its scratch name.
+Inside the grade, the report is cited by this folder in place of its
+scratch path, the same `PYTHONPATH` placeholder is used, and the two
+reviewer legs and the grader's spot-check are named by their filed names
+without their scratch-folder prefixes. No mathematical sentence, count,
+finding, verdict or date changed. The three Python legs and the two logs
+are filed as written: `independent_leg.py` and `spot_check.py` name no
+path, and `planted_controls.py` takes the author program's path as its
+argument. Reviewer and grader are identified by role and model only.

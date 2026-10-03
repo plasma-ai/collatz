@@ -15,24 +15,21 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 These instruments support the component assessments in `../report.md`.
-Their audited subject is frozen at
-`30cb19ae82bde6635850e2bb28df26d5979295f3`. Mathematical calculations use
-standard-library integers and `fractions.Fraction`.
+Their audited subject is frozen on 2026-07-31. Mathematical calculations
+use standard-library integers and `fractions.Fraction`.
 
 ## Rerun
 
-From the repository root, extract the exact author input while preserving its
-historical path within the frozen tree. The only executed frozen input is
-the keyhole-ladder-rigidity `evidence/main.py` shown here.
+From the repository root, the exact author input is retained under the
+derivation's `evidence/assets/frozen_subject/` at its historical path within
+the frozen tree. The only executed frozen input is the keyhole-ladder-rigidity
+`evidence/main.py` shown here.
 
 ```sh
-mkdir -p tmp/l693-verification/frozen tmp/l693-verification/output
-git archive 30cb19ae82bde6635850e2bb28df26d5979295f3 \
-  math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/main.py \
-  | tar -x -C tmp/l693-verification/frozen
+mkdir -p tmp/l693-verification/output
 
 L693_VERIFY=collatz/theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/harness
-L693_FROZEN=tmp/l693-verification/frozen
+L693_FROZEN=collatz/theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/assets/frozen_subject
 python3 "$L693_VERIFY/verify_l315.py" \
   --artifact-root "$L693_FROZEN" --max-k 3000000 \
   --output tmp/l693-verification/output/l315_result.json
@@ -49,9 +46,10 @@ variant must fail its mathematical check. Without `--output`, each program
 writes its result into the ignored `derivation/evidence/output/` directory.
 The `--artifact-root` option is a frozen repository root, not a claim directory.
 
-The frozen input must remain available if repository history is replaced.
-Retain its exact bytes and historical relative path; the current repaired
-claim is not a substitute for the subject of this audit.
+The frozen input is retained under the derivation's
+`evidence/assets/frozen_subject/` with its exact bytes and historical relative
+path (`main.py` as it stood on 2026-07-31); the current repaired claim is not
+a substitute for the subject of this audit.
 
 ## Independent methods and scope
 

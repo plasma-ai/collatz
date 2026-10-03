@@ -20,7 +20,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 - **Verifier:** an independent, fresh-context non-author.
-- **Frozen commit:** `7840f2ce30cbd07cdf88029c005e29590e612c18`
+- **Frozen subject:** the surfaces named below as they stood on
+  2026-07-31T18:05:36Z
 - **Claim surfaces read from the freeze:** `math/lemmas.md` (L683 row),
   `math/spine_potential/L683_garcia_tal_floor/_index.md`,
   `math/spine_potential/L683_garcia_tal_floor/evidence/main.py`, and the eight
@@ -30,15 +31,13 @@ updated: 2026-09-05T00:54:50Z
   `lean/Collatz/G2Divergence/OddPointExtraction.lean` with its internal
   `L393_ExactFactorization` import chain.
 - **Author record audited, not trusted:** the four original files of the
-  author's staging record, recovered from the frozen commit
-  `7840f2ce30cbd07cdf88029c005e29590e612c18`, where they were the author's
-  tracked staging records (the frozen tree is
-  `aa906ccbb90f8f4e7ce4f8337b1c0c38a5166f1a`). The exact original record is
-  the subject of the locator attacks below. This claim's
-  `evidence/verify/staged_record/` retains the readable edition: the same
-  records with the one path-law repair and the role wording its index
-  discloses. Record line numbers below refer to the original bodies,
-  without the subsequently added wiki frontmatter.
+  author's staging record, recovered from the tree as it stood on
+  2026-07-31T18:05:36Z, where they were the author's tracked staging
+  records. The exact original record is the subject of the locator attacks
+  below. This claim's `evidence/verify/staged_record/` retains the readable
+  edition: the same records with the one path-law repair and the role
+  wording its index discloses. Record line numbers below refer to the
+  original bodies, without the subsequently added wiki frontmatter.
 - **Recipe paths:** `<frozen>/` is an extraction of the frozen commit;
   `<scratch>/` is temporary local storage. The independent
   `docket_check.py` and `L683FidelityProbe.lean` are retained beside this
@@ -305,11 +304,9 @@ conjunct. Both attacks fail on frozen definitions and executable checks.
 
 The author record's file list names the eight modules under
 `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` and `lean/Manifest.json`.
-These nine files are the files at
-`git show 7840f2ce30cbd07cdf88029c005e29590e612c18:<path>`; the eight modules
-are the bytes landed at commit `0c557eaaa95f703e79b46a0098fcdd795437be58`. A
-reader reruns that comparison against the `git archive` extraction of the
-frozen commit.
+These nine files are the files as they stood on 2026-07-31T18:05:36Z; the
+eight modules are the bytes landed on 2026-07-31T12:00:15Z. A reader reruns
+that comparison against an extraction of the tree of that date.
 
 ### Static semantic attack with destructive self-test
 
@@ -421,9 +418,9 @@ undermines the fidelity adjudication. This report does not change any tier.
 
 ## Independence
 
-The independent verifier used a fresh context based on
-`7840f2ce30cbd07cdf88029c005e29590e612c18`. Every subject byte was
-extracted by path-specific `git archive` at that pin; the Lean working tree
+The independent verifier used a fresh context based on the repository as it
+stood on 2026-07-31T18:05:36Z. Every subject byte was extracted by
+path-specific `git archive` of that tree; the Lean working tree
 matched the pinned source. No upstream changes entered the audit context,
 and no author messages or private reasoning were read.
 
@@ -431,7 +428,7 @@ Extract the audited claim sources from the frozen commit. Create the chosen
 `<frozen>` directory first:
 
 ```sh
-git archive 7840f2ce30cbd07cdf88029c005e29590e612c18 \
+git archive <the tree as it stood on 2026-07-31T18:05:36Z> \
   lean/Collatz/SpinePotential/L683_GarciaTalFloor \
   math/lemmas.md \
   math/spine_potential/L683_garcia_tal_floor \
@@ -442,9 +439,9 @@ git archive 7840f2ce30cbd07cdf88029c005e29590e612c18 \
 The audited author record is read from this claim's
 `evidence/verify/staged_record/` (the retained edition of the four
 staging records; its index discloses the one path-law repair and the role
-wording), or recovered whole from commit
-`7840f2ce30cbd07cdf88029c005e29590e612c18`, where the four files were the
-author's tracked staging records.
+wording), or recovered whole from the tree as it stood on
+2026-07-31T18:05:36Z, where the four files were the author's tracked
+staging records.
 
 The audited claim-source inventory contains the eight modules
 `CensusAssembly.lean`, `CensusCore.lean`, `Dyadic.lean`, `Fidelity.lean`,
@@ -457,10 +454,11 @@ and recovered from it unaltered; they are historical mathematical inputs, not
 current operating guidance.
 The connector sources named in check 5 must also come from this same pin.
 
-The audit instructions contained a conflicting stale pin, `009a3af4`,
-alongside the intended `7840f2ce` revision. The admitted subject does not
-exist at the stale object; the source base and all subject-identification
-checks resolve to `7840f2ce30cbd07cdf88029c005e29590e612c18`. The audit
+The audit instructions contained a conflicting stale pin, of
+2026-07-31T14:08:07Z, alongside the intended revision of
+2026-07-31T18:05:36Z. The admitted subject does not exist at the stale
+pin; the source base and all subject-identification checks
+resolve to the tree of 2026-07-31T18:05:36Z. The audit
 therefore assessed only that intended pin. This discrepancy is a custody
 finding, not a change to the audited statement.
 
@@ -472,8 +470,7 @@ correspondence was evidence to attack, never authority.
 
 ## Verdict
 
-**fidelity-confirmed.** At frozen commit
-`7840f2ce30cbd07cdf88029c005e29590e612c18`, the type of
+**fidelity-confirmed.** As of 2026-07-31T18:05:36Z, the type of
 `Collatz.L683.claim` faithfully renders the L683 ledger statement whole: the
 positive universal domain, exact shortcut map, actual-clock divergence, the
 complete odd-point reciprocal series, and the full actual-orbit reciprocal

@@ -22,8 +22,8 @@ updated: 2026-09-05T00:54:50Z
 
 - **Verifier:** an independent, fresh-context non-author, without author
   communication or outside assistance.
-- **Frozen pin:**
-  `fefd0171547395d888c6c7c82e43a5f1462ac5a1`.
+- **Frozen subject:** the two claim pages and code trees
+  named below as they stood on 2026-07-31.
 - **Claim page D1--D6:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_shell_rendering/_index.md`.
 - **Code tree D1--D6:**
@@ -57,13 +57,12 @@ always an explicit verdict.
 
 ## Independence
 
-The independent verifier used a fresh context based on
-`fefd0171547395d888c6c7c82e43a5f1462ac5a1`, with no upstream changes
-introduced during the audit. Both subject directories were read only from a
-scoped `git archive` of that pin, never an author working tree. The twelve
-archived files matched the initial extraction byte for byte. No author
-communication, private reasoning, sibling approach, or motivating narrative
-was read.
+The independent verifier used a fresh context based on the repository as it
+stood on 2026-07-31, with no upstream changes introduced during the audit.
+Both subject directories were read only from a scoped `git archive` of that
+pin, never an author working tree. The twelve archived files matched the
+initial extraction byte for byte. No author communication, private
+reasoning, sibling approach, or motivating narrative was read.
 
 All eight author commands were rerun from archived bytes.  Each printed
 substantive PASS rows and exit code 0; the counts 510 periods, 8190 words, ten

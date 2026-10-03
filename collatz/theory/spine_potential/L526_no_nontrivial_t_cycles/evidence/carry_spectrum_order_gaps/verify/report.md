@@ -3,9 +3,10 @@ name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum
 title: Batch fresh-context verification report — four-claim filing
 desc: |
   The batch reviewer's four-claim report of record over the
-  ladder/corner batch at pin d4dcc55e — Subject 1 (universal-prefix carry
-  ladder) refutation-failed, Subjects 2-4 refuted-as-stated at named
-  clauses only — adopted whole beside its four keeper legs.
+  ladder/corner batch as of 2026-07-31T23:52:51Z — Subject 1
+  (universal-prefix carry ladder) refutation-failed, Subjects 2-4
+  refuted-as-stated at named clauses only — adopted whole beside its four
+  keeper legs.
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
@@ -17,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Verifier:** an independent, fresh-context non-author.\
-**Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
+**Frozen subject:** the paths named below as they stood on 2026-07-31T23:52:51Z
 **Assignment order:** universal ladder; 2-adic depth wall; theta-phase
 certificate; L620 survival-density law.  This filing adjudicates Subjects 1--4.
 Subject 1 remains a tier-0 candidate pending independent acceptance of this report;
@@ -30,27 +31,27 @@ The four independent legs are retained beside this report at
 `theta_phase_certificate/`, and `l620_survival_density/`.
 This report's citations name those retained paths.
 
-The following frozen, pin-rooted paths were read:
+The following paths were read as they stood on 2026-07-31T23:52:51Z:
 
-- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index.md`;
-- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma.md`;
+- `math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index.md`;
+- `math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma.md`;
 - the adjacent `universal_ladder_adversarial.md`,
   `universal_ladder_audit.py`, `universal_ladder_audit_results.json`, and
   `universal_ladder_audit_run.log`;
 - the adjacent evidence `_index.md`, `formulation.md`, and
   `falsifier_report.md`, for the route claims that consume the candidate;
-- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall.md`;
+- `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall.md`;
 - its complete `evidence/padic_depth_wall/` tree: `_index.md`, `main.py`,
   `resolve_check.py`, and `sieve_calibration.py`;
-- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index.md`;
+- `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index.md`;
 - its complete evidence tree, `evidence/_index.md` and `evidence/main.py`;
-- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
+- `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
   for the filed consequence sentences;
-- `d4dcc55e:math/g0_cycles/L620_corner_crossing_survival_density/_index.md`;
+- `math/g0_cycles/L620_corner_crossing_survival_density/_index.md`;
 - its proof page `_proof.md` and complete evidence tree:
   `evidence/_index.md`, `evidence/main.py`, and
   `evidence/sigma3_exact.py`;
-- `d4dcc55e:wiki/nodes/verify.md` (the review contract at that pin; its
+- `wiki/nodes/verify.md` (the review contract at that pin; its
   surviving law is `wiki/verification.md`), `wiki/approach_vetting.md`, and
   `wiki/nodes/node_authoring.md` for the report and evidence contracts.
 
@@ -60,10 +61,10 @@ The only additional corpus read was the committed dependency ledger,
 ## Independence
 
 The independent verifier used a fresh context without author communication or
-private reasoning. The verification context's fixed baseline was
-`00703a1c78a4a18e7a8556277012b3b1a1ce92ce`; every audited subject came only
-from scoped `git archive` extraction of the separately specified subject pin,
-`d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`. No upstream changes, author
+private reasoning. The verification context's fixed baseline was the
+repository as it stood on 2026-07-31T20:36:21Z; every audited subject came
+only from scoped `git archive` extraction of the separately specified subject
+tree of 2026-07-31T23:52:51Z. No upstream changes, author
 working-tree bytes, or outside messages entered the four assessments.
 
 Subject identity and isolation were checked for each subject. In particular, the

@@ -570,8 +570,8 @@
     }
   ],
   "method": "CRT/modular-inverse equations, label residue sets, no dlog table",
-  "pin": "30cb19ae82bde6635850e2bb28df26d5979295f3",
   "status": "PASS",
+  "subject_date": "2026-07-31T18:18:40Z",
   "three_field": {
     "inverse_box_cells": 2639,
     "roundtrip_cells": 4636

@@ -3,7 +3,7 @@ name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum
 title: Four-claim batch verification — batch record and adopted keeper legs
 desc: |
   Batch record for the fresh-context four-claim batch review of the
-  ladder/corner batch (frozen pin d4dcc55e): the four verdicts, the
+  ladder/corner batch (frozen on 2026-07-31): the four verdicts, the
   page each is carried on, the adopted keeper legs and their planted
   controls, and the provenance of the adoption.
 tags: []
@@ -17,8 +17,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Source: an independent fresh-context reviewer's four-claim report over the
-ladder/corner batch, frozen pin `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
-(the durable reference; an ancestor of the corpus history). The report is
+ladder/corner batch, frozen on 2026-07-31. The report is
 adopted whole beside this page as
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|report]],
 and each subject's keeper leg is adopted in its own subdirectory with the

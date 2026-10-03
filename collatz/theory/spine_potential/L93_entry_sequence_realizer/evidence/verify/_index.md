@@ -12,23 +12,23 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-10-02T22:18:14Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/_index|..]]
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L93 at subject
-revision 4b32b39b7: the reviewer's report (verdict refuted-as-stated on
-two side clauses, the x_W sign remark for a < 0 and orbit positivity
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L93 as of
+2026-09-18T14:25:53Z: the reviewer's report (verdict refuted-as-stated
+on two side clauses, the x_W sign remark for a < 0 and orbit positivity
 unless a > 0 and a + b > 0; Lemma V and every depth clause surviving)
 with its legs, and the separate grader's grade (PASS; no tier asserted)
 with its check, both by fresh-context sessions named by role and model;
 the repairs made at filing are disclosed on the card.
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Refutation-charge whole-claim review of L93 at 715492558, the text
-repaired after 4b32b39b7: the reviewer's report (verdict as written
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Refutation-charge whole-claim review of L93 on 2026-09-18, repaired
+after refutation_review/: the reviewer's report (verdict as written
 refutation-failed, Finding 1 -- the last-entry depth can be v2(0) --
 deferred to the grader) with its leg, witnesses and five planted
 controls as diffs, and the separate grader's grade (FAIL on the verdict
@@ -36,13 +36,14 @@ category only; the explicitness side clause refuted-as-stated; no tier
 asserted) with its check; both by fresh-context sessions named by role
 and model.
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Independent refutation-charge whole-claim review of L93 at subject
-revision 149450573, the statement as repaired after 715492558: the
-reviewer's report (verdict refutation-failed; ten findings, none
-load-bearing) with its leg and six planted controls filed as diffs, each
-caught, and the separate grader's grade (PASS; tier 1 asserted, the
-acceptance L93's tier 1 cites; no tier 2) with its check; both by
-fresh-context sessions named by role and model; no exposure disclosed.
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/_index|refutation_review_3/]]: Independent refutation-charge whole-claim review of L93 as of
+2026-09-19T02:44:11Z, the statement as repaired after
+2026-09-18T23:06:10Z: the reviewer's report (verdict refutation-failed;
+ten findings, none load-bearing) with its leg and six planted controls
+filed as diffs, each caught, and the separate grader's grade (PASS; tier
+1 asserted, the acceptance L93's tier 1 cites; no tier 2) with its
+check; both by fresh-context sessions named by role and model; no
+exposure disclosed.
 
 ***
 
@@ -80,7 +81,7 @@ maps; ten findings, none load-bearing and none a false statement clause) with
 its leg and six planted controls filed as diffs against the frozen evidence,
 each caught, and the separate grader's grade (PASS; tier 1 asserted, the
 acceptance the card's tier 1 cites; no tier 2) with its check, and the outputs
-captured at filing. Each filing page names the subject revision and paths,
+captured at filing. Each filing page names the subject by date and paths,
 quotes the verdict and the grade with its conditions, identifies the reviewer
 and the grader by role and model, records the dependency rows as read and as
 live, gives the rerun line and exit code of each leg and planted control, states
@@ -89,7 +90,7 @@ from the reviewed text, the consumer check, and the filing edits; the third also
 states the exposure disclosed (none) and the grader's ruling, and the grade's
 six conditions and how each is met. The card records tier 1 citing the third
 record's grade and report and asserts none of its own; its `statement:` field is
-the reviewed text at `149450573`, and the two corrections outside that field
+the reviewed text as of 2026-09-19, and the two corrections outside that field
 which the grade required (the evidence docstring's item 1 and the Conventions'
 expanding-words sentence) are disclosed on the card as the places where the
 current text differs from the reviewed text.

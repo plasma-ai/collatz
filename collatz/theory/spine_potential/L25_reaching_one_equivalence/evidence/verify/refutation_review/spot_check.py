@@ -1,4 +1,4 @@
-"""Grader spot-check of the two load-bearing steps of L25's proof (frozen 01e88d5a0).
+"""Grader spot-check of the two load-bearing steps of L25's proof (frozen 2026-09-18).
 
 Route: symbolic reasoning over 2-adic structure, not orbit iteration.
 

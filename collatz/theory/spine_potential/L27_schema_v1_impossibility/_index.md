@@ -88,7 +88,7 @@ mutation legs prove the harness falsifiable.
 [_proof.md](_proof.md). The whole statement field, with its scope paragraph,
 survived an independent fresh-context refutation-charge review of the statement
 field, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as
-they stood at revision `4b32b39b7` (reviewer: fresh-context session, Claude
+they stood on 2026-09-18T14:25:53Z (reviewer: fresh-context session, Claude
 Fable 5.1; verdict **refutation-failed**: no real defect survives, every
 load-bearing step of (i) and (ii) re-derives, the statement's edge cases hold,
 the author evidence reruns green in both modes with teeth demonstrated by
@@ -97,7 +97,7 @@ by a separately spawned fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer, who asserted tier 1 for the whole statement field; the
 record is retained under
 [[theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, and the dependency reading. The reviewer read the
 frozen extraction (the statement field with the scope paragraph,
 [_proof.md](_proof.md), `evidence/_index.md`, `evidence/main.py`, the statement
@@ -142,31 +142,31 @@ least 1 with no stale mark in the live ledger, which under L26's filed
 acceptance requires
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] and
 [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] to do so; all
-three do at `4b32b39b7`, at the grader's live reading and at this filing, and
-the four rows moved to tier 1 in the order L24 and L25 (subject `01e88d5a0`),
-L26 (subject `c4f6a0b77`), then L27 (subject `4b32b39b7`), recorded here and on
-the record. An accepted review is read at its filing, and a grade written
-conditional on a premise's tier is governed by its condition: should L26 later
-read tier 0 or carry a stale mark for any reason, the same condition takes this
-acceptance out of force and this card says so; should L26 be refuted or return
-to open, this claim also becomes stale under the standing rules. One read-set
-exposure is disclosed in the report -- an automated notice about the reviewer's
-own background control process (the non-terminating control C5) reached the
-reviewer -- and the grader ruled it immaterial by the content test: it carried
-no mathematical content, nothing in the report could have come from it, and the
-attack directions were those of the reviewer's own script, written before the
-controls ran. The acceptance applies to the statement field with its scope
-paragraph, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
-as they stand at `4b32b39b7`, which are the current text:
-`git diff 4b32b39b7 HEAD -- collatz/theory/spine_potential/L27_schema_v1_impossibility`
-shows only this card's `tier:` line, `updated:` stamp and body, the `verify/`
-row and `updated:` stamp in `evidence/_index.md` and the added
-`evidence/verify/` pages; the non-blocking repairs the grade leaves to the
+three do as of 2026-09-18T14:25:53Z, at the grader's live reading and at this
+filing, and the four rows moved to tier 1 in the order L24 and L25 (subject
+2026-09-18T09:03:29Z), L26 (subject 2026-09-18T12:20:51Z), then L27 (subject
+2026-09-18T14:25:53Z), recorded here and on the record. An accepted review is
+read at its filing, and a grade written conditional on a premise's tier is
+governed by its condition: should L26 later read tier 0 or carry a stale mark
+for any reason, the same condition takes this acceptance out of force and this
+card says so; should L26 be refuted or return to open, this claim also becomes
+stale under the standing rules. One read-set exposure is disclosed in the report
+-- an automated notice about the reviewer's own background control process (the
+non-terminating control C5) reached the reviewer -- and the grader ruled it
+immaterial by the content test: it carried no mathematical content, nothing in
+the report could have come from it, and the attack directions were those of the
+reviewer's own script, written before the controls ran. The acceptance applies
+to the statement field with its scope paragraph, [_proof.md](_proof.md),
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, which are the current text: since that date
+this folder has changed only in this card's `tier:` line, `updated:` stamp and
+body, the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
+added `evidence/verify/` pages; the non-blocking repairs the grade leaves to the
 author (Findings 1-4) are open Roadmap items, each an edit to reviewed text
 disclosed here when made. An earlier fresh-context refutation review described
-on this card at `4b32b39b7` left no record here and is distinct from the filed
-review; nothing above is attributed to it. No Lean declaration for this claim
-exists in this tree, and no tier is asserted on kernel grounds.
+on this card as of 2026-09-18T14:25:53Z left no record here and is distinct from
+the filed review; nothing above is attributed to it. No Lean declaration for
+this claim exists in this tree, and no tier is asserted on kernel grounds.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's first emptiness

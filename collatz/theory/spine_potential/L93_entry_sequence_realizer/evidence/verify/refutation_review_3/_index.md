@@ -1,25 +1,26 @@
 ---
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3
 desc: |
-  Independent refutation-charge whole-claim review of L93 at subject
-  revision 149450573, the statement as repaired after 715492558: the
-  reviewer's report (verdict refutation-failed; ten findings, none
-  load-bearing) with its leg and six planted controls filed as diffs, each
-  caught, and the separate grader's grade (PASS; tier 1 asserted, the
-  acceptance L93's tier 1 cites; no tier 2) with its check; both by
-  fresh-context sessions named by role and model; no exposure disclosed.
+  Independent refutation-charge whole-claim review of L93 as of
+  2026-09-19T02:44:11Z, the statement as repaired after
+  2026-09-18T23:06:10Z: the reviewer's report (verdict refutation-failed;
+  ten findings, none load-bearing) with its leg and six planted controls
+  filed as diffs, each caught, and the separate grader's grade (PASS; tier
+  1 asserted, the acceptance L93's tier 1 cites; no tier 2) with its
+  check; both by fresh-context sessions named by role and model; no
+  exposure disclosed.
 tags: []
 sources: []
 created: 2026-09-19T04:30:00Z
-updated: 2026-09-19T04:30:00Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/_index|..]]
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/grade|grade]]: Grade of the L93 refutation-charge whole-claim review at subject
-revision 149450573 by a separately spawned fresh-context session (Claude
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/grade|grade]]: Grade of the L93 refutation-charge whole-claim review as of 2026-09-19
+by a separately spawned fresh-context session (Claude
 Fable 5.1): contract and independence checks with the content test, hand
 re-derivation of the (V1) step and (V3), reruns of the author evidence,
 the reviewer's leg and the six planted controls, and a complete
@@ -34,29 +35,28 @@ accepted, tier 1 asserted with six conditions.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/independent_checks.py|independent_checks.py]]: ...
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/mutants/_index|mutants/]]: L93's six planted controls at 149450573, each a one-line unified diff of
-the frozen evidence main.py beside the capture of its full-mode run: the
-connector c = v_1, "realizes exactly" weakened to "at least", the
-periodic-point numerator's power of 2, the interior formula plus one,
-the sign in depth, and the realizer legs pointed at (3, -1); all six
-caught (exit 1), as the report and the grade state.
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/mutants/_index|mutants/]]: L93's six planted controls as of 2026-09-19, each a one-line unified
+diff of the frozen evidence main.py beside the capture of its full-mode
+run: the connector c = v_1, "realizes exactly" weakened to "at least",
+the periodic-point numerator's power of 2, the interior formula plus
+one, the sign in depth, and the realizer legs pointed at (3, -1); all
+six caught (exit 1), as the report and the grade state.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/planted_controls.out|planted_controls.out]]: ...
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/planted_controls.py|planted_controls.py]]: ...
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/report|report]]: Refutation-charge whole-claim review of L93 at 149450573, the text
-repaired after 715492558, by a fresh-context session (Claude Fable 5.1):
-twenty-one attacks over sixteen maps including a < 0 and a + b <= 0, a
-closed-form (V1) route, 21642 realizer items with negative class members
-and 13 realized landings, and six planted controls each caught; verdict
-refutation-failed; ten findings, none load-bearing and none a false
-statement clause.
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/report|report]]: Refutation-charge whole-claim review of L93 as of 2026-09-19, the text
+repaired after 2026-09-18, by a fresh-context session (Claude Fable
+5.1): twenty-one attacks over sixteen maps including a < 0 and a + b <=
+0, a closed-form (V1) route, 21642 realizer items with negative class
+members and 13 realized landings, and six planted controls each caught;
+verdict refutation-failed; ten findings, none load-bearing and none a
+false statement clause.
 
 ***
 
-**Subject.** L93 at revision `149450573`
-(`1494505732f2ad072dd0a562aea861ce2a06fffc`), the commit that repaired the
+**Subject.** L93 as of 2026-09-19T02:44:11Z, the text that repaired the
 explicitness side clause after the review recorded at
 `refutation_review_2/` beside this folder (that text itself the repair
 after the refutation recorded at `refutation_review/`), read from a
@@ -67,30 +67,32 @@ paragraphs `**Conventions.**`, `**The infinite boundary, stated exactly.**` and
 `**Scope honesty (what stage 1 does not claim).**` (as `statement.md`; the
 card's front-matter status and tier, its Standing, Roadmap and other prose were
 not supplied); `_proof.md` whole; `evidence/_index.md` less exactly its
-`verify/` link row and the sentence recounting the `715492558` review, the
-contract's cut; `evidence/main.py` whole; the `statement:` field of L26, the
-declared premise
+`verify/` link row and the sentence recounting the `refutation_review_2/`
+review, the contract's cut; `evidence/main.py` whole; the `statement:` field of
+L26, the declared premise
 (`collatz/theory/spine_potential/L26_schema_v1_reduction/_index.md`), as
 `premises/L26_statement.md`; and L26's row of `collatz/standing.md` as
-`standing_rows.md`; all at `149450573`. Beyond the extraction the reviewer read
-`wiki/verification.md` in full and the Tiers section of `wiki/anatomy.md`, in a
-read-only checkout at that revision whose HEAD it confirmed; `tools/` was not
-opened because the evidence imports only `sys` and `itertools`. The scope is the
-whole statement field -- Lemma V (V1)-(V4) for Syr_{a,b} with a, b odd, the
-stage-1 realizer with its sign remark and its entry, exactness, exit, ordering,
-explicitness, landing and positivity clauses, and the dual contract -- under the
-Conventions' depth convention v2(n den(x_W) - num(x_W)) with v2(0) = +infinity,
-together with the three body paragraphs. The grader read the report, checked the
-extraction against the checkout at `149450573` (`_proof.md` and
+`standing_rows.md`; all as of 2026-09-19T02:44:11Z. Beyond the extraction the
+reviewer read `wiki/verification.md` in full and the Tiers section of
+`wiki/anatomy.md`, in a read-only checkout at that revision whose HEAD it
+confirmed; `tools/` was not opened because the evidence imports only `sys` and
+`itertools`. The scope is the whole statement field -- Lemma V (V1)-(V4) for
+Syr_{a,b} with a, b odd, the stage-1 realizer with its sign remark and its
+entry, exactness, exit, ordering, explicitness, landing and positivity clauses,
+and the dual contract -- under the Conventions' depth convention v2(n den(x_W) -
+num(x_W)) with v2(0) = +infinity, together with the three body paragraphs. The
+grader read the report, checked the extraction against the checkout of the
+repository as it stood on 2026-09-19T02:44:11Z (`_proof.md` and
 `evidence/main.py` byte-identical, the statement field identical to the card's
 front matter, the three paragraphs verbatim, the `evidence/_index.md` cut
-exactly the `verify/` row and the `715492558` sentence), read the card's
-excluded Standing and Roadmap text for the content test, and read the live
-`collatz/standing.md`, the main checkout then standing at `149450573` itself.
-The L93 folder was unchanged between `149450573` and `5d19e1043`, the tip this
-filing builds on (`git diff --stat` empty), so the reviewed bytes were the live
-bytes until this filing's two corrections. The extraction is not retained; the
-subject is `git show 149450573:<path>`.
+exactly the `verify/` row and the `refutation_review_2/` sentence), read the
+card's excluded Standing and Roadmap text for the content test, and read the
+live `collatz/standing.md`, the main checkout then holding that same text of
+2026-09-19T02:44:11Z. The L93 folder was unchanged between 2026-09-19T02:44:11Z
+and 2026-09-19T03:36:12Z, the tip this filing builds on (`git diff --stat`
+empty), so the reviewed bytes were the live bytes until this filing's two
+corrections. The extraction is not retained; the subject is the named paths as
+they stood on 2026-09-19T02:44:11Z.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran twenty-one attacks and returned **refutation-failed**: "The
@@ -137,11 +139,12 @@ a or b, the size of a^P against 2^sigma or the integrality of x_W. The grader
 (separately spawned fresh-context session, Claude Fable 5.1; `grade.md`) found
 every contract part present ("No part is missing; the report is not void"),
 established independence by the content test (below), checked the extraction's
-fidelity against the checkout at `149450573`, re-derived by hand the (V1)
-induction step and (V3) at entry and exit ("This is the proof page's argument
-and it is correct for every odd a, b"), reran the author evidence in place at
-`149450573` (both modes exit 0, the frozen lines, the worktree clean), the
-reviewer's `independent_checks.py` (exit 0, the counts the report states) and
+fidelity against the checkout of the repository as it stood on
+2026-09-19T02:44:11Z, re-derived by hand the (V1) induction step and (V3) at
+entry and exit ("This is the proof page's argument and it is correct for every
+odd a, b"), reran the author evidence in place as of 2026-09-19T02:44:11Z (both
+modes exit 0, the frozen lines, the worktree clean), the reviewer's
+`independent_checks.py` (exit 0, the counts the report states) and
 the reviewer's six planted controls from a copy of the driver (the original exit
 0, each mutation exit 1), ran its own `grader_check.py` by a third route -- a
 complete sweep of every odd residue mod 2^{e(u)+1} on 528 (map, word) pairs over
@@ -267,105 +270,110 @@ the earlier records rather than the statement. Ruling: independence met; no
 exposure to rule on." The preparer's removals, disclosed here as independence
 facts: the extraction conveyed the `statement:` field with the three body
 paragraphs and the `depends_on: [L26]` declaration, `_proof.md`,
-`evidence/_index.md` with its `verify/` link row and its `715492558` sentence
-cut, `evidence/main.py`, and L26's statement field and standing row; not
-conveyed: the card body outside those paragraphs (Significance, the fence pair,
-How to verify, Standing, Area frame, Roadmap), the front-matter status and tier,
-L37's and L62's cards, statement fields and standing rows (a reviewer
+`evidence/_index.md` with its `verify/` link row and its `refutation_review_2/`
+sentence cut, `evidence/main.py`, and L26's statement field and standing row;
+not conveyed: the card body outside those paragraphs (Significance, the fence
+pair, How to verify, Standing, Area frame, Roadmap), the front-matter status and
+tier, L37's and L62's cards, statement fields and standing rows (a reviewer
 limitation, disclosed in the report), and the two earlier records under
 `evidence/verify/`; nothing else was cut, and the grader verified the cut
-against the checkout at `149450573`. This extraction carried no L37 or L62 text;
-the assignment-text disclosure on the `715492558` record page describes that
-earlier record only. The grader was distinct from the author and the reviewer,
-was given only the grading assignment, edited nothing, and is not blind (it read
-the excluded Standing and Roadmap for the content test). Reviewer and grader are
-identified by role and model only.
+against the checkout of the repository as it stood on 2026-09-19T02:44:11Z. This
+extraction carried no L37 or L62 text; the assignment-text disclosure on the
+`refutation_review_2/` record page describes that earlier record only. The
+grader was distinct from the author and the reviewer, was given only the grading
+assignment, edited nothing, and is not blind (it read the excluded Standing and
+Roadmap for the content test). Reviewer and grader are identified by role and
+model only.
 
 **Dependency rows.** `depends_on: [L26]`. The proof cites L26 once, in (V1)'s
 induction step, for the affine window form of the odd iterates on an exact
 class, which it derives inline for general odd (a, b) and attributes to L26's
 (B2) as the (3, 1) instance; L37 is cited in the closing Remark and the Scope
 paragraph and L62 in the Conventions, neither declared and neither consumed. As
-read by the reviewer (`standing_rows.md` at `149450573`, confirmed by
-`git show 149450573:collatz/standing.md`): L26 `schema v1 reduction`,
-spine_potential, proved, tier 1, Lean `Collatz.L26.claim`, no stale mark --
-"cited for "(B2)" (the affine window form), which is not a clause of L26's
-statement field; the proof derives the form inline and completely, so L26 is not
-load-bearing (finding 5). Under (e) it passes at tier 1 in any case." As read by
-the grader in the live ledger at grading, the main checkout then standing at
-`149450573` itself: L26 proved, tier 1, `Collatz.L26.claim`, no
-`standing: stale` mark, frozen and live identical; L37 and L62 "terminology and
-context, cited without declaration and consumed by no step." As live at this
-filing, in `collatz/standing.md` at `5d19e1043`, the tip this filing builds on:
-L26 proved, tier 1, `Collatz.L26.claim`, no stale mark; L37 and L62 proved, tier
-0; the rows identical to those at `149450573`; the word "stale" occurs in that
-ledger only on the L302 and L303 rows, neither a premise, subject or consumer of
-L93. The ledger regenerated at this landing carries the reading forward, the L93
-row alone changing (tier 0 to 1). L26 declares `depends_on: [L24, L25]` and
-consumes nothing from L93, so there is no cycle. The grade's condition 2 (L26
-proved, tier 1, no stale mark in the live ledger when the record lands) is met
-at that reading, on which the grade is written; the order is L26 then L93.
-`depends_on` is unchanged at this filing (the drop stays the open Roadmap item).
-Consumers: [[theory/spine_potential/L112_germ_channel_lockin/_index|L112]]
+read by the reviewer (`standing_rows.md` as of 2026-09-19T02:44:11Z, confirmed
+against `collatz/standing.md` as it stood on that date): L26 `schema v1
+reduction`, spine_potential, proved, tier 1, Lean `Collatz.L26.claim`, no stale
+mark -- "cited for "(B2)" (the affine window form), which is not a clause of
+L26's statement field; the proof derives the form inline and completely, so L26
+is not load-bearing (finding 5). Under (e) it passes at tier 1 in any case." As
+read by the grader in the live ledger at grading, the main checkout then holding
+the text of 2026-09-19T02:44:11Z itself: L26 proved, tier 1,
+`Collatz.L26.claim`, no `standing: stale` mark, frozen and live identical; L37
+and L62 "terminology and context, cited without declaration and consumed by no
+step." As live at this filing, in `collatz/standing.md` as of
+2026-09-19T03:36:12Z, the tip this filing builds on: L26 proved, tier 1,
+`Collatz.L26.claim`, no stale mark; L37 and L62 proved, tier
+0; the rows identical to those as of 2026-09-19T02:44:11Z; the word "stale"
+occurs in that ledger only on the L302 and L303 rows, neither a premise, subject
+or consumer of L93. The ledger regenerated at this landing carries the reading
+forward, the L93 row alone changing (tier 0 to 1). L26 declares `depends_on:
+[L24, L25]` and consumes nothing from L93, so there is no cycle. The grade's
+condition 2 (L26 proved, tier 1, no stale mark in the live ledger when the
+record lands) is met at that reading, on which the grade is written; the order
+is L26 then L93. `depends_on` is unchanged at this filing (the drop stays the
+open Roadmap item). Consumers:
+[[theory/spine_potential/L112_germ_channel_lockin/_index|L112]]
 (`depends_on: [L92, L93]`) is the one `depends_on` dependent, consuming Lemma V
 (V1)-(V3) and the grounding fact that x_W is an odd 2-adic unit with exact
 v-word V repeated; L329 cites Lemma V's nonemptiness and the dual contract in
 its fence (f) and L335 Lemma V's nonemptiness in its scope paragraph, each as
 context; nothing was refuted, so none needs a stale mark (condition 6), and none
-states a tier for L93 (L335's `715492558` record page says "L93 is context
-only").
+states a tier for L93 (L335's `refutation_review_2/` record page says "L93 is
+context only").
 
 **Standing.** The grade's acceptance is in force from this landing: L93 stands
 at tier 1 citing `grade.md` and `report.md`; the card asserts no tier of its
 own, and this filing supplies none. The acceptance covers the `statement:`
 field, the three body paragraphs, `_proof.md`, `evidence/_index.md` (outside the
-cut) and `evidence/main.py` at `149450573`, of which the statement field, the
-proof and the infinite-boundary and Scope paragraphs are the current bytes,
-while the Conventions paragraph and the evidence docstring differ by exactly the
-grade's conditions 4 and 3 (Reviewed bytes below). It rests on no load-bearing
-premise (L26 is attribution, Finding 5), and the grade is written conditional on
-L26's rows (its condition 2), so the sentence of `wiki/verification.md` "Grading
-and claim standing" applies in the grade's own words: "Should L26 later fall to
-tier 0 for want of a record rather than by refutation, the acceptance stays in
-force and the card discloses it; L26 is in any case not load-bearing for L93."
-The two earlier records stay as filed and are history by revision:
-`refutation_review/`, verdict refuted-as-stated on two side clauses,
-grade PASS with no tier asserted, the repairs made at `f1cb167e5`;
-`refutation_review_2/`, the fresh review of that repaired text, verdict
-as written refutation-failed with Finding 1 deferred, grade FAIL on the verdict
-category only with the explicitness side clause ruled refuted-as-stated and no
-tier asserted, the repair made at `149450573` as a new frozen statement that
-under the frozen-statement rule (`wiki/verification.md`, Grading and claim
-standing) neither earlier record warranted at any tier; this record is the fresh
-blind review of that twice-repaired statement, and its grade is the acceptance
-the card's tier cites. The acceptance is recorded here at filing by the
-integrator, distinct from the author, the reviewer and the grader; the author
-records nothing. The grade's six conditions are met as follows. Condition 1
-(durable filing under this folder with the outputs captured at filing, the
-subject by revision and paths, reviewer and grader by role and model, no
-session, seat or harness name, scratch paths replaced): `report.md`, `grade.md`,
-the reviewer's `independent_checks.py` and `planted_controls.py`, the six
-controls as unified diffs against the frozen `evidence/main.py` under `mutants/`
-with their outputs, and the grader's `grader_check.py` are filed here with
-`independent_checks.out`, `planted_controls.out` and `grader_check.out`, the
-outputs captured at this filing; the path maintenance is itemized under Filing
-edits; every leg and the six controls reran from the filed bytes in the tree
-with the results the Legs and Planted controls paragraphs record. Condition 2
-(L26 proved, tier 1, no stale mark in the live ledger when the record lands):
-met as the Dependency rows paragraph states. Condition 3 (the `evidence/main.py`
-docstring correction): made exactly as worded and disclosed on the card's
-Standing and in `evidence/_index.md` (Reviewed bytes below); both modes exit 0
+cut) and `evidence/main.py` as of 2026-09-19T02:44:11Z, of which the statement
+field, the proof and the infinite-boundary and Scope paragraphs are the current
+bytes, while the Conventions paragraph and the evidence docstring differ by
+exactly the grade's conditions 4 and 3 (Reviewed bytes below). It rests on no
+load-bearing premise (L26 is attribution, Finding 5), and the grade is written
+conditional on L26's rows (its condition 2), so the sentence of
+`wiki/verification.md` "Grading and claim standing" applies in the grade's own
+words: "Should L26 later fall to tier 0 for want of a record rather than by
+refutation, the acceptance stays in force and the card discloses it; L26 is in
+any case not load-bearing for L93." The two earlier records stay as filed and
+are history by revision: `refutation_review/`, verdict refuted-as-stated on two
+side clauses, grade PASS with no tier asserted, the repairs made on
+2026-09-18T22:32:02Z; `refutation_review_2/`, the fresh review of that repaired
+text, verdict as written refutation-failed with Finding 1 deferred, grade FAIL
+on the verdict category only with the explicitness side clause ruled
+refuted-as-stated and no tier asserted, the repair made on 2026-09-19T02:44:11Z
+as a new frozen statement that under the frozen-statement rule
+(`wiki/verification.md`, Grading and claim standing) neither earlier record
+warranted at any tier; this record is the fresh blind review of that
+twice-repaired statement, and its grade is the acceptance the card's tier cites.
+The acceptance is recorded here at filing by the integrator, distinct from the
+author, the reviewer and the grader; the author records nothing. The grade's six
+conditions are met as follows. Condition 1 (durable filing under this folder
+with the outputs captured at filing, the subject by revision and paths, reviewer
+and grader by role and model, no session, seat or harness name, scratch paths
+replaced): `report.md`, `grade.md`, the reviewer's `independent_checks.py` and
+`planted_controls.py`, the six controls as unified diffs against the frozen
+`evidence/main.py` under `mutants/` with their outputs, and the grader's
+`grader_check.py` are filed here with `independent_checks.out`,
+`planted_controls.out` and `grader_check.out`, the outputs captured at this
+filing; the path maintenance is itemized under Filing edits; every leg and the
+six controls reran from the filed bytes in the tree with the results the Legs
+and Planted controls paragraphs record. Condition 2 (L26 proved, tier 1, no
+stale mark in the live ledger when the record lands): met as the Dependency rows
+paragraph states. Condition 3 (the `evidence/main.py` docstring correction):
+made exactly as worded and disclosed on the card's Standing and in
+`evidence/_index.md` (Reviewed bytes below); both modes exit 0
 printing the frozen lines. Condition 4 (the Conventions sentence's prefix "For
 |a| >= 3, "): made as worded, with one letter lower-cased and that letter
 disclosed (Reviewed bytes below). Condition 5 (no change to the `statement:`
-field): the field is byte-identical to `149450573`; Finding 1's depth-domain pin
-and Finding 2's optional g_1 < v_1 addition stay on the card's Roadmap, neither
-made. Condition 6 (the card records tier 1 citing the grade and asserts none of
-its own, names reviewer and grader by role and model, writes the verdict in
-full, reconciles the Roadmap's tier-1 item, marks no consumer stale, keeps the
-fragment-survival prose): the card's Standing does so, its Roadmap's tier-1 item
-closes naming this record, L112, L329 and L335 are unmarked, and its two
-"Survived:" passages stand as written.
+field): the field is byte-identical to its text of 2026-09-19T02:44:11Z (still
+so on 2026-10-02); Finding 1's depth-domain pin and Finding 2's optional g_1 <
+v_1 addition stay on the card's Roadmap, neither made. Condition 6 (the card
+records tier 1 citing the grade and asserts none of its own, names reviewer and
+grader by role and model, writes the verdict in full, reconciles the Roadmap's
+tier-1 item, marks no consumer stale, keeps the fragment-survival prose): the
+card's Standing does so, its Roadmap's tier-1 item closes naming this record,
+L112, L329 and L335 are unmarked, and its two "Survived:" passages stand as
+written.
 
 **Reviewed bytes.** The `statement:` field with its Conventions,
 infinite-boundary and Scope paragraphs, `_proof.md`, `evidence/_index.md`
@@ -373,26 +381,27 @@ outside its generated `verify/` link row and the tail after its rerun sentence,
 and `evidence/main.py` are the reviewed bytes (of `evidence/_index.md` the
 extraction kept the front matter, the heading, the two links and
 "Run `python3 main.py` (or `--quick`); exit 0 = green.", cutting the sentence
-recounting the `715492558` review together with its one-clause closing
-sentence "The change is disclosed on the card's Standing." -- the grade's "the
-sentence recounting the `715492558` review"):
-`git diff --stat 149450573 5d19e1043 -- collatz/theory/spine_potential/L93_entry_sequence_realizer`
-was empty before this filing. This filing changes them in exactly two places,
-each a correction outside the `statement:` field that a grade condition
+recounting the `refutation_review_2/` review together with its one-clause
+closing sentence "The change is disclosed on the card's Standing." -- the
+grade's "the sentence recounting the `refutation_review_2/` review"):
+the L93 folder was unchanged between 2026-09-19T02:44:11Z and
+2026-09-19T03:36:12Z before this filing. This filing changes them in exactly two
+places, each a correction outside the `statement:` field that a grade condition
 requires, made as the condition words it and disclosed on the card's Standing as
-the place where the current text differs from the reviewed text at `149450573`:
-(i) `evidence/main.py`, docstring item 1 (condition 3): the words "for the
-Syracuse map (3, 1) and -- map-genericity -- the cousin maps (3, -1) and (5, 1)
---" read "for the Syracuse map (3, 1), and -- map-genericity -- six short words
-(three under --quick) for each cousin map (3, -1) and (5, 1) --", so that the
-sentence matches `leg_v1` (the full battery on (3, 1) only; on each cousin
-`[[1], [2, 1], [1, 1, 2]]` under `--quick`, else six short words); the rest of
-the sentence is re-wrapped with words unchanged, the docstring gaining one line,
-so every later line number of the file is one higher than at `149450573`, which
-touches nothing (the patches under `mutants/` are against the frozen file and
-the driver substitutes strings, not line numbers); no code changed, and both
-modes rerun exit 0 printing the frozen lines (`git diff 149450573 -- <path>`
-shows the docstring hunk alone); (ii) the card's Conventions paragraph, last
+the place where the current text differs from the reviewed text as of
+2026-09-19T02:44:11Z: (i) `evidence/main.py`, docstring item 1 (condition 3):
+the words "for the Syracuse map (3, 1) and -- map-genericity -- the cousin maps
+(3, -1) and (5, 1) --" read "for the Syracuse map (3, 1), and -- map-genericity
+-- six short words (three under --quick) for each cousin map (3, -1) and (5, 1)
+--", so that the sentence matches `leg_v1` (the full battery on (3, 1) only; on
+each cousin `[[1], [2, 1], [1, 1, 2]]` under `--quick`, else six short words);
+the rest of the sentence is re-wrapped with words unchanged, the docstring
+gaining one line, so every later line number of the file is one higher than as
+of 2026-09-19T02:44:11Z, which touches nothing (the patches under `mutants/` are
+against the frozen file and the driver substitutes strings, not line numbers);
+no code changed, and both modes rerun exit 0 printing the frozen lines (the file
+differs from its text of 2026-09-19T02:44:11Z by the docstring hunk alone, still
+so on 2026-10-02); (ii) the card's Conventions paragraph, last
 sentence (condition 4): "Expanding words exist inside every residue class
 (supplied by L62's word constructions; existence context only, not load-bearing
 here)." reads "For |a| >= 3, expanding words exist inside every residue class
@@ -410,15 +419,16 @@ no such change is made. Beyond the two corrections this filing changes the
 card's `tier:` line (0 to 1), its `updated:` stamp and its body outside the
 reviewed paragraphs (Standing and Roadmap); in the cut tail of
 `evidence/_index.md`, outside the reviewed bytes, it pins the earlier
-disclosure sentence by revision ("`main.py` at `149450573` differs from the
-reviewed bytes at `715492558` ..."), adds one disclosure sentence for condition
-3 beside it, and changes the closing sentence from "The change is disclosed" to
-"Both changes are disclosed", the page's `verify/` link row regenerating and its
-stamp bumped; it adds this folder with its `mutants/` page, and changes the desc
-and standing prose of `evidence/verify/_index.md` and one pointer sentence, with
-the stamp, on each of the two earlier record pages; the statement field,
-`_proof.md`, the infinite-boundary and Scope paragraphs and every line of
-`evidence/main.py` outside the docstring are byte-identical to `149450573`. The
+disclosure sentence by date ("`main.py` as of 2026-09-19 differs from the
+reviewed bytes as of 2026-09-18 ..."), adds one disclosure sentence for
+condition 3 beside it, and changes the closing sentence from "The change is
+disclosed" to "Both changes are disclosed", the page's `verify/` link row
+regenerating and its stamp bumped; it adds this folder with its `mutants/` page,
+and changes the desc and standing prose of `evidence/verify/_index.md` and one
+pointer sentence, with the stamp, on each of the two earlier record pages; the
+statement field, `_proof.md`, the infinite-boundary and Scope paragraphs and
+every line of `evidence/main.py` outside the docstring are byte-identical to
+their text of 2026-09-19T02:44:11Z (still so on 2026-10-02). The
 optional addition condition 5 permits (Finding 2's g_1 < v_1 case in the
 infinite-boundary paragraph) is not made.
 
@@ -489,12 +499,13 @@ output.
 **Planted controls.** The six controls of the report's attack 19 are filed on
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/mutants/_index|the
 mutants/ page]] as unified diffs `<name>.patch` of the frozen `evidence/main.py`
-at `149450573` against the reviewer's mutated copy, each one hunk changing one
-line (`main.py` lines 189, 83, 148, 245, 180 and 237 at `149450573`), beside
-`<name>.out`, the capture of its full-mode run at this filing (stdout then
-stderr; the traceback `File` lines' work-folder prefix written `<work folder>/`,
-the copies named `mutant_<name>.py`). That page gives the reconstruction line
-(`git -C "$ROOT" show 149450573:<path>` of the frozen `main.py` into an empty
+as of 2026-09-19T02:44:11Z against the reviewer's mutated copy, each one hunk
+changing one line (`main.py` lines 189, 83, 148, 245, 180 and 237 as of
+2026-09-19T02:44:11Z), beside `<name>.out`, the capture of its full-mode run at
+this filing (stdout then stderr; the traceback `File` lines' work-folder prefix
+written `<work folder>/`, the copies named `mutant_<name>.py`). That page gives
+the reconstruction line (the frozen `main.py`, its text of 2026-09-19T02:44:11Z
+retained under `evidence/assets/frozen_subject_2/`, copied into an empty
 scratch folder, `patch <name>.py < <name>.patch`,
 `PYTHONDONTWRITEBYTECODE=1 python3 <name>.py`; full mode; no `PYTHONPATH`) and
 one line per control naming the changed line and the recorded exit code: all six
@@ -516,39 +527,40 @@ copies), and the six copies ran under the repository `.venv` with exit 1 each
 and the last lines tabled; against the captures made at staging under Python
 3.13.12 each recapture differs only in its caret marker lines (the interpreter's
 rendering of the failing expression), every text line and assertion message
-identical, as the `715492558` filing observed of its controls.
+identical, as the `refutation_review_2/` filing observed of its controls.
 
 **What the record covers and does not.** A refutation-charge whole-claim review
 of the statement field, the Conventions, infinite-boundary and Scope paragraphs,
-the proof and the author evidence as written at `149450573`, under the full
-report contract: the restatement of every clause with the map's undefined odd
-point noted, a checklist with every canonical mode and named pattern and the
-Collatz-specific 2-adic item given a verdict, three re-derived weakest steps
-(the (V1) induction step; (V3) and its application at the run boundary; x_W's
-word V repeated), the strongest attack with why it failed and the secondary
-attack's degenerate witness, twenty-one attacks with a runnable leg and six
-planted controls, the dependency reading, six limitations and the independence
-section, on a read set that excluded the card body, every research page, every
-prior report and grade and the two earlier `evidence/verify/` records. The
-acceptance is of the whole statement: Lemma V (V1)-(V4) for all odd a, b, the
-stage-1 realizer with its entry bounds, interior exactness, exit exactness,
-ordering, explicitness, landing and positivity clauses and its sign remark, and
-the dual contract, together with the three paragraphs. It does not review L26,
-L37 or L62; it does not assess the card's Standing or Roadmap text or the
-research collection; its computational horizons are the report's (exhaustive
-residues for the words tried, sampled members and schedules under a fixed seed,
-the (C7) construction to k <= 11 on (3, 1)), the general clauses resting on the
-re-derived proofs; L93 has no Lean declaration and no tier 2 is asserted.
+the proof and the author evidence as written as of 2026-09-19T02:44:11Z, under
+the full report contract: the restatement of every clause with the map's
+undefined odd point noted, a checklist with every canonical mode and named
+pattern and the Collatz-specific 2-adic item given a verdict, three re-derived
+weakest steps (the (V1) induction step; (V3) and its application at the run
+boundary; x_W's word V repeated), the strongest attack with why it failed and
+the secondary attack's degenerate witness, twenty-one attacks with a runnable
+leg and six planted controls, the dependency reading, six limitations and the
+independence section, on a read set that excluded the card body, every research
+page, every prior report and grade and the two earlier `evidence/verify/`
+records. The acceptance is of the whole statement: Lemma V (V1)-(V4) for all odd
+a, b, the stage-1 realizer with its entry bounds, interior exactness, exit
+exactness, ordering, explicitness, landing and positivity clauses and its sign
+remark, and the dual contract, together with the three paragraphs. It does not
+review L26, L37 or L62; it does not assess the card's Standing or Roadmap text
+or the research collection; its computational horizons are the report's
+(exhaustive residues for the words tried, sampled members and schedules under a
+fixed seed, the (C7) construction to k <= 11 on (3, 1)), the general clauses
+resting on the re-derived proofs; L93 has no Lean declaration and no tier 2 is
+asserted.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the grader's
 texts with wiki front matter prepended at filing (name, title from each one's
 own heading, desc, tags, sources, created and updated stamps). Inside the
 report, paths outside the repository change and nothing else: in the Subject
-block the frozen-revision item reads "(a read-only checkout of that revision,
-whose HEAD is `1494505732f2ad072dd0a562aea861ce2a06fffc`, which matches)" in
-place of naming the review checkout by path; the extraction item reads "a frozen
-extraction folder in scratch, not filed (the subject is
-`git show 149450573:<path>`)" in place of its path; the independent-code item
+block the frozen-subject item reads "(a read-only checkout of the repository
+as it stood on that date, which matches)" in place of naming the review
+checkout by path; the extraction item reads "a frozen extraction folder in
+scratch, not filed (the subject is each path below as it stood on
+2026-09-19)" in place of its path; the independent-code item
 names `independent_checks.py` in this record folder by repository path in place
 of the reviewer's scratch work path, says it was in the reviewer's scratch work
 folder at review time, names `planted_controls.py` beside it in place of its
@@ -579,9 +591,9 @@ card's `evidence/main.py` located from the file's own place
 path, and the mutated copies are written to a temporary folder
 (`tempfile.mkdtemp`; `import tempfile` added) in place of the folder beside the
 script, so a rerun writes nothing into the tree -- the one step beyond pure
-substitution, mirroring the driver maintenance of the L68 record at `5d7790ed9`;
-the docstring says so; the `MUTATIONS` table and the run-and-report logic are
-unchanged. `independent_checks.py` and `grader_check.py` contained no
+substitution, mirroring the driver maintenance of L68's `refutation_review_2/`
+record; the docstring says so; the `MUTATIONS` table and the run-and-report
+logic are unchanged. `independent_checks.py` and `grader_check.py` contained no
 machine-local path and are filed byte-identical to the reviewed and graded
 copies; the six `.patch` files were produced at staging by
 `diff -u --label a/main.py --label b/main.py` of the frozen `main.py` against
@@ -598,7 +610,8 @@ word for the evidence harness. The path maintenance was made after the grade was
 written by a preparer who is neither the reviewer nor the grader; the front
 matter, this page and the `mutants/` page were written at filing by the
 integrator, likewise neither. Not retained: the extraction folder (the subject
-is `git show 149450573:<path>`), the reviewer's control copy of the frozen
-`main.py` and its mutated copies (the patches reconstruct them), the grader's
-copy of the reviewer's driver with its log (Legs above), and the bytecode
-caches. Reviewer and grader are identified by role and model only.
+is the named paths as they stood on 2026-09-19T02:44:11Z), the reviewer's
+control copy of the frozen `main.py` and its mutated copies (the patches
+reconstruct them), the grader's copy of the reviewer's driver with its log (Legs
+above), and the bytecode caches. Reviewer and grader are identified by role and
+model only.

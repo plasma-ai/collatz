@@ -26,8 +26,9 @@ priority claim is made for the Garcia–Tal formalization (the "first
 formalization" note in the leaf's record is UNVERIFIED — single-source — and
 must not ride any filing or message).
 
-Ground truth read for this transcription, at commit `830b9788` (the
-repository's earlier layout, whose `math/` is today's `collatz/theory/`):
+Ground truth read for this transcription, as it stood on
+2026-07-31T09:23:20Z (the repository's earlier layout, whose `math/` is
+today's `collatz/theory/`):
 
 - `math/lemmas.md`, the `| L683 |` row (a generated view — cite the row, not a line number);
 - `math/spine_potential/L683_garcia_tal_floor/_index.md` (the source card);
@@ -142,8 +143,8 @@ the original canonical bytes from the corrected bytes retained in the corpus:
   the refuted "independent routes" wording. This wording is the defect
   corrected below.
 - **Fixed bytes** (doc-comment-only repair of exactly that
-  wording, in `Proof.lean` and `Fidelity.lean`): the eight modules as landed at
-  commit `0c557eaa` under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`;
+  wording, in `Proof.lean` and `Fidelity.lean`): the eight modules as landed on
+  2026-07-31T12:00:15Z under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`;
   the other six modules byte-identical to canonical. Comment-stripped sources of
   all eight modules are byte-identical between the two sets (machine-proven), so
   the elaborated content is the same; a fourth full landing gate ran on the
@@ -151,16 +152,17 @@ the original canonical bytes from the corrected bytes retained in the corpus:
 
 ## Verification scope and rerun
 
-The author verification record concerns commit `830b9788` and both byte sets
-above. It reports clean builds with compiled Collatz/Audit artifacts removed,
-plus a manifest audit showing exactly `statement` and `claim`, the standard
-axiom trio, and `depends: []` for L683. Five positive probes and three negative
-controls test correspondence; the negative controls fail with `Type mismatch`. A
-separate blind transcription is `rfl`-equal to `statement` and has three
-negative controls of its own. The canonical-byte manifest agrees with the
-independently generated manifest; the recorded addition is eight modules and one
-claim, with no shared-row changes. These are author assessments retained for the
-independent audit, not substitutes for re-running the committed checks.
+The author verification record concerns the tree of 2026-07-31T09:23:20Z and
+both byte sets above. It reports clean builds with compiled Collatz/Audit
+artifacts removed, plus a manifest audit showing exactly `statement` and
+`claim`, the standard axiom trio, and `depends: []` for L683. Five positive
+probes and three negative controls test correspondence; the negative controls
+fail with `Type mismatch`. A separate blind transcription is `rfl`-equal to
+`statement` and has three negative controls of its own. The canonical-byte
+manifest agrees with the independently generated manifest; the recorded addition
+is eight modules and one claim, with no shared-row changes. These are author
+assessments retained for the independent audit, not substitutes for re-running
+the committed checks.
 
 Full-depth proof-body walk coverage (union covers every landing line):
 the first authoring step — `O3dFundamental`, `CensusAssembly`, CensusCore's

@@ -515,7 +515,6 @@
       5
     ]
   },
-  "pin": "30cb19ae82bde6635850e2bb28df26d5979295f3",
   "rational_screen": {
     "H_exact": [
       {
@@ -713,6 +712,7 @@
     }
   ],
   "status": "PASS",
+  "subject_date": "2026-07-31T18:18:40Z",
   "support_separation": [
     {
       "S": 2,

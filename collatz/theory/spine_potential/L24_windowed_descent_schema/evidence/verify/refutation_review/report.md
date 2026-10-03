@@ -2,7 +2,7 @@
 name: theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/report
 title: L24 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L24 at 01e88d5a0 by a
+  Refutation-charge whole-claim review of L24 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): every proof step re-derived
   with an independent well-founded-induction proof, twelve attacks
   including hand counterexample searches, a soundness and coverage audit
@@ -25,12 +25,11 @@ updated: 2026-09-18T11:30:00Z
   fresh context; no authorship or collaboration on L24; read only the frozen
   extraction, the shared package `tools/` and the two law pages named below;
   no messages received or sent; no delegation.
-- **Frozen subject revision:** `01e88d5a0` (full:
-  `01e88d5a0095d98557da460abc3b43cf79eda510`), confirmed as `HEAD` of a
-  read-only worktree of that revision (clean tree) at the time of reading.
-  The commit resolves and its paths are what was read.
-- **Extraction folder (read):** the frozen extraction of L24 at
-  `01e88d5a0`, containing exactly `statement.md`, `_proof.md`,
+- **Frozen subject:** the paths named below as of 2026-09-18, read in a
+  read-only worktree of the repository as it stood on that date (clean
+  tree) at the time of reading; its paths are what was read.
+- **Extraction folder (read):** the frozen extraction of L24 as of
+  2026-09-18, containing exactly `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `standing_rows.md`. No
   `premises/` folder was present (consistent with `depends_on: []`).
 - **Repository-relative paths the extraction names (all under `collatz/`):**
@@ -367,12 +366,12 @@ No finding is load-bearing. No defect in the statement or the proof was found.
   external result; it consumes only the definition of a well-founded relation.
 - Consumed ledger rows: **none.** Part (e) is satisfied vacuously; no tier-0
   citation exists to fail it.
-- `standing_rows.md` at 01e88d5a0 carries the single row
+- `standing_rows.md` as of 2026-09-18 carries the single row
   `L24 | windowed descent schema | spine_potential | proved | 0 |
   Collatz.L24.claim`. L24's own tier (0, author-recorded) is the subject of
   this review, not a premise. No `standing: stale` mark appears in the row.
-- Dependency reading used: the frozen standing rows at 01e88d5a0; since there
-  are no premises, no live-ledger change could alter this reading.
+- Dependency reading used: the frozen standing rows as of 2026-09-18; since
+  there are no premises, no live-ledger change could alter this reading.
 
 ## Verdict
 
@@ -419,13 +418,14 @@ not load-bearing.
 - Material allowed and actually read: the frozen extraction folder (all five
   files), `wiki/verification.md`, the `## Tiers` section of `wiki/anatomy.md`,
   and the `tools/` package files listed in the subject block, all in the
-  read-only worktree at 01e88d5a0; plus the operational reads disclosed above.
+  read-only worktree of the repository as it stood on 2026-09-18; plus the
+  operational reads disclosed above.
 - Material not read: listed under "Not read" in the subject block; no tree
   search, no card body, no other card, no research page, no `evidence/verify/`,
   no review or grade.
-- The frozen subject stayed unchanged: the worktree `HEAD` is 01e88d5a0 with a
-  clean status; the extraction files are what was read and what the evidence
-  rerun executed.
+- The frozen subject stayed unchanged: the worktree was the repository as it
+  stood on 2026-09-18 with a clean status; the extraction files are what was
+  read and what the evidence rerun executed.
 - No messages received from or sent to any agent; no delegation; no
   subagents. No excluded communication reached this context.
 - Nothing was written under the review worktree or the main checkout; all

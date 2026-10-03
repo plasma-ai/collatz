@@ -1,9 +1,9 @@
 ---
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L93 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refuted-as-stated on
-  two side clauses, the x_W sign remark for a < 0 and orbit positivity
+  Independent refutation-charge whole-claim review of L93 as of
+  2026-09-18T14:25:53Z: the reviewer's report (verdict refuted-as-stated
+  on two side clauses, the x_W sign remark for a < 0 and orbit positivity
   unless a > 0 and a + b > 0; Lemma V and every depth clause surviving)
   with its legs, and the separate grader's grade (PASS; no tier asserted)
   with its check, both by fresh-context sessions named by role and model;
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-19T04:30:00Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review
@@ -26,13 +26,13 @@ updated: 2026-09-19T04:30:00Z
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/author_quick.log|author_quick.log]]: ...
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/grade|grade]]: Grade of the L93 refutation-charge whole-claim review at subject
-revision 4b32b39b7 by a separately spawned fresh-context session
-(Claude Fable 5.1): contract and independence checks with the content
-test, reruns of the author evidence and the reviewer's code, the
-grader's own re-derivation of (V1), the entry and exit clauses and both
-refuting witnesses; grade PASS on a verdict of refuted-as-stated, no
-tier asserted, five filing conditions.
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/grade|grade]]: Grade of the L93 refutation-charge whole-claim review as of 2026-09-18
+by a separately spawned fresh-context session (Claude Fable 5.1):
+contract and independence checks with the content test, reruns of the
+author evidence and the reviewer's code, the grader's own re-derivation
+of (V1), the entry and exit clauses and both refuting witnesses; grade
+PASS on a verdict of refuted-as-stated, no tier asserted, five filing
+conditions.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/grader_check.out|grader_check.out]]: ...
 
@@ -46,7 +46,7 @@ tier asserted, five filing conditions.
 
 [[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/probes2.py|probes2.py]]: ...
 
-[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L93 at 4b32b39b7 by a
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L93 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): ten attacks over sixteen maps
 including negative a, negative b and singular maps, with a closed-form
 (V1) route, an all-members realizer replay and six planted controls;
@@ -56,8 +56,7 @@ depth clause surviving; eight findings.
 
 ***
 
-**Subject.** L93 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction of
+**Subject.** L93 as of 2026-09-18T14:25:53Z, read from a frozen extraction of
 these paths, so that the card body was not read: from
 `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md` the
 `statement:` field with its Conventions paragraph and the two appended scope
@@ -205,52 +204,53 @@ card body outside the statement field, the Conventions paragraph and the two
 appended scope paragraphs (Significance, the fence pair, How to verify,
 Standing, Area frame, Roadmap) and the front-matter status and tier were not
 supplied; `evidence/_index.md` traveled whole (no `evidence/verify/` folder or
-review sentence existed at `4b32b39b7`); the L37 statement field was added to
-the premise files as the proof-cited, undeclared row; nothing else was cut. The
-grader confirmed the cut against the frozen bytes, found `grep -rn L93 tools/`
-empty so that `tools/` carried no subject material, and ran the content test:
-nothing in the report could only have come from excluded material; the card's
-Standing paragraph described an earlier unretained review (a word battery, V =
-(1, 1, 2) at depths (3, 5, 8, 13), a blindness control) that the report never
-mentions, using different words, depths and maps, and the report's Finding 1
-contradicts that paragraph's sentence that the sign parenthetical is "scoped
-exactly", which the reviewer could not have seen. No exposure was declared and
-none was found; independence is met. The grader was distinct from the author
-and the reviewer, was given only the grading assignment, and edited nothing.
+review sentence existed as of 2026-09-18T14:25:53Z); the L37 statement field
+was added to the premise files as the proof-cited, undeclared row; nothing else
+was cut. The grader confirmed the cut against the frozen bytes, found `grep -rn
+L93 tools/` empty so that `tools/` carried no subject material, and ran the
+content test: nothing in the report could only have come from excluded
+material; the card's Standing paragraph described an earlier unretained review
+(a word battery, V = (1, 1, 2) at depths (3, 5, 8, 13), a blindness control)
+that the report never mentions, using different words, depths and maps, and the
+report's Finding 1 contradicts that paragraph's sentence that the sign
+parenthetical is "scoped exactly", which the reviewer could not have seen. No
+exposure was declared and none was found; independence is met. The grader was
+distinct from the author and the reviewer, was given only the grading
+assignment, and edited nothing.
 
-**Dependency rows.** As read at `4b32b39b7` by the reviewer (the frozen
-`standing_rows.md`) and by the grader (the live ledger at grading): L26
-proved, tier 1, Lean `Collatz.L26.claim`, no stale mark; L37 proved, tier 0,
-no stale mark. The report derived the consumed rows from the frozen bytes:
-L26 (declared) is consumed only for the affine window form of the odd
+**Dependency rows.** As read on 2026-09-18T14:25:53Z by the reviewer (the
+frozen `standing_rows.md`) and by the grader (the live ledger at grading):
+L26 proved, tier 1, Lean `Collatz.L26.claim`, no stale mark; L37 proved,
+tier 0, no stale mark. The report derived the consumed rows from the frozen
+bytes: L26 (declared) is consumed only for the affine window form of the odd
 iterates in (V1)'s induction step, a fact absent from L26's statement field
 and re-derived in the report's attack 1 for any odd (a, b), so validity does
 not rest on it; L37 (undeclared, cited in the proof's closing Remark and the
 Scope paragraph) is terminology and context, not consumed and not an (e)
 citation; L62 (Conventions, "existence context only") was not supplied and
 is consumed by no step. No tier-0 load-bearing citation; part (e) is
-satisfied. As live at this filing: L26 and L37 read as at `4b32b39b7`.
-`depends_on` stays `[L26]`, unchanged at this filing; with the form now
-derived inline the row is idle for validity, a question for a separate
-change.
+satisfied. As live at this filing: L26 and L37 read as on
+2026-09-18T14:25:53Z. `depends_on` stays `[L26]`, unchanged at this filing;
+with the form now derived inline the row is idle for validity, a question
+for a separate change.
 
-**Standing at this filing.** The statement at `4b32b39b7` is refuted-as-stated
-on the two side clauses named; the tier stays 0 and the status stays proved,
-since Lemma V and every depth clause of the realizer survived, the disproved
-clauses are side remarks, and the grade asserts no tier. The grade's condition
-2 repairs are made at this filing as a new revision of the card and proof page,
-not as an edit of the reviewed bytes, each exactly as the condition specifies.
-The `statement:` field differs from the reviewed text by exactly three edits:
-the sign remark reads "for a > 0 negative exactly when b > 0" (Finding 1, the
-restriction branch of the condition); "genuine consecutive re-entries at any
-finite schedule" reads "consecutive re-entries at any finite schedule, genuine
-(the exit depth below every threshold) when d_1 > v_1" (Finding 3); and "all
-data explicit positive integers" reads "all data -- the class by its residue
-and modulus, n_0, the block indexes and the depths -- explicit integers
-computed exactly, n_0 positive, and for a > 0, a + b > 0 every orbit value a
-positive integer" (Finding 2); nothing else in the field changed. The
-Conventions paragraph restricts its sign sentence to a > 0 and adds the (-3, 1)
-witness; the infinite-boundary paragraph's "the construction runs verbatim"
+**Standing at this filing.** The statement as of 2026-09-18T14:25:53Z is
+refuted-as-stated on the two side clauses named; the tier stays 0 and the status
+stays proved, since Lemma V and every depth clause of the realizer survived, the
+disproved clauses are side remarks, and the grade asserts no tier. The grade's
+condition 2 repairs are made at this filing as a new revision of the card and
+proof page, not as an edit of the reviewed bytes, each exactly as the condition
+specifies. The `statement:` field differs from the reviewed text by exactly
+three edits: the sign remark reads "for a > 0 negative exactly when b > 0"
+(Finding 1, the restriction branch of the condition); "genuine consecutive
+re-entries at any finite schedule" reads "consecutive re-entries at any finite
+schedule, genuine (the exit depth below every threshold) when d_1 > v_1"
+(Finding 3); and "all data explicit positive integers" reads "all data -- the
+class by its residue and modulus, n_0, the block indexes and the depths --
+explicit integers computed exactly, n_0 positive, and for a > 0, a + b > 0 every
+orbit value a positive integer" (Finding 2); nothing else in the field changed.
+The Conventions paragraph restricts its sign sentence to a > 0 and adds the (-3,
+1) witness; the infinite-boundary paragraph's "the construction runs verbatim"
 reads that the class structure and the >= entry bounds run verbatim and that
 the exactness clauses run verbatim when the gap word's first letter exceeds v_1
 and fail when it equals v_1, with the (1, 1) gap witness (Finding 4).
@@ -263,11 +263,11 @@ and the closing Remark reconciled to say so. `evidence/_index.md` and
 `evidence/main.py` are the reviewed bytes. Under the frozen-statement rule
 (`wiki/verification.md`, Grading and claim standing) the card stayed
 author-recorded until a fresh blind refutation-charge review of the repaired
-statement was filed, its Roadmap's tier-1 item: the review at `715492558`, filed
-beside this folder at `refutation_review_2/`, whose grade ruled the
-repaired statement's explicitness side clause refuted-as-stated (the report
+statement was filed, its Roadmap's tier-1 item: the `refutation_review_2/`
+review, filed beside this folder at `refutation_review_2/`, whose grade ruled
+the repaired statement's explicitness side clause refuted-as-stated (the report
 having deferred the finding to the grader), led to a second repair, and the
-review of that text at `149450573`, filed at `refutation_review_3/`
+review of that text as of 2026-09-19, filed at `refutation_review_3/`
 (verdict refutation-failed; grade PASS with tier 1 asserted), is the acceptance
 the card's tier cites; the reviewer's closing sentence that such a statement
 "would be refutation-failed" is on this record and, per the grade, not
@@ -303,15 +303,16 @@ exits 0 whenever it completes and is a report, not a gate: P1 to P6 print
 CAUGHT (exit 1) in both modes and P7, which weakens the checker's own `>= m
 sigma + 1` assertion, prints NOT CAUGHT, as the report's attack 10 explains.
 The leg reads the live `evidence/main.py`, which at this filing is the reviewed
-bytes (identical to the file at `4b32b39b7`); a later change to `main.py`
-re-targets the plants or fails the leg's `src.count(old) == 1` assertion, and
-the frozen subject is `git show 4b32b39b7:<path>`. `grader_check.py` is the
-grader's spot-check, filed unchanged (standard library only; no file read): the
-sign-remark witness solved from the two-block fixed-point equation and a
-sign-remark count over ten maps; the positivity witness with its class found by
-brute force and its depth clauses; (V1) by brute force on three maps; ENTRY and
-EXIT on every member in a window for five cases; and the
-positivity-preservation test. From the repository root, with `W` this folder:
+bytes (identical to the file as of 2026-09-18T14:25:53Z); a later change to
+`main.py` re-targets the plants or fails the leg's `src.count(old) == 1`
+assertion, and the frozen subject is the named paths as they stood on
+2026-09-18T14:25:53Z. `grader_check.py` is the grader's spot-check, filed
+unchanged (standard library only; no file read): the sign-remark witness solved
+from the two-block fixed-point equation and a sign-remark count over ten maps;
+the positivity witness with its class found by brute force and its depth
+clauses; (V1) by brute force on three maps; ENTRY and EXIT on every member in a
+window for five cases; and the positivity-preservation test. From the
+repository root, with `W` this folder:
 
 ```sh
 W=collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review
@@ -330,44 +331,45 @@ probes reported above` with the counts the report and the grade quote (1536,
 1800, 1440, 155 failures, thirteen cases); `probes2.py` and `grader_check.py`
 each under three seconds, printing the witnesses and counts quoted above;
 `plants.py` with P1 to P6 caught in both modes and P7 not caught; the author
-evidence ending `L93 evidence: ALL CHECKS PASS` in both modes, as at
-`4b32b39b7`. `attacks.out`, `probes2.out`, `plants.log`, `grader_check.out`,
-`author_quick.log` and `author_full.log` are the outputs captured at this
-filing from those runs; the reviewer and the grader recorded no output
-files; the report and the grade record the same counts and exit codes,
-except that the grade records `attacks.py` exiting 1 at its leg E before the
-filing edit below; the captures show what the legs print and carry no
-weight of their own.
+evidence ending `L93 evidence: ALL CHECKS PASS` in both modes, as on
+2026-09-18T14:25:53Z. `attacks.out`, `probes2.out`, `plants.log`,
+`grader_check.out`, `author_quick.log` and `author_full.log` are the outputs
+captured at this filing from those runs; the reviewer and the grader recorded
+no output files; the report and the grade record the same counts and exit
+codes, except that the grade records `attacks.py` exiting 1 at its leg E
+before the filing edit below; the captures show what the legs print and carry
+no weight of their own.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `4b32b39b7` under the
-full report contract: restatement, a checklist with every mode and pattern
-given a verdict (uniformity from finitely many instances and carried
-hypotheses failing for the side clauses, everything else passing or
-inapplicable), three re-derived weakest steps, the strongest attack (the
-map-genericity attack, which succeeded on the two side clauses and found the
-core not refutable by the all-members replay), the dependency reading, and
-ten attacks with runnable code and planted controls. The grade's PASS
-accepts the verdict refuted-as-stated on the two side clauses and confers no
-tier; the surviving-fragment analysis (Lemma V and every depth clause) is
-preserved above and in the report's Verdict section and is not itself a
-tier-1 acceptance of anything. The record does not review L26, L37 or L62;
-its computational horizons are as the report's Limitations state (words with
-e(u) <= 15 in the symmetric enumeration, periods <= 4, depths <= 30), the
-general case resting on the re-derived proofs; and it asserts no tier 2.
+review of the statement, proof and author evidence as of
+2026-09-18T14:25:53Z under the full report contract: restatement, a
+checklist with every mode and pattern given a verdict (uniformity from
+finitely many instances and carried hypotheses failing for the side clauses,
+everything else passing or inapplicable), three re-derived weakest steps,
+the strongest attack (the map-genericity attack, which succeeded on the two
+side clauses and found the core not refutable by the all-members replay),
+the dependency reading, and ten attacks with runnable code and planted
+controls. The grade's PASS accepts the verdict refuted-as-stated on the two
+side clauses and confers no tier; the surviving-fragment analysis (Lemma V
+and every depth clause) is preserved above and in the report's Verdict
+section and is not itself a tier-1 acceptance of anything. The record does
+not review L26, L37 or L62; its computational horizons are as the report's
+Limitations state (words with e(u) <= 15 in the symmetric enumeration,
+periods <= 4, depths <= 30), the general case resting on the re-derived
+proofs; and it asserts no tier 2.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own
 heading. Inside the report, the extraction item describes the extraction
 folder ("a frozen extraction folder in scratch, not filed"; the subject is
-`git show 4b32b39b7:<path>`) in place of its path; the reviewer-code item
-names this record folder in place of the reviewer's scratch `work/` folder,
-says that leg E was removed at filing and that `plants.py` reads the
-repository's `evidence/main.py` in place of the review-time copy
-`author_main.py`, and gives the rerun line from this folder; the last
-sentence of the Independence section says the reviewer code lived under a
-scratch `work/` folder outside the repository and is filed here; and one
-four-line passage of Finding 1 is re-wrapped so that no hyphenated word
+each path below as it stood on 2026-09-18) in place of its path; the
+reviewer-code item names this record folder in place of the reviewer's
+scratch `work/` folder, says that leg E was removed at filing and that
+`plants.py` reads the repository's `evidence/main.py` in place of the
+review-time copy `author_main.py`, and gives the rerun line from this folder;
+the last sentence of the Independence section says the reviewer code lived
+under a scratch `work/` folder outside the repository and is filed here; and
+one four-line passage of Finding 1 is re-wrapped so that no hyphenated word
 breaks across a line, its words unchanged. Inside the grade, the
 report-graded item names `report.md` in this folder and the grader-code item
 names `grader_check.py` in this folder, each in place of a scratch path; the
@@ -393,7 +395,8 @@ These edits were made at filing by an integrator who is neither the reviewer
 nor the grader, after the grade was written. The machine-local paths removed
 carried a scratch prefix and no name of a person; no other name of a person,
 seat, session or harness was present to remove. Not retained: the extraction
-folder (the subject is `git show 4b32b39b7:<path>`) and the review-time copy
-`author_main.py` (byte-identical to `evidence/main.py` at `4b32b39b7`, as
-the grade confirmed for the extraction). Reviewer and grader are identified
+folder (the subject is the named paths as they stood on 2026-09-18T14:25:53Z)
+and the review-time copy `author_main.py` (byte-identical to
+`evidence/main.py` as it stood on 2026-09-18T14:25:53Z, as the grade
+confirmed for the extraction). Reviewer and grader are identified
 by role and model only.

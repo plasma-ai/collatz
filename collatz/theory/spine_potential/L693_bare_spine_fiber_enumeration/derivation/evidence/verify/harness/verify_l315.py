@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.set_int_max_str_digits(0)
 
-PIN = "30cb19ae82bde6635850e2bb28df26d5979295f3"
+SUBJECT_DATE = "2026-07-31T18:18:40Z"  # the subject's date; its text is retained under ../../assets/frozen_subject/
 EXPECTED_L6 = [
     (41, 26), (125, 79), (190, 120), (209, 132), (274, 173),
     (293, 185), (358, 226), (377, 238), (442, 279), (526, 332),
@@ -578,7 +578,7 @@ def main() -> int:
     theorem6 = theorem6_both_continuations()
     k2 = k2_dropper_census()
     result = {
-        "pin": PIN, "arithmetic": "exact integers and Fraction; no float",
+        "subject_date": SUBJECT_DATE, "arithmetic": "exact integers and Fraction; no float",
         "transport_exhaustive": exhaustive, "small_LC_ladders": small,
         "non_LC_counterprobe": lc_probe, "support_separation": support,
         "negative_orbit_vector": vector, "L6_exact_fibers": {

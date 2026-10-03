@@ -2,7 +2,7 @@
 name: theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review/report
 title: L25 whole-claim review (refutation charge)
 desc: |
-  Refutation-charge whole-claim review of L25 at revision 01e88d5a0 by a
+  Refutation-charge whole-claim review of L25 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the step-fusing identities,
   both strong inductions and the micro-claim v(n) <= k re-derived, the
   corollary's two L24 instantiations attacked, a counterexample search to
@@ -27,8 +27,8 @@ survived the commissioned attacks). Part (e) has two readings; see (e).
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts: fresh
   context; no authorship or collaboration on L25 or L24; no messages received
   during the review; no delegation; read set as listed below and nothing else.
-- Frozen subject revision: `01e88d5a0` (resolves in the read-only worktree as
-  `01e88d5a0095d98557da460abc3b43cf79eda510`).
+- Frozen subject: the paths named below as of 2026-09-18 (read in a read-only
+  worktree of the repository as it stood on that date).
 - Extraction folder read: a frozen extraction folder in scratch outside the
   repository (not filed), containing exactly `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `premises/L24_statement.md`,
@@ -45,14 +45,14 @@ survived the commissioned attacks). Part (e) has two readings; see (e).
   - premise statement field: the `statement:` field of
     `collatz/theory/spine_potential/L24_windowed_descent_schema/_index.md`
     (extracted as `premises/L24_statement.md`);
-  - standing rows: the L24 and L25 rows of `collatz/standing.md` at `01e88d5a0`
-    (extracted as `standing_rows.md`).
-- Frozen subject unchanged: `git ls-tree 01e88d5a0` blob ids of `_proof.md`,
-  `evidence/_index.md` and `evidence/main.py` equal `git hash-object` of the
-  extraction copies (MATCH for all three; only blob ids were compared, no
-  worktree content of the claim was opened). `statement.md` and
-  `standing_rows.md` are synthesized cuts and cannot be blob-compared; they are
-  taken as supplied.
+  - standing rows: the L24 and L25 rows of `collatz/standing.md` as of
+    2026-09-18 (extracted as `standing_rows.md`).
+- Frozen subject unchanged: the blob ids of `_proof.md`, `evidence/_index.md`
+  and `evidence/main.py` in the tree as it stood on 2026-09-18 equal
+  `git hash-object` of the extraction copies (MATCH for all three; only blob
+  ids were compared, no worktree content of the claim was opened).
+  `statement.md` and `standing_rows.md` are synthesized cuts and cannot be
+  blob-compared; they are taken as supplied.
 - Exact claim scope and convention: the whole statement field of L25 (the
   three-way equivalence for every integer n >= 1 and the certificate-transfer
   corollary), with C, T, Syr, v and odd(n) as defined in that field (restated
@@ -316,7 +316,7 @@ L24's 'k >= 0' matches the statement's 'contains 1'. The attack failed.
 
 ## (e) Dependencies
 
-Premises consumed by the frozen proof, from `standing_rows.md` at `01e88d5a0`:
+Premises consumed by the frozen proof, from `standing_rows.md` as of 2026-09-18:
 
 | id | standing (frozen rows) | consumed by | load-bearing? |
 |---|---|---|---|
@@ -396,12 +396,12 @@ part (e) depends on L24's reading as recorded above.
   matching, was outside the commissioned read set and was not read; coverage
   was judged from the verification page's text alone.
 - The live ledger at filing was not read; (e) uses the frozen
-  `standing_rows.md` at `01e88d5a0` and the assignment's note that L24's grade
-  is pending. Whether L24's row carries a `standing: stale` mark in the full
-  ledger is not visible in the supplied row (the row shows status `proved`,
-  tier `0`).
+  `standing_rows.md` as of 2026-09-18 and the assignment's note that L24's
+  grade is pending. Whether L24's row carries a `standing: stale` mark in the
+  full ledger is not visible in the supplied row (the row shows status
+  `proved`, tier `0`).
 - `statement.md` and `standing_rows.md` are synthesized cuts; their fidelity
-  to the card and to `collatz/standing.md` at `01e88d5a0` is taken on the
+  to the card and to `collatz/standing.md` as of 2026-09-18 is taken on the
   assignment's word (the three committed files were blob-matched).
 - L24's own truth was not audited (outside subject); a one-line sanity
   reading of its statement (well-founded induction on Phi over windows) raised
@@ -418,6 +418,6 @@ part (e) depends on L24's reading as recorded above.
 Fresh context; role and model only (fresh-context session, Claude Fable 5.1);
 read only the extraction, the two law pages named above, and no `tools/`
 content (not needed); no messages received; no delegation; no tree search;
-frozen subject `01e88d5a0` resolves and its three committed files match the
-extraction; the extraction was left as supplied (a transient `__pycache__`
-created by my import-based control driver was removed).
+the frozen subject of 2026-09-18 resolved and its three committed files match
+the extraction; the extraction was left as supplied (a transient
+`__pycache__` created by my import-based control driver was removed).

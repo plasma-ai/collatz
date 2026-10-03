@@ -1,9 +1,9 @@
 ---
 name: theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L24 at subject
-  revision 01e88d5a0 from a frozen extraction: the reviewer's report
-  (verdict refutation-failed; four findings, none load-bearing) with a
+  Independent refutation-charge whole-claim review of L24 as of 2026-09-18
+  from a frozen extraction: the reviewer's report (verdict
+  refutation-failed; four findings, none load-bearing) with a
   structurally distinct independent search leg and six planted controls
   filed as diffs, and the separate grader's grade (PASS; tier 1 asserted,
   tier 2 declined for want of a fidelity audit of Collatz.L24.claim); both
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review
@@ -31,14 +31,15 @@ Collatz.L24.claim.
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/independent_search.py|independent_search.py]]: ...
 
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/planted/_index|planted/]]: The six planted controls of the L24 review (report attack 11), each a
-one- or two-line edit of the frozen evidence/main.py at 01e88d5a0 filed
-as a unified diff: a vacuous conclusion test, the asymmetry filter
-removed, the sign of (b) flipped at the endpoint site only and at both
-sites, the conclusion step cap shortened, and the descent requirement
-removed; five fail the legs the report names and exit 1, and the
-both-sites ascent flip passes all 11 checks, the witness for Finding 1.
+one- or two-line edit of the frozen evidence/main.py as of 2026-09-18
+filed as a unified diff: a vacuous conclusion test, the asymmetry
+filter removed, the sign of (b) flipped at the endpoint site only and
+at both sites, the conclusion step cap shortened, and the descent
+requirement removed; five fail the legs the report names and exit 1,
+and the both-sites ascent flip passes all 11 checks, the witness for
+Finding 1.
 
-[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L24 at 01e88d5a0 by a
+[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L24 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): every proof step re-derived
 with an independent well-founded-induction proof, twelve attacks
 including hand counterexample searches, a soundness and coverage audit
@@ -48,8 +49,7 @@ load-bearing; verdict refutation-failed.
 
 ***
 
-**Subject.** L24 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L24 as of 2026-09-18, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/spine_potential/L24_windowed_descent_schema/_index.md`
 (status proved, tier 0, `depends_on: []`; the card has no Conventions or
@@ -68,7 +68,8 @@ against it (`_proof.md`, `evidence/_index.md` and `evidence/main.py`
 byte-identical; `statement.md` the card's `statement:` field exactly;
 `standing_rows.md` the L24 row), and grepped `tools/` for `L24` (one
 unrelated path string, in a module the reviewer did not read). The
-extraction is not retained, the subject being `git show 01e88d5a0:<path>`.
+extraction is not retained; the subject is the named paths as they stood on
+2026-09-18.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) returned **refutation-failed**: "The statement is true as
@@ -146,13 +147,13 @@ no attack direction and no part of the refutation charge followed from it,
 and Finding 4 derives from the import chain, not from the grep. The grader
 also applied the content test to the excluded card body: the report does
 not mention L25, the Significance paragraph, the earlier unrecorded review
-the Standing paragraph described at `01e88d5a0`, or the Lean file layout
+the Standing paragraph described as of 2026-09-18, or the Lean file layout
 that paragraph named; every fact the report uses about well-foundedness,
 the converse and the Lean declaration name is in `_proof.md` Remarks 1-3 or
 in the standing row. Neither reviewer nor grader wrote anything under the
 worktree or the main checkout.
 
-**Dependency rows.** At `01e88d5a0` (the reviewer's and the grader's
+**Dependency rows.** As of 2026-09-18 (the reviewer's and the grader's
 reading) `collatz/standing.md` read L24 proved, tier 0, lean
 `Collatz.L24.claim`, no stale mark. The proof consumes no claim: the
 statement field, `_proof.md`, `evidence/_index.md` and `evidence/main.py`
@@ -180,16 +181,16 @@ verifier-quotation sentence was checked against the report's verdict
 (refutation-failed) and this grade (PASS; tier 1 asserted; tier 2 declined).
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes; `git diff 01e88d5a0 --` over
-the card folder shows only this card's `tier:` line, `updated:` stamp and
+and `evidence/main.py` are the reviewed bytes; since 2026-09-18 the card
+folder has changed only in this card's `tier:` line, `updated:` stamp and
 body (the Standing paragraph and the Roadmap), the `verify/` row and
 `updated:` stamp in `evidence/_index.md`, and the added `evidence/verify/`
 pages and this folder. No mathematical text changed, and the statement
-field, `_proof.md` and `evidence/main.py` are byte-identical to `01e88d5a0`.
-The grade's non-blocking Findings 2 and 3 (the converse-witness leg's
-docstring and Remark 4's side condition) are not reconciled here; each is an
-edit to a reviewed byte and, when made, is disclosed on the card's standing
-line.
+field, `_proof.md` and `evidence/main.py` are byte-identical to their text
+of 2026-09-18 (still so on 2026-10-02). The grade's non-blocking Findings 2
+and 3 (the converse-witness leg's docstring and Remark 4's side condition)
+are not reconciled here; each is an edit to a reviewed byte and, when made,
+is disclosed on the card's standing line.
 
 **Legs.** `independent_search.py` is the reviewer's independent finite-model
 leg (standard library only; no file read or written): the counts of labeled
@@ -227,23 +228,23 @@ the report's failing legs and counts; P3b `ALL CHECKS PASS (11 checks)`,
 exit 0).
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `01e88d5a0` under the
-full contract: restatement, a checklist with every mode and pattern given a
-verdict, three re-derived weakest steps with an independent direct proof,
-the strongest attack (on the mathematics, the search for a system with
-descent at every window endpoint and an orbit missing t; on the evidence,
-P3b), the dependency reading, and twelve attacks with a runnable independent
-leg. The grade's PASS is the tier-1 acceptance of the whole statement. The
-warrant is the mathematical re-derivation of the proof, an abstract theorem;
-the finite-model searches, the author's and the reviewer's, are base-case
-coverage and cannot certify the infinite case, as Finding 1 makes concrete.
-The record does not audit the Lean declaration `Collatz.L24.claim`, which
-was outside the reviewer's read set; tier 2 stays blocked until an
-independent whole-statement fidelity audit of it is reviewed, graded and
-filed with the non-author clean-checkout Lean gate. The card's Standing
-description of an earlier unrecorded review, its Significance paragraph and
-its citation of L25 were outside the reviewer's read set (the grader read
-the card body).
+review of the statement, proof and author evidence as of 2026-09-18 under
+the full contract: restatement, a checklist with every mode and pattern
+given a verdict, three re-derived weakest steps with an independent direct
+proof, the strongest attack (on the mathematics, the search for a system
+with descent at every window endpoint and an orbit missing t; on the
+evidence, P3b), the dependency reading, and twelve attacks with a runnable
+independent leg. The grade's PASS is the tier-1 acceptance of the whole
+statement. The warrant is the mathematical re-derivation of the proof, an
+abstract theorem; the finite-model searches, the author's and the
+reviewer's, are base-case coverage and cannot certify the infinite case, as
+Finding 1 makes concrete. The record does not audit the Lean declaration
+`Collatz.L24.claim`, which was outside the reviewer's read set; tier 2 stays
+blocked until an independent whole-statement fidelity audit of it is
+reviewed, graded and filed with the non-author clean-checkout Lean gate. The
+card's Standing description of an earlier unrecorded review, its
+Significance paragraph and its citation of L25 were outside the reviewer's
+read set (the grader read the card body).
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended. Inside the texts, only

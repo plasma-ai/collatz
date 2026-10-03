@@ -75,15 +75,15 @@ converse-witness check that the interface is non-vacuous on the charter map.
 **Standing.** Proved at tier 1 by the self-contained argument in
 [_proof.md](_proof.md). The whole statement survived an independent
 fresh-context refutation-charge review of the statement field,
-[_proof.md](_proof.md) and `evidence/main.py` as they stood at revision
-`01e88d5a0` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+[_proof.md](_proof.md) and `evidence/main.py` as they stood on 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**: the statement is true as filed and the supplied proof
 is complete, uses no more than the stated hypotheses, and survives the hand
 and machine counterexample searches), graded **PASS** by a separately
 spawned fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer, who asserted tier 1; the record is retained under
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency reading. The review
 re-derived every proof step and gave an independent direct proof by
 well-founded induction, attacked the definedness of Phi in (b), minimality
@@ -115,8 +115,8 @@ the grader ruled it immaterial by the content test (nothing in the report
 could only have come from it, and no attack direction followed from it),
 and the record's index page states the exposure and the ruling. The
 acceptance applies to the statement field, [_proof.md](_proof.md) and
-`evidence/main.py` as they stand at `01e88d5a0`, which are the current
-text: `git diff 01e88d5a0` on this folder shows only this card's tier line,
+`evidence/main.py` as they stood on 2026-09-18, which are the current
+text: since that date this folder has changed only in this card's tier line,
 `updated:` stamp and body, the `verify/` row and `updated:` stamp in
 `evidence/_index.md` and the added `evidence/verify/` record; the two
 non-blocking repairs the grade leaves to the author (the converse-witness

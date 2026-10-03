@@ -15,10 +15,10 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Frozen subject: commit
-`fefd0171547395d888c6c7c82e43a5f1462ac5a1`.  Components D1--D6 are the
-shell-rendering card and D7--D9 the coordinate-intrinsics card.  These are
-verification notes, not a tier assertion.
+Frozen subject: the two lead cards as they stood on
+2026-07-31.  Components D1--D6 are the shell-rendering card and D7--D9 the
+coordinate-intrinsics card.  These are verification notes, not a tier
+assertion.
 
 ## Full audit-checklist matrix
 

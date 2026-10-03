@@ -2,13 +2,13 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/report
 title: 'L93 (entry sequence realizer, stage 1): refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L93 at 149450573, the text
-  repaired after 715492558, by a fresh-context session (Claude Fable 5.1):
-  twenty-one attacks over sixteen maps including a < 0 and a + b <= 0, a
-  closed-form (V1) route, 21642 realizer items with negative class members
-  and 13 realized landings, and six planted controls each caught; verdict
-  refutation-failed; ten findings, none load-bearing and none a false
-  statement clause.
+  Refutation-charge whole-claim review of L93 as of 2026-09-19, the text
+  repaired after 2026-09-18, by a fresh-context session (Claude Fable
+  5.1): twenty-one attacks over sixteen maps including a < 0 and a + b <=
+  0, a closed-form (V1) route, 21642 realizer items with negative class
+  members and 13 realized landings, and six planted controls each caught;
+  verdict refutation-failed; ten findings, none load-bearing and none a
+  false statement clause.
 tags: []
 sources: []
 created: 2026-09-19T04:30:00Z
@@ -26,11 +26,11 @@ updated: 2026-09-19T04:30:00Z
   assignment text, the frozen extraction, the two law pages, and the shared
   package location (which the evidence turned out not to import); no messages
   received during the review; no delegation; no search outside the read set.
-- **Frozen subject revision:** 149450573 (a read-only checkout of that
-  revision, whose HEAD is
-  `1494505732f2ad072dd0a562aea861ce2a06fffc`, which matches).
+- **Frozen subject:** the paths named below as of 2026-09-19 (a
+  read-only checkout of the repository as it stood on that date, which
+  matches).
 - **Extraction folder read:** a frozen extraction folder in scratch, not
-  filed (the subject is `git show 149450573:<path>`),
+  filed (the subject is each path below as it stood on 2026-09-19),
   containing `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L26_statement.md`, `standing_rows.md`.
 - **Repository-relative paths the extraction was taken from** (as the files
@@ -434,15 +434,15 @@ so the witness refutes a gloss, not a clause.
 
 ## (e) Dependencies
 
-- **L26** (declared; the only `depends_on` row): standing row at 149450573
-  in `standing_rows.md`: status proved, **tier 1**, Lean `Collatz.L26.claim`,
-  no stale mark. Use in the proof: cited for "(B2)" (the affine window form),
-  which is not a clause of L26's statement field; the proof derives the form
-  inline and completely, so L26 is not load-bearing (finding 5). Under (e)
-  it passes at tier 1 in any case. Live-ledger standing at filing: not
-  checked by this reviewer (read set confined to the extraction); the frozen
-  reading is tier 1, and the prospective reading is the same unless the
-  ledger has changed.
+- **L26** (declared; the only `depends_on` row): standing row as of
+  2026-09-19 in `standing_rows.md`: status proved, **tier 1**, Lean
+  `Collatz.L26.claim`, no stale mark. Use in the proof: cited for "(B2)" (the
+  affine window form), which is not a clause of L26's statement field; the
+  proof derives the form inline and completely, so L26 is not load-bearing
+  (finding 5). Under (e) it passes at tier 1 in any case. Live-ledger
+  standing at filing: not checked by this reviewer (read set confined to the
+  extraction); the frozen reading is tier 1, and the prospective reading is
+  the same unless the ledger has changed.
 - **L37, L62** (cited, undeclared): positioning and context only; nothing in
   L93 derives from them. Their standing is not in the extraction (limitation).
   L62's context sentence is discussed in finding 4.
@@ -493,9 +493,9 @@ only the extraction folder, the two law pages and (by inspection of imports,
 not by reading) confirmed `tools/` was unused. No messages were received and
 none sent; no delegation; no search of the repository tree; no excluded
 material (card standing text, other cards, research pages, reviews, grades)
-reached this context. The frozen subject stayed unchanged: the worktree
-resolves to `1494505732f2ad072dd0a562aea861ce2a06fffc` and the extraction
-files are exactly what was read; nothing under the worktree, the main
+reached this context. The frozen subject stayed unchanged: the worktree held
+the repository as it stood on 2026-09-19 and the extraction files are
+exactly what was read; nothing under the worktree, the main
 checkout or the extraction was created, edited or deleted.
 
 Reviewer: fresh-context session, Claude Fable 5.1.

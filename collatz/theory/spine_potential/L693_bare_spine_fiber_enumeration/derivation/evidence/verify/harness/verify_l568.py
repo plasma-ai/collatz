@@ -18,7 +18,7 @@ from pathlib import Path
 
 sys.set_int_max_str_digits(0)
 
-PIN = "30cb19ae82bde6635850e2bb28df26d5979295f3"
+SUBJECT_DATE = "2026-07-31T18:18:40Z"  # the audited subject's date; this instrument reads no repository file
 SPINE = [(3, 2), (5, 3), (8, 5), (19, 12), (27, 17), (46, 29),
          (65, 41), (84, 53), (149, 94)]
 COND = [abs((1 << a) - pow(3, k)) for a, k in SPINE]
@@ -337,7 +337,7 @@ def main() -> int:
     canonical = canonical_census()
     reach = budget_reach()
     result = {
-        "pin": PIN, "arithmetic": "exact Python integers; no float",
+        "subject_date": SUBJECT_DATE, "arithmetic": "exact Python integers; no float",
         "method": "CRT/modular-inverse equations, label residue sets, no dlog table",
         "three_field": coordinate, "base_collision": witness,
         "label_collision_census": collisions, "canonical_offset_census": canonical,

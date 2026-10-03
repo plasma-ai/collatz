@@ -7,7 +7,7 @@ desc: |
   checks, hand re-derivation of the descent step, the two-way threshold
   and Finding 1, reruns of the author evidence, the reviewer's leg and the
   planted controls, and the grader's own exact-arithmetic checks; grade
-  PASS; tier 1 asserted at c4f6a0b77, in force only while L24 and L25
+  PASS; tier 1 asserted as of 2026-09-18, in force only while L24 and L25
   stand at tier at least 1 with no stale mark; tier 2 declined.
 tags: []
 sources: []
@@ -25,10 +25,9 @@ updated: 2026-09-18T13:40:00Z
 - **Report graded:** `report.md` beside this grade
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- **Subject:** L26 (schema v1 reduction) at revision `c4f6a0b77`
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`; a read-only worktree of
-  that revision resolves `HEAD` to it,
-  clean). Paths under `collatz/`: the statement field of
+- **Subject:** L26 (schema v1 reduction) as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, clean).
+  Paths under `collatz/`: the statement field of
   `theory/spine_potential/L26_schema_v1_reduction/_index.md`,
   `theory/spine_potential/L26_schema_v1_reduction/_proof.md`,
   `theory/spine_potential/L26_schema_v1_reduction/evidence/_index.md`,
@@ -39,7 +38,8 @@ updated: 2026-09-18T13:40:00Z
   L24, L25, L26 of `collatz/standing.md`.
 - **Law read:** `wiki/verification.md` (Independence and the assignment;
   Report contract; Grading and claim standing; Audit checklist;
-  Collatz-specific) and `wiki/anatomy.md` "Tiers", both at `c4f6a0b77`.
+  Collatz-specific) and `wiki/anatomy.md` "Tiers", both as of
+  2026-09-18.
 - **Grader code:** `grader_checks.py` beside this grade
   (`python3 grader_checks.py`; prints `grader checks: PASS`, exit 0;
   standard library, exact arithmetic, seeded 1926). The evidence rerun used a
@@ -51,8 +51,8 @@ updated: 2026-09-18T13:40:00Z
 
 ## Tier
 
-**Tier 1 asserted** for the whole statement field of L26 at `c4f6a0b77`.
-This is a refutation-charge whole-claim review with verdict
+**Tier 1 asserted** for the whole statement field of L26 as of
+2026-09-18. This is a refutation-charge whole-claim review with verdict
 refutation-failed and grade PASS, so under `wiki/verification.md`
 ("Independence and the assignment", paragraph 2) this PASS is the tier-1
 acceptance: the card records tier 1 citing this grade and the report, and
@@ -68,12 +68,12 @@ graded and filed with the non-author clean-checkout Lean gate.
 
 Every required part is present and identifiable.
 
-- **Subject block:** reviewer role and model; frozen revision `c4f6a0b77`
-  with the worktree resolution; the extraction folder's exact contents and
-  the repository-relative paths they stand for; the exact claim scope
-  (whole statement field, (C1)–(C5), the conditional conclusion) and the
-  convention `[map: Syr -> C]`; reviewer code location and rerun lines.
-  Present.
+- **Subject block:** reviewer role and model; the frozen subject's date
+  (2026-09-18) with the worktree resolution; the extraction folder's exact
+  contents and the repository-relative paths they stand for; the exact
+  claim scope (whole statement field, (C1)–(C5), the conditional
+  conclusion) and the convention `[map: Syr -> C]`; reviewer code location
+  and rerun lines. Present.
 - **Attacks:** seventeen attacks (A1–A17) with outcomes, including the
   verbatim evidence rerun (A14), planted controls (A15), a search for an
   actual certificate (A13), circularity (A11) and edge cases (A10).
@@ -131,7 +131,7 @@ Finding 1 is derived from (C1)+(C2) alone.
 
 I confirmed the extraction is the frozen subject: `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` in the extraction are
-byte-identical to the worktree files at `c4f6a0b77`; the extracted
+byte-identical to the worktree files as of 2026-09-18; the extracted
 statement field matches the card's `statement:` field; the premise
 statement fields match the L24 and L25 cards; the standing rows match
 `collatz/standing.md`. The reviewer was not the author and no
@@ -225,10 +225,10 @@ of it is retained and that it warrants no tier; the card is tier 0 and
 asserts none. No card sentence claims a ruling that does not exist.
 Conditional shape: the desc, Significance, Honesty paragraph and Roadmap
 all present the conclusion as conditional on a certificate and disclose
-that the instance space is empty. Dependency standing at `c4f6a0b77` in the
-live ledger (`collatz/lemmas.md`, `collatz/standing.md`, the L24 and L25
-cards): L24 proved, tier 1, `depends_on` empty, acceptance in force; L25
-proved, tier 1, its acceptance conditioned on L24 standing at tier >= 1
+that the instance space is empty. Dependency standing as of 2026-09-18 in
+the live ledger (`collatz/lemmas.md`, `collatz/standing.md`, the L24 and
+L25 cards): L24 proved, tier 1, `depends_on` empty, acceptance in force;
+L25 proved, tier 1, its acceptance conditioned on L24 standing at tier >= 1
 with no stale mark, which is met; no `stale` mark on either. L27 is tier 0
 in the live ledger and is cited only in Remarks 2 and 4 as a pointer; the
 proof does not consume it, so no tier-0 load-bearing citation exists.
@@ -240,7 +240,7 @@ refutation-failed is warranted.
 
 1. **Premise standing.** This acceptance is in force only while L24 and
    L25 stand at tier >= 1 with no `stale` mark in the live ledger. Both do
-   at `c4f6a0b77`; L25's own acceptance is conditioned on L24. Should
+   as of 2026-09-18; L25's own acceptance is conditioned on L24. Should
    either later read tier 0 or carry a stale mark, this condition takes
    the acceptance out of force and the card says so; should either be
    refuted or return to open, L26 becomes stale under the standing rules.
@@ -248,14 +248,14 @@ refutation-failed is warranted.
    `collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/verify/`
    with the report, this grade, the reviewer's independent code
    (`independent_checks.py`, `planted_controls.sh`) and the grader's
-   `grader_checks.py`, identified by revision `c4f6a0b77` and the paths
+   `grader_checks.py`, identified by date (2026-09-18) and the paths
    above; scratch-only code does not satisfy the retention requirement.
    Name reviewer and grader by role and model only. Record on the card that
    the reviewer read the frozen extraction and the two law pages and
    nothing else.
 3. **Reviewed bytes.** The acceptance applies to the statement field,
-   `_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stand
-   at `c4f6a0b77`. Finding 2 invites naming rho_c inline in the statement
+   `_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood
+   on 2026-09-18. Finding 2 invites naming rho_c inline in the statement
    field; that is an edit to a reviewed byte and, if made, must reproduce
    (B2)'s definition exactly and be disclosed on the card as an edit made
    after review. Findings 3–5 are non-blocking repairs left to the author,

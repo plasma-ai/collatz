@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent checks for L26 (fresh-context review, c4f6a0b77).
+"""Reviewer's independent checks for L26 (fresh-context review, 2026-09-18).
 
 Routes deliberately differ from evidence/main.py:
   A. (B2) rho by Horner recursion rho_{k+1} = 3 rho_k + 2^{s_k} (not the

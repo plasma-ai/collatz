@@ -1,14 +1,14 @@
 ---
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_2/grade
-title: 'Grade: L93 refutation-charge whole-claim review at 715492558'
+title: 'Grade: L93 refutation-charge whole-claim review as of 2026-09-18T23:06:10Z'
 desc: |
-  Grade of the L93 refutation-charge whole-claim review at subject
-  revision 715492558 by a separately spawned fresh-context session (Claude
-  Fable 5.1): contract and independence checks with the content test,
-  re-derivation of (V1), ENTRY and EXIT, reruns of the author evidence,
-  the reviewer's legs and the five planted controls, and a brute-force
-  check of its own; grade FAIL on the verdict category only, the
-  explicitness side clause ruled refuted-as-stated; no tier asserted;
+  Grade of the L93 refutation-charge whole-claim review as of
+  2026-09-18T23:06:10Z by a separately spawned fresh-context session
+  (Claude Fable 5.1): contract and independence checks with the content
+  test, re-derivation of (V1), ENTRY and EXIT, reruns of the author
+  evidence, the reviewer's legs and the five planted controls, and a
+  brute-force check of its own; grade FAIL on the verdict category only,
+  the explicitness side clause ruled refuted-as-stated; no tier asserted;
   seven conditions.
 tags: []
 sources: []
@@ -16,7 +16,7 @@ created: 2026-09-19T01:30:00Z
 updated: 2026-09-19T01:30:00Z
 ---
 
-# Grade: L93 refutation-charge whole-claim review at 715492558
+# Grade: L93 refutation-charge whole-claim review as of 2026-09-18T23:06:10Z
 
 ***
 
@@ -29,20 +29,20 @@ from the author and from the reviewer; given only this assignment.
   (reviewer: fresh-context session, Claude Fable 5.1; verdict as written:
   **refutation-failed**, with Finding 1 filed as a real minor defect and its
   reading deferred to the grader).
-- **Subject:** revision `715492558`
-  (`7154925586b017329fe7fa3012c1be9f63845c3d`), read in a read-only checkout
-  of that revision, whose HEAD I confirmed is
-  that commit with a clean tree. Paths:
+- **Subject:** the paths below as of 2026-09-18T23:06:10Z, read in a
+  read-only checkout of the repository as it stood on that date, with a
+  clean tree. Paths:
   `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md`
   (`statement:` field, Conventions paragraph, the two Scope paragraphs),
   `.../_proof.md`, `.../evidence/_index.md`, `.../evidence/main.py`, the L26
   statement field and L26's row of `collatz/standing.md`.
 - **Extraction fidelity (grader's check):** the extraction's statement text,
   Conventions paragraph and both Scope paragraphs are byte-identical to the
-  card's front matter and body at 715492558; `_proof.md` and `evidence/main.py`
-  in the extraction are byte-identical to the worktree files; the extraction's
-  evidence index is the card's with the `verify/` sentence cut, which is the
-  contract's cut. `depends_on: [L26]`, `tier: 0` at the revision.
+  card's front matter and body as of 2026-09-18T23:06:10Z; `_proof.md` and
+  `evidence/main.py` in the extraction are byte-identical to the worktree
+  files; the extraction's evidence index is the card's with the `verify/`
+  sentence cut, which is the contract's cut. `depends_on: [L26]`, `tier: 0` at
+  the revision.
 - **Grader's own check:** brute-force route (no closed form, no lifting;
   exact `Fraction` arithmetic; `v2(0)` reported as `None`), at
   `grader_check.py` beside this grade in the record folder
@@ -64,10 +64,10 @@ that sentence, and the contract says a disproof of the frozen statement takes
 the verdict word **refuted-as-stated**. The warranted verdict for this cycle is
 therefore **refuted-as-stated on one side clause** (the explicitness clause's
 "the depths ... explicit integers"), with Lemma V and every load-bearing
-realizer clause surviving. That is the same standing the prior cycle at
-`4b32b39b7` recorded for its side clauses, and the corpus's frozen-statement
-rule (recorded on the card) does not let a grade both require a repair and
-grant a tier to the repaired text.
+realizer clause surviving. That is the same standing the prior cycle as of
+2026-09-18T14:25:53Z recorded for its side clauses, and the corpus's
+frozen-statement rule (recorded on the card) does not let a grade both require
+a repair and grant a tier to the repaired text.
 
 ## Tier: none asserted
 
@@ -92,7 +92,7 @@ Every required part is present and identifiable in the report:
 - (b) Checklist verdicts: an explicit verdict on all seven canonical failure
   modes, all twelve named patterns, the Collatz-specific 2-adic conjugacy
   item, and the two neighboring disciplines. I matched them item by item
-  against `wiki/verification.md` at 715492558; none is silent.
+  against `wiki/verification.md` as of 2026-09-18T23:06:10Z; none is silent.
 - (c) Weakest steps: three re-derived ((V1) induction step; transfer of (V1)
   to the 2-adic point `x_W`; the (V3) exactness at interior entries and
   exits).
@@ -132,9 +132,10 @@ Every required part is present and identifiable in the report:
 - The quoted L37/L62 statement fields reached the reviewer as assignment
   text; the contract allows the assignment to carry claim statements, and the
   reviewer treated both as undeclared and consumed nowhere.
-- The frozen subject stayed unchanged: worktree HEAD is `715492558`; the L93
-  folder is unchanged between `715492558` and the live main-checkout HEAD
-  `0a8196263` (`git diff --stat` empty).
+- The frozen subject stayed unchanged: the worktree held the repository as
+  it stood on 2026-09-18T23:06:10Z; the L93 folder is unchanged between
+  2026-09-18T23:06:10Z and the live main checkout's state of 2026-09-19
+  (`git diff --stat` empty).
 - The `tools/core/dyadic.py` fact the report relies on is as stated: `v2`
   raises `ValueError` on zero, "the valuation is infinite" (lines 15-27).
 
@@ -213,8 +214,9 @@ Ruling on the two sentences Finding 1 names:
   repair.
 
 Dependency standing (grader's live check): L26 reads `proved`, tier 1, Lean
-`Collatz.L26.claim`, no stale mark, both in the frozen row at 715492558 and in
-the live ledger of the main checkout at `0a8196263`. The proof cites L26 only
+`Collatz.L26.claim`, no stale mark, both in the frozen row as of
+2026-09-18T23:06:10Z and in the live ledger of the main checkout of the
+repository as it stood on 2026-09-19. The proof cites L26 only
 for the affine window form, which it derives inline for general odd `(a, b)`;
 either reading of (e) passes. L37 (tier 0) and L62 (tier 0) are cited as
 terminology and context and consumed by no step; not (e) citations. Part (e)
@@ -283,10 +285,10 @@ grade PASS, no tier asserted; the retained record at
    consumer reads the explicitness clause; no stale mark is warranted. The
    integrator confirms this from statement and proof sites as well as
    `depends_on`.
-6. Dependency reading at filing: L26 `proved`, tier 1, no stale mark at
-   715492558 and at `0a8196263`; consumed for a fact the proof derives inline,
-   so `depends_on: [L26]` may stay as attribution or be dropped under the open
-   Roadmap item without affecting (e).
+6. Dependency reading at filing: L26 `proved`, tier 1, no stale mark as of
+   2026-09-18T23:06:10Z and as of 2026-09-19; consumed for a fact the proof
+   derives inline, so `depends_on: [L26]` may stay as attribution or be
+   dropped under the open Roadmap item without affecting (e).
 7. The reviewer's informational Findings 2-8 (L26 attribution only; L37/L62
    undeclared and unconsumed; "expanding" idle for the depth clauses; the gap
    paragraph silent on a first letter below `v_1`; depth range not pinned to

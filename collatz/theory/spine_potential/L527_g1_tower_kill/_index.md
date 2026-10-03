@@ -139,12 +139,12 @@ mathematics lives in the tower-descent corpus it names]].
   [[research/spine_potential/g1_tower_kill_l527/doors/unexplored_leads_realization/_index|unexplored_leads_realization]].
 
 L577 has independent verification at tier 1; L579 reads tier 1 on the record
-filed under its `evidence/verify/refutation_review/` (lowered at
-d27d5376c for want of a retained record, it read tier 0 through 44a692135;
-at a9fa24a6a it read tier 1); L578 reads tier 0 (author-recorded: no report
-or grade of the pass it went through is retained under its `evidence/verify/`;
-at a9fa24a6a it read tier 1).
-L428 remains open; the divergent-side composition is still a mathematical
+filed under its `evidence/verify/refutation_review/` (lowered on
+2026-09-18T01:58:31Z for want of a retained record, it read tier 0 through
+2026-09-18T05:42:56Z; as of 2026-09-18T00:26:09Z it read tier 1); L578 reads
+tier 0 (author-recorded: no report or grade of the pass it went through is
+retained under its `evidence/verify/`; as of 2026-09-18T00:26:09Z it read tier
+1). L428 remains open; the divergent-side composition is still a mathematical
 obligation.
 
 **Next:**

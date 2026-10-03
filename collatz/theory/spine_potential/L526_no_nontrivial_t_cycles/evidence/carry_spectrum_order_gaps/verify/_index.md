@@ -2,8 +2,8 @@
 name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify
 desc: |
   The fresh-context four-claim batch verification of the ladder/corner
-  assignment, adopted whole: the reviewer's report of record at pin
-  d4dcc55e, the batch record, and the four independent keeper legs
+  assignment, adopted whole: the reviewer's report of record as of
+  2026-07-31, the batch record, and the four independent keeper legs
   with their planted controls — Subject 1's refutation-failed leg for the
   universal-prefix ladder, and the legs reproducing the three narrow
   refuted-as-stated verdicts (2-adic depth wall Theorem 5(iii), theta
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify
@@ -19,7 +19,7 @@ updated: 2026-09-17T13:24:44Z
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/_index|..]]
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/README|README]]: Batch record for the fresh-context four-claim batch review of the
-ladder/corner batch (frozen pin d4dcc55e): the four verdicts, the
+ladder/corner batch (frozen on 2026-07-31): the four verdicts, the
 page each is carried on, the adopted keeper legs and their planted
 controls, and the provenance of the adoption.
 
@@ -38,9 +38,10 @@ and prints the odd depth-45 witness pair. Four planted controls,
 detected under python3 and python3 -O alike.
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|report]]: The batch reviewer's four-claim report of record over the
-ladder/corner batch at pin d4dcc55e — Subject 1 (universal-prefix carry
-ladder) refutation-failed, Subjects 2-4 refuted-as-stated at named
-clauses only — adopted whole beside its four keeper legs.
+ladder/corner batch as of 2026-07-31T23:52:51Z — Subject 1
+(universal-prefix carry ladder) refutation-failed, Subjects 2-4
+refuted-as-stated at named clauses only — adopted whole beside its four
+keeper legs.
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/theta_phase_certificate/_index|theta_phase_certificate/]]: Subject 3's adopted keeper leg and its rerun page: the disjoint exact
 leg that generates the 57 residues geometrically, enumerates all

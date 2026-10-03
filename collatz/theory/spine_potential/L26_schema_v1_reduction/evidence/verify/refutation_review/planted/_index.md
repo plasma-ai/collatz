@@ -2,12 +2,13 @@
 name: theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/planted
 desc: |
   The seven planted controls of the L26 review (report attack A15), each
-  a one-line edit of the frozen evidence/main.py at c4f6a0b77 filed as a
-  unified diff: the (B2) offset exponent off by one, the (B1) boundary
-  moved, the +1 dropped from the stall-guard leg and from the checker's
-  N** guard, floor for ceil in N_c, the (C3) endpoint check removed, and
-  the coefficient sign flipped; five exit 1, the boundary mutation hangs,
-  and the checker-guard mutation passes, the witness for Finding 3.
+  a one-line edit of the frozen evidence/main.py as of 2026-09-18 filed
+  as a unified diff: the (B2) offset exponent off by one, the (B1)
+  boundary moved, the +1 dropped from the stall-guard leg and from the
+  checker's N** guard, floor for ceil in N_c, the (C3) endpoint check
+  removed, and the coefficient sign flipped; five exit 1, the boundary
+  mutation hangs, and the checker-guard mutation passes, the witness for
+  Finding 3.
 tags: []
 sources: []
 created: 2026-09-18T13:40:00Z
@@ -36,20 +37,21 @@ updated: 2026-09-18T13:40:00Z
 
 The seven planted controls are the reviewer's (report attack A15 and
 Finding 3; grade section 3, "Reviewer legs rerun"): one-line `sed` edits of
-the author evidence `evidence/main.py` as frozen at `c4f6a0b77`, generated
+the author evidence `evidence/main.py` as frozen on 2026-09-18, generated
 by `planted_controls.sh` in the parent folder and run without arguments,
 which is the harness's full mode. Each `.patch` is the unified diff of the
 reviewer's mutated copy against the frozen file, so that the control is
 reconstructed rather than stored as a second copy of the harness; the
 reviewer retained no run logs, and the failing legs and exit codes are
 recorded in the report and the grade. The frozen `evidence/main.py` is
-unchanged at this filing (`git diff c4f6a0b77 -- <path>` empty), so a
-patch applies to the current file as well. The harness imports only the
-standard library, so no `PYTHONPATH` is needed. To reconstruct and run one
-control, from a scratch directory with the repository root as `$ROOT`:
+unchanged at this filing (byte-identical to its text of 2026-09-18, and
+still so on 2026-10-02), so a patch applies to the current file as well.
+The harness imports only the standard library, so no `PYTHONPATH` is
+needed. To reconstruct and run one control, from a scratch directory with
+the repository root as `$ROOT`:
 
 ```sh
-git -C "$ROOT" show c4f6a0b77:collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py > main.py
+cp "$ROOT"/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py main.py
 patch main.py < "$ROOT"/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/planted/coeff_sign.patch
 timeout 20 python3 main.py
 ```
@@ -59,8 +61,8 @@ defect it plants. Running `sh planted_controls.sh` from the parent folder
 regenerates all seven copies from the frozen file into a scratch folder and
 runs them in order, but stops at the hanging second mutation unless each
 run is wrapped in a timeout; the lines above are the complete rerun. The
-edit and the outcome of each control, with `main.py` line numbers at
-`c4f6a0b77`:
+edit and the outcome of each control, with `main.py` line numbers as of
+2026-09-18:
 
 - `rho_offbyone`: in `affine_data` (line 87) the (B2) offset term uses
   2^{s_i} in place of 2^{s_{i-1}}; the B2 leg fails at once
@@ -106,4 +108,4 @@ all seven), and run once with Python 3.13 under a 20-second timeout with
 the outcome listed; `planted_controls.sh` in its filed form, with each run
 wrapped in the same timeout, regenerated the same seven copies byte for
 byte. The diffs were produced at filing from the reviewer's copies against
-`git show c4f6a0b77:<path>`, each a one-line change.
+`evidence/main.py` as it stood on 2026-09-18, each a one-line change.

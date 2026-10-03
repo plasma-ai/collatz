@@ -1,12 +1,12 @@
 ---
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/mutants
 desc: |
-  L93's six planted controls at 149450573, each a one-line unified diff of
-  the frozen evidence main.py beside the capture of its full-mode run: the
-  connector c = v_1, "realizes exactly" weakened to "at least", the
-  periodic-point numerator's power of 2, the interior formula plus one,
-  the sign in depth, and the realizer legs pointed at (3, -1); all six
-  caught (exit 1), as the report and the grade state.
+  L93's six planted controls as of 2026-09-19, each a one-line unified
+  diff of the frozen evidence main.py beside the capture of its full-mode
+  run: the connector c = v_1, "realizes exactly" weakened to "at least",
+  the periodic-point numerator's power of 2, the interior formula plus
+  one, the sign in depth, and the realizer legs pointed at (3, -1); all
+  six caught (exit 1), as the report and the grade state.
 tags: []
 sources: []
 created: 2026-09-19T04:30:00Z
@@ -45,29 +45,30 @@ updated: 2026-09-19T04:30:00Z
 
 The six planted controls of the report's attack 19 (grade section 3, the
 reviewer's planted controls rerun), filed as one-line unified diffs against the
-author evidence `evidence/main.py` as frozen at `149450573`, each beside the
+author evidence `evidence/main.py` as frozen on 2026-09-19, each beside the
 capture of its full-mode run. The reviewer ran them through
 `planted_controls.py` beside this folder as mutated copies `mutant_<name>.py` of
 `main.py`, each one string substitution, in full mode (no flag); each `.patch`
 is the `diff -u` of the frozen file against the reviewer's copy (headers
 `--- a/main.py`, `+++ b/main.py`), one hunk changing one line, so that the
 control is reconstructed rather than stored as a second copy of the harness. The
-patches' base is the frozen file, `git show 149450573:<path>`, not the `main.py`
+patches' base is the frozen file, `main.py` as it stood on 2026-09-19 (retained
+under the card's `evidence/assets/frozen_subject_2/`), not the `main.py`
 corrected by the grade's condition 3 at this filing, whose docstring alone
-differs: the six hunks lie outside the docstring, and the driver substitutes
-strings, not line numbers, so the filed driver runs unaffected against the live
-file. The harness imports only `sys` and `itertools`, so no `PYTHONPATH` is
-needed. To reconstruct and run one control, in an empty scratch folder with the
-repository root as `$ROOT`:
+differs: the six hunks lie outside the docstring, and the driver
+substitutes strings, not line numbers, so the filed driver runs unaffected
+against the live file. The harness imports only `sys` and `itertools`, so no
+`PYTHONPATH` is needed. To reconstruct and run one control, in an empty scratch
+folder with the repository root as `$ROOT`:
 
 ```sh
-git -C "$ROOT" show 149450573:collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py > connector_c_eq_v1.py
+cp "$ROOT"/collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/assets/frozen_subject_2/collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/main.py connector_c_eq_v1.py
 patch connector_c_eq_v1.py < "$ROOT"/collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_3/mutants/connector_c_eq_v1.patch
 PYTHONDONTWRITEBYTECODE=1 python3 connector_c_eq_v1.py
 ```
 
-The edit and the outcome of each control, with `main.py` line numbers at
-`149450573`:
+The edit and the outcome of each control, with `main.py` line numbers as
+of 2026-09-19:
 
 | Control | Edit (line of `main.py`) | Full mode |
 |---|---|---|
@@ -94,8 +95,7 @@ lines' work-folder prefix is written `<work folder>/`, the copies having been
 named `mutant_<name>.py`. Against the captures made when the record was staged
 under the system Python 3.13.12, each differs only in its caret marker lines
 (the interpreter's rendering of the failing expression), every text line and
-assertion message identical, as the `715492558` filing observed of its controls.
-Each patch was produced at staging by
-`diff -u --label a/main.py --label b/main.py` of `git show 149450573:<path>` of
-`main.py` against the reviewer's copy and differs from the frozen file in the
-one line tabled.
+assertion message identical, as the `refutation_review_2/` filing observed of
+its controls. Each patch was produced at staging by `diff -u --label a/main.py
+--label b/main.py` of `main.py` as it stood on 2026-09-19 against the reviewer's
+copy and differs from the frozen file in the one line tabled.

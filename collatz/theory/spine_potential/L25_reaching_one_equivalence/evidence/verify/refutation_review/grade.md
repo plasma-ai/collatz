@@ -7,7 +7,7 @@ desc: |
   checks, the grader's own re-derivation of the micro-claim and the odd
   case of (i)=>(ii) with a symbolic 2-adic spot-check, reruns of the
   author evidence and both reviewer legs; grade PASS, tier 1 asserted for
-  L25 at 01e88d5a0, in force only while L24 stands at tier at least 1
+  L25 as of 2026-09-18, in force only while L24 stands at tier at least 1
   with no stale mark and L24's acceptance is filed first, with filing
   conditions.
 tags: []
@@ -24,8 +24,7 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; given only this assignment.
 
 - Subject: L25 (reaching-one equivalence across C, T, Syr, with the
-  certificate-transfer corollary), frozen at revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), paths
+  certificate-transfer corollary), frozen on 2026-09-18, paths
   `collatz/theory/spine_potential/L25_reaching_one_equivalence/_index.md`
   (statement field), `_proof.md`, `evidence/_index.md`, `evidence/main.py`;
   premise statement field of
@@ -37,12 +36,12 @@ Distinct from the author and from the reviewer; given only this assignment.
   refutation-failed).
 - Law read: `wiki/verification.md` (Independence and the assignment; Report
   contract; Grading and claim standing; Audit checklist; Collatz-specific)
-  and `wiki/anatomy.md` section `## Tiers`, both at `01e88d5a0`.
+  and `wiki/anatomy.md` section `## Tiers`, both as of 2026-09-18.
 
 ## Grade: PASS
 
-Tier asserted: **tier 1** for the whole statement field of L25 at
-`01e88d5a0`, in force under the condition in 'Dependency reading' below.
+Tier asserted: **tier 1** for the whole statement field of L25 as of
+2026-09-18, in force under the condition in 'Dependency reading' below.
 This PASS is the tier-1 acceptance under the verification contract; the card
 records the tier citing this grade and asserts none of its own.
 
@@ -71,8 +70,8 @@ Every required part is present and identifiable:
 - (d) Strongest attack: two routes on the micro-claim and a secondary
   quantifier attack, each with why it failed. Present.
 - (e) Dependencies: table of consumed rows (L24 only), load-bearing scope
-  (corollary only), reading used (frozen rows at `01e88d5a0`) and both the
-  current and prospective readings, as the contract requires when a
+  (corollary only), reading used (frozen rows as of 2026-09-18) and both
+  the current and prospective readings, as the contract requires when a
   dependency's grade is pending. Present.
 - Numbered findings (six, each with severity and load-bearing flag); verdict
   written in full as refutation-failed; limitations; independence facts
@@ -80,20 +79,20 @@ Every required part is present and identifiable:
 
 Assignment check: the frozen statement, proof and evidence name no claim id
 other than L24 (confirmed by reading them); the assignment omitted no consumed
-row. The extraction's three committed files blob-match
-`git ls-tree 01e88d5a0` (MATCH for `_proof.md`, `evidence/_index.md`,
+row. The extraction's three committed files blob-match the tree as it stood
+on 2026-09-18 (MATCH for `_proof.md`, `evidence/_index.md`,
 `evidence/main.py`); the `statement.md` and `premises/L24_statement.md` cuts
 equal the two cards' `statement:` fields verbatim; `standing_rows.md` equals
-the L24 and L25 rows of `collatz/standing.md` at `01e88d5a0`. Subject defect:
-none.
+the L24 and L25 rows of `collatz/standing.md` as of 2026-09-18. Subject
+defect: none.
 
 ## 2. Independence check
 
 - The report identifies the reviewer by role and model only.
 - Disclosed read set: the six extraction files, `wiki/verification.md`, and
   `wiki/anatomy.md` lines 280-322 (`## Tiers`; confirmed those are the
-  section's bounds at `01e88d5a0`). `tools/` not opened (the evidence imports
-  only `sys`; confirmed). No tree search, no messages, no delegation.
+  section's bounds as of 2026-09-18). `tools/` not opened (the evidence
+  imports only `sys`; confirmed). No tree search, no messages, no delegation.
 - Content test: nothing in the report could only have come from excluded
   material. The card's Standing text describes an earlier unretained review
   ('precision repairs', 'identity fuzzing', 'high-valuation corner family'),
@@ -146,8 +145,8 @@ Reruns from the frozen worktree and the reviewer's scratch:
 
 - Author evidence, verbatim line
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py`
-  from the claim's `evidence/` at `01e88d5a0`: exit 0, BOUND 200000, 3.4 s;
-  `--quick`: exit 0, BOUND 20000, 0.34 s. Python 3.13.12. Matches the
+  from the claim's `evidence/` as of 2026-09-18: exit 0, BOUND 200000, 3.4
+  s; `--quick`: exit 0, BOUND 20000, 0.34 s. Python 3.13.12. Matches the
   docstring's stated bounds and runtimes and the report's rerun record.
 - Reviewer's `independent_leg.py 1000000`: exit 0, `independent leg:
   PASS for n <= 1000000`, 35.3 s. Its route differs structurally from
@@ -177,9 +176,9 @@ Verifier-quotation check (grader's, not the blind reviewer's): the card's
 Standing paragraph describes an earlier review as unretained and warranting
 no tier, and asserts tier 0; that is a disclosure, not a quotation of a
 retained ruling, and it does not overstate. The `lean:` field
-`Collatz.L25.claim` exists in `lean/Manifest.json` at `01e88d5a0` with parts
-`equivalenceCT`, `equivalenceTSyr`, `transferT`, `transferSyr`; the axiom
-audit was not rerun here and is not needed for a tier-1 grade.
+`Collatz.L25.claim` exists in `lean/Manifest.json` as of 2026-09-18 with
+parts `equivalenceCT`, `equivalenceTSyr`, `transferT`, `transferSyr`; the
+axiom audit was not rerun here and is not needed for a tier-1 grade.
 
 Verdict warranted: the claimed proof of the whole statement field survived
 the commissioned attacks; refutation-failed is correct.
@@ -187,7 +186,7 @@ the commissioned attacks; refutation-failed is correct.
 ## 4. Dependency reading (part (e))
 
 Consumed rows: L24 only, load-bearing for the corollary and for nothing else
-(the three equivalences cite no claim). In the live ledger at `01e88d5a0`
+(the three equivalences cite no claim). In the live ledger as of 2026-09-18
 L24 stands at status proved, tier 0, no stale mark. L24 is under
 refutation-charge review in the same wave; its report (verdict
 refutation-failed, no premises consumed) is written but its grade is not yet
@@ -221,7 +220,7 @@ conditional on L24's standing and is governed by that condition:
    legs; a scratch-only copy does not satisfy the recomputation requirement).
    The filed copies must cite the retained repository paths, not the scratch
    paths (which carry a session identifier), and must keep the subject
-   revision `01e88d5a0`, the paths, scope, dates and verdict.
+   date (2026-09-18), the paths, scope, dates and verdict.
 3. The card's Standing paragraph names the reviewer and the grader by role
    and model only, cites this grade for the tier, and asserts no tier of its
    own. The evidence index carries no sentence recounting this review that

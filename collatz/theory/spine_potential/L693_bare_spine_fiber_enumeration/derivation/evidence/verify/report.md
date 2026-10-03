@@ -33,8 +33,8 @@ C5--C7 survived the attacks below.
 ## Header block
 
 - **Verifier:** an independent, fresh-context non-author.
-- **Frozen commit:**
-  `30cb19ae82bde6635850e2bb28df26d5979295f3`.
+- **Frozen subject:** the paths named below as they stood on
+  2026-07-31T18:18:40Z.
 - **Frozen archive root:** a sealed artifact directory populated only by
   `git archive` from the pinned commit; every audited path below is
   repo-relative inside that archive.
@@ -55,8 +55,7 @@ C5--C7 survived the attacks below.
   `routes/imprimitive_telescope/_index.md` under the same L568 tree.
 - **Method and dependency surfaces:** the independent verification contract
   and the committed ledger. The ledger copy used by the audit is
-  `math/lemmas.md` as committed at
-  `d8e58f9a6c02708797f62a2584f65ac9c843ca52`.
+  `math/lemmas.md` as it stood on 2026-07-31T20:00:00Z.
 - **Author rerun substitution:** each L315 command was verbatim except that
   `--root` was set to the frozen archive root above, rather than to a working
   tree.  This is required by the sealed-artifact rule and changes no argument
@@ -71,8 +70,8 @@ C5--C7 survived the attacks below.
 ## Independence
 
 The independent verifier used a fresh context and extracted both subject
-trees and the eight admitted supporting pages only by scoped `git archive` at
-`30cb19ae82bde6635850e2bb28df26d5979295f3`. No author working tree, private
+trees and the eight admitted supporting pages only by scoped `git archive` of
+the tree as it stood on 2026-07-31T18:18:40Z. No author working tree, private
 reasoning, or messages were read. No upstream subject changes entered the
 audit context.
 

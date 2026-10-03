@@ -13,17 +13,17 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Landed at `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` (eight modules,
-as landed at commit `0c557eaa` — the byte set fixed at the author's own
+as landed on 2026-07-31T12:00:15Z — the byte set fixed at the author's own
 adjudication step, whose comment-only delta from the canonical set is
 machine-proven elaboration-invisible). The corresponding declaration is
 `Collatz.L683.claim`; attaching that declaration alone warrants no tier.
 
-The author record refers to commit `830b9788`; its checks covered both the
-canonical and comment-corrected byte sets. Re-run `lake build` and
-`lake exe audit --check` against the retained Lean files rather than relying
-on cached gate results. Statement correspondence was examined through three
-independent blind transcriptions from the row (the kernel author's, the
-attack-inherited probes, and the author's review-step probe
+The author record refers to the tree of 2026-07-31T09:23:20Z; its checks
+covered both the canonical and comment-corrected byte sets. Re-run `lake
+build` and `lake exe audit --check` against the retained Lean files rather
+than relying on cached gate results. Statement correspondence was examined
+through three independent blind transcriptions from the row (the kernel
+author's, the attack-inherited probes, and the author's review-step probe
 `ReviewProbe706.lean`, adopted into this record beside this note — claim
 inhabits the transcription and `statement` equals it by kernel `rfl`); seven
 negative controls across four contexts, each failing with the printed

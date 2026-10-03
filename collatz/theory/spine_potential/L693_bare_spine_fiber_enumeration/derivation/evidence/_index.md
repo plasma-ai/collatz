@@ -56,3 +56,9 @@ sides of every advertised comparison are computed independently
 (`independent_check.py` shares no code with `main.py`; the translate
 interval side never reads the lift filter; the band test is checked against
 direct division).
+
+`assets/frozen_subject/` retains the keyhole-ladder-rigidity `evidence/main.py`
+as it stood on 2026-07-31T18:18:40Z, at its historical path
+`math/spine_potential/L315_reaching_one_iff_kills/leads/keyhole_ladder_rigidity/evidence/main.py`
+inside the folder: the frozen input of the `verify/harness/` instruments, which
+read it as their `--artifact-root`.

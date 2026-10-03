@@ -5,8 +5,9 @@
 # is stated in the echo line.
 #
 # Filed form: the repository root is taken from this file's own location,
-# the source is the frozen evidence at the subject revision c4f6a0b77
-# (`git show`), and the mutated copies go to $W, a scratch folder outside
+# the source is the card's evidence/main.py copied from the tree
+# (byte-identical to the frozen evidence of 2026-09-18, checked on
+# 2026-10-02), and the mutated copies go to $W, a scratch folder outside
 # the repository (a fresh temporary directory unless W is set). The
 # window_boundary mutation hangs by design; run this script under a
 # timeout. BSD sed (`sed -i ''`), as the reviewer ran it.
@@ -14,8 +15,8 @@ set -u
 ROOT=$(cd "$(dirname "$0")/../../../../../../.." && pwd)
 W="${W:-$(mktemp -d)}"
 mkdir -p "$W"
-SRC="$W/main_frozen_c4f6a0b77.py"
-git -C "$ROOT" show c4f6a0b77:collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py > "$SRC"
+SRC="$W/main_frozen.py"
+cp "$ROOT/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py" "$SRC"
 
 run() {
   name="$1"; expect="$2"; shift 2

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:47:30Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L24_windowed_descent_schema/evidence
@@ -19,9 +19,9 @@ updated: 2026-09-18T12:01:23Z
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/main.py|main.py]]: ...
 
 [[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/_index|verify/]]: Independent verification records for L24: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at
-01e88d5a0 (verdict refutation-failed; grade PASS, tier 1 asserted, tier
-2 declined for want of a fidelity audit of Collatz.L24.claim); the
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 (verdict refutation-failed; grade PASS, tier 1 asserted,
+tier 2 declined for want of a fidelity audit of Collatz.L24.claim); the
 record L24's tier 1 cites.
 
 ***

@@ -17,9 +17,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This independent harness attacks the two lead cards frozen at commit
-`fefd0171547395d888c6c7c82e43a5f1462ac5a1`.  It does not import or execute
-author code.
+This independent harness attacks the two lead cards frozen on
+2026-07-31.  It does not import or execute author code.
 
 ## Exact rerun
 

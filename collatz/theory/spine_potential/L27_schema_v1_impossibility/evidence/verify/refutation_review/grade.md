@@ -7,8 +7,8 @@ desc: |
   checks, a materiality ruling (immaterial) on the reviewer's one
   disclosed automated notice, re-derivation of (D2)/(D3), the forced class
   and the (i) threshold, reruns of the evidence, attacks and controls, and
-  the grader's own checks; grade PASS; tier 1 asserted at 4b32b39b7, in
-  force while L26 stands at tier at least 1 with no stale mark; tier 2
+  the grader's own checks; grade PASS; tier 1 asserted as of 2026-09-18,
+  in force while L26 stands at tier at least 1 with no stale mark; tier 2
   declined.
 tags: []
 sources: []
@@ -26,16 +26,16 @@ updated: 2026-09-18T21:05:00Z
 - **Report graded:** `report.md` beside this grade
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- **Subject:** L27 (schema v1 impossibility) frozen at revision `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read at a read-only
-  worktree of that revision, which resolves to that commit with a clean
-  status. Repository-relative subject paths:
+- **Subject:** L27 (schema v1 impossibility) frozen on
+  2026-09-18T14:25:53Z, read at a read-only worktree of the repository as
+  it stood on that date, with a clean status. Repository-relative subject
+  paths:
   `collatz/theory/spine_potential/L27_schema_v1_impossibility/_index.md`
   (the `statement:` field and the scope paragraph "What is killed,
   exactly"), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`; premise statement fields of L26 (declared), L25
   and L28 (undeclared proof-cited rows) and their `collatz/standing.md`
-  rows at `4b32b39b7`.
+  rows as of 2026-09-18T14:25:53Z.
 - **Grader's own materials:** `grader_checks.py` beside this grade
   (exact-arithmetic spot checks with primitives different from both the
   author's and the reviewer's; `python3 grader_checks.py`, exit 0, ~2 s).
@@ -51,12 +51,12 @@ warranted by what I re-derived and reran myself.
 **Tier 1.** This is a refutation-charge whole-claim review with verdict
 refutation-failed and grade PASS, so under `wiki/verification.md`
 ("Grading and claim standing") this PASS is the tier-1 acceptance of the
-whole statement field of L27 as it stands at `4b32b39b7`. The card records
-the tier citing this grade and asserts none of its own.
+whole statement field of L27 as it stood on 2026-09-18T14:25:53Z. The card
+records the tier citing this grade and asserts none of its own.
 
-**Tier 2 declined.** No Lean declaration for L27 exists in the tree at
-`4b32b39b7` (the standing row's `lean` column is empty), so no kernel
-proof and no fidelity audit are in question.
+**Tier 2 declined.** No Lean declaration for L27 exists in the tree as
+of 2026-09-18T14:25:53Z (the standing row's `lean` column is empty),
+so no kernel proof and no fidelity audit are in question.
 
 ## (1) Contract check -- every required part present
 
@@ -74,7 +74,7 @@ proof and no fidelity audit are in question.
 | (b) Checklist verdicts, item by item | yes | 20 bullets: the seven canonical modes, the twelve named patterns, and the Collatz-specific 2-adic conjugacy item; inapplicable modes marked explicitly |
 | (c) Weakest steps re-derived | yes | three steps: (D2), the (ii) forced class, the (i) threshold |
 | (d) Strongest attack and why it failed | yes | random-partition and avoidance certificate search |
-| (e) Dependency standing with the reading used | yes | table of L26, L25, L28 at `4b32b39b7`, frozen reading plus prospective reading, grader asked to apply the live reading |
+| (e) Dependency standing with the reading used | yes | table of L26, L25, L28 as of 2026-09-18T14:25:53Z, frozen reading plus prospective reading, grader asked to apply the live reading |
 | Verdict spelled in full | yes | "**refutation-failed.**" |
 | Limitations | yes | six items |
 | Independence facts | yes | closing section and subject block |
@@ -114,10 +114,10 @@ I reran it: exit 0, all 16 checks pass.
   (below) and it agrees. No content could only have come from excluded
   material.
 - **Subject unchanged.** I diffed the extraction's `_proof.md`,
-  `evidence/main.py` and `evidence/_index.md` against the worktree at
-  `4b32b39b7`: identical. The extraction's `statement.md` reproduces the
-  card's `statement:` field, `depends_on`, and the scope paragraph
-  verbatim.
+  `evidence/main.py` and `evidence/_index.md` against the worktree of
+  the repository as it stood on 2026-09-18T14:25:53Z: identical. The
+  extraction's `statement.md` reproduces the card's `statement:` field,
+  `depends_on`, and the scope paragraph verbatim.
 - **Assignment defect check (consumed rows).** The proof page cites L25
   (conventions), L26 ((B1)/(B2), (C1)-(C5)) and L28 (a scope remark). All
   three rows were supplied. L24 is not cited. No omitted consumed row.
@@ -209,10 +209,10 @@ eventual-decrease obligation with a (C3)-like depth condition is violated
 on the all-ones class by (i) is correct (members of -1 mod 2^d with
 L <= d - 1 and d - L >= tau satisfy t >= L + max(tau, 1)). Finding 4 (the
 "..." placeholder in `evidence/_index.md`): cosmetic; I confirmed it is
-present at `4b32b39b7`. Finding 5 (termination of `determined_window`
-rests on its `v >= d` guard): an observation about the harness, not the
-claim. None affects the truth of the statement or the validity of the
-proof.
+present as of 2026-09-18T14:25:53Z. Finding 5 (termination of
+`determined_window` rests on its `v >= d` guard): an observation about the
+harness, not the claim. None affects the truth of the statement or the
+validity of the proof.
 
 **Nothing missed that I could find.** I looked for a real defect the
 review did not cover: the tau = 0 and tau = 1 cases of (i), the depth-1
@@ -225,26 +225,26 @@ class at (C2) and is consistent with L27's kill at (C4)). All hold.
 
 ## (e) Dependency reading applied at filing
 
-The live ledger at the main checkout's HEAD `13fd3be16`
-(`collatz/standing.md`): L24 proved, tier 1, `Collatz.L24.claim`; L25
-proved, tier 1, `Collatz.L25.claim`; L26 proved, tier 1,
-`Collatz.L26.claim`; no `stale` mark on any of their cards. L26's own
-acceptance is conditioned on L24 and L25 standing at tier at least 1
-with no stale mark; both do. So the sole load-bearing premise L26
-satisfies (e) at filing, and the reviewer's frozen and prospective
-readings coincide with the live one. L25 (tier 1) and L28 (tier 0) are
-not (e) citations. `git diff --stat 4b32b39b7 13fd3be16 --
-collatz/theory/spine_potential/L27_schema_v1_impossibility tools/` is
-empty: the accepted bytes are the current text.
+The live ledger at the main checkout as it stood on
+2026-09-18T19:46:23Z (`collatz/standing.md`): L24 proved, tier 1,
+`Collatz.L24.claim`; L25 proved, tier 1, `Collatz.L25.claim`; L26
+proved, tier 1, `Collatz.L26.claim`; no `stale` mark on any of their
+cards. L26's own acceptance is conditioned on L24 and L25 standing at
+tier at least 1 with no stale mark; both do. So the sole load-bearing
+premise L26 satisfies (e) at filing, and the reviewer's frozen and
+prospective readings coincide with the live one. L25 (tier 1) and L28
+(tier 0) are not (e) citations. The L27 folder and `tools/` were
+unchanged between the trees as they stood on 2026-09-18T14:25:53Z and
+on 2026-09-18T19:46:23Z: the accepted bytes are the current text.
 
 ## Conditions
 
 1. **Scope of the acceptance.** It covers the `statement:` field of L27
    with its scope paragraph, `_proof.md`, `evidence/_index.md` and
-   `evidence/main.py` as they stand at `4b32b39b7`. Any later edit to a
-   reviewed byte is disclosed on the card's standing line; the four
-   non-blocking repairs the review leaves to the author (Findings 1-4)
-   are such edits if made.
+   `evidence/main.py` as they stood on 2026-09-18T14:25:53Z. Any later
+   edit to a reviewed byte is disclosed on the card's standing line;
+   the four non-blocking repairs the review leaves to the author
+   (Findings 1-4) are such edits if made.
 2. **In force while** L26 stands at tier at least 1 with no `stale` mark
    in the live ledger (which in turn requires L24 and L25 to do so, per
    L26's filed acceptance). Should L26 later read tier 0 or carry a stale
@@ -255,7 +255,7 @@ empty: the accepted bytes are the current text.
    `collatz/theory/spine_potential/L27_schema_v1_impossibility/evidence/verify/`
    retains this grade, the report, the reviewer's `attacks.py`,
    `planted_controls.py` and the controls, and my `grader_checks.py`,
-   identified by revision `4b32b39b7` and repository-relative paths, with
+   identified by date (2026-09-18T14:25:53Z) and repository-relative paths, with
    no per-file hashes. The scripts carry absolute scratch and worktree
    paths in their rerun lines and constants; mechanical path maintenance
    that makes them runnable from the repository is permitted provided

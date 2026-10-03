@@ -1,4 +1,4 @@
-"""Grader's independent spot-check for L93 at 715492558.
+"""Grader's independent spot-check for L93 as of 2026-09-18.
 
 Route: brute-force realization (no closed form, no lifting) over all odd
 residues mod 2^{e+1}; exact Fractions for x_W; v2(0) reported as None.

@@ -2,7 +2,7 @@
 name: theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review/report
 title: "Independent review of L26 (schema v1 reduction) — refutation charge"
 desc: |
-  Refutation-charge whole-claim review of L26 at c4f6a0b77 by a
+  Refutation-charge whole-claim review of L26 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): seventeen attacks including
   re-derivation of (B1)/(B2), the (C2) reading, the two-way (C4)
   threshold, the discretized descent with its stall guard and the L24 and
@@ -25,11 +25,10 @@ updated: 2026-09-18T13:40:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1.
 - **Charge:** refutation-charge whole-claim review of L26's statement field
   and proof, with the author evidence.
-- **Frozen subject revision:** `c4f6a0b77` (a read-only worktree of that
-  revision resolves `HEAD` to
-  `c4f6a0b771395d71e2b878808c0170387a44842f`, clean).
-- **Extraction folder read:** the frozen extraction of L26 at `c4f6a0b77`
-  (a scratch folder outside the repository, not filed),
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, clean).
+- **Extraction folder read:** the frozen extraction of L26 as of
+  2026-09-18 (a scratch folder outside the repository, not filed),
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L24_statement.md`,
   `premises/L25_statement.md`, `standing_rows.md`.
@@ -43,7 +42,7 @@ updated: 2026-09-18T13:40:00Z
     `evidence/main.py`;
   - statement fields of `theory/spine_potential/L24_windowed_descent_schema/_index.md`
     and `theory/spine_potential/L25_reaching_one_equivalence/_index.md`;
-  - rows L24, L25, L26 of `collatz/standing.md` at c4f6a0b77.
+  - rows L24, L25, L26 of `collatz/standing.md` as of 2026-09-18.
 - **Law pages read (read-only worktree):** `wiki/verification.md` (whole)
   and `wiki/anatomy.md` section "Tiers".
 - **`tools/`:** not read. `evidence/main.py` imports only `sys` and
@@ -291,8 +290,8 @@ descent branch. No gap survives.
 
 ## (e) Dependencies
 
-Dependency standing read from `standing_rows.md` at c4f6a0b77 (the frozen
-extraction; I did not open the live ledger — see Limitations):
+Dependency standing read from `standing_rows.md` as of 2026-09-18 (the
+frozen extraction; I did not open the live ledger — see Limitations):
 
 | Claim | Status | Tier | Role in L26's proof | Uses more than the statement? |
 |-------|--------|------|---------------------|-------------------------------|
@@ -330,8 +329,9 @@ proof.
   the emptiness L27 is credited with follows from (C1)+(C2) alone, which
   bears on Remark 2's framing but not on L26's correctness.
 - I did not open the live ledger. Dependency standing is reported from
-  `standing_rows.md` at c4f6a0b77; the grader or integrator must confirm
-  L24 and L25 still stand at tier 1 without a `stale` mark at filing.
+  `standing_rows.md` as of 2026-09-18; the grader or integrator must
+  confirm L24 and L25 still stand at tier 1 without a `stale` mark at
+  filing.
 - The card's own Standing, Status, History and Roadmap text and its tier
   field are outside the subject; whether the card presents the conclusion
   as anything other than conditional, and whether it discloses the
@@ -355,8 +355,9 @@ proof.
   repository commands were `git rev-parse HEAD`, `git status --short`,
   `wc`, `grep -n '^## '` on `wiki/anatomy.md`, and `sed`/`awk` prints of
   the two law pages).
-- The frozen subject stayed unchanged: the worktree resolves c4f6a0b77
-  as `HEAD` with a clean status, and the extraction files are what I read.
+- The frozen subject stayed unchanged: the worktree was the repository as
+  it stood on 2026-09-18, with a clean status, and the extraction files
+  are what I read.
 - No messages received or sent; no delegation to other agents; no
   interactive commands. Nothing was written outside a scratch folder
   outside the repository and the reviewer's own output file.

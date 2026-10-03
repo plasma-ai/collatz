@@ -2,13 +2,13 @@
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review/grade
 title: Grade of the L93 whole-claim refutation review
 desc: |
-  Grade of the L93 refutation-charge whole-claim review at subject
-  revision 4b32b39b7 by a separately spawned fresh-context session
-  (Claude Fable 5.1): contract and independence checks with the content
-  test, reruns of the author evidence and the reviewer's code, the
-  grader's own re-derivation of (V1), the entry and exit clauses and both
-  refuting witnesses; grade PASS on a verdict of refuted-as-stated, no
-  tier asserted, five filing conditions.
+  Grade of the L93 refutation-charge whole-claim review as of 2026-09-18
+  by a separately spawned fresh-context session (Claude Fable 5.1):
+  contract and independence checks with the content test, reruns of the
+  author evidence and the reviewer's code, the grader's own re-derivation
+  of (V1), the entry and exit clauses and both refuting witnesses; grade
+  PASS on a verdict of refuted-as-stated, no tier asserted, five filing
+  conditions.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
@@ -24,10 +24,10 @@ updated: 2026-09-18T21:00:00Z
 - **Report graded:** `report.md` in this record folder (reviewer:
   fresh-context session, Claude Fable 5.1; verdict **refuted-as-stated**,
   confined to two side clauses).
-- **Subject:** revision `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), confirmed as HEAD of the
-  read-only worktree; `git diff 4b32b39b7 HEAD` on the subject paths is empty.
-  Paths: `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md`
+- **Subject:** the paths below as of 2026-09-18, read in a read-only worktree
+  of the repository as it stood on that date (the subject paths unchanged at
+  grading). Paths:
+  `collatz/theory/spine_potential/L93_entry_sequence_realizer/_index.md`
   (statement field, Conventions, "The infinite boundary", "Scope honesty"),
   `.../L93_entry_sequence_realizer/_proof.md`,
   `.../L93_entry_sequence_realizer/evidence/_index.md`,
@@ -86,7 +86,7 @@ Every required part is present and identifiable:
 - The report discloses its read set: the extraction folder, `tools/`, and
   the two law pages. `grep -rn L93 tools/` returns nothing, so `tools/`
   carried no subject material. No `evidence/verify/` folder exists under
-  L93 at `4b32b39b7`, so no prior record could have been read there.
+  L93 as of 2026-09-18, so no prior record could have been read there.
 - The extraction's `_proof.md`, `evidence/main.py` and `evidence/_index.md`
   are byte-identical to the subject files (`diff` empty); `statement.md`
   matches the card's statement field, Conventions, infinite-boundary and
@@ -164,7 +164,7 @@ different from the reviewer's closed form):
    `(3,-7)`) reproduce in the reviewer's output and by hand.
 
 Dependency standing at grading (live ledger, `collatz/lemmas.md` and
-`collatz/standing.md` at `4b32b39b7`): L26 proved, tier 1,
+`collatz/standing.md` as of 2026-09-18): L26 proved, tier 1,
 `Collatz.L26.claim`, no stale mark -- unchanged from the frozen rows. L37
 proved, tier 0 -- cited as terminology only, not consumed; not an (e)
 citation. No tier-0 load-bearing citation. The reviewer's request that the
@@ -226,8 +226,8 @@ reconciled at filing (condition 3).
    restrict the L26 citation to what L26 states.
 3. File this record under
    `collatz/theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/`
-   citing revision `4b32b39b7`, the paths above, the report and this grade,
-   with verdict **refuted-as-stated** on the frozen statement's side
+   citing the subject date (2026-09-18), the paths above, the report and this
+   grade, with verdict **refuted-as-stated** on the frozen statement's side
    clauses and the surviving-fragment analysis preserved; reconcile the
    Standing paragraph (the "scoped exactly" sentence) and the Roadmap's
    tier-1 item in the same change. Status and tier are corrected to what

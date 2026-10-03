@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-17T08:53:05Z
+updated: 2026-10-03T01:54:24Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps
@@ -64,8 +64,8 @@ live corner target and the cap, so the one-sided window shape at
 every live target is completion-blind.
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/_index|verify/]]: The fresh-context four-claim batch verification of the ladder/corner
-assignment, adopted whole: the reviewer's report of record at pin
-d4dcc55e, the batch record, and the four independent keeper legs
+assignment, adopted whole: the reviewer's report of record as of
+2026-07-31, the batch record, and the four independent keeper legs
 with their planted controls — Subject 1's refutation-failed leg for the
 universal-prefix ladder, and the legs reproducing the three narrow
 refuted-as-stated verdicts (2-adic depth wall Theorem 5(iii), theta

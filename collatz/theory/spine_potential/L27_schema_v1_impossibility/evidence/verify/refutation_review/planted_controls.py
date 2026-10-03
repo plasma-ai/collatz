@@ -7,8 +7,9 @@ runs the copy in --quick mode under a timeout. A real leg must FAIL
 decoration for the planted mutation. A timeout is reported as such.
 
 Filed form: the repository root is derived from this file's own
-location; the source copied is the frozen evidence at 4b32b39b7, taken
-with `git show`; the mutated copies are written to a temporary
+location; the source copied is the card's evidence/main.py, read from the
+tree (byte-identical to the frozen evidence of 2026-09-18, checked on
+2026-10-02); the mutated copies are written to a temporary
 directory unless $W names one; and each copy runs with PYTHONPATH set
 to the repository root, so it imports the repository's own tools
 package. The controls, their anchors, the timeout and the expectation
@@ -23,13 +24,12 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, *(['..'] * 7)))
-FROZEN = ('4b32b39b7:collatz/theory/spine_potential/'
-          'L27_schema_v1_impossibility/evidence/main.py')
+FROZEN = os.path.join(ROOT, 'collatz/theory/spine_potential/',
+                      'L27_schema_v1_impossibility/evidence/main.py')
 WORK = os.environ.get('W') or tempfile.mkdtemp(prefix='l27_controls_')
 TOOLS = ROOT
 os.makedirs(WORK, exist_ok=True)
-SRC = subprocess.run(['git', '-C', ROOT, 'show', FROZEN],
-                     capture_output=True, text=True, check=True).stdout
+SRC = open(FROZEN).read()
 
 CONTROLS = [
     ('C0 unmodified copy (must pass)', None, None, 0),

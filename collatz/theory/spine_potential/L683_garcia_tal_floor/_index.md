@@ -62,14 +62,13 @@ import record:
 (i) The named kernel declaration `Collatz.L683.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide) —
 the eight modules under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`.
-(ii) An isolated fresh-context non-author fidelity reviewer, auditing at
-pinned commit `7840f2ce30cbd07cdf88029c005e29590e612c18` (the 2026-07-31
-subject), returned **fidelity-confirmed** — the declaration's type renders
-the complete ledger statement whole (positive universal domain, exact
-shortcut map, actual-clock divergence, both reciprocal-series
-conclusions, quantifier order and constants), with no material
-omission, weakening, strengthening, undisclosed convention, or hidden
-definitional vacuity; the full audit report is adopted at
+(ii) An isolated fresh-context non-author fidelity reviewer, auditing the
+subject as it stood on 2026-07-31, returned **fidelity-confirmed** — the
+declaration's type renders the complete ledger statement whole (positive
+universal domain, exact shortcut map, actual-clock divergence, both
+reciprocal-series conclusions, quantifier order and constants), with no
+material omission, weakening, strengthening, undisclosed convention, or
+hidden definitional vacuity; the full audit report is adopted at
 `evidence/verify/fidelity_report.md`, and the report itself says it
 changes no tier. The four author-record defects that report names are
 stale-locator/historical-rerun genre on the kernel lane's staging
