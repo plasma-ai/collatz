@@ -2,7 +2,7 @@
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2
 desc: |
   Second refutation-charge whole-claim review of L115, of the repaired
-  statement at subject revision 609646933: the reviewer's report (verdict
+  statement as of 2026-09-18T02:48:12Z: the reviewer's report (verdict
   refutation-failed; six findings, none a counterexample or an unsupported
   load-bearing step) with three runnable legs, and the separate grader's
   grade (WITHHELD on contract part (e) alone, L47, L497 and L498 reading
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T03:45:00Z
-updated: 2026-09-18T03:45:00Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2
@@ -32,7 +32,7 @@ statement-surface repairs required before any tier.
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/indep_windows.py|indep_windows.py]]: ...
 
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/report|report]]: Second refutation-charge whole-claim review of L115 at revision 609646933
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/report|report]]: Second refutation-charge whole-claim review of L115 as of 2026-09-18
 (the repaired statement) by a fresh-context session (Claude Fable 5.1):
 seventeen attacks on the fragment ledger, the block family, the sixteen
 certificate cells, the repaired chaining step, the anti-coverage chain and
@@ -42,10 +42,9 @@ load-bearing step, contract part (e) reported unsatisfied.
 
 ***
 
-**Subject.** L115 at revision `609646933`
-(`6096469339748d5a4bae81663bde29cdd4dd3b2b`), the statement with clause (ii)
-repaired, read from a read-only worktree of that revision. Paths read: the
-whole `statement:` field of
+**Subject.** L115 as of 2026-09-18T02:48:12Z, the statement with clause (ii)
+repaired, read from a read-only worktree of the repository as it stood on
+that date. Paths read: the whole `statement:` field of
 `collatz/theory/models_computation/L115_bounded_excess_fragments/_index.md`
 (lines 15 to 94, parts (i) to (v)) with the card's Conventions paragraph
 (lines 142 to 161) and its `depends_on`, the subject (the card's other
@@ -116,45 +115,47 @@ is a consumed row for the class-level clauses and joins the part (e) failure;
 the reviewer read only its statement field and re-derived the bijection, so
 the report's mathematics does not depend on it.
 
-**Dependency rows.** The report read `collatz/standing.md` at `609646933`:
-L47, L115, L497 and L498 all `proved`, tier 0, no stale mark on any row. The
-grader read the same rows there and in the live ledger at `cf5c9132f` and
-found the L115 folder and the three premise cards unchanged between the two
-revisions. Load-bearing consumption, from the frozen proof: (ii) consumes
-L497(i), the block superset; (iii) consumes L497(iii), the floor, and L498(b)
-with its isolating interval; the class-level readings of (i) and (iv) consume
-L47(iii). At this filing the live ledger reads all three at tier 0.
+**Dependency rows.** The report read `collatz/standing.md` as of
+2026-09-18T02:48:12Z: L47, L115, L497 and L498 all `proved`, tier 0, no stale
+mark on any row. The grader read the same rows there and in the live ledger
+as of 2026-09-18T02:57:59Z and found the L115 folder and the three premise
+cards unchanged between the two revisions. Load-bearing consumption, from the
+frozen proof: (ii) consumes L497(i), the block superset; (iii) consumes
+L497(iii), the floor, and L498(b) with its isolating interval; the
+class-level readings of (i) and (iv) consume L47(iii). At this filing the
+live ledger reads all three at tier 0.
 
 **Surface repairs and standing.** The grade's second condition names three
 statement-surface repairs required before any tier on this statement, each a
 statement edit that refreezes it (Findings 1 to 3). All three are made at this
-filing, so the statement this record reviewed is the one at `609646933`,
-before them: clause (ii)'s parenthetical now reads "recorded passing
-certificates from the evidence's threshold ladder"; clause (iii) says that
-`g_(j-1)(0)` is the excess-0 entry of the untruncated cocycle's vector at
-level j - 1; and L47 joins `depends_on` beside L497 and L498, the statement
-naming it as the cocycle's definitional source and the proof consuming its
-local Terras bijection. Clause (iii) also now opens "(m = 3 only; conditional
-on the two inputs named below)", the explicit conditionality Finding 4 asked
-for. The grade's third condition, an evidence-coverage recommendation (adopt
-a conclusion test for (ii), of which `indep_bounds.py` is one, and note on
-the card that `--quick` does not recompute the window certificates), is not
-acted on at this filing. The repaired statement is again a new frozen
-statement that this record does not warrant at any tier: the card stays
-`status: proved`, author-recorded (tier 0), and tier 1 needs L47, L497 and
-L498 at tier 1 and a fresh refutation-charge review of the statement as it
-now stands.
+filing, so the statement this record reviewed is the one as of
+2026-09-18T02:48:12Z, before them: clause (ii)'s parenthetical now reads
+"recorded passing certificates from the evidence's threshold ladder"; clause
+(iii) says that `g_(j-1)(0)` is the excess-0 entry of the untruncated
+cocycle's vector at level j - 1; and L47 joins `depends_on` beside L497 and
+L498, the statement naming it as the cocycle's definitional source and the
+proof consuming its local Terras bijection. Clause (iii) also now opens "(m =
+3 only; conditional on the two inputs named below)", the explicit
+conditionality Finding 4 asked for. The grade's third condition, an
+evidence-coverage recommendation (adopt a conclusion test for (ii), of which
+`indep_bounds.py` is one, and note on the card that `--quick` does not
+recompute the window certificates), is not acted on at this filing. The
+repaired statement is again a new frozen statement that this record does not
+warrant at any tier: the card stays `status: proved`, author-recorded (tier
+0), and tier 1 needs L47, L497 and L498 at tier 1 and a fresh
+refutation-charge review of the statement as it now stands.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at `609646933`,
-under the full report contract: restatement, checklist, three re-derived
-weakest steps, the strongest attack (the repaired range of (ii) and its
-boundary), the dependency reading, seventeen named attacks including planted
-controls on scratch copies of the evidence. It does not review the statement
-as repaired at this filing, nor L497, L498 or L47, whose statements were read
-as stated and whose inequalities were sanity-checked only to k = 4000 on the
-reviewer's own cocycle; (iii)'s existence clause was verified as an argument
-and not instantiated numerically; and it asserts no tier.
+review of the statement, proof and author evidence as written on
+2026-09-18T02:48:12Z, under the full report contract: restatement, checklist,
+three re-derived weakest steps, the strongest attack (the repaired range of
+(ii) and its boundary), the dependency reading, seventeen named attacks
+including planted controls on scratch copies of the evidence. It does not
+review the statement as repaired at this filing, nor L497, L498 or L47, whose
+statements were read as stated and whose inequalities were sanity-checked
+only to k = 4000 on the reviewer's own cocycle; (iii)'s existence clause was
+verified as an argument and not instantiated numerically; and it asserts no
+tier.
 
 **Legs.** `indep_small.py` (the report's leg A) is the reviewer's own
 small-horizon implementation, exact integers and `Fraction` only: the
@@ -187,10 +188,10 @@ Each prints one `[ok]` line per check and ends `LEG A: ALL PASS` (26 checks),
 `LEG B: ALL PASS` (25) or `LEG C: ALL PASS` (25), exit 0; a failed check
 prints `[FAIL]` and the leg exits 1. At this filing all three ran from this
 folder with Python 3.12 and exited 0, in about 33 s, 22 s and 157 s; leg B
-read the worktree's `evidence/util/fragments.py`, unchanged since `609646933`
-(`git diff 609646933 -- <path>` empty), and no leg reads the repaired card.
-The planted controls the report's Appendix D describes were one-edit scratch
-copies of the frozen `evidence/` and are not filed.
+read the worktree's `evidence/util/fragments.py`, unchanged since
+2026-09-18T02:48:12Z (still so on 2026-10-02), and no leg reads the repaired
+card. The planted controls the report's Appendix D describes were one-edit
+scratch copies of the frozen `evidence/` and are not filed.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended; inside the texts the review

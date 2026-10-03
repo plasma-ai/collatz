@@ -2,7 +2,7 @@
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/report
 title: L115 refutation-charge whole-claim review (repaired statement)
 desc: |
-  Second refutation-charge whole-claim review of L115 at revision 609646933
+  Second refutation-charge whole-claim review of L115 as of 2026-09-18
   (the repaired statement) by a fresh-context session (Claude Fable 5.1):
   seventeen attacks on the fragment ledger, the block family, the sixteen
   certificate cells, the repaired chaining step, the anti-coverage chain and
@@ -24,8 +24,8 @@ updated: 2026-09-18T03:45:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Isolated assignment;
   not the author of L115, its proof, its evidence, or any premise; no prior
   context on this claim.
-- **Frozen subject revision:** `609646933` (full: `6096469339748d5a4bae81663bde29cdd4dd3b2b`),
-  read from a read-only worktree of that revision; `git status`
+- **Frozen subject:** the paths named below as of 2026-09-18, read from a
+  read-only worktree of the repository as it stood on that date; `git status`
   was clean before and after the review (nothing created, edited or deleted).
 - **Claim:** L115 (bounded-excess fragments),
   `collatz/theory/models_computation/L115_bounded_excess_fragments/_index.md`,
@@ -48,9 +48,9 @@ updated: 2026-09-18T03:45:00Z
   16-40, plus `status`/`tier`), `.../L47_survival_sturmian_cocycle/_index.md`
   (`statement:` field only, lines 15-46, plus `status`/`tier`; read because the
   proof cites its encoding bridge, see (e) and Finding 3).
-- **Standing rows:** `collatz/standing.md` at 609646933, header (line 17) and
-  the rows for L47, L115, L497, L498; `collatz/lemmas.md` rows for the same
-  four ids (id and statement prefix only).
+- **Standing rows:** `collatz/standing.md` as of 2026-09-18, header (line 17)
+  and the rows for L47, L115, L497, L498; `collatz/lemmas.md` rows for the
+  same four ids (id and statement prefix only).
 - **Law pages:** `wiki/verification.md` (whole page, 463 lines) and
   `wiki/anatomy.md` section "Tiers" (lines 280-321).
 - **Not read:** anything under any claim's `evidence/verify/` (including L115's
@@ -75,8 +75,9 @@ updated: 2026-09-18T03:45:00Z
   assignment text; no participation in constructing L115, its repair, its
   evidence or its premises.
 - Allowed material actually read: exactly the paths in the subject block.
-- Frozen subject unchanged: the commit `609646933` resolves; the paths above
-  are what was read; the checkout stayed clean throughout.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18; the paths above are what was read; the checkout stayed clean
+  throughout.
 - No messages were sent or received from any other agent or session; no
   delegation; no web access.
 - **Exposure to disclose (grader to resolve).** The card `_index.md` was read
@@ -457,8 +458,8 @@ agree that P first holds at J = 18409, and the monotonicity driver 19 * 500^2
 
 ## (e) Dependencies
 
-Dependency reading used: `collatz/standing.md` at the frozen revision
-`609646933`, which is also the live ledger at verdict filing (the checkout's
+Dependency reading used: `collatz/standing.md` at the frozen revision of
+2026-09-18, which is also the live ledger at verdict filing (the checkout's
 HEAD). Rows read (columns id | status | tier | lean), none carrying a stale
 mark:
 

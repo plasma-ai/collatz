@@ -2,12 +2,12 @@
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/mut
 desc: |
   The nine mutation probes of the L68 review as unified diffs against the
-  frozen evidence/util/ndk.py at 4b32b39b7, each changing one line -- the
-  rho recurrence's sign, the dead sink dropped, the step's sign, the ray
-  start off by one, the DP drift test made non-strict, the hash-consing
-  default, the affine sibling offset doubled, the piece bound U off by
-  one, and first-dip levels relabeled in classify_residue -- with the
-  runner that reconstructs and runs them.
+  frozen evidence/util/ndk.py as of 2026-09-18, each changing one line --
+  the rho recurrence's sign, the dead sink dropped, the step's sign, the
+  ray start off by one, the DP drift test made non-strict, the
+  hash-consing default, the affine sibling offset doubled, the piece
+  bound U off by one, and first-dip levels relabeled in classify_residue
+  -- with the runner that reconstructs and runs them.
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
@@ -41,19 +41,22 @@ updated: 2026-09-18T22:10:39Z
 ***
 
 The nine mutation probes of the report's Attack 11, filed as unified diffs
-against the frozen author evidence at `4b32b39b7` rather than as the mutated
-copies the reviewer ran. Each `M<n>_<name>.patch` changes one line of
-`evidence/util/ndk.py`; the reviewer's recorded full-mode outcomes are in
+against the frozen author evidence as of 2026-09-18 rather than as the
+mutated copies the reviewer ran. Each `M<n>_<name>.patch` changes one line
+of `evidence/util/ndk.py`; the reviewer's recorded full-mode outcomes are in
 `mutations_out.txt` in the parent folder, one summary line per probe with
-its exit code and the `[FAIL]` lines. To reconstruct a probe, in an empty
-folder inside a clone:
+its exit code and the `[FAIL]` lines. The frozen `main.py`, `util/dfa.py`
+and `util/ndk.py` of that date are retained under the card's
+`evidence/assets/frozen_subject/` at their repository paths (the committed
+`main.py` and `util/ndk.py` carry the repair of 2026-09-19). To reconstruct
+a probe, in an empty folder inside a clone:
 
 ```sh
-E=collatz/theory/models_computation/L68_congruence_covering_partition/evidence
+F=<repository root>/collatz/theory/models_computation/L68_congruence_covering_partition/evidence/assets/frozen_subject/collatz/theory/models_computation/L68_congruence_covering_partition/evidence
 mkdir util
-git show 4b32b39b7:$E/main.py > main.py
-git show 4b32b39b7:$E/util/dfa.py > util/dfa.py
-git show 4b32b39b7:$E/util/ndk.py > util/ndk.py
+cp $F/main.py main.py
+cp $F/util/dfa.py util/dfa.py
+cp $F/util/ndk.py util/ndk.py
 patch -p1 < <record folder>/mut/M1_rho_sign.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 ```
@@ -61,8 +64,8 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 `main.py` imports `tools` from the repository root, which is what
 `PYTHONPATH` supplies; the repository's `.venv` has what `tools` needs.
 `run_mutations.py` here does the same for all nine probes: it copies the
-three files from the tree into a temporary folder (or the evidence folder
-given as its first argument), applies each mutation from
+three files from the retained copy into a temporary folder (or from the
+evidence folder given as its first argument), applies each mutation from
 its own list, runs full mode with the repository root on `PYTHONPATH`, and
 prints one line per probe with the exit code and the failing check lines:
 

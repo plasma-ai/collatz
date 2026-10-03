@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent reviewer legs for L68 (fresh-context review, subject 5d7790ed9).
+"""Independent reviewer legs for L68 (fresh-context review, subject 2026-09-19).
 
 Structurally different from the author's evidence:
   * layer-1 classification by DIRECT per-residue orbit simulation of every
@@ -25,7 +25,7 @@ import numpy as np
 # The author's evidence folder, located from this file's own place in the
 # record folder <card>/evidence/verify/refutation_review_2/. At review
 # time this constant named a frozen extraction of the same bytes in scratch;
-# the folder it names now is byte-identical to `git show 5d7790ed9:<path>`
+# the folder it names now is byte-identical to the frozen text of 2026-09-19
 # for util/ndk.py at filing. Only the author-comparison legs import from it.
 EXTRACTION = str(Path(__file__).resolve().parents[2])
 sys.path.insert(0, EXTRACTION)

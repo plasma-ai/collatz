@@ -1,4 +1,4 @@
-"""Grader's independent spot-check for L115 at c031baa02.
+"""Grader's independent spot-check for L115 as of 2026-09-18.
 
 Written from the statement and proof text only (no import of the
 evidence builders). Exact integer arithmetic throughout.

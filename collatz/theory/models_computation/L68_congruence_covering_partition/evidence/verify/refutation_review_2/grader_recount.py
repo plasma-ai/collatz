@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader's independent recount for the L68 grade (subject 5d7790ed9).
+"""Grader's independent recount for the L68 grade (subject 2026-09-19).
 
 Direct orbit simulation of representatives and members only, written
 from the statement's definitions: no affine bookkeeping, no rho

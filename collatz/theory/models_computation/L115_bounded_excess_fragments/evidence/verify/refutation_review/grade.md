@@ -26,7 +26,7 @@ from the author and from the reviewer; given only this grading assignment.
   `collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refuted-as-stated**).
-- **Subject:** revision `a9fa24a6a` (`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`),
+- **Subject:** the tree as it stood on 2026-09-18,
   `collatz/theory/models_computation/L115_bounded_excess_fragments/`
   (`_index.md` statement and convention block, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `evidence/util/fragments.py`), read from a read-only
@@ -66,7 +66,7 @@ from the author and from the reviewer; given only this grading assignment.
   collapse, the gate). Present.
 - (d) Strongest attack with exact witness (m = 3, L = 512, E = 2,
   num/den = 3, k = 1) and the strongest failed attack. Present.
-- (e) Dependency standing read from `collatz/standing.md` at `a9fa24a6a`,
+- (e) Dependency standing read from `collatz/standing.md` as of 2026-09-18,
   identical to the live HEAD at filing; L497 tier 1, L498 tier 0, L47 tier 0;
   no stale marks on any of the four rows. Present.
 - Attacks (14 listed, including planted controls and harness blind spots),
@@ -140,7 +140,7 @@ arithmetic; exit 0):
    exact, confined to the quantifier range num/den > 2, and reaches no
    certified instance and not part (iii) (which uses only num/den < 19/10).
 2. **Finding 2, the (iii) inputs and L498's standing (tier-bearing).**
-   `collatz/standing.md` at `a9fa24a6a` (= live HEAD): L498 proved, tier 0;
+   `collatz/standing.md` as of 2026-09-18 (= live HEAD): L498 proved, tier 0;
    L497 proved, tier 1; neither stale. L115's proof of (iii) needs the upper
    decay `N_3(k)/2^k <= (483/500)^k`, which only L498(b)/(c) supplies (L497's
    own statement says "Lower bound only on this row; the upper bound is
@@ -199,7 +199,7 @@ the record warrants, not left as an unqualified "proved".
 ## Conditions for integration
 
 1. Record on the L115 card, citing this grade and the report by path and the
-   subject by revision `a9fa24a6a`: clause (ii)'s upper implication is
+   subject by date (2026-09-18): clause (ii)'s upper implication is
    **refuted-as-stated** over num/den > 2 with the exact witness (m = 3,
    L = 512, E = 2, num/den = 3, k = 1: hypothesis holds, S_2(1) = 1 >
    3 (2/3)^512); parts (i), (iii) (as an argument from L497 and L498), (iv),

@@ -1,8 +1,8 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_2/grade
-title: 'L68 grade: refutation-charge whole-claim review at subject revision 5d7790ed9'
+title: 'L68 grade: refutation-charge whole-claim review as of 2026-09-19T01:16:09Z'
 desc: |
-  Grade of the L68 refutation-charge review at 5d7790ed9 by a separately
+  Grade of the L68 refutation-charge review of 2026-09-19 by a separately
   spawned fresh-context session: contract and independence checks with the
   content test on one disclosed exposure, ruled immaterial; the extraction
   byte-compared with the frozen revision; reruns of the author evidence and
@@ -15,7 +15,7 @@ created: 2026-09-19T03:00:00Z
 updated: 2026-09-19T03:00:00Z
 ---
 
-# L68 grade: refutation-charge whole-claim review at subject revision 5d7790ed9
+# L68 grade: refutation-charge whole-claim review as of 2026-09-19T01:16:09Z
 
 ***
 
@@ -27,8 +27,7 @@ from the author and from the reviewer; given only this grading assignment.
   (read at grading time as the reviewer's scratch copy, filed here with
   path maintenance; reviewer: fresh-context session, Claude Fable 5.1;
   verdict **refutation-failed**).
-- Subject: commit `5d7790ed9`
-  (`5d7790ed97c5b01f43d33fa9afa53f561fc55331`), paths under
+- Subject: the tree as it stood on 2026-09-19T01:16:09Z, paths under
   `collatz/theory/models_computation/L68_congruence_covering_partition/`:
   `_index.md` (`statement:` field and the `**Conventions.**` paragraph),
   `_proof.md`, `evidence/_index.md` (standard cut), `evidence/main.py`,
@@ -79,12 +78,13 @@ verdict.
 ## 2. Independence check
 
 - The extraction the reviewer read is the frozen subject: I compared it with
-  `git show 5d7790ed9:<path>`. `_proof.md`, `evidence/main.py`,
-  `evidence/util/ndk.py`, `evidence/util/dfa.py` are byte-identical; the
-  `statement:` fields of L68, L20 and L21 appear verbatim inside
-  `statement.md` and `premises/*.md`; `standing_rows.md` equals the frozen
-  L20 and L21 rows; `evidence/_index.md` differs only by the removed
-  `verify/` link paragraph, which is exactly the cut the law prescribes.
+  the frozen paths as they stood on 2026-09-19T01:16:09Z. `_proof.md`,
+  `evidence/main.py`, `evidence/util/ndk.py`, `evidence/util/dfa.py` are
+  byte-identical; the `statement:` fields of L68, L20 and L21 appear
+  verbatim inside `statement.md` and `premises/*.md`; `standing_rows.md`
+  equals the frozen L20 and L21 rows; `evidence/_index.md` differs only by
+  the removed `verify/` link paragraph, which is exactly the cut the law
+  prescribes.
 - Read set beyond the extraction: `wiki/verification.md`, `wiki/anatomy.md`
   "Tiers", and `tools/__init__.py`, `tools/core/harness.py`,
   `tools/core/maps.py` (lines 1-140). The evidence imports `Checker`,
@@ -96,28 +96,29 @@ verdict.
 - Disclosed exposure. After the attacks and before writing the report, while
   confirming frozen bytes, three items outside the extraction reached the
   reviewer: (i) the cut `verify/` paragraph of `evidence/_index.md`, which
-  names an earlier harness "that confers no tier" and a graded review at
-  4b32b39b7 "with nine mutation probes and the grader's recount"; (ii) the
-  commit subject of 5d7790ed9, "Repair L68's (3, -1) piece-inventory clause
-  as the review's grade sketched"; (iii) L68's own `standing.md` row (proved,
-  tier 0). I confirmed each item is what the reviewer says it is.
-  **Materiality ruling: immaterial**, by the content test. None of the three
-  items carries mathematical content (no witness, count, formula or finding).
-  Nothing in the report could only have come from them: the report's
-  findings are a negative-member counterexample to proof section 4 bullet 3,
-  an attribution defect on the bijection, and evidence-design notes, none of
-  which the exposed text mentions; the 5 mod 8 counterexample the report
-  discusses is in the frozen proof itself. The attack directions did not
-  follow the exposure: every exact count and extremum in the statement was
-  recounted by two routes, as the checklist's "extremal claims in the claim's
-  own units" requires of any statement with "exactly", and the piece clause
-  was attacked member-side and class-side like the b = +1 clauses. The
-  refutation charge was applied in full (a false proof sentence found, ten
-  planted controls run). The reviewer's saved transcripts (`verify_run.txt`
-  19:55, `planted_controls_run.txt` 19:56, `report.md` 20:04, extraction
-  19:28-19:34) are consistent with the stated order. No fresh reviewer is
-  required. The exposure and this ruling must be stated on the record's index
-  page and in the card's Standing paragraph (condition 3).
+  names an earlier harness "that confers no tier" and a graded review of
+  2026-09-18 "with nine mutation probes and the grader's recount"; (ii) the
+  subject line of the repair commit of 2026-09-19T01:16:09Z, "Repair L68's
+  (3, -1) piece-inventory clause as the review's grade sketched"; (iii) L68's
+  own `standing.md` row (proved, tier 0). I confirmed each item is what the
+  reviewer says it is. **Materiality ruling: immaterial**, by the content
+  test. None of the three items carries mathematical content (no witness,
+  count, formula or finding). Nothing in the report could only have come from
+  them: the report's findings are a negative-member counterexample to proof
+  section 4 bullet 3, an attribution defect on the bijection, and
+  evidence-design notes, none of which the exposed text mentions; the 5 mod 8
+  counterexample the report discusses is in the frozen proof itself. The
+  attack directions did not follow the exposure: every exact count and
+  extremum in the statement was recounted by two routes, as the checklist's
+  "extremal claims in the claim's own units" requires of any statement with
+  "exactly", and the piece clause was attacked member-side and class-side
+  like the b = +1 clauses. The refutation charge was applied in full (a false
+  proof sentence found, ten planted controls run). The reviewer's saved
+  transcripts (`verify_run.txt` 19:55, `planted_controls_run.txt` 19:56,
+  `report.md` 20:04, extraction 19:28-19:34) are consistent with the stated
+  order. No fresh reviewer is required. The exposure and this ruling must be
+  stated on the record's index page and in the card's Standing paragraph
+  (condition 3).
 - Author, reviewer and grader are three distinct sessions; the report
   identifies the reviewer by role and model only; this grade does the same for
   me. I am not blind (I read the card's Standing text to check the verifier
@@ -128,9 +129,10 @@ verdict.
 I did not take the verdict on trust.
 
 **Author evidence rerun** (a copy of the frozen `evidence/` bytes from
-`git archive 5d7790ed9`, `PYTHONDONTWRITEBYTECODE=1`, `PYTHONPATH` at the
-read-only worktree): `main.py --quick` exit 0, `ALL CHECKS PASS (42 checks)`,
-0.18 s CPU; `main.py` (full) exit 0, `ALL CHECKS PASS (43 checks)`, 0.61 s
+`git archive` of the tree as it stood on 2026-09-19T01:16:09Z,
+`PYTHONDONTWRITEBYTECODE=1`, `PYTHONPATH` at the read-only worktree):
+`main.py --quick` exit 0, `ALL CHECKS PASS (42 checks)`, 0.18 s CPU;
+`main.py` (full) exit 0, `ALL CHECKS PASS (43 checks)`, 0.61 s
 CPU. Matches the report and the evidence page's "~0.1 s / ~0.6 s".
 
 **Reviewer's leg rerun** (`verify_L68.py`, filed beside this grade): exit 0, 88 `[ok]` lines, no
@@ -216,17 +218,18 @@ N3(21) or N3(22) (L21's evidence DP produces N3(k) for every k <= 40 on each
 run but pins only N3(20) and N3(40)); it is a novelty disclaimer, not a
 mathematical clause, and the values are true by three routes.
 
-**Dependencies.** L20 and L21: `proved`, tier 1, no stale mark at 5d7790ed9
-(frozen rows) and in the live ledger of the main checkout at 800657389 at the
+**Dependencies.** L20 and L21: `proved`, tier 1, no stale mark as of
+2026-09-19T01:16:09Z (frozen rows) and in the live ledger of the main
+checkout of the repository as it stood on 2026-09-19T01:21:48Z at the
 time of grading. L20 is declared but not consumed; L21 is consumed for the
 anchors N3(20), N3(40) (recomputed) and cited, inexactly, for the bijection
 (proved inside the subject). No tier-0 load-bearing citation. The subject
-paths are unchanged between 5d7790ed9 and 800657389
+paths are unchanged between 2026-09-19T01:16:09Z and 2026-09-19T01:21:48Z
 (`git diff --stat` empty).
 
-**Verifier quotations.** The card's Standing text at 5d7790ed9 describes the
-earlier record at 4b32b39b7, not this review; the integrator writes this
-review's characterisation at filing (condition 4).
+**Verifier quotations.** The card's Standing text as of 2026-09-19T01:16:09Z
+describes the earlier `refutation_review/` record, not this review; the
+integrator writes this review's characterisation at filing (condition 4).
 
 ## 4. Grade, tier and conditions
 

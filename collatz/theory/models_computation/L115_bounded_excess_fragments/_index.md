@@ -183,7 +183,7 @@ recomputes at every threshold-claiming height with threshold
 extremality (the recorded rationals are the extreme passing ones),
 k <= 40 table extension, and the k = 40 full death ledger.
 
-**Standing.** At revision a9fa24a6a the statement's clause (ii) was
+**Standing.** As of 2026-09-18T00:26:09Z the statement's clause (ii) was
 **refuted-as-stated** on its upper implication over num/den > 2 by an
 independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1), graded **PASS** with no tier
@@ -220,30 +220,29 @@ statement is a new frozen statement that the record does not warrant
 at any tier: it is author-recorded (tier 0), and the fresh
 refutation-charge review it called for is the second record, next.
 
-The repaired statement was reviewed afresh at revision 609646933 by a second
-independent fresh-context refutation-charge review (reviewer: fresh-context
-session, Claude Fable 5.1), verdict **refutation-failed**: every clause
-survived, with six findings, none a counterexample or an unsupported
+The repaired statement was reviewed afresh as of 2026-09-18T02:48:12Z by a
+second independent fresh-context refutation-charge review (reviewer:
+fresh-context session, Claude Fable 5.1), verdict **refutation-failed**: every
+clause survived, with six findings, none a counterexample or an unsupported
 load-bearing step; the record is retained under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]].
 That reviewer disclosed that the card was read as one file, so its then Standing
-and Roadmap prose (card lines 181-297 at 609646933, carrying the first review's
-verdict and witness and the account of an earlier unretained pass) entered
-context although the assignment excluded it, as did the one-sentence `verify/`
-link line of `evidence/_index.md`; the record's grader ruled the exposure
-"**non-contaminating**" — "the prior-cycle content it carries (the clause (ii)
-witness num/den = 3, k = 1) was, by the report's account, already in the
-assignment, which is the explicit prior-cycle exception"; "nothing in the report
-could only have come from that prose"; "the report's outcome runs against the
-author's interest on standing ((e) failed, five defects filed), showing no
-steering toward agreement" — while recording that "A later grader who reads the
-exclusion more strictly would need a fresh reviewer"; the record's filing page
-states the ruling.
-The separately spawned fresh-context grader (Claude Fable 5.1) graded it
-**WITHHELD** on contract part (e) alone, because the premises the proof
-consumes — L47, L497 and L498 — read tier 0, and required three
-statement-surface repairs before any tier (Findings 1 to 3), made at this
-landing: clause (ii)'s parenthetical now names the evidence's threshold
+and Roadmap prose (card lines 181-297 as of 2026-09-18T02:48:12Z, carrying the
+first review's verdict and witness and the account of an earlier unretained
+pass) entered context although the assignment excluded it, as did the
+one-sentence `verify/` link line of `evidence/_index.md`; the record's grader
+ruled the exposure "**non-contaminating**" — "the prior-cycle content it carries
+(the clause (ii) witness num/den = 3, k = 1) was, by the report's account,
+already in the assignment, which is the explicit prior-cycle exception";
+"nothing in the report could only have come from that prose"; "the report's
+outcome runs against the author's interest on standing ((e) failed, five defects
+filed), showing no steering toward agreement" — while recording that "A later
+grader who reads the exclusion more strictly would need a fresh reviewer"; the
+record's filing page states the ruling. The separately spawned fresh-context
+grader (Claude Fable 5.1) graded it **WITHHELD** on contract part (e) alone,
+because the premises the proof consumes — L47, L497 and L498 — read tier 0, and
+required three statement-surface repairs before any tier (Findings 1 to 3), made
+at this landing: clause (ii)'s parenthetical now names the evidence's threshold
 ladder, clause (iii) defines g_(j-1)(0) as the excess-0 entry of the
 untruncated cocycle's vector at level j - 1, and L47 joins `depends_on`.
 Clause (iii) also now opens as explicitly conditional on its two inputs, the
@@ -251,11 +250,11 @@ presentation Finding 4 asked for. The grade asserts no tier. Tier 1 needed
 L47, L497 and L498 at tier 1 and a fresh review of the statement as it now
 stands; that review is the third record, next.
 
-The statement as it now stands was reviewed at revision c031baa02 by a third
-independent fresh-context refutation-charge review (reviewer: fresh-context
-session, Claude Fable 5.1), verdict **refutation-failed**: every clause
-survived nine attacks structurally disjoint from the first two cycles — the
-block family derived from the two-sided mechanical word, all sixteen
+The statement as it now stands was reviewed as of 2026-09-18T04:19:12Z by a
+third independent fresh-context refutation-charge review (reviewer:
+fresh-context session, Claude Fable 5.1), verdict **refutation-failed**: every
+clause survived nine attacks structurally disjoint from the first two cycles —
+the block family derived from the two-sided mechanical word, all sixteen
 certificate cells by explicit matrix products with ladder extremality, the
 class-level semantics recounted from raw orbits to k = 22 (m = 3) and k = 20
 (m = 5), the crossing J1 = 18409 and the E0 = 12 incompatibility as an all-k
@@ -266,30 +265,32 @@ counterexample or an unsupported load-bearing step; the record is retained
 under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/_index|evidence/verify/refutation_review_3/]].
 The separately spawned fresh-context grader (Claude Fable 5.1) graded it
-**PASS**, the tier-1 acceptance, asserting tier 1 for L115 at c031baa02
-effective only once L47, L497 and L498 stand at tier at least 1 with no stale
-mark in the live ledger, each promoted before L115. That condition is met at
-this landing, which files the graded records of L47, L48, L498 and L497 and
-moves their tiers in that order before this card's: L115 stands at tier 1,
-fifth in the order L47, L48, L498, L497, L115, citing the grade and the
-report; this card asserts no tier of its own. The reviewer disclosed, and the
-grader ruled immaterial to independence, that the commissioning extraction
-carried the card body's Area frame, How to verify, Standing, Roadmap and
-Research paragraphs beyond the statement field and the Conventions paragraph
-— a defect in the commissioning extraction, since repaired (the extraction now
-ends at the Conventions paragraph). Four findings do not affect the verdict and
-are not acted on here: the frozen evidence has no leg comparing clause (ii)'s
-conclusions with S_E(k), which the review's own leg supplies to k = 6000
-(Finding 1); clause (iii)'s sentence "Nothing is asserted for E in {7,...,11}"
-is literally contradicted by clause (ii)'s E = 7 and E = 8 cells and means that
-no anti-coverage is asserted there (Finding 2); the proof's m = 5 paragraph
-asserts positive limiting survivor mass without proof, in support of a non-claim
-(Finding 3); the symbol R in clause (iii) is L498's constant 65^65/(24^24 41^41)
-and is not defined inside the statement field (Finding 4); three further notes
-are informational. The acceptance covers the statement field, the Conventions
-paragraph, [_proof.md](_proof.md), `evidence/_index.md`, `evidence/main.py` and
-`evidence/util/fragments.py` exactly as at c031baa02, and the current text of
-each is the reviewed text; a later repair of any finding is an edit to a
+**PASS**, the tier-1 acceptance, asserting tier 1 for L115 as of
+2026-09-18T04:19:12Z effective only once L47, L497 and L498 stand at tier at
+least 1 with no stale mark in the live ledger, each promoted before L115. That
+condition is met at this landing, which files the graded records of L47, L48,
+L498 and L497 and moves their tiers in that order before this card's: L115
+stands at tier 1, fifth in the order L47, L48, L498, L497, L115, citing the
+grade and the report; this card asserts no tier of its own. The reviewer
+disclosed, and the grader ruled immaterial to independence, that the
+commissioning extraction carried the card body's Area frame, How to verify,
+Standing, Roadmap and Research paragraphs beyond the statement field and the
+Conventions paragraph — a defect in the commissioning extraction, since repaired
+(the extraction now ends at the Conventions paragraph). Four findings do not
+affect the verdict and are not acted on here: the frozen evidence has no leg
+comparing clause (ii)'s conclusions with S_E(k), which the review's own leg
+supplies to k = 6000 (Finding 1); clause (iii)'s sentence "Nothing is asserted
+for E in {7,...,11}" is literally contradicted by clause (ii)'s E = 7 and E = 8
+cells and means that no anti-coverage is asserted there (Finding 2); the proof's
+m = 5 paragraph asserts positive limiting survivor mass without proof, in
+support of a non-claim (Finding 3); the symbol R in clause (iii) is L498's
+constant 65^65/(24^24 41^41) and is not defined inside the statement field
+(Finding 4); three further notes are informational. The acceptance covers the
+statement field, the Conventions paragraph, [_proof.md](_proof.md),
+`evidence/_index.md`, `evidence/main.py` and `evidence/util/fragments.py`
+exactly as they stood on 2026-09-18T04:19:12Z, and the current text of each is
+the reviewed text (`evidence/_index.md` outside its generated `verify/` row and
+`updated:` stamp); a later repair of any finding is an edit to a
 reviewed byte and is disclosed here when made, saying by exactly what the
 current text then differs. Should L47, L497 or L498 be refuted or return to
 open, this claim becomes stale under the standing rules; should any of them
@@ -322,19 +323,19 @@ anti-coverage statement is claimed — a subcritical phenomenon.
 Part (iii) is conditional on its two rate inputs at the standings on
 their own cards: L497's floor and L498's decay bound both read tier 1
 in the live ledger from this landing, each on its own graded record
-(before it, L498 read tier 0 when the first review read it at
-a9fa24a6a — its Finding 2, a tier-0 load-bearing citation for (iii);
-L497 read tier 1 then and was lowered at d27d5376c; the second review
-at 609646933 and the third at c031baa02 read both, and L47, at
-tier 0), and part (ii)'s block superset is L497(i). Tier 1 on the
-third record, as the Standing paragraphs above say. An independent
-fresh-context verification pass (exact arithmetic throughout) is
-described here as having reproduced the fragment ladder from the
-statement text alone with the exact ledger identity at every level
-to k = 1500 for eight E values at both multipliers,
-rebuilt the block family by an independent factor-scan construction
-(513 and 257 blocks exactly), re-derived all sixteen quoted rate
-certificate cells as single integer inequalities, verified the
+(before it, L498 read tier 0 when the first review read it as of
+2026-09-18T00:26:09Z — its Finding 2, a tier-0 load-bearing citation for
+(iii); L497 read tier 1 then and was lowered on 2026-09-18T01:58:31Z;
+the second review of 2026-09-18T02:48:12Z and the third as of
+2026-09-18T04:19:12Z read both, and L47, at tier 0), and part (ii)'s
+block superset is L497(i). Tier 1 on the third record, as the Standing
+paragraphs above say. An independent fresh-context verification pass
+(exact arithmetic throughout) is described here as having reproduced the
+fragment ladder from the statement text alone with the exact ledger
+identity at every level to k = 1500 for eight E values at both
+multipliers, rebuilt the block family by an independent factor-scan
+construction (513 and 257 blocks exactly), re-derived all sixteen quoted
+rate certificate cells as single integer inequalities, verified the
 anti-coverage chain's endpoints P(18409)/P(18408) and the k = 40
 death ledger directly, confirmed both witness families (the
 balanced ray to j = 200,000, realized by exactly one residue class
@@ -357,8 +358,8 @@ declaration is planned for this claim; kernel status: none.
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12.
-- [x] Tier 1: filed at `evidence/verify/refutation_review_3/` — the
-  subject revision and paths, the fresh-context reviewer's report with its
+- [x] Tier 1: filed at `evidence/verify/refutation_review_3/` — the subject
+  by date and paths, the fresh-context reviewer's report with its
   restatement, nine attacks and verdict refutation-failed, the reviewer's
   eight legs and eight planted controls with recorded outputs, and the grade
   PASS by a grader distinct from author and reviewer, whose acceptance took
@@ -366,9 +367,10 @@ declaration is planned for this claim; kernel status: none.
   the rate inputs L497(iii) and L498(b), the Terras bridge L47(iii)) stood at
   tier 1 without a stale mark, in the order L47, L48, L498, L497, L115. The
   two earlier records assert no tier: the first reviewed the pre-repair
-  statement, the second the statement at 609646933 before the surface
-  repairs; the earlier pass this card describes (exact arithmetic, ledger
-  identity to k = 1500, all sixteen certificate cells re-derived) left none.
+  statement, the second the statement as of 2026-09-18T02:48:12Z before the
+  surface repairs; the earlier pass this card describes (exact arithmetic,
+  ledger identity to k = 1500, all sixteen certificate cells re-derived) left
+  none.
 - [x] Evidence green in quick and full modes: truncation recounts in
   all four rigs, window certificates with threshold extremality, the
   J1 = 18409 integer crossing, both witnesses, mutation probes.

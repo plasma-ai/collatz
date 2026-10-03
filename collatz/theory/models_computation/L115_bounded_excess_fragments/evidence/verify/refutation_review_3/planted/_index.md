@@ -2,12 +2,12 @@
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/planted
 desc: |
   The eight planted controls of the third L115 review as unified diffs
-  against the frozen evidence at c031baa02 (main.py and util/fragments.py),
-  each with its recorded full-mode and quick-mode output: a wrong recorded
-  certificate, a flipped block boundary, a moved crossing, a ceiling bug at
-  E >= 5 and a swapped ladder, each caught in full mode, and three
-  value-preserving mutations (letter order, jump/non-jump swap, row sums)
-  that pass by the reversal symmetry.
+  against the frozen evidence as of 2026-09-18 (main.py and
+  util/fragments.py), each with its recorded full-mode and quick-mode
+  output: a wrong recorded certificate, a flipped block boundary, a moved
+  crossing, a ceiling bug at E >= 5 and a swapped ladder, each caught in
+  full mode, and three value-preserving mutations (letter order,
+  jump/non-jump swap, row sums) that pass by the reversal symmetry.
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
@@ -69,17 +69,20 @@ updated: 2026-09-18T07:10:00Z
 ***
 
 The eight planted controls of the report's attack A7, filed as unified
-diffs against the frozen author evidence at `c031baa02` rather than as the
+diffs against the frozen author evidence as of 2026-09-18 rather than as the
 mutated copies the reviewer ran. Each `<name>.patch` changes one thing in
 `main.py` or `util/fragments.py`; `<name>.full.out` and `<name>.quick.out`
 are the reviewer's recorded outputs of the mutated copy in full and quick
 mode, each ending in an `EXIT=<code>` line that the capture appended and the
-program does not print. To reconstruct a control, in an empty folder:
+program does not print. The committed `evidence/main.py` and
+`evidence/util/fragments.py` are byte-identical to the frozen text of
+2026-09-18 (checked on 2026-10-02), so a control is reconstructed from the
+tree. In an empty folder:
 
 ```sh
-git show c031baa02:collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/main.py > main.py
+cp <repository root>/collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/main.py main.py
 mkdir util
-git show c031baa02:collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/util/fragments.py > util/fragments.py
+cp <repository root>/collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/util/fragments.py util/fragments.py
 patch -p1 < <record folder>/planted/<name>.patch
 PYTHONPATH=<repository root> python3 main.py
 PYTHONPATH=<repository root> python3 main.py --quick

@@ -1,17 +1,17 @@
 ---
 name: theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L22 at 4b32b39b7: the reviewer's
-  report (verdict refutation-failed; four findings, none a counterexample or
-  an unproved load-bearing step) with three runnable legs and nine planted
-  controls, and the separate grader's grade (PASS; the tier-1 acceptance,
-  conditioned on L20 and L21 standing at tier 1 at filing) with the grader's
-  own third-route audit, both by fresh-context sessions identified by role
-  and model; the record L22's tier 1 cites.
+  Refutation-charge whole-claim review of L22 as of 2026-09-18T14:25:53Z:
+  the reviewer's report (verdict refutation-failed; four findings, none a
+  counterexample or an unproved load-bearing step) with three runnable legs
+  and nine planted controls, and the separate grader's grade (PASS; the
+  tier-1 acceptance, conditioned on L20 and L21 standing at tier 1 at
+  filing) with the grader's own third-route audit, both by fresh-context
+  sessions identified by role and model; the record L22's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review
@@ -28,8 +28,8 @@ updated: 2026-09-18T22:10:39Z
 fresh-context session (Claude Fable 5.1): contract and independence checks,
 reruns of the author evidence, the reviewer's legs and planted controls, and
 the grader's own third-route residue DFS confirming every asserted integer;
-grade PASS, tier 1 for L22 at 4b32b39b7 under two filing conditions (L20 and
-L21 at tier 1 with no stale mark at filing; the card reconciled to the
+grade PASS, tier 1 for L22 on 2026-09-18 under two filing conditions (L20
+and L21 at tier 1 with no stale mark at filing; the card reconciled to the
 report's rulings), two repairs recommended, no tier 2.
 
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/grader_audit.log|grader_audit.log]]: ...
@@ -43,7 +43,7 @@ report's rulings), two repairs recommended, no tier 2.
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/indep_scan.py|indep_scan.py]]: ...
 
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/mutants/_index|mutants/]]: The nine planted controls of the L22 review as unified diffs against the
-frozen evidence main.py at 4b32b39b7: the audit at the literal least
+frozen evidence main.py as of 2026-09-18: the audit at the literal least
 member, a wrong rho recurrence, a non-strict survival test, an off-by-one
 total, a flipped parity bit, a scan from n = 1, an audit stopping at level
 29, level 29 dropped silently, and the audited member one period below
@@ -54,13 +54,13 @@ mathematical no-ops.
 
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/mutations.py|mutations.py]]: ...
 
-[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L22 at 4b32b39b7 by a fresh-context
-session (Claude Fable 5.1): eight attacks, three runnable exact-integer legs
-(a class audit over parity words with every class confirmed on its integer
-orbit, an own-code sigma/chi scan to 2^24, the class-to-integer transfer on
-every n <= 2^22) and nine planted controls; verdict refutation-failed, four
-findings, none a counterexample or an unproved load-bearing step; L20 and
-L21 the premises, tier 1 at 4b32b39b7.
+[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L22 as of 2026-09-18 by a
+fresh-context session (Claude Fable 5.1): eight attacks, three runnable
+exact-integer legs (a class audit over parity words with every class
+confirmed on its integer orbit, an own-code sigma/chi scan to 2^24, the
+class-to-integer transfer on every n <= 2^22) and nine planted controls;
+verdict refutation-failed, four findings, none a counterexample or an
+unproved load-bearing step; L20 and L21 the premises, tier 1 on 2026-09-18.
 
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/step4_completeness.log|step4_completeness.log]]: ...
 
@@ -68,8 +68,7 @@ L21 the premises, tier 1 at 4b32b39b7.
 
 ***
 
-**Subject.** L22 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L22 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/models_computation/L22_sigma_chi_agreement/_index.md` with
 the card's Conventions and Scope paragraphs (`statement.md`; the card itself
@@ -79,20 +78,22 @@ was not opened); `_proof.md`; `evidence/_index.md`; `evidence/main.py`; the
 `collatz/theory/models_computation/L21_fixed_level_obstruction/_index.md`,
 the two declared premises (`premises/L20_statement.md`,
 `premises/L21_statement.md`); and the L20 and L21 rows of
-`collatz/standing.md` at `4b32b39b7` (`standing_rows.md`); with, as required
-input, `tools/` at the same revision (`__init__.py`, `core/__init__.py`,
-`core/harness.py`, `core/orbits.py`, `core/maps.py`, the definitions the
-evidence imports) and `wiki/verification.md` and the Tiers section of
-`wiki/anatomy.md` as the contract. The grader diffed the extraction against
-the worktree at `4b32b39b7`: `_proof.md`, `evidence/_index.md` and
+`collatz/standing.md` as of 2026-09-18T14:25:53Z (`standing_rows.md`); with,
+as required input, `tools/` at the same revision (`__init__.py`,
+`core/__init__.py`, `core/harness.py`, `core/orbits.py`, `core/maps.py`, the
+definitions the evidence imports) and `wiki/verification.md` and the Tiers
+section of `wiki/anatomy.md` as the contract. The grader diffed the
+extraction against the worktree of the repository as it stood on
+2026-09-18T14:25:53Z: `_proof.md`, `evidence/_index.md` and
 `evidence/main.py` byte-identical; the L20 and L21 statement fields identical
 to those cards' fields line for line; the standing rows matching
 `collatz/standing.md`; `statement.md` exactly the card's `statement:` field
 plus its Conventions and Scope paragraphs, the card's Standing, Roadmap and
-tier text not in it. The extraction is not retained, the subject being
-`git show 4b32b39b7:<path>`; neither the report nor the grade records a
-preparer note or a redaction inside a copied repository file (L22 had no
-`evidence/verify/` folder at `4b32b39b7`, so `evidence/_index.md` traveled
+tier text not in it. The extraction is not retained, the subject being the
+named paths as they stood on 2026-09-18T14:25:53Z (no copy of that date is
+retained); neither the report nor the grade records a preparer note or a
+redaction inside a copied repository file (L22 had no `evidence/verify/`
+folder as of 2026-09-18T14:25:53Z, so `evidence/_index.md` traveled
 whole).
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
@@ -159,12 +160,12 @@ table and the statement's anchors, zero violations, the literal least member
 failing exactly once at level 2, residue 1, and 13,937,332 survivors at
 depths 0..29, the evidence docstring's "13.9-million-node" figure; graded the
 report **PASS**: the verdict refutation-failed is warranted. The grade asserts
-**tier 1 for L22 at `4b32b39b7`** under two filing conditions, neither
-concerning the truth of the statement (L20 and L21 at tier at least 1 with no
-stale mark at filing; the card reconciled to this report's rulings including
-Finding 3), names the files to retain, and recommends two repairs (F1, F2)
-that are not conditions on the tier; no tier 2, no Lean declaration existing
-for L22.
+**tier 1 for L22 as of 2026-09-18T14:25:53Z** under two filing conditions,
+neither concerning the truth of the statement (L20 and L21 at tier at least 1
+with no stale mark at filing; the card reconciled to this report's rulings
+including Finding 3), names the files to retain, and recommends two repairs
+(F1, F2) that are not conditions on the tier; no tier 2, no Lean declaration
+existing for L22.
 
 **Rulings on the findings.** F1: the proof leans on L20's proof page for
 elementary facts (the affine identity with rho >= 0, the descent inequality)
@@ -189,9 +190,9 @@ conjecture, outside the theorem; no condition. F4: the proof's per-level
 minima sentence is true at its endpoints while the minima are not monotone
 (level 13 below 12, 21 below 20, 24 below 23, 27 below 26), confirmed by the
 grader's table; a reading note, no condition. Verifier quotations, the
-grader's own check: the card's Standing paragraph at `4b32b39b7` recounted an
-earlier fresh-context review of which no report, grade or record was
-retained, said it warranted no tier, and described it as finding both
+grader's own check: the card's Standing paragraph as of 2026-09-18T14:25:53Z
+recounted an earlier fresh-context review of which no report, grade or record
+was retained, said it warranted no tier, and described it as finding both
 parentheticals correct as stated; the grader's content test found the
 report's Finding 3 disagreeing with that recounted ruling and nothing in the
 report traceable to the excluded text; reconciled at this filing to cite this
@@ -205,41 +206,43 @@ ran no tree search (the only `git` reads were `cat-file -e` and `show` of the
 three L22 paths and the diff of `tools/`), and wrote nothing under the worktree
 or the main checkout (the author's `main.py` was mutated only in scratch
 copies). The grader was spawned separately with only its assignment; it also
-read the card's Standing paragraph at `4b32b39b7` and `tools/core/orbits.py`
-(the grader is not blind), the reviewer's scripts and mutated copies, and wrote
-the grade and its audit script (`grader_audit.py`). The preparer's removals
-from the reviewer's subject are the card body beyond the statement field and
-its Conventions and Scope paragraphs (Significance, Area frame, How to
-verify, Standing, Roadmap, Next and Research), the front-matter status and
-tier (removed from the extraction's statement header line, which kept only
-the `depends_on` entry) and the card's own row from the standing rows
-supplied (the two premise rows unchanged); nothing was redacted inside a
-copied repository file. Exposure: none disclosed, none found by the grader's
-content test (every number in the report is recomputed by the reviewer's
-retained code, which the grader reran; Finding 3 runs against the excluded
-Standing text rather than following it). No materiality ruling was needed.
+read the card's Standing paragraph as of 2026-09-18T14:25:53Z and
+`tools/core/orbits.py` (the grader is not blind), the reviewer's scripts and
+mutated copies, and wrote the grade and its audit script (`grader_audit.py`).
+The preparer's removals from the reviewer's subject are the card body beyond
+the statement field and its Conventions and Scope paragraphs (Significance,
+Area frame, How to verify, Standing, Roadmap, Next and Research), the
+front-matter status and tier (removed from the extraction's statement header
+line, which kept only the `depends_on` entry) and the card's own row from the
+standing rows supplied (the two premise rows unchanged); nothing was redacted
+inside a copied repository file. Exposure: none disclosed, none found by the
+grader's content test (every number in the report is recomputed by the
+reviewer's retained code, which the grader reran; Finding 3 runs against the
+excluded Standing text rather than following it). No materiality ruling was
+needed.
 
 **Dependency rows.** `depends_on: [L20, L21]`. As read: the report read
-`standing_rows.md` at `4b32b39b7`, where L20 and L21 are both `proved`, tier
-1, with no `standing: stale` mark; the grader read the live ledger at the
-same revision and at the later tip `13fd3be16`, both reading the same, with
-no change to either card folder between the two revisions. As live at this
-filing: `collatz/standing.md` at `33f4df229`, the tip this filing builds on,
-reads `| L20 | dk exactly regular | models_computation | proved | 1 |  |` and
+`standing_rows.md` as of 2026-09-18T14:25:53Z, where L20 and L21 are both
+`proved`, tier 1, with no `standing: stale` mark; the grader read the live
+ledger at the same revision and at the later tip of 2026-09-18T19:46:23Z,
+both reading the same, with no change to either card folder between the two
+revisions. As live at this filing: `collatz/standing.md` as of
+2026-09-18T20:53:20Z, the tip this filing builds on, reads
+`| L20 | dk exactly regular | models_computation | proved | 1 |  |` and
 `| L21 | fixed level obstruction | models_computation | proved | 1 |  |`, so
 the grade's first condition is met and the premise-falls rule is not engaged.
-Order: L20's acceptance is on its record at `01e88d5a0` and L21's on its
-record at `c4f6a0b77`, both accepted before this record's subject revision
-`4b32b39b7`; cited claims before the citing claim. Classification: the proof
-takes from L20's proof page the affine identity with rho >= 0 and the descent
-inequality n d_p > rho_p (steps 0-2) and the Terras bijection for Step 4, and
-from L21 the Beatty dip levels (ii) and the n = 1 datum (iii); the report
-re-derived every one of these (attacks 1 and 2, section (c)) and notes that
-neither premise's statement field asserts rho >= 0 or the words-to-classes
-bijection (Finding 1), the theorem needing only that parity words are
-constant on classes; under either classification part (e) is met. No
-undeclared ledger row is consumed. This filing sets L22's row to tier 1 on
-this record.
+Order: L20's acceptance is on its record of 2026-09-18T09:03:29Z and L21's on
+its record of 2026-09-18T12:20:51Z, both accepted before this record's
+subject date 2026-09-18T14:25:53Z; cited claims before the citing claim.
+Classification: the proof takes from L20's proof page the affine identity
+with rho >= 0 and the descent inequality n d_p > rho_p (steps 0-2) and the
+Terras bijection for Step 4, and from L21 the Beatty dip levels (ii) and the
+n = 1 datum (iii); the report re-derived every one of these (attacks 1 and 2,
+section (c)) and notes that neither premise's statement field asserts rho >=
+0 or the words-to-classes bijection (Finding 1), the theorem needing only
+that parity words are constant on classes; under either classification part
+(e) is met. No undeclared ledger row is consumed. This filing sets L22's row
+to tier 1 on this record.
 
 **Standing.** The grade's acceptance is in force from this landing: L22
 stands at tier 1 citing `grade.md` and `report.md`; the card asserts no tier
@@ -253,12 +256,12 @@ re-verified as a whole.
 
 **Reviewed bytes.** The acceptance covers the `statement:` field, the
 Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` of L22 exactly as at `4b32b39b7`:
-`git diff 4b32b39b7 HEAD -- collatz/theory/models_computation/L22_sigma_chi_agreement`
-was empty before this filing, and this filing changes no reviewed byte. It
-changes the card's `tier:` line, `updated:` stamp and body, adds the
-`verify/` pages (whose link rows, and the `verify/` row and new `updated:`
-stamp of `evidence/_index.md`, the wiki tool writes) and adds this folder.
+`evidence/main.py` of L22 exactly as they stood on 2026-09-18T14:25:53Z: the
+L22 folder was byte-identical to its text of that date when this filing
+began, and this filing changes no reviewed byte. It changes the card's
+`tier:` line, `updated:` stamp and body, adds the `verify/` pages (whose
+link rows, and the `verify/` row and new `updated:` stamp of
+`evidence/_index.md`, the wiki tool writes) and adds this folder.
 The repairs the review recommends (F1's citation of L21's statement clauses
 and one-line proof of rho >= 0 on the proof page; F2's
 `chi is not None and chi == sigma` in `check_scan`; F3's "is not known to
@@ -319,8 +322,8 @@ survivors) appears in these outputs.
 **Planted controls.** The nine controls of attack 7 are filed as unified
 diffs on
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/mutants/_index|the
-mutants/ page]] with the reconstruction line (`git show 4b32b39b7:<path>`
-into an empty folder, `patch -p1`, then
+mutants/ page]] with the reconstruction line (a copy of the committed
+`main.py` into an empty folder, `patch -p1`, then
 `PYTHONPATH=<repository root> python3 main.py`, with `--quick` for the six
 quick-mode controls); `mutations.py` regenerates the mutated copies from its
 own mutation list in a temporary folder and prints each verdict, recorded in
@@ -333,9 +336,9 @@ for j >= 1; level 30 is dipless, so the audit to 29 covers the same classes
 and the total-at-30 check is skipped for jmax < 30).
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `4b32b39b7` under the
-full report contract: restatement, a checklist with every mode and pattern
-(the Collatz-specific 2-adic item included) given a verdict, three
+review of the statement, proof and author evidence as of 2026-09-18T14:25:53Z
+under the full report contract: restatement, a checklist with every mode and
+pattern (the Collatz-specific 2-adic item included) given a verdict, three
 re-derived weakest steps (rho >= 0 with the affine identity; strictness in
 Step 1; the class-to-integer transfer), the strongest attack (the class
 machinery bypassed and the theorem tested on the integer orbits at every
@@ -364,8 +367,10 @@ the fourth filing note names this folder in place of the reviewer's work
 folder and the grader's own folder. No mathematical sentence, count, finding,
 verdict or condition changed. In `mutations.py` the two machine-local lines
 (the extraction's `main.py` and the review worktree put on `PYTHONPATH`) are
-replaced by the frozen `main.py` fetched with `git show 4b32b39b7:<path>` and
-the repository root found from the file's own location, and the work folder
+replaced by the frozen `main.py` (at filing fetched from the history as its
+text of 2026-09-18T14:25:53Z; since 2026-10-02 read from the committed
+`evidence/main.py`, byte-identical to that text) and the repository root
+found from the file's own location, and the work folder
 is a fresh temporary directory in place of a `mutants/` folder beside the
 script (which now holds the filed diffs), with a docstring paragraph saying
 so; the mutation list and the run-and-report logic are unchanged.
@@ -373,7 +378,7 @@ so; the mutation list and the run-and-report logic are unchanged.
 folder, unchanged; the three reviewer legs and `audit30.log` are filed
 unchanged. The nine unified diffs under `mutants/` are the mutated copies'
 differences from the frozen `main.py`, each a one-line change checked at this
-filing to apply to `git show 4b32b39b7:<path>` and to match the script's
-mutation list; in `mutations.log` the temporary work folder is written
-`<work folder>`. Not retained: the extraction folder and the mutated copies.
-Reviewer and grader are identified by role and model only.
+filing to apply to `<path>` as it stood on 2026-09-18T14:25:53Z and to match
+the script's mutation list; in `mutations.log` the temporary work folder is
+written `<work folder>`. Not retained: the extraction folder and the mutated
+copies. Reviewer and grader are identified by role and model only.

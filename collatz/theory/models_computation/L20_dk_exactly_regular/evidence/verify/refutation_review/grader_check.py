@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader spot-check for L20 at 01e88d5a0 -- own code, no imports from
+"""Grader spot-check for L20 as of 2026-09-18 -- own code, no imports from
 the subject or the reviewer.
 
 Checks

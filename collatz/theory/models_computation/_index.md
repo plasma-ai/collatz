@@ -350,7 +350,7 @@ ND_k, machine-certified to k <= 22/12/12 on the rigs (3,+1), (3,-1),
 (5,+1), with lattice DP to k = 40; the sign of b enters the partition
 sets: full rays for b = +1; for (3,-1) ray covering fails on exactly 48
 finite pieces with a dipping member, j <= 12 (repaired after the
-refutation at 4b32b39b7). Map: shortcut T_{m,b}, LSB-first residue
+refutation of 2026-09-18). Map: shortcut T_{m,b}, LSB-first residue
 words.
 
 [[theory/models_computation/L69_terras_coding_nonregular/_index|L69_terras_coding_nonregular/]]: L69 (Terras coding not synchronized-regular): the union

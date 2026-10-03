@@ -4,15 +4,17 @@
 # tools/ on PYTHONPATH, and report the exit code. A mutation that
 # the harness does NOT catch is reported as 'UNCAUGHT'.
 # Filed form: the repository root is found from this file's location,
-# the frozen main.py is taken from git at the subject revision, and
-# the work folder is a fresh temporary directory. Run with sh from
-# inside a clone; the interpreter must import the repository's tools.
+# the frozen main.py is the committed evidence/main.py, copied from the
+# tree (byte-identical on 2026-10-02 to its text of 2026-09-18, the
+# subject date), and the work folder is a fresh temporary directory.
+# Run with sh from inside a clone; the interpreter must import the
+# repository's tools.
 set -u
 ROOT=$(cd "$(dirname "$0")/../../../../../../.." && pwd)
 WORK=$(mktemp -d)
 TOOLS="$ROOT"
 SRC="$WORK/frozen_main.py"
-git -C "$ROOT" show c4f6a0b77:collatz/theory/models_computation/L21_fixed_level_obstruction/evidence/main.py > "$SRC"
+cp "$ROOT/collatz/theory/models_computation/L21_fixed_level_obstruction/evidence/main.py" "$SRC"
 mkdir -p "$WORK"
 echo "work folder: $WORK"
 

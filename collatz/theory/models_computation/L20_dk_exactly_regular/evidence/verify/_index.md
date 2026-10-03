@@ -2,7 +2,7 @@
 name: theory/models_computation/L20_dk_exactly_regular/evidence/verify
 desc: |
   Verification lane for L20: refutation_review/, the record of
-  the graded fresh-context refutation-charge review at 01e88d5a0 (verdict
+  the graded fresh-context refutation-charge review of 2026-09-18 (verdict
   refutation-failed; grade PASS, tier 1 in force), which the claim's tier 1
   cites; and the second-route harness of an earlier fresh-context round
   whose report and grade are not retained (a DFA rebuild under a third
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular/evidence/verify
@@ -22,13 +22,13 @@ updated: 2026-09-18T12:01:23Z
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/l20_check.py|l20_check.py]]: ...
 
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L20 at 01e88d5a0: the reviewer's
-report (verdict refutation-failed; eight findings, none a counterexample
-or an unproved load-bearing step) with two runnable legs and seven
-planted controls, and the separate grader's grade (PASS; the tier-1
-acceptance, no premise condition) with the grader's own check, both by
-fresh-context sessions identified by role and model; the record L20's
-tier 1 cites.
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|refutation_review/]]: Refutation-charge whole-claim review of L20 as of 2026-09-18: the
+reviewer's report (verdict refutation-failed; eight findings, none a
+counterexample or an unproved load-bearing step) with two runnable legs
+and seven planted controls, and the separate grader's grade (PASS; the
+tier-1 acceptance, no premise condition) with the grader's own check,
+both by fresh-context sessions identified by role and model; the record
+L20's tier 1 cites.
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/run.py|run.py]]: ...
 
@@ -36,9 +36,9 @@ tier 1 cites.
 
 The verification lane for L20. `refutation_review/` is the record
 of the graded fresh-context refutation-charge review of the whole statement,
-proof and author evidence as they stand at `01e88d5a0`: verdict
+proof and author evidence as they stood on 2026-09-18: verdict
 refutation-failed, grade PASS, the tier-1 acceptance the card cites; its
-filing page names the subject revision and paths, quotes the verdict and the
+filing page names the subject by date and paths, quotes the verdict and the
 grade, identifies the reviewer and the grader by role and model, records the
 dependency reading (`depends_on` empty, no premise consumed), gives the rerun
 line of each leg and control, and states which reviewed bytes the acceptance

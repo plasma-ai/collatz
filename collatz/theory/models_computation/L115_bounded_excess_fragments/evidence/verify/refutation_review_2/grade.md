@@ -26,9 +26,9 @@ updated: 2026-09-18T03:45:00Z
   `collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_2/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed** with contract part (e) reported unsatisfied).
-- **Subject:** L115 (bounded-excess fragments) frozen at revision `609646933`
-  (`6096469339748d5a4bae81663bde29cdd4dd3b2b`), read from a read-only
-  worktree of that revision; paths
+- **Subject:** L115 (bounded-excess fragments) frozen on 2026-09-18T02:48:12Z,
+  read from a read-only worktree of the repository as it stood on that date;
+  paths
   `collatz/theory/models_computation/L115_bounded_excess_fragments/_index.md`
   (statement lines 15-94, conventions 142-160, frontmatter `depends_on`),
   `.../_proof.md`, `.../evidence/_index.md`, `.../evidence/main.py`,
@@ -51,7 +51,7 @@ updated: 2026-09-18T03:45:00Z
 | (b) Item-by-item checklist verdicts, canonical modes and named patterns, Collatz-specific 2-adic item, inapplicable modes marked | yes | "(b) Checklist verdicts" — all seven canonical modes, the 2-adic item, and all eleven named patterns carry a verdict; the two neighboring disciplines are addressed |
 | (c) Weakest steps re-derived (up to three) | yes | three steps |
 | (d) Strongest attack and why it failed | yes | repaired range and boundary of (ii); (iii) crossing |
-| (e) Dependencies with the reading used | yes | `standing.md` at 609646933; L497, L498, L47 each `proved / 0`, no stale mark |
+| (e) Dependencies with the reading used | yes | `standing.md` as of 2026-09-18T02:48:12Z; L497, L498, L47 each `proved / 0`, no stale mark |
 | Attacks (serious, named, with outcomes) | yes | 17 attacks including planted controls |
 | Numbered findings with severity and load-bearing status | yes | Findings 1-6 |
 | Verdict spelled in full | yes | **refutation-failed** |
@@ -201,11 +201,12 @@ J1 = 18409 stand.
 
 ## 4. Dependency reading at grading
 
-`collatz/standing.md` at 609646933, and the live ledger at the main
-checkout's HEAD `cf5c9132f` (two commits later), both read: L47 `proved | 0`,
-L497 `proved | 0`, L498 `proved | 0`, L115 `proved | 0`; no `stale` mark on any
-row. `git diff 609646933 cf5c9132f` on the L115 card folder and the three
-premise cards is empty, so the reviewed bytes are the live bytes.
+`collatz/standing.md` as of 2026-09-18T02:48:12Z, and the live ledger at the
+main checkout's HEAD as of 2026-09-18T02:57:59Z (two commits later), both
+read: L47 `proved | 0`, L497 `proved | 0`, L498 `proved | 0`, L115
+`proved | 0`; no `stale` mark on any row. The L115 card folder and the three
+premise cards were unchanged between those two states, so the reviewed bytes
+are the live bytes.
 
 Load-bearing consumption, from the frozen proof: (ii) consumes L497(i) (the
 L+1 interval blocks as an exact superset of all length-L windows); (iii)
@@ -234,18 +235,19 @@ law for refutation-charge reviews, which the record cannot warrant.
 **Tier asserted: none.** L115 stays at tier 0 (author-recorded). This grade is
 not a tier-1 acceptance. The card may record this review (verdict
 refutation-failed on the mathematics; (e) unsatisfied) and this grade
-(WITHHELD, no tier) by role, citing the frozen revision 609646933 and the
-report path once the record is filed under `evidence/verify/`.
+(WITHHELD, no tier) by role, citing the frozen revision of
+2026-09-18T02:48:12Z and the report path once the record is filed under
+`evidence/verify/`.
 
 ## 6. Conditions
 
 1. **To convert this grade to acceptance on the same frozen bytes:** L497
    (clauses (i) and (iii)), L498 (clause (b) and its isolating interval) and
    L47 (clause (iii)) reach tier >= 1 with no stale mark in the live ledger
-   while the L115 card, proof and evidence remain byte-identical to
-   609646933 (`git diff 609646933 HEAD -- <the paths above>` empty). A grader
-   then re-reads part (e) against this same report; no new review is needed
-   for (e) alone. Condition 2 still applies before any tier is recorded.
+   while the L115 card, proof and evidence remain byte-identical to their
+   text of 2026-09-18T02:48:12Z. A grader then re-reads part (e) against this
+   same report; no new review is needed for (e) alone. Condition 2 still
+   applies before any tier is recorded.
 2. **Statement-surface repairs required before any tier on this statement**
    (each is a statement edit and therefore creates a new frozen statement):
    name the threshold ladder in the (ii) parenthetical or drop the extremality

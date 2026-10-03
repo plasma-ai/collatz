@@ -1,17 +1,17 @@
 ---
 name: theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L20 at 01e88d5a0: the reviewer's
-  report (verdict refutation-failed; eight findings, none a counterexample
-  or an unproved load-bearing step) with two runnable legs and seven
-  planted controls, and the separate grader's grade (PASS; the tier-1
-  acceptance, no premise condition) with the grader's own check, both by
-  fresh-context sessions identified by role and model; the record L20's
-  tier 1 cites.
+  Refutation-charge whole-claim review of L20 as of 2026-09-18: the
+  reviewer's report (verdict refutation-failed; eight findings, none a
+  counterexample or an unproved load-bearing step) with two runnable legs
+  and seven planted controls, and the separate grader's grade (PASS; the
+  tier-1 acceptance, no premise condition) with the grader's own check,
+  both by fresh-context sessions identified by role and model; the record
+  L20's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review
@@ -32,7 +32,7 @@ checks, hand re-derivations of the threshold form, the per-class collapse
 and the tail residuals, the nine minimal counts recomputed by an own
 machine with a pairwise distinguishability certificate, reruns of the
 author evidence, the reviewer's legs and the retained harness; grade PASS,
-tier 1 for L20 at 01e88d5a0, no premise condition, no tier 2.
+tier 1 for L20 as of 2026-09-18, no premise condition, no tier 2.
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/grader_check.log|grader_check.log]]: ...
 
@@ -43,13 +43,13 @@ tier 1 for L20 at 01e88d5a0, no premise condition, no tier 2.
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/l20_independent.py|l20_independent.py]]: ...
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/planted/_index|planted/]]: The seven planted controls of the L20 review as unified diffs against the
-frozen evidence at 01e88d5a0 (main.py and util/dk_dfa.py), each with its
-recorded quick-mode output: a wrong table entry, floor for ceil in M_c, a
-non-strict orbit oracle, N_p off by one, a flipped comparator saturation
-bit, and trie and tail acceptance without canonicity -- every one caught,
-exit 1.
+frozen evidence as of 2026-09-18 (main.py and util/dk_dfa.py), each with
+its recorded quick-mode output: a wrong table entry, floor for ceil in
+M_c, a non-strict orbit oracle, N_p off by one, a flipped comparator
+saturation bit, and trie and tail acceptance without canonicity -- every
+one caught, exit 1.
 
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L20 at 01e88d5a0 by a
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L20 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): ten attacks, runnable
 exact-arithmetic legs (own thresholds and census, the collapse against
 the orbit oracle, a value-tracking DFA, four minimization routes, a
@@ -59,27 +59,27 @@ counterexample or an unproved load-bearing step, part (e) vacuous.
 
 ***
 
-**Subject.** L20 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L20 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/models_computation/L20_dk_exactly_regular/_index.md` with the
 card's Conventions and Scope paragraphs (the card itself was not opened);
 `_proof.md`; `evidence/_index.md` less its one paragraph linking
 `evidence/verify/`, which the preparer removed as excluded material;
 `evidence/main.py` and `evidence/util/dk_dfa.py`; the L20 row of
-`collatz/standing.md` at `01e88d5a0` (`standing_rows.md`); and, as required
+`collatz/standing.md` as of 2026-09-18 (`standing_rows.md`); and, as required
 input, `tools/` at the same revision (`__init__.py`, `core/maps.py`,
 `core/orbits.py`, `core/words.py`, `core/harness.py` and the import lines of
 `cli/*.py`), with `wiki/verification.md` and the Tiers section of
 `wiki/anatomy.md` as the contract. The reviewer checked `_proof.md`,
-`evidence/main.py` and `evidence/util/dk_dfa.py` byte-identical to
-`git show 01e88d5a0:<path>` and left `evidence/_index.md` undiffed to avoid
-the excluded paragraph; the grader repeated the comparison, found
+`evidence/main.py` and `evidence/util/dk_dfa.py` byte-identical to those
+paths as they stood on 2026-09-18 and left `evidence/_index.md` undiffed to
+avoid the excluded paragraph; the grader repeated the comparison, found
 `evidence/_index.md` to differ by exactly that paragraph, and found the
-statement field and the two paragraphs verbatim the card's text at the
-commit. The extraction is not retained, the subject being
-`git show 01e88d5a0:<path>`; the preparer's note in it described only the
-extraction's construction and carried no mathematical content.
+statement field and the two paragraphs verbatim the card's text of that
+date. The extraction is not retained, the subject being the named paths as
+they stood on 2026-09-18 (no copy of that date is retained); the preparer's
+note in it described only the extraction's construction and carried no
+mathematical content.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) returned **refutation-failed** after ten attacks. Every proof
@@ -131,12 +131,12 @@ the k = 2 machine, recomputed the nine counts by its own machine (a boolean
 geq/last tail) and its own partition refinement with a backward-BFS
 distinguishability certificate for every pair of minimized states
 (`grader_check.py`), read the reviewer's census, ray and product-walk code
-for faithfulness, reran the author evidence from a `git archive 01e88d5a0`
-extraction (quick 22/22, full 44/44, exit 0), the reviewer's legs (161 `[ok]`
-lines, exit 0) and the retained harness `evidence/verify/run.py` (six legs,
-exit 0), checked each finding against the frozen bytes, and graded the
-report **PASS**: the verdict refutation-failed is warranted. The grade
-asserts **tier 1 for L20 at `01e88d5a0`**; no tier 2, no Lean declaration
+for faithfulness, reran the author evidence from an extraction of the tree as
+it stood on 2026-09-18 (quick 22/22, full 44/44, exit 0), the reviewer's legs
+(161 `[ok]` lines, exit 0) and the retained harness `evidence/verify/run.py`
+(six legs, exit 0), checked each finding against the frozen bytes, and graded
+the report **PASS**: the verdict refutation-failed is warranted. The grade
+asserts **tier 1 for L20 as of 2026-09-18**; no tier 2, no Lean declaration
 existing for L20.
 
 **Independence.** Fresh context on both sides: the reviewer was given only the
@@ -160,8 +160,8 @@ materiality ruling was needed.
 statement no claim is consumed as a premise: L22 appears once in the proof's
 closing "data, not claims" paragraph and in the Conventions paragraph as a
 cluster page; L129 is a scoping pointer to a separate claim; L21 and L69 are
-convention cross-references. The report read `standing_rows.md` at
-`01e88d5a0` (L20 `proved`, tier 0, no stale mark) and the grader the live
+convention cross-references. The report read `standing_rows.md` as of
+2026-09-18 (L20 `proved`, tier 0, no stale mark) and the grader the live
 ledger at the same revision, whose L20 row reads the same; no premise row
 exists to read, so part (e) is vacuous under the frozen and the live reading
 alike. This filing sets L20's row to tier 1 on this record.
@@ -175,17 +175,17 @@ the standing rules.
 **Reviewed bytes.** The acceptance covers the `statement:` field, the
 Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md` less its
 `verify/` row, `evidence/main.py` and `evidence/util/dk_dfa.py` of L20
-exactly as at `01e88d5a0`:
-`git diff 01e88d5a0 HEAD -- collatz/theory/models_computation/L20_dk_exactly_regular`
-was empty before this filing, and this filing changes the card's `tier:`
-line, `updated:` stamp and body, the description and rows of the `verify/`
-index page and the `verify/` row of `evidence/_index.md`, and adds this
-folder; no reviewed byte changed, so the reviewed text is the current text.
-The wording repairs the review recommends (F1 in `_proof.md`, F2 in the
-card's Scope paragraph, F3 in the `statement:` field) are not made here; each
-is an edit to a reviewed byte, and when one is made the card's standing line
-must say that the current text differs from the reviewed text and by exactly
-what.
+exactly as they stood on 2026-09-18: the L20 folder was byte-identical to its
+text of that date when this filing began, and this filing changes the card's
+`tier:` line, `updated:` stamp and body, the description and rows of the
+`verify/` index page and the `verify/` row of `evidence/_index.md`, and adds
+this folder; no reviewed byte changed, so the reviewed text is the current
+text (on 2026-10-02 `_proof.md` differs from it only by the leaf-page
+delimiter carried into it on 2026-10-01). The wording repairs the review
+recommends (F1 in `_proof.md`, F2 in the card's Scope paragraph, F3 in the
+`statement:` field) are not made here; each is an edit to a reviewed byte,
+and when one is made the card's standing line must say that the current text
+differs from the reviewed text and by exactly what.
 
 **Legs.** `l20_independent.py` is the reviewer's legs A to E, written from the
 statement and `_proof.md` only; leg E alone imports the author's
@@ -229,7 +229,7 @@ exit 0; and every planted control, reconstructed by the lines on the
 `planted/` page, exited 1 with output identical to its recorded log.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `01e88d5a0` under the
+review of the statement, proof and author evidence as of 2026-09-18 under the
 full report contract: restatement, a checklist with every mode and pattern
 (the Collatz-specific 2-adic item included) given a verdict, three
 re-derived weakest steps, the strongest attack (the nine exact minimal counts
@@ -265,7 +265,7 @@ resolved from the file's own location with `pathlib` (the repository root as
 `l20_independent.py`, `grader_check.py` and every log are filed unchanged.
 The planted controls the reviewer ran as seven mutated copies of the frozen
 evidence are filed as the unified diff of each copy against
-`git show 01e88d5a0:<path>`, produced at filing, each a one-line change, and
-each reconstruction reproduces its recorded `quick.log` byte for byte. Not
-retained: the extraction folder and the mutated copies. Reviewer and grader
-are identified by role and model only.
+`<path>` as it stood on 2026-09-18, produced at filing, each a one-line
+change, and each reconstruction reproduces its recorded `quick.log` byte for
+byte. Not retained: the extraction folder and the mutated copies. Reviewer
+and grader are identified by role and model only.

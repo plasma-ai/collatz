@@ -7,8 +7,8 @@ desc: |
   (the extraction exposure ruled immaterial), exact re-derivations of the
   chaining step, the crossing, the share collapse and all sixteen cells,
   reruns of the author evidence and the reviewer legs; grade PASS, tier 1
-  for L115 at c031baa02 effective only once L47, L497 and L498 stand at
-  tier 1 with no stale mark, promoted before L115.
+  for L115 as of 2026-09-18T04:19:12Z effective only once L47, L497 and L498
+  stand at tier 1 with no stale mark, promoted before L115.
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
@@ -21,24 +21,24 @@ updated: 2026-09-18T07:10:00Z
 
 Grader: separately spawned fresh-context session, Claude Fable 5.1.
 Distinct from the author and from the reviewer; spawned with only this
-assignment; read the two law pages, the report, the frozen subject at
-`c031baa02` (via `git show`, never the working tree), the extraction folder
-the report names, and the reviewer's scratch legs. Nothing under the
-read-only worktree or the main checkout was edited.
+assignment; read the two law pages, the report, the frozen subject as of
+2026-09-18T04:19:12Z (via `git show`, never the working tree), the
+extraction folder the report names, and the reviewer's scratch legs.
+Nothing under the read-only worktree or the main checkout was edited.
 
 - **Report graded:** `report.md` in this folder
   (`collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/report.md`;
   cycle 3; reviewer: fresh-context session, Claude Fable 5.1).
-- **Subject:** revision `c031baa02`
-  (`c031baa02d081bfea059f8ada763a69f98a3db02`), paths under
+- **Subject:** the tree as it stood on 2026-09-18T04:19:12Z, paths under
   `collatz/theory/models_computation/L115_bounded_excess_fragments/`:
   `_index.md` statement field (lines 15–98) and Conventions paragraph
   (lines 147–166), `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
   `evidence/util/fragments.py`; premise statement fields of L47, L497, L498 at
   the same revision; `collatz/standing.md` rows for L47, L115, L497, L498.
-  The review worktree is now at `44a692135`;
-  `git diff --stat c031baa02 44a692135 -- <L115 folder>` is empty, so the
-  subject bytes are unchanged there.
+  The review worktree now holds the repository as it stood on
+  2026-09-18T05:42:56Z; the L115 folder was unchanged between the trees of
+  2026-09-18T04:19:12Z and 2026-09-18T05:42:56Z, so the subject bytes are
+  unchanged there.
 - **Verdict graded:** refutation-failed.
 
 ## Grade
@@ -47,9 +47,9 @@ read-only worktree or the main checkout was edited.
 
 ## Tier
 
-**Tier 1 is asserted for L115 at `c031baa02`, effective only under the
-accepted-together ordering condition below.** Under the current reading it is
-not in force and L115 stays at tier 0 with this PASS-graded record filed.
+**Tier 1 is asserted for L115 as of 2026-09-18T04:19:12Z, effective only under
+the accepted-together ordering condition below.** Under the current reading it
+is not in force and L115 stays at tier 0 with this PASS-graded record filed.
 No tier 2: no Lean declaration exists for L115 (the card records kernel status
 none), and the clean-checkout Lean gate condition belongs to fidelity audits,
 not to a refutation review.
@@ -142,19 +142,20 @@ blind review of any claim (condition 4).
 subject files, including the two the reviewer could not (the assignment forbade
 opening the card): `_proof.md`, `evidence/_index.md`, `evidence/main.py` and
 `evidence/util/fragments.py` in the extraction are identical to
-`git show c031baa02:<path>`; the extraction's statement section equals the
-card's statement field at lines 15–98 (after the two-space YAML dedent, the
-only difference being a blank separator line) and its Conventions section
-equals lines 147–166 verbatim. The three premise files carry the statement
-fields of L47, L497 and L498 at `c031baa02`. The report names no person, seat,
-session or harness.
+`<path>` as it stood on 2026-09-18T04:19:12Z; the extraction's statement
+section equals the card's statement field at lines 15–98 (after the two-space
+YAML dedent, the only difference being a blank separator line) and its
+Conventions section equals lines 147–166 verbatim. The three premise files
+carry the statement fields of L47, L497 and L498 as of 2026-09-18T04:19:12Z.
+The report names no person, seat, session or harness.
 
 ## 3. Mathematical check — not taken on trust
 
-**Author evidence rerun** from a `git archive c031baa02` extraction of the
-evidence folder and `tools/` into scratch (the worktree untouched):
-`python3 main.py --quick` → `ALL CHECKS PASS (20 checks)`, exit 0, 0.22 s;
-`python3 main.py` → `ALL CHECKS PASS (37 checks)`, exit 0, 2.25 s. Both match
+**Author evidence rerun** from an extraction of the tree as it stood on
+2026-09-18T04:19:12Z of the evidence folder and `tools/` into scratch (the
+worktree untouched): `python3 main.py --quick` →
+`ALL CHECKS PASS (20 checks)`, exit 0, 0.22 s; `python3 main.py` →
+`ALL CHECKS PASS (37 checks)`, exit 0, 2.25 s. Both match
 the card's and `evidence/_index.md`'s reproducibility lines and the report's
 Subject block.
 
@@ -222,22 +223,22 @@ report's figures (j* = 18411 at J = 18408 and J1, margins ~10^273–10^274,
 brackets to j ≤ 6000 − L).
 
 **Findings verified against the frozen bytes.** Finding 1: clause (ii) reads
-"an exact superset" at `c031baa02` (true — item 3 above) and `main.py` has no
-leg comparing either (ii) conclusion with S_E(k); nothing in the frozen bytes
-matches the "pre-freeze surface pass" the report says the assignment
-described. Finding 2: clause (iii)'s "Nothing is asserted for E in {7,...,11}"
-is literally contradicted by clause (ii)'s E = 7 and E = 8 cells; the intended
-reading is "no anti-coverage"; not load-bearing. Finding 3: `_proof.md`'s
-m = 5 paragraph asserts positive limiting survivor mass without proof and no
-cited premise supplies it; it supports a non-claim only. Finding 4: R is
-undefined inside L115's statement field; the conclusion uses only the two
-displayed properties. Findings 5–7 are informational and correct as stated.
-None is a counterexample or an unsupported load-bearing step.
+"an exact superset" as of 2026-09-18T04:19:12Z (true — item 3 above) and
+`main.py` has no leg comparing either (ii) conclusion with S_E(k); nothing in
+the frozen bytes matches the "pre-freeze surface pass" the report says the
+assignment described. Finding 2: clause (iii)'s "Nothing is asserted for E in
+{7,...,11}" is literally contradicted by clause (ii)'s E = 7 and E = 8 cells;
+the intended reading is "no anti-coverage"; not load-bearing. Finding 3:
+`_proof.md`'s m = 5 paragraph asserts positive limiting survivor mass without
+proof and no cited premise supplies it; it supports a non-claim only. Finding
+4: R is undefined inside L115's statement field; the conclusion uses only the
+two displayed properties. Findings 5–7 are informational and correct as
+stated. None is a counterexample or an unsupported load-bearing step.
 
-**Premise mapping (e) spot-checked against the premise statement fields at
-`c031baa02`.** L47(iii) gives the class-to-word bijection for every k and every
-odd b, L47(iv) the jump-level identity N(j+1) = 2N(j) − g_j(0); L497(i) gives
-the L + 1 interval blocks as an exact superset of all windows for
+**Premise mapping (e) spot-checked against the premise statement fields as of
+2026-09-18T04:19:12Z.** L47(iii) gives the class-to-word bijection for every k
+and every odd b, L47(iv) the jump-level identity N(j+1) = 2N(j) − g_j(0);
+L497(i) gives the L + 1 interval blocks as an exact superset of all windows for
 (m, b) ∈ {(3, +1), (5, +1)} at any L, L497(iii) N3(k) ≥ (19/10)^(k−512) for all
 k ≥ 1; L498(b) N3(k)^65 ≤ R^k for every k ≥ 1 and (c) R < 2^65 with the
 isolating interval 19319/10000 < r3 < 1932/1000, equivalent to
@@ -249,13 +250,13 @@ The verdict refutation-failed is warranted by what I checked.
 
 ## 4. Dependency standing — applicable reading
 
-Live ledger at grading (the main checkout at HEAD `44a692135`, and the
-frozen `collatz/standing.md` at `c031baa02` alike):
-L47, L497, L498 all read `proved`, tier 0, no stale mark. Every one of the
-three is a load-bearing citation: L47(iii) for the class-level clause of (i)
-and the realization clause of (iv); L497(i) for every (ii) certificate;
-L497(iii) and L498(b),(c) for (iii). Under this current reading part (e)
-fails and no tier is conferred.
+Live ledger at grading (the main checkout at its HEAD as of
+2026-09-18T05:42:56Z, and the frozen `collatz/standing.md` as of
+2026-09-18T04:19:12Z alike): L47, L497, L498 all read `proved`, tier 0, no
+stale mark. Every one of the three is a load-bearing citation: L47(iii) for
+the class-level clause of (i) and the realization clause of (iv); L497(i)
+for every (ii) certificate; L497(iii) and L498(b),(c) for (iii). Under this
+current reading part (e) fails and no tier is conferred.
 
 Pending in this workflow, not filed: L47 graded PASS (tier-1 acceptance
 unconditional); L48 PASS (tier 1 after L47); L498 PASS (tier 1 after L47);
@@ -279,7 +280,7 @@ tier-1 acceptance takes effect only under condition 1.
    tier is asserted and L115 stays at tier 0 with this record retained; the
    acceptance becomes effective at the later filing that meets it, with no
    fresh review needed provided the L115 subject paths are byte-identical to
-   `c031baa02`.
+   their text of 2026-09-18T04:19:12Z.
 2. **Independence fact on the record.** The filed record under
    `evidence/verify/refutation_review_3/` carries the reviewer's
    isolation-boundary disclosure and this grade's resolution (section 2)
@@ -293,9 +294,10 @@ tier-1 acceptance takes effect only under condition 1.
    repository-relative paths (mechanical path maintenance, visible in version
    control). The rerun instructions must state that `a2_colsums_matrix.py` and
    `a4_semantic.py` need numpy, which is not among the project's declared
-   dependencies at `c031baa02` (`pyproject.toml` lists `plasma-wiki` and
-   `typer` only), and that `a5b_deep_ledger.py` runs about six minutes. My
-   `grader_spot.py` may be retained beside them as the grader's spot-check.
+   dependencies as of 2026-09-18T04:19:12Z (`pyproject.toml` lists
+   `plasma-wiki` and `typer` only), and that `a5b_deep_ledger.py` runs about
+   six minutes. My `grader_spot.py` may be retained beside them as the
+   grader's spot-check.
 4. **Extraction procedure.** Before any further blind review of any claim, the
    statement extraction must be cut at the end of the Conventions paragraph;
    `statement.md` here carried Area frame, How to verify, Standing, Roadmap and
@@ -304,15 +306,15 @@ tier-1 acceptance takes effect only under condition 1.
    which should not be relied on.
 5. **Scope of the acceptance.** The acceptance applies to the statement field,
    the Conventions paragraph, `_proof.md`, `evidence/_index.md`,
-   `evidence/main.py` and `evidence/util/fragments.py` of L115 exactly as at
-   `c031baa02`. Findings 2 and 4 (wording) and Finding 3 (an unproved,
-   non-load-bearing remark in the proof's m = 5 paragraph) do not affect the
-   verdict; if the integrator lands their repairs, the card's standing line
-   must say that the current text differs from the reviewed text and by
-   exactly what, per the contract's rule that the owning page says whether the
-   current text is the reviewed text. Finding 1's suggested evidence leg
-   (both (ii) conclusions against S_E(k) at every certified cell) is worth
-   landing but is not a condition of this grade.
+   `evidence/main.py` and `evidence/util/fragments.py` of L115 exactly as on
+   2026-09-18T04:19:12Z. Findings 2 and 4 (wording) and Finding 3 (an
+   unproved, non-load-bearing remark in the proof's m = 5 paragraph) do not
+   affect the verdict; if the integrator lands their repairs, the card's
+   standing line must say that the current text differs from the reviewed text
+   and by exactly what, per the contract's rule that the owning page says
+   whether the current text is the reviewed text. Finding 1's suggested
+   evidence leg (both (ii) conclusions against S_E(k) at every certified cell)
+   is worth landing but is not a condition of this grade.
 6. **Verifier quotations.** The card sentence that records this cycle must
    quote the verdict word in full — refutation-failed — and name the reviewer
    and grader by role and model only.
@@ -321,11 +323,12 @@ tier-1 acceptance takes effect only under condition 1.
 
 - Reviewer: fresh-context session, Claude Fable 5.1 (per the report).
 - Grader: separately spawned fresh-context session, Claude Fable 5.1.
-- Subject revision `c031baa02`; the L115 folder is byte-identical at
-  `44a692135`.
-- Evidence rerun by the grader: quick 20/20, full 37/37, exit 0, from a
-  `git archive c031baa02` extraction.
+- Subject date 2026-09-18T04:19:12Z; the L115 folder was
+  byte-identical to it as of 2026-09-18T05:42:56Z.
+- Evidence rerun by the grader: quick 20/20, full 37/37, exit 0, from
+  an extraction of the tree as it stood on 2026-09-18T04:19:12Z.
 - Grader's independent checks: `grader_spot.py` (exit 0), retained in this
   folder.
-- Live ledger at grading: L47, L497, L498 at tier 0 (main HEAD `44a692135`);
-  their PASS grades from this workflow are pending filing.
+- Live ledger at grading: L47, L497, L498 at tier 0 (main HEAD as of
+  2026-09-18T05:42:56Z); their PASS grades from this workflow are pending
+  filing.

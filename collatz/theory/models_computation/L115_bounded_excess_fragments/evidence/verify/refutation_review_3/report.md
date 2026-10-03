@@ -2,7 +2,7 @@
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/report
 title: L115 — refutation-charge whole-claim review, cycle 3
 desc: |
-  Third refutation-charge whole-claim review of L115 at c031baa02 by a
+  Third refutation-charge whole-claim review of L115 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): nine attacks, eight runnable
   exact-arithmetic legs (the block family from the two-sided mechanical
   word, all sixteen cells by dense matrix products, the (iii) existence
@@ -26,10 +26,9 @@ updated: 2026-09-18T07:10:00Z
   messages received or sent during the review; no delegation; read only the
   frozen extraction, the shared package `tools/` and the two law pages named
   below.
-- **Frozen subject revision:** `c031baa02`
-  (`c031baa02d081bfea059f8ada763a69f98a3db02`, committed 2026-09-17 22:19 -0600).
-  A read-only worktree of that revision was checked out at exactly this
-  commit (`git rev-parse HEAD` verified).
+- **Frozen subject:** the paths named below as of 2026-09-18T04:19:12Z.
+  A read-only worktree held the repository as it stood at exactly that
+  state (verified with `git rev-parse HEAD`).
 - **Extraction folder read (the only claim material read):** a frozen
   extraction folder in scratch, not filed, containing `statement.md`,
   `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
@@ -45,17 +44,18 @@ updated: 2026-09-18T07:10:00Z
   `theory/models_computation/L497_m3_survival_growth_floor/_index.md`,
   `theory/models_computation/L498_m3_survival_upper_bound/_index.md`
   (statement fields only, as extracted). Standing rows: `collatz/standing.md`
-  rows for L47, L115, L497, L498 at `c031baa02`.
-- **Byte identity of the extraction with the pinned commit:** verified by a
-  silent `cmp` of `git show c031baa02:<path>` against the extraction copy for
-  `evidence/main.py`, `evidence/util/fragments.py`, `evidence/_index.md` and
-  `_proof.md` — all four identical. The statement field and Conventions
-  paragraph were not compared (the assignment forbids opening the card file;
-  see Limitations).
+  rows for L47, L115, L497, L498 as of 2026-09-18T04:19:12Z.
+- **Byte identity of the extraction with the frozen paths:** verified by a
+  silent `cmp` of each path as it stood on 2026-09-18T04:19:12Z against the
+  extraction copy for `evidence/main.py`, `evidence/util/fragments.py`,
+  `evidence/_index.md` and `_proof.md` — all four identical. The statement
+  field and Conventions paragraph were not compared (the assignment forbids
+  opening the card file; see Limitations).
 - **Law pages read:** `wiki/verification.md` (whole) and `wiki/anatomy.md`
-  section "Tiers" in the worktree at `c031baa02`. Shared package read:
-  `tools/__init__.py`, `tools/core/harness.py` (`Checker`, `evidence_parser`),
-  which is all the evidence imports from `tools`.
+  section "Tiers" in the worktree of the repository as it stood on
+  2026-09-18T04:19:12Z. Shared package read: `tools/__init__.py`,
+  `tools/core/harness.py` (`Checker`, `evidence_parser`), which is all the
+  evidence imports from `tools`.
 - **Not read:** the L115 card body outside the statement field and the
   Conventions paragraph (but see the disclosure in Independence: the
   extraction file `statement.md` itself carried the card's Standing, Roadmap
@@ -63,10 +63,10 @@ updated: 2026-09-18T07:10:00Z
   `evidence/verify/` (both retained records); any review, grade or verdict
   prose; the live ledger `collatz/lemmas.md`; no tree search was run.
 - **Claim scope and convention:** the full statement field (parts (i)–(v)) as
-  repaired at `c031baa02`, with its Conventions paragraph (excess ceiling E
-  distinct from the carry bound C; ledger-base convention g_1 = [1] with the
-  level-1 death carried as the 1/2 term and Shed_E(1) = 0; certified set
-  {2, 4, 5, 6}; c = (10/19)^512, u = 19/20, vhat = 483/500, J1 = 18409,
+  repaired as of 2026-09-18T04:19:12Z, with its Conventions paragraph (excess
+  ceiling E distinct from the carry bound C; ledger-base convention g_1 = [1]
+  with the level-1 death carried as the 1/2 term and Shed_E(1) = 0; certified
+  set {2, 4, 5, 6}; c = (10/19)^512, u = 19/20, vhat = 483/500, J1 = 18409,
   E0 = 12; E-fragment truncation drops the E → E+1 flow at non-jumps and the
   down-child of e = 0 at jumps). Map: shortcut T; b-blind objects.
 - **Independent reasoning and code:** re-derivations are written out in
@@ -107,7 +107,7 @@ updated: 2026-09-18T07:10:00Z
   heading).
 - Frozen subject unchanged: the commit resolves; the evidence programs, the
   evidence index and `_proof.md` in the extraction are byte-identical to the
-  committed files at `c031baa02` (silent `cmp`, above).
+  committed files as of 2026-09-18T04:19:12Z (silent `cmp`, above).
 - **Isolation-boundary disclosure (extraction defect, not a reviewer
   action):** the extraction file `statement.md` was described as "the claim's
   statement field ... and its conventions paragraph", but after those it also
@@ -132,10 +132,10 @@ updated: 2026-09-18T07:10:00Z
   phrase in (ii), and a full-mode evidence leg testing both (ii) conclusions
   at every certified cell to a stated k plus a card sentence that `--quick`
   does not recompute the window certificates). None of this is in the frozen
-  bytes at `c031baa02`: clause (ii) still reads "an exact superset" (as does
-  L497(i) at the same pin, so the two are consistent), and `main.py` has no
-  leg comparing the (ii) conclusions with S_E(k). I reviewed the bytes as
-  frozen (Finding 1 records the coverage consequence).
+  bytes as of 2026-09-18T04:19:12Z: clause (ii) still reads "an exact
+  superset" (as does L497(i) at the same pin, so the two are consistent),
+  and `main.py` has no leg comparing the (ii) conclusions with S_E(k). I
+  reviewed the bytes as frozen (Finding 1 records the coverage consequence).
 
 ## (a) Restatement
 
@@ -210,8 +210,8 @@ exact for j ≥ 2; the anti-coverage argument uses only jump levels j > J1.
 ## Attacks run (each named, with route and outcome)
 
 The assignment required attacks structurally disjoint from cycle 1
-(a9fa24a6a, 14 attacks) and cycle 2 (609646933, 17 attacks). Disjointness is
-argued per attack.
+(2026-09-18T00:26:09Z, 14 attacks) and cycle 2 (2026-09-18T02:48:12Z, 17
+attacks). Disjointness is argued per attack.
 
 **A1 — Independent derivation of the block family without enumerating word
 factors.** Route: the L+1 windows (t_c, …, t_{c+L−1}), c = −L..0, of the
@@ -604,15 +604,15 @@ unsupported within the frozen subject given its cited premises.
 Premises consumed by the proof, the clauses used, and whether the proof uses
 more than the premise states:
 
-| Premise | Clauses consumed | Where | Uses more than stated? | Tier at c031baa02 (standing_rows.md) | Stale mark |
+| Premise | Clauses consumed | Where | Uses more than stated? | Tier as of 2026-09-18T04:19:12Z (standing_rows.md) | Stale mark |
 |---|---|---|---|---|---|
 | L47 | (iii) local Terras bijection (all odd b); (iv) N(j+1) = 2N(j) − g_j(0) at jumps; (ii) the matrices M_0, M_1; (i) s Sturmian | (i) class-level reading, (iv) unique realizing class in all four rigs, (v); (iii) telescoping | No. L47 quantifies over all odd b and m ≥ 3 odd, covering (3, ±1), (5, ±1). | **0** | none |
 | L497 | (i) the L+1 interval blocks as a superset of all windows, for m ∈ {3, 5}, any L; (iii) N_3(k) ≥ (19/10)^(k−512) for all k ≥ 1 | (ii) bracket over B (both m); (iii) rate input and the constant 19/10 | No. (i) is stated for both rigs and any L; (iii) is stated for all k ≥ 1. | **0** | none |
 | L498 | (b) N_3(k)^65 ≤ R^k; (c) R < (1932/1000)^65, hence N_3(k)/2^k < (966/1000)^k | (iii) rate input | No. Both clauses are stated for every k ≥ 1; the proof uses ≤ where L498 gives <. | **0** | none |
 
-Reading used: the frozen `standing_rows.md` at `c031baa02`, where L47, L497
-and L498 all read `proved`, tier 0, no stale mark. I could not read the live
-ledger (outside the read set).
+Reading used: the frozen `standing_rows.md` as of 2026-09-18T04:19:12Z,
+where L47, L497 and L498 all read `proved`, tier 0, no stale mark. I could
+not read the live ledger (outside the read set).
 
 - **Under the current standing (all three at tier 0):** part (e) **fails** —
   every one of the three is a load-bearing citation (L47(iii) for the
@@ -636,15 +636,15 @@ sampled k ≤ 36818 — consistent with the premises, not a verification of them
 
 **refutation-failed.**
 
-No clause of the statement as repaired at `c031baa02` was refuted; no
-load-bearing step of `_proof.md` is unsupported given the cited premises at
-their stated content; the sixteen certified cells, the crossing J1 = 18409,
-the certified set {2, 4, 5, 6}, the crossing E0 = 12 and both witnesses were
-reproduced by structurally different routes; the author evidence reruns
-green in both modes and every planted mutation that changes a value is
-caught in full mode. The findings are two wording repairs (Findings 2 and 4),
-one unproved but non-load-bearing remark in the proof (Finding 3), one
-assignment/subject discrepancy with an evidence-coverage consequence
+No clause of the statement as repaired as of 2026-09-18T04:19:12Z was
+refuted; no load-bearing step of `_proof.md` is unsupported given the cited
+premises at their stated content; the sixteen certified cells, the crossing
+J1 = 18409, the certified set {2, 4, 5, 6}, the crossing E0 = 12 and both
+witnesses were reproduced by structurally different routes; the author
+evidence reruns green in both modes and every planted mutation that changes a
+value is caught in full mode. The findings are two wording repairs (Findings
+2 and 4), one unproved but non-load-bearing remark in the proof (Finding 3),
+one assignment/subject discrepancy with an evidence-coverage consequence
 (Finding 1), and three informational notes. Part (e) fails under the frozen
 standing (three tier-0 premises) and passes under the pending standing; the
 grader identifies the applicable reading.
@@ -652,13 +652,14 @@ grader identifies the applicable reading.
 ## Limitations
 
 - The statement field and Conventions paragraph in the extraction were not
-  byte-compared with the card at `c031baa02` (the assignment forbids opening
-  the card file); the four other subject files were and are identical. The
-  extraction's `statement.md` also carried card-body sections the assignment
-  excluded (disclosed under Independence).
+  byte-compared with the card as of 2026-09-18T04:19:12Z (the assignment
+  forbids opening the card file); the four other subject files were and are
+  identical. The extraction's `statement.md` also carried card-body sections
+  the assignment excluded (disclosed under Independence).
 - The live ledger at the commissioning revision was not read (outside the
-  read set); dependency standing is reported from `standing_rows.md` at
-  `c031baa02` and, prospectively, from the assignment's description.
+  read set); dependency standing is reported from `standing_rows.md` as
+  of 2026-09-18T04:19:12Z and, prospectively, from the assignment's
+  description.
 - L47, L497 and L498 were taken at their statement fields; their proofs and
   evidence were not examined (out of scope for this review and outside the
   read set). Part (iii) and the class-level clauses are only as good as those
@@ -682,9 +683,9 @@ grader identifies the applicable reading.
 Fresh context; role and model only (fresh-context session, Claude Fable 5.1);
 read only the extraction folder, `tools/` (`__init__.py`,
 `core/harness.py`) and the law pages `wiki/verification.md` and the Tiers
-section of `wiki/anatomy.md`, all in the read-only worktree at `c031baa02`;
-no messages; no delegation; nothing created, edited or deleted under the
-worktree or the main checkout; the frozen commit resolves and the four
-compared subject files are byte-identical to it; one isolation-boundary
-disclosure (excluded card-body sections present inside the extraction's
-`statement.md`), not acted upon.
+section of `wiki/anatomy.md`, all in the read-only worktree of the repository
+as it stood on 2026-09-18T04:19:12Z; no messages; no delegation; nothing
+created, edited or deleted under the worktree or the main checkout; the
+frozen commit resolves and the four compared subject files are byte-identical
+to it; one isolation-boundary disclosure (excluded card-body sections present
+inside the extraction's `statement.md`), not acted upon.

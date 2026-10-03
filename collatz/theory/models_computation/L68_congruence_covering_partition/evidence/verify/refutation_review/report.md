@@ -1,8 +1,8 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/report
-title: L68 refutation-charge whole-claim review (frozen at 4b32b39b7)
+title: L68 refutation-charge whole-claim review (frozen on 2026-09-18)
 desc: |
-  Refutation-charge whole-claim review of L68 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L68 as of 2026-09-18 by a
   fresh-context session: twelve attacks with runnable exact-arithmetic
   legs; verdict refuted-as-stated on the (3, -1) piece-inventory clause
   with the exact witness level 3, class 5 mod 8, U = 4, every other clause
@@ -13,7 +13,7 @@ created: 2026-09-18T21:10:00Z
 updated: 2026-09-18T22:10:39Z
 ---
 
-# L68 refutation-charge whole-claim review (frozen at 4b32b39b7)
+# L68 refutation-charge whole-claim review (frozen on 2026-09-18)
 
 ***
 
@@ -29,12 +29,12 @@ what it counts; every other clause survived the attacks below). Details in
   given only the assignment text, the frozen extraction, the shared
   `tools/` package and the two law pages; no messages were received and no
   work was delegated.
-- Frozen subject revision: `4b32b39b7` (a read-only worktree at that
-  revision resolves to `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`).
+- Frozen subject: the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date).
 - Extraction folder read (all of it, nothing else under the corpus): a
   frozen extraction folder in scratch, not filed, holding these files:
   - `statement.md` -- the `statement:` field of the L68 card with the card's
-    Conventions paragraph (no Scope paragraph exists), frozen at 4b32b39b7;
+    Conventions paragraph (no Scope paragraph exists), frozen on 2026-09-18;
     repository path as the extraction names it: the card
     `theory/models_computation/L68_congruence_covering_partition/_index.md`
     under the `collatz/` corpus root (card file itself not opened).
@@ -49,8 +49,8 @@ what it counts; every other clause survived the attacks below). Details in
     fields of `theory/models_computation/L20_dk_exactly_regular/_index.md`
     and `theory/models_computation/L21_fixed_level_obstruction/_index.md`,
     with their tiers.
-  - `standing_rows.md` -- the L20 and L21 rows of `collatz/standing.md` at
-    4b32b39b7.
+  - `standing_rows.md` -- the L20 and L21 rows of `collatz/standing.md` as
+    of 2026-09-18.
 - Also read, in the read-only worktree: `wiki/verification.md` (whole page),
   `wiki/anatomy.md` section "Tiers" (lines 280-322), `tools/__init__.py`,
   `tools/core/__init__.py`, `tools/core/harness.py`, `tools/core/maps.py`
@@ -99,10 +99,10 @@ Fresh context: this session had no prior exposure to L68 or its authors'
 working material. Allowed material: the extraction folder, the shared
 `tools/` package, `wiki/verification.md`, `wiki/anatomy.md` "Tiers". All of
 it was read, nothing else in the corpus was opened, and no search over the
-tree was made. The frozen subject stayed unchanged: the worktree HEAD is
-4b32b39b7 and the extraction files are what was read. No excluded
-communication reached this session; the only input was the assignment text.
-No delegation.
+tree was made. The frozen subject stayed unchanged: the worktree held the
+repository as it stood on 2026-09-18 and the extraction files are what was
+read. No excluded communication reached this session; the only input was
+the assignment text. No delegation.
 
 ## (a) Restatement
 
@@ -457,7 +457,7 @@ proof step survived (Attacks 2-7, 9, 11).
 
 ## (e) Dependencies
 
-Standing rows read from `standing_rows.md` at 4b32b39b7:
+Standing rows read from `standing_rows.md` as of 2026-09-18:
 
 - L20 (dk exactly regular), models_computation, proved, **tier 1**, no
   stale mark. Declared in `depends_on`; not cited in the proof; context
@@ -478,9 +478,10 @@ Standing rows read from `standing_rows.md` at 4b32b39b7:
 
 No undeclared row is cited by the frozen statement or proof (L67 is
 mentioned only by contrast in the Conventions paragraph and is not
-consumed). Dependency reading used: the frozen standing rows at 4b32b39b7;
-the live ledger was outside my read set (limitation below). Both cited
-premises stand at tier 1 in that reading, so (e) is satisfied under it.
+consumed). Dependency reading used: the frozen standing rows as of
+2026-09-18; the live ledger was outside my read set (limitation below).
+Both cited premises stand at tier 1 in that reading, so (e) is satisfied
+under it.
 
 ## Verdict
 
@@ -517,8 +518,9 @@ not this one.
 ## Limitations
 
 - I did not read the live claim ledger or `collatz/standing.md` at HEAD; the
-  dependency reading is the frozen rows at 4b32b39b7. If L20 or L21 changed
-  standing after that revision, the grader should apply the live reading.
+  dependency reading is the frozen rows as of 2026-09-18. If L20 or L21
+  changed standing after that revision, the grader should apply the live
+  reading.
 - The full recorded survivor table (k <= 18) and the (5, +1) table are
   evidence constants; only N3(20) and N3(40) appear in L21's statement
   field in my read set. I recomputed every value independently, so nothing
@@ -542,9 +544,10 @@ Fresh context; role and model only: fresh-context session, Claude Fable
 5.1. Read only the extraction folder, the shared `tools/` package
 (`tools/__init__.py`, `tools/core/__init__.py`, `tools/core/harness.py`,
 `tools/core/maps.py`) and the two law pages (`wiki/verification.md`,
-`wiki/anatomy.md` "Tiers") in the read-only worktree at 4b32b39b7. Did not
-open the card file, other cards, research pages, `evidence/verify/`, any
-review or grade, and did not search the tree. No messages were sent or
-received; no delegation. Nothing under the worktree or the main checkout
-was created, edited or deleted; all reviewer files lived in a scratch
-folder at review time and are filed in this record folder.
+`wiki/anatomy.md` "Tiers") in the read-only worktree of the repository as
+it stood on 2026-09-18. Did not open the card file, other cards, research
+pages, `evidence/verify/`, any review or grade, and did not search the
+tree. No messages were sent or received; no delegation. Nothing under the
+worktree or the main checkout was created, edited or deleted; all reviewer
+files lived in a scratch folder at review time and are filed in this
+record folder.

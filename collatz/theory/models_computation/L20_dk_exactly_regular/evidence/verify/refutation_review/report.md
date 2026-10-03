@@ -2,7 +2,7 @@
 name: theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/report
 title: "L20 (D_k exactly regular): refutation-charge whole-claim review"
 desc: |
-  Refutation-charge whole-claim review of L20 at 01e88d5a0 by a
+  Refutation-charge whole-claim review of L20 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): ten attacks, runnable
   exact-arithmetic legs (own thresholds and census, the collapse against
   the orbit oracle, a value-tracking DFA, four minimization routes, a
@@ -26,9 +26,9 @@ Verdict: **refutation-failed**.
 - Reviewer: fresh-context session, Claude Fable 5.1.
 - Charge: refutation-charge whole-claim review of the statement field of L20
   and its proof, with the author evidence rerun and independently rebuilt.
-- Frozen subject revision: `01e88d5a0` (full object
-  `01e88d5a0095d98557da460abc3b43cf79eda510`; the commit resolves in the
-  read-only worktree, whose HEAD is that commit with a clean tree).
+- Frozen subject: the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, with a
+  clean tree).
 - Extraction folder read: a frozen extraction folder in scratch, not filed,
   containing `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `evidence/util/dk_dfa.py`, `standing_rows.md`,
@@ -45,10 +45,11 @@ Verdict: **refutation-failed**.
     preparer);
   - `collatz/theory/models_computation/L20_dk_exactly_regular/evidence/main.py`;
   - `collatz/theory/models_computation/L20_dk_exactly_regular/evidence/util/dk_dfa.py`;
-  - required input: `tools/` at `01e88d5a0` (read from the worktree;
-    `git diff --quiet 01e88d5a0 HEAD -- tools/` is empty).
-- Frozen-subject check: `git show 01e88d5a0:<path> | cmp` finds `_proof.md`,
-  `evidence/main.py` and `evidence/util/dk_dfa.py` byte-identical to the
+  - required input: `tools/` as of 2026-09-18 (read from the
+    worktree, whose `tools/` was the text of that date).
+- Frozen-subject check: `cmp` against the frozen paths as they stood on
+  2026-09-18 finds `_proof.md`, `evidence/main.py` and
+  `evidence/util/dk_dfa.py` byte-identical to the
   extraction. `evidence/_index.md` was not diffed (its omitted paragraph is
   excluded material); the preparer's note that every other byte is identical
   is taken as stated. The card `_index.md` exists at the commit and was not
@@ -308,8 +309,8 @@ k <= 18 (F6), so no straddling failure exists. Both attacks failed.
   instead of this page. Classification: scoping pointer to a separate
   claim; not consumed; not an (e) citation.
 - **L21, L69**: Conventions cross-references only; not consumed.
-- Dependency standing read (`standing_rows.md` at `01e88d5a0`): the only row
-  supplied is L20 itself — `models_computation | proved | 0 |` (no stale
+- Dependency standing read (`standing_rows.md` as of 2026-09-18): the only
+  row supplied is L20 itself — `models_computation | proved | 0 |` (no stale
   mark). No premise rows exist to read. The live ledger at verdict filing
   was outside the read set; with no consumed premises, (e) is vacuously
   satisfied under both the frozen and any live reading.
@@ -359,20 +360,21 @@ or checklist failure was found.
 
 ## Verdict
 
-**refutation-failed.** The frozen statement of L20 at `01e88d5a0` survived
-the commissioned attacks under the full contract: the exact regularity
-theorem and per-class collapse re-derive cleanly and match direct orbit
-computation everywhere tested; the M_c in {0, 1} census and the nine exact
-minimal complete-DFA counts were rebuilt by structurally independent routes
-and agree; the author machine is proved language-equivalent to the
-reviewer's; the harness has a failing input for every leg.
+**refutation-failed.** The frozen statement of L20 as of 2026-09-18
+survived the commissioned attacks under the full contract: the exact
+regularity theorem and per-class collapse re-derive cleanly and match
+direct orbit computation everywhere tested; the M_c in {0, 1} census and
+the nine exact minimal complete-DFA counts were rebuilt by structurally
+independent routes and agree; the author machine is proved
+language-equivalent to the reviewer's; the harness has a failing input for
+every leg.
 
 ## Limitations
 
 - The live claim ledger and `collatz/standing.md` at verdict filing were
   outside the read set; dependency standing is read from
-  `standing_rows.md` at `01e88d5a0`. Since no premise is consumed, this does
-  not affect (e).
+  `standing_rows.md` as of 2026-09-18. Since no premise is consumed, this
+  does not affect (e).
 - `evidence/_index.md` in the extraction omits one paragraph (a link to
   `evidence/verify/`); I did not diff it against the commit to avoid reading
   excluded material and rely on the preparer's byte-identity statement for

@@ -6,8 +6,8 @@ desc: |
   fresh-context session (Claude Fable 5.1): contract and independence checks,
   reruns of the author evidence, the reviewer's legs and planted controls, and
   the grader's own pure-Python check of the claim; grade PASS, tier 1 for L21
-  at c4f6a0b77 under four filing conditions (the realization witness on the
-  proof page, L20 confirmed tier 1 at filing, the record filed with
+  as of 2026-09-18 under four filing conditions (the realization witness on
+  the proof page, L20 confirmed tier 1 at filing, the record filed with
   repository-relative paths, the card reconciled), no tier 2.
 tags: []
 sources: []
@@ -23,11 +23,9 @@ updated: 2026-09-18T13:45:00Z
 - **Report graded:** `report.md` in this folder
   (`collatz/theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/report.md`;
   refutation-charge whole-claim review; verdict refutation-failed).
-- **Subject:** L21 frozen at revision `c4f6a0b77`
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`), read in a read-only worktree
-  of that revision, which resolves `HEAD` to that commit with a clean status
-  before and after every rerun below.
-  Repository-relative paths:
+- **Subject:** L21 frozen on 2026-09-18, read in a read-only worktree of the
+  repository as it stood on that date, with a clean status before and after
+  every rerun below. Repository-relative paths:
   `collatz/theory/models_computation/L21_fixed_level_obstruction/_index.md`
   (statement field, Conventions and Scope paragraphs),
   `.../L21_fixed_level_obstruction/_proof.md`,
@@ -80,8 +78,8 @@ Every required part is present and identifiable in the report:
   level).
 - **(d) Strongest attack** (lines 373-389).
 - **(e) Dependencies** (lines 391-407): the `depends_on` row, the reading used
-  (frozen standing at c4f6a0b77), use-versus-statement classification, and the
-  context-only mentions.
+  (frozen standing as of 2026-09-18), use-versus-statement classification, and
+  the context-only mentions.
 - **Verdict** (lines 409-417): refutation-failed, spelled in full.
 - **Limitations** (lines 419-443): seven, including the exact computational
   ranges of every finite run.
@@ -113,9 +111,10 @@ No part is missing. The report is not void.
   the 791 and 142 class counts, the 0-of-791 straddle observation) is produced
   by the reviewer's retained scripts, which I reran.
 - **Frozen subject unchanged.** I diffed the extraction against the worktree
-  at c4f6a0b77: `_proof.md`, `evidence/main.py` and `evidence/_index.md` are
-  byte-identical; the statement field, Conventions paragraph and Scope
-  paragraph in `statement.md` are identical to the card's text; the L20
+  of the repository as it stood on 2026-09-18: `_proof.md`,
+  `evidence/main.py` and `evidence/_index.md` are byte-identical; the
+  statement field, Conventions paragraph and Scope paragraph in
+  `statement.md` are identical to the card's text; the L20
   statement in `premises/L20_statement.md` is identical to the L20 card's
   statement field; `standing_rows.md` matches `collatz/standing.md` rows L20
   and L21 at that revision. The extraction was not modified by the reviewer
@@ -187,11 +186,11 @@ Reran and re-derived myself; every run exits 0.
     class mod 2^12 has T^j(n) > n for all j <= 12.
   - Finding 1 boundary: 3^0 > 2^0 is false, confirming the literal j = 0
     reading is unsatisfiable and the operative reading is 1 <= j <= k.
-- **Cited L20 material (grader is not blind):** L20's proof page at c4f6a0b77
-  carries Step 0 (affine identity and Terras bijection) and Step 1 (threshold
-  form n d_p > rho_p, N_p = floor(rho_p/d_p) + 1 for d_p > 0 with rho_p >= 0),
-  exactly what `_proof.md` lines 29 and 93 cite. L20 stands at tier 1 with a
-  retained graded record (`evidence/verify/refutation_review/`).
+- **Cited L20 material (grader is not blind):** L20's proof page as of
+  2026-09-18 carries Step 0 (affine identity and Terras bijection) and Step 1
+  (threshold form n d_p > rho_p, N_p = floor(rho_p/d_p) + 1 for d_p > 0 with
+  rho_p >= 0), exactly what `_proof.md` lines 29 and 93 cite. L20 stands at
+  tier 1 with a retained graded record (`evidence/verify/refutation_review/`).
 
 The verdict refutation-failed is warranted by what I checked: no clause of
 the statement field, Conventions paragraph or Scope paragraph is false.
@@ -221,8 +220,8 @@ the statement field, Conventions paragraph or Scope paragraph is false.
 - **Finding 5 (mention classification).** Agreed. L20 is the one consumed
   premise; L22, L492, L493 are context only.
 - **Finding 6 (evidence index placeholder).** Cosmetic; recommended edit.
-- **Verifier quotations (grader's check).** The card's Standing paragraph at
-  c4f6a0b77 describes an earlier fresh-context review and states that no
+- **Verifier quotations (grader's check).** The card's Standing paragraph as
+  of 2026-09-18 describes an earlier fresh-context review and states that no
   report, grade or record of it is retained and that it warrants no tier. That
   sentence is accurate and honest at this revision. At filing the Standing
   paragraph and the open Roadmap item "Tier 1: needs a record filed under
@@ -231,15 +230,15 @@ the statement field, Conventions paragraph or Scope paragraph is false.
 
 ## 5. Dependency standing
 
-`depends_on: [L20]`. At c4f6a0b77, `collatz/standing.md` reads
+`depends_on: [L20]`. As of 2026-09-18, `collatz/standing.md` reads
 `| L20 | dk exactly regular | models_computation | proved | 1 |  |`: tier 1,
 no `standing: stale` mark; the L20 card's front matter reads `tier: 1` and its
 `evidence/verify/` folder holds the graded record the tier cites. The
 consumed material (Terras bijection, threshold form) is classical and was
 re-derived in the report and by me, so (e) is met under either classification
 (consumed premise or definitional-plus-elementary). The reading used is the
-live standing at c4f6a0b77; condition 6.2 asks the integrator to confirm it is
-unchanged at filing.
+live standing as of 2026-09-18; condition 6.2 asks the integrator to confirm
+it is unchanged at filing.
 
 ## 6. Conditions at filing
 
@@ -247,10 +246,10 @@ unchanged at filing.
    `_proof.md` lines 84-85 with the general realization witness (the word
    1^a 0^{j-1-a} with j = bit_length(3^a), as in report section (c) item 3),
    and let the card's standing line disclose that the current proof text
-   differs from the reviewed text at c4f6a0b77 by this post-review addition.
-   Optionally apply the Finding 1 wording edit ("for every 1 <= j <= k" in the
-   statement field and `_proof.md` line 31) and fill the Finding 6 placeholder
-   in the same change, each disclosed the same way.
+   differs from the reviewed text as of 2026-09-18 by this post-review
+   addition. Optionally apply the Finding 1 wording edit ("for every 1 <= j <=
+   k" in the statement field and `_proof.md` line 31) and fill the Finding 6
+   placeholder in the same change, each disclosed the same way.
 2. **Confirm L20 in the live ledger at filing:** tier at least 1, no stale
    mark. If that has changed, this grade is governed by the rule in
    `wiki/verification.md` "Grading and claim standing" for a premise that

@@ -1,7 +1,7 @@
 ---
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3
 desc: |
-  Third refutation-charge whole-claim review of L115 at c031baa02: the
+  Third refutation-charge whole-claim review of L115 as of 2026-09-18: the
   reviewer's report (verdict refutation-failed; seven findings, none a
   counterexample or an unsupported load-bearing step) with eight runnable
   legs and eight planted controls, and the separate grader's grade (PASS;
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T07:10:00Z
-updated: 2026-09-18T07:10:00Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3
@@ -53,22 +53,22 @@ fresh-context session (Claude Fable 5.1): contract and independence checks
 (the extraction exposure ruled immaterial), exact re-derivations of the
 chaining step, the crossing, the share collapse and all sixteen cells,
 reruns of the author evidence and the reviewer legs; grade PASS, tier 1
-for L115 at c031baa02 effective only once L47, L497 and L498 stand at
-tier 1 with no stale mark, promoted before L115.
+for L115 as of 2026-09-18T04:19:12Z effective only once L47, L497 and L498
+stand at tier 1 with no stale mark, promoted before L115.
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/grader_spot.py|grader_spot.py]]: ...
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/indep.py|indep.py]]: ...
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/planted/_index|planted/]]: The eight planted controls of the third L115 review as unified diffs
-against the frozen evidence at c031baa02 (main.py and util/fragments.py),
-each with its recorded full-mode and quick-mode output: a wrong recorded
-certificate, a flipped block boundary, a moved crossing, a ceiling bug at
-E >= 5 and a swapped ladder, each caught in full mode, and three
-value-preserving mutations (letter order, jump/non-jump swap, row sums)
-that pass by the reversal symmetry.
+against the frozen evidence as of 2026-09-18 (main.py and
+util/fragments.py), each with its recorded full-mode and quick-mode
+output: a wrong recorded certificate, a flipped block boundary, a moved
+crossing, a ceiling bug at E >= 5 and a swapped ladder, each caught in
+full mode, and three value-preserving mutations (letter order,
+jump/non-jump swap, row sums) that pass by the reversal symmetry.
 
-[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/report|report]]: Third refutation-charge whole-claim review of L115 at c031baa02 by a
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/report|report]]: Third refutation-charge whole-claim review of L115 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): nine attacks, eight runnable
 exact-arithmetic legs (the block family from the two-sided mechanical
 word, all sixteen cells by dense matrix products, the (iii) existence
@@ -78,8 +78,7 @@ load-bearing step, part (e) under both the frozen and the pending standing.
 
 ***
 
-**Subject.** L115 at revision `c031baa02`
-(`c031baa02d081bfea059f8ada763a69f98a3db02`), the statement as repaired at
+**Subject.** L115 as of 2026-09-18T04:19:12Z, the statement as repaired at
 the second record's filing, read from a frozen extraction of these paths:
 the `statement:` field of
 `collatz/theory/models_computation/L115_bounded_excess_fragments/_index.md`
@@ -91,15 +90,16 @@ the `statement:` field of
 and
 `collatz/theory/models_computation/L498_m3_survival_upper_bound/_index.md`
 at the same revision; the L47, L115, L497 and L498 rows of
-`collatz/standing.md` at `c031baa02`; `tools/__init__.py` and
+`collatz/standing.md` as of 2026-09-18T04:19:12Z; `tools/__init__.py` and
 `tools/core/harness.py`; `wiki/verification.md` and the Tiers section of
-`wiki/anatomy.md`. The grader read the same subject as frozen bytes
-(`git show c031baa02:<path>`), the extraction folder and the reviewer's legs,
-byte-compared the extraction's `_proof.md`, `evidence/_index.md`,
-`evidence/main.py` and `evidence/util/fragments.py` with the frozen paths
-(identical) and its statement and Conventions sections with the card's lines
-15 to 98 and 147 to 166 (equal after the YAML dedent), and found the L115
-folder byte-identical between `c031baa02` and `44a692135`.
+`wiki/anatomy.md`. The grader read the same subject as frozen bytes (the
+paths as they stood on that date, read from the history), the extraction
+folder and the reviewer's legs, byte-compared the extraction's `_proof.md`,
+`evidence/_index.md`, `evidence/main.py` and `evidence/util/fragments.py`
+with the frozen paths (identical) and its statement and Conventions sections
+with the card's lines 15 to 98 and 147 to 166 (equal after the YAML dedent),
+and found the L115 folder byte-identical between 2026-09-18T04:19:12Z and
+2026-09-18T05:42:56Z.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) returned **refutation-failed**: every clause of the statement as
@@ -141,21 +141,21 @@ every certificate unchanged, which is why three planted mutations pass
 frozen standing (L47, L497 and L498 at tier 0) and passing under the pending
 one, the grader to identify the applicable reading. The grader (separately
 spawned fresh-context session, Claude Fable 5.1; `grade.md`) found every
-contract part present, reran the author evidence from a
-`git archive c031baa02` extraction (quick 20/20, full 37/37, exit 0),
+contract part present, reran the author evidence from an extraction of the
+tree as it stood on 2026-09-18T04:19:12Z (quick 20/20, full 37/37, exit 0),
 re-derived by its own exact arithmetic (`grader_spot.py`) the (ii) chaining
 step with the pre-repair failure at num/den = 3, the crossing and the share
 collapse, the block family and all sixteen cells by a third route, and
 clauses (i) and (iv) at small horizons, reran the reviewer's fast legs and
 matched `a2_colsums.json` digit for digit at six cells, verified each finding
 against the frozen bytes, and graded the report **PASS**: the verdict
-refutation-failed is warranted. The grade asserts **tier 1 for L115 at
-`c031baa02`, effective only under its ordering condition**: L47, L497 and
-L498 each at tier at least 1 with no stale mark in the live ledger at the
-moment this record is filed, each promoted before L115, the order recorded
-on L115's card and on the three premise cards; at grading the current
-reading applied and L115 stayed at tier 0. No tier 2: no Lean declaration
-exists for L115.
+refutation-failed is warranted. The grade asserts **tier 1 for L115 as of
+2026-09-18T04:19:12Z, effective only under its ordering condition**: L47,
+L497 and L498 each at tier at least 1 with no stale mark in the live ledger
+at the moment this record is filed, each promoted before L115, the order
+recorded on L115's card and on the three premise cards; at grading the
+current reading applied and L115 stayed at tier 0. No tier 2: no Lean
+declaration exists for L115.
 
 **Independence.** The reviewer disclosed that the extraction's
 `statement.md`, described as the statement field and its Conventions
@@ -189,9 +189,10 @@ reviewer also disclosed that the assignment described a pre-freeze surface
 pass absent from the frozen bytes and reviewed the bytes as frozen; Finding 1
 records the consequence.
 
-**Dependency rows.** The report read `standing_rows.md` at `c031baa02`, and
-the grader the live ledger at `44a692135` and the frozen table alike: L47,
-L497 and L498 all `proved`, tier 0, no stale mark. Load-bearing consumption,
+**Dependency rows.** The report read `standing_rows.md` as of
+2026-09-18T04:19:12Z, and the grader the live ledger as of
+2026-09-18T05:42:56Z and the frozen table alike: L47, L497 and L498 all
+`proved`, tier 0, no stale mark. Load-bearing consumption,
 from the frozen proof and checked by both against the premise statement
 fields: L47(iii), the local Terras bijection, for the class-level clause of
 (i) and the realization clause of (iv), and L47(iv), the jump-level identity,
@@ -199,7 +200,7 @@ for the telescoping in (iii); L497(i), the block superset, for every (ii)
 certificate; L497(iii), the floor, and L498(b) with (c), the decay bound, for
 (iii); the proof uses no more than the premise statements state. At this
 filing the three rows move to tier 1 in this same landing, each on a filed
-graded refutation-charge record at subject revision `c031baa02`, promoted in
+graded refutation-charge record as of 2026-09-18T04:19:12Z, promoted in
 the order L47 (outright), L48 (after L47), L498 (after L47), L497 (after L47
 and L498, its grade's scope remark naming L48 as well), then L115:
 `collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review/`,
@@ -214,23 +215,24 @@ with no stale mark.
 governs (`wiki/verification.md`: a grade written conditional on a premise's
 tier is governed by its condition): L47, L497 and L498 stand at tier 1 with
 no stale mark, each promoted before L115, and the L115 subject paths are
-byte-identical to `c031baa02`
-(`git diff c031baa02 HEAD -- collatz/theory/models_computation/L115_bounded_excess_fragments`
-was empty before this filing; this filing changes the card's `tier:` line and
-body and adds this record and its row in the `verify/` index, no reviewed
-byte). The acceptance is therefore in force from this landing: L115 stands at
-tier 1 citing `grade.md` and `report.md`, fifth in the order L47, L48, L498,
-L497, L115, recorded on this page and on the card; the card asserts no tier
-of its own, and this filing supplies none. Should L47, L497 or L498 be
-refuted or return to open, L115 becomes stale under the standing rules;
-should any of them later fall to tier 0 only for want of a retained record,
-the acceptance stays in force and the card discloses the premise's live
-standing.
+byte-identical to their text of 2026-09-18T04:19:12Z (the L115 folder was
+byte-identical to its text of that date before this filing; this filing
+changes the card's `tier:` line and body and adds this record and its row in
+the `verify/` index, no reviewed byte). The acceptance is therefore in force
+from this landing: L115 stands at tier 1 citing `grade.md` and `report.md`,
+fifth in the order L47, L48, L498, L497, L115, recorded on this page and on
+the card; the card asserts no tier of its own, and this filing supplies none.
+Should L47, L497 or L498 be refuted or return to open, L115 becomes stale
+under the standing rules; should any of them later fall to tier 0 only for
+want of a retained record, the acceptance stays in force and the card
+discloses the premise's live standing.
 
 **Scope of the acceptance.** The acceptance covers the `statement:` field,
 the Conventions paragraph, `_proof.md`, `evidence/_index.md`,
-`evidence/main.py` and `evidence/util/fragments.py` of L115 exactly as at
-`c031baa02`; all six are unchanged at this filing. The report's wording
+`evidence/main.py` and `evidence/util/fragments.py` of L115 exactly as they
+stood on 2026-09-18T04:19:12Z; all six are unchanged at this filing (on
+2026-10-02 `evidence/_index.md` differs from that text only by its generated
+`verify/` row and `updated:` stamp). The report's wording
 suggestions (Findings 2 and 4), the proof's m = 5 remark (Finding 3) and the
 evidence leg Finding 1 recommends (both (ii) conclusions against S_E(k) at
 every certified cell, with a card sentence that `--quick` recomputes no
@@ -270,14 +272,14 @@ recorded outputs. `indep.py` imports numpy at module level, so every leg that
 imports it — `a1_blocks.py`, `a2_colsums_matrix.py`, `a3_dp_anchor.py`,
 `a4_semantic.py`, `a5b_deep_ledger.py` and `a6_actual_word.py` — needs
 numpy, which is not among the repository's declared dependencies
-(`pyproject.toml` lists `plasma-wiki` and `typer` only at `c031baa02`), so
-these run under a Python that has numpy, not the repository's `.venv`;
-`a5_crossing.py` and `grader_spot.py` are standard library only.
-`a1_blocks.py` and `a3_dp_anchor.py` import the author's `util.fragments`
-from the live evidence folder (unchanged since `c031baa02`) for comparison
-only. Each leg resolves what it needs from its own location, so it runs from
-anywhere; from the repository root, `a2_colsums_matrix.py` before
-`a6_actual_word.py`:
+(`pyproject.toml` lists `plasma-wiki` and `typer` only as of
+2026-09-18T04:19:12Z), so these run under a Python that has numpy, not the
+repository's `.venv`; `a5_crossing.py` and `grader_spot.py` are standard
+library only. `a1_blocks.py` and `a3_dp_anchor.py` import the author's
+`util.fragments` from the live evidence folder (unchanged since
+2026-09-18T04:19:12Z) for comparison only. Each leg resolves what it needs
+from its own location, so it runs from anywhere; from the repository root,
+`a2_colsums_matrix.py` before `a6_actual_word.py`:
 
 ```sh
 python3 collatz/theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_3/a1_blocks.py
@@ -309,19 +311,20 @@ filed file. The planted controls and their reconstruction are described on
 planted/ page]].
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `c031baa02` under the
-full report contract: restatement, a checklist with every mode and pattern
-given a verdict, three re-derived weakest steps, the strongest attack (the
-sixteen cells by a new primitive over a newly constructed family, with the
-exact instantiation of (iii) at J1), the dependency reading under both
-standings, and nine attacks with runnable legs and planted controls. The
-grade's PASS is the tier-1 acceptance of the whole statement, in force under
-its ordering condition as recorded above. It does not review L47, L497 or
-L498, whose statement fields were read as stated and whose inequalities were
-instantiated as data only at the levels the argument uses; it does not check
-the proof's m = 5 side remark beyond a numerical probe (Finding 3); its
-computational horizons are as the report's Limitations state, the infinite-k
-content resting on the re-derived proofs; and it asserts no tier 2.
+review of the statement, proof and author evidence as of
+2026-09-18T04:19:12Z under the full report contract: restatement, a
+checklist with every mode and pattern given a verdict, three re-derived
+weakest steps, the strongest attack (the sixteen cells by a new primitive
+over a newly constructed family, with the exact instantiation of (iii) at
+J1), the dependency reading under both standings, and nine attacks with
+runnable legs and planted controls. The grade's PASS is the tier-1
+acceptance of the whole statement, in force under its ordering condition as
+recorded above. It does not review L47, L497 or L498, whose statement fields
+were read as stated and whose inequalities were instantiated as data only at
+the levels the argument uses; it does not check the proof's m = 5 side
+remark beyond a numerical probe (Finding 3); its computational horizons are
+as the report's Limitations state, the infinite-k content resting on the
+re-derived proofs; and it asserts no tier 2.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the grader's
 texts with wiki front matter prepended. Inside the report's Subject block, the
@@ -351,6 +354,7 @@ In `planted/p7_ladder.full.out`, the scratch prefix of the mutated copy's path
 in the three traceback lines is replaced by `planted/p7_ladder/`, the path the
 reconstruction produces. `indep.py`, `a5_crossing.py`, `grader_spot.py`, the
 other outputs and `a2_colsums.json` are filed unchanged. Not retained: the
-extraction folder (the subject is `git show c031baa02:<path>`) and the mutated
-copies themselves (reconstructible from the patches). Reviewer and grader are
+extraction folder (the subject is the named paths as they stood on
+2026-09-18T04:19:12Z; no copy of that date is retained) and the mutated copies
+themselves (reconstructible from the patches). Reviewer and grader are
 identified by role and model only.

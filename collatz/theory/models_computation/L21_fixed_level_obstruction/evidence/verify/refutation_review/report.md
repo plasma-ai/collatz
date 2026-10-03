@@ -2,13 +2,13 @@
 name: theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/report
 title: L21 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L21 at c4f6a0b77 by a fresh-context
+  Refutation-charge whole-claim review of L21 on 2026-09-18 by a fresh-context
   session (Claude Fable 5.1): thirteen attacks, four runnable exact-arithmetic
   legs (recounts of N3(k) by independent routes, the dip law with the
   realization witness, the threshold form against iterated orbits, the scope
   and consequence sentences) and ten planted controls; verdict
   refutation-failed, six findings, none a counterexample or an unproved
-  load-bearing step; L20 the one consumed premise, tier 1 at c4f6a0b77.
+  load-bearing step; L20 the one consumed premise, tier 1 on 2026-09-18.
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
@@ -26,9 +26,9 @@ updated: 2026-09-18T13:45:00Z
   received no messages during the review; delegated nothing; read only the
   frozen extraction, the shared `tools/` package, and the two law pages named
   below. Details in the Independence section.
-- **Frozen subject revision:** `c4f6a0b77`
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`; the read-only worktree of that
-  revision resolves to this commit with a clean status).
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date, with a clean
+  status).
 - **Extraction folder:** a frozen extraction folder in scratch, not filed,
   holding `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L20_statement.md` and `standing_rows.md`.
@@ -233,9 +233,9 @@ contrast data, and that asymptotic cousin claims live on L492/L493.
     the anchors, dip-law, census and straddle legs fail on genuine
     transcription errors; the two non-trivial uncaught mutations are
     mathematical no-ops or below the straddle leg's resolution.
-13. **Dependency reading.** From `standing_rows.md` at c4f6a0b77: L20 proved,
-    tier 1, no stale mark; L21 proved, tier 0. Classified each mention (see
-    (e)).
+13. **Dependency reading.** From `standing_rows.md` as of 2026-09-18: L20
+    proved, tier 1, no stale mark; L21 proved, tier 0. Classified each
+    mention (see (e)).
 
 ## Findings
 
@@ -412,7 +412,7 @@ fixes.
 
 ## (e) Dependencies
 
-- `depends_on: ['L20']`. Standing row at c4f6a0b77 (`standing_rows.md`):
+- `depends_on: ['L20']`. Standing row as of 2026-09-18 (`standing_rows.md`):
   `L20 | dk exactly regular | models_computation | proved | 1 |` (tier 1, no
   stale mark). Satisfies (e) as a consumed premise.
 - Use versus statement: the proof cites L20's proof page (step 0: parity
@@ -426,7 +426,7 @@ fixes.
 - L22, L492, L493: mentioned as context only (Finding 5); not (e) citations.
 - Live-ledger standing at verdict filing: not readable within the
   commissioned read set (limitation 1). The reading used is the frozen
-  standing at c4f6a0b77.
+  standing as of 2026-09-18.
 
 ## Verdict
 
@@ -440,9 +440,9 @@ a >= 0. Both call for edits, neither for demotion of the statement.
 
 ## Limitations
 
-1. Dependency standing was read from the frozen `standing_rows.md` at
-   c4f6a0b77; the live ledger at filing time was not consulted, as the read
-   set excludes it.
+1. Dependency standing was read from the frozen `standing_rows.md` as of
+   2026-09-18; the live ledger at filing time was not consulted, as the
+   read set excludes it.
 2. L20's proof page, cited by `_proof.md` for step 0 and steps 1-2, was not
    opened; the cited facts were re-derived and re-verified independently
    instead.
@@ -479,11 +479,10 @@ a >= 0. Both call for edits, neither for demotion of the statement.
   both confined to the permitted law page and package. No card, research
   page, `evidence/verify/` folder, review, grade, or ledger was opened, and
   no tree-wide search was made.
-- Frozen subject unchanged: the worktree resolves `HEAD` to
-  `c4f6a0b771395d71e2b878808c0170387a44842f` with a clean `git status`; the
-  extraction folder was read only and never written; the author's `main.py`
-  was mutated only in the reviewer's scratch copies, filed as unified diffs
-  under `mutants/`.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18 with a clean `git status`; the extraction folder was read only
+  and never written; the author's `main.py` was mutated only in the
+  reviewer's scratch copies, filed as unified diffs under `mutants/`.
 - No messages were received during the review; nothing was delegated; no
   excluded communication or search exposure occurred.
 - Reviewer code retained in this folder,

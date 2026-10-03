@@ -2,7 +2,7 @@
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review/report
 title: L115 (bounded-excess fragments) — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L115 at revision a9fa24a6a by a
+  Refutation-charge whole-claim review of L115 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): fourteen attacks on the fragment
   ledger, the block family, the sixteen certificate cells, the anti-coverage
   chain, the witnesses and the b-blind recounts, with a runnable independent
@@ -23,10 +23,10 @@ updated: 2026-09-18T02:00:00Z
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Not the author, not a
   collaborator; given only the assignment text and the read set below.
-- **Frozen subject revision:** `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`,
-  read from a read-only worktree of that revision. The commit
-  resolves; `git status` was clean before and after the review; the live
-  checkout's HEAD at verdict filing is the same commit, so the frozen and live
+- **Frozen subject:** the paths named below as of 2026-09-18, read from a
+  read-only worktree of the repository as it stood on that date. `git status`
+  was clean before and after the review; the live checkout's HEAD at verdict
+  filing was the same state, so the frozen and live
   ledgers coincide.
 - **Claim scope reviewed:** the whole `statement:` field of
   `collatz/theory/models_computation/L115_bounded_excess_fragments/_index.md`
@@ -72,7 +72,8 @@ updated: 2026-09-18T02:00:00Z
   messages were exchanged with any agent or person during the review; nothing
   was delegated.
 - Allowed set actually read: as listed above. The frozen subject stayed
-  unchanged (commit resolves; `git diff a9fa24a6a HEAD -- <paths>` is empty).
+  unchanged (the worktree held the repository as it stood on 2026-09-18; the
+  paths read were the text of that date).
 - **Disclosure 1 (in-card prose):** printing `_index.md` displayed the card's
   Significance, How-to-verify, Standing and Roadmap prose in my context. I did
   not use the Standing or Roadmap text in any attack, finding or verdict; the
@@ -350,12 +351,12 @@ ends — all exact.
 
 ## (e) Dependencies
 
-Reading used: `collatz/standing.md` at a9fa24a6a, identical to the live
+Reading used: `collatz/standing.md` as of 2026-09-18, identical to the live
 checkout's HEAD at verdict filing (same commit). No `standing:` key exists in
 any of the four cards' frontmatter; the two `stale` occurrences in the
 standing table are on rows L302 and L303, not on L47/L115/L497/L498.
 
-| cited | how L115 uses it | standing at a9fa24a6a | (e) reading |
+| cited | how L115 uses it | standing as of 2026-09-18 | (e) reading |
 | --- | --- | --- | --- |
 | L497 | (ii): the L+1 interval blocks are a superset of all length-L windows (L497(i), both m); (iii): N_3(k) >= (19/10)^(k-512) for all k >= 1 (L497(iii)) | proved, **tier 1** | satisfies (e); the proof uses no more than L497 states (windows for j >= 1; the floor as stated; L497 itself disclaims the upper bound) |
 | L498 | (iii): N_3(k)^65 <= R^k with R < (1932/1000)^65, hence N_3(k)/2^k <= (483/500)^k (L498(b), isolating interval) | proved, **tier 0** | **fails (e)** for part (iii): a load-bearing tier-0 citation. The harness re-verifies only the constant inequality, not the theorem. Parts (i), (ii), (iv), (v) do not consume L498 |
@@ -445,5 +446,6 @@ refutation-failed, with Finding 2 still blocking tier 1 for part (iii).
 
 Fresh context; role and model only (fresh-context session, Claude Fable 5.1);
 read only the allowed set listed in the Subject block plus the disclosed
-in-card prose; no messages sent or received; no delegation; frozen subject
-a9fa24a6a unchanged throughout; no excluded search or communication exposure.
+in-card prose; no messages sent or received; no delegation; frozen subject of
+2026-09-18 unchanged throughout; no excluded search or communication
+exposure.

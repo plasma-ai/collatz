@@ -4,28 +4,24 @@ mutation, run full mode with the repository's tools/ on the path, and
 record exit code and failing check lines.
 
 Filed form: the repository root is found from this file's own location;
-the evidence (main.py, util/dfa.py, util/ndk.py) is copied from the tree
-unless a source folder is given as the first argument; the mutated copies
-are written to a fresh temporary folder (named on stderr) instead of beside
-this file. The mutation list and the run-and-report logic are the
-reviewer's, unchanged."""
+the evidence (main.py, util/dfa.py, util/ndk.py) is copied from the frozen
+subject retained under <card>/evidence/assets/frozen_subject/ (the three
+files as they stood on 2026-09-18, the review's subject date, at their
+repository paths) unless a source folder is given as the first argument;
+the mutated copies are written to a fresh temporary folder (named on
+stderr) instead of beside this file. The mutation list and the
+run-and-report logic are the reviewer's, unchanged."""
 import os, shutil, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, *(['..'] * 8)))
 TOOLS = ROOT
 SUBJECT = ('collatz/theory/models_computation/'
            'L68_congruence_covering_partition/evidence')
-FILES = ('main.py', 'util/dfa.py', 'util/ndk.py')
+FROZEN = os.path.abspath(os.path.join(HERE, *(['..'] * 3), 'assets',
+                                      'frozen_subject', SUBJECT))
 WORK = tempfile.mkdtemp(prefix='l68_mutations_')
 print('work folder:', WORK, file=sys.stderr)
-if len(sys.argv) > 1:
-    SRC = sys.argv[1]
-else:
-    SRC = os.path.join(WORK, 'tree')
-    for rel in FILES:
-        path = os.path.join(SRC, rel)
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        shutil.copy(os.path.join(ROOT, SUBJECT, rel), path)
+SRC = sys.argv[1] if len(sys.argv) > 1 else FROZEN
 MUTS = {
  'M1_rho_sign': ('util/ndk.py', 'rn = m * rc + b * size', 'rn = m * rc - b * size'),
  'M2_dead_sink': ('util/ndk.py', 'sizes.append(total + 1)', 'sizes.append(total)'),

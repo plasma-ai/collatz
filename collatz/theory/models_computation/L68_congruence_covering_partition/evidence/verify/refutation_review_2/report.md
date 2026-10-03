@@ -1,21 +1,21 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_2/report
-title: L68 refutation-charge whole-claim review (subject revision 5d7790ed9)
+title: L68 refutation-charge whole-claim review (subject as of 2026-09-19)
 desc: |
-  Refutation-charge whole-claim review of L68 at revision 5d7790ed9, the
-  statement repaired after 4b32b39b7, by a fresh-context session: thirteen
-  attacks with a runnable numpy leg of 88 checks and ten planted controls on
-  the author evidence (six caught, four equivalent rewrites); verdict
-  refutation-failed, every clause recomputed by a structurally different
-  route; seven findings, none load-bearing, Findings 1 and 2 standing as
-  reviewed.
+  Refutation-charge whole-claim review of L68 as of 2026-09-19, the
+  statement repaired after the refutation of 2026-09-18, by a fresh-context
+  session: thirteen attacks with a runnable numpy leg of 88 checks and ten
+  planted controls on the author evidence (six caught, four equivalent
+  rewrites); verdict refutation-failed, every clause recomputed by a
+  structurally different route; seven findings, none load-bearing, Findings
+  1 and 2 standing as reviewed.
 tags: []
 sources: []
 created: 2026-09-19T03:00:00Z
 updated: 2026-09-19T03:00:00Z
 ---
 
-# L68 refutation-charge whole-claim review (subject revision 5d7790ed9)
+# L68 refutation-charge whole-claim review (subject as of 2026-09-19)
 
 ***
 
@@ -29,9 +29,9 @@ proof text and premise attribution that no statement clause consumes.
 - Reviewer: fresh-context session, Claude Fable 5.1. Refutation charge:
   whole-claim review of L68's statement field, Conventions paragraph, proof
   and author evidence.
-- Frozen subject: commit `5d7790ed9` (`5d7790ed97c5b01f43d33fa9afa53f561fc55331`,
-  resolves in a read-only worktree at that revision, whose HEAD is that
-  commit). Repository-relative paths, all under
+- Frozen subject: the paths named below as of 2026-09-19 (read in a
+  read-only worktree of the repository as it stood on that date).
+  Repository-relative paths, all under
   `collatz/theory/models_computation/L68_congruence_covering_partition/`:
   - `_index.md`: the front-matter `statement:` field and the body's
     `**Conventions.**` paragraph (the card has no Scope paragraph); nothing
@@ -50,8 +50,8 @@ proof text and premise attribution that no statement clause consumes.
   `evidence/util/ndk.py`, `evidence/util/dfa.py`, `premises/L20_statement.md`,
   `premises/L21_statement.md`, `standing_rows.md`. `depends_on` at this
   revision is `[L20, L21]`.
-- Frozen bytes confirmed: `git show 5d7790ed9:<path>` in the read-only
-  worktree is byte-identical to the extraction's `_proof.md`, `evidence/main.py`,
+- Frozen bytes confirmed: each frozen path as it stood on 2026-09-19 is
+  byte-identical to the extraction's `_proof.md`, `evidence/main.py`,
   `evidence/util/ndk.py` and `evidence/util/dfa.py`; `evidence/_index.md`
   differs only by the extraction cut (see Independence for the exposure this
   comparison caused).
@@ -283,9 +283,9 @@ and parity words biject with classes), not a residue-level one.
     either way). Outcome: the harness detects every substantive corruption
     tried; no leg passes on a false claim.
 13. **Dependency reading.** L20 and L21 rows read from `standing_rows.md`
-    and confirmed against `git show 5d7790ed9:collatz/standing.md`: both
-    `proved`, tier 1, no stale mark. What the proof consumes from each is
-    assessed in (e).
+    and confirmed against `collatz/standing.md` as it stood on
+    2026-09-19: both `proved`, tier 1, no stale mark. What the proof
+    consumes from each is assessed in (e).
 
 ## (b) Checklist verdicts
 
@@ -405,7 +405,7 @@ set-level reproduction of P1 to k = 22 by direct orbit classification
 
 ## (e) Dependencies
 
-- **L21** (`proved`, tier 1, no stale mark at 5d7790ed9). Consumed: the
+- **L21** (`proved`, tier 1, no stale mark as of 2026-09-19). Consumed: the
   recorded anchors N3(20) = 27,328 and N3(40) = 6,402,835,000 that appear in
   L21's statement field (P4); both recomputed here by two routes. Cited for
   the parity-word/class bijection (statement R3 "(L21)", proof section 4 "the
@@ -428,9 +428,9 @@ set-level reproduction of P1 to k = 22 by direct orbit classification
 - **L67**: cited once in the Conventions paragraph as a contrast ("unlike the
   canonical integer encodings of L67"); undeclared; nothing derives from it;
   terminology only, not an (e) citation.
-- No tier-0 load-bearing citation. Reading used: the frozen ledger rows at
-  5d7790ed9 (`standing_rows.md`, confirmed by `git show`); I have no access
-  to a later live ledger from this context (Limitations).
+- No tier-0 load-bearing citation. Reading used: the frozen ledger rows as
+  of 2026-09-19 (`standing_rows.md`, confirmed by `git show`); I have no
+  access to a later live ledger from this context (Limitations).
 
 ## Findings
 
@@ -495,8 +495,8 @@ set-level reproduction of P1 to k = 22 by direct orbit classification
 
 ## Dependency standing read
 
-From `standing_rows.md` at 5d7790ed9 (confirmed against
-`git show 5d7790ed9:collatz/standing.md`):
+From `standing_rows.md` as of 2026-09-19 (confirmed against
+`collatz/standing.md` as it stood on 2026-09-19):
 
 - L20 `dk exactly regular`, models_computation, status proved, tier 1, no
   stale mark. Declared, not consumed.
@@ -527,7 +527,7 @@ within the subject.
   not (that would have required opening cards).
 - Dependency standing is read at the frozen revision; I cannot see a later
   live ledger from this context. If L20's or L21's standing changed after
-  5d7790ed9, the grader applies the live reading.
+  2026-09-19, the grader applies the live reading.
 - My independent code lived in a scratch work folder outside the repository
   at review time, as the assignment required, and was not then filed under
   `evidence/verify/`; it is filed in this record folder. It needs
@@ -546,17 +546,17 @@ within the subject.
   extraction, the two law pages named, and the `tools/` files listed. No
   author plans, research pages, sibling verdicts, reviews or grades were
   read; no messages were exchanged; no delegation.
-- The frozen subject stayed unchanged: commit 5d7790ed9 resolves in the
-  read-only worktree (HEAD), and the extraction's `_proof.md`,
-  `evidence/main.py`, `evidence/util/ndk.py`, `evidence/util/dfa.py` are
-  byte-identical to the paths at that commit.
+- The frozen subject stayed unchanged: the read-only worktree held the
+  repository as it stood on 2026-09-19, and the extraction's
+  `_proof.md`, `evidence/main.py`, `evidence/util/ndk.py`,
+  `evidence/util/dfa.py` are byte-identical to the paths of that date.
 - Exposure to disclose: while confirming frozen bytes, after all attacks and
   computations were complete and before this report was written, three
   non-mathematical items outside the extraction reached my context: (i) the
   `diff` of `evidence/_index.md` printed the paragraph the extraction cut had
   removed, a pointer to `evidence/verify/` describing an earlier
   fresh-context harness "that confers no tier" and a graded refutation-charge
-  review at subject revision 4b32b39b7 with "nine mutation probes and the
+  review as of 2026-09-18 with "nine mutation probes and the
   grader's recount"; (ii) `git log -1` printed the commit subject "Repair
   L68's (3, -1) piece-inventory clause as the review's grade sketched";
   (iii) the `standing.md` grep also returned L68's own generated row (status

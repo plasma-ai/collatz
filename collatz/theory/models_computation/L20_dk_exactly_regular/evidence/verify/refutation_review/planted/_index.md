@@ -2,11 +2,11 @@
 name: theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/planted
 desc: |
   The seven planted controls of the L20 review as unified diffs against the
-  frozen evidence at 01e88d5a0 (main.py and util/dk_dfa.py), each with its
-  recorded quick-mode output: a wrong table entry, floor for ceil in M_c, a
-  non-strict orbit oracle, N_p off by one, a flipped comparator saturation
-  bit, and trie and tail acceptance without canonicity -- every one caught,
-  exit 1.
+  frozen evidence as of 2026-09-18 (main.py and util/dk_dfa.py), each with
+  its recorded quick-mode output: a wrong table entry, floor for ceil in
+  M_c, a non-strict orbit oracle, N_p off by one, a flipped comparator
+  saturation bit, and trie and tail acceptance without canonicity -- every
+  one caught, exit 1.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
@@ -48,17 +48,19 @@ updated: 2026-09-18T12:01:23Z
 ***
 
 The seven planted controls of the report's attack 9, filed as unified diffs
-against the frozen author evidence at `01e88d5a0` rather than as the mutated
-copies the reviewer ran. Each `<name>.patch` changes one line of `main.py`
-or `util/dk_dfa.py`; `<name>.quick.log` is the reviewer's recorded output of
-the mutated copy in quick mode, ending in the harness's own `FAILURES` line
-(the reviewer ran the controls in quick mode only). To reconstruct a control,
-in an empty folder:
+against the frozen author evidence as of 2026-09-18 rather than as the
+mutated copies the reviewer ran. Each `<name>.patch` changes one line of
+`main.py` or `util/dk_dfa.py`; `<name>.quick.log` is the reviewer's recorded
+output of the mutated copy in quick mode, ending in the harness's own
+`FAILURES` line (the reviewer ran the controls in quick mode only). The
+committed `evidence/main.py` and `evidence/util/dk_dfa.py` are byte-identical
+to the frozen text of 2026-09-18 (checked on 2026-10-02), so a control is
+reconstructed from the tree. In an empty folder:
 
 ```sh
-git show 01e88d5a0:collatz/theory/models_computation/L20_dk_exactly_regular/evidence/main.py > main.py
+cp <repository root>/collatz/theory/models_computation/L20_dk_exactly_regular/evidence/main.py main.py
 mkdir util
-git show 01e88d5a0:collatz/theory/models_computation/L20_dk_exactly_regular/evidence/util/dk_dfa.py > util/dk_dfa.py
+cp <repository root>/collatz/theory/models_computation/L20_dk_exactly_regular/evidence/util/dk_dfa.py util/dk_dfa.py
 patch -p1 < <record folder>/planted/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py --quick
 ```
@@ -87,4 +89,4 @@ At this filing all seven controls were reconstructed by the lines above and
 run in quick mode with the repository's `.venv` (Python 3.12): each exited 1
 and each output is identical to its recorded file. The diffs were produced
 at filing from the reviewer's mutated copies against
-`git show 01e88d5a0:<path>`, each a one-line change.
+`<path>` as it stood on 2026-09-18, each a one-line change.

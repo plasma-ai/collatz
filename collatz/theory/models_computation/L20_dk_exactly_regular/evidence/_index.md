@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:28:46Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular/evidence
@@ -22,7 +22,7 @@ updated: 2026-09-18T12:01:23Z
 [[theory/models_computation/L20_dk_exactly_regular/evidence/main.py|main.py]]: ...
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/_index|verify/]]: Verification lane for L20: refutation_review/, the record of
-the graded fresh-context refutation-charge review at 01e88d5a0 (verdict
+the graded fresh-context refutation-charge review of 2026-09-18 (verdict
 refutation-failed; grade PASS, tier 1 in force), which the claim's tier 1
 cites; and the second-route harness of an earlier fresh-context round
 whose report and grade are not retained (a DFA rebuild under a third

@@ -6,8 +6,8 @@ desc: |
   fresh-context session (Claude Fable 5.1): contract and independence checks,
   reruns of the author evidence, the reviewer's legs and planted controls, and
   the grader's own third-route residue DFS confirming every asserted integer;
-  grade PASS, tier 1 for L22 at 4b32b39b7 under two filing conditions (L20 and
-  L21 at tier 1 with no stale mark at filing; the card reconciled to the
+  grade PASS, tier 1 for L22 on 2026-09-18 under two filing conditions (L20
+  and L21 at tier 1 with no stale mark at filing; the card reconciled to the
   report's rulings), two repairs recommended, no tier 2.
 tags: []
 sources: []
@@ -24,10 +24,9 @@ from the author and from the reviewer; given only this assignment.
 
 - Report graded: `report.md` in this folder
   (`collatz/theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/report.md`).
-- Subject: L22 (sigma/chi agreement through level 30), frozen at revision
-  4b32b39b7 (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read in a
-  read-only worktree of that revision
-  (HEAD is that commit; `git status` clean; nothing there was edited).
+- Subject: L22 (sigma/chi agreement through level 30), frozen on
+  2026-09-18T14:25:53Z, read in a read-only worktree of the repository as
+  it stood on that date (`git status` clean; nothing there was edited).
   Subject paths:
   `collatz/theory/models_computation/L22_sigma_chi_agreement/_index.md`
   (statement field, Conventions and Scope paragraphs),
@@ -86,15 +85,15 @@ Every required part is present and identifiable in the report.
   read, frozen subject unchanged, no messages, no delegation, no search
   exposure, no edits to the worktree or main checkout. Present.
 
-I confirmed the report's frozen-bytes claims myself: `git show 4b32b39b7:`
-of `_proof.md`, `evidence/_index.md` and `evidence/main.py` is byte-identical
-to the extraction copies; `tools/` in the worktree is identical to
-4b32b39b7; the L20 and L21 statement fields in the extraction match the
-front matter of those cards at 4b32b39b7 line for line; the two standing
-rows match `collatz/standing.md` at 4b32b39b7. The extraction's
-`statement.md` is the card's `statement:` field plus its Conventions and
-Scope paragraphs, exactly the cut the contract prescribes; the card's
-Standing, Roadmap and tier text were not in it.
+I confirmed the report's frozen-bytes claims myself: `_proof.md`,
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z are byte-identical to the extraction copies; `tools/` in
+the worktree is the text of that date; the L20 and L21 statement fields in
+the extraction match the front matter of those cards as of that date line
+for line; the two standing rows match `collatz/standing.md` as of that date.
+The extraction's `statement.md` is the card's `statement:` field plus its
+Conventions and Scope paragraphs, exactly the cut the contract prescribes;
+the card's Standing, Roadmap and tier text were not in it.
 
 ## 2. Independence check
 
@@ -105,14 +104,14 @@ Standing, Roadmap and tier text were not in it.
   author advocacy; the `git` reads listed (`cat-file`, `show` of the three
   L22 paths, `diff -- tools/`, `status`) expose nothing excluded.
 - Content test against the excluded material I can see and the reviewer
-  could not: the card's Standing paragraph at 4b32b39b7 recounts an earlier
-  unrecorded review that scanned to 2^22 and found both parentheticals
-  "correct as stated". The report scans to 2^24, and its Finding 3 rules the
-  convergence parenthetical imprecise as a flat non-implication, disagreeing
-  with the recounted earlier review. Every number in the report is
-  recomputed by the reviewer's own code, which I reran. Nothing in the
-  report could only have come from excluded material, and no attack's
-  direction follows the excluded text.
+  could not: the card's Standing paragraph as of 2026-09-18T14:25:53Z
+  recounts an earlier unrecorded review that scanned to 2^22 and found both
+  parentheticals "correct as stated". The report scans to 2^24, and its
+  Finding 3 rules the convergence parenthetical imprecise as a flat
+  non-implication, disagreeing with the recounted earlier review. Every
+  number in the report is recomputed by the reviewer's own code, which I
+  reran. Nothing in the report could only have come from excluded material,
+  and no attack's direction follows the excluded text.
 - Ruling: the review qualifies as independent. No materiality ruling is
   needed because no exposure occurred.
 
@@ -202,10 +201,11 @@ confirmed by my table (level 13 below level 12, 21 below 20, 24 below 23,
 in its proof.
 
 **Dependency standing.** L20 and L21: proved, tier 1, no stale mark in
-`collatz/standing.md` at 4b32b39b7, and unchanged at the main checkout's
-later HEAD 13fd3be16 (rows identical; no changes to either card folder
-between the two revisions; the only stale rows there are L302 and L303).
-The (e) reading the reviewer used is the applicable one.
+`collatz/standing.md` as of 2026-09-18T14:25:53Z, and unchanged at the
+main checkout's later HEAD as of 2026-09-18T19:46:23Z (rows identical;
+no changes to either card folder between the two revisions; the only
+stale rows there are L302 and L303). The (e) reading the reviewer used
+is the applicable one.
 
 ## 4. Verdict on the report
 
@@ -218,19 +218,20 @@ the planted controls show each harness leg has a failing input.
 ## Conditions and notes for filing
 
 1. Dependency standing at filing: L20 and L21 must still stand at tier at
-   least 1 with no stale mark when the record is filed. Confirmed at
-   4b32b39b7 and at 13fd3be16; if either falls to tier 0 by refutation
-   before filing, this grade's (e) reading no longer holds and the
-   acceptance must be re-read. A later fall for want of a retained record
-   leaves the acceptance in force per the grading law.
+   least 1 with no stale mark when the record is filed. Confirmed as of
+   2026-09-18T14:25:53Z and as of 2026-09-18T19:46:23Z; if either falls
+   to tier 0 by refutation before filing, this grade's (e) reading no
+   longer holds and the acceptance must be re-read. A later fall for want
+   of a retained record leaves the acceptance in force per the grading
+   law.
 2. Reconcile the card in the same change: the L22 card's Standing paragraph
-   at 4b32b39b7 recounts an earlier unrecorded review as finding both
-   parentheticals "correct as stated"; this report's Finding 3 rules the
-   convergence half imprecise. The filed standing prose should quote this
-   report's rulings, and the Roadmap tier item and front-matter tier should
-   be updated together, per "Reconcile standing prose and roadmap items in
-   the same change". The verification record identifies reviewer and grader
-   by role and model only.
+   as of 2026-09-18T14:25:53Z recounts an earlier unrecorded review as
+   finding both parentheticals "correct as stated"; this report's Finding 3
+   rules the convergence half imprecise. The filed standing prose should
+   quote this report's rulings, and the Roadmap tier item and front-matter
+   tier should be updated together, per "Reconcile standing prose and
+   roadmap items in the same change". The verification record identifies
+   reviewer and grader by role and model only.
 3. Recommended, not conditions on the tier: the two minor findings (cite
    L21's statement clauses and prove `rho >= 0` on the L22 proof page; make
    `check_scan` fail loudly on cap exhaustion with `chi is not None and

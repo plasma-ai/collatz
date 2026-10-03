@@ -2,7 +2,7 @@
 name: theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/mutants
 desc: |
   The ten planted controls of the L21 review as unified diffs against the
-  frozen evidence main.py at c4f6a0b77, each with its recorded full-mode
+  frozen evidence main.py of 2026-09-18, each with its recorded full-mode
   output: two wrong anchors, a non-strict and an off-by-one survival test,
   the threshold shifted down and up, a wrong DFS rho recurrence, a shifted
   Beatty check, a parent-level DFS survival test and an append-1 survival
@@ -61,16 +61,18 @@ updated: 2026-09-18T14:16:56Z
 ***
 
 The ten planted controls of the report's attack 12, filed as unified diffs
-against the frozen author evidence at `c4f6a0b77` rather than as the mutated
-copies the reviewer ran. Each `<name>.patch` changes one line of `main.py`;
-`<name>.log` is the full-mode output of the copy reconstructed from that
-patch, recorded at this filing (the reviewer's and the grader's own runs were
-not captured to files; the report's attack 12 and the grade's section 3 state
-each outcome, and every recorded output matches them). To reconstruct a
-control, in an empty folder inside a clone:
+against the frozen author evidence as of 2026-09-18 rather than as the
+mutated copies the reviewer ran. Each `<name>.patch` changes one line of
+`main.py`; `<name>.log` is the full-mode output of the copy reconstructed
+from that patch, recorded at this filing (the reviewer's and the grader's own
+runs were not captured to files; the report's attack 12 and the grade's
+section 3 state each outcome, and every recorded output matches them). The
+committed `evidence/main.py` is byte-identical to the frozen text of
+2026-09-18 (checked on 2026-10-02), so a control is reconstructed from the
+tree. In an empty folder inside a clone:
 
 ```sh
-git show c4f6a0b77:collatz/theory/models_computation/L21_fixed_level_obstruction/evidence/main.py > main.py
+cp <repository root>/collatz/theory/models_computation/L21_fixed_level_obstruction/evidence/main.py main.py
 patch -p1 < <record folder>/mutants/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 ```
@@ -102,5 +104,6 @@ nothing, as expected. At this filing all ten controls were reconstructed by
 the lines above and run in full mode from the repository root with Python
 3.13: exit codes and FAIL lines as tabled, and `planted_control.sh` printed
 the same verdicts. Each patch was checked to apply to
-`git show c4f6a0b77:<path>` and to change one line. In `m7_rho_recurrence.log`
-the temporary folder named in the traceback is written `<work folder>`.
+`<path>` as it stood on 2026-09-18 and to change one line. In
+`m7_rho_recurrence.log` the temporary folder named in the traceback is written
+`<work folder>`.

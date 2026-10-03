@@ -9,7 +9,8 @@ checks. The frozen evidence is never modified.
 Paths as filed (mechanical path maintenance, checks unchanged): at review
 time SRC named a frozen extraction of the evidence in scratch, WORK the
 reviewer's scratch work folder (the copies were written beside this script),
-and PYPATH a read-only checkout at 5d7790ed9 for `tools`. As filed under
+and PYPATH a read-only checkout of the repository as it stood on
+2026-09-19 for `tools`. As filed under
 <card>/evidence/verify/refutation_review_2/, SRC is the card's
 evidence/ folder and PYPATH the repository root, both located from this
 file's own place, and the copies go to a temporary folder so a rerun writes

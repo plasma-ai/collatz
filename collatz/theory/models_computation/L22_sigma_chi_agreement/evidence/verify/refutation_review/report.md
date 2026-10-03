@@ -2,13 +2,13 @@
 name: theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/report
 title: L22 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L22 at 4b32b39b7 by a fresh-context
-  session (Claude Fable 5.1): eight attacks, three runnable exact-integer legs
-  (a class audit over parity words with every class confirmed on its integer
-  orbit, an own-code sigma/chi scan to 2^24, the class-to-integer transfer on
-  every n <= 2^22) and nine planted controls; verdict refutation-failed, four
-  findings, none a counterexample or an unproved load-bearing step; L20 and
-  L21 the premises, tier 1 at 4b32b39b7.
+  Refutation-charge whole-claim review of L22 as of 2026-09-18 by a
+  fresh-context session (Claude Fable 5.1): eight attacks, three runnable
+  exact-integer legs (a class audit over parity words with every class
+  confirmed on its integer orbit, an own-code sigma/chi scan to 2^24, the
+  class-to-integer transfer on every n <= 2^22) and nine planted controls;
+  verdict refutation-failed, four findings, none a counterexample or an
+  unproved load-bearing step; L20 and L21 the premises, tier 1 on 2026-09-18.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
@@ -25,9 +25,8 @@ updated: 2026-09-18T21:05:00Z
   L22 (sigma/chi agreement through level 30) under the Collatz corpus
   verification contract (`wiki/verification.md`, tier law in
   `wiki/anatomy.md` 'Tiers').
-- Frozen subject revision: 4b32b39b7 (full id
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495; resolves in the read-only
-  worktree of that revision, whose HEAD is that commit).
+- Frozen subject: the paths named below as of 2026-09-18 (read in a
+  read-only worktree of the repository as it stood on that date).
 - Extraction folder read: a frozen extraction folder in scratch, not filed,
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L20_statement.md`,
@@ -41,12 +40,12 @@ updated: 2026-09-18T21:05:00Z
   Scope paragraphs appended (card file not opened); premise statement fields
   of L20 (`.../L20_dk_exactly_regular/_index.md`) and L21
   (`.../L21_fixed_level_obstruction/_index.md`), tiers as recorded;
-  `standing_rows.md` = the two premise rows of `collatz/standing.md` at
-  4b32b39b7.
-- Frozen-bytes check: `git show 4b32b39b7:<path>` for `_proof.md`,
-  `evidence/_index.md` and `evidence/main.py` is byte-identical to the
-  extraction copies. `tools/` in the worktree is identical to 4b32b39b7
-  (`git diff --quiet 4b32b39b7 -- tools/`), and `git status` is clean there.
+  `standing_rows.md` = the two premise rows of `collatz/standing.md` as of
+  2026-09-18.
+- Frozen-bytes check: `_proof.md`, `evidence/_index.md` and
+  `evidence/main.py` as they stood on 2026-09-18 are byte-identical to
+  the extraction copies. `tools/` in the worktree is the text of that
+  date, and `git status` is clean there.
 - Read set outside the extraction: `wiki/verification.md` (whole),
   `wiki/anatomy.md` section 'Tiers', and the shared package files the
   evidence imports transitively: `tools/__init__.py`, `tools/core/__init__.py`,
@@ -145,13 +144,13 @@ undefined; chi(1) = 2.
    d = 1, rho = 1). At JMAX = 18 the same code gives 1,752 classes and
    level-18 minimum 43,253,760, matching the harness's quick mode.
 4. **Author evidence rerun** (verbatim rerun line; `PYTHONPATH` = the
-   worktree at 4b32b39b7). Quick: exit 0, `ALL CHECKS PASS (10 checks)`,
-   0.16 s real (audit to 18, scan to 2^14). Full: exit 0, `ALL CHECKS PASS
-   (12 checks)`, 5.49 s real (audit to 30, total 1,166,059, scan to 2^20).
-   Matches the proof page's "quick about 0.1 s, full about 6 s" and the
-   assignment's "10 checks". The docstring's "13.9-million-node enumeration"
-   equals the survivor count at depths 0..29 (13,937,332 by the DP), i.e.
-   the nodes the DFS expands.
+   worktree of the repository as it stood on 2026-09-18). Quick: exit 0,
+   `ALL CHECKS PASS (10 checks)`, 0.16 s real (audit to 18, scan to 2^14).
+   Full: exit 0, `ALL CHECKS PASS (12 checks)`, 5.49 s real (audit to 30,
+   total 1,166,059, scan to 2^20). Matches the proof page's "quick about 0.1
+   s, full about 6 s" and the assignment's "10 checks". The docstring's
+   "13.9-million-node enumeration" equals the survivor count at depths 0..29
+   (13,937,332 by the DP), i.e. the nodes the DFS expands.
 5. **Own-code sigma/chi scan** (`indep_scan.py`, no shared imports): for
    2 <= n <= 2^24 (16,777,216), zero n with chi(n) <= 30 and sigma(n) !=
    chi(n); sigma(1) undefined and chi(1) = 2 confirmed; no step-cap hits
@@ -328,7 +327,7 @@ complete and correct.
 
 ## (e) Dependencies
 
-Read from `standing_rows.md` at 4b32b39b7:
+Read from `standing_rows.md` as of 2026-09-18:
 
 - L20 (dk exactly regular): status proved, tier 1, no stale mark.
   Consumed only for elementary facts (affine identity, rho >= 0, descent
@@ -348,14 +347,14 @@ No undeclared ledger row is consumed by the frozen statement or proof.
 
 ## Verdict
 
-**refutation-failed.** The frozen statement of L22 at 4b32b39b7 survives:
-every load-bearing step re-derives, an independent structurally distinct
-audit reproduces every asserted number (1,166,059 classes over the 19
-listed levels, all margins positive, the per-level minima, n = 1 as the
-unique tight point), the author evidence reruns clean in both modes, an
-own-code scan to 2^24 finds no counterexample, and the planted controls
-show the harness has teeth. The four findings are wording and harness
-hygiene, none load-bearing.
+**refutation-failed.** The frozen statement of L22 as of 2026-09-18
+survives: every load-bearing step re-derives, an independent structurally
+distinct audit reproduces every asserted number (1,166,059 classes over
+the 19 listed levels, all margins positive, the per-level minima, n = 1
+as the unique tight point), the author evidence reruns clean in both
+modes, an own-code scan to 2^24 finds no counterexample, and the planted
+controls show the harness has teeth. The four findings are wording and
+harness hygiene, none load-bearing.
 
 ## Limitations
 
@@ -368,8 +367,8 @@ hygiene, none load-bearing.
   T^i(n)).
 - `statement.md` is a synthesized extraction of the card's statement field
   and two body paragraphs; I did not open the card to confirm the cut.
-- Dependency standing is the frozen reading at 4b32b39b7; the live ledger
-  was not read.
+- Dependency standing is the frozen reading as of 2026-09-18; the live
+  ledger was not read.
 - The whole-number scans (author's to 2^20, mine to 2^24) are corroboration
   only; the theorem's coverage of the infinite set rests on the class
   audit and the monotonicity argument, which is where the review's weight
@@ -381,12 +380,14 @@ hygiene, none load-bearing.
   built on none of them before this assignment.
 - Material read: only the extraction folder listed above, the law pages
   `wiki/verification.md` and `wiki/anatomy.md` 'Tiers', and the shared
-  package files named in the read set, all in the read-only worktree at
-  4b32b39b7. No card file, research page, `evidence/verify/` folder,
-  review or grade was opened; no tree search was run.
-- Frozen subject unchanged: the commit resolves; the extraction's proof
-  and evidence files are byte-identical to `git show 4b32b39b7:<path>`; the
-  worktree's `tools/` is identical to the commit.
+  package files named in the read set, all in the read-only worktree of
+  the repository as it stood on 2026-09-18. No card file, research
+  page, `evidence/verify/` folder, review or grade was opened; no tree
+  search was run.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18; the extraction's proof and evidence files are byte-identical
+  to the committed files of that date; the worktree's `tools/` is the text
+  of that date.
 - No messages were received from or sent to any other agent or person
   during the review; no delegation; no excluded communication or search
   exposure occurred.

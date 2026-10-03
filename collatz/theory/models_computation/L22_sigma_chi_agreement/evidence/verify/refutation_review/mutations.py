@@ -7,9 +7,10 @@ and records the exit code and the failing check names. The expectation
 column says what a harness with teeth must do.
 
 Filed form: the repository root is found from this file's location, the
-frozen main.py is taken from git at the subject revision, and the work
-folder is a fresh temporary directory. Run with an interpreter that
-imports the repository's tools package (the repository's .venv). The
+frozen main.py is the committed evidence/main.py, read from the tree
+(byte-identical on 2026-10-02 to its text of 2026-09-18, the subject date),
+and the work folder is a fresh temporary directory. Run with an interpreter
+that imports the repository's tools package (the repository's .venv). The
 mutation list and the run-and-report logic are unchanged.
 """
 
@@ -22,7 +23,6 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[6]
-REVISION = '4b32b39b7'
 FROZEN = ('collatz/theory/models_computation/L22_sigma_chi_agreement'
           '/evidence/main.py')
 TOOLS = str(ROOT)
@@ -68,8 +68,7 @@ MUTANTS = [
 
 
 def main():
-    src = subprocess.run(['git', '-C', str(ROOT), 'show', f'{REVISION}:{FROZEN}'],
-                         capture_output=True, text=True, check=True).stdout
+    src = (ROOT / FROZEN).read_text()
     mut_root = Path(tempfile.mkdtemp(prefix='L22_mutants_'))
     print(f'work folder: {mut_root}')
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE='1', PYTHONPATH=TOOLS)

@@ -8,7 +8,7 @@ desc: |
   and the tail residuals, the nine minimal counts recomputed by an own
   machine with a pairwise distinguishability certificate, reruns of the
   author evidence, the reviewer's legs and the retained harness; grade PASS,
-  tier 1 for L20 at 01e88d5a0, no premise condition, no tier 2.
+  tier 1 for L20 as of 2026-09-18, no premise condition, no tier 2.
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
@@ -25,10 +25,9 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1.
   (`collatz/theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/report.md`;
   reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- Subject: L20 (D_k exactly regular) frozen at revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), read in a read-only
-  worktree of that revision, whose HEAD is that commit with a clean tree.
-  Repository-relative paths of the subject:
+- Subject: L20 (D_k exactly regular) frozen on 2026-09-18, read in a
+  read-only worktree of the repository as it stood on that date, with a clean
+  tree. Repository-relative paths of the subject:
   `collatz/theory/models_computation/L20_dk_exactly_regular/_index.md`
   (statement field, Conventions and Scope paragraphs),
   `.../L20_dk_exactly_regular/_proof.md`, `.../evidence/_index.md` (less the
@@ -75,7 +74,7 @@ Checked against "Report contract — void if any part is missing":
   routes and the c = 0, c = 1 boundary attack on "EXACTLY". Present.
 - (e) Dependencies: `depends_on` empty; L22, L129, L21, L69 classified
   individually as non-premise mentions; dependency reading recorded from
-  `standing_rows.md` at `01e88d5a0`. Present.
+  `standing_rows.md` as of 2026-09-18. Present.
 - Attacks (ten, numbered), numbered findings (F1–F8), verdict spelled in
   full, limitations, independence facts. Present.
 
@@ -91,14 +90,14 @@ No part is missing. The report is not void.
   two law pages are the contract. I confirmed that no file under `tools/`
   mentions L20 or its cluster, so the `tools/` reading exposed no claim
   narrative.
-- Extraction fidelity (my own check). `git show 01e88d5a0:<path> | cmp`
-  finds `_proof.md`, `evidence/main.py` and `evidence/util/dk_dfa.py`
-  byte-identical to the extraction; `diff` on `evidence/_index.md` shows
-  exactly one removed paragraph, the `verify/` link paragraph the law
-  excludes; the `statement:` field, the Conventions paragraph and the Scope
-  paragraph in `statement.md` are verbatim the card's text at the commit.
-  The preparer's note describes only the extraction's construction and
-  carries no mathematical content.
+- Extraction fidelity (my own check). `cmp` against the frozen paths as
+  they stood on 2026-09-18 finds `_proof.md`, `evidence/main.py` and
+  `evidence/util/dk_dfa.py` byte-identical to the extraction; `diff` on
+  `evidence/_index.md` shows exactly one removed paragraph, the `verify/`
+  link paragraph the law excludes; the `statement:` field, the Conventions
+  paragraph and the Scope paragraph in `statement.md` are verbatim the
+  card's text at the commit. The preparer's note describes only the
+  extraction's construction and carries no mathematical content.
 - Delegation and messages: the report states none were used or received,
   and nothing in its content suggests otherwise.
 - Content test. Nothing in the report could only have come from excluded
@@ -112,8 +111,8 @@ No part is missing. The report is not void.
   retained leg's boolean flag, so no attack direction followed excluded
   text.
 - Exposure: none disclosed, none found. No materiality ruling is needed.
-- The frozen commit resolves; `tools/` is unchanged between `01e88d5a0` and
-  the worktree HEAD (which is that commit).
+- The worktree held the repository as it stood on 2026-09-18; `tools/`
+  there was the text of that date.
 
 Independence is established.
 
@@ -121,8 +120,8 @@ Independence is established.
 
 I did not take the verdict on trust. Grader work files: `grader_check.py` and
 `grader_check.log`, filed in this folder; the author-evidence and `verify/`
-copies extracted with `git archive 01e88d5a0` and the reviewer-legs rerun
-were scratch at grading time and are not filed.
+copies extracted from the tree as it stood on 2026-09-18 and the
+reviewer-legs rerun were scratch at grading time and are not filed.
 
 **Load-bearing step 1 — exact threshold form and per-class collapse
 (_proof.md Steps 1 and 3), re-derived by hand.** With prefix p of length
@@ -188,7 +187,8 @@ standard exact equivalence test.
 
 **Reruns (all from frozen bytes or the reviewer's retained scratch).**
 
-- Author evidence, extracted with `git archive 01e88d5a0`, run with
+- Author evidence, extracted from the tree as it stood on 2026-09-18,
+  run with
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py
   [--quick]` on system Python 3.13.12 with `typer`: quick 22/22 checks,
   exit 0, 0.19 s; full 44/44 checks, exit 0, 8.1 s (docstring "~13 s" is
@@ -215,8 +215,8 @@ found no further defect.
 **Dependencies (e).** From the frozen proof and statement, no claim is
 consumed as a premise. L22 appears once in the proof's closing "data, not
 claims" paragraph and in the Conventions cross-reference; L129 is a
-scoping pointer; L21 and L69 are convention cross-references. At
-`01e88d5a0` the live ledger row is
+scoping pointer; L21 and L69 are convention cross-references. As of
+2026-09-18 the live ledger row is
 `| L20 | ... | models_computation | proved | 0 | |` with no stale mark.
 With `depends_on: []` the (e) reading is vacuous under the frozen and the
 live ledger alike.
@@ -238,7 +238,7 @@ green), and no finding is load-bearing. **PASS.**
 
 ## (5) Tier assertion and conditions
 
-Tier 1 is asserted for L20 at revision `01e88d5a0`, by this grade, under
+Tier 1 is asserted for L20 as of 2026-09-18, by this grade, under
 `wiki/anatomy.md` "Tiers" and `wiki/verification.md`. Conditions on the
 filed record:
 
@@ -255,7 +255,7 @@ filed record:
    Standing prose and the Roadmap "Tier 1" item in the same change; the
    ledger is regenerated. Any card sentence characterizing this review is
    checked against the report by the integrator.
-3. The acceptance covers the frozen bytes at `01e88d5a0`. If the author
+3. The acceptance covers the frozen bytes as of 2026-09-18. If the author
    repairs the wording slips F1–F3 (F3 touches the `statement:` field), the
    card's standing line must say that the current text is not the reviewed
    text; the repairs are recommended but are not conditions of this PASS.

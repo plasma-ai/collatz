@@ -2,7 +2,7 @@
 name: theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/mutants
 desc: |
   The nine planted controls of the L22 review as unified diffs against the
-  frozen evidence main.py at 4b32b39b7: the audit at the literal least
+  frozen evidence main.py as of 2026-09-18: the audit at the literal least
   member, a wrong rho recurrence, a non-strict survival test, an off-by-one
   total, a flipped parity bit, a scan from n = 1, an audit stopping at level
   29, level 29 dropped silently, and the audited member one period below
@@ -39,16 +39,18 @@ updated: 2026-09-18T22:10:39Z
 ***
 
 The nine planted controls of the report's attack 7, filed as unified diffs
-against the frozen author evidence at `4b32b39b7` rather than as the mutated
-copies the reviewer ran. Each `<name>.patch` changes one line of `main.py`;
-the outcome of each control is recorded in `mutations.log` in the record
-folder, the output of `mutations.py` at this filing (the reviewer's and the
-grader's own runs were not captured to files; the report's attack 7 and the
-grade's section 3 state each outcome, and the recorded output matches them).
-To reconstruct a control, in an empty folder inside a clone:
+against the frozen author evidence as of 2026-09-18 rather than as the
+mutated copies the reviewer ran. Each `<name>.patch` changes one line of
+`main.py`; the outcome of each control is recorded in `mutations.log` in the
+record folder, the output of `mutations.py` at this filing (the reviewer's
+and the grader's own runs were not captured to files; the report's attack 7
+and the grade's section 3 state each outcome, and the recorded output
+matches them). The committed `evidence/main.py` is byte-identical to the
+frozen text of 2026-09-18 (checked on 2026-10-02), so a control is
+reconstructed from the tree. In an empty folder inside a clone:
 
 ```sh
-git show 4b32b39b7:collatz/theory/models_computation/L22_sigma_chi_agreement/evidence/main.py > main.py
+cp <repository root>/collatz/theory/models_computation/L22_sigma_chi_agreement/evidence/main.py main.py
 patch -p1 < <record folder>/mutants/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py --quick
 ```
@@ -80,5 +82,5 @@ identity, carry the teeth against wrong residues, as the report says. At this
 filing all nine controls were run by `mutations.py` from the frozen `main.py`
 with the repository's `.venv` (Python 3.12): exit codes and failing checks as
 tabled, and `mutations.py` ended `MUTATION SUITE AS EXPECTED`. Each patch was
-checked to apply to `git show 4b32b39b7:<path>`, to change one line, and to
-match the corresponding entry of the script's mutation list.
+checked to apply to `<path>` as it stood on 2026-09-18, to change one line,
+and to match the corresponding entry of the script's mutation list.

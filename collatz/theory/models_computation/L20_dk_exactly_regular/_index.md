@@ -135,13 +135,13 @@ of every class at k = 16, 18 — together closing the large-n comparator regime
 where exhaustion alone stops at 2^18), exact minimal counts at all nine even
 k, the M_c in {0, 1} census, and mutation probes (a bumped class threshold and
 a flipped comparator acceptance are both caught). The whole statement
-survived an independent fresh-context refutation-charge review at revision
-`01e88d5a0` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+survived an independent fresh-context refutation-charge review as of
+2026-09-18 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** by a separately spawned fresh-context
 grader (Claude Fable 5.1), distinct from author and reviewer; the record is
 retained under
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and the dependency
 reading. The review re-derived every proof step by hand (the Terras
 bijection, the threshold form, the exact union and the per-class collapse)
@@ -176,11 +176,12 @@ grade's PASS is the tier-1 acceptance: this card cites the grade
 (`grade.md`) and the report (`report.md`) and asserts no tier of its own. It
 covers the statement field, the Conventions and Scope paragraphs,
 [_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row,
-`evidence/main.py` and `evidence/util/dk_dfa.py` as they stand at
-`01e88d5a0`, which are the current text: `git diff 01e88d5a0` on this folder
-shows only this card's tier line, `updated:` stamp and body, the `verify/`
-pages' descriptions and rows, the `verify/` row of `evidence/_index.md`, and
-the added record; the wording repairs the review recommends
+`evidence/main.py` and `evidence/util/dk_dfa.py` as they stood on 2026-09-18,
+which are the current text: since that date this folder has changed only in
+this card's tier line, `updated:` stamp and body, the `verify/` pages'
+descriptions and rows, the `verify/` row and `updated:` stamp of
+`evidence/_index.md`, the added record and the leaf-page delimiter carried
+into `_proof.md` on 2026-10-01; the wording repairs the review recommends
 (F1-F3) are an open Roadmap item, each an edit to a reviewed byte disclosed
 here when made. Dependency reading: `depends_on` is empty and the proof
 consumes no claim as a premise (L22 is a data remark and a convention
@@ -210,8 +211,8 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved by the self-contained argument on [_proof.md](_proof.md)
   (prefix algebra, exact threshold form, per-class collapse, and the
   trie-plus-shared-comparator DFA with exact minimal counts).
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the
-  subject revision and paths, the fresh-context reviewer's report with its
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the subject by
+  date and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade
   PASS by a grader distinct from author and reviewer.

@@ -1,8 +1,8 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_2/controls
 desc: |
-  The ten planted controls of the L68 review at 5d7790ed9 as unified diffs
-  against the frozen evidence, each changing one line of util/ndk.py
+  The ten planted controls of the L68 review of 2026-09-19 as unified
+  diffs against the frozen evidence, each changing one line of util/ndk.py
   (eight) or main.py (two), beside the reviewer's recorded outcome of each
   cut from planted_controls_run.txt: six caught with exit 1 (recorded
   N3(19) off by one, the dead sink dropped, U off by one, lo with floor,
@@ -61,8 +61,8 @@ updated: 2026-09-19T03:00:00Z
 ***
 
 **What these are.** Each `<name>.patch` is the unified diff of one planted
-control of the report's attack 12 against the frozen author evidence at
-`5d7790ed9` (byte-identical to the committed evidence at this filing), with
+control of the report's attack 12 against the frozen author evidence as of
+2026-09-19 (byte-identical to the committed evidence at this filing), with
 the headers `--- a/<file>` and `+++ b/<file>`: eight change one line of
 `evidence/util/ndk.py`, two (`recorded_N3_19_off_by_one`,
 `partition_diff_2047`) one line of `evidence/main.py`. `<name>.out` beside
@@ -78,14 +78,17 @@ preparation by `diff -u` of the frozen file against the reviewer's copy, and
 each reconstruction was checked byte-identical to that copy at preparation
 and again at this filing.
 
-**Reconstruction.** In an empty folder inside a clone:
+**Reconstruction.** The committed `main.py`, `util/dfa.py` and `util/ndk.py`
+are byte-identical to the frozen text of 2026-09-19 (checked on 2026-10-02),
+so a control is reconstructed from the tree. In an empty folder inside a
+clone:
 
 ```sh
-E=collatz/theory/models_computation/L68_congruence_covering_partition/evidence
+E=<repository root>/collatz/theory/models_computation/L68_congruence_covering_partition/evidence
 mkdir util
-git show 5d7790ed9:$E/main.py > main.py
-git show 5d7790ed9:$E/util/dfa.py > util/dfa.py
-git show 5d7790ed9:$E/util/ndk.py > util/ndk.py
+cp $E/main.py main.py
+cp $E/util/dfa.py util/dfa.py
+cp $E/util/ndk.py util/ndk.py
 patch -p1 < <record folder>/controls/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 ```
@@ -138,8 +141,8 @@ The control in each, by the line of the frozen file it changes:
   c = 0; quick; passes, exit 0, 42 checks -- equivalent, since T(0) = 0
   gives a = 0 and a dip at level 1 either way.
 
-At this filing every patch applied cleanly to `git show 5d7790ed9:<path>` of
-the three frozen files in an empty folder, every reconstructed copy was
+At this filing every patch applied cleanly to the three frozen files as they
+stood on 2026-09-19 in an empty folder, every reconstructed copy was
 byte-identical to the copy the reviewer ran, and the ten copies ran by the
 lines above under the repository `.venv` (Python 3.12.13) with `PYTHONPATH`
 at the repository root, each with the exit code and the failing check lines

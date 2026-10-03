@@ -7,7 +7,7 @@ desc: |
   (5,+1), with lattice DP to k = 40; the sign of b enters the partition
   sets: full rays for b = +1; for (3,-1) ray covering fails on exactly 48
   finite pieces with a dipping member, j <= 12 (repaired after the
-  refutation at 4b32b39b7). Map: shortcut T_{m,b}, LSB-first residue
+  refutation of 2026-09-18). Map: shortcut T_{m,b}, LSB-first residue
   words.
 tags: []
 sources: []
@@ -182,11 +182,11 @@ mutation-falsifiability legs. The recorded N3/N5 survivor tables it
 pins are the data of L21.
 
 **Standing.** Tier 1 on a filed record: the whole statement field, the
-Conventions paragraph, [_proof.md](_proof.md) and the author evidence at
-revision 5d7790ed9 -- the text as repaired after the refutation at 4b32b39b7,
-unchanged since -- survived an independent fresh-context refutation-charge
-whole-claim review (reviewer: fresh-context session, Claude Fable 5.1;
-`report.md`; thirteen attacks and ten planted controls; verdict
+Conventions paragraph, [_proof.md](_proof.md) and the author evidence as of
+2026-09-19T01:16:09Z -- the text as repaired after the refutation of
+2026-09-18, unchanged since -- survived an independent fresh-context
+refutation-charge whole-claim review (reviewer: fresh-context session, Claude
+Fable 5.1; `report.md`; thirteen attacks and ten planted controls; verdict
 **refutation-failed**, written in full), graded **PASS** with tier 1 asserted
 by a separately spawned fresh-context grader (Claude Fable 5.1; `grade.md`),
 distinct from author and reviewer: "a PASS grade on a refutation-charge
@@ -198,7 +198,7 @@ controls as unified diffs beside the reviewer's recorded outcomes, the
 author-evidence transcripts, and the grader's recount `grader_recount.py`
 with its transcript and its rerun of the reviewer's leg -- is retained under
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, the grade's six conditions and how each is met, the
 dependency rows as read and as live, the rerun line, interpreter and exit
 code of each leg, the disclosed exposure with the grader's ruling, and the
@@ -268,35 +268,36 @@ it, both recorded on the record page: after all attacks and before the
 report was written, while confirming frozen bytes, three non-mathematical
 items outside the extraction reached the reviewer -- (i) the cut `verify/`
 paragraph of `evidence/_index.md`, naming an earlier harness "that confers no
-tier" and a graded review at 4b32b39b7 "with nine mutation probes and the
-grader's recount"; (ii) the commit subject of 5d7790ed9, "Repair L68's
-(3, -1) piece-inventory clause as the review's grade sketched"; (iii) L68's
-own `standing.md` row (proved, tier 0) -- and the grader ruled:
-"**Materiality ruling: immaterial**, by the content test. None of the three
-items carries mathematical content (no witness, count, formula or finding).
-Nothing in the report could only have come from them ... The attack
-directions did not follow the exposure ... The refutation charge was applied
-in full (a false proof sentence found, ten planted controls run). The
-reviewer's saved transcripts ... are consistent with the stated order. No
-fresh reviewer is required." The current statement field, Conventions
-paragraph, [_proof.md](_proof.md), `evidence/_index.md` (outside its
-generated `verify/` row) and the three evidence files are the reviewed text
-at 5d7790ed9: `git diff 5d7790ed9` on this folder shows only this card's
-`tier:` line, `updated:` stamp, Standing and Roadmap, the description and
-standing prose of `evidence/verify/_index.md`, the earlier record page's
-description, stamp and one pointer paragraph, the generated `verify/` row
-and stamp of `evidence/_index.md`, and the added record; any edit to the
-statement field is a new frozen subject under the frozen-statement rule
-(`wiki/verification.md`, Grading and claim standing) needing its own review,
-while a correction confined to reviewed bytes outside it, made as the grade
-specifies and disclosed here as the place where the current text differs
-from the reviewed text, leaves the acceptance in force. The premises: L21 is
-consumed for the anchors N3(20) = 27,328 and N3(40) = 6,402,835,000 in its
-statement field (both recomputed) and cited, inexactly, for the bijection
-that section 1 proves (Finding 2); L20 is declared and not consumed (Finding
-7). Both read proved, tier 1, no stale mark, as the record read them at
-5d7790ed9, as the grader read them in the live ledger at 800657389, and in
-the live ledger at this landing (`collatz/standing.md` at 149450573, the tip
+tier" and a graded review of 2026-09-18 "with nine mutation probes and the
+grader's recount"; (ii) the subject line of the repair commit of
+2026-09-19T01:16:09Z, "Repair L68's (3, -1) piece-inventory clause as the
+review's grade sketched"; (iii) L68's own `standing.md` row (proved, tier 0)
+-- and the grader ruled: "**Materiality ruling: immaterial**, by the content
+test. None of the three items carries mathematical content (no witness,
+count, formula or finding). Nothing in the report could only have come from
+them ... The attack directions did not follow the exposure ... The refutation
+charge was applied in full (a false proof sentence found, ten planted
+controls run). The reviewer's saved transcripts ... are consistent with the
+stated order. No fresh reviewer is required." The current statement field,
+Conventions paragraph, [_proof.md](_proof.md), `evidence/_index.md` (outside
+its generated `verify/` row) and the three evidence files are the reviewed
+text as of 2026-09-19T01:16:09Z: since that date this folder has changed only
+in this card's `tier:` line, `updated:` stamp, Standing and Roadmap, the
+description and standing prose of `evidence/verify/_index.md`, the earlier
+record page's description, stamp and one pointer paragraph, the generated
+`verify/` row and stamp of `evidence/_index.md`, and the added record; any
+edit to the statement field is a new frozen subject under the
+frozen-statement rule (`wiki/verification.md`, Grading and claim standing)
+needing its own review, while a correction confined to reviewed bytes outside
+it, made as the grade specifies and disclosed here as the place where the
+current text differs from the reviewed text, leaves the acceptance in force.
+The premises: L21 is consumed for the anchors N3(20) = 27,328 and N3(40) =
+6,402,835,000 in its statement field (both recomputed) and cited, inexactly,
+for the bijection that section 1 proves (Finding 2); L20 is declared and not
+consumed (Finding 7). Both read proved, tier 1, no stale mark, as the record
+read them as of 2026-09-19T01:16:09Z, as the grader read them in the live
+ledger as of 2026-09-19T01:21:48Z, and in the live ledger at this landing
+(`collatz/standing.md` as of 2026-09-19T02:44:11Z, the tip
 this filing builds on, and as regenerated at this landing), their records
 retained under
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review/_index|L20's refutation_review/]]
@@ -312,7 +313,7 @@ refutation of L21 would make L68 stale; L20's standing does not bear on the
 acceptance beyond its declaration. No Lean declaration exists for this claim;
 tier 2 is not in question.
 
-At revision 4b32b39b7 the statement was **refuted-as-stated** on
+As of 2026-09-18 the statement was **refuted-as-stated** on
 its (3, -1) piece-inventory clause by an independent fresh-context
 refutation-charge whole-claim review (`report.md`), graded **PASS** with no
 tier asserted by a separately spawned fresh-context grader (`grade.md`); the
@@ -346,55 +347,56 @@ T_{3,-1}(n) = -T_{3,+1}(-n), for all k), the ND_2 languages and the
 2 / 4 / 2048 diff counts (in fact 2^{k-1} for every k) -- and that survival
 confers no tier on the frozen statement. After that refutation the clause was
 repaired, exactly as the grade sketched and as the record's own recounts had
-computed it, and the current text differs from the reviewed text at 4b32b39b7
-in these places and, beyond the `updated:` stamps, no others. The statement's
-piece clause now defines a piece entry as a (level, class) pair with d < 0,
-rho_j < 0 and a member of the class in [1, U], reports 48 level-(j <= 12)
-piece entries with the first witness unchanged, names 1,755 as the count of
-pairs with U >= 1 and 1,767 as the count under the bare sign conditions, and
-states the positive domain of the piece sentence (Finding 7); the statement's
-1 mod 4 parenthetical now names the residue 1 (Finding 3); no other clause
-changed -- the horizons, P1-P4, the b = +1 layer 2, the layer-1 sign split and
-every number outside the piece clause read as at 4b32b39b7. The proof's
-section 4 piece bullet argues the new definition, records the class 5 mod 8
-counterexample to the U >= 1 gloss, rewords the first-witness sentence (the
-class 2 mod 8 is even and first-dips at level 1 inside 0 mod 2; at level 3 it
-is not drift-dipped while T^3(2) = 1 < 2; Finding 2), and records two computed
-facts pinned by the evidence: none of the 48 lies in a class never-dipped
-through its level, and every dipping member of a piece entry is ray-covered at
-some drift-dip level <= 12, verified for members n < 2^16; the proof's sign
-paragraph names the residue 1 likewise. `layer2_sweep` in
-`evidence/util/ndk.py`, which at 4b32b39b7 counted the U >= 1 predicate and
-never asked whether [1, U] meets the class, now tests that membership and
-returns the piece entries with the two comparison counts and the never-dipped
-count; a new `piece_members` sweep there re-derives the entries member-side by
-direct orbit simulation of every n < 2^16, with no affine data, and tests ray
-covering; `evidence/main.py` pins 48 (22 at j <= 10) with its per-level split,
-1,755 (401) and 1,767 (411), the never-dipped fact, the member-side agreement
-and the covering fact in five checks, names the residue 1 in its DC2 leg and
-pins it at k = 12 as well as k = 2, and reports the new runtimes. This card's
-`desc` changed with the clause, as did the `desc` and the `util/ndk.py`
-sentence of `evidence/_index.md` (its `verify/` link row, a generated view,
-lay outside the reviewed text). The repaired statement is a new frozen
-subject: the record at 4b32b39b7 examined the reviewed text and warrants no
-tier for this one, and the reviewer's closing assessment that a statement so
-repaired "would in my assessment survive this review" is an opinion inside the
-record, not a review of the repaired text. The fresh blind review of the
-repaired statement, filed under `evidence/verify/` with its own report and
-grade, is the record at 5d7790ed9 above, and its grader's PASS is the tier-1
-acceptance of the repaired statement; from the repair's landing at 5d7790ed9
-until that filing this card was author-recorded (tier 0). The earlier
-retained harness under `evidence/verify/` still pins 1,755
-under the U >= 1 predicate as a leg (the folder at 4b32b39b7 contains neither
-48 nor 1,767); the 48 was first computed inside the record (`recount.py`,
-`pieces_members.py`, `pieces_bruteforce_members.py`), and the evidence's
-re-establishing it on every run is author evidence, not a review. One minor
-finding stands as reviewed on that record page: the attribution of the
-(3, -1) class/parity-word bijection to L21, whose statement is scoped to
+computed it, and the current text differs from the reviewed text as of
+2026-09-18 in these places and, beyond the `updated:` stamps, no others. The
+statement's piece clause now defines a piece entry as a (level, class) pair
+with d < 0, rho_j < 0 and a member of the class in [1, U], reports 48 level-(j
+<= 12) piece entries with the first witness unchanged, names 1,755 as the
+count of pairs with U >= 1 and 1,767 as the count under the bare sign
+conditions, and states the positive domain of the piece sentence (Finding 7);
+the statement's 1 mod 4 parenthetical now names the residue 1 (Finding 3); no
+other clause changed -- the horizons, P1-P4, the b = +1 layer 2, the layer-1
+sign split and every number outside the piece clause read as they did on
+2026-09-18. The proof's section 4 piece bullet argues the new definition,
+records the class 5 mod 8 counterexample to the U >= 1 gloss, rewords the
+first-witness sentence (the class 2 mod 8 is even and first-dips at level 1
+inside 0 mod 2; at level 3 it is not drift-dipped while T^3(2) = 1 < 2;
+Finding 2), and records two computed facts pinned by the evidence: none of the
+48 lies in a class never-dipped through its level, and every dipping member of
+a piece entry is ray-covered at some drift-dip level <= 12, verified for
+members n < 2^16; the proof's sign paragraph names the residue 1 likewise.
+`layer2_sweep` in `evidence/util/ndk.py`, which as of 2026-09-18 counted the U
+>= 1 predicate and never asked whether [1, U] meets the class, now tests that
+membership and returns the piece entries with the two comparison counts and
+the never-dipped count; a new `piece_members` sweep there re-derives the
+entries member-side by direct orbit simulation of every n < 2^16, with no
+affine data, and tests ray covering; `evidence/main.py` pins 48 (22 at j <=
+10) with its per-level split, 1,755 (401) and 1,767 (411), the never-dipped
+fact, the member-side agreement and the covering fact in five checks, names
+the residue 1 in its DC2 leg and pins it at k = 12 as well as k = 2, and
+reports the new runtimes. This card's `desc` changed with the clause, as did
+the `desc` and the `util/ndk.py` sentence of `evidence/_index.md` (its
+`verify/` link row, a generated view, lay outside the reviewed text). The
+repaired statement is a new frozen subject: the `refutation_review/` record
+examined the reviewed text and warrants no tier for this one, and the
+reviewer's closing assessment that a statement so repaired "would in my
+assessment survive this review" is an opinion inside the record, not a review
+of the repaired text. The fresh blind review of the repaired statement, filed
+under `evidence/verify/` with its own report and grade, is the
+`refutation_review_2/` record above, and its grader's PASS is
+the tier-1 acceptance of the repaired statement; from the repair's landing on
+2026-09-19T01:16:09Z until that filing this card was author-recorded (tier 0).
+The earlier retained harness under `evidence/verify/` still pins 1,755
+under the U >= 1 predicate as a leg (the folder as of 2026-09-18 contains
+neither 48 nor 1,767); the 48 was first computed inside the record
+(`recount.py`, `pieces_members.py`, `pieces_bruteforce_members.py`), and the
+evidence's re-establishing it on every run is author evidence, not a review.
+One minor finding stands as reviewed on that record page: the attribution of
+the (3, -1) class/parity-word bijection to L21, whose statement is scoped to
 (3, +1) (section 1 of [_proof.md](_proof.md) supplies it for every odd (m, b)
 via an unwritten two-line injectivity step), the same attribution the later
 review records as its Finding 2. L20 and L21 read tier 1 with no stale mark
-as that record read them at 4b32b39b7 and in the live ledger at that
+as that record read them as of 2026-09-18 and in the live ledger at that
 landing; that record has L21 consumed for the bijection sentence and as the
 source of the pinned survivor tables, L20 as context only. Its reviewer
 disclosed no exposure and its grader's content test found none (nothing in
@@ -439,18 +441,18 @@ member 208 on the 5x+1 cycle with 3*208 = rho_7 = 624) is recorded verbatim
 on _proof.md, and no unqualified identity clause remains on any surface --
 but no record of that pass or its re-verdict (subject revision, scope,
 verdict, grade) is retained, and that pass did not test the piece clause's
-gloss, which the graded review at 4b32b39b7 refuted (above). That attainer
+gloss, which the graded review of 2026-09-18 refuted (above). That attainer
 sweep is not among the retained legs: the layer-2 leg under
 `evidence/verify/` is the all-class sweep whose pinned output records
 lo_max = 2 for (5, +1), the result that refuted the earlier quantification;
 the per-first-dip attainer check is author evidence, in `evidence/main.py`.
 The ledger this card describes -- refuted at first landing, repaired, repair
 not refuted -- is card and door prose, not a retained record; the graded
-refutation at 4b32b39b7 of that repaired wording's piece clause is the
+refutation of 2026-09-18 of that repaired wording's piece clause is the
 retained record above, and the repair of the clause made after it is the
-text the record at 5d7790ed9 reviewed and its grade accepted at tier 1.
-The proof of the partition identity itself is elementary given the affine
-step identity (see [_proof.md](_proof.md)); the per-k automaton and
+text the `refutation_review_2/` record reviewed and its grade accepted at
+tier 1. The proof of the partition identity itself is elementary given the
+affine step identity (see [_proof.md](_proof.md)); the per-k automaton and
 threshold content is finite machine data, not a theorem quantified over
 k. No closed form is known for the |ND_k|min growth (see the
 [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|ndk_growth_law]]
@@ -469,7 +471,7 @@ this page. No Lean declaration exists for this claim in this tree.
   repair described as re-verdicted NOT REFUTED; the two refuting legs are
   permanent evidence legs and the second route is preserved runnable
   (a leg, not a record).
-- [x] Independent refutation-charge whole-claim review at 4b32b39b7
+- [x] Independent refutation-charge whole-claim review of 2026-09-18
   filed under `evidence/verify/refutation_review/`: verdict
   refuted-as-stated on the (3, -1) piece-inventory clause (exact
   witness level 3, class 5 mod 8, U = 4; 48 of the 1,755 entries have
@@ -492,32 +494,33 @@ this page. No Lean declaration exists for this claim in this tree.
   paragraph lists every difference from the reviewed text.
 - [x] Tier 1: a fresh blind refutation-charge review of the repaired
   statement under the verification contract, filed under
-  `evidence/verify/refutation_review_2/`: the report (subject
-  revision 5d7790ed9, paths, scope, thirteen attacks, independence
+  `evidence/verify/refutation_review_2/`: the report (subject as of
+  2026-09-19T01:16:09Z, paths, scope, thirteen attacks, independence
   section with one disclosed exposure, parts (a)-(e)) with verdict
   refutation-failed on every clause, and a distinct grader's grade PASS
   with tier 1 asserted, the exposure ruled immaterial by the content
   test; the reviewer's leg with its transcript, the ten planted controls
   as diffs beside the reviewer's recorded outcomes (six caught, four
   mathematically equivalent rewrites) and the grader's recount retained.
-  The record at 4b32b39b7 covers the reviewed (refuted) text; the
-  retained verifier legs and gate wrapper are a leg, not a report.
-- [ ] Findings of the review at 5d7790ed9, recorded and not applied, the
-  reviewed bytes staying the current bytes: Finding 1, proof section 4's
-  third bullet to "no positive member dips at level j"; Finding 2, the
-  odd-t injectivity sentence stated in proof section 1 and cited in place
-  of L21 (the statement's "(L21)" parenthetical stays as reviewed, a
-  statement edit being a new frozen subject); Finding 3, an evidence-page
-  sentence that P2's content rides on the g/N cross-checks; and the
-  grader's two inert observations, proof section 5 attributing only the
-  m = 3 table to L21 and the CONFIRMATION parenthetical pointing at no
-  card for N3(21) and N3(22). A proof-text repair made as the grade's
-  fifth condition names (Finding 1's bullet, Finding 2's injectivity
-  sentence, section 5's L21 attribution) is disclosed in Standing as the
-  place where the current proof text differs from the reviewed text and
-  leaves the acceptance in force; Finding 3's evidence-page sentence is
-  the reviewer's suggestion, which the grade found correct and no
-  condition governs; the grade's words cover no edit there.
+  The `refutation_review/` record covers the reviewed (refuted) text;
+  the retained verifier legs and gate wrapper are a leg, not a report.
+- [ ] Findings of the `refutation_review_2/` review, recorded and not
+  applied, the reviewed bytes staying the current bytes: Finding 1, proof
+  section 4's third bullet to "no positive member dips at level j";
+  Finding 2, the odd-t injectivity sentence stated in proof section 1 and
+  cited in place of L21 (the statement's "(L21)" parenthetical stays as
+  reviewed, a statement edit being a new frozen subject); Finding 3, an
+  evidence-page sentence that P2's content rides on the g/N cross-checks;
+  and the grader's two inert observations, proof section 5 attributing
+  only the m = 3 table to L21 and the CONFIRMATION parenthetical pointing
+  at no card for N3(21) and N3(22). A proof-text repair made as the
+  grade's fifth condition names (Finding 1's bullet, Finding 2's
+  injectivity sentence, section 5's L21 attribution) is disclosed in
+  Standing as the place where the current proof text differs from the
+  reviewed text and leaves the acceptance in force; Finding 3's
+  evidence-page sentence is the reviewer's suggestion, which the grade
+  found correct and no condition governs; the grade's words cover no edit
+  there.
 - [x] The attack surface of both described attacks is cataloged and
   walled --
   [[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition]]

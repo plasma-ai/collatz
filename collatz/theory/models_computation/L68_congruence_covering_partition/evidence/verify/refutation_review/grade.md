@@ -2,12 +2,12 @@
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/grade
 title: Grade of the L68 refutation-charge whole-claim review
 desc: |
-  Grade of the L68 refutation-charge review at 4b32b39b7 by a separately
-  spawned fresh-context session: contract and independence checks, the
-  extraction byte-compared with the frozen revision, reruns of the author
-  evidence, the grader's own recount of the piece inventory by direct
-  orbit simulation with the witness confirmed, spot checks of the
-  surviving clauses.
+  Grade of the L68 refutation-charge review of 2026-09-18T14:25:53Z by a
+  separately spawned fresh-context session: contract and independence
+  checks, the extraction byte-compared with the frozen revision, reruns
+  of the author evidence, the grader's own recount of the piece inventory
+  by direct orbit simulation with the witness confirmed, spot checks of
+  the surviving clauses.
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
@@ -25,15 +25,16 @@ scratch, not filed), the reviewer's scripts and saved outputs (filed flat
 in this record folder), `wiki/verification.md` (Independence and the
 assignment; Report contract; Grading and claim standing; Audit checklist)
 and `wiki/anatomy.md` "Tiers" in the read-only worktree, the frozen L68
-card and its tree at 4b32b39b7 via `git show` (to confirm the extraction
-and to identify consumers), and the live `collatz/standing.md` at the main
-checkout (13fd3be16). Nothing under either checkout was edited.
+card and its tree as of 2026-09-18T14:25:53Z, read from the history (to
+confirm the extraction and to identify consumers), and the live
+`collatz/standing.md` at the main checkout (as of 2026-09-18T19:46:23Z).
+Nothing under either checkout was edited.
 
 - Report graded: `report.md` in this record folder,
   `evidence/verify/refutation_review/` (the reviewer's scratch
   copy at grading time).
-- Subject: L68 (congruence covering partition), frozen at revision
-  `4b32b39b7` (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), paths
+- Subject: L68 (congruence covering partition), frozen on
+  2026-09-18T14:25:53Z, paths
   `collatz/theory/models_computation/L68_congruence_covering_partition/`
   `_index.md` (statement field and Conventions paragraph), `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `evidence/util/dfa.py`,
@@ -45,10 +46,10 @@ checkout (13fd3be16). Nothing under either checkout was edited.
 ## Grade: PASS
 
 Tier asserted: **none**. A PASS on a refuted-as-stated verdict is not a
-tier-1 acceptance; the frozen statement at 4b32b39b7 does not survive.
-The claim keeps tier 0 and its standing should record the exact defect
-below. A repaired statement is a new frozen subject and needs its own
-review before any tier.
+tier-1 acceptance; the frozen statement as of 2026-09-18T14:25:53Z does
+not survive. The claim keeps tier 0 and its standing should record the
+exact defect below. A repaired statement is a new frozen subject and
+needs its own review before any tier.
 
 ## 1. Contract check
 
@@ -95,11 +96,11 @@ cites traces to the frozen statement, the proof (the 80 mod 128 example,
 the 5x+1 cycles, the DC1/DC2 framing), the evidence code, the L20/L21
 statement fields, the Conventions paragraph (the L67 contrast), or the
 reviewer's own scripts, whose saved outputs I read and whose numbers I
-reproduced. The `verify/` folder at 4b32b39b7 contains neither 48 nor
-1,767 anywhere. No delegation, no messages. The extraction is
-byte-identical to the frozen revision for the proof and all four evidence
-files; `evidence/_index.md` differs only by the removed `verify/`
-paragraph, which the cut requires. Independence is established.
+reproduced. The `verify/` folder as of 2026-09-18T14:25:53Z contains
+neither 48 nor 1,767 anywhere. No delegation, no messages. The extraction
+is byte-identical to the frozen revision for the proof and all four
+evidence files; `evidence/_index.md` differs only by the removed
+`verify/` paragraph, which the cut requires. Independence is established.
 
 ## 3. Mathematical check (not taken on trust)
 
@@ -182,18 +183,19 @@ correct strengthening.
 
 ## 5. Dependency reading
 
-Frozen rows at 4b32b39b7 and live rows at the main checkout HEAD
-13fd3be16 agree: L20 proved, tier 1; L21 proved, tier 1; neither marked
-stale. (e) is satisfied under both readings, and the live reading is the
-one applied here.
+Frozen rows as of 2026-09-18T14:25:53Z and live rows at the main
+checkout HEAD as of 2026-09-18T19:46:23Z agree: L20 proved, tier 1; L21
+proved, tier 1; neither marked stale. (e) is satisfied under both
+readings, and the live reading is the one applied here.
 
 ## 6. Standing to record and conditions
 
-- Standing: the frozen statement at 4b32b39b7 is **refuted-as-stated** on
-  the (3, -1) piece-inventory clause; the proof sentence "Nonempty pieces
-  (U >= 1) are exactly the ray-covering failures" is false. Tier stays 0.
-  The other clauses survived this review but that survival confers no
-  tier on the frozen statement; a repaired statement is a new subject.
+- Standing: the frozen statement as of 2026-09-18T14:25:53Z is
+  **refuted-as-stated** on the (3, -1) piece-inventory clause; the proof
+  sentence "Nonempty pieces (U >= 1) are exactly the ray-covering
+  failures" is false. Tier stays 0. The other clauses survived this
+  review but that survival confers no tier on the frozen statement; a
+  repaired statement is a new subject.
 - Repair (for the author, outside this grade): define a piece entry as a
   pair with d < 0, rho_j < 0 and a class member in [1, U] and report 48
   (optionally 1,755 for U >= 1 and 1,767 for the bare sign conditions);
@@ -205,14 +207,14 @@ one applied here.
 - Filing: this refutation rests on computation, so the reviewer's scripts
   and saved outputs (the reviewer's scratch work folder at grading time,
   filed flat in this record folder) must be filed with the report under
-  `evidence/verify/`, identified by revision 4b32b39b7 and paths, not
-  hashes; `recount.py` beside this grade is the grader's independent
-  rerunnable certificate and may be filed with it.
-- Consumers: at 13fd3be16 no claim declares L68 in `depends_on`. Cards
-  L21, L67, L70 and L496 mention L68 in prose; the integrator should
-  confirm none of them consumes the piece count (L496 line 50 already
-  notes that "a fresh piece can be a memberless bound"). The
-  `models_computation` chapter index carries the 1,755 figure only as
-  L68's generated description.
+  `evidence/verify/`, identified by date (2026-09-18T14:25:53Z) and
+  paths, not hashes; `recount.py` beside this grade is the grader's
+  independent rerunnable certificate and may be filed with it.
+- Consumers: as of 2026-09-18T19:46:23Z no claim declares L68 in
+  `depends_on`. Cards L21, L67, L70 and L496 mention L68 in prose; the
+  integrator should confirm none of them consumes the piece count
+  (L496 line 50 already notes that "a fresh piece can be a memberless
+  bound"). The `models_computation` chapter index carries the 1,755
+  figure only as L68's generated description.
 - Names: this grade, like the report, identifies reviewer and grader by
   role and model only.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader's independent spot-check of L21 (frozen at c4f6a0b77).
+"""Grader's independent spot-check of L21 (frozen on 2026-09-18).
 
 Pure Python, no imports from the repository. Iterates the actual map T.
 """

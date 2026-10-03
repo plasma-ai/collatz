@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent reviewer legs for L20 (D_k exactly regular), frozen at 01e88d5a0.
+"""Independent reviewer legs for L20 (D_k exactly regular), frozen on 2026-09-18.
 
 Written from the statement and _proof.md only. Nothing here imports the
 author's evidence except leg E, which loads the author's DFA solely to

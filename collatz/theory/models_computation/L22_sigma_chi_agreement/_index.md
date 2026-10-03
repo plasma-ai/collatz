@@ -127,12 +127,12 @@ matching (2 at j = 1, 4 at j = 2, 24,159,191,040 at j = 29), the unique tight
 point at n = 1, a whole-number scan sigma = chi to 2^20 (full), and mutation
 probes (a threshold shifted by one member and a dropped dip level are both
 caught). The whole statement survived an independent fresh-context
-refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
+refutation-charge review as of 2026-09-18T14:25:53Z (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct from author
 and reviewer; the record is retained under
 [[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and the dependency
 reading. The review restated the theorem with its quantifier and the four
 asserted facts, ran eight attacks, re-derived by hand sigma >= chi from the
@@ -169,24 +169,24 @@ j (F4, note). The grade's PASS is the tier-1 acceptance: this card cites the
 grade (`grade.md`) and the report (`report.md`) and asserts no tier of its own.
 It covers the statement field, the Conventions and Scope paragraphs,
 [_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row and
-`evidence/main.py` as they stand at `4b32b39b7`, which are the current text:
-`git diff 4b32b39b7` on this folder shows only this card's tier line,
+`evidence/main.py` as they stood on 2026-09-18T14:25:53Z, which are the current
+text: since that date this folder has changed only in this card's tier line,
 `updated:` stamp and body, the `verify/` row and `updated:` stamp of
 `evidence/_index.md`, and the added `verify/` pages and record. The repairs
 the review recommends (F1-F4) are an open Roadmap item, each an edit to a
 reviewed byte disclosed here when made. Dependency reading:
-`depends_on: [L20, L21]`; both read proved, tier 1, no stale mark at
-`4b32b39b7` and read the same in the live ledger at this filing; their own
-acceptances (L20's record at `01e88d5a0`, L21's at `c4f6a0b77`) precede this
-one, cited claims before the citing claim. The proof takes from L20 the affine
-identity with rho >= 0 and the descent inequality n d_p > rho_p, and from L21
-the Beatty dip levels (ii) and the n = 1 datum (iii), all re-derived in the
-report and by the grader. The grade's first condition is that L20 and L21
-stand at tier at least 1 with no stale mark at filing, which they do; should
-either later fall to tier 0 for want of a retained record rather than by
-refutation, the acceptance stays in force and this card discloses the
-premise's live standing; should either be refuted or its proof fail, the
-grade's (e) reading no longer holds and this claim becomes stale until
+`depends_on: [L20, L21]`; both read proved, tier 1, no stale mark as of
+2026-09-18T14:25:53Z and read the same in the live ledger at this filing; their
+own acceptances (L20's record, of 2026-09-18T09:03:29Z, and L21's, of
+2026-09-18T12:20:51Z) precede this one, cited claims before the citing claim.
+The proof takes from L20 the affine identity with rho >= 0 and the descent
+inequality n d_p > rho_p, and from L21 the Beatty dip levels (ii) and the n = 1
+datum (iii), all re-derived in the report and by the grader. The grade's first
+condition is that L20 and L21 stand at tier at least 1 with no stale mark at
+filing, which they do; should either later fall to tier 0 for want of a retained
+record rather than by refutation, the acceptance stays in force and this card
+discloses the premise's live standing; should either be refuted or its proof
+fail, the grade's (e) reading no longer holds and this claim becomes stale until
 re-verified as a whole. No excluded material reached the reviewer; the grade
 records no exposure. The refutation program against the audit is recorded
 walled at the
@@ -199,8 +199,8 @@ door. No Lean declaration exists for this claim in this tree.
   with strict-monotonicity propagation, enumeration completeness via
   the Terras bijection, and the finite exact audit of all 1,166,059
   classes with n = 1 the unique tight point.
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the
-  subject revision and paths, the fresh-context reviewer's report with its
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the subject by
+  date and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade
   PASS by a grader distinct from author and reviewer.

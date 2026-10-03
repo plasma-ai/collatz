@@ -1,9 +1,9 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L68 at subject
-  revision 4b32b39b7: the reviewer's report with its runnable legs, saved
-  outputs and nine mutation probes filed as diffs, and the separate
+  Independent refutation-charge whole-claim review of L68 as of
+  2026-09-18T14:25:53Z: the reviewer's report with its runnable legs,
+  saved outputs and nine mutation probes filed as diffs, and the separate
   grader's grade (PASS, no tier asserted) with its recount and rerun
   transcript, both by fresh-context sessions identified by role and model;
   the reviewed text is this record's subject; the clause was repaired
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-10-03T02:23:58Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review
@@ -35,24 +35,24 @@ updated: 2026-09-18T22:31:09Z
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/full_run_grader.txt|full_run_grader.txt]]: ...
 
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/grade|grade]]: Grade of the L68 refutation-charge review at 4b32b39b7 by a separately
-spawned fresh-context session: contract and independence checks, the
-extraction byte-compared with the frozen revision, reruns of the author
-evidence, the grader's own recount of the piece inventory by direct
-orbit simulation with the witness confirmed, spot checks of the
-surviving clauses.
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/grade|grade]]: Grade of the L68 refutation-charge review of 2026-09-18T14:25:53Z by a
+separately spawned fresh-context session: contract and independence
+checks, the extraction byte-compared with the frozen revision, reruns
+of the author evidence, the grader's own recount of the piece inventory
+by direct orbit simulation with the witness confirmed, spot checks of
+the surviving clauses.
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/layer2.py|layer2.py]]: ...
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/layer2_out.txt|layer2_out.txt]]: ...
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/mut/_index|mut/]]: The nine mutation probes of the L68 review as unified diffs against the
-frozen evidence/util/ndk.py at 4b32b39b7, each changing one line -- the
-rho recurrence's sign, the dead sink dropped, the step's sign, the ray
-start off by one, the DP drift test made non-strict, the hash-consing
-default, the affine sibling offset doubled, the piece bound U off by
-one, and first-dip levels relabeled in classify_residue -- with the
-runner that reconstructs and runs them.
+frozen evidence/util/ndk.py as of 2026-09-18, each changing one line --
+the rho recurrence's sign, the dead sink dropped, the step's sign, the
+ray start off by one, the DP drift test made non-strict, the
+hash-consing default, the affine sibling offset doubled, the piece
+bound U off by one, and first-dip levels relabeled in classify_residue
+-- with the runner that reconstructs and runs them.
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/mutations_out.txt|mutations_out.txt]]: ...
 
@@ -70,7 +70,7 @@ runner that reconstructs and runs them.
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/recount.py|recount.py]]: ...
 
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L68 at revision 4b32b39b7 by a
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L68 as of 2026-09-18 by a
 fresh-context session: twelve attacks with runnable exact-arithmetic
 legs; verdict refuted-as-stated on the (3, -1) piece-inventory clause
 with the exact witness level 3, class 5 mod 8, U = 4, every other clause
@@ -78,8 +78,7 @@ surviving; seven findings.
 
 ***
 
-**Subject.** L68 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L68 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/models_computation/L68_congruence_covering_partition/_index.md`
 with the card's Conventions paragraph (no Scope paragraph exists; the card
@@ -88,17 +87,18 @@ not supplied), `_proof.md`, `evidence/_index.md` (with its `evidence/verify/`
 link paragraph omitted by the preparer), `evidence/main.py`,
 `evidence/util/dfa.py` and `evidence/util/ndk.py`; the `statement:` fields of
 L20 and L21 (the declared premises) with their tiers; and the L20 and L21
-rows of `collatz/standing.md`; all at `4b32b39b7`. The reviewer also read, in
-a read-only worktree at that revision, `tools/__init__.py`,
+rows of `collatz/standing.md`; all as of 2026-09-18T14:25:53Z. The reviewer
+also read, in a read-only worktree at that revision, `tools/__init__.py`,
 `tools/core/__init__.py`, `tools/core/harness.py` and `tools/core/maps.py`
 (the modules the evidence imports), `wiki/verification.md` and the Tiers
 section of `wiki/anatomy.md`. The grader read the report, the extraction,
 the reviewer's scripts and saved outputs, the two law pages, the frozen card
-and its tree at `4b32b39b7` through `git show` (to confirm the extraction and
-to identify consumers) and the live `collatz/standing.md` at `13fd3be16`, and
-byte-compared the extraction with the frozen paths: `_proof.md` and the four
-evidence files identical to `git show 4b32b39b7:<path>`, `evidence/_index.md`
-differing only by the omitted `evidence/verify/` paragraph.
+and its tree as of 2026-09-18T14:25:53Z, read from the history (to confirm the
+extraction and to identify consumers), and the live `collatz/standing.md` as
+of 2026-09-18T19:46:23Z, and byte-compared the extraction with the frozen
+paths: `_proof.md` and the four evidence files identical to the files as they
+stood on that date, `evidence/_index.md` differing only by the omitted
+`evidence/verify/` paragraph.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran twelve attacks and returned **refuted-as-stated**: "The
@@ -148,37 +148,37 @@ sentence and to the statement's description of what it counts, so this is a
 disproof of the clause, not merely a defective proof of a true statement;
 under the grading law that is refuted-as-stated." Tier asserted: "**none**.
 A PASS on a refuted-as-stated verdict is not a tier-1 acceptance; the frozen
-statement at 4b32b39b7 does not survive. The claim keeps tier 0 and its
-standing should record the exact defect below. A repaired statement is a new
-frozen subject and needs its own review before any tier." Tier 2 is not in
-question: L68 has no Lean declaration.
+statement as of 2026-09-18T14:25:53Z does not survive. The claim keeps tier 0
+and its standing should record the exact defect below. A repaired statement
+is a new frozen subject and needs its own review before any tier." Tier 2 is
+not in question: L68 has no Lean declaration.
 
-**Standing at this filing.** The statement at `4b32b39b7` is recorded as
-refuted-as-stated on the (3, -1) piece-inventory clause, and the proof
-sentence "Nonempty pieces (U >= 1) are exactly the ray-covering failures" as
-false; the card keeps tier 0, and the surviving clauses confer no tier on the
-frozen statement. No repair is made at this filing. The grade's repair
-(its section 6, "for the author, outside this grade") is a sketch: define a
-piece entry as a pair with d < 0, rho_j < 0 and a member of the class in
-[1, U] and report 48, optionally with 1,755 for U >= 1 and 1,767 for the
-bare sign conditions; record that none of the 48 lies in a never-dipped
-class and that every dipping member is ray-covered at some level <= 12
-(verified for n < 2^16); fix the wording of Findings 2, 3 and 7; and change
-the card `desc` and the generated chapter index line with it. Its wording is
-author judgment beyond the grade's words, and the evidence leg that pins
-1,755 (`layer2_sweep` in `evidence/util/ndk.py`) counts the U >= 1 predicate,
-so a repaired count needs an evidence change the grade does not specify. The
-reviewed statement and proof therefore stand as the current text, the card's
-Standing carries the refutation in full words, and the card's Roadmap
-carries the repair sketch and the fresh review a repaired statement will
-need.
+**Standing at this filing.** The statement as of 2026-09-18T14:25:53Z is
+recorded as refuted-as-stated on the (3, -1) piece-inventory clause, and the
+proof sentence "Nonempty pieces (U >= 1) are exactly the ray-covering
+failures" as false; the card keeps tier 0, and the surviving clauses confer
+no tier on the frozen statement. No repair is made at this filing. The
+grade's repair (its section 6, "for the author, outside this grade") is a
+sketch: define a piece entry as a pair with d < 0, rho_j < 0 and a member of
+the class in [1, U] and report 48, optionally with 1,755 for U >= 1 and 1,767
+for the bare sign conditions; record that none of the 48 lies in a
+never-dipped class and that every dipping member is ray-covered at some level
+<= 12 (verified for n < 2^16); fix the wording of Findings 2, 3 and 7; and
+change the card `desc` and the generated chapter index line with it. Its
+wording is author judgment beyond the grade's words, and the evidence leg
+that pins 1,755 (`layer2_sweep` in `evidence/util/ndk.py`) counts the U >= 1
+predicate, so a repaired count needs an evidence change the grade does not
+specify. The reviewed statement and proof therefore stand as the current
+text, the card's Standing carries the refutation in full words, and the
+card's Roadmap carries the repair sketch and the fresh review a repaired
+statement will need.
 
 **Standing since this filing.** The repair the grade sketched was made after
-this filing at `5d7790ed9`, as the card's Standing records: a new frozen
+this filing, on 2026-09-19, as the card's Standing records: a new frozen
 statement, author-recorded at tier 0 until its own fresh review, which is
 filed beside this folder at `refutation_review_2/` (verdict
 refutation-failed; grade PASS with tier 1 asserted). This record's subject
-remains the text at `4b32b39b7`, and nothing above changes.
+remains the text as of 2026-09-18T14:25:53Z, and nothing above changes.
 
 **Findings.** Seven, as the report numbers them. (1) Major, load-bearing for
 the (3, -1) layer-2 clause and the proof sentence quoted above: 1,755 counts
@@ -224,66 +224,65 @@ piece class dips); the positive domain should be stated. Findings 2, 3, 4 and
 **Independence.** The reviewer read only the frozen extraction, the four
 `tools` modules and the two law pages; opened no card body, research page,
 `evidence/verify/` folder, review or grade; ran no tree search; received no
-messages and delegated nothing; the worktree HEAD was `4b32b39b7` and the
-extraction files were what was read. The preparer's removals were these: the
-card body (its Significance, Standing, Roadmap and other prose) and the
-front-matter tier were not supplied, the statement field and the Conventions
-paragraph alone traveling as `statement.md`; the `evidence/verify/` link
-paragraph of `evidence/_index.md`, which describes the earlier retained
+messages and delegated nothing; the worktree held the repository as it stood
+on 2026-09-18T14:25:53Z and the extraction files were what was read. The
+preparer's removals were these: the card body (its Significance, Standing,
+Roadmap and other prose) and the front-matter tier were not supplied, the
+statement field and the Conventions paragraph alone traveling as
+`statement.md`; the `evidence/verify/` link paragraph of
+`evidence/_index.md`, which describes the earlier retained
 harness, was removed; `evidence/verify/` itself was excluded from the
 subject; nothing else was cut, and the grader verified the cut against the
 frozen bytes. No exposure was disclosed, and the grader's content test found
 none: "Nothing in the report could only have come from excluded material";
-the `verify/` folder at `4b32b39b7` "contains neither 48 nor 1,767
-anywhere". The grader was distinct from the author and the reviewer, was
-given only the grading assignment, and edited nothing under either
+the `verify/` folder as of 2026-09-18T14:25:53Z "contains neither 48 nor
+1,767 anywhere". The grader was distinct from the author and the reviewer,
+was given only the grading assignment, and edited nothing under either
 checkout.
 
-**Dependency rows.** As read at `4b32b39b7`: L20 proved, tier 1; L21 proved,
-tier 1; no stale mark on either. The report derived the consumed rows from
-the frozen bytes: L20 is declared and not cited in the proof, context only
-(its M_c in {0, 1} datum concerns canonical encodings of D_k, a different
-object), not load-bearing; L21 is load-bearing for one proof sentence (the
-per-level class/parity-word bijection behind the numeric invariance), is the
-source of the recorded survivor values the evidence pins (N3(20) = 27,328
-and N3(40) = 6,402,835,000 in its statement field), and is definitional for
-"never-dipped" and the Beatty levels; the proof's use of the bijection for
-(3, -1) sits slightly beyond L21's (3, +1) scope, which L21's own scope
-sentence covers for the count claim at m = 3 and the proof's section 1
-carries for every odd (m, b) (Finding 4). No undeclared row is cited (L67 is
-named only by contrast in the Conventions paragraph). The reviewer's reading
-was the frozen rows, the live ledger being outside its read set (disclosed as
-a limitation); the grade applied the live reading at `13fd3be16`, identical
-to the frozen rows. As live at this filing: L20 proved, tier 1, and L21
-proved, tier 1, neither with a stale mark; `depends_on` stays `[L20, L21]`.
-Consumers: no claim declares L68 in `depends_on`. The grade names L21, L67,
-L70 and L496 as mentioning L68 in prose and asks the integrator to confirm
-that none consumes the piece count: none does (L67 and L70 cite the layer
-split and the layer-2 dichotomy, L496 the pinned-table precedent, L21 the
-growth-law door, and L496's own card already notes that "a fresh piece can be
-a memberless bound"). At this filing L129 (dk machine rederivation), which
-the grade does not name, was found to carry the 1,755 census in its
-statement field as "nonempty finite pieces (1,755 class-level pieces --
-trichotomy cases whose interval [1, ceil(rho_p/d_p) - 1] is nonempty ...)",
-that is, under the U >= 1 predicate stated explicitly, with its card already
-recording that exactly 48 of those pieces contain a member of their own
-class; whether its "nonempty finite pieces" gloss needs the same repair is
-outside this record. The card's `desc` and the generated chapter index line
-carried the 1,755 figure as present standing; the `desc` changes at this
-filing.
+**Dependency rows.** As read on 2026-09-18T14:25:53Z: L20 proved, tier 1; L21
+proved, tier 1; no stale mark on either. The report derived the consumed rows
+from the frozen bytes: L20 is declared and not cited in the proof, context
+only (its M_c in {0, 1} datum concerns canonical encodings of D_k, a
+different object), not load-bearing; L21 is load-bearing for one proof
+sentence (the per-level class/parity-word bijection behind the numeric
+invariance), is the source of the recorded survivor values the evidence pins
+(N3(20) = 27,328 and N3(40) = 6,402,835,000 in its statement field), and is
+definitional for "never-dipped" and the Beatty levels; the proof's use of the
+bijection for (3, -1) sits slightly beyond L21's (3, +1) scope, which L21's
+own scope sentence covers for the count claim at m = 3 and the proof's
+section 1 carries for every odd (m, b) (Finding 4). No undeclared row is
+cited (L67 is named only by contrast in the Conventions paragraph). The
+reviewer's reading was the frozen rows, the live ledger being outside its
+read set (disclosed as a limitation); the grade applied the live reading as
+of 2026-09-18T19:46:23Z, identical to the frozen rows. As live at this
+filing: L20 proved, tier 1, and L21 proved, tier 1, neither with a stale
+mark; `depends_on` stays `[L20, L21]`. Consumers: no claim declares L68 in
+`depends_on`. The grade names L21, L67, L70 and L496 as mentioning L68 in
+prose and asks the integrator to confirm that none consumes the piece count:
+none does (L67 and L70 cite the layer split and the layer-2 dichotomy, L496
+the pinned-table precedent, L21 the growth-law door, and L496's own card
+already notes that "a fresh piece can be a memberless bound"). At this filing
+L129 (dk machine rederivation), which the grade does not name, was found to
+carry the 1,755 census in its statement field as "nonempty finite pieces
+(1,755 class-level pieces -- trichotomy cases whose interval [1,
+ceil(rho_p/d_p) - 1] is nonempty ...)", that is, under the U >= 1 predicate
+stated explicitly, with its card already recording that exactly 48 of those
+pieces contain a member of their own class; whether its "nonempty finite
+pieces" gloss needs the same repair is outside this record. The card's `desc`
+and the generated chapter index line carried the 1,755 figure as present
+standing; the `desc` changes at this filing.
 
-**Reviewed bytes.** The L68 folder was byte-identical to `4b32b39b7` before
-this filing
-(`git diff 4b32b39b7 HEAD -- collatz/theory/models_computation/L68_congruence_covering_partition`
-was empty). At this filing the `statement:` field, `_proof.md`,
-`evidence/_index.md` (apart from its generated `verify/` link paragraph,
-which was outside the reviewed subject and is regenerated from the changed
-`verify/` desc), `evidence/main.py`, `evidence/util/dfa.py` and
-`evidence/util/ndk.py` are the reviewed bytes: no statement or proof repair
-is made (Standing at this filing, above). This filing changes the card's
-`desc`, Standing and Roadmap and `evidence/verify/_index.md`, and adds this
-folder; the card's `tier:` line stays 0 and its `status:`, `lean:` and
-`depends_on:` lines are unchanged.
+**Reviewed bytes.** The L68 folder was byte-identical to its text of
+2026-09-18T14:25:53Z before this filing. At this filing the `statement:`
+field, `_proof.md`, `evidence/_index.md` (apart from its generated
+`verify/` link paragraph, which was outside the reviewed subject and is
+regenerated from the changed `verify/` desc), `evidence/main.py`,
+`evidence/util/dfa.py` and `evidence/util/ndk.py` are the reviewed bytes:
+no statement or proof repair is made (Standing at this filing, above). This
+filing changes the card's `desc`, Standing and Roadmap and
+`evidence/verify/_index.md`, and adds this folder; the card's `tier:` line
+stays 0 and its `status:`, `lean:` and `depends_on:` lines are unchanged.
 
 **Legs.** The reviewer's legs are filed flat in this folder, unchanged
 (standard library only, except numpy for `brute.py`; exact integer
@@ -335,36 +334,37 @@ in about 5 s, the others in under 1 s each), the seven reviewer outputs
 byte-identical to the filed `*_out.txt` and `recount.py` printing the figures
 the grade quotes. The author evidence, run from the repository root with
 `PYTHONPATH=.` and the repository's `.venv` (Python 3.12), exited 0 in both
-modes at this filing (38 and 39 checks), as at `4b32b39b7`. The nine mutation
-probes are filed under
+modes at this filing (38 and 39 checks), as on 2026-09-18T14:25:53Z. The nine
+mutation probes are filed under
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review/mut/_index|mut/]]
 as unified diffs against the frozen `evidence/util/ndk.py`, with the runner;
 `mutations_out.txt` beside this page is the reviewer's recorded output of the
 runner (seven probes caught with exit 1; M5 and M9 uncaught with exit 0, as
-Attack 11 and Finding 5 state). A copy is reconstructed by
-`git show 4b32b39b7:<path>` of the three frozen evidence files into a scratch
-folder and `patch` with the diff, as that page shows; at this filing every
-reconstructed copy was byte-identical to the mutated copy the reviewer ran,
-and the filed runner, reconstructing the frozen evidence from git, reproduced
-`mutations_out.txt` apart from the temporary folder and the Python-version
-caret formatting in the M7 traceback. The earlier harness in the parent
-folder (`run.py` over `l68.py`, `l68d.py` and `aut.py`) is a leg without a
-report and is not part of this record; at this filing it ran to exit 0
-(`4 legs, 0 failed`).
+Attack 11 and Finding 5 state). A copy is reconstructed from the three frozen
+evidence files as they stood on 2026-09-18T14:25:53Z, retained under
+`evidence/assets/frozen_subject/` at their repository paths (`main.py` and
+`util/ndk.py` were repaired on 2026-09-19), in a scratch folder and `patch`
+with the diff, as that page shows; at this filing every reconstructed copy was byte-identical to the
+mutated copy the reviewer ran, and the filed runner, reconstructing the
+frozen evidence from git, reproduced `mutations_out.txt` apart from the
+temporary folder and the Python-version caret formatting in the M7 traceback.
+The earlier harness in the parent folder (`run.py` over `l68.py`, `l68d.py`
+and `aut.py`) is a leg without a report and is not part of this record; at
+this filing it ran to exit 0 (`4 legs, 0 failed`).
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `4b32b39b7` under the
-full report contract: restatement, a checklist with every mode and pattern
-(the Collatz-specific 2-adic item included) given a verdict, three re-derived
-weakest steps (the affine identity with the proof's garbled sentence
-reconstructed, P3 necessity with the j = 1 equality case, the layer-2
-identities), the strongest attack (the piece inventory recounted under every
-reading of its words, which established the disproof), the dependency
-reading, and twelve attacks with runnable legs and nine mutation probes. The
-grade's PASS on a verdict of refuted-as-stated is the acceptance of the
-refutation, not of the statement: it confers no tier, and the surviving
-clauses are recorded as survivors of this review, not as verified. It does
-not review L20 or L21; its computational horizons are as the report's
+review of the statement, proof and author evidence as of 2026-09-18T14:25:53Z
+under the full report contract: restatement, a checklist with every mode and
+pattern (the Collatz-specific 2-adic item included) given a verdict, three
+re-derived weakest steps (the affine identity with the proof's garbled
+sentence reconstructed, P3 necessity with the j = 1 equality case, the
+layer-2 identities), the strongest attack (the piece inventory recounted
+under every reading of its words, which established the disproof), the
+dependency reading, and twelve attacks with runnable legs and nine mutation
+probes. The grade's PASS on a verdict of refuted-as-stated is the acceptance
+of the refutation, not of the statement: it confers no tier, and the
+surviving clauses are recorded as survivors of this review, not as verified.
+It does not review L20 or L21; its computational horizons are as the report's
 Limitations state (the member-side ray-covering fact verified for n < 2^16;
 the 48 count and the never-dipped fact complete, since any nonempty piece
 has its least member c < 2^12); and it asserts no tier 2.
@@ -386,13 +386,17 @@ grader's script is named `recount.py` here in place of its scratch
 subfolder. In `mutations_out.txt` the scratch folder in the M7 traceback is
 written `<work folder>`. In `mut/run_mutations.py` the machine-local
 worktree put on `PYTHONPATH` is replaced by the repository root found from
-the file's own location, the frozen evidence is fetched with
-`git show 4b32b39b7:<path>` into a temporary folder when no source folder is
-given, and the mutated copies are written to that folder instead of beside
-the script, with a comment saying so; the mutation list and the
-run-and-report logic are unchanged. No mathematical sentence, count, finding,
-verdict or condition changed. The reviewer's legs and `recount.py` are filed
-unchanged; the mutated copies the reviewer ran are filed as the unified diffs
-that reconstruct them. Not retained: the extraction folder (the subject is
-`git show 4b32b39b7:<path>`) and the mutated copies. Reviewer and grader are
-identified by role and model only.
+the file's own location, the frozen evidence is copied into a temporary
+folder when no source folder is given (at filing fetched from the history as
+its text of 2026-09-18T14:25:53Z; since 2026-10-03 copied from the retained
+`evidence/assets/frozen_subject/`, as the `mut/` page says), and the mutated
+copies are written to that folder instead of beside the script, with a comment saying so; the
+mutation list and the run-and-report logic are unchanged. No mathematical
+sentence, count, finding, verdict or condition changed. The reviewer's legs
+and `recount.py` are filed unchanged; the mutated copies the reviewer ran are
+filed as the unified diffs that reconstruct them. Not retained: the
+extraction folder (the subject is the named paths as they stood on
+2026-09-18T14:25:53Z; of these, the three evidence programs are retained under
+`evidence/assets/frozen_subject/`, the statement field, `_proof.md` and
+`evidence/_index.md` of that date are not) and the mutated copies. Reviewer
+and grader are identified by role and model only.

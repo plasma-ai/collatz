@@ -131,12 +131,12 @@ all survivor states, realized dip levels exactly the Beatty set, per-class
 threshold audit against exact orbit values, the n = 1 tight-point data, and
 mutation probes (a parent-level survival test and a shifted Beatty law are both
 caught). The whole statement survived an independent fresh-context
-refutation-charge review at revision `c4f6a0b77` (reviewer: fresh-context
+refutation-charge review as of 2026-09-18 (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct from
 author and reviewer; the record is retained under
 [[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, the legs with their rerun lines and the dependency
 reading. The review restated all three clauses with their quantifiers, ran
 thirteen attacks, re-derived by hand the dip law with its b = 1 and equality
@@ -173,22 +173,22 @@ and L22, L492 and L493 are context only (F5); and the evidence index's `main.py`
 row carries no description (F6). The grade's PASS is the tier-1 acceptance: this
 card cites the grade (`grade.md`) and the report (`report.md`) and asserts no
 tier of its own. Per the grade's first condition the current text of
-[_proof.md](_proof.md) differs from the reviewed text at `c4f6a0b77` by exactly
-one addition: the parenthesis closing Step 2 ("the dipping a exists and the
-survivor count f_{j-1}(a) at that a is positive in the computed range") is
+[_proof.md](_proof.md) differs from the reviewed text as of 2026-09-18 by
+exactly one addition: the parenthesis closing Step 2 ("the dipping a exists and
+the survivor count f_{j-1}(a) at that a is positive in the computed range") is
 replaced by the general realization witness 1^a 0^{j-1-a} with
 j = bit_length(3^a), valid for every a >= 0, which the report supplied and the
 grade re-derived; the statement field, the Conventions and Scope paragraphs,
 `evidence/_index.md` less its generated `verify/` row and `updated:` stamp, and
 `evidence/main.py` are the reviewed bytes
-(`git diff c4f6a0b77 HEAD -- <this folder>` shows that addition and the
+(since that date this folder has changed only in that addition and the
 `updated:` stamp of `_proof.md`, this card's tier line, `updated:` stamp and
 body, the `verify/` row and `updated:` stamp of `evidence/_index.md`, and the
 added `verify/` pages and record). The wording repair the review recommends for
 F1 ("for every 1 <= j <= k" in the statement field and at the proof's opening
 definition) and the F6 description are not made here; each is an edit to a
 reviewed byte to be disclosed on this line when made. Dependency reading:
-`depends_on: [L20]`; L20 read proved, tier 1, no stale mark at `c4f6a0b77` and
+`depends_on: [L20]`; L20 read proved, tier 1, no stale mark as of 2026-09-18 and
 reads the same in the live ledger at this filing; the proof takes from L20 the
 Terras bijection (definitional) and the threshold form n d_p > rho_p (a one-line
 consequence of the affine identity), both re-derived in the report and by the
@@ -210,8 +210,8 @@ proof. No Lean declaration exists for this claim in this tree.
   DP for the exact counts to k = 40, the two-line exact-integer dip
   law pinning first dips to the Beatty levels, and the threshold form
   with n = 1 as the realized obstruction.
-- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the
-  subject revision and paths, the fresh-context reviewer's report with its
+- [x] Tier 1: filed at `evidence/verify/refutation_review/` — the subject by
+  date and paths, the fresh-context reviewer's report with its
   restatement, attacks and verdict refutation-failed, the reviewer's legs and
   planted controls with recorded outputs, the grader's check, and the grade
   PASS by a grader distinct from author and reviewer.
