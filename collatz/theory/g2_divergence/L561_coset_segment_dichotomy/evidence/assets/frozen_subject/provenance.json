@@ -1,46 +1,38 @@
 {
-  "description": "Exact historical pages of the L561 row reviewed by the fresh-context whole-row verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, lead, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
-  "source_revision": "55465184a61da3df2b34fbb9dcf21524001ec3bf",
+  "description": "Exact historical pages of the L561 row reviewed by the fresh-context whole-row verification whose adopted legs sit in evidence/verify/. The source text of 2026-07-27 is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, lead, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_date": "2026-07-27",
   "files": [
     {
       "asset": "_index.md.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/_index.md",
-      "git_blob": "4ab0f745e3282cf2bbb5034a0c9edac2421083f4"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/_index.md"
     },
     {
       "asset": "_proof.md.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/_proof.md",
-      "git_blob": "356900d709b57e4579affb6ea12260cb180e6fd5"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/_proof.md"
     },
     {
       "asset": "evidence__index.md.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/evidence/_index.md",
-      "git_blob": "f8746727b933e9fcb019c722954327a8f8b7f559"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/evidence/_index.md"
     },
     {
       "asset": "evidence_main.py.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/evidence/main.py",
-      "git_blob": "48dc4220105a6400fe98b12cb4f260b78b5d59ae"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/evidence/main.py"
     },
     {
       "asset": "leads__index.md.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/_index.md",
-      "git_blob": "8221a37543232287c7fc81cdc7b208208aaf512d"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/_index.md"
     },
     {
       "asset": "leads_coset_is_full_mod9_fibre__index.md.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/_index.md",
-      "git_blob": "c8c3ee59c94ae02f5ed847909f8b4fc1e1660a3b"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/_index.md"
     },
     {
       "asset": "leads_coset_is_full_mod9_fibre_evidence__index.md.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/_index.md",
-      "git_blob": "1a4d4fc3f3831e1670fcb6b8a2a22d2c34f14d84"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/_index.md"
     },
     {
       "asset": "leads_coset_is_full_mod9_fibre_evidence_main.py.txt",
-      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/main.py",
-      "git_blob": "470d4e11578ca4a4ddde4acaea6948a95eee1888"
+      "source_path": "math/g2_divergence/L561_coset_segment_dichotomy/leads/coset_is_full_mod9_fibre/evidence/main.py"
     }
   ]
 }

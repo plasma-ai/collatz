@@ -2,7 +2,7 @@
 name: theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/report
 title: L9 (bad set structure) — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L9 at revision a9fa24a6a by a
+  Refutation-charge whole-claim review of L9 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): thirteen attacks -- parts (0)
   to (d) re-derived clause by clause, the map bridge computed on 307
   fixed-step prefixes not cut at 1 (300 seeded above 2^68), the (d)
@@ -26,11 +26,10 @@ updated: 2026-09-18T04:30:00Z
   collaborator, no prior context on L9.
 - **Charge:** refutation of the whole claim (statement and proof), tier-1
   contract.
-- **Frozen subject revision:** `a9fa24a6a` (full
-  `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read-only checkout in a
-  worktree of that revision. `git rev-parse HEAD` returned that hash before
-  and after the review; `git status --short` was empty both times (no tracked
-  file changed).
+- **Frozen subject:** the paths named below as of 2026-09-18, read in a
+  read-only checkout of the repository as it stood on that date; it held that
+  text before and after the review, and `git status --short` was empty both
+  times (no tracked file changed).
 - **Claim scope and convention:** the whole `statement:` field of
   `collatz/theory/g2_divergence/b1/L9_bad_set_structure/_index.md` — parts
   (0), (a), (b), (c), (d) and the consequence sentence of (0) — with the
@@ -38,8 +37,9 @@ updated: 2026-09-18T04:30:00Z
   in-statement]`, orbits including their start (k >= 0), `sigma_M(n)` the
   least k >= 1 with `M^k(n) < n`, and the floor `V = 2^68` entering as a
   literature hypothesis (Barina 2020). The ledger row `| L9 |` in
-  `collatz/lemmas.md` at a9fa24a6a carries the same statement text verbatim.
-- **Paths read (repository-relative, at a9fa24a6a):**
+  `collatz/lemmas.md` as of 2026-09-18 carries the same statement text
+  verbatim.
+- **Paths read (repository-relative, as of 2026-09-18):**
   - `wiki/verification.md` (whole page)
   - `wiki/anatomy.md` (section `## Tiers`, lines 280–322)
   - `collatz/theory/g2_divergence/b1/L9_bad_set_structure/_index.md` (whole
@@ -281,7 +281,7 @@ positivity of the integers, and the two facts above.
 
 Consumed ledger rows, derived from the frozen statement and proof bytes:
 **none.** `depends_on: []`. The statement cites no `L<n>`. The proof cites no
-`L<n>`. Standing at a9fa24a6a (`collatz/standing.md`, live at verdict
+`L<n>`. Standing on 2026-09-18 (`collatz/standing.md`, live at verdict
 filing; the checkout is the live head):
 
 | citation | role | standing read | (e) status |
@@ -384,7 +384,7 @@ Fresh context; role-only identification (fresh-context session, Claude Fable
 messages sent or received other than the assignment; no delegation; no edits,
 creations or deletions under the frozen checkout or the main repository other
 than git-ignored bytecode caches produced by running the evidence; the frozen
-commit a9fa24a6a resolves and its paths are what was read; the review's only
+subject of 2026-09-18 is what was read; the review's only
 output is this report under scratch.
 
 ## Appendix — reviewer code (exact text run)

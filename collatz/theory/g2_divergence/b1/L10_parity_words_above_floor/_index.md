@@ -218,7 +218,7 @@ form, and nothing in this corpus consumes the refuted readings. Tier 1 on
 the retained record
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 an independent fresh-context refutation-charge review of the whole
-statement and proof at revision a9fa24a6a (reviewer: fresh-context
+statement and proof as of 2026-09-18 (reviewer: fresh-context
 session, Claude Fable 5.1) returned **refutation-failed** after seventeen
 independent attacks in exact arithmetic -- the one-class realization law
 (a') checked exhaustively with the sharpness of its modulus, Cap 2's
@@ -231,41 +231,41 @@ Fable 5.1) graded the report **PASS** and asserted tier 1 conditional on
 the one premise, L9, standing at tier at least 1 without a stale mark at
 integration: the B-specific sentences of (c) and (d) consume L9(b) and
 L9(c), while (a), (a'), (b), the finite-k display of (c) and the
-conditional parts of (d) consume no premise. At a9fa24a6a L9 read tier 0,
-so the assertion was not then in effect. L9 now stands at tier 1 on its
-own record of the same subject revision
+conditional parts of (d) consume no premise. As of 2026-09-18 L9 read
+tier 0, so the assertion was not then in effect. L9 now stands at tier 1
+on its own record of the same subject revision
 (`collatz/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/`),
 promoted first at the landing that filed both records, and this
 acceptance took effect second, as the grade directs. The condition
 governs: the tier lapses if L9 is lowered or marked stale. This card
 cites the grade and asserts no tier of its own. The `statement:` field,
 [_proof.md](_proof.md) and `evidence/main.py` are the reviewed text,
-byte-identical to a9fa24a6a; this card and the evidence index differ
-from that revision only in the prose, fields and generated rows that
-record the filing. The grade's non-blocking author repairs (a citation
-label in the proof, a docstring in `evidence/main.py`, an optional domain
-restatement in (d)) are unmade and listed in the Roadmap. An earlier
-fresh-context refutation review, described on this card before the
-filing (the finite-k window instantiated on real orbit segments across
-three floors, adversarially tight Cap-2 packings, realization stress
-past the evidence's word-length cap; one precision finding -- a
-prose-only reliance of the properness step on another claim's
-expanding-word analysis -- repaired by the two-line residue-class
-witness the proof carries inline at a9fa24a6a), left no retained record
-and confers nothing; the review of record is the one filed above. The
-reviewer of record disclosed that printing the card whole put its body
-sections in view, among them this Standing paragraph as it then read,
-with that earlier description, and the Roadmap, which the assignment
-excluded; the grader resolved the exposure as non-contaminating -- "the
-exposed text is committed content of the frozen claim card, not private
-advocacy; it carries no mathematical content beyond the statement and
-proof, no retained verdict and no grade (it says so itself); the attack
-areas it names in one sentence are the obvious ones from the statement;
-and the report's attacks (sharpness of t, exact packing ratios,
-cyclic-versus-linear enumeration, nine mutants, a 400017-pair window
-sweep) go far beyond that sentence. No part of the report could only have
-come from excluded material" -- and the record's filing page states the
-ruling.
+byte-identical to their text of 2026-09-18 (and still so on 2026-10-03);
+this card and the evidence index differ from that text only in the prose,
+fields and generated rows that record the filing. The grade's
+non-blocking author repairs (a citation label in the proof, a docstring
+in `evidence/main.py`, an optional domain restatement in (d)) are unmade
+and listed in the Roadmap. An earlier fresh-context refutation review,
+described on this card before the filing (the finite-k window
+instantiated on real orbit segments across three floors, adversarially
+tight Cap-2 packings, realization stress past the evidence's word-length
+cap; one precision finding -- a prose-only reliance of the properness
+step on another claim's expanding-word analysis -- repaired by the
+two-line residue-class witness the proof carries inline as of
+2026-09-18), left no retained record and confers nothing; the review of
+record is the one filed above. The reviewer of record disclosed that
+printing the card whole put its body sections in view, among them this
+Standing paragraph as it then read, with that earlier description, and
+the Roadmap, which the assignment excluded; the grader resolved the
+exposure as non-contaminating -- "the exposed text is committed content
+of the frozen claim card, not private advocacy; it carries no
+mathematical content beyond the statement and proof, no retained verdict
+and no grade (it says so itself); the attack areas it names in one
+sentence are the obvious ones from the statement; and the report's
+attacks (sharpness of t, exact packing ratios, cyclic-versus-linear
+enumeration, nine mutants, a 400017-pair window sweep) go far beyond that
+sentence. No part of the report could only have come from excluded
+material" -- and the record's filing page states the ruling.
 
 ## Roadmap
 
@@ -277,8 +277,8 @@ work lives on L9's
 door, whose re-aimed invariant is stated in this claim's language.
 
 - [x] Tier 1 on a retained record under `evidence/verify/`: the report of an
-  independent fresh-context refutation review naming its subject revision,
-  paths and verdict, graded PASS by a separate grader, filed as
+  independent fresh-context refutation review naming its subject date, paths
+  and verdict, graded PASS by a separate grader, filed as
   `evidence/verify/refutation_review/`, with the grade's condition
   on L9's standing met by L9's own record, promoted first.
 - [ ] Non-blocking repairs the grade names, none needed for the tier: write

@@ -2,7 +2,7 @@
 """Structurally independent exact-arithmetic harness for the L561 row.
 
 Verifier-built refutation harness for the pinned statement of L561
-(coset-segment dichotomy) at commit 55465184a61da3df2b34fbb9dcf21524001ec3bf.
+(coset-segment dichotomy) as it stood on 2026-07-27.
 Standard library only; exact Python integers throughout; no RNG; no Python
 ``assert`` statements; exits nonzero on the first falsifying input.
 
@@ -34,7 +34,9 @@ sampled, and its position count.
 
 import sys
 
-PIN = "55465184a61da3df2b34fbb9dcf21524001ec3bf"
+# The subject as it stood on this date; its pages are retained under
+# ../assets/frozen_subject/.
+SUBJECT_DATE = "2026-07-27"
 
 # Hand-derived instances (worked by hand in the verification report):
 #   n=2, k=1: M=4,  e=4, t=7   (9^-1 mod 16 is 9; t = -9 mod 16 = 7; 1+9*7=64)
@@ -192,7 +194,7 @@ def main():
         n_dual_exhaustive = set(range(2, 10))
         n_dual_sampled = {10, 11, 12}
     print(
-        f"L561 independent harness (pin {PIN[:12]}), "
+        f"L561 independent harness (subject of {SUBJECT_DATE}), "
         f"mode={'quick' if quick else 'full'}"
     )
     run(n_group, n_dual_exhaustive, n_dual_sampled)

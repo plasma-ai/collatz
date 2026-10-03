@@ -211,7 +211,7 @@ walks must switch tight-cell words cofinally, making the census multiplicity
 data load-bearing for the corridor endgame.
 
 **Standing addendum (verification pass).** Author-recorded (tier 0): no
-independent verification record (subject revision, paths, verdict, grade) is
+independent verification record (subject date, paths, verdict, grade) is
 retained under `evidence/verify/`. This card describes an independent
 fresh-context refutation review -- the statement and both provenance-ridered
 appendices verified against the rows of record; every load-bearing step
@@ -238,9 +238,9 @@ of this page. The review's harness is retained verbatim as
 evidence, a reviewer leg without a report or grade, so it confers no tier. A
 graded report alone could not put a tier-1 acceptance in force while a
 load-bearing wall supplier stands at tier 0: of the statement's plain-text
-pins, L261 (which read tier 2 until a9fa24a6a lowered it), L260 (realizer
-rigidity, the aperiodicity step), L265 (the anchored kill and collar), L304
-(the anchor) and L295 (the M = 2 corridor cell) all stand at tier 0 in the
+pins, L261 (which read tier 2 until it was lowered on 2026-09-18), L260
+(realizer rigidity, the aperiodicity step), L265 (the anchored kill and collar),
+L304 (the anchor) and L295 (the M = 2 corridor cell) all stand at tier 0 in the
 live ledger, and a grader decides under the dependency check which of these
 are load-bearing citations and which definitional material.
 
@@ -260,7 +260,7 @@ are load-bearing citations and which definitional material.
   [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/schedule_switching/_index|schedule_switching]]
   -- the dwell bound and the unexecuted (19, 30) rotation scan.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict)
+  verification contract, with its report (subject date, paths, verdict)
   and a distinct grader's grade retained under `evidence/verify/`; the
   retained reviewer harness there is a leg, not a report, and the acceptance
   is in force only once the tier-0 wall suppliers the statement pins -- L261

@@ -7,7 +7,7 @@ desc: |
   checks (the whole-card exposure weighed, not disqualifying), the
   grader's own re-derivation of (0)(iii), (a) to (d), F3 and F4, reruns
   of the author evidence, attack.py and three mutants; grade PASS, tier 1
-  asserted for L9 at a9fa24a6a, with filing conditions (the record's
+  asserted for L9 as of 2026-09-18, with filing conditions (the record's
   home, the floor hypothesis exposed in Standing, optional F1 to F4
   repairs).
 tags: []
@@ -31,16 +31,15 @@ received besides it; nothing was delegated.
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**).
 
-**Subject:** revision `a9fa24a6a` (full
-`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`); repository-relative paths
+**Subject:** the repository-relative paths below as of 2026-09-18:
 `collatz/theory/g2_divergence/b1/L9_bad_set_structure/_index.md` (the
 whole `statement:` field, parts (0), (a), (b), (c), (d), convention
 `[map: C, with the T and Syr bridges of part (0) in-statement]`),
 `.../_proof.md`, `.../evidence/_index.md`, `.../evidence/main.py`, the
 `| L9 |` rows of `collatz/lemmas.md` and `collatz/standing.md`, and
 `collatz/library/barina_2020_convergence_verification/_index.md`. I
-confirmed the read-only checkout at that revision resolves to `a9fa24a6a`
-with an empty `git status --short` before and after my reruns (only
+confirmed the read-only checkout held the repository as it stood on that
+date, with an empty `git status --short` before and after my reruns (only
 git-ignored `__pycache__/` directories exist under `tools/`, as the
 report disclosed). I confirmed the card's `statement:` field and the
 `| L9 |` ledger cell are identical after whitespace normalization.
@@ -57,7 +56,7 @@ report disclosed). I confirmed the card's `statement:` field and the
 | (b) Checklist verdicts | yes | all 7 canonical modes, all 12 named patterns, the Collatz-specific 2-adic item, and both neighboring disciplines have an explicit verdict; inapplicable modes marked |
 | (c) Weakest steps (up to three) | yes | three, re-derived in the reviewer's own words |
 | (d) Strongest attack | yes | (d)'s union identity and S_V inclusion; why it failed is stated concretely |
-| (e) Dependencies | yes | consumed rows derived from the frozen bytes: none; L25, Terras/Everett classified as non-(e); floor classified as explicit hypothesis, assumed not certified; standing read at a9fa24a6a as live head |
+| (e) Dependencies | yes | consumed rows derived from the frozen bytes: none; L25, Terras/Everett classified as non-(e); floor classified as explicit hypothesis, assumed not certified; standing read as of 2026-09-18 as live head |
 | Attacks | yes | A1–A13, tabulated with outcomes |
 | Numbered findings | yes | F1–F4 with severity and load-bearing status |
 | Verdict spelled in full | yes | refutation-failed |
@@ -174,8 +173,8 @@ load-bearing step. The refutation-failed verdict stands.
 Under the tier law (`wiki/anatomy.md`, Tiers) and the grading rule
 (`wiki/verification.md`, "Grading and claim standing"), this PASS grade
 on a refutation-charge whole-claim review whose verdict is
-refutation-failed **is the tier-1 acceptance for L9 at revision
-a9fa24a6a**. The card records tier 1 citing this grade and asserts none
+refutation-failed **is the tier-1 acceptance for L9 as of 2026-09-18**.
+The card records tier 1 citing this grade and asserts none
 of its own. No Lean declaration exists for L9; tier 2 is not in scope and
 the clean-checkout Lean gate condition does not apply.
 
@@ -187,12 +186,12 @@ the clean-checkout Lean gate condition does not apply.
    as a runnable file so the A7/A8 rerun lines are reruns from committed
    bytes. Replace the report's local paths (`worktrees/collatz-review`,
    the reviewer's scratch folder) with repository-relative citations; the
-   git identity (a9fa24a6a plus paths) is the citation. No person, seat,
-   session or harness names appear in either document; keep it so.
+   date and paths (2026-09-18 plus paths) are the citation. No person,
+   seat, session or harness names appear in either document; keep it so.
 2. Card update: `tier: 1`; Standing prose reconciled to cite the frozen
-   subject a9fa24a6a, the report, this grade, and the reviewer and grader
-   by role and model (both fresh-context sessions, Claude Fable 5.1);
-   the Roadmap item "Tier 1 needs a retained record under
+   subject of 2026-09-18, the report, this grade, and the reviewer and
+   grader by role and model (both fresh-context sessions, Claude Fable
+   5.1); the Roadmap item "Tier 1 needs a retained record under
    `evidence/verify/`" resolved; the description of the earlier
    unretained review must not be presented as the tier-bearing review.
    Then `collatz ledger`, wiki update and lint on all three roots, and
@@ -204,8 +203,8 @@ the clean-checkout Lean gate condition does not apply.
 4. F1 and F2 clarifications (one sentence on the strict endpoint and
    descent semantics with the two bridging steps; a `min B > V` reading
    for B empty) are optional. If `_proof.md` or `_index.md` is edited,
-   the standing line must say the reviewed text is a9fa24a6a and the
-   edits are post-review clarifications visible by
-   `git diff a9fa24a6a HEAD -- <paths>`.
+   the standing line must say the reviewed text is that of 2026-09-18
+   and the edits are post-review clarifications visible against that
+   text.
 5. F3 and F4 evidence-label repairs are optional; if `main.py` changes,
    the same reviewed-text note applies to the evidence.

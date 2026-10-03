@@ -23,12 +23,11 @@ updated: 2026-09-05T00:54:50Z
 
 **Provenance.** `main.py` is adopted byte-for-byte from the isolated
 fresh-context verifier's delivered `independent_check.py` for the whole row
-frozen at pin `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The checker is
-unedited; only this claim-local index and path give it a durable corpus home.
-`independent_nuclei.py` is the commissioner's own second corroboration leg,
-adopted byte-for-byte from the grading battery.  Revision
-`55465184a61da3df2b34fbb9dcf21524001ec3bf` is not in the repository's history.
-The reviewed pages at it are preserved as plain files under
+frozen on 2026-07-27.  The checker is unedited; only this claim-local index and
+path give it a durable corpus home.  `independent_nuclei.py` is the
+commissioner's own second corroboration leg, adopted byte-for-byte from the
+grading battery.  The text of that date is not in the repository's history.  The
+reviewed pages of that date are preserved as plain files under
 `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its original
 path in `provenance.json` there.

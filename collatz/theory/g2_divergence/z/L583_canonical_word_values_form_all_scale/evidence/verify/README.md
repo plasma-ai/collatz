@@ -2,13 +2,13 @@
 name: theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/README
 title: Sealed six-claim cycle, subject (a) — verdict record and adopted legs
 desc: |
-  L583's subject in the sealed six-claim verification cycle (frozen pin
-  a2bc488a): the refuted-as-stated verdict and its two independently
-  sufficient defects, the per-asserted-result disposition, and the
-  rerun recipes for the two adopted legs — independent_exact.py (the
-  disjoint Stern-Brocot recomputation of 67/490/24737) and
-  mutation_gate.py (the executed attack showing that gate is not
-  exit-determining).
+  L583's subject in the sealed six-claim verification cycle (frozen
+  tree of 2026-07-31): the refuted-as-stated verdict and its two
+  independently sufficient defects, the per-asserted-result
+  disposition, and the rerun recipes for the two adopted legs —
+  independent_exact.py (the disjoint Stern-Brocot recomputation of
+  67/490/24737) and mutation_gate.py (the executed attack showing that
+  gate is not exit-determining).
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
@@ -20,8 +20,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Source: an isolated fresh-context verifier's sealed six-claim report,
-frozen pin `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` (the durable reference;
-an ancestor of the corpus history). L583's whole page was that assignment's subject
+frozen on 2026-07-31 (the durable reference; the tree of that date is not
+retained). L583's whole page was that assignment's subject
 (a). The report is adopted whole at
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|the six-claim report of record]],
 which holds the subjects' full restatements, checklists, dependency audits and
@@ -85,7 +85,7 @@ Rebuild one from the pin and run against it:
 
 ```sh
 mkdir -p <scratch>/frozen
-git archive --format=tar a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc \
+git archive --format=tar <the commit of 2026-07-31> \
   math/g2_divergence/z/L583_canonical_word_values_form_all_scale \
   | tar -x -C <scratch>/frozen
 python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/mutation_gate.py \

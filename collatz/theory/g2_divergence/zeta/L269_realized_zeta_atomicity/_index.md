@@ -169,14 +169,14 @@ is preserved verbatim under
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
-retained in this repository. At 6c1c2eefb the card read tier 1 on that
+retained in this repository. As of 2026-09-17 the card read tier 1 on that
 description alone.
 
 ## Roadmap
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
-  independent fresh-context refutation review naming its subject revision,
-  paths and verdict, graded by a separate grader, with the premise L268
+  independent fresh-context refutation review naming its subject date, paths
+  and verdict, graded by a separate grader, with the premise L268
   reading tier at least 1 at filing (it reads tier 0 in the live ledger). The
   review described in Standing left only its harness there.
 - [ ]

@@ -201,8 +201,8 @@ touched the statement or the proof.
 divergent positive orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1 in the live ledger on the refutation review filed under its
-`evidence/verify/`; it read tier 1 until a9fa24a6a lowered it) empties
-the whole cofinally-tame side. Hence both the narrow cell reading of
+`evidence/verify/`; it read tier 1 until it was lowered on 2026-09-18)
+empties the whole cofinally-tame side. Hence both the narrow cell reading of
 kill(DIV) used in (a) and the whole-side reading identified by (b) hold
 on that chain of one kernel-checked tier-0 row and one tier-1 row. L683
 read through the factorization (a) also yields kill(FD): the
@@ -218,10 +218,10 @@ claim, with its open clauses (c) and (d), remains separate.
 **Repair record.** The statement's earlier consequence sentence ("the
 cell's emptiness is what makes the factorization exact") was refuted
 as stated by independent adversarial verification (an isolated
-fresh-context verification, report at `a6e54796`, with the
-verdict accepted by a non-author grader): the
-displayed equivalence holds by the partition alone, in both
-directions, with clause (b) used in neither — exhaustive cell logic,
+fresh-context verification, report filed on 2026-07-30T06:48:14Z, with
+the verdict accepted by a non-author grader): the displayed
+equivalence holds by the partition alone, in both directions, with
+clause (b) used in neither — exhaustive cell logic,
 the A-only occupancy (1,0,0,0) as the independence witness. The
 statement and proof now carry the repaired attribution; `evidence/`
 carries the clause-(a) truth-table leg and the adopted independent
@@ -233,15 +233,15 @@ consumer.
 **Verification record (clauses (a)+(b), the owner's grade).** The
 REPAIRED statement of clauses (a)+(b) has survived TWO independent
 fresh-context adversarial cycles: the batch fresh-context
-verification whose subject 1 was this statement (report of record filed
-at commit 2ea1eea7; its readable copy is
+verification whose subject 1 was this statement (report of record filed on
+2026-07-30T18:52:59Z; its readable copy is
 `evidence/verify/assets/batch_report.md`, with provenance
 and substitutions recorded on
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|the
 verification home]]), and a separate regrade verification (disjoint
 harness, git-archive isolation, blind to the first cycle; verdict
 REFUTATION-FAILED on the complete bounded repaired (a)+(b)
-statement; report of record filed at commit 6b3e19e1, readable copy
+statement; report of record filed on 2026-07-30T19:55:18Z, readable copy
 `evidence/verify/assets/regrade_report.md` on the same
 home). The tier-1 warrant for clauses (a)+(b) therefore stands on
 this tree with both verdicts cited. The ROW's tier is held at 0 solely
@@ -276,17 +276,16 @@ door.
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
   obstruction inventory.
 - [x] Clauses (a)+(b) received an independent fresh-context
-  adversarial verification (the isolated fresh-context pass reporting at
-  `a6e54796`):
-  refuted-as-stated on the exactness-attribution sentence alone; the
-  factorization, emptiness, one-way scope, and dip cost all survived;
-  repaired in place (shape 1, narrow kill(DIV) kept).
+  adversarial verification (the isolated fresh-context pass reporting on
+  2026-07-30T06:48:14Z): refuted-as-stated on the exactness-attribution
+  sentence alone; the factorization, emptiness, one-way scope, and dip
+  cost all survived; repaired in place (shape 1, narrow kill(DIV) kept).
 - [x] The REPAIRED (a)+(b) statement survived two further independent
-  fresh-context cycles (the batch verification reporting at `2ea1eea7`;
-  the separate regrade reporting at `6b3e19e1`, refutation-failed,
-  disjoint harness) — the tier-1 warrant for (a)+(b) stands on the tree; see
-  the verification record. The row's tier is held at 0 by (c)+(d)
-  alone.
+  fresh-context cycles (the batch verification reporting on
+  2026-07-30T18:52:59Z; the separate regrade reporting on
+  2026-07-30T19:55:18Z, refutation-failed, disjoint harness) — the tier-1
+  warrant for (a)+(b) stands on the tree; see the verification record. The
+  row's tier is held at 0 by (c)+(d) alone.
 - [ ] Tier 0: clauses (c) and (d) have no independent fresh-context
   adversarial verification — the one remaining bar between this row
   and tier 1.

@@ -33,10 +33,9 @@ below, and its verdict **refutation-failed** is warranted by my own checks.
   `collatz/theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   refutation-failed).
-- Subject: revision `a9fa24a6a` (`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`),
-  read from a read-only worktree of that revision (`git rev-parse HEAD`
-  matched; `git status --short` clean before and after grading). Paths read
-  by the grader:
+- Subject: the paths named below as of 2026-09-18, read from a read-only
+  worktree of the repository as it stood on that date (`git status --short`
+  clean before and after grading). Paths read by the grader:
   `collatz/theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md`
   (whole file), `.../_proof.md` (whole file), `.../evidence/_index.md` and
   `.../evidence/main.py` (whole files; `main.py` executed from a scratch copy
@@ -63,7 +62,7 @@ below, and its verdict **refutation-failed** is warranted by my own checks.
 | (b) Item-by-item checklist verdicts: 7 canonical modes, 11 named patterns, Collatz 2-adic item, two neighbouring disciplines | yes, each marked (pass, no instance, or inapplicable) | `## (b) Checklist verdicts` |
 | (c) Weakest steps re-derived (up to three) | yes, three | `## (c) Weakest steps, re-derived` |
 | (d) Strongest attack and why it failed | yes | `## (d) Strongest attack` |
-| (e) Dependencies with the standing reading used | yes; L9 tier 0 at `a9fa24a6a`, clause-by-clause reach | `## (e) Dependencies` |
+| (e) Dependencies with the standing reading used | yes; L9 tier 0 as of 2026-09-18, clause-by-clause reach | `## (e) Dependencies` |
 | Attacks exhibited | yes, 17 independent attacks plus evidence rerun and 9 mutants | `## Attacks run` |
 | Numbered findings | yes, 5 | `## Findings` |
 | Verdict spelled in full | yes, refutation-failed | `## Verdict` |
@@ -78,7 +77,7 @@ Nothing is missing, so the report is not void.
   or received; nothing delegated; nothing created, edited or deleted under
   the worktree or the main checkout; no broad search (`grep` confined to the
   ledger rows and locating the seven imported tool definitions). I confirmed
-  the worktree is clean at `a9fa24a6a`.
+  the worktree, holding the repository as it stood on 2026-09-18, is clean.
 - Read set: the report lists exactly the allowed material and states what was
   not read. Its content is derivable from the statement, proof and evidence:
   every attack targets a clause or a proof step of the frozen bytes; the two
@@ -169,12 +168,12 @@ statement or an unproved step in the proof. I found no additional defect.
 ## (4) Grade
 
 **PASS.** The contract is met, independence holds, and the verdict
-refutation-failed is warranted: the frozen statement and proof at
-`a9fa24a6a` survived the reviewer's attacks and my spot-checks.
+refutation-failed is warranted: the frozen statement and proof as
+of 2026-09-18 survived the reviewer's attacks and my spot-checks.
 
 ## (5) Dependency standing and tier assertion
 
-Premise reading at `a9fa24a6a`: `collatz/standing.md` line 25 and the
+Premise reading as of 2026-09-18: `collatz/standing.md` line 25 and the
 matching `collatz/lemmas.md` row show **L9 proved, tier 0, no stale mark**;
 L10 is proved, tier 0 (line 26). The report's clause-by-clause reach is
 correct: (a), (a'), (b), the finite-k display of (c) and the conditional parts
@@ -188,7 +187,7 @@ PASS is therefore the tier-1 acceptance under the following reading:
 
 - **Tier asserted: 1**, taking effect at integration only if L9 stands at
   tier >= 1 with no `standing: stale` mark in the live ledger at that time.
-- **Current reading (L9 tier 0 at `a9fa24a6a`): tier 1 is not in effect.**
+- **Current reading (L9 tier 0 as of 2026-09-18): tier 1 is not in effect.**
   L10 keeps tier 0, records this PASS grade and the refutation-failed verdict,
   and its standing prose names L9's author-recorded standing as what the
   B-specific sentences inherit. The integrator applies the reading warranted
@@ -196,7 +195,7 @@ PASS is therefore the tier-1 acceptance under the following reading:
 - If L9 is accepted in the same integration, promote L9 first and L10 second
   and record that ordering on both cards. If L9 is promoted later, this
   acceptance takes effect then without a new review, provided the L10 subject
-  is still the reviewed text at `a9fa24a6a` or differs only by edits the
+  is still the reviewed text as of 2026-09-18 or differs only by edits the
   card's standing line describes as mechanical.
 
 ## Conditions

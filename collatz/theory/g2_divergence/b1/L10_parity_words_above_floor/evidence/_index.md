@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:17:57Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor/evidence
@@ -21,8 +21,8 @@ updated: 2026-09-18T04:50:52Z
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/_index|verify/]]: Independent verification records for L10: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision a9fa24a6a -- the reviewer's report (verdict refutation-failed)
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed)
 with its runnable leg attacks.py, and the separate grader's grade (PASS,
 tier 1 conditional on L9's standing) -- the record behind the card's
 tier 1.

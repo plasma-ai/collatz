@@ -2,7 +2,7 @@
 """Run the preserved independent subject-2 verification leg.
 
 The verifier-authored checker is frozen from the independent fresh-context
-verifier that audited the subjects pinned at ``000f274e``.  This
+verifier that audited the subjects pinned on 2026-07-29.  This
 claim-specific driver is new plumbing only; it does not alter the checks.
 """
 

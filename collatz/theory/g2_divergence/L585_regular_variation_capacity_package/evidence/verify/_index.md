@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify
@@ -24,7 +24,7 @@ committed report, and the verdict inventory.
 
 [[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete independent verification report on the two subjects frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete independent verification report on the two subjects frozen on 2026-07-29T15:55:20Z.
 
 ***
 

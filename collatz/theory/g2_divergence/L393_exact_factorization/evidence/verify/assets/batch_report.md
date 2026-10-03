@@ -2,7 +2,7 @@
 
 - **Verify vehicle:** `<verifier>`
 - **Frozen branch:** `<author-branch>`
-- **Pinned commit:** `97dee8c3ceefca73a2079e4a4250a6d240d02449`
+- **Pinned state:** the repository as it stood on 2026-07-30T15:35:37Z
 - **Frozen archive root:** `<verifier>/tmp/frozen/`
 - **Subject 1 frozen claim/proof pages read:**
   - `math/g2_divergence/L393_exact_factorization/_index.md`
@@ -48,9 +48,9 @@
 - **Subject 5 frozen grading-law and dependency context read:**
   `wiki/nodes/verify.md` (the review contract at that pin; its surviving law
   is `wiki/verification.md`), `wiki/anatomy.md`, and the L260 card. The
-  original batch-verifier freeze `dc7eab8c759a9aad567565a1301e03056373abae`
-  was separately reconstructed by `git archive` solely to rerun its harness
-  against the bytes it was written to judge.
+  original batch-verifier freeze of 2026-07-29 was separately reconstructed
+  by `git archive` solely to rerun its harness against the bytes it was
+  written to judge.
 - **Frozen verification contract read:** `wiki/nodes/verify.md` (the review
   contract at that pin; its surviving law is `wiki/verification.md`).
 - **Frozen provenance source read only for the adopted harness's exact command:**
@@ -72,29 +72,26 @@ L582's mathematics or moves its ledger tier.
    verifier's own seed directory; `MERGE_HEAD` was absent, and
    `git log --merges <author-branch>..HEAD` printed no merge commit. Every
    later modification is confined to the verifier's own seed.
-2. **Merge-base check.** `git merge-base HEAD <author-branch>` printed
-   `97dee8c3ceefca73a2079e4a4250a6d240d02449` at every check, exactly equal
-   to the pin. The parent ref had advanced outward to
-   `0745ba5658eb08bd22e338986502a5f69ae29144` and stayed there through the
-   final verdict; the verifier merge-base did not move. HEAD
-   `5b11a5a980b8061b22e448fb6d5cde2bfe0007e8` contains only this verifier's
-   prior commits.
-3. **Pin-resolution check.** `git cat-file -t
-   97dee8c3ceefca73a2079e4a4250a6d240d02449` printed `commit` at every
-   check.
-4. **Committed-byte extraction check.** `git archive
-   97dee8c3ceefca73a2079e4a4250a6d240d02449 | tar -xf - -C
-   <verifier>/tmp/frozen` was run afresh, and further fresh full
-   extractions were made under `tmp/execute/frozen/` before the Subject 4 and
-   Subject 5 verdicts. For every subject, the audited card, evidence card and
-   Python legs in the archive matched independent `git show` streams at the pin
-   byte for byte; the Subject 4 author-source identities were independently
-   bound in the preserved harness. All adjudicated artifact reads came from
-   those archives or from `git show` at the pin, never from a subject working
-   tree. 5. **Subscription independence.** The two inherited parent
-   subscriptions were removed before any message was consumed; the subscription
-   table was empty at every later check through the final verdict, and no
-   subscription was added. 6. **Inbox.** No message arrived at any check before
+2. **Merge-base check.** `git merge-base HEAD <author-branch>` printed the
+   pin at every check. The parent ref had advanced outward to its tip of
+   2026-07-30T15:49:05Z and stayed there through the final verdict; the
+   verifier merge-base did not move. HEAD, the commit of
+   2026-07-30T18:15:17Z, contained only this verifier's prior commits.
+3. **Pin-resolution check.** `git cat-file -t` on the pin printed `commit`
+   at every check.
+4. **Committed-byte extraction check.** `git archive` of the pin
+   (`| tar -xf - -C <verifier>/tmp/frozen`) was run afresh, and further
+   fresh full extractions were made under `tmp/execute/frozen/` before the
+   Subject 4 and Subject 5 verdicts. For every subject, the audited card,
+   evidence card and Python legs in the archive matched independent
+   `git show` streams at the pin byte for byte; the Subject 4 author-source
+   identities were independently bound in the preserved harness. All
+   adjudicated artifact reads came from those archives or from `git show`
+   at the pin, never from a subject working tree. 5. **Subscription
+   independence.** The two inherited parent subscriptions were removed
+   before any message was consumed; the subscription table was empty at
+   every later check through the final verdict, and no subscription was
+   added. 6. **Inbox.** No message arrived at any check before
    any subject's filing, and no message body was opened.
 
 ## Harness index
@@ -126,7 +123,7 @@ outputs are under
    <verifier>/tmp/venv/bin/python \
      <verifier>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/verify/verify_l393_ab.py \
      --root . \
-     --pin a4704788ed8a73ab7c6cef0aa2532ca27a86d24e \
+     --pin <the commit of 2026-07-30T02:28:54Z> \
      --seed-count 48 \
      --seed-max 20000 \
      --seed-state 39320260730 \
@@ -413,7 +410,7 @@ outputs are under
       <verifier>/harness/l582_record/audit_record.py \
       --repo-root . \
       --root <verifier>/tmp/execute/frozen \
-      --commit 97dee8c3ceefca73a2079e4a4250a6d240d02449
+      --commit <the commit of 2026-07-30T15:35:37Z>
     ```
 
     The fully self-contained archive/venv bootstrap is in the adjacent
@@ -973,7 +970,7 @@ that the existing finite legs do not detect.
 ## Subject 2 (post_floor_residual) — dependency check
 
 The check is filed per asserted result against committed
-`0745ba5658eb08bd22e338986502a5f69ae29144:math/lemmas.md` at verdict time.
+`math/lemmas.md` as it stood on 2026-07-30T15:49:05Z at verdict time.
 
 1. **PF-H2-minus equivalence.** It consumes L683
    (\(\operatorname{Div}\Rightarrow(F)\)) and L325(e)
@@ -1342,9 +1339,9 @@ by stale committed output: the regenerated author JSON matched byte for byte.
 
 ## Subject 3 (post_floor_counting_fence) — dependency check
 
-This check uses committed `0745ba5658eb08bd22e338986502a5f69ae29144:math/lemmas.md` at verdict time
-(parent tip `0745ba5658eb08bd22e338986502a5f69ae29144`) and is filed per
-result.
+This check uses committed `math/lemmas.md` as it stood on
+2026-07-30T15:49:05Z at verdict time (the parent tip of that date) and
+is filed per result.
 
 1. **Periodic fence.** The page cites L265(RL1) for the run/depth
    dictionary. L265 is `proved`, tier 0, non-stale. That citation is lawful
@@ -1712,9 +1709,9 @@ and then all nine mutation teeth failed nonzero at their named sites.
 
 ## Subject 4 (diagonal_exposure_wall + anchored_cost_sign_separation) — dependency check
 
-This check uses committed `0745ba5658eb08bd22e338986502a5f69ae29144:math/lemmas.md` at verdict time
-(parent tip `0745ba5658eb08bd22e338986502a5f69ae29144`) and is filed per
-asserted cluster.
+This check uses committed `math/lemmas.md` as it stood on
+2026-07-30T15:49:05Z at verdict time (the parent tip of that date) and
+is filed per asserted cluster.
 
 1. **DEW Statement A.** The displayed exposure identity is elementary from
    the affine cylinder equation and was re-derived without a ledger premise.
@@ -1790,8 +1787,7 @@ report/harness those surfaces cite.
 In my own words, the frozen record asserts all of the following.
 
 1. The isolated vehicle `<audited-verifier>` adjudicated the
-   entire L582 statement frozen at
-   `dc7eab8c759a9aad567565a1301e03056373abae`, returned
+   entire L582 statement frozen on 2026-07-29, returned
    **refutation-failed**, and thereby supplied the non-author pass on which the
    adopter moved the row to tier 1.
 2. Its computation is structurally disjoint from the author evidence: the
@@ -1940,9 +1936,10 @@ that the grading law says may be a label and may not carry the warrant.
 ### 3. The reproducibility step
 
 The batch program itself is healthy when its environment is rebuilt:
-reconstructing `dc7eab8c...`, supplying Python 3.13.12, and redirecting the
-JSONL output reproduced 9/9 grouped checks and the committed digest exactly.
-Its source also substantiates the record's disjointness description.
+reconstructing the freeze of 2026-07-29, supplying Python 3.13.12, and
+redirecting the JSONL output reproduced 9/9 grouped checks and the committed
+digest exactly. Its source also substantiates the record's disjointness
+description.
 
 But the stated README recipe is not self-contained. In a clean archive it first
 invokes `<audited-verifier>/tmp/venv/bin/python` and
@@ -1969,7 +1966,7 @@ pinned commit. This directly refutes the record's “preserved runnable” claim
 the form actually advertised.
 
 I then separated that record failure from the mathematics and from code rot. I
-reconstructed the original `dc7eab8c...` freeze with `git archive`, ran the
+reconstructed the original freeze of 2026-07-29 with `git archive`, ran the
 committed batch script under a fresh standard-library venv, and regenerated
 `completion_table.jsonl`. It printed all 9 grouped passes over 2,036 words; the
 regenerated file byte-matched the committed table.
@@ -1998,9 +1995,8 @@ adoption record required to carry it is not contract-complete.
 
 ## Subject 5 (L582 verification record) — dependency check
 
-At verdict filing,
-`git show 0745ba5658eb08bd22e338986502a5f69ae29144:math/lemmas.md` resolved parent tip
-`0745ba5658eb08bd22e338986502a5f69ae29144`.
+At verdict filing, the parent tip's `math/lemmas.md` was
+read as it stood on 2026-07-30T15:49:05Z.
 
 L260, the only declared and substantive mathematical premise in the L582
 proof/report, stands `proved`, tier 2, with no stale mark. L582 stands `proved`,

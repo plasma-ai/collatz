@@ -138,12 +138,11 @@ finite corroboration and have not been substituted for proof.
 **The described review.**  This card describes a review whose report and grade
 are retained nowhere in this repository or its history: the commissioning
 manager graded the report of an isolated fresh-context verifier (label
-`verify_l562`) against the whole five-clause row plus its fences, frozen at pin
-`55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The verifier was charged to
-refute; it read only bytes extracted from that pin by `git archive`, was
-isolated from the author throughout, and shared no primitive with the author
-leg.  Its verdict was **refutation-failed**, and the grade recorded the report
-contract-complete.
+`verify_l562`) against the whole five-clause row plus its fences, frozen on
+2026-07-27.  The verifier was charged to refute; it read only bytes extracted
+from the tree of that date by `git archive`, was isolated from the author
+throughout, and shared no primitive with the author leg.  Its verdict was
+**refutation-failed**, and the grade recorded the report contract-complete.
 
 Clause (d) was adjudicated in its proved parse,
 \[
@@ -173,18 +172,18 @@ corroboration leg `independent_nuclei.py`, and the commissioner's disposition
 note (subject pin, verdict, grade outcome).  Both programs are legs, not a
 report; the disposition is the commissioner's paraphrase, not the report or a
 grade document, and its sentence that the filing promotes L562 to tier 1
-describes that filing, not present standing (at a9fa24a6a the row read
+describes that filing, not present standing (as of 2026-09-18 the row read
 tier 1); and the verifier's report itself — its subject block, independence
 section and parts (a)–(e) — is retained nowhere in the tree or its history,
 nor is any countersign.  The grading leg's docstring speaks of
 "the SEAM IDENTITY that carries my proof", so by its own words the grader was
 the proof's author, not a grader distinct from author and reviewer as the tier
-law requires.  The pin `55465184a61da3df2b34fbb9dcf21524001ec3bf` is not in
-this repository's history; the reviewed pages are preserved as plain files
-under `evidence/assets/frozen_subject/`, and the current statement is
+law requires.  The text of 2026-07-27 is not in this repository's history; the
+reviewed pages are preserved as plain files under
+`evidence/assets/frozen_subject/`, and on 2026-10-03 the current statement is
 byte-identical to the frozen statement while `_proof.md` differs from its
-frozen copy only in its path prefix, so the subject text a future review would
-read is the text that was reviewed.
+frozen copy only in its path prefix and the separator line below its heading,
+so the subject text a future review would read is the text that was reviewed.
 
 ## Roadmap
 
@@ -193,8 +192,8 @@ read is the text that was reviewed.
 - [x] Non-boundary re-entry, the consecutive bound, and every stated fence
   and boundary example are proved and have executable checks.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
-  independent fresh-context refutation review naming its subject revision,
-  paths and verdict, graded by a grader distinct from author and reviewer.
+  independent fresh-context refutation review naming its subject date, paths
+  and verdict, graded by a grader distinct from author and reviewer.
   The review described in Standing has none: the retained harness and
   corroboration leg there are legs, not a report, the disposition note is
   not a grade document, and the grader, by the grading leg's own words, was

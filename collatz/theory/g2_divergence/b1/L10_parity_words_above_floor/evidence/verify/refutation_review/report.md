@@ -2,7 +2,7 @@
 name: theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/report
 title: L10 (parity words above the floor) — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L10 at revision a9fa24a6a by a
+  Refutation-charge whole-claim review of L10 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): seventeen exact-arithmetic
   attacks on the substitution bridge, the one-class realization law and
   its modulus, Cap 2's integer pin and real-W falsifier, the drift
@@ -27,10 +27,11 @@ L9, is author-recorded (tier 0) at the subject revision; see part (e).
 ## Subject
 
 - Reviewer: fresh-context session, Claude Fable 5.1.
-- Frozen subject revision: `a9fa24a6a` (`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`),
-  read-only checkout. `git rev-parse HEAD` returned that commit;
-  `git diff a9fa24a6a HEAD -- <subject paths>` was empty and `git status --short`
-  was clean on every path read, before and after the review.
+- Frozen subject: the paths named below as of 2026-09-18, read
+  in a read-only checkout of the repository as it stood on that
+  date; every subject path was unchanged from that text and
+  `git status --short` was clean on every path read, before and
+  after the review.
 - Claim: `collatz/theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md`,
   frontmatter `statement:` field (clauses (a), (a'), (b), (c), (d) and the
   bracketed convention line), `status: proved`, `tier: 0`, `depends_on: [L9]`.
@@ -99,8 +100,8 @@ L9, is author-recorded (tier 0) at the subject revision; see part (e).
   is noted so the grader can weigh it. No other excluded material was read and
   no broad search of the tree was made (`grep` was confined to the ledger rows
   and to locating the seven imported tool definitions).
-- Frozen subject unchanged: the commit resolves, the paths read are the paths
-  named, and `git diff a9fa24a6a HEAD` on them is empty.
+- Frozen subject unchanged: the paths read are the paths named, and they were
+  unchanged from their text of 2026-09-18.
 
 ## (a) Restatement
 
@@ -361,7 +362,7 @@ pairwise distinct; nontrivial C-cycles entirely > V and inside B). Literature
 inputs: the Terras parity bijection (Terras 1976), consumed in (a') and
 re-proved above; Barina 2020 enters only inside L9's statement of V.
 
-Standing read at `a9fa24a6a`, `collatz/standing.md` line 25 and the matching
+Standing read as of 2026-09-18, `collatz/standing.md` line 25 and the matching
 `collatz/lemmas.md` row: **L9 — status proved, tier 0, no Lean declaration, no
 stale mark.** L9 is author-recorded. L10 itself reads status proved, tier 0
 (line 26). No grade of L9 is pending in the ledger I read, so I report one
@@ -386,7 +387,7 @@ pinning chain under its explicit hypothesis "every cycle value exceeds an
 integer W >= 1".
 
 Under the report contract, a tier-0 load-bearing citation fails (e). As of
-`a9fa24a6a`, (e) therefore fails for the B-specific consequence sentences
+2026-09-18, (e) therefore fails for the B-specific consequence sentences
 listed above, and is satisfied (no premise) for the unconditional clauses. If
 L9 later stands at tier >= 1 without a stale mark, (e) is satisfied for the
 whole statement; the grader applies the reading warranted at integration.
@@ -394,7 +395,7 @@ whole statement; the grader applies the reading warranted at integration.
 ## Findings
 
 1. **Dependency standing (severity: standing, not a mathematical defect;
-   load-bearing for the B-specific clauses).** L9 is tier 0 at `a9fa24a6a`.
+   load-bearing for the B-specific clauses).** L9 is tier 0 as of 2026-09-18.
    The clauses of L10 that read along B, B_div and B-cycles consume L9(b) and
    L9(c) and inherit author-recorded standing; the unconditional clauses do
    not. Exact list in part (e).
@@ -432,9 +433,9 @@ load-bearing step in the proof.
 ## Verdict
 
 **refutation-failed.** The frozen statement (a), (a'), (b), (c), (d) and the
-proof in `_proof.md` at `a9fa24a6a` survived every attack above. The one cited
-premise, L9, is author-recorded (tier 0) at the subject revision; part (e)
-records which clauses that standing reaches.
+proof in `_proof.md` as of 2026-09-18 survived every attack above. The one
+cited premise, L9, is author-recorded (tier 0) at the subject revision; part
+(e) records which clauses that standing reaches.
 
 ## Limitations
 
@@ -474,5 +475,6 @@ records which clauses that standing reaches.
 - No edits: nothing under the review worktree or the main checkout was
   created, modified or deleted; all scratch work was kept in scratch outside
   the repository.
-- Frozen subject unchanged: HEAD is `a9fa24a6a`, `git diff a9fa24a6a HEAD` on
-  the subject paths is empty, and the working tree is clean on them.
+- Frozen subject unchanged: the checkout held the repository as it stood on
+  2026-09-18, the subject paths were unchanged from that text, and the
+  working tree was clean on them.

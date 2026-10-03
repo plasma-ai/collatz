@@ -17,12 +17,11 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Adopted byte-for-byte from the isolated fresh-context
-verifier's delivered `independent_check.py` for the whole row frozen at commit
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The checker itself is unedited;
-only this claim-local index and path provide its durable corpus home.  Revision
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69` is not in the repository's history.
-The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
+verifier's delivered `independent_check.py` for the whole row frozen as it stood
+on 2026-07-27.  The checker itself is unedited; only this claim-local index and
+path provide its durable corpus home.  The text of that date is not in the
+repository's history.  The reviewed pages of that date are preserved as plain
+files under `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its original
 path in `provenance.json` there.
 

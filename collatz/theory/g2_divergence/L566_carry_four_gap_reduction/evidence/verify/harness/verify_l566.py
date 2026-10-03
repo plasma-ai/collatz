@@ -29,10 +29,10 @@ in memory and exits 0 only if the ordinary checker detects that mutation.
 
 Exact rerun from the repository root, with ``<scratch>`` any writable
 directory outside the corpus holding a full ``git archive`` extraction of
-commit dc7eab8c759a9aad567565a1301e03056373abae (the leg also reads the
+the tree as it stood on 2026-07-29 (the leg also reads the
 ``math/wall/wallb/connector/L402_am3_arrival_lock`` card):
 
-  git archive dc7eab8c759a9aad567565a1301e03056373abae | tar -xf - -C <scratch>
+  git archive <the commit of 2026-07-29> | tar -xf - -C <scratch>
   python3 \
     collatz/theory/g2_divergence/L566_carry_four_gap_reduction/evidence/verify/harness/verify_l566.py \
     --root <scratch>

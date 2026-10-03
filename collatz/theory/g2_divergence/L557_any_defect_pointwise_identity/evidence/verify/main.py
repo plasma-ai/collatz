@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Independent exact-arithmetic verification harness for the frozen L557 row.
 
-Verifier: verify_l557 (fresh-context adversarial pass; pinned commit
-ad19553d879e3e6fa09c922a75dd2da959ef9a69). This harness is structurally
-disjoint from the author's ``evidence/main.py``:
+Verifier: verify_l557 (fresh-context adversarial pass; the subject as it
+stood on 2026-07-27). This harness is structurally disjoint from the
+author's ``evidence/main.py``:
 
 * c_w is recovered from ACTUAL plus-map Syracuse orbits: the follower x is
   constructed by 2-adic lifting against the real map S(x)=(3x+1)/2^{v_2(3x+1)}

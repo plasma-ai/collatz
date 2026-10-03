@@ -49,7 +49,7 @@ root. Rebuild one from the pin and run against it:
 
 ```sh
 mkdir -p <scratch>/frozen
-git archive --format=tar a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc \
+git archive --format=tar <the commit of 2026-07-31> \
   math/g2_divergence/L565_ks_mass_closing_composite \
   | tar -x -C <scratch>/frozen
 python3 collatz/theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/subject_d/independence_attack.py \

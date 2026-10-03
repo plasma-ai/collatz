@@ -2,8 +2,8 @@
 name: theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report
 title: Sealed verification report — six-claim frozen batch
 desc: |
-  The batch reviewer's sealed six-claim report of record at pin
-  a2bc488a — every subject refuted-as-stated, mostly on evidence-gate and
+  The batch reviewer's sealed six-claim report of record as of 2026-07-31
+  — every subject refuted-as-stated, mostly on evidence-gate and
   scope clauses and load-bearing tier-0 dependencies, with the named
   core identities surviving independent exact attack. It makes no
   ledger or tier change; adopted whole beside the adopted legs.
@@ -20,13 +20,13 @@ updated: 2026-09-05T00:54:50Z
 - **Vehicle:** the batch reviewer, an isolated fresh-context
   independent reviewer.
 
-- **Commissioning branch:** the author branch at freeze, commit
-  `a2bc488a`.
+- **Commissioning branch:** the author branch at its freeze of
+  2026-07-31.
 
-- **Frozen commit:** `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc`.
+- **Frozen subject:** the paths named below as they stood on 2026-07-31.
 
 - **Committed-byte extraction:**
-  `<scratch>/tmp/frozen_a2bc488a/`.
+  `<scratch>/tmp/frozen/`.
 
 - **Subject 1 page read:**
   `math/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index.md`.
@@ -87,8 +87,8 @@ ledger or tier change.
 
 The non-author verifier worked in fresh context without consuming author
 communications or other agents' output. No mathematical work was merged into
-the verification branch. The merge base remained the resolved subject pin
-`a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` throughout all six audits.
+the verification branch. The merge base remained the subject pin of
+2026-07-31 throughout all six audits.
 
 All 64 audited files came from `git archive` of that pin, never from an author
 working tree. The original assertions, source paths, independent attacks, and
@@ -213,7 +213,7 @@ rule fails for the three exact entering points, exactly as the mutation shows.
 Author battery rerun from frozen committed bytes:
 
 ```sh
-cd <scratch>/tmp/frozen_a2bc488a
+cd <scratch>/tmp/frozen
 python3 math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/main.py
 ```
 
@@ -1222,7 +1222,7 @@ the conservative tier-0-carrier reading.
   `<scratch>/harness/lot_a/mutation_gate.py`
 
   ```sh
-  python3 <scratch>/harness/lot_a/mutation_gate.py <scratch>/tmp/frozen_a2bc488a --timeout 120
+  python3 <scratch>/harness/lot_a/mutation_gate.py <scratch>/tmp/frozen --timeout 120
   ```
 
 The disjointness argument, exact-arithmetic discipline, and failing inputs are

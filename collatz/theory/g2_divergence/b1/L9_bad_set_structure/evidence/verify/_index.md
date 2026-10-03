@@ -2,24 +2,24 @@
 name: theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify
 desc: |
   Independent verification records for L9: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision a9fa24a6a -- the reviewer's report (verdict refutation-failed,
+  holds the fresh-context refutation-charge whole-claim review as of
+  2026-09-18 -- the reviewer's report (verdict refutation-failed,
   four precision findings, none load-bearing) with its runnable attack.py,
   and the separate grader's grade (PASS, tier 1 asserted) -- the record
   that warrants L9's tier 1.
 tags: []
 sources: []
 created: 2026-09-18T04:30:00Z
-updated: 2026-09-18T04:30:00Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify
 
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/_index|..]]
 
-[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L9 at subject
-revision a9fa24a6a: the reviewer's report (verdict refutation-failed on
-every clause of parts (0) to (d), four precision findings, none
+[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L9 as of
+2026-09-18T00:26:09Z: the reviewer's report (verdict refutation-failed
+on every clause of parts (0) to (d), four precision findings, none
 load-bearing) and the separate grader's grade (PASS, tier 1 asserted),
 both by fresh-context sessions identified by role and model, with the
 reviewer's runnable attack.py; the record that warrants L9's tier 1.
@@ -28,8 +28,8 @@ reviewer's runnable attack.py; the record that warrants L9's tier 1.
 
 The verification lane for L9. `refutation_review/` is the record
 of the graded fresh-context review of the whole statement and proof as they
-stood at `a9fa24a6a`, the text the card still carries; its filing page names
-the subject revision and paths, quotes the verdict and the grade, identifies
+stood on 2026-09-18, the text the card still carries; its filing page names
+the subject by date and paths, quotes the verdict and the grade, identifies
 the reviewer and the grader by role and model, records the dependency rows as
 the report read them and as the live ledger reads them at filing, gives the
 rerun line of the reviewer's leg with the exit codes recorded at filing, and

@@ -5,14 +5,14 @@
 Rerun from the repository root, with ``<scratch>`` any writable directory
 outside the corpus holding a ``git archive`` extraction of the pin:
 
-  git archive dc7eab8c759a9aad567565a1301e03056373abae math/g2_divergence \
+  git archive <the commit of 2026-07-29> math/g2_divergence \
     | tar -xf - -C <scratch>
   python3 \
     collatz/theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/verify_l565.py \
     --root <scratch>
 
-The input root must be an extraction of commit
-dc7eab8c759a9aad567565a1301e03056373abae made with ``git archive``.
+The input root must be an extraction of the tree as it stood on 2026-07-29,
+made with ``git archive``.
 
 This leg is structurally disjoint from L565's author evidence.  It imports no
 corpus helper and does not repeat the author's forward scans.  Instead it:
@@ -45,7 +45,8 @@ from fractions import Fraction
 from pathlib import Path
 
 
-PIN = "dc7eab8c759a9aad567565a1301e03056373abae"
+# Not rerun; the text of that date is not retained.
+PIN = "2026-07-29T22:11:45Z"
 CLAIM_REL = Path("math/g2_divergence/L565_ks_mass_closing_composite")
 DEPENDENCIES = {
     "L536": Path(

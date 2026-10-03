@@ -1,16 +1,16 @@
 ---
 name: theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L9 at subject
-  revision a9fa24a6a: the reviewer's report (verdict refutation-failed on
-  every clause of parts (0) to (d), four precision findings, none
+  Independent refutation-charge whole-claim review of L9 as of
+  2026-09-18T00:26:09Z: the reviewer's report (verdict refutation-failed
+  on every clause of parts (0) to (d), four precision findings, none
   load-bearing) and the separate grader's grade (PASS, tier 1 asserted),
   both by fresh-context sessions identified by role and model, with the
   reviewer's runnable attack.py; the record that warrants L9's tier 1.
 tags: []
 sources: []
 created: 2026-09-18T04:30:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review
@@ -24,11 +24,11 @@ fresh-context session (Claude Fable 5.1): contract and independence
 checks (the whole-card exposure weighed, not disqualifying), the
 grader's own re-derivation of (0)(iii), (a) to (d), F3 and F4, reruns
 of the author evidence, attack.py and three mutants; grade PASS, tier 1
-asserted for L9 at a9fa24a6a, with filing conditions (the record's
+asserted for L9 as of 2026-09-18, with filing conditions (the record's
 home, the floor hypothesis exposed in Standing, optional F1 to F4
 repairs).
 
-[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L9 at revision a9fa24a6a by a
+[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L9 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): thirteen attacks -- parts (0)
 to (d) re-derived clause by clause, the map bridge computed on 307
 fixed-step prefixes not cut at 1 (300 seeded above 2^68), the (d)
@@ -38,9 +38,8 @@ refutation-failed, four precision findings, none load-bearing.
 
 ***
 
-**Subject.** L9 at revision `a9fa24a6a`
-(`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read from a read-only worktree
-of that revision. Paths read: the whole of
+**Subject.** L9 as of 2026-09-18T00:26:09Z, read from a read-only worktree of
+the repository as it stood then. Paths read: the whole of
 `collatz/theory/g2_divergence/b1/L9_bad_set_structure/_index.md` (the
 `statement:` field -- parts (0), (a), (b), (c), (d) with the consequence
 sentence of (0) and the convention `[map: C, with the T and Syr bridges of
@@ -75,17 +74,17 @@ conjunct of the (0)(iii) evidence leg has no failing input; F4, the four
 sub-checks of the cousin structure leg and the closure leg have no failing
 input, since (a), (c), (d) hold for every deterministic map. The grader
 (separately spawned fresh-context session, Claude Fable 5.1; `grade.md`)
-graded the report **PASS** and asserted **tier 1 for L9 at revision
-a9fa24a6a**: every contract part is present, the reviewer's disclosed
-whole-card exposure was weighed and found not disqualifying (every attack and
-finding traces to allowed material), and the grader's own re-derivations of
-(0)(iii), (a) to (d) and of F3 and F4 from the code, reruns of the author
-evidence and of `attack.py`, and a diff and rerun of three mutants all matched
-the report. The grade's conditions are the record's home under
-`evidence/verify/` with `attack.py` runnable, the card's `tier: 1` with its
-Standing citing the frozen subject, the report, the grade and both roles, the
-Standing's continued exposure of the floor hypothesis (next paragraph), and
-the optional F1 to F4 clarifications, each dated by revision if made.
+graded the report **PASS** and asserted **tier 1 for L9 as of
+2026-09-18T00:26:09Z**: every contract part is present, the reviewer's
+disclosed whole-card exposure was weighed and found not disqualifying (every
+attack and finding traces to allowed material), and the grader's own
+re-derivations of (0)(iii), (a) to (d) and of F3 and F4 from the code, reruns
+of the author evidence and of `attack.py`, and a diff and rerun of three
+mutants all matched the report. The grade's conditions are the record's home
+under `evidence/verify/` with `attack.py` runnable, the card's `tier: 1` with
+its Standing citing the frozen subject, the report, the grade and both roles,
+the Standing's continued exposure of the floor hypothesis (next paragraph),
+and the optional F1 to F4 clarifications, each dated by revision if made.
 
 **Conditional clause.** Part (b), and hence the `> V` clauses of parts (c) and
 (d), are conditional on the in-statement literature hypothesis that every
@@ -100,10 +99,10 @@ statement and proof bytes: none (`depends_on: []`; neither text cites an
 reach-1 equivalence, is not consumed (the proof is self-contained); Terras
 1976 and Everett 1977 appear only as context in the proof's Remark 1; the
 Barina 2020 library card is the explicit hypothesis above, a source card with
-no tier. At `a9fa24a6a` the report read L9 itself as proved, tier 0, no Lean
-declaration. At this filing (`44a692135`) the live ledger reads L9 at tier 1
-by this record; L25 reads proved, tier 0, with the Lean declaration
-`Collatz.L25.claim`, still not consumed.
+no tier. As of 2026-09-18T00:26:09Z the report read L9 itself as proved, tier
+0, no Lean declaration. At this filing (2026-09-18T05:42:56Z) the live ledger
+reads L9 at tier 1 by this record; L25 reads proved, tier 0, with the Lean
+declaration `Collatz.L25.claim`, still not consumed.
 
 **Filing order.** L10 (`depends_on: [L9]`) holds a graded acceptance at the
 same revision whose tier 1 takes effect only with L9 at tier at least 1
@@ -136,21 +135,22 @@ of attack A11 were one-string scratch copies of the frozen `main.py`; the
 Appendix tabulates each replacement and its exit code, and they are not filed.
 
 **What the record covers and does not.** A refutation-charge whole-claim review
-of the statement, proof and author evidence as written at `a9fa24a6a`, under
-the full report contract: restatement, checklist, three re-derived weakest
-steps, the strongest attack, the dependency reading; the computational attacks
-are finite searches supporting re-derived proofs and do not certify the
+of the statement, proof and author evidence as written on 2026-09-18T00:26:09Z,
+under the full report contract: restatement, checklist, three re-derived
+weakest steps, the strongest attack, the dependency reading; the computational
+attacks are finite searches supporting re-derived proofs and do not certify the
 universal clauses. It does not certify the floor hypothesis, which no page of
 the corpus re-runs, and it did not read the Barina PDF or the library's
 `historical_verification_scope` page (F1 rests on the library card's summary).
 The reviewer disclosed that printing the card displayed its Standing and
 Roadmap prose, which then described an earlier review with no retained record;
 the grader weighed the exposure and found no independence breach. At this
-filing `_proof.md` and `evidence/main.py` are unchanged since `a9fa24a6a`
-(`git diff a9fa24a6a -- <paths>` empty); `evidence/_index.md` differs from its
-reviewed text only in the `verify/` link row that records this filing, and the
-card differs from its reviewed text only in the `tier:` field, its Standing and
-its Roadmap; the `statement:` field is unchanged.
+filing `_proof.md` and `evidence/main.py` are unchanged since
+2026-09-18T00:26:09Z (no diff against that text; still none on 2026-10-03);
+`evidence/_index.md` differs from its reviewed text only in the `verify/` link
+row that records this filing, and the card differs from its reviewed text only
+in the `tier:` field, its Standing and its Roadmap; the `statement:` field is
+unchanged.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended; inside the report, the review

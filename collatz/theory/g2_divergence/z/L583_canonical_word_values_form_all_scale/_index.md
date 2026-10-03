@@ -239,8 +239,8 @@ machine-swept rungs, and novelty is claimed ONLY for the swept-rung
 phase/defect endpoints and the +1-sensitive composition with
 L261/L363/L346's occurrence input). The statement's glosses "L261
 THEOREM A ... (tier 2, cited)", "L363's all-rotation budget ... (tier 1,
-cited)" and "L362 (tier 1)" record the standing those rows held at
-6c1c2eefb; L261, L362 and L363 read tier 0 in the live ledger (L261
+cited)" and "L362 (tier 1)" record the standing those rows held as of
+2026-09-17; L261, L362 and L363 read tier 0 in the live ledger (L261
 lowered for want of a retained whole-statement fidelity audit beside its
 kernel proof, L362 and L363 for want of a retained record of their own)
 and are consumed at the standing on their own cards. The retained
@@ -283,7 +283,7 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 ## Roadmap
 
 - [x] Independent fresh-context adversarial verification ran (the
-  batch fresh-context verification reporting at commit 50226448, its report
+  batch fresh-context verification reporting on 2026-07-30, its report
   retained as
   [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|the
   retained verification report under evidence/verify/]]):

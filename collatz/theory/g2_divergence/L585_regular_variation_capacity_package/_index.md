@@ -113,13 +113,13 @@ python collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evid
 
 **Standing.**  Proved by the self-contained argument in
 [_proof.md](_proof.md), with green machine evidence.  Tier 1 on a filed
-record: the four clauses 2a--2d frozen at commit
-`000f274e3b86af8167b2a0700c6a80094d9da96b` survived an independent
-fresh-context refutation-charge review (reviewer: an isolated fresh-context
-session; verdict **refutation-failed** on each clause), whose report passed
-the contract grade filed as `evidence/verify/grading_record.md`; the tier-1
-assertion is the countersign of a non-author grader (the commissioning
-parent, distinct from the author and the reviewer), recorded on
+record: the four clauses 2a--2d frozen on 2026-07-29 survived an
+independent fresh-context refutation-charge review (reviewer: an isolated
+fresh-context session; verdict **refutation-failed** on each clause), whose
+report passed the contract grade filed as
+`evidence/verify/grading_record.md`; the tier-1 assertion is the
+countersign of a non-author grader (the commissioning parent, distinct from
+the author and the reviewer), recorded on
 [verification_record.md](verification_record.md) with the re-run legs it
 rests on.  The record -- `evidence/verify/report.md`, the grading record,
 and the reviewer's structurally disjoint checker

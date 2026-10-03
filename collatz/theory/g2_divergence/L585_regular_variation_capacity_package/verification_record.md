@@ -15,10 +15,10 @@ updated: 2026-07-29T23:28:42Z
 
 ***
 
-An isolated fresh-context verifier audited the four frozen clauses 2a--2d at
-commit `000f274e3b86af8167b2a0700c6a80094d9da96b`.  The claim-level
-disposition and the verifier-authored executable leg are adopted locally in
-this claim; no external worktree or runtime artifact is required to interpret
+An isolated fresh-context verifier audited the four frozen clauses 2a--2d as
+they stood on 2026-07-29.  The claim-level disposition and the
+verifier-authored executable leg are adopted locally in this claim; no
+external worktree or runtime artifact is required to interpret
 or rerun them.
 
 Candidate verdicts in that report:

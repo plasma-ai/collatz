@@ -13,9 +13,9 @@ updated: 2026-07-30T04:42:27Z
 ***
 
 This directory independently reconstructs the 18 anchored rung/sign rows
-commissioned from frozen commit
-`f372071c8d662b6387106d16d5453362d52dcf81`.  It does not edit or import the
-frozen author's Python.  Every search bound appears on the command line.
+commissioned from the frozen tree of 2026-07-29.  It does not edit or
+import the frozen author's Python.  Every search bound appears on the
+command line.
 
 ## Frozen input and interpreter
 
@@ -24,7 +24,7 @@ outside the repository:
 
 ```sh
 SCRATCH="$(mktemp -d)"
-PIN=f372071c8d662b6387106d16d5453362d52dcf81
+PIN=<the commit of 2026-07-29>
 ART="$(mktemp -d "$SCRATCH/frozen_artifact.XXXXXX")"
 git archive "$PIN" \
   math/g2_divergence/L568_coset_minimum_reduction \

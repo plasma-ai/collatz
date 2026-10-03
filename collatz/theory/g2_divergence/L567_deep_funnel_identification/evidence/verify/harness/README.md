@@ -20,9 +20,9 @@ selected powers of 3, and byte-compares the arithmetic rider shared by L566
 and L567. It imports no claim code and uses Python integers only.
 
 From the repository root, rerun with `<scratch>` replaced by a fresh
-`git archive` extraction of commit
-`dc7eab8c759a9aad567565a1301e03056373abae`. The extraction must include
-`math/g2_divergence`; the original frozen paths remain inside that directory:
+`git archive` extraction of the tree as it stood on 2026-07-29. The
+extraction must include `math/g2_divergence`; the original frozen paths
+remain inside that directory:
 
 ```sh
 python3 \

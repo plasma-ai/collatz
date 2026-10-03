@@ -136,7 +136,7 @@ the orbit-minimum bridge every divergence claim in the area stands on]].
 [_proof.md](_proof.md); machine evidence green in quick and full modes. Tier 1
 by the retained record
 [[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-at revision a9fa24a6a the whole statement -- parts (0), (a), (b), (c), (d) with
+as of 2026-09-18 the whole statement -- parts (0), (a), (b), (c), (d) with
 the in-statement convention -- and the proof survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session, Claude
 Fable 5.1; `report.md`), which returned **refutation-failed** after thirteen
@@ -146,43 +146,44 @@ dip agreement computed on fixed-step prefixes not cut at 1 across 307 seeds,
 equivalence and predecessor-tree union identity on the inhabited 3n-1 cousin,
 the evidence rerun in both modes, and ten planted mutants of `main.py`. A
 separately spawned fresh-context grader (Claude Fable 5.1; `grade.md`) graded
-the report **PASS** and asserted tier 1 for L9 at a9fa24a6a; this card records
-the tier citing that grade and asserts none of its own. The reviewed text is
-the current text: the statement, proof and `evidence/main.py` are unchanged
-since a9fa24a6a, and the filing changed on this card only the `tier:` field,
-this paragraph and the Roadmap (the evidence index gained the `verify/` row).
-The review's four findings are precision items, none load-bearing: the floor
-clause "every n <= 2^68 reaches 1 under C" is literally stronger than the
-source statement the Barina card records (strict endpoint, descent semantics;
-two elementary steps bridge them), "min B > V" needs a reading at B empty, and
-two evidence legs (the minima conjunct of the (0)(iii) leg; the cousin
-structure and closure sub-checks) have no failing input because (a), (c), (d)
-hold for every deterministic map. None of these repairs is made at the filing;
-any later edit is a post-review clarification dated by its revision here. Part
-(b), and hence the > V clauses of (c) and (d), stay conditional on the
-in-statement literature hypothesis that every n <= 2^68 reaches 1 under C
-(Barina 2020), which the review assumed and did not certify; the audit warrants
-the implication. Consumed rows: none (`depends_on: []`; L25 is a cross-filing,
-not a premise). Filing order: L10 (`depends_on: [L9]`) holds a graded
-acceptance at the same revision whose tier 1 takes effect only with L9 at tier
-at least 1 without a stale mark; L9 is promoted first by this record and L10
-second, and both cards record the order. An earlier fresh-context refutation
-review, described on this card before the filing (an off-floor prefix attack on
-the map bridge; two evidence-precision findings -- a tautological cut-at-1
-minima comparison and an over-broad cousin-cycle check description -- repaired
-in the evidence as it stands), left no retained record and confers nothing; the
-review of record is the one filed above. The reviewer of record disclosed that
-printing the card whole exposed its Significance, Honesty, How to verify, Area
-frame, Standing and Roadmap prose beyond the commissioned statement and
-Conventions, the Standing paragraph then carrying that earlier description; the
-grader judged the exposure "**not disqualifying**" -- "Every attack and finding
-traces to allowed material", the off-floor prefix attack "extends the
-evidence's own `prefix_dip_bridge` leg and its seed list", and "The exposed
-verdict belongs to an unretained review that the card itself says confers no
-tier; as encouragement it adds nothing beyond the card's own `status: proved`"
--- while recording that "A stricter reading would treat any description of
-prior attacks as excluded unless deliberately supplied for a second cycle and
-require a fresh reviewer"; the record's filing page states the ruling.
+the report **PASS** and asserted tier 1 for L9 as of 2026-09-18; this card
+records the tier citing that grade and asserts none of its own. The reviewed
+text is the current text: the statement, proof and `evidence/main.py` are
+unchanged since 2026-09-18 (checked again on 2026-10-03), and the filing
+changed on this card only the `tier:` field, this paragraph and the Roadmap
+(the evidence index gained the `verify/` row). The review's four findings are
+precision items, none load-bearing: the floor clause "every n <= 2^68 reaches 1
+under C" is literally stronger than the source statement the Barina card
+records (strict endpoint, descent semantics; two elementary steps bridge them),
+"min B > V" needs a reading at B empty, and two evidence legs (the minima
+conjunct of the (0)(iii) leg; the cousin structure and closure sub-checks) have
+no failing input because (a), (c), (d) hold for every deterministic map. None
+of these repairs is made at the filing; any later edit is a post-review
+clarification dated by its revision here. Part (b), and hence the > V clauses
+of (c) and (d), stay conditional on the in-statement literature hypothesis that
+every n <= 2^68 reaches 1 under C (Barina 2020), which the review assumed and
+did not certify; the audit warrants the implication. Consumed rows: none
+(`depends_on: []`; L25 is a cross-filing, not a premise). Filing order: L10
+(`depends_on: [L9]`) holds a graded acceptance at the same revision whose tier
+1 takes effect only with L9 at tier at least 1 without a stale mark; L9 is
+promoted first by this record and L10 second, and both cards record the order.
+An earlier fresh-context refutation review, described on this card before the
+filing (an off-floor prefix attack on the map bridge; two evidence-precision
+findings -- a tautological cut-at-1 minima comparison and an over-broad
+cousin-cycle check description -- repaired in the evidence as it stands), left
+no retained record and confers nothing; the review of record is the one filed
+above. The reviewer of record disclosed that printing the card whole exposed
+its Significance, Honesty, How to verify, Area frame, Standing and Roadmap
+prose beyond the commissioned statement and Conventions, the Standing paragraph
+then carrying that earlier description; the grader judged the exposure "**not
+disqualifying**" -- "Every attack and finding traces to allowed material", the
+off-floor prefix attack "extends the evidence's own `prefix_dip_bridge` leg and
+its seed list", and "The exposed verdict belongs to an unretained review that
+the card itself says confers no tier; as encouragement it adds nothing beyond
+the card's own `status: proved`" -- while recording that "A stricter reading
+would treat any description of prior attacks as excluded unless deliberately
+supplied for a second cycle and require a fresh reviewer"; the record's filing
+page states the ruling.
 
 ## Roadmap
 
@@ -196,7 +197,7 @@ remain:
   (F2); make the (0)(iii) evidence leg compare the C-prefix minimum with the
   T-prefix minimum (F3) and label the cousin structure and closure legs as
   demonstrations (F4). Any such edit is dated by its revision in Standing,
-  the reviewed text being a9fa24a6a.
+  the reviewed text being that of 2026-09-18.
 - [ ] Prove density(B) = 0 through the predecessor-tree decomposition of (d) --
   [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
   (re-aimed; the residue-class/scaled-cutoff format is closed inside it).

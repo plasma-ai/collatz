@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Independent exact-arithmetic verification harness for the L562 row.
 
-Verifier: verify_l562.  Target: the whole displayed row of L562 at pinned
-commit 55465184a61da3df2b34fbb9dcf21524001ec3bf.  Every check uses exact
-integer arithmetic; no floating point, randomness, caching, or network.
+Verifier: verify_l562.  Target: the whole displayed row of L562 as it stood
+on 2026-07-27.  Every check uses exact integer arithmetic; no floating point,
+randomness, caching, or network.
 
 Structural disjointness from the author's evidence leg (evidence/main.py at
 the pin), primitive by primitive:

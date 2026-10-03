@@ -207,11 +207,11 @@ as a record on the refuted row. The card records that the statement's
 for bounded partial quotients), while the exact window named is correct
 for every irrational alpha. The statement's glosses "L261 THEOREM A ...
 (tier 2, cited)", "L363's all-rotation budget ... (tier 1, cited)" and
-"L362 (tier 1)" record the standing those rows held at 6c1c2eefb; L261,
-L362 and L363 read tier 0 in the live ledger (L261 lowered for want of a
-retained whole-statement fidelity audit beside its kernel proof, L362 and
-L363 for want of a retained record of their own). The statement is kept
-as the refuted historical record and is not edited.
+"L362 (tier 1)" record the standing those rows held as of 2026-09-17;
+L261, L362 and L363 read tier 0 in the live ledger (L261 lowered for want
+of a retained whole-statement fidelity audit beside its kernel proof,
+L362 and L363 for want of a retained record of their own). The statement
+is kept as the refuted historical record and is not edited.
 
 Consumers and consequences of record:
 

@@ -14,9 +14,9 @@ updated: 2026-09-05T00:54:50Z
 
 - **Verify vehicle:** an isolated fresh-context verifier
 
-- **Frozen author branch:** the author branch at freeze, commit `dc7eab8c`
+- **Frozen author branch:** the author branch at its freeze of 2026-07-29
 
-- **Pinned commit:** `dc7eab8c759a9aad567565a1301e03056373abae`
+- **Pinned state:** the repository as it stood on 2026-07-29
 
 - **Verification order:** L565, L582, L568, L567, then L566. This differs
   from subject-number order so that the coset target L568 is adjudicated before
@@ -299,9 +299,9 @@ so its passing result is not unconditional decoration.
 ## Subject 1 (L565) — dependency check
 
 The sanctioned live read is the parent branch's `math/lemmas.md`, not this
-frozen worktree's ledger. The verdict-time read resolved the parent branch at
-`c194372133602612a412d3101d74840c0a661b7d`, so the ledger read is
-`git show c194372133602612a412d3101d74840c0a661b7d:math/lemmas.md`.
+frozen worktree's ledger. The verdict-time read resolved the parent branch as
+it stood on 2026-07-30, so the ledger read is `math/lemmas.md` as it stood on
+that date (the text of that date is not retained).
 
 - L325: proved, tier 1, no stale mark — admissible.
 
@@ -534,8 +534,8 @@ failure; the absent load-bearing theorems are.
 
 ## Subject 2 (L566) — dependency check
 
-The dependency assessment uses `math/lemmas.md` at commit
-`c194372133602612a412d3101d74840c0a661b7d`.
+The dependency assessment uses `math/lemmas.md` as it stood
+on 2026-07-30.
 
 - L325 and L343 are proved, tier 1, with no stale mark. L325 supplies the map
   and face vocabulary. L343 is the tier-1 read-first root and appears here as
@@ -1175,8 +1175,8 @@ unproved load-bearing step.
 
 ## Subject 5 (L582) — dependency check
 
-At verdict filing, the parent branch's `math/lemmas.md` resolved at
-`c194372133602612a412d3101d74840c0a661b7d`.
+At verdict filing, the parent branch's `math/lemmas.md` was read as
+it stood on 2026-07-30.
 
 L260, the only `depends_on` row and the only substantive external premise,
 stands `proved`, tier 2, with no stale mark. Its T1 clause is exactly the
@@ -1205,7 +1205,7 @@ commissioner-adoption decision. This report earns and asserts no tier.
 **Audit scope.** The independent fresh-context audit also covers the frozen
 route's four-step band-form derivation. The audited route card is
 `math/g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape/_index.md`
-at the subject pin `dc7eab8c759a9aad567565a1301e03056373abae`.
+as it stood on 2026-07-29, the subject pin.
 
 The candidate fixes a shortcut-orbit tail and \(W\), writes
 
@@ -1303,24 +1303,22 @@ supercritical terms, then PASS. The half-bit negative control printed the
 expected detection. All comparisons use integers or `Fraction`; no float
 or random decision enters.
 
-A filing-time read of the parent ledger at commit
-`c194372133602612a412d3101d74840c0a661b7d` records L325 and L326 proved
-without stale marks.
-No refuting mathematical defect was found. The finding is the independent
-pass plus the explicit empty-count wording pin; this report does not mint or
-promote a claim.
+A filing-time read of the parent ledger as it stood on 2026-07-30 records
+L325 and L326 proved without stale marks. No refuting mathematical defect
+was found. The finding is the independent pass plus the explicit empty-count
+wording pin; this report does not mint or promote a claim.
 
 ## Independence
 
 1. **Independent frozen context.** The verification branch imported no
-   mathematical work from the author. Its merge base remained the resolved
-   subject pin `dc7eab8c759a9aad567565a1301e03056373abae` throughout the audit.
+   mathematical work from the author. Its merge base remained the subject pin
+   of 2026-07-29 throughout the audit.
 
-2. **Committed-byte extraction.** `git archive --format=tar
-   dc7eab8c759a9aad567565a1301e03056373abae math/g2_divergence` produced an
-   archive with 1,991 entries; the artifact was extracted from that archive,
-   never read from an author working tree. The separately archived L260 tree
-   has 17 entries and the separately archived `tools/` tree has 45 entries.
+2. **Committed-byte extraction.** `git archive --format=tar` of the pin over
+   `math/g2_divergence` produced an archive with 1,991 entries; the artifact
+   was extracted from that archive, never read from an author working tree.
+   The separately archived L260 tree has 17 entries and the separately
+   archived `tools/` tree has 45 entries.
 
 3. **Communication isolation.** The verifier did not consume author
    communications or other agents' output during any part of the audit.

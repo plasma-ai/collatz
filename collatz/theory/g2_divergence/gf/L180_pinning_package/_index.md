@@ -191,13 +191,13 @@ precedent drops. The review's harness is preserved verbatim under
 [[theory/g2_divergence/gf/L180_pinning_package/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so
 it confers no tier: no verification record of an independent
-review of this claim is retained in this repository. At 6c1c2eefb
-the card read tier 1 on that description alone.
+review of this claim is retained in this repository. As of
+2026-09-17 the card read tier 1 on that description alone.
 
 ## Roadmap
 
-- [ ] Tier 1 needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with its
+- [ ] Tier 1 needs a record filed under `evidence/verify/` -- the subject by
+  date and paths, an independent fresh-context reviewer's report with its
   restatement, attacks and verdict, and a grade by a grader distinct from author
   and reviewer; the retained reviewer harness there is a leg, not a report.
 - [ ]

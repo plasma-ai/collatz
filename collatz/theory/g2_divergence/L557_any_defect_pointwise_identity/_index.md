@@ -153,17 +153,16 @@ defects and be sign-blind.
 
 **Standing and provenance.** Author-recorded (tier 0): the retained
 verification material is the commissioner's disposition under
-`evidence/verify/` (subject frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`, whole four-clause scope, verdict
-refutation-failed, grade contract met) and the adopted independent harness.
-The reviewer's report is retained nowhere and the grade is the commissioner's
-own disposition line, not a separate grader's record, so the pass described
-below confers no tier.  The sole premise, L548, reads tier 0 in the live
-ledger for want of a retained record of its own.  This is a new in-tree
-derivation from the displayed map convention and L548's filed DIV inequality,
-not relocated registry prose and not an assertion of external warrant.  The
-proof supplies the quantified argument; `evidence/main.py` checks its finite
-shadows but does not itself promote the claim.
+`evidence/verify/` (subject frozen on 2026-07-27, whole four-clause scope,
+verdict refutation-failed, grade contract met) and the adopted independent
+harness. The reviewer's report is retained nowhere and the grade is the
+commissioner's own disposition line, not a separate grader's record, so the
+pass described below confers no tier.  The sole premise, L548, reads tier 0
+in the live ledger for want of a retained record of its own.  This is a new
+in-tree derivation from the displayed map convention and L548's filed DIV
+inequality, not relocated registry prose and not an assertion of external
+warrant.  The proof supplies the quantified argument; `evidence/main.py`
+checks its finite shadows but does not itself promote the claim.
 
 **How to verify.** Check the affine recurrence first, then the unique
 least-valuation term and the wrap exclusion in the proof.  For the conductor
@@ -184,9 +183,9 @@ clauses.
 
 **The described review.**  After grading L548 first in the same filing, the
 commissioning manager graded the contract-complete report of the isolated
-fresh-context verifier against the whole four-clause row frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  That pin is not in this
-repository's history; the row it froze is preserved as plain files under
+fresh-context verifier against the whole four-clause row frozen on
+2026-07-27.  The text of that date is not in this repository's history; the
+row as it then stood is preserved as plain files under
 `evidence/assets/frozen_subject/`.  The verifier was charged to
 refute the exact representative and factored-unit identities, conductor
 fence, uniform run-fraction hypotheses, decimal displays, and every scope
@@ -195,8 +194,8 @@ wrap (\(R_w=3\)); the exact final-unit residue excludes it, and a
 structurally disjoint orbit-recovered-carry harness found no counterexample
 while five planted defects were detected.  The sole consumed premise is
 L548's Corollary DIV, which the same filing promoted to tier 1 on the
-preceding grade (at 6c1c2eefb it read tier 1; it reads tier 0 in the live
-ledger for want of a retained record of its own); the L548-before-L557
+preceding grade (as of 2026-09-17 it read tier 1; it reads tier 0 in the
+live ledger for want of a retained record of its own); the L548-before-L557
 order is part of this history.  The commissioner's verdict was
 **refutation-failed / contract met**, and the filing promoted L557 to tier
 1.  What
@@ -209,13 +208,13 @@ report it graded, so the tier this tree warrants today is 0.
 - [x] The any-defect identity, conductor fence, uniform run-fraction formula,
   sign-site, proof, and fresh finite evidence are present.
 - [x] Proved, recorded by its author (tier 0): the card describes an
-  independent fresh-context adversarial pass at pin ad19553d whose whole
-  row survived; the retained material under `evidence/verify/` is the
-  commissioner's disposition and the adopted harness, without the
+  independent fresh-context adversarial pass as of 2026-07-27 whose
+  whole row survived; the retained material under `evidence/verify/` is
+  the commissioner's disposition and the adopted harness, without the
   reviewer's report or a separate grader's record.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
-  an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the sole
+  an independent fresh-context refutation review naming its subject date,
+  paths and verdict, graded by a separate grader, with the sole
   dependency L548 reading tier at least 1 at filing (it reads tier 0 in
   the live ledger). The described review left none; the retained harness
   is a leg, not a report.

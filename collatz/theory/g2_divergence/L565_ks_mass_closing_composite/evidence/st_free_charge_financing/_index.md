@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing
@@ -51,7 +51,7 @@ evidence at the enumerated levels; the crossover display
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verdict.json|verdict.json]]: ...
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/_index|verify/]]: This route's independent verification lane, adopted from the sealed
-six-claim cycle at pin a2bc488a: the six-claim report of record, the
+six-claim cycle as of 2026-07-31: the six-claim report of record, the
 batch record for the route's three subjects, and their adopted legs —
 the exact sliver refutation and reverse-graph census (b), the
 horizon/sufficiency/saturation legs that produced the 63093

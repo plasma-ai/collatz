@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify
 desc: |
   This route's independent verification lane, adopted from the sealed
-  six-claim cycle at pin a2bc488a: the six-claim report of record, the
+  six-claim cycle as of 2026-07-31: the six-claim report of record, the
   batch record for the route's three subjects, and their adopted legs —
   the exact sliver refutation and reverse-graph census (b), the
   horizon/sufficiency/saturation legs that produced the 63093
@@ -11,20 +11,20 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/_index|..]]
 
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/README|README]]: Batch record for the sealed six-claim verification cycle at pin
-a2bc488a: all six verdicts and the claim page each is carried on,
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/README|README]]: Batch record for the sealed six-claim verification cycle as of
+2026-07-31: all six verdicts and the claim page each is carried on,
 the three subjects that attack this route, where every adopted leg
 lives, and the three author-rerun wrappers deliberately not adopted.
 
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|report]]: The batch reviewer's sealed six-claim report of record at pin
-a2bc488a — every subject refuted-as-stated, mostly on evidence-gate and
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|report]]: The batch reviewer's sealed six-claim report of record as of 2026-07-31
+— every subject refuted-as-stated, mostly on evidence-gate and
 scope clauses and load-bearing tier-0 dependencies, with the named
 core identities surviving independent exact attack. It makes no
 ledger or tier change; adopted whole beside the adopted legs.

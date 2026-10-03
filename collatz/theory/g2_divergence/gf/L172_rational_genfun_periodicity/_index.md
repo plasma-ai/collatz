@@ -183,7 +183,7 @@ harness is preserved verbatim under
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so it confers
 no tier: no verification record of an independent review of this claim is
-retained in this repository. At 6c1c2eefb the card read tier 1 on that
+retained in this repository. As of 2026-09-17 the card read tier 1 on that
 description alone.
 
 **Kernel surface.** The Lean triple `Collatz.L172.statement` /
@@ -216,7 +216,7 @@ evidence and lifts no tier, so the row stays author-recorded.
 
 - [ ] Tier 2 needs, beside the kernel proof `Collatz.L172.claim`, a retained
   record under `evidence/verify/` of an independent whole-statement fidelity
-  audit (subject revision, paths, verdict) graded by a separate grader, with
+  audit (subject date, paths, verdict) graded by a separate grader, with
   the clean-checkout Lean gate run by a non-author at promotion. Tier 1 needs
   a report of an independent fresh-context refutation review with the same
   identity and a grade by a grader distinct from author and reviewer; the

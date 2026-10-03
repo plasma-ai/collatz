@@ -92,10 +92,9 @@ levels. Exact integers throughout; two instruments; no tier moves.
 ## Instruments and re-runs
 
 - `verdict_<j>.json` (j = 18, 20, 22, 24): the registered census
-  instrument (`../probe.py` as committed at
-  `6e1c037de71fa6056005945ba869924edd9f3ebf`, path
-  `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/probe.py`
-  at that commit; the probe has since gained the output-only LOW/HIGH
+  instrument (`../probe.py` as it stood on 2026-07-31, then at path
+  `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/probe.py`;
+  the probe has since gained the output-only LOW/HIGH
   columns `low_chain_count`, `high_chain_count`,
   `high_chain_weighted_sum`, with the window enumeration, classification,
   and verdict logic unchanged) run at

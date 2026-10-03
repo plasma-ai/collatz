@@ -123,8 +123,8 @@ functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](c) and
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a), both
 of which read tier 0 in the live ledger (lowered for want of a retained record
-of their own; L343 read tier 1 at a9fa24a6a and L330 at 6c1c2eefb), with L343
-already discharging the hover channel. No unconditional bound on
+of their own; L343 read tier 1 as of 2026-09-18 and L330 as of 2026-09-17), with
+L343 already discharging the hover channel. No unconditional bound on
 the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
 no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,
 the caps as named hypotheses) and the independent verification leg both support

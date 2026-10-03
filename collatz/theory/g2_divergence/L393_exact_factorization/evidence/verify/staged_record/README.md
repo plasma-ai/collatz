@@ -31,8 +31,7 @@ There is therefore **no triple pending** here, and nothing in this
 directory requires a `lean:` pin: like the L581-PI fragment, this kernel
 content has a deliberately narrower scope than the whole claim.
 
-Tracked modules, as landed at commit
-`654c6ee1e9c1d5204c65ebee77c5481395c7032c`:
+Tracked modules, as landed on 2026-07-31:
 
 - `Definitions.lean`
   — the filed coordinates (`e_p`, `R_p = 3^p/2^{e_p}`, partial

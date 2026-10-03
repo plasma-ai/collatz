@@ -216,7 +216,7 @@ finite checks, are the warrant on this page.  The independent fresh-context
 adversarial pass described below left in this tree only its adopted harness
 and the commissioning filing's disposition note under `evidence/verify/`;
 the reviewer's report and a grade by a separate grader are retained nowhere,
-so the pass confers no tier.  At a9fa24a6a the card read tier 1 on that
+so the pass confers no tier.  As of 2026-09-18 the card read tier 1 on that
 description alone.  The proposition repairs and re-authors a source-registry
 row whose prior audit is not carried into this corpus: that row's warrant
 lives OUTSIDE the tree, and this filing does not spend it.  The proof below
@@ -233,9 +233,8 @@ the coset-minimum lower bound remain open.
 
 **The described review.**  The commissioning manager graded the
 contract-complete report of an isolated fresh-context verifier against the
-entire NPT/BTF/K-TAIL/DIV/F1 row frozen at subject revision
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`, a revision outside this
-repository's history whose reviewed pages are preserved under
+entire NPT/BTF/K-TAIL/DIV/F1 row frozen as it stood on 2026-07-27, a text
+outside this repository's history whose reviewed pages are preserved under
 `evidence/assets/frozen_subject/`.  The verifier was charged to
 refute the signed and any-alphabet quantifiers, exception classification,
 finite-census boundary, expanding-period scope, conductor fence, and every
@@ -260,10 +259,10 @@ the tier law counts is absent and the row stands author-recorded.
 - [x] The signed floors, exception theorem, transport, DIV fence, and F1
   identity have a self-contained proof and fresh finite evidence.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
-  independent fresh-context refutation review naming its subject revision,
-  paths and verdict, graded by a separate grader. The review described above
-  under **The described review**, which the whole row survived at subject
-  revision ad19553d, left only its adopted harness and the disposition note
+  independent fresh-context refutation review naming its subject date, paths
+  and verdict, graded by a separate grader. The review described above
+  under **The described review**, which the whole row survived as of
+  2026-07-27, left only its adopted harness and the disposition note
   under `evidence/verify/`.
 
 **Next:**
@@ -277,6 +276,6 @@ the tier law counts is absent and the row stands author-recorded.
 3. Composition along the chain (L343 → L533 → L534, L547,
    this row → L557): killer design on the CARRY face should couple to the
    realized-cycle exception inventory — where the sign already lives on
-   this proved row (tier 0; at a9fa24a6a it read tier 1) — rather than
-   re-attempt the word-defined budgets the wall has priced dead (the
+   this proved row (tier 0; as of 2026-09-18 it read tier 1) — rather
+   than re-attempt the word-defined budgets the wall has priced dead (the
    wall-placement paragraph above carries both edges).

@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L10 at subject
-  revision a9fa24a6a: the reviewer's report (verdict refutation-failed after
+  Independent refutation-charge whole-claim review of L10 as of 2026-09-18:
+  the reviewer's report (verdict refutation-failed after
   seventeen attacks and nine planted controls) and the separate grader's
   grade (PASS, tier 1 asserted conditional on L9's standing), both by
   fresh-context sessions identified by role and model, with the reviewer's
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:13:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-10-03T02:24:04Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review
@@ -29,7 +29,7 @@ evidence, the reviewer's leg and four mutants; grade PASS, tier 1
 asserted conditional on L9 standing at tier at least 1 without a stale
 mark at integration.
 
-[[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L10 at revision a9fa24a6a by a
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L10 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): seventeen exact-arithmetic
 attacks on the substitution bridge, the one-class realization law and
 its modulus, Cap 2's integer pin and real-W falsifier, the drift
@@ -40,9 +40,8 @@ L9 read at tier 0.
 
 ***
 
-**Subject.** L10 at revision `a9fa24a6a`
-(`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read from a read-only worktree
-of that revision. Paths read: the whole of
+**Subject.** L10 as of 2026-09-18, read from a read-only worktree of the
+repository as it stood on that date. Paths read: the whole of
 `collatz/theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md` (the
 `statement:` field, clauses (a), (a'), (b), (c), (d) with the bracketed
 convention line, is the subject; the card's other sections were displayed and
@@ -95,7 +94,7 @@ non-contaminating, since the exposed text is committed content of the frozen
 card carrying no mathematics beyond the statement and proof and no verdict or
 grade, and the report's attacks go far beyond the one sentence it names.
 
-**Dependency rows.** The report read `collatz/standing.md` at `a9fa24a6a`: L9
+**Dependency rows.** The report read `collatz/standing.md` as of 2026-09-18: L9
 proved, tier 0, no stale mark; L10 proved, tier 0. `depends_on` is `[L9]`. The
 proof consumes L9(b) (every B-orbit value exceeds V) and L9(c) (B_div values
 pairwise distinct; nontrivial cycles entirely above V), which reach the
@@ -111,10 +110,10 @@ filed both records; L10's tier 1 takes effect second, as the grade directs.
 **Standing.** The card reads `tier: 1` on this record, cites the grade and
 asserts no tier of its own. The grade's condition governs: the tier lapses if
 L9 is lowered or marked stale. The `statement:` field, `_proof.md` and
-`evidence/main.py` are the reviewed text, byte-identical to their `a9fa24a6a`
-versions (`git diff a9fa24a6a HEAD -- <paths>` empty at filing); the card and
-`evidence/_index.md` differ from that revision only in the prose, fields and
-generated rows that record this filing. The grade's non-blocking author
+`evidence/main.py` are the reviewed text, byte-identical to their text of
+2026-09-18 (no diff against it at filing, and still none on 2026-10-03); the
+card and `evidence/_index.md` differ from that text only in the prose, fields
+and generated rows that record this filing. The grade's non-blocking author
 repairs (its fourth condition) are unmade: the proof still cites "L9(0)(i)",
 `main.py`'s docstring item 3 still reads "nothing else", and clause (d) still
 takes its domain from the page conventions; the card's Roadmap lists them.
@@ -141,8 +140,8 @@ retained, the grade recording its results. The verdict rests on the report's
 re-derivations, which the computation supports.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`a9fa24a6a`, under the full report contract: restatement, the checklist item
+review of the statement, proof and author evidence as written on 2026-09-18,
+under the full report contract: restatement, the checklist item
 by item including the 2-adic conjugacy item, three re-derived weakest steps,
 the strongest attack, the dependency reading; the computational attacks are
 finite searches supporting re-derived proofs, and the infinite clauses ((c)'s

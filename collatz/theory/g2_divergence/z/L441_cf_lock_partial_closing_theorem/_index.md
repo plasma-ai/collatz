@@ -218,7 +218,7 @@ irrationality-measure overclaim and its correction), and the
 door carries the timing residual with its engineered intercept battery; together
 they are the exact price of closing the face in full.
 
-Author-recorded (tier 0): no independent verification record (subject revision,
+Author-recorded (tier 0): no independent verification record (subject date,
 paths, verdict, grade) is retained under `evidence/verify/`. This card describes
 an independent fresh-context refutation review -- the minting declaration
 verified honest against the old lock record (inline content with no registry
@@ -247,11 +247,11 @@ anywhere -- as having failed to refute the claim. The review's harness is
 retained verbatim as
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/_index|verify]]
 evidence, a reviewer leg without a report or grade, so it confers no tier; the
-"first tracked at revision f58f5409" on that index names the harness file's
-adoption commit, not a reviewed subject revision. A graded report would also
+"first tracked on 2026-07-26" on that index names the harness file's adoption
+date, not a reviewed subject date. A graded report would also
 have to clear the dependency check on the wall-side pins: the chained defect
-floor is consumed from L261 (tier 0 in the live ledger; it read tier 2 until
-a9fa24a6a lowered it for want of a retained whole-statement fidelity audit
+floor is consumed from L261 (tier 0 in the live ledger; it read tier 2 until it
+was lowered on 2026-09-18 for want of a retained whole-statement fidelity audit
 beside its kernel proof) and the sign law from L260 (tier 0), which the proof
 quotes as provenance only -- the L261 consumption, and the L260 pin read as a
 load-bearing citation, keep a tier-1 acceptance out of force until those rows
@@ -268,7 +268,7 @@ stand at tier 1 or above.
   -- the uniform-intercept timing lemma with absolute F0; the full-family
   supply.
 - [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, verdict)
+  verification contract, with its report (subject date, paths, verdict)
   and a distinct grader's grade retained under `evidence/verify/`; the
   retained reviewer harness there is a leg, not a report, and the acceptance
   is in force only once the L261 supplier (the chained defect floor, tier 0

@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Provenance.** `main.py` was written by the fresh-context verifier of
 the z/c2 stragglers band during L441's adversarial verification round
-and adopted here unchanged, first tracked at revision `f58f5409` (no
+and adopted here unchanged, first tracked on 2026-07-26 (no
 edits; no flags parsed -- `--quick` is accepted and ignored).
 
 **What it adds.** The theorem is tested on real orbits, not only via

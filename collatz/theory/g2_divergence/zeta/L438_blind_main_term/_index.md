@@ -138,8 +138,8 @@ verbatim under
 [[theory/g2_divergence/zeta/L438_blind_main_term/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report, grade or subject revision, so
 it confers no tier: no verification record of an independent
-review of this claim is retained in this repository. At 6c1c2eefb
-the card read tier 1 on that description alone.
+review of this claim is retained in this repository. As of
+2026-09-17 the card read tier 1 on that description alone.
 
 ## Roadmap
 
@@ -149,6 +149,6 @@ record side:
 
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a
   report of an independent fresh-context refutation review naming
-  its subject revision, paths and verdict, graded by a separate
+  its subject date, paths and verdict, graded by a separate
   grader. The review described in Standing left only its harness
   there.

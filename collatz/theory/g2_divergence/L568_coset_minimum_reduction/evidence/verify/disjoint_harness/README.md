@@ -3,7 +3,7 @@ name: theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint
 title: L568 disjoint verifier harness
 desc: |
   Rerun recipe for the verdict-carrying reproduction leg of the
-  re-scoped-statement reviewer pass at pin 363fde28: structural
+  re-scoped-statement reviewer pass as of 2026-07-30: structural
   disjointness statement and the exact self-contained invocation
   against a fresh git-archive extraction of the pin.
 tags: []
@@ -17,9 +17,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 This harness is the verdict-carrying reproduction leg for the frozen L568
-commission at pin `363fde285d4b853069cfe1c820ea5d7b50278498`. It uses only
-Python standard-library arbitrary-precision integers. It imports no code
-from the claim.
+commission as of 2026-07-30. It uses only Python standard-library
+arbitrary-precision integers. It imports no code from the claim.
 
 Structural disjointness:
 
@@ -36,7 +35,7 @@ Exact rerun from the repository root, against a fresh extraction of the
 pinned bytes (any scratch directory works for `ART` and the output path):
 
 ```sh
-PIN=363fde285d4b853069cfe1c820ea5d7b50278498
+PIN=<the commit of 2026-07-30>
 ART=$(mktemp -d)
 git archive "$PIN" math/g2_divergence/L568_coset_minimum_reduction | tar -x -C "$ART"
 python3 collatz/theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint_harness/main.py \

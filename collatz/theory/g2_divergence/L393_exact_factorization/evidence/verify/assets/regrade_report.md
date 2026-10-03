@@ -9,7 +9,7 @@ or any consumer, and it asserts no tier.
 
 - **Verify vehicle:** `<verifier>`
 - **Frozen branch:** `<author-branch>`
-- **Pinned commit:** `363fde285d4b853069cfe1c820ea5d7b50278498`
+- **Pinned state:** the repository as it stood on 2026-07-30T16:21:53Z
 - **Frozen extraction:** `git archive` of the pin, never a claim working tree.
 - **Frozen claim/ledger pages and code read:**
   `math/lemmas.md`;
@@ -318,7 +318,7 @@ bounded values below are this pass's explicit reproduction parameters:
 ```sh
 <verifier>/tmp/venv/bin/python \
   <verifier>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/verify/verify_l393_ab.py \
-  --root . --pin a4704788ed8a73ab7c6cef0aa2532ca27a86d24e \
+  --root . --pin <the commit of 2026-07-30T02:28:54Z> \
   --seed-count 48 --seed-max 1000001 --seed-state 20260730 \
   --anchor-seed 31 --odd-cap 96 --t-step-cap 8192 --w-max 12 \
   --log-sample-cap 256 --log-terms-cap 512 \
@@ -329,12 +329,12 @@ bounded values below are this pass's explicit reproduction parameters:
 Its printed result was:
 
 ```text
-[ok] frozen bytes: claim_sha256=1885e8224360284cf0e077b04fcbad68b827aa07949fd485f0470ae78944bab6; proof_sha256=37b7e1fef175429095c90c127d43b4918ead3480a76395b8a0442df6507bf8c0
+[ok] frozen bytes: claim_sha256=<omitted>; proof_sha256=<omitted>
 [ok] four-cell partition: 4/4 axis inputs land in exactly one cell
 [ok] factorization truth table: 16/16 occupancy masks satisfy FLOOR iff kill(DIV) and kill(FD)
 [finding] clause-(b) independence witness A,B,C,D=(1, 0, 0, 0): fake-DIV is inhabited, while FLOOR, kill(DIV), kill(FD), and their displayed equivalence are true
 [finding] repair diagnostic: redefining kill(DIV) as emptiness of all tame cells makes the A-only witness falsify the forward direction; then clause (b) is exactly the missing premise
-[ok] independent orbit/dip leg: seeds=48 seed_sha256=f25d4a6fceb6093e894cb31d2b423e3f663d46f7d6f2e91b6464ae4646386c2b; odd_rows=2255; least-W tame rows within W=0..12: 2255; exact dip-core checks=2255; positive-display-base candidates=1; certified log/display checks=256; max atanh terms used=24/512; dip_constant=3
+[ok] independent orbit/dip leg: seeds=48 seed_sha256=<omitted>; odd_rows=2255; least-W tame rows within W=0..12: 2255; exact dip-core checks=2255; positive-display-base candidates=1; certified log/display checks=256; max atanh terms used=24/512; dip_constant=3
 [teeth] failing inputs: --mutation partition_overlap; --mutation wrong_kill_fd; --mutation assert_b_required; --dip-constant 100; --log-terms-cap 1; or a wrong --pin
 ALL INSTRUMENT CHECKS PASS; VERDICT CARRIER: the advertised clause-(b) dependency is refuted by exhaustive cell logic
 ```
@@ -367,7 +367,7 @@ Exact rerun command:
 ```sh
 <verifier>/tmp/venv/bin/python \
   <verifier>/harness/verify_l393_repaired.py \
-  --root . --pin 363fde285d4b853069cfe1c820ea5d7b50278498 \
+  --root . --pin <the commit of 2026-07-30T16:21:53Z> \
   --seed-state 39320260730 --seed-count 80 --seed-max 1000001 \
   --odd-cap 96 --t-step-cap 4096 --w-max 12 --max-bits 4096
 ```
@@ -375,12 +375,12 @@ Exact rerun command:
 Printed output:
 
 ```text
-[PASS] pinned repaired inputs: claim_sha256=9a6e974cb56923d26b1d550672288e4b75ac46200d581f39a5f20051423c12a0 proof_sha256=42ba0161e6b97f375c137e27e6569879ad74fdcb56eac373b291490c20d08274
+[PASS] pinned repaired inputs: claim_sha256=<omitted> proof_sha256=<omitted>
 [PASS] ROBDD partition/factorization: partition_root=TRUE canonical_nodes=9; factorization_roots=8,8 support=('B', 'D') canonical_nodes=8; whole_side_identification_under_b=TRUE; b_independence_witness={'A': 1, 'B': 0, 'C': 0, 'D': 0}
-[PASS] additive affine/orbit inequalities: seeds=80; seed_sha256=ac63a0890f04f235ad01bf528d5768270125adda7f083dbf3ba0d3308417d37e; odd_rows=3578; odd_transitions=3500; affine_transfer_checks=3578; tame_bound_checks=45472; dip_core_checks=45472; tame_equalities=80
+[PASS] additive affine/orbit inequalities: seeds=80; seed_sha256=<omitted>; odd_rows=3578; odd_transitions=3500; affine_transfer_checks=3578; tame_bound_checks=45472; dip_core_checks=45472; tame_equalities=80
 [TEETH] logic failing inputs: --mutation partition_overlap; --mutation wrong_kill_fd; --mutation assert_b_required
 [TEETH] affine/dip failing inputs: --mutation offset_recurrence; --mutation dip_shift
-[TEETH] provenance failing input: --pin a4704788ed8a73ab7c6cef0aa2532ca27a86d24e
+[TEETH] provenance failing input: --pin <the commit of 2026-07-30T02:28:54Z>
 ALL DISJOINT REPRODUCTION LEGS PASS
 ```
 
@@ -402,8 +402,8 @@ dip failure beginning at `seed=1,p=0,W=0`.
 
 ### Named check 5 — live dependency rows
 
-At verdict filing, `git show 77fe4b8304f45bb94eb23b21da2a21d18b096cc3:math/lemmas.md` was read from parent
-head `77fe4b8304f45bb94eb23b21da2a21d18b096cc3`; no merge was performed.
+At verdict filing, the parent head's `math/lemmas.md` was read as it stood on
+2026-07-30T19:18:49Z; no merge was performed.
 
 | Row | Live tier | `stale` | Role in this assignment |
 | --- | ---: | --- | --- |
@@ -446,15 +446,13 @@ first isolation baseline:
    `?? <verifier>/`, this vehicle's own seed
    surface. `MERGE_HEAD` was absent, `git ls-files -u` printed nothing, and
    `git log --merges --oneline <author-branch>..HEAD` printed nothing.
-2. **Invariant base.** `git merge-base HEAD <author-branch>` printed
-   `363fde285d4b853069cfe1c820ea5d7b50278498`, exactly the first baseline and
-   freeze pin.
+2. **Invariant base.** `git merge-base HEAD <author-branch>` printed the
+   freeze pin, exactly the first baseline.
 3. **Resolving pin and archive-only claim read.**
-   `git cat-file -e 363fde285d4b853069cfe1c820ea5d7b50278498` was followed by
-   the explicit print
-   `PIN_RESOLVES 363fde285d4b853069cfe1c820ea5d7b50278498`.
-   The subject and ledger were extracted with
-   `git archive 363fde285d4b853069cfe1c820ea5d7b50278498 -- math/g2_divergence/L393_exact_factorization math/lemmas.md tools`;
+   `git cat-file -e` on the pin was followed by the explicit print
+   `PIN_RESOLVES` naming it. The subject and ledger were extracted with
+   `git archive` of the pin
+   (`-- math/g2_divergence/L393_exact_factorization math/lemmas.md tools`);
    the pinned claim and proof reproduced byte for byte.
 4. **Blind communications.** The two inherited parent subscriptions were
    removed before any feed read and zero feed messages were consumed; the
@@ -463,9 +461,8 @@ first isolation baseline:
 
 ## Verdict
 
-For repaired L393(a)+(b) at
-`363fde285d4b853069cfe1c820ea5d7b50278498`, the verdict is
-**refutation-failed**.
+For repaired L393(a)+(b) as of 2026-07-30T16:21:53Z, the
+verdict is **refutation-failed**.
 
 The exact factorization, the fact that its exactness is partition-only, the
 one-way fake-DIV emptiness statement, the whole-side identification under that

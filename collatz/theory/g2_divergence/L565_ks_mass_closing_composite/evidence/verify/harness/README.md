@@ -17,7 +17,7 @@ From the repository root, reconstruct the frozen input in a new temporary
 
 ```sh
 mkdir -p <scratch>
-git archive --format=tar dc7eab8c759a9aad567565a1301e03056373abae \
+git archive --format=tar <the commit of 2026-07-29> \
   math/g2_divergence \
   > <scratch>/g2_divergence.tar
 tar -xf <scratch>/g2_divergence.tar \

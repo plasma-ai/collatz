@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent exact-arithmetic attacks on L583 at pin a2bc488a.
+"""Independent exact-arithmetic attacks on L583 as of 2026-07-31.
 
 This is deliberately not a port of the author's typed-ladder/forward-word
 driver.  It discovers convergents by an exact Stern--Brocot walk, constructs

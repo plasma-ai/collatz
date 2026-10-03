@@ -32,11 +32,11 @@ staged_record/ keeps the staged statement-correspondence package —
 the object of the fragment's open non-author re-audit.
 
 **Statement rewording.** The card's `statement:` field was reworded after
-both audits, on top of revision e5da114b8, to remove a predecessor identifier
-from its dependency-cone rider (the sentence naming L535); clauses (a)+(b),
-the object audited at pins 97dee8c3ceefca73a2079e4a4250a6d240d02449 and
-363fde285d4b853069cfe1c820ea5d7b50278498, are untouched, and the reworded
-statement is mathematically identical to the audited text, so the audits'
+both audits, on top of its text of 2026-09-17, to remove a predecessor
+identifier from its dependency-cone rider (the sentence naming L535); clauses
+(a)+(b), the object audited as it stood on 2026-07-30T15:35:37Z and on
+2026-07-30T16:21:53Z, are untouched, and the reworded statement is
+mathematically identical to the audited text, so the audits'
 object is unchanged. The kernel modules under
 `lean/Collatz/G2Divergence/L393_ExactFactorization/` and the staged record are
 untouched.
@@ -64,34 +64,33 @@ provenance). Named failing inputs: `--mutation partition_overlap`,
 **Preserved reports of record (`assets/`).** The two independent
 verifications of the repaired clauses (a)+(b) that the card's
 verification record cites filed their reports inside the verification
-vehicles' runtime directories, which commit
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed from
-the tree; neither report ever had a home in the corpus proper (theory,
+vehicles' runtime directories, which were removed from the tree on
+2026-09-05; neither report ever had a home in the corpus proper (theory,
 research, library), which is why readable copies are filed here. Each
 copy keeps every subject's restatement, checklist, weakest steps, strongest
 attack, dependency check and verdict, the harness index with its rerun
 commands and printed results, and the subject revision, paths, scope,
-dates and verdict as written; the differences from the original are
-mechanical and listed below. In both copies a SHA-256 that the report's
-prose gives as the identity of a repository file is omitted, keeping the
-sentence it supported (a byte match, or a read by commit and path);
-digests inside a program's own printed output are kept as that program's
-record of what it ran with. In both copies the original's batch
+dates and verdict as written, with the subject named by date; the
+differences from the original are mechanical and listed below. In both
+copies a SHA-256 that the report's prose gives as the identity of a
+repository file is omitted, keeping the sentence it supported (a byte
+match, or a read by date and path); the digests inside a program's own
+printed output are written `<omitted>` as well, since the identity rule
+keeps no digest of a repository file. In both copies the original's batch
 vocabulary is written in the corpus's terms (subject, batch report,
 assignment), and the path of
 the review contract the verifiers read, `wiki/nodes/verify.md`, carries
 a one-line gloss naming its surviving law, `wiki/verification.md`.
 
 `assets/batch_report.md` is the five-claim batch fresh-context
-verification report whose Subject 1 is the repaired (a)+(b) statement at
-pin `97dee8c3ceefca73a2079e4a4250a6d240d02449` (verdict
-refutation-failed) and whose Subject 5 audits L582's verification record.
-It is recovered from commit `2ea1eea7f176339bb547703b3d2d7b8c6d70a538`
-(2026-07-30), where it was the verifier's tracked `REPORT.md`; the
-original is 2069 lines. The copy writes the vehicle's name and
-runtime directory `<verifier>` (the placeholder the corpus's other
-adopted batch reports use), the author branch `<author-branch>`, the
-earlier batch verification's runtime directory that Subject 5 audits
+verification report whose Subject 1 is the repaired (a)+(b) statement as
+of 2026-07-30T15:35:37Z (verdict refutation-failed) and whose Subject 5
+audits L582's verification record. It is recovered from the tree as it
+stood on 2026-07-30T18:52:59Z, where it was the verifier's tracked
+`REPORT.md`; the original is 2069 lines. The copy writes the vehicle's
+name and runtime directory `<verifier>` (the placeholder the corpus's
+other adopted batch reports use), the author branch `<author-branch>`,
+the earlier batch verification's runtime directory that Subject 5 audits
 `<audited-verifier>` (in the header, the Harness index and the two
 Subject 5 sentences that named that vehicle, original lines 1832 and
 1947), and the first (a)+(b) cycle's runtime directory
@@ -99,30 +98,28 @@ Subject 5 sentences that named that vehicle, original lines 1832 and
 isolation record" for the two state files in the Subject 5 read list
 (original line 46); resolves the four dependency-check ledger reads
 written against the author branch to the parent tip the Independence
-section records at every verdict,
-`0745ba5658eb08bd22e338986502a5f69ae29144`, so each replays from the
-repository history; reduces the Independence section (original lines
-66–139) to its facts — the isolation checks without step names or
-command transcripts, the subscription and inbox facts without the
-messaging command names and counts, and the sentences that every
-extraction matched `git show` byte for byte kept while the SHA-256
-values are omitted; omits the SHA-256 of the regenerated L582 table at
-both places it is written (original lines 438 and 2016), keeping the
-byte-match sentences, and the SHA-256 of the saved ledger snapshot in
-Subject 5's dependency check (original lines 2044–2045), keeping the read
-by commit and path; and writes "the verifier's venv" for the vehicle's
-venv (original line 358).
+section records at every verdict, the ledger as it stood on
+2026-07-30T15:49:05Z (the text of that date is not retained); reduces the
+Independence section (original lines 66–139) to its facts — the isolation
+checks without step names or command transcripts, the subscription and
+inbox facts without the messaging command names and counts, and the
+sentences that every extraction matched `git show` byte for byte kept
+while the SHA-256 values are omitted; omits the SHA-256 of the
+regenerated L582 table at both places it is written (original lines 438
+and 2016), keeping the byte-match sentences, and the SHA-256 of the saved
+ledger snapshot in Subject 5's dependency check (original lines
+2044–2045), keeping the read by date and path; and writes "the verifier's
+venv" for the vehicle's venv (original line 358).
 
 `assets/regrade_report.md` is the report of the separate
-fresh-context verification of the repaired (a)+(b) statement at pin
-`363fde285d4b853069cfe1c820ea5d7b50278498` (verdict
-refutation-failed; disjoint harness; blind to the first cycle),
-recovered from commit `6b3e19e1837a082cfebd1ced6a144a59dbf70ec3`
-(2026-07-30), where it was the verifier's tracked `REPORT.md`; the
-original is 495 lines. The copy writes the vehicle `<verifier>`
+fresh-context verification of the repaired (a)+(b) statement as of
+2026-07-30T16:21:53Z (verdict refutation-failed; disjoint harness;
+blind to the first cycle), recovered from the tree as it stood on
+2026-07-30T19:55:18Z, where it was the verifier's tracked `REPORT.md`;
+the original is 495 lines. The copy writes the vehicle `<verifier>`
 and the author branch `<author-branch>`; resolves the dependency-check
-ledger read to the parent head the report records,
-`77fe4b8304f45bb94eb23b21da2a21d18b096cc3`; replaces the header's two
+ledger read to the parent head the report records, the ledger as it
+stood on 2026-07-30T19:18:49Z; replaces the header's two
 lists of station instruction pages and of the vehicle's own state files
 (original lines 28–52) by the verification contract, the corpus law
 pages the report actually read, and the verifier's two harness files,
@@ -135,9 +132,8 @@ baseline" for the step-named baseline in the Independence section
 two abbreviated file hashes (keeping the sentence that the pinned claim
 and proof reproduced byte for byte) and reduces the communications item
 to its facts. The verifier's disjoint harness, `harness/README.md` and
-`harness/verify_l393_repaired.py` beside the report at that commit, is
-not adopted here; it is read from that commit's tree at the same
-directory.
+`harness/verify_l393_repaired.py` beside the report in the tree of that
+date, is not adopted here and is not retained.
 
 On 2026-10-02 the harness was converted to read the two pages from the tree
 by path, and its `--pin` flag, which only named a commit, is gone; it exited

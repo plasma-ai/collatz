@@ -162,27 +162,26 @@ sentence and confers no tier.
 
 **Described verification pass.**  The commissioning manager graded the
 contract-complete report of the isolated fresh-context verifier against the
-whole five-clause row plus its fences, frozen at pin
-`55465184a61da3df2b34fbb9dcf21524001ec3bf`.  That pin is not in this
-repository's history; the row it froze is preserved as plain files under
-`evidence/assets/frozen_subject/`, each mapped to its original path
-by `provenance.json` there, and the card at that pin read tier 0.  The
-verifier was charged to refute; it read only bytes extracted from that pin by
-`git archive`, was isolated from the author from first orientation to filing,
-and shared no code with the author leg.  Its verdict was refutation-failed:
-no counterexample and no proof gap.  Its own strongest attack reversed the
-duality — reconstructing \(M\) from the dyadic side alone, by extended Euclid
-on \((3^n,2^e)\) with no reference to \(M\), at every position of every full
-period for \(2\le n\le9\) and at boundary-plus-stride samples through
-\(n=12\) — and found no disagreement; the sign-site unit survives as a
-theorem, since \(v_2(3^nt)=v_2(t)\le e-1<e\) makes \(2^e\nmid 3^nt\) at every
-admissible position, so no version of clause (e) survives dropping the
-\(+1\).  The exactness of the mod-9 image was attacked separately and held:
-both residues are attained, so `onto exactly {4,5}` is an equality of images,
-not a containment.  The stronger full-fiber statement recorded under `leads/`
-was expressly **not** graded and carries no tier from this pass.  Neither the
-verifier's report nor the grade is retained: the verdict and the grade appear
-only in the disposition paragraph of
+whole five-clause row plus its fences, frozen on 2026-07-27.  The text of that
+date is not in this repository's history; the row as it then stood is
+preserved as plain files under `evidence/assets/frozen_subject/`, each mapped
+to its original path by `provenance.json` there, and the card then read tier
+0.  The verifier was charged to refute; it read only bytes extracted from the
+tree of that date by `git archive`, was isolated from the author from first
+orientation to filing, and shared no code with the author leg.  Its verdict
+was refutation-failed: no counterexample and no proof gap.  Its own strongest
+attack reversed the duality — reconstructing \(M\) from the dyadic side alone,
+by extended Euclid on \((3^n,2^e)\) with no reference to \(M\), at every
+position of every full period for \(2\le n\le9\) and at boundary-plus-stride
+samples through \(n=12\) — and found no disagreement; the sign-site unit
+survives as a theorem, since \(v_2(3^nt)=v_2(t)\le e-1<e\) makes \(2^e\nmid
+3^nt\) at every admissible position, so no version of clause (e) survives
+dropping the \(+1\).  The exactness of the mod-9 image was attacked separately
+and held: both residues are attained, so `onto exactly {4,5}` is an equality
+of images, not a containment.  The stronger full-fiber statement recorded
+under `leads/` was expressly **not** graded and carries no tier from this
+pass.  Neither the verifier's report nor the grade is retained: the verdict
+and the grade appear only in the disposition paragraph of
 [[theory/g2_divergence/L561_coset_segment_dichotomy/evidence/verify/_index|evidence/verify/]]
 and on this card, as card sentences and not a record, and there is no
 countersign.  What `evidence/verify/` retains is custody only and asserts
@@ -222,7 +221,7 @@ declared finite grid passed; it does not prove the universal statement.
   `evidence/verify/`, and the reviewed pages at the pin preserved under
   `evidence/assets/`; custody only, asserting no tier.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: the report of
-  an independent fresh-context refutation review naming its subject revision,
+  an independent fresh-context refutation review naming its subject date,
   paths and verdict, with its grade by a separate grader.  The pass described
   in Standing has none; the retained harness is a leg, not a report.
 

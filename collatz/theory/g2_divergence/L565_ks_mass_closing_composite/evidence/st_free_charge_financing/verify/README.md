@@ -2,8 +2,8 @@
 name: theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/README
 title: Sealed six-claim cycle — batch record and adopted legs
 desc: |
-  Batch record for the sealed six-claim verification cycle at pin
-  a2bc488a: all six verdicts and the claim page each is carried on,
+  Batch record for the sealed six-claim verification cycle as of
+  2026-07-31: all six verdicts and the claim page each is carried on,
   the three subjects that attack this route, where every adopted leg
   lives, and the three author-rerun wrappers deliberately not adopted.
 tags: []
@@ -17,9 +17,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Source: an isolated fresh-context reviewer's sealed six-claim report,
-frozen pin `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` (the durable reference;
-an ancestor of the corpus history). The report is adopted whole beside this
-page as
+frozen on 2026-07-31 (the durable reference; the tree of that date is not
+retained). The report is adopted whole beside this page as
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|report]].
 
 **Every subject verdict is refuted-as-stated**, mostly on evidence-gate and
