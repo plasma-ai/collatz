@@ -33,7 +33,7 @@ from typing import Callable
 # day.
 FROZEN_SUBJECT = (
     "collatz/theory/g0_cycles/L575_corner_deviation_gap_fence"
-    "/evidence/assets/frozen_subject_2026-07-30"
+    "/evidence/assets/frozen_subject"
 )
 CLAIM_PATH = "math/g0_cycles/L575_corner_deviation_gap_fence"
 

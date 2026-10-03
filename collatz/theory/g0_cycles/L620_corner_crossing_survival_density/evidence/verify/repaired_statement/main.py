@@ -16,7 +16,7 @@ import tempfile
 
 HERE=Path(__file__).resolve().parent
 # The retained pages carry a .txt suffix so that they are not read as live wiki pages.
-FROZEN_SUBJECT=HERE.parent.parent/'assets'/'frozen_subject_2026-09-12'
+FROZEN_SUBJECT=HERE.parent.parent/'assets'/'frozen_subject'
 CLAIM='collatz/theory/g0_cycles/L620_corner_crossing_survival_density'
 SUBJECT=[
     'collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md',

@@ -66,4 +66,4 @@ collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/c
 collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/valid_pilot_2e55.json filter=lfs diff=lfs merge=lfs -text
 collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/checker/assets/h55/valid_refined_2e55.json filter=lfs diff=lfs merge=lfs -text
 collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/assets/depth2.tsv filter=lfs diff=lfs merge=lfs -text
-collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/assets/parent_ledger_2026-07-30/math/lemmas.md.txt filter=lfs diff=lfs merge=lfs -text
+collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/assets/parent_ledger/math/lemmas.md.txt filter=lfs diff=lfs merge=lfs -text

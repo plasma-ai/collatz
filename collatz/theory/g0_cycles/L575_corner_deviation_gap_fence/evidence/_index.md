@@ -55,7 +55,7 @@ Exit 0 means all three legs passed:
   Python and removes `PYTHONOPTIMIZE` from child environments to keep these
   assertions active; a standalone run also requires unoptimized Python.
 
-`assets/frozen_subject_2026-07-30/` retains the claim folder as it stood on
+`assets/frozen_subject/` retains the claim folder as it stood on
 2026-07-30, at its paths of that day under `math/` (the pages with a `.txt`
 suffix, so that they are not read as live wiki pages), taken from the history
 on 2026-10-03 while it held those bytes; `verify/main.py`'s author-rerun leg

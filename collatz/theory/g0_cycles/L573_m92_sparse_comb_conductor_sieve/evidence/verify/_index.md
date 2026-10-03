@@ -46,7 +46,7 @@ neutral ignored `tmp/` paths, and each subject revision, path, date and
 verdict is unchanged.
 
 `main.py`'s author-rerun leg reads the frozen claim folder from
-`../assets/frozen_subject_2026-07-30/`, the copy of the text of 2026-07-30
+`../assets/frozen_subject/`, the copy of the text of 2026-07-30
 retained on 2026-10-03, not from the history.
 
 `statement_surface_attack.py` exhibits the proof's method sentence as it

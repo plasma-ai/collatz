@@ -36,7 +36,7 @@ python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/v
 ```
 
 Run the independent legs, then rerun the frozen author's evidence from the
-retained copy `../assets/frozen_subject_2026-07-30/` into a separate directory:
+retained copy `../assets/frozen_subject/` into a separate directory:
 
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py --repo-root . \

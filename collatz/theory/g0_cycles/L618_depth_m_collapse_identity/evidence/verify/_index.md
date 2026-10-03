@@ -54,7 +54,7 @@ in the corpus's terms (subject, batch) and writing the scratch
 directories in the rerun commands as neutral ignored `tmp/` paths.
 
 `main.py`'s surface attack and author-rerun leg read the frozen claim folder
-from `../assets/frozen_subject_2026-07-30/` (the text of 2026-07-30T03:05:19Z)
+from `../assets/frozen_subject/` (the text of 2026-07-30T03:05:19Z)
 and the verdict-time parent ledger from
-`../assets/parent_ledger_2026-07-30/math/lemmas.md.txt` (the text of
+`../assets/parent_ledger/math/lemmas.md.txt` (the text of
 2026-07-30T06:42:13Z), both retained on 2026-10-03, not from the history.

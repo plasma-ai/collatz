@@ -33,7 +33,7 @@ import tempfile
 # day without the regenerated 33.8 MB classes.tsv, which Leg F regenerates.
 FROZEN_SUBJECT = (
     "collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve"
-    "/evidence/assets/frozen_subject_2026-07-30"
+    "/evidence/assets/frozen_subject"
 )
 CLAIM_PATH = "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve"
 # Digest of the regenerated 337,650-row class table: the expected value

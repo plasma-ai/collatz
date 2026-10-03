@@ -50,7 +50,7 @@ mathematical subject, and the filing keeps no separate copies of them.
 
 The [keeper](keepers/v3_keeper.py) is the examiner's program, unchanged. The
 [filing replay](main.py) reads the nine mathematical inputs from
-`../../assets/frozen_subject_2026-09-12/`, the copy of the text of 2026-09-12
+`../../assets/frozen_subject/`, the copy of the text of 2026-09-12
 retained on 2026-10-03, then actually executes the frozen
 programs. It runs the full keeper and its seven mutations, then all three
 author programs and their three declared controls. Expected control failures

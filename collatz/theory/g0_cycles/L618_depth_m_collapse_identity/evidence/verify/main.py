@@ -37,10 +37,10 @@ ASSETS = (
 # The claim folder as it stood on 2026-07-30T03:05:19Z, retained at its paths
 # of that day; the retained pages carry a .txt suffix so that they are not
 # read as live wiki pages.
-FROZEN_SUBJECT = f"{ASSETS}/frozen_subject_2026-07-30"
+FROZEN_SUBJECT = f"{ASSETS}/frozen_subject"
 # Exact verdict-time parent ledger recorded in report.md, not a later repair:
 # math/lemmas.md as it stood on 2026-07-30T06:42:13Z.
-PARENT_LEDGER = f"{ASSETS}/parent_ledger_2026-07-30/math/lemmas.md.txt"
+PARENT_LEDGER = f"{ASSETS}/parent_ledger/math/lemmas.md.txt"
 CLAIM_PATH = "math/g0_cycles/L618_depth_m_collapse_identity"
 
 # a_0,...,a_14.  The frozen author's program stops at a_13; a_14 is needed
