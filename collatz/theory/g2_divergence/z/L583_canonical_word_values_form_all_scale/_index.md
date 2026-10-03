@@ -318,6 +318,13 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 - [ ] Derive the least-serving-rung law (an overshoot bound across
   partial-quotient jumps) or record it unprovable at this window
   length; the per-rung fence sentence is unaffected.
+- [ ] Repair the statement's phrase "linearly recurrent", which the source
+  reading of 2026-09-09 in the adjudication record below found to
+  overstate Morse-Hedlund 1940 (R(n, alpha)/n is bounded only for
+  bounded partial quotients), to the exact recurrence window the proof
+  consumes, which holds for every irrational alpha (the open statement
+  repair recorded in the standing paragraph above; a statement change
+  re-opens the row's verification).
 
 ## Remint provenance (of record)
 

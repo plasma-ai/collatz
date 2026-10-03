@@ -177,9 +177,9 @@ closes at that layer by ledger positivity; other layers of the twin
 comparison are not claimed). No integer divergent orbit is asserted
 anywhere: every witness object behind (c) is a profile or a
 residue-class family, and the fence itself is what blocks promoting
-them to integers. The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is
-unchanged (see the verification record).
+them to integers. On 2026-09-17 the statement text was reworded to
+remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged (see the verification record).
 
 Two later changes are disclosed here. On 2026-09-05 the Significance
 and 'Scope and later progress' paragraphs of L325's card body, which
