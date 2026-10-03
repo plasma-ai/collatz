@@ -2,8 +2,8 @@
 name: theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record
 desc: |
   Non-author adversarial disposition for the repaired L588 dossier
-  (batch subject 3, frozen pin 5204a79c) — refuted-as-stated narrowly on
-  three licensed scope surfaces (stale keeper README, absent
+  (batch subject 3, frozen on 2026-07-31) — refuted-as-stated narrowly
+  on three licensed scope surfaces (stale keeper README, absent
   current-statement first-descent leg, overstated j = 123 sentence),
   with the word-faithfulness mathematics and the four-control repair
   surviving by name; repair shapes recorded, NOT executed here. No
@@ -19,12 +19,10 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass (batch verification, subject
-3; the independent reviewer, frozen pin
-`5204a79cc259b282121763f233f2bc7486dde708`, judged against the earlier
-batch's repair license at base
-`f5846e4a723a0204af3de740b1ea7deb75f726ec`) regraded the repaired L588
-dossier and returned **refuted-as-stated** — narrowly, on licensed
-scope surfaces, not on the word-faithfulness
+3; the independent reviewer, frozen tree of 2026-07-31, judged against
+the earlier batch's repair license at its base of 2026-07-30) regraded
+the repaired L588 dossier and returned **refuted-as-stated** —
+narrowly, on licensed scope surfaces, not on the word-faithfulness
 mathematics. Survived by name: the repaired word-faithfulness
 statement, the four-control count repair, the bounded word engines
 (author 40-check driver reproduced byte-for-byte; adopted keeper
@@ -57,7 +55,7 @@ audits judged against the earlier batch's license, base-to-frozen
 repair-scope check, disjoint word-first reproduction, six planted
 controls) is retained at
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/_index|evidence/verify/repaired_dossier_regrade/]],
-recovered from commit `69a4ef381c8c1d79ea82f221a644ba4ffbde77bc` with
+recovered from the tree as it stood on 2026-09-05 with
 the path and vocabulary repairs its page lists; its checks and frozen
 subject are unchanged, and the four sentences of the earlier batch's
 license that its page-coupled audits test are retained verbatim beside

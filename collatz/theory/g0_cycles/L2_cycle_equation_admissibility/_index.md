@@ -106,7 +106,7 @@ second (`--quick` trims the exhaustive ranges).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Tier 1 on a filed record: the whole statement,
-proof and evidence at revision `01e88d5a0` survived an independent
+proof and evidence as of 2026-09-18 survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with tier 1
 asserted by a separately spawned fresh-context grader (Claude Fable 5.1),
@@ -114,7 +114,7 @@ distinct from author and reviewer; the record -- report, grade, the
 reviewer's leg and seven planted controls, the grader's spot-check and the
 recorded outputs -- is retained under
 [[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, and the dependency rows read; this card records
 the tier citing that grade (`grade.md`) and the report (`report.md`) and
 asserts none of its own. The review re-derived Lemma A and the cycle
@@ -145,10 +145,10 @@ is consumed (`depends_on: []`); the proof's mentions of L3 (the instance
 checks) and L5 (where uniform exclusion must live) were classified by reviewer
 and grader as pointers, not premises, so the acceptance holds whatever their
 tiers (L3 proved, tier 2, and L5 proved, tier 0, in the live ledger at this
-filing, as at `01e88d5a0`). The acceptance covers the statement field,
-[_proof.md](_proof.md) and `evidence/main.py` as they stand at `01e88d5a0`,
-which are the current text: `git diff 01e88d5a0` on this folder shows only this
-card's `tier:` line, `updated:` stamp and body from Standing onward, the
+filing, as on 2026-09-18). The acceptance covers the statement field,
+[_proof.md](_proof.md) and `evidence/main.py` as they stood on 2026-09-18,
+which are the current text: since that date this folder has changed only in
+this card's `tier:` line, `updated:` stamp and body from Standing onward, the
 `verify/` row and `updated:` stamp in `evidence/_index.md` and the added
 `evidence/verify/` record; any edit to the statement field is a new subject
 needing its own review, and the non-statement repairs the review recommends are

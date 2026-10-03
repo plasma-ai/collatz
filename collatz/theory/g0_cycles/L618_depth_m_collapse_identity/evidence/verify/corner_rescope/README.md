@@ -13,9 +13,9 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Run every command from the repository root. Claim bytes are read only from
-frozen commit `42d65f4366d45736499f7c469a453643ab532b87`. The dependency leg's
-dependency-standing input is the original verdict-time ledger at
-`88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`.
+the frozen tree of 2026-07-30T13:18:49Z. The dependency leg's
+dependency-standing input is the original verdict-time ledger,
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z.
 
 Prepare an isolated Python interpreter; there are no third-party dependencies:
 

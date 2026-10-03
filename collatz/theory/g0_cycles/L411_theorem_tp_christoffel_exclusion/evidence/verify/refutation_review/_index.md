@@ -1,17 +1,18 @@
 ---
 name: theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review
 desc: |
-  Refutation-charge whole-claim review of L411 at 4b32b39b7: the
-  reviewer's report (verdict refuted-as-stated: the escape sentence false
-  by the T_{-1} cycle through 17, |D| = 139; THEOREM TP without a proof;
-  TP itself not disproved; nine findings) with its legs and run log, and
-  the grader's grade (PASS, no tier asserted) with its spot-check, both by
-  fresh-context sessions named by role and model; the status moves to
-  open and the refuted clause is removed from the statement at filing.
+  Refutation-charge whole-claim review of L411 as of 2026-09-18T14:25:53Z:
+  the reviewer's report (verdict refuted-as-stated: the escape sentence
+  false by the T_{-1} cycle through 17, |D| = 139; THEOREM TP without a
+  proof; TP itself not disproved; nine findings) with its legs and run
+  log, and the grader's grade (PASS, no tier asserted) with its
+  spot-check, both by fresh-context sessions named by role and model; the
+  status moves to open and the refuted clause is removed from the
+  statement at filing.
 tags: []
 sources: []
 created: 2026-09-18T21:20:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review
@@ -24,13 +25,14 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/fence_and_grid.py|fence_and_grid.py]]: ...
 
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/grade|grade]]: Grade of the L411 refutation-charge review at 4b32b39b7 by a separately
-spawned fresh-context session (Claude Fable 5.1): contract and
-independence checks, one disclosed exposure ruled immaterial, the
-extraction confirmed against the frozen bytes, reruns of the author
-evidence and the reviewer's legs, the grader's own witness computation
-and counterexample search; grade PASS on the verdict refuted-as-stated,
-no tier asserted, with the standing to record and five conditions.
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/grade|grade]]: Grade of the L411 refutation-charge review as of 2026-09-18T14:25:53Z
+by a separately spawned fresh-context session (Claude Fable 5.1):
+contract and independence checks, one disclosed exposure ruled
+immaterial, the extraction confirmed against the frozen bytes, reruns
+of the author evidence and the reviewer's legs, the grader's own
+witness computation and counterexample search; grade PASS on the
+verdict refuted-as-stated, no tier asserted, with the standing to
+record and five conditions.
 
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/grader_check.out|grader_check.out]]: ...
 
@@ -44,7 +46,7 @@ no tier asserted, with the standing to record and five conditions.
 
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/planted_control.py|planted_control.py]]: ...
 
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L411 at 4b32b39b7 by a
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L411 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): eleven attacks with runnable
 legs (a weighted-mediant route to 467,840 concatenations, an interval
 route over all exponents for 11,733 pairs, the known cycles factored
@@ -60,8 +62,7 @@ THEOREM TP without a proof; TP itself not disproved; nine findings.
 
 ***
 
-**Subject.** L411 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L411 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index.md`
 (from its opening "Conventions:" sentence to its map bracket
@@ -72,17 +73,18 @@ Conventions or Scope paragraph, and its body, front-matter `status` and
 revision holds these three files and nothing else: no `_proof.md`, no
 proof-material page, no `evidence/verify/`); the `statement:` field of
 `collatz/theory/g0_cycles/L1_cycle_bijection/_index.md` (the declared
-premise) and the L1 row of `collatz/standing.md`; all at `4b32b39b7`. The
-reviewer also read, in a read-only worktree at that revision,
-`wiki/verification.md` in full and the Tiers section of `wiki/anatomy.md`;
-`tools/` was not needed, `main.py` importing only `sys` and `math.gcd`. The
-grader read the report, the reviewer's scripts and run log, the two law
-pages, the frozen claim folder through `git show` (confirming the folder
-listing and that the extraction's `evidence/main.py` and
-`evidence/_index.md` are byte-identical to the committed files), the card
-body at `4b32b39b7` (as grader, not blind) to identify consumers, and the
-live `collatz/standing.md` at `13fd3be16`. The extraction is not retained,
-the subject being `git show 4b32b39b7:<path>`.
+premise) and the L1 row of `collatz/standing.md`; all as of
+2026-09-18T14:25:53Z. The reviewer also read, in a read-only worktree at
+that revision, `wiki/verification.md` in full and the Tiers section of
+`wiki/anatomy.md`; `tools/` was not needed, `main.py` importing only `sys`
+and `math.gcd`. The grader read the report, the reviewer's scripts and run
+log, the two law pages, the frozen claim folder through `git show`
+(confirming the folder listing and that the extraction's `evidence/main.py`
+and `evidence/_index.md` are byte-identical to the committed files), the
+card body as of 2026-09-18T14:25:53Z (as grader, not blind) to identify
+consumers, and the live `collatz/standing.md` as of 2026-09-18T19:46:23Z.
+The extraction is not retained; the subject is the named paths as they
+stood on 2026-09-18T14:25:53Z.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran eleven attacks and returned **refuted-as-stated**: "the
@@ -143,36 +145,36 @@ the consequence sentence 'the known cycles escape exactly through the |D| = 1
 Catalan fence' refuted with the 17-cycle witness." Tier 2 is not in question:
 L411 has no Lean declaration.
 
-**Standing at this filing.** The statement at `4b32b39b7` is recorded as
-refuted-as-stated on its escape sentence, and THEOREM TP as a theorem label
-without a proof: the claim folder at `4b32b39b7` holds no proof page and no
-proof-material page, the only evidence is the finite grid (`p <= 21`,
-`q <= 13`, `m, n <= 4`), and the statement quantifies over infinitely many
-pairs and all `m, n >= 1`. The inequality TP itself is proof absent,
-statement unresolved, and not disproved. The grade's condition 1 corrects
-the `status` and the standing prose to what the record warrants, and that is
-done at this filing: the card's `status:` moves from `proved` to `open`, its
-`tier:` line is removed as the claim law requires while a claim is open
-(anatomy: the tier is "absent while open"; the ledger rejects a tier on an
-open claim), the card's Standing states the refutation, the absent proof and
-the grid as base-case coverage, and the card stays author-recorded with no
-tier. Of the grade's repair items the one made at this filing is the removal
-of the refuted clause from the statement field (the grade's "repair or
-remove that sentence"): the words "-- the known cycles escape exactly
-through the |D| = 1 Catalan fence," are removed, so the sentence now reads
-"Hence no rotation of any u^m v^n is an integer cycle word, and the
-exclusion is floor-free (no value bound enters)." (Reviewed bytes and the
-repair, below.) The remaining items -- define `X(u, v)` or drop the ENGINE
-sentence; move the COMPLEMENTARY COVERAGE and SOURCE-DECLARED CAVEATS
-paragraphs out of the statement field or define their terms; extend the
-finite check to the trivial words `0` and `1` -- each offer a choice or need
-an evidence change the grade does not specify, so they are author judgment
-beyond the grade's words: the reviewed text stands for them and the sketch
-is on the card's Roadmap. The label THEOREM, the "floor-free" sentence
-(finding 6) and the double use of the letter `n` (finding 8) are the
-reviewed text as well. The repaired statement is a new frozen statement this
-record does not warrant at any tier; a fresh review is owed once a proof
-exists.
+**Standing at this filing.** The statement as of 2026-09-18T14:25:53Z is
+recorded as refuted-as-stated on its escape sentence, and THEOREM TP as a
+theorem label without a proof: the claim folder as of 2026-09-18T14:25:53Z
+holds no proof page and no proof-material page, the only evidence is the
+finite grid (`p <= 21`, `q <= 13`, `m, n <= 4`), and the statement
+quantifies over infinitely many pairs and all `m, n >= 1`. The inequality TP
+itself is proof absent, statement unresolved, and not disproved. The grade's
+condition 1 corrects the `status` and the standing prose to what the record
+warrants, and that is done at this filing: the card's `status:` moves from
+`proved` to `open`, its `tier:` line is removed as the claim law requires
+while a claim is open (anatomy: the tier is "absent while open"; the ledger
+rejects a tier on an open claim), the card's Standing states the refutation,
+the absent proof and the grid as base-case coverage, and the card stays
+author-recorded with no tier. Of the grade's repair items the one made at
+this filing is the removal of the refuted clause from the statement field
+(the grade's "repair or remove that sentence"): the words "-- the known
+cycles escape exactly through the |D| = 1 Catalan fence," are removed, so
+the sentence now reads "Hence no rotation of any u^m v^n is an integer cycle
+word, and the exclusion is floor-free (no value bound enters)." (Reviewed
+bytes and the repair, below.) The remaining items -- define `X(u, v)` or
+drop the ENGINE sentence; move the COMPLEMENTARY COVERAGE and
+SOURCE-DECLARED CAVEATS paragraphs out of the statement field or define
+their terms; extend the finite check to the trivial words `0` and `1` --
+each offer a choice or need an evidence change the grade does not specify,
+so they are author judgment beyond the grade's words: the reviewed text
+stands for them and the sketch is on the card's Roadmap. The label THEOREM,
+the "floor-free" sentence (finding 6) and the double use of the letter `n`
+(finding 8) are the reviewed text as well. The repaired statement is a new
+frozen statement this record does not warrant at any tier; a fresh review is
+owed once a proof exists.
 
 **Findings.** Nine, as the report numbers them. (1) High, load-bearing (the
 claim's only content): no proof exists for THEOREM TP; the grid is
@@ -267,20 +269,20 @@ The grader was distinct from the author and the reviewer, was given only the
 grading assignment, the law pages, the frozen subject and the report,
 received no messages, delegated nothing and edited nothing.
 
-**Dependency rows.** As read at `4b32b39b7`: L1 proved, tier 1, Lean
-`Collatz.L1.claim`, no stale mark. The report derived the consumed rows from
-the frozen bytes: none is proof-cited, there being no proof; L1 is declared
-and consumed by no clause (the statement is written entirely for `T_c` with
-its own conventions, and the cycle equation follows from them, checked by
-simulating `T_c` on rationals with odd denominator for 3000 random words and
-both signs; `T_{+1}` restricted to the positive integers is L1's shortcut
-map, the only point of contact); the definitional material is
+**Dependency rows.** As read on 2026-09-18T14:25:53Z: L1 proved, tier 1,
+Lean `Collatz.L1.claim`, no stale mark. The report derived the consumed rows
+from the frozen bytes: none is proof-cited, there being no proof; L1 is
+declared and consumed by no clause (the statement is written entirely for
+`T_c` with its own conventions, and the cycle equation follows from them,
+checked by simulating `T_c` on rationals with odd denominator for 3000
+random words and both signs; `T_{+1}` restricted to the positive integers is
+L1's shortcut map, the only point of contact); the definitional material is
 self-contained. The reviewer's reading was the frozen rows, the live ledger
 being outside its read set (disclosed as a limitation); the grade applied
-the live reading at `13fd3be16`: L1 proved, tier 1, no stale mark. As live
-at this filing: L1 proved, tier 1, no stale mark; `depends_on` stays
-`[L1]`. Consumers: no claim declares L411 in `depends_on`. The pages that
-mention it are the g0_cycles chapter index (its generated row, which
+the live reading as of 2026-09-18T19:46:23Z: L1 proved, tier 1, no stale
+mark. As live at this filing: L1 proved, tier 1, no stale mark; `depends_on`
+stays `[L1]`. Consumers: no claim declares L411 in `depends_on`. The pages
+that mention it are the g0_cycles chapter index (its generated row, which
 followed the card's `desc` and repeated the escape sentence; the `desc`
 changes at this filing), `theory/wall/_index.md`, and the
 Halbeisen-Hungerbuhler 1997, Knight 2026 and Rhin 1987 library cards holding
@@ -291,9 +293,9 @@ fresh-context adversarial verification THERE (its Tier 1 ...)" unsupported
 by any frozen report in this tree; it is not leaned on for standing.
 
 **Reviewed bytes and the repair.** The L411 folder was byte-identical to
-`4b32b39b7` before this filing
-(`git diff 4b32b39b7 33f4df229 -- collatz/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion`
-is empty). At this filing the `statement:` field differs from the reviewed
+its text of 2026-09-18T14:25:53Z before this filing (unchanged between the
+trees as they stood on 2026-09-18T14:25:53Z and on 2026-09-18T20:53:20Z).
+At this filing the `statement:` field differs from the reviewed
 text by exactly one edit, the removal of the refuted clause: "Hence no
 rotation of any u^m v^n is an integer cycle word -- the known cycles escape
 exactly through the |D| = 1 Catalan fence, and the exclusion is floor-free
@@ -353,27 +355,28 @@ replaces its `rho_d` so that the one real grid case `001 . 01` with
 `m = n = 1` reports `D | rho`, then calls the unmodified `main()`; the
 frozen program prints `FAIL C1: u=1/2 v=1/1 c=+1 m=1 n=1`, `RED`, and
 returns 1. No diff is filed because no file was changed; when the
-working-tree copy is not wanted, the frozen program is reconstructed into a
-scratch file by
-`git show 4b32b39b7:collatz/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/main.py`
-and that path is passed instead. `grader_check.py` is the grader's
-spot-check, filed unchanged from its scratch copy (standard library only; no
-argument, no file read): the balanced-Lyndon characterization of lower
-Christoffel words against the statement's floor formula, the 17-cycle
-witness by the affine fixed-point primitive with the two-block
-factorizations of the known cycle words and their powers `W^k`, `k <= 3`,
-the `|D| = 1` words and fence pairs with the bound on them for `m, n <= 30`,
-the mediant lemma on 11,725 cases and the trapping of `-17`, rotation
-invariance and the bound as non-integrality on all words of length at most
-12, the independent counterexample search (744 pairs, 18,600
-concatenations) and the trivial-word pairs to `m, n <= 10`; its output at
-this filing is recorded beside it as `grader_check.out` (its `[1]` block
-prints one clause list character by character, a display slip of the script
-that touches no figure). Each leg runs from anywhere and, run as below,
-writes nothing into the tree (the two legs that import `main.py` by path
-would otherwise write a `__pycache__/` folder, which `.gitignore` excludes,
-beside it); from the repository root, with `M` the author evidence (the
-working-tree copy, byte-identical to `4b32b39b7` at this filing):
+working-tree copy is not wanted, the frozen program
+(`collatz/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/main.py`
+as it stood on 2026-09-18T14:25:53Z, byte-identical to the working-tree copy
+on 2026-10-02) is copied into a scratch file and that path is passed
+instead. `grader_check.py` is the grader's spot-check, filed unchanged from
+its scratch copy (standard library only; no argument, no file read): the
+balanced-Lyndon characterization of lower Christoffel words against the
+statement's floor formula, the 17-cycle witness by the affine fixed-point
+primitive with the two-block factorizations of the known cycle words and
+their powers `W^k`, `k <= 3`, the `|D| = 1` words and fence pairs with the
+bound on them for `m, n <= 30`, the mediant lemma on 11,725 cases and the
+trapping of `-17`, rotation invariance and the bound as non-integrality on
+all words of length at most 12, the independent counterexample search (744
+pairs, 18,600 concatenations) and the trivial-word pairs to `m, n <= 10`;
+its output at this filing is recorded beside it as `grader_check.out` (its
+`[1]` block prints one clause list character by character, a display slip of
+the script that touches no figure). Each leg runs from anywhere and, run as
+below, writes nothing into the tree (the two legs that import `main.py` by
+path would otherwise write a `__pycache__/` folder, which `.gitignore`
+excludes, beside it); from the repository root, with `M` the author evidence
+(the working-tree copy, byte-identical at this filing to its text of
+2026-09-18T14:25:53Z, and still so on 2026-10-02):
 
 ```sh
 R=collatz/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review
@@ -401,13 +404,13 @@ identical to the report's attack 10) and `grader_check.py` printing the
 figures the grade quotes. The author evidence, run from its own folder with
 `PYTHONDONTWRITEBYTECODE=1 python3 main.py --quick` and
 `python3 main.py --full`, exited 0 in both modes at this filing (4176 and
-20480 cases), as at `4b32b39b7`. No earlier harness exists under
+20480 cases), as on 2026-09-18T14:25:53Z. No earlier harness exists under
 `evidence/verify/`: this folder is the first record retained for L411.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement field and author evidence at `4b32b39b7` under the
-full report contract: restatement, a checklist with every mode and pattern
-(the Collatz-specific 2-adic item included) given a verdict, three
+review of the statement field and author evidence as of 2026-09-18T14:25:53Z
+under the full report contract: restatement, a checklist with every mode and
+pattern (the Collatz-specific 2-adic item included) given a verdict, three
 re-derived weakest steps (the uniform quantifier with the interval lemma
 that reduces TP per pair to a finite orbit check, the trivial-word pairs
 proved, the fence clause and the escape sentence), the strongest attack
@@ -440,7 +443,7 @@ item names `grader_check.py` in this folder in place of its scratch
 subfolder. In `results.txt` the header's scratch folder name is replaced by
 "filed beside this log". No mathematical sentence, count, finding, verdict
 or condition changed. The nine reviewer legs and `grader_check.py` are filed
-unchanged. Not retained: the extraction folder (the subject is
-`git show 4b32b39b7:<path>`) and the grader's scratch copy of the frozen
-`main.py`, byte-identical to the committed file. Reviewer and grader are
-identified by role and model only.
+unchanged. Not retained: the extraction folder (the subject is the named
+paths as they stood on 2026-09-18T14:25:53Z) and the grader's scratch copy
+of the frozen `main.py`, byte-identical to the committed file. Reviewer and
+grader are identified by role and model only.

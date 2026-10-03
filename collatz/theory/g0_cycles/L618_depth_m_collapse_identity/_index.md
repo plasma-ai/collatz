@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T00:58:55Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity
@@ -81,7 +81,7 @@ four-bit margin, the (14,11) wall). Independent 135-pair exact
 re-derivation GREEN, zero exceptions.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L618 size-law
-addendum (batch subject 5, frozen pin 5204a79c) — refuted-as-stated
+addendum (batch subject 5, frozen on 2026-07-31) — refuted-as-stated
 for two independent reasons (the undefined F-cap inventory; the
 proof's consumption of the inadmissibly graded L618(ii) row), with
 the two-sided size law, all 135 exact rows, and every licensed
@@ -123,7 +123,7 @@ upgrade; the fifth-route survival is the re-verification's finding,
 citable as the report's, never a tier. Open acts: the size-law
 addendum is FILED against the repaired statement
 (size_law_addendum.md beside the proof, candidate tier 0); its batch
-non-author audit returned refuted-as-stated (frozen pin 5204a79c; its
+non-author audit returned refuted-as-stated (frozen on 2026-07-31; its
 harness is retained at `evidence/verify/size_law_addendum_audit/` and
 reruns green — see
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:

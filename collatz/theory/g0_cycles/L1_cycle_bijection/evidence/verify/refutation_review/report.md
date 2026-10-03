@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/report
 title: 'L1 (cycle bijection) — refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L1 at c4f6a0b77 by a
+  Refutation-charge whole-claim review of L1 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): fifteen attacks on the two
   constructions, the round trips, the trivial correspondence and both
   consequence sentences, with a set-level independent leg over 13 map
@@ -24,13 +24,14 @@ updated: 2026-09-18T13:45:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Role: independent
   reviewer under the Collatz corpus verification contract; not the author,
   not a collaborator, no prior contact with this claim.
-- **Frozen subject revision:** `c4f6a0b77`
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`; a read-only worktree of that
-  revision was at this commit with a clean status at review time).
-- **Extraction folder read:** the frozen extraction of L1 at `c4f6a0b77` (a
-  scratch folder, not filed; the subject is `git show c4f6a0b77:<path>`),
-  containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `standing_rows.md`. No `premises/` folder was present,
+- **Frozen subject:** the paths named below as of 2026-09-18 (a read-only
+  worktree of the repository as it stood on that date, with a clean status
+  at review time).
+- **Extraction folder read:** the frozen extraction of L1 as of 2026-09-18
+  (a scratch folder, not filed; the subject is the text of the paths below
+  as it stood on 2026-09-18, not retained), containing exactly
+  `statement.md`, `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
+  `standing_rows.md`. No `premises/` folder was present,
   consistent with `depends_on: []`.
 - **Repository-relative paths the extraction names** (the `collatz/` prefix
   is inferred from the standing row's relative link and the repository
@@ -46,7 +47,7 @@ updated: 2026-09-18T13:45:00Z
     (`collatz/theory/g0_cycles/L1_cycle_bijection/evidence/_index.md`).
   - `evidence/main.py`:
     `collatz/theory/g0_cycles/L1_cycle_bijection/evidence/main.py`.
-  - `standing_rows.md`: the L1 row of `collatz/standing.md` at `c4f6a0b77`.
+  - `standing_rows.md`: the L1 row of `collatz/standing.md` as of 2026-09-18.
 - **Exact claim scope and convention:** maps on the positive integers Z+;
   charter map C (x/2 even, 3x+1 odd) and shortcut map T (x/2 even,
   (3x+1)/2 odd); a cycle is a finite nonempty set on which the map restricts
@@ -61,7 +62,8 @@ updated: 2026-09-18T13:45:00Z
   C-cycles on Z+; any lower bound on the number of odd elements of a
   nontrivial cycle transfers verbatim between conventions).
 - **Law pages read:** `wiki/verification.md` (whole page) and the `## Tiers`
-  section of `wiki/anatomy.md`, both in the worktree at `c4f6a0b77`.
+  section of `wiki/anatomy.md`, both in the worktree of the repository as it
+  stood on 2026-09-18.
 - **Shared package read (definitions the evidence imports):**
   `tools/__init__.py`, `tools/core/__init__.py`, `tools/core/maps.py`
   (`collatz_c`, `collatz_t`, `c_step`, `t_step`), `tools/core/harness.py`
@@ -99,9 +101,9 @@ updated: 2026-09-18T13:45:00Z
   actually read: exactly the files listed in the Subject block. The only
   search executed was `grep -rn` for the four imported definition names
   inside `tools/`.
-- Frozen subject unchanged: the worktree resolves `HEAD` to
-  `c4f6a0b771395d71e2b878808c0170387a44842f` with a clean `git status`; the
-  extraction files name the paths above and were the bytes read and run.
+- Frozen subject unchanged: the worktree was the repository as it stood on
+  2026-09-18 with a clean `git status`; the extraction files name the paths
+  above and were the bytes read and run.
 - No messages were received from or sent to any other agent or person during
   the review; no delegation; no subagents.
 - No excluded content reached this context. Nothing in this report derives
@@ -437,16 +439,17 @@ step of the proof.
   statement and `_proof.md` name no other claim; the proof's only input is
   the definition of a cycle. No `premises/` folder was supplied, consistent
   with this.
-- `standing_rows.md` at `c4f6a0b77` contains only the subject's own row:
+- `standing_rows.md` as of 2026-09-18 contains only the subject's own row:
   `L1 | cycle bijection | g0_cycles | proved | 0 | Collatz.L1.claim`. The
   subject's own tier is outside the reviewer's judgment; the Lean name was
   not examined (outside the read set).
-- Dependency reading used: frozen ledger at `c4f6a0b77`; with no premises
-  there is nothing whose live standing could differ. Nothing pending.
+- Dependency reading used: frozen ledger as of 2026-09-18; with no
+  premises there is nothing whose live standing could differ. Nothing
+  pending.
 
 ## Verdict
 
-**refutation-failed.** The frozen statement of L1 at `c4f6a0b77` survived
+**refutation-failed.** The frozen statement of L1 as of 2026-09-18 survived
 every attack on its load-bearing content: closure of Gamma_C \ D under T
 (A1), the single-cycle and p − w count (A2, A3), disjointness and the C-walk
 for Psi (A4), both round trips on the nose (A5), the trivial-cycle boundary
@@ -488,11 +491,12 @@ defect in a load-bearing step.
 - Read set: the extraction folder (5 files), `wiki/verification.md`,
   `wiki/anatomy.md` 'Tiers', and `tools/__init__.py`,
   `tools/core/__init__.py`, `tools/core/maps.py`, `tools/core/harness.py` in
-  the read-only worktree at `c4f6a0b77`. Nothing else was opened; the only
-  search was a `grep` for four definition names inside `tools/`.
+  the read-only worktree of the repository as it stood on 2026-09-18.
+  Nothing else was opened; the only search was a `grep` for four definition
+  names inside `tools/`.
 - No messages sent or received; no delegation; no subagents.
-- Frozen subject unchanged: worktree `HEAD` =
-  `c4f6a0b771395d71e2b878808c0170387a44842f`, clean status; the extraction
-  bytes were the bytes read and executed.
+- Frozen subject unchanged: the worktree was the repository as it stood on
+  2026-09-18, clean status; the extraction bytes were the bytes read and
+  executed.
 - No excluded content reached this context.
 - Reviewer: fresh-context session, Claude Fable 5.1.

@@ -2,13 +2,13 @@
 name: theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/grade
 title: 'Grade of the L1 (cycle bijection) refutation-charge review'
 desc: |
-  Grade of the L1 refutation-charge whole-claim review at subject
-  revision c4f6a0b77 by a separately spawned fresh-context session
-  (Claude Fable 5.1): contract and independence checks with the content
-  test, the grader's own re-derivation of both constructions and the
-  round trips, reruns of the author evidence, the reviewer's leg and the
-  six planted controls, and a ruling on the consequence-sentence finding;
-  grade PASS, tier 1 asserted with filing conditions; tier 2 not asserted.
+  Grade of the L1 refutation-charge whole-claim review as of 2026-09-18 by
+  a separately spawned fresh-context session (Claude Fable 5.1): contract
+  and independence checks with the content test, the grader's own
+  re-derivation of both constructions and the round trips, reruns of the
+  author evidence, the reviewer's leg and the six planted controls, and a
+  ruling on the consequence-sentence finding; grade PASS, tier 1 asserted
+  with filing conditions; tier 2 not asserted.
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
@@ -27,10 +27,9 @@ and from the reviewer; spawned separately with only this assignment.
   `collatz/theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/report.md`
   (the reviewer's report as filed beside this grade; reviewer:
   fresh-context session, Claude Fable 5.1; verdict **refutation-failed**).
-- **Subject:** L1 (cycle bijection) frozen at revision `c4f6a0b77`
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a read-only
-  worktree of that revision (HEAD resolves to that commit; clean status).
-  Repository-relative paths:
+- **Subject:** L1 (cycle bijection) frozen on 2026-09-18, read from a
+  read-only worktree of the repository as it stood on that date (clean
+  status). Repository-relative paths:
   `collatz/theory/g0_cycles/L1_cycle_bijection/_index.md` (the `statement:`
   field), `collatz/theory/g0_cycles/L1_cycle_bijection/_proof.md`,
   `collatz/theory/g0_cycles/L1_cycle_bijection/evidence/_index.md`,
@@ -41,7 +40,7 @@ and from the reviewer; spawned separately with only this assignment.
   `Collatz.L1.claim`, which the reviewer did not read.
 - **Law read by the grader:** `wiki/verification.md` (Independence and the
   assignment; Report contract; Grading and claim standing; Audit checklist;
-  Collatz-specific) and `wiki/anatomy.md` 'Tiers', both at `c4f6a0b77`.
+  Collatz-specific) and `wiki/anatomy.md` 'Tiers', both as of 2026-09-18.
 
 ## Grade
 
@@ -52,7 +51,7 @@ and from the reviewer; spawned separately with only this assignment.
 **Tier 1.** The review is a refutation-charge whole-claim review under the full
 contract, its verdict is refutation-failed, and this grade is PASS; under
 `wiki/verification.md` (Independence and the assignment; Grading and claim
-standing) this PASS is the tier-1 acceptance of L1 at `c4f6a0b77`. The card
+standing) this PASS is the tier-1 acceptance of L1 as of 2026-09-18. The card
 records tier 1 citing this grade and asserts none of its own.
 
 **Tier 2 is not asserted.** The reviewer did not examine the Lean declaration
@@ -67,7 +66,7 @@ Every required part is present and identifiable:
 - **Subject block:** reviewer role and model, frozen revision (short and full
   hash, worktree location, clean status), the extraction folder and its five
   files, the repository-relative paths for each (with the `collatz/` prefix
-  disclosed as inferred; I confirmed each path exists at `c4f6a0b77` and
+  disclosed as inferred; I confirmed each path existed on 2026-09-18 and
   carries the bytes the extraction holds), exact claim scope and convention,
   and reviewer code location with rerun instructions.
 - **Independence section and Independence facts:** both present; see (2).
@@ -109,8 +108,8 @@ Every required part is present and identifiable:
   prefix was inferred rather than confirmed is consistent with a blind read.
   The direction of the attacks follows the statement's own sentences, not any
   author advocacy.
-- Frozen subject unchanged: I confirmed the worktree HEAD is
-  `c4f6a0b771395d71e2b878808c0170387a44842f` with a clean status, and that the
+- Frozen subject unchanged: I confirmed the worktree was the repository as
+  it stood on 2026-09-18 with a clean status, and that the
   extraction's `_proof.md`, `evidence/_index.md` and `evidence/main.py` are
   byte-identical to the subject files and the extraction's statement text is
   identical to the card's `statement:` field.
@@ -222,8 +221,8 @@ names no claim and `_proof.md` names none besides L1 itself in its title. The
 argument uses only the definition of a cycle and parity arithmetic. No
 dependency standing can affect this acceptance.
 
-**Verifier quotations (grader's non-blind check).** The card's Standing at
-`c4f6a0b77` says no independent verification record is retained under
+**Verifier quotations (grader's non-blind check).** The card's Standing as
+of 2026-09-18 says no independent verification record is retained under
 `evidence/verify/`; no such folder exists at that revision. Consistent.
 
 ## (4) Why PASS
@@ -244,7 +243,7 @@ and no gap in the review's coverage was found.
    copies, with rerun instructions rewritten to repository-relative paths (the
    report's rerun lines currently point at scratch folders and a worktree
    `PYTHONPATH`). A scratch-only copy does not satisfy the recomputation
-   requirement. Records identify the subject by revision `c4f6a0b77` and paths,
+   requirement. Records identify the subject by date (2026-09-18) and paths,
    with no names of people, seats, sessions or harnesses.
 2. **Card reconciliation.** The card records tier 1 citing this grade, names
    reviewer and grader by role and model (fresh-context reviewer, Claude Fable

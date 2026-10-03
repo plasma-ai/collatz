@@ -12,9 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This harness audits claim L574 at frozen commit
-`cc80536bce517002b68f5ef7319a0ccdbaa940da`. The independent legs import no
-author module.
+This harness audits claim L574 as of 2026-07-30. The independent legs
+import no author module.
 
 Run the independent mathematical legs:
 

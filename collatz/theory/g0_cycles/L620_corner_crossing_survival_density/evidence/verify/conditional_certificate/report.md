@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/report
 title: "Focused review of L620 part (B): the displacement identity and the conditional crossing certificate"
 desc: |
-  Focused assessment of L620(B) at revision ff6c9f2d: refutation-failed
+  Focused assessment of L620(B) as of 2026-09-12: refutation-failed
   under the stated L2 and L369 assumptions. Exact independent checks,
   threshold witness, read boundary and limitations; no tier asserted.
 tags: []
@@ -23,9 +23,8 @@ law were not examined.
 
 - **Reviewer.** Fable 5.1, in a fresh, isolated review context. The reviewer
   is not L620's author and has not built on L620.
-- **Frozen subject.** Revision `ff6c9f2dc4fef9b086b544c458139bb2a8865095`
-  (tree `af22f900c2d2370ba2e0a9e7566b9289caed084f`), extracted with
-  `git archive` at that revision. Paths:
+- **Frozen subject.** The tree as it stood on 2026-09-12, extracted with
+  `git archive`. Paths:
   `collatz/theory/g0_cycles/L620_corner_crossing_survival_density/`
   (`_index.md`, `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
   `evidence/sigma3_exact.py`, `evidence/bracket_check.py`,
@@ -82,11 +81,11 @@ law were not examined.
   frozen statement frontmatter verbatim. The communication-instruction
   departure is disclosed above.
 - The dependency-standing read used the commissioned channel only:
-  `git rev-parse main` resolved to `ff6c9f2dc4fef9b086b544c458139bb2a8865095`
-  (the pin itself), and `git show <REV>:collatz/lemmas.md` shows L2 proved at
-  tier 2 (`Collatz.L2.claim`), L369 proved at tier 1, L620 proved at tier 0.
-  The frozen and current ledgers are byte-identical. No pending grade is
-  known to this reviewer, so no prospective reading is reported.
+  `main` resolved to the pin itself, the tree as it stood on 2026-09-12, and
+  its `collatz/lemmas.md` shows L2 proved at tier 2 (`Collatz.L2.claim`),
+  L369 proved at tier 1, L620 proved at tier 0. The frozen and current
+  ledgers are byte-identical. No pending grade is known to this reviewer, so
+  no prospective reading is reported.
 
 ## Explicit assumptions
 
@@ -282,7 +281,7 @@ from the pinned revision into a fresh directory:
 
     repo=$(git rev-parse --show-toplevel)
     subject_dir=$(mktemp -d)
-    git -C "$repo" archive ff6c9f2dc4fef9b086b544c458139bb2a8865095 \
+    git -C "$repo" archive <the tree as it stood on 2026-09-12> \
       collatz/theory/g0_cycles/L620_corner_crossing_survival_density \
       collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md \
       collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md \

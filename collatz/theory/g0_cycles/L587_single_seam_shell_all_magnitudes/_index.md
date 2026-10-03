@@ -47,7 +47,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T19:48:53Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes
@@ -65,7 +65,7 @@ counterexample, and the twin/loophole fixtures). Exact integer
 arithmetic, standard library only; exit 0 = both probes green.
 
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L587 dossier
-(batch subject 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
+(batch subject 2, frozen on 2026-07-31) — refuted-as-stated narrowly on
 two dossier surfaces, with the divisibility exclusion and both
 repairs the earlier batch licensed surviving by name; the repair shapes are
 recorded and NOT executed here. No tier is asserted.
@@ -256,8 +256,8 @@ the twin/loophole fixtures).
   the census rerun made index-preserving, the cover docstring made
   honest about its Decimal seeds.
 - [x] Regrade of the repaired dossier ran as a third independent cycle
-  (frozen pin 5204a79c; see the verification record): refuted-as-stated
-  narrowly on two dossier record surfaces
+  (frozen on 2026-07-31; see the verification record):
+  refuted-as-stated narrowly on two dossier record surfaces
   (keeper currentness; the j = 22 sentence), with the divisibility
   exclusion, both repairs the second cycle licensed, and the full
   population surviving by name — no counterexample; not a survival of

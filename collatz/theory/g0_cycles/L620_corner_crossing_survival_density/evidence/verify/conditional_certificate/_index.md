@@ -2,13 +2,13 @@
 name: theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate
 title: "theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate"
 desc: |
-  Focused no-tier assessment of L620(B) at revision ff6c9f2d, with
+  Focused no-tier assessment of L620(B) as of 2026-09-12, with
   exact independent checks, threshold and mutation witnesses, the
   frozen subject by revision and path, and filing provenance.
 tags: []
 sources: []
 created: 2026-09-12T03:11:47Z
-updated: 2026-09-18T08:43:14Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate
@@ -23,13 +23,13 @@ portable frozen-subject reproduction, and wiki metadata.
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/read_set_ruling|read_set_ruling]]: Materiality ruling by a separately spawned fresh-context grader (Claude
 Fable 5.1) on the read-set exposure in the focused no-tier L620(B)
-assessment at ff6c9f2d: the commission froze the whole claim folder, so
-the reviewer received the card's Standing, Roadmap and Next and the
-whole verification_record.md with the batch verification's verdict and
-(B) surviving by name; the content test made leg by leg; ruling
-IMMATERIAL, the record keeping its stated no-tier scope.
+assessment as of 2026-09-12T01:20:11Z: the commission froze the whole
+claim folder, so the reviewer received the card's Standing, Roadmap and
+Next and the whole verification_record.md with the batch verification's
+verdict and (B) surviving by name; the content test made leg by leg;
+ruling IMMATERIAL, the record keeping its stated no-tier scope.
 
-[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/report|report]]: Focused assessment of L620(B) at revision ff6c9f2d: refutation-failed
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/report|report]]: Focused assessment of L620(B) as of 2026-09-12: refutation-failed
 under the stated L2 and L369 assumptions. Exact independent checks,
 threshold witness, read boundary and limitations; no tier asserted.
 
@@ -60,17 +60,16 @@ runs, tested inputs and limitations. Captured outputs document the
 assessment but do not replace rerunning the checks.
 
 [The editorial note](EDITORIAL_NOTE.md) records the filing changes. The
-frozen subject is the committed content at revision
-`ff6c9f2dc4fef9b086b544c458139bb2a8865095` at the paths the report names;
-the operating pages the reviewer read are recorded there as independence
-facts and are not part of the mathematical subject.
+frozen subject is the committed content as of 2026-09-12 at the paths the
+report names; the operating pages the reviewer read are recorded there as
+independence facts and are not part of the mathematical subject.
 
-**Read-set exposure.** The commission froze the whole claim folder at
-revision `ff6c9f2d` rather than a redacted subject, so the reviewer (a
+**Read-set exposure.** The commission froze the whole claim folder as of
+2026-09-12 rather than a redacted subject, so the reviewer (a
 fresh-context session, Claude Fable 5.1) received, beyond the statement,
 proof and evidence, the card's Standing, Roadmap and Next paragraphs and
 the whole `verification_record.md`; those pages carried the account of the
-earlier batch verification at `d4dcc55e` — refuted-as-stated on three
+earlier batch verification as of 2026-07-31 — refuted-as-stated on three
 grounds, with its exact depth-one witness, and "the displacement identity
 and conditional certificate of (B)" surviving by name — and the statement
 that the repair had had no non-author audit. The report discloses the read

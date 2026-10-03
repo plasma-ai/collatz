@@ -1,8 +1,8 @@
 ---
 name: theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement
 desc: |
-  Independent examination of the repaired four-part L620 statement at
-  revision 345444af, with its exact subject paths and runnable keeper legs.
+  Independent examination of the repaired four-part L620 statement as of
+  2026-09-12, with its exact subject paths and runnable keeper legs.
   The report separately refutes a universal Scope gloss and leaves DP
   numerical provenance unverified.
 tags: []
@@ -24,10 +24,10 @@ updated: 2026-09-13T13:21:26Z
 The [examination report](assets/report.md) records a fresh-context attempt
 to refute the repaired four-part statement of
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620, including the explicit threshold H in its conditional crossing certificate]].
-Its exact mathematical subject consists of nine files at revision
-`345444af43d907a6f5046a83cb12d469b1a6ff90`: the L2, L369 and L620 cards and
-proofs, and L620's three author programs, at the paths the report names. The
-examiner's rules and the independence facts are identified in the report.
+Its exact mathematical subject consists of nine files as of 2026-09-12: the
+L2, L369 and L620 cards and proofs, and L620's three author programs, at the
+paths the report names. The examiner's rules and the independence facts are
+identified in the report.
 
 The examiner reports **refutation-failed on (A)-(D)**, including the
 geometric phase law and its depth-three Haar calculation. It separately
@@ -40,9 +40,8 @@ separate record.
 
 ## Exact subject and replay
 
-The frozen subject is the committed content at revision
-`345444af43d907a6f5046a83cb12d469b1a6ff90`, which is in this repository's
-history. The examiner also read the seven repository instruction files at
+The frozen subject is the committed content as of 2026-09-12. The
+examiner also read the seven repository instruction files at
 that revision (`AGENTS.md`, `README.md`, `campaign/AGENTS.md`,
 `campaign/guides/verification.md`, `wiki/anatomy.md`,
 `wiki/approach_vetting.md`, `wiki/verification.md`). They are operating

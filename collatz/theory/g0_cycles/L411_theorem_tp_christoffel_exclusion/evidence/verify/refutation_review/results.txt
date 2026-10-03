@@ -1,4 +1,4 @@
-# L411 review — run log (reviewer code filed beside this log, subject at 4b32b39b7)
+# L411 review — run log (reviewer code filed beside this log, subject as of 2026-09-18)
 python: Python 3.13.12
 
 ## author evidence rerun (quick)

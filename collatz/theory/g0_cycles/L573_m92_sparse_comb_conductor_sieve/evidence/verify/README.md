@@ -12,9 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This harness independently audits frozen commit
-`cc80536bce517002b68f5ef7319a0ccdbaa940da`, claim L573. It imports no author
-code in its independent legs.
+This harness independently audits the frozen tree of 2026-07-30, claim
+L573. It imports no author code in its independent legs.
 
 Run the real independent legs:
 

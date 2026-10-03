@@ -12,8 +12,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This harness audits the repaired L575 statement frozen at commit
-`cc80536bce517002b68f5ef7319a0ccdbaa940da`.
+This harness audits the repaired L575 statement frozen on 2026-07-30T03:05:19Z.
 
 Run from the repository root:
 
@@ -52,6 +51,6 @@ mode corrects that sentence in an in-memory fixture and confirms that the attack
 then stops firing.
 
 The author-rerun leg expects exactly 27 PASS rows at its frozen revision.
-The separate `corner_rescope/` harness audits revision
-`42d65f4366d45736499f7c469a453643ab532b87`, which includes the planted 4c
-regression and therefore has 28 PASS rows. These are distinct audited inputs.
+The separate `corner_rescope/` harness audits the revision of
+2026-07-30T13:18:49Z, which includes the planted 4c regression and therefore
+has 28 PASS rows. These are distinct audited inputs.

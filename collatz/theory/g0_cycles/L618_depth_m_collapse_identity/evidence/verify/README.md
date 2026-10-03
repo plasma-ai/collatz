@@ -12,9 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This harness audits claim L618 at frozen commit
-`cc80536bce517002b68f5ef7319a0ccdbaa940da`. The independent mathematical legs
-import no author code.
+This harness audits claim L618 as of 2026-07-30T03:05:19Z. The independent
+mathematical legs import no author code.
 
 Run all real legs, including a fresh reproduction of the frozen author evidence:
 
@@ -56,9 +55,9 @@ All loops have fixed input bounds. Standard library only; typical runtime is
 under three minutes, dominated by 91 exact Stein-gcd comparisons and the
 16.8-million-bit `j=14` construction.
 
-The surface attack grades frozen revision `cc80536b`, where L337 is a
-declared load-bearing tier-0 import and `depends_on` omits L372. It must
-continue to detect those defects in that revision. The separate
-`corner_rescope/` harness audits the revised dossier at
-`42d65f4366d45736499f7c469a453643ab532b87`, with N2/N6 proved locally and
-`depends_on: [L372, L375]`. This instrument does not grade that revision.
+The surface attack grades the frozen revision of 2026-07-30T03:05:19Z,
+where L337 is a declared load-bearing tier-0 import and `depends_on`
+omits L372. It must continue to detect those defects in that revision.
+The separate `corner_rescope/` harness audits the revised dossier as of
+2026-07-30T13:18:49Z, with N2/N6 proved locally and `depends_on: [L372,
+L375]`. This instrument does not grade that revision.

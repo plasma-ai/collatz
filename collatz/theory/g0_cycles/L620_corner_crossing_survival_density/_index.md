@@ -104,23 +104,23 @@ is asserted; L620 remains tier 0.
 ***
 
 **Tier 0, author-recorded — no tier is asserted. The page has had one
-non-author adversarial pass (the batch fresh-context verification at
-frozen subject `d4dcc55e`: refuted-as-stated on three grounds, surviving
-fragments by name — see Standing); the statement above is the
+non-author adversarial pass (the batch fresh-context verification at the
+frozen subject of 2026-07-31: refuted-as-stated on three grounds,
+surviving fragments by name — see Standing); the statement above is the
 author-executed repair, which two later examiner reports have read
 without an accepted grade — see Examiner records.**
 
 **Examiner records.** Two retained reports read the repaired statement;
 neither is a grade, and neither moves the row from tier 0. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/_index|focused
-L620(B) assessment]] at revision `ff6c9f2d` reports refutation-failed for
-(B) under the stated L2 and L369 assumptions; it does not examine (A),
-(C), (D), the Haar law or the consumers, and its editorial note discloses
-a status-only instruction departure that returned an empty table and
-exposed no message content. The
+L620(B) assessment]] as of 2026-09-12T01:20:11Z reports refutation-failed
+for (B) under the stated L2 and L369 assumptions; it does not examine
+(A), (C), (D), the Haar law or the consumers, and its editorial note
+discloses a status-only instruction departure that returned an empty
+table and exposed no message content. The
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/_index|whole-statement
-examination]] at revision `345444af` reports refutation-failed for the
-frontmatter clauses (A)–(D), refuted-as-stated for the proof page's
+examination]] as of 2026-09-12T05:41:45Z reports refutation-failed for
+the frontmatter clauses (A)–(D), refuted-as-stated for the proof page's
 universal Scope gloss (a 2-adic phase whose alpha never exceeds `16/33`),
 and unverified for Lemma E's DP provenance. Both are examiner reports
 with mixed scope findings; a whole-row standing decision still needs
@@ -227,8 +227,8 @@ must exit 1. Expected terminal line `RESULT: PASS (20/20 checks)`.
 
 **Standing.** Tier 0, author-recorded. The
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|batch fresh-context verification]]
-(its report of record with the L620 keeper leg; frozen subject at revision
-`d4dcc55e`) returned REFUTED-AS-STATED on three exact grounds — the
+(its report of record with the L620 keeper leg; frozen subject as of
+2026-07-31) returned REFUTED-AS-STATED on three exact grounds — the
 universal bounded-depth corner threshold corollary fails on a
 positive-mass depth-one Haar cylinder (`r = 2`, `E = K − 3`,
 `alpha_1 ∈ (1,2)` with `P_1 − Nq^2 < 0`; part (D)'s old "exact density"
@@ -243,11 +243,11 @@ band-population and census-growth laws all surviving by name. The
 statement above is the repaired form executing that verdict (threshold
 event retained in (D), certified brackets, safe width); the repair is
 author-executed and the row remains tier 0. The focused L620(B)
-assessment at `ff6c9f2d` was commissioned from the whole claim folder,
-so its reviewer (a fresh-context session, Claude Fable 5.1) received
-this Standing paragraph, the Roadmap and `verification_record.md` with
-their account of the batch verification and of (B) surviving by name; a
-separately spawned fresh-context grader (Claude Fable 5.1) weighed that
+assessment as of 2026-09-12T01:20:11Z was commissioned from the whole
+claim folder, so its reviewer (a fresh-context session, Claude Fable 5.1)
+received this Standing paragraph, the Roadmap and `verification_record.md`
+with their account of the batch verification and of (B) surviving by name;
+a separately spawned fresh-context grader (Claude Fable 5.1) weighed that
 exposure and ruled it IMMATERIAL — every attack, witness and finding
 traces to the frozen statement, proof, author code and the reviewer's
 own derivations — and the record stays what it was, a no-tier focused
@@ -299,12 +299,13 @@ re-adjudicated by these edits, and the row stays at tier 0.
   (`evidence/sigma3_exact.py`), Lemma E's depth-3 bound cross-checked against
   it, depth-3 Haar-law comparisons recorded.
 - [x] Non-author audit executed (the batch fresh-context verification at
-  frozen subject `d4dcc55e`: REFUTED-AS-STATED on the three grounds named
-  in Standing; surviving fragments by name) and the statement repaired at
-  the owner's pen — threshold event retained in (D), `sigma_1`/`sigma_2`
-  re-presented as certified brackets with lawful truncated displays, width
-  annotation replaced by the exact `5/2^51` allowance;
-  `evidence/bracket_check.py` added as the brackets' real-enumeration leg.
+  the frozen subject of 2026-07-31: REFUTED-AS-STATED on the three grounds
+  named in Standing; surviving fragments by name) and the statement
+  repaired at the owner's pen — threshold event retained in (D),
+  `sigma_1`/`sigma_2` re-presented as certified brackets with lawful
+  truncated displays, width annotation replaced by the exact `5/2^51`
+  allowance; `evidence/bracket_check.py` added as the brackets'
+  real-enumeration leg.
 - [x] One finite-band certificate count at r = 20 and depth two,
   with uniform H_2 and exact endpoints, is retained in L718 at tier 0.
   This is a finite integer count, distinct from the Haar mass `1-tau_2`.
@@ -325,12 +326,13 @@ re-adjudicated by these edits, and the row stays at tier 0.
   matched by Monte Carlo but not proved).
 - [ ] A whole-row standing decision on the repaired statement. The earlier
   verdict does not cover it; the two later examiner reports (the focused
-  L620(B) assessment at `ff6c9f2d`, the whole-statement examination at
-  `345444af`) return mixed scope findings — refutation-failed for (A)–(D)
-  and for (B) under the stated assumptions, refuted-as-stated for the
-  proof page's universal Scope gloss, unverified for Lemma E's DP
-  provenance — and no accepted grade. Reconciling those scopes with the
-  card is the open step; L620 stays tier 0 until it is taken.
+  L620(B) assessment as of 2026-09-12T01:20:11Z, the whole-statement
+  examination as of 2026-09-12T05:41:45Z) return mixed scope findings —
+  refutation-failed for (A)–(D) and for (B) under the stated assumptions,
+  refuted-as-stated for the proof page's universal Scope gloss, unverified
+  for Lemma E's DP provenance — and no accepted grade. Reconciling those
+  scopes with the card is the open step; L620 stays tier 0 until it is
+  taken.
 
 **Next:**
 

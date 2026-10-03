@@ -1,8 +1,8 @@
 ---
 name: theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L2 at 01e88d5a0
-  from a frozen extraction: the reviewer's report (verdict
+  Independent refutation-charge whole-claim review of L2 as of
+  2026-09-18 from a frozen extraction: the reviewer's report (verdict
   refutation-failed; four findings, none a counterexample or an unproved
   load-bearing step) with an independent leg and seven planted controls,
   the grader's spot-check, and the separate grader's grade (PASS; tier 1
@@ -11,18 +11,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T11:30:00Z
-updated: 2026-09-18T11:30:00Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review
 
 [[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/grade|grade]]: Grade of the L2 refutation-charge whole-claim review at subject
-revision 01e88d5a0 by a separately spawned fresh-context session
-(Claude Fable 5.1): contract and independence checks, reruns of the
-author evidence, the reviewer's leg and the planted controls, and the
-grader's own third-route re-derivations (matrix-product composite,
+[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/grade|grade]]: Grade of the L2 refutation-charge whole-claim review as of 2026-09-18
+by a separately spawned fresh-context session (Claude Fable 5.1):
+contract and independence checks, reruns of the author evidence, the
+reviewer's leg and the planted controls, and the grader's own
+third-route re-derivations (matrix-product composite,
 exchange argument for (c)); grade PASS, verdict refutation-failed
 confirmed, tier 1 asserted with filing conditions; tier 2 declined.
 
@@ -35,14 +35,14 @@ confirmed, tier 1 asserted with filing conditions; tier 2 declined.
 [[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/independent_leg.py|independent_leg.py]]: ...
 
 [[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/mutations/_index|mutations/]]: The seven planted controls of the L2 review (report attack 11): one-line
-edits of the frozen evidence/main.py at 01e88d5a0, each filed as a
+edits of the frozen evidence/main.py as of 2026-09-18, each filed as a
 unified diff with its rerun transcript at filing -- rho 1-indexed, the
 (c) upper bound loosened, rotation to the maximum, reversed word in the
 realizer scan, fixture check k >= 1 weakened to k >= 0, off-by-one in the
 formal orbit formula, lower-sharpness set swapped; six fail the check the
 report names and exit 1, the weakening stays green (Finding 3).
 
-[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L2 at 01e88d5a0 by a
+[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L2 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): eleven attacks on the cycle
 equation, its four consequences and the closing sentence, with an
 independent leg (cycles by integer enumeration, extremizer sets by
@@ -52,8 +52,7 @@ or an unproved load-bearing step; verdict refutation-failed.
 
 ***
 
-**Subject.** L2 at revision `01e88d5a0`
-(`01e88d5a0095d98557da460abc3b43cf79eda510`), read from a frozen extraction
+**Subject.** L2 as of 2026-09-18, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md`
 (status proved, tier 0, `depends_on: []`; the statement field carries its
@@ -112,22 +111,22 @@ checks") and L5 (a forward pointer inside the (e) caveat) classified from
 the frozen bytes as pointers, not premises. The grader (separately spawned
 fresh-context session, Claude Fable 5.1; `grade.md`) found every contract
 part present and the independence record clean, diffed the extraction
-against the worktree at `01e88d5a0` (no differences), reran the author
-evidence (17 checks, exit 0, both modes), the reviewer's leg (nine checks,
-exit 0, 137 s) and the mutations m1, m2 and m5 (matching the report and
-confirming Finding 3), re-derived the load-bearing steps by a third route
-(the affine composite as an explicit integer matrix product on all 47
-periodic (x, n) pairs with n <= 12 and |x| <= 3000; an adjacent-swap
-exchange argument for (c) verified exhaustively for n <= 11; (d) on the
-periodic points of T^n; the 2-adic descent; `grader_check.py`, exit 0,
-136 s), re-mapped the restatement clause by clause against the frozen
-statement field, checked each of the four findings, and confirmed the
-dependency classification; it recorded **PASS**. Tier asserted: 1. Under
-the tier law and the verification contract, this PASS on a
-refutation-charge whole-claim review with verdict refutation-failed is the
-tier-1 acceptance of L2 at `01e88d5a0`. Tier 2 declined: no whole-statement
-fidelity audit of `Collatz.L2.claim` was commissioned or performed, and the
-grade says nothing about Lean fidelity.
+against the worktree of the repository as it stood on 2026-09-18 (no
+differences), reran the author evidence (17 checks, exit 0, both modes),
+the reviewer's leg (nine checks, exit 0, 137 s) and the mutations m1, m2
+and m5 (matching the report and confirming Finding 3), re-derived the
+load-bearing steps by a third route (the affine composite as an explicit
+integer matrix product on all 47 periodic (x, n) pairs with n <= 12 and |x|
+<= 3000; an adjacent-swap exchange argument for (c) verified exhaustively
+for n <= 11; (d) on the periodic points of T^n; the 2-adic descent;
+`grader_check.py`, exit 0, 136 s), re-mapped the restatement clause by
+clause against the frozen statement field, checked each of the four
+findings, and confirmed the dependency classification; it recorded
+**PASS**. Tier asserted: 1. Under the tier law and the verification
+contract, this PASS on a refutation-charge whole-claim review with verdict
+refutation-failed is the tier-1 acceptance of L2 as of 2026-09-18. Tier 2
+declined: no whole-statement fidelity audit of `Collatz.L2.claim` was
+commissioned or performed, and the grade says nothing about Lean fidelity.
 
 **Independence.** The reviewer read the extraction, the two law pages and
 the named `tools/` files and nothing else: not the card body beyond the
@@ -146,7 +145,7 @@ report that could only have come from excluded material: the Lean name
 `_proof.md`, the count of 47 realizers at length <= 12 is the `--quick`
 output, and the negative even minima are computed. Independence is met.
 
-**Dependency rows.** At `01e88d5a0` (the reviewer's and the grader's
+**Dependency rows.** As of 2026-09-18 (the reviewer's and the grader's
 reading) `collatz/standing.md` read L2 proved, tier 0, `Collatz.L2.claim`;
 `depends_on: []`; the extraction held no premise rows. The two claims the
 proof names, L3 (proved, tier 2, `Collatz.L3.claim`) and L5 (proved,
@@ -161,14 +160,16 @@ own row to tier 1.
 
 **Standing.** The grade's PASS is the tier-1 acceptance in force,
 self-contained: it is conditioned on no other claim's tier.
-`git diff 01e88d5a0 --` over
+At this filing
 `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md`,
-`evidence/_index.md` and `evidence/main.py` is empty at this filing, and
-the card's `statement:` field is byte-identical to its text at
-`01e88d5a0` (the card's front matter differs in `tier:` and `updated:`,
-its body from Standing onward; `evidence/_index.md` differs at the landing
-only by its generated `verify/` link row and `updated:` stamp; the
-statement field is the subject, the body is not). The report's and the
+`evidence/_index.md` and `evidence/main.py` were byte-identical to their
+text of 2026-09-18, and the card's `statement:` field is byte-identical to
+its text of that date (the card's front matter differs in `tier:` and
+`updated:`, its body from Standing onward; `evidence/_index.md` differs at
+the landing only by its generated `verify/` link row and `updated:` stamp;
+the statement field is the subject, the body is not); on 2026-10-02
+`_proof.md`, `evidence/main.py` and the statement field were still
+byte-identical to that text. The report's and the
 grade's mathematical content is unchanged; the filing edits are the path
 maintenance disclosed below. The acceptance is recorded here at filing by
 the integrator, distinct from the author, the reviewer and the grader,
@@ -176,8 +177,8 @@ against the ledger regenerated at this landing; the author records nothing.
 The card records tier 1 citing `grade.md`, asserts no tier of its own, and
 this filing supplies none. The grade's four conditions are met as follows:
 the reviewer's leg, the seven mutations, the report and the grade are filed
-here, the grader's spot-check beside them, identified by revision
-`01e88d5a0` and the paths above (condition 1); the card names the reviewer
+here, the grader's spot-check beside them, identified by date (2026-09-18)
+and the paths above (condition 1); the card names the reviewer
 and the grader by role and model only and writes the verdict word in full
 (condition 2); no reviewed byte was changed, and the card's standing line
 says the current text is the reviewed text, with Findings 1-4 recorded as
@@ -227,14 +228,14 @@ the transcripts of their reruns at this filing; `mutations/_index.md` gives
 the reconstruction line and the check each control makes fail.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `01e88d5a0` under the
-full contract, on a read set that excluded the card body, every research
-page, every prior report and grade and every `evidence/verify/` folder
-(this card had none). The Lean declaration `Collatz.L2.claim` named in the
-standing row was outside the review's read set: no fidelity judgment is
-made, and tier 2 needs a separate whole-statement fidelity audit under the
-contract with the non-author clean-checkout Lean gate at promotion. L3's
-and L5's proofs are not reviewed here; neither is consumed. The
+review of the statement, proof and author evidence as of 2026-09-18 under
+the full contract, on a read set that excluded the card body, every
+research page, every prior report and grade and every `evidence/verify/`
+folder (this card had none). The Lean declaration `Collatz.L2.claim` named
+in the standing row was outside the review's read set: no fidelity judgment
+is made, and tier 2 needs a separate whole-statement fidelity audit under
+the contract with the non-author clean-checkout Lean gate at promotion.
+L3's and L5's proofs are not reviewed here; neither is consumed. The
 computations are finite (cycles enumerated for 0 < |x| <= 100000, (c) for
 n <= 14, the remark's set equality for n <= 12) and the general case rests
 on the re-derived proofs. The review's Findings 1, 2 and 4 are recorded on
@@ -246,28 +247,28 @@ subject needing its own review.
 texts with wiki front matter prepended. Inside the report, paths outside the
 repository change and one filing pointer is added, nothing else: the review
 worktree and the extraction folder are named neutrally ("a read-only worktree of
-that revision"; "the frozen extraction of L2 at `01e88d5a0`"), the code-location
-item names `independent_leg.py` beside the report in place of the scratch code
-folder and, for the mutations, says "scratch copies of the harness at review
-time" in place of their scratch folder and adds that they are filed as unified
-diffs under `mutations/` beside the report, the two rerun lines name the frozen
-worktree's root and its `tools/` in place of their paths, and the independence
-section and the independence facts say "a scratch folder outside the repository"
-in place of the scratch folder the review wrote to; the limitation calling the
-leg scratch describes review time and stands. Inside the grade, the
-report-graded item names the filed `report.md` by repository path, the
-author-evidence rerun paragraph names the frozen worktree's root in place of its
-path, the independence paragraph names the scratch folder neutrally, and the
-reviewer's leg and the grader's script are named without their scratch-folder
-prefixes in the rerun and re-derivation paragraphs; the grader's first condition
-still names the scratch layout it instructed the integrator to copy from, and is
-met as this page describes. No mathematical sentence, count, finding, verdict or
-condition changed. `independent_leg.py` and `grader_check.py` contained no
-machine-local path and are filed unchanged. The planted controls are filed as
-diffs of the reviewer's copies against the frozen evidence rather than as full
-copies of the harness; each diff was checked at this filing to reconstruct the
-reviewer's copy byte for byte; the report's code-location item says so, and the
-report otherwise describes them as the reviewer ran them, as copies of the
-harness. The transcripts filed beside the legs and the controls are the reruns
-at this filing, as the Legs paragraph says. Reviewer and grader are identified
-by role and model only.
+the repository as it stood on that date"; "the frozen extraction of L2 as of
+2026-09-18"), the code-location item names `independent_leg.py` beside the
+report in place of the scratch code folder and, for the mutations, says "scratch
+copies of the harness at review time" in place of their scratch folder and adds
+that they are filed as unified diffs under `mutations/` beside the report, the
+two rerun lines name the frozen worktree's root and its `tools/` in place of
+their paths, and the independence section and the independence facts say "a
+scratch folder outside the repository" in place of the scratch folder the review
+wrote to; the limitation calling the leg scratch describes review time and
+stands. Inside the grade, the report-graded item names the filed `report.md` by
+repository path, the author-evidence rerun paragraph names the frozen worktree's
+root in place of its path, the independence paragraph names the scratch folder
+neutrally, and the reviewer's leg and the grader's script are named without
+their scratch-folder prefixes in the rerun and re-derivation paragraphs; the
+grader's first condition still names the scratch layout it instructed the
+integrator to copy from, and is met as this page describes. No mathematical
+sentence, count, finding, verdict or condition changed. `independent_leg.py` and
+`grader_check.py` contained no machine-local path and are filed unchanged. The
+planted controls are filed as diffs of the reviewer's copies against the frozen
+evidence rather than as full copies of the harness; each diff was checked at
+this filing to reconstruct the reviewer's copy byte for byte; the report's
+code-location item says so, and the report otherwise describes them as the
+reviewer ran them, as copies of the harness. The transcripts filed beside the
+legs and the controls are the reruns at this filing, as the Legs paragraph says.
+Reviewer and grader are identified by role and model only.

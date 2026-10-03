@@ -13,7 +13,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Run all commands from the repository root.  Every frozen read is extracted from
-commit `42d65f4366d45736499f7c469a453643ab532b87` with `git archive`; no
+the tree as it stood on 2026-07-30T13:18:49Z with `git archive`; no
 author working-tree byte is read.
 
 ## Independent mathematical battery
@@ -94,13 +94,13 @@ success marker; both must be rejected.
 
 ```sh
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
-  --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a
+  --repo-root . --parent-branch <the parent commit of 2026-07-30T13:44:31Z>
 python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
-  --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a --controls
+  --repo-root . --parent-branch <the parent commit of 2026-07-30T13:44:31Z> --controls
 ```
 
 The commands replay the dependency assessment against the recorded ledger at
-`88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`; no private
+`math/lemmas.md` as it stood on 2026-07-30T13:44:31Z; no private
 branch is required. The original audit read the then-current author ledger.
 The real attack exits zero only when it exhibits both part-(e) failures—L575
 below tier 1 in that ledger and subject 1 not passing this batch. Its control

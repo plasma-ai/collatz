@@ -2,22 +2,22 @@
 name: theory/g0_cycles/L1_cycle_bijection/evidence/verify
 desc: |
   Independent verification records for L1: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed on
+  holds the fresh-context refutation-charge whole-claim review as of
+  2026-09-18 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable set-level leg and six planted
   controls, and the grade (PASS; tier 1 asserted, the acceptance L1's tier 1
   cites; tier 2 not asserted) -- the record the card's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-09-18T13:45:00Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L1_cycle_bijection/evidence/verify
 
 [[theory/g0_cycles/L1_cycle_bijection/evidence/_index|..]]
 
-[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L1 at c4f6a0b77
+[[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L1 as of 2026-09-18
 from a frozen extraction: the reviewer's report (verdict
 refutation-failed; four findings, none a counterexample or a defect in a
 load-bearing step) with a set-level independent leg and six planted
@@ -29,9 +29,9 @@ sessions named by role and model, with the outputs captured at filing.
 
 One record is retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
-statement, proof and evidence as they stood at `c4f6a0b77` (verdict
+statement, proof and evidence as they stood on 2026-09-18 (verdict
 refutation-failed; grade PASS with tier 1 asserted), whose filing page names
-the subject revision and paths, quotes the verdict and the grade, identifies
+the subject by date and paths, quotes the verdict and the grade, identifies
 the reviewer and the grader by role and model, records the dependency rows as
 read at review and grading and as live at filing, gives the rerun line of
 each leg and of each planted control, and discloses the filing edits. The

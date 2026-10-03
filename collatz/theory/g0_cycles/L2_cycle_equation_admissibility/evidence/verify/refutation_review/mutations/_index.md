@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/mutations
 desc: |
   The seven planted controls of the L2 review (report attack 11): one-line
-  edits of the frozen evidence/main.py at 01e88d5a0, each filed as a
+  edits of the frozen evidence/main.py as of 2026-09-18, each filed as a
   unified diff with its rerun transcript at filing -- rho 1-indexed, the
   (c) upper bound loosened, rotation to the maximum, reversed word in the
   realizer scan, fixture check k >= 1 weakened to k >= 0, off-by-one in the
@@ -50,7 +50,7 @@ updated: 2026-09-18T11:30:00Z
 
 The seven planted controls are the reviewer's (report attack 11; grade
 section 3): one-line edits of the author evidence `evidence/main.py` as
-frozen at `01e88d5a0`, each run in full mode with the repository root on
+frozen on 2026-09-18, each run in full mode with the repository root on
 `PYTHONPATH`. Each `.patch` is the unified diff of the reviewer's copy
 against the frozen file, so that the control is reconstructed rather than
 stored as a second copy of the harness; at this filing each diff was applied
@@ -59,10 +59,11 @@ copy. Each `.out` is the transcript of the reconstructed control's rerun at
 this filing in full mode (the reviewer's transcripts were not supplied with
 the record; the report and the grade record the same exit codes and failing
 checks). The frozen `evidence/main.py` is unchanged at this filing
-(`git diff 01e88d5a0 -- <path>` empty), so a patch applies to the current
-file as well. To reconstruct and run one control, from a scratch directory
-with the repository root as `$ROOT` (the harness imports the shared
-`tools` package, which the repository's environment supplies):
+(byte-identical to its text of 2026-09-18, and still so on 2026-10-02), so
+a patch applies to the current file as well. To reconstruct and run one
+control, from a scratch directory with the repository root as `$ROOT` (the
+harness imports the shared `tools` package, which the repository's
+environment supplies):
 
 ```sh
 git -C "$ROOT" show 01e88d5a0:collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py > main.py

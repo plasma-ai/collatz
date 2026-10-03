@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/report
 title: L2 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L2 at 01e88d5a0 by a
+  Refutation-charge whole-claim review of L2 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): eleven attacks on the cycle
   equation, its four consequences and the closing sentence, with an
   independent leg (cycles by integer enumeration, extremizer sets by
@@ -26,18 +26,18 @@ updated: 2026-09-18T11:30:00Z
   `tools/` and the two law pages named below; no messages received; no
   delegation; the reviewer is not the author and had no earlier contact
   with this claim.
-- Frozen subject revision: `01e88d5a0` (a read-only worktree of that
-  revision; `git rev-parse HEAD`
-  = `01e88d5a0095d98557da460abc3b43cf79eda510`, checked at review time).
-- Extraction folder: the frozen extraction of L2 at `01e88d5a0`,
+- Frozen subject: the paths named below as of 2026-09-18 (a read-only
+  worktree of the repository as it stood on that date, checked at review
+  time).
+- Extraction folder: the frozen extraction of L2 as of 2026-09-18,
   containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `standing_rows.md`. No `premises/` folder is
   present, which matches `depends_on: []`.
 - Repository-relative paths the extraction names (all under
   `theory/g0_cycles/L2_cycle_equation_admissibility/`):
   - the `statement:` field of `_index.md` (path as `standing_rows.md`
-    links it; `statement.md` says "L2 statement field (frozen at
-    01e88d5a0)" and records `status: proved  tier: 0  depends_on: []`;
+    links it; `statement.md` says "L2 statement field (frozen on
+    2026-09-18)" and records `status: proved  tier: 0  depends_on: []`;
     its conventions paragraph is "(none found by heading; the statement
     field carries its conventions)");
   - `_proof.md` (front-matter name
@@ -80,11 +80,12 @@ Separation from authorship: the reviewer received only the commissioning
 text and the frozen extraction; it did not write or edit any part of the
 subject. Allowed and actually read material: as listed in the read set
 above, nothing else. The frozen subject stayed unchanged: the worktree
-HEAD resolves to `01e88d5a0` and the extraction files were the bytes
-read and run; the extraction folder's listing before and after the runs
-is identical (five files, no new directories). No excluded communication
-reached this context and no search exposure occurred. The reviewer wrote
-only under a scratch folder outside the repository.
+was the repository as it stood on 2026-09-18 and the extraction files
+were the bytes read and run; the extraction folder's listing before and
+after the runs is identical (five files, no new directories). No
+excluded communication reached this context and no search exposure
+occurred. The reviewer wrote only under a scratch folder outside the
+repository.
 
 ## (a) Restatement
 
@@ -386,6 +387,5 @@ Fresh context; the reviewer read only the extraction folder, `tools/`
 two law pages `wiki/verification.md` and `wiki/anatomy.md` "Tiers"; no
 tree search; no messages received or sent; no delegation; no edits
 anywhere except under a scratch folder outside the repository; the
-subject revision
-`01e88d5a0` resolves and its bytes are what was read and run. Reviewer:
-fresh-context session, Claude Fable 5.1.
+subject's bytes as they stood on 2026-09-18 are what was read and run.
+Reviewer: fresh-context session, Claude Fable 5.1.

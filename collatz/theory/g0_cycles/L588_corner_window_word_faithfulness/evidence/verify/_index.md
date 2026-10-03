@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T09:45:00Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify
@@ -25,7 +25,7 @@ updated: 2026-09-17T18:00:24Z
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/frame_scope.py|frame_scope.py]]: ...
 
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/_index|repaired_dossier_regrade/]]: Independent harness retained for the regrade of the repaired L588
-dossier at frozen revision 5204a79c: author rerun, adopted keeper
+dossier as of 2026-07-31: author rerun, adopted keeper
 census, four page-coupled audits against the preceding review's
 repair requirements, base-to-frozen repair-scope check, disjoint
 word-first reproduction, six planted controls; reruns green from a

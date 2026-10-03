@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit
 desc: |
   Independent harness retained for the audit of the repaired L618
-  size-law addendum at frozen revision 5204a79c: author probe rerun
+  size-law addendum as of 2026-07-31T06:43:51Z: author probe rerun
   under CPU and alarm bounds, manifest and receipt audits, page and
   dependency audits against the preceding review's repair
   requirements, disjoint 135-pair reconstruction, six planted
@@ -11,14 +11,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T17:09:26Z
-updated: 2026-09-17T17:09:26Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/README|README]]: Rerun instructions and leg inventory for the independent audit harness retained for the repaired L618 size-law addendum at frozen revision 5204a79c -- author probe rerun under CPU and alarm bounds, manifest and receipt audits, page and dependency audits against the preceding review's repair requirements, disjoint 135-pair reconstruction, six planted controls.
+[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/README|README]]: Rerun instructions and leg inventory for the independent audit harness retained for the repaired L618 size-law addendum as of 2026-07-31T06:43:51Z -- author probe rerun under CPU and alarm bounds, manifest and receipt audits, page and dependency audits against the preceding review's repair requirements, disjoint 135-pair reconstruction, six planted controls.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/author_reproduction.py|author_reproduction.py]]: ...
 
@@ -38,26 +38,25 @@ The independent harness whose verdict the claim's
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification record]]
 carries: the audit of the repaired
 [[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]
-dossier at frozen revision `5204a79cc259b282121763f233f2bc7486dde708`,
-judged against the repair requirements of the preceding independent
-review. `run.sh` extracts the frozen claim tree and ledger with
-`git archive`, reruns the author probe under explicit CPU and alarm
-bounds and compares its fresh receipts with the committed payload
-(`author_reproduction.py`), checks the receipt manifest
-(`manifest_audit.py`), audits the addendum page's arithmetic and repair
-surfaces (`page_audit.py`), classifies the page's explicit L618(ii)
-premise in the frozen and verdict-time ledgers (`dependency_audit.py`),
-reconstructs all 135 pairs by a route importing no target module
-(`disjoint_recompute.py`), and demonstrates six planted controls that
-must fail. Exit 0 with terminal line
+dossier as of 2026-07-31T06:43:51Z, judged against the repair
+requirements of the preceding independent review. `run.sh` extracts the
+frozen claim tree and ledger with `git archive`, reruns the author
+probe under explicit CPU and alarm bounds and compares its fresh
+receipts with the committed payload (`author_reproduction.py`), checks
+the receipt manifest (`manifest_audit.py`), audits the addendum page's
+arithmetic and repair surfaces (`page_audit.py`), classifies the page's
+explicit L618(ii) premise in the frozen and verdict-time ledgers
+(`dependency_audit.py`), reconstructs all 135 pairs by a route
+importing no target module (`disjoint_recompute.py`), and demonstrates
+six planted controls that must fail. Exit 0 with terminal line
 `AUDIT_RESULT PASS (verdict witness reproduced: refuted-as-stated)`
 means the verdict witness was reproduced; README carries the rerun
 contract. The verdict rides the addendum, never the L618 identity
 package.
 
-**Provenance and repairs.** The seven files were recovered from commit
-`69a4ef381c8c1d79ea82f221a644ba4ffbde77bc`, where they were the
-reviewer's tracked `harness/lot5_l618_size_law/` directory (`README.md`,
+**Provenance and repairs.** The seven files were recovered from the tree
+as it stood on 2026-09-05, where they were the reviewer's tracked
+`harness/lot5_l618_size_law/` directory (`README.md`,
 `run.sh`, `author_reproduction.py`, `dependency_audit.py`,
 `disjoint_recompute.py`, `manifest_audit.py`, `page_audit.py`); the
 commit after it removed the reviewer's runtime tree from the repository.
@@ -76,10 +75,9 @@ differences, visible in version control against that commit:
   excerpt `assets/repair_requirements.md` (the `git archive` of the
   frozen revision now extracts the claim tree and `math/lemmas.md`
   alone); the verdict-time ledger, read from the reviewer's moving
-  branch, is read from the commit that filed the verdict,
-  `39937d817239b675d1ca8ba9167f4c4d9bf1d80b:math/lemmas.md` (its L618 row
-  is `proved` at tier 0, as the record states); the runtime-tree
-  variable is dropped.
+  branch, is read from `math/lemmas.md` as it stood at the verdict's
+  filing on 2026-07-31T10:19:04Z (its L618 row is `proved` at tier 0, as
+  the record states); the runtime-tree variable is dropped.
 - Vocabulary: the runner's terminal label, the comment on the required
   exception gate, and four comments and messages in `page_audit.py` that
   named the earlier review by its runtime name are written in the

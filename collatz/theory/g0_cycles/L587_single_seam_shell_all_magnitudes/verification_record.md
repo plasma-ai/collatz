@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record
 desc: |
   Non-author adversarial disposition for the repaired L587 dossier
-  (batch subject 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
+  (batch subject 2, frozen on 2026-07-31) — refuted-as-stated narrowly on
   two dossier surfaces, with the divisibility exclusion and both
   repairs the earlier batch licensed surviving by name; the repair shapes are
   recorded and NOT executed here. No tier is asserted.
@@ -17,17 +17,16 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass (batch verification, subject 2;
-the independent reviewer, frozen pin
-`5204a79cc259b282121763f233f2bc7486dde708`) regraded the repaired L587
-dossier and returned **refuted-as-stated** — narrowly, on the dossier's
-own record surfaces, not on its divisibility theorem. Survived by name:
-the single-seam divisibility exclusion itself, the earlier-batch-licensed
-output-index and Decimal-docstring repairs (landed, diff within
-license), the index-preserving author aggregate (all 14 committed
-output files byte-preserved on rerun), and the full claimed population
-— the disjoint integer-only leg reproduced all 466,572 configurations
-at j = 5, 7, 8, all 922 wrap rows (the 464 odd-wrap rows against the
-exact W0/W1 bound), and the j = 3, 4, 6 base counts.
+the independent reviewer, frozen tree of 2026-07-31) regraded the
+repaired L587 dossier and returned **refuted-as-stated** — narrowly, on
+the dossier's own record surfaces, not on its divisibility theorem.
+Survived by name: the single-seam divisibility exclusion itself, the
+earlier-batch-licensed output-index and Decimal-docstring repairs
+(landed, diff within license), the index-preserving author aggregate (all
+14 committed output files byte-preserved on rerun), and the full claimed
+population — the disjoint integer-only leg reproduced all 466,572
+configurations at j = 5, 7, 8, all 922 wrap rows (the 464 odd-wrap rows
+against the exact W0/W1 bound), and the j = 3, 4, 6 base counts.
 
 The two deciding surfaces:
 

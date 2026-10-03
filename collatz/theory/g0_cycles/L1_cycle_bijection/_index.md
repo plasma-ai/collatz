@@ -91,7 +91,7 @@ alike).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Tier 1 on a filed record: the whole statement,
-proof and evidence at revision `c4f6a0b77` survived an independent
+proof and evidence as of 2026-09-18 survived an independent
 fresh-context refutation-charge review (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with tier 1
 asserted by a separately spawned fresh-context grader (Claude Fable 5.1),
@@ -99,7 +99,7 @@ distinct from author and reviewer; the record -- report, grade, the
 reviewer's set-level leg and six planted controls, and the outputs captured
 at filing -- is retained under
 [[theory/g0_cycles/L1_cycle_bijection/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and the
+whose filing page names the subject by date and paths, the reviewer and the
 grader by role and model, and the dependency rows read; this card records
 the tier citing that grade (`grade.md`) and the report (`report.md`) and
 asserts none of its own. The review re-derived both constructions from the
@@ -125,8 +125,8 @@ members; and the proof's Remark 2 rests on x_0 != 0, which holds on Z \ {0}.
 No premise is consumed (`depends_on: []`; neither the statement nor the proof
 names another claim), so the acceptance holds unconditionally. The
 acceptance covers the statement field, [_proof.md](_proof.md) and
-`evidence/main.py` as they stand at `c4f6a0b77`, which are the current text:
-`git diff c4f6a0b77` on this folder shows only this card's `tier:` line,
+`evidence/main.py` as they stood on 2026-09-18, which are the current text:
+since that date this folder has changed only in this card's `tier:` line,
 `updated:` stamp and body from Standing onward, the `verify/` row and
 `updated:` stamp in `evidence/_index.md` and the added `evidence/verify/`
 record; any edit to the statement field is a new subject needing its own

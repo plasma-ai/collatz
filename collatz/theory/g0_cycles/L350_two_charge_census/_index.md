@@ -111,8 +111,8 @@ cut, and sign structure. ~5 s quick, ~30 s full.
 in [_proof.md](_proof.md), evidence green in both modes, awaiting an
 independent adversarial pass. The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
-mathematical content is unchanged (the text before rewording is at
-revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
+mathematical content is unchanged (the text before rewording is this
+path's text as it stood on 2026-09-17, which is not retained).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the census half of a split RC-0 row: spectral pair

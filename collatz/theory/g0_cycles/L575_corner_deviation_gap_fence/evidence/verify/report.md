@@ -55,7 +55,7 @@ mathematical identities. No tier motion is asserted here.
 
 - Independent verifier: the independent reviewer.
 - Author branch at freeze: the G0 author branch, frozen at the commit below.
-- Pinned commit: `cc80536bce517002b68f5ef7319a0ccdbaa940da`.
+- Pinned state: the repository as it stood on 2026-07-30T03:05:19Z.
 - Frozen paths read, all from `git archive` at that pin:
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_proof.md`
@@ -104,16 +104,16 @@ mathematical identities. No tier motion is asserted here.
 The fresh-context verifier was the independent reviewer for this
 batch pass, distinct from the G0 author branch. The verifier started without
 tracked residue or merged author changes and read each claim only through
-`git archive` at `cc80536bce517002b68f5ef7319a0ccdbaa940da`. The frozen
+`git archive` of the tree as it stood on 2026-07-30T03:05:19Z. The frozen
 path inventory above defines the audited subject. No author working tree,
 author message, or subscribed feed informed the mathematical assessment;
 automatically configured feeds were removed before any message was consumed.
 
 All four assessments concern that same revision. The older profile revision
-`2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa` predates the repaired
-L573/L574/L575 artifacts and was not the judged subject. The dependency checks
-below distinguish the frozen batch from the author ledger they separately
-inspect; the live ledger is not evidence that a changed statement was audited.
+of 2026-07-30T02:44:24Z predates the repaired L573/L574/L575 artifacts and was
+not the judged subject. The dependency checks below distinguish the frozen
+batch from the author ledger they separately inspect; the live ledger is not
+evidence that a changed statement was audited.
 
 The author branch's later integration of the completed verification product
 changed the merge base without introducing author material into the verifier's
@@ -295,7 +295,7 @@ is run only in the separately labeled reproducibility leg.
 ## L575 (e) Dependency check
 
 The sanctioned live read was
-`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T06:42:13Z, the
 ledger at the parent commit.
 
 | Row  | Use in L575                                                             | Live tier | `standing: stale` |
@@ -540,7 +540,7 @@ output is imported into these independent legs.
 ## L573 (e) Dependency check
 
 The sanctioned live read was
-`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T06:42:13Z, the
 ledger at the parent commit. Direct reads of the corresponding parent claim
 cards found no `standing: stale` marker.
 
@@ -811,7 +811,7 @@ survived.
 ## L574 (e) Dependency check
 
 The sanctioned live read was
-`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T06:42:13Z, the
 ledger at the parent commit. None of the selected generated rows carried a
 stale marker.
 
@@ -1065,7 +1065,7 @@ is not a tier assertion and moves no tier.
 ## L618 (e) Dependency check
 
 The verdict-time sanctioned read was
-`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+`math/lemmas.md` as it stood on 2026-07-30T06:42:13Z, the
 ledger at the parent commit. The generated ledger contained zero
 `standing: stale` markers.
 

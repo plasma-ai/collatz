@@ -2,13 +2,13 @@
 name: theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/repaired_dossier_harness/README
 title: Subject 2 — L587 repaired-dossier regrade
 desc: |
-  Runbook for the subject-2 harness: run.sh extracts frozen commit
-  5204a79c itself, reruns the complete author aggregate with all 14
-  committed outputs byte-preserved, then runs surface_audit.py (two
-  dossier surfaces remain contradictory), history_scope.py (the
-  repair touched only the licensed surfaces), and
-  direct_reproduction.py (a disjoint integer-only route over all
-  466,572 configurations and 922 wrap rows). Every leg has a
+  Runbook for the subject-2 harness: run.sh extracts the frozen
+  tree of 2026-07-31 itself, reruns the complete author aggregate
+  with all 14 committed outputs byte-preserved, then runs
+  surface_audit.py (two dossier surfaces remain contradictory),
+  history_scope.py (the repair touched only the licensed surfaces),
+  and direct_reproduction.py (a disjoint integer-only route over
+  all 466,572 configurations and 922 wrap rows). Every leg has a
   demonstrated failing input. Expected verdict: refuted-as-stated.
 tags: []
 sources: []
@@ -26,9 +26,8 @@ Run from anywhere inside the repository:
 bash collatz/theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/repaired_dossier_harness/run.sh
 ```
 
-The runner extracts commit
-`5204a79cc259b282121763f233f2bc7486dde708` itself, reruns the complete author
-aggregate, and checks that all 14 committed output files (especially
+The runner extracts the frozen tree of 2026-07-31 itself, reruns the complete
+author aggregate, and checks that all 14 committed output files (especially
 `mag2_census/output/_index.md`) are byte-preserved. It then runs:
 
 - `surface_audit.py`: page-coupled checks of the earlier batch's repair surfaces. The

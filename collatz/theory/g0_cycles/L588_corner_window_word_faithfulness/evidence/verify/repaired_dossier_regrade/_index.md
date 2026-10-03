@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade
 desc: |
   Independent harness retained for the regrade of the repaired L588
-  dossier at frozen revision 5204a79c: author rerun, adopted keeper
+  dossier as of 2026-07-31: author rerun, adopted keeper
   census, four page-coupled audits against the preceding review's
   repair requirements, base-to-frozen repair-scope check, disjoint
   word-first reproduction, six planted controls; reruns green from a
@@ -10,14 +10,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T17:09:26Z
-updated: 2026-09-17T17:09:26Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade
 
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/README|README]]: Rerun instructions and leg inventory for the independent regrade harness retained for the repaired L588 dossier at frozen revision 5204a79c -- author rerun, keeper census, four page-coupled audits against the preceding review's repair requirements, base-to-frozen repair-scope check, disjoint word-first reproduction, six planted controls.
+[[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/README|README]]: Rerun instructions and leg inventory for the independent regrade harness retained for the repaired L588 dossier as of 2026-07-31 -- author rerun, keeper census, four page-coupled audits against the preceding review's repair requirements, base-to-frozen repair-scope check, disjoint word-first reproduction, six planted controls.
 
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/history_scope.py|history_scope.py]]: ...
 
@@ -31,10 +31,9 @@ updated: 2026-09-17T17:09:26Z
 
 The independent harness whose verdict the claim's
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification record]]
-carries: the regrade of the repaired L588 dossier at frozen revision
-`5204a79cc259b282121763f233f2bc7486dde708`, judged against the repair
-requirements of the preceding independent review at base
-`f5846e4a723a0204af3de740b1ea7deb75f726ec`. `run.sh` extracts both
+carries: the regrade of the repaired L588 dossier as of 2026-07-31,
+judged against the repair requirements of the preceding independent
+review at its base of 2026-07-30. `run.sh` extracts both
 revisions with `git archive`, reruns the author's default driver and
 checks that the committed summary is reproduced byte-for-byte, runs the
 adopted four-leg keeper harness with its four controls, runs the four
@@ -46,9 +45,9 @@ planted controls that must fail. Exit 0 with terminal line
 means every verdict witness was reproduced; README carries the rerun
 contract.
 
-**Provenance and repairs.** The five files were recovered from commit
-`69a4ef381c8c1d79ea82f221a644ba4ffbde77bc`, where they were the
-reviewer's tracked `harness/lot3_l588_regrade/` directory (`README.md`,
+**Provenance and repairs.** The five files were recovered from the tree
+as it stood on 2026-09-05, where they were the reviewer's tracked
+`harness/lot3_l588_regrade/` directory (`README.md`,
 `run.sh`, `surface_audit.py`, `history_scope.py`,
 `word_first_reproduction.py`); the commit after it removed the
 reviewer's runtime tree from the repository. The mathematical checks,

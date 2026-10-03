@@ -6,9 +6,9 @@ desc: |
   |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
   D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
   cycle word, both maps 3x +- 1. Proof absent, statement unresolved:
-  refuted-as-stated at 4b32b39b7 on its escape sentence (the T_{-1}
-  17-cycle has |D| = 139), not disproved; the small-slope grid is
-  base-case coverage. Map: T, both signs.
+  refuted-as-stated as of 2026-09-18 on its escape sentence (the
+  T_{-1} 17-cycle has |D| = 139), not disproved; the small-slope
+  grid is base-case coverage. Map: T, both signs.
 tags: []
 sources: []
 id: L411
@@ -48,7 +48,7 @@ status: open
 depends_on:
   - L1
 created: 2026-07-24T12:25:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion
@@ -60,7 +60,7 @@ gcd(rho_c(u^m v^n), D) <= |D|/2 checked over the exhaustive
 small-slope Farey grid (p <= 13, q <= 8, m, n <= 3 quick; p <= 21,
 q <= 13, m, n <= 4 full), both signs, exact integers -- base-case
 coverage of an open statement, not a proof; verify/ holds the graded
-review at 4b32b39b7.
+review as of 2026-09-18.
 
 ***
 
@@ -77,7 +77,7 @@ uniform statement, every two-block Christoffel concatenation u^m v^n
 (all rotations, both signs) from integer cyclehood -- so any new
 cycle word would have to be word-combinatorially FAR from the
 balanced/Christoffel family, not a perturbation of it. TP is open:
-no proof is recorded, and the review at 4b32b39b7 (Standing) could
+no proof is recorded, and the review as of 2026-09-18 (Standing) could
 neither prove nor disprove it beyond the pairs involving a trivial
 word. The known cycles are outside the family by their words, not by
 the |D| = 1 fence: every two-Christoffel-block factorization of the
@@ -115,7 +115,7 @@ terminating procedure) and the executed P13 overflow repair with its
 exact 1,086-scale all-empty census; that flank has no claim here, so
 extending TP beyond the pair family is open work outside this
 claim's scope. Declared repair: the statement field differs from
-the text reviewed at 4b32b39b7 by exactly one edit, the removal of
+the text reviewed on 2026-09-18 by exactly one edit, the removal of
 the refuted clause "-- the known cycles escape exactly through the
 |D| = 1 Catalan fence," from the "Hence" sentence, which now reads
 "Hence no rotation of any u^m v^n is an integer cycle word, and the
@@ -149,7 +149,7 @@ p <= 120, q <= 80), with rerun lines and exit codes on the record
 page.
 
 **Standing.** Open (conjecture): proof absent, statement unresolved,
-not disproved. At revision 4b32b39b7 the statement was
+not disproved. As of 2026-09-18 the statement was
 **refuted-as-stated** by an independent fresh-context
 refutation-charge whole-claim review (reviewer: fresh-context
 session, Claude Fable 5.1; `report.md`), graded **PASS** with no
@@ -163,8 +163,8 @@ proof anywhere in the subject and only base-case finite coverage
 consequence sentence 'the known cycles escape exactly through the
 |D| = 1 Catalan fence' is false by the exact witness of the
 eleven-element T_{-1} cycle through 17 (finding 2)." The claim
-folder at 4b32b39b7 held no proof page and no proof-material page;
-the only evidence was the finite grid (p <= 21, q <= 13,
+folder as of 2026-09-18 held no proof page and no proof-material
+page; the only evidence was the finite grid (p <= 21, q <= 13,
 m, n <= 4), while the statement quantifies over infinitely many
 pairs and all m, n >= 1. Of the inequality TP itself the record
 says, in the law's words, "proof absent; statement unresolved": TP
@@ -213,8 +213,8 @@ mathematics, no proof material and no author advocacy; nothing in
 the report could only have come from them; neither the direction of
 any attack nor the strength of the charge followed them). The
 premise L1 (declared, consumed by no clause: the statement is
-self-contained on T_c) read proved, tier 1, no stale mark, at
-4b32b39b7 and in the live ledger at this landing. No claim declares
+self-contained on T_c) read proved, tier 1, no stale mark, as of
+2026-09-18 and in the live ledger at this landing. No claim declares
 L411 in `depends_on`; the chapter index row (generated from this
 card's `desc`, changed at this landing), `theory/wall/_index.md`
 and the Halbeisen-Hungerbuhler 1997, Knight 2026 and Rhin 1987
@@ -248,8 +248,8 @@ the two-block Christoffel concatenations]].
 - [x] Fidelity fences drawn: the beyond-pair flank deliberately not
   adopted; UK-1/UK-2 and the coverage inventory recorded, not
   warranted.
-- [x] Independent refutation-charge whole-claim review at 4b32b39b7
-  filed under `evidence/verify/refutation_review/`:
+- [x] Independent refutation-charge whole-claim review as of
+  2026-09-18 filed under `evidence/verify/refutation_review/`:
   verdict refuted-as-stated (the escape sentence false by the T_{-1}
   17-cycle, |D| = 139; THEOREM TP without a proof, the grid
   base-case coverage), TP itself proof absent, statement unresolved,
@@ -290,8 +290,8 @@ the two-block Christoffel concatenations]].
   slack declared) if UK-2 is ever to become coverage of record.
 - [ ] A fresh whole-statement refutation-charge review of the
   repaired statement under the verification contract, with a
-  distinct grader, once a proof is recorded; the record at 4b32b39b7
-  covers the reviewed text and asserts no tier.
+  distinct grader, once a proof is recorded; the record as of
+  2026-09-18 covers the reviewed text and asserts no tier.
 
 **Next:**
 

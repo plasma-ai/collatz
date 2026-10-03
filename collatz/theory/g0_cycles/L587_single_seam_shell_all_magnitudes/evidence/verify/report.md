@@ -21,7 +21,7 @@ commands use the verifier harnesses at their current repository locations.
 - **Independent auditor:** the independent reviewer, distinct from
   the authoring chain.
 - **Source branch:** the G0 author branch, frozen at the commit below.
-- **Pinned commit:** `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`.
+- **Pinned state:** the repository as it stood on 2026-07-30.
 - **Frozen L587 surfaces read:**
   `math/g0_cycles/L587_single_seam_shell_all_magnitudes/_index.md`;
   `math/g0_cycles/L587_single_seam_shell_all_magnitudes/_proof.md`;
@@ -45,9 +45,9 @@ commands use the verifier harnesses at their current repository locations.
   `evidence/main.py`; and the L328 ledger statement. The governing report
   contract was read from `wiki/nodes/verify.md` at the same pin (the review
   contract of that time; its surviving law is `wiki/verification.md`).
-- **Read method:** the files above were extracted from the pinned commit with
-  `git archive 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa ... | tar -xf ...`. No
-  claim or proof was read from an author's working tree.
+- **Read method:** the files above were extracted from the pinned state with
+  `git archive` of the tree as it stood on 2026-07-30 (`... | tar -xf ...`).
+  No claim or proof was read from an author's working tree.
 - **Verifier artifacts:** `collatz/theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/README.md` and its three independent
   legs; `collatz/theory/g0_cycles/L576_uniform_area2_exclusion/evidence/verify/README.md` and its four independent legs. Every result cited below is
   reproducible with the commands printed in the harness READMEs.
@@ -57,10 +57,9 @@ commands use the verifier harnesses at their current repository locations.
 The verifier was separate from the authoring chain and assessed the frozen
 subject without author plans, author memory, sibling material, or live messages.
 The recorded isolation checks establish a clean tracked starting tree, no
-author-branch merges, and a fixed merge base equal to
-`2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa` throughout the L587, L576, and
-L588 assessments. The pin resolved to a commit, and its archived inventory
-contained the audited subject files.
+author-branch merges, and a fixed merge base, the tree as it stood on
+2026-07-30, throughout the L587, L576, and L588 assessments. The pin resolved to
+a commit, and its archived inventory contained the audited subject files.
 
 All author material and author-code reruns used that archive, never an author's
 working tree. Automatically enabled parent-message subscriptions were removed
@@ -281,7 +280,7 @@ The assessment's dependency check read the G0 author branch's live
 `math/lemmas.md`; anchored to the pinned commit, the command is
 
 ```sh
-git show 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa:math/lemmas.md |
+git show <the tree as it stood on 2026-07-30>:math/lemmas.md |
   rg -n '^\| L(328|372|587) '
 ```
 

@@ -1,7 +1,7 @@
 ---
 name: theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/README
 title: L588 repaired-dossier regrade harness
-desc: Rerun instructions and leg inventory for the independent regrade harness retained for the repaired L588 dossier at frozen revision 5204a79c -- author rerun, keeper census, four page-coupled audits against the preceding review's repair requirements, base-to-frozen repair-scope check, disjoint word-first reproduction, six planted controls.
+desc: Rerun instructions and leg inventory for the independent regrade harness retained for the repaired L588 dossier as of 2026-07-31 -- author rerun, keeper census, four page-coupled audits against the preceding review's repair requirements, base-to-frozen repair-scope check, disjoint word-first reproduction, six planted controls.
 tags: []
 sources: []
 created: 2026-09-17T17:09:26Z
@@ -19,9 +19,8 @@ Run from the repository root; every program is standard-library Python 3
 bash collatz/theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/run.sh
 ```
 
-The runner extracts frozen commit
-`5204a79cc259b282121763f233f2bc7486dde708` and the preceding review's base
-`f5846e4a723a0204af3de740b1ea7deb75f726ec` with `git archive` into a temporary
+The runner extracts the frozen tree of 2026-07-31 and the preceding review's
+base tree of 2026-07-30 with `git archive` into a temporary
 directory removed on exit. It then:
 
 - reruns the author's default 40-check driver and verifies that the committed

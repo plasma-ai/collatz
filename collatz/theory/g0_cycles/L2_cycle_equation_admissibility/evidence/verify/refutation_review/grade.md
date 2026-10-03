@@ -2,11 +2,11 @@
 name: theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/grade
 title: L2 grade
 desc: |
-  Grade of the L2 refutation-charge whole-claim review at subject
-  revision 01e88d5a0 by a separately spawned fresh-context session
-  (Claude Fable 5.1): contract and independence checks, reruns of the
-  author evidence, the reviewer's leg and the planted controls, and the
-  grader's own third-route re-derivations (matrix-product composite,
+  Grade of the L2 refutation-charge whole-claim review as of 2026-09-18
+  by a separately spawned fresh-context session (Claude Fable 5.1):
+  contract and independence checks, reruns of the author evidence, the
+  reviewer's leg and the planted controls, and the grader's own
+  third-route re-derivations (matrix-product composite,
   exchange argument for (c)); grade PASS, verdict refutation-failed
   confirmed, tier 1 asserted with filing conditions; tier 2 declined.
 tags: []
@@ -27,8 +27,7 @@ assignment.
   `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; verdict
   **refutation-failed**).
-- Subject: revision `01e88d5a0`
-  (`01e88d5a0095d98557da460abc3b43cf79eda510`), paths under
+- Subject: the following paths as of 2026-09-18, under
   `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/`: the
   `statement:` field of `_index.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`; standing row of L2 from `collatz/standing.md` at
@@ -43,8 +42,8 @@ assignment.
 
 Under the tier law and the verification contract ("a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed
-is that acceptance"), this PASS is the tier-1 acceptance of L2 at
-revision `01e88d5a0`. The card records tier 1 citing this grade and
+is that acceptance"), this PASS is the tier-1 acceptance of L2 as of
+2026-09-18. The card records tier 1 citing this grade and
 asserts none of its own.
 
 Tier 2 is declined: no independent whole-statement fidelity audit of
@@ -108,9 +107,10 @@ Independence is met.
 ## 3. Mathematical check (not taken on trust)
 
 Subject integrity: `diff` of the extraction's `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` against the worktree at
-`01e88d5a0` shows no differences; `statement.md` is the verbatim
-`statement:` field; `standing_rows.md` is the verbatim L2 row.
+`evidence/_index.md` and `evidence/main.py` against the worktree of
+the repository as it stood on 2026-09-18 shows no differences;
+`statement.md` is the verbatim `statement:` field;
+`standing_rows.md` is the verbatim L2 row.
 
 Author evidence rerun (pyenv `python3` 3.13.12,
 `PYTHONPATH` set to the frozen worktree's root,
@@ -188,8 +188,8 @@ finding 4 (the "..." placeholder in `evidence/_index.md`) is confirmed
 by reading the file. None is a defect in the frozen statement or in a
 load-bearing proof step.
 
-Dependency standing at grading: `depends_on: []`. In the live ledger at
-`01e88d5a0`, L3 stands proved at tier 2 and L5 proved at tier 0. I
+Dependency standing at grading: `depends_on: []`. In the live ledger as
+of 2026-09-18, L3 stands proved at tier 2 and L5 proved at tier 0. I
 confirm the reviewer's classification: (b)'s proof is complete without
 L3 (L3 is cited only "for the instance checks"), and L5 is a forward
 pointer inside the (e) caveat paragraph, which asserts nothing. No
@@ -212,7 +212,7 @@ load-bearing inference exists in the statement or proof. **PASS.**
    (`work/mutations/m1..m7`), together with the report and this grade,
    must be filed under
    `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/`
-   at integration, identified by revision `01e88d5a0` and the paths
+   at integration, identified by date (2026-09-18) and the paths
    above. A scratch-only implementation does not satisfy the
    recomputation requirement; the acceptance is read at that filing.
    The grader's spot-check (`grader_work/grader_check.py`) may be filed
@@ -222,7 +222,7 @@ load-bearing inference exists in the statement or proof. **PASS.**
    role and model only (fresh-context session, Claude Fable 5.1, each)
    and quotes the verdict word in full.
 3. **Subject fixity.** The acceptance covers the statement field,
-   proof and evidence bytes at `01e88d5a0`. Addressing findings 1, 2
+   proof and evidence bytes as of 2026-09-18. Addressing findings 1, 2
    and 4 (a one-line `k < n` note in `_proof.md` (d), an explicit
    definition of "admissible" in the statement, the `main.py` link
    description) and finding 3 (harness coverage) is optional and

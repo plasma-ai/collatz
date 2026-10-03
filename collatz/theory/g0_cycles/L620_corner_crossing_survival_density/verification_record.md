@@ -19,15 +19,15 @@ updated: 2026-08-04T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass — the batch fresh-context
-verification whose report of record audited L620 against the frozen subject
-at revision `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` — returned
-REFUTED-AS-STATED on the narrow universal bounded-depth survival clause; the
-stated core survived by name — the telescope (A), the displacement identity
-and conditional certificate of (B), the fresh-unit phase law (C), the decimals
-at shown precision, the outer `sigma_3` interval with the depth-3 kill lower
-bound, and the band-population and census-growth laws. The exact refutation
-grounds and the surviving fragments are carried in the card's Standing
-section. That report is adopted whole at
+verification whose report of record audited L620 against the frozen subject as
+of 2026-07-31 — returned REFUTED-AS-STATED on the narrow universal
+bounded-depth survival clause; the stated core survived by name — the
+telescope (A), the displacement identity and conditional certificate of (B),
+the fresh-unit phase law (C), the decimals at shown precision, the outer
+`sigma_3` interval with the depth-3 kill lower bound, and the band-population
+and census-growth laws. The exact refutation grounds and the surviving
+fragments are carried in the card's Standing section. That report is adopted
+whole at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the ladder/corner batch's verification lane]],
 beside its L620 keeper leg
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/l620_survival_density/verify_l620_survival_density.py|verify_l620_survival_density.py]]
@@ -40,8 +40,7 @@ retained in part (D), `sigma_1`/`sigma_2` re-presented as certified brackets
 with display-law corrections, the width annotation replaced by the exact safe
 allowance `5/2^51`, and `evidence/bracket_check.py` added as the brackets'
 real-enumeration leg (expected terminal line `RESULT: PASS (20/20 checks)`).
-The repaired statement is filed at commit
-`fd06746d09b23a3539dcaa5b9742426940a36ce5`.
+The repaired statement was filed on 2026-08-01.
 
 ## Repaired-statement verification
 
@@ -52,15 +51,15 @@ Two later examiner reports read the repaired statement; neither is a grade,
 and neither moves the row. The focused assessment of part (B), below, covers
 (B) alone. The
 [whole-statement examination](evidence/verify/repaired_statement/_index.md)
-attempted to refute the repaired four-part statement at revision
-`345444af43d907a6f5046a83cb12d469b1a6ff90` and returns three dispositions:
-refutation-failed for the frontmatter clauses (A)–(D), including the
-band-population and census-growth sentences; refuted-as-stated for the proof
-page's former universal Scope gloss ("bounded-depth crossing families
-eventually kill every phase"), against which it exhibits a 2-adic phase whose
-alpha never exceeds `16/33`; and unverified, source missing, for the Lemma E
-DP figures, which no retained program computes. Its keeper and the frozen
-author programs are re-executed by the filing's replay. It awards no grade; a
+attempted to refute the repaired four-part statement as of
+2026-09-12T05:41:45Z and returns three dispositions: refutation-failed for
+the frontmatter clauses (A)–(D), including the band-population and
+census-growth sentences; refuted-as-stated for the proof page's former
+universal Scope gloss ("bounded-depth crossing families eventually kill every
+phase"), against which it exhibits a 2-adic phase whose alpha never exceeds
+`16/33`; and unverified, source missing, for the Lemma E DP figures, which no
+retained program computes. Its keeper and the frozen author programs are
+re-executed by the filing's replay. It awards no grade; a
 whole-row standing decision still needs its scope and the focused
 assessment's scope reconciled with the card.
 
@@ -68,7 +67,7 @@ assessment's scope reconciled with the card.
 
 The [focused report](evidence/verify/conditional_certificate/report.md)
 assesses the displacement identity and conditional crossing certificate in
-part (B) at revision `ff6c9f2dc4fef9b086b544c458139bb2a8865095`. Its disposition
+part (B) as of 2026-09-12T01:20:11Z. Its disposition
 is **refutation-failed for (B) under the stated assumptions**. It assumes L2's
 cycle equation and L369's band and crossing expansion, with their retained
 standing, and does not independently re-verify those premises.

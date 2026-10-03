@@ -80,7 +80,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness
@@ -100,8 +100,8 @@ frame bounds, the frame-free sub-horizon envelope through j = 122, and
 the orbit anchors. Exit 0 = every printed assertion passed.
 
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L588 dossier
-(batch subject 3, frozen pin 5204a79c) — refuted-as-stated narrowly on
-three licensed scope surfaces (stale keeper README, absent
+(batch subject 3, frozen on 2026-07-31) — refuted-as-stated narrowly
+on three licensed scope surfaces (stale keeper README, absent
 current-statement first-descent leg, overstated j = 123 sentence),
 with the word-faithfulness mathematics and the four-control repair
 surviving by name; repair shapes recorded, NOT executed here. No
@@ -382,7 +382,7 @@ lemma. It is off by default.
   half-open stretches, the unimodular lemma, and the (123,195) envelope
   failure all reproduced). Both surfaces repaired in place.
 - [x] Regrade of the repaired dossier ran as a third independent cycle
-  (frozen pin 5204a79c, judged against the second cycle's repair
+  (frozen on 2026-07-31, judged against the second cycle's repair
   license; see the verification record): refuted-as-stated
   narrowly on three licensed scope surfaces — the stale keeper README
   calling \(x=1\) a current counterexample, the current-statement

@@ -121,8 +121,8 @@ green.
 **Standing.** Open; the dossier standing is **candidate proof, one
 pre-adjudication audit filed, ungraded** (tier 0, author-recorded) — the
 repaired successor of a dossier refuted as stated by its
-commissioned independent audit (the first cycle, pinned commit
-92e35f0), with the killing arithmetic re-verified at adjudication
+commissioned independent audit (the first cycle, pinned on
+2026-07-29), with the killing arithmetic re-verified at adjudication
 and retained in the proof's correction records. What the audit
 killed and the repair replaces: Lemma SZ's asserted 3.53/3.47/3.36/
 2.47 margins (underived; the dominant H2a requirement is exactly

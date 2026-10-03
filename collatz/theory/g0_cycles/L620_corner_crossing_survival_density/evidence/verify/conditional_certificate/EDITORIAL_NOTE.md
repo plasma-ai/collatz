@@ -15,9 +15,8 @@ updated: 2026-09-12T03:11:47Z
 
 ***
 
-This is the focused assessment of L620 part (B) at revision
-`ff6c9f2dc4fef9b086b544c458139bb2a8865095`. It carries no tier and does not
-assess the rest of L620 or its consumers.
+This is the focused assessment of L620 part (B) as of 2026-09-12. It
+carries no tier and does not assess the rest of L620 or its consumers.
 
 The integrator prepared this portable copy from the delivered report. The
 assumptions, restatement, attacks, mathematical findings, re-derived

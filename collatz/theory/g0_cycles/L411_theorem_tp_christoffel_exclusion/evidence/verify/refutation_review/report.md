@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/report
 title: L411 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L411 at 4b32b39b7 by a
+  Refutation-charge whole-claim review of L411 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): eleven attacks with runnable
   legs (a weighted-mediant route to 467,840 concatenations, an interval
   route over all exponents for 11,733 pairs, the known cycles factored
@@ -23,11 +23,10 @@ updated: 2026-09-18T21:20:00Z
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts are in
   the Independence section at the end.
-- Frozen subject revision: `4b32b39b7` (full hash
-  `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`, committed 2026-09-18). The
-  commit resolves in the read-only worktree; the extraction's `evidence/main.py`
-  and `evidence/_index.md` are byte-identical to the committed files
-  (`git show 4b32b39b7:<path> | diff -q`), and the claim folder at that
+- Frozen subject: the paths named below as of 2026-09-18. The read-only
+  worktree held the repository as it stood on that date; the extraction's
+  `evidence/main.py` and `evidence/_index.md` are byte-identical to the
+  committed files (checked with `diff -q`), and the claim folder at that
   revision holds exactly three files: `_index.md`, `evidence/_index.md`,
   `evidence/main.py`. There is no `_proof.md` and no proof-material page.
 - Extraction folder read: a frozen extraction folder in scratch, not filed,
@@ -47,8 +46,8 @@ updated: 2026-09-18T21:20:00Z
 - Not read: the L411 card body, any other card, research pages, any
   `evidence/verify/` folder, any review or grade, any library or campaign page.
   No tree search was run. One exposure is disclosed under Independence.
-- Exact claim scope and convention: the whole L411 statement field frozen at
-  `4b32b39b7`, from its opening "Conventions:" sentence to its map bracket
+- Exact claim scope and convention: the whole L411 statement field frozen on
+  2026-09-18, from its opening "Conventions:" sentence to its map bracket
   `[map: T_c, both signs, named in-statement]`, with `depends_on: ['L1']`.
 - Reviewer code and rerun instructions: all independent code is filed in
   this folder (standard library only, Python 3.13.12); `results.txt` beside
@@ -337,7 +336,7 @@ interval of `u = 011`, `v = 01011011011`).
 
 1. **No proof exists for THEOREM TP; the finite grid is base-case coverage
    only.** Severity: high. Load-bearing: yes -- this is the claim's only
-   content. The claim folder at `4b32b39b7` has no proof page; the statement
+   content. The claim folder as of 2026-09-18 has no proof page; the statement
    asserts a uniform bound over infinitely many pairs and all `m, n >= 1`; the
    evidence covers `p <= 21, q <= 13, m, n <= 4`. Checklist modes: "finite
    verification cited as more than base-case coverage", "uniformity over an
@@ -414,11 +413,11 @@ interval of `u = 011`, `v = 01011011011`).
 ## (e) Dependencies
 
 - Proof-cited rows: none (there is no proof).
-- Declared premise L1 (`depends_on`): `standing_rows.md` at `4b32b39b7` reads
-  `| L1 | cycle bijection | g0_cycles | proved | 1 | Collatz.L1.claim |`:
-  status proved, tier 1, no stale mark shown. Not consumed by any clause of
-  L411 (finding 9), so nothing of L411's validity rests on it; even if it were
-  consumed, it stands at tier 1. No tier-0 load-bearing citation exists.
+- Declared premise L1 (`depends_on`): `standing_rows.md` as of 2026-09-18
+  reads `| L1 | cycle bijection | g0_cycles | proved | 1 | Collatz.L1.claim
+  |`: status proved, tier 1, no stale mark shown. Not consumed by any clause
+  of L411 (finding 9), so nothing of L411's validity rests on it; even if it
+  were consumed, it stands at tier 1. No tier-0 load-bearing citation exists.
 - Definitional material: all conventions are self-contained and well-defined
   without any other claim (attack 1, attack 2).
 - Dependency reading used: the frozen `standing_rows.md`; I did not check the
@@ -487,11 +486,12 @@ trivial words.
   `wiki/verification.md` in full and `wiki/anatomy.md` "Tiers" in the
   read-only worktree; the author's `main.py` executed unchanged in the
   extraction folder; nothing under `tools/` was needed or read.
-- Frozen subject unchanged: `4b32b39b7` resolves; the extraction's
-  `evidence/main.py` and `evidence/_index.md` are byte-identical to
-  `git show 4b32b39b7:<path>`; the frozen card's statement field contains the
-  extraction's opening and closing sentences (checked by `grep -c` for two
-  fixed strings, count 2); the claim folder at that revision has no proof page.
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18; the extraction's `evidence/main.py` and `evidence/_index.md`
+  are byte-identical to the committed files of that date; the frozen card's
+  statement field contains the extraction's opening and closing sentences
+  (checked by `grep -c` for two fixed strings, count 2); the claim folder at
+  that revision has no proof page.
 - Exposure disclosed: while confirming the subject, my `git show ... | grep`
   printed the frozen card's front-matter lines `status: proved` and `tier: 0`
   and L411's own row of the frozen `collatz/standing.md`

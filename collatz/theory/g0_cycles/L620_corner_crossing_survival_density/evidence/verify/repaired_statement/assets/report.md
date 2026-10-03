@@ -7,9 +7,8 @@
   (blind, sealed, no incoming synchronization). Not an author of, or
   collaborator on, L620, L2, or L369.
   No grader role is taken here; grading belongs to a separate grader.
-- **Frozen subject.** Revision `345444af43d907a6f5046a83cb12d469b1a6ff90`,
-  repository-relative paths
-  `collatz/theory/g0_cycles/L620_corner_crossing_survival_density/` —
+- **Frozen subject.** The tree as it stood on 2026-09-12, repository-relative
+  paths `collatz/theory/g0_cycles/L620_corner_crossing_survival_density/` —
   `_index.md`, `_proof.md`, `evidence/main.py`, `evidence/sigma3_exact.py`,
   `evidence/bracket_check.py`; supporting frozen cards/proofs
   `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/{_index,_proof}.md`
@@ -39,8 +38,7 @@
   `wiki/anatomy.md`, `wiki/verification.md`, `wiki/approach_vetting.md`,
   `campaign/AGENTS.md`, `campaign/guides/verification.md`); the operating
   instructions identified by the commission; and, at verdict filing only,
-  the three rows L2, L369, L620 of `collatz/lemmas.md` at revision
-  `345444af43d907a6f5046a83cb12d469b1a6ff90`.
+  the three rows L2, L369, L620 of `collatz/lemmas.md` as of 2026-09-12.
 - Not read: the `verification_record` page linked from the card, the
   `conditional_certificate/` report, any research door page, L718, L719,
   L371, any incoming message, parent plan or sibling product. No repository-wide search
@@ -318,13 +316,13 @@ Derived from the frozen statement and proof, including consequence prose:
 | L2 | cycle equation `x·Delta = S(w)`, minimum normalization (odd minimum, `q_1 = 0`), used in W1 (i)–(ii) | status proved, tier 2, `Collatz.L2.claim` | proved, tier 2, no `standing: stale` |
 | L369 | crossing-time expansion (proof §2), ones-run lemma (§3), first-order class and band form (§4), `floor(F) = 11235001691093021257301` (§7), census ladder `332 … 85728330448803` (§4, consumed by main.py) | status proved, tier 1 | proved, tier 1, no `standing: stale` |
 
-Ledger read: the live ledger at verdict filing was at revision
-`345444af43d907a6f5046a83cb12d469b1a6ff90` (identical to the pin); only the
-rows `L2`, `L369`, `L620` of `collatz/lemmas.md` at that revision were read
-(`git show 345444af…:collatz/lemmas.md | grep '^| L2 |'`, etc.). Those rows carry
-no `standing: stale` mark and the admitted material records no pending grade
-for them, so current and prospective readings coincide. Both load-bearing dependencies stand at tier >= 1 without a stale
-mark. **(e) is satisfied for (A)–(D).**
+Ledger read: the live ledger at verdict filing was the text of 2026-09-12
+(identical to the pin); only the rows `L2`, `L369`, `L620` of
+`collatz/lemmas.md` as it stood on that date were read (filtered with
+`grep '^| L2 |'`, etc.). Those rows carry no `standing: stale` mark and the
+admitted material records no pending grade for them, so current and
+prospective readings coincide. Both load-bearing dependencies stand at tier
+>= 1 without a stale mark. **(e) is satisfied for (A)–(D).**
 
 Rows mentioned on the page but not consumed as premises: L718 and L719
 (context sentences; outside the read set, not examined), L371 (convention
@@ -513,7 +511,7 @@ antecedent, so the `thresh_ok` leg is not decorative.
 
 ## Rerun
 
-From an ordinary clone at `345444af43d907a6f5046a83cb12d469b1a6ff90`:
+From an ordinary clone of the repository as it stood on 2026-09-12:
 
 ```sh
 cd collatz/theory/g0_cycles/L620_corner_crossing_survival_density/evidence

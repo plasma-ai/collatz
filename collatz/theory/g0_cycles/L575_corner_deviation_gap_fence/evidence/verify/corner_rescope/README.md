@@ -12,10 +12,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-This harness judges frozen commit
-`42d65f4366d45736499f7c469a453643ab532b87`. Run from the repository
-root. Prepare an isolated Python interpreter; there are no third-party
-dependencies:
+This harness judges the frozen tree of 2026-07-30. Run from the
+repository root. Prepare an isolated Python interpreter; there are no
+third-party dependencies:
 
 ```sh
 python3 -m venv tmp/venv

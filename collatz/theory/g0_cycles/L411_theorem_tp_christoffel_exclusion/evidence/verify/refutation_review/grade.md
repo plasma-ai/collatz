@@ -2,13 +2,14 @@
 name: theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/refutation_review/grade
 title: 'L411 grade: PASS (verdict refuted-as-stated upheld; no tier asserted)'
 desc: |
-  Grade of the L411 refutation-charge review at 4b32b39b7 by a separately
-  spawned fresh-context session (Claude Fable 5.1): contract and
-  independence checks, one disclosed exposure ruled immaterial, the
-  extraction confirmed against the frozen bytes, reruns of the author
-  evidence and the reviewer's legs, the grader's own witness computation
-  and counterexample search; grade PASS on the verdict refuted-as-stated,
-  no tier asserted, with the standing to record and five conditions.
+  Grade of the L411 refutation-charge review as of 2026-09-18T14:25:53Z
+  by a separately spawned fresh-context session (Claude Fable 5.1):
+  contract and independence checks, one disclosed exposure ruled
+  immaterial, the extraction confirmed against the frozen bytes, reruns
+  of the author evidence and the reviewer's legs, the grader's own
+  witness computation and counterexample search; grade PASS on the
+  verdict refuted-as-stated, no tier asserted, with the standing to
+  record and five conditions.
 tags: []
 sources: []
 created: 2026-09-18T21:20:00Z
@@ -22,9 +23,8 @@ updated: 2026-09-18T21:20:00Z
 - Grader: separately spawned fresh-context session, Claude Fable 5.1.
   Distinct from the author and from the reviewer; given only this assignment,
   the law pages, the frozen subject and the report.
-- Subject: L411 frozen at revision `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read in a read-only worktree
-  at that revision; the claim folder
+- Subject: L411 frozen on 2026-09-18T14:25:53Z, read in a read-only worktree
+  of the repository as it stood on that date; the claim folder
   `collatz/theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/` holds
   `_index.md`, `evidence/_index.md` and `evidence/main.py` and nothing else.
 - Report graded: `report.md` in this folder (reviewer: fresh-context
@@ -92,17 +92,17 @@ Every required part is present and identifiable.
 
 I did not take the verdict on trust. Checks run from the frozen bytes:
 
-**Author evidence rerun.** `main.py` extracted with `git show 4b32b39b7:...`:
-`--quick` prints `GREEN: TP gcd bound on 4176 cases (p <= 13, q <= 8, m,n <= 3)`,
-`--full` prints `GREEN: TP gcd bound on 20480 cases (p <= 21, q <= 13, m,n <= 4)`,
-both exit 0, full in about 0.2 s. The program regenerates everything, has no
-cache, and the reviewer's planted control (which I reran) shows it goes RED
-and exits 1 when one grid case is forced to fail. The predicate
-`gcd(|rho|, |D|) <= |D| // 2` is exactly "D does not divide rho": I verified
-on all words of length at most 12 that the two are exact negations (`D` is
-odd and not divisible by 3 when the word has a one) and that the gcd is the
-same at every rotation. The program is a correct finite check of its grid and
-nothing more.
+**Author evidence rerun.** `main.py` as it stood on 2026-09-18T14:25:53Z,
+extracted from the frozen tree: `--quick` prints `GREEN: TP gcd bound on 4176
+cases (p <= 13, q <= 8, m,n <= 3)`, `--full` prints `GREEN: TP gcd bound on
+20480 cases (p <= 21, q <= 13, m,n <= 4)`, both exit 0, full in about 0.2 s.
+The program regenerates everything, has no cache, and the reviewer's planted
+control (which I reran) shows it goes RED and exits 1 when one grid case is
+forced to fail. The predicate `gcd(|rho|, |D|) <= |D| // 2` is exactly "D
+does not divide rho": I verified on all words of length at most 12 that the
+two are exact negations (`D` is odd and not divisible by 3 when the word has
+a one) and that the gcd is the same at every rotation. The program is a
+correct finite check of its grid and nothing more.
 
 **Load-bearing step 1, the witness against the "escape" sentence (finding
 2).** By my own primitive (composing the affine branch maps with exact
@@ -191,13 +191,14 @@ tree supports that sentence; the card itself says the tree cannot warrant
 it. It must not be leaned on for standing.
 
 **Dependencies.** L1 is declared and not consumed by any clause (I agree with
-finding 9: the statement is self-contained on `T_c`). Frozen row at
-`4b32b39b7`: proved, tier 1, `Collatz.L1.claim`. Live row in the main
-checkout at `13fd3be16`: proved, tier 1, no stale mark. No (e) issue either
-way. No claim in the frozen tree declares L411 in `depends_on`; the pages
-that mention it are the g0_cycles chapter index, `theory/wall/_index.md`,
-and three library cards (Halbeisen-Hungerbuhler 1997, Knight 2026, Rhin
-1987) holding the owed literature-pass hooks.
+finding 9: the statement is self-contained on `T_c`). Frozen row as of
+2026-09-18T14:25:53Z: proved, tier 1, `Collatz.L1.claim`. Live row in the
+main checkout of the repository as it stood on 2026-09-18T19:46:23Z: proved,
+tier 1, no stale mark. No (e) issue either way. No claim in the frozen tree
+declares L411 in `depends_on`; the pages that mention it are the g0_cycles
+chapter index, `theory/wall/_index.md`, and three library cards
+(Halbeisen-Hungerbuhler 1997, Knight 2026, Rhin 1987) holding the owed
+literature-pass hooks.
 
 ## 4. Grade
 

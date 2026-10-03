@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify
@@ -29,7 +29,7 @@ updated: 2026-09-17T18:00:24Z
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report|report]]: Batch fresh-context verification report of record covering L573, L574, L575, and L618 -- pre-adjudication refuted-as-stated verdicts recording exactly which legs survived attack and which frozen assertions failed; adjudication belongs to the owning front; no tier motion is asserted.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/_index|size_law_addendum_audit/]]: Independent harness retained for the audit of the repaired L618
-size-law addendum at frozen revision 5204a79c: author probe rerun
+size-law addendum as of 2026-07-31T06:43:51Z: author probe rerun
 under CPU and alarm bounds, manifest and receipt audits, page and
 dependency audits against the preceding review's repair
 requirements, disjoint 135-pair reconstruction, six planted

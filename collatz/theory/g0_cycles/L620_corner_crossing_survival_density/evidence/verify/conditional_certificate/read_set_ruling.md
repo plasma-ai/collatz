@@ -4,11 +4,11 @@ title: L620(B) read-set exposure ruling
 desc: |
   Materiality ruling by a separately spawned fresh-context grader (Claude
   Fable 5.1) on the read-set exposure in the focused no-tier L620(B)
-  assessment at ff6c9f2d: the commission froze the whole claim folder, so
-  the reviewer received the card's Standing, Roadmap and Next and the
-  whole verification_record.md with the batch verification's verdict and
-  (B) surviving by name; the content test made leg by leg; ruling
-  IMMATERIAL, the record keeping its stated no-tier scope.
+  assessment as of 2026-09-12T01:20:11Z: the commission froze the whole
+  claim folder, so the reviewer received the card's Standing, Roadmap and
+  Next and the whole verification_record.md with the batch verification's
+  verdict and (B) surviving by name; the content test made leg by leg;
+  ruling IMMATERIAL, the record keeping its stated no-tier scope.
 tags: []
 sources: []
 created: 2026-09-18T08:23:00Z
@@ -19,62 +19,61 @@ updated: 2026-09-18T08:37:48Z
 
 ***
 
-Ruling by a separately spawned fresh-context grader (Claude Fable 5.1), made at
-corpus revision `f75ee811c` from the read-only worktree. Every fact below was
-checked against the tree. Paths are relative to
+Ruling by a separately spawned fresh-context grader (Claude Fable 5.1), made on
+the corpus as it stood on 2026-09-18T06:56:03Z, from the read-only worktree.
+Every fact below was checked against the tree. Paths are relative to
 `collatz/theory/g0_cycles/L620_corner_crossing_survival_density/` unless stated.
 
 ## Subject
 
-- **Record.** `evidence/verify/conditional_certificate/` at `f75ee811c`:
-  `_index.md`, `report.md`, `EDITORIAL_NOTE.md`, `l620b_independent_check.py`
-  and ten `run_*.txt` captures [the folder holds nine]. No `grade.md`, no
-  countersign, no decision record. First filed at `46950ebe9` (2026-09-11);
-  later touched only by the corpus-wide edits `6f9f915c2`, `70c5d1c5d`,
-  `2ad22652a`.
+- **Record.** `evidence/verify/conditional_certificate/` as of
+  2026-09-18T06:56:03Z: `_index.md`, `report.md`, `EDITORIAL_NOTE.md`,
+  `l620b_independent_check.py` and ten `run_*.txt` captures [the folder holds
+  nine]. No `grade.md`, no countersign, no decision record. First filed on
+  2026-09-12T03:22:46Z; later touched only by the corpus-wide edits of
+  2026-09-17T03:16:53Z, 2026-09-17T03:41:06Z and 2026-09-17T13:36:40Z.
 - **Kind.** A focused, no-tier assessment of L620 part (B) by a fresh-context
   session (Claude Fable 5.1). `report.md:16-18`: "Disposition of (B):
   **refutation-failed for (B) under the stated assumptions.** No tier is
   asserted for L620 by this report. Parts (A), (C), (D) and the Haar law were
   not examined." `report.md:22-23`: "Fable 5.1, in a fresh, isolated review
   context. The reviewer is not L620's author and has not built on L620."
-- **Frozen subject.** `report.md:24-33`: revision
-  `ff6c9f2dc4fef9b086b544c458139bb2a8865095` (commit "Retain finite
-  corner-band certificates and cycle-product proof fragment", 2026-09-11),
-  "extracted with `git archive` at that revision", paths: the whole claim
-  folder (`_index.md`, `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
-  `evidence/sigma3_exact.py`, `evidence/bracket_check.py`,
-  `verification_record.md`) plus L2's and L369's cards and proofs and L369's
-  `evidence/_index.md`. The rerun block (`report.md:283-289`) archives the same
-  whole folder.
+- **Frozen subject.** `report.md:24-33`: the tree as it stood on
+  2026-09-12T01:20:11Z (the change "Retain finite corner-band certificates
+  and cycle-product proof fragment"), "extracted with `git archive` at that
+  revision", paths: the whole claim folder (`_index.md`, `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`, `evidence/sigma3_exact.py`,
+  `evidence/bracket_check.py`, `verification_record.md`) plus L2's and L369's
+  cards and proofs and L369's `evidence/_index.md`. The rerun block
+  (`report.md:283-289`) archives the same whole folder.
 - **Statement stability.** The `statement:` field of the card is byte-identical
-  between `ff6c9f2d` and `f75ee811c` (the first 53 frontmatter lines match; the
-  differences begin in the card body).
+  between its texts of 2026-09-12T01:20:11Z and 2026-09-18T06:56:03Z (the first
+  53 frontmatter lines match; the differences begin in the card body).
 - **What rests on the record.** Nothing tier-bearing. Ledger row
-  (`collatz/lemmas.md:470`): L620 `proved | 0`. Card at `f75ee811c`, lines
-  113-114: "Two retained reports read the repaired statement; neither is a
-  grade, and neither moves the row from tier 0." Roadmap lines 304-311 leave
-  "A whole-row standing decision on the repaired statement" open with "no
-  accepted grade". The Standing paragraph's "surviving by name" for (B) (lines
-  228-242) cites the batch verification at `d4dcc55e`, not this record. L718
-  and L719 consume (B) "provisionally at its author-recorded standing"
-  (`collatz/lemmas.md:497-498`); L720 says no "provisional L620(B)
-  implication is a premise" (`:499`).
+  (`collatz/lemmas.md:470`): L620 `proved | 0`. Card as of
+  2026-09-18T06:56:03Z, lines 113-114: "Two retained reports read the repaired
+  statement; neither is a grade, and neither moves the row from tier 0."
+  Roadmap lines 304-311 leave "A whole-row standing decision on the repaired
+  statement" open with "no accepted grade". The Standing paragraph's
+  "surviving by name" for (B) (lines 228-242) cites the batch verification as
+  of 2026-07-31, not this record. L718 and L719 consume (B) "provisionally at
+  its author-recorded standing" (`collatz/lemmas.md:497-498`); L720 says no
+  "provisional L620(B) implication is a premise" (`:499`).
 
 ## Exposure
 
-**(a) What the reviewer received beyond the statement field.** At `ff6c9f2d`
-the card body, all of which traveled:
+**(a) What the reviewer received beyond the statement field.** As of
+2026-09-12T01:20:11Z the card body, all of which traveled:
 
 - Link blurbs, lines 79-99, including the `verification_record` blurb:
   "Non-author adversarial disposition for L620 — refuted-as-stated on the
   narrow universal bounded-depth survival clause with the stated core
   surviving by name ... No tier is asserted; L620 remains tier 0."
 - Bold opener, lines 103-107: "Tier 0, author-recorded — no tier is asserted.
-  The page has had one non-author adversarial pass ([the batch verification at
-  `d4dcc55e`]: refuted-as-stated on three grounds, surviving fragments by name —
-  see Standing); the statement above is the author-executed repair, which has
-  itself had no non-author audit."
+  The page has had one non-author adversarial pass ([the batch verification as
+  of 2026-07-31]: refuted-as-stated on three grounds, surviving fragments by
+  name — see Standing); the statement above is the author-executed repair, which
+  has itself had no non-author audit."
 - Significance, lines 109-125 (the L369 full_window door, its "10^11 scale
   gap", "Part (B) replaces per-row threshold tables with one closed-form
   criterion"); What it quantifies, lines 127-152 (including the consumer
@@ -89,15 +88,15 @@ the card body, all of which traveled:
   prediction "by less than the number of cylinders"; "An omitted infinite
   family requires its own finite-occupancy bound". This is convention
   material the exact-subject rule wants in the subject; it carries no verdict.
-- **Standing**, lines 195-225: "The [batch verification at `d4dcc55e`] returned
-  REFUTED-AS-STATED on three exact grounds — the universal bounded-depth corner
-  threshold corollary fails on a positive-mass depth-one Haar cylinder (`r = 2`,
-  `E = K − 3`, `alpha_1 ∈ (1,2)` with `P_1 − Nq^2 < 0`; ...) ... — with the
-  telescope (A), the displacement identity and conditional certificate of (B),
-  the fresh-unit phase law (C), ... all surviving by name. ... the repair is
-  author-executed and the row remains tier 0."
+- **Standing**, lines 195-225: "The [batch verification as of 2026-07-31]
+  returned REFUTED-AS-STATED on three exact grounds — the universal
+  bounded-depth corner threshold corollary fails on a positive-mass depth-one
+  Haar cylinder (`r = 2`, `E = K − 3`, `alpha_1 ∈ (1,2)` with `P_1 − Nq^2 < 0`;
+  ...) ... — with the telescope (A), the displacement identity and conditional
+  certificate of (B), the fresh-unit phase law (C), ... all surviving by name.
+  ... the repair is author-executed and the row remains tier 0."
 - **Roadmap**, lines 227-260, and **Next**, lines 262-273: "[x] Non-author audit
-  executed ([the batch verification at `d4dcc55e`]: REFUTED-AS-STATED on the
+  executed ([the batch verification as of 2026-07-31]: REFUTED-AS-STATED on the
   three grounds named in Standing; surviving fragments by name) and the
   statement repaired at the owner's pen"; "[ ] Prove the exponential decay rate
   rigorously"; "[ ] Independent fresh-context adversarial verification of the
@@ -106,12 +105,12 @@ the card body, all of which traveled:
 Also received whole:
 
 - `verification_record.md`, lines 17-24: "An isolated fresh-context non-author
-  pass [the batch verification at `d4dcc55e`] audited the claim and returned
-  REFUTED-AS-STATED on the narrow universal bounded-depth survival clause; the
-  stated core survived by name — the telescope (A), the displacement identity
-  and conditional certificate of (B), ..."; lines 25-30 link the prior report
-  and its keeper leg; lines 42-45: "The repaired whole statement has not
-  received a non-author audit."
+  pass [the batch verification as of 2026-07-31] audited the claim and
+  returned REFUTED-AS-STATED on the narrow universal bounded-depth survival
+  clause; the stated core survived by name — the telescope (A), the
+  displacement identity and conditional certificate of (B), ..."; lines 25-30
+  link the prior report and its keeper leg; lines 42-45: "The repaired whole
+  statement has not received a non-author audit."
 - `_proof.md`, lines 22-23: "**Ladder label: candidate proof awaiting
   adversarial audit** ... Tier 0 throughout."; lines 68-72, the aside beside
   Lemma B: "A former corollary claiming the corner-cell certificate at bounded
@@ -150,9 +149,9 @@ report, which was outside the read set."; `report.md:265-266`: "Two tier-0
 consumers use (B) provisionally; this review says nothing about how they use
 it." No grader or countersign has ruled: `EDITORIAL_NOTE.md:26-33` concerns
 only the message-table check ("it does not establish an exposure to excluded
-mathematical material" is about that channel). The record's `_index.md` at
-`f75ee811c` (lines 48-58) and the card's Examiner records paragraph (lines
-113-120) disclose only the message-table departure; the card's Standing
+mathematical material" is about that channel). The record's `_index.md` as of
+2026-09-18T06:56:03Z (lines 48-58) and the card's Examiner records paragraph
+(lines 113-120) disclose only the message-table departure; the card's Standing
 paragraph (lines 228-264) does not mention the record.
 
 **(d) Cause.** A whole-folder commission: the frozen extraction (a proper
@@ -161,10 +160,10 @@ claim folder, card body and verification record included, instead of a
 subject redacted to statement, convention, proof and evidence. The corpus's
 own checklist item "Verifier quotations are claims" asks a whole-statement
 reviewer to read card sentences characterizing a verifier's ruling, and two
-accepted tier-1 records (L9 at `a9fa24a6a`, L647 at `bfff36c3`) weighed
-whole-card exposures of this shape and found them not disqualifying; so the
-exposure is a known hazard of the corpus's exact-subject rule, not a novel
-breach.
+accepted tier-1 records (L9 as of 2026-09-18T00:26:09Z, L647 as of
+2026-09-17T18:18:48Z) weighed whole-card exposures of this shape and found
+them not disqualifying; so the exposure is a known hazard of the corpus's
+exact-subject rule, not a novel breach.
 
 ## Content test
 
@@ -188,8 +187,8 @@ followed it.
 4. **Attack 4, own instances** (`report.md:150-161`; `run_default_instances.txt`).
    Cells `(15601, 24727)`, `(41,65)`, `(3,5)`, `(3,6)`, `(306,485)`; `x =
    91603`, `91605`, `173`, `7`, `1`. A grep of the card, proof page,
-   verification record and author `main.py` at `ff6c9f2d` finds none of these
-   values (all counts 0). The author's cells are computed as
+   verification record and author `main.py` as of 2026-09-12T01:20:11Z finds
+   none of these values (all counts 0). The author's cells are computed as
    `(k, bitlength(3^k))`, not listed. Own instances.
 5. **Attack 5, every "hence" sentence** (`report.md:162-173`). Reads
    Significance ("Part (B) replaces per-row threshold tables with one
@@ -304,9 +303,9 @@ from a subject whose card body carries no prior verdict.
 **Paragraph for the record's `_index.md`** (after the existing closing
 paragraph):
 
-**Read-set exposure.** The commission froze the whole claim folder at revision `ff6c9f2d` rather than a redacted subject, so the reviewer (a fresh-context session, Claude Fable 5.1) received, beyond the statement, proof and evidence, the card's Standing, Roadmap and Next paragraphs and the whole `verification_record.md`; those pages carried the account of the earlier batch verification at `d4dcc55e` — refuted-as-stated on three grounds, with its exact depth-one witness, and "the displacement identity and conditional certificate of (B)" surviving by name — and the statement that the repair had had no non-author audit. The report discloses the read set, names the prior report and its keeper leg as not read, and records that the card's "surviving by name" quotation was not checked. A separately spawned fresh-context grader (Claude Fable 5.1) later weighed the exposure and ruled it IMMATERIAL: every attack, leg and finding traces to the frozen statement, proof page, author code, L2 and L369 and the reviewer's own derivations; the witnesses (cell `(3,6)`, `x = 1`, depth two, and the firing and silent instances at cells `(15601, 24727)`, `(41,65)`, `(3,5)` and `(306,485)`) appear on none of the exposed pages; the direction of finding F2 and of the `threshold` mutation follows the proof page's own Lemma B retraction as much as the exposed account, and produced a load-bearing-hypothesis control, not a softening; and the refutation-failed disposition rests on routes W and O and the five planted mutations. The ruling changes nothing about the record's scope: it remains a no-tier focused assessment of (B) on which no tier or standing rests, and any tier assertion on (B) still needs a fresh whole-statement review under the report contract from a subject whose card body carries no prior verdict.
+**Read-set exposure.** The commission froze the whole claim folder as of 2026-09-12T01:20:11Z rather than a redacted subject, so the reviewer (a fresh-context session, Claude Fable 5.1) received, beyond the statement, proof and evidence, the card's Standing, Roadmap and Next paragraphs and the whole `verification_record.md`; those pages carried the account of the earlier batch verification as of 2026-07-31 — refuted-as-stated on three grounds, with its exact depth-one witness, and "the displacement identity and conditional certificate of (B)" surviving by name — and the statement that the repair had had no non-author audit. The report discloses the read set, names the prior report and its keeper leg as not read, and records that the card's "surviving by name" quotation was not checked. A separately spawned fresh-context grader (Claude Fable 5.1) later weighed the exposure and ruled it IMMATERIAL: every attack, leg and finding traces to the frozen statement, proof page, author code, L2 and L369 and the reviewer's own derivations; the witnesses (cell `(3,6)`, `x = 1`, depth two, and the firing and silent instances at cells `(15601, 24727)`, `(41,65)`, `(3,5)` and `(306,485)`) appear on none of the exposed pages; the direction of finding F2 and of the `threshold` mutation follows the proof page's own Lemma B retraction as much as the exposed account, and produced a load-bearing-hypothesis control, not a softening; and the refutation-failed disposition rests on routes W and O and the five planted mutations. The ruling changes nothing about the record's scope: it remains a no-tier focused assessment of (B) on which no tier or standing rests, and any tier assertion on (B) still needs a fresh whole-statement review under the report contract from a subject whose card body carries no prior verdict.
 
 **Sentence for the card's Standing paragraph** (after the sentence ending
 "the repair is author-executed and the row remains tier 0."):
 
-The focused L620(B) assessment at `ff6c9f2d` was commissioned from the whole claim folder, so its reviewer (a fresh-context session, Claude Fable 5.1) received this Standing paragraph, the Roadmap and `verification_record.md` with their account of the batch verification and of (B) surviving by name; a separately spawned fresh-context grader (Claude Fable 5.1) weighed that exposure and ruled it IMMATERIAL — every attack, witness and finding traces to the frozen statement, proof, author code and the reviewer's own derivations — and the record stays what it was, a no-tier focused assessment on which no standing rests.
+The focused L620(B) assessment as of 2026-09-12T01:20:11Z was commissioned from the whole claim folder, so its reviewer (a fresh-context session, Claude Fable 5.1) received this Standing paragraph, the Roadmap and `verification_record.md` with their account of the batch verification and of (B) surviving by name; a separately spawned fresh-context grader (Claude Fable 5.1) weighed that exposure and ruled it IMMATERIAL — every attack, witness and finding traces to the frozen statement, proof, author code and the reviewer's own derivations — and the record stays what it was, a no-tier focused assessment on which no standing rests.

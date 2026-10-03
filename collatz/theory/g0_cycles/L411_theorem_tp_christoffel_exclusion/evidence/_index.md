@@ -6,11 +6,11 @@ desc: |
   small-slope Farey grid (p <= 13, q <= 8, m, n <= 3 quick; p <= 21,
   q <= 13, m, n <= 4 full), both signs, exact integers -- base-case
   coverage of an open statement, not a proof; verify/ holds the graded
-  review at 4b32b39b7.
+  review as of 2026-09-18.
 tags: []
 sources: []
 created: 2026-07-24T12:16:04Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T00:56:27Z
 ---
 
 # theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence
@@ -20,11 +20,11 @@ updated: 2026-09-18T22:10:39Z
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/main.py|main.py]]: ...
 
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/evidence/verify/_index|verify/]]: Independent verification records for L411: refutation_review/
-holds the graded fresh-context refutation-charge whole-claim review at
-subject revision 4b32b39b7 -- the reviewer's report (verdict
-refuted-as-stated: the escape sentence false by the T_{-1} 17-cycle,
-THEOREM TP without a proof; TP itself proof absent, not disproved) with
-its runnable legs and run log, and the grade (PASS; no tier asserted)
+holds the graded fresh-context refutation-charge whole-claim review as
+of 2026-09-18 -- the reviewer's report (verdict refuted-as-stated: the
+escape sentence false by the T_{-1} 17-cycle, THEOREM TP without a
+proof; TP itself proof absent, not disproved) with its runnable legs
+and run log, and the grade (PASS; no tier asserted)
 with the grader's spot-check -- the record behind the card's open
 status.
 

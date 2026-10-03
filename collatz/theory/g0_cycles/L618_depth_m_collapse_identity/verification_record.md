@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L618_depth_m_collapse_identity/verification_record
 desc: |
   Non-author adversarial disposition for the repaired L618 size-law
-  addendum (batch subject 5, frozen pin 5204a79c) — refuted-as-stated
+  addendum (batch subject 5, frozen on 2026-07-31) — refuted-as-stated
   for two independent reasons (the undefined F-cap inventory; the
   proof's consumption of the inadmissibly graded L618(ii) row), with
   the two-sided size law, all 135 exact rows, and every licensed
@@ -20,9 +20,8 @@ updated: 2026-08-05T00:00:00Z
 ***
 
 An isolated fresh-context non-author pass (batch verification, subject 5;
-the independent reviewer, frozen pin
-`5204a79cc259b282121763f233f2bc7486dde708`, judged against the D/E
-batch's repair license) audited the repaired
+the independent reviewer, frozen tree of 2026-07-31T06:43:51Z, judged
+against the D/E batch's repair license) audited the repaired
 [[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]
 dossier and returned **refuted-as-stated** on the dossier whole.
 Survived by name: the two-sided size law, the rescaled law, the
@@ -60,16 +59,15 @@ manifest and receipt audits, page and dependency audits judged against
 the D/E batch's license, disjoint 135-pair reconstruction, six planted
 controls) is retained at
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/_index|evidence/verify/size_law_addendum_audit/]],
-recovered from commit `69a4ef381c8c1d79ea82f221a644ba4ffbde77bc` with
+recovered from the tree as it stood on 2026-09-05 with
 the path and vocabulary repairs its page lists; its checks and frozen
 subject are unchanged, the finding of the D/E batch's license that its
 page audit tests is retained verbatim beside it, and its verdict-time
-ledger is read from the commit that filed the verdict,
-`39937d817239b675d1ca8ba9167f4c4d9bf1d80b`. Rerun from this repository
-on 2026-09-17 it exits 0 with terminal line
-`AUDIT_RESULT PASS (verdict witness reproduced: refuted-as-stated)`,
-every planted control observed. This record carries the verdict and
-every deciding witness in full.
+ledger is read as it stood at the verdict's filing on
+2026-07-31T10:19:04Z. Rerun from this repository on 2026-09-17 it
+exits 0 with terminal line `AUDIT_RESULT PASS (verdict witness
+reproduced: refuted-as-stated)`, every planted control observed. This
+record carries the verdict and every deciding witness in full.
 
 ## Standing (no tier asserted)
 
