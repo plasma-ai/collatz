@@ -20,11 +20,10 @@ updated: 2026-08-04T23:27:19Z
 ***
 
 **Standing: reviewer verdict filed; not graded; no tier asserted.** An
-isolated fresh-context reviewer filed this verdict at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
-on it, so it stands at reviewer-filed standing only — never as an
-accepted grade. No tier move: the row stands as the ledger states it
-(`proved | 0`).
+isolated fresh-context reviewer filed this verdict on 2026-08-01; no
+grading iteration ran on it, so it stands at reviewer-filed standing
+only — never as an accepted grade. No tier move: the row stands as the
+ledger states it (`proved | 0`).
 
 The refuted corollaries are displayed card content, and the L614 row of
 the generated `collatz/lemmas.md` is generated from the card (`collatz

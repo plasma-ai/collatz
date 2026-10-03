@@ -224,9 +224,9 @@ L527's own definitions (`D3`, pd —
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
 setting, and
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]
-(tier 0 in the live ledger — it read tier 1 until a9fa24a6a lowered
-it; consumed by the COROLLARY's item (iii): the archimedean input
-class is pre-killed through it). Classical, statement-level,
+(tier 0 in the live ledger — it read tier 1 until it was lowered on
+2026-09-18; consumed by the COROLLARY's item (iii): the archimedean
+input class is pre-killed through it). Classical, statement-level,
 untranscribed: the parity-vector
 bijection (Terras/Everett; Lagarias's 2-adic conjugacy); lifting the
 exponent at 2. Nothing here consumes L305, L328, L378, L381 or L521.
@@ -276,9 +276,9 @@ embargo; the components are classical and named as such — the
 parity-vector bijection Terras/Everett with Lagarias's 2-adic
 conjugacy, lifting the exponent at 2 — and the inverse-cylinder
 construction is published in substance). The statement's SETTING
-gloss "L379, tier 1" records the standing L379 held until 5155ab64
-lowered it; L379 has since returned to tier 1 on the record filed
-under its `evidence/verify/refutation_review/`.
+gloss "L379, tier 1" records the standing L379 held until it was
+lowered on 2026-09-17; L379 has since returned to tier 1 on the
+record filed under its `evidence/verify/refutation_review/`.
 
 ## Known consumers
 

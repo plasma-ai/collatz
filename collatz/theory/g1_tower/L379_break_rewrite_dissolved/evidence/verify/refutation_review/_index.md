@@ -1,17 +1,18 @@
 ---
 name: theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L379 at subject
-  revision a9fa24a6a: the reviewer's report (verdict refutation-failed on
-  the whole statement), the first grade (WITHHELD on part (e) alone while
-  L376 and L328 read tier 0) and the regrade (PASS; the tier-1 acceptance
-  in the order L328, L376, L379), all by fresh-context sessions identified
-  by role and model, with the reviewer's legs, the planted controls, the
-  regrader's check and recorded outputs; the record L379's tier 1 cites.
+  Independent refutation-charge whole-claim review of L379 as of
+  2026-09-18T00:26:09Z: the reviewer's report (verdict refutation-failed
+  on the whole statement), the first grade (WITHHELD on part (e) alone
+  while L376 and L328 read tier 0) and the regrade (PASS; the tier-1
+  acceptance in the order L328, L376, L379), all by fresh-context sessions
+  identified by role and model, with the reviewer's legs, the planted
+  controls, the regrader's check and recorded outputs; the record L379's
+  tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T06:10:00Z
-updated: 2026-09-18T06:10:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review
@@ -60,7 +61,7 @@ with the prospective tier-1 reading and filing conditions.
 
 [[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/indep_output.txt|indep_output.txt]]: ...
 
-[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L379 at revision a9fa24a6a by a
+[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L379 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): THEOREM U and the five dagger
 promotions re-derived, the thresholds and E1/E3 constants recomputed
 exactly, an uncapped raw-map census of the all-deep first returns, an
@@ -70,9 +71,8 @@ seven findings, none a counterexample or an unproved step.
 
 ***
 
-**Subject.** L379 at revision `a9fa24a6a`
-(`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read from a read-only checkout
-of that revision. Paths read:
+**Subject.** L379 as of 2026-09-18T00:26:09Z, read from a read-only checkout
+of the repository as it stood on that date. Paths read:
 `collatz/theory/g1_tower/L379_break_rewrite_dissolved/_index.md` (the
 `statement:` field in full, on the shortcut map T with plus-lane anchors
 x = 2^d m - 1 and the twin lane parenthetical, is the subject; the whole card
@@ -83,12 +83,13 @@ was displayed and the exposure is disclosed in the report), `_proof.md`
 and `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`; the
 L376, L328 and L379 rows of `collatz/standing.md`; `wiki/verification.md`
 and the Tiers section of `wiki/anatomy.md`. The regrade read the same subject
-as frozen bytes (`git show a9fa24a6a:<path>`) from a read-only checkout at
-`44a692135`, the two premise statement fields at both revisions with their
-live standing prose, L376's `_proof.md` section 1 (LEMMA PW) and its diff
-since `a9fa24a6a`, the filed L376 and L328 records, and the three rows of
-`collatz/standing.md` at both revisions and of `collatz/lemmas.md` at
-`44a692135`.
+as frozen bytes (the paths as they stood on 2026-09-18T00:26:09Z) from a
+read-only checkout of the repository as it stood on 2026-09-18T05:42:56Z,
+the two premise statement fields at both revisions with their
+live standing prose, L376's `_proof.md` section 1 (LEMMA PW) and its
+changes since 2026-09-18T00:26:09Z, the filed L376 and L328 records, and the
+three rows of `collatz/standing.md` at both revisions and of
+`collatz/lemmas.md` as of 2026-09-18T05:42:56Z.
 
 **Verdict and grades.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran fifteen attacks and returned **refutation-failed** on
@@ -107,13 +108,13 @@ proved by an exact continued-fraction certificate (kappa = 57 on
 in both modes and five planted defects each flipping exactly one check. Seven
 findings, none a counterexample or an unproved load-bearing step: the proof's
 section 0 cites L376's card for a fenced-measure inequality L376's statement
-field does not state (Finding 1); both consumed premises stood at tier 0 at
-`a9fa24a6a` (Finding 2); evidence check 4's label overstates and the proof's
-section 3(d) remark "W/187" should read W/186 (Finding 3); the census leg
-does not assert that its hop cap was never reached (Finding 4); the twin-lane
-pole x' = 1 is excluded in the proof but not on the statement surface
-(Finding 5); "C > 0 over any W-hop chain" needs W >= 1 (Finding 6); the E1a
-leg is decoration (Finding 7). The first grader (separately spawned
+field does not state (Finding 1); both consumed premises stood at tier 0 as
+of 2026-09-18T00:26:09Z (Finding 2); evidence check 4's label overstates and
+the proof's section 3(d) remark "W/187" should read W/186 (Finding 3); the
+census leg does not assert that its hop cap was never reached (Finding 4);
+the twin-lane pole x' = 1 is excluded in the proof but not on the statement
+surface (Finding 5); "C > 0 over any W-hop chain" needs W >= 1 (Finding 6);
+the E1a leg is decoration (Finding 7). The first grader (separately spawned
 fresh-context session, Claude Fable 5.1; `grade_withheld.md`) found every
 contract part present, ruled the disclosed whole-card exposure no breach,
 re-derived THEOREM U, the Diophantine/Archimedean pinch, the consumed fenced
@@ -126,24 +127,24 @@ no stale mark and the subject folder is unchanged, a grader distinct from
 author and reviewer may re-apply part (e) under the then-current standing).
 The regrader (separately spawned fresh-context session, Claude Fable 5.1,
 distinct from the author, the reviewer and the first grader; `grade.md`)
-re-applied part (e) under the live ledger at `44a692135`, where L376 and
-L328 read tier 1 with no stale mark on filed graded records, re-derived the
-two most load-bearing steps and recomputed them by a third route
-(`grader_check.py`), reran the author evidence from the frozen bytes and the
-reviewer's three legs, and graded the report **PASS**: the tier-1 acceptance
-of L379, in the order L328, L376, L379. The first grade's judgment is
-preserved as written; the regrade is the judgment that authorizes the
+re-applied part (e) under the live ledger as of 2026-09-18T05:42:56Z, where
+L376 and L328 read tier 1 with no stale mark on filed graded records,
+re-derived the two most load-bearing steps and recomputed them by a third
+route (`grader_check.py`), reran the author evidence from the frozen bytes
+and the reviewer's three legs, and graded the report **PASS**: the tier-1
+acceptance of L379, in the order L328, L376, L379. The first grade's judgment
+is preserved as written; the regrade is the judgment that authorizes the
 standing.
 
-**Dependency rows.** The report read `collatz/standing.md` at `a9fa24a6a`,
-then the live tip of `main`, and the two readings coincided: L376 proved,
-tier 0; L328 proved, tier 0; L379 proved, tier 0; no stale mark on any of
-the three. L376 is load-bearing for
-the fenced thresholds 80/662, C-dagger and E2; L328 for E1 and E3; THEOREM U,
+**Dependency rows.** The report read `collatz/standing.md` as of
+2026-09-18T00:26:09Z, then the live tip of `main`, and the two readings
+coincided: L376 proved, tier 0; L328 proved, tier 0; L379 proved, tier 0; no
+stale mark on any of the three. L376 is load-bearing for the fenced
+thresholds 80/662, C-dagger and E2; L328 for E1 and E3; THEOREM U,
 A-dagger, S-dagger, K-dagger with its census, L-dagger and R-dagger consume
-nothing beyond elementary arithmetic. The regrade read the live table at
-`44a692135`: L376 and L328 proved, tier 1, no stale mark, each on its own
-graded refutation-charge record at subject revision `a9fa24a6a`
+nothing beyond elementary arithmetic. The regrade read the live table as of
+2026-09-18T05:42:56Z: L376 and L328 proved, tier 1, no stale mark, each on
+its own graded refutation-charge record as of 2026-09-18T00:26:09Z
 (`collatz/theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/`,
 PASS with tier 1 asserted;
 `collatz/theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/`,
@@ -171,14 +172,14 @@ live standing.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `break_ledger.md`,
 `evidence/_index.md` and `evidence/main.py` are the reviewed bytes:
-`git diff a9fa24a6a HEAD -- collatz/theory/g1_tower/L379_break_rewrite_dissolved`
-showed, before this filing, one file, `_index.md`, changed in its `updated:`
+before this filing the L379 folder differed from its text of
+2026-09-18T00:26:09Z in one file, `_index.md`, changed in its `updated:`
 stamp and its Current standing paragraph only. This filing changes the card's
 `tier:` line, `updated:` stamp and body, adds the `evidence/verify/` pages and
 this folder, and adds the `verify/` index row and a new `updated:` stamp to
 `evidence/_index.md`; no mathematical text changed, and the statement field,
 `_proof.md`, `break_ledger.md` and `evidence/main.py` are byte-identical to
-`a9fa24a6a`.
+their text of 2026-09-18T00:26:09Z (and still so on 2026-10-02).
 The wording repairs the review recommends (Findings 3 to 7) and the citation
 repair of `_proof.md` section 0 (the regrade's fifth condition) are not made
 here; each is an edit to a reviewed byte and, when made, is disclosed on the
@@ -236,17 +237,17 @@ exit 0; and each of the five controls exited 1 with exactly its targeted
 check failing.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof, ledger page and author evidence as written
-at `a9fa24a6a`, under the full report contract: restatement, a checklist with
-every mode and pattern given a verdict, three re-derived weakest steps, the
-strongest attack (a structurally different counterexample search on the two
-finite sentences plus the exact certificate of the consumed fenced measure),
-the dependency reading, and fifteen attacks with runnable legs. The regrade's
-PASS is the tier-1 acceptance of the whole statement. It does not review
-L376's or L328's proofs: the fenced clause is assessed as LEMMA PW, which this
-record proves independently, and E1/E3 as the implication from L328's
-statement field; it does not verify Rhin's proof; it reads no research or
-door page. Tier 2 is not in reach: no Lean declaration exists for L379. The
+review of the statement, proof, ledger page and author evidence as written on
+2026-09-18T00:26:09Z, under the full report contract: restatement, a checklist
+with every mode and pattern given a verdict, three re-derived weakest steps,
+the strongest attack (a structurally different counterexample search on the
+two finite sentences plus the exact certificate of the consumed fenced
+measure), the dependency reading, and fifteen attacks with runnable legs. The
+regrade's PASS is the tier-1 acceptance of the whole statement. It does not
+review L376's or L328's proofs: the fenced clause is assessed as LEMMA PW,
+which this record proves independently, and E1/E3 as the implication from
+L328's statement field; it does not verify Rhin's proof; it reads no research
+or door page. Tier 2 is not in reach: no Lean declaration exists for L379. The
 reviewer disclosed that displaying the card whole exposed its Significance,
 Doors, Current standing and Roadmap prose; both graders weighed the exposure
 and found no contamination.
@@ -275,5 +276,6 @@ from a since-fixed bug in the reviewer's own duty-ratio computation and exit
 final script), `control0.py` (byte-identical to the frozen
 `evidence/main.py`, which is unchanged), the regrader's captures of the
 author evidence's own output and its timing files, and the `frozen/`
-extraction (the subject is `git show a9fa24a6a:<path>`). Reviewer and graders
-are identified by role and model only.
+extraction (the subject is the named paths as they stood on
+2026-09-18T00:26:09Z). Reviewer and graders are identified by role and model
+only.

@@ -3,12 +3,12 @@ name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutati
 title: 'L611 read-set exposure ruling: refutation_review'
 desc: |
   Materiality ruling by a separately spawned fresh-context grader (Claude
-  Fable 5.1) on the read-set exposure in the filed L611 review at
-  73184abac: the commission named the whole card and evidence tree under
-  the contract then in force, so the reviewer received the card's tier-0
-  booking, its Current standing with the pre-repair verdict and the
-  author's fidelity attestation, Roadmap, How to verify and a sibling
-  verdict; content test part by part; ruling IMMATERIAL.
+  Fable 5.1) on the read-set exposure in the filed L611 review of
+  2026-07-30T23:11:06Z: the commission named the whole card and evidence
+  tree under the contract then in force, so the reviewer received the
+  card's tier-0 booking, its Current standing with the pre-repair verdict
+  and the author's fidelity attestation, Roadmap, How to verify and a
+  sibling verdict; content test part by part; ruling IMMATERIAL.
 tags: []
 sources: []
 created: 2026-09-18T08:17:58Z
@@ -20,9 +20,9 @@ updated: 2026-09-18T08:30:40Z
 ***
 
 Ruling by a separately spawned fresh-context grader (Claude Fable 5.1), made
-on a detached read-only checkout of the corpus at `f75ee811c`. Every fact
-below was read from the files named. Line numbers refer to the files at
-`f75ee811c` unless a revision is given.
+on a detached read-only checkout of the corpus as it stood on 2026-09-18.
+Every fact below was read from the files named. Line numbers refer to the
+files as of 2026-09-18 unless a revision is given.
 
 ## Subject
 
@@ -30,8 +30,8 @@ below was read from the files named. Line numbers refer to the files at
   `collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/`
   (`_index.md`, `report.md`, `grade.md`, `countersign.md`,
   `harness_readme.md`, `verify_l611_repair.py`, three `pdftotext` files).
-- Subject revision: `73184abac` (`73184abac139bc17170eb233fae1fc499986b086`;
-  `report.md` line 54, record `_index.md` lines 62-64). At the pin the card
+- Subject: the text as it stood on 2026-07-30T23:11:06Z (`report.md` line
+  54, record `_index.md` lines 62-64). At the pin the card
   was `math/g1_tower/L611_ess_uniform_count_import_row/_index.md`; today it
   is `collatz/theory/g1_tower/L611_ess_uniform_count_import_row/_index.md`.
 - What rests on the record: the card's front matter reads `tier: 1` (line 47);
@@ -45,12 +45,13 @@ below was read from the files named. Line numbers refer to the files at
   not the operative grade (record `_index.md` line 28).
 - Read set as the report states it (`report.md` Header, lines 50-103): the
   five pinned rows' cards and complete evidence trees (L591, L610, L611,
-  L612, L613), extracted with `git archive 73184abac...` "into the
-  reviewer's own scratch directory; no subject was read from a working-tree
-  copy" (lines 55-58); "Repair records read:" the pre-repair refutation
-  report and the preceding batch's report (lines 81-83); the pinned
-  `math/lemmas.md` and one live ledger read at filing (lines 84-86); the
-  three published PDFs, digest-matched (lines 95-99).
+  L612, L613), extracted with `git archive` of the tree as it stood on
+  2026-07-30T23:11:06Z "into the reviewer's own scratch directory; no
+  subject was read from a working-tree copy" (lines 55-58); "Repair records
+  read:" the pre-repair refutation report and the preceding batch's report
+  (lines 81-83); the pinned `math/lemmas.md` and one live ledger read at
+  filing (lines 84-86); the three published PDFs, digest-matched (lines
+  95-99).
 
 ## Exposure
 
@@ -58,9 +59,9 @@ below was read from the files named. Line numbers refer to the files at
 "`math/g1_tower/L611_ess_uniform_count_import_row/_index.md` and the
 complete `math/g1_tower/L611_ess_uniform_count_import_row/evidence/` tree,
 including `evidence/verify/`" (`report.md` lines 67-71): the whole card,
-front matter and body. At `73184abac`
-(`git show 73184abac:math/g1_tower/L611_ess_uniform_count_import_row/_index.md`)
-the card carried, outside the `statement:` field (lines 16-45):
+front matter and body. As of 2026-07-30T23:11:06Z the card
+(`math/g1_tower/L611_ess_uniform_count_import_row/_index.md`) carried, outside
+the `statement:` field (lines 16-45):
 
 - Front matter `tier: 0` (line 47).
 - "Source pins and provenance" (lines 123-139), with a sibling verdict at
@@ -77,9 +78,9 @@ the card carried, outside the `statement:` field (lines 16-45):
   authoring chain" (lines 195-197).
 - "Current standing" (lines 199-227): "Proved as repaired, tier 0 — the card
   above is the repaired card; the refuted verdict attaches to the pre-repair
-  card only. The pooled dependency-ordered docket pass of record (freeze pin
-  837cce4d) adjudicated the pinned card refuted-as-stated, graded and
-  accepted by the commissioning front, on exactly one defect, quoted: 'On
+  card only. The pooled dependency-ordered docket pass of record (frozen on
+  2026-07-30T13:22:29Z) adjudicated the pinned card refuted-as-stated, graded
+  and accepted by the commissioning front, on exactly one defect, quoted: 'On
   PDF page 2, equation (1.3) literally quantifies nonempty I ⊆ {1,…,r},
   whereas ESS and L611 require I ⊆ {1,…,n}. ...' The repair executes exactly
   that shape: the 'same nondegeneracy convention … no discrepancy remains'
@@ -109,24 +110,25 @@ prints {1..r}, not {1..n}, in eq (1.3) ... while the ESS Theorem 1.1 import,
 the Evertse-Gyory precursor, the B_W specialization, and the count-only scope
 survived; the repaired card consumed those findings."
 
-The diff of the card between the pre-repair freeze pin `837cce4d` and the
-subject pin `73184abac` (computed from two `git show` copies) touches only
-the seam-audit paragraph (lines 83-97) and the Current standing and Roadmap
-sections; Source pins, Significance and How-to-verify were already on the
-pre-repair card the earlier pass reviewed.
+The diff of the card between the pre-repair freeze of 2026-07-30T13:22:29Z
+and the subject pin of 2026-07-30T23:11:06Z (computed from copies of the
+two texts) touches only the seam-audit paragraph (lines 83-97) and the
+Current standing and Roadmap sections; Source pins, Significance and
+How-to-verify were already on the pre-repair card the earlier pass
+reviewed.
 
 **Classification.** Under the contract in force at the pin
-(`73184abac:wiki/nodes/verify.md`): the exclusions read "No author plan,
-memory, motivating narrative, or any 'why we believe this' text — the
-artifact is the claim page, not the author's summary of it. ... No route or
-sibling information beyond the artifact itself" (lines 155-158); the freeze
-rule reads "a concrete frozen artifact (claim page, proof, construction,
-computation) ... When a claim's canonical statement is a section of a shared
-page, the freeze pins the whole page and the seed names the section;
-partial-page freezes are not a thing" (lines 28-34); the seed names "the
-paths of the claim pages and any code" as the frozen artifact (lines
-111-113); and the tier flow requires that "the standing paragraph and the
-roadmap boxes state the new standing in the same filing" (lines 225-228).
+(`wiki/nodes/verify.md` as it stood on 2026-07-30T23:11:06Z): the exclusions
+read "No author plan, memory, motivating narrative, or any 'why we believe
+this' text — the artifact is the claim page, not the author's summary of it.
+... No route or sibling information beyond the artifact itself" (lines
+155-158); the freeze rule reads "a concrete frozen artifact (claim page,
+proof, construction, computation) ... When a claim's canonical statement is a
+section of a shared page, the freeze pins the whole page and the seed names
+the section; partial-page freezes are not a thing" (lines 28-34); the seed
+names "the paths of the claim pages and any code" as the frozen artifact
+(lines 111-113); and the tier flow requires that "the standing paragraph and
+the roadmap boxes state the new standing in the same filing" (lines 225-228).
 The current `wiki/verification.md` likewise says "freeze the whole page and
 identify the section" (lines 61-64) and excludes "explanations of why the
 claim should be true, sibling verdicts" (lines 122-125). Neither text says
@@ -151,8 +153,8 @@ set" (lines 132-138), recorded "Excluded communication or search exposure:
 none disclosed" (line 143) and concluded "The reviewer was fresh-context and
 read only the commissioned set" (line 270), applying no content test to this
 text. The record `_index.md` Independence paragraph (lines 131-147) restates
-the read set without naming the exposure; the card's Standing at
-`f75ee811c` says "an isolated fresh-context reviewer reading only bytes at
+the read set without naming the exposure; the card's Standing on 2026-09-18
+says "an isolated fresh-context reviewer reading only bytes at
 pin" (lines 213-215) without naming it. The exposure is therefore real and
 undisclosed as such; the acceptance rests on this record.
 
@@ -168,8 +170,9 @@ pins line 132 ("L591 is a discipline model only, not a mathematical
 dependency"), a sentence already on the pre-repair card and already restated
 by the pre-repair report ("L591 supplies provenance discipline only and
 contributes no mathematical premise",
-`73184abac:.fractal/<the pre-repair reviewer's node>/REPORT.md` lines
-467-468). Nothing from Current standing or Roadmap is restated.
+`.fractal/<the pre-repair reviewer's node>/REPORT.md` as it stood on
+2026-07-30T23:11:06Z lines 467-468). Nothing from Current standing or Roadmap
+is restated.
 
 **(b) Checklist (lines 243-292).** Item 1 (the carrier's
 outside-finitely-many-classes result) reads Significance lines 155-162. Item
@@ -300,14 +303,15 @@ the two sentences below supply.
 **Paragraph for the record `_index.md`** (to follow the Independence
 paragraph):
 
-**Read-set exposure.** The commission named the whole card at `73184abac`
-and its complete `evidence/` tree as the subject, under the contract in force
-at the pin (`73184abac:wiki/nodes/verify.md`), which made the claim page
-itself the artifact and had the card's own Current standing and Roadmap carry
-its standing; so the reviewer received, beyond the `statement:` field and the
-body notes the report treats as claim surfaces, the card's front-matter
-`tier: 0`, its Current standing (the pre-repair refuted-as-stated verdict at
-freeze pin `837cce4d` with its one quoted defect and its quoted "those
+**Read-set exposure.** The commission named the whole card as of
+2026-07-30T23:11:06Z and its complete `evidence/` tree as the subject, under
+the contract in force at the pin (`wiki/nodes/verify.md` as it stood on
+2026-07-30T23:11:06Z), which made the claim page itself the artifact and had
+the card's own Current standing and Roadmap carry its standing; so the
+reviewer received, beyond the `statement:` field and the body notes the
+report treats as claim surfaces, the card's front-matter `tier: 0`, its
+Current standing (the pre-repair refuted-as-stated verdict at the freeze of
+2026-07-30T13:22:29Z with its one quoted defect and its quoted "those
 survived the stated attacks" sentence, the note that the refutation was
 graded and accepted in the commissioning chain, the adoption of that pass's
 keeper harness, "the row stays proved, tier 0, as repaired", the pooled

@@ -1,4 +1,4 @@
-"""Grader's own checks for L379 at a9fa24a6a (regrade).
+"""Grader's own checks for L379 as of 2026-09-18 (regrade).
 
 Routes chosen to differ from the author's evidence (closed-form hops,
 ln 2 by sum 1/(k 2^k), log2(3) by tools.core.exactlog) and from the

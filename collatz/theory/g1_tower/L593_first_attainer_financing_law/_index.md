@@ -120,21 +120,21 @@ independent fresh-context adversarial pass (a full re-derivation in this
 card's coordinates) and one detached re-walk that re-ran every check from
 a clean destination with byte-identical outputs — both non-author with
 respect to the map but SAME-CHAIN. An outside fresh-context
-adversarial pass, charged to refute and reading only bytes at pin
-`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived all four faces on a
-structurally disjoint route (exhaustive finite depth/gap words plus
-whole-anchor-hop advancement) and attacked exactly the repaired faces —
-zero clearance, reset/carry ties, non-maximal sub-stretches, the L305
-convention — refuting no identity; its one finding was the evidence's
-coverage sentence (the first-attainer cross-check skipped the `Q = 0`
-face; witness seed 259, anchor time 0: true first attainer at time 7 with
-score −5 against the immediate anchor's −7), and the harness now checks
-the raw first attainer on every role including that face, with its own
-firing mutation control. Tier stays 0: the row consumes L577 at its
-live tier 1 (the batch dependency-ordered verify pass ran and booked
-it; this row's own tier assertion is a separate act). Row citations read
-live tiers: L577 tier 1, L578 tier 0 (at a9fa24a6a it read tier 1), L305
-tier 0 (author-recorded), L428 open (machinery citation).
+adversarial pass, charged to refute and reading only bytes at the pin of
+2026-07-30, re-derived all four faces on a structurally disjoint route
+(exhaustive finite depth/gap words plus whole-anchor-hop advancement) and
+attacked exactly the repaired faces — zero clearance, reset/carry ties,
+non-maximal sub-stretches, the L305 convention — refuting no identity; its
+one finding was the evidence's coverage sentence (the first-attainer
+cross-check skipped the `Q = 0` face; witness seed 259, anchor time 0:
+true first attainer at time 7 with score −5 against the immediate anchor's
+−7), and the harness now checks the raw first attainer on every role
+including that face, with its own firing mutation control. Tier stays 0:
+the row consumes L577 at its live tier 1 (the batch dependency-ordered
+verify pass ran and booked it; this row's own tier assertion is a separate
+act). Row citations read live tiers: L577 tier 1, L578 tier 0 (as of
+2026-09-18 it read tier 1), L305 tier 0 (author-recorded), L428 open
+(machinery citation).
 
 ## Roadmap
 

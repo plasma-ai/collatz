@@ -169,8 +169,8 @@ raw map; the mantissa-1 fiber notes; and a planted-defect negative
 control. Exact integer and Fraction arithmetic throughout.
 
 **Current standing.** Proved at tier 1. The whole statement survived
-an independent fresh-context refutation-charge review at revision
-`a9fa24a6a` (reviewer: fresh-context session, Claude Fable 5.1),
+an independent fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1),
 first graded **WITHHELD** on dependency standing alone by a
 separately spawned fresh-context grader (Claude Fable 5.1) while
 L376 and L328 read tier 0, then graded **PASS** by a second
@@ -178,7 +178,7 @@ separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author, reviewer and first grader, once both premises stood at
 tier 1 on filed records; the record is retained under
 [[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the
+whose filing page names the subject by date and paths, the
 reviewer and both graders by role and model, and the dependency
 rows read. The reviewer disclosed that printing the card whole exposed
 its body beyond the statement field — the report and both grades name
@@ -221,10 +221,10 @@ certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
 L-dagger and R-dagger consume nothing beyond elementary arithmetic.
 The reviewed text is the current text of the statement field, of
 [_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
-the evidence: `git diff a9fa24a6a` on this folder shows only this
+the evidence: since 2026-09-18 this folder has changed only in this
 card's tier line and body, the `verify/` index row in
-`evidence/_index.md`, and the added `evidence/verify/` record
-changed. Earlier passes on this row left no retained record and
+`evidence/_index.md`, and the added `evidence/verify/` record.
+Earlier passes on this row left no retained record and
 carry no standing. The review's non-blocking repairs
 (Findings 3 to 7) and the citation repair of the proof's section 0
 are open Roadmap items; each is an edit to a reviewed byte and is

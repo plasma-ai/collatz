@@ -211,55 +211,55 @@ record is retained under
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 the batch dependency-ordered post-repair pass (L591, L610, L611, L612,
 L613; L611 third, with no batch-internal premise), an isolated
-fresh-context reviewer reading only bytes at pin
-`73184abac139bc17170eb233fae1fc499986b086`, adjudicated this row
-refutation-failed whole — "The repaired carrier-seam disclosure matches
-the authenticated sources, the ESS and Evertse--Győry transcriptions and
-specialization survived, all reproducibility notes reran as stated, and
-no load-bearing dependency was found" — and its report (`report.md`:
-Header, Independence, L611 (a)–(e) and Verdict) and structurally
-disjoint leg `verify_l611_repair.py` with its run sheet are filed there.
-The tier rests on the grade of that report by a separately spawned
-fresh-context grader (Claude Fable 5.1; `grade.md`), distinct from the
-author and the reviewer: PASS, asserting tier 1 after re-deriving the
-transcription, the carrier seam and the `B_W` substitution against the
-held sources and rerunning every leg, in force under five refiling
-conditions that this filing meets; the reviewer's model is not
-disclosed.  The commission gave the reviewer the whole card at the pin,
-so its Current standing, Roadmap and How-to-verify prose (the pre-repair
-verdict with its quoted defect and survival sentence, the tier-0 booking,
-the author's statement-fidelity attestation, and this pass named as the
-next gate) and an L591 sibling verdict were read with the statement; a
-separately spawned fresh-context grader (Claude Fable 5.1) ruled that
-exposure immaterial to this acceptance, every report fact that also
-appears in that text having an allowed source in the pre-repair report
-the assignment named, in the subject's own evidence pages or in the
-reviewer's own work, and the record page states the ruling.  `depends_on`
-is empty, so no premise tier gates the acceptance and no filing order was
-needed.  The card asserts no tier of its own: the author's own earlier
-booking of tier 1 on the same report is void, and the countersign of
-that booking by the parent node's non-author grader (Claude Fable 5,
-`claude-fable-5`, the stamp on the section the countersign was appended
-to, as its filing records; that grader is the parent of the author's
-node; it did not author the claim, did not commission the reviewer, and
-did not write the report) is retained as the earlier non-author
-confirmation, filed as `countersign.md`; the row read tier 1 on that
-booking and that countersign through a9fa24a6a, was lowered to tier 0 at
-d27d5376c for want of a retained record, and returns to tier 1 at this
-filing on the grade.  The reviewed text is the card at 73184abac, then
-under `math/`; the `statement:` field is byte-identical to it.  Card
-prose outside the statement changed after the review: the source pins
-became library-card links, `evidence/main.py` was reduced when its
-digest checks moved to the library cards' provenance lines (with
-`evidence/assets/SHA256SUMS` and the cached `results.json` removed), and
-this section records the pass; the reviewer's leg passes on the pinned
-card and on this one.
+fresh-context reviewer reading only bytes at the pin of
+2026-07-30T23:11:06Z, adjudicated this row refutation-failed whole — "The
+repaired carrier-seam disclosure matches the authenticated sources, the
+ESS and Evertse--Győry transcriptions and specialization survived, all
+reproducibility notes reran as stated, and no load-bearing dependency was
+found" — and its report (`report.md`: Header, Independence, L611 (a)–(e)
+and Verdict) and structurally disjoint leg `verify_l611_repair.py` with
+its run sheet are filed there. The tier rests on the grade of that report
+by a separately spawned fresh-context grader (Claude Fable 5.1;
+`grade.md`), distinct from the author and the reviewer: PASS, asserting
+tier 1 after re-deriving the transcription, the carrier seam and the
+`B_W` substitution against the held sources and rerunning every leg, in
+force under five refiling conditions that this filing meets; the
+reviewer's model is not disclosed.  The commission gave the reviewer the
+whole card at the pin, so its Current standing, Roadmap and How-to-verify
+prose (the pre-repair verdict with its quoted defect and survival
+sentence, the tier-0 booking, the author's statement-fidelity
+attestation, and this pass named as the next gate) and an L591 sibling
+verdict were read with the statement; a separately spawned fresh-context
+grader (Claude Fable 5.1) ruled that exposure immaterial to this
+acceptance, every report fact that also appears in that text having an
+allowed source in the pre-repair report the assignment named, in the
+subject's own evidence pages or in the reviewer's own work, and the
+record page states the ruling.  `depends_on` is empty, so no premise tier
+gates the acceptance and no filing order was needed.  The card asserts no
+tier of its own: the author's own earlier booking of tier 1 on the same
+report is void, and the countersign of that booking by the parent node's
+non-author grader (Claude Fable 5, `claude-fable-5`, the stamp on the
+section the countersign was appended to, as its filing records; that
+grader is the parent of the author's node; it did not author the claim,
+did not commission the reviewer, and did not write the report) is
+retained as the earlier non-author confirmation, filed as
+`countersign.md`; the row read tier 1 on that booking and that
+countersign through 2026-09-18T00:26:09Z, was lowered to tier 0 on
+2026-09-18T01:58:31Z for want of a retained record, and returns to tier 1
+at this filing on the grade.  The reviewed text is the card as of
+2026-07-30T23:11:06Z, then under `math/`; the `statement:` field is
+byte-identical to it.  Card prose outside the statement changed after the
+review: the source pins became library-card links, `evidence/main.py` was
+reduced when its digest checks moved to the library cards' provenance
+lines (with `evidence/assets/SHA256SUMS` and the cached `results.json`
+removed), and this section records the pass; the reviewer's leg passes on
+the pinned card and on this one.
 
 History, kept for the record and not the warrant for the current text.
 The pre-repair card was adjudicated refuted-as-stated by the earlier
-batch pass at freeze pin 837cce4d, graded and accepted in the
-commissioning chain, not by the author, on exactly one defect, quoted:
-"On PDF page 2, equation (1.3) literally quantifies nonempty
+batch pass at the freeze of 2026-07-30T13:22:29Z, graded and accepted in
+the commissioning chain, not by the author, on exactly one defect,
+quoted: "On PDF page 2, equation (1.3) literally quantifies nonempty
 I ⊆ {1,…,r}, whereas ESS and L611 require I ⊆ {1,…,n}.  This is an
 evident source typo, not a counterexample to ESS, but silently repairing
 it makes the card's source-fidelity consequence false as written."  The
@@ -293,11 +293,11 @@ in this corpus.
   under evidence/verify/.
 - [x] Independent fresh-context verification of the repaired row:
   refutation-failed under the batch dependency-ordered post-repair pass
-  at pin `73184abac`, graded PASS with tier 1 asserted by a separately
-  spawned grader (`depends_on` is empty, so no premise tier gated the
-  filing); the report, the reviewer's leg with its run sheet and inputs,
-  the grade, and the parent node's non-author grader's countersign of the
-  earlier booking are retained under
+  at the pin of 2026-07-30T23:11:06Z, graded PASS with tier 1 asserted by
+  a separately spawned grader (`depends_on` is empty, so no premise tier
+  gated the filing); the report, the reviewer's leg with its run sheet
+  and inputs, the grade, and the parent node's non-author grader's
+  countersign of the earlier booking are retained under
   `evidence/verify/refutation_review/`.
 - [ ] A further review cycle itemizes the four checklist patterns added
   to `wiki/verification.md` after the pin (extremal claims in the

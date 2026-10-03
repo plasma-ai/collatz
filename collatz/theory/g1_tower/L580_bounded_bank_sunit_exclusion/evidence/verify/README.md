@@ -23,7 +23,7 @@ first, from the repository root:
 
 ```sh
 mkdir -p /tmp/L580_frozen_root
-git archive a5e5451d0d6605183beb2ce10b43ca6afa5ae0de | tar -x -C /tmp/L580_frozen_root
+git archive <the tree as it stood on 2026-07-29> | tar -x -C /tmp/L580_frozen_root
 ```
 
 Exact rerun from the repository root:

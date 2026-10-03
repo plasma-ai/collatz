@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-03T01:43:10Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify
@@ -21,8 +21,8 @@ updated: 2026-09-19T01:07:53Z
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index|refutation_review/]]: The retained record of L611's independent post-repair verification at
-73184abac, from git history: the reviewer's report on the five-row batch
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/_index|refutation_review/]]: The retained record of L611's independent post-repair verification as of
+2026-07-30, from git history: the reviewer's report on the five-row batch
 (L611 third; verdict refutation-failed) with its disjoint L611 leg, run
 sheet and inputs, and the separately spawned grader's grade (PASS, tier
 1 under five refiling conditions, met here); the author's node's earlier
@@ -32,16 +32,16 @@ retained; a fresh grader ruled the read-set exposure immaterial.
 ***
 
 The verification lane for L611. `refutation_review/` is the
-record of the independent post-repair pass on the repaired row at subject
-revision `73184abac139bc17170eb233fae1fc499986b086`; its filing page names
-the paths read, quotes the verdict and the grade, identifies the reviewer
-and the grader by role and by model where disclosed, gives the rerun lines
-of the reviewer's leg `verify_l611_repair.py` with their exit codes,
-records the author's node's own earlier grade as void and the parent node's
-non-author grader's countersign of that booking as the earlier non-author
-confirmation, and records the dependency reading. `main.py` beside it is
-the keeper harness delivered by the earlier pass on the PRE-repair card
-(freeze pin 837cce4d), whose verdict on the then-card was refuted-as-stated
+record of the independent post-repair pass on the repaired row as of
+2026-07-30T23:11:06Z; its filing page names the paths read, quotes the
+verdict and the grade, identifies the reviewer and the grader by role and
+by model where disclosed, gives the rerun lines of the reviewer's leg
+`verify_l611_repair.py` with their exit codes, records the author's node's
+own earlier grade as void and the parent node's non-author grader's
+countersign of that booking as the earlier non-author confirmation, and
+records the dependency reading. `main.py` beside it is the keeper harness
+delivered by the earlier pass on the PRE-repair card (frozen on
+2026-07-30T13:22:29Z), whose verdict on the then-card was refuted-as-stated
 on the carrier's eq (1.3) index-set note -- the frozen Evertse 2004 carrier
 prints {1..r}, not {1..n}, so the card's "same nondegeneracy convention"
 note was false -- while the ESS Theorem 1.1 import, the Evertse–Győry

@@ -203,8 +203,8 @@ not prove ESS or exhaust a divergent orbit.
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The batch dependency-ordered verification pass of record (freeze pin
-837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+The batch dependency-ordered verification pass of record (frozen on
+2026-07-30) adjudicated the pinned card refuted-as-stated, graded and
 accepted in the commissioning chain, not by the author, on a false
 consequence note and two dependency edges, quoted: "At the largest
 allowed ε=1, the card's own formula gives K_ε=2, not 1", so

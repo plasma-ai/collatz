@@ -23,21 +23,21 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct
 from the author and from the reviewer; given only this grading assignment.
 
 - Report graded: `collatz/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/report.md`
-- Subject: revision `a9fa24a6a` (`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`),
-  paths `collatz/theory/g1_tower/L379_break_rewrite_dissolved/_index.md`
+- Subject: the following paths as of 2026-09-18:
+  `collatz/theory/g1_tower/L379_break_rewrite_dissolved/_index.md`
   (statement field and card), `_proof.md`, `break_ledger.md`,
   `evidence/_index.md`, `evidence/main.py`; premises read at their statement
   fields, `collatz/theory/g1_tower/L376_no_u1_return_pw/_index.md` and
   `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`;
-  standing rows in `collatz/standing.md`. The commit resolves; the read-only
-  checkout stayed clean before and after every rerun; `a9fa24a6a` is also the
-  live tip of `main` at grading time, so the frozen and live dependency
-  readings coincide.
+  standing rows in `collatz/standing.md`. The read-only checkout stayed clean
+  before and after every rerun; the tree of 2026-09-18 was also the live tip
+  of `main` at grading time, so the frozen and live dependency readings
+  coincide.
 
 ## Grade: WITHHELD
 
-**Tier asserted: none.** L379 stays at tier 0. Tier 1 is declined at
-`a9fa24a6a` because report part (e) is unmet: both consumed premises, L376 and
+**Tier asserted: none.** L379 stays at tier 0. Tier 1 is declined as of
+2026-09-18 because report part (e) is unmet: both consumed premises, L376 and
 L328, stand at tier 0 in the live ledger, and they are load-bearing for four
 sentences of the statement (the fenced thresholds 80/662 and E2 through L376;
 E1 and E3 through L328). Under the report contract a tier-0 load-bearing
@@ -166,13 +166,12 @@ statement, no partial tier is asserted.
 
 1. **Prospective tier-1 reading.** This report needs no repeat if the subject
    is unchanged. When L328 and then L376 (which depends on L328) stand at
-   tier >= 1 with no stale mark in the live ledger, and
-   `git diff a9fa24a6a HEAD -- collatz/theory/g1_tower/L379_break_rewrite_dissolved`
-   is empty, a grader distinct from author and reviewer may re-apply (e)
-   under the then-current standing; with (e) met, this report's
-   refutation-failed verdict and this grade's mathematical check warrant the
-   tier-1 acceptance under the tier law. Promotion order: L328, L376, L379,
-   recorded on all three cards.
+   tier >= 1 with no stale mark in the live ledger, and the L379 folder is
+   unchanged from its text of 2026-09-18, a grader distinct from author and
+   reviewer may re-apply (e) under the then-current standing; with (e) met,
+   this report's refutation-failed verdict and this grade's mathematical
+   check warrant the tier-1 acceptance under the tier law. Promotion order:
+   L328, L376, L379, recorded on all three cards.
 2. **Finding 1 repair before that acceptance.** Either L376's statement field
    exposes LEMMA PW's inequality (|L3 - p/q| > 1/(57 q^2) for all p and
    1 <= q <= q_217 - 1) so the cited claim asserts the consumed clause, or
@@ -186,8 +185,8 @@ statement, no partial tier is asserted.
    with the report and this grade, with rerun instructions; regenerate the
    captured output from the final `indep.py` and do not file
    `indep_run1_output.txt` as it stands. The record identifies the subject by
-   `a9fa24a6a` and paths only, with no byte hashes and no seat, session or
-   harness names.
+   date (2026-09-18) and paths only, with no byte hashes and no seat, session
+   or harness names.
 4. **Non-blocking author repairs** the integrator should reconcile: Finding 3
    (proof Section 3(d) "W/187" remark is wrong, should read W/186; evidence
    check 4 label "via 3^2226 > 2^3528" overstates), Finding 4 (assert the

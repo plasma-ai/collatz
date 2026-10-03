@@ -116,12 +116,12 @@ harvested from real T-orbits. Exact integer and Fraction arithmetic
 throughout; negative controls with teeth.
 
 **Current standing.** Proved at tier 1. The whole statement survived
-an independent fresh-context refutation-charge review at revision
-`a9fa24a6a` (reviewer: fresh-context session, Claude Fable 5.1),
+an independent fresh-context refutation-charge review as of 2026-09-18
+(reviewer: fresh-context session, Claude Fable 5.1),
 graded **PASS** by a separately spawned fresh-context grader (Claude
 Fable 5.1); the record is retained under
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer
+whose filing page names the subject by date and paths, the reviewer
 and the grader by role and model, and the dependency rows read. The
 reviewer disclosed that displaying the card whole exposed its body
 beyond the statement (the grader's ruling names the Current standing

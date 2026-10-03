@@ -1,9 +1,9 @@
 ---
 name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/harness_readme
-title: Run sheet of the reviewer's batch harness at 73184abac
+title: Run sheet of the reviewer's batch harness of 2026-07-30
 desc: |
   The reviewer's run sheet for the structurally disjoint legs of the
-  post-repair batch pinned at 73184abac, copied from git history and reduced
+  post-repair batch pinned on 2026-07-30, copied from git history and reduced
   on filing: the rerun of the filed L611 leg from this folder, the flags of the
   other legs, why each route shares no primitive with the author's, and the
   named failing inputs of every mutation. Only the L611 leg is filed beside
@@ -14,20 +14,20 @@ created: 2026-09-18T04:20:00Z
 updated: 2026-09-18T04:20:00Z
 ---
 
-# Run sheet of the reviewer's batch harness at 73184abac
+# Run sheet of the reviewer's batch harness of 2026-07-30
 
 ***
 
 **Provenance.** Copied from
-`c5073f17c:.fractal/<the reviewer's node>/harness/README.md`. What the file
-is: the reviewer's run sheet for the batch harness at subject revision
-`73184abac139bc17170eb233fae1fc499986b086` -- one leg per row of the
-post-repair batch. Only the L611 leg, `verify_l611_repair.py`, is filed in
-this folder; the other legs are at the source commit, and the fresh author
-reruns their commands took as inputs were never committed. `<the reviewer's
-node>` replaces the node name in the source path above (the node whose
-committed surface is the `.fractal/` estate at `c5073f17c`). Reduced on
-filing per wiki/verification.md: the launch commands, which named the
+`.fractal/<the reviewer's node>/harness/README.md` as it stood on
+2026-07-31. What the file is: the reviewer's run sheet for the batch
+harness as of 2026-07-30 -- one leg per row of the post-repair batch. Only
+the L611 leg, `verify_l611_repair.py`, is filed in this folder; the other
+legs are at the source commit, and the fresh author reruns their commands
+took as inputs were never committed. `<the reviewer's node>` replaces the
+node name in the source path above (the node whose committed surface is the
+`.fractal/` estate as of 2026-07-31). Reduced on filing per
+wiki/verification.md: the launch commands, which named the
 reviewer's runtime folders and frozen extraction, are replaced by the four
 commands that run the filed L611 leg and by the recorded flags of the other
 legs; the harness's name for the reviewer is replaced by the role; the L611

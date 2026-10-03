@@ -129,16 +129,15 @@ end GREEN with zero failures.
 Proved, tier 0 — author-recorded; the proof was walked line by line by a
 non-author fresh-context pass within the authoring chain — not tier 1, the
 pass is same-chain. An outside fresh-context adversarial pass, charged to
-refute and reading only bytes at pin
-`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the construction on
-a structurally disjoint route (extended Euclid plus backward odd-run
-reconstruction, `d` through 500) and confirmed all five bullets, both
-payment factors, the unbounded reset entry, and the strict bank drop; it
-refuted the former class-wide wall clause with the fixed-coset
-counterfamily the statement now records as its witness (checked through
-`D = 500`; at `D = 2`, `(t, m, m') = (3, 79, 15)`). The wall clause is
-narrowed accordingly; the construction bullets stand verbatim. Tier
-stays 0.
+refute and reading only bytes at the pin of 2026-07-30, re-derived the
+construction on a structurally disjoint route (extended Euclid plus
+backward odd-run reconstruction, `d` through 500) and confirmed all five
+bullets, both payment factors, the unbounded reset entry, and the strict
+bank drop; it refuted the former class-wide wall clause with the
+fixed-coset counterfamily the statement now records as its witness
+(checked through `D = 500`; at `D = 2`, `(t, m, m') = (3, 79, 15)`). The
+wall clause is narrowed accordingly; the construction bullets stand
+verbatim. Tier stays 0.
 
 ## Roadmap
 

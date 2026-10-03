@@ -36,21 +36,21 @@ holding the report and the reviewer's legs.
   grade re-applies part (e) under the live standing, as that grade's first
   condition anticipated, and is the judgment that authorizes the standing
   recorded below.
-- Subject: L379 at revision `a9fa24a6a`
-  (`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), paths
+- Subject: L379 as of 2026-09-18T00:26:09Z, paths
   `collatz/theory/g1_tower/L379_break_rewrite_dissolved/_index.md`
   (`statement:` field and card), `_proof.md` (sections 0-9),
   `break_ledger.md`, `evidence/_index.md`, `evidence/main.py`; premises at
   their `statement:` fields,
   `collatz/theory/g1_tower/L376_no_u1_return_pw/_index.md` and
   `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`; standing
-  rows in `collatz/standing.md`. Read from the read-only checkout at
-  `44a692135` (`44a692135fcd2e7e5ab41fa01078098b8fa0c378`), which stayed
-  clean before and after every run; frozen bytes read with
-  `git show a9fa24a6a:<path>`.
-- Change since the review, checked with
-  `git diff a9fa24a6a 44a692135 -- collatz/theory/g1_tower/L379_break_rewrite_dissolved/`:
-  one file, `_index.md`, 6 insertions and 5 deletions, all in the front
+  rows in `collatz/standing.md`. Read from the read-only checkout of the
+  repository as it stood on 2026-09-18T05:42:56Z, which stayed clean before
+  and after every run; frozen bytes read as the paths stood on
+  2026-09-18T00:26:09Z.
+- Change since the review, checked over
+  `collatz/theory/g1_tower/L379_break_rewrite_dissolved/` between the trees
+  as they stood on 2026-09-18T00:26:09Z and on 2026-09-18T05:42:56Z: one
+  file, `_index.md`, 6 insertions and 5 deletions, all in the front
   matter's `updated:` stamp and the card body's "Current standing" paragraph
   (the sentence about the premises' standing now reads that L376 and L328
   are at tier 1 on filed records). The `statement:` field is byte-identical
@@ -66,13 +66,14 @@ holding the report and the reviewer's legs.
 refutation-charge whole-claim review under the full contract, its verdict is
 **refutation-failed** (the opposite verdict, refuted-as-stated, was not
 reached), the contract is met, the independence record qualifies, and part
-(e) is met in the live ledger at `44a692135`: both consumed premises, L376
-and L328, stand at tier 1 with no `standing: stale` mark, each on a graded
-review record filed under its own card, promoted in the order L328 then
-L376. Under `wiki/verification.md` ("For tier 1, a PASS grade on a
-refutation-charge whole-claim review whose verdict is refutation-failed is
-that acceptance") the card records tier 1 citing this grade and asserts none
-of its own. Tier 2 is not in reach: no Lean declaration exists for L379.
+(e) is met in the live ledger as of 2026-09-18T05:42:56Z: both consumed
+premises, L376 and L328, stand at tier 1 with no `standing: stale` mark,
+each on a graded review record filed under its own card, promoted in the
+order L328 then L376. Under `wiki/verification.md` ("For tier 1, a PASS
+grade on a refutation-charge whole-claim review whose verdict is
+refutation-failed is that acceptance") the card records tier 1 citing this
+grade and asserts none of its own. Tier 2 is not in reach: no Lean
+declaration exists for L379.
 
 Scope and inherited qualifications, to stay visible on the card: THEOREM U,
 A-dagger, S-dagger, K-dagger with its census, L-dagger and R-dagger consume
@@ -241,13 +242,14 @@ in about 1 s; its output is `grader_check_output.txt`.
    m_W in [1, 2 * 3^D] for 25 random words: exactly one class each, and the
    forward u-map run from the realized m_0 has the exact word and terminal
    depth.
-7. **Reruns.** `evidence/main.py` from the frozen bytes (copied out of
-   `git archive a9fa24a6a`, run with the checkout's `.venv` Python 3.12 and
-   the checkout's unchanged `tools`): full mode 17/17 checks, exit 0,
-   1.13 s; `--quick` 17/17, exit 0; the evidence index's rerun line and the
-   card's "(exit 0)" hold. The reviewer's final `indep.py` (`FAILS: []`,
-   exit 0), `cf_exact.py` (kappa = 57 exact on the fence, 56 fails at q_13,
-   exit 0) and `indep_fh.py` (exit 0) rerun clean from copies.
+7. **Reruns.** `evidence/main.py` from the frozen bytes (copied out of the
+   tree as it stood on 2026-09-18T00:26:09Z, run with the checkout's
+   `.venv` Python 3.12 and the checkout's unchanged `tools`): full mode
+   17/17 checks, exit 0, 1.13 s; `--quick` 17/17, exit 0; the evidence
+   index's rerun line and the card's "(exit 0)" hold. The reviewer's final
+   `indep.py` (`FAILS: []`, exit 0), `cf_exact.py` (kappa = 57 exact on the
+   fence, 56 fails at q_13, exit 0) and `indep_fh.py` (exit 0) rerun clean
+   from copies.
 
 Every displayed identity, inequality, constant and finite list I checked
 holds. The reviewer's Findings 1-7 are accurate; none is a counterexample or
@@ -255,7 +257,7 @@ an unproved load-bearing step. The verdict refutation-failed is warranted.
 
 ## Part (e): dependency standing
 
-| id | frozen `standing.md` at a9fa24a6a | live `standing.md` at 44a692135 | stale | load-bearing for |
+| id | frozen `standing.md` as of 2026-09-18T00:26:09Z | live `standing.md` as of 2026-09-18T05:42:56Z | stale | load-bearing for |
 | --- | --- | --- | --- | --- |
 | L376 | proved, tier 0 | proved, tier 1 | no | fenced thresholds 80/662, C-dagger, C1-dagger, E2 |
 | L328 | proved, tier 0 | proved, tier 1 | no | E1, E3 (and L376's own clause (b)) |
@@ -264,7 +266,7 @@ an unproved load-bearing step. The verdict refutation-failed is warranted.
 The reviewer recorded the frozen reading, which was also live at review
 time, and the prior grade applied it: (e) failed then. The applicable
 reading at this filing is the live one. Both rows carry tier 1 on filed,
-graded refutation-charge records at subject revision `a9fa24a6a`
+graded refutation-charge records as of 2026-09-18T00:26:09Z
 (`L328_rhin87_effective_measure/evidence/verify/refutation_review/`,
 PASS with tier 1 asserted;
 `L376_no_u1_return_pw/evidence/verify/refutation_review/`, PASS as
@@ -301,20 +303,20 @@ defeat the composition and does not block the acceptance.
    `indep_fh.py` and the five planted-defect controls (or the recipe for
    them), the prior grade, this grade and `grader_check.py` with its output
    under `collatz/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/`,
-   with rerun instructions; identify the subject by `a9fa24a6a` and paths
-   only, no byte hashes, no seat, session or harness names. The filed
-   `cf_exact.py` is the record's own proof of the consumed fenced-measure
-   clause (Finding 1); keep it runnable.
+   with rerun instructions; identify the subject by date
+   (2026-09-18T00:26:09Z) and paths only, no byte hashes, no seat, session
+   or harness names. The filed `cf_exact.py` is the record's own proof of
+   the consumed fenced-measure clause (Finding 1); keep it runnable.
 3. **Regenerate the captured output.** Do not file `indep_run1_output.txt`
    as it stands (stale FAIL line, exit 144); file the output of the final
    `indep.py` (my rerun's `indep_output.txt`, `FAILS: []`,
    exit 0, or a fresh one).
 4. **Disclosures on the card.** The standing line says the reviewed text is
    the current text of the statement field, `_proof.md`, `break_ledger.md`
-   and the evidence, the card body alone having changed since `a9fa24a6a`;
-   it names L376's LEMMA PW (`_proof.md` section 1) as the consumed fenced
-   clause and says E1/E3 inherit L328's tier-1 scope (Rhin's Proposition
-   consumed as published; Rhin's proof not certified).
+   and the evidence, the card body alone having changed since
+   2026-09-18T00:26:09Z; it names L376's LEMMA PW (`_proof.md` section 1)
+   as the consumed fenced clause and says E1/E3 inherit L328's tier-1 scope
+   (Rhin's Proposition consumed as published; Rhin's proof not certified).
 5. **Citation repair, later and disclosed.** Repointing `_proof.md` section
    0 at L376's LEMMA PW (or exposing the inequality on L376's statement
    surface) is a citation repair that changes no mathematics; if made, the
@@ -340,19 +342,19 @@ Report contract; Independent routes; Grading and claim standing; Audit
 checklist; Collatz-specific) and `wiki/anatomy.md` "Tiers"; the frozen L379
 pages and evidence listed under Subject; the L376 and L328 statement fields
 at both revisions and their live card standing prose; L376's `_proof.md`
-section 1 (LEMMA PW) and its diff since `a9fa24a6a` (one list of partial
-quotients completed with a_267 = 75; ladder constants unchanged); the filed
-L376 and L328 records (`_index.md` and `grade.md` of each
+section 1 (LEMMA PW) and its diff since 2026-09-18T00:26:09Z (one list of
+partial quotients completed with a_267 = 75; ladder constants unchanged);
+the filed L376 and L328 records (`_index.md` and `grade.md` of each
 `refutation_review/` folder); `collatz/standing.md` header and the
 L328, L376, L379 rows at both revisions and the two stale rows; the L328,
-L376 and L379 rows of `collatz/lemmas.md` at `44a692135`. Executed:
-`evidence/main.py` (frozen bytes, both modes), the reviewer's three legs
-(copies), and `grader_check.py`. Not read: research pages, door pages,
-other claims' reviews or grades beyond the two premise records, the `tools`
-source, the report's control copies beyond their listing.
+L376 and L379 rows of `collatz/lemmas.md` as of 2026-09-18T05:42:56Z.
+Executed: `evidence/main.py` (frozen bytes, both modes), the reviewer's
+three legs (copies), and `grader_check.py`. Not read: research pages, door
+pages, other claims' reviews or grades beyond the two premise records, the
+`tools` source, the report's control copies beyond their listing.
 
 Files beside this grade at grading time: `grader_check.py`,
 `grader_check_output.txt`, `evidence_full_output.txt`,
 `evidence_quick_output.txt`, `indep_output.txt`, `cf_exact_output.txt`,
 `indep_fh_output.txt`, and `frozen/` (the subject folder extracted from
-`a9fa24a6a`).
+the tree as it stood on 2026-09-18T00:26:09Z).

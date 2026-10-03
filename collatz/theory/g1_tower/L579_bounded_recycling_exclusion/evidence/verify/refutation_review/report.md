@@ -2,7 +2,7 @@
 name: theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/report
 title: L579 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L579 at revision 0633fa431 by a
+  Refutation-charge whole-claim review of L579 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): THEOREM U, the f-bracket, the
   depth pinch, LTE sparsity, the (iii) pigeonhole and collision, the L29
   transport and the telescope re-derived; seventeen attacks with five exact
@@ -24,9 +24,9 @@ updated: 2026-09-18T06:10:00Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1.
 - **Charge:** refutation. Whole-claim review of L579 (statement field, six
   clauses (i)-(vi), and the proof page), with the author evidence rerun.
-- **Frozen subject revision:** `0633fa431`.
-- **Extraction folder read:** a frozen extraction of the subject at
-  `0633fa431`, in scratch outside the repository at review time; its files
+- **Frozen subject:** the paths named below as of 2026-09-18.
+- **Extraction folder read:** a frozen extraction of the subject as of
+  2026-09-18, in scratch outside the repository at review time; its files
   and their sources are listed next.
 - **Repository-relative paths the extraction files name as their source:**
   - `statement.md`: the statement field of L579 (status proved, tier 0,
@@ -48,7 +48,7 @@ updated: 2026-09-18T06:10:00Z
     (`theory/spine_potential/L683_garcia_tal_floor/_index.md`), tier 2,
     Lean `Collatz.L683.claim`.
   - `standing_rows.md`: the `collatz/standing.md` rows of L29, L379, L579,
-    L683 at `0633fa431`.
+    L683 as of 2026-09-18.
 - **Law pages read** (from a read-only worktree of that revision):
   `wiki/verification.md` in full; `wiki/anatomy.md`, section "Tiers" only.
 - **Shared package:** `evidence/main.py` imports only `json`, `math`, `sys`
@@ -425,11 +425,11 @@ for `N >= 9`, and the display excludes it by its pairwise-distinct hypothesis
 
 ## (e) Dependencies
 
-Standing read from `standing_rows.md` at `0633fa431`; no live ledger was
+Standing read from `standing_rows.md` as of 2026-09-18; no live ledger was
 available in the read set (Limitation 2), so the frozen reading is the only
 reading reported.
 
-| Premise | Row at 0633fa431 | Consumed content | Load-bearing | Uses more than stated? |
+| Premise | Row as of 2026-09-18 | Consumed content | Load-bearing | Uses more than stated? |
 |---|---|---|---|---|
 | L379 | proved, **tier 0** | THEOREM U hop identity; f-bracket `f in [1 + 1/(2x'+1), 1 + 1/x')`; anchor convention on `T` | Yes, every clause | No. Both consumed facts appear verbatim in the statement field; both were re-derived here from the `T` definition (attacks 1, 2). Nothing about cycles or the dagger lemmas is used. |
 | L29 | proved, **tier 0** | (i) only: unbounded `C`-orbit has values `-> infinity`, pairwise distinct | Yes, (iv), (v), (vi)'s distinct-values case | No. Only clause (i) is used; the transport `C -> T` is the proof's own and is valid; the consumed content is elementary and was re-derived on `T` directly (attack 11). |
@@ -458,7 +458,7 @@ re-derived here.
    commissioned read set (only "Tiers" was named); evidence coverage was
    judged against `wiki/verification.md`'s checklist.
 2. No live `collatz/lemmas.md` or `collatz/standing.md` was in the read set;
-   dependency standing is the frozen `standing_rows.md` at `0633fa431`. If
+   dependency standing is the frozen `standing_rows.md` as of 2026-09-18. If
    any premise's standing changed after that revision, the grader must apply
    the live reading.
 3. `evidence/_index.md` summarizes a prior verification pass and links to

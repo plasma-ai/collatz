@@ -1,40 +1,40 @@
 ---
 name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/report
-title: L611 post-repair refutation-charge review report at 73184abac
+title: L611 post-repair refutation-charge review report of 2026-07-30T23:11:06Z
 desc: |
-  The reviewer's report on the five-row post-repair batch pinned at
-  73184abac (L591, L610, L611, L612, L613; L611 third), copied from git
-  history and reduced on filing: the Header and Independence sections, the
-  L611 parts (a)-(e) and verdict refutation-failed, the verdict words of the
-  four other rows (each refuted-as-stated) and the batch ordering. Node and
-  branch names replaced by roles.
+  The reviewer's report on the five-row post-repair batch pinned on
+  2026-07-30T23:11:06Z (L591, L610, L611, L612, L613; L611 third), copied
+  from git history and reduced on filing: the Header and Independence
+  sections, the L611 parts (a)-(e) and verdict refutation-failed, the
+  verdict words of the four other rows (each refuted-as-stated) and the
+  batch ordering. Node and branch names replaced by roles.
 tags: []
 sources: []
 created: 2026-09-18T04:20:00Z
 updated: 2026-09-18T04:20:00Z
 ---
 
-# L611 post-repair refutation-charge review report at 73184abac
+# L611 post-repair refutation-charge review report of 2026-07-30T23:11:06Z
 
 ***
 
 **Provenance.** Copied from
-`c5073f17c:.fractal/<the reviewer's node>/REPORT.md` (1052 lines; deleted
-from the tree at c38df5acb with the other runtime records). What the file
-is: the reviewer's report on the five-row dependency-ordered post-repair
-batch frozen at subject revision `73184abac139bc17170eb233fae1fc499986b086`
-(the pin resolves on main), whose L611 sections (a)-(e) end in the verdict
-**refutation-failed**. The other four rows' sections are part of the same
-document and are reduced here to their headings and verdict words; their
-verdicts (each refuted-as-stated) concern the rows as they stood at the pin,
-and each of those cards carries its own standing. Names of nodes and
-branches are replaced by roles in angle brackets: `<the reviewer's node>`
-stands for the node whose committed surface is the `.fractal/` estate at
-`c5073f17c` (bracketed in the source path above as well); `<the author's
-branch>` for the branch the report calls the frozen branch, on which L611
-was authored and which commissioned the review; `<the pre-repair reviewer's
-node>` for the node whose report refuted the pre-repair card at freeze pin
-837cce4d; and `<the preceding batch reviewer's node>` for the node whose
+`.fractal/<the reviewer's node>/REPORT.md` as it stood on 2026-07-31 (1052
+lines; deleted from the tree on 2026-09-05 with the other runtime records).
+What the file is: the reviewer's report on the five-row dependency-ordered
+post-repair batch frozen on 2026-07-30T23:11:06Z, whose L611 sections
+(a)-(e) end in the verdict **refutation-failed**. The other four rows'
+sections are part of the same document and are reduced here to their
+headings and verdict words; their verdicts (each refuted-as-stated) concern
+the rows as they stood at the pin, and each of those cards carries its own
+standing. Names of nodes and branches are replaced by roles in angle
+brackets: `<the reviewer's node>` stands for the node whose committed
+surface is the `.fractal/` estate as of 2026-07-31 (bracketed in the source
+path above as well); `<the author's branch>` for the branch the report calls
+the frozen branch, on which L611 was authored and which commissioned the
+review; `<the pre-repair reviewer's node>` for the node whose report refuted
+the pre-repair card at the freeze of 2026-07-30T13:22:29Z; and
+`<the preceding batch reviewer's node>` for the node whose
 report the L591 repair answered. Reduced on filing per wiki/verification.md:
 bookkeeping, subscription and signal identifiers, runtime folder names, the
 spare-row hand-up and the digest of a temporary ledger snapshot removed,
@@ -53,9 +53,9 @@ report read is today
 
 - **Verify vehicle:** `<the reviewer's node>`
 - **Frozen branch:** `<the author's branch>`
-- **Pinned commit:** `73184abac139bc17170eb233fae1fc499986b086`
+- **Pinned state:** the repository as it stood on 2026-07-30T23:11:06Z
 - **Read discipline:** the corpus subjects below were extracted with
-  `git archive 73184abac139bc17170eb233fae1fc499986b086` into the
+  `git archive` of the tree as it stood on 2026-07-30T23:11:06Z into the
   reviewer's own scratch directory; no subject was read from a working-tree
   copy.
 - **L591 subject:** `math/g1_tower/L591_linear_forms_import_row/_index.md`
@@ -109,14 +109,14 @@ report read is today
 - At the start of the review, command output showed a committed-clean
   worktree, no `MERGE_HEAD`, no conflicts, and no merge commit in
   `<the author's branch>..HEAD`.
-- The first merge-base output was the pin
-  `73184abac139bc17170eb233fae1fc499986b086`.  By the review work it had
-  moved outward to `feb09986867711b084c04919f66299d232593df0`, the
-  reviewer's node's unchanged sole post-pin seed commit.  Its sole parent
-  is the pin, its diff adds only the reviewer's own node directory as its
-  seed, and the parent branch had incorporated that seed.  No parent
-  commit entered this worktree.  This is the standing pre-adjudicated
-  outward-integration case, not an upstream merge.
+- The first merge-base output was the pin (the tree as it stood on
+  2026-07-30T23:11:06Z).  By the review work it had moved outward to the
+  reviewer's node's unchanged sole post-pin seed commit of
+  2026-07-30T23:14:47Z.  Its sole parent is the pin, its diff adds only
+  the reviewer's own node directory as its seed, and the parent branch
+  had incorporated that seed.  No parent commit entered this
+  worktree.  This is the standing pre-adjudicated outward-integration
+  case, not an upstream merge.
 - `git cat-file` printed that the pin still resolves as a commit.
 - `git archive` printed success and the extraction contained 65 regular
   files.  All subject reads named in the Header came from that extraction.
@@ -129,8 +129,8 @@ report read is today
   body or feed was opened.
 - The finding signal of the first wave was outbound only and did not
   alter the sealed-inbox facts.
-- At the L611 filing check, the merge-base remained
-  `feb09986867711b084c04919f66299d232593df0`, the pin still resolved as
+- At the L611 filing check, the merge-base remained the seed commit of
+  2026-07-30T23:14:47Z, the pin still resolved as
   a commit, a fresh archive extraction of all three remaining rows and
   both repair reports compared byte-identically with the extraction, the
   subscription command printed `[]`, and inbox metadata again printed
@@ -139,8 +139,8 @@ report read is today
   L612 verdict, inbox metadata still printed zero total and the
   subscription command still printed `[]`.
 - The L613 finding signal was outbound only.  Immediately before the
-  L613 verdict, the merge-base was still
-  `feb09986867711b084c04919f66299d232593df0`, the pin still resolved as
+  L613 verdict, the merge-base was still the seed commit of
+  2026-07-30T23:14:47Z, the pin still resolved as
   a commit, no merge was present above the parent branch, inbox metadata
   printed zero total, and the subscription command printed `[]`.
 - The report-ready signal was sent to the commissioning parent only

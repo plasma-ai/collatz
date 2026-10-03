@@ -211,7 +211,7 @@ determining the exit, and reported d* without comparing it to the display.
 
 ## Current standing
 
-Proved at tier 1. The whole statement at revision `0633fa431` survived an
+Proved at tier 1. The whole statement as of 2026-09-18T03:50:30Z survived an
 independent fresh-context refutation-charge review (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed** — no clause of the
 frozen statement refuted, no load-bearing step unsupported; seventeen
@@ -221,7 +221,7 @@ step), graded by a separately spawned fresh-context grader (Claude Fable
 scripts, the author run's results file and the read-set ruling — is
 retained under
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency rows read. The grade was
 **WITHHELD** at its writing on report part (e) alone — the consumed
 premises L379 (THEOREM U, the f-bracket) and L29(i) then read tier 0 in
@@ -229,55 +229,58 @@ the live ledger — with nothing false found, the verdict warranted by the
 grader's own re-derivation of the (iii) chain and the (i) sparsity, and an
 explicit conversion condition: once L379 and L29 read tier at least 1 with
 no stale mark and the subject files (the `statement:` field, `_proof.md`,
-`evidence/_index.md`, `evidence/main.py`) are unchanged from `0633fa431`,
-part (e) is satisfied and the same report warrants PASS, the tier-1
-acceptance under the law. That condition is met at this landing and
-governs (`wiki/verification.md`: a grade written conditional on a
-premise's tier is governed by its condition).
+`evidence/_index.md`, `evidence/main.py`) are unchanged from the text of
+2026-09-18T03:50:30Z, part (e) is satisfied and the same report warrants
+PASS, the tier-1 acceptance under the law. That condition is met at this
+landing and governs (`wiki/verification.md`: a grade written conditional on
+a premise's tier is governed by its condition).
 [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] stands at
 tier 1 on its filed record
-(`evidence/verify/refutation_review/`, from `44a692135`);
+(`evidence/verify/refutation_review/`, from 2026-09-18T05:42:56Z);
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] stands at
 tier 1 on the regrade of its filed record
 (`evidence/verify/refutation_review/`), promoted in this landing
-once L328 and L376 stood at tier 1 (both from `44a692135`), in the order
-L328, L376, L379;
+once L328 and L376 stood at tier 1 (both from 2026-09-18T05:42:56Z), in the
+order L328, L376, L379;
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] read tier 2 at
 the landing of 2026-09-18 and reads tier 0 now, kernel-checked and
 author-recorded for want of a graded record of its own, which leaves the
 acceptance in force because the grade's condition names only L379 and L29;
-none carries a stale mark; and `git diff 0633fa431` over the four subject
-paths is empty. The order is L29, L379, then L579, recorded here and on
-the record's filing page; this card cites the grade and asserts no tier of
-its own. The reviewer's frozen extraction also carried, inside the subject
-file `evidence/_index.md`, the link-row sentence recounting the pre-repair
-pass (refuted-as-stated on the literal ~0.42 asymptotics; sparsity, depth
-pinch, window exclusion, bounded-tail exclusion and the exact telescope
-survived) and, in its statement header and standing rows, this claim's then
-tier 0; the reviewer disclosed both, and a second, separately spawned
-fresh-context grader (Claude Fable 5.1) ruled the exposure **IMMATERIAL** on
-the record's filing page — nothing in the report could only have come from
-that text, its strongest attack and Findings 1, 2 and 4 fell on clauses the
+none carries a stale mark; and the four subject paths are unchanged from
+their text of 2026-09-18T03:50:30Z (on 2026-10-02, `_proof.md` differs from
+it only by the separator line added below its heading). The order is L29,
+L379, then L579, recorded here and on the record's filing page; this card
+cites the grade and asserts no tier of its own. The reviewer's frozen
+extraction also carried, inside the subject file `evidence/_index.md`, the
+link-row sentence recounting the pre-repair pass (refuted-as-stated on the
+literal ~0.42 asymptotics; sparsity, depth pinch, window exclusion,
+bounded-tail exclusion and the exact telescope survived) and, in its
+statement header and standing rows, this claim's then tier 0; the reviewer
+disclosed both, and a second, separately spawned fresh-context grader
+(Claude Fable 5.1) ruled the exposure **IMMATERIAL** on the record's filing
+page — nothing in the report could only have come from that text, its
+strongest attack and Findings 1, 2 and 4 fell on clauses the
 sentence called survived and Finding 3 on clause (v), which it did not list,
 and the acceptance stands on the record.
 
 The reviewed text is the current text: the `statement:` field,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` are byte-identical
-to `0633fa431`; this filing changed only this card's `tier:` line, its
-`updated:` stamp and its body, and added the record under
-`evidence/verify/`. The review's wording repairs are not made, since each
-would move the bytes off the reviewed subject; they are recorded for a
-later revision, which is a new subject: (vi)'s scope sentence should say
-"tails with pairwise-distinct values" where it says "general tails"
-(Finding 1; the trivial cycle 1 -> 2 -> 1 violates the log2(N+1) display
-from N = 9 on, and the display excludes it by its hypothesis); the proof
-should state that violation of (iii)'s display is monotone in D, which
-makes the least violating D a threshold (Finding 2; true by the one-line
-recursion f(D+1) = 3·f(D) + M·L3^{P+1}·(2D + 4·log2(M+1) − 1) + 2MG,
-re-derived by reviewer and grader); (v)'s "stretch ... with mantissas
-<= B" should say that every anchor mantissa the stretch touches is
-bounded (Finding 3); (vi)'s strict inequality needs N >= 1 (Finding 6);
-the bank spike S is read in log2 units (Finding 8). Inherited
+to their text of 2026-09-18T03:50:30Z (on 2026-10-02, `_proof.md` differs
+from it only by the separator line added below its heading); this filing
+changed only this card's `tier:` line, its `updated:` stamp and its body,
+and added the record under `evidence/verify/`. The review's wording repairs
+are not made, since each would move the bytes off the reviewed subject;
+they are recorded for a later revision, which is a new subject: (vi)'s
+scope sentence should say "tails with pairwise-distinct values" where it
+says "general tails" (Finding 1; the trivial cycle 1 -> 2 -> 1 violates the
+log2(N+1) display from N = 9 on, and the display excludes it by its
+hypothesis); the proof should state that violation of (iii)'s display is
+monotone in D, which makes the least violating D a threshold (Finding 2;
+true by the one-line recursion f(D+1) = 3·f(D) + M·L3^{P+1}·(2D +
+4·log2(M+1) − 1) + 2MG, re-derived by reviewer and grader); (v)'s "stretch
+... with mantissas <= B" should say that every anchor mantissa the stretch
+touches is bounded (Finding 3); (vi)'s strict inequality needs N >= 1
+(Finding 6); the bank spike S is read in log2 units (Finding 8). Inherited
 qualifications: the consumed content of L379 and L29 is elementary and
 was re-derived from the map definition in the report and again by the
 grader, so the bar was the ledger standing, not mathematical doubt;
@@ -289,9 +292,9 @@ evidence covers the ingredients, not the (iii) composition, as its index
 says (Finding 5).
 
 History, kept for the record and not the warrant. This row read tier 1
-through a9fa24a6a on passes that left no retained record, was lowered to
-tier 0 at d27d5376c for that reason, and read tier 0 through 44a692135.
-What else is retained under
+through 2026-09-18T00:26:09Z on passes that left no retained record, was
+lowered to tier 0 on 2026-09-18T01:58:31Z for that reason, and read tier 0
+through 2026-09-18T05:42:56Z. What else is retained under
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|evidence/verify/]]
 is the keeper harness, with its run sheet, of the batch pass that
 adjudicated the pre-repair statement refuted-as-stated; its green output
@@ -299,20 +302,20 @@ still prints the refutation witness against that earlier statement's
 literal ~0.42 asymptotics, so it is a leg against a superseded text, not a
 record of this one. The later pass this card describes left no retained
 record: the batch post-repair verification (L600, L601, L599, L428, then
-L578, L579, L580), an isolated fresh-context pass reading only bytes at pin
-`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
-refutation-failed — the N3 control, results path, and ceiling unit are
-repaired; the finite and asymptotic scopes survived the attack. Its report
-survives only in git history (the pass's tracked `REPORT.md` at 33874eeba,
-removed with the other runtime records at c38df5acb); its only grade was
+L578, L579, L580), an isolated fresh-context pass reading only bytes at the
+pin of 2026-07-30T19:37:09Z, filed this row refutation-failed — the N3
+control, results path, and ceiling unit are repaired; the finite and
+asymptotic scopes survived the attack. Its report survives only in git
+history (the pass's tracked `REPORT.md` as of 2026-07-30T20:39:31Z,
+removed with the other runtime records on 2026-09-05); its only grade was
 the author's own, which the tier law does not count; and the later
-countersign of the booking (its report only in git history at 33c41b925)
-returned countersign-defect on the booking ceremony alone, and was
-expressly not a tier move. No record the tier law counts upheld the tier 1
-this row read through a9fa24a6a; the tier recorded now rests on the record
-above alone. The statement field changed after that pin only at
-`0633fa431`, where the α display was corrected from ≈ 0.4195 to ≈ 0.4192;
-the reviewed text is that revision's.
+countersign of the booking (its report only in the git history of
+2026-07-31) returned countersign-defect on the booking ceremony alone, and
+was expressly not a tier move. No record the tier law counts upheld the
+tier 1 this row read through 2026-09-18T00:26:09Z; the tier recorded now
+rests on the record above alone. The statement field changed after that pin
+only as of 2026-09-18T03:50:30Z, where the α display was corrected from ≈
+0.4195 to ≈ 0.4192; the reviewed text is that revision's.
 
 Earlier standing, kept for the record: author-recorded; the assembly was
 independently re-derived and its evidence freshly re-run under a same-chain
@@ -327,7 +330,7 @@ All three surfaces are repaired on this card: the control fires with a
 named witness and is exit-determining, the snapshot reproduces
 byte-identically under the documented command, and the (v) display carries
 the exact additive unit. Tier stayed 0 until the repaired package survived
-a fresh pass — the review at `0633fa431` recorded above.
+a fresh pass — the review of 2026-09-18T03:50:30Z recorded above.
 
 **Novelty flag (live until the primary-source literature pass).** Equations
 2^a·mu − 3^b·mu' = c are classical (Pillai; Herschfeld; Stroeker–Tijdeman),
@@ -352,10 +355,11 @@ carries the Pillai-equation check alongside the standing flags on
   restored, (v)'s exact B >= 2·⌈B/2⌉ − 1 unit carried.
 - [x] Independent fresh-context verification of the repaired package:
   refutation-failed under the post-repair batch verification's isolated
-  blind pass at pin `751891a6` (the pre-repair package's batch pass had
-  returned refuted-as-stated on the surfaces above; clauses (i)–(vi)
-  survived its disjoint route); neither its report nor a grade the tier
-  law counts is retained here, so it confers no tier.
+  blind pass at the pin of 2026-07-30T19:37:09Z (the pre-repair
+  package's batch pass had returned refuted-as-stated on the surfaces
+  above; clauses (i)–(vi) survived its disjoint route); neither its
+  report nor a grade the tier law counts is retained here, so it
+  confers no tier.
 - [x] Tier 1: filed at `evidence/verify/refutation_review/` —
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, seventeen attacks and verdict refutation-failed, the

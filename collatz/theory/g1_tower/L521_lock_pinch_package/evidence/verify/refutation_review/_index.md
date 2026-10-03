@@ -1,17 +1,18 @@
 ---
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L521 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refuted-as-stated on
-  clause [d1] alone, witness the T-orbit of 3 with s* = 0 and k = 5; every
-  other clause survived) and the separate grader's grade (PASS; no tier
-  asserted), both by fresh-context sessions named by role and model, with
-  the reviewer's programs, three planted controls, the grader's check and
-  the outputs captured at filing; the record the card's Standing cites.
+  Independent refutation-charge whole-claim review of L521 as of
+  2026-09-18T14:25:53Z: the reviewer's report (verdict refuted-as-stated
+  on clause [d1] alone, witness the T-orbit of 3 with s* = 0 and k = 5;
+  every other clause survived) and the separate grader's grade (PASS; no
+  tier asserted), both by fresh-context sessions named by role and model,
+  with the reviewer's programs, three planted controls, the grader's check
+  and the outputs captured at filing; the record the card's Standing
+  cites.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-19T01:30:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review
@@ -22,13 +23,14 @@ updated: 2026-09-19T01:30:00Z
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/attacks.py.log|attacks.py.log]]: ...
 
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/grade|grade]]: Grade of the L521 refutation-charge whole-claim review at subject revision
-4b32b39b7 by a separately spawned fresh-context session (Claude Fable 5.1):
-contract and independence checks with the content test, extraction fidelity
-against the frozen revision, the [d1] witness re-derived by hand and by the
-grader's own program with a second witness, reruns of the author evidence,
-the reviewer's code and the planted controls; grade PASS, verdict
-refuted-as-stated on [d1] accepted, no tier asserted.
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/grade|grade]]: Grade of the L521 refutation-charge whole-claim review as of
+2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+Fable 5.1): contract and independence checks with the content test,
+extraction fidelity against the frozen revision, the [d1] witness
+re-derived by hand and by the grader's own program with a second witness,
+reruns of the author evidence, the reviewer's code and the planted
+controls; grade PASS, verdict refuted-as-stated on [d1] accepted, no tier
+asserted.
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/grader_check.py|grader_check.py]]: ...
 
@@ -46,13 +48,13 @@ refuted-as-stated on [d1] accepted, no tier asserted.
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/mut_lp6_nofactor2.py.log|mut_lp6_nofactor2.py.log]]: ...
 
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L521 at revision 4b32b39b7 by a
-fresh-context session (Claude Fable 5.1): every clause restated and attacked
--- the necessity witness re-simulated, the LP5 triple reproduced by a
-forward exact pd computation, (a) and (e) on random windows, the L63(ii)
-transfer made explicit, three planted controls -- with the exact witness
-that clause [d1] as frozen is false (orbit of 3, s* = 0, k = 5); verdict
-refuted-as-stated on [d1] alone, eleven findings.
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L521 as of 2026-09-18 by a
+fresh-context session (Claude Fable 5.1): every clause restated and
+attacked -- the necessity witness re-simulated, the LP5 triple reproduced
+by a forward exact pd computation, (a) and (e) on random windows, the
+L63(ii) transfer made explicit, three planted controls -- with the exact
+witness that clause [d1] as frozen is false (orbit of 3, s* = 0, k = 5);
+verdict refuted-as-stated on [d1] alone, eleven findings.
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/route2_shift.py|route2_shift.py]]: ...
 
@@ -60,8 +62,7 @@ refuted-as-stated on [d1] alone, eleven findings.
 
 ***
 
-**Subject.** L521 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L521 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/g1_tower/L521_lock_pinch_package/_index.md` (the card has no
 Conventions or Scope paragraph; the statement carries its own Setting
@@ -70,16 +71,16 @@ sentence and map bracket, and the reviewer read nothing else of the card),
 fields of the two premises,
 `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md` and
 `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md`; and the
-L29 and L63 rows of `collatz/standing.md` at `4b32b39b7`. Also read, in a
-read-only worktree at that revision: `wiki/verification.md`, the Tiers
-section of `wiki/anatomy.md`, and, of the shared package,
+L29 and L63 rows of `collatz/standing.md` as of 2026-09-18T14:25:53Z. Also
+read, in a read-only worktree at that revision: `wiki/verification.md`, the
+Tiers section of `wiki/anatomy.md`, and, of the shared package,
 `tools/__init__.py` and `tools/core/harness.py`. The grader confirmed that
 the worktree resolves to that commit, that the extraction's `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` are identical to the files at
 that revision, and that the extracted statement equals the card's
-`statement:` field line for line. The extraction is not retained, the
-subject being `git show 4b32b39b7:<path>`. No `evidence/verify/` existed at
-that revision.
+`statement:` field line for line. The extraction is not retained; the
+subject is the named paths as they stood on 2026-09-18T14:25:53Z. No
+`evidence/verify/` existed at that revision.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran fourteen attacks and returned **refuted-as-stated** on
@@ -133,8 +134,8 @@ reviewer's prospective sentence that the repaired text would read
 refutation-failed under these attacks is advisory only and accepts no
 statement.
 
-**Standing at this filing.** The frozen statement at `4b32b39b7` is
-refuted-as-stated on [d1]; the card stays `proved` at tier 0
+**Standing at this filing.** The frozen statement as of 2026-09-18T14:25:53Z
+is refuted-as-stated on [d1]; the card stays `proved` at tier 0
 (author-recorded) for the surviving clauses, as the grade's first condition
 directs, and carries no tier-1 wording from this grade. The grade's second
 condition specifies the repair exactly (s* is a pd time of minimal Phi_pd
@@ -150,12 +151,13 @@ first needs the author's choice of liminf wording beyond the grade's words,
 and the second is an edit to the evidence program; both stand on the
 Roadmap with the grade's sketch. The grade's sixth condition is met in fact:
 the live `collatz/standing.md` at this filing reads L29 proved, tier 1, and
-L63 proved, tier 1, neither with a stale mark, as at `4b32b39b7` and as the
-grader read them at `13fd3be16`. The fresh refutation-charge review of the
-repaired statement is filed beside this folder under
+L63 proved, tier 1, neither with a stale mark, as on 2026-09-18T14:25:53Z
+and as the grader read them on 2026-09-18T19:46:23Z. The fresh
+refutation-charge review of the repaired statement is filed beside this
+folder under
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/_index|refutation_review_2/]]
-(subject revision `715492558`; verdict refutation-failed; grade PASS, tier 1
-asserted), the record the card's tier 1 cites.
+(subject as of 2026-09-18T23:06:10Z; verdict refutation-failed; grade PASS,
+tier 1 asserted), the record the card's tier 1 cites.
 
 **Findings.** Eleven, as the report numbers them. (1) Major for the clause,
 load-bearing for the frozen text of [d1] only: the missing hypothesis
@@ -202,47 +204,45 @@ grade, the rest of `wiki/` and the rest of `anatomy.md` not read); the
 frozen subject unchanged for the duration. No excluded communication or
 search exposure was disclosed, the grader found none evident, and no
 materiality ruling was needed. The grader disclosed reading, as the
-non-blind grader, the L521 card body at `4b32b39b7` (for the consumer
-reassessment of its fourth condition) and the live ledger rows and card
-front matter of L29 and L63 at `13fd3be16`. Reviewer and grader are
-identified by role and model only.
+non-blind grader, the L521 card body as of 2026-09-18T14:25:53Z (for the
+consumer reassessment of its fourth condition) and the live ledger rows and
+card front matter of L29 and L63 as of 2026-09-18T19:46:23Z. Reviewer and
+grader are identified by role and model only.
 
-**Dependency rows.** As read at `4b32b39b7` from the extraction's standing
-rows: L29 proved, tier 1, no stale mark; L63 proved, tier 1, no stale mark.
-The proof cites exactly these two, both declared in `depends_on`: L29(i)
-(unbounded implies tends to infinity, with pairwise distinct values),
-load-bearing in (b) for both routes, and L63(ii) (the unconditional packing
-cap, eta~_N = O(log N) on divergent orbits), load-bearing in (b) Route 1;
-both are stated for the map C while the claim is about T, and the reviewer
-re-derived the elementary transfer (the odd T-values are exactly the
-odd-step values of the C-orbit). L63(i) is context only; L29(ii)-(iv) and
-L63(iii)-(v) are not consumed; no undeclared claim is cited. The grader
-confirmed both rows unchanged in the live ledger at `13fd3be16`, and the
-live `collatz/standing.md` at this filing reads the same; the live
-`depends_on` is `[L29, L63]` as reviewed.
+**Dependency rows.** As read on 2026-09-18T14:25:53Z from the extraction's
+standing rows: L29 proved, tier 1, no stale mark; L63 proved, tier 1, no
+stale mark. The proof cites exactly these two, both declared in
+`depends_on`: L29(i) (unbounded implies tends to infinity, with pairwise
+distinct values), load-bearing in (b) for both routes, and L63(ii) (the
+unconditional packing cap, eta~_N = O(log N) on divergent orbits),
+load-bearing in (b) Route 1; both are stated for the map C while the claim
+is about T, and the reviewer re-derived the elementary transfer (the odd
+T-values are exactly the odd-step values of the C-orbit). L63(i) is context
+only; L29(ii)-(iv) and L63(iii)-(v) are not consumed; no undeclared claim
+is cited. The grader confirmed both rows unchanged in the live ledger as of
+2026-09-18T19:46:23Z, and the live `collatz/standing.md` at this filing
+reads the same; the live `depends_on` is `[L29, L63]` as reviewed.
 
 **Reviewed bytes and the repairs.** The L521 folder was byte-identical to
-`4b32b39b7` before this filing
-(`git diff 4b32b39b7 HEAD -- collatz/theory/g1_tower/L521_lock_pinch_package`
-was empty). At this filing the `statement:` field differs from the reviewed
-text by exactly four edits, each named by the grade: clause [d1] reads "At a
-fixed anchor s* that is a pd time of minimal Phi_pd among the orbit's pd
-times, every pd time k > s* satisfies the floor" where it read "At a fixed
-anchor s*, every pd time k > s* satisfies the floor" (the grade's second
-condition; finding 1); the setting sentence's "eta~_N = sum over window odd
-steps of log2(1 + 1/(3 x_j)) > 0" reads ">= 0" (finding 8); clause (e)'s
-"ADDITIVE to the unconditional 3 Delta v <= 2N" reads "ADDITIVE to the
-pd-anchored 3 Delta v <= 2N" (finding 4); and clause (b)'s consumed-clause
-label "L29(1)" reads "L29(i)" (finding 9). `_proof.md` differs from the
-reviewed text by exactly four edits: the [d1] paragraph's hypothesis reads
-"a pd time of minimal Phi_pd among the orbit's pd times", the statement's
-words, where it read "chosen with Phi_pd minimal among the pd times of the
-inventory"; Route 2's closing sentence, which read "Finitely many dips from
-the shifted anchor, hence (adding the finitely many windows crossing the
-shift) finitely many from the original", now transfers by the eps shift the
-report's finding 3 and the grade describe (a dip from s of length m + N'
-has at most (1/L3 - eps)(m + N') odd steps, so its tail from the shifted
-anchor is an eps'-dip for any eps' < eps once
+its text of 2026-09-18T14:25:53Z before this filing. At this filing the
+`statement:` field differs from the reviewed text by exactly four edits, each
+named by the grade: clause [d1] reads "At a fixed anchor s* that is a pd time
+of minimal Phi_pd among the orbit's pd times, every pd time k > s* satisfies
+the floor" where it read "At a fixed anchor s*, every pd time k > s*
+satisfies the floor" (the grade's second condition; finding 1); the setting
+sentence's "eta~_N = sum over window odd steps of log2(1 + 1/(3 x_j)) > 0"
+reads ">= 0" (finding 8); clause (e)'s "ADDITIVE to the unconditional 3 Delta
+v <= 2N" reads "ADDITIVE to the pd-anchored 3 Delta v <= 2N" (finding 4); and
+clause (b)'s consumed-clause label "L29(1)" reads "L29(i)" (finding 9).
+`_proof.md` differs from the reviewed text by exactly four edits: the [d1]
+paragraph's hypothesis reads "a pd time of minimal Phi_pd among the orbit's
+pd times", the statement's words, where it read "chosen with Phi_pd minimal
+among the pd times of the inventory"; Route 2's closing sentence, which read
+"Finitely many dips from the shifted anchor, hence (adding the finitely many
+windows crossing the shift) finitely many from the original", now transfers
+by the eps shift the report's finding 3 and the grade describe (a dip from s
+of length m + N' has at most (1/L3 - eps)(m + N') odd steps, so its tail from
+the shifted anchor is an eps'-dip for any eps' < eps once
 N' >= (1/L3 - eps) m/(eps - eps'); choosing eps' with eps_B < eps' < eps
 and applying the bound at eps' leaves finitely many); the (e) comparison
 sentence's "the unconditional combinatorial cap" reads "the pd-anchored
@@ -270,13 +270,13 @@ and exits 0 whenever it runs to completion, so its content is the printed
 lines. `route2_shift.py` is the reviewer's anchor-shift illustration
 (standard library only), exit 0. `mut_lp5_14.py`, `mut_lp5_firstpd.py` and
 `mut_lp6_nofactor2.py` are the three planted controls, each a copy of the
-author's `evidence/main.py` at `4b32b39b7` with one leg changed: the first
-weakens the LP5 floor's exponent 15 to 14 in both the paired and the
-anchored check (lines 316 and 326); the second replaces the anchored leg's
-Phi-minimal anchor `min(pds, key=Phi_pd)` by the first pd time `pds[0]`
-(line 319), the direct machine form of the [d1] defect; the third drops the
-factor 2 from the LP6 ceiling (line 352). Their difference from the frozen
-evidence is reconstructed by
+author's `evidence/main.py` as of 2026-09-18T14:25:53Z with one leg
+changed: the first weakens the LP5 floor's exponent 15 to 14 in both the
+paired and the anchored check (lines 316 and 326); the second replaces the
+anchored leg's Phi-minimal anchor `min(pds, key=Phi_pd)` by the first pd
+time `pds[0]` (line 319), the direct machine form of the [d1] defect; the
+third drops the factor 2 from the LP6 ceiling (line 352). Their difference
+from the frozen evidence is reconstructed by
 `diff <this folder>/mut_lp5_14.py collatz/theory/g1_tower/L521_lock_pinch_package/evidence/main.py`
 and likewise for the other two; they import the repository's `tools`
 package as the evidence they copy does. `grader_check.py` is the grader's
@@ -334,17 +334,17 @@ the grader's is filed beyond `grade.md` and `grader_check.py`.
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement field (with its Setting sentence and map bracket),
-the proof and the author evidence as written at `4b32b39b7`, under the full
-report contract: restatement of every clause, a checklist with every mode
-and pattern given a verdict, three re-derived weakest steps (the C-to-T
-transfer of L29(i) and L63(ii), the (d) drop bound, the (e) ceiling), the
-strongest attack (the [d1] witness, which succeeded), the dependency
-reading, and fourteen attacks with runnable legs and planted controls. The
-verdict is a disproof of one clause of the frozen statement, not a defect
-confined to its proof: the grade rules the literal reading fair (reading
-"the floor" as carrying (d)'s funded hypothesis would make [d1] an empty
-restatement of (d), while the sentence's second half asserts an
-unconditional floor). The grade asserts no tier; the record warrants the
+the proof and the author evidence as written on 2026-09-18T14:25:53Z, under
+the full report contract: restatement of every clause, a checklist with
+every mode and pattern given a verdict, three re-derived weakest steps (the
+C-to-T transfer of L29(i) and L63(ii), the (d) drop bound, the (e)
+ceiling), the strongest attack (the [d1] witness, which succeeded), the
+dependency reading, and fourteen attacks with runnable legs and planted
+controls. The verdict is a disproof of one clause of the frozen statement,
+not a defect confined to its proof: the grade rules the literal reading
+fair (reading "the floor" as carrying (d)'s funded hypothesis would make
+[d1] an empty restatement of (d), while the sentence's second half asserts
+an unconditional floor). The grade asserts no tier; the record warrants the
 refutation and nothing more, and the repaired statement is outside it. The
 reviewer's prospective reading that the repaired text would survive these
 attacks is advisory. All machine legs are finite (the battery of 505
@@ -367,18 +367,19 @@ outside the repository, not filed") instead of located; the code-location
 item names this folder in place of the reviewer's scratch `work/` folder
 (the files sit flat here under the same names); the mutant and
 author-evidence rerun lines write the review worktree as `<worktree>` with
-a gloss naming it the read-only worktree at `4b32b39b7`, the
-author-evidence item reflowed around the gloss; and the last Independence
-bullet names the reviewer's scratch folder neutrally. Inside the grade, the
-Report graded item names `report.md` in this folder and places the
-reviewer's scratch location at grading time, and the Subject item names the
-review worktree neutrally; the grade's contract table and fifth condition
-keep the `work/` names the grader wrote for the reviewer's code as it stood
-at grading time. `attacks.py`, `route2_shift.py`, the three mutants and
-`grader_check.py` are filed unchanged; none carried a path. The
-machine-local paths removed carried a home-directory user name and a
-scratch prefix; no other name of a person, seat, session or harness was
-present to remove. These edits were made at filing by an integrator who is
-neither the reviewer nor the grader, after the grade was written. The
-report's counts, findings, verdict and the grade's conditions are
-unchanged. Reviewer and grader are identified by role and model only.
+a gloss naming it the read-only worktree of the repository as it stood on
+2026-09-18T14:25:53Z, the author-evidence item reflowed around the gloss;
+and the last Independence bullet names the reviewer's scratch folder
+neutrally. Inside the grade, the Report graded item names `report.md` in
+this folder and places the reviewer's scratch location at grading time, and
+the Subject item names the review worktree neutrally; the grade's contract
+table and fifth condition keep the `work/` names the grader wrote for the
+reviewer's code as it stood at grading time. `attacks.py`,
+`route2_shift.py`, the three mutants and `grader_check.py` are filed
+unchanged; none carried a path. The machine-local paths removed carried a
+home-directory user name and a scratch prefix; no other name of a person,
+seat, session or harness was present to remove. These edits were made at
+filing by an integrator who is neither the reviewer nor the grader, after
+the grade was written. The report's counts, findings, verdict and the
+grade's conditions are unchanged. Reviewer and grader are identified by
+role and model only.

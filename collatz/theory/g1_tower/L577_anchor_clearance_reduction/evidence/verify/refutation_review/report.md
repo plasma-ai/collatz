@@ -1,43 +1,42 @@
 ---
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/report
-title: L577 refutation-charge review report at 3b0c8dd0
+title: L577 refutation-charge review report of 2026-07-30T09:20:52Z
 desc: |
-  The reviewer's report on the five-row batch pinned at 3b0c8dd0
-  (L577 first, then L578, L579, L580, L428), copied from git history and
-  reduced on filing: the L577 parts (a)-(e) and verdict refutation-failed
-  ("asserts no tier"), the verdict words of the four rows that followed
-  (each refuted-as-stated), the independence record and the batch
-  ordering. Node names replaced by roles.
+  The reviewer's report on the five-row batch pinned on
+  2026-07-30T09:20:52Z (L577 first, then L578, L579, L580, L428), copied
+  from git history and reduced on filing: the L577 parts (a)-(e) and
+  verdict refutation-failed ("asserts no tier"), the verdict words of the
+  four rows that followed (each refuted-as-stated), the independence
+  record and the batch ordering. Node names replaced by roles.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
 updated: 2026-09-18T00:36:14Z
 ---
 
-# L577 refutation-charge review report at 3b0c8dd0
+# L577 refutation-charge review report of 2026-07-30T09:20:52Z
 
 ***
 
 **Provenance.** Copied from
-`c26b4d87c:.fractal/<the reviewer's node>/REPORT.md` (1525 lines; an
-identical copy sat at `report/verdict_report.md` on the same node; both were
-deleted from the tree at c38df5acb with the other runtime records). What the
-file is: the reviewer's report on the five-row dependency-ordered batch frozen
-at subject revision `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (the pin resolves
-on main), whose L577 sections (a)-(e) end in the verdict **refutation-failed**,
-"asserts no tier". The other four rows' sections are part of the same document
-and are reduced here to their headings and verdict words; their verdicts
-(refuted-as-stated) concern the rows as they stood at the pin, and each of
-those cards carries its own standing. Names of nodes are replaced by roles in
-angle brackets: `<the reviewer's node>` stands for the node whose committed
-surface is the `.fractal/` estate at `c26b4d87c` (bracketed in the source path
-above as well), and `<the author's node>` for the branch the report calls the
-author branch. Reduced on filing per wiki/verification.md: bookkeeping, message
-identifiers, launch commands and run logs removed; the reviewed subject,
-attacks, findings, verdict and independence facts are unchanged. The L577 leg
-is filed beside this page as `l577_disjoint.py`. At the pin the corpus lived
-under `math/`; the card the report read is today
-`collatz/theory/g1_tower/L577_anchor_clearance_reduction/`.
+`.fractal/<the reviewer's node>/REPORT.md` as it stood on 2026-07-30T11:32:19Z
+(1525 lines; an identical copy sat at `report/verdict_report.md` on the same
+node; both were deleted from the tree on 2026-09-05 with the other runtime
+records). What the file is: the reviewer's report on the five-row
+dependency-ordered batch frozen on 2026-07-30T09:20:52Z, whose L577 sections
+(a)-(e) end in the verdict **refutation-failed**, "asserts no tier". The other
+four rows' sections are part of the same document and are reduced here to their
+headings and verdict words; their verdicts (refuted-as-stated) concern the rows
+as they stood at the pin, and each of those cards carries its own standing.
+Names of nodes are replaced by roles in angle brackets: `<the reviewer's node>`
+stands for the node whose committed surface is the `.fractal/` estate as of
+2026-07-30T11:32:19Z (bracketed in the source path above as well), and
+`<the author's node>` for the branch the report calls the author branch. Reduced
+on filing per wiki/verification.md: bookkeeping, message identifiers, launch
+commands and run logs removed; the reviewed subject, attacks, findings, verdict
+and independence facts are unchanged. The L577 leg is filed beside this page as
+`l577_disjoint.py`. At the pin the corpus lived under `math/`; the card the
+report read is today `collatz/theory/g1_tower/L577_anchor_clearance_reduction/`.
 
 ***
 
@@ -47,7 +46,7 @@ under `math/`; the card the report read is today
 
 - **Verify vehicle:** `<the reviewer's node>`.
 - **Author branch judged:** `<the author's node>`.
-- **Pinned commit:** `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`.
+- **Pinned state:** the repository as it stood on 2026-07-30T09:20:52Z.
 - **Frozen-byte extraction:** a `git archive` of the pinned commit, extracted
   into the reviewer's own scratch directory and read from there.
 - **Rooted frozen paths:**
@@ -80,11 +79,10 @@ under `math/`; the card the report read is today
   `git rev-parse -q --verify MERGE_HEAD` was empty at the start of the
   review, and `git log --merges <the author's node>..HEAD` printed nothing.
   No merge, pull, or upstream integration was performed.
-- `git merge-base HEAD <the author's node>` printed
-  `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, identical to the isolation
-  baseline recorded at the start of the review and to `HEAD`.
-- `git cat-file -t 3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` printed
-  `commit`; the pin resolves.
+- `git merge-base HEAD <the author's node>` printed the pin, identical
+  to the isolation baseline recorded at the start of the review and to
+  `HEAD`.
+- `git cat-file -t` on the pin printed `commit`; the pin resolved.
 - The artifact was read from the `git archive` extraction named in the Header,
   never from any claim working tree. The printed extraction inventory
   confirmed all five rooted claim trees, `wiki/nodes/verify.md`,
@@ -93,10 +91,10 @@ under `math/`; the card the report read is today
   no feed was read.
 - Inbox bodies remained sealed. The metadata-only listing showed one
   message, the commission from `<the author's node>` (subject: the
-  commissioned batch L577-L580, L428 at pin 3b0c8dd0). It is not a
-  KILL/STOP directive and was not opened. The closing metadata listing
-  still contained only that message, and the closing subscription table
-  was still empty.
+  commissioned batch L577-L580, L428 at the pin of
+  2026-07-30T09:20:52Z). It is not a KILL/STOP directive and was not
+  opened. The closing metadata listing still contained only that
+  message, and the closing subscription table was still empty.
 - The closing isolation check reprinted no `MERGE_HEAD`, no merge in
   `<the author's node>..HEAD`, merge-base and HEAD both equal to the pin,
   pin type `commit`, and all five frozen claim roots.
@@ -106,7 +104,7 @@ under `math/`; the card the report read is today
   `MERGE_HEAD`, no merge commit, and the same merge-base. No parent content
   entered this blind review.
 - The final post-verdict isolation check printed the author's node's branch
-  at `4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9`, the unchanged merge-base
+  as it stood on 2026-07-30T09:41:33Z, the unchanged merge-base
   equal to the pin, no merge, pin type `commit`, all five frozen roots, an
   empty subscription table, and only the one sealed commission message. Its
   status rows were exclusively the reviewer's authorized node-local report,
@@ -332,7 +330,7 @@ by the terminating census.
 
 At verdict filing I ran
 `git show <the author's node>:math/lemmas.md` without merging. The author's
-node's branch then resolved to `4baa7f02ed7c86a9e66dea1b93b5f1f499e5e4d9`.
+node's branch then stood at its state of 2026-07-30T09:41:33Z.
 
 - The only load-bearing imported material is L527's *definitional/kernel
   module*, not its open kill proposition: the definitions of D3 and pd,

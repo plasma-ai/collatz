@@ -2,7 +2,7 @@
 name: theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review/report
 title: L379 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L379 at revision a9fa24a6a by a
+  Refutation-charge whole-claim review of L379 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): THEOREM U and the five dagger
   promotions re-derived, the thresholds and E1/E3 constants recomputed
   exactly, an uncapped raw-map census of the all-deep first returns, an
@@ -27,8 +27,8 @@ the frozen revision because both consumed premises stand at tier 0; see (e).
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Not the author, not a
   collaborator, no prior context on this claim or its predecessors.
-- Frozen subject revision: `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`
-  (`a9fa24a6a`), read from a read-only checkout of that revision.
+- Frozen subject: the paths named below as of 2026-09-18, read from a
+  read-only checkout of the repository as it stood on that date.
   `git status --porcelain` on that checkout was empty before, during and
   after the review; nothing was created, edited or deleted there.
 - Claim scope: `collatz/theory/g1_tower/L379_break_rewrite_dissolved/_index.md`,
@@ -53,7 +53,7 @@ the frozen revision because both consumed premises stand at tier 0; see (e).
 - Premises: `statement:` fields only of
   `collatz/theory/g1_tower/L376_no_u1_return_pw/_index.md` and
   `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`; the
-  `standing.md` rows for L376, L328 and L379 at `a9fa24a6a`.
+  `standing.md` rows for L376, L328 and L379 as of 2026-09-18.
 - Law pages: `wiki/verification.md` (whole page) and `wiki/anatomy.md`
   section "Tiers".
 - Not read: any research page, roadmap page, door page, other review or grade,
@@ -90,8 +90,8 @@ the frozen revision because both consumed premises stand at tier 0; see (e).
   agent or person; no delegation was used.
 - Allowed material actually read: exactly the paths listed under Subject.
   Exclusions were respected except the whole-card exposure disclosed above.
-- Frozen subject unchanged: the commit `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`
-  resolves; the paths read are those of that commit; the checkout stayed clean.
+- Frozen subject unchanged: the paths read are those of the tree as it stood
+  on 2026-09-18; the checkout stayed clean.
 - No excluded communication or search exposure occurred beyond the disclosed
   whole-card print.
 
@@ -334,7 +334,7 @@ breaks a load-bearing step.
 
 ## (e) Dependencies
 
-Dependency reading used: `collatz/standing.md` at `a9fa24a6a` (the frozen
+Dependency reading used: `collatz/standing.md` as of 2026-09-18 (the frozen
 revision is also the live tip of `main` at review time, so current and frozen
 readings coincide). No `stale` mark appears on any of the three rows.
 
@@ -432,9 +432,9 @@ readings coincide). No `stale` mark appears on any of the three rows.
    `_proof.md`.
 2. **Tier-0 load-bearing premises.** Severity: medium (blocks tier 1 under
    (e)); load-bearing: yes, for the fenced thresholds/E2 (L376) and E1/E3
-   (L328). Both premises stand at tier 0 in `standing.md` at `a9fa24a6a`.
-   The unconditional sub-statements (U, A/S/K/L/R-dagger with the census)
-   have no such dependency.
+   (L328). Both premises stand at tier 0 in `standing.md` as of
+   2026-09-18. The unconditional sub-statements (U, A/S/K/L/R-dagger with
+   the census) have no such dependency.
 3. **Evidence check 4 label overstates; proof remark on hand certificates is
    wrong.** Severity: low; load-bearing: no (S-dagger (d) is not in the
    statement field). The label says the duty ratio
@@ -472,8 +472,8 @@ readings coincide). No `stale` mark appears on any of the three rows.
 **refutation-failed.** No counterexample and no unproved load-bearing step was
 found in the frozen statement or its proof; every displayed identity,
 inequality, constant and finite list was re-derived or recomputed
-independently and held. The dependency audit (e) fails at `a9fa24a6a` because
-the two consumed premises L376 and L328 stand at tier 0, and the L376
+independently and held. The dependency audit (e) fails as of 2026-09-18
+because the two consumed premises L376 and L328 stand at tier 0, and the L376
 consumption is cited for a clause its statement field does not assert
 (Finding 1). The verdict on the mathematics therefore carries no tier-1
 warrant for the fenced thresholds, E2, E1 or E3 until those premises stand at
@@ -508,6 +508,5 @@ its census, L-dagger, R-dagger) have no dependency obstacle.
 Fresh context; role and model only (fresh-context session, Claude Fable 5.1);
 read only the allowed set plus the disclosed whole-card print; no messages
 sent or received from any agent or person during the review; no delegation;
-the frozen commit `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc` resolves and its
-paths are what was read; the review checkout stayed clean throughout; the
-reviewer did not grade this report and asserts no tier.
+the frozen tree of 2026-09-18 is what was read; the review checkout stayed
+clean throughout; the reviewer did not grade this report and asserts no tier.

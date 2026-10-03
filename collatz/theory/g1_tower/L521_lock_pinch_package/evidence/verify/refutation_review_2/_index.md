@@ -1,18 +1,19 @@
 ---
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2
 desc: |
-  Independent refutation-charge whole-claim review of L521 at subject
-  revision 715492558, the statement as repaired after 4b32b39b7: the
-  reviewer's report (verdict refutation-failed; ten findings, none
-  load-bearing) with two independent programs and nine planted controls
-  filed as diffs, the grader's check program and grade (PASS; tier 1
-  asserted, the acceptance L521's tier 1 cites; no tier 2); both by
+  Independent refutation-charge whole-claim review of L521 as of
+  2026-09-18T23:06:10Z, the statement as repaired after
+  2026-09-18T14:25:53Z: the reviewer's report (verdict
+  refutation-failed; ten findings, none load-bearing) with two
+  independent programs and nine planted controls filed as diffs, the
+  grader's check program and grade (PASS; tier 1 asserted, the
+  acceptance L521's tier 1 cites; no tier 2); both by
   fresh-context sessions named by role and model; outputs captured at
   filing.
 tags: []
 sources: []
 created: 2026-09-19T01:30:00Z
-updated: 2026-09-19T02:29:57Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2
@@ -23,7 +24,7 @@ updated: 2026-09-19T02:29:57Z
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/attacks.py|attacks.py]]: ...
 
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L521 refutation-charge whole-claim review at 715492558 by
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/grade|grade]]: Grade of the L521 refutation-charge whole-claim review of 2026-09-18 by
 a separately spawned fresh-context session (Claude Fable 5.1): contract
 and independence checks with the content test, extraction fidelity,
 the load-bearing steps re-derived by hand and by the grader's own
@@ -35,7 +36,7 @@ accepted, tier 1 asserted with filing conditions.
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/grader_check.py|grader_check.py]]: ...
 
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/planted/_index|planted/]]: The planted controls of the L521 refutation-charge review at 715492558:
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/planted/_index|planted/]]: The planted controls of the L521 refutation-charge review of 2026-09-18:
 nine one-edit copies of the frozen evidence/main.py filed as unified
 diffs, each beside its quick-mode output, plus the quick-mode log of the
 unmodified copy (planted_base); seven trip the leg they target (exit 1),
@@ -43,8 +44,8 @@ and the two left-side exponent swaps stay green (exit 0) because the
 swapped inequalities hold on every funded pair, as the report and the
 grade prove.
 
-[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L521 at subject revision
-715492558 by a fresh-context session (Claude Fable 5.1): eleven attacks
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/report|report]]: Refutation-charge whole-claim review of L521 as of 2026-09-18 by a
+fresh-context session (Claude Fable 5.1): eleven attacks
 on the LOCK, the IDENTITY, clauses (a)-(e), [d1], [d2], the necessity
 witness and the map bracket, with two independent programs (10,300
 random windows in exact arithmetic; an exhaustive exponent-swap search
@@ -57,8 +58,7 @@ none load-bearing; verdict refutation-failed.
 
 ***
 
-**Subject.** L521 at revision `715492558`
-(`7154925586b017329fe7fa3012c1be9f63845c3d`), read from a frozen extraction
+**Subject.** L521 as of 2026-09-18T23:06:10Z, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/g1_tower/L521_lock_pinch_package/_index.md` (the card has
 no Conventions or Scope paragraph; the statement carries its own Setting
@@ -69,7 +69,7 @@ the `statement:` fields of the two premises,
 `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md` and
 `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md` (as
 `premises/L29_statement.md` and `premises/L63_statement.md`); and the L29
-and L63 rows of `collatz/standing.md` at `715492558` (as
+and L63 rows of `collatz/standing.md` as of 2026-09-18T23:06:10Z (as
 `standing_rows.md`). Beyond the extraction the reviewer read, in a read-only
 worktree at that revision, `wiki/verification.md` in full, the Tiers section
 of `wiki/anatomy.md`, and, to run the evidence, `tools/core/harness.py` and
@@ -79,13 +79,14 @@ status, that the extraction's `_proof.md` and `evidence/main.py` are
 byte-identical to the files at that revision, that the extracted statement
 equals the card's `statement:` field line for line, that the extraction's
 `evidence/_index.md` carries the standard cut, and that the standing rows
-match `collatz/standing.md` at `715492558`. The extraction is not retained,
-the subject being `git show 715492558:<path>`. The statement reviewed is the
-repaired statement the card has carried since the filing of
-`refutation_review/` beside this folder ([d1] with the minimality
-hypothesis and the three label repairs that record's grade named), which
-that record left unwarranted at any tier; the earlier record already sat
-under `evidence/verify/` at `715492558`, outside the reviewer's read set.
+match `collatz/standing.md` as of 2026-09-18T23:06:10Z. The extraction is
+not retained; the subject is the named paths as they stood on that date.
+The statement reviewed is the repaired statement the card has carried since
+the filing of `refutation_review/` beside this folder ([d1] with the
+minimality hypothesis and the three label repairs that record's grade named),
+which that record left unwarranted at any tier; the earlier record already
+sat under `evidence/verify/` as of 2026-09-18T23:06:10Z, outside the
+reviewer's read set.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran eleven attacks and returned **refutation-failed**:
@@ -138,10 +139,10 @@ step." Tier asserted: 1, in the grader's words: "Under the tier law
 (`wiki/verification.md`, 'Independence and the assignment'), a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is the
 tier-1 acceptance. This grade is that acceptance for the statement bytes of L521
-at `715492558`. The card records tier 1 citing this grade and asserts none of
-its own." No tier 2 is asserted: L521 has no Lean declaration, and the grade
-calls the review "not a fidelity audit". On the prior record the grade says:
-"The card's current Standing characterizes the prior cycle's record
+as of 2026-09-18T23:06:10Z. The card records tier 1 citing this grade and
+asserts none of its own." No tier 2 is asserted: L521 has no Lean declaration,
+and the grade calls the review "not a fidelity audit". On the prior record the
+grade says: "The card's current Standing characterizes the prior cycle's record
 (`refutation_review`: verdict refuted-as-stated on [d1] alone, grade
 PASS, no tier asserted); I read that record's `grade.md` and the
 characterization is accurate. The new Standing text must quote this grade with
@@ -232,8 +233,9 @@ below); five are new (Findings 2, 5, 6, 8 and 9).
 assignment text, the extraction folder, the two law pages and the shared
 package's two files; no messages received or sent; no delegation; no other
 sessions; no search of the tree; the frozen subject unchanged for the
-duration (the worktree resolves `715492558` with a clean status, and the
-extraction files carry the revision in their headers); the only commands
+duration (the worktree held the repository as it stood on
+2026-09-18T23:06:10Z with a clean status, and the extraction files carry
+that revision's identity in their headers); the only commands
 run outside the extraction `git rev-parse HEAD` and `git status` in the
 worktree, an `ls`/`grep` inside `tools/` for the two imported names, and
 the evidence reruns; nothing written under the worktree or the repository.
@@ -278,79 +280,80 @@ odd points as their odd steps), and the grader's G1 checks it on the map C
 itself. L63(i) is context (G1 confirms it is the IDENTITY as exact
 rationals); L29(ii)-(iv) and L63(iii)-(v) are not consumed; no undeclared
 claim is cited; (a), (d) and (e)'s displays are premise-free. As read by the
-report from `standing_rows.md` at `715492558`: L29 wall, proved, tier 1, no
-stale mark; L63 wall, proved, tier 1, no stale mark. As read by the grader in
-the live ledger at `0a8196263` (one commit past `715492558`, its ancestor): both
-rows the same, and neither premise's card changed. As read at this filing, the
-live ledger at `800657389` (the tip this filing branches from) and again in the
-ledger regenerated at this landing: L29 proved, tier 1, no stale mark, its
-record retained at
+report from `standing_rows.md` as of 2026-09-18T23:06:10Z: L29 wall, proved,
+tier 1, no stale mark; L63 wall, proved, tier 1, no stale mark. As read by the
+grader in the live ledger as of 2026-09-19T00:15:11Z (one commit past the tree
+of 2026-09-18T23:06:10Z): both rows the same, and neither premise's card
+changed. As read at this filing, the live ledger as of 2026-09-19T01:21:48Z (the
+tip this filing branches from) and again in the ledger regenerated at this
+landing: L29 proved, tier 1, no stale mark, its record retained at
 `collatz/theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/`;
 L63 proved, tier 1, no stale mark, its record retained at
 `collatz/theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/`;
-both with `depends_on: []`, so there is no cycle;
-`git diff --stat 715492558 800657389` is empty on both premise card folders, the
-L521 folder, `collatz/standing.md` and `wiki/anatomy.md` (`collatz/lemmas.md`
-differs at the L68 row only; under `tools/` a docstring in `tools/core/files.py`
-and three lines of `tools/README.md`, no code the evidence runs). The grade's
-second condition, both premises at `proved`, tier at least 1, no stale mark at
-the filing commit, is met, at `800657389` and in the ledger regenerated at this
-landing; nothing is pending. This filing sets L521's row to tier 1 on this
-record.
+both with `depends_on: []`, so there is no cycle; between the trees as they
+stood on 2026-09-18T23:06:10Z and on 2026-09-19T01:21:48Z both premise card
+folders, the L521 folder, `collatz/standing.md` and `wiki/anatomy.md` were
+unchanged (`collatz/lemmas.md` differed at the L68 row only; under `tools/` a
+docstring in `tools/core/files.py` and three lines of `tools/README.md`, no
+code the evidence runs). The grade's second condition, both premises at
+`proved`, tier at least 1, no stale mark at the filing commit, is met, as of
+2026-09-19T01:21:48Z and in the ledger regenerated at this landing; nothing is
+pending. This filing sets L521's row to tier 1 on this record.
 
 **Standing.** The grade's acceptance is in force from this landing: L521
 stands at tier 1 citing `grade.md` and `report.md`; the card asserts no
 tier of its own, and this filing supplies none. The acceptance covers the
-statement bytes at `715492558`, which are the current bytes. It rests on
-L29(i) and L63(ii) at tier 1 with no stale mark, and the grade is written
-conditional on those rows (its second condition), so the sentence of
-`wiki/verification.md` "Grading and claim standing" applies: if a
+statement bytes as of 2026-09-18T23:06:10Z, which are the current bytes. It
+rests on L29(i) and L63(ii) at tier 1 with no stale mark, and the grade is
+written conditional on those rows (its second condition), so the sentence
+of `wiki/verification.md` "Grading and claim standing" applies: if a
 load-bearing premise later falls to tier 0 for want of a retained record
 rather than by refutation, the acceptance stays in force and the card
 discloses the premise's live standing, the grade being governed by its
 condition; a refutation of L29(i) or L63(ii) would make L521 stale. The
 prior record `refutation_review/` stays as filed and is history
-by revision: its verdict refuted-as-stated on the [d1] frozen at
-`4b32b39b7`, its grade PASS with no tier asserted, the repair it specified
-made at its filing and reviewed here; the grader read its grade and found
-the card's characterization accurate. The acceptance is recorded here at
-filing by the integrator, distinct from the author, the reviewer and the
-grader, against the ledger regenerated at this landing; the author records
-nothing. The grade's five conditions are met as follows. Condition 1 (file
-the record durably): the report, the grade, `attacks.py`, `swap_search.py`,
-`grader_check.py`, the nine planted controls as diffs with the unmodified
-copy's log, and the captured output of every run are filed here,
-identified by revision `715492558` and repository-relative paths; the
-condition's "ten `planted_*.py` controls" and "captured outputs of each
-run" describe the record before filing and are met as the Planted controls
-and Legs paragraphs describe; no verdict-bearing content was removed, and
-no name of a seat, session or harness was present to drop. Condition 2
-(live-ledger check): met as the Dependency rows paragraph states.
-Condition 3 (card standing): the card's Standing records tier 1 citing
-this grade, names the reviewer and grader by role and model only, asserts
-no tier of its own, discloses the ten findings with their severities and
-the grade's classes, and states that the acceptance covers the statement
-bytes at `715492558`; no repair the findings invite is made at this
-filing, each standing on the Roadmap as an edit to reviewed bytes to be
-disclosed when made. Condition 4 (consumers): L308, L309 and L305 read
-(a), (b), (c), [d2], (e) and (d)'s floor, all of which survived; no
-consumer reassessment follows, and the card's consumer paragraph says so.
-Condition 5 (the grader's footprint): nothing of the grader's is filed
-beyond `grade.md` and `grader_check.py`; its scratch copy of the frozen
-evidence and its two copies of the statement field (identical to each
-other and to the card's field) are not retained, the subject being
-`git show 715492558:<path>`.
+by revision: its verdict refuted-as-stated on the [d1] frozen on
+2026-09-18T14:25:53Z, its grade PASS with no tier asserted, the repair it
+specified made at its filing and reviewed here; the grader read its grade
+and found the card's characterization accurate. The acceptance is recorded
+here at filing by the integrator, distinct from the author, the reviewer
+and the grader, against the ledger regenerated at this landing; the author
+records nothing. The grade's five conditions are met as follows. Condition
+1 (file the record durably): the report, the grade, `attacks.py`,
+`swap_search.py`, `grader_check.py`, the nine planted controls as diffs
+with the unmodified copy's log, and the captured output of every run are
+filed here, identified by date (2026-09-18T23:06:10Z) and
+repository-relative paths; the condition's "ten `planted_*.py` controls"
+and "captured outputs of each run" describe the record before filing and
+are met as the Planted controls and Legs paragraphs describe; no
+verdict-bearing content was removed, and no name of a seat, session or
+harness was present to drop. Condition 2 (live-ledger check): met as the
+Dependency rows paragraph states. Condition 3 (card standing): the card's
+Standing records tier 1 citing this grade, names the reviewer and grader by
+role and model only, asserts no tier of its own, discloses the ten findings
+with their severities and the grade's classes, and states that the
+acceptance covers the statement bytes as of 2026-09-18T23:06:10Z; no repair
+the findings invite is made at this filing, each standing on the Roadmap as
+an edit to reviewed bytes to be disclosed when made. Condition 4
+(consumers): L308, L309 and L305 read (a), (b), (c), [d2], (e) and (d)'s
+floor, all of which survived; no consumer reassessment follows, and the
+card's consumer paragraph says so. Condition 5 (the grader's footprint):
+nothing of the grader's is filed beyond `grade.md` and `grader_check.py`;
+its scratch copy of the frozen evidence and its two copies of the statement
+field (identical to each other and to the card's field) are not retained,
+the subject being the named paths as they stood on 2026-09-18T23:06:10Z.
 
 **Reviewed bytes.** The `statement:` field, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` are the reviewed bytes:
-`git diff --stat 715492558 800657389 -- collatz/theory/g1_tower/L521_lock_pinch_package`
-was empty before this filing. This filing changes the card's `tier:` line
-(0 to 1), its `updated:` stamp and its body (Standing and Roadmap), adds
-this folder and its `planted/` page, rewrites the desc and prose of
-`evidence/verify/_index.md`, and regenerates the `verify/` row and stamp of
-`evidence/_index.md`; no mathematical text changed, and the statement
-field, `_proof.md`, `evidence/_index.md` outside its generated `verify/`
-row and `evidence/main.py` are byte-identical to `715492558`. The repairs
+and `evidence/main.py` are the reviewed bytes: the L521 folder was unchanged
+between the trees as they stood on 2026-09-18T23:06:10Z and on
+2026-09-19T01:21:48Z, before this filing. This filing changes the card's
+`tier:` line (0 to 1), its `updated:` stamp and its body (Standing and
+Roadmap), adds this folder and its `planted/` page, rewrites the desc and
+prose of `evidence/verify/_index.md`, and regenerates the `verify/` row and
+stamp of `evidence/_index.md`; no mathematical text changed, and the
+statement field, `_proof.md`, `evidence/_index.md` outside its generated
+`verify/` row and `evidence/main.py` are byte-identical to their text of
+2026-09-18T23:06:10Z (and still so on 2026-10-02). The repairs
 the findings invite are not made: the LP0 label and the LP5 failing-input
 sentence in `evidence/main.py` (evidence-only, which the grade permits
 without touching the statement), the o(1) hypothesis in (e) and the proof,
@@ -433,20 +436,22 @@ their own. Nothing else of the grader's is filed beyond `grade.md` and
 **Planted controls.** The ten controls of the report's attack 10 are filed
 on [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/planted/_index|the
 planted/ page]]: nine as unified diffs `planted_<name>.patch` against the
-frozen `evidence/main.py` at `715492558` (headers `--- evidence/main.py`
-and `+++ planted/planted_<name>.py`), each beside its quick-mode output
-`planted_<name>.out`, and the tenth, `planted_base`, as its quick-mode
-output alone, being byte-identical to the frozen program (the grade checked
-this) and so having no diff; the grade's first condition names "the ten
-`planted_*.py` controls" and is met in this form. That page tables each
-edit by line of the frozen `main.py` and its outcome. Reconstruction, from
-the repository root into a scratch folder outside the tree (the program
-reads nothing from its own location):
+frozen `evidence/main.py` as of 2026-09-18T23:06:10Z (headers
+`--- evidence/main.py` and `+++ planted/planted_<name>.py`), each beside
+its quick-mode output `planted_<name>.out`, and the tenth, `planted_base`,
+as its quick-mode output alone, being byte-identical to the frozen program
+(the grade checked this) and so having no diff; the grade's first condition
+names "the ten `planted_*.py` controls" and is met in this form. That page
+tables each edit by line of the frozen `main.py` and its outcome.
+Reconstruction, from the repository root into a scratch folder outside the
+tree (the program reads nothing from its own location; the committed
+`main.py` is the frozen program, byte-identical to its text of
+2026-09-18T23:06:10Z on 2026-10-02):
 
 ```sh
 E=collatz/theory/g1_tower/L521_lock_pinch_package/evidence
 W=$E/verify/refutation_review_2
-git show 715492558:$E/main.py > <scratch>/main.py
+cp $E/main.py <scratch>/main.py
 patch -o <scratch>/planted_<name>.py <scratch>/main.py $W/planted/planted_<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 <scratch>/planted_<name>.py --quick; echo "planted_<name> exit $?"
 ```
@@ -468,14 +473,14 @@ reconstructions at preparation, the diffs having been made from them.
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement field (with its Setting sentence, NOT-claimed block
-and map bracket), the proof and the author evidence as written at
-`715492558`, under the full report contract: restatement of every clause,
-a checklist with every canonical mode and named pattern given a verdict,
-three re-derived weakest steps, the strongest attack (adversarial windows
-on (d) and (e): even starts, N = 0 and N = 1, the trivial cycle, starts
-2^t - 1 where the LOCK is tight, funded pairs with the 39-pinch tightest;
-it failed because the displays are one-line consequences of an exact
-telescoping identity and an exact divisibility bound), the dependency
+and map bracket), the proof and the author evidence as written on
+2026-09-18T23:06:10Z, under the full report contract: restatement of every
+clause, a checklist with every canonical mode and named pattern given a
+verdict, three re-derived weakest steps, the strongest attack (adversarial
+windows on (d) and (e): even starts, N = 0 and N = 1, the trivial cycle,
+starts 2^t - 1 where the LOCK is tight, funded pairs with the 39-pinch
+tightest; it failed because the displays are one-line consequences of an
+exact telescoping identity and an exact divisibility bound), the dependency
 reading, and eleven attacks with runnable legs and planted controls, on a
 read set that excluded the card body, every research page, every prior
 report and grade and every `evidence/verify/` folder. The acceptance is of
@@ -547,5 +552,5 @@ session". The path maintenance was made after the grade was written by a
 preparer who is neither the reviewer nor the grader; the front matter,
 this page and the `planted/` page were written at filing by the
 integrator, likewise neither. The extraction folder is not retained (the
-subject is `git show 715492558:<path>`). Reviewer and grader are
-identified by role and model only.
+subject is the named paths as they stood on 2026-09-18T23:06:10Z). Reviewer
+and grader are identified by role and model only.

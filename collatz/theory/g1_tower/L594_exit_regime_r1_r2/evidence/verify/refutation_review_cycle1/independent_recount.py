@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent leg for L594 (fresh-context review at bfff36c3).
+"""Reviewer's independent leg for L594 (fresh-context review of 2026-09-17).
 
 Route: the direct anchor recurrence.  Starting from the first anchor of each
 seed's positive T-orbit, iterate (d, m) -> (g, d', m') by exact integer

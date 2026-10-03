@@ -18,11 +18,10 @@ updated: 2026-08-04T23:27:19Z
 
 ***
 
-An isolated fresh-context reviewer audited this card whole at
-commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the verdict was
-graded accepted after the grader's own harness spot-check (baseline
-exit 0; negative control fires exit 1). No tier move: the row entered
-and left at tier 0.
+An isolated fresh-context reviewer audited this card whole as it
+stood on 2026-08-01; the verdict was graded accepted after the
+grader's own harness spot-check (baseline exit 0; negative control
+fires exit 1). No tier move: the row entered and left at tier 0.
 
 **Verdict: refuted-as-stated on the EVIDENCE surface alone.** Three
 computed results are ungated — `orbit_pairs` (6,618) and

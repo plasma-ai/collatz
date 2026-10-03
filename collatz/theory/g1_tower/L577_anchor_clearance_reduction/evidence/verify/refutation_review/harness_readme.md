@@ -1,46 +1,47 @@
 ---
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/harness_readme
-title: Run sheet of the reviewer's batch harness at 3b0c8dd0
+title: Run sheet of the reviewer's batch harness of 2026-07-30T09:20:52Z
 desc: |
   The reviewer's run sheet for the five structurally disjoint legs of the
-  batch pinned at 3b0c8dd0, copied from git history and reduced on filing:
-  the rerun of the filed L577 leg from this folder, the flags of the four
-  other legs, why each route shares no primitive with the author's, the
-  table of discriminating inputs, and the frozen author reruns. Only the
-  L577 leg is filed beside it. Node name replaced by a role.
+  batch pinned on 2026-07-30T09:20:52Z, copied from git history and
+  reduced on filing: the rerun of the filed L577 leg from this folder, the
+  flags of the four other legs, why each route shares no primitive with
+  the author's, the table of discriminating inputs, and the frozen author
+  reruns. Only the L577 leg is filed beside it. Node name replaced by a
+  role.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
 updated: 2026-09-18T00:36:14Z
 ---
 
-# Run sheet of the reviewer's batch harness at 3b0c8dd0
+# Run sheet of the reviewer's batch harness of 2026-07-30T09:20:52Z
 
 ***
 
 **Provenance.** Copied from
-`c26b4d87c:.fractal/<the reviewer's node>/harness/README.md`. What the file is:
-the reviewer's run sheet for the batch harness at subject revision
-`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` -- five legs, one per row. Only the
+`.fractal/<the reviewer's node>/harness/README.md` as it stood on
+2026-07-30T11:32:19Z. What the file is: the reviewer's run sheet for the batch
+harness as of 2026-07-30T09:20:52Z -- five legs, one per row. Only the
 L577 leg, `l577_disjoint.py`, is filed in this folder; the four other legs and
 the recorded run outputs the sheet cites are at the source commit.
 `<the reviewer's node>` replaces the node name in the source path above (the
-node whose committed surface is the `.fractal/` estate at `c26b4d87c`). Reduced
-on filing per wiki/verification.md: bookkeeping, message identifiers, launch
-commands and run logs removed; the reviewed subject, attacks, findings, verdict
-and independence facts are unchanged. The launch commands, which named the
-reviewer's uncommitted interpreter and frozen archive, are replaced by one
-command that runs the filed L577 leg from this folder and by the recorded flags
-of the other legs.
+node whose committed surface is the `.fractal/` estate as of
+2026-07-30T11:32:19Z). Reduced on filing per wiki/verification.md: bookkeeping,
+message identifiers, launch commands and run logs removed; the reviewed
+subject, attacks, findings, verdict and independence facts are unchanged. The
+launch commands, which named the reviewer's uncommitted interpreter and frozen
+archive, are replaced by one command that runs the filed L577 leg from this
+folder and by the recorded flags of the other legs.
 
 ***
 
 # Frozen batch harness
 
-This harness audits pinned commit
-`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`. Every loop has an explicit
-command-line bound. Claim-bearing decisions use only Python integers and
-`fractions.Fraction`; no floating-point result decides a check.
+This harness audits the tree as it stood on 2026-07-30T09:20:52Z. Every
+loop has an explicit command-line bound. Claim-bearing decisions use
+only Python integers and `fractions.Fraction`; no floating-point result
+decides a check.
 
 ## Structurally disjoint legs
 

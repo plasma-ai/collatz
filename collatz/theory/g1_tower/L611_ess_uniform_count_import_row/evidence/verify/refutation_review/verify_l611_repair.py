@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # Provenance: copied whole from
-# c5073f17c:.fractal/<the reviewer's node>/harness/verify_l611_repair.py,
-# the reviewer's structurally disjoint L611 leg at subject revision
-# 73184abac139bc17170eb233fae1fc499986b086; unchanged apart from this block
+# .fractal/<the reviewer's node>/harness/verify_l611_repair.py as it stood
+# on 2026-07-31 (a runtime record no longer in the tree), the reviewer's
+# structurally disjoint L611 leg on the subject as of 2026-07-30; unchanged
+# apart from this block
 # and the DEFAULTS table, which resolved the reviewer's runtime folder
 # relative to the current directory and now resolves the repository root
 # from this file's own location: the card and the three PDFs are read from

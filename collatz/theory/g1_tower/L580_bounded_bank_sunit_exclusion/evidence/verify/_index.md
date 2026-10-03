@@ -32,7 +32,7 @@ the frozen pre-repair artifact, recreated first:
 
 ```sh
 mkdir -p /tmp/L580_frozen_root
-git archive a5e5451d0d6605183beb2ce10b43ca6afa5ae0de | tar -x -C /tmp/L580_frozen_root
+git archive <the tree as it stood on 2026-07-29> | tar -x -C /tmp/L580_frozen_root
 python3 collatz/theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/main.py \
   --d-max 3 \
   --g-max 3 \

@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/grade
-title: 'Grade of the L521 refutation-charge whole-claim review at 715492558'
+title: 'Grade of the L521 refutation-charge whole-claim review of 2026-09-18'
 desc: |
-  Grade of the L521 refutation-charge whole-claim review at 715492558 by
+  Grade of the L521 refutation-charge whole-claim review of 2026-09-18 by
   a separately spawned fresh-context session (Claude Fable 5.1): contract
   and independence checks with the content test, extraction fidelity,
   the load-bearing steps re-derived by hand and by the grader's own
@@ -15,7 +15,7 @@ created: 2026-09-18T23:30:00Z
 updated: 2026-09-18T23:30:00Z
 ---
 
-# Grade of the L521 refutation-charge whole-claim review at 715492558
+# Grade of the L521 refutation-charge whole-claim review of 2026-09-18
 
 ***
 
@@ -29,10 +29,9 @@ author, not the reviewer; given only this grading assignment.
   rerun: `attacks.py`, `swap_search.py`, and the ten `planted_*.py` copies
   (in the reviewer's scratch `work/` folder at grading time; filed here,
   the planted copies as `planted/<name>.patch`).
-- **Subject:** L521 (the lock pinch package) frozen at revision `715492558`
-  (full object id `7154925586b017329fe7fa3012c1be9f63845c3d`), read in a
-  read-only worktree at that revision, which resolves to that commit with
-  a clean status. Paths:
+- **Subject:** L521 (the lock pinch package) frozen on 2026-09-18, read in a
+  read-only worktree of the repository as it stood on that date, with a
+  clean status. Paths:
   `collatz/theory/g1_tower/L521_lock_pinch_package/_index.md` (statement
   field, `depends_on: [L29, L63]`), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`; premises
@@ -57,8 +56,8 @@ Under the tier law (`wiki/anatomy.md` 'Tiers') and the verification contract
 (`wiki/verification.md`, 'Independence and the assignment'), a PASS grade on
 a refutation-charge whole-claim review whose verdict is refutation-failed is
 the tier-1 acceptance. This grade is that acceptance for the statement bytes
-of L521 at `715492558`. The card records tier 1 citing this grade and asserts
-none of its own. Conditions are listed at the end.
+of L521 as of 2026-09-18. The card records tier 1 citing this grade and
+asserts none of its own. Conditions are listed at the end.
 
 ## 1. Contract check
 
@@ -96,15 +95,16 @@ met.
   no messages, no tree search; only `git rev-parse`/`git status` in the
   worktree, an `ls`/`grep` in `tools/`, and the evidence reruns.
 - **Extraction fidelity (checked by me):** the extraction's `_proof.md` and
-  `evidence/main.py` are byte-identical to the frozen files at `715492558`
+  `evidence/main.py` are byte-identical to the frozen files as of 2026-09-18
   (`diff` empty); the extraction's statement body is identical to the card's
   `statement:` field (diff empty after removing the YAML indent); the
   extraction's `evidence/_index.md` carries the standard cut, with the
   `verify/` sentence recounting the earlier review removed (0 occurrences of
   `verify` in the extraction copy, 1 in the frozen file); the standing rows
-  match `collatz/standing.md` at `715492558`. The reviewer's `planted_base.py`
-  is byte-identical to the frozen `main.py`, and each `planted_*.py` differs
-  from it at exactly the planted line(s) the report describes.
+  match `collatz/standing.md` as of 2026-09-18. The reviewer's
+  `planted_base.py` is byte-identical to the frozen `main.py`, and each
+  `planted_*.py` differs from it at exactly the planted line(s) the report
+  describes.
 - **Content test:** I compared the report against the excluded material I can
   see and the reviewer could not: the card's Standing and Roadmap text and
   the filed prior-cycle record `evidence/verify/refutation_review/`.
@@ -123,10 +123,11 @@ met.
   certified stop, the exhaustive swap search) are not the prior cycle's. No
   exposure occurred and none is disclosed. The review qualifies as
   independent.
-- **Frozen subject unchanged:** the worktree resolves `715492558` clean; the
-  subject and premise paths are unchanged between `715492558` and the live
-  main-checkout HEAD `0a8196263` (`git diff --stat` empty on all of them,
-  `tools/` and both law pages).
+- **Frozen subject unchanged:** the worktree held the repository as it stood
+  on 2026-09-18 with a clean status; the subject and premise paths are
+  unchanged between the trees as they stood on 2026-09-18 and on 2026-09-19,
+  the live main-checkout HEAD (no diff on any of them, `tools/` or either
+  law page).
 
 ## 3. Mathematical check
 
@@ -252,9 +253,9 @@ grade with the same fidelity.
 L521 consumes exactly two ledger rows, L29(i) and L63(ii), cited in the
 statement and the proof and declared in `depends_on`; the proof cites no
 other claim (the string L3 is the constant log2 3). Standing: at the frozen
-revision `715492558`, both rows read `proved`, tier 1, no stale mark. At the
-live main checkout HEAD `0a8196263` (one commit past the frozen revision,
-of which `715492558` is an ancestor), both rows read the same, and neither
+revision of 2026-09-18, both rows read `proved`, tier 1, no stale mark. At
+the live main checkout HEAD of 2026-09-19 (one commit past the frozen
+revision), both rows read the same, and neither
 premise's card changed. The dependency requirement of part (e) is met in the
 live ledger as of grading; the integrator re-checks at filing (condition 2).
 
@@ -279,8 +280,8 @@ live ledger as of grading; the integrator re-checks at filing (condition 2).
    reviewer and grader by role and model only ("fresh-context session,
    Claude Fable 5.1"; "separately spawned fresh-context grader, Claude Fable
    5.1"), asserts no tier of its own, and discloses the ten findings with
-   their severities. The acceptance covers the statement bytes at
-   `715492558`. Repairs the findings invite are edits to reviewed bytes to
+   their severities. The acceptance covers the statement bytes as of
+   2026-09-18. Repairs the findings invite are edits to reviewed bytes to
    be disclosed when made: the LP0 label (`main.py` lines 12-14 and
    190-196: the certificate 372^24 < 2^39 123^24 certifies delta*_41 > 8/13)
    and the LP5 failing-input sentence (lines 56-57: only the right-hand-side

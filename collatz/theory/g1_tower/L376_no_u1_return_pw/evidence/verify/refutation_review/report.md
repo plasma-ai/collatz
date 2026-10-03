@@ -2,7 +2,7 @@
 name: theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/report
 title: L376 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L376 at revision a9fa24a6a by a
+  Refutation-charge whole-claim review of L376 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): LEMMA PW, LEMMA D and the
   theorem chain re-derived, the fenced measure confirmed on the whole fence
   q < q_217 by a convergents-plus-Legendre route, a counterexample search
@@ -26,11 +26,10 @@ updated: 2026-09-18T04:00:00Z
   consumer of it; given only the assignment text; no messages received or sent
   during the review; no delegation; no other review, grade, or research page
   read.
-- **Frozen subject revision:** `a9fa24a6a` (full
-  `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), checked out read-only at a
-  separate worktree. At verdict filing `git diff a9fa24a6a HEAD -- <paths>` is
-  empty and the worktree is clean on every path below, so the paths read are
-  the frozen bytes.
+- **Frozen subject:** the paths named below as of 2026-09-18, checked out
+  read-only at a separate worktree of the repository as it stood on that
+  date. At verdict filing every path below was unchanged from that text and
+  the worktree was clean, so the paths read are the frozen bytes.
 - **Repository-relative paths read (the read set):**
   - `collatz/theory/g1_tower/L376_no_u1_return_pw/_index.md` — the `statement:`
     field and its conventions (see the isolation note under Independence: the
@@ -79,8 +78,8 @@ updated: 2026-09-18T04:00:00Z
   flag it because the contract requires disclosure; the grader decides whether
   it contaminates. No message, sibling verdict, grade, or research page reached
   me.
-- Frozen subject unchanged: the commit resolves, and `git diff a9fa24a6a HEAD`
-  on all read paths is empty at filing.
+- Frozen subject unchanged: all read paths were unchanged from their text of
+  2026-09-18 at filing.
 - No excluded communication or search exposure beyond the note above.
 
 ## (a) Restatement
@@ -276,7 +275,7 @@ Consumed rows derived from the frozen statement and proof: **L328 only**.
 L377 and L381 are named on the card and in `_proof.md` sec 4 as successors and
 downstream consumers, not as premises. `coverage.md` cites no external row.
 
-| Row | Standing at a9fa24a6a (`collatz/standing.md`) | Use in L376 | Load-bearing? |
+| Row | Standing on 2026-09-18 (`collatz/standing.md`) | Use in L376 | Load-bearing? |
 |---|---|---|---|
 | L328 | status proved, tier **0**, no stale mark, `depends_on: []` | Clause (b): the measure |L3 - p/q| > 1/(360 q^{143/10}) for all p and all q >= 1, applied at (N', O) with O >= 1. Also the clause-(b) half of the benchmark sentence ("2^295 under clause (b) alone") and coverage.md sec 3's depth-law N* column. | Yes for clause (b) and its benchmark half. No for E >= 1, clause (a), kappa-optimality, the Coverage sentence, or the clause-(a) benchmark bracket, none of which cite any row. |
 
@@ -293,7 +292,7 @@ character is visible; the implication "L328's measure implies clause (b)" is
 warranted by this review, its antecedent is not. Clause (a) and the other four
 claim sentences have no premise row and pass (e). No dependency is pending, so
 no prospective reading is needed. The dependency reading used is the frozen
-ledger at a9fa24a6a, which is also HEAD at filing.
+ledger as of 2026-09-18, which is also HEAD at filing.
 
 ## Attacks run
 
@@ -457,14 +456,14 @@ The grader applies that reading; this report asserts no tier.
 
 Fresh context; read only the allowed set (with the one exposure disclosed);
 no messages sent or received; no delegation; no other review, grade, or
-research page read; frozen subject a9fa24a6a unchanged at filing. Reviewer:
-fresh-context session, Claude Fable 5.1.
+research page read; frozen subject of 2026-09-18 unchanged at filing.
+Reviewer: fresh-context session, Claude Fable 5.1.
 
 ## Appendix A — independent code
 
 The full script is `independent_check.py` beside this report (stdlib only;
 run with `<repo>/.venv/bin/python independent_check.py`, Python 3.12, ~40 s,
-exit 0 iff all 26 checks pass). Output at a9fa24a6a is in
+exit 0 iff all 26 checks pass). Output as of 2026-09-18 is in
 `independent_check_output.txt` beside this report: 26 `[ok]` lines and
 `ALL CHECKS PASS`. Its structure: (1) bracket log2(3) with `decimal` at 1400
 digits ± 8 ulp, take the common CF prefix of both ends minus one digit

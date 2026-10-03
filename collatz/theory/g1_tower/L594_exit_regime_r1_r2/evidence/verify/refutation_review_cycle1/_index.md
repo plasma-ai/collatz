@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1
 desc: |
-  First fresh-context refutation-charge review of L594 at subject
-  revision bfff36c3, kept as a focused record carrying no tier: the
+  First fresh-context refutation-charge review of L594 as of
+  2026-09-17, kept as a focused record carrying no tier: the
   reviewer's report (verdict refutation-failed; fifteen attacks, a
   direct-anchor recount filed as independent_recount.py) and the
   grader's grade, WITHHELD on an isolation boundary -- the reviewer's
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-09-17T20:45:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1
@@ -21,13 +21,13 @@ updated: 2026-09-17T20:45:00Z
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/independent_recount.py|independent_recount.py]]: ...
 
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/report|report]]: First-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): fifteen attacks on R-1, R-2 and the census clause, a direct-anchor recount and planted controls; verdict refutation-failed, with a disclosed over-read of the card body beyond the statement.
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/report|report]]: First-cycle refutation-charge whole-claim review of L594 as of 2026-09-17 by a fresh-context session (Claude Fable 5.1): fifteen attacks on R-1, R-2 and the census clause, a direct-anchor recount and planted controls; verdict refutation-failed, with a disclosed over-read of the card body beyond the statement.
 
 ***
 
-**Subject.** L594 at revision `bfff36c3`
-(`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read from a read-only
-worktree at that commit. Paths reviewed: the whole `statement:` field of
+**Subject.** L594 as of 2026-09-17, read from a read-only worktree of the
+repository as it stood on that date. Paths reviewed: the whole
+`statement:` field of
 `collatz/theory/g1_tower/L594_exit_regime_r1_r2/_index.md` (R-1 with its
 census sentence, R-2 as the explicit conditional on L579(iv), the
 consequence sentences pinned to their colon clauses, the "not claimed"

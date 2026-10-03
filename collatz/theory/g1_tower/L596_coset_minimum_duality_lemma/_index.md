@@ -146,31 +146,31 @@ second cycle did not repeat, never to the three clauses above.
 
 First cycle: the pinned statement survived an independent
 fresh-context adversarial verification charged to refute it — an isolated
-fresh-context pass reading only bytes extracted by `git archive` from pin
-`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, isolated from the author from
-orientation to filing and sharing no code with the author leg. Its verdict
-is refutation-failed: the face condition
-matches the evidence once the unmodulated `g ≡ 1` is read as identity
-notation (constantly one, exactly the evidence's branch — the parity
-reading was attacked and rejected), all three transport prohibitions are
-respected by the claim's own uses, and the strongest domain and exactness
-attacks failed — forcing the slot renaming into a bijection of quantifier
-domains dies on 28,232 gap-1 tuples outside L561(e)'s `n ≥ 2, e = 3k+1`
-face, including the actual hop `(d, m, g, d′, m′) = (3, 1, 1, 1, 7)`,
-`7 → 13`, and deleting the raw-converse fence turns the verifier leg red,
-so the fence is load-bearing. Both shared realizers reproduced on a
-structurally disjoint route (a quotient recurrence, not modular
-inversion, giving `M_6(4) = 59` as the unique minimum of
-`[365, 319, 131, 472, 59]` and `M_16(9) = 1768513`; a forward scan giving
-`R2(6,1,12) = 663`), with 65,536 anchors checked exactly and zero
-two-sign errors. Any tier is asserted on independent verification, never
-by the author; the validity premises read live (L379 THEOREM U at tier 1
-on its own filed record, L561(e) and L557(c) author-recorded at tier 0);
-L568 and L579 are terminology/identification-target citations only, not
-validity premises. The statement's glosses "L379, tier 1", "L561(e)
-(tier 1)" and "L557(c) (tier 1)" record the standing those rows held
-until they were lowered: 5155ab64 lowered L379, and L561 and L557 read
-tier 1 through a9fa24a6a. L379 has since returned to tier 1 on the record
+fresh-context pass reading only bytes extracted by `git archive` from the
+pin of 2026-07-30, isolated from the author from orientation to filing and
+sharing no code with the author leg. Its verdict is refutation-failed: the
+face condition matches the evidence once the unmodulated `g ≡ 1` is read
+as identity notation (constantly one, exactly the evidence's branch — the
+parity reading was attacked and rejected), all three transport
+prohibitions are respected by the claim's own uses, and the strongest
+domain and exactness attacks failed — forcing the slot renaming into a
+bijection of quantifier domains dies on 28,232 gap-1 tuples outside
+L561(e)'s `n ≥ 2, e = 3k+1` face, including the actual hop
+`(d, m, g, d′, m′) = (3, 1, 1, 1, 7)`, `7 → 13`, and deleting the
+raw-converse fence turns the verifier leg red, so the fence is
+load-bearing. Both shared realizers reproduced on a structurally disjoint
+route (a quotient recurrence, not modular inversion, giving `M_6(4) = 59`
+as the unique minimum of `[365, 319, 131, 472, 59]` and
+`M_16(9) = 1768513`; a forward scan giving `R2(6,1,12) = 663`), with
+65,536 anchors checked exactly and zero two-sign errors. Any tier is
+asserted on independent verification, never by the author; the validity
+premises read live (L379 THEOREM U at tier 1 on its own filed record,
+L561(e) and L557(c) author-recorded at tier 0); L568 and L579 are
+terminology/identification-target citations only, not validity premises.
+The statement's glosses "L379, tier 1", "L561(e) (tier 1)" and "L557(c)
+(tier 1)" record the standing those rows held until they were lowered:
+L379 was lowered on 2026-09-17, and L561 and L557 read
+tier 1 through 2026-09-18. L379 has since returned to tier 1 on the record
 filed under its `evidence/verify/refutation_review/`; L561 and
 L557 read tier 0 in the live ledger for want of a retained record of
 their own. Adoption history: adopted onto L428's ladder after a challenge

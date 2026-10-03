@@ -2,7 +2,7 @@
 name: theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/report
 title: L328 refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L328 at revision a9fa24a6a by a
+  Refutation-charge whole-claim review of L328 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): Rhin's Proposition (7) checked
   against the held primary and the pinned Wu page, the Case B seam to
   q = 2000, the kappa bracket two-sidedly, a convergent counterexample
@@ -27,10 +27,10 @@ findings are filed; none is load-bearing for the measure.
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Not the author; no
   hand in constructing the subject; no prior context on L328.
-- Frozen subject revision: `a9fa24a6a` (full
-  `a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read from a read-only
-  checkout. `git diff a9fa24a6a HEAD -- collatz/theory/g1_tower/L328_rhin87_effective_measure tools`
-  is empty at filing, so the paths named below are the bytes read.
+- Frozen subject: the paths named below as of 2026-09-18, read from
+  a read-only checkout of the repository as it stood on that date.
+  The L328 folder and `tools/` had no diff against that text at
+  filing, so the paths named below are the bytes read.
 - Claim scope and convention: the `statement:` field of
   `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`
   (status proved, tier 0, `depends_on: []`, no Lean pin), with its exactness
@@ -383,7 +383,7 @@ says.
   sentence), not as a citation of claim L3 (Finding 6). No ledger row is
   consumed, so no premise standing is read; there is no tier-0 load-bearing
   citation.
-- Subject's own row at `a9fa24a6a` in `collatz/standing.md`:
+- Subject's own row as of 2026-09-18 in `collatz/standing.md`:
   `| L328 | rhin87 effective measure | g1_tower | proved | 0 |  |` (tier 0,
   no Lean declaration).
 - External premise: Rhin 1987, Proposition, inequality (7), consumed as

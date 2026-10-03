@@ -261,7 +261,7 @@ IMPORT-CONDITIONAL on the `u ≠ 1` face (L591's interface C1); the `u = 1`
 face runs on [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
 (tier 1, read live) alone and carries no astronomical constant. An
 independent fresh-context adversarial pass, charged to refute and reading
-only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the
+only bytes at the pin of 2026-07-30, re-derived the
 endpoint laws, the height recurrences, and both moving thresholds on
 structurally disjoint routes (target-first reverse hop ledger; right-Riemann
 `log 2` brackets) and refuted no displayed theorem; its two findings are
@@ -270,13 +270,14 @@ repaired here — the proof page's threshold-onset note carries the exact
 and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
 instead of returning the cap. Tier stays 0: the batch dependency-ordered
 pass over the consumed rows has run, but of those rows only L577 and L579
-hold tier 1 (read live; L579 on the retained review of its card at subject
-0633fa431, having read tier 0 at 44a692135); L578 and L580 read tier 0 for
-want of a retained record of their own (at a9fa24a6a they read tier 1), and
-this row's own tier gate — the roadmap's tier-assertion item: the
-consumed-row leg plus the L591 interface — is not adjudicated for this card,
-and the `u ≠ 1` face stays import-conditional (L591's interface C1). No
-novelty assertion of any kind (L580's external-novelty flag remains blocking).
+hold tier 1 (read live; L579 on the retained review of its card as of
+2026-09-18T03:50:30Z, having read tier 0 as of 2026-09-18T05:42:56Z); L578 and
+L580 read tier 0 for want of a retained record of their own (as of
+2026-09-18T00:26:09Z they read tier 1), and this row's own tier gate — the
+roadmap's tier-assertion item: the consumed-row leg plus the L591 interface —
+is not adjudicated for this card, and the `u ≠ 1` face stays
+import-conditional (L591's interface C1). No novelty assertion of any kind
+(L580's external-novelty flag remains blocking).
 
 ## Roadmap
 

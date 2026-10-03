@@ -170,26 +170,25 @@ same-chain fresh-context pass plus an independent re-derivation of steps
 (2)–(4); NBT-Q has one non-author same-chain pass (the audit of record:
 full re-derivation plus a fresh digest-verified control run,
 byte-identical results). An outside fresh-context adversarial pass,
-charged to refute and reading only bytes at pin
-`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived all three rungs on
-structurally disjoint routes (landing-depth-first frozen enumeration;
-exact 133rd-root Newton descent for `E`; abstract strict/frozen ledgers
-for the run combinatorics) and refuted none of them — including the
-strict `E⁴(99)` ceiling boundary and the N1/N2 fence ruling; its two
-findings were evidence-coverage defects, repaired here: the census stream
-walk now fails loudly when the step cap truncates any anchor stream
-(previously a truncated census was silently certified), and the exact
-iterate clause `E⁴(99) = 6,627,434,399` is now gated, not just printed
-(previously a wrong iterate left the control green). NBT-Q's rung stays
-candidate-proof as the statement labels it. Tier stays 0 throughout on
-this row's own gates (NBT-Q's candidate-proof rung; no fresh pass on the
-repaired card since the pin-70354aa1 cycle's coverage repairs landed);
-the consumed L577 row is read live at tier 1 (the batch
-dependency-ordered verify pass ran and booked it). The statement's
-gloss "L379, tier 1" records the standing L379 held until 5155ab64
-lowered it; L379 has since returned to tier 1 on the record filed under
-its `evidence/verify/refutation_review/`. Nothing here
-promotes.
+charged to refute and reading only bytes at the pin of 2026-07-30,
+re-derived all three rungs on structurally disjoint routes
+(landing-depth-first frozen enumeration; exact 133rd-root Newton descent
+for `E`; abstract strict/frozen ledgers for the run combinatorics) and
+refuted none of them — including the strict `E⁴(99)` ceiling boundary and
+the N1/N2 fence ruling; its two findings were evidence-coverage defects,
+repaired here: the census stream walk now fails loudly when the step cap
+truncates any anchor stream (previously a truncated census was silently
+certified), and the exact iterate clause `E⁴(99) = 6,627,434,399` is now
+gated, not just printed (previously a wrong iterate left the control
+green). NBT-Q's rung stays candidate-proof as the statement labels it.
+Tier stays 0 throughout on this row's own gates (NBT-Q's candidate-proof
+rung; no fresh pass on the repaired card since the coverage repairs of
+the cycle pinned on 2026-07-30 landed); the consumed L577 row is read
+live at tier 1 (the batch dependency-ordered verify pass ran and booked
+it). The statement's gloss "L379, tier 1" records the standing L379 held
+until it was lowered on 2026-09-17; L379 has since returned to tier 1 on
+the record filed under its `evidence/verify/refutation_review/`. Nothing
+here promotes.
 
 ## Roadmap
 

@@ -175,11 +175,11 @@ saturated hop 61 -> 23, the 27-orbit depth-5 germ descent).
 
 ## Current standing
 
-Proved at tier 1. The statement as it now stands, frozen at 715492558,
-was reviewed under the refutation charge by a fresh-context reviewer
-(fresh-context session, Claude Fable 5.1) and graded by a separately
-spawned fresh-context grader (Claude Fable 5.1), neither the author;
-the record is filed under
+Proved at tier 1. The statement as it now stands, frozen on
+2026-09-18T23:06:10Z, was reviewed under the refutation charge by a
+fresh-context reviewer (fresh-context session, Claude Fable 5.1) and
+graded by a separately spawned fresh-context grader (Claude Fable
+5.1), neither the author; the record is filed under
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/_index|evidence/verify/refutation_review_2/]]
 (`report.md`, `grade.md`, the reviewer's two programs, the grader's
 check, nine planted controls as diffs against the frozen evidence
@@ -193,15 +193,15 @@ failed on the planted defects. The grade is **PASS** with tier 1
 asserted, in the grader's words: "a PASS grade on a refutation-charge
 whole-claim review whose verdict is refutation-failed is the tier-1
 acceptance. This grade is that acceptance for the statement bytes of
-L521 at `715492558`. The card records tier 1 citing this grade and
-asserts none of its own." The card asserts no tier of its own and the
-filing supplied none; the acceptance covers the statement bytes at
-715492558, which are the current bytes -- the statement field,
-`_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
-`evidence/main.py` are the reviewed text. No tier 2 is asserted: L521
-has no Lean declaration. The record was filed by an integrator
-distinct from author, reviewer and grader, against the ledger
-regenerated at that landing.
+L521 as of 2026-09-18T23:06:10Z. The card records tier 1 citing this
+grade and asserts none of its own." The card asserts no tier of its
+own and the filing supplied none; the acceptance covers the statement
+bytes as of 2026-09-18T23:06:10Z, which are the current bytes -- the
+statement field, `_proof.md`, `evidence/_index.md` (outside its
+`verify/` row) and `evidence/main.py` are the reviewed text. No tier 2
+is asserted: L521 has no Lean declaration. The record was filed by an
+integrator distinct from author, reviewer and grader, against the
+ledger regenerated at that landing.
 
 The reviewer's ten findings, none load-bearing, stand as recorded on
 the record page and none is applied here; the grade classes them and
@@ -245,10 +245,10 @@ specifies and disclosed here, leaves the acceptance in force. The
 reviewer disclosed no exposure and the grader found none: "No exposure
 occurred and none is disclosed. The review qualifies as independent."
 
-History by revision. The statement as frozen at 4b32b39b7 was reviewed
-under the same charge by a fresh-context reviewer (Claude Fable 5.1)
-and graded by a separately spawned fresh-context grader (Claude Fable
-5.1), neither the author; the record is filed under
+History by revision. The statement as frozen on 2026-09-18T14:25:53Z
+was reviewed under the same charge by a fresh-context reviewer (Claude
+Fable 5.1) and graded by a separately spawned fresh-context grader
+(Claude Fable 5.1), neither the author; the record is filed under
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]
 (`report.md`, `grade.md`, the reviewer's two programs and three
 planted controls, the grader's check, the outputs captured at that
@@ -264,44 +264,45 @@ control `mut_lp5_firstpd.py`, anchoring at the first pd time instead,
 fails LP5). Its grade was **PASS** with no tier asserted: a
 refuted-as-stated verdict warrants none, that PASS was not a tier-1
 acceptance, and the claim stayed author-recorded at tier 0 for its
-surviving clauses until the review at 715492558. Every other clause
-survived that review: the LOCK and IDENTITY, (a), (b) with both routes
-and the necessity witness, (c) in its auditable reading (liminf
-anchored density >= 1/L3 on a divergent orbit), (d)'s floor and
-uniform drop bound, [d2], and (e)'s exact display and log form; the
-LP5 triple 45,514 / 17,362 / 6,458 was reproduced by a structurally
-different forward pd computation.
+surviving clauses until the review of 2026-09-18T23:06:10Z. Every
+other clause survived that review: the LOCK and IDENTITY, (a), (b)
+with both routes and the necessity witness, (c) in its auditable
+reading (liminf anchored density >= 1/L3 on a divergent orbit), (d)'s
+floor and uniform drop bound, [d2], and (e)'s exact display and log
+form; the LP5 triple 45,514 / 17,362 / 6,458 was reproduced by a
+structurally different forward pd computation.
 
 Both records were filed on 2026-09-18, the day the repair below was
 made, and the earlier record read the unrepaired text. The repair that
 grade specified was made at that filing, so the text
-reviewed at 715492558 -- the current text -- differs from the text
-reviewed at 4b32b39b7 by exactly the following edits, each one that
-grade names. In the statement: [d1] carries the hypothesis that s* is
-a pd time of minimal Phi_pd among the orbit's pd times, under which it
-is an immediate corollary of (d) (finding 1); the setting sentence's
-eta~_N > 0 reads >= 0, a window with no odd step having eta~_N = 0
-(finding 8); (e)'s comparison cap "unconditional 3 Delta v <= 2N"
-reads "pd-anchored", the cap failing on 14 -> 7 and holding from pd
-anchors by the definition of pd (finding 4); and the consumed clause
-label L29(1) reads L29(i) (finding 9). In `_proof.md`: the [d1]
-hypothesis is stated in the statement's words; Route 2's transfer back
-to the original anchor is the eps shift -- a dip from s of length
-m + N' is an eps'-dip from the shifted anchor for any eps' < eps once
-N' is large, so the bound at eps' applies -- in place of the incorrect
-"finitely many windows crossing the shift" (finding 3); and the same
-two label repairs are made. The reviewed mathematics is otherwise
-unchanged. The grader at 715492558 read that record's `grade.md` and
+reviewed on 2026-09-18T23:06:10Z -- the current text -- differs from
+the text reviewed on 2026-09-18T14:25:53Z by exactly the following
+edits, each one that grade names. In the statement: [d1] carries the
+hypothesis that s* is a pd time of minimal Phi_pd among the orbit's pd
+times, under which it is an immediate corollary of (d) (finding 1);
+the setting sentence's eta~_N > 0 reads >= 0, a window with no odd
+step having eta~_N = 0 (finding 8); (e)'s comparison cap
+"unconditional 3 Delta v <= 2N" reads "pd-anchored", the cap failing
+on 14 -> 7 and holding from pd anchors by the definition of pd
+(finding 4); and the consumed clause label L29(1) reads L29(i)
+(finding 9). In `_proof.md`: the [d1] hypothesis is stated in the
+statement's words; Route 2's transfer back to the original anchor is
+the eps shift -- a dip from s of length m + N' is an eps'-dip from the
+shifted anchor for any eps' < eps once N' is large, so the bound at
+eps' applies -- in place of the incorrect "finitely many windows
+crossing the shift" (finding 3); and the same two label repairs are
+made. The reviewed mathematics is otherwise unchanged. The grader of
+2026-09-18T23:06:10Z read that record's `grade.md` and
 found this characterization accurate. That review's remaining findings
-were left as recorded and recur in the review at 715492558 where they
-concern the current text: (e)'s forcing sentence (its finding 7;
-Findings 3 and 4 above), the LP0 label (its finding 11; Finding 1
-above), (c)'s undefined terms (its finding 10; Finding 7 above) and
-LP4 as data, not verification, for (b) (its finding 6; Finding 10
-above); D3 attainment in the map bracket (its finding 2, proved by
-that reviewer and re-derived by the grader at 715492558) and the
-`d3_profile` upper seed (its finding 5) stay prior-record items on the
-Roadmap.
+were left as recorded and recur in the review of 2026-09-18T23:06:10Z
+where they concern the current text: (e)'s forcing sentence (its
+finding 7; Findings 3 and 4 above), the LP0 label (its finding 11;
+Finding 1 above), (c)'s undefined terms (its finding 10; Finding 7
+above) and LP4 as data, not verification, for (b) (its finding 6;
+Finding 10 above); D3 attainment in the map bracket (its finding 2,
+proved by that reviewer and re-derived by the grader of
+2026-09-18T23:06:10Z) and the `d3_profile` upper seed (its finding 5)
+stay prior-record items on the Roadmap.
 
 Clauses (a), (d), (e) are unconditional exact arithmetic; clause (b)
 consumes exactly two external facts, cited in the statement (L29(i):
@@ -311,15 +312,17 @@ direct corollary of (b). Both consumed rows stand in the wall area
 ([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] and
 [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]]; both read
 proved, tier 1 with no stale mark in the live ledger at the filing of
-the 715492558 record (`collatz/standing.md` at 800657389, the tip that
-filing builds on, and as regenerated at that landing), as that record
-read them at 715492558 and its grader at 0a8196263, and as the earlier
-record read them at 4b32b39b7; each on the refutation review filed
-under its own `evidence/verify/`), so the depends_on edges resolve
-in-tree; the consumption is also carried inline in the statement so
-clause (b) reads self-contained; the L29(i) reading is also the
-divergence dichotomy [[theory/g1_tower/L308_tower_ledger/_index|L308]]
-cites at its quantifier fence. The grade is written conditional on
+the `refutation_review_2/` record (`collatz/standing.md` as of
+2026-09-19T01:21:48Z, the tip that filing builds on, and as
+regenerated at that landing), as that record read them on
+2026-09-18T23:06:10Z and its grader on 2026-09-19T00:15:11Z, and as
+the earlier record read them on 2026-09-18T14:25:53Z; each on the
+refutation review filed under its own `evidence/verify/`), so the
+depends_on edges resolve in-tree; the consumption is also carried
+inline in the statement so clause (b) reads self-contained; the L29(i)
+reading is also the divergence dichotomy
+[[theory/g1_tower/L308_tower_ledger/_index|L308]] cites at its
+quantifier fence. The grade is written conditional on
 those two rows (its second condition), so the `wiki/verification.md`
 "Grading and claim standing" sentence governs the acceptance: if L29
 or L63 later falls to tier 0 for want of a retained record rather than
@@ -337,11 +340,11 @@ load-bearing. Consumers read the package by clause: as their pages
 state it, L308 consumes (a), (b), (c), the [d2] fence price and the
 (e) ceiling, L309 reads the (e) ceiling, and L305's
 killshapes-reopening door reads the funded-window value floor of (d);
-none reads [d1], as the grade at 4b32b39b7 found from this card's
-consumer paragraph, so the refutation of the frozen [d1] touched no
-consumer's reading; the grade at 715492558 finds that every clause
-they read survived, so no consumer reassessment follows (its fourth
-condition).
+none reads [d1], as the grade of 2026-09-18T14:25:53Z found from this
+card's consumer paragraph, so the refutation of the frozen [d1]
+touched no consumer's reading; the grade of 2026-09-18T23:06:10Z finds
+that every clause they read survived, so no consumer reassessment
+follows (its fourth condition).
 
 The frozen record also cross-checked floor/ceiling verdicts against
 a separately-custodied window checker; that checker is not part of
@@ -356,62 +359,63 @@ tower-shaped divergence scenario the ledger and forge confront]].
 
 ## Roadmap
 
-- [x] The refutation-charge review of the statement frozen at
-  4b32b39b7 is filed under
+- [x] The refutation-charge review of the statement frozen on
+  2026-09-18T14:25:53Z is filed under
   `evidence/verify/refutation_review/` with its report,
   grade, legs and planted controls; its refutation of the frozen
   [d1] is repaired in the statement and proof and disclosed in
   Standing.
 - [x] Tier 1: the fresh blind refutation-charge review of the
-  statement as repaired after 4b32b39b7 ([d1] carrying the minimality
-  hypothesis, with the three label repairs), frozen at 715492558, is
-  filed under `evidence/verify/refutation_review_2/` with its
-  report (subject revision, paths, scope, verdict, independence
-  section, parts (a)-(e)), a distinct grader's grade, legs and planted
-  controls; verdict refutation-failed, grade PASS, tier 1 asserted;
-  the card records tier 1 on it and asserts none of its own.
+  statement as repaired after 2026-09-18T14:25:53Z ([d1] carrying the
+  minimality hypothesis, with the three label repairs), frozen on
+  2026-09-18T23:06:10Z, is filed under
+  `evidence/verify/refutation_review_2/` with its report (subject
+  date, paths, scope, verdict, independence section, parts (a)-(e)), a
+  distinct grader's grade, legs and planted controls; verdict
+  refutation-failed, grade PASS, tier 1 asserted; the card records
+  tier 1 on it and asserts none of its own.
 - [ ] The (e) asymptotic glosses and forcing sentence (Findings 3 and
-  4 of the 715492558 review; finding 7 of the 4b32b39b7 review): say
-  that the o(1) in "rate <= L3 - 1 + o(1)" is (C_s + eta~_N)/N, o(1)
-  on divergent orbits by L63(ii) and supplied by the growth hypothesis
-  itself (unbounded depth forces unbounded value by the LOCK, hence
-  divergence by L29(i)), and state "LINEAR depth growth at rate
-  rho > 0 forces sustained density >= (1 + rho)/L3" explicitly as a
-  liminf statement along the growth -- it is false per window
-  (x_s = 2, N = 1 has rho = 1 at density 0; 14 -> 7 has rho = 3 at
-  density 0); a statement and proof edit to be disclosed when made,
-  which under the frozen-statement rule (`wiki/verification.md`,
-  Grading and claim standing) refreezes the statement and needs its
-  own review.
-- [ ] Statement and proof wording the 715492558 review found, each an
-  edit to reviewed bytes to be disclosed when made under the same
-  rule: [d2]'s gloss "linear in the START'S log-value" describes only
-  the C_s term (Finding 5); Route 2's display should name the value at
-  the shifted anchor rather than x_s (Finding 6); (d)'s "pd-endpoint"
-  hypothesis is unused and may be dropped (Finding 8); clause (c)'s
-  "linear-rate tower" and "density-deficient anchored subsequences"
-  are undefined in the statement (Finding 7; finding 10 of the
-  4b32b39b7 review), its auditable content being (b) plus
-  liminf O/N >= 1/L3; and the proof's Route 1 parenthetical ("the odd
-  points are eventually large") names a weaker mechanism than the
+  4 of the `refutation_review_2/` review; finding 7 of the
+  `refutation_review/` review): say that the o(1) in "rate <= L3 - 1 +
+  o(1)" is (C_s + eta~_N)/N, o(1) on divergent orbits by L63(ii) and
+  supplied by the growth hypothesis itself (unbounded depth forces
+  unbounded value by the LOCK, hence divergence by L29(i)), and state
+  "LINEAR depth growth at rate rho > 0 forces sustained density >= (1
+  + rho)/L3" explicitly as a liminf statement along the growth -- it
+  is false per window (x_s = 2, N = 1 has rho = 1 at density 0; 14 ->
+  7 has rho = 3 at density 0); a statement and proof edit to be
+  disclosed when made, which under the frozen-statement rule
+  (`wiki/verification.md`, Grading and claim standing) refreezes the
+  statement and needs its own review.
+- [ ] Statement and proof wording the `refutation_review_2/` review
+  found, each an edit to reviewed bytes to be disclosed when made
+  under the same rule: [d2]'s gloss "linear in the START'S log-value"
+  describes only the C_s term (Finding 5); Route 2's display should
+  name the value at the shifted anchor rather than x_s (Finding 6);
+  (d)'s "pd-endpoint" hypothesis is unused and may be dropped (Finding
+  8); clause (c)'s "linear-rate tower" and "density-deficient anchored
+  subsequences" are undefined in the statement (Finding 7; finding 10
+  of the `refutation_review/` review), its auditable content being (b)
+  plus liminf O/N >= 1/L3; and the proof's Route 1 parenthetical ("the
+  odd points are eventually large") names a weaker mechanism than the
   packing bound it cites (Finding 9).
 - [ ] Evidence wording the reviews found, edits to reviewed bytes the
   grade permits without touching the statement, to be disclosed in
   `evidence/_index.md` and here when made: relabel LP0's certificate
   372^24 < 2^39 123^24 as delta*_41 > 8/13 (Finding 1; finding 11 of
-  the 4b32b39b7 review; it does not certify delta*_41 < 1/L3, which is
-  124 > 123); rewrite the docstring's LP5 failing input so that only
-  the right-hand-side swap (24, 15) -> (15, 24), or dropping the
-  funding filter, is named (Finding 2); say that LP5's anchored leg
-  anchors within the capped window and that its funding check is
-  tautological there (Finding 9); and record why the `d3_profile`
-  upper seed 3 bit_length(x_L + 1) bounds D3(x_L) (finding 5 of the
-  4b32b39b7 review: 3 v(x_k) - 2k <= 3 log2(x_0 + 1) + (3 L3 - 5) k,
-  3 L3 - 5 < 0).
+  the `refutation_review/` review; it does not certify delta*_41 <
+  1/L3, which is 124 > 123); rewrite the docstring's LP5 failing input
+  so that only the right-hand-side swap (24, 15) -> (15, 24), or
+  dropping the funding filter, is named (Finding 2); say that LP5's
+  anchored leg anchors within the capped window and that its funding
+  check is tautological there (Finding 9); and record why the
+  `d3_profile` upper seed 3 bit_length(x_L + 1) bounds D3(x_L)
+  (finding 5 of the `refutation_review/` review: 3 v(x_k) - 2k <= 3
+  log2(x_0 + 1) + (3 L3 - 5) k, 3 L3 - 5 < 0).
 - [ ] The map bracket asserts D3 attained without proof (finding 2 of
-  the 4b32b39b7 review); the tail bound above proves it, and the grade
-  at 715492558 re-derives it; a statement edit to be disclosed when
-  made.
+  the `refutation_review/` review); the tail bound above proves it,
+  and the grade of 2026-09-18T23:06:10Z re-derives it; a statement
+  edit to be disclosed when made.
 - [x] The divergence hypothesis of (b) is pinned necessary by the
   committed witness x_s = 2^20 - 1; the repair stays load-bearing in
   the evidence.

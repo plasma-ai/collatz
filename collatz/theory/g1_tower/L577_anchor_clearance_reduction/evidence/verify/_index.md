@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify
@@ -26,8 +26,8 @@ per-leg mutation and quantifier controls with their failing inputs.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/_index|refutation_review/]]: The retained record of L577's independent verification at subject
-revision 3b0c8dd0, from git history: the reviewer's report on the
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/_index|refutation_review/]]: The retained record of L577's independent verification as of
+2026-07-30T09:20:52Z, from git history: the reviewer's report on the
 five-row batch (L577 first; verdict refutation-failed, no tier asserted)
 with its disjoint L577 leg and run sheet, the parent node's non-author
 grader's countersign as the grade (ASSERTED), the author's node's own
@@ -38,14 +38,13 @@ immaterial.
 ***
 
 The verification lane for L577. `refutation_review/` is the
-record of the independent pass on the repaired statement at subject
-revision `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`; its filing page names
-the paths read, quotes the verdict and the countersign, identifies the
-reviewer and the grader by role, gives the rerun line of the reviewer's leg
-`l577_disjoint.py`, and records the dependency rows as the report read them
-and as the live ledger reads them now. `main.py` and `README.md` beside it
-are the keeper harness delivered by the earlier pass on the PRE-repair
-statement (pin `a5e5451d0d6605183beb2ce10b43ca6afa5ae0de`; its report is
+record of the independent pass on the repaired statement as of 2026-07-30;
+its filing page names the paths read, quotes the verdict and the countersign,
+identifies the reviewer and the grader by role, gives the rerun line of the
+reviewer's leg `l577_disjoint.py`, and records the dependency rows as the
+report read them and as the live ledger reads them now. `main.py` and
+`README.md` beside it are the keeper harness delivered by the earlier pass on
+the PRE-repair statement (pinned on 2026-07-29; its report is
 filed as `refutation_review/pre_repair_report.md`), whose verdict on
 the then-statement was refuted-as-stated on the exclusive carry/reset clause;
 the pass of record also reran this keeper at the pin with its advertised

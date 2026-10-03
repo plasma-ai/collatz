@@ -2,13 +2,14 @@
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/grade
 title: 'Grade of the L521 refutation-charge whole-claim review'
 desc: |
-  Grade of the L521 refutation-charge whole-claim review at subject revision
-  4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-  5.1): contract and independence checks with the content test, extraction
-  fidelity against the frozen revision, the [d1] witness re-derived by hand
-  and by the grader's own program with a second witness, reruns of the
-  author evidence, the reviewer's code and the planted controls; grade PASS,
-  verdict refuted-as-stated on [d1] accepted, no tier asserted.
+  Grade of the L521 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+  Fable 5.1): contract and independence checks with the content test,
+  extraction fidelity against the frozen revision, the [d1] witness
+  re-derived by hand and by the grader's own program with a second witness,
+  reruns of the author evidence, the reviewer's code and the planted
+  controls; grade PASS, verdict refuted-as-stated on [d1] accepted, no tier
+  asserted.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
@@ -24,9 +25,9 @@ author, not the reviewer; given only this grading assignment.
 
 - **Report graded:** `report.md` in this folder (at grading time in the
   reviewer's scratch folder outside the repository).
-- **Subject:** L521 (the lock pinch) frozen at revision `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a read-only
-  review worktree, which resolves to that commit. Paths: `collatz/theory/g1_tower/L521_lock_pinch_package/_index.md`
+- **Subject:** L521 (the lock pinch) frozen on 2026-09-18T14:25:53Z, read
+  from a read-only review worktree of the repository as it stood on that
+  date. Paths: `collatz/theory/g1_tower/L521_lock_pinch_package/_index.md`
   (statement field), `.../_proof.md`, `.../evidence/_index.md`,
   `.../evidence/main.py`; premises
   `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md` and
@@ -47,8 +48,9 @@ witness that I reproduced independently.
 
 A refuted-as-stated verdict warrants no tier. This PASS is not a tier-1
 acceptance. L521 stays at the standing its record warrants: the frozen
-statement at `4b32b39b7` is refuted-as-stated on [d1]; every other clause
-survived the commissioned attacks. See the conditions at the end.
+statement as of 2026-09-18T14:25:53Z is refuted-as-stated on [d1]; every
+other clause survived the commissioned attacks. See the conditions at the
+end.
 
 ## 1. Contract check
 
@@ -93,8 +95,8 @@ modes' results, as the reproducibility-notes pattern requires.
   marked outside the reviewer's subject.
 - No delegation, no messages received or sent, no exposure disclosed; the
   only external text was the commissioning assignment.
-- Frozen subject unchanged: I confirmed the worktree resolves to
-  `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`, the extraction's `_proof.md`,
+- Frozen subject unchanged: I confirmed the worktree held the repository as
+  it stood on 2026-09-18T14:25:53Z, the extraction's `_proof.md`,
   `evidence/_index.md` and `evidence/main.py` are byte-identical to the
   worktree files, and the extraction's statement text equals the card's
   `statement:` field line for line (74 lines).
@@ -194,19 +196,21 @@ only from pd anchors; the LP0 certificate `372^24 < 2^39 123^24` proves
 ## 4. Dependency reading
 
 L29 and L63 stand at `proved`, tier 1, no stale mark, both in the frozen
-`collatz/standing.md` at `4b32b39b7` and in the live ledger of the main
-checkout (`collatz/standing.md`, `collatz/lemmas.md`, and the two cards'
-front matter at `13fd3be16`, read-only). The reviewer's (e) is confirmed
-under the live reading; the consumed clauses are L29(i) and L63(ii), both
-stated in the premises' frozen statement fields.
+`collatz/standing.md` as of 2026-09-18T14:25:53Z and in the live ledger
+of the main checkout (`collatz/standing.md`, `collatz/lemmas.md`, and the
+two cards' front matter as of 2026-09-18T19:46:23Z, read-only). The
+reviewer's (e) is confirmed under the live reading; the consumed clauses
+are L29(i) and L63(ii), both stated in the premises' frozen statement
+fields.
 
 ## 5. Verdict accepted
 
-**refuted-as-stated** on clause [d1] of the frozen L521 statement at
-`4b32b39b7`: the sentence asserts an unconditional floor at an undefined
-anchor `s*` and is false; the witness is the T-orbit of 3 with `s* = 0`,
-`k = 5`, `2^15 < 3^24 2^30`, rerunnable by the reviewer's `attacks.py` (A3),
-by `grader_check.py`, and by the planted control `mut_lp5_firstpd.py`.
+**refuted-as-stated** on clause [d1] of the frozen L521 statement as of
+2026-09-18T14:25:53Z: the sentence asserts an unconditional floor at an
+undefined anchor `s*` and is false; the witness is the T-orbit of 3 with
+`s* = 0`, `k = 5`, `2^15 < 3^24 2^30`, rerunnable by the reviewer's
+`attacks.py` (A3), by `grader_check.py`, and by the planted control
+`mut_lp5_firstpd.py`.
 
 Every other clause (LOCK, IDENTITY, (a), (b) with both routes and the
 necessity witness, (c) in its auditable reading, (d), [d2], (e)) survived
@@ -241,6 +245,6 @@ acceptance of any statement.
 5. The reviewer's independent code (`work/attacks.py`, `work/route2_shift.py`,
    the three mutants) and this grade's `grader_check.py` are what make the
    refutation rerunnable; preserve them with the filed record under the
-   claim's `evidence/verify/`, identifying the subject by commit
-   `4b32b39b7` and the paths above, and naming reviewer and grader by role
-   and model only.
+   claim's `evidence/verify/`, identifying the subject by date
+   (2026-09-18T14:25:53Z) and the paths above, and naming reviewer and grader
+   by role and model only.

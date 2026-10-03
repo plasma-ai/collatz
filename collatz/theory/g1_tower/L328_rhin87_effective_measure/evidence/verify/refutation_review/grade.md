@@ -26,12 +26,11 @@ assignment; no messages sent or received; nothing delegated; no web access.
 
 - Report graded:
   `collatz/theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/report.md`
-- Subject: revision `a9fa24a6a` (`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`),
-  read in a read-only checkout whose HEAD is that commit; the subject paths
-  are unchanged against it (`git diff a9fa24a6a HEAD --stat` on the claim
-  folder, `tools/` and the Rhin library folder is empty). The live checkout
-  is at the same revision, so the dependency reading at grading equals the
-  frozen one.
+- Subject: the paths named below as of 2026-09-18, read in a read-only
+  checkout of the repository as it stood on that date; the subject paths
+  were unchanged against it at grading (the claim folder, `tools/` and the
+  Rhin library folder had no diff). The live checkout was at the same
+  revision, so the dependency reading at grading equals the frozen one.
 - Subject paths (repository-relative, all read by the grader):
   `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`,
   `.../_proof.md`, `.../sources_and_sharpening.md`, `.../evidence/_index.md`,
@@ -76,7 +75,7 @@ Every required part is present and identifiable:
 - (d) Strongest attack (source-premise attack) with why it failed, and the
   second strongest (counterexample search). Present.
 - (e) Dependencies: consumed rows derived from the frozen bytes (none), the
-  subject's own row quoted at `a9fa24a6a`, the external premise and the
+  subject's own row quoted as of 2026-09-18, the external premise and the
   conditional clause identified as hypotheses. Present.
 - Attacks (A1-A11), numbered findings (1-7) each with severity and
   load-bearing status, verdict written in full, limitations, and the
@@ -224,7 +223,7 @@ statement. The verdict refutation-failed is warranted by what I checked.
 
 1. **Filing.** File the report and this grade under
    `collatz/theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/`,
-   identifying the subject by revision `a9fa24a6a` and the paths above, with
+   identifying the subject by date (2026-09-18) and the paths above, with
    reviewer and grader named by role and model only. Retain the reviewer's
    quoted `indep_check.py` as a runnable file beside the report so the
    computational cross-check is not scratch-only. Carry the independence
@@ -251,8 +250,8 @@ statement. The verdict refutation-failed is warranted by what I checked.
    statement field). Any such edit changes the card after the reviewed
    revision; the standing line must then say whether the current text is the
    reviewed text, per `wiki/verification.md`.
-5. **Dependency reading.** None consumed; verified against the live ledger at
-   `a9fa24a6a` at grading. No pending dependency exists, so no prospective
+5. **Dependency reading.** None consumed; verified against the live ledger as
+   of 2026-09-18 at grading. No pending dependency exists, so no prospective
    reading applies.
 
 ## Grader spot-check code
@@ -334,4 +333,4 @@ print("ALL GRADER CHECKS PASS")
 Evidence reruns: from the checkout root,
 `PYTHONPATH=. python3 collatz/theory/g1_tower/L328_rhin87_effective_measure/evidence/main.py --quick`
 and the same without `--quick`; both exit 0 with `ALL CHECKS PASS (11 checks)`
-and 14 certified CF terms at `a9fa24a6a`.
+and 14 certified CF terms as of 2026-09-18.

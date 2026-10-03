@@ -392,8 +392,8 @@ certification scope.
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The batch dependency-ordered verification pass of record (freeze pin
-837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+The batch dependency-ordered verification pass of record (frozen on
+2026-07-30) adjudicated the pinned card refuted-as-stated, graded and
 accepted in the commissioning chain, not by the author, on two
 independent defects, quoted:
 "the pinned card overstates what its author scripts certify" — in the
@@ -420,7 +420,7 @@ open obligation. Statement-fidelity pass run: every quantifier,
 hypothesis, and constant in the repaired statement traced to its proof
 or evidence line; no orphan claims. The statement's glosses "tier 1 —
 read live" on L328 in §2 and "L328, tier 1, read live" in §6 match the
-live ledger again: L328 read tier 0 from 5155ab64, which lowered it,
+live ledger again: L328 read tier 0 from 2026-09-17, when it was lowered,
 until the record `evidence/verify/refutation_review/` on its
 own card returned it to tier 1.
 

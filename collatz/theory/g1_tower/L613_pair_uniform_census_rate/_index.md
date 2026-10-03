@@ -260,8 +260,8 @@ python3 collatz/theory/g1_tower/L613_pair_uniform_census_rate/evidence/main.py \
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The batch dependency-ordered verification pass of record (freeze pin
-837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+The batch dependency-ordered verification pass of record (frozen on
+2026-07-30) adjudicated the pinned card refuted-as-stated, graded and
 accepted in the commissioning chain, not by the author, on four
 surfaces, each repaired per the quoted shape. (1) Clause (f)'s
 even-`M` threshold, quoted: "The

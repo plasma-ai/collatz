@@ -3,13 +3,13 @@ name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation
 title: 'L577 read-set exposure: materiality ruling'
 desc: |
   Materiality ruling by a separately spawned fresh-context grader (Claude
-  Fable 5.1) on the read-set exposure in the filed L577 review at
-  3b0c8dd0: the reviewer received the whole card and card tree and the
-  four sibling cards under the whole-card batch commission then in force;
-  the content test made part by part against the exposed standing,
-  roadmap and evidence-page text; ruling IMMATERIAL, the acceptance
-  standing on the record with the exposure recorded as an independence
-  fact.
+  Fable 5.1) on the read-set exposure in the filed L577 review of
+  2026-07-30T09:20:52Z: the reviewer received the whole card and card
+  tree and the four sibling cards under the whole-card batch commission
+  then in force; the content test made part by part against the exposed
+  standing, roadmap and evidence-page text; ruling IMMATERIAL, the
+  acceptance standing on the record with the exposure recorded as an
+  independence fact.
 tags: []
 sources: []
 created: 2026-09-18T08:17:58Z
@@ -22,30 +22,31 @@ updated: 2026-09-18T08:30:40Z
 
 Ruling by a separately spawned fresh-context grader (Claude Fable 5.1) on the
 read-set exposure in the filed independent review of L577. Read set for this
-ruling, in the detached checkout at `f75ee811c`: `wiki/verification.md`
-whole; the Tiers section of `wiki/anatomy.md`; every `.md` file of the record
-folder
+ruling, in the detached checkout of the repository as it stood on
+2026-09-18T06:56:03Z: `wiki/verification.md` whole; the Tiers section of
+`wiki/anatomy.md`; every `.md` file of the record folder
 `collatz/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/`
 (`_index.md`, `report.md`, `countersign.md`, `author_node_grade.md`,
 `harness_readme.md`, `pre_repair_report.md`) and the header and control names
 of `l577_disjoint.py`; the card, proof, evidence pages and leads pages at the
-subject revision via `git show 3b0c8dd0…:math/g1_tower/L577_anchor_clearance_reduction/…`;
-the verifier law at the pin (`3b0c8dd0…:wiki/nodes/verify.md`); the sibling
-cards L578, L579, L580 and L428 at the pin (grep for L577, tier and
-verification text); the current card's Standing and Roadmap; L594's and
-L580's citations of the record. No leg was run. Line numbers are `cat -n` /
-`git show | cat -n` lines of the named file at the named revision.
+subject revision, as `math/g1_tower/L577_anchor_clearance_reduction/…` stood
+on 2026-07-30T09:20:52Z; the verifier law at the pin (`wiki/nodes/verify.md`
+as it stood on that date); the sibling cards L578, L579, L580 and L428 at the
+pin (grep for L577, tier and verification text); the current card's Standing
+and Roadmap; L594's and L580's citations of the record. No leg was run. Line
+numbers are `cat -n` / `git show | cat -n` lines of the named file at the
+named revision.
 
 ## Subject
 
 - Claim: L577, the anchor-clearance reduction. Card today
   `collatz/theory/g1_tower/L577_anchor_clearance_reduction/_index.md`; at the
   pin the corpus lived under `math/`.
-- Subject revision: `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (report.md:48;
-  record `_index.md`:63). It resolves.
-- Record folder at `f75ee811c` (filed by `d27d5376c`): `_index.md`,
-  `author_node_grade.md` (void grade), `countersign.md` (the operative
-  non-author grade, model stamp Claude Fable 5, countersign.md:44),
+- Subject: the text as it stood on 2026-07-30T09:20:52Z (report.md:48; record
+  `_index.md`:63).
+- Record folder as of 2026-09-18T06:56:03Z (filed on 2026-09-18T01:58:31Z):
+  `_index.md`, `author_node_grade.md` (void grade), `countersign.md` (the
+  operative non-author grade, model stamp Claude Fable 5, countersign.md:44),
   `harness_readme.md`, `l577_disjoint.py`, `pre_repair_report.md`, `report.md`.
   No `grade.md`, README or editorial note beyond these.
 - Reviewer: isolated fresh-context session; the report discloses no model
@@ -75,10 +76,10 @@ pin made that the artifact: "The exact claim statement(s), copied from the
 claim card" (seed item 3), "The frozen artifact: branch, commit, and the paths
 of the claim pages and any code" (item 4), and the Exclude rule "the artifact
 is the claim page, not the author's summary of it ... No route or sibling
-information beyond the artifact itself" (`3b0c8dd0:wiki/nodes/verify.md`:
-109-113, 155-158). The same law filed earlier verifiers' keeper legs on the
-card: "Keeper legs graduate to the claim's `evidence/verify/`" (item 7,
-135-138).
+information beyond the artifact itself" (`wiki/nodes/verify.md` as it stood on
+2026-07-30T09:20:52Z: 109-113, 155-158). The same law filed earlier verifiers'
+keeper legs on the card: "Keeper legs graduate to the claim's
+`evidence/verify/`" (item 7, 135-138).
 
 **Standing-bearing or excluded text inside that set**, at the pin:
 
@@ -153,10 +154,10 @@ the pin, "the STATEMENT block is untouched" (68-73); no leg names what the
 reviewer received beyond the subject or tests the report's content against
 it. The record page understates the read: "`_index.md` (the whole
 `statement:` field with its fences)" (record `_index.md`:67-68), narrower
-than the report's own Header. Neither the record page nor the card at
-`f75ee811c` discloses the exposure or a ruling; the card says "an isolated
-fresh-context reviewer reading only bytes at pin" (152-153), which is true
-of the bytes and silent on their extent.
+than the report's own Header. Neither the record page nor the card as of
+2026-09-18T06:56:03Z discloses the exposure or a ruling; the card says "an
+isolated fresh-context reviewer reading only bytes at pin" (152-153), which is
+true of the bytes and silent on their extent.
 
 ## Content test
 
@@ -244,8 +245,8 @@ which `harness_readme.md`:60-64 discharges, and the abstract-ledger
 enumeration is the reviewer's own primitive. Nothing here needs items 1-4.
 
 **(e) Dependencies (329-360).** Read from the author branch's live
-`math/lemmas.md` at `4baa7f02`; L527's kernel facts classified from the Lean
-modules ("`d3_isGreatest` is proved in `Statement.lean`, and
+`math/lemmas.md` as of 2026-07-30T09:41:33Z; L527's kernel facts classified
+from the Lean modules ("`d3_isGreatest` is proved in `Statement.lean`, and
 `exists_isPd_iterate_ge` is an auxiliary theorem in `Proof.lean`"); L379 priced
 under both readings, including the one adverse to the claim ("Even if that
 identification is classified as premise consumption ..."); L378, L381, L428,

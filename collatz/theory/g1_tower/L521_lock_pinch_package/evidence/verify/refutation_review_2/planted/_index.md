@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/planted
 desc: |
-  The planted controls of the L521 refutation-charge review at 715492558:
+  The planted controls of the L521 refutation-charge review of 2026-09-18:
   nine one-edit copies of the frozen evidence/main.py filed as unified
   diffs, each beside its quick-mode output, plus the quick-mode log of the
   unmodified copy (planted_base); seven trip the leg they target (exit 1),
@@ -60,18 +60,19 @@ updated: 2026-09-19T02:29:57Z
 
 **What these are.** Each `planted_<name>.patch` is the unified diff of one
 planted control of the report's attack 10 against the frozen
-`evidence/main.py` at `715492558` (byte-identical to the committed file at
-this filing), with the headers `--- evidence/main.py` and
-`+++ planted/planted_<name>.py`; `planted_<name>.out` beside it is the
-control's quick-mode output. The reviewer made the controls as one-edit
-copies of the author's program and ran each in `--quick` mode; the report
-names the edits and the grade reruns all ten, recording the outcomes
-tabled below. The tenth copy, `planted_base`, is the unmodified frozen
-program (the grade checked it byte-identical), so it has no diff and is
-represented by its quick-mode log alone, which shows the frozen evidence's
-own green run in the grade's ten-run table. The nine diffs were made at
-preparation by `diff -u` of the reviewer's copies against the frozen file,
-and each reconstruction was checked byte-identical to the reviewer's copy.
+`evidence/main.py` as of 2026-09-18 (byte-identical to the committed file
+at this filing, and still so on 2026-10-02), with the headers
+`--- evidence/main.py` and `+++ planted/planted_<name>.py`;
+`planted_<name>.out` beside it is the control's quick-mode output. The
+reviewer made the controls as one-edit copies of the author's program and
+ran each in `--quick` mode; the report names the edits and the grade
+reruns all ten, recording the outcomes tabled below. The tenth copy,
+`planted_base`, is the unmodified frozen program (the grade checked it
+byte-identical), so it has no diff and is represented by its quick-mode
+log alone, which shows the frozen evidence's own green run in the grade's
+ten-run table. The nine diffs were made at preparation by `diff -u` of the
+reviewer's copies against the frozen file, and each reconstruction was
+checked byte-identical to the reviewer's copy.
 
 **Reconstruction.** From the repository root, with `E` the evidence
 folder, `W` the record folder and a scratch folder outside the tree for
@@ -80,7 +81,7 @@ the outputs (the frozen program reads nothing from its own location):
 ```sh
 E=collatz/theory/g1_tower/L521_lock_pinch_package/evidence
 W=$E/verify/refutation_review_2
-git show 715492558:$E/main.py > <scratch>/main.py
+cp $E/main.py <scratch>/main.py
 patch -o <scratch>/planted_<name>.py <scratch>/main.py $W/planted/planted_<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 <scratch>/planted_<name>.py --quick; echo "planted_<name> exit $?"
 ```
@@ -108,8 +109,8 @@ funded pair the left-side and both-sides swapped inequalities always hold
 (for k >= s by the LOCK at s; for k < s from funding and
 v_k <= log2(k + 1)), so LP5 is right to pass them, while the right-side
 swap fails exactly at s = k = 2^t - 1, where it reads s^9 >= 2^{9t}. At
-this filing all nine patches applied cleanly to `git show
-715492558:<path>` of `main.py`, and the nine reconstructed copies and the
+this filing all nine patches applied cleanly to `main.py` as it stood on
+2026-09-18, and the nine reconstructed copies and the
 frozen program ran by the lines above from the repository root under the
 repository `.venv` (Python 3.12.13) with the exit codes tabled, 14 to 20
 seconds each here, and outputs byte-identical to the filed `.out` files

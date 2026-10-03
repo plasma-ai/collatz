@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:48:04Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw/evidence
@@ -19,8 +19,8 @@ updated: 2026-09-18T04:50:52Z
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/main.py|main.py]]: ...
 
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/_index|verify/]]: Independent verification records for L376: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision a9fa24a6a -- the reviewer's report (verdict refutation-failed on
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable leg, and the separate grader's
 grade (PASS; the tier-1 acceptance in force once L328 stands at tier at
 least 1, in the order L328 then L376) with its spot check -- the record

@@ -149,19 +149,19 @@ adversarial verification charged to refute it, and the record is retained
 under
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
 the batch dependency-ordered verification (L577, L578, L579, L580, the
-repaired L428), an isolated fresh-context reviewer reading only bytes at pin
-`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed L577 refutation-failed —
-the only row of its five-row batch to pass whole — with no L577(C)/(D)
-tripwire fired; its report (verdict refutation-failed; "This verdict asserts
-no tier") and its structurally disjoint leg `l577_disjoint.py` are filed
-there. The reviewer received the whole card and card tree at the pin — its
-then standing, roadmap and literature prose and the evidence pages' account of
-the pre-repair pass's verdict — under the whole-card batch commission the
-verifier law then in force allowed; a separately spawned fresh-context grader
-(Claude Fable 5.1) tested the report's content against that text and ruled the
-exposure IMMATERIAL, every attack, witness and classification tracing to the
-statement, the proof, the evidence programs and the cited pages, as the record
-page records. The tier rests on the countersign of that report by the parent
+repaired L428), an isolated fresh-context reviewer reading only bytes at the
+pin of 2026-07-30, filed L577 refutation-failed — the only row of its five-row
+batch to pass whole — with no L577(C)/(D) tripwire fired; its report (verdict
+refutation-failed; "This verdict asserts no tier") and its structurally
+disjoint leg `l577_disjoint.py` are filed there. The reviewer received the
+whole card and card tree at the pin — its then standing, roadmap and
+literature prose and the evidence pages' account of the pre-repair pass's
+verdict — under the whole-card batch commission the verifier law then in force
+allowed; a separately spawned fresh-context grader (Claude Fable 5.1) tested
+the report's content against that text and ruled the exposure IMMATERIAL,
+every attack, witness and classification tracing to the statement, the proof,
+the evidence programs and the cited pages, as the record page records. The
+tier rests on the countersign of that report by the parent
 node's non-author grader (Claude Fable 5, `claude-fable-5`, as the countersign
 records; that grader is the parent of the author's node; it did not author the
 claim, did not commission the reviewer, and did not write the report) —
@@ -208,7 +208,7 @@ primary-source literature pass.
   [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
   lead.
 - [x] Independent fresh-context verification: refutation-failed under the
-  batch dependency-ordered pass at pin `3b0c8dd0` (the batch's one
+  batch dependency-ordered pass at the pin of 2026-07-30 (the batch's one
   whole-row pass); the report, the reviewer's leg, the parent node's
   non-author grader's countersign (the grade asserting tier 1) and the void
   author-node grade are retained under

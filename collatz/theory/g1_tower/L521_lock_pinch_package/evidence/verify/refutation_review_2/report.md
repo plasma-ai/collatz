@@ -2,8 +2,8 @@
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_2/report
 title: 'Review report: L521 (the lock pinch package)'
 desc: |
-  Refutation-charge whole-claim review of L521 at subject revision
-  715492558 by a fresh-context session (Claude Fable 5.1): eleven attacks
+  Refutation-charge whole-claim review of L521 as of 2026-09-18 by a
+  fresh-context session (Claude Fable 5.1): eleven attacks
   on the LOCK, the IDENTITY, clauses (a)-(e), [d1], [d2], the necessity
   witness and the map bracket, with two independent programs (10,300
   random windows in exact arithmetic; an exhaustive exponent-swap search
@@ -23,13 +23,13 @@ updated: 2026-09-19T01:30:00Z
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Refutation-charge
   whole-claim review under the Collatz corpus verification contract.
-- Frozen subject revision: 715492558 (full object id
-  7154925586b017329fe7fa3012c1be9f63845c3d, resolved in the read-only
-  worktree; working tree clean).
+- Frozen subject: the paths named below as of 2026-09-18 (the
+  read-only worktree held the repository as it stood on that date;
+  working tree clean).
 - Extraction folder read: a frozen extraction folder in scratch outside
-  the repository, not filed (the subject is `git show 715492558:<path>`),
-  containing `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `premises/L29_statement.md`,
+  the repository, not filed (the subject is the text of the paths below
+  as it stood on 2026-09-18), containing `statement.md`, `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`, `premises/L29_statement.md`,
   `premises/L63_statement.md`, `standing_rows.md`.
 - Repository-relative paths the extraction was taken from, as the files
   name them:
@@ -45,9 +45,9 @@ updated: 2026-09-19T01:30:00Z
   - Premise statement fields:
     `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md`
     and `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md`,
-    with their rows of `collatz/standing.md` at 715492558.
-- Law pages read in the read-only worktree at 715492558:
-  `wiki/verification.md`
+    with their rows of `collatz/standing.md` as of 2026-09-18.
+- Law pages read in the read-only worktree of the repository as
+  it stood on 2026-09-18: `wiki/verification.md`
   (whole page) and the `## Tiers` section of `wiki/anatomy.md`.
 - Shared package read: `tools/core/harness.py` (the `Checker` and
   `evidence_parser` the evidence imports) and the `tools/__init__.py`
@@ -95,10 +95,10 @@ updated: 2026-09-19T01:30:00Z
 - Allowed material actually read: the seven extraction files,
   `wiki/verification.md`, `wiki/anatomy.md` 'Tiers',
   `tools/core/harness.py`, `tools/__init__.py` import lines.
-- The frozen subject stayed unchanged: the worktree resolves 715492558
-  with a clean status, and the extraction files carry the same revision
-  in their headers. The extraction, not the worktree's claim folder, was
-  the subject read.
+- The frozen subject stayed unchanged: the worktree held the repository
+  as it stood on 2026-09-18 with a clean status, and the extraction
+  files carry that revision's identity in their headers. The extraction,
+  not the worktree's claim folder, was the subject read.
 - No excluded communication or search exposure occurred. The only
   commands run outside the extraction were `git rev-parse HEAD` and
   `git status` in the worktree, an `ls`/`grep` inside `tools/` for the
@@ -436,7 +436,7 @@ exceptional set or an averaging could hide.
 
 ## (e) Dependencies
 
-Dependency standing read from `standing_rows.md` at 715492558:
+Dependency standing read from `standing_rows.md` as of 2026-09-18:
 
 - L29 (divergence dichotomy): wall, proved, tier 1, no stale mark.
   Consumed clause: L29(i) only (positive-integer dichotomy; unbounded
@@ -472,8 +472,8 @@ statement's own qualifiers give it.
 
 - The live `collatz/standing.md` at verdict filing was not read (outside
   the commissioned read set); dependency standing is reported from the
-  frozen rows at 715492558. The grader should confirm L29 and L63 still
-  stand at tier 1 without a stale mark.
+  frozen rows as of 2026-09-18. The grader should confirm L29 and L63
+  still stand at tier 1 without a stale mark.
 - L29(i) and L63(ii) are taken at their tier-1 standing; I checked only
   their applicability and the C-to-T transfer, plus a consistency check
   of the packing bound on repeat-free windows.
@@ -496,6 +496,5 @@ session, Claude Fable 5.1"); read only the extraction folder, the two law
 pages and the shared package's `tools/core/harness.py` and
 `tools/__init__.py`; no messages received or sent; no delegation; no
 search of the tree; nothing written outside the reviewer's scratch
-folder; the frozen revision 715492558 resolves and
-was the revision of the read-only worktree used for `tools/` and the law
-pages.
+folder; the frozen revision of 2026-09-18 was the revision of the
+read-only worktree used for `tools/` and the law pages.

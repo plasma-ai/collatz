@@ -3,12 +3,12 @@ name: theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutatio
 title: L579 read-set exposure ruling
 desc: |
   Materiality ruling by a second, separately spawned fresh-context grader
-  (Claude Fable 5.1) on the read-set exposure in the filed L579 review at
-  0633fa431: the frozen extraction carried the evidence index's link-row
-  account of the pre-repair pass and the claim's own tier 0; the content
-  test made attack by attack and finding by finding; ruling IMMATERIAL,
-  the acceptance standing on the record with the exposure recorded as an
-  independence fact.
+  (Claude Fable 5.1) on the read-set exposure in the filed L579 review of
+  2026-09-18T03:50:30Z: the frozen extraction carried the evidence
+  index's link-row account of the pre-repair pass and the claim's own
+  tier 0; the content test made attack by attack and finding by finding;
+  ruling IMMATERIAL, the acceptance standing on the record with the
+  exposure recorded as an independence fact.
 tags: []
 sources: []
 created: 2026-09-18T08:16:24Z
@@ -21,52 +21,56 @@ updated: 2026-09-18T08:16:24Z
 
 Ruled by a second, separately spawned fresh-context grader (Claude Fable
 5.1), distinct from the author, the reviewer and the grade's author. Every
-fact below was re-read from the worktree at `f75ee811c` with `cat`, `sed`,
-`grep`, `git show`, `git ls-tree`, `git log` and `git diff --stat` only;
-nothing was written or changed there.
+fact below was re-read from the worktree of the repository as it stood on
+2026-09-18T06:56:03Z with `cat`, `sed`, `grep`, `git show`, `git ls-tree`,
+`git log` and `git diff --stat` only; nothing was written or changed
+there.
 
 ## Subject
 
 - Claim: L579, card
   `collatz/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md`.
 - Record: `collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/`
-  at `f75ee811c` (`_index.md` 203 lines, `report.md` 492 lines, `grade.md`
-  256 lines, five attack scripts, `author_results.json`); one commit in its
-  history (`f75ee811c`, "File L379's regrade and L579's review ...").
-- Subject revision: `0633fa431` (`0633fa431c870f6b6b87e6318ea737ece76d10fb`;
-  `report.md` line 25, `grade.md` line 36, record `_index.md` lines 52-53).
+  as of 2026-09-18T06:56:03Z (`_index.md` 203 lines, `report.md` 492 lines,
+  `grade.md` 256 lines, five attack scripts, `author_results.json`); one
+  change in its history (the filing of 2026-09-18T06:56:03Z, "File L379's
+  regrade and L579's review ...").
+- Subject: the text as it stood on 2026-09-18T03:50:30Z (`report.md` line
+  25, `grade.md` line 36, record `_index.md` lines 52-53).
 - Commission: a frozen extraction, not the card. `report.md` lines 26-51:
   `statement.md` ("the statement field of L579 (status proved, tier 0,
   depends_on L379, L29, L683) ... No separate conventions paragraph was
   found by heading; the statement field carries its conventions"),
   `_proof.md`, `evidence/_index.md`, `evidence/main.py`, the three premise
   statement fields (L379 tier 0, L29 tier 0, L683 tier 2), `standing_rows.md`
-  ("the `collatz/standing.md` rows of L29, L379, L579, L683 at
-  `0633fa431`"), `wiki/verification.md` in full and `wiki/anatomy.md`
-  "Tiers".
-- The card at `0633fa431`: body paragraphs are **Area frame** (line 152),
-  **Dependency roles** (155), `## Significance` (161), `## How to verify`
-  (183), `## Current standing` (210), **Novelty flag** (252), `## Roadmap`
-  (261), **Next** (295), `## Research` (302). A grep of the body's headings
-  and of the words "conventions" and "scope" finds no Conventions or Scope
-  paragraph; the statement field carries `[map: T]` and L379's anchor
-  coordinates as its convention (lines 14-22, 125). None of these body
-  paragraphs was received: `report.md` lines 55-58 ("Not read: the L579
-  card file itself, any other card, any research page, any
+  ("the `collatz/standing.md` rows of L29, L379, L579, L683 as of
+  2026-09-18T03:50:30Z"), `wiki/verification.md` in full and
+  `wiki/anatomy.md` "Tiers".
+- The card as of 2026-09-18T03:50:30Z: body paragraphs are **Area frame**
+  (line 152), **Dependency roles** (155), `## Significance` (161),
+  `## How to verify` (183), `## Current standing` (210), **Novelty flag**
+  (252), `## Roadmap` (261), **Next** (295), `## Research` (302). A grep of
+  the body's headings and of the words "conventions" and "scope" finds no
+  Conventions or Scope paragraph; the statement field carries `[map: T]`
+  and L379's anchor coordinates as its convention (lines 14-22, 125). None
+  of these body paragraphs was received: `report.md` lines 55-58 ("Not
+  read: the L579 card file itself, any other card, any research page, any
   `evidence/verify/` folder ..."), Limitation 4 (466-469: "The claim's card
   file `_index.md` was not read").
-- Byte identity: the statement field, lines 13-125, is identical at
-  `0633fa431` and `f75ee811c` (`diff` empty); `git diff --stat 0633fa431
-  f75ee811c` over `_proof.md`, `evidence/_index.md` and `evidence/main.py`
-  is empty. The card's `tier:` line reads `0` at `0633fa431` (line 127) and
-  `1` at `f75ee811c` (line 127); `collatz/standing.md` line 434 reads L579
-  proved, tier 0 at `0633fa431` and proved, tier 1 at `f75ee811c`.
-- The acceptance rests on this record: card History at `f75ee811c` lines
-  297-299, "No record the tier law counts upheld the tier 1 this row read
-  through a9fa24a6a; the tier recorded now rests on the record above
-  alone"; Standing lines 214-248 and Roadmap 344-352 cite the record;
-  record `_index.md` lines 119-137 records the grade's conversion condition
-  met at this landing in the order L29, L379, L579.
+- Byte identity: the statement field, lines 13-125, is identical as of
+  2026-09-18T03:50:30Z and as of 2026-09-18T06:56:03Z (`diff` empty);
+  `_proof.md`, `evidence/_index.md` and `evidence/main.py` are unchanged
+  between the two. The card's `tier:` line reads `0` as of
+  2026-09-18T03:50:30Z (line 127) and `1` as of 2026-09-18T06:56:03Z (line
+  127); `collatz/standing.md` line 434 reads L579 proved, tier 0 as of the
+  former and proved, tier 1 as of the latter.
+- The acceptance rests on this record: card History as of
+  2026-09-18T06:56:03Z lines 297-299, "No record the tier law counts upheld
+  the tier 1 this row read through 2026-09-18T00:26:09Z; the tier recorded
+  now rests on the record above alone"; Standing lines 214-248 and Roadmap
+  344-352 cite the record; record `_index.md` lines 119-137 records the
+  grade's conversion condition met at this landing in the order L29, L379,
+  L579.
 
 ## Exposure
 
@@ -74,9 +78,9 @@ nothing was written or changed there.
 code, and whether it was excluded or standing-bearing.**
 
 1. **The earlier-pass sentence inside a subject file.** The subject file
-   `evidence/_index.md` at `0633fa431`, lines 22-28, is a link row for the
-   retained `verify/` folder and reads: "The keeper harness of the
-   independent verification pass whose adversarial pass adjudicated the
+   `evidence/_index.md` as of 2026-09-18T03:50:30Z, lines 22-28, is a link
+   row for the retained `verify/` folder and reads: "The keeper harness of
+   the independent verification pass whose adversarial pass adjudicated the
    pre-repair statement refuted-as-stated -- the literal ~0.42 asymptotics
    fail by integer certificates and the counterinventory B = 1,
    G -> infinity -- while sparsity, depth pinch, window exclusion,
@@ -91,24 +95,27 @@ code, and whether it was excluded or standing-bearing.**
    reproducibility sentence (`report.md` attack 17, lines 256-257: "The
    `_index.md` reproducibility sentence is confirmed verbatim"). The
    sentence characterizes the pre-repair statement's harness, not the
-   frozen statement; the card at `f75ee811c` calls that harness "a leg
-   against a superseded text, not a record of this one" (lines 283-286).
+   frozen statement; the card as of 2026-09-18T06:56:03Z calls that harness
+   "a leg against a superseded text, not a record of this one" (lines
+   283-286).
 2. **The claim's own tier.** The extraction's `statement.md` header
    ("status proved, tier 0", `report.md` lines 30-31) and the L579 row of
-   `standing_rows.md` (`report.md` 48-49; `collatz/standing.md` at
-   `0633fa431` line 434: proved, tier 0) traveled beside the three premise
-   rows that part (e) requires (lines 44, 355, 477: L29 tier 0, L379 tier
-   0, L683 tier 2). The claim's own row is standing-bearing but not among
-   the named exclusions; the report reproduces it only as identification.
+   `standing_rows.md` (`report.md` 48-49; `collatz/standing.md` as of
+   2026-09-18T03:50:30Z line 434: proved, tier 0) traveled beside the
+   three premise rows that part (e) requires (lines 44, 355, 477: L29 tier
+   0, L379 tier 0, L683 tier 2). The claim's own row is standing-bearing
+   but not among the named exclusions; the report reproduces it only as
+   identification.
 3. **Not an exposure.** The L683 statement field the reviewer received
    contains "the L393 row is tier 0; clauses (a)+(b) carry a tier-1
-   fragment warrant" (its lines 7-9 at `0633fa431`). It concerns L683's own
-   held consequence, is inside a premise statement the contract requires
-   (item 2: "Each exact claim statement"), and says nothing about L579.
-   No card-body text traveled: the report never mentions the `751891a6`
-   pin, the batch pass, the N3 control, the results-path or ceiling-unit
-   repairs, Significance or Roadmap (grep of `report.md` for `751891a6`,
-   `keeper`, `pre-repair`, `refuted-as-stated`, `surviv`: no hits).
+   fragment warrant" (its lines 7-9 as of 2026-09-18T03:50:30Z). It
+   concerns L683's own held consequence, is inside a premise statement the
+   contract requires (item 2: "Each exact claim statement"), and says
+   nothing about L579. No card-body text traveled: the report never
+   mentions the pin of 2026-07-30, the batch pass, the N3 control, the
+   results-path or ceiling-unit repairs, Significance or Roadmap (grep of
+   `report.md` for that pin's id, `keeper`, `pre-repair`,
+   `refuted-as-stated`, `surviv`: no hits).
 
 **Disclosure.** The reviewer disclosed both items: `report.md` lines 55-58
 ("the extraction's `evidence/_index.md` links to one and summarizes a prior
@@ -121,20 +128,20 @@ grader (`grade.md` lines 107-114) content-tested the report against the
 excluded card body and the unopened `verify/` folder ("The report's
 knowledge of the prior verification pass is exactly what
 `evidence/_index.md` says about it; the report does not mention the card
-body's `751891a6` pin, its Significance or Roadmap sections, or the verify
-folder's README contents (for example its 162-type census)") and ruled
-"Independence: met"; it treated the index as allowed subject material and
-recorded no ruling on whether the sentence could have directed or softened
-the review, and did not name the tier-0 header or the L579 row. The record
-`_index.md` states the read set (lines 52-65) and the exclusions (175-181,
-including "the keeper harness of the pre-repair pass, filed beside this
-record, was not opened; the report marks its 'verifier quotations are
-claims' item not checked for that reason") but does not say that the
-index's sentence about the earlier pass traveled, and records no ruling on
-it. The card's Standing at `f75ee811c` (214-248) names the reviewer, the
-grader and the record but does not say what the reviewer received and is
-silent on the sentence. No second grade or countersign exists in the
-folder.
+body's pin of 2026-07-30, its Significance or Roadmap sections, or the
+verify folder's README contents (for example its 162-type census)") and
+ruled "Independence: met"; it treated the index as allowed subject material
+and recorded no ruling on whether the sentence could have directed or
+softened the review, and did not name the tier-0 header or the L579 row.
+The record `_index.md` states the read set (lines 52-65) and the exclusions
+(175-181, including "the keeper harness of the pre-repair pass, filed
+beside this record, was not opened; the report marks its 'verifier
+quotations are claims' item not checked for that reason") but does not say
+that the index's sentence about the earlier pass traveled, and records no
+ruling on it. The card's Standing on 2026-09-18T06:56:03Z (214-248) names
+the reviewer, the grader and the record but does not say what the reviewer
+received and is silent on the sentence. No second grade or countersign
+exists in the folder.
 
 ## Content test
 
@@ -159,16 +166,16 @@ author-recorded, tier 0.
   "alpha brackets from 3/2, 8/5: 0.369, 0.428", the boundary "M >= 5"
   (attack 10, lines 196-204) — are `attack_dstar.py`'s outputs, rerun by
   the grader (`grade.md` 129-131) and re-derived there (184-186). The
-  earlier pass's actual certificates (`verify/README.md` lines 61-69 at
-  `0633fa431`: `3^{200} < 2^{317}`, `(317/200)^{50} < 3^{21}`, `α < 21/50`)
-  appear nowhere in the report; the string "0.42" occurs in the report
-  only inside its own values 0.424 and 0.4212 (line 197).
+  earlier pass's actual certificates (`verify/README.md` lines 61-69 as of
+  2026-09-18T03:50:30Z: `3^{200} < 2^{317}`, `(317/200)^{50} < 3^{21}`,
+  `α < 21/50`) appear nowhere in the report; the string "0.42" occurs in
+  the report only inside its own values 0.424 and 0.4212 (line 197).
 - (B): no report sentence says any clause survived an earlier pass. The
   words "prior pass" and "prior verification pass" occur only at lines
   56-57, 364 and 462, each a disclosure that the folder was not opened.
 - (C): the report carries no repair narrative and names none of the
   repaired surfaces (N3 control polarity, results path, ceiling unit — card
-  body 224-226 at `f75ee811c`, not received).
+  body 224-226 as of 2026-09-18T06:56:03Z, not received).
 - (D): the report's own words about L579's tier are the header
   identification (30-31) and part (e)'s strict application: "the two
   tier-0 load-bearing citations (L379, L29) fail the audit for a tier-1
@@ -299,7 +306,7 @@ link row and the subject claim's own standing row without loss.
 **Record `_index.md` paragraph** (to add after "What the record covers and
 does not"):
 
-**Read-set exposure, ruled.** The extraction carried two pieces of standing-bearing text beyond the statement, proof and code: the link-row description of `verify/` in the subject file `evidence/_index.md` at `0633fa431` (lines 22-28), which recounts the earlier pass — the pre-repair statement adjudicated refuted-as-stated on its literal ~0.42 asymptotics and the counterinventory B = 1, G → ∞, "while sparsity, depth pinch, window exclusion, bounded-tail exclusion, and the exact telescope survived; the repaired card consumed those findings" — and the claim's own tier at that revision (the `statement.md` header "status proved, tier 0" and the L579 row of `collatz/standing.md`, beside the three premise rows part (e) needs). No card-body text traveled; the card at `0633fa431` had no Conventions or Scope paragraph. The reviewer disclosed both (`report.md`: the subject block's "Not read" item, Limitation 3, the "verifier quotations are claims" item marked not checked; the header and rows in the subject block); the grader content-tested the report against the excluded card body and the unopened `verify/` folder and found nothing from either, treated the index as allowed subject material, and recorded no ruling on the sentence. A second, separately spawned fresh-context grader (Claude Fable 5.1) ruled the exposure **IMMATERIAL**: nothing in the report could only have come from the sentence or the tier (the counterinventory and the α display it names are in the frozen statement field; the report's asymptotic numbers, the exact d* = 17/27/256 and every count are its own scripts'; "prior pass" appears only in the three disclosures); the attacks ran against the sentence's direction rather than with it (the strongest attack, part (d), and Findings 1, 2, 3 and 4 fall on clauses the sentence called survived, and clause (v), which it did not list, was attacked as well); the report carries no "survived" or "tier 1" narrative for the frozen statement, and its part (e) applied the strict tier-0 reading against the claim; and the review was adversarial in substance (seventeen attacks, five exact scripts, thirteen planted controls, a counter-witness, an unwritten load-bearing step). The acceptance stands on this record; the exposure is an independence fact, not a defect. Cause: the frozen extraction included, as the contract requires, the subject's evidence index for its reproducibility sentences, and that index's link row for the retained keeper harness recounts the earlier pass's verdict; the extraction's header and standing rows carried the claim's own tier with the premises'.
+**Read-set exposure, ruled.** The extraction carried two pieces of standing-bearing text beyond the statement, proof and code: the link-row description of `verify/` in the subject file `evidence/_index.md` as of 2026-09-18T03:50:30Z (lines 22-28), which recounts the earlier pass — the pre-repair statement adjudicated refuted-as-stated on its literal ~0.42 asymptotics and the counterinventory B = 1, G → ∞, "while sparsity, depth pinch, window exclusion, bounded-tail exclusion, and the exact telescope survived; the repaired card consumed those findings" — and the claim's own tier at that revision (the `statement.md` header "status proved, tier 0" and the L579 row of `collatz/standing.md`, beside the three premise rows part (e) needs). No card-body text traveled; the card as of 2026-09-18T03:50:30Z had no Conventions or Scope paragraph. The reviewer disclosed both (`report.md`: the subject block's "Not read" item, Limitation 3, the "verifier quotations are claims" item marked not checked; the header and rows in the subject block); the grader content-tested the report against the excluded card body and the unopened `verify/` folder and found nothing from either, treated the index as allowed subject material, and recorded no ruling on the sentence. A second, separately spawned fresh-context grader (Claude Fable 5.1) ruled the exposure **IMMATERIAL**: nothing in the report could only have come from the sentence or the tier (the counterinventory and the α display it names are in the frozen statement field; the report's asymptotic numbers, the exact d* = 17/27/256 and every count are its own scripts'; "prior pass" appears only in the three disclosures); the attacks ran against the sentence's direction rather than with it (the strongest attack, part (d), and Findings 1, 2, 3 and 4 fall on clauses the sentence called survived, and clause (v), which it did not list, was attacked as well); the report carries no "survived" or "tier 1" narrative for the frozen statement, and its part (e) applied the strict tier-0 reading against the claim; and the review was adversarial in substance (seventeen attacks, five exact scripts, thirteen planted controls, a counter-witness, an unwritten load-bearing step). The acceptance stands on this record; the exposure is an independence fact, not a defect. Cause: the frozen extraction included, as the contract requires, the subject's evidence index for its reproducibility sentences, and that index's link row for the retained keeper harness recounts the earlier pass's verdict; the extraction's header and standing rows carried the claim's own tier with the premises'.
 
 **Card Standing sentence** (to add to the Standing paragraph after "this
 card cites the grade and asserts no tier of its own."):

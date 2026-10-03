@@ -30,14 +30,13 @@ with its independent leg `independent_check.py`, its recorded output
 `independent_check_output.txt`, and the planted-control copies under
 `plants/` beside it (temporary location; see condition 1).
 
-**Subject:** L376 (THEOREM NO-U1-RETURN-PW) at revision `a9fa24a6a`
-(`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), paths
+**Subject:** L376 (THEOREM NO-U1-RETURN-PW) as of 2026-09-18, paths
 `collatz/theory/g1_tower/L376_no_u1_return_pw/_index.md` (the `statement:`
 field is the claim), `_proof.md`, `coverage.md`, `evidence/_index.md`,
 `evidence/main.py`; dependency `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md`
 (statement field and `status`/`tier`/`depends_on` lines); standing rows
-`| L328 |` and `| L376 |` of `collatz/standing.md`. At grading,
-`git diff a9fa24a6a HEAD -- <paths>` is empty and the worktree is clean, so
+`| L328 |` and `| L376 |` of `collatz/standing.md`. At grading, every path
+was unchanged from its text of 2026-09-18 and the worktree was clean, so
 the frozen bytes are the bytes read.
 
 ## Grade
@@ -47,7 +46,7 @@ verdict **refutation-failed** is warranted by the checks below.
 
 ## Tier
 
-**Tier 1 is not asserted at the standing recorded at a9fa24a6a.** Clause (b)
+**Tier 1 is not asserted at the standing recorded on 2026-09-18.** Clause (b)
 of the frozen statement is load-bearing on L328, which stands at tier 0 with
 `depends_on: []` and no review record, and the contract's part (e) rules
 that a tier-0 load-bearing citation fails the audit. The statement labels the
@@ -104,8 +103,8 @@ Every required part is present and identifiable:
 - Attacks run, numbered findings (six), verdict spelled in full,
   limitations, independence facts: all present.
 - Reproducibility of the reviewer's own record: the leg is standard-library
-  Python with a rerun line; I reran it at a9fa24a6a and it printed 26 `[ok]`
-  lines and `ALL CHECKS PASS`, exit 0 (15.6 s here).
+  Python with a rerun line; I reran it on the tree of 2026-09-18 and it
+  printed 26 `[ok]` lines and `ALL CHECKS PASS`, exit 0 (15.6 s here).
 - The record names roles and a model only; it contains no person, seat,
   session or harness identifier.
 
@@ -203,7 +202,7 @@ No conclusion of the report or of the claim moves.
 
 ## Dependency standing at grading
 
-| Row | Standing at a9fa24a6a (`collatz/standing.md`, HEAD at grading) | Load-bearing in L376 |
+| Row | Standing on 2026-09-18 (`collatz/standing.md`, HEAD at grading) | Load-bearing in L376 |
 |---|---|---|
 | L328 | proved, tier 0, no stale mark, `depends_on: []` | Clause (b) and the clause-(b) half of the Benchmark sentence only |
 
@@ -221,8 +220,8 @@ sentence of the statement, none of which cites a row.
 2. The card records this review and grade by role and model, asserts no
    tier of its own, and stays at tier 0 while L328 is at tier 0. Its
    standing prose may state that the whole statement survived a graded
-   refutation-charge review at a9fa24a6a and that promotion waits only on
-   L328's standing.
+   refutation-charge review of 2026-09-18 and that promotion waits only
+   on L328's standing.
 3. When L328 reaches tier at least 1 with no stale mark, L376 is promoted to
    tier 1 citing this grade, in the order L328 then L376, recorded on both
    cards; no new review of L376 is required for that step. If L328 is
@@ -254,7 +253,7 @@ Standard library only; run with `<repo>/.venv/bin/python grader_spot.py`
 (Python 3.12, about 10 s, exit 0 iff all checks pass).
 
 ```python
-"""Grader spot check for L376 at a9fa24a6a. Third route: log2(3) enclosed by
+"""Grader spot check for L376 as of 2026-09-18. Third route: log2(3) enclosed by
 exact fixed-point atanh series (ln2 = 2 atanh(1/3), ln(3/2) = 2 atanh(1/5)),
 no tools.core.exactlog, no decimal. Then CF, fence facts, c_k brackets,
 LEMMA D identity by an independent walker, benchmark by 60-digit decimal."""
@@ -391,6 +390,6 @@ print('GRADER SPOT CHECK:', 'ALL PASS' if ok else 'FAILURES')
 sys.exit(0 if ok else 1)
 ```
 
-Output at a9fa24a6a: every line `[ok]`, exceedances printed as
+Output as of 2026-09-18: every line `[ok]`, exceedances printed as
 `[(218, 100), (230, 964), (243, 88), (267, 75), (330, 2436)]`, 4453 pairs,
 `GRADER SPOT CHECK: ALL PASS`, exit 0.

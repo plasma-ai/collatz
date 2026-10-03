@@ -156,25 +156,26 @@ display (its other finding was that the citation of L577 could not stand
 while L577's own pre-repair row read refuted-as-stated in the same pass),
 and the later batch pass refuted the pre-repair evidence on its decorative
 eq21 leg. No report, grade or decision record for the repaired statement
-is retained anywhere in the tree. This row read tier 1 at a9fa24a6a; that
-standing rested on the post-repair batch verification (L600, L601, L599,
-L428, then L578, L579, L580), an isolated fresh-context pass reading only
-bytes at pin `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, which filed this
-row refutation-failed — the repaired eq21 leg is the actual clause-(c)
-consequence, has no bypass, and is exit-determining; the mathematical
-package and the O = 0 fence survived. That report survives only in git
-history, as the post-repair batch report: the tracked `REPORT.md` at
-commit 33874eeba whose frozen-commit line is the pin `751891a6`, in the
-sections headed L578; it was never copied to `evidence/verify/`. Its only
-PASS grade was recorded inside the author's own working context, which the
-verification law does not count as a grade, and a later booking-fidelity
-countersign of the L578/L579/L580 bookings (tracked `REPORT.md` at commit
-33c41b925) returned countersign-defect on this card and made no tier move.
-Independently of the record, the four declared premises L577, L521, L134
-and L29 read tier 1 in the live ledger: the load-bearing premise L521 reads
-tier 1 again on the refutation review filed under its card at
-`evidence/verify/refutation_review_2/` (lowered to tier 0 by
-5155ab64 for want of a retained record of its own; at the pin it read
+is retained anywhere in the tree. This row read tier 1 as of
+2026-09-18T00:26:09Z; that standing rested on the post-repair batch
+verification (L600, L601, L599, L428, then L578, L579, L580), an isolated
+fresh-context pass reading only bytes at the pin of 2026-07-30T19:37:09Z,
+which filed this row refutation-failed — the repaired eq21 leg is the
+actual clause-(c) consequence, has no bypass, and is exit-determining; the
+mathematical package and the O = 0 fence survived. That report survives
+only in git history, as the post-repair batch report: the tracked
+`REPORT.md` as it stood on 2026-07-30T20:39:31Z, whose frozen-commit line
+names the pin of 2026-07-30T19:37:09Z, in the sections headed L578; it was
+never copied to `evidence/verify/`. Its only PASS grade was recorded inside
+the author's own working context, which the verification law does not count
+as a grade, and a later booking-fidelity countersign of the L578/L579/L580
+bookings (tracked `REPORT.md` as it stood on 2026-07-31) returned
+countersign-defect on this card and made no tier move. Independently of the
+record, the four declared premises L577, L521, L134 and L29 read tier 1 in
+the live ledger: the load-bearing premise L521 reads tier 1 again on the
+refutation review filed under its card at
+`evidence/verify/refutation_review_2/` (lowered to tier 0 on 2026-09-17 for
+want of a retained record of its own; at the pin it read
 tier 1), and L134 and L29, lowered with it, read tier 1 again, their review
 records filed under their cards at
 `evidence/verify/refutation_review/` and
@@ -236,19 +237,20 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   reversed c_6 factor the batch pass refuted are gone).
 - [x] Independent fresh-context verification of the repaired package ran:
   refutation-failed under the post-repair batch verification's isolated
-  blind pass at pin `751891a6` (the pre-repair package's batch pass had
-  returned refuted-as-stated on the evidence-coverage surface only;
-  clauses (a)–(f) survived it). Its report survives only in git history,
-  as the post-repair batch report at commit 33874eeba, with no grade the
-  verification law counts, and is not a retained record; the harness under
-  `evidence/verify/` is the earliest pre-repair pass's keeper.
+  blind pass at the pin of 2026-07-30T19:37:09Z (the pre-repair package's
+  batch pass had returned refuted-as-stated on the evidence-coverage
+  surface only; clauses (a)–(f) survived it). Its report survives only in
+  git history, as the post-repair batch report as it stood on
+  2026-07-30T20:39:31Z, with no grade the verification law counts, and is
+  not a retained record; the harness under `evidence/verify/` is the
+  earliest pre-repair pass's keeper.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
   an independent fresh-context refutation review of the repaired statement
-  naming its subject revision, paths and verdict, graded PASS by a separate
+  naming its subject date, paths and verdict, graded PASS by a separate
   grader, with the premises L577, L521, L134 and L29 reading tier at least
-  1 at filing (L521 read tier 0 in the live ledger from 5155ab64 until the
-  refutation review at 715492558 was filed under its card; all four read
-  tier 1 in the live ledger).
+  1 at filing (L521 read tier 0 in the live ledger from 2026-09-17 until
+  the refutation review of 2026-09-18T23:06:10Z was filed under its card;
+  all four read tier 1 in the live ledger).
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this

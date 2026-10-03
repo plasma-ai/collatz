@@ -35,17 +35,17 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1.
   `collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/report.md`
   (reviewer: fresh-context session, Claude Fable 5.1; charge: refutation,
   whole-claim; verdict: refutation-failed).
-- **Subject:** revision `0633fa431` (`0633fa431c870f6b6b87e6318ea737ece76d10fb`),
-  read from a read-only worktree of that revision. The
-  commit resolves; every subject read below was pinned with
-  `git show 0633fa431:<path>`. During grading the worktree's head advanced
-  from `0633fa431` to its child `c031baa02` (L115 work only);
-  `git diff --stat 0633fa431 c031baa02` over the L579 folder, the three
-  premise cards, `collatz/standing.md`, `wiki/verification.md` and
-  `wiki/anatomy.md` is empty, so the subject and its standing are unchanged.
-  Repository-relative paths (the report names them without the `collatz/`
-  wiki-root prefix, as `collatz/standing.md` and the pages' own `name:` fields
-  do; the record filed on the card should carry the full paths):
+- **Subject:** the paths named below as of 2026-09-18T03:50:30Z, read from a
+  read-only worktree of the repository as it stood on that date. Every
+  subject read below was pinned to the text of that date. During grading the
+  worktree's head advanced from the tree of 2026-09-18T03:50:30Z to its
+  child of 2026-09-18T04:19:12Z (L115 work only); between the two the L579
+  folder, the three premise cards, `collatz/standing.md`,
+  `wiki/verification.md` and `wiki/anatomy.md` were unchanged, so the
+  subject and its standing are unchanged. Repository-relative paths (the
+  report names them without the `collatz/` wiki-root prefix, as
+  `collatz/standing.md` and the pages' own `name:` fields do; the record filed
+  on the card should carry the full paths):
   - `collatz/theory/g1_tower/L579_bounded_recycling_exclusion/_index.md`
     (statement field, status proved, tier 0, depends_on L379, L29, L683)
   - `collatz/theory/g1_tower/L579_bounded_recycling_exclusion/_proof.md`
@@ -76,20 +76,20 @@ Every required part is present and identifiable:
 - (c) Weakest steps: three, re-derived. Present.
 - (d) Strongest attack: the (iii) composition, seven routes named, plus the
   (vi) wording attack. Present.
-- (e) Dependencies: table of the three premises with row standing at
-  `0633fa431`, consumed content, load-bearing status, and a
+- (e) Dependencies: table of the three premises with row standing on
+  2026-09-18T03:50:30Z, consumed content, load-bearing status, and a
   uses-more-than-stated check; the strict-rule outcome is stated. Present.
 - Verdict: **refutation-failed**, spelled in full. Present.
 - Limitations: six. Present.
 - Independence: present (see below).
 
 Subject fidelity: the grader diffed the extraction against the committed bytes
-at `0633fa431`. `_proof.md`, `evidence/_index.md` and `evidence/main.py` are
-byte-identical; the four extracted statement fields (L579, L379, L29, L683)
-are identical to the cards' `statement:` fields after whitespace
-normalization; the status/tier/depends_on lines match the cards. The commit
-resolves in the worktree. The reviewer's `work/planted/p0_verbatim.py` is
-byte-identical to the committed `main.py`.
+as of 2026-09-18T03:50:30Z. `_proof.md`, `evidence/_index.md` and
+`evidence/main.py` are byte-identical; the four extracted statement fields
+(L579, L379, L29, L683) are identical to the cards' `statement:` fields after
+whitespace normalization; the status/tier/depends_on lines match the cards.
+The reviewer's `work/planted/p0_verbatim.py` is byte-identical to the
+committed `main.py`.
 
 The consumed-row list is complete: the proof cites L379 (THEOREM U, f-bracket,
 anchor convention), L29(i), and L683 only; every other claim named in the
@@ -104,12 +104,13 @@ import lines of `main.py` showed no `tools` import so `tools/` was not read;
 no card file, research page, `evidence/verify/` folder, prior report or grade
 was opened; no messages, no delegation, no tree search; the worktree and main
 checkout were not modified; the reviewer did not author or build on L579,
-L379, L29 or L683. The grader confirmed the worktree is clean at `0633fa431`.
+L379, L29 or L683. The grader confirmed the worktree was clean, at the tree
+as it stood on 2026-09-18T03:50:30Z.
 
 Content test: nothing in the report requires excluded material. The report's
 knowledge of the prior verification pass is exactly what
 `evidence/_index.md` says about it; the report does not mention the card
-body's `751891a6` pin, its Significance or Roadmap sections, or the verify
+body's pin of 2026-07-30, its Significance or Roadmap sections, or the verify
 folder's README contents (for example its 162-type census), all of which were
 outside the read set. The exact `d*` values 17/27/256 are the reviewer's own
 computation (`work/attack_dstar.py`), not quoted from anywhere in the corpus.
@@ -117,12 +118,13 @@ Independence: met.
 
 ## Mathematical check (grader's own, not taken on trust)
 
-Evidence rerun from committed bytes (`git show 0633fa431:...main.py` into
-grader scratch, `python3 main.py out.json`): exit 0, 27 `PASS` lines,
-`ALL CHECKS PASS`, 0.2 s; counts 28,343 hops, 1,524 orbits, 139 grid types,
-7 multi-solution types, 1 in-vivo recurrent pair, longest bounded stretches
-3/3/9 against `P + 1` = 26/51/589, six mutation flags true. Matches
-`evidence/_index.md` and the report's attack 16.
+Evidence rerun from committed bytes (`main.py` as it stood on
+2026-09-18T03:50:30Z, copied into grader scratch, `python3 main.py
+out.json`): exit 0, 27 `PASS` lines, `ALL CHECKS PASS`, 0.2 s; counts
+28,343 hops, 1,524 orbits, 139 grid types, 7 multi-solution types, 1
+in-vivo recurrent pair, longest bounded stretches 3/3/9 against `P + 1` =
+26/51/589, six mutation flags true. Matches `evidence/_index.md` and the
+report's attack 16.
 
 Reviewer's code rerun: `attack_theoremU_pinch.py` (42,000 hops, 10,756 in the
 `2^g > 3^d` case, 0 failures), `attack_sparsity.py` (755 pairs, 0 violations,
@@ -212,12 +214,13 @@ information (4, 5, 7, 9).
 
 ## Dependency standing (e)
 
-Live ledger reading at filing: the worktree and the main checkout read
-`0633fa431` when grading began and `c031baa02` when it ended; `c031baa02` is
-the child of `0633fa431` and changes only L115 files and the L115 row of
-`collatz/lemmas.md`. At both revisions `collatz/standing.md` reads L379 proved
-tier 0, L29 proved tier 0, L683 proved tier 2 (`Collatz.L683.claim`); no
-`standing: stale` marks. The report's frozen reading is the live reading. L379 (THEOREM U, f-bracket) and
+Live ledger reading at filing: the worktree and the main checkout read the
+tree of 2026-09-18T03:50:30Z when grading began and its child of
+2026-09-18T04:19:12Z when it ended; the child changes only L115 files and
+the L115 row of `collatz/lemmas.md`. At both revisions `collatz/standing.md`
+reads L379 proved tier 0, L29 proved tier 0, L683 proved tier 2
+(`Collatz.L683.claim`); no `standing: stale` marks. The report's frozen
+reading is the live reading. L379 (THEOREM U, f-bracket) and
 L29(i) are load-bearing in every clause and in (iv)/(v)/(vi) respectively;
 L683 is load-bearing for (vi)'s divergent-orbit constant only. Under the
 contract, the two tier-0 load-bearing citations fail the audit for a tier-1
@@ -231,8 +234,8 @@ standing, not mathematical doubt.
 
 1. Tier 1 conversion: if L379 and L29 come to read tier at least 1, with no
    stale mark, in the live ledger, and the L579 subject files at the paths
-   above are unchanged from `0633fa431` (`git diff 0633fa431 HEAD -- <paths>`
-   empty) and this report is unchanged, then part (e) of this report is
+   above are unchanged from their text of 2026-09-18T03:50:30Z and this
+   report is unchanged, then part (e) of this report is
    satisfied and the same report warrants PASS, which is the tier-1
    acceptance under the law. A grader distinct from author and reviewer
    records that conversion against the then-live ledger; the author does
@@ -243,8 +246,8 @@ standing, not mathematical doubt.
    and 11 show), leaving L683 as the only premise. That changes the frozen
    subject and needs a new review; it does not convert this grade.
 3. The record filed on the card cites the report by its path above and the
-   subject by `0633fa431` with `collatz/`-prefixed paths, and quotes the
-   verdict word in full.
+   subject by date (2026-09-18T03:50:30Z) with `collatz/`-prefixed paths,
+   and quotes the verdict word in full.
 
 ## Notes for the integrator (outside the reviewer's read set; not grade-bearing)
 

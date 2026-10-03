@@ -1,4 +1,4 @@
-"""Grader spot check for L376 at a9fa24a6a. Third route: log2(3) enclosed by
+"""Grader spot check for L376 as of 2026-09-18. Third route: log2(3) enclosed by
 exact fixed-point atanh series (ln2 = 2 atanh(1/3), ln(3/2) = 2 atanh(1/5)),
 no tools.core.exactlog, no decimal. Then CF, fence facts, c_k brackets,
 LEMMA D identity by an independent walker, benchmark by 60-digit decimal."""

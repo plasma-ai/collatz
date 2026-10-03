@@ -2,8 +2,8 @@
 name: theory/g1_tower/L328_rhin87_effective_measure/evidence/verify
 desc: |
   Independent verification records for L328: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision a9fa24a6a -- the reviewer's report (verdict refutation-failed,
+  holds the fresh-context refutation-charge whole-claim review as of
+  2026-09-18 -- the reviewer's report (verdict refutation-failed,
   seven findings, none load-bearing) with its runnable check, and the
   separate grader's grade (PASS, tier 1 asserted for the derivation from
   Rhin's Proposition (7), the CF-control form and the consumption
@@ -11,15 +11,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:15:00Z
-updated: 2026-09-18T04:15:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/evidence/verify
 
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/_index|..]]
 
-[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L328 at subject
-revision a9fa24a6a: the reviewer's report (verdict refutation-failed,
+[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L328 as of
+2026-09-18: the reviewer's report (verdict refutation-failed,
 seven findings, none load-bearing) and the separate grader's grade
 (PASS, tier 1 asserted for the derivation from Rhin's Proposition (7),
 the CF-control form and the consumption arithmetic under its stated
@@ -30,8 +30,8 @@ model, with both runnable checks; the record of L328's tier-1 standing.
 
 The verification lane for L328. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement, proof
-and author evidence as they stood at `a9fa24a6a`, which are the current
-mathematical text; its filing page names the subject revision and paths,
+and author evidence as they stood on 2026-09-18, which are the current
+mathematical text; its filing page names the subject by date and paths,
 quotes the verdict and the grade with the scope of the tier it asserts,
 identifies the reviewer and the grader by role and model, records the
 dependency reading (no ledger row consumed) and the filing order against

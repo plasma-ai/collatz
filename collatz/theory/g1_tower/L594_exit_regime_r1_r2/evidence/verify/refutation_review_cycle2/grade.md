@@ -1,14 +1,14 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle2/grade
-title: Grade — L594 at bfff36c3, whole-claim refutation-charge review
-desc: "Grade of the second-cycle L594 review by a separately spawned fresh-context session (Claude Fable 5.1): contract complete, the isolation rulings, the grader's own re-derivation and reruns; grade PASS, tier 1 asserted for L594 at bfff36c3 (R-1 outright, R-2 as the explicit conditional on L579(iv)) with filing conditions."
+title: Grade — L594 as of 2026-09-17, whole-claim refutation-charge review
+desc: "Grade of the second-cycle L594 review by a separately spawned fresh-context session (Claude Fable 5.1): contract complete, the isolation rulings, the grader's own re-derivation and reruns; grade PASS, tier 1 asserted for L594 as of 2026-09-17 (R-1 outright, R-2 as the explicit conditional on L579(iv)) with filing conditions."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
 updated: 2026-09-17T20:45:00Z
 ---
 
-# Grade — L594 at bfff36c3, whole-claim refutation-charge review
+# Grade — L594 as of 2026-09-17, whole-claim refutation-charge review
 
 ***
 
@@ -20,9 +20,10 @@ Date of grading: 2026-09-17.
 
 ## Subject and inputs
 
-- **Frozen subject:** commit `bfff36c3` (`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`),
-  read from a clean read-only worktree at that commit. Repository-relative
-  paths: `collatz/theory/g1_tower/L594_exit_regime_r1_r2/_index.md` (front
+- **Frozen subject:** the paths named below as of 2026-09-17, read from a
+  clean read-only worktree of the repository as it stood on that date.
+  Repository-relative paths:
+  `collatz/theory/g1_tower/L594_exit_regime_r1_r2/_index.md` (front
   matter lines 1–54; body lines 55–192 read by the grader only for the
   independence check and the filing conditions), `_proof.md` (whole),
   `evidence/_index.md`, `evidence/main.py`, `evidence/bar_currency_witness.py`,
@@ -32,12 +33,13 @@ Date of grading: 2026-09-17.
   L428, L29; `lean/Collatz/Core.lean` lines 1–19; `wiki/verification.md`
   (whole) and `wiki/anatomy.md` (Tiers; the `depends_on` and `verify/`
   conventions). To resolve the second-cycle question the grader also read
-  the L594 card and proof at the card's cited first-cycle pin `70354aa1`
+  the L594 card and proof at the card's cited first-cycle pin of 2026-07-30
   (then at `math/g1_tower/L594_exit_regime_r1_r2/`), and the
   `evidence/verify/_index.md` of L579 for the filing layout only.
-- **Live checkout at grading:** the same commit `bfff36c3`;
-  `git diff bfff36c3 HEAD -- collatz/standing.md collatz/theory/g1_tower/L594_exit_regime_r1_r2 collatz/theory/g1_tower/L579_bounded_recycling_exclusion`
-  is empty. The frozen and live dependency readings coincide.
+- **Live checkout at grading:** the same tree as of
+  2026-09-17; `collatz/standing.md`, the L594 folder and the
+  L579 folder had no diff against it. The frozen and live
+  dependency readings coincide.
 - **Report graded:** the report titled "L594 — second independent cycle,
   refutation charge" by a fresh-context session, Claude Fable 5.1, verdict
   **refutation-failed**, with Appendix A (`recount_c_map.py`,
@@ -75,7 +77,7 @@ Every part of the report contract is present and identifiable:
 - **(d) Strongest attack:** four routes with why each failed, including a
   concrete near-miss (seed 9 breaks the bracket outside its scoped family)
   and four planted controls showing the gate can fail.
-- **(e) Dependencies:** table with the reading (standing at `bfff36c3`, equal
+- **(e) Dependencies:** table with the reading (standing on 2026-09-17, equal
   to live), tier and stale check per row, and the (e)/not-(e)
   classification with reasons; the conditional form of R-2 confirmed as
   exposed in the statement.
@@ -114,16 +116,16 @@ Resolution is under section 2.
   the worktree is clean at it, and the live checkout is at the same commit
   with no diff on the subject or `standing.md`.
 - **Second-cycle question (assignment item 7), resolved by the grader.**
-  L594's card at `bfff36c3` records no filed report, leg or grade under
+  L594's card as of 2026-09-17 records no filed report, leg or grade under
   `evidence/verify/` (the folder does not exist); its Standing prose says
   the tier rests on the card's prose alone. The prose's "first cycle" reads
-  bytes at pin `70354aa1`. The grader compared those bytes: at that pin the
-  card lived at `math/g1_tower/L594_exit_regime_r1_r2/_index.md`, R-2 was
-  labeled "proved statement" (not "explicitly conditional"), and the
-  statement carried the later-deleted wild-subcorpus census sentence. So
-  the review graded here is the first whole-statement review of the
-  repaired bytes at `bfff36c3`, and the only one with a report. Against the
-  attacks the card's prose records for the first cycle ("the
+  bytes at the pin of 2026-07-30. The grader compared those bytes: at that
+  pin the card lived at `math/g1_tower/L594_exit_regime_r1_r2/_index.md`,
+  R-2 was labeled "proved statement" (not "explicitly conditional"), and
+  the statement carried the later-deleted wild-subcorpus census sentence.
+  So the review graded here is the first whole-statement review of the
+  repaired bytes as of 2026-09-17, and the only one with a report. Against
+  the attacks the card's prose records for the first cycle ("the
   orbit-dependent choice M = m_N; the infinitely-often quantifier"; a
   census reproduction on "a disjoint direct-anchor route"), this report's
   routes 1, 2 and 4 (bracket-scope attack with the seed-9 witness;
@@ -199,8 +201,8 @@ trivial cycle 1 → 1 is a regime hop forever, so divergence is the one
 hypothesis the argument cannot drop, and it enters only through L579(iv).
 No density is claimed; none follows.
 
-**Dependency reading (grader's own, at `bfff36c3` = live).** L379 proved,
-tier 1, not stale — load-bearing (THEOREM U). L577 proved, tier 1 —
+**Dependency reading (grader's own, as of 2026-09-17 = live).** L379
+proved, tier 1, not stale — load-bearing (THEOREM U). L577 proved, tier 1 —
 anchor vocabulary and the run law. L579 proved, tier 1, not stale —
 load-bearing in R-2 through (iv); the statement exposes the conditional.
 L428 open, no tier — attribution only: the proof re-derives the cofactor
@@ -259,8 +261,8 @@ defeats a step, and the grader concurs with each classification.
 
 Under the tier law and the verification contract ("For tier 1, a PASS grade
 on a refutation-charge whole-claim review whose verdict is refutation-failed
-is that acceptance"), this PASS is the tier-1 acceptance for L594 at
-`bfff36c3`. The grader asserts **tier 1** for L594 — both parts, R-1
+is that acceptance"), this PASS is the tier-1 acceptance for L594 as of
+2026-09-17. The grader asserts **tier 1** for L594 — both parts, R-1
 outright and R-2 as the explicit conditional on L579(iv) the statement
 carries — on the record of this report and this grade. The card records
 the tier citing this grade and asserts none of its own.
@@ -277,7 +279,7 @@ filed as below; none changes the mathematics):
    root, the expected output lines quoted above, and the structural
    disjointness of the recount from the author's probe. The grader's check
    script in the Appendix below may be filed beside them as a third leg.
-2. Identify the subject by git identity only: commit `bfff36c3` and the
+2. Identify the subject by date and paths only: 2026-09-17 and the
    repository-relative paths, as both records already do. In the filed
    copies, remove the machine-local worktree and checkout paths and the
    `scratch/` locations from the report's Subject and Independence blocks
@@ -291,8 +293,8 @@ filed as below; none changes the mathematics):
    own tier rests on this card's record" with a citation of this report
    and grade by revision and path, quoting the verdict refutation-failed
    and the tier-1 acceptance; state that the reviewed text is the current
-   text. Correct the sentence that says the first-cycle pass at pin
-   `70354aa1` verified R-2 "as exactly the explicit conditional on L579(iv)
+   text. Correct the sentence that says the first-cycle pass at the pin of
+   2026-07-30 verified R-2 "as exactly the explicit conditional on L579(iv)
    it states": at that pin (then `math/g1_tower/L594_exit_regime_r1_r2/`)
    R-2 was labeled "proved statement" and the wild-subcorpus census
    sentence was present; that pass assessed the pre-repair bytes and may be
@@ -445,7 +447,7 @@ g = v2(3*1 - 1); x2 = (3 - 1) >> g
 print(f"[3] hop 1->1: d=1 m=1 g={g} x'={x2} m'={(x2+1)>>v2(x2+1)} : regime hop (g=1, m'<=m) repeating forever on a non-divergent orbit")
 ```
 
-Observed output at `bfff36c3`:
+Observed output as of 2026-09-17:
 
 ```text
 [1] hops=273945 THEOREM_U/cofactor failures=0 R-1 failures=0

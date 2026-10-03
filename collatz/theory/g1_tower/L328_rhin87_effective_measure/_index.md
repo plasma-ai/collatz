@@ -187,7 +187,7 @@ threshold value, its interval, and the safe rounding direction
 53/100 > log2(1/ln 2). Tier 1, citing the grade of the independent
 refutation-charge whole-claim review retained under
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]]:
-at subject revision a9fa24a6a the reviewer (fresh-context session,
+as of 2026-09-18 the reviewer (fresh-context session,
 Claude Fable 5.1; `report.md`) attacked the transcription of Rhin's
 (7) against the held primary's p. 160 and the pinned Wu page, the
 H = p >= 2 hypothesis seam, the kappa bracket two-sidedly with its
@@ -217,10 +217,12 @@ measure in its clause (b), and its own graded acceptance (under
 `L376_no_u1_return_pw/evidence/verify/refutation_review/`)
 takes effect once this claim stands at tier 1, with no new review of
 L376. The reviewed text is the current mathematical text: the
-statement field, `_proof.md` and `evidence/main.py` are unchanged
-since the review's subject revision of 2026-09-17, and the filing of
-2026-09-18 changed this card's body, `evidence/_index.md` and the
-`evidence/verify/` pages only. Two companion pages the review read
+statement field and `evidence/main.py` are unchanged since the
+review's subject revision of 2026-09-17, `_proof.md` differs from it
+only by a separator line added below its heading on 2026-10-01 (no
+words changed; noted 2026-10-03), and the filing of 2026-09-18 changed
+this card's body, `evidence/_index.md` and the `evidence/verify/`
+pages only. Two companion pages the review read
 changed afterwards, outside the statement, the proof and
 `evidence/main.py`: on 2026-09-22 the Rhin proposition page's
 asymptotic companion (8) was corrected to the print's `H >= H_0` (the
@@ -247,13 +249,13 @@ stack every return-side kill is priced against]].
   triple-route L3 certification, both planted negative controls, and
   the consumption threshold (294.03, 294.05) by two unrelated routes.
 - [x] Tier 1: the record under
-  `evidence/verify/refutation_review/` -- subject revision
-  a9fa24a6a and paths, the fresh-context reviewer's report (verdict
-  refutation-failed) with its runnable check, and the separate
-  grader's grade (PASS, tier 1 asserted for the derivation from
-  Rhin's (7), the CF-control form and the consumption arithmetic
-  under its stated hypothesis) with its spot-check; filed before
-  L376, whose acceptance rides on this standing.
+  `evidence/verify/refutation_review/` -- the subject as of
+  2026-09-18 and paths, the fresh-context reviewer's report
+  (verdict refutation-failed) with its runnable check, and the
+  separate grader's grade (PASS, tier 1 asserted for the derivation
+  from Rhin's (7), the CF-control form and the consumption
+  arithmetic under its stated hypothesis) with its spot-check;
+  filed before L376, whose acceptance rides on this standing.
 - [ ] The grade's recommended, non-blocking wording repairs:
   "equivalent consumption interface" to "equivalent up to the
   constant" or "consequence form" (Finding 1), the "under the u=1

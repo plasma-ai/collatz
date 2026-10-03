@@ -18,8 +18,8 @@ Every decision uses only int and fractions.Fraction.  Decimal text is not used
 in a decision.  Each leg has a named mutation which must make that leg fail.
 """
 
-# Keeper copy of the batch harness leg (verify_l610.py, freeze pin
-# 837cce4d), adopted onto this card as evidence/verify/main.py. The leg is
+# Keeper copy of the batch harness leg (verify_l610.py, frozen on
+# 2026-07-30), adopted onto this card as evidence/verify/main.py. The leg is
 # self-contained (no repository paths, standard library only), runs from this
 # directory with python3, and needed no adaptation beyond this note; the
 # checks themselves are unedited.

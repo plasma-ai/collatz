@@ -17,10 +17,9 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1.
 - Report graded:
   `collatz/theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/report.md`
   (674 lines, read in full).
-- Subject: L594 at revision `bfff36c3`
-  (`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read from the read-only
-  checkout, a read-only worktree at that commit; the live
-  checkout's HEAD was the same commit at grading time, so the frozen and
+- Subject: L594 as of 2026-09-17, read from the read-only checkout, a
+  read-only worktree of the repository as it stood on that date; the
+  live checkout's HEAD was the same at grading time, so the frozen and
   live dependency readings coincide.
 - Review type: refutation-charge whole-claim review seeking tier 1 (L594 has
   no Lean declaration; this is not a fidelity audit).
@@ -38,11 +37,11 @@ under Independence below.
 
 ## Tier assertion
 
-Declined. No tier is asserted on this report. The claim card at `bfff36c3`
-carries `tier: 1` on its own prose record (the card itself says no report,
-independent legs or grader judgment are filed under its `evidence/verify/`);
-this grade neither confirms nor revokes that standing, which remains the
-owner's call.
+Declined. No tier is asserted on this report. The claim card as of
+2026-09-17 carries `tier: 1` on its own prose record (the card itself says
+no report, independent legs or grader judgment are filed under its
+`evidence/verify/`); this grade neither confirms nor revokes that standing,
+which remains the owner's call.
 
 ## (1) Contract check — all parts present
 
@@ -64,14 +63,15 @@ owner's call.
   item, and every named pattern carries an explicit disposition. The
   "verifier quotations" item is marked "not checked — disclosed rather than
   judged" with a reason (the quoting prose is outside the statement scope
-  and the quoted reports are not filed anywhere at `bfff36c3`); I accept
+  and the quoted reports are not filed anywhere as of 2026-09-17); I accept
   that as an explicit inapplicability mark, not silence.
 - (c) Weakest steps: three, re-derived. Present.
 - (d) Strongest attack: present, with the reason it failed.
 - (e) Dependencies: table with role, status/tier, load-bearing flag, and
   use-within-statement check; dependency reading named
-  (`collatz/standing.md` at `bfff36c3`, frozen = live); stale marks checked
-  (only L302, L303, neither cited); pending grades checked. Present.
+  (`collatz/standing.md` as of 2026-09-17, frozen = live); stale marks
+  checked (only L302, L303, neither cited); pending grades checked.
+  Present.
 - Numbered findings (six), verdict spelled in full, limitations,
   independence facts: present.
 - Reviewer's computational leg: reproduced in full in the report's appendix
@@ -132,7 +132,7 @@ make.
 ## (3) Mathematical check — nothing false found
 
 I did not take the verdict on trust. Checks performed against the frozen
-files at `bfff36c3`:
+files as of 2026-09-17:
 
 **Re-derivation of THEOREM U** (the setting). For x = 2^d·m − 1 with m odd:
 T(x) = 3·2^{d−1}·m − 1, so the depth drops by one per odd step; after d odd
@@ -154,7 +154,7 @@ instance for each orbit. Contradiction for divergent orbits; hence for a
 divergent orbit, for every N some hop n ≥ N lies outside the regime. This is
 "infinitely often" in the only reading the proof needs. Sound; the
 conditional's antecedent is L579(iv), which stands proved, tier 1, unmarked
-at `bfff36c3`.
+as of 2026-09-17.
 
 **R-2 witness bracket.** With g = 1 and 2^{d′−1} < 3^d < 2^{d′}
 (3^d is never a power of two): m′ = (3^d·m + 1)/2^{d′+1} < m/2 + 2^{−(d′+1)},
@@ -191,15 +191,15 @@ the reviewer quotes (Finding 5 stands); `depends_on` lists L428, which stands
 open with no tier, while the proof re-derives the cofactor law in one line
 and cites L428 only as machinery (Finding 3 stands; not an (e) citation).
 
-**Dependency reading at grading:** `collatz/standing.md` at `bfff36c3`
+**Dependency reading at grading:** `collatz/standing.md` as of 2026-09-17
 (frozen = live HEAD): L379 proved / 1; L577 proved / 1; L579 proved / 1;
 L29 proved / 1; L428 open, not consumed; L594 proved / 1 (card's own prose
 record). Stale marks only on L302 and L303. No pending grade visible.
 
 ## Conditions and path forward
 
-1. A fresh reviewer is required for any tier-1 acceptance of L594 at
-   `bfff36c3`. Its assignment should supply a frozen extraction of the
+1. A fresh reviewer is required for any tier-1 acceptance of L594 as of
+   2026-09-17. Its assignment should supply a frozen extraction of the
    `statement:` field, `_proof.md` and `evidence/` — not the whole card file
    — so the over-read cannot recur, as the contract's "read a frozen
    extraction" rule intends.
@@ -230,7 +230,7 @@ record). Stale marks only on L302 and L303. No pending grade visible.
 
 ## Grader's read set
 
-At `bfff36c3`: `wiki/verification.md` (whole); `wiki/anatomy.md` §Tiers;
+As of 2026-09-17: `wiki/verification.md` (whole); `wiki/anatomy.md` §Tiers;
 `collatz/theory/g1_tower/L594_exit_regime_r1_r2/_index.md`, `_proof.md`,
 `evidence/_index.md`, `evidence/main.py`, `evidence/bar_currency_witness.py`
 (whole), `evidence/exit_price_probe.py` (lines 1–20, 125–160, 260–340,

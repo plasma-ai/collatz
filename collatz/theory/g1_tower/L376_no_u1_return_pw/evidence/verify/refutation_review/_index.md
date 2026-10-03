@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L376 at subject
-  revision a9fa24a6a: the reviewer's report (verdict refutation-failed on
+  Independent refutation-charge whole-claim review of L376 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed on
   the whole statement, clause (b) noted as riding L328) and the separate
   grader's grade (PASS; the tier-1 acceptance once L328 stands at tier at
   least 1, in the order L328 then L376), both by fresh-context sessions
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:00:00Z
-updated: 2026-09-18T04:00:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review
@@ -34,7 +34,7 @@ with no stale mark, in the order L328 then L376, with filing conditions.
 
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/independent_check_output.txt|independent_check_output.txt]]: ...
 
-[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L376 at revision a9fa24a6a by a
+[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L376 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): LEMMA PW, LEMMA D and the
 theorem chain re-derived, the fenced measure confirmed on the whole fence
 q < q_217 by a convergents-plus-Legendre route, a counterexample search
@@ -44,9 +44,8 @@ refutation-failed, with clause (b) found load-bearing on L328 at tier 0.
 
 ***
 
-**Subject.** L376 at revision `a9fa24a6a`
-(`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read from a read-only worktree
-of that revision. Paths read:
+**Subject.** L376 as of 2026-09-18, read from a read-only worktree of the
+repository as it stood on that date. Paths read:
 `collatz/theory/g1_tower/L376_no_u1_return_pw/_index.md` (the `statement:`
 field on the shortcut map T, with its consequence sentences, is the subject;
 the whole card was displayed and the exposure is disclosed in the report),
@@ -88,7 +87,7 @@ whole statement at the moment L328 stands at tier at least 1 with no
 cards**, with no new review of L376 needed for that step, since the proof
 consumes exactly L328's statement field.
 
-**Dependency rows.** The report read `collatz/standing.md` at `a9fa24a6a`:
+**Dependency rows.** The report read `collatz/standing.md` as of 2026-09-18:
 L328 proved, tier 0, no stale mark, `depends_on: []`; L376 proved, tier 0.
 L328 is load-bearing for clause (b) and the clause-(b) half of the Benchmark
 sentence only; E >= 1, clause (a), the kappa-optimality sentence, the
@@ -142,7 +141,7 @@ one-edit scratch copies of the frozen `evidence/main.py` and are not filed.
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement, proof, coverage page and author evidence as written
-at `a9fa24a6a`, under the full report contract: restatement, checklist, three
+on 2026-09-18, under the full report contract: restatement, checklist, three
 re-derived weakest steps, the strongest attack (the fence between
 q_14 and q_217), the dependency reading; the computational legs are finite
 checks and searches supporting re-derived proofs, and the classical

@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L328 at subject
-  revision a9fa24a6a: the reviewer's report (verdict refutation-failed,
+  Independent refutation-charge whole-claim review of L328 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed,
   seven findings, none load-bearing) and the separate grader's grade
   (PASS, tier 1 asserted for the derivation from Rhin's Proposition (7),
   the CF-control form and the consumption arithmetic under its stated
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:15:00Z
-updated: 2026-09-18T04:15:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review
@@ -31,7 +31,7 @@ conditions.
 
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/indep_check.py|indep_check.py]]: ...
 
-[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L328 at revision a9fa24a6a by a
+[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L328 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): Rhin's Proposition (7) checked
 against the held primary and the pinned Wu page, the Case B seam to
 q = 2000, the kappa bracket two-sidedly, a convergent counterexample
@@ -41,9 +41,8 @@ refutation-failed, seven findings, none load-bearing.
 
 ***
 
-**Subject.** L328 at revision `a9fa24a6a`
-(`a9fa24a6a4db77c155acdac8bdca4b0df2d4e4dc`), read from a read-only
-checkout of that revision. The subject is the `statement:` field of
+**Subject.** L328 as of 2026-09-18, read from a read-only checkout of the
+repository as it stood on that date. The subject is the `statement:` field of
 `collatz/theory/g1_tower/L328_rhin87_effective_measure/_index.md` (status
 proved, tier 0, `depends_on: []`, no Lean declaration) with its exactness
 convention (x^(14.3) is the positive t with t^10 = x^143). Paths read: the
@@ -128,7 +127,7 @@ excluded category.
 from the frozen bytes and found none: the statement field, `_proof.md`,
 `evidence/main.py` and `evidence/_index.md` cite no claim id, and `L3`
 occurs only as notation for log2 3; `sources_and_sharpening.md` links
-library pages only. The subject's own row at `a9fa24a6a` read
+library pages only. The subject's own row as of 2026-09-18 read
 `| L328 | rhin87 effective measure | g1_tower | proved | 0 |  |`, and the
 live ledger read the same row, no stale mark, at grading and at this filing
 before the regeneration that follows it. The external premise, Rhin 1987
@@ -146,18 +145,17 @@ records the order from its side.
 
 **Reviewed bytes.** The statement field, `_proof.md`,
 `sources_and_sharpening.md`, `evidence/main.py` and the pinned page image
-are the reviewed bytes, unchanged since `a9fa24a6a`
-(`git diff a9fa24a6a HEAD -- collatz/theory/g1_tower/L328_rhin87_effective_measure`
-was empty before this filing). This filing changes the card's body (the
-Standing paragraph, the How-to-verify sentence naming the harness designs,
-and the Roadmap) and `evidence/_index.md`, and adds the `evidence/verify/`
-pages and this folder; no mathematical text changed. The grade's second
-condition is met on the card and `evidence/_index.md`; the sentence of the
-`evidence/main.py` docstring that the claim "has survived" two harness
-designs is a reviewed byte and stands unchanged, carried as an open Roadmap
-item on the card. The wording repairs the grade recommends (Findings 1, 2
-and 6) are not applied; the card's Standing carries Finding 1 as a body
-note.
+are the reviewed bytes, unchanged since 2026-09-18 (the L328 folder had no
+diff against its text of that date before this filing). This filing changes
+the card's body (the Standing paragraph, the How-to-verify sentence naming
+the harness designs, and the Roadmap) and `evidence/_index.md`, and adds
+the `evidence/verify/` pages and this folder; no mathematical text changed.
+The grade's second condition is met on the card and `evidence/_index.md`;
+the sentence of the `evidence/main.py` docstring that the claim "has
+survived" two harness designs is a reviewed byte and stands unchanged,
+carried as an open Roadmap item on the card. The wording repairs the grade
+recommends (Findings 1, 2 and 6) are not applied; the card's Standing
+carries Finding 1 as a body note.
 
 **Legs.** `indep_check.py` is the reviewer's independent check, filed from
 the report's "Independent check code" block unchanged: exact integer window
@@ -185,13 +183,13 @@ in the grade's section 3 and ends `ALL GRADER CHECKS PASS`. At this filing
 both ran from this folder under Python 3.13 and exited 0 (about 3 s and
 52 s). The author evidence, run from the repository root with
 `PYTHONPATH=.` in both modes, exited 0 with `ALL CHECKS PASS (11 checks)`
-at this filing, as at `a9fa24a6a`. The six planted controls the report
+at this filing, as on 2026-09-18. The six planted controls the report
 describes were one-edit scratch copies of the frozen `evidence/main.py`
 and are not filed; the report's A11 records the recipe and the exit codes.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`a9fa24a6a`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence as written on
+2026-09-18, under the full report contract: restatement, a checklist with
 every mode and pattern given a verdict, three re-derived weakest steps, the
 strongest attack, the dependency reading, and eleven attacks with runnable
 independent checks. Its PASS grade is the tier-1 acceptance for L328. It

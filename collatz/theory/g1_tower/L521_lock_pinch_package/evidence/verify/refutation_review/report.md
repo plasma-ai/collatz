@@ -2,7 +2,7 @@
 name: theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review/report
 title: 'L521 (the lock pinch) — refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L521 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L521 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): every clause restated and
   attacked -- the necessity witness re-simulated, the LP5 triple reproduced
   by a forward exact pd computation, (a) and (e) on random windows, the
@@ -25,17 +25,17 @@ updated: 2026-09-18T21:05:00Z
   fresh context; not the author; no prior contact with the claim; read only
   the frozen extraction, the two law pages and the shared `tools/` package
   (details under Independence).
-- **Frozen subject revision:** `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`; the read-only review
-  worktree resolves to it).
+- **Frozen subject:** the paths named below as of 2026-09-18 (the
+  read-only review worktree held the repository as it stood on that
+  date).
 - **Extraction folder:** a frozen extraction folder in scratch outside the
-  repository (not filed; the subject is `git show 4b32b39b7:<path>`),
-  holding exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `premises/L29_statement.md`,
+  repository (not filed; the subject is the text of the paths below as it
+  stood on 2026-09-18), holding exactly `statement.md`, `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`, `premises/L29_statement.md`,
   `premises/L63_statement.md`, `standing_rows.md`.
 - **Repository-relative paths, as the files name themselves:**
   - statement field of the L521 card — `statement.md` names only "L521
-    statement field (frozen at 4b32b39b7)"; the proof page's front matter
+    statement field (frozen on 2026-09-18)"; the proof page's front matter
     names its home `theory/g1_tower/L521_lock_pinch_package/_proof`, so the
     card is `collatz/theory/g1_tower/L521_lock_pinch_package/_index.md`
     (inferred from the sibling's name, not opened);
@@ -45,8 +45,7 @@ updated: 2026-09-18T21:05:00Z
   - premises — `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md`
     (statement field) and `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md`
     (statement field), paths as printed in `standing_rows.md`;
-  - standing rows — `collatz/standing.md` rows for L29 and L63 at
-    `4b32b39b7`.
+  - standing rows — `collatz/standing.md` rows for L29 and L63 as of 2026-09-18.
 - **Exact claim scope and convention:** the whole L521 statement field:
   setting sentence (T-map, windows `[s, s+N]`, `O`, `eta~_N`, `L3`), the two
   primitives LOCK and IDENTITY, clauses (a) anchored density floor, (b) dip
@@ -77,7 +76,8 @@ updated: 2026-09-18T21:05:00Z
   `mut_lp5_firstpd.py`. Rerun: `python3 attacks.py` (about 6 s, standard
   library only); mutants run with the author's rerun line
   (`PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 <mutant> --quick`,
-  `<worktree>` the read-only worktree at `4b32b39b7`).
+  `<worktree>` the read-only worktree of the repository as it stood on
+  2026-09-18).
 - **Author evidence rerun:** from the extraction's `evidence/` folder,
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py --quick`
   (`<worktree>` as above) exits 0, "ALL CHECKS PASS (9 checks)"; full mode
@@ -324,7 +324,7 @@ certificate `3^{250 + 1280} <= 2^{2500}`, first 20 steps odd, orbit reaches
 
 The proof cites exactly two claims, both declared in `depends_on`:
 
-| claim | consumed clause | use | standing at 4b32b39b7 (standing_rows.md) |
+| claim | consumed clause | use | standing on 2026-09-18 (standing_rows.md) |
 |---|---|---|---|
 | L29 | (i) DICHOTOMY (the statement writes "L29(1)") | load-bearing in (b): unbounded implies tends to infinity and pairwise distinct values, transferred from C to T as in (c)1 | proved, tier 1, no stale mark |
 | L63 | (ii) UNCONDITIONAL PACKING CAP | load-bearing in (b) Route 1: `eta~_N = O(log N)` on divergent orbits, transferred as in (c)1 | proved, tier 1, no stale mark |
@@ -336,9 +336,9 @@ state: L29(i) is used for positive-integer starts only; L63(ii) is used
 with the hypothesis (pairwise distinct odd values) that L29(i) supplies.
 Both premises are stated for the charter map `C` while the claim is about
 `T`; the transfer is re-derived above and is elementary. No undeclared
-claim is cited. Dependency reading used: the frozen `standing_rows.md` at
-`4b32b39b7`; I could not consult the live ledger (outside the read set),
-so the grader should confirm both rows are unchanged at filing.
+claim is cited. Dependency reading used: the frozen `standing_rows.md` as
+of 2026-09-18; I could not consult the live ledger (outside the read
+set), so the grader should confirm both rows are unchanged at filing.
 
 ## Attacks run
 
@@ -464,10 +464,8 @@ so the grader should confirm both rows are unchanged at filing.
 
 ## Dependency standing read
 
-- L29 — `| L29 | divergence dichotomy | wall | proved | 1 | |` at
-  `4b32b39b7`: tier 1, no stale mark. Consumed: (i).
-- L63 — `| L63 | quantified drift floor | wall | proved | 1 | |` at
-  `4b32b39b7`: tier 1, no stale mark. Consumed: (ii).
+- L29 — `| L29 | divergence dichotomy | wall | proved | 1 | |` as of 2026-09-18: tier 1, no stale mark. Consumed: (i).
+- L63 — `| L63 | quantified drift floor | wall | proved | 1 | |` as of 2026-09-18: tier 1, no stale mark. Consumed: (ii).
 
 Both load-bearing citations stand at tier 1 in the frozen rows. The live
 ledger was outside the read set (limitation below).
@@ -495,7 +493,7 @@ sentence (finding 3) is a proof-presentation defect that does not affect
 - The card's repository-relative path is inferred from the proof page's
   own front-matter name; the card was not opened (by assignment).
 - The live claim ledger was not consulted; dependency standing is read
-  from the frozen `standing_rows.md` at `4b32b39b7` only.
+  from the frozen `standing_rows.md` as of 2026-09-18 only.
 - No divergent orbit exists to sample; (b)'s finiteness is checked by
   proof and by the explicit constants, not by data. The evidence's LP4 is
   data on convergent and engineered prefixes.
@@ -513,13 +511,13 @@ sentence (finding 3) is a proof-presentation defect that does not affect
   its history or any review of it; it was given only this assignment.
 - Material allowed and actually read: the seven files of the frozen
   extraction folder; `wiki/verification.md` (whole) and `wiki/anatomy.md`
-  section "Tiers" in the read-only worktree at `4b32b39b7`;
-  `tools/__init__.py` and `tools/core/harness.py` for the imported
-  `Checker` and `evidence_parser`. Nothing else in the tree was opened and
-  no search was run over it.
-- The frozen subject stayed unchanged: the worktree resolves to
-  `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`, and the extraction files
-  identify themselves as frozen at `4b32b39b7`.
+  section "Tiers" in the read-only worktree of the repository as it stood
+  on 2026-09-18; `tools/__init__.py` and `tools/core/harness.py` for the
+  imported `Checker` and `evidence_parser`. Nothing else in the tree was
+  opened and no search was run over it.
+- The frozen subject stayed unchanged: the worktree held the
+  repository as it stood on 2026-09-18, and the extraction files
+  identify themselves as frozen on that date.
 - No messages were received or sent during the review; no delegation;
   no excluded communication or search exposure occurred. The only
   external text that reached the reviewer was the commissioning

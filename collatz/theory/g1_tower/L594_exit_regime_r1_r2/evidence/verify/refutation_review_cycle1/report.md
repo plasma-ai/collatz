@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle1/report
 title: L594 whole-claim review (refutation charge)
-desc: "First-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1): fifteen attacks on R-1, R-2 and the census clause, a direct-anchor recount and planted controls; verdict refutation-failed, with a disclosed over-read of the card body beyond the statement."
+desc: "First-cycle refutation-charge whole-claim review of L594 as of 2026-09-17 by a fresh-context session (Claude Fable 5.1): fifteen attacks on R-1, R-2 and the census clause, a direct-anchor recount and planted controls; verdict refutation-failed, with a disclosed over-read of the card body beyond the statement."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -19,12 +19,10 @@ Verdict section for the exact scope.
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Independence facts are in
   the Independence section below; one exposure is disclosed there.
-- Frozen subject revision: `bfff36c3` (full
-  `bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`), read from a read-only
-  worktree at that commit. The live
-  checkout had the same HEAD at review
-  time, so the frozen ledger and the live ledger coincide for the dependency
-  reading below.
+- Frozen subject: the paths named below as of 2026-09-17, read from a
+  read-only worktree of the repository as it stood on that date. The live
+  checkout had the same HEAD at review time, so the frozen ledger and the
+  live ledger coincide for the dependency reading below.
 - Claim scope: the whole `statement:` field of
   `collatz/theory/g1_tower/L594_exit_regime_r1_r2/_index.md` — part R-1
   (cofactor vacuity at g = 1, with the census sentence), part R-2
@@ -73,7 +71,7 @@ Verdict section for the exact scope.
   `evidence/` folder (copied because `main.py` writes `output/` beside
   itself and the worktree was read-only for this review); the reviewer's
   own leg is the script reproduced in full in the appendix. Rerun
-  instructions: from the claim's `evidence/` directory at `bfff36c3`,
+  instructions: from the claim's `evidence/` directory as of 2026-09-17,
   `python3 main.py` (exit 0 expected; the run here took 18.4 s wall on
   Python 3.13.12, arm64). The reviewer's leg: save the appendix script as
   `independent_recount.py` anywhere and run `python3 independent_recount.py`
@@ -419,11 +417,12 @@ liveness of the cofactor check and the count gate.
 
 ## (e) Dependencies
 
-Dependency reading: `collatz/standing.md` at `bfff36c3`, which is also the
-live HEAD of the main checkout at review time (frozen = live). The only
-"(stale)" marks in that file are on L302 and L303, neither cited here.
+Dependency reading: `collatz/standing.md` as of 2026-09-17, which is also
+the live HEAD of the main checkout at review time (frozen = live). The
+only "(stale)" marks in that file are on L302 and L303, neither cited
+here.
 
-| Premise | Role in L594 | Status / tier at bfff36c3 | Load-bearing? | Used beyond its statement? |
+| Premise | Role in L594 | Status / tier as of 2026-09-17 | Load-bearing? | Used beyond its statement? |
 | --- | --- | --- | --- | --- |
 | L379 | THEOREM U, the per-hop identity (setting; R-1 derivation; R-2 bracket) | proved / 1 | yes | no — only the hop identity; its dagger and cycle theorems are not used. Its closing fence sentence is discussed in Finding 5; L577(D) carries the identity on every positive orbit and it is re-derived in attack 2. |
 | L577 | Anchor vocabulary; (D) the stream is THEOREM U's stream; anchors infinite | proved / 1 | yes (setting) | no |
@@ -440,7 +439,7 @@ was visible in the standing table, so no prospective reading is needed.
 
 ## Verdict
 
-**refutation-failed.** The statement of L594 at `bfff36c3` survives the
+**refutation-failed.** The statement of L594 as of 2026-09-17 survives the
 attacks above: R-1 is a one-line consequence of the hop identity; R-2 is a
 valid composition whose single external input is L579(iv), stated as its
 explicit hypothesis and standing at tier 1; the census sentence reproduces
@@ -481,14 +480,13 @@ in the Subject block, with the one disclosed over-read of the subject card's
 non-statement prose; no research pages, roadmaps, other reviews, grades, or
 other claims' `evidence/verify/` read; no broad tree search; no messages sent
 or received; no delegation; no edits under the worktree or the live
-checkout; the frozen commit `bfff36c3` resolved throughout and its paths were
-what was read.
+checkout; the frozen tree of 2026-09-17 is what was read throughout.
 
 ## Appendix: reviewer's independent recount (exact text as run)
 
 ```python
 #!/usr/bin/env python3
-"""Reviewer's independent leg for L594 (fresh-context review at bfff36c3).
+"""Reviewer's independent leg for L594 (fresh-context review of 2026-09-17).
 
 Route: the direct anchor recurrence.  Starting from the first anchor of each
 seed's positive T-orbit, iterate (d, m) -> (g, d', m') by exact integer

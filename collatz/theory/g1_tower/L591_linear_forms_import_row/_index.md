@@ -422,10 +422,9 @@ cited sources, consumed as published; the evidence checks transcribed
 constants, specialization algebra, exact finite witnesses, and negative
 controls only. The independent quantifier-by-quantifier fidelity audit
 against the frozen shelf has run — a fresh-context adversarial pass charged
-to refute, reading only bytes at pin
-`70354aa19b6aa4987e52373e1a79f5f6dce4df49`: every displayed hypothesis,
-factor, and branch condition of (A.1)/(B.2)/(C.1) was checked against
-rendered source pages, and the three imports, their specializations, all
+to refute, reading only bytes at the pin of 2026-07-30: every displayed
+hypothesis, factor, and branch condition of (A.1)/(B.2)/(C.1) was checked
+against rendered source pages, and the three imports, their specializations, all
 three consumer interfaces, and both annotations of record survived. The one
 refuted surface was the former degenerate-ledger item-5 consequence (an infinite
 affine family at a fixed `c = 0` type — false: cancellation forces

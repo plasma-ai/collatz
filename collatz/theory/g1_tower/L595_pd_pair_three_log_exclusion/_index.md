@@ -136,7 +136,7 @@ Proved, tier 0 — author-recorded, at rung Conditional: the `u ≠ 1` face is
 conditional on the archimedean three-log import (L591, interface C1/(I.1));
 the `u = 1` face runs on L328 (tier 1) and is import-free. An independent
 fresh-context adversarial pass, charged to refute and reading only
-bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, verified every
+bytes at the pin of 2026-07-30, verified every
 C1/Matveev hypothesis under the actual instantiation, certified the δ*(M)
 crossing on a disjoint exact-rational route
 (δ*(1) = 35,951,313,184,772, δ*(3) = 259,805,692,301,158,
@@ -149,10 +149,11 @@ carries the surviving qualitative corollary only, with the inversion
 recorded as owed work below. Tier stays 0 on this row's own gate — the
 `u ≠ 1` face rides the L591 import at rung Conditional and no booking
 is asserted here; of the consumed L577/L578/L579 rows L577 and L579 read
-tier 1 in the live ledger (L579 on the retained review of its card at
-subject 0633fa431; at 44a692135 it read tier 0), while L578 reads tier 0
-for want of a retained record of its own (at a9fa24a6a it read tier 1).
-The statement records its rung honestly; nothing here promotes.
+tier 1 in the live ledger (L579 on the retained review of its card as of
+2026-09-18T03:50:30Z; as of 2026-09-18T05:42:56Z it read tier 0), while
+L578 reads tier 0 for want of a retained record of its own (as of
+2026-09-18T00:26:09Z it read tier 1). The statement records its rung
+honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
 

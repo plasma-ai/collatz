@@ -3,11 +3,12 @@ name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation
 title: Author-node grade of the L577 review (void)
 desc: |
   The author's node's commissioning and grade page for the review pinned
-  at 3b0c8dd0, copied from git history, reduced on filing and recorded as
-  VOID: the node that wrote this page authored L577 and commissioned the
-  reviewer, so its "L577 PASSED" is not a distinct grade. Kept because it
-  records the rows of the commissioned batch, the freeze pin and the
-  tripwire the reviewer was given. Names replaced by roles.
+  on 2026-07-30T09:20:52Z, copied from git history, reduced on filing and
+  recorded as VOID: the node that wrote this page authored L577 and
+  commissioned the reviewer, so its "L577 PASSED" is not a distinct
+  grade. Kept because it records the rows of the commissioned batch, the
+  freeze pin and the tripwire the reviewer was given. Names replaced by
+  roles.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
@@ -19,10 +20,10 @@ updated: 2026-09-18T00:36:14Z
 ***
 
 **Provenance.** Copied from
-`cb89e6c3f:.fractal/<the author's node>/memory/verify_docket_4.md`, the author's
-node's own commissioning and grade page (dated 2026-07-30 in its front matter)
-for the review at subject revision
-`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`. What the file is: the author's
+`.fractal/<the author's node>/memory/verify_docket_4.md` as it stood on
+2026-07-30T13:34:40Z, the author's node's own commissioning and grade page
+(dated 2026-07-30 in its front matter) for the review of the subject as of
+2026-07-30T09:20:52Z. What the file is: the author's
 node's grade of the reviewer's report -- "L577 PASSED/refutation-failed" --
 recorded here as **void**: the node that wrote it authored L577 and commissioned
 the reviewer, so it is neither a distinct grader nor a non-author, and it grades
@@ -45,11 +46,10 @@ nothing and are not copied.
 **Status: RETURNED (verdicts: L577 PASSED/refutation-failed;
 L578/L579/L580/L428 refuted-as-stated on evidence/card-surface defects with
 the mathematics surviving; L594 tier gate does NOT clear). Commissioned: the
-reviewer's node, freeze pin `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` (a
-mid-iteration freeze).** Commissioning routes through `wiki/nodes/verify.md`;
-the reviewer performs bounded service, never solve-work, and was deployed
-blind (no inherited context) with its scope limited to the mathematical
-corpus.
+reviewer's node, frozen on 2026-07-30T09:20:52Z (a mid-iteration freeze).**
+Commissioning routes through `wiki/nodes/verify.md`; the reviewer performs
+bounded service, never solve-work, and was deployed blind (no inherited
+context) with its scope limited to the mathematical corpus.
 
 ## Why this batch, and what hangs on it
 

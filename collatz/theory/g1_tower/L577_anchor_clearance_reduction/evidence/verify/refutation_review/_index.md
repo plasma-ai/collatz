@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review
 desc: |
-  The retained record of L577's independent verification at subject
-  revision 3b0c8dd0, from git history: the reviewer's report on the
+  The retained record of L577's independent verification as of
+  2026-07-30T09:20:52Z, from git history: the reviewer's report on the
   five-row batch (L577 first; verdict refutation-failed, no tier asserted)
   with its disjoint L577 leg and run sheet, the parent node's non-author
   grader's countersign as the grade (ASSERTED), the author's node's own
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review
@@ -20,11 +20,12 @@ updated: 2026-09-19T01:07:53Z
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|..]]
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/author_node_grade|author_node_grade]]: The author's node's commissioning and grade page for the review pinned
-at 3b0c8dd0, copied from git history, reduced on filing and recorded as
-VOID: the node that wrote this page authored L577 and commissioned the
-reviewer, so its "L577 PASSED" is not a distinct grade. Kept because it
-records the rows of the commissioned batch, the freeze pin and the
-tripwire the reviewer was given. Names replaced by roles.
+on 2026-07-30T09:20:52Z, copied from git history, reduced on filing and
+recorded as VOID: the node that wrote this page authored L577 and
+commissioned the reviewer, so its "L577 PASSED" is not a distinct
+grade. Kept because it records the rows of the commissioned batch, the
+freeze pin and the tripwire the reviewer was given. Names replaced by
+roles.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/countersign|countersign]]: The countersign of the L577 booking (proved, tier 0 to tier 1) by the
 parent node's non-author grader, an excerpt copied from git history:
@@ -35,43 +36,44 @@ the pin, and naming the non-author cure. The operative grade of the
 record. Names replaced by roles.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/harness_readme|harness_readme]]: The reviewer's run sheet for the five structurally disjoint legs of the
-batch pinned at 3b0c8dd0, copied from git history and reduced on filing:
-the rerun of the filed L577 leg from this folder, the flags of the four
-other legs, why each route shares no primitive with the author's, the
-table of discriminating inputs, and the frozen author reruns. Only the
-L577 leg is filed beside it. Node name replaced by a role.
+batch pinned on 2026-07-30T09:20:52Z, copied from git history and
+reduced on filing: the rerun of the filed L577 leg from this folder, the
+flags of the four other legs, why each route shares no primitive with
+the author's, the table of discriminating inputs, and the frozen author
+reruns. Only the L577 leg is filed beside it. Node name replaced by a
+role.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/l577_disjoint.py|l577_disjoint.py]]: ...
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/pre_repair_report|pre_repair_report]]: The earlier reviewer's report on the pre-repair batch pinned at
-a5e5451d, copied from git history and reduced on filing as context for
-the retained keeper harness beside this folder: L577 as then stated was
-refuted-as-stated (seed 27, anchor 18: a hop that resets and carries
-at once), the anchor formulas, hop identity and tending equivalence
-survived, and the repaired statement consumed those findings. Warrants
-nothing for the current row. Node names replaced by roles.
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/pre_repair_report|pre_repair_report]]: The earlier reviewer's report on the pre-repair batch pinned on
+2026-07-29T17:54:13Z, copied from git history and reduced on filing as
+context for the retained keeper harness beside this folder: L577 as
+then stated was refuted-as-stated (seed 27, anchor 18: a hop that
+resets and carries at once), the anchor formulas, hop identity and
+tending equivalence survived, and the repaired statement consumed those
+findings. Warrants nothing for the current row. Node names replaced by
+roles.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/read_set_ruling|read_set_ruling]]: Materiality ruling by a separately spawned fresh-context grader (Claude
-Fable 5.1) on the read-set exposure in the filed L577 review at
-3b0c8dd0: the reviewer received the whole card and card tree and the
-four sibling cards under the whole-card batch commission then in force;
-the content test made part by part against the exposed standing,
-roadmap and evidence-page text; ruling IMMATERIAL, the acceptance
-standing on the record with the exposure recorded as an independence
-fact.
+Fable 5.1) on the read-set exposure in the filed L577 review of
+2026-07-30T09:20:52Z: the reviewer received the whole card and card
+tree and the four sibling cards under the whole-card batch commission
+then in force; the content test made part by part against the exposed
+standing, roadmap and evidence-page text; ruling IMMATERIAL, the
+acceptance standing on the record with the exposure recorded as an
+independence fact.
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/report|report]]: The reviewer's report on the five-row batch pinned at 3b0c8dd0
-(L577 first, then L578, L579, L580, L428), copied from git history and
-reduced on filing: the L577 parts (a)-(e) and verdict refutation-failed
-("asserts no tier"), the verdict words of the four rows that followed
-(each refuted-as-stated), the independence record and the batch
-ordering. Node names replaced by roles.
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/report|report]]: The reviewer's report on the five-row batch pinned on
+2026-07-30T09:20:52Z (L577 first, then L578, L579, L580, L428), copied
+from git history and reduced on filing: the L577 parts (a)-(e) and
+verdict refutation-failed ("asserts no tier"), the verdict words of the
+four rows that followed (each refuted-as-stated), the independence
+record and the batch ordering. Node names replaced by roles.
 
 ***
 
-**Subject.** L577 at revision `3b0c8dd0`
-(`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, which resolves on main), read
-by the reviewer from a `git archive` extraction of that commit and never
+**Subject.** L577 as of 2026-07-30T09:20:52Z, read by the reviewer from a
+`git archive` extraction of the tree as it stood on that date and never
 from a working tree. Paths reviewed, rooted as the report roots them at the
 pin, when the corpus lived under `math/`:
 `math/g1_tower/L577_anchor_clearance_reduction/` -- `_index.md` (the whole
@@ -164,22 +166,23 @@ the record of what was read. The ruling is filed as `read_set_ruling.md`
 beside this page.
 
 **Dependency rows at filing** (the report's part (e), read from the author
-branch's `math/lemmas.md` at `4baa7f02`). `depends_on` is `[L527]`. L527 is
-open and is cited for its definitions and the two kernel-held facts of its
-Lean modules (`d3_isGreatest` in `Statement.lean`, `exists_isPd_iterate_ge`
-in `Proof.lean`), which the reviewer checked are proved in the frozen Lean
-modules independently of the open kill; the report classifies this as quoted
-definitional material, not a premise. L379 is cited to identify (D)'s hop
-identity as THEOREM U; the report re-derives the hop directly in part (c) and
-records L379 as identification, adding that its live row then read proved,
-tier 1 "even if that identification is classified as premise consumption".
-L378, L381 and L428 occur only in the no-freshness and cofactor scope note;
-L528 and L529 are targets. In the live ledger today L527 and L428 are open and
-L378, L379 and L381 read tier 0 (L379 lowered for want of a retained record of
-its own; at the pin it read tier 1). Under the report's classification, which
-the countersign accepted, no load-bearing premise reads tier 0; under the
-alternative reading the report also priced -- the L379 citation as
-consumption -- that row would now fail (e). The card's Standing records both.
+branch's `math/lemmas.md` as of 2026-07-30T09:41:33Z). `depends_on` is
+`[L527]`. L527 is open and is cited for its definitions and the two
+kernel-held facts of its Lean modules (`d3_isGreatest` in `Statement.lean`,
+`exists_isPd_iterate_ge` in `Proof.lean`), which the reviewer checked are
+proved in the frozen Lean modules independently of the open kill; the report
+classifies this as quoted definitional material, not a premise. L379 is cited
+to identify (D)'s hop identity as THEOREM U; the report re-derives the hop
+directly in part (c) and records L379 as identification, adding that its live
+row then read proved, tier 1 "even if that identification is classified as
+premise consumption". L378, L381 and L428 occur only in the no-freshness and
+cofactor scope note; L528 and L529 are targets. In the live ledger today L527
+and L428 are open and L378, L379 and L381 read tier 0 (L379 lowered for want
+of a retained record of its own; at the pin it read tier 1). Under the
+report's classification, which the countersign accepted, no load-bearing
+premise reads tier 0; under the alternative reading the report also priced --
+the L379 citation as consumption -- that row would now fail (e). The card's
+Standing records both.
 
 **Reviewed bytes.** The `statement:` field is byte-identical to the pin.
 `_proof.md` differs from the reviewed text only in three `theory/` path

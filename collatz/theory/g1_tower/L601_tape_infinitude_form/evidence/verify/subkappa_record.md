@@ -21,11 +21,10 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Standing: reviewer verdict filed; not graded; no tier asserted.** An
-isolated fresh-context reviewer filed this verdict at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
-on it, so it stands at reviewer-filed standing only — never as an
-accepted grade. No tier move; the L601 row stands as the ledger states
-it.
+isolated fresh-context reviewer filed this verdict on 2026-08-01; no
+grading iteration ran on it, so it stands at reviewer-filed standing
+only — never as an accepted grade. No tier move; the L601 row stands
+as the ledger states it.
 
 **Verdict as filed: refuted-as-stated**, on these surfaces:
 

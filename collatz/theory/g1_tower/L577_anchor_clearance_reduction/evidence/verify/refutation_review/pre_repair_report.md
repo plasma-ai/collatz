@@ -1,29 +1,30 @@
 ---
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/pre_repair_report
-title: Pre-repair review report at a5e5451d
+title: Pre-repair review report of 2026-07-29T17:54:13Z
 desc: |
-  The earlier reviewer's report on the pre-repair batch pinned at
-  a5e5451d, copied from git history and reduced on filing as context for
-  the retained keeper harness beside this folder: L577 as then stated was
-  refuted-as-stated (seed 27, anchor 18: a hop that resets and carries
-  at once), the anchor formulas, hop identity and tending equivalence
-  survived, and the repaired statement consumed those findings. Warrants
-  nothing for the current row. Node names replaced by roles.
+  The earlier reviewer's report on the pre-repair batch pinned on
+  2026-07-29T17:54:13Z, copied from git history and reduced on filing as
+  context for the retained keeper harness beside this folder: L577 as
+  then stated was refuted-as-stated (seed 27, anchor 18: a hop that
+  resets and carries at once), the anchor formulas, hop identity and
+  tending equivalence survived, and the repaired statement consumed those
+  findings. Warrants nothing for the current row. Node names replaced by
+  roles.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
 updated: 2026-09-18T00:36:14Z
 ---
 
-# Pre-repair review report at a5e5451d
+# Pre-repair review report of 2026-07-29T17:54:13Z
 
 ***
 
 **Provenance.** Copied from
-`472e3ddaa:.fractal/<the pre-repair reviewer's node>/REPORT.md` (deleted
-from the tree at c38df5acb with the other runtime records). What the file is:
-the report of the earlier fresh-context pass on the PRE-repair batch at subject
-revision `a5e5451d0d6605183beb2ce10b43ca6afa5ae0de` -- L577 as then stated,
+`.fractal/<the pre-repair reviewer's node>/REPORT.md` as it stood on
+2026-07-29T20:19:55Z (deleted from the tree on 2026-09-05 with the other runtime
+records). What the file is: the report of the earlier fresh-context pass on the
+PRE-repair batch as of 2026-07-29T17:54:13Z -- L577 as then stated,
 **refuted-as-stated** on the exclusive carry/reset clause (seed 27, anchor 18),
 with (A), (B), (D), (E) and the inclusive recursion surviving. It is filed as
 context only: the keeper harness it delivered is the `main.py` and `README.md`
@@ -32,9 +33,9 @@ carries is the subject of `report.md`, not of this file. A verdict on an earlier
 statement warrants nothing for the current row. The other four rows' sections
 are reduced to their headings and verdict words. Names of nodes are replaced by
 roles in angle brackets: `<the pre-repair reviewer's node>` stands for the node
-whose committed surface is the `.fractal/` estate at `472e3ddaa` (bracketed in
-the source path above as well), and `<the author's node>` for the branch the
-report calls the frozen artifact branch. Reduced on filing per
+whose committed surface is the `.fractal/` estate as of 2026-07-29T20:19:55Z
+(bracketed in the source path above as well), and `<the author's node>` for the
+branch the report calls the frozen artifact branch. Reduced on filing per
 wiki/verification.md: bookkeeping, message identifiers, launch commands and run
 logs removed; the reviewed subject, attacks, findings, verdict and independence
 facts are unchanged.
@@ -47,7 +48,7 @@ facts are unchanged.
 
 - **Vehicle:** `<the pre-repair reviewer's node>`, the reviewer.
 - **Frozen artifact branch:** `<the author's node>`.
-- **Pinned commit:** `a5e5451d0d6605183beb2ce10b43ca6afa5ae0de`.
+- **Pinned state:** the repository as it stood on 2026-07-29T17:54:13Z.
 - **Adjudication paths read from `git archive` at the pin:**
   - `math/g1_tower/L577_anchor_clearance_reduction/_index.md`
   - `math/g1_tower/L577_anchor_clearance_reduction/_proof.md`
@@ -99,17 +100,15 @@ facts are unchanged.
   clean”; `MERGE_HEAD` was absent; and
   `git log --merges <the author's node>..HEAD` printed no merge commit. Later
   untracked entries are this verifier's own seed/report surface.
-- `git merge-base HEAD <the author's node>` printed
-  `a5e5451d0d6605183beb2ce10b43ca6afa5ae0de`, identical to the hash
-  recorded at the start of the review.
-- `git cat-file -t a5e5451d0d6605183beb2ce10b43ca6afa5ae0de`
-  printed `commit`.
-- The artifact was extracted by
-  `git archive a5e5451d0d6605183beb2ce10b43ca6afa5ae0de | tar -x`,
-  and the fresh post-extraction listings printed the rooted L577, L578, L579,
-  and L428-repair directories. SHA-256 values were printed for the frozen
-  verifier charter and the adjudicated cards. The working-tree copies of
-  `math/` were not used for adjudication.
+- `git merge-base HEAD <the author's node>` printed the pin,
+  identical to the id recorded at the start of the review.
+- `git cat-file -t` on the pin printed `commit`.
+- The artifact was extracted by `git archive` of the tree as it stood on
+  2026-07-29T17:54:13Z (`... | tar -x`), and the fresh post-extraction
+  listings printed the rooted L577, L578, L579, and L428-repair directories.
+  SHA-256 values were printed for the frozen verifier charter and the
+  adjudicated cards. The working-tree copies of `math/` were not used for
+  adjudication.
 - Passive inbox listings were empty at the start of the review and again at
   filing. No message arrived, and no inbox body was opened.
 - The message feed had no subscriptions at either check. None existed or was
@@ -343,8 +342,8 @@ did not refute (A), (B), (D), or (E); they did refute the exclusive clause in
 ## L577 (e) Dependencies
 
 The dependency read was repeated at verdict filing from the committed bytes
-of the author's node's branch. The author's node's head then printed
-`3ec9fe34b2b56ee0f835951dd44ffe1f04e273ed`.
+of the author's node's branch. The author's node's head then resolved to
+its state of 2026-07-29T18:14:21Z.
 
 | Row | Live ledger reading | Classification for L577 |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review
 desc: |
-  The retained record of L611's independent post-repair verification at
-  73184abac, from git history: the reviewer's report on the five-row batch
+  The retained record of L611's independent post-repair verification as of
+  2026-07-30, from git history: the reviewer's report on the five-row batch
   (L611 third; verdict refutation-failed) with its disjoint L611 leg, run
   sheet and inputs, and the separately spawned grader's grade (PASS, tier
   1 under five refiling conditions, met here); the author's node's earlier
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:20:00Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review
@@ -37,39 +37,38 @@ spawned fresh-context session (Claude Fable 5.1): contract and independence
 checks of the report recovered from git history, the grader's own
 re-derivation of the ESS transcription, the carrier seam and the B_W
 substitution against the held sources, reruns of the reviewer's leg and of
-the author evidence at the pin and at a9fa24a6a; grade PASS, tier 1
+the author evidence at the pin and as of 2026-09-18; grade PASS, tier 1
 asserted, in force under five refiling conditions.
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/harness_readme|harness_readme]]: The reviewer's run sheet for the structurally disjoint legs of the
-post-repair batch pinned at 73184abac, copied from git history and reduced
+post-repair batch pinned on 2026-07-30, copied from git history and reduced
 on filing: the rerun of the filed L611 leg from this folder, the flags of the
 other legs, why each route shares no primitive with the author's, and the
 named failing inputs of every mutation. Only the L611 leg is filed beside
 it. Node name replaced by a role.
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/read_set_ruling|read_set_ruling]]: Materiality ruling by a separately spawned fresh-context grader (Claude
-Fable 5.1) on the read-set exposure in the filed L611 review at
-73184abac: the commission named the whole card and evidence tree under
-the contract then in force, so the reviewer received the card's tier-0
-booking, its Current standing with the pre-repair verdict and the
-author's fidelity attestation, Roadmap, How to verify and a sibling
-verdict; content test part by part; ruling IMMATERIAL.
+Fable 5.1) on the read-set exposure in the filed L611 review of
+2026-07-30T23:11:06Z: the commission named the whole card and evidence
+tree under the contract then in force, so the reviewer received the
+card's tier-0 booking, its Current standing with the pre-repair verdict
+and the author's fidelity attestation, Roadmap, How to verify and a
+sibling verdict; content test part by part; ruling IMMATERIAL.
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/report|report]]: The reviewer's report on the five-row post-repair batch pinned at
-73184abac (L591, L610, L611, L612, L613; L611 third), copied from git
-history and reduced on filing: the Header and Independence sections, the
-L611 parts (a)-(e) and verdict refutation-failed, the verdict words of the
-four other rows (each refuted-as-stated) and the batch ordering. Node and
-branch names replaced by roles.
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/report|report]]: The reviewer's report on the five-row post-repair batch pinned on
+2026-07-30T23:11:06Z (L591, L610, L611, L612, L613; L611 third), copied
+from git history and reduced on filing: the Header and Independence
+sections, the L611 parts (a)-(e) and verdict refutation-failed, the
+verdict words of the four other rows (each refuted-as-stated) and the
+batch ordering. Node and branch names replaced by roles.
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review/verify_l611_repair.py|verify_l611_repair.py]]: ...
 
 ***
 
-**Subject.** L611 at revision `73184abac`
-(`73184abac139bc17170eb233fae1fc499986b086`, which resolves on main), read by
-the reviewer from a `git archive` extraction of that commit and never from a
-working tree. Paths reviewed, rooted as the report roots them at the pin,
+**Subject.** L611 as of 2026-07-30T23:11:06Z, read by the reviewer from a
+`git archive` extraction of the tree as it stood on that date and never from
+a working tree. Paths reviewed, rooted as the report roots them at the pin,
 when the corpus lived under `math/`:
 `math/g1_tower/L611_ess_uniform_count_import_row/_index.md` (the whole
 `statement:` field, with the card notes the report treats as claim surfaces)
@@ -104,62 +103,65 @@ against the four checklist patterns `wiki/verification.md` added afterward,
 re-derived the ESS transcription, the carrier seam, the Evertse--Győry
 scope and the `B_W` substitution against the held sources, reran the
 reviewer's leg with reconstructed inputs and the author evidence at the pin
-and at `a9fa24a6a`, and graded the report **PASS**, asserting **tier 1**
-under the tier law: "This is a refutation-charge whole-claim review whose
-L611 verdict is refutation-failed, spelled in full, and whose report meets
-the contract". The acceptance is in force under the grade's five conditions,
-all met at this filing: (1) the record refiled here with commit-and-path
-provenance; (2) the reviewer's vehicle label and the signal identifiers
-replaced by roles and plain facts; (3) the leg made runnable by mechanical
-path maintenance, with the exit codes recorded below; (4) the card's
-standing prose reconciled -- a tier-1 opening, the Roadmap item closed, the
-How-to-verify sentence updated, the reviewed text and the statement's
-byte-identity stated, the evidence driver's later reduction stated, the
-report cited by git identity; (5) reviewer and grader recorded on the card
-by role, and by model where disclosed. Two earlier acts on the same report
-exist. The author's node graded it itself and booked the row `proved`,
-tier 1 (`879fe71bb:.fractal/<the author's node>/memory/verify_docket_7.md`,
-its L611 line; the page is not copied here); the node that wrote that page
-authored L611 and commissioned the reviewer, so it is neither a distinct
-grader nor a non-author, and that grade is **void**. The parent node's
-non-author grader, the parent of the author's node, countersigned that
-booking (`3feb4bdb5:.fractal/<the parent node>/memory/audits.md`, lines
-1700-1711, filed as `countersign.md`): **COUNTERSIGNED, tier-1 booking
+and as of 2026-09-18T00:26:09Z, and graded the report **PASS**, asserting
+**tier 1** under the tier law: "This is a refutation-charge whole-claim
+review whose L611 verdict is refutation-failed, spelled in full, and whose
+report meets the contract". The acceptance is in force under the grade's
+five conditions, all met at this filing: (1) the record refiled here with
+date-and-path provenance; (2) the reviewer's vehicle label and the signal
+identifiers replaced by roles and plain facts; (3) the leg made runnable by
+mechanical path maintenance, with the exit codes recorded below; (4) the
+card's standing prose reconciled -- a tier-1 opening, the Roadmap item
+closed, the How-to-verify sentence updated, the reviewed text and the
+statement's byte-identity stated, the evidence driver's later reduction
+stated, the report cited by git identity; (5) reviewer and grader recorded
+on the card by role, and by model where disclosed. Two earlier acts on the
+same report exist. The author's node graded it itself and booked the row
+`proved`, tier 1 (`.fractal/<the author's node>/memory/verify_docket_7.md`
+as it stood on 2026-07-31T03:09:18Z, its L611 line; the page is not copied
+here); the node that wrote that page authored L611 and commissioned the
+reviewer, so it is neither a distinct grader nor a non-author, and that
+grade is **void**. The parent node's non-author grader, the parent of the
+author's node, countersigned that booking
+(`.fractal/<the parent node>/memory/audits.md` as it stood on 2026-08-01,
+lines 1700-1711, filed as `countersign.md`): **COUNTERSIGNED, tier-1 booking
 upheld**, after walking the ESS transcription, the Evertse--Győry reading
 and the `B_W` arithmetic against the published sources; that grader did not
 author L611, did not commission the reviewer and did not write the report,
 so the countersign is a non-author confirmation of the booking, and it is
 retained as the earlier one. The row read tier 1 on that booking and that
-countersign through `a9fa24a6a`, was lowered to tier 0 at `d27d5376c` for
-want of a retained record, and returns to tier 1 at this filing on
-`grade.md`, the operative grade of this record. The card records the tier
-citing that grade and asserts none of its own.
+countersign through 2026-09-18T00:26:09Z, was lowered to tier 0 on
+2026-09-18T01:58:31Z for want of a retained record, and returns to tier 1 at
+this filing on `grade.md`, the operative grade of this record. The card
+records the tier citing that grade and asserts none of its own.
 
 **Independence.** From the report's Header and Independence sections: the
 review ran as a distinct assignment on its own node, reading the subject
 only from a `git archive` extraction of the pin; the merge-base with the
-author's branch moved from the pin to the reviewer's own seed commit
-`feb09986`, whose sole parent is the pin and whose diff touches only the
-reviewer's node directory (disclosed as a benign deviation; the grader
-checked the commit); no merge, pull or upstream integration was performed;
-two late auto-wired subscriptions were removed before any feed read; inbox
-metadata printed zero at every check and no inbox body or feed was opened;
-signals were outbound only. The read set was the five pinned rows' cards,
-proofs and evidence trees, the pinned ledger, the two earlier reports the
-assignment named (reading the pre-repair refutation is the second-cycle
-exception the contract allows) and the three published PDFs. The source
-identifies the reviewer by a vehicle label; the filed copies replace it by
-the role. The grader read the repository read-only at `a9fa24a6a` and the
-review materials from git history, and edited nothing.
+author's branch moved from the pin to the reviewer's own seed commit of
+2026-07-30T23:14:47Z, whose sole parent is the pin and whose diff touches
+only the reviewer's node directory (disclosed as a benign deviation; the
+grader checked the commit); no merge, pull or upstream integration was
+performed; two late auto-wired subscriptions were removed before any feed
+read; inbox metadata printed zero at every check and no inbox body or feed
+was opened; signals were outbound only. The read set was the five pinned
+rows' cards, proofs and evidence trees, the pinned ledger, the two earlier
+reports the assignment named (reading the pre-repair refutation is the
+second-cycle exception the contract allows) and the three published PDFs.
+The source identifies the reviewer by a vehicle label; the filed copies
+replace it by the role. The grader read the repository read-only as of
+2026-09-18T00:26:09Z and the review materials from git history, and edited
+nothing.
 
-**Read-set exposure.** The commission named the whole card at `73184abac` and
-its complete `evidence/` tree as the subject, under the contract in force at
-the pin (`73184abac:wiki/nodes/verify.md`), which made the claim page itself
-the artifact and had the card's own Current standing and Roadmap carry its
-standing; so the reviewer received, beyond the `statement:` field and the
-body notes the report treats as claim surfaces, the card's front-matter
-`tier: 0`, its Current standing (the pre-repair refuted-as-stated verdict at
-freeze pin `837cce4d` with its one quoted defect and its quoted "those
+**Read-set exposure.** The commission named the whole card as of
+2026-07-30T23:11:06Z and its complete `evidence/` tree as the subject, under
+the contract in force at the pin (`wiki/nodes/verify.md` as it stood on
+2026-07-30T23:11:06Z), which made the claim page itself the artifact and had
+the card's own Current standing and Roadmap carry its standing; so the
+reviewer received, beyond the `statement:` field and the body notes the
+report treats as claim surfaces, the card's front-matter `tier: 0`, its
+Current standing (the pre-repair refuted-as-stated verdict at the freeze of
+2026-07-30T13:22:29Z with its one quoted defect and its quoted "those
 survived the stated attacks" sentence, the note that the refutation was
 graded and accepted in the commissioning chain, the adoption of that pass's
 keeper harness, "the row stays proved, tier 0, as repaired", the pooled
@@ -200,22 +202,24 @@ exposure is recorded here as an independence fact. The ruling is filed as
 The report's part (e): the three theorems are published sources, not ledger
 rows; L591 is a discipline comparison only; L580 and L5 occur only in
 contextual notes; no external or batch-internal premise exists. The live
-ledger at this filing (`collatz/standing.md` at `0633fa431`) reads L611
-itself `proved`, tier 0, no stale mark -- the row this filing raises to
-tier 1; the grade read it `proved`, tier 1 at `a9fa24a6a`. No row's tier
-gates the acceptance, so no filing order was needed.
+ledger at this filing (`collatz/standing.md` as of 2026-09-18T03:50:30Z)
+reads L611 itself `proved`, tier 0, no stale mark -- the row this filing
+raises to tier 1; the grade read it `proved`, tier 1 as of
+2026-09-18T00:26:09Z. No row's tier gates the acceptance, so no filing
+order was needed.
 
 **Reviewed bytes.** The `statement:` field is byte-identical to the pin
-(`git show 73184abac:math/g1_tower/L611_ess_uniform_count_import_row/_index.md`).
-The rest of the folder differs from the pin: the card's prose changed (the
-source pins became library-card links; the Standing and Roadmap record the
-passes and this record; the How-to-verify sentence is reconciled);
-`evidence/main.py` was reduced from nine checks to seven when its digest
-checks moved to the library cards' provenance lines, with
-`evidence/assets/SHA256SUMS` and the cached `evidence/results.json` removed;
-`evidence/verify/main.py` differs in one comment word; the `_index.md`
-pages beside them carry later prose and path maintenance. The reviewer's
-leg passes on the pinned card and on the card at this filing (below).
+(`math/g1_tower/L611_ess_uniform_count_import_row/_index.md` as it stood on
+2026-07-30T23:11:06Z). The rest of the folder differs from the pin: the
+card's prose changed (the source pins became library-card links; the
+Standing and Roadmap record the passes and this record; the How-to-verify
+sentence is reconciled); `evidence/main.py` was reduced from nine checks to
+seven when its digest checks moved to the library cards' provenance lines,
+with `evidence/assets/SHA256SUMS` and the cached `evidence/results.json`
+removed; `evidence/verify/main.py` differs in one comment word; the
+`_index.md` pages beside them carry later prose and path maintenance. The
+reviewer's leg passes on the pinned card and on the card at this filing
+(below).
 
 **Legs.** `verify_l611_repair.py` is the reviewer's structurally disjoint
 leg: digest authentication of the three PDFs, a semantic read of
@@ -249,7 +253,7 @@ python3 collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verif
 | Run | Result | Exit |
 | --- | --- | --- |
 | green, the card at this filing | `checks: 9/9`, `RESULT PASS` | 0 |
-| green, `--card` the card at `73184abac` (`git show` to a scratch file) | `checks: 9/9`, `RESULT PASS` | 0 |
+| green, `--card` the card as it stood on 2026-07-30T23:11:06Z (copied to a scratch file; the text of that date is not retained) | `checks: 9/9`, `RESULT PASS` | 0 |
 | `--mutation seam-hidden` | 8/9, `repaired_card_discloses_carrier_seam` FAIL | 1 |
 | `--mutation rank-off-by-one` | 8/9, `B1_specialization` FAIL (value 595077871104, `rank_plus_one=3`) | 1 |
 | `--mutation carry-sign` | 8/9, `standing_boundary_family_normalization` FAIL, `first_failure=2^64-1` | 1 |
@@ -262,10 +266,10 @@ advertised counts (`checks: 9/9`, its three mutations red); it is not this
 record's leg.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the repaired row as it stood at `73184abac`: parts (a)-(e), the
-sixteen checklist items in force at the pin one by one (the four patterns
-added later were checked by the grader and found not to bite), three
-re-derived weakest steps (source transcription and seam; the
+review of the repaired row as it stood on 2026-07-30T23:11:06Z: parts
+(a)-(e), the sixteen checklist items in force at the pin one by one (the
+four patterns added later were checked by the grader and found not to
+bite), three re-derived weakest steps (source transcription and seam; the
 specialization and its monotonicity in the rank parameter; the count-only
 scope), the strongest attack, the premises read. The imported theorems
 themselves are consumed as published and are proved neither by the review
@@ -278,9 +282,9 @@ and the parent node's non-author grader's countersign of that booking
 (`countersign.md`) is a grading act, not a review cycle. No second
 independent cycle exists.
 
-**Filing edits.** `report.md` and `harness_readme.md` are `git show` copies
-of their sources at `c5073f17c` with wiki front matter and a provenance
-block at the top, reduced on filing per `wiki/verification.md`:
+**Filing edits.** `report.md` and `harness_readme.md` are copies of their
+sources as they stood on 2026-07-31T00:58:48Z with wiki front matter and a
+provenance block at the top, reduced on filing per `wiki/verification.md`:
 bookkeeping, subscription and signal identifiers, runtime folder names,
 launch commands into runtime folders, the spare-row hand-up and the digest
 of a temporary ledger snapshot removed, with any fact they carried kept in
@@ -290,14 +294,14 @@ roles in angle brackets; the harness's name for the reviewer replaced by
 the role. The reviewed subject, attacks, findings, verdicts and independence
 facts are unchanged. `grade.md` is the grader's text with front matter
 prepended and, inside the text, the node directory names under `.fractal/`
-in its six commit-and-path citations bracketed as the same roles, which the
+in its six date-and-path citations bracketed as the same roles, which the
 reference lint requires; nothing else changed. `countersign.md` is the
 excerpt its provenance names (lines 1700-1711 of the parent node's audit
-page at `3feb4bdb5`) with front matter and a provenance block, the author's
-node's name replaced by its role, a time-of-work phrase and the closing
-sentence deferring L594's countersign removed. In the leg, only the
+page as of 2026-08-01) with front matter and a provenance block, the
+author's node's name replaced by its role, a time-of-work phrase and the
+closing sentence deferring L594's countersign removed. In the leg, only the
 provenance block and the default input paths changed. Each provenance block
-cites its source by commit and path, with the node's directory name
-bracketed as its role, so no node estate is named; the commit is the
-citation. Reviewer and grader are identified by role, and by model where
+cites its source by path and the UTC date of its text, with the node's
+directory name bracketed as its role, so no node estate is named. Reviewer
+and grader are identified by role, and by model where
 the record stamps one.

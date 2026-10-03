@@ -21,8 +21,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 A batch isolated fresh-context reviewer audited L600's frozen
-evidence surface at commit
-`aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
+evidence surface as it stood on 2026-08-01 and filed
 **refuted-as-stated on the evidence gate alone**; the grade was
 accepted:
 
@@ -41,9 +40,9 @@ The batch instruments are adopted beside this record:
 `audit_surfaces.py` (the aggregator-gating audit that demonstrated the
 defect) and `mutation_matrix.py` (one external computed-result
 mutation for every remaining named leaf). Both take `--frozen-root`, a
-directory holding the pre-repair evidence extracted from the pin
-(`git archive aca633b3f2da7d2e677e98f97ccf10bf3372f157 -- <the frozen
-surface paths> | tar -x`); they reproduce the pinned defect and go red
+directory holding the pre-repair evidence extracted from the pin (a
+`git archive` of the frozen surface paths as they stood on 2026-08-01,
+extracted with `tar -x`); they reproduce the pinned defect and go red
 once the gate is repaired — against the live tree that red is the
 repair's firing control. Independent mathematical reproductions of the
 card's surviving parts stand beside this record

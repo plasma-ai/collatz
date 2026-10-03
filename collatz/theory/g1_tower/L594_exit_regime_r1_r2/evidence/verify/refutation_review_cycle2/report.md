@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_cycle2/report
 title: L594 — second independent cycle, refutation charge
-desc: "Second-cycle refutation-charge whole-claim review of L594 at revision bfff36c3 by a fresh-context session (Claude Fable 5.1) on a tightened read set: THEOREM U and R-1 re-derived, R-2's bracket and tail argument, the census recounted along the 3n+1 map, four planted controls; verdict refutation-failed."
+desc: "Second-cycle refutation-charge whole-claim review of L594 as of 2026-09-17 by a fresh-context session (Claude Fable 5.1) on a tightened read set: THEOREM U and R-1 re-derived, R-2's bracket and tail argument, the census recounted along the 3n+1 map, four planted controls; verdict refutation-failed."
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
@@ -19,11 +19,11 @@ updated: 2026-09-17T20:45:00Z
   first-cycle report, every grade, every research page and the L594 card body
   were excluded and not read; the frozen subject was read from a read-only
   worktree at the pinned commit.
-- **Frozen subject:** commit `bfff36c3` (`bfff36c3bffca05fbbd2ce2c3a55be927619ebd1`),
-  a read-only worktree at the commit, `git status` clean.
-  The live checkout is at the same commit;
-  `git diff bfff36c3 HEAD -- collatz/standing.md collatz/theory/g1_tower/L594_exit_regime_r1_r2`
-  is empty, so the dependency reading below is both the frozen and the live one.
+- **Frozen subject:** the paths named below as of 2026-09-17, read in a
+  read-only worktree of the repository as it stood on that date, `git
+  status` clean. The live checkout was at the same tree, with no diff on
+  `collatz/standing.md` or the L594 folder, so the dependency reading below
+  is both the frozen and the live one.
 - **Repository-relative paths read, with depth:**
   - `wiki/verification.md` — whole page.
   - `wiki/anatomy.md` — lines 280–322 (section "Tiers") only; a heading list
@@ -311,9 +311,9 @@ No attack produced a defect in the statement or the proof.
 
 ## (e) Dependencies
 
-Dependency reading: `collatz/standing.md` at `bfff36c3`, which is also the
-live checkout at filing (no diff). Stale marks render as "proved (stale)" in
-the status column; none of the rows below carries one.
+Dependency reading: `collatz/standing.md` as of 2026-09-17, which is also
+the live checkout at filing (no diff). Stale marks render as "proved
+(stale)" in the status column; none of the rows below carries one.
 
 | id | how L594 uses it | status | tier | verdict |
 | --- | --- | --- | --- | --- |
@@ -438,7 +438,7 @@ under planted defects.
 Fresh-context session, Claude Fable 5.1, given only the assignment and the
 read set listed above; no authorship, collaboration or prior review of L594
 or its premises; no communication received during the review; subject
-frozen at `bfff36c3` and verified unchanged in the worktree and the live
+frozen on 2026-09-17 and verified unchanged in the worktree and the live
 checkout; one incidental grep exposure and one assignment gap disclosed
 under Independence.
 

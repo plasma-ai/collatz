@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:55:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence
@@ -23,8 +23,8 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/_index|verify/]]: Independent verification records for L594 at subject revision
-bfff36c3: refutation_review_cycle1/ is the first fresh-context
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/_index|verify/]]: Independent verification records for L594 as of 2026-09-17:
+refutation_review_cycle1/ is the first fresh-context
 review, a focused record carrying no tier (grade WITHHELD on an
 isolation boundary); refutation_review_cycle2/ is the second,
 on a tightened read set, with verdict refutation-failed, grade PASS

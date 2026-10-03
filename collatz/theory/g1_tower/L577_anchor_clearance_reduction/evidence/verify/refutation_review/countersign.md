@@ -20,15 +20,15 @@ updated: 2026-09-18T00:36:14Z
 ***
 
 **Provenance.** Lines 1473-1512 of
-`3feb4bdb5:.fractal/<the parent node>/memory/audits.md` (the parent node's
-audit page; the excerpt is the addendum headed "the L577 countersign", ending
-at its "What it licenses" paragraph; the page's fingerprint and command lines
-that follow are not part of the countersign and are not copied). What the file
-is: the countersign of the L577 booking by the parent node's non-author grader
--- that grader did not author L577, did not commission the reviewer, and did
-not write the report; it is the parent of the author's node. The model is the
-one the record stamps. The countersign judged the reviewer's report at subject
-revision `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` and asserted the tier the
+`.fractal/<the parent node>/memory/audits.md` as it stood on 2026-08-01 (the
+parent node's audit page; the excerpt is the addendum headed "the L577
+countersign", ending at its "What it licenses" paragraph; the page's
+fingerprint and command lines that follow are not part of the countersign and
+are not copied). What the file is: the countersign of the L577 booking by the
+parent node's non-author grader -- that grader did not author L577, did not
+commission the reviewer, and did not write the report; it is the parent of the
+author's node. The model is the one the record stamps. The countersign judged
+the reviewer's report as of 2026-07-30 and asserted the tier the
 card now carries; it is the operative grade of this record, and the
 author's node's own grade (`author_node_grade.md`) is void. Names of nodes are
 replaced by roles: "the author's node" for the node that authored L577 and
@@ -51,7 +51,7 @@ The grading chain stands as recorded. Legs, each executed by that grader:
 
 1. The commissioned batch identified from the reports themselves, not from
    the commissioning message: the author's node's commissioned batch was
-   carried out by the reviewer's node (pin `3b0c8dd0…27e6`, five rows), the
+   carried out by the reviewer's node (the pin of 2026-07-30, five rows), the
    REGRADE of the repaired L577 after the pre-repair reviewer's node refuted the
    pre-repair card as-stated (the reset/carry tie at seed 27, anchor 18 —
    the exclusive dichotomy clause); the repaired card states the inclusive

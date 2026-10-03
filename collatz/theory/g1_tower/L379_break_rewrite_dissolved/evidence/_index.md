@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:21:43Z
-updated: 2026-09-18T06:10:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved/evidence
@@ -20,8 +20,8 @@ updated: 2026-09-18T06:10:00Z
 [[theory/g1_tower/L379_break_rewrite_dissolved/evidence/main.py|main.py]]: ...
 
 [[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/_index|verify/]]: Independent verification records for L379: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision a9fa24a6a -- the reviewer's report (verdict refutation-failed on
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed on
 the whole statement) with its runnable legs and planted controls, the
 first grade (WITHHELD on dependency standing alone) and the regrade
 (PASS; the tier-1 acceptance in the order L328, L376, L379) with its

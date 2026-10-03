@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # Provenance: copied whole from
-# c26b4d87c:.fractal/<the reviewer's node>/harness/l577_disjoint.py,
-# the reviewer's structurally disjoint L577 leg at subject revision
-# 3b0c8dd015a468cb76a32bcfa4713e108c2b27e6; unchanged apart from this block.
+# .fractal/<the reviewer's node>/harness/l577_disjoint.py as it stood on
+# 2026-07-30T11:32:19Z (a runtime record no longer in the tree), the
+# reviewer's structurally disjoint L577 leg on the subject as of
+# 2026-07-30T09:20:52Z; unchanged apart from this block.
 # Rerun from the repository root with the recorded flags:
 #   python3 collatz/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review/l577_disjoint.py \
 #     --seed-limit 500 --hop-cap 20000 --abstract-depth-cap 4 \

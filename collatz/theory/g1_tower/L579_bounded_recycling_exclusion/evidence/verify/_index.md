@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-18T08:43:14Z
+updated: 2026-10-03T01:43:10Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify
@@ -27,22 +27,22 @@ asymptotic.
 
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L579 at 0633fa431 from
-a frozen extraction: the reviewer's report (refutation-failed) with five
-exact-arithmetic attack scripts and the separate grader's grade (WITHHELD
-on part (e) alone, with a conversion condition to tier 1), by
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L579 as of 2026-09-18
+from a frozen extraction: the reviewer's report (refutation-failed) with
+five exact-arithmetic attack scripts and the separate grader's grade
+(WITHHELD on part (e) alone, with a conversion condition to tier 1), by
 fresh-context sessions named by role and model, and a second grader's
 ruling that the read-set exposure was immaterial; the condition met at
-this landing in the order L29, L379, L579; the record L579's tier 1 cites.
+landing in the order L29, L379, L579; the record L579's tier 1 cites.
 
 ***
 
 Two things are retained here. `refutation_review/` is the record
 of standing: the graded fresh-context refutation-charge review of the whole
-statement, proof and evidence as they stood at `0633fa431` (verdict
+statement, proof and evidence as they stood on 2026-09-18 (verdict
 refutation-failed; grade WITHHELD on part (e) alone, with a conversion
 condition met at this landing in the order L29, L379, L579), whose filing
-page names the subject revision and paths, quotes the verdict and the
+page names the subject by date and paths, quotes the verdict and the
 grade, identifies the reviewer and the grader by role and model, records
 the dependency rows as read at review, at grading and at filing, gives the
 rerun line of each of the five scripts, and discloses the filing edits; the

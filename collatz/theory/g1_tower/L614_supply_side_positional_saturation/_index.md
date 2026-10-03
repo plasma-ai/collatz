@@ -247,8 +247,8 @@ the strategy — a 2-adic word satisfying every necessary condition, so that
 only integrality is missing — is the classical Z_2 shift obstruction the
 Bernstein–Lagarias conjugacy already carries. The prior-art
 sweep (Steiner / Simons–de Weger) remains owed. The statement's gloss
-"L379, tier 1" records the standing L379 held until 5155ab64 lowered
-it; L379 has since returned to tier 1 on the record filed under its
+"L379, tier 1" records the standing L379 held until it was lowered on
+2026-09-17; L379 has since returned to tier 1 on the record filed under its
 `evidence/verify/refutation_review/`.
 
 ## Known consumers

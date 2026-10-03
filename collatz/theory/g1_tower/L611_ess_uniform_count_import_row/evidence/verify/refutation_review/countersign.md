@@ -20,25 +20,24 @@ updated: 2026-09-18T04:20:00Z
 ***
 
 **Provenance.** Lines 1700-1711 of
-`3feb4bdb5:.fractal/<the parent node>/memory/audits.md` (the parent node's
-audit page; the excerpt is the second item under the heading "Countersigns
-booked at this seat", appended after the page's section 1.17; the page is
-identical at `69a4ef381`, and both commits are ancestors of main). What the
-file is: the countersign by the parent node's non-author grader of the
-author's node's booking of L611 at `proved`, tier 1 on the post-repair report
-(`report.md`). That booking is recorded at
-`879fe71bb:.fractal/<the author's node>/memory/verify_docket_7.md` and is void
-as a grade, because the node that made it authored L611 and commissioned the
-reviewer. That grader did not author L611, did not commission the reviewer and
-did not write the report; it is the parent of the author's node, so the
-countersign is a non-author confirmation of the booking. The item carries no
-stamp of its own; the section it was appended to is stamped
-Claude Fable 5 (`claude-fable-5`). The countersign is retained as the earlier
-non-author confirmation; the operative grade of this record is `grade.md`, by
-the separately spawned grader, on which the card's tier rests. Names of nodes
-are replaced by roles: "the author's node" for the node that authored L611,
-commissioned the review and booked the tier. Reduced on filing per
-wiki/verification.md: a time-of-work phrase after "published record" is
+`.fractal/<the parent node>/memory/audits.md` as it stood on 2026-08-01 (the
+parent node's audit page; the excerpt is the second item under the heading
+"Countersigns booked at this seat", appended after the page's section 1.17;
+the page was still identical on 2026-09-05). What the file is: the countersign
+by the parent node's non-author grader of the author's node's booking of L611
+at `proved`, tier 1 on the post-repair report (`report.md`). That booking is
+recorded at `.fractal/<the author's node>/memory/verify_docket_7.md` as it
+stood on 2026-07-31 and is void as a grade, because the node that made it
+authored L611 and commissioned the reviewer. That grader did not author L611,
+did not commission the reviewer and did not write the report; it is the parent
+of the author's node, so the countersign is a non-author confirmation of the
+booking. The item carries no stamp of its own; the section it was appended to
+is stamped Claude Fable 5 (`claude-fable-5`). The countersign is retained as
+the earlier non-author confirmation; the operative grade of this record is
+`grade.md`, by the separately spawned grader, on which the card's tier rests.
+Names of nodes are replaced by roles: "the author's node" for the node that
+authored L611, commissioned the review and booked the tier. Reduced on filing
+per wiki/verification.md: a time-of-work phrase after "published record" is
 removed, and the closing sentence deferring L594's countersign to a later
 batch is scheduling bookkeeping and is not copied -- the countersign covers
 L611 only. The checks, findings and verdict are unchanged.

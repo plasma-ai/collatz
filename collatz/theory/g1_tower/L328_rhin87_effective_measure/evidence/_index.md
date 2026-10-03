@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:28:19Z
-updated: 2026-09-18T04:15:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure/evidence
@@ -21,8 +21,8 @@ updated: 2026-09-18T04:15:00Z
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/main.py|main.py]]: ...
 
 [[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/_index|verify/]]: Independent verification records for L328: refutation_review/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision a9fa24a6a -- the reviewer's report (verdict refutation-failed,
+holds the fresh-context refutation-charge whole-claim review as of
+2026-09-18 -- the reviewer's report (verdict refutation-failed,
 seven findings, none load-bearing) with its runnable check, and the
 separate grader's grade (PASS, tier 1 asserted for the derivation from
 Rhin's Proposition (7), the CF-control form and the consumption

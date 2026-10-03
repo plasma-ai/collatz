@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent reviewer leg for L376 (fresh-context review at a9fa24a6a).
+"""Independent reviewer leg for L376 (fresh-context review of 2026-09-18).
 
 Route differs structurally from evidence/main.py:
   * log2(3) is bracketed with the stdlib decimal module (correctly rounded

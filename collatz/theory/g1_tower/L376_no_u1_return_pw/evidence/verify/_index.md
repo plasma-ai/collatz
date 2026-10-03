@@ -2,8 +2,8 @@
 name: theory/g1_tower/L376_no_u1_return_pw/evidence/verify
 desc: |
   Independent verification records for L376: refutation_review/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision a9fa24a6a -- the reviewer's report (verdict refutation-failed on
+  holds the fresh-context refutation-charge whole-claim review as of
+  2026-09-18 -- the reviewer's report (verdict refutation-failed on
   the whole statement) with its runnable leg, and the separate grader's
   grade (PASS; the tier-1 acceptance in force once L328 stands at tier at
   least 1, in the order L328 then L376) with its spot check -- the record
@@ -11,15 +11,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:00:00Z
-updated: 2026-09-18T04:00:00Z
+updated: 2026-10-03T01:41:48Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw/evidence/verify
 
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/_index|..]]
 
-[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L376 at subject
-revision a9fa24a6a: the reviewer's report (verdict refutation-failed on
+[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L376 as of
+2026-09-18: the reviewer's report (verdict refutation-failed on
 the whole statement, clause (b) noted as riding L328) and the separate
 grader's grade (PASS; the tier-1 acceptance once L328 stands at tier at
 least 1, in the order L328 then L376), both by fresh-context sessions
@@ -30,7 +30,7 @@ check and both recorded outputs; the record L376's tier 1 cites.
 
 The verification lane for L376. `refutation_review/` is the
 record of the graded fresh-context review of the whole statement and proof
-as they stood at `a9fa24a6a`; its filing page names the subject revision and
+as they stood on 2026-09-18; its filing page names the subject by date and
 paths, quotes the verdict and the grade, identifies the reviewer and the
 grader by role and model, records the dependency rows as the report read
 them and as the live ledger reads them at filing, gives the rerun line of
