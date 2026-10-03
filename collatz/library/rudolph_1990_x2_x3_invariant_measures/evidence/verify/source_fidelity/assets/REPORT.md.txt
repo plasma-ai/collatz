@@ -1,10 +1,9 @@
 # Frozen Rudolph source-fidelity examination
 
 **Reviewer:** an isolated fresh-context reviewer (model gpt-6-astra).
-**Subject:** commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
-`d171f031f7c235b7330dc8dcd179c8854989bbb9`.
-**Delivery status:** **COMPLETE_WITH_FINDINGS**. This is a completed focused
-source-attribution comparison, not proof verification or a mathematical verdict.
+**Subject:** the paths named below as of 2026-09-14. **Delivery status:**
+**COMPLETE_WITH_FINDINGS**. This is a completed focused source-attribution
+comparison, not proof verification or a mathematical verdict.
 
 The exact reviewed account paths are:
 
@@ -245,14 +244,15 @@ selected-page images and text aids are not retained.
 `PRIMARY_READ_RECORD.json` records actual tools/commands and coverage.
 `SOURCE_MAP.md` supplies the witnesses and classifications.
 
-To reproduce the compared subject from an ordinary clone containing the pin,
-read only the three named blobs and held PDF with `git cat-file blob
-COMMIT:PATH`; compare their modes and blob identifiers against
-`INPUT_IDENTITIES.json`. Process the named whole consumer blob opaquely
-and copy only bytes [12013,12792), comparing the resulting raw 779 bytes before
-reading. The retained snapshots supply the same inputs without requiring
-private branches or operational records. The input identity file gives the
-exact paths; the whole consumer body is not retained in this review package.
+To reproduce the compared subject, read only the three named pages and the
+held PDF as they stood on 2026-09-14 (the reviewed commit is not in this
+repository's history; the retained snapshots hold that text); compare their
+modes against `INPUT_IDENTITIES.json`. Process the named whole consumer blob
+opaquely and copy only bytes [12013,12792), comparing the resulting raw 779
+bytes before reading. The retained snapshots supply the same inputs without
+requiring private branches or operational records. The input identity file
+gives the exact paths; the whole consumer body is not retained in this review
+package.
 
 For primary access, the recorded Poppler tools are `pdftoppm`, `pdftotext` and
 `pdfinfo`, observed version 26.07.0. The read record gives the actual argv used.

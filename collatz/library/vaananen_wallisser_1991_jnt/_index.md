@@ -63,10 +63,8 @@ lists the article in Elsevier's open archive, and Crossref records an
 Elsevier open-access user-license URL for the version of record; both are
 metadata, not a verified license. Held as
 [vaananen_wallisser_1991_jnt.pdf](vaananen_wallisser_1991_jnt.pdf):
-451,212 bytes, SHA-256
-`9593c15f359627f2f30c96153e8f0a90ae3e57da5472c7388d264bcf0fa4342c`. The
-ramp lead records having read a twelve-page copy it calls
-Internet-Archive-preserved; whether that copy is this file was not
+451,212 bytes. The ramp lead records having read a twelve-page copy it
+calls Internet-Archive-preserved; whether that copy is this file was not
 checked (the lead records no hash).
 
 ## Digest and reading status

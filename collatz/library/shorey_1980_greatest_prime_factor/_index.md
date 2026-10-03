@@ -41,8 +41,7 @@ landscape PDF pages with two printed pages each: PDF page 1 carries page 20
 and PDF page 3 carries pages 24–25, so the article is complete. The scan has no
 text layer, so everything must be read on the page images. Held as
 [shorey_1980_greatest_prime_factor.pdf](shorey_1980_greatest_prime_factor.pdf):
-231,254 bytes, SHA-256
-`241f281ae0d746c6601ac8bdee87e555a7ad499dc1521b37303a9e58e047770c`.
+231,254 bytes.
 
 ## Digest and reading status
 

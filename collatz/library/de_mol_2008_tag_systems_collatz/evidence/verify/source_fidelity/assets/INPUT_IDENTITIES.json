@@ -1,8 +1,7 @@
 {
   "kind": "INPUT_IDENTITIES",
   "stage": "FINAL_INPUT_IDENTITIES; completed focused source-fidelity classification",
-  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
-  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "subject_date": "2026-09-14",
   "selected_pdf_pages_1_based": [
     1,
     2,
@@ -15,19 +14,16 @@
     {
       "path": "collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
       "git_mode": "100644",
-      "git_blob_sha1": "ef4a79f06b8f9b4274a8955c94adc83ceaf54990",
       "matches_manifest": true
     },
     {
       "path": "collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md",
       "git_mode": "100644",
-      "git_blob_sha1": "bfb5d15a29b4b607500fbe47ac2a39b70bb55446",
       "matches_manifest": true
     },
     {
       "path": "collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "git_mode": "100644",
-      "git_blob_sha1": "1da97eb3c4251f5ded5f0a31d02aa50d80309462",
       "matches_manifest": true
     }
   ],
@@ -35,7 +31,6 @@
     "whole_object_opaque": {
       "path": "collatz/theory/models_computation/L17_tag_system_equivalence/_index.md",
       "git_mode": "100644",
-      "git_blob_sha1": "5e8cc7f36858bc2f7f9c92a25f5e65612c4ae515",
       "matches_manifest": true
     },
     "slice_start_byte_inclusive": 5756,

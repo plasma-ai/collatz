@@ -27,10 +27,8 @@ translates of 3-adic Cantor sets*, Journal of Fractal Geometry 1 (2014),
 14 August 2013, 31 pages.
 The inspected version is retained unchanged. Held as
 [abram_lagarias_2014_3adic_cantor_intersections.pdf](abram_lagarias_2014_3adic_cantor_intersections.pdf):
-372,071 bytes, SHA-256
-`9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1308.3133),
-every other right reserved.
+372,071 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1308.3133), every other right reserved.
 
 ## Digest and reading status
 

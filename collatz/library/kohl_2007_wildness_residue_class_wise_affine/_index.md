@@ -46,8 +46,7 @@ pages carrying the printed pages 322–328, the publisher's typeset file
 with a reliable text layer; the first page prints "© 2006 Elsevier Inc.
 All rights reserved." and no license notice. Held as
 [kohl_2007_wildness_residue_class_wise_affine.pdf](kohl_2007_wildness_residue_class_wise_affine.pdf):
-154,048 bytes, SHA-256
-`c5c2972c56de70897e7725a96fb42280b5bb8cc3990a0881bd45518ad6ed63f6`.
+154,048 bytes.
 
 Kohl's later papers carded at
 [[library/kohl_2010_residue_class_simple_group/_index|Kohl (2010)]] and

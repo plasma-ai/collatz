@@ -24,8 +24,7 @@ updated: 2026-09-17T00:52:45Z
 M. V. P. Garcia and F. A. Tal, *A note on the generalized 3n+1 problem*, Acta
 Arith. 90 (1999) 245–250, DOI 10.4064/aa-90-3-245-250. Six pages, A4, PDF 1.2
 (the journal digitization, dvipdfm production). Held as
-[official.pdf](official.pdf): 211,308 bytes, SHA-256
-`dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8`. IMPAN's
+[official.pdf](official.pdf): 211,308 bytes. IMPAN's
 article page offers the PDF "Free download under CC-BY license", no version
 named (https://doi.org/10.4064/aa-90-3-245-250, read 2026-10-02). The holding
 keeps the filename it was filed under rather than `author_year_slug` naming,

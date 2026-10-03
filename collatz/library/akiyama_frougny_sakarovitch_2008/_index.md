@@ -64,10 +64,8 @@ Mathématiques', contract 04 312. April 7, 2006 and in revised form January
 Frougny's publication list at IRIF
 (`https://www.irif.fr/~cf/publications/IJM.pdf`). Held as
 [akiyama_frougny_sakarovitch_2008.pdf](akiyama_frougny_sakarovitch_2008.pdf):
-332,237 bytes, SHA-256
-`be565d942d178a512d46fdd499db427737b951082bb218a97ad1970e963329a7`. The
-publisher's article page shows "© Hebrew University Magnes Press 2008" and
-names no license
+332,237 bytes. The publisher's article page shows "© Hebrew University Magnes
+Press 2008" and names no license
 (https://link.springer.com/article/10.1007/s11856-008-1056-4, read
 2026-10-02). It has 39 pages carrying the journal's running heads and
 printed page numbers 53–91 (PDF page n is printed page n + 52),

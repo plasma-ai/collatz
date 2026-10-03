@@ -24,10 +24,8 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [misiurewicz_rodrigues_2005_real_3x1.pdf](misiurewicz_rodrigues_2005_real_3x1.pdf):
-185,061 bytes, SHA-256
-`d0ecd15d4e0d318533c8cb2a5eae5cd835825ed3bbc520c5570d21a4fd135e4a`. Page 1
-prints "©2004 American Mathematical Society" and "Reverts to public domain
-28 years from publication"; no license is stated.
+185,061 bytes. Page 1 prints "©2004 American Mathematical Society" and "Reverts
+to public domain 28 years from publication"; no license is stated.
 
 ## Digest and reading status
 

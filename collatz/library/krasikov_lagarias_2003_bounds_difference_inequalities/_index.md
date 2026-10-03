@@ -50,14 +50,13 @@ pagination and any corrections are not substituted for the preprint's.
 
 Held as
 [krasikov_lagarias_2003_bounds_difference_inequalities.pdf](krasikov_lagarias_2003_bounds_difference_inequalities.pdf):
-219,192 bytes, SHA-256
-`e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2`. The arXiv
-record for arXiv:math/0205002, a 2002 submission, carries no license field
-(arXiv's assumed 1991-2003 license applies); every right stays reserved. Its
-metadata names GPL Ghostscript 10.01.2 as producer and carries a November 26,
-2024 creation/modification timestamp. These are properties of the held PDF
-object, not a later mathematical version or evidence that its bytes equal an
-original arXiv download. The source filename and bytes are preserved.
+219,192 bytes. The arXiv record for arXiv:math/0205002, a 2002 submission,
+carries no license field (arXiv's assumed 1991-2003 license applies); every
+right stays reserved. Its metadata names GPL Ghostscript 10.01.2 as producer and
+carries a November 26, 2024 creation/modification timestamp. These are
+properties of the held PDF object, not a later mathematical version or evidence
+that its bytes equal an original arXiv download. The source filename and bytes
+are preserved.
 
 The following locations have been inspected on this copy's page images.
 File-page numbers are one-based; the title page has no visible printed
@@ -160,6 +159,6 @@ external erratum, and unnamed consumers are outside this reading
 coverage.
 
 The [[library/krasikov_lagarias_2003_bounds_difference_inequalities/evidence/verify/theorem_2_2_table_2/_index|retained scoped source-fidelity review]]
-records PASS for revision `95db850ba522b82f5a312fe7f118a54029f2c40c`. That pin
-excludes this filing link and later metadata; the verdict grants no source or
-consumer proof, numerical or LP certificate, or tier award.
+records PASS for the text of 2026-09-11. That pin excludes this filing link and
+later metadata; the verdict grants no source or consumer proof, numerical or LP
+certificate, or tier award.

@@ -26,10 +26,8 @@ The first page's arXiv stamp reads `arXiv:1103.0567v1 [math.NT] 2 Mar 2011`, so
 the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1103.0567v1`); the copy's
 retrieval date was not recorded. Held as
 [bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf](bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf):
-340,204 bytes, SHA-256
-`1d69c93456687f09ed8c479c9e852dbade8fc811e60e2541ecc76fa7e1c3d1c5`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1103.0567), every
-other right reserved.
+340,204 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1103.0567), every other right reserved.
 
 ## Digest and reading status
 

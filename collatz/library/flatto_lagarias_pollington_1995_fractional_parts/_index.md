@@ -49,11 +49,9 @@ pages; header "ACTA ARITHMETICA LXX.2 (1995)" and journal pagination
 [125]–147; a dvips/Ghostscript rendering of the journal typesetting dated
 30 November 2006, not a page scan). Held as
 [flatto_lagarias_pollington_1995_fractional_parts.pdf](flatto_lagarias_pollington_1995_fractional_parts.pdf):
-271,356 bytes, SHA-256
-`f6f16cc1ac35c139a6dc68d4da5a8bf58469924b3d5ec44a029eb7d459ac8aeb`; this
-is the corpus's only copy. The copy carries no printed usage notice. At
-the card's first filing no redistribution grant had been verified; IMPAN's
-article page, read on 2026-10-02, offers the PDF "Free download under
+271,356 bytes; this is the corpus's only copy. The copy carries no printed usage
+notice. At the card's first filing no redistribution grant had been verified;
+IMPAN's article page, read on 2026-10-02, offers the PDF "Free download under
 CC-BY license", no version named
 (https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/70),
 and that page grant decides the term.

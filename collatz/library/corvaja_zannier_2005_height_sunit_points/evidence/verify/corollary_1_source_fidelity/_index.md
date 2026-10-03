@@ -22,14 +22,11 @@ verdict nor a proof or mathematical-falsehood verdict.
 
 ## Frozen subject and filing boundary
 
-The subject is revision `dc4da98f50618f1db8372ddbd4421f532af498c5`, which is
-in the repository's history. The frozen source card `_index.md` at that
-revision is recoverable with
-`git show dc4da98f50618f1db8372ddbd4421f532af498c5:collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md`.
-Full-card reading was allowed for identity and status qualification; only the
-named Corollary 1 statement/attribution was a fidelity subject. Its statement
-occupies original offsets 2106–2289. Other catalog hooks were not
-audited.
+The subject is the text of 2026-09-11. The frozen source card `_index.md` as
+it stood on that date is not retained here. Full-card reading was allowed for
+identity and status qualification; only the named Corollary 1
+statement/attribution was a fidelity subject. Its statement occupies original
+offsets 2106–2289. Other catalog hooks were not audited.
 
 The only consumer is
 `research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.

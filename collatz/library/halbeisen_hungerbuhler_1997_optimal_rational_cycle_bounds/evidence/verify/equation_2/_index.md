@@ -23,22 +23,22 @@ no source proof, cycle result, program correctness or Collatz application.
 
 ## Exact subject and independence
 
-The assessed revision is `6ccffb3482075ce488dab948864c57a68239832c`. That
-revision is not in the repository's history, so the reviewed source digest and
-[equation (2) extraction](../../../equation_2.md) are preserved as plain files
-under [`assets/subject/`](assets/subject/), at their repository-relative paths
-of that revision:
+The assessed subject is the named paths as they stood on 2026-09-11T03:30:48Z.
+That revision is not in the repository's history, so the reviewed source digest
+and [equation (2) extraction](../../../equation_2.md) are preserved as plain
+files under [`assets/subject/`](assets/subject/), at their repository-relative
+paths of that revision:
 [`_index.md`](assets/subject/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md.txt)
 and
 [`equation_2.md`](assets/subject/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the provenance line for the held PDF as it stood on the source card
-and the extraction at that revision. The held PDF is the one on the source
-card. The subject further comprises only historical consumer lines 1–21 and
-69–79 in
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the provenance
+lines of the source card and the extraction. The held PDF is the one on the
+source card. The subject further comprises only historical consumer lines 1–21
+and 69–79 in
 `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`;
-that file at the reviewed revision is byte-identical to its copy at main
-revision `d0da78f6b72e`, so `git show d0da78f6b72e:<path>` recovers it.
+that file at the reviewed revision was byte-identical to its copy as it stood
+on 2026-09-11T06:55:09Z; the text of that date is not retained here.
 Whole-file identity processing does not enlarge those consumer ranges.
 
 The reviewer is an isolated fresh-context reviewer (model gpt-6-astra). It

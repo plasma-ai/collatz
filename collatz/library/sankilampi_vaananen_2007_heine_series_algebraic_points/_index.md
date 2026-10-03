@@ -47,8 +47,7 @@ redistribution right). It has 13 PDF pages carrying the printed pages
 symbols, so displays must be read on the page images; no download stamp
 or license notice is printed. Held as
 [sankilampi_vaananen_2007_heine_series_algebraic_points.pdf](sankilampi_vaananen_2007_heine_series_algebraic_points.pdf):
-185,685 bytes, SHA-256
-`42d303d8aeaea372aa5e05a51f99e463ee90a561d9a85bb7d700b0168ee25ffa`.
+185,685 bytes.
 
 The paper's reference [12] is the paper carded at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];

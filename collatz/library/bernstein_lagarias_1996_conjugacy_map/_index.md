@@ -24,10 +24,9 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [bernstein_lagarias_1996_conjugacy_map.pdf](bernstein_lagarias_1996_conjugacy_map.pdf):
-329,231 bytes, SHA-256
-`13b45ce8f71e107a60a5c2193ba6b781c753ffc701953d19f0dc440da934a525`. The file
-is the authors' preprint dated 15 February 1996, not the journal edition,
-and prints no notice; no publisher page applies, and the term is unstated.
+329,231 bytes. The file is the authors' preprint dated 15 February 1996, not the
+journal edition, and prints no notice; no publisher page applies, and the term
+is unstated.
 
 ## Digest and reading status
 

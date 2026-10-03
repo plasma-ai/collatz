@@ -1,7 +1,6 @@
 {
   "kind": "focused source-fidelity scientific retention",
-  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
-  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "subject_date": "2026-09-14",
   "comparison": "Literal source attribution only; no mathematical proof or tier warrant.",
   "allowed_pdf_pages_1_based": [
     1,
@@ -630,7 +629,7 @@
     {
       "file": "INPUT_IDENTITIES.json",
       "pointer": "/source_objects, /consumer, /snapshots, /retention_edition",
-      "operation": "omit byte-count and SHA-256 identity members; Git modes, blob ids, paths, slice offsets and read scopes remain"
+      "operation": "omit byte-count and SHA-256 identity members; Git modes, paths, slice offsets and read scopes remain"
     },
     {
       "file": "PRIMARY_READ_RECORD.json",
@@ -669,7 +668,7 @@
     {
       "file": "SOURCE_MAP.md",
       "pointer": "header and C path key",
-      "operation": "omit the primary and excerpt SHA-256 lines; the C path key names the retained excerpt file; subject commit, tree, page list and byte interval remain"
+      "operation": "omit the primary and excerpt SHA-256 lines; the C path key names the retained excerpt file; subject date, page list and byte interval remain"
     },
     {
       "file": "SOURCE_MAP.md",

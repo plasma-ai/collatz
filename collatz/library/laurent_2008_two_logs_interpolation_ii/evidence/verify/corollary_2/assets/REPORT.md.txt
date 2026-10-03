@@ -6,8 +6,7 @@
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This reviewer did not author or collaborate on the subject and had no author/collaborator context, previous report, suggested verdict, or private comparison for it.
 
-Frozen revision: `dbf627eff7ec6344598667c63f933f33c0348eab`.
-Tree: `8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The full assessed source pages are `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` (89 lines) and `collatz/library/laurent_2008_two_logs_interpolation_ii/corollary_2.md` (157 lines). In this report, **digest** and **extraction** refer to those files respectively, and their line numbers refer to the frozen originals.
 

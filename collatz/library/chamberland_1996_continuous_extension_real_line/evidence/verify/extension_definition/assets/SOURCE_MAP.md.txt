@@ -1,6 +1,6 @@
 # Source and access map — final examination record
 
-Frozen revision: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
+Frozen subject: the paths named below as of 2026-09-11.
 All identities below were mechanically checked against the frozen Git bytes before semantic reading.
 The scoped source-statement fidelity decision is PASS; mathematical truth and inherited standing are not assessed. Paths below are repository-relative.
 

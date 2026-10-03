@@ -14,11 +14,10 @@ updated: 2026-09-11T06:52:17Z
 ***
 
 This record retains the **PASS — focused source-statement fidelity** reported
-for the exact subject revision `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`.
-The report describes its result as refutation-failed for the commissioned
-comparisons. It grants no proof, mathematical-truth, actual
-consumer-dependency, historical-author-activity, pointwise-convergence or tier
-warrant.
+for the exact subject as of 2026-09-11T03:04:23Z. The report describes its
+result as refutation-failed for the commissioned comparisons. It grants no
+proof, mathematical-truth, actual consumer-dependency,
+historical-author-activity, pointwise-convergence or tier warrant.
 
 The [original report](assets/REPORT.md.txt) and [original source
 map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison,
@@ -40,13 +39,13 @@ that revision:
 [`_index.md`](assets/subject/collatz/library/korec_1994_density_estimate/_index.md.txt)
 and
 [`theorem_1.md`](assets/subject/collatz/library/korec_1994_density_estimate/theorem_1.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card. Both consumer files
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card. Both consumer files
 at the reviewed revision,
 `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
-`collatz/library/reading_routes.md`, are byte-identical to their copies at main
-revision `eaad392d9d31`, so `git show eaad392d9d31:<path>` recovers them.
+`collatz/library/reading_routes.md`, were byte-identical to their copies as
+they stood on 2026-09-11T07:19:21Z; the text of that date is not retained here.
 
 The reviewed source pages are the complete digest (72 original lines) and
 `theorem_1.md` (115 original lines). The consumer reading was restricted to L32

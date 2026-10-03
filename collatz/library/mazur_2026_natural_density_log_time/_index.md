@@ -78,12 +78,10 @@ Time*, version 2, July 21, 2026, published by ProofAtlas, 27 pages. The first
 page carries the stamp "Version 2, July 21, 2026" and the 2020 MSC classes
 11B83 (primary), 11J82, 37P99, 68V20 (secondary). Held as
 [mazur_2026_natural_density_log_time.pdf](mazur_2026_natural_density_log_time.pdf):
-253,981 bytes, SHA-256
-`08a46dd1cdd9183beb2e09af517361f24d3b7945a6ee00db563a944a4a2373cf`. The held
-copy has 27 A4 pages numbered 1–27, produced by xdvipdfmx from the author's
-TeX, with a text layer reliable for prose but not for displayed formulas; the
-statements recorded here were read on the page images. Its origin is the
-publisher's formalization page
+253,981 bytes. The held copy has 27 A4 pages numbered 1–27, produced by
+xdvipdfmx from the author's TeX, with a text layer reliable for prose but not
+for displayed formulas; the statements recorded here were read on the page
+images. Its origin is the publisher's formalization page
 https://www.proofatlas.ai/formalizations/natural-density-log-time-collatz/,
 which serves the file at
 https://www.proofatlas.ai/papers/natural-density-log-time-collatz/Mazur_Natural_Density_Collatz_Orbits_in_Logarithmic_Time_v2.pdf
@@ -99,14 +97,12 @@ all 605 files of the held checked-source distribution are retained in a
 deterministic corpus packaging of the extracted release, not the original
 publisher ZIP. Held as
 [proofatlas_checked_source_ca3dd0d63920.tar.gz](proofatlas_checked_source_ca3dd0d63920.tar.gz):
-1,550,748 bytes, SHA-256
-`b791776bfcc55363f0e12290b78425735a12fea8bf9babbcba19fece45eb025f`. The
-archive's LICENSE file and the provenance record state Apache-2.0 for the
-distribution; the paper itself prints no terms, so its term is unstated.
-[source_provenance.json](source_provenance.json) records its packaging and the
-static boundary for native adaptation. The formalization page gives the
-remaining build and adaptation limits; retaining these bytes does not constitute
-kernel replay or proof verification.
+1,550,748 bytes. The archive's LICENSE file and the provenance record state
+Apache-2.0 for the distribution; the paper itself prints no terms, so its term
+is unstated. [source_provenance.json](source_provenance.json) records its
+packaging and the static boundary for native adaptation. The formalization page
+gives the remaining build and adaptation limits; retaining these bytes does not
+constitute kernel replay or proof verification.
 
 This is a different paper from the same author's
 [[library/mazur_2026_positive_density_log_time/_index|positive-density convergence paper]]

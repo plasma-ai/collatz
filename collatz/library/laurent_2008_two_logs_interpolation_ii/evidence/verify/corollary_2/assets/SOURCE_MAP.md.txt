@@ -2,7 +2,7 @@
 
 Status: completed source-statement review; scoped PASS. Mechanical hashing, contextual reading, and assessed support are distinguished below.
 
-Frozen commit: `dbf627eff7ec6344598667c63f933f33c0348eab`; tree: `8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 All identities below were independently checked against the manifest.
 

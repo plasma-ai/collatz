@@ -65,16 +65,14 @@ preprint, linked from that list as the article's download and cited by
 the corpus at this address
 (`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). Held as
 [kohl_2017_collatz_groups.pdf](kohl_2017_collatz_groups.pdf): 181,728
-bytes, SHA-256
-`a47156b13e0b5767e3fbfe236f37fa5a08d548dfb63f52bb34e8791dd2edaff1`. It has
-5 pages, pdfTeX dated 24 March 2017, same title, no journal header, a 2010
-Mathematics Subject Classification footnote (20B22, 11B99). The journal
-version (6 printed pages) was not inspected; its statement numbering and
-pagination are not verified against the preprint, whose page numbers are
-used below. It prints no usage notice, and as an author copy it has no
-publisher page; the term is unstated. The paper's reference [5] is
-[[library/kohl_2010_residue_class_simple_group/_index|Kohl's Math. Z. 264
-(2010) paper]], carded separately.
+bytes. It has 5 pages, pdfTeX dated 24 March 2017, same title, no journal
+header, a 2010 Mathematics Subject Classification footnote (20B22, 11B99).
+The journal version (6 printed pages) was not inspected; its statement
+numbering and pagination are not verified against the preprint, whose page
+numbers are used below. It prints no usage notice, and as an author copy
+it has no publisher page; the term is unstated. The paper's reference [5]
+is [[library/kohl_2010_residue_class_simple_group/_index|Kohl's Math. Z.
+264 (2010) paper]], carded separately.
 
 ## Digest and reading status
 

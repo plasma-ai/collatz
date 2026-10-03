@@ -44,8 +44,7 @@ so statements must be read on the page images; the first page prints
 "0012-365X/96/$15.00 © 1996—Elsevier Science B.V. All rights reserved"
 and no license notice. Held as
 [wirsching_1996_predecessor_sets_combinatorial_structure.pdf](wirsching_1996_predecessor_sets_combinatorial_structure.pdf):
-799,159 bytes, SHA-256
-`02d2dd619887a43b1eaf5ec1479e6094ce16013ac94a2aef425779e95fdb2129`.
+799,159 bytes.
 
 ## Digest and reading status
 

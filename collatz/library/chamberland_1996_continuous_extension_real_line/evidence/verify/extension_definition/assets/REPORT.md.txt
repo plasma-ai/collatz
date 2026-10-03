@@ -15,8 +15,7 @@ author/collaborator context. No grader is commissioned here.
 This is a focused source-fidelity examination, not a whole-statement tier
 audit, an analytic proof audit, or report grading.
 
-Frozen commit: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
-Tree: `b6f737e3319c7c9c29d448d6d8c62fdc26137b65`.
+Frozen subject: the paths named below as of 2026-09-11.
 Exact manifests and permitted frozen input bytes accompany this report.
 
 The two complete source subjects are

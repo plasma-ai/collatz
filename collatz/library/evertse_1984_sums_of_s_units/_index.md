@@ -47,11 +47,9 @@ cover and journal pages 225–244), reached from the
 [catalog record](https://www.numdam.org/item/CM_1984__53_2_225_0/) through its
 PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`). Held as
 [evertse_1984_sums_of_s_units.pdf](evertse_1984_sums_of_s_units.pdf): 1,228,674
-bytes, SHA-256
-`5b02e0e31c546f7f8c6c34071b2caa4d7137be24f16d11d483cdcc65377b2f6d`. It is
-the copy L580's evertse_primary_pass lead read. Its cover carries this notice,
-quoted verbatim: "© Foundation Compositio Mathematica, 1984, tous droits
-réservés. L’accès aux archives de la revue « Compositio Mathematica »
+bytes. It is the copy L580's evertse_primary_pass lead read. Its cover carries
+this notice, quoted verbatim: "© Foundation Compositio Mathematica, 1984, tous
+droits réservés. L’accès aux archives de la revue « Compositio Mathematica »
 (http://http://www.compositio.nl/) implique l’accord avec les conditions
 générales d’utilisation (http://www.numdam.org/conditions). Toute utilisation
 commerciale ou impression systématique est constitutive d’une infraction pénale.

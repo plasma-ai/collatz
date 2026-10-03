@@ -18,9 +18,8 @@ integers*, *Acta Arithmetica* 30 (1976), 241-252. Its canonical retained home is
 [the primary PDF](../../../terras_1976_stopping_time_problem.pdf).
 
 The preserved subject is defined by `INPUT_MANIFEST.json`.
-Its recorded base revision is
-`b761fd5d05184013f7851678bd04dda498db498c`; the snapshots themselves, rather than an
-assumption that the extracts already existed at that revision, identify this
+Its recorded base date is 2026-09-10; the snapshots themselves, rather than an
+assumption that the extracts already existed on that date, identify this
 review's subject. All paths in the following table are below
 `collatz/library/terras_1976_stopping_time_problem/`.
 

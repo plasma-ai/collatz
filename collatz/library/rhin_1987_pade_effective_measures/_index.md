@@ -31,10 +31,8 @@ calculable but unspecified threshold.
 
 The copy's URL and retrieval date were not recorded. Held as
 [rhin_1987_pade_effective_measures.pdf](rhin_1987_pade_effective_measures.pdf):
-490,221 bytes, SHA-256
-`1ada4c7f51933af33feb14757e4fcd46c19f33748da93d950b8e6a9b647cfd1e`. No
-notice is printed; the publisher's chapter page shows "© 1987 Springer
-Science+Business Media New York" and names no license
+490,221 bytes. No notice is printed; the publisher's chapter page shows "© 1987
+Springer Science+Business Media New York" and names no license
 (https://doi.org/10.1007/978-1-4757-4267-1_11, read 2026-10-02).
 
 ## Digest and reading status

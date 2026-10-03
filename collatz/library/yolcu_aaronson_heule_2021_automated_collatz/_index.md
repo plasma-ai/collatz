@@ -72,9 +72,7 @@ notice.
   (`https://www.cs.cmu.edu/~mheule/publications/collatz.pdf`): 17 pages in
   LNCS layout with running heads, pdfTeX dated 4 May 2021. Held as
   [yolcu_aaronson_heule_2021_automated_collatz_cade.pdf](yolcu_aaronson_heule_2021_automated_collatz_cade.pdf):
-  341,404 bytes, SHA-256
-  `8c9fa1dc1a8477b37c4f2f00a9e6d3dc49d74c44d098d008b4e218c63231c93c`. Its
-  title footnote names a full version at
+  341,404 bytes. Its title footnote names a full version at
   `cs.cmu.edu/~eyolcu/research/rewriting-collatz.pdf`. The page count
   equals the printed range 468–484; the printed page numbers were not
   verified, so locators read "CADE copy page n".
@@ -83,13 +81,11 @@ notice.
   "(Explorations with Rewriting Systems, Matrix Interpretations, and SAT)".
   Held as
   [yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf](yolcu_aaronson_heule_2021_automated_collatz_arxiv_v3.pdf):
-  997,800 bytes, SHA-256
-  `93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`. The arXiv
-  record for v3 states the Creative Commons Attribution 4.0 license
-  (https://creativecommons.org/licenses/by/4.0/). This is the long version of
-  which the JAR article is the journal form; the JAR file was not inspected, so
-  its pagination and statement numbering are not verified. Locators read "arXiv
-  page n" and use the arXiv v3 numbering.
+  997,800 bytes. The arXiv record for v3 states the Creative Commons Attribution
+  4.0 license (https://creativecommons.org/licenses/by/4.0/). This is the long
+  version of which the JAR article is the journal form; the JAR file was not
+  inspected, so its pagination and statement numbering are not verified.
+  Locators read "arXiv page n" and use the arXiv v3 numbering.
 
 The versions number their statements differently (CADE Theorems 1–7;
 arXiv v3 Theorems 2.6–4.10), and the long version contains results the

@@ -57,11 +57,10 @@ the IMS/JSTOR digitization scan, fetched 2026-09-21 from
 notice at the foot of the first page and no text layer on the scanned pages. No
 explicit redistribution grant was verified. Held as
 [lagarias_weiss_1992_stochastic_models.pdf](lagarias_weiss_1992_stochastic_models.pdf):
-2,518,409 bytes, SHA-256
-`dd83bfa9e4c37f1659798582b9ce6e16f8510cd31feec646529fbfce79c44fde`. The
-publisher's edition prints no notice, the Crossref record carries no license
-field, and the publisher's page could not be read on 2026-10-02 (DOI
-10.1214/aoap/1177005779); the term is unstated. The held scan is the copy read
-for this card, on page images rendered from it. An [author-uploaded full-text
+2,518,409 bytes. The publisher's edition prints no notice, the Crossref record
+carries no license field, and the publisher's page could not be read on
+2026-10-02 (DOI 10.1214/aoap/1177005779); the term is unstated. The held scan is
+the copy read for this card, on page images rendered from it. An
+[author-uploaded full-text
 location](https://www.researchgate.net/profile/Jeffrey-Lagarias/publication/265672392_The_3x_1_Problem_Two_Stochastic_Models/links/554a229a0cf29752ee7b4b9a/The-3x-1-Problem-Two-Stochastic-Models.pdf)
 remains a second reading lead.

@@ -24,10 +24,9 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [erdos_jabotinsky_1960_analytic_iteration.pdf](erdos_jabotinsky_1960_analytic_iteration.pdf):
-2,440,357 bytes, SHA-256
-`807704d9afc381a0209fac26d09c701e015dfe95cf59d39b43ec25818f7d469e`. No notice is
-printed; the publisher's article page shows "© Hebrew University of Jerusalem"
-and names no license (https://doi.org/10.1007/BF02786856, read 2026-10-02).
+2,440,357 bytes. No notice is printed; the publisher's article page shows "©
+Hebrew University of Jerusalem" and names no license
+(https://doi.org/10.1007/BF02786856, read 2026-10-02).
 
 ## Digest and reading status
 

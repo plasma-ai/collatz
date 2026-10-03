@@ -29,8 +29,7 @@ The bundled copy is unchanged; the printed grant does not specify a license
 version; the arXiv record states the Creative Commons Attribution 4.0 license
 (https://creativecommons.org/licenses/by/4.0/), which fixes the version. Held
 as [tao_2016_erdos_discrepancy.pdf](tao_2016_erdos_discrepancy.pdf): 436,359
-bytes, SHA-256
-`9c13d7a396da3354bf30bc719464230cf91ddf16ef0666612c9530b07e1d68a2`.
+bytes.
 
 **Read status: claims checked for Theorem 1.1 and Corollary 1.2, p. 2**, using
 the discrepancy definition on p. 1. The proof has not been verified. The

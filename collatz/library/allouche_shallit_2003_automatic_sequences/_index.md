@@ -32,10 +32,8 @@ page's reservation, and this card claims no redistribution right). The
 copy's URL and retrieval date were not recorded. The file prints no
 download stamp. Held as
 [allouche_shallit_2003_automatic_sequences.pdf](allouche_shallit_2003_automatic_sequences.pdf):
-3,037,170 bytes, SHA-256
-`37c0d6512b86578450da9a7d46a1a0ef323c3a2c271d33a02cdab357ed50d1fc`. The
-copyright page prints "© Jean-Paul Allouche & Jeffrey Shallit 2003" and
-"This book is in copyright"; no license is stated.
+3,037,170 bytes. The copyright page prints "© Jean-Paul Allouche & Jeffrey
+Shallit 2003" and "This book is in copyright"; no license is stated.
 
 ## Digest and reading status
 

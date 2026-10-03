@@ -38,9 +38,7 @@ served by the
 [University of Waterloo](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/j-reine-ange-math-1980.pdf)
 (10 page images, no text layer; OEIS A004090 links the same file). Public
 access is not a redistribution license. Held as
-[stewart_1980_two_bases.pdf](stewart_1980_two_bases.pdf): 567,539 bytes,
-SHA-256
-`d536f1760a9064e3f42e90367c5114b61fd967413ca1ba68c0c68670482f1df7`. Page 1
+[stewart_1980_two_bases.pdf](stewart_1980_two_bases.pdf): 567,539 bytes. Page 1
 prints "Copyright by Walter de Gruyter & Co." with the journal's fee code;
 no license is stated. Distinct from the held
 [[library/stewart_1975_greatest_prime_factor/_index|Stewart (1975)]] and

@@ -35,15 +35,13 @@ journal pages 85–89 are PDF pages 2–6 (indices 1–5). This identity and pag
 were inspected on the primary page images.
 
 Held as [korec_1994_density_estimate.pdf](korec_1994_density_estimate.pdf):
-383,521 bytes, SHA-256
-`3111bcc638a563fa4395d8a090a4b563116f1ffe30aee136f6e24a76d4d97c77`. The
-repository cover (PDF page 1) prints "© Mathematical Institute of the Slovak
-Academy of Sciences, 1994" and journal page 85 (PDF page 2) prints "©1994",
-quoted as printed; the card infers no license from them. Theorem 1, display
-(2), is on journal page 85 (PDF page 2, index 1), together with the map,
-iteration, domain and asymptotic-density definitions needed to state it. Its
-proof begins on page 87 and ends on page 88 (PDF pages 4–5, indices 3–4). These
-are location checks; they do not verify the proof.
+383,521 bytes. The repository cover (PDF page 1) prints "© Mathematical
+Institute of the Slovak Academy of Sciences, 1994" and journal page 85 (PDF
+page 2) prints "©1994", quoted as printed; the card infers no license from
+them. Theorem 1, display (2), is on journal page 85 (PDF page 2, index 1),
+together with the map, iteration, domain and asymptotic-density definitions
+needed to state it. Its proof begins on page 87 and ends on page 88 (PDF pages
+4–5, indices 3–4). These are location checks; they do not verify the proof.
 
 ## Digest and reading status
 
@@ -67,11 +65,11 @@ statement check. No alternative edition or erratum was consulted.
 **Retained source-statement review:** The
 [[library/korec_1994_density_estimate/evidence/verify/theorem_1/_index|focused independent review records PASS]]
 for the selected literal statement, explicit definitions, labeled elementary
-convention translations and commissioned source-facing consumer clauses at
-`4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. It supplies no proof, actual
-consumer-dependency, pointwise-convergence or tier warrant. This filing notice
-and later generated metadata are outside that reviewed pin. The earlier
-reading account remains an author report of activity.
+convention translations and commissioned source-facing consumer clauses as of
+2026-09-11. It supplies no proof, actual consumer-dependency,
+pointwise-convergence or tier warrant. This filing notice and later generated
+metadata are outside that reviewed pin. The earlier reading account remains an
+author report of activity.
 
 The [[library/reading_routes|ensemble-theorem reading route]] uses Korec for
 a descent comparison. The corresponding passage in

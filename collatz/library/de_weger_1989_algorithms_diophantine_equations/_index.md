@@ -49,11 +49,9 @@ The inspected copy is the CWI repository scan reached from the
 [record](https://ir.cwi.nl/pub/13190) through its PDF link
 (`https://ir.cwi.nl/pub/13190/13190D.pdf`). Held as
 [de_weger_1989_algorithms_diophantine_equations.pdf](de_weger_1989_algorithms_diophantine_equations.pdf):
-14,251,605 bytes, SHA-256
-`581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c`. It has
-216 PDF pages. The scan is not complete: seven pages of front matter are
-followed by printed pages 1–103 (PDF pages 8–110), 106–203 (PDF pages
-111–208) and 205–212 (PDF pages 209–216). Printed pages 104–105, the
+14,251,605 bytes. It has 216 PDF pages. The scan is not complete: seven pages of
+front matter are followed by printed pages 1–103 (PDF pages 8–110), 106–203 (PDF
+pages 111–208) and 205–212 (PDF pages 209–216). Printed pages 104–105, the
 start of Section 5.3 with the end of Theorem 5.1's proof and the
 statement of Theorem 5.2, are absent; so is printed page 204, which
 falls between the end of Chapter 8 (page 203) and the References (page

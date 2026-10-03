@@ -37,10 +37,9 @@ printed in the Cambridge University Press footer.
 
 The canonical holding is
 [[library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf|the journal PDF]]:
-12 PDF pages, 463520 bytes, SHA-256
-`9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`.
-The file is readable and unencrypted. This account uses these held bytes;
-it does not combine another edition, erratum, or later generalization.
+12 PDF pages, 463520 bytes. The file is readable and unencrypted. This account
+uses these held bytes; it does not combine another edition, erratum, or later
+generalization.
 
 ## Reading coverage
 

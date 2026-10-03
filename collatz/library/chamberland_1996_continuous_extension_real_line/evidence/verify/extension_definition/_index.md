@@ -14,25 +14,23 @@ updated: 2026-09-11T08:19:15Z
 ***
 
 The retained independent examination returned **PASS (refutation-failed)**
-for the commissioned source-statement fidelity clauses at revision
-`61bd1d485388ad7a5cb422a0eb8962c8389674a8`. That revision is not in the
-repository's history, so the two complete source records are preserved as
-plain files under [`assets/subject/`](assets/subject/), at their
-repository-relative paths of that revision:
+for the commissioned source-statement fidelity clauses as of
+2026-09-11T05:21:31Z. That revision is not in the repository's history, so the
+two complete source records are preserved as plain files under
+[`assets/subject/`](assets/subject/), at their repository-relative paths of that
+revision:
 [`_index.md`](assets/subject/collatz/library/chamberland_1996_continuous_extension_real_line/_index.md.txt)
 and
 [`extension_definition.md`](assets/subject/collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the provenance line for the held PDF as it stood on the source card
-and the extraction at that revision. The held PDF is the one on the source
-card. The consumer
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the provenance
+lines of the source card and the extraction. The held PDF is the one on the
+source card. The consumer
 `theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` at
-the reviewed revision is byte-identical to that file at main revision
-`d0a664b5d476`, so
-`git show d0a664b5d476:collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md`
-recovers it.
-The decision belongs to those exact source records and source-facing L171
-excerpts. The documentary filing notes added later are not newly reviewed
+the reviewed revision was byte-identical to that file as it stood on
+2026-09-11T08:21:13Z, and on 2026-10-03 the file was still byte-identical to
+that text. The decision belongs to those exact source records and source-facing
+L171 excerpts. The documentary filing notes added later are not newly reviewed
 source assertions, and this filing awards no mathematical tier.
 
 Read the [report](assets/REPORT.md.txt) and [source

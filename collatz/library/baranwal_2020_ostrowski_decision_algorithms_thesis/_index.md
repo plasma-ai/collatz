@@ -45,8 +45,7 @@ Applications, 22; 5 Open Problems, 45) and the references [1]–[59]
 (52–56). The title page prints "© Aseem Raj Baranwal 2020"; no license
 notice is printed. Held as
 [baranwal_2020_ostrowski_decision_algorithms_thesis.pdf](baranwal_2020_ostrowski_decision_algorithms_thesis.pdf):
-1,369,987 bytes, SHA-256
-`89501166a92f5b9f7de86d582dbb85cf34231e4df93404f36613cd18120c8b83`.
+1,369,987 bytes.
 
 ## Digest and reading status
 

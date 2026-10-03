@@ -28,9 +28,8 @@ subject, independence facts and findings and renamed to the sibling records'
 names; the findings, locators and verdict are unchanged. The [retention
 manifest](assets/RETENTION.json) lists each edit.
 
-The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
-`d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card and Theorem 2.1
-account, plus a slice of the L17 card, preserved below as
+The exact subject is the named paths as they stood on 2026-09-14: the source
+card and Theorem 2.1 account, plus a slice of the L17 card, preserved below as
 `consumer_excerpt.txt`. Only the slice's text through "endpoint under the
 source's length convention (PDF p. 2)." received attribution assessment; the
 remainder, from "This is not a proof dependency" on, was context. The whole
@@ -42,10 +41,9 @@ the account
 [`theorem_2_1.md`](assets/artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md)
 and the consumer slice
 [`consumer_excerpt.txt`](assets/artifacts/inputs/consumer_excerpt.txt), kept
-byte for byte (the card snapshot includes its own provenance line for the held
-PDF as it stood at that commit). The [input
-identities](assets/INPUT_IDENTITIES.json) record their Git modes, blob ids,
-paths and slice offsets.
+as reviewed apart from the held PDF's digest, dropped from the card snapshot's
+provenance line. The [input identities](assets/INPUT_IDENTITIES.json) record
+their Git modes, paths and slice offsets.
 
 The primary was the held manuscript, the
 [PDF on the source card](../../../de_mol_2008_tag_systems_collatz.pdf).
@@ -79,7 +77,8 @@ clauses and the account's interpretations. This is an **unresolved attribution
 ambiguity**, not a demonstrated misquotation, disproof or failed consumer proof.
 The current source digest and L17 citation now state that distinction explicitly.
 Those editorial clarifications are not retroactively covered by the frozen
-report. The original examined pages and slice remain byte-exact in the assets.
+report. The original examined pages and slice remain in the assets as reviewed,
+apart from that digest.
 
 The filing accepts the completed literal comparison and retains every
 qualification. Its custody checks and selected visual spot checks are not a
@@ -96,7 +95,7 @@ attestations, not a certification of provider history.
 
 The report, clause map, examined source pages and exact consumer slice are
 retained. The reviewer's page images and text aids of the held PDF are not:
-the examination read the held PDF on the source card at the recorded revision,
+the examination read the held PDF on the source card on the recorded date,
 and the commands that produced those views (pages and resolution) are kept in
 the read record and `artifacts/PRIMARY_COMMANDS.json`. The JSON read and
 identity records are **portable metadata editions**: selected-page commands

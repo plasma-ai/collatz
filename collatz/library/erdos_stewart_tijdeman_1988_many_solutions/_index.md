@@ -43,24 +43,22 @@ cover and journal pages 37–56), reached from the [catalog
 record](https://www.numdam.org/item/CM_1988__66_1_37_0/) through its PDF link
 (`https://www.numdam.org/item/CM_1988__66_1_37_0.pdf`). Held as
 [erdos_stewart_tijdeman_1988_many_solutions.pdf](erdos_stewart_tijdeman_1988_many_solutions.pdf):
-1,446,513 bytes, SHA-256
-`e9a6c57ee43c4a44219762b8c91ff40c3a71c4fa13fb1b670e367bbfc6d6b8b3`. It is
-the copy the est_uniform_count_check lead read. The cover sheet and the catalog
-record spell the second author "C. L. Steward"; the article's own title page
-(page 37) and running heads print "C.L. Stewart". The cover carries this notice,
-quoted verbatim: "© Foundation Compositio Mathematica, 1988, tous droits
-réservés. L'accès aux archives de la revue « Compositio Mathematica »
-(http://http://www.compositio.nl/) implique l'accord avec les conditions
-générales d'utilisation (http://www.numdam.org/conditions). Toute utilisation
-commerciale ou impression systématique est constitutive d'une infraction pénale.
-Toute copie ou impression de ce fichier doit contenir la présente mention de
-copyright." (© Foundation Compositio Mathematica, 1988, all rights reserved.
-Access to the archives of the journal "Compositio Mathematica" implies agreement
-with the general conditions of use. Any commercial use or systematic printing
-constitutes a criminal offence. Every copy or printout of this file must carry
-this copyright notice.) The card records the notice as printed. The text layer
-is an OCR of the scan that garbles the displays, so the statements below were
-read on the page images.
+1,446,513 bytes. It is the copy the est_uniform_count_check lead read. The cover
+sheet and the catalog record spell the second author "C. L. Steward"; the
+article's own title page (page 37) and running heads print "C.L. Stewart". The
+cover carries this notice, quoted verbatim: "© Foundation Compositio
+Mathematica, 1988, tous droits réservés. L'accès aux archives de la revue «
+Compositio Mathematica » (http://http://www.compositio.nl/) implique l'accord
+avec les conditions générales d'utilisation (http://www.numdam.org/conditions).
+Toute utilisation commerciale ou impression systématique est constitutive d'une
+infraction pénale. Toute copie ou impression de ce fichier doit contenir la
+présente mention de copyright." (© Foundation Compositio Mathematica, 1988, all
+rights reserved. Access to the archives of the journal "Compositio Mathematica"
+implies agreement with the general conditions of use. Any commercial use or
+systematic printing constitutes a criminal offence. Every copy or printout of
+this file must carry this copyright notice.) The card records the notice as
+printed. The text layer is an OCR of the scan that garbles the displays, so the
+statements below were read on the page images.
 
 ## Digest and reading status
 

@@ -41,7 +41,6 @@ from
 `https://www.ams.org/journals/mcom/2005-74-251/S0025-5718-04-01728-4/S0025-5718-04-01728-4.pdf`;
 8 PDF pages carrying the printed pages 1565–1572, with a text layer; no
 redistribution license has been verified. Held as
-[simons_2005_no_two_cycles.pdf](simons_2005_no_two_cycles.pdf): 149,405 bytes,
-SHA-256 `4da6a7b07f98bd0295121a1a8f71cca22aea887e01253c6c011508ded00a3345`. Page
-1 prints "©2004 American Mathematical Society"; no license is stated. The digest
-above was read from this held print.
+[simons_2005_no_two_cycles.pdf](simons_2005_no_two_cycles.pdf): 149,405 bytes.
+Page 1 prints "©2004 American Mathematical Society"; no license is stated. The
+digest above was read from this held print.

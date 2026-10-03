@@ -17,8 +17,8 @@ updated: 2026-09-11T11:19:34Z
 An independently commissioned examiner reported **PASS within a focused
 source-statement fidelity scope** for the two Stewart source pages and the
 source-facing prefix of one consumer. The decision concerns the exact
-snapshots at commit `32f81992f067a88df97639cb5ac5908582b82986`, tree `0a8e03455262cd4616210ef136f560e0921e9c54`. The appended retention notices on
-the live source pages are documentary additions, outside those snapshots.
+snapshots as of 2026-09-11. The appended retention notices on the live source
+pages are documentary additions, outside those snapshots.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the examiner's documents; every comparison row, excerpt range, read-scope
@@ -29,10 +29,10 @@ this retention adds no independent examination.
 
 ## Reviewed subject
 
-Commit `32f81992f067a88df97639cb5ac5908582b82986` is not in this repository's
-history. The exact pages the examiner read are preserved as plain files under
-[`assets/subject/`](assets/_index.md) at their repository-relative paths at
-that commit, with `.txt` appended to the Markdown filenames:
+The reviewed commit is not in this repository's history. The exact pages the
+examiner read are preserved as plain files under
+[`assets/subject/`](assets/_index.md) at their repository-relative paths as
+of 2026-09-11, with `.txt` appended to the Markdown filenames:
 
 - `collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` (the source
   digest, 87 lines) and `theorem_1.md` (145 lines), both read in full;

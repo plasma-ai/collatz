@@ -67,19 +67,17 @@ has not been compared with this holding.
 The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1307.2369v1`); the copy's
 retrieval date was not recorded. Held as
 [bell_miles_ward_2013_polya_carlson_dichotomy.pdf](bell_miles_ward_2013_polya_carlson_dichotomy.pdf):
-240,523 bytes, SHA-256
-`310c3d165ed771aba3a9a26522f0325e34009ff3d4dbc295fdfea13cebc193a4`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1307.2369), every
-other right reserved. The title, authors, arXiv strip and footer were inspected
-on its own page image. The selected statements were compared clause by clause
-with their page images: Section 2 definitions on pp. 3–4, rationality on pp. 5
-and 7, finite-prime singularities and boundary on pp. 9 and 11, radius-one and
-thin-complement cases on pp. 7–8 and 13, and the higher-dimensional setting and
-dichotomy on pp. 14–15. The entropy/radius normalization on pp. 16–17 was read
-as explicit source data. The general suggestion on pp. 2–3 remains unproved in
-the paper. Proofs are not verified. The interface gives the exact read map and
-the unresolved place-notation and auxiliary-lemma qualifications; unselected
-statements do not inherit this coverage. The unit-circle wording in the
-description names the classical comparison; the paper's proposed general
-dichotomy and Theorem 15 concern each function's own circle of convergence,
-which need not be the unit circle.
+240,523 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1307.2369), every other right reserved. The title, authors, arXiv strip
+and footer were inspected on its own page image. The selected statements were
+compared clause by clause with their page images: Section 2 definitions on pp.
+3–4, rationality on pp. 5 and 7, finite-prime singularities and boundary on pp.
+9 and 11, radius-one and thin-complement cases on pp. 7–8 and 13, and the
+higher-dimensional setting and dichotomy on pp. 14–15. The entropy/radius
+normalization on pp. 16–17 was read as explicit source data. The general
+suggestion on pp. 2–3 remains unproved in the paper. Proofs are not verified.
+The interface gives the exact read map and the unresolved place-notation and
+auxiliary-lemma qualifications; unselected statements do not inherit this
+coverage. The unit-circle wording in the description names the classical
+comparison; the paper's proposed general dichotomy and Theorem 15 concern each
+function's own circle of convergence, which need not be the unit circle.

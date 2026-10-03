@@ -45,21 +45,20 @@ linked from Guy Cohen's page
 `https://www.rocq.inria.fr/metalau/cohen/SED/SED1-book.html`). Held
 as
 [baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf](baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf):
-4,344,993 bytes, SHA-256
-`3926a8b13841fb96f7e4354a7e9e3b621a02daa0ce6e1031a8b1d3c8840f6856`. It has 501
-PDF pages, PDF creation date 6 February 2002, opening with a "Preface to the Web
-Edition". Its copyright statement reads, verbatim: "One may freely use and print
-this document for one's own purpose or even distribute it freely, but not
-commercially, provided it is distributed in its entirety and without
-modifications, including this preface and copyright statement. Any use of the
-contents should be acknowledged according to the standard scientific practice."
-The card records the notice as printed; it names no license, so the copyright
-stands. The preface warns that the corrections of this edition "may result in a
-different pagination with respect to the original paper version of the book"
-while "there are, however, no changes in the numbering of equations, theorems,
-remarks, etc."; so the theorem numbers below hold for the 1992 print, the page
-numbers are the web edition's (printed page n is PDF page n + 16), and the print
-was not inspected. The statements were read on the page images.
+4,344,993 bytes. It has 501 PDF pages, PDF creation date 6 February 2002,
+opening with a "Preface to the Web Edition". Its copyright statement reads,
+verbatim: "One may freely use and print this document for one's own purpose or
+even distribute it freely, but not commercially, provided it is distributed in
+its entirety and without modifications, including this preface and copyright
+statement. Any use of the contents should be acknowledged according to the
+standard scientific practice." The card records the notice as printed; it names
+no license, so the copyright stands. The preface warns that the corrections of
+this edition "may result in a different pagination with respect to the original
+paper version of the book" while "there are, however, no changes in the
+numbering of equations, theorems, remarks, etc."; so the theorem numbers below
+hold for the 1992 print, the page numbers are the web edition's (printed page n
+is PDF page n + 16), and the print was not inspected. The statements were read
+on the page images.
 
 ## Digest and reading status
 

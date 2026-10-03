@@ -51,8 +51,7 @@ the footer "Cybernetics and Systems: An International Journal,
 27:473–486, 1996", "Copyright © 1996 Taylor & Francis" and the journal's
 article code. Held as
 [banerji_1996_some_properties_3n1_function.pdf](banerji_1996_some_properties_3n1_function.pdf):
-366,116 bytes, SHA-256
-`8b02287a4036d9504917e36816d07165ef360d913404c89db9151b251bb55b70`.
+366,116 bytes.
 
 ## Digest and reading status
 

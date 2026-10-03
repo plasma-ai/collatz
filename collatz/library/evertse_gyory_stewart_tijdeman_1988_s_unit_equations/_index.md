@@ -66,25 +66,24 @@ log id LOG_0028 of work PPN356556735_0092
 PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`). Held
 as
 [evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf](evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf):
-1,531,118 bytes, SHA-256
-`1422cf5499e78a6b2dae49e610bc9022e28c45f2de24bdd2612e21bac2c45ddc`. It has
-19 PDF pages (a GDZ title-and-terms sheet, journal pages 461–477 on PDF
-pages 2–18, and a blank page) and is the copy the est_uniform_count_check
-lead read. The article pages carry no text layer, so every statement below was
-read on the page images. Its first sheet prints these terms, quoted verbatim:
-"The Goettingen State and University Library provides access to digitized
-documents strictly for noncommercial educational, research and private purposes
-and makes no warranty with regard to their use for other purposes. Some of our
-collections are protected by copyright. Publication and/or broadcast in any form
-(including electronic) requires prior written permission from the Goettingen
-State- and University Library. Each copy of any part of this document must
-contain there Terms and Conditions. With the usage of the library's online
-system to access or download a digitized document you accept the Terms and
-Conditions. Reproductions of material on the web site may not be made for or
-donated to other repositories, nor may be further reproduced without written
-permission from the Goettingen State- and University Library. For reproduction
-requests and permissions, please contact us. If citing materials, please give
-proper attribution of the source." The card records the terms as printed.
+1,531,118 bytes. It has 19 PDF pages (a GDZ title-and-terms sheet, journal pages
+461–477 on PDF pages 2–18, and a blank page) and is the copy the
+est_uniform_count_check lead read. The article pages carry no text layer, so
+every statement below was read on the page images. Its first sheet prints these
+terms, quoted verbatim: "The Goettingen State and University Library provides
+access to digitized documents strictly for noncommercial educational, research
+and private purposes and makes no warranty with regard to their use for other
+purposes. Some of our collections are protected by copyright. Publication and/or
+broadcast in any form (including electronic) requires prior written permission
+from the Goettingen State- and University Library. Each copy of any part of this
+document must contain there Terms and Conditions. With the usage of the
+library's online system to access or download a digitized document you accept
+the Terms and Conditions. Reproductions of material on the web site may not be
+made for or donated to other repositories, nor may be further reproduced without
+written permission from the Goettingen State- and University Library. For
+reproduction requests and permissions, please contact us. If citing materials,
+please give proper attribution of the source." The card records the terms as
+printed.
 
 ## Digest and reading status
 

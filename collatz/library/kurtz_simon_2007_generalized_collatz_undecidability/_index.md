@@ -40,8 +40,7 @@ nor the volume's front matter; the published chapter's text and numbering
 were not compared with it. No license notice is printed, and no publisher page
 applies to the authors' copy; the term is unstated. Held as
 [kurtz_simon_2007_generalized_collatz_undecidability.pdf](kurtz_simon_2007_generalized_collatz_undecidability.pdf):
-69,284 bytes, SHA-256
-`f50740be0eabb454b378e5020b28c71b2ba9c39e957f47708005f125de040473`.
+69,284 bytes.
 
 ## Digest and reading status
 

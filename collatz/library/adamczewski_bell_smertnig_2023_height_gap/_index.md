@@ -34,8 +34,7 @@ is the same typeset edition as the held copy (47 pages, the same first page
 and creation date) with different bytes; it is not held a second time.
 Held as
 [adamczewski_bell_smertnig_2023_height_gap.pdf](adamczewski_bell_smertnig_2023_height_gap.pdf):
-545,607 bytes, SHA-256
-`fb09f44a38c2af296f3d70b2cfde698134d1d879dc7e3c0750d7fe55de996785`.
+545,607 bytes.
 
 Read status: **claims checked** for the Mahler definition, logarithmic absolute
 Weil height, Landau convention, and Theorems 1.1–1.2, pp. 2526–2528; proofs not

@@ -38,11 +38,10 @@ Crossref bibliographic query on the title and authors returned no matching
 record, so no journal version is asserted here. Inspected copy: the arXiv PDF
 (`https://arxiv.org/pdf/1712.03758v1`). Held as
 [beresnevich_leong_2017_inhomogeneous_shifted.pdf](beresnevich_leong_2017_inhomogeneous_shifted.pdf):
-192,982 bytes, SHA-256
-`471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1712.03758),
-every other right reserved. Its stamp reads "arXiv:1712.03758v1 [math.NT] 11 Dec
-2017"; page numbers below refer to it. The copy carries no printed usage notice.
+192,982 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1712.03758), every other right reserved. Its stamp reads
+"arXiv:1712.03758v1 [math.NT] 11 Dec 2017"; page numbers below refer to it. The
+copy carries no printed usage notice.
 
 ## Digest and reading status
 

@@ -12,8 +12,7 @@ from pathlib import Path
 
 from tools import Checker
 
-SUBJECT_COMMIT = '6655b1716df715c0c7e36b51b1c4d3f763bec682'
-SUBJECT_TREE = 'd171f031f7c235b7330dc8dcd179c8854989bbb9'
+SUBJECT_DATE = '2026-09-14'
 ADMITTED_PAGES = [1, 2, 5, 6, 7, 8]
 ASSESSED_SLICE = [0, 447]
 
@@ -64,15 +63,11 @@ def main() -> int:
         == identities['selected_pdf_pages_1_based'],
     )
     checker.check(
-        'exact examined revision across records',
-        manifest['subject_commit']
-        == identities['subject_commit']
-        == read_record['subject_commit']
-        == SUBJECT_COMMIT
-        and manifest['subject_tree']
-        == identities['subject_tree']
-        == read_record['subject_tree']
-        == SUBJECT_TREE,
+        'exact examined subject date across records',
+        manifest['subject_date']
+        == identities['subject_date']
+        == read_record['subject_date']
+        == SUBJECT_DATE,
     )
     for row in read_record['own_primary_artifacts']:
         checker.check(

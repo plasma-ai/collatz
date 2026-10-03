@@ -9,7 +9,7 @@ and explicit application limits found no concrete mismatch. Here
 proof, historical-verification, application, claim-standing, or tier verdict.
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
-Frozen subject: `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The full source-page subjects are:
 

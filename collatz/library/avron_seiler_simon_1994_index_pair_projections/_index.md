@@ -46,8 +46,7 @@ images. The first page prints "Copyright © 1994 by Academic Press, Inc.
 All rights of reproduction in any form reserved." and no license notice.
 Held as
 [avron_seiler_simon_1994_index_pair_projections.pdf](avron_seiler_simon_1994_index_pair_projections.pdf):
-497,873 bytes, SHA-256
-`1682e59f01b7e2ff6e5ab74cf950c3df2f95f0b7fc051bb212ed210aa247011d`.
+497,873 bytes.
 
 ## Digest and reading status
 

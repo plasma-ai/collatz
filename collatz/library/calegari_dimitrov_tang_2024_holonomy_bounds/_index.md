@@ -63,10 +63,8 @@ Physical pages 1–12 have printed page numbers 1–12, respectively; the
 The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2408.15403v2`); the copy's
 retrieval date was not recorded. Held as
 [calegari_dimitrov_tang_2024_holonomy_bounds.pdf](calegari_dimitrov_tang_2024_holonomy_bounds.pdf):
-4,517,169 bytes, SHA-256
-`84c672bd39259ab7cf8e004241f0c132e530d66dff1128d1dc1e7eb653aaa771`. The arXiv
-record for v2 states the Creative Commons Attribution 4.0 license
-(https://creativecommons.org/licenses/by/4.0/).
+4,517,169 bytes. The arXiv record for v2 states the Creative Commons Attribution
+4.0 license (https://creativecommons.org/licenses/by/4.0/).
 
 No original source-named effective bound with (mu, kappa, q0) for the
 (ln 2, ln 3) plane was located in the permitted visible statement, definition,

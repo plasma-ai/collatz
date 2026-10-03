@@ -28,10 +28,8 @@ Statements inspected in [arXiv:math/0512006v4](https://arxiv.org/abs/math/051200
 11 July 2008, a 28-page preprint.
 The inspected version is retained unchanged. Held as
 [lagarias_2009_ternary_expansions_powers_2.pdf](lagarias_2009_ternary_expansions_powers_2.pdf):
-282,733 bytes, SHA-256
-`565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:math/0512006),
-every other right reserved.
+282,733 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:math/0512006), every other right reserved.
 
 ## Digest and reading status
 

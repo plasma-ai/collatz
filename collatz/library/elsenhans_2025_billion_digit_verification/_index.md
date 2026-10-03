@@ -28,4 +28,4 @@ The reported experiment includes 400 examples at one billion decimal places and 
 
 The near-linear complexity discussion is conditional on a linear bound for total stopping time in input bit length. The observed stopping-time distribution does not prove that assumption or universal convergence.
 
-The [exact PDF](https://arxiv.org/pdf/2502.16743v1) carries arXiv's nonexclusive distribution license; no broader redistribution grant was verified. Held as [elsenhans_2025_billion_digit_verification.pdf](elsenhans_2025_billion_digit_verification.pdf): 106,498 bytes, SHA-256 `3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262`.
+The [exact PDF](https://arxiv.org/pdf/2502.16743v1) carries arXiv's nonexclusive distribution license; no broader redistribution grant was verified. Held as [elsenhans_2025_billion_digit_verification.pdf](elsenhans_2025_billion_digit_verification.pdf): 106,498 bytes.

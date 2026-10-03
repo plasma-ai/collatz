@@ -118,9 +118,8 @@ recomputed, and this transcription does not verify that construction.
 
 ## Coverage and limits
 
-The held publisher PDF has 24 pages and SHA-256
-`c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1`.
-The following locations were checked against its page images.
+The held publisher PDF has 24 pages. The following locations were
+checked against its page images.
 
 | Printed page | PDF page (index) | Inspected material retained here |
 | --- | --- | --- |

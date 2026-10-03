@@ -1,20 +1,14 @@
 {
   "kind": "F2_RJ_PRIMARY_READ_RECORD",
   "reviewer": "an isolated fresh-context reviewer (model gpt-6-astra)",
-  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
-  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "subject_date": "2026-09-14",
   "primary": {
     "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
-    "git_mode_and_blob": "100644 blob bcdb0c3a68917923e850c63d5f5dff152b706f09\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "git_mode": "100644",
     "snapshot": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
     "check": "MATCH",
     "content_displayed": false,
-    "git_extraction_argv": [
-      "git",
-      "cat-file",
-      "blob",
-      "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf"
-    ],
+    "git_extraction": "git cat-file blob of collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf as it stood on 2026-09-14",
     "delivery_snapshot": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
     "content_display_note": "Whole PDF not displayed; only admitted file pages rendered/read."
   },
@@ -1216,7 +1210,7 @@
   "completion_status": "All required literal comparisons completed; interpretation classifications remain limited as recorded.",
   "retention_edition": {
     "kind": "portable scientific metadata edition",
-    "maintenance": "Digest and byte-count members omitted; the subject is identified by its revision and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path; render commands rebased from the working copy to the held PDF; the reviewer's node name and the delivery-stage marker are replaced by the reviewer's role and model; the reviewer's page renders and text aids formerly listed under own_primary_artifacts are not retained, and the page-limited commands in primary_commands_actually_used reproduce them from the held PDF; the exposure note's harness word for the unread message channel is replaced by 'message channel'.",
+    "maintenance": "Digest and byte-count members omitted; the subject is identified by its date and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path; render commands rebased from the working copy to the held PDF; the reviewer's node name and the delivery-stage marker are replaced by the reviewer's role and model; the reviewer's page renders and text aids formerly listed under own_primary_artifacts are not retained, and the page-limited commands in primary_commands_actually_used reproduce them from the held PDF; the exposure note's harness word for the unread message channel is replaced by 'message channel'.",
     "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
   }
 }

@@ -24,11 +24,11 @@ attribution at consumer lines 41–51. It records an unsuccessful attempted
 refutation of those attributions. It is not a verification of the theorem's
 mathematical truth, source proof, consumer application or any Collatz claim tier.
 
-The exact subject revision is
-`f298f5c78deb1085c381fbc8b23a008d693c4555`. The original report identifies the
-source card as I (lines 1–83), extraction as R (1–100), and the named consumer
-as C. These are coordinates in the reviewed bytes, before the added retention
-notices and any generated navigation.
+The exact subject is the named paths as they stood on 2026-09-11T07:57:27Z.
+The original report identifies the source card as I (lines 1–83), extraction
+as R (1–100), and the named consumer as C. These are coordinates in the
+reviewed bytes, before the added retention notices and any generated
+navigation.
 
 That revision is not in the repository's history, so the two reviewed source
 pages are preserved as plain files under [`assets/subject/`](assets/subject/),
@@ -36,16 +36,15 @@ at their repository-relative paths of that revision:
 [`_index.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_1/_index.md.txt)
 and
 [`theorem_1_2.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_1/theorem_1_2.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card.
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card.
 
 The consumer is
 `research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`.
-Its bytes at the reviewed revision are identical to that file at main revision
-`71e3260b36f0`, so `git show 71e3260b36f0:collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`
-recovers the reviewed consumer; that recoverability does not expand the
-examination's consumer read set.
+Its bytes at the reviewed revision were identical to that file as it stood on
+2026-09-11T11:53:54Z; the text of that date is not retained here, and that
+identity does not expand the examination's consumer read set.
 
 ## Assessment and unassessed clauses
 

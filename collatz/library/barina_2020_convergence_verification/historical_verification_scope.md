@@ -139,8 +139,8 @@ File pages 4, 5 and 8 were not inspected as images. References cited by the
 definition paragraphs were not followed. The author-reading account above remains historical. The
 [[library/barina_2020_convergence_verification/evidence/verify/historical_verification_scope/_index|attached independent record]]
 reports a scoped historical source-statement and explicit-definition fidelity
-PASS at revision `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`. Its broader
-permitted-page contextual exposure is recorded separately; it does not certify
-the computation, endpoint/convention bridge, application, later publication or
-tier. The new retention/status text is outside the reviewed pin and receives no
-new verdict; source hypotheses and convention seams remain as stated.
+PASS as of 2026-09-11. Its broader permitted-page contextual exposure is
+recorded separately; it does not certify the computation, endpoint/convention
+bridge, application, later publication or tier. The new retention/status text is
+outside the reviewed pin and receives no new verdict; source hypotheses and
+convention seams remain as stated.

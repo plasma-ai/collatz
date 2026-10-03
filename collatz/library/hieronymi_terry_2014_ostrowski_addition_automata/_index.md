@@ -33,10 +33,8 @@ appear in the *Notre Dame Journal of Formal Logic*. The journal publication
 cited below is a separate, unexamined edition; identical text or pagination is
 not asserted. The held file has 17 file pages. Held as
 [hieronymi_terry_2014_ostrowski_addition_automata.pdf](hieronymi_terry_2014_ostrowski_addition_automata.pdf):
-156,617 bytes, SHA-256
-`443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1407.7000), every
-other right reserved.
+156,617 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1407.7000), every other right reserved.
 
 ## Digest and reading status
 
@@ -97,8 +95,7 @@ definitions or source-proof findings.
 
 The exact citation in
 [[theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
-(lines 201–205 of the cited page at revision
-`345444af43d907a6f5046a83cb12d469b1a6ff90`) calls this adder a held input for
-the named door, not grounding consumed by that page. No application or model
+(lines 201–205 of the cited page as of 2026-09-12) calls this adder a held input
+for the named door, not grounding consumed by that page. No application or model
 bridge is established here. The other catalog hooks retain their unexamined
 standing.

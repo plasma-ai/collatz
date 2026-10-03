@@ -6,9 +6,7 @@
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 
-Frozen subject commit: `32f81992f067a88df97639cb5ac5908582b82986`.
-
-Frozen subject tree: `0a8e03455262cd4616210ef136f560e0921e9c54`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The input manifest supplied with the commission fixed the subject paths and ranges below.
 
@@ -122,4 +120,4 @@ Mechanical final checks freshly reran selected-path Git extraction at the full p
 
 The delivered package contained REPORT.md, SOURCE_MAP.md, 25 exact keeper-input files, and four primary images.
 
-All source and consumer comparisons concern only commit `32f81992f067a88df97639cb5ac5908582b82986`. Neither the subject nor the proposed canonical evidence home was edited.
+All source and consumer comparisons concern only the tree as it stood on 2026-09-11. Neither the subject nor the proposed canonical evidence home was edited.

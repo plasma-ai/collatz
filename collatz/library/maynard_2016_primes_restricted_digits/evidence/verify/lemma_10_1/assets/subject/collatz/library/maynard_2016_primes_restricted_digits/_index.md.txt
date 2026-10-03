@@ -28,9 +28,7 @@ modulus hypotheses, and the immediate definitions in the held v2.
 The held PDF identifies James Maynard, *Primes with restricted digits*,
 arXiv:1604.01041v2 [math.NT], dated 28 October 2019 in its first-page margin.
 The folder's 2016 identifier does not date this held revision. The holding has
-70 PDF pages and SHA-256
-`d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a`.
-Its original filename and bytes are preserved.
+70 PDF pages. Its original filename and bytes are preserved.
 
 Lemma 10.1 is on printed page 33 (PDF index 32, counting from zero).
 Its immediate notation and definition locations are printed pages 1, 5 and 6

@@ -45,8 +45,7 @@ carrying the printed pages 224–231, the publisher's typeset file with a
 reliable text layer; the first page prints "© 2014 Elsevier Inc. All
 rights reserved." and no license notice. Held as
 [shparlinski_2014_exponential_functions_prime_power.pdf](shparlinski_2014_exponential_functions_prime_power.pdf):
-284,592 bytes, SHA-256
-`bda90ddd331a386afe8e7950bdea3e6698e589e873b770edea40b71255cea179`.
+284,592 bytes.
 
 The paper's inputs (2) and (3) are Theorems 3 and 5 of Korobov's
 Mat. Sb. 89 (1972) paper, its reference [7], carded at

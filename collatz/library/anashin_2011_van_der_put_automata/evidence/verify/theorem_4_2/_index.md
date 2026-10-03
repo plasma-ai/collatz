@@ -23,17 +23,17 @@ mathematical-truth, forecast-restriction, consumer-application or tier verdict.
 
 ## Frozen subject and filing boundary
 
-The reviewed revision is `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`. That
-revision is not in the repository's history, so the two full source-page
+The reviewed subject is the named paths as they stood on 2026-09-11T03:16:48Z.
+That revision is not in the repository's history, so the two full source-page
 subjects are preserved as plain files under
 [`assets/subject/`](assets/subject/), at their repository-relative paths of
 that revision:
 [`_index.md`](assets/subject/collatz/library/anashin_2011_van_der_put_automata/_index.md.txt)
 and
 [`theorem_4_2.md`](assets/subject/collatz/library/anashin_2011_van_der_put_automata/theorem_4_2.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card.
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card.
 
 Both were read in full, including metadata and qualification-only catalog hooks;
 no linked target was followed. The new filing preserves all their mathematical
@@ -45,10 +45,9 @@ this PASS solely by retaining its filename.
 
 The sole consumer is
 `research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`.
-Its bytes at the reviewed revision are identical to that file at main revision
-`29e1532e74d6`, so `git show 29e1532e74d6:collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`
-recovers the reviewed consumer. Only the following separate inclusive ranges
-were read:
+Its bytes at the reviewed revision were identical to that file as it stood on
+2026-09-11T07:04:16Z; the text of that date is not retained here. Only the
+following separate inclusive ranges were read:
 
 | Range at reviewed pin | Role |
 | --- | --- |

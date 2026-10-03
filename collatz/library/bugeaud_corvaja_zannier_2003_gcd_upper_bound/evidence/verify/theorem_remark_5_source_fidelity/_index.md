@@ -22,11 +22,9 @@ retains the clause-level findings, exact locators and complete exposure account.
 
 ## Frozen subject and filing boundary
 
-The original subject is revision `dc4da98f50618f1db8372ddbd4421f532af498c5`,
-which is in the repository's history. The frozen source card is `_index.md`
-in this source home at that revision, recoverable with
-`git show dc4da98f50618f1db8372ddbd4421f532af498c5:collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md`.
-Its full text was permitted for identity and honest
+The original subject is the text of 2026-09-11. The frozen source card is
+`_index.md` in this source home as it stood on that date; that text is not
+retained here. Its full text was permitted for identity and honest
 reading-status qualification; the actual fidelity subject was the named
 statement and attribution inside the status paragraph. The source map
 identifies that statement at offsets 1894–2074. Other catalog hooks

@@ -25,9 +25,8 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [bennett_2001_pillai_exponential_equations.pdf](bennett_2001_pillai_exponential_equations.pdf):
-215,727 bytes, SHA-256
-`e4f14653bbde660ae524ceec09cd9dfe18928f67ed6e48ccaef223078feefe41`. Page 1
-prints "©Canadian Mathematical Society 2001."; no license is stated.
+215,727 bytes. Page 1 prints "©Canadian Mathematical Society 2001."; no license
+is stated.
 
 ## Digest and reading status
 

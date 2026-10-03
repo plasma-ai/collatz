@@ -30,8 +30,7 @@ No general redistribution permission was verified under the legacy arXiv
 license: the abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0411141v2, read 2026-10-02), every other right
 reserved. Held as
-[lagarias_2006_wild_wooley.pdf](lagarias_2006_wild_wooley.pdf): 141,602 bytes,
-SHA-256 `1456ac1b98bc800f27cecadbe1289d64700c3bf3b00be53fa2e24a70df3734e0`.
+[lagarias_2006_wild_wooley.pdf](lagarias_2006_wild_wooley.pdf): 141,602 bytes.
 
 **Read status: claims checked for Theorem 2.1, preprint p. 4**, and the
 semigroup and irreducibility definitions in Section 1. The proof structure was

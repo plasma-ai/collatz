@@ -38,8 +38,7 @@ a CC-BY license, no version named (https://doi.org/10.4064/aa123-1-2, read
 2026-10-02): 33 PDF pages carrying the printed pages 9–41, with a text layer.
 Held as
 [gyory_yu_2006_s_unit_decomposable_form_bounds.pdf](gyory_yu_2006_s_unit_decomposable_form_bounds.pdf):
-310,652 bytes, SHA-256
-`40ee488ceeffa7df33620238bc162f4dd222acc9f86a34d6ee6f6222b155bdcd`.
+310,652 bytes.
 
 ## Digest and reading status
 

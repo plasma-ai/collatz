@@ -28,11 +28,9 @@ dated July 10, 2002; page references below use that manuscript, not the journal
 pagination. No explicit redistribution license was established for this copy.
 Held as
 [monks_yazinski_2004_autoconjugacy.pdf](monks_yazinski_2004_autoconjugacy.pdf):
-172,339 bytes, SHA-256
-`3fcf49c2e0a24a65c6ed11cd25d34964e4949e26e6a381181c5e6d6ae31ed7e1`. The file
-prints no notice; the hosting site's only rights statement is its footer
-"Copyright © Kenneth G. Monks", with no grant (https://monks.scranton.edu/,
-read 2026-10-02).
+172,339 bytes. The file prints no notice; the hosting site's only rights
+statement is its footer "Copyright © Kenneth G. Monks", with no grant
+(https://monks.scranton.edu/, read 2026-10-02).
 
 **Read status: claims checked** for Theorem 2.1, including its final
 positive-integer clause, with the definitions in Sections 1–2 read. The proof

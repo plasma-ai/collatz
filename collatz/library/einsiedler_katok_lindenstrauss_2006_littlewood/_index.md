@@ -28,9 +28,7 @@ December 22, 2006, with journal pagination. The
 [primary PDF](https://arxiv.org/pdf/math/0612721v1) is publicly accessible.
 The inspected version is retained unchanged. Held as
 [einsiedler_katok_lindenstrauss_2006_littlewood.pdf](einsiedler_katok_lindenstrauss_2006_littlewood.pdf):
-441,125 bytes, SHA-256
-`8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36`. The arXiv
-abstract page reads "assumed 1991-2003 license"
+441,125 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0612721v1, read 2026-10-02): arXiv's assumed
 license, every other right reserved.
 

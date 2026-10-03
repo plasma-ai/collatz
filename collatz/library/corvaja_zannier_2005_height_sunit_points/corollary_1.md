@@ -199,9 +199,9 @@ established by this extraction. The paragraph's claimed reachable application
 is not examined; this link supplies citation context only.
 
 The [source card](_index.md) preserves the earlier INCOMPLETE source-fidelity
-record about revision `dc4da98f50618f1db8372ddbd4421f532af498c5`. That record
-is not a verdict on this result page. Its report and archives were not read
-for this account. No mathematical standing of L568 is changed.
+record about the text of 2026-09-11. That record is not a verdict on this
+result page. Its report and archives were not read for this account. No
+mathematical standing of L568 is changed.
 
 No detailed proof location for Corollary 1 is established from the deliberately
 read regions. **Source proofs are unread and unverified.** Theorem 1 is used

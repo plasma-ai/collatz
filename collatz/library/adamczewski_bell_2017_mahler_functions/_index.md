@@ -27,10 +27,9 @@ The earlier [arXiv:1303.2019v1](https://arxiv.org/abs/1303.2019v1) has the title
 *A problem around Mahler functions*; its numbering is not the citation pin here.
 No redistribution license was established. Held as
 [adamczewski_bell_2017_mahler_functions.pdf](adamczewski_bell_2017_mahler_functions.pdf):
-1,196,448 bytes, SHA-256
-`88085d79ade16fc9ac9de098a2f3101b6d2fc4e21f15d1f25b6b2b4f24b84ff8`. No notice is
-printed in the file, and the journal's article page states no copyright or
-license term (https://journals.sns.it/index.php/annaliscienze/article/view/574,
+1,196,448 bytes. No notice is printed in the file, and the journal's article
+page states no copyright or license term
+(https://journals.sns.it/index.php/annaliscienze/article/view/574,
 read 2026-10-02); the term is unstated.
 
 Read status: **claims checked** for Definition 1.1, the independence convention,

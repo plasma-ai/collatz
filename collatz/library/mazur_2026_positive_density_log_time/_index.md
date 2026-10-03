@@ -56,17 +56,12 @@ Version 2 statement checked; the native L715 claim records adaptation standing.
 Lech Mazur, *Explicit Positive-Density Collatz Convergence in Logarithmic Time*,
 version 2, September 5, 2026, 13 pages. The canonical inspected text is the
 [version 2 PDF](https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf).
-Inspected edition: SHA-256
-`662016da90b3f611b3a796a478818e835406213ed1a47606d99a822ecd617532`, the
-only identity of the edition read. The file that URL served on 2026-09-21 is
-a later revision, whose first page prints "Date: September 6, 2026; version
-2.1": the same title and author, 13 pages, and an abstract stating the same
-523/50 time constant. It is held as
+The file that URL served on 2026-09-21 is a later revision, whose first page
+prints "Date: September 6, 2026; version 2.1": the same title and author, 13
+pages, and an abstract stating the same 523/50 time constant. It is held as
 [mazur_2026_positive_density_log_time_v2_1.pdf](mazur_2026_positive_density_log_time_v2_1.pdf):
-186,494 bytes, SHA-256
-`a7e8a0ad049bc1de16d67be5cb5c3b5890f85ee231bb079f4289c657753fb64a`. No notice is
-printed; the publisher's formalization page states that the paper has hosting
-permission with no general open-content license
+186,494 bytes. No notice is printed; the publisher's formalization page states
+that the paper has hosting permission with no general open-content license
 (https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/,
 read 2026-10-02), so every other right is reserved; the Apache-2.0 term there
 covers the Lean source only, which this card does not hold. The version 2 bytes

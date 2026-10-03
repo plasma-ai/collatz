@@ -4,7 +4,7 @@ Final source map. REPORT.md gives a scoped PASS for literal source-statement fid
 
 ## Frozen identity and reconstruction
 
-All Git inputs below are pinned to commit `32f81992f067a88df97639cb5ac5908582b82986`, tree `0a8e03455262cd4616210ef136f560e0921e9c54`. Every whole-file identity matched before semantic reading.
+All Git inputs below are pinned to the tree as it stood on 2026-09-11. Every whole-file identity matched before semantic reading.
 
 The allowed Git-byte snapshot lives at `keeper_inputs/frozen/`. Unrestricted files use their repository-relative paths. Restricted files exist only under their source path plus `.lines-FIRST-LAST`; their whole-file bodies have not been saved. These retained bytes support reconstruction of the permitted packet even if the historical commit is not available. They do not reconstruct the excluded full consumer or catalog, and they do not constitute a complete Git tree.
 

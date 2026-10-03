@@ -46,8 +46,7 @@ statements must be read on the page images; the first page prints
 "Copyright © 1987 by Academic Press, Inc. All rights of reproduction in
 any form reserved." and no license notice. Held as
 [de_weger_1987_exponential_diophantine_lattice_reduction.pdf](de_weger_1987_exponential_diophantine_lattice_reduction.pdf):
-1,811,806 bytes, SHA-256
-`f9cf0b9cd537d260484235232be715c7ed45984e375f72e20e0b5b1d2c5c3c2b`.
+1,811,806 bytes.
 
 The held tract carded at
 [[library/de_weger_1989_algorithms_diophantine_equations/_index|de Weger (1989)]]

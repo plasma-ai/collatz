@@ -65,12 +65,8 @@ Inspected copy: the chapter file posted on that page,
 (PostScript produced by dvips(k) 5.86 from the book's TeX source
 `livre.dvi`), converted to PDF with Ghostscript 10.07.1. Held as
 [lothaire_2002_algebraic_combinatorics_words.pdf](lothaire_2002_algebraic_combinatorics_words.pdf):
-439,435 bytes, SHA-256
-`841e68b6cafdb7684aee51051028a8e33ddf4e9f4ffc5f9e970c926b61038348`. The
-PostScript container it was converted from is not held: `C2.ps`, 734,152
-bytes, SHA-256
-`7fcfce057d40ee0cdc3cc6da806291b041849ac50ca557c43d623cb9d5688a3d`, the
-only identity of the edition read. The PDF has 58 pages. The file is the typeset
+439,435 bytes. The PostScript container it was converted from is not held:
+`C2.ps`, 734,152 bytes. The PDF has 58 pages. The file is the typeset
 chapter, paginated 40–97 with running heads "Sturmian Words" and the section
 titles, without a date or version stamp; its pagination is that of the source
 file, and the printed CUP edition's page numbers for chapter 2 were not
@@ -85,12 +81,11 @@ on, is held beside it in the same form: the chapter file
 same page, fetched 2026-09-21 and converted to PDF with Ghostscript 10.07.1;
 the PostScript container is not held. Held as
 [lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf](lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf):
-345,051 bytes, SHA-256
-`5602f46d75d51f4b4c2d731eb25fadf5502c76db285463e6c0d5c560bfe4c782`. For the
-chapter 2 file, the publisher's book page shows "© Cambridge University Press
-2002" and names no license (https://doi.org/10.1017/CBO9781107326019, read
-2026-10-02), so its term is reserved; the chapter 1 file is a pre-publication
-rendering with no title or copyright page, and the hosting page states no terms
+345,051 bytes. For the chapter 2 file, the publisher's book page shows "©
+Cambridge University Press 2002" and names no license
+(https://doi.org/10.1017/CBO9781107326019, read 2026-10-02), so its term is
+reserved; the chapter 1 file is a pre-publication rendering with no title or
+copyright page, and the hosting page states no terms
 (http://www-igm.univ-mlv.fr/~berstel/Lothaire/, read 2026-10-02), so its term is
 unstated. The PDF has 39 pages, paginated 1–39, with the same defective text
 layer as the chapter 2 file (the letter "c" and the fi and fl ligatures are

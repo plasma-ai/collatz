@@ -40,12 +40,11 @@ cover and journal pages 329–354), reached from the
 [catalog record](https://www.numdam.org/item/CM_1988__66_3_329_0/) through its
 PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`). Held as
 [evertse_gyory_1988_weighted_unit_equations.pdf](evertse_gyory_1988_weighted_unit_equations.pdf):
-1,891,369 bytes, SHA-256
-`2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0`. It is the
-copy L611's import row and L580's evertse_primary_pass lead read. Its cover
-carries this notice, quoted verbatim: "© Foundation Compositio Mathematica,
-1988, tous droits réservés. L’accès aux archives de la revue « Compositio
-Mathematica » (http://http://www.compositio.nl/) implique l’accord avec les
+1,891,369 bytes. It is the copy L611's import row and L580's
+evertse_primary_pass lead read. Its cover carries this notice, quoted verbatim:
+"© Foundation Compositio Mathematica, 1988, tous droits réservés. L’accès aux
+archives de la revue « Compositio Mathematica »
+(http://http://www.compositio.nl/) implique l’accord avec les
 conditions générales d’utilisation (http://www.numdam.org/conditions). Toute
 utilisation commerciale ou impression systématique est constitutive d’une
 infraction pénale. Toute copie ou impression de ce fichier doit contenir la

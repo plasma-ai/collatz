@@ -14,7 +14,7 @@ Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This
 context neither authored nor collaborated on the subject and had no previous
 review or private author context for it.
 
-Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`.
+Frozen subject: the paths named below as of 2026-09-11.
 `SOURCE_MAP.md` lists every repository path, original inclusive excerpt range,
 and actual read coverage. All four source pages, including their frontmatter
 and descriptive summaries, are included in the fidelity scope. Consumer coverage is confined to

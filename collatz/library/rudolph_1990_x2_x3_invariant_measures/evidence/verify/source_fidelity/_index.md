@@ -28,19 +28,18 @@ sibling records' `.md.txt` names. The result is an accepted focused
 source-attribution comparison, with findings and no proof verification or
 claim-tier warrant.
 
-The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
-`d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card, Theorem 4.9 and
-Corollary 4.10 accounts, and only a slice of the `rj_affine_rigidity_program`
-card, preserved below as `consumer_excerpt.txt`. The whole consumer slice was
-assessed for source-facing attribution. The whole consumer was handled opaquely;
-no surrounding argument was read. That commit is not in this repository's
-history. The exact pages the reviewer read are preserved as plain files under
-`assets/artifacts/subject/` at their repository-relative paths, byte for byte as
-reviewed, including the source card's own SHA-256 provenance line for the held
-PDF: the source card `_index.md`, `theorem_4_9.md`, `corollary_4_10.md`, and the
-consumer slice as `consumer_excerpt.txt`. The [input
-identities](assets/INPUT_IDENTITIES.json) map each reviewed path and the
-consumer slice bounds to those snapshots.
+The exact subject is the named paths as they stood on 2026-09-14: the source
+card, Theorem 4.9 and Corollary 4.10 accounts, and only a slice of the
+`rj_affine_rigidity_program` card, preserved below as `consumer_excerpt.txt`.
+The whole consumer slice was assessed for source-facing attribution. The whole
+consumer was handled opaquely; no surrounding argument was read. That commit is
+not in this repository's history. The exact pages the reviewer read are
+preserved as plain files under `assets/artifacts/subject/` at their
+repository-relative paths, as reviewed apart from the held PDF's digest, dropped
+from the source card's provenance line: the source card `_index.md`,
+`theorem_4_9.md`, `corollary_4_10.md`, and the consumer slice as
+`consumer_excerpt.txt`. The [input identities](assets/INPUT_IDENTITIES.json) map
+each reviewed path and the consumer slice bounds to those snapshots.
 
 The primary was the held
 [PDF](../../../rudolph_1990_x2_x3_invariant_measures.pdf) on the
@@ -53,7 +52,7 @@ from assessed regions, including incidental proof context. It records the
 reviewer's own 200-dpi page images and a 400-dpi enlargement of the page-5
 measure-class line; images controlled the hats and formulas that text
 extraction lost. Those renders and their text aids are not retained: the
-examination read the held PDF at the recorded revision, and the read record's
+examination read the held PDF on the recorded date, and the read record's
 page-limited commands reproduce them from it.
 
 ## Findings and disposition
@@ -107,7 +106,7 @@ they do not certify provider history or the author's earlier reading record.
 The report and clause map are the reviewer's text apart from the lines named
 above; the source snapshots and raw slice are the reviewer's, findings theirs.
 The read and identity JSON files are **portable metadata editions**: they
-identify the subject by its revision, its repository-relative paths and the
+identify the subject by its date, its repository-relative paths and the
 snapshots under `assets/artifacts/subject/`, carry no runtime-only manifest
 provenance, name the reviewer by role and model, and each file's
 `retention_edition` member states that standing. The read record's list of the

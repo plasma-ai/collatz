@@ -39,9 +39,7 @@ asserted. The footnote on page 1 records support by RFBR grant
 (`https://arxiv.org/pdf/1006.5413`, stamp "arXiv:1006.5413v1 [math.NT]
 28 Jun 2010"); page numbers below refer to it. Held as
 [rochev_2010_q_hypergeometric_measures.pdf](rochev_2010_q_hypergeometric_measures.pdf):
-131,037 bytes, SHA-256
-`1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843`. The
-arXiv record names arXiv's non-exclusive distribution license
+131,037 bytes. The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:1006.5413), every other right reserved. No redistribution license
 is verified, and the copy carries no printed usage notice.
 

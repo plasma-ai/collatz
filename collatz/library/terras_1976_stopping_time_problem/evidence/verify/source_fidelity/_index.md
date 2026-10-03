@@ -54,11 +54,9 @@ integers*, *Acta Arithmetica* 30 (1976), 241-252. Its canonical retained home is
 [the primary PDF](../../../terras_1976_stopping_time_problem.pdf).
 
 The preserved subject is defined by `assets/INPUT_MANIFEST.json`.
-Its recorded base revision is
-`b761fd5d05184013f7851678bd04dda498db498c`, which is in this repository's
-history; the snapshots themselves, rather than an assumption that the extracts
-already existed at that revision, identify this review's subject. All paths in
-the following list are below
+Its recorded base date is 2026-09-10; the snapshots themselves, rather than an
+assumption that the extracts already existed on that date, identify this
+review's subject. All paths in the following list are below
 `collatz/library/terras_1976_stopping_time_problem/`.
 
 - `_index.md`
@@ -66,8 +64,8 @@ the following list are below
 - `theorems_1_11_and_1_17.md`
 
 The exact snapshots are retained under `assets/input/subject/`, with `.txt`
-appended to original Markdown filenames and byte for byte as reviewed,
-including the source card's own SHA-256 provenance line for the held PDF; each
+appended to original Markdown filenames, as reviewed apart from the held PDF's
+digest, dropped from the source card's provenance line; each
 subject and consumer row's `snapshot_path` names its retained copy before that
 appended `.txt`, and the `source` row's staging path holds no retained copy.
 This review's durable home is:

@@ -17,24 +17,23 @@ updated: 2026-09-11T07:02:21Z
 
 **PASS for the original source-statement fidelity subject.** The
 [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
-identify the independent fresh-context examination (model gpt-6-astra) at
-`8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
-The subject comprises the complete original digest and Theorem 4 page. That
-revision is not in the repository's history, so both pages are preserved as
-plain files under [`assets/subject/`](assets/subject/), at their
-repository-relative paths of that revision:
+identify the independent fresh-context examination (model gpt-6-astra) as of
+2026-09-11T03:44:14Z. The subject comprises the complete original digest and
+Theorem 4 page. That revision is not in the repository's history, so both pages
+are preserved as plain files under [`assets/subject/`](assets/subject/), at
+their repository-relative paths of that revision:
 [`_index.md`](assets/subject/collatz/library/kesten_1966_bounded_remainder/_index.md.txt)
 and
 [`theorem_4.md`](assets/subject/collatz/library/kesten_1966_bounded_remainder/theorem_4.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card. The consumer
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card. The consumer
 `theory/g2_divergence/z/L346_balanced_word_kill/_index.md` at the reviewed
-revision is byte-identical to that file at main revision `17205d4eef37`, so
-`git show 17205d4eef37:collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md`
-recovers it. L346 lines 47–57 are setting context only; within lines 130–140,
-comparison is limited to Kesten-facing attribution, conventions and disclosed
-application limits. Partial boundary sentences were not completed.
+revision was byte-identical to that file as it stood on 2026-09-11T07:28:10Z,
+and on 2026-10-03 the file was still byte-identical to that text. L346 lines
+47–57 are setting context only; within lines 130–140, comparison is limited to
+Kesten-facing attribution, conventions and disclosed application limits. Partial
+boundary sentences were not completed.
 
 The review's attacks found no concrete mismatch in the literal opening
 Theorem 4, explicit counting and fractional-part definitions, endpoints,

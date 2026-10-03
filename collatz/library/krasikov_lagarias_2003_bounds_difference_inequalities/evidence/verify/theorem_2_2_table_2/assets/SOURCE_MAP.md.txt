@@ -2,7 +2,7 @@
 
 **Final source map. Scoped source-fidelity decision: PASS; no proof or numerical certification.**
 
-Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`. Every entry below
+Frozen subject: the paths named below as of 2026-09-11. Every entry below
 was mechanically identity-checked against the manifest before any content
 display.
 

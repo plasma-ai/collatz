@@ -33,16 +33,14 @@ The inherited catalog records 18 PDF pages; that page count was not
 independently checked by the scoped review below. The copy's URL and retrieval
 date were not recorded. Held as
 [chamberland_1996_continuous_extension_real_line.pdf](chamberland_1996_continuous_extension_real_line.pdf):
-162,368 bytes, SHA-256
-`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`. The author
-preprint prints no notice, and the journal edition is not the held file, so no
-publisher page applies; the term is unstated. Its first page identifies Marc
-Chamberland and the title below. The definition is an unnumbered display in
-Section 1 on printed page 2, PDF page 2 (zero-based index 1). The abstract and
-initial map convention are on printed page 1, PDF page 1 (index 0). These
-held-copy page numbers are distinct from the journal pagination in the
-bibliographic citation; their correspondence has not been established. The
-author-hosted provenance and journal citation below are inherited catalog
+162,368 bytes. The author preprint prints no notice, and the journal edition is
+not the held file, so no publisher page applies; the term is unstated. Its first
+page identifies Marc Chamberland and the title below. The definition is an
+unnumbered display in Section 1 on printed page 2, PDF page 2 (zero-based index
+1). The abstract and initial map convention are on printed page 1, PDF page 1
+(index 0). These held-copy page numbers are distinct from the journal pagination
+in the bibliographic citation; their correspondence has not been established.
+The author-hosted provenance and journal citation below are inherited catalog
 information, not publication details confirmed by the two inspected page
 images.
 
@@ -104,9 +102,9 @@ reading does not verify that derivation or extend the introduction's clause.
 The [[library/chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/_index|retained
 independent review]] returned **PASS (refutation-failed)** for the commissioned
 literal definition, necessary explicit shortcut-map/domain conventions,
-held-copy identity/locators, and exact source-facing L171 qualifications at
-revision `61bd1d485388ad7a5cb422a0eb8962c8389674a8`. Its
-[original report](evidence/verify/extension_definition/assets/REPORT.md.txt)
+held-copy identity/locators, and exact source-facing L171 qualifications as of
+2026-09-11. Its [original
+report](evidence/verify/extension_definition/assets/REPORT.md.txt)
 and [source map](evidence/verify/extension_definition/assets/SOURCE_MAP.md.txt)
 identify the exact assessed inputs and four distinct coverage axes.
 

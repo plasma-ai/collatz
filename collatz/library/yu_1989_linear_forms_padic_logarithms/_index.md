@@ -45,12 +45,10 @@ Polish digital mathematics library
 (`http://matwbn.icm.edu.pl/ksiazki/aa/aa53/aa5321.pdf`, the file the
 journal's IMPAN record for the DOI links). Held as
 [yu_1989_linear_forms_padic_logarithms.pdf](yu_1989_linear_forms_padic_logarithms.pdf):
-7,153,029 bytes, SHA-256
-`5c685fc1a6e0516ff1e58b72919f24b858728b7f5306b9655749bd82423f3e78`. It has
-41 PDF pages with two printed pages per PDF page and no text layer. PDF page
-1 carries the fascicle's contents page ("Conspectus materiae tomi LIII,
-fasciculi 2") and page 107; PDF page k ≥ 2 carries pages 2k + 104 and
-2k + 105, so Theorem 1 (pages 109–110) sits on PDF pages 2 and 3.
+7,153,029 bytes. It has 41 PDF pages with two printed pages per PDF page and no
+text layer. PDF page 1 carries the fascicle's contents page ("Conspectus
+materiae tomi LIII, fasciculi 2") and page 107; PDF page k ≥ 2 carries pages
+2k + 104 and 2k + 105, so Theorem 1 (pages 109–110) sits on PDF pages 2 and 3.
 Everything below was read on the page images. The contents page prints
 "© Copyright by Państwowe Wydawnictwo Naukowe, Warszawa 1989"; nothing
 is inferred from it. IMPAN's article page offers the PDF "Free download

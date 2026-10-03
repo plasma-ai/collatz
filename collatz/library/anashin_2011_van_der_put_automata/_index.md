@@ -39,13 +39,11 @@ mentioned below has not been inspected; its pagination is not used here.
 
 Held as
 [anashin_2011_van_der_put_automata.pdf](anashin_2011_van_der_put_automata.pdf):
-192,921 bytes, SHA-256
-`5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1112.5089), every
-other right reserved. The finiteness criterion is **Theorem 4.2 (Automata
-finiteness criterion)**, manuscript page 7, PDF page 7 (index 6). The
-[[library/anashin_2011_van_der_put_automata/theorem_4_2|canonical extraction
-records both directions, the coefficient conditions and the source
+192,921 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1112.5089), every other right reserved. The finiteness criterion is
+**Theorem 4.2 (Automata finiteness criterion)**, manuscript page 7, PDF page 7
+(index 6). The [[library/anashin_2011_van_der_put_automata/theorem_4_2|canonical
+extraction records both directions, the coefficient conditions and the source
 conventions]].
 
 ## Digest and reading status
@@ -76,9 +74,9 @@ A1' converse door, live Nerode classes against binding-endpoint atoms]]. (A
 circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)
 
-The following preserves the historical author-reading account at revision
-`0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`; the independent fresh-context
-review record below has a separate, broader permitted-page contextual read set.
+The following preserves the historical author-reading account as of 2026-09-11;
+the independent fresh-context review record below has a separate, broader
+permitted-page contextual read set.
 
 Read status: **claims checked**, limited to Theorem 4.2 and the definitions
 and supporting statements specified in the canonical extraction. Primary page

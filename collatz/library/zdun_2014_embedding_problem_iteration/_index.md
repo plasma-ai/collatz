@@ -26,9 +26,7 @@ The first page prints the DOI `10.1051/proc/201446008`
 (`https://doi.org/10.1051/proc/201446008`); the copy's URL and retrieval date
 were not recorded. Held as
 [zdun_2014_embedding_problem_iteration.pdf](zdun_2014_embedding_problem_iteration.pdf):
-411,333 bytes, SHA-256
-`0ab9d453b3d71bbf04e07ba51cd6459ffaa5064a54a949994e6b1ebe7122988d`. Page 1
-prints "© EDP Sciences, SMAI 2014"; no license is stated.
+411,333 bytes. Page 1 prints "© EDP Sciences, SMAI 2014"; no license is stated.
 
 ## Digest and reading status
 

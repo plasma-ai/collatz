@@ -30,10 +30,8 @@ the unresolved zero-measure endpoint of the printed statement.
 The file is arXiv's PDF of v2 (`https://arxiv.org/pdf/1404.0165v2`); the copy's
 retrieval date was not recorded. Held as
 [grepstad_lev_2014_bounded_discrepancy_rotation.pdf](grepstad_lev_2014_bounded_discrepancy_rotation.pdf):
-499,575 bytes, SHA-256
-`1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1404.0165), every
-other right reserved.
+499,575 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1404.0165), every other right reserved.
 
 ## Digest and reading status
 

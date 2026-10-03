@@ -52,16 +52,14 @@ The full text is subscription content and is not held. Held here is
 Springer's free preview of chapter 5
 (`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`). Held as
 [nishioka_1996_lnm1631_preview.pdf](nishioka_1996_lnm1631_preview.pdf):
-84,220 bytes, SHA-256
-`391f5f85a141f86fc4cbcafc575a3bff0c30a19e964acd4be3b85705a02b4b0e`. It is
-two page images with a text layer, printed pages 150–151: the chapter title,
-section 5.1 "Regular sequences", the definitions of the q-kernel and of
-q-regular sequences over a commutative Noetherian ring R, the operators
-τ_a s(n) = s(qn + a), and Theorem 5.1.1 (four equivalent forms of
-q-regularity) with the start of its proof. The preview carries no
-printed usage notice. The publisher's book page shows that copyright line
-and names no license (https://doi.org/10.1007/BFb0093672, read 2026-10-02).
-Theorem 5.1.7 lies beyond the preview and was not read.
+84,220 bytes. It is two page images with a text layer, printed pages
+150–151: the chapter title, section 5.1 "Regular sequences", the definitions
+of the q-kernel and of q-regular sequences over a commutative Noetherian
+ring R, the operators τ_a s(n) = s(qn + a), and Theorem 5.1.1 (four
+equivalent forms of q-regularity) with the start of its proof. The preview
+carries no printed usage notice. The publisher's book page shows that
+copyright line and names no license (https://doi.org/10.1007/BFb0093672,
+read 2026-10-02). Theorem 5.1.7 lies beyond the preview and was not read.
 
 ## Digest and reading status
 

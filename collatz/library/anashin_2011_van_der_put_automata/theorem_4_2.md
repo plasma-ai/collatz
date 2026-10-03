@@ -23,9 +23,8 @@ index 6. All locations below refer to this eleven-page manuscript, not the
 journal version.
 
 The following reading-status and proof-coverage account is the historical
-author account at revision `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`. The
-independent fresh-context review and its broader contextual exposure are
-recorded separately.
+author account as of 2026-09-11. The independent fresh-context review and
+its broader contextual exposure are recorded separately.
 
 **Read status: claims checked**, limited to Theorem 4.2 and the definitions
 and supporting statements explicitly identified below. The source proof has

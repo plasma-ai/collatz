@@ -28,8 +28,7 @@ Conjecture*, Proceedings of the American Mathematical Society **134**
 Inspected version: the
 [author-posted revision](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf)
 (11 pages, PDF dated 11 August 2005; page numbers below refer to it). Held as
-[monks_2006_ap_sufficiency.pdf](monks_2006_ap_sufficiency.pdf): 226,333 bytes,
-SHA-256 `08b71214f38860e8d9f20b721b79746a4c713c5e02be41d7b3c492825a94ec3c`.
+[monks_2006_ap_sufficiency.pdf](monks_2006_ap_sufficiency.pdf): 226,333 bytes.
 The file prints no notice; the hosting site's only rights statement is its
 footer "Copyright © Kenneth G. Monks", with no grant
 (https://monks.scranton.edu/, read 2026-10-02). The version of record was not

@@ -41,14 +41,12 @@ separated from the corpus's class variables and unresolved imports.
 The held object is the 58-page arXiv:1909.03562v7 PDF, whose first
 page is stamped **16 July 2026**. Its filename is preserved. Held as
 [tao_2019_almost_all_orbits.pdf](tao_2019_almost_all_orbits.pdf): 1,774,306
-bytes, SHA-256
-`62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1909.03562),
-every other right reserved. The version-specific primary reference is
-[arXiv:1909.03562v7](https://arxiv.org/abs/1909.03562v7). The publication
-citation below is bibliographic context: the held object is the arXiv version,
-and agreement with the 2022 publisher edition has not been checked. The folder's
-2019 date does not date this version.
+bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1909.03562), every other right reserved. The version-specific primary
+reference is [arXiv:1909.03562v7](https://arxiv.org/abs/1909.03562v7). The
+publication citation below is bibliographic context: the held object is the
+arXiv version, and agreement with the 2022 publisher edition has not been
+checked. The folder's 2019 date does not date this version.
 
 The selected statement-and-definition pages are printed pages 1–6 and 9–14,
 which are also file pages 1–6 and 9–14 (one-based). Their page images support
@@ -161,9 +159,9 @@ verified here; no claim tier or L302 fence is changed.
 
 A separate [[library/tao_2019_almost_all_orbits/evidence/verify/source_statements/_index|source-fidelity record with exact inputs and clause boundaries]]
 reports PASS — refutation-failed for the selected literal Tao statements,
-necessary explicit definitions and source-versus-class qualifications at
-revision `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`. The earlier author
-reading records above remain historical. This filing paragraph and generated
-navigation are outside that reviewed subject. No source or consumer proof,
-class identification, import, application, transfer, dependency standing or
-tier is verified; the existing source fences and unresolved uses remain.
+necessary explicit definitions and source-versus-class qualifications as of
+2026-09-11. The earlier author reading records above remain historical. This
+filing paragraph and generated navigation are outside that reviewed subject. No
+source or consumer proof, class identification, import, application, transfer,
+dependency standing or tier is verified; the existing source fences and
+unresolved uses remain.

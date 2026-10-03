@@ -39,9 +39,8 @@ Waterloo, 2020), which is held and carded at
 and not the Theoretical Computer Science paper. No license notice is
 printed. Held as
 [baranwal_2020_ostrowski_decision_algorithms_slides.pdf](baranwal_2020_ostrowski_decision_algorithms_slides.pdf):
-915,781 bytes, SHA-256
-`cd95b40a706153c5a108d85e1cea8c2f14cd8b6ed098c4e93e9e3d189a03c38c`. The
-slides have no publisher and no terms page; the term is unstated.
+915,781 bytes. The slides have no publisher and no terms page; the term is
+unstated.
 
 ## Digest and reading status
 

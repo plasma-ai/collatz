@@ -44,12 +44,10 @@ The inspected copy is Project Euclid's file for the DOI
 (`https://projecteuclid.org/journalArticle/Download?urlId=10.1007%2FBF02392563`).
 Held as
 [corvaja_zannier_2004_powers_algebraic_number.pdf](corvaja_zannier_2004_powers_algebraic_number.pdf):
-788,437 bytes, SHA-256
-`a2e7f2e49da5fe09670e17dd853f4ef01add7927f36ac2b2eee52bf24ac3577d`. It has
-17 PDF pages, journal pages 175–191. It is a scan whose text layer garbles Greek
-letters and symbols, so the statements below were read on the page images. The
-pages read print no usage notice beyond the header's rights line. Distinct from
-the held
+788,437 bytes. It has 17 PDF pages, journal pages 175–191. It is a scan whose
+text layer garbles Greek letters and symbols, so the statements below were read
+on the page images. The pages read print no usage notice beyond the header's
+rights line. Distinct from the held
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|Bugeaud–Corvaja–Zannier
 (2003)]] and
 [[library/corvaja_zannier_2005_height_sunit_points/_index|Corvaja–Zannier

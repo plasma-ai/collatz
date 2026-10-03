@@ -1,6 +1,6 @@
 # Korec source map — final delivered assessment
 
-Frozen subject: `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. This map separates byte handling from semantic reading and source assessment. The commissioned substantive reading and fidelity comparisons are complete. REPORT.md records a focused PASS; no proof warrant follows from a matched hash, render, or contextual reading.
+Frozen subject: the paths named below as of 2026-09-11. This map separates byte handling from semantic reading and source assessment. The commissioned substantive reading and fidelity comparisons are complete. REPORT.md records a focused PASS; no proof warrant follows from a matched hash, render, or contextual reading.
 
 ## Git subject and primary identities
 

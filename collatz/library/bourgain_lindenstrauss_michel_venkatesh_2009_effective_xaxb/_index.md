@@ -25,10 +25,8 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf](bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb.pdf):
-331,524 bytes, SHA-256
-`253bc205e7a2b240ed61a28f2d567ff6ac95bb03931a7cf62095fd46f1bf07bc`. The file is
-a preprint typescript dated 19 February 2009 that prints no notice, and no
-publisher edition is held; the term is unstated.
+331,524 bytes. The file is a preprint typescript dated 19 February 2009 that
+prints no notice, and no publisher edition is held; the term is unstated.
 
 ## Digest and reading status
 

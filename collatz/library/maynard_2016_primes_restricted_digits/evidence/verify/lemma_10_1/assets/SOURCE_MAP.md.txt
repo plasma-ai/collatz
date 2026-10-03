@@ -1,6 +1,6 @@
 # Source map
 
-This map accompanies a **PASS for source-statement fidelity only** at frozen commit `fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8`, tree `22e5a96adbca053bf26f8ab67747343e84844490`. It distinguishes exact input identity, actual reading, and assessed support. It is not a proof or tier record.
+This map accompanies a **PASS for source-statement fidelity only** as of 2026-09-11. It distinguishes exact input identity, actual reading, and assessed support. It is not a proof or tier record.
 
 ## Manifests and mechanical extraction
 

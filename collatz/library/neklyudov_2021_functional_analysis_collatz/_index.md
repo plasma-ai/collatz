@@ -27,10 +27,9 @@ The first page's arXiv stamp reads `arXiv:2106.11859v9 [math.FA] 1 Jun 2022`, so
 the file is arXiv's PDF of v9 (`https://arxiv.org/pdf/2106.11859v9`); the copy's
 retrieval date was not recorded. Held as
 [neklyudov_2021_functional_analysis_collatz.pdf](neklyudov_2021_functional_analysis_collatz.pdf):
-224,601 bytes, SHA-256
-`c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3`. The arXiv
-record for v9 states the Creative Commons Attribution-NonCommercial-ShareAlike
-4.0 license (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+224,601 bytes. The arXiv record for v9 states the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 license
+(https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ## Digest and reading status
 

@@ -39,8 +39,7 @@ garbles the displays; the first page prints the running head "ADVANCES IN
 MATHEMATICS 25, 42-45 (1977)", the author's affiliation at the Los Alamos
 Scientific Laboratory, and "Copyright © 1977 by Academic Press, Inc. All rights
 of reproduction in any form reserved.", with no license notice. Held as
-[everett_1977_iteration.pdf](everett_1977_iteration.pdf): 186,114 bytes,
-SHA-256 `eda7d22bbcdedb3aab650a5602fa08cf8281ccf15f7d29b2ef4890cb19c45f7b`.
+[everett_1977_iteration.pdf](everett_1977_iteration.pdf): 186,114 bytes.
 
 No redistribution permission is inferred from the open-archive label.
 

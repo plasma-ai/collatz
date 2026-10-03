@@ -29,10 +29,8 @@ The Corollary 8 reading below uses the
 11 pages, whose printed page numbers are its PDF page numbers. A DOI is not
 asserted. No explicit redistribution license was established. Held as
 [bell_coons_rowland_2013_mahler_dichotomy.pdf](bell_coons_rowland_2013_mahler_dichotomy.pdf):
-162,623 bytes, SHA-256
-`30f18ea08b996f607243206d29497ba98d4d9522eed392a098f122af10ca56cb`. The journal
-file prints no notice; the journal's home page states "Authors retain the
-copyright of their submitted papers." and grants no reuse
+162,623 bytes. The journal file prints no notice; the journal's home page states
+"Authors retain the copyright of their submitted papers." and grants no reuse
 (https://cs.uwaterloo.ca/journals/JIS/, read 2026-10-02). The arXiv v2 file (10
 pages) and the [author-hosted
 preprint](https://ericrowland.github.io/papers/The_rational--transcendental_dichotomy_of_Mahler_functions.pdf)

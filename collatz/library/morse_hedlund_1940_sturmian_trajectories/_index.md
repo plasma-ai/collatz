@@ -73,17 +73,13 @@ University Press; the article is PDF pages 3–44 of the 923-page volume
 file). Those page objects were copied unchanged into a separate file of 42
 pages. Held as
 [morse_hedlund_1940_sturmian_trajectories.pdf](morse_hedlund_1940_sturmian_trajectories.pdf):
-6,751,445 bytes, SHA-256
-`7dfbfa6f74bf09a274819e0466f3dc9603384f9cd44f2316cb9c3ff305da7c41`. The
-volume file it was cut from is not held:
-`sim_american-journal-of-mathematics_1940_62.pdf`, 147,303,911 bytes,
-SHA-256
-`031b351c93be7a785209335c15adfe703597b924798906436de398e416a5d15b`, the
-only identity of the edition read. The scan carries an OCR text layer that
-garbles formulas and Greek letters; every statement below was read on the page
-images. The pages read carry no printed usage notice. The Crossref record
-carries no license field, and the publisher's page could not be read on
-2026-10-02 (DOI 10.2307/2371431); the term is unstated.
+6,751,445 bytes. The volume file it was cut from is not held:
+`sim_american-journal-of-mathematics_1940_62.pdf`, 147,303,911 bytes. The scan
+carries an OCR text layer that garbles formulas and Greek letters; every
+statement below was read on the page images. The pages read carry no printed
+usage notice. The Crossref record carries no license field, and the publisher's
+page could not be read on 2026-10-02 (DOI 10.2307/2371431); the term is
+unstated.
 
 Distinct from the companion paper
 [[library/morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938), Symbolic Dynamics]],

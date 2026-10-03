@@ -4,7 +4,7 @@ Scientific examination complete for the commissioned scope: **FAIL** for the omi
 
 ## Frozen identity
 
-Every repository file below is pinned to `dc4da98f50618f1db8372ddbd4421f532af498c5`.
+Every repository file below is pinned to the tree as it stood on 2026-09-11.
 
 The delivered reconstruction script uses an adjacent exact copy of `INPUT_MANIFEST.json`.
 

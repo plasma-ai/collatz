@@ -26,9 +26,7 @@ The first page prints the DOI `10.4204/EPTCS.1.5`
 (`https://doi.org/10.4204/EPTCS.1.5`); the copy's URL and retrieval date were
 not recorded. Held as
 [de_mol_2009_solvability_boundaries_tag_systems.pdf](de_mol_2009_solvability_boundaries_tag_systems.pdf):
-189,687 bytes, SHA-256
-`6a3d102c342734687bc3d4b9f502d4078d41e583dd1d673bfe05144c66b01abc`. Page 1
-prints "© L. De Mol"; no license is stated.
+189,687 bytes. Page 1 prints "© L. De Mol"; no license is stated.
 
 ## Digest and reading status
 

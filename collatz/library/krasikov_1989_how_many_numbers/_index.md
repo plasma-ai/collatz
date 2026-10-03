@@ -39,12 +39,10 @@ carrying the printed pages 791–796, with a text layer; the first page
 records "Received March 25, 1988 and in revised form December 12, 1988".
 Held as
 [krasikov_1989_how_many_numbers.pdf](krasikov_1989_how_many_numbers.pdf):
-266,308 bytes, SHA-256
-`57d42bfa3ab1cbd6072f0f609d8b4e292d5e34f3e76fbe19bcd5e70743f12fdf`. The
-stamp names no specific Creative Commons license, and at the card's first
-filing no redistribution grant had been verified; the publisher's Crossref
-record for the version of record, read on 2026-10-02, names the Creative
-Commons Attribution 3.0 license
+266,308 bytes. The stamp names no specific Creative Commons license, and at the
+card's first filing no redistribution grant had been verified; the publisher's
+Crossref record for the version of record, read on 2026-10-02, names the
+Creative Commons Attribution 3.0 license
 (http://creativecommons.org/licenses/by/3.0/;
 https://api.crossref.org/works/10.1155/S0161171289000979), and that record
 decides the term.

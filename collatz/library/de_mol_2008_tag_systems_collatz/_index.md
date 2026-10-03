@@ -43,14 +43,12 @@ with those file-page numbers; the title page is PDF page 1.
 
 The copy's URL and retrieval date were not recorded. Held as
 [de_mol_2008_tag_systems_collatz.pdf](de_mol_2008_tag_systems_collatz.pdf):
-196,655 bytes, SHA-256
-`72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`. The
-manuscript prints no copyright or license statement, and no publisher page
-applies to it; the term is unstated. It is readable without a password and is
-held under its original filename. The published journal layout has not been
-inspected or collated with this manuscript; journal pagination and theorem
-wording are not substituted for the held text. No separate erratum or revised
-edition is part of this account.
+196,655 bytes. The manuscript prints no copyright or license statement, and
+no publisher page applies to it; the term is unstated. It is readable without
+a password and is held under its original filename. The published journal
+layout has not been inspected or collated with this manuscript; journal
+pagination and theorem wording are not substituted for the held text. No
+separate erratum or revised edition is part of this account.
 
 ## Digest and reading status
 

@@ -31,8 +31,7 @@ abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0509175v2, read 2026-10-02), every other right
 reserved. Held as
 [lagarias_soundararajan_2006_benford.pdf](lagarias_soundararajan_2006_benford.pdf):
-198,492 bytes, SHA-256
-`e8f9669ef2ec220221c780ef9f80babbee387e9f6797ddc14108c0aba5a998e7`.
+198,492 bytes.
 
 **Read status: claims checked for Theorem 2.1, preprint p. 5**, the discrepancy
 definition in Section 2, and the shortcut-map convention. The introduction and

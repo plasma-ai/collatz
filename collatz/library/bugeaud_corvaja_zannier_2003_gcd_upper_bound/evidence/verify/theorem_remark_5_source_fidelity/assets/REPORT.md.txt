@@ -15,8 +15,7 @@ Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This is a
 focused examination charged to refute source fidelity, neither report grading
 nor a whole-statement audit.
 
-Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
-Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+Frozen subject: the paths named below as of 2026-09-11.
 The accompanying `SOURCE_MAP.md` gives every exact input identity, excerpt range,
 actual read, mechanical check, source locator, and reconstruction instruction.
 

@@ -68,10 +68,8 @@ I, the last page "Hamburg, Juli 1921. Mathematisches Seminar der
 Universität"; no running head names the journal or the year, and no
 download stamp or license notice is printed. Held as
 [ostrowski_1922_hamburg.pdf](ostrowski_1922_hamburg.pdf): 798,583
-bytes, SHA-256
-`0ae331f562c0183ee5ea2fc2d48690426effe671683bda047b4afd4825653b6b`. The scan
-prints no notice, and the publisher's page for the article, read on
-2026-10-02, shows no copyright line or license
+bytes. The scan prints no notice, and the publisher's page for the article,
+read on 2026-10-02, shows no copyright line or license
 (https://link.springer.com/article/10.1007/BF02940581); the term is unstated.
 The note and the reprint are not held. The consumed statement is read in its
 carrier, section 3.9 of the held

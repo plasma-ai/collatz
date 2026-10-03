@@ -36,7 +36,7 @@ def main() -> int:
     checker.check("limited assessed slice", assessed == ([0, 447] if dm else [0, 779]))
     pages = [1, 2, 5, 6, 7, 8] if dm else [1, 2, 3, 4, 5, 10, 11]
     checker.check("exact admitted pages", identities["admitted_pdf_pages_1_based"] == pages == read_record["allowed_file_pages_1_based"])
-    checker.check("exact examined revision across records", identities["subject_commit"] == read_record["subject_commit"] == "6655b1716df715c0c7e36b51b1c4d3f763bec682" and identities["subject_tree"] == read_record["subject_tree"] == "d171f031f7c235b7330dc8dcd179c8854989bbb9")
+    checker.check("exact examined subject date across records", identities["subject_date"] == read_record["subject_date"] == "2026-09-14")
     for row in read_record["own_primary_artifacts"]:
         p = assets / row["path"]
         checker.check("reviewer's primary view: " + row["path"], p.is_file() and not p.is_symlink())

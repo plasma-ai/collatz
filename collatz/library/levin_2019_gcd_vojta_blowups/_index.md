@@ -40,8 +40,7 @@ Springer Nature 2018", the abstract, "Mathematics Subject Classification
 Primary 11J25; Secondary 11G35 · 11B37", the NSF grant footnote and the
 Michigan State address; no download stamp or license notice is printed.
 Held as [levin_2019_gcd_vojta_blowups.pdf](levin_2019_gcd_vojta_blowups.pdf):
-661,286 bytes, SHA-256
-`f554c52db104ae84ec55b36cef420c35469669caadad963b5e4b74bd73da3c2d`.
+661,286 bytes.
 
 ## Digest and reading status
 

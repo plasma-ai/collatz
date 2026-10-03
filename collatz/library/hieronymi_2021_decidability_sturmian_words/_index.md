@@ -27,11 +27,9 @@ word structures, with the explicit signatures and parameter conventions.
 
 The copy's URL and retrieval date were not recorded. Held as
 [hieronymi_2021_decidability_sturmian_words.pdf](hieronymi_2021_decidability_sturmian_words.pdf):
-600,286 bytes, SHA-256
-`20aa73e84524bb77651b869ada598cc10db649447ba1f30b8d804bf132a7d316`. Page 38
-prints "This work is licensed under the Creative Commons Attribution License"
-with the link https://creativecommons.org/licenses/by/4.0/, which names the
-version: the Creative Commons Attribution 4.0 license.
+600,286 bytes. Page 38 prints "This work is licensed under the Creative Commons
+Attribution License" with the link https://creativecommons.org/licenses/by/4.0/,
+which names the version: the Creative Commons Attribution 4.0 license.
 
 ## Digest and reading status
 

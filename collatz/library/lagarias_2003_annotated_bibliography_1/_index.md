@@ -27,10 +27,8 @@ stamp "arXiv:math/0309224v13 [math.NT] 11 Jan 2011", fetched from
 `https://arxiv.org/pdf/math/0309224v13`; the copy's retrieval date was not
 recorded. That URL served the identical bytes on 2026-09-23 (UTC). Held as
 [lagarias_2003_annotated_bibliography_1.pdf](lagarias_2003_annotated_bibliography_1.pdf):
-590,093 bytes, SHA-256
-`99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71`. The file
-prints no usage notice; the arXiv record states arXiv's nonexclusive
-distribution license (nonexclusive-distrib/1.0), and no broader
+590,093 bytes. The file prints no usage notice; the arXiv record states arXiv's
+nonexclusive distribution license (nonexclusive-distrib/1.0), and no broader
 redistribution grant was verified.
 
 ## Digest and reading status

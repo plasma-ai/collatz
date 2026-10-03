@@ -22,18 +22,17 @@ reading notice. It verifies no source proof, mathematical truth, main prime
 theorem, other result, consumer application or exclusion, transfer, formal
 domain closure, or tier. The documentary retention does not extend that verdict.
 
-The subject was fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8, tree
-22e5a96adbca053bf26f8ab67747343e84844490. Later source-page documentary status
-and retention links are not presented as independently reviewed text.
+The subject was the named paths as they stood on 2026-09-11. Later source-page
+documentary status and retention links are not presented as independently
+reviewed text.
 
 ## Reviewed subject
 
-Commit `fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8` is not in this repository's
-history. The exact pages the reviewer read are preserved as plain files under
-[`assets/subject/`](assets/_index.md) at their repository-relative paths at
-that commit, with `.txt` appended to the Markdown filenames, byte for byte as
-reviewed, including the source card's own SHA-256 provenance line for the held
-PDF:
+The reviewed commit is not in this repository's history. The exact pages the
+reviewer read are preserved as plain files under
+[`assets/subject/`](assets/_index.md) at their repository-relative paths as of
+2026-09-11, with `.txt` appended to the Markdown filenames, as reviewed apart
+from the held PDF's digest, dropped from the source card's provenance line:
 
 - `collatz/library/maynard_2016_primes_restricted_digits/_index.md` (the
   source card, 82 lines) and `lemma_10_1.md` (the extraction, 135 lines),

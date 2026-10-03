@@ -29,11 +29,9 @@ updated: 2026-09-11T05:58:23Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [wang_2006_padic_transcendence_mahler_values.pdf](wang_2006_padic_transcendence_mahler_values.pdf):
-189,744 bytes, SHA-256
-`0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7`. No
-notice is printed; the publisher's article page records the copyright "2005
-Springer-Verlag Berlin Heidelberg" in its metadata, marks the article as not
-open access and names no license
+189,744 bytes. No notice is printed; the publisher's article page records the
+copyright "2005 Springer-Verlag Berlin Heidelberg" in its metadata, marks the
+article as not open access and names no license
 (https://link.springer.com/article/10.1007/s10114-005-0534-4, read
 2026-10-02).
 

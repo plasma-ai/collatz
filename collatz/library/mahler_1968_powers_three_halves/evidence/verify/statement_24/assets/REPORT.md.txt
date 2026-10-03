@@ -16,8 +16,7 @@ from this reviewer's observations.
 ## Subject and independent reviewer
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
-The frozen subject is commit `80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, tree
-`3d633a9132796aae172487c05aa93c4e6c389c7f`.
+The frozen subject is the paths named below as of 2026-09-11.
 
 `SOURCE_MAP.md` separates the mathematical subjects from operating inputs.
 

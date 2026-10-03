@@ -232,6 +232,6 @@ independent coverage of this new extraction or resolution of the printed
 conflicts is claimed here.
 
 The [[library/krasikov_lagarias_2003_bounds_difference_inequalities/evidence/verify/theorem_2_2_table_2/_index|retained scoped source-fidelity review]]
-records PASS for revision `95db850ba522b82f5a312fe7f118a54029f2c40c`. That pin
-excludes this filing link and later metadata; the verdict grants no source or
-consumer proof, numerical or LP certificate, or tier award.
+records PASS for the text of 2026-09-11. That pin excludes this filing link and
+later metadata; the verdict grants no source or consumer proof, numerical or LP
+certificate, or tier award.

@@ -1,6 +1,6 @@
 # Source and exposure map
 
-Frozen subject: `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`. Git paths are repository-relative. D = source digest, T = theorem extraction, C = the sole consumer, as defined in REPORT.md. This map distinguishes actual file processing, semantic reading, rendering, display, context and assessment; a context read supplies no proof/truth warrant.
+Frozen subject: the paths named below as of 2026-09-11. Git paths are repository-relative. D = source digest, T = theorem extraction, C = the sole consumer, as defined in REPORT.md. This map distinguishes actual file processing, semantic reading, rendering, display, context and assessment; a context read supplies no proof/truth warrant.
 
 ## Reconstruction and exact identities
 

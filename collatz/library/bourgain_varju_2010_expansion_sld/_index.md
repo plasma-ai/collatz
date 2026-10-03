@@ -26,10 +26,8 @@ The first page's arXiv stamp reads `arXiv:1006.3365v1 [math.GR] 17 Jun 2010`, so
 the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1006.3365v1`); the copy's
 retrieval date was not recorded. Held as
 [bourgain_varju_2010_expansion_sld.pdf](bourgain_varju_2010_expansion_sld.pdf):
-210,796 bytes, SHA-256
-`4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1006.3365), every
-other right reserved.
+210,796 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1006.3365), every other right reserved.
 
 ## Digest and reading status
 

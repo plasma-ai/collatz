@@ -74,8 +74,7 @@ was used to strengthen the statement's qualitative qualification.
 ## Reading coverage and limits
 
 The following author-reading account, including its pending-status wording,
-is historical at reviewed commit
-`8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`.
+is historical as of 2026-09-11.
 
 Read status: claims checked for the complete Theorem 1 statement and the
 notation passages specified here, by author comparison with page images.

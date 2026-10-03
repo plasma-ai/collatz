@@ -47,10 +47,8 @@ confirms (title, journal, volume, pages, year); the journal version was not
 inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
 `https://arxiv.org/pdf/2305.07394v1`. Held as
 [borda_2023_reciprocals_fractional_parts.pdf](borda_2023_reciprocals_fractional_parts.pdf):
-193,288 bytes, SHA-256
-`b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`. The arXiv
-record for v1 states the Creative Commons Attribution 4.0 license
-(https://creativecommons.org/licenses/by/4.0/). Its stamp reads
+193,288 bytes. The arXiv record for v1 states the Creative Commons Attribution
+4.0 license (https://creativecommons.org/licenses/by/4.0/). Its stamp reads
 "arXiv:2305.07394v1 [math.NT] 12 May 2023". The copy carries no printed usage
 notice.
 

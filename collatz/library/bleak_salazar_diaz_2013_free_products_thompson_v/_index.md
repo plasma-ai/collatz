@@ -44,19 +44,17 @@ among its sources. The inspected copy is that file
 (`https://arxiv.org/pdf/0911.0979v1`, stamped "arXiv:0911.0979v1 [math.GR] 5 Nov
 2009"). Held as
 [bleak_salazar_diaz_2013_free_products_thompson_v.pdf](bleak_salazar_diaz_2013_free_products_thompson_v.pdf):
-316,888 bytes, SHA-256
-`949433a168580a299d46783f6a543f6f1e86879f8c337c0e2643860b71ba2116`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:0911.0979), every
-other right reserved. It has 23 pages with a reliable text layer; the statements
-below were read on the page images, and page numbers are the arXiv copy's. Its
-title page prints the date "June 15, 2018", the compile date of arXiv's
-rendering and not a revision. The version of record was not inspected. Its
-abstract, as Crossref records it, differs from the arXiv abstract -- it is
-phrased through the class D_(V, C) of demonstrative subgroups of V, "contains
-all finite groups, the free group on two generators, and Q/Z, and is closed
-under passing to subgroups and under taking direct products of any member by any
-finite member", states that G wr H embeds in V for G a subgroup of V and H in
-that class and that G * H embeds in V for G, H in it, and keeps the
+316,888 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:0911.0979), every other right reserved. It has 23 pages with a reliable
+text layer; the statements below were read on the page images, and page numbers
+are the arXiv copy's. Its title page prints the date "June 15, 2018", the
+compile date of arXiv's rendering and not a revision. The version of record was
+not inspected. Its abstract, as Crossref records it, differs from the arXiv
+abstract -- it is phrased through the class D_(V, C) of demonstrative subgroups
+of V, "contains all finite groups, the free group on two generators, and Q/Z,
+and is closed under passing to subgroups and under taking direct products of any
+member by any finite member", states that G wr H embeds in V for G a subgroup of
+V and H in that class and that G * H embeds in V for G, H in it, and keeps the
 non-embedding of Z^2 * Z -- so the published statements and their numbering may
 differ from the arXiv version read here, and every locator on this card is the
 arXiv version's. The pages read carry no printed usage notice.

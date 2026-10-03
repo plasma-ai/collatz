@@ -52,11 +52,9 @@ digital library does not carry volume 122, and no arXiv version was
 located — so statement numbering and wording in print may differ from
 the preprint. Held as
 [berthe_holton_zamboni_2006_initial_powers.pdf](berthe_holton_zamboni_2006_initial_powers.pdf):
-318,900 bytes, SHA-256
-`1884429470f3349cda18aee0fa485eac4f0c15ae221209ad322f8e964f8b2993`. The
-copy carries no printed usage notice, and no redistribution license has been
-verified; as an author preprint it has no publisher page, and its term is
-unstated.
+318,900 bytes. The copy carries no printed usage notice, and no redistribution
+license has been verified; as an author preprint it has no publisher page, and
+its term is unstated.
 
 ## Digest and reading status
 

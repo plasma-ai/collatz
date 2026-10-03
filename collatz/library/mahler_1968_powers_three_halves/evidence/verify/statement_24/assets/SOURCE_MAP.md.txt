@@ -1,6 +1,6 @@
 # Source map: completed focused fidelity examination
 
-This map separates allowed scope, mechanically retained bytes, semantic reading, and assessment. Both source subjects, the three allowed consumer partitions, and all four selected page images have been read. Assessment is limited to the literal packet and notice described below. All Git identities below are at `80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, tree `3d633a9132796aae172487c05aa93c4e6c389c7f`.
+This map separates allowed scope, mechanically retained bytes, semantic reading, and assessment. Both source subjects, the three allowed consumer partitions, and all four selected page images have been read. Assessment is limited to the literal packet and notice described below. All Git identities below are as of 2026-09-11.
 
 ## Identity manifests
 

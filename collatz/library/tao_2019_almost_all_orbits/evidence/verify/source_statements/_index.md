@@ -20,27 +20,26 @@ Tao clauses and source-versus-class qualifications. It verifies no mathematical
 truth, source or consumer proof, class identification, application, transfer,
 dependency standing or tier.
 
-The reviewed subject is `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
-`84e32c39962fcc51f9245dad91a982a33a1efe25`. The [original source
-map](assets/SOURCE_MAP.md.txt) records the clause-level findings, fourteen
-separately labeled consumer excerpts and four-way account of rendering, display,
-contextual reading and assessment. Both are the reviewer's documents, findings
-theirs; both were reduced under convention 9 to their subject, independence
-facts and findings; the reviewer is named by role and model, and their subject
-revision, paths, scope and verdict are unchanged.
+The reviewed subject is the named paths as they stood on 2026-09-11. The
+[original source map](assets/SOURCE_MAP.md.txt) records the clause-level
+findings, fourteen separately labeled consumer excerpts and four-way account of
+rendering, display, contextual reading and assessment. Both are the reviewer's
+documents, findings theirs; both were reduced under convention 9 to their
+subject, independence facts and findings; the reviewer is named by role and
+model, and their subject revision, paths, scope and verdict are unchanged.
 
 ## Frozen subject and filing boundary
 
-Commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef` is not in this repository's
-history. The exact pages the reviewer read are preserved as plain files under
-`assets/subject/` at their repository-relative paths at that commit, with
-`.txt` appended to the Markdown filenames, byte for byte as reviewed, including
-the source card's own SHA-256 provenance line for the held PDF. All seven
-source pages beneath `collatz/library/tao_2019_almost_all_orbits/` were read in
-full: `_index.md`, `character_sum_scope.md`, `lemma_1_12.md`,
-`proposition_1_14.md`, `proposition_1_17.md`, `remark_1_18.md` and
-`theorem_1_3.md`. Their assessed clauses are narrower than their full contents
-and are specified by the original source map.
+The reviewed commit is not in this repository's history. The exact pages the
+reviewer read are preserved as plain files under `assets/subject/` at their
+repository-relative paths as of 2026-09-11, with `.txt` appended to the
+Markdown filenames, as reviewed apart from the held PDF's digest, dropped from
+the source card's provenance line. All seven source pages beneath
+`collatz/library/tao_2019_almost_all_orbits/` were read in full: `_index.md`,
+`character_sum_scope.md`, `lemma_1_12.md`, `proposition_1_14.md`,
+`proposition_1_17.md`, `remark_1_18.md` and `theorem_1_3.md`. Their assessed
+clauses are narrower than their full contents and are specified by the original
+source map.
 
 The preserved `_index.md` is the reviewed source card before its filing-status
 append. The source statements and selected consumer wording retain their

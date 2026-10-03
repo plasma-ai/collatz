@@ -35,11 +35,9 @@ remain part of its result.
 
 ## Exact subject and scope
 
-The reviewed subject is commit
-`80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, tree
-`3d633a9132796aae172487c05aa93c4e6c389c7f`. That commit is not in this
-repository's history. The exact source-card and `statement_24.md` bytes the
-reviewer read are preserved as plain files under
+The reviewed subject is the named paths as they stood on 2026-09-11. That
+commit is not in this repository's history. The exact source-card and
+`statement_24.md` bytes the reviewer read are preserved as plain files under
 [`assets/subject/`](assets/_index.md) at their repository-relative paths, with
 `.txt` appended to the Markdown filenames, so this record does not rely on
 later source-page edits or on an available historical Git object. Line numbers

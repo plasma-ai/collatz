@@ -83,14 +83,12 @@ paperback from the Internet Archive item
 [khinchin-continued-fractions](https://archive.org/details/khinchin-continued-fractions)
 (file "Khinchin - Continued Fractions.pdf"), 112 PDF pages. Held as
 [khinchin_continued_fractions.pdf](khinchin_continued_fractions.pdf):
-2,931,622 bytes, SHA-256
-`9fc6553d8987c0e63f4d5902b238e68c71d6a1a16282c03a316655b572591a33`. The body's
-printed page n sits on PDF page n + 14 (printed page 3 on PDF page 17). The text
-layer garbles displayed formulas, so every statement below was read on the page
-image. The pages read carry no usage notice beyond the copyright line quoted
-above. The Dover reprint (1997) and the Russian editions were not inspected;
-every theorem number, section number and page here is the 1964 Chicago
-edition's.
+2,931,622 bytes. The body's printed page n sits on PDF page n + 14 (printed page
+3 on PDF page 17). The text layer garbles displayed formulas, so every statement
+below was read on the page image. The pages read carry no usage notice beyond
+the copyright line quoted above. The Dover reprint (1997) and the Russian
+editions were not inspected; every theorem number, section number and page here
+is the 1964 Chicago edition's.
 
 ## Digest and reading status
 

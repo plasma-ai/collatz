@@ -15,12 +15,11 @@ updated: 2026-09-11T12:30:22Z
 ***
 
 This record preserves an examiner's reported **PASS within the selected literal
-source-statement scope**. The exact reviewed subject is revision
-`c96542d63dfb3cbf34639cbdc60a78319f115da7`. The original
-[REPORT](assets/REPORT.md.txt) and [SOURCE_MAP](assets/SOURCE_MAP.md.txt) are
-the examiner's documents. Their assertions about independence, exposure,
-eligibility and history remain attributed assertions; this filing does not
-independently establish them.
+source-statement scope**. The exact reviewed subject is the named paths as they
+stood on 2026-09-11T08:10:25Z. The original [REPORT](assets/REPORT.md.txt) and
+[SOURCE_MAP](assets/SOURCE_MAP.md.txt) are the examiner's documents. Their
+assertions about independence, exposure, eligibility and history remain
+attributed assertions; this filing does not independently establish them.
 
 That revision is not in the repository's history, so the reviewed
 [digest](../../../_index.md) and [extraction](../../../table_4_1.md) are
@@ -29,14 +28,14 @@ repository-relative paths of that revision:
 [`_index.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md.txt)
 and
 [`table_4_1.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_2/table_4_1.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card. The consumer
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card. The consumer
 `theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` at the reviewed
-revision is byte-identical to that file at main revision `31d1db48f1ab`, so
-`git show 31d1db48f1ab:collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md`
-recovers it. Later filing links and this wrapper are outside the reviewed pin.
-No altered mathematics receives fidelity credit.
+revision was byte-identical to that file as it stood on 2026-09-11T12:39:07Z;
+the text of that date is not retained here. Later filing links and this
+wrapper are outside the reviewed pin. No altered mathematics receives fidelity
+credit.
 
 ## Statement scope and limits
 

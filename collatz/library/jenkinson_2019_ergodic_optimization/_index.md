@@ -32,12 +32,10 @@ Dynamical Systems*, arXiv:1712.02307v1 [math.DS], 6 December 2017. It has
 pages 1–3, 8–11 and 21–25. The holding is the arXiv version; the journal citation
 below is bibliographic context, not a second inspected edition. Held as
 [jenkinson_2019_ergodic_optimization.pdf](jenkinson_2019_ergodic_optimization.pdf):
-412,896 bytes, SHA-256
-`afcf144a2c407f10e682e1d6bf1fa1022b1d69281d2b8a9858f31bf1ac6cc4d3`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1712.02307),
-every other right reserved. The local PDF opens without a password and the
-selected page images are readable. No alternate edition or external reference
-text has been inspected.
+412,896 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1712.02307), every other right reserved. The local PDF opens without a
+password and the selected page images are readable. No alternate edition or
+external reference text has been inspected.
 
 ## Digest and reading status
 

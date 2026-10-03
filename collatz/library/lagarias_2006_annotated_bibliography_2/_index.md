@@ -26,10 +26,8 @@ The first page's arXiv stamp reads `arXiv:math/0608208v6 [math.NT] 12 Feb 2012`,
 so the file is arXiv's PDF of v6 (`https://arxiv.org/pdf/math/0608208v6`); the
 copy's retrieval date was not recorded. Held as
 [lagarias_2006_annotated_bibliography_2.pdf](lagarias_2006_annotated_bibliography_2.pdf):
-375,712 bytes, SHA-256
-`5bf53a2cb95d754053ef48e8a51f921571d8e438662abe9d2b1b7e4bd245fbc0`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:math/0608208),
-every other right reserved.
+375,712 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:math/0608208), every other right reserved.
 
 ## Digest and reading status
 

@@ -19,8 +19,8 @@ frozen source pages and the commissioned source-facing passages in six consumer
 files. It certifies no source or consumer proof, deduction, LP feasible point,
 numerical calculation, optimality, supremum identity or mathematical tier.
 
-The subject is revision
-`95db850ba522b82f5a312fe7f118a54029f2c40c`. The original input manifest
+The subject is the named paths as they stood on 2026-09-11T02:33:59Z. The
+original input manifest
 defined the closed input set. The [original source map](assets/SOURCE_MAP.md.txt)
 gives clause-level findings, exact file and excerpt ranges, and actual reading
 coverage. Full consumer bodies are not part of the retained review inputs.
@@ -37,14 +37,14 @@ that revision:
 [`theorem_2_2.md`](assets/subject/collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2.md.txt)
 and
 [`table_2.md`](assets/subject/collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card. The filing preserves
-their mathematical bodies and the reviewed source-facing consumer text. Links to
-this record, this wrapper and generated navigation or metadata added when filing
-are outside the reviewed pin. Later changes to a statement do not inherit this
-review merely by retaining its filename. No claim tier or proof standing is
-changed by this filing.
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card. The filing
+preserves their mathematical bodies and the reviewed source-facing consumer
+text. Links to this record, this wrapper and generated navigation or metadata
+added when filing are outside the reviewed pin. Later changes to a statement do
+not inherit this review merely by retaining its filename. No claim tier or proof
+standing is changed by this filing.
 
 ## Primary and actual read set
 
@@ -66,9 +66,9 @@ pages and references remained unread. The original source map preserves the
 page labels and exact comparison locations.
 
 Consumer reading was restricted to the following inclusive lines at the subject
-pin. All six consumer files at the reviewed revision are byte-identical to
-their copies at main revision `689b38963fbc`, so `git show 689b38963fbc:<path>`
-recovers them. Within them, the verdict covers the source-facing subject
+pin. All six consumer files at the reviewed revision were byte-identical to
+their copies as they stood on 2026-09-11T04:10:32Z; the text of that date is
+not retained here. Within them, the verdict covers the source-facing subject
 ranges identified in the original map; the remaining permitted lines supplied
 context only.
 

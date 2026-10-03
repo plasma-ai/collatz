@@ -43,12 +43,10 @@ The inspected copy is the Cambridge Core file for this DOI
 (`https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0017089500031372`).
 Held as
 [vdp_shparlinski_1996_glasgow.pdf](vdp_shparlinski_1996_glasgow.pdf):
-441,325 bytes, SHA-256
-`0080c3365e01f03158c8792f27186fbfefe74d1863bf4379f76f7d7cd5d01e0e`. It has
-9 page images (printed pages 147–155; PDF page n is printed page n + 146)
-with an OCR text layer that garbles every display, so the statements below
-were read on the page images. Every page carries the Cambridge Core
-footer, quoted here with its per-download stamp elided: "Downloaded from
+441,325 bytes. It has 9 page images (printed pages 147–155; PDF page n is
+printed page n + 146) with an OCR text layer that garbles every display, so the
+statements below were read on the page images. Every page carries the Cambridge
+Core footer, quoted here with its per-download stamp elided: "Downloaded from
 https://www.cambridge.org/core. IP address: […], on […], subject to the
 Cambridge Core terms of use, available at
 https://www.cambridge.org/core/terms.

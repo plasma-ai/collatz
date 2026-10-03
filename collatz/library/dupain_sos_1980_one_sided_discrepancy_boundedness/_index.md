@@ -46,11 +46,9 @@ a text layer, so everything must be read on the page images; no page prints a
 copyright, usage or license notice, and at the card's first filing no
 redistribution grant had been verified. Held as
 [dupain_sos_1980_one_sided_discrepancy_boundedness.pdf](dupain_sos_1980_one_sided_discrepancy_boundedness.pdf):
-403,007 bytes, SHA-256
-`afc3a6fc0ca1c250ae75621c4130c866e16159f39f6fbc3bb26cab02c400c5b1`. IMPAN's
-article page, read on 2026-10-02, offers the PDF "Free download under CC-BY
-license", no version named (https://doi.org/10.4064/aa-37-1-363-374), and that
-page grant decides the term.
+403,007 bytes. IMPAN's article page, read on 2026-10-02, offers the PDF "Free
+download under CC-BY license", no version named
+(https://doi.org/10.4064/aa-37-1-363-374), and that page grant decides the term.
 
 ## Digest and reading status
 

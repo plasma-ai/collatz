@@ -30,10 +30,8 @@ cyclotomic values, with its parameter hypotheses and threshold dependencies.
 The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1008.1274v1`); the copy's
 retrieval date was not recorded. Held as
 [stewart_2013_divisors_lucas_lehmer.pdf](stewart_2013_divisors_lucas_lehmer.pdf):
-259,247 bytes, SHA-256
-`72cc5a8a864ae9d3b0eb98504dd87afe5adafcc23067ab0ecb5c656417f0e8c4`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1008.1274),
-every other right reserved.
+259,247 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1008.1274), every other right reserved.
 
 The held document is C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
 with the printed version stamp **arXiv:1008.1274v1 [math.NT], 6 Aug 2010**.

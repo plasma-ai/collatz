@@ -29,12 +29,11 @@ is the canonical source. Its CEDRAM cover prints the
 [article reference](http://jtnb.cedram.org/item?id=JTNB_2007__19_1_311_0);
 that address has not been separately accessed.
 
-The holding has 14 PDF pages and SHA-256
-`ca339565d774cc74a5a22d46957bba4eda4ab05539cf2761a48cb2d12803820a`.
-PDF page 1 (index 0) is an unnumbered cover. PDF page 2 (index 1) is the
-article opening: its journal header prints the range 311–323, rather than a
-standalone 311 folio. PDF pages 3 and 4 (indices 2 and 3) visibly carry
-printed labels 312 and 313. No alternate edition or erratum was inspected.
+The holding has 14 PDF pages. PDF page 1 (index 0) is an unnumbered cover.
+PDF page 2 (index 1) is the article opening: its journal header prints the
+range 311–323, rather than a standalone 311 folio. PDF pages 3 and 4
+(indices 2 and 3) visibly carry printed labels 312 and 313. No alternate
+edition or erratum was inspected.
 
 ## Digest and reading status
 

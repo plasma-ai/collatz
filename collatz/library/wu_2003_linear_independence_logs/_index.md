@@ -24,9 +24,8 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [wu_2003_linear_independence_logs.pdf](wu_2003_linear_independence_logs.pdf):
-385,807 bytes, SHA-256
-`4fc8cfea92ba1e4ffb7860e6d9c367861a9b727aa6faed82e0d99a6600909153`. Page 1
-prints "© 2002 American Mathematical Society"; no license is stated.
+385,807 bytes. Page 1 prints "© 2002 American Mathematical Society"; no
+license is stated.
 
 ## Digest and reading status
 

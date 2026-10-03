@@ -8,8 +8,7 @@ The source-location map is partial. The global convention for N, exact journal-p
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
 
-Frozen subject: `6ccffb3482075ce488dab948864c57a68239832c`.
-Tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The following labels identify exact frozen paths, not linked targets newly inspected:
 

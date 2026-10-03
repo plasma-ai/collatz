@@ -36,9 +36,7 @@ locations 1, 2, 3, 18, 19 and 20. Its stable version reference is
 
 Held as
 [damanik_lenz_2004_uniform_ergodic_theorem.pdf](damanik_lenz_2004_uniform_ergodic_theorem.pdf):
-453,541 bytes, SHA-256
-`907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289`. The arXiv
-abstract page reads "assumed 1991-2003 license"
+453,541 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0403190v1, read 2026-10-02): arXiv's assumed
 license, every other right reserved.
 

@@ -34,5 +34,4 @@ The [exact PDF](https://arxiv.org/pdf/2502.00948v5) is licensed [CC BY-NC-ND
 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), as the arXiv record
 for v5 states. Held as
 [rozier_terracol_2026_paradoxical_behavior.pdf](rozier_terracol_2026_paradoxical_behavior.pdf):
-411,893 bytes, SHA-256
-`cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883`.
+411,893 bytes.

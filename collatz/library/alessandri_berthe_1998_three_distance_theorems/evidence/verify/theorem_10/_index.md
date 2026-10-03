@@ -23,32 +23,32 @@ audit of a Collatz claim or a tier.
 
 ## Exact subject and consumer boundary
 
-The examined source revision is
-`bad80250edf814b9a8ddb17711aa79c27659ea04`. That revision is not in the
-repository's history, so the exact reviewed pages are preserved as plain files
-under [`assets/subject/`](assets/subject/), at their repository-relative paths
+The examined source text is the named paths as they stood on
+2026-09-11T08:17:25Z. That revision is not in the repository's history, so
+the exact reviewed pages are preserved as plain files under
+[`assets/subject/`](assets/subject/), at their repository-relative paths
 of that revision: the source card
 [`_index.md`](assets/subject/collatz/library/alessandri_berthe_1998_three_distance_theorems/_index.md.txt),
 the extraction
 [`theorem_10.md`](assets/subject/collatz/library/alessandri_berthe_1998_three_distance_theorems/theorem_10.md.txt)
 and the whole consumer page
 [`L346_balanced_word_kill/_index.md`](assets/subject/collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md.txt).
-The held PDF is the one on the source card. The snapshots are kept byte for
-byte, with `.txt` appended to each filename, including the provenance line for
-the held PDF as it stood on the source card and the extraction at that
-revision.
+The held PDF is the one on the source card. The snapshots are kept with
+`.txt` appended to each filename; they are the reviewed text apart from the
+held PDF's digest, dropped from the provenance lines of the source card and
+the extraction, and the Git identities of the held PDF and the consumer,
+restated by date.
 
 The consumer comparison attaches only to the retained L346 snapshot, the
 fragment of that file that starts on line 134 and ends inside line 138 after
 `attribution.`. The following space, `The` and newline remain context. The other
 four named consumer slices and holding-policy slice retain their original
 context roles. The holding-policy body is lines 971–1014 of
-`collatz/library/_index.md` at the examined revision, byte-identical to that
-file at commit `17205d4eef37821302909daac0316a4f46abe8ce` in this repository's
-history and recoverable with
-`git show 17205d4eef37821302909daac0316a4f46abe8ce:collatz/library/_index.md`.
-L346 at its normal corpus path is not changed or accepted by this review.
-Sharing a path with that frozen snapshot supplies no additional coverage.
+`collatz/library/_index.md` as it stood on 2026-09-11T08:17:25Z, byte-identical
+to that file as it stood on 2026-09-11T07:28:10Z; the text of that date is not
+retained here. L346 at its normal corpus path is not changed or accepted by this
+review. Sharing a path with that frozen snapshot supplies no additional
+coverage.
 
 The direct binary-2n import remains **PARTIAL** and only unlocated in the
 inspected packet. This is not global absence, refutation, a binary

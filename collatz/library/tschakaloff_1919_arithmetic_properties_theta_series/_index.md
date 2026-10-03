@@ -42,8 +42,7 @@ reserved to the library's written permission) and pages 2–14 carry the
 printed pages 62–74, one per PDF page, as page images with no text layer;
 only the cover sheet has text. Held as
 [tschakaloff_1919_arithmetic_properties_theta_series.pdf](tschakaloff_1919_arithmetic_properties_theta_series.pdf):
-1,005,998 bytes, SHA-256
-`64d3166b6755c4ac74af34523f8a00c76f85c224caa14c67fe3e51eeffa66290`.
+1,005,998 bytes.
 
 ## Digest and reading status
 

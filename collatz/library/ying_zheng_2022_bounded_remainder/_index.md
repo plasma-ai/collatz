@@ -44,10 +44,9 @@ inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
 `https://arxiv.org/pdf/2210.08441v1`, stamp "arXiv:2210.08441v1 [math.NT]
 16 Oct 2022". Held as
 [ying_zheng_2022_bounded_remainder.pdf](ying_zheng_2022_bounded_remainder.pdf):
-234,405 bytes, SHA-256
-`d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:2210.08441),
-every other right reserved. The copy carries no printed usage notice.
+234,405 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:2210.08441), every other right reserved. The copy carries no printed
+usage notice.
 
 ## Digest and reading status
 

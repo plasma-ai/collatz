@@ -31,8 +31,7 @@ listed in the [author's bibliography](https://websites.umich.edu/~lagarias/3x%2B
 The legacy arXiv license supplies no verified general redistribution
 permission. Held as
 [applegate_lagarias_2003_total_stopping_time.pdf](applegate_lagarias_2003_total_stopping_time.pdf):
-214,665 bytes, SHA-256
-`ae21894767381d64405719666f4abb617ef241a731da3723a8696fe2ff8a4407`.
+214,665 bytes.
 
 **Read status: claims checked for Theorem 1.1, preprint p. 4**, with the map,
 total stopping time, stopping-time ratio, and ones-ratio definitions on pp. 1–2.

@@ -38,13 +38,11 @@ the pagination of this file. References here use one-based PDF page numbers.
 The visible page numbers on the inspected PDF pages 2, 5, 6, 7 and 8 agree
 with those file-page numbers; the title page is PDF page 1.
 
-The held file is 196655 bytes, with SHA-256
-`72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`.
-It is readable without a password and is available in the repository under its
-original filename. The published journal layout has not been inspected or
-collated with this manuscript; journal pagination and theorem wording are not
-substituted for the held text. No separate erratum or revised edition is part
-of this account.
+The held file is 196655 bytes. It is readable without a password and is
+available in the repository under its original filename. The published journal
+layout has not been inspected or collated with this manuscript; journal
+pagination and theorem wording are not substituted for the held text. No
+separate erratum or revised edition is part of this account.
 
 ## Digest and reading status
 

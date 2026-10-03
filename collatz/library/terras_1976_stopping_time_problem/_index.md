@@ -39,10 +39,9 @@ PDF pages 2-6 in pairs; p. 252 is on the left of PDF page 7. The other halves
 of the first and last sheets belong to neighboring articles. The copy's URL and
 retrieval date were not recorded. Held as
 [terras_1976_stopping_time_problem.pdf](terras_1976_stopping_time_problem.pdf):
-646,395 bytes, SHA-256
-`2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89`. IMPAN's
-article page offers the PDF "Free download under CC-BY license", no version
-named (https://doi.org/10.4064/aa-30-3-241-252, read 2026-10-02).
+646,395 bytes. IMPAN's article page offers the PDF "Free download under CC-BY
+license", no version named (https://doi.org/10.4064/aa-30-3-241-252, read
+2026-10-02).
 
 ## Digest and reading status
 

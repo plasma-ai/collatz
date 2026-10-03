@@ -30,8 +30,7 @@ References here use printed page numbers. The
 labels the article's download CC-BY, without specifying a license version
 (read 2026-10-02). Held as
 [matthews_watts_1984_generalized_syracuse.pdf](matthews_watts_1984_generalized_syracuse.pdf):
-332,544 bytes, SHA-256
-`ebfd8a3c23477409820dda5a05bcecf08b7ad2007133b023c1ca6776687437b1`.
+332,544 bytes.
 
 **Read status: claims checked** for Theorem 3, including the defining
 hypotheses in equation (1.3), p. 167, and the Haar measure convention on

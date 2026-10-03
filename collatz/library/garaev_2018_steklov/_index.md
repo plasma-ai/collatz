@@ -54,10 +54,8 @@ The inspected copy is the Russian original as distributed by Math-Net.Ru
 ([record](https://www.mathnet.ru/eng/tm3942), file
 `https://www.mathnet.ru/php/getFT.phtml?jrnid=tm&paperid=3942&what=fullt&option_lang=rus`).
 Held as [garaev_2018_steklov.pdf](garaev_2018_steklov.pdf): 189,168
-bytes, SHA-256
-`620458b5119448beaaa0fece9358acf36e2d9a6dd346a381ef30034d7e24b739`. It has
-8 pages, running head "ТРУДЫ МАТЕМАТИЧЕСКОГО ИНСТИТУТА ИМ. В.А. СТЕКЛОВА,
-2018, т. 303, с. 59–66", first page marked "© М.З. Гараев, 2018"; a
+bytes. It has 8 pages, running head "ТРУДЫ МАТЕМАТИЧЕСКОГО ИНСТИТУТА ИМ. В.А.
+СТЕКЛОВА, 2018, т. 303, с. 59–66", first page marked "© М.З. Гараев, 2018"; a
 dvips/Distiller file with a reliable text layer, the consumed statements
 also read on the page images of pages 59–60. The pages read carry no
 usage notice beyond that copyright line. The English translation was not

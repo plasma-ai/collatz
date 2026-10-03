@@ -47,8 +47,7 @@ statements must be read on the page images; the first page prints
 "Copyright © 1987 by Academic Press, Inc. All rights of reproduction in
 any form reserved." and no license notice. Held as
 [matthews_leigh_1987_generalized_syracuse_fqx.pdf](matthews_leigh_1987_generalized_syracuse_fqx.pdf):
-205,832 bytes, SHA-256
-`bd8d4d894d18462d5fe9bfecddd6225094b53196ef0a0b1e7abc504dd5ebef93`.
+205,832 bytes.
 
 The paper's one reference is the Matthews–Watts paper carded at
 [[library/matthews_watts_1984_generalized_syracuse/_index|Matthews–Watts (1984)]],

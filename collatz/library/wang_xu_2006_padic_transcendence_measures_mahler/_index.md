@@ -28,11 +28,9 @@ updated: 2026-09-11T05:58:23Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [wang_xu_2006_padic_transcendence_measures_mahler.pdf](wang_xu_2006_padic_transcendence_measures_mahler.pdf):
-431,083 bytes, SHA-256
-`6ff1af7d9fa54c7052dc08be04b804df222e9b9130ca698c81f1caefd9201e5a`. The
-publisher's edition prints no notice, no Crossref record exists for it
-(title search 2026-10-02), and the journal's site could not be read on
-2026-10-02 (advmath.pku.edu.cn refused the connection); the term is
+431,083 bytes. The publisher's edition prints no notice, no Crossref record
+exists for it (title search 2026-10-02), and the journal's site could not be
+read on 2026-10-02 (advmath.pku.edu.cn refused the connection); the term is
 unstated.
 
 ## Digest and reading status

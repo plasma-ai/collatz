@@ -19,8 +19,7 @@ independent tier, consumer application, or whole-route acceptance is claimed.
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). This
 context did not author, collaborate on, or previously build on the subject.
 
-Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
-Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The existing card is
 `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md`.

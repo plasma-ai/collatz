@@ -44,10 +44,8 @@ numerals 2, 3, 6 and 7.
 The PDF has eight file pages. The copy's URL and retrieval date were not
 recorded. Held as
 [barina_2020_convergence_verification.pdf](barina_2020_convergence_verification.pdf):
-205,829 bytes, SHA-256
-`6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`. The author
-manuscript prints no copyright or license statement, and no publisher page
-applies to it; the term is unstated.
+205,829 bytes. The author manuscript prints no copyright or license statement,
+and no publisher page applies to it; the term is unstated.
 
 ## Historical result and reading status
 
@@ -61,9 +59,8 @@ describes descent below a start as the stopping criterion, distinguishing it
 from counting all iterates to 1. The result page retains that distinction and
 the strict endpoint; this is a historical finite-range report.
 
-The following preserves the author-recorded reading account at revision
-`b8fdc81b0f4a0eb2a4965c50904598fde5388dec`; it is distinct from the
-independent review retained below.
+The following preserves the author-recorded reading account as of
+2026-09-11; it is distinct from the independent review retained below.
 
 **Read status: claims checked**, limited to the following clauses, inspected
 against primary page images:

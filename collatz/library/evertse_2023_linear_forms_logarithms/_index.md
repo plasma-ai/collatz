@@ -24,10 +24,8 @@ updated: 2026-09-05T00:54:50Z
 
 The copy's URL and retrieval date were not recorded. Held as
 [evertse_2023_linear_forms_logarithms.pdf](evertse_2023_linear_forms_logarithms.pdf):
-308,165 bytes, SHA-256
-`1f60cf276ff1a995036c7a238f20b9ce98a0ccfb65e1e759e95fd48b2b49e3b5`. The
-file is a lecture-notes chapter that prints no copyright or license
-statement; the term is unstated.
+308,165 bytes. The file is a lecture-notes chapter that prints no copyright or
+license statement; the term is unstated.
 
 ## Digest and reading status
 

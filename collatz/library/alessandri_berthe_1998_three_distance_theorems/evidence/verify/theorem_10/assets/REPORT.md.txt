@@ -16,8 +16,7 @@ reviewer is neither the subject’s author nor a collaborator, has not
 constructed or built on the subject in prior context, and has received no
 author advocacy or prior review.
 
-Frozen commit: `bad80250edf814b9a8ddb17711aa79c27659ea04`.
-Tree: `2954cec9b520ff718e2a06a71496fbb5a69ce5ca`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The full source-page subjects, both semantically read in full, are:
 

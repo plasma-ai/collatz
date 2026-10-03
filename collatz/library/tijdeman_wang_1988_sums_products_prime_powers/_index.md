@@ -24,7 +24,7 @@ numbers with more than three prime-power representations.
 
 R. Tijdeman and Lianxiang Wang, *Sums of products of powers of given prime numbers*, Pacific Journal of Mathematics 132(1) (1988), 177–193.
 
-[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal PDF, including publisher cover and back matter; journal year verified on the printed title page. Held as [tijdeman_wang_1988_sums_products_prime_powers.pdf](tijdeman_wang_1988_sums_products_prime_powers.pdf): 1,500,476 bytes, SHA-256 `dd2668115132836b858ee757e868cd445fbfddb23f3ccf2ef7f81459104d5141`. No notice is printed; the publisher's article page shows "© Copyright 1988 Pacific Journal of Mathematics. All rights reserved." and names no license (https://msp.org/pjm/1988/132-1/p10.xhtml, read 2026-10-02). The inspected PDF is retained unchanged. Page references use printed journal pagination.
+[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal PDF, including publisher cover and back matter; journal year verified on the printed title page. Held as [tijdeman_wang_1988_sums_products_prime_powers.pdf](tijdeman_wang_1988_sums_products_prime_powers.pdf): 1,500,476 bytes. No notice is printed; the publisher's article page shows "© Copyright 1988 Pacific Journal of Mathematics. All rights reserved." and names no license (https://msp.org/pjm/1988/132-1/p10.xhtml, read 2026-10-02). The inspected PDF is retained unchanged. Page references use printed journal pagination.
 
 ## Digest and reading status
 

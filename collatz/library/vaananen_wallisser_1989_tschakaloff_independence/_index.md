@@ -56,8 +56,7 @@ and reproduction reserved to the library's written permission) and pages
 with no text layer; page 212 prints "(Eingegangen am 24. April 1989)".
 Held as
 [vaananen_wallisser_1989_tschakaloff_independence.pdf](vaananen_wallisser_1989_tschakaloff_independence.pdf):
-922,554 bytes, SHA-256
-`420703b1071ffaa20a260e9dc566bc0f08856a8230104e2cd4b4a10c2dd6c116`. The
+922,554 bytes. The
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
 and its
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verification]]
@@ -68,10 +67,9 @@ article pages 199–200 as page images with an OCR layer that garbles the
 mathematics; the reading of pages 199–200 below is from its images, and
 the reading of page 201 from the full scan's page image. Held as
 [vaananen_wallisser_1989_tschakaloff_independence_preview.pdf](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf):
-94,149 bytes, SHA-256
-`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`. Its page 199
-prints the "© Springer-Verlag 1989" line quoted above; no license is stated.
-Springer's own article PDF is subscription content and is not held.
+94,149 bytes. Its page 199 prints the "© Springer-Verlag 1989" line quoted
+above; no license is stated. Springer's own article PDF is subscription content
+and is not held.
 
 ## Digest and reading status
 

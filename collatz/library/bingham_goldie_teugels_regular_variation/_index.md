@@ -56,18 +56,16 @@ Inspected copy: the publisher's preview file
 `https://api.pageplace.de/preview/DT0400.9781107107939_A23693114/preview-9781107107939_A23693114.pdf`,
 the same file the L585 verification report cites. Held as
 [bingham_goldie_teugels_regular_variation_preview.pdf](bingham_goldie_teugels_regular_variation_preview.pdf):
-2,475,744 bytes, SHA-256
-`8e196b80c85ff3ecb62ffb3c85092e8f54acd6dd4837a7acb2dc44c2be9c9d6e`. It
-has 52 PDF pages. It is a scanned image PDF (an Acrobat "Paper Capture" OCR
-layer that garbles the mathematics) of the digital printing of the paperback
-edition: title pages, copyright page and dedication, the contents (pages
-vii–xv), the preface and the preface to the paperback edition (pages xvii–xix),
-and printed pages 1–30 of Chapter 1, "Karamata Theory" (§ 1.0 through the first
-page of § 1.6). PDF page n carries printed page n − 22 for n = 23, ..., 52.
-Every statement below was read on the page images. The remainder of the book
-(pages 31–491, including § 1.9 on sequences and the appendices) is not held, and
-the "additions" of the paperback edition were not identified. The preview
-carries no printed usage notice beyond the copyright page quoted above.
+2,475,744 bytes. It has 52 PDF pages. It is a scanned image PDF (an Acrobat
+"Paper Capture" OCR layer that garbles the mathematics) of the digital printing
+of the paperback edition: title pages, copyright page and dedication, the
+contents (pages vii–xv), the preface and the preface to the paperback edition
+(pages xvii–xix), and printed pages 1–30 of Chapter 1, "Karamata Theory" (§ 1.0
+through the first page of § 1.6). PDF page n carries printed page n − 22 for n =
+23, ..., 52. Every statement below was read on the page images. The remainder of
+the book (pages 31–491, including § 1.9 on sequences and the appendices) is not
+held, and the "additions" of the paperback edition were not identified. The
+preview carries no printed usage notice beyond the copyright page quoted above.
 
 ## Digest and reading status
 

@@ -33,8 +33,7 @@ held file is the author-posted third edition of 2017
 édition 2017". No redistribution license is printed in the file or inferred;
 the term is unstated. Held as
 [dumas_1993_mahler_recurrences_thesis.pdf](dumas_1993_mahler_recurrences_thesis.pdf):
-3,214,024 bytes, SHA-256
-`aecf1a01b98b48d8e2c4663994a5faa73c55002c264eb08e9f7f2615129c5188`.
+3,214,024 bytes.
 
 ## Digest and reading status
 

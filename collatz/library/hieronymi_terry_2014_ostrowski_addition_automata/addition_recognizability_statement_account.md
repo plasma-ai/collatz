@@ -272,10 +272,10 @@ external literature, a remembered convention or a computation:
 
 The exact citation in
 [[theory/models_computation/L68_congruence_covering_partition/_index|L68's prospective shelf context]]
-at lines 201–205, revision `345444af43d907a6f5046a83cb12d469b1a6ff90`,
-names this adder as a held input for the named door, explicitly not grounding
-consumed by the page. Only that citation context was read. There is no consumer
-application, model bridge, consumer-proof assessment or change of standing here.
+at lines 201–205, as of 2026-09-12, names this adder as a held input for the
+named door, explicitly not grounding consumed by the page. Only that citation
+context was read. There is no consumer application, model bridge, consumer-proof
+assessment or change of standing here.
 
 ## Reading coverage
 

@@ -37,9 +37,7 @@ fetched 2026-09-21; 53 PDF pages carrying the printed pages 1217–1269 of the
 translation, with a text layer, the first page also giving the Russian
 original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
 [matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302
-bytes, SHA-256
-`e395e4698837950b683362558441e1e75298ad28cb0cc8cf260a556c93093574`. Page 1
-prints "© 2000 RAS(DoM) and LMS"; no license is stated.
+bytes. Page 1 prints "© 2000 RAS(DoM) and LMS"; no license is stated.
 
 ## Digest and reading status
 

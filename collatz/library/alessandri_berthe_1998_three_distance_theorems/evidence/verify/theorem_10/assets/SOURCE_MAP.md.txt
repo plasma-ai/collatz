@@ -2,9 +2,8 @@
 
 **Scoped decision: PASS.** This map records literal source-statement fidelity,
 not proof verification, application acceptance, historical author-reading
-certification, or a tier. All Git inputs are pinned to
-`bad80250edf814b9a8ddb17711aa79c27659ea04`, tree
-`2954cec9b520ff718e2a06a71496fbb5a69ce5ca`.
+certification, or a tier. All Git inputs are pinned to the tree as it stood on
+2026-09-11.
 
 ## Input identities and reconstruction
 

@@ -1,6 +1,6 @@
 # Source map: Wang–Xu p. 464 fidelity review
 
-Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`. Status: completed focused source-fidelity comparison, decision FAIL.
+Frozen subject: the paths named below as of 2026-09-11. Status: completed focused source-fidelity comparison, decision FAIL.
 
 All entries below were checked against the reviewer’s own selected-path `git archive` at the frozen revision. Whole-object hashing grants no whole-content reading.
 
@@ -51,7 +51,7 @@ The input manifest was read in full. The root AGENTS instructions and commission
 
 ## Reconstruction and examination boundary
 
-From an ordinary clone that contains the frozen commit, select exactly the ten repository-relative paths above with `git archive --format=tar dc4da98f50618f1db8372ddbd4421f532af498c5 -- PATH...`. Stream the tar bytes in memory. Compare each file with the corresponding `git ls-tree` entry at the pin. For byte excerpts, select `whole_bytes[start:end]`; for line excerpts, select `b"".join(whole_bytes.splitlines(keepends=True)[first_line-1:last_line])`. Compare every saved excerpt with its bounds above. Save only the authorized full primary/operating paths or exact excerpt bytes; never display or save the excluded whole source-card/consumer/library-index text.
+From an ordinary clone that contains the frozen commit, select exactly the ten repository-relative paths above with `git archive --format=tar <the tree as it stood on 2026-09-11> -- PATH...`. Stream the tar bytes in memory. Compare each file with the corresponding `git ls-tree` entry at the pin. For byte excerpts, select `whole_bytes[start:end]`; for line excerpts, select `b"".join(whole_bytes.splitlines(keepends=True)[first_line-1:last_line])`. Compare every saved excerpt with its bounds above. Save only the authorized full primary/operating paths or exact excerpt bytes; never display or save the excluded whole source-card/consumer/library-index text.
 
 The held PDF and all three permitted full pages were visually read. Exact image identities and page-limited commands are retained in RENDERING.json and summarized below. Excerpt identities alone do not establish statement fidelity.
 

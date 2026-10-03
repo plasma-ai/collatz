@@ -36,15 +36,13 @@ The inherited total of 14 PDF pages remains unverified holding metadata;
 the retained review does not establish that count or assert it false.
 Held as
 [zudilin_2007_three_halves_power_bound.pdf](zudilin_2007_three_halves_power_bound.pdf):
-539,502 bytes, SHA-256
-`ca339565d774cc74a5a22d46957bba4eda4ab05539cf2761a48cb2d12803820a`. PDF page 1,
-the CEDRAM cover, prints "© Université Bordeaux 1, 2007, tous droits réservés."
-and the journal's usage notice, which requires every copy to carry that
-copyright line, quoted as printed; the card infers no license from them. PDF
-page 1 (index 0) is an unnumbered cover. PDF page 2 (index 1) is the article
-opening: its journal header prints the range 311–323, rather than a standalone
-311 folio. PDF pages 3 and 4 (indices 2 and 3) visibly carry printed labels 312
-and 313. No alternate edition or erratum was inspected.
+539,502 bytes. PDF page 1, the CEDRAM cover, prints "© Université Bordeaux 1,
+2007, tous droits réservés." and the journal's usage notice, which requires
+every copy to carry that copyright line, quoted as printed; the card infers no
+license from them. PDF page 1 (index 0) is an unnumbered cover. PDF page 2
+(index 1) is the article opening: its journal header prints the range 311–323,
+rather than a standalone 311 folio. PDF pages 3 and 4 (indices 2 and 3) visibly
+carry printed labels 312 and 313. No alternate edition or erratum was inspected.
 
 ## Digest and reading status
 
@@ -57,8 +55,7 @@ The theorem supplies no numerical value for `K`. Its threshold symbol is
 `K`, not `K0`; effectiveness must not be presented as a numerical threshold
 or a verified small-exponent range.
 
-Historical author-reading account at reviewed commit
-`8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`:
+Historical author-reading account as of 2026-09-11:
 
 Read status: claims checked for Theorem 1 and its necessary notation, by
 clause-by-clause author comparison with page images. Coverage includes the

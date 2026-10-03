@@ -22,10 +22,8 @@ printed/PDF page 1 (index 0). The display has no printed equation or definition
 number; the descriptive filename records this unnumbered definition.
 
 The [source digest](_index.md) records the inherited 1996 journal citation
-and the held version's identity. The held file has 18 PDF pages, 162368 bytes,
-and SHA-256
-`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.
-The inspected pages carry the numbers 1 and 2; a correspondence to the
+and the held version's identity. The held file has 18 PDF pages and 162368
+bytes. The inspected pages carry the numbers 1 and 2; a correspondence to the
 journal's pages 495–509 has not been established.
 
 ## Definition and source conventions

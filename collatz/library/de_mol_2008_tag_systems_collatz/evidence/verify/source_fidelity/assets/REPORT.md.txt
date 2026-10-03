@@ -9,8 +9,7 @@ source-attribution reading. This is a completed classification of attribution,
 not acceptance of the inferences or verification of any mathematical argument.
 
 **Reviewer:** an isolated fresh-context reviewer (model gpt-6-astra).
-**Subject commit:** `6655b1716df715c0c7e36b51b1c4d3f763bec682`.
-**Subject tree:** `d171f031f7c235b7330dc8dcd179c8854989bbb9`.
+**Subject:** the paths named below as of 2026-09-14.
 
 The frozen subject consists of:
 

@@ -56,16 +56,14 @@ The inspected copy is the Internet Archive's capture of that matwbn file
 (`https://web.archive.org/web/20160305195156id_/http://matwbn.icm.edu.pl/ksiazki/aa/aa38/aa3844.pdf`).
 Held as
 [beukers_1981_ramanujan_nagell.pdf](beukers_1981_ramanujan_nagell.pdf): 978,388
-bytes, SHA-256
-`f18c4a097b0fdc45d7657c2ae9c9cf4410c39787cb5e47ce6b7b42b930471d07`. IMPAN's
-article page offers the PDF "Free download under CC-BY license", no version
-named (https://doi.org/10.4064/aa-38-4-389-410, read 2026-10-02). It has 12
-landscape PDF pages each carrying a two-page spread (PDF page 1 holds printed
-page 388, the end of the preceding article, beside page 389; PDF page k holds
-pages 386 + 2k and 387 + 2k; PDF page 12 holds page 410 beside the start of the
-following article), with no text layer. The live matwbn file was not compared
-byte for byte with the capture. The pages read carry no usage notice. Every
-statement below was read on the page images.
+bytes. IMPAN's article page offers the PDF "Free download under CC-BY license",
+no version named (https://doi.org/10.4064/aa-38-4-389-410, read 2026-10-02). It
+has 12 landscape PDF pages each carrying a two-page spread (PDF page 1 holds
+printed page 388, the end of the preceding article, beside page 389; PDF page k
+holds pages 386 + 2k and 387 + 2k; PDF page 12 holds page 410 beside the start
+of the following article), with no text layer. The live matwbn file was not
+compared byte for byte with the capture. The pages read carry no usage notice.
+Every statement below was read on the page images.
 
 ## Digest and reading status
 

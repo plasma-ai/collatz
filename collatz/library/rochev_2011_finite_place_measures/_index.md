@@ -39,11 +39,9 @@ support by RFBR grant 09-01-00371a. Inspected copy: the arXiv PDF
 (`https://arxiv.org/pdf/1102.2014v1`, stamp "arXiv:1102.2014v1 [math.NT]
 10 Feb 2011"); page numbers below refer to it. Held as
 [rochev_2011_finite_place_measures.pdf](rochev_2011_finite_place_measures.pdf):
-154,040 bytes, SHA-256
-`32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f`. The
-arXiv record names arXiv's non-exclusive distribution license
-(arXiv:1102.2014), every other right reserved. The copy carries no printed
-usage notice.
+154,040 bytes. The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1102.2014), every other right reserved. The copy carries no
+printed usage notice.
 
 **A third Rochev paper.** The arXiv record's DOI field carries
 10.1070/IM2011v075n01ABEH002531, the DOI of the English translation of

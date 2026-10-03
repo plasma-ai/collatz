@@ -50,8 +50,7 @@ read only on the page images, and its identity was checked on the image
 of the first page; no download stamp or license notice is printed on the
 pages read. Held as
 [yu_1998_padic_logarithmic_forms_i.pdf](yu_1998_padic_logarithmic_forms_i.pdf):
-378,656 bytes, SHA-256
-`42717ab25e530e145a6775e4f8bcd7ddee99edcafa9f5bd933224f859a111966`.
+378,656 bytes.
 
 Parts II and III of the series are carded and held at
 [[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]] and

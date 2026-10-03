@@ -16,11 +16,11 @@ updated: 2026-09-11T05:58:23Z
 ## Original scoped finding
 
 **FAIL for the original selected Theorem 1 transcription.** The retained
-examination is pinned to `dc4da98f50618f1db8372ddbd4421f532af498c5` (tree
-`85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`). Its statement subject is the
-original source-card fragment within lines 33–43; the three other listed card
-fragments supply qualification context. Consumer context is exactly original
-lines 590–598, with source-facing comparison restricted to lines 595–597.
+examination is pinned to the named paths as they stood on 2026-09-11. Its
+statement subject is the original source-card fragment within lines 33–43;
+the three other listed card fragments supply qualification context. Consumer
+context is exactly original lines 590–598, with source-facing comparison
+restricted to lines 595–597.
 
 The [original report](assets/REPORT.md.txt) identifies the omitted express
 requirement that rho be an integer; the lower bound alone was recorded. The
@@ -40,8 +40,8 @@ remain unverified application reasoning.
 
 ## Reviewed subject
 
-Commit `dc4da98f50618f1db8372ddbd4421f532af498c5` is in this repository's
-history, so the reviewed bytes are read from it directly:
+The reviewed bytes are those of the following paths as they stood on
+2026-09-11; the text of that date is not retained here:
 
 - `collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md`,
   the statement subject (a fragment within lines 33–43, starting and ending

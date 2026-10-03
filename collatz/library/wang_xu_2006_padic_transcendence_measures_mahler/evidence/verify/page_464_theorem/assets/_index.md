@@ -13,7 +13,6 @@ updated: 2026-09-11T05:57:51Z
 
 The [report](REPORT.md.txt) and [source map](SOURCE_MAP.md.txt) are the
 reviewer's documents; every comparison, excerpt range, read-scope statement and
-finding is theirs. The reviewed subject is read from commit
-`dc4da98f50618f1db8372ddbd4421f532af498c5`, which is in this repository's
-history; the primary is the held PDF on the
-[source card](../../../../_index.md).
+finding is theirs. The reviewed subject is the named paths as they stood on
+2026-09-11, whose text of that date is not retained here; the primary is the
+held PDF on the [source card](../../../../_index.md).

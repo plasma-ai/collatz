@@ -52,8 +52,7 @@ with a text layer that renders the mathematics through symbol-font
 substitutions, so displays must be read on the page images; no download
 stamp or license notice is printed on the pages read. Held as
 [yu_2007_padic_logarithmic_forms_iii.pdf](yu_2007_padic_logarithmic_forms_iii.pdf):
-696,612 bytes, SHA-256
-`22b1856bd3ffa054f20640917357cb109ecc9e2036f2146bf36020f987000e35`.
+696,612 bytes.
 
 Parts I and II of the series are *P-adic logarithmic forms and group
 varieties I*, J. reine angew. Math. **502** (1998), 29–92, DOI

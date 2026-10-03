@@ -16,8 +16,7 @@ Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 This is a focused source-statement fidelity review. It is not a whole-claim
 tier audit, kernel audit, or grading of a report.
 
-Frozen subject commit: `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`.
-Tree: `16f89ddcacb22787554f276053efb47858bc794f`.
+Frozen subject: the paths named below as of 2026-09-11.
 Every subject, operating-policy, primary, and excerpt path is in
 `SOURCE_MAP.md`, with exact frozen keeper bytes under `inputs/`.
 

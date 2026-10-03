@@ -79,10 +79,8 @@ reference; the held bytes are the source used here.
 
 The copy's URL and retrieval date were not recorded. Held as
 [alessandri_berthe_1998_three_distance_theorems.pdf](alessandri_berthe_1998_three_distance_theorems.pdf):
-245,863 bytes, SHA-256
-`f0ad88b5383e065d475cacab0581a591610c9a18d3b8dd85cf2e9b02cb59ff14`. The file is
-a preprint typescript that prints no notice, and no publisher edition is held;
-the term is unstated.
+245,863 bytes. The file is a preprint typescript that prints no notice, and no
+publisher edition is held; the term is unstated.
 
 | Printed author page | File page (one-based) | PDF index (zero-based) | Inspected region and scope |
 | --- | --- | --- | --- |

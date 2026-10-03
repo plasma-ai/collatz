@@ -6,7 +6,7 @@
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra).
 
-Frozen subject revision: `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 The source-page subjects are, in full:
 

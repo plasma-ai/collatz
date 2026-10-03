@@ -23,7 +23,7 @@ and unresolved matters.
 
 ## Exact subject and filing boundary
 
-The reviewed subject is revision `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
+The reviewed subject is the named paths as they stood on 2026-09-11T04:29:33Z.
 That revision is not in the repository's history, so the two full source-page
 subjects, including their metadata and qualification-only consumer hooks, are
 preserved as plain files under [`assets/subject/`](assets/subject/), at their
@@ -31,9 +31,9 @@ repository-relative paths of that revision:
 [`_index.md`](assets/subject/collatz/library/barina_2020_convergence_verification/_index.md.txt)
 and
 [`historical_verification_scope.md`](assets/subject/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md.txt).
-The snapshots are kept byte for byte, with `.txt` appended to each filename,
-including the source card's own provenance line for the held PDF as it stood at
-that revision. The held PDF is the one on the source card.
+The snapshots are kept with `.txt` appended to each filename; they are the
+reviewed text apart from the held PDF's digest, dropped from the source card's
+provenance line. The held PDF is the one on the source card.
 
 The filing preserves the reviewed source bodies except narrow status/retention
 additions and replacement of the stale assertion that no independent record
@@ -46,9 +46,9 @@ receive no new fidelity verdict. A later changed statement does not inherit
 this PASS by keeping its filename.
 
 Consumer reading was restricted to the following inclusive ranges at the
-subject pin. Both consumer files at the reviewed revision are byte-identical
-to their copies at main revision `cd9b45d8ea23`, so
-`git show cd9b45d8ea23:<path>` recovers them. Whole-file identity is not
+subject pin. Both consumer files at the reviewed revision were
+byte-identical to their copies as they stood on 2026-09-11T06:15:53Z; the
+text of that date is not retained here. Whole-file identity is not
 permission to read whole consumer bodies.
 
 | Consumer | Permitted lines | Assessed source-facing portions |

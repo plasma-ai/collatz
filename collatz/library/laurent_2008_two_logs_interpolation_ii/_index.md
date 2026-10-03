@@ -34,14 +34,13 @@ and its exact examined inputs.
 
 The holding is recorded as a 24-page publisher-supplied copy. Held as
 [laurent_2008_two_logs_interpolation_ii.pdf](laurent_2008_two_logs_interpolation_ii.pdf):
-255,863 bytes, SHA-256
-`c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1`. Page 1
-prints "© Instytut Matematyczny PAN, 2008"; the publisher's page grant recorded
-below decides over that printed line. The title-page header identifies Michel
-Laurent, the exact title, and Acta Arithmetica 133.4 (2008). The retained
-independent review covered only PDF pages 1-4 (printed 325-328). The full
-24-page extent, ending page 348, DOI and publisher/download/license assertions
-are inherited holding metadata; that review did not independently verify them.
+255,863 bytes. Page 1 prints "© Instytut Matematyczny PAN, 2008"; the
+publisher's page grant recorded below decides over that printed line. The
+title-page header identifies Michel Laurent, the exact title, and Acta
+Arithmetica 133.4 (2008). The retained independent review covered only PDF pages
+1-4 (printed 325-328). The full 24-page extent, ending page 348, DOI and
+publisher/download/license assertions are inherited holding metadata; that
+review did not independently verify them.
 
 [Publisher article record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/133/4/82485/linear-forms-in-two-logarithms-and-interpolation-determinants-ii)
 and [DOI 10.4064/aa133-4-3](https://doi.org/10.4064/aa133-4-3).

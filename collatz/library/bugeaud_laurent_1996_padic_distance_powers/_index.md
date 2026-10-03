@@ -30,10 +30,9 @@ proof is not verified by the corpus's finite evidence.
 
 The copy's URL and retrieval date were not recorded. Held as
 [bugeaud_laurent_1996_padic_distance_powers.pdf](bugeaud_laurent_1996_padic_distance_powers.pdf):
-255,948 bytes, SHA-256
-`6eb97121480918ce93b957d26e6f2817779478aecc7debe17c5551f9de1a7318`. The file is
-the authors' rendering with only a journal running head and no copyright or
-license line, and no publisher edition is held; the term is unstated.
+255,948 bytes. The file is the authors' rendering with only a journal running
+head and no copyright or license line, and no publisher edition is held; the
+term is unstated.
 
 ## Digest and reading status
 

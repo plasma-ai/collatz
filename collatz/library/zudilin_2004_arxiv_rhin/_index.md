@@ -48,8 +48,7 @@ both are held; the arXiv record carries no journal reference.
   LOGARITHMS"), 14 pages, references cited by letter tags ([Rh2], [Wu]).
   Held as
   [zudilin_2004_arxiv_rhin_arxiv_v1.pdf](zudilin_2004_arxiv_rhin_arxiv_v1.pdf):
-  173,735 bytes, SHA-256
-  `10649942e92a37a86331e5e96938fb0551fbf21445e797bf22e9eb8453bc1f11`.
+  173,735 bytes.
 - Version 2, submitted 27 May 2004 (stamp "arXiv:math/0404523v2 [math.NT]
   27 May 2004"; first-page date "14 May 2004"; dedicated "To my teacher
   and friend A. I. Galochkin on the occasion of his 60th birthday";
@@ -58,10 +57,8 @@ both are held; the arXiv record carries no journal reference.
   improvisations".
   Held as
   [zudilin_2004_arxiv_rhin_arxiv_v2.pdf](zudilin_2004_arxiv_rhin_arxiv_v2.pdf):
-  167,684 bytes, SHA-256
-  `48f58b01e77eebd9b6cc6f2b0b86e9d5c9b7d588861020316fb6975bd1b8ba0d`. The
-  arXiv abstract pages of both versions read "assumed 1991-2003 license"
-  (https://arxiv.org/abs/math/0404523v1 and
+  167,684 bytes. The arXiv abstract pages of both versions read "assumed
+  1991-2003 license" (https://arxiv.org/abs/math/0404523v1 and
   https://arxiv.org/abs/math/0404523v2, read 2026-10-02): arXiv's assumed
   license, every other right reserved.
 

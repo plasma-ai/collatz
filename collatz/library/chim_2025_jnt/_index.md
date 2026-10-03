@@ -51,8 +51,7 @@ August 2024", "Communicated by L. Smajlovic", and "© 2024 The Author.
 Published by Elsevier Inc. This is an open access article under the CC
 BY-NC-ND license", the printed link
 http://creativecommons.org/licenses/by-nc-nd/4.0/ naming the version. Held
-as [chim_2025_jnt.pdf](chim_2025_jnt.pdf): 973,560 bytes, SHA-256
-`0758cd477b184493b94d33d6b3db2012a4fb4c703957c35187d59377bbe81188`.
+as [chim_2025_jnt.pdf](chim_2025_jnt.pdf): 973,560 bytes.
 
 ## Digest and reading status
 

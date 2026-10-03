@@ -46,13 +46,11 @@ referee and J. J. Bravo in its acknowledgments.
 The inspected copy is the arXiv v1 PDF (`https://arxiv.org/pdf/1707.07229v1`).
 Held as
 [ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf](ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf):
-145,455 bytes, SHA-256
-`9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1707.07229),
-every other right reserved. It has 9 pages, and its first page carries the stamp
-"arXiv:1707.07229v1 [math.NT] 22 Jul 2017". It is the copy L591's card reads.
-The file is LaTeX-produced with a reliable text layer; Theorem 2 was read on the
-page image as well. The file prints no usage notice.
+145,455 bytes. The arXiv record names arXiv's non-exclusive distribution license
+(arXiv:1707.07229), every other right reserved. It has 9 pages, and its first
+page carries the stamp "arXiv:1707.07229v1 [math.NT] 22 Jul 2017". It is the
+copy L591's card reads. The file is LaTeX-produced with a reliable text layer;
+Theorem 2 was read on the page image as well. The file prints no usage notice.
 
 ## Digest and reading status
 

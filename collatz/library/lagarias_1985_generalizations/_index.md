@@ -33,12 +33,10 @@ which carries its terms-of-use notice and the download stamp, followed by
 21 PDF pages carrying the printed pages 3–23, with a text layer. This card
 claims no redistribution right. Held as
 [lagarias_1985_generalizations.pdf](lagarias_1985_generalizations.pdf):
-1,008,519 bytes, SHA-256
-`6b5ebf4f6a2cdbe0054cf699a3ec397524c3f3ff16339781bf5569d473136995`. The article
-pages print no notice (the cover's terms are JSTOR's platform terms), the
-Crossref record carries no license field, and the publisher's page could not be
-read on 2026-10-02 (DOIs 10.2307/2322189 and 10.1080/00029890.1985.11971528);
-the term is unstated.
+1,008,519 bytes. The article pages print no notice (the cover's terms are
+JSTOR's platform terms), the Crossref record carries no license field, and the
+publisher's page could not be read on 2026-10-02 (DOIs 10.2307/2322189 and
+10.1080/00029890.1985.11971528); the term is unstated.
 
 **Read status: claims checked** for the statements the corpus consumes,
 unread for the rest of the survey. Read clause by clause on the page images

@@ -47,9 +47,7 @@ the arXiv PDF (`https://arxiv.org/pdf/math/0506086`, stamp
 "arXiv:math/0506086v1 [math.NT] 5 Jun 2005"); page numbers below refer to
 it. Neither journal version was inspected. Held as
 [zudilin_2005_tschakaloff_irrationality.pdf](zudilin_2005_tschakaloff_irrationality.pdf):
-108,847 bytes, SHA-256
-`2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a`. The
-arXiv abstract page reads "assumed 1991-2003 license"
+108,847 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/math/0506086v1, read 2026-10-02): arXiv's assumed
 license, every other right reserved. No redistribution license is
 verified; the ramp lead keeps the arXiv TeX source as its own evidence

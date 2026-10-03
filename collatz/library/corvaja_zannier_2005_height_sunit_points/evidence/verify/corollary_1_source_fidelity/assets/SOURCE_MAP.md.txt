@@ -1,7 +1,6 @@
 # Source map: CZ Corollary 1 source fidelity
 
-Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
-Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 All offsets are zero-based, with exclusive upper byte bounds. Line numbers are one-based and inclusive. Full-content files were extracted through selected-path Git archive; excerpt-restricted whole blobs were handled opaquely through Git cat-file and only named line ranges were retained.
 

@@ -28,9 +28,7 @@ inspected nine-page [arXiv:0706.0223v1](https://arxiv.org/abs/0706.0223v1),
 June 1, 2007, rather than asserting comparison with the final journal text.
 Public PDF: [arXiv:0706.0223v1](https://arxiv.org/pdf/0706.0223v1). Held as
 [peres_schlag_2010_lacunary_sequences.pdf](peres_schlag_2010_lacunary_sequences.pdf):
-159,080 bytes, SHA-256
-`f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc`. The arXiv
-abstract page reads "assumed 1991-2003 license"
+159,080 bytes. The arXiv abstract page reads "assumed 1991-2003 license"
 (https://arxiv.org/abs/0706.0223v1, read 2026-10-02): arXiv's assumed license,
 every other right reserved.
 

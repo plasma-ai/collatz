@@ -20,10 +20,9 @@ updated: 2026-09-11T08:32:32Z
 
 A separate reviewer recorded **PASS / refutation-failed within the
 commissioned source-statement fidelity scope** for the two source pages and
-selected source-facing consumer notes at subject
-**dbf627eff7ec6344598667c63f933f33c0348eab**, tree
-**8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498**. This preserves that disposition;
-it is not a new examination, a proof certificate or a claim/tier promotion.
+selected source-facing consumer notes as of 2026-09-11. This preserves that
+disposition; it is not a new examination, a proof certificate or a claim/tier
+promotion.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the reviewer's documents, findings theirs. Both were reduced under
@@ -37,12 +36,11 @@ snapshots preserved under `assets/subject/`.
 
 ## Reviewed subject
 
-Revision `dbf627eff7ec6344598667c63f933f33c0348eab` is not in this
-repository's history. The exact pages the reviewer read are preserved as plain
-files under [`assets/subject/`](assets/_index.md) at their repository-relative
-paths at that revision, with `.txt` appended to the Markdown filenames, byte
-for byte as reviewed, including the source card's own SHA-256 provenance line
-for the held PDF:
+The reviewed revision is not in this repository's history. The exact pages the
+reviewer read are preserved as plain files under
+[`assets/subject/`](assets/_index.md) at their repository-relative paths as of
+2026-09-11, with `.txt` appended to the Markdown filenames, as reviewed apart
+from the held PDF's digest, dropped from the source card's provenance line:
 
 - `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` (the
   source digest, 89 lines) and `corollary_2.md` (the extraction, 157 lines),

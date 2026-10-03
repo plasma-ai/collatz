@@ -42,8 +42,7 @@ its foot, and the file carries no other notice. The page grant, no version
 named (read 2026-10-02), decides over the printed copyright line, recorded here
 beside it. Held as
 [amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf](amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf):
-265,858 bytes, SHA-256
-`71b1f76747dcca9a10f334d25416766936c58d1a767690b62d5abf0a7130207a`.
+265,858 bytes.
 
 ## Digest and reading status
 

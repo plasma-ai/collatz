@@ -52,8 +52,7 @@ printed pages 173–184, the
 publisher's typeset file with a reliable text layer; no download stamp
 or license notice is printed. Held as
 [cassaigne_2002_intermediate_complexity.pdf](cassaigne_2002_intermediate_complexity.pdf):
-248,822 bytes, SHA-256
-`8c18853ca74e4b2c2041e17ae569db2273b9c0abb5060863c9ee54d2ed960ce7`.
+248,822 bytes.
 
 ## Digest and reading status
 

@@ -82,7 +82,7 @@
   },
   "native_adaptation_boundary": {
     "basis": {
-      "corpus_revision": "b761fd5d05184013f7851678bd04dda498db498c",
+      "corpus_date": "2026-09-10",
       "source_card": "formalization.md",
       "scope": "The following statement and attribution boundaries reuse the source card's recorded text inspection. They are not an independent mathematical or fidelity audit."
     },

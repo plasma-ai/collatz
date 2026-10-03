@@ -26,10 +26,8 @@ The first page's arXiv stamp reads `arXiv:1608.04210v1 [math.CA] 15 Aug 2016`,
 so the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1608.04210v1`); the
 copy's retrieval date was not recorded. Held as
 [varju_2016_bernoulli_convolutions.pdf](varju_2016_bernoulli_convolutions.pdf):
-274,980 bytes, SHA-256
-`26eabdc37e59b44804d9b679acfeb95a7ba25625657f6c066770f76b9d292977`. The arXiv
-record names arXiv's non-exclusive distribution license (arXiv:1608.04210),
-every other right reserved.
+274,980 bytes. The arXiv record names arXiv's non-exclusive distribution
+license (arXiv:1608.04210), every other right reserved.
 
 ## Digest and reading status
 

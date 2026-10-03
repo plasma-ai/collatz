@@ -6,8 +6,7 @@ Decision: **PASS**, within the commissioned source-statement scope. The attempte
 
 Reviewer: an isolated fresh-context reviewer (model gpt-6-astra). The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
 
-Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
-Frozen tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
+Frozen subject: the paths named below as of 2026-09-11.
 The two full subject pages are `collatz/library/barina_2020_convergence_verification/_index.md` (called **card** below) and `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md` (called **extraction**). Additional interfaces are only these separately retained inclusive excerpts:
 
 - `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`: lines 31–37, 103–118, and 161–171.

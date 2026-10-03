@@ -58,14 +58,11 @@ compiled date line reads "December 25, 2014"; v1's reads "December 3,
 later revision, in which every statement below was read, and v1,
 compared at the consumed statements only. Held as
 [champagnat_villemonais_2016_arxiv_v2.pdf](champagnat_villemonais_2016_arxiv_v2.pdf):
-508,574 bytes, SHA-256
-`eefa90422eb9215b652dac619f27a7fa8f7217d72cd439eac2e4dcaf48dd7366`. Held
+508,574 bytes. Held
 as [champagnat_villemonais_2016_arxiv_v1.pdf](champagnat_villemonais_2016_arxiv_v1.pdf):
-501,101 bytes, SHA-256
-`220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e`. The
-arXiv record names arXiv's non-exclusive distribution license for both
-versions (arXiv:1404.1349), every other right reserved. Page numbers below
-are v2's. The arXiv copies carry no printed usage notice.
+501,101 bytes. The arXiv record names arXiv's non-exclusive distribution license
+for both versions (arXiv:1404.1349), every other right reserved. Page numbers
+below are v2's. The arXiv copies carry no printed usage notice.
 
 ## Digest and reading status
 

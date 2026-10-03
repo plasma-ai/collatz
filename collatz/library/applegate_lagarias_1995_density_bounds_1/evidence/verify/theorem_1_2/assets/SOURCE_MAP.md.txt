@@ -1,7 +1,6 @@
 # Source map — Applegate–Lagarias I Theorem 1.2
 
-Frozen commit: `f298f5c78deb1085c381fbc8b23a008d693c4555`.
-Frozen tree: `35f8f4f38e664c6eca181e064e51a59cc995758c`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 I = the part-I source `_index.md`; R = `theorem_1_2.md`; C = the sole consumer
 path below. Line references are inclusive original frozen-file lines. Reading

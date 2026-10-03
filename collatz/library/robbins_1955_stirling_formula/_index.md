@@ -24,12 +24,10 @@ Mathematical Monthly** 62(1), 26–29 (1955),
 The inspected copy is the
 [USC-hosted journal scan](https://dornsife.usc.edu/sergey-lototsky/wp-content/uploads/sites/211/2024/02/Stirling-Robbins.pdf).
 Held as [robbins_1955_stirling_formula.pdf](robbins_1955_stirling_formula.pdf):
-347,321 bytes, SHA-256
-`b4bb1e9209a800c5fc71318a3f27bd1bda000f43348e29e5446a524a85656a5a`. The
-publisher's edition prints no notice, the Crossref record carries no
-license field, and the publisher's page could not be read on 2026-10-02
-(DOI 10.2307/2308012); the term is unstated. Its five PDF pages include
-a cover sheet.
+347,321 bytes. The publisher's edition prints no notice, the Crossref record
+carries no license field, and the publisher's page could not be read on
+2026-10-02 (DOI 10.2307/2308012); the term is unstated. Its five PDF pages
+include a cover sheet.
 
 **Read status: claims checked, selected scope.** Equations (1)–(2),
 printed page 26, give for every integer $n\ge1$

@@ -36,14 +36,12 @@ bitmap per page, with an OCR text layer that garbles the mathematics and
 some reference labels, wrapped by dvipdfm with metadata dated February
 2011). Held as
 [vaananen_2009_arithmetic_properties_qseries.pdf](vaananen_2009_arithmetic_properties_qseries.pdf):
-1,117,661 bytes, SHA-256
-`fc5045b5207441a7d2091b20e99688961be096cd506d3f5b5929a663cc4804f2`. The
-repository record gives only the access right "open access" and no license or
-copyright field (https://hdl.handle.net/2433/141054, read 2026-10-02), and
-the volume's contents pages state no terms; the term is unstated. The copy
-carries no printed usage notice, and no redistribution license has been
-verified; a text extraction is regenerable from the held PDF and is not held
-separately.
+1,117,661 bytes. The repository record gives only the access right "open access"
+and no license or copyright field (https://hdl.handle.net/2433/141054, read
+2026-10-02), and the volume's contents pages state no terms; the term is
+unstated. The copy carries no printed usage notice, and no redistribution
+license has been verified; a text extraction is regenerable from the held PDF
+and is not held separately.
 
 ## Digest and reading status
 

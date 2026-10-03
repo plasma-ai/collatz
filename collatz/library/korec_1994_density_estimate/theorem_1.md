@@ -108,11 +108,11 @@ not independent fidelity acceptance or proof verification.
 **Retained source-statement review:** The
 [[library/korec_1994_density_estimate/evidence/verify/theorem_1/_index|focused independent review records PASS]]
 for the selected literal statement, explicit definitions, labeled elementary
-convention translations and commissioned source-facing consumer clauses at
-`4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. It supplies no proof, actual
-consumer-dependency, pointwise-convergence or tier warrant. This filing notice
-and later generated metadata are outside that reviewed pin. The earlier
-reading account remains an author report of activity.
+convention translations and commissioned source-facing consumer clauses as of
+2026-09-11. It supplies no proof, actual consumer-dependency,
+pointwise-convergence or tier warrant. This filing notice and later generated
+metadata are outside that reviewed pin. The earlier reading account remains an
+author report of activity.
 
 The definitions necessary to state this result close on page 85; none
 requires consulting a cited source. The paper's proof preparation, including

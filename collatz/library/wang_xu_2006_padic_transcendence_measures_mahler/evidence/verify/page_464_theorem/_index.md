@@ -16,12 +16,12 @@ updated: 2026-09-11T05:58:23Z
 ## Original scoped finding
 
 **FAIL for the original selected p. 464 transcription.** The retained
-examination is pinned to `dc4da98f50618f1db8372ddbd4421f532af498c5` (tree
-`85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`). Its statement subject is the
-original source-card fragment within lines 34–45, with the separate consequence
-phrase on line 45 assessed separately. Three other card fragments supply
-qualification context. Consumer context is exactly original lines 590–598, with
-the narrow source-facing comparison recorded in the report.
+examination is pinned to the named paths as they stood on 2026-09-11. Its
+statement subject is the original source-card fragment within lines 34–45, with
+the separate consequence phrase on line 45 assessed separately. Three other
+card fragments supply qualification context. Consumer context is exactly
+original lines 590–598, with the narrow source-facing comparison recorded in
+the report.
 
 The [original report](assets/REPORT.md.txt) identifies the misplaced outer
 exponent and omitted parameter restrictions and exponent definitions. The
@@ -44,8 +44,8 @@ second cover and claimed independence receive no application credit.
 
 ## Reviewed subject
 
-Commit `dc4da98f50618f1db8372ddbd4421f532af498c5` is in this repository's
-history, so the reviewed bytes are read from it directly:
+The reviewed bytes are those of the following paths as they stood on
+2026-09-11; the text of that date is not retained here:
 
 - `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md`,
   the statement subject (a fragment within lines 34–45, starting and ending

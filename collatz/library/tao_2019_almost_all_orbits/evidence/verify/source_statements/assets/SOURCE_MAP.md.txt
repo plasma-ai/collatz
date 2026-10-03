@@ -2,7 +2,7 @@
 
 **Scoped decision: PASS — refutation-failed for the commissioned source-fidelity clauses only.** No proof, mathematical-truth, other-result, class-application, standing or tier verdict follows. REPORT.md contains attacks F01–F10 and exact limits.
 
-Frozen revision: `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`; tree `84e32c39962fcc51f9245dad91a982a33a1efe25`. Every Git object below was checked against the fixed manifest before reading. `keepers/INPUT_MANIFEST.json` preserves all original scope instructions, exact whole-file and excerpt identities. Physical copies are under `keepers/frozen/`; those include only permitted whole files or separately labeled slices.
+Frozen subject: the paths named below as of 2026-09-11. Every Git object below was checked against the fixed manifest before reading. `keepers/INPUT_MANIFEST.json` preserves all original scope instructions, exact whole-file and excerpt identities. Physical copies are under `keepers/frozen/`; those include only permitted whole files or separately labeled slices.
 
 ## Seven source-page subjects
 

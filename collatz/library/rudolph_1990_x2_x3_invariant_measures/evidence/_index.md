@@ -18,3 +18,5 @@ updated: 2026-09-14T06:30:38Z
 ***
 
 The entry point checks that the retained scientific inputs and scope metadata are present and consistent. It does not verify a source proof. The focused review and its qualifications are retained below.
+
+On 2026-10-03 the records' subject identity became a date (`subject_date`, 2026-09-14) and `main.py` compares that date across the records instead of a commit and tree; the check passes on the current tree.

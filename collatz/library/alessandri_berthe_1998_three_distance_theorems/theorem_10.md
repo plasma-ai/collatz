@@ -159,11 +159,9 @@ not an extracted theorem about the present consumer's coding.
 
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346's J7 setting credits this source with a rotation-word complexity of 2n]].
 The compared consumer text is restricted to that page's two-boundary setting
-(lines 47–57) and literature-import passage (lines 130–134) at revision
-`b761fd5d05184013f7851678bd04dda498db498c`, consumer Git blob
-`85944e95c3d60dcfe9817452488c3a8ffe842340`. The table records what those
-passages specify, without filling gaps from the consumer's proof or
-surrounding conventions.
+(lines 47–57) and literature-import passage (lines 130–134) as the page stood
+on 2026-09-10. The table records what those passages specify, without filling
+gaps from the consumer's proof or surrounding conventions.
 
 | Convention or condition | Inspected source | Inspected L346 passages and unresolved match |
 | --- | --- | --- |

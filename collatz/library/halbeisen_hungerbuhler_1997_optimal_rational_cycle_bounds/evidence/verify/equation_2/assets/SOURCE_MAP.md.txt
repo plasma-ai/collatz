@@ -1,6 +1,6 @@
 # Source map: Halbeisen–Hungerbühler finite-definition packet
 
-Frozen revision: `6ccffb3482075ce488dab948864c57a68239832c`; tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.
+Frozen subject: the paths named below as of 2026-09-11.
 
 All references below concern these exact bytes. `REPORT.md` records a limited PASS for finite-definition/source-notation fidelity. This map is partial for bibliographic/extent/convention matters, and it supplies no proof, program, application, or tier warrant.
 
@@ -12,25 +12,25 @@ Every whole-file identity below was checked against the manifest at the pinned r
 
 ### `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Revision: the tree as it stood on 2026-09-11.
 - Delivered byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`.
 - Actual access: All lines 1–100 displayed and read. The finite packet, title/authorship/local locators, translation labels and coverage wording were assessed. Lines 78–100 were assessed only for their explicit catalog boundary; the named results/uses and cycle synopsis were not judged. Bibliographic/extent limits remain below.
 
 ### `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Revision: the tree as it stood on 2026-09-11.
 - Delivered byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`.
 - Actual access: All lines 1–165 displayed and read. Finite definitions/notation, map and index translations, locators, and qualification boundaries assessed. Bibliographic/extent questions remain limited as below; excluded-result references were not followed.
 
 ### `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Revision: the tree as it stood on 2026-09-11.
 - Delivered byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`.
 - Actual access: Whole bytes identity-checked and used as renderer input. Exactly pages 1–3 rendered and viewed; all three visible author-copy labels independently confirmed. No other page rendered/read and no text extraction, OCR, or full-document metadata inspection.
 
 ### `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Revision: the tree as it stood on 2026-09-11.
 - **Inclusive lines 1–21**.
   Delivered byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-1-21.txt`.
 - **Inclusive lines 69–79**.
@@ -39,7 +39,7 @@ Every whole-file identity below was checked against the manifest at the pinned r
 
 ### Operating inputs
 
-The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (revision `6ccffb3482075ce488dab948864c57a68239832c`) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was read as supplied; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (as of 2026-09-11) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was read as supplied; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed.
 
 ## Reviewer images and assessed primary locations
 

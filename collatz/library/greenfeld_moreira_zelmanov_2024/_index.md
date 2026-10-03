@@ -56,15 +56,11 @@ statement. Each is the arXiv PDF of its stamped version, fetched from
 `https://arxiv.org/pdf/2408.03403v2` and `https://arxiv.org/pdf/2408.03403v1`;
 the copies' retrieval dates were not recorded. Held as
 [greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf):
-570,803 bytes, SHA-256
-`89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5`. Held
-as
+570,803 bytes. Held as
 [greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf):
-260,535 bytes, SHA-256
-`4b285e9e5b15345d8d6047ad29b8435cdb65235bcc1ddbcf8c59922e48c4108e`. The arXiv
-record names arXiv's non-exclusive distribution license for both versions
-(arXiv:2408.03403), every other right reserved. The arXiv copies carry no
-printed usage notice.
+260,535 bytes. The arXiv record names arXiv's non-exclusive distribution license
+for both versions (arXiv:2408.03403), every other right reserved. The arXiv
+copies carry no printed usage notice.
 
 ## Digest and reading status
 

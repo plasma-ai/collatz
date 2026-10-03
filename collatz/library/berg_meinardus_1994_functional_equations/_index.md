@@ -45,8 +45,7 @@ carrying the printed pages 1–12, a 2013 Acrobat Paper Capture scan with an
 OCR text layer that garbles the displays, so statements must be read on
 the page images; no download stamp or license notice is printed. Held as
 [berg_meinardus_1994_functional_equations.pdf](berg_meinardus_1994_functional_equations.pdf):
-910,631 bytes, SHA-256
-`90eb5af430b8c2257530351ffc30efbe989a38c66ca5c2d34a3726e190b0d592`.
+910,631 bytes.
 
 ## Digest and reading status
 

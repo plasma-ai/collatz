@@ -43,11 +43,9 @@ Norm. Sup., 4e série, t. 38, 2005, p. 76 à 92"). The inspected copy is
 Numdam's file for the DOI
 (`https://www.numdam.org/item/10.1016/j.ansens.2004.09.003.pdf`). Held
 as [corvaja_zannier_2005_ens.pdf](corvaja_zannier_2005_ens.pdf):
-210,122 bytes, SHA-256
-`31296191c9eeac12a629223271ef32ca9682cbafb7ccf4667c833f6bc0d39a83`. It has
-17 PDF pages carrying printed pages 76–92 (printed page n is PDF page
-n − 75), the publisher's typeset file with a reliable text layer; the
-statements below were read on the page images. Page 76 prints "© 2005
+210,122 bytes. It has 17 PDF pages carrying printed pages 76–92 (printed page n
+is PDF page n − 75), the publisher's typeset file with a reliable text layer;
+the statements below were read on the page images. Page 76 prints "© 2005
 Elsevier SAS" under the abstract and the footer "0012-9593/01/© 2005
 Elsevier SAS. All rights reserved"; nothing is inferred from them. The
 same authors' *A lower bound for the height of a rational function at

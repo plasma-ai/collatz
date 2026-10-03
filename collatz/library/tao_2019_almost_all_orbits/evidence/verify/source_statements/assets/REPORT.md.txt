@@ -12,8 +12,8 @@ verdict nor verification of a source or consumer proof, and it awards no tier.
 Reviewer: an isolated fresh-context reviewer (model `gpt-6-astra`, effort
 `max`).
 
-The exact subject is commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
-`84e32c39962fcc51f9245dad91a982a33a1efe25`: seven source pages beneath
+The exact subject is the tree as it stood on 2026-09-11: seven source pages
+beneath
 `collatz/library/tao_2019_almost_all_orbits/` and fourteen exact byte slices from
 nine consumer files. `SOURCE_MAP.md` enumerates every path, identity, range,
 reading, and assessment boundary. Byte offsets, not line locators, control scope.

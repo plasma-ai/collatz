@@ -2,8 +2,7 @@
   "kind": "PRIMARY_READ_RECORD",
   "delivery_status": "COMPLETE_WITH_FINDINGS",
   "reviewer": "an isolated fresh-context reviewer (model gpt-6-astra)",
-  "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
-  "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
+  "subject_date": "2026-09-14",
   "primary": {
     "path": "collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
     "git_mode": "100644"
@@ -597,7 +596,7 @@
     "kind": "portable scientific metadata edition",
     "maintenance": "RETENTION.json",
     "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased.",
-    "subject_revision_availability": "Commit 6655b1716df715c0c7e36b51b1c4d3f763bec682 is not in the repository's history. The exact reviewed source pages are preserved as plain files under artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/ (_index.md, theorem_2_1.md) and artifacts/inputs/consumer_excerpt.txt; the reviewed PDF is the card's held copy at collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf.",
-    "identity_edition": "Identity of the primary, the consumer excerpt and the reviewer's own page renders rests on the cited revision, the named paths and the preserved snapshot files; no byte counts, SHA-256 digests or Git blob ids are recorded."
+    "subject_revision_availability": "The reviewed commit is not in the repository's history. The exact reviewed source pages are preserved as plain files under artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/ (_index.md, theorem_2_1.md) and artifacts/inputs/consumer_excerpt.txt; the reviewed PDF is the card's held copy at collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf.",
+    "identity_edition": "Identity of the primary, the consumer excerpt and the reviewer's own page renders rests on the subject date, the named paths and the preserved snapshot files; no byte counts, SHA-256 digests or Git blob ids are recorded."
   }
 }

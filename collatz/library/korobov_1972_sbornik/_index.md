@@ -70,19 +70,16 @@ copies are the Math-Net.Ru full texts:
   17 page images (printed 654–670; PDF page n is printed page n + 653) with
   an OCR layer that garbles the mathematics. Held as
   [korobov_1972_sbornik_russian.pdf](korobov_1972_sbornik_russian.pdf):
-  1,170,854 bytes, SHA-256
-  `f8d0864657963a0cb862756415d3a92b25c102867ff963044e92db15075b9987`.
-  Math-Net.Ru's terms page states that its materials are "fully copyrighted"
-  and that reproduction requires written permission, naming no license
-  (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
+  1,170,854 bytes. Math-Net.Ru's terms page states that its materials are "fully
+  copyrighted" and that reproduction requires written permission, naming no
+  license (https://www.mathnet.ru/php/agreement.phtml?option_lang=eng, read
   2026-10-02).
 - English translation
   (`https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=3253&what=fullteng&option_lang=eng`),
   18 page images (printed 659–676; PDF page n is printed page n + 658), OCR
   layer likewise unreliable. Held as
   [korobov_1972_sbornik_english.pdf](korobov_1972_sbornik_english.pdf):
-  707,258 bytes, SHA-256
-  `ed8b40d6236a080b5bf85e3b7bc80c6d323c8e5f51eae93170fe425f50677b75`.
+  707,258 bytes.
 
 Every statement below was read on the page images and is located as
 "Russian page / English page". Neither copy carries a printed usage notice

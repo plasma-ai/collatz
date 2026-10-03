@@ -61,25 +61,21 @@ inspected copy is v2, the version the corpus cites
 (`https://arxiv.org/pdf/2607.11648v2`): 12 pages, stamp "arXiv:2607.11648v2
 [math.NT] 14 Jul 2026". Held as
 [stephan_2026_steering_word_complexity_arxiv_v2.pdf](stephan_2026_steering_word_complexity_arxiv_v2.pdf):
-320,275 bytes, SHA-256
-`5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330`. The v3
-file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages, stamped
-"arXiv:2607.11648v3 [math.NT] 3 Aug 2026", is used for the numbering
+320,275 bytes. The v3 file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages,
+stamped "arXiv:2607.11648v3 [math.NT] 3 Aug 2026", is used for the numbering
 comparison only. Held as
 [stephan_2026_steering_word_complexity_arxiv_v3.pdf](stephan_2026_steering_word_complexity_arxiv_v3.pdf):
-439,410 bytes, SHA-256
-`8ed933403a1843d864a269482d0a505050704c7de72a2448b3224b42b09734ee`. The arXiv
-record places both versions under the CC0 1.0 Universal public domain dedication
-(https://creativecommons.org/publicdomain/zero/1.0/). The comparison: Sections
-2–4 keep their numbers (Lemma 2.1, Theorem 2.3, Proposition 2.5, Lemmas 2.7–2.8,
-Theorem 4.1, Remark 4.2); Definition 1.2 becomes Definition 1.4 behind a new
-Proposition 1.2 and Corollary 1.3; Theorem 5.3 keeps its number and wording but
-is retitled "repair of [NKR25, Thm. 1.3(i)]"; Remark 5.4 is retitled "a
-counterexample to the printed statement" and a new Remark 5.5 ("The authors'
-correction") follows it; Lemma 5.5, Theorem 5.6, Theorem 5.7, Corollary 5.8 and
-Remark 5.9 become Lemma 5.6, Theorems 5.7–5.8, Corollary 5.9 and Remark 5.10;
-and v3 adds a Section 6 on implications. Neither file prints a usage notice.
-Appendix A names the Lean 4 repository
+439,410 bytes. The arXiv record places both versions under the CC0 1.0 Universal
+public domain dedication (https://creativecommons.org/publicdomain/zero/1.0/).
+The comparison: Sections 2–4 keep their numbers (Lemma 2.1, Theorem 2.3,
+Proposition 2.5, Lemmas 2.7–2.8, Theorem 4.1, Remark 4.2); Definition 1.2
+becomes Definition 1.4 behind a new Proposition 1.2 and Corollary 1.3; Theorem
+5.3 keeps its number and wording but is retitled "repair of [NKR25, Thm.
+1.3(i)]"; Remark 5.4 is retitled "a counterexample to the printed statement" and
+a new Remark 5.5 ("The authors' correction") follows it; Lemma 5.5, Theorem 5.6,
+Theorem 5.7, Corollary 5.8 and Remark 5.9 become Lemma 5.6, Theorems 5.7–5.8,
+Corollary 5.9 and Remark 5.10; and v3 adds a Section 6 on implications. Neither
+file prints a usage notice. Appendix A names the Lean 4 repository
 (`github.com/rwst/Superlinear-Complexity`), and the acknowledgments state that
 an AI coding assistant was used for the formalization under the author's
 direction; the repository was not inspected.

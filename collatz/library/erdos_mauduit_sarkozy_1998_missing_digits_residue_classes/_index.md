@@ -49,8 +49,7 @@ be read on the page images; the first page prints "Copyright © 1998 by
 Academic Press. All rights of reproduction in any form reserved." and
 no license notice. Held as
 [erdos_mauduit_sarkozy_1998_missing_digits_residue_classes.pdf](erdos_mauduit_sarkozy_1998_missing_digits_residue_classes.pdf):
-261,795 bytes, SHA-256
-`4e38a162e4614e664dedd546af505174b085ab6dca953121603bff164064350d`.
+261,795 bytes.
 
 ## Digest and reading status
 

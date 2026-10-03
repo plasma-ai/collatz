@@ -44,10 +44,8 @@ The inspected copy is the arXiv v1 PDF
 whose first page carries the stamp "arXiv:math/0312235v1 [math.NT]
 11 Dec 2003". Held as
 [evertse_2004_multiplicative_group_subspaces.pdf](evertse_2004_multiplicative_group_subspaces.pdf):
-172,344 bytes, SHA-256
-`faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827`. It is
-the copy L611's import row and L580's evertse_primary_pass lead read. The
-file prints no usage notice; the arXiv listing links arXiv's
+172,344 bytes. It is the copy L611's import row and L580's evertse_primary_pass
+lead read. The file prints no usage notice; the arXiv listing links arXiv's
 assumed-license notice for 1991–2003 submissions, and no license is inferred.
 Page numbers below are the arXiv pages 1–12, which are the pages the corpus
 cites; the journal pagination 347–355 was not seen.

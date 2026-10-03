@@ -19,8 +19,7 @@ updated: 2026-09-11T08:00:23Z
 The retained independent examination of the
 [[library/zudilin_2007_three_halves_power_bound/_index|source digest]] and
 [[library/zudilin_2007_three_halves_power_bound/theorem_1|Theorem 1 extraction]]
-returned **FAIL F1** at commit `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`, tree
-`16f89ddcacb22787554f276053efb47858bc794f`.
+returned **FAIL F1** as of 2026-09-11.
 
 F1 is a documentary attribution contradiction. The two reviewed source pages
 denied that the selected L229 table excerpt names this paper, while its line 60
@@ -31,11 +30,11 @@ proof, numerical threshold, consumer application or tier.
 
 ## Reviewed subject and exact scope
 
-Commit `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28` is not in this repository's
-history. The exact pages the reviewer read are preserved as plain files under
-[`assets/subject/`](assets/_index.md) at their repository-relative paths at that
-commit, byte for byte as reviewed, including the source card's own SHA-256
-provenance line for the held PDF:
+The reviewed commit is not in this repository's history. The exact pages the
+reviewer read are preserved as plain files under
+[`assets/subject/`](assets/_index.md) at their repository-relative paths as of
+2026-09-11, as reviewed apart from the held PDF's digest, dropped from the
+source card's provenance line:
 
 - `collatz/library/zudilin_2007_three_halves_power_bound/_index.md` (the source
   digest) and `theorem_1.md` (the result page), both read in full, as

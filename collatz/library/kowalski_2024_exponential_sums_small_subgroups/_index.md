@@ -27,9 +27,7 @@ The first page's arXiv stamp reads `arXiv:2401.04756v2 [math.NT] 29 Jan 2024`,
 so the file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2401.04756v2`); the
 copy's retrieval date was not recorded. Held as
 [kowalski_2024_exponential_sums_small_subgroups.pdf](kowalski_2024_exponential_sums_small_subgroups.pdf):
-245,142 bytes, SHA-256
-`11ebd387fb00d6b4946d1cd04df59baa3a356497734d686ea3c5a3290a7e5c4e`. The
-arXiv record names arXiv's non-exclusive distribution license
+245,142 bytes. The arXiv record names arXiv's non-exclusive distribution license
 (arXiv:2401.04756), every other right reserved.
 
 ## Digest and reading status

@@ -39,23 +39,17 @@ for further extraction. Redistribution rights for those files were not
 established. The final main text has 68 pages and is internally dated
 10 February 2025. Held as
 [adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf](adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf):
-894,739 bytes, SHA-256
-`4212120254f76f388d291b70862a753feaa658678cd9772e97fa72e19753786f`. The
-addendum has 7 pages. Held as
+894,739 bytes. The addendum has 7 pages. Held as
 [adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf](adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf):
-404,374 bytes, SHA-256
-`0ae48e8bf96f84b18f573788a9a6867775510e8bb18d23a67dc47df2d3919526`. Neither the
-final main text nor the addendum prints a copyright or license statement, and
-the author's page states no terms
+404,374 bytes. Neither the final main text nor the addendum prints a copyright
+or license statement, and the author's page states no terms
 (https://boris-adamczewski.perso.math.cnrs.fr/?page_id=45, read 2026-10-02); as
 author copies, not the journal edition, their terms are unstated. The
 historical [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1), 15
 December 2020, is retained unchanged under its [CC BY 4.0
 license](https://creativecommons.org/licenses/by/4.0/). Held as
 [adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf):
-658,301 bytes, SHA-256
-`36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e`. **That
-preprint is not the final main article or the addendum.**
+658,301 bytes. **That preprint is not the final main article or the addendum.**
 
 Read status: **unread** for main theorem consumption. The final abstract,
 contents, and addendum opening page were inspected; no multivariate theorem
