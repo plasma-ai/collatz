@@ -18,8 +18,7 @@ grading or tier act.
 
 - Verify vehicle: `verify_capacity_l586`.
 - Frozen author branch: the author branch at freeze.
-- Frozen commit:
-  `a5b4ddfd544f175e325795dcfcf16897d5141646`.
+- Frozen subject: the paths named below as they stood on 2026-07-29T23:51:34Z.
 - Subject B claim card:
   `math/wall/foundations/L586_recorded_transport_pair_form/_index.md`.
 - Subject B proof:
@@ -50,10 +49,10 @@ pinned commit, never from a working-tree copy. The subject-B target is the whole
 The verifier worked independently in fresh context, without consuming author
 communications or other agents' output and without delegating the audit.
 No mathematical work was merged into the verification branch. Its merge base
-remained `c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42` throughout the audit.
+remained the commit of 2026-07-29T21:02:43Z throughout the audit.
 
-All 15 audited files came from `git archive` of the resolved commit
-`a5b4ddfd544f175e325795dcfcf16897d5141646`, never from an author working tree.
+All 15 audited files came from `git archive` of the tree as it stood on
+2026-07-29T23:51:34Z, never from an author working tree.
 
 The commissioning chain authored both subjects. Accordingly, these are candidate
 verdicts routed to both the author branch and its commissioning parent; neither

@@ -1,30 +1,32 @@
 ---
 name: theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L259 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refutation-failed on
-  the whole statement; eight findings, none load-bearing) and the separate
-  grader's grade (PASS; the tier-1 acceptance), both by fresh-context
-  sessions identified by role and model, with the reviewer's program and
-  twelve planted controls with their transcripts, the grader's spot-check,
-  and the outputs captured at filing; the record L259's tier 1 cites.
+  Independent refutation-charge whole-claim review of L259 as of
+  2026-09-18T14:25:53Z: the reviewer's report (verdict refutation-failed
+  on the whole statement; eight findings, none load-bearing) and the
+  separate grader's grade (PASS; the tier-1 acceptance), both by
+  fresh-context sessions identified by role and model, with the reviewer's
+  program and twelve planted controls with their transcripts, the grader's
+  spot-check, and the outputs captured at filing; the record L259's tier 1
+  cites.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review
 
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/_index|..]]
 
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/grade|grade]]: Grade of the L259 refutation-charge whole-claim review at revision
-4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-5.1): contract and independence checks with the content test, extraction
-fidelity against the frozen revision, the grader's own spot-check by a
-third route, reruns of the author evidence, the reviewer's code and the
-planted controls, and the standing of L63, L29 and L92; grade PASS,
-verdict refutation-failed warranted, tier 1 asserted with four conditions.
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/grade|grade]]: Grade of the L259 refutation-charge whole-claim review as of
+2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+Fable 5.1): contract and independence checks with the content test,
+extraction fidelity against the frozen revision, the grader's own
+spot-check by a third route, reruns of the author evidence, the reviewer's
+code and the planted controls, and the standing of L63, L29 and L92; grade
+PASS, verdict refutation-failed warranted, tier 1 asserted with four
+conditions.
 
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/grader_spot.py|grader_spot.py]]: ...
 
@@ -35,13 +37,13 @@ verdict refutation-failed warranted, tier 1 asserted with four conditions.
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/independent.py.log|independent.py.log]]: ...
 
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/planted/_index|planted/]]: The twelve planted controls of the L259 review (report attack 9): one-line
-edits of the frozen evidence/main.py at 4b32b39b7, each filed as the
+edits of the frozen evidence/main.py as of 2026-09-18, each filed as the
 reviewer's full copy with its recorded quick-mode transcript -- kill,
 bracket, schedule, cadence, aggregate, exhibit and sweep edits; nine exit
 1 on the check the report names and three stay green by design (Findings
 4 and 7 and the direction probe).
 
-[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L259 at revision 4b32b39b7 by a
+[[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L259 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): all five clauses re-derived --
 the reciprocal-R ledger in sum and product form on five rides, the
 path-cap kills two-sidedly in exact arithmetic, the band exclusion by
@@ -51,8 +53,7 @@ refutation-failed, eight findings, none load-bearing.
 
 ***
 
-**Subject.** L259 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L259 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths, so that the card body was not read: the `statement:` field
 of `collatz/theory/wall/drift/L259_packing_consumption_cadence/_index.md`
 with the card's Conventions and Scope paragraphs (as `statement.md`, which
@@ -64,20 +65,21 @@ carried `depends_on: [L63]` and no status or tier line); `_proof.md`;
 (as `premises/L63_statement.md`, `premises/L29_statement.md` and
 `premises/L92_statement.md`, the last two marked as undeclared proof-cited
 rows, their paths not given in the extraction); and the L63 row of
-`collatz/standing.md` at `4b32b39b7` (as `standing_rows.md`). Beyond the
-extraction the reviewer read, in a read-only worktree at that revision,
-`wiki/verification.md` in full, the Tiers section of `wiki/anatomy.md`,
-and, of the shared package, `tools/__init__.py`, the first lines of
-`tools/cli/__init__.py`, `tools/core/harness.py` and the `syracuse` and
-`syr_step` functions of `tools/core/maps.py`; the statement delegates the
-Syracuse definition to that package and the evidence imports it. The grader
-diffed the extraction's `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` against the committed files at `4b32b39b7`
-(byte-identical) and confirmed that `statement.md` carries the statement
-field with the Conventions and Scope paragraphs verbatim and that the three
-premise files carry the L63, L29 and L92 statement fields verbatim. The
-extraction is not retained, the subject being `git show 4b32b39b7:<path>`.
-No `evidence/verify/` folder existed under L259 at `4b32b39b7`.
+`collatz/standing.md` as of 2026-09-18T14:25:53Z (as `standing_rows.md`).
+Beyond the extraction the reviewer read, in a read-only worktree at that
+revision, `wiki/verification.md` in full, the Tiers section of
+`wiki/anatomy.md`, and, of the shared package, `tools/__init__.py`, the
+first lines of `tools/cli/__init__.py`, `tools/core/harness.py` and the
+`syracuse` and `syr_step` functions of `tools/core/maps.py`; the statement
+delegates the Syracuse definition to that package and the evidence imports
+it. The grader diffed the extraction's `_proof.md`, `evidence/_index.md`
+and `evidence/main.py` against the committed files as of
+2026-09-18T14:25:53Z (byte-identical) and confirmed that `statement.md`
+carries the statement field with the Conventions and Scope paragraphs
+verbatim and that the three premise files carry the L63, L29 and L92
+statement fields verbatim. The extraction is not retained; the subject is
+the named paths as they stood on 2026-09-18T14:25:53Z. No
+`evidence/verify/` folder existed under L259 on that date.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran eleven attacks and returned **refutation-failed** on
@@ -155,17 +157,18 @@ against 0.352 at M = 1, robust to dropping both stretch endpoints, with the
 direction certified and the two-ahead test silent at M = 2; the kills
 p* = 73, 2, 225 with exact fractions; the 6x identity; Findings 4 and 7
 confirmed from the committed `main.py` text; 21 checks, exit 0), read the
-dependency standing of L63, L29 and L92 at `4b32b39b7` and live, and graded
-the report **PASS**, the verdict **refutation-failed** warranted: the
-tier-1 acceptance of the whole statement, applying to the statement field
-with its Conventions and Scope paragraphs, `_proof.md`, `evidence/_index.md`
-and `evidence/main.py` as they stand at `4b32b39b7`, under the four filing
-conditions listed in the grade (the reviewer's program and the planted
-controls retained under `evidence/verify/` with the report, the grader's
-spot-check retained alongside; L63 at tier 1 with no stale mark when the
-record is filed; the card citing the grade and the frozen revision by role
-and model and asserting no tier of its own, its Standing and Roadmap
-reconciled; disclosure on the standing line if Findings 1, 4 or 7 are
+dependency standing of L63, L29 and L92 as of 2026-09-18T14:25:53Z and live,
+and graded the report **PASS**, the verdict **refutation-failed** warranted:
+the tier-1 acceptance of the whole statement, applying to the statement
+field with its Conventions and Scope paragraphs, `_proof.md`,
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, under the four filing conditions listed in the grade
+(the reviewer's program and the planted controls retained under
+`evidence/verify/` with the report, the grader's spot-check retained
+alongside; L63 at tier 1 with no stale mark when the record is filed; the
+card citing the grade and the frozen revision by role and model and
+asserting no tier of its own, its Standing and Roadmap reconciled;
+disclosure on the standing line if Findings 1, 4 or 7 are
 repaired, adding L29 to `depends_on` being optional). No tier 2: L259 has
 no Lean declaration and this was not a fidelity audit.
 
@@ -179,11 +182,12 @@ rest of `wiki/anatomy.md` and the ledger not read); the frozen commit
 resolving for the duration. No excluded communication or search exposure
 was disclosed, the grader found none to rule on, and no materiality ruling
 was needed. The grader, not blind, names in its subject block the committed
-card paths at `4b32b39b7` (diffed for fidelity), the L63, L29 and L92
-statement fields with their standing rows at `4b32b39b7` and in the live
-ledger at `13fd3be16`, and the law pages read; its third condition refers
-to the card's present Standing paragraph and Roadmap item. Reviewer and
-grader are identified by role and model only.
+card paths as of 2026-09-18T14:25:53Z (diffed for fidelity), the L63, L29
+and L92 statement fields with their standing rows as of
+2026-09-18T14:25:53Z and in the live ledger as of 2026-09-18T19:46:23Z, and
+the law pages read; its third condition refers to the card's present
+Standing paragraph and Roadmap item. Reviewer and grader are identified by
+role and model only.
 
 **Dependency rows.** `depends_on: [L63]`; the proof consumes L63(ii) with
 k_p = p (the packing cap under pairwise distinct odd-step values) at one
@@ -192,27 +196,28 @@ outside `depends_on`: L29 as terrain for "a divergent positive orbit has
 distinct values", L92 as terrain for the telescoping identity y_{j+1} =
 y_j + 1/(3 R_j), which the proof re-derives in one line, and L134 as
 informative in the Conventions paragraph. As read by the report
-(`standing_rows.md` at `4b32b39b7`): L63 proved, tier 1, no
+(`standing_rows.md` as of 2026-09-18T14:25:53Z): L63 proved, tier 1, no
 `standing: stale` mark; L29 and L92 read from their premise files' header
 lines only, proved at tier 1 and tier 0, their rows and L259's own row not
-supplied. As read by the grader at `4b32b39b7` and in the live ledger at
-`13fd3be16`: L63 proved, tier 1, no stale mark, its record retained at
+supplied. As read by the grader as of 2026-09-18T14:25:53Z and in the live
+ledger as of 2026-09-18T19:46:23Z: L63 proved, tier 1, no stale mark, its
+record retained at
 `collatz/theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/`;
 L29 proved, tier 1, no stale mark, and immaterial in any case, the
 direction used being the hypothesis clause L63(ii) itself names; L92 proved,
 tier 0, not consumed, the identity re-derived by the proof, the reviewer
 and the grader; L134 not consumed. As read at this filing, the live ledger
-at `33f4df229`, the tip before this landing: L63 proved, tier 1, no stale
-mark, so the grade's second condition is met and a single reading applies;
-L29 proved, tier 1; L92 proved, tier 0; L134 proved, tier 0; nothing is
-pending. L63 was accepted first, on its own record filed at the landing
-whose tip is `4b32b39b7`, and L259 second, at this landing; L63 consumes
-nothing (`depends_on: []`), so there is no cycle. This filing sets L259's
-row to tier 1 on this record. The undeclared L29 and L92 citations were
-disclosed by the reviewer as an assignment defect and resolved by the grader
-as immaterial to the verdict; adding L29 to `depends_on` is the grade's
-optional editorial disclosure and is not made here, `depends_on` staying as
-reviewed.
+as of 2026-09-18T20:53:20Z, the tip before this landing: L63 proved, tier 1,
+no stale mark, so the grade's second condition is met and a single reading
+applies; L29 proved, tier 1; L92 proved, tier 0; L134 proved, tier 0;
+nothing is pending. L63 was accepted first, on its own record filed at the
+landing of 2026-09-18T14:25:53Z, and L259 second, at this landing; L63
+consumes nothing (`depends_on: []`), so there is no cycle. This filing sets
+L259's row to tier 1 on this record. The undeclared L29 and L92 citations
+were disclosed by the reviewer as an assignment defect and resolved by the
+grader as immaterial to the verdict; adding L29 to `depends_on` is the
+grade's optional editorial disclosure and is not made here, `depends_on`
+staying as reviewed.
 
 **Standing.** The grade's acceptance is in force from this landing: L259
 stands at tier 1 citing `grade.md` and `report.md`; the card asserts no
@@ -229,15 +234,16 @@ to open, would make L259 stale.
 
 **Reviewed bytes.** The `statement:` field with the card's Conventions and
 Scope paragraphs, `_proof.md`, `evidence/_index.md` and `evidence/main.py`
-are the reviewed bytes:
-`git diff 4b32b39b7 HEAD -- collatz/theory/wall/drift/L259_packing_consumption_cadence`
-was empty before this filing. This filing changes the card's `tier:` line,
+are the reviewed bytes: before this filing the folder
+`collatz/theory/wall/drift/L259_packing_consumption_cadence` was unchanged
+since 2026-09-18T14:25:53Z. This filing changes the card's `tier:` line,
 `updated:` stamp and body (Standing and Roadmap), adds the `evidence/verify/`
 pages and this folder, and adds the generated `verify/` index row and a new
 `updated:` stamp to `evidence/_index.md`; no mathematical text changed, and
 the statement field, the Conventions and Scope paragraphs, `_proof.md`, the
 prose of `evidence/_index.md` and `evidence/main.py` are byte-identical to
-`4b32b39b7`. None of the eight findings' repairs is applied here: not the
+their text of 2026-09-18T14:25:53Z, and still so on 2026-10-03. None of the
+eight findings' repairs is applied here: not the
 `p >= 1` qualifier (Finding 1), not the two-ahead scan extended to M = 60
 (Finding 4), not `<= 226` in place of `< 245` (Finding 7), and none of the
 wording notes (Findings 2, 3, 5, 6, 8); each is an edit to a reviewed byte
@@ -295,11 +301,11 @@ of their own. Nothing else of the grader's is filed beyond `grade.md` and
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement with its Conventions and Scope paragraphs, the
-proof and the author evidence as written at `4b32b39b7`, under the full
-report contract: restatement of all five clauses, a checklist with every
-mode and pattern given a verdict, three re-derived weakest steps (the cover
-sentence of (ii), (iv)'s factor, the two-ahead reading for all M), the
-strongest attack (whether the explicit p* are intrinsic or
+proof and the author evidence as written on 2026-09-18T14:25:53Z, under the
+full report contract: restatement of all five clauses, a checklist with
+every mode and pattern given a verdict, three re-derived weakest steps (the
+cover sentence of (ii), (iv)'s factor, the two-ahead reading for all M),
+the strongest attack (whether the explicit p* are intrinsic or
 certificate-relative; it fails as a refutation because any valid kill point
 satisfies the statement and the proof defines p* as the first firing of the
 certified lower sums, and leaves Finding 2), the dependency reading, and
@@ -320,7 +326,7 @@ for L259.
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own
 heading in place of the heading the text carried. Inside the report's
-Subject block, the frozen-revision item names the review worktree neutrally
+Subject block, the frozen-subject item names the review worktree neutrally
 instead of by a path outside the repository; the extraction-folder item
 describes the folder ("a frozen extraction folder in scratch outside the
 repository, not filed") instead of locating it; the code-location item
@@ -330,22 +336,23 @@ the file's own location) where the reviewer's text said the file put the
 worktree on `sys.path`, and names `planted/` in this folder in place of
 `work/planted/`; and the author-evidence rerun item writes the review
 worktree as `<worktree>` in the rerun line and adds a gloss naming it as
-the read-only review worktree at `4b32b39b7`. Inside the grade, the Report
-graded item names `report.md` in this folder and places the reviewer's
-scratch location at grading time, and the Grader code item names
-`grader_spot.py` as filed here in place of its scratch path; the grade's
-first condition keeps the reviewer's scratch name `work/independent.py`
-for the file filed flat here as `independent.py`. In `independent.py` the
-one `sys.path` insertion of the review worktree's machine-local path is
-replaced by the repository root resolved from the file's own location with
-`pathlib` (the file gains `import pathlib`); no other line changed and no
-check changed. `grader_spot.py`, the twelve controls and their `.out`
-transcripts are filed unchanged. The machine-local paths removed carried a
-home-directory user name and a scratch prefix; no other name of a person,
-seat, session or harness was present to remove. For the display gate, the
-report's attack 2 decimal for 2000/1649 (`1.212856`) gains a trailing ellipsis,
-the truncation marker the gate requires of a rounded-down decimal; no digit
-changed. These edits were made at filing by an integrator who is neither the
-reviewer nor the grader, after the grade was written. The report's counts,
-findings, verdict and the grade's conditions are unchanged. Reviewer and grader
-are identified by role and model only.
+the read-only review worktree of the repository as it stood on
+2026-09-18T14:25:53Z. Inside the grade, the Report graded item names
+`report.md` in this folder and places the reviewer's scratch location at
+grading time, and the Grader code item names `grader_spot.py` as filed here in
+place of its scratch path; the grade's first condition keeps the reviewer's
+scratch name `work/independent.py` for the file filed flat here as
+`independent.py`. In `independent.py` the one `sys.path` insertion of the
+review worktree's machine-local path is replaced by the repository root
+resolved from the file's own location with `pathlib` (the file gains
+`import pathlib`); no other line changed and no check changed.
+`grader_spot.py`, the twelve controls and their `.out` transcripts are filed
+unchanged. The machine-local paths removed carried a home-directory user name
+and a scratch prefix; no other name of a person, seat, session or harness was
+present to remove. For the display gate, the report's attack 2 decimal for
+2000/1649 (`1.212856`) gains a trailing ellipsis, the truncation marker the
+gate requires of a rounded-down decimal; no digit changed. These edits were
+made at filing by an integrator who is neither the reviewer nor the grader,
+after the grade was written. The report's counts, findings, verdict and the
+grade's conditions are unchanged. Reviewer and grader are identified by role
+and model only.

@@ -6,7 +6,7 @@ desc: |
   fresh-context session (Claude Fable 5.1): contract and independence
   checks, the grader's own re-derivation of the (iii) and (iv) steps,
   reruns of the author evidence and both reviewer legs with a grader
-  spot-check; grade PASS, tier 1 asserted for L29 at cf5c9132f, with
+  spot-check; grade PASS, tier 1 asserted for L29 on 2026-09-18, with
   five integration conditions (record retention and path maintenance,
   the card's tier line, the Finding 3 trim, disclosure if Findings 1 or
   2 change, no Lean gate).
@@ -24,14 +24,13 @@ Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct fro
 the author and from the reviewer; given only this grading assignment; read the
 law pages (`wiki/verification.md`: Independence and the assignment, Report
 contract, Grading and claim standing; `wiki/anatomy.md`: Tiers), the report, the
-extraction folder, and the subject files at the frozen revision via
-`git show cf5c9132f:<path>` in the read-only worktree; ran the author's evidence,
-the reviewer's code and my own spot-checks; sent and received nothing; delegated
-nothing.
+extraction folder, and the subject files as they stood on 2026-09-18T02:57:59Z
+in the read-only worktree; ran the author's evidence, the reviewer's code and my
+own spot-checks; sent and received nothing; delegated nothing.
 
 - **Report graded:**
   `collatz/theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/report.md`
-- **Subject:** revision `cf5c9132f`, paths
+- **Subject:** as of 2026-09-18T02:57:59Z, paths
   `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md`
   (statement field and body paragraphs), `.../_proof.md`,
   `.../evidence/_index.md`, `.../evidence/main.py`, and the L29 row of
@@ -44,17 +43,17 @@ nothing.
 
 Under `wiki/verification.md` (Independence and the assignment), a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is the
-tier-1 acceptance. This grade is that acceptance for the statement of L29 at
-`cf5c9132f`. The card records tier 1 citing this grade and asserts none of its
-own. No Lean declaration is involved; tier 2 is not in question.
+tier-1 acceptance. This grade is that acceptance for the statement of L29 as
+of 2026-09-18T02:57:59Z. The card records tier 1 citing this grade and asserts
+none of its own. No Lean declaration is involved; tier 2 is not in question.
 
 ## (1) Contract check — every required part present
 
-- Subject block: reviewer role and model, independence facts, frozen revision
-  `cf5c9132f`, extraction folder and the repository-relative paths it came from,
-  exact claim scope and convention (clauses (i)–(iv), charter map on Z+ and Z_2,
-  archimedean boundedness, 2-adic closure), code location and rerun
-  instructions. Present.
+- Subject block: reviewer role and model, independence facts, the frozen
+  revision of 2026-09-18T02:57:59Z, extraction folder and the
+  repository-relative paths it came from, exact claim scope and convention
+  (clauses (i)–(iv), charter map on Z+ and Z_2, archimedean boundedness, 2-adic
+  closure), code location and rerun instructions. Present.
 - Independence section. Present.
 - (a) Restatement preserving quantifiers, scope conditions (divergent for
   (ii)/(iii), any positive orbit for (iv)) and convention. Present; I checked it
@@ -94,16 +93,17 @@ From the report's content: everything it cites resolves to allowed material —
 the Standing narrative to the conventions paragraphs in `statement.md`, "named on
 the claim page" to the `main.py` docstring. Nothing in the report could only
 have come from excluded material. I verified the reviewer's independence facts
-that are checkable: `cf5c9132f` is a commit object in the worktree; worktree
-HEAD `609646933` is its parent; `git diff 609646933 cf5c9132f` is empty on the
-subject folder, `collatz/standing.md`, `wiki/verification.md`, `wiki/anatomy.md`
-and `tools/`.
+that are checkable: the worktree held the repository as it stood on
+2026-09-18T02:48:12Z, the parent of the subject's state of 2026-09-18T02:57:59Z,
+and the two trees are identical on the subject folder, `collatz/standing.md`,
+`wiki/verification.md`, `wiki/anatomy.md` and `tools/`.
 
 The reviewer's Limitation that the card `_index.md` was not opened is closed by
-this grade: I compared the extraction's `statement.md` to
-`cf5c9132f:.../_index.md` and the statement field and every body paragraph from
-**Conventions** onward are byte-identical; `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` in the extraction are byte-identical to the git objects.
+this grade: I compared the extraction's `statement.md` to the card `_index.md`
+as it stood on 2026-09-18T02:57:59Z and the statement field and every body
+paragraph from **Conventions** onward are byte-identical; `_proof.md`,
+`evidence/_index.md` and `evidence/main.py` in the extraction are byte-identical
+to the git objects.
 
 Independence is established.
 
@@ -168,9 +168,10 @@ statement's truth or the proof's validity.
 
 ## (e) Dependency reading applied
 
-None consumed. At filing, the live ledger at `cf5c9132f` (main checkout HEAD)
-shows `| L29 | divergence dichotomy | wall | proved | 0 | |` with no `stale`
-mark; the frozen and live readings agree. Part (e) is satisfied vacuously.
+None consumed. At filing, the live ledger as of 2026-09-18T02:57:59Z (main
+checkout HEAD) shows `| L29 | divergence dichotomy | wall | proved | 0 | |`
+with no `stale` mark; the frozen and live readings agree. Part (e) is
+satisfied vacuously.
 
 ## Conditions on integration
 
@@ -191,5 +192,6 @@ mark; the frozen and live readings agree. Part (e) is satisfied vacuously.
    rests on this graded review alone.
 4. Findings 1 and 2 are presentational. If the proof's index-escape sentence or
    evidence check 6 is edited, the standing line must say whether the current
-   text is the reviewed text; the tier attaches to the bytes at `cf5c9132f`.
+   text is the reviewed text; the tier attaches to the bytes of
+   2026-09-18T02:57:59Z.
 5. No Lean gate condition applies (no kernel proof; tier 2 not asserted).

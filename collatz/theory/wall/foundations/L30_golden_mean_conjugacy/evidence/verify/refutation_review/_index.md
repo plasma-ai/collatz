@@ -1,25 +1,25 @@
 ---
 name: theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L30 at subject
-  revision c4f6a0b77: the reviewer's report (verdict refutation-failed;
-  four findings, none load-bearing) and the separate grader's grade (PASS;
-  the tier-1 acceptance), both by fresh-context sessions identified by role
+  Independent refutation-charge whole-claim review of L30 as of 2026-09-18:
+  the reviewer's report (verdict refutation-failed; four findings, none
+  load-bearing) and the separate grader's grade (PASS; the tier-1
+  acceptance), both by fresh-context sessions identified by role
   and model, with the reviewer's runnable leg, the seven planted controls as
   run with their outputs, and the grader's immaterial ruling on the
   reviewer's read-set exposure; the record L30's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T13:39:38Z
-updated: 2026-09-18T13:39:38Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review
 
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/_index|..]]
 
-[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/grade|grade]]: Grade of the L30 refutation-charge whole-claim review at subject revision
-c4f6a0b77 by a separately spawned fresh-context session (Claude Fable 5.1):
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/grade|grade]]: Grade of the L30 refutation-charge whole-claim review as of 2026-09-18 by a
+separately spawned fresh-context session (Claude Fable 5.1):
 contract and independence checks, an immaterial ruling on the reviewer's
 two extra law sections, hand re-derivations of the C-time gluing and of
 clause (v) checked on rational 2-adic points, reruns of the author
@@ -29,14 +29,14 @@ refutation-failed confirmed, tier 1 asserted.
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/independent_leg.py|independent_leg.py]]: ...
 
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/planted/_index|planted/]]: The seven planted controls of the L30 review as the reviewer ran them:
-copies of the frozen evidence/main.py at c4f6a0b77, each with one
+copies of the frozen evidence/main.py as of 2026-09-18, each with one
 deliberate error (wrong stationary vector, block 1 -> 01, swapped
 Haar-defect expectation, inverted odd-preimage parity, T for C inside the
 C-itinerary, bound tightened to (1/2)^ceil(m/2), C-parity words in the
 Terras leg), each caught in --quick mode by the check it targets, exit 1,
 at review and at filing, with its captured output beside it.
 
-[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L30 at revision c4f6a0b77 by a
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L30 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the level-k bijection, the
 C-time gluing and the Markov arithmetic re-derived by hand; ten attacks
 with a standard-library leg over every residue class mod 2^k and explicit
@@ -46,13 +46,12 @@ refutation-failed, four findings, none load-bearing.
 
 ***
 
-**Subject.** L30 at revision `c4f6a0b77`
-(`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a frozen extraction
-taken from a read-only worktree of that revision. Paths:
-`collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md` (the
-`statement:` field with the card's Conventions paragraph and its "Scope and
-wall discipline" paragraph, cut at its first blank line; nothing else of the
-card beyond its `status`, `tier` and `depends_on` values, which the
+**Subject.** L30 as of 2026-09-18, read from a frozen extraction taken from
+a read-only worktree that held the repository as it stood on that date.
+Paths: `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`
+(the `statement:` field with the card's Conventions paragraph and its "Scope
+and wall discipline" paragraph, cut at its first blank line; nothing else of
+the card beyond its `status`, `tier` and `depends_on` values, which the
 extraction's `statement.md` header carried), `_proof.md`,
 `evidence/_index.md` and `evidence/main.py` in that folder; the L30 row of
 `collatz/standing.md`; the required input `tools/` at the same revision (the
@@ -61,11 +60,11 @@ reviewer read `tools/__init__.py`, `tools/constants.py`,
 `tools/core/harness.py`); `wiki/verification.md` and the Tiers section of
 `wiki/anatomy.md`, with the exposure recorded below. The reviewer checked
 the extraction's `_proof.md`, `evidence/main.py` and `evidence/_index.md`
-byte-identical to `git show c4f6a0b77:<path>` and `tools/` free of any diff
-against that revision, and the grader reproduced both commands. The
+byte-identical to the committed files of 2026-09-18 and `tools/` free of any
+diff against that date's tree, and the grader reproduced both commands. The
 extraction carried no `premises/` folder, the statement's `depends_on` being
-`[]`. The extraction is not retained; the subject is
-`git show c4f6a0b77:<path>`.
+`[]`. The extraction is not retained; the subject is the named paths as they
+stood on 2026-09-18.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran ten attacks (attack 10 being seven planted controls) and
@@ -131,7 +130,7 @@ reran two, corrected one range in Finding 3 (the evidence bound follows from
 the pairing bound exactly for odd m, not for all m >= 2, and from the sharp
 maximum for all m; the finding's substance stands), and graded the report
 **PASS**, verdict **refutation-failed** confirmed: the tier-1 acceptance of
-L30 at `c4f6a0b77`. No Lean declaration is named, so tier 2 is not in
+L30 as of 2026-09-18. No Lean declaration is named, so tier 2 is not in
 question.
 
 **Independence.** Fresh context on both sides: the reviewer read only the
@@ -156,7 +155,7 @@ card, while the sharp maximum and the C-time count are on the frozen proof
 page, which was in the read set. The commissioning extraction's cut, as the
 report records it: the card's `statement:` field, Conventions paragraph and
 Scope paragraph, the last cut at its first blank line; the report records no
-redaction inside them, and at `c4f6a0b77` those paragraphs carry no tier
+redaction inside them, and as of 2026-09-18 those paragraphs carry no tier
 remark. Nothing of the card's Standing or Roadmap reached the reviewer; the
 subject's own tier did, through the one-line header of the extraction's
 `statement.md` (status proved, tier 0, `depends_on` `[]`, the extraction's
@@ -168,7 +167,7 @@ neither claim content; the report's Dependency standing read quotes the row.
 evidence imports none; the report's part (e) confirms that every consumed
 fact, (ii)'s classical full-shift conjugacy included, is proved on the page,
 and the grader confirmed it by its own reading of the frozen proof. The
-report read `standing_rows.md` at `c4f6a0b77`, which carried only the
+report read `standing_rows.md` as of 2026-09-18, which carried only the
 subject's row: L30 proved, tier 0; the grader read the same row, and the
 live ledger at this filing read the same before it, so the frozen and live
 readings coincide and no dependency is pending. This filing sets L30's row
@@ -183,19 +182,19 @@ under the standing rules.
 
 **Reviewed bytes.** The `statement:` field with its Conventions and Scope
 paragraphs, `_proof.md`, `evidence/_index.md` and `evidence/main.py` are the
-reviewed bytes, and HEAD was `c4f6a0b77` at this filing, so
-`git diff c4f6a0b77 HEAD -- collatz/theory/wall/foundations/L30_golden_mean_conjugacy`
-was empty before it. This filing changes the card's `tier:` line, `updated:`
+reviewed bytes, and this filing built on the tree of 2026-09-18, so the
+folder `collatz/theory/wall/foundations/L30_golden_mean_conjugacy` was
+unchanged before it. This filing changes the card's `tier:` line, `updated:`
 stamp and body (the Standing paragraph and the Roadmap item), adds the
 `evidence/verify/` page and this folder; `evidence/_index.md` changes only
 in its `evidence/verify/` link row (regenerated from that page's
 description) and its `updated:` stamp. The statement field, `_proof.md` and
-`evidence/main.py` are byte-identical to `c4f6a0b77`, and every reviewed
-sentence of `evidence/_index.md` is unchanged, so the reviewed text is the
-current text. The grade names two optional edits to reviewed bytes, the
-one-line T-invariance deduction of Finding 2 and a tightening of the
-"natural" wording of Finding 1; neither is made here, and when either is
-made the card's standing line discloses it.
+`evidence/main.py` are byte-identical to their text of 2026-09-18 (still so
+on 2026-10-03), and every reviewed sentence of `evidence/_index.md` is
+unchanged, so the reviewed text is the current text. The grade names two
+optional edits to reviewed bytes, the one-line T-invariance deduction of
+Finding 2 and a tightening of the "natural" wording of Finding 1; neither is
+made here, and when either is made the card's standing line discloses it.
 
 **Legs.** `independent_leg.py` is the reviewer's leg (standard library only:
 `sys`, `fractions`, `itertools`, `math`; exact integers and Fractions; the
@@ -233,8 +232,8 @@ with output byte-identical to its filed `.out`. The report records about
 records 3.98 s and 0.148 s and 0.614 s.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`c4f6a0b77`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence as written on 2026-09-18,
+under the full report contract: restatement, a checklist with
 every canonical mode, named pattern and the Collatz-specific item given a
 verdict, three re-derived weakest steps, the strongest attack (the
 closed-form density of nu on residue classes against the Markov ledger,
@@ -253,7 +252,7 @@ reported, not certified. No Lean declaration is named.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended. Inside the report's Subject
-block, the frozen-revision item names the review worktree neutrally, the
+block, the frozen-subject item names the review worktree neutrally, the
 extraction-folder item describes the extraction ("a scratch folder not
 filed") instead of locating it, and the code-location item names this folder
 in place of the reviewer's scratch location, says the mutants are filed under
@@ -271,6 +270,6 @@ condition 1's parenthetical names the scratch-folder paths by role. No
 mathematical sentence, count, finding, verdict or condition changed.
 `independent_leg.py` and the fourteen files under `planted/` are
 byte-identical to the reviewer's copies as reviewed and graded, checked at
-this filing. Not retained: the extraction folder (the subject is
-`git show c4f6a0b77:<path>`); no grader script was delivered. Reviewer and
-grader are identified by role and model only.
+this filing. Not retained: the extraction folder (the subject is the named
+paths as they stood on 2026-09-18); no grader script was delivered. Reviewer
+and grader are identified by role and model only.

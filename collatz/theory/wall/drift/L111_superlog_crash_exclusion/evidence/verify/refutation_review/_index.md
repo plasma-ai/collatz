@@ -1,25 +1,26 @@
 ---
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L111 at 4b32b39b7:
-  the reviewer's report (verdict refutation-failed; six findings, none a
-  disproof, one a precision defect in the (iv) fence sentence) with its
-  checks and five planted controls, and the separate grader's grade (PASS;
-  tier 1 for the reviewed text, conditional on the fence repair) with its
-  spot-check, both by fresh-context sessions; after the repair at that
-  filing the card stayed author-recorded until the review at 715492558.
+  Independent refutation-charge whole-claim review of L111 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed; six
+  findings, none a disproof, one a precision defect in the (iv) fence
+  sentence) with its checks and five planted controls, and the separate
+  grader's grade (PASS; tier 1 for the reviewed text, conditional on the
+  fence repair) with its spot-check, both by fresh-context sessions; after
+  the repair the card stayed author-recorded until the
+  `refutation_review_2/` review.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-19T01:35:00Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review
 
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/_index|..]]
 
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/grade|grade]]: Grade of the L111 refutation-charge whole-claim review at subject
-revision 4b32b39b7 by a separately spawned fresh-context session:
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/grade|grade]]: Grade of the L111 refutation-charge whole-claim review as of
+2026-09-18T14:25:53Z by a separately spawned fresh-context session:
 contract and independence checks with the content test, the grader's own
 re-derivation of the fence constant and of the certified form, an
 independent recomputation of the reviewer's fence witness, reruns of the
@@ -31,14 +32,14 @@ a ruling on the fence-sentence finding.
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/independent_checks.py|independent_checks.py]]: ...
 
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted/_index|planted/]]: The five planted controls of the L111 review: copies of the frozen
-evidence/main.py at 4b32b39b7, each with one line changed (the e^3 lower
-bound 20 raised to 21, the ride of 27 extended past 1 to a repeated odd
-value, the n_0^6 factor dropped from the certified form, the k_p = 0
+evidence/main.py as of 2026-09-18, each with one line changed (the e^3
+lower bound 20 raised to 21, the ride of 27 extended past 1 to a repeated
+odd value, the n_0^6 factor dropped from the certified form, the k_p = 0
 branch tightened to n_0 >= 2^{e+1}, the p factor dropped from the
 certified form); the first four exit 1 in quick mode, each failing exactly
 its leg, and the fifth passes all 12 checks, the report's Finding 5.
 
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L111 at 4b32b39b7 by a
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L111 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): eleven attacks with runnable
 exact-arithmetic checks (both branches of the floor, the liminf and its
 rational pivot, the profiles, the scope extension, the fence sentence with
@@ -48,8 +49,7 @@ controls); verdict refutation-failed, six findings, none a disproof.
 
 ***
 
-**Subject.** L111 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
+**Subject.** L111 as of 2026-09-18T14:25:53Z, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/wall/drift/L111_superlog_crash_exclusion/_index.md` with the
 card body's Conventions paragraph (the card has no separate Scope paragraph;
@@ -61,18 +61,18 @@ the `statement:` fields of L63 (the declared premise,
 proof-cited, not declared; supplied by the preparer as a flagged supplement
 to the assignment's premise list); the L63 row of `collatz/standing.md`;
 `tools/__init__.py`, `tools/core/harness.py`, `tools/core/maps.py` and
-`tools/constants.py`, all at `4b32b39b7`; `wiki/verification.md` and the
-Tiers section of `wiki/anatomy.md`. The grader read the report, the
+`tools/constants.py`, all as of 2026-09-18T14:25:53Z; `wiki/verification.md`
+and the Tiers section of `wiki/anatomy.md`. The grader read the report, the
 reviewer's checks and planted controls, the same subject from a read-only
-worktree at `4b32b39b7` (clean status before and after every rerun), the two
-law pages, and the card body only for the verifier-quotation check, and
-byte-compared the extraction with the frozen paths: `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` identical to
-`git show 4b32b39b7:<path>`, and `statement.md` reproducing the `statement:`
-field verbatim. (The grade's Subject item lists the L63, L29 and L111
-standing rows; the extraction's `standing_rows.md` carried the L63 row, and
-the report reads L29's standing from the premise file's header, as its
-Limitations say.)
+worktree of the repository as it stood on 2026-09-18T14:25:53Z (clean status
+before and after every rerun), the two law pages, and the card body only for
+the verifier-quotation check, and byte-compared the extraction with the
+frozen paths: `_proof.md`, `evidence/_index.md` and `evidence/main.py`
+identical to the committed files of 2026-09-18T14:25:53Z, and `statement.md`
+reproducing the `statement:` field verbatim. (The grade's Subject item lists
+the L63, L29 and L111 standing rows; the extraction's `standing_rows.md`
+carried the L63 row, and the report reads L29's standing from the premise
+file's header, as its Limitations say.)
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable 5.1;
 `report.md`) ran eleven attacks and returned **refutation-failed**: "Clauses
@@ -129,11 +129,12 @@ graded review of the reviewed text; the grade's tier-1 assertion is recorded
 here and is not adopted by the card, which asserts no tier and owes a fresh
 blind refutation-charge review of the repaired statement, its Roadmap's first
 item. The grade's condition 4 is met in fact: the live `collatz/standing.md`
-at this filing reads L63 proved, tier 1, with no stale mark, as at
-`4b32b39b7`. The fresh blind review of the repaired statement is filed under
+at this filing reads L63 proved, tier 1, with no stale mark, as on
+2026-09-18T14:25:53Z. The fresh blind review of the repaired statement is
+filed under
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/_index|refutation_review_2/]]
-(subject revision `715492558`; verdict refutation-failed; grade PASS, tier 1
-asserted), the record the card's tier 1 cites.
+(subject as of 2026-09-18T23:06:10Z; verdict refutation-failed; grade PASS,
+tier 1 asserted), the record the card's tier 1 cites.
 
 **Findings.** Six, as the report numbers them. (1) Medium, statement
 precision, not load-bearing, error in the safe direction: the (iv) fence
@@ -187,52 +188,52 @@ grade's suggested rerun-note addition is not applied.
 **Independence.** The reviewer read only the frozen extraction, the named
 `tools` files (with line ranges) and the two law pages; opened no claim card,
 research page, `evidence/verify/` folder, review or grade; ran no tree-wide
-search (one `git diff --stat` against `4b32b39b7` restricted to the subject
-paths, `tools/` and the two law pages, which printed nothing); received no
-messages and delegated nothing; the commit resolves and the extraction bytes
-match it. The preparer's removals were these: the card body (its
-Significance, Why a separate claim, Fence, Area frame, Standing and Roadmap
-prose) and the front-matter tier were not supplied, the statement field
-traveling as `statement.md` with the body's Conventions paragraph appended;
-the card had no `evidence/verify/` folder at `4b32b39b7`, so nothing was cut
-from `evidence/`; the L29 statement field was added to the premise files,
-flagged as an undeclared proof-cited row, because the proof's (iv) cites L29
-while `depends_on` names only L63, an assignment defect the reviewer
-disclosed and resolved as terrain and the grade concurs with (below); the
-standing rows supplied were the L63 row. The grader verified the cut against
-the frozen bytes. **Exposure.** None. The report records no exposure to
-excluded material, no communication and no search exposure; the grade
-records that its content test found nothing in the report that could only
-have come from excluded material -- in particular the report's attacks
-follow none of the routes the card's excluded Standing paragraph attributes
-to an earlier unrecorded review, and its fence witness goes past what that
-paragraph describes -- and that no exposure ruling is needed. The grader was
-distinct from the author and the reviewer, was given only the grading
-assignment, received no messages, delegated nothing and edited nothing.
+search (one `git diff --stat` against the frozen tree of 2026-09-18T14:25:53Z
+restricted to the subject paths, `tools/` and the two law pages, which
+printed nothing); received no messages and delegated nothing; the extraction
+bytes match the committed files of that date. The preparer's removals were
+these: the card body (its Significance, Why a separate claim, Fence, Area
+frame, Standing and Roadmap prose) and the front-matter tier were not
+supplied, the statement field traveling as `statement.md` with the body's
+Conventions paragraph appended; the card had no `evidence/verify/` folder as
+of 2026-09-18T14:25:53Z, so nothing was cut from `evidence/`; the L29
+statement field was added to the premise files, flagged as an undeclared
+proof-cited row, because the proof's (iv) cites L29 while `depends_on` names
+only L63, an assignment defect the reviewer disclosed and resolved as terrain
+and the grade concurs with (below); the standing rows supplied were the L63
+row. The grader verified the cut against the frozen bytes. **Exposure.**
+None. The report records no exposure to excluded material, no communication
+and no search exposure; the grade records that its content test found nothing
+in the report that could only have come from excluded material -- in
+particular the report's attacks follow none of the routes the card's excluded
+Standing paragraph attributes to an earlier unrecorded review, and its fence
+witness goes past what that paragraph describes -- and that no exposure
+ruling is needed. The grader was distinct from the author and the reviewer,
+was given only the grading assignment, received no messages, delegated
+nothing and edited nothing.
 
-**Dependency rows.** As read at `4b32b39b7`: L63 proved, tier 1, no stale
-mark (the one standing row supplied); L29 proved, tier 1 (from the premise
-file's header; the grader confirmed the row in both the frozen and the live
-ledger); L111 proved, tier 0. L63 is the only load-bearing premise, consumed
-through its statement's clause (i) (the exact identity and floor, used on the
-k_p = 0 branch with the empty product), clause (ii) with its parenthetical
-that distinctness holds at every p when the orbit repeats no value, and the
-first sentence of clause (iv) (the display rearranged, and the k_p = 0
-outright floor); (iii), the (100)^inf example and (v) are not consumed; the
-proof uses nothing beyond what L63's statement states; passes part (e) at
-tier 1. L29 is cited in the proof's (iv) as terrain ("consumed inside
-L63(ii)") and consumed by no step: the grade concurs that the direction used
-is the contrapositive of determinism and that L63(ii) itself asserts that a
-divergent orbit repeats no value; `depends_on: [L63]` is accurate, the
-extraction's flag is resolved with no omitted consumed row, and the grade is
-not conditional on L29's tier. As live at this filing: L63 reads as at
-`4b32b39b7` (proved, tier 1, no stale mark), meeting the grade's condition 4;
-L29 reads proved, tier 1; `depends_on` stays `[L63]`.
+**Dependency rows.** As read on 2026-09-18T14:25:53Z: L63 proved, tier 1, no
+stale mark (the one standing row supplied); L29 proved, tier 1 (from the
+premise file's header; the grader confirmed the row in both the frozen and
+the live ledger); L111 proved, tier 0. L63 is the only load-bearing premise,
+consumed through its statement's clause (i) (the exact identity and floor,
+used on the k_p = 0 branch with the empty product), clause (ii) with its
+parenthetical that distinctness holds at every p when the orbit repeats no
+value, and the first sentence of clause (iv) (the display rearranged, and the
+k_p = 0 outright floor); (iii), the (100)^inf example and (v) are not
+consumed; the proof uses nothing beyond what L63's statement states; passes
+part (e) at tier 1. L29 is cited in the proof's (iv) as terrain ("consumed
+inside L63(ii)") and consumed by no step: the grade concurs that the
+direction used is the contrapositive of determinism and that L63(ii) itself
+asserts that a divergent orbit repeats no value; `depends_on: [L63]` is
+accurate, the extraction's flag is resolved with no omitted consumed row, and
+the grade is not conditional on L29's tier. As live at this filing: L63 reads
+as on 2026-09-18T14:25:53Z (proved, tier 1, no stale mark), meeting the
+grade's condition 4; L29 reads proved, tier 1; `depends_on` stays `[L63]`.
 
-**Reviewed bytes and the repairs.** The L111 folder was byte-identical to
-`4b32b39b7` before this filing
-(`git diff 4b32b39b7 HEAD -- collatz/theory/wall/drift/L111_superlog_crash_exclusion`
-was empty). At this filing the `statement:` field differs from the reviewed
+**Reviewed bytes and the repairs.** The L111 folder was byte-identical to its
+text of 2026-09-18T14:25:53Z before this filing (unchanged since that date).
+At this filing the `statement:` field differs from the reviewed
 text by exactly one edit, the grade's condition 1: the (iv) fence sentence,
 which read "a word with liminf exactly -1/(6 log 6) is NOT excluded (the
 n_0-dependent constant absorbs any fixed offset)", now reads "a word whose
@@ -327,14 +328,15 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 collatz/theory/wall/drift/L111_su
 ```
 
 exited 0 in both modes at this filing (`ALL CHECKS PASS (12 checks)` and
-`ALL CHECKS PASS (18 checks)`), as at `4b32b39b7`; `tools` must be
+`ALL CHECKS PASS (18 checks)`), as on 2026-09-18T14:25:53Z; `tools` must be
 importable, which needs the repository root on `PYTHONPATH` and the
 repository's environment (`tools/__init__.py` imports `typer`, Finding 6).
 The five planted controls are filed under
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted/_index|planted/]]
 as the full mutated copies the reviewer ran, each the frozen
-`evidence/main.py` with one line changed (shown by `diff` against
-`git show 4b32b39b7:<path of evidence/main.py>`), run from the repository
+`evidence/main.py` with one line changed (shown by `diff` against the
+committed `evidence/main.py`, byte-identical to its text of
+2026-09-18T14:25:53Z), run from the repository
 root with the same `PYTHONPATH=.` line and `--quick`; at this filing
 `c1_lb21.py`, `c2_repeat.py`, `c3_no_n0.py` and `c4_k0_branch.py` exited 1,
 each failing exactly the leg the report names, and `c5_no_p.py` exited 0
@@ -342,21 +344,22 @@ with all 12 checks passing, as the report (attack 10, Finding 5) and the
 grade record.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence at `4b32b39b7` under the
-full report contract: restatement, a checklist with every mode and pattern
-given a verdict (the Collatz-specific 2-adic conjugacy mode included), three
-re-derived weakest steps (the k_p = 0 branch of (i), the passage from (i) to
-the exclusion in (ii), the (iv) extension), the strongest attack (the fence
-sentence, which established a statement-precision defect with an explicit
-witness and not a disproof), the dependency reading, and eleven attacks with
-runnable checks and planted controls. The grade's PASS on a verdict of
-refutation-failed is the tier-1 acceptance of the statement field as
-reviewed, clauses (i)-(iv) with the fence sentence read in its coherent
-narrower (bounded-offset) sense; the card does not take that tier for the
-repaired statement (Standing at this filing, above). It does not review L63
-or L29; its computational horizons are as the report's Limitations state
-(the witness's exclusion exact for n_0 = 4 and 20 and analytic beyond, the
-all-p content resting on the re-derived arguments); and it asserts no tier 2.
+review of the statement, proof and author evidence as of 2026-09-18T14:25:53Z
+under the full report contract: restatement, a checklist with every mode and
+pattern given a verdict (the Collatz-specific 2-adic conjugacy mode
+included), three re-derived weakest steps (the k_p = 0 branch of (i), the
+passage from (i) to the exclusion in (ii), the (iv) extension), the strongest
+attack (the fence sentence, which established a statement-precision defect
+with an explicit witness and not a disproof), the dependency reading, and
+eleven attacks with runnable checks and planted controls. The grade's PASS on
+a verdict of refutation-failed is the tier-1 acceptance of the statement
+field as reviewed, clauses (i)-(iv) with the fence sentence read in its
+coherent narrower (bounded-offset) sense; the card does not take that tier
+for the repaired statement (Standing at this filing, above). It does not
+review L63 or L29; its computational horizons are as the report's Limitations
+state (the witness's exclusion exact for n_0 = 4 and 20 and analytic beyond,
+the all-p content resting on the re-derived arguments); and it asserts no
+tier 2.
 
 **Filing edits.** `report.md` is the reviewer's text with wiki front matter
 prepended; `grade.md` carried its own front matter, kept as written. Inside
@@ -386,6 +389,6 @@ rewrapped, so each now sits fifteen to nineteen lines lower (the heading
 moved from line 1 to line 18, the Subject heading from line 9 to line 26).
 No mathematical sentence, count, finding, verdict or condition changed.
 `independent_checks.py`, `grader_spotcheck.py` and the five planted copies
-are filed unchanged. Not retained: the extraction folder (the subject is
-`git show 4b32b39b7:<path>`). Reviewer and grader are identified by role and
-model only.
+are filed unchanged. Not retained: the extraction folder (the subject is the
+named paths as they stood on 2026-09-18T14:25:53Z; no copy of that date is
+retained). Reviewer and grader are identified by role and model only.

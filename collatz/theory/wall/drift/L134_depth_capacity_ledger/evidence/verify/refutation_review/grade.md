@@ -2,12 +2,12 @@
 name: theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review/grade
 title: 'Grade: L134 refutation-charge whole-claim review'
 desc: |
-  Grade of the L134 refutation-charge whole-claim review at subject revision
-  4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-  5.1): contract and independence checks with the content test, extraction
-  fidelity against the frozen revision, the grader's own check of the two
-  load-bearing steps, reruns of the author evidence, the reviewer's code and
-  the five planted controls; grade PASS, verdict refutation-failed
+  Grade of the L134 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+  Fable 5.1): contract and independence checks with the content test,
+  extraction fidelity against the frozen revision, the grader's own check of
+  the two load-bearing steps, reruns of the author evidence, the reviewer's
+  code and the five planted controls; grade PASS, verdict refutation-failed
   warranted, tier 1 asserted with four filing conditions.
 tags: []
 sources: []
@@ -28,10 +28,9 @@ updated: 2026-09-18T21:00:00Z
   **refutation-failed**), with its independent code (under an adjacent
   `work/` folder at grading time; filed flat in that folder): `indep.py`,
   `indep_output.txt`, `tight.py`, five `plant*.py`.
-- **Subject:** L134 (span depth-capacity ledger) frozen at revision
-  **4b32b39b7** (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read in the
-  read-only review worktree at that revision (HEAD is that commit, tree
-  clean). Paths:
+- **Subject:** L134 (span depth-capacity ledger) frozen on
+  **2026-09-18T14:25:53Z**, read in the read-only review worktree, which held
+  the repository as it stood on that date (tree clean). Paths:
   `collatz/theory/wall/drift/L134_depth_capacity_ledger/_index.md`
   (`statement:` field with its Conventions and Scope paragraphs), `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`; premise statement fields of L63
@@ -85,8 +84,9 @@ Assignment defects the reviewer disclosed, resolved here:
   the one direction it uses (a repeated value `n_{j1} = n_{j2}`, `j1 < j2`,
   forces periodicity from `j1` by determinism of C), which I confirm is
   complete on its own, so L29 is not an (e) citation. Independently, L29
-  stands proved, tier 1, no stale mark at 4b32b39b7 and in the live ledger,
-  so (e) would be met even if it were consumed. Resolved; no repair needed.
+  stands proved, tier 1, no stale mark as of 2026-09-18T14:25:53Z and in
+  the live ledger, so (e) would be met even if it were consumed. Resolved;
+  no repair needed.
 
 ## 2. Independence check
 
@@ -112,9 +112,10 @@ Assignment defects the reviewer disclosed, resolved here:
   `typer` import) are the reviewer's own. The direction of attack and the
   strength of the refutation charge are those of the contract, not of any
   author narrative.
-- The frozen subject stayed unchanged: the commit resolves, the checkout's
-  HEAD is that commit, and `git diff 4b32b39b7 13fd3be16 -- <L134 and L63
-  folders>` is empty.
+- The frozen subject stayed unchanged: the checkout held the repository as
+  it stood on 2026-09-18T14:25:53Z, and the L134 and L63 folders are
+  identical in the trees as they stood on that date and on
+  2026-09-18T19:46:23Z.
 
 ## 3. Mathematical core, checked by the grader
 
@@ -156,10 +157,11 @@ the 5x+1 mirror identity holds on 2000 random spans with `P5_S > 1` iff
 `a_S >= 1`.
 
 **Dependency standing (e).** L63 is the one consumed premise (its (ii) chain,
-restated in full in the proof). Frozen reading at 4b32b39b7: proved, tier 1,
-no stale mark. Live reading at grading time (main checkout HEAD 13fd3be16):
-proved, tier 1, `depends_on: []`, no `standing: stale`; the L63 card is
-unchanged between the two revisions. (e) is satisfied on both readings.
+restated in full in the proof). Frozen reading of 2026-09-18T14:25:53Z:
+proved, tier 1, no stale mark. Live reading at grading time (the main
+checkout as it stood on 2026-09-18T19:46:23Z): proved, tier 1,
+`depends_on: []`, no `standing: stale`; the L63 card is unchanged between the
+two revisions. (e) is satisfied on both readings.
 
 **Findings.** I concur with the reviewer's classification: findings 1-3 and 7
 are wording or presentation items, 4-6 are disclosures; none is a false
@@ -186,17 +188,18 @@ is warranted by what I re-derived and reran. **PASS.**
 
 1. **Dependency standing at filing.** L63 must stand proved at tier >= 1 with
    no `standing: stale` mark in the live ledger when the record is filed.
-   Confirmed at live HEAD 13fd3be16; the integrator re-reads the row at
-   filing and does not silently use the frozen reading if it has changed.
+   Confirmed in the live checkout as it stood on 2026-09-18T19:46:23Z; the
+   integrator re-reads the row at filing and does not silently use the frozen
+   reading if it has changed.
 2. **Durable record.** File under
    `collatz/theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/`
    the report, the reviewer's independent code and transcript (`indep.py`,
    `indep_output.txt`, `tight.py`, the five `plant*.py`), this grade, and the
-   grader's `grader_check.py`, identified by revision 4b32b39b7 and the paths
-   above. Replace the machine-local scratch paths in the filed copies with
-   repository-relative paths (mechanical path maintenance; no check or subject
-   changes). Keep role-and-model attribution only; no seat, session or harness
-   names.
+   grader's `grader_check.py`, identified by date (2026-09-18T14:25:53Z) and
+   the paths above. Replace the machine-local scratch paths in the filed
+   copies with repository-relative paths (mechanical path maintenance; no
+   check or subject changes). Keep role-and-model attribution only; no seat,
+   session or harness names.
 3. **Card standing.** The card records tier 1 citing this grade and asserts no
    tier of its own; it names the reviewer and the grader by role and model;
    its Standing text quotes this report's verdict-bearing content accurately

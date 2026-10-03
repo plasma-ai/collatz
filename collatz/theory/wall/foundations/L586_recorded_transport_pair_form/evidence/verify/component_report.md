@@ -1,7 +1,7 @@
 ---
 name: theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report
 title: Fresh-context audit of the D1-D3 and Theorem R subjects
-desc: Contract-complete independent verification report on the two subjects frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+desc: Contract-complete independent verification report on the two subjects frozen on 2026-07-29T15:55:20Z.
 tags: []
 sources:
   - https://doi.org/10.1017/CBO9780511721434
@@ -30,14 +30,12 @@ are candidate audit verdicts only; this report makes no tier move.
 
 - Verify vehicle: an isolated fresh-context verifier.
 - Frozen source branch: the author branch at freeze.
-- Pinned commit:
-  `000f274e3b86af8167b2a0700c6a80094d9da96b` (tree
-  `7e40a55312bfb5cea5272d6f9f6b229111bbb993`).
+- Pinned state: the repository as it stood on 2026-07-29T15:55:20Z.
 - Subject 1 claim/proof artifact, read as a whole at the pin: the author's draft
   `obstruction_draft.md`, read at the pin from its then runtime location and
   retained verbatim as `assets/frozen_subject/obstruction_draft.md` beside
-  this report, whose verification index records its source path at commit
-  `000f274e3b86af8167b2a0700c6a80094d9da96b`.
+  this report, whose verification index records its source path as it stood on
+  2026-07-29T15:55:20Z.
 - Subject 1 definitional context, read at the pin:
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index.md`,
@@ -52,9 +50,9 @@ are candidate audit verdicts only; this report makes no tier move.
   `math/g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/evidence/`,
   including `_index.md`, `main.py`, `rv_check.py`, `sharpness_check.py`,
   `feasibility_check.py`, and `output/`.
-- Every frozen byte above was extracted with
-  `git archive 000f274e3b86af8167b2a0700c6a80094d9da96b <path>`,
-  then read under the verifier's own scratch `tmp/pin/` extraction. No
+- Every frozen byte above was extracted with `git archive` of the tree
+  as it stood on 2026-07-29T15:55:20Z, by path, then read under the
+  verifier's own scratch `tmp/pin/` extraction. No
   working-tree version of a frozen artifact was used.
 
 ## Independence
@@ -63,15 +61,14 @@ are candidate audit verdicts only; this report makes no tier move.
    without consuming author communications or other agents' output and without
    delegating the audit. No mathematical work was merged into the verification
    branch.
-2. **Isolation exception.** The merge base changed from the subject pin
-   `000f274e3b86af8167b2a0700c6a80094d9da96b` to
-   `3b5c2fc68cd85e28d9f2913f9c52ddb52432450a`. This exception is limited to the
-   verifier's own initialization commit: parent commit
-   `8203df6c9e86466c302053be5a1cbbf84ba54166` merged that commit outward, with no
+2. **Isolation exception.** The merge base changed from the subject pin (the
+   commit of 2026-07-29T15:55:20Z) to the commit of 2026-07-29T18:10:37Z. This
+   exception is limited to the verifier's own initialization commit: the
+   parent commit of 2026-07-29T18:15:38Z merged that commit outward, with no
    other upstream work imported. The original pin remained an ancestor of both
    branches, and the audit's pre-adjudication term accepted this change.
-3. **Frozen subject.** The audited commit
-   `000f274e3b86af8167b2a0700c6a80094d9da96b` resolved at every isolation check.
+3. **Frozen subject.** The audited tree of 2026-07-29T15:55:20Z resolved at
+   every isolation check.
 4. **Committed-byte extraction.** All 18 audited paths came from `git archive`
    of that subject pin; no working-tree artifact was used.
 

@@ -2,7 +2,7 @@
 name: theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/report
 title: 'L63 (quantified drift floor): refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L63 at revision c4f6a0b77 by a
+  Refutation-charge whole-claim review of L63 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): all five clauses re-derived --
   the identity by the additive integer route, the packing cap and its
   headline constant in their own units for every k and every start
@@ -26,25 +26,27 @@ updated: 2026-09-18T13:45:00Z
   during the review; no delegation; read set limited to the frozen extraction,
   the two law pages and the shared `tools/` package (details under
   Independence).
-- **Frozen subject revision:** c4f6a0b77 (the read-only review worktree
-  resolves `HEAD` to c4f6a0b771395d71e2b878808c0170387a44842f, clean tree).
+- **Frozen subject:** the paths named below as of 2026-09-18 (the read-only
+  review worktree held the repository as it stood on that date, clean
+  tree).
 - **Extraction folder:** a frozen extraction folder in scratch outside the
-  repository (not filed; the subject is `git show c4f6a0b77:<path>`),
-  containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `standing_rows.md`. There is no `premises/` folder,
-  consistent with the statement's empty `depends_on`.
+  repository (not filed; the subject is the paths below as they stood on
+  2026-09-18), containing exactly `statement.md`, `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`, `standing_rows.md`. There is
+  no `premises/` folder, consistent with the statement's empty
+  `depends_on`.
 - **Repository-relative paths the extraction names as its sources:**
   - statement, Conventions and Scope paragraphs:
     `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md`
     (statement.md's header says the Scope paragraph was cut from
-    `git show c4f6a0b77:` of that path);
+    that path as it stood on 2026-09-18);
   - proof: `theory/wall/drift/L63_quantified_drift_floor/_proof` (the page's
     own `name:` field), i.e.
     `collatz/theory/wall/drift/L63_quantified_drift_floor/_proof.md`;
   - evidence: `theory/wall/drift/L63_quantified_drift_floor/evidence` with
     `main.py` (the index page's `name:` field), i.e.
     `collatz/theory/wall/drift/L63_quantified_drift_floor/evidence/{_index.md,main.py}`;
-  - standing row: `collatz/standing.md`, row L63 at c4f6a0b77.
+  - standing row: `collatz/standing.md`, row L63 as of 2026-09-18.
 - **Exact claim scope and convention:** the whole statement field of L63,
   clauses (i)-(v), with the Conventions paragraph (charter map C; C-side
   counting; `M_p = 6^{D_p}`; exact real logs with rational or integer
@@ -73,8 +75,8 @@ updated: 2026-09-18T13:45:00Z
   `planted_b.py.log`), all filed flat in that folder.
 - **Author evidence rerun:**
   `cd <extraction>/evidence && PYTHONPATH=<worktree> python3 main.py --quick`
-  (`<worktree>` the read-only worktree at c4f6a0b77)
-  gave `ALL CHECKS PASS (30 checks)`, exit 0; without `--quick`,
+  (`<worktree>` the read-only worktree of the repository as it stood on
+  2026-09-18) gave `ALL CHECKS PASS (30 checks)`, exit 0; without `--quick`,
   `ALL CHECKS PASS (41 checks)`, exit 0, 1.19 s wall (the index's "full ~2 s"
   holds). `main.py` imports only `sys`, `fractions.Fraction`, `math` (via
   `__import__`) and `tools.Checker`, `tools.evidence_parser`; no claim id is
@@ -87,10 +89,11 @@ assignment text. I did not author, co-author or discuss L63 or any page that
 builds on it. During the review I received no messages and sent none, and I
 delegated nothing. The only material read is listed above; nothing outside the
 extraction, the two law pages and `tools/` was opened, and no search of the
-tree was run. The frozen subject stayed unchanged: the worktree still resolves
-c4f6a0b77 and its status is clean; the extraction's files are what I read. No
-excluded communication or search exposure occurred. One assignment-text error
-(below, Limitations) was noticed from the frozen bytes themselves.
+tree was run. The frozen subject stayed unchanged: the worktree still held the
+repository as it stood on 2026-09-18 and its status is clean; the extraction's
+files are what I read. No excluded communication or search exposure occurred.
+One assignment-text error (below, Limitations) was noticed from the frozen
+bytes themselves.
 
 ## (a) Restatement
 
@@ -380,9 +383,9 @@ statement fields. From the frozen bytes, the mentions are:
   nothing here consumes. Not a premise.
 
 No mention is load-bearing, so no (e) citation exists and no tier-0 premise
-is consumed. Dependency standing read from `standing_rows.md` at c4f6a0b77:
-`L63 | quantified drift floor | wall | proved | 0` (the subject itself). No
-premise rows exist to read; nothing is pending or stale.
+is consumed. Dependency standing read from `standing_rows.md` as of
+2026-09-18: `L63 | quantified drift floor | wall | proved | 0` (the subject
+itself). No premise rows exist to read; nothing is pending or stale.
 
 ## Findings
 
@@ -430,15 +433,16 @@ any load-bearing step.
 
 ## Verdict
 
-**refutation-failed.** Every clause of the frozen statement field of L63 at
-c4f6a0b77, with its Conventions and Scope paragraphs, survived the attacks
-above: the identity (i) by a structurally different additive computation; the
-cap (ii) and its headline constant in their own units for every `k` (analytic
-margin `1/6` in the S-chain, `0.21` numerically) and over every start
-`n_0 <= 200000`; the (iii) and (iv) displays and their consequence sentences
-including the `(100)^inf` realizer sentences; and the (v) mirror statements
-with the full equality set of the boundary. The four findings are wording and
-harness-coverage matters of low or trivial severity and none is load-bearing.
+**refutation-failed.** Every clause of the frozen statement field of L63 as
+of 2026-09-18, with its Conventions and Scope paragraphs, survived the
+attacks above: the identity (i) by a structurally different additive
+computation; the cap (ii) and its headline constant in their own units for
+every `k` (analytic margin `1/6` in the S-chain, `0.21` numerically) and over
+every start `n_0 <= 200000`; the (iii) and (iv) displays and their
+consequence sentences including the `(100)^inf` realizer sentences; and the
+(v) mirror statements with the full equality set of the boundary. The four
+findings are wording and harness-coverage matters of low or trivial severity
+and none is load-bearing.
 
 ## Limitations
 
@@ -479,12 +483,12 @@ harness-coverage matters of low or trivial severity and none is load-bearing.
   collaborator on L63 or its consumers.
 - Read only the extraction folder, `wiki/verification.md`, the `Tiers`
   section of `wiki/anatomy.md`, and `tools/__init__.py`,
-  `tools/core/harness.py`, `tools/core/maps.py` in the read-only worktree at
-  c4f6a0b77.
+  `tools/core/harness.py`, `tools/core/maps.py` in the read-only worktree of
+  the repository as it stood on 2026-09-18.
 - No messages received or sent; no delegation; no tree search; no
   `evidence/verify/`, review, grade, research page or other card opened.
-- The frozen subject stayed unchanged for the duration (worktree `HEAD`
-  c4f6a0b77, clean).
+- The frozen subject stayed unchanged for the duration (the worktree
+  held the repository as it stood on 2026-09-18, clean).
 - Nothing under the read-only review worktree or the repository's main
   checkout was edited, created or deleted; all reviewer writes were under the
   reviewer's scratch folder outside the repository, whose `work/` files are

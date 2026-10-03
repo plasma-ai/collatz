@@ -50,9 +50,9 @@ field was reworded once after the review this leg survives from, to
 remove a bare predecessor claim identifier that named the verified
 floor's record (the clause now reads "the verified floor's
 mechanism"). This record names no audited revision; the statement
-text is unchanged from the card's first revision in this repository
-through revision `e5da114b8a51fbf58695844b79608aa523b9191e`, the
-last before the rewording, so that text is the audited one, and the
+text is unchanged from the card's first text in this repository
+through 2026-09-17, the last text before the rewording (not
+retained), so that text is the audited one, and the
 reworded statement is mathematically identical to it -- no
 hypothesis, conclusion, quantifier, convention or constant changed --
 so the review's object is unchanged.

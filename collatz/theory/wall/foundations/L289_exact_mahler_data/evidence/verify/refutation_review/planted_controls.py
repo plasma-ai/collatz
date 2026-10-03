@@ -6,7 +6,7 @@ and the exit codes plus failing check names are recorded.  Nothing under
 the repository is modified.  Paths resolve from this file's own location
 (repository root eight levels up), so the leg runs from an ordinary
 clone; at review time SRC and TOOLS named a frozen extraction of the
-same program at 4b32b39b7 and a read-only worktree of that revision."""
+same program as of 2026-09-18 and a read-only worktree of that revision."""
 import os, subprocess, sys, shutil, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, *(['..'] * 8)))

@@ -2,7 +2,7 @@
 name: theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/planted
 desc: |
   The twelve planted controls of the L259 review (report attack 9): one-line
-  edits of the frozen evidence/main.py at 4b32b39b7, each filed as the
+  edits of the frozen evidence/main.py as of 2026-09-18, each filed as the
   reviewer's full copy with its recorded quick-mode transcript -- kill,
   bracket, schedule, cadence, aggregate, exhibit and sweep edits; nine exit
   1 on the check the report names and three stay green by design (Findings
@@ -69,15 +69,15 @@ updated: 2026-09-18T22:10:39Z
 
 The twelve planted controls are the reviewer's (report attack 9; grade
 section 3): one-line edits of the author evidence `evidence/main.py` as
-frozen at `4b32b39b7`, each run in quick mode. Each `.py` is the reviewer's
+frozen on 2026-09-18, each run in quick mode. Each `.py` is the reviewer's
 full copy of the frozen file with its one line changed, filed unchanged,
 and the `.out` beside it is the reviewer's recorded quick-mode transcript.
-The frozen `evidence/main.py` is unchanged at this filing
-(`git diff 4b32b39b7 -- <path>` empty), so the plant is reconstructed by
-`diff` of the control against the committed file three folders up, each
-diff being one changed line. To rerun one control, from the repository
-root (the harness imports the shared `tools` package, which the
-repository's environment supplies):
+The frozen `evidence/main.py` is unchanged at this filing (and still
+byte-identical to its text of 2026-09-18 on 2026-10-03), so the plant is
+reconstructed by `diff` of the control against the committed file three
+folders up, each diff being one changed line. To rerun one control, from
+the repository root (the harness imports the shared `tools` package, which
+the repository's environment supplies):
 
 ```sh
 W=collatz/theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/planted

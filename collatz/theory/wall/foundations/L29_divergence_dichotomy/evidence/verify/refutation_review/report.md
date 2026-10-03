@@ -2,13 +2,14 @@
 name: theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/report
 title: L29 (divergence dichotomy) — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L29 at revision cf5c9132f by a
-  fresh-context session (Claude Fable 5.1): all four clauses re-derived,
-  seven attack legs (pigeonhole and liminf, compactness and continuity,
-  the derived-set identification of (iii), the (iv) chain by a distinct
-  bridge route, statement edge cases, the author evidence rerun, eight
-  planted controls) and two runnable legs; verdict refutation-failed
-  with three presentational findings, none load-bearing.
+  Refutation-charge whole-claim review of L29 as of 2026-09-18T02:57:59Z
+  by a fresh-context session (Claude Fable 5.1): all four clauses
+  re-derived, seven attack legs (pigeonhole and liminf, compactness and
+  continuity, the derived-set identification of (iii), the (iv) chain by
+  a distinct bridge route, statement edge cases, the author evidence
+  rerun, eight planted controls) and two runnable legs; verdict
+  refutation-failed with three presentational findings, none
+  load-bearing.
 tags: []
 sources: []
 created: 2026-09-18T04:15:00Z
@@ -25,8 +26,9 @@ updated: 2026-09-18T04:15:00Z
   context with no prior exposure to the claim; read only the frozen extraction, the
   shared `tools/` package and the two law pages named below; no messages received or
   sent; no delegation; no search of the repository tree.
-- **Frozen subject revision:** `cf5c9132f` (resolves as a commit object in a
-  read-only worktree of that revision).
+- **Frozen subject:** the paths named below as of 2026-09-18T02:57:59Z (read
+  in a read-only worktree that held the repository as it stood on that
+  date).
 - **Extraction folder read:** a frozen extraction folder in scratch outside the
   repository (not filed), containing exactly `statement.md`, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, `standing_rows.md`. There is no
@@ -42,10 +44,11 @@ updated: 2026-09-18T04:15:00Z
   `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md`,
   `.../_proof.md`, `.../evidence/_index.md`, `.../evidence/main.py`,
   `collatz/standing.md`.
-- **Frozen subject unchanged:** `git show cf5c9132f:<path>` for `_proof.md`,
-  `evidence/_index.md` and `evidence/main.py` is byte-identical to the extraction
-  copies (checked with `diff`, git objects only; the card `_index.md` was confirmed
-  to exist at that revision but was not opened). The evidence folder at `cf5c9132f`
+- **Frozen subject unchanged:** the committed `_proof.md`,
+  `evidence/_index.md` and `evidence/main.py` of 2026-09-18T02:57:59Z are
+  byte-identical to the extraction copies (checked with `diff`, committed
+  files only; the card `_index.md` was confirmed to exist at that revision
+  but was not opened). The evidence folder as of 2026-09-18T02:57:59Z
   contains only `_index.md` and `main.py`; there is no `evidence/verify/`.
 - **Exact claim scope and convention:** the statement field of L29 as quoted in
   `statement.md` — clauses (i) DICHOTOMY, (ii) WORKING OBJECT, (iii) INVARIANT
@@ -64,13 +67,15 @@ updated: 2026-09-18T04:15:00Z
   `python3 mutants.py`, both from the folder named above. Author evidence rerun:
   `cd <extraction>/evidence && PYTHONPATH=<worktree root> python3 main.py [--quick]`.
 - **Read set:** the five extraction files; `wiki/verification.md` (whole page);
-  `wiki/anatomy.md` section "Tiers" (read at `cf5c9132f` via `git show`);
-  `tools/__init__.py`, `tools/constants.py`, `tools/core/__init__.py`,
-  `tools/core/maps.py`, `tools/core/dyadic.py`, `tools/core/harness.py` (the modules
-  defining `collatz_c`, `c_step`, `v2`, `Checker`, `evidence_parser`).
-  `git diff --stat cf5c9132f HEAD -- wiki/verification.md wiki/anatomy.md tools/`
-  is empty, so the law pages and package I read are the frozen ones (the worktree
-  HEAD `609646933` is an ancestor of `cf5c9132f`).
+  `wiki/anatomy.md` section "Tiers" (read as of 2026-09-18T02:57:59Z via
+  `git show`); `tools/__init__.py`, `tools/constants.py`,
+  `tools/core/__init__.py`, `tools/core/maps.py`, `tools/core/dyadic.py`,
+  `tools/core/harness.py` (the modules defining `collatz_c`, `c_step`, `v2`,
+  `Checker`, `evidence_parser`). `wiki/verification.md`, `wiki/anatomy.md` and
+  `tools/` are unchanged between the worktree's tree and the tree of
+  2026-09-18T02:57:59Z, so the law pages and package I read are the frozen ones
+  (the worktree held the repository as it stood on 2026-09-18T02:48:12Z, an
+  ancestor of the subject's state).
 - **Not read:** the claim card `_index.md`, any other card, any research page (the
   `lambda_meets_z_plus` door and the research collection linked from the conventions
   paragraphs), any `evidence/verify/` folder, any review or grade, `collatz/lemmas.md`,
@@ -330,9 +335,10 @@ were available as tests.
    `2^200 + 3`, `k = 60`, `k = 14`, "both evidence mutants caught") while stating that
    no record is retained and the review confers no tier. Under the verification page's
    "verifier quotations are claims" rule these sentences are unverifiable from the
-   repository (the evidence folder at `cf5c9132f` has no `verify/`). The tier-0
-   standing is correctly asserted regardless; the narrative should be trimmed to what a
-   retained record supports, or a record retained.
+   repository (the evidence folder as of 2026-09-18T02:57:59Z has no
+   `verify/`). The tier-0 standing is correctly asserted regardless; the
+   narrative should be trimmed to what a retained record supports, or a record
+   retained.
 
 No finding is load-bearing. No counterexample, unproved load-bearing step, or
 checklist failure was found.
@@ -342,7 +348,7 @@ checklist failure was found.
 `depends_on: []`. The proof cites no corpus claim; its inputs are integer pigeonhole,
 compactness of `Z_2`, continuity of `C` on `Z_2` (proved inline from the statement's
 parenthetical and re-derived here), and invertibility of 3 in `Z_2`. `standing_rows.md`
-at `cf5c9132f` holds one row, the subject's own:
+as of 2026-09-18T02:57:59Z holds one row, the subject's own:
 `| L29 | divergence dichotomy | wall | proved | 0 | |` — status proved, tier 0, no
 `stale` mark. That is the subject's standing, not a load-bearing citation; part (e) is
 satisfied vacuously. Dependency reading used: the frozen `standing_rows.md`; I could
@@ -351,10 +357,10 @@ nothing turns on it.
 
 ## Verdict
 
-**refutation-failed.** The statement of L29 at `cf5c9132f` survives the commissioned
-attacks; all four clauses were re-derived in the reviewer's own words, the author
-evidence reproduces green in both modes with every planted falsehood caught, and the
-only findings are presentational.
+**refutation-failed.** The statement of L29 as of 2026-09-18T02:57:59Z survives
+the commissioned attacks; all four clauses were re-derived in the reviewer's own
+words, the author evidence reproduces green in both modes with every planted
+falsehood caught, and the only findings are presentational.
 
 ## Limitations
 
@@ -382,5 +388,5 @@ Fresh context; role and model only: fresh-context session, Claude Fable 5.1. Rea
 the extraction folder, `tools/` (six modules), `wiki/verification.md` and the Tiers
 section of `wiki/anatomy.md`. No messages sent or received during the review; no
 delegation; no tree search; no card, research page, review, grade or `evidence/verify/`
-folder opened. The frozen revision `cf5c9132f` resolves and the extracted proof and
-evidence match it.
+folder opened. The extracted proof and evidence match the committed files of
+2026-09-18T02:57:59Z.

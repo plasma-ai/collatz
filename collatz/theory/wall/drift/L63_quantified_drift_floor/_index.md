@@ -167,13 +167,13 @@ reduction, the crash certificates with the nontrivial realizer, and the
 mirror floor with its attained boundary. The one classical input, the
 harmonic-integral bound H_m <= 1 + log m, is cited, not machine-checked;
 everything else in the certificate chain is checked exactly. The whole
-statement survived an independent fresh-context refutation-charge review at
-revision `c4f6a0b77` (reviewer: fresh-context session, Claude Fable 5.1;
+statement survived an independent fresh-context refutation-charge review as
+of 2026-09-18 (reviewer: fresh-context session, Claude Fable 5.1;
 verdict **refutation-failed**), graded **PASS** by a separately spawned
 fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
 the record is retained under
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency row read. The review
 re-derived all five clauses -- the identity (i) by the additive integer
 form on every start n_0 <= 3000 and on the 63728127 ride; the packing
@@ -203,9 +203,9 @@ wording); the o(1) in the (iv) slope constant of the proof is not needed
 cites the grade (`grade.md`) and the report (`report.md`) and asserts no
 tier of its own. It applies to the statement field with its Conventions and
 Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stand at `c4f6a0b77`, which are the current
+`evidence/main.py` as they stood on 2026-09-18, which are the current
 text: none of the findings' wording or harness suggestions is applied, and
-`git diff c4f6a0b77` on this folder shows only this card's tier line,
+since that date this folder has changed only in this card's tier line,
 `updated:` stamp and body (Standing and Roadmap), the `verify/` row and
 `updated:` stamp in `evidence/_index.md`, and the added `evidence/verify/`
 record; when any finding's repair is made, it is an edit to a reviewed byte
@@ -213,7 +213,7 @@ disclosed here. `depends_on` is empty and the proof consumes no ledger row
 as a premise (L44, L29, L31 and L10 are terminology, a re-derived aside, a
 derivation target and an informative pointer), so no premise's standing can
 make this acceptance stale. An earlier fresh-context review described on
-this card through `c4f6a0b77` -- re-deriving the five clauses, re-running
+this card through 2026-09-18 -- re-deriving the five clauses, re-running
 the evidence with two planted mutants caught, and pressing four attack legs
 including a 2-adic germ-class realizer solver -- left no retained record
 and conferred no tier; its structural findings are kept in the Adversarial

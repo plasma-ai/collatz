@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reviewer's independent legs for L289 (fresh-context review at 4b32b39b7).
+"""Reviewer's independent legs for L289 (fresh-context review of 2026-09-18).
 
 Routes chosen to differ structurally from the author's evidence:
   * Mahler coefficients via a forward DIFFERENCE TABLE (repeated

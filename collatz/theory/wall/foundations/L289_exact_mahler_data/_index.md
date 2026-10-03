@@ -146,12 +146,12 @@ residue with the attainment counts, the band and the composition
 identity of (4) on parity and level-2 cylinder data, the two binomial
 transforms of (4d), and the window-growth formula of (4b). The whole
 statement survived an independent fresh-context refutation-charge
-review at revision `4b32b39b7` (reviewer: fresh-context session,
+review as of 2026-09-18 (reviewer: fresh-context session,
 Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer
+whose filing page names the subject by date and paths, the reviewer
 and the grader by role and model, the grade's five conditions, the
 readings under which the acceptance covers the consequence glosses,
 and the dependency row as read and as live. The review ran eleven
@@ -213,8 +213,9 @@ U-stable" with the one-line witness; explicit k >= 2 and odd k >= 3;
 "with f o h read on 2Z_2"; a definition of level) are recorded, not
 applied: the statement field, the Conventions and Scope paragraphs,
 [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
-are the reviewed bytes and are byte-identical to `4b32b39b7`, so the
-current text is the reviewed text; each repair is an edit to a
+are the reviewed bytes and are byte-identical to their text of
+2026-09-18 (still so on 2026-10-03), so the current text is the
+reviewed text; each repair is an edit to a
 reviewed byte and, when made, is a new frozen statement that this
 record does not warrant, handled under the corpus rules for changing
 a statement after acceptance and disclosed on this standing line. The
@@ -223,8 +224,8 @@ grade's PASS is the tier-1 acceptance: this card cites the grade
 own. The grade's fourth condition: L30, the one consumed premise, is
 used only for the continuity of C on Z_2, which L30's statement
 asserts and the proof re-derives inline; L30 stood at tier 1 with no
-stale mark at `4b32b39b7` and in the live ledger at this filing, its
-own acceptance filed first (at `4b32b39b7`, under
+stale mark as of 2026-09-18 and in the live ledger at this filing, its
+own acceptance filed first (on 2026-09-18, under
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/_index|its record]])
 and this one after it; if L30 later falls to tier 0 for want of a
 retained record, this acceptance stays in force and this card

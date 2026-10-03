@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/_index|..]]
 
-[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete independent verification report on the two subjects frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete independent verification report on the two subjects frozen on 2026-07-29T15:55:20Z.
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/grading_contract_check.py|grading_contract_check.py]]: ...
 
@@ -56,14 +56,14 @@ revision, paths and verdicts are unchanged.
 The frozen Subject 1 artifact named by
 [component_report.md](component_report.md) is retained verbatim as
 [obstruction_draft.md](assets/frozen_subject/obstruction_draft.md), extracted
-from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`: the author's draft
-`obstruction_draft.md`, recovered from that commit, where it was the
-author's tracked draft in the author's runtime directory.
+from the tree as it stood on 2026-07-29T15:55:20Z: the author's draft
+`obstruction_draft.md`, recovered from that tree, where it was the author's
+tracked draft in the author's runtime directory.
 It preserves the original filename and scratch-path references; the author's
 absent scratch checks are not recovered by this archive. The five surviving
 component verdicts alone warrant no tier;
 [verification_record.md](../../verification_record.md) records the separate
-full-statement pass at `a5b4ddfd544f175e325795dcfcf16897d5141646` and its
+full-statement pass of 2026-07-29T23:51:34Z and its
 tier-1 countersign.
 
 [component_report.md](component_report.md) and [report.md](report.md) are

@@ -116,7 +116,7 @@ most-recent-odd valuation bookkeeping along thousands of orbits, and
 the funnel-point identities for -1/3 are all checked in exact integer
 arithmetic. The unbounded horn has no computational shadow (no
 divergent orbit is known); for (ii)-(iv) the warrant is the proof.
-Tier 1: the whole statement at revision cf5c9132f survived an
+Tier 1: the whole statement as of 2026-09-18 survived an
 independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
 graded **PASS** with tier 1 asserted by a separately spawned
@@ -128,7 +128,7 @@ and this card records the tier citing that grade, asserting none of its
 own. Through a defect in the commissioning extraction, since repaired
 (the extraction now ends at the Conventions paragraph), the reviewer's
 frozen extraction also carried this card's Area frame, Standing, Roadmap
-and Research text as it stood at cf5c9132f, including the then-Standing
+and Research text as it stood on 2026-09-18, including the then-Standing
 paragraph's account of an earlier, unretained review; a separately
 spawned fresh-context grader (Claude Fable 5.1) ruled that exposure
 immaterial on a content test filed with the review record, and the
@@ -143,23 +143,23 @@ periodic 2-adic orbits; the (iv) chain by the geometric-series bridge to
 j = 20 and the sup identity on 3006 orbits through 2^200 + 3; statement
 edge cases; the evidence rerun; the planted controls. Its three findings
 are presentational and not load-bearing. The statement field and
-`evidence/main.py` are unchanged since cf5c9132f; `_proof.md` differs
+`evidence/main.py` are unchanged since 2026-09-18; `_proof.md` differs
 from the reviewed text in one sentence: the closing paragraph of (iv)
-was expanded at this filing, after cf5c9132f, to note that infinitely
+was expanded at this filing, after 2026-09-18, to note that infinitely
 many distinct odd values occupy infinitely many distinct indices, so
 the appeal to (i)'s distinctness is not needed (the report's Finding 1,
 confirmed by the grade). This filing also changed this card's `tier:`
 line and its body from **Standing** onward and `evidence/_index.md`
 (its `verify/` link row and `updated:` stamp only), and added the
-`evidence/verify/` pages; the tier attaches to the bytes at cf5c9132f.
+`evidence/verify/` pages; the tier attaches to the bytes of 2026-09-18.
 This standing rests on that graded review and the materiality ruling
 filed with it; no other record is retained under `evidence/verify/`.
 
 ## Roadmap
 
 - [x] Tier 1: an independent fresh-context refutation-charge review of
-  the whole statement at cf5c9132f, graded PASS with tier 1 asserted by
-  a separate grader, is retained under
+  the whole statement as of 2026-09-18, graded PASS with tier 1
+  asserted by a separate grader, is retained under
   `evidence/verify/refutation_review/` with the report, the
   grade, the reviewer's two runnable legs, the grader's spot-check and
   the materiality ruling on the read-set exposure.
@@ -174,7 +174,7 @@ filed with it; no other record is retained under `evidence/verify/`.
   convention as reviewed and substitutes the evidence index: either the
   evidence index says so or the check moves to the page that names -1.
   Any edit to `evidence/main.py` is a new revision that Standing must
-  disclose, since the tier attaches to the bytes at cf5c9132f.
+  disclose, since the tier attaches to the bytes of 2026-09-18.
 - [ ]
   [[research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|lambda_meets_z_plus]]
   (dormant): must the invariant core Lambda of a divergent orbit meet Z+ at all?

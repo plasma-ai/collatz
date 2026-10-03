@@ -1,21 +1,21 @@
 ---
 name: theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/read_set_ruling
-title: L29 refutation-charge review at cf5c9132f — materiality ruling on the read-set exposure
+title: L29 refutation-charge review of 2026-09-18T02:57:59Z — materiality ruling on the read-set exposure
 desc: |
   Materiality ruling on the read-set exposure of the L29 refutation-charge
   review by a separately spawned fresh-context grader (Claude Fable 5.1):
   the exposure pinned by a diff of the frozen extraction against the card
-  at cf5c9132f (Area frame, Standing, Roadmap and Research text carried
-  through a defect in the commissioning extraction), a content test of
-  every attack leg, re-derivation and finding against that text, and an
-  independence check; ruling IMMATERIAL, the acceptance stands.
+  as of 2026-09-18 (Area frame, Standing, Roadmap and Research text
+  carried through a defect in the commissioning extraction), a content
+  test of every attack leg, re-derivation and finding against that text,
+  and an independence check; ruling IMMATERIAL, the acceptance stands.
 tags: []
 sources: []
 created: 2026-09-18T07:05:00Z
 updated: 2026-09-18T07:05:00Z
 ---
 
-# L29 refutation-charge review at cf5c9132f — materiality ruling on the read-set exposure
+# L29 refutation-charge review of 2026-09-18T02:57:59Z — materiality ruling on the read-set exposure
 
 ***
 
@@ -26,19 +26,21 @@ updated: 2026-09-18T07:05:00Z
   from the separate fresh-context grader (Claude Fable 5.1) who graded the report
   PASS. Given only this ruling assignment; read the items below in the order listed
   and nothing else; sent and received nothing; delegated nothing; modified nothing in
-  the worktree; the only git commands run were `git show cf5c9132f:<path>` and
-  `git rev-parse`.
+  the worktree; the only git commands run were `git show` of the paths as they
+  stood on 2026-09-18T02:57:59Z and `git rev-parse`.
 - **Record ruled on:**
   `collatz/theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/`
-  (report, grade, legs), filed at commit `44a692135`; subject revision `cf5c9132f`
-  (both resolve as commit objects). The filed copies were not opened; the ruling is
-  made on the review report and the grade as submitted for filing.
+  (report, grade, legs), filed on 2026-09-18T05:42:56Z; subject as
+  of 2026-09-18T02:57:59Z. The filed copies were not opened; the
+  ruling is made on the review report and the grade as submitted
+  for filing.
 - **Read, in order:** `wiki/verification.md` (whole page) and the Tiers section of
   `wiki/anatomy.md` in the read-only worktree; the frozen `statement.md` the reviewer
   received; the claim card
-  `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md` at
-  `cf5c9132f` via `git show`; the review report; the grade. A `diff` of card lines
-  86–159 against `statement.md` lines 36–109 was run to pin the exposure exactly.
+  `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md` as
+  of 2026-09-18T02:57:59Z via `git show`; the review report; the grade. A
+  `diff` of card lines 86–159 against `statement.md` lines 36–109 was run
+  to pin the exposure exactly.
 - **Question ruled:** whether the excluded card-body text the reviewer received
   through a defect in the commissioning extraction is material to the PASS grade and
   the tier-1 acceptance, under the Independence rules of `wiki/verification.md`
@@ -52,12 +54,12 @@ updated: 2026-09-18T07:05:00Z
 
 **What the extraction carried.** `statement.md` was meant to carry the statement
 field and the Conventions paragraph. Its heading "conventions paragraph(s) from the
-card body" is followed, byte-identically, by card lines 86–159 at `cf5c9132f`: the
-Conventions paragraph (86–90), the Scope paragraph (92–101), the **Area frame**
-paragraph (103–108), the **Standing** paragraph (110–133), the whole **Roadmap**
-section including its "Next" list (135–154), and the **Research** section
-(156–159). It did not carry the frontmatter, the two child-link lines (53–65) or the
-Significance paragraph (69–84).
+card body" is followed, byte-identically, by card lines 86–159 as of
+2026-09-18T02:57:59Z: the Conventions paragraph (86–90), the Scope paragraph
+(92–101), the **Area frame** paragraph (103–108), the **Standing** paragraph
+(110–133), the whole **Roadmap** section including its "Next" list (135–154),
+and the **Research** section (156–159). It did not carry the frontmatter, the
+two child-link lines (53–65) or the Significance paragraph (69–84).
 
 **Classification.** Scope is mathematical context needed to judge the claim (its
 inputs; that it asserts nothing about the existence of a divergent orbit; the
@@ -192,10 +194,10 @@ narrative softening the charge)?
   the exposed text. Own.
 - **(c)2 — reverse inclusion `Λ ⊆ C(Λ)`.** The Standing text names "the reverse
   inclusion of (iii)" as a step the earlier review re-derived. The step is also named in
-  the allowed material: the proof summary at `cf5c9132f` reads "(iii) by the
-  subsequence characterization of omega-limit sets with a compactness pull-back for
-  the reverse inclusion", and it is the one non-trivial inclusion in the clause. Not
-  attributable to the exposure.
+  the allowed material: the proof summary as of 2026-09-18T02:57:59Z reads
+  "(iii) by the subsequence characterization of omega-limit sets with a
+  compactness pull-back for the reverse inclusion", and it is the one
+  non-trivial inclusion in the clause. Not attributable to the exposure.
 - **(c)3 and (d) — the index-escape step of (iv) against the clause header
   "divergence not needed".** The Standing text names "the index-escape step of (iv)" as
   cleanly re-derived by the earlier review. The reviewer attacked exactly this step —
@@ -300,14 +302,14 @@ extraction is used again; this ruling does not cure it for any other claim.
 > **Independence fact: read-set exposure.** Through a defect in the commissioning
 > extraction, the frozen `statement.md` the reviewer received carried, beyond the
 > statement field and the Conventions and Scope paragraphs, the card body's Area
-> frame, Standing, Roadmap and Research text as it stood at `cf5c9132f`, including the
+> frame, Standing, Roadmap and Research text as it stood on 2026-09-18T02:57:59Z, including the
 > Standing paragraph's account of an earlier, unretained review of this claim and the
 > Roadmap's notes on the `lambda_meets_z_plus` door. The reviewer disclosed reading the
 > Standing paragraph (report part (b) "Verifier quotations are claims", Finding 3 and
 > Limitations) without naming it as excluded material; the grade compared the
 > extraction to the card and applied a content test without naming the exposure. A
 > separately spawned fresh-context grader (Claude Fable 5.1), given only the law pages,
-> the extraction, the card at `cf5c9132f`, the report and the grade, ruled the exposure
+> the extraction, the card as of 2026-09-18T02:57:59Z, the report and the grade, ruled the exposure
 > immaterial: no verdict-bearing content of the report could only have come from the
 > exposed text; the three attack legs whose routes overlap the earlier review's
 > described legs (the branch-continuity audit in A2, the Lambda-exactness check on
@@ -324,7 +326,7 @@ tier-1 acceptance):
 
 > Through a defect in the commissioning extraction, the reviewer's frozen extraction
 > also carried this card's Area frame, Standing, Roadmap and Research text as it stood
-> at `cf5c9132f`, including the then-Standing paragraph's account of an earlier,
+> on 2026-09-18T02:57:59Z, including the then-Standing paragraph's account of an earlier,
 > unretained review; a separately spawned fresh-context grader (Claude Fable 5.1) ruled
 > that exposure immaterial on a content test filed with the review record, and the
 > acceptance stands.

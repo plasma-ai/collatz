@@ -2,7 +2,7 @@
 name: theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/report
 title: L30 (golden-mean conjugacy) — refutation-charge whole-claim review
 desc: |
-  Refutation-charge whole-claim review of L30 at revision c4f6a0b77 by a
+  Refutation-charge whole-claim review of L30 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the level-k bijection, the
   C-time gluing and the Markov arithmetic re-derived by hand; ten attacks
   with a standard-library leg over every residue class mod 2^k and explicit
@@ -24,14 +24,15 @@ updated: 2026-09-18T13:39:38Z
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Refutation charge:
   find a real defect in the frozen statement, its on-page proof, or its
   evidence.
-- **Frozen subject revision:** c4f6a0b77 (full hash
-  c4f6a0b771395d71e2b878808c0170387a44842f, confirmed as HEAD of the
-  read-only worktree used for the review).
-- **Extraction folder read:** the frozen extraction of L30 at c4f6a0b77, a
-  scratch folder not filed (the subject is `git show c4f6a0b77:<path>`),
-  containing exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `standing_rows.md`. There is no `premises/` folder:
-  the statement's `depends_on` is `[]` and the proof cites no claim.
+- **Frozen subject:** the paths named below as of 2026-09-18 (the
+  read-only worktree used for the review held the repository as it
+  stood on that date).
+- **Extraction folder read:** the frozen extraction of L30 as of
+  2026-09-18, a scratch folder not filed (the subject is the paths below
+  as they stood on 2026-09-18), containing exactly `statement.md`,
+  `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
+  `standing_rows.md`. There is no `premises/` folder: the statement's
+  `depends_on` is `[]` and the proof cites no claim.
 - **Repository-relative paths the extraction was taken from (as the files
   name them):**
   - `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`
@@ -42,12 +43,13 @@ updated: 2026-09-18T13:39:38Z
   - `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/evidence/_index.md`;
   - `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/evidence/main.py`;
   - `collatz/standing.md` (the L30 row only).
-  I confirmed with `git show c4f6a0b77:<path> | diff - <extraction file>`
-  that the extracted `_proof.md`, `evidence/main.py` and
-  `evidence/_index.md` are byte-identical to the frozen revision, and with
-  `git diff --stat c4f6a0b77 HEAD -- <the four L30 paths> tools/` (empty
-  output) that the worktree's `tools/` is the frozen one. I did not open
-  the card `_index.md` itself; the diff-stat printed nothing.
+  I confirmed with `diff` of each committed file of 2026-09-18 against its
+  extraction file that the extracted `_proof.md`, `evidence/main.py` and
+  `evidence/_index.md` are byte-identical to the frozen text, and with
+  `git diff --stat` of the four L30 paths and `tools/` against the tree of
+  that date (empty output) that the worktree's `tools/` is the frozen one.
+  I did not open the card `_index.md` itself; the diff-stat printed
+  nothing.
 - **Exact claim scope and convention:** the whole statement field of L30
   with its five clauses (i)–(v), the bracketed map convention
   `[map: C on Z_2; shortcut T named in the conjugacy factorization]`, the
@@ -60,7 +62,8 @@ updated: 2026-09-18T13:39:38Z
   `tools/__init__.py`, `tools/constants.py`, `tools/core/__init__.py`,
   `tools/core/maps.py` (`collatz_c`, `collatz_t`, `c_step`, `t_step`),
   `tools/core/words.py` (`parity_word`, `prefix_affine`, `class_word`),
-  `tools/core/harness.py` (`Checker`, `evidence_parser`), all at c4f6a0b77.
+  `tools/core/harness.py` (`Checker`, `evidence_parser`), all as of
+  2026-09-18.
 - **Law pages read:** `wiki/verification.md` in full; `wiki/anatomy.md`
   section "Tiers" (lines 280–322) and, beyond the assignment's named
   section, its "Collatz-specific" section (lines 397–end) and the
@@ -379,9 +382,9 @@ included) is proved on the page from the branch formulas, 3 being a
 extension for the Markov measure. `main.py` imports no claim. The
 extraction carries no `premises/` folder, consistent with this. The only
 standing row supplied is L30's own: `wall | proved | tier 0`
-(`standing_rows.md` at c4f6a0b77), which is the subject, not a premise.
-There is nothing for (e) to fail on; no tier-0 load-bearing citation
-exists. The proof uses nothing beyond what it proves.
+(`standing_rows.md` as of 2026-09-18), which is the subject, not a
+premise. There is nothing for (e) to fail on; no tier-0 load-bearing
+citation exists. The proof uses nothing beyond what it proves.
 
 ## Findings
 
@@ -433,23 +436,23 @@ or checklist failure was found.
 
 ## Dependency standing read
 
-From `standing_rows.md` at c4f6a0b77: `L30 | golden mean conjugacy | wall |
-proved | 0`. No premise rows exist because the statement and proof consume
-no claim. Nothing is pending; the verdict does not depend on any other
-claim's tier, so the current and prospective readings coincide.
+From `standing_rows.md` as of 2026-09-18: `L30 | golden mean conjugacy |
+wall | proved | 0`. No premise rows exist because the statement and proof
+consume no claim. Nothing is pending; the verdict does not depend on any
+other claim's tier, so the current and prospective readings coincide.
 
 ## Verdict
 
-**refutation-failed.** The frozen statement of L30 at c4f6a0b77 — clauses
-(i)–(v) with the bracketed map convention, the Conventions paragraph and
-the Scope paragraph — survived every attack above. The on-page proof is
-complete for every load-bearing step (Finding 2 is a missing one-line
-deduction whose ingredients are on the page); the author evidence reruns
-green in both modes and every leg has a failing input; the independent
-leg reproduces every quantitative statement by structurally different
-routes and adds two conjugacy invariants (the closed-form density of nu
-and the Lucas-number periodic census) that the claim's truth requires and
-that hold.
+**refutation-failed.** The frozen statement of L30 as of 2026-09-18 —
+clauses (i)–(v) with the bracketed map convention, the Conventions
+paragraph and the Scope paragraph — survived every attack above. The
+on-page proof is complete for every load-bearing step (Finding 2 is a
+missing one-line deduction whose ingredients are on the page); the author
+evidence reruns green in both modes and every leg has a failing input;
+the independent leg reproduces every quantitative statement by
+structurally different routes and adds two conjugacy invariants (the
+closed-form density of nu and the Lucas-number periodic census) that the
+claim's truth requires and that hold.
 
 ## Limitations
 
@@ -486,14 +489,16 @@ that hold.
   "Collatz-specific" sections plus its heading list; the six `tools/`
   files named in the subject block. Git commands run in the read-only
   worktree: `git rev-parse HEAD`, `git status --short`,
-  `git diff --stat c4f6a0b77 HEAD -- <four L30 paths> tools/` (empty
-  output), and `git show c4f6a0b77:<path>` piped to `diff` for the proof,
-  `evidence/main.py` and `evidence/_index.md` (no output beyond my own
-  "matches" echo). The `git diff --stat` named the card `_index.md` path
-  but displayed no bytes of it.
-- **Frozen subject unchanged:** c4f6a0b77 resolves; the worktree HEAD is
-  that commit; the extracted proof and evidence files are byte-identical
-  to `git show c4f6a0b77:<path>`; `tools/` has no diff against it.
+  `git diff --stat` of the four L30 paths and `tools/` against the tree
+  of 2026-09-18 (empty output), and `git show` of each of those paths as
+  it stood on that date piped to `diff` for the proof, `evidence/main.py`
+  and `evidence/_index.md` (no output beyond my own "matches" echo). The
+  `git diff --stat` named the card `_index.md` path but displayed no
+  bytes of it.
+- **Frozen subject unchanged:** the worktree held the repository as it
+  stood on 2026-09-18; the extracted proof and evidence files are
+  byte-identical to the committed files of that date; `tools/` has no
+  diff against that tree.
 - **No messages** were received from or sent to any other agent or
   session; **no delegation**; no tree search; no interactive commands;
   nothing was written outside

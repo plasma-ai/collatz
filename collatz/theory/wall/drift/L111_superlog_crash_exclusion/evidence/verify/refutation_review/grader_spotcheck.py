@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grader spot-checks for the L111 review (subject frozen at 4b32b39b7).
+"""Grader spot-checks for the L111 review (subject frozen on 2026-09-18).
 
 Standard library only. Independent of both the author harness and the
 reviewer's script: different route for the display (high-precision

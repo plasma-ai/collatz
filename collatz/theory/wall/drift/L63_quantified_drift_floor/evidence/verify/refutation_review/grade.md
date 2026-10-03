@@ -2,8 +2,8 @@
 name: theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/grade
 title: 'Grade: L63 (quantified drift floor), refutation-charge whole-claim review'
 desc: |
-  Grade of the L63 refutation-charge whole-claim review at subject revision
-  c4f6a0b77 by a separately spawned fresh-context session (Claude Fable
+  Grade of the L63 refutation-charge whole-claim review as of 2026-09-18 by
+  a separately spawned fresh-context session (Claude Fable
   5.1): contract and independence checks with the content test, extraction
   fidelity against the frozen revision, the grader's own exact-arithmetic
   spot-check, reruns of the author evidence, the reviewer's code and the
@@ -22,9 +22,9 @@ updated: 2026-09-18T13:45:00Z
 Grader: separately spawned fresh-context session, Claude Fable 5.1. Distinct
 from the author and from the reviewer; received only the grading assignment;
 delegated nothing; received no messages during grading. As the non-blind
-grader I read, beyond the report and the frozen subject, the L63 card body at
-c4f6a0b77 (Standing, Adversarial standing, Roadmap) and the L31, L29, L44 and
-L10 ledger rows, to make the verifier-quotation check and to resolve the
+grader I read, beyond the report and the frozen subject, the L63 card body as
+of 2026-09-18 (Standing, Adversarial standing, Roadmap) and the L31, L29, L44
+and L10 ledger rows, to make the verifier-quotation check and to resolve the
 reviewer's Limitations 1-3.
 
 - **Report graded:** "L63 (quantified drift floor): refutation-charge
@@ -35,8 +35,8 @@ reviewer's Limitations 1-3.
   grading time; filed flat in that folder): `independent.py`,
   `residue_fix.py`, `planted_a.py`, `planted_b.py`, `planted_a.py.log`,
   `planted_b.py.log`.
-- **Subject:** revision c4f6a0b77 (a read-only worktree at that revision,
-  HEAD c4f6a0b771395d71e2b878808c0170387a44842f, clean), paths
+- **Subject:** as of 2026-09-18 (a read-only worktree that held the
+  repository as it stood on that date, clean), paths
   `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md`
   (statement field, Conventions and Scope paragraphs),
   `collatz/theory/wall/drift/L63_quantified_drift_floor/_proof.md`,
@@ -45,11 +45,11 @@ reviewer's Limitations 1-3.
   and row L63 of `collatz/standing.md`. `depends_on` is empty; no premise
   statement fields or premise standing rows exist.
 - **Extraction fidelity:** I diffed the extraction's `_proof.md`,
-  `evidence/_index.md` and `evidence/main.py` against
-  `git show c4f6a0b77:<path>` (identical) and the extracted statement field
+  `evidence/_index.md` and `evidence/main.py` against the committed files
+  of 2026-09-18 (identical) and the extracted statement field
   against the frozen front matter (identical); the Conventions and Scope
-  paragraphs match the card body at c4f6a0b77. The reviewer read the frozen
-  subject.
+  paragraphs match the card body as of 2026-09-18. The reviewer read the
+  frozen subject.
 - **Grader's own checks:** `grader_spot.py`, filed in the folder named
   above (`python3 grader_spot.py`, about 42 s; exact `Fraction` arithmetic for
   every inequality the claim states, floats only for the two classical
@@ -80,7 +80,7 @@ Every required part is present under an identifiable heading:
 - (e) Dependencies: the empty `depends_on` derived from the frozen bytes; the
   four mentions (L44, L29, L31, L10) classified as terminology, re-derived
   aside, derivation target, and informative, none consumed; standing row
-  read at c4f6a0b77.
+  read as of 2026-09-18.
 - Numbered findings (four), verdict written in full (refutation-failed),
   Limitations (seven), Independence facts.
 
@@ -118,10 +118,11 @@ load-bearing steps re-derived, plus the witnesses of the two substantive
 findings:
 
 - **Author evidence rerun** from the frozen worktree with
-  `PYTHONPATH=<worktree>` (`<worktree>` the read-only worktree at c4f6a0b77):
-  `python3 main.py --quick` gives `ALL CHECKS PASS (30 checks)`, exit 0,
-  0.16 s; `python3 main.py` gives `ALL CHECKS PASS (41 checks)`, exit 0,
-  1.24 s. Both match the report and the index's stated timings.
+  `PYTHONPATH=<worktree>` (`<worktree>` the read-only worktree of the
+  repository as it stood on 2026-09-18): `python3 main.py --quick` gives
+  `ALL CHECKS PASS (30 checks)`, exit 0, 0.16 s; `python3 main.py` gives
+  `ALL CHECKS PASS (41 checks)`, exit 0, 1.24 s. Both match the report and
+  the index's stated timings.
 - **Reviewer code rerun:** `independent.py` reproduces the report's numbers
   (max `P/C = 1`, min headline margin 0.2123, min (iii) slack 0.1185,
   equality `k` set `{1, 3}`, `p = 196` crossing, mirror equality set
@@ -176,12 +177,13 @@ is false, no load-bearing step is unproved, and no checklist mode is present.
 
 ## 4. Reviewer's limitations resolved by the grader
 
-- **Limitation 2 (L31):** L31's statement at c4f6a0b77, clause (iii)(c),
-  reads "a divergent orbit has liminf alpha_k >= log 2 / log 6" for the
-  charter map C with `alpha_k = a(k)/k` the C-side odd density. L63 (iii)
-  yields `liminf k_p/p >= alpha` on every positive orbit with no repeated
-  value, which contains the divergent orbits (L29 (i)). The phrase
-  "refining the liminf edge (L31 terrain) and deriving it" is accurate.
+- **Limitation 2 (L31):** L31's statement as of 2026-09-18, clause
+  (iii)(c), reads "a divergent orbit has liminf alpha_k >= log 2 / log 6"
+  for the charter map C with `alpha_k = a(k)/k` the C-side odd density.
+  L63 (iii) yields `liminf k_p/p >= alpha` on every positive orbit with
+  no repeated value, which contains the divergent orbits (L29 (i)). The
+  phrase "refining the liminf edge (L31 terrain) and deriving it" is
+  accurate.
 - **Limitation 1 (L44, L29, L10):** L44 defines `D`, `M` and `alpha` with the
   same conventions (`alpha = log 2/log 6`, `M = 3^k/2^e`); L29 (i) states the
   bounded-iff-eventually-periodic dichotomy with pairwise distinct values on
@@ -207,7 +209,7 @@ its verdict refutation-failed is warranted by the checks above.
 
 This is a refutation-charge whole-claim review with verdict
 refutation-failed and grade PASS. Under the tier law, this PASS is the tier-1
-acceptance of L63 as stated at c4f6a0b77 (statement field with its
+acceptance of L63 as stated on 2026-09-18 (statement field with its
 Conventions and Scope paragraphs, proof, and evidence). L63 has no Lean
 declaration (empty `lean` field), so tier 2 is not in question and no
 clean-checkout Lean gate condition applies.
@@ -218,7 +220,7 @@ Conditions for the acceptance to be relied on at filing:
    `collatz/theory/wall/drift/L63_quantified_drift_floor/evidence/verify/`
    with the report, this grade, and the reviewer's code and transcripts
    (`independent.py`, `residue_fix.py`, `planted_a.py`, `planted_b.py`, the
-   two `.log` files), identifying the subject by revision c4f6a0b77 and the
+   two `.log` files), identifying the subject by date (2026-09-18) and the
    paths above. The record's index states that `independent.py` exits 1 as
    run because of the reviewer's own mis-stated residue conjecture (its
    `mod 2^{2m+1}` line), that every check of the claim's own sentences in it
@@ -240,8 +242,8 @@ Conditions for the acceptance to be relied on at filing:
    confirms that the live `depends_on` is still empty.
 5. If the author adopts Finding 1's wording repair (adding "on windows with
    distinct odd values" or "on divergent orbits" to the last sentence of
-   (v)), the card's standing line must say that the reviewed text at
-   c4f6a0b77 differs from the current text at that sentence; the acceptance
-   is of the frozen text. Findings 2-4 are harness-coverage and wording
-   improvements the author may make separately; none changes the reviewed
-   mathematics.
+   (v)), the card's standing line must say that the reviewed text as of
+   2026-09-18 differs from the current text at that sentence; the
+   acceptance is of the frozen text. Findings 2-4 are harness-coverage and
+   wording improvements the author may make separately; none changes the
+   reviewed mathematics.

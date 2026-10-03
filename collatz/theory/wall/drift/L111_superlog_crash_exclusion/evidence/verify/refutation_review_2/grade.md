@@ -1,10 +1,10 @@
 ---
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/grade
-title: 'Grade: L111 (super-logarithmic crash exclusion), refutation-charge review at 715492558'
+title: 'Grade: L111 (super-logarithmic crash exclusion), refutation-charge review of 2026-09-18T23:06:10Z'
 desc: |
-  Grade of the L111 refutation-charge whole-claim review at subject
-  revision 715492558 by a separately spawned fresh-context session (Claude
-  Fable 5.1): contract and independence checks, the grader's own
+  Grade of the L111 refutation-charge whole-claim review as of
+  2026-09-18T23:06:10Z by a separately spawned fresh-context session
+  (Claude Fable 5.1): contract and independence checks, the grader's own
   re-derivation of (i)-(iv) and the fence, a third-route check of display
   (i) in the log domain, reruns of the author evidence, the reviewer's legs
   and the seven planted controls, and a ruling on the decorative-leg
@@ -15,7 +15,7 @@ created: 2026-09-19T01:35:00Z
 updated: 2026-09-19T01:35:00Z
 ---
 
-# Grade: L111 (super-logarithmic crash exclusion), refutation-charge review at 715492558
+# Grade: L111 (super-logarithmic crash exclusion), refutation-charge review of 2026-09-18T23:06:10Z
 
 ***
 
@@ -35,10 +35,9 @@ record, as the contract assigns those checks to the grader.
   path maintenance the record page discloses; reviewer: fresh-context
   session, Claude Fable 5.1; verdict
   **refutation-failed**; fifteen attacks; eight findings, none load-bearing).
-- Subject: revision `715492558` (`7154925586b017329fe7fa3012c1be9f63845c3d`),
-  checked out read-only in a worktree of that revision
-  (`git rev-parse HEAD` confirmed; working tree clean). Repository-relative
-  paths:
+- Subject: the paths below as of 2026-09-18T23:06:10Z, checked out read-only in
+  a worktree that held the repository as it stood on that date (working tree
+  clean). Repository-relative paths:
   `collatz/theory/wall/drift/L111_superlog_crash_exclusion/_index.md`
   (`statement:` field, `depends_on: [L63]`, body paragraphs **Conventions.** and
   **Fence.**), `.../_proof.md`, `.../evidence/_index.md` (standard cut),
@@ -48,9 +47,9 @@ record, as the contract assigns those checks to the grader.
 - Extraction checked against the frozen bytes: `_proof.md` and
   `evidence/main.py` are byte-identical to the worktree (`diff` empty); the
   statement field, the Conventions and Fence paragraphs, the L63 statement
-  field and the L63 standing row in the extraction match the worktree text at
-  715492558 line for line. The sizes the report records (3056, 3341, 1697,
-  4586, 2492, 155 bytes) match the extraction files.
+  field and the L63 standing row in the extraction match the worktree text as
+  of 2026-09-18T23:06:10Z line for line. The sizes the report records (3056,
+  3341, 1697, 4586, 2492, 155 bytes) match the extraction files.
 - Grader's own check program, retained beside this grade:
   `grader_spotcheck.py` in this record folder
   (`python3 grader_spotcheck.py`, about 26 s, exit 0, `FAILS: none`).
@@ -71,9 +70,9 @@ exactly, and a third-route check by the grader found no cut at which display
 Every required part is present and identifiable:
 
 - **Subject block** (report lines 5-70): reviewer role and independence facts
-  (fresh-context session, model disclosed); frozen revision `715492558` with
-  its full id and how it resolves; each extracted file with its
-  repository-relative source path; the exact claim scope and convention
+  (fresh-context session, model disclosed); the frozen subject as of
+  2026-09-18T23:06:10Z and how the worktree held it; each extracted file with
+  its repository-relative source path; the exact claim scope and convention
   (charter map C, C-side counts, D_p, D_p(w), the exact constant
   1/(6 log 6)); the reviewer's code location and rerun lines, and the author
   evidence rerun line with interpreter versions.
@@ -110,15 +109,16 @@ work folders by scratch path; Condition 2 covers their retention.
 
 - The report's disclosures: read only the six extraction files,
   `wiki/verification.md`, `wiki/anatomy.md` 'Tiers', and the shared `tools/`
-  package files at 715492558 (needed because the statement says the shared
-  package fixes the map and the evidence imports `Checker` and
+  package files as of 2026-09-18T23:06:10Z (needed because the statement says
+  the shared package fixes the map and the evidence imports `Checker` and
   `evidence_parser`); did not read the card beyond the extracted fields, any
   other card, research page, `evidence/verify/` folder, review or grade, the
   live ledger, or the main checkout; ran no tree search; sent and received no
   messages; delegated nothing. The assignment supplied the L29 statement field
   marked undeclared, which the report discloses.
 - Grader's check of the `tools/` reads: `grep -rn 'L111\|L63\|L29\|superlog\|drift floor' tools/`
-  returns nothing at 715492558; the package carries no claim-specific content.
+  returns nothing as of 2026-09-18T23:06:10Z; the package carries no
+  claim-specific content.
 - Content test: nothing in the report could only have come from excluded
   material. The unbounded-offset threshold word of Attack 11 uses a
   sqrt(ln p) offset, as does the card's Standing witness, but the report's
@@ -179,11 +179,11 @@ grader's words, against the frozen statement of L63:
 Computations:
 
 - **Author evidence rerun** from the frozen worktree with `PYTHONPATH` set
-  to that worktree's root (the repository root at 715492558), Python
-  3.13.12: `--quick` exits 0 with `ALL CHECKS PASS (12 checks)`; full exits 0
-  with `ALL CHECKS PASS (18 checks)`. The program computes everything on each
-  run; the index's description of legs 1-4 and of what is not machine-checked
-  matches the code.
+  to that worktree's root (the repository root as of 2026-09-18T23:06:10Z),
+  Python 3.13.12: `--quick` exits 0 with `ALL CHECKS PASS (12 checks)`; full
+  exits 0 with `ALL CHECKS PASS (18 checks)`. The program computes everything
+  on each run; the index's description of legs 1-4 and of what is not
+  machine-checked matches the code.
 - **Reviewer's scripts rerun**: `attack_display.py` (5.6 s, exit 0) reproduces
   1,834,637 distinct-value cuts for n_0 <= 20000 with no failure, the display
   failing after a value repeat on all 20,000 orbits, the tightest k_p >= 1
@@ -220,12 +220,12 @@ Computations:
   (4/3)^6 k exactly for k <= 2000, so Finding 4's threshold b >= 1.78 is
   right.
 - **Card standing text** (grader's check under "Verifier quotations are
-  claims"): the card's characterization of the earlier record at 4b32b39b7
-  (verdict refutation-failed, six findings, grade PASS, tier 1 conditional on
-  the fence repair, not adopted on the card) matches
-  `evidence/verify/refutation_review/report.md` and `grade.md` at
-  715492558. The present review is the fresh blind review of the repaired
-  statement that the card's Roadmap calls for.
+  claims"): the card's characterization of the earlier record of
+  2026-09-18T14:25:53Z (verdict refutation-failed, six findings, grade PASS,
+  tier 1 conditional on the fence repair, not adopted on the card) matches
+  `evidence/verify/refutation_review/report.md` and `grade.md` as of
+  2026-09-18T23:06:10Z. The present review is the fresh blind review of the
+  repaired statement that the card's Roadmap calls for.
 
 Ruling on Finding 1 (evidence leg 3, "k_p <= p at every cut", has no
 failing input from the ride generator): the finding is correct and is filed
@@ -246,11 +246,12 @@ with tier-1 L63 and makes no sentence false under any standard base.
 
 | Premise | Status | Tier | Standing mark | Where read |
 | --- | --- | --- | --- | --- |
-| L63 | proved | 1 | none | `collatz/standing.md` at 715492558 (line 76) |
-| L63 | proved | 1 | none | `collatz/standing.md` at the main checkout HEAD 0a8196263 |
+| L63 | proved | 1 | none | `collatz/standing.md` as of 2026-09-18T23:06:10Z (line 76) |
+| L63 | proved | 1 | none | `collatz/standing.md` in the main checkout as it stood on 2026-09-19 |
 
-`git diff 715492558 0a8196263 -- collatz/theory/wall/drift/L63_quantified_drift_floor collatz/theory/wall/drift/L111_superlog_crash_exclusion collatz/standing.md`
-is empty: the subject and its premise are unchanged at the current main HEAD.
+The L63 folder, the L111 folder and `collatz/standing.md` are identical in
+the trees as they stood on 2026-09-18T23:06:10Z and on 2026-09-19: the
+subject and its premise were unchanged at the then-current main HEAD.
 Part (e) is satisfied under both the frozen and the live reading. L29 is not
 consumed (ruling above); it reads proved, tier 1, no stale mark regardless.
 
@@ -259,19 +260,20 @@ consumed (ruling above); it reads proved, tier 1, no stale mark regardless.
 **Tier 1.** Under `wiki/verification.md` 'Independence and the assignment'
 and 'Grading and claim standing', a PASS grade on a refutation-charge
 whole-claim review whose verdict is **refutation-failed** is the tier-1
-acceptance. This grade is that acceptance for the frozen statement of L111 at
-715492558: the `statement:` field in its bounded-offset fence form, the
-Conventions and Fence paragraphs, `_proof.md`, `evidence/_index.md` and
-`evidence/main.py` as read. The card records tier 1 citing this grade and the
-report, names the reviewer and grader by role and model, and asserts no tier
-of its own. Tier 2 is not asserted and not in question: L111 names no Lean
-declaration.
+acceptance. This grade is that acceptance for the frozen statement of L111 as
+of 2026-09-18T23:06:10Z: the `statement:` field in its bounded-offset fence
+form, the Conventions and Fence paragraphs, `_proof.md`, `evidence/_index.md`
+and `evidence/main.py` as read. The card records tier 1 citing this grade and
+the report, names the reviewer and grader by role and model, and asserts no
+tier of its own. Tier 2 is not asserted and not in question: L111 names no
+Lean declaration.
 
 ## Conditions
 
 1. **Dependency at filing.** L63 must still read proved, tier 1, with no
    `standing: stale` mark in the live ledger when the record is filed. It does
-   at 715492558 and at 0a8196263; re-read the row if HEAD has moved.
+   as of 2026-09-18T23:06:10Z and as of 2026-09-19; re-read the row if HEAD
+   has moved.
 2. **Durable record.** File under the claim's `evidence/verify/` (a folder
    named for the subject revision, as the existing
    `refutation_review/` is): the report, this grade, the reviewer's

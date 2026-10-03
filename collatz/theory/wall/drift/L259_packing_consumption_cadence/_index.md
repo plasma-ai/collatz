@@ -158,7 +158,7 @@ identity and the path-cap kills at their explicit p*, the band exclusion at
 M* = 2 and every M in [2, 60], the two-marks-ahead not-fired sweep with its
 asymptotic margin, the decade comparison including the K* = 2 firing, the
 g-brackets, and the division-of-labor legs. The whole statement survived an
-independent fresh-context refutation-charge review at revision `4b32b39b7`
+independent fresh-context refutation-charge review as of 2026-09-18
 (reviewer: fresh-context session, Claude Fable 5.1; verdict
 **refutation-failed**), graded **PASS** with tier 1 asserted by a
 separately spawned fresh-context grader (Claude Fable 5.1), distinct from
@@ -166,7 +166,7 @@ author and reviewer; the record -- report, grade, the reviewer's leg and
 twelve planted controls with their transcripts, and the grader's spot-check
 with its output -- is retained under
 [[theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency rows read; this card
 records the tier citing that grade (`grade.md`) and the report
 (`report.md`) and asserts none of its own. The review re-derived the ledger
@@ -206,31 +206,31 @@ to exactly 226 so 326/100 > g(6) is true (Finding 7, low); the 703
 exhibit's span > 100 relies on including j = 0 (Finding 8, observation).
 The acceptance applies to the statement field with its Conventions and
 Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stand at `4b32b39b7`, which are the current
-text: `git diff 4b32b39b7` on this folder shows only this card's tier line,
-`updated:` stamp and body (Standing and Roadmap), the `verify/` row and
-`updated:` stamp in `evidence/_index.md`, and the added `evidence/verify/`
-record; when any finding's repair is made (the grade's fourth condition
-names adding p >= 1, extending the two-ahead scan to M = 60 and replacing
-< 245 by <= 226), it is an edit to a reviewed byte disclosed here.
-Dependency reading: L63 proved, tier 1, no `standing: stale` mark at
-`4b32b39b7` and in the live ledger at this filing, the reading the grade's
-second condition requires; L63 was accepted first, on its own record at
-`evidence/verify/refutation_review/` filed at the landing whose
-tip is `4b32b39b7`, and L259 second, at this landing; L63 consumes nothing,
-so there is no cycle. An accepted review is read at its filing, and a grade
-written conditional on a premise's tier is governed by its condition: the
-condition is met at this filing; should L63 later fall to tier 0 for want
-of a retained record, this acceptance stays in force and this card
-discloses L63's live standing; should L63 be refuted or return to open,
-this claim becomes stale under the standing rules. L29 (distinct values on
-a divergent orbit) and L92 (the telescoping identity) are cited as terrain
-and are not in `depends_on`: the direction of L29 used is the hypothesis
-clause L63(ii) itself names, and the L92 identity is re-derived in one line
-in the proof and again by the reviewer and the grader; neither is
-load-bearing, as the grade resolved, and `depends_on` is unchanged. An
+`evidence/main.py` as they stood on 2026-09-18, which are the current
+text: since that date this folder has changed only in this card's tier
+line, `updated:` stamp and body (Standing and Roadmap), the `verify/` row
+and `updated:` stamp in `evidence/_index.md`, and the added
+`evidence/verify/` record; when any finding's repair is made (the grade's
+fourth condition names adding p >= 1, extending the two-ahead scan to M =
+60 and replacing < 245 by <= 226), it is an edit to a reviewed byte
+disclosed here. Dependency reading: L63 proved, tier 1, no
+`standing: stale` mark as of 2026-09-18 and in the live ledger at this
+filing, the reading the grade's second condition requires; L63 was accepted
+first, on its own record at `evidence/verify/refutation_review/` filed at
+the landing of 2026-09-18, and L259 second, at this landing; L63 consumes
+nothing, so there is no cycle. An accepted review is read at its filing,
+and a grade written conditional on a premise's tier is governed by its
+condition: the condition is met at this filing; should L63 later fall to
+tier 0 for want of a retained record, this acceptance stays in force and
+this card discloses L63's live standing; should L63 be refuted or return to
+open, this claim becomes stale under the standing rules. L29 (distinct
+values on a divergent orbit) and L92 (the telescoping identity) are cited
+as terrain and are not in `depends_on`: the direction of L29 used is the
+hypothesis clause L63(ii) itself names, and the L92 identity is re-derived
+in one line in the proof and again by the reviewer and the grader; neither
+is load-bearing, as the grade resolved, and `depends_on` is unchanged. An
 earlier fresh-context refutation review described on this card through
-`4b32b39b7` -- re-deriving the telescoping and 6x identities by hand,
+2026-09-18 -- re-deriving the telescoping and 6x identities by hand,
 auditing the enclosure direction at every consumption site, re-running the
 evidence with two risk-direction mutations caught, and pressing three
 attack legs (a blind schedule and ledger re-derivation, a kill audit with a

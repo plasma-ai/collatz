@@ -2,7 +2,7 @@
 name: theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/report
 title: 'L259 (packing consumption cadence): refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L259 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L259 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): all five clauses re-derived --
   the reciprocal-R ledger in sum and product form on five rides, the
   path-cap kills two-sidedly in exact arithmetic, the band exclusion by
@@ -25,8 +25,8 @@ updated: 2026-09-18T21:05:00Z
   context; not the author and no part of the author's working context; read
   only the frozen extraction folder, the shared package `tools/` and the two
   law pages named below; received no messages; delegated nothing.
-- Frozen subject revision: `4b32b39b7` (full `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`,
-  the HEAD of the read-only review worktree at that revision, which resolves).
+- Frozen subject: the paths named below as of 2026-09-18 (the read-only review
+  worktree held the repository as it stood on that date).
 - Extraction folder: a frozen extraction folder in scratch outside the
   repository, not filed; its files are named below.
 - Repository-relative paths the extraction was taken from, as the files name
@@ -61,10 +61,11 @@ updated: 2026-09-18T21:05:00Z
 - Author evidence rerun (verbatim line from the assignment, run from the
   extraction's `evidence/`):
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py --quick`,
-  with `<worktree>` the read-only review worktree at `4b32b39b7`
-  -> exit 0, `ALL CHECKS PASS (20 checks)`, 0.2 s. Full mode (omit `--quick`)
-  -> exit 0, `ALL CHECKS PASS (25 checks)`, 0.4 s. Interpreter: Python 3.13.12
-  with `typer 0.27.0` installed; with `typer`/`shellingham` blocked, `import
+  with `<worktree>` the read-only review worktree of the repository as it
+  stood on 2026-09-18 -> exit 0, `ALL CHECKS PASS (20 checks)`, 0.2 s. Full
+  mode (omit `--quick`) -> exit 0, `ALL CHECKS PASS (25 checks)`, 0.4 s.
+  Interpreter: Python 3.13.12 with `typer 0.27.0` installed; with
+  `typer`/`shellingham` blocked, `import
   tools` fails with `ModuleNotFoundError: No module named 'typer'` (the
   program itself imports only the standard library plus `tools`).
 
@@ -73,7 +74,7 @@ updated: 2026-09-18T21:05:00Z
 Fresh context; the only material read is listed above. The frozen subject is
 the extraction; the commit resolves in the worktree. I did not open the
 worktree copies of the card, proof or evidence, so I did not myself confirm
-that the extraction bytes equal the committed files at `4b32b39b7` (see
+that the extraction bytes equal the committed files as of 2026-09-18 (see
 Limitations). No excluded communication reached me; the only inputs were the
 assignment text and the files named. No search of the tree was run beyond
 locating `Checker`, `evidence_parser` and the Syracuse map inside `tools/`.
@@ -345,8 +346,8 @@ No finding is load-bearing; none refutes a sentence of the frozen statement.
 
 - **L63** (consumed, load-bearing: clause (ii), the packing cap `P_p <= C(k_p)`,
   `E_p <= 1/2 + (1/6) log k_p` for `k_p >= 1` under pairwise distinct odd-step
-  values). Standing row at `4b32b39b7` in `standing_rows.md`: `proved`, tier 1,
-  no stale mark. The proof uses exactly this clause with `k_p = p`, plus the
+  values). Standing row as of 2026-09-18 in `standing_rows.md`: `proved`, tier
+  1, no stale mark. The proof uses exactly this clause with `k_p = p`, plus the
   definitional identity of the product (which I re-derived), and nothing from
   (i), (iii), (iv), (v). Satisfies (e).
 - **L29** (undeclared proof-cited row; not in `depends_on`). Used for
@@ -378,8 +379,8 @@ statement.
 - `statement.md` carries `depends_on` but no status or tier line, although the
   assignment describes it as carrying them; the card's tier is outside my
   subject in any case.
-- I did not compare the extraction bytes to the committed files at
-  `4b32b39b7` (that would require opening the card in the worktree, which the
+- I did not compare the extraction bytes to the committed files as of
+  2026-09-18 (that would require opening the card in the worktree, which the
   read set forbids); the subject is the extraction as supplied.
 - The repository-relative paths of the L29 and L92 cards are not given in the
   extraction.

@@ -1,8 +1,8 @@
 ---
 name: theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L63 at subject
-  revision c4f6a0b77: the reviewer's report (verdict refutation-failed on
+  Independent refutation-charge whole-claim review of L63 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed on
   the whole statement; four findings, none load-bearing) and the separate
   grader's grade (PASS; the tier-1 acceptance), both by fresh-context
   sessions identified by role and model, with the reviewer's two programs
@@ -11,15 +11,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-09-18T14:16:56Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review
 
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/_index|..]]
 
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/grade|grade]]: Grade of the L63 refutation-charge whole-claim review at subject revision
-c4f6a0b77 by a separately spawned fresh-context session (Claude Fable
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/grade|grade]]: Grade of the L63 refutation-charge whole-claim review as of 2026-09-18 by
+a separately spawned fresh-context session (Claude Fable
 5.1): contract and independence checks with the content test, extraction
 fidelity against the frozen revision, the grader's own exact-arithmetic
 spot-check, reruns of the author evidence, the reviewer's code and the
@@ -42,7 +42,7 @@ asserted with filing conditions.
 
 [[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/planted_b.py.log|planted_b.py.log]]: ...
 
-[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L63 at revision c4f6a0b77 by a
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L63 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): all five clauses re-derived --
 the identity by the additive integer route, the packing cap and its
 headline constant in their own units for every k and every start
@@ -56,23 +56,22 @@ findings, none load-bearing.
 
 ***
 
-**Subject.** L63 at revision `c4f6a0b77`
-(`c4f6a0b771395d71e2b878808c0170387a44842f`), read from a frozen extraction
+**Subject.** L63 as of 2026-09-18, read from a frozen extraction
 of these paths: the `statement:` field of
 `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md` with the
 card's Conventions and Scope paragraphs (the reviewer read nothing else of
 the card), `_proof.md`, `evidence/_index.md` and `evidence/main.py`; the L63
-row of `collatz/standing.md` at `c4f6a0b77`; no premise file, `depends_on`
+row of `collatz/standing.md` as of 2026-09-18; no premise file, `depends_on`
 being empty. Also read, in a read-only worktree at that revision:
 `wiki/verification.md`, the Tiers section of `wiki/anatomy.md`, and, of the
 shared package, `tools/__init__.py`, `tools/core/harness.py` and
 `tools/core/maps.py`. The grader diffed the extraction's `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` against
-`git show c4f6a0b77:<path>` (identical) and the extracted statement field
-against the frozen front matter (identical), and checked the Conventions and
-Scope paragraphs against the card body at `c4f6a0b77`. The extraction is not
-retained, the subject being `git show c4f6a0b77:<path>`. No
-`evidence/verify/` existed at that revision.
+`evidence/_index.md` and `evidence/main.py` against the committed files of
+2026-09-18 (identical) and the extracted statement field against the frozen
+front matter (identical), and checked the Conventions and Scope paragraphs
+against the card body as of 2026-09-18. The extraction is not retained; the
+subject is the named paths as they stood on 2026-09-18. No
+`evidence/verify/` existed on that date.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran ten attacks and returned **refutation-failed** on the
@@ -154,7 +153,7 @@ verifier-quotation check on the card's Standing and Adversarial standing
 text, and graded the report **PASS**, the verdict **refutation-failed**
 warranted: the tier-1 acceptance of the whole statement, applying to the
 statement field with its Conventions and Scope paragraphs, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` as they stand at `c4f6a0b77`,
+`evidence/_index.md` and `evidence/main.py` as they stood on 2026-09-18,
 under the five filing conditions listed in the grade (record filed with the
 named files and this statement about `independent.py`'s exit code; the
 machine-local `sys.path` insertion replaced as visible mechanical path
@@ -172,13 +171,13 @@ nothing else (the card body, every other card, every research page, every
 subject unchanged for the duration. No excluded communication or search
 exposure was disclosed, the grader found none evident, and no materiality
 ruling was needed. The grader disclosed reading, as the non-blind grader,
-the L63 card body at `c4f6a0b77` (Standing, Adversarial standing, Roadmap)
-and the L31, L29, L44 and L10 ledger rows, for the verifier-quotation check
-and to resolve the reviewer's limitations. Reviewer and grader are
-identified by role and model only.
+the L63 card body as of 2026-09-18 (Standing, Adversarial standing,
+Roadmap) and the L31, L29, L44 and L10 ledger rows, for the
+verifier-quotation check and to resolve the reviewer's limitations.
+Reviewer and grader are identified by role and model only.
 
 **Dependency rows.** The report read the L63 row of `collatz/standing.md`
-at `c4f6a0b77`: proved, tier 0, no stale mark (the subject's own row).
+as of 2026-09-18: proved, tier 0, no stale mark (the subject's own row).
 `depends_on` is empty and no ledger row is consumed as a premise: from the
 frozen bytes the four mentions are L44 (the identity M_p = 6^{D_p},
 checked in one line; terminology), L29 (a positive orbit that repeats a
@@ -197,18 +196,18 @@ under the standing rules.
 
 **Reviewed bytes.** The `statement:` field with the card's Conventions and
 Scope paragraphs, `_proof.md`, `evidence/_index.md` and `evidence/main.py`
-are the reviewed bytes: `git diff c4f6a0b77 HEAD -- <folder>` was empty
-before this filing, `c4f6a0b77` being the tip. This filing changes the
+are the reviewed bytes: before this filing the folder was unchanged since
+2026-09-18, the filing building on that day's tree. This filing changes the
 card's `tier:` line, `updated:` stamp and body (Standing and Roadmap), adds
 the `evidence/verify/` pages and this folder, and adds the generated
 `verify/` index row and a new `updated:` stamp to `evidence/_index.md`; no
 mathematical text changed, and the statement field, the Conventions and
 Scope paragraphs, `_proof.md`, the prose of `evidence/_index.md` and
-`evidence/main.py` are byte-identical to `c4f6a0b77`. None of the four
-findings' wording or harness suggestions is applied here; each is an edit
-to a reviewed byte and, when made, is disclosed on the card's standing
-line, the acceptance being of the frozen text (the grade's fifth
-condition).
+`evidence/main.py` are byte-identical to their text of 2026-09-18, and
+still so on 2026-10-03. None of the four findings' wording or harness
+suggestions is applied here; each is an edit to a reviewed byte and, when
+made, is disclosed on the card's standing line, the acceptance being of the
+frozen text (the grade's fifth condition).
 
 **Legs.** `independent.py` is the reviewer's exact-arithmetic leg (it
 imports `collatz_c` and `c_step` from the shared `tools` package, placing
@@ -229,7 +228,7 @@ is realized iff n = 1 (mod 4^m), checked for m <= 7, and the first 42
 symbols of the orbit of 2^25 + 1 are (100)^12 101 000, so it rides (100)^12
 and not (100)^13; it prints three lines and exits 0. `planted_a.py` and
 `planted_b.py` are the two planted controls, each a copy of the author's
-`evidence/main.py` at `c4f6a0b77` with the constant of one leg changed:
+`evidence/main.py` as of 2026-09-18 with the constant of one leg changed:
 `planted_a.py` weakens the headline constant from 1/2 to 1/4 (lines 128 and
 131: the headline check becomes P_p^12 <= e^3 k_p^2 and the (iii)
 certificate 3^{12k} n_0^{12} k^2 e^3 >= 2^{12e}) and is the control the
@@ -283,7 +282,7 @@ filed beyond `grade.md` and `grader_spot.py`.
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement with its Conventions and Scope paragraphs, the
-proof and the author evidence as written at `c4f6a0b77`, under the full
+proof and the author evidence as written on 2026-09-18, under the full
 report contract: restatement of all five clauses, a checklist with every
 mode and pattern given a verdict, three re-derived weakest steps (the cap,
 the log chain, the linear-decay exclusion), the strongest attack (the
@@ -304,7 +303,7 @@ in reach: no Lean declaration exists for L63.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own
-heading. Inside the report's Subject block, the frozen-revision item names
+heading. Inside the report's Subject block, the frozen-subject item names
 the review worktree neutrally instead of by a path outside the repository;
 the extraction folder is described ("a frozen extraction folder in scratch
 outside the repository, not filed") instead of located; the code-location
@@ -314,27 +313,27 @@ and describes the filed import (the repository root resolved from the
 file's own location) where the reviewer's text said the file inserted the
 worktree on `sys.path`; the author-evidence rerun item writes the review
 worktree as `<worktree>` in the rerun line and adds one line glossing
-`<worktree>` as the read-only worktree at `c4f6a0b77`; and the last
-Independence-facts bullet names the review worktree, the repository's main
-checkout and the reviewer's scratch folder neutrally. In the report's attack
-6, one line break that split the hyphenated word "non-eventually-periodic"
-(read by the wiki lint as a dangling hyphen) moved so the word sits on one
-line, whitespace only. Inside the grade, the
-Report graded item names `report.md` in this folder and places the `work/`
-location at grading time; the Subject item names the review worktree
-neutrally; the Grader's own checks item names `grader_spot.py` as filed
-here in place of its scratch path; the Author evidence rerun item writes
-`PYTHONPATH=<worktree>` with the same gloss; and the second filing condition
-says "the machine-local path of the review worktree" in place of that path.
-In `independent.py` and `residue_fix.py` the one `sys.path` insertion of
-the review worktree's machine-local path is replaced by the repository root
-resolved from the file's own location with `pathlib` (each file gains
-`import pathlib`); no other line changed, no mathematical check changed,
-and `independent.py` still exits 1 on its residue line (the grade's first
-and second conditions). `grader_spot.py` is filed unchanged. The
-machine-local paths removed carried a home-directory user name and a scratch
-prefix; no other name of a person, seat, session or harness was present to
-remove. These edits were made at filing by an integrator who is neither the
-reviewer nor the grader, after the grade was written. The report's counts,
-findings, verdict and the grade's conditions are unchanged. Reviewer and
-grader are identified by role and model only.
+`<worktree>` as the read-only worktree of the repository as it stood on
+2026-09-18; and the last Independence-facts bullet names the review
+worktree, the repository's main checkout and the reviewer's scratch folder
+neutrally. In the report's attack 6, one line break that split the
+hyphenated word "non-eventually-periodic" (read by the wiki lint as a
+dangling hyphen) moved so the word sits on one line, whitespace only. Inside
+the grade, the Report graded item names `report.md` in this folder and
+places the `work/` location at grading time; the Subject item names the
+review worktree neutrally; the Grader's own checks item names
+`grader_spot.py` as filed here in place of its scratch path; the Author
+evidence rerun item writes `PYTHONPATH=<worktree>` with the same gloss; and
+the second filing condition says "the machine-local path of the review
+worktree" in place of that path. In `independent.py` and `residue_fix.py`
+the one `sys.path` insertion of the review worktree's machine-local path is
+replaced by the repository root resolved from the file's own location with
+`pathlib` (each file gains `import pathlib`); no other line changed, no
+mathematical check changed, and `independent.py` still exits 1 on its
+residue line (the grade's first and second conditions). `grader_spot.py` is
+filed unchanged. The machine-local paths removed carried a home-directory
+user name and a scratch prefix; no other name of a person, seat, session or
+harness was present to remove. These edits were made at filing by an
+integrator who is neither the reviewer nor the grader, after the grade was
+written. The report's counts, findings, verdict and the grade's conditions
+are unchanged. Reviewer and grader are identified by role and model only.

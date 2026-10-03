@@ -2,7 +2,7 @@
 name: theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/report
 title: 'Review report: L289 (exact Mahler data), refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L289 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L289 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): the parity and C-step closed
   forms, the cylinder generating function and valuation-bound induction,
   the operator band and the two-branch transforms re-derived by hand and
@@ -23,11 +23,11 @@ updated: 2026-09-18T21:07:25Z
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Not the author, not
   a collaborator; no prior contact with L289 or its consumers.
-- **Frozen subject revision:** `4b32b39b7` (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`).
+- **Frozen subject:** the paths named below as of 2026-09-18.
 - **Extraction folder read:** a frozen extraction folder in scratch (not
-  filed; the subject is `git show 4b32b39b7:<path>`), holding exactly
-  `statement.md`, `_proof.md`, `evidence/_index.md`, `evidence/main.py`,
-  `premises/L30_statement.md`, `standing_rows.md`.
+  filed; the subject is the paths below as they stood on 2026-09-18),
+  holding exactly `statement.md`, `_proof.md`, `evidence/_index.md`,
+  `evidence/main.py`, `premises/L30_statement.md`, `standing_rows.md`.
 - **Repository-relative paths the extraction was taken from** (as the files
   name themselves): `collatz/theory/wall/foundations/L289_exact_mahler_data/`
   `_index.md` (statement field with its Conventions and Scope paragraphs, given
@@ -35,12 +35,13 @@ updated: 2026-09-18T21:07:25Z
   `evidence/_index.md`, `evidence/main.py`; premise
   `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`
   (statement field only, given as `premises/L30_statement.md`; not opened);
-  `collatz/standing.md` rows at `4b32b39b7` (given as `standing_rows.md`).
+  `collatz/standing.md` rows as of 2026-09-18 (given as `standing_rows.md`).
 - **Frozen-subject check:** `_proof.md`, `evidence/main.py` and
-  `evidence/_index.md` in the extraction are byte-identical to
-  `git show 4b32b39b7:<path>` (compared with `cmp -s`, no content printed).
-  Both card paths resolve at `4b32b39b7`. The read-only review worktree is
-  at `4b32b39b7` with a clean status.
+  `evidence/_index.md` in the extraction are byte-identical to the
+  committed files of 2026-09-18 (compared with `cmp -s`, no content
+  printed). Both card paths resolve as of 2026-09-18. The read-only review
+  worktree held the repository as it stood on that date with a clean
+  status.
 - **Also read (allowed law and shared code):** `wiki/verification.md` (whole),
   `wiki/anatomy.md` section "Tiers", and in `tools/`: `__init__.py`,
   `core/harness.py` (`Checker`, `evidence_parser`), `core/dyadic.py` (`v2`),
@@ -66,8 +67,9 @@ updated: 2026-09-18T21:07:25Z
   script touches the extraction or the worktree.
 - **Author evidence rerun:** from the extraction's `evidence/` folder,
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py --quick`
-  (`<worktree>` the read-only review worktree at `4b32b39b7`, whose `tools/`
-  the program imports; the same program is committed at
+  (`<worktree>` the read-only review worktree of the repository as it stood
+  on 2026-09-18, whose `tools/` the program imports; the same program is
+  committed at
   `collatz/theory/wall/foundations/L289_exact_mahler_data/evidence/main.py`)
   exited 0 with `ALL CHECKS PASS (18 checks)` in 0.24 s; without `--quick`
   it exited 0 with `ALL CHECKS PASS (24 checks)` in 0.43 s.
@@ -437,7 +439,7 @@ a qualifier.
 
 Cited premise: **L30** (golden mean conjugacy), consumed only for "C is
 continuous on Z_2" (setting sentence and (i), first clause). Standing read from
-`standing_rows.md` at `4b32b39b7`: **status proved, tier 1, no stale mark.**
+`standing_rows.md` as of 2026-09-18: **status proved, tier 1, no stale mark.**
 Requirement (tier >= 1, not stale) satisfied on the frozen reading. The proof
 uses no more than L30's statement states, and re-derives the consumed fact
 inline, so L289's validity would survive even a demotion of L30. Mahler's and
@@ -470,8 +472,8 @@ gloss as a strict clause, the correct disposition is a wording repair (K >= 1;
 ## Limitations
 
 - The live claim ledger and live standing table at verdict filing were outside
-  my read set; the dependency reading is the frozen `standing_rows.md` at
-  `4b32b39b7`.
+  my read set; the dependency reading is the frozen `standing_rows.md` as of
+  2026-09-18.
 - The consumer named in the Scope paragraph (L290, "level-blindness kill") was
   not read; I take the Scope's statement that downstream uses only the lower
   bound as given and did not check what L290 actually consumes.
@@ -487,7 +489,8 @@ gloss as a strict clause, the correct disposition is a wording repair (K >= 1;
 - The `statement.md` in the extraction is a preparer-assembled file (statement
   field plus two card-body paragraphs); I could not byte-compare it to the
   commit without opening the card, which the assignment forbids. The proof and
-  evidence files were byte-compared and are identical to `4b32b39b7`.
+  evidence files were byte-compared and are identical to their text of
+  2026-09-18.
 - Reviewer code lived in scratch at review time, not in `evidence/verify/`;
   filing it durably is the integrator's step.
 
@@ -497,5 +500,5 @@ Fresh context; role and model only (fresh-context session, Claude Fable 5.1).
 Read only the extraction folder, `tools/` and the two law pages named above; no
 card, research page, review, grade or `evidence/verify/` folder; no tree
 search. No messages received from or sent to any other agent; no delegation.
-The frozen commit resolves and the proof and evidence bytes read are those at
-`4b32b39b7`. No excluded communication or search exposure occurred.
+The proof and evidence bytes read are those of 2026-09-18. No excluded
+communication or search exposure occurred.

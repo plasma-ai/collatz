@@ -145,12 +145,12 @@ with the repeated-value negative control and the ride-of-3 equality case
 every (iv) certificate as an exact integer or rational comparison including
 the base-balance identity computed from the orbit itself, and the 5x+1
 mirror identity. The whole statement survived an independent fresh-context
-refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
+refutation-charge review as of 2026-09-18 (reviewer: fresh-context
 session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
 by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
 from author and reviewer; the record is retained under
 [[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, and the dependency row read. The review
 re-derived all five clauses -- the span identity (i) by telescoping,
 checked integer-cleared on 8000 random spans of 400 random orbits; the
@@ -189,9 +189,9 @@ proves (Finding 7, note). The grade's PASS is the tier-1 acceptance: this
 card cites the grade (`grade.md`) and the report (`report.md`) and asserts
 no tier of its own. It applies to the statement field with its Conventions
 and Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
-`evidence/main.py` as they stand at `4b32b39b7`, which are the current
+`evidence/main.py` as they stood on 2026-09-18, which are the current
 text: none of the findings' wording, docstring or harness suggestions is
-applied, and `git diff 4b32b39b7` on this folder shows only this card's
+applied, and since that date this folder has changed only in this card's
 tier line, `updated:` stamp and body (Standing and Roadmap), the `verify/`
 row and `updated:` stamp in `evidence/_index.md`, and the added
 `evidence/verify/` record; when any finding's repair is made, it is an edit
@@ -210,7 +210,7 @@ One statement-vs-proof note stands: the stated log shape
 log P_S <= 1/2 + (1/6) log k_S is a benign weakening of the proof's sharper
 log(k_S - 1) form -- the statement is the committed claim and the slack
 direction is safe. An earlier fresh-context review described on this card
-through `4b32b39b7` -- re-deriving the five clauses, re-running the
+through 2026-09-18 -- re-deriving the five clauses, re-running the
 evidence with two mutations caught, and pressing three attack legs
 including an equality-seam leg on the ledger display -- left no retained
 record and conferred no tier. No Lean declaration exists for this claim, so

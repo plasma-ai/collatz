@@ -139,11 +139,12 @@ the standing is unchanged.
 **Dependency standing.** The whole-statement report's dependency check
 (`evidence/verify/report.md`, part (e)) read the four consumed premises
 L16, L30, L146 and L147 at tier 1 with no stale mark at verdict filing.
-L16, L146 and L147 read tier 0 in the live ledger (L16 since 5155ab64
-lowered it, L146 and L147 since a9fa24a6a did), each for want of a
-retained record of its own; each stays `proved` with no stale mark.  L30,
-lowered by 5155ab64 for the same want, has since returned to tier 1 on the
-refutation review filed under its `evidence/verify/`.
+L16, L146 and L147 read tier 0 in the live ledger (L16 since it was
+lowered on 2026-09-17, L146 and L147 since they were lowered on
+2026-09-18), each for want of a retained record of its own; each stays
+`proved` with no stale mark. L30, lowered on 2026-09-17 for the same want,
+has since returned to tier 1 on the refutation review filed under its
+`evidence/verify/`.
 
 ## Roadmap
 

@@ -2,9 +2,9 @@
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted
 desc: |
   The five planted controls of the L111 review: copies of the frozen
-  evidence/main.py at 4b32b39b7, each with one line changed (the e^3 lower
-  bound 20 raised to 21, the ride of 27 extended past 1 to a repeated odd
-  value, the n_0^6 factor dropped from the certified form, the k_p = 0
+  evidence/main.py as of 2026-09-18, each with one line changed (the e^3
+  lower bound 20 raised to 21, the ride of 27 extended past 1 to a repeated
+  odd value, the n_0^6 factor dropped from the certified form, the k_p = 0
   branch tightened to n_0 >= 2^{e+1}, the p factor dropped from the
   certified form); the first four exit 1 in quick mode, each failing exactly
   its leg, and the fifth passes all 12 checks, the report's Finding 5.
@@ -32,11 +32,13 @@ updated: 2026-09-18T21:00:00Z
 
 The five planted controls of the report's attack 10, filed as the mutated
 copies the reviewer ran: each `c<n>_<leg>.py` is the frozen `evidence/main.py`
-at `4b32b39b7` with one line changed, and
-`git show 4b32b39b7:collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py | diff - c<n>_<leg>.py`
-shows exactly that line. The copies carry the frozen program's own docstring,
-which describes the unmutated checks. Each copy imports `tools` from the
-repository root, as the evidence does. From the repository root:
+of 2026-09-18 with one line changed, and
+`diff collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py c<n>_<leg>.py`
+shows exactly that line (the committed `evidence/main.py` is byte-identical to
+its text of that date, checked on 2026-10-03). The copies carry the frozen
+program's own docstring, which describes the unmutated checks. Each copy
+imports `tools` from the repository root, as the evidence does. From the
+repository root:
 
 ```sh
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/planted/c1_lb21.py --quick

@@ -2,8 +2,8 @@
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/grade
 title: 'Grade of the L111 (super-logarithmic crash exclusion) refutation-charge review'
 desc: |
-  Grade of the L111 refutation-charge whole-claim review at subject
-  revision 4b32b39b7 by a separately spawned fresh-context session:
+  Grade of the L111 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session:
   contract and independence checks with the content test, the grader's own
   re-derivation of the fence constant and of the certified form, an
   independent recomputation of the reviewer's fence witness, reruns of the
@@ -28,10 +28,9 @@ and from the reviewer; spawned separately with only this assignment.
   finding against the (iv) fence sentence, five low findings), with the
   reviewer's `independent_checks.py` beside it and its five planted copies
   under `planted/`.
-- **Subject:** L111 (super-logarithmic crash exclusion) frozen at revision
-  `4b32b39b7` (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a
-  read-only worktree whose HEAD resolves to that commit with a clean status.
-  Repository-relative paths:
+- **Subject:** L111 (super-logarithmic crash exclusion) frozen on
+  2026-09-18T14:25:53Z, read from a read-only worktree that held the repository
+  as it stood on that date with a clean status. Repository-relative paths:
   `collatz/theory/wall/drift/L111_superlog_crash_exclusion/_index.md` (the
   `statement:` field and the body's Conventions paragraph),
   `collatz/theory/wall/drift/L111_superlog_crash_exclusion/_proof.md`,
@@ -52,8 +51,8 @@ and from the reviewer; spawned separately with only this assignment.
   tier 2 is not in question.
 - **Law read by the grader:** `wiki/verification.md` (Independence and the
   assignment; Report contract; Grading and claim standing; Audit checklist;
-  Collatz-specific) and `wiki/anatomy.md` (Claims; Tiers), both at
-  `4b32b39b7`.
+  Collatz-specific) and `wiki/anatomy.md` (Claims; Tiers), both as of
+  2026-09-18T14:25:53Z.
 - **Grader's own code:** `grader_spotcheck.py` beside this grade
   (standard library only; `python3 grader_spotcheck.py`, exit 0 iff all checks
   pass, about 30 s). It evaluates the real display in 80-digit Decimal and
@@ -151,16 +150,16 @@ bookkeeping or sixth-power bug cannot affect both routes the same way.
   `evidence/verify/` (L111 has none), the premise statement fields, and the
   standing rows. The `tools/` files are required inputs of the evidence.
 - **Content test.** Nothing in the report could only have come from excluded
-  material. The card's Standing paragraph at `4b32b39b7` (excluded) describes
-  an earlier unrecorded review whose attack routes were Beatty families with
-  gamma < alpha, at-threshold "floor-rider absorption" and a 2-adic
-  minimal-realizer lifting leg. The report's attacks -- the identity-route
-  reproduction, the five planted controls, and a fence witness built as the
-  floor of a real profile with a sqrt(log) offset -- follow none of those
-  routes; the fence witness in fact goes past what the earlier review is said
-  to have checked (bounded offsets) rather than repeating it. The refutation
-  charge was pressed to a real finding against the statement, so the strength
-  of the charge did not follow any encouragement.
+  material. The card's Standing paragraph as of 2026-09-18T14:25:53Z
+  (excluded) describes an earlier unrecorded review whose attack routes were
+  Beatty families with gamma < alpha, at-threshold "floor-rider absorption"
+  and a 2-adic minimal-realizer lifting leg. The report's attacks -- the
+  identity-route reproduction, the five planted controls, and a fence witness
+  built as the floor of a real profile with a sqrt(log) offset -- follow none
+  of those routes; the fence witness in fact goes past what the earlier
+  review is said to have checked (bounded offsets) rather than repeating it.
+  The refutation charge was pressed to a real finding against the statement,
+  so the strength of the charge did not follow any encouragement.
 - **Delegation and messages.** The report records no delegation, no messages
   sent or received, no excluded communication or search exposure; the
   reviewer's writes were confined to the scratch review folder, and the
@@ -312,8 +311,8 @@ should be softened at filing (Condition 5).
 
 ## (4) Dependencies
 
-Read at `4b32b39b7` in the frozen worktree and in the live checkout at
-`13fd3be16`: L63 proved, tier 1, no
+Read as of 2026-09-18T14:25:53Z in the frozen worktree and in the live checkout
+of the repository as it stood on 2026-09-18T19:46:23Z: L63 proved, tier 1, no
 `standing: stale` mark, `updated: 2026-09-18T13:45:00Z` in both; the L63 row of
 `collatz/standing.md` is identical in both. L63 is the only load-bearing
 premise, consumed through its statement's clauses (i), (ii) with the
@@ -335,12 +334,12 @@ route), and its verdict is warranted by the grader's own derivations and
 reruns. The one real defect is a scope disclaimer's over-broad negative, in
 the safe direction, whose correct form the review itself verified.
 
-Verifier quotations on the card at `4b32b39b7` (checked by the grader, since
-the reviewer's subject excludes them): the Standing paragraph describes an
-earlier fresh-context review of which "no record ... is retained under
-`evidence/verify/`, so it confers no tier" -- an honest characterization that
-warrants nothing and is contradicted by nothing here. It must not be conflated
-with this record at filing (Condition 3).
+Verifier quotations on the card as of 2026-09-18T14:25:53Z (checked by the
+grader, since the reviewer's subject excludes them): the Standing paragraph
+describes an earlier fresh-context review of which "no record ... is retained
+under `evidence/verify/`, so it confers no tier" -- an honest characterization
+that warrants nothing and is contradicted by nothing here. It must not be
+conflated with this record at filing (Condition 3).
 
 ## Conditions
 
@@ -359,17 +358,17 @@ with this record at filing (Condition 3).
    liminf exactly -1/(6 log 6) from this bound alone" to the same
    bounded-offset scope, with the reviewed mathematics of (i)-(iii) and the
    (iv) extension unchanged. The card's Standing paragraph states that the
-   statement field and `_proof.md` differ from the reviewed text at
-   `4b32b39b7` by exactly this precision repair, names the witness (the
-   golden-mean word k_p = floor(alpha p - T log(p + 10) - sqrt(log(p + 10)) +
-   2), liminf exactly the threshold, excluded by (i) for every n_0), and says
-   the universal reading of the reviewed sentence is false. If the statement is
-   left as reviewed instead, file the report and this grade with the verdict
-   recorded but without the tier-1 mark, and say in Standing that the fence's
-   universal reading is false with the retained witness and that the tier
-   waits on the repair. The body's Fence paragraph and the `desc:` line
-   ("no exclusion at equality") are outside the reviewed subject; reconcile
-   them to the same scope in the same change.
+   statement field and `_proof.md` differ from the reviewed text as of
+   2026-09-18T14:25:53Z by exactly this precision repair, names the witness
+   (the golden-mean word k_p = floor(alpha p - T log(p + 10) - sqrt(log(p +
+   10)) + 2), liminf exactly the threshold, excluded by (i) for every n_0), and
+   says the universal reading of the reviewed sentence is false. If the
+   statement is left as reviewed instead, file the report and this grade with
+   the verdict recorded but without the tier-1 mark, and say in Standing that
+   the fence's universal reading is false with the retained witness and that
+   the tier waits on the repair. The body's Fence paragraph and the `desc:`
+   line ("no exclusion at equality") are outside the reviewed subject;
+   reconcile them to the same scope in the same change.
 2. **Retention at filing.** Retain under the card's `evidence/verify/` (one
    folder, named by the subject revision as the corpus's other records are):
    the report, this grade, the reviewer's `independent_checks.py` and the five
@@ -377,8 +376,8 @@ with this record at filing (Condition 3).
    with rerun instructions rewritten to repository-relative paths (the report's
    rerun lines point at scratch folders and a worktree `PYTHONPATH`). A
    scratch-only copy does not satisfy the recomputation requirement. Records
-   identify the subject by revision `4b32b39b7` and paths, with no names of
-   people, seats, sessions or harnesses.
+   identify the subject by date (2026-09-18T14:25:53Z) and paths, with no names
+   of people, seats, sessions or harnesses.
 3. **Card reconciliation.** The card records tier 1 citing this grade, names
    reviewer and grader by role and model (fresh-context reviewer, Claude Fable
    5.1; separately spawned fresh-context grader, Claude Fable 5.1), asserts no
@@ -387,9 +386,9 @@ with this record at filing (Condition 3).
    current Standing paragraph is not this record and confers nothing; keep the
    two distinct or drop the earlier description.
 4. **Dependency standing at filing.** If the live ledger has moved past
-   `13fd3be16`, re-read the L63 row of `collatz/standing.md`; the tier-1
-   acceptance stands only while L63 is proved at tier at least 1 without a
-   `standing: stale` mark. Nothing else is consumed.
+   2026-09-18T19:46:23Z, re-read the L63 row of `collatz/standing.md`; the
+   tier-1 acceptance stands only while L63 is proved at tier at least 1
+   without a `standing: stale` mark. Nothing else is consumed.
 5. **Recommended, not required.** State the determinism direction in the
    proof's (iv) in one clause instead of the L29 pointer (Finding 3); add
    "c > 0" to the "-c p" example (Finding 4); soften the reviewer code's

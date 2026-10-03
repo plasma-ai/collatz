@@ -2,13 +2,13 @@
 name: theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/grade
 title: 'L31 grade'
 desc: |
-  Grade of the L31 refutation-charge whole-claim review at subject revision
-  4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-  5.1): contract and independence checks with the content test, the grader's
-  own re-derivation of the floor, the window and the empirical-measure
-  packaging, reruns of the author evidence and the reviewer's leg, its own
-  reproduction of Findings 1 and 2; grade PASS, tier 1 asserted conditional
-  on L29 and L30 at tier at least 1 at filing.
+  Grade of the L31 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+  Fable 5.1): contract and independence checks with the content test, the
+  grader's own re-derivation of the floor, the window and the
+  empirical-measure packaging, reruns of the author evidence and the
+  reviewer's leg, its own reproduction of Findings 1 and 2; grade PASS, tier
+  1 asserted conditional on L29 and L30 at tier at least 1 at filing.
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
@@ -29,11 +29,10 @@ other review or grade was opened).
 
 ## Subject and report
 
-- Subject: revision 4b32b39b7 (full hash
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495), read in a read-only
-  worktree of that revision, which
-  resolves to that commit with a clean status before and after grading.
-  Repository-relative paths of the frozen subject:
+- Subject: the paths below as of 2026-09-18T14:25:53Z, read in a read-only
+  worktree that held the repository as it stood on that date, with a clean
+  status before and after grading. Repository-relative paths of the frozen
+  subject:
   `collatz/theory/wall/foundations/L31_divergent_boundary_conditions/_index.md`
   (statement field, Conventions and Scope paragraphs only),
   `.../L31_divergent_boundary_conditions/_proof.md`,
@@ -43,7 +42,7 @@ other review or grade was opened).
   `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md`
   and
   `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`;
-  the L29 and L30 rows of `collatz/standing.md` at 4b32b39b7.
+  the L29 and L30 rows of `collatz/standing.md` as of 2026-09-18T14:25:53Z.
 - Report graded:
   `collatz/theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/report.md`
   (the reviewer's report as filed beside this grade; refutation-charge
@@ -52,9 +51,9 @@ other review or grade was opened).
 - Extraction integrity: the extraction's `statement.md` statement
   section, Conventions paragraph and Scope paragraph, `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, and both premise statement
-  files are byte-identical to the corresponding fields and files at
-  4b32b39b7 (checked by `git show 4b32b39b7:<path>` and `diff`). The
-  reviewer read the frozen bytes.
+  files are byte-identical to the corresponding fields and files as of
+  2026-09-18T14:25:53Z (checked with `diff` against the committed
+  files of that date). The reviewer read the frozen bytes.
 
 ## Grade
 
@@ -120,7 +119,8 @@ L30, matching `depends_on` and the extraction. No omitted consumed row.
   excluded material.
 - No delegation, no messages received, worktree unchanged, extraction
   unchanged: disclosed and consistent with the grader's own
-  observations (clean status at 4b32b39b7; no bytecode written).
+  observations (clean status as of 2026-09-18T14:25:53Z; no bytecode
+  written).
 
 Independence is satisfied.
 
@@ -168,7 +168,8 @@ Re-derived, not taken on trust:
    = v_2(n_k); (v)(b) via L29(iv), stated there for any positive orbit;
    (vi) the 5n+1 floor 8 < 10 and the 3n-1 sign reversal.
 
-Reruns by the grader (all from committed bytes at 4b32b39b7, with
+Reruns by the grader (all from committed bytes of
+2026-09-18T14:25:53Z, with
 `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree>`):
 
 - Author evidence `evidence/main.py --quick`: exit 0, 7 checks, 0.6 s
@@ -214,31 +215,32 @@ and reruns.
 
 L29: status proved, tier 1, no stale mark. L30: status proved, tier 1,
 no stale mark. Both readings hold in the frozen ledger and standing
-table at 4b32b39b7 and in the live `collatz/lemmas.md` and
-`collatz/standing.md` of the main checkout at commit 13fd3be16 at the
-time of grading. The integrator re-confirms at filing.
+table as of 2026-09-18T14:25:53Z and in the live `collatz/lemmas.md`
+and `collatz/standing.md` of the main checkout as it stood on
+2026-09-18T19:46:23Z at the time of grading. The integrator
+re-confirms at filing.
 
 ## Tier assertion
 
 Under the tier law and the verification contract, a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed
 is the tier-1 acceptance. **This PASS is the tier-1 acceptance for L31
-at revision 4b32b39b7.** The card records tier 1 citing this grade and
-the report by role; it asserts no tier of its own. Tier 2 is not in
+as of 2026-09-18T14:25:53Z.** The card records tier 1 citing this grade
+and the report by role; it asserts no tier of its own. Tier 2 is not in
 question (no Lean declaration is involved).
 
 ## Conditions
 
 1. Dependency standing: L29 and L30 must still stand at tier >= 1 with
-   no stale mark in the live ledger at filing (they do at commit
-   13fd3be16).
+   no stale mark in the live ledger at filing (they did in the main
+   checkout as it stood on 2026-09-18T19:46:23Z).
 2. Durable record: file the report and the reviewer's independent leg
    (`work/independent_leg.py`) under the claim's `evidence/verify/`,
-   identifying the subject by revision 4b32b39b7 and repository-relative
-   paths. The filed copies must replace the machine-local scratch and
-   worktree paths in the report with repository-relative paths (corpus
-   convention 8), and keep the reviewer and grader identified by role and
-   model only.
+   identifying the subject by date (2026-09-18T14:25:53Z) and
+   repository-relative paths. The filed copies must replace the
+   machine-local scratch and worktree paths in the report with
+   repository-relative paths (corpus convention 8), and keep the reviewer
+   and grader identified by role and model only.
 3. Finding 2: reconcile the descriptor "the two known positive 3n-1
    cycles" on the card's Standing text. Either leave the frozen
    statement and disclose the miscount there, or repair the wording (for

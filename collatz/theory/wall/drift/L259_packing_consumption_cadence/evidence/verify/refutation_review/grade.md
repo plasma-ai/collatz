@@ -2,13 +2,14 @@
 name: theory/wall/drift/L259_packing_consumption_cadence/evidence/verify/refutation_review/grade
 title: 'Grade: L259 (packing consumption cadence), refutation-charge whole-claim review'
 desc: |
-  Grade of the L259 refutation-charge whole-claim review at revision
-  4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-  5.1): contract and independence checks with the content test, extraction
-  fidelity against the frozen revision, the grader's own spot-check by a
-  third route, reruns of the author evidence, the reviewer's code and the
-  planted controls, and the standing of L63, L29 and L92; grade PASS,
-  verdict refutation-failed warranted, tier 1 asserted with four conditions.
+  Grade of the L259 refutation-charge whole-claim review as of
+  2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+  Fable 5.1): contract and independence checks with the content test,
+  extraction fidelity against the frozen revision, the grader's own
+  spot-check by a third route, reruns of the author evidence, the reviewer's
+  code and the planted controls, and the standing of L63, L29 and L92; grade
+  PASS, verdict refutation-failed warranted, tier 1 asserted with four
+  conditions.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
@@ -26,8 +27,7 @@ assignment.
 - Report graded: `report.md` in this folder (at grading time in the
   reviewer's scratch folder, beside its `work/`; reviewer: fresh-context
   session, Claude Fable 5.1; verdict refutation-failed).
-- Subject: revision `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), paths
+- Subject: as of 2026-09-18T14:25:53Z, paths
   `collatz/theory/wall/drift/L259_packing_consumption_cadence/_index.md`
   (statement field, Conventions and Scope paragraphs), `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`; premises
@@ -39,17 +39,17 @@ assignment.
   (statement field), and their `collatz/standing.md` rows.
 - Law read: `wiki/verification.md` (Independence and the assignment;
   Report contract; Grading and claim standing) and `wiki/anatomy.md`
-  section Tiers, at `4b32b39b7`.
+  section Tiers, as of 2026-09-18T14:25:53Z.
 
 ## Grade: PASS
 
 ## Tier asserted: 1
 
 Under the tier law, this PASS on a refutation-charge whole-claim review
-whose verdict is refutation-failed is the tier-1 acceptance of L259 at
-revision `4b32b39b7`. The card records the tier citing this grade and
-asserts none of its own. No Lean declaration is involved; tier 2 is not
-in question.
+whose verdict is refutation-failed is the tier-1 acceptance of L259 as
+of 2026-09-18T14:25:53Z. The card records the tier citing this grade
+and asserts none of its own. No Lean declaration is involved; tier 2 is
+not in question.
 
 ## (1) Contract check
 
@@ -82,12 +82,12 @@ The reviewer's independent code adds the read-only worktree to
 `sys.path` only for `tools.core.maps.syr_step`. No exposure to rule on.
 
 The reviewer's stated limitation that it did not compare the extraction
-bytes to the committed files is closed here: at `4b32b39b7`, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` are byte-identical to the
-extraction (`diff` empty), and the statement field, the Conventions and
-Scope paragraphs, and the L63, L29 and L92 statement fields appear
-verbatim in `statement.md` and the three premise files. The subject the
-reviewer assessed is the committed subject.
+bytes to the committed files is closed here: as of 2026-09-18T14:25:53Z,
+`_proof.md`, `evidence/_index.md` and `evidence/main.py` are
+byte-identical to the extraction (`diff` empty), and the statement field,
+the Conventions and Scope paragraphs, and the L63, L29 and L92 statement
+fields appear verbatim in `statement.md` and the three premise files. The
+subject the reviewer assessed is the committed subject.
 
 ## (3) Mathematical spot-check (grader's own work)
 
@@ -146,15 +146,16 @@ of the frozen statement; each is correctly marked not load-bearing.
 ## (e) Dependency standing at grading
 
 - **L63** (declared, load-bearing: clause (ii) with `k_p = p`): status
-  proved, tier 1, no `standing: stale`, at `4b32b39b7` and in the live
-  ledger at `13fd3be16`; its retained record is
-  `evidence/verify/refutation_review/`. Satisfies (e).
+  proved, tier 1, no `standing: stale`, as of 2026-09-18T14:25:53Z and
+  in the live ledger as of 2026-09-18T19:46:23Z; its retained record
+  is `evidence/verify/refutation_review/`. Satisfies (e).
 - **L29** (undeclared proof-cited row, disclosed by the reviewer as an
   assignment defect). Resolution: the direction used ("divergent implies
   pairwise distinct values") is the hypothesis L63(ii) itself names, so
   L259 consumes nothing beyond L63(ii); in any case L29 stands proved,
-  tier 1, no stale mark, at `4b32b39b7` and live. (e) is satisfied under
-  either reading. The defect is immaterial to the verdict.
+  tier 1, no stale mark, as of 2026-09-18T14:25:53Z and live. (e) is
+  satisfied under either reading. The defect is immaterial to the
+  verdict.
 - **L92** (undeclared proof-cited row, tier 0): cited as terrain for the
   telescoping identity, which the proof re-derives in one line and which
   I re-derived from the closed form. Not consumed; not an (e) citation.
@@ -167,16 +168,17 @@ of the frozen statement; each is correctly marked not load-bearing.
    rule; a scratch-only implementation does not satisfy recomputation.
    Retaining `grader_spot.py` alongside is recommended.
 2. The acceptance is read at its filing: L63 must still stand at tier 1
-   with no `standing: stale` mark when the record is filed (true at
-   `13fd3be16`).
+   with no `standing: stale` mark when the record is filed (true as of
+   2026-09-18T19:46:23Z).
 3. The card records the reviewer and this grader by role and model only,
    cites this grade and the frozen revision, and asserts no tier of its
    own. The card's present Standing paragraph describes an earlier
    unrecorded review; reconcile it so that the tier cites this retained
    record, and reconcile the Roadmap item in the same change.
-4. The grade applies to the bytes at `4b32b39b7`. If the integrator
-   repairs Findings 1, 4 or 7 (add `p >= 1`; extend the two-ahead scan to
-   `M = 60`; replace `< 245` by `<= 226`), the standing line must say the
-   current text is not the reviewed text, or the repairs must be filed
-   as a new assessment. Adding L29 to `depends_on` is an editorial
-   disclosure the integrator may make; it does not change the verdict.
+4. The grade applies to the bytes of 2026-09-18T14:25:53Z. If the
+   integrator repairs Findings 1, 4 or 7 (add `p >= 1`; extend the
+   two-ahead scan to `M = 60`; replace `< 245` by `<= 226`), the standing
+   line must say the current text is not the reviewed text, or the
+   repairs must be filed as a new assessment. Adding L29 to `depends_on`
+   is an editorial disclosure the integrator may make; it does not change
+   the verdict.

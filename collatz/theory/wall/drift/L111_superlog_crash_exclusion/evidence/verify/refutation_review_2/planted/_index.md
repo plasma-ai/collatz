@@ -1,7 +1,7 @@
 ---
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/planted
 desc: |
-  The seven planted controls of the L111 review at 715492558 as unified
+  The seven planted controls of the L111 review of 2026-09-18 as unified
   diffs against the frozen evidence main.py, each beside the reviewer's
   full-mode output: the e^3 lower bound 20 raised to 21, the n_0^6 factor
   dropped, the bare floor 3^k n_0 >= 2^e, the ride of 27 run 400 steps past
@@ -49,17 +49,18 @@ updated: 2026-09-19T01:35:00Z
 ***
 
 The seven planted controls of the report's Attack 14, filed as unified
-diffs against the frozen author evidence at `715492558` rather than as the
-mutated copies the reviewer ran. Each `<name>.patch` changes one line of
-`evidence/main.py` (labels `a/main.py`, `b/main.py`); `<name>.out` is the
-reviewer's recorded full-mode output of the mutated copy. The reviewer's
-driver `planted_controls.sh` in the record folder regenerates the same
-seven copies by `sed` and reports one summary line per control
+diffs against the frozen author evidence as of 2026-09-18 rather than as
+the mutated copies the reviewer ran. Each `<name>.patch` changes one line
+of `evidence/main.py` (labels `a/main.py`, `b/main.py`); `<name>.out` is
+the reviewer's recorded full-mode output of the mutated copy. The
+reviewer's driver `planted_controls.sh` in the record folder regenerates
+the same seven copies by `sed` and reports one summary line per control
 (`planted_controls.out`). To reconstruct a control by hand, in an empty
-folder inside a clone:
+folder inside a clone (the committed `evidence/main.py` is the frozen
+program, byte-identical to its text of 2026-09-18 on 2026-10-03):
 
 ```sh
-git show 715492558:collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py > main.py
+cp <repository root>/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py main.py
 patch -p1 < <record folder>/planted/<name>.patch
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<repository root> python3 main.py
 ```
@@ -88,8 +89,8 @@ factors fails on 27, 703 and 871. `p7` is the only way to make leg 3 fail,
 the report's Finding 1: `ride()` counts k as a subset of the p steps, so the
 insertion assertion has no failing input from the generator and can fail
 only when its own comparison is edited. At this filing every patch applied
-cleanly to `git show 715492558:<path>` and each reconstructed copy ran by
-the lines above from the repository's `.venv` (Python 3.12.13) with the
-exit code tabled and output byte-identical to its filed `.out`;
-`planted_controls.sh` reported the same seven outcomes. The reviewer's log
-carries no exit codes; the codes tabled are the reruns'.
+cleanly to the frozen `evidence/main.py` of 2026-09-18 and each
+reconstructed copy ran by the lines above from the repository's `.venv`
+(Python 3.12.13) with the exit code tabled and output byte-identical to its
+filed `.out`; `planted_controls.sh` reported the same seven outcomes. The
+reviewer's log carries no exit codes; the codes tabled are the reruns'.

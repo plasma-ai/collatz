@@ -1,8 +1,8 @@
 ---
 name: theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L29 at subject
-  revision cf5c9132f: the reviewer's report (verdict refutation-failed on
+  Independent refutation-charge whole-claim review of L29 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed on
   all four clauses, three presentational findings) and the separate
   grader's grade (PASS, tier 1 asserted), both by fresh-context sessions
   identified by role and model, with the reviewer's two runnable legs,
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T04:15:00Z
-updated: 2026-09-18T07:05:00Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review
@@ -23,7 +23,7 @@ updated: 2026-09-18T07:05:00Z
 fresh-context session (Claude Fable 5.1): contract and independence
 checks, the grader's own re-derivation of the (iii) and (iv) steps,
 reruns of the author evidence and both reviewer legs with a grader
-spot-check; grade PASS, tier 1 asserted for L29 at cf5c9132f, with
+spot-check; grade PASS, tier 1 asserted for L29 on 2026-09-18, with
 five integration conditions (record retention and path maintenance,
 the card's tier line, the Finding 3 trim, disclosure if Findings 1 or
 2 change, no Lean gate).
@@ -37,29 +37,29 @@ the card's tier line, the Finding 3 trim, disclosure if Findings 1 or
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/read_set_ruling|read_set_ruling]]: Materiality ruling on the read-set exposure of the L29 refutation-charge
 review by a separately spawned fresh-context grader (Claude Fable 5.1):
 the exposure pinned by a diff of the frozen extraction against the card
-at cf5c9132f (Area frame, Standing, Roadmap and Research text carried
-through a defect in the commissioning extraction), a content test of
-every attack leg, re-derivation and finding against that text, and an
-independence check; ruling IMMATERIAL, the acceptance stands.
+as of 2026-09-18 (Area frame, Standing, Roadmap and Research text
+carried through a defect in the commissioning extraction), a content
+test of every attack leg, re-derivation and finding against that text,
+and an independence check; ruling IMMATERIAL, the acceptance stands.
 
-[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L29 at revision cf5c9132f by a
-fresh-context session (Claude Fable 5.1): all four clauses re-derived,
-seven attack legs (pigeonhole and liminf, compactness and continuity,
-the derived-set identification of (iii), the (iv) chain by a distinct
-bridge route, statement edge cases, the author evidence rerun, eight
-planted controls) and two runnable legs; verdict refutation-failed
-with three presentational findings, none load-bearing.
+[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L29 as of 2026-09-18T02:57:59Z
+by a fresh-context session (Claude Fable 5.1): all four clauses
+re-derived, seven attack legs (pigeonhole and liminf, compactness and
+continuity, the derived-set identification of (iii), the (iv) chain by
+a distinct bridge route, statement edge cases, the author evidence
+rerun, eight planted controls) and two runnable legs; verdict
+refutation-failed with three presentational findings, none
+load-bearing.
 
 ***
 
-**Subject.** L29 at revision `cf5c9132f`
-(`cf5c9132f15495b74a7e3f0a90f4e5d10e25c19f`), read by the reviewer from a
-frozen extraction of that revision and by the grader from a read-only
-worktree of it. Paths read: the `statement:` field and the body paragraphs
-from **Conventions** onward of
+**Subject.** L29 as of 2026-09-18, read by the reviewer from a frozen
+extraction of that date's text and by the grader from a read-only worktree
+that held the repository as it stood on that date. Paths read: the
+`statement:` field and the body paragraphs from **Conventions** onward of
 `collatz/theory/wall/foundations/L29_divergence_dichotomy/_index.md` (the
-reviewer's `statement.md`; the grader compared it to the card at
-`cf5c9132f` and found the field and every paragraph from **Conventions**
+reviewer's `statement.md`; the grader compared it to the card as of
+2026-09-18 and found the field and every paragraph from **Conventions**
 onward byte-identical), `_proof.md`, `evidence/_index.md`,
 `evidence/main.py` and the L29 row of `collatz/standing.md`;
 `wiki/verification.md` and the Tiers section of `wiki/anatomy.md`; the six
@@ -91,7 +91,7 @@ earlier review in quantitative detail while stating that no record was
 retained, unverifiable under "verifier quotations are claims". The grader
 (separately spawned fresh-context session, Claude Fable 5.1; `grade.md`)
 graded the report **PASS** and asserted **tier 1** for the statement of
-L29 at `cf5c9132f`: every contract part present; independence established
+L29 as of 2026-09-18: every contract part present; independence established
 from the report's disclosures and the checkable git facts; the reviewer's
 one limitation (the card `_index.md` not opened) closed by the grader's
 own comparison of the extraction to the card; the (iii) and (iv) steps
@@ -104,14 +104,14 @@ grader's own spot-check (the sup identity on 4005 orbits through
 commissioning extraction, the frozen `statement.md` the reviewer received
 carried, beyond the statement field and the Conventions and Scope
 paragraphs, the card body's Area frame, Standing, Roadmap and Research text
-as it stood at `cf5c9132f`, including the Standing paragraph's account of an
+as it stood on 2026-09-18, including the Standing paragraph's account of an
 earlier, unretained review of this claim and the Roadmap's notes on the
 `lambda_meets_z_plus` door. The reviewer disclosed reading the Standing
 paragraph (report part (b) "Verifier quotations are claims", Finding 3 and
 Limitations) without naming it as excluded material; the grade compared the
 extraction to the card and applied a content test without naming the
 exposure. A separately spawned fresh-context grader (Claude Fable 5.1), given
-only the law pages, the extraction, the card at `cf5c9132f`, the report and
+only the law pages, the extraction, the card as of 2026-09-18, the report and
 the grade, ruled the exposure immaterial: no verdict-bearing content of the
 report could only have come from the exposed text; the three attack legs
 whose routes overlap the earlier review's described legs (the
@@ -127,23 +127,23 @@ acceptance stands; the ruling is filed with this record as
 
 **Dependency rows.** `depends_on: []`; the proof cites no corpus claim, so
 part (e) is satisfied vacuously. The report read the L29 row of
-`collatz/standing.md` at `cf5c9132f` as proved, tier 0, no stale mark (the
-subject's own row, not a citation), and the grade read the same row live at
-`cf5c9132f`. At this filing the live ledger read L29 proved, tier 0, no
-stale mark; this landing raises the row to tier 1 on the grade's
+`collatz/standing.md` as of 2026-09-18 as proved, tier 0, no stale mark
+(the subject's own row, not a citation), and the grade read the same row
+live as of 2026-09-18. At this filing the live ledger read L29 proved, tier
+0, no stale mark; this landing raises the row to tier 1 on the grade's
 assertion.
 
 **Standing.** The card records tier 1 citing this grade and the report and
 asserts none of its own. The `statement:` field is byte-identical to its
-text at `cf5c9132f`, and `evidence/main.py` is the reviewed text
-(`git diff cf5c9132f -- <path>` was empty at filing). `evidence/_index.md`
-differs from the reviewed text only in its generated `verify/` link row
-and `updated:` stamp, added at this filing together with the
-`evidence/verify/` pages; its body is unchanged. The card's paragraphs
-from **Conventions** to **Area frame** are unchanged; its `tier:` line and
-its body from **Standing** onward are rewritten at this filing (the
-grade's second and third conditions), and at the later filing of
-`read_set_ruling.md` its Standing and Roadmap changed only to disclose
+text of 2026-09-18, and `evidence/main.py` is the reviewed text (unchanged
+since that date at filing; both still so on 2026-10-03).
+`evidence/_index.md` differs from the reviewed text only in its generated
+`verify/` link row and `updated:` stamp, added at this filing together
+with the `evidence/verify/` pages; its body is unchanged. The card's
+paragraphs from **Conventions** to **Area frame** are unchanged; its
+`tier:` line and its body from **Standing** onward are rewritten at this
+filing (the grade's second and third conditions), and at the later filing
+of `read_set_ruling.md` its Standing and Roadmap changed only to disclose
 the read-set exposure and name the ruling, while `evidence/_index.md`
 still differs from the reviewed text only in that generated link row and
 stamp and no other reviewed path changed. `_proof.md` differs from the
@@ -151,7 +151,7 @@ reviewed text in one sentence: at this filing the closing paragraph of
 (iv) states that infinitely many distinct odd values occupy infinitely
 many distinct indices, so the appeal to (i)'s distinctness is not needed,
 the repair the report's Finding 1 and the grade's part (3) name; the tier
-attaches to the bytes at `cf5c9132f` (the grade's fourth condition) and
+attaches to the bytes of 2026-09-18 (the grade's fourth condition) and
 the card's Standing says so. The narrative Finding 3 names is removed from
 the card at this filing (the grade's third condition); the tier-1 standing
 rests on this graded review and the read-set ruling filed with it.
@@ -205,8 +205,8 @@ the repository root on `PYTHONPATH` in `--quick` and full modes, 7 checks
 each, exit 0.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence of L29 as written at
-`cf5c9132f`, under the full report contract: restatement, a checklist with
+review of the statement, proof and author evidence of L29 as written on
+2026-09-18, under the full report contract: restatement, a checklist with
 every item carrying a verdict, three re-derived weakest steps, the
 strongest attack, seven attack legs with planted controls, the dependency
 reading. The computational legs are exhaustive finite checks and finite

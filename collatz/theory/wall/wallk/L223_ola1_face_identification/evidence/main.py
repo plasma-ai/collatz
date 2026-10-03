@@ -38,7 +38,6 @@ shrink to r <= 3 / r >= 5). Runtimes: --quick ~0.1 s; full ~0.1 s.
 Exact integer arithmetic throughout; exit 0 = all checks pass.
 """
 
-import hashlib
 import itertools
 import json
 import os
@@ -239,11 +238,6 @@ def check_window_free(checker):
                                                               bad))
 
 
-def table_interior_sha(table):
-    ser = json.dumps({a: table[a] for a in sorted(table)}, sort_keys=True)
-    return hashlib.sha256(ser.encode()).hexdigest()[:16]
-
-
 def check_uniformity(checker, chains_by_sign, table, full):
     lo, hi = (4, 7) if full else (3, 5)
     counts = {'shallow': 0, 'deep': 0}
@@ -317,7 +311,6 @@ def write_artifact(checker, table):
                     'machine-checked r <= 8, E <= 20 both signs',
             'generation': 'python3 main.py (build_table(k) for any '
                           'k >= 3)',
-            'interior_sha256_16': table_interior_sha(table),
         },
         'table': {str(a): {str(u): table[a][u] for u in sorted(table[a])}
                   for a in sorted(table)},

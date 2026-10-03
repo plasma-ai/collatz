@@ -2,11 +2,11 @@
 name: theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/grade
 title: 'Grade of the L289 (exact Mahler data) refutation-charge review'
 desc: |
-  Grade of the L289 refutation-charge whole-claim review at subject
-  revision 4b32b39b7 by a separately spawned fresh-context session:
-  contract and independence checks with the content test, the grader's own
-  re-derivation of the cylinder generating function, the recurrence and
-  the level-m valuation-bound induction, a third-route recomputation,
+  Grade of the L289 refutation-charge whole-claim review as of 2026-09-18
+  by a separately spawned fresh-context session: contract and independence
+  checks with the content test, the grader's own re-derivation of the
+  cylinder generating function, the recurrence and the level-m
+  valuation-bound induction, a third-route recomputation,
   reruns of the author evidence, the reviewer's leg and the eleven planted
   controls, and rulings on the two consequence-sentence findings.
 tags: []
@@ -28,10 +28,9 @@ and from the reviewer; spawned separately with only this assignment.
   flat here) (the reviewer's report; reviewer: fresh-context session, Claude
   Fable 5.1; verdict **refutation-failed**). At filing the report and this
   grade sit together under the claim's `evidence/verify/`.
-- **Subject:** L289 (exact Mahler data) frozen at revision `4b32b39b7`
-  (`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from the read-only
-  review worktree (HEAD resolves to that commit; clean status).
-  Repository-relative paths:
+- **Subject:** L289 (exact Mahler data) frozen on 2026-09-18, read from the
+  read-only review worktree, which held the repository as it stood on that
+  date (clean status). Repository-relative paths:
   `collatz/theory/wall/foundations/L289_exact_mahler_data/_index.md` (the
   `statement:` field with its Conventions and Scope paragraphs),
   `collatz/theory/wall/foundations/L289_exact_mahler_data/_proof.md`,
@@ -39,13 +38,13 @@ and from the reviewer; spawned separately with only this assignment.
   `collatz/theory/wall/foundations/L289_exact_mahler_data/evidence/main.py`;
   premise `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`
   (statement field) and the L30 row of `collatz/standing.md`. No
-  `evidence/verify/` folder exists under L289 at `4b32b39b7`.
+  `evidence/verify/` folder exists under L289 as of 2026-09-18.
 - **Review kind:** refutation-charge whole-claim review of the statement,
   proof and evidence. L289 has no `lean` field and names no Lean declaration;
   this is not a fidelity audit and tier 2 is not in question.
 - **Law read by the grader:** `wiki/verification.md` (Independence and the
   assignment; Report contract; Grading and claim standing; Audit checklist;
-  Collatz-specific) and `wiki/anatomy.md` 'Tiers', both at `4b32b39b7`.
+  Collatz-specific) and `wiki/anatomy.md` 'Tiers', both as of 2026-09-18.
 
 ## Grade
 
@@ -56,7 +55,7 @@ and from the reviewer; spawned separately with only this assignment.
 **Tier 1.** The review is a refutation-charge whole-claim review under the full
 contract, its verdict is refutation-failed, and this grade is PASS; under
 `wiki/verification.md` (Independence and the assignment; Grading and claim
-standing) this PASS is the tier-1 acceptance of L289 at `4b32b39b7`. The card
+standing) this PASS is the tier-1 acceptance of L289 as of 2026-09-18. The card
 records tier 1 citing this grade and asserts none of its own.
 
 **Tier 2 is not applicable.** L289 has no Lean declaration; no kernel proof
@@ -126,16 +125,16 @@ Every required part is present and identifiable:
   where the frozen Scope names it. The L30 clause numbering (i)-(v) comes from
   the supplied L30 statement field.
 - Frozen subject unchanged and extraction faithful (grader's non-blind check):
-  the worktree HEAD is `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495` with a
-  clean status; the extraction's `_proof.md`, `evidence/_index.md` and
+  the worktree held the repository as it stood on 2026-09-18 with a clean
+  status; the extraction's `_proof.md`, `evidence/_index.md` and
   `evidence/main.py` are byte-identical to the subject files (`cmp`); the
   extraction's statement text is identical to the card's `statement:` field,
   its Conventions and Scope paragraphs are identical to the card's, and it
   carries no Standing, Roadmap, Significance or tier text; the premise file
   holds L30's statement field verbatim with its standing (proved, tier 1) and
   no other card text; the `standing_rows.md` row matches `collatz/standing.md`
-  at `4b32b39b7`. The `depends_on: [L30]` list is the frozen card's; I find no
-  other ledger row cited in the statement or proof.
+  as of 2026-09-18. The `depends_on: [L30]` list is the frozen card's; I find
+  no other ledger row cited in the statement or proof.
 
 Independence is established on the report's disclosures.
 
@@ -264,19 +263,19 @@ reading): correct and cosmetic.
 
 **Dependencies.** The proof consumes from L30 only "C is continuous on Z_2"
 (L30's setting sentence and (i)), which L30's statement asserts, and
-re-derives it inline. At `4b32b39b7`, `collatz/standing.md` reads L30 as
+re-derives it inline. As of 2026-09-18, `collatz/standing.md` reads L30 as
 proved, tier 1, no stale mark; the L30 card's front matter agrees. The
 requirement of (e) is satisfied on the frozen reading. Mahler's and Kummer's
 theorems are classical citations, not ledger rows. No other ledger row is
 cited in the statement or the proof.
 
-**Verifier quotations (grader's non-blind check).** The card's Standing at
-`4b32b39b7` says "Recorded at tier 0 by its author"; no verifier ruling is
+**Verifier quotations (grader's non-blind check).** The card's Standing as of
+2026-09-18 says "Recorded at tier 0 by its author"; no verifier ruling is
 quoted and no `evidence/verify/` folder exists. `evidence/_index.md` recounts
 no review. Consistent.
 
 **Consumer spot check (grader's non-blind, informational).** The Scope says
-L290 uses only the lower bound. L290's `_proof.md` at `4b32b39b7` does not
+L290 uses only the lower bound. L290's `_proof.md` as of 2026-09-18 does not
 cite L289 at all; L290's card lists L289 in `depends_on` and its Significance
 prose paraphrases the (3) gloss ("residue level is a TAIL invariant, so
 finite windows never see it"). That sentence is true under the F1 reading
@@ -332,8 +331,8 @@ or finding would change.
    to repository-relative paths so the legs run from an ordinary clone), and
    the captured outputs of the author evidence in both modes, the reviewer's
    leg and the planted controls. A scratch-only copy does not satisfy the
-   recomputation requirement. Records identify the subject by revision
-   `4b32b39b7` and paths, with no names of people, seats, sessions or
+   recomputation requirement. Records identify the subject by date
+   (2026-09-18) and paths, with no names of people, seats, sessions or
    harnesses. The grader's `grader_checks.py` (in the grader's scratch) may be
    filed beside them as a third route; it is not required.
 2. **Card reconciliation.** The card records tier 1 citing this grade, names
@@ -360,8 +359,8 @@ or finding would change.
    condition of this grade, and any edit to the statement field is a new
    subject handled under the corpus's rules for changing a statement after
    acceptance, keeping this record's subject revision.
-4. **Dependency at filing.** L30 read as proved, tier 1, not stale at
-   `4b32b39b7`. The integrator confirms L30's live row at filing and records
+4. **Dependency at filing.** L30 read as proved, tier 1, not stale as of
+   2026-09-18. The integrator confirms L30's live row at filing and records
    it on the filing page. Because the proof re-derives the one consumed clause
    inline, a later fall of L30 to tier 0 for want of a retained record leaves
    this acceptance in force with the premise's live standing disclosed, per

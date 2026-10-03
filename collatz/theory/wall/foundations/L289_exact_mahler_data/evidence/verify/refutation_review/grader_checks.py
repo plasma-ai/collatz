@@ -1,4 +1,4 @@
-"""Grader spot-checks for L289 at 4b32b39b7. Third route: cylinder
+"""Grader spot-checks for L289 as of 2026-09-18. Third route: cylinder
 coefficients from the integer recurrence (*) seeded by direct
 evaluation of the first M values, compared with direct finite
 differences; plus the two finding witnesses (F1, F2)."""

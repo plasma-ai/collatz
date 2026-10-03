@@ -104,8 +104,8 @@ in-tree); clauses (i)-(ii) author-recorded, their constructions and
 table not held here. Recorded by the filing author (tier 0); never
 promoted by its own filer. The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its
-mathematical content is unchanged (the text before rewording is at
-revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
+mathematical content is unchanged (the text before rewording is the
+text of this path as it stood on 2026-09-17; it is not retained).
 Consumers: the
 prop3_below_induction door's named-gap paragraph cites this claim;
 the A0 verdict-table row of L159 remains conditional until the

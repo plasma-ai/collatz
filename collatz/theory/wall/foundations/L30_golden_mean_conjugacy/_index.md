@@ -142,12 +142,12 @@ mass, shift invariance, odd mass 1/3, the nonatomicity bound), and
 the Haar defect counts, all in exact integer and Fraction arithmetic.
 
 The whole statement survived an independent fresh-context refutation-charge
-review at revision `c4f6a0b77` (reviewer: fresh-context session, Claude
+review as of 2026-09-18 (reviewer: fresh-context session, Claude
 Fable 5.1; verdict **refutation-failed**), graded **PASS** by a separately
 spawned fresh-context grader (Claude Fable 5.1), distinct from author and
 reviewer; the record is retained under
 [[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths (the statement field
+whose filing page names the subject by date and paths (the statement field
 with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
 `evidence/_index.md`, `evidence/main.py`, this claim's row of
 `collatz/standing.md` and `tools/` at that revision), the reviewer and the
@@ -194,19 +194,19 @@ filing page states the ruling. The grade's PASS is the tier-1 acceptance:
 this card cites the grade (`grade.md`) and the report (`report.md`) and
 asserts no tier of its own. It applies to the statement field with its
 Conventions and Scope paragraphs, [_proof.md](_proof.md),
-`evidence/_index.md` and `evidence/main.py` as they stand at `c4f6a0b77`,
+`evidence/_index.md` and `evidence/main.py` as they stood on 2026-09-18,
 and the current text is the reviewed text: the statement field,
-[_proof.md](_proof.md) and `evidence/main.py` are byte-identical to
-`c4f6a0b77`, and every reviewed sentence of `evidence/_index.md` is
-unchanged (its `evidence/verify/` link row is new). The one-line
-T-invariance deduction (Finding 2) and the tightening of the "natural"
-wording (Finding 1) are not made; when either is, this line discloses it.
-The proof consumes no claim as a premise (`depends_on: []`, confirmed by the
-review's dependency reading), so no premise's later standing can make this
-acceptance stale.
+[_proof.md](_proof.md) and `evidence/main.py` are byte-identical to their
+text of 2026-09-18 (still so on 2026-10-03), and every reviewed sentence of
+`evidence/_index.md` is unchanged (its `evidence/verify/` link row is new).
+The one-line T-invariance deduction (Finding 2) and the tightening of the
+"natural" wording (Finding 1) are not made; when either is, this line
+discloses it. The proof consumes no claim as a premise (`depends_on: []`,
+confirmed by the review's dependency reading), so no premise's later
+standing can make this acceptance stale.
 
-History by revision: the row read tier 1 at 44fe37a57 and was lowered to
-tier 0 at 5155ab64f for want of a retained report or grade; it returns to
+History by date: the row read tier 1 as of 2026-09-05 and was lowered to
+tier 0 on 2026-09-17 for want of a retained report or grade; it returns to
 tier 1 on the record above. An earlier fresh-context refutation review,
 described here before that record was filed, left no retained report, grade
 or leg and conferred no tier; the record that does is the one above.

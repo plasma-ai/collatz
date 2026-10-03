@@ -10,23 +10,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-19T02:29:57Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify
 
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/_index|..]]
 
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L111 at 4b32b39b7:
-the reviewer's report (verdict refutation-failed; six findings, none a
-disproof, one a precision defect in the (iv) fence sentence) with its
-checks and five planted controls, and the separate grader's grade (PASS;
-tier 1 for the reviewed text, conditional on the fence repair) with its
-spot-check, both by fresh-context sessions; after the repair at that
-filing the card stayed author-recorded until the review at 715492558.
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/_index|refutation_review/]]: Independent refutation-charge whole-claim review of L111 as of
+2026-09-18: the reviewer's report (verdict refutation-failed; six
+findings, none a disproof, one a precision defect in the (iv) fence
+sentence) with its checks and five planted controls, and the separate
+grader's grade (PASS; tier 1 for the reviewed text, conditional on the
+fence repair) with its spot-check, both by fresh-context sessions; after
+the repair the card stayed author-recorded until the
+`refutation_review_2/` review.
 
-[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L111 at 715492558,
-the statement as repaired at 4b32b39b7: the reviewer's report (verdict
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/_index|refutation_review_2/]]: Independent refutation-charge whole-claim review of L111 as of
+2026-09-18T23:06:10Z, the statement as repaired on
+2026-09-18T14:25:53Z: the reviewer's report (verdict
 refutation-failed; eight findings, none load-bearing) with two legs, a
 planted-control driver and seven planted controls filed as diffs, and
 the separate grader's grade (PASS; tier 1 asserted, the acceptance
@@ -39,20 +41,20 @@ both by fresh-context sessions named by role and model.
 `refutation_review_2/` is the record of standing: the graded fresh
 blind refutation-charge review of the whole statement as repaired, the
 Conventions and Fence paragraphs, the proof and the author evidence as they
-stood at `715492558` -- the reviewer's report (verdict refutation-failed;
-fifteen attacks; eight findings, none load-bearing), the separate grader's
-grade (PASS; under the tier law the tier-1 acceptance of L111 as frozen at
-that revision), the reviewer's two legs and planted-control driver with
-their outputs, seven planted controls filed as unified diffs beside the
-reviewer's outputs, and the grader's third-route check. Its filing page
-names the subject revision and paths, quotes the verdict and the grade with
-its four conditions, identifies the reviewer and the grader by role and
-model, records the dependency rows as read and as live, gives the rerun
-line and exit code of each leg and of each planted control, and discloses
-the filing edits. The grade's PASS is the tier-1 acceptance in force; the
-card records tier 1 citing the grade and asserts none of its own.
-`refutation_review/` is the earlier graded review of the text
-before the (iv) fence repair: the reviewer's report (verdict
+stood on 2026-09-18T23:06:10Z -- the reviewer's report (verdict
+refutation-failed; fifteen attacks; eight findings, none load-bearing), the
+separate grader's grade (PASS; under the tier law the tier-1 acceptance of
+L111 as frozen at that revision), the reviewer's two legs and
+planted-control driver with their outputs, seven planted controls filed as
+unified diffs beside the reviewer's outputs, and the grader's third-route
+check. Its filing page names the subject by date and paths, quotes the
+verdict and the grade with its four conditions, identifies the reviewer and
+the grader by role and model, records the dependency rows as read and as
+live, gives the rerun line and exit code of each leg and of each planted
+control, and discloses the filing edits. The grade's PASS is the tier-1
+acceptance in force; the card records tier 1 citing the grade and asserts
+none of its own. `refutation_review/` is the earlier graded review of the
+text before the (iv) fence repair: the reviewer's report (verdict
 refutation-failed; six findings, none a disproof, the one of substance a
 precision defect in the statement's (iv) fence sentence, with an explicit
 witness word), the separate grader's grade (PASS; tier 1 asserted for the

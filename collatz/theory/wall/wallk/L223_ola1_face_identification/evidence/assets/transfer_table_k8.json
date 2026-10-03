@@ -5,7 +5,6 @@
   "face_theorem": "on realized INTO-1 chains, v_2(v_t + 1) = min(S_t, T) when S_t != T < k; ties and flags escalate exactly (L223)",
   "generation": "python3 main.py (build_table(k) for any k >= 3)",
   "index": "(a, u) = (m mod 2^(k-2), c*rho mod 2^k); m = remaining odd steps, rho = suffix rho (orbit order), c = the sign",
-  "interior_sha256_16": "300afe8d4a0260f8",
   "k": 8,
   "object": "transfer table T_k(a, u) = v_2((3^a - u) mod 2^k); the value k is the LOUD flag meaning >= k (escalate k)"
  },

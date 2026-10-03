@@ -2,8 +2,8 @@
 name: theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/grade
 title: Grade of the L30 refutation-charge review
 desc: |
-  Grade of the L30 refutation-charge whole-claim review at subject revision
-  c4f6a0b77 by a separately spawned fresh-context session (Claude Fable 5.1):
+  Grade of the L30 refutation-charge whole-claim review as of 2026-09-18 by a
+  separately spawned fresh-context session (Claude Fable 5.1):
   contract and independence checks, an immaterial ruling on the reviewer's
   two extra law sections, hand re-derivations of the C-time gluing and of
   clause (v) checked on rational 2-adic points, reruns of the author
@@ -27,8 +27,7 @@ grading assignment.
   `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/`,
   with its independent leg `independent_leg.py` and planted controls
   `planted/p1_*.py … p7_*.py` in the same folder.
-- **Subject:** L30 (golden-mean conjugacy) frozen at revision c4f6a0b77
-  (`c4f6a0b771395d71e2b878808c0170387a44842f`), paths
+- **Subject:** L30 (golden-mean conjugacy) frozen on 2026-09-18, paths
   `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`
   (statement field, Conventions paragraph, Scope paragraph), `_proof.md`,
   `evidence/_index.md`, `evidence/main.py`, and the L30 row of
@@ -43,8 +42,8 @@ grading assignment.
 Under the tier law (`wiki/anatomy.md` Tiers; `wiki/verification.md`
 Independence and the assignment), a PASS grade on a refutation-charge
 whole-claim review whose verdict is refutation-failed is the tier-1
-acceptance. This grade is that acceptance for L30 at c4f6a0b77. The card
-records tier 1 citing this grade and asserts none of its own.
+acceptance. This grade is that acceptance for L30 as of 2026-09-18. The
+card records tier 1 citing this grade and asserts none of its own.
 
 ## 1. Contract check — every required part present
 
@@ -92,12 +91,13 @@ No part is missing; the report is not void.
   **Materiality ruling: immaterial** — by the content test nothing in
   the report could only have come from them, and neither the direction
   of any attack nor the strength of the refutation charge followed them.
-- I reproduced the reviewer's disclosed git commands. `git diff --stat
-  c4f6a0b77 HEAD -- <L30 paths> tools/` prints nothing (worktree is at
-  the frozen commit), and `git show c4f6a0b77:<path> | diff -q -
-  <extraction>` reports the proof, `evidence/main.py` and
-  `evidence/_index.md` byte-identical. No card body bytes reached the
-  reviewer through those commands.
+- I reproduced the reviewer's disclosed git commands.
+  `git diff --stat` of the L30 paths and `tools/` against the tree of
+  2026-09-18 prints nothing (the worktree held that tree), and
+  `diff -q` of each committed file of that date against its extraction
+  copy reports the proof, `evidence/main.py` and `evidence/_index.md`
+  byte-identical. No card body bytes reached the reviewer through
+  those commands.
 - Content test against the excluded card body (which I, not blind, read
   in full): the card's Standing paragraph describes an earlier unrecorded
   review (Terras to depth 20, preimages mod 2^17, admissible words of
@@ -184,7 +184,7 @@ The verdict refutation-failed is warranted by what I checked.
 
 1. **Durable record.** File `report.md` and `independent_leg.py` under
    `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/`
-   together with this grade, identified by revision c4f6a0b77 and the
+   together with this grade, identified by date (2026-09-18) and the
    repository-relative paths above. Replace the report's scratch-folder
    citations (the scratch-folder paths, the `PYTHONPATH=` launch
    line) with the filed repository-relative paths and a rerun line that
@@ -203,7 +203,7 @@ The verdict refutation-failed is warranted by what I checked.
    Roadmap item for the retained record. Regenerate `collatz/lemmas.md`
    and `collatz/standing.md` and run the gate.
 3. **Reviewed text is the current text.** The statement field, proof and
-   evidence at filing must equal the c4f6a0b77 bytes, or the standing
+   evidence at filing must equal the 2026-09-18 bytes, or the standing
    line must say otherwise. Adding the one-line T-invariance deduction
    (Finding 2) or tightening the "natural" wording (Finding 1) would
    change reviewed bytes; if either edit is made, disclose it on the

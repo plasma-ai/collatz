@@ -2,12 +2,13 @@
 name: theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/mutants
 desc: |
   The eleven mutants of the L31 review: copies of the frozen
-  evidence/main.py at 4b32b39b7, each with one deliberate edit (the ceiling,
-  a certificate digit, the period-18 odd count, the envelope constant, the
-  floor constant 8 to 5, 6 and 7, the 7-chain past arrival, the gap bound,
-  the tail band, the 0-run symbol), run in --quick mode: eight caught (exit
-  1), the floor mutants 6 and 7 surviving in quick and full mode (Finding
-  1), the gap mutant surviving as the sharp bound predicts.
+  evidence/main.py as of 2026-09-18, each with one deliberate edit (the
+  ceiling, a certificate digit, the period-18 odd count, the envelope
+  constant, the floor constant 8 to 5, 6 and 7, the 7-chain past arrival,
+  the gap bound, the tail band, the 0-run symbol), run in --quick mode:
+  eight caught (exit 1), the floor mutants 6 and 7 surviving in quick and
+  full mode (Finding 1), the gap mutant surviving as the sharp bound
+  predicts.
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
@@ -72,7 +73,7 @@ The eleven mutants of the report's attack 10, filed as the edited copies
 the reviewer ran, each beside the output captured at this filing
 (`<name>.py.out`, `--quick` mode; `<name>.py.full.out` for the two floor
 mutants also run in full mode). Each copy differs from the frozen
-`evidence/main.py` at `4b32b39b7` at the planted edit only, so from the
+`evidence/main.py` as of 2026-09-18 at the planted edit only, so from the
 repository root
 `diff collatz/theory/wall/foundations/L31_divergent_boundary_conditions/evidence/main.py $W/mutants/<name>.py`
 prints that edit and nothing else; the table below is each edit in words,

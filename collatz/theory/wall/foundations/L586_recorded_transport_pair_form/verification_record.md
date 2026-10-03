@@ -15,8 +15,8 @@ updated: 2026-07-29T23:28:42Z
 
 ***
 
-An isolated fresh-context verifier audited the six frozen D1--D3 claims at
-commit `000f274e3b86af8167b2a0700c6a80094d9da96b`.  The claim-level
+An isolated fresh-context verifier audited the six frozen D1--D3 claims as
+they stood on 2026-07-29T15:55:20Z.  The claim-level
 disposition and the verifier-authored executable leg are adopted locally in
 this claim; no external worktree or runtime artifact is required to interpret
 or rerun them.
@@ -57,14 +57,13 @@ below.
 
 ## Full-statement second reviewer's disposition
 
-A charged fresh-context reviewer audited the frozen L586 bytes at commit
-`a5b4ddfd544f175e325795dcfcf16897d5141646`.
-Its report is
-adopted at `evidence/verify/report.md`, with its independent harness at
+A charged fresh-context reviewer audited the frozen L586 bytes as they
+stood on 2026-07-29T23:51:34Z. Its report is adopted at
+`evidence/verify/report.md`, with its independent harness at
 `evidence/verify/harness/`.
 The isolation record names all four required facts: no merge and no project
-modification in the verifier worktree; invariant merge-base
-`c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42`; resolving frozen pin; and
+modification in the verifier worktree; invariant merge-base (the commit of
+2026-07-29T21:02:43Z); resolving frozen pin; and
 fresh `git archive` extraction of that pin.  The verifier consumed no
 author communications and did not delegate the audit.
 

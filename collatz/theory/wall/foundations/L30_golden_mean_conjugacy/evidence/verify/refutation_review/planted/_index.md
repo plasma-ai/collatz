@@ -2,7 +2,7 @@
 name: theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/planted
 desc: |
   The seven planted controls of the L30 review as the reviewer ran them:
-  copies of the frozen evidence/main.py at c4f6a0b77, each with one
+  copies of the frozen evidence/main.py as of 2026-09-18, each with one
   deliberate error (wrong stationary vector, block 1 -> 01, swapped
   Haar-defect expectation, inverted odd-preimage parity, T for C inside the
   C-itinerary, bound tightened to (1/2)^ceil(m/2), C-parity words in the
@@ -50,8 +50,8 @@ updated: 2026-09-18T13:39:38Z
 
 The seven planted controls of the report's attack 10, filed as the mutated
 copies the reviewer ran, each beside the output it produced (`<name>.out`).
-Each copy differs from the frozen `evidence/main.py` at `c4f6a0b77` at the
-planted edit only, so from the repository root
+Each copy differs from the frozen `evidence/main.py` as of 2026-09-18 at
+the planted edit only, so from the repository root
 `diff collatz/theory/wall/foundations/L30_golden_mean_conjugacy/evidence/main.py $W/planted/<name>.py`
 prints that edit and nothing else; the table below is each edit in words.
 The report's launch line for each is

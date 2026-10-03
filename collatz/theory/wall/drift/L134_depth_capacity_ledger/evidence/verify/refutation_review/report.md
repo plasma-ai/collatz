@@ -2,7 +2,7 @@
 name: theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review/report
 title: 'L134 refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L134 at revision 4b32b39b7 by a
+  Refutation-charge whole-claim review of L134 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): all five clauses re-derived --
   the span identity in integer-cleared form, the ledger on random germs of
   either sign, the packing majorization with its equality case and the
@@ -23,14 +23,14 @@ updated: 2026-09-18T21:00:00Z
 
 - **Reviewer:** fresh-context session, Claude Fable 5.1. Refutation-charge
   whole-claim review of L134 (span depth-capacity ledger).
-- **Frozen subject revision:** 4b32b39b7 (full object
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495, resolved in the read-only review
-  worktree at that revision, working tree clean).
+- **Frozen subject:** the paths named below as of 2026-09-18 (read in the
+  read-only review worktree, which held the repository as it stood on that
+  date, working tree clean).
 - **Extraction folder:** a frozen extraction folder in scratch outside the
-  repository (not filed; the subject is `git show 4b32b39b7:<path>`),
-  containing exactly: `statement.md`, `_proof.md`, `evidence/_index.md`,
-  `evidence/main.py`, `premises/L63_statement.md`, `premises/L29_statement.md`,
-  `standing_rows.md`.
+  repository (not filed; the subject is the paths below as they stood on
+  2026-09-18), containing exactly: `statement.md`, `_proof.md`,
+  `evidence/_index.md`, `evidence/main.py`, `premises/L63_statement.md`,
+  `premises/L29_statement.md`, `standing_rows.md`.
 - **Repository-relative paths the extraction was taken from** (as the files
   name themselves): the card `theory/wall/drift/L134_depth_capacity_ledger/_index`
   (its `statement:` field, Conventions paragraph and Scope paragraph, in
@@ -65,12 +65,13 @@ updated: 2026-09-18T21:00:00Z
   at review time they sat in a `work/` folder in the reviewer's scratch
   outside the repository). Rerun: `python3 indep.py` from that folder
   (standard library only, seeded, about 1.7 s; exit 0 iff all 22 legs pass).
-  Plants, with `<worktree>` the read-only worktree at 4b32b39b7:
+  Plants, with `<worktree>` the read-only worktree of the repository as it
+  stood on 2026-09-18:
   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 plantN_*.py --quick`
   (each must exit 1).
 - **Author evidence rerun** (verbatim commissioned line, with `<extraction>`
-  the frozen extraction folder and `<worktree>` the read-only worktree at
-  4b32b39b7):
+  the frozen extraction folder and `<worktree>` the read-only worktree of the
+  repository as it stood on 2026-09-18):
   `cd <extraction>/evidence && PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=<worktree> python3 main.py --quick`
   -> exit 0, `ALL CHECKS PASS (12 checks)`, 0.20 s wall. Without `--quick` ->
   exit 0, `ALL CHECKS PASS (13 checks)`, 0.35 s wall. Interpreter: CPython
@@ -436,7 +437,7 @@ finding 1, which does not touch any clause of (i)-(v).
 ## (e) Dependencies and dependency standing
 
 - **L63** (`theory/wall/drift/L63_quantified_drift_floor/_index`), the one
-  declared premise. Standing row read from `standing_rows.md` at 4b32b39b7:
+  declared premise. Standing row read from `standing_rows.md` as of 2026-09-18:
   `| L63 | quantified drift floor | wall | proved | 1 |  |`, i.e. status proved,
   tier 1, no stale mark. What the proof consumes: L63(i) only as an
   "equivalently" alternative derivation of (i) (not load-bearing, the direct
@@ -456,8 +457,8 @@ finding 1, which does not touch any clause of (i)-(v).
   consumed.
 - Live-ledger check at verdict filing: not possible within the commissioned
   read set (I was directed not to open `collatz/standing.md` or
-  `collatz/lemmas.md`); the reading above is the frozen 4b32b39b7 reading, and
-  the grader should confirm L63's live standing at filing.
+  `collatz/lemmas.md`); the reading above is the frozen 2026-09-18 reading,
+  and the grader should confirm L63's live standing at filing.
 
 ## Verdict
 
@@ -492,9 +493,9 @@ the truth or the proof of any clause.
 - Fresh context: a session given only the commissioning assignment and the
   frozen extraction; no prior contact with L134, L63 or L29.
 - Read only the extraction folder, `tools/` (three files and the map module
-  header) and the two law pages in the read-only worktree at 4b32b39b7; no
-  card, research page, `evidence/verify/`, review, grade or ledger was opened;
-  no tree search.
+  header) and the two law pages in the read-only worktree of the repository as
+  it stood on 2026-09-18; no card, research page, `evidence/verify/`, review,
+  grade or ledger was opened; no tree search.
 - No messages received or sent; no delegation; no subagent.
 - Nothing under the read-only review worktree or the repository was edited;
   all writing was to the reviewer's scratch folder outside the repository,

@@ -2,20 +2,22 @@
 # Planted controls on the L111 evidence: copy main.py, plant one defect per copy,
 # run, and report whether the harness catches it (nonzero exit expected).
 #
-# Filed copy: the frozen evidence main.py at 715492558 is fetched with
-# `git show` from the repository root located from this file's own path (at
-# review time it was the frozen extraction's copy, byte-identical), the mutated
-# copies and their outputs are written to a fresh temporary folder in place of
-# a `planted/` folder beside this script (which now holds the filed unified
-# diffs and the recorded outputs), and PYTHONPATH is that repository root (at
-# review time the read-only worktree at 715492558). Mechanical path maintenance
-# at filing; the mutations and the checks are unchanged.
+# Filed copy: the frozen evidence main.py (as it stood on 2026-09-18) is copied
+# from the committed evidence/main.py under the repository root located from
+# this file's own path (at review time it was the frozen extraction's copy,
+# byte-identical; at filing it was fetched from the history; the committed file
+# is byte-identical to it), the mutated copies and their outputs are written to
+# a fresh temporary folder in place of a `planted/` folder beside this script
+# (which now holds the filed unified diffs and the recorded outputs), and
+# PYTHONPATH is that repository root (at review time the read-only worktree as
+# it stood on 2026-09-18). Mechanical path maintenance at filing and on 2026-10-03;
+# the mutations and the checks are unchanged.
 set -u
 HERE=$(cd "$(dirname "$0")" && pwd)
 REPO=$(cd "$HERE/../../../../../../../.." && pwd)
 WORK=$(mktemp -d)
 SRC=$WORK/frozen_main.py
-git -C "$REPO" show 715492558:collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py > "$SRC"
+cp "$REPO/collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py" "$SRC"
 export PYTHONDONTWRITEBYTECODE=1
 export PYTHONPATH=$REPO
 mkdir -p "$WORK"

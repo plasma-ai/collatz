@@ -2,9 +2,9 @@
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_2/report
 title: 'Review report: L111 (super-logarithmic crash exclusion)'
 desc: |
-  Refutation-charge whole-claim review of L111 at 715492558 (the statement
-  as repaired) by a fresh-context session (Claude Fable 5.1): fifteen
-  attacks with exact-arithmetic checks -- both floor branches by a
+  Refutation-charge whole-claim review of L111 as of 2026-09-18 (the
+  statement as repaired) by a fresh-context session (Claude Fable 5.1):
+  fifteen attacks with exact-arithmetic checks -- both floor branches by a
   different chain, a counterexample search over every n_0 <= 20000, the
   liminf and its pivot, threshold words for the fence, the evidence rerun
   and seven planted controls; eight findings, none load-bearing; verdict
@@ -26,10 +26,8 @@ Verdict: **refutation-failed**.
 - Reviewer: fresh-context session, Claude Fable 5.1. Refutation-charge
   whole-claim review under the Collatz verification contract
   (`wiki/verification.md`, `wiki/anatomy.md` 'Tiers').
-- Frozen subject revision: `715492558` (full id
-  `7154925586b017329fe7fa3012c1be9f63845c3d`; the object resolves as a commit in
-  a read-only worktree of that revision, whose checked-out HEAD is that
-  commit).
+- Frozen subject: the paths named below as of 2026-09-18 (read in a read-only
+  worktree that held the repository as it stood on that date).
 - Extraction folder read (the subject, byte for byte): a frozen extraction
   folder in scratch, not filed, holding these files
   - `statement.md` (61 lines, 3056 bytes): the `statement:` field of
@@ -50,12 +48,13 @@ Verdict: **refutation-failed**.
     of `collatz/theory/wall/drift/L63_quantified_drift_floor/_index.md`
     (status proved, tier 1).
   - `standing_rows.md` (3 lines, 155 bytes): the `collatz/standing.md` row of
-    L63 at 715492558.
-- Also read, in the read-only worktree at 715492558: `wiki/verification.md`
-  (whole), `wiki/anatomy.md` section 'Tiers' (lines 280-322), and the shared
-  package `tools/` (`__init__.py`, `constants.py`, `typing.py`, `README.md`,
-  `core/__init__.py`, `core/harness.py`, `core/maps.py`, `core/orbits.py`,
-  `core/words.py`, `core/exactlog.py`, `cli/__init__.py`, `cli/main.py` head).
+    L63 as of 2026-09-18.
+- Also read, in the read-only worktree of the repository as it stood on
+  2026-09-18: `wiki/verification.md` (whole), `wiki/anatomy.md` section
+  'Tiers' (lines 280-322), and the shared package `tools/` (`__init__.py`,
+  `constants.py`, `typing.py`, `README.md`, `core/__init__.py`,
+  `core/harness.py`, `core/maps.py`, `core/orbits.py`, `core/words.py`,
+  `core/exactlog.py`, `cli/__init__.py`, `cli/main.py` head).
   `tools/core/harness.py` supplies the two names the evidence imports
   (`Checker`, `evidence_parser`); `tools/core/maps.py` fixes the charter map.
 - Assignment note read: the computed task text, including the L29 statement
@@ -84,12 +83,13 @@ Verdict: **refutation-failed**.
     `attack_fence.out`.
   - `planted_controls.sh` (`sh planted_controls.sh`): seven mutations of the
     author's `main.py`, each run with `PYTHONPATH` set to the repository root
-    (at review time the read-only worktree at 715492558); outputs under
-    `planted/` (filed as unified diffs against the frozen `main.py`, each
-    beside its recorded output) and `planted_controls.out`.
+    (at review time the read-only worktree of the repository as it stood on
+    2026-09-18); outputs under `planted/` (filed as unified diffs against the
+    frozen `main.py`, each beside its recorded output) and
+    `planted_controls.out`.
   - Author evidence rerun line, from the repository root (at review time run
-    from the extraction copy, byte-identical to the committed file at
-    715492558, with `PYTHONPATH` set to the read-only worktree):
+    from the extraction copy, byte-identical to the committed file as of
+    2026-09-18, with `PYTHONPATH` set to the read-only worktree):
     `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=. python3 collatz/theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py --quick`
     (drop `--quick` for full mode). Interpreter: python3 3.13.12, typer 0.27.0.
 
@@ -459,7 +459,7 @@ one-line real analysis; there is no new inequality to break.
   value), L63(iv) (the crash-stratum squeeze display, rearranged by (i); its
   linear-decay exclusion is named in (iii) as an instance). Not consumed:
   L63(iii), L63(v). The proof uses no more than L63's statement states.
-  Standing read (frozen row in `standing_rows.md` at 715492558):
+  Standing read (frozen row in `standing_rows.md` as of 2026-09-18):
   `| L63 | quantified drift floor | wall | proved | 1 |  |`, i.e. status
   proved, tier 1, no `standing: stale` mark. This satisfies (e) at the frozen
   revision. The live ledger was outside my read set (Limitation 1).
@@ -477,25 +477,25 @@ one-line real analysis; there is no new inequality to break.
 
 | Premise | Status | Tier | Standing mark | Source |
 | --- | --- | --- | --- | --- |
-| L63 | proved | 1 | none | `standing_rows.md` at 715492558 |
+| L63 | proved | 1 | none | `standing_rows.md` as of 2026-09-18 |
 
 ## Verdict
 
-**refutation-failed.** The frozen statement of L111 at 715492558, its proof,
-and its evidence survived the attacks above. Every load-bearing step is a
-correct monotone weakening of the tier-1 L63 display or one-line real analysis;
-the counterexample search, the structurally different reproduction, the
-threshold-word constructions and the planted controls found no defect. The
+**refutation-failed.** The frozen statement of L111 as of 2026-09-18, its
+proof, and its evidence survived the attacks above. Every load-bearing step is
+a correct monotone weakening of the tier-1 L63 display or one-line real
+analysis; the counterexample search, the structurally different reproduction,
+the threshold-word constructions and the planted controls found no defect. The
 eight findings are low-severity and none is load-bearing; Findings 2, 4 and 7
 are phrasing observations the author may wish to tighten, and Finding 1 is a
 decorative evidence leg.
 
 ## Limitations
 
-1. Dependency standing was read from the frozen `standing_rows.md` at
-   715492558, not from the live ledger, which was outside my read set. The
-   grader should confirm L63 still stands at tier 1 with no stale mark at
-   filing.
+1. Dependency standing was read from the frozen `standing_rows.md` as of
+   2026-09-18, not from the live ledger, which was outside my read set.
+   The grader should confirm L63 still stands at tier 1 with no stale mark
+   at filing.
 2. The Fence paragraph's parenthetical "(the witness named in Standing)" points
    to card text outside the frozen subject. I did not read it; I verified the
    existence assertion independently with my own construction w_thr (Attack
@@ -526,16 +526,15 @@ decorative evidence leg.
 - Material allowed and actually read: the extraction folder listed in the
   subject block (six files, all read whole), `wiki/verification.md` (whole),
   `wiki/anatomy.md` lines 280-322 ('Tiers'), and the `tools/` package files
-  listed above, all in the read-only worktree at 715492558. The assignment
-  note, including the L29 statement it supplied as undeclared, was read as
-  part of the task text.
+  listed above, all in the read-only worktree of the repository as it stood
+  on 2026-09-18. The assignment note, including the L29 statement it
+  supplied as undeclared, was read as part of the task text.
 - Not read: the L111 card beyond the extracted fields, any other card, research
   page, `evidence/verify/` folder, review or grade; no tree search was run; the
   main checkout was not opened.
-- Frozen subject unchanged: the worktree's HEAD is
-  `7154925586b017329fe7fa3012c1be9f63845c3d`, the commit resolves
-  (`git cat-file -t` = commit), and the extraction's files name the paths
-  listed in the subject block. The extraction was read, not the worktree's
+- Frozen subject unchanged: the worktree held the repository as it stood
+  on 2026-09-18, and the extraction's files name the paths listed in the
+  subject block. The extraction was read, not the worktree's
   claim folder.
 - No messages were received or sent during the review; no delegation to other
   agents or sessions; no excluded communication or search exposure occurred.

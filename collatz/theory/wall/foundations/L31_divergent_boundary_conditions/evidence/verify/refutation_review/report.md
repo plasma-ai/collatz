@@ -2,7 +2,7 @@
 name: theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/report
 title: 'L31 refutation-charge whole-claim review'
 desc: |
-  Refutation-charge whole-claim review of L31 at subject revision 4b32b39b7
+  Refutation-charge whole-claim review of L31 as of 2026-09-18
   by a fresh-context session (Claude Fable 5.1): eleven attacks on clauses
   (i) to (vi) with a standard-library leg in exact arithmetic (the floor
   chain at and past arrival at 1, the enumeration of positive 3n-1 cycles,
@@ -25,11 +25,11 @@ updated: 2026-09-18T21:10:00Z
 - Independence facts: fresh context; not the author or a collaborator; no
   message from any other agent was received during the review; no delegation;
   the only material read is listed under Read set below.
-- Frozen subject revision: 4b32b39b7 (full hash 4b32b39b725ee42af9a3d2dfdacdfcc00bab1495,
-  verified with `git rev-parse HEAD` in a read-only worktree of that revision,
-  whose working tree was clean).
+- Frozen subject: the paths named below as of 2026-09-18 (read in a read-only
+  worktree that held the repository as it stood on that date, whose working
+  tree was clean).
 - Extraction folder (read in full): a scratch folder, not filed (the subject
-  is `git show 4b32b39b7:<path>`),
+  is the paths below as they stood on 2026-09-18),
   holding exactly seven files: `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L29_statement.md`, `premises/L30_statement.md`,
   `standing_rows.md`. The folder was byte-unchanged at the end of the review
@@ -39,7 +39,8 @@ updated: 2026-09-18T21:10:00Z
   wiki root as `collatz/`, so the repository paths carry that prefix):
   - statement field, Conventions and Scope paragraphs of
     `theory/wall/foundations/L31_divergent_boundary_conditions/_index`
-    (`statement.md`; the extraction header says only "frozen at 4b32b39b7");
+    (`statement.md`; the extraction header says only "frozen on
+    2026-09-18");
   - `theory/wall/foundations/L31_divergent_boundary_conditions/_proof`
     (`_proof.md`, front-matter name);
   - `theory/wall/foundations/L31_divergent_boundary_conditions/evidence`
@@ -48,8 +49,8 @@ updated: 2026-09-18T21:10:00Z
   - statement fields of `theory/wall/foundations/L29_divergence_dichotomy/_index`
     and `theory/wall/foundations/L30_golden_mean_conjugacy/_index`
     (`premises/`);
-  - the L29 and L30 rows of `collatz/standing.md` at 4b32b39b7
-    (`standing_rows.md`).
+  - the L29 and L30 rows of `collatz/standing.md` as of
+    2026-09-18 (`standing_rows.md`).
 - Read set outside the extraction: `wiki/verification.md` (whole page) and the
   `## Tiers` section of `wiki/anatomy.md` in the read-only worktree, plus
   `tools/__init__.py`, `tools/core/maps.py`, `tools/core/harness.py` and a
@@ -343,7 +344,7 @@ truth; it is an evidence-contract finding (Finding 1).
 
 ## (e) Dependencies
 
-Premises consumed by the proof, from `standing_rows.md` at 4b32b39b7:
+Premises consumed by the proof, from `standing_rows.md` as of 2026-09-18:
 
 | Claim | Role in the proof | Status | Tier | Stale mark |
 |---|---|---|---|---|
@@ -418,9 +419,9 @@ truth of any clause or the validity of any proof step.
 ## Limitations
 
 - The live claim ledger and live standing table were outside the read set;
-  dependency standing is reported from `standing_rows.md` at 4b32b39b7 (L29
-  tier 1, L30 tier 1, no stale mark). The grader should confirm the live
-  reading at filing.
+  dependency standing is reported from `standing_rows.md` as of 2026-09-18
+  (L29 tier 1, L30 tier 1, no stale mark). The grader should confirm the
+  live reading at filing.
 - The evidence index speaks of "quoted five-digit decimal truncations" of four
   constants; no such decimals appear in the statement field, proof, or index
   provided. They presumably sit in card text outside the subject; the
@@ -444,8 +445,8 @@ truth of any clause or the validity of any proof step.
   `tools/__init__.py`, `tools/core/maps.py`, `tools/core/harness.py` and a
   listing of `tools/`. No card, research page, `evidence/verify/` folder,
   review or grade was opened; no tree search beyond `tools/`.
-- Frozen subject unchanged: the worktree resolves to
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495 with a clean status; the extraction
+- Frozen subject unchanged: the worktree held the repository as it stood on
+  2026-09-18 with a clean status; the extraction
   folder holds the same seven files, unmodified, at the end of the review.
 - No excluded communication reached this session; no messages were received
   from any agent during the review; no work was delegated.

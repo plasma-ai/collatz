@@ -2,7 +2,7 @@
 name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review/report
 title: L111 whole-claim refutation-charge review
 desc: |
-  Refutation-charge whole-claim review of L111 at 4b32b39b7 by a
+  Refutation-charge whole-claim review of L111 as of 2026-09-18 by a
   fresh-context session (Claude Fable 5.1): eleven attacks with runnable
   exact-arithmetic checks (both branches of the floor, the liminf and its
   rational pivot, the profiles, the scope extension, the fence sentence with
@@ -29,11 +29,10 @@ scope extension in (iv) fell.
 
 - Reviewer: fresh-context session, Claude Fable 5.1. Charge: refutation of
   the whole claim L111 (statement field, proof, author evidence).
-- Frozen subject revision: `4b32b39b7` (full
-  `4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`; a read-only worktree at that
-  revision resolves to it with a clean status, and
-  `git diff 4b32b39b7 -- <subject paths> tools wiki/verification.md
-  wiki/anatomy.md` is empty).
+- Frozen subject: the paths named below as of 2026-09-18 (a read-only
+  worktree held the repository as it stood on that date with a clean
+  status, the subject paths, `tools`, `wiki/verification.md` and
+  `wiki/anatomy.md` unchanged against it).
 - Extraction folder (read in full): a frozen extraction folder in scratch,
   not filed, containing `statement.md`, `_proof.md`, `evidence/_index.md`,
   `evidence/main.py`, `premises/L63_statement.md`,
@@ -347,7 +346,7 @@ filed as Finding 1 for repair, and the grader may weigh the reading.
 ## (e) Dependencies
 
 - **L63** (`theory/wall/drift/L63_quantified_drift_floor/_index.md`):
-  standing row at 4b32b39b7 in `standing_rows.md`: area wall, status
+  standing row as of 2026-09-18 in `standing_rows.md`: area wall, status
   proved, tier 1, no `standing: stale` mark. Consumed: (i) the exact
   identity and floor D_p >= -(log n_0 + E_p)/log 6 (used for the k_p = 0
   branch, empty product); (ii) the packing cap E_p <= 1/2 + (1/6) log k_p
@@ -369,9 +368,10 @@ filed as Finding 1 for repair, and the grader may weigh the reading.
   absence from `depends_on` is consistent with that. Were it counted, the
   header's tier 1 would still pass (e), subject to the limitation that
   its standing row was not supplied.
-- Dependency reading used: the frozen `standing_rows.md` at 4b32b39b7. I
-  have no live-ledger access under the read set; if L63's standing
-  changed after 4b32b39b7 the grader must apply the live reading.
+- Dependency reading used: the frozen `standing_rows.md` as of
+  2026-09-18. I have no live-ledger access under the read set; if L63's
+  standing changed after 2026-09-18 the grader must apply the live
+  reading.
 
 ## Findings
 
@@ -509,15 +509,16 @@ it is true. No load-bearing defect survives. Not refuted-as-stated.
 - Reviewer: fresh-context session, Claude Fable 5.1; not the author, not
   a collaborator on L111 or L63, no prior context on either.
 - Allowed material: the extraction folder, `tools/` and the two law pages
-  in the read-only worktree at 4b32b39b7. Actually read: as listed under
-  Subject and Limitations, nothing else. No claim card, research page,
-  `evidence/verify/` folder, review or grade was opened; no tree search
-  was run (one `git diff --stat` against 4b32b39b7 restricted to the
-  subject paths, `tools/` and the two law pages confirmed the worktree
-  matches the frozen revision; it printed nothing).
-- The frozen subject stayed unchanged: the worktree HEAD is
-  4b32b39b725ee42af9a3d2dfdacdfcc00bab1495 with a clean status, and the
-  extraction files are the ones read and rerun.
+  in the read-only worktree of the repository as it stood on 2026-09-18.
+  Actually read: as listed under Subject and Limitations, nothing else.
+  No claim card, research page, `evidence/verify/` folder, review or
+  grade was opened; no tree search was run (one `git diff --stat` against
+  the frozen tree of 2026-09-18 restricted to the subject paths, `tools/`
+  and the two law pages confirmed the worktree matches the frozen tree;
+  it printed nothing).
+- The frozen subject stayed unchanged: the worktree held the repository
+  as it stood on 2026-09-18 with a clean status, and the extraction
+  files are the ones read and rerun.
 - No messages were received or sent to any other agent or session; no
   delegation; no excluded communication or search exposure occurred. The
   only inputs were the commissioning assignment text and the files above.

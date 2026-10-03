@@ -197,7 +197,7 @@ power certificates behind every constant, including the rigidity room.
 Tier 1 on a filed record: the whole statement (clauses (i) through (vi)
 with the Conventions and Scope paragraphs),
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
-`evidence/_index.md` and `evidence/main.py` at revision `4b32b39b7`
+`evidence/_index.md` and `evidence/main.py` as of 2026-09-18T14:25:53Z
 survived an independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
 graded **PASS** with tier 1 asserted by a separately spawned fresh-context
@@ -206,7 +206,7 @@ report, grade, the reviewer's standard-library leg and eleven mutants of
 the author evidence, with the outputs captured at filing — is retained
 under
 [[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/_index|evidence/verify/refutation_review/]],
-whose filing page names the subject revision and paths, the reviewer and
+whose filing page names the subject by date and paths, the reviewer and
 the grader by role and model, the dependency rows read, and the
 reviewer's one read-set exposure (twenty one-line fragments of
 `wiki/anatomy.md` outside its Tiers section, printed by a grep) with the
@@ -279,17 +279,17 @@ lines and hangs without an exit code. Dependency reading:
 the setting, L29(ii) and (iii) as definitions, L29(iv) as the last link
 of (v)(b), L30(iii) in (iii)(a), (iii)(e) and (iv), and L30(v) for
 mu_M[1] = 1/3, and nothing else; L29 read proved, tier 1, no stale mark,
-and L30 proved, tier 1, no stale mark, in the frozen rows at `4b32b39b7`,
-in the live ledger at `13fd3be16` (the grade's reading), at `33f4df229`
-and in the ledger regenerated at this landing — the reading the grade's
-first condition requires. Neither premise consumes a claim, so there is
-no cycle; each was accepted before this claim on its own filed record
-(L29 on the review at subject revision `cf5c9132f`, L30 on the review at
-`c4f6a0b77`), and the order is L29, L30, then L31. A grade written
-conditional on a premise's tier is governed by its condition
-(`wiki/verification.md`): the condition is read at this filing and is met,
-so the acceptance is in force from this landing; should
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] or
+and L30 proved, tier 1, no stale mark, in the frozen rows as of
+2026-09-18T14:25:53Z, in the live ledger as of 2026-09-18T19:46:23Z (the
+grade's reading), as of 2026-09-18T20:53:20Z and in the ledger regenerated
+at this landing — the reading the grade's first condition requires. Neither
+premise consumes a claim, so there is no cycle; each was accepted before
+this claim on its own filed record (L29 on the review of
+2026-09-18T02:57:59Z, L30 on the review of 2026-09-18T12:20:51Z), and the
+order is L29, L30, then L31. A grade written conditional on a premise's tier
+is governed by its condition (`wiki/verification.md`): the condition is read
+at this filing and is met, so the acceptance is in force from this landing;
+should [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] or
 [[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]] later
 fall to tier 0 for want of a retained record rather than by refutation,
 this acceptance stays in force and this card discloses the premise's live
@@ -297,22 +297,22 @@ standing; should either be refuted or return to open, this claim becomes
 stale under the standing rules, and this card says so. The acceptance
 covers the statement field with its Conventions and Scope paragraphs,
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
-`evidence/_index.md` and `evidence/main.py` as they stand at `4b32b39b7`,
-which are the current text: `git diff 4b32b39b7` on this folder shows
-only this card's `tier:` line, `updated:` stamp and body from Standing
-onward, the `verify/` row and `updated:` stamp in `evidence/_index.md`
-and the added `evidence/verify/` record; any edit to the statement field
-is a new subject needing its own review, and the repairs the review
-recommends are open Roadmap items, each an edit to a reviewed byte
-disclosed here when made. Tier 2 is not in question: no Lean declaration
-is involved.
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, which are the current text: since that date this
+folder has changed only in this card's `tier:` line, `updated:` stamp and
+body from Standing onward, the `verify/` row and `updated:` stamp in
+`evidence/_index.md` and the added `evidence/verify/` record; any edit to
+the statement field is a new subject needing its own review, and the repairs
+the review recommends are open Roadmap items, each an edit to a reviewed
+byte disclosed here when made. Tier 2 is not in question: no Lean
+declaration is involved.
 
 History by revision: this card was author-recorded (tier 0) through
-`33f4df229`, and its Standing at that revision described an earlier
-fresh-context refutation review of which no report, grade or leg was
-retained and which conferred no tier; the record above is the one that
-does. The reviewer of that record did not read this card; the grader's
-content test against the earlier description found the report's
+2026-09-18T20:53:20Z, and its Standing at that revision described an
+earlier fresh-context refutation review of which no report, grade or leg
+was retained and which conferred no tier; the record above is the one
+that does. The reviewer of that record did not read this card; the
+grader's content test against the earlier description found the report's
 overlapping content (the three positive 3n-1 cycles; the 8-to-7 constant
 mutation) derived in the reviewer's own retained code, with a more
 specific result on the mutation (the author harness does not catch it;

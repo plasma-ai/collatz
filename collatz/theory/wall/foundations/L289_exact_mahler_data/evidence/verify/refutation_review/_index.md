@@ -1,8 +1,8 @@
 ---
 name: theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L289 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refutation-failed; six
+  Independent refutation-charge whole-claim review of L289 as of
+  2026-09-18: the reviewer's report (verdict refutation-failed; six
   findings, none load-bearing) and the separate grader's grade (PASS; the
   tier-1 acceptance, under five conditions), both by fresh-context sessions
   identified by role and model, with the reviewer's leg, eleven planted
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:07:25Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review
@@ -22,11 +22,11 @@ updated: 2026-09-18T22:31:09Z
 
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/author_quick.log|author_quick.log]]: ...
 
-[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/grade|grade]]: Grade of the L289 refutation-charge whole-claim review at subject
-revision 4b32b39b7 by a separately spawned fresh-context session:
-contract and independence checks with the content test, the grader's own
-re-derivation of the cylinder generating function, the recurrence and
-the level-m valuation-bound induction, a third-route recomputation,
+[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/grade|grade]]: Grade of the L289 refutation-charge whole-claim review as of 2026-09-18
+by a separately spawned fresh-context session: contract and independence
+checks with the content test, the grader's own re-derivation of the
+cylinder generating function, the recurrence and the level-m
+valuation-bound induction, a third-route recomputation,
 reruns of the author evidence, the reviewer's leg and the eleven planted
 controls, and rulings on the two consequence-sentence findings.
 
@@ -42,7 +42,7 @@ controls, and rulings on the two consequence-sentence findings.
 
 [[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/planted_controls.py|planted_controls.py]]: ...
 
-[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L289 at revision 4b32b39b7 by a
+[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L289 as of 2026-09-18 by a
 fresh-context session (Claude Fable 5.1): the parity and C-step closed
 forms, the cylinder generating function and valuation-bound induction,
 the operator band and the two-branch transforms re-derived by hand and
@@ -52,8 +52,7 @@ load-bearing, two of them wording defects in consequence glosses.
 
 ***
 
-**Subject.** L289 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction of
+**Subject.** L289 as of 2026-09-18, read from a frozen extraction of
 these paths, so that the card body was not read: the `statement:` field of
 `collatz/theory/wall/foundations/L289_exact_mahler_data/_index.md` together
 with the card's Conventions and Scope paragraphs (the extraction rule sends
@@ -64,20 +63,20 @@ to the `statement:` field and the two paragraphs identical to the card's),
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` in that folder; the
 premise statement field of
 `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/_index.md`; and the
-L30 row of `collatz/standing.md` at `4b32b39b7` (the card's own row and its
+L30 row of `collatz/standing.md` as of 2026-09-18 (the card's own row and its
 front-matter `status` and `tier` were withheld from the reviewer). Also read,
 in a read-only worktree at that revision: `wiki/verification.md` (whole page),
 the Tiers section of `wiki/anatomy.md`, and `tools/__init__.py`,
 `tools/core/harness.py`, `tools/core/dyadic.py` and `tools/core/maps.py`, the
 shared package the evidence imports. The reviewer compared the extraction's
 `_proof.md`, `evidence/main.py` and `evidence/_index.md` byte for byte with
-`git show 4b32b39b7:<path>` and found them identical; the grader repeated the
-comparison against the worktree. The extraction is not retained, the subject
-being `git show 4b32b39b7:<path>`. No `evidence/verify/` folder existed under
-L289 at that revision and the evidence index recounted no earlier review. The
-reviewer did not read the card's Significance, Area frame, Standing and Roadmap
-text, the L30 card beyond its statement field, any other card, any research
-page, any review or grade, and ran no tree search.
+the committed files of 2026-09-18 and found them identical; the grader repeated
+the comparison against the worktree. The extraction is not retained; the
+subject is the named paths as they stood on 2026-09-18. No `evidence/verify/`
+folder existed under L289 on that date and the evidence index recounted no
+earlier review. The reviewer did not read the card's Significance, Area frame,
+Standing and Roadmap text, the L30 card beyond its statement field, any other
+card, any research page, any review or grade, and ran no tree search.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran eleven attacks and returned **refutation-failed** on
@@ -178,10 +177,10 @@ and the literal falsity of "constrains" recorded; each a wording matter in
 a non-load-bearing gloss), confirmed F3-F6 correct and cosmetic, read the
 consumed clause of L30 against L30's statement and its frozen standing row,
 and graded the report **PASS**, the verdict **refutation-failed**
-warranted: the tier-1 acceptance of the whole statement at `4b32b39b7`,
+warranted: the tier-1 acceptance of the whole statement as of 2026-09-18,
 applying to the statement field with its Conventions and Scope paragraphs,
-`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stand at
-`4b32b39b7`, under the five conditions below. No tier 2: L289 has no Lean
+`_proof.md`, `evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18, under the five conditions below. No tier 2: L289 has no Lean
 declaration and this was not a fidelity audit.
 
 **Readings recorded.** The acceptance covers the frozen statement under
@@ -220,8 +219,8 @@ filing:
    `planted_controls.py` with its `SRC` and `TOOLS` constants and the
    report's rerun lines rewritten to repository-relative paths, and the
    captured outputs of the author evidence in both modes, the reviewer's
-   leg and the planted controls; the subject identified by revision
-   `4b32b39b7` and paths; no names of people, seats, sessions or
+   leg and the planted controls; the subject identified by date
+   (2026-09-18) and paths; no names of people, seats, sessions or
    harnesses; `grader_checks.py` optionally filed as a third route. Met:
    this folder holds all of them (see Legs and Filing edits), and the
    optional `grader_checks.py` is filed with its output.
@@ -234,8 +233,8 @@ filing:
    subject. Met in this filing.
 3. Readings recorded: as above. Met; the wording repairs stand as a
    Roadmap item, not applied.
-4. Dependency at filing: L30 read as proved, tier 1, not stale at
-   `4b32b39b7`; the integrator confirms L30's live row at filing and
+4. Dependency at filing: L30 read as proved, tier 1, not stale as of
+   2026-09-18; the integrator confirms L30's live row at filing and
    records it here. Met: the live ledger at this filing reads L30 proved,
    tier 1, no stale mark (Dependency rows). Because the proof re-derives
    the one consumed clause inline, a later fall of L30 to tier 0 for want
@@ -248,8 +247,8 @@ filing:
    for L290's own review, and L290's proof does not cite L289.
 
 **Dependency rows.** As read: the report read the L30 row of
-`collatz/standing.md` at `4b32b39b7`, L30 proved, tier 1, no stale mark; L289's
-own row (proved, tier 0, no stale mark at that revision) was not in the
+`collatz/standing.md` as of 2026-09-18, L30 proved, tier 1, no stale mark;
+L289's own row (proved, tier 0, no stale mark at that revision) was not in the
 extraction. The proof consumes from L30 only "C is continuous on Z_2" (L30's
 setting sentence and clause (i)), which L30's statement asserts and the proof
 re-derives inline (each branch is affine on its clopen residue class); L30
@@ -260,7 +259,7 @@ read the live ledger and said so; the grader read the frozen row and deferred
 the live reading to filing. The live ledger at this filing reads the same L30
 row, proved, tier 1, no stale mark, with its record at
 `collatz/theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review/`,
-filed at `4b32b39b7`, before this one: the cited claim's acceptance precedes
+filed on 2026-09-18, before this one: the cited claim's acceptance precedes
 the citing claim's, and both cards record the order. This filing sets L289's
 row to tier 1 on this record.
 
@@ -272,18 +271,18 @@ condition says what its later standing does to this acceptance.
 
 **Reviewed bytes.** The `statement:` field with the Conventions and Scope
 paragraphs, `_proof.md`, `evidence/_index.md` and `evidence/main.py` are the
-reviewed bytes:
-`git diff 4b32b39b7 HEAD -- collatz/theory/wall/foundations/L289_exact_mahler_data`
-was empty before this filing, and this filing changes none of them. It
+reviewed bytes: before this filing the folder
+`collatz/theory/wall/foundations/L289_exact_mahler_data` was unchanged since
+2026-09-18, and this filing changes none of them. It
 changes the card's `tier:` line, `updated:` stamp and body (Standing and
 Roadmap), adds the `evidence/verify/` pages and this folder, and adds the
 `verify/` index row and a new `updated:` stamp to `evidence/_index.md`; the
 statement field, the Conventions and Scope paragraphs, `_proof.md`, the
 prose of `evidence/_index.md` and `evidence/main.py` are byte-identical to
-`4b32b39b7`, so the current text is the reviewed text. The reviewer's
-wording repairs are not applied; each is an edit to a reviewed byte and,
-when made, is a new frozen statement this record does not warrant,
-disclosed on the card's standing line.
+their text of 2026-09-18 (still so on 2026-10-03), so the current text is
+the reviewed text. The reviewer's wording repairs are not applied; each is
+an edit to a reviewed byte and, when made, is a new frozen statement this
+record does not warrant, disclosed on the card's standing line.
 
 **Legs.** `independent_checks.py` is the reviewer's exact-arithmetic leg
 (standard library only; exact integers and Fractions), on routes chosen to
@@ -355,7 +354,7 @@ and carry no weight of their own.
 
 **What the record covers and does not.** A refutation-charge whole-claim
 review of the statement with its Conventions and Scope paragraphs, the
-proof and the author evidence as written at `4b32b39b7`, under the full
+proof and the author evidence as written on 2026-09-18, under the full
 report contract: restatement, a checklist with every canonical mode given a
 verdict and the blemish above on seven named patterns, three re-derived
 weakest steps (the (3) induction's second case, the (2) series regrouping,

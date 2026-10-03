@@ -1,17 +1,17 @@
 ---
 name: theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review
 desc: |
-  Independent refutation-charge whole-claim review of L31 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refutation-failed; five
-  findings, none a counterexample or a defect in a load-bearing step) with a
-  standard-library leg and eleven mutants of the author evidence, and the
-  separate grader's grade (PASS; tier 1 asserted under its premise condition
-  on L29 and L30, the acceptance L31's tier 1 cites); both by fresh-context
-  sessions named by role and model.
+  Independent refutation-charge whole-claim review of L31 as of
+  2026-09-18T14:25:53Z: the reviewer's report (verdict refutation-failed;
+  five findings, none a counterexample or a defect in a load-bearing step)
+  with a standard-library leg and eleven mutants of the author evidence, and
+  the separate grader's grade (PASS; tier 1 asserted under its premise
+  condition on L29 and L30, the acceptance L31's tier 1 cites); both by
+  fresh-context sessions named by role and model.
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
-updated: 2026-09-18T21:10:00Z
+updated: 2026-10-03T02:29:25Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review
@@ -22,27 +22,28 @@ updated: 2026-09-18T21:10:00Z
 
 [[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/author_quick.log|author_quick.log]]: ...
 
-[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/grade|grade]]: Grade of the L31 refutation-charge whole-claim review at subject revision
-4b32b39b7 by a separately spawned fresh-context session (Claude Fable
-5.1): contract and independence checks with the content test, the grader's
-own re-derivation of the floor, the window and the empirical-measure
-packaging, reruns of the author evidence and the reviewer's leg, its own
-reproduction of Findings 1 and 2; grade PASS, tier 1 asserted conditional
-on L29 and L30 at tier at least 1 at filing.
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/grade|grade]]: Grade of the L31 refutation-charge whole-claim review as of
+2026-09-18T14:25:53Z by a separately spawned fresh-context session (Claude
+Fable 5.1): contract and independence checks with the content test, the
+grader's own re-derivation of the floor, the window and the
+empirical-measure packaging, reruns of the author evidence and the
+reviewer's leg, its own reproduction of Findings 1 and 2; grade PASS, tier
+1 asserted conditional on L29 and L30 at tier at least 1 at filing.
 
 [[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/independent_leg.out|independent_leg.out]]: ...
 
 [[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/independent_leg.py|independent_leg.py]]: ...
 
 [[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/mutants/_index|mutants/]]: The eleven mutants of the L31 review: copies of the frozen
-evidence/main.py at 4b32b39b7, each with one deliberate edit (the ceiling,
-a certificate digit, the period-18 odd count, the envelope constant, the
-floor constant 8 to 5, 6 and 7, the 7-chain past arrival, the gap bound,
-the tail band, the 0-run symbol), run in --quick mode: eight caught (exit
-1), the floor mutants 6 and 7 surviving in quick and full mode (Finding
-1), the gap mutant surviving as the sharp bound predicts.
+evidence/main.py as of 2026-09-18, each with one deliberate edit (the
+ceiling, a certificate digit, the period-18 odd count, the envelope
+constant, the floor constant 8 to 5, 6 and 7, the 7-chain past arrival,
+the gap bound, the tail band, the 0-run symbol), run in --quick mode:
+eight caught (exit 1), the floor mutants 6 and 7 surviving in quick and
+full mode (Finding 1), the gap mutant surviving as the sharp bound
+predicts.
 
-[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L31 at subject revision 4b32b39b7
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review/report|report]]: Refutation-charge whole-claim review of L31 as of 2026-09-18
 by a fresh-context session (Claude Fable 5.1): eleven attacks on clauses
 (i) to (vi) with a standard-library leg in exact arithmetic (the floor
 chain at and past arrival at 1, the enumeration of positive 3n-1 cycles,
@@ -52,10 +53,10 @@ in a load-bearing step; verdict refutation-failed.
 
 ***
 
-**Subject.** L31 at revision `4b32b39b7`
-(`4b32b39b725ee42af9a3d2dfdacdfcc00bab1495`), read from a frozen extraction
-taken from a read-only worktree of that revision, so that the card body was
-not read. Paths: the `statement:` field of
+**Subject.** L31 as of 2026-09-18T14:25:53Z, read from a frozen extraction
+taken from a read-only worktree that held the repository as it stood on
+that date, so that the card body was not read. Paths: the `statement:` field
+of
 `collatz/theory/wall/foundations/L31_divergent_boundary_conditions/_index.md`
 with the card's Conventions and Scope paragraphs (nothing else of the card),
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` in that folder; the
@@ -79,10 +80,10 @@ logarithmic comparison an integer-power inequality) and the Scope paragraph
 (pointwise throughout; (iv) rigorous empirical measures; the 2^{-72} clause
 conditional on its named external input). The grader read the same subject
 paths, the two premise statement fields and the two standing rows from a
-read-only worktree of that revision, checked the extraction byte-identical
-to `git show 4b32b39b7:<path>` for every file, and did not receive the
-reviewer's assignment text. The extraction is not retained; the subject is
-`git show 4b32b39b7:<path>`.
+read-only worktree of that state, checked the extraction byte-identical to
+the committed files of 2026-09-18T14:25:53Z for every file, and did not
+receive the reviewer's assignment text. The extraction is not retained; the
+subject is the named paths as they stood on 2026-09-18T14:25:53Z.
 
 **Verdict and grade.** The reviewer (fresh-context session, Claude Fable
 5.1; `report.md`) ran eleven attacks and returned **refutation-failed**: "No
@@ -149,11 +150,11 @@ code (Finding 5, low). Part (e): L29 and L30 with role, status, tier and
 stale mark from the frozen rows (below); no other claim is cited. The
 grader (separately spawned fresh-context session, Claude Fable 5.1;
 `grade.md`) found every contract part present and the independence record
-clean, confirmed the extraction byte-identical to the subject at
-`4b32b39b7`, re-derived the floor and window from the log accounting, the
-graded form, the empirical-measure packaging with the upper edge, support
-and connectedness, the rigidity certificate and the remaining clauses,
-reran the author evidence in both modes (exit 0, 7 checks) and the
+clean, confirmed the extraction byte-identical to the subject as of
+2026-09-18T14:25:53Z, re-derived the floor and window from the log
+accounting, the graded form, the empirical-measure packaging with the upper
+edge, support and connectedness, the rigidity certificate and the remaining
+clauses, reran the author evidence in both modes (exit 0, 7 checks) and the
 reviewer's leg (exit 0, ten checks), reproduced Finding 1 by its own
 instrumentation of `sweep_orbit` and its own sweep including arrival and
 six steps beyond (the 8-chain holds for every n_0 <= 5000, the 7-chain
@@ -162,8 +163,8 @@ its own enumeration, ruled Finding 2 a descriptor error and not a false
 clause, and recorded **PASS**. Tier asserted: 1, in the grader's words:
 "Under the tier law and the verification contract, a PASS grade on a
 refutation-charge whole-claim review whose verdict is refutation-failed is
-the tier-1 acceptance. This PASS is the tier-1 acceptance for L31 at
-revision 4b32b39b7." Tier 2 is not in question: no Lean declaration is
+the tier-1 acceptance. This PASS is the tier-1 acceptance for L31 as of
+2026-09-18T14:25:53Z." Tier 2 is not in question: no Lean declaration is
 involved.
 
 **Independence.** Fresh context on both sides: the reviewer read the
@@ -202,19 +203,19 @@ beyond the premise statements is consumed and that the definitional
 material is well defined without tier-0 input, and the grader re-read the
 frozen statement and proof and found the two citations to match
 `depends_on`, no consumed row omitted. The report read the L29 and L30 rows
-of `collatz/standing.md` at `4b32b39b7` from the extraction: L29 proved,
-tier 1; L30 proved, tier 1; no stale mark on either. The grader read the
-same frozen rows and the live `collatz/lemmas.md` and `collatz/standing.md`
-at `13fd3be16`: the same readings. At this filing the two rows read the
-same at `33f4df229`, the revision this landing builds on, and in the ledger
-regenerated at this landing (this landing changes neither), so the grade's
-first condition is met and part (e) is satisfied under the frozen and the
-live reading alike.
+of `collatz/standing.md` as of 2026-09-18T14:25:53Z from the extraction:
+L29 proved, tier 1; L30 proved, tier 1; no stale mark on either. The grader
+read the same frozen rows and the live `collatz/lemmas.md` and
+`collatz/standing.md` as of 2026-09-18T19:46:23Z: the same readings. At
+this filing the two rows read the same as of 2026-09-18T20:53:20Z, the
+revision this landing builds on, and in the ledger regenerated at this
+landing (this landing changes neither), so the grade's first condition is
+met and part (e) is satisfied under the frozen and the live reading alike.
 Neither premise consumes a claim (`depends_on: []` on both), so there is no
 cycle; each was accepted before this claim on its own filed record, L29 on
-the review at subject revision `cf5c9132f` under its card's
-`evidence/verify/refutation_review/` and L30 on the review at
-`c4f6a0b77` under its card's `evidence/verify/refutation_review/`;
+the review of 2026-09-18T02:57:59Z under its card's
+`evidence/verify/refutation_review/` and L30 on the review of
+2026-09-18T12:20:51Z under its card's `evidence/verify/refutation_review/`;
 the order is L29, L30, then L31. This filing sets L31's row to tier 1 on
 this record; the ledger regenerated at this landing reads the row so.
 
@@ -248,19 +249,19 @@ card's Roadmap and not made (condition 5).
 
 **Reviewed bytes and the findings.** The acceptance applies to the
 `statement:` field with its Conventions and Scope paragraphs, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py` as they stand at `4b32b39b7`,
-which are the current text:
-`git diff 4b32b39b7 HEAD -- collatz/theory/wall/foundations/L31_divergent_boundary_conditions`
-was empty before this filing, and this filing changes the card's `tier:`
-line, `updated:` stamp and body from its Standing paragraph onward, adds
-`evidence/verify/_index.md` and this folder, and changes `evidence/_index.md`
-only in its `evidence/verify/` link row (the verify page's description) and
-its `updated:` stamp; no reviewed byte changed, so the reviewed text is the
-current text. None of the findings is applied. Finding 2's repair (the
-descriptor "the two known positive 3n-1 cycles" made "the two known
-nontrivial positive 3n-1 cycles", or all three cycles named, in statement
-(vi), the proof's matching sentence, the Scope paragraph's "both known
-positive cycles", and the evidence program's docstring and index) and
+`evidence/_index.md` and `evidence/main.py` as they stood on
+2026-09-18T14:25:53Z, which are the current text: before this filing the
+folder `collatz/theory/wall/foundations/L31_divergent_boundary_conditions`
+was unchanged since 2026-09-18T14:25:53Z, and this filing changes the card's
+`tier:` line, `updated:` stamp and body from its Standing paragraph onward,
+adds `evidence/verify/_index.md` and this folder, and changes
+`evidence/_index.md` only in its `evidence/verify/` link row (the verify
+page's description) and its `updated:` stamp; no reviewed byte changed, so
+the reviewed text is the current text. None of the findings is applied.
+Finding 2's repair (the descriptor "the two known positive 3n-1 cycles" made
+"the two known nontrivial positive 3n-1 cycles", or all three cycles named,
+in statement (vi), the proof's matching sentence, the Scope paragraph's "both
+known positive cycles", and the evidence program's docstring and index) and
 Finding 3's restatement "for a divergent orbit" in the graded refinement
 are edits to reviewed bytes, the first two of them to the statement field,
 and each refreezes the statement and needs its own review; Finding 1's and
@@ -328,9 +329,9 @@ exit codes; the captures show what the legs print and carry no weight of
 their own.
 
 **What the record covers and does not.** A refutation-charge whole-claim
-review of the statement, proof and author evidence as written at
-`4b32b39b7`, under the full report contract: restatement of all six
-clauses, a checklist with every canonical mode, named pattern and the
+review of the statement, proof and author evidence as written on
+2026-09-18T14:25:53Z, under the full report contract: restatement of all
+six clauses, a checklist with every canonical mode, named pattern and the
 Collatz-specific item given a verdict, three re-derived weakest steps (the
 (iii)(b) substitution, the (iii)(c) graded refinement, the (iv)
 connectedness), the strongest attack (the tight points of the floor chain,
@@ -352,27 +353,27 @@ declaration is involved.
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended, each `title` its own
 heading. Inside the report, paths outside the repository change and nothing
-else: the frozen-revision item of the Subject block names the review
+else: the frozen-subject item of the Subject block names the review
 worktree neutrally ("a read-only worktree of that revision") in place of
 its path; the extraction item describes the extraction folder ("a scratch
-folder, not filed; the subject is `git show 4b32b39b7:<path>`") in place
-of its path; and the code-location item names this folder in place of the
-reviewer's scratch `work/` folder, says the two shim copies are not filed,
-and writes the repository root by role in the author-evidence rerun line in
-place of the review worktree's path, its lead-in saying so in place of
-"exactly as commissioned". Inside the grade, the subject item names the
-review worktree neutrally and the report-graded item names the filed
-`report.md` by repository path; `PYTHONPATH=<worktree>` in the grader's
-rerun note already named the worktree by role. The grade's independence
-section and the report's Limitations name the leg as
-`work/independent_leg.py` and the mutants as `work/mutants/`, the
-reviewer's scratch sub-folder at review and grading time; the leg sits
-flat in this folder under its own name and the mutants under `mutants/`.
-The grade's second condition, which says the report's paths are
-machine-local scratch and worktree paths, describes the report before
-filing and is met as this page describes. No mathematical sentence, count,
-finding, verdict or condition changed, and the reviewer's and the grader's
-spellings are kept (the report's "each a one-line change" is the
+folder, not filed (the subject is the paths below as they stood on
+2026-09-18)") in place of its path; and the code-location item names this
+folder in place of the reviewer's scratch `work/` folder, says the two shim
+copies are not filed, and writes the repository root by role in the
+author-evidence rerun line in place of the review worktree's path, its
+lead-in saying so in place of "exactly as commissioned". Inside the grade,
+the subject item names the review worktree neutrally and the report-graded
+item names the filed `report.md` by repository path;
+`PYTHONPATH=<worktree>` in the grader's rerun note already named the
+worktree by role. The grade's independence section and the report's
+Limitations name the leg as `work/independent_leg.py` and the mutants as
+`work/mutants/`, the reviewer's scratch sub-folder at review and grading
+time; the leg sits flat in this folder under its own name and the mutants
+under `mutants/`. The grade's second condition, which says the report's
+paths are machine-local scratch and worktree paths, describes the report
+before filing and is met as this page describes. No mathematical sentence,
+count, finding, verdict or condition changed, and the reviewer's and the
+grader's spellings are kept (the report's "each a one-line change" is the
 reviewer's description; the two mutants that touch two lines are noted
 under Legs). `independent_leg.py` and the eleven mutant copies contained no
 machine-local path and are filed as delivered. The outputs filed beside
@@ -382,6 +383,6 @@ grader, after the grade was written. The machine-local paths removed
 carried a home-directory user name and a scratch prefix holding the
 harness's temporary root and its session folder; no other name of a person,
 seat, session or harness was present to remove. Not retained: the
-extraction folder (the subject is `git show 4b32b39b7:<path>`), the two
-shim copies of the shared package, and any grader script. Reviewer and
-grader are identified by role and model only.
+extraction folder (the subject is the named paths as they stood on
+2026-09-18T14:25:53Z), the two shim copies of the shared package, and any
+grader script. Reviewer and grader are identified by role and model only.
