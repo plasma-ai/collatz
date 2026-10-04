@@ -66,9 +66,12 @@ its receipt names that fork commit.
 **Engine identity.** Record the installed Fractal checkout's commit and dirty
 state and the same for the installed wiki package, with `fractal --version`. The
 commit identifies the engine; the version string does not move with development.
-If the engine commit differs from the one the readiness record accepted, stop
-until the maintainer names the engine: a changed engine repeats the readiness
-guide's no-model checks and a bounded live acceptance.
+If the engine commit differs from the one the readiness record accepted, other
+than by a hotfix the captain made during the run under the hotfix rule
+("Decisive defects" below), stop until the maintainer names the engine: a
+changed engine repeats the readiness guide's no-model checks and a bounded live
+acceptance. A hotfix made under that rule does not stop the run; any other
+change to the engine still does.
 
 **Environment identities.** Record the Fractal interpreter's package versions
 and its pricing entries for both routes, the agent binaries' versions, `uv`,
@@ -530,9 +533,15 @@ corpus, the campaign files, the wiki tooling, the engine), repair what this
 repository owns, and repeat with a freshly initialized node, never a reseed,
 inside the arming rule; pause the affected branch if later nodes depend on the
 behavior, and say so in a checkpoint report. A behavior the engine or the wiki
-package owns is recorded with its records and reported to their maintainers;
-this repository patches neither. A finding that is not decisive is recorded and
-the run continues.
+package owns is recorded with its records and reported to their maintainers. The
+hotfix rule: the captain may hotfix the local dev checkout of the engine or the
+wiki tool during a run when the fix is small, easy, and very helpful or
+necessary. The fix is committed on that checkout's dev branch with a message
+naming the defect; it is applied between steps where it can wait, since the
+editable install takes effect at once; the ledger records the commit, the time,
+the reason and the nodes running; and it is reported to the maintainer at the
+next checkpoint. A larger fix stops the affected nodes and goes to the
+maintainer. A finding that is not decisive is recorded and the run continues.
 
 ## Lean and memory
 
@@ -647,11 +656,11 @@ total against the cap with headroom, the preflights excluded and said so, the
 statement that every figure is an estimate and no provider reading was taken,
 the verdict per node, the decisive defects, the findings in three classes (the
 corpus and campaign files, the wiki tooling, the engine), the engine bytes
-rechecked unchanged, the nodes stopped or retired, and the clone's disposition.
-The clone is long-lived across waves; `remove_clone.sh` runs only when the
-maintainer retires it, after every batch is pushed and every receipt folder is
-complete. Before the captain leaves, the idle list prints `[]` and the
-classifier shows no live row.
+rechecked against the accepted commit plus the run's recorded hotfixes, the
+nodes stopped or retired, and the clone's disposition. The clone is long-lived
+across waves; `remove_clone.sh` runs only when the maintainer retires it, after
+every batch is pushed and every receipt folder is complete. Before the captain
+leaves, the idle list prints `[]` and the classifier shows no live row.
 
 **The closeout evidence run.** After the tree has stopped, the idle list
 printing `[]` and the classifier showing no live row, and after the last
