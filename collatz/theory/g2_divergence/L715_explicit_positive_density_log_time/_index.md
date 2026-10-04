@@ -121,7 +121,8 @@ From 2026-09-08 to 2026-10-01 `lean/` changed in comments of 36 of this
 claim's modules (`FidelitySpec.lean` among them) and, outside the claim, in
 tooling and other claims; the statement, constants, `Fidelity.lean`,
 `Proof.lean`, the seven definition sources and the three toolchain pins are
-unchanged, and no fresh non-author clean gate has checked the current tree.
+unchanged; the non-author clean gate of 2026-10-04 (above) checked the current
+tree.
 
 The paper's version 2.1 (September 6, 2026), now the file held on the source
 card, was read against every statement this card and the fidelity record

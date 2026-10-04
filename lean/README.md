@@ -164,15 +164,19 @@ refusal suite under `scripts/selftest/` cannot exercise the surface check, since
 a fixture adds a probe module and cannot change an existing definition; the
 check's bite was shown on 2026-10-04 by an edit of a reached definition that
 moved the row and a restoration that brought the manifest back byte for byte,
-recorded outside the repository. Pretty-print churn at toolchain bumps is
-accepted: visible, diffable, reviewable. The top-level `compiler` array lists
-every admitted axiom in the corpus the same way, so a result without a claim row
-is still visible; a kernel-only corpus writes `"compiler": []` in every row and
-at top level. The `declarations` array is the cross-check surface the repo-level
-reference linter (`collatz reflint`) joins against claim frontmatter (`lean:`
-fields, tiers) in `collatz/theory/`; reflint also gates each row's `depends`
-against the claim page's `depends_on` disclosure and joins each row's `compiler`
-list to the card's `assumes: compiler` in both directions.
+recorded outside the repository. `scripts/claim_carry_forward.py` compares a
+claim's row, surface included, and its card's statement field between two trees:
+the mechanical check of the carry-forward rule's clause (b)
+(`wiki/verification.md` "Exact subjects and durable evidence"). Pretty-print
+churn at toolchain bumps is accepted: visible, diffable, reviewable. The
+top-level `compiler` array lists every admitted axiom in the corpus the same
+way, so a result without a claim row is still visible; a kernel-only corpus
+writes `"compiler": []` in every row and at top level. The `declarations` array
+is the cross-check surface the repo-level reference linter (`collatz reflint`)
+joins against claim frontmatter (`lean:` fields, tiers) in `collatz/theory/`;
+reflint also gates each row's `depends` against the claim page's `depends_on`
+disclosure and joins each row's `compiler` list to the card's
+`assumes: compiler` in both directions.
 
 ## Building
 
@@ -224,11 +228,11 @@ scripts/gate.sh --clean [rev]   # default rev: HEAD
 Unknown flags and extra arguments fail before any build. Uncommitted changes are
 not part of a clean revision check. The validated-tree receipt that the root
 gate's `--lean-if-changed` reads is a gate convenience and never an acceptance
-record; a tier-2 warrant stays bound to the Lean tree that its dated non-author
-clean gate checked, keyed to the Lean build inputs, until a fresh non-author
-clean gate; a change touching only Markdown, license texts or attribution
-records under `lean/` leaves it in force (`wiki/verification.md`). See
-[wiki/tools.md](../wiki/tools.md) for the receipt contract.
+record; a tier-2 warrant is bound to the Lean tree that its dated non-author
+clean gate checked and carries forward over later changes to the Lean build
+inputs while the ordinary gate passes and the claim's statement is unchanged in
+meaning (`wiki/verification.md`). See [wiki/tools.md](../wiki/tools.md) for the
+receipt contract.
 
 Toolchain and mathlib pins (`lean-toolchain`, `lakefile.toml`,
 `lake-manifest.json`) move only by explicit corpus-level decision, never as a

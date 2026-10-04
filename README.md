@@ -57,6 +57,9 @@ explains how to read, contribute to, and verify the corpus.
   with [tools/README.md](tools/README.md)
 - `tests/` — all Python tooling and repository tests, outside the mathematical
   corpus
+- `scripts/` — standalone maintenance programs run from the repository root,
+  such as the tier-2 carry-forward check; start with
+  [scripts/README.md](scripts/README.md)
 - `campaign/` — optional templates and the reference wiki in `campaign/guides/`;
   start with [campaign/README.md](campaign/README.md)
 - `pyproject.toml` and `uv.lock` — the single Python project configuration and
