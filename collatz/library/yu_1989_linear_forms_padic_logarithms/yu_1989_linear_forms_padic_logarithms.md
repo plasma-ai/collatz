@@ -35,8 +35,6 @@ The authors are requested to submit papers in two copies to the above address
 Die Autoren sind gebeten um Zusendung von 2 Exemplaren jeder Arbeit an die obige Adresse  
 Рукописи статей редакция просит предлагать в двух экземплярах на вышеуказанный адрес
 
-© Copyright by Państwowe Wydawnictwo Naukowe, Warszawa 1989
-
 ISBN 83-01-09179-7  ISSN 0065-1036
 
 PRINTED IN POLAND

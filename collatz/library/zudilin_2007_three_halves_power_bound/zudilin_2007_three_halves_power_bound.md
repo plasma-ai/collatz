@@ -14,8 +14,6 @@ Tome 19, n° 1 (2007), p. 311-323.
 
 <http://jtnb.cedram.org/item?id=JTNB_2007__19_1_311_0>
 
-© Université Bordeaux 1, 2007, tous droits réservés.
-
 L’accès aux articles de la revue « Journal de Théorie des Nom-  
 bres de Bordeaux » (http://jtnb.cedram.org/), implique l’accord  
 avec les conditions générales d’utilisation (http://jtnb.cedram.  

@@ -28,8 +28,6 @@ des établissements d’enseignement et de recherche
 français ou étrangers, des laboratoires publics ou  
 privés.
 
-Distributed under a Creative Commons CC BY 4.0 - Attribution - International License
-
 # Collatz High Cycles Do Not Exist
 
 Kevin Knight

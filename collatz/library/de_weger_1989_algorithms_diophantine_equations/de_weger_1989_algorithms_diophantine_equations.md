@@ -48,7 +48,6 @@ Centre for Mathematics and Computer Science
 ISBN 90 6196 375 3  
 NUGI-code: 811
 
-Copyright © 1989, Stichting Mathematisch Centrum, Amsterdam  
 Printed in the Netherlands
 
 ACKNOWLEDGEMENTS.

@@ -26,8 +26,6 @@ Consider all the integers not exceeding $x$ with the property that in the system
 number to base $g$ all their digits belong to a given set $\mathcal{D} \subset \{0, 1, \ldots, g, -1\}$. The  
 distribution of these integers in residue classes to “not very large” moduli is studied.
 
-© 1998 Academic Press
-
 ## SECTION 1
 
 Throughout this paper we use the following notations: We denote by  

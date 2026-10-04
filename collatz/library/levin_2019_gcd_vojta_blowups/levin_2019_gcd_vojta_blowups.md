@@ -2,8 +2,7 @@
 
 Aaron Levin$^{1}$
 
-Received: 18 April 2017 / Accepted: 26 September 2018 / Published online: 4 October 2018  
-© Springer-Verlag GmbH Germany, part of Springer Nature 2018
+Received: 18 April 2017 / Accepted: 26 September 2018 / Published online: 4 October 2018
 
 **Abstract** We give results and inequalities bounding the greatest common divisor of multivariable polynomials evaluated at $S$-unit arguments, generalizing to an arbitrary number of variables results of Bugeaud–Corvaja–Zannier, Hernández–Luca, and Corvaja–Zannier. In closely related results, and in line with observations of Silverman, we prove special cases of Vojta’s conjecture for blowups of toric varieties. As an application, we classify when terms from simple linear recurrence sequences can have a large greatest common divisor (in an appropriate sense). The primary tool used in the proofs is Schmidt’s Subspace Theorem from Diophantine approximation.
 

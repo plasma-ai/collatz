@@ -50,8 +50,6 @@ The Pitt Building, Trumpington Street, Cambridge CB2 1RP
 32 East 57th Street, New York, NY 10022, USA  
 10 Stamford Road, Oakleigh, Melbourne 3166, Australia
 
-© Cambridge University Press 1987
-
 First published 1987  
 First paperback edition (with additions) 1989
 

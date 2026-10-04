@@ -14,8 +14,6 @@ Tome 18, n° 2 (2006), p. 299-313.
 
 <http://jtnb.cedram.org/item?id=JTNB_2006__18_2_299_0>
 
-© Université Bordeaux 1, 2006, tous droits réservés.
-
 L’accès aux articles de la revue « Journal de Théorie des Nombres  
 de Bordeaux » (http://jtnb.cedram.org/), implique l’accord avec  
 les conditions générales d’utilisation (http://jtnb.cedram.org/  

@@ -27,7 +27,7 @@ $$
 =\dim(\text{Ker }Q\cap\text{Ran }P)-\dim(\text{Ker }P\cap\text{Ran }Q)
 $$
 
-is an integer. We also prove that there exists a unitary $V$ interchanging $P$ and $Q$ if and only if this integer is 0. © 1994 Academic Press, Inc.
+is an integer. We also prove that there exists a unitary $V$ interchanging $P$ and $Q$ if and only if this integer is 0.
 
 ## 1. INTRODUCTION
 

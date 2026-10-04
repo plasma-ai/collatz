@@ -46,7 +46,6 @@ English translation edited by Herbert Eagle, Brown University
 THE UNIVERSITY OF CHICAGO PRESS, CHICAGO & LONDON  
 The University of Toronto Press, Toronto 5, Canada
 
-*© 1964 by The University of Chicago. All rights reserved*  
 *Published 1964. First Phoenix Edition 1964. Composed and*  
 *printed by* THE UNIVERSITY OF CHICAGO PRESS, *Chicago,*  
 *Illinois, U.S.A.*

@@ -14,8 +14,6 @@ Tome 18, n° 1 (2006), p. 125-146.
 
 <http://jtnb.cedram.org/item?id=JTNB_2006__18_1_125_0>
 
-© Université Bordeaux 1, 2006, tous droits réservés.
-
 L’accès aux articles de la revue « Journal de Théorie des Nombres de Bordeaux » (<http://jtnb.cedram.org/>), implique l’accord avec les conditions générales d’utilisation (<http://jtnb.cedram.org/legal/>). Toute reproduction en tout ou partie cet article sous quelque forme que ce soit pour tout usage autre que l’utilisation à fin strictement personnelle du copiste est constitutive d’une infraction pénale. Toute copie ou impression de ce fichier doit contenir la présente mention de copyright.
 
 *Journal de Théorie des Nombres*  

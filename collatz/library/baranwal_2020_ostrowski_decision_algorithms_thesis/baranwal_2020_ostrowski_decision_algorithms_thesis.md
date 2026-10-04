@@ -15,8 +15,6 @@ Computer Science
 
 Waterloo, Ontario, Canada, 2020
 
-© Aseem Raj Baranwal 2020
-
 ## **Author’s Declaration**
 
 I hereby declare that I am the sole author of this thesis. This is a true copy of the thesis, including any required final revisions, as accepted by my examiners.

@@ -46,12 +46,6 @@ Published in the United States of America by Cambridge University Press, New Yor
 www.cambridge.org  
 Information on this title: www.cambridge.org/9780521823326
 
-© Jean-Paul Allouche & Jeffrey Shallit 2003
-
-This book is in copyright. Subject to statutory exception and to the provision of  
-relevant collective licensing agreements, no reproduction of any part may take place  
-without the written permission of Cambridge University Press.
-
 First published in print format 2003
 
 ISBN-13    978-0-511-06208-7 eBook (NetLibrary)  

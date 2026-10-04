@@ -22,8 +22,6 @@ DEDICATED TO THE MEMORY OF THEODOR SCHNEIDER
 A linear independence measure is obtained for certain values of  
 a $p$-adic function $\sum_{n=0}^{\infty} q^{n(n-1)/2}z^n$, where $q \in \mathbb{Q}$, $0 < |q|_p < 1$.
 
-© 1991 Academic Press, Inc.
-
 1. INTRODUCTION
 
 In 1921 Tschakaloff [10] proved the linear independence over $\mathbb{Q}$ of  

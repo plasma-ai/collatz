@@ -10,8 +10,6 @@ K. GYŐRY
 
 <http://www.numdam.org/item?id=CM_1988__66_3_329_0>
 
-© Foundation Compositio Mathematica, 1988, tous droits réservés.
-
 L’accès aux archives de la revue « Compositio Mathematica » (http:  
 //http://www.compositio.nl/) implique l’accord avec les conditions gé-  
 nérales d’utilisation (http://www.numdam.org/conditions). Toute utilisa-  

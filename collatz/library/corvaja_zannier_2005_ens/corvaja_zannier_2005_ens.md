@@ -10,13 +10,9 @@ After proving a general theorem, we shall give diophantine applications to certa
 
 In the course of the proofs we shall also develop a theory for those algebraic subgroups of $\mathbf{G}_m^n$ whose Zariski closure in $\mathbf{A}^n$ contains the origin. Among others, we shall prove a structure theorem for the family of such subgroups contained in a given analytic hypersurface, obtaining conclusions similar to the case of algebraic varieties.
 
-© 2005 Elsevier SAS
-
 RÉSUMÉ. – En analogie avec les équations algébriques en $S$-unités, on considère ici des points $S$-unités sur une hypersurface *analytique*. On dérive d'un énoncé général des applications à des problèmes sur les points entiers des sous-variétés de $\mathbf{A}^1 \times \mathbf{G}_m^n$. En plus, on déduit un analogue d'un lemme de zéros de Masser, qui intervient dans la méthode de Mahler en transcendance.
 
 Lors de la démonstration de ces résultats, on développe une théorie des sous-groupes algébriques de $\mathbf{G}_m^n$ dont la clôture de Zariski dans $\mathbf{A}^n$ contient l'origine. En particulier, on démontre un théorème de structure pour la famille de tels sous-groupes contenus dans une hypersurface analytique, en obtenant une conclusion analogue à celle du cas des variétés algébriques.
-
-© 2005 Elsevier SAS
 
 ## 1. Introduction
 

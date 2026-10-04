@@ -9,7 +9,7 @@ K. R. MATTHEWS AND G. M. LEIGH
 
 Received February 1, 1985
 
-In this note we remark that while much of the theory of a recent paper of Matthews and Watts on mappings $T:\mathbf{Z}\to\mathbf{Z}$ generalizing the Syracuse algorithm also goes over to mappings $T:F_q[x]\to F_q[x]$, the conjectural picture is not as clear for polynomials. We exhibit two divergent trajectories which possess an unexpected regularity, and which do not obey a certain expected uniformity of distribution. © 1987 Academic Press, Inc.
+In this note we remark that while much of the theory of a recent paper of Matthews and Watts on mappings $T:\mathbf{Z}\to\mathbf{Z}$ generalizing the Syracuse algorithm also goes over to mappings $T:F_q[x]\to F_q[x]$, the conjectural picture is not as clear for polynomials. We exhibit two divergent trajectories which possess an unexpected regularity, and which do not obey a certain expected uniformity of distribution.
 
 ## 1. INTRODUCTION
 

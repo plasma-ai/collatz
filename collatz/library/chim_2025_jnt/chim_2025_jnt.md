@@ -43,8 +43,6 @@ We prove explicit lower bounds for linear forms in two $p$-adic logarithms. More
 
 This work is a $p$-adic analogue of Gouillon's explicit lower bounds in the complex case. Our upper bound for $v_p(\Lambda)$ has an explicit constant of reasonable size and the dependence of the bound on $B$ (a quantity depending on $b_1$ and $b_2$) is $\log B$, instead of $(\log B)^2$ as in the work of Bugeaud and Laurent in 1996.
 
-© 2024 The Author. Published by Elsevier Inc. This is an open access article under the CC BY-NC-ND license (<http://creativecommons.org/licenses/by-nc-nd/4.0/>).
-
 ## Contents
 
 1. Introduction . . . . . 296  
@@ -56,8 +54,6 @@ This work is a $p$-adic analogue of Gouillon's explicit lower bounds in the comp
 *E-mail addresses:* [chim@math.tugraz.at](mailto:chim@math.tugraz.at), [chim@alumni.tugraz.at](mailto:chim@alumni.tugraz.at).
 
 https://doi.org/10.1016/j.jnt.2024.07.012
-
-0022-314X/© 2024 The Author. Published by Elsevier Inc. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 6. Analytic upper bound for $|\gamma|_p$ ........................................ 318  
 7. Proof of the Main Proposition ................................................ 332  

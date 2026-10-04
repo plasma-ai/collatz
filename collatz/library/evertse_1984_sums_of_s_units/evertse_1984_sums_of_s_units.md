@@ -8,8 +8,6 @@ JAN-HENDRIK EVERTSE
 
 <http://www.numdam.org/item?id=CM_1984__53_2_225_0>
 
-© Foundation Compositio Mathematica, 1984, tous droits réservés.
-
 L’accès aux archives de la revue « Compositio Mathematica » (<http://http://www.compositio.nl/>) implique l’accord avec les conditions générales d’utilisation (<http://www.numdam.org/conditions>). Toute utilisation commerciale ou impression systématique est constitutive d’une infraction pénale. Toute copie ou impression de ce fichier doit contenir la présente mention de copyright.
 
 NUMDAM

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "timestamp": "2026-10-02T15:48:46.943972Z",
-  "run": "2026-10-02T15:48:38.443616Z",
+  "timestamp": "2026-10-04T21:52:21.827117Z",
+  "run": "2026-10-04T21:52:13.867293Z",
   "mdconvert": "0.0.0",
   "seed": "repair",
-  "seed_sha256": "7112f1aeb16621e5c713e062acd4814115798f6bafbde30417a62aaa80e583ac",
+  "seed_sha256": "ecf40a0af489cd005c79c1487428522ac3260816e7772466f0fa430e31b8916c",
   "seed_origin": "auto",
   "protected": null,
   "scan": false,
@@ -42,7 +42,7 @@
       "chars": 24541,
       "sha256": "9be9ad71e26f4a7270225afb8a201e1a6e4a91e933ddfe901dd87174e4bb6ee7",
       "notes": null,
-      "similarity": 0.7837233566850499,
+      "similarity": null,
       "tokens": 3361
     },
     "marker": {
@@ -54,7 +54,7 @@
       "chars": 19425,
       "sha256": "e2d5c9cd6804308510fbec1eace15ad7ca1d3d2abef668b192621f68a94698c2",
       "notes": null,
-      "similarity": 0.7236804967541631,
+      "similarity": null,
       "tokens": 3596
     },
     "marker-ocr": {
@@ -78,7 +78,7 @@
       "chars": 18515,
       "sha256": "e24824e5e82d0b808dfdc992ce3feee5f1055594d727928dc20c05d3098a5bc0",
       "notes": null,
-      "similarity": 0.7923152433038845,
+      "similarity": null,
       "tokens": 3662
     },
     "markitdown": {
@@ -118,16 +118,16 @@
       "tokens": null
     },
     "repair": {
-      "timestamp": "2026-10-02T15:48:46.943972Z",
-      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d join=1",
+      "timestamp": "2026-10-04T21:52:21.818458Z",
+      "version": "pymupdf==1.28.0 model=gpt-5.6-luna effort=max recipe=e3f1e0aef255cc5d71d1a60ebd60266e10d606e35362234b7adb6977974a2a9d join=2",
       "status": "ok",
       "seconds": 3763.654,
       "pages": 9,
-      "chars": 19122,
-      "sha256": "7112f1aeb16621e5c713e062acd4814115798f6bafbde30417a62aaa80e583ac",
+      "chars": 18963,
+      "sha256": "ecf40a0af489cd005c79c1487428522ac3260816e7772466f0fa430e31b8916c",
       "notes": null,
       "similarity": 1.0,
-      "tokens": 3380
+      "tokens": 3361
     }
   },
   "executions": {

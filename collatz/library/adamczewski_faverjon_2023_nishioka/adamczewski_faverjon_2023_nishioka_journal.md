@@ -17,10 +17,6 @@ Published online: 7 September 2023
 
 https://doi.org/10.5802/crmath.458
 
-This article is licensed under the  
-CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL LICENSE.  
-http://creativecommons.org/licenses/by/4.0/
-
 *Les Comptes Rendus. Mathématique sont membres du  
 Centre Mersenne pour l’édition scientifique ouverte*  
 www.centre-mersenne.org  

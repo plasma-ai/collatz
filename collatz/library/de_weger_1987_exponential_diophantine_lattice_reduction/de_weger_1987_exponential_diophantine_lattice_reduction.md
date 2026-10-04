@@ -9,7 +9,7 @@ Postbus 9512, 2300 RA Leiden, The Netherlands*
 
 Received June 5, 1986
 
-Let $S$ be the set of all positive integers with prime divisors from a fixed finite set of primes. Algorithms are given for solving the diophantine inequality $0 < x - y < y^\delta$ in $x, y \in S$ for fixed $\delta \in (0, 1)$, and for the diophantine equation $x + y = z$ in $x, y, z \in S$. The method is based on multi-dimensional diophantine approximation, in the real and $p$-adic case, respectively. The main computational tool is the $L^3$-Basis Reduction Algorithm. Elaborate examples are presented. © 1987 Academic Press, Inc.
+Let $S$ be the set of all positive integers with prime divisors from a fixed finite set of primes. Algorithms are given for solving the diophantine inequality $0 < x - y < y^\delta$ in $x, y \in S$ for fixed $\delta \in (0, 1)$, and for the diophantine equation $x + y = z$ in $x, y, z \in S$. The method is based on multi-dimensional diophantine approximation, in the real and $p$-adic case, respectively. The main computational tool is the $L^3$-Basis Reduction Algorithm. Elaborate examples are presented.
 
 ## 1. INTRODUCTION
 

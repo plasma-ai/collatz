@@ -39,8 +39,6 @@ Prime power
 
 For a fixed integer $g \geq 2$, we consider the distribution of powers $g^n$ in the residue ring modulo a large power of a fixed prime. We also give an application of this result to the exponential pseudorandom number generator modulo such prime powers.
 
-© 2014 Elsevier Inc. All rights reserved.
-
 ---
 
 ## 1. Introduction

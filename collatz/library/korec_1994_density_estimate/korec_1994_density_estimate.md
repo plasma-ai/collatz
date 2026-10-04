@@ -8,8 +8,6 @@ Persistent URL: http://dml.cz/dmlcz/133225
 
 **Terms of use:**
 
-© Mathematical Institute of the Slovak Academy of Sciences, 1994
-
 Institute of Mathematics of the Academy of Sciences of the Czech Republic provides access to digitized documents strictly for personal use. Each copy of any part of this document must contain these *Terms of use*.
 
 [[figure: DML-CZ logo]]

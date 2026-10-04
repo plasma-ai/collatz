@@ -14,8 +14,6 @@ Tome 18, n° 1 (2006), p. 125-146.
 
 <http://jtnb.cedram.org/item?id=JTNB_2006__18_1_125_0>
 
-© Université Bordeaux 1, 2006, tous droits réservés.
-
 L’accès aux articles de la revue « Journal de Théorie des Nom-  
 bres de Bordeaux » (http://jtnb.cedram.org/), implique l’accord  
 avec les conditions générales d’utilisation (http://jtnb.cedram.  

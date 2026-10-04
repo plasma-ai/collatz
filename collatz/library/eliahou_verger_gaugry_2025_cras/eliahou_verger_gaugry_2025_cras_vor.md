@@ -20,12 +20,6 @@ Online since: 20 May 2025
 
 <https://doi.org/10.5802/crmath.662>
 
-[[figure: Creative Commons “CC BY” badge]]
-
-This article is licensed under the  
-CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL LICENSE.  
-http://creativecommons.org/licenses/by/4.0/
-
 [[figure: colorful geometric logo reading “CENTRE MERSENNE”]]
 
 *The Comptes Rendus. Mathématique are a member of the  
