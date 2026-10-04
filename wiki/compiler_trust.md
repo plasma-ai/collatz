@@ -210,13 +210,14 @@ A problem is closed on a claim when a proof or disproof of it flips a status
 resting on that claim. The pass is owed for every claim reached from the closing
 claim through `depends_on` that carries `assumes: compiler`. It is a proof-only
 change: the statement declaration and the card's `statement:` field stay
-byte-identical, so the fidelity acceptance carries over, and a fresh non-author
-clean gate of the changed tree re-binds the tier-2 warrant; the change drops
-`assumes: compiler` and the compiler sentence. Until it lands, the page that
-presents the solution — a problem page where the repository has one, otherwise
-the closing claim's standing paragraph — carries the disclosure sentence: "The
-accepted proof assumes the compiler under `wiki/compiler_trust.md`; the
-kernel-only pass is owed for this closure."
+byte-identical, so the fidelity acceptance carries over; the change drops
+`assumes: compiler` and the compiler sentence, which moves the claim's manifest
+row (its axioms), so under the carry-forward rule the warrant is re-bound by a
+grade or decision for the claim citing the pass and the ordinary gate that
+checked it. Until it lands, the page that presents the solution — a problem page
+where the repository has one, otherwise the closing claim's standing paragraph —
+carries the disclosure sentence: "The accepted proof assumes the compiler under
+`wiki/compiler_trust.md`; the kernel-only pass is owed for this closure."
 
 Here a full problem, for the pass, is the conjecture itself, closed when a claim
 stating it flips to proved or refuted. A closure of one of the four named
@@ -253,9 +254,10 @@ under its own rule.
 
 A toolchain or Mathlib pin change re-mints the axioms, whose names and counts
 may change; the audit re-evaluates them and `--emit` rewrites the rows. The pin
-files are build inputs under `lean/`, so a tier-2 warrant bound to the earlier
-tree takes a fresh non-author clean gate of the new one, as for any change to
-the build inputs. No replay record, receipt, invalidation rule or
+files are build inputs under `lean/`, and a pin change falls back to the full
+re-check: a tier-2 warrant bound to the earlier tree takes a fresh non-author
+clean gate of the new one, since the carry-forward rule's mechanical check stops
+at the Mathlib boundary. No replay record, receipt, invalidation rule or
 `standing: stale` semantics attaches to a compiler-assumed proof: the gate is
 the replay, and a false evaluation fails it. A kernel-only proof of the same
 declaration removes the assumption by dropping the key and the compiler sentence

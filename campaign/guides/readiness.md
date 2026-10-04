@@ -189,11 +189,11 @@ gate should visibly skip unchanged, previously validated Lean inputs while
 running the other checks. Missing, invalid or mismatched receipts must not grant
 that skip. Input changes during Lean validation must fail and leave no new
 receipt. The validated-tree receipt is a gate convenience and never an
-acceptance record; a tier-2 warrant stays bound to the Lean tree that its dated
-non-author clean gate checked, keyed to the Lean build inputs, until a fresh
-non-author clean gate; a change touching only Markdown, license texts or
-attribution records under `lean/` leaves it in force (`wiki/verification.md`).
-Parent merge validation remains full; check the actual final bytes after hooks.
+acceptance record; a tier-2 warrant is bound to the Lean tree that its dated
+non-author clean gate checked and carries forward over later changes to the Lean
+build inputs while the ordinary gate passes and the claim's statement is
+unchanged in meaning (`wiki/verification.md`). Parent merge validation remains
+full; check the actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three

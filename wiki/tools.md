@@ -125,11 +125,10 @@ gate executes it.
   failure, that writes nothing. A commit made without running the gate still
   invalidates: the receipt names content, not a commit. A receipt whose
   `version` is not 2 reads as absent. The receipt is a gate convenience and
-  never an acceptance record; a tier-2 warrant stays bound to the Lean tree that
-  its dated non-author clean gate checked, keyed to the Lean build inputs, until
-  a fresh non-author clean gate; a change touching only Markdown, license texts
-  or attribution records under `lean/` leaves it in force
-  (`wiki/verification.md`).
+  never an acceptance record; a tier-2 warrant is bound to the Lean tree that
+  its dated non-author clean gate checked and carries forward over later changes
+  to the Lean build inputs while the ordinary gate passes and the claim's
+  statement is unchanged in meaning (`wiki/verification.md`).
 - The launcher refuses a cold `lean/.lake` cache before any build (see
   `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
   shell's command-not-found exit (127), also before any build. Either way a

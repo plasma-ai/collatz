@@ -332,11 +332,14 @@ inside them honest.
   mutating a shared definition leaves every manifest field byte-identical.
   Claims consuming bare-namespace constants in their statements are exposed. A
   fresh build plus `audit --check` verifies the present tree; the blind spot
-  concerns change detection, not a substitute for that verification. The gap is
-  the absence of a per-claim `sharedDeps` digest (each bare-`Collatz` constant
-  the statement closure reaches, digested by the same pinned `ppExpr` pipeline);
-  closing it is an additive audit change made on its own, never during unrelated
-  mathematical work.
+  concerns change detection, not a substitute for that verification. The row's
+  `surface` fingerprint, once the audit records it, closes that gap by digesting
+  the statement's whole definitional closure within the corpus (each
+  bare-`Collatz` constant the statement closure reaches), an additive audit
+  change made on its own, never during unrelated mathematical work; until then
+  `scripts/claim_carry_forward.py` admits only comment-only changes inside the
+  claim's import closure ([[verification]] "Exact subjects and durable
+  evidence", the carry-forward rule).
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law applied to statement-correspondence and verification packs,
   as a manual review checklist of four classes: `mutable_generated_digest` (a

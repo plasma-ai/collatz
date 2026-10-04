@@ -149,4 +149,10 @@ covering argument reaching prescribed starts. L715 supplies a positive-density
 set of convergent starts; that additional bridge remains unproved.
 
 - [ ] The keeper comparison and a fresh non-author clean gate of the current
-  Lean tree, cited by a decision that applies the graded account.
+  Lean tree, cited by a decision that applies the graded account. Under the
+  carry-forward rule of 2026-10-04 (`wiki/verification.md` "Exact subjects
+  and durable evidence") no fresh non-author clean gate is owed after a later
+  change under `lean/`: the warrant carries forward while the ordinary gate
+  passes and the statement is unchanged in meaning, checked by
+  `scripts/claim_carry_forward.py`, and a change to the statement's meaning
+  ends coverage of the new tree until the claim is re-graded.

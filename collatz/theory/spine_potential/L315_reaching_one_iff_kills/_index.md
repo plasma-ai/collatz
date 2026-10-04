@@ -139,7 +139,13 @@ chapter's three kill shells, which stay open by design]].
   asserted) and the non-author clean-checkout Lean gate at filing -- is
   filed under `evidence/verify/statement_fidelity/`.
 - [ ] A fresh non-author clean gate of the current Lean tree, cited by a
-  decision that applies the filed grade, so the warrant covers it.
+  decision that applies the filed grade, so the warrant covers it. Under the
+  carry-forward rule of 2026-10-04 (`wiki/verification.md` "Exact subjects
+  and durable evidence") no fresh non-author clean gate is owed after a later
+  change under `lean/`: the warrant carries forward while the ordinary gate
+  passes and the statement is unchanged in meaning, checked by
+  `scripts/claim_carry_forward.py`, and a change to the statement's meaning
+  ends coverage of the new tree until the claim is re-graded.
 - [x] The assembly is anchor-free: the
   [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] bridges
   forward, the orbit pigeonhole plus the kernel-proved horn partition

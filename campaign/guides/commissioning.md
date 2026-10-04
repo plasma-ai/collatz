@@ -399,10 +399,10 @@ source-only dependency checkout. The Lean leg runs the full build, axiom audit,
 and self-test stamp check. A matching validated-tree receipt permits the node's
 conditional Lean skip; parent validation always runs the full leg. The
 validated-tree receipt is a gate convenience and never an acceptance record; a
-tier-2 warrant stays bound to the Lean tree that its dated non-author clean gate
-checked, keyed to the Lean build inputs, until a fresh non-author clean gate; a
-change touching only Markdown, license texts or attribution records under
-`lean/` leaves it in force (`wiki/verification.md`).
+tier-2 warrant is bound to the Lean tree that its dated non-author clean gate
+checked and carries forward over later changes to the Lean build inputs while
+the ordinary gate passes and the claim's statement is unchanged in meaning
+(`wiki/verification.md`).
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns WORK, MANAGE, INTEGRATE, and
