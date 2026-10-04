@@ -2,10 +2,9 @@
   "kind": "accepted_grading_retention_with_portable_read_inventory",
   "reviewer": "the independent examiner (fresh-context, blind and sealed)",
   "grader": "the distinct grader (Claude Fable 5.1, fresh-context, blind and sealed)",
-  "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-  "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
-  "subject_pin_note": "The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
-  "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "subject_date": "2026-09-14",
+  "subject_pin_note": "The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under examiner/keeper/subject/, and their statement field and declaration bodies were extracted from the canonical origin of 2026-09-14T03:01:42Z, which is in the history.",
+  "canonical_origin_date": "2026-09-14T03:01:42Z",
   "originals": [
     "GRADING.json",
     "GRADING.md",
@@ -13,7 +12,7 @@
   ],
   "retained": {
     "GRADING.json": {
-      "standing": "exact"
+      "standing": "exact apart from the identity edits of the sweep (convention 9)"
     },
     "GRADING.md": {
       "standing": "disclosed portable edition"
@@ -34,7 +33,7 @@
     },
     "scope_note": {
       "old_description": "The grader's verbatim original scope note, summarized in original_scope_note_summary.",
-      "new": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original path and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under ../examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history. Every changed field is recorded in RETENTION.json."
+      "new": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original path and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under ../examiner/keeper/subject/, and their statement field and declaration bodies were extracted from the canonical origin of 2026-09-14T03:01:42Z, which is in the history. Every changed field is recorded in RETENTION.json."
     },
     "read_rows": [
       {
@@ -43,7 +42,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -53,7 +52,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -63,7 +62,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -73,7 +72,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
           "retained_copy": "../examiner/keeper/subject/VERIFICATION_POLICY.md.txt"
         }
@@ -84,7 +83,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -94,7 +93,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -104,7 +103,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -114,7 +113,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
@@ -124,7 +123,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
           "retained_copy": "../examiner/keeper/subject/FORMAL_SURFACE.lean"
         }
@@ -135,7 +134,7 @@
         "namespace": "examined_repository",
         "added_fields": {
           "namespace": "examined_repository",
-          "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+          "revision_date": "2026-09-14",
           "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
           "retained_copy": "../environment/lean-toolchain"
         }
@@ -311,7 +310,7 @@
     {
       "file": "GRADING.md",
       "old_description": "The reviewer disclosure cell of the previous edition, carrying a harness word for the examiner.",
-      "new": "| Reviewer is the independent examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators;",
+      "new": "| Reviewer is the independent examiner, separate from the registration author (whose registration commit of 2026-09-14 is not in this repository's history) and its collaborators;",
       "classification": "role-citation edition: the harness word is removed under the verification standard's role-only rule; the disclosure, finding and witness cells are otherwise unchanged"
     }
   ],
@@ -391,24 +390,24 @@
     "GRADING.md": "Three changes listed in grade_changes, the two edited cells described in place of their old text: an edition notice after the title, the examiner described by role in place of its original identifiers, and the SUBJECT_PROVENANCE.json comparison stated as equal files in place of a digest. The verdict and every finding, witness and reason are otherwise unchanged.",
     "ACTUAL_READS.json": "The sha256 and bytes members were removed from every read row and from the hash-only touch; portable_edition.original_identity was removed; the scope note and availability texts speak of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
     "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions, the three original path texts and the 22 graded inputs were removed; originals and graded inputs are listed by path. The verbatim original scope note, which carried a digest, is summarized; inventory_changes.scope_note.old_description describes it in place of the verbatim old text. subject_pin_note says that the examined revision is not in this repository's history and names the preserved subject files.",
-    "unchanged": "GRADING.json is byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+    "unchanged": "GRADING.json was byte-identical to the filing of 2026-09-14T09:42:27Z at this edition."
   },
   "role_citation_edition": {
     "convention": "Filed records name reviewers by role and model (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
     "GRADING.md": "Seven further changes listed in grade_changes: the edition notice counts the grader bullet and the two limit sentences, the grader bullet describes the grader by role, model and independence facts and the examiner by role, the reviewer disclosure cell describes the examiner and the registration author by role, and the two limit sentences describe the examiner's separation from the author by role; two later changes, listed after the plain-terms entries, remove the harness word from the grader bullet and the reviewer disclosure cell. The verdict and every finding, witness and reason are otherwise unchanged.",
     "ACTUAL_READS.json": "The node member names the grader by role and model; inventory_changes.node records the change. Every read row is unchanged.",
     "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models, and a later change names the reviewer member's examiner by role alone; limits[2] describes the uncopied configuration bodies in plain words.",
-    "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+    "unchanged": "GRADING.json and the nine static grading inputs were byte-identical to the filing of 2026-09-14T09:42:27Z at this edition."
   },
   "plain_terms_edition": {
     "convention": "Filed records state the reviewer's and grader's isolation facts in plain words (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
     "GRADING.md": "Three further changes listed in grade_changes: the edition notice counts three eligibility-table cells, and the grader bullet and the isolation-disclosure cell describe the incoming-message table in plain words. The verdict and every finding, witness and reason are otherwise unchanged.",
     "ACTUAL_READS.json": "The node member names the grader by role and model; inventory_changes.node records the value. Every read row is unchanged.",
-    "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+    "unchanged": "GRADING.json and the nine static grading inputs were byte-identical to the filing of 2026-09-14T09:42:27Z at this edition."
   },
   "role_wording_edition": {
     "convention": "Filed records identify a reviewer's operating files by role and purpose, not by the file names of its environment (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
     "ACTUAL_READS.json": "The three environment-record rows name the grader's operating files by role (charter, first step page, operating-inputs manifest) in place of their file names, and the purposes of two operating pages are reworded in the same terms; the paths in the examined repository, the row order and the read count are unchanged. The read_rows list above carries the role names.",
-    "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+    "unchanged": "GRADING.json and the nine static grading inputs were byte-identical to the filing of 2026-09-14T09:42:27Z at this edition."
   }
 }

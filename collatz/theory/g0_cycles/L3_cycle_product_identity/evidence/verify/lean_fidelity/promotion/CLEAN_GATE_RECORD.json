@@ -3,16 +3,14 @@
   "version": 1,
   "result": "PASS",
   "subject": {
-    "commit": "dcf6bc8f01071fde76845f9088e3c036245c3a62",
-    "repository_tree": "626c2f03e251a1e01eb23d6e57b884d2eb178800",
-    "lean_subtree": "bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7",
+    "commit_date": "2026-09-14T09:42:27Z",
     "commit_title": "Retain L3 whole-statement fidelity examination and grade"
   },
   "execution": {
     "argv": [
       "./lean/scripts/gate.sh",
       "--clean",
-      "dcf6bc8f01071fde76845f9088e3c036245c3a62"
+      "<the commit of 2026-09-14T09:42:27Z>"
     ],
     "working_directory_role": "repository_root",
     "started_at": "2026-09-14T09:49:06.185962+00:00",
@@ -21,7 +19,6 @@
     "elapsed_seconds": 440.571253,
     "gate_script": {
       "repository_path": "lean/scripts/gate.sh",
-      "git_blob": "643e3fc83124d5a9497b9e0cb9e1bdaca235fdc1",
       "working_tree_matches_committed": true
     },
     "canonical_tracked_tree_clean_before": true,
@@ -64,12 +61,10 @@
     "lean_version": "Lean (version 4.32.0-rc1, arm64-apple-darwin24.6.0, commit b4812ae53eea93439ad5dce5a5c26591c31cb697, Release)",
     "lake_version": "Lake version 5.0.0-src+b4812ae (Lean version 4.32.0-rc1)",
     "dependency_manifest": {
-      "repository_path": "lean/lake-manifest.json",
-      "git_blob": "ff050c1a6550621448b70b4a221f487185073194"
+      "repository_path": "lean/lake-manifest.json"
     },
     "audit_manifest": {
-      "repository_path": "lean/Manifest.json",
-      "git_blob": "5104fdd62eaf0cf26d6a2ad88de10a093f7f7d4c"
+      "repository_path": "lean/Manifest.json"
     },
     "packages": {
       "mathlib": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -93,6 +88,6 @@
     "summary": "CLEAN_GATE_SUMMARY.md",
     "projection": "Structured scientific result, subject/tool pins, declared validator role and execution facts copied from the validator's gate packet. The summary receipt is retained as CLEAN_GATE_SUMMARY.md, citing the gated commit and its paths. Original machine-local working/executable/log paths, full PATH and selector records, unrelated executable inventory, raw log bodies and packet digests are omitted.",
     "limitation": "This record files an already completed check. Matching its bytes does not execute the gate, establish freshness at another revision, perform a new fidelity examination or grant promotion.",
-    "filing_location_note": "Filed outside the assets directory; the evidence entrypoint does not read this directory. Files at the gated commit are cited by repository path and Git blob id, which resolve from that commit."
+    "filing_location_note": "Filed outside the assets directory; the evidence entrypoint does not read this directory. Files at the gated commit are cited by repository path as they stood at its date."
   }
 }

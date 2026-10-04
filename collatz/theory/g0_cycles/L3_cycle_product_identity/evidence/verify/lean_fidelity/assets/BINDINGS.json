@@ -2,12 +2,10 @@
   "kind": "L3_retained_fidelity_revision_bindings",
   "version": 1,
   "target": "Collatz.L3.claim : Collatz.L3.statement",
-  "source_origin_revision": "a92459adfe86c2201a19b0412a57610affb600c9",
-  "integration_basis_revision": "fcd0043caac56042c2b44944163ba2b878e224c9",
-  "integration_basis_tree": "8f2009e146ff823038b73bd9f6a9bbdf93bbe416",
-  "examined_subject_revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-  "examined_subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
-  "examined_subject_note": "The examined revision is an isolated worktree commit that is not in this repository's history. Its exact subject files are preserved as plain files under examiner/keeper/subject/; the statement field and declaration bodies they carry were extracted from source_origin_revision, which is in the history.",
+  "source_origin_date": "2026-09-14T03:01:42Z",
+  "integration_basis_date": "2026-09-14T06:34:12Z",
+  "examined_subject_date": "2026-09-14",
+  "examined_subject_note": "The examined revision is an isolated worktree commit that is not in this repository's history. Its exact subject files are preserved as plain files under examiner/keeper/subject/; the statement field and declaration bodies they carry were extracted from the canonical origin of source_origin_date, which is in the history.",
   "reviewer": "the independent examiner (fresh blind sealed context)",
   "grader": "the distinct grader (Claude Fable 5.1, fresh blind sealed context)",
   "standing": "Accepted whole-statement fidelity finding; claim retained at tier 1",
@@ -20,16 +18,16 @@
     "lean/lean-toolchain",
     "lean/lake-manifest.json"
   ],
-  "binding": "The driver compares the current bytes of every defining source file and Lean environment file with `git show <source_origin_revision>:<path>`, and the current statement field with the retained PROSE_STATEMENT.yaml and with the same field at that revision. These files are byte-identical at source_origin_revision, integration_basis_revision and the promotion revision dcf6bc8f01071fde76845f9088e3c036245c3a62.",
+  "binding": "The driver compares the current bytes of every defining source file and Lean environment file with the same files as they stood at source_origin_date, and the current statement field with the retained PROSE_STATEMENT.yaml and with the same field at that time. These files are byte-identical at source_origin_date, integration_basis_date and the promotion filing of 2026-09-14T09:42:27Z.",
   "original_fixture": {
     "path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/main.py",
     "integration": "unchanged separate entrypoint"
   },
   "limits": [
     "Whole defining-file comparisons are conservative editorial guards against namespace/import drift; they add no independent scientific verdict.",
-    "The declaration bodies, prose field and recorded kernel row are checked against the frozen subject at source_origin_revision. Matching generated metadata is not a fresh kernel audit.",
+    "The declaration bodies, prose field and recorded kernel row are checked against the frozen subject at source_origin_date. Matching generated metadata is not a fresh kernel audit.",
     "The environment files pin packages; the driver does not certify entire installed dependency trees.",
-    "The nested main.py runs unchanged finite Python evidence and two standalone Lean keeper elaborations. It does not build the repository or audit Collatz.L3.claim.",
+    "The nested main.py runs the retained finite Python evidence and two standalone Lean keeper elaborations. It does not build the repository or audit Collatz.L3.claim.",
     "The older adversarial-review summary still lacks its primary historical report and exact historical subject.",
     "Any tier change requires a separate eligible non-author decision and a cited clean-checkout gate at the adopted revision."
   ],

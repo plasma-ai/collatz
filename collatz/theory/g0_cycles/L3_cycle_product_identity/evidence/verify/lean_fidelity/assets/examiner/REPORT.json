@@ -1,10 +1,9 @@
 {
   "verdict": "refutation-failed",
   "product": "whole-statement semantic fidelity examination",
-  "reviewer": "main.l3_fidelity_examiner",
-  "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-  "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
-  "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "reviewer": "the independent examiner",
+  "subject_date": "2026-09-14",
+  "canonical_origin_date": "2026-09-14T03:01:42Z",
   "target": "Collatz.L3.claim : Collatz.L3.statement",
   "coverage": "whole semantic statement; actual claim proof and axiom audit excluded",
   "coverage_per_clause": {

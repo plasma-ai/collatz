@@ -1,5 +1,11 @@
 # L3 whole-statement fidelity examination
 
+> Retained copy of 2026-10-04: equal to the examiner's sealed original
+> report as filed on 2026-09-14T09:42:27Z apart from the identity edits
+> convention 9 allows (commit and tree ids restated as dates, the subject
+> digest column removed, the examiner and its environment named by role,
+> runtime paths replaced by role placeholders).
+
 ## Subject, result, and scope
 
 **Verdict: refutation-failed, for whole-statement semantic fidelity of the frozen
@@ -14,22 +20,21 @@ things. A false mathematical assertion shared by both would not by itself
 show a fidelity mismatch. The counterexamples in this report are to specified
 alternative readings, not a disproof of the shared five-part assertion.
 
-Reviewer: the independent Codex examiner session `main.l3_fidelity_examiner`.
-The assessed isolated revision is
-`baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
-`3727c5903f32f27abdf9aab4504dcba3b5d9c391`. The commission identifies its
-canonical origin as `a92459adfe86c2201a19b0412a57610affb600c9`, tree
-`4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`.
+Reviewer: the independent examiner.
+The assessed isolated revision is the examiner's worktree commit of
+2026-09-14, which is not an object of the canonical repository. The
+commission identifies its canonical origin as the default branch as it stood
+on 2026-09-14T03:01:42Z.
 The exact subject comprises these six repository-relative files:
 
-| Path under `subject/` | Bytes | SHA-256 |
-| --- | ---: | --- |
-| ASSIGNMENT_DRAFT.md | 2556 | fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e |
-| PROSE_STATEMENT.yaml | 868 | c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00 |
-| FORMAL_SURFACE.lean | 3072 | 3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f |
-| SUBJECT_ORIGIN.json | 3882 | 74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7 |
-| TIER_LAW.md | 1751 | e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba |
-| VERIFICATION_POLICY.md | 24138 | 69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e |
+| Path under `subject/` | Bytes |
+| --- | ---: |
+| ASSIGNMENT_DRAFT.md | 2556 |
+| PROSE_STATEMENT.yaml | 868 |
+| FORMAL_SURFACE.lean | 3072 |
+| SUBJECT_ORIGIN.json | 3882 |
+| TIER_LAW.md | 1751 |
+| VERIFICATION_POLICY.md | 24138 |
 
 The mathematical comparison is between the 868-byte statement field and the
 five named proposition bodies, their conjunction, and five shared custom
@@ -51,9 +56,9 @@ makes reconstruction independent of a private branch or this machine's paths.
 
 ## Independence, actual reads, and integrity
 
-This is the fresh examiner session commissioned separately from the session
-that produced registration commit `88b4d390` in phase
-`L3_registration_author_2541`, and separately from that author's collaborators.
+This is the fresh examiner, commissioned separately from the author that
+produced the registration commit of 2026-09-14, a commit that is not in this
+repository's history, and separately from that author's collaborators.
 I have no authorship or collaboration context for that work and did not build
 on it. The commission supplies the session-separation history. Inspection of
 this examiner's effective node configuration confirmed blind and sealed
@@ -89,9 +94,10 @@ Approach-vetting, Lean README and the statement-fidelity section of Lean
 authoring supplied the relevant additional disciplines. An allowed full
 Lean-authoring read also displayed some generic sections; earlier portions of
 that output were truncated. The fidelity section was fully inspected. Other
-truncated required passages were reread in bounded chunks. Own NODE.md,
-configuration, three steps and the installed Fractal skill were operating
-inputs. The native `.codex/config.toml` was not opened.
+truncated required passages were reread in bounded chunks. The examiner's
+own charter, configuration, three step pages and the installed operating
+skill were operating inputs. The native harness configuration file was not
+opened.
 
 The Lean manifest/toolchain matched the pin and provenance. Its nine declared
 package revisions match the commission:
@@ -423,14 +429,14 @@ no stronger ruling is attributed to an absent verifier.
 From the isolated worktree, the following retained-source commands were run:
 
 ```sh
-python .fractal/main.l3_fidelity_examiner/tmp/L3F/report/keeper/check.py
+python <the examiner's report directory>/keeper/check.py
 ```
 
 From its `lean/` directory:
 
 ```sh
 lake env lean Surface.lean
-lake env lean ../.fractal/main.l3_fidelity_examiner/tmp/L3F/report/keeper/FidelityChecks.lean
+lake env lean <the examiner's report directory>/keeper/FidelityChecks.lean
 ```
 
 The base surface and the final retained Lean keeper each exited zero; the

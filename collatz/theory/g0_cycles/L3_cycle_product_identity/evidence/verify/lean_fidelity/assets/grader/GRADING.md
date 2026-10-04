@@ -21,10 +21,9 @@ promotes nothing.
   author, from the examiner (the independent examiner), and from the
   operator. I did not author or collaborate on the subject or the report and
   did not build on either.
-- Pin: HEAD `baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
-  `3727c5903f32f27abdf9aab4504dcba3b5d9c391`, equal to the charter pin line.
-  Canonical origin `a92459adfe86c2201a19b0412a57610affb600c9` (tree
-  `4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`) is a supplied provenance fact.
+- Pin: the examined worktree revision of 2026-09-14, not in this repository's
+  history, equal to the charter pin line. Canonical origin: the default branch as
+  it stood on 2026-09-14T03:01:42Z, a supplied provenance fact.
 - All 22 installed inputs and all 11 admitted operating files hash-match the
   commission and the operating-inputs manifest. `git archive <pin> subject` gives
   six files byte-identical to the static inputs and to the keeper's `subject/`.
@@ -39,7 +38,7 @@ promotes nothing.
 
 | Disclosure | Finding | Witness |
 | --- | --- | --- |
-| Reviewer is the independent examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
+| Reviewer is the independent examiner, separate from the registration author (whose registration commit of 2026-09-14 is not in this repository's history) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
 | Blind and sealed configuration, disabled sync and agents, zero ceilings, no incoming-message subscriptions | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, incoming-message table); the commission grades independence as disclosed |
 | Read set: 31 distinct external files, 19 operating/environment/provenance and 12 generic Mathlib sources; no excluded exposure | pass | Examiner `ACTUAL_READS.json` has exactly 31 entries, all under the examiner worktree; 12 under `lean/.lake/packages/mathlib/`, none in another package; the 12 operating/environment files present in my worktree equal the files at the pin; the `SUBJECT_PROVENANCE.json` copy equals the committed file |
 | Operating pages compared to the pin before reading; full `wiki/lean_authoring.md` displayed with truncation, fidelity section fully read | pass; disclosed over-read of an allowed operating page, not contamination | Examiner `ACTUAL_READS.json` `matches_pin: true` on nine pages; the page is in the commission's allowed list |
@@ -143,11 +142,12 @@ records are not in this packet.
 The combined supplied evidence supports a **whole-statement kernel warrant** for
 L3, not a partial one, and therefore supports tier 2 eligibility, on these legs:
 
-1. **Declaration exists.** `KERNEL_SURFACE.json` (manifest row at
-   `a92459adfe86`) lists `Collatz.L3.statement` and `Collatz.L3.claim`; the claim's
-   type is the statement constant by the claim-surface rule the audit enforces.
-   `DEPENDENCY_STANDING_CURRENT.json` (revision `fcd0043caac5`, 2026-09-14T06:45Z)
-   records the Lean subtree unchanged (`0f32ab72d7f6`).
+1. **Declaration exists.** `KERNEL_SURFACE.json` (manifest row as of
+   2026-09-14T03:01:42Z) lists `Collatz.L3.statement` and `Collatz.L3.claim`; the
+   claim's type is the statement constant by the claim-surface rule the audit
+   enforces. `DEPENDENCY_STANDING_CURRENT.json` (the default branch as it stood
+   on 2026-09-14T06:34:12Z, read at 2026-09-14T06:45Z) records the Lean tree
+   unchanged from the origin's.
 2. **Axiom audit.** The manifest row's axioms are exactly `propext`,
    `Classical.choice`, `Quot.sound`. `KERNEL_AUDIT_HISTORY.json` projects a dated
    `collatz gate --lean --strict` pass (exit 0, "lean build+audit" PASS) at the same
@@ -159,7 +159,8 @@ L3, not a partial one, and therefore supports tier 2 eligibility, on these legs:
    `SUBJECT_ORIGIN.json`. Coverage is whole, including the consequence sentences
    under the documented reading of "do not transfer".
 4. **Dependencies.** Kernel `depends` is empty. Page-declared L1 and L2 stand at
-   tier 2, proved, with no stale mark, in the current standing at `fcd0043caac5`.
+   tier 2, proved, with no stale mark, in the current standing as of
+   2026-09-14T06:34:12Z.
    L3 currently stands proved at tier 1.
 
 Conditions that remain root's at filing, none of which this grading discharges:
@@ -168,11 +169,11 @@ Conditions that remain root's at filing, none of which this grading discharges:
 shared bare-namespace definitions (`collatzTZ`, `IsNonzeroTCycleTraversal`,
 `shortcutTraversal*`) to the adopted revision, because the manifest's
 `sha256Unfolded` does not track bare-namespace constants; the `SUBJECT_ORIGIN.json`
-hashes confirmed here do this at `a92459adfe86`; (c) name the reviewer and this
-grader on the claim card and file the report, keeper and this grading under the
-claim's `evidence/verify/`. If (a) cannot be cited, the evidence still supports the
-present tier 1 with the whole-statement fidelity finding recorded; nothing in the
-evidence supports less than tier 1.
+hashes confirmed here do this as of 2026-09-14T03:01:42Z; (c) name the reviewer
+and this grader on the claim card and file the report, keeper and this grading
+under the claim's `evidence/verify/`. If (a) cannot be cited, the evidence still
+supports the present tier 1 with the whole-statement fidelity finding recorded;
+nothing in the evidence supports less than tier 1.
 
 ## Limits of this grading
 

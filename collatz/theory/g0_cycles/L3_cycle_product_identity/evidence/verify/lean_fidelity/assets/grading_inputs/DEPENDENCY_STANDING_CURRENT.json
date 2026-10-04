@@ -1,11 +1,9 @@
 {
   "kind": "current_generated_standing_and_declared_dependencies_at_grading_preparation",
-  "revision": "fcd0043caac56042c2b44944163ba2b878e224c9",
-  "tree": "8f2009e146ff823038b73bd9f6a9bbdf93bbe416",
+  "revision_date": "2026-09-14T06:34:12Z",
   "standing_source": {
     "repository_path": "collatz/standing.md",
-    "bytes": 62239,
-    "sha256": "5b4a725c0704e7d019929841224779e6bcd8620a7dbee7bdbf93c0ea7298d19b"
+    "bytes": 62239
   },
   "exact_generated_rows": [
     "| L1 | [cycle bijection](theory/g0_cycles/L1_cycle_bijection/_index.md) | g0_cycles | proved | 2 | `Collatz.L1.claim` |",
@@ -15,7 +13,6 @@
   "L3_declared_dependencies": {
     "source_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/_index.md",
     "source_bytes": 9398,
-    "source_sha256": "3a3fc8f4511ab056824748f8fd5ab7a95bd8257d047c4bcbcaa8e951bdbf935f",
     "exact_yaml_block": "depends_on:\n  - L1\n  - L2\n",
     "ids": [
       "L1",
@@ -27,6 +24,6 @@
   "currency": "Current canonical snapshot at grading preparation. Exact standing file, L3 card, kernel manifest and Lean tree unchanged from the fixed input snapshot; any subsequent substantive drift requires review.",
   "tier_decision": null,
   "at": "2026-09-14T06:45:15.728064+00:00",
-  "lean_subtree": "0f32ab72d7f60c2457d3353d3829a7e0601ff312",
+  "lean_tree_date": "2026-09-14T03:01:42Z",
   "scope": "Generated standing/dependency facts only; neither a root grade nor an independent audit. Page-declared L1/L2 and empty kernel claim-dependency list remain distinguished."
 }

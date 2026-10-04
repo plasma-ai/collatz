@@ -116,7 +116,7 @@ mutation check. Runtime under a second.
 The separate
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|fidelity evidence entrypoint]]
 binds the retained report editions, frozen subject and current declarations,
-then runs the unchanged Python keeper and the two standalone Lean checks.
+then runs the Python keeper and the two standalone Lean checks.
 Its default checks six explicit traversal witnesses, eight continued-fraction
 convergents and the keeper's named definition bridges. It does not run the
 repository build or the claim axiom audit; the original fixture entrypoint

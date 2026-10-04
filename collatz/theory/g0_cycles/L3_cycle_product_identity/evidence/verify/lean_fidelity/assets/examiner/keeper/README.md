@@ -2,9 +2,10 @@
 
 These checks concern the frozen prose/definition correspondence. They do not
 import or verify `Collatz.L3.claim`, its author proof, or its axiom closure.
-The six exact subject inputs are retained in `subject/`; the script checks their
-commissioned byte lengths and SHA-256 hashes. `FidelityChecks.lean` begins with
-the exact frozen `FORMAL_SURFACE.lean`, followed by this examiner's checks.
+The six exact subject inputs are retained in `subject/`, identified by path
+and the date of the examination, 2026-09-14; the script reads the frozen
+formal surface from there. `FidelityChecks.lean` begins with the exact frozen
+`FORMAL_SURFACE.lean`, followed by this examiner's checks.
 
 From any location, with Python 3 and its standard library:
 
@@ -32,13 +33,11 @@ A missing cache is an environment limitation, not a passing result. The base
 surface can separately be checked with `lake env lean Surface.lean` from that
 project's `lean/` directory after comparing it to the retained subject surface.
 
-The isolated source identity is commit
-`baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
-`3727c5903f32f27abdf9aab4504dcba3b5d9c391`. Where this commit is available,
-`git archive baba5b5a57909ed2b4cba0b308158349af3b3eeb subject` reconstructs the
-six inputs. The retained exact copies make that history unnecessary after
-filing or a history reset. Canonical origin is documented in
-`subject/SUBJECT_ORIGIN.json`; the canonical checkout was not read.
+The isolated source is the examiner's worktree commit of 2026-09-14, which is
+not in this repository's history; the retained copies under `subject/` make
+that history unnecessary after filing or a history reset. Canonical origin is
+documented in `subject/SUBJECT_ORIGIN.json`; the canonical checkout was not
+read.
 
 ## What the checks establish
 
@@ -98,9 +97,9 @@ uncertainty interval [1,2] in check.py.
 To test the rejection surface, copy witnesses.json and change any asserted
 cycle's k or minimum, a cycle vertex, expected product, or a continued-fraction
 coefficient; run `python /path/to/keeper/check.py --inputs /path/to/changed.json`.
-Each identified corruption is required to exit nonzero. A changed frozen input
-also fails its identity check. The examination executed representative wrong
-count and wrong-CF-coefficient mutations and observed nonzero exits.
+Each identified corruption is required to exit nonzero. The examination
+executed representative wrong count and wrong-CF-coefficient mutations and
+observed nonzero exits.
 For the Lean leg, changing the claimed value of `negative_odd_remainder` from
 1 to -1 makes the lemma unprovable by its retained `decide`; the examination
 also executed that mutation in private scratch and observed failure.

@@ -1,8 +1,6 @@
 {
   "kind": "dated_build_audit_receipt_projection_not_new_execution",
-  "revision": "a92459adfe86c2201a19b0412a57610affb600c9",
-  "tree": "4376b3cd1a24c5f14b5dcc58527126c2b013f0b7",
-  "lean_subtree": "0f32ab72d7f60c2457d3353d3829a7e0601ff312",
+  "revision_date": "2026-09-14T03:01:42Z",
   "recorded_execution": {
     "started_at": "2026-09-14T02:53:05.162435+00:00",
     "completed_at": "2026-09-14T02:54:36.917742+00:00",
@@ -12,27 +10,23 @@
     "stderr_text": "[PASS] ledger --check\n[PASS] wiki collatz\n[PASS] wiki wiki\n[PASS] wiki campaign/guides\n[PASS] reflint\n[PASS] display-gate\n[PASS] pytest tools\n[PASS] pre-commit  194 file(s)\n[PASS] lean build+audit  receipt written (lean/.lake/validated.json)\ngate: 9 leg(s), 0 failed\n"
   },
   "original_receipt_identity": {
-    "bytes": 1492,
-    "sha256": "467e6865e88ef34fb967a526e9c1e1590778f26f380d5729f006228f74e03d62"
+    "bytes": 1492
   },
   "original_log_identities": [
     {
       "name": "DESTINATION_GATE.stdout.log",
-      "bytes": 21,
-      "sha256": "643de95df07e0ba7cbc537c493dbfa27e72bebb08773b725f0c1aa8817616b1b"
+      "bytes": 21
     },
     {
       "name": "DESTINATION_GATE.stderr.log",
-      "bytes": 267,
-      "sha256": "21faed8679dcaa325b821426451aaf2f173893adbb14fe0c6a0e196e3c1066d1"
+      "bytes": 267
     }
   ],
   "cached_validation_identity": {
     "bytes": 73,
-    "sha256": "7dafa9b19ed3902c7e8f73589c3727500c1ec43b9ec72e9c447eb43cd126e73e",
     "content": {
       "version": 2,
-      "tree": "0f32ab72d7f60c2457d3353d3829a7e0601ff312"
+      "tree_date": "2026-09-14T03:01:42Z"
     }
   },
   "limits": "This is a projection of retained dated execution receipts, not a replay, independent proof audit or new kernel result. Cached success alone warrants no fresh check. Original runtime receipts remain with the custodian; select any further exact grader evidence under the final minimal read set."

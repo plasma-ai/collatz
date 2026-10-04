@@ -1,8 +1,7 @@
 {
   "kind": "portable_examination_retention_with_accepted_distinct_grade",
   "standing": "WHOLE_STATEMENT_FIDELITY_GRADE_ACCEPTED_CLAIM_REMAINS_TIER_1",
-  "original_subject_revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-  "original_subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
+  "original_subject_date": "2026-09-14",
   "originals": [
     "REPORT.md",
     "REPORT.json",
@@ -23,7 +22,7 @@
       "standing": "disclosed portable edition"
     },
     "REPORT.json": {
-      "standing": "exact"
+      "standing": "exact apart from the identity edits of the sweep (convention 9)"
     },
     "ACTUAL_READS.json": {
       "standing": "disclosed portable edition"
@@ -32,10 +31,10 @@
       "standing": "exact"
     },
     "keeper/README.md": {
-      "standing": "exact"
+      "standing": "exact apart from the identity edits of the sweep (convention 9)"
     },
     "keeper/check.py": {
-      "standing": "exact"
+      "standing": "exact apart from the identity edits of the sweep (convention 9)"
     },
     "keeper/subject/ASSIGNMENT_DRAFT.md": {
       "standing": "exact"
@@ -47,7 +46,7 @@
       "standing": "exact"
     },
     "keeper/subject/SUBJECT_ORIGIN.json": {
-      "standing": "exact"
+      "standing": "exact apart from the identity edits of the sweep (convention 9)"
     },
     "keeper/witnesses.json": {
       "standing": "exact"
@@ -61,7 +60,7 @@
       "original_input_name": "keeper/subject/VERIFICATION_POLICY.md"
     },
     "REPORT_ORIGINAL.md": {
-      "standing": "exact original bytes under a disclosed archive filename; the sealed report the grade identifies",
+      "standing": "the sealed report the grade identifies, under a disclosed archive filename, apart from the identity edits its dated header lists",
       "original_input_name": "REPORT.md"
     }
   },
@@ -198,7 +197,7 @@
     {
       "file": "REPORT.md",
       "old_description": "The independence sentence as filed, which named the examiner and the registration author by identifiers rather than by role.",
-      "new_description": "The independence sentence describing the examiner as commissioned separately from the author that produced registration commit 88b4d390 (a commit not in this repository's history) and from that author's collaborators, still carrying identifier words; the transformation below restates it by role.",
+      "new_description": "The independence sentence describing the examiner as commissioned separately from the author that produced the registration commit of 2026-09-14 (a commit not in this repository's history) and from that author's collaborators, still carrying identifier words; the transformation below restates it by role.",
       "classification": "revision-citation edition: the author is named by role and the registration commit is placed outside this repository's history; no mathematical argument or verdict changed"
     },
     {
@@ -216,7 +215,7 @@
     {
       "file": "REPORT.md",
       "old_description": "The independence sentence of the previous edition.",
-      "new": "This is the fresh examiner, commissioned separately from the author that\nproduced registration commit `88b4d390`, a commit that is not in this\nrepository's history, and separately from that author's collaborators.",
+      "new": "This is the fresh examiner, commissioned separately from the author that\nproduced the registration commit of 2026-09-14, a commit that is not in this\nrepository's history, and separately from that author's collaborators.",
       "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
@@ -256,7 +255,7 @@
       "classification": "role-citation edition: the harness word is removed under the verification standard's role-only rule; no mathematical argument or verdict changed"
     }
   ],
-  "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. In a later edition the seven environment-record rows name the examiner's operating files by role (charter, configuration, three step pages, installed operating skill, provenance copy) in place of their file names, with their purposes reworded in the same terms, and one operating-page purpose names the loading environment plainly; namespaces, availability and row order are unchanged. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
+  "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. In a later edition the seven environment-record rows name the examiner's operating files by role (charter, configuration, three step pages, installed operating skill, provenance copy) in place of their file names, with their purposes reworded in the same terms, and one operating-page purpose names the loading environment plainly; namespaces, availability and row order are unchanged. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from the canonical origin of 2026-09-14T03:01:42Z, which is in the history.",
   "grade": {
     "path": "../grader/GRADING.json",
     "report_graded": "Exact sealed original REPORT.md and REPORT.json, not a portable filing edition",
@@ -302,16 +301,16 @@
   },
   "revision_citation_edition": {
     "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest. The examiner keeper and its subject packet, REPORT.json, the sealed original report REPORT_ORIGINAL.md and the grader's GRADING.json stay byte-identical as preserved snapshots.",
-    "REPORT.md": "Seven further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, two integrator notices no longer speak of original identities, and the independence sentence names the author by role and places registration commit 88b4d390 outside this repository's history.",
-    "REPORT_ORIGINAL.md": "The sealed original REPORT.md that the grade identifies, preserved byte-identical as a snapshot. Its bytes were never committed under their own name, so this file is the repository's only copy; the driver checks it against the REPORT.md_sha256 member of ../grader/GRADING.json.",
+    "REPORT.md": "Seven further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, two integrator notices no longer speak of original identities, and the independence sentence names the author by role and places the registration commit of 2026-09-14 outside this repository's history.",
+    "REPORT_ORIGINAL.md": "The sealed original REPORT.md that the grade identifies, preserved as a snapshot apart from the identity edits its dated header lists. Its bytes were never committed under their own name, so this file is the repository's only copy.",
     "ACTUAL_READS.json": "The sha256 member and the matches_pin and matches_canonical_provenance_blob flags were removed from every row; availability text now speaks of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
     "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions and the two original command passages were removed; originals are listed by path.",
-    "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+    "unchanged": "All ten keeper files and REPORT.json were byte-identical to the filing of 2026-09-14T09:42:27Z at this edition."
   },
   "role_citation_edition": {
     "convention": "Filed records name reviewers by role and model (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
     "REPORT.md": "Nine further transformations appended above: the reviewer sentence names the examiner by role, and a later transformation removes the harness word from it; the independence paragraph describes the examiner, the author and the check of the incoming-message table by role and fact; the operating-input sentence names the examiner's charter and skill by role; and one heading takes American spelling.",
     "RETENTION.json": "The historical examiner role layout names the role and its runtime root.",
-    "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62; REPORT_ORIGINAL.md keeps its sealed bytes."
+    "unchanged": "All ten keeper files and REPORT.json were byte-identical to the filing of 2026-09-14T09:42:27Z at this edition, and REPORT_ORIGINAL.md kept its sealed bytes."
   }
 }

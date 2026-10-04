@@ -1,15 +1,13 @@
 {
   "kind": "L3_fidelity_report_grading",
-  "grader": "main.l3_fidelity_grader (Claude Fable 5.1, fresh blind sealed node session)",
+  "grader": "the distinct grader (Claude Fable 5.1, fresh blind sealed context)",
   "report_graded": {
-    "REPORT.md_sha256": "1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964",
-    "REPORT.json_sha256": "c9225086cc21691f4cac4df0761580370c1e3dcbb9f50472049df9c2a81d9255",
-    "reviewer": "main.l3_fidelity_examiner",
+    "report": "the sealed original REPORT.md and REPORT.json, retained as ../examiner/REPORT_ORIGINAL.md and ../examiner/REPORT.json as filed on 2026-09-14T09:42:27Z",
+    "reviewer": "the independent examiner",
     "report_verdict": "refutation-failed"
   },
-  "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-  "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
-  "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
+  "subject_date": "2026-09-14",
+  "canonical_origin_date": "2026-09-14T03:01:42Z",
   "target": "Collatz.L3.claim : Collatz.L3.statement",
   "verdict_form": "acceptance",
   "required_corrections": [],
@@ -59,15 +57,15 @@
     "tier_asserted_by_grader": null,
     "current_tier_in_standing": 1,
     "dependency_reading": {
-      "revision": "fcd0043caac56042c2b44944163ba2b878e224c9",
+      "revision_date": "2026-09-14T06:34:12Z",
       "kernel_depends": [],
       "page_declared": {"L1": "proved tier 2", "L2": "proved tier 2"},
       "stale_marks": false
     },
-    "axiom_audit_evidence": "dated receipt projection (collatz gate --lean --strict, exit 0) at a92459ad / lean subtree 0f32ab72; not a clean-checkout gate citation",
+    "axiom_audit_evidence": "dated receipt projection (collatz gate --lean --strict, exit 0) as of 2026-09-14T03:01:42Z, on the Lean tree of that time; not a clean-checkout gate citation",
     "filing_conditions_for_root": [
       "cite a clean-checkout gate at the adopted revision run by a non-author",
-      "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed at a92459ad",
+      "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed as of 2026-09-14T03:01:42Z",
       "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/"
     ],
     "fallback_if_gate_not_cited": "present tier 1 with whole-statement fidelity finding recorded"

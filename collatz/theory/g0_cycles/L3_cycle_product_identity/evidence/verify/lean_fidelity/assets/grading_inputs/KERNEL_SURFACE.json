@@ -1,12 +1,9 @@
 {
   "kind": "exact_L3_generated_manifest_row",
-  "revision": "a92459adfe86c2201a19b0412a57610affb600c9",
-  "tree": "4376b3cd1a24c5f14b5dcc58527126c2b013f0b7",
-  "lean_subtree": "0f32ab72d7f60c2457d3353d3829a7e0601ff312",
+  "revision_date": "2026-09-14T03:01:42Z",
   "source": {
     "repository_path": "lean/Manifest.json",
     "bytes": 72645,
-    "sha256": "a79d6b4588ff89de6cd0ae53adde67faa28bada97c3d71c61aa3fff01b9748a7",
     "selector": "claims row with id L3; copied without field edits"
   },
   "row": {

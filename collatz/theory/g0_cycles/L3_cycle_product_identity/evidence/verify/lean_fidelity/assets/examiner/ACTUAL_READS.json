@@ -3,28 +3,28 @@
     "path": "README.md",
     "purpose": "Read operating instructions after pin identity verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "AGENTS.md",
     "purpose": "Operating instructions loaded by the examiner's environment; worktree bytes verified against commissioned pin and canonical provenance",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/anatomy.md",
     "purpose": "Read operating instructions after pin identity verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/verification.md",
     "purpose": "Read governing operating contract after pin identity verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "retained_copy": "keeper/subject/VERIFICATION_POLICY.md.txt",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
@@ -32,35 +32,35 @@
     "path": "campaign/guides/verification.md",
     "purpose": "Read governing operating contract after pin identity verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "campaign/AGENTS.md",
     "purpose": "Read governing operating contract after pin identity verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/approach_vetting.md",
     "purpose": "Read relevant operating rules for kernel fidelity examination after pin verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "lean/README.md",
     "purpose": "Read relevant operating rules for kernel fidelity examination after pin verification",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/lean_authoring.md",
     "purpose": "Permitted Lean operating page read, with statement-fidelity section fully inspected; earlier generic authoring sections output partly truncated; no linked files opened",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
@@ -109,21 +109,21 @@
     "path": "lean/lake-manifest.json",
     "purpose": "Verify commissioned Lean environment pins and byte-identical allowed elaboration surface",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "lean/lean-toolchain",
     "purpose": "Verify commissioned Lean environment pins and byte-identical allowed elaboration surface",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "lean/Surface.lean",
     "purpose": "Verify commissioned Lean environment pins and byte-identical allowed elaboration surface",
     "namespace": "examined_repository",
-    "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+    "revision_date": "2026-09-14",
     "retained_copy": "keeper/subject/FORMAL_SURFACE.lean",
     "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },

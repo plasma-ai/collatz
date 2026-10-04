@@ -10,28 +10,23 @@
     "tier_warranted": 2,
     "current_tier_in_standing": 1,
     "exact_revision": {
-      "commit": "dcf6bc8f01071fde76845f9088e3c036245c3a62",
-      "commit_title": "Retain L3 whole-statement fidelity examination and grade",
-      "tree": "626c2f03e251a1e01eb23d6e57b884d2eb178800",
-      "lean_tree": "bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7"
+      "commit_date": "2026-09-14T09:42:27Z",
+      "commit_title": "Retain L3 whole-statement fidelity examination and grade"
     },
-    "summary": "At revision dcf6bc8f the tree warrants tier 2 for L3 under its own tier law: the named own-namespace Lean declaration Collatz.L3.claim exists, its recorded axioms are exactly propext, Classical.choice and Quot.sound, and the whole corpus build and axiom audit passed in a non-author clean-checkout gate run against exactly this commit; the retained whole-statement fidelity examination by a non-author examiner, accepted by a distinct non-author grader with whole coverage of the shared scope, all five clauses and their conjunction and with no required corrections, confirms that the declaration faithfully renders the whole statement. Every filing condition the grader attached to its tier-2 support is met by retained evidence at this revision. The decision is conditional only on the integrator filing the citations listed under root_filing."
+    "summary": "As of 2026-09-14T09:42:27Z the tree warrants tier 2 for L3 under its own tier law: the named own-namespace Lean declaration Collatz.L3.claim exists, its recorded axioms are exactly propext, Classical.choice and Quot.sound, and the whole corpus build and axiom audit passed in a non-author clean-checkout gate run against exactly this commit; the retained whole-statement fidelity examination by a non-author examiner, accepted by a distinct non-author grader with whole coverage of the shared scope, all five clauses and their conjunction and with no required corrections, confirms that the declaration faithfully renders the whole statement. Every filing condition the grader attached to its tier-2 support is met by retained evidence at this revision. The decision is conditional only on the integrator filing the citations listed under root_filing."
   },
   "tier_law_applied": {
     "source": {
-      "repository_path": "wiki/anatomy.md",
-      "git_blob": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7"
+      "repository_path": "wiki/anatomy.md"
     },
     "section": "## Tiers",
     "text": "## Tiers\n\nTier is the kind of scrutiny a claim has survived, warranted by this tree alone:\n\n- **2:** the named Lean declaration exists here, passes the axiom audit\n  (`propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`),\n  and faithfully renders the claim's whole statement, confirmed by a non-author\n  statement audit.\n- **1:** the claim survived independent, fresh-context adversarial verification\n  charged to refute it.\n- **0:** the claim is recorded by its author.\n\nNever assert a tier the tree cannot warrant. Never promote your own work. A Lean\ndeclaration proving only a fragment is a **partial kernel warrant**: the claim\nkeeps its evidence-earned tier and its standing prose explicitly names the\ncovered scope. A populated `lean` field is not whole-statement coverage.\n\nIndependent review is commissioned only when pivotal mathematical uncertainty\nplainly threatens substantial wasted downstream effort on a credible route to a\nmeaningful result. A promising route, candidate gap closure, or reuse makes a\nstatement eligible for review; none is an automatic trigger. Shared provisional\nwork keeps its explicit dependencies and inherited qualifications without\ncreating an audit requirement. Dedicated formalization follows independent\nmathematical verification; Lean may be used earlier when it helps discovery. A\nproof or disproof of Collatz must receive whole-conclusion independent scrutiny\nbefore it is presented as an accepted solution. Intermediate complete arguments\nmay be retained as author-recorded proofs without automatically commissioning\nreview. The [[verification|independent verification contract]] distinguishes\nfocused reviews for research decisions from whole-statement audits that warrant\na tier.",
     "verification_contract": {
-      "repository_path": "wiki/verification.md",
-      "git_blob": "a9968cd02e2bb63496a7098d83ec50e034640e2b"
+      "repository_path": "wiki/verification.md"
     },
     "lean_promotion_rule": {
       "source": {
-        "repository_path": "lean/README.md",
-        "git_blob": "5841e77732797fd333278a30eac2004409d612ad"
+        "repository_path": "lean/README.md"
       },
       "text": "At every tier-2 promotion a non-author runs the clean-checkout form, which archives a revision to a temp dir, fetches its binary cache, and runs those checks end-to-end against the archived tree's own audit and stamp: scripts/gate.sh --clean [rev]"
     }
@@ -40,8 +35,7 @@
     "lean_field_on_claim_page": "Collatz.L3.claim (own namespace; surfaced in the manifest with statement and claim roles)",
     "manifest_row_at_revision": {
       "source": {
-        "repository_path": "lean/Manifest.json",
-        "git_blob": "5104fdd62eaf0cf26d6a2ad88de10a093f7f7d4c"
+        "repository_path": "lean/Manifest.json"
       },
       "id": "L3",
       "module": "Collatz.G0Cycles.L3_CycleProductIdentity.Statement",
@@ -66,7 +60,7 @@
       "argv": [
         "./lean/scripts/gate.sh",
         "--clean",
-        "dcf6bc8f01071fde76845f9088e3c036245c3a62"
+        "<the commit of 2026-09-14T09:42:27Z>"
       ],
       "cwd": "repository_root",
       "started_at": "2026-09-14T09:49:06.185962+00:00",
@@ -74,12 +68,9 @@
       "exit": 0,
       "elapsed_seconds": 440.571253,
       "status": "PASSED",
-      "commit": "dcf6bc8f01071fde76845f9088e3c036245c3a62",
-      "tree": "626c2f03e251a1e01eb23d6e57b884d2eb178800",
-      "lean_tree": "bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7",
+      "commit_date": "2026-09-14T09:42:27Z",
       "gate_script": {
         "repository_path": "lean/scripts/gate.sh",
-        "git_blob": "643e3fc83124d5a9497b9e0cb9e1bdaca235fdc1",
         "working_tree_matches_committed": true,
         "inspection": "policy, gate source or dependency metadata"
       },
@@ -191,10 +182,9 @@
     },
     "target": "Collatz.L3.claim : Collatz.L3.statement",
     "examined_subject": {
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-      "tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
-      "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
-      "note": "The examined subject commit lives in an isolated worktree and is not an object of the canonical repository; the retained keeper subject files under assets/examiner/keeper/subject/ (FORMAL_SURFACE.lean, PROSE_STATEMENT.yaml, SUBJECT_ORIGIN.json) carry its exact bytes, and BINDINGS.json binds the canonical declarations to revision a92459adfe86c2201a19b0412a57610affb600c9."
+      "revision_date": "2026-09-14",
+      "canonical_origin_date": "2026-09-14T03:01:42Z",
+      "note": "The examined subject commit lives in an isolated worktree and is not an object of the canonical repository; the retained keeper subject files under assets/examiner/keeper/subject/ (FORMAL_SURFACE.lean, PROSE_STATEMENT.yaml, SUBJECT_ORIGIN.json) carry its exact bytes, and BINDINGS.json binds the canonical declarations to the canonical origin of 2026-09-14T03:01:42Z."
     },
     "bindings": {
       "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/BINDINGS.json"
@@ -213,24 +203,24 @@
     {
       "condition": "cite a clean-checkout gate at the adopted revision run by a non-author",
       "status": "MET",
-      "evidence": "Non-author clean gate ./lean/scripts/gate.sh --clean dcf6bc8f01071fde76845f9088e3c036245c3a62 exited 0; its receipt, result, packet manifest and intake records were verified; the gate facts are retained as CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md. Citation in the claim page remains for the integrator to file."
+      "evidence": "Non-author clean gate ./lean/scripts/gate.sh --clean <the commit of 2026-09-14T09:42:27Z> exited 0; its receipt, result, packet manifest and intake records were verified; the gate facts are retained as CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md. Citation in the claim page remains for the integrator to file."
     },
     {
-      "condition": "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed at a92459ad",
+      "condition": "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed as of 2026-09-14T03:01:42Z",
       "status": "MET",
-      "evidence": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to revision a92459ad by whole-file comparison; the decider verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical at a92459ad, fcd0043c and dcf6bc8f, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical at a92459ad and dcf6bc8f. The retained evidence entrypoint, executed by the decider at dcf6bc8f, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence)."
+      "evidence": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to the canonical origin of 2026-09-14T03:01:42Z by whole-file comparison; the decider verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical as of 2026-09-14T03:01:42Z, 2026-09-14T06:34:12Z and 2026-09-14T09:42:27Z, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical as of 2026-09-14T03:01:42Z and 2026-09-14T09:42:27Z. The retained evidence entrypoint, executed by the decider on the tree of 2026-09-14T09:42:27Z, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence)."
     },
     {
       "condition": "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/",
       "status": "MET",
-      "evidence": "The reviewer, the independent examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
+      "evidence": "The reviewer, the independent examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ as of 2026-09-14T09:42:27Z."
     }
   ],
   "subject_continuity_verified_by_fable": {
     "byte_identical_at": [
-      "a92459adfe86c2201a19b0412a57610affb600c9",
-      "fcd0043caac56042c2b44944163ba2b878e224c9",
-      "dcf6bc8f01071fde76845f9088e3c036245c3a62"
+      "2026-09-14T03:01:42Z",
+      "2026-09-14T06:34:12Z",
+      "2026-09-14T09:42:27Z"
     ],
     "files": [
       "lean/Collatz/G0Cycles/L2_CycleEquationAdmissibility/Statement.lean",
@@ -241,8 +231,8 @@
       "lean/lake-manifest.json"
     ],
     "manifest_L3_row_identical_at": [
-      "a92459adfe86c2201a19b0412a57610affb600c9",
-      "dcf6bc8f01071fde76845f9088e3c036245c3a62"
+      "2026-09-14T03:01:42Z",
+      "2026-09-14T09:42:27Z"
     ]
   },
   "fable_execution_of_retained_evidence": {
@@ -251,7 +241,7 @@
       "-B",
       "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/main.py"
     ],
-    "cwd": "repository_root (canonical checkout at HEAD dcf6bc8f, tracked status clean before and after)",
+    "cwd": "repository_root (canonical checkout at the default branch as it stood on 2026-09-14T09:42:27Z, tracked status clean before and after)",
     "started_at_utc": "2026-09-14T10:10:46Z",
     "ended_at_utc": "2026-09-14T10:10:50Z",
     "exit": 0,
@@ -274,7 +264,7 @@
     "Negative-reading interpretation: clause (v) is read as the loss of the positive deductions (ii)-(iv) on negative cycles, not as an assertion that negative-cycle ratios are never convergents; (iii)-(iv) inherit the positive-cycle and k >= 1 hypotheses; repeated visits retain multiplicity.",
     "The older historical adversarial-review summary supporting the tier-1 standing still lacks its primary report and exact reviewed inputs; this fidelity finding and this decision do not supply it and are separate from that limitation.",
     "The canonical checkout was excluded from the examination and the grading; the surface-to-canonical link rests on SUBJECT_ORIGIN.json, the manifest row, whole-file defining identities and the executed keeper binding, not on a second examination.",
-    "Neither examiner nor grader ran a Lean check on the canonical tree; the build and axiom audit at dcf6bc8f come from the non-author clean gate.",
+    "Neither examiner nor grader ran a Lean check on the canonical tree; the build and axiom audit as of 2026-09-14T09:42:27Z come from the non-author clean gate.",
     "The retained REPORT.md is a disclosed portable edition of the graded sealed original; REPORT.json and the ten keeper files are exact.",
     "The clean-gate runner's non-author standing rests on its own declaration and the integrator's intake; the gate checked stamp freshness, not the full refusal suite; the gate records live in workspace custody until the integrator retains a portable citation in the corpus.",
     "No new mathematical judgment, second examination, proof verification or accounting credit is made here."
@@ -293,8 +283,8 @@
   },
   "validity_predicate": {
     "holds_while": [
-      "lean subtree tree-id equals bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7 (any lean/ change requires a fresh non-author clean gate and a fresh decision)",
-      "the retained evidence under evidence/verify/lean_fidelity/ is the filing at revision dcf6bc8f01071fde76845f9088e3c036245c3a62, with the examiner keeper and subject packet, REPORT.json, GRADING.json and the grading_inputs/ files byte-identical to that revision, or a later edition of the integrator's records whose every change is disclosed in the record's own transformation list (examiner and grader RETENTION.json, PROJECTION.json)",
+      "the lean/ tree equals the tree as it stood on 2026-09-14T09:42:27Z (any lean/ change requires a fresh non-author clean gate and a fresh decision)",
+      "the retained evidence under evidence/verify/lean_fidelity/ is the filing of 2026-09-14T09:42:27Z, with the examiner keeper and subject packet, REPORT.json, GRADING.json and the grading_inputs/ files byte-identical to that filing, or a later edition of the integrator's records whose every change is disclosed in the record's own transformation list (examiner and grader RETENTION.json, PROJECTION.json)",
       "the claim statement text and lean field on the claim page are unchanged"
     ],
     "filing_may_change": [
@@ -305,7 +295,7 @@
   },
   "root_filing": {
     "required_citations": [
-      "the non-author clean gate at dcf6bc8f (its receipt retained as promotion/CLEAN_GATE_SUMMARY.md and promotion/CLEAN_GATE_RECORD.json)",
+      "the non-author clean gate of 2026-09-14T09:42:27Z (its receipt retained as promotion/CLEAN_GATE_SUMMARY.md and promotion/CLEAN_GATE_RECORD.json)",
       "this decision record (retained as promotion/DECISION.json with its edition ledger PROJECTION.json)",
       "the reviewer, the independent examiner, and the grader (Claude Fable 5.1), already named on the claim page"
     ],

@@ -25,11 +25,11 @@ author-written correspondence account and the author checks confer no
 independent verification tier. L3 stands at tier 0, kernel-checked and
 author-recorded: the filed
 [non-author promotion decision](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/DECISION.json)
-applied that examination and grade together with the completed non-author
-clean-checkout gate on the Lean subtree of its time, which has changed since,
-so tier 2 waits on a fresh non-author clean-checkout gate and a fresh
-decision; the older examination summary's missing primary report remains a
-distinct historical limitation.
+of 2026-09-14 applied that examination and grade together with the completed
+non-author clean-checkout gate on the Lean subtree of its time, which has
+changed since, so tier 2 waits on a fresh non-author clean-checkout gate and a
+fresh decision; the older examination summary's missing primary report remains
+a distinct historical limitation.
 
 ## Registration and semantic definitions
 
@@ -341,7 +341,7 @@ inputs or link its primary assessment.
 The separate [current fidelity record](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
 retains the independent examination by the examiner and the accepted distinct
 grade by the separate Claude Fable 5.1 grader, both fresh-context and sealed,
-and both filed at commit `dcf6bc8f`.
+and both filed on 2026-09-14.
 The grade covers the shared scope, clauses (i)-(v), their consequence sentences
 and their conjunction at the frozen subject. It retains the positive
 hypotheses of (iii)-(iv), the traversal's multiplicities, and the reading of
@@ -349,14 +349,14 @@ negative nontransfer as loss of positive deductions, allowing negative
 convergent ratios. The source bindings cover all eleven bare definition and
 proposition bodies, including the five shared definitions that the generated
 L3 statement hash does not unfold. The retained driver checks these identities
-and runs the unchanged finite Python keeper and standalone Lean surface and
+and runs the retained finite Python keeper and standalone Lean surface and
 keeper. These checks do not substitute for the adopted revision's non-author
 clean-checkout gate, which the
 [promotion filing](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index.md)
 records together with the decision that warranted tier 2 at the time. The
-correspondence
-account above remains author-written; the independent fidelity finding does
-not supply the primary report that the earlier verification lacks.
+correspondence account above remains author-written; the independent fidelity
+finding does not supply the primary report that the earlier verification
+lacks.
 
 [AuthorChecks.lean](AuthorChecks.lean) contains exact kernel computations on
 the positive cycle, its rotation, the negative cycles through -1, -5, and -17,

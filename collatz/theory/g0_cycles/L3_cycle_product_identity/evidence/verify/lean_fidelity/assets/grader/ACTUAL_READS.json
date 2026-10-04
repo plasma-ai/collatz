@@ -1,8 +1,8 @@
 {
   "kind": "L3G_grader_actual_reads_portable_edition",
   "node": "the grader (Claude Fable 5.1)",
-  "pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-  "scope_note": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original path and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under ../examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history. Every changed field is recorded in RETENTION.json.",
+  "pin_date": "2026-09-14",
+  "scope_note": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original path and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under ../examiner/keeper/subject/, and their statement field and declaration bodies were extracted from the canonical origin of 2026-09-14T03:01:42Z, which is in the history. Every changed field is recorded in RETENTION.json.",
   "hash_only_touches": [
     {
       "path": "SUBJECT_PROVENANCE.json",
@@ -17,28 +17,28 @@
       "path": "README.md",
       "purpose": "commissioned operating page",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "AGENTS.md",
       "purpose": "commissioned operating page",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "wiki/anatomy.md",
       "purpose": "commissioned operating page (corpus law, evidence contract, tier law)",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "wiki/verification.md",
       "purpose": "commissioned operating page (report contract, grading, checklist); byte-identical to input VERIFICATION_POLICY.md",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
       "retained_copy": "../examiner/keeper/subject/VERIFICATION_POLICY.md.txt"
     },
@@ -46,35 +46,35 @@
       "path": "campaign/AGENTS.md",
       "purpose": "commissioned operating page",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "campaign/guides/verification.md",
       "purpose": "commissioned operating page (audit adapter; grader packet and filing recipe)",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "lean/README.md",
       "purpose": "allowed operating page when required: warrant model, claim surface triple, manifest, clean-checkout gate rule",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "wiki/lean_authoring.md",
       "purpose": "allowed operating page when required: only the 'Statement fidelity and data discipline' section (lines 278-end) was read; headings listed by grep",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
     },
     {
       "path": "lean/Surface.lean",
       "purpose": "allowed generic support; byte-identical to frozen FORMAL_SURFACE.lean; elaborated with `lake env lean Surface.lean` (exit 0)",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
       "retained_copy": "../examiner/keeper/subject/FORMAL_SURFACE.lean"
     },
@@ -82,7 +82,7 @@
       "path": "lean/lean-toolchain",
       "purpose": "environment identity (leanprover/lean4:v4.32.0-rc1)",
       "namespace": "examined_repository",
-      "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
+      "revision_date": "2026-09-14",
       "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
       "retained_copy": "../environment/lean-toolchain"
     },

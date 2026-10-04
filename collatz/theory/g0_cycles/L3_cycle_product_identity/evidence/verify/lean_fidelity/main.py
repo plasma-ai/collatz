@@ -1,4 +1,8 @@
-# evidence: lean
+# evidence: historical 2026-09-14
+# Not rerun since the identity sweep: this driver bound its subject through
+# git at the revision of 2026-09-14, whose records now name that state by
+# date and carry no digests of repository files; a rewrite that reads the
+# retained copies precedes any rerun (see _index.md).
 """Bind the retained L3 fidelity subject and rerun its unchanged keepers.
 
 This is an integrator-written evidence driver, not a new fidelity examination.

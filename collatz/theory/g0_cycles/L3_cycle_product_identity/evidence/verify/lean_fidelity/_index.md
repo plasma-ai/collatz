@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-14T09:17:23Z
-updated: 2026-09-14T10:31:27Z
+updated: 2026-10-04T22:30:20Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity
@@ -18,8 +18,8 @@ updated: 2026-09-14T10:31:27Z
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/main.py|main.py]]: ...
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion/]]: L3's completed non-author clean gate and eligible tier-2 promotion
-decision at dcf6bc8f, cited by revision, with disclosed portable
-editions.
+decision on the tree of 2026-09-14T09:42:27Z, cited by date, with
+disclosed portable editions.
 
 ***
 
@@ -48,11 +48,11 @@ decision. This filing adds no examination or verification run.
 
 The [clean-gate summary](promotion/CLEAN_GATE_SUMMARY.md) and
 [structured gate record](promotion/CLEAN_GATE_RECORD.json) retain the
-completed non-author check at that revision, whose Lean subtree is
-`bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. The clean build and audit
-passed for 11,333 constants, 557 modules and 32 claims. The refusal self-test
-stamp was fresh; the full refusal suite was not rerun. The gate alone grants
-no promotion authority.
+completed non-author check of the default branch as it stood on
+2026-09-14T09:42:27Z, the filing of these records, and of its `lean/` tree of
+that time. The clean build and audit passed for 11,333 constants, 557 modules
+and 32 claims. The refusal self-test stamp was fresh; the full refusal suite
+was not rerun. The gate alone grants no promotion authority.
 
 The
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion filing]]
@@ -74,17 +74,13 @@ recorded separately here.
 
 ## Exact subject and interpretation
 
-The examined isolated revision is
-`baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
-`3727c5903f32f27abdf9aab4504dcba3b5d9c391`; its supplied canonical origin is
-`a92459adfe86c2201a19b0412a57610affb600c9`, tree
-`4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`. The examined revision is an
-isolated worktree commit and is not in this repository's history; the exact
-subject files it examined (the six files under
-`assets/examiner/keeper/subject/`) are preserved as plain files, its other
+The examined isolated revision is an isolated worktree commit of 2026-09-14
+that is not in this repository's history; its supplied canonical origin is the
+default branch as it stood on 2026-09-14T03:01:42Z, which is in the history.
+The exact subject files it examined (the six files under
+`assets/examiner/keeper/subject/`) are preserved as plain files, and its other
 reads are listed by path in
-[ACTUAL_READS.json](assets/examiner/ACTUAL_READS.json), and the canonical
-origin is in the history.
+[ACTUAL_READS.json](assets/examiner/ACTUAL_READS.json).
 The target is `Collatz.L3.claim : Collatz.L3.statement`.
 [PROSE_STATEMENT.yaml](assets/examiner/keeper/subject/PROSE_STATEMENT.yaml)
 retains the exact statement field;
@@ -121,38 +117,38 @@ that older record by implication.
 
 | Retained component | Filing treatment |
 | --- | --- |
-| Examiner REPORT.json and all ten keeper files | Byte-identical to the filing at dcf6bc8f; two policy inputs are filed as .md.txt and restored under their original names for execution |
+| Examiner REPORT.json and all ten keeper files | The filing of 2026-09-14T09:42:27Z apart from the identity edits convention 9 allows (dates for commit ids, no digests of repository files, the examiner named by role) and the ASSIGNMENT_DRAFT.md edit of 2026-10-01 noted above; two policy inputs are filed as .md.txt and restored under their original names for execution |
 | Examiner REPORT.md | Disclosed portable edition; RETENTION.json lists every edition change |
-| Examiner REPORT_ORIGINAL.md | Byte-identical sealed original of the examiner report; the grade in GRADING.json applies to these exact bytes |
+| Examiner REPORT_ORIGINAL.md | The examiner's sealed original report as filed on 2026-09-14T09:42:27Z apart from the identity edits its dated header lists; the grade in GRADING.json applies to that original |
 | Examiner ACTUAL_READS.json | Portable edition with archived-copy references; all 31 observed rows, purposes, namespaces and revisions preserved |
-| Grader GRADING.json | Byte-identical to the filing at dcf6bc8f |
+| Grader GRADING.json | The filing of 2026-09-14T09:42:27Z apart from the identity edits convention 9 allows (dates for commit ids, no digests of repository files, the grader and examiner named by role) |
 | Grader GRADING.md | Disclosed portable edition; RETENTION.json lists every edition change |
 | Grader ACTUAL_READS.json | Disclosed portable edition; all 17 observed rows, purposes and ordering preserved, plus its separate hash-only touch |
-| Nine supplied scientific grading inputs | Byte-identical to the filing at dcf6bc8f, including subject, kernel and dependency metadata; the two policy copies are filed as .md.txt |
+| Nine supplied scientific grading inputs | The filing of 2026-09-14T09:42:27Z apart from the identity edits convention 9 allows in the subject, kernel and dependency metadata (dates for commit and tree ids, no digests of repository files); the two policy copies are filed as .md.txt |
 | Lean environment files | Exact pinned toolchain and package manifest, with the nine package revisions |
 | Clean gate and promotion | Disclosed portable gate and decision records outside the assets directory |
 
-Retained records cite the revision they reviewed and repository-relative
-paths; they do not pin repository files by digest. Four groups of files stay
-byte-identical as preserved snapshots because they are the reviewed and
-grading subject, not custody of it: the examiner's sealed keeper program with
-its subject packet (the ten files under `assets/examiner/keeper/`, whose
-`check.py` guards its own six subject inputs and whose `SUBJECT_ORIGIN.json`
-identifies the declaration bodies the grader confirmed at the canonical
-origin), the examiner's sealed original report
-([REPORT_ORIGINAL.md](assets/examiner/REPORT_ORIGINAL.md), the exact bytes the
-grade in `GRADING.json` names, never committed under their own name and so
-held only by this snapshot, which keeps the identifiers the examiner wrote
-and which the reference linter's machine-local sweep exempts by declaration
-for that reason), the grader's structured grade
-(`GRADING.json`, kept as the
-grader wrote it), and the nine `grading_inputs/` files the grader read.
-Changing any of them would change what the examiner ran, what the grader
-graded, or what the grader found. The integrator's wrappers around them,
-[BINDINGS.json](assets/BINDINGS.json), [FILING.json](assets/FILING.json),
-both RETENTION.json files, both ACTUAL_READS.json files, the examiner
-REPORT.md and grader GRADING.md notices and the promotion records, cite
-revisions and paths instead.
+Retained records cite what they reviewed by date and repository-relative
+paths; they do not pin repository files by digest. Four groups of files are
+preserved snapshots, kept as the examiner and grader wrote them apart from the
+identity edits convention 9 allows, because they are the reviewed and grading
+subject, not custody of it: the examiner's sealed keeper program with its
+subject packet (the ten files under `assets/examiner/keeper/`, whose
+`check.py` reads its retained formal surface by path and whose
+`SUBJECT_ORIGIN.json` identifies the declaration bodies the grader confirmed
+at the canonical origin), the examiner's sealed original report
+([REPORT_ORIGINAL.md](assets/examiner/REPORT_ORIGINAL.md), the report the
+grade in `GRADING.json` graded, never committed under its own name and so held
+only by this snapshot, whose dated header lists its identity edits; the
+reference linter's machine-local sweep still exempts it by declaration,
+although the runtime paths it carried are now role placeholders), the grader's
+structured grade (`GRADING.json`), and the nine `grading_inputs/` files the
+grader read. A substantive change to any of them would change what the
+examiner ran, what the grader graded, or what the grader found. The
+integrator's wrappers around them, [BINDINGS.json](assets/BINDINGS.json),
+[FILING.json](assets/FILING.json), both RETENTION.json files, both
+ACTUAL_READS.json files, the examiner REPORT.md and grader GRADING.md notices
+and the promotion records, cite dates and paths instead.
 
 [Examiner RETENTION.json](assets/examiner/RETENTION.json) lists the thirteen
 original examiner files, every report edition change (the replaced subject
@@ -172,9 +168,9 @@ GRADING.md and ACTUAL_READS.json, BINDINGS.json and the promotion
 DECISION.json name the examiner, grader and decider by role and model,
 edited in place under convention 9; the two RETENTION.json files and
 PROJECTION.json disclose the changes to the records they cover, and the
-verdicts, subject revisions, paths and dates are unchanged. The preserved
-snapshots, including REPORT.json and GRADING.json, keep the identifiers the
-examiner and grader wrote.
+verdicts, subjects, paths and dates are unchanged. The preserved snapshots,
+REPORT.json, GRADING.json and REPORT_ORIGINAL.md included, name them by role
+as well.
 
 The [examiner inventory](assets/examiner/ACTUAL_READS.json) and
 [grader inventory](assets/grader/ACTUAL_READS.json) distinguish repository,
@@ -221,35 +217,40 @@ and package dependencies available, run:
 
 The [integrator-written entrypoint](main.py) reads
 [BINDINGS.json](assets/BINDINGS.json) and compares the current bytes of the
-three complete defining files and the two Lean environment files with
-`git show a92459ad:<path>`, the canonical origin the examined subject was
-extracted from. It checks that the current statement field equals the
-retained PROSE_STATEMENT.yaml and the same field at that revision, that all
+three complete defining files and the two Lean environment files with the same
+files as they stood on 2026-09-14T03:01:42Z, the canonical origin the examined
+subject was extracted from. It checks that the current statement field equals
+the retained PROSE_STATEMENT.yaml and the same field at that time, that all
 eleven declaration bodies still extract by name with their recorded lengths,
 and that the current L3 manifest row equals the recorded row. Whole-file
 comparison guards namespace and import changes as well as declaration body
 changes. These files are byte-identical at the canonical origin, the recorded
-integration basis `fcd0043caac56042c2b44944163ba2b878e224c9` and the promotion
-revision. A changed binding fails and requires an explicit filing decision.
-The driver then checks that the preserved sealed reports,
-`REPORT_ORIGINAL.md` and REPORT.json, carry the two digests GRADING.json
-names; no other repository file is hashed.
+integration basis of 2026-09-14T06:34:12Z and the promotion revision of
+2026-09-14T09:42:27Z. A changed binding fails and requires an explicit filing
+decision. The driver also compared the preserved sealed reports,
+`REPORT_ORIGINAL.md` and REPORT.json, with digests that GRADING.json carried
+before the identity sweep. Since that sweep, BINDINGS.json,
+SUBJECT_ORIGIN.json and GRADING.json name the origin by date and carry no
+digests of repository files, and the driver, which bound its subject through
+git at that revision, is declared historical as of 2026-09-14 and is not run
+by the evidence command; a rewrite that reads the retained copies precedes
+any rerun, and L3's tier restoration waits on it. No other repository file
+is hashed.
 
 After these binding checks, the driver creates an owned temporary directory
 and restores all ten keeper files under their original names from the filing
-map. It runs the unchanged
-[Python keeper](assets/examiner/keeper/check.py) from that reconstructed tree,
-then elaborates its frozen FORMAL_SURFACE.lean and
+map. It runs the [Python keeper](assets/examiner/keeper/check.py) from that
+reconstructed tree, then elaborates its frozen FORMAL_SURFACE.lean and
 [FidelityChecks.lean](assets/examiner/keeper/FidelityChecks.lean) with
 `lake env lean` from the checkout's `lean/` directory. The `git show` reads
 carry a hang guard; the keeper and `lake env lean` runs have no time bound.
 The driver has no scan, search or quick mode. `--repo-root` selects a
 checkout explicitly; `--inputs` forwards a specified witness file to the
 existing Python keeper for failing-input checks, while retaining every
-binding check. The unchanged
-[keeper README](assets/examiner/keeper/README.md) documents the individual
-reruns and controls under the original filenames. Those individual commands
-require a reconstructed tree, as does the portable report's command section.
+binding check. The [keeper README](assets/examiner/keeper/README.md) documents
+the individual reruns and controls under the original filenames. Those
+individual commands require a reconstructed tree, as does the portable
+report's command section.
 Use this driver, or reconstruct the tree using FILING.json before running them;
 the archived keeper directory alone does not restore the policy basenames.
 

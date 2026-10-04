@@ -2,10 +2,10 @@
 name: theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY
 title: Non-author clean Lean gate for the retained L3 bundle
 desc: |
-  Receipt of the validator's clean committed-revision Lean gate at
-  dcf6bc8f: exit 0, successful build and audit over 11,333 constants,
-  557 modules and 32 claims, fresh refusal self-test stamp, with the
-  gated commit, trees, toolchain and package revisions.
+  Receipt of the validator's clean committed-revision Lean gate of
+  2026-09-14T09:42:27Z: exit 0, successful build and audit over 11,333
+  constants, 557 modules and 32 claims, fresh refusal self-test stamp,
+  with the gated revision's date, toolchain and package revisions.
 tags: []
 sources: []
 created: 2026-09-14T10:13:44Z
@@ -20,7 +20,7 @@ On 2026-09-14 a validator with no L3 proof or Lean-source authorship ran, from
 the repository root:
 
 ```sh
-./lean/scripts/gate.sh --clean dcf6bc8f01071fde76845f9088e3c036245c3a62
+./lean/scripts/gate.sh --clean <the commit of 2026-09-14T09:42:27Z>
 ```
 
 The command exited 0. It archived the committed Lean subtree, obtained the
@@ -34,9 +34,8 @@ retrieval.
 
 Subject and tool pins:
 
-- Commit: `dcf6bc8f01071fde76845f9088e3c036245c3a62`.
-- Repository tree: `626c2f03e251a1e01eb23d6e57b884d2eb178800`.
-- Lean subtree: `bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`.
+- Gated revision: the default branch as it stood on 2026-09-14T09:42:27Z,
+  the filing of the retained L3 bundle, with its `lean/` tree of that time.
 - Gate script: `lean/scripts/gate.sh` at that commit, unchanged in the
   validator's working tree.
 - Toolchain: `leanprover/lean4:v4.32.0-rc1`; Lean commit

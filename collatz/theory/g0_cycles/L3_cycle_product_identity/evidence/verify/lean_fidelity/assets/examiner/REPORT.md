@@ -26,11 +26,10 @@ show a fidelity mismatch. The counterexamples in this report are to specified
 alternative readings, not a disproof of the shared five-part assertion.
 
 Reviewer: the independent examiner.
-The assessed isolated revision is
-`baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
-`3727c5903f32f27abdf9aab4504dcba3b5d9c391`. The commission identifies its
-canonical origin as `a92459adfe86c2201a19b0412a57610affb600c9`, tree
-`4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`.
+The assessed isolated revision is the examiner's worktree commit of
+2026-09-14, which is not an object of the canonical repository. The
+commission identifies its canonical origin as the default branch as it stood
+on 2026-09-14T03:01:42Z.
 The exact subject comprises six files, retained byte-for-byte under
 `keeper/subject/` (the two policy inputs as `.md.txt` archive copies):
 ASSIGNMENT_DRAFT.md, PROSE_STATEMENT.yaml, FORMAL_SURFACE.lean,
@@ -59,7 +58,7 @@ makes reconstruction independent of a private branch or this machine's paths.
 ## Independence, actual reads, and integrity
 
 This is the fresh examiner, commissioned separately from the author that
-produced registration commit `88b4d390`, a commit that is not in this
+produced the registration commit of 2026-09-14, a commit that is not in this
 repository's history, and separately from that author's collaborators.
 I have no authorship or collaboration context for that work and did not build
 on it. The commission supplies the history of the examiner's separation from
@@ -103,7 +102,7 @@ Lean-authoring read also displayed some generic sections; earlier portions of
 that output were truncated. The fidelity section was fully inspected. Other
 truncated required passages were reread in bounded chunks. The examiner's own
 charter, configuration, three step pages and the installed operating skill
-were operating inputs. The native `.codex/config.toml` was not opened.
+were operating inputs. The native harness configuration file was not opened.
 
 The Lean manifest/toolchain matched the pin and provenance. Its nine declared
 package revisions match the commission:
