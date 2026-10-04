@@ -9,9 +9,10 @@
 # reported and the loop keeps going (wiki/tools.md "Evidence command
 # contract").
 #
-# The pass skips itself only while a lean or lake process runs or free memory
-# is under the Lean build threshold, 40 GiB (lean/README.md "Building", the
-# figure host_reading.sh applies for `lean`); the swap test (no swap-outs
+# The pass skips itself only while a lean or lake process runs or available
+# memory (hw.memsize minus the memory programs use, as host_reading.sh counts
+# it) is under the Lean build threshold, 40 GiB (lean/README.md "Building",
+# the figure host_reading.sh applies for `lean`); the swap test (no swap-outs
 # during the reading's window and at most 1 GiB in use), the process count
 # and the interpreter count do not gate it. A skip is written down with its
 # readings, and a skip right after a skip exits 4: that is the line the
@@ -33,7 +34,7 @@
 #   0  the evidence run passed
 #   1  the evidence run reported failures or was incomplete
 #   2  no clone
-#   3  skipped: a lean or lake process runs, or free memory is under the threshold
+#   3  skipped: a lean or lake process runs, or available memory is under the threshold
 #   4  skipped, and the previous pass was skipped too: report to the maintainer
 #   5  the pass could not run: the worktree, its environment or the command's
 #      preflight failed
@@ -63,13 +64,18 @@ record() {
     echo "pass $STAMP $*" | tee -a "$LOG"
 }
 # The skip readings, taken as host_reading.sh takes them.
-PAGE_SIZE=$(vm_stat | sed -n 's/.*page size of \([0-9]*\) bytes.*/\1/p')
-FREE_PAGES=$(vm_stat | awk '/Pages free/ {gsub("\\.", "", $3); print $3}')
-FREE_GIB=$((FREE_PAGES * PAGE_SIZE / 1073741824))
+VM_STAT=$(vm_stat)
+PAGE_SIZE=$(echo "$VM_STAT" | sed -n 's/.*page size of \([0-9]*\) bytes.*/\1/p')
+ANON_PAGES=$(echo "$VM_STAT" | awk '/^Anonymous pages:/ {gsub("\\.", "", $3); print $3}')
+PURGEABLE_PAGES=$(echo "$VM_STAT" | awk '/^Pages purgeable:/ {gsub("\\.", "", $3); print $3}')
+WIRED_PAGES=$(echo "$VM_STAT" | awk '/^Pages wired down:/ {gsub("\\.", "", $4); print $4}')
+COMPRESSOR_PAGES=$(echo "$VM_STAT" | awk '/^Pages occupied by compressor:/ {gsub("\\.", "", $5); print $5}')
+USED_PAGES=$((ANON_PAGES - PURGEABLE_PAGES + WIRED_PAGES + COMPRESSOR_PAGES))
+AVAIL_GIB=$((($(sysctl -n hw.memsize) - USED_PAGES * PAGE_SIZE) / 1073741824))
 LEAN_N=$(pgrep -x lean | wc -l | tr -d ' ')
 LAKE_N=$(pgrep -x lake | wc -l | tr -d ' ')
-READING="lean processes $LEAN_N, lake processes $LAKE_N, free $FREE_GIB GiB (threshold $MIN_FREE_GIB GiB)"
-if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$FREE_GIB" -lt "$MIN_FREE_GIB" ]; then
+READING="lean processes $LEAN_N, lake processes $LAKE_N, available $AVAIL_GIB GiB (threshold $MIN_FREE_GIB GiB)"
+if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$AVAIL_GIB" -lt "$MIN_FREE_GIB" ]; then
     if [ "$PREVIOUS" = "skipped" ]; then
         record "skipped; $READING; second skip in a row, report to the maintainer"
         exit 4

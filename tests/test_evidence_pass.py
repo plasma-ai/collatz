@@ -1,7 +1,7 @@
 """Behavior tests for the campaign's daily evidence pass and its loop.
 
 The clone is a scratch Git repository, and the host is stubbed: `uv` records
-its calls and plays the evidence command's outcome, `pgrep` and `vm_stat`
+its calls and plays the evidence command's outcome, `pgrep`, `vm_stat`, `sysctl`
 read their readings from control files, and `fractal` reports an ended tree.
 No evidence program runs.
 """
@@ -29,9 +29,10 @@ _ROOT = pathlib.Path(__file__).resolve().parents[1]
 _EVIDENCE_PASS = _ROOT / 'campaign' / 'scripts' / 'ops' / 'evidence_pass.sh'
 _EVIDENCE_LOOP = _ROOT / 'campaign' / 'scripts' / 'ops' / 'evidence_loop.sh'
 
-#: free pages at 16 KiB each: 64 GiB, above the Lean threshold, and 16 GiB, under it
-_FREE_PAGES = '4194304'
-_LOW_FREE_PAGES = '1048576'
+#: pages used by programs at 16 KiB each on the stub's 128 GiB host: 64 GiB used leaves
+#: 64 GiB available, above the Lean threshold; 96 GiB used leaves 32 GiB, under it
+_USED_PAGES = '4194304'
+_HIGH_USED_PAGES = '6291456'
 
 #: the summary lines the stubbed command prints
 _SUMMARY_PASSED = (
@@ -95,8 +96,18 @@ cat "$(dirname "$0")/../control/pgrep_$2" 2>/dev/null
 """
 _VM_STAT = """\
 #!/bin/bash
+# the pages programs use come from the control file; nothing is purgeable, wired or compressed
 echo "Mach Virtual Memory Statistics: (page size of 16384 bytes)"
-echo "Pages free:                   $(cat "$(dirname "$0")/../control/free_pages")."
+echo "Pages free:                   1000."
+echo "Pages wired down:             0."
+echo "Pages purgeable:              0."
+echo "Anonymous pages:              $(cat "$(dirname "$0")/../control/used_pages")."
+echo "Pages occupied by compressor: 0."
+"""
+_SYSCTL = """\
+#!/bin/bash
+# `sysctl -n hw.memsize`: a 128 GiB host
+echo 137438953472
 """
 _FRACTAL = """\
 #!/bin/bash
@@ -133,7 +144,7 @@ def host(tmp_path: pathlib.Path) -> dict[str, str]:
     control.mkdir()
     write_page(control / 'sync_exit', '0')
     write_page(control / 'command_exit', '0')
-    write_page(control / 'free_pages', _FREE_PAGES)
+    write_page(control / 'used_pages', _USED_PAGES)
     binaries = tmp_path / 'bin'
     binaries.mkdir()
     uv = _UV.replace('SUMMARY_FAILED', _SUMMARY_FAILED)
@@ -142,6 +153,7 @@ def host(tmp_path: pathlib.Path) -> dict[str, str]:
         ('uv', uv),
         ('pgrep', _PGREP),
         ('vm_stat', _VM_STAT),
+        ('sysctl', _SYSCTL),
         ('fractal', _FRACTAL),
     ):
         stub = binaries / name
@@ -288,16 +300,20 @@ def test_pass_records_each_outcome_with_its_exit(
 @pytest.mark.parametrize(
     ('control', 'value', 'reading'),
     [
-        ('pgrep_lean', 'lean\n', 'lean processes 1, lake processes 0, free 64 GiB'),
+        (
+            'pgrep_lean',
+            'lean\n',
+            'lean processes 1, lake processes 0, available 64 GiB',
+        ),
         (
             'pgrep_lake',
             'lake\nlake\n',
-            'lean processes 0, lake processes 2, free 64 GiB',
+            'lean processes 0, lake processes 2, available 64 GiB',
         ),
         (
-            'free_pages',
-            _LOW_FREE_PAGES,
-            'lean processes 0, lake processes 0, free 16 GiB',
+            'used_pages',
+            _HIGH_USED_PAGES,
+            'lean processes 0, lake processes 0, available 32 GiB',
         ),
     ],
     ids=['lean process', 'lake processes', 'memory short'],
@@ -330,7 +346,7 @@ def test_pass_skips_while_lean_runs_or_memory_is_short(
     assert list(out.iterdir()) == [out / 'evidence.log']
     # the host clears: the pass runs, and the next skip is a first skip again
     (tmp_path / 'control' / control).write_text(
-        _FREE_PAGES if control == 'free_pages' else '', encoding='utf-8'
+        _USED_PAGES if control == 'used_pages' else '', encoding='utf-8'
     )
     assert _run(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 0
     (tmp_path / 'control' / control).write_text(value, encoding='utf-8')
