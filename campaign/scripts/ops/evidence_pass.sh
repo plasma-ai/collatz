@@ -11,10 +11,11 @@
 #
 # The pass skips itself only while a lean or lake process runs or free memory
 # is under the Lean build threshold, 40 GiB (lean/README.md "Building", the
-# figure host_reading.sh applies for `lean`); swap, the process count and the
-# interpreter count do not gate it. A skip is written down with its readings,
-# and a skip right after a skip exits 4: that is the line the captain reports
-# to the maintainer.
+# figure host_reading.sh applies for `lean`); the swap test (no swap-outs
+# during the reading's window and at most 1 GiB in use), the process count
+# and the interpreter count do not gate it. A skip is written down with its
+# readings, and a skip right after a skip exits 4: that is the line the
+# captain reports to the maintainer.
 #
 # The stop file is <receipt dir>/STOP: the captain touches it to end a running
 # pass, and each pass removes it first, so a stale one never skips every

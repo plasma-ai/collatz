@@ -547,15 +547,17 @@ which prints the retained chain with each step's route and ceiling and refuses
 (exit 7) a composition that breaks a station rule.
 
 Before every paid launch, including a continuation, read the host and record the
-reading: at least 64 GiB free (`vm_stat`, the free pages times the page size),
-no swap in use (`sysctl vm.swapusage`), no `lean` or `lake` process
-(`pgrep -x lean`, `pgrep -x lake`, counted with `wc -l`; this `pgrep` has no
-`-c`), fewer than 1,000 processes in all (`ps -e | wc -l`), and fewer than 50
-Python interpreters (`pgrep -x 'python3(\.[0-9]+)?'`). A reading past any
-threshold refuses the launch until its cause is found. While a paid node runs,
-no Lean build outside the node starts anywhere on the host, in any checkout or
-clone, except a merge validation under the one-compile rule of [[captain]] "Lean
-and memory"; the node's own commit hooks run the capped gate (`lean/README.md`).
+reading: at least 40 GiB free (`vm_stat`, the free pages times the page size),
+no swap-outs during the reading's 30-second window and at most 1 GiB of swap in
+use (`vm_stat` Swapouts sampled at both ends of the window,
+`sysctl vm.swapusage`), no `lean` or `lake` process (`pgrep -x lean`,
+`pgrep -x lake`, counted with `wc -l`; this `pgrep` has no `-c`), fewer than
+1,000 processes in all (`ps -e | wc -l`), and fewer than 50 Python interpreters
+(`pgrep -x 'python3(\.[0-9]+)?'`). A reading past any threshold refuses the
+launch until its cause is found. While a paid node runs, no Lean build outside
+the node starts anywhere on the host, in any checkout or clone, except a merge
+validation under the one-compile rule of [[captain]] "Lean and memory"; the
+node's own commit hooks run the capped gate (`lean/README.md`).
 
 With supervision ready, start and observe the node:
 

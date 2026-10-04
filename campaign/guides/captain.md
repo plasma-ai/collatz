@@ -568,8 +568,10 @@ capped gate and that the node runs no `lake build` of its own outside
 `scripts/gate.sh`. The free-memory and process-count reading precedes every
 build and every paid launch, and its `lean` and `lake` process check is what
 enforces one compile at a time: a compile that would be the second on the
-machine refuses itself. `run_merge.sh` takes that reading first and exits 4 on a
-failure; a Lean-writing node's commission tells it to run
+machine refuses itself. The campaign reading's swap test, no swap-outs during
+the reading's window and at most 1 GiB of swap in use, governs every reading
+during a campaign, Lean builds included. `run_merge.sh` takes that reading first
+and exits 4 on a failure; a Lean-writing node's commission tells it to run
 `bash campaign/scripts/ops/host_reading.sh lean` before its COMMIT step and stop
 if it fails.
 
