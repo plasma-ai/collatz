@@ -456,14 +456,6 @@ _MACHINE_LOCAL_PATTERNS = (
 # (prefixes assembled so this module never matches its own sweep)
 _MACHINE_LOCAL_EXEMPT = ('.fractal' + '/', '.worktrees' + '/')
 
-#: sealed snapshots exempt from the sweep: byte-exact originals whose
-#: digest a filed grade names, so they cannot be edited; each states the
-#: exemption and its reason on its record page (convention 9, gold pins)
-_SEALED_SNAPSHOT_EXEMPT = (
-    'collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/'
-    'lean_fidelity/assets/examiner/REPORT_ORIGINAL.md',
-)
-
 
 def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     """Sweep every non-ignored working-tree text file for machine-local references.
@@ -501,9 +493,6 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     for path in repository_files(root):
         name = path.relative_to(root).as_posix()
         if name.startswith(_MACHINE_LOCAL_EXEMPT):
-            continue
-        if name in _SEALED_SNAPSHOT_EXEMPT:
-            notes.append(f'machine-local sweep exempts sealed snapshot {name}')
             continue
         try:
             raw = path.read_bytes()
