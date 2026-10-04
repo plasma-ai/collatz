@@ -108,9 +108,13 @@ that landed the native fidelity files, this card applied the grader's
 recommendation as the tier assertion it cites. Its constant comparison is an
 independent symbolic derivation; the retained Lean statement checks keep the
 two constant-equality hypotheses explicit. The assessment and its exact inputs
-are retained, together with the record of that gate. The warrant binds to that
+are retained, together with the record of that gate. The warrant bound to that
 filing gate over the default branch's Lean tree as it stood on
-2026-09-07T16:43:09Z and covers only that tree; the grader's earlier clean
+2026-09-07T16:43:09Z and covered only that tree until 2026-10-04, when a
+non-author ran the clean-checkout gate over the default branch's Lean tree as
+it stood on 2026-10-04T22:49:57Z (`bash scripts/gate.sh --clean`, exit 0; `Build
+completed successfully (9211 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`); the
+warrant binds to that gate and covers that tree. The grader's earlier clean
 gate, over the Lean tree as it stood on 2026-09-07T12:32:13Z, is supporting
 history.
 From 2026-09-08 to 2026-10-01 `lean/` changed in comments of 36 of this

@@ -102,13 +102,16 @@ verdict, a review, or content the report relies on"; the record's filing page
 states the ruling. The non-author clean-checkout Lean gate ran at filing
 (`bash scripts/gate.sh --clean` on the filing tree of 2026-09-17T20:31:07Z,
 exit 0, its `lean/` subtree identical to that of 2026-09-17T18:18:48Z). The
-warrant binds to the clean gate over the default branch's Lean tree as it
-stood on 2026-09-17T20:31:07Z and covers only that tree. From 2026-09-19 to
+warrant bound to the clean gate over the default branch's Lean tree as it
+stood on 2026-09-17T20:31:07Z and covered only that tree until 2026-10-04. From 2026-09-19 to
 2026-10-01 `lean/` changed only in the audit program, the gate and self-test
 scripts, the refusal fixtures and stamp, the manifest's compiler fields and
 one README under `lean/Collatz/G0Cycles`, none of them this claim's statement
-surface or import closure; no fresh non-author clean gate has checked the
-current tree. The statement text is unchanged since the reviewed revision;
+surface or import closure. On 2026-10-04 a non-author ran the clean-checkout gate
+over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
+(`bash scripts/gate.sh --clean`, exit 0; `Build completed successfully (9211
+jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`); the warrant binds to that gate and
+covers that tree. The statement text is unchanged since the reviewed revision;
 the lowering change of 2026-09-17T20:31:07Z changed only standing prose.
 Dependency reading at filing: L25, consumed only through its kernel
 declaration `Collatz.L25.claim` in the proof, read proved, tier 0 at
