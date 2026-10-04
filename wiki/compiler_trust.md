@@ -253,12 +253,13 @@ under its own rule.
 
 A toolchain or Mathlib pin change re-mints the axioms, whose names and counts
 may change; the audit re-evaluates them and `--emit` rewrites the rows. The pin
-files are under `lean/`, so a tier-2 warrant bound to the earlier tree takes a
-fresh non-author clean gate of the new one, as for any Lean change. No replay
-record, receipt, invalidation rule or `standing: stale` semantics attaches to a
-compiler-assumed proof: the gate is the replay, and a false evaluation fails it.
-A kernel-only proof of the same declaration removes the assumption by dropping
-the key and the compiler sentence in the commit that lands it.
+files are build inputs under `lean/`, so a tier-2 warrant bound to the earlier
+tree takes a fresh non-author clean gate of the new one, as for any change to
+the build inputs. No replay record, receipt, invalidation rule or
+`standing: stale` semantics attaches to a compiler-assumed proof: the gate is
+the replay, and a false evaluation fails it. A kernel-only proof of the same
+declaration removes the assumption by dropping the key and the compiler sentence
+in the commit that lands it.
 
 ## A candidate consumer
 

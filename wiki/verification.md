@@ -196,25 +196,39 @@ A later change to examined text in a named file is disclosed in the same change
 on the owning page's standing, with its date and whether it touches the examined
 statement, proof, code or inputs; the standing thus says whether the current
 text is the examined text. Mechanical maintenance (a path move, a separator or
-whitespace change, or an identity edit convention 9 allows) needs no standing
-note and leaves the record in force; it does not stretch a tier-2 warrant over a
-changed Lean tree. A substantive change is read under "Grading and claim
-standing" below, which says when a correction leaves an acceptance in force. A
-tier-2 warrant stays bound to the Lean tree that its dated non-author clean gate
-checked: after a later change under `lean/`, the warrant covers only the earlier
-tree until a fresh non-author clean gate checks the new one. While the history
-exists, the later changes are listed from the default branch's first-parent
-history with an explicit UTC bound, the record's UTC time when it carries one
-and otherwise `<date>T00:00:00Z`:
-`git log --first-parent --since='<bound>' main -- <paths>`, or
-`git diff "$(git rev-list -1 --first-parent --before='<bound>' main)" main -- <paths>`.
-Never use a bare date or omit `--first-parent`: without it, `git log` misses
-merges whose branch commits are older than the date. The standing is checked
-against that list. Before any history reset, a binding audit covers every filed
-record, by date, and discloses on the owning page any change the standing does
-not yet carry; after the reset the dates and the standing are the record, and
-the reset commit counts as no change only when the squashed tree equals the
-default branch's tree before it.
+whitespace change, an identity edit convention 9 allows, or a change touching
+only Markdown, license texts or attribution records under `lean/`) needs no
+standing note and leaves the record in force; it does not stretch a tier-2
+warrant over changed Lean build inputs. A substantive change is read under
+"Grading and claim standing" below, which says when a correction leaves an
+acceptance in force. A tier-2 warrant stays bound to the Lean tree that its
+dated non-author clean gate checked, keyed to the build inputs under `lean/`:
+everything there that is not Markdown, a license text or an attribution record,
+that is, the Lean sources, the Lake configuration and manifest (`lakefile.toml`,
+`lake-manifest.json`), the toolchain pin (`lean-toolchain`),
+`lean/Manifest.json`, the gate scripts under `lean/scripts/` and the tree's
+ignore file. After a later change to any of them, the warrant covers only the
+earlier tree until a fresh non-author clean gate checks the new one. Neither the
+build nor the audit reads Markdown, license texts or attribution records under
+`lean/`, so a change that touches only those files is mechanical maintenance and
+leaves every tier-2 warrant's coverage in force, whatever a record's own wording
+says (ruled 2026-10-04; this is the one class of change that waives a record's
+condition without its grader). While the history exists, the later changes are
+listed from the default branch's first-parent history with an explicit UTC
+bound, the record's UTC time when it carries one and otherwise
+`<date>T00:00:00Z`, over the build inputs with the pathspec that excludes
+documentation:
+`git log --first-parent --since='<bound>' main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`,
+or
+`git diff "$(git rev-list -1 --first-parent --before='<bound>' main)" main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`;
+`tests/test_lean_coverage_pathspec.py` checks that the pathspec lists exactly
+the build inputs. Never use a bare date or omit `--first-parent`: without it,
+`git log` misses merges whose branch commits are older than the date. The
+standing is checked against that list. Before any history reset, a binding audit
+covers every filed record, by date, and discloses on the owning page any change
+the standing does not yet carry; after the reset the dates and the standing are
+the record, and the reset commit counts as no change only when the squashed tree
+equals the default branch's tree before it.
 
 Records filed before the identity rule of 2026-10-02 named commit, tree and blob
 identities; the identity sweep restates each as its UTC date, removes own-file
