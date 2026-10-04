@@ -1,6 +1,7 @@
 /-
 Audit/Sha256.lean -- pure-Lean SHA-256, used by the audit executable
-to fingerprint statement pretty-prints in lean/Manifest.json.
+to fingerprint statement pretty-prints and definitional surfaces in
+lean/Manifest.json.
 
 Straight FIPS 180-4. Pure Lean (no FFI, no `unsafe`): the audit tool
 is subject to the same no-foreign-primitives discipline it enforces.

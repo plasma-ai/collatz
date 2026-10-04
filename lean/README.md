@@ -149,11 +149,26 @@ edit inside a part; `sha256Unfolded` first delta-unfolds every constant in the
 claim's own `Collatz.L<id>` namespace and so is the one that reflects an edit
 inside a named part. A statement is still identified by path and date, never by
 either digest (`wiki/anatomy.md`), and neither digest tracks constants in the
-shared `Collatz` namespace. Pretty-print churn at toolchain bumps is accepted:
-visible, diffable, reviewable. The top-level `compiler` array lists every
-admitted axiom in the corpus the same way, so a result without a claim row is
-still visible; a kernel-only corpus writes `"compiler": []` in every row and at
-top level. The `declarations` array is the cross-check surface the repo-level
+shared `Collatz` namespace. The `surface` object beside them closes that gap:
+its `sha256` digests a canonical serialization of the statement's definitional
+closure — the walk from the statement's type and value through every corpus
+constant it reaches, shared namespace and claim-local alike, taking a
+definition's type and value, an inductive's type and constructors, and a
+theorem's type alone, never a proof. The walk stops at the Mathlib boundary,
+where each constant outside our modules enters by name and type and is not
+expanded; `constants` and `external` count the corpus constants expanded and the
+boundary constants recorded. Binder names are omitted, so an alpha-rename moves
+nothing, while an edit inside any definition a statement reaches moves its row
+and a toolchain or Mathlib bump moves every row into the full re-check. The
+refusal suite under `scripts/selftest/` cannot exercise the surface check, since
+a fixture adds a probe module and cannot change an existing definition; the
+check's bite was shown on 2026-10-04 by an edit of a reached definition that
+moved the row and a restoration that brought the manifest back byte for byte,
+recorded outside the repository. Pretty-print churn at toolchain bumps is
+accepted: visible, diffable, reviewable. The top-level `compiler` array lists
+every admitted axiom in the corpus the same way, so a result without a claim row
+is still visible; a kernel-only corpus writes `"compiler": []` in every row and
+at top level. The `declarations` array is the cross-check surface the repo-level
 reference linter (`collatz reflint`) joins against claim frontmatter (`lean:`
 fields, tiers) in `collatz/theory/`; reflint also gates each row's `depends`
 against the claim page's `depends_on` disclosure and joins each row's `compiler`

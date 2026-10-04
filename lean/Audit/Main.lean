@@ -56,12 +56,19 @@ silence), imports them into a fresh environment, and checks:
    closure reaches, each with the declaration whose proof term uses
    it and that declaration's module; the top-level `compiler` array
    lists every admitted axiom in the corpus the same way, so a result
-   without a claim row is still visible.
+   without a claim row is still visible. Each row also records
+   `surface`: the SHA-256 of a canonical serialization of the
+   statement's definitional closure -- the walk from the statement's
+   type and value through every corpus constant it reaches, stopping
+   at the Mathlib boundary (Audit/Surface.lean) -- with the counts of
+   corpus and boundary constants, so an edit inside any definition
+   the statement reaches, shared or claim-local, moves the row.
 
 Exit status: 0 iff every check passes.
 -/
 import Lean
 import Audit.Sha256
+import Audit.Surface
 
 namespace Audit
 
@@ -234,6 +241,7 @@ structure ClaimEntry where
   statementPretty : String
   statementSha : String
   statementShaUnfolded : String
+  surface : Surface
 
 structure AuditResult where
   failures : Array String
@@ -412,9 +420,15 @@ unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
     let unfolded ← Meta.deltaExpand stmtValue (fun n => claimIdOf? n == some id)
     let unfoldedFormat ← Meta.MetaM.run' (Meta.ppExpr unfolded)
     let unfoldedPretty := unfoldedFormat.pretty ppWidth
+    -- The definitional surface: the closure of corpus constants the
+    -- statement's type and value reach, serialized canonically and
+    -- digested (Audit/Surface.lean), with its corpus and boundary
+    -- constant counts, so an edit inside any definition the statement
+    -- reaches, shared or claim-local, moves the row.
+    let surface := Surface.ofConstant env oursSet stmtName
     let module := (members.find? (fun (n, _) => n == stmtName)).map (·.2) |>.getD .anonymous
     claims := claims.push {
-      id, module, decls, depends
+      id, module, decls, depends, surface
       compiler := compilerAxioms.filter fun (ax, _, _) => axiomSet.contains ax
       axioms := axiomSet.toArray.qsort Name.lt
       statementPretty := pretty
@@ -454,7 +468,11 @@ def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=
     ("statement", Json.mkObj [
       ("pretty", Json.str c.statementPretty),
       ("sha256", Json.str c.statementSha),
-      ("sha256Unfolded", Json.str c.statementShaUnfolded)])]
+      ("sha256Unfolded", Json.str c.statementShaUnfolded)]),
+    ("surface", Json.mkObj [
+      ("sha256", Json.str c.surface.sha256),
+      ("constants", Json.num c.surface.constants),
+      ("external", Json.num c.surface.external)])]
   Json.mkObj [
     ("declarations", Json.arr declarations),
     ("compiler", Json.arr (result.compiler.map compilerJson)),
