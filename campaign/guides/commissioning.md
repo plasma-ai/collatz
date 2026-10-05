@@ -105,9 +105,12 @@ condition go here. This example authorizes nothing.
 
 The sole required template value is `commission`; the surveyor's `pin` comes
 from `--pin`. Include specialized terms, such as an independent
-[[verification|surveyor]]'s subject and allowed read set, in that prose. Apply
-engine controls such as `--pin`, isolation flags, and resource caps through
-their actual CLI or configuration fields as well.
+[[verification|surveyor]]'s subject and allowed read set, in that prose. Under a
+campaign the prose also carries the share of the machine's memory set aside for
+the tree, in GiB, copied from the parent's commission; the share check reads it
+before a child launch ([[captain]] "Lean and memory"). Apply engine controls
+such as `--pin`, isolation flags, and resource caps through their actual CLI or
+configuration fields as well.
 
 ### Prepare the review extraction
 
@@ -561,10 +564,17 @@ no `lean` or `lake` process (`pgrep -x lean`, `pgrep -x lake`, counted with
 `wc -l`; this `pgrep` has no `-c`), fewer than 1,000 processes in all
 (`ps -e | wc -l`), and fewer than 50 Python interpreters
 (`pgrep -x 'python3(\.[0-9]+)?'`). A reading past any threshold refuses the
-launch until its cause is found. While a paid node runs, no Lean build outside
-the node starts anywhere on the host, in any checkout or clone, except a merge
-validation under the one-compile rule of [[captain]] "Lean and memory"; the
-node's own commit hooks run the capped gate (`lean/README.md`).
+launch until its cause is found. Before a child launch, run
+`bash campaign/scripts/ops/share_check.sh <share GiB>` from the launching
+worktree, the share being the figure the commission carries: it sums the
+footprint of every process under the clone's `.worktrees/` and refuses the
+launch (exit 1) when that total plus 4 GiB exceeds the share minus 16 GiB,
+keeping one Lean turn free, so a full tree never trips the stop when a build
+starts ([[captain]] "Lean and memory"); launch only when it passes. While a paid
+node runs, no Lean build outside the node starts anywhere on the host, in any
+checkout or clone, except a merge validation under the one-compile rule of
+[[captain]] "Lean and memory"; the node's own commit hooks run the capped gate
+(`lean/README.md`).
 
 With supervision ready, start and observe the node:
 

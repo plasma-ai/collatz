@@ -82,15 +82,8 @@ Exit code 0. Last output line: `self-test stamp fresh`, preceded by
 `Build completed successfully (9211 jobs).` The filing tree of
 2026-09-17T20:31:07Z has the same `lean/` subtree as the tree of
 2026-09-17T18:18:48Z, so the gate kernel-checked the audited Lean bytes; the
-warrant bound to the clean gate over the default branch's Lean tree as it
-stood on 2026-09-17T20:31:07Z until the rebinding below.
-
-**Rebinding of 2026-10-04.** A non-author ran the same clean-checkout gate over the
-default branch's Lean tree as it stood on 2026-10-04T22:49:57Z (`bash scripts/gate.sh
---clean`, exit 0; last lines `Build completed successfully (9211 jobs).`,
-`audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`). The statement declaration and
-its import closure are unchanged since the reviewed text of 2026-09-17; the
-warrant binds to this gate and covers that tree.
+warrant binds to the clean gate over the default branch's Lean tree as it
+stood on 2026-09-17T20:31:07Z.
 
 **Dependency reading at filing** (`math/standing.md` as of
 2026-09-17T20:31:07Z). L25: proved, tier 0, no stale mark -- lowered from

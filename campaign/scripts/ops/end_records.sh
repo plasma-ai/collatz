@@ -106,8 +106,8 @@ PY
     echo "\$ python3 $OPS/classify_processes.py"
     python3 "$OPS/classify_processes.py"
     echo "classifier exit $?"
-    echo "\$ vm_stat (head)"
-    vm_stat | sed -n '1,4p'
+    echo "\$ memory reading (available memory, swap in use, swap-outs; no threshold applied)"
+    bash "$OPS/memory_reading.sh"
     echo "== end $(date -u)"
 } >"$OUT/end_records.log" 2>&1
 python3 "$OPS/filter_log.py" --clone "$CLONE" --campaign "$CAMPAIGN" "$OUT/end_records.log" "$OUT/headless.log" "$OUT/codex_config_after.toml" "$OUT/products/frontier.md" "$OUT"/products/tmp/*

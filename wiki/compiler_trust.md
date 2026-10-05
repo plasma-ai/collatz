@@ -254,14 +254,16 @@ under its own rule.
 
 A toolchain or Mathlib pin change re-mints the axioms, whose names and counts
 may change; the audit re-evaluates them and `--emit` rewrites the rows. The pin
-files are build inputs under `lean/`, and a pin change falls back to the full
-re-check: a tier-2 warrant bound to the earlier tree takes a fresh non-author
-clean gate of the new one, since the carry-forward rule's mechanical check stops
-at the Mathlib boundary. No replay record, receipt, invalidation rule or
-`standing: stale` semantics attaches to a compiler-assumed proof: the gate is
-the replay, and a false evaluation fails it. A kernel-only proof of the same
-declaration removes the assumption by dropping the key and the compiler sentence
-in the commit that lands it.
+files are build inputs under `lean/`, and a pin change ends the carry-forward: a
+tier-2 warrant bound to the earlier tree takes a fresh non-author clean gate of
+the new one, since the carry-forward rule's mechanical check stops at the
+Mathlib boundary; this is the remedy [[verification]] "Exact subjects and
+durable evidence" names for a pin change, and when the pin change also moves the
+claim's row the change-in-meaning remedy, re-grading, applies as well. No replay
+record, receipt, invalidation rule or `standing: stale` semantics attaches to a
+compiler-assumed proof: the gate is the replay, and a false evaluation fails it.
+A kernel-only proof of the same declaration removes the assumption by dropping
+the key and the compiler sentence in the commit that lands it.
 
 ## A candidate consumer
 

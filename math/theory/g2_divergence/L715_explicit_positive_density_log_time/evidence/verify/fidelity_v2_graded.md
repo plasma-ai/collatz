@@ -169,13 +169,6 @@ The non-author grader executed the clean-checkout kernel gate on the frozen Lean
 
 **Filing gate.** After the successful keepers were landed in the native Lean tree with comment corrections only (described below), a collaborator who authored neither the proof nor the keepers ran the same clean-checkout gate over the default branch's Lean tree as it stood on 2026-09-07T16:43:09Z, the state that landed them. The gate archived that Lean tree into a clean temporary project, obtained the pinned dependency cache, built the full corpus (9200 jobs), audited 11235 constants in 545 modules and 31 claims with `AUDIT PASS`, and found the committed self-test stamp fresh. The repository battery (`tools gate --lean --strict`) passed all nine legs on the same tree. This gate covers the landed fidelity files and the unchanged proof; it adds nothing to the fidelity assessment itself.
 
-**Rebinding gate of 2026-10-04.** A non-author ran the clean-checkout gate over the
-default branch's Lean tree as it stood on 2026-10-04T22:49:57Z (`bash scripts/gate.sh
---clean`, exit 0; `Build completed successfully (9211 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`,
-`Lean gate passed.`). The two native fidelity modules are unchanged since
-the one documented comment edit of 2026-09-17; the warrant binds to this gate
-and covers that tree.
-
 The exact delivered `FidelitySpec.lean` and `Fidelity.lean` were independently rebuilt in a fresh project containing only the seven authorized native definition sources and three environment pins. The explicit target `Collatz.G2Divergence.L715_ExplicitPositiveDensityLogTime.Fidelity` exited zero. The checked keeper axiom profiles contained only `propext`, `Classical.choice`, `Quot.sound`.
 
 The important conditional type remains:

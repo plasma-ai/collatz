@@ -83,8 +83,8 @@ use a stated replacement. The operator arranges the actual monitor before
 leaving work unattended. This guide does not schedule one. An unattended
 campaign also runs the quick evidence set once a day in a fresh checkout of the
 current `main`, a pass skipped only while a `lean` or `lake` process runs or
-free memory is under the Lean threshold; [[captain]] "Each launch" states the
-pass, its receipts and what the captain reports.
+available memory is under the Lean threshold; [[captain]] "Each launch" states
+the pass, its receipts and what the captain reports.
 
 Read the target's status and its whole relevant descendant population:
 

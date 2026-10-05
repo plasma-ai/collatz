@@ -82,12 +82,15 @@ Copy the literal `--exclude` list from the README recipe whose return matches X.
 Set `--max-iters` to the iterations X needs, `--max-cost` for the kept steps at
 the station's recorded rate ([[captain]] "Spend rules"), zero child caps unless
 the child manages, and `--set 'work_timeout="..."'` with `--effort=high` for a
-bounded child. A one-iteration child takes no child grant.
+bounded child. A one-iteration child takes no child grant. Copy the memory share
+from your own commission into the child's, in GiB; `share_check.sh` reads it
+before the launch ([[captain]] "Lean and memory").
 
 ## Record and render
 
 Write one checkpoint line per child: the return sentence, the station, the kept
 optional steps with their keeping sentences, the iterations, and the cap. Render
 without starting, check the deployed `steps/` inventory against that line, run
-`fractal node diff`, then launch under [[commissioning]] and supervise under
+`fractal node diff`, run `bash campaign/scripts/ops/share_check.sh <share GiB>`
+and, when it passes, launch under [[commissioning]] and supervise under
 [[operations]].

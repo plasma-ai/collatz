@@ -265,6 +265,14 @@ unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
         continue
     for constName in env.header.moduleData[modIdx]!.constNames do
       ours := ours.push (constName, modName)
+  -- check 0: no corpus module may import a non-corpus module of this
+  -- repository (the audit library under Audit/ shares the Lake package);
+  -- such a constant would enter a statement's surface by name and type
+  -- only, never expanded, so the fingerprint could miss an edit to it
+  for modName in env.header.moduleNames do
+    if modName.getRoot == `Audit then
+      failures := failures.push
+        s!"module {modName}: a corpus module imports a non-corpus module of this repository"
   -- the corpus constant set, for the kernel dependency walk
   let mut oursSet : NameSet := {}
   for (constName, _) in ours do
@@ -545,9 +553,12 @@ unsafe def main (args : List String) : IO UInt32 := do
   Lean.enableInitializersExecution
   let env ← importModules (ourModules.map ({ module := · })) {}
     (trustLevel := 1024) (loadExts := true)
-  -- audit under the pinned options
+  -- audit under the pinned options; the heartbeat budget is per CoreM run
+  -- and never resets, so one pass over every corpus constant must run
+  -- unbounded (0 disables the deterministic-timeout check)
   let coreCtx : Core.Context := {
-    fileName := "<audit>", fileMap := default, options := pinnedOptions }
+    fileName := "<audit>", fileMap := default, options := pinnedOptions,
+    maxHeartbeats := 0 }
   let (result, _) ← (runAudit ourModules).toIO coreCtx { env }
   for note in result.notes do
     IO.println s!"NOTE {note}"

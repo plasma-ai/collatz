@@ -2,23 +2,21 @@
 
 The clone is a scratch Git repository, and the host is stubbed: `uv` records
 its calls and plays the evidence command's outcome, `pgrep`, `vm_stat`, `sysctl`
-read their readings from control files, and `fractal` reports an ended tree.
-No evidence program runs.
+read their readings from control files (the shared stub host), and `fractal`
+reports an ended tree. No evidence program runs.
 """
 
 from __future__ import annotations
 
-import os
 import pathlib
 import re
-import subprocess
-import sys
 
 import pytest
 
 from tools.constants import MATH_DIR
 
 from ._helpers import run_git, write_page
+from ._ops_host import HIGH_USED_PAGES, USED_PAGES, install_host, run_ops
 
 __all__ = [
     'test_pass_runs_the_quick_set_in_a_fresh_worktree_and_records_it',
@@ -31,11 +29,6 @@ _ROOT = pathlib.Path(__file__).resolve().parents[1]
 _EVIDENCE_PASS = _ROOT / 'campaign' / 'scripts' / 'ops' / 'evidence_pass.sh'
 _EVIDENCE_LOOP = _ROOT / 'campaign' / 'scripts' / 'ops' / 'evidence_loop.sh'
 
-#: pages used by programs at 16 KiB each on the stub's 128 GiB host: 64 GiB used leaves
-#: 64 GiB available, above the Lean threshold; 96 GiB used leaves 32 GiB, under it
-_USED_PAGES = '4194304'
-_HIGH_USED_PAGES = '6291456'
-
 #: the summary lines the stubbed command prints
 _SUMMARY_PASSED = (
     'evidence: 2 entry points: 2 passed, 0 failed, 0 stopped, 0 skipped;'
@@ -46,7 +39,7 @@ _SUMMARY_FAILED = (
     ' 0 program regions without a main.py (quick run: reduced scope)'
 )
 
-#: the stubs, each reading its control files from the folder beside its bin
+#: the pass's own stubs, each reading its control files from the folder beside its bin
 _UV = """\
 #!/bin/bash
 # record the call, then play the sync or the evidence command
@@ -91,26 +84,6 @@ fi
 echo "Report written to $report." >&2
 exit "$code"
 """
-_PGREP = """\
-#!/bin/bash
-# `pgrep -x <name>`: one line per process the control file names
-cat "$(dirname "$0")/../control/pgrep_$2" 2>/dev/null
-"""
-_VM_STAT = """\
-#!/bin/bash
-# the pages programs use come from the control file; nothing is purgeable, wired or compressed
-echo "Mach Virtual Memory Statistics: (page size of 16384 bytes)"
-echo "Pages free:                   1000."
-echo "Pages wired down:             0."
-echo "Pages purgeable:              0."
-echo "Anonymous pages:              $(cat "$(dirname "$0")/../control/used_pages")."
-echo "Pages occupied by compressor: 0."
-"""
-_SYSCTL = """\
-#!/bin/bash
-# `sysctl -n hw.memsize`: a 128 GiB host
-echo 137438953472
-"""
 _FRACTAL = """\
 #!/bin/bash
 # an ended tree: no descendant active or paused, the root completed
@@ -142,32 +115,11 @@ def clone(tmp_path: pathlib.Path) -> pathlib.Path:
 @pytest.fixture
 def host(tmp_path: pathlib.Path) -> dict[str, str]:
     """Install the stubs first on ``PATH`` and return the environment to run with."""
-    control = tmp_path / 'control'
-    control.mkdir()
-    write_page(control / 'sync_exit', '0')
-    write_page(control / 'command_exit', '0')
-    write_page(control / 'used_pages', _USED_PAGES)
-    binaries = tmp_path / 'bin'
-    binaries.mkdir()
     uv = _UV.replace('SUMMARY_FAILED', _SUMMARY_FAILED)
     uv = uv.replace('SUMMARY_PASSED', _SUMMARY_PASSED)
-    for name, body in (
-        ('uv', uv),
-        ('pgrep', _PGREP),
-        ('vm_stat', _VM_STAT),
-        ('sysctl', _SYSCTL),
-        ('fractal', _FRACTAL),
-    ):
-        stub = binaries / name
-        stub.write_text(body, encoding='utf-8')
-        stub.chmod(0o755)
-    # the stubs first, then the interpreter's own bin for python3
-    env = dict(os.environ)
-    env['PATH'] = os.pathsep.join(
-        (f'{binaries}', f'{pathlib.Path(sys.executable).parent}', env.get('PATH', ''))
-    )
-    env['GIT_CONFIG_GLOBAL'] = os.devnull
-    env['GIT_CONFIG_SYSTEM'] = os.devnull
+    env = install_host(tmp_path, uv=uv, fractal=_FRACTAL)
+    write_page(tmp_path / 'control' / 'sync_exit', '0')
+    write_page(tmp_path / 'control' / 'command_exit', '0')
     # inherited project selection the pass must clear for the worktree
     env['VIRTUAL_ENV'] = f'{tmp_path}/elsewhere'
     env['UV_PROJECT'] = f'{tmp_path}/elsewhere'
@@ -175,21 +127,6 @@ def host(tmp_path: pathlib.Path) -> dict[str, str]:
 
 
 # ------ helpers
-
-
-def _run(
-    script: pathlib.Path,
-    env: dict[str, str],
-    *arguments: str,
-) -> subprocess.CompletedProcess:
-    """Run one ops script with the stubbed host."""
-    return subprocess.run(
-        ['bash', str(script), *arguments],
-        capture_output=True,
-        text=True,
-        env=env,
-        check=False,
-    )
 
 
 def _uv_calls(tmp_path: pathlib.Path) -> list[dict[str, str]]:
@@ -226,7 +163,7 @@ def test_pass_runs_the_quick_set_in_a_fresh_worktree_and_records_it(
     """A pass runs the quick set in a detached worktree of main, then removes it."""
     out = tmp_path / 'campaign' / 'receipts' / 'evidence'
     write_page(out / 'STOP', '')
-    result = _run(_EVIDENCE_PASS, host, str(clone), str(out))
+    result = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
     assert result.returncode == 0, result.stdout + result.stderr
     # one line on stdout and in the log: the verdict, the HEAD run and the summary
     match = _PASS_LINE.fullmatch(result.stdout.strip())
@@ -289,7 +226,7 @@ def test_pass_records_each_outcome_with_its_exit(
     write_page(tmp_path / 'control' / 'sync_exit', sync_exit)
     write_page(tmp_path / 'control' / 'command_exit', command_exit)
     out = tmp_path / 'receipts'
-    result = _run(_EVIDENCE_PASS, host, str(clone), str(out))
+    result = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
     assert result.returncode == exit_code, result.stdout + result.stderr
     match = _PASS_LINE.fullmatch(result.stdout.strip())
     assert match, result.stdout
@@ -300,25 +237,34 @@ def test_pass_records_each_outcome_with_its_exit(
 
 
 @pytest.mark.parametrize(
-    ('control', 'value', 'reading'),
+    ('control', 'value', 'cleared', 'reading'),
     [
         (
             'pgrep_lean',
             'lean\n',
-            'lean processes 1, lake processes 0, available 64 GiB',
+            '',
+            'lean processes 1, lake processes 0, available 64 GiB (threshold 40 GiB)',
         ),
         (
             'pgrep_lake',
             'lake\nlake\n',
-            'lean processes 0, lake processes 2, available 64 GiB',
+            '',
+            'lean processes 0, lake processes 2, available 64 GiB (threshold 40 GiB)',
         ),
         (
             'used_pages',
-            _HIGH_USED_PAGES,
-            'lean processes 0, lake processes 0, available 32 GiB',
+            HIGH_USED_PAGES,
+            USED_PAGES,
+            'lean processes 0, lake processes 0, available 32 GiB (threshold 40 GiB)',
+        ),
+        (
+            'no_header',
+            '',
+            None,
+            'memory reading unparseable (page size)',
         ),
     ],
-    ids=['lean process', 'lake processes', 'memory short'],
+    ids=['lean process', 'lake processes', 'memory short', 'reading unparseable'],
 )
 def test_pass_skips_while_lean_runs_or_memory_is_short(
     tmp_path: pathlib.Path,
@@ -326,33 +272,37 @@ def test_pass_skips_while_lean_runs_or_memory_is_short(
     host: dict[str, str],
     control: str,
     value: str,
+    cleared: str | None,
     reading: str,
 ) -> None:
     """A skip logs its readings and runs nothing; the second in a row is reported."""
     out = tmp_path / 'receipts'
-    (tmp_path / 'control' / control).write_text(value, encoding='utf-8')
-    first = _run(_EVIDENCE_PASS, host, str(clone), str(out))
+    control_file = tmp_path / 'control' / control
+    control_file.write_text(value, encoding='utf-8')
+    first = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
     assert first.returncode == 3, first.stdout + first.stderr
-    second = _run(_EVIDENCE_PASS, host, str(clone), str(out))
+    second = run_ops(_EVIDENCE_PASS, host, str(clone), str(out))
     assert second.returncode == 4, second.stdout + second.stderr
     verdicts = [
         _PASS_LINE.fullmatch(line)
         for line in (out / 'evidence.log').read_text().splitlines()
     ]
     assert [match.group(2) for match in verdicts] == ['skipped', 'skipped']
-    assert verdicts[0].group(3) == f'{reading} (threshold 40 GiB)'
+    assert verdicts[0].group(3) == reading
     assert verdicts[1].group(3) == (
-        f'{reading} (threshold 40 GiB); second skip in a row, report to the maintainer'
+        f'{reading}; second skip in a row, report to the maintainer'
     )
     assert not (tmp_path / 'control' / 'uv_calls').exists()
     assert list(out.iterdir()) == [out / 'evidence.log']
-    # the host clears: the pass runs, and the next skip is a first skip again
-    (tmp_path / 'control' / control).write_text(
-        _USED_PAGES if control == 'used_pages' else '', encoding='utf-8'
-    )
-    assert _run(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 0
-    (tmp_path / 'control' / control).write_text(value, encoding='utf-8')
-    assert _run(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 3
+    # the host clears (the control file removed, or restored): the pass runs,
+    # and the next skip is a first skip again
+    if cleared is None:
+        control_file.unlink()
+    else:
+        control_file.write_text(cleared, encoding='utf-8')
+    assert run_ops(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 0
+    control_file.write_text(value, encoding='utf-8')
+    assert run_ops(_EVIDENCE_PASS, host, str(clone), str(out)).returncode == 3
 
 
 # ------ the loop
@@ -365,7 +315,9 @@ def test_loop_runs_a_pass_and_ends_with_the_tree(
 ) -> None:
     """The loop runs its pass, reads the ended tree and stops after one last pass."""
     out = tmp_path / 'receipts'
-    result = _run(_EVIDENCE_LOOP, host, 'main.top_admiral', str(clone), str(out), '1')
+    result = run_ops(
+        _EVIDENCE_LOOP, host, 'main.top_admiral', str(clone), str(out), '1'
+    )
     assert result.returncode == 0, result.stdout + result.stderr
     lines = (out / 'evidence.log').read_text().splitlines()
     assert len(lines) == 2

@@ -108,21 +108,27 @@ that landed the native fidelity files, this card applied the grader's
 recommendation as the tier assertion it cites. Its constant comparison is an
 independent symbolic derivation; the retained Lean statement checks keep the
 two constant-equality hypotheses explicit. The assessment and its exact inputs
-are retained, together with the record of that gate. The warrant bound to that
+are retained, together with the record of that gate. The warrant is bound to that
 filing gate over the default branch's Lean tree as it stood on
-2026-09-07T16:43:09Z and covered only that tree until 2026-10-04, when a
-non-author ran the clean-checkout gate over the default branch's Lean tree as
-it stood on 2026-10-04T22:49:57Z (`bash scripts/gate.sh --clean`, exit 0; `Build
-completed successfully (9211 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`); the
-warrant binds to that gate and covers that tree. The grader's earlier clean
-gate, over the Lean tree as it stood on 2026-09-07T12:32:13Z, is supporting
-history.
+2026-09-07T16:43:09Z, keyed to the Lean build inputs, and carries forward over
+later changes to them while the ordinary gate passes and the statement is
+unchanged in meaning (`wiki/verification.md` "Exact subjects and durable
+evidence", the carry-forward rule of 2026-10-04, which overrides the grade's
+own wording); a change to the statement's meaning ends coverage of the new tree
+until the claim is re-graded. On 2026-10-04 a non-author ran the clean-checkout
+gate over the default branch's Lean tree as it stood on 2026-10-04T22:49:57Z
+(`bash scripts/gate.sh --clean`, exit 0; `Build
+completed successfully (9211 jobs).`, `audited 11323 constants in 556 modules, 32 claims, 0 compiler axioms: AUDIT PASS`, `Lean gate passed.`), a
+confirming run over that tree. The grader's earlier clean gate, over the Lean
+tree as it stood on 2026-09-07T12:32:13Z, is supporting history.
 From 2026-09-08 to 2026-10-01 `lean/` changed in comments of 36 of this
 claim's modules (`FidelitySpec.lean` among them) and, outside the claim, in
 tooling and other claims; the statement, constants, `Fidelity.lean`,
 `Proof.lean`, the seven definition sources and the three toolchain pins are
-unchanged; the non-author clean gate of 2026-10-04 (above) checked the current
-tree.
+unchanged; the non-author clean gate of 2026-10-04 (above) checked the tree of
+2026-10-04T22:49:57Z, and later trees are covered only by carry-forward. Checked
+by `scripts/claim_carry_forward.py` on 2026-10-05 from the bound revision to the
+tree of 2026-10-05: clause (b) holds on both legs.
 
 The paper's version 2.1 (September 6, 2026), now the file held on the source
 card, was read against every statement this card and the fidelity record
@@ -149,11 +155,16 @@ question: whether favorable inverse histories admit an arithmetic transport or
 covering argument reaching prescribed starts. L715 supplies a positive-density
 set of convergent starts; that additional bridge remains unproved.
 
-- [ ] The keeper comparison and a fresh non-author clean gate of the current
-  Lean tree, cited by a decision that applies the graded account. Under the
-  carry-forward rule of 2026-10-04 (`wiki/verification.md` "Exact subjects
-  and durable evidence") no fresh non-author clean gate is owed after a later
-  change under `lean/`: the warrant carries forward while the ordinary gate
-  passes and the statement is unchanged in meaning, checked by
-  `scripts/claim_carry_forward.py`, and a change to the statement's meaning
-  ends coverage of the new tree until the claim is re-graded.
+- [x] The keeper comparison, cited by a decision that applies the graded
+  account: the old rule's re-binding route, superseded by the carry-forward
+  rule, under which the graded account's warrant carries forward from the
+  filing gate (above) and no re-binding decision is owed.
+- [x] Coverage of later Lean trees. Under the carry-forward rule of 2026-10-04
+  (`wiki/verification.md` "Exact subjects and durable evidence") no fresh
+  non-author clean gate is owed after a later change under `lean/`: the
+  warrant carries forward from the filing gate while the ordinary gate passes
+  and the statement is unchanged in meaning, checked by
+  `scripts/claim_carry_forward.py` (clause (b) holds on both legs from the
+  bound revision to the tree of 2026-10-05), and a change to the statement's
+  meaning ends coverage of the new tree until the claim is re-graded; the
+  non-author clean gate of 2026-10-04 is a confirming run.

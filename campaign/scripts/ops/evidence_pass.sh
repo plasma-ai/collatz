@@ -10,11 +10,12 @@
 # contract").
 #
 # The pass skips itself only while a lean or lake process runs or available
-# memory (hw.memsize minus the memory programs use, as host_reading.sh counts
-# it) is under the Lean build threshold, 40 GiB (lean/README.md "Building",
-# the figure host_reading.sh applies for `lean`); the swap test (no swap-outs
-# during the reading's window and at most 1 GiB in use), the process count
-# and the interpreter count do not gate it. A skip is written down with its
+# memory (hw.memsize minus the memory programs use, as memory_reading.sh
+# counts it) is under the Lean build threshold, 40 GiB (lean/README.md
+# "Building", the figure host_reading.sh applies for `lean`), or while the
+# memory reading is unparseable; the swap test (no swap-outs during the
+# reading's window and at most 1 GiB in use), the process count and the
+# interpreter count do not gate it. A skip is written down with its
 # readings, and a skip right after a skip exits 4: that is the line the
 # captain reports to the maintainer.
 #
@@ -34,7 +35,8 @@
 #   0  the evidence run passed
 #   1  the evidence run reported failures or was incomplete
 #   2  no clone
-#   3  skipped: a lean or lake process runs, or available memory is under the threshold
+#   3  skipped: a lean or lake process runs, available memory is under the
+#      threshold, or the memory reading is unparseable
 #   4  skipped, and the previous pass was skipped too: report to the maintainer
 #   5  the pass could not run: the worktree, its environment or the command's
 #      preflight failed
@@ -63,24 +65,27 @@ PREVIOUS=$(grep '^pass ' "$LOG" 2>/dev/null | tail -n 1 | awk '{print $3}' | tr 
 record() {
     echo "pass $STAMP $*" | tee -a "$LOG"
 }
-# The skip readings, taken as host_reading.sh takes them.
-VM_STAT=$(vm_stat)
-PAGE_SIZE=$(echo "$VM_STAT" | sed -n 's/.*page size of \([0-9]*\) bytes.*/\1/p')
-ANON_PAGES=$(echo "$VM_STAT" | awk '/^Anonymous pages:/ {gsub("\\.", "", $3); print $3}')
-PURGEABLE_PAGES=$(echo "$VM_STAT" | awk '/^Pages purgeable:/ {gsub("\\.", "", $3); print $3}')
-WIRED_PAGES=$(echo "$VM_STAT" | awk '/^Pages wired down:/ {gsub("\\.", "", $4); print $4}')
-COMPRESSOR_PAGES=$(echo "$VM_STAT" | awk '/^Pages occupied by compressor:/ {gsub("\\.", "", $5); print $5}')
-USED_PAGES=$((ANON_PAGES - PURGEABLE_PAGES + WIRED_PAGES + COMPRESSOR_PAGES))
-AVAIL_GIB=$((($(sysctl -n hw.memsize) - USED_PAGES * PAGE_SIZE) / 1073741824))
+# The skip readings: the process counts, and the memory reading as
+# host_reading.sh takes it; an unparseable memory reading is a skip, recorded
+# with the helper's reason.
 LEAN_N=$(pgrep -x lean | wc -l | tr -d ' ')
 LAKE_N=$(pgrep -x lake | wc -l | tr -d ' ')
-READING="lean processes $LEAN_N, lake processes $LAKE_N, available $AVAIL_GIB GiB (threshold $MIN_FREE_GIB GiB)"
-if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$AVAIL_GIB" -lt "$MIN_FREE_GIB" ]; then
+SKIP=""
+if VALUES=$(bash "$OPS/memory_reading.sh" --values); then
+    eval "$VALUES"
+    READING="lean processes $LEAN_N, lake processes $LAKE_N, available $AVAIL_GIB GiB (threshold $MIN_FREE_GIB GiB)"
+    if [ "$LEAN_N" != "0" ] || [ "$LAKE_N" != "0" ] || [ "$AVAIL_GIB" -lt "$MIN_FREE_GIB" ]; then
+        SKIP=$READING
+    fi
+else
+    SKIP=${VALUES#FAIL: }
+fi
+if [ -n "$SKIP" ]; then
     if [ "$PREVIOUS" = "skipped" ]; then
-        record "skipped; $READING; second skip in a row, report to the maintainer"
+        record "skipped; $SKIP; second skip in a row, report to the maintainer"
         exit 4
     fi
-    record "skipped; $READING"
+    record "skipped; $SKIP"
     exit 3
 fi
 STALE=""

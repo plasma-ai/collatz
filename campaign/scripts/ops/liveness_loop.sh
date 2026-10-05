@@ -7,7 +7,10 @@
 # positional form lists the subtree and never the root's own row) and
 # `fractal node status <root>` reports the root itself neither active nor
 # paused, which is why the root's own row is read from `status`. A failed
-# status read keeps the loop going and is written down.
+# status read keeps the loop going and is written down. The loop writes a
+# run start marker line into the log first, so liveness.sh's swap-out rise
+# compares blocks of this run only: a continuation or a new wave starts a
+# new baseline.
 #
 # Usage: liveness_loop.sh <root node name> <clone path> <log path> [<interval s>]
 NODE=${1:?root node name}
@@ -16,6 +19,8 @@ LOG=${3:?log path}
 INTERVAL=${4:-900}
 OPS=$(cd "$(dirname "$0")" && pwd)
 cd "$CLONE" || exit 2
+mkdir -p "$(dirname "$LOG")"
+echo "==== liveness loop start $(date -u) node $NODE" >>"$LOG"
 while true; do
     bash "$OPS/liveness.sh" "$NODE" "$CLONE" "$LOG" >/dev/null
     ACTIVE=$(fractal node list "$NODE" --all --status active,paused --json 2>/dev/null | tr -d '[:space:]')

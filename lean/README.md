@@ -51,8 +51,11 @@ model and the operating instructions.
    our modules — `axiom` declarations other than admitted compiler axioms,
    `unsafe` constants, `opaque` constants, `partial def`s, `@[implemented_by]`,
    `@[extern]`, `@[csimp]`, and any reference to the `Lean.*` compiler API
-   (metaprogramming) — and checks the claim surface (below), and verifies the
-   committed `Manifest.json` is fresh.
+   (metaprogramming) — refuses a corpus module that imports a non-corpus module
+   of this repository (the audit library under `Audit/`), whose constants a
+   statement's surface would record by name and type only, never expanded — and
+   checks the claim surface (below), and verifies the committed `Manifest.json`
+   is fresh.
 
 3. The self-test stamp matches the audit source, toolchain and dependency pins,
    self-test harness, and refusal fixtures. A changed bound input requires the
@@ -164,19 +167,25 @@ refusal suite under `scripts/selftest/` cannot exercise the surface check, since
 a fixture adds a probe module and cannot change an existing definition; the
 check's bite was shown on 2026-10-04 by an edit of a reached definition that
 moved the row and a restoration that brought the manifest back byte for byte,
-recorded outside the repository. `scripts/claim_carry_forward.py` compares a
-claim's row, surface included, and its card's statement field between two trees,
-in two legs when the bound tree's row predates the surface field: the mechanical
-check of the carry-forward rule's clause (b) (`wiki/verification.md` "Exact
-subjects and durable evidence"). Pretty-print churn at toolchain bumps is
-accepted: visible, diffable, reviewable. The top-level `compiler` array lists
-every admitted axiom in the corpus the same way, so a result without a claim row
-is still visible; a kernel-only corpus writes `"compiler": []` in every row and
-at top level. The `declarations` array is the cross-check surface the repo-level
-reference linter (`collatz reflint`) joins against claim frontmatter (`lean:`
-fields, tiers) in `math/theory/`; reflint also gates each row's `depends`
-against the claim page's `depends_on` disclosure and joins each row's `compiler`
-list to the card's `assumes: compiler` in both directions.
+recorded outside the repository. Clause (b) of the carry-forward rule
+(`wiki/verification.md` "Exact subjects and durable evidence") holds when (1)
+the claim's committed row on the new tree, surface included, equals its row on
+the bound tree over every field both rows carry except `module`, (2) `--check`
+passes on the new tree (so the committed row is the live one; `--check` compares
+a tree only with a fresh render of itself and never sees the bound tree), (3)
+the card's statement field is unchanged and (4) no toolchain or Mathlib pin
+changed; `scripts/claim_carry_forward.py` computes conditions (1), (3) and (4)
+between two trees without Lean, in two legs when the bound tree's row predates
+the surface field, and condition (2) is the gate's part. Pretty-print churn at
+toolchain bumps is accepted: visible, diffable, reviewable. The top-level
+`compiler` array lists every admitted axiom in the corpus the same way, so a
+result without a claim row is still visible; a kernel-only corpus writes
+`"compiler": []` in every row and at top level. The `declarations` array is the
+cross-check surface the repo-level reference linter (`collatz reflint`) joins
+against claim frontmatter (`lean:` fields, tiers) in `math/theory/`; reflint
+also gates each row's `depends` against the claim page's `depends_on` disclosure
+and joins each row's `compiler` list to the card's `assumes: compiler` in both
+directions.
 
 ## Building
 
@@ -260,21 +269,22 @@ to four times the 18-thread figure of about 7 minutes.
 
 The audit's value is its refusals, so those refusals are themselves tested.
 `scripts/audit_selftest.sh` injects one probe module per fixture
-(`scripts/selftest/`): sixteen refusals — sorried proof, custom axiom, a
+(`scripts/selftest/`): seventeen refusals — sorried proof, custom axiom, a
 compiler-shaped axiom evaluating to false, a compiler-shaped axiom that does not
 compile, `@[csimp]`, unsafe constant, opaque constant, partial def,
 `@[implemented_by]`, `@[extern]`, metaprogramming, four malformed claim triples,
-stale manifest — each of which the audit must fail with its expected message;
-one admit fixture (`-- MODE: admit`, a `native_decide` proof) that the audit
-must pass with its expected NOTE line (`... 1 compiler axiom evaluated true`);
-then the unmodified corpus must pass. Run it after any change to `Audit/`, the
-self-test harness, a fixture, and at every toolchain or mathlib bump — a bump
-that silently disarms a check is exactly what it exists to catch. It refuses a
-cold compiled cache or an existing probe path, including a symlink, before
-injecting source. It rebuilds and re-imports the corpus once per fixture
-(minutes, not seconds), removes the injected probe on exit, and rewrites the
-stamp only after every refusal, the admit fixture and the control pass. Ignored
-build state may change on any run.
+stale manifest, a corpus module importing the audit library
+(`audit_import.lean`) — each of which the audit must fail with its expected
+message; one admit fixture (`-- MODE: admit`, a `native_decide` proof) that the
+audit must pass with its expected NOTE line
+(`... 1 compiler axiom evaluated true`); then the unmodified corpus must pass.
+Run it after any change to `Audit/`, the self-test harness, a fixture, and at
+every toolchain or mathlib bump — a bump that silently disarms a check is
+exactly what it exists to catch. It refuses a cold compiled cache or an existing
+probe path, including a symlink, before injecting source. It rebuilds and
+re-imports the corpus once per fixture (minutes, not seconds), removes the
+injected probe on exit, and rewrites the stamp only after every refusal, the
+admit fixture and the control pass. Ignored build state may change on any run.
 
 The stamp records the refusal-tested surface, not a test of the gate launcher or
 digest helper. Root Python tests cover those shell workflow contracts; changes

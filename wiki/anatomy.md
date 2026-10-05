@@ -319,18 +319,21 @@ Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
   ordinary gate passes and the claim's statement is unchanged in meaning, the
   carry-forward rule of [[verification]] "Exact subjects and durable evidence";
   a change to the statement's meaning (its declaration, a definition it reaches,
-  its manifest row or the card's statement field) ends coverage of the new tree
-  until the claim is re-graded. A later change to the build inputs does not by
-  itself lower the card: the tier field keeps the tier the warrant established,
-  the card names the dated gate, and a change that ends coverage is listed on
-  the card by date with what it touched until a grade or decision for the claim
-  re-binds the warrant. A record's own validity condition governs: when a
-  condition it states ("holds only while", "takes effect only when", "falls if",
-  or a condition on a premise's tier) fails, its assertion is not in force and
-  the card states what its other retained records warrant; only a grader can
-  waive a grader's condition, except where the carry-forward rule governs a
-  later change to the Lean build inputs. A card promoted under an earlier
-  wording keeps tier 2 only if its records meet the tier law as it stands.
+  its manifest row over every field both rows carry except `module`, or the
+  card's statement field) ends coverage of the new tree until the claim is
+  re-graded. A later change to the build inputs does not by itself lower the
+  card: the tier field keeps the tier the warrant established, the card names
+  the dated gate, and a change that ends coverage is listed on the card by date
+  with what it touched until a grade or decision for the claim re-binds the
+  warrant. A record's own validity condition governs: when a condition it states
+  ("holds only while", "takes effect only when", "falls if", or a condition on a
+  premise's tier) fails, its assertion is not in force and the card states what
+  its other retained records warrant; only a grader can waive a grader's
+  condition, except where the carry-forward rule governs a later change to the
+  Lean build inputs, or a change touches only Markdown, license texts or
+  attribution records under `lean/`, or only comments in a Lean file. A card
+  promoted under an earlier wording keeps tier 2 only if its records meet the
+  tier law as it stands.
 - **1:** the claim survived independent, fresh-context adversarial verification
   charged to refute it.
 - **0:** the claim is recorded by its author.

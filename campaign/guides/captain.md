@@ -137,10 +137,10 @@ git rev-parse HEAD:lean
 ```
 
 The receipt must be version 2 and name the tree `HEAD:lean`. Run
-`sample_lean_count.sh` beside the battery and record the peak process and
-free-page readings. `clone_dirs=lean/.lake` (below) copies the receipt into
-every node worktree, so a node's commit hook skips the Lean leg for an unchanged
-`lean/`.
+`sample_lean_count.sh` beside the battery and record the peak process count and
+the available-memory and swap readings. `clone_dirs=lean/.lake` (below) copies
+the receipt into every node worktree, so a node's commit hook skips the Lean leg
+for an unchanged `lean/`.
 
 **Evidence run at the launch tip.** With the clone hydrated, its environment
 synced (the documented sync installs the `evidence` dependency group:
@@ -215,18 +215,19 @@ lives on its lead page, never in `campaign/`. The captain writes one commission,
 the top admiral's, in the form [[commissioning]] "Write the commission" gives,
 in a private TOML under `<campaign folder>/commissions/` passed by absolute path
 to `--values`. Beyond the guide's contents it states the four things the top
-admiral owns across the branches, the Lean bar below, the claim-ID range
+admiral owns across the branches, the Lean bar below, the share of the machine's
+memory set aside for the tree in GiB ("Lean and memory"), the claim-ID range
 granted, the rule that each child's clarification ask is worded so a
 continuation does not repeat it, and the rule that a private-only child's scope
 names the gate's cache writes so its `test.sh` stays inside scope; it tells the
-top admiral to carry the Lean bar and both rules down to the commissions its
-children write, so that every commission states whether its node may use Lean
-([[children]] "The constraint"). It also carries, in one paragraph, the roots
-the node may write under and the tools it may run, and the form each shell
-command takes so the harness runs it without a prompt, because an unattended
-node cannot answer one. Stations come from the charters ([[stations]] "Choose by
-the work"): MANAGE and INTEGRATE are kept on every admiral and excluded on
-leaves.
+top admiral to carry the Lean bar, the share and both rules down to the
+commissions its children write, so that every commission states whether its node
+may use Lean ([[children]] "The constraint") and the share its launches are
+checked against. It also carries, in one paragraph, the roots the node may write
+under and the tools it may run, and the form each shell command takes so the
+harness runs it without a prompt, because an unattended node cannot answer one.
+Stations come from the charters ([[stations]] "Choose by the work"): MANAGE and
+INTEGRATE are kept on every admiral and excluded on leaves.
 
 **Claim-ID coordination.** Before the first launch, read the highest allocated
 ID from the generated ledger and grant the top admiral one open range above it.
@@ -258,8 +259,10 @@ each in the node's receipt folder.
 1. **Idle and host checks.** `preconditions.sh <label> <clone> <log>` runs the
    classifier, the idle list, the host reading at the launch thresholds, the
    identity re-reads and the launch shell's `Malloc*` variables (expected none).
-   On a continuation the idle list prints whatever of the tree is still live;
-   confirm that no node of it is in a hooked Lean step.
+   A child launch also passes the share check of "Lean and memory",
+   `share_check.sh <share GiB>`: the tree's footprint plus 4 GiB within the
+   share minus 16 GiB. On a continuation the idle list prints whatever of the
+   tree is still live; confirm that no node of it is in a hooked Lean step.
 2. **Ledger row first.** Compute the arming rule with `cap_check.py` and append
    the row with `ledger_row.py` before the paid command, so the ledger never
    lags a launch.
@@ -320,20 +323,34 @@ each in the node's receipt folder.
    [[operations]] "Observation and resources". Each block records the root's
    status, its subtree in the recorded and live views (compared), its cost
    readings (stale during a Codex step), the root inbox, the classifier, the
-   host reading, the node's memory and the tail of `headless.log`. A missed
-   check is recorded as missed. A liveness check observes; it stops nothing.
-   Beside it, at the first launch of a wave, start
+   memory reading (available memory, swap), the node's memory and the tail of
+   `headless.log`. A missed check is recorded as missed. A liveness check
+   observes; it stops nothing. The runaway guard runs beside it: at launch,
+   start `runaway_guard.sh <log> <stop file>` in the background, both files
+   under `<campaign folder>/ledger/` (`runaway_guard.log`,
+   `runaway_guard.STOP`); every ten seconds it ends any process of the captain's
+   user over 32 GiB (TERM, then KILL) and logs the pid, footprint and command
+   line, `RUNAWAY_GUARD_EXEMPT` exempting a planned heavy evidence run for its
+   duration only; one guard runs at a time (a second start exits 3 while a live
+   guard holds the lock beside the log, so a continuation starts none while one
+   runs; a lock left by a killed guard is replaced and logged, so an exit 3
+   always names a live guard, and should it ever name a live pid that is not
+   one, check that pid and remove the lock by hand), and to change the
+   exemption, touch the stop file, wait for its `guard stopped` line, then start
+   again; a killed tool call fails inside its node and the node continues;
+   touching its stop file at closeout ends it. Beside them, at the first launch
+   of a wave, start
    `evidence_loop.sh <root> <clone> <campaign folder>/receipts/evidence` in the
    background: once a day it runs the quick evidence set,
    `collatz evidence --quick --jobs 1`, in a fresh detached worktree of the
    clone's `main` under that folder and removes the worktree afterwards, so no
    landing moves the tree under a pass and a merge needs no stop file. A pass
-   skips itself only while a `lean` or `lake` process runs or free memory is
-   under the Lean threshold, and no pass exit stops the loop; the loop ends with
-   the root's subtree, as the liveness loop does. At each checkpoint the captain
-   reads the newest `pass` line of `evidence.log` in that folder and reports new
-   failures, and a second skip in a row, to the maintainer. Touching `STOP` in
-   that folder ends a running pass; the next pass removes it first.
+   skips itself only while a `lean` or `lake` process runs or available memory
+   is under the Lean threshold, and no pass exit stops the loop; the loop ends
+   with the root's subtree, as the liveness loop does. At each checkpoint the
+   captain reads the newest `pass` line of `evidence.log` in that folder and
+   reports new failures, and a second skip in a row, to the maintainer. Touching
+   `STOP` in that folder ends a running pass; the next pass removes it first.
 7. **The inbox read.** The captain reads the root node's inbox from the clone
    and answers a clarification request with `fractal radio reply`, never by
    reading inside the node's worktree, which would clear the node's unread flag;
@@ -364,15 +381,16 @@ launches, censuses and supervises, and its INTEGRATE takes the settled,
 committed returns ([[operations]] "Communication and child intake"). The top
 admiral's commission delegates the guide's launch recipe, the host reading,
 which an admiral runs as `bash campaign/scripts/ops/host_reading.sh launch` from
-its own worktree (the scripts fork with the tree), `fractal node diff` before
-the start and the rule that no child writes under `lean/` unless its commission
-says so. At the next liveness block the captain copies each new child's row into
-the ledger under the root's row, marked armed by the parent, and runs
-`inspect_node.sh` read-only on the child's worktree with the commission read
-from its `NODE.md`; a running child is never stopped for the inspection. A
-child's cap needs no ledger entry before its first paid step: the root's cap is
-the subtree cap, and the arming rule booked every admitted child before the root
-started.
+its own worktree (the scripts fork with the tree), the share check,
+`bash campaign/scripts/ops/share_check.sh <share GiB>` with the share its
+commission carries, `fractal node diff` before the start and the rule that no
+child writes under `lean/` unless its commission says so. At the next liveness
+block the captain copies each new child's row into the ledger under the root's
+row, marked armed by the parent, and runs `inspect_node.sh` read-only on the
+child's worktree with the commission read from its `NODE.md`; a running child is
+never stopped for the inspection. A child's cap needs no ledger entry before its
+first paid step: the root's cap is the subtree cap, and the arming rule booked
+every admitted child before the root started.
 
 ## Spend rules
 
@@ -600,19 +618,52 @@ the remote's `main` has moved, which requires no active node and no unmerged
 node branch), the move of the clone's `main` when a transfer was needed, the
 hand pull, the checkpoint report, then the next wave's arming under the spend
 rules. Merges of settled returns need not wait for the boundary; a transfer and
-the reset it ends with do.
+the reset it ends with do. At the boundary the captain also runs
+`scripts/claim_carry_forward.py` for every tier-2 claim, from its bound revision
+to the clone's `main`, and reports each result in the checkpoint report; the
+cards' dated check sentences are refreshed at closeout, not at every landing.
 
 **The memory reading.** A running node's memory is read at every liveness block:
-`liveness.sh` sums the resident set of the loop's process group and of every
-process row naming the root's worktree prefix, which the children's worktrees
-share, and the node's receipt states the peak over its blocks as a sampled upper
-bound, read against the share of the machine's memory the maintainer sets aside
-for the tree at launch. When a compile is needed and another `lean` or `lake`
-process runs, the compile waits, and the top admiral holds the next shipwright
-rather than queueing two. When the host reading fails, no build and no launch
-start until the cause is found; if a paid node is running and free memory keeps
-falling, stop it after its current step, and kill it only when the reading
-approaches the crash region. Every wait or stop is a checkpoint report.
+`liveness.sh` prints each node's footprint (`top`'s MEM column through
+`footprints.sh`, each process attributed to the node whose worktree its
+arguments or working directory name; a resident-set sum would miss memory in the
+compressor and in swap) and the tree total under the root's worktree prefix,
+which the children's worktrees share, and the node's receipt states the peak
+over its blocks as a sampled upper bound, read against the share of the
+machine's memory the maintainer sets aside for the tree at launch. A child
+launch keeps the tree inside that share: the tree's current footprint (the tree
+total the liveness block prints, which `share_check.sh` recomputes for the
+launching node) plus 4 GiB stays within the share minus 16 GiB, keeping one Lean
+turn free, so a full tree never trips the stop below when a build starts; the
+launching node runs `share_check.sh <share GiB>` from its worktree, with the
+share its commission carries, and launches only when it passes. When a compile
+is needed and another `lean` or `lake` process runs, the compile waits, and the
+top admiral holds the next shipwright rather than queueing two. When the host
+reading fails, no build and no launch start until the cause is found; a running
+paid node is governed by the brake. Every wait or stop is a checkpoint report.
+
+**The brake.** The brake runs at every liveness block while a paid node runs, on
+two figures of the block: `A`, the available memory in GiB, and `D`, the rise in
+the Swapouts count since the previous block (the block's
+`swapouts since previous block` line, in pages of 16 KiB). The swap test is
+skipped on the first block and when `D` is negative, and swap in use is never a
+trigger. STOP, when `A` is under 30 GiB or `D` is over 16,384 (256 MiB): stop
+the newest running paid node after its current step, and no other until it has
+exited; a replacement launch needs a passing host reading. KILL, when `A` is
+under 16 GiB or `D` is over 65,536 (1 GiB), confirmed at once by a fresh
+30-second host reading that still shows a swap-out or `A` under 16 GiB: first
+abort any Lean build the captain itself runs; otherwise kill the paid node with
+the largest footprint (the `node <name>:` line of the liveness block, `top`'s
+MEM column summed over the processes attributed to that node's worktree) and end
+any of its processes that outlive the kill; repeat, one target at a time, while
+a fresh reading still fails. Each stop or kill gets a ledger row and a
+checkpoint report. The figures come from the host's own record: normal running
+bottoms out near 34 GiB available (128 GiB minus about 30 GiB for other programs
+minus the full 64 GiB share), the healthy host's largest swap-out rise was 4,148
+pages over 33 minutes, and the kernel's own kill reports showed 39 and 27.6 GiB
+available while it killed processes, so swap-outs, not the level, are the main
+kill signal. Between blocks, `runaway_guard.sh` ends any single process of the
+captain's user over 32 GiB ("Each launch" item 6).
 
 ## Records and closeout
 
@@ -620,7 +671,8 @@ approaches the crash region. Every wait or stop is a checkpoint report.
 outside the tracked tree ([[runtime]] "Private state and durable work"): outside
 the clone, in one campaign folder holding `ledger/`, `commissions/` (the top
 admiral's only) and `receipts/`, with one receipt per node and its capture
-folder, one per merge and push, and a closeout. Node runtime stays in the
+folder, one per merge and push, and a closeout; the runaway guard's log,
+`ledger/runaway_guard.log`, is part of the records. Node runtime stays in the
 clone's `.fractal/` and on the local node branches. Nothing cites a session
 scratch location. The campaign folder never sits under the clone, because
 `remove_clone.sh` removes the clone whole and the records outlive it; only node
@@ -662,7 +714,8 @@ rechecked against the accepted commit plus the run's recorded hotfixes, the
 nodes stopped or retired, and the clone's disposition. The clone is long-lived
 across waves; `remove_clone.sh` runs only when the maintainer retires it, after
 every batch is pushed and every receipt folder is complete. Before the captain
-leaves, the idle list prints `[]` and the classifier shows no live row.
+leaves, the runaway guard is ended by its stop file, the idle list prints `[]`
+and the classifier shows no live row.
 
 **The closeout evidence run.** After the tree has stopped, the idle list
 printing `[]` and the classifier showing no live row, and after the last
@@ -763,16 +816,20 @@ the campaign's tooling.
 | Script                   | Purpose                                                                                      |
 | ------------------------ | -------------------------------------------------------------------------------------------- |
 | `classify_processes.py`  | The idle test: classify the process table by executable and the loop's subcommand.           |
+| `memory_reading.sh`      | The memory reading: available memory, swap in use and swap-outs, no thresholds.              |
 | `host_reading.sh`        | The host reading at the launch or the Lean thresholds.                                       |
 | `preconditions.sh`       | The per-launch block: classifier, idle list, host reading, identities, `Malloc*` variables.  |
 | `launch_clean.sh`        | Run a command with the `Malloc*` variables removed from its environment.                     |
 | `record_cmd.sh`          | Run one Fractal command from the clone through the wrapper and log it with every flag.       |
 | `inspect_node.sh`        | The pre-start inspection; exit 6 refuses a launch on a Lean receipt mismatch.                |
 | `chain_check.py`         | The pre-start chain check; exit 7 refuses a launch that breaks a station rule.               |
-| `liveness.sh`            | One liveness block for a root and its subtree.                                               |
+| `footprints.sh`          | Every process's footprint from `top`'s MEM column; `--worktrees` adds its node worktree.     |
+| `share_check.sh`         | The share check before a child launch; exit 1 refuses when the tree would leave the share.   |
+| `liveness.sh`            | One liveness block for a root and its subtree: each node's footprint and the tree total.     |
 | `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                 |
 | `evidence_pass.sh`       | One daily evidence pass in a fresh worktree of `main`; exit 4 is a second skip in a row.     |
 | `evidence_loop.sh`       | The evidence loop, one pass a day until the root and its subtree have ended.                 |
+| `runaway_guard.sh`       | The runaway guard, one per log: TERM, then KILL, for this user's processes over 32 GiB.      |
 | `watch_main_end.sh`      | Poll the activity rows and run `main_capture.sh` once when the main step ends.               |
 | `main_capture.sh`        | One-shot copy of a worktree's status, diff, untracked corpus files and `frontier.md`.        |
 | `end_records.sh`         | The run-end records, with the preflight token count for the ledger.                          |
@@ -781,6 +838,6 @@ the campaign's tooling.
 | `run_merge.sh`           | The validated merge and squash inspection; exit 4 on a second compile, 6 on a stale receipt. |
 | `push_landing.sh`        | The batch push; exit 5 when the remote's `main` moved and the transfer applies.              |
 | `filter_log.py`          | Path and name hygiene of a captured log, every pattern derived.                              |
-| `sample_lean_count.sh`   | Sample the Lean process count and the free pages while a build runs.                         |
+| `sample_lean_count.sh`   | Sample the Lean process count, the free pages and the available memory while a build runs.   |
 | `served_model_reader.py` | The served model, effort and turn counts of a node's Claude steps from the transcripts.      |
 | `remove_clone.sh`        | Retire the campaign clone when told to, refusing on a dirty tree or unpushed landings.       |

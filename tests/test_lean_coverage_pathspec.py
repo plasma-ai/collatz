@@ -5,7 +5,10 @@ from __future__ import annotations
 import pathlib
 import subprocess
 
+import pytest
+
 __all__ = [
+    'test_documentation_is_never_a_build_input',
     'test_pathspec_lists_exactly_the_build_inputs',
 ]
 
@@ -51,11 +54,36 @@ def _is_documentation(path: str) -> bool:
 
 
 def _is_build_input(path: str) -> bool:
-    return (
+    """A Lean source, a gate script or a listed input file, unless it is documentation."""
+    return not _is_documentation(path) and (
         path.endswith('.lean')
         or path.startswith('lean/scripts/')
         or path in _INPUT_FILES
     )
+
+
+@pytest.mark.parametrize(
+    ('path', 'build_input'),
+    [
+        ('lean/Collatz/G0Cycles/L1_CycleBijection/Statement.lean', True),
+        ('lean/scripts/gate.sh', True),
+        ('lean/lakefile.toml', True),
+        ('lean/scripts/README.md', False),
+        ('lean/README.md', False),
+        ('lean/Collatz/Attribution/LICENSE', False),
+    ],
+    ids=[
+        'source',
+        'gate script',
+        'Lake configuration',
+        'script README',
+        'README',
+        'attribution',
+    ],
+)
+def test_documentation_is_never_a_build_input(path: str, build_input: bool) -> None:
+    """The two kinds are exclusive: documentation under a build-input folder stays documentation."""
+    assert _is_build_input(path) is build_input
 
 
 def test_pathspec_lists_exactly_the_build_inputs() -> None:

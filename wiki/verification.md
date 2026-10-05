@@ -220,37 +220,57 @@ toolchain pin (`lean-toolchain`), `lean/Manifest.json`, the gate scripts under
 inputs, with no fresh non-author clean gate, when two things hold on the new
 tree: (a) the ordinary gate passes, build, axiom audit and self-test stamp; and
 (b) the claim's statement is unchanged in meaning, that is, its statement
-declaration, every definition it reaches, its row in `lean/Manifest.json`
-(declarations, roles and axioms) and the card's `statement:` field are all
-unchanged. A change that alters any of those ends coverage of the new tree until
-the claim is re-graded. Promotion to tier 2 still needs the fidelity review, the
-grade and the non-author clean gate; only the carry-forward over later edits is
-governed here, and it overrides a record's own wording, as do the two special
-cases it contains: a change touching only Markdown, license texts or attribution
-records under `lean/`, which neither the build nor the audit reads, and an edit
-to a `.lean` file that changes only its comments, verified by comparing the file
-with its comments stripped (`scripts/lean_comment_only.py`). Clause (b) is
-checked mechanically: each manifest row's `surface` field, written by
-`lake exe audit --emit` and compared by `--check`, digests the statement's
-definitional closure within the corpus (every definition the statement reaches,
-a theorem by its type alone, Mathlib's boundary recorded by name and type and
-not expanded; `lean/Audit/Surface.lean`), so `--check` passing against the
-committed manifest with an unchanged card `statement:` field is clause (b), and
-`scripts/claim_carry_forward.py <L-id> <bound> [<head>]` reports the same
-comparison between two trees without Lean: the claim's row, surface digest
-included, and the card's statement field unchanged, with a toolchain or Mathlib
-pin change refused, since the closure stops at the Mathlib boundary and a pin
-change falls back to the full re-check. A warrant bound before the surface field
-existed has a bound row without a surface, and its addition is no change in
-meaning: the check then runs in two legs, from the bound tree to the first
-first-parent tree whose row carries a surface by the fields both rows share (the
-statement digests, declarations, roles, axioms and dependencies), the card
-field, the pins and the comment-only test of every changed module in the claim's
-import closure, and from that tree to the head by the surface comparison; both
-legs are reported. While the history exists, the later changes are listed from
-the default branch's first-parent history with an explicit UTC bound, the
-record's UTC time when it carries one and otherwise `<date>T00:00:00Z`, over the
-build inputs with the pathspec that excludes documentation:
+declaration, every definition it reaches, its row in `lean/Manifest.json` and
+the card's `statement:` field are all unchanged. The row is compared field by
+field over every field both rows carry except `module`, since a module path move
+is mechanical maintenance; a field present on only one side is a schema
+addition, such as `compiler` or `surface`, and is not a change, and `--check` on
+each tree guarantees that each manifest is complete under the current schema. A
+change that alters any of those ends coverage of the new tree until the claim is
+re-graded. Promotion to tier 2 still needs the fidelity review, the grade and
+the non-author clean gate; only the carry-forward over later edits is governed
+here, and it overrides a record's own wording, as do the two special cases it
+contains: a change touching only Markdown, license texts or attribution records
+under `lean/`, which neither the build nor the audit reads, and an edit to a
+`.lean` file that changes only its comments, verified by comparing the file with
+its comments stripped (`scripts/lean_comment_only.py`). Clause (b) is checked
+mechanically by four conditions: (1) the claim's committed row on the new tree,
+its `surface` field included, equals its row on the bound tree over that field
+set; (2) `--check` passes on the new tree, so the committed row is the live one
+(this belongs to clause (a): `--check` compares a tree's manifest only with a
+fresh render of the same tree and never sees the bound tree); (3) the card's
+`statement:` field is unchanged; and (4) no pin changed, the pins being the
+toolchain in `lean-toolchain` and the dependency revisions in
+`lake-manifest.json`, since the closure stops at the Mathlib boundary. The
+`surface` field, written by `lake exe audit --emit` and compared by `--check`,
+digests the statement's definitional closure within the corpus (every definition
+the statement reaches, a theorem by its type alone, Mathlib's boundary recorded
+by name and type and not expanded; `lean/Audit/Surface.lean`).
+`scripts/claim_carry_forward.py <L-id> <bound-revision> [<head>]` computes
+conditions (1), (3) and (4) between two trees without Lean, and condition (2),
+`--check`, is the gate's part, where `<bound-revision>` is
+`git rev-list -1 --first-parent --before='<bound>' main`. A warrant bound before
+the surface field existed has a bound row without a surface, and its addition is
+no change in meaning: the check then runs in two legs, from the bound tree to
+the first first-parent tree whose row carries a surface by the same field set,
+the card field, the pins and the comment-only test of every changed module in
+the claim's import closure, where a `lakefile.toml` change that is not
+comment-only also ends coverage, since nothing in that leg fingerprints a Lean
+option; and from that tree to the head by the surface comparison; both legs are
+reported. Coverage, once ended, is restored in one way for each cause: after a
+change in meaning, by re-grading under the promotion requirements, a fresh
+fidelity review and grade (or a decision applying a filed grade) and a
+non-author clean gate of the new tree; after a toolchain or Mathlib pin change,
+by a fresh non-author clean gate of the new tree ([[compiler_trust]] "Toolchain
+changes and removal"), and when the rows also changed the meaning rule applies
+as well; the kernel-only pass of [[compiler_trust]] keeps its own re-binding
+rule as a named exception. A tier-2 card's standing carries one dated sentence
+naming the last run of the check, its date and the tree checked, replaced in
+place when the check is re-run, at closeout or by hand, not at every landing.
+While the history exists, the later changes are listed from the default branch's
+first-parent history with an explicit UTC bound, the record's UTC time when it
+carries one and otherwise `<date>T00:00:00Z`, over the build inputs with the
+pathspec that excludes documentation:
 `git log --first-parent --since='<bound>' main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`,
 or
 `git diff "$(git rev-list -1 --first-parent --before='<bound>' main)" main -- lean ':(exclude,glob)lean/**/*.md' ':(exclude,glob)lean/**/LICENSE*' ':(exclude,glob)lean/**/Attribution/**'`;

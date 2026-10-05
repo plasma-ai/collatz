@@ -335,12 +335,13 @@ inside them honest.
   bare-`Collatz` constant the statement reaches included, with the Mathlib
   boundary recorded by name and type, so that a change inside any reached
   definition moves the row and `audit --check` fails the gate until the manifest
-  is re-emitted and the claim re-graded; `scripts/claim_carry_forward.py`
-  reports the same comparison between two trees without Lean, in two legs when
-  the bound tree's row predates the surface field ([[verification]] "Exact
-  subjects and durable evidence", the carry-forward rule). A fresh build plus
-  `audit --check` verifies the present tree; the digests concern change
-  detection, not a substitute for that verification.
+  is re-emitted (re-grading after a change in meaning is a separate obligation
+  the check does not enforce); `scripts/claim_carry_forward.py` reports the same
+  comparison between two trees without Lean, in two legs when the bound tree's
+  row predates the surface field ([[verification]] "Exact subjects and durable
+  evidence", the carry-forward rule). A fresh build plus `audit --check`
+  verifies the present tree; the digests concern change detection, not a
+  substitute for that verification.
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law applied to statement-correspondence and verification packs,
   as a manual review checklist of four classes: `mutable_generated_digest` (a
