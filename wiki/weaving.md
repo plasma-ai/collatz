@@ -270,7 +270,8 @@ downstream consumer) into the labeled edge that prose justifies.
 
 ## The exemplars
 
-These examples show the forms described above when a concrete model would help:
+These examples, from the collatz repository, show the forms described above when
+a concrete model would help:
 
 - `math/theory/g0_cycles/L80_primitive_part_effectivity/_index.md` — a
   **Dependency roles.** paragraph carrying five inputs with per-clause roles,
