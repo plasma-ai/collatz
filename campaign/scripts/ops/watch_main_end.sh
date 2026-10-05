@@ -71,7 +71,7 @@ while true; do
     else
         bash "$OPS/launch_clean.sh" fractal node activity "$NODE" --json >"$ROWS" 2>"$ERR"
     fi
-    # One verdict line per poll: workend, runend, waiting, norun or unreadable.
+    # One verdict line per poll: mainend, runend, waiting, norun or unreadable.
     VERDICT=$(
         python3 - "$ROWS" "$RUN" "$NODE_DIR" "$VALIDATOR" "$FROMFILE" <<'PY'
 import importlib.util
@@ -114,7 +114,7 @@ mine = sorted((row for row in rows if row.get('run_id') == run),
 work = [row for row in mine
         if row.get('event') == 'end' and row.get('step_name') in main_steps]
 if work:
-    print('workend %d %s %s' % (run, work[0].get('timestamp'), work[0].get('status')))
+    print('mainend %d %s %s' % (run, work[0].get('timestamp'), work[0].get('status')))
     raise SystemExit(0)
 over = [row for row in mine if row.get('event') == 'end'
         and row.get('step_id') is None and row.get('iter_id') is None]
@@ -128,7 +128,7 @@ PY
     )
     KIND=$(echo "$VERDICT" | awk '{print $1}')
     case "$KIND" in
-        workend)
+        mainend)
             echo "watch: $VERDICT at $(date -u)" >>"$LOG"
             if [ -n "$FROMFILE" ]; then
                 echo "watch: replay, the capture is not run" >>"$LOG"
@@ -137,7 +137,7 @@ PY
             fi
             bash "$OPS/main_capture.sh" "$NODE" "$CLONE" "$OUT" >>"$LOG" 2>&1
             STATUS=$?
-            echo "watch: work_capture exit $STATUS at $(date -u)" >>"$LOG"
+            echo "watch: main_capture exit $STATUS at $(date -u)" >>"$LOG"
             if [ "$STATUS" -ne 0 ]; then
                 echo "capture failed with exit $STATUS; see $LOG"
                 exit 2

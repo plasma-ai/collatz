@@ -519,13 +519,14 @@ Fractal's run total already includes its descendant runs; count their spend
 once. Codex costs are token-price estimates, and an invocation can overshoot the
 remaining cap before its usage settles. Each step draws on the iteration's live
 cost headroom in turn, so the Fable PLAN and Opus 5.5 ADVANCE steps spend before
-the Astra work step; Claude steps stop at a hard per-step cap while Codex spend
-can overshoot. Size `--max-iter-cost` for the whole chain rather than reserving
-a share for Astra. Startup model-acceptance probes run outside the step ledger,
-so include them separately in campaign accounting, including repeated probes.
-Leave headroom for delayed usage and those extra costs. Resolve warnings about
-unpriced steps before relying on the displayed balance: their unknown costs are
-excluded from its sum. Distinguish these estimates from actual provider billing.
+the Astra ATTACK step; Claude steps stop at a hard per-step cap while Codex
+spend can overshoot. Size `--max-iter-cost` for the whole chain rather than
+reserving a share for Astra. Startup model-acceptance probes run outside the
+step ledger, so include them separately in campaign accounting, including
+repeated probes. Leave headroom for delayed usage and those extra costs. Resolve
+warnings about unpriced steps before relying on the displayed balance: their
+unknown costs are excluded from its sum. Distinguish these estimates from actual
+provider billing.
 
 Use init's returned locations to inspect the node's `NODE.md`, `config.json`,
 `_template.toml`, complete `steps/` inventory, scripts, and agent instructions.
