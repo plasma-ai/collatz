@@ -24,7 +24,27 @@ from collections.abc import Callable
 
 from ._helpers import write_page
 
-__all__ = ['USED_PAGES', 'HIGH_USED_PAGES', 'install_host', 'run_ops', 'wait_until']
+__all__ = [
+    'USED_PAGES',
+    'HIGH_USED_PAGES',
+    'OPS_VARIABLES',
+    'install_host',
+    'run_ops',
+    'wait_until',
+]
+
+#: the environment variables the ops scripts read; a test sets the ones it needs
+OPS_VARIABLES = (
+    'RUN_CLONE',
+    'RUN_CAMPAIGN',
+    'RUN_REPO',
+    'RUNAWAY_GUARD_LIMIT_GIB',
+    'RUNAWAY_GUARD_EXEMPT',
+    'RUNAWAY_GUARD_INTERVAL',
+    'RUNAWAY_GUARD_KILL_WAIT',
+    'HOST_READING_SWAP_WINDOW',
+    'FRACTAL_PY',
+)
 
 #: pages used by programs at 16 KiB each on the stub's 128 GiB host: 64 GiB used leaves
 #: 64 GiB available, above the Lean threshold; 96 GiB used leaves 32 GiB, under it
@@ -119,6 +139,10 @@ def install_host(tmp_path: pathlib.Path, **stubs: str) -> dict[str, str]:
     )
     env['GIT_CONFIG_GLOBAL'] = os.devnull
     env['GIT_CONFIG_SYSTEM'] = os.devnull
+    # the variables the ops scripts read come from the test alone, never from the
+    # shell that runs the tests (a captain's exported folders or guard settings)
+    for name in OPS_VARIABLES:
+        env.pop(name, None)
     return env
 
 
